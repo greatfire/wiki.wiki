@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.gufen163.com/"
+                <!-- <td><a href="http://gg.cellmean.com/imghp"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.google52.com/scholar.html">http://www.google52.com/scholar.html</a></li>
-    <li><a href="http://scholar.searcher.top/">http://scholar.searcher.top/</a></li>
-    <li><a href="http://www.258369.cn/">http://www.258369.cn/</a></li>
-    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
-    <li><a href="http://gg.cellmean.com/imghp">http://gg.cellmean.com/imghp</a></li>
+<li><a href="https://xueshu.tk/imghp">https://xueshu.tk/imghp</a></li>
+    <li><a href="http://g.linkscholar.org/">http://g.linkscholar.org/</a></li>
+    <li><a href="http://www.wesou.org/">http://www.wesou.org/</a></li>
+    <li><a href="http://www.fcczp.com/scholar/">http://www.fcczp.com/scholar/</a></li>
+    <li><a href="http://gfss.cc.wallpai.com/scholar/">http://gfss.cc.wallpai.com/scholar/</a></li>
     </ul>

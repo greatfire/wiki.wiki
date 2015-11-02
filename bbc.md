@@ -21,7 +21,7 @@
 </h2>
 <p>作为第24部詹姆斯-邦德系列最新电影《007恶魔四伏》几乎在目前每一个发行这部影片的市场都创下了史上票房的最高纪录。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151102_vid_myanmar_kham" target="bbc-mirror">视频：准备按照长辈指示投票的缅甸选民</a>
 </h2>
@@ -123,13 +123,13 @@
 </h2>
 <p>香港生产力促进局周一（2日）公布2015年第四季“渣打香港中小企领先营商指数”调查，综合营商指数44.4，同比下降3.5，创三年来新低，所有分项指数亦全面下跌。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_hongkong_hkpc_sme_index" target="bbc-mirror">香港中小企业指数创三年来新低</a>
 </h2>
 <p>香港生产力促进局周一（2日）公布2015年第四季“渣打香港中小企领先营商指数”调查，综合营商指数44.4，同比下降3.5，创三年来新低，所有分项指数亦全面下跌。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_hkja_chenwenmin_petition" target="bbc-mirror">港记协递交请愿信 称港大禁制令妨碍新闻自由</a>
 </h2>
