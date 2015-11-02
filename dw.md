@@ -32,7 +32,7 @@
 中国国家主席习近平预计将参加11月30日在法国举行的气候峰会开幕式。包括美国总统奥巴马在内的许多位国家领导人将与会。会议将持续至12月11日。</p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GxtG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其大选：执政党胜选获绝对多数</a>
 </h2>
@@ -74,7 +74,7 @@
 此外，由于增长放缓，该国的经济也面临压力。包括邻国叙利亚的战争也带来了巨大的阴影。目前已经有超过200万叙利亚人在土耳其避难。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GxtG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其大选：埃尔多安明显领先</a>
 </h2>
