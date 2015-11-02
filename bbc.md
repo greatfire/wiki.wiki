@@ -33,7 +33,7 @@
 </h2>
 <p>土耳其执政党“正义与发展党”在议会选举中胜出，赢得六月大选中失去的单独执政地位。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_myanmar_elections_weifeng" target="bbc-mirror">昂山素季选前一周举行盛大竞选活动</a>
 </h2>
