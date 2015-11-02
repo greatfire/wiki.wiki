@@ -33,19 +33,19 @@
 </h2>
 <p>居住在掸邦巴欧自治区的选民坎蓬对BBC在缅甸的记者说，她会按照村里长辈的指示投票。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_australia_drops_knighthood" target="bbc-mirror">澳大利亚放弃使用骑士和女男爵荣誉头衔</a>
 </h2>
 <p>澳大利亚总理特恩布尔说，澳大利亚将不再授予骑士和女男爵荣誉头衔。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_dongfeng_motor_corruption" target="bbc-mirror">东风汽车集团高管朱福寿接受腐败调查</a>
 </h2>
 <p>中国正在调查东风汽车公司涉嫌腐败的第二号负责高管朱福寿，他成为中国第二大汽车制造商被调查的最高级管理人员。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_taiwan_mp_kmt" target="bbc-mirror">台湾大选：国民党内部因王金平出现裂痕</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>俄罗斯航空公司科加雷姆说，可能是“外部活动”导致了飞机的坠毁。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_xi_jinping_vietnam" target="bbc-mirror">越南将决定是否邀请习近平在国会发表演讲</a>
 </h2>
