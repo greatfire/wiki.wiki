@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151102_china_security_scandal_investigation_xuxiang" target="bbc-mirror">涉内幕交易  中国私募大佬徐翔接受警方调查</a>
+</h2>
+<p>有中国“私募一哥”之称的泽熙投资管理有限公司法定代表人、总经理徐翔涉嫌通过非法手段获取股市内幕信息，从事内幕交易、操纵股票交易价格，被警方调查。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_azerbaijan_election" target="bbc-mirror">阿塞拜疆反对党杯葛国会选举 执政党大胜</a>
 </h2>
 <p>执政党新阿塞拜疆党赢得国会125席中至少70席。反对党杯葛此次国会选举，指责政府关押反政府人士。。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_russia_plane_crash_alter_routes" target="bbc-mirror">俄罗斯客机空难：多家公司宣布绕飞西奈半岛</a>
 </h2>
 <p>汉莎航空、法国航空、阿联酋航空宣布，在俄罗斯客机于埃及西奈半岛坠机原因未查明前，将改变航线绕过该区。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_russia_plane_crash_alter_routes" target="bbc-mirror">俄罗斯客机空难：多家航空宣布绕飞西奈半岛</a>
-</h2>
-<p>汉莎航空、法国航空、阿联酋航空宣布，在俄罗斯的航空公司客机于埃及西奈半岛坠机原因未查明前，将改变航线绕过该区。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
