@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151102_vid_myanmar_kham" target="bbc-mirror">视频：准备按照长辈指示投票的缅甸选民</a>
+</h2>
+<p>居住在掸邦巴欧自治区的选民坎蓬对BBC在缅甸的记者说，她会按照村里长辈的指示投票。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_australia_drops_knighthood" target="bbc-mirror">澳大利亚放弃使用骑士和女男爵荣誉头衔</a>
 </h2>
 <p>澳大利亚总理特恩布尔说，澳大利亚将不再授予骑士和女男爵荣誉头衔。</p>
@@ -81,13 +87,13 @@
 </h2>
 <p>中国媒体报道，由中国自主研制的首款大型干线客机C919客机周一（2日）正式下线，中央电视台还首次公开了这架客机的外貌。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151102_video_explainer_one_child_policy" target="bbc-mirror">从“1”到“2”：视频解读中国计划生育政策</a>
 </h2>
 <p>80秒内动漫视频解读中国独生子女政策的变迁。这一政策改变了几代人的命运和生活，如今中国全面放开二孩政策。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_nepal_china_fuel" target="bbc-mirror">中国首次向尼泊尔提供紧急燃料供应</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151102_china_big_airplane" target="bbc-mirror">中国造首款干线客机计划2016年实现首飞</a>
 </h2>
 <p>这款150座级以上中短程单通道窄体客机标准航程4075公里，增大航程5555公里。在市场上的主要竞争对手包括畅销的空客320系列和波音737系列。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_korea_japan_leader_meeting" target="bbc-mirror">朴槿惠与安倍会谈 “慰安妇”问题受关注</a>
-</h2>
-<p>这是两人在上台后的首次个别会谈。上次韩日领袖峰会是在2012年5月，当时的李明博总统与野田佳彦首相曾展开对话，与本次时隔3年5个月。</p>
 <p>
 	<small> ============== 9小时前</small>
 </p>
