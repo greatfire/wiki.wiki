@@ -21,7 +21,7 @@
 </h2>
 <p>联合国的数字显示，经海路抵达欧洲的移民和难民总数在10月份创下纪录，达到218394名，几乎相当于去年一年抵达欧洲的移民的总人数。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151102_uk_fog_weather" target="bbc-mirror">英国大雾弥漫影响交通 逾百航班被取消</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>得天独厚的地理位置，赋予她丰富的文化、重要的战略地位和显著的商贸优势。凭借中国大笔投资，吉布提决心成为东非新加坡！</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_hongkong_hkpc_sme_index" target="bbc-mirror">香港中小企业主指数创三年来新低</a>
 </h2>
