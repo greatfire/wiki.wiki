@@ -21,7 +21,7 @@
 </h2>
 <p>哈里斯访问中国正值中美双方因为南海局势而出现紧张之际，据称双方将“坦诚探讨和管理分歧”。美国日前派出拉森号驱逐舰在中国声称拥有主权的岛礁12海里内巡航，引发中方强烈不满</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_france_hollande_visit_china" target="bbc-mirror">法总统奥朗德开始对中国进行国事访问</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>距离缅甸历史性的大选还剩一周，反对派领袖昂山素季和其所在的全国民主联盟（NLD）举行此次大选开始以来规模最大的竞选活动。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_russia_airliner_kgl9268" target="bbc-mirror">俄国官员称在埃及失事航班发生空中解体</a>
 </h2>
