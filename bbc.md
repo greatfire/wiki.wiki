@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_france_hollande_visit_china" target="bbc-mirror">法总统奥朗德开始对中国进行国事访问</a>
+</h2>
+<p>法国总统奥朗德周一抵达中国，进行两天国事访问，主要议题包括，争取中国在月底的联合国气候变化大会上表态支持减缓气候变迁方案。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_china_gdp_six_point_five" target="bbc-mirror">李克强定调中国“十三五”经济增速：6.5%以上</a>
 </h2>
 <p>中国总理李克强1号（周日）在韩国首尔表示，要实现到2020年全面建成小康社会目标，需要中国未来五年经济年平均增长6.5%以上。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151102_china_security_scandal_investigation_xuxiang" target="bbc-mirror">涉内幕交易  中国私募大佬徐翔接受警方调查</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>距离缅甸历史性的大选还剩一周，反对派领袖昂山素季和其所在的全国民主联盟（NLD）举行此次大选开始以来规模最大的竞选活动。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_russia_airliner_kgl9268" target="bbc-mirror">俄国官员称在埃及失事航班发生空中解体</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_russia_egypt_deny_terrorist_attack" target="bbc-mirror">俄埃政府均否认恐怖袭击 空难原因众说纷纭</a>
 </h2>
 <p>相关调查正在展开。但目前各方对于空难的原因众说纷纭。埃及总理伊斯梅尔表示，最有可能导致此次空难的是技术失误，而非来自伊斯兰国（IS）势力的恐怖袭击。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_turkey_election" target="bbc-mirror">安全问题主导土耳其新一轮大选</a>
-</h2>
-<p>土耳其周日开始了5个月来的第二次议会大选投票。上一次大选结束后，组成联合政府的尝试最终宣告失败，执政党没能赢得单独执政地位。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
