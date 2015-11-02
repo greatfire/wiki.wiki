@@ -21,7 +21,7 @@
 </h2>
 <p>台湾媒体的报道说，国民党因为现任立法院长王金平不分区立法委员排名问题出现了裂痕，导致王金平对党中央有所不满。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_china_children" target="bbc-mirror">中国卫计委：两胎政策必须依法启动</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>得天独厚的地理位置，赋予她丰富的文化、重要的战略地位和显著的商贸优势。凭借中国大笔投资，吉布提决心成为东非新加坡！</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_hongkong_hkpc_sme_index" target="bbc-mirror">香港中小企业主指数创三年来新低</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>这是两人在上台后的首次个别会谈。上次韩日领袖峰会是在2012年5月，当时的李明博总统与野田佳彦首相曾展开对话，与本次时隔3年5个月。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_america_navy_commander_visit_beijing" target="bbc-mirror">美国太平洋司令哈里斯访京“探讨分歧”</a>
 </h2>
