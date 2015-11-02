@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_azerbaijan_election" target="bbc-mirror">阿塞拜疆反对党杯葛国会选举 执政党大胜</a>
+</h2>
+<p>执政党新阿塞拜疆党赢得国会125席中至少70席。反对党杯葛此次国会选举，指责政府关押反政府人士。。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_missing_ship_found" target="bbc-mirror">美国海军据信找到一个月前失踪货轮残骸</a>
 </h2>
 <p>美国注册的“埃尔法罗号”货轮在10月1日从佛罗里达开往波多黎各时遭遇热带风暴袭击，随后失踪。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_russia_plane_crash_alter_routes" target="bbc-mirror">俄罗斯客机空难：多家航空宣布绕飞西奈半岛</a>
 </h2>
 <p>汉莎航空、法国航空、阿联酋航空宣布，在俄罗斯的航空公司客机于埃及西奈半岛坠机原因未查明前，将改变航线绕过该区。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_russia_plane_crash_mourning" target="bbc-mirror">俄罗斯进入全国哀悼日 埃及称未收到求救信号</a>
-</h2>
-<p>俄罗斯总统普京宣布周日（1日）为全国哀悼日，哀悼这起俄罗斯史上最严重的空难事件，一共有224人死亡，年纪最小的死者年仅10个月。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
