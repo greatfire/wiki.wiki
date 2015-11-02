@@ -159,7 +159,7 @@
 周二，奥朗德将与中国政府总理李克强会晤，二人将在法中绿色增长经济论坛上讲话。之后，奥朗德将飞往韩国进行为期一天的访问。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GyJy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">重病患者的福音——德拟设国有“大麻机构”</a>
 </h2>
@@ -550,7 +550,7 @@ Metrojet航空公司编号KGL9268的A321机型客机上周六从埃及度假胜�
 此外，由于增长放缓，该国的经济也面临压力。包括邻国叙利亚的战争也带来了巨大的阴影。目前已经有超过200万叙利亚人在土耳其避难。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GxtG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其大选：埃尔多安明显领先</a>
 </h2>
