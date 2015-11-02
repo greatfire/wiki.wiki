@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://hisbig.com/imghp">http://hisbig.com/imghp</a></li>
-    <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
-    <li><a href="https://www.guge.date/imghp">https://www.guge.date/imghp</a></li>
+<li><a href="http://guge.pro/">http://guge.pro/</a></li>
+    <li><a href="http://scholar.g363.com/">http://scholar.g363.com/</a></li>
+    <li><a href="http://hisbig.com/imghp">http://hisbig.com/imghp</a></li>
     <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
-    <li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
+    <li><a href="http://www.ggooo.net/imghp">http://www.ggooo.net/imghp</a></li>
     </ul>
