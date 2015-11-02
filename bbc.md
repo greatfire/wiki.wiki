@@ -21,7 +21,7 @@
 </h2>
 <p>法国总统奥朗德周一抵达中国，进行两天国事访问，主要议题包括，争取中国在月底的联合国气候变化大会上表态支持减缓气候变迁方案。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_china_gdp_six_point_five" target="bbc-mirror">李克强定调中国“十三五”经济增速：6.5%以上</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>土耳其执政党“正义与发展党”在议会选举中胜出，赢得六月大选中失去的单独执政地位。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_myanmar_elections_weifeng" target="bbc-mirror">昂山素季选前一周举行盛大竞选活动</a>
 </h2>
