@@ -45,7 +45,7 @@ Metrojet航空公司编号KGL9268的A321机型客机上周六从埃及度假胜�
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GyB2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">李克强首尔会安倍 吁日本正视和反省历史</a>
 </h2>
@@ -157,7 +157,7 @@ Metrojet航空公司编号KGL9268的A321机型客机上周六从埃及度假胜�
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gy8Z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新疆日报原党委书记“妄议中央”被开除党籍</a>
 </h2>
