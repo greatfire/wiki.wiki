@@ -105,13 +105,13 @@
 </h2>
 <p>越南政府消息人士说，河内当局星期二（11月3日）将正式答复北京，决定是否邀请中国国家主席习近平在访问越南期间到国会发表讲话。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151102_press_review" target="bbc-mirror">英媒：新疆日报编辑批评北京反恐被开除</a>
 </h2>
 <p>新疆日报负责人赵新尉因“妄议中央”和新疆当局的重大工作方针被解职并接受立案审查。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_china_xinjiang_" target="bbc-mirror">妄议中央   新疆日报前总编辑赵新尉被双开</a>
 </h2>
