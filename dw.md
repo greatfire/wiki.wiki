@@ -68,7 +68,7 @@ rechts
 但有批评者指出，在9成国民为佛教徒的缅甸，穆斯林在选举中受到歧视。只有11名穆斯林获准成为候选人。</p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GyHF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄失事客机公司称“外部因素”导致空难</a>
 </h2>
@@ -311,7 +311,7 @@ Metrojet航空公司编号KGL9268的A321机型客机上周六从埃及度假胜�
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gy4n?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥朗德抵重庆谈气候保护</a>
 </h2>
