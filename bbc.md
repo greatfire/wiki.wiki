@@ -93,13 +93,13 @@
 </h2>
 <p>官员财产公示制度应尽快推行。随着时间的推移，不仅那些持有非法或灰色资产的官员抵制公开，而且还有可能合法资产积累得越来越多的官员也反对公开。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_sinai_plane_crash" target="bbc-mirror">俄罗斯西奈坠机是“外部活动”导致</a>
 </h2>
 <p>俄罗斯航空公司科加雷姆说，可能是“外部活动”导致了飞机的坠毁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_xi_jinping_vietnam" target="bbc-mirror">越南将决定是否邀请习近平在国会发表演讲</a>
 </h2>
