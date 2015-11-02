@@ -21,7 +21,7 @@
 </h2>
 <p>有中国“私募一哥”之称的泽熙投资管理有限公司法定代表人、总经理徐翔涉嫌通过非法手段获取股市内幕信息，从事内幕交易、操纵股票交易价格，被警方调查。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_azerbaijan_election" target="bbc-mirror">阿塞拜疆反对党杯葛国会选举 执政党大胜</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>美国注册的“埃尔法罗号”货轮在10月1日从佛罗里达开往波多黎各时遭遇热带风暴袭击，随后失踪。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151101_uk_guantanamo_us_apology" target="bbc-mirror">关塔那摩最后一名英国居民要求美国道歉</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>俄罗斯州际航空委员会负责人索罗琴科说，星期六在埃及西奈半岛坠毁的俄罗斯科加雷姆航空公司KGL9268航班发生了空中解体。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_schabowski_death" target="bbc-mirror">“意外推倒”柏林墙功臣沙博夫斯基逝世</a>
 </h2>
