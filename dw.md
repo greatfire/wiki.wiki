@@ -52,7 +52,7 @@
 
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GyNK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德申办世界杯丑闻延烧 “25万元从天而降”</a>
 </h2>
@@ -159,7 +159,7 @@
 周二，奥朗德将与中国政府总理李克强会晤，二人将在法中绿色增长经济论坛上讲话。之后，奥朗德将飞往韩国进行为期一天的访问。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GyJy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">重病患者的福音——德拟设国有“大麻机构”</a>
 </h2>
