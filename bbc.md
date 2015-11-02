@@ -21,7 +21,7 @@
 </h2>
 <p>这款150座级以上中短程单通道窄体客机标准航程4075公里，增大航程5555公里。在市场上的主要竞争对手包括畅销的空客320系列和波音737系列。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_korea_japan_leader_meeting" target="bbc-mirror">朴槿惠与安倍会谈 “慰安妇”问题受关注</a>
 </h2>
