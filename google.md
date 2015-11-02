@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://g.linkscholar.org/"
+                <!-- <td><a href="http://m.wcuckoo.com/search/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.ppx.pw/imghp">https://www.ppx.pw/imghp</a></li>
-    <li><a href="http://g.linkscholar.org/">http://g.linkscholar.org/</a></li>
-    <li><a href="https://www.tulingss.com/">https://www.tulingss.com/</a></li>
-    <li><a href="http://www.googfen.com/">http://www.googfen.com/</a></li>
-    <li><a href="http://m.wcuckoo.com/search/">http://m.wcuckoo.com/search/</a></li>
+<li><a href="http://www.ggooo.net/imghp">http://www.ggooo.net/imghp</a></li>
+    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
+    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
+    <li><a href="https://google.xface.me/imghp">https://google.xface.me/imghp</a></li>
+    <li><a href="https://x.hei.so/">https://x.hei.so/</a></li>
     </ul>
