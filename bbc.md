@@ -21,7 +21,7 @@
 </h2>
 <p>80秒内动漫视频解读中国独生子女政策的变迁。这一政策改变了几代人的命运和生活，如今中国全面放开二孩政策。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151102_fooc_chinese_ivestment_djibouti" target="bbc-mirror">记者来鸿：中国投资催生非洲新加坡？</a>
 </h2>
