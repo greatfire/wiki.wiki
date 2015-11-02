@@ -75,13 +75,13 @@
 </h2>
 <p>香港生产力促进局周一（2日）公布2015年第四季“渣打香港中小企领先营商指数”调查，综合营商指数44.4，同比下降3.5，创三年来新低，所有分项指数亦全面下跌。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_hongkong_hkpc_sme_index" target="bbc-mirror">香港中小企业指数创三年来新低</a>
 </h2>
 <p>香港生产力促进局周一（2日）公布2015年第四季“渣打香港中小企领先营商指数”调查，综合营商指数44.4，同比下降3.5，创三年来新低，所有分项指数亦全面下跌。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_hkja_chenwenmin_petition" target="bbc-mirror">港记协递交请愿信 称港大禁制令妨碍新闻自由</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>这款150座级以上中短程单通道窄体客机标准航程4075公里，增大航程5555公里。在市场上的主要竞争对手包括畅销的空客320系列和波音737系列。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_korea_japan_leader_meeting" target="bbc-mirror">朴槿惠与安倍会谈 “慰安妇”问题受关注</a>
 </h2>
