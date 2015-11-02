@@ -21,7 +21,7 @@
 </h2>
 <p>台湾媒体的报道说，国民党因为现任立法院长王金平不分区立法委员排名问题出现了裂痕，导致王金平对党中央有所不满。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_china_children" target="bbc-mirror">中国卫计委：两胎政策必须依法启动</a>
 </h2>
@@ -45,13 +45,13 @@
 </h2>
 <p>越南政府消息人士说，河内当局星期二（11月3日）将正式答复北京，决定是否邀请中国国家主席习近平在访问越南期间到国会发表讲话。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151102_press_review" target="bbc-mirror">英媒：新疆日报编辑批评北京反恐被开除</a>
 </h2>
 <p>新疆日报负责人赵新尉因“妄议中央”和新疆当局的重大工作方针被解职并接受立案审查。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_china_xinjiang_" target="bbc-mirror">妄议中央   新疆日报前总编辑赵新尉被双开</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>中共十八届五中全会已闭幕，但人们了解却非常有限。中国人中，唯有习近平有权做梦，但历史的大灾难或大进步，总是由领袖的梦想造成的。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151102_fooc_chinese_ivestment_djibouti" target="bbc-mirror">记者来鸿：中国投资催生非洲新加坡？</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>中国总理李克强1号（周日）在韩国首尔表示，要实现到2020年全面建成小康社会目标，需要中国未来五年经济年平均增长6.5%以上。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
