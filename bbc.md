@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151102_coc_qinjinping_properties" target="bbc-mirror">大家谈中国：财产公示与富翁官员</a>
+</h2>
+<p>官员财产公示制度应尽快推行。随着时间的推移，不仅那些持有非法或灰色资产的官员抵制公开，而且还有可能合法资产积累得越来越多的官员也反对公开。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_sinai_plane_crash" target="bbc-mirror">俄罗斯西奈坠机是“外部活动”导致</a>
 </h2>
 <p>俄罗斯航空公司科加雷姆说，可能是“外部活动”导致了飞机的坠毁。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>在尼泊尔经历两个月燃料危机之际，尼泊尔的官员说，他们第一次从中国进口石油。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_cr_cpc18-5_xi_dream" target="bbc-mirror">点评中国：中共五中全会与习近平的梦</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>有中国“私募一哥”之称的泽熙投资管理有限公司法定代表人、总经理徐翔涉嫌通过非法手段获取股市内幕信息，从事内幕交易、操纵股票交易价格，被警方调查。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_azerbaijan_election" target="bbc-mirror">阿塞拜疆反对党杯葛国会选举 执政党大胜</a>
-</h2>
-<p>执政党新阿塞拜疆党赢得国会125席中至少70席。反对党杯葛此次国会选举，指责政府关押反政府人士。。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
