@@ -77,7 +77,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gy9t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“艺术像做爱，很难定义”</a>
 </h2>
