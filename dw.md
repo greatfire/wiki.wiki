@@ -390,7 +390,7 @@ Metrojet航空公司编号KGL9268的A321机型客机上周六从埃及度假胜�
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gy8Z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新疆日报原党委书记“妄议中央”被开除党籍</a>
 </h2>
