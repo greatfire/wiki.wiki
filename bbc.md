@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151102_video_explainer_one_child_policy" target="bbc-mirror">从“1”到“2”：视频解读中国计划生育政策</a>
+</h2>
+<p>80秒内动漫视频解读中国独生子女政策的变迁。这一政策改变了几代人的命运和生活，如今中国全面放开二孩政策。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151102_fooc_chinese_ivestment_djibouti" target="bbc-mirror">记者来鸿：中国投资催生非洲新加坡？</a>
 </h2>
 <p>得天独厚的地理位置，赋予她丰富的文化、重要的战略地位和显著的商贸优势。凭借中国大笔投资，吉布提决心成为东非新加坡！</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151101_china_stock_crime" target="bbc-mirror">上海破特大操纵期货案 涉逾百亿人民币</a>
 </h2>
 <p>上海警方破获特大操纵期货案件，涉及交易金额超过113亿元人民币。案件正在进一步侦办。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_japan_china_summit" target="bbc-mirror">中日首脑首尔会谈 两国关系官冷民热</a>
-</h2>
-<p>日本首相安倍晋三在首尔与中国总理李克强举行了双边会谈，达成了基于战略互惠关系，继续推动两国改善关系的共识。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
