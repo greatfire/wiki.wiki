@@ -17,17 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151102_fooc_chinese_ivestment_djibouti" target="bbc-mirror">记者来鸿：中国投资催生非洲新加坡？</a>
+</h2>
+<p>得天独厚的地理位置，赋予她丰富的文化、重要的战略地位和显著的商贸优势。凭借中国大笔投资，吉布提决心成为东非新加坡！</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_hongkong_hkpc_sme_index" target="bbc-mirror">香港中小企业主指数创三年来新低</a>
 </h2>
 <p>香港生产力促进局周一（2日）公布2015年第四季“渣打香港中小企领先营商指数”调查，综合营商指数44.4，同比下降3.5，创三年来新低，所有分项指数亦全面下跌。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_hongkong_hkpc_sme_index" target="bbc-mirror">香港中小企业指数创三年来新低</a>
 </h2>
 <p>香港生产力促进局周一（2日）公布2015年第四季“渣打香港中小企领先营商指数”调查，综合营商指数44.4，同比下降3.5，创三年来新低，所有分项指数亦全面下跌。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_hkja_chenwenmin_petition" target="bbc-mirror">港记协递交请愿信 称港大禁制令妨碍新闻自由</a>
 </h2>
@@ -39,7 +45,7 @@
 </h2>
 <p>这款150座级以上中短程单通道窄体客机标准航程4075公里，增大航程5555公里。在市场上的主要竞争对手包括畅销的空客320系列和波音737系列。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_korea_japan_leader_meeting" target="bbc-mirror">朴槿惠与安倍会谈 “慰安妇”问题受关注</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_japan_china_summit" target="bbc-mirror">中日首脑首尔会谈 两国关系官冷民热</a>
 </h2>
 <p>日本首相安倍晋三在首尔与中国总理李克强举行了双边会谈，达成了基于战略互惠关系，继续推动两国改善关系的共识。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151101_china_law_revised" target="bbc-mirror">中国实施刑法修正案 九种行为入罪</a>
-</h2>
-<p>中国从周日（11月1日）开始实施《刑法修正案（九）》，增加了造谣、替考、医闹、袭警等九种行为入罪的规定。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
