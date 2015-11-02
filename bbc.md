@@ -21,7 +21,7 @@
 </h2>
 <p>80秒内动漫视频解读中国独生子女政策的变迁。这一政策改变了几代人的命运和生活，如今中国全面放开二孩政策。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151102_fooc_chinese_ivestment_djibouti" target="bbc-mirror">记者来鸿：中国投资催生非洲新加坡？</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>哈里斯访问中国正值中美双方因为南海局势而出现紧张之际，据称双方将“坦诚探讨和管理分歧”。美国日前派出拉森号驱逐舰在中国声称拥有主权的岛礁12海里内巡航，引发中方强烈不满</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_france_hollande_visit_china" target="bbc-mirror">法总统奥朗德开始对中国进行国事访问</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>有中国“私募一哥”之称的泽熙投资管理有限公司法定代表人、总经理徐翔涉嫌通过非法手段获取股市内幕信息，从事内幕交易、操纵股票交易价格，被警方调查。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_azerbaijan_election" target="bbc-mirror">阿塞拜疆反对党杯葛国会选举 执政党大胜</a>
 </h2>
