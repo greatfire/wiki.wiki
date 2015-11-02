@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_america_navy_commander_visit_beijing" target="bbc-mirror">美国太平洋司令哈里斯访京“探讨分歧”</a>
+</h2>
+<p>哈里斯访问中国正值中美双方因为南海局势而出现紧张之际，据称双方将“坦诚探讨和管理分歧”。美国日前派出拉森号驱逐舰在中国声称拥有主权的岛礁12海里内巡航，引发中方强烈不满</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_france_hollande_visit_china" target="bbc-mirror">法总统奥朗德开始对中国进行国事访问</a>
 </h2>
 <p>法国总统奥朗德周一抵达中国，进行两天国事访问，主要议题包括，争取中国在月底的联合国气候变化大会上表态支持减缓气候变迁方案。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151101_zhulilun_taiwan_campaign" target="bbc-mirror">台国民党参选人朱立伦脸书公布竞选口号</a>
 </h2>
 <p>朱立伦在其脸书上宣布，他的竞选口号是“ONE Taiwan 台湾就是力量”。他强调，“团结就是力量，行动就是力量，台湾就是力量！”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_russia_egypt_deny_terrorist_attack" target="bbc-mirror">俄埃政府均否认恐怖袭击 空难原因众说纷纭</a>
-</h2>
-<p>相关调查正在展开。但目前各方对于空难的原因众说纷纭。埃及总理伊斯梅尔表示，最有可能导致此次空难的是技术失误，而非来自伊斯兰国（IS）势力的恐怖袭击。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
