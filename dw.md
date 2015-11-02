@@ -84,7 +84,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GyNK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德申办世界杯丑闻延烧 “25万美元从天而降”</a>
 </h2>
@@ -116,7 +116,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gy4n?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥朗德会晤习近平 气候政策获北京支持</a>
 </h2>
@@ -278,7 +278,7 @@ Metrojet航空公司编号KGL9268的A321机型客机上周六从埃及度假胜�
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GyB2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">李克强首尔会安倍 吁日本正视和反省历史</a>
 </h2>
@@ -423,7 +423,7 @@ Metrojet航空公司编号KGL9268的A321机型客机上周六从埃及度假胜�
 新疆自治区纪委认为，赵国明"身为党的领导干部，理想信念丧失，严重违反党的纪律，且党的十八大后仍不收敛、不收手，性质恶劣、情节特别严重"。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gy8Z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《新疆日报》原党委书记“妄议中央”被开除党籍</a>
 </h2>
@@ -456,7 +456,7 @@ Metrojet航空公司编号KGL9268的A321机型客机上周六从埃及度假胜�
 新疆自治区纪委认为，赵国明"身为党的领导干部，理想信念丧失，严重违反党的纪律，且党的十八大后仍不收敛、不收手，性质恶劣、情节特别严重"。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gxxj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民危机：联盟党努力展现团结</a>
 </h2>
