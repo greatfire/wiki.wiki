@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_china_gdp_six_point_five" target="bbc-mirror">李克强定调中国“十三五”经济增速：6.5%以上</a>
+</h2>
+<p>中国总理李克强1号（周日）在韩国首尔表示，要实现到2020年全面建成小康社会目标，需要中国未来五年经济年平均增长6.5%以上。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151102_china_security_scandal_investigation_xuxiang" target="bbc-mirror">涉内幕交易  中国私募大佬徐翔接受警方调查</a>
 </h2>
 <p>有中国“私募一哥”之称的泽熙投资管理有限公司法定代表人、总经理徐翔涉嫌通过非法手段获取股市内幕信息，从事内幕交易、操纵股票交易价格，被警方调查。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_turkey_election" target="bbc-mirror">安全问题主导土耳其新一轮大选</a>
 </h2>
 <p>土耳其周日开始了5个月来的第二次议会大选投票。上一次大选结束后，组成联合政府的尝试最终宣告失败，执政党没能赢得单独执政地位。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_russia_plane_crash_alter_routes" target="bbc-mirror">俄罗斯客机空难：多家公司宣布绕飞西奈半岛</a>
-</h2>
-<p>汉莎航空、法国航空、阿联酋航空宣布，在俄罗斯客机于埃及西奈半岛坠机原因未查明前，将改变航线绕过该区。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
