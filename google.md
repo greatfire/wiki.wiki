@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://www.guge.date/imghp"
+                <!-- <td><a href="http://www.scholarnet.cn/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.guge.date/imghp">https://www.guge.date/imghp</a></li>
+<li><a href="http://www.guge.link/imghp">http://www.guge.link/imghp</a></li>
     <li><a href="http://m.search.aol.com/">http://m.search.aol.com/</a></li>
-    <li><a href="http://www.google52.com/scholar.html">http://www.google52.com/scholar.html</a></li>
-    <li><a href="http://gg.cytbj.com/scholar/">http://gg.cytbj.com/scholar/</a></li>
-    <li><a href="http://whatsoo.com/">http://whatsoo.com/</a></li>
+    <li><a href="https://www.tulingss.com/">https://www.tulingss.com/</a></li>
+    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
+    <li><a href="http://www.wanzi163.com/">http://www.wanzi163.com/</a></li>
     </ul>
