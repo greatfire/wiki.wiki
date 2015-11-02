@@ -21,7 +21,7 @@
 </h2>
 <p>俄罗斯航空公司科加雷姆说，可能是“外部活动”导致了飞机的坠毁。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_china_xinjiang_" target="bbc-mirror">妄议中央   新疆日报前总编辑赵新尉被双开</a>
 </h2>
