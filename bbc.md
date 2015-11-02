@@ -21,7 +21,7 @@
 </h2>
 <p>俄罗斯航空公司科加雷姆说，可能是“外部活动”导致了飞机的坠毁。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_xi_jinping_vietnam" target="bbc-mirror">越南将决定是否邀请习近平在国会发表演讲</a>
 </h2>
