@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/11/151102_science_pet_dogs" target="bbc-mirror">研究：养宠物狗可能减少儿童患哮喘几率</a>
+</h2>
+<p>瑞典最新研究发现，家里养宠物狗的孩子不易患上哮喘病。这项调查认同宠物能激发人体免疫力和抗过敏能力的说法。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_us_china_sea_petrol" target="bbc-mirror">美军称拟每季两次派舰巡航南海人工岛礁</a>
 </h2>
 <p>美国一位国防官员表示，美海军将每季度两次派遣军舰进入南中国海人造岛礁12海里范围内开展巡航，使其成为例行做法。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>作为第24部詹姆斯-邦德系列最新电影《007恶魔四伏》几乎在目前每一个发行这部影片的市场都创下了史上票房的最高纪录。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151102_vid_myanmar_kham" target="bbc-mirror">视频：准备按照长辈指示投票的缅甸选民</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>在尼泊尔经历两个月燃料危机之际，尼泊尔的官员说，他们第一次从中国进口石油。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_cr_cpc18-5_xi_dream" target="bbc-mirror">点评中国：中共五中全会与习近平的梦</a>
-</h2>
-<p>中共十八届五中全会已闭幕，但人们了解却非常有限。中国人中，唯有习近平有权做梦，但历史的大灾难或大进步，总是由领袖的梦想造成的。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
