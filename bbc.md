@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_korea_japan_leader_meeting" target="bbc-mirror">朴槿惠与安倍会谈 “慰安妇”问题受关注</a>
+</h2>
+<p>这是两人在上台后的首次个别会谈。上次韩日领袖峰会是在2012年5月，当时的李明博总统与野田佳彦首相曾展开对话，与本次时隔3年5个月。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_america_navy_commander_visit_beijing" target="bbc-mirror">美国太平洋司令哈里斯访京“探讨分歧”</a>
 </h2>
 <p>哈里斯访问中国正值中美双方因为南海局势而出现紧张之际，据称双方将“坦诚探讨和管理分歧”。美国日前派出拉森号驱逐舰在中国声称拥有主权的岛礁12海里内巡航，引发中方强烈不满</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_china_japan_korea_leader_meeting_resume" target="bbc-mirror">中日韩三国领导人在首尔再度会谈</a>
 </h2>
 <p>除了三方会议受人关注外，中日韩三国领导人双边会谈也因人注意。据日本共同社报道，日本首相安倍晋三将在周日下午与中国国务院总理李克强举行会谈。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151101_zhulilun_taiwan_campaign" target="bbc-mirror">台国民党参选人朱立伦脸书公布竞选口号</a>
-</h2>
-<p>朱立伦在其脸书上宣布，他的竞选口号是“ONE Taiwan 台湾就是力量”。他强调，“团结就是力量，行动就是力量，台湾就是力量！”</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
