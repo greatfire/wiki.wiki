@@ -45,7 +45,7 @@
 </h2>
 <p>执政党新阿塞拜疆党赢得国会125席中至少70席。反对党杯葛此次国会选举，指责政府关押反政府人士。。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_missing_ship_found" target="bbc-mirror">美国海军据信找到一个月前失踪货轮残骸</a>
 </h2>
