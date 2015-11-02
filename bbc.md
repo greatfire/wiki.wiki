@@ -27,19 +27,19 @@
 </h2>
 <p>美国一位国防官员表示，美海军将每季度两次派遣军舰进入南中国海人造岛礁12海里范围内开展巡航，使其成为例行做法。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_us_china_sea_petrol" target="bbc-mirror">美军称将每季两次派舰巡航南海人工岛礁</a>
 </h2>
 <p>美国一位国防官员表示，美海军将在每季度两次派遣军舰进入南中国海人造岛礁12海里范围内开展巡航，使其成为例行做法。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_world_migrants_record" target="bbc-mirror">联合国：10月跨越地中海抵欧移民破纪录</a>
 </h2>
 <p>联合国的数字显示，经海路抵达欧洲的移民和难民总数在10月份创下纪录，达到218394名，几乎相当于去年一年抵达欧洲的移民的总人数。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151102_uk_fog_weather" target="bbc-mirror">英国大雾弥漫影响交通 逾百航班被取消</a>
 </h2>
