@@ -17,9 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_australia_drops_knighthood" target="bbc-mirror">澳大利亚放弃使用骑士和女男爵荣誉头衔</a>
+</h2>
+<p>澳大利亚总理特恩布尔说，澳大利亚将不再授予骑士和女男爵荣誉头衔。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_dongfeng_motor_corruption" target="bbc-mirror">东风汽车集团高管朱福寿接受腐败调查</a>
+</h2>
+<p>中国正在调查东风汽车公司涉嫌腐败的第二号负责高管朱福寿，他成为中国第二大汽车制造商被调查的最高级管理人员。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_taiwan_mp_kmt" target="bbc-mirror">台湾大选：国民党内部因王金平出现裂痕</a>
 </h2>
 <p>台湾媒体的报道说，国民党因为现任立法院长王金平不分区立法委员排名问题出现了裂痕，导致王金平对党中央有所不满。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151102_vid_myanmar" target="bbc-mirror">视频：全国民主联盟支持者谈缅甸大选</a>
+</h2>
+<p>缅甸将在11月8日举行大选，这也是25年来缅甸首次举行公开大选。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -118,24 +136,6 @@
 <p>这是两人在上台后的首次个别会谈。上次韩日领袖峰会是在2012年5月，当时的李明博总统与野田佳彦首相曾展开对话，与本次时隔3年5个月。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_america_navy_commander_visit_beijing" target="bbc-mirror">美国太平洋司令哈里斯访京“探讨分歧”</a>
-</h2>
-<p>哈里斯访问中国正值中美双方因为南海局势而出现紧张之际，据称双方将“坦诚探讨和管理分歧”。美国日前派出拉森号驱逐舰在中国声称拥有主权的岛礁12海里内巡航，引发中方强烈不满</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_france_hollande_visit_china" target="bbc-mirror">法总统奥朗德开始对中国进行国事访问</a>
-</h2>
-<p>法国总统奥朗德周一抵达中国，进行两天国事访问，主要议题包括，争取中国在月底的联合国气候变化大会上表态支持减缓气候变迁方案。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_china_gdp_six_point_five" target="bbc-mirror">李克强定调中国“十三五”经济增速：6.5%以上</a>
-</h2>
-<p>中国总理李克强1号（周日）在韩国首尔表示，要实现到2020年全面建成小康社会目标，需要中国未来五年经济年平均增长6.5%以上。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
