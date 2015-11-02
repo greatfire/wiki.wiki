@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_sinai_plane_crash" target="bbc-mirror">俄罗斯西奈坠机是“外部活动”导致</a>
+</h2>
+<p>俄罗斯航空公司科加雷姆说，可能是“外部活动”导致了飞机的坠毁。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_china_xinjiang_" target="bbc-mirror">妄议中央   新疆日报前总编辑赵新尉被双开</a>
+</h2>
+<p>新疆日报前党委书记、总编辑、副社长赵新尉因“严重违反政治纪律和政治规矩，妄议中央”被开除党籍和开除公职，移送中国司法机关依法处理。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151102_c919_made_in_china_rate" target="bbc-mirror">新闻焦点：中国C919客机是国产货吗？</a>
 </h2>
 <p>中国媒体报道，由中国自主研制的首款大型干线客机C919客机周一（2日）正式下线，中央电视台还首次公开了这架客机的外貌。</p>
@@ -63,7 +75,7 @@
 </h2>
 <p>香港记者协会等7个团体周一（2日）向港大提交请愿信，要求香港大学撤回禁止商业电台及任何人士发布会议录音、文件及内容的禁制令。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151102_china_big_airplane" target="bbc-mirror">中国造首款干线客机计划2016年实现首飞</a>
 </h2>
@@ -87,7 +99,7 @@
 </h2>
 <p>法国总统奥朗德周一抵达中国，进行两天国事访问，主要议题包括，争取中国在月底的联合国气候变化大会上表态支持减缓气候变迁方案。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_china_gdp_six_point_five" target="bbc-mirror">李克强定调中国“十三五”经济增速：6.5%以上</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_turkey_election_akp_victory" target="bbc-mirror">土耳其大选：执政党赢得议会多数席位</a>
 </h2>
 <p>土耳其执政党“正义与发展党”在议会选举中胜出，赢得六月大选中失去的单独执政地位。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_myanmar_elections_weifeng" target="bbc-mirror">昂山素季选前一周举行盛大竞选活动</a>
-</h2>
-<p>距离缅甸历史性的大选还剩一周，反对派领袖昂山素季和其所在的全国民主联盟（NLD）举行此次大选开始以来规模最大的竞选活动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_russia_airliner_kgl9268" target="bbc-mirror">俄国官员称在埃及失事航班发生空中解体</a>
-</h2>
-<p>俄罗斯州际航空委员会负责人索罗琴科说，星期六在埃及西奈半岛坠毁的俄罗斯科加雷姆航空公司KGL9268航班发生了空中解体。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
