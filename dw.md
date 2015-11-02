@@ -195,7 +195,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GyJG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸大选在即 数万人集会支持昂山素季</a>
 </h2>
@@ -340,7 +340,7 @@ Metrojet航空公司编号KGL9268的A321机型客机上周六从埃及度假胜�
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gy9t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“艺术像做爱，很难定义”</a>
 </h2>
@@ -550,7 +550,7 @@ Metrojet航空公司编号KGL9268的A321机型客机上周六从埃及度假胜�
 此外，由于增长放缓，该国的经济也面临压力。包括邻国叙利亚的战争也带来了巨大的阴影。目前已经有超过200万叙利亚人在土耳其避难。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GxtG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其大选：埃尔多安明显领先</a>
 </h2>
