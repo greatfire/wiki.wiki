@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://m.search.aol.com/"
+                <!-- <td><a href="http://www.gugebiao.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
-    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
-    <li><a href="http://m.wcuckoo.com/search/">http://m.wcuckoo.com/search/</a></li>
-    <li><a href="http://guge.pro/">http://guge.pro/</a></li>
-    <li><a href="http://www.258369.cn/">http://www.258369.cn/</a></li>
+<li><a href="http://www.wanzi163.com/">http://www.wanzi163.com/</a></li>
+    <li><a href="http://jiuweisoso.wallpai.com/">http://jiuweisoso.wallpai.com/</a></li>
+    <li><a href="http://www.wesou.org/">http://www.wesou.org/</a></li>
+    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
+    <li><a href="http://gg.cytbj.com/scholar/">http://gg.cytbj.com/scholar/</a></li>
     </ul>
