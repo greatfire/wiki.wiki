@@ -21,7 +21,7 @@
 </h2>
 <p>哈里斯访问中国正值中美双方因为南海局势而出现紧张之际，据称双方将“坦诚探讨和管理分歧”。美国日前派出拉森号驱逐舰在中国声称拥有主权的岛礁12海里内巡航，引发中方强烈不满</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_france_hollande_visit_china" target="bbc-mirror">法总统奥朗德开始对中国进行国事访问</a>
 </h2>
