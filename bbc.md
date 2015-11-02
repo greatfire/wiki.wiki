@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_us_china_sea_petrol" target="bbc-mirror">美军称拟每季两次派舰巡航南海人工岛礁</a>
+</h2>
+<p>美国一位国防官员表示，美海军将每季度两次派遣军舰进入南中国海人造岛礁12海里范围内开展巡航，使其成为例行做法。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_us_china_sea_petrol" target="bbc-mirror">美军称将每季两次派舰巡航南海人工岛礁</a>
 </h2>
 <p>美国一位国防官员表示，美海军将在每季度两次派遣军舰进入南中国海人造岛礁12海里范围内开展巡航，使其成为例行做法。</p>
@@ -111,13 +117,13 @@
 </h2>
 <p>中国媒体报道，由中国自主研制的首款大型干线客机C919客机周一（2日）正式下线，中央电视台还首次公开了这架客机的外貌。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151102_video_explainer_one_child_policy" target="bbc-mirror">从“1”到“2”：视频解读中国计划生育政策</a>
 </h2>
 <p>80秒内动漫视频解读中国独生子女政策的变迁。这一政策改变了几代人的命运和生活，如今中国全面放开二孩政策。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_nepal_china_fuel" target="bbc-mirror">中国首次向尼泊尔提供紧急燃料供应</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中共十八届五中全会已闭幕，但人们了解却非常有限。中国人中，唯有习近平有权做梦，但历史的大灾难或大进步，总是由领袖的梦想造成的。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151102_fooc_chinese_ivestment_djibouti" target="bbc-mirror">记者来鸿：中国投资催生非洲新加坡？</a>
-</h2>
-<p>得天独厚的地理位置，赋予她丰富的文化、重要的战略地位和显著的商贸优势。凭借中国大笔投资，吉布提决心成为东非新加坡！</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
