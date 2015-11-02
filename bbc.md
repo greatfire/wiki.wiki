@@ -75,7 +75,7 @@
 </h2>
 <p>缅甸将在11月8日举行大选，这也是25年来缅甸首次举行公开大选。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_china_children" target="bbc-mirror">中国卫计委：两胎政策必须依法启动</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>新疆日报前党委书记、总编辑、副社长赵新尉因“严重违反政治纪律和政治规矩，妄议中央”被开除党籍和开除公职，移送中国司法机关依法处理。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151102_c919_made_in_china_rate" target="bbc-mirror">新闻焦点：中国C919客机是国产货吗？</a>
 </h2>
