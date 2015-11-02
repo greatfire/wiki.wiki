@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_hongkong_hkpc_sme_index" target="bbc-mirror">香港中小企业主指数创三年来新低</a>
+</h2>
+<p>香港生产力促进局周一（2日）公布2015年第四季“渣打香港中小企领先营商指数”调查，综合营商指数44.4，同比下降3.5，创三年来新低，所有分项指数亦全面下跌。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_hkja_chenwenmin_petition" target="bbc-mirror">港记协递交请愿信 称港大禁制令妨碍新闻自由</a>
 </h2>
 <p>香港记者协会等7个团体周一（2日）向港大提交请愿信，要求香港大学撤回禁止商业电台及任何人士发布会议录音、文件及内容的禁制令。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>这款150座级以上中短程单通道窄体客机标准航程4075公里，增大航程5555公里。在市场上的主要竞争对手包括畅销的空客320系列和波音737系列。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_korea_japan_leader_meeting" target="bbc-mirror">朴槿惠与安倍会谈 “慰安妇”问题受关注</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_korea_china_japan_summit" target="bbc-mirror">首尔韩中日峰会结束 三国达成多项共识</a>
 </h2>
 <p>韩日中首脑会谈在首尔展开。三方达成协议，将加速韩日中FTA协商，并针对电子金融交易、能源与气候议题达成合作共识。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151101_us_china_carter_sea" target="bbc-mirror">卡特：南海周边多国欲与美加强安保合作</a>
-</h2>
-<p>美国国防部长卡特在前往韩国途中向媒体表示，南海主权争议使得该地区国家提高对美国维安部署的要求。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
