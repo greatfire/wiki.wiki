@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_xi_jinping_vietnam" target="bbc-mirror">越南将决定是否邀请习近平在国会发表演讲</a>
+</h2>
+<p>越南政府消息人士说，河内当局星期二（11月3日）将正式答复北京，决定是否邀请中国国家主席习近平在访问越南期间到国会发表讲话。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_china_xinjiang_" target="bbc-mirror">妄议中央   新疆日报前总编辑赵新尉被双开</a>
 </h2>
 <p>新疆日报前党委书记、总编辑、副社长赵新尉因“严重违反政治纪律和政治规矩，妄议中央”被开除党籍和开除公职，移送中国司法机关依法处理。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151101_uk_guantanamo_us_apology" target="bbc-mirror">关塔那摩最后一名英国居民要求美国道歉</a>
 </h2>
 <p>律师告诉BBC，曾被美军囚禁于关塔那摩基地、日前获释的最后一名英国居民将要求美国道歉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_turkey_election_akp_victory" target="bbc-mirror">土耳其大选：执政党赢得议会多数席位</a>
-</h2>
-<p>土耳其执政党“正义与发展党”在议会选举中胜出，赢得六月大选中失去的单独执政地位。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
