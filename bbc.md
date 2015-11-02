@@ -51,7 +51,7 @@
 </h2>
 <p>前东德高官沙博夫斯基在柏林逝世，享年86岁。当年，他“意外”宣布东德人恢复出行自由，引发随后的柏林墙被推倒。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151101_pic_russia_crash_mourning" target="bbc-mirror">图辑：俄罗斯沉痛哀悼空难遇难者</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>上海警方破获特大操纵期货案件，涉及交易金额超过113亿元人民币。案件正在进一步侦办。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_japan_china_summit" target="bbc-mirror">中日首脑首尔会谈 两国关系官冷民热</a>
 </h2>
