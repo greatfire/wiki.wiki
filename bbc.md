@@ -75,7 +75,7 @@
 </h2>
 <p>台湾媒体的报道说，国民党因为现任立法院长王金平不分区立法委员排名问题出现了裂痕，导致王金平对党中央有所不满。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151102_vid_myanmar" target="bbc-mirror">视频：全国民主联盟支持者谈缅甸大选</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>中国卫计委表示，全面落实两胎政策必须在《人口与计划生育法》相关条款经全国人大常委会修订后，才会正式实施。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151102_coc_qinjinping_properties" target="bbc-mirror">大家谈中国：财产公示与富翁官员</a>
 </h2>
@@ -123,13 +123,13 @@
 </h2>
 <p>中国媒体报道，由中国自主研制的首款大型干线客机C919客机周一（2日）正式下线，中央电视台还首次公开了这架客机的外貌。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151102_video_explainer_one_child_policy" target="bbc-mirror">从“1”到“2”：视频解读中国计划生育政策</a>
 </h2>
 <p>80秒内动漫视频解读中国独生子女政策的变迁。这一政策改变了几代人的命运和生活，如今中国全面放开二孩政策。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_nepal_china_fuel" target="bbc-mirror">中国首次向尼泊尔提供紧急燃料供应</a>
 </h2>
