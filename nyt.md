@@ -98,7 +98,7 @@
 </h2>
 <p>女性成为如今美国“银发离婚”潮的主因。女性不断提升的社会地位、更高的情感需求及经济独立，让她们无惧走出婚姻，寻求更好的人生。（中文网欢迎读者试译本文。）                Jessica Kourkounis for The New York Times                Hilary Stephens在结束了28年的婚姻生活后，重新开始骑马。                摘要：据统计，美国的“银发离婚”比十几年增加了至少2倍。女性社会地位的不断提升是引发离婚潮的重要原因。女性更高的情感需求，经济上的独立，让她们无惧走出婚姻，去寻求新的人生。HILARY STEPHE...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/inyt-monthly/20151030/c30binladen5/" target="nyt-mirror">拉登死亡之谜（五）：巴基斯坦扮演了什么角色</a>
 </h2>

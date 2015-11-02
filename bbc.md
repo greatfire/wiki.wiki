@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151102_china_big_airplane" target="bbc-mirror">中国造首款干线客机计划2016年实现首飞</a>
+</h2>
+<p>这款150座级以上中短程单通道窄体客机标准航程4075公里，增大航程5555公里。在市场上的主要竞争对手包括畅销的空客320系列和波音737系列。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_korea_japan_leader_meeting" target="bbc-mirror">朴槿惠与安倍会谈 “慰安妇”问题受关注</a>
 </h2>
 <p>这是两人在上台后的首次个别会谈。上次韩日领袖峰会是在2012年5月，当时的李明博总统与野田佳彦首相曾展开对话，与本次时隔3年5个月。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_uk_bahrain_base" target="bbc-mirror">重返中东 英国在巴林兴建永久军事基地</a>
 </h2>
 <p>英国在中东国家巴林米纳萨尔曼港的军事基地已经开土动工，这是自1971年以来英国在中东兴建的第一个永久军事基地。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_china_japan_korea_leader_meeting_resume" target="bbc-mirror">中日韩三国领导人在首尔再度会谈</a>
-</h2>
-<p>除了三方会议受人关注外，中日韩三国领导人双边会谈也因人注意。据日本共同社报道，日本首相安倍晋三将在周日下午与中国国务院总理李克强举行会谈。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
