@@ -52,7 +52,7 @@
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GyPp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">十月抵欧难民数创新高</a>
 </h2>
@@ -89,7 +89,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GyNK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德申办世界杯丑闻延烧 “25万元从天而降”</a>
 </h2>
@@ -285,7 +285,7 @@ rechts
 但有批评者指出，在9成国民为佛教徒的缅甸，穆斯林在选举中受到歧视。只有11名穆斯林获准成为候选人。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GyHF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄失事客机公司称“外部因素”导致空难</a>
 </h2>
@@ -545,7 +545,7 @@ Metrojet航空公司编号KGL9268的A321机型客机上周六从埃及度假胜�
 中国国家主席习近平预计将参加11月30日在法国举行的气候峰会开幕式。包括美国总统奥巴马在内的许多位国家领导人将与会。会议将持续至12月11日。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GxtG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其大选：执政党胜选获绝对多数</a>
 </h2>
