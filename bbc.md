@@ -39,7 +39,7 @@
 </h2>
 <p>受到浓雾笼罩影响，英国多个机场被迫取消航班，当局提醒旅客先和航空公司确定班机是否起飞再前往机场。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151102_uk_bond_box_record" target="bbc-mirror">《007恶魔四伏》破票房纪录超哈利波特</a>
 </h2>
