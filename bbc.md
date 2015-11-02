@@ -17,9 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151102_c919_made_in_china_rate" target="bbc-mirror">新闻焦点：中国C919客机是国产货吗？</a>
+</h2>
+<p>中国媒体报道，由中国自主研制的首款大型干线客机C919客机周一（2日）正式下线，中央电视台还首次公开了这架客机的外貌。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151102_video_explainer_one_child_policy" target="bbc-mirror">从“1”到“2”：视频解读中国计划生育政策</a>
 </h2>
 <p>80秒内动漫视频解读中国独生子女政策的变迁。这一政策改变了几代人的命运和生活，如今中国全面放开二孩政策。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_nepal_china_fuel" target="bbc-mirror">中国首次向尼泊尔提供紧急燃料供应</a>
+</h2>
+<p>在尼泊尔经历两个月燃料危机之际，尼泊尔的官员说，他们第一次从中国进口石油。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_cr_cpc18-5_xi_dream" target="bbc-mirror">点评中国：中共五中全会与习近平的梦</a>
+</h2>
+<p>中共十八届五中全会已闭幕，但人们了解却非常有限。中国人中，唯有习近平有权做梦，但历史的大灾难或大进步，总是由领袖的梦想造成的。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_russia_airliner_kgl9268" target="bbc-mirror">俄国官员称在埃及失事航班发生空中解体</a>
 </h2>
 <p>俄罗斯州际航空委员会负责人索罗琴科说，星期六在埃及西奈半岛坠毁的俄罗斯科加雷姆航空公司KGL9268航班发生了空中解体。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_schabowski_death" target="bbc-mirror">“意外推倒”柏林墙功臣沙博夫斯基逝世</a>
-</h2>
-<p>前东德高官沙博夫斯基在柏林逝世，享年86岁。当年，他“意外”宣布东德人恢复出行自由，引发随后的柏林墙被推倒。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151101_pic_russia_crash_mourning" target="bbc-mirror">图辑：俄罗斯沉痛哀悼空难遇难者</a>
-</h2>
-<p>俄罗斯周日（11月1日）举国哀悼周六在埃及失事的客机乘客。机上224人全部罹难，其中包括17名儿童。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151101_china_stock_crime" target="bbc-mirror">上海破特大操纵期货案 涉逾百亿人民币</a>
-</h2>
-<p>上海警方破获特大操纵期货案件，涉及交易金额超过113亿元人民币。案件正在进一步侦办。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
