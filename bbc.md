@@ -27,7 +27,7 @@
 </h2>
 <p>中国总理李克强1号（周日）在韩国首尔表示，要实现到2020年全面建成小康社会目标，需要中国未来五年经济年平均增长6.5%以上。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151102_china_security_scandal_investigation_xuxiang" target="bbc-mirror">涉内幕交易  中国私募大佬徐翔接受警方调查</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>距离缅甸历史性的大选还剩一周，反对派领袖昂山素季和其所在的全国民主联盟（NLD）举行此次大选开始以来规模最大的竞选活动。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_russia_airliner_kgl9268" target="bbc-mirror">俄国官员称在埃及失事航班发生空中解体</a>
 </h2>
