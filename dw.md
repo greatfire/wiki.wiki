@@ -34,7 +34,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GyuW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国将交还澳门贪污官员非法资产</a>
 </h2>
@@ -431,7 +431,7 @@ EPA最新针对大众汽车的指责涉及2014年以来在美国市场售出的�
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GyZm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯失事飞机疑团重重</a>
 </h2>
