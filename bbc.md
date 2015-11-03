@@ -21,13 +21,13 @@
 </h2>
 <p>《清朝的北京：托马斯·查尔德摄影展》11月10日至15日在伦敦华埠举行。 一批珍贵老照片，展现1870、80年代的北京。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_hongkong_hku_injunction_leung_response" target="bbc-mirror">梁振英：外泄港大校委会录音不道德</a>
 </h2>
 <p>香港大学上周五就商业电台及其他人士发放校委会会议录音申请禁制令，香港行政长官梁振英周二发表回应指，禁制令无碍新闻自由，公布录音不道德及违反社会行事规则。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151103_fooc_canada_trudeau" target="bbc-mirror">记者来鸿：高颜值官二代能当好总理吗？</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>《塔洛》是藏族导演万玛才旦的第五部藏语电影，改编自他自己的同名短篇小说，入围了包括威尼斯电影节，釜山电影节，亚太电影节，台湾金马奖在内的各大国际电影节重要提名。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_france_china_joint_statement_climate_change" target="bbc-mirror">奥朗德“闪电”访华商定气候变化长期协商机制</a>
 </h2>
