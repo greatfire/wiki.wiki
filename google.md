@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://g.eeload.com/imghp"
+                <!-- <td><a href="http://www.258369.cn/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
-    <li><a href="http://guge.pro/">http://guge.pro/</a></li>
-    <li><a href="http://scholar.searcher.top/">http://scholar.searcher.top/</a></li>
-    <li><a href="http://www.guge.link/imghp">http://www.guge.link/imghp</a></li>
-    <li><a href="http://www.258369.cn/">http://www.258369.cn/</a></li>
+<li><a href="https://www.ppx.pw/imghp">https://www.ppx.pw/imghp</a></li>
+    <li><a href="http://whatsoo.com/">http://whatsoo.com/</a></li>
+    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
+    <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
+    <li><a href="http://hisbig.com/imghp">http://hisbig.com/imghp</a></li>
     </ul>
