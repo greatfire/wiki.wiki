@@ -21,7 +21,7 @@
 </h2>
 <p>中国全国人大常委会执法检查组提交的《中华人民共和国消费者权益保护法》实施情况报告指出，中国网上售卖的货品中，逾四成是假货或品质低劣。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_china_corruption" target="bbc-mirror">新疆公安副军职干部涉严重违纪被“双开”</a>
 </h2>
