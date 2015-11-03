@@ -75,7 +75,7 @@
 </h2>
 <p>泰国一名网友的视频显示，有一道蓝色亮光划过天际。据信这是一颗超大的流星。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_fifa_gfb_search" target="bbc-mirror">德国足协陷漏税门 总部遭突击搜查</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>在台湾的中国国民党宣布，该党主席兼总统参选人朱立伦将于11月10日至16日赴美访问。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_us_china_harris_patrol" target="bbc-mirror">哈里斯：南海巡航常态化无需大惊小怪</a>
 </h2>
