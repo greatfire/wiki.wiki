@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_taiwan_reaction" target="bbc-mirror">海峡两岸领导人将首次会晤引起各方反应</a>
+</h2>
+<p>中国国家主席习近平周六将与台湾总统马英九在新加坡进行历史性会面，台湾的主要反对党民进党，中国大陆方面和美国都作出了初步反应。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_us_russia_syria_testing" target="bbc-mirror">美俄派战机叙利亚上空进行通讯测试</a>
 </h2>
 <p>美国国防部表示，美俄双方根据上月达成的安全协议，各自派出一架战机在叙利亚中南部上空进行通讯测试，历时3分钟。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>泰国一名网友的视频显示，有一道蓝色亮光划过天际。据信这是一颗超大的流星。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_fifa_gfb_search" target="bbc-mirror">德国足协陷漏税门 总部遭突击搜查</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/11/151103_hkreview_shopping_paradise" target="bbc-mirror">香港观察：日暮香江何处去  “购物天堂”使人愁</a>
 </h2>
 <p>内地游客到香港旅游，被强迫购物，命丧黄泉；让人感到，日暮香江何处去，“购物天堂”使人愁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151103_pic_rare_peking_child" target="bbc-mirror">图辑：珍贵老照片--晚清的北京</a>
-</h2>
-<p>《清朝的北京：托马斯·查尔德摄影展》11月10日至15日在伦敦华埠举行。 一批珍贵老照片，展现1870、80年代的北京。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
