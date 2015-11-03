@@ -21,7 +21,7 @@
 </h2>
 <p>内地游客到香港旅游，被强迫购物，命丧黄泉；让人感到，日暮香江何处去，“购物天堂”使人愁。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151103_pic_rare_peking_child" target="bbc-mirror">图辑：珍贵老照片--晚清的北京</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>在中共十八大以来调查的省部级官员中，李崇禧是立案调查时间和判决时间最长的官员之一。有媒体报道称他卷入了前中共领导人周永康的“朋友圈”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_north_korea_china_relations_mao_kim" target="bbc-mirror">沈志华：毛泽东把朝鲜惯坏了</a>
 </h2>
