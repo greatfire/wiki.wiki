@@ -81,13 +81,13 @@
 </h2>
 <p>美国一位国防官员表示，美海军将每季度两次派遣军舰进入南中国海人造岛礁12海里范围内开展巡航，使其成为例行做法。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_us_china_sea_petrol" target="bbc-mirror">美军称将每季两次派舰巡航南海人工岛礁</a>
 </h2>
 <p>美国一位国防官员表示，美海军将在每季度两次派遣军舰进入南中国海人造岛礁12海里范围内开展巡航，使其成为例行做法。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_world_migrants_record" target="bbc-mirror">联合国：10月跨越地中海抵欧移民破纪录</a>
 </h2>
