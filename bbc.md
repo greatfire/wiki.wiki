@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_taiwan_china_ma_xi" target="bbc-mirror">“习马会”11月7日在新加坡登场</a>
+</h2>
+<p>台湾总统府发言人陈以信向BBC中文网证实，马英九总统将于11月7日前往新加坡，与中国国家主席习近平会面，就两岸议题交换意见。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_us_china_military" target="bbc-mirror">范长龙北京会晤哈里森讨论中美南海纠纷</a>
 </h2>
 <p>中国中央军委副主席范长龙星期二（11月3日）在北京会见了到访的美国太平洋总部司令哈里斯，双方就南海争执举行了会谈。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>继国际足联接连爆贿金丑闻之后，德国足协也陷税务丑闻，总部办公室遭警方突击搜查。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_china_five_year_plan_wang" target="bbc-mirror">“遵守自定法律是法治政府的最低标准”</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_north_korea_china_relations_mao_kim" target="bbc-mirror">沈志华：中朝应发展正常关系，不再给朝鲜幻想</a>
-</h2>
-<p>华东师范大学终身教授兼国际冷战史中心主任沈志华最近完成了新书《最后的“天朝”——毛泽东、金日成与中朝关系》，有待出版。这位在华盛顿接受了BBC中文网专访。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_north_korea_china_relations_mao_kim" target="bbc-mirror">沈志华：中朝应发展正常关系，不再给朝幻想</a>
 </h2>
 <p>华东师范大学终身教授兼国际冷战史中心主任沈志华最近完成了新书《最后的“天朝”——毛泽东、金日成与中朝关系》，有待出版。这位在华盛顿接受了BBC中文网专访。</p>
 <p>
