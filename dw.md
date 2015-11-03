@@ -145,7 +145,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GyPp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">十月抵欧难民数创新高</a>
 </h2>
@@ -182,7 +182,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GyNK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德申办世界杯丑闻延烧 “25万元从天而降”</a>
 </h2>
