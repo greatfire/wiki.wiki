@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_north_korea_china_relations_mao_kim" target="bbc-mirror">沈志华：中朝应发展正常关系，不再给朝鲜幻想</a>
+</h2>
+<p>华东师范大学终身教授兼国际冷战史中心主任沈志华最近完成了新书《最后的“天朝”——毛泽东、金日成与中朝关系》，有待出版。这位在华盛顿接受了BBC中文网专访。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151103_vid_pema_tseden_tibetan_director" target="bbc-mirror">视频：万玛才旦与藏语电影《塔洛》</a>
+</h2>
+<p>《塔洛》是藏族导演万玛才旦的第五部藏语电影，改编自他自己的同名短篇小说，入围了包括威尼斯电影节，釜山电影节，亚太电影节，台湾金马奖在内的各大国际电影节重要提名。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_france_china_joint_statement_climate_change" target="bbc-mirror">奥朗德“闪电”访华商定气候变化长期协商机制</a>
 </h2>
 <p>中国是全球最大的温室气体排放国，法国将在本月底主办巴黎气候大会，中国的支持对大会达成实质性协议至关重要。</p>
@@ -33,13 +45,13 @@
 </h2>
 <p>中共中央纪委监察部发布消息说，中国公安部纪委监察局对包括4名副军职在内的22名公安现役干部严重违纪问题进行了立案审查。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_china_corruption" target="bbc-mirror">新疆公安边防副军职干部涉严重违纪被“双开”</a>
 </h2>
 <p>中共中央纪委监察部发布消息说，中国公安部纪委监察局对包括4名副军职在内的22名公安现役干部严重违纪问题进行了立案审查。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/11/151102_science_pet_dogs" target="bbc-mirror">研究：养宠物狗可能减少儿童患哮喘几率</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_sinai_plane_crash" target="bbc-mirror">俄罗斯西奈坠机是“外部活动”导致</a>
 </h2>
 <p>俄罗斯航空公司科加雷姆说，可能是“外部活动”导致了飞机的坠毁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_xi_jinping_vietnam" target="bbc-mirror">越南将决定是否邀请习近平在国会发表演讲</a>
-</h2>
-<p>越南政府消息人士说，河内当局星期二（11月3日）将正式答复北京，决定是否邀请中国国家主席习近平在访问越南期间到国会发表讲话。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151102_press_review" target="bbc-mirror">英媒：新疆日报编辑批评北京反恐被开除</a>
-</h2>
-<p>新疆日报负责人赵新尉因“妄议中央”和新疆当局的重大工作方针被解职并接受立案审查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
