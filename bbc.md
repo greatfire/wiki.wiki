@@ -21,7 +21,7 @@
 </h2>
 <p>《清朝的北京：托马斯·查尔德摄影展》11月10日至15日在伦敦华埠举行。 一批珍贵老照片，展现1870、80年代的北京。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_hongkong_hku_injunction_leung_response" target="bbc-mirror">梁振英：外泄港大校委会录音不道德</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>“漂亮小子”漂亮胜出，加拿大政坛变天。小特鲁多就要走马上任，这位新潮时尚的总理能说到做到、兑现支票吗？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_pic_myanmar_election" target="bbc-mirror">图辑：缅甸大选在即 反对派盛大集会</a>
 </h2>
