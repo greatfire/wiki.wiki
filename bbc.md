@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_sinai_egypt_propaganda" target="bbc-mirror">埃及总统：伊斯兰国藉坠机作“宣传”</a>
+</h2>
+<p>即将访英的埃及总统塞西接受BBC访问说，现在对西奈坠机原因下定论还为时过早。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/11/151103_hkreview_shopping_paradise" target="bbc-mirror">香港观察：日暮香江何处去  “购物天堂”使人愁</a>
 </h2>
 <p>内地游客到香港旅游，被强迫购物，命丧黄泉；让人感到，日暮香江何处去，“购物天堂”使人愁。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_us_china_sea_petrol" target="bbc-mirror">美军称将每季两次派舰巡航南海人工岛礁</a>
 </h2>
 <p>美国一位国防官员表示，美海军将在每季度两次派遣军舰进入南中国海人造岛礁12海里范围内开展巡航，使其成为例行做法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_world_migrants_record" target="bbc-mirror">联合国：10月跨越地中海抵欧移民破纪录</a>
-</h2>
-<p>联合国的数字显示，经海路抵达欧洲的移民和难民总数在10月份创下纪录，达到218394名，几乎相当于去年一年抵达欧洲的移民的总人数。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
