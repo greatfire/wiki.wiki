@@ -75,7 +75,7 @@
 </h2>
 <p>台湾媒体的报道说，国民党因为现任立法院长王金平不分区立法委员排名问题出现了裂痕，导致王金平对党中央有所不满。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151102_vid_myanmar" target="bbc-mirror">视频：全国民主联盟支持者谈缅甸大选</a>
 </h2>
