@@ -724,7 +724,7 @@ Metrojet航空公司编号KGL9268的A321机型客机上周六从埃及度假胜�
 此外，由于增长放缓，该国的经济也面临压力。包括邻国叙利亚的战争也带来了巨大的阴影。目前已经有超过200万叙利亚人在土耳其避难。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gxys?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国实施“刑九” 有“增”有“减”</a>
 </h2>
