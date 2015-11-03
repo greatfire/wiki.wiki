@@ -57,7 +57,7 @@
 </h2>
 <p>居住在掸邦巴欧自治区的选民坎蓬对BBC在缅甸的记者说，她会按照村里长辈的指示投票。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_australia_drops_knighthood" target="bbc-mirror">澳大利亚放弃使用骑士和女男爵荣誉头衔</a>
 </h2>
