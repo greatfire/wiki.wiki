@@ -27,7 +27,7 @@
 </h2>
 <p>在中共十八大以来调查的省部级官员中，李崇禧是立案调查时间和判决时间最长的官员之一。有媒体报道称他卷入了前中共领导人周永康的“朋友圈”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_north_korea_china_relations_mao_kim" target="bbc-mirror">沈志华：中朝应发展正常关系，不再给朝鲜幻想</a>
 </h2>
