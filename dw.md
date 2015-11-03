@@ -64,7 +64,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GyZk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众尾气门愈演愈烈　卡宴也卷入</a>
 </h2>
@@ -214,7 +214,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GyNK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德申办世界杯丑闻延烧 “25万美元从天而降”</a>
 </h2>
@@ -246,7 +246,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gy4n?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥朗德会晤习近平 气候政策获北京支持</a>
 </h2>
