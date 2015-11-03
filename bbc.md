@@ -27,13 +27,13 @@
 </h2>
 <p>中共中央纪委监察部发布消息说，中国公安部纪委监察局对包括4名副军职在内的22名公安现役干部严重违纪问题进行了立案审查。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_china_corruption" target="bbc-mirror">新疆公安边防副军职干部涉严重违纪被“双开”</a>
 </h2>
 <p>中共中央纪委监察部发布消息说，中国公安部纪委监察局对包括4名副军职在内的22名公安现役干部严重违纪问题进行了立案审查。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/11/151102_science_pet_dogs" target="bbc-mirror">研究：养宠物狗可能减少儿童患哮喘几率</a>
 </h2>
