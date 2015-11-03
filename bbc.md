@@ -21,7 +21,7 @@
 </h2>
 <p>当台湾官方宣布马英九将于11月7日与习近平在新加坡会面之后，海峡两岸网友纷纷在BBC中文网脸书帐户及其它社交媒体平台上留言评论。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_ana_taiwan_china_re" target="bbc-mirror">观察：“习马会”上演的曲折路程</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>缅甸大选即将到来之际，许多曾经期盼大步民主化的缅甸人都对此次大选结果不表乐观。那么，中国如何看待此次缅甸大选？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151103_vid_thailand_meteor" target="bbc-mirror">视频：泰国的“流星”奇景</a>
 </h2>
