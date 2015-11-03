@@ -21,7 +21,7 @@
 </h2>
 <p>中国国家主席习近平周六将与台湾总统马英九在新加坡进行历史性会面，台湾的主要反对党民进党，中国大陆方面和美国都作出了初步反应。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_us_russia_syria_testing" target="bbc-mirror">美俄派战机叙利亚上空进行通讯测试</a>
 </h2>
