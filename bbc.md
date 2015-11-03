@@ -57,7 +57,7 @@
 </h2>
 <p>“漂亮小子”漂亮胜出，加拿大政坛变天。小特鲁多就要走马上任，这位新潮时尚的总理能说到做到、兑现支票吗？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_pic_myanmar_election" target="bbc-mirror">图辑：缅甸大选在即 反对派盛大集会</a>
 </h2>
