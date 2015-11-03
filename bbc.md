@@ -87,7 +87,7 @@
 </h2>
 <p>中国卫计委表示，全面落实两胎政策必须在《人口与计划生育法》相关条款经全国人大常委会修订后，才会正式实施。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151102_coc_qinjinping_properties" target="bbc-mirror">大家谈中国：财产公示与富翁官员</a>
 </h2>
