@@ -93,7 +93,7 @@
 </h2>
 <p>距离缅甸历史性的大选还剩一周，反对派领袖昂山素季和其所在的全国民主联盟（NLD）举行此次大选开始以来规模最大的竞选活动。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_lichongxi_nanchang_intermediate_court" target="bbc-mirror">四川政协原主席李崇禧获刑12年</a>
 </h2>
