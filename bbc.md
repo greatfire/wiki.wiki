@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_north_korea_china_relations_mao_kim" target="bbc-mirror">沈志华：毛泽东把朝鲜惯坏了</a>
+</h2>
+<p>华东师范大学终身教授兼国际冷战史中心主任沈志华最近完成了新书《最后的“天朝”——毛泽东、金日成与中朝关系》，有待出版。他在华盛顿接受了BBC中文网专访。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_north_korea_china_relations_mao_kim" target="bbc-mirror">沈志华：中朝应发展正常关系，不再给朝鲜幻想</a>
 </h2>
 <p>华东师范大学终身教授兼国际冷战史中心主任沈志华最近完成了新书《最后的“天朝”——毛泽东、金日成与中朝关系》，有待出版。这位在华盛顿接受了BBC中文网专访。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>中国是全球最大的温室气体排放国，法国将在本月底主办巴黎气候大会，中国的支持对大会达成实质性协议至关重要。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151103_china_counterfeit_goods" target="bbc-mirror">中国人大报告：网络销售货品逾四成是假货</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>瑞典最新研究发现，家里养宠物狗的孩子不易患上哮喘病。这项调查认同宠物能激发人体免疫力和抗过敏能力的说法。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_us_china_sea_petrol" target="bbc-mirror">美军称拟每季两次派舰巡航南海人工岛礁</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_taiwan_mp_kmt" target="bbc-mirror">台湾大选：国民党内部因王金平出现裂痕</a>
 </h2>
 <p>台湾媒体的报道说，国民党因为现任立法院长王金平不分区立法委员排名问题出现了裂痕，导致王金平对党中央有所不满。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151102_vid_myanmar" target="bbc-mirror">视频：全国民主联盟支持者谈缅甸大选</a>
-</h2>
-<p>缅甸将在11月8日举行大选，这也是25年来缅甸首次举行公开大选。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
