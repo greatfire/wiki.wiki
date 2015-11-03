@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_china_five_year_plan_wang" target="bbc-mirror">“遵守自定法律是法治政府的最低标准”</a>
+</h2>
+<p>《中共中央关于制定国民经济和社会发展第十三个五年规划的建议》提出在未来五年实现“法治政府基本建成”，中国律师王成就此发表了评论。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_china_five_year_plan_wang" target="bbc-mirror">“遵守自定法律是法制政府的最低标准”</a>
 </h2>
 <p>《中共中央关于制定国民经济和社会发展第十三个五年规划的建议》提出在未来五年实现“法治政府基本建成”，中国律师王成就此发表了评论。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>即将访英的埃及总统塞西接受BBC访问说，现在对西奈坠机原因下定论还为时过早。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/11/151103_hkreview_shopping_paradise" target="bbc-mirror">香港观察：日暮香江何处去  “购物天堂”使人愁</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中共中央纪委监察部发布消息说，中国公安部纪委监察局对包括4名副军职在内的22名公安现役干部严重违纪问题进行了立案审查。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/11/151102_science_pet_dogs" target="bbc-mirror">研究：养宠物狗可能减少儿童患哮喘几率</a>
-</h2>
-<p>瑞典最新研究发现，家里养宠物狗的孩子不易患上哮喘病。这项调查认同宠物能激发人体免疫力和抗过敏能力的说法。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
