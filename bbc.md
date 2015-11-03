@@ -21,7 +21,7 @@
 </h2>
 <p>缅甸大选即将到来之际，许多曾经期盼大步民主化的缅甸人都对此次大选结果不表乐观。那么，中国如何看待此次缅甸大选？</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151103_vid_thailand_meteor" target="bbc-mirror">视频：泰国的“流星”奇景</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>即将访英的埃及总统塞西接受BBC访问说，现在对西奈坠机原因下定论还为时过早。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/11/151103_hkreview_shopping_paradise" target="bbc-mirror">香港观察：日暮香江何处去  “购物天堂”使人愁</a>
 </h2>

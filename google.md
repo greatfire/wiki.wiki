@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://xueshu.cytbj.com/scholar/"
+                <!-- <td><a href="http://www.wesou.org/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://guge.pro/">http://guge.pro/</a></li>
-    <li><a href="http://whatsoo.com/">http://whatsoo.com/</a></li>
-    <li><a href="https://g.eeload.com/imghp">https://g.eeload.com/imghp</a></li>
+<li><a href="http://www.258369.cn/">http://www.258369.cn/</a></li>
+    <li><a href="https://xueshu.tk/imghp">https://xueshu.tk/imghp</a></li>
+    <li><a href="http://gg.cytbj.com/imghp">http://gg.cytbj.com/imghp</a></li>
+    <li><a href="http://scholar.searcher.top/">http://scholar.searcher.top/</a></li>
     <li><a href="http://www.wanzi163.com/">http://www.wanzi163.com/</a></li>
-    <li><a href="http://m.wcuckoo.com/search/">http://m.wcuckoo.com/search/</a></li>
     </ul>
