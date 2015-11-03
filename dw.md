@@ -46,7 +46,7 @@
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GyjF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新疆公安边防总队原队长被“双开”</a>
 </h2>
@@ -66,7 +66,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gydq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美军高层：南海巡航不应被视为威胁</a>
 </h2>
@@ -133,7 +133,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GyZm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯失事飞机疑团重重</a>
 </h2>
