@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_taiwan_zhulilun_usa" target="bbc-mirror">国民党主席朱立伦确定11月中旬访美</a>
+</h2>
+<p>在台湾的中国国民党宣布，该党主席兼总统参选人朱立伦将于11月10日至16日赴美访问。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_us_china_harris_patrol" target="bbc-mirror">哈里斯：南海巡航常态化无需大惊小怪</a>
 </h2>
 <p>美国五角大楼称，美舰将定期巡航南海人造岛礁12海里；正在北京访问的美国太平洋舰队司令哈里斯海军上将称“无需大惊小怪”。</p>
@@ -63,19 +69,19 @@
 </h2>
 <p>华东师范大学终身教授兼国际冷战史中心主任沈志华最近完成了新书《最后的“天朝”——毛泽东、金日成与中朝关系》，有待出版。他在华盛顿接受了BBC中文网专访。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_north_korea_china_relations_mao_kim" target="bbc-mirror">沈志华：中朝应发展正常关系，不再给朝鲜幻想</a>
 </h2>
 <p>华东师范大学终身教授兼国际冷战史中心主任沈志华最近完成了新书《最后的“天朝”——毛泽东、金日成与中朝关系》，有待出版。这位在华盛顿接受了BBC中文网专访。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_north_korea_china_relations_mao_kim" target="bbc-mirror">沈志华：中朝应发展正常关系，不再给朝幻想</a>
 </h2>
 <p>华东师范大学终身教授兼国际冷战史中心主任沈志华最近完成了新书《最后的“天朝”——毛泽东、金日成与中朝关系》，有待出版。这位在华盛顿接受了BBC中文网专访。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151103_vid_pema_tseden_tibetan_director" target="bbc-mirror">视频：万玛才旦与藏语电影《塔洛》</a>
 </h2>
@@ -99,13 +105,13 @@
 </h2>
 <p>中共中央纪委监察部发布消息说，中国公安部纪委监察局对包括4名副军职在内的22名公安现役干部严重违纪问题进行了立案审查。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_china_corruption" target="bbc-mirror">新疆公安边防副军职干部涉严重违纪被“双开”</a>
 </h2>
 <p>中共中央纪委监察部发布消息说，中国公安部纪委监察局对包括4名副军职在内的22名公安现役干部严重违纪问题进行了立案审查。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/11/151102_science_pet_dogs" target="bbc-mirror">研究：养宠物狗可能减少儿童患哮喘几率</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_world_migrants_record" target="bbc-mirror">联合国：10月跨越地中海抵欧移民破纪录</a>
 </h2>
 <p>联合国的数字显示，经海路抵达欧洲的移民和难民总数在10月份创下纪录，达到218394名，几乎相当于去年一年抵达欧洲的移民的总人数。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151102_uk_fog_weather" target="bbc-mirror">英国大雾弥漫影响交通 逾百航班被取消</a>
-</h2>
-<p>受到浓雾笼罩影响，英国多个机场被迫取消航班，当局提醒旅客先和航空公司确定班机是否起飞再前往机场。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
