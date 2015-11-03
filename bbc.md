@@ -23,11 +23,17 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151103_cyprus_mingration_camp" target="bbc-mirror">移民危机：塞浦路斯英军基地移民骚乱</a>
+</h2>
+<p>视频资料显示移民希望离开英国在塞浦路斯的军事基地制造了一系列骚乱。那些人试图越过隔离栏，一个人喊着“我们是人，不是动物”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_asean_defence_south_china_sea" target="bbc-mirror">美国防长：美军将继续在南中国海巡航</a>
 </h2>
 <p>美国高级国防官员说， 美防长卡特向中国防长常万全表示， 美军将继续在南海巡航。 美中防长在一个地区防务会议期间进行40分钟会晤。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_taiwan_china_reactions" target="bbc-mirror">“习马会”即将上演引发两岸网友热议</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>在台湾的中国国民党宣布，该党主席兼总统参选人朱立伦将于11月10日至16日赴美访问。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_us_china_harris_patrol" target="bbc-mirror">哈里斯：南海巡航常态化无需大惊小怪</a>
-</h2>
-<p>美国五角大楼称，美舰将定期巡航南海人造岛礁12海里；正在北京访问的美国太平洋舰队司令哈里斯海军上将称“无需大惊小怪”。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
