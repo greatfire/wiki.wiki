@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_china_five_year_plan_wang" target="bbc-mirror">“遵守自定法律是法制政府的最低标准”</a>
+</h2>
+<p>《中共中央关于制定国民经济和社会发展第十三个五年规划的建议》提出在未来五年实现“法治政府基本建成”，中国律师王成就此发表了评论。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151103_press_review" target="bbc-mirror">英媒：从日本邮政银行上市看中国邮政储蓄银行</a>
+</h2>
+<p>《金融时报》评论员亨利·桑德比较了中国邮政储蓄银行上市和日本邮政银行上市的异同。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_sinai_egypt_propaganda" target="bbc-mirror">埃及总统：伊斯兰国藉坠机作“宣传”</a>
 </h2>
 <p>即将访英的埃及总统塞西接受BBC访问说，现在对西奈坠机原因下定论还为时过早。</p>
@@ -57,7 +69,7 @@
 </h2>
 <p>“漂亮小子”漂亮胜出，加拿大政坛变天。小特鲁多就要走马上任，这位新潮时尚的总理能说到做到、兑现支票吗？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_pic_myanmar_election" target="bbc-mirror">图辑：缅甸大选在即 反对派盛大集会</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/11/151102_science_pet_dogs" target="bbc-mirror">研究：养宠物狗可能减少儿童患哮喘几率</a>
 </h2>
 <p>瑞典最新研究发现，家里养宠物狗的孩子不易患上哮喘病。这项调查认同宠物能激发人体免疫力和抗过敏能力的说法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_us_china_sea_petrol" target="bbc-mirror">美军称拟每季两次派舰巡航南海人工岛礁</a>
-</h2>
-<p>美国一位国防官员表示，美海军将每季度两次派遣军舰进入南中国海人造岛礁12海里范围内开展巡航，使其成为例行做法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_us_china_sea_petrol" target="bbc-mirror">美军称将每季两次派舰巡航南海人工岛礁</a>
-</h2>
-<p>美国一位国防官员表示，美海军将在每季度两次派遣军舰进入南中国海人造岛礁12海里范围内开展巡航，使其成为例行做法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
