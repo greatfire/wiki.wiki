@@ -57,7 +57,7 @@
 </h2>
 <p>作为第24部詹姆斯-邦德系列最新电影《007恶魔四伏》几乎在目前每一个发行这部影片的市场都创下了史上票房的最高纪录。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151102_vid_myanmar_kham" target="bbc-mirror">视频：准备按照长辈指示投票的缅甸选民</a>
 </h2>
