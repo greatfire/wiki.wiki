@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_hongkong_hku_injunction_leung_response" target="bbc-mirror">梁振英：外泄港大校委会录音不道德</a>
+</h2>
+<p>香港大学上周五就商业电台及其他人士发放校委会会议录音申请禁制令，香港行政长官梁振英周二发表回应指，禁制令无碍新闻自由，公布录音不道德及违反社会行事规则。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_pic_myanmar_election" target="bbc-mirror">图辑：缅甸大选在即 反对派盛大集会</a>
 </h2>
 <p>距离缅甸历史性的大选还剩一周，反对派领袖昂山素季和其所在的全国民主联盟（NLD）举行此次大选开始以来规模最大的竞选活动。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_dongfeng_motor_corruption" target="bbc-mirror">东风汽车集团高管朱福寿接受腐败调查</a>
 </h2>
 <p>中国正在调查东风汽车公司涉嫌腐败的第二号负责高管朱福寿，他成为中国第二大汽车制造商被调查的最高级管理人员。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_taiwan_mp_kmt" target="bbc-mirror">台湾大选：国民党内部因王金平出现裂痕</a>
-</h2>
-<p>台湾媒体的报道说，国民党因为现任立法院长王金平不分区立法委员排名问题出现了裂痕，导致王金平对党中央有所不满。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
