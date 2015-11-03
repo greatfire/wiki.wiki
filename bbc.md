@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_us_china_military" target="bbc-mirror">范长龙北京会晤哈里森讨论中美南海纠纷</a>
+</h2>
+<p>中国中央军委副主席范长龙星期二（11月3日）在北京会见了到访的美国太平洋总部司令哈里斯，双方就南海争执举行了会谈。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_chinese_scholar_on_myanmars_election" target="bbc-mirror">中国学者谈缅甸大选：军方“仍掌控局面”</a>
 </h2>
 <p>缅甸大选即将到来之际，许多曾经期盼大步民主化的缅甸人都对此次大选结果不表乐观。那么，中国如何看待此次缅甸大选？</p>
@@ -105,7 +111,7 @@
 </h2>
 <p>距离缅甸历史性的大选还剩一周，反对派领袖昂山素季和其所在的全国民主联盟（NLD）举行此次大选开始以来规模最大的竞选活动。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_lichongxi_nanchang_intermediate_court" target="bbc-mirror">四川政协原主席李崇禧获刑12年</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_north_korea_china_relations_mao_kim" target="bbc-mirror">沈志华：中朝应发展正常关系，不再给朝幻想</a>
 </h2>
 <p>华东师范大学终身教授兼国际冷战史中心主任沈志华最近完成了新书《最后的“天朝”——毛泽东、金日成与中朝关系》，有待出版。这位在华盛顿接受了BBC中文网专访。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151103_vid_pema_tseden_tibetan_director" target="bbc-mirror">视频：万玛才旦与藏语电影《塔洛》</a>
-</h2>
-<p>《塔洛》是藏族导演万玛才旦的第五部藏语电影，改编自他自己的同名短篇小说，入围了包括威尼斯电影节，釜山电影节，亚太电影节，台湾金马奖在内的各大国际电影节重要提名。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
