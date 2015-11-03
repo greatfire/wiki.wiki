@@ -39,19 +39,19 @@
 </h2>
 <p>华东师范大学终身教授兼国际冷战史中心主任沈志华最近完成了新书《最后的“天朝”——毛泽东、金日成与中朝关系》，有待出版。他在华盛顿接受了BBC中文网专访。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_north_korea_china_relations_mao_kim" target="bbc-mirror">沈志华：中朝应发展正常关系，不再给朝鲜幻想</a>
 </h2>
 <p>华东师范大学终身教授兼国际冷战史中心主任沈志华最近完成了新书《最后的“天朝”——毛泽东、金日成与中朝关系》，有待出版。这位在华盛顿接受了BBC中文网专访。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_north_korea_china_relations_mao_kim" target="bbc-mirror">沈志华：中朝应发展正常关系，不再给朝幻想</a>
 </h2>
 <p>华东师范大学终身教授兼国际冷战史中心主任沈志华最近完成了新书《最后的“天朝”——毛泽东、金日成与中朝关系》，有待出版。这位在华盛顿接受了BBC中文网专访。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151103_vid_pema_tseden_tibetan_director" target="bbc-mirror">视频：万玛才旦与藏语电影《塔洛》</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>中共中央纪委监察部发布消息说，中国公安部纪委监察局对包括4名副军职在内的22名公安现役干部严重违纪问题进行了立案审查。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_china_corruption" target="bbc-mirror">新疆公安边防副军职干部涉严重违纪被“双开”</a>
 </h2>
 <p>中共中央纪委监察部发布消息说，中国公安部纪委监察局对包括4名副军职在内的22名公安现役干部严重违纪问题进行了立案审查。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/11/151102_science_pet_dogs" target="bbc-mirror">研究：养宠物狗可能减少儿童患哮喘几率</a>
 </h2>
