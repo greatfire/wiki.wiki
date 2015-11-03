@@ -59,7 +59,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gz9Y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德司法部长要求坚决保护难民</a>
 </h2>
@@ -193,7 +193,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GywY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">网传香港《大公报》年内撤中国内地21办事处</a>
 </h2>
