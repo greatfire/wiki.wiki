@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_fifa_gfb_search" target="bbc-mirror">德国足协陷漏税门 总部遭突击搜查</a>
+</h2>
+<p>继国际足联接连爆贿金丑闻之后，德国足协也陷税务丑闻，总部办公室遭警方突击搜查。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_china_five_year_plan_wang" target="bbc-mirror">“遵守自定法律是法治政府的最低标准”</a>
 </h2>
 <p>《中共中央关于制定国民经济和社会发展第十三个五年规划的建议》提出在未来五年实现“法治政府基本建成”，中国律师王成就此发表了评论。</p>
@@ -130,12 +136,6 @@
 <p>中国全国人大常委会执法检查组提交的《中华人民共和国消费者权益保护法》实施情况报告指出，中国网上售卖的货品中，逾四成是假货或品质低劣。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_china_corruption" target="bbc-mirror">新疆公安副军职干部涉严重违纪被“双开”</a>
-</h2>
-<p>中共中央纪委监察部发布消息说，中国公安部纪委监察局对包括4名副军职在内的22名公安现役干部严重违纪问题进行了立案审查。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
