@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.wanzi163.com/">http://www.wanzi163.com/</a></li>
-    <li><a href="http://gfss.cc.wallpai.com/scholar/">http://gfss.cc.wallpai.com/scholar/</a></li>
-    <li><a href="http://scholar.searcher.top/">http://scholar.searcher.top/</a></li>
-    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
-    <li><a href="https://www.guge.click/imghp">https://www.guge.click/imghp</a></li>
+<li><a href="http://www.googfen.com/">http://www.googfen.com/</a></li>
+    <li><a href="https://www.roolin.com/">https://www.roolin.com/</a></li>
+    <li><a href="http://www.google52.com/scholar.html">http://www.google52.com/scholar.html</a></li>
+    <li><a href="http://www.fcczp.com/scholar/">http://www.fcczp.com/scholar/</a></li>
+    <li><a href="http://g.linkscholar.org/">http://g.linkscholar.org/</a></li>
     </ul>
