@@ -21,13 +21,13 @@
 </h2>
 <p>距离缅甸历史性的大选还剩一周，反对派领袖昂山素季和其所在的全国民主联盟（NLD）举行此次大选开始以来规模最大的竞选活动。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_lichongxi_nanchang_intermediate_court" target="bbc-mirror">四川政协原主席李崇禧获刑12年</a>
 </h2>
 <p>在中共十八大以来调查的省部级官员中，李崇禧是立案调查时间和判决时间最长的官员之一。有媒体报道称他卷入了前中共领导人周永康的“朋友圈”。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_north_korea_china_relations_mao_kim" target="bbc-mirror">沈志华：中朝应发展正常关系，不再给朝鲜幻想</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>美国一位国防官员表示，美海军将每季度两次派遣军舰进入南中国海人造岛礁12海里范围内开展巡航，使其成为例行做法。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_us_china_sea_petrol" target="bbc-mirror">美军称将每季两次派舰巡航南海人工岛礁</a>
 </h2>
 <p>美国一位国防官员表示，美海军将在每季度两次派遣军舰进入南中国海人造岛礁12海里范围内开展巡航，使其成为例行做法。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_world_migrants_record" target="bbc-mirror">联合国：10月跨越地中海抵欧移民破纪录</a>
 </h2>
