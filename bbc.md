@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_china_corruption" target="bbc-mirror">新疆公安边防副军职干部涉严重违纪被“双开”</a>
+</h2>
+<p>中共中央纪委监察部发布消息说，中国公安部纪委监察局对包括4名副军职在内的22名公安现役干部严重违纪问题进行了立案审查。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/11/151102_science_pet_dogs" target="bbc-mirror">研究：养宠物狗可能减少儿童患哮喘几率</a>
 </h2>
 <p>瑞典最新研究发现，家里养宠物狗的孩子不易患上哮喘病。这项调查认同宠物能激发人体免疫力和抗过敏能力的说法。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151102_video_explainer_one_child_policy" target="bbc-mirror">从“1”到“2”：视频解读中国计划生育政策</a>
 </h2>
 <p>80秒内动漫视频解读中国独生子女政策的变迁。这一政策改变了几代人的命运和生活，如今中国全面放开二孩政策。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_nepal_china_fuel" target="bbc-mirror">中国首次向尼泊尔提供紧急燃料供应</a>
-</h2>
-<p>在尼泊尔经历两个月燃料危机之际，尼泊尔的官员说，他们第一次从中国进口石油。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
