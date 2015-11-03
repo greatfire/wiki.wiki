@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_us_russia_syria_testing" target="bbc-mirror">美俄派战机叙利亚上空进行通讯测试</a>
+</h2>
+<p>美国国防部表示，美俄双方根据上月达成的安全协议，各自派出一架战机在叙利亚中南部上空进行通讯测试，历时3分钟。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_us_taiwan_china_meeting" target="bbc-mirror">台海“习马会”将登场 美国表示谨慎欢迎</a>
 </h2>
 <p>台湾宣布总统马英九将在新加坡与中国国家主席习近平会面，美国白宫对此表示谨慎欢迎。</p>
@@ -27,13 +33,13 @@
 </h2>
 <p>视频资料显示移民希望离开英国在塞浦路斯的军事基地制造了一系列骚乱。那些人试图越过隔离栏，一个人喊着“我们是人，不是动物”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_asean_defence_south_china_sea" target="bbc-mirror">美国防长：美军将继续在南中国海巡航</a>
 </h2>
 <p>美国高级国防官员说， 美防长卡特向中国防长常万全表示， 美军将继续在南海巡航。 美中防长在一个地区防务会议期间进行40分钟会晤。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_taiwan_china_reactions" target="bbc-mirror">“习马会”即将上演引发两岸网友热议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151103_pic_rare_peking_child" target="bbc-mirror">图辑：珍贵老照片--晚清的北京</a>
 </h2>
 <p>《清朝的北京：托马斯·查尔德摄影展》11月10日至15日在伦敦华埠举行。 一批珍贵老照片，展现1870、80年代的北京。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_taiwan_zhulilun_usa" target="bbc-mirror">国民党主席朱立伦确定11月中旬访美</a>
-</h2>
-<p>在台湾的中国国民党宣布，该党主席兼总统参选人朱立伦将于11月10日至16日赴美访问。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
