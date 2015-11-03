@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_france_china_joint_statement_climate_change" target="bbc-mirror">奥朗德“闪电”访华商定气候变化长期协商机制</a>
+</h2>
+<p>中国是全球最大的温室气体排放国，法国将在本月底主办巴黎气候大会，中国的支持对大会达成实质性协议至关重要。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151103_china_counterfeit_goods" target="bbc-mirror">中国人大报告：网络销售货品逾四成是假货</a>
 </h2>
 <p>中国全国人大常委会执法检查组提交的《中华人民共和国消费者权益保护法》实施情况报告指出，中国网上售卖的货品中，逾四成是假货或品质低劣。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151102_press_review" target="bbc-mirror">英媒：新疆日报编辑批评北京反恐被开除</a>
 </h2>
 <p>新疆日报负责人赵新尉因“妄议中央”和新疆当局的重大工作方针被解职并接受立案审查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_china_xinjiang_" target="bbc-mirror">妄议中央   新疆日报前总编辑赵新尉被双开</a>
-</h2>
-<p>新疆日报前党委书记、总编辑、副社长赵新尉因“严重违反政治纪律和政治规矩，妄议中央”被开除党籍和开除公职，移送中国司法机关依法处理。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
