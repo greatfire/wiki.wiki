@@ -17,6 +17,55 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GyrS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">检察院搜查德国足协总部及相关人物私宅</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据德国销量最大的《图片报》报导，法兰克福检察院周二前往德国足协位于法兰克福的总部进行执法搜查。本次行动源于对足协可能拥有"黑钱箱"的指控。该指控还包括，2006年世界杯主办权是利用这一黑钱的资金所收买。而将这一指责公开宣布的不是别人，恰恰是该协会前主席茨万茨格（Theo Zwanziger）。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E7%94%B3%E5%8A%9E%E4%B8%96%E7%95%8C%E6%9D%AF%E4%B8%91%E9%97%BB%E5%BB%B6%E7%83%A7-25%E4%B8%87%E7%BE%8E%E5%85%83%E4%BB%8E%E5%A4%A9%E8%80%8C%E9%99%8D/a-18821670" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德申办世界杯丑闻延烧 “25万美元从天而降”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>马耳他足协主席质疑“足球皇帝”贝肯鲍尔2000年安排拜仁队与马耳他国家队打友谊赛的动机。双方协议马耳他在赛后获得25万美元汇款，不久后FIFA的马耳他执委在表决世界杯主办权时投票给德国。 (02.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B8%83%E6%8B%89%E7%89%B92018%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E5%86%85%E5%AE%9A%E4%BF%84%E7%BD%97%E6%96%AF%E4%B8%BB%E5%8A%9E/a-18814730" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">布拉特：2018年世界杯内定俄罗斯主办</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>近来麻烦不断的国际足联主席布拉特发起“反攻”，指责英美因为申办世界杯不成而制造针对该组织的丑闻。他同时爆料，俄罗斯获得2018年世界杯主办权是幕后交易的结果。 (29.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B4%9D%E8%82%AF%E9%B2%8D%E5%B0%94%E6%9C%89%E7%8A%AF%E9%94%99%E4%BD%86%E4%B8%BB%E5%8A%9E%E6%9D%83%E4%B8%8D%E6%98%AF%E4%B9%B0%E6%9D%A5%E7%9A%84/a-18807208" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">贝肯鲍尔：“有犯错，但主办权不是买来的”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>针对德国涉嫌行贿获得06年世界杯主办权的指控，“足球皇帝”贝肯鲍尔在周一称，当年的组委会确实犯了错误，但主办权绝非行贿所得。 (26.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+最早《明镜在线》揭露了足协的一笔670万欧元的神秘款项，迄今无人能对这笔资金的来源及流向做令人信服的交代。</p>
+<p>
+法兰克福检察院宣布，足协在偷漏税方面存有疑点，为寻找证据，他们已搜查了德国足协位于法兰克福市的一些办公室。一名参与搜查的警员对《图片报》表示，"我们在收集可以作为偷税漏税证据的材料。"调查人员没收了各种文件、电脑以及硬盘。</p>
+<p>
+据报道，检察院搜查的不仅是足协总部，还包括足协主席尼尔斯巴赫（ Wolfgang Niersbach）、该协会前秘书长及财务官施密特（Horst R. Schmidt ）和茨万茨格等在内的私人住宅。当年他们都是申办2006年世界杯委员会的成员，该委员会主席是足球皇帝贝肯鲍尔（Franz Beckenbauer）。</p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gyns?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">再曝“尾气门”大众反驳指责 愿意合作</a>
 </h2>
 <p>
@@ -69,7 +118,7 @@ EPA最新针对大众汽车的指责涉及2014年以来在美国市场售出的�
 的德国企业就进入了其创办80年以来最严重的一场危机。</p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gyns?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">再爆“尾气门”大众反驳指责 愿意合作</a>
 </h2>
@@ -744,39 +793,6 @@ Metrojet航空公司编号KGL9268的A321机型客机上周六从埃及度假胜�
 <p>
 柏林人似乎对这位中国大艺术家也颇有好感。在近来艾未未"乐高积木"的新项目中，人们帮助艾未未，收集乐高积木。艾未未想要用乐高积木，拼成世界著名维权人士的肖像，在从12月11日开始的澳大利亚墨尔本维多利亚国立美术馆的"安迪·沃霍尔/艾未未展览"中展出。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gy8Z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新疆日报原党委书记“妄议中央”被开除党籍</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据周一（11月2日）发布的消息，新疆自治区纪委对《新疆日报》原党委书记、总编辑、副社长赵新尉进行立案审查后，认为赵"严重违反政治纪律和政治规矩，妄议中央和自治区党委的重大工作方针、决策和决定，公开发表反对中央和自治区党委关于新疆工作重大部署要求的言论；故意作出与中央和自治区党委重大新闻工作部署相违背的决定；在反对民族分裂主义、暴力恐怖主义、宗教极端主义等重大原则问题上，言行不能与中央和自治区党委保持一致；干扰、妨碍组织审查，伪造证据、订立攻守同盟"。</p>
-<p>
-10月，中共中央印发《中国共产党纪律处分条例》。其中，通过信息网络、广播、电视、报刊、书籍、讲座、论坛、报告会、座谈会等方式"妄议中央大政方针，破坏党的集中统一的"依情节轻重给予警告、撤销党内职务、开除党籍等处分。</p>
-<p>
-周一，据新浪网报道，中纪委法规室主任马森述就《党纪处分条例》有关问题回答网友提问。就"妄议中央大政方针，破坏党的集中统一"的规定，马森述表示："党中央在制定重大方针政策时，通过不同的渠道和方式，充分听取有关党组织和党员的意见建议，但有些人'当面不说、背后乱说''会上不说、会后乱说''台上不说、台下乱说'，实际上不仅扰乱了人们的思想，有的还造成了严重后果，破坏了党的集中统一，妨碍了中央方针政策的贯彻落实，也严重违反了民主集中制的原则。"</p>
-<p>
-新疆自治区纪委审查认为，赵欣尉还"严重违反廉洁纪律，挥霍浪费公共财产；利用职务上的便利，在干部人事调动、退休、选拔任用及企业经营等方面为他人谋取利益并收受财物。严重违反工作纪律，不履行全面从严治党主体责任，对本单位内设机构私设'小金库'行为不制止、不查处；不按照预算核拨国家财政资金，将预算款挪作他用。其中，利用职务上的便利为他人谋取利益，收受财物问题涉嫌违法犯罪"。</p>
-<p>
-新疆自治区纪委认为，赵新尉"身为党的领导干部，理想信念丧失，严重违反党的纪律，且党的十八大后仍不收敛、不收手，性质恶劣、情节特别严重"，因此依据《中国共产党纪律处分条例》等相关规定，决定给予赵新尉"开除党籍、开除公职处分；收缴其违纪所得；将其涉嫌违法犯罪问题及线索移送司法机关依法处理"。</p>
-<p>
-据中国官方公布的简历，现年58岁的赵欣尉自1986年起即在新疆工作，曾在喀什、疏附县任职。2011年就任新疆日报社党委书记、总编辑、副社长前，赵曾任喀什宣传部部长。</p>
-<p>
-2015年5月28日，新疆自治区纪委发布消息，赵新尉涉嫌严重违纪，接受组织调查。</p>
-
-<div class="picBox	
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,674236_4,00.jpg" alt="China Beginn des 16. Parteitages der Kommunistischen Partei">
-</div>
-<p>《新疆日报》周一还公布新疆自治区扶贫办原党组书记赵国明"严重违纪被开除党籍和公职"的消息。自治区纪委审查认为，赵国明"严重违反政治纪律和政治规矩，在重大问题上违背中央和自治区党委的决策部署，故意作出与中央和自治区关于扶贫龙头企业认定、扶贫贷款贴息等相关政策和规定相违背的决定"。</p>
-<p>
-此外，新疆自治区纪委认为，赵国明还"严重违反组织纪律，违规选拔任用干部。严重违反廉洁纪律，利用职务上的便利为他人谋取利益并收受财物，收受礼金。严重违反工作纪律，以虚报、冒领手段骗取国家财政拨款，造成重大经济损失。严重违反生活纪律，与他人发生不正当性关系。其中，利用职务上的便利为他人谋取利益，收受财物问题涉嫌违法犯罪"。</p>
-<p>
-新疆自治区纪委认为，赵国明"身为党的领导干部，理想信念丧失，严重违反党的纪律，且党的十八大后仍不收敛、不收手，性质恶劣、情节特别严重"。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
