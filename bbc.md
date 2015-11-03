@@ -81,7 +81,7 @@
 </h2>
 <p>缅甸将在11月8日举行大选，这也是25年来缅甸首次举行公开大选。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_china_children" target="bbc-mirror">中国卫计委：两胎政策必须依法启动</a>
 </h2>
