@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://www.guge.date/imghp"
+                <!-- <td><a href="http://www.wanzi163.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
-    <li><a href="http://m.wcuckoo.com/search/">http://m.wcuckoo.com/search/</a></li>
+<li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
+    <li><a href="http://hisbig.com/imghp">http://hisbig.com/imghp</a></li>
+    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
     <li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
-    <li><a href="http://whatsoo.com/">http://whatsoo.com/</a></li>
-    <li><a href="http://jiuweisoso.wallpai.com/">http://jiuweisoso.wallpai.com/</a></li>
+    <li><a href="http://scholar.ppx.pw/">http://scholar.ppx.pw/</a></li>
     </ul>
