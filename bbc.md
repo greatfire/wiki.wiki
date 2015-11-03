@@ -51,13 +51,13 @@
 </h2>
 <p>中国中央军委副主席范长龙星期二（11月3日）在北京会见了到访的美国太平洋总部司令哈里斯，双方就南海争执举行了会谈。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_us_china_military" target="bbc-mirror">范长龙北京会晤哈里斯讨论中美南海纠纷</a>
 </h2>
 <p>中国中央军委副主席范长龙在北京会见了到访的美国太平洋总部司令哈里斯，双方就南海争执举行了会谈。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_chinese_scholar_on_myanmars_election" target="bbc-mirror">中国学者谈缅甸大选：军方“仍掌控局面”</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>《中共中央关于制定国民经济和社会发展第十三个五年规划的建议》提出在未来五年实现“法治政府基本建成”，中国律师王成就此发表了评论。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_china_five_year_plan_wang" target="bbc-mirror">“遵守自定法律是法制政府的最低标准”</a>
 </h2>
 <p>《中共中央关于制定国民经济和社会发展第十三个五年规划的建议》提出在未来五年实现“法治政府基本建成”，中国律师王成就此发表了评论。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151103_vid_taiwanartist" target="bbc-mirror">视频：台湾艺术家变废为宝搭建汽车模型</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>美国五角大楼称，美舰将定期巡航南海人造岛礁12海里；正在北京访问的美国太平洋舰队司令哈里斯海军上将称“无需大惊小怪”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_hongkong_hku_injunction_leung_response" target="bbc-mirror">梁振英：外泄港大校委会录音不道德</a>
 </h2>
