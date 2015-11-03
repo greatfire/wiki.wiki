@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/11/151103_hkreview_shopping_paradise" target="bbc-mirror">香港观察：日暮香江何处去  “购物天堂”使人愁</a>
+</h2>
+<p>内地游客到香港旅游，被强迫购物，命丧黄泉；让人感到，日暮香江何处去，“购物天堂”使人愁。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151103_pic_rare_peking_child" target="bbc-mirror">图辑：珍贵老照片--晚清的北京</a>
 </h2>
 <p>《清朝的北京：托马斯·查尔德摄影展》11月10日至15日在伦敦华埠举行。 一批珍贵老照片，展现1870、80年代的北京。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_us_china_harris_patrol" target="bbc-mirror">哈里斯：南海巡航常态化无需大惊小怪</a>
+</h2>
+<p>美国五角大楼称，美舰将定期巡航南海人造岛礁12海里；正在北京访问的美国太平洋舰队司令哈里斯海军上将称“无需大惊小怪”。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_hongkong_hku_injunction_leung_response" target="bbc-mirror">梁振英：外泄港大校委会录音不道德</a>
 </h2>
@@ -75,7 +87,7 @@
 </h2>
 <p>中国是全球最大的温室气体排放国，法国将在本月底主办巴黎气候大会，中国的支持对大会达成实质性协议至关重要。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151103_china_counterfeit_goods" target="bbc-mirror">中国人大报告：网络销售货品逾四成是假货</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151102_uk_fog_weather" target="bbc-mirror">英国大雾弥漫影响交通 逾百航班被取消</a>
 </h2>
 <p>受到浓雾笼罩影响，英国多个机场被迫取消航班，当局提醒旅客先和航空公司确定班机是否起飞再前往机场。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151102_uk_bond_box_record" target="bbc-mirror">《007恶魔四伏》破票房纪录超哈利波特</a>
-</h2>
-<p>作为第24部詹姆斯-邦德系列最新电影《007恶魔四伏》几乎在目前每一个发行这部影片的市场都创下了史上票房的最高纪录。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151102_vid_myanmar_kham" target="bbc-mirror">视频：准备按照长辈指示投票的缅甸选民</a>
-</h2>
-<p>居住在掸邦巴欧自治区的选民坎蓬对BBC在缅甸的记者说，她会按照村里长辈的指示投票。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
