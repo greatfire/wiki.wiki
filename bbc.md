@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_taiwan_china_reactions" target="bbc-mirror">“习马会”即将上演引发两岸网友热议</a>
+</h2>
+<p>当台湾官方宣布马英九将于11月7日与习近平在新加坡会面之后，海峡两岸网友纷纷在BBC中文网脸书帐户及其它社交媒体平台上留言评论。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_ana_taiwan_china_re" target="bbc-mirror">观察：“习马会”上演的曲折路程</a>
 </h2>
 <p>台湾总统马英九将于11月7日前往新加坡与中国国家主席习近平会面。 这次历史性会面从最初酝酿到最终实现也经历了3年的时间。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>即将访英的埃及总统塞西接受BBC访问说，现在对西奈坠机原因下定论还为时过早。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/11/151103_hkreview_shopping_paradise" target="bbc-mirror">香港观察：日暮香江何处去  “购物天堂”使人愁</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>在中共十八大以来调查的省部级官员中，李崇禧是立案调查时间和判决时间最长的官员之一。有媒体报道称他卷入了前中共领导人周永康的“朋友圈”。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_north_korea_china_relations_mao_kim" target="bbc-mirror">沈志华：毛泽东把朝鲜惯坏了</a>
-</h2>
-<p>华东师范大学终身教授兼国际冷战史中心主任沈志华最近完成了新书《最后的“天朝”——毛泽东、金日成与中朝关系》，有待出版。他在华盛顿接受了BBC中文网专访。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
