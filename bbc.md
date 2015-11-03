@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_syria_assad_moscow" target="bbc-mirror">叙利亚冲突：俄罗斯称阿萨德去留并非关键</a>
+</h2>
+<p>俄罗斯外交部表示，叙利亚总统阿萨德掌权并非关键问题，并且说这个问题要由叙利亚人民决定。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_ana_taiwan_china_re" target="bbc-mirror">观察：“习马会”上演的曲折路程</a>
 </h2>
 <p>台湾总统马英九将于11月7日前往新加坡与中国国家主席习近平会面。 这次历史性会面从最初酝酿到最终实现也经历了3年的时间。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>泰国一名网友的视频显示，有一道蓝色亮光划过天际。据信这是一颗超大的流星。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_fifa_gfb_search" target="bbc-mirror">德国足协陷漏税门 总部遭突击搜查</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>在台湾的中国国民党宣布，该党主席兼总统参选人朱立伦将于11月10日至16日赴美访问。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_us_china_harris_patrol" target="bbc-mirror">哈里斯：南海巡航常态化无需大惊小怪</a>
 </h2>
@@ -117,7 +123,7 @@
 </h2>
 <p>香港大学上周五就商业电台及其他人士发放校委会会议录音申请禁制令，香港行政长官梁振英周二发表回应指，禁制令无碍新闻自由，公布录音不道德及违反社会行事规则。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151103_fooc_canada_trudeau" target="bbc-mirror">记者来鸿：高颜值官二代能当好总理吗？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_pic_myanmar_election" target="bbc-mirror">图辑：缅甸大选在即 反对派盛大集会</a>
 </h2>
 <p>距离缅甸历史性的大选还剩一周，反对派领袖昂山素季和其所在的全国民主联盟（NLD）举行此次大选开始以来规模最大的竞选活动。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_lichongxi_nanchang_intermediate_court" target="bbc-mirror">四川政协原主席李崇禧获刑12年</a>
-</h2>
-<p>在中共十八大以来调查的省部级官员中，李崇禧是立案调查时间和判决时间最长的官员之一。有媒体报道称他卷入了前中共领导人周永康的“朋友圈”。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
