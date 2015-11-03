@@ -21,7 +21,7 @@
 </h2>
 <p>中国全国人大常委会执法检查组提交的《中华人民共和国消费者权益保护法》实施情况报告指出，中国网上售卖的货品中，逾四成是假货或品质低劣。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_china_corruption" target="bbc-mirror">新疆公安副军职干部涉严重违纪被“双开”</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>瑞典最新研究发现，家里养宠物狗的孩子不易患上哮喘病。这项调查认同宠物能激发人体免疫力和抗过敏能力的说法。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_us_china_sea_petrol" target="bbc-mirror">美军称拟每季两次派舰巡航南海人工岛礁</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>受到浓雾笼罩影响，英国多个机场被迫取消航班，当局提醒旅客先和航空公司确定班机是否起飞再前往机场。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151102_uk_bond_box_record" target="bbc-mirror">《007恶魔四伏》破票房纪录超哈利波特</a>
 </h2>
