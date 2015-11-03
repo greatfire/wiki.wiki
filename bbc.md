@@ -33,7 +33,7 @@
 </h2>
 <p>台湾总统府发言人陈以信向BBC中文网证实，马英九总统将于11月7日前往新加坡，与中国国家主席习近平会面，就两岸议题交换意见。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_us_china_military" target="bbc-mirror">范长龙北京会晤哈里森讨论中美南海纠纷</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>《金融时报》评论员亨利·桑德比较了中国邮政储蓄银行上市和日本邮政银行上市的异同。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_sinai_egypt_propaganda" target="bbc-mirror">埃及总统：伊斯兰国藉坠机作“宣传”</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>“漂亮小子”漂亮胜出，加拿大政坛变天。小特鲁多就要走马上任，这位新潮时尚的总理能说到做到、兑现支票吗？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_pic_myanmar_election" target="bbc-mirror">图辑：缅甸大选在即 反对派盛大集会</a>
 </h2>
