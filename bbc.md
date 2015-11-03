@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151103_pic_rare_peking_child" target="bbc-mirror">图辑：珍贵老照片--晚清的北京</a>
+</h2>
+<p>《清朝的北京：托马斯·查尔德摄影展》11月10日至15日在伦敦华埠举行。 一批珍贵老照片，展现1870、80年代的北京。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_hongkong_hku_injunction_leung_response" target="bbc-mirror">梁振英：外泄港大校委会录音不道德</a>
 </h2>
 <p>香港大学上周五就商业电台及其他人士发放校委会会议录音申请禁制令，香港行政长官梁振英周二发表回应指，禁制令无碍新闻自由，公布录音不道德及违反社会行事规则。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151103_fooc_canada_trudeau" target="bbc-mirror">记者来鸿：高颜值官二代能当好总理吗？</a>
+</h2>
+<p>“漂亮小子”漂亮胜出，加拿大政坛变天。小特鲁多就要走马上任，这位新潮时尚的总理能说到做到、兑现支票吗？</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151102_vid_myanmar_kham" target="bbc-mirror">视频：准备按照长辈指示投票的缅甸选民</a>
 </h2>
 <p>居住在掸邦巴欧自治区的选民坎蓬对BBC在缅甸的记者说，她会按照村里长辈的指示投票。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_australia_drops_knighthood" target="bbc-mirror">澳大利亚放弃使用骑士和女男爵荣誉头衔</a>
-</h2>
-<p>澳大利亚总理特恩布尔说，澳大利亚将不再授予骑士和女男爵荣誉头衔。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_dongfeng_motor_corruption" target="bbc-mirror">东风汽车集团高管朱福寿接受腐败调查</a>
-</h2>
-<p>中国正在调查东风汽车公司涉嫌腐败的第二号负责高管朱福寿，他成为中国第二大汽车制造商被调查的最高级管理人员。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
