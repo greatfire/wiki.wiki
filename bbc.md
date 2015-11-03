@@ -87,7 +87,7 @@
 </h2>
 <p>《清朝的北京：托马斯·查尔德摄影展》11月10日至15日在伦敦华埠举行。 一批珍贵老照片，展现1870、80年代的北京。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_taiwan_zhulilun_usa" target="bbc-mirror">国民党主席朱立伦确定11月中旬访美</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>美国五角大楼称，美舰将定期巡航南海人造岛礁12海里；正在北京访问的美国太平洋舰队司令哈里斯海军上将称“无需大惊小怪”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_hongkong_hku_injunction_leung_response" target="bbc-mirror">梁振英：外泄港大校委会录音不道德</a>
 </h2>
