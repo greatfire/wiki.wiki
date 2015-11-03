@@ -86,7 +86,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GyZk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众尾气门愈演愈烈　大排量车型也卷入</a>
 </h2>
@@ -108,7 +108,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GyYu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：三边峰会唤起希望</a>
 </h2>
@@ -378,7 +378,7 @@ rechts
 但有批评者指出，在9成国民为佛教徒的缅甸，穆斯林在选举中受到歧视。只有11名穆斯林获准成为候选人。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GyHF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄失事客机公司称“外部因素”导致空难</a>
 </h2>
