@@ -45,19 +45,19 @@
 </h2>
 <p>美国一位国防官员表示，美海军将每季度两次派遣军舰进入南中国海人造岛礁12海里范围内开展巡航，使其成为例行做法。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_us_china_sea_petrol" target="bbc-mirror">美军称将每季两次派舰巡航南海人工岛礁</a>
 </h2>
 <p>美国一位国防官员表示，美海军将在每季度两次派遣军舰进入南中国海人造岛礁12海里范围内开展巡航，使其成为例行做法。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_world_migrants_record" target="bbc-mirror">联合国：10月跨越地中海抵欧移民破纪录</a>
 </h2>
 <p>联合国的数字显示，经海路抵达欧洲的移民和难民总数在10月份创下纪录，达到218394名，几乎相当于去年一年抵达欧洲的移民的总人数。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151102_uk_fog_weather" target="bbc-mirror">英国大雾弥漫影响交通 逾百航班被取消</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>作为第24部詹姆斯-邦德系列最新电影《007恶魔四伏》几乎在目前每一个发行这部影片的市场都创下了史上票房的最高纪录。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151102_vid_myanmar_kham" target="bbc-mirror">视频：准备按照长辈指示投票的缅甸选民</a>
 </h2>
