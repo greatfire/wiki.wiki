@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151103_china_counterfeit_goods" target="bbc-mirror">中国人大报告：网络销售货品逾四成是假货</a>
+</h2>
+<p>中国全国人大常委会执法检查组提交的《中华人民共和国消费者权益保护法》实施情况报告指出，中国网上售卖的货品中，逾四成是假货或品质低劣。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_china_corruption" target="bbc-mirror">新疆公安副军职干部涉严重违纪被“双开”</a>
+</h2>
+<p>中共中央纪委监察部发布消息说，中国公安部纪委监察局对包括4名副军职在内的22名公安现役干部严重违纪问题进行了立案审查。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_china_corruption" target="bbc-mirror">新疆公安边防副军职干部涉严重违纪被“双开”</a>
 </h2>
 <p>中共中央纪委监察部发布消息说，中国公安部纪委监察局对包括4名副军职在内的22名公安现役干部严重违纪问题进行了立案审查。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_china_xinjiang_" target="bbc-mirror">妄议中央   新疆日报前总编辑赵新尉被双开</a>
 </h2>
 <p>新疆日报前党委书记、总编辑、副社长赵新尉因“严重违反政治纪律和政治规矩，妄议中央”被开除党籍和开除公职，移送中国司法机关依法处理。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151102_c919_made_in_china_rate" target="bbc-mirror">新闻焦点：中国C919客机是国产货吗？</a>
-</h2>
-<p>中国媒体报道，由中国自主研制的首款大型干线客机C919客机周一（2日）正式下线，中央电视台还首次公开了这架客机的外貌。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151102_video_explainer_one_child_policy" target="bbc-mirror">从“1”到“2”：视频解读中国计划生育政策</a>
-</h2>
-<p>80秒内动漫视频解读中国独生子女政策的变迁。这一政策改变了几代人的命运和生活，如今中国全面放开二孩政策。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
