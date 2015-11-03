@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_us_taiwan_china_meeting" target="bbc-mirror">台海“习马会”将登场 美国表示谨慎欢迎</a>
+</h2>
+<p>台湾宣布总统马英九将在新加坡与中国国家主席习近平会面，美国白宫对此表示谨慎欢迎。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_asean_defence_south_china_sea" target="bbc-mirror">美国防长：美军将继续在南中国海巡航</a>
 </h2>
 <p>美国高级国防官员说， 美防长卡特向中国防长常万全表示， 美军将继续在南海巡航。 美中防长在一个地区防务会议期间进行40分钟会晤。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_us_china_harris_patrol" target="bbc-mirror">哈里斯：南海巡航常态化无需大惊小怪</a>
 </h2>
 <p>美国五角大楼称，美舰将定期巡航南海人造岛礁12海里；正在北京访问的美国太平洋舰队司令哈里斯海军上将称“无需大惊小怪”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_hongkong_hku_injunction_leung_response" target="bbc-mirror">梁振英：外泄港大校委会录音不道德</a>
-</h2>
-<p>香港大学上周五就商业电台及其他人士发放校委会会议录音申请禁制令，香港行政长官梁振英周二发表回应指，禁制令无碍新闻自由，公布录音不道德及违反社会行事规则。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
