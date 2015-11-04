@@ -39,25 +39,25 @@
 </h2>
 <p>英国政府宣布，当地时间周三晚从埃及旅游胜地沙姆沙伊赫飞往英国的航班推迟起飞，以便让英国航空专家小组对当地机场安全措施进行评估。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_uk_egypt_flights_security" target="bbc-mirror">加强安检 埃及旅游点飞英航班推迟起飞</a>
 </h2>
 <p>英国政府宣布，当地时间周三晚从埃及旅游胜地沙姆沙伊赫飞往英国的航班推迟起飞，以便让英国航空专家小组对当地机场安全措施进行评估。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_uk_egypt_flights_security" target="bbc-mirror">美英官员：俄客机极可能因炸弹爆炸失事</a>
 </h2>
 <p>美英两国官员表示，情报显示，本周一架俄罗斯客机从埃及旅游胜地起飞后在西奈半岛发生空难，极可能是爆炸装置造成的。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_uk_egypt_flights_security" target="bbc-mirror">加强安检 埃及旅游点返英航班推迟起飞</a>
 </h2>
 <p>英国政府宣布，当地时间周三晚从埃及旅游胜地沙姆沙伊赫飞往英国的所有航班推迟起飞，以便让英国航空专家小组对当地机场安全进行评估。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151104_uk_internet_survellance" target="bbc-mirror">英拟加强监管网络 上网记录将保留一年</a>
 </h2>
