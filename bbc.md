@@ -21,7 +21,7 @@
 </h2>
 <p>台湾官方主管两岸事务的陆委会主委夏立言说，马英九与习近平即将在新加坡的会面，是中国大陆国台办主任张志军首先提出的。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_japan_xi_ma_meeting" target="bbc-mirror">“习马会”引起日本政府和媒体关注</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>南苏丹总统的一位发言人说，机上人员中至少有两名幸存者，一名机组人员，一名儿童。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151104_fooc_russia_scars_afghanistan" target="bbc-mirror">记者来鸿：普京强势撕开那道阿富汗伤疤</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>台湾官方周三（11月4日）披露台湾总统马英九在新加坡与中国国家主席习近平会面的详细安排，并透露会面将在新加坡市中心香格里拉酒店举行。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_taiwan_china_xi_ma_meeting_reax" target="bbc-mirror">习马会即将举行 台湾朝野反应不一</a>
 </h2>
@@ -129,13 +129,13 @@
 </h2>
 <p>中国国台办主任张志军周三表示，“两岸领导人”习近平、马英九将在7日于新加坡会面，互称“先生”，就“两岸关系和平发展交换意见”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151104_vw_new_scandal" target="bbc-mirror">大众小排量汽车卷入尾气排放丑闻</a>
 </h2>
 <p>内部调查发现80万辆车的二氧化碳排量存在“不一致”，排放丑闻再次发酵，这次涉及小排量汽车中包括汽油车。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
