@@ -75,7 +75,7 @@
 </h2>
 <p>在计划举行的反政府大游行前，马尔代夫总统宣布国家进入紧急状态30天。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151104_google_hangout_trailer" target="bbc-mirror">视频直播：习近平的中国未来五年走势</a>
 </h2>
