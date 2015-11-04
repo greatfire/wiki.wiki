@@ -45,7 +45,7 @@
 </h2>
 <p>台湾总统马英九和中国国家主席主席习近平预定周末在新加坡举行会晤，这次习马会“历史性”的会谈，能谈些什么？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_xi-ma_meeting_beijing_first" target="bbc-mirror">台湾陆委会：北京方面首先提出“习马会”</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>分析指出，马英九认为这次会晤会对国民党选情有所帮助。但有学者指出这次会晤可能产生副作用，习马会照片可能成为国民党有利的支持广告，但也可能适得其反。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_nicaragua_canal_hkdn" target="bbc-mirror">尼加拉瓜大运河发言人：运河预计明年动工</a>
 </h2>
