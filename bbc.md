@@ -45,7 +45,7 @@
 </h2>
 <p>在各方对中国在南海区域的活动未能取得共识之下，东盟防长峰会将在没有联合宣言发表的情况下结束。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_taiwan_xi_ma_meeting_plan" target="bbc-mirror">台湾官方披露“习马会”的详细安排</a>
 </h2>
