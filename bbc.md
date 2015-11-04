@@ -75,13 +75,13 @@
 </h2>
 <p>中国中央军委副主席范长龙星期二（11月3日）在北京会见了到访的美国太平洋总部司令哈里斯，双方就南海争执举行了会谈。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_us_china_military" target="bbc-mirror">范长龙北京会晤哈里斯讨论中美南海纠纷</a>
 </h2>
 <p>中国中央军委副主席范长龙在北京会见了到访的美国太平洋总部司令哈里斯，双方就南海争执举行了会谈。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_chinese_scholar_on_myanmars_election" target="bbc-mirror">中国学者谈缅甸大选：军方“仍掌控局面”</a>
 </h2>
