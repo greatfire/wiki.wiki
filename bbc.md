@@ -29,11 +29,17 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_fifa_corruption_marin_extradited" target="bbc-mirror">FIFA丑闻：前巴西足协主席引渡至美国</a>
+</h2>
+<p>前巴西足协主席若泽·马利亚·马林（Jose Maria Marin）已经被引渡至美国，他在纽约法庭上否认腐败控罪。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_taiwan_china_us_douglas-paal" target="bbc-mirror">包道格：“习马会”对国民党选情有高度风险</a>
 </h2>
 <p>“习马会”和朱立伦访美对即将到来的台湾大选意味着什么？美国前在台协会台北办事处处长包道格对BBC中文网表示，台湾民众目前对大陆持有怀疑态度，“习马会”对国民党选情具有高度风险，要看马英九是否能处理好这次会面。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_taiwan_reaction" target="bbc-mirror">海峡两岸领导人将首次会晤引起各方反应</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_china_five_year_plan_wang" target="bbc-mirror">“遵守自定法律是法制政府的最低标准”</a>
 </h2>
 <p>《中共中央关于制定国民经济和社会发展第十三个五年规划的建议》提出在未来五年实现“法治政府基本建成”，中国律师王成就此发表了评论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151103_vid_taiwanartist" target="bbc-mirror">视频：台湾艺术家变废为宝搭建汽车模型</a>
-</h2>
-<p>林世宝耗资三万美金，历经数十个国家回收了25000多支废弃的手机，搭建出真车尺寸的汽车模型。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
