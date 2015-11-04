@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_ohio_marijuana_vote" target="bbc-mirror">美国俄亥俄州否决大麻合法化立法建议</a>
+</h2>
+<p>按照提交表决的大麻合法化计划，俄亥俄州将修改州法律，允许21岁以上的公民合法使用大麻。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151104_vid_xima_data" target="bbc-mirror">视频：[小资料] 习近平与马英九</a>
+</h2>
+<p>中国国家主席习近平与台湾的中华民国总统马英九将于2015年11月7日（星期六）在新加坡举行历史性会面。我们制作的小资料，为大家介绍一下这两个人物。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_rabin_anniversary" target="bbc-mirror">历史回放：以色列前总理拉宾遇刺20周年</a>
 </h2>
 <p>20年前的11月5日，时任以色列总理拉宾 （Yitzhak Rabin）遇刺身亡，震惊世界舆论，也对中东局势发展造成严重冲击</p>
@@ -57,7 +69,7 @@
 </h2>
 <p>爆炸发生后，郑庆跃曾于首次新闻发布会上表示，发生事故的瑞海国际物流公司虽坐落在天津港区内，但二者没有隶属关系。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_maldives" target="bbc-mirror">马尔代夫宣布30天国家紧急状态</a>
 </h2>
@@ -105,13 +117,13 @@
 </h2>
 <p>中国国家主席习近平周六（7号）将与台湾总统马英九在新加坡会面，讨论两岸关系问题。这是自1949年后海峡两岸领导人首次会面。BBC中文网为您回顾中国和台湾两岸领导人的历史会面。　</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_myanmar_elections_young_entrepreneurs" target="bbc-mirror">特写：缅甸巨变 年轻企业家发现商机</a>
 </h2>
 <p>缅甸人期待通过本周日的大选改变他们的国家；而一群海内外的年轻企业家也希望从这一巨变带来的经济高速增长中获益。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_uk_media_xi_ma_historic_meeting" target="bbc-mirror">英媒谈“习马会”：希望与猜疑声中的“历史性会晤”</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>“尼加拉瓜大运河全国委员会”发言人（11月3日）表示，他期望这项重大工程可以在2016年动工，运河主体工程在动工5年后完成。</p>
 <p>
 	<small> ============== 5小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_asean_china_us_statement_drop" target="bbc-mirror">东盟防长在中美南海争议下取消发布联合宣言</a>
-</h2>
-<p>在各方对中国在南海区域的活动未能取得共识之下，东盟防长峰会将在没有联合宣言发表的情况下结束。</p>
-<p>
-	<small> ============== 6小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_taiwan_xi_ma_meeting_plan" target="bbc-mirror">台湾官方披露“习马会”的详细安排</a>
-</h2>
-<p>台湾官方周三（11月4日）披露台湾总统马英九在新加坡与中国国家主席习近平会面的详细安排，并透露会面将在新加坡市中心香格里拉酒店举行。</p>
-<p>
-	<small> ============== 6小时前</small>
 </p>
 <table>
     <tr>
