@@ -98,6 +98,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://freeweibo.com/weibo/3905464863158795" target="freeweibo-mirror">【高级黑：活不见人，死不见尸】广州市公民张六毛，2015年8…</a>
+</h2>
+<p>【高级黑：活不见人，死不见尸】广州市公民张六毛，2015年8月15日因“寻衅滋事”被羁押于广州市天河区看守所，其间律师会见而不能。11月4日，亲属突然接到看守所电话，称张六毛已去世火化，让去领骨灰。详情真如第二图所说吗？<br><img src="http://ww4.sinaimg.cn/large/d4050bc4jw1exoxjys2z7j20hs0nqgmu.jpg"></p>
+<p>
+	<small> ============== 8小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3905464129994563" target="freeweibo-mirror">你这是反讽吗？[偷笑]</a>
 </h2>
 <p>你这是反讽吗？[偷笑]</p>
@@ -132,13 +138,7 @@
 </h2>
 <p>回复@这里是刘琪:谁敢来挑战？[哈哈][哈哈]//@这里是刘琪:哥你太抠门了，分明是不想请嘛<br><br>RE: #亚蒙社会观察#【央视台长：明年春晚不用有道德瑕疵的演员】[哈哈][哈哈][哈哈]#微博时评团# 打个小赌儿，谁要能在中国找到一个没有道德瑕疵的演员，我在北京请他吃一顿大餐！[馋嘴][馋嘴]<br><img src="http://ww3.sinaimg.cn/large/681521d1jw1exouikb504j20ku112tdm.jpg"></p>
 <p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3905439018194392" target="freeweibo-mirror">#亚蒙社会观察#【央视台长：明年春晚不用有道德瑕疵的演员】[…</a>
-</h2>
-<p>#亚蒙社会观察#【央视台长：明年春晚不用有道德瑕疵的演员】[哈哈][哈哈][哈哈]#微博时评团# 打个小赌儿，谁要能在中国找到一个没有道德瑕疵的演员，我在北京请他吃一顿大餐！[馋嘴][馋嘴]<br><img src="http://ww3.sinaimg.cn/large/681521d1jw1exouikb504j20ku112tdm.jpg"></p>
-<p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
