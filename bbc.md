@@ -39,13 +39,13 @@
 </h2>
 <p>20年前的11月5日，时任以色列总理拉宾 （Yitzhak Rabin）遇刺身亡，震惊世界舆论，也对中东局势发展造成严重冲击</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_sg_foreign_office_arrange_xi-ma_meeting" target="bbc-mirror">新加坡外交部: 应两岸之邀安排“习马会”</a>
 </h2>
 <p>新加坡外交部发出文告形容, “习马会”是自1949年海峡两岸关系历史上的一个“里程碑”</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_ana_taiwan_china_president" target="bbc-mirror">分析：剩六个月的总统和还有九年的主席</a>
 </h2>

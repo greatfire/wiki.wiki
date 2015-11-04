@@ -17,6 +17,35 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GzWX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">罗马尼亚总理率内阁集体辞职</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）罗马尼亚总理维克托·蓬塔（Victor Ponta）周三宣布，他以及他领导的内阁集体提出辞呈。鉴于周二晚在布加勒斯特举行的有两万多人参加的示威，蓬塔声明道："人们的愤怒是合理的。对此视而不见，将是犯下大错。"</p>
+<p>
+周二晚示威抗议的原因是上周五布加勒斯特一个迪斯科发生严重火灾，事故造成32人死亡，近200人受伤。</p>
+<p>
+据官方的通报，周二数万人在首都市中心举行示威并呼喊"蓬塔下台"、政府是"凶犯"等口号。有示威者打出带有窟窿的国旗，这曾是25年前推翻独裁者齐奥塞斯库的象征。示威者认为，盛行于全国的腐败是迪斯科灾难的元凶之一。事件发生后，罗马尼亚总统约翰尼斯指责"政府无能"，要求铲出腐败。他在脸书上表示，示威游行给了他"深刻的印象"。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18826085/18824744" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18824744_404,00.jpg" alt="Rumänien Bukarest Proteste" title="两万人的示威游行呼吁总理下台"></a>
+<p>两万人的示威游行呼吁总理下台</p>
+</div> 
+<p>
+<b>腐败的嫌疑</b></p>
+<p>
+数月以来，蓬塔因受到腐败指责而处在强大的压力之下。现年43岁的他不得不出席庭审，从而成为以罗马尼亚总理身份接受法庭审讯的第一人。蓬塔受到的指控包括，2007年至2011年在其担任律师期间造假、偷税偷税、洗钱，以及后来成为罗马尼亚总理后搞裙带关系。</p>
+<p>
+蓬塔对所有这些指责一概给予驳回并不断强调，直至2016年11月任职到期之前不会从总理的位置上退下。</p>
+
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GzLT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东盟防长会议"谈崩" 联合声明流产</a>
 </h2>
 <p>
@@ -699,55 +728,6 @@ EPA最新针对大众汽车的指责涉及2014年以来在美国市场售出的�
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GyZm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯失事飞机疑团重重</a>
-</h2>
-<p>
-
-
-
-<p>
-（德国之声中文网）据调查人员称，在埃及西奈坠毁的俄罗斯客机不是被外物击中的。一名熟悉内情人士透露，根据对飞行记录仪的初步分析结果，客机中从雷达屏幕上消失前，飞行员也未发出呼救信号。</p>
-<p>
-航空圈内人士称，埃及、俄罗斯和法国专家对俗称为"黑匣子"的飞行记录仪数据的评估尚在进行中。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18822442/18820560" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18820560_404,00.jpg" alt="Russland St. Petersburg Ankunft Todesopfer nach Flugzeugabsturz in Ägypten" title="首批罹难者遗憾运抵圣彼得堡（2015.11.2）"></a>
-<p>首批罹难者遗憾运抵圣彼得堡（2015.11.2）</p>
-</div>
-<p>失事客机所属的俄罗斯航空公司Metrojet则排除发生技术故障或机组人员失误的可能性并强调，失事的唯一原因只能是"其它某种技术性的或物理性过程"。Metrojet母公司Kogalymavia副总经理斯米尔诺夫（Alexander Smirnow）表示，发生技术问题或机组人员犯错误这两种可能性都被排除。</p>
-<p>
-该公司一名职员说，机身裂纹或某系统失灵，或燃料质量不好，都不致导致这一不幸事件。他指出，灾难一开始，飞机就根本无法操纵，"它不是飞，而是坠落"。</p>
-<p>
-副总经理斯米尔诺夫指出，机组人员没有发出危急信号，显然，灾难发生时，飞机已完全失控。斯米尔诺夫不排除是一次恐怖袭击的可能性。他说，"一切都是可能的"。他透露，该机引擎10月26日刚做过测试。在爱尔兰登记的这架客机今年从当地获得允许飞行许可证。</p>
-<p>
-<b>"不大可能，但不是不可能"</b></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18822442/18821098" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18821098_404,00.jpg" alt="Russland Ägypten Flugzeug-Katastrophe Alexander Smirnov Kogalymavia Airline" title="斯米尔诺夫（2015.11.2 ）"></a>
-<p>斯米尔诺夫（2015.11.2 ）</p>
-</div>
-<p>据莫斯科一个调查委员会提供的消息，客机在空中即已解体。克里姆林宫发言人佩斯科夫（Dmitri Peskow）说，他不排除"从恐怖袭击到事故"的任何一种设想。尽管极端伊斯兰武装"伊斯兰国"的盟友在一个未得到确证的通告中称是其击落了该机，专家们却怀疑该组织有能力击落一架在近10公里高空飞行的飞机。有可能的是，该机机舱在空中发生爆炸-比如，偷偷置放在这架空中客车内的一枚炸弹。</p>
-<p>
-<b>首批死者遗骸运抵圣彼得堡</b></p>
-<p>
-美国政府情报机构总监克拉珀（James Clapper）在华盛顿表示，他迄今未得到任何有关恐怖分子与此次空难有染的证据。在被问及关于伊斯兰国是否具备击落一架飞机的能力时，他说，"不太可能，但我不会排除这一点"。</p>
-<p>
-在圣彼得堡法医所的一个受到严格隔离的场所，对死者身份的鉴定工作已经开始。俄罗斯紧急状况部运送罹难者遗骸的首架飞机已从埃及抵达这个俄罗斯北方城市。俄罗斯总统普京对伊塔塔斯社说，要做到一切，以求得到有关此次不幸事件的客观认识。</p>
-
-
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
