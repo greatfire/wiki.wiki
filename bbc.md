@@ -21,7 +21,7 @@
 </h2>
 <p>按照提交表决的大麻合法化计划，俄亥俄州将修改州法律，允许21岁以上的公民合法使用大麻。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151104_vid_xima_data" target="bbc-mirror">视频：[小资料] 习近平与马英九</a>
 </h2>
