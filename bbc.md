@@ -93,7 +93,7 @@
 </h2>
 <p>泰国一名网友的视频显示，有一道蓝色亮光划过天际。据信这是一颗超大的流星。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_fifa_gfb_search" target="bbc-mirror">德国足协陷漏税门 总部遭突击搜查</a>
 </h2>
