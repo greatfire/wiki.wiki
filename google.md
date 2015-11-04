@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://guge.pro/"
+                <!-- <td><a href="http://scholar.ppx.pw/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="http://gg.cellmean.com/imghp">http://gg.cellmean.com/imghp</a></li>
+    <li><a href="http://whatsoo.com/">http://whatsoo.com/</a></li>
     <li><a href="https://hei.so/imghp">https://hei.so/imghp</a></li>
     <li><a href="http://xueshu.cytbj.com/scholar/">http://xueshu.cytbj.com/scholar/</a></li>
-    <li><a href="http://hk.kuaiso.com/">http://hk.kuaiso.com/</a></li>
     <li><a href="https://www.ppx.pw/imghp">https://www.ppx.pw/imghp</a></li>
     </ul>
