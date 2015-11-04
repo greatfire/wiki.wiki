@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_xi-ma_meeting_beijing_first" target="bbc-mirror">台湾陆委会：北京方面首先提出“习马会”</a>
+</h2>
+<p>台湾官方主管两岸事务的陆委会主委夏立言说，马英九与习近平即将在新加坡的会面，是中国大陆国台办主任张志军首先提出的。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_xi-ma_meeting_beijing_first" target="bbc-mirror">台湾陆委会：北京方面首先提出“习马会＂</a>
 </h2>
 <p>台湾官方主管两岸事务的陆委会主委夏立言说，马英九与习近平即将在新加坡的会面，是中国大陆国台办主任张志军首先提出的。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>BBC中文网记者子川到访圣彼得堡举办的工业展会，了解中国企业在俄罗斯的经贸活动。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_south_sudan_crash" target="bbc-mirror">南苏丹发生坠机事件 大约40人丧生</a>
 </h2>
@@ -117,7 +123,7 @@
 </h2>
 <p>中国国家主席习近平将在周六（7日）与台湾总统马英九在新加坡会面。新加坡自1993年海峡两岸“汪辜会谈”后，再一次成为两岸高层会谈的“中立地点”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_chines_navy_ships_visit_us" target="bbc-mirror">中国海军四艘船舰访美 美称助双方理解</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_taiwan_china_official_announcement" target="bbc-mirror">中国国台办：“习马会”双方领导人同意互称“先生”</a>
 </h2>
 <p>中国国台办主任张志军周三表示，“两岸领导人”习近平、马英九将在7日于新加坡会面，互称“先生”，就“两岸关系和平发展交换意见”。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151104_vw_new_scandal" target="bbc-mirror">大众小排量汽车卷入尾气排放丑闻</a>
-</h2>
-<p>内部调查发现80万辆车的二氧化碳排量存在“不一致”，排放丑闻再次发酵，这次涉及小排量汽车中包括汽油车。</p>
 <p>
 	<small> ============== 9小时前</small>
 </p>
