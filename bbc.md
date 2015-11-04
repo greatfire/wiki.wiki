@@ -45,7 +45,7 @@
 </h2>
 <p>前巴西足协主席若泽·马利亚·马林（Jose Maria Marin）已经被引渡至美国，他在纽约法庭上否认腐败控罪。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_taiwan_china_us_douglas-paal" target="bbc-mirror">包道格：“习马会”对国民党选情有高度风险</a>
 </h2>
