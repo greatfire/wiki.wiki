@@ -21,7 +21,19 @@
 </h2>
 <p>对海峡两岸最高领导人习近平和马英九将在新加坡举行会谈，日本官方和舆论都显示出关注并做出评论。</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_maldives" target="bbc-mirror">马尔代夫宣布30天国家紧急状态</a>
+</h2>
+<p>在计划举行的反政府大游行前，马尔代夫总统宣布国家进入紧急状态30天。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151104_google_hangout_trailer" target="bbc-mirror">视频直播：习近平的中国未来五年走势</a>
+</h2>
+<p>BBC中文网邀请中国、北美、香港、英国的中国问题专家学者一起对中国未来五年的政治、经济、外交走势做前瞻分析。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_south_sudan_crash" target="bbc-mirror">南苏丹发生坠机事件 大约40人丧生</a>
 </h2>
@@ -81,7 +93,7 @@
 </h2>
 <p>台湾总统府周二（11月3日）晚突然宣布，台湾总统马英九周六（7日）将在新加坡与中国国家主席习近平会面，在台湾引起朝野各方不同反应。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_taiwan_china_xi_ma_singapore_diplomacy" target="bbc-mirror">“习马会”：新加坡再次扮演两岸“桥梁角色”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_taiwan_reaction" target="bbc-mirror">海峡两岸领导人将首次会晤引起各方反应</a>
 </h2>
 <p>中国国家主席习近平周六将与台湾总统马英九在新加坡进行历史性会面，台湾的主要反对党民进党，中国大陆方面和美国都作出了初步反应。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_us_russia_syria_testing" target="bbc-mirror">美俄派战机叙利亚上空进行通讯测试</a>
-</h2>
-<p>美国国防部表示，美俄双方根据上月达成的安全协议，各自派出一架战机在叙利亚中南部上空进行通讯测试，历时3分钟。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_us_taiwan_china_meeting" target="bbc-mirror">台海“习马会”将登场 美国表示谨慎欢迎</a>
-</h2>
-<p>台湾宣布总统马英九将在新加坡与中国国家主席习近平会面，美国白宫对此表示谨慎欢迎。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
