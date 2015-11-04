@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_taiwan_china_us_douglas-paal" target="bbc-mirror">包道格：“习马会”对国民党选情有高度风险</a>
+</h2>
+<p>“习马会”和朱立伦访美对即将到来的台湾大选意味着什么？美国前在台协会台北办事处处长包道格对BBC中文网表示，台湾民众目前对大陆持有怀疑态度，“习马会”对国民党选情具有高度风险，要看马英九是否能处理好这次会面。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_taiwan_reaction" target="bbc-mirror">海峡两岸领导人将首次会晤引起各方反应</a>
 </h2>
 <p>中国国家主席习近平周六将与台湾总统马英九在新加坡进行历史性会面，台湾的主要反对党民进党，中国大陆方面和美国都作出了初步反应。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>缅甸大选即将到来之际，许多曾经期盼大步民主化的缅甸人都对此次大选结果不表乐观。那么，中国如何看待此次缅甸大选？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151103_vid_thailand_meteor" target="bbc-mirror">视频：泰国的“流星”奇景</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_sinai_egypt_propaganda" target="bbc-mirror">埃及总统：伊斯兰国藉坠机作“宣传”</a>
 </h2>
 <p>即将访英的埃及总统塞西接受BBC访问说，现在对西奈坠机原因下定论还为时过早。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/11/151103_hkreview_shopping_paradise" target="bbc-mirror">香港观察：日暮香江何处去  “购物天堂”使人愁</a>
-</h2>
-<p>内地游客到香港旅游，被强迫购物，命丧黄泉；让人感到，日暮香江何处去，“购物天堂”使人愁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
