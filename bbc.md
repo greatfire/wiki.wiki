@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_taiwan_china_official_announcement" target="bbc-mirror">中国国台办：“习马会”双方领导人同意互称“先生”</a>
+</h2>
+<p>中国国台办主任张志军周三表示，“两岸领导人”习近平、马英九将在7日于新加坡会面，互称“先生”，就“两岸关系和平发展交换意见”。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151104_vw_new_scandal" target="bbc-mirror">大众小排量汽车卷入尾气排放丑闻</a>
 </h2>
 <p>内部调查发现80万辆车的二氧化碳排量存在“不一致”，排放丑闻再次发酵，这次涉及小排量汽车中包括汽油车。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_taiwan_china_us_douglas-paal" target="bbc-mirror">包道格：“习马会”对国民党选情有高度风险</a>
 </h2>
@@ -69,13 +75,13 @@
 </h2>
 <p>俄罗斯外交部表示，叙利亚总统阿萨德掌权并非关键问题，并且说这个问题要由叙利亚人民决定。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_ana_taiwan_china_re" target="bbc-mirror">观察：“习马会”上演的曲折路程</a>
 </h2>
 <p>台湾总统马英九将于11月7日前往新加坡与中国国家主席习近平会面。 这次历史性会面从最初酝酿到最终实现也经历了3年的时间。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_taiwan_china_ma_xi" target="bbc-mirror">“习马会”11月7日在新加坡登场</a>
 </h2>
@@ -87,13 +93,13 @@
 </h2>
 <p>中国中央军委副主席范长龙星期二（11月3日）在北京会见了到访的美国太平洋总部司令哈里斯，双方就南海争执举行了会谈。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_us_china_military" target="bbc-mirror">范长龙北京会晤哈里斯讨论中美南海纠纷</a>
 </h2>
 <p>中国中央军委副主席范长龙在北京会见了到访的美国太平洋总部司令哈里斯，双方就南海争执举行了会谈。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_chinese_scholar_on_myanmars_election" target="bbc-mirror">中国学者谈缅甸大选：军方“仍掌控局面”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151103_vid_taiwanartist" target="bbc-mirror">视频：台湾艺术家变废为宝搭建汽车模型</a>
 </h2>
 <p>林世宝耗资三万美金，历经数十个国家回收了25000多支废弃的手机，搭建出真车尺寸的汽车模型。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151103_press_review" target="bbc-mirror">英媒：从日本邮政银行上市看中国邮政储蓄银行</a>
-</h2>
-<p>《金融时报》评论员亨利·桑德比较了中国邮政储蓄银行上市和日本邮政银行上市的异同。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
