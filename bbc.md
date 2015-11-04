@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_uk_egypt_flights_security" target="bbc-mirror">加强安检 埃及旅游点飞英航班推迟起飞</a>
+</h2>
+<p>英国政府宣布，当地时间周三晚从埃及旅游胜地沙姆沙伊赫飞往英国的航班推迟起飞，以便让英国航空专家小组对当地机场安全措施进行评估。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_china_airline_corruption" target="bbc-mirror">中国南航董事长司献民涉严重违纪被调查</a>
 </h2>
 <p>中国南方航空集团公司党组副书记、总经理，中国南方航空股份有限公司董事长司献民涉嫌严重违纪，目前正接受组织调查。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>中国国家主席习近平与台湾的中华民国总统马英九将于2015年11月7日（星期六）在新加坡举行历史性会面。我们制作的小资料，为大家介绍一下这两个人物。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_rabin_anniversary" target="bbc-mirror">历史回放：以色列前总理拉宾遇刺20周年</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_russia_st_petersburg_business_1" target="bbc-mirror">走进俄国：在圣彼得堡看中俄经贸关系（上）</a>
-</h2>
-<p>BBC中文网记者子川到访圣彼得堡举办的工业展会，了解中国企业在俄罗斯的经贸活动。</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_russia_st_petersburg_business_1" target="bbc-mirror">在圣彼得堡看中俄经贸关系（上）</a>
 </h2>
 <p>BBC中文网记者子川到访圣彼得堡举办的工业展会，了解中国企业在俄罗斯的经贸活动。</p>
 <p>
