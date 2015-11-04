@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_rabin_anniversary" target="bbc-mirror">历史回放：以色列前总理拉宾遇刺20周年</a>
+</h2>
+<p>20年前的11月5日，时任以色列总理拉宾 （Yitzhak Rabin）遇刺身亡，震惊世界舆论，也对中东局势发展造成严重冲击</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_sg_foreign_office_arrange_xi-ma_meeting" target="bbc-mirror">新加坡外交部: 应两岸之邀安排“习马会”</a>
+</h2>
+<p>新加坡外交部发出文告形容, “习马会”是自1949年海峡两岸关系历史上的一个“里程碑”</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_ana_taiwan_china_president" target="bbc-mirror">分析：剩六个月的总统和还有九年的主席</a>
+</h2>
+<p>台湾总统马英九和中国国家主席主席习近平预定周末在新加坡举行会晤，这次习马会“历史性”的会谈，能谈些什么？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_xi-ma_meeting_beijing_first" target="bbc-mirror">台湾陆委会：北京方面首先提出“习马会”</a>
 </h2>
 <p>台湾官方主管两岸事务的陆委会主委夏立言说，马英九与习近平即将在新加坡的会面，是中国大陆国台办主任张志军首先提出的。</p>
@@ -118,24 +136,6 @@
 <p>台湾总统府周二（11月3日）晚突然宣布，台湾总统马英九周六（7日）将在新加坡与中国国家主席习近平会面，在台湾引起朝野各方不同反应。</p>
 <p>
 	<small> ============== 6小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_taiwan_china_xi_ma_singapore_diplomacy" target="bbc-mirror">“习马会”：新加坡再次扮演两岸“桥梁角色”</a>
-</h2>
-<p>中国国家主席习近平将在周六（7日）与台湾总统马英九在新加坡会面。新加坡自1993年海峡两岸“汪辜会谈”后，再一次成为两岸高层会谈的“中立地点”。</p>
-<p>
-	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_chines_navy_ships_visit_us" target="bbc-mirror">中国海军四艘船舰访美 美称助双方理解</a>
-</h2>
-<p>南海局势升温之际，中国海军4艘船舰如期对美国展开正式友好访问。美国海军表示，外国军舰对美国的友好访问能帮助建立信任和增进双方理解。</p>
-<p>
-	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_taiwan_china_official_announcement" target="bbc-mirror">中国国台办：“习马会”双方领导人同意互称“先生”</a>
-</h2>
-<p>中国国台办主任张志军周三表示，“两岸领导人”习近平、马英九将在7日于新加坡会面，互称“先生”，就“两岸关系和平发展交换意见”。</p>
-<p>
-	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
