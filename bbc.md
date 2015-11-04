@@ -21,7 +21,7 @@
 </h2>
 <p>对海峡两岸最高领导人习近平和马英九将在新加坡举行会谈，日本官方和舆论都显示出关注并做出评论。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_tianjin_blast_official" target="bbc-mirror">涉嫌玩忽职守 天津港总裁郑庆跃被免职</a>
 </h2>
