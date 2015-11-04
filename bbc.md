@@ -21,7 +21,13 @@
 </h2>
 <p>对海峡两岸最高领导人习近平和马英九将在新加坡举行会谈，日本官方和舆论都显示出关注并做出评论。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_tianjin_blast_official" target="bbc-mirror">涉嫌玩忽职守 天津港总裁郑庆跃被免职</a>
+</h2>
+<p>爆炸发生后，郑庆跃曾于首次新闻发布会上表示，发生事故的瑞海国际物流公司虽坐落在天津港区内，但二者没有隶属关系。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_maldives" target="bbc-mirror">马尔代夫宣布30天国家紧急状态</a>
 </h2>
@@ -32,6 +38,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151104_google_hangout_trailer" target="bbc-mirror">视频直播：习近平的中国未来五年走势</a>
 </h2>
 <p>BBC中文网邀请中国、北美、香港、英国的中国问题专家学者一起对中国未来五年的政治、经济、外交走势做前瞻分析。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_russia_st_petersburg_business_1" target="bbc-mirror">在圣彼得堡看中俄经贸关系（上）</a>
+</h2>
+<p>BBC中文网记者子川到访圣彼得堡举办的工业展会，了解中国企业在俄罗斯的经贸活动。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -57,13 +69,13 @@
 </h2>
 <p>中国国家主席习近平周六（7号）将与台湾总统马英九在新加坡会面，讨论两岸关系问题。这是自1949年后海峡两岸领导人首次会面。BBC中文网为您回顾中国和台湾两岸领导人的历史会面。　</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_myanmar_elections_young_entrepreneurs" target="bbc-mirror">特写：缅甸巨变 年轻企业家发现商机</a>
 </h2>
 <p>缅甸人期待通过本周日的大选改变他们的国家；而一群海内外的年轻企业家也希望从这一巨变带来的经济高速增长中获益。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_uk_media_xi_ma_historic_meeting" target="bbc-mirror">英媒谈“习马会”：希望与猜疑声中的“历史性会晤”</a>
 </h2>
@@ -123,19 +135,7 @@
 </h2>
 <p>前巴西足协主席若泽·马利亚·马林（Jose Maria Marin）已经被引渡至美国，他在纽约法庭上否认腐败控罪。</p>
 <p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_taiwan_china_us_douglas-paal" target="bbc-mirror">包道格：“习马会”对国民党选情有高度风险</a>
-</h2>
-<p>“习马会”和朱立伦访美对即将到来的台湾大选意味着什么？美国前在台协会台北办事处处长包道格对BBC中文网表示，台湾民众目前对大陆持有怀疑态度，“习马会”对国民党选情具有高度风险，要看马英九是否能处理好这次会面。</p>
-<p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_taiwan_reaction" target="bbc-mirror">海峡两岸领导人将首次会晤引起各方反应</a>
-</h2>
-<p>中国国家主席习近平周六将与台湾总统马英九在新加坡进行历史性会面，台湾的主要反对党民进党，中国大陆方面和美国都作出了初步反应。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
