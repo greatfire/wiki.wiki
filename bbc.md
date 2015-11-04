@@ -33,7 +33,7 @@
 </h2>
 <p>英中贸易协会年度中国境外投资大会在北京举行，英国100个投资项目向中国投资者做出展示。该协会指出，英国许多行业都具有巨大发展潜力。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_uk_egypt_flights_security" target="bbc-mirror">埃及旅游点返英航班推迟 等待安全评估</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中国国家主席习近平与台湾的中华民国总统马英九将于2015年11月7日（星期六）在新加坡举行历史性会面。我们制作的小资料，为大家介绍一下这两个人物。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_rabin_anniversary" target="bbc-mirror">历史回放：以色列前总理拉宾遇刺20周年</a>
 </h2>
