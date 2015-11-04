@@ -33,7 +33,7 @@
 </h2>
 <p>中国国家主席习近平将在周六（7日）与台湾总统马英九在新加坡会面。新加坡自1993年海峡两岸“汪辜会谈”后，再一次成为两岸高层会谈的“中立地点”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_chines_navy_ships_visit_us" target="bbc-mirror">中国海军四艘船舰访美 美称助双方理解</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>“习马会”和朱立伦访美对即将到来的台湾大选意味着什么？美国前在台协会台北办事处处长包道格对BBC中文网表示，台湾民众目前对大陆持有怀疑态度，“习马会”对国民党选情具有高度风险，要看马英九是否能处理好这次会面。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_taiwan_reaction" target="bbc-mirror">海峡两岸领导人将首次会晤引起各方反应</a>
 </h2>
