@@ -21,7 +21,7 @@
 </h2>
 <p>加拿大的新领导人贾斯廷·特鲁多宣誓就任总理，结束了加拿大保守党长达10年的执政。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_uk_china_cbbc_projects" target="bbc-mirror">英国吸引中国投资 100个项目北京亮相</a>
 </h2>
@@ -69,13 +69,13 @@
 </h2>
 <p>“习马会”两岸官方与民间不同反应</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_asean_defence_forum" target="bbc-mirror">中国：南海自由航行问题不应被夸大</a>
 </h2>
 <p>针对美国军舰最近在南海巡航，中国国防部长周三说，南海的自由航行问题不应被夸大，或者用作挑衅的借口。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_xi_vietnam_visit" target="bbc-mirror">习近平访越：官方“红地毯”和民间抗议</a>
 </h2>
