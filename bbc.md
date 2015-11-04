@@ -21,7 +21,7 @@
 </h2>
 <p>中国将在第十三个五年规划期间推出推迟退休政策。人力资源和社会保障部部长曾经说，将在2017年正式推出延迟退休具体方案。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_ohio_marijuana_vote" target="bbc-mirror">美国俄亥俄州否决大麻合法化立法建议</a>
 </h2>
