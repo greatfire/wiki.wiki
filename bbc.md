@@ -27,7 +27,7 @@
 </h2>
 <p>中国南方航空集团公司党组副书记、总经理，中国南方航空股份有限公司董事长司献民涉嫌严重违纪，目前正接受组织调查。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_romania_government_resign" target="bbc-mirror">罗马尼亚总理蓬塔在火灾抗议中宣布辞职</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>爆炸发生后，郑庆跃曾于首次新闻发布会上表示，发生事故的瑞海国际物流公司虽坐落在天津港区内，但二者没有隶属关系。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_maldives" target="bbc-mirror">马尔代夫宣布30天国家紧急状态</a>
 </h2>
