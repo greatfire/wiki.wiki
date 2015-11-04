@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_nicaragua_canal_hkdn" target="bbc-mirror">尼加拉瓜大运河发言人：运河预计明年动工</a>
+</h2>
+<p>“尼加拉瓜大运河全国委员会”发言人（11月3日）表示，他期望这项重大工程可以在2016年动工，运河主体工程在动工5年后完成。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_taiwan_xi_ma_meeting_plan" target="bbc-mirror">台湾官方披露“习马会”的详细安排</a>
 </h2>
 <p>台湾官方周三（11月4日）披露台湾总统马英九在新加坡与中国国家主席习近平会面的详细安排，并透露会面将在新加坡市中心香格里拉酒店举行。</p>
@@ -75,13 +81,13 @@
 </h2>
 <p>美国国防部表示，美俄双方根据上月达成的安全协议，各自派出一架战机在叙利亚中南部上空进行通讯测试，历时3分钟。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_us_taiwan_china_meeting" target="bbc-mirror">台海“习马会”将登场 美国表示谨慎欢迎</a>
 </h2>
 <p>台湾宣布总统马英九将在新加坡与中国国家主席习近平会面，美国白宫对此表示谨慎欢迎。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151103_cyprus_mingration_camp" target="bbc-mirror">移民危机：塞浦路斯英军基地移民骚乱</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_us_china_military" target="bbc-mirror">范长龙北京会晤哈里斯讨论中美南海纠纷</a>
 </h2>
 <p>中国中央军委副主席范长龙在北京会见了到访的美国太平洋总部司令哈里斯，双方就南海争执举行了会谈。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_chinese_scholar_on_myanmars_election" target="bbc-mirror">中国学者谈缅甸大选：军方“仍掌控局面”</a>
-</h2>
-<p>缅甸大选即将到来之际，许多曾经期盼大步民主化的缅甸人都对此次大选结果不表乐观。那么，中国如何看待此次缅甸大选？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
