@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151104_uk_internet_survellance" target="bbc-mirror">英拟加强监管网络 上网记录将保留一年</a>
+</h2>
+<p>英国政府将向议会提交一项新的网络监管法案，规定网络服务公司必须储存公民过去12个月里的网站访问记录。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_china_airline_corruption" target="bbc-mirror">中国南航董事长司献民涉严重违纪被调查</a>
 </h2>
 <p>中国南方航空集团公司党组副书记、总经理，中国南方航空股份有限公司董事长司献民涉嫌严重违纪，目前正接受组织调查。</p>
@@ -123,17 +129,11 @@
 </h2>
 <p>对海峡两岸最高领导人习近平和马英九将在新加坡举行会谈，日本官方和舆论都显示出关注并做出评论。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_tianjin_blast_official" target="bbc-mirror">涉嫌玩忽职守 天津港总裁郑庆跃被免职</a>
 </h2>
 <p>爆炸发生后，郑庆跃曾于首次新闻发布会上表示，发生事故的瑞海国际物流公司虽坐落在天津港区内，但二者没有隶属关系。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_maldives" target="bbc-mirror">马尔代夫宣布30天国家紧急状态</a>
-</h2>
-<p>在计划举行的反政府大游行前，马尔代夫总统宣布国家进入紧急状态30天。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
