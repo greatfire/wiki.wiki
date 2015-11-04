@@ -33,7 +33,7 @@
 </h2>
 <p>罗马尼亚总理蓬塔在布加勒斯特出现大规模街头示威后宣布辞去总理职务，并且表示希望他的决定能够让示威者感到满意。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151104_new_vid_xima_meeting_rex" target="bbc-mirror">视频：“习马会”两岸官方与民间不同反应</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>BBC中文网记者子川到访圣彼得堡举办的工业展会，了解中国企业在俄罗斯的经贸活动。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
