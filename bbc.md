@@ -21,7 +21,7 @@
 </h2>
 <p>加拿大的新领导人贾斯廷·特鲁多宣誓就任总理，结束了加拿大保守党长达10年的执政。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_uk_china_cbbc_projects" target="bbc-mirror">英国吸引中国投资 100个项目北京亮相</a>
 </h2>
