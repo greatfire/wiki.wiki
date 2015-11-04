@@ -107,7 +107,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gz5s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：  帷幕拉开</a>
 </h2>
@@ -293,7 +293,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gys7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">太平岛是 “岛屿”？还是 “岩礁”？</a>
 </h2>
