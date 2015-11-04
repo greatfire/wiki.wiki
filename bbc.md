@@ -93,13 +93,13 @@
 </h2>
 <p>和平年代，国共两党领袖能在70年后，在新加坡再度握手，展现以谈判代替对抗的精神，其历史意义肯定远超过“大陆的这番举动是否在帮助国民党竞选”的狭隘分析思路。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_russia_st_petersburg_business_1" target="bbc-mirror">在圣彼得堡看中俄经贸关系（上）</a>
 </h2>
 <p>BBC中文网记者子川到访圣彼得堡举办的工业展会，了解中国企业在俄罗斯的经贸活动。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_south_sudan_crash" target="bbc-mirror">南苏丹发生坠机事件 大约40人丧生</a>
 </h2>
