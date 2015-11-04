@@ -87,7 +87,7 @@
 </h2>
 <p>视频资料显示移民希望离开英国在塞浦路斯的军事基地制造了一系列骚乱。那些人试图越过隔离栏，一个人喊着“我们是人，不是动物”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_asean_defence_south_china_sea" target="bbc-mirror">美国防长：美军将继续在南中国海巡航</a>
 </h2>
