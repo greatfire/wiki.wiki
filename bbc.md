@@ -87,7 +87,7 @@
 </h2>
 <p>和平年代，国共两党领袖能在70年后，在新加坡再度握手，展现以谈判代替对抗的精神，其历史意义肯定远超过“大陆的这番举动是否在帮助国民党竞选”的狭隘分析思路。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_russia_st_petersburg_business_1" target="bbc-mirror">在圣彼得堡看中俄经贸关系（上）</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>埃及总统塞西在接受BBC专访中为他签署的国家安全法令做出辩护，强调他仍然带领国家走向民主。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_background_taiwan_china_leaders_meeting" target="bbc-mirror">新闻背景：两岸领导人历史会面</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>“尼加拉瓜大运河全国委员会”发言人（11月3日）表示，他期望这项重大工程可以在2016年动工，运河主体工程在动工5年后完成。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p>
 <table>
     <tr>
