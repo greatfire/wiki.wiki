@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_background_taiwan_china_leaders_meeting" target="bbc-mirror">新闻背景：两岸领导人历史会面</a>
+</h2>
+<p>中国国家主席习近平周六（7号）将与台湾总统马英九在新加坡会面，讨论两岸关系问题。这是自1949年后海峡两岸领导人首次会面。BBC中文网为您回顾中国和台湾两岸领导人的历史会面。　</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_myanmar_elections_young_entrepreneurs" target="bbc-mirror">特写：缅甸巨变 年轻企业家发现商机</a>
 </h2>
 <p>缅甸人期待通过本周日的大选改变他们的国家；而一群海内外的年轻企业家也希望从这一巨变带来的经济高速增长中获益。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_syria_assad_moscow" target="bbc-mirror">叙利亚冲突：俄罗斯称阿萨德去留并非关键</a>
 </h2>
 <p>俄罗斯外交部表示，叙利亚总统阿萨德掌权并非关键问题，并且说这个问题要由叙利亚人民决定。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_ana_taiwan_china_re" target="bbc-mirror">观察：“习马会”上演的曲折路程</a>
-</h2>
-<p>台湾总统马英九将于11月7日前往新加坡与中国国家主席习近平会面。 这次历史性会面从最初酝酿到最终实现也经历了3年的时间。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
