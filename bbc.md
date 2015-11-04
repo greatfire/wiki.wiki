@@ -105,7 +105,7 @@
 </h2>
 <p>普京在国内依然广受支持，但也有人担心叙利亚会成为俄国下一个阿富汗。老兵说，“靠四处挥拳头，谁会羡慕和尊敬呢？”</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_egypt_president_interview" target="bbc-mirror">埃及总统塞西：我在带领国家走向民主</a>
 </h2>
