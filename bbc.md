@@ -21,7 +21,7 @@
 </h2>
 <p>南苏丹总统的一位发言人说，机上人员中至少有两名幸存者，一名机组人员，一名儿童。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_egypt_president_interview" target="bbc-mirror">埃及总统塞西：我在带领国家走向民主</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>台湾官方周三（11月4日）披露台湾总统马英九在新加坡与中国国家主席习近平会面的详细安排，并透露会面将在新加坡市中心香格里拉酒店举行。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_taiwan_china_xi_ma_meeting_reax" target="bbc-mirror">习马会即将举行 台湾朝野反应不一</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>中国国台办主任张志军周三表示，“两岸领导人”习近平、马英九将在7日于新加坡会面，互称“先生”，就“两岸关系和平发展交换意见”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151104_vw_new_scandal" target="bbc-mirror">大众小排量汽车卷入尾气排放丑闻</a>
 </h2>
 <p>内部调查发现80万辆车的二氧化碳排量存在“不一致”，排放丑闻再次发酵，这次涉及小排量汽车中包括汽油车。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_fifa_corruption_marin_extradited" target="bbc-mirror">FIFA丑闻：前巴西足协主席引渡至美国</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中国国家主席习近平周六将与台湾总统马英九在新加坡进行历史性会面，台湾的主要反对党民进党，中国大陆方面和美国都作出了初步反应。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_us_russia_syria_testing" target="bbc-mirror">美俄派战机叙利亚上空进行通讯测试</a>
 </h2>
