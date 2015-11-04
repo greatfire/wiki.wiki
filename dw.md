@@ -72,7 +72,7 @@ rechts
 [摘编自其他媒体的内容，不代表德国之声的立场或观点]</p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H0C2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“北京领导人不再矜持”</a>
 </h2>
@@ -104,7 +104,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H08F?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马习会 马英九登峰造极之作?</a>
 </h2>
