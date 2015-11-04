@@ -21,13 +21,13 @@
 </h2>
 <p>中国国台办主任张志军周三表示，“两岸领导人”习近平、马英九将在7日于新加坡会面，互称“先生”，就“两岸关系和平发展交换意见”。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151104_vw_new_scandal" target="bbc-mirror">大众小排量汽车卷入尾气排放丑闻</a>
 </h2>
 <p>内部调查发现80万辆车的二氧化碳排量存在“不一致”，排放丑闻再次发酵，这次涉及小排量汽车中包括汽油车。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_taiwan_china_us_douglas-paal" target="bbc-mirror">包道格：“习马会”对国民党选情有高度风险</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>中国国家主席习近平周六将与台湾总统马英九在新加坡进行历史性会面，台湾的主要反对党民进党，中国大陆方面和美国都作出了初步反应。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_us_russia_syria_testing" target="bbc-mirror">美俄派战机叙利亚上空进行通讯测试</a>
 </h2>
