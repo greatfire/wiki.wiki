@@ -33,7 +33,7 @@
 </h2>
 <p>“尼加拉瓜大运河全国委员会”发言人（11月3日）表示，他期望这项重大工程可以在2016年动工，运河主体工程在动工5年后完成。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_asean_china_us_statement_drop" target="bbc-mirror">东盟防长在中美南海争议下取消发布联合宣言</a>
 </h2>
