@@ -99,7 +99,7 @@
 </h2>
 <p>美国国防部表示，美俄双方根据上月达成的安全协议，各自派出一架战机在叙利亚中南部上空进行通讯测试，历时3分钟。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_us_taiwan_china_meeting" target="bbc-mirror">台海“习马会”将登场 美国表示谨慎欢迎</a>
 </h2>

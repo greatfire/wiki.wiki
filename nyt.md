@@ -140,7 +140,7 @@
 </h2>
 <p>美国多家航空公司在Twitter上开启客户服务，乘客如需帮助，不用再拨打客服热线进行漫长的等待，只需发帖即可得到航空公司的实时回复。（翻译：吳樺樺）                Drew Angerer for The New York Times                Clarabridge公司主要运营社交媒体分析软件，该公司主管Sid Banerjee在芝加哥奥黑尔国际机场遭滞留时，用Twitter向客服求助解决了问题。                四月份 Sid Banerjee 和同事在芝加哥奧黑爾國際機場，被耽擱了幾個小 時。身為科技公司行政主管的他，錯過了轉機，錯過了會...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151103/c03sino-spy/" target="nyt-mirror">看到可疑间谍？请拨打政府热线举报！</a>
 </h2>
