@@ -105,7 +105,7 @@
 </h2>
 <p>台湾宣布总统马英九将在新加坡与中国国家主席习近平会面，美国白宫对此表示谨慎欢迎。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151103_cyprus_mingration_camp" target="bbc-mirror">移民危机：塞浦路斯英军基地移民骚乱</a>
 </h2>
