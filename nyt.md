@@ -64,6 +64,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151104/c04taiwan/" target="nyt-mirror">历史性的“习马会”：两岸领导人将首次会晤</a>
+</h2>
+<p>中国国家主席习近平和台湾总统马英九本周六将在新加坡会面。这将是1949年以来两岸领导人首次会晤。国台办说双方同意互称“先生”；台湾表示不会签订任何协议。                Left, pool photo by Dan Kitwood; right, Lam Yik Fei for The New York Times                中国国家主席习近平和台湾总统马英九将于周六会面。                香港——台湾总统发言人本周三一早宣布，中国国家主席和台湾总统本周六将在新加坡会面。这将是1949年共产革命将中国一分为二以来首次这样的会面。两岸之间长期存在...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20151104/c04athlete-reader/" target="nyt-mirror">雄性激素过高的女运动员获准正常参赛</a>
 </h2>
 <p>瑞士的体育仲裁法庭称，国际田联不能因女运动员体内雄性激素过多而阻止其参加女性体育赛事。印度短跑女选手杜提·常德便因睾丸素过多而受参赛资格的质疑。(翻译：钱克纲)                Graham Crouch for The New York Times                有人建议杜提·常德服用抑制荷尔蒙的药物，或通过手术来抑制睾丸素。但她没有听从这些建议。她说：“我只想保持自我，然后继续战斗。”                                    Graham Crouch for The New York Times                 ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20151103/c03australiaisis-reader/" target="nyt-mirror">澳大利亚护士为ISIS效力被捕</a>
 </h2>
 <p>据澳大利亚警方公布，自称在一次空袭中受伤，并因此被迫与ISIS合作的护士亚当·布鲁克曼在悉尼机场被捕。(翻译：李立勇)澳大利亚，悉尼——当局周六说，一名来自墨尔本的39岁护士说他被迫和叙利亚伊斯兰国军事组织合作，在他返回澳大利亚时被逮捕。该护士名叫亚当.布鲁克曼，周五晚上在悉尼国际机场被捕，官方说她被逮捕是因为他涉及叙利亚冲突，澳大利亚联邦警察说。周二他在土耳其向当局投降，警察在声明中说道。该声明没有提到布鲁克曼先生的姓名，但他的行为在澳大利亚已经家喻户晓。警方并没有言明鲁克曼会面临何等指控，但去年通过的反恐法视澳大利亚公民在叙利亚城市拉卡停留为非法，该市为伊斯兰国非法的控制中心。违反该法定罪...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20151103/c03itineraries-reader/" target="nyt-mirror">航空公司学用社交媒体做客服</a>
-</h2>
-<p>美国多家航空公司在Twitter上开启客户服务，乘客如需帮助，不用再拨打客服热线进行漫长的等待，只需发帖即可得到航空公司的实时回复。（翻译：吳樺樺）                Drew Angerer for The New York Times                Clarabridge公司主要运营社交媒体分析软件，该公司主管Sid Banerjee在芝加哥奥黑尔国际机场遭滞留时，用Twitter向客服求助解决了问题。                四月份 Sid Banerjee 和同事在芝加哥奧黑爾國際機場，被耽擱了幾個小 時。身為科技公司行政主管的他，錯過了轉機，錯過了會...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
