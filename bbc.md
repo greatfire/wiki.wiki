@@ -21,7 +21,13 @@
 </h2>
 <p>缅甸人期待通过本周日的大选改变他们的国家；而一群海内外的年轻企业家也希望从这一巨变带来的经济高速增长中获益。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_uk_media_xi_ma_historic_meeting" target="bbc-mirror">英媒谈“习马会”：希望与猜疑声中的“历史性会晤”</a>
+</h2>
+<p>分析指出，马英九认为这次会晤会对国民党选情有所帮助。但有学者指出这次会晤可能产生副作用，习马会照片可能成为国民党有利的支持广告，但也可能适得其反。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_nicaragua_canal_hkdn" target="bbc-mirror">尼加拉瓜大运河发言人：运河预计明年动工</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>前巴西足协主席若泽·马利亚·马林（Jose Maria Marin）已经被引渡至美国，他在纽约法庭上否认腐败控罪。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_taiwan_china_us_douglas-paal" target="bbc-mirror">包道格：“习马会”对国民党选情有高度风险</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_ana_taiwan_china_re" target="bbc-mirror">观察：“习马会”上演的曲折路程</a>
 </h2>
 <p>台湾总统马英九将于11月7日前往新加坡与中国国家主席习近平会面。 这次历史性会面从最初酝酿到最终实现也经历了3年的时间。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_taiwan_china_ma_xi" target="bbc-mirror">“习马会”11月7日在新加坡登场</a>
-</h2>
-<p>台湾总统府发言人陈以信向BBC中文网证实，马英九总统将于11月7日前往新加坡，与中国国家主席习近平会面，就两岸议题交换意见。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
