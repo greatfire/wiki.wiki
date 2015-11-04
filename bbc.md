@@ -69,7 +69,7 @@
 </h2>
 <p>中国南方航空集团公司党组副书记、总经理，中国南方航空股份有限公司董事长司献民涉嫌严重违纪，目前正接受组织调查。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_romania_government_resign" target="bbc-mirror">罗马尼亚总理蓬塔在火灾抗议中宣布辞职</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>台湾总统马英九和中国国家主席主席习近平预定周末在新加坡举行会晤，这次习马会“历史性”的会谈，能谈些什么？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_xi-ma_meeting_beijing_first" target="bbc-mirror">台湾陆委会：北京方面首先提出“习马会”</a>
 </h2>
