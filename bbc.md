@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_japan_xi_ma_meeting" target="bbc-mirror">“习马会”引起日本政府和媒体关注</a>
+</h2>
+<p>对海峡两岸最高领导人习近平和马英九将在新加坡举行会谈，日本官方和舆论都显示出关注并做出评论。</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_south_sudan_crash" target="bbc-mirror">南苏丹发生坠机事件 大约40人丧生</a>
 </h2>
 <p>南苏丹总统的一位发言人说，机上人员中至少有两名幸存者，一名机组人员，一名儿童。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>普京在国内依然广受支持，但也有人担心叙利亚会成为俄国下一个阿富汗。老兵说，“靠四处挥拳头，谁会羡慕和尊敬呢？”</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_egypt_president_interview" target="bbc-mirror">埃及总统塞西：我在带领国家走向民主</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>在各方对中国在南海区域的活动未能取得共识之下，东盟防长峰会将在没有联合宣言发表的情况下结束。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_taiwan_xi_ma_meeting_plan" target="bbc-mirror">台湾官方披露“习马会”的详细安排</a>
 </h2>
@@ -117,7 +123,7 @@
 </h2>
 <p>中国国家主席习近平周六将与台湾总统马英九在新加坡进行历史性会面，台湾的主要反对党民进党，中国大陆方面和美国都作出了初步反应。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_us_russia_syria_testing" target="bbc-mirror">美俄派战机叙利亚上空进行通讯测试</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_us_taiwan_china_meeting" target="bbc-mirror">台海“习马会”将登场 美国表示谨慎欢迎</a>
 </h2>
 <p>台湾宣布总统马英九将在新加坡与中国国家主席习近平会面，美国白宫对此表示谨慎欢迎。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151103_cyprus_mingration_camp" target="bbc-mirror">移民危机：塞浦路斯英军基地移民骚乱</a>
-</h2>
-<p>视频资料显示移民希望离开英国在塞浦路斯的军事基地制造了一系列骚乱。那些人试图越过隔离栏，一个人喊着“我们是人，不是动物”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
