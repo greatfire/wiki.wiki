@@ -27,13 +27,13 @@
 </h2>
 <p>中国国家主席习近平周六（7号）将与台湾总统马英九在新加坡会面，讨论两岸关系问题。这是自1949年后海峡两岸领导人首次会面。BBC中文网为您回顾中国和台湾两岸领导人的历史会面。　</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_myanmar_elections_young_entrepreneurs" target="bbc-mirror">特写：缅甸巨变 年轻企业家发现商机</a>
 </h2>
 <p>缅甸人期待通过本周日的大选改变他们的国家；而一群海内外的年轻企业家也希望从这一巨变带来的经济高速增长中获益。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_uk_media_xi_ma_historic_meeting" target="bbc-mirror">英媒谈“习马会”：希望与猜疑声中的“历史性会晤”</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>前巴西足协主席若泽·马利亚·马林（Jose Maria Marin）已经被引渡至美国，他在纽约法庭上否认腐败控罪。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_taiwan_china_us_douglas-paal" target="bbc-mirror">包道格：“习马会”对国民党选情有高度风险</a>
 </h2>
