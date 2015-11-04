@@ -117,7 +117,7 @@
 </h2>
 <p>埃及总统塞西在接受BBC专访中为他签署的国家安全法令做出辩护，强调他仍然带领国家走向民主。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_background_taiwan_china_leaders_meeting" target="bbc-mirror">新闻背景：两岸领导人历史会面</a>
 </h2>
