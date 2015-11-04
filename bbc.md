@@ -51,7 +51,7 @@
 </h2>
 <p>BBC中文网邀请中国、北美、香港、英国的中国问题专家学者一起对中国未来五年的政治、经济、外交走势做前瞻分析。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_russia_st_petersburg_business_1" target="bbc-mirror">在圣彼得堡看中俄经贸关系（上）</a>
 </h2>
