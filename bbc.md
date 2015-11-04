@@ -33,7 +33,7 @@
 </h2>
 <p>埃及总统塞西在接受BBC专访中为他签署的国家安全法令做出辩护，强调他仍然带领国家走向民主。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_background_taiwan_china_leaders_meeting" target="bbc-mirror">新闻背景：两岸领导人历史会面</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>“尼加拉瓜大运河全国委员会”发言人（11月3日）表示，他期望这项重大工程可以在2016年动工，运河主体工程在动工5年后完成。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_asean_china_us_statement_drop" target="bbc-mirror">东盟防长在中美南海争议下取消发布联合宣言</a>
 </h2>
