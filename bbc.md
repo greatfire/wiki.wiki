@@ -21,7 +21,7 @@
 </h2>
 <p>罗马尼亚总理蓬塔在布加勒斯特出现大规模街头示威后宣布辞去总理职务，并且表示希望他的决定能够让示威者感到满意。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151104_new_vid_xima_meeting_rex" target="bbc-mirror">视频：“习马会”两岸官方与民间不同反应</a>
 </h2>
@@ -32,6 +32,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_asean_defence_forum" target="bbc-mirror">中国：南海自由航行问题不应被夸大</a>
 </h2>
 <p>针对美国军舰最近在南海巡航，中国国防部长周三说，南海的自由航行问题不应被夸大，或者用作挑衅的借口。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_xi_vietnam_visit" target="bbc-mirror">习近平访越：官方“红地毯”和民间抗议</a>
+</h2>
+<p>中国习近平主席对越南展开国事访问，河内以红地毯规格接待，包括邀请在国会演讲；双方政府意在修复关系，但民间出现抗议。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -117,23 +123,17 @@
 </h2>
 <p>BBC中文网记者子川到访圣彼得堡举办的工业展会，了解中国企业在俄罗斯的经贸活动。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_russia_st_petersburg_business_1" target="bbc-mirror">在圣彼得堡看中俄经贸关系（上）</a>
 </h2>
 <p>BBC中文网记者子川到访圣彼得堡举办的工业展会，了解中国企业在俄罗斯的经贸活动。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_south_sudan_crash" target="bbc-mirror">南苏丹发生坠机事件 大约40人丧生</a>
 </h2>
 <p>南苏丹总统的一位发言人说，机上人员中至少有两名幸存者，一名机组人员，一名儿童。</p>
-<p>
-	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151104_fooc_russia_scars_afghanistan" target="bbc-mirror">记者来鸿：普京强势撕开那道阿富汗伤疤</a>
-</h2>
-<p>普京在国内依然广受支持，但也有人担心叙利亚会成为俄国下一个阿富汗。老兵说，“靠四处挥拳头，谁会羡慕和尊敬呢？”</p>
 <p>
 	<small> ============== 7小时前</small>
 </p>
