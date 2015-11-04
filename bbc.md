@@ -39,7 +39,7 @@
 </h2>
 <p>南海局势升温之际，中国海军4艘船舰如期对美国展开正式友好访问。美国海军表示，外国军舰对美国的友好访问能帮助建立信任和增进双方理解。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_taiwan_china_official_announcement" target="bbc-mirror">中国国台办：“习马会”双方领导人同意互称“先生”</a>
 </h2>
