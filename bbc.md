@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_uk_egypt_flights_security" target="bbc-mirror">加强安检 埃及旅游点返英航班推迟起飞</a>
+</h2>
+<p>英国政府宣布，当地时间周三晚从埃及旅游胜地沙姆沙伊赫飞往英国的所有航班推迟起飞，以便让英国航空专家小组对当地机场安全进行评估。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_china_airline_corruption" target="bbc-mirror">中国南航董事长司献民涉严重违纪被调查</a>
 </h2>
 <p>中国南方航空集团公司党组副书记、总经理，中国南方航空股份有限公司董事长司献民涉嫌严重违纪，目前正接受组织调查。</p>
@@ -45,13 +51,13 @@
 </h2>
 <p>“习马会”两岸官方与民间不同反应</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_asean_defence_forum" target="bbc-mirror">中国：南海自由航行问题不应被夸大</a>
 </h2>
 <p>针对美国军舰最近在南海巡航，中国国防部长周三说，南海的自由航行问题不应被夸大，或者用作挑衅的借口。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_xi_vietnam_visit" target="bbc-mirror">习近平访越：官方“红地毯”和民间抗议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151104_google_hangout_trailer" target="bbc-mirror">视频直播：习近平的中国未来五年走势</a>
 </h2>
 <p>BBC中文网邀请中国、北美、香港、英国的中国问题专家学者一起对中国未来五年的政治、经济、外交走势做前瞻分析。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_xi-ma_meeting_92_consensus" target="bbc-mirror">观点：姗姗来迟的习马会乃 “九二共识”加强版</a>
-</h2>
-<p>和平年代，国共两党领袖能在70年后，在新加坡再度握手，展现以谈判代替对抗的精神，其历史意义肯定远超过“大陆的这番举动是否在帮助国民党竞选”的狭隘分析思路。</p>
 <p>
 	<small> ============== 9小时前</small>
 </p>
