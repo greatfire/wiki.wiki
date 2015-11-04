@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_taiwan_china_xi_ma_singapore_diplomacy" target="bbc-mirror">“习马会”：新加坡再次扮演两岸“桥梁角色”</a>
+</h2>
+<p>中国国家主席习近平将在周六（7日）与台湾总统马英九在新加坡会面。新加坡自1993年海峡两岸“汪辜会谈”后，再一次成为两岸高层会谈的“中立地点”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_chines_navy_ships_visit_us" target="bbc-mirror">中国海军四艘船舰访美 美称助双方理解</a>
 </h2>
 <p>南海局势升温之际，中国海军4艘船舰如期对美国展开正式友好访问。美国海军表示，外国军舰对美国的友好访问能帮助建立信任和增进双方理解。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>“习马会”和朱立伦访美对即将到来的台湾大选意味着什么？美国前在台协会台北办事处处长包道格对BBC中文网表示，台湾民众目前对大陆持有怀疑态度，“习马会”对国民党选情具有高度风险，要看马英九是否能处理好这次会面。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_taiwan_reaction" target="bbc-mirror">海峡两岸领导人将首次会晤引起各方反应</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_fifa_gfb_search" target="bbc-mirror">德国足协陷漏税门 总部遭突击搜查</a>
 </h2>
 <p>继国际足联接连爆贿金丑闻之后，德国足协也陷税务丑闻，总部办公室遭警方突击搜查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_china_five_year_plan_wang" target="bbc-mirror">“遵守自定法律是法治政府的最低标准”</a>
-</h2>
-<p>《中共中央关于制定国民经济和社会发展第十三个五年规划的建议》提出在未来五年实现“法治政府基本建成”，中国律师王成就此发表了评论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
