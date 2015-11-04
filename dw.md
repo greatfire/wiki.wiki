@@ -86,7 +86,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GzEJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">保时捷卷入大众丑闻  叫停卡宴销售</a>
 </h2>
@@ -104,7 +104,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GzAi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美防长重申美军将继续在南中国海行动</a>
 </h2>
