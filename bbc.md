@@ -17,23 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_uk_china_cbbc_projects" target="bbc-mirror">英国吸引中国投资 100个项目北京亮相</a>
+</h2>
+<p>英中贸易协会年度中国境外投资大会在北京举行，英国100个投资项目向中国投资者做出展示。该协会指出，英国许多行业都具有巨大发展潜力。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_uk_egypt_flights_security" target="bbc-mirror">埃及旅游点返英航班推迟 等待安全评估</a>
 </h2>
 <p>英国政府宣布，当地时间周三晚从埃及旅游胜地沙姆沙伊赫飞往英国的航班推迟起飞，以便让英国航空专家小组对当地机场安全措施进行评估。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_uk_egypt_flights_security" target="bbc-mirror">加强安检 埃及旅游点飞英航班推迟起飞</a>
 </h2>
 <p>英国政府宣布，当地时间周三晚从埃及旅游胜地沙姆沙伊赫飞往英国的航班推迟起飞，以便让英国航空专家小组对当地机场安全措施进行评估。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_uk_egypt_flights_security" target="bbc-mirror">加强安检 埃及旅游点返英航班推迟起飞</a>
 </h2>
 <p>英国政府宣布，当地时间周三晚从埃及旅游胜地沙姆沙伊赫飞往英国的所有航班推迟起飞，以便让英国航空专家小组对当地机场安全进行评估。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_china_airline_corruption" target="bbc-mirror">中国南航董事长司献民涉严重违纪被调查</a>
 </h2>
@@ -87,13 +93,13 @@
 </h2>
 <p>20年前的11月5日，时任以色列总理拉宾 （Yitzhak Rabin）遇刺身亡，震惊世界舆论，也对中东局势发展造成严重冲击</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_sg_foreign_office_arrange_xi-ma_meeting" target="bbc-mirror">新加坡外交部: 应两岸之邀安排“习马会”</a>
 </h2>
 <p>新加坡外交部发出文告形容, “习马会”是自1949年海峡两岸关系历史上的一个“里程碑”</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_ana_taiwan_china_president" target="bbc-mirror">分析：剩六个月的总统和还有九年的主席</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>在计划举行的反政府大游行前，马尔代夫总统宣布国家进入紧急状态30天。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151104_google_hangout_trailer" target="bbc-mirror">视频直播：习近平的中国未来五年走势</a>
-</h2>
-<p>BBC中文网邀请中国、北美、香港、英国的中国问题专家学者一起对中国未来五年的政治、经济、外交走势做前瞻分析。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
