@@ -69,7 +69,7 @@
 </h2>
 <p>台湾总统府发言人陈以信向BBC中文网证实，马英九总统将于11月7日前往新加坡，与中国国家主席习近平会面，就两岸议题交换意见。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_us_china_military" target="bbc-mirror">范长龙北京会晤哈里森讨论中美南海纠纷</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>林世宝耗资三万美金，历经数十个国家回收了25000多支废弃的手机，搭建出真车尺寸的汽车模型。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151103_press_review" target="bbc-mirror">英媒：从日本邮政银行上市看中国邮政储蓄银行</a>
 </h2>
