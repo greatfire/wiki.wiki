@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_china_postpone_retirement" target="bbc-mirror">中国正式推出延迟退休年龄政策</a>
+</h2>
+<p>中国将在第十三个五年规划期间推出推迟退休政策。人力资源和社会保障部部长曾经说，将在2017年正式推出延迟退休具体方案。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_ohio_marijuana_vote" target="bbc-mirror">美国俄亥俄州否决大麻合法化立法建议</a>
 </h2>
 <p>按照提交表决的大麻合法化计划，俄亥俄州将修改州法律，允许21岁以上的公民合法使用大麻。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>中国国家主席习近平与台湾的中华民国总统马英九将于2015年11月7日（星期六）在新加坡举行历史性会面。我们制作的小资料，为大家介绍一下这两个人物。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_rabin_anniversary" target="bbc-mirror">历史回放：以色列前总理拉宾遇刺20周年</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_uk_media_xi_ma_historic_meeting" target="bbc-mirror">英媒谈“习马会”：希望与猜疑声中的“历史性会晤”</a>
 </h2>
 <p>分析指出，马英九认为这次会晤会对国民党选情有所帮助。但有学者指出这次会晤可能产生副作用，习马会照片可能成为国民党有利的支持广告，但也可能适得其反。</p>
-<p>
-	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_nicaragua_canal_hkdn" target="bbc-mirror">尼加拉瓜大运河发言人：运河预计明年动工</a>
-</h2>
-<p>“尼加拉瓜大运河全国委员会”发言人（11月3日）表示，他期望这项重大工程可以在2016年动工，运河主体工程在动工5年后完成。</p>
 <p>
 	<small> ============== 7小时前</small>
 </p>
