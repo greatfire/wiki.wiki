@@ -203,7 +203,7 @@ rechts
 马尔代夫这个拥有大约40万人口的岛国严格信奉穆斯林。每年，都有超过100万名游客拜访这个热带天堂。大多数游客很少离开度假村所在地。与该国其他地区不同，只有度假区内才允许饮酒和穿戴比基尼泳衣。马尔代夫在过去的几年中经历了一个经济迅速发展的阶段，这种发展也改变了当地社会。激进伊斯兰力量的影响力不断扩大。而该国则正受高失业率、环境污染等问题的困扰。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H03K?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世界杯预赛中港大战门票售罄</a>
 </h2>
@@ -226,7 +226,7 @@ rechts
 贝钧奇希望球迷自律，不要让同类事件再次发生，否则对香港对不利，甚至面对更严重的惩罚。主办单位亦将会在比赛当天，安排两队球迷从不同通道出入球场，被免发生冲突。有香港球迷认为，体育竞赛应该跟政治分开，要以香港队利益为依归。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GzWX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">罗马尼亚总理率内阁集体辞职</a>
 </h2>
@@ -255,7 +255,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GzLT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东盟防长会议"谈崩" 联合声明流产</a>
 </h2>
@@ -286,7 +286,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GzE9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"马习会"周六上演 双方将互称"先生"</a>
 </h2>
