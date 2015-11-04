@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_taiwan_xi_ma_meeting_plan" target="bbc-mirror">台湾官方披露“习马会”的详细安排</a>
+</h2>
+<p>台湾官方周三（11月4日）披露台湾总统马英九在新加坡与中国国家主席习近平会面的详细安排，并透露会面将在新加坡市中心香格里拉酒店举行。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_taiwan_china_xi_ma_meeting_reax" target="bbc-mirror">习马会即将举行 台湾朝野反应不一</a>
+</h2>
+<p>台湾总统府周二（11月3日）晚突然宣布，台湾总统马英九周六（7日）将在新加坡与中国国家主席习近平会面，在台湾引起朝野各方不同反应。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_taiwan_china_xi_ma_singapore_diplomacy" target="bbc-mirror">“习马会”：新加坡再次扮演两岸“桥梁角色”</a>
 </h2>
 <p>中国国家主席习近平将在周六（7日）与台湾总统马英九在新加坡会面。新加坡自1993年海峡两岸“汪辜会谈”后，再一次成为两岸高层会谈的“中立地点”。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_chinese_scholar_on_myanmars_election" target="bbc-mirror">中国学者谈缅甸大选：军方“仍掌控局面”</a>
 </h2>
 <p>缅甸大选即将到来之际，许多曾经期盼大步民主化的缅甸人都对此次大选结果不表乐观。那么，中国如何看待此次缅甸大选？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151103_vid_thailand_meteor" target="bbc-mirror">视频：泰国的“流星”奇景</a>
-</h2>
-<p>泰国一名网友的视频显示，有一道蓝色亮光划过天际。据信这是一颗超大的流星。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_fifa_gfb_search" target="bbc-mirror">德国足协陷漏税门 总部遭突击搜查</a>
-</h2>
-<p>继国际足联接连爆贿金丑闻之后，德国足协也陷税务丑闻，总部办公室遭警方突击搜查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
