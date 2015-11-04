@@ -118,7 +118,7 @@ rechts
 [摘编自其他媒体的内容，不代表德国之声的立场或观点]</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H0BG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：  "欧洲企业亦该了解《十三五》"</a>
 </h2>
@@ -175,7 +175,7 @@ rechts
 [摘编自其他媒体的内容，不代表德国之声的立场或观点]</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H0C2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“北京领导人不再矜持”</a>
 </h2>
