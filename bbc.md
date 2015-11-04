@@ -81,7 +81,7 @@
 </h2>
 <p>美国高级国防官员说， 美防长卡特向中国防长常万全表示， 美军将继续在南海巡航。 美中防长在一个地区防务会议期间进行40分钟会晤。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_taiwan_china_reactions" target="bbc-mirror">“习马会”即将上演引发两岸网友热议</a>
 </h2>
