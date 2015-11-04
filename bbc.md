@@ -21,7 +21,7 @@
 </h2>
 <p>对海峡两岸最高领导人习近平和马英九将在新加坡举行会谈，日本官方和舆论都显示出关注并做出评论。</p>
 <p>
-	<small> ============== 7分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_south_sudan_crash" target="bbc-mirror">南苏丹发生坠机事件 大约40人丧生</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>南海局势升温之际，中国海军4艘船舰如期对美国展开正式友好访问。美国海军表示，外国军舰对美国的友好访问能帮助建立信任和增进双方理解。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_taiwan_china_official_announcement" target="bbc-mirror">中国国台办：“习马会”双方领导人同意互称“先生”</a>
 </h2>
