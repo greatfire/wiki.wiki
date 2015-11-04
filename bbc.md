@@ -71,6 +71,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_xi-ma_meeting_92_consensus" target="bbc-mirror">观点：姗姗来迟的习马会乃 “九二共识”加强版</a>
+</h2>
+<p>和平年代，国共两党领袖能在70年后，在新加坡再度握手，展现以谈判代替对抗的精神，其历史意义肯定远超过“大陆的这番举动是否在帮助国民党竞选”的狭隘分析思路。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_russia_st_petersburg_business_1" target="bbc-mirror">在圣彼得堡看中俄经贸关系（上）</a>
 </h2>
 <p>BBC中文网记者子川到访圣彼得堡举办的工业展会，了解中国企业在俄罗斯的经贸活动。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>普京在国内依然广受支持，但也有人担心叙利亚会成为俄国下一个阿富汗。老兵说，“靠四处挥拳头，谁会羡慕和尊敬呢？”</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_egypt_president_interview" target="bbc-mirror">埃及总统塞西：我在带领国家走向民主</a>
 </h2>
@@ -123,17 +129,11 @@
 </h2>
 <p>在各方对中国在南海区域的活动未能取得共识之下，东盟防长峰会将在没有联合宣言发表的情况下结束。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_taiwan_xi_ma_meeting_plan" target="bbc-mirror">台湾官方披露“习马会”的详细安排</a>
 </h2>
 <p>台湾官方周三（11月4日）披露台湾总统马英九在新加坡与中国国家主席习近平会面的详细安排，并透露会面将在新加坡市中心香格里拉酒店举行。</p>
-<p>
-	<small> ============== 6小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_taiwan_china_xi_ma_meeting_reax" target="bbc-mirror">习马会即将举行 台湾朝野反应不一</a>
-</h2>
-<p>台湾总统府周二（11月3日）晚突然宣布，台湾总统马英九周六（7日）将在新加坡与中国国家主席习近平会面，在台湾引起朝野各方不同反应。</p>
 <p>
 	<small> ============== 6小时前</small>
 </p>
