@@ -104,7 +104,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H08F?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马习会 马英九登峰造极之作?</a>
 </h2>
