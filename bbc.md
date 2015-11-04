@@ -75,7 +75,7 @@
 </h2>
 <p>当台湾官方宣布马英九将于11月7日与习近平在新加坡会面之后，海峡两岸网友纷纷在BBC中文网脸书帐户及其它社交媒体平台上留言评论。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_syria_assad_moscow" target="bbc-mirror">叙利亚冲突：俄罗斯称阿萨德去留并非关键</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>台湾总统府发言人陈以信向BBC中文网证实，马英九总统将于11月7日前往新加坡，与中国国家主席习近平会面，就两岸议题交换意见。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_us_china_military" target="bbc-mirror">范长龙北京会晤哈里森讨论中美南海纠纷</a>
 </h2>
