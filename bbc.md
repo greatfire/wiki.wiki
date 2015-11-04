@@ -57,13 +57,13 @@
 </h2>
 <p>俄罗斯外交部表示，叙利亚总统阿萨德掌权并非关键问题，并且说这个问题要由叙利亚人民决定。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_ana_taiwan_china_re" target="bbc-mirror">观察：“习马会”上演的曲折路程</a>
 </h2>
 <p>台湾总统马英九将于11月7日前往新加坡与中国国家主席习近平会面。 这次历史性会面从最初酝酿到最终实现也经历了3年的时间。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_taiwan_china_ma_xi" target="bbc-mirror">“习马会”11月7日在新加坡登场</a>
 </h2>
@@ -105,13 +105,13 @@
 </h2>
 <p>《中共中央关于制定国民经济和社会发展第十三个五年规划的建议》提出在未来五年实现“法治政府基本建成”，中国律师王成就此发表了评论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_china_five_year_plan_wang" target="bbc-mirror">“遵守自定法律是法制政府的最低标准”</a>
 </h2>
 <p>《中共中央关于制定国民经济和社会发展第十三个五年规划的建议》提出在未来五年实现“法治政府基本建成”，中国律师王成就此发表了评论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151103_vid_taiwanartist" target="bbc-mirror">视频：台湾艺术家变废为宝搭建汽车模型</a>
 </h2>
