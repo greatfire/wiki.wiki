@@ -27,7 +27,7 @@
 </h2>
 <p>按照提交表决的大麻合法化计划，俄亥俄州将修改州法律，允许21岁以上的公民合法使用大麻。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151104_vid_xima_data" target="bbc-mirror">视频：[小资料] 习近平与马英九</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>台湾官方主管两岸事务的陆委会主委夏立言说，马英九与习近平即将在新加坡的会面，是中国大陆国台办主任张志军首先提出的。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_xi-ma_meeting_beijing_first" target="bbc-mirror">台湾陆委会：北京方面首先提出“习马会＂</a>
 </h2>
 <p>台湾官方主管两岸事务的陆委会主委夏立言说，马英九与习近平即将在新加坡的会面，是中国大陆国台办主任张志军首先提出的。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_japan_xi_ma_meeting" target="bbc-mirror">“习马会”引起日本政府和媒体关注</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>南苏丹总统的一位发言人说，机上人员中至少有两名幸存者，一名机组人员，一名儿童。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151104_fooc_russia_scars_afghanistan" target="bbc-mirror">记者来鸿：普京强势撕开那道阿富汗伤疤</a>
 </h2>
