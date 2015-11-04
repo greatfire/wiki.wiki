@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_romania_government_resign" target="bbc-mirror">罗马尼亚总理蓬塔在火灾抗议中宣布辞职</a>
+</h2>
+<p>罗马尼亚总理蓬塔在布加勒斯特出现大规模街头示威后宣布辞去总理职务，并且表示希望他的决定能够让示威者感到满意。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151104_new_vid_xima_meeting_rex" target="bbc-mirror">视频：“习马会”两岸官方与民间不同反应</a>
 </h2>
 <p>“习马会”两岸官方与民间不同反应</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>按照提交表决的大麻合法化计划，俄亥俄州将修改州法律，允许21岁以上的公民合法使用大麻。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151104_vid_xima_data" target="bbc-mirror">视频：[小资料] 习近平与马英九</a>
 </h2>
@@ -69,13 +75,13 @@
 </h2>
 <p>台湾官方主管两岸事务的陆委会主委夏立言说，马英九与习近平即将在新加坡的会面，是中国大陆国台办主任张志军首先提出的。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_xi-ma_meeting_beijing_first" target="bbc-mirror">台湾陆委会：北京方面首先提出“习马会＂</a>
 </h2>
 <p>台湾官方主管两岸事务的陆委会主委夏立言说，马英九与习近平即将在新加坡的会面，是中国大陆国台办主任张志军首先提出的。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_japan_xi_ma_meeting" target="bbc-mirror">“习马会”引起日本政府和媒体关注</a>
 </h2>
@@ -123,17 +129,11 @@
 </h2>
 <p>南苏丹总统的一位发言人说，机上人员中至少有两名幸存者，一名机组人员，一名儿童。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151104_fooc_russia_scars_afghanistan" target="bbc-mirror">记者来鸿：普京强势撕开那道阿富汗伤疤</a>
 </h2>
 <p>普京在国内依然广受支持，但也有人担心叙利亚会成为俄国下一个阿富汗。老兵说，“靠四处挥拳头，谁会羡慕和尊敬呢？”</p>
-<p>
-	<small> ============== 6小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_egypt_president_interview" target="bbc-mirror">埃及总统塞西：我在带领国家走向民主</a>
-</h2>
-<p>埃及总统塞西在接受BBC专访中为他签署的国家安全法令做出辩护，强调他仍然带领国家走向民主。</p>
 <p>
 	<small> ============== 6小时前</small>
 </p>
