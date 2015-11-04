@@ -63,13 +63,13 @@
 </h2>
 <p>视频资料显示移民希望离开英国在塞浦路斯的军事基地制造了一系列骚乱。那些人试图越过隔离栏，一个人喊着“我们是人，不是动物”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_asean_defence_south_china_sea" target="bbc-mirror">美国防长：美军将继续在南中国海巡航</a>
 </h2>
 <p>美国高级国防官员说， 美防长卡特向中国防长常万全表示， 美军将继续在南海巡航。 美中防长在一个地区防务会议期间进行40分钟会晤。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_taiwan_china_reactions" target="bbc-mirror">“习马会”即将上演引发两岸网友热议</a>
 </h2>
