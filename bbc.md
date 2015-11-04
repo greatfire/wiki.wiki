@@ -75,7 +75,7 @@
 </h2>
 <p>爆炸发生后，郑庆跃曾于首次新闻发布会上表示，发生事故的瑞海国际物流公司虽坐落在天津港区内，但二者没有隶属关系。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_maldives" target="bbc-mirror">马尔代夫宣布30天国家紧急状态</a>
 </h2>
@@ -123,13 +123,13 @@
 </h2>
 <p>中国国家主席习近平周六（7号）将与台湾总统马英九在新加坡会面，讨论两岸关系问题。这是自1949年后海峡两岸领导人首次会面。BBC中文网为您回顾中国和台湾两岸领导人的历史会面。　</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_myanmar_elections_young_entrepreneurs" target="bbc-mirror">特写：缅甸巨变 年轻企业家发现商机</a>
 </h2>
 <p>缅甸人期待通过本周日的大选改变他们的国家；而一群海内外的年轻企业家也希望从这一巨变带来的经济高速增长中获益。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_uk_media_xi_ma_historic_meeting" target="bbc-mirror">英媒谈“习马会”：希望与猜疑声中的“历史性会晤”</a>
 </h2>
