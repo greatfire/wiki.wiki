@@ -21,7 +21,7 @@
 </h2>
 <p>台湾官方周三（11月4日）披露台湾总统马英九在新加坡与中国国家主席习近平会面的详细安排，并透露会面将在新加坡市中心香格里拉酒店举行。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_taiwan_china_xi_ma_meeting_reax" target="bbc-mirror">习马会即将举行 台湾朝野反应不一</a>
 </h2>
