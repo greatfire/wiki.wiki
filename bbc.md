@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_china_airline_corruption" target="bbc-mirror">中国南航董事长司献民涉严重违纪被调查</a>
+</h2>
+<p>中国南方航空集团公司党组副书记、总经理，中国南方航空股份有限公司董事长司献民涉嫌严重违纪，目前正接受组织调查。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_romania_government_resign" target="bbc-mirror">罗马尼亚总理蓬塔在火灾抗议中宣布辞职</a>
 </h2>
 <p>罗马尼亚总理蓬塔在布加勒斯特出现大规模街头示威后宣布辞去总理职务，并且表示希望他的决定能够让示威者感到满意。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>对海峡两岸最高领导人习近平和马英九将在新加坡举行会谈，日本官方和舆论都显示出关注并做出评论。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_tianjin_blast_official" target="bbc-mirror">涉嫌玩忽职守 天津港总裁郑庆跃被免职</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_russia_st_petersburg_business_1" target="bbc-mirror">在圣彼得堡看中俄经贸关系（上）</a>
 </h2>
 <p>BBC中文网记者子川到访圣彼得堡举办的工业展会，了解中国企业在俄罗斯的经贸活动。</p>
-<p>
-	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_south_sudan_crash" target="bbc-mirror">南苏丹发生坠机事件 大约40人丧生</a>
-</h2>
-<p>南苏丹总统的一位发言人说，机上人员中至少有两名幸存者，一名机组人员，一名儿童。</p>
 <p>
 	<small> ============== 7小时前</small>
 </p>
