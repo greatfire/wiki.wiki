@@ -44,7 +44,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GzLT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东盟防长会议"谈崩" 联合声明流产</a>
 </h2>
@@ -75,7 +75,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GzE9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"马习会"周六上演 双方将互称"先生"</a>
 </h2>

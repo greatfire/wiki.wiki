@@ -45,7 +45,7 @@
 </h2>
 <p>中国国家主席习近平与台湾的中华民国总统马英九将于2015年11月7日（星期六）在新加坡举行历史性会面。我们制作的小资料，为大家介绍一下这两个人物。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_rabin_anniversary" target="bbc-mirror">历史回放：以色列前总理拉宾遇刺20周年</a>
 </h2>
