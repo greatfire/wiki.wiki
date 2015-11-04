@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_myanmar_elections_young_entrepreneurs" target="bbc-mirror">特写：缅甸巨变 年轻企业家发现商机</a>
+</h2>
+<p>缅甸人期待通过本周日的大选改变他们的国家；而一群海内外的年轻企业家也希望从这一巨变带来的经济高速增长中获益。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_nicaragua_canal_hkdn" target="bbc-mirror">尼加拉瓜大运河发言人：运河预计明年动工</a>
 </h2>
 <p>“尼加拉瓜大运河全国委员会”发言人（11月3日）表示，他期望这项重大工程可以在2016年动工，运河主体工程在动工5年后完成。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_asean_china_us_statement_drop" target="bbc-mirror">东盟防长在中美南海争议下取消发布联合宣言</a>
+</h2>
+<p>在各方对中国在南海区域的活动未能取得共识之下，东盟防长峰会将在没有联合宣言发表的情况下结束。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_taiwan_xi_ma_meeting_plan" target="bbc-mirror">台湾官方披露“习马会”的详细安排</a>
 </h2>
@@ -33,7 +45,7 @@
 </h2>
 <p>台湾总统府周二（11月3日）晚突然宣布，台湾总统马英九周六（7日）将在新加坡与中国国家主席习近平会面，在台湾引起朝野各方不同反应。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_taiwan_china_xi_ma_singapore_diplomacy" target="bbc-mirror">“习马会”：新加坡再次扮演两岸“桥梁角色”</a>
 </h2>
@@ -93,7 +105,7 @@
 </h2>
 <p>视频资料显示移民希望离开英国在塞浦路斯的军事基地制造了一系列骚乱。那些人试图越过隔离栏，一个人喊着“我们是人，不是动物”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_asean_defence_south_china_sea" target="bbc-mirror">美国防长：美军将继续在南中国海巡航</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_taiwan_china_ma_xi" target="bbc-mirror">“习马会”11月7日在新加坡登场</a>
 </h2>
 <p>台湾总统府发言人陈以信向BBC中文网证实，马英九总统将于11月7日前往新加坡，与中国国家主席习近平会面，就两岸议题交换意见。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_us_china_military" target="bbc-mirror">范长龙北京会晤哈里森讨论中美南海纠纷</a>
-</h2>
-<p>中国中央军委副主席范长龙星期二（11月3日）在北京会见了到访的美国太平洋总部司令哈里斯，双方就南海争执举行了会谈。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_us_china_military" target="bbc-mirror">范长龙北京会晤哈里斯讨论中美南海纠纷</a>
-</h2>
-<p>中国中央军委副主席范长龙在北京会见了到访的美国太平洋总部司令哈里斯，双方就南海争执举行了会谈。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
