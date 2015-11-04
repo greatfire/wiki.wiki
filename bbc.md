@@ -27,7 +27,7 @@
 </h2>
 <p>分析指出，马英九认为这次会晤会对国民党选情有所帮助。但有学者指出这次会晤可能产生副作用，习马会照片可能成为国民党有利的支持广告，但也可能适得其反。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_nicaragua_canal_hkdn" target="bbc-mirror">尼加拉瓜大运河发言人：运河预计明年动工</a>
 </h2>
