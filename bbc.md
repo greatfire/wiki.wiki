@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_egypt_president_interview" target="bbc-mirror">埃及总统塞西：我在带领国家走向民主</a>
+</h2>
+<p>埃及总统塞西在接受BBC专访中为他签署的国家安全法令做出辩护，强调他仍然带领国家走向民主。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_background_taiwan_china_leaders_meeting" target="bbc-mirror">新闻背景：两岸领导人历史会面</a>
 </h2>
 <p>中国国家主席习近平周六（7号）将与台湾总统马英九在新加坡会面，讨论两岸关系问题。这是自1949年后海峡两岸领导人首次会面。BBC中文网为您回顾中国和台湾两岸领导人的历史会面。　</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>台湾总统府周二（11月3日）晚突然宣布，台湾总统马英九周六（7日）将在新加坡与中国国家主席习近平会面，在台湾引起朝野各方不同反应。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_taiwan_china_xi_ma_singapore_diplomacy" target="bbc-mirror">“习马会”：新加坡再次扮演两岸“桥梁角色”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151103_taiwan_china_reactions" target="bbc-mirror">“习马会”即将上演引发两岸网友热议</a>
 </h2>
 <p>当台湾官方宣布马英九将于11月7日与习近平在新加坡会面之后，海峡两岸网友纷纷在BBC中文网脸书帐户及其它社交媒体平台上留言评论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151103_syria_assad_moscow" target="bbc-mirror">叙利亚冲突：俄罗斯称阿萨德去留并非关键</a>
-</h2>
-<p>俄罗斯外交部表示，叙利亚总统阿萨德掌权并非关键问题，并且说这个问题要由叙利亚人民决定。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
