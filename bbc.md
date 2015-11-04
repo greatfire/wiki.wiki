@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_canada_trudeau" target="bbc-mirror">加拿大新总理贾斯廷·特鲁多宣誓就职</a>
+</h2>
+<p>加拿大的新领导人贾斯廷·特鲁多宣誓就任总理，结束了加拿大保守党长达10年的执政。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_uk_china_cbbc_projects" target="bbc-mirror">英国吸引中国投资 100个项目北京亮相</a>
 </h2>
 <p>英中贸易协会年度中国境外投资大会在北京举行，英国100个投资项目向中国投资者做出展示。该协会指出，英国许多行业都具有巨大发展潜力。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_japan_xi_ma_meeting" target="bbc-mirror">“习马会”引起日本政府和媒体关注</a>
 </h2>
 <p>对海峡两岸最高领导人习近平和马英九将在新加坡举行会谈，日本官方和舆论都显示出关注并做出评论。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_tianjin_blast_official" target="bbc-mirror">涉嫌玩忽职守 天津港总裁郑庆跃被免职</a>
-</h2>
-<p>爆炸发生后，郑庆跃曾于首次新闻发布会上表示，发生事故的瑞海国际物流公司虽坐落在天津港区内，但二者没有隶属关系。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
