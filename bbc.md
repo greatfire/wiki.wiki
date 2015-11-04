@@ -81,7 +81,7 @@
 </h2>
 <p>BBC中文网邀请中国、北美、香港、英国的中国问题专家学者一起对中国未来五年的政治、经济、外交走势做前瞻分析。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_xi-ma_meeting_92_consensus" target="bbc-mirror">观点：姗姗来迟的习马会乃 “九二共识”加强版</a>
 </h2>
