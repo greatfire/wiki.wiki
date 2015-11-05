@@ -63,7 +63,7 @@
 </h2>
 <p>朱立伦原本是国民党内众人寄予厚望的下一代领导人，但是不到一年，他的声望急挫，究竟原因为何？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_taiwan_view_president_ma_xi_meeting" target="bbc-mirror">台湾学者：马英九“马习会”寻求自己在中国的历史定位</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>逃离暴政背井离乡，实现梦想的概率有多大呢？在韩国，脱北者孤独、漂泊，自杀死亡率相当于全国平均水平的三倍以上。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_uk_emergency_egypt" target="bbc-mirror">谨防恐怖袭击 英国暂停沙姆沙伊赫航线</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>即将展开的“马习会”于周三（4号）曝光，为两岸关系与台湾大选情势投下震撼弹。在作为分裂国家的韩国，相关消息也成为今早各家报纸的报道重点。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_south-china-sea_japan_china" target="bbc-mirror">日本政府暗示可能参加南海巡航</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>台湾总统马英九就其本周末即将与中国国家主席习近平会面说，美国在“马习会”没有扮演任何角色，但他有事先通知美方此事。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_xi_visit_vietnam" target="bbc-mirror">习近平抵达河内  中越海上争端尚存</a>
 </h2>

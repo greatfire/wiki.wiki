@@ -194,7 +194,7 @@
 而这项任务却是联邦总理府依然没有完成的。曾任该部主管的格罗布克虽然曾是纳粹成员，却可以安然无恙的继续参与决定战后德国的大政方针。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H0V2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：习近平会送台湾什么礼？</a>
 </h2>
