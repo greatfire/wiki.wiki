@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_ana_china_singapore_relations" target="bbc-mirror">分析：习近平访新加坡“奠定未来发展基础”</a>
+</h2>
+<p>今年是新中建交25周年纪念，习近平将在本周五（6日）、周六对新加坡进行国事访问，相信将进一步巩固两国友好关系。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_canada_trudeau" target="bbc-mirror">加拿大新总理贾斯廷·特鲁多宣誓就职</a>
 </h2>
 <p>加拿大的新领导人贾斯廷·特鲁多宣誓就任总理，结束了加拿大保守党长达10年的执政。</p>
@@ -39,25 +45,25 @@
 </h2>
 <p>英国政府宣布，当地时间周三晚从埃及旅游胜地沙姆沙伊赫飞往英国的航班推迟起飞，以便让英国航空专家小组对当地机场安全措施进行评估。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_uk_egypt_flights_security" target="bbc-mirror">加强安检 埃及旅游点飞英航班推迟起飞</a>
 </h2>
 <p>英国政府宣布，当地时间周三晚从埃及旅游胜地沙姆沙伊赫飞往英国的航班推迟起飞，以便让英国航空专家小组对当地机场安全措施进行评估。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_uk_egypt_flights_security" target="bbc-mirror">美英官员：俄客机极可能因炸弹爆炸失事</a>
 </h2>
 <p>美英两国官员表示，情报显示，本周一架俄罗斯客机从埃及旅游胜地起飞后在西奈半岛发生空难，极可能是爆炸装置造成的。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_uk_egypt_flights_security" target="bbc-mirror">加强安检 埃及旅游点返英航班推迟起飞</a>
 </h2>
 <p>英国政府宣布，当地时间周三晚从埃及旅游胜地沙姆沙伊赫飞往英国的所有航班推迟起飞，以便让英国航空专家小组对当地机场安全进行评估。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151104_uk_internet_survellance" target="bbc-mirror">英拟加强监管网络 上网记录将保留一年</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_ana_taiwan_china_president" target="bbc-mirror">分析：剩六个月的总统和还有九年的主席</a>
 </h2>
 <p>台湾总统马英九和中国国家主席主席习近平预定周末在新加坡举行会晤，这次习马会“历史性”的会谈，能谈些什么？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_xi-ma_meeting_beijing_first" target="bbc-mirror">台湾陆委会：北京方面首先提出“习马会”</a>
-</h2>
-<p>台湾官方主管两岸事务的陆委会主委夏立言说，马英九与习近平即将在新加坡的会面，是中国大陆国台办主任张志军首先提出的。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
