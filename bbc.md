@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_twletter_zhulilun" target="bbc-mirror">台湾来鸿：朱立伦的争议</a>
+</h2>
+<p>朱立伦原本是国民党内众人寄予厚望的下一代领导人，但是不到一年，他的声望急挫，究竟原因为何？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_taiwan_view_president_ma_xi_meeting" target="bbc-mirror">台湾学者：马英九“马习会”寻求自己在中国的历史定位</a>
 </h2>
 <p>台湾学者吴介民接受BBC中文网访问时认为，马英九与习近平会面真正的动机是“谋求自己在中国历史上的地位”。中国方面的动机则可能与“地缘战略”有关。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>日本内阁官房长官菅义伟周四（11月5日）在记者会上，对日本自卫队是否参加美军在南海的巡航行动说，“我们注视这一影响我国安全保障的问题，是今后应该充分研究的课题”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_myanmar_suu_kyi_nld" target="bbc-mirror">缅甸大选：昂山素季“将会高于总统”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_nato_war_games" target="bbc-mirror">北约举行最大规模军演 显示捍卫盟国决心</a>
 </h2>
 <p>北约秘书长斯托尔滕贝格表示，这项10年来最大规模的军事演习旨在表明北约捍卫所有盟国的决心。这番话明显是针对俄罗斯的威胁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_uk_china_cbbc_projects" target="bbc-mirror">英国吸引中国投资 100个项目北京亮相</a>
-</h2>
-<p>英中贸易协会年度中国境外投资大会在北京举行，英国100个投资项目向中国投资者做出展示。该协会指出，英国许多行业都具有巨大发展潜力。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
