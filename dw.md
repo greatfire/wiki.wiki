@@ -100,7 +100,7 @@
 [摘编自其他媒体的内容，不代表德国之声的立场或观点]</p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H0f8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中越签署多项协议 领导人闭门会谈</a>
 </h2>
@@ -159,7 +159,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H0YT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">研究：战后德国内政部充斥“前纳粹”</a>
 </h2>
