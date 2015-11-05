@@ -93,7 +93,7 @@
 </h2>
 <p>中国习近平主席对越南展开国事访问，河内以红地毯规格接待，包括邀请在国会演讲；双方政府意在修复关系，但民间出现抗议。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_china_postpone_retirement" target="bbc-mirror">中国正式推出延迟退休年龄政策</a>
 </h2>
