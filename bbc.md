@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_france_carrier_mideast" target="bbc-mirror">法国将部署航空母舰打击“伊斯兰国”</a>
+</h2>
+<p>法国总统奥朗德宣布，法国将部署“戴高乐”号航空母舰打击“伊斯兰国”极端组织。他说，这艘航母将对驻守在约旦和阿联酋的法国战机提供支援。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151105_china_ebrd_application" target="bbc-mirror">中国正式申请加入欧洲复兴开发银行</a>
 </h2>
 <p>中国已经正式申请加入欧洲复兴开发银行。如果成功，中国与欧洲的关系将日益紧密，并有利于中国扩大其在全球的影响力。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_south-china-sea_japan_china" target="bbc-mirror">日本政府暗示可能参加南海巡航</a>
 </h2>
 <p>日本内阁官房长官菅义伟周四（11月5日）在记者会上，对日本自卫队是否参加美军在南海的巡航行动说，“我们注视这一影响我国安全保障的问题，是今后应该充分研究的课题”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_myanmar_suu_kyi_nld" target="bbc-mirror">缅甸大选：昂山素季“将会高于总统”</a>
-</h2>
-<p>缅甸反对派领袖昂山素季表示，如果她所领导的全国民主联盟在周日举行的大选中胜出，她的地位“将会高于总统”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
