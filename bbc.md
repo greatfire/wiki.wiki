@@ -21,7 +21,13 @@
 </h2>
 <p>台湾总统马英九就其本周末即将与中国国家主席习近平会面说，美国在“马习会”没有扮演任何角色，但他有事先通知美方此事。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_xi_visit_vietnam" target="bbc-mirror">习近平抵达河内  中越海上争端犹存</a>
+</h2>
+<p>越南加入了美国主导的TPP，但也作为创始成员国加入了中国主导的亚投行。分析认为两国领导人正试图通过高层互访修补海上争端带来的紧张局面。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_xi_visit_vietnam" target="bbc-mirror">习近平访问越南  南海领土争端犹存</a>
 </h2>
@@ -32,6 +38,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_us_uss_ash_carter" target="bbc-mirror">美国防部长登罗斯福号 象征美对亚洲再平衡</a>
 </h2>
 <p>据路透社消息，正在马来西亚的美国国防部长卡特（Ash Carter）周四（5号）将登上正在南海巡航的美国航空母舰罗斯福号。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_myanmar_election_curtain" target="bbc-mirror">缅甸大选：两大政党的权力角逐</a>
+</h2>
+<p>超过90个党派将参加周日（11月8日）历史性的缅甸大选，但真正的竞争将在昂山素季的全国民主联盟和军方支持的联邦巩固与发展党之间展开。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_asean_defence_forum" target="bbc-mirror">中国：南海自由航行问题不应被夸大</a>
 </h2>
 <p>针对美国军舰最近在南海巡航，中国国防部长周三说，南海的自由航行问题不应被夸大，或者用作挑衅的借口。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_xi_vietnam_visit" target="bbc-mirror">习近平访越：官方“红地毯”和民间抗议</a>
-</h2>
-<p>中国习近平主席对越南展开国事访问，河内以红地毯规格接待，包括邀请在国会演讲；双方政府意在修复关系，但民间出现抗议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_china_postpone_retirement" target="bbc-mirror">中国正式推出延迟退休年龄政策</a>
-</h2>
-<p>中国将在第十三个五年规划期间推出推迟退休政策。人力资源和社会保障部部长曾经说，将在2017年正式推出延迟退休具体方案。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
