@@ -45,7 +45,7 @@
 </h2>
 <p>今年，欧盟28个成员国的经济增长预计将达到1.9%， 2016年将微升到2.0%， 而2017年则将升至2.1%。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151105_eu_migrants" target="bbc-mirror">欧盟：新抵难民总数两年内升至3百万</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>即将展开的“马习会”于周三（4号）曝光，为两岸关系与台湾大选情势投下震撼弹。在作为分裂国家的韩国，相关消息也成为今早各家报纸的报道重点。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_south-china-sea_japan_china" target="bbc-mirror">日本政府暗示可能参加南海巡航</a>
 </h2>
