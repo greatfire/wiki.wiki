@@ -21,13 +21,13 @@
 </h2>
 <p>民进党国际事务部副主任陈婉宜向BBC中文网指出，该党主席蔡英文并不反对两岸领导人会面，但是须符合三个条件。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151105_eu_economy_modest_recovery" target="bbc-mirror">欧盟经济明年将会有“小幅”复苏</a>
 </h2>
 <p>今年，欧盟28个成员国的经济增长预计将达到1.9%， 2016年将微升到2.0%， 而2017年则将升至2.1%。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151105_eu_migrants" target="bbc-mirror">欧盟：新抵难民总数两年内升至3百万</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>日本内阁官房长官菅义伟周四（11月5日）在记者会上，对日本自卫队是否参加美军在南海的巡航行动说，“我们注视这一影响我国安全保障的问题，是今后应该充分研究的课题”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_myanmar_suu_kyi_nld" target="bbc-mirror">缅甸大选：昂山素季“将会高于总统”</a>
 </h2>
