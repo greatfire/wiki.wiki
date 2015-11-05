@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_vietnam_china_xi" target="bbc-mirror">中越两国领导人会晤 双方媒体报道不同</a>
+</h2>
+<p>越共中央总书记阮富仲与正在访问越南的中共中央总书记、国家主席习近平举行会谈。两国媒体对会谈的报道体现了双方态度的细微差别。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_uk_egypt_flights" target="bbc-mirror">英国即将恢复飞往埃及沙姆沙伊赫航班</a>
 </h2>
 <p>英国宣布，航空公司从当地时间周五开始恢复飞往埃及旅游胜地沙姆沙伊赫的航班，但规定乘客只能够携带手提行李。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>英国各大报纸星期四（5日）继续报道和评论中共领导人习近平和台湾总统马英九将在本周六（7日）在新加坡举行的历史性会晤。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151105_vid_fishery" target="bbc-mirror">视频：南中国海捕鱼危机</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>绦虫并不罕见，但进入人体内的绦虫细胞“疯狂分裂繁殖”而成恶性肿瘤，导致它们寄生于其中的人死亡，却十分罕见。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_taiwan_zhulilun" target="bbc-mirror">国民党朱立伦称马两岸方向＂絶对正确＂</a>
 </h2>
@@ -93,13 +99,13 @@
 </h2>
 <p>俄国敦促慎言西奈半岛俄罗斯民航客机空难原因，称迄今为止各种说法仍只是“揣测”。英国决定停飞埃及沙姆沙伊赫航线。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151105_vid_xi_vietnam" target="bbc-mirror">视频：习近平访问越南进行国事访问</a>
 </h2>
 <p>中国国家主席习近平周四（5日）中午抵达河内，开始对越南进行为期两天的国事访问。这是中国最高领导人9年来首次对越南进行的访问。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_twletter_zhulilun" target="bbc-mirror">台湾来鸿：朱立伦的争议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151105_fooc_nkorea_hidden_problem" target="bbc-mirror">记者来鸿：自由有价—朝鲜叛逃者之悲</a>
 </h2>
 <p>逃离暴政背井离乡，实现梦想的概率有多大呢？在韩国，脱北者孤独、漂泊，自杀死亡率相当于全国平均水平的三倍以上。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_uk_emergency_egypt" target="bbc-mirror">谨防恐怖袭击 英国暂停沙姆沙伊赫航线</a>
-</h2>
-<p>英国决定停飞所有前往埃及沙姆沙伊赫的民航班机，安全评估完成后再恢复航线。此前，美英情报显示本周西奈半岛一架俄罗斯客机空难极可能是爆炸装置造成的。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

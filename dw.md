@@ -114,7 +114,7 @@
 负责。一名俄裔"伊斯兰国"武装分子周三在一段视频中威胁说："你以为你派飞机、战车、军人过来就能摧毁我们的国家？你想错了，你会后悔的。……我们干下来的那架客机就是最好的证明。我们不会满足于此，我们还要冲进你们的屋子整死你们。"</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H0pj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧元区经济明年将“小幅”复苏</a>
 </h2>
@@ -135,7 +135,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H0kf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：经济与政治的算计</a>
 </h2>
@@ -436,7 +436,7 @@
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H0T2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国防长登航母  巡航举动受关注</a>
 </h2>
