@@ -33,7 +33,7 @@
 </h2>
 <p>缅甸反对派领袖昂山素季表示，如果她所领导的全国民主联盟在周日举行的大选中胜出，她的地位“将会高于总统”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_taiwan_china_ma-yingjeou" target="bbc-mirror">马英九指“习马会”曾事先知会美方</a>
 </h2>
