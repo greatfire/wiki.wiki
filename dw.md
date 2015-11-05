@@ -17,6 +17,91 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H0kf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：经济与政治的算计</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) <b>奥地利《新闻报》</b>的评论认为，尽管"马习会"有着很强的象征意义，但是周六的这场会晤并不会带来重大转变。"中共总书记习近平已经多次明确表示，他在台湾问题上不会作出让步：台湾属于中国，台湾问题要在'这代人'的时间内解决。习近平将利用这次会晤来改变其'亚太地区熊孩子'的形象，他还要为国民党的选战助一臂之力，向外界展示台海关系能够有多么地和平——不过，这种和平必须以'一个中国'为前提。"文章指出，习近平想要趁亲中的马英九卸任之前，尽快、尽可能多地巩固一些东西，因为"尤其是在台湾的年轻人中间，反对亲中政策的声音在不断增长。他们想和威权主义的老大哥保持距离，认为这位老大哥会危害台湾年轻的民主。2016年1月的台湾总统大选中，获胜的很有可能是对北京不友好的民进党。届时，北京很可能再次展现其獠牙。"</p>
+<p>
+<b>《法兰克福评论报》</b>将"马习会"比作婚姻危机中的一次重大突破。该报评论写道："中国的国家主席与台湾的总统本周末将举行有史以来的首次会谈，这是历史性的一步。但是，相比两岸进一步接近，台海关系由此转坏也不是不可能。不少人猜测，北京在这项对话建议背后，还暗藏着一些谋划。而在互相承认对方国家地位的问题上，两岸双方也将依然强硬：对于台湾而言，这事关政治自决权；对于中国而言，这事关领土完整之原则问题。双方都不能作出让步。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18830805/18824865" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18824865_404,00.jpg" alt="Taiwanischer Präsident Ma Ying Jeou und chinesischer Präsident Xi Jinping" title="他俩会晤并不是因为突然热爱和平"></a>
+<p>他俩会晤并不是因为突然热爱和平</p>
+</div> <p>
+<b>德国《世界报》</b>则刊发评论指出，两岸最高领导人时隔60多年再次会晤，可不是因为他们突然变得热爱和平，"而是出于经济以及政治上的算计。习近平迄今的强硬外交策略惹人注意，中国在东海以及南海领土争端中的野心在亚太地区以及华盛顿都引发了不安。而现在北京方面提出的对话建议，则起到了改善气氛的作用。对于马英九而言，他的第二任期即将结束，'马习会'将为他博得不少声望。至于这是否能够帮助国民党的选战，则是另一回事了。" </p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%A9%AC%E8%8B%B1%E4%B9%9D%E6%84%BF%E5%81%9A%E6%90%AD%E6%A1%A5%E4%BA%BA-%E6%9C%9B%E9%A2%86%E5%AF%BC%E4%BA%BA%E4%BC%9A%E9%9D%A2%E5%B8%B8%E6%80%81%E5%8C%96/a-18829418" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">马英九愿做搭桥人 望领导人会面常态化</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾总统马英九周四表示希望“马习会”成为两岸领导人会面常态化第一步。民进党总统参选人蔡英文就此表示，若顺利当选，任内不排除与习近平会面。 (05.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%A9%AC%E4%B9%A0%E4%BC%9A-%E9%A9%AC%E8%8B%B1%E4%B9%9D%E7%99%BB%E5%B3%B0%E9%80%A0%E6%9E%81%E4%B9%8B%E4%BD%9C/a-18828423" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">马习会 马英九登峰造极之作?</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>马习会将在周六（11月7日）于新加坡举行。马、习为何这个时候同意会面？对两岸关系的发展、台湾的选举会产什么影响？专家有不同解读。 (04.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%A9%AC%E4%B9%A0%E4%BC%9A%E5%91%A8%E5%85%AD%E4%B8%8A%E6%BC%94-%E5%8F%8C%E6%96%B9%E5%B0%86%E4%BA%92%E7%A7%B0%E5%85%88%E7%94%9F/a-18824945" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">"马习会"周六上演 双方将互称"先生"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾总统马英九与中国国家主席习近平周六将以两岸领导人身份及名义在新加坡进行历史性会晤，并商定在见面时互称"先生"。民进党主席蔡英文强调，对等尊严、公开透明、不涉及政治前提是不能被牺牲的底线。
+(04.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B9%A0%E9%A9%AC%E4%BC%9A%E6%98%AF%E5%8F%8C%E6%96%B9%E6%A3%8B%E7%9B%98%E4%B8%8A%E7%9A%84%E6%A3%8B%E5%AD%90/a-18825841" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访："习马会是双方棋盘上的棋子"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾总统马英九与中国国家主席习近平在新加坡的会面，将是海峡两岸最高领导人首次会晤。中国政治和历史学者章立凡就此接受了德国之声的专访。
+(04.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E5%8C%97%E4%BA%AC%E9%A2%86%E5%AF%BC%E4%BA%BA%E4%B8%8D%E5%86%8D%E7%9F%9C%E6%8C%81/a-18828658" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：“北京领导人不再矜持”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>马英九与习近平即将举行的会面引起国际媒体的广泛关注。德国墨卡托基金会中国问题研究中心（MERICS）的学者龙纳诚接受德国之声专访，提供第三方视角。 (04.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%BC%9A%E9%80%81%E5%8F%B0%E6%B9%BE%E4%BB%80%E4%B9%88%E7%A4%BC/a-18829836" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：习近平会送台湾什么礼？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>“马习会”将对两岸未来作出承诺吗？时评人长平认为，马英九被要求严守程序，习近平却如独行大侠，这种不对等制度性决定了任何承诺都不可靠。 (05.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>《新奥斯纳布吕克报》</b>刊发评论认为，北京方面的对话提议，再次展现出了其外交政策的灵活性。评论指出："尽管从法理上而言，中华人民共和国与中华民国之间仍然处于战争状态，但是中国也十分清楚台海关系保持稳定的价值所在。这一价值既体现在经济利益上，也体现在中国和美国在亚太地区争夺主导权的斗争中。所以，对于中共领导层而言，确保一个不对北京持完全敌视态度的政府主政台湾就显得十分重要。不过，马习会可能反而会对国民党的选情产生不利影响。马英九迄今为止的接近大陆政策，为他以及国民党带来了低迷的民意支持率以及抗议活动。"</p>
+<p>
+<b>《法兰克福汇报》</b>的评论则指出，相对台湾的在野党，国民党是北京方面更愿意面对的对话伙伴。"但是马英九对大陆的和缓政策也遭到越来越多的台湾人反对，他们担心自己的利益被出卖。而现在，北京试图通过最高层对话来减小其强势政策所带来的损失。2016年初的台湾总统大选在即，反对党信心满满地准备将国民党赶下台，这也正是北京竭力想阻止的。而一旦台湾想要独立，大陆甚至将作出战争威胁。"作者在评论末尾希望，这场"马习会"能够促使北京在台海问题上采取理智一些的态度。"台湾人不喜欢中华人民共和国，但台湾人也不是罔顾一切的冒险家。"</p>
+<p>
+[摘编自其他媒体的内容，不代表德国之声的立场或观点]</p>
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H0f8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中越签署多项协议 领导人闭门会谈</a>
 </h2>
 <p>
@@ -302,7 +387,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H0KA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄客机或因“爆炸装置”坠毁</a>
 </h2>
@@ -767,24 +852,6 @@ rechts
 台湾媒体引述国民党主席、总统参选人朱立伦则指出，马习会是两岸关系非常重要的里程碑，在九二共识基础上，两岸关系能进一步发展，奠定互信机制，降低过去敌对状况，对于目前推动的经贸协定都用正面帮助。</p>
 <p>
 亲民党总统参选人宋楚瑜表示，马英九与习近平能以两岸领导人身份，在两岸分治的前提下务实安排会面，有助于稳定东亚目前动荡的局势，也可进一步化解两岸长期对立的政治状态，是两岸间突破性的一步。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GzEJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">保时捷卷入大众丑闻  叫停卡宴销售</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）保时捷表示，暂停卡宴（见图）的销售是该公司自愿作出的决定。涉及的是2014年起生产的车型。本周一，美国环保局向大众发出指责，认为其在奥迪、保时捷和大众3.0排量的柴油车操纵尾气排放测试数据，涉及的车型包括卡宴和奥迪A8。大众、奥迪和保时捷否认了这项指控。</p>
-<p>
-今年9月，大众承认，全球各地的1100万辆车上被安装了操纵尾气排放数据的软件。</p>
-<p>
-本周二（11月3日），大众再次表示，约80万辆柴油车和汽油车的实际CO2排放量与产品规格并不一致。这家德国汽车制造公司估计，大众因此面临约20亿欧元的经济损失。</p>
-<p>
-尽管二氧化碳对人体无害，但是这种温室气体是导致全球变暖的主要原因之一。最近几年，欧盟不断收紧二氧化碳排放限制。</p>
-<p>
-大众一名发言人表示，这些问题汽车包括柴油车和一小部分汽油车。大众新董事会主席兼首席执行官马蒂亚斯·穆勒 （Matthias Müller)再次表示，将毫不留情，彻底查清事件，他说："我们将不惜一切代价，也不会顾忌任何人。这是一个痛苦的过程，但是我们别无选择。"</p>
 
 </p>
 <p>
