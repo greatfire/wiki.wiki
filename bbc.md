@@ -119,6 +119,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_xi_visit_vietnam" target="bbc-mirror">习近平抵达河内  中越签署了多项协议</a>
+</h2>
+<p>越南加入了美国主导的TPP，但也作为创始成员国加入了中国主导的亚投行。分析认为两国领导人正试图通过高层互访修补海上争端带来的紧张局面。</p>
+<p>
+	<small> ============== 9小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_us_uss_ash_carter" target="bbc-mirror">美国防部长登罗斯福号 象征美对亚洲再平衡</a>
 </h2>
 <p>据路透社消息，正在马来西亚的美国国防部长卡特（Ash Carter）周四（5号）将登上正在南海巡航的美国航空母舰罗斯福号。</p>
@@ -130,12 +136,6 @@
 <p>超过90个党派将参加周日（11月8日）历史性的缅甸大选，但真正的竞争将在昂山素季的全国民主联盟和军方支持的联邦巩固与发展党之间展开。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_south-china_sea_us_china" target="bbc-mirror">五角大楼发言人：美国南海巡航就是要挑战“越权主张”</a>
-</h2>
-<p>美国五角大楼发言人戴维斯周三（11月4日）在华盛顿外国记者中心表示，美国军舰在南海并非是无害通过，而是自由航行通过。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
