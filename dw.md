@@ -41,7 +41,7 @@
 其中的一个可能合作领域位于中国的邻国哈萨克斯坦。欧洲复兴开发银行计划在今后数年内向该国投资10亿欧元，以帮助该国经济摆脱对油气出口的依赖。同时，哈萨克斯坦也是中国"一带一路"规划的重要一环，因此中国很可能对欧洲复兴开发银行的该投资计划感兴趣。</p>
 </p>
 <p>
-	<small> ============== 7分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H0rk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉莎空乘宣布周五起罢工一周</a>
 </h2>
@@ -61,7 +61,7 @@
 
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H0qr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德执政联盟就快速审批难民申请达成一致</a>
 </h2>
@@ -399,7 +399,7 @@
 而这项任务却是联邦总理府依然没有完成的。曾任该部主管的格罗布克虽然曾是纳粹成员，却可以安然无恙的继续参与决定战后德国的大政方针。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H0V2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：习近平会送台湾什么礼？</a>
 </h2>
@@ -534,7 +534,7 @@
 埃及民航部长卡迈勒(Hossam Kamal)本周三表示，飞机黑匣子的数据已经读取，调查人员正在进行检查，但录音记录仪在坠毁中部分损坏，因此要需要很多时间才能整理出有用信息。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H0KA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英暂停埃旅游地飞英航班</a>
 </h2>
