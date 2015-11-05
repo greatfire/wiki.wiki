@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151105_press_review" target="bbc-mirror">英媒：“习马会”到底要达到什么目的？</a>
+</h2>
+<p>英国各大报纸星期四（5日）继续报道和评论中共领导人习近平和台湾总统马英九将在本周六（7日）在新加坡举行的历史性会晤。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151105_vid_fishery" target="bbc-mirror">视频：南中国海捕鱼危机</a>
+</h2>
+<p>南中国海渔业捕捞过度问题，严重威胁捕鱼业前途。 专家和香港业界都指出，区内国家管理好捕鱼才能让渔民生计持续。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/11/151105_tapeworm_cancer" target="bbc-mirror">罕见病例：人体内长“绦虫癌”不治身亡</a>
 </h2>
 <p>绦虫并不罕见，但进入人体内的绦虫细胞“疯狂分裂繁殖”而成恶性肿瘤，导致它们寄生于其中的人死亡，却十分罕见。</p>
@@ -87,7 +99,7 @@
 </h2>
 <p>日本内阁官房长官菅义伟周四（11月5日）在记者会上，对日本自卫队是否参加美军在南海的巡航行动说，“我们注视这一影响我国安全保障的问题，是今后应该充分研究的课题”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_myanmar_suu_kyi_nld" target="bbc-mirror">缅甸大选：昂山素季“将会高于总统”</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>越南加入了美国主导的TPP，但也作为创始成员国加入了中国主导的亚投行。分析认为两国领导人正试图通过高层互访修补海上争端带来的紧张局面。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_us_uss_ash_carter" target="bbc-mirror">美国防部长登罗斯福号 象征美对亚洲再平衡</a>
-</h2>
-<p>据路透社消息，正在马来西亚的美国国防部长卡特（Ash Carter）周四（5号）将登上正在南海巡航的美国航空母舰罗斯福号。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_myanmar_election_curtain" target="bbc-mirror">缅甸大选：两大政党的权力角逐</a>
-</h2>
-<p>超过90个党派将参加周日（11月8日）历史性的缅甸大选，但真正的竞争将在昂山素季的全国民主联盟和军方支持的联邦巩固与发展党之间展开。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
