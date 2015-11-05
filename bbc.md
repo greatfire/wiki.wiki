@@ -75,7 +75,7 @@
 </h2>
 <p>中国南方航空集团公司党组副书记、总经理，中国南方航空股份有限公司董事长司献民涉嫌严重违纪，目前正接受组织调查。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_romania_government_resign" target="bbc-mirror">罗马尼亚总理蓬塔在火灾抗议中宣布辞职</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>中国习近平主席对越南展开国事访问，河内以红地毯规格接待，包括邀请在国会演讲；双方政府意在修复关系，但民间出现抗议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_china_postpone_retirement" target="bbc-mirror">中国正式推出延迟退休年龄政策</a>
 </h2>
