@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_russia_plane_crash" target="bbc-mirror">俄国：慎言西奈半岛俄民航客机空难原因</a>
+</h2>
+<p>俄国敦促慎言西奈半岛俄罗斯民航客机空难原因，称迄今为止各种说法仍只是“揣测”。英国决定停飞埃及沙姆沙伊赫航线。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151105_vid_xi_vietnam" target="bbc-mirror">视频：习近平访问越南进行国事访问</a>
+</h2>
+<p>中国国家主席习近平周四（5日）中午抵达河内，开始对越南进行为期两天的国事访问。这是中国最高领导人9年来首次对越南进行的访问。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_twletter_zhulilun" target="bbc-mirror">台湾来鸿：朱立伦的争议</a>
 </h2>
 <p>朱立伦原本是国民党内众人寄予厚望的下一代领导人，但是不到一年，他的声望急挫，究竟原因为何？</p>
@@ -124,18 +136,6 @@
 <p>今年是新中建交25周年纪念，习近平将在本周五（6日）、周六对新加坡进行国事访问，相信将进一步巩固两国友好关系。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_canada_trudeau" target="bbc-mirror">加拿大新总理贾斯廷·特鲁多宣誓就职</a>
-</h2>
-<p>加拿大的新领导人贾斯廷·特鲁多宣誓就任总理，结束了加拿大保守党长达10年的执政。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_nato_war_games" target="bbc-mirror">北约举行最大规模军演 显示捍卫盟国决心</a>
-</h2>
-<p>北约秘书长斯托尔滕贝格表示，这项10年来最大规模的军事演习旨在表明北约捍卫所有盟国的决心。这番话明显是针对俄罗斯的威胁。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
