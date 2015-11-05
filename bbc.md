@@ -21,7 +21,7 @@
 </h2>
 <p>即将展开的“马习会”于周三（4号）曝光，为两岸关系与台湾大选情势投下震撼弹。在作为分裂国家的韩国，相关消息也成为今早各家报纸的报道重点。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_south-china-sea_japan_china" target="bbc-mirror">日本政府暗示可能参加南海巡航</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>台湾总统马英九就其本周末即将与中国国家主席习近平会面说，美国在“马习会”没有扮演任何角色，但他有事先通知美方此事。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_xi_visit_vietnam" target="bbc-mirror">习近平抵达河内  中越海上争端犹存</a>
 </h2>
