@@ -31,7 +31,7 @@
 <p>
 美联社报道指出，马来西亚国防部长希沙姆丁·侯赛因（Hishammuddin Hussein）将伴随卡特登上航母，此举凸现了美国在亚太地区加强防务伙伴关系的努力。</p></p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H0RI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国针对难民的暴力事件急剧增加</a>
 </h2>
@@ -113,7 +113,7 @@
 埃及民航部长卡迈勒(Hossam Kamal)本周三表示，飞机黑匣子的数据已经读取，调查人员正在进行检查，但录音记录仪在坠毁中部分损坏，因此要需要很多时间才能整理出有用信息。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H0KA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英暂停埃旅游地飞英航班</a>
 </h2>
