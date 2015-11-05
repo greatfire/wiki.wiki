@@ -87,7 +87,7 @@
 </h2>
 <p>美国五角大楼发言人戴维斯周三（11月4日）在华盛顿外国记者中心表示，美国军舰在南海并非是无害通过，而是自由航行通过。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_myanmar_democracy_china" target="bbc-mirror">中国学者：缅甸希望“可控民主化”</a>
 </h2>
