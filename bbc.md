@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_south-china-sea_japan_china" target="bbc-mirror">日本政府暗示可能参加南海巡航</a>
+</h2>
+<p>日本内阁官房长官菅义伟周四（11月5日）在记者会上，对日本自卫队是否参加美军在南海的巡航行动说，“我们注视这一影响我国安全保障的问题，是今后应该充分研究的课题”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_taiwan_china_ma-yingjeou" target="bbc-mirror">马英九指“习马会”曾事先知会美方</a>
 </h2>
 <p>台湾总统马英九就其本周末即将与中国国家主席习近平会面说，美国在“马习会”没有扮演任何角色，但他有事先通知美方此事。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151104_new_vid_xima_meeting_rex" target="bbc-mirror">视频：“习马会”两岸官方与民间不同反应</a>
 </h2>
 <p>“习马会”两岸官方与民间不同反应</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_asean_defence_forum" target="bbc-mirror">中国：南海自由航行问题不应被夸大</a>
-</h2>
-<p>针对美国军舰最近在南海巡航，中国国防部长周三说，南海的自由航行问题不应被夸大，或者用作挑衅的借口。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
