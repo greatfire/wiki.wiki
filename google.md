@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.fcczp.com/scholar/">http://www.fcczp.com/scholar/</a></li>
-    <li><a href="http://www.wesou.org/">http://www.wesou.org/</a></li>
-    <li><a href="https://g.eeload.com/imghp">https://g.eeload.com/imghp</a></li>
+<li><a href="http://guge.pro/">http://guge.pro/</a></li>
     <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
+    <li><a href="http://gg.cellmean.com/imghp">http://gg.cellmean.com/imghp</a></li>
+    <li><a href="http://jiuweisoso.wallpai.com/">http://jiuweisoso.wallpai.com/</a></li>
     <li><a href="https://google.xface.me/imghp">https://google.xface.me/imghp</a></li>
     </ul>
