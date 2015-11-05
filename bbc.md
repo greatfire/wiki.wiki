@@ -63,7 +63,7 @@
 </h2>
 <p>英国各大报纸星期四（5日）继续报道和评论中共领导人习近平和台湾总统马英九将在本周六（7日）在新加坡举行的历史性会晤。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151105_vid_fishery" target="bbc-mirror">视频：南中国海捕鱼危机</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>绦虫并不罕见，但进入人体内的绦虫细胞“疯狂分裂繁殖”而成恶性肿瘤，导致它们寄生于其中的人死亡，却十分罕见。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_taiwan_zhulilun" target="bbc-mirror">国民党朱立伦称马两岸方向＂絶对正确＂</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>习近平先生的新加坡之旅“旋风19小时”周末登场，“习马会”突现狮城的大戏震惊四方，简直追得上当年由周恩来和基辛格操盘的中美建交大片。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151105_vid_ma_press" target="bbc-mirror">视频：马英九说要建立两岸领袖会面制度化</a>
 </h2>
