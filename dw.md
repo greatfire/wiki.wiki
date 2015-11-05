@@ -41,7 +41,7 @@
 其中的一个可能合作领域位于中国的邻国哈萨克斯坦。欧洲复兴开发银行计划在今后数年内向该国投资10亿欧元，以帮助该国经济摆脱对油气出口的依赖。同时，哈萨克斯坦也是中国"一带一路"规划的重要一环，因此中国很可能对欧洲复兴开发银行的该投资计划感兴趣。</p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H0rk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉莎空乘宣布周五起罢工一周</a>
 </h2>
@@ -61,7 +61,7 @@
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H0qr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德执政联盟就快速审批难民申请达成一致</a>
 </h2>
@@ -436,7 +436,7 @@
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H0T2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国防长登航母  巡航举动受关注</a>
 </h2>
