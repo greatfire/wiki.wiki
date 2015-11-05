@@ -51,7 +51,7 @@
 </h2>
 <p>两岸领导人历史性的会晤即将在新加坡登场，而先前多次拒绝与马英九见面的习近平为何改变心意？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_taiwan_china_meet_dpp" target="bbc-mirror">民进党：马习会安排是“不公开透明”</a>
 </h2>
