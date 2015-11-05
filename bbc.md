@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_skorea_media_taiwan_china_xi-ma-meeting" target="bbc-mirror">韩媒：“马习会”为两岸关系与台湾选情投下震撼弹</a>
+</h2>
+<p>即将展开的“马习会”于周三（4号）曝光，为两岸关系与台湾大选情势投下震撼弹。在作为分裂国家的韩国，相关消息也成为今早各家报纸的报道重点。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_south-china-sea_japan_china" target="bbc-mirror">日本政府暗示可能参加南海巡航</a>
 </h2>
 <p>日本内阁官房长官菅义伟周四（11月5日）在记者会上，对日本自卫队是否参加美军在南海的巡航行动说，“我们注视这一影响我国安全保障的问题，是今后应该充分研究的课题”。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_myanmar_suu_kyi_nld" target="bbc-mirror">缅甸大选：昂山素季“将会高于总统”</a>
+</h2>
+<p>缅甸反对派领袖昂山素季表示，如果她所领导的全国民主联盟在周日举行的大选中胜出，她的地位“将会高于总统”。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_taiwan_china_ma-yingjeou" target="bbc-mirror">马英九指“习马会”曾事先知会美方</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_china_airline_corruption" target="bbc-mirror">中国南航董事长司献民涉严重违纪被调查</a>
 </h2>
 <p>中国南方航空集团公司党组副书记、总经理，中国南方航空股份有限公司董事长司献民涉嫌严重违纪，目前正接受组织调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_romania_government_resign" target="bbc-mirror">罗马尼亚总理蓬塔在火灾抗议中宣布辞职</a>
-</h2>
-<p>罗马尼亚总理蓬塔在布加勒斯特出现大规模街头示威后宣布辞去总理职务，并且表示希望他的决定能够让示威者感到满意。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151104_new_vid_xima_meeting_rex" target="bbc-mirror">视频：“习马会”两岸官方与民间不同反应</a>
-</h2>
-<p>“习马会”两岸官方与民间不同反应</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
