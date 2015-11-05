@@ -93,7 +93,7 @@
 </h2>
 <p>英国政府将向议会提交一项新的网络监管法案，规定网络服务公司必须储存公民过去12个月里的网站访问记录。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_china_airline_corruption" target="bbc-mirror">中国南航董事长司献民涉严重违纪被调查</a>
 </h2>
