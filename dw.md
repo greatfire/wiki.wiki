@@ -42,7 +42,7 @@
 埃及民航部长卡迈勒(Hossam Kamal)本周三表示，飞机黑匣子的数据已经读取，调查人员正在进行检查，但录音记录仪在坠毁中部分损坏，因此要需要很多时间才能整理出有用信息。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H0KA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国暂停埃及旅游地飞英国航班</a>
 </h2>
@@ -65,7 +65,7 @@
 埃及民航部长卡迈勒(Hossam Kamal)本周三表示，飞机黑匣子的数据已经读取，调查人员正在进行检查，但录音记录仪在坠毁中部分损坏，因此要需要很多时间才能整理出有用信息。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H0KA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英暂停埃旅游地飞英航班， 俄客机极可能被炸弹炸毁</a>
 </h2>
@@ -88,7 +88,7 @@
 埃及民航部长卡迈勒(Hossam Kamal)本周三表示，飞机黑匣子的数据已经读取，调查人员正在进行检查，但录音记录仪在坠毁中部分损坏，因此要需要很多时间才能整理出有用信息。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H0BG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"欧洲企业亦该了解《十三五》"</a>
 </h2>
