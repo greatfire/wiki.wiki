@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_south-china_sea_us_china" target="bbc-mirror">五角大楼发言人：美国南海巡航就是要挑战“越权主张”</a>
+</h2>
+<p>美国五角大楼发言人戴维斯周三（11月4日）在华盛顿外国记者中心表示，美国军舰在南海并非是无害通过，而是自由航行通过。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_myanmar_democracy_china" target="bbc-mirror">中国学者：缅甸希望“可控民主化”</a>
 </h2>
 <p>作为邻国，缅甸四年前起的政治变革引发了中国的关注。那么，中国如何看待此次缅甸大选？又如何看缅甸近年来的政治改革？</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_rabin_anniversary" target="bbc-mirror">历史回放：以色列前总理拉宾遇刺20周年</a>
 </h2>
 <p>20年前的11月5日，时任以色列总理拉宾 （Yitzhak Rabin）遇刺身亡，震惊世界舆论，也对中东局势发展造成严重冲击</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_sg_foreign_office_arrange_xi-ma_meeting" target="bbc-mirror">新加坡外交部: 应两岸之邀安排“习马会”</a>
-</h2>
-<p>新加坡外交部发出文告形容, “习马会”是自1949年海峡两岸关系历史上的一个“里程碑”</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
