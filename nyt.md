@@ -70,6 +70,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151102/c02wanda/" target="nyt-mirror">王健林首谈权贵股东</a>
+</h2>
+<p>王健林承认习近平的姐姐齐桥桥、姐夫邓家贵曾入股万达，但公司IPO前已将所持股份出售或转让。王健林称此举放弃了巨大财富，证明习近平“治家更严”。                Adam Dean for The New York Times                大连万达集团董事长王健林。                香港——中国一位房地产巨头表示，在其公司首次公开发行股票前两个月，中国国家主席的亲属出售了他们所持的公司股份，错过了一笔资本收益“财富”，他说，证明这件事没有涉及腐败。房地产巨头王健林上周四在哈佛的一个论坛上被问及一个《纽约时报》的调查报道，他用对报道的反驳作了回答。当被...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151104/c04india/" target="nyt-mirror">印度Uber司机因强奸乘客被判终身监禁</a>
 </h2>
 <p>周二，一名原Uber司机因强奸女乘客被德里一家法院判处终身监禁。Uber曾在今年1月宣布，将在印度开始对司机进行背景调查，以确保乘客安全。新德里——本周二，参与了诉讼的检察官阿图尔·希里瓦斯塔瓦(Atul Shrivastava)说，一名拼车服务Uber曾经的司机因强奸乘客被德里一家法院判处终身监禁。10月20日，这个名叫希夫·库马尔·亚达夫(Shiv Kumar Yadav)的司机被判定强奸并危及一名女性生命、绑架以及刑事恐吓罪名成立。希里瓦斯塔瓦说，终身监禁至自然死亡是最高量刑。亚达夫因在新德里强奸一名26岁的女子被定罪。该女子说，她在12月通过Uber订了车，然后在车上睡着了，结果在一个...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151104/c04taiwan/" target="nyt-mirror">历史性的“习马会”：两岸领导人将首次会晤</a>
 </h2>
 <p>中国国家主席习近平和台湾总统马英九本周六将在新加坡会面。这将是1949年以来两岸领导人首次会晤。国台办说双方同意互称“先生”；台湾表示不会签订任何协议。                Left, pool photo by Dan Kitwood; right, Lam Yik Fei for The New York Times                中国国家主席习近平和台湾总统马英九将于周六会面。                香港——台湾总统发言人本周三一早宣布，中国国家主席和台湾总统本周六将在新加坡会面。这将是1949年共产革命将中国一分为二以来首次这样的会面。两岸之间长期存在...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20151104/c04athlete-reader/" target="nyt-mirror">雄性激素过高的女运动员获准正常参赛</a>
-</h2>
-<p>瑞士的体育仲裁法庭称，国际田联不能因女运动员体内雄性激素过多而阻止其参加女性体育赛事。印度短跑女选手杜提·常德便因睾丸素过多而受参赛资格的质疑。(翻译：钱克纲)                Graham Crouch for The New York Times                有人建议杜提·常德服用抑制荷尔蒙的药物，或通过手术来抑制睾丸素。但她没有听从这些建议。她说：“我只想保持自我，然后继续战斗。”                                    Graham Crouch for The New York Times                 ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
