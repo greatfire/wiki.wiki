@@ -117,7 +117,7 @@
 </h2>
 <p>超过90个党派将参加周日（11月8日）历史性的缅甸大选，但真正的竞争将在昂山素季的全国民主联盟和军方支持的联邦巩固与发展党之间展开。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_south-china_sea_us_china" target="bbc-mirror">五角大楼发言人：美国南海巡航就是要挑战“越权主张”</a>
 </h2>
