@@ -27,7 +27,7 @@
 </h2>
 <p>据路透社消息，正在马来西亚的美国国防部长卡特（Ash Carter）周四（5号）将登上正在南海巡航的美国航空母舰罗斯福号。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_south-china_sea_us_china" target="bbc-mirror">五角大楼发言人：美国南海巡航就是要挑战“越权主张”</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>作为邻国，缅甸四年前起的政治变革引发了中国的关注。那么，中国如何看待此次缅甸大选？又如何看缅甸近年来的政治改革？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_ana_china_singapore_relations" target="bbc-mirror">分析：习近平访新加坡“奠定未来发展基础”</a>
 </h2>
