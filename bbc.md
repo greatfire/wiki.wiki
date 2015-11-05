@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/11/151105_tapeworm_cancer" target="bbc-mirror">罕见病例：人体内长“绦虫癌”不治身亡</a>
+</h2>
+<p>绦虫并不罕见，但进入人体内的绦虫细胞“疯狂分裂繁殖”而成恶性肿瘤，导致它们寄生于其中的人死亡，却十分罕见。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_taiwan_zhulilun" target="bbc-mirror">国民党朱立伦称马两岸方向＂絶对正确＂</a>
+</h2>
+<p>台湾执政的国民党主席朱立伦在马习会前夕表示，马英九七年多来的两岸政策方向＂絶对正确＂，他并说马习会对台湾有利。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_russia_plane_crash" target="bbc-mirror">俄国：慎言西奈半岛俄民航客机空难原因</a>
 </h2>
 <p>俄国敦促慎言西奈半岛俄罗斯民航客机空难原因，称迄今为止各种说法仍只是“揣测”。英国决定停飞埃及沙姆沙伊赫航线。</p>
@@ -124,18 +136,6 @@
 <p>美国五角大楼发言人戴维斯周三（11月4日）在华盛顿外国记者中心表示，美国军舰在南海并非是无害通过，而是自由航行通过。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_myanmar_democracy_china" target="bbc-mirror">中国学者：缅甸希望“可控民主化”</a>
-</h2>
-<p>作为邻国，缅甸四年前起的政治变革引发了中国的关注。那么，中国如何看待此次缅甸大选？又如何看缅甸近年来的政治改革？</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_ana_china_singapore_relations" target="bbc-mirror">分析：习近平访新加坡“奠定未来发展基础”</a>
-</h2>
-<p>今年是新中建交25周年纪念，习近平将在本周五（6日）、周六对新加坡进行国事访问，相信将进一步巩固两国友好关系。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
