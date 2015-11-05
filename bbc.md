@@ -117,7 +117,7 @@
 </h2>
 <p>英国决定停飞所有前往埃及沙姆沙伊赫的民航班机，安全评估完成后再恢复航线。此前，美英情报显示本周西奈半岛一架俄罗斯客机空难极可能是爆炸装置造成的。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_skorea_media_taiwan_china_xi-ma-meeting" target="bbc-mirror">韩媒：“马习会”为两岸关系与台湾选情投下震撼弹</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>日本内阁官房长官菅义伟周四（11月5日）在记者会上，对日本自卫队是否参加美军在南海的巡航行动说，“我们注视这一影响我国安全保障的问题，是今后应该充分研究的课题”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_myanmar_suu_kyi_nld" target="bbc-mirror">缅甸大选：昂山素季“将会高于总统”</a>
 </h2>
