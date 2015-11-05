@@ -27,7 +27,7 @@
 </h2>
 <p>法国总统奥朗德宣布，法国将部署“戴高乐”号航空母舰打击“伊斯兰国”极端组织。他说，这艘航母将对驻守在约旦和阿联酋的法国战机提供支援。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151105_china_ebrd_application" target="bbc-mirror">中国正式申请加入欧洲复兴开发银行</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>俄国敦促慎言西奈半岛俄罗斯民航客机空难原因，称迄今为止各种说法仍只是“揣测”。英国决定停飞埃及沙姆沙伊赫航线。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151105_vid_xi_vietnam" target="bbc-mirror">视频：习近平访问越南进行国事访问</a>
 </h2>
 <p>中国国家主席习近平周四（5日）中午抵达河内，开始对越南进行为期两天的国事访问。这是中国最高领导人9年来首次对越南进行的访问。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_twletter_zhulilun" target="bbc-mirror">台湾来鸿：朱立伦的争议</a>
 </h2>
