@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_taiwan_view_president_ma_xi_meeting" target="bbc-mirror">台湾学者：马英九“马习会”寻求自己在中国的历史定位</a>
+</h2>
+<p>台湾学者吴介民接受BBC中文网访问时认为，马英九与习近平会面真正的动机是“谋求自己在中国历史上的地位”。中国方面的动机则可能与“地缘战略”有关。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_china_taiwan_xi_ma_meeting_singapore" target="bbc-mirror">大家谈中国：狮城“习马会”－谁的盛宴谁的王</a>
 </h2>
 <p>习近平先生的新加坡之旅“旋风19小时”周末登场，“习马会”突现狮城的大戏震惊四方，简直追得上当年由周恩来和基辛格操盘的中美建交大片。</p>
@@ -111,7 +117,7 @@
 </h2>
 <p>今年是新中建交25周年纪念，习近平将在本周五（6日）、周六对新加坡进行国事访问，相信将进一步巩固两国友好关系。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_canada_trudeau" target="bbc-mirror">加拿大新总理贾斯廷·特鲁多宣誓就职</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_uk_china_cbbc_projects" target="bbc-mirror">英国吸引中国投资 100个项目北京亮相</a>
 </h2>
 <p>英中贸易协会年度中国境外投资大会在北京举行，英国100个投资项目向中国投资者做出展示。该协会指出，英国许多行业都具有巨大发展潜力。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_uk_egypt_flights_security" target="bbc-mirror">埃及旅游点返英航班推迟 等待安全评估</a>
-</h2>
-<p>英国政府宣布，当地时间周三晚从埃及旅游胜地沙姆沙伊赫飞往英国的航班推迟起飞，以便让英国航空专家小组对当地机场安全措施进行评估。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
