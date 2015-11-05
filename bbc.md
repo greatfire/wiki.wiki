@@ -81,7 +81,7 @@
 </h2>
 <p>台湾总统馬英九在与中国国家主席习近平见面前举行记者会，表示要建立兩岸領導人會面的制度化，把橋搭好，未來無論誰當上總統都能很快上橋渡河。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151105_fooc_nkorea_hidden_problem" target="bbc-mirror">记者来鸿：自由有价—朝鲜叛逃者之悲</a>
 </h2>
