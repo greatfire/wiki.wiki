@@ -51,7 +51,7 @@
 </h2>
 <p>民进党国际事务部副主任陈婉宜向BBC中文网指出，该党主席蔡英文并不反对两岸领导人会面，但是须符合三个条件。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151105_eu_economy_modest_recovery" target="bbc-mirror">欧盟经济明年将会有“小幅”复苏</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>南中国海渔业捕捞过度问题，严重威胁捕鱼业前途。 专家和香港业界都指出，区内国家管理好捕鱼才能让渔民生计持续。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/11/151105_tapeworm_cancer" target="bbc-mirror">罕见病例：人体内长“绦虫癌”不治身亡</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>台湾执政的国民党主席朱立伦在马习会前夕表示，马英九七年多来的两岸政策方向＂絶对正确＂，他并说马习会对台湾有利。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_russia_plane_crash" target="bbc-mirror">俄国：慎言西奈半岛俄民航客机空难原因</a>
 </h2>
