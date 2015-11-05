@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://hisbig.com/imghp">http://hisbig.com/imghp</a></li>
-    <li><a href="http://googo.cf/imghp">http://googo.cf/imghp</a></li>
-    <li><a href="https://hei.so/imghp">https://hei.so/imghp</a></li>
-    <li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
-    <li><a href="http://hk.kuaiso.com/">http://hk.kuaiso.com/</a></li>
+<li><a href="http://g.linkscholar.org/">http://g.linkscholar.org/</a></li>
+    <li><a href="http://gfsoso.hao136.com/">http://gfsoso.hao136.com/</a></li>
+    <li><a href="http://jiuweisoso.wallpai.com/">http://jiuweisoso.wallpai.com/</a></li>
+    <li><a href="https://google.xface.me/imghp">https://google.xface.me/imghp</a></li>
+    <li><a href="http://www.googfen.com/">http://www.googfen.com/</a></li>
     </ul>
