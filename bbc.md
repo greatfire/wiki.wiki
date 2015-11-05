@@ -57,7 +57,7 @@
 </h2>
 <p>今年，欧盟28个成员国的经济增长预计将达到1.9%， 2016年将微升到2.0%， 而2017年则将升至2.1%。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151105_eu_migrants" target="bbc-mirror">欧盟：新抵难民总数两年内升至3百万</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>朱立伦原本是国民党内众人寄予厚望的下一代领导人，但是不到一年，他的声望急挫，究竟原因为何？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_taiwan_view_president_ma_xi_meeting" target="bbc-mirror">台湾学者：马英九“马习会”寻求自己在中国的历史定位</a>
 </h2>
