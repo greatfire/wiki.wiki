@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_china_taiwan_xi_ma_meeting_singapore" target="bbc-mirror">大家谈中国：狮城“习马会”－谁的盛宴谁的王</a>
+</h2>
+<p>习近平先生的新加坡之旅“旋风19小时”周末登场，“习马会”突现狮城的大戏震惊四方，简直追得上当年由周恩来和基辛格操盘的中美建交大片。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151105_vid_ma_press" target="bbc-mirror">视频：马英九说要建立两岸领袖会面制度化</a>
 </h2>
 <p>台湾总统馬英九在与中国国家主席习近平见面前举行记者会，表示要建立兩岸領導人會面的制度化，把橋搭好，未來無論誰當上總統都能很快上橋渡河。</p>
@@ -26,6 +32,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151105_fooc_nkorea_hidden_problem" target="bbc-mirror">记者来鸿：自由有价—朝鲜叛逃者之悲</a>
 </h2>
 <p>逃离暴政背井离乡，实现梦想的概率有多大呢？在韩国，脱北者孤独、漂泊，自杀死亡率相当于全国平均水平的三倍以上。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_uk_emergency_egypt" target="bbc-mirror">谨防恐怖袭击 英国暂停沙姆沙伊赫航线</a>
+</h2>
+<p>英国决定停飞所有前往埃及沙姆沙伊赫的民航班机，安全评估完成后再恢复航线。此前，美英情报显示本周西奈半岛一架俄罗斯客机空难极可能是爆炸装置造成的。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -75,7 +87,7 @@
 </h2>
 <p>据路透社消息，正在马来西亚的美国国防部长卡特（Ash Carter）周四（5号）将登上正在南海巡航的美国航空母舰罗斯福号。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_myanmar_election_curtain" target="bbc-mirror">缅甸大选：两大政党的权力角逐</a>
 </h2>
@@ -93,7 +105,7 @@
 </h2>
 <p>作为邻国，缅甸四年前起的政治变革引发了中国的关注。那么，中国如何看待此次缅甸大选？又如何看缅甸近年来的政治改革？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_ana_china_singapore_relations" target="bbc-mirror">分析：习近平访新加坡“奠定未来发展基础”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_uk_egypt_flights_security" target="bbc-mirror">埃及旅游点返英航班推迟 等待安全评估</a>
 </h2>
 <p>英国政府宣布，当地时间周三晚从埃及旅游胜地沙姆沙伊赫飞往英国的航班推迟起飞，以便让英国航空专家小组对当地机场安全措施进行评估。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_uk_egypt_flights_security" target="bbc-mirror">加强安检 埃及旅游点飞英航班推迟起飞</a>
-</h2>
-<p>英国政府宣布，当地时间周三晚从埃及旅游胜地沙姆沙伊赫飞往英国的航班推迟起飞，以便让英国航空专家小组对当地机场安全措施进行评估。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_uk_egypt_flights_security" target="bbc-mirror">美英官员：俄客机极可能因炸弹爆炸失事</a>
-</h2>
-<p>美英两国官员表示，情报显示，本周一架俄罗斯客机从埃及旅游胜地起飞后在西奈半岛发生空难，极可能是爆炸装置造成的。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
