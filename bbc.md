@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_ana_ma_xi_taiwan" target="bbc-mirror">马习会：两岸领导人会面制度化抗台独？</a>
+</h2>
+<p>两岸领导人历史性的会晤即将在新加坡登场，而先前多次拒绝与马英九见面的习近平为何改变心意？</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_taiwan_china_meet_dpp" target="bbc-mirror">民进党：马习会安排是“不公开透明”</a>
 </h2>
 <p>民进党国际事务部副主任陈婉宜向BBC中文网指出，该党主席蔡英文并不反对两岸领导人会面，但是须符合三个条件。</p>
@@ -130,12 +136,6 @@
 <p>缅甸反对派领袖昂山素季表示，如果她所领导的全国民主联盟在周日举行的大选中胜出，她的地位“将会高于总统”。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_taiwan_china_ma-yingjeou" target="bbc-mirror">马英九指“习马会”曾事先知会美方</a>
-</h2>
-<p>台湾总统马英九就其本周末即将与中国国家主席习近平会面说，美国在“马习会”没有扮演任何角色，但他有事先通知美方此事。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
