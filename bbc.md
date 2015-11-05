@@ -93,19 +93,19 @@
 </h2>
 <p>越南加入了美国主导的TPP，但也作为创始成员国加入了中国主导的亚投行。分析认为两国领导人正试图通过高层互访修补海上争端带来的紧张局面。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_xi_visit_vietnam" target="bbc-mirror">习近平抵达河内  中越海上争端犹存</a>
 </h2>
 <p>越南加入了美国主导的TPP，但也作为创始成员国加入了中国主导的亚投行。分析认为两国领导人正试图通过高层互访修补海上争端带来的紧张局面。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_xi_visit_vietnam" target="bbc-mirror">习近平访问越南  南海领土争端犹存</a>
 </h2>
 <p>越南加入了美国主导的TPP，但也作为创始成员国加入了中国主导的亚投行。分析认为两国领导人正试图通过高层互访修补领土争端带来的紧张局面。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_us_uss_ash_carter" target="bbc-mirror">美国防部长登罗斯福号 象征美对亚洲再平衡</a>
 </h2>
