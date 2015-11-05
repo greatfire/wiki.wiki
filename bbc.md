@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_uk_egypt_flights" target="bbc-mirror">英国即将恢复飞往埃及沙姆沙伊赫航班</a>
+</h2>
+<p>英国宣布，航空公司从当地时间周五开始恢复飞往埃及旅游胜地沙姆沙伊赫的航班，但规定乘客只能够携带手提行李。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_vietnam_china_xi_giang" target="bbc-mirror">分析：从习近平访问看中越领导层差距</a>
 </h2>
 <p>BBC越南语部编辑阮江分析中国国家主席习近平访问越南，比较中越两个共产党国家的现状。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_uk_emergency_egypt" target="bbc-mirror">谨防恐怖袭击 英国暂停沙姆沙伊赫航线</a>
 </h2>
 <p>英国决定停飞所有前往埃及沙姆沙伊赫的民航班机，安全评估完成后再恢复航线。此前，美英情报显示本周西奈半岛一架俄罗斯客机空难极可能是爆炸装置造成的。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_skorea_media_taiwan_china_xi-ma-meeting" target="bbc-mirror">韩媒：“马习会”为两岸关系与台湾选情投下震撼弹</a>
-</h2>
-<p>即将展开的“马习会”于周三（4号）曝光，为两岸关系与台湾大选情势投下震撼弹。在作为分裂国家的韩国，相关消息也成为今早各家报纸的报道重点。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
