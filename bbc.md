@@ -21,7 +21,7 @@
 </h2>
 <p>台湾总统马英九就其本周末即将与中国国家主席习近平会面说，美国在“马习会”没有扮演任何角色，但他有事先通知美方此事。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_xi_visit_vietnam" target="bbc-mirror">习近平访问越南  南海领土争端犹存</a>
 </h2>
