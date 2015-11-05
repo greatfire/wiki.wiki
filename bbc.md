@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_vietnam_china_xi_giang" target="bbc-mirror">分析：从习近平访问看中越领导层差距</a>
+</h2>
+<p>BBC越南语部编辑阮江分析中国国家主席习近平访问越南，比较中越两个共产党国家的现状。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_france_carrier_mideast" target="bbc-mirror">法国将部署航空母舰打击“伊斯兰国”</a>
 </h2>
 <p>法国总统奥朗德宣布，法国将部署“戴高乐”号航空母舰打击“伊斯兰国”极端组织。他说，这艘航母将对驻守在约旦和阿联酋的法国战机提供支援。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>中国已经正式申请加入欧洲复兴开发银行。如果成功，中国与欧洲的关系将日益紧密，并有利于中国扩大其在全球的影响力。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_ana_ma_xi_taiwan" target="bbc-mirror">马习会：两岸领导人会面制度化抗台独？</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>台湾总统馬英九在与中国国家主席习近平见面前举行记者会，表示要建立兩岸領導人會面的制度化，把橋搭好，未來無論誰當上總統都能很快上橋渡河。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151105_fooc_nkorea_hidden_problem" target="bbc-mirror">记者来鸿：自由有价—朝鲜叛逃者之悲</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_skorea_media_taiwan_china_xi-ma-meeting" target="bbc-mirror">韩媒：“马习会”为两岸关系与台湾选情投下震撼弹</a>
 </h2>
 <p>即将展开的“马习会”于周三（4号）曝光，为两岸关系与台湾大选情势投下震撼弹。在作为分裂国家的韩国，相关消息也成为今早各家报纸的报道重点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_south-china-sea_japan_china" target="bbc-mirror">日本政府暗示可能参加南海巡航</a>
-</h2>
-<p>日本内阁官房长官菅义伟周四（11月5日）在记者会上，对日本自卫队是否参加美军在南海的巡航行动说，“我们注视这一影响我国安全保障的问题，是今后应该充分研究的课题”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
