@@ -33,7 +33,7 @@
 </h2>
 <p>中国已经正式申请加入欧洲复兴开发银行。如果成功，中国与欧洲的关系将日益紧密，并有利于中国扩大其在全球的影响力。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_ana_ma_xi_taiwan" target="bbc-mirror">马习会：两岸领导人会面制度化抗台独？</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>台湾学者吴介民接受BBC中文网访问时认为，马英九与习近平会面真正的动机是“谋求自己在中国历史上的地位”。中国方面的动机则可能与“地缘战略”有关。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_china_taiwan_xi_ma_meeting_singapore" target="bbc-mirror">大家谈中国：狮城“习马会”－谁的盛宴谁的王</a>
 </h2>
