@@ -45,7 +45,7 @@
 
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H0bC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">昂山素季大选前放话：若胜选将"高于总统"</a>
 </h2>
@@ -247,7 +247,7 @@
 <p>
 美联社报道指出，马来西亚国防部长希沙姆丁·侯赛因（Hishammuddin Hussein）将伴随卡特登上航母，此举凸现了美国在亚太地区加强防务伙伴关系的努力。</p></p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H0RI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国针对难民的暴力事件急剧增加</a>
 </h2>
