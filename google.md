@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://gfss.cc.wallpai.com/scholar/"
+                <!-- <td><a href="http://www.gufen163.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://gg.cytbj.com/imghp">http://gg.cytbj.com/imghp</a></li>
+<li><a href="http://www.fcczp.com/imghp">http://www.fcczp.com/imghp</a></li>
+    <li><a href="http://gg.cytbj.com/scholar/">http://gg.cytbj.com/scholar/</a></li>
     <li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
-    <li><a href="https://www.guge119.com/imghp">https://www.guge119.com/imghp</a></li>
-    <li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
-    <li><a href="http://whatsoo.com/">http://whatsoo.com/</a></li>
+    <li><a href="http://www.ggooo.net/imghp">http://www.ggooo.net/imghp</a></li>
+    <li><a href="http://www.gufen163.com/">http://www.gufen163.com/</a></li>
     </ul>
