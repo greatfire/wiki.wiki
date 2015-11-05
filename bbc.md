@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_myanmar_democracy_china" target="bbc-mirror">中国学者：缅甸希望“可控民主化”</a>
+</h2>
+<p>作为邻国，缅甸四年前起的政治变革引发了中国的关注。那么，中国如何看待此次缅甸大选？又如何看缅甸近年来的政治改革？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_ana_china_singapore_relations" target="bbc-mirror">分析：习近平访新加坡“奠定未来发展基础”</a>
 </h2>
 <p>今年是新中建交25周年纪念，习近平将在本周五（6日）、周六对新加坡进行国事访问，相信将进一步巩固两国友好关系。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_canada_trudeau" target="bbc-mirror">加拿大新总理贾斯廷·特鲁多宣誓就职</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>英国政府将向议会提交一项新的网络监管法案，规定网络服务公司必须储存公民过去12个月里的网站访问记录。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_china_airline_corruption" target="bbc-mirror">中国南航董事长司献民涉严重违纪被调查</a>
 </h2>
@@ -87,13 +93,13 @@
 </h2>
 <p>“习马会”两岸官方与民间不同反应</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_asean_defence_forum" target="bbc-mirror">中国：南海自由航行问题不应被夸大</a>
 </h2>
 <p>针对美国军舰最近在南海巡航，中国国防部长周三说，南海的自由航行问题不应被夸大，或者用作挑衅的借口。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_xi_vietnam_visit" target="bbc-mirror">习近平访越：官方“红地毯”和民间抗议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_sg_foreign_office_arrange_xi-ma_meeting" target="bbc-mirror">新加坡外交部: 应两岸之邀安排“习马会”</a>
 </h2>
 <p>新加坡外交部发出文告形容, “习马会”是自1949年海峡两岸关系历史上的一个“里程碑”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151104_ana_taiwan_china_president" target="bbc-mirror">分析：剩六个月的总统和还有九年的主席</a>
-</h2>
-<p>台湾总统马英九和中国国家主席主席习近平预定周末在新加坡举行会晤，这次习马会“历史性”的会谈，能谈些什么？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
