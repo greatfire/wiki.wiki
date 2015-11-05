@@ -33,7 +33,7 @@
 </h2>
 <p>美国五角大楼发言人戴维斯周三（11月4日）在华盛顿外国记者中心表示，美国军舰在南海并非是无害通过，而是自由航行通过。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_myanmar_democracy_china" target="bbc-mirror">中国学者：缅甸希望“可控民主化”</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>加拿大的新领导人贾斯廷·特鲁多宣誓就任总理，结束了加拿大保守党长达10年的执政。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_nato_war_games" target="bbc-mirror">北约举行最大规模军演 显示捍卫盟国决心</a>
 </h2>
 <p>北约秘书长斯托尔滕贝格表示，这项10年来最大规模的军事演习旨在表明北约捍卫所有盟国的决心。这番话明显是针对俄罗斯的威胁。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_uk_china_cbbc_projects" target="bbc-mirror">英国吸引中国投资 100个项目北京亮相</a>
 </h2>
