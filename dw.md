@@ -17,6 +17,61 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H0RI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国针对难民的暴力事件急剧增加</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国《世界报》援引联邦刑警局的统计数字报道，今年以来已发生了104起针对难民营的暴力袭击事件，其中53起是纵火袭击案。而去年全年的同类案件只有28起。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%8F%B8%E6%B3%95%E9%83%A8%E9%95%BF%E8%A6%81%E6%B1%82%E5%9D%9A%E5%86%B3%E4%BF%9D%E6%8A%A4%E9%9A%BE%E6%B0%91/a-18824660" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德司法部长要求坚决保护难民</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>难民继续大量涌入之际，德国国内上周末发生多起袭击难民和难民住所事件。联邦司法部长马斯呼吁广大公民站出来，坚决反对仇视难民情绪，对难民伸出援手，提供保护。
+(03.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%B2%E7%82%B8%E6%AF%81%E9%9A%BE%E6%B0%91%E8%90%A5%E5%BE%B7%E6%9E%81%E5%8F%B3%E5%9B%A2%E4%BC%99%E8%A2%AB%E6%8D%95/a-18800674" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欲炸毁难民营？德极右团伙被捕 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国巴伐利亚州警方很可能避免了一场针对难民的袭击。在一次突击检查中，他们发现一伙准备在班贝格向难民营投掷炸药的极右分子。 (22.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%BB%87%E5%A4%96%E6%83%85%E7%BB%AA%E5%8A%A0%E5%89%A7-%E9%9A%BE%E6%B0%91%E4%B8%8D%E6%96%AD%E9%81%AD%E8%A2%AD%E5%87%BB/a-18609373" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国仇外情绪加剧 难民不断遭袭击</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>最近以来德国仇外情绪有增无减，接二连三发生袭击难民事件。巴符州州长因此邀请各界代表就难民数量不断增加的问题进行磋商。
+(27.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+除暴力犯罪行为外，包括煽动宣传以及鼓动民族仇视等其他犯罪活动今年上升至637件，同比增加3倍。仅今年第三季度就有303件犯罪案件被记录在案。</p>
+<p>
+<b>要求建立保护区</b></p>
+<p>
+难民住所经营者对此表示震惊。德国新教慈善机构主席里力（Ulrich Lilie）对媒体说，"我们正在经历20年来最严重的种族和极右翼暴力浪潮。"目前迹象显示，袭击目标也开始对准已经有人居住的难民住所。里力说，在难民住宅区建起保护区可能是明智的，也是必要的。</p>
+<p>
+这名教会慈善人士对安全部门的不作为提出批评。在他看来，只有少数纵火案被调查出结果，而这样的成绩不能令人接受。"只有彻底、迅速地追缉犯罪行为才是对阻止暴力进一步升级作出的贡献。"</p>
+<p>
+极右翼分子退出机构的创办者瓦格纳（Bernd Wagner）认为，目前仇外暴力的密集程度同上世纪九十年代相比有过之无不及。"有很多因素组合到了一起。如果暴力得不到有效压制，不久之后便会出现死亡案例。"</p>
+
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H0KA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄客机或因“爆炸装置”坠毁</a>
 </h2>
 <p>
@@ -696,26 +751,6 @@ rechts
 《大公报》在1902年在天津创刊，已经有过百年历史，期间经历过停刊、复刊。 1949年中华人民共和国成立后，在中共港澳工委领导下，在香港出版发行，现时与《文汇报》和《香港商报》为香港三大亲北京的报章。根据香港中文大学传播与民意调查中心，2013年发布关于「市民对传媒公信力的评分」的调查研究，《大公报》在二十一份香港报章中，名列二十。</p>
 
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GyuW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国将交还澳门贪污官员非法资产</a>
-</h2>
-<p>
-
-<p>
-（德国之声中文网）澳门特区政府周二发表声明称，英国驻港澳总领事和澳门特区政府签署证明书，澳门前运输工务司长欧文龙"在海外的多数非法资产"将被归还给澳门。</p>
-<p>
-澳门前运输工务司长欧文龙2008年因受贿及洗钱罪被判29年有期徒刑，目前正在监狱服刑。澳门特区政府在法庭宣判后展开冻结欧文龙在英国资产的程序。</p>
-<p>
-澳门行政法务司司长陈海帆表示，英国将向澳门特区政府返还2800多万英镑，相当于3.5亿澳门币。澳门此前已经追回欧文龙存放在香港的近4.4亿澳门币贿款。陈海帆指出，迄今欧文龙在海外的资产，绝大部分已经成功追回。</p>
-<p>
-欧文龙在1999年至2006年间担任澳门运输工务司长，2006年12月被澳门廉政公署依贪污罪嫌逮捕。欧文龙在7年任期间累积个人财富超过1000万美元，是当时他的家庭收入的57倍。</p>
-<p>
-英国驻香港及澳门总领事吴若兰（Caroline Wilson）表示，英国在2007年7月首次与澳门就此进行商议，经过漫长的等待和复杂的程序，终于获得今日的成果。香港《信报》引述陈海帆表示，没收贪腐海外资产是执行之中较难实施的环节，双方政府此次成功合作，有赖《联合国反腐败公约》的强大效力，该公约中的资产追回及返还机制是今日澳门与英国展开合作的法律基础。</p>
-<p>
-欧阳龙在2012年法庭的第三阶段审理中又因为3项洗钱及6项受贿案被判有罪。当时的调查结果披露，香港富商刘銮雄及罗杰承曾向欧文龙行贿2000万港币，换取五幅土地批给。澳门法院去年3月裁定刘銮雄及罗杰贿赂罪成立，各获刑5年。但由于澳门与香港之间并无引渡协议，两人迄今未入监服刑。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
