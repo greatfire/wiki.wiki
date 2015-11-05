@@ -21,7 +21,7 @@
 </h2>
 <p>越南加入了美国主导的TPP，但也作为创始成员国加入了中国主导的亚投行。分析认为两国领导人正试图通过高层互访修补领土争端带来的紧张局面。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_us_uss_ash_carter" target="bbc-mirror">美国防部长登罗斯福号 象征美对亚洲再平衡</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>英中贸易协会年度中国境外投资大会在北京举行，英国100个投资项目向中国投资者做出展示。该协会指出，英国许多行业都具有巨大发展潜力。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_uk_egypt_flights_security" target="bbc-mirror">埃及旅游点返英航班推迟 等待安全评估</a>
 </h2>
