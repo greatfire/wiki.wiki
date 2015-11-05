@@ -63,7 +63,7 @@
 </h2>
 <p>英国决定停飞所有前往埃及沙姆沙伊赫的民航班机，安全评估完成后再恢复航线。此前，美英情报显示本周西奈半岛一架俄罗斯客机空难极可能是爆炸装置造成的。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_skorea_media_taiwan_china_xi-ma-meeting" target="bbc-mirror">韩媒：“马习会”为两岸关系与台湾选情投下震撼弹</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>缅甸反对派领袖昂山素季表示，如果她所领导的全国民主联盟在周日举行的大选中胜出，她的地位“将会高于总统”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_taiwan_china_ma-yingjeou" target="bbc-mirror">马英九指“习马会”曾事先知会美方</a>
 </h2>
