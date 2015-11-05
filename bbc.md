@@ -69,7 +69,7 @@
 </h2>
 <p>今年是新中建交25周年纪念，习近平将在本周五（6日）、周六对新加坡进行国事访问，相信将进一步巩固两国友好关系。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151104_canada_trudeau" target="bbc-mirror">加拿大新总理贾斯廷·特鲁多宣誓就职</a>
 </h2>
