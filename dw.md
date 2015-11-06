@@ -231,7 +231,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1E7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"你们今天吃什么？"</a>
 </h2>
