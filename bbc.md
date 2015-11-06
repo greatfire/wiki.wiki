@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_singapore_xima_grace" target="bbc-mirror">在新加坡的民众对习马会的看法</a>
+</h2>
+<p>新加坡“习马会”即将举行前，BBC中文网记者询问在新加坡生活的人对习近平访新加坡及“习马会”的看法。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_ana_ma_xi_schedule" target="bbc-mirror">观察：小心翼翼、彼此节制的“马习会”</a>
 </h2>
 <p>台湾总统马英九和中国国家主席习近平在新加坡举行被称为“历史性”会晤，两岸问题可从行程安排中窥其一二。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>中国网络巨头阿里巴巴将投资36.7亿美元收购优酷土豆，优酷土豆是中国类似于youtube的视频网站。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_bush_biography_cheney_rumsfeld" target="bbc-mirror">美国前总统老布什出传记指责小布什政府成员</a>
 </h2>
@@ -123,19 +129,13 @@
 </h2>
 <p>态度决定高度？索马里兰一群年轻电影人囊中羞涩，刀枪要找警察借，服装要求哥们给，但有决心向好莱坞看齐！</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151106_google_hangout_xi_ma_meeting" target="bbc-mirror">视频讨论：从“习马会”看两岸关系的未来</a>
 </h2>
 <p>中国和台湾两岸领导人举行66年来的首度会晤，意义自当重要。但能在多大程度上影响两岸关系的未来和走向？</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_xi_jinping_singapore_china_relations" target="bbc-mirror">习近平撰文望共创中新关系美好未来</a>
-</h2>
-<p>中国国家主席习近平在访问新加坡之前在新加坡媒体上发文，表示希望中新两国“更上一层楼”，并形容这次访问，恰逢新加坡建国50周年和中新建交25周年，因此“更具重要意义”。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
