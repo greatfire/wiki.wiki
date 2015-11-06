@@ -21,7 +21,7 @@
 </h2>
 <p>台湾总统马英九启程前往新加坡参加“马习会”，出发之前，他在台北松山机场内的空军基地指挥部举行记者会。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_taipei_airport" target="bbc-mirror">马习会倒数计时：松山机场部署大批警力</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>中国网络巨头阿里巴巴将投资36.7亿美元收购优酷土豆，优酷土豆是中国类似于youtube的视频网站。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_bush_biography_cheney_rumsfeld" target="bbc-mirror">美国前总统老布什出传记指责小布什政府成员</a>
 </h2>
