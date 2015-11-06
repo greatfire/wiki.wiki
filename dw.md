@@ -17,6 +17,59 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H1Bq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国禁止商业性“安乐死”服务</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）这项禁令提案由基民盟籍布郎特(Michael Brand)和社会民主党的格里斯（Kerstin Griese）领导的工作小组提交。周五（11月6日），602位议员中的360位在议会的最终表决中投了支持票。233名议员投了反对票，9名弃权。其他三项有关安乐死新规的议案在预表决中已遭遇淘汰。多名议员呼吁彻底放弃新规，但是以失败告终。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%81%94%E9%82%A6%E8%AE%AE%E9%99%A2%E5%95%86%E8%AE%A8%E5%AE%89%E4%B9%90%E6%AD%BB/a-18060051" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国联邦议院商讨安乐死</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>安乐死在德国属于最困难的政治话题之一。今天德国联邦议院就安乐死及相关话题展开讨论。政界希望由此能在社会上展开全面而广泛的讨论。 (13.11.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%88%96%E7%AB%8B%E6%B3%95%E7%A6%81%E6%AD%A2%E5%AE%89%E4%B9%90%E6%AD%BB%E5%95%86%E4%B8%9A%E6%9C%8D%E5%8A%A1/a-17353012" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国或立法禁止“安乐死”商业服务</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国法律没有禁止公民自杀的条文，而协助自杀的行为则是多年来的争议话题。德国有可能出台新的法律，做出更明确的规定。 (12.01.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AE%89%E4%B9%90%E6%AD%BB%E5%BE%B7%E5%9B%BD%E5%8E%86%E5%8F%B2%E4%B8%8A%E9%BB%91%E6%9A%97%E7%9A%84%E4%B8%80%E7%AB%A0/a-17365689" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安乐死：德国历史上黑暗的一章</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>如今当人们在德国讨论安乐死这个话题时，总无法摆脱一个沉重的历史阴影。在纳粹统治时期，有数十万人被定义为“无价值的生命”，以“安乐死”的名义被残酷地杀害。 (18.01.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>联邦议院最新通过的法律草案规定，今后所有个人或者团体都不得提供协助自杀服务。基于业务条款向有轻生念头的人--如无法被治愈的癌症患--提供致死药品，将面临被处以最长三年监禁的处罚。</p>
+<p>
+批评人士此前警告，此项禁令可能会导致医生的行为犯罪化，以及限制相关公民的个人自主决定。</p>
+<p>
+联邦议院当天就安乐死新规展开激烈的辩论。多年来，协助自杀的合法性和可操作范围一直是德国政界、医学界、安乐死组织等各方之间
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%88%96%E7%AB%8B%E6%B3%95%E7%A6%81%E6%AD%A2%E5%AE%89%E4%B9%90%E6%AD%BB%E5%95%86%E4%B8%9A%E6%9C%8D%E5%8A%A1/a-17353012">争执不休的话题</a>
+。一年前，联邦议院已对这一棘手的问题展开讨论，不过当时只是一个
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%81%94%E9%82%A6%E8%AE%AE%E9%99%A2%E5%95%86%E8%AE%A8%E5%AE%89%E4%B9%90%E6%AD%BB/a-18060051">方向性的讨论</a>
+。历经一年政界和社会上的广泛讨论，德国现在终于通过出台法律对这个问题作出明确规定。</p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H15Y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港府避开风头暂未公布港大校委会主席继任人</a>
 </h2>
 <p>
@@ -654,126 +707,6 @@
 <p>
 近期刚刚对缅甸进行过访问的美国国家安全助理顾问罗德斯（Ben Rhodes）表示，估计选举会出现一些违规行为，但是一场广泛公平的选举可以给整个国家带来益处："缅甸还将取得很多裨益……如果他们好好清除这项障碍，接下来还会有许多随之而来的好处。"</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H0YT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">研究：战后德国内政部充斥“前纳粹”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）一个是负责纳粹政权教育政策的部门主任，另几个是参与策划强制结扎工作的纳粹党（NSDAP/全名"德意志国家社会主义工人党"）、党卫队（SS）和冲锋队（SA）的高层人物：二战之后的德国内政部里充斥着这些"按照现在标准一定会被称为战犯"的人。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BA%BD%E4%BC%A6%E5%A0%A1%E5%AE%A1%E5%88%A4%E7%9A%84%E6%B7%B1%E8%BF%9C%E6%84%8F%E4%B9%89/a-18634482" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">纽伦堡审判的深远意义</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E9%AB%98%E6%A0%A1%E8%AE%BE%E7%BD%AE%E4%B8%93%E9%97%A8%E6%95%99%E8%81%8C%E7%A0%94%E7%A9%B6%E7%8A%B9%E5%A4%AA%E5%A4%A7%E5%B1%A0%E6%9D%80%E5%8F%B2/a-18609581" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国高校设置专门教职研究犹太大屠杀史</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>犹太大屠杀发生70周年后，位于莱茵河畔法兰克福的歌德大学计划2017年设置专门的教职，研究大屠杀及其后果。这在德国尚属首次。
-(27.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BB%86%E8%AF%B4%E5%BE%B7%E5%9B%BD%E7%9A%84%E6%88%98%E5%90%8E%E8%B5%94%E5%81%BF/a-18592813" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">细说德国的战后赔偿</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>挑起战争者，要为此付出代价。这是德国二战后的亲身经历。不过战后并没有签署任何涉及德国赔偿金额的条约。 (17.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%97%B2%E8%AF%9D%E5%BE%B7%E5%9B%BD%E7%9B%B4%E9%9D%A2%E5%8E%86%E5%8F%B2/a-18513057" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">闲话德国：直面历史</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>如果搞一个反省历史的排名，德国一定是世界冠军。世界上没有哪个国家像德国一样不惧揭自己的伤疤。这特别值得那些忽视甚至美化自己阴暗历史的国家学习。在德国学校，纳粹历史是个无处不在的话题。 (12.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%AE%AE%E4%BC%9A%E5%BF%86%E4%BA%8C%E6%88%98%E4%B8%8D%E8%83%BD%E5%BF%98%E5%8D%B4%E7%9A%84%E7%BA%AA%E5%BF%B5/a-18439397" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国议会忆二战：不能忘却的纪念</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>5月8日是二战在欧洲结束70周年的纪念日。当天，德国联邦参议院和德国议会举行了联合纪念活动。历史学家温克勒讲话时表示，那段时期是德国历史上最黑暗的阶段。 (08.05.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%B9%B4%E8%BD%BB%E4%B8%80%E4%BB%A3%E7%9A%84%E5%8E%86%E5%8F%B2%E8%A7%82/a-18216804" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国年轻一代的历史观</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>位于德国的政治及旅游中心柏林的大屠杀纪念碑林令人印象深刻，十年来它已经成为受害者的纪念地，同时也是深受游人欢迎的拍摄对象，而且它也清楚地表明了德国对待纳粹历史的态度。 (27.01.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%BA%BA%E4%BB%8A%E5%A4%A9%E5%A6%82%E4%BD%95%E7%9C%8B%E4%BA%8C%E6%88%98/a-17892858" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国人今天如何看二战</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>目前世界各地都在举行纳粹德国突袭波兰周年纪念活动。如今德国人如何看待二战和第三帝国呢？ 1945年后，该事件给德国打上了什么样的印记呢？ (01.09.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%BB%8E%E4%BA%8C%E6%88%98%E6%B1%B2%E5%8F%96%E7%9A%84%E6%95%99%E8%AE%AD/a-17892598" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国从二战汲取的教训</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>1939年9月1日，纳粹德国发动了第二次世界大战。战争的结果是，德国战败并遭到大规模的摧毁。德国之声主编Alexander Kudascheff认为，德国社会从过往历史中汲取了教训。 (01.09.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>以上结论出自波茨坦当代历史研究中心的独立学者们最近推出的一份研究报告。应现任德国内政部长德迈齐埃的委托，该机构展开这项研究工作。参与项目的历史学家们对战后的西德和东德政府内政部人员的履历均进行了调查。</p>
-<p>
-在1949年至1970年建立的人事档案中，弗兰克·博斯（Frank Bösch）及其领导的研究团队发现"相当多"的政府人员拥有纳粹历史，而这一现象在东西两德的政府中均存在。</p>
-<p>
-<b>三分之二的公务员曾是纳粹成员</b></p>
-<p>
-根据该项研究，1950年西德内政部一半的员工曾是纳粹党员。1956年到1961年之间，这一比例甚至提高到66%，也是迄今所知西德所有政府部门中拥有前纳粹成员的最高记录。</p>
-<p>
-历史学家博斯表示，即便在东德内政部里也有14%的人员拥有纳粹背景，这令他颇为吃惊。这一比例超出了此前学界的认知。参与研究的学者们认为，这个数字也远远超过民主德国内部的统计结果。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18830049/15907925" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,15907925_401,00.jpg" alt="Konrad Adenauer und Hans Globke" title="联邦德国首任总理阿登纳和拥有纳粹背景的格罗布克（右）"></a>
-<p>联邦德国首任总理阿登纳和拥有纳粹背景的格罗布克（右）</p>
-</div>
-<p>尽管进行了"去纳粹化"的人员筛选，偏偏在东西两德的内政部（其主要职责之一是负责国内治安）竟然还有如此之多的前纳粹成员，这究竟是怎么回事？研究报告给出的理由之一是：战后年代，受过培训的人力资源极其有限。政府部门急需一些专门人才，即便东德政府也面临这样的问题。因此，那些在纳粹时代管理行政、司法和警察工作的公务员们在战后依然保住了饭碗，有些甚至在政界和行政部门身居要职。</p>
-<p>
-<b>前纳粹成员之间的关系网？</b></p>
-<p>
-但是，当时的人事政策显然也在其中起到关键性作用：前纳粹党员之间互相拉拢提拔。研究报告指出，前纳粹成员之间的关系网在寻找工作的过程中扮演了"重要角色"。当时由汉斯·格罗布克（Hans Globke）主导的西德总理府在内政部高层职位的人事安排方面发挥很大的影响力。格罗布克自己也曾在纳粹帝国内政部供职，还曾以法学家的身份参与纽伦堡种族法案的一条法律注解工作，而该法为纳粹反犹种族主义政策提供了法律基础。即便如此，在战后组建的联邦德国政府中，格罗斯科依然成为了总理阿登纳的亲信。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18830049/18829004" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18829004_404,00.jpg" alt=" Thomas de Maiziere" title="德迈齐埃终于决定调查内政部的纳粹历史（资料图片）"></a>
-<p>德迈齐埃终于决定调查内政部的纳粹历史（资料图片）</p>
-</div>
-<p>除此之外，许多前纳粹成员干脆隐瞒自己的过往历史："他们在招聘工作中编造了许多谎言"，在研究过程中翻阅了数百份人事档案的博士生史蒂芬妮·帕尔姆（Stefanie Palm）表示。就算有些人的底细暴露，也没有引发任何后果。在这位女历史学家困看来，这一情况"令人震惊"。</p>
-<p>
-显而易见的是，许多联邦部门工作人员拥有纳粹历史，对二战后德国的政策和立法造成必然影响：研究报告的作者们认为，西德内政部外国人事务处就明显具有反犹立场，而该部文化处的新闻审查中也体现出这一点。现任联邦内政部长德迈齐埃在研究发表会上表示，为了更加彻底的澄清这一问题，以便更加具体了解前纳粹成员对西德政治的影响，他将研究项目的时间延长了两年半。</p>
-<p>
-不过，德国联邦内政部对自己的过往展开调查，这并非易事：多年以来，内政部都不愿意进行这项工作。2005年，时任内政部长、社民党籍的席利（Otto Schily）还曾宣称，在他的部门里"没有需要得到澄清的纳粹过往"。德迈齐埃也曾犹豫多时。但现在他终于相信，作为一名部长，他有责任搞清楚该部门的纳粹历史。</p>
-<p>
-而这项任务却是联邦总理府依然没有完成的。曾任该部主管的格罗布克虽然曾是纳粹成员，却可以安然无恙的继续参与决定战后德国的大政方针。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
