@@ -89,7 +89,7 @@
 《证券时报》总结两则消息写道，对普通投资者来说是大利好，表明管理层下决心还投资者一个干净市场，让投资者可以安心投资、长期投资。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H13Z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国股市“三连阳”  证监会将重启IPO</a>
 </h2>
@@ -142,7 +142,7 @@
 《证券时报》总结两则消息写道，对普通投资者来说是大利好，表明管理层下决心还投资者一个干净市场，让投资者可以安心投资、长期投资。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H11v?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习马会在即 会场、媒体准备就绪</a>
 </h2>
