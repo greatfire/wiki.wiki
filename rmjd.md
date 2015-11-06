@@ -59,7 +59,7 @@
       
       </p>
 <p>
-	<small> ============== 1分钟前</small>
+	<small> ============== 6分钟前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//fanfuqianshao/20151102/15226.html" target="rmjd-mirror">农行行长张云被带走协助调查? </a>
 </h2>
@@ -675,7 +675,7 @@
       
       </p>
 <p>
-	<small> ============== 37天前</small>
+	<small> ============== 38天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//fazhizhongguo/20150929/15212.html" target="rmjd-mirror">最高法原副院长奚晓明被双开  </a>
 </h2>
