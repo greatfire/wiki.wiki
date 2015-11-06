@@ -27,7 +27,7 @@
 </h2>
 <p>在台湾总统马英九就快要出发前往新加坡之前，当局在专机起飞的台北松山国际机场部署了大批警察。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_singapore_xima_grace" target="bbc-mirror">在新加坡的民众对习马会的看法</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>为了纪念习近平夫妇出访新加坡，新加坡将以习近平和彭丽媛的名字为溷种兰花（胡姬花）命名。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_france_border_control" target="bbc-mirror">法国为主办联合国气候大会加强边界控制</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>美国前总统乔治·HW·布什在传记中公开批评他儿子小布什的政府主要成员切尼和拉姆斯菲尔德。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151106_coc_mainland_tw_thinking_difference" target="bbc-mirror">大家谈中国：错位视角下的“习马会”</a>
 </h2>
 <p>“习马会”在台湾引发的恐慌情绪，和台湾在经济、文化上的衰退不无关系；即便如此，对两岸交流真的心怀恐惧的，应是大陆人而不是台湾人啊。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_hk_uni_latest" target="bbc-mirror">港大与商台就秘密录音达协议并撤销禁制令</a>
 </h2>
