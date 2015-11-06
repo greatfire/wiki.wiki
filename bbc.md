@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_bush_biography_cheney_rumsfeld" target="bbc-mirror">美国前总统老布什出传记指责小布什政府成员</a>
+</h2>
+<p>美国前总统乔治·HW·布什在传记中公开批评他儿子小布什的政府主要成员切尼和拉姆斯菲尔德。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151106_coc_mainland_tw_thinking_difference" target="bbc-mirror">大家谈中国：错位视角下的“习马会”</a>
+</h2>
+<p>“习马会”在台湾引发的恐慌情绪，和台湾在经济、文化上的衰退不无关系；即便如此，对两岸交流真的心怀恐惧的，应是大陆人而不是台湾人啊。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_hk_uni_latest" target="bbc-mirror">港大与商台就秘密录音达协议并撤销禁制令</a>
 </h2>
 <p>香港大学与香港商业电台达成协议并表示会撤销禁制令，商台也在不承认法律责任的前提下向港大承诺不再纠缠。</p>
@@ -124,18 +136,6 @@
 <p>南海领土争议日渐升温，令週边国家关係紧张。不过，备受忽略的是，主权争议令到保育海洋环境困难重重，最新研究指出，如果各国袖手旁观的话，任由过度捕捞鱼类及海鲜，三十年后，南中国海的鱼类数量最高最可下跌59%。</p>
 <p>
 	<small> ============== 6小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_russian_plane_crash_uk_investigation" target="bbc-mirror">俄客机空难：英国调查方怀疑为炸弹所致</a>
-</h2>
-<p>据BBC获得消息，英国调查人员怀疑在埃及坠毁的俄罗斯客机在起飞前已经被装上炸弹。</p>
-<p>
-	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_pew_climate_change_china_us" target="bbc-mirror">皮尤民调：美中受访者对气候改变议题较淡漠</a>
-</h2>
-<p>中美是世界上最大两个温室气体产出国，但据最新全球民调显示，针对气候变化对地球的伤害，中美两国民众对此的关注最少。</p>
-<p>
-	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
