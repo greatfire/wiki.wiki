@@ -33,7 +33,7 @@
 </h2>
 <p>BBC越南语部编辑阮江分析中国国家主席习近平访问越南，比较中越两个共产党国家的现状。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_france_carrier_mideast" target="bbc-mirror">法国将部署航空母舰打击“伊斯兰国”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>欧盟在最新公布的秋季经济预测报告称，到2017年，进入欧洲的新难民总人数将达300万，为欧洲经济注入新劳动力，推高公共开支，提升GDP。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151105_press_review" target="bbc-mirror">英媒：“习马会”到底要达到什么目的？</a>
 </h2>
