@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_pew_climate_change_china_us" target="bbc-mirror">皮尤民调：美中受访者对气候改变议题较淡漠</a>
+</h2>
+<p>中美是世界上最大两个温室气体产出国，但据最新全球民调显示，针对气候变化对地球的伤害，中美两国民众对此的关注最少。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_un_south_china_sea_disputes" target="bbc-mirror">中国外交官：南海争端须在各方共识下解决</a>
 </h2>
 <p>中国外交部条法司司长在国际法院向联合国大会强调，中国一直主张和平解决争端，而南海纷争必须以各国共同认可的方式解决。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_pelosi_visit_china_2015" target="bbc-mirror">美众议院院长访华 将谈网络安全和人权</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_taiwan_view_president_ma_xi_meeting" target="bbc-mirror">台湾学者：马英九“马习会”寻求自己在中国的历史定位</a>
 </h2>
 <p>台湾学者吴介民接受BBC中文网访问时认为，马英九与习近平会面真正的动机是“谋求自己在中国历史上的地位”。中国方面的动机则可能与“地缘战略”有关。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_china_taiwan_xi_ma_meeting_singapore" target="bbc-mirror">大家谈中国：狮城“习马会”－谁的盛宴谁的王</a>
-</h2>
-<p>习近平先生的新加坡之旅“旋风19小时”周末登场，“习马会”突现狮城的大戏震惊四方，简直追得上当年由周恩来和基辛格操盘的中美建交大片。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
