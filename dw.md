@@ -69,7 +69,7 @@
 现在，为了进一步取证，法兰克福检察院有意调查2000年以来德国足协的各个动向。而国际足联也正是在那一年的夏天决定了世界杯主办权的归属。</p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1Rl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：习先生见马先生</a>
 </h2>
@@ -259,7 +259,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1Bq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国禁止商业性“安乐死”服务</a>
 </h2>
