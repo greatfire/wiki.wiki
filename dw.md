@@ -45,7 +45,7 @@
 
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H11g?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民涌入过快 瑞典"吃不消"</a>
 </h2>
@@ -89,7 +89,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H11F?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">陈光诚获“杜鲁门– 里根自由奖章”</a>
 </h2>
@@ -107,7 +107,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H0v4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平越南行  解开两国芥蒂？</a>
 </h2>
