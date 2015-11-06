@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_singapore_xi_visit" target="bbc-mirror">习近平即将抵达新加坡展开国事访问</a>
+</h2>
+<p>中国国家主席习近平结束越南行程即将在周五（6日）下午抵达新加坡进行两天访问，成为今年新加坡外交的一大盛事。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_south-china_sea_marine_hk_fisherman" target="bbc-mirror">南海领土争议：保育海洋环境的重大障碍</a>
 </h2>
 <p>南海领土争议日渐升温，令週边国家关係紧张。不过，备受忽略的是，主权争议令到保育海洋环境困难重重，最新研究指出，如果各国袖手旁观的话，任由过度捕捞鱼类及海鲜，三十年后，南中国海的鱼类数量最高最可下跌59%。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_russia_plane_crash" target="bbc-mirror">俄国：慎言西奈半岛俄民航客机空难原因</a>
 </h2>
 <p>俄国敦促慎言西奈半岛俄罗斯民航客机空难原因，称迄今为止各种说法仍只是“揣测”。英国决定停飞埃及沙姆沙伊赫航线。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151105_vid_xi_vietnam" target="bbc-mirror">视频：习近平访问越南进行国事访问</a>
-</h2>
-<p>中国国家主席习近平周四（5日）中午抵达河内，开始对越南进行为期两天的国事访问。这是中国最高领导人9年来首次对越南进行的访问。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
