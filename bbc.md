@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151106_vid_xi_singapore" target="bbc-mirror">视频：习近平抵新加坡展开国事访问</a>
+</h2>
+<p>中国国家主席习近平从越南抵达新加坡，展开为期两天的国事访问。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_singapore_orchid_" target="bbc-mirror">探访新加坡植物园 彭丽媛跻身“兰花外交”</a>
 </h2>
 <p>为了纪念习近平夫妇出访新加坡，新加坡将以习近平和彭丽媛的名字为溷种兰花（胡姬花）命名。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_xi_vietnam_speech" target="bbc-mirror">习近平越南国会演讲 未提南海问题</a>
 </h2>
 <p>中国国家主席习近平周五（6号）在越南国会发表十分钟演讲，成首名在越南国会演讲的外国领袖。他在演讲中强调中越要做好同志、好伙伴、好邻居和好朋友。但未颇有争议的南海问题。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_myanmar_last_chief_censor_tint_swe" target="bbc-mirror">人物特写：缅甸最后一任总审查官</a>
-</h2>
-<p>丁瑞（Tint Swe）说欢迎曾经因作品被迫流亡的作家回国。但他坚称，目前仍被囚禁的记者和作家是因其行为“违法”。</p>
 <p>
 	<small> ============== 9小时前</small>
 </p>
