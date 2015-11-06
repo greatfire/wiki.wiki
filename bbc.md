@@ -21,13 +21,13 @@
 </h2>
 <p>中美是世界上最大两个温室气体产出国，但据最新全球民调显示，针对气候变化对地球的伤害，中美两国民众对此的关注最少。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_un_south_china_sea_disputes" target="bbc-mirror">中国外交官：南海争端须在各方共识下解决</a>
 </h2>
 <p>中国外交部条法司司长在国际法院向联合国大会强调，中国一直主张和平解决争端，而南海纷争必须以各国共同认可的方式解决。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_pelosi_visit_china_2015" target="bbc-mirror">美众议院议长访华 将谈网络安全和人权</a>
 </h2>
