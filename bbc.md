@@ -63,7 +63,7 @@
 </h2>
 <p>南海领土争议日渐升温，令週边国家关係紧张。不过，备受忽略的是，主权争议令到保育海洋环境困难重重，最新研究指出，如果各国袖手旁观的话，任由过度捕捞鱼类及海鲜，三十年后，南中国海的鱼类数量最高最可下跌59%。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_russian_plane_crash_uk_investigation" target="bbc-mirror">俄客机空难：英国调查方怀疑为炸弹所致</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>越共中央总书记阮富仲与正在访问越南的中共中央总书记、国家主席习近平举行会谈。两国媒体对会谈的报道体现了双方态度的细微差别。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_uk_egypt_flights" target="bbc-mirror">英国即将恢复飞往埃及沙姆沙伊赫航班</a>
 </h2>
