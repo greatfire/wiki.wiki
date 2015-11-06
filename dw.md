@@ -43,7 +43,7 @@
 
 </p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1Bq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国禁止商业性“安乐死”服务</a>
 </h2>
@@ -170,7 +170,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H15Y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港府“避风头”？港大校委会主席首次空缺</a>
 </h2>
@@ -371,7 +371,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H11F?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">陈光诚获“杜鲁门– 里根自由奖章”</a>
 </h2>
