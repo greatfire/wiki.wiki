@@ -54,7 +54,7 @@
 而就算有了这样的许诺，充满怀疑的台湾民众也会反问：这样的许诺又有多少价值？这场会晤本身就已经体现出习近平想要影响岛内局势。当前的局势是如此错综复杂，所以最好不要作出任何确定的表态，以免被人曲解。因此，除了历史性的握手场面，新加坡的这场会晤也许不会有什么成果。</p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1Rk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">受国宴款待 习近平宣布加强与新加坡合作</a>
 </h2>
@@ -87,7 +87,7 @@
 该机构表示，此举将进一步为中国游客赴新提供更多便利，也将进一步拉动中新两国的商务交流。</p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1OA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄暂停所有飞往埃及的航班</a>
 </h2>
@@ -129,7 +129,7 @@
 据香港《明报》指出，两本杂志报道以中国时政为主，不时揭中南海的内幕，可能因此得罪当局。香港《苹果日报》称，出版众多中共负面书作的香港晨钟书局老板姚文田，去年在深圳被捕控以「走私化工原料罪」，被判入狱10年，质疑此案相类，显示中共已不能容忍香港新闻出版自由，直接出手打压。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1FH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：“大外宣”是洗脑工程</a>
 </h2>
@@ -551,7 +551,7 @@
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H0v4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平越南行  解开两国芥蒂？</a>
 </h2>
