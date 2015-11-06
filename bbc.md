@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_white_haired_girl_opera_drama" target="bbc-mirror">彭丽媛指导的新版歌舞剧《白毛女》延安上演</a>
+</h2>
+<p>由中国“第一夫人”彭丽媛担任艺术指导的新版大型歌剧《白毛女》开始在中国革命圣地陕西延安上演。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_xi_jinping_singapore_china_relations" target="bbc-mirror">习近平撰文望共创中新关系美好未来</a>
 </h2>
 <p>中国国家主席习近平在访问新加坡之前在新加坡媒体上发文，表示希望中新两国“更上一层楼”，并形容这次访问，恰逢新加坡建国50周年和中新建交25周年，因此“更具重要意义”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_ana_ma_xi_taiwan" target="bbc-mirror">马习会：两岸领导人会面制度化抗台独？</a>
 </h2>
 <p>两岸领导人历史性的会晤即将在新加坡登场，而先前多次拒绝与马英九见面的习近平为何改变心意？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_taiwan_china_meet_dpp" target="bbc-mirror">民进党：马习会安排是“不公开透明”</a>
-</h2>
-<p>民进党国际事务部副主任陈婉宜向BBC中文网指出，该党主席蔡英文并不反对两岸领导人会面，但是须符合三个条件。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
