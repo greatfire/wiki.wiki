@@ -26,7 +26,7 @@
 据香港《明报》指出，两本杂志报道以中国时政为主，不时揭中南海的内幕，可能因此得罪当局。香港《苹果日报》称，出版众多中共负面书作的香港晨钟书局老板姚文田，去年在深圳被捕控以「走私化工原料罪」，被判入狱10年，质疑此案相类，显示中共已不能容忍香港新闻出版自由，直接出手打压。</p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1FH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：“大外宣”是洗脑工程</a>
 </h2>
@@ -74,7 +74,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1E7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"你们今天吃什么？"</a>
 </h2>
