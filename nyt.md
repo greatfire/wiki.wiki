@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151106/cc06mars/" target="nyt-mirror">太阳风“吹”走了火星大气（英文）</a>
+</h2>
+<p>火星曾经也有和地球差不多的大气层，包围着一个温暖湿润的星球。但太阳风暴喷射的粒子不断冲击，让火星大气越来越稀薄。（中文网欢迎读者试译本文。）摘要：火星曾经也有和地球差不多的大气层，包围着一个温暖湿润的星球。火星大气为什么快速流失？NASA科学家最新研究揭示答案：是太阳风暴喷射的粒子不断冲击，让火星大气越来越稀薄。The air on Mars — what there is of it — is leaking away, about half a pound a second sputtering into space, scientists announced on Thursday.Th...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151106/c06london/" target="nyt-mirror">移民限制让英国人民吃不上咖喱菜</a>
 </h2>
 <p>在英国，以咖喱为特色的印度菜肴深受欢迎。国会里甚至还有咖喱委员会。但英国对欧盟以外国家的技术移民加以限制，让印度菜大厨成了紧缺的人才。                Andrew Testa for The New York Times                穆罕默德·阿扎德在什罗普郡的藏红花餐吧担任行政总厨。                伦敦——19世纪英国讽刺作家威廉·梅克比斯·萨克雷(William Makepeace Thackeray)出生在加尔各答，有一次他吟诗歌颂咖喱。“故而，完成之时，”他写道，“成就一道皇家御菜。”今天，所有阶层的英国人都会吃咖喱，无论是做成什么样子...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20151105/c05fiatrecall-reader/" target="nyt-mirror">菲亚特克莱斯勒召回问题气囊皮卡</a>
 </h2>
 <p>用力关车门即可能触发安全侧气帘，美国菲亚特克莱斯勒汽车公司因此决定召回84.3万辆皮卡。该故障至少已致两人受伤，但伤势不重。(翻译：齐振东)在联邦监管机构的坚持下，菲亚特克莱斯勒汽车公司（Fiat Chrysler）正在召回约84.3万辆皮卡。根据该监管机构网站周日发布的一篇该公司的报告，用力关车门即会触发车辆侧面撞击事故时用来保护头部的安全气囊。此次召回的车辆在美国大约有66.7万辆，涵盖2013至2015年款Ram 1500，2500和3500车型。克莱斯勒公司发言人埃里克梅恩 （Eric Mayne）在邮件表示，除美国之外，加拿大被召回约15.3万辆，墨西哥8300辆，北美以外地区1.5...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151105/c05edsall/" target="nyt-mirror">亚裔美国人为何支持民主党</a>
-</h2>
-<p>1700多万的亚裔美国人是民主党增长最快的支持者群体之一。在移民、医改、环境甚至增税等议程上，亚裔的立场都倾向于自由派。                Monica Almeida/The New York Times                                出口民调数据显示，在仅仅20年的时间，亚裔美国人对民主党总统候选人的支持率就提高了一倍多，从1992年比尔·克林顿(Bill Clinton)得到的31%，上升到了2012年奥巴马总统得到的73%。这个转变是在苏联解体和冷战结束之后开始的。这两项历史发展让反共的亚洲移民，如祖籍中国或韩国的人，摆脱了意识形态这个单一议...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

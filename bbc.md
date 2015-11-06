@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_xi_jinping_singapore_china_relations" target="bbc-mirror">习近平撰文望共创中新关系美好未来</a>
+</h2>
+<p>中国国家主席习近平在访问新加坡之前在新加坡媒体上发文，表示希望中新两国“更上一层楼”，并形容这次访问，恰逢新加坡建国50周年和中新建交25周年，因此“更具重要意义”。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_japan_vietnam_relations_defense" target="bbc-mirror">日越防长会谈确认加强合作牵制中国协议</a>
 </h2>
 <p>中国国家主席习近平访问越南时，日本防卫大臣中谷元不仅也在越南访问，而且周五（11月6日）在河内与越南国防部长冯光青举行的会谈中，双方都表明了忧虑中国在南海的强行举措。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_taiwan_china_meet_dpp" target="bbc-mirror">民进党：马习会安排是“不公开透明”</a>
 </h2>
 <p>民进党国际事务部副主任陈婉宜向BBC中文网指出，该党主席蔡英文并不反对两岸领导人会面，但是须符合三个条件。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151105_eu_economy_modest_recovery" target="bbc-mirror">欧盟经济明年将会有“小幅”复苏</a>
-</h2>
-<p>今年，欧盟28个成员国的经济增长预计将达到1.9%， 2016年将微升到2.0%， 而2017年则将升至2.1%。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
