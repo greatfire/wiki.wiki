@@ -63,7 +63,7 @@
 </h2>
 <p>法国总统奥朗德宣布，法国将部署“戴高乐”号航空母舰打击“伊斯兰国”极端组织。他说，这艘航母将对驻守在约旦和阿联酋的法国战机提供支援。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151105_china_ebrd_application" target="bbc-mirror">中国正式申请加入欧洲复兴开发银行</a>
 </h2>
