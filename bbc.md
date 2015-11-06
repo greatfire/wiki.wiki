@@ -27,7 +27,7 @@
 </h2>
 <p>BBC记者获知，调查俄罗斯客机在埃及坠毁的英国官员认为一颗炸弹在起飞前就被放入飞机，美国总统奥巴马也表示俄机可能被炸毁。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_white_haired_girl_opera_drama" target="bbc-mirror">彭丽媛指导的新版歌舞剧《白毛女》延安上演</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>南海领土争议日渐升温，令週边国家关係紧张。不过，备受忽略的是，主权争议令到保育海洋环境困难重重，最新研究指出，如果各国袖手旁观的话，任由过度捕捞鱼类及海鲜，三十年后，南中国海的鱼类数量最高最可下跌59%。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_russian_plane_crash_uk_investigation" target="bbc-mirror">俄客机空难：英国调查方怀疑为炸弹所致</a>
 </h2>
