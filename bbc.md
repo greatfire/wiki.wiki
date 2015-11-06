@@ -45,7 +45,7 @@
 </h2>
 <p>中国已经正式申请加入欧洲复兴开发银行。如果成功，中国与欧洲的关系将日益紧密，并有利于中国扩大其在全球的影响力。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_ana_ma_xi_taiwan" target="bbc-mirror">马习会：两岸领导人会面制度化抗台独？</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>台湾执政的国民党主席朱立伦在马习会前夕表示，马英九七年多来的两岸政策方向＂絶对正确＂，他并说马习会对台湾有利。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_russia_plane_crash" target="bbc-mirror">俄国：慎言西奈半岛俄民航客机空难原因</a>
 </h2>
