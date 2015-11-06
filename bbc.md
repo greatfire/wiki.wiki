@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_taiwan_legislative_yuan_ma" target="bbc-mirror">马英九是否到立法院报告“习马会”暂无共识</a>
+</h2>
+<p>马英九是否要在“习马会”后到院报告，台湾立法院目前没有达成共识；马英九此前通过总统府秘书长说，若受到立法院邀请他愿在会面后到立法院报告。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_xi_vietnam_speech" target="bbc-mirror">习近平越南国会演讲 未提南海问题</a>
 </h2>
 <p>中国国家主席习近平周五（6号）在越南国会发表十分钟演讲，成首名在越南国会演讲的外国领袖。他在演讲中强调中越要做好同志、好伙伴、好邻居和好朋友。但未颇有争议的南海问题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_myanmar_last_chief_censor_tint_swe" target="bbc-mirror">人物特写：缅甸最后一任总审查官</a>
+</h2>
+<p>丁瑞（Tint Swe）说欢迎曾经因作品被迫流亡的作家回国。但他坚称，目前仍被囚禁的记者和作家是因其行为“违法”。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151105_eu_migrants" target="bbc-mirror">欧盟：新抵难民总数两年内升至3百万</a>
 </h2>
 <p>欧盟在最新公布的秋季经济预测报告称，到2017年，进入欧洲的新难民总人数将达300万，为欧洲经济注入新劳动力，推高公共开支，提升GDP。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151105_press_review" target="bbc-mirror">英媒：“习马会”到底要达到什么目的？</a>
-</h2>
-<p>英国各大报纸星期四（5日）继续报道和评论中共领导人习近平和台湾总统马英九将在本周六（7日）在新加坡举行的历史性会晤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151105_vid_fishery" target="bbc-mirror">视频：南中国海捕鱼危机</a>
-</h2>
-<p>南中国海渔业捕捞过度问题，严重威胁捕鱼业前途。 专家和香港业界都指出，区内国家管理好捕鱼才能让渔民生计持续。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
