@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_un_south_china_sea_disputes" target="bbc-mirror">中国外交官：南海争端须在各方共识下解决</a>
+</h2>
+<p>中国外交部条法司司长在国际法院向联合国大会强调，中国一直主张和平解决争端，而南海纷争必须以各国共同认可的方式解决。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_pelosi_visit_china_2015" target="bbc-mirror">美众议院院长访华 将谈网络安全和人权</a>
 </h2>
 <p>据美联社消息，美国众议院院长佩洛西（Nancy Pelosi）率团访华，将关注国家和网络安全、气候变化和人权议题。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_china_taiwan_xi_ma_meeting_singapore" target="bbc-mirror">大家谈中国：狮城“习马会”－谁的盛宴谁的王</a>
 </h2>
 <p>习近平先生的新加坡之旅“旋风19小时”周末登场，“习马会”突现狮城的大戏震惊四方，简直追得上当年由周恩来和基辛格操盘的中美建交大片。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151105_vid_ma_press" target="bbc-mirror">视频：马英九说要建立两岸领袖会面制度化</a>
-</h2>
-<p>台湾总统馬英九在与中国国家主席习近平见面前举行记者会，表示要建立兩岸領導人會面的制度化，把橋搭好，未來無論誰當上總統都能很快上橋渡河。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
