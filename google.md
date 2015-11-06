@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.gufen163.com/"
+                <!-- <td><a href="http://jiuweisoso.wallpai.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
-    <li><a href="http://www.ggooo.net/imghp">http://www.ggooo.net/imghp</a></li>
-    <li><a href="http://jiuweisoso.wallpai.com/">http://jiuweisoso.wallpai.com/</a></li>
-    <li><a href="http://www.258369.cn/">http://www.258369.cn/</a></li>
+<li><a href="https://g.weme.so/imghp">https://g.weme.so/imghp</a></li>
+    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
     <li><a href="http://g.linkscholar.org/">http://g.linkscholar.org/</a></li>
+    <li><a href="http://www.fcczp.com/imghp">http://www.fcczp.com/imghp</a></li>
+    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
     </ul>
