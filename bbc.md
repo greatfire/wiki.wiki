@@ -75,7 +75,7 @@
 </h2>
 <p>英国各大报纸星期四（5日）继续报道和评论中共领导人习近平和台湾总统马英九将在本周六（7日）在新加坡举行的历史性会晤。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151105_vid_fishery" target="bbc-mirror">视频：南中国海捕鱼危机</a>
 </h2>
