@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_singapore_orchid_" target="bbc-mirror">探访新加坡植物园 彭丽媛跻身“兰花外交”</a>
+</h2>
+<p>为了纪念习近平夫妇出访新加坡，新加坡将以习近平和彭丽媛的名字为溷种兰花（胡姬花）命名。</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_france_border_control" target="bbc-mirror">法国为主办联合国气候大会加强边界控制</a>
 </h2>
 <p>法国内政部长说，这样做是为了谨慎起见，以对付恐怖主义威胁或是公共秩序受到干扰。但这并不是要取消申根协定。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>接连发生在一老一少两位普通英国人身上的故事，让我想起一句古训：“勿以小善而不为”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_russia_aircrash_intelligence" target="bbc-mirror">英美怀疑俄客机被炸毁 俄罗斯有保留</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_myanmar_last_chief_censor_tint_swe" target="bbc-mirror">人物特写：缅甸最后一任总审查官</a>
 </h2>
 <p>丁瑞（Tint Swe）说欢迎曾经因作品被迫流亡的作家回国。但他坚称，目前仍被囚禁的记者和作家是因其行为“违法”。</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_singapore_xi_visit" target="bbc-mirror">习近平抵达新加坡展开国事访问</a>
-</h2>
-<p>中国国家主席习近平于当地时间周五下午抵达新加坡进行两天访问，成为今年新加坡外交的一大盛事。</p>
 <p>
 	<small> ============== 8小时前</small>
 </p>
