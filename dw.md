@@ -17,6 +17,60 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H1Rv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德足协闹剧又添续集 疑漏税257万欧元</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%A3%80%E5%AF%9F%E9%99%A2%E6%90%9C%E6%9F%A5%E5%BE%B7%E5%9B%BD%E8%B6%B3%E5%8D%8F%E6%80%BB%E9%83%A8%E5%8F%8A%E7%9B%B8%E5%85%B3%E4%BA%BA%E7%89%A9%E7%A7%81%E5%AE%85/a-18823538" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">检察院搜查德国足协总部及相关人物私宅</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在德国足协是否收买2006年世界杯主办权事宜上，法兰克福检察院周二（2015.11.3）搜查了足协总部及关键人物的私宅。 (03.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B4%9D%E8%82%AF%E9%B2%8D%E5%B0%94%E6%9C%89%E7%8A%AF%E9%94%99%E4%BD%86%E4%B8%BB%E5%8A%9E%E6%9D%83%E4%B8%8D%E6%98%AF%E4%B9%B0%E6%9D%A5%E7%9A%84/a-18807208" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">贝肯鲍尔：“有犯错，但主办权不是买来的”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>针对德国涉嫌行贿获得06年世界杯主办权的指控，“足球皇帝”贝肯鲍尔在周一称，当年的组委会确实犯了错误，但主办权绝非行贿所得。 (26.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%B6%B3%E5%8D%8F%E5%89%8D%E4%B8%BB%E5%B8%AD%E5%9D%9A%E7%A7%B0%E4%B8%96%E7%95%8C%E6%9D%AF%E7%94%B3%E5%8A%9E%E6%9C%89%E7%8C%AB%E8%85%BB/a-18799712" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国足协前主席坚称世界杯申办有“猫腻”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国足协前主席茨旺兹格尔表示，2006年世界杯前的一笔670万欧元异常汇款显然是行贿资金。他还指责其继任者尼尔斯巴赫在此事上说谎。 (23.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%A2%AB%E6%8C%87%E8%A1%8C%E8%B4%BF%E8%B6%B3%E8%81%94-%E5%BE%B7%E8%B6%B3%E5%8D%8F%E7%9F%A2%E5%8F%A3%E5%90%A6%E8%AE%A4/a-18788063" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">被指行贿足联 德足协矢口否认</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国《明镜周刊》周五爆料，指控德国足协依靠行贿方才获得了2006年世界杯的举办权，但该足协驳回了这一指责。国际足联则表示将调查此案。 (17.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p> (德国之声中文网)法兰克福检察院在上周下令搜查了德国足协。《明镜周刊》从搜查结果中获悉了偷漏税的事宜。</p>
+<p>
+德国足协在2005年有一笔670万欧元的支付款项，次年报税时归类为运营性支出。搜查结果还显示，法兰克福检察院不相信德国足协主席尼尔斯巴赫(Wolfgang Niersbach)的表态。后者在不久前宣称，他在今年夏天刚刚得知这笔支付款项实际上是流向了阿迪达斯前总裁路易-德莱福斯(Robert Louis-Dreyfus)。而检察院的搜查结果则显示，尼尔斯巴赫当年签字的报税文件中，存在有"故意填错的信息"。</p>
+<p>
+现在，为了进一步取证，法兰克福检察院有意调查2000年以来德国足协的各个动向。而国际足联也正是在那一年的夏天决定了世界杯主办权的归属。</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H1Rl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：习先生见马先生</a>
 </h2>
 <p>
@@ -54,7 +108,7 @@
 而就算有了这样的许诺，充满怀疑的台湾民众也会反问：这样的许诺又有多少价值？这场会晤本身就已经体现出习近平想要影响岛内局势。当前的局势是如此错综复杂，所以最好不要作出任何确定的表态，以免被人曲解。因此，除了历史性的握手场面，新加坡的这场会晤也许不会有什么成果。</p>
 </p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1Rk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">受国宴款待 习近平宣布加强与新加坡合作</a>
 </h2>
@@ -118,7 +172,7 @@
 根据德国旅游协会的统计，目前有大约2千名德国游客身在沙姆沙伊赫及其附近的达哈卜（Dahab）。汉莎航空周四宣布，该公司正在与德国外交部以及各家旅行社进行协调，以组织德国游客的返程飞行。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1G6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港传媒人在深圳被控非法经营罪</a>
 </h2>
@@ -274,7 +328,7 @@
 最后，法院决定延长临时禁止令，11月24日再处理案件，同时收窄禁止令范围，只限制今年6月30日至11月6日的校委会会议。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H19v?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉莎航空空乘人员开始罢工</a>
 </h2>
@@ -289,7 +343,7 @@
 法兰克福机场是汉莎航空最重要的枢纽。在杜塞尔多夫则只有飞往慕尼黑和法兰克福的航班——共18个国内和飞往纽约的国际航班。因罢工导致的航班取消，乘客可以免费改订，或者取消订票。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H11v?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平抵新 “习马会”准备就绪</a>
 </h2>
@@ -489,7 +543,7 @@
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H11g?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民涌入过快 瑞典"吃不消"</a>
 </h2>
@@ -659,26 +713,6 @@
 <p>哈萨克斯坦每年也向中国出口大量天然气</p>
 </div> <p>
 其中的一个可能合作领域位于中国的邻国哈萨克斯坦。欧洲复兴开发银行计划在今后数年内向该国投资10亿欧元，以帮助该国经济摆脱对油气出口的依赖。同时，哈萨克斯坦也是中国"一带一路"规划的重要一环，因此中国很可能对欧洲复兴开发银行的该投资计划感兴趣。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H0rk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉莎空乘宣布周五起罢工一周</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）汉莎航空对这一罢工决定进行了抨击。汉莎称，从宣布罢工到付诸行动只有十几个小时，这将对乘客带来特别大的影响，因为航空公司只有在具体的罢工计划宣布后才能制订特别航班计划。汉莎子公司德国之翼、欧洲之翼、瑞士国际航空和奥地利航空将不受罢工的影响。</p>
-<p>
-汉莎航空的飞行员从2014年春以来已经举行了十几次罢工，但都在24小时之间宣布，航空公司有时间进行准备。有几次罢工还没能奏效--航空公司找到了足够的替补飞行员。</p>
-<p>
-如果汉莎空乘人员按计划举行为期一周的罢工，那将是汉莎历史上最长的罢工行动。2014年春，汉莎飞行员曾举行过创纪录的为期三天的罢工，让汉莎航班运行全面陷入瘫痪。</p>
-<p>
-劳资谈判已进行两年之久</p>
-<p>
-空乘人员工会和汉莎的谈判已经进行了两年。工会首先反对汉莎削减养老金和过渡期补贴的计划。这是为空乘人员因身体原因在年满65岁之前提前退休而支付的补贴款。空乘人员目前的平均退休年龄为56岁。汉莎方面称，由于利率低、开销大，公司已无力按现在的水平支付过渡时期补贴。</p>
-<p>
-此外，劳资谈判外还有另外一个冲突，也就是将欧洲之翼打造成廉价航空公司的计划。为此，飞行员联合工会已经举行了13次罢工。汉莎目前也在和服务业工会进行劳资谈判，涉及3.3万员工。该谈判本周四无果而终，宣布延期。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
