@@ -105,7 +105,7 @@
 </h2>
 <p>空难将冲击埃及旅游业？先来看看一组数据。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151106_britain_focus_kindness" target="bbc-mirror">漫话英伦：呵护心灵 善莫大焉</a>
 </h2>
