@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_pelosi_visit_china_2015" target="bbc-mirror">美众议院院长访华 将谈网络安全和人权</a>
+</h2>
+<p>据美联社消息，美国众议院院长佩洛西（Nancy Pelosi）率团访华，将关注国家和网络安全、气候变化和人权议题。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_vietnam_china_xi" target="bbc-mirror">中越两国领导人会晤 双方媒体报道不同</a>
 </h2>
 <p>越共中央总书记阮富仲与正在访问越南的中共中央总书记、国家主席习近平举行会谈。两国媒体对会谈的报道体现了双方态度的细微差别。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>两岸领导人历史性的会晤即将在新加坡登场，而先前多次拒绝与马英九见面的习近平为何改变心意？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_taiwan_china_meet_dpp" target="bbc-mirror">民进党：马习会安排是“不公开透明”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151105_vid_ma_press" target="bbc-mirror">视频：马英九说要建立两岸领袖会面制度化</a>
 </h2>
 <p>台湾总统馬英九在与中国国家主席习近平见面前举行记者会，表示要建立兩岸領導人會面的制度化，把橋搭好，未來無論誰當上總統都能很快上橋渡河。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151105_fooc_nkorea_hidden_problem" target="bbc-mirror">记者来鸿：自由有价—朝鲜叛逃者之悲</a>
-</h2>
-<p>逃离暴政背井离乡，实现梦想的概率有多大呢？在韩国，脱北者孤独、漂泊，自杀死亡率相当于全国平均水平的三倍以上。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
