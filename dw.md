@@ -517,7 +517,7 @@
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H0v7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马对俄坠毁客机首次表态</a>
 </h2>
@@ -563,7 +563,7 @@
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H0ri?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国申请加入欧洲复兴开发银行</a>
 </h2>
