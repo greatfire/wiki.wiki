@@ -33,7 +33,7 @@
 </h2>
 <p>马英九是否要在“习马会”后到院报告，台湾立法院目前没有达成共识；马英九此前通过总统府秘书长说，若受到立法院邀请他愿在会面后到立法院报告。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_xi_vietnam_speech" target="bbc-mirror">习近平越南国会演讲 未提南海问题</a>
 </h2>
