@@ -23,6 +23,18 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151106_fooc_somaliland_film-makers" target="bbc-mirror">记者来鸿：口袋空空雄心勃勃的90后</a>
+</h2>
+<p>态度决定高度？索马里兰一群年轻电影人囊中羞涩，刀枪要找警察借，服装要求哥们给，但有决心向好莱坞看齐！</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151106_google_hangout_xi_ma_meeting" target="bbc-mirror">视频讨论：从“习马会”看两岸关系的未来</a>
+</h2>
+<p>中国和台湾两岸领导人举行66年来的首度会晤，意义自当重要。但能在多大程度上影响两岸关系的未来和走向？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_xi_jinping_singapore_china_relations" target="bbc-mirror">习近平撰文望共创中新关系美好未来</a>
 </h2>
 <p>中国国家主席习近平在访问新加坡之前在新加坡媒体上发文，表示希望中新两国“更上一层楼”，并形容这次访问，恰逢新加坡建国50周年和中新建交25周年，因此“更具重要意义”。</p>
@@ -87,13 +99,13 @@
 </h2>
 <p>中美是世界上最大两个温室气体产出国，但据最新全球民调显示，针对气候变化对地球的伤害，中美两国民众对此的关注最少。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_un_south_china_sea_disputes" target="bbc-mirror">中国外交官：南海争端须在各方共识下解决</a>
 </h2>
 <p>中国外交部条法司司长在国际法院向联合国大会强调，中国一直主张和平解决争端，而南海纷争必须以各国共同认可的方式解决。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_pelosi_visit_china_2015" target="bbc-mirror">美众议院议长访华 将谈网络安全和人权</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_vietnam_china_xi_giang" target="bbc-mirror">分析：从习近平访问看中越领导层差距</a>
 </h2>
 <p>BBC越南语部编辑阮江分析中国国家主席习近平访问越南，比较中越两个共产党国家的现状。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_france_carrier_mideast" target="bbc-mirror">法国将部署航空母舰打击“伊斯兰国”</a>
-</h2>
-<p>法国总统奥朗德宣布，法国将部署“戴高乐”号航空母舰打击“伊斯兰国”极端组织。他说，这艘航母将对驻守在约旦和阿联酋的法国战机提供支援。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151105_china_ebrd_application" target="bbc-mirror">中国正式申请加入欧洲复兴开发银行</a>
-</h2>
-<p>中国已经正式申请加入欧洲复兴开发银行。如果成功，中国与欧洲的关系将日益紧密，并有利于中国扩大其在全球的影响力。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
