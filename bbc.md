@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151106_britain_focus_kindness" target="bbc-mirror">漫话英伦：呵护心灵 善莫大焉</a>
+</h2>
+<p>接连发生在一老一少两位普通英国人身上的故事，让我想起一句古训：“勿以小善而不为”。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_white_haired_girl_opera_drama" target="bbc-mirror">彭丽媛指导的新版歌舞剧《白毛女》延安上演</a>
 </h2>
 <p>由中国“第一夫人”彭丽媛担任艺术指导的新版大型歌剧《白毛女》开始在中国革命圣地陕西延安上演。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_uk_egypt_flights" target="bbc-mirror">英国即将恢复飞往埃及沙姆沙伊赫航班</a>
 </h2>
 <p>英国宣布，航空公司从当地时间周五开始恢复飞往埃及旅游胜地沙姆沙伊赫的航班，但规定乘客只能够携带手提行李。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_vietnam_china_xi_giang" target="bbc-mirror">分析：从习近平访问看中越领导层差距</a>
-</h2>
-<p>BBC越南语部编辑阮江分析中国国家主席习近平访问越南，比较中越两个共产党国家的现状。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
