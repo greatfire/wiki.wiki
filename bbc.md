@@ -21,7 +21,13 @@
 </h2>
 <p>接连发生在一老一少两位普通英国人身上的故事，让我想起一句古训：“勿以小善而不为”。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_russia_aircrash_intelligence" target="bbc-mirror">英美怀疑俄客机被炸毁 俄罗斯有保留</a>
+</h2>
+<p>BBC记者获知，调查俄罗斯客机在埃及坠毁的英国官员认为一颗炸弹在起飞前就被放入飞机，美国总统奥巴马也表示俄机可能被炸毁。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_white_haired_girl_opera_drama" target="bbc-mirror">彭丽媛指导的新版歌舞剧《白毛女》延安上演</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_vietnam_china_xi" target="bbc-mirror">中越两国领导人会晤 双方媒体报道不同</a>
 </h2>
 <p>越共中央总书记阮富仲与正在访问越南的中共中央总书记、国家主席习近平举行会谈。两国媒体对会谈的报道体现了双方态度的细微差别。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_uk_egypt_flights" target="bbc-mirror">英国即将恢复飞往埃及沙姆沙伊赫航班</a>
-</h2>
-<p>英国宣布，航空公司从当地时间周五开始恢复飞往埃及旅游胜地沙姆沙伊赫的航班，但规定乘客只能够携带手提行李。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
