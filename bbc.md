@@ -21,7 +21,7 @@
 </h2>
 <p>台湾总统马英九和中国国家主席习近平在新加坡举行被称为“历史性”会晤，两岸问题可从行程安排中窥其一二。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_singapore_china_deal" target="bbc-mirror">习近平：新中第三个政府间合作项目落户重庆</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>《金融时报》评论版环球政治评论员菲腊·史蒂芬斯指出，像其他强国一样，中国必须在管理环球事务上觅得角色。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151106_vid_egypt_tourism" target="bbc-mirror">视频：空难将冲击埃及旅游业？</a>
 </h2>
