@@ -54,7 +54,7 @@
 而就算有了这样的许诺，充满怀疑的台湾民众也会反问：这样的许诺又有多少价值？这场会晤本身就已经体现出习近平想要影响岛内局势。当前的局势是如此错综复杂，所以最好不要作出任何确定的表态，以免被人曲解。因此，除了历史性的握手场面，新加坡的这场会晤也许不会有什么成果。</p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1Rk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">受国宴款待 习近平宣布加强与新加坡合作</a>
 </h2>
@@ -87,7 +87,7 @@
 该机构表示，此举将进一步为中国游客赴新提供更多便利，也将进一步拉动中新两国的商务交流。</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1OA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄暂停所有飞往埃及的航班</a>
 </h2>
@@ -332,7 +332,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H15Y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港府“避风头”？港大校委会主席首次空缺</a>
 </h2>
@@ -533,7 +533,7 @@
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H11F?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">陈光诚获“杜鲁门– 里根自由奖章”</a>
 </h2>
