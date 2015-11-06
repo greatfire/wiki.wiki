@@ -32,6 +32,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="https://freeweibo.com/weibo/3906106445078584" target="freeweibo-mirror">SPAM 中国驻越南大使馆门前</a>
+</h2>
+<p>SPAM 中国驻越南大使馆门前<br><img src="http://ww1.sinaimg.cn/large/97c2f5fdjw1exqz8geoodj20zk0qotf1.jpg"></p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3906098598021803" target="freeweibo-mirror">SPAM @胖久了就不想瘦了</a>
 </h2>
 <p>SPAM @胖久了就不想瘦了<br><br>RE: 阳光下的身体[害羞]@麻艘小妮子 @造型师刘珊 @修图师王腾<br><img src="http://ww1.sinaimg.cn/large/6071f87bjw1exqkeh2zccj20tm18gwqw.jpg"></p>
@@ -42,7 +48,7 @@
 </h2>
 <p>SPAM 回复@ThomasChen:陸委會沒有公佈民調詳細內容。根據《蘋果日報》民調，有38.81%的民眾對馬習會持正面看法，認為「支持兩人會面，有助於兩岸關係」，而選擇「不支持，認為馬總統即將卸任，應由下任總統處理兩岸事宜」的民眾超過半數，約佔%53.10。<br><br>RE: 馬習會只為馬的個人虛榮 童振源 兩岸領導人見面是歷史大事，卻發生在馬英九總統即將下台前半年、新總統即將出爐前二個多月，毫無正當性與必要性。馬習會成為馬總統追求個人歷史虛榮定位的一場秀，卻配合大陸政治操作九二共識與一個中國原則，干涉台灣選舉與脅迫新政府。 http://t.cn/RU6d97E</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3906092176451728" target="freeweibo-mirror">SPAM 回复@ThomasChen:如果是一般時期，馬總統…</a>
 </h2>
@@ -54,19 +60,19 @@
 </h2>
 <p>SPAM 想要轻松瘦的菇凉看过来[来]</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3905988190819030" target="freeweibo-mirror">150万就不还了，这四块七拿去坐车，别说我没给你面子。</a>
 </h2>
 <p>150万就不还了，这四块七拿去坐车，别说我没给你面子。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3905987473373718" target="freeweibo-mirror">全都疯了[笑cry] //@法骑周刊:如此美妙，照亮我们永琪…</a>
 </h2>
 <p>全都疯了[笑cry] //@法骑周刊:如此美妙，照亮我们永琪的未来 http://t.cn/RUaPQHq</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3905977470247685" target="freeweibo-mirror">阳光下的身体[害羞]@麻艘小妮子 @造型师刘珊 @修图师王腾</a>
 </h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3905536963220306" target="freeweibo-mirror">SPAM @最高人民法院 的周强院长，你真的读过法学院吗？我…</a>
 </h2>
 <p>SPAM @最高人民法院 的周强院长，你真的读过法学院吗？我看真的不像。<br><img src="http://ww2.sinaimg.cn/large/90fdc5e9jw1exp5sfml1pj20hs0cotb7.jpg"></p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3905528227148884" target="freeweibo-mirror">【朱立伦：习马会是两岸关系历史重要一步】朱立伦今天表示，7日…</a>
-</h2>
-<p>【朱立伦：习马会是两岸关系历史重要一步】朱立伦今天表示，7日登场的“习马会”是两岸历史上非常重要的一步，希望两岸关系在“九二共识”基础上有所进展，进一步合作双赢。他还指出，对于民进党全面出动用攻击、辱骂方式面对两岸关系进展表示遗憾。<br><br>RE: 果不其然，习马会还未登场，台湾便各种高潮。。。。不失其一贯尿性呀。。。<br><img src="http://ww2.sinaimg.cn/large/affeb77bgw1exozanuccdj20fh0qowfl.jpg"></p>
 <p>
 	<small> ============== 2天前</small>
 </p>
