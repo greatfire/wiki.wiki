@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_france_border_control" target="bbc-mirror">法国为主办联合国气候大会加强边界控制</a>
+</h2>
+<p>法国内政部长说，这样做是为了谨慎起见，以对付恐怖主义威胁或是公共秩序受到干扰。但这并不是要取消申根协定。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_russia_egypt_plane" target="bbc-mirror">普京下令停止所有俄罗斯飞埃及航班</a>
 </h2>
 <p>俄国总统普京下令停止所有俄罗斯飞往埃及的航班。他还要求俄国官员制订出计划，从埃及把俄罗斯游客接回国。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_alibaba_youku_tudou_buy" target="bbc-mirror">网络巨头阿里巴巴收购视频网站优酷土豆</a>
+</h2>
+<p>中国网络巨头阿里巴巴将投资36.7亿美元收购优酷土豆，优酷土豆是中国类似于youtube的视频网站。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_bush_biography_cheney_rumsfeld" target="bbc-mirror">美国前总统老布什出传记指责小布什政府成员</a>
 </h2>
@@ -45,7 +57,7 @@
 </h2>
 <p>《金融时报》评论版环球政治评论员菲腊·史蒂芬斯指出，像其他强国一样，中国必须在管理环球事务上觅得角色。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151106_vid_egypt_tourism" target="bbc-mirror">视频：空难将冲击埃及旅游业？</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_singapore_xi_visit" target="bbc-mirror">习近平抵达新加坡展开国事访问</a>
 </h2>
 <p>中国国家主席习近平于当地时间周五下午抵达新加坡进行两天访问，成为今年新加坡外交的一大盛事。</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_singapore_xi_visit" target="bbc-mirror">习近平即将抵达新加坡展开国事访问</a>
-</h2>
-<p>中国国家主席习近平结束越南行程即将在周五（6日）下午抵达新加坡进行两天访问，成为今年新加坡外交的一大盛事。</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_xi-ma-meeting_singapore_shangri-la_hotel" target="bbc-mirror">“习马会”周末登场　会场酒店架起金属探测器</a>
-</h2>
-<p>两岸领导人习近平、马英九周六于新加坡香格里拉酒店进行会面。酒店现时还对外开放，气氛未算紧张，不过大堂已架起四台金属检测装置。</p>
 <p>
 	<small> ============== 8小时前</small>
 </p>
