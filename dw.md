@@ -43,7 +43,7 @@
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1Bq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国禁止商业性“安乐死”服务</a>
 </h2>
@@ -112,7 +112,7 @@
 最后，法院决定延长临时禁止令，11月24日再处理案件，同时收窄禁止令范围，只限制今年6月30日至11月6日的校委会会议。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H19v?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉莎航空空乘人员开始罢工</a>
 </h2>
@@ -127,7 +127,7 @@
 法兰克福机场是汉莎航空最重要的枢纽。在杜塞尔多夫则只有飞往慕尼黑和法兰克福的航班——共18个国内和飞往纽约的国际航班。因罢工导致的航班取消，乘客可以免费改订，或者取消订票。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H11v?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平抵新 “习马会”准备就绪</a>
 </h2>
@@ -327,7 +327,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H11g?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民涌入过快 瑞典"吃不消"</a>
 </h2>
