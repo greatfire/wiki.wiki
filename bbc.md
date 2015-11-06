@@ -57,7 +57,7 @@
 </h2>
 <p>中国国家主席习近平在访问新加坡之前在新加坡媒体上发文，表示希望中新两国“更上一层楼”，并形容这次访问，恰逢新加坡建国50周年和中新建交25周年，因此“更具重要意义”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_japan_vietnam_relations_defense" target="bbc-mirror">日越防长会谈确认加强合作牵制中国协议</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>中国国家主席习近平周五（6号）在越南国会发表十分钟演讲，成首名在越南国会演讲的外国领袖。他在演讲中强调中越要做好同志、好伙伴、好邻居和好朋友。但未颇有争议的南海问题。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_myanmar_last_chief_censor_tint_swe" target="bbc-mirror">人物特写：缅甸最后一任总审查官</a>
 </h2>
 <p>丁瑞（Tint Swe）说欢迎曾经因作品被迫流亡的作家回国。但他坚称，目前仍被囚禁的记者和作家是因其行为“违法”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_singapore_xi_visit" target="bbc-mirror">习近平抵达新加坡展开国事访问</a>
 </h2>
