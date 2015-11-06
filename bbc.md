@@ -21,7 +21,7 @@
 </h2>
 <p>由中国“第一夫人”彭丽媛担任艺术指导的新版大型歌剧《白毛女》开始在中国革命圣地陕西延安上演。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_xi_jinping_singapore_china_relations" target="bbc-mirror">习近平撰文望共创中新关系美好未来</a>
 </h2>
