@@ -41,7 +41,7 @@
 其中的一个可能合作领域位于中国的邻国哈萨克斯坦。欧洲复兴开发银行计划在今后数年内向该国投资10亿欧元，以帮助该国经济摆脱对油气出口的依赖。同时，哈萨克斯坦也是中国"一带一路"规划的重要一环，因此中国很可能对欧洲复兴开发银行的该投资计划感兴趣。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H0rk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉莎空乘宣布周五起罢工一周</a>
 </h2>
@@ -220,7 +220,7 @@
 [摘编自其他媒体的内容，不代表德国之声的立场或观点]</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H0f8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中越签署多项协议 领导人闭门会谈</a>
 </h2>
