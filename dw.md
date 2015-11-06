@@ -17,6 +17,65 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H1G6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港传媒人在深圳被控非法经营罪</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）62岁的王健民曾经为《亚洲周刊》资深特派员，后出版《新维月刊》和《脸谱》两本时政月刊，40岁的咼中校担任编辑。去年5月，两人分别在深圳被捕控以「非法经营罪」，指他们透过编辑出版发行两本刊物，没有在内地登记而接受订阅，获利6万多元人民币，被控为主犯。王的妻子及与另一人则被控为从犯。<br><br>
+他们周四（5日）在深圳南山区法院出庭，均承认控罪。 《南华早报》报道，王在庭上称审讯公平，感谢党和政府的教育，咼则称出版未经证实的新闻，损害了党和政府的形象。不过，他们的律师辩称，两本杂志是在香港合法出版，一国两制下应受到香港法律保护，案件事关言论自由，或会令内地采访的海外记者，面临同样的风险。<br><br>
+据香港《明报》指出，两本杂志报道以中国时政为主，不时揭中南海的内幕，可能因此得罪当局。香港《苹果日报》称，出版众多中共负面书作的香港晨钟书局老板姚文田，去年在深圳被捕控以「走私化工原料罪」，被判入狱10年，质疑此案相类，显示中共已不能容忍香港新闻出版自由，直接出手打压。</p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1H1FH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：“大外宣”是洗脑工程</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据路透社报道，美国司法部和联邦通讯委员会（FCC）对加州一家广播公司展开调查，这家公司60%的产权实际上由中国官方媒体中国国际广播电台（CRI）的子公司拥有，它在美国各大城市广播过滤和歪曲事实的亲中国政府新闻节目。</p>
+<p>
+专责监管海外媒体的美国官员对此并不知情，直到路透社查询意识到这家名为WCRW的电台涉嫌违反广播条例。WCRW原本是一家濒临倒闭的地方小电台，得到中方注资之后迅速发展壮大，在美国隐蔽地向十多个城市双语广播，包括华盛顿、费城、波士顿、三藩市，并正在各地扩张。据路透社披露，这家电台播出的很多节目内容都已被中国政府控制。</p>
+<p>
+路透社还披露，在包括美国在内的14个国家里，至少有33个广播电台，都与中国国际广播电台有着隐蔽的合作关系。这些电台向所在地区播放由中国国际广播电台或其在美国、澳大利亚和欧洲的子媒体公司制作或提供的节目内容。而这只是中国搭建的广播网络的一部分，这一网络遍及欧洲、亚洲、美洲和大洋洲。</p>
+<p>
+<strong>"都在宣传国家意识形态"？</strong></p>
+<p>
+中共官媒《环球时报》对路透社提出质疑，称西方通讯社和媒体向全世界售卖新闻，为什么美国电台就不可以采用中国国际广播电台的节目？问题似乎应该倒过来：为什么西方通讯社和媒体的新闻可以卖钱，而中国国际广播电台的新闻只能出钱让人播发？</p>
+<p>
+当然，一家公司为了扩展业务，也可以赔钱赚吆喝。因此，这不是核心问题。核心的问题是："原来在那里播些来自中国的声音，是与这种'新闻自由'相抵触的。看来西方媒体'很讲政治'，很愿意主动敦促政府给'新闻自由'划边界，它们甘当守卫这条边界的志愿者"。</p>
+<p>
+也许《环球时报》真的不明白，新闻自由的重要原则是，政府不能操纵新闻。政府操纵新闻，不是增加了多元声音，而是干扰了新闻自由。中国官方媒体和政府的从属关系，恐怕《环球时报》也不会否认。</p>
+<p>
+西方当然也有政府支持的媒体。除了政府是否可以直接干预新闻之外，问题还在于，政府支持的媒体价值观是什么？是要求媒体为专制独裁、反宪政、反人权的制度辩护呢，还是支持媒体传播人权、自由和民主的价值观？在一些基本原则上，当然有是非之分，而不是一句"都在宣传国家意识形态"就可以掩饰的。</p>
+<p>
+<strong>"大外宣"不应该被容忍</strong></p>
+<p>
+路透社这则报道，揭示了中国政府"大外宣"的成就，但是这只是冰山之一角。中共自建党开始，就重视宣传的作用。今天人们知道的"大外宣"框架，包括新华社、中新社、中国国际广播电台、央视卫星电视、《中国日报》和外文局所属刊物等几大对外窗口。这些机构早在建政之前或者建政初期就已经设立，而且一直都在如常运行。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-18832703/17665334" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17665334_404,00.jpg" alt="Chinesischer Journalist Chang Ping"></a>
+
+</div>
+<p>上世纪八十年代，久闭的国门洞开，世界的发展对中国人冲击巨大，外宣工作也因此略显疲态。"六四"民主运动，被邓小平判定为"国际大气候"与"国内小气候"影响的结果，在很大程度上被归结为舆论的作用。据称，九十年代中期，加大外宣成为中共明确的策略。</p>
+<p>
+"大外宣"高调让公诸于众，则是在2008年之后。这一年，拉萨骚乱、汶川地震、奥运火炬等事件让国际社会更加了解中共，谴责其压迫人权、钳制新闻自由的声音此起彼伏。这个政权的本质让它不可能去进行自我反省，而是认为遭受谴责乃因对外宣传力度不够。根据当年《南华早报》报道，2009年，"中国政府准备耗资450亿元人民币，推动它的主要媒体机构向国际扩张，以改善国家在国际上的形象"。这一消息作为正面的"国家形象工程建设"，被包括新华社在内的中国官媒转发或者重新报道。</p>
+<p>
+"大外宣"是一个庞大的体系，其中一个重点是"外宣本土化"。一方面，人民日报、新华社、《环球时报》高价雇佣外国职员，或者收买外国媒体的编辑记者和专栏作家，撰写能够让外国人接受的宣传稿件；另一方面，以各种方式收购和控股外国本地媒体，以"外人"的姿态称颂中国政府。</p>
+<p>
+在言论自由的西方社会，这些声音的确可以传播出去，而且干扰了人们的判断甚至价值观。如果这些声音来自人们在资讯自由环境中的独立思考，只能被当作多元声音的一部分。但是，如果它来自一个专制政府洗脑工程的操纵，显然不应该被容忍。</p>
+<p>
+<em>长平是中国资深媒体人、时事评论作家，现居德国。</em></p>
+<p>
+<em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
+
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H1E7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"你们今天吃什么？"</a>
 </h2>
 <p>
@@ -191,7 +250,7 @@
 上月底，香港《商业电台》发布其中两名港大校委李国章和纪文凤，在校委会会议中讨论任命的录音。对于录音外泄，港大向香港高等法院申请禁制令。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H13Z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国股市“三连阳”  专家警告小心震荡</a>
 </h2>
@@ -590,121 +649,6 @@
 <p>
 目前，欧元区依然有4个国家赤字仍然超过了GDP的3%，它们是法国、意大利、西班牙和希腊。</p>
 
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H0kf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：经济与政治的算计</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) <b>奥地利《新闻报》</b>的评论认为，尽管"马习会"有着很强的象征意义，但是周六的这场会晤并不会带来重大转变。"中共总书记习近平已经多次明确表示，他在台湾问题上不会作出让步：台湾属于中国，台湾问题要在'这代人'的时间内解决。习近平将利用这次会晤来改变其'亚太地区熊孩子'的形象，他还要为国民党的选战助一臂之力，向外界展示台海关系能够有多么地和平——不过，这种和平必须以'一个中国'为前提。"文章指出，习近平想要趁亲中的马英九卸任之前，尽快、尽可能多地巩固一些东西，因为"尤其是在台湾的年轻人中间，反对亲中政策的声音在不断增长。他们想和威权主义的老大哥保持距离，认为这位老大哥会危害台湾年轻的民主。2016年1月的台湾总统大选中，获胜的很有可能是对北京不友好的民进党。届时，北京很可能再次展现其獠牙。"</p>
-<p>
-<b>《法兰克福评论报》</b>将"马习会"比作婚姻危机中的一次重大突破。该报评论写道："中国的国家主席与台湾的总统本周末将举行有史以来的首次会谈，这是历史性的一步。但是，相比两岸进一步接近，台海关系由此转坏也不是不可能。不少人猜测，北京在这项对话建议背后，还暗藏着一些谋划。而在互相承认对方国家地位的问题上，两岸双方也将依然强硬：对于台湾而言，这事关政治自决权；对于中国而言，这事关领土完整之原则问题。双方都不能作出让步。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18830805/18824865" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18824865_404,00.jpg" alt="Taiwanischer Präsident Ma Ying Jeou und chinesischer Präsident Xi Jinping" title="他俩会晤并不是因为突然热爱和平"></a>
-<p>他俩会晤并不是因为突然热爱和平</p>
-</div> <p>
-<b>德国《世界报》</b>则刊发评论指出，两岸最高领导人时隔60多年再次会晤，可不是因为他们突然变得热爱和平，"而是出于经济以及政治上的算计。习近平迄今的强硬外交策略惹人注意，中国在东海以及南海领土争端中的野心在亚太地区以及华盛顿都引发了不安。而现在北京方面提出的对话建议，则起到了改善气氛的作用。对于马英九而言，他的第二任期即将结束，'马习会'将为他博得不少声望。至于这是否能够帮助国民党的选战，则是另一回事了。" </p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%A9%AC%E8%8B%B1%E4%B9%9D%E6%84%BF%E5%81%9A%E6%90%AD%E6%A1%A5%E4%BA%BA-%E6%9C%9B%E9%A2%86%E5%AF%BC%E4%BA%BA%E4%BC%9A%E9%9D%A2%E5%B8%B8%E6%80%81%E5%8C%96/a-18829418" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">马英九愿做搭桥人 望领导人会面常态化</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾总统马英九周四表示希望“马习会”成为两岸领导人会面常态化第一步。民进党总统参选人蔡英文就此表示，若顺利当选，任内不排除与习近平会面。 (05.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%A9%AC%E4%B9%A0%E4%BC%9A-%E9%A9%AC%E8%8B%B1%E4%B9%9D%E7%99%BB%E5%B3%B0%E9%80%A0%E6%9E%81%E4%B9%8B%E4%BD%9C/a-18828423" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">马习会 马英九登峰造极之作?</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>马习会将在周六（11月7日）于新加坡举行。马、习为何这个时候同意会面？对两岸关系的发展、台湾的选举会产什么影响？专家有不同解读。 (04.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%A9%AC%E4%B9%A0%E4%BC%9A%E5%91%A8%E5%85%AD%E4%B8%8A%E6%BC%94-%E5%8F%8C%E6%96%B9%E5%B0%86%E4%BA%92%E7%A7%B0%E5%85%88%E7%94%9F/a-18824945" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">"马习会"周六上演 双方将互称"先生"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾总统马英九与中国国家主席习近平周六将以两岸领导人身份及名义在新加坡进行历史性会晤，并商定在见面时互称"先生"。民进党主席蔡英文强调，对等尊严、公开透明、不涉及政治前提是不能被牺牲的底线。
-(04.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B9%A0%E9%A9%AC%E4%BC%9A%E6%98%AF%E5%8F%8C%E6%96%B9%E6%A3%8B%E7%9B%98%E4%B8%8A%E7%9A%84%E6%A3%8B%E5%AD%90/a-18825841" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访："习马会是双方棋盘上的棋子"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾总统马英九与中国国家主席习近平在新加坡的会面，将是海峡两岸最高领导人首次会晤。中国政治和历史学者章立凡就此接受了德国之声的专访。
-(04.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E5%8C%97%E4%BA%AC%E9%A2%86%E5%AF%BC%E4%BA%BA%E4%B8%8D%E5%86%8D%E7%9F%9C%E6%8C%81/a-18828658" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：“北京领导人不再矜持”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>马英九与习近平即将举行的会面引起国际媒体的广泛关注。德国墨卡托基金会中国问题研究中心（MERICS）的学者龙纳诚接受德国之声专访，提供第三方视角。 (04.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%BC%9A%E9%80%81%E5%8F%B0%E6%B9%BE%E4%BB%80%E4%B9%88%E7%A4%BC/a-18829836" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：习近平会送台湾什么礼？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>“马习会”将对两岸未来作出承诺吗？时评人长平认为，马英九被要求严守程序，习近平却如独行大侠，这种不对等制度性决定了任何承诺都不可靠。 (05.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>《新奥斯纳布吕克报》</b>刊发评论认为，北京方面的对话提议，再次展现出了其外交政策的灵活性。评论指出："尽管从法理上而言，中华人民共和国与中华民国之间仍然处于战争状态，但是中国也十分清楚台海关系保持稳定的价值所在。这一价值既体现在经济利益上，也体现在中国和美国在亚太地区争夺主导权的斗争中。所以，对于中共领导层而言，确保一个不对北京持完全敌视态度的政府主政台湾就显得十分重要。不过，马习会可能反而会对国民党的选情产生不利影响。马英九迄今为止的接近大陆政策，为他以及国民党带来了低迷的民意支持率以及抗议活动。"</p>
-<p>
-<b>《法兰克福汇报》</b>的评论则指出，相对台湾的在野党，国民党是北京方面更愿意面对的对话伙伴。"但是马英九对大陆的和缓政策也遭到越来越多的台湾人反对，他们担心自己的利益被出卖。而现在，北京试图通过最高层对话来减小其强势政策所带来的损失。2016年初的台湾总统大选在即，反对党信心满满地准备将国民党赶下台，这也正是北京竭力想阻止的。而一旦台湾想要独立，大陆甚至将作出战争威胁。"作者在评论末尾希望，这场"马习会"能够促使北京在台海问题上采取理智一些的态度。"台湾人不喜欢中华人民共和国，但台湾人也不是罔顾一切的冒险家。"</p>
-<p>
-[摘编自其他媒体的内容，不代表德国之声的立场或观点]</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H0f8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中越签署多项协议 领导人闭门会谈</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）习近平是近10年来首位访越的中国领导人。他在抵达河内后发表简短声明，强调中越友好关系的重要性，表示希望这次访问能巩固双方传统的友好关系，规划未来发展，促进双方互利的战略关系上升到一个新高度。</p>
-<p>
-习近平受到越共总书记阮富仲的隆重迎接，双方随后举行了闭门会议。两位领导人还出席了一系列双边协议的签署仪式，涉及投资、基础设施建设、文化等领域，以及中国发展银行向越南投资开发银行贷款2亿美元的项目。</p>
-<p>
-但在此前几小时内，河内和胡志明市街头出现了针对中国领导人访问的抗议示威，这在越南是很少见的。法新社援引目击者的话称，与本周早些时候的示威活动不同，周四河内的抗议很快被驱散，警察把示威者押上大巴，驶离现场。报道还引述社交媒体称，在胡志明市有大约20名示威者被捕。 </p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18830462/18570509" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18570509_401,00.gif" alt="Karte Südchinesisches Meer Besitzanspruch China Englisch" title="中国在南海的主权诉求引起越南和其他邻国不满"></a>
-<p>中国在南海的主权诉求引起越南和其他邻国不满</p>
-</div>
-<p>中越两个邻国间的关系去年急剧恶化，跌至1979年中越边境战争结束以来的最低谷。起因是是中国方面将一个钻井平台迁移至双方有争议的南海海域。双方几次小规模海上对抗后，在越南引发了反华骚乱，造成人员伤亡。 </p>
-<p>
-一位越南前驻华外交官对法新社表示，中国在南海大兴土木后，习近平希望平复越南和其他国家的不满情绪。在为期两天的访问期间，习近平将会见越南国家主席张晋创和政府总理阮晋勇。习近平周五还将在越南国民议会发表长度为10分钟的演讲。</p>
-<p>
-出访前习近平在越南《人民报》发表题为《携手开创中越关系的美好明天》的署名文章。表示"中方愿同越方通过灵活多样的方式保持高层交往，加强战略沟通，及时就中越关系和双方共同关心的重大问题交换意见，夯实双边关系的政治基础。"</p>
-<p>
-文章还称，"双方要用好政府边界谈判等机制，在借鉴陆地边界和北部湾划界成功经验基础上，坚持通过对 话协商，寻求双方均能接受的海上问题基本和长久解决办法。"</p>
 
 </p>
 <p>
