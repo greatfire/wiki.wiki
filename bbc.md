@@ -21,13 +21,13 @@
 </h2>
 <p>到新加坡访问的中国国家主席习近平周五宣布，新中将正式启动以重庆市为运营中心的第三个政府间合作项目。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_opcw_syria_mustardgas" target="bbc-mirror">叙利亚冲突：有人“使用芥子毒气化武”</a>
 </h2>
 <p>据报道，国际化学武器专家断定，8月份在袭击叙利亚北部一个小镇的一次战斗中，有人使用了化学武器芥子毒气。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151106_vid_xi_singapore" target="bbc-mirror">视频：习近平抵新加坡展开国事访问</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>《金融时报》评论版环球政治评论员菲腊·史蒂芬斯指出，像其他强国一样，中国必须在管理环球事务上觅得角色。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151106_vid_egypt_tourism" target="bbc-mirror">视频：空难将冲击埃及旅游业？</a>
 </h2>
