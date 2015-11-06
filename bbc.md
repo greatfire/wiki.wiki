@@ -21,13 +21,19 @@
 </h2>
 <p>中国国家主席习近平结束越南行程即将在周五（6日）下午抵达新加坡进行两天访问，成为今年新加坡外交的一大盛事。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_south-china_sea_marine_hk_fisherman" target="bbc-mirror">南海领土争议：保育海洋环境的重大障碍</a>
 </h2>
 <p>南海领土争议日渐升温，令週边国家关係紧张。不过，备受忽略的是，主权争议令到保育海洋环境困难重重，最新研究指出，如果各国袖手旁观的话，任由过度捕捞鱼类及海鲜，三十年后，南中国海的鱼类数量最高最可下跌59%。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_russian_plane_crash_uk_investigation" target="bbc-mirror">俄客机空难：英国调查方怀疑为炸弹所致</a>
+</h2>
+<p>据BBC获得消息，英国调查人员怀疑在埃及坠毁的俄罗斯客机在起飞前已经被装上炸弹。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_pew_climate_change_china_us" target="bbc-mirror">皮尤民调：美中受访者对气候改变议题较淡漠</a>
 </h2>
@@ -45,13 +51,13 @@
 </h2>
 <p>据美联社消息，美国众议院议长佩洛西（Nancy Pelosi）率团访华，将关注国家和网络安全、气候变化和人权议题。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_pelosi_visit_china_2015" target="bbc-mirror">美众议院院长访华 将谈网络安全和人权</a>
 </h2>
 <p>据美联社消息，美国众议院院长佩洛西（Nancy Pelosi）率团访华，将关注国家和网络安全、气候变化和人权议题。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_vietnam_china_xi" target="bbc-mirror">中越两国领导人会晤 双方媒体报道不同</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_taiwan_zhulilun" target="bbc-mirror">国民党朱立伦称马两岸方向＂絶对正确＂</a>
 </h2>
 <p>台湾执政的国民党主席朱立伦在马习会前夕表示，马英九七年多来的两岸政策方向＂絶对正确＂，他并说马习会对台湾有利。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_russia_plane_crash" target="bbc-mirror">俄国：慎言西奈半岛俄民航客机空难原因</a>
-</h2>
-<p>俄国敦促慎言西奈半岛俄罗斯民航客机空难原因，称迄今为止各种说法仍只是“揣测”。英国决定停飞埃及沙姆沙伊赫航线。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
