@@ -17,6 +17,49 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H11v?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平抵新 “习马会”准备就绪</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据新加坡《联合早报》报道，中国国家主席习近平当地时间周五下午抵达新加坡，进行其任内对该国的第一次国事访问。新加坡财政部长王瑞杰在机场迎接习近平。随同习近平出访的还有夫人彭丽媛、中共政治局委员王沪宁、栗战书，国务委员杨洁篪，外交部长王毅以及几名部长和高级官员。</p>
+<p>
+新加坡外交部此前表示，新中两国以元首互访的方式纪念建交25周年。该国总统陈庆炎曾于今年六月底至七月初对中国进行国事访问。</p>
+<p>
+<strong>“习马会”喧宾夺主</strong></p>
+<p>
+尽管如此，外界却普遍将预计周六上演的"习马会"作为关注焦点。峰会地点--新加坡香格里拉酒店内外，媒体记者已经开始聚集。据BBC报道，酒店内已有不少记者进驻。大堂已架起四台金属检测装置。</p>
+<p>
+香港《南华早报》报道，在酒店相关的会议厅区域前，已经设立了数个安检口。多个新闻机构的摄影师已经开始准备他们的器材，希望能抢到最佳位置。酒店已经向住客发出了一份通知，其中称："预计从周五傍晚较晚时候到周六傍晚较早时候，对酒店的进出实施严格的安保措施。"香格里拉酒店经常举办重大官方活动，例如一年一度的"香格里拉对话"。</p>
+<p>
+<b>历史性握手</b></p>
+<p>
+周六的习马峰会是1949年国共内战结束后两岸领导人的首次正式会面。这次历史性的握手将成为马英九两届任期下两岸和解接近的一个象征符号。在这7年中，一方面是台湾与大陆的经贸关系扩大，另一方面是台湾岛内对中国的疑虑和抵触加深。 </p>
+<p>
+马英九强调，此次会晤不会签订联合声明或任何协议。观察家认为，这是为了消除民众对台湾与大陆关系过于密切的担忧。按照中国国台办公布的活动日程，在公开会见和闭门会谈后双方领导人将分别举行记者会，最后共进晚餐。 </p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18831875/18831960" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18831960_401,00.jpg" alt="Singapur Shangri-la Hotel"></a>
+
+</div> <p>
+英国诺丁汉大学中国政策研究所的学者柯尔（J. Michael Cole）对法新社表示，由于台湾民众对任何北京试图对台湾选情施加影响的迹象都十分敏感，与大陆签署协议声明将是一种冒险。 台湾反对党批评这次会晤是试图提升国民党在明年1月大选中的机会。目前国民党的支持率低迷，部分也是因为选民不愿看到台湾与大陆走得太近。由于国民党扭转局面的机会已经不大，马英九已被视为任期将尽的"跛脚鸭总统"。 </p>
+<p>
+<b>北京着眼长远战略</b></p>
+<p>
+在香港中文大学任教的时事评论人林和立对法新社表示："我认为马英九不会取得任何突破。习近平是中国的代表，而马英九已经不再能够代表台湾。" </p>
+<p>
+在这样的背景下，台湾中山大学中国与亚太区域研究所的陈至洁认为，北京决定与马英九会面是为了让两岸关系向有利于北京长远战略的方向发展。</p>
+<p>
+另一些分析人士指出，从北京的角度出发，这一举动在一定程度上也是为了转移外界对南海紧张局势的注意力。上周，美国的导弹驱逐舰"拉森"号进入南海中国建造的人工岛礁周边12海里区域巡航后，中国方面发出了抗议和警告。</p>
+<p>
+习近平将与马英九会面的消息公布后，美国方面对此表示审慎欢迎。美国康奈尔大学的公共管理学者卡尔森（Allen Carlson）指出，这样一次会面"不仅对两岸关系和台湾政治，对美中关系也将产生重大影响"。他认为，习马会的意义不亚于1972年尼克松访华，以及2014年奥巴马政府恢复与古巴的关系正常化，"这将开启两岸关系新的一页"。</p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H15Y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港府“避风头”？港大校委会主席首次空缺</a>
 </h2>
 <p>
@@ -754,61 +797,6 @@
 在周三宣布视察航母的消息时，卡特表示，这是美国履行对亚洲再平衡政策承诺的一个象征。</p>
 <p>
 美联社报道指出，马来西亚国防部长希沙姆丁·侯赛因（Hishammuddin Hussein）将伴随卡特登上航母，此举凸现了美国在亚太地区加强防务伙伴关系的努力。</p></p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H0RI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国针对难民的暴力事件急剧增加</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国《世界报》援引联邦刑警局的统计数字报道，今年以来已发生了104起针对难民营的暴力袭击事件，其中53起是纵火袭击案。而去年全年的同类案件只有28起。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%8F%B8%E6%B3%95%E9%83%A8%E9%95%BF%E8%A6%81%E6%B1%82%E5%9D%9A%E5%86%B3%E4%BF%9D%E6%8A%A4%E9%9A%BE%E6%B0%91/a-18824660" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德司法部长要求坚决保护难民</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>难民继续大量涌入之际，德国国内上周末发生多起袭击难民和难民住所事件。联邦司法部长马斯呼吁广大公民站出来，坚决反对仇视难民情绪，对难民伸出援手，提供保护。
-(03.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%B2%E7%82%B8%E6%AF%81%E9%9A%BE%E6%B0%91%E8%90%A5%E5%BE%B7%E6%9E%81%E5%8F%B3%E5%9B%A2%E4%BC%99%E8%A2%AB%E6%8D%95/a-18800674" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欲炸毁难民营？德极右团伙被捕 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国巴伐利亚州警方很可能避免了一场针对难民的袭击。在一次突击检查中，他们发现一伙准备在班贝格向难民营投掷炸药的极右分子。 (22.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%BB%87%E5%A4%96%E6%83%85%E7%BB%AA%E5%8A%A0%E5%89%A7-%E9%9A%BE%E6%B0%91%E4%B8%8D%E6%96%AD%E9%81%AD%E8%A2%AD%E5%87%BB/a-18609373" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国仇外情绪加剧 难民不断遭袭击</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>最近以来德国仇外情绪有增无减，接二连三发生袭击难民事件。巴符州州长因此邀请各界代表就难民数量不断增加的问题进行磋商。
-(27.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-除暴力犯罪行为外，包括煽动宣传以及鼓动民族仇视等其他犯罪活动今年上升至637件，同比增加3倍。仅今年第三季度就有303件犯罪案件被记录在案。</p>
-<p>
-<b>要求建立保护区</b></p>
-<p>
-难民住所经营者对此表示震惊。德国新教慈善机构主席里力（Ulrich Lilie）对媒体说，"我们正在经历20年来最严重的种族和极右翼暴力浪潮。"目前迹象显示，袭击目标也开始对准已经有人居住的难民住所。里力说，在难民住宅区建起保护区可能是明智的，也是必要的。</p>
-<p>
-这名教会慈善人士对安全部门的不作为提出批评。在他看来，只有少数纵火案被调查出结果，而这样的成绩不能令人接受。"只有彻底、迅速地追缉犯罪行为才是对阻止暴力进一步升级作出的贡献。"</p>
-<p>
-极右翼分子退出机构的创办者瓦格纳（Bernd Wagner）认为，目前仇外暴力的密集程度同上世纪九十年代相比有过之无不及。"有很多因素组合到了一起。如果暴力得不到有效压制，不久之后便会出现死亡案例。"</p>
-
-</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
