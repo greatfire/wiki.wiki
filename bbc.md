@@ -21,7 +21,7 @@
 </h2>
 <p>台湾总统马英九和中国国家主席习近平在新加坡举行被称为“历史性”会晤，两岸问题可从行程安排中窥其一二。</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_singapore_china_deal" target="bbc-mirror">习近平：新中第三个政府间合作项目落户重庆</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>空难将冲击埃及旅游业？先来看看一组数据。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151106_britain_focus_kindness" target="bbc-mirror">漫话英伦：呵护心灵 善莫大焉</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>中国和台湾两岸领导人举行66年来的首度会晤，意义自当重要。但能在多大程度上影响两岸关系的未来和走向？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_xi_jinping_singapore_china_relations" target="bbc-mirror">习近平撰文望共创中新关系美好未来</a>
 </h2>
