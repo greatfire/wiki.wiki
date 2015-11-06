@@ -75,7 +75,7 @@
 </h2>
 <p>俄国总统普京下令停止所有俄罗斯飞往埃及的航班。他还要求俄国官员制订出计划，从埃及把俄罗斯游客接回国。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_alibaba_youku_tudou_buy" target="bbc-mirror">网络巨头阿里巴巴收购视频网站优酷土豆</a>
 </h2>
