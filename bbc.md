@@ -51,7 +51,7 @@
 </h2>
 <p>中国国家主席习近平结束越南行程即将在周五（6日）下午抵达新加坡进行两天访问，成为今年新加坡外交的一大盛事。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_xi-ma-meeting_singapore_shangri-la_hotel" target="bbc-mirror">“习马会”周末登场　会场酒店架起金属探测器</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>据BBC获得消息，英国调查人员怀疑在埃及坠毁的俄罗斯客机在起飞前已经被装上炸弹。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_pew_climate_change_china_us" target="bbc-mirror">皮尤民调：美中受访者对气候改变议题较淡漠</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>据美联社消息，美国众议院议长佩洛西（Nancy Pelosi）率团访华，将关注国家和网络安全、气候变化和人权议题。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_pelosi_visit_china_2015" target="bbc-mirror">美众议院院长访华 将谈网络安全和人权</a>
 </h2>
 <p>据美联社消息，美国众议院院长佩洛西（Nancy Pelosi）率团访华，将关注国家和网络安全、气候变化和人权议题。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_vietnam_china_xi" target="bbc-mirror">中越两国领导人会晤 双方媒体报道不同</a>
 </h2>
