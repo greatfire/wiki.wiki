@@ -27,7 +27,7 @@
 </h2>
 <p>英国宣布，航空公司从当地时间周五开始恢复飞往埃及旅游胜地沙姆沙伊赫的航班，但规定乘客只能够携带手提行李。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_vietnam_china_xi_giang" target="bbc-mirror">分析：从习近平访问看中越领导层差距</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>法国总统奥朗德宣布，法国将部署“戴高乐”号航空母舰打击“伊斯兰国”极端组织。他说，这艘航母将对驻守在约旦和阿联酋的法国战机提供支援。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151105_china_ebrd_application" target="bbc-mirror">中国正式申请加入欧洲复兴开发银行</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>绦虫并不罕见，但进入人体内的绦虫细胞“疯狂分裂繁殖”而成恶性肿瘤，导致它们寄生于其中的人死亡，却十分罕见。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_taiwan_zhulilun" target="bbc-mirror">国民党朱立伦称马两岸方向＂絶对正确＂</a>
 </h2>
