@@ -21,7 +21,7 @@
 </h2>
 <p>美国前总统乔治·HW·布什在传记中公开批评他儿子小布什的政府主要成员切尼和拉姆斯菲尔德。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151106_coc_mainland_tw_thinking_difference" target="bbc-mirror">大家谈中国：错位视角下的“习马会”</a>
 </h2>
