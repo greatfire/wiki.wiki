@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_japan_vietnam_relations_defense" target="bbc-mirror">日越防长会谈确认加强合作牵制中国协议</a>
+</h2>
+<p>中国国家主席习近平访问越南时，日本防卫大臣中谷元不仅也在越南访问，而且周五（11月6日）在河内与越南国防部长冯光青举行的会谈中，双方都表明了忧虑中国在南海的强行举措。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_taiwan_legislative_yuan_ma" target="bbc-mirror">马英九是否到立法院报告“习马会”暂无共识</a>
 </h2>
 <p>马英九是否要在“习马会”后到院报告，台湾立法院目前没有达成共识；马英九此前通过总统府秘书长说，若受到立法院邀请他愿在会面后到立法院报告。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>南海领土争议日渐升温，令週边国家关係紧张。不过，备受忽略的是，主权争议令到保育海洋环境困难重重，最新研究指出，如果各国袖手旁观的话，任由过度捕捞鱼类及海鲜，三十年后，南中国海的鱼类数量最高最可下跌59%。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_russian_plane_crash_uk_investigation" target="bbc-mirror">俄客机空难：英国调查方怀疑为炸弹所致</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>越共中央总书记阮富仲与正在访问越南的中共中央总书记、国家主席习近平举行会谈。两国媒体对会谈的报道体现了双方态度的细微差别。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_uk_egypt_flights" target="bbc-mirror">英国即将恢复飞往埃及沙姆沙伊赫航班</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151105_eu_economy_modest_recovery" target="bbc-mirror">欧盟经济明年将会有“小幅”复苏</a>
 </h2>
 <p>今年，欧盟28个成员国的经济增长预计将达到1.9%， 2016年将微升到2.0%， 而2017年则将升至2.1%。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151105_eu_migrants" target="bbc-mirror">欧盟：新抵难民总数两年内升至3百万</a>
-</h2>
-<p>欧盟在最新公布的秋季经济预测报告称，到2017年，进入欧洲的新难民总人数将达300万，为欧洲经济注入新劳动力，推高公共开支，提升GDP。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
