@@ -33,7 +33,7 @@
 </h2>
 <p>香港大学与香港商业电台达成协议并表示会撤销禁制令，商台也在不承认法律责任的前提下向港大承诺不再纠缠。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151106_press_review" target="bbc-mirror">英媒： “中国必须学懂如何当强国”</a>
 </h2>
