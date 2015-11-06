@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151106_vid_egypt_tourism" target="bbc-mirror">视频：空难将冲击埃及旅游业？</a>
+</h2>
+<p>空难将冲击埃及旅游业？先来看看一组数据。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151106_britain_focus_kindness" target="bbc-mirror">漫话英伦：呵护心灵 善莫大焉</a>
 </h2>
 <p>接连发生在一老一少两位普通英国人身上的故事，让我想起一句古训：“勿以小善而不为”。</p>
@@ -130,12 +136,6 @@
 <p>据美联社消息，美国众议院院长佩洛西（Nancy Pelosi）率团访华，将关注国家和网络安全、气候变化和人权议题。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_vietnam_china_xi" target="bbc-mirror">中越两国领导人会晤 双方媒体报道不同</a>
-</h2>
-<p>越共中央总书记阮富仲与正在访问越南的中共中央总书记、国家主席习近平举行会谈。两国媒体对会谈的报道体现了双方态度的细微差别。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
