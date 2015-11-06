@@ -21,19 +21,19 @@
 </h2>
 <p>南海领土争议日渐升温，令週边国家关係紧张。不过，备受忽略的是，主权争议令到保育海洋环境困难重重，最新研究指出，如果各国袖手旁观的话，任由过度捕捞鱼类及海鲜，三十年后，南中国海的鱼类数量最高最可下跌59%。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_pew_climate_change_china_us" target="bbc-mirror">皮尤民调：美中受访者对气候改变议题较淡漠</a>
 </h2>
 <p>中美是世界上最大两个温室气体产出国，但据最新全球民调显示，针对气候变化对地球的伤害，中美两国民众对此的关注最少。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_un_south_china_sea_disputes" target="bbc-mirror">中国外交官：南海争端须在各方共识下解决</a>
 </h2>
 <p>中国外交部条法司司长在国际法院向联合国大会强调，中国一直主张和平解决争端，而南海纷争必须以各国共同认可的方式解决。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_pelosi_visit_china_2015" target="bbc-mirror">美众议院议长访华 将谈网络安全和人权</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>BBC越南语部编辑阮江分析中国国家主席习近平访问越南，比较中越两个共产党国家的现状。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_france_carrier_mideast" target="bbc-mirror">法国将部署航空母舰打击“伊斯兰国”</a>
 </h2>
