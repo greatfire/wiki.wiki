@@ -21,13 +21,13 @@
 </h2>
 <p>到新加坡访问的中国国家主席习近平周五宣布，新中将正式启动以重庆市为运营中心的第三个政府间合作项目。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_opcw_syria_mustardgas" target="bbc-mirror">叙利亚冲突：有人“使用芥子毒气化武”</a>
 </h2>
 <p>据报道，国际化学武器专家断定，8月份在袭击叙利亚北部一个小镇的一次战斗中，有人使用了化学武器芥子毒气。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151106_vid_xi_singapore" target="bbc-mirror">视频：习近平抵新加坡展开国事访问</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>俄国总统普京下令停止所有俄罗斯飞往埃及的航班。他还要求俄国官员制订出计划，从埃及把俄罗斯游客接回国。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_alibaba_youku_tudou_buy" target="bbc-mirror">网络巨头阿里巴巴收购视频网站优酷土豆</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>香港大学与香港商业电台达成协议并表示会撤销禁制令，商台也在不承认法律责任的前提下向港大承诺不再纠缠。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151106_press_review" target="bbc-mirror">英媒： “中国必须学懂如何当强国”</a>
 </h2>
