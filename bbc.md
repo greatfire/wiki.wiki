@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_ana_ma_xi_schedule" target="bbc-mirror">观察：小心翼翼、彼此节制的“马习会”</a>
+</h2>
+<p>台湾总统马英九和中国国家主席习近平在新加坡举行被称为“历史性”会晤，两岸问题可从行程安排中窥其一二。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_singapore_china_deal" target="bbc-mirror">习近平：新中第三个政府间合作项目落户重庆</a>
 </h2>
 <p>到新加坡访问的中国国家主席习近平周五宣布，新中将正式启动以重庆市为运营中心的第三个政府间合作项目。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>为了纪念习近平夫妇出访新加坡，新加坡将以习近平和彭丽媛的名字为溷种兰花（胡姬花）命名。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_france_border_control" target="bbc-mirror">法国为主办联合国气候大会加强边界控制</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>美国前总统乔治·HW·布什在传记中公开批评他儿子小布什的政府主要成员切尼和拉姆斯菲尔德。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151106_coc_mainland_tw_thinking_difference" target="bbc-mirror">大家谈中国：错位视角下的“习马会”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_xi_jinping_singapore_china_relations" target="bbc-mirror">习近平撰文望共创中新关系美好未来</a>
 </h2>
 <p>中国国家主席习近平在访问新加坡之前在新加坡媒体上发文，表示希望中新两国“更上一层楼”，并形容这次访问，恰逢新加坡建国50周年和中新建交25周年，因此“更具重要意义”。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_japan_vietnam_relations_defense" target="bbc-mirror">日越防长会谈确认加强合作牵制中国协议</a>
-</h2>
-<p>中国国家主席习近平访问越南时，日本防卫大臣中谷元不仅也在越南访问，而且周五（11月6日）在河内与越南国防部长冯光青举行的会谈中，双方都表明了忧虑中国在南海的强行举措。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
