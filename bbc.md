@@ -21,7 +21,7 @@
 </h2>
 <p>俄国总统普京下令停止所有俄罗斯飞往埃及的航班。他还要求俄国官员制订出计划，从埃及把俄罗斯游客接回国。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_bush_biography_cheney_rumsfeld" target="bbc-mirror">美国前总统老布什出传记指责小布什政府成员</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>态度决定高度？索马里兰一群年轻电影人囊中羞涩，刀枪要找警察借，服装要求哥们给，但有决心向好莱坞看齐！</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151106_google_hangout_xi_ma_meeting" target="bbc-mirror">视频讨论：从“习马会”看两岸关系的未来</a>
 </h2>
