@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_russia_egypt_plane" target="bbc-mirror">普京下令停止所有俄罗斯飞埃及航班</a>
+</h2>
+<p>俄国总统普京下令停止所有俄罗斯飞往埃及的航班。他还要求俄国官员制订出计划，从埃及把俄罗斯游客接回国。</p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_bush_biography_cheney_rumsfeld" target="bbc-mirror">美国前总统老布什出传记指责小布什政府成员</a>
 </h2>
 <p>美国前总统乔治·HW·布什在传记中公开批评他儿子小布什的政府主要成员切尼和拉姆斯菲尔德。</p>
@@ -57,13 +63,13 @@
 </h2>
 <p>BBC记者获知，调查俄罗斯客机在埃及坠毁的英国官员认为一颗炸弹在起飞前就被放入飞机，美国总统奥巴马也表示俄机可能被炸毁。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_wang_yi_kerry_phonecall" target="bbc-mirror">南海争端：王毅与克里通电话试图化解矛盾</a>
 </h2>
 <p>中国外交部长王毅电话美国国务卿说，美方军舰在南海采取的行动损害双方互信，挑动地区紧张，美方应尽快回到正轨。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_white_haired_girl_opera_drama" target="bbc-mirror">彭丽媛指导的新版歌舞剧《白毛女》延安上演</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_xi-ma-meeting_singapore_shangri-la_hotel" target="bbc-mirror">“习马会”周末登场　会场酒店架起金属探测器</a>
 </h2>
 <p>两岸领导人习近平、马英九周六于新加坡香格里拉酒店进行会面。酒店现时还对外开放，气氛未算紧张，不过大堂已架起四台金属检测装置。</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_south-china_sea_marine_hk_fisherman" target="bbc-mirror">南海领土争议：保育海洋环境的重大障碍</a>
-</h2>
-<p>南海领土争议日渐升温，令週边国家关係紧张。不过，备受忽略的是，主权争议令到保育海洋环境困难重重，最新研究指出，如果各国袖手旁观的话，任由过度捕捞鱼类及海鲜，三十年后，南中国海的鱼类数量最高最可下跌59%。</p>
 <p>
 	<small> ============== 8小时前</small>
 </p>
