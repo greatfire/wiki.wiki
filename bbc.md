@@ -33,7 +33,7 @@
 </h2>
 <p>中国国家主席习近平从越南抵达新加坡，展开为期两天的国事访问。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_singapore_orchid_" target="bbc-mirror">探访新加坡植物园 彭丽媛跻身“兰花外交”</a>
 </h2>
