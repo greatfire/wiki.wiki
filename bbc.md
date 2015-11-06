@@ -45,7 +45,7 @@
 </h2>
 <p>BBC越南语部编辑阮江分析中国国家主席习近平访问越南，比较中越两个共产党国家的现状。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_france_carrier_mideast" target="bbc-mirror">法国将部署航空母舰打击“伊斯兰国”</a>
 </h2>
