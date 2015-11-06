@@ -117,13 +117,13 @@
 </h2>
 <p>中国国家主席习近平于当地时间周五下午抵达新加坡进行两天访问，成为今年新加坡外交的一大盛事。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_singapore_xi_visit" target="bbc-mirror">习近平即将抵达新加坡展开国事访问</a>
 </h2>
 <p>中国国家主席习近平结束越南行程即将在周五（6日）下午抵达新加坡进行两天访问，成为今年新加坡外交的一大盛事。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_xi-ma-meeting_singapore_shangri-la_hotel" target="bbc-mirror">“习马会”周末登场　会场酒店架起金属探测器</a>
 </h2>
