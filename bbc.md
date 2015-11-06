@@ -21,7 +21,7 @@
 </h2>
 <p>接连发生在一老一少两位普通英国人身上的故事，让我想起一句古训：“勿以小善而不为”。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_russia_aircrash_intelligence" target="bbc-mirror">英美怀疑俄客机被炸毁 俄罗斯有保留</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>两岸领导人习近平、马英九周六于新加坡香格里拉酒店进行会面。酒店现时还对外开放，气氛未算紧张，不过大堂已架起四台金属检测装置。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_south-china_sea_marine_hk_fisherman" target="bbc-mirror">南海领土争议：保育海洋环境的重大障碍</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>据BBC获得消息，英国调查人员怀疑在埃及坠毁的俄罗斯客机在起飞前已经被装上炸弹。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_pew_climate_change_china_us" target="bbc-mirror">皮尤民调：美中受访者对气候改变议题较淡漠</a>
 </h2>
