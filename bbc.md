@@ -21,7 +21,7 @@
 </h2>
 <p>越共中央总书记阮富仲与正在访问越南的中共中央总书记、国家主席习近平举行会谈。两国媒体对会谈的报道体现了双方态度的细微差别。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_uk_egypt_flights" target="bbc-mirror">英国即将恢复飞往埃及沙姆沙伊赫航班</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>今年，欧盟28个成员国的经济增长预计将达到1.9%， 2016年将微升到2.0%， 而2017年则将升至2.1%。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151105_eu_migrants" target="bbc-mirror">欧盟：新抵难民总数两年内升至3百万</a>
 </h2>
