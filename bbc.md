@@ -21,7 +21,7 @@
 </h2>
 <p>中国国家主席习近平结束越南行程即将在周五（6日）下午抵达新加坡进行两天访问，成为今年新加坡外交的一大盛事。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_south-china_sea_marine_hk_fisherman" target="bbc-mirror">南海领土争议：保育海洋环境的重大障碍</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>英国宣布，航空公司从当地时间周五开始恢复飞往埃及旅游胜地沙姆沙伊赫的航班，但规定乘客只能够携带手提行李。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_vietnam_china_xi_giang" target="bbc-mirror">分析：从习近平访问看中越领导层差距</a>
 </h2>
