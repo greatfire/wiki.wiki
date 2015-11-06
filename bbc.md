@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_hk_uni_latest" target="bbc-mirror">港大与商台就秘密录音达协议并撤销禁制令</a>
+</h2>
+<p>香港大学与香港商业电台达成协议并表示会撤销禁制令，商台也在不承认法律责任的前提下向港大承诺不再纠缠。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151106_press_review" target="bbc-mirror">英媒： “中国必须学懂如何当强国”</a>
+</h2>
+<p>《金融时报》评论版环球政治评论员菲腊·史蒂芬斯指出，像其他强国一样，中国必须在管理环球事务上觅得角色。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151106_vid_egypt_tourism" target="bbc-mirror">视频：空难将冲击埃及旅游业？</a>
 </h2>
 <p>空难将冲击埃及旅游业？先来看看一组数据。</p>
@@ -32,6 +44,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_russia_aircrash_intelligence" target="bbc-mirror">英美怀疑俄客机被炸毁 俄罗斯有保留</a>
 </h2>
 <p>BBC记者获知，调查俄罗斯客机在埃及坠毁的英国官员认为一颗炸弹在起飞前就被放入飞机，美国总统奥巴马也表示俄机可能被炸毁。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_wang_yi_kerry_phonecall" target="bbc-mirror">南海争端：王毅与克里通电话试图化解矛盾</a>
+</h2>
+<p>中国外交部长王毅电话美国国务卿说，美方军舰在南海采取的行动损害双方互信，挑动地区紧张，美方应尽快回到正轨。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_pew_climate_change_china_us" target="bbc-mirror">皮尤民调：美中受访者对气候改变议题较淡漠</a>
 </h2>
 <p>中美是世界上最大两个温室气体产出国，但据最新全球民调显示，针对气候变化对地球的伤害，中美两国民众对此的关注最少。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_un_south_china_sea_disputes" target="bbc-mirror">中国外交官：南海争端须在各方共识下解决</a>
-</h2>
-<p>中国外交部条法司司长在国际法院向联合国大会强调，中国一直主张和平解决争端，而南海纷争必须以各国共同认可的方式解决。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_pelosi_visit_china_2015" target="bbc-mirror">美众议院议长访华 将谈网络安全和人权</a>
-</h2>
-<p>据美联社消息，美国众议院议长佩洛西（Nancy Pelosi）率团访华，将关注国家和网络安全、气候变化和人权议题。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_pelosi_visit_china_2015" target="bbc-mirror">美众议院院长访华 将谈网络安全和人权</a>
-</h2>
-<p>据美联社消息，美国众议院院长佩洛西（Nancy Pelosi）率团访华，将关注国家和网络安全、气候变化和人权议题。</p>
 <p>
 	<small> ============== 9小时前</small>
 </p>
