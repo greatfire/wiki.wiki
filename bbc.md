@@ -21,7 +21,7 @@
 </h2>
 <p>俄国总统普京下令停止所有俄罗斯飞往埃及的航班。他还要求俄国官员制订出计划，从埃及把俄罗斯游客接回国。</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_bush_biography_cheney_rumsfeld" target="bbc-mirror">美国前总统老布什出传记指责小布什政府成员</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>空难将冲击埃及旅游业？先来看看一组数据。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151106_britain_focus_kindness" target="bbc-mirror">漫话英伦：呵护心灵 善莫大焉</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>中国和台湾两岸领导人举行66年来的首度会晤，意义自当重要。但能在多大程度上影响两岸关系的未来和走向？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_xi_jinping_singapore_china_relations" target="bbc-mirror">习近平撰文望共创中新关系美好未来</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>中国国家主席习近平访问越南时，日本防卫大臣中谷元不仅也在越南访问，而且周五（11月6日）在河内与越南国防部长冯光青举行的会谈中，双方都表明了忧虑中国在南海的强行举措。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_taiwan_legislative_yuan_ma" target="bbc-mirror">马英九是否到立法院报告“习马会”暂无共识</a>
 </h2>
