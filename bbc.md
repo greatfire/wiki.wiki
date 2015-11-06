@@ -129,7 +129,7 @@
 </h2>
 <p>中国国家主席习近平在访问新加坡之前在新加坡媒体上发文，表示希望中新两国“更上一层楼”，并形容这次访问，恰逢新加坡建国50周年和中新建交25周年，因此“更具重要意义”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_japan_vietnam_relations_defense" target="bbc-mirror">日越防长会谈确认加强合作牵制中国协议</a>
 </h2>
