@@ -27,7 +27,7 @@
 </h2>
 <p>中国国家主席习近平访问越南时，日本防卫大臣中谷元不仅也在越南访问，而且周五（11月6日）在河内与越南国防部长冯光青举行的会谈中，双方都表明了忧虑中国在南海的强行举措。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_taiwan_legislative_yuan_ma" target="bbc-mirror">马英九是否到立法院报告“习马会”暂无共识</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>英国宣布，航空公司从当地时间周五开始恢复飞往埃及旅游胜地沙姆沙伊赫的航班，但规定乘客只能够携带手提行李。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_vietnam_china_xi_giang" target="bbc-mirror">分析：从习近平访问看中越领导层差距</a>
 </h2>
