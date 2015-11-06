@@ -21,7 +21,7 @@
 </h2>
 <p>由中国“第一夫人”彭丽媛担任艺术指导的新版大型歌剧《白毛女》开始在中国革命圣地陕西延安上演。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_xi_jinping_singapore_china_relations" target="bbc-mirror">习近平撰文望共创中新关系美好未来</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>马英九是否要在“习马会”后到院报告，台湾立法院目前没有达成共识；马英九此前通过总统府秘书长说，若受到立法院邀请他愿在会面后到立法院报告。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_xi_vietnam_speech" target="bbc-mirror">习近平越南国会演讲 未提南海问题</a>
 </h2>
@@ -50,6 +50,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_myanmar_last_chief_censor_tint_swe" target="bbc-mirror">人物特写：缅甸最后一任总审查官</a>
 </h2>
 <p>丁瑞（Tint Swe）说欢迎曾经因作品被迫流亡的作家回国。但他坚称，目前仍被囚禁的记者和作家是因其行为“违法”。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_singapore_xi_visit" target="bbc-mirror">习近平抵达新加坡展开国事访问</a>
+</h2>
+<p>中国国家主席习近平于当地时间周五下午抵达新加坡进行两天访问，成为今年新加坡外交的一大盛事。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151105_china_ebrd_application" target="bbc-mirror">中国正式申请加入欧洲复兴开发银行</a>
 </h2>
 <p>中国已经正式申请加入欧洲复兴开发银行。如果成功，中国与欧洲的关系将日益紧密，并有利于中国扩大其在全球的影响力。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_ana_ma_xi_taiwan" target="bbc-mirror">马习会：两岸领导人会面制度化抗台独？</a>
-</h2>
-<p>两岸领导人历史性的会晤即将在新加坡登场，而先前多次拒绝与马英九见面的习近平为何改变心意？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
