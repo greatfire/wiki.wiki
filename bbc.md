@@ -69,7 +69,7 @@
 </h2>
 <p>两岸领导人习近平、马英九周六于新加坡香格里拉酒店进行会面。酒店现时还对外开放，气氛未算紧张，不过大堂已架起四台金属检测装置。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_south-china_sea_marine_hk_fisherman" target="bbc-mirror">南海领土争议：保育海洋环境的重大障碍</a>
 </h2>
