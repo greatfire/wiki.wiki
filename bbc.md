@@ -23,11 +23,17 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_xi-ma-meeting_singapore_shangri-la_hotel" target="bbc-mirror">“习马会”周末登场　会场酒店架起金属探测器</a>
+</h2>
+<p>两岸领导人习近平、马英九周六于新加坡香格里拉酒店进行会面。酒店现时还对外开放，气氛未算紧张，不过大堂已架起四台金属检测装置。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_south-china_sea_marine_hk_fisherman" target="bbc-mirror">南海领土争议：保育海洋环境的重大障碍</a>
 </h2>
 <p>南海领土争议日渐升温，令週边国家关係紧张。不过，备受忽略的是，主权争议令到保育海洋环境困难重重，最新研究指出，如果各国袖手旁观的话，任由过度捕捞鱼类及海鲜，三十年后，南中国海的鱼类数量最高最可下跌59%。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_russian_plane_crash_uk_investigation" target="bbc-mirror">俄客机空难：英国调查方怀疑为炸弹所致</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>越共中央总书记阮富仲与正在访问越南的中共中央总书记、国家主席习近平举行会谈。两国媒体对会谈的报道体现了双方态度的细微差别。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151105_uk_egypt_flights" target="bbc-mirror">英国即将恢复飞往埃及沙姆沙伊赫航班</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/11/151105_tapeworm_cancer" target="bbc-mirror">罕见病例：人体内长“绦虫癌”不治身亡</a>
 </h2>
 <p>绦虫并不罕见，但进入人体内的绦虫细胞“疯狂分裂繁殖”而成恶性肿瘤，导致它们寄生于其中的人死亡，却十分罕见。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151105_taiwan_zhulilun" target="bbc-mirror">国民党朱立伦称马两岸方向＂絶对正确＂</a>
-</h2>
-<p>台湾执政的国民党主席朱立伦在马习会前夕表示，马英九七年多来的两岸政策方向＂絶对正确＂，他并说马习会对台湾有利。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
