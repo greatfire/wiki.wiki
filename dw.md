@@ -47,7 +47,7 @@
 [摘编自其他媒体的内容，不代表德国之声的立场或观点]</p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1WN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习马会结束 再次强调“九二共识”</a>
 </h2>
