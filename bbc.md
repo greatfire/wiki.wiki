@@ -27,7 +27,7 @@
 </h2>
 <p>马英九习近平上演两岸领袖“峰会”大戏，日媒分析“习马会”的各自谋略。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_taiwan_china_reactions" target="bbc-mirror">马习会：台湾舆论前后聚焦点不同</a>
 </h2>
