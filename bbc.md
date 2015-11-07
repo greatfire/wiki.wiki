@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_egypt_plane_explosion" target="bbc-mirror">俄国坠毁航班“发动机没问题”</a>
+</h2>
+<p>各国官方陆续透露的情报显示，俄国坠毁航班一切正常，直到“一声巨响”……</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_singapore_xi-ma-meeting_ma-yingjeou" target="bbc-mirror">马英九“习马会”后亲自出席记者会</a>
 </h2>
 <p>"习马会"台湾方面领导人记者会下午16时50分左右举行。马英九在会面后的记者会上表示，与习近平闭门会面期间气氛融洽，并且认为习近平在会面中的态度非常务实。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_obama_keystone_death" target="bbc-mirror">争议七年加美输油管道项目被判“死刑”</a>
+</h2>
+<p>美国总统奥巴马以国家利益和环保意义为由彻底封死修建美加输油管道的项目。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_singapore_orchid_" target="bbc-mirror">探访新加坡植物园 彭丽媛跻身“兰花外交”</a>
 </h2>
 <p>为了纪念习近平夫妇出访新加坡，新加坡将以习近平和彭丽媛的名字为溷种兰花（胡姬花）命名。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_france_border_control" target="bbc-mirror">法国为主办联合国气候大会加强边界控制</a>
-</h2>
-<p>法国内政部长说，这样做是为了谨慎起见，以对付恐怖主义威胁或是公共秩序受到干扰。但这并不是要取消申根协定。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_russia_egypt_plane" target="bbc-mirror">普京下令停止所有俄罗斯飞埃及航班</a>
-</h2>
-<p>俄国总统普京下令停止所有俄罗斯飞往埃及的航班。他还要求俄国官员制订出计划，从埃及把俄罗斯游客接回国。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
