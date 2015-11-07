@@ -96,7 +96,7 @@
 </h2>
 <p>「為天地立心，為生民立命，為往聖繼絕學，為萬世開太平」『马英九致辞全文』http://t.cn/RUKgZKp</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3906529113210779" target="freeweibo-mirror">//@沙漠里的曝光台: //@招远快乐小羊: //@半瓶酒4…</a>
 </h2>
