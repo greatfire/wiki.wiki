@@ -21,7 +21,7 @@
 </h2>
 <p>各国官方陆续透露的情报显示，俄国坠毁航班一切正常，直到“一声巨响”……</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_singapore_xi-ma-meeting_ma-yingjeou" target="bbc-mirror">马英九“习马会”后亲自出席记者会</a>
 </h2>
