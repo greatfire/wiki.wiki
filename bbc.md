@@ -21,7 +21,7 @@
 </h2>
 <p>英国媒体报道，今年8月间，一架英国航班曾经在埃及上空遭遇导弹，该航班采取规避动作才躲过危险。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_china_taiwan_grace" target="bbc-mirror">特写： “习马会”上体验两场不同的记者会</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>两名美国路易斯安纳州法警在驾车追逐后开枪射击打死六岁男童遭到起诉。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_china_taiwan_meeting_protest" target="bbc-mirror">台湾民众游行示威抗议马习会</a>
 </h2>
 <p>在全球媒体聚焦马英九与习近平新加坡会晤同时，台湾有民众游行示威以示抗议。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_xi_ma_meeting_updated" target="bbc-mirror">习马会结束 国台办强调“九二共识”</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>"习马会"大陆方面领导人与台湾方面领导人记者会下午16时过后举行。张志军表示，双方都认为，这次会面对两岸关系长远发展都重要意义。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_xi_ma_meeting_speech" target="bbc-mirror">“习马会”：习近平讲话全文</a>
 </h2>
