@@ -27,7 +27,7 @@
 </h2>
 <p>BBC中文网记者透露两岸领导人相隔66年再次会面、吸引数百名记者的“习马会”现场情况。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_myanmar_chinese_observation" target="bbc-mirror">缅甸华人对缅甸大选的期待</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>马英九习近平上演两岸领袖“峰会”大戏，日媒分析“习马会”的各自谋略。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_taiwan_china_reactions" target="bbc-mirror">马习会：台湾舆论前后聚焦点不同</a>
 </h2>
