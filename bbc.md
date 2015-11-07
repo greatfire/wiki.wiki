@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_myanmar_election_vincent" target="bbc-mirror">大选临近 缅甸总统称会“尊重大选结果”</a>
+</h2>
+<p>缅甸大选前夕，总统吴登盛回应外界的疑虑称，无论哪个党派最终胜出，他的政府会尊重周日（11月8日）的大选结果。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_taiwan_china_meeting_japan" target="bbc-mirror">日媒报道和分析“习马会”各自谋略</a>
 </h2>
 <p>马英九习近平上演两岸领袖“峰会”大戏，日媒分析“习马会”的各自谋略。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>“习马会”结束。大陆国台办主任张志军在会后记者会上多次强调“九二共识”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_sierra_leone_ebola" target="bbc-mirror">塞拉利昂庆祝埃博拉疫情“清除”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_china_taiwan_meeting" target="bbc-mirror">习近平与马英九今在新加坡进行“习马会”</a>
 </h2>
 <p>中国内战结束60多年之后，大陆与台湾的领导人将在一个中立地点举行首次会面，此次象征式的握手将引起海峡两岸重大回响。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_taiwan_ma_departure" target="bbc-mirror">马习会倒数计时：马英九启程前往新加坡</a>
-</h2>
-<p>台湾总统马英九启程前往新加坡参加“马习会”，出发之前，他在台北松山机场内的空军基地指挥部举行记者会。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
