@@ -21,7 +21,7 @@
 </h2>
 <p>在全球媒体聚焦马英九与习近平新加坡会晤同时，台湾有民众游行示威以示抗议。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_xi_ma_meeting_updated" target="bbc-mirror">习马会结束 国台办强调“九二共识”</a>
 </h2>
