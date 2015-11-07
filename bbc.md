@@ -51,7 +51,7 @@
 </h2>
 <p>两岸领导人在中国内战结束数十年后首次会面，台湾总统马英九在会面的讲话中称此次“伸手相握”是“穿越66年的时空”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_china_taiwan_xi_ma_meeting" target="bbc-mirror">“习马会”：两岸领导人66年后首次会面</a>
 </h2>
