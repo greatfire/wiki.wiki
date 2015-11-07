@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_singapore_xi-ma-meeting_zhang_zhijun" target="bbc-mirror">“习马会”：大陆国台办主任张志军记者会</a>
+</h2>
+<p>"习马会"大陆方面领导人与台湾方面领导人记者会下午16时过后举行。张志军表示，双方都认为，这次会面对两岸关系长远发展都重要意义。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_xi_ma_meeting_speech" target="bbc-mirror">“习马会”：习近平讲话全文</a>
+</h2>
+<p>两岸领导人历史性会面“习马会”正于新加坡召开，在七人对七人的一小时闭门会议开始前，中国国家主席习近平与台湾总统马英九分别发表五分钟谈话。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_ma_ying-jeou_statement" target="bbc-mirror">“习马会”：马英九讲话全文</a>
 </h2>
 <p>两岸领导人在中国内战结束数十年后首次会面，台湾总统马英九在会面的讲话中称此次“伸手相握”是“穿越66年的时空”。</p>
@@ -57,13 +69,13 @@
 </h2>
 <p>中国内战结束60多年之后，大陆与台湾的领导人将在一个中立地点举行首次会面，此次象征式的握手将引起海峡两岸重大回响。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_taiwan_ma_departure" target="bbc-mirror">马习会倒数计时：马英九启程前往新加坡</a>
 </h2>
 <p>台湾总统马英九启程前往新加坡参加“马习会”，出发之前，他在台北松山机场内的空军基地指挥部举行记者会。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_taipei_airport" target="bbc-mirror">马习会倒数计时：松山机场部署大批警力</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_alibaba_youku_tudou_buy" target="bbc-mirror">网络巨头阿里巴巴收购视频网站优酷土豆</a>
 </h2>
 <p>中国网络巨头阿里巴巴将投资36.7亿美元收购优酷土豆，优酷土豆是中国类似于youtube的视频网站。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_bush_biography_cheney_rumsfeld" target="bbc-mirror">美国前总统老布什出传记指责小布什政府成员</a>
-</h2>
-<p>美国前总统乔治·HW·布什在传记中公开批评他儿子小布什的政府主要成员切尼和拉姆斯菲尔德。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151106_coc_mainland_tw_thinking_difference" target="bbc-mirror">大家谈中国：错位视角下的“习马会”</a>
-</h2>
-<p>“习马会”在台湾引发的恐慌情绪，和台湾在经济、文化上的衰退不无关系；即便如此，对两岸交流真的心怀恐惧的，应是大陆人而不是台湾人啊。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

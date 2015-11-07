@@ -104,7 +104,7 @@
 </h2>
 <p>火星曾经也有和地球差不多的大气层，包围着一个温暖湿润的星球。但太阳风暴喷射的粒子不断冲击，让火星大气越来越稀薄。（中文网欢迎读者试译本文。）摘要：火星曾经也有和地球差不多的大气层，包围着一个温暖湿润的星球。火星大气为什么快速流失？NASA科学家最新研究揭示答案：是太阳风暴喷射的粒子不断冲击，让火星大气越来越稀薄。The air on Mars — what there is of it — is leaking away, about half a pound a second sputtering into space, scientists announced on Thursday.Th...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151106/c06london/" target="nyt-mirror">移民限制让英国人民吃不上咖喱菜</a>
 </h2>
