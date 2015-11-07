@@ -48,7 +48,7 @@
 </h2>
 <p>[围观]//@整合之道刘鸿雁:[ok][赞]<br><br>RE: 央视直播习马会，生生把历史一刻变成了历史半刻 [哈哈]</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3906688224495406" target="freeweibo-mirror">这边重唱白毛女，那边开了习马会。三生三世的历史，怎受得“教训…</a>
 </h2>
@@ -85,6 +85,12 @@
 <p>今晚满屏都是“多么伟大…”、“70年重现…”、“改写历史…”云云的矫情话，其实小崔想说的是70年前他们谈完以后就打起来了好么。[挖鼻][挖鼻][挖鼻]<br><img src="http://ww4.sinaimg.cn/large/9e2074a7gw1exspp5e2rfj20gr0bfaaw.jpg"></p>
 <p>
 	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3906649540763114" target="freeweibo-mirror">蔡英文facebook</a>
+</h2>
+<p>蔡英文facebook<br><img src="http://ww1.sinaimg.cn/large/c1d2c5a4jw1exspm1xalkj20dk0jrwjc.jpg"></p>
+<p>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3906645647901115" target="freeweibo-mirror">SPAM //@深圳彭国永: [疑问]//@王亚军北京: 妄…</a>
 </h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3906624995968922" target="freeweibo-mirror">两岸会统一吗？我觉得是有可能的。统一的最重要的条件就是大陆实…</a>
 </h2>
 <p>两岸会统一吗？我觉得是有可能的。统一的最重要的条件就是大陆实现宪政，这样，台湾人才不会心有疑虑。</p>
-<p>
-	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3906619634916674" target="freeweibo-mirror">SPAM [哈哈]//@王少磊:→_→//@谁家横笛DR: …</a>
-</h2>
-<p>SPAM [哈哈]//@王少磊:→_→//@谁家横笛DR: 论智商的重要性。</p>
 <p>
 	<small> ============== 7小时前</small>
 </p>
