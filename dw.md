@@ -82,7 +82,7 @@
 我希望两岸双方共同努力，两岸同胞协手奋斗，坚持92共识，巩固共同政治基础，坚定走两岸和平发展道路，保持两岸关係发展正确方向，深化两岸交流合作，增进两岸同胞福祉，共谋中华民族伟大复兴，让两岸同胞共享民族复兴的伟大荣耀。</p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1UV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“习马会”登场</a>
 </h2>
@@ -288,7 +288,7 @@
 该机构表示，此举将进一步为中国游客赴新提供更多便利，也将进一步拉动中新两国的商务交流。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1OA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄暂停所有飞往埃及的航班</a>
 </h2>
