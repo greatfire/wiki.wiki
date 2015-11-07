@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_taiwan_china_taipei_protests" target="bbc-mirror">特写：“习马会”前夕台湾不平静的一夜</a>
+</h2>
+<p>在台湾总统马英九周六（11月7日）一早出发前往新加坡与中国国家主席习近平举行“习马会”之际，一整个晚上台湾的抗议不断，当局逮捕一些示威者，而周六全天示威活动也将持续。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_taiwan_ma_departure" target="bbc-mirror">马习会倒数计时：马英九启程前往新加坡</a>
 </h2>
 <p>台湾总统马英九启程前往新加坡参加“马习会”，出发之前，他在台北松山机场内的空军基地指挥部举行记者会。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_russia_aircrash_intelligence" target="bbc-mirror">英美怀疑俄客机被炸毁 俄罗斯有保留</a>
 </h2>
 <p>BBC记者获知，调查俄罗斯客机在埃及坠毁的英国官员认为一颗炸弹在起飞前就被放入飞机，美国总统奥巴马也表示俄机可能被炸毁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_wang_yi_kerry_phonecall" target="bbc-mirror">南海争端：王毅与克里通电话试图化解矛盾</a>
-</h2>
-<p>中国外交部长王毅电话美国国务卿说，美方军舰在南海采取的行动损害双方互信，挑动地区紧张，美方应尽快回到正轨。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
