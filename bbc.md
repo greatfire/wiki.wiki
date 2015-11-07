@@ -21,7 +21,7 @@
 </h2>
 <p>"习马会"大陆方面领导人与台湾方面领导人记者会下午16时过后举行。张志军表示，双方都认为，这次会面对两岸关系长远发展都重要意义。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_xi_ma_meeting_speech" target="bbc-mirror">“习马会”：习近平讲话全文</a>
 </h2>
