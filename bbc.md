@@ -51,7 +51,7 @@
 </h2>
 <p>据报道，国际化学武器专家断定，8月份在袭击叙利亚北部一个小镇的一次战斗中，有人使用了化学武器芥子毒气。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151106_vid_xi_singapore" target="bbc-mirror">视频：习近平抵新加坡展开国事访问</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>法国内政部长说，这样做是为了谨慎起见，以对付恐怖主义威胁或是公共秩序受到干扰。但这并不是要取消申根协定。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_russia_egypt_plane" target="bbc-mirror">普京下令停止所有俄罗斯飞埃及航班</a>
 </h2>
