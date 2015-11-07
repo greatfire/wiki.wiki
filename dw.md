@@ -17,6 +17,112 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H1kg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">全球媒体关注“马习会”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）<b>美国《芝加哥论坛报》</b>刊发评论指出，两岸的政治局势错综复杂。"两个月后就是台湾总统大选，即将卸任的马英九正在考虑其历史地位。而习近平可能想要暗示台湾民众：想要增进海峡两岸的纽带，就应该支持国民党而非民进党。只要现状不被打破，这样的动机固然不错。对于台海两岸而言，对双方都有利的模式就是商贸以及对台湾状态的各自不同表述。在'马习会'之后，北京、国民党、民进党三方都应该小心地去保持平衡。……不论台湾大选结果如何，让大多数台湾人保持原有的生活方式符合台海双方的利益。而避免在选前及选后激化、炒作言论，也同样是两岸的利益所在。……如果蔡英文赢了，她和习近平应该利用赴任前的四个月时间来深化私人对话的途径，并且小声地表述各自的分歧。而习近平则应该在新加坡留出今后正式会晤的可能性。一旦有了开放、持续的接触，蔡英文就有理由坚持其温和的立场，从而压制住民进党内的台独力量，并继续稳步推进台海经济自由化、巩固两岸关系。"</p>
+<p>
+<b>英国《金融时报》</b>的评论指出，习近平和马英九的会晤来得太迟了，"而且可能选错了对象。如果早一点举行的话，兴许还能增加台湾民众对中共的信任。而现在的会晤，看起来就像是北京在试图对即将举行的台湾大选施加影响力。这场会晤开创了先河，但是如果北京方面拒绝和马英九的继任者继续当前的政策，那这层意义则会被削弱。要是民进党真的赢得了大选，习近平不太可能会和蔡英文会晤。" </p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18834650/18833696" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18833696_404,00.jpg" alt="Taiwan Singapur Treffen Ma Ying-jeou und Xi Jinping" title="习近平可能想要影响岛内选情。"></a>
+<p>习近平可能想要影响岛内选情。</p>
+</div> <p>
+<b>俄罗斯《生意人报》</b>则明确指出，习近平想要为国民党的选战助一臂之力。"但是那些看中'一中'原则的台湾人正在逐渐退出历史舞台。习近平担心，如果他不抓住和马英九会面的时机，今后他就很难有机会和台湾政界人士进行会晤；这也意味着中国在两岸关系上投入的数以亿计的资金以及多年的努力都将打了水漂。"</p>
+<p>
+<b>印尼《雅加达邮报》</b>则将"马习会"与南海领土争端联系起来。"习近平是一个敢于冒险的领导人，其自信与日俱增，这一特点已经在中国的外交策略中有所体现。'马习会'是最新的一个例子，说明在重大政治决策中，习近平正努力发挥其个人的影响力。以东盟国家为主的中国之邻国现在密切注意习近平对台湾的态度。从中也许可以得知，他会如何对待那些同样对南海有领土主张的国家。" </p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18834650/18515054" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18515054_404,00.jpg" alt="Dr. Tsai Ing-wen" title="民进党的蔡英文有望赢得明年1月的大选。"></a>
+<p>民进党的蔡英文有望赢得明年1月的大选。</p>
+</div> <p>
+<b>中国《环球时报》</b>认为，此次会晤的最大亮点是双方领导人共同强调了坚持九二共识。"如果两个多月后台湾发生政党轮替，这将同时意味着'九二共识'这一两岸共同政治基础遭到破坏的风险。一旦台新政权冷落'九二共识'，两岸关系势必倒退，它 的主题就有可能从加强和平合作朝着反对'台独'被迫发生转移。那种情况下两岸关系的面貌难免与今天不同，一些积极的动向大概也会冻结甚至逆转。……因此台湾民众应当去向蔡英文和民进党要未来的和平保障，要台湾在国际上开展活动的大环境。民进党尚未将'台独'从党纲中去除，而这一主张在中国大陆崛起时代失去了任何兑现的可能性，它的唯一作用就是给台湾未来埋了一颗定时炸弹。台湾民众应当迫使蔡英文公开宣示民进党承认'九二共识'。" </p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E7%BB%B4%E6%8C%81%E7%8E%B0%E7%8A%B6/a-18834354" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：维持现状</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周末的德语媒体，纷纷将目光投向了新加坡，关注了在那里举行的“马习会”。 (07.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E7%BB%8F%E6%B5%8E%E4%B8%8E%E6%94%BF%E6%B2%BB%E7%9A%84%E7%AE%97%E8%AE%A1/a-18830805" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：经济与政治的算计</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周四的德语媒体，纷纷将目光投向了即将在新加坡举行的两岸领导人会晤，指出“马习会”是国共内战结束60多年来的最高级别会谈。 (05.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E4%B8%80%E5%9C%BA%E4%B8%8D%E8%83%BD%E7%A7%B0%E4%BD%9C%E5%B3%B0%E4%BC%9A%E7%9A%84%E8%A7%81%E9%9D%A2/a-18834643" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：一场不能称作“峰会”的见面</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾海峡仍然被列为世界最危险的潜在危机地区，然而台海两岸的最高领导人却已经进行了第一次面对面接触。德国之声评论员冯海音认为，这场会谈象征意义大于实质——但仍然至关重要。 (07.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E4%B9%A0%E5%85%88%E7%94%9F%E8%A7%81%E9%A9%AC%E5%85%88%E7%94%9F/a-18833477" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泽林视点：习先生见马先生</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周六，中国的国家主席将同台湾的总统握手，这是66年来的第一次。德国之声专栏作者泽林认为，北京方面的一项禁忌被打破，但也仅限于此。 (07.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%BC%9A%E9%80%81%E5%8F%B0%E6%B9%BE%E4%BB%80%E4%B9%88%E7%A4%BC/a-18829836" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：习近平会送台湾什么礼？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>“马习会”将对两岸未来作出承诺吗？时评人长平认为，马英九被要求严守程序，习近平却如独行大侠，这种不对等制度性决定了任何承诺都不可靠。 (05.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E5%8C%97%E4%BA%AC%E9%A2%86%E5%AF%BC%E4%BA%BA%E4%B8%8D%E5%86%8D%E7%9F%9C%E6%8C%81/a-18828658" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：“北京领导人不再矜持”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>马英九与习近平即将举行的会面引起国际媒体的广泛关注。德国墨卡托基金会中国问题研究中心（MERICS）的学者龙纳诚接受德国之声专访，提供第三方视角。 (04.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B9%A0%E9%A9%AC%E4%BC%9A%E6%98%AF%E5%8F%8C%E6%96%B9%E6%A3%8B%E7%9B%98%E4%B8%8A%E7%9A%84%E6%A3%8B%E5%AD%90/a-18825841" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访："习马会是双方棋盘上的棋子"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾总统马英九与中国国家主席习近平在新加坡的会面，将是海峡两岸最高领导人首次会晤。中国政治和历史学者章立凡就此接受了德国之声的专访。
+(04.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>台湾《自由时报》</b>刊发社论认为，"马习会"实际上是引台入瓮。"马习会的要害，未尽在于马'先生'或蔡'女士'，谁比较能让人民信赖，而是在于结构性的引台入瓮，马英九所图的也是让继任者就范。蔡英文不排除蔡习会，更应该告诉国人，她要争取与其他国家领导人会面，以避免她领导的台湾被卷入中国内部化危机。同理，国际社会尤其美日等国也应思考，万一台湾的政治出​​路只剩下两岸领导人会面，其他国家的领​​导人只图分享和平红利，任由一中框架宰制台湾，那么，不论政党如何轮替台湾皆属中国附庸的'新现状'一旦确立，和平的假面掀起来，台海恐将成为亚洲的不定时炸弹！"</p>
+<p>
+<b>台湾《联合报》</b>则呼吁蔡英文不要画地自限。"只要'马习会'能夯实两岸和平稳定发展的道路，即使蔡英文坐天，台湾何愁地动山摇。进一步言，只要绿营不刻意去挖掉两岸和平现状所系的政治基础，蔡英文还可以善用马习会所搭建的两岸高层对话平台，进行其两岸协商。连独派大老林浊水也认为，马习会撑出的两岸相对宽松空间，不论未来蔡习会不会，都使蔡英文面对比较缓和的两岸关系，这并非坏事。"</p>
+<p>
+<b>香港《南华早报》</b>社论认为，这次历史性会面应该成为先例。"这是毛泽东与国民党的蒋介石在战时的首都重庆会面之后，两岸领导人70年来首次会晤，其意义不容小觑。毛泽东与蒋介石的会面未有带来成果，反而导致历时3年的内战，及后内地与台湾分离。本周六的会晤料应有助推动两岸和平；此外，若明年国民党败于支持独立的民进党，'习马会'也可为日后开通两岸直接对话的渠道。……即使民进党的蔡英文成为下任台湾总统，也可以让两岸继续本着善意，维持高层接触。"</p>
+<p>
+<br>
+[摘编自其他媒体的内容，不代表德国之声的立场或观点]</p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H1kZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：一场不能称作“峰会”的见面</a>
 </h2>
 <p>
@@ -42,7 +148,7 @@
 <strong><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></strong></p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1fu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：维持现状</a>
 </h2>
@@ -203,7 +309,7 @@
 俄罗斯有关机构估计，目前还有大约八万名俄罗斯公民滞留在埃及。出于客机可能遭炸弹袭击的猜测，周五总统普京下令，暂停所有在埃及和俄罗斯之间的客运航班。目前，多家俄罗斯航空公司派出空载客机前往埃及，运回滞留在该国的俄罗斯游客。不过，在乘机回国时，游客们只能携带登机手提行李，较大的行李箱需另行托运。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1b0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">''马习会''写下历史新页</a>
 </h2>
@@ -428,7 +534,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1UV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“习马会”登场:“两岸敌对状态已经结束”</a>
 </h2>
@@ -468,7 +574,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1UV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"习马会"周六举行  会见酒店大厅被挤爆</a>
 </h2>
@@ -727,59 +833,6 @@ rechts
 他还说，中国的水兵们用英语告诉他们自己来自哪里，介绍了自己的家庭和到过的地方。"他们始终十分友好、热情。甚至在我们穿越斯普拉特利群岛之前和之后。"弗朗西斯说，跟踪拉森号的中国驱逐舰有时会离开，"当他们离去时会告诉我们，'我们不再跟着你们了。祝你们旅途愉快，后会有期'。"</p>
 <p>
 对于拉森号上的300名官兵来说，近来媒体对美舰南海巡航这一事件的密集报道并没有给他们的海上生活带来大的影响。弗朗西斯舰长说，他的母亲看到新闻后打电话给他，问他是不是真的在中国。他说，"这只是南中国海上寻常的一天，一切都进行得十分专业。 "</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H1Bq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国禁止商业性“安乐死”服务</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）这项禁令提案由基民盟籍布郎特(Michael Brand)和社会民主党的格里斯（Kerstin Griese）领导的工作小组提交。周五（11月6日），602位议员中的360位在议会的最终表决中投了支持票。233名议员投了反对票，9名弃权。其他三项有关安乐死新规的议案在预表决中已遭遇淘汰。多名议员呼吁彻底放弃新规，但是以失败告终。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%81%94%E9%82%A6%E8%AE%AE%E9%99%A2%E5%95%86%E8%AE%A8%E5%AE%89%E4%B9%90%E6%AD%BB/a-18060051" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国联邦议院商讨安乐死</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>安乐死在德国属于最困难的政治话题之一。今天德国联邦议院就安乐死及相关话题展开讨论。政界希望由此能在社会上展开全面而广泛的讨论。 (13.11.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%88%96%E7%AB%8B%E6%B3%95%E7%A6%81%E6%AD%A2%E5%AE%89%E4%B9%90%E6%AD%BB%E5%95%86%E4%B8%9A%E6%9C%8D%E5%8A%A1/a-17353012" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国或立法禁止“安乐死”商业服务</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国法律没有禁止公民自杀的条文，而协助自杀的行为则是多年来的争议话题。德国有可能出台新的法律，做出更明确的规定。 (12.01.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AE%89%E4%B9%90%E6%AD%BB%E5%BE%B7%E5%9B%BD%E5%8E%86%E5%8F%B2%E4%B8%8A%E9%BB%91%E6%9A%97%E7%9A%84%E4%B8%80%E7%AB%A0/a-17365689" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安乐死：德国历史上黑暗的一章</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>如今当人们在德国讨论安乐死这个话题时，总无法摆脱一个沉重的历史阴影。在纳粹统治时期，有数十万人被定义为“无价值的生命”，以“安乐死”的名义被残酷地杀害。 (18.01.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>联邦议院最新通过的法律草案规定，今后所有个人或者团体都不得提供协助自杀服务。基于业务条款向有轻生念头的人--如无法被治愈的癌症患--提供致死药品，将面临被处以最长三年监禁的处罚。</p>
-<p>
-批评人士此前警告，此项禁令可能会导致医生的行为犯罪化，以及限制相关公民的个人自主决定。</p>
-<p>
-联邦议院当天就安乐死新规展开激烈的辩论。多年来，协助自杀的合法性和可操作范围一直是德国政界、医学界、安乐死组织等各方之间
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%88%96%E7%AB%8B%E6%B3%95%E7%A6%81%E6%AD%A2%E5%AE%89%E4%B9%90%E6%AD%BB%E5%95%86%E4%B8%9A%E6%9C%8D%E5%8A%A1/a-17353012">争执不休的话题</a>
-。一年前，联邦议院已对这一棘手的问题展开讨论，不过当时只是一个
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%81%94%E9%82%A6%E8%AE%AE%E9%99%A2%E5%95%86%E8%AE%A8%E5%AE%89%E4%B9%90%E6%AD%BB/a-18060051">方向性的讨论</a>
-。历经一年政界和社会上的广泛讨论，德国现在终于通过出台法律对这个问题作出明确规定。</p>
 
 </p>
 <p>
