@@ -231,7 +231,7 @@
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1E7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"你们今天吃什么？"</a>
 </h2>
@@ -259,7 +259,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1Bq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国禁止商业性“安乐死”服务</a>
 </h2>
