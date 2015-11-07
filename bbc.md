@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_ma_ying-jeou_statement" target="bbc-mirror">“习马会”：马英九讲话全文</a>
+</h2>
+<p>两岸领导人在中国内战结束数十年后首次会面，台湾总统马英九在会面的讲话中称此次“伸手相握”是“穿越66年的时空”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_china_taiwan_xi_ma_meeting" target="bbc-mirror">“习马会”：两岸领导人66年后首次会面</a>
 </h2>
 <p>周六（11月7日）下午3时，中国国家主席习近平与台湾总统马英九在新加坡举行历史性会谈。在香格里拉酒店现场，习近平和马英九在记者镜头前握手长达两分钟。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>中国台湾分治66年以来首次双方领导人会面──“习马会”将在周六（7日）下午于第三地新加坡举行。法新社认为以下是关于“习马会”的几个关键问题。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_taiwan_china_taipei_protests" target="bbc-mirror">“习马会”前夕台湾不平静的一夜</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151106_coc_mainland_tw_thinking_difference" target="bbc-mirror">大家谈中国：错位视角下的“习马会”</a>
 </h2>
 <p>“习马会”在台湾引发的恐慌情绪，和台湾在经济、文化上的衰退不无关系；即便如此，对两岸交流真的心怀恐惧的，应是大陆人而不是台湾人啊。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_hk_uni_latest" target="bbc-mirror">港大与商台就秘密录音达协议并撤销禁制令</a>
-</h2>
-<p>香港大学与香港商业电台达成协议并表示会撤销禁制令，商台也在不承认法律责任的前提下向港大承诺不再纠缠。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
