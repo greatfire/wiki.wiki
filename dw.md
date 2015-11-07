@@ -34,7 +34,7 @@
 马英九之后也召开了新闻发布会，他说会场气氛融洽，而且非常正面。双方都对这次见面表示肯定。他说："我发现习先生在讨论问题的时候相当务实。"</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1UV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“习马会”:”两岸不再处于冲突对立“</a>
 </h2>
@@ -163,7 +163,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1UV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"习马会"周六举行  会见酒店大厅被挤爆</a>
 </h2>
