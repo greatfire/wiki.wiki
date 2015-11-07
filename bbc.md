@@ -45,7 +45,7 @@
 </h2>
 <p>在台湾总统马英九就快要出发前往新加坡之前，当局在专机起飞的台北松山国际机场部署了大批警察。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_singapore_xima_grace" target="bbc-mirror">在新加坡的民众对习马会的看法</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>据报道，国际化学武器专家断定，8月份在袭击叙利亚北部一个小镇的一次战斗中，有人使用了化学武器芥子毒气。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151106_vid_xi_singapore" target="bbc-mirror">视频：习近平抵新加坡展开国事访问</a>
 </h2>
