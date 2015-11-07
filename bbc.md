@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_myanmar_election" target="bbc-mirror">缅甸即将举行25年以来首次有竞争的大选</a>
+</h2>
+<p>缅甸在经历数十年军管统治后，即将举行25年以来首次公开竞争的大选。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_kashmir_clash" target="bbc-mirror">穆迪访问克什米尔后当地爆发抗议冲突</a>
 </h2>
 <p>印度总理穆迪结束对印控克什米尔的访问后，一名示威者在与政府部队发生冲突中被打死。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_china_taiwan_xi_ma_meeting" target="bbc-mirror">“习马会”：两岸领导人66年后首次会面</a>
 </h2>
 <p>周六（11月7日）下午3时，中国国家主席习近平与台湾总统马英九在新加坡举行历史性会谈。在香格里拉酒店现场，习近平和马英九在记者镜头前握手长达两分钟。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_china_singapore_xi_speech" target="bbc-mirror">习近平新加坡演讲重申中国南海领土主权</a>
-</h2>
-<p>刚结束对越南访问的中国国家主席习近平周六（7日）上午在新加坡国立大学发表演讲，谈论多项课题，并强调南海诸岛为中国主权。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
