@@ -45,7 +45,7 @@
 </h2>
 <p>美国总统奥巴马以国家利益和环保意义为由彻底封死修建美加输油管道的项目。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_singapore_xi-ma-meeting_zhang_zhijun" target="bbc-mirror">“习马会”：大陆国台办主任张志军记者会</a>
 </h2>
