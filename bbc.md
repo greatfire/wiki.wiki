@@ -99,7 +99,7 @@
 </h2>
 <p>周六（11月7日）下午3时，中国国家主席习近平与台湾总统马英九在新加坡举行历史性会谈。在香格里拉酒店现场，习近平和马英九在记者镜头前握手长达两分钟。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_china_singapore_xi_speech" target="bbc-mirror">习近平新加坡演讲重申中国南海领土主权</a>
 </h2>
