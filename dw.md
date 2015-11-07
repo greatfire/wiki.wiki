@@ -17,6 +17,108 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H1WN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习马会结束 再次强调“九二共识”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在习近平和马英九举行闭门会面之后，大陆国台办主任张志军首先举行了记者会，他表示，"这是1949年以来两岸领导人的首次会面。"张志军表示，双方都认为，这次会在推动两岸关系长远发展都重要意义。</p>
+<p>
+他说，历史将记住今天，两岸人民"完全有能力解决好自己的问题，并为地区和平做出更大的贡献，坚持九二共识，坚定走和平道路。"</p>
+<p>
+他承认两岸之间仍然存在"政治分歧"，而此次会面的各项礼节安排是在分歧未解决之前在不违背"一个中国"原则下作出的"务实安排"。</p>
+<p>
+张志军还表示，欢迎台湾以适当的方式参加亚投行。</p>
+<p>
+回答媒体问题的环节时，他仅回答了三个问题就离开现场。有一名女记者表示不满，她大声高呼，希望张志军回来回答问题，她还问到："台湾的记者为什么不抗议？"</p>
+<p>
+<strong>马英九：中华民国宪法不容许</strong><strong>“</strong><strong>一中一台、台湾独立</strong><strong>”</strong></p>
+<p>
+马英九之后也召开了新闻发布会，他表示，和习近平会晤的气氛“很融洽，而且非常正面。”他发现习近平“讨论问题的时候相当务实、弹性、和坦率”。</p>
+<p>
+马英九透露，双方会谈的主要重点第一就是巩固九二共识，维持台海和平的现状。他当面告诉习近平，两岸在1992年达成“九二共识”，内容就是：海峡两岸均坚持一个中国原则，但对其含义认知有所不同。可以以口头声明的方式各自表达。马英九强调，这就是九二共识的“一中各表”。台湾的表述不涉及“两个中国、一中一台、台湾独立”，因为这些都是“中华民国宪法所不容许的”。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18833763/18833695" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18833695_401,00.jpg" alt="Taiwan Singapur Treffen Ma Ying-jeou und Xi Jinping" title="马英九：台湾的民众感受特别深刻的就是有关安全与尊严的问题。"></a>
+<p>马英九：台湾的民众感受特别深刻的就是有关安全与尊严的问题。</p>
+</div> <p>
+马英九向记者表示，两岸关系非常复杂，涉及内政、外交、军事、经济。“全世界没有第二个像两岸关系这样的关系”。此次和习近平会晤的第二个主题就是“降低敌对状态，和平处理争端”。马英九特别向习近平指出，台湾的民众感受特别深刻的就是有关安全与尊严的问题。希望习近平和大陆方面对此能够有所了解。台湾方面希望“不论是在政治、军事、涉外、社会、文化、法律等各个领域的争议，都能够有和平的方式解决”。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E9%A9%AC%E4%BC%9A%E4%B8%A4%E5%B2%B8%E4%B8%8D%E5%86%8D%E5%A4%84%E4%BA%8E%E5%86%B2%E7%AA%81%E5%AF%B9%E7%AB%8B/a-18833647" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“习马会”:”两岸不再处于冲突对立“</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>备受各界关注的“马习会”周六上演，两人公开握手后，习近平和马英九先后表了讲话。习近平表示，他相信两岸双方共同努力，坚持92共识，增进两岸同胞福祉。马英九在讲话中提出5点主张，其中包括巩固两岸共识、降低敌对状态和扩大两岸交流。
+(07.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E4%B9%A0%E5%85%88%E7%94%9F%E8%A7%81%E9%A9%AC%E5%85%88%E7%94%9F/a-18833477" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泽林视点：习先生见马先生</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周六，中国的国家主席将同台湾的总统握手，这是66年来的第一次。德国之声专栏作者泽林认为，北京方面的一项禁忌被打破，但也仅限于此。 (07.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%BC%9A%E9%80%81%E5%8F%B0%E6%B9%BE%E4%BB%80%E4%B9%88%E7%A4%BC/a-18829836" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：习近平会送台湾什么礼？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>“马习会”将对两岸未来作出承诺吗？时评人长平认为，马英九被要求严守程序，习近平却如独行大侠，这种不对等制度性决定了任何承诺都不可靠。 (05.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%A9%AC%E8%8B%B1%E4%B9%9D%E6%84%BF%E5%81%9A%E6%90%AD%E6%A1%A5%E4%BA%BA-%E6%9C%9B%E9%A2%86%E5%AF%BC%E4%BA%BA%E4%BC%9A%E9%9D%A2%E5%B8%B8%E6%80%81%E5%8C%96/a-18829418" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">马英九愿做搭桥人 望领导人会面常态化</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾总统马英九周四表示希望“马习会”成为两岸领导人会面常态化第一步。民进党总统参选人蔡英文就此表示，若顺利当选，任内不排除与习近平会面。 (05.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B9%A0%E9%A9%AC%E4%BC%9A%E6%98%AF%E5%8F%8C%E6%96%B9%E6%A3%8B%E7%9B%98%E4%B8%8A%E7%9A%84%E6%A3%8B%E5%AD%90/a-18825841" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访："习马会是双方棋盘上的棋子"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾总统马英九与中国国家主席习近平在新加坡的会面，将是海峡两岸最高领导人首次会晤。中国政治和历史学者章立凡就此接受了德国之声的专访。
+(04.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>马英九特别提出，台湾民众在参加国际非政府组织活动时“往往遭遇到一些挫折。”同时，政府在参加区域经济整合等国际活动时也会“受到一些干扰”。马英九向习近平提出，希望这种情况能够减少。马透露，习近平已经许诺将来会对“个别的情况进行适当的处理”。</p>
+<p>
+<strong>对大陆部署导弹的忧虑</strong></p>
+<p>
+马英九在和习近平会面时也提及了台湾民众对大陆军事部署的担忧。尤其是众所周知的“朱日和”合同战术训练基地和导弹部署。马英九说，习近平表示这些军事部署是整体性的，基本上都不是针对台湾人民的。马英九表示，这是两岸领导人之间第一次谈这个问题，他已经至少把这个问题提出来，告诉习近平台湾民众对这个问题有疑虑。也希望请他能够重视。</p>
+<p>
+马英九还强调，在加入包括各种自由贸易组织，区域或各种投资开发银行等区域经济整合组织的问题上，不应该有“谁先加入，谁后加入”的问题。据称，习近平愿意就相关问题进行讨论。也欢迎台湾加入亚投行，“一带一路”等中国政府推动的经济发展计划。</p>
+<p>
+习近平和马英九在谈话中还谈及了两岸之间历史遗留的许多问题。马英九表示，这些问题无法立即得以解决，必须要以很务实的态度来处理。“如果贸然处理一些过渡敏感的问题，往往会增加困扰。”作为台湾总统，马英九表示：“维持两岸的和平稳定，是台湾主流的民意。未来两岸关系的发展也要看民心的向背。”他特别强调：“两岸要在尊严、尊重、诚心、善意的基础上建立两岸的关系。才能够拉近两岸心里的距离。”马英九特别希望双方能够“化干戈为玉帛，要和平，不要有战争。”</p>
+<p>
+<strong>不管黑猫白猫……？</strong></p>
+<p>
+在记者会现场，有一位一直和马英九处于对立状态的台湾媒体人在没有被允许提问的情况下，多次扰乱他人提问，自己强硬提出“马英九在习近平面前是否有提及中华民国是事实存在”的问题。马英九首先对此视而不见，后来提及来新加坡之前也有台湾记者问出类似问题。他表示，与习近平会晤的时候讲了这个问题。在谈及为什么不能够表述“两个中国、一中一台、台湾独立”时，他明确表述了“中华民国宪法不容许”的立场。马英九说，这是他“一个字，一个字”讲出的内容，“一点都没有忽略在这些立场上站稳一个中华民国总统所应该有的立场。”</p>
+<div>
+<p>
+此次的习马会除了马英九提出的“维系两岸繁荣的五点主张”以外，没有太多实质性的内容。双方均重点突出了“九二共识”的地位和政治意义。马英九提及了一些国外观察家有关九二共识内容含糊的批评，甚至有些人将其笑称为“非常含混的杰作”。就此，他立场坚定的表示：“不管它（九二共识）含不含混，它能解决问题。这个最重要。”</p>
+</div>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H1dW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英客机曾在埃及惊险避开导弹</a>
 </h2>
 <p>
@@ -651,49 +753,6 @@ rechts
 “所有汉莎航空的乘客必须考虑到，航班有可能临时取消”，航空乘务员工会主席保莱斯（Nicoley Baublies）这样解释工会灵活的战略：航班取消的通知期限不固定。“我们的罢工持续八天，直到下周五。这其中会出现多少例外，最终还是取决于汉莎航空的做法。”</p>
 <p>
 法兰克福机场是汉莎航空最重要的枢纽。在杜塞尔多夫则只有飞往慕尼黑和法兰克福的航班——共18个国内和飞往纽约的国际航班。因罢工导致的航班取消，乘客可以免费改订，或者取消订票。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H11v?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平抵新 “习马会”准备就绪</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据新加坡《联合早报》报道，中国国家主席习近平当地时间周五下午抵达新加坡，进行其任内对该国的第一次国事访问。新加坡财政部长王瑞杰在机场迎接习近平。随同习近平出访的还有夫人彭丽媛、中共政治局委员王沪宁、栗战书，国务委员杨洁篪，外交部长王毅以及几名部长和高级官员。</p>
-<p>
-新加坡外交部此前表示，新中两国以元首互访的方式纪念建交25周年。该国总统陈庆炎曾于今年六月底至七月初对中国进行国事访问。</p>
-<p>
-<strong>“习马会”喧宾夺主</strong></p>
-<p>
-尽管如此，外界却普遍将预计周六上演的"习马会"作为关注焦点。峰会地点--新加坡香格里拉酒店内外，媒体记者已经开始聚集。据BBC报道，酒店内已有不少记者进驻。大堂已架起四台金属检测装置。</p>
-<p>
-香港《南华早报》报道，在酒店相关的会议厅区域前，已经设立了数个安检口。多个新闻机构的摄影师已经开始准备他们的器材，希望能抢到最佳位置。酒店已经向住客发出了一份通知，其中称："预计从周五傍晚较晚时候到周六傍晚较早时候，对酒店的进出实施严格的安保措施。"香格里拉酒店经常举办重大官方活动，例如一年一度的"香格里拉对话"。</p>
-<p>
-<b>历史性握手</b></p>
-<p>
-周六的习马峰会是1949年国共内战结束后两岸领导人的首次正式会面。这次历史性的握手将成为马英九两届任期下两岸和解接近的一个象征符号。在这7年中，一方面是台湾与大陆的经贸关系扩大，另一方面是台湾岛内对中国的疑虑和抵触加深。 </p>
-<p>
-马英九强调，此次会晤不会签订联合声明或任何协议。观察家认为，这是为了消除民众对台湾与大陆关系过于密切的担忧。按照中国国台办公布的活动日程，在公开会见和闭门会谈后双方领导人将分别举行记者会，最后共进晚餐。 </p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18831875/18831960" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18831960_401,00.jpg" alt="Singapur Shangri-la Hotel"></a>
-
-</div> <p>
-英国诺丁汉大学中国政策研究所的学者柯尔（J. Michael Cole）对法新社表示，由于台湾民众对任何北京试图对台湾选情施加影响的迹象都十分敏感，与大陆签署协议声明将是一种冒险。 台湾反对党批评这次会晤是试图提升国民党在明年1月大选中的机会。目前国民党的支持率低迷，部分也是因为选民不愿看到台湾与大陆走得太近。由于国民党扭转局面的机会已经不大，马英九已被视为任期将尽的"跛脚鸭总统"。 </p>
-<p>
-<b>北京着眼长远战略</b></p>
-<p>
-在香港中文大学任教的时事评论人林和立对法新社表示："我认为马英九不会取得任何突破。习近平是中国的代表，而马英九已经不再能够代表台湾。" </p>
-<p>
-在这样的背景下，台湾中山大学中国与亚太区域研究所的陈至洁认为，北京决定与马英九会面是为了让两岸关系向有利于北京长远战略的方向发展。</p>
-<p>
-另一些分析人士指出，从北京的角度出发，这一举动在一定程度上也是为了转移外界对南海紧张局势的注意力。上周，美国的导弹驱逐舰"拉森"号进入南海中国建造的人工岛礁周边12海里区域巡航后，中国方面发出了抗议和警告。</p>
-<p>
-习近平将与马英九会面的消息公布后，美国方面对此表示审慎欢迎。美国康奈尔大学的公共管理学者卡尔森（Allen Carlson）指出，这样一次会面"不仅对两岸关系和台湾政治，对美中关系也将产生重大影响"。他认为，习马会的意义不亚于1972年尼克松访华，以及2014年奥巴马政府恢复与古巴的关系正常化，"这将开启两岸关系新的一页"。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
