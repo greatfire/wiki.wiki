@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_xi_ma_meeting_updated" target="bbc-mirror">习马会结束 国台办强调“九二共识”</a>
+</h2>
+<p>“习马会”结束。大陆国台办主任张志军在会后记者会上多次强调“九二共识”。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_sierra_leone_ebola" target="bbc-mirror">塞拉利昂庆祝埃博拉疫情“清除”</a>
+</h2>
+<p>塞拉利昂人走上街头，欢庆国际卫生组织宣布当地埃博拉疫情清除。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_egypt_plane_explosion" target="bbc-mirror">俄国坠毁航班“发动机没问题”</a>
 </h2>
 <p>各国官方陆续透露的情报显示，俄国坠毁航班一切正常，直到“一声巨响”……</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>"习马会"大陆方面领导人与台湾方面领导人记者会下午16时过后举行。张志军表示，双方都认为，这次会面对两岸关系长远发展都重要意义。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_xi_ma_meeting_speech" target="bbc-mirror">“习马会”：习近平讲话全文</a>
 </h2>
@@ -63,7 +75,7 @@
 </h2>
 <p>刚结束对越南访问的中国国家主席习近平周六（7日）上午在新加坡国立大学发表演讲，谈论多项课题，并强调南海诸岛为中国主权。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_xi_ma_meeting_media_view" target="bbc-mirror">“习马会”关键点──西方媒体怎么看？　</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_opcw_syria_mustardgas" target="bbc-mirror">叙利亚冲突：有人“使用芥子毒气化武”</a>
 </h2>
 <p>据报道，国际化学武器专家断定，8月份在袭击叙利亚北部一个小镇的一次战斗中，有人使用了化学武器芥子毒气。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151106_vid_xi_singapore" target="bbc-mirror">视频：习近平抵新加坡展开国事访问</a>
-</h2>
-<p>中国国家主席习近平从越南抵达新加坡，展开为期两天的国事访问。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_singapore_orchid_" target="bbc-mirror">探访新加坡植物园 彭丽媛跻身“兰花外交”</a>
-</h2>
-<p>为了纪念习近平夫妇出访新加坡，新加坡将以习近平和彭丽媛的名字为溷种兰花（胡姬花）命名。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
