@@ -63,7 +63,7 @@
 </h2>
 <p>两岸领导人历史性会面“习马会”正于新加坡召开，在七人对七人的一小时闭门会议开始前，中国国家主席习近平与台湾总统马英九分别发表五分钟谈话。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_ma_ying-jeou_statement" target="bbc-mirror">“习马会”：马英九讲话全文</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>中国内战结束60多年之后，大陆与台湾的领导人将在一个中立地点举行首次会面，此次象征式的握手将引起海峡两岸重大回响。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_taiwan_ma_departure" target="bbc-mirror">马习会倒数计时：马英九启程前往新加坡</a>
 </h2>
