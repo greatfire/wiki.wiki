@@ -87,7 +87,7 @@
 </h2>
 <p>"习马会"台湾方面领导人记者会下午16时50分左右举行。马英九在会面后的记者会上表示，与习近平闭门会面期间气氛融洽，并且认为习近平在会面中的态度非常务实。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_obama_keystone_death" target="bbc-mirror">争议七年加美输油管道项目被判“死刑”</a>
 </h2>
