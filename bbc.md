@@ -21,13 +21,13 @@
 </h2>
 <p>在台湾总统马英九周六（11月7日）一早出发前往新加坡与中国国家主席习近平举行“习马会”之际，一整个晚上台湾的抗议不断，当局逮捕一些示威者，而周六全天示威活动也将持续。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_taiwan_china_taipei_protests" target="bbc-mirror">特写：“习马会”前夕台湾不平静的一夜</a>
 </h2>
 <p>在台湾总统马英九周六（11月7日）一早出发前往新加坡与中国国家主席习近平举行“习马会”之际，一整个晚上台湾的抗议不断，当局逮捕一些示威者，而周六全天示威活动也将持续。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_taiwan_ma_departure" target="bbc-mirror">马习会倒数计时：马英九启程前往新加坡</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>新加坡“习马会”即将举行前，BBC中文网记者询问在新加坡生活的人对习近平访新加坡及“习马会”的看法。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_ana_ma_xi_schedule" target="bbc-mirror">观察：小心翼翼、彼此节制的“马习会”</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>到新加坡访问的中国国家主席习近平周五宣布，新中将正式启动以重庆市为运营中心的第三个政府间合作项目。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_opcw_syria_mustardgas" target="bbc-mirror">叙利亚冲突：有人“使用芥子毒气化武”</a>
 </h2>
