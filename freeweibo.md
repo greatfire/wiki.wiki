@@ -20,6 +20,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://freeweibo.com/weibo/3906694578573986" target="freeweibo-mirror">[围观]//@整合之道刘鸿雁:[ok][赞]</a>
+</h2>
+<p>[围观]//@整合之道刘鸿雁:[ok][赞]<br><br>RE: 央视直播习马会，生生把历史一刻变成了历史半刻 [哈哈]</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3906688224495406" target="freeweibo-mirror">这边重唱白毛女，那边开了习马会。三生三世的历史，怎受得“教训…</a>
 </h2>
 <p>这边重唱白毛女，那边开了习马会。三生三世的历史，怎受得“教训”两字？</p>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3906597031725551" target="freeweibo-mirror">SPAM “也是”，神来之笔！</a>
 </h2>
 <p>SPAM “也是”，神来之笔！<br><img src="http://ww1.sinaimg.cn/large/53e2b340gw1exsjkyvuj4j20p018ggsk.jpg"></p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3906592086476470" target="freeweibo-mirror">毛爷爷手一挥，下乡……邓爷爷手一挥，下海……江爷爷手一挥，下…</a>
-</h2>
-<p>毛爷爷手一挥，下乡……邓爷爷手一挥，下海……江爷爷手一挥，下岗……习大大手一挥，下崽 [偷笑][偷笑][偷笑]<br><img src="http://ww1.sinaimg.cn/large/4396c094jw1exsj01d903j20hs0nxdi0.jpg"></p>
 <p>
 	<small> ============== 8小时前</small>
 </p>
