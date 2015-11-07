@@ -33,7 +33,7 @@
 </h2>
 <p>台湾舆论马习会前讨论“黑箱作业”、历史融冰”，会后聚焦“九二共识”、“一中各表”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_xi_ma_analysis" target="bbc-mirror">新马台学者专家点评“习马会”</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>美国总统奥巴马以国家利益和环保意义为由彻底封死修建美加输油管道的项目。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_singapore_xi-ma-meeting_zhang_zhijun" target="bbc-mirror">“习马会”：大陆国台办主任张志军记者会</a>
 </h2>
