@@ -45,7 +45,7 @@
 </h2>
 <p>台湾舆论马习会前讨论“黑箱作业”、历史融冰”，会后聚焦“九二共识”、“一中各表”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_xi_ma_analysis" target="bbc-mirror">新马台学者专家点评“习马会”</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>美国总统奥巴马以国家利益和环保意义为由彻底封死修建美加输油管道的项目。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_singapore_xi-ma-meeting_zhang_zhijun" target="bbc-mirror">“习马会”：大陆国台办主任张志军记者会</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>两岸领导人历史性会面“习马会”正于新加坡召开，在七人对七人的一小时闭门会议开始前，中国国家主席习近平与台湾总统马英九分别发表五分钟谈话。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_ma_ying-jeou_statement" target="bbc-mirror">“习马会”：马英九讲话全文</a>
 </h2>
