@@ -121,7 +121,7 @@ rechts
 [摘编自其他媒体的内容，不代表德国之声的立场或观点]</p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1kZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：一场不能称作“峰会”的见面</a>
 </h2>
@@ -180,7 +180,7 @@ rechts
 [摘编自其他媒体的内容，不代表德国之声的立场或观点]</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1WN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习马会结束 再次强调“九二共识”</a>
 </h2>
@@ -282,7 +282,7 @@ rechts
 </div>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1dW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英客机曾在埃及惊险避开导弹</a>
 </h2>
@@ -512,7 +512,7 @@ rechts
 我希望两岸双方共同努力，两岸同胞协手奋斗，坚持92共识，巩固共同政治基础，坚定走两岸和平发展道路，保持两岸关係发展正确方向，深化两岸交流合作，增进两岸同胞福祉，共谋中华民族伟大复兴，让两岸同胞共享民族复兴的伟大荣耀。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1UV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“习马会”登场</a>
 </h2>
