@@ -312,7 +312,7 @@
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H15Y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港府避开风头暂未公布港大校委会主席继任人</a>
 </h2>
