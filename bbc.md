@@ -21,7 +21,7 @@
 </h2>
 <p>刚结束对越南访问的中国国家主席习近平周六（7日）上午在新加坡国立大学发表演讲，谈论多项课题，并强调南海诸岛为中国主权。</p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_taiwan_china_taipei_protests" target="bbc-mirror">“习马会”前夕台湾不平静的一夜</a>
 </h2>
