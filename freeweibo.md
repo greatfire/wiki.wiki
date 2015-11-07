@@ -54,7 +54,7 @@
 </h2>
 <p>这边重唱白毛女，那边开了习马会。三生三世的历史，怎受得“教训”两字？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3906678632335324" target="freeweibo-mirror">小秘书手一挥，下架。//@北极熊号://@但斌: //@差等…</a>
 </h2>
@@ -72,7 +72,7 @@
 </h2>
 <p>成熟的民主体制下，大党之间可以相互杯葛，制衡纠偏优化治理，但很少有完全否定对方撕裂社会的。为蔡英文担忧。[汗]//@乔乔是个小魔怪她爸也萌萌哒<br><br>RE: 蔡英文facebook<br><img src="http://ww1.sinaimg.cn/large/c1d2c5a4jw1exspm1xalkj20dk0jrwjc.jpg"></p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3906666686644900" target="freeweibo-mirror">SPAM 我忘了…… //@盘子微谈:[哈哈]//@顾峰: …</a>
 </h2>

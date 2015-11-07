@@ -421,7 +421,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1UV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“习先生”见“马先生”  ：“两岸敌对状态已经结束”</a>
 </h2>
@@ -459,7 +459,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1Rv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德足协闹剧又添续集 疑漏税257万欧元</a>
 </h2>
