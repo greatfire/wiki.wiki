@@ -27,7 +27,7 @@
 </h2>
 <p>在台湾总统马英九就快要出发前往新加坡之前，当局在专机起飞的台北松山国际机场部署了大批警察。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_singapore_xima_grace" target="bbc-mirror">在新加坡的民众对习马会的看法</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>为了纪念习近平夫妇出访新加坡，新加坡将以习近平和彭丽媛的名字为溷种兰花（胡姬花）命名。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_france_border_control" target="bbc-mirror">法国为主办联合国气候大会加强边界控制</a>
 </h2>
 <p>法国内政部长说，这样做是为了谨慎起见，以对付恐怖主义威胁或是公共秩序受到干扰。但这并不是要取消申根协定。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_russia_egypt_plane" target="bbc-mirror">普京下令停止所有俄罗斯飞埃及航班</a>
 </h2>
