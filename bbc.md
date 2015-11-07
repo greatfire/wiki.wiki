@@ -21,7 +21,7 @@
 </h2>
 <p>"习马会"台湾方面领导人记者会下午16时50分左右举行。马英九在会面后的记者会上表示，与习近平闭门会面期间气氛融洽，并且认为习近平在会面中的态度非常务实。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_singapore_xi-ma-meeting_zhang_zhijun" target="bbc-mirror">“习马会”：大陆国台办主任张志军记者会</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中国台湾分治66年以来首次双方领导人会面──“习马会”将在周六（7日）下午于第三地新加坡举行。法新社认为以下是关于“习马会”的几个关键问题。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_taiwan_china_taipei_protests" target="bbc-mirror">“习马会”前夕台湾不平静的一夜</a>
 </h2>
