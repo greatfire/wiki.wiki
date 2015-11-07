@@ -87,7 +87,7 @@
 </h2>
 <p>塞拉利昂人走上街头，欢庆国际卫生组织宣布当地埃博拉疫情清除。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_egypt_plane_explosion" target="bbc-mirror">俄国坠毁航班“发动机没问题”</a>
 </h2>
