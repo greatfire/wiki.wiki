@@ -104,7 +104,7 @@
 </h2>
 <p>在英国，以咖喱为特色的印度菜肴深受欢迎。国会里甚至还有咖喱委员会。但英国对欧盟以外国家的技术移民加以限制，让印度菜大厨成了紧缺的人才。                Andrew Testa for The New York Times                穆罕默德·阿扎德在什罗普郡的藏红花餐吧担任行政总厨。                伦敦——19世纪英国讽刺作家威廉·梅克比斯·萨克雷(William Makepeace Thackeray)出生在加尔各答，有一次他吟诗歌颂咖喱。“故而，完成之时，”他写道，“成就一道皇家御菜。”今天，所有阶层的英国人都会吃咖喱，无论是做成什么样子...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20151106/c06sanctions-reader/" target="nyt-mirror">美国明确乌克兰制裁新目标</a>
 </h2>
