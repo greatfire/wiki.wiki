@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_taiwan_china_meeting_japan" target="bbc-mirror">日媒报道和分析“习马会”各自谋略</a>
+</h2>
+<p>马英九习近平上演两岸领袖“峰会”大戏，日媒分析“习马会”的各自谋略。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_taiwan_china_reactions" target="bbc-mirror">马习会：台湾舆论前后聚焦点不同</a>
 </h2>
 <p>台湾舆论马习会前讨论“黑箱作业”、历史融冰”，会后聚焦“九二共识”、“一中各表”。</p>
@@ -33,13 +39,13 @@
 </h2>
 <p>两名美国路易斯安纳州法警在驾车追逐后开枪射击打死六岁男童遭到起诉。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_china_taiwan_meeting_protest" target="bbc-mirror">台湾民众游行示威抗议马习会</a>
 </h2>
 <p>在全球媒体聚焦马英九与习近平新加坡会晤同时，台湾有民众游行示威以示抗议。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_xi_ma_meeting_updated" target="bbc-mirror">习马会结束 国台办强调“九二共识”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_taiwan_ma_departure" target="bbc-mirror">马习会倒数计时：马英九启程前往新加坡</a>
 </h2>
 <p>台湾总统马英九启程前往新加坡参加“马习会”，出发之前，他在台北松山机场内的空军基地指挥部举行记者会。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_taipei_airport" target="bbc-mirror">马习会倒数计时：松山机场部署大批警力</a>
-</h2>
-<p>在台湾总统马英九就快要出发前往新加坡之前，当局在专机起飞的台北松山国际机场部署了大批警察。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
