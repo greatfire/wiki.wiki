@@ -57,13 +57,13 @@
 </h2>
 <p>塞拉利昂人走上街头，欢庆国际卫生组织宣布当地埃博拉疫情清除。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_egypt_plane_explosion" target="bbc-mirror">俄国坠毁航班“发动机没问题”</a>
 </h2>
 <p>各国官方陆续透露的情报显示，俄国坠毁航班一切正常，直到“一声巨响”……</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_singapore_xi-ma-meeting_ma-yingjeou" target="bbc-mirror">马英九“习马会”后亲自出席记者会</a>
 </h2>
