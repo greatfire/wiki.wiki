@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.scholarnet.cn/">http://www.scholarnet.cn/</a></li>
-    <li><a href="http://www.wanzi163.com/">http://www.wanzi163.com/</a></li>
-    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
-    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
-    <li><a href="http://www.wesou.org/">http://www.wesou.org/</a></li>
+<li><a href="http://www.wesou.org/">http://www.wesou.org/</a></li>
+    <li><a href="http://googo.cf/imghp">http://googo.cf/imghp</a></li>
+    <li><a href="http://gg.cellmean.com/imghp">http://gg.cellmean.com/imghp</a></li>
+    <li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
+    <li><a href="http://www.guge.link/imghp">http://www.guge.link/imghp</a></li>
     </ul>
