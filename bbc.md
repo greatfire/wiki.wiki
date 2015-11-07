@@ -69,7 +69,7 @@
 </h2>
 <p>新加坡“习马会”即将举行前，BBC中文网记者询问在新加坡生活的人对习近平访新加坡及“习马会”的看法。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_ana_ma_xi_schedule" target="bbc-mirror">观察：小心翼翼、彼此节制的“马习会”</a>
 </h2>
