@@ -21,7 +21,13 @@
 </h2>
 <p>刚结束对越南访问的中国国家主席习近平周六（7日）上午在新加坡国立大学发表演讲，谈论多项课题，并强调南海诸岛为中国主权。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_xi_ma_meeting_media_view" target="bbc-mirror">“习马会”关键点──西方媒体怎么看？　</a>
+</h2>
+<p>中国台湾分治66年以来首次双方领导人会面──“习马会”将在周六（7日）下午于第三地新加坡举行。法新社认为以下是关于“习马会”的几个关键问题。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_taiwan_china_taipei_protests" target="bbc-mirror">“习马会”前夕台湾不平静的一夜</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>台湾总统马英九和中国国家主席习近平在新加坡举行被称为“历史性”会晤，两岸问题可从行程安排中窥其一二。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_singapore_china_deal" target="bbc-mirror">习近平：新中第三个政府间合作项目落户重庆</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151106_press_review" target="bbc-mirror">英媒： “中国必须学懂如何当强国”</a>
 </h2>
 <p>《金融时报》评论版环球政治评论员菲腊·史蒂芬斯指出，像其他强国一样，中国必须在管理环球事务上觅得角色。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151106_vid_egypt_tourism" target="bbc-mirror">视频：空难将冲击埃及旅游业？</a>
-</h2>
-<p>空难将冲击埃及旅游业？先来看看一组数据。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
