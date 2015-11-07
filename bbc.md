@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_us_police_murder_boy" target="bbc-mirror">美国法警枪杀男童被谋杀起诉</a>
+</h2>
+<p>两名美国路易斯安纳州法警在驾车追逐后开枪射击打死六岁男童遭到起诉。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_china_taiwan_meeting_protest" target="bbc-mirror">台湾民众游行示威抗议马习会</a>
 </h2>
 <p>在全球媒体聚焦马英九与习近平新加坡会晤同时，台湾有民众游行示威以示抗议。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>两岸领导人历史性会面“习马会”正于新加坡召开，在七人对七人的一小时闭门会议开始前，中国国家主席习近平与台湾总统马英九分别发表五分钟谈话。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_ma_ying-jeou_statement" target="bbc-mirror">“习马会”：马英九讲话全文</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>中国内战结束60多年之后，大陆与台湾的领导人将在一个中立地点举行首次会面，此次象征式的握手将引起海峡两岸重大回响。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_taiwan_ma_departure" target="bbc-mirror">马习会倒数计时：马英九启程前往新加坡</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_ana_ma_xi_schedule" target="bbc-mirror">观察：小心翼翼、彼此节制的“马习会”</a>
 </h2>
 <p>台湾总统马英九和中国国家主席习近平在新加坡举行被称为“历史性”会晤，两岸问题可从行程安排中窥其一二。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_singapore_china_deal" target="bbc-mirror">习近平：新中第三个政府间合作项目落户重庆</a>
-</h2>
-<p>到新加坡访问的中国国家主席习近平周五宣布，新中将正式启动以重庆市为运营中心的第三个政府间合作项目。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
