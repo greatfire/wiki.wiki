@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://gg.cytbj.com/imghp"
+                <!-- <td><a href="http://googo.cf/imghp"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
