@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_kashmir_clash" target="bbc-mirror">穆迪访问克什米尔后当地爆发抗议冲突</a>
+</h2>
+<p>印度总理穆迪结束对印控克什米尔的访问后，一名示威者在与政府部队发生冲突中被打死。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_russia_plane_crash_uk_egypt" target="bbc-mirror">英国航班曾在西奈上空遭遇过“导弹”事故</a>
 </h2>
 <p>英国媒体报道，今年8月间，一架英国航班曾经在埃及上空遭遇导弹，该航班采取规避动作才躲过危险。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>“习马会”结束。台湾，新加坡和马来西亚资深学者谈对这一历史性会晤的看法。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_us_police_murder_boy" target="bbc-mirror">美国法警枪杀男童被谋杀起诉</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_china_singapore_xi_speech" target="bbc-mirror">习近平新加坡演讲重申中国南海领土主权</a>
 </h2>
 <p>刚结束对越南访问的中国国家主席习近平周六（7日）上午在新加坡国立大学发表演讲，谈论多项课题，并强调南海诸岛为中国主权。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_xi_ma_meeting_media_view" target="bbc-mirror">“习马会”关键点──西方媒体怎么看？　</a>
-</h2>
-<p>中国台湾分治66年以来首次双方领导人会面──“习马会”将在周六（7日）下午于第三地新加坡举行。法新社认为以下是关于“习马会”的几个关键问题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
