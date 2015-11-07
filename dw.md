@@ -108,7 +108,7 @@
 而就算有了这样的许诺，充满怀疑的台湾民众也会反问：这样的许诺又有多少价值？这场会晤本身就已经体现出习近平想要影响岛内局势。当前的局势是如此错综复杂，所以最好不要作出任何确定的表态，以免被人曲解。因此，除了历史性的握手场面，新加坡的这场会晤也许不会有什么成果。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1Rk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">受国宴款待 习近平宣布加强与新加坡合作</a>
 </h2>
@@ -172,7 +172,7 @@
 根据德国旅游协会的统计，目前有大约2千名德国游客身在沙姆沙伊赫及其附近的达哈卜（Dahab）。汉莎航空周四宣布，该公司正在与德国外交部以及各家旅行社进行协调，以组织德国游客的返程飞行。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1G6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港传媒人在深圳被控非法经营罪</a>
 </h2>
@@ -328,7 +328,7 @@
 最后，法院决定延长临时禁止令，11月24日再处理案件，同时收窄禁止令范围，只限制今年6月30日至11月6日的校委会会议。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H19v?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉莎航空空乘人员开始罢工</a>
 </h2>
@@ -343,7 +343,7 @@
 法兰克福机场是汉莎航空最重要的枢纽。在杜塞尔多夫则只有飞往慕尼黑和法兰克福的航班——共18个国内和飞往纽约的国际航班。因罢工导致的航班取消，乘客可以免费改订，或者取消订票。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H11v?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平抵新 “习马会”准备就绪</a>
 </h2>
@@ -407,7 +407,7 @@
 上月底，香港《商业电台》发布其中两名港大校委李国章和纪文凤，在校委会会议中讨论任命的录音。对于录音外泄，港大向香港高等法院申请禁制令。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H13Z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国股市“三连阳”  专家警告小心震荡</a>
 </h2>
