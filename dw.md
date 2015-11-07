@@ -141,7 +141,7 @@
 该机构表示，此举将进一步为中国游客赴新提供更多便利，也将进一步拉动中新两国的商务交流。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1OA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄暂停所有飞往埃及的航班</a>
 </h2>
