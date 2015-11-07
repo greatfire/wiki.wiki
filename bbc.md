@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_taiwan_china_reactions" target="bbc-mirror">马习会：台湾舆论前后聚焦点不同</a>
+</h2>
+<p>台湾舆论马习会前讨论“黑箱作业”、历史融冰”，会后聚焦“九二共识”、“一中各表”。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_xi_ma_analysis" target="bbc-mirror">新马台学者专家点评“习马会”</a>
 </h2>
 <p>“习马会”结束。台湾，新加坡和马来西亚资深学者谈对这一历史性会晤的看法。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>“习马会”结束。大陆国台办主任张志军在会后记者会上多次强调“九二共识”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_sierra_leone_ebola" target="bbc-mirror">塞拉利昂庆祝埃博拉疫情“清除”</a>
 </h2>
@@ -105,13 +111,13 @@
 </h2>
 <p>在台湾总统马英九周六（11月7日）一早出发前往新加坡与中国国家主席习近平举行“习马会”之际，一整个晚上台湾的抗议不断，当局逮捕一些示威者，而周六全天示威活动也将持续。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_taiwan_china_taipei_protests" target="bbc-mirror">特写：“习马会”前夕台湾不平静的一夜</a>
 </h2>
 <p>在台湾总统马英九周六（11月7日）一早出发前往新加坡与中国国家主席习近平举行“习马会”之际，一整个晚上台湾的抗议不断，当局逮捕一些示威者，而周六全天示威活动也将持续。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_china_taiwan_meeting" target="bbc-mirror">习近平与马英九今在新加坡进行“习马会”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_taipei_airport" target="bbc-mirror">马习会倒数计时：松山机场部署大批警力</a>
 </h2>
 <p>在台湾总统马英九就快要出发前往新加坡之前，当局在专机起飞的台北松山国际机场部署了大批警察。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_singapore_xima_grace" target="bbc-mirror">在新加坡的民众对习马会的看法</a>
-</h2>
-<p>新加坡“习马会”即将举行前，BBC中文网记者询问在新加坡生活的人对习近平访新加坡及“习马会”的看法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
