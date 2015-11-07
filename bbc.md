@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_myanmar_chinese_observation" target="bbc-mirror">缅甸华人对缅甸大选的期待</a>
+</h2>
+<p>纷纷扰扰的2015缅甸大选终于在周五（11月6日）晚24点结束了拉票活动，将于周日（11月8日）进行投票。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_myanmar_election_vincent" target="bbc-mirror">大选临近 缅甸总统称会“尊重大选结果”</a>
 </h2>
 <p>缅甸大选前夕，总统吴登盛回应外界的疑虑称，无论哪个党派最终胜出，他的政府会尊重周日（11月8日）的大选结果。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>台湾舆论马习会前讨论“黑箱作业”、历史融冰”，会后聚焦“九二共识”、“一中各表”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_xi_ma_analysis" target="bbc-mirror">新马台学者专家点评“习马会”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_xi_ma_meeting_media_view" target="bbc-mirror">“习马会”关键点──西方媒体怎么看？　</a>
 </h2>
 <p>中国台湾分治66年以来首次双方领导人会面──“习马会”将在周六（7日）下午于第三地新加坡举行。法新社认为以下是关于“习马会”的几个关键问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_taiwan_china_taipei_protests" target="bbc-mirror">“习马会”前夕台湾不平静的一夜</a>
-</h2>
-<p>在台湾总统马英九周六（11月7日）一早出发前往新加坡与中国国家主席习近平举行“习马会”之际，一整个晚上台湾的抗议不断，当局逮捕一些示威者，而周六全天示威活动也将持续。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
