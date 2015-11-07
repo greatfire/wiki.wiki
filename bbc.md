@@ -21,7 +21,7 @@
 </h2>
 <p>缅甸在经历数十年军管统治后，即将举行25年以来首次公开竞争的大选。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_kashmir_clash" target="bbc-mirror">穆迪访问克什米尔后当地爆发抗议冲突</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>缅甸大选前夕，总统吴登盛回应外界的疑虑称，无论哪个党派最终胜出，他的政府会尊重周日（11月8日）的大选结果。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_taiwan_china_meeting_japan" target="bbc-mirror">日媒报道和分析“习马会”各自谋略</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>“习马会”结束。大陆国台办主任张志军在会后记者会上多次强调“九二共识”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_sierra_leone_ebola" target="bbc-mirror">塞拉利昂庆祝埃博拉疫情“清除”</a>
 </h2>
