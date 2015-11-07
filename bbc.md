@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_singapore_xi-ma-meeting_ma-yingjeou" target="bbc-mirror">马英九“习马会”后亲自出席记者会</a>
+</h2>
+<p>"习马会"台湾方面领导人记者会下午16时50分左右举行。马英九在会面后的记者会上表示，与习近平闭门会面期间气氛融洽，并且认为习近平在会面中的态度非常务实。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_singapore_xi-ma-meeting_zhang_zhijun" target="bbc-mirror">“习马会”：大陆国台办主任张志军记者会</a>
 </h2>
 <p>"习马会"大陆方面领导人与台湾方面领导人记者会下午16时过后举行。张志军表示，双方都认为，这次会面对两岸关系长远发展都重要意义。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>两岸领导人在中国内战结束数十年后首次会面，台湾总统马英九在会面的讲话中称此次“伸手相握”是“穿越66年的时空”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_china_taiwan_xi_ma_meeting" target="bbc-mirror">“习马会”：两岸领导人66年后首次会面</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151106_russia_egypt_plane" target="bbc-mirror">普京下令停止所有俄罗斯飞埃及航班</a>
 </h2>
 <p>俄国总统普京下令停止所有俄罗斯飞往埃及的航班。他还要求俄国官员制订出计划，从埃及把俄罗斯游客接回国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_alibaba_youku_tudou_buy" target="bbc-mirror">网络巨头阿里巴巴收购视频网站优酷土豆</a>
-</h2>
-<p>中国网络巨头阿里巴巴将投资36.7亿美元收购优酷土豆，优酷土豆是中国类似于youtube的视频网站。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
