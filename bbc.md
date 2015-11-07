@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_russia_plane_crash_uk_egypt" target="bbc-mirror">英国航班曾在西奈上空遭遇过“导弹”事故</a>
+</h2>
+<p>英国媒体报道，今年8月间，一架英国航班曾经在埃及上空遭遇导弹，该航班采取规避动作才躲过危险。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_china_taiwan_grace" target="bbc-mirror">特写： “习马会”上体验两场不同的记者会</a>
 </h2>
 <p>BBC中文网记者透露两岸领导人相隔66年再次会面、吸引数百名记者的“习马会”现场情况。</p>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_taiwan_china_taipei_protests" target="bbc-mirror">“习马会”前夕台湾不平静的一夜</a>
-</h2>
-<p>在台湾总统马英九周六（11月7日）一早出发前往新加坡与中国国家主席习近平举行“习马会”之际，一整个晚上台湾的抗议不断，当局逮捕一些示威者，而周六全天示威活动也将持续。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_taiwan_china_taipei_protests" target="bbc-mirror">特写：“习马会”前夕台湾不平静的一夜</a>
 </h2>
 <p>在台湾总统马英九周六（11月7日）一早出发前往新加坡与中国国家主席习近平举行“习马会”之际，一整个晚上台湾的抗议不断，当局逮捕一些示威者，而周六全天示威活动也将持续。</p>
 <p>
