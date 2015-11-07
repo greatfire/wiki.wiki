@@ -172,7 +172,7 @@
 根据德国旅游协会的统计，目前有大约2千名德国游客身在沙姆沙伊赫及其附近的达哈卜（Dahab）。汉莎航空周四宣布，该公司正在与德国外交部以及各家旅行社进行协调，以组织德国游客的返程飞行。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1G6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港传媒人在深圳被控非法经营罪</a>
 </h2>
