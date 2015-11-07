@@ -27,7 +27,7 @@
 </h2>
 <p>“习马会”结束。大陆国台办主任张志军在会后记者会上多次强调“九二共识”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_sierra_leone_ebola" target="bbc-mirror">塞拉利昂庆祝埃博拉疫情“清除”</a>
 </h2>
@@ -93,13 +93,13 @@
 </h2>
 <p>在台湾总统马英九周六（11月7日）一早出发前往新加坡与中国国家主席习近平举行“习马会”之际，一整个晚上台湾的抗议不断，当局逮捕一些示威者，而周六全天示威活动也将持续。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_taiwan_china_taipei_protests" target="bbc-mirror">特写：“习马会”前夕台湾不平静的一夜</a>
 </h2>
 <p>在台湾总统马英九周六（11月7日）一早出发前往新加坡与中国国家主席习近平举行“习马会”之际，一整个晚上台湾的抗议不断，当局逮捕一些示威者，而周六全天示威活动也将持续。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_china_taiwan_meeting" target="bbc-mirror">习近平与马英九今在新加坡进行“习马会”</a>
 </h2>
