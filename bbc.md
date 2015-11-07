@@ -39,7 +39,7 @@
 </h2>
 <p>台湾总统马英九和中国国家主席习近平在新加坡举行被称为“历史性”会晤，两岸问题可从行程安排中窥其一二。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_singapore_china_deal" target="bbc-mirror">习近平：新中第三个政府间合作项目落户重庆</a>
 </h2>
