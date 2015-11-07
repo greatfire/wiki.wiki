@@ -94,7 +94,7 @@ rechts
 我希望两岸双方共同努力，两岸同胞协手奋斗，坚持九二共识，巩固共同政治基础，坚定走两岸和平发展道路，保持两岸关系发展正确方向，深化两岸交流合作，增进两岸同胞福祉，共谋中华民族伟大复兴。让两岸同胞共享民族复兴的伟大荣耀。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1WN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两岸双方再次强调“九二共识”</a>
 </h2>
@@ -209,7 +209,7 @@ rechts
 </div>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1kg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">全球媒体关注“马习会”</a>
 </h2>
