@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_china_taiwan_xi_ma_meeting" target="bbc-mirror">“习马会”：两岸领导人66年后首次会面</a>
+</h2>
+<p>周六（11月7日）下午3时，中国国家主席习近平与台湾总统马英九在新加坡举行历史性会谈。在香格里拉酒店现场，习近平和马英九在记者镜头前握手长达两分钟。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_china_singapore_xi_speech" target="bbc-mirror">习近平新加坡演讲重申中国南海领土主权</a>
 </h2>
 <p>刚结束对越南访问的中国国家主席习近平周六（7日）上午在新加坡国立大学发表演讲，谈论多项课题，并强调南海诸岛为中国主权。</p>
@@ -33,13 +39,13 @@
 </h2>
 <p>在台湾总统马英九周六（11月7日）一早出发前往新加坡与中国国家主席习近平举行“习马会”之际，一整个晚上台湾的抗议不断，当局逮捕一些示威者，而周六全天示威活动也将持续。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_taiwan_china_taipei_protests" target="bbc-mirror">特写：“习马会”前夕台湾不平静的一夜</a>
 </h2>
 <p>在台湾总统马英九周六（11月7日）一早出发前往新加坡与中国国家主席习近平举行“习马会”之际，一整个晚上台湾的抗议不断，当局逮捕一些示威者，而周六全天示威活动也将持续。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_china_taiwan_meeting" target="bbc-mirror">习近平与马英九今在新加坡进行“习马会”</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>新加坡“习马会”即将举行前，BBC中文网记者询问在新加坡生活的人对习近平访新加坡及“习马会”的看法。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_ana_ma_xi_schedule" target="bbc-mirror">观察：小心翼翼、彼此节制的“马习会”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151106_hk_uni_latest" target="bbc-mirror">港大与商台就秘密录音达协议并撤销禁制令</a>
 </h2>
 <p>香港大学与香港商业电台达成协议并表示会撤销禁制令，商台也在不承认法律责任的前提下向港大承诺不再纠缠。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151106_press_review" target="bbc-mirror">英媒： “中国必须学懂如何当强国”</a>
-</h2>
-<p>《金融时报》评论版环球政治评论员菲腊·史蒂芬斯指出，像其他强国一样，中国必须在管理环球事务上觅得角色。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
