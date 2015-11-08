@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_europe_usa_xi_ma_meeting" target="bbc-mirror">美欧均表示欢迎两岸领导人举行会晤</a>
+</h2>
+<p>在历史性的“习马会”之后，美国国务院和欧盟代表官员均对会面发表的正面评价。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_myanmar_election_ink" target="bbc-mirror">缅甸大选：选民手指上的“选举油墨”</a>
 </h2>
 <p>每个选民在离开票站被要求将小指浸入油墨的做法在成熟的民主国家中并不多见，但在缅甸，这却能够在争议时刻起到重要的作用。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>在数十年的军政府统治之后，缅甸25年来第一次公开竞争的大选在周日（11月8日）开始投票。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151108_xi_ma_meeting_analysis" target="bbc-mirror">分析：“习马会”之下的两岸现实</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_singapore_xi-ma-meeting_ma-yingjeou" target="bbc-mirror">马英九“习马会”后亲自出席记者会</a>
 </h2>
 <p>"习马会"台湾方面领导人记者会下午16时50分左右举行。马英九在会面后的记者会上表示，与习近平闭门会面期间气氛融洽，并且认为习近平在会面中的态度非常务实。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_obama_keystone_death" target="bbc-mirror">争议七年加美输油管道项目被判“死刑”</a>
-</h2>
-<p>美国总统奥巴马以国家利益和环保意义为由彻底封死修建美加输油管道的项目。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
