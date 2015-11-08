@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151108_china_imports_october" target="bbc-mirror">中国十月进口下跌将近二成</a>
+</h2>
+<p>中国进口连续12个月下跌，10月跌幅将近19%。引发对中国经济走势的进一步担忧。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_apple_lawsuit" target="bbc-mirror">苹果公司员工集体诉讼“搜袋案”败诉</a>
 </h2>
 <p>一万多名苹果公司员工提出集体诉讼，认为公司在下班前检查随身所带物品，以防偷窃的做法令人感到羞辱和低下。</p>
@@ -69,13 +75,13 @@
 </h2>
 <p>缅甸为这个大选等待了25年，这是军政府统治结束后这个国家第一次让民众有自由公开投票选举新政府的机会。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_russian_plane_crash_egypt" target="bbc-mirror">俄客机空难：埃及指谈失事原因言之过早</a>
 </h2>
 <p>调查俄罗斯客机坠机的国际调查委员会主席穆卡德姆表示，现在谈失事原因言之过早。他说调查还在推演所有可能的情境。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_europe_usa_xi_ma_meeting" target="bbc-mirror">美欧均表示欢迎两岸领导人举行会晤</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_china_taiwan_grace" target="bbc-mirror">特写： “习马会”上体验两场不同的记者会</a>
 </h2>
 <p>BBC中文网记者透露两岸领导人相隔66年再次会面、吸引数百名记者的“习马会”现场情况。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_myanmar_chinese_observation" target="bbc-mirror">缅甸华人对缅甸大选的期待</a>
-</h2>
-<p>纷纷扰扰的2015缅甸大选终于在周五（11月6日）晚24点结束了拉票活动，将于周日（11月8日）进行投票。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
