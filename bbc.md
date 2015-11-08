@@ -33,7 +33,7 @@
 </h2>
 <p>英国媒体报道，今年8月间，一架英国航班曾经在埃及上空遭遇导弹，该航班采取规避动作才躲过危险。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_china_taiwan_grace" target="bbc-mirror">特写： “习马会”上体验两场不同的记者会</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>“习马会”结束。台湾，新加坡和马来西亚资深学者谈对这一历史性会晤的看法。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_us_police_murder_boy" target="bbc-mirror">美国法警枪杀男童被谋杀起诉</a>
 </h2>
