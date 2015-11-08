@@ -32,7 +32,7 @@
 </h2>
 <p>陈冠中最新的架空历史小说描绘了一个国民党统治的中国：没有阶级斗争，没有大跃进和饥荒，没有文化大革命。他说，没有共产党，中国富强起来的时间可能会提早很多。                    Shiho Fukada for The New York Times                    《建丰二年——新中国乌有史》作者陈冠中。                                        Didi Kirsten Tatlow/The New York Times                    《建丰二年——新中国乌有史》中文版上月在香港出版。该书尚未翻译...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20151108/c08screens/" target="nyt-mirror">智能设备包围下的童年</a>
 </h2>
@@ -110,7 +110,7 @@
 </h2>
 <p>虚拟货币比特币价值近期翻了一番，出现2014年初以来的最大涨幅。部分原因是来自中国的投资热情高涨，股市下跌和旁氏骗局刺激了比特币的投机行为。                Laura Morton for The New York Times                旧金山的Coinbase是美国最大的比特币交易所，米哈·瑞贝米克是那里的工程师。传统银行一直在密切关注着这种虚拟货币。                经过一段较长时期的平静之后，虚拟货币比特币(Bitcoin)的价格再次出现飙升。有迹象表明，中国和华尔街对它产生了新的兴趣，从而催生了一波新的投机狂潮。最近几周，比特币的价格一...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151106/c06taiwan/" target="nyt-mirror">“习马会”显示北京以经济利益示好台湾示未奏效</a>
 </h2>
