@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_california_light" target="bbc-mirror">美国加州夜空惊现亮光引起惊慌</a>
+</h2>
+<p>美国加州周六深夜有亮光惊人，警方接到报告称看见“火光”、“彗星”甚至“核炸弹”。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_gal_myanmar_election" target="bbc-mirror">图辑：2015年缅甸大选投票</a>
 </h2>
 <p>缅甸为这个大选等待了25年，这是军政府统治结束后这个国家第一次让民众有自由公开投票选举新政府的机会。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_xi_ma_meeting_updated" target="bbc-mirror">习马会结束 国台办强调“九二共识”</a>
 </h2>
 <p>“习马会”结束。大陆国台办主任张志军在会后记者会上多次强调“九二共识”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_sierra_leone_ebola" target="bbc-mirror">塞拉利昂庆祝埃博拉疫情“清除”</a>
-</h2>
-<p>塞拉利昂人走上街头，欢庆国际卫生组织宣布当地埃博拉疫情清除。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
