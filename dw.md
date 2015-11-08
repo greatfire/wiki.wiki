@@ -65,7 +65,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1sW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：马习会后，台湾更好还是更糟？</a>
 </h2>
@@ -318,7 +318,7 @@
 鉴于目前该地区一些仇外的抗议和冲突，这一问题也应运而生：长期来看这些年轻难民能否融入该地区？"我认为能行"，手工业联合会总裁霍普乐观地说。他表示，其联合会在该地区也在培训30名年轻的波兰人。"在很多工厂和企业，其宗旨都和我们的宣传口号一样：关键的不是你从哪里来，而是你要往哪里去。"</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1Ri?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：朝鲜处处是监控</a>
 </h2>
