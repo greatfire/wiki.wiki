@@ -81,7 +81,7 @@
 </h2>
 <p>即使在“习马会”之后，两岸关系的最终明确仍然是很久的将来的事，在短期内谈论统一或是独立都没有现实意义。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_myanmar_election" target="bbc-mirror">缅甸即将举行25年以来首次有竞争的大选</a>
 </h2>

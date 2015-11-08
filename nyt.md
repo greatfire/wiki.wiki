@@ -32,7 +32,7 @@
 </h2>
 <p>陈冠中最新的架空历史小说描绘了一个国民党统治的中国：没有阶级斗争，没有大跃进和饥荒，没有文化大革命。他说，没有共产党，中国富强起来的时间可能会提早很多。                    Shiho Fukada for The New York Times                    《建丰二年——新中国乌有史》作者陈冠中。                                        Didi Kirsten Tatlow/The New York Times                    《建丰二年——新中国乌有史》中文版上月在香港出版。该书尚未翻译...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151108/c08nudephotos/" target="nyt-mirror">美国高中爆色情丑闻：上百学生互传裸照</a>
 </h2>
