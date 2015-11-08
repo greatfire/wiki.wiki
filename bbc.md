@@ -21,13 +21,13 @@
 </h2>
 <p>英国外相哈蒙德表示，如果欧盟其他成员国对于英国提出的改革建议采取“冷淡”的态度，英国将对是否继续留在欧盟内进行“重新思考”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151108_uk_eu_reform" target="bbc-mirror">英外相：欧盟若冷对改革 英将考虑脱欧</a>
 </h2>
 <p>英国外相哈蒙德表示，如果欧盟其他成员国对于英国提出的改革建议采取“冷淡”的态度，英国将对是否继续留在欧盟内进行“重新思考”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151108_uk_remembrance" target="bbc-mirror">图辑：英国举行仪式 纪念阵亡将士</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>中国进口连续12个月下跌，10月跌幅将近19%。引发对中国经济走势的进一步担忧。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_apple_lawsuit" target="bbc-mirror">苹果公司员工集体诉讼“搜袋案”败诉</a>
 </h2>
@@ -93,13 +93,13 @@
 </h2>
 <p>缅甸为这个大选等待了25年，这是军政府统治结束后这个国家第一次让民众有自由公开投票选举新政府的机会。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_russian_plane_crash_egypt" target="bbc-mirror">俄客机空难：埃及指谈失事原因言之过早</a>
 </h2>
 <p>调查俄罗斯客机坠机的国际调查委员会主席穆卡德姆表示，现在谈失事原因言之过早。他说调查还在推演所有可能的情境。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_europe_usa_xi_ma_meeting" target="bbc-mirror">美欧均表示欢迎两岸领导人举行会晤</a>
 </h2>
