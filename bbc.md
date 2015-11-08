@@ -75,13 +75,13 @@
 </h2>
 <p>朝中社报道，今年94岁的朝鲜人民军元帅李乙雪因癌症去世，朝鲜将为其举行国葬，金正恩出任治丧委员会委员长。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_myanmar_election_vote_ended" target="bbc-mirror">缅甸标志性大选落下帷幕</a>
 </h2>
 <p>在超过十个小时的投票后，全国共有至少4万个投票站点的票仓陆续关闭，计票工作将在晚些时候开始。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151108_lennon_guita_auction" target="bbc-mirror">传奇歌星列侬吉他拍卖出天价</a>
 </h2>
