@@ -45,7 +45,7 @@
 </h2>
 <p>纷纷扰扰的2015缅甸大选终于在周五（11月6日）晚24点结束了拉票活动，将于周日（11月8日）进行投票。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_myanmar_election_vincent" target="bbc-mirror">大选临近 缅甸总统称会“尊重大选结果”</a>
 </h2>
