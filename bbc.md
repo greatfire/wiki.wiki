@@ -21,7 +21,7 @@
 </h2>
 <p>在数十年的军政府统治之后，缅甸25年来第一次公开竞争的大选在周日（11月8日）开始投票。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151108_xi_ma_meeting_analysis" target="bbc-mirror">分析：“习马会”之下的两岸现实</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>缅甸大选前夕，总统吴登盛回应外界的疑虑称，无论哪个党派最终胜出，他的政府会尊重周日（11月8日）的大选结果。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_taiwan_china_meeting_japan" target="bbc-mirror">日媒报道和分析“习马会”各自谋略</a>
 </h2>
 <p>马英九习近平上演两岸领袖“峰会”大戏，日媒分析“习马会”的各自谋略。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_taiwan_china_reactions" target="bbc-mirror">马习会：台湾舆论前后聚焦点不同</a>
 </h2>
