@@ -57,13 +57,13 @@
 </h2>
 <p>缅甸为这个大选等待了25年，这是军政府统治结束后这个国家第一次让民众有自由公开投票选举新政府的机会。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_russian_plane_crash_egypt" target="bbc-mirror">俄客机空难：埃及指谈失事原因言之过早</a>
 </h2>
 <p>调查俄罗斯客机坠机的国际调查委员会主席穆卡德姆表示，现在谈失事原因言之过早。他说调查还在推演所有可能的情境。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_europe_usa_xi_ma_meeting" target="bbc-mirror">美欧均表示欢迎两岸领导人举行会晤</a>
 </h2>
