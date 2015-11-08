@@ -51,7 +51,7 @@
 </h2>
 <p>缅甸大选前夕，总统吴登盛回应外界的疑虑称，无论哪个党派最终胜出，他的政府会尊重周日（11月8日）的大选结果。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_taiwan_china_meeting_japan" target="bbc-mirror">日媒报道和分析“习马会”各自谋略</a>
 </h2>
