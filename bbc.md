@@ -21,7 +21,7 @@
 </h2>
 <p>缅甸民主投票之举值得赞赏，但这并不表明缅甸已经成为民主国家。这次选举最多只能称为在军方掌控之下的“民主”选举。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_nkorea_general_death" target="bbc-mirror">朝鲜元帅李乙雪病逝 曾参加东北抗日联军</a>
 </h2>
@@ -39,13 +39,13 @@
 </h2>
 <p>披头士歌星、传奇人物约翰·列侬生前使用的吉他11月8日在加利福尼亚拍卖，以240美元（140万英镑）成交。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_california_light" target="bbc-mirror">美国加州夜空惊现亮光引起惊慌</a>
 </h2>
 <p>美国加州周六深夜有亮光惊人，警方接到报告称看见“火光”、“彗星”甚至“核炸弹”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_gal_myanmar_election" target="bbc-mirror">图辑：2015年缅甸大选投票</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>每个选民在离开票站被要求将小指浸入油墨的做法在成熟的民主国家中并不多见，但在缅甸，这却能够在争议时刻起到重要的作用。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151108_xi_ma_summit_china_press" target="bbc-mirror">中国官媒：“习马会”为未来两岸关系定调</a>
 </h2>
