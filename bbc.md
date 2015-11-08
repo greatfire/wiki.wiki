@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_myanmar_election_vote" target="bbc-mirror">缅甸大选：军方表示将尊重选举结果</a>
+</h2>
+<p>缅甸大选投票结束，点票正在进行。国防军总司令敏昂莱表示，希望选举结果将会建立一个稳固的民主体制。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_uk_syria_military" target="bbc-mirror">英军首领：未能在叙对IS空袭使盟国失望</a>
+</h2>
+<p>英国最高军事指挥官表示，英军未能在叙利亚对“伊斯兰国”极端组织发动空袭，使盟国感到失望。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151108_sibling_clever" target="bbc-mirror">研究：出生顺序影响智商、健康和性取向？</a>
 </h2>
 <p>你是否比弟弟妹妹聪明？哥哥姐姐是否又在聪明程度上高你一筹？这是社会中很多人都想知道的。科学家发现了其中的一些奥秘。</p>
@@ -69,7 +81,7 @@
 </h2>
 <p>缅甸民主投票之举值得赞赏，但这并不表明缅甸已经成为民主国家。这次选举最多只能称为在军方掌控之下的“民主”选举。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_nkorea_general_death" target="bbc-mirror">朝鲜元帅李乙雪病逝 曾参加东北抗日联军</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151108_xi_ma_summit_china_press" target="bbc-mirror">中国官媒：“习马会”为未来两岸关系定调</a>
 </h2>
 <p>“穿越66年的时空伸手相握”的“习马会”周六（7日）在新加坡落幕，中国官媒高度评价此次会晤巩固九二共识，为两岸关系的未来定调，为台湾未来领导人设下两岸交流准则。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_myanmar_election" target="bbc-mirror">缅甸大选：25年来首次公开选举开始投票</a>
-</h2>
-<p>在数十年的军政府统治之后，缅甸25年来第一次公开竞争的大选在周日（11月8日）开始投票。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151108_xi_ma_meeting_analysis" target="bbc-mirror">分析：“习马会”之下的两岸现实</a>
-</h2>
-<p>即使在“习马会”之后，两岸关系的最终明确仍然是很久的将来的事，在短期内谈论统一或是独立都没有现实意义。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
