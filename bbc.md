@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_nepal_footballers" target="bbc-mirror">尼泊尔多名球员踢假球被控“叛国罪”</a>
+</h2>
+<p>尼泊尔警方表示，包括前国家队队长和守门员在内的5名球员因为在2011年世界杯预选赛中踢假球而被指控犯有“叛国罪”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_myanmar_election_vote" target="bbc-mirror">缅甸大选：军方表示将尊重选举结果</a>
 </h2>
 <p>缅甸大选投票结束，点票正在进行。国防军总司令敏昂莱表示，希望选举结果将会建立一个稳固的民主体制。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_myanmar_election_ink" target="bbc-mirror">缅甸大选：选民手指上的“选举油墨”</a>
 </h2>
 <p>每个选民在离开票站被要求将小指浸入油墨的做法在成熟的民主国家中并不多见，但在缅甸，这却能够在争议时刻起到重要的作用。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151108_xi_ma_summit_china_press" target="bbc-mirror">中国官媒：“习马会”为未来两岸关系定调</a>
-</h2>
-<p>“穿越66年的时空伸手相握”的“习马会”周六（7日）在新加坡落幕，中国官媒高度评价此次会晤巩固九二共识，为两岸关系的未来定调，为台湾未来领导人设下两岸交流准则。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
