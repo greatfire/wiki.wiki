@@ -32,7 +32,13 @@
 </h2>
 <p>陈冠中最新的架空历史小说描绘了一个国民党统治的中国：没有阶级斗争，没有大跃进和饥荒，没有文化大革命。他说，没有共产党，中国富强起来的时间可能会提早很多。                    Shiho Fukada for The New York Times                    《建丰二年——新中国乌有史》作者陈冠中。                                        Didi Kirsten Tatlow/The New York Times                    《建丰二年——新中国乌有史》中文版上月在香港出版。该书尚未翻译...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151108/cc08myanmarelection/" target="nyt-mirror">缅甸25年来首次公开选举，民众欢欣鼓舞</a>
+</h2>
+<p>尽管选举结果何时公布尚不可知，但在经历了数十年的军政府统治后，这场相对民主的选举本身就足以令民众为之庆祝。是否有人在选举过程中舞弊成为民众关注的焦点之一。缅甸仰光——尽管这场25年来首次公开选举的结果不会在短时间内公布，在缅甸各地的投票点，人们仍然表现得欢欣鼓舞。仅仅是投票这件事本身，已经足够值得庆祝。在经历了长达50年的军政府统治和一系列被操纵或随意取消的“选举”后，许多缅甸人将周日的投票视为他们首次参与一场真正意义上的选举。尽管昂山素季(Daw Aung San Suu Kyi)领导的反对党被寄予厚望，但选举的结果以及现政府将如何应对仍然充满变数。除此之外，由于缅甸的穆斯林族裔罗辛亚人被剥...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151108/c08activist/" target="nyt-mirror">中国异见人士张六毛在狱中突然死亡</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151106/cc06mars/" target="nyt-mirror">太阳风“吹”走了火星大气（英文）</a>
 </h2>
 <p>火星曾经也有和地球差不多的大气层，包围着一个温暖湿润的星球。但太阳风暴喷射的粒子不断冲击，让火星大气越来越稀薄。（中文网欢迎读者试译本文。）摘要：火星曾经也有和地球差不多的大气层，包围着一个温暖湿润的星球。火星大气为什么快速流失？NASA科学家最新研究揭示答案：是太阳风暴喷射的粒子不断冲击，让火星大气越来越稀薄。The air on Mars — what there is of it — is leaking away, about half a pound a second sputtering into space, scientists announced on Thursday.Th...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151106/c06london/" target="nyt-mirror">移民限制让英国人民吃不上咖喱菜</a>
-</h2>
-<p>在英国，以咖喱为特色的印度菜肴深受欢迎。国会里甚至还有咖喱委员会。但英国对欧盟以外国家的技术移民加以限制，让印度菜大厨成了紧缺的人才。                Andrew Testa for The New York Times                穆罕默德·阿扎德在什罗普郡的藏红花餐吧担任行政总厨。                伦敦——19世纪英国讽刺作家威廉·梅克比斯·萨克雷(William Makepeace Thackeray)出生在加尔各答，有一次他吟诗歌颂咖喱。“故而，完成之时，”他写道，“成就一道皇家御菜。”今天，所有阶层的英国人都会吃咖喱，无论是做成什么样子...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
