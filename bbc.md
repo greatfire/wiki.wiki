@@ -27,7 +27,7 @@
 </h2>
 <p>“穿越66年的时空伸手相握”的“习马会”周六（7日）在新加坡落幕，中国官媒高度评价此次会晤巩固九二共识，为两岸关系的未来定调，为台湾未来领导人设下两岸交流准则。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_myanmar_election" target="bbc-mirror">缅甸大选：25年来首次公开选举开始投票</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>英国媒体报道，今年8月间，一架英国航班曾经在埃及上空遭遇导弹，该航班采取规避动作才躲过危险。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_china_taiwan_grace" target="bbc-mirror">特写： “习马会”上体验两场不同的记者会</a>
 </h2>
