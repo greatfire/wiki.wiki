@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_gal_myanmar_election" target="bbc-mirror">图辑：2015年缅甸大选投票</a>
+</h2>
+<p>缅甸为这个大选等待了25年，这是军政府统治结束后这个国家第一次让民众有自由公开投票选举新政府的机会。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_europe_usa_xi_ma_meeting" target="bbc-mirror">美欧均表示欢迎两岸领导人举行会晤</a>
 </h2>
 <p>在历史性的“习马会”之后，美国国务院和欧盟代表官员均对会面发表的正面评价。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_egypt_plane_explosion" target="bbc-mirror">俄国坠毁航班“发动机没问题”</a>
 </h2>
 <p>各国官方陆续透露的情报显示，俄国坠毁航班一切正常，直到“一声巨响”……</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_singapore_xi-ma-meeting_ma-yingjeou" target="bbc-mirror">马英九“习马会”后亲自出席记者会</a>
-</h2>
-<p>"习马会"台湾方面领导人记者会下午16时50分左右举行。马英九在会面后的记者会上表示，与习近平闭门会面期间气氛融洽，并且认为习近平在会面中的态度非常务实。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
