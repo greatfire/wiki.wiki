@@ -69,7 +69,7 @@
 </h2>
 <p>“习马会”结束。台湾，新加坡和马来西亚资深学者谈对这一历史性会晤的看法。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_us_police_murder_boy" target="bbc-mirror">美国法警枪杀男童被谋杀起诉</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>在全球媒体聚焦马英九与习近平新加坡会晤同时，台湾有民众游行示威以示抗议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_xi_ma_meeting_updated" target="bbc-mirror">习马会结束 国台办强调“九二共识”</a>
 </h2>
