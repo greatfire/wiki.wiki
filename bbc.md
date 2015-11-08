@@ -21,7 +21,7 @@
 </h2>
 <p>英国在伦敦举行“阵亡将士纪念仪式，女王伊丽莎白二世、王室成员、政界人士以及很多老兵等出席仪式。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151108_china_imports_october" target="bbc-mirror">中国十月进口下跌将近二成</a>
 </h2>
