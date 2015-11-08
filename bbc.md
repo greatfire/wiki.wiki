@@ -27,7 +27,7 @@
 </h2>
 <p>缅甸民主投票之举值得赞赏，但这并不表明缅甸已经成为民主国家。这次选举最多只能称为在军方掌控之下的“民主”选举。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_nkorea_general_death" target="bbc-mirror">朝鲜元帅李乙雪病逝 曾参加东北抗日联军</a>
 </h2>
