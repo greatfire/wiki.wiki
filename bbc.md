@@ -27,7 +27,7 @@
 </h2>
 <p>一万多名苹果公司员工提出集体诉讼，认为公司在下班前检查随身所带物品，以防偷窃的做法令人感到羞辱和低下。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_russian_egypt_tourists_memorial" target="bbc-mirror">空难：俄国接回逾万游客圣彼得堡追悼逝者</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>从一中各表、国共共识，从历史上到对总统候选人蔡英文的可能影响，“习马会”是台湾网络、报纸、电视继续关注的焦点。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/11/151108_ana_myanmar_election" target="bbc-mirror">观察：缅甸选举只是国家转型的第一步</a>
 </h2>
