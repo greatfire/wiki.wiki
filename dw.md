@@ -17,6 +17,57 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H1qC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸25年来首次大选 观察员担心舞弊现象</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）近千名国际观察员和数万名缅甸本国观察员对缅甸周日（11月8日）的议会大选进行监督。国际观察员对选举程序提出的主要批评之处在于，无法对将近50万的缅甸军方人员及家属的选票进行监督，因为这些选民在大选举行的前一天已经投票。缅甸大选欧洲选举观察团的领队、德国自民党（FDP）成员拉姆斯多夫（Alexander Graf Lambsdorff）指出，"如果允许我们派观察员前往军营等地监督投票情况，那么选举的程序会才算更加透明。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18834992/18834991" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18834991_401,00.jpg" alt="Myanmar Wahlen 2015" title="缅甸有3000多万资格选民"></a>
+<p>缅甸有3000多万资格选民</p>
+</div> <p>
+周日这次议会大选是缅甸25年来首次举行的公开大选。3000多万缅甸资格选民被号召参与投票。上一次缅甸议会大选在1990年举行，当时缅甸最大的反对党"全国民主联盟"（NLD）获得压倒性胜利。时任缅甸军政府拒绝承认这一选举结果，宣布结果作废。"全国民主联盟"的主席昂山素季在1990年选举之后的21年里，有15年时间处于软禁状态，直到2010年年底获释。</p>
+<p>
+2011年，由缅甸军方支持的国民政府上台，结束了该国近半个世纪之久的军政权。新总统吴登盛仍是军人出身，上台后展开了一系列改革措施，也放宽了对媒体的管制，几次释放政治犯。昂山素季在2012年获得了缅甸国会里的一个席位。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18834992/18834260" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18834260_401,00.jpg" alt="Myanmar Parlamentswahl Aung San Suu Kyi" title="缅甸“全国民主联盟”政党领袖昂山素季"></a>
+<p>缅甸“全国民主联盟”政党领袖昂山素季</p>
+</div> <p>
+<b>军方会如何反应？</b></p>
+<p>
+昂山素季领导的政党"全国民主联盟"预计在25年后的大选中还会胜出。缅甸国内没有进行选民民意调查，但是外界普遍看好"全国民主联盟"。昂山素季本人已经完成了投票。周日一早，就有数百名支持者在投票站前欢迎昂山素季的到来。</p>
+<p>
+缅甸国内以及国际社会比较关注的一个问题是，如果"全国民主联盟"赢得议会大选，缅甸军方会做出何等反应？吴登盛总统此前虽然强调，他本人和缅甸军方将领会"尊重选举结果"。不过人权组织"人权观察"（Human Rights Watch）提醒说，吴登盛的表态，不表示"他手下的人也会听从指挥"。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18834992/18834254" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18834254_401,00.jpg" alt="Myanmar Parlamentswahl" title="2015年缅甸议会大选"></a>
+<p>2015年缅甸议会大选</p>
+</div> <p>
+众多驻缅甸的外交代表已经呼吁该国民众，接受民主原则。德国驻缅甸大使韦伯-洛驰（Christian-Ludwig Weber-Lortsch）在一部视频讲话中说："今天的对手有可能成为明天的伙伴。"</p>
+<p>
+<b>境外投票站出现混乱</b></p>
+<p>
+昂山素季本人以及她的支持者已经表示大选存在舞弊现象，指出投票不是完全自由和公正地进行，以及境外缅甸选民在投票时出现的混乱现象。</p>
+<p>
+此次议会选举是一次决定缅甸未来走向的命运性大选。新选出的议会将在明年初投票选出总统。根据缅甸宪法，总统的直系亲属不得是外国国籍。而昂山素季的亡夫和儿子都是英国国籍，因此她本人无缘总统职位。不过现年70岁的昂山素季此前表示，如果自己的政党获胜，她本人即使不当总统也将领导新政府，而且只接受一位认同"全国民主联盟"政策的人士出任缅甸新总统。</p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gytw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">后继乏人？难民来补！</a>
 </h2>
 <p>
@@ -973,60 +1024,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H1Rv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德足协闹剧又添续集 疑漏税257万欧元</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%A3%80%E5%AF%9F%E9%99%A2%E6%90%9C%E6%9F%A5%E5%BE%B7%E5%9B%BD%E8%B6%B3%E5%8D%8F%E6%80%BB%E9%83%A8%E5%8F%8A%E7%9B%B8%E5%85%B3%E4%BA%BA%E7%89%A9%E7%A7%81%E5%AE%85/a-18823538" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">检察院搜查德国足协总部及相关人物私宅</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在德国足协是否收买2006年世界杯主办权事宜上，法兰克福检察院周二（2015.11.3）搜查了足协总部及关键人物的私宅。 (03.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B4%9D%E8%82%AF%E9%B2%8D%E5%B0%94%E6%9C%89%E7%8A%AF%E9%94%99%E4%BD%86%E4%B8%BB%E5%8A%9E%E6%9D%83%E4%B8%8D%E6%98%AF%E4%B9%B0%E6%9D%A5%E7%9A%84/a-18807208" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">贝肯鲍尔：“有犯错，但主办权不是买来的”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>针对德国涉嫌行贿获得06年世界杯主办权的指控，“足球皇帝”贝肯鲍尔在周一称，当年的组委会确实犯了错误，但主办权绝非行贿所得。 (26.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%B6%B3%E5%8D%8F%E5%89%8D%E4%B8%BB%E5%B8%AD%E5%9D%9A%E7%A7%B0%E4%B8%96%E7%95%8C%E6%9D%AF%E7%94%B3%E5%8A%9E%E6%9C%89%E7%8C%AB%E8%85%BB/a-18799712" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国足协前主席坚称世界杯申办有“猫腻”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国足协前主席茨旺兹格尔表示，2006年世界杯前的一笔670万欧元异常汇款显然是行贿资金。他还指责其继任者尼尔斯巴赫在此事上说谎。 (23.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%A2%AB%E6%8C%87%E8%A1%8C%E8%B4%BF%E8%B6%B3%E8%81%94-%E5%BE%B7%E8%B6%B3%E5%8D%8F%E7%9F%A2%E5%8F%A3%E5%90%A6%E8%AE%A4/a-18788063" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">被指行贿足联 德足协矢口否认</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国《明镜周刊》周五爆料，指控德国足协依靠行贿方才获得了2006年世界杯的举办权，但该足协驳回了这一指责。国际足联则表示将调查此案。 (17.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p> (德国之声中文网)法兰克福检察院在上周下令搜查了德国足协。《明镜周刊》从搜查结果中获悉了偷漏税的事宜。</p>
-<p>
-德国足协在2005年有一笔670万欧元的支付款项，次年报税时归类为运营性支出。搜查结果还显示，法兰克福检察院不相信德国足协主席尼尔斯巴赫(Wolfgang Niersbach)的表态。后者在不久前宣称，他在今年夏天刚刚得知这笔支付款项实际上是流向了阿迪达斯前总裁路易-德莱福斯(Robert Louis-Dreyfus)。而检察院的搜查结果则显示，尼尔斯巴赫当年签字的报税文件中，存在有"故意填错的信息"。</p>
-<p>
-现在，为了进一步取证，法兰克福检察院有意调查2000年以来德国足协的各个动向。而国际足联也正是在那一年的夏天决定了世界杯主办权的归属。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
