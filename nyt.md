@@ -32,7 +32,7 @@
 </h2>
 <p>陈冠中最新的架空历史小说描绘了一个国民党统治的中国：没有阶级斗争，没有大跃进和饥荒，没有文化大革命。他说，没有共产党，中国富强起来的时间可能会提早很多。                    Shiho Fukada for The New York Times                    《建丰二年——新中国乌有史》作者陈冠中。                                        Didi Kirsten Tatlow/The New York Times                    《建丰二年——新中国乌有史》中文版上月在香港出版。该书尚未翻译...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151108/cc08neruda/" target="nyt-mirror">诗人聂鲁达之死，四十年谜团仍未解（英文）</a>
 </h2>
@@ -134,7 +134,7 @@
 </h2>
 <p>火星曾经也有和地球差不多的大气层，包围着一个温暖湿润的星球。但太阳风暴喷射的粒子不断冲击，让火星大气越来越稀薄。（中文网欢迎读者试译本文。）摘要：火星曾经也有和地球差不多的大气层，包围着一个温暖湿润的星球。火星大气为什么快速流失？NASA科学家最新研究揭示答案：是太阳风暴喷射的粒子不断冲击，让火星大气越来越稀薄。The air on Mars — what there is of it — is leaking away, about half a pound a second sputtering into space, scientists announced on Thursday.Th...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151106/c06london/" target="nyt-mirror">移民限制让英国人民吃不上咖喱菜</a>
 </h2>

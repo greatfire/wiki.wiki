@@ -51,7 +51,7 @@
 </h2>
 <p>即使在“习马会”之后，两岸关系的最终明确仍然是很久的将来的事，在短期内谈论统一或是独立都没有现实意义。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_myanmar_election" target="bbc-mirror">缅甸即将举行25年以来首次有竞争的大选</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>印度总理穆迪结束对印控克什米尔的访问后，一名示威者在与政府部队发生冲突中被打死。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_russia_plane_crash_uk_egypt" target="bbc-mirror">英国航班曾在西奈上空遭遇过“导弹”事故</a>
 </h2>
