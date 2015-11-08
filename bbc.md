@@ -39,13 +39,13 @@
 </h2>
 <p>朝中社报道，今年94岁的朝鲜人民军元帅李乙雪因癌症去世，朝鲜将为其举行国葬，金正恩出任治丧委员会委员长。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_myanmar_election_vote_ended" target="bbc-mirror">缅甸标志性大选落下帷幕</a>
 </h2>
 <p>在超过十个小时的投票后，全国共有至少4万个投票站点的票仓陆续关闭，计票工作将在晚些时候开始。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151108_lennon_guita_auction" target="bbc-mirror">传奇歌星列侬吉他拍卖出天价</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>“穿越66年的时空伸手相握”的“习马会”周六（7日）在新加坡落幕，中国官媒高度评价此次会晤巩固九二共识，为两岸关系的未来定调，为台湾未来领导人设下两岸交流准则。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_myanmar_election" target="bbc-mirror">缅甸大选：25年来首次公开选举开始投票</a>
 </h2>
