@@ -29,7 +29,7 @@
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1sW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：马习会后，台湾更好还是更糟？</a>
 </h2>
@@ -376,7 +376,7 @@ rechts
 以国际形式来说，"一中架构"通过马习会等于已经"国际化"了，两岸和解的讯息举世皆知。两岸和解的印象一旦造成，未来中华民国在国际上再要强调中国对台湾经济威胁或武力威胁，或要求买武器，可能会遭到质疑。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1UV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习马会：“两岸不再处于冲突对立”</a>
 </h2>

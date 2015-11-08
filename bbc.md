@@ -93,7 +93,7 @@
 </h2>
 <p>在数十年的军政府统治之后，缅甸25年来第一次公开竞争的大选在周日（11月8日）开始投票。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151108_xi_ma_meeting_analysis" target="bbc-mirror">分析：“习马会”之下的两岸现实</a>
 </h2>
