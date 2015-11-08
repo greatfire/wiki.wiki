@@ -62,7 +62,7 @@
 </h2>
 <p>习近平与马英九会面时佩戴了什么颜色的领带？握手时谁先伸手？双方各自发表了什么言论？晚餐如何付账？这里带您回顾“习马会”中几个不容错过的细节。                Left, pool photo by Dan Kitwood; right, Lam Yik Fei for The New York Times                中国国家主席习近平和台湾总统马英九将于周六会面。                中国国家主席习近平和台湾总统马英九周六在新加坡举行历史性会谈，这是两岸领导人自1949年以来的首次会面。“习马会”究竟谈些什么？谁来参加？双方会互赠什么礼物？晚餐后如何...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151107/cc07speech/" target="nyt-mirror">“习马会”习近平致辞全文</a>
 </h2>
