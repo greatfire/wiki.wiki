@@ -21,7 +21,7 @@
 </h2>
 <p>从一中各表、国共共识，从历史上到对总统候选人蔡英文的可能影响，“习马会”是台湾网络、报纸、电视继续关注的焦点。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/11/151108_ana_myanmar_election" target="bbc-mirror">观察：缅甸选举只是国家转型的第一步</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>即使在“习马会”之后，两岸关系的最终明确仍然是很久的将来的事，在短期内谈论统一或是独立都没有现实意义。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_myanmar_election" target="bbc-mirror">缅甸即将举行25年以来首次有竞争的大选</a>
 </h2>
