@@ -33,7 +33,7 @@
 </h2>
 <p>莫斯科8日表示，过去24小时内已经从埃及接回11，000名俄国游客。同天圣彼得堡在大教堂举行仪式，追悼罹难者。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151108_china_taiwan_press_reaction" target="bbc-mirror">台湾舆论广泛评论“习马会”</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>在历史性的“习马会”之后，美国国务院和欧盟代表官员均对会面发表的正面评价。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_myanmar_election_ink" target="bbc-mirror">缅甸大选：选民手指上的“选举油墨”</a>
 </h2>
