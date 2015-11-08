@@ -33,7 +33,7 @@
 </h2>
 <p>你是否比弟弟妹妹聪明？哥哥姐姐是否又在聪明程度上高你一筹？这是社会中很多人都想知道的。科学家发现了其中的一些奥秘。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151108_uk_eu_reform" target="bbc-mirror">英外相：欧盟若冷对改革 英将考虑离欧</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>莫斯科8日表示，过去24小时内已经从埃及接回11，000名俄国游客。同天圣彼得堡在大教堂举行仪式，追悼罹难者。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151108_china_taiwan_press_reaction" target="bbc-mirror">台湾舆论广泛评论“习马会”</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>披头士歌星、传奇人物约翰·列侬生前使用的吉他11月8日在加利福尼亚拍卖，以240美元（140万英镑）成交。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_california_light" target="bbc-mirror">美国加州夜空惊现亮光引起惊慌</a>
 </h2>
 <p>美国加州周六深夜有亮光惊人，警方接到报告称看见“火光”、“彗星”甚至“核炸弹”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_gal_myanmar_election" target="bbc-mirror">图辑：2015年缅甸大选投票</a>
 </h2>
