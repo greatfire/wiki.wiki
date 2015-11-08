@@ -27,13 +27,13 @@
 </h2>
 <p>英国外相哈蒙德表示，如果欧盟其他成员国对于英国提出的改革建议采取“冷淡”的态度，英国将对是否继续留在欧盟内进行“重新思考”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151108_uk_eu_reform" target="bbc-mirror">英外相：欧盟若冷对改革 英将考虑脱欧</a>
 </h2>
 <p>英国外相哈蒙德表示，如果欧盟其他成员国对于英国提出的改革建议采取“冷淡”的态度，英国将对是否继续留在欧盟内进行“重新思考”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151108_uk_remembrance" target="bbc-mirror">图辑：英国举行仪式 纪念阵亡将士</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>中国进口连续12个月下跌，10月跌幅将近19%。引发对中国经济走势的进一步担忧。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_apple_lawsuit" target="bbc-mirror">苹果公司员工集体诉讼“搜袋案”败诉</a>
 </h2>
