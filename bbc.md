@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_myanmar_election_ink" target="bbc-mirror">缅甸大选：选民手指上的“选举油墨”</a>
+</h2>
+<p>每个选民在离开票站被要求将小指浸入油墨的做法在成熟的民主国家中并不多见，但在缅甸，这却能够在争议时刻起到重要的作用。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151108_xi_ma_summit_china_press" target="bbc-mirror">中国官媒：“习马会”为未来两岸关系定调</a>
 </h2>
 <p>“穿越66年的时空伸手相握”的“习马会”周六（7日）在新加坡落幕，中国官媒高度评价此次会晤巩固九二共识，为两岸关系的未来定调，为台湾未来领导人设下两岸交流准则。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>即使在“习马会”之后，两岸关系的最终明确仍然是很久的将来的事，在短期内谈论统一或是独立都没有现实意义。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_myanmar_election" target="bbc-mirror">缅甸即将举行25年以来首次有竞争的大选</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_obama_keystone_death" target="bbc-mirror">争议七年加美输油管道项目被判“死刑”</a>
 </h2>
 <p>美国总统奥巴马以国家利益和环保意义为由彻底封死修建美加输油管道的项目。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_singapore_xi-ma-meeting_zhang_zhijun" target="bbc-mirror">“习马会”：大陆国台办主任张志军记者会</a>
-</h2>
-<p>"习马会"大陆方面领导人与台湾方面领导人记者会下午16时过后举行。张志军表示，双方都认为，这次会面对两岸关系长远发展都重要意义。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
