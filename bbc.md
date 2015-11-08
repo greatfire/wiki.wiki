@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_russian_egypt_tourists_memorial" target="bbc-mirror">空难：俄国接回逾万游客圣彼得堡追悼逝者</a>
+</h2>
+<p>莫斯科8日表示，过去24小时内已经从埃及接回11，000名俄国游客。同天圣彼得堡在大教堂举行仪式，追悼罹难者。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151108_china_taiwan_press_reaction" target="bbc-mirror">台湾舆论广泛评论“习马会”</a>
 </h2>
 <p>从一中各表、国共共识，从历史上到对总统候选人蔡英文的可能影响，“习马会”是台湾网络、报纸、电视继续关注的焦点。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_myanmar_election_vincent" target="bbc-mirror">大选临近 缅甸总统称会“尊重大选结果”</a>
 </h2>
 <p>缅甸大选前夕，总统吴登盛回应外界的疑虑称，无论哪个党派最终胜出，他的政府会尊重周日（11月8日）的大选结果。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_taiwan_china_meeting_japan" target="bbc-mirror">日媒报道和分析“习马会”各自谋略</a>
-</h2>
-<p>马英九习近平上演两岸领袖“峰会”大戏，日媒分析“习马会”的各自谋略。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
