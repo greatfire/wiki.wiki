@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_nkorea_general_death" target="bbc-mirror">朝鲜元帅李乙雪病逝 曾参加东北抗日联军</a>
+</h2>
+<p>朝中社报道，今年94岁的朝鲜人民军元帅李乙雪因癌症去世，朝鲜将为其举行国葬，金正恩出任治丧委员会委员长。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_myanmar_election_vote_ended" target="bbc-mirror">缅甸标志性大选落下帷幕</a>
+</h2>
+<p>在超过十个小时的投票后，全国共有至少4万个投票站点的票仓陆续关闭，计票工作将在晚些时候开始。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151108_lennon_guita_auction" target="bbc-mirror">传奇歌星列侬吉他拍卖出天价</a>
+</h2>
+<p>披头士歌星、传奇人物约翰·列侬生前使用的吉他11月8日在加利福尼亚拍卖，以240美元（140万英镑）成交。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_california_light" target="bbc-mirror">美国加州夜空惊现亮光引起惊慌</a>
 </h2>
 <p>美国加州周六深夜有亮光惊人，警方接到报告称看见“火光”、“彗星”甚至“核炸弹”。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_xi_ma_analysis" target="bbc-mirror">新马台学者专家点评“习马会”</a>
 </h2>
 <p>“习马会”结束。台湾，新加坡和马来西亚资深学者谈对这一历史性会晤的看法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_us_police_murder_boy" target="bbc-mirror">美国法警枪杀男童被谋杀起诉</a>
-</h2>
-<p>两名美国路易斯安纳州法警在驾车追逐后开枪射击打死六岁男童遭到起诉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_china_taiwan_meeting_protest" target="bbc-mirror">台湾民众游行示威抗议马习会</a>
-</h2>
-<p>在全球媒体聚焦马英九与习近平新加坡会晤同时，台湾有民众游行示威以示抗议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_xi_ma_meeting_updated" target="bbc-mirror">习马会结束 国台办强调“九二共识”</a>
-</h2>
-<p>“习马会”结束。大陆国台办主任张志军在会后记者会上多次强调“九二共识”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
