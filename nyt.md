@@ -62,7 +62,7 @@
 </h2>
 <p>                Left, pool photo by Dan Kitwood; right, Lam Yik Fei for The New York Times                中国国家主席习近平和台湾总统马英九将于周六会面。                据中国中央电视台报道，习近平在“习马会”前发表致辞。致辞全文如下：尊敬的马英九先生，各位朋友，大家下午好：　　今天，是一个非常特别的日子，两岸领导人见面，翻开了两岸关系历史性的一页，历史将会记住今天。　　曾几何时，台海阴云密布，两岸军事对峙，同胞隔海相望，亲人音讯断绝，给无数家庭留下了刻骨铭心的伤痛，甚至是...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151107/cc07meeting/" target="nyt-mirror">历史性的画面：习近平与马英九会面握手</a>
 </h2>
