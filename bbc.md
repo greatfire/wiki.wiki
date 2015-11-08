@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_myanmar_election" target="bbc-mirror">缅甸大选：25年来首次公开选举开始投票</a>
+</h2>
+<p>在数十年的军政府统治之后，缅甸25年来第一次公开竞争的大选在周日（11月8日）开始投票。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151108_xi_ma_meeting_analysis" target="bbc-mirror">分析：“习马会”之下的两岸现实</a>
+</h2>
+<p>即使在“习马会”之后，两岸关系的最终明确仍然是很久的将来的事，在短期内谈论统一或是独立都没有现实意义。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_myanmar_election" target="bbc-mirror">缅甸即将举行25年以来首次有竞争的大选</a>
 </h2>
 <p>缅甸在经历数十年军管统治后，即将举行25年以来首次公开竞争的大选。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_xi_ma_meeting_speech" target="bbc-mirror">“习马会”：习近平讲话全文</a>
 </h2>
 <p>两岸领导人历史性会面“习马会”正于新加坡召开，在七人对七人的一小时闭门会议开始前，中国国家主席习近平与台湾总统马英九分别发表五分钟谈话。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_ma_ying-jeou_statement" target="bbc-mirror">“习马会”：马英九讲话全文</a>
-</h2>
-<p>两岸领导人在中国内战结束数十年后首次会面，台湾总统马英九在会面的讲话中称此次“伸手相握”是“穿越66年的时空”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_china_taiwan_xi_ma_meeting" target="bbc-mirror">“习马会”：两岸领导人66年后首次会面</a>
-</h2>
-<p>周六（11月7日）下午3时，中国国家主席习近平与台湾总统马英九在新加坡举行历史性会谈。在香格里拉酒店现场，习近平和马英九在记者镜头前握手长达两分钟。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
