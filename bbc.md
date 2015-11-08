@@ -21,7 +21,7 @@
 </h2>
 <p>美国加州周六深夜有亮光惊人，警方接到报告称看见“火光”、“彗星”甚至“核炸弹”。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_gal_myanmar_election" target="bbc-mirror">图辑：2015年缅甸大选投票</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>每个选民在离开票站被要求将小指浸入油墨的做法在成熟的民主国家中并不多见，但在缅甸，这却能够在争议时刻起到重要的作用。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151108_xi_ma_summit_china_press" target="bbc-mirror">中国官媒：“习马会”为未来两岸关系定调</a>
 </h2>
