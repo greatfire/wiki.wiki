@@ -20,6 +20,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://freeweibo.com/weibo/3906829928956702" target="freeweibo-mirror">哪怕被打成阿奇那，塞思黑，我毕竟是爱新觉罗的子孙//@The…</a>
+</h2>
+<p>哪怕被打成阿奇那，塞思黑，我毕竟是爱新觉罗的子孙//@Thefourthwave: //@简直: 大家在使用一个名词时要注意对一下表。所以这位老同志看似表忠心实则要股份。//@徐幸起:[晕] //@宁清平律师: 江山是天下人的江山，怎么属于某些人的了？<br><br>RE: 高岗儿子高燕生自称”骨子里流着红色的血“，虽未入党但永远都是党员，对党有“砸断了骨头连着筋的感情“，并说：13亿国民脚下的土地是他父辈”用头颅鲜血赢来“的。这意思是告诉我们：他和薄习一样，是天然的、永远的房东，而我们不过是一群临时租客。不知你听后什么感觉，反正我觉得有点恐怖。<br><img src="http://ww2.sinaimg.cn/large/005Wujregw1exr7kyh26vj30go0bumz7.jpg"></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3906746218983797" target="freeweibo-mirror">SPAM 转一下吧，多年以前看过雪村的《成都今夜将我遗弃》，…</a>
 </h2>
 <p>SPAM 转一下吧，多年以前看过雪村的《成都今夜将我遗弃》，《天堂向左，深圳向右》，最让我印象深刻的是《原谅我红尘颠倒》，文笔老练，情真意切，大俗大雅。后来有一同事和他共事过，以前好像是做过化妆品行业，特能喷。 //@LifeTime:</p>
@@ -30,7 +36,7 @@
 </h2>
 <p>SPAM 香港割让了，所以才有回归。两岸是分裂了，只能统一，不存在谁回归谁。//@郑维:回复@忒么贱兮兮:你乐观了//@忒么贱兮兮:今晚看了 海峡两岸纪事 只希望我有生之年 能看到台湾回归 几代领导人的努力 几代人的一生的遗憾 看完真觉得有些心酸<br><br>RE: 看完#习马会# 蔡英文如是说：<br><img src="http://ww2.sinaimg.cn/large/6d0b6b33gw1exsqucqn3hj20oz18gakd.jpg"></p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3906701662855579" target="freeweibo-mirror">SPAM  //@沪港小生:[围观]</a>
 </h2>
@@ -84,13 +90,13 @@
 </h2>
 <p>SPAM 我忘了…… //@盘子微谈:[哈哈]//@顾峰: [哈哈] //@迟夙生律师: //@陶赟-法国:[哈哈] //@黔山鹰:基本上是这个样子！<br><br>RE: 今晚满屏都是“多么伟大…”、“70年重现…”、“改写历史…”云云的矫情话，其实小崔想说的是70年前他们谈完以后就打起来了好么。[挖鼻][挖鼻][挖鼻]<br><img src="http://ww4.sinaimg.cn/large/9e2074a7gw1exspp5e2rfj20gr0bfaaw.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3906666443607639" target="freeweibo-mirror">SPAM 满满的正能量[good]</a>
 </h2>
 <p>SPAM 满满的正能量[good]<br><br>RE: 今晚满屏都是“多么伟大…”、“70年重现…”、“改写历史…”云云的矫情话，其实小崔想说的是70年前他们谈完以后就打起来了好么。[挖鼻][挖鼻][挖鼻]<br><img src="http://ww4.sinaimg.cn/large/9e2074a7gw1exspp5e2rfj20gr0bfaaw.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3906660249073189" target="freeweibo-mirror">看完#习马会# 蔡英文如是说：</a>
 </h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3906632167993412" target="freeweibo-mirror">SPAM  //@胡戈:现在的台湾人已经忘了CCP的厉害了，…</a>
 </h2>
 <p>SPAM  //@胡戈:现在的台湾人已经忘了CCP的厉害了，界这个机会让他们感受一下<br><br>RE: 分享图片<br><img src="http://ww1.sinaimg.cn/large/65cfb01djw1exslmi0p4xj20f00qowhg.jpg"></p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3906631919813981" target="freeweibo-mirror">SPAM 现在的台湾人已经忘了CCP的厉害了，界这个机会让他…</a>
-</h2>
-<p>SPAM 现在的台湾人已经忘了CCP的厉害了，界这个机会让他们感受一下<br><br>RE: 分享图片<br><img src="http://ww1.sinaimg.cn/large/65cfb01djw1exslmi0p4xj20f00qowhg.jpg"></p>
 <p>
 	<small> ============== 1天前</small>
 </p>

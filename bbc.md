@@ -21,13 +21,13 @@
 </h2>
 <p>缅甸在经历数十年军管统治后，即将举行25年以来首次公开竞争的大选。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_kashmir_clash" target="bbc-mirror">穆迪访问克什米尔后当地爆发抗议冲突</a>
 </h2>
 <p>印度总理穆迪结束对印控克什米尔的访问后，一名示威者在与政府部队发生冲突中被打死。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151107_russia_plane_crash_uk_egypt" target="bbc-mirror">英国航班曾在西奈上空遭遇过“导弹”事故</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>台湾舆论马习会前讨论“黑箱作业”、历史融冰”，会后聚焦“九二共识”、“一中各表”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151107_xi_ma_analysis" target="bbc-mirror">新马台学者专家点评“习马会”</a>
 </h2>
