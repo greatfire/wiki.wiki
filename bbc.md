@@ -33,7 +33,7 @@
 </h2>
 <p>美国一直在两岸关系和亚太区域中扮演重要角色。当两岸关系产生突破式进展时，美国的对台政策是否也会相应出现一些调整？BBC中文网就此问题以邮件形式专访在美国华盛顿的两岸问题专家葛来仪。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_shenyang_air_pollution" target="bbc-mirror">沈阳遭最重雾霾 严重污染天气将持续三天</a>
 </h2>
