@@ -33,7 +33,7 @@
 </h2>
 <p>尽管在25年来缅甸首次举行的公开竞争的大选中有四分之一的议席留给了军方，但反对党全国民主联盟有希望赢得争夺议席中超过三分之二的议席。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_tibet_anti_graft_religion" target="bbc-mirror">中共在西藏反腐还包括反对信仰宗教</a>
 </h2>
@@ -129,13 +129,13 @@
 </h2>
 <p>据新华网周一（9号）消息，中国东北老工业基地辽宁省遇重污染。其中，省会沈阳市的空气质量为极重污染，遭最重雾霾。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_shenyang_air_pollution" target="bbc-mirror">中国东北雾霾严重 沈阳PM2.5曾破千</a>
 </h2>
 <p>据新华网周一（9号）消息，中国东北老工业基地辽宁省遇重污染。其中，省会沈阳市的空气质量为极重污染，遭最重雾霾。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
