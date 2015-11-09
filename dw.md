@@ -108,7 +108,7 @@
 <strong><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></strong></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1qC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸25年来首次大选 观察员担心舞弊现象</a>
 </h2>
@@ -975,7 +975,7 @@ rechts
 在双方记者会结束后，两岸领导人共进晚餐，马英九特别从台湾带去最爱的马祖老酒与金门高粱，在晚宴上请习近平等人品尝，另外也准备了''台湾蓝鹊''的手工瓷器送给习近平。晚餐结束后，马英九随即搭专机返台，预定于午夜返抵台湾。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1UV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习马会：”两岸不再处于冲突对立“</a>
 </h2>
