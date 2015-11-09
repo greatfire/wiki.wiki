@@ -42,7 +42,7 @@
 </h2>
 <p>我分享了@背后一束光 的文章 http://t.cn/RUNJHW3[赞]</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3907081758985093" target="freeweibo-mirror">//@迷与悟-AwB:民族和解，总比对抗好。自由民主宪政已较…</a>
 </h2>
