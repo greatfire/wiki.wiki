@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_shenyang_air_pollution" target="bbc-mirror">中国东北雾霾严重 沈阳PM2.5曾破千</a>
+</h2>
+<p>据新华网周一（9号）消息，中国东北老工业基地辽宁省遇重污染。其中，省会沈阳市的空气质量为极重污染，遭最重雾霾。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_nepal_footballers" target="bbc-mirror">尼泊尔多名球员踢假球被控“叛国罪”</a>
 </h2>
 <p>尼泊尔警方表示，包括前国家队队长和守门员在内的5名球员因为在2011年世界杯预选赛中踢假球而被指控犯有“叛国罪”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_myanmar_election_vote_ended" target="bbc-mirror">缅甸标志性大选落下帷幕</a>
 </h2>
 <p>在超过十个小时的投票后，全国共有至少4万个投票站点的票仓陆续关闭，计票工作将在晚些时候开始。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151108_lennon_guita_auction" target="bbc-mirror">传奇歌星列侬吉他拍卖出天价</a>
-</h2>
-<p>披头士歌星、传奇人物约翰·列侬生前使用的吉他11月8日在加利福尼亚拍卖，以240美元（140万英镑）成交。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
