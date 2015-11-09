@@ -57,7 +57,7 @@
 </h2>
 <p>美国密西西比州一家餐馆的停车场，突然发出一声巨响，灯光也熄灭，地面断裂，当即“吞噬了”几十辆停在那里的汽车。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151109_wada_report_russia" target="bbc-mirror">反运动禁药机构强烈指责俄国</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>西藏党委书记周一表示，中共在西藏地区的反腐内容还包括那些暗地里信仰宗教而且试图去朝拜达赖喇嘛的官员。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151109_fooc_guatemala_new_leader" target="bbc-mirror">记者来鸿：不贪不偷还会搞笑的新总统</a>
 </h2>
