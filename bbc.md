@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_us_policy_to_taiwan" target="bbc-mirror">葛来仪：“马习会”后美对台政策无需改变</a>
+</h2>
+<p>美国一直在两岸关系和亚太区域中扮演重要角色。当两岸关系产生突破式进展时，美国的对台政策是否也会相应出现一些调整？BBC中文网就此问题以邮件形式专访在美国华盛顿的两岸问题专家葛来仪。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_shenyang_air_pollution" target="bbc-mirror">沈阳遭最重雾霾 严重污染天气将持续三天</a>
 </h2>
 <p>据新华网周一（9号）消息，中国东北老工业基地辽宁省遇重污染。其中，省会沈阳市的空气质量为极重污染，遭最重雾霾。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_russian_plane_crash_egypt" target="bbc-mirror">俄客机空难：埃及指谈失事原因言之过早</a>
 </h2>
 <p>调查俄罗斯客机坠机的国际调查委员会主席穆卡德姆表示，现在谈失事原因言之过早。他说调查还在推演所有可能的情境。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_europe_usa_xi_ma_meeting" target="bbc-mirror">美欧均表示欢迎两岸领导人举行会晤</a>
-</h2>
-<p>在历史性的“习马会”之后，美国国务院和欧盟代表官员均对会面发表的正面评价。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
