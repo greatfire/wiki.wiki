@@ -33,7 +33,7 @@
 </h2>
 <p>危地马拉高层被曝腐败之严重程度几乎荒唐到可笑。当总统，俨然成了笑星的理想职位。但是，当好总统，仅靠会搞笑够吗？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_nepal_football_treason" target="bbc-mirror">尼泊尔足球选手世界杯涉嫌作假被控叛国</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>BBC中文网记者子川请圣彼得堡国立大学教授分析中俄经贸关系发展前景。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_xi_ma_close_door_meeting" target="bbc-mirror">台公布 “习马会”闭门会议马英九发言内容</a>
 </h2>
