@@ -81,7 +81,7 @@
 </h2>
 <p>国民党公布说，该党主席朱立伦将在周二（10日）前往美国访问，行程只有“4.5日”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151109_press_review" target="bbc-mirror">英媒：“习马会”彰显美国与民进党之间分歧</a>
 </h2>
