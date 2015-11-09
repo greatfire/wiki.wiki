@@ -31,7 +31,7 @@
 
 </p>
 <p>
-	<small> ============== 7分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H22h?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">昂山素季政党预计将获压倒性胜利</a>
 </h2>
@@ -100,7 +100,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H2CS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">西藏党委书记：一手抓反分裂、一手抓反腐</a>
 </h2>
