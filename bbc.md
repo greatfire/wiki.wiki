@@ -57,19 +57,19 @@
 </h2>
 <p>据新华网周一（9号）消息，中国东北老工业基地辽宁省遇重污染。其中，省会沈阳市的空气质量为极重污染，遭最重雾霾。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_shenyang_air_pollution" target="bbc-mirror">中国东北雾霾严重 沈阳PM2.5曾破千</a>
 </h2>
 <p>据新华网周一（9号）消息，中国东北老工业基地辽宁省遇重污染。其中，省会沈阳市的空气质量为极重污染，遭最重雾霾。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_nepal_footballers" target="bbc-mirror">尼泊尔多名球员踢假球被控“叛国罪”</a>
 </h2>
 <p>尼泊尔警方表示，包括前国家队队长和守门员在内的5名球员因为在2011年世界杯预选赛中踢假球而被指控犯有“叛国罪”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_myanmar_election_vote" target="bbc-mirror">缅甸大选：民众正在等待开票结果</a>
 </h2>
