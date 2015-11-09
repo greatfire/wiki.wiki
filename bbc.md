@@ -87,7 +87,7 @@
 </h2>
 <p>日本内阁官房长官菅义伟就中国国家主席习近平与台湾总统马英九举行的会谈评论说：“我们一边期待中台间的动向有利地区和平与安定，一边希望充分注视今后（中台形势）的推移”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_cr_xi-ma_meeting_what_change" target="bbc-mirror">点评中国：习马会究竟改变了什么？</a>
 </h2>
