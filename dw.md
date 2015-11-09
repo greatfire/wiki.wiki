@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H2Kv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“欧盟有分崩离析的危险”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）卢森堡目前是欧盟轮值主席国。在接受德新社采访时，卢森堡外交大臣阿塞尔博恩（Jean Asselborn）把欧洲的未来描绘得颇为惊心动魄："欧盟有可能分崩离析。这可能以很快的速度发生，如果闭关锁国取代了团结互助成为对内对外的准则的话。"同时他还警告指出，申根协定也将名存实亡。自该协议1985年签署以来，已有26个欧洲国家取消了边境检查，互相开放边界。</p>
+<p>
+阿塞尔博恩表示，德国和大多数欧盟国家意识到，日内瓦难民公约仍然有效。但欧盟内也有一些国家，看来还没有真正理解欧盟的共同价值--这不仅仅是有形的物质价值。</p>
+<p>
+阿塞尔博恩还对一些欧洲政治家缺乏人本关怀的精神感到担忧:"错误的民族主义可能挑起一场真正的战争。"他说，一些党派和政治家有意拿移民议题大做文章，为的是煽动紧张和恐惧。</p>
+<p>
+欧盟在对待难民问题上遇到的困难之大，体现在那些已经入境欧盟的难民的分配安置进程极其迟缓。本周一，欧盟国家内政部长在布鲁塞尔召开的特别会议也将再次讨论这一问题，其他议题还包括如何落实此前协商通过的部分决议。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18836897/18836293" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18836293_401,00.jpg" alt="Deutschland Erstregistrierungsstelle in Passau" title="德国帕绍（Passau）的难民收容中心"></a>
+<p>德国帕绍（Passau）的难民收容中心</p>
+</div> <p>
+<b>财政资助换接纳难民</b></p>
+<p>
+要在欧盟范围内重新安置的16万难民中，仅有130多人已被相关国家接受。而瑞典等迄今为止较为开放地接纳难民的国家如今已经力不从心，呼吁其他国家协助减轻负担。为了提高那些抵制难民的国家的积极性，欧盟议会议长舒尔茨（Martin Schulz）在接受德国电视一台（ARD）采访时建议，为这些国家提供财政和人员的支持，他希望其中一些能够自愿出一臂之力。</p>
+<p>
+在欧盟内政部长会议上，还将谈及欧盟对非洲和叙利亚的援助基金及人道援助。此前，欧盟国家已表示今后将为此提供数十亿欧元的资金，但最终落实的承诺远远落后于这个数字。会议另一个议题是与土耳其在难民问题上的合作。</p>
+<p>
+<b>难民人数再增</b></p>
+<p>
+与此同时，涌入欧洲的难民数量又有增长之势。原因之一是希腊海上轮渡罢工结束。因此，沿巴尔干路线各国要为迎接更多难民做好准备。在雅典港口比雷埃乌斯，仅周日就有1万多难民踏上欧洲土地。他们将在接下来几天继续跋涉。另据希腊媒体报道，由于近日天气较好，每天有大量橡皮艇从土耳其出发，前往希腊爱琴海诸岛。</p>
+
+</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H2L4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国前总理施密特健康状况恶化</a>
 </h2>
 <p>
@@ -31,7 +64,7 @@
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H22h?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">昂山素季政党预计将获压倒性胜利</a>
 </h2>
@@ -163,7 +196,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H22h?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">昂山素季政党称赢得逾70%席位</a>
 </h2>
@@ -852,112 +885,6 @@ rechts
 <p>
 周日凌晨，马英九搭乘专机返抵台湾桃园机场。据台湾中央社报道，走下飞机的马英九“精神奕奕，满脸笑容，开心地挥手”。而在机场外围，既有支持马英九的人士前来迎接，也有台联青年军等团体前来抗议。警方则事先部署了警力，将两派人马予以有效分隔，因此未发生严重冲突。</p>
 </div>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H1kg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">全球媒体关注“马习会”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）<b>美国《芝加哥论坛报》</b>刊发评论指出，两岸的政治局势错综复杂。"两个月后就是台湾总统大选，即将卸任的马英九正在考虑其历史地位。而习近平可能想要暗示台湾民众：想要增进海峡两岸的纽带，就应该支持国民党而非民进党。只要现状不被打破，这样的动机固然不错。对于台海两岸而言，对双方都有利的模式就是商贸以及对台湾状态的各自不同表述。在'马习会'之后，北京、国民党、民进党三方都应该小心地去保持平衡。……不论台湾大选结果如何，让大多数台湾人保持原有的生活方式符合台海双方的利益。而避免在选前及选后激化、炒作言论，也同样是两岸的利益所在。……如果蔡英文赢了，她和习近平应该利用赴任前的四个月时间来深化私人对话的途径，并且小声地表述各自的分歧。而习近平则应该在新加坡留出今后正式会晤的可能性。一旦有了开放、持续的接触，蔡英文就有理由坚持其温和的立场，从而压制住民进党内的台独力量，并继续稳步推进台海经济自由化、巩固两岸关系。"</p>
-<p>
-<b>英国《金融时报》</b>的评论指出，习近平和马英九的会晤来得太迟了，"而且可能选错了对象。如果早一点举行的话，兴许还能增加台湾民众对中共的信任。而现在的会晤，看起来就像是北京在试图对即将举行的台湾大选施加影响力。这场会晤开创了先河，但是如果北京方面拒绝和马英九的继任者继续当前的政策，那这层意义则会被削弱。要是民进党真的赢得了大选，习近平不太可能会和蔡英文会晤。" </p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18834650/18833696" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18833696_404,00.jpg" alt="Taiwan Singapur Treffen Ma Ying-jeou und Xi Jinping" title="习近平可能想要影响岛内选情。"></a>
-<p>习近平可能想要影响岛内选情。</p>
-</div> <p>
-<b>俄罗斯《生意人报》</b>则明确指出，习近平想要为国民党的选战助一臂之力。"但是那些看中'一中'原则的台湾人正在逐渐退出历史舞台。习近平担心，如果他不抓住和马英九会面的时机，今后他就很难有机会和台湾政界人士进行会晤；这也意味着中国在两岸关系上投入的数以亿计的资金以及多年的努力都将打了水漂。"</p>
-<p>
-<b>印尼《雅加达邮报》</b>则将"马习会"与南海领土争端联系起来。"习近平是一个敢于冒险的领导人，其自信与日俱增，这一特点已经在中国的外交策略中有所体现。'马习会'是最新的一个例子，说明在重大政治决策中，习近平正努力发挥其个人的影响力。以东盟国家为主的中国之邻国现在密切注意习近平对台湾的态度。从中也许可以得知，他会如何对待那些同样对南海有领土主张的国家。" </p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18834650/18515054" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18515054_404,00.jpg" alt="Dr. Tsai Ing-wen" title="民进党的蔡英文有望赢得明年1月的大选。"></a>
-<p>民进党的蔡英文有望赢得明年1月的大选。</p>
-</div> <p>
-<b>中国《环球时报》</b>认为，此次会晤的最大亮点是双方领导人共同强调了坚持九二共识。"如果两个多月后台湾发生政党轮替，这将同时意味着'九二共识'这一两岸共同政治基础遭到破坏的风险。一旦台新政权冷落'九二共识'，两岸关系势必倒退，它 的主题就有可能从加强和平合作朝着反对'台独'被迫发生转移。那种情况下两岸关系的面貌难免与今天不同，一些积极的动向大概也会冻结甚至逆转。……因此台湾民众应当去向蔡英文和民进党要未来的和平保障，要台湾在国际上开展活动的大环境。民进党尚未将'台独'从党纲中去除，而这一主张在中国大陆崛起时代失去了任何兑现的可能性，它的唯一作用就是给台湾未来埋了一颗定时炸弹。台湾民众应当迫使蔡英文公开宣示民进党承认'九二共识'。" </p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E7%BB%B4%E6%8C%81%E7%8E%B0%E7%8A%B6/a-18834354" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：维持现状</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周末的德语媒体，纷纷将目光投向了新加坡，关注了在那里举行的“马习会”。 (07.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E7%BB%8F%E6%B5%8E%E4%B8%8E%E6%94%BF%E6%B2%BB%E7%9A%84%E7%AE%97%E8%AE%A1/a-18830805" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：经济与政治的算计</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周四的德语媒体，纷纷将目光投向了即将在新加坡举行的两岸领导人会晤，指出“马习会”是国共内战结束60多年来的最高级别会谈。 (05.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E4%B8%80%E5%9C%BA%E4%B8%8D%E8%83%BD%E7%A7%B0%E4%BD%9C%E5%B3%B0%E4%BC%9A%E7%9A%84%E8%A7%81%E9%9D%A2/a-18834643" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：一场不能称作“峰会”的见面</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾海峡仍然被列为世界最危险的潜在危机地区，然而台海两岸的最高领导人却已经进行了第一次面对面接触。德国之声评论员冯海音认为，这场会谈象征意义大于实质——但仍然至关重要。 (07.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E4%B9%A0%E5%85%88%E7%94%9F%E8%A7%81%E9%A9%AC%E5%85%88%E7%94%9F/a-18833477" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泽林视点：习先生见马先生</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周六，中国的国家主席将同台湾的总统握手，这是66年来的第一次。德国之声专栏作者泽林认为，北京方面的一项禁忌被打破，但也仅限于此。 (07.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%BC%9A%E9%80%81%E5%8F%B0%E6%B9%BE%E4%BB%80%E4%B9%88%E7%A4%BC/a-18829836" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：习近平会送台湾什么礼？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>“马习会”将对两岸未来作出承诺吗？时评人长平认为，马英九被要求严守程序，习近平却如独行大侠，这种不对等制度性决定了任何承诺都不可靠。 (05.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E5%8C%97%E4%BA%AC%E9%A2%86%E5%AF%BC%E4%BA%BA%E4%B8%8D%E5%86%8D%E7%9F%9C%E6%8C%81/a-18828658" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：“北京领导人不再矜持”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>马英九与习近平即将举行的会面引起国际媒体的广泛关注。德国墨卡托基金会中国问题研究中心（MERICS）的学者龙纳诚接受德国之声专访，提供第三方视角。 (04.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B9%A0%E9%A9%AC%E4%BC%9A%E6%98%AF%E5%8F%8C%E6%96%B9%E6%A3%8B%E7%9B%98%E4%B8%8A%E7%9A%84%E6%A3%8B%E5%AD%90/a-18825841" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访："习马会是双方棋盘上的棋子"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾总统马英九与中国国家主席习近平在新加坡的会面，将是海峡两岸最高领导人首次会晤。中国政治和历史学者章立凡就此接受了德国之声的专访。
-(04.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>台湾《自由时报》</b>刊发社论认为，"马习会"实际上是引台入瓮。"马习会的要害，未尽在于马'先生'或蔡'女士'，谁比较能让人民信赖，而是在于结构性的引台入瓮，马英九所图的也是让继任者就范。蔡英文不排除蔡习会，更应该告诉国人，她要争取与其他国家领导人会面，以避免她领导的台湾被卷入中国内部化危机。同理，国际社会尤其美日等国也应思考，万一台湾的政治出​​路只剩下两岸领导人会面，其他国家的领​​导人只图分享和平红利，任由一中框架宰制台湾，那么，不论政党如何轮替台湾皆属中国附庸的'新现状'一旦确立，和平的假面掀起来，台海恐将成为亚洲的不定时炸弹！"</p>
-<p>
-<b>台湾《联合报》</b>则呼吁蔡英文不要画地自限。"只要'马习会'能夯实两岸和平稳定发展的道路，即使蔡英文坐天，台湾何愁地动山摇。进一步言，只要绿营不刻意去挖掉两岸和平现状所系的政治基础，蔡英文还可以善用马习会所搭建的两岸高层对话平台，进行其两岸协商。连独派大老林浊水也认为，马习会撑出的两岸相对宽松空间，不论未来蔡习会不会，都使蔡英文面对比较缓和的两岸关系，这并非坏事。"</p>
-<p>
-<b>香港《南华早报》</b>社论认为，这次历史性会面应该成为先例。"这是毛泽东与国民党的蒋介石在战时的首都重庆会面之后，两岸领导人70年来首次会晤，其意义不容小觑。毛泽东与蒋介石的会面未有带来成果，反而导致历时3年的内战，及后内地与台湾分离。本周六的会晤料应有助推动两岸和平；此外，若明年国民党败于支持独立的民进党，'习马会'也可为日后开通两岸直接对话的渠道。……即使民进党的蔡英文成为下任台湾总统，也可以让两岸继续本着善意，维持高层接触。"</p>
-<p>
-<br>
-[摘编自其他媒体的内容，不代表德国之声的立场或观点]</p>
 </p>
 <p>
 	<small> ============== 2天前</small>

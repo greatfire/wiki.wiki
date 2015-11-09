@@ -21,7 +21,7 @@
 </h2>
 <p>据联合国科学家估计，大气中的二氧化碳、甲烷和一氧化二氮浓度目前达到了至少80万年来的最高点。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_internet_music_censorship_china" target="bbc-mirror">沉默是金：中国将加强管理网络音乐</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>台湾陆委会周一（9号）在立法院要求下公布了马英九与习近平在新加坡闭门会面的谈话内容，但其仅公布马的部份，习的讲话内容则不包括在内。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151109_uk_china_steel_dumping" target="bbc-mirror">英钢铁业者：政府应对中国倾销采取措施</a>
 </h2>
