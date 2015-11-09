@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151109_uk_steel_boss_death" target="bbc-mirror">公司濒临倒闭　英钢铁大亨儿子堕楼身亡</a>
+</h2>
+<p>英国一名钢铁大亨的儿子疑因公司濒临倒闭，从其位于伦敦的8层高寓所跃下身亡。警方初步认为事件没有可疑，但是仍然会继续调查。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151109_sport_german_football_resigns" target="bbc-mirror">世界杯贿选案发酵 德国足协主席辞职</a>
 </h2>
 <p>德国足协主席尼尔斯巴赫宣布辞职。据悉，他的下台很可能与2006世界杯主办权贿选案的丑闻有关。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_ana_xi_ma_meeting" target="bbc-mirror">观点：习马会“看上去很美”</a>
 </h2>
@@ -89,6 +95,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_myanmar_election_nld" target="bbc-mirror">缅甸大选部分点票结果 昂山素季党遥遥领先</a>
+</h2>
+<p>缅甸反对党全国民主联盟表示，他们对大选中赢得胜利充满信心。官方目前公布了54个议席的结果，全国民主联盟赢得48个议席。</p>
+<p>
+	<small> ============== 10小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_myanmar_election_nld" target="bbc-mirror">缅甸公布点票结果 昂山素季党遥遥领先</a>
 </h2>
 <p>在25年来缅甸首次举行的公开竞争的大选中有四分之一的议席留给了军方，但反对党全国民主联盟有希望赢得争夺议席中超过三分之二的议席。</p>
@@ -124,18 +136,6 @@
 <p>今天在电视看到习马会在新加坡握手一刻，两岸历史定位刹那间让我热泪盈诓。很感动！真希望我父亲能看到两岸领导人今天握手这一刻！</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151109_china_pollution" target="bbc-mirror">图辑：中国东北地区严重雾霾天气</a>
-</h2>
-<p>中国东北三省——辽宁、吉林和黑龙江都出现严重雾霾，空气极度污染，沈阳PM2.5曾破千。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_xi-ma_meeting_effect_twdpp" target="bbc-mirror">观点：“习马会”会成为民进党的“紧箍咒”吗？</a>
-</h2>
-<p>“习马会”毕竟是1949年以来两岸领导人的首次会面，对两岸关系，地区和平乃至全球局势影响将是深远的。这点无论谁恐怕都难以否认。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
