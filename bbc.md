@@ -51,7 +51,7 @@
 </h2>
 <p>“马习会”结束后，周一早上出刊的韩国各大报都予以大篇幅报道，除讨论两岸时局发展外，也对比韩朝关系进行讨论。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_nepal_football_treason" target="bbc-mirror">尼泊尔足球选手世界杯涉嫌作假被控叛国</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>英国钢铁业者呼吁英国政府官员在周一（9号）会晤欧盟经济与产业部长时，对中国钢铁倾销立即采取措施。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_us_policy_to_taiwan" target="bbc-mirror">葛来仪：“马习会”后美对台政策无需改变</a>
 </h2>
