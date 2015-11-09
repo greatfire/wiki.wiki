@@ -67,7 +67,7 @@
 
 </p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 12分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H2OF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国出口再创纪录</a>
 </h2>
@@ -86,7 +86,7 @@
 尽管如此，新兴国家市场的疲软仍是引起业界的担忧。德国外贸联合会主席博尔内尔说："考虑到（新兴国家经济停滞不前）有可能给世界经济带来的风险与隐患，我们也要保持警惕。从中长期来看，我们要做好准备应对世界经济景气放缓的局面。世界经济增长减缓势必对我们在全球的销售市场产生影响，特别是在金砖国家。"虽然目前欧元走低和能源价格低廉，但这些都无法持久性地刺激外贸增长。</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H2Kv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“欧盟有分崩离析的危险”</a>
 </h2>
@@ -367,7 +367,7 @@
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1xO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸议会大选计票 最大反对党表乐观</a>
 </h2>
