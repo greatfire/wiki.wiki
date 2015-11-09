@@ -51,7 +51,7 @@
 </h2>
 <p>文章说，习马会凸现了美国与台湾总统热门人选，民进党主席蔡英文之间的分歧。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_myanmar_election_nld" target="bbc-mirror">缅甸全国民主联盟称有信心赢得执政地位</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>习马会，习近平与马英九发表的讲话见诸媒体，人们看到两岸关系新思维了吗？人们看到两岸关系有质的进步了吗？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_xi_ma_meeting_japan_official" target="bbc-mirror">日本官方正式对“习马会”作出反应</a>
 </h2>
