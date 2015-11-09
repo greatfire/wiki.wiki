@@ -142,7 +142,7 @@ rechts
 2012年卸任的德国足协主席次旺齐格在当年申办世界杯时扮演的角色，以及对德国足协涉嫌2006年前后逃税256万多欧元一事该负有怎样的责任，正是法兰克福检察机关目前调查的内容。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H2R6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港媒看习马会：由此及彼 褒贬不一</a>
 </h2>
@@ -583,7 +583,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1xO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸议会大选计票 最大反对党表乐观</a>
 </h2>
