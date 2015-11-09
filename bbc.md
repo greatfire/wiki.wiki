@@ -21,7 +21,7 @@
 </h2>
 <p>据新华网周一（9号）消息，中国东北老工业基地辽宁省遇重污染。其中，省会沈阳市的空气质量为极重污染，遭最重雾霾。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_nepal_footballers" target="bbc-mirror">尼泊尔多名球员踢假球被控“叛国罪”</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>你是否比弟弟妹妹聪明？哥哥姐姐是否又在聪明程度上高你一筹？这是社会中很多人都想知道的。科学家发现了其中的一些奥秘。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151108_uk_eu_reform" target="bbc-mirror">英外相：欧盟若冷对改革 英将考虑离欧</a>
 </h2>
