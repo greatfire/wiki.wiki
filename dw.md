@@ -43,7 +43,7 @@
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H2Ud?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国足协主席辞职</a>
 </h2>
@@ -227,7 +227,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H2OF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国出口再创纪录</a>
 </h2>
@@ -279,7 +279,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H2L4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国前总理施密特健康状况恶化</a>
 </h2>
@@ -385,7 +385,7 @@ rechts
 今年初，西藏自治区纪委宣布，2014年，西藏15人严重违反政治纪律，被给予党纪政纪处分。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H28r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉莎罢工继续 "温顺"的抗议者</a>
 </h2>
@@ -494,7 +494,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H22h?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸大选：昂山素季暗示将取得胜利</a>
 </h2>
