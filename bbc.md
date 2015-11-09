@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_taiwan_9_kmt" target="bbc-mirror">国民党主席兼总统候选人朱立伦即将访美</a>
+</h2>
+<p>国民党公布说，该党主席朱立伦将在周二（10日）前往美国访问，行程只有“4.5日”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_myanmar_election_nld" target="bbc-mirror">缅甸全国民主联盟称有信心赢得执政地位</a>
 </h2>
 <p>尽管在25年来缅甸首次举行的公开竞争的大选中有四分之一的议席留给了军方，但反对党全国民主联盟有希望赢得争夺议席中超过三分之二的议席。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_tibet_anti_graft_religion" target="bbc-mirror">中共在西藏反腐还包括反对信仰宗教</a>
 </h2>
@@ -117,23 +123,17 @@
 </h2>
 <p>据新华网周一（9号）消息，中国东北老工业基地辽宁省遇重污染。其中，省会沈阳市的空气质量为极重污染，遭最重雾霾。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_shenyang_air_pollution" target="bbc-mirror">中国东北雾霾严重 沈阳PM2.5曾破千</a>
 </h2>
 <p>据新华网周一（9号）消息，中国东北老工业基地辽宁省遇重污染。其中，省会沈阳市的空气质量为极重污染，遭最重雾霾。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_nepal_footballers" target="bbc-mirror">尼泊尔多名球员踢假球被控“叛国罪”</a>
 </h2>
 <p>尼泊尔警方表示，包括前国家队队长和守门员在内的5名球员因为在2011年世界杯预选赛中踢假球而被指控犯有“叛国罪”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_myanmar_election_vote" target="bbc-mirror">缅甸大选：民众正在等待开票结果</a>
-</h2>
-<p>缅甸民众正在等待25年来第一次公开竞争的大选开票结果。投票在周日下午结束，目前计票工作还在进行中。一名政府官员表示，结果将在周一稍晚出炉。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

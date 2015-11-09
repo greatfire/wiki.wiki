@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.gufen163.com/">http://www.gufen163.com/</a></li>
-    <li><a href="http://guge.pro/">http://guge.pro/</a></li>
+<li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
+    <li><a href="http://hisbig.com/imghp">http://hisbig.com/imghp</a></li>
     <li><a href="http://www.fcczp.com/scholar/">http://www.fcczp.com/scholar/</a></li>
-    <li><a href="http://www.258369.cn/">http://www.258369.cn/</a></li>
     <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
+    <li><a href="http://www.gufen163.com/">http://www.gufen163.com/</a></li>
     </ul>
