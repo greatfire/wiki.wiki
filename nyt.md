@@ -38,7 +38,7 @@
 </h2>
 <p>美国精灵航空近日将七名乘客赶下飞机，引发争议。会有哪些原因导致空乘赶走他们的“上帝”？遇到类似情况，怎样处理并要求补偿？（中文网欢迎读者试译本文。）摘要：美国精灵航空近日将七名乘客赶下飞机，遭到对方在社交媒体上的公开指责。会有哪些原因会导致空乘赶走他们的“上帝”？遇到类似情况，乘客有办法可以进行处理和要求补偿？Seven passengers were removed from a Spirit Airlines flight on Monday before it left Los Angeles, bound for Dallas-Fort Worth International Airp...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151104/c04dotearth-bill/" target="nyt-mirror">“终结者”给“科学哥”看什么病？</a>
 </h2>
