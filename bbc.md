@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151109_uk_china_steel_dumping" target="bbc-mirror">英钢铁业者：政府应对中国倾销采取措施</a>
+</h2>
+<p>英国钢铁业者呼吁英国政府官员在周一（9号）会晤欧盟经济与产业部长时，对中国钢铁倾销立即采取措施。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_us_policy_to_taiwan" target="bbc-mirror">葛来仪：“马习会”后美对台政策无需改变</a>
 </h2>
 <p>美国一直在两岸关系和亚太区域中扮演重要角色。当两岸关系产生突破式进展时，美国的对台政策是否也会相应出现一些调整？BBC中文网就此问题以邮件形式专访在美国华盛顿的两岸问题专家葛来仪。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>据新华网周一（9号）消息，中国东北老工业基地辽宁省遇重污染。其中，省会沈阳市的空气质量为极重污染，遭最重雾霾。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_nepal_footballers" target="bbc-mirror">尼泊尔多名球员踢假球被控“叛国罪”</a>
 </h2>
@@ -39,7 +45,7 @@
 </h2>
 <p>缅甸大选投票结束，点票正在进行。国防军总司令敏昂莱表示，希望选举结果将会建立一个稳固的民主体制。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_uk_syria_military" target="bbc-mirror">英军首领：未能在叙对IS空袭使盟国失望</a>
 </h2>
@@ -57,13 +63,13 @@
 </h2>
 <p>英国外相哈蒙德表示，如果欧盟其他成员国对于英国提出的改革建议采取“冷淡”的态度，英国将对是否继续留在欧盟内进行“重新思考”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151108_uk_eu_reform" target="bbc-mirror">英外相：欧盟若冷对改革 英将考虑脱欧</a>
 </h2>
 <p>英国外相哈蒙德表示，如果欧盟其他成员国对于英国提出的改革建议采取“冷淡”的态度，英国将对是否继续留在欧盟内进行“重新思考”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151108_uk_remembrance" target="bbc-mirror">图辑：英国举行仪式 纪念阵亡将士</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_gal_myanmar_election" target="bbc-mirror">图辑：2015年缅甸大选投票</a>
 </h2>
 <p>缅甸为这个大选等待了25年，这是军政府统治结束后这个国家第一次让民众有自由公开投票选举新政府的机会。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_russian_plane_crash_egypt" target="bbc-mirror">俄客机空难：埃及指谈失事原因言之过早</a>
-</h2>
-<p>调查俄罗斯客机坠机的国际调查委员会主席穆卡德姆表示，现在谈失事原因言之过早。他说调查还在推演所有可能的情境。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
