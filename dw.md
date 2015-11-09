@@ -873,7 +873,7 @@ rechts
 </div>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1dW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">更多线索指向俄客机可能遭袭坠毁</a>
 </h2>
