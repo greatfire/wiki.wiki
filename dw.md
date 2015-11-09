@@ -36,7 +36,7 @@
 今年初，西藏自治区纪委宣布，2014年，西藏15人严重违反政治纪律，被给予党纪政纪处分。</p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H28r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉莎罢工继续 "温顺"的抗议者</a>
 </h2>
@@ -78,7 +78,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H22h?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">昂山素季政党称赢得逾70%席位</a>
 </h2>
