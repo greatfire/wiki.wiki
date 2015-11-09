@@ -27,7 +27,7 @@
 </h2>
 <p>英国钢铁业者呼吁英国政府官员在周一（9号）会晤欧盟经济与产业部长时，对中国钢铁倾销立即采取措施。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_us_policy_to_taiwan" target="bbc-mirror">葛来仪：“马习会”后美对台政策无需改变</a>
 </h2>
