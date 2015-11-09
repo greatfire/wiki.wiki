@@ -21,7 +21,7 @@
 </h2>
 <p>尽管在25年来缅甸首次举行的公开竞争的大选中有四分之一的议席留给了军方，但反对党全国民主联盟有希望赢得争夺议席中超过三分之二的议席。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_tibet_anti_graft_religion" target="bbc-mirror">中共在西藏反腐还包括反对信仰宗教</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>日本内阁官房长官菅义伟就中国国家主席习近平与台湾总统马英九举行的会谈评论说：“我们一边期待中台间的动向有利地区和平与安定，一边希望充分注视今后（中台形势）的推移”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_cr_xi-ma_meeting_what_change" target="bbc-mirror">点评中国：习马会究竟改变了什么？</a>
 </h2>
