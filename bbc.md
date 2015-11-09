@@ -27,7 +27,7 @@
 </h2>
 <p>西藏党委书记周一表示，中共在西藏地区的反腐内容还包括那些暗地里信仰宗教而且试图去朝拜达赖喇嘛的官员。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151109_fooc_guatemala_new_leader" target="bbc-mirror">记者来鸿：不贪不偷还会搞笑的新总统</a>
 </h2>
