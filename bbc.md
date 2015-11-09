@@ -63,7 +63,7 @@
 </h2>
 <p>中国将加强管理网络音乐，特别是针对音乐内容的管理，此举将进一步收紧对中国互联网本来已经很严格的控制。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_taiwan_9_kmt" target="bbc-mirror">国民党主席兼总统候选人朱立伦即将访美</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>危地马拉高层被曝腐败之严重程度几乎荒唐到可笑。当总统，俨然成了笑星的理想职位。但是，当好总统，仅靠会搞笑够吗？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_skorea_press_xi-ma_meeting" target="bbc-mirror">“马习会”：韩国媒体热议两岸关系新局面</a>
 </h2>
