@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_tibet_anti_graft_religion" target="bbc-mirror">中共在西藏反腐还包括反对信仰宗教</a>
+</h2>
+<p>西藏党委书记周一表示，中共在西藏地区的反腐内容还包括那些暗地里信仰宗教而且试图去朝拜达赖喇嘛的官员。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_nepal_football_treason" target="bbc-mirror">尼泊尔足球选手世界杯涉嫌作假被控叛国</a>
 </h2>
 <p>5名尼泊尔国家足球队的前队员涉嫌在2011年参加世界杯足球赛资格赛的时候踢假球，现在被依叛国罪起诉。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>习马会，习近平与马英九发表的讲话见诸媒体，人们看到两岸关系新思维了吗？人们看到两岸关系有质的进步了吗？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_xi_ma_meeting_japan_official" target="bbc-mirror">日本官方正式对“习马会”作出反应</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151108_sibling_clever" target="bbc-mirror">研究：出生顺序影响智商、健康和性取向？</a>
 </h2>
 <p>你是否比弟弟妹妹聪明？哥哥姐姐是否又在聪明程度上高你一筹？这是社会中很多人都想知道的。科学家发现了其中的一些奥秘。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151108_uk_eu_reform" target="bbc-mirror">英外相：欧盟若冷对改革 英将考虑离欧</a>
-</h2>
-<p>英国外相哈蒙德表示，如果欧盟其他成员国对于英国提出的改革建议采取“冷淡”的态度，英国将对是否继续留在欧盟内进行“重新思考”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
