@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_russia_st_petersburg_business_2" target="bbc-mirror">走进俄国：在圣彼得堡看中俄经贸关系（下）</a>
+</h2>
+<p>BBC中文网记者子川请圣彼得堡国立大学教授分析中俄经贸关系发展前景。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_xi_ma_close_door_meeting" target="bbc-mirror">台公布 “习马会”闭门会议马英九发言内容</a>
 </h2>
 <p>台湾陆委会周一（9号）在立法院要求下公布了马英九与习近平在新加坡闭门会面的谈话内容，但其仅公布马的部份，习的讲话内容则不包括在内。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_nkorea_general_death" target="bbc-mirror">朝鲜元帅李乙雪病逝 曾参加东北抗日联军</a>
 </h2>
 <p>朝中社报道，今年94岁的朝鲜人民军元帅李乙雪因癌症去世，朝鲜将为其举行国葬，金正恩出任治丧委员会委员长。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_myanmar_election_vote_ended" target="bbc-mirror">缅甸标志性大选落下帷幕</a>
-</h2>
-<p>在超过十个小时的投票后，全国共有至少4万个投票站点的票仓陆续关闭，计票工作将在晚些时候开始。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
