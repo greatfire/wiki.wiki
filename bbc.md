@@ -39,7 +39,7 @@
 </h2>
 <p>你是否比弟弟妹妹聪明？哥哥姐姐是否又在聪明程度上高你一筹？这是社会中很多人都想知道的。科学家发现了其中的一些奥秘。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151108_uk_eu_reform" target="bbc-mirror">英外相：欧盟若冷对改革 英将考虑离欧</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>莫斯科8日表示，过去24小时内已经从埃及接回11，000名俄国游客。同天圣彼得堡在大教堂举行仪式，追悼罹难者。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151108_china_taiwan_press_reaction" target="bbc-mirror">台湾舆论广泛评论“习马会”</a>
 </h2>
