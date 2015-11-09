@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151109_vid_mississippi_sink_hole" target="bbc-mirror">视频：密西西比停车场突然“裂陷吞车”</a>
+</h2>
+<p>美国密西西比州一家餐馆的停车场，突然发出一声巨响，灯光也熄灭，地面断裂，当即“吞噬了”几十辆停在那里的汽车。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151109_wada_report_russia" target="bbc-mirror">反运动禁药机构强烈指责俄国</a>
+</h2>
+<p>国际奥委会属下的世界反运动禁药局（WADA）发表独立委员会调查报告，严厉指责俄国的运动员和官员。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_un_climate_warning" target="bbc-mirror">联合国就大气温室效应气体浓度发出警告</a>
 </h2>
 <p>据联合国科学家估计，大气中的二氧化碳、甲烷和一氧化二氮浓度目前达到了至少80万年来的最高点。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_internet_music_censorship_china" target="bbc-mirror">沉默是金：中国将加强管理网络音乐</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>台湾陆委会周一（9号）在立法院要求下公布了马英九与习近平在新加坡闭门会面的谈话内容，但其仅公布马的部份，习的讲话内容则不包括在内。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151109_uk_china_steel_dumping" target="bbc-mirror">英钢铁业者：政府应对中国倾销采取措施</a>
-</h2>
-<p>英国钢铁业者呼吁英国政府官员在周一（9号）会晤欧盟经济与产业部长时，对中国钢铁倾销立即采取措施。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_us_policy_to_taiwan" target="bbc-mirror">葛来仪：“马习会”后美对台政策无需改变</a>
-</h2>
-<p>美国一直在两岸关系和亚太区域中扮演重要角色。当两岸关系产生突破式进展时，美国的对台政策是否也会相应出现一些调整？BBC中文网就此问题以邮件形式专访在美国华盛顿的两岸问题专家葛来仪。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
