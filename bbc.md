@@ -21,11 +21,29 @@
 </h2>
 <p>5名尼泊尔国家足球队的前队员涉嫌在2011年参加世界杯足球赛资格赛的时候踢假球，现在被依叛国罪起诉。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151109_coc_father_wish_xi-ma_meeting" target="bbc-mirror">大家看中国： 如果父亲能看到“习马会”的话</a>
+</h2>
+<p>今天在电视看到习马会在新加坡握手一刻，两岸历史定位刹那间让我热泪盈诓。很感动！真希望我父亲能看到两岸领导人今天握手这一刻！</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151109_china_pollution" target="bbc-mirror">图辑：中国东北地区严重雾霾天气</a>
 </h2>
 <p>中国东北三省——辽宁、吉林和黑龙江都出现严重雾霾，空气极度污染，沈阳PM2.5曾破千。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_xi-ma_meeting_effect_twdpp" target="bbc-mirror">观点：“习马会”会成为民进党的“紧箍咒”吗？</a>
+</h2>
+<p>“习马会”毕竟是1949年以来两岸领导人的首次会面，对两岸关系，地区和平乃至全球局势影响将是深远的。这点无论谁恐怕都难以否认。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_xijinping_needs_new_thinking" target="bbc-mirror">观点：习中央对台需要新思维、新路径</a>
+</h2>
+<p>习马会，习近平与马英九发表的讲话见诸媒体，人们看到两岸关系新思维了吗？人们看到两岸关系有质的进步了吗？</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151108_uk_eu_reform" target="bbc-mirror">英外相：欧盟若冷对改革 英将考虑离欧</a>
 </h2>
 <p>英国外相哈蒙德表示，如果欧盟其他成员国对于英国提出的改革建议采取“冷淡”的态度，英国将对是否继续留在欧盟内进行“重新思考”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151108_uk_eu_reform" target="bbc-mirror">英外相：欧盟若冷对改革 英将考虑脱欧</a>
-</h2>
-<p>英国外相哈蒙德表示，如果欧盟其他成员国对于英国提出的改革建议采取“冷淡”的态度，英国将对是否继续留在欧盟内进行“重新思考”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151108_uk_remembrance" target="bbc-mirror">图辑：英国举行仪式 纪念阵亡将士</a>
-</h2>
-<p>英国在伦敦举行“阵亡将士纪念仪式，女王伊丽莎白二世、王室成员、政界人士以及很多老兵等出席仪式。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151108_china_imports_october" target="bbc-mirror">中国十月进口下跌将近二成</a>
-</h2>
-<p>中国进口连续12个月下跌，10月跌幅将近19%。引发对中国经济走势的进一步担忧。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
