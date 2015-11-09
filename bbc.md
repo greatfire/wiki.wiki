@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_skorea_press_xi-ma_meeting" target="bbc-mirror">“马习会”：韩国媒体热议两岸关系新局面</a>
+</h2>
+<p>“马习会”结束后，周一早上出刊的韩国各大报都予以大篇幅报道，除讨论两岸时局发展外，也对比韩朝关系进行讨论。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_nepal_football_treason" target="bbc-mirror">尼泊尔足球选手世界杯涉嫌作假被控叛国</a>
 </h2>
 <p>5名尼泊尔国家足球队的前队员涉嫌在2011年参加世界杯足球赛资格赛的时候踢假球，现在被依叛国罪起诉。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>日本内阁官房长官菅义伟就中国国家主席习近平与台湾总统马英九举行的会谈评论说：“我们一边期待中台间的动向有利地区和平与安定，一边希望充分注视今后（中台形势）的推移”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_cr_xi-ma_meeting_what_change" target="bbc-mirror">点评中国：习马会究竟改变了什么？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_myanmar_election_vote" target="bbc-mirror">缅甸大选：民众正在等待开票结果</a>
 </h2>
 <p>缅甸民众正在等待25年来第一次公开竞争的大选开票结果。投票在周日下午结束，目前计票工作还在进行中。一名政府官员表示，结果将在周一稍晚出炉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_myanmar_election_vote" target="bbc-mirror">缅甸大选：军方表示将尊重选举结果</a>
-</h2>
-<p>缅甸大选投票结束，点票正在进行。国防军总司令敏昂莱表示，希望选举结果将会建立一个稳固的民主体制。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
