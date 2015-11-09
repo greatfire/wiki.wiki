@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_nepal_football_treason" target="bbc-mirror">尼泊尔足球选手世界杯涉嫌作假被控叛国</a>
+</h2>
+<p>5名尼泊尔国家足球队的前队员涉嫌在2011年参加世界杯足球赛资格赛的时候踢假球，现在被依叛国罪起诉。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151109_china_pollution" target="bbc-mirror">图辑：中国东北地区严重雾霾天气</a>
 </h2>
 <p>中国东北三省——辽宁、吉林和黑龙江都出现严重雾霾，空气极度污染，沈阳PM2.5曾破千。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_apple_lawsuit" target="bbc-mirror">苹果公司员工集体诉讼“搜袋案”败诉</a>
 </h2>
 <p>一万多名苹果公司员工提出集体诉讼，认为公司在下班前检查随身所带物品，以防偷窃的做法令人感到羞辱和低下。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_russian_egypt_tourists_memorial" target="bbc-mirror">空难：俄国接回逾万游客圣彼得堡追悼逝者</a>
-</h2>
-<p>莫斯科8日表示，过去24小时内已经从埃及接回11，000名俄国游客。同天圣彼得堡在大教堂举行仪式，追悼罹难者。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
