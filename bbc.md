@@ -63,7 +63,7 @@
 </h2>
 <p>中国将加强管理网络音乐，特别是针对音乐内容的管理，此举将进一步收紧对中国互联网本来已经很严格的控制。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_taiwan_9_kmt" target="bbc-mirror">国民党主席兼总统候选人朱立伦即将访美</a>
 </h2>
@@ -83,6 +83,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_myanmar_election_nld" target="bbc-mirror">缅甸部分点票结果 昂山素季党遥遥领先</a>
+</h2>
+<p>缅甸反对党全国民主联盟表示，他们对大选中赢得胜利充满信心。官方目前公布了54个议席的结果，全国民主联盟赢得48个议席。</p>
+<p>
+	<small> ============== 8小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_myanmar_election_nld" target="bbc-mirror">缅甸公布点票结果 昂山素季党遥遥领先</a>
 </h2>
 <p>在25年来缅甸首次举行的公开竞争的大选中有四分之一的议席留给了军方，但反对党全国民主联盟有希望赢得争夺议席中超过三分之二的议席。</p>
@@ -99,7 +105,7 @@
 </h2>
 <p>危地马拉高层被曝腐败之严重程度几乎荒唐到可笑。当总统，俨然成了笑星的理想职位。但是，当好总统，仅靠会搞笑够吗？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_skorea_press_xi-ma_meeting" target="bbc-mirror">“马习会”：韩国媒体热议两岸关系新局面</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>“习马会”毕竟是1949年以来两岸领导人的首次会面，对两岸关系，地区和平乃至全球局势影响将是深远的。这点无论谁恐怕都难以否认。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_xijinping_needs_new_thinking" target="bbc-mirror">观点：习中央对台需要新思维、新路径</a>
-</h2>
-<p>习马会，习近平与马英九发表的讲话见诸媒体，人们看到两岸关系新思维了吗？人们看到两岸关系有质的进步了吗？</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
