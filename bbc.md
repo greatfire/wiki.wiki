@@ -99,7 +99,7 @@
 </h2>
 <p>“习马会”毕竟是1949年以来两岸领导人的首次会面，对两岸关系，地区和平乃至全球局势影响将是深远的。这点无论谁恐怕都难以否认。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_xijinping_needs_new_thinking" target="bbc-mirror">观点：习中央对台需要新思维、新路径</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>海峡两岸领导人在新加坡，站在在空无一字明黄色背景前握手长达80秒，成为世界关注的焦点。习先生和马先生在历史上留下了里程碑式的一笔。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_apec_g20_china_attend" target="bbc-mirror">习近平将出席G20峰会与APEC南海议题再受关注</a>
 </h2>
 <p>中国外交部周一宣布，中国国家主席习近平将出席14至16日的G20峰会，并于17至19日赴菲律宾出席APEC，地中海及南海议题届时将是会被关注。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_russia_st_petersburg_business_2" target="bbc-mirror">走进俄国：在圣彼得堡看中俄经贸关系（下）</a>
 </h2>
