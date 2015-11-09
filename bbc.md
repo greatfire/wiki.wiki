@@ -39,13 +39,13 @@
 </h2>
 <p>5名尼泊尔国家足球队的前队员涉嫌在2011年参加世界杯足球赛资格赛的时候踢假球，现在被依叛国罪起诉。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151109_coc_father_wish_xi-ma_meeting" target="bbc-mirror">大家看中国： 如果父亲能看到“习马会”的话</a>
 </h2>
 <p>今天在电视看到习马会在新加坡握手一刻，两岸历史定位刹那间让我热泪盈诓。很感动！真希望我父亲能看到两岸领导人今天握手这一刻！</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151109_china_pollution" target="bbc-mirror">图辑：中国东北地区严重雾霾天气</a>
 </h2>
