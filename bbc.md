@@ -75,11 +75,17 @@
 </h2>
 <p>文章说，习马会凸现了美国与台湾总统热门人选，民进党主席蔡英文之间的分歧。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_myanmar_election_nld" target="bbc-mirror">缅甸全国民主联盟称有信心赢得执政地位</a>
 </h2>
 <p>尽管在25年来缅甸首次举行的公开竞争的大选中有四分之一的议席留给了军方，但反对党全国民主联盟有希望赢得争夺议席中超过三分之二的议席。</p>
+<p>
+	<small> ============== 8小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_myanmar_election_nld" target="bbc-mirror">缅甸公布点票结果 昂山素季党遥遥领先</a>
+</h2>
+<p>在25年来缅甸首次举行的公开竞争的大选中有四分之一的议席留给了军方，但反对党全国民主联盟有希望赢得争夺议席中超过三分之二的议席。</p>
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_xijinping_needs_new_thinking" target="bbc-mirror">观点：习中央对台需要新思维、新路径</a>
 </h2>
 <p>习马会，习近平与马英九发表的讲话见诸媒体，人们看到两岸关系新思维了吗？人们看到两岸关系有质的进步了吗？</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_xi_ma_meeting_japan_official" target="bbc-mirror">日本官方正式对“习马会”作出反应</a>
-</h2>
-<p>日本内阁官房长官菅义伟就中国国家主席习近平与台湾总统马英九举行的会谈评论说：“我们一边期待中台间的动向有利地区和平与安定，一边希望充分注视今后（中台形势）的推移”。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
