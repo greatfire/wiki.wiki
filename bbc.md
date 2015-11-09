@@ -39,13 +39,13 @@
 </h2>
 <p>据新华网周一（9号）消息，中国东北老工业基地辽宁省遇重污染。其中，省会沈阳市的空气质量为极重污染，遭最重雾霾。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_shenyang_air_pollution" target="bbc-mirror">中国东北雾霾严重 沈阳PM2.5曾破千</a>
 </h2>
 <p>据新华网周一（9号）消息，中国东北老工业基地辽宁省遇重污染。其中，省会沈阳市的空气质量为极重污染，遭最重雾霾。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_nepal_footballers" target="bbc-mirror">尼泊尔多名球员踢假球被控“叛国罪”</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>缅甸民众正在等待25年来第一次公开竞争的大选开票结果。投票在周日下午结束，目前计票工作还在进行中。一名政府官员表示，结果将在周一稍晚出炉。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_myanmar_election_vote" target="bbc-mirror">缅甸大选：军方表示将尊重选举结果</a>
 </h2>
 <p>缅甸大选投票结束，点票正在进行。国防军总司令敏昂莱表示，希望选举结果将会建立一个稳固的民主体制。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_uk_syria_military" target="bbc-mirror">英军首领：未能在叙对IS空袭使盟国失望</a>
 </h2>
