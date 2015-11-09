@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_xi_ma_close_door_meeting" target="bbc-mirror">台公布 “习马会”闭门会议马英九发言内容</a>
+</h2>
+<p>台湾陆委会周一（9号）在立法院要求下公布了马英九与习近平在新加坡闭门会面的谈话内容，但其仅公布马的部份，习的讲话内容则不包括在内。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151109_uk_china_steel_dumping" target="bbc-mirror">英钢铁业者：政府应对中国倾销采取措施</a>
 </h2>
 <p>英国钢铁业者呼吁英国政府官员在周一（9号）会晤欧盟经济与产业部长时，对中国钢铁倾销立即采取措施。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>你是否比弟弟妹妹聪明？哥哥姐姐是否又在聪明程度上高你一筹？这是社会中很多人都想知道的。科学家发现了其中的一些奥秘。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151108_uk_eu_reform" target="bbc-mirror">英外相：欧盟若冷对改革 英将考虑离欧</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151108_lennon_guita_auction" target="bbc-mirror">传奇歌星列侬吉他拍卖出天价</a>
 </h2>
 <p>披头士歌星、传奇人物约翰·列侬生前使用的吉他11月8日在加利福尼亚拍卖，以240美元（140万英镑）成交。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_california_light" target="bbc-mirror">美国加州夜空惊现亮光引起惊慌</a>
-</h2>
-<p>美国加州周六深夜有亮光惊人，警方接到报告称看见“火光”、“彗星”甚至“核炸弹”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
