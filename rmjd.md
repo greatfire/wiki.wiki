@@ -31,7 +31,7 @@
       
       </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//guanzhuzhongguo/20151109/15230.html" target="rmjd-mirror">广东纪委称省国资委原主任刘富才拒回国 </a>
 </h2>
@@ -148,7 +148,7 @@
       
       </p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//fanfuqianshao/20151102/15226.html" target="rmjd-mirror">农行行长张云被带走协助调查? </a>
 </h2>

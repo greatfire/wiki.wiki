@@ -35,11 +35,17 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_cr_xi-ma_meeting_what_change" target="bbc-mirror">点评中国：习马会究竟改变了什么？</a>
+</h2>
+<p>海峡两岸领导人在新加坡，站在在空无一字明黄色背景前握手长达80秒，成为世界关注的焦点。习先生和马先生在历史上留下了里程碑式的一笔。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_apec_g20_china_attend" target="bbc-mirror">习近平将出席G20峰会与APEC南海议题再受关注</a>
 </h2>
 <p>中国外交部周一宣布，中国国家主席习近平将出席14至16日的G20峰会，并于17至19日赴菲律宾出席APEC，地中海及南海议题届时将是会被关注。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_russia_st_petersburg_business_2" target="bbc-mirror">走进俄国：在圣彼得堡看中俄经贸关系（下）</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151108_china_imports_october" target="bbc-mirror">中国十月进口下跌将近二成</a>
 </h2>
 <p>中国进口连续12个月下跌，10月跌幅将近19%。引发对中国经济走势的进一步担忧。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_apple_lawsuit" target="bbc-mirror">苹果公司员工集体诉讼“搜袋案”败诉</a>
-</h2>
-<p>一万多名苹果公司员工提出集体诉讼，认为公司在下班前检查随身所带物品，以防偷窃的做法令人感到羞辱和低下。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
