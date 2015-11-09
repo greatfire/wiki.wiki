@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151109_world_wada_russia_ban" target="bbc-mirror">反禁药组织提出全面禁止俄选手参加田径赛</a>
+</h2>
+<p>国际反兴奋剂委员会发表报告，指责俄罗斯政府串通实验室，使用并隐暪田径运动员服用禁药，建议国际奥委会全面禁止俄罗斯田径选手参赛。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151109_vid_mississippi_sink_hole" target="bbc-mirror">视频：密西西比停车场突然“裂陷吞车”</a>
 </h2>
 <p>美国密西西比州一家餐馆的停车场，突然发出一声巨响，灯光也熄灭，地面断裂，当即“吞噬了”几十辆停在那里的汽车。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151109_wada_report_russia" target="bbc-mirror">反运动禁药机构强烈指责俄国</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>中国东北三省——辽宁、吉林和黑龙江都出现严重雾霾，空气极度污染，沈阳PM2.5曾破千。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_xi-ma_meeting_effect_twdpp" target="bbc-mirror">观点：“习马会”会成为民进党的“紧箍咒”吗？</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>BBC中文网记者子川请圣彼得堡国立大学教授分析中俄经贸关系发展前景。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_xi_ma_close_door_meeting" target="bbc-mirror">台公布 “习马会”闭门会议马英九发言内容</a>
-</h2>
-<p>台湾陆委会周一（9号）在立法院要求下公布了马英九与习近平在新加坡闭门会面的谈话内容，但其仅公布马的部份，习的讲话内容则不包括在内。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
