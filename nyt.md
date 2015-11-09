@@ -32,13 +32,13 @@
 </h2>
 <p>随着中国经济放缓，经济学家们纷纷猜测和评估其增长模式是否会有所转变。中国这个庞大的经济体如何走过危险的独木桥？改革势在必行。为了实现持续的增长，一些改革或许是必要的。相关文章:纽约时报中文网 国际纵览</p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20151104/cc09ejected/" target="nyt-mirror">被空乘人员赶下飞机怎么办？（英文）</a>
 </h2>
 <p>美国精灵航空近日将七名乘客赶下飞机，引发争议。会有哪些原因导致空乘赶走他们的“上帝”？遇到类似情况，怎样处理并要求补偿？（中文网欢迎读者试译本文。）摘要：美国精灵航空近日将七名乘客赶下飞机，遭到对方在社交媒体上的公开指责。会有哪些原因会导致空乘赶走他们的“上帝”？遇到类似情况，乘客有办法可以进行处理和要求补偿？Seven passengers were removed from a Spirit Airlines flight on Monday before it left Los Angeles, bound for Dallas-Fort Worth International Airp...</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151104/c04dotearth-bill/" target="nyt-mirror">“终结者”给“科学哥”看什么病？</a>
 </h2>
