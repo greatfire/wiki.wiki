@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151109_sport_german_football_resigns" target="bbc-mirror">世界杯贿选案发酵 德国足协主席辞职</a>
+</h2>
+<p>德国足协主席尼尔斯巴赫宣布辞职。据悉，他的下台很可能与2006世界杯主办权贿选案的丑闻有关。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_ana_xi_ma_meeting" target="bbc-mirror">观点：习马会“看上去很美”</a>
 </h2>
 <p>“习马会”比当年毛泽东和蒋介石的“重庆会谈”还短，但已经被中国的大陆媒体、官方专家在一整天的时间里，喧嚣定义为了“改变历史的一天”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_xi_ma_meeting_japan_official" target="bbc-mirror">日本官方正式对“习马会”作出反应</a>
 </h2>
 <p>日本内阁官房长官菅义伟就中国国家主席习近平与台湾总统马英九举行的会谈评论说：“我们一边期待中台间的动向有利地区和平与安定，一边希望充分注视今后（中台形势）的推移”。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_cr_xi-ma_meeting_what_change" target="bbc-mirror">点评中国：习马会究竟改变了什么？</a>
-</h2>
-<p>海峡两岸领导人在新加坡，站在在空无一字明黄色背景前握手长达80秒，成为世界关注的焦点。习先生和马先生在历史上留下了里程碑式的一笔。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
