@@ -31,7 +31,7 @@
       
       </p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//guanzhuzhongguo/20151109/15230.html" target="rmjd-mirror">广东纪委称省国资委原主任刘富才拒回国 </a>
 </h2>
@@ -101,7 +101,7 @@
       
       </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//yongguandangan/20151106/15228.html" target="rmjd-mirror">宁夏政府副主席白雪山接受调查 </a>
 </h2>
