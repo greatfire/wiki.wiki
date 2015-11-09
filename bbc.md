@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_myanmar_election_nld" target="bbc-mirror">缅甸全国民主联盟称有信心赢得执政地位</a>
+</h2>
+<p>尽管在25年来缅甸首次举行的公开竞争的大选中有四分之一的议席留给了军方，但反对党全国民主联盟有希望赢得争夺议席中超过三分之二的议席。</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_tibet_anti_graft_religion" target="bbc-mirror">中共在西藏反腐还包括反对信仰宗教</a>
 </h2>
 <p>西藏党委书记周一表示，中共在西藏地区的反腐内容还包括那些暗地里信仰宗教而且试图去朝拜达赖喇嘛的官员。</p>
@@ -99,7 +105,7 @@
 </h2>
 <p>美国一直在两岸关系和亚太区域中扮演重要角色。当两岸关系产生突破式进展时，美国的对台政策是否也会相应出现一些调整？BBC中文网就此问题以邮件形式专访在美国华盛顿的两岸问题专家葛来仪。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_shenyang_air_pollution" target="bbc-mirror">沈阳遭最重雾霾 严重污染天气将持续三天</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_myanmar_election_vote" target="bbc-mirror">缅甸大选：军方表示将尊重选举结果</a>
 </h2>
 <p>缅甸大选投票结束，点票正在进行。国防军总司令敏昂莱表示，希望选举结果将会建立一个稳固的民主体制。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_uk_syria_military" target="bbc-mirror">英军首领：未能在叙对IS空袭使盟国失望</a>
-</h2>
-<p>英国最高军事指挥官表示，英军未能在叙利亚对“伊斯兰国”极端组织发动空袭，使盟国感到失望。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
