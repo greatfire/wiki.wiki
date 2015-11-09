@@ -75,7 +75,7 @@
 </h2>
 <p>“马习会”结束后，周一早上出刊的韩国各大报都予以大篇幅报道，除讨论两岸时局发展外，也对比韩朝关系进行讨论。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_nepal_football_treason" target="bbc-mirror">尼泊尔足球选手世界杯涉嫌作假被控叛国</a>
 </h2>
