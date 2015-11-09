@@ -21,13 +21,13 @@
 </h2>
 <p>美国密西西比州一家餐馆的停车场，突然发出一声巨响，灯光也熄灭，地面断裂，当即“吞噬了”几十辆停在那里的汽车。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151109_wada_report_russia" target="bbc-mirror">反运动禁药机构强烈指责俄国</a>
 </h2>
 <p>国际奥委会属下的世界反运动禁药局（WADA）发表独立委员会调查报告，严厉指责俄国的运动员和官员。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_un_climate_warning" target="bbc-mirror">联合国就大气温室效应气体浓度发出警告</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>“马习会”结束后，周一早上出刊的韩国各大报都予以大篇幅报道，除讨论两岸时局发展外，也对比韩朝关系进行讨论。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_nepal_football_treason" target="bbc-mirror">尼泊尔足球选手世界杯涉嫌作假被控叛国</a>
 </h2>
