@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_apec_g20_china_attend" target="bbc-mirror">习近平将出席G20峰会与APEC南海议题再受关注</a>
+</h2>
+<p>中国外交部周一宣布，中国国家主席习近平将出席14至16日的G20峰会，并于17至19日赴菲律宾出席APEC，地中海及南海议题届时将是会被关注。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_russia_st_petersburg_business_2" target="bbc-mirror">走进俄国：在圣彼得堡看中俄经贸关系（下）</a>
 </h2>
 <p>BBC中文网记者子川请圣彼得堡国立大学教授分析中俄经贸关系发展前景。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/11/151108_ana_myanmar_election" target="bbc-mirror">观察：缅甸选举只是国家转型的第一步</a>
 </h2>
 <p>缅甸民主投票之举值得赞赏，但这并不表明缅甸已经成为民主国家。这次选举最多只能称为在军方掌控之下的“民主”选举。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_nkorea_general_death" target="bbc-mirror">朝鲜元帅李乙雪病逝 曾参加东北抗日联军</a>
-</h2>
-<p>朝中社报道，今年94岁的朝鲜人民军元帅李乙雪因癌症去世，朝鲜将为其举行国葬，金正恩出任治丧委员会委员长。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
