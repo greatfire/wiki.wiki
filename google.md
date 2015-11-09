@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://googo.cf/scholar/"
+                <!-- <td><a href="https://www.guge119.com/scholar/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.scholarnet.cn/">http://www.scholarnet.cn/</a></li>
-    <li><a href="http://gg.cellmean.com/imghp">http://gg.cellmean.com/imghp</a></li>
+<li><a href="http://www.guge.link/imghp">http://www.guge.link/imghp</a></li>
+    <li><a href="https://www.guge119.com/scholar/">https://www.guge119.com/scholar/</a></li>
+    <li><a href="http://gg.cytbj.com/imghp">http://gg.cytbj.com/imghp</a></li>
+    <li><a href="http://scholar.ppx.pw/">http://scholar.ppx.pw/</a></li>
     <li><a href="https://google-hk.wewell.net/imghp">https://google-hk.wewell.net/imghp</a></li>
-    <li><a href="http://scholar.searcher.top/">http://scholar.searcher.top/</a></li>
-    <li><a href="http://m.search.aol.com/">http://m.search.aol.com/</a></li>
     </ul>

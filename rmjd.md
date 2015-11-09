@@ -14,6 +14,25 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.rmjdw.com//fayanguancha/20151109/15231.html" target="rmjd-mirror">天津市和平区常务副区长石季壮被调查 </a>
+</h2>
+<p>
+	  <p class="detailPic" style="text-align: center;">
+	<span style="font-size:18px;"><img alt="" height="333" src="http://www.rmjdw.com/uploads/allimg/151109/0S44MS3-0.jpg" width="500"></span></p>
+<p class="picIntro" style="text-align: center;">
+	<span style="font-size:18px;">石季壮（资料图）</span></p>
+<p>
+	<span style="font-size:18px;">据天津市纪委消息：经天津市委批准，天津市和平区区委常委、常务副区长石季壮涉嫌严重违纪，目前正接受组织调查。（天津市纪委）</span></p>
+<p>
+	<span style="font-size:18px;"><strong>石季壮简历</strong></span></p>
+<p>
+	<span style="font-size:18px;">石季壮，男，1957年1月出生，中共党员。1981年起，先后任天津市第二南开中学教师、团委书记、和平区教育局团委书记。1987-2001年，和平区政府研究室副主任、主任。 2001-2007年，和平区政府招商办主任，兼外经贸委主任。 2007年，天津市和平区委常委，区政府副区长。</span></p>
+
+      
+      </p>
+<p>
+	<small> ============== 3分钟前</small>
+</p><h2>
 	<a href="http://www.rmjdw.com//guanzhuzhongguo/20151109/15230.html" target="rmjd-mirror">广东纪委称省国资委原主任刘富才拒回国 </a>
 </h2>
 <p>
@@ -82,7 +101,7 @@
       
       </p>
 <p>
-	<small> ============== 3分钟前</small>
+	<small> ============== 7分钟前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//yongguandangan/20151106/15228.html" target="rmjd-mirror">宁夏政府副主席白雪山接受调查 </a>
 </h2>
@@ -1289,23 +1308,6 @@
       </p>
 <p>
 	<small> ============== 65天前</small>
-</p><h2>
-	<a href="http://www.rmjdw.com//gonggao/2015/0901/15165.html" target="rmjd-mirror">人民监督网发布安卓版可免翻墙 </a>
-</h2>
-<p>
-	  <div class="content" style="margin: 0px; padding: 12px 16px; list-style-type: none; zoom: 1; font-size: 14px; line-height: 25px; color: rgb(51, 51, 51);">
-	<div class="textbox" style="margin: 0px; padding: 3px 0px 0px; list-style-type: none; font-size: 16px; line-height: 30.3999996185303px; text-align: justify;">
-		<div class="text" id="Main_Content_Val" style="margin: 0px; padding: 0px; list-style-type: none; line-height: 30.3999996185303px;">
-			<span style="margin: 0px; padding: 0px; list-style-type: none; font-size: 18px;"><span style="color:#000000;">著名的GreatFire.org国际组织发布了</span><strong style="margin: 0px; padding: 0px; list-style-type: none;"><span style="color:#000000;">人民监督网安卓版</span><a href="https://play.google.com/store/apps/details?id=org.greatfire.rmjdw" style="margin: 0px; padding: 0px; list-style-type: none; color: rgb(51, 102, 153); outline-style: none; text-decoration: none; border: 0px;" target="_blank"><span style="color:#ff0000;"><span style="margin: 0px; padding: 0px; list-style-type: none;">https://play.google.com/store/<wbr style="margin: 0px; padding: 0px; list-style-type: none;"></wbr>apps/details?id=org.greatfire.<wbr style="margin: 0px; padding: 0px; list-style-type: none;"></wbr>rmjdw</span></span></a></strong><span style="color:#ff0000;"><span style="margin: 0px; padding: 0px; list-style-type: none;"> </span></span><span style="color:#000000;">可以免翻墙访问人民监督网所有内容。<br style="margin: 0px; padding: 0px; list-style-type: none;"><br style="margin: 0px; padding: 0px; list-style-type: none;">
-			此外GreatFire.org 国际组织的自由浏览：<br style="margin: 0px; padding: 0px; list-style-type: none;"><strong style="margin: 0px; padding: 0px; list-style-type: none;">直接下载地址</strong></span><br style="margin: 0px; padding: 0px; list-style-type: none;"><strong style="margin: 0px; padding: 0px; list-style-type: none;"><a href="https://github.com/greatfire/z/raw/master/FreeBrowser.apk" style="margin: 0px; padding: 0px; list-style-type: none; color: rgb(51, 102, 153); outline-style: none; text-decoration: none; border: 0px;" target="_blank"><span style="color:#ff0000;"><span style="margin: 0px; padding: 0px; list-style-type: none;">https://github.com/greatfire/<wbr style="margin: 0px; padding: 0px; list-style-type: none;"></wbr>z/raw/master/FreeBrowser.apk</span></span></a></strong><br style="margin: 0px; padding: 0px; list-style-type: none;"><span style="color:#000000;"><strong style="margin: 0px; padding: 0px; list-style-type: none;">Play下载地址</strong></span><br style="margin: 0px; padding: 0px; list-style-type: none;"><strong style="margin: 0px; padding: 0px; list-style-type: none;"><a href="https://play.google.com/store/apps/details?id=org.greatfire.freebrowser" style="margin: 0px; padding: 0px; list-style-type: none; color: rgb(51, 102, 153); outline-style: none; text-decoration: none; border: 0px;" target="_blank"><span style="color:#ff0000;"><span style="margin: 0px; padding: 0px; list-style-type: none;">https://play.google.com/store/<wbr style="margin: 0px; padding: 0px; list-style-type: none;"></wbr>apps/details?id=org.greatfire.<wbr style="margin: 0px; padding: 0px; list-style-type: none;"></wbr>freebrowser</span></span></a></strong><br style="margin: 0px; padding: 0px; list-style-type: none;"><br style="margin: 0px; padding: 0px; list-style-type: none;"><span style="color:#000000;">推荐使用直接下载版本。 Google Play不允许App进行自动升级，直接下载版本没有这个问题，<wbr style="margin: 0px; padding: 0px; list-style-type: none;"></wbr>可以免翻墙升级。</span></span>
-</div>
-		<div>
-			 </div>
-	</div>
-</div>
-<br></p>
-<p>
-	<small> ============== 69天前</small>
 </p>
 <table>
     <tr>
