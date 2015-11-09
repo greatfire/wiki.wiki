@@ -31,7 +31,7 @@
       
       </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//guanzhuzhongguo/20151109/15230.html" target="rmjd-mirror">广东纪委称省国资委原主任刘富才拒回国 </a>
 </h2>

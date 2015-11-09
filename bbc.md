@@ -21,7 +21,7 @@
 </h2>
 <p>中国外交部周一宣布，中国国家主席习近平将出席14至16日的G20峰会，并于17至19日赴菲律宾出席APEC，地中海及南海议题届时将是会被关注。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_russia_st_petersburg_business_2" target="bbc-mirror">走进俄国：在圣彼得堡看中俄经贸关系（下）</a>
 </h2>
