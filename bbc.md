@@ -63,7 +63,7 @@
 </h2>
 <p>习马会，习近平与马英九发表的讲话见诸媒体，人们看到两岸关系新思维了吗？人们看到两岸关系有质的进步了吗？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_xi_ma_meeting_japan_official" target="bbc-mirror">日本官方正式对“习马会”作出反应</a>
 </h2>
