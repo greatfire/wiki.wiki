@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://gfsoso.hao136.com/"
+                <!-- <td><a href="http://scholar.searcher.top/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="http://m.wcuckoo.com/search/">http://m.wcuckoo.com/search/</a></li>
-    <li><a href="http://hisbig.com/imghp">http://hisbig.com/imghp</a></li>
-    <li><a href="http://www.scholarnet.cn/">http://www.scholarnet.cn/</a></li>
-    <li><a href="http://gfsoso.hao136.com/">http://gfsoso.hao136.com/</a></li>
-    <li><a href="http://scholar.ppx.pw/">http://scholar.ppx.pw/</a></li>
+    <li><a href="http://scholar.g363.com/">http://scholar.g363.com/</a></li>
+    <li><a href="http://www.googfen.com/">http://www.googfen.com/</a></li>
+    <li><a href="https://google-hk.wewell.net/imghp">https://google-hk.wewell.net/imghp</a></li>
+    <li><a href="http://gg.cytbj.com/scholar/">http://gg.cytbj.com/scholar/</a></li>
     </ul>
