@@ -17,6 +17,25 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H2OF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国出口再创纪录</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）今年8月德国出口行业的业绩较为差强人意，但是这一局面在9月迅速得到扭转。德国出口重新刷新纪录。德国联邦统计局公布的最新数字显示，由于欧盟国家的需求量激增，与去年同期相比，今年9月德国出口增长了4.4个百分点，达到1059亿欧元。同期进口额也增长了3.9%，达到830亿。</p>
+<p>
+德国外贸联合会主席博尔内尔（Anton F. Börner）说："9月份的统计数字符合我们的期待，德国外贸重新创下纪录。夏天因为季节性出现的空缺已经得到填补，欧盟国家再次成为德国进出口最重要的伙伴。"</p>
+<p>
+德国复兴信贷银行首席经济师则伊内（Jörg Zeuner）分析指出，进口的有力提升表明国内的经济形势良好。与此同时，出口总额再度增长也说明德国经济具备相当强的竞争力。他表示，当然欧元的低汇率也有助于出口。</p>
+<p>
+去年德国出口创下历史纪录，今年前9个月较去年相比再增7个百分点。尽管如此，以中国为代表的新兴国家出现的经济停滞现象已经显而易见。9月德国出口行业再创新高完全仰仗欧盟国家新增的订单。与同期相比，欧元区国家从德国进口的总量增长了6.9%，英国、波兰等非欧元区的欧盟国家从德国的进口量更是攀升了8.4个百分点。</p>
+<p>
+来自发展中国家的订单需求较去年同期相比只增长了0.4%。德国巴伐利亚银行经济是齐帕尔（Stefan Kipar）表示："中国经济发展变缓也影响到进口需求。但到目前为止，特别是以来自美国为代表的其它工业国家的寻求量明显增加。这之间也重新实现平衡。"今年1月至9月，德国向欧盟以外地区的出口增长达到6.8%。</p>
+<p>
+尽管如此，新兴国家市场的疲软仍是引起业界的担忧。德国外贸联合会主席博尔内尔说："考虑到（新兴国家经济停滞不前）有可能给世界经济带来的风险与隐患，我们也要保持警惕。从中长期来看，我们要做好准备应对世界经济景气放缓的局面。世界经济增长减缓势必对我们在全球的销售市场产生影响，特别是在金砖国家。"虽然目前欧元走低和能源价格低廉，但这些都无法持久性地刺激外贸增长。</p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H2Kv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“欧盟有分崩离析的危险”</a>
 </h2>
 <p>
@@ -770,121 +789,6 @@ rechts
 两岸双方应该从两岸关系发展历程中得到启迪，以对民族负责，对历史负责的担当，做得出经的起历史的检验的正确选择。我们应该以行动向世人表明，两岸中国人完全有能力智慧解决好自己的问题，并共同为世界与地区和平稳定发展繁荣，做出更大贡献。</p>
 <p>
 我希望两岸双方共同努力，两岸同胞协手奋斗，坚持九二共识，巩固共同政治基础，坚定走两岸和平发展道路，保持两岸关系发展正确方向，深化两岸交流合作，增进两岸同胞福祉，共谋中华民族伟大复兴。让两岸同胞共享民族复兴的伟大荣耀。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H1WN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两岸双方再次强调“九二共识”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在习近平和马英九举行闭门会面之后，大陆国台办主任张志军首先举行了记者会，他表示，"这是1949年以来两岸领导人的首次会面。"张志军表示，双方都认为，这次会在推动两岸关系长远发展都重要意义。</p>
-<p>
-他说，历史将记住今天，两岸人民"完全有能力解决好自己的问题，并为地区和平做出更大的贡献，坚持九二共识，坚定走和平道路。"</p>
-<p>
-他承认两岸之间仍然存在"政治分歧"，而此次会面的各项礼节安排是在分歧未解决之前在不违背"一个中国"原则下作出的"务实安排"。</p>
-<p>
-张志军还表示，欢迎台湾以适当的方式参加亚投行。</p>
-<p>
-回答媒体问题的环节时，他仅回答了三个问题就离开现场。有一名女记者表示不满，她大声高呼，希望张志军回来回答问题，她还问到："台湾的记者为什么不抗议？"</p>
-<p>
-<strong>马英九：中华民国宪法不容许</strong><strong>“</strong><strong>一中一台、台湾独立</strong><strong>”</strong></p>
-<p>
-马英九之后也召开了新闻发布会，他表示，和习近平会晤的气氛“很融洽，而且非常正面。”他发现习近平“讨论问题的时候相当务实、弹性、和坦率”。</p>
-<p>
-马英九透露，双方会谈的主要重点第一就是巩固九二共识，维持台海和平的现状。他当面告诉习近平，两岸在1992年达成“九二共识”，内容就是：海峡两岸均坚持一个中国原则，但对其含义认知有所不同。可以以口头声明的方式各自表达。马英九强调，这就是九二共识的“一中各表”。台湾的表述不涉及“两个中国、一中一台、台湾独立”，因为这些都是“中华民国宪法所不容许的”。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18833763/18833695" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18833695_401,00.jpg" alt="Taiwan Singapur Treffen Ma Ying-jeou und Xi Jinping" title="马英九：台湾的民众感受特别深刻的就是有关安全与尊严的问题。"></a>
-<p>马英九：台湾的民众感受特别深刻的就是有关安全与尊严的问题。</p>
-</div> <p>
-马英九向记者表示，两岸关系非常复杂，涉及内政、外交、军事、经济。“全世界没有第二个像两岸关系这样的关系”。此次和习近平会晤的第二个主题就是“降低敌对状态，和平处理争端”。马英九特别向习近平指出，台湾的民众感受特别深刻的就是有关安全与尊严的问题。希望习近平和大陆方面对此能够有所了解。台湾方面希望“不论是在政治、军事、涉外、社会、文化、法律等各个领域的争议，都能够有和平的方式解决”。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E9%A9%AC%E4%BC%9A%E4%B8%A4%E5%B2%B8%E4%B8%8D%E5%86%8D%E5%A4%84%E4%BA%8E%E5%86%B2%E7%AA%81%E5%AF%B9%E7%AB%8B/a-18833647" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“习马会”:”两岸不再处于冲突对立“</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>备受各界关注的“马习会”周六上演，两人公开握手后，习近平和马英九先后表了讲话。习近平表示，他相信两岸双方共同努力，坚持92共识，增进两岸同胞福祉。马英九在讲话中提出5点主张，其中包括巩固两岸共识、降低敌对状态和扩大两岸交流。
-(07.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E4%B9%A0%E5%85%88%E7%94%9F%E8%A7%81%E9%A9%AC%E5%85%88%E7%94%9F/a-18833477" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泽林视点：习先生见马先生</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周六，中国的国家主席将同台湾的总统握手，这是66年来的第一次。德国之声专栏作者泽林认为，北京方面的一项禁忌被打破，但也仅限于此。 (07.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%BC%9A%E9%80%81%E5%8F%B0%E6%B9%BE%E4%BB%80%E4%B9%88%E7%A4%BC/a-18829836" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：习近平会送台湾什么礼？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>“马习会”将对两岸未来作出承诺吗？时评人长平认为，马英九被要求严守程序，习近平却如独行大侠，这种不对等制度性决定了任何承诺都不可靠。 (05.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%A9%AC%E8%8B%B1%E4%B9%9D%E6%84%BF%E5%81%9A%E6%90%AD%E6%A1%A5%E4%BA%BA-%E6%9C%9B%E9%A2%86%E5%AF%BC%E4%BA%BA%E4%BC%9A%E9%9D%A2%E5%B8%B8%E6%80%81%E5%8C%96/a-18829418" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">马英九愿做搭桥人 望领导人会面常态化</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾总统马英九周四表示希望“马习会”成为两岸领导人会面常态化第一步。民进党总统参选人蔡英文就此表示，若顺利当选，任内不排除与习近平会面。 (05.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B9%A0%E9%A9%AC%E4%BC%9A%E6%98%AF%E5%8F%8C%E6%96%B9%E6%A3%8B%E7%9B%98%E4%B8%8A%E7%9A%84%E6%A3%8B%E5%AD%90/a-18825841" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访："习马会是双方棋盘上的棋子"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾总统马英九与中国国家主席习近平在新加坡的会面，将是海峡两岸最高领导人首次会晤。中国政治和历史学者章立凡就此接受了德国之声的专访。
-(04.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>马英九特别提出，台湾民众在参加国际非政府组织活动时“往往遭遇到一些挫折。”同时，政府在参加区域经济整合等国际活动时也会“受到一些干扰”。马英九向习近平提出，希望这种情况能够减少。马透露，习近平已经许诺将来会对“个别的情况进行适当的处理”。</p>
-<p>
-<strong>对大陆部署导弹的忧虑</strong></p>
-<p>
-马英九在和习近平会面时也提及了台湾民众对大陆军事部署的担忧。尤其是众所周知的“朱日和”合同战术训练基地和导弹部署。马英九说，习近平表示这些军事部署是整体性的，基本上都不是针对台湾人民的。马英九表示，这是两岸领导人之间第一次谈这个问题，他已经至少把这个问题提出来，告诉习近平台湾民众对这个问题有疑虑。也希望请他能够重视。</p>
-<p>
-马英九还强调，在加入包括各种自由贸易组织，区域或各种投资开发银行等区域经济整合组织的问题上，不应该有“谁先加入，谁后加入”的问题。据称，习近平愿意就相关问题进行讨论。也欢迎台湾加入亚投行，“一带一路”等中国政府推动的经济发展计划。</p>
-<p>
-习近平和马英九在谈话中还谈及了两岸之间历史遗留的许多问题。马英九表示，这些问题无法立即得以解决，必须要以很务实的态度来处理。“如果贸然处理一些过渡敏感的问题，往往会增加困扰。”作为台湾总统，马英九表示：“维持两岸的和平稳定，是台湾主流的民意。未来两岸关系的发展也要看民心的向背。”他特别强调：“两岸要在尊严、尊重、诚心、善意的基础上建立两岸的关系。才能够拉近两岸心里的距离。”马英九特别希望双方能够“化干戈为玉帛，要和平，不要有战争。”</p>
-<p>
-<strong>不管黑猫白猫……？</strong></p>
-<p>
-在记者会现场，有一位一直和马英九处于对立状态的台湾媒体人在没有被允许提问的情况下，多次扰乱他人提问，自己强硬提出“马英九在习近平面前是否有提及中华民国是事实存在”的问题。马英九首先对此视而不见，后来提及来新加坡之前也有台湾记者问出类似问题。他表示，与习近平会晤的时候讲了这个问题。在谈及为什么不能够表述“两个中国、一中一台、台湾独立”时，他明确表述了“中华民国宪法不容许”的立场。马英九说，这是他“一个字，一个字”讲出的内容，“一点都没有忽略在这些立场上站稳一个中华民国总统所应该有的立场。”</p>
-<div>
-<p>
-此次的习马会除了马英九提出的“维系两岸繁荣的五点主张”以外，没有太多实质性的内容。双方均重点突出了“九二共识”的地位和政治意义。马英九提及了一些国外观察家有关九二共识内容含糊的批评，甚至有些人将其笑称为“非常含混的杰作”。就此，他立场坚定的表示：“不管它（九二共识）含不含混，它能解决问题。这个最重要。” </p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18833763/18834386" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18834386_404,00.jpg" alt="Taiwan China Treffen Ma Ying-jeou und Xi Jinping - Protest" title="周六在台北经济部门前抗议马习会的民众。"></a>
-<p>周六在台北经济部门前抗议马习会的民众。</p>
-</div> <p>
-<strong>美国：台海稳定符合美国利益</strong></p>
-<p>
-美国国务院发言人柯比(John Kirby)周六晚间表示，美国对两岸领导人会晤表示赞扬。他还指出这是近年来台海关系中取得的历史性进展。“台湾海峡的和平与稳定符合美国的长远利益。美国希望双方今后能有进一步的举动，在相互尊重的基础上增进联系、减少对峙、促进稳定。”</p>
-<p>
-周日凌晨，马英九搭乘专机返抵台湾桃园机场。据台湾中央社报道，走下飞机的马英九“精神奕奕，满脸笑容，开心地挥手”。而在机场外围，既有支持马英九的人士前来迎接，也有台联青年军等团体前来抗议。警方则事先部署了警力，将两派人马予以有效分隔，因此未发生严重冲突。</p>
-</div>
 </p>
 <p>
 	<small> ============== 2天前</small>
