@@ -21,7 +21,7 @@
 </h2>
 <p>台湾陆委会周一（9号）在立法院要求下公布了马英九与习近平在新加坡闭门会面的谈话内容，但其仅公布马的部份，习的讲话内容则不包括在内。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151109_uk_china_steel_dumping" target="bbc-mirror">英钢铁业者：政府应对中国倾销采取措施</a>
 </h2>
@@ -51,19 +51,19 @@
 </h2>
 <p>尼泊尔警方表示，包括前国家队队长和守门员在内的5名球员因为在2011年世界杯预选赛中踢假球而被指控犯有“叛国罪”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_myanmar_election_vote" target="bbc-mirror">缅甸大选：民众正在等待开票结果</a>
 </h2>
 <p>缅甸民众正在等待25年来第一次公开竞争的大选开票结果。投票在周日下午结束，目前计票工作还在进行中。一名政府官员表示，结果将在周一稍晚出炉。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_myanmar_election_vote" target="bbc-mirror">缅甸大选：军方表示将尊重选举结果</a>
 </h2>
 <p>缅甸大选投票结束，点票正在进行。国防军总司令敏昂莱表示，希望选举结果将会建立一个稳固的民主体制。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_uk_syria_military" target="bbc-mirror">英军首领：未能在叙对IS空袭使盟国失望</a>
 </h2>
