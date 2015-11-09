@@ -27,7 +27,7 @@
 </h2>
 <p>BBC中文网记者子川请圣彼得堡国立大学教授分析中俄经贸关系发展前景。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_xi_ma_close_door_meeting" target="bbc-mirror">台公布 “习马会”闭门会议马英九发言内容</a>
 </h2>
