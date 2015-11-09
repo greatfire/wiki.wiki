@@ -14,6 +14,76 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.rmjdw.com//guanzhuzhongguo/20151109/15230.html" target="rmjd-mirror">广东纪委称省国资委原主任刘富才拒回国 </a>
+</h2>
+<p>
+	  <p class="detailPic" style="text-align: center;">
+	<span style="font-size:18px;"><img alt="" height="364" src="http://www.rmjdw.com/uploads/allimg/151109/0S151N24-0.jpg" width="454"></span></p>
+<p class="picIntro" style="text-align: center;">
+	<span style="font-size:18px;">广东省国资委原党委书记刘富才（资料图） 来源：新华网</span></p>
+<p>
+	<span style="font-size:18px;">一些小问题可能人人都有，但我真找不到有什么严重违纪问题。 　　 　　</span></p>
+<p>
+	<span style="font-size:18px;">——刘富才曾如此自辩</span></p>
+<p>
+	<span style="font-size:18px;">信息时报讯（记者刘军） 未向组织报告擅自出国，以身体有病为由长达1年多不归，在省纪委宣布对其立案调查后，拒不配合组织调查……最新一期《广东党风》杂志刊登省国资委原主任刘富才案，披露除“外逃”情节外，刘富才还存在长期占用下属企业车辆归个人使用、在本单位和下属企业报销应由个人及亲属支付的费用等违反廉洁自律的问题。</span></p>
+<p>
+	<span style="font-size:18px;"><strong>违纪行为1</strong></span></p>
+<p>
+	<span style="font-size:18px;"><strong>未经报告擅自出国未归</strong></span></p>
+<p>
+	<span style="font-size:18px;"><strong>今年7月2日，省纪委调查组负责人拨出了一通不寻常的越洋电话。电话线的另一头，是拥有43年党龄，现已退休3年多的省国资委原主任刘富才。面对省纪委下达的“最后通牒”，他自称“反反复复地在脑海中过滤，真找不到有什么严重违纪的事情”，并一再以身体不佳、不能坐长途飞机为由，拒绝归国配合案件调查。</strong></span></p>
+<p>
+	<span style="font-size:18px;">“你作为一名党员领导干部，应按组织要求执行，这是党性的体现。”这位负责人义正辞严地强调。然而，在随后10天的要求期限内，省纪委始终没有等到刘富才的幡然醒悟。</span></p>
+<p>
+	<span style="font-size:18px;">经查，刘富才于2014年4月25日，未向组织报告擅自出国。此后，省国资委多次致电要求其回国说明情况，刘富才以身体有病为由长达1年多不归。今年7月，纪检监察机关致电刘富才，宣布省纪委对其立案决定，并明确要求其按期回国接受组织调查，刘富才仍不回国，拒不配合组织调查。</span></p>
+<p>
+	<span style="font-size:18px;"><strong>存“外逃”情节</strong></span></p>
+<p>
+	<span style="font-size:18px;">2014年4月25日</span></p>
+<p>
+	<span style="font-size:18px;">未向组织报告擅自出国，此后以身体有病为由长达1年多不归</span></p>
+<p>
+	<span style="font-size:18px;">2015年7月</span></p>
+<p>
+	<span style="font-size:18px;">在省纪委宣布对其立案调查后仍不回国，拒不配合组织调查</span></p>
+<p>
+	<span style="font-size:18px;"><strong>违纪行为2</strong></span></p>
+<p>
+	<span style="font-size:18px;"><strong>授意企业购豪车给自己用</strong></span></p>
+<p>
+	<span style="font-size:18px;">同时，刘富才还存在长期占用下属企业车辆归个人使用、在本单位和下属企业报销应由个人及亲属支付的费用等违反廉洁自律的问题。</span></p>
+<p>
+	<span style="font-size:18px;">据披露，刘富才于2008年7月授意下属企业划拨90万元购买<a href="http://car.auto.ifeng.com/producer/20714" target="_blank">日产</a>豪华越野车一辆，长期归个人使用，直到2013年2月才将车归还该企业。</span></p>
+<p>
+	<span style="font-size:18px;">此外，2008年8月至2013年2月，刘富才利用职务上的便利，将应当由本人及亲属支付的费用16多万元，在本单位及下属企业报销。上述行为已构成严重违纪。日前，经省纪委、省监察厅研究并报省委、省政府批准，决定给予刘富才开除党籍处分；由省监察厅报请省政府批准取消其退休待遇；收缴其违纪所得。</span></p>
+<p>
+	<span style="font-size:18px;"><strong>违反廉洁自律</strong></span></p>
+<p>
+	<span style="font-size:18px;">2008年7月</span></p>
+<p>
+	<span style="font-size:18px;">授意下属企业划拨90万元购买日产豪华越野车一辆，长期归个人使用</span></p>
+<p>
+	<span style="font-size:18px;">2008年8月至2013年2月</span></p>
+<p>
+	<span style="font-size:18px;">利用职务便利，将应当由本人及亲属支付的费用16多万元，在本单位及下属企业报销。</span></p>
+<p>
+	<span style="font-size:18px;">省纪委：违纪主要发生在国资委任期</span></p>
+<p>
+	<span style="font-size:18px;">省纪委指出，党的十八大以来，党中央把严明党的政治纪律、政治规矩和组织纪律提升到新的高度，反复强调让纪律立起来、严起来。</span><br>
+	 </p>
+<p>
+	<span style="font-size:18px;">然而，刘富才依然故我、目无法纪，置党纪党于无物，将自己置于党纪党规之上，影响恶劣。</span></p>
+<p>
+	<span style="font-size:18px;">值得注意的是，刘富才违反廉洁自律规定的行为，主要发生在他担任省国资委主要领导期间。刘富才将所在单位与管辖企业视作自己的“后花园”和“自留地”，想干什么就干什么，想拿什么就拿什么，错误地认为“小贪不怕，少拿没事”，持权轻纪，观念错置。其行为表面上看是“贪小便宜”“图小利益”，本质上却是党性不强的表现。</span></p>
+<p>
+	<span style="font-size:18px;">刘富才严重违纪案的严肃查处释放了一个信号：对于违反党纪，不管涉及到谁，不管职务高低、党龄长短、是否退休、身在何处，都要一查到底，绝不姑息！</span></p>
+
+      
+      </p>
+<p>
+	<small> ============== 3分钟前</small>
+</p><h2>
 	<a href="http://www.rmjdw.com//yongguandangan/20151106/15228.html" target="rmjd-mirror">宁夏政府副主席白雪山接受调查 </a>
 </h2>
 <p>
@@ -1234,19 +1304,6 @@
 	</div>
 </div>
 <br></p>
-<p>
-	<small> ============== 69天前</small>
-</p><h2>
-	<a href="http://www.rmjdw.com//tebiebaodao/20150901/15164.html" target="rmjd-mirror">人民监督网发布安卓版 可以免翻墙浏览 </a>
-</h2>
-<p>
-	  <span style="font-size:18px;">我们发布了人民监督网安卓版 <a href="https://play.google.com/store/apps/details?id=org.greatfire.rmjdw" target="_blank">https://play.google.com/store/<wbr></wbr>apps/details?id=org.greatfire.<wbr></wbr>rmjdw</a> 可以免翻墙访问人民监督网所有内容。<br><br>
-此外我们的自由浏览：<br>
-直接下载地址 <a href="https://github.com/greatfire/z/raw/master/FreeBrowser.apk" target="_blank">https://github.com/greatfire/<wbr></wbr>z/raw/master/FreeBrowser.apk</a><br>
-Play下载地址 <a href="https://play.google.com/store/apps/details?id=org.greatfire.freebrowser" target="_blank">https://play.google.com/store/<wbr></wbr>apps/details?id=org.greatfire.<wbr></wbr>freebrowser</a><br>
-推荐使用直接下载版本。 Google Play不允许App进行自动升级，直接下载版本没有这个问题，<wbr></wbr>可以免翻墙升级。</span>
-      
-      </p>
 <p>
 	<small> ============== 69天前</small>
 </p>
