@@ -17,6 +17,34 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H2VM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯田径运动员面临全球禁赛可能</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）世界反兴奋剂机构（WADA）的独立调查小组在11月9日发表的报告中指出，国际田联（IAAF）以及俄罗斯田径界存在严重腐败问题，让上述两个机构无力开展真正的、有效的反兴奋剂工作。</p>
+<p>
+世界反兴奋剂机构之所以展开针对俄罗斯田径界的调查，源于去年12月德国电视一台ARD播出的一部纪录片"秘密使用兴奋剂 - 俄罗斯是怎么打造冠军的"（Geheimsache Doping - Wie Russland seine Sieger macht）。片中揭露了俄罗斯体坛存在的系统化的使用禁药的现象。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18837544/18836874" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18836874_401,00.jpg" alt="WADA PK zum Russland Ausschluss " title="世界反兴奋剂机构11月9日召开新闻会，公布俄罗斯田径界禁药使用情况调查报告"></a>
+<p>世界反兴奋剂机构11月9日召开新闻会，公布俄罗斯田径界禁药使用情况调查报告</p>
+</div> <p>
+世界反兴奋剂机构的独立调查小组在调查过程中发现，俄罗斯田径界存在运动员付钱贿赂检测人员，防止检查结果曝光，甚至摧毁尿样以销毁证据等现象。</p>
+<p>
+调查小组的指责对象也包括国际田联前任主席迪亚克（Lamine Diack），指其涉嫌收受来自俄罗斯田径界的贿赂。</p>
+<p>
+世界反兴奋剂机构建议国际田联对俄罗斯田径运动员实行全球禁赛的惩罚，并对5名俄罗斯运动员进行终身禁赛。</p>
+<p>
+国际田联9日表示，世界反兴奋剂机构的报告和指责令其感到震惊，特别是关于前任国际田联主席迪亚克的指责。国际田联同时宣布，将对报告提出的问题进行核实，如果情况属实，则会就如何处罚俄罗斯运动员一事做出决定。</p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H2Ud?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国足协主席辞职</a>
 </h2>
 <p>
@@ -399,7 +427,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H22h?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">昂山素季政党称赢得逾70%席位</a>
 </h2>
@@ -676,57 +704,6 @@ rechts
 <b>军方会如何反应？</b></p>
 <p>
 昂山素季领导的政党"全国民主联盟"预计在25年后的大选中还会胜出。缅甸国内在大选前没有进行选民民意调查，但是外界普遍看好"全国民主联盟"。</p>
-<p>
-缅甸国内以及国际社会比较关注的一个问题是，如果"全国民主联盟"赢得议会大选，缅甸军方会做出何等反应？吴登盛总统此前虽然强调，他本人和缅甸军方将领会"尊重选举结果"。不过人权组织"人权观察"（Human Rights Watch）提醒说，吴登盛的表态，不表示"他手下的人也会听从指挥"。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18834992/18834254" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18834254_401,00.jpg" alt="Myanmar Parlamentswahl" title="2015年缅甸议会大选"></a>
-<p>2015年缅甸议会大选</p>
-</div> <p>
-众多驻缅甸的外交代表已经呼吁该国民众，接受民主原则。德国驻缅甸大使韦伯-洛驰（Christian-Ludwig Weber-Lortsch）在一部视频讲话中说："今天的对手有可能成为明天的伙伴。"</p>
-<p>
-<b>境外投票站出现混乱</b></p>
-<p>
-昂山素季本人以及她的支持者已经表示大选存在舞弊现象，指出投票不是完全自由和公正地进行，以及境外缅甸选民在投票时出现的混乱现象。</p>
-<p>
-此次议会选举是一次决定缅甸未来走向的命运性大选。新选出的议会将在明年初投票选出总统。根据缅甸宪法，总统的直系亲属不得是外国国籍。而昂山素季的亡夫和儿子都是英国国籍，因此她本人无缘总统职位。不过现年70岁的昂山素季此前表示，如果自己的政党获胜，她本人即使不当总统也将领导新政府，而且只接受一位认同"全国民主联盟"政策的人士出任缅甸新总统。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H1qC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸25年来首次议会大选投票结束</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）近千名国际观察员和数万名缅甸本国观察员对缅甸周日（11月8日）的议会大选进行监督。国际观察员对选举程序提出的主要批评之处在于，无法对将近50万的缅甸军方人员及家属的选票进行监督，因为这些选民在大选举行的前一天已经投票。缅甸大选欧洲选举观察团的领队、德国自民党（FDP）成员拉姆斯多夫（Alexander Graf Lambsdorff）指出，"如果允许我们派观察员前往军营等地监督投票情况，那么选举的程序会才算更加透明。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18834992/18834991" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18834991_401,00.jpg" alt="Myanmar Wahlen 2015" title="缅甸有3000多万资格选民"></a>
-<p>缅甸有3000多万资格选民</p>
-</div> <p>
-周日这次议会大选是缅甸25年来首次举行的公开大选。3000多万缅甸资格选民被号召参与投票。上一次缅甸议会大选在1990年举行，当时缅甸最大的反对党"全国民主联盟"（NLD）获得压倒性胜利。时任缅甸军政府拒绝承认这一选举结果，宣布结果作废。"全国民主联盟"的主席昂山素季在1990年选举之后的21年里，有15年时间处于软禁状态，直到2010年年底获释。</p>
-<p>
-2011年，由缅甸军方支持的国民政府上台，结束了该国近半个世纪之久的军政权。新总统吴登盛仍是军人出身，上台后展开了一系列改革措施，也放宽了对媒体的管制，几次释放政治犯。昂山素季在2012年获得了缅甸国会里的一个席位。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18834992/18834260" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18834260_401,00.jpg" alt="Myanmar Parlamentswahl Aung San Suu Kyi" title="缅甸“全国民主联盟”政党领袖昂山素季"></a>
-<p>缅甸“全国民主联盟”政党领袖昂山素季</p>
-</div> <p>
-<b>军方会如何反应？</b></p>
-<p>
-昂山素季领导的政党"全国民主联盟"预计在25年后的大选中还会胜出。缅甸国内没有进行选民民意调查，但是外界普遍看好"全国民主联盟"。昂山素季本人已经完成了投票。周日一早，就有数百名支持者在投票站前欢迎昂山素季的到来。</p>
 <p>
 缅甸国内以及国际社会比较关注的一个问题是，如果"全国民主联盟"赢得议会大选，缅甸军方会做出何等反应？吴登盛总统此前虽然强调，他本人和缅甸军方将领会"尊重选举结果"。不过人权组织"人权观察"（Human Rights Watch）提醒说，吴登盛的表态，不表示"他手下的人也会听从指挥"。</p>
 
