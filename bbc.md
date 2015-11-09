@@ -69,7 +69,7 @@
 </h2>
 <p>一万多名苹果公司员工提出集体诉讼，认为公司在下班前检查随身所带物品，以防偷窃的做法令人感到羞辱和低下。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_russian_egypt_tourists_memorial" target="bbc-mirror">空难：俄国接回逾万游客圣彼得堡追悼逝者</a>
 </h2>
