@@ -75,7 +75,7 @@
 </h2>
 <p>文章说，习马会凸现了美国与台湾总统热门人选，民进党主席蔡英文之间的分歧。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_myanmar_election_nld" target="bbc-mirror">缅甸全国民主联盟称有信心赢得执政地位</a>
 </h2>
