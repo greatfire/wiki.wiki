@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://hisbig.com/imghp"
+                <!-- <td><a href="http://gfss.cc.wallpai.com/scholar/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://scholar.ppx.pw/">http://scholar.ppx.pw/</a></li>
-    <li><a href="http://www.guge.link/imghp">http://www.guge.link/imghp</a></li>
+<li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
     <li><a href="http://www.fcczp.com/scholar/">http://www.fcczp.com/scholar/</a></li>
+    <li><a href="http://gfsoso.hao136.com/">http://gfsoso.hao136.com/</a></li>
+    <li><a href="http://googo.cf/imghp">http://googo.cf/imghp</a></li>
     <li><a href="http://whatsoo.com/">http://whatsoo.com/</a></li>
-    <li><a href="https://www.ppx.pw/imghp">https://www.ppx.pw/imghp</a></li>
     </ul>

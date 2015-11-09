@@ -27,7 +27,7 @@
 </h2>
 <p>国际反兴奋剂委员会发表报告，指责俄罗斯政府串通实验室，使用并隐暪田径运动员服用禁药，建议国际奥委会全面禁止俄罗斯田径选手参赛。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_china_climate_sea_level" target="bbc-mirror">报告：气温升4度 上海天津等城市将被淹</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>国际奥委会属下的世界反运动禁药局（WADA）发表独立委员会调查报告，严厉指责俄国的运动员和官员。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_un_climate_warning" target="bbc-mirror">联合国就大气温室效应气体浓度发出警告</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>日本内阁官房长官菅义伟就中国国家主席习近平与台湾总统马英九举行的会谈评论说：“我们一边期待中台间的动向有利地区和平与安定，一边希望充分注视今后（中台形势）的推移”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_cr_xi-ma_meeting_what_change" target="bbc-mirror">点评中国：习马会究竟改变了什么？</a>
 </h2>
