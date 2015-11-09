@@ -21,7 +21,7 @@
 </h2>
 <p>尼泊尔警方表示，包括前国家队队长和守门员在内的5名球员因为在2011年世界杯预选赛中踢假球而被指控犯有“叛国罪”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_myanmar_election_vote" target="bbc-mirror">缅甸大选：军方表示将尊重选举结果</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>英国最高军事指挥官表示，英军未能在叙利亚对“伊斯兰国”极端组织发动空袭，使盟国感到失望。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151108_sibling_clever" target="bbc-mirror">研究：出生顺序影响智商、健康和性取向？</a>
 </h2>
