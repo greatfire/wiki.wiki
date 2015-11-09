@@ -47,7 +47,7 @@
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H2WH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">软件更新也没用？ 大众赔偿将“因国而异”</a>
 </h2>
@@ -334,7 +334,7 @@ rechts
 尽管如此，新兴国家市场的疲软仍是引起业界的担忧。德国外贸联合会主席博尔内尔说："考虑到（新兴国家经济停滞不前）有可能给世界经济带来的风险与隐患，我们也要保持警惕。从中长期来看，我们要做好准备应对世界经济景气放缓的局面。世界经济增长减缓势必对我们在全球的销售市场产生影响，特别是在金砖国家。"虽然目前欧元走低和能源价格低廉，但这些都无法持久性地刺激外贸增长。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H2Kv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“欧盟有分崩离析的危险”</a>
 </h2>
@@ -546,7 +546,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H22y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">沈阳遇最重雾霾 都是供暖惹的祸？</a>
 </h2>
