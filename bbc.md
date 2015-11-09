@@ -57,7 +57,7 @@
 </h2>
 <p>据联合国科学家估计，大气中的二氧化碳、甲烷和一氧化二氮浓度目前达到了至少80万年来的最高点。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_internet_music_censorship_china" target="bbc-mirror">沉默是金：中国将加强管理网络音乐</a>
 </h2>
