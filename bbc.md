@@ -33,7 +33,7 @@
 </h2>
 <p>德国足协主席尼尔斯巴赫宣布辞职。据悉，他的下台很可能与2006世界杯主办权贿选案的丑闻有关。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_ana_xi_ma_meeting" target="bbc-mirror">观点：习马会“看上去很美”</a>
 </h2>
@@ -93,25 +93,25 @@
 </h2>
 <p>尽管在25年来缅甸首次举行的公开竞争的大选中有四分之一的议席留给了军方，但反对党全国民主联盟有希望赢得争夺议席中超过三分之二的议席。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_myanmar_election_nld" target="bbc-mirror">缅甸部分点票结果 昂山素季党遥遥领先</a>
 </h2>
 <p>缅甸反对党全国民主联盟表示，他们对大选中赢得胜利充满信心。官方目前公布了54个议席的结果，全国民主联盟赢得48个议席。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_myanmar_election_nld" target="bbc-mirror">缅甸大选部分点票结果 昂山素季党遥遥领先</a>
 </h2>
 <p>缅甸反对党全国民主联盟表示，他们对大选中赢得胜利充满信心。官方目前公布了54个议席的结果，全国民主联盟赢得48个议席。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_myanmar_election_nld" target="bbc-mirror">缅甸公布点票结果 昂山素季党遥遥领先</a>
 </h2>
 <p>在25年来缅甸首次举行的公开竞争的大选中有四分之一的议席留给了军方，但反对党全国民主联盟有希望赢得争夺议席中超过三分之二的议席。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_tibet_anti_graft_religion" target="bbc-mirror">中共在西藏反腐还包括反对信仰宗教</a>
 </h2>
