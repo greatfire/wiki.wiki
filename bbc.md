@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151109_uk_cameron_cbi_eu" target="bbc-mirror">英首相：若谈判破裂 英国留欧将成问题</a>
+</h2>
+<p>英国首相卡梅伦表示，他对欧盟实现改革是“极度认真的”。他表示，如果他和欧盟谈判破裂，“我们需要问自己，这还是我们想加入的组织吗？“</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151109_uk_steel_boss_death" target="bbc-mirror">公司濒临倒闭　英钢铁大亨儿子堕楼身亡</a>
 </h2>
 <p>英国一名钢铁大亨的儿子疑因公司濒临倒闭，从其位于伦敦的8层高寓所跃下身亡。警方初步认为事件没有可疑，但是仍然会继续调查。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>国民党公布说，该党主席朱立伦将在周二（10日）前往美国访问，行程只有“4.5日”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151109_press_review" target="bbc-mirror">英媒：“习马会”彰显美国与民进党之间分歧</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>西藏党委书记周一表示，中共在西藏地区的反腐内容还包括那些暗地里信仰宗教而且试图去朝拜达赖喇嘛的官员。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151109_fooc_guatemala_new_leader" target="bbc-mirror">记者来鸿：不贪不偷还会搞笑的新总统</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_nepal_football_treason" target="bbc-mirror">尼泊尔足球选手世界杯涉嫌作假被控叛国</a>
 </h2>
 <p>5名尼泊尔国家足球队的前队员涉嫌在2011年参加世界杯足球赛资格赛的时候踢假球，现在被依叛国罪起诉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151109_coc_father_wish_xi-ma_meeting" target="bbc-mirror">大家看中国： 如果父亲能看到“习马会”的话</a>
-</h2>
-<p>今天在电视看到习马会在新加坡握手一刻，两岸历史定位刹那间让我热泪盈诓。很感动！真希望我父亲能看到两岸领导人今天握手这一刻！</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
