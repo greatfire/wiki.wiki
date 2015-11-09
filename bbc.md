@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151109_china_pollution" target="bbc-mirror">图辑：中国东北地区严重雾霾天气</a>
+</h2>
+<p>中国东北三省——辽宁、吉林和黑龙江都出现严重雾霾，空气极度污染，沈阳PM2.5曾破千。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_apec_g20_china_attend" target="bbc-mirror">习近平将出席G20峰会与APEC南海议题再受关注</a>
 </h2>
 <p>中国外交部周一宣布，中国国家主席习近平将出席14至16日的G20峰会，并于17至19日赴菲律宾出席APEC，地中海及南海议题届时将是会被关注。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151108_china_taiwan_press_reaction" target="bbc-mirror">台湾舆论广泛评论“习马会”</a>
 </h2>
 <p>从一中各表、国共共识，从历史上到对总统候选人蔡英文的可能影响，“习马会”是台湾网络、报纸、电视继续关注的焦点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/11/151108_ana_myanmar_election" target="bbc-mirror">观察：缅甸选举只是国家转型的第一步</a>
-</h2>
-<p>缅甸民主投票之举值得赞赏，但这并不表明缅甸已经成为民主国家。这次选举最多只能称为在军方掌控之下的“民主”选举。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
