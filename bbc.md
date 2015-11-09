@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_xi_ma_meeting_japan_official" target="bbc-mirror">日本官方正式对“习马会”作出反应</a>
+</h2>
+<p>日本内阁官房长官菅义伟就中国国家主席习近平与台湾总统马英九举行的会谈评论说：“我们一边期待中台间的动向有利地区和平与安定，一边希望充分注视今后（中台形势）的推移”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_apec_g20_china_attend" target="bbc-mirror">习近平将出席G20峰会与APEC南海议题再受关注</a>
 </h2>
 <p>中国外交部周一宣布，中国国家主席习近平将出席14至16日的G20峰会，并于17至19日赴菲律宾出席APEC，地中海及南海议题届时将是会被关注。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151108_russian_egypt_tourists_memorial" target="bbc-mirror">空难：俄国接回逾万游客圣彼得堡追悼逝者</a>
 </h2>
 <p>莫斯科8日表示，过去24小时内已经从埃及接回11，000名俄国游客。同天圣彼得堡在大教堂举行仪式，追悼罹难者。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151108_china_taiwan_press_reaction" target="bbc-mirror">台湾舆论广泛评论“习马会”</a>
-</h2>
-<p>从一中各表、国共共识，从历史上到对总统候选人蔡英文的可能影响，“习马会”是台湾网络、报纸、电视继续关注的焦点。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
