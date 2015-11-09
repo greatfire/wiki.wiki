@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_un_climate_warning" target="bbc-mirror">联合国就大气温室效应气体浓度发出警告</a>
+</h2>
+<p>据联合国科学家估计，大气中的二氧化碳、甲烷和一氧化二氮浓度目前达到了至少80万年来的最高点。</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_internet_music_censorship_china" target="bbc-mirror">沉默是金：中国将加强管理网络音乐</a>
+</h2>
+<p>中国将加强管理网络音乐，特别是针对音乐内容的管理，此举将进一步收紧对中国互联网本来已经很严格的控制。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_taiwan_9_kmt" target="bbc-mirror">国民党主席兼总统候选人朱立伦即将访美</a>
 </h2>
 <p>国民党公布说，该党主席朱立伦将在周二（10日）前往美国访问，行程只有“4.5日”。</p>
@@ -57,13 +69,13 @@
 </h2>
 <p>5名尼泊尔国家足球队的前队员涉嫌在2011年参加世界杯足球赛资格赛的时候踢假球，现在被依叛国罪起诉。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151109_coc_father_wish_xi-ma_meeting" target="bbc-mirror">大家看中国： 如果父亲能看到“习马会”的话</a>
 </h2>
 <p>今天在电视看到习马会在新加坡握手一刻，两岸历史定位刹那间让我热泪盈诓。很感动！真希望我父亲能看到两岸领导人今天握手这一刻！</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151109_china_pollution" target="bbc-mirror">图辑：中国东北地区严重雾霾天气</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>美国一直在两岸关系和亚太区域中扮演重要角色。当两岸关系产生突破式进展时，美国的对台政策是否也会相应出现一些调整？BBC中文网就此问题以邮件形式专访在美国华盛顿的两岸问题专家葛来仪。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_shenyang_air_pollution" target="bbc-mirror">沈阳遭最重雾霾 严重污染天气将持续三天</a>
-</h2>
-<p>据新华网周一（9号）消息，中国东北老工业基地辽宁省遇重污染。其中，省会沈阳市的空气质量为极重污染，遭最重雾霾。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_shenyang_air_pollution" target="bbc-mirror">中国东北雾霾严重 沈阳PM2.5曾破千</a>
-</h2>
-<p>据新华网周一（9号）消息，中国东北老工业基地辽宁省遇重污染。其中，省会沈阳市的空气质量为极重污染，遭最重雾霾。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
