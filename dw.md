@@ -42,7 +42,7 @@
 令那些受害家庭一直不解的是，为何恰恰是他们的父亲、丈夫、兄弟、姐妹被杀害。约翰说："如果她能说出为什么会选择那些受害者，那么也就可以解开困扰在很多家庭心中的一个问题。对这些家庭来说这是一个沉重的心理负担，她的回答可以消除他们心里的阴影。"</p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H3Rm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：祝福你，缅甸！</a>
 </h2>
@@ -493,7 +493,7 @@ TPP12个参与国加起来所占全球经济的比重达到了40%。TPP成员国
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H2ev?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">沙特今年遭处决人数达20年之最</a>
 </h2>
