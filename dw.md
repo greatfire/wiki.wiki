@@ -280,7 +280,7 @@ rechts
 赫尔穆特·施密特的主治医生证实，施密特于2015年11月10日下午在汉堡去世。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H3Ms?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"双11"阿里巴巴办"春晚"打的什么牌？</a>
 </h2>
@@ -666,7 +666,7 @@ TPP12个参与国加起来所占全球经济的比重达到了40%。TPP成员国
 图斯克已邀请欧盟各国首脑及政府领导人周四举行会谈，就难民危机进行磋商。预定周三在马耳他举行的欧盟-非洲峰会也将移民问题排入议程。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H2YF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟各国分歧依旧 难民分配难达共识</a>
 </h2>
