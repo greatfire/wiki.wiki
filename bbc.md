@@ -99,7 +99,7 @@
 </h2>
 <p>英国主流报章周二关注了习近平在英国喝的啤酒在中国爆红、沈阳出现的雾霾还有欧安组织体调降全球经济增长。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151110_vid_smog_ne" target="bbc-mirror">视频：中国东北遭遇严重雾霾天气</a>
 </h2>
