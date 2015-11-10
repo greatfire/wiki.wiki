@@ -234,7 +234,7 @@ rechts
 不久之后，在阔别党代会十二年之后，施密特在柏林的社民党党代会上发表了一篇备受瞩目的演讲。尽管与自己党派有过各种疏离，但是施密特毕生都是一位坚定投入的社会民主主义者。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQJx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：施密特——以世界为家</a>
 </h2>
@@ -508,7 +508,7 @@ TPP12个参与国加起来所占全球经济的比重达到了40%。TPP成员国
 但是在国内，奥巴马却又反复地通过妖魔化中国以换取国会对TPP的支持。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H2p6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：“形单影只”默克尔</a>
 </h2>
