@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://g.linkscholar.org/"
+                <!-- <td><a href="http://www.googfen.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="http://www.googfen.com/">http://www.googfen.com/</a></li>
-    <li><a href="http://hk.kuaiso.com/">http://hk.kuaiso.com/</a></li>
-    <li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
-    <li><a href="http://g.linkscholar.org/">http://g.linkscholar.org/</a></li>
-    <li><a href="http://www.gufen163.com/">http://www.gufen163.com/</a></li>
+    <li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
+    <li><a href="http://www.fcczp.com/imghp">http://www.fcczp.com/imghp</a></li>
+    <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
+    <li><a href="http://www.ggooo.net/imghp">http://www.ggooo.net/imghp</a></li>
     </ul>

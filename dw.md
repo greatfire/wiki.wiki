@@ -47,7 +47,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H2WH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">软件更新也没用？ 大众赔偿将“因国而异”</a>
 </h2>
@@ -383,7 +383,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H22h?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">昂山素季政党预计将获压倒性胜利</a>
 </h2>
