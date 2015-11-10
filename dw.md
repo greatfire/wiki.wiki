@@ -33,7 +33,7 @@
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H2as?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京表态："APEC不应谈南海"</a>
 </h2>
