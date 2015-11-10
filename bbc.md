@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_taiwan_zhulilun_visit_us" target="bbc-mirror">国民党主席朱立伦启程前往美国访问</a>
+</h2>
+<p>台湾执政的国民党主席朱立伦周二启程前往美国进行访问，在上周新加坡的习马会后，预计朱立伦将同美方谈到此一议题。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151110_uk_press" target="bbc-mirror">英媒：习大的啤酒、沈阳雾霾和中国贸易</a>
 </h2>
 <p>英国主流报章周二关注了习近平在英国喝的啤酒在中国爆红、沈阳出现的雾霾还有欧安组织体调降全球经济增长。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>在一份有关俄罗斯运动员使用兴奋剂的报告发表后，俄国体育部表示，对和国际反兴奋剂机构加强合作持开放态度。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151110_vid_iv_suukyi" target="bbc-mirror">BBC专访缅甸民盟领袖昂山素季</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>美国海洋世界娱乐公司总裁曼比（Joel Manby）表示，位于加利福利亚州圣地亚哥的海洋世界将逐步取消鲸鱼表演。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151110_taiwan_china_xi-ma-meeting_panama_reax" target="bbc-mirror">巴拿马欢迎两岸领导人历史性接触</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151109_uk_steel_boss_death" target="bbc-mirror">公司濒临倒闭　英钢铁大亨儿子堕楼身亡</a>
 </h2>
 <p>英国一名钢铁大亨的儿子疑因公司濒临倒闭，从其位于伦敦的8层高寓所跃下身亡。警方初步认为事件没有可疑，但是仍然会继续调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151109_sport_german_football_resigns" target="bbc-mirror">世界杯贿选案发酵 德国足协主席辞职</a>
-</h2>
-<p>德国足协主席尼尔斯巴赫宣布辞职。据悉，他的下台很可能与2006世界杯主办权贿选案的丑闻有关。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
