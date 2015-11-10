@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151110_ifs_university_ethnic" target="bbc-mirror">调查称英国白人大学升学率最低华裔最高</a>
+</h2>
+<p>调查发现少数族裔学生升入大学的升学率“总体来看非常高”，报告起草人认为少数族裔家庭肯定存在着一些有别于英国白人家庭的共同点。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151110_italy_nude_painting_chinese" target="bbc-mirror">意裸女名画拍卖 刘益谦1.7亿美元拿下</a>
 </h2>
 <p>意大利画家莫迪利亚尼的名画《斜躺的裸女》在美国拍卖，经过长达9分钟的大比拼，最后以1.704亿美元价格成交。买家为上海藏家刘益谦。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>在缅甸，华人的身影无处不在。缅甸的最大城市仰光和第二大城市曼德勒都与中国渊源深厚。与穆斯林等族裔不同，这次大选中，缅甸华人都被允许参加投票。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_ana_china_online_shopping" target="bbc-mirror">“双十一”购物狂欢节还会维持多久？</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>在一份有关俄罗斯运动员使用兴奋剂的报告发表后，俄国体育部表示，对和国际反兴奋剂机构加强合作持开放态度。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151110_vid_iv_suukyi" target="bbc-mirror">BBC专访缅甸民盟领袖昂山素季</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_cn_shanghai_investigation_aibaojun" target="bbc-mirror">上海市副市长艾宝俊被查成为沪“首虎”</a>
 </h2>
 <p>中纪委网站10日宣布，分管上海自贸区的上海市副市长艾宝俊涉嫌严重违纪接受组织调查，成功自中共十八大以来，上海市第一个被调查的省部级官员。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_magna_carta_hongkong_tour" target="bbc-mirror">英国《大宪章》八百周年展到香港彰显普通法传统</a>
-</h2>
-<p>英国《大宪章》颁布800周年巡回展周三开始在香港展出。英国总领事吴若兰说，《大宪章》彰显英国和香港两地共同的普通法传统，因此在香港展出别具意义。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
