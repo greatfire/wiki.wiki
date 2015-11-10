@@ -52,7 +52,7 @@
 <em><b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></em></p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H3SO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国前总理施密特病逝</a>
 </h2>
@@ -61,7 +61,7 @@
 赫尔穆特·施密特的主治医生证实，施密特于2015年11月10日下午在汉堡去世。</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H3Ms?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"双11"阿里巴巴办"春晚"打的什么牌？</a>
 </h2>
@@ -107,7 +107,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H3NE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">莫斯科表示坠机事件可能与恐怖主义有关</a>
 </h2>
@@ -187,7 +187,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H3Jm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">上海副市长艾宝俊涉严重违纪遭调查</a>
 </h2>
@@ -260,7 +260,7 @@ rechts
 美国、法国和日本已经在吉布提拥有军事基地。与此同时，该国与中国、土耳其和埃塞俄比亚签署大量经济协定。吉布提总理卡米勒（Abdoulakader Kamil Mohamed）今年年中接受德国《顶点》（Zenith）采访时表示，即便如此，该国在与其他国家发展双边关系时并无成见，吉布提政府更重视与他国的合作关系为该国带来的利益，而非加入某个阵营。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H31R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京将在APEC上大力推销FTAAP</a>
 </h2>
