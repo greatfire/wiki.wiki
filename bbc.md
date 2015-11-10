@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_ana_china_online_shopping" target="bbc-mirror">“双十一”购物狂欢节还会维持多久？</a>
+</h2>
+<p>“双十一”变成了全球最大的促销日，但中国的这种全民网上购物热情是否能永远维持下去呢？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151110_uk_eu_cameron" target="bbc-mirror">卡梅伦提出英国要求欧盟改革四大目标</a>
+</h2>
+<p>英国首相卡梅伦提出他要求欧盟改革的四大目标说，达到目标是困难的，但并非不可能。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_taiwan_zhulilun_visit_us" target="bbc-mirror">国民党主席朱立伦前往美国访问</a>
 </h2>
 <p>台湾执政的国民党主席朱立伦周二前往美国进行访问，在上周新加坡的习马会后，预计朱立伦将同美方谈到此一议题。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>英国主流报章周二关注了习近平在英国喝的啤酒在中国爆红、沈阳出现的雾霾还有欧安组织体调降全球经济增长。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151110_vid_smog_ne" target="bbc-mirror">视频：中国东北遭遇严重雾霾天气</a>
 </h2>
@@ -51,7 +63,7 @@
 </h2>
 <p>缅甸大选后，昂山素季接受BBC记者凯恩采访时预计民盟将获75%议席，足以组建政府。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151110_pic_turtle" target="bbc-mirror">图辑：海龟蛋——哪儿有卖？</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151110_taiwan_china_xi-ma-meeting_panama_reax" target="bbc-mirror">巴拿马欢迎两岸领导人历史性接触</a>
 </h2>
 <p>中美洲国家巴拿马外交部发表代表官方立场的声明，欢迎海峡两岸领导人11月7日在新加坡举行的历史性会谈，期许该官方接触能对继续推动区域和平做出贡献。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151109_uk_cameron_cbi_eu" target="bbc-mirror">英首相：若谈判破裂 英国留欧将成问题</a>
-</h2>
-<p>英国首相卡梅伦表示，他对欧盟实现改革是“极度认真的”。他表示，如果他和欧盟谈判破裂，“我们需要问自己，这还是我们想加入的组织吗？“</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151109_uk_steel_boss_death" target="bbc-mirror">公司濒临倒闭　英钢铁大亨儿子堕楼身亡</a>
-</h2>
-<p>英国一名钢铁大亨的儿子疑因公司濒临倒闭，从其位于伦敦的8层高寓所跃下身亡。警方初步认为事件没有可疑，但是仍然会继续调查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
