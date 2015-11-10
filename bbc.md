@@ -21,7 +21,7 @@
 </h2>
 <p>印度总理莫迪上任十几个月，出国访问已经27次，世界各地跑。为什么？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_china_hk_hospital_share" target="bbc-mirror">中国私家精神病院股将在香港挂牌上市</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>十一月的香港，象征同志平权的彩虹旗飘扬，同时区议会选举在即。同志与选举，何以扯上关系？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151110_fooc_japan_cassette_tapes_and_faxes" target="bbc-mirror">记者来鸿：日本人还钟情传真机卡式带？</a>
 </h2>
