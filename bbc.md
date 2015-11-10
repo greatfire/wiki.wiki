@@ -87,7 +87,7 @@
 </h2>
 <p>别的国家早丢进垃圾堆了，日本还忠贞不渝地守着。原因何在？拒绝拥抱新技术，与创新大国形象不符，而且严重影响生产力。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_myanmar_election_japan" target="bbc-mirror">日本：欢迎缅甸民主化进展重要一步</a>
 </h2>
