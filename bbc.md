@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151110_uk_press" target="bbc-mirror">英媒：习大的啤酒、沈阳雾霾和中国贸易</a>
+</h2>
+<p>英国主流报章周二关注了习近平在英国喝的啤酒在中国爆红、沈阳出现的雾霾还有欧安组织体调降全球经济增长。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151110_vid_smog_ne" target="bbc-mirror">视频：中国东北遭遇严重雾霾天气</a>
 </h2>
 <p>中国东北沈阳，吉林等地连日来出现雾霾天气，据称周二情况已经好转。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151110_russia_doping_reaction" target="bbc-mirror">俄国“致力打击运动员使用兴奋剂工作”</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>在缅甸举行了历史性的大选投票后首次接受的采访中，昂山素季对BBC说，她认为她领导的政党赢得了议会多数席位。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/11/151110_hkreview_gay_pride" target="bbc-mirror">香港观察：同志平权与区议会选举</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_ana_xi_ma_meeting" target="bbc-mirror">观点：习马会“看上去很美”</a>
 </h2>
 <p>“习马会”比当年毛泽东和蒋介石的“重庆会谈”还短，但已经被中国的大陆媒体、官方专家在一整天的时间里，喧嚣定义为了“改变历史的一天”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151109_world_wada_russia_ban" target="bbc-mirror">反禁药组织提出全面禁止俄选手参加田径赛</a>
-</h2>
-<p>国际反兴奋剂委员会发表报告，指责俄罗斯政府串通实验室，使用并隐暪田径运动员服用禁药，建议国际奥委会全面禁止俄罗斯田径选手参赛。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
