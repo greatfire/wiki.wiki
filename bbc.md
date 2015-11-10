@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151110_vid_iv_suukyi" target="bbc-mirror">BBC专访缅甸民盟领袖昂山素季</a>
+</h2>
+<p>缅甸大选后，昂山素季接受BBC记者凯恩采访时预计民盟将获75%议席，足以组建政府。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151110_pic_turtle" target="bbc-mirror">图辑：海龟蛋——哪儿有卖？</a>
+</h2>
+<p>百万海龟蛋在哥斯达黎加“整装待售”</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_double11" target="bbc-mirror">一年一度“双十一”网上购物节即将登场</a>
 </h2>
 <p>“双11”一年比一年火，到底显示了一种什么社会现象，是购物狂欢节还是商家的阴谋，抑或是大国崛起，消费信心爆棚的象征？</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151109_vid_mississippi_sink_hole" target="bbc-mirror">视频：密西西比停车场突然“裂陷吞车”</a>
 </h2>
 <p>美国密西西比州一家餐馆的停车场，突然发出一声巨响，灯光也熄灭，地面断裂，当即“吞噬了”几十辆停在那里的汽车。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151109_wada_report_russia" target="bbc-mirror">反运动禁药机构强烈指责俄国</a>
-</h2>
-<p>国际奥委会属下的世界反运动禁药局（WADA）发表独立委员会调查报告，严厉指责俄国的运动员和官员。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_un_climate_warning" target="bbc-mirror">联合国就大气温室效应气体浓度发出警告</a>
-</h2>
-<p>据联合国科学家估计，大气中的二氧化碳、甲烷和一氧化二氮浓度目前达到了至少80万年来的最高点。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
