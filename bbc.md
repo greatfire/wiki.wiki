@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151110_italy_pope_china_town" target="bbc-mirror">教皇访意华人聚居小镇 呼吁关注被剥削劳工</a>
+</h2>
+<p>教皇方济各访问意大利中部华人集聚的小镇普拉托，并在当地一座教堂的露台上，向广场上的信众发表演说，呼吁关注被剥削劳工。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151110_av_india_modi" target="bbc-mirror">印度总理莫迪为啥喜欢出国访问？</a>
 </h2>
 <p>印度总理莫迪上任十几个月，出国访问已经27次，世界各地跑。为什么？</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>中国大陆一家精神科专科医院，温州康宁医院股份有限公司宣布了登陆港股的计划。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151110_vid_pyramid_thermal" target="bbc-mirror">视频：埃及金字塔石块温度异常</a>
 </h2>
@@ -57,13 +63,13 @@
 </h2>
 <p>台湾执政的国民党主席朱立伦周二前往美国进行访问，在上周新加坡的习马会后，预计朱立伦将同美方谈到此一议题。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_taiwan_zhulilun_visit_us" target="bbc-mirror">国民党主席朱立伦启程前往美国访问</a>
 </h2>
 <p>台湾执政的国民党主席朱立伦周二启程前往美国进行访问，在上周新加坡的习马会后，预计朱立伦将同美方谈到此一议题。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151110_uk_press" target="bbc-mirror">英媒：习大的啤酒、沈阳雾霾和中国贸易</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/11/151110_hkreview_gay_pride" target="bbc-mirror">香港观察：同志平权与区议会选举</a>
 </h2>
 <p>十一月的香港，象征同志平权的彩虹旗飘扬，同时区议会选举在即。同志与选举，何以扯上关系？</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151110_fooc_japan_cassette_tapes_and_faxes" target="bbc-mirror">记者来鸿：日本人还钟情传真机卡式带？</a>
-</h2>
-<p>别的国家早丢进垃圾堆了，日本还忠贞不渝地守着。原因何在？拒绝拥抱新技术，与创新大国形象不符，而且严重影响生产力。</p>
 <p>
 	<small> ============== 9小时前</small>
 </p>
