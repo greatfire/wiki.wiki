@@ -33,7 +33,7 @@
 </h2>
 <p>英国首相卡梅伦表示，他对欧盟实现改革是“极度认真的”。他表示，如果他和欧盟谈判破裂，“我们需要问自己，这还是我们想加入的组织吗？“</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151109_uk_steel_boss_death" target="bbc-mirror">公司濒临倒闭　英钢铁大亨儿子堕楼身亡</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>国际奥委会属下的世界反运动禁药局（WADA）发表独立委员会调查报告，严厉指责俄国的运动员和官员。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_un_climate_warning" target="bbc-mirror">联合国就大气温室效应气体浓度发出警告</a>
 </h2>
