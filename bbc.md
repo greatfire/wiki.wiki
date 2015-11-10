@@ -33,7 +33,7 @@
 </h2>
 <p>中国消费者一向喜爱贝拉米婴儿奶粉，但是在“光棍节”网上购物削价日来临之际，对贝拉米奶粉的需求出现了新的高峰。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151110_italy_pope_china_town" target="bbc-mirror">教皇访意华人聚居小镇 呼吁关注被剥削劳工</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>埃及吉萨金字塔群的一些金字塔组成石块温度较其他石块高很多，专家用红外线摄影机拍摄了这个温差，正研究当中原因。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151110_myanmar_chinese" target="bbc-mirror">缅甸华人：无处不在却又备受争议</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>中国卫计委主任预测开放二胎将每年促进经济多增长半个百分点说法遭到多方学者质疑。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_cn_shanghai_investigation_aibaojun" target="bbc-mirror">上海市副市长艾宝俊被查成为沪“首虎”</a>
 </h2>
