@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_us_apec_china_sea" target="bbc-mirror">美国预期APEC期间将讨论南海问题</a>
+</h2>
+<p>美国国务院发言人表示，预计在亚太经合峰会期间，会讨论南海议题。他表示，即使南海议题不被列入峰会正式议程，也可能在峰会外被讨论。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151110_ifs_university_ethnic" target="bbc-mirror">调查称英国白人大学升学率最低华裔最高</a>
 </h2>
 <p>调查发现少数族裔学生升入大学的升学率“总体来看非常高”，报告起草人认为少数族裔家庭肯定存在着一些有别于英国白人家庭的共同点。</p>
@@ -111,7 +117,7 @@
 </h2>
 <p>缅甸大选后，昂山素季接受BBC记者凯恩采访时预计民盟将获75%议席，足以组建政府。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151110_pic_turtle" target="bbc-mirror">图辑：海龟蛋——哪儿有卖？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_china_child_policy_economy" target="bbc-mirror">开放二胎经济“增半点”遭专家质疑</a>
 </h2>
 <p>中国卫计委主任预测开放二胎将每年促进经济多增长半个百分点说法遭到多方学者质疑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_cn_shanghai_investigation_aibaojun" target="bbc-mirror">上海市副市长艾宝俊被查成为沪“首虎”</a>
-</h2>
-<p>中纪委网站10日宣布，分管上海自贸区的上海市副市长艾宝俊涉嫌严重违纪接受组织调查，成功自中共十八大以来，上海市第一个被调查的省部级官员。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
