@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_myanmar_election_japan" target="bbc-mirror">日本：欢迎缅甸民主化进展重要一步</a>
+</h2>
+<p>日本内阁官房长官和外相纷纷出面表明日本支持缅甸民主化的立场。菅义伟说：“日本欢迎缅甸这一民主化进展的重要第一步，期待（缅甸）民主化和各种改革更进一步取得进展”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151110_us_myanmar_election" target="bbc-mirror">美称关注缅甸大选 解除制裁“为时过早”</a>
 </h2>
 <p>缅甸大选投票结果陆续出炉，由反对派领袖昂山素姬领导的全国民主联盟（NLD）遥遥领先。白宫表示会关注缅甸的民主进程，再决定是否调整对当地的制裁。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>台湾西部周一13个测站测得PM2.5浓度达到最高值“紫色”甚至超标，专家表示此波空污是境内污染物扩散不佳所造成，受中国空污扩散的影响小。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_seaworld_killer_whale" target="bbc-mirror">美国圣地亚哥海洋世界将取消鲸鱼表演</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_myanmar_election_nld" target="bbc-mirror">缅甸大选部分点票结果 昂山素季党遥遥领先</a>
 </h2>
 <p>缅甸反对党全国民主联盟表示，他们对大选中赢得胜利充满信心。官方目前公布了54个议席的结果，全国民主联盟赢得48个议席。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_myanmar_election_nld" target="bbc-mirror">缅甸公布点票结果 昂山素季党遥遥领先</a>
-</h2>
-<p>在25年来缅甸首次举行的公开竞争的大选中有四分之一的议席留给了军方，但反对党全国民主联盟有希望赢得争夺议席中超过三分之二的议席。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
