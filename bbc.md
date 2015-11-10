@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151110_myanmar_chinese" target="bbc-mirror">缅甸华人：无处不在却又备受争议</a>
+</h2>
+<p>在缅甸，华人的身影无处不在。缅甸的最大城市仰光和第二大城市曼德勒都与中国渊源深厚。与穆斯林等族裔不同，这次大选中，缅甸华人都被允许参加投票。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_ana_china_online_shopping" target="bbc-mirror">“双十一”购物狂欢节还会维持多久？</a>
 </h2>
 <p>“双十一”变成了全球最大的促销日，但中国的这种全民网上购物热情是否能永远维持下去呢？</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>百万海龟蛋在哥斯达黎加“整装待售”</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_double11" target="bbc-mirror">一年一度“双十一”网上购物节即将登场</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_taiwan_air_pollution" target="bbc-mirror">雾霾警报：台湾PM2.5“紫爆”超标属境内污染</a>
 </h2>
 <p>台湾西部周一13个测站测得PM2.5浓度达到最高值“紫色”甚至超标，专家表示此波空污是境内污染物扩散不佳所造成，受中国空污扩散的影响小。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_seaworld_killer_whale" target="bbc-mirror">美国圣地亚哥海洋世界将取消鲸鱼表演</a>
-</h2>
-<p>美国海洋世界娱乐公司总裁曼比（Joel Manby）表示，位于加利福利亚州圣地亚哥的海洋世界将逐步取消鲸鱼表演。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
