@@ -33,7 +33,7 @@
 </h2>
 <p>中国东北沈阳，吉林等地连日来出现雾霾天气，据称周二情况已经好转。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151110_russia_doping_reaction" target="bbc-mirror">俄国“致力打击运动员使用兴奋剂工作”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>英国《大宪章》颁布800周年巡回展周三开始在香港展出。英国总领事吴若兰说，《大宪章》彰显英国和香港两地共同的普通法传统，因此在香港展出别具意义。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151110_myanmar_aungsansuukyibbc" target="bbc-mirror">昂山素季：民盟赢得大选多数选票</a>
 </h2>
