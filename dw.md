@@ -420,7 +420,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H2G9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平确定出席APEC 中菲外长"打前站"</a>
 </h2>
@@ -473,7 +473,7 @@ rechts
 今年初，西藏自治区纪委宣布，2014年，西藏15人严重违反政治纪律，被给予党纪政纪处分。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H28r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉莎罢工继续 "温顺"的抗议者</a>
 </h2>
