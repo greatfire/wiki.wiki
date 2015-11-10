@@ -39,7 +39,7 @@
 </h2>
 <p>中美洲国家巴拿马外交部发表代表官方立场的声明，欢迎海峡两岸领导人11月7日在新加坡举行的历史性会谈，期许该官方接触能对继续推动区域和平做出贡献。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151109_uk_cameron_cbi_eu" target="bbc-mirror">英首相：若谈判破裂 英国留欧将成问题</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>“习马会”比当年毛泽东和蒋介石的“重庆会谈”还短，但已经被中国的大陆媒体、官方专家在一整天的时间里，喧嚣定义为了“改变历史的一天”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151109_world_wada_russia_ban" target="bbc-mirror">反禁药组织提出全面禁止俄选手参加田径赛</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>美国最新报告指出，如果全球气温上升4度，受到海平面升高威胁最严重的10个大城市中有4个在中国，其中包括上海、天津、香港、浙江台州。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151109_vid_mississippi_sink_hole" target="bbc-mirror">视频：密西西比停车场突然“裂陷吞车”</a>
 </h2>
