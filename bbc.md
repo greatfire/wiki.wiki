@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_cn_shanghai_investigation_aibaojun" target="bbc-mirror">上海市副市长艾宝俊被查成为沪“首虎”</a>
+</h2>
+<p>中纪委网站10日宣布，分管上海自贸区的上海市副市长艾宝俊涉嫌严重违纪接受组织调查，成功自中共十八大以来，上海市第一个被调查的省部级官员。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151110_myanmar_aungsansuukyibbc" target="bbc-mirror">昂山素季：民盟赢得大选多数选票</a>
 </h2>
 <p>在缅甸举行了历史性的大选投票后首次接受的采访中，昂山素季对BBC说，她认为她领导的政党赢得了议会多数席位。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>缅甸大选投票结果陆续出炉，由反对派领袖昂山素姬领导的全国民主联盟（NLD）遥遥领先。白宫表示会关注缅甸的民主进程，再决定是否调整对当地的制裁。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_taiwan_air_pollution" target="bbc-mirror">雾霾警报：台湾PM2.5“紫爆”超标属境内污染</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>美国海洋世界娱乐公司总裁曼比（Joel Manby）表示，位于加利福利亚州圣地亚哥的海洋世界将逐步取消鲸鱼表演。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151110_taiwan_china_xi-ma-meeting_panama_reax" target="bbc-mirror">巴拿马欢迎两岸领导人历史性接触</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_myanmar_election_nld" target="bbc-mirror">缅甸全国民主联盟称有信心赢得执政地位</a>
 </h2>
 <p>尽管在25年来缅甸首次举行的公开竞争的大选中有四分之一的议席留给了军方，但反对党全国民主联盟有希望赢得争夺议席中超过三分之二的议席。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_myanmar_election_nld" target="bbc-mirror">缅甸部分点票结果 昂山素季党遥遥领先</a>
-</h2>
-<p>缅甸反对党全国民主联盟表示，他们对大选中赢得胜利充满信心。官方目前公布了54个议席的结果，全国民主联盟赢得48个议席。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
