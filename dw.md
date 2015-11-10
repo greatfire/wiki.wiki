@@ -41,7 +41,7 @@
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H3Jr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新纳粹凶手嫌疑人准备打破沉默</a>
 </h2>
