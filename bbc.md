@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151110_us_myanmar_election" target="bbc-mirror">美称关注缅甸大选 解除制裁“为时过早”</a>
+</h2>
+<p>缅甸大选投票结果陆续出炉，由反对派领袖昂山素姬领导的全国民主联盟（NLD）遥遥领先。白宫表示会关注缅甸的民主进程，再决定是否调整对当地的制裁。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_taiwan_air_pollution" target="bbc-mirror">雾霾警报：台湾PM2.5“紫爆”超标属境内污染</a>
+</h2>
+<p>台湾西部周一13个测站测得PM2.5浓度达到最高值“紫色”甚至超标，专家表示此波空污是境内污染物扩散不佳所造成，受中国空污扩散的影响小。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_seaworld_killer_whale" target="bbc-mirror">美国圣地亚哥海洋世界将取消鲸鱼表演</a>
 </h2>
 <p>美国海洋世界娱乐公司总裁曼比（Joel Manby）表示，位于加利福利亚州圣地亚哥的海洋世界将逐步取消鲸鱼表演。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>中美洲国家巴拿马外交部发表代表官方立场的声明，欢迎海峡两岸领导人11月7日在新加坡举行的历史性会谈，期许该官方接触能对继续推动区域和平做出贡献。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151109_uk_cameron_cbi_eu" target="bbc-mirror">英首相：若谈判破裂 英国留欧将成问题</a>
 </h2>
@@ -51,7 +63,7 @@
 </h2>
 <p>“习马会”比当年毛泽东和蒋介石的“重庆会谈”还短，但已经被中国的大陆媒体、官方专家在一整天的时间里，喧嚣定义为了“改变历史的一天”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151109_world_wada_russia_ban" target="bbc-mirror">反禁药组织提出全面禁止俄选手参加田径赛</a>
 </h2>
@@ -63,7 +75,7 @@
 </h2>
 <p>美国最新报告指出，如果全球气温上升4度，受到海平面升高威胁最严重的10个大城市中有4个在中国，其中包括上海、天津、香港、浙江台州。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151109_vid_mississippi_sink_hole" target="bbc-mirror">视频：密西西比停车场突然“裂陷吞车”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_myanmar_election_nld" target="bbc-mirror">缅甸公布点票结果 昂山素季党遥遥领先</a>
 </h2>
 <p>在25年来缅甸首次举行的公开竞争的大选中有四分之一的议席留给了军方，但反对党全国民主联盟有希望赢得争夺议席中超过三分之二的议席。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_tibet_anti_graft_religion" target="bbc-mirror">中共在西藏反腐还包括反对信仰宗教</a>
-</h2>
-<p>西藏党委书记周一表示，中共在西藏地区的反腐内容还包括那些暗地里信仰宗教而且试图去朝拜达赖喇嘛的官员。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151109_fooc_guatemala_new_leader" target="bbc-mirror">记者来鸿：不贪不偷还会搞笑的新总统</a>
-</h2>
-<p>危地马拉高层被曝腐败之严重程度几乎荒唐到可笑。当总统，俨然成了笑星的理想职位。但是，当好总统，仅靠会搞笑够吗？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
