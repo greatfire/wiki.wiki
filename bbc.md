@@ -39,7 +39,7 @@
 </h2>
 <p>“习马会”比当年毛泽东和蒋介石的“重庆会谈”还短，但已经被中国的大陆媒体、官方专家在一整天的时间里，喧嚣定义为了“改变历史的一天”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151109_world_wada_russia_ban" target="bbc-mirror">反禁药组织提出全面禁止俄选手参加田径赛</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>美国最新报告指出，如果全球气温上升4度，受到海平面升高威胁最严重的10个大城市中有4个在中国，其中包括上海、天津、香港、浙江台州。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151109_vid_mississippi_sink_hole" target="bbc-mirror">视频：密西西比停车场突然“裂陷吞车”</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>文章说，习马会凸现了美国与台湾总统热门人选，民进党主席蔡英文之间的分歧。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_myanmar_election_nld" target="bbc-mirror">缅甸全国民主联盟称有信心赢得执政地位</a>
 </h2>
