@@ -23,11 +23,23 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_magna_carta_hongkong_tour" target="bbc-mirror">英国《大宪章》八百周年展到香港彰显普通法传统</a>
+</h2>
+<p>英国《大宪章》颁布800周年巡回展周三开始在香港展出。英国总领事吴若兰说，《大宪章》彰显英国和香港两地共同的普通法传统，因此在香港展出别具意义。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151110_myanmar_aungsansuukyibbc" target="bbc-mirror">昂山素季：民盟赢得大选多数选票</a>
 </h2>
 <p>在缅甸举行了历史性的大选投票后首次接受的采访中，昂山素季对BBC说，她认为她领导的政党赢得了议会多数席位。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151110_fooc_japan_cassette_tapes_and_faxes" target="bbc-mirror">记者来鸿：日本人还钟情传真机卡式带？</a>
+</h2>
+<p>别的国家早丢进垃圾堆了，日本还忠贞不渝地守着。原因何在？拒绝拥抱新技术，与创新大国形象不符，而且严重影响生产力。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_myanmar_election_japan" target="bbc-mirror">日本：欢迎缅甸民主化进展重要一步</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_taiwan_9_kmt" target="bbc-mirror">国民党主席兼总统候选人朱立伦即将访美</a>
 </h2>
 <p>国民党公布说，该党主席朱立伦将在周二（10日）前往美国访问，行程只有“4.5日”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151109_press_review" target="bbc-mirror">英媒：“习马会”彰显美国与民进党之间分歧</a>
-</h2>
-<p>文章说，习马会凸现了美国与台湾总统热门人选，民进党主席蔡英文之间的分歧。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_myanmar_election_nld" target="bbc-mirror">缅甸全国民主联盟称有信心赢得执政地位</a>
-</h2>
-<p>尽管在25年来缅甸首次举行的公开竞争的大选中有四分之一的议席留给了军方，但反对党全国民主联盟有希望赢得争夺议席中超过三分之二的议席。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
