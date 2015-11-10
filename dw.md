@@ -41,7 +41,7 @@
 图斯克已邀请欧盟各国首脑及政府领导人周四举行会谈，就难民危机进行磋商。预定周三在马耳他举行的欧盟-非洲峰会也将移民问题排入议程。</p>
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H2YF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟各国分歧依旧 难民分配难达共识</a>
 </h2>
