@@ -55,7 +55,7 @@
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H2aU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“欧盟未来取决于德国难民政策”</a>
 </h2>
@@ -113,7 +113,7 @@
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H2WH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">软件更新也没用？ 大众赔偿将“因国而异”</a>
 </h2>
