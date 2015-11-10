@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_double11" target="bbc-mirror">一年一度“双十一”网上购物节即将登场</a>
+</h2>
+<p>“双11”一年比一年火，到底显示了一种什么社会现象，是购物狂欢节还是商家的阴谋，抑或是大国崛起，消费信心爆棚的象征？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_cn_shanghai_investigation_aibaojun" target="bbc-mirror">上海市副市长艾宝俊被查成为沪“首虎”</a>
 </h2>
 <p>中纪委网站10日宣布，分管上海自贸区的上海市副市长艾宝俊涉嫌严重违纪接受组织调查，成功自中共十八大以来，上海市第一个被调查的省部级官员。</p>
@@ -34,6 +40,12 @@
 <p>在缅甸举行了历史性的大选投票后首次接受的采访中，昂山素季对BBC说，她认为她领导的政党赢得了议会多数席位。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/11/151110_hkreview_gay_pride" target="bbc-mirror">香港观察：同志平权与区议会选举</a>
+</h2>
+<p>十一月的香港，象征同志平权的彩虹旗飘扬，同时区议会选举在即。同志与选举，何以扯上关系？</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151110_fooc_japan_cassette_tapes_and_faxes" target="bbc-mirror">记者来鸿：日本人还钟情传真机卡式带？</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_un_climate_warning" target="bbc-mirror">联合国就大气温室效应气体浓度发出警告</a>
 </h2>
 <p>据联合国科学家估计，大气中的二氧化碳、甲烷和一氧化二氮浓度目前达到了至少80万年来的最高点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_internet_music_censorship_china" target="bbc-mirror">沉默是金：中国将加强管理网络音乐</a>
-</h2>
-<p>中国将加强管理网络音乐，特别是针对音乐内容的管理，此举将进一步收紧对中国互联网本来已经很严格的控制。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151109_taiwan_9_kmt" target="bbc-mirror">国民党主席兼总统候选人朱立伦即将访美</a>
-</h2>
-<p>国民党公布说，该党主席朱立伦将在周二（10日）前往美国访问，行程只有“4.5日”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
