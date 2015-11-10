@@ -61,7 +61,7 @@
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H3NE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">莫斯科表示坠机事件可能与恐怖主义有关</a>
 </h2>
@@ -141,7 +141,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H3Jm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">上海副市长艾宝俊涉严重违纪遭调查</a>
 </h2>
@@ -214,7 +214,7 @@ rechts
 美国、法国和日本已经在吉布提拥有军事基地。与此同时，该国与中国、土耳其和埃塞俄比亚签署大量经济协定。吉布提总理卡米勒（Abdoulakader Kamil Mohamed）今年年中接受德国《顶点》（Zenith）采访时表示，即便如此，该国在与其他国家发展双边关系时并无成见，吉布提政府更重视与他国的合作关系为该国带来的利益，而非加入某个阵营。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H31R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京将在APEC上大力推销FTAAP</a>
 </h2>
