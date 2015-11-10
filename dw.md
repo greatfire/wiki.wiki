@@ -136,7 +136,7 @@ TPP12个参与国加起来所占全球经济的比重达到了40%。TPP成员国
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H2as?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京表态："APEC不应谈南海"</a>
 </h2>

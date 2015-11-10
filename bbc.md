@@ -21,7 +21,7 @@
 </h2>
 <p>缅甸大选后，昂山素季接受BBC记者凯恩采访时预计民盟将获75%议席，足以组建政府。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151110_pic_turtle" target="bbc-mirror">图辑：海龟蛋——哪儿有卖？</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>英国《大宪章》颁布800周年巡回展周三开始在香港展出。英国总领事吴若兰说，《大宪章》彰显英国和香港两地共同的普通法传统，因此在香港展出别具意义。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151110_myanmar_aungsansuukyibbc" target="bbc-mirror">昂山素季：民盟赢得大选多数选票</a>
 </h2>
