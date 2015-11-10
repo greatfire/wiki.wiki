@@ -52,7 +52,7 @@
 <em><b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></em></p>
 </p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H3SO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国前总理施密特病逝</a>
 </h2>
@@ -61,7 +61,7 @@
 赫尔穆特·施密特的主治医生证实，施密特于2015年11月10日下午在汉堡去世。</p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H3Ms?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"双11"阿里巴巴办"春晚"打的什么牌？</a>
 </h2>
