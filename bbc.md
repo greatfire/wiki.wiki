@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_seaworld_killer_whale" target="bbc-mirror">美国圣地亚哥海洋世界将取消鲸鱼表演</a>
+</h2>
+<p>美国海洋世界娱乐公司总裁曼比（Joel Manby）表示，位于加利福利亚州圣地亚哥的海洋世界将逐步取消鲸鱼表演。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151110_taiwan_china_xi-ma-meeting_panama_reax" target="bbc-mirror">巴拿马欢迎两岸领导人历史性接触</a>
 </h2>
 <p>中美洲国家巴拿马外交部发表代表官方立场的声明，欢迎海峡两岸领导人11月7日在新加坡举行的历史性会谈，期许该官方接触能对继续推动区域和平做出贡献。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151109_fooc_guatemala_new_leader" target="bbc-mirror">记者来鸿：不贪不偷还会搞笑的新总统</a>
 </h2>
 <p>危地马拉高层被曝腐败之严重程度几乎荒唐到可笑。当总统，俨然成了笑星的理想职位。但是，当好总统，仅靠会搞笑够吗？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_skorea_press_xi-ma_meeting" target="bbc-mirror">“马习会”：韩国媒体热议两岸关系新局面</a>
-</h2>
-<p>“马习会”结束后，周一早上出刊的韩国各大报都予以大篇幅报道，除讨论两岸时局发展外，也对比韩朝关系进行讨论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
