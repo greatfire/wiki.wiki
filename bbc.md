@@ -21,7 +21,7 @@
 </h2>
 <p>缅甸大选后，昂山素季接受BBC记者凯恩采访时预计民盟将获75%议席，足以组建政府。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151110_pic_turtle" target="bbc-mirror">图辑：海龟蛋——哪儿有卖？</a>
 </h2>
