@@ -27,7 +27,7 @@
 </h2>
 <p>缅甸大选投票结果陆续出炉，由反对派领袖昂山素姬领导的全国民主联盟（NLD）遥遥领先。白宫表示会关注缅甸的民主进程，再决定是否调整对当地的制裁。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_taiwan_air_pollution" target="bbc-mirror">雾霾警报：台湾PM2.5“紫爆”超标属境内污染</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>美国海洋世界娱乐公司总裁曼比（Joel Manby）表示，位于加利福利亚州圣地亚哥的海洋世界将逐步取消鲸鱼表演。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151110_taiwan_china_xi-ma-meeting_panama_reax" target="bbc-mirror">巴拿马欢迎两岸领导人历史性接触</a>
 </h2>
