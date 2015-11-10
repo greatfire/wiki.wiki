@@ -45,7 +45,7 @@
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GIKn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">毫不妥协的实干家——施密特</a>
 </h2>
@@ -484,7 +484,7 @@ TPP12个参与国加起来所占全球经济的比重达到了40%。TPP成员国
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H2as?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京表态："APEC不应谈南海"</a>
 </h2>
