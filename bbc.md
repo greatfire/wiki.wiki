@@ -51,7 +51,7 @@
 </h2>
 <p>英国一名钢铁大亨的儿子疑因公司濒临倒闭，从其位于伦敦的8层高寓所跃下身亡。警方初步认为事件没有可疑，但是仍然会继续调查。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151109_sport_german_football_resigns" target="bbc-mirror">世界杯贿选案发酵 德国足协主席辞职</a>
 </h2>
