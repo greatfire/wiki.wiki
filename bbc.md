@@ -51,7 +51,7 @@
 </h2>
 <p>印度总理莫迪上任十几个月，出国访问已经27次，世界各地跑。为什么？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_china_hk_hospital_share" target="bbc-mirror">中国私家精神病院股将在香港挂牌上市</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>中国东北沈阳，吉林等地连日来出现雾霾天气，据称周二情况已经好转。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151110_russia_doping_reaction" target="bbc-mirror">俄国“致力打击运动员使用兴奋剂工作”</a>
 </h2>
