@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151110_taiwan_china_xi-ma-meeting_panama_reax" target="bbc-mirror">巴拿马欢迎两岸领导人历史性接触</a>
+</h2>
+<p>中美洲国家巴拿马外交部发表代表官方立场的声明，欢迎海峡两岸领导人11月7日在新加坡举行的历史性会谈，期许该官方接触能对继续推动区域和平做出贡献。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151109_uk_cameron_cbi_eu" target="bbc-mirror">英首相：若谈判破裂 英国留欧将成问题</a>
 </h2>
 <p>英国首相卡梅伦表示，他对欧盟实现改革是“极度认真的”。他表示，如果他和欧盟谈判破裂，“我们需要问自己，这还是我们想加入的组织吗？“</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>美国密西西比州一家餐馆的停车场，突然发出一声巨响，灯光也熄灭，地面断裂，当即“吞噬了”几十辆停在那里的汽车。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151109_wada_report_russia" target="bbc-mirror">反运动禁药机构强烈指责俄国</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>国民党公布说，该党主席朱立伦将在周二（10日）前往美国访问，行程只有“4.5日”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151109_press_review" target="bbc-mirror">英媒：“习马会”彰显美国与民进党之间分歧</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_skorea_press_xi-ma_meeting" target="bbc-mirror">“马习会”：韩国媒体热议两岸关系新局面</a>
 </h2>
 <p>“马习会”结束后，周一早上出刊的韩国各大报都予以大篇幅报道，除讨论两岸时局发展外，也对比韩朝关系进行讨论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_nepal_football_treason" target="bbc-mirror">尼泊尔足球选手世界杯涉嫌作假被控叛国</a>
-</h2>
-<p>5名尼泊尔国家足球队的前队员涉嫌在2011年参加世界杯足球赛资格赛的时候踢假球，现在被依叛国罪起诉。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
