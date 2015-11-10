@@ -27,7 +27,7 @@
 </h2>
 <p>台湾西部周一13个测站测得PM2.5浓度达到最高值“紫色”甚至超标，专家表示此波空污是境内污染物扩散不佳所造成，受中国空污扩散的影响小。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_seaworld_killer_whale" target="bbc-mirror">美国圣地亚哥海洋世界将取消鲸鱼表演</a>
 </h2>
