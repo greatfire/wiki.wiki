@@ -57,7 +57,7 @@
 </h2>
 <p>在一份有关俄罗斯运动员使用兴奋剂的报告发表后，俄国体育部表示，对和国际反兴奋剂机构加强合作持开放态度。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151110_vid_iv_suukyi" target="bbc-mirror">BBC专访缅甸民盟领袖昂山素季</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>缅甸大选投票结果陆续出炉，由反对派领袖昂山素姬领导的全国民主联盟（NLD）遥遥领先。白宫表示会关注缅甸的民主进程，再决定是否调整对当地的制裁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_taiwan_air_pollution" target="bbc-mirror">雾霾警报：台湾PM2.5“紫爆”超标属境内污染</a>
 </h2>

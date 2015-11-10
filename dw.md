@@ -88,7 +88,7 @@ rechts
 不久之后，在阔别党代会十二年之后，施密特在柏林的社民党党代会上发表了一篇备受瞩目的演讲。尽管与自己党派有过各种疏离，但是施密特毕生都是一位坚定投入的社会民主主义者。</p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQJx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：施密特——以世界为家</a>
 </h2>
@@ -125,7 +125,7 @@ rechts
 <em><b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></em></p>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H3SO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国前总理施密特病逝</a>
 </h2>
@@ -494,7 +494,7 @@ TPP12个参与国加起来所占全球经济的比重达到了40%。TPP成员国
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H2aU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“欧盟未来取决于德国难民政策”</a>
 </h2>
