@@ -47,7 +47,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H2WH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">软件更新也没用？ 大众赔偿将“因国而异”</a>
 </h2>
@@ -651,7 +651,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H1uh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国外贸持续走弱</a>
 </h2>
