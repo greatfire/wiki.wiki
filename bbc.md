@@ -75,7 +75,7 @@
 </h2>
 <p>英国首相卡梅伦提出他要求欧盟改革的四大目标说，达到目标是困难的，但并非不可能。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_taiwan_zhulilun_visit_us" target="bbc-mirror">国民党主席朱立伦前往美国访问</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>百万海龟蛋在哥斯达黎加“整装待售”</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_double11" target="bbc-mirror">一年一度“双十一”网上购物节即将登场</a>
 </h2>
