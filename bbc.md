@@ -39,7 +39,7 @@
 </h2>
 <p>在一份有关俄罗斯运动员使用兴奋剂的报告发表后，俄国体育部表示，对和国际反兴奋剂机构加强合作持开放态度。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151110_vid_iv_suukyi" target="bbc-mirror">BBC专访缅甸民盟领袖昂山素季</a>
 </h2>
