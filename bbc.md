@@ -51,7 +51,7 @@
 </h2>
 <p>在缅甸，华人的身影无处不在。缅甸的最大城市仰光和第二大城市曼德勒都与中国渊源深厚。与穆斯林等族裔不同，这次大选中，缅甸华人都被允许参加投票。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_ana_china_online_shopping" target="bbc-mirror">“双十一”购物狂欢节还会维持多久？</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>“双11”一年比一年火，到底显示了一种什么社会现象，是购物狂欢节还是商家的阴谋，抑或是大国崛起，消费信心爆棚的象征？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_china_child_policy_economy" target="bbc-mirror">开放二胎经济“增半点”遭专家质疑</a>
 </h2>
