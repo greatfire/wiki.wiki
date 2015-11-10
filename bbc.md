@@ -93,7 +93,7 @@
 </h2>
 <p>中纪委网站10日宣布，分管上海自贸区的上海市副市长艾宝俊涉嫌严重违纪接受组织调查，成功自中共十八大以来，上海市第一个被调查的省部级官员。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_magna_carta_hongkong_tour" target="bbc-mirror">英国《大宪章》八百周年展到香港彰显普通法传统</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>日本内阁官房长官和外相纷纷出面表明日本支持缅甸民主化的立场。菅义伟说：“日本欢迎缅甸这一民主化进展的重要第一步，期待（缅甸）民主化和各种改革更进一步取得进展”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151110_us_myanmar_election" target="bbc-mirror">美称关注缅甸大选 解除制裁“为时过早”</a>
 </h2>
