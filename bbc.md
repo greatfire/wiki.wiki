@@ -21,13 +21,13 @@
 </h2>
 <p>缅甸大选后，昂山素季接受BBC记者凯恩采访时预计民盟将获75%议席，足以组建政府。</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151110_pic_turtle" target="bbc-mirror">图辑：海龟蛋——哪儿有卖？</a>
 </h2>
 <p>百万海龟蛋在哥斯达黎加“整装待售”</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_double11" target="bbc-mirror">一年一度“双十一”网上购物节即将登场</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>在缅甸举行了历史性的大选投票后首次接受的采访中，昂山素季对BBC说，她认为她领导的政党赢得了议会多数席位。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/11/151110_hkreview_gay_pride" target="bbc-mirror">香港观察：同志平权与区议会选举</a>
 </h2>
