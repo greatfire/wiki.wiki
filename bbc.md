@@ -57,7 +57,7 @@
 </h2>
 <p>十一月的香港，象征同志平权的彩虹旗飘扬，同时区议会选举在即。同志与选举，何以扯上关系？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151110_fooc_japan_cassette_tapes_and_faxes" target="bbc-mirror">记者来鸿：日本人还钟情传真机卡式带？</a>
 </h2>
