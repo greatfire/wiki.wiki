@@ -27,7 +27,7 @@
 </h2>
 <p>中国大陆一家精神科专科医院，温州康宁医院股份有限公司宣布了登陆港股的计划。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151110_vid_pyramid_thermal" target="bbc-mirror">视频：埃及金字塔石块温度异常</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>台湾执政的国民党主席朱立伦周二前往美国进行访问，在上周新加坡的习马会后，预计朱立伦将同美方谈到此一议题。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_taiwan_zhulilun_visit_us" target="bbc-mirror">国民党主席朱立伦启程前往美国访问</a>
 </h2>
 <p>台湾执政的国民党主席朱立伦周二启程前往美国进行访问，在上周新加坡的习马会后，预计朱立伦将同美方谈到此一议题。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151110_uk_press" target="bbc-mirror">英媒：习大的啤酒、沈阳雾霾和中国贸易</a>
 </h2>
