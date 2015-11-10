@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151110_myanmar_aungsansuukyibbc" target="bbc-mirror">昂山素季：民盟赢得大选多数选票</a>
+</h2>
+<p>在缅甸举行了历史性的大选投票后首次接受的采访中，昂山素季对BBC说，她认为她领导的政党赢得了议会多数席位。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_myanmar_election_japan" target="bbc-mirror">日本：欢迎缅甸民主化进展重要一步</a>
 </h2>
 <p>日本内阁官房长官和外相纷纷出面表明日本支持缅甸民主化的立场。菅义伟说：“日本欢迎缅甸这一民主化进展的重要第一步，期待（缅甸）民主化和各种改革更进一步取得进展”。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>中美洲国家巴拿马外交部发表代表官方立场的声明，欢迎海峡两岸领导人11月7日在新加坡举行的历史性会谈，期许该官方接触能对继续推动区域和平做出贡献。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151109_uk_cameron_cbi_eu" target="bbc-mirror">英首相：若谈判破裂 英国留欧将成问题</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_myanmar_election_nld" target="bbc-mirror">缅甸部分点票结果 昂山素季党遥遥领先</a>
-</h2>
-<p>缅甸反对党全国民主联盟表示，他们对大选中赢得胜利充满信心。官方目前公布了54个议席的结果，全国民主联盟赢得48个议席。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_myanmar_election_nld" target="bbc-mirror">缅甸大选部分点票结果 昂山素季党遥遥领先</a>
 </h2>
 <p>缅甸反对党全国民主联盟表示，他们对大选中赢得胜利充满信心。官方目前公布了54个议席的结果，全国民主联盟赢得48个议席。</p>
 <p>
