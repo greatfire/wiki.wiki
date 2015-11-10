@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151110_av_india_modi" target="bbc-mirror">印度总理莫迪为啥喜欢出国访问？</a>
+</h2>
+<p>印度总理莫迪上任十几个月，出国访问已经27次，世界各地跑。为什么？</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_china_hk_hospital_share" target="bbc-mirror">中国私家精神病院股将在香港挂牌上市</a>
+</h2>
+<p>中国大陆一家精神科专科医院，温州康宁医院股份有限公司宣布了登陆港股的计划。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151110_vid_pyramid_thermal" target="bbc-mirror">视频：埃及金字塔石块温度异常</a>
+</h2>
+<p>埃及吉萨金字塔群的一些金字塔组成石块温度较其他石块高很多，专家用红外线摄影机拍摄了这个温差，正研究当中原因。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151110_myanmar_chinese" target="bbc-mirror">缅甸华人：无处不在却又备受争议</a>
 </h2>
 <p>在缅甸，华人的身影无处不在。缅甸的最大城市仰光和第二大城市曼德勒都与中国渊源深厚。与穆斯林等族裔不同，这次大选中，缅甸华人都被允许参加投票。</p>
@@ -51,7 +69,7 @@
 </h2>
 <p>英国主流报章周二关注了习近平在英国喝的啤酒在中国爆红、沈阳出现的雾霾还有欧安组织体调降全球经济增长。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151110_vid_smog_ne" target="bbc-mirror">视频：中国东北遭遇严重雾霾天气</a>
 </h2>
@@ -69,7 +87,7 @@
 </h2>
 <p>缅甸大选后，昂山素季接受BBC记者凯恩采访时预计民盟将获75%议席，足以组建政府。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151110_pic_turtle" target="bbc-mirror">图辑：海龟蛋——哪儿有卖？</a>
 </h2>
@@ -118,24 +136,6 @@
 <p>别的国家早丢进垃圾堆了，日本还忠贞不渝地守着。原因何在？拒绝拥抱新技术，与创新大国形象不符，而且严重影响生产力。</p>
 <p>
 	<small> ============== 6小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151109_myanmar_election_japan" target="bbc-mirror">日本：欢迎缅甸民主化进展重要一步</a>
-</h2>
-<p>日本内阁官房长官和外相纷纷出面表明日本支持缅甸民主化的立场。菅义伟说：“日本欢迎缅甸这一民主化进展的重要第一步，期待（缅甸）民主化和各种改革更进一步取得进展”。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151110_us_myanmar_election" target="bbc-mirror">美称关注缅甸大选 解除制裁“为时过早”</a>
-</h2>
-<p>缅甸大选投票结果陆续出炉，由反对派领袖昂山素姬领导的全国民主联盟（NLD）遥遥领先。白宫表示会关注缅甸的民主进程，再决定是否调整对当地的制裁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_taiwan_air_pollution" target="bbc-mirror">雾霾警报：台湾PM2.5“紫爆”超标属境内污染</a>
-</h2>
-<p>台湾西部周一13个测站测得PM2.5浓度达到最高值“紫色”甚至超标，专家表示此波空污是境内污染物扩散不佳所造成，受中国空污扩散的影响小。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
