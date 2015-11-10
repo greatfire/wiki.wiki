@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://jiuweisoso.wallpai.com/"
+                <!-- <td><a href="http://guge.pro/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="http://www.googfen.com/">http://www.googfen.com/</a></li>
-    <li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
-    <li><a href="http://jiuweisoso.wallpai.com/">http://jiuweisoso.wallpai.com/</a></li>
+    <li><a href="http://www.258369.cn/">http://www.258369.cn/</a></li>
+    <li><a href="http://gg.cellmean.com/imghp">http://gg.cellmean.com/imghp</a></li>
     <li><a href="http://guge.pro/">http://guge.pro/</a></li>
-    <li><a href="http://www.gufen163.com/">http://www.gufen163.com/</a></li>
+    <li><a href="http://hk.kuaiso.com/">http://hk.kuaiso.com/</a></li>
     </ul>
