@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_11_11_global_shopping_festival" target="bbc-mirror">“双十一”网购：阿里巴巴半天平去年记录</a>
+</h2>
+<p>“双11”网络购物节，阿里巴巴在11号（周三）中午时分，平去年全天交易额93亿美元。在头一个半小时内的网上交易额则突破50亿美元。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151111_vid_singles_day_shopping_jd" target="bbc-mirror">视频：京东集团高级副总裁张晨谈“双十一”</a>
 </h2>
 <p>在今年“双十一”到来之际，BBC新闻网采访了京东集团高级副总裁张晨，了解京东是如何为“双十一”的到来做准备的：</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>美国司法部高级官员说，如果美国认定中国黑客违反了中美之间达成的不对美国展开网络商业间谍攻击的协议，美国将考虑对中方黑客提出刑事指控或对中方进行制裁。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_china_singles_day" target="bbc-mirror">特写：中国适婚单身男性“脱单”缺自信和主动</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151110_uk_eu_cameron" target="bbc-mirror">卡梅伦提出英国要求欧盟改革四大目标</a>
 </h2>
 <p>英国首相卡梅伦提出他要求欧盟改革的四大目标说，达到目标是困难的，但并非不可能。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_taiwan_zhulilun_visit_us" target="bbc-mirror">国民党主席朱立伦前往美国访问</a>
-</h2>
-<p>台湾执政的国民党主席朱立伦周二前往美国进行访问，在上周新加坡的习马会后，预计朱立伦将同美方谈到此一议题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
