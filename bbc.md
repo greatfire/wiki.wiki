@@ -39,7 +39,7 @@
 </h2>
 <p>一颗罕见的粉色钻石在日内瓦的拍卖会上被一名神秘的中国买家以超过2800万美元买下。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151111_google_hangout_trailer" target="bbc-mirror">视频讨论：美舰“进了12海里” 中国如何出牌</a>
 </h2>
