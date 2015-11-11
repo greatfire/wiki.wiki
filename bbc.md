@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_aviation_satellite_tracking" target="bbc-mirror">防马航失联重演 卫星追踪客机达协议</a>
+</h2>
+<p>受马航MH370航班失踪事件的影响，世界无线电通信大会做出决定，留出专门无线电频率，供卫星跟踪飞机航行线路系统使用。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_myanmar_military_suukyi" target="bbc-mirror">缅甸军方总司令祝贺民盟赢得多数议席</a>
 </h2>
 <p>缅甸军方总司令敏昂莱，祝贺昂山素季领导的全国民主联盟在国会大选中赢得多数议席，并计划与她会晤。这是军方在大选后首次发表言论。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>第七届世界华人经济峰会在伦敦举行，与会嘉宾均不约而同地集中讨论中国经济的走势以及对全球经济的影响。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_china_singles_day_shopping" target="bbc-mirror">中国“光棍节”网上购物创下新纪录</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151111_fooc_india_modi_uk" target="bbc-mirror">记者来鸿：伦敦即将刮起“莫迪疯”？</a>
 </h2>
 <p>大大刚走，莫迪来了。他会宣传印度是比中国更可靠的亚洲伙伴。红地毯比不上习近平的红，但侨民粉丝团实力庞大、热情如潮。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_greenpeace_china_coal_plant" target="bbc-mirror">环保组织指中国燃煤电厂项目数量或骤增</a>
-</h2>
-<p>非政府组织绿色和平（Greenpeace）的最新报告指，至9月底为止，2015年中国各省级环保部门发放的煤电项目数量“骤然增多”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
