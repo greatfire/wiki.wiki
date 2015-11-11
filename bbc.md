@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151111_vid_singles_day_shopping_jd" target="bbc-mirror">视频：京东集团高级副总裁张晨谈“双十一”</a>
+</h2>
+<p>在今年“双十一”到来之际，BBC新闻网采访了京东集团高级副总裁张晨，了解京东是如何为“双十一”的到来做准备的：</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_china_beijing_official_corruption" target="bbc-mirror">北京市委副书记吕锡文被查成为京“首虎”</a>
 </h2>
 <p>中纪委11日（周三）宣布，北京市委副书记吕锡文因为涉嫌严重违纪，目前正接受组织调查。成为自中共十八大以来，北京首位省部级官员落马。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>中国适婚女性在单身派对和两性交往能力的培养上比中国男性要积极和主动。而中国学校和家庭教育上的缺失，使得中国成年单身男性“缺乏自信”，这表现在约会中“做得不够”和“不会打扮”等。所以在约会技巧上，中国男生要比外国男生"差了好多年。”</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_us_china_currency" target="bbc-mirror">美国再次敦促中国不人为降低人民币汇率</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_taiwan_zhulilun_visit_us" target="bbc-mirror">国民党主席朱立伦前往美国访问</a>
 </h2>
 <p>台湾执政的国民党主席朱立伦周二前往美国进行访问，在上周新加坡的习马会后，预计朱立伦将同美方谈到此一议题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_taiwan_zhulilun_visit_us" target="bbc-mirror">国民党主席朱立伦启程前往美国访问</a>
-</h2>
-<p>台湾执政的国民党主席朱立伦周二启程前往美国进行访问，在上周新加坡的习马会后，预计朱立伦将同美方谈到此一议题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151111/cc11iceman/" target="nyt-mirror">漫威《X战警》元老“冰人”出柜（英文）</a>
+</h2>
+<p>“冰人”通过时空穿越，和年轻的自己进行了一次对话。琴·格蕾通过读心术告知他他是一名同性恋者。漫威漫画的总编阿隆索称读者对此评价积极。（中文网欢迎读者试译本文。）摘要：漫威漫画公司出品的《X战警》中的异变人“冰人”，近期通过时空穿越，和年轻的自己进行了一次对话。“凤凰女”琴·格蕾通过读心术告知他他是一名同性恋者。漫威漫画的总编阿隆索称读者对此评价积极，尤其是LGBT群体。“If I knew then, what I know now” is a familiar, wistful refrain. What would we tell our younger selves if we coul...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151111/c11myanmar/" target="nyt-mirror">缅甸民主困境：军方即使败选仍大权在握</a>
 </h2>
 <p>根据现行宪法，关键的内政、国防和边境事务仍由军方控制。昂山素季领导的反对党即使赢得大选，也不得不与军方分享权力。她将如何与军方和解妥协对于新政府至关重要。                Adam Dean for The New York Times                周二，缅甸仰光的一处警察局。警方隶属于内政部，内政部仍将受军方控制。                                    Adam Dean for The New York Times                    周二，仰光一名女子买了一本印有昂山素季画像的挂历。昂山素季称她打算避开阻止...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151109/c09heng/" target="nyt-mirror">中国经济走向险途（漫画）</a>
 </h2>
 <p>随着中国经济放缓，经济学家们纷纷猜测和评估其增长模式是否会有所转变。中国这个庞大的经济体如何走过危险的独木桥？改革势在必行。为了实现持续的增长，一些改革或许是必要的。相关文章:纽约时报中文网 国际纵览</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20151104/cc09ejected/" target="nyt-mirror">被空乘人员赶下飞机怎么办？（英文）</a>
-</h2>
-<p>美国精灵航空近日将七名乘客赶下飞机，引发争议。会有哪些原因导致空乘赶走他们的“上帝”？遇到类似情况，怎样处理并要求补偿？（中文网欢迎读者试译本文。）摘要：美国精灵航空近日将七名乘客赶下飞机，遭到对方在社交媒体上的公开指责。会有哪些原因会导致空乘赶走他们的“上帝”？遇到类似情况，乘客有办法可以进行处理和要求补偿？Seven passengers were removed from a Spirit Airlines flight on Monday before it left Los Angeles, bound for Dallas-Fort Worth International Airp...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
