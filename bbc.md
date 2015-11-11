@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_ana_sun_taiwan" target="bbc-mirror">特稿：台湾还有谁记得“国父”孙中山？</a>
+</h2>
+<p>11月12日是“国父诞辰纪念日”，但是在台湾如今还有谁记得这位号称“领导革命、创建中华”的“国父孙中山”？</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151111_vid_pinkdiamond" target="bbc-mirror">视频：中国富豪天价购得稀世粉色钻石</a>
 </h2>
 <p>一颗罕见的粉色钻石在日内瓦的拍卖会上被一名神秘的中国买家以超过2800万美元买下。</p>
@@ -57,13 +63,13 @@
 </h2>
 <p>缅甸反对党领导人昂山素季要求下个星期与军方支持的领导人举行会谈，讨论民族和解问题。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_suu_kyi_seeks_talks" target="bbc-mirror">缅甸总统吴登盛祝贺反对党领袖昂山素季</a>
 </h2>
 <p>吴登盛还在自己的脸书上说，他的政府将会接受大选的结果，并移交权力。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151111_video_alibaba_double11_shopping_explainer" target="bbc-mirror">视频：“双11”中国掀起的网购狂潮</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>在今年“双十一”到来之际，BBC新闻网采访了京东集团高级副总裁张晨，了解京东是如何为“双十一”的到来做准备的：</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_china_beijing_official_corruption" target="bbc-mirror">北京市委副书记吕锡文被查成为京“首虎”</a>
-</h2>
-<p>中纪委11日（周三）宣布，北京市委副书记吕锡文因为涉嫌严重违纪，目前正接受组织调查。成为自中共十八大以来，北京首位省部级官员落马。</p>
-<p>
-	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
