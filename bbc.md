@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151111_video_alibaba_double11_shopping_explainer" target="bbc-mirror">视频：“双11”中国掀起的网购狂潮</a>
+</h2>
+<p>11月11日（双11） 在中国是个特殊的日子。曾经被称作单身汉的“光棍节”，如今被赋予新的意思。</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_political_asylum_seeker" target="bbc-mirror">李新：申请政治庇护是不想人格分裂下去</a>
 </h2>
 <p>目前滞留在印度首都新德里的前中国媒体记者李新对BBC中文网表示，他决定在海外申请政治庇护。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_tsai_ing_wen_facebook" target="bbc-mirror">蔡英文脸书帐户突然出现大量中国网友</a>
 </h2>
@@ -32,6 +38,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_tsai_ing_wen_facebook" target="bbc-mirror">大量中国网友浏览蔡英文脸书</a>
 </h2>
 <p>台湾民进党总统参选人蔡英文的脸书周二晚间突然涌入许多简体字使用者的留言，与台湾网友笔战。蔡英文周三中午发文表示“欢迎大家来到脸书的世界！”</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151111_fooc_india_modi_uk" target="bbc-mirror">记者来鸿：伦敦即将刮起“莫迪疯”？</a>
+</h2>
+<p>大大刚走，莫迪来了。他会宣传印度是比中国更可靠的亚洲伙伴。红地毯比不上习近平的红，但侨民粉丝团实力庞大、热情如潮。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151110_ifs_university_ethnic" target="bbc-mirror">调查称英国白人大学升学率最低华裔最高</a>
 </h2>
 <p>调查发现少数族裔学生升入大学的升学率“总体来看非常高”，报告起草人认为少数族裔家庭肯定存在着一些有别于英国白人家庭的共同点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151110_italy_nude_painting_chinese" target="bbc-mirror">意裸女名画拍卖 刘益谦1.7亿美元拿下</a>
-</h2>
-<p>意大利画家莫迪利亚尼的名画《斜躺的裸女》在美国拍卖，经过长达9分钟的大比拼，最后以1.704亿美元价格成交。买家为上海藏家刘益谦。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_milk_bellamy_apologise" target="bbc-mirror">中国“光棍节”狂扫奶粉 厂商向澳母亲致歉</a>
-</h2>
-<p>中国消费者一向喜爱贝拉米婴儿奶粉，但是在“光棍节”网上购物削价日来临之际，对贝拉米奶粉的需求出现了新的高峰。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
