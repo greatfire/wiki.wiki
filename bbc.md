@@ -21,7 +21,7 @@
 </h2>
 <p>“光棍节”网上购物是全世界最大的网上购物活动，其交易额已经超过了美国感恩节购物季星期四至星期一5天网络交易额的总合。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_japan_us_china_sea" target="bbc-mirror">安倍称将就向南海派自卫队问题进行研究</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>11月12日是“国父诞辰纪念日”，但是在台湾如今还有谁记得这位号称“领导革命、创建中华”的“国父孙中山”？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151111_vid_pinkdiamond" target="bbc-mirror">视频：中国富豪天价购得稀世粉色钻石</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>有摩托车王国之称的台湾正推动驾驶人改为使用电动车，减少废气排放。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_indonesia_china_dispute" target="bbc-mirror">印尼称可能会就南中国海把中国告上法庭</a>
 </h2>
 <p>印度尼西亚安全部长星期三说，如果不能与北京就南中国海的领土主权问题通过对话来解决，印尼有可能把中国告上国际法庭。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151111_coc_guangdong_uni-student_suicide" target="bbc-mirror">大家谈中国：大学生的心理健康不容忽视</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>中国国家主席习近平近来四面出访，推动中国的大国外交，其中一个关键问题就是作为崛起大国，中国如何与守成大国及其主导的国际秩序求同存异，避免对抗。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_myanmar_chinese_investment" target="bbc-mirror">与缅甸投资官员一席谈：“我们太需要改变了”</a>
 </h2>
