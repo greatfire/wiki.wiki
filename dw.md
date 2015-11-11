@@ -177,7 +177,7 @@
 <em> [摘编自其他媒体的内容，不代表德国之声的立场或观点]</em></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H3yT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">加泰罗尼亚启动分离进程 马德里上诉宪法法院</a>
 </h2>
@@ -490,7 +490,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H3pE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京“首虎”落马：市委副书记吕锡文涉嫌严重违纪</a>
 </h2>
@@ -512,7 +512,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H3lN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海仲裁案：中方敲打难撼马尼拉决心</a>
 </h2>
