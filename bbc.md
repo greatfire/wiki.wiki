@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_japan_us_china_sea" target="bbc-mirror">安倍称将就向南海派自卫队问题进行研究</a>
+</h2>
+<p>日本首相安倍晋三在参院预算委员会上就是否派遣自卫队前往南海开展警戒监视活动的问题表示：“将在考虑各种选项的同时进行充分的研究。”</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_ana_sun_taiwan" target="bbc-mirror">特稿：台湾还有谁记得“国父”孙中山？</a>
 </h2>
 <p>11月12日是“国父诞辰纪念日”，但是在台湾如今还有谁记得这位号称“领导革命、创建中华”的“国父孙中山”？</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_11_11_global_shopping_festival" target="bbc-mirror">“双十一”网购：阿里巴巴半天平去年记录</a>
 </h2>
 <p>“双11”网络购物节，阿里巴巴在11号（周三）中午时分，平去年全天交易额93亿美元。在头一个半小时内的网上交易额则突破50亿美元。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151111_vid_singles_day_shopping_jd" target="bbc-mirror">视频：京东集团高级副总裁张晨谈“双十一”</a>
-</h2>
-<p>在今年“双十一”到来之际，BBC新闻网采访了京东集团高级副总裁张晨，了解京东是如何为“双十一”的到来做准备的：</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
