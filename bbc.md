@@ -33,7 +33,7 @@
 </h2>
 <p>中国国家主席习近平在“马习会”上表示欢迎台湾以适当方式加入亚投行。多名台湾立法委员对台湾加入的时间及方式表示关注。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_11_11_global_shopping_festival" target="bbc-mirror">“双十一”网购：阿里巴巴半天平去年记录</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中纪委11日（周三）宣布，北京市委副书记吕锡文因为涉嫌严重违纪，目前正接受组织调查。成为自中共十八大以来，北京首位省部级官员落马。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_us_snowden_internet_videolink" target="bbc-mirror">特写：连线斯诺登——我活在互联网上</a>
 </h2>
