@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_suu_kyi_seeks_talks" target="bbc-mirror">缅甸总统吴登盛祝贺反对党领袖昂山素季</a>
+</h2>
+<p>吴登盛还在自己的脸书上说，他的政府将会接受大选的结果，并移交权力。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151111_video_alibaba_double11_shopping_explainer" target="bbc-mirror">视频：“双11”中国掀起的网购狂潮</a>
 </h2>
 <p>11月11日（双11） 在中国是个特殊的日子。曾经被称作单身汉的“光棍节”，如今被赋予新的意思。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_hongkong_publishing_disappearance" target="bbc-mirror">香港铜锣湾书店老板“人间蒸发”震撼出版界</a>
 </h2>
 <p>香港铜锣湾是繁忙的商业区，满布专向游客售卖药品及衣服的商店，其中一间书店──铜锣湾书店──以专卖中国政治禁书驰名。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_us_china_hacking" target="bbc-mirror">美官员：若继续网络攻击中国黑客或被控</a>
-</h2>
-<p>美国司法部高级官员说，如果美国认定中国黑客违反了中美之间达成的不对美国展开网络商业间谍攻击的协议，美国将考虑对中方黑客提出刑事指控或对中方进行制裁。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
