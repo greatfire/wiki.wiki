@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_tsai_ing_wen_facebook" target="bbc-mirror">大量中国网友浏览蔡英文脸书</a>
+</h2>
+<p>台湾民进党总统参选人蔡英文的脸书周二晚间突然涌入许多简体字使用者的留言，与台湾网友笔战。蔡英文周三中午发文表示“欢迎大家来到脸书的世界！”</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_greenpeace_china_coal_plant" target="bbc-mirror">环保组织指中国燃煤电厂项目数量或骤增</a>
 </h2>
 <p>非政府组织绿色和平（Greenpeace）的最新报告指，至9月底为止，2015年中国各省级环保部门发放的煤电项目数量“骤然增多”。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>美国国务院发言人表示，预计在亚太经合峰会期间，会讨论南海议题。他表示，即使南海议题不被列入峰会正式议程，也可能在峰会外被讨论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151110_ifs_university_ethnic" target="bbc-mirror">调查称英国白人大学升学率最低华裔最高</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_china_hk_hospital_share" target="bbc-mirror">中国私家精神病院股将在香港挂牌上市</a>
 </h2>
 <p>中国大陆一家精神科专科医院，温州康宁医院股份有限公司宣布了登陆港股的计划。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151110_vid_pyramid_thermal" target="bbc-mirror">视频：埃及金字塔石块温度异常</a>
-</h2>
-<p>埃及吉萨金字塔群的一些金字塔组成石块温度较其他石块高很多，专家用红外线摄影机拍摄了这个温差，正研究当中原因。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
