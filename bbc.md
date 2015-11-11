@@ -21,7 +21,7 @@
 </h2>
 <p>习近平在英国喝啤酒继续是英国主流报章炒作的焦点；中国的双十一网购节的假货问题引起了报章的注意。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_suu_kyi_seeks_talks" target="bbc-mirror">缅甸大选：昂山素季寻求与军方会谈</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>非政府组织绿色和平（Greenpeace）的最新报告指，至9月底为止，2015年中国各省级环保部门发放的煤电项目数量“骤然增多”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/11/151111_china_watch_westphalia" target="bbc-mirror">透视中国：习近平四面出访推动大国外交</a>
 </h2>
