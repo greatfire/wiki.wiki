@@ -69,7 +69,7 @@
 </h2>
 <p>香港铜锣湾是繁忙的商业区，满布专向游客售卖药品及衣服的商店，其中一间书店──铜锣湾书店──以专卖中国政治禁书驰名。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_us_china_hacking" target="bbc-mirror">美官员：若继续网络攻击中国黑客或被控</a>
 </h2>
