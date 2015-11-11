@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_greenpeace_china_coal_plant" target="bbc-mirror">环保组织指中国燃煤电厂项目数量或骤增</a>
+</h2>
+<p>非政府组织绿色和平（Greenpeace）的最新报告指，至9月底为止，2015年中国各省级环保部门发放的煤电项目数量“骤然增多”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_myanmar_chinese_investment" target="bbc-mirror">与缅甸投资官员一席谈：“我们太需要改变了”</a>
 </h2>
 <p>“若不是2011年的政治改革，我也不会说这样的话。”坐在我对面的官员莫明觉（Moe Myint Kyaw）在一小时的采访中不时语出惊人。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>在今年“双十一”到来之际，BBC新闻网采访了京东集团高级副总裁张晨，了解京东是如何为“双十一”的到来做准备的：</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_china_beijing_official_corruption" target="bbc-mirror">北京市委副书记吕锡文被查成为京“首虎”</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>中国适婚女性在单身派对和两性交往能力的培养上比中国男性要积极和主动。而中国学校和家庭教育上的缺失，使得中国成年单身男性“缺乏自信”，这表现在约会中“做得不够”和“不会打扮”等。所以在约会技巧上，中国男生要比外国男生"差了好多年。”</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_us_china_currency" target="bbc-mirror">美国再次敦促中国不人为降低人民币汇率</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151110_vid_pyramid_thermal" target="bbc-mirror">视频：埃及金字塔石块温度异常</a>
 </h2>
 <p>埃及吉萨金字塔群的一些金字塔组成石块温度较其他石块高很多，专家用红外线摄影机拍摄了这个温差，正研究当中原因。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151110_myanmar_chinese" target="bbc-mirror">缅甸华人：无处不在却又备受争议</a>
-</h2>
-<p>在缅甸，华人的身影无处不在。缅甸的最大城市仰光和第二大城市曼德勒都与中国渊源深厚。与穆斯林等族裔不同，这次大选中，缅甸华人都被允许参加投票。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
