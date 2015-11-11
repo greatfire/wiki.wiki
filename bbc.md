@@ -63,7 +63,7 @@
 </h2>
 <p>埃及吉萨金字塔群的一些金字塔组成石块温度较其他石块高很多，专家用红外线摄影机拍摄了这个温差，正研究当中原因。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151110_myanmar_chinese" target="bbc-mirror">缅甸华人：无处不在却又备受争议</a>
 </h2>
