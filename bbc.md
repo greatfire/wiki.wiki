@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_myanmar_military_suukyi" target="bbc-mirror">缅甸军方总司令祝贺民盟赢得多数议席</a>
+</h2>
+<p>缅甸军方总司令敏昂莱，祝贺昂山素季领导的全国民主联盟在国会大选中赢得多数议席，并计划与她会晤。这是军方在大选后首次发表言论。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_china_pakistan_gwadar" target="bbc-mirror">能源博弈 巴基斯坦向中国移交瓜达尔港</a>
 </h2>
 <p>专家表示，中国控制瓜达尔港意味着从非洲和中东的进口石油和天然气的运输路程将减少数千公里。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>“光棍节”网上购物是全世界最大的网上购物活动，其交易额已经超过了美国感恩节购物季星期四至星期一5天网络交易额的总合。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_japan_us_china_sea" target="bbc-mirror">安倍称将就向南海派自卫队问题进行研究</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>习近平在英国喝啤酒继续是英国主流报章炒作的焦点；中国的双十一网购节的假货问题引起了报章的注意。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_suu_kyi_seeks_talks" target="bbc-mirror">缅甸大选：昂山素季寻求与军方会谈</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>目前滞留在印度首都新德里的前中国媒体记者李新对BBC中文网表示，他决定在海外申请政治庇护。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_tsai_ing_wen_facebook" target="bbc-mirror">蔡英文脸书帐户突然出现大量中国网友</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_greenpeace_china_coal_plant" target="bbc-mirror">环保组织指中国燃煤电厂项目数量或骤增</a>
 </h2>
 <p>非政府组织绿色和平（Greenpeace）的最新报告指，至9月底为止，2015年中国各省级环保部门发放的煤电项目数量“骤然增多”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/11/151111_china_watch_westphalia" target="bbc-mirror">透视中国：习近平四面出访推动大国外交</a>
-</h2>
-<p>中国国家主席习近平近来四面出访，推动中国的大国外交，其中一个关键问题就是作为崛起大国，中国如何与守成大国及其主导的国际秩序求同存异，避免对抗。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
