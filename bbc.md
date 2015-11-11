@@ -51,7 +51,7 @@
 </h2>
 <p>11月12日是“国父诞辰纪念日”，但是在台湾如今还有谁记得这位号称“领导革命、创建中华”的“国父孙中山”？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151111_vid_pinkdiamond" target="bbc-mirror">视频：中国富豪天价购得稀世粉色钻石</a>
 </h2>
@@ -69,13 +69,13 @@
 </h2>
 <p>有摩托车王国之称的台湾正推动驾驶人改为使用电动车，减少废气排放。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_indonesia_china_dispute" target="bbc-mirror">印尼称可能会就南中国海把中国告上法庭</a>
 </h2>
 <p>印度尼西亚安全部长星期三说，如果不能与北京就南中国海的领土主权问题通过对话来解决，印尼有可能把中国告上国际法庭。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151111_coc_guangdong_uni-student_suicide" target="bbc-mirror">大家谈中国：大学生的心理健康不容忽视</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>11月11日（双11） 在中国是个特殊的日子。曾经被称作单身汉的“光棍节”，如今被赋予新的意思。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_political_asylum_seeker" target="bbc-mirror">李新：申请政治庇护是不想人格分裂下去</a>
 </h2>
