@@ -129,7 +129,7 @@
 </h2>
 <p>“若不是2011年的政治改革，我也不会说这样的话。”坐在我对面的官员莫明觉（Moe Myint Kyaw）在一小时的采访中不时语出惊人。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151111_taiwan_aiib" target="bbc-mirror">台湾财政部长：最快明年申请加入亚投行</a>
 </h2>
