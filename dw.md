@@ -177,7 +177,7 @@
 <em> [摘编自其他媒体的内容，不代表德国之声的立场或观点]</em></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H3yT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">加泰罗尼亚启动分离进程 马德里上诉宪法法院</a>
 </h2>
@@ -378,7 +378,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H3sJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“具有全球眼光的德国领导人”</a>
 </h2>
@@ -419,7 +419,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H3s0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"双十一"：狂欢、吐槽、掐架，一个都没耽误</a>
 </h2>

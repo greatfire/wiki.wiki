@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151112/c12singlesday/" target="nyt-mirror">海外商家加入中国双11促销大战</a>
+</h2>
+<p>双11的疯狂抢购已经不限于国内商品。越来越多国外零售商争先恐后挤上阿里或京东的平台，从澳大利亚的奶粉到墨西哥牛油果，都想在中国人的购物狂欢中分一杯羹。                Eric LeLeu for The New York Times                工作人员在“魅力惠”网站位于上海的仓库内准备双十一的订单。这个仓库占地9000多平方米。魅力惠约95%的货品都是来自国际品牌。                                    Eric LeLeu for The New York Times                    周二，一位工人在...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20151111/c11suezcanal-reader/" target="nyt-mirror">新苏伊士运河开通</a>
 </h2>
 <p>埃及在伊斯梅利亚为新苏伊士运河的开通举行了隆重的庆祝仪式。新运河与原来的苏伊士运河平行，长度为其三分之一。(翻译：Zheng Wang)开罗 – 电视网和新闻报纸报道“埃及欢庆”，宣传“埃及献给世界的礼物”。店铺打烊，街道冷清，但电波却充斥爱国歌曲和影视音乐，要点全是阿卜杜勒·法塔赫·塞西总统崇敬的影像，并点缀有货轮驶向大海的插片。持续几小时的战机飙升盛况和女学生献唱后，塞西先生在星期四为其宣称的“新苏伊士运河”举行启用仪式，并将此描绘成其计划成为经济向好的基石。塞西先生对前来苏伊士运河边城伊斯梅利亚的参加通航仪式的政要听众宣布：“埃及人要对自己和全世界证实他们仍然是有能力的”。他称新运河为“...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151110/c10myanmar/" target="nyt-mirror">缅甸大选：昂山素季政党遥遥领先</a>
 </h2>
 <p>选举委员会公布了议会644个席位中54席的得票数，昂山素季领导的反对党赢得49席，党内高层称赢得超7成选票。执政党成员承认败选。                Adam Dean for The New York Times                本周一，缅甸仰光一个巨大的电视屏幕上显示选举结果时，全国民主联盟的支持者们热烈欢庆。                缅甸仰光——在与缅甸军方进行了25年的斗争之后，本周一，诺贝尔和平奖得主昂山素季(Aung San Suu Kyi)领导的反对党表示，在这次具有里程碑意义的全国性选举中，他们有信心大获全胜。虽然仅有有限几个地区报告了上周日选举的...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20151110/c10pressure/" target="nyt-mirror">“正常”的血压值或许并不利于预防心脏病</a>
-</h2>
-<p>传统的收缩压标准将140毫米汞柱上下为正常，但美国研究人员最新发现，收缩压如果保持在120毫米汞柱以下，可以使发生心血管疾病或中风的风险降低25%。                Charlie Mahoney for The New York Times                布莱根妇女医院心脏病学家、哈佛大学医学教授马克·阿兰·费弗尔博士表示，这项研究结果出来后，他会觉得自己现在有义务帮助病人进一步降低自己的血压。                                    Charlie Mahoney for The New York Times           ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
