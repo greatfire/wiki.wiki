@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151111_press_review" target="bbc-mirror">英媒：英国政府向中国大力推介英国酒</a>
+</h2>
+<p>习近平在英国喝啤酒继续是英国主流报章炒作的焦点；中国的双十一网购节的假货问题引起了报章的注意。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_suu_kyi_seeks_talks" target="bbc-mirror">缅甸大选：昂山素季寻求与军方会谈</a>
 </h2>
 <p>缅甸反对党领导人昂山素季要求下个星期与军方支持的领导人举行会谈，讨论民族和解问题。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_us_china_currency" target="bbc-mirror">美国再次敦促中国不人为降低人民币汇率</a>
 </h2>
 <p>美国财政部长雅各布·卢星期二（11月10日）发表谈话说，中国应该坚持改革的道路，而不应该试图以降低汇率的方式参与竞争。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_us_apec_china_sea" target="bbc-mirror">美国预期APEC期间将讨论南海问题</a>
-</h2>
-<p>美国国务院发言人表示，预计在亚太经合峰会期间，会讨论南海议题。他表示，即使南海议题不被列入峰会正式议程，也可能在峰会外被讨论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
