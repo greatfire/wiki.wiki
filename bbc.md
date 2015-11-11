@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_us_china_currency" target="bbc-mirror">美国再次敦促中国不人为降低人民币汇率</a>
+</h2>
+<p>美国财政部长雅各布·卢星期二（11月10日）发表谈话说，中国应该坚持改革的道路，而不应该试图以降低汇率的方式参与竞争。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_us_apec_china_sea" target="bbc-mirror">美国预期APEC期间将讨论南海问题</a>
 </h2>
 <p>美国国务院发言人表示，预计在亚太经合峰会期间，会讨论南海议题。他表示，即使南海议题不被列入峰会正式议程，也可能在峰会外被讨论。</p>
@@ -27,13 +33,13 @@
 </h2>
 <p>调查发现少数族裔学生升入大学的升学率“总体来看非常高”，报告起草人认为少数族裔家庭肯定存在着一些有别于英国白人家庭的共同点。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151110_italy_nude_painting_chinese" target="bbc-mirror">意裸女名画拍卖 刘益谦1.7亿美元拿下</a>
 </h2>
 <p>意大利画家莫迪利亚尼的名画《斜躺的裸女》在美国拍卖，经过长达9分钟的大比拼，最后以1.704亿美元价格成交。买家为上海藏家刘益谦。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_milk_bellamy_apologise" target="bbc-mirror">中国“光棍节”狂扫奶粉 厂商向澳母亲致歉</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>教皇方济各访问意大利中部华人集聚的小镇普拉托，并在当地一座教堂的露台上，向广场上的信众发表演说，呼吁关注被剥削劳工。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151110_av_india_modi" target="bbc-mirror">印度总理莫迪为啥喜欢出国访问？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_double11" target="bbc-mirror">一年一度“双十一”网上购物节即将登场</a>
 </h2>
 <p>“双11”一年比一年火，到底显示了一种什么社会现象，是购物狂欢节还是商家的阴谋，抑或是大国崛起，消费信心爆棚的象征？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_china_child_policy_economy" target="bbc-mirror">开放二胎经济“增半点”遭专家质疑</a>
-</h2>
-<p>中国卫计委主任预测开放二胎将每年促进经济多增长半个百分点说法遭到多方学者质疑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
