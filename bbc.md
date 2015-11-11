@@ -45,7 +45,7 @@
 </h2>
 <p>“光棍节”网上购物是全世界最大的网上购物活动，其交易额已经超过了美国感恩节购物季星期四至星期一5天网络交易额的总合。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_japan_us_china_sea" target="bbc-mirror">安倍称将就向南海派自卫队问题进行研究</a>
 </h2>
