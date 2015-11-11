@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_myanmar_chinese_investment" target="bbc-mirror">与缅甸投资官员一席谈：“我们太需要改变了”</a>
+</h2>
+<p>“若不是2011年的政治改革，我也不会说这样的话。”坐在我对面的官员莫明觉（Moe Myint Kyaw）在一小时的采访中不时语出惊人。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151111_taiwan_aiib" target="bbc-mirror">台湾财政部长：最快明年申请加入亚投行</a>
 </h2>
 <p>中国国家主席习近平在“马习会”上表示欢迎台湾以适当方式加入亚投行。多名台湾立法委员对台湾加入的时间及方式表示关注。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151110_myanmar_chinese" target="bbc-mirror">缅甸华人：无处不在却又备受争议</a>
 </h2>
 <p>在缅甸，华人的身影无处不在。缅甸的最大城市仰光和第二大城市曼德勒都与中国渊源深厚。与穆斯林等族裔不同，这次大选中，缅甸华人都被允许参加投票。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_ana_china_online_shopping" target="bbc-mirror">“双十一”购物狂欢节还会维持多久？</a>
-</h2>
-<p>“双十一”变成了全球最大的促销日，但中国的这种全民网上购物热情是否能永远维持下去呢？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
