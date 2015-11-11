@@ -21,13 +21,13 @@
 </h2>
 <p>一颗罕见的粉色钻石在日内瓦的拍卖会上被一名神秘的中国买家以超过2800万美元买下。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151111_google_hangout_trailer" target="bbc-mirror">视频讨论：美舰“进了12海里” 中国如何出牌</a>
 </h2>
 <p>如果美国进一步兑现在南海巡航“常态化”，中美­双方的对抗是否会不可避免的升级、“擦枪走火”的危险有多大？</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151111_vid_taiwan_scooter" target="bbc-mirror">视频：摩托车王国台湾推动电动车</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>大大刚走，莫迪来了。他会宣传印度是比中国更可靠的亚洲伙伴。红地毯比不上习近平的红，但侨民粉丝团实力庞大、热情如潮。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_greenpeace_china_coal_plant" target="bbc-mirror">环保组织指中国燃煤电厂项目数量或骤增</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>“双11”网络购物节，阿里巴巴在11号（周三）中午时分，平去年全天交易额93亿美元。在头一个半小时内的网上交易额则突破50亿美元。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151111_vid_singles_day_shopping_jd" target="bbc-mirror">视频：京东集团高级副总裁张晨谈“双十一”</a>
 </h2>
