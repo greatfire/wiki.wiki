@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_china_beijing_official_corruption" target="bbc-mirror">北京市委副书记吕锡文被查成为京“首虎”</a>
+</h2>
+<p>中纪委11日（周三）宣布，北京市委副书记吕锡文因为涉嫌严重违纪，目前正接受组织调查。成为自中共十八大以来，北京首位省部级官员落马。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_us_snowden_internet_videolink" target="bbc-mirror">特写：连线斯诺登——我活在互联网上</a>
 </h2>
 <p>美国作家团体美国笔会中心（PEN American Center）的执行董事诺塞尔（Suzanne Nossel）略带歉意地走上演讲台，对下面正在聊天寒暄的几十名观众表示歉意。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_taiwan_zhulilun_visit_us" target="bbc-mirror">国民党主席朱立伦启程前往美国访问</a>
 </h2>
 <p>台湾执政的国民党主席朱立伦周二启程前往美国进行访问，在上周新加坡的习马会后，预计朱立伦将同美方谈到此一议题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151110_uk_press" target="bbc-mirror">英媒：习大的啤酒、沈阳雾霾和中国贸易</a>
-</h2>
-<p>英国主流报章周二关注了习近平在英国喝的啤酒在中国爆红、沈阳出现的雾霾还有欧安组织体调降全球经济增长。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
