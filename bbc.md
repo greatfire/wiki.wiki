@@ -63,7 +63,7 @@
 </h2>
 <p>中国国家主席习近平近来四面出访，推动中国的大国外交，其中一个关键问题就是作为崛起大国，中国如何与守成大国及其主导的国际秩序求同存异，避免对抗。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_myanmar_chinese_investment" target="bbc-mirror">与缅甸投资官员一席谈：“我们太需要改变了”</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>在今年“双十一”到来之际，BBC新闻网采访了京东集团高级副总裁张晨，了解京东是如何为“双十一”的到来做准备的：</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_china_beijing_official_corruption" target="bbc-mirror">北京市委副书记吕锡文被查成为京“首虎”</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>中国适婚女性在单身派对和两性交往能力的培养上比中国男性要积极和主动。而中国学校和家庭教育上的缺失，使得中国成年单身男性“缺乏自信”，这表现在约会中“做得不够”和“不会打扮”等。所以在约会技巧上，中国男生要比外国男生"差了好多年。”</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_us_china_currency" target="bbc-mirror">美国再次敦促中国不人为降低人民币汇率</a>
 </h2>
