@@ -21,13 +21,13 @@
 </h2>
 <p>11月11日（双11） 在中国是个特殊的日子。曾经被称作单身汉的“光棍节”，如今被赋予新的意思。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_political_asylum_seeker" target="bbc-mirror">李新：申请政治庇护是不想人格分裂下去</a>
 </h2>
 <p>目前滞留在印度首都新德里的前中国媒体记者李新对BBC中文网表示，他决定在海外申请政治庇护。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_tsai_ing_wen_facebook" target="bbc-mirror">蔡英文脸书帐户突然出现大量中国网友</a>
 </h2>
