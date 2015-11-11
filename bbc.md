@@ -27,7 +27,7 @@
 </h2>
 <p>“光棍节”网上购物是全世界最大的网上购物活动，其交易额已经超过了美国感恩节购物季星期四至星期一5天网络交易额的总合。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_japan_us_china_sea" target="bbc-mirror">安倍称将就向南海派自卫队问题进行研究</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>习近平在英国喝啤酒继续是英国主流报章炒作的焦点；中国的双十一网购节的假货问题引起了报章的注意。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_suu_kyi_seeks_talks" target="bbc-mirror">缅甸大选：昂山素季寻求与军方会谈</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>目前滞留在印度首都新德里的前中国媒体记者李新对BBC中文网表示，他决定在海外申请政治庇护。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_tsai_ing_wen_facebook" target="bbc-mirror">蔡英文脸书帐户突然出现大量中国网友</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>“若不是2011年的政治改革，我也不会说这样的话。”坐在我对面的官员莫明觉（Moe Myint Kyaw）在一小时的采访中不时语出惊人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
