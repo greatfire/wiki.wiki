@@ -99,7 +99,7 @@
 </h2>
 <p>大大刚走，莫迪来了。他会宣传印度是比中国更可靠的亚洲伙伴。红地毯比不上习近平的红，但侨民粉丝团实力庞大、热情如潮。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_greenpeace_china_coal_plant" target="bbc-mirror">环保组织指中国燃煤电厂项目数量或骤增</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>“双11”网络购物节，阿里巴巴在11号（周三）中午时分，平去年全天交易额93亿美元。在头一个半小时内的网上交易额则突破50亿美元。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151111_vid_singles_day_shopping_jd" target="bbc-mirror">视频：京东集团高级副总裁张晨谈“双十一”</a>
 </h2>
