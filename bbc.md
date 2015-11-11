@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151111_uk_chinese_business_meeting" target="bbc-mirror">华人经济峰会登场 中国经济成为焦点</a>
+</h2>
+<p>第七届世界华人经济峰会在伦敦举行，与会嘉宾均不约而同地集中讨论中国经济的走势以及对全球经济的影响。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_china_singles_day_shopping" target="bbc-mirror">中国“光棍节”网上购物创下新纪录</a>
 </h2>
 <p>“光棍节”网上购物是全世界最大的网上购物活动，其交易额已经超过了美国感恩节购物季星期四至星期一5天网络交易额的总合。</p>
@@ -130,12 +136,6 @@
 <p>“若不是2011年的政治改革，我也不会说这样的话。”坐在我对面的官员莫明觉（Moe Myint Kyaw）在一小时的采访中不时语出惊人。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151111_taiwan_aiib" target="bbc-mirror">台湾财政部长：最快明年申请加入亚投行</a>
-</h2>
-<p>中国国家主席习近平在“马习会”上表示欢迎台湾以适当方式加入亚投行。多名台湾立法委员对台湾加入的时间及方式表示关注。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
