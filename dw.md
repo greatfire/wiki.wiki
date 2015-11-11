@@ -42,7 +42,7 @@
 与东南亚其它一些国家不同，在南中国海主权归属的问题上，泰国没有对南中国海的主权主张。</p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H47H?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国媒体：狂欢中国和网购成“疯”</a>
 </h2>
@@ -416,7 +416,7 @@
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H3kn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德环境部长对中国有信心</a>
 </h2>
@@ -447,7 +447,7 @@
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H3fO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国将为前总理施密特举行国葬</a>
 </h2>
