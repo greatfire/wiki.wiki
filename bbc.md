@@ -21,7 +21,7 @@
 </h2>
 <p>目前滞留在印度首都新德里的前中国媒体记者李新对BBC中文网表示，他决定在海外申请政治庇护。</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_tsai_ing_wen_facebook" target="bbc-mirror">蔡英文脸书帐户突然出现大量中国网友</a>
 </h2>
@@ -40,6 +40,12 @@
 <p>非政府组织绿色和平（Greenpeace）的最新报告指，至9月底为止，2015年中国各省级环保部门发放的煤电项目数量“骤然增多”。</p>
 <p>
 	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/11/151111_china_watch_westphalia" target="bbc-mirror">透视中国：习近平四面出访推动大国外交</a>
+</h2>
+<p>中国国家主席习近平近来四面出访，推动中国的大国外交，其中一个关键问题就是作为崛起大国，中国如何与守成大国及其主导的国际秩序求同存异，避免对抗。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_myanmar_chinese_investment" target="bbc-mirror">与缅甸投资官员一席谈：“我们太需要改变了”</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>在今年“双十一”到来之际，BBC新闻网采访了京东集团高级副总裁张晨，了解京东是如何为“双十一”的到来做准备的：</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_china_beijing_official_corruption" target="bbc-mirror">北京市委副书记吕锡文被查成为京“首虎”</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>中国适婚女性在单身派对和两性交往能力的培养上比中国男性要积极和主动。而中国学校和家庭教育上的缺失，使得中国成年单身男性“缺乏自信”，这表现在约会中“做得不够”和“不会打扮”等。所以在约会技巧上，中国男生要比外国男生"差了好多年。”</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_us_china_currency" target="bbc-mirror">美国再次敦促中国不人为降低人民币汇率</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_milk_bellamy_apologise" target="bbc-mirror">中国“光棍节”狂扫奶粉 厂商向澳母亲致歉</a>
 </h2>
 <p>中国消费者一向喜爱贝拉米婴儿奶粉，但是在“光棍节”网上购物削价日来临之际，对贝拉米奶粉的需求出现了新的高峰。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151110_italy_pope_china_town" target="bbc-mirror">教皇访意华人聚居小镇 呼吁关注被剥削劳工</a>
-</h2>
-<p>教皇方济各访问意大利中部华人集聚的小镇普拉托，并在当地一座教堂的露台上，向广场上的信众发表演说，呼吁关注被剥削劳工。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
