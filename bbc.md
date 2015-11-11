@@ -81,7 +81,7 @@
 </h2>
 <p>美国财政部长雅各布·卢星期二（11月10日）发表谈话说，中国应该坚持改革的道路，而不应该试图以降低汇率的方式参与竞争。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_us_apec_china_sea" target="bbc-mirror">美国预期APEC期间将讨论南海问题</a>
 </h2>
