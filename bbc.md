@@ -21,13 +21,13 @@
 </h2>
 <p>一颗罕见的粉色钻石在日内瓦的拍卖会上被一名神秘的中国买家以超过2800万美元买下。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151111_google_hangout_trailer" target="bbc-mirror">视频讨论：美舰“进了12海里” 中国如何出牌</a>
 </h2>
 <p>如果美国进一步兑现在南海巡航“常态化”，中美­双方的对抗是否会不可避免的升级、“擦枪走火”的危险有多大？</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151111_vid_taiwan_scooter" target="bbc-mirror">视频：摩托车王国台湾推动电动车</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>著名学者易中天称中国教育扼杀了人才，他认为，真正的人的标准是真实、善良、健康、快乐。 而健康包括身体和心理健康，心理健康则比身体健康更重要。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151111_press_review" target="bbc-mirror">英媒：英国政府向中国大力推介英国酒</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>11月11日（双11） 在中国是个特殊的日子。曾经被称作单身汉的“光棍节”，如今被赋予新的意思。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_political_asylum_seeker" target="bbc-mirror">李新：申请政治庇护是不想人格分裂下去</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>台湾民进党总统参选人蔡英文的脸书周二晚间突然涌入许多简体字使用者的留言，与台湾网友笔战。蔡英文周三中午发文表示“欢迎大家来到脸书的世界！”</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_tsai_ing_wen_facebook" target="bbc-mirror">大量中国网友浏览蔡英文脸书</a>
 </h2>
 <p>台湾民进党总统参选人蔡英文的脸书周二晚间突然涌入许多简体字使用者的留言，与台湾网友笔战。蔡英文周三中午发文表示“欢迎大家来到脸书的世界！”</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151111_fooc_india_modi_uk" target="bbc-mirror">记者来鸿：伦敦即将刮起“莫迪疯”？</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>中国国家主席习近平在“马习会”上表示欢迎台湾以适当方式加入亚投行。多名台湾立法委员对台湾加入的时间及方式表示关注。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_11_11_global_shopping_festival" target="bbc-mirror">“双十一”网购：阿里巴巴半天平去年记录</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>中纪委11日（周三）宣布，北京市委副书记吕锡文因为涉嫌严重违纪，目前正接受组织调查。成为自中共十八大以来，北京首位省部级官员落马。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
