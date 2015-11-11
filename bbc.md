@@ -33,7 +33,7 @@
 </h2>
 <p>“双11”网络购物节，阿里巴巴在11号（周三）中午时分，平去年全天交易额93亿美元。在头一个半小时内的网上交易额则突破50亿美元。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151111_vid_singles_day_shopping_jd" target="bbc-mirror">视频：京东集团高级副总裁张晨谈“双十一”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>美国司法部高级官员说，如果美国认定中国黑客违反了中美之间达成的不对美国展开网络商业间谍攻击的协议，美国将考虑对中方黑客提出刑事指控或对中方进行制裁。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_china_singles_day" target="bbc-mirror">特写：中国适婚单身男性“脱单”缺自信和主动</a>
 </h2>
@@ -93,13 +93,13 @@
 </h2>
 <p>调查发现少数族裔学生升入大学的升学率“总体来看非常高”，报告起草人认为少数族裔家庭肯定存在着一些有别于英国白人家庭的共同点。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151110_italy_nude_painting_chinese" target="bbc-mirror">意裸女名画拍卖 刘益谦1.7亿美元拿下</a>
 </h2>
 <p>意大利画家莫迪利亚尼的名画《斜躺的裸女》在美国拍卖，经过长达9分钟的大比拼，最后以1.704亿美元价格成交。买家为上海藏家刘益谦。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_milk_bellamy_apologise" target="bbc-mirror">中国“光棍节”狂扫奶粉 厂商向澳母亲致歉</a>
 </h2>
