@@ -69,7 +69,7 @@
 </h2>
 <p>在缅甸，华人的身影无处不在。缅甸的最大城市仰光和第二大城市曼德勒都与中国渊源深厚。与穆斯林等族裔不同，这次大选中，缅甸华人都被允许参加投票。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_ana_china_online_shopping" target="bbc-mirror">“双十一”购物狂欢节还会维持多久？</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>台湾执政的国民党主席朱立伦周二前往美国进行访问，在上周新加坡的习马会后，预计朱立伦将同美方谈到此一议题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_taiwan_zhulilun_visit_us" target="bbc-mirror">国民党主席朱立伦启程前往美国访问</a>
 </h2>
 <p>台湾执政的国民党主席朱立伦周二启程前往美国进行访问，在上周新加坡的习马会后，预计朱立伦将同美方谈到此一议题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151110_uk_press" target="bbc-mirror">英媒：习大的啤酒、沈阳雾霾和中国贸易</a>
 </h2>
