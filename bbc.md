@@ -21,7 +21,7 @@
 </h2>
 <p>缅甸军方总司令敏昂莱，祝贺昂山素季领导的全国民主联盟在国会大选中赢得多数议席，并计划与她会晤。这是军方在大选后首次发表言论。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_china_pakistan_gwadar" target="bbc-mirror">能源博弈 巴基斯坦向中国移交瓜达尔港</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>目前滞留在印度首都新德里的前中国媒体记者李新对BBC中文网表示，他决定在海外申请政治庇护。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_tsai_ing_wen_facebook" target="bbc-mirror">蔡英文脸书帐户突然出现大量中国网友</a>
 </h2>
