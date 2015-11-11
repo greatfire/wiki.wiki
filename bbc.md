@@ -69,7 +69,7 @@
 </h2>
 <p>美国国务院发言人表示，预计在亚太经合峰会期间，会讨论南海议题。他表示，即使南海议题不被列入峰会正式议程，也可能在峰会外被讨论。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151110_ifs_university_ethnic" target="bbc-mirror">调查称英国白人大学升学率最低华裔最高</a>
 </h2>
