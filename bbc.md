@@ -87,7 +87,7 @@
 </h2>
 <p>非政府组织绿色和平（Greenpeace）的最新报告指，至9月底为止，2015年中国各省级环保部门发放的煤电项目数量“骤然增多”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/11/151111_china_watch_westphalia" target="bbc-mirror">透视中国：习近平四面出访推动大国外交</a>
 </h2>
