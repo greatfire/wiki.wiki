@@ -67,7 +67,7 @@
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H3ya?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国情报部门挫败一起恐怖袭击</a>
 </h2>
@@ -84,7 +84,7 @@
 内政部长卡兹纳夫表示，在打击恐怖主义的行动中警方总共逮捕了370人。但是他没有介绍打击恐怖主义的行动是在哪个时间段开展的。过去的一年间，法国多次成为恐怖袭击的对象。极端伊斯兰分子在法国讽刺性杂志《查理周刊》枪击事件以及巴黎一家犹太人超市遭袭后，法国加强了安全防卫措施。</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H3vs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">都柏林协议重新适用于叙利亚难民</a>
 </h2>
@@ -292,7 +292,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H3kn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德环境部长对中国有信心</a>
 </h2>
@@ -323,7 +323,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H3fO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国将为前总理施密特举行国葬</a>
 </h2>
