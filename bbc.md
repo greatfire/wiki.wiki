@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151111_vid_taiwan_scooter" target="bbc-mirror">视频：摩托车王国台湾推动电动车</a>
+</h2>
+<p>有摩托车王国之称的台湾正推动驾驶人改为使用电动车，减少废气排放。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_indonesia_china_dispute" target="bbc-mirror">印尼称可能会就南中国海把中国告上法庭</a>
 </h2>
 <p>印度尼西亚安全部长星期三说，如果不能与北京就南中国海的领土主权问题通过对话来解决，印尼有可能把中国告上国际法庭。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_china_taiwan_telephone_scams" target="bbc-mirror">中港台印柬警方联手破电话骗案逮捕近四百人</a>
 </h2>
 <p>中港台及印尼、柬埔寨警方十月下旬联手破获电话诈骗集团，在印柬两地共拘捕嫌犯392人，涉及四千多起骗案。周二254名中国嫌犯被押送回国。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_hongkong_publishing_disappearance" target="bbc-mirror">香港铜锣湾书店老板“人间蒸发”震撼出版界</a>
-</h2>
-<p>香港铜锣湾是繁忙的商业区，满布专向游客售卖药品及衣服的商店，其中一间书店──铜锣湾书店──以专卖中国政治禁书驰名。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
