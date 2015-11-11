@@ -51,7 +51,7 @@
 </h2>
 <p>印度总理莫迪上任十几个月，出国访问已经27次，世界各地跑。为什么？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_china_hk_hospital_share" target="bbc-mirror">中国私家精神病院股将在香港挂牌上市</a>
 </h2>
