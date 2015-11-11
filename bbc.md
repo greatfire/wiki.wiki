@@ -27,7 +27,7 @@
 </h2>
 <p>专家表示，中国控制瓜达尔港意味着从非洲和中东的进口石油和天然气的运输路程将减少数千公里。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151111_uk_chinese_business_meeting" target="bbc-mirror">华人经济峰会登场 中国经济成为焦点</a>
 </h2>
@@ -93,13 +93,13 @@
 </h2>
 <p>缅甸反对党领导人昂山素季要求下个星期与军方支持的领导人举行会谈，讨论民族和解问题。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_suu_kyi_seeks_talks" target="bbc-mirror">缅甸总统吴登盛祝贺反对党领袖昂山素季</a>
 </h2>
 <p>吴登盛还在自己的脸书上说，他的政府将会接受大选的结果，并移交权力。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151111_video_alibaba_double11_shopping_explainer" target="bbc-mirror">视频：“双11”中国掀起的网购狂潮</a>
 </h2>
