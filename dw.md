@@ -497,7 +497,7 @@
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H3kn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德环境部长对中国有信心</a>
 </h2>
@@ -528,7 +528,7 @@
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H3fO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国将为前总理施密特举行国葬</a>
 </h2>
