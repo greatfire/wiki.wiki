@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_indonesia_china_dispute" target="bbc-mirror">印尼称可能会就南中国海把中国告上法庭</a>
+</h2>
+<p>印度尼西亚安全部长星期三说，如果不能与北京就南中国海的领土主权问题通过对话来解决，印尼有可能把中国告上国际法庭。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151111_coc_guangdong_uni-student_suicide" target="bbc-mirror">大家谈中国：大学生的心理健康不容忽视</a>
 </h2>
 <p>著名学者易中天称中国教育扼杀了人才，他认为，真正的人的标准是真实、善良、健康、快乐。 而健康包括身体和心理健康，心理健康则比身体健康更重要。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_us_china_hacking" target="bbc-mirror">美官员：若继续网络攻击中国黑客或被控</a>
 </h2>
 <p>美国司法部高级官员说，如果美国认定中国黑客违反了中美之间达成的不对美国展开网络商业间谍攻击的协议，美国将考虑对中方黑客提出刑事指控或对中方进行制裁。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_china_singles_day" target="bbc-mirror">特写：中国适婚单身男性“脱单”缺自信和主动</a>
-</h2>
-<p>中国适婚女性在单身派对和两性交往能力的培养上比中国男性要积极和主动。而中国学校和家庭教育上的缺失，使得中国成年单身男性“缺乏自信”，这表现在约会中“做得不够”和“不会打扮”等。所以在约会技巧上，中国男生要比外国男生"差了好多年。”</p>
 <p>
 	<small> ============== 9小时前</small>
 </p>
