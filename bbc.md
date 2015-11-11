@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_us_snowden_internet_videolink" target="bbc-mirror">特写：连线斯诺登——我活在互联网上</a>
+</h2>
+<p>美国作家团体美国笔会中心（PEN American Center）的执行董事诺塞尔（Suzanne Nossel）略带歉意地走上演讲台，对下面正在聊天寒暄的几十名观众表示歉意。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_china_taiwan_telephone_scams" target="bbc-mirror">中港台印柬警方联手破电话骗案逮捕近四百人</a>
+</h2>
+<p>中港台及印尼、柬埔寨警方十月下旬联手破获电话诈骗集团，在印柬两地共拘捕嫌犯392人，涉及四千多起骗案。周二254名中国嫌犯被押送回国。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_hongkong_publishing_disappearance" target="bbc-mirror">香港铜锣湾书店老板“人间蒸发”震撼出版界</a>
+</h2>
+<p>香港铜锣湾是繁忙的商业区，满布专向游客售卖药品及衣服的商店，其中一间书店──铜锣湾书店──以专卖中国政治禁书驰名。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_us_china_hacking" target="bbc-mirror">美官员：若继续网络攻击中国黑客或被控</a>
 </h2>
 <p>美国司法部高级官员说，如果美国认定中国黑客违反了中美之间达成的不对美国展开网络商业间谍攻击的协议，美国将考虑对中方黑客提出刑事指控或对中方进行制裁。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151110_uk_press" target="bbc-mirror">英媒：习大的啤酒、沈阳雾霾和中国贸易</a>
 </h2>
 <p>英国主流报章周二关注了习近平在英国喝的啤酒在中国爆红、沈阳出现的雾霾还有欧安组织体调降全球经济增长。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151110_vid_smog_ne" target="bbc-mirror">视频：中国东北遭遇严重雾霾天气</a>
-</h2>
-<p>中国东北沈阳，吉林等地连日来出现雾霾天气，据称周二情况已经好转。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151110_russia_doping_reaction" target="bbc-mirror">俄国“致力打击运动员使用兴奋剂工作”</a>
-</h2>
-<p>在一份有关俄罗斯运动员使用兴奋剂的报告发表后，俄国体育部表示，对和国际反兴奋剂机构加强合作持开放态度。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151110_vid_iv_suukyi" target="bbc-mirror">BBC专访缅甸民盟领袖昂山素季</a>
-</h2>
-<p>缅甸大选后，昂山素季接受BBC记者凯恩采访时预计民盟将获75%议席，足以组建政府。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
