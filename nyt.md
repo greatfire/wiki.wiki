@@ -38,7 +38,7 @@
 </h2>
 <p>据中纪委网站消息，北京市委副书记吕锡文被调查。北京“首虎”落马。昨日，上海副市长艾宝俊被调查。据中纪委网站消息，北京市委副书记吕锡文被调查。北京“首虎”落马。昨日，上海副市长艾宝俊被调查。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151111/c11britain/" target="nyt-mirror">卡梅伦为英国留在欧盟开出条件</a>
 </h2>
@@ -122,7 +122,7 @@
 </h2>
 <p>意大利艺术家莫迪利亚尼的画作《侧卧的裸女》本周一在佳士得进行拍卖，超1.7亿美元的高价，使其成为拍卖史上第二昂贵的艺术品。（中文网欢迎读者试译本文。）摘要：由20世纪早期的意大利艺术家莫迪利亚尼创作的《侧卧的裸女》本周一在佳士得进行拍卖，1.704亿美元（约合10.84亿元人民币）的高价，使其成为艺术品拍卖价格榜中的榜眼。In an overheated art market where anything seems possible, a painting of an outstretched nude woman by the early 20th-century artist Amede...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151110/c10sino-smog/" target="nyt-mirror">重霾再袭中国东北，沈阳PM2.5破千</a>
 </h2>
