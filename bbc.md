@@ -27,7 +27,7 @@
 </h2>
 <p>缅甸军方总司令敏昂莱，祝贺昂山素季领导的全国民主联盟在国会大选中赢得多数议席，并计划与她会晤。这是军方在大选后首次发表言论。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_china_pakistan_gwadar" target="bbc-mirror">能源博弈 巴基斯坦向中国移交瓜达尔港</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>习近平在英国喝啤酒继续是英国主流报章炒作的焦点；中国的双十一网购节的假货问题引起了报章的注意。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_suu_kyi_seeks_talks" target="bbc-mirror">缅甸大选：昂山素季寻求与军方会谈</a>
 </h2>
