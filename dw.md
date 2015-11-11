@@ -234,7 +234,7 @@ rechts
 不久之后，在阔别党代会十二年之后，施密特在柏林的社民党党代会上发表了一篇备受瞩目的演讲。尽管与自己党派有过各种疏离，但是施密特毕生都是一位坚定投入的社会民主主义者。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQJx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：施密特——以世界为家</a>
 </h2>
@@ -351,7 +351,7 @@ rechts
 莫斯科方面称，大约25000名俄罗斯人已经搭乘100多架专机返回俄罗斯。英国首相卡梅伦说，大约5000名英国人也已从埃及返回英国。俄罗斯总理梅德韦杰夫说，俄罗斯应该不会迅速恢复同埃及间的航线。他说，仍需时日以保证前往埃及的乘客安全。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H3MQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">卡梅伦提欧盟改革方案 英国仍有可能退欧</a>
 </h2>
