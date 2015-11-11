@@ -104,7 +104,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H3Jr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">律师要求法官回避 NSU案再掀波澜</a>
 </h2>
@@ -406,7 +406,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H3Jm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">上海副市长艾宝俊涉严重违纪遭调查</a>
 </h2>
