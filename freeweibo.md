@@ -20,6 +20,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://freeweibo.com/weibo/3907921945799081" target="freeweibo-mirror">#缅甸大选#共同缔造奇迹：3300万选民，80%的投票率，9…</a>
+</h2>
+<p>#缅甸大选#共同缔造奇迹：3300万选民，80%的投票率，91个党派、4000多国际记者、4.6万个投票站、6000多候选人、1000名国际观察员、近1万国内观察员。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3907789678643165" target="freeweibo-mirror">SPAM 告别单身找女巫！[爱你]</a>
 </h2>
 <p>SPAM 告别单身找女巫！[爱你]</p>
@@ -42,7 +48,7 @@
 </h2>
 <p>SPAM 2333鳌拜你说的//@太皇太后您有喜啦: //@一点茄子酱:鳌拜 锦鲤哈哈哈哈 你们设计师真的有病吧</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3907764721777010" target="freeweibo-mirror">【外媒：IS蒙面武装分子一次性枪杀200名儿童】http:/…</a>
 </h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3907433066175256" target="freeweibo-mirror">SPAM 小清新[鼓掌]</a>
 </h2>
 <p>SPAM 小清新[鼓掌]</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3907422928114938" target="freeweibo-mirror">我发表了新文章：广州警方打击制售假成效显著 广州市公安局新闻…</a>
-</h2>
-<p>我发表了新文章：广州警方打击制售假成效显著 广州市公安局新闻办公室今天（11月9日）向媒体通报，2015年初，广州警方根据上级机关的工作部署... http://t.cn/RUpGxXX</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
