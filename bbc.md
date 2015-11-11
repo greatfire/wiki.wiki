@@ -75,7 +75,7 @@
 </h2>
 <p>“双十一”变成了全球最大的促销日，但中国的这种全民网上购物热情是否能永远维持下去呢？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151110_uk_eu_cameron" target="bbc-mirror">卡梅伦提出英国要求欧盟改革四大目标</a>
 </h2>
