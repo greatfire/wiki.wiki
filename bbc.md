@@ -75,7 +75,7 @@
 </h2>
 <p>中国消费者一向喜爱贝拉米婴儿奶粉，但是在“光棍节”网上购物削价日来临之际，对贝拉米奶粉的需求出现了新的高峰。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151110_italy_pope_china_town" target="bbc-mirror">教皇访意华人聚居小镇 呼吁关注被剥削劳工</a>
 </h2>
