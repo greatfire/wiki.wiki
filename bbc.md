@@ -21,7 +21,7 @@
 </h2>
 <p>美国司法部高级官员说，如果美国认定中国黑客违反了中美之间达成的不对美国展开网络商业间谍攻击的协议，美国将考虑对中方黑客提出刑事指控或对中方进行制裁。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_china_singles_day" target="bbc-mirror">特写：中国适婚单身男性“脱单”缺自信和主动</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>教皇方济各访问意大利中部华人集聚的小镇普拉托，并在当地一座教堂的露台上，向广场上的信众发表演说，呼吁关注被剥削劳工。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151110_av_india_modi" target="bbc-mirror">印度总理莫迪为啥喜欢出国访问？</a>
 </h2>
