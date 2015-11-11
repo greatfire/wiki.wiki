@@ -75,13 +75,13 @@
 </h2>
 <p>“双十一”变成了全球最大的促销日，但中国的这种全民网上购物热情是否能永远维持下去呢？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151110_uk_eu_cameron" target="bbc-mirror">卡梅伦提出英国要求欧盟改革四大目标</a>
 </h2>
 <p>英国首相卡梅伦提出他要求欧盟改革的四大目标说，达到目标是困难的，但并非不可能。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_taiwan_zhulilun_visit_us" target="bbc-mirror">国民党主席朱立伦前往美国访问</a>
 </h2>
