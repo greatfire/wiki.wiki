@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151111_vid_pinkdiamond" target="bbc-mirror">视频：中国富豪天价购得稀世粉色钻石</a>
+</h2>
+<p>一颗罕见的粉色钻石在日内瓦的拍卖会上被一名神秘的中国买家以超过2800万美元买下。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151111_google_hangout_trailer" target="bbc-mirror">视频讨论：美舰“进了12海里” 中国如何出牌</a>
+</h2>
+<p>如果美国进一步兑现在南海巡航“常态化”，中美­双方的对抗是否会不可避免的升级、“擦枪走火”的危险有多大？</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151111_vid_taiwan_scooter" target="bbc-mirror">视频：摩托车王国台湾推动电动车</a>
 </h2>
 <p>有摩托车王国之称的台湾正推动驾驶人改为使用电动车，减少废气排放。</p>
@@ -124,18 +136,6 @@
 <p>中纪委11日（周三）宣布，北京市委副书记吕锡文因为涉嫌严重违纪，目前正接受组织调查。成为自中共十八大以来，北京首位省部级官员落马。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_us_snowden_internet_videolink" target="bbc-mirror">特写：连线斯诺登——我活在互联网上</a>
-</h2>
-<p>美国作家团体美国笔会中心（PEN American Center）的执行董事诺塞尔（Suzanne Nossel）略带歉意地走上演讲台，对下面正在聊天寒暄的几十名观众表示歉意。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_china_taiwan_telephone_scams" target="bbc-mirror">中港台印柬警方联手破电话骗案逮捕近四百人</a>
-</h2>
-<p>中港台及印尼、柬埔寨警方十月下旬联手破获电话诈骗集团，在印柬两地共拘捕嫌犯392人，涉及四千多起骗案。周二254名中国嫌犯被押送回国。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
