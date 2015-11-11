@@ -116,7 +116,7 @@
 </h2>
 <p>一位中国买家以1.704亿美元（约合10.84亿元人民币）的高价拍下莫迪利亚尼画作《侧卧的裸女》，使其成为拍卖史上第二昂贵的艺术品。（中文网欢迎读者试译本文。）摘要：由20世纪早期的意大利艺术家莫迪利亚尼创作的《侧卧的裸女》本周一在佳士得进行拍卖，一位中国买家以1.704亿美元（约合10.84亿元人民币）的高价拍下这幅作品，使其成为艺术品拍卖价格榜中的榜眼。In an overheated art market where anything seems possible, a painting of an outstretched nude woman by the early 20th-ce...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151110/c10sino-taiwan/" target="nyt-mirror">蔡英文批“习马会”：台湾民主完全缺席</a>
 </h2>
