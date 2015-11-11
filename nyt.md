@@ -134,7 +134,7 @@
 </h2>
 <p>传统的收缩压标准将140毫米汞柱上下为正常，但美国研究人员最新发现，收缩压如果保持在120毫米汞柱以下，可以使发生心血管疾病或中风的风险降低25%。                Charlie Mahoney for The New York Times                布莱根妇女医院心脏病学家、哈佛大学医学教授马克·阿兰·费弗尔博士表示，这项研究结果出来后，他会觉得自己现在有义务帮助病人进一步降低自己的血压。                                    Charlie Mahoney for The New York Times           ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151110/c10ocean-abuse1/" target="nyt-mirror">远洋渔工的悲惨故事（一）：海上陷阱</a>
 </h2>

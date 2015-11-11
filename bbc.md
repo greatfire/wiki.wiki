@@ -87,7 +87,7 @@
 </h2>
 <p>“若不是2011年的政治改革，我也不会说这样的话。”坐在我对面的官员莫明觉（Moe Myint Kyaw）在一小时的采访中不时语出惊人。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151111_taiwan_aiib" target="bbc-mirror">台湾财政部长：最快明年申请加入亚投行</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>中港台及印尼、柬埔寨警方十月下旬联手破获电话诈骗集团，在印柬两地共拘捕嫌犯392人，涉及四千多起骗案。周二254名中国嫌犯被押送回国。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_hongkong_publishing_disappearance" target="bbc-mirror">香港铜锣湾书店老板“人间蒸发”震撼出版界</a>
 </h2>
