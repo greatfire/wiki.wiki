@@ -104,7 +104,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H3Jr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">律师要求法官回避 NSU案再掀波澜</a>
 </h2>
@@ -326,7 +326,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H3NE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">莫斯科表示坠机事件可能与恐怖主义有关</a>
 </h2>
