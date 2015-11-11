@@ -27,7 +27,7 @@
 </h2>
 <p>美国作家团体美国笔会中心（PEN American Center）的执行董事诺塞尔（Suzanne Nossel）略带歉意地走上演讲台，对下面正在聊天寒暄的几十名观众表示歉意。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_china_taiwan_telephone_scams" target="bbc-mirror">中港台印柬警方联手破电话骗案逮捕近四百人</a>
 </h2>
