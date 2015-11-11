@@ -51,7 +51,7 @@
 </h2>
 <p>美国财政部长雅各布·卢星期二（11月10日）发表谈话说，中国应该坚持改革的道路，而不应该试图以降低汇率的方式参与竞争。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_us_apec_china_sea" target="bbc-mirror">美国预期APEC期间将讨论南海问题</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>调查发现少数族裔学生升入大学的升学率“总体来看非常高”，报告起草人认为少数族裔家庭肯定存在着一些有别于英国白人家庭的共同点。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151110_italy_nude_painting_chinese" target="bbc-mirror">意裸女名画拍卖 刘益谦1.7亿美元拿下</a>
 </h2>
 <p>意大利画家莫迪利亚尼的名画《斜躺的裸女》在美国拍卖，经过长达9分钟的大比拼，最后以1.704亿美元价格成交。买家为上海藏家刘益谦。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151110_milk_bellamy_apologise" target="bbc-mirror">中国“光棍节”狂扫奶粉 厂商向澳母亲致歉</a>
 </h2>
