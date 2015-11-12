@@ -69,7 +69,7 @@
 </h2>
 <p>日本政府为了执行首相安倍晋三提倡的妇女发挥工作能力的政策，准备修订现行的《男女雇佣机会均等法》。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_anastasia_lin_china_visa" target="bbc-mirror">世界小姐候选人称因批评中国而参赛受阻</a>
 </h2>
