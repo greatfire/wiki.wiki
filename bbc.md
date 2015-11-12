@@ -21,7 +21,7 @@
 </h2>
 <p>缅甸总统登盛的发言人对BBC确认，登盛已向昂山素季道贺她领导的反对党取得大选胜利。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_japan_birthrate_pregnancy_discrimination" target="bbc-mirror">特写：日本“怀孕歧视”现状与低出生率关系</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>正在美国访问的国民党主席、2016年台湾大选候选人朱立伦周三（11月11日）从洛杉矶转抵华盛顿，继续美国行程第二站。他表示这次访美，会向美方传递国民党“务实可行”的两岸政策。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151112_china_wto_dumping" target="bbc-mirror">反倾销条款到期在即  中国廉价商品出口将提速</a>
 </h2>
