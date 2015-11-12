@@ -45,7 +45,7 @@
 </h2>
 <p>少女时代为逃避人生束缚离家，加入游击队为理想而战。现在这位尼泊尔女郎惊艳世界，成为偶像级明星！未来又会怎样呢？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_myanmar_election_president" target="bbc-mirror">缅甸大选：总统登盛已向昂山素季道贺</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>曾在美国国会评论中国人权状况的华裔加拿大世界小姐冠军林耶凡表示，她至今未获得邀请函参加12月在三亚举行的世姐决赛。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151112_russia_iv_yavlinsky" target="bbc-mirror">走进俄国：专访“亚博卢”党创始人亚夫林斯基</a>
 </h2>
