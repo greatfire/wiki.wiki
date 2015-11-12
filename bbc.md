@@ -21,7 +21,7 @@
 </h2>
 <p>曾任英国最后一任港督的彭定康发表评论文章，论及香港一国两制及两岸体制差异的文章中，他将台湾的国家地位称为处于＂灵博狱＂。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151112_world_business_corruption" target="bbc-mirror">透明国际：英反洗钱作为多 美中表现差</a>
 </h2>
