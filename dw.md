@@ -44,7 +44,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4SN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“世越号”船长终审被判终身监禁</a>
 </h2>
@@ -273,7 +273,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4OL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸大选 昂山素季政党还差38个议席即获胜</a>
 </h2>
