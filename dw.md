@@ -176,7 +176,7 @@ rechts
 [摘编自其他媒体的内容，不代表德国之声的立场或观点]</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4du?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国之声学院５０年</a>
 </h2>
@@ -491,7 +491,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4Xw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">西班牙宪法法院裁定中止加泰罗尼亚独立进程</a>
 </h2>
@@ -805,7 +805,7 @@ $('.share_whatsapp').show();
 奥巴马过去三年曾两次访问缅甸。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4Kc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人权组织:中国普遍存在酷刑  嫌犯律师都遭殃</a>
 </h2>
