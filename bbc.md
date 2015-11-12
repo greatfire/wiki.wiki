@@ -51,13 +51,13 @@
 </h2>
 <p>韩国大法院12日以「不作为的杀人」为由，维持对世越号船长李俊锡的无期徒刑裁决。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_skorea_sewol_captain_lijunxi" target="bbc-mirror">韩国法院维持对世越号船长无期徒刑判决</a>
 </h2>
 <p>韩国大法院12日以「不作为的杀人」为由，维持对世越号船长李俊锡的无期徒刑裁决。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/11/151112_maternal_mortality" target="bbc-mirror">全球孕妇死亡率自90年代以来减少一半</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>中国最主要的电子商贸平台阿里巴巴一天之内获得超过70亿英镑的销售额，打破了去年创下的世界纪录。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151112_fooc_top_athlete" target="bbc-mirror">记者来鸿：从毛派女游击队员到超级明星</a>
 </h2>
