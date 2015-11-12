@@ -275,7 +275,7 @@ $('.share_whatsapp').show();
 </div> 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4bE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">透明国际：G20未兑现反腐承诺</a>
 </h2>
@@ -316,7 +316,7 @@ $('.share_whatsapp').show();
 土耳其表示，打击公共和私有领域的腐败及逃税问题将是G20峰会的日程之一。不过，该峰会的主题是叙利亚冲突和移民危机。峰会将于11月15-16日在地中海度假胜地安塔利亚举行。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4bD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟基金资助非洲减少难民</a>
 </h2>
