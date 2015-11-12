@@ -99,7 +99,7 @@
 </h2>
 <p>少女时代为逃避人生束缚离家，加入游击队为理想而战。现在这位尼泊尔女郎惊艳世界，成为偶像级明星！未来又会怎样呢？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_myanmar_election_president" target="bbc-mirror">缅甸大选：总统登盛已向昂山素季道贺</a>
 </h2>
