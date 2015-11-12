@@ -57,7 +57,7 @@
 </h2>
 <p>11月12日是“国父诞辰纪念日”，但是在台湾如今还有谁记得这位号称“领导革命、创建中华”的“国父孙中山”？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151111_vid_pinkdiamond" target="bbc-mirror">视频：中国富豪天价购得稀世粉色钻石</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>有摩托车王国之称的台湾正推动驾驶人改为使用电动车，减少废气排放。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_indonesia_china_dispute" target="bbc-mirror">印尼称可能会就南中国海把中国告上法庭</a>
 </h2>

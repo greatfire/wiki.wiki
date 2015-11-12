@@ -283,7 +283,7 @@
 德国执政党社民党和在野党有为对基民盟以及内政部长“一会儿一个新规定”的做法不满，而且批评这些规定给外界的印象是未经集体磋商的、沟通欠妥的决定。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H3vs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">都柏林协议重新适用于叙利亚难民</a>
 </h2>
@@ -324,7 +324,7 @@
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H3sJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平发唁电悼念德国前总理施密特</a>
 </h2>
