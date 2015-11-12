@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151112/c12ocean-abuse3/" target="nyt-mirror">远洋渔工的悲剧（三）：枉死的冤魂</a>
+</h2>
+<p>安德拉德的尸体有被殴打的痕迹，一只眼睛和胰脏也莫名其妙地不见了。菲律宾政府的态度冷淡，调查没有进展。安德拉德的哥哥相信，真正的凶手仍逍遥法外。                Hannah Reyes for The New York Times                                远洋渔工的悲剧（一）：海上陷阱远洋渔工的悲剧（二）：卖身契劳务中介公司Step Up成立于1988年，当时名为Step Up职业介绍所，最初只招募国内劳动力，介绍新加坡境内的厨师、清洁工、儿童看护方面的工作。1995年，它换了名字，也更改了业务。“供应来自菲律宾、中国、印度尼西亚、越南、缅甸...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151112/c12singlesday/" target="nyt-mirror">海外商家加入中国双11促销大战</a>
 </h2>
 <p>双11的疯狂抢购已经不限于国内商品。越来越多国外零售商争先恐后挤上阿里或京东的平台，从澳大利亚的奶粉到墨西哥牛油果，都想在中国人的购物狂欢中分一杯羹。                Eric LeLeu for The New York Times                工作人员在“魅力惠”网站位于上海的仓库内准备双十一的订单。这个仓库占地9000多平方米。魅力惠约95%的货品都是来自国际品牌。                                    Eric LeLeu for The New York Times                    周二，一位工人在...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151111/c11delhi/" target="nyt-mirror">14世纪印度古堡聆听德里全城的秘密</a>
 </h2>
 <p>许多德里人每周四来到菲罗兹沙古堡向精灵祈愿，大到人生际遇，小到生活琐事。一些持不同信仰的人也不计较神灵的宗属。古堡拥挤在现代环路中，成为印度人700多年的守候。                Kuni Takahashi for The New York Times                人群会每周四来到建于14世纪的新德里菲罗兹沙古堡向可以满足愿望的精灵祈愿。                                    Kuni Takahashi for The New York Times                    祈愿信中包括详细的联系信息。信件通常是复印...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151111/c11campus/" target="nyt-mirror">种族偏见在美国各地大学引发愤怒</a>
-</h2>
-<p>密苏里大学系统的负责人近日辞职，希望平息校园内因种族矛盾产生的抗议。美国若干高校也出现类似的愤怒之声，学生举行集会，涉事者遭到开除。社交媒体更将不满放大。种族歧视和偏见的事例在美国各地的高校引发了抗议。社交媒体也让学生的言论传出了校园。以下是一些例子。密苏里大学(University of Missouri)11月9日，密苏里大学系统的负责人辞职。在这之前的数周里，种族矛盾引发的抗议让该校几乎陷入瘫痪，其中包括数十名黑人橄榄球选手威胁要抵制比赛。密苏里大学系统校长蒂莫西·M·沃尔夫费(Timothy M. Wolfe)敦促参与事件的所有人“用我的辞职抚平伤痛，再次开始交流”。当天晚些时候，密苏...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

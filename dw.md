@@ -100,7 +100,7 @@
 
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4Xw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">西班牙宪法法院裁定中止加泰罗尼亚独立进程</a>
 </h2>
@@ -349,7 +349,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4OP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国会代表团悄访西藏 未透露行程</a>
 </h2>
