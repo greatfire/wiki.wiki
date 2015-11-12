@@ -34,7 +34,7 @@
 加泰罗尼亚人口数量为750万，创造的经济产值占西班牙全国的20%。今年12月20日，这里将选举新议会。独立问题将贯穿于议会选举。</p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4SU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿里巴巴和"双十一"：网店很火  股价难红</a>
 </h2>
@@ -63,7 +63,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4SN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“世越号”船长终审被判终身监禁</a>
 </h2>
