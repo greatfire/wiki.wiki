@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_beirut_bomb_attack" target="bbc-mirror">黎巴嫩贝鲁特自杀式攻击37死逾百伤</a>
+</h2>
+<p>爆炸发生在贝鲁特南郊什叶派伊斯兰组织真主党控制的一个区域，3名攻击者已经在爆炸中身亡。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_myanmar_elections_obama" target="bbc-mirror">奥巴马祝贺缅甸全国民主联盟大选成果</a>
 </h2>
 <p>尽管缅甸大选的正式结果还没有公布，美国总统奥巴马已经打电话给缅甸全国民主联盟领袖昂山素季表示祝贺。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>曾任英国最后一任港督的彭定康发表评论文章，论及香港一国两制及两岸体制差异的文章中，他将台湾的国家地位称为处于＂灵博狱＂。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151112_world_business_corruption" target="bbc-mirror">透明国际：英反洗钱作为多 美中表现差</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>广东岭南师范学院教师梁新生因在网络发表多篇言论过激的文章，“有损党和国家形象，造成不良社会影响”，受到行政开除处理。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151112_vid_blue_diamond" target="bbc-mirror">视频：香港富商天价拍下稀有蓝钻石</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151112_fooc_top_athlete" target="bbc-mirror">记者来鸿：从毛派女游击队员到超级明星</a>
 </h2>
 <p>少女时代为逃避人生束缚离家，加入游击队为理想而战。现在这位尼泊尔女郎惊艳世界，成为偶像级明星！未来又会怎样呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_myanmar_election_president" target="bbc-mirror">缅甸大选：总统登盛已向昂山素季道贺</a>
-</h2>
-<p>缅甸总统登盛的发言人对BBC确认，登盛已向昂山素季道贺她领导的反对党取得大选胜利。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
