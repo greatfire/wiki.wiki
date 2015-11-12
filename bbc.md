@@ -21,7 +21,7 @@
 </h2>
 <p>缅甸总统登盛的发言人对BBC确认，登盛已向昂山素季道贺她领导的反对党取得大选胜利。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_japan_birthrate_pregnancy_discrimination" target="bbc-mirror">特写：日本“怀孕歧视”现状与低出生率关系</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>受马航MH370航班失踪事件的影响，世界无线电通信大会做出决定，留出专门无线电频率，供卫星跟踪飞机航行线路系统使用。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_myanmar_military_suukyi" target="bbc-mirror">缅甸军方总司令祝贺民盟赢得多数议席</a>
 </h2>
