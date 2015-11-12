@@ -39,19 +39,19 @@
 </h2>
 <p>世界反兴奋剂机构（WADA）的调查委员会揭露田径运动员可能存在“系统性”禁药问题后，俄罗斯总统首次就相关事件发表言论。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_spain_catalonia_independence_bid" target="bbc-mirror">加泰罗尼亚誓言将继续推进独立进程</a>
 </h2>
 <p>尽管西班牙宪法法院宣布暂停执行由独立派政党提出的独立路线图决议，但西班牙东北部自治区加泰罗尼亚独立派领导人誓言将继续推动独立进程。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_aviation_satellite_tracking" target="bbc-mirror">防马航失联重演 卫星追踪客机达协议</a>
 </h2>
 <p>受马航MH370航班失踪事件的影响，世界无线电通信大会做出决定，留出专门无线电频率，供卫星跟踪飞机航行线路系统使用。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_myanmar_military_suukyi" target="bbc-mirror">缅甸军方总司令祝贺民盟赢得多数议席</a>
 </h2>
