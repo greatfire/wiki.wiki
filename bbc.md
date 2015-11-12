@@ -35,11 +35,17 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_us_china_sea_b52" target="bbc-mirror">美两架B52轰炸机飞越南海人工岛附近海域</a>
+</h2>
+<p>美国五角大楼证实，美军一架B-52战略轰炸机飞越中国在南海的人造岛礁附近海域，中方地面控制人员试图与飞机联络，但轰炸机继续执行任务。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_sweden_border_control" target="bbc-mirror">面对移民潮 瑞典采取临时边境控制措施</a>
 </h2>
 <p>瑞典有关当局表示，瑞典的临时边境控制已经在当地时间星期四（11月12日）中午开始生效，初步决定持续10天。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/11/151112_tw_letter_limbo_us" target="bbc-mirror">台湾来鸿：台湾的灵博狱</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>知名的苹果电脑为一件被当事人形容为“歧视”的事件，向6名被墨尔本苹果专卖店请出店外的学童道歉。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151112_guangdong_teacher_punished" target="bbc-mirror">广东高校教师发表“有害”言论被开除</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_myanmar_election_president" target="bbc-mirror">缅甸大选：总统登盛已向昂山素季道贺</a>
 </h2>
 <p>缅甸总统登盛的发言人对BBC确认，登盛已向昂山素季道贺她领导的反对党取得大选胜利。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_japan_birthrate_pregnancy_discrimination" target="bbc-mirror">特写：日本“怀孕歧视”现状与低出生率关系</a>
-</h2>
-<p>日本政府为了执行首相安倍晋三提倡的妇女发挥工作能力的政策，准备修订现行的《男女雇佣机会均等法》。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
