@@ -27,7 +27,7 @@
 </h2>
 <p>中国将从2016年12月11日起自动成为“市场经济国家”。对于市场经济国家，不能用进口国和出口国价格比较作为倾销依据。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151112_amnesty_report_china_torture" target="bbc-mirror">国际特赦组织：严刑逼供在中国仍是常态</a>
 </h2>
