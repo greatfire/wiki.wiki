@@ -75,7 +75,7 @@
 </h2>
 <p>知名的苹果电脑为一件被当事人形容为“歧视”的事件，向6名被墨尔本苹果专卖店请出店外的学童道歉。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151112_guangdong_teacher_punished" target="bbc-mirror">广东高校教师发表“有害”言论被开除</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>曾在美国国会评论中国人权状况的华裔加拿大世界小姐冠军林耶凡表示，她至今未获得邀请函参加12月在三亚举行的世姐决赛。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151112_russia_iv_yavlinsky" target="bbc-mirror">走进俄国：专访“亚博卢”党创始人亚夫林斯基</a>
 </h2>
