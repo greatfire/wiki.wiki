@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151112_china_wto_dumping" target="bbc-mirror">反倾销条款到期在即  中国廉价商品出口将提速</a>
+</h2>
+<p>中国将从2016年12月11日起自动成为“市场经济国家”。对于市场经济国家，不能用进口国和出口国价格比较作为倾销依据。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_russia_doping_investigation_putin" target="bbc-mirror">普京下令调查俄罗斯田径运动员禁药指控</a>
 </h2>
 <p>世界反兴奋剂机构（WADA）的调查委员会揭露田径运动员可能存在“系统性”禁药问题后，俄罗斯总统首次就相关事件发表言论。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_political_asylum_seeker" target="bbc-mirror">李新：申请政治庇护是不想人格分裂下去</a>
 </h2>
 <p>目前滞留在印度首都新德里的前中国媒体记者李新对BBC中文网表示，他决定在海外申请政治庇护。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_tsai_ing_wen_facebook" target="bbc-mirror">蔡英文脸书帐户突然出现大量中国网友</a>
-</h2>
-<p>台湾民进党总统参选人蔡英文的脸书周二晚间突然涌入许多简体字使用者的留言，与台湾网友笔战。蔡英文周三中午发文表示“欢迎大家来到脸书的世界！”</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
