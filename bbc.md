@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151112_hongkong_publisher_missing" target="bbc-mirror">贝岭：香港出版人失踪背后是“神秘力量”</a>
+</h2>
+<p>独立中文笔会会长贝岭对BBC中文网表示，虽然他不能确定日前突然“人间蒸发”的香港出版人桂民海目前是否身在中国，但事件背后肯定是“神秘的国家力量”。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_skorea_sewol_captain_lijunxi" target="bbc-mirror">世越号船难三审定谳船长维持无期徒刑判决</a>
 </h2>
 <p>韩国大法院12日以「不作为的杀人」为由，维持对世越号船长李俊锡的无期徒刑裁决。</p>
@@ -111,7 +117,7 @@
 </h2>
 <p>国际特赦组织周四发布有关中国以酷刑逼供的最新报告，报告指出，虽然中国在过去五年推出不同的措施去改善司法系统严刑逼供的问题，但中国在这方面仍然不符合国际法规定。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_russia_doping_investigation_putin" target="bbc-mirror">普京下令调查俄罗斯田径运动员禁药指控</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_aviation_satellite_tracking" target="bbc-mirror">防马航失联重演 卫星追踪客机达协议</a>
 </h2>
 <p>受马航MH370航班失踪事件的影响，世界无线电通信大会做出决定，留出专门无线电频率，供卫星跟踪飞机航行线路系统使用。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_myanmar_military_suukyi" target="bbc-mirror">缅甸军方总司令祝贺民盟赢得多数议席</a>
-</h2>
-<p>缅甸军方总司令敏昂莱，祝贺昂山素季领导的全国民主联盟在国会大选中赢得多数议席，并计划与她会晤。这是军方在大选后首次发表言论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
