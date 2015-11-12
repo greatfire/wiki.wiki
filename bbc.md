@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_russia_doping_investigation_putin" target="bbc-mirror">普京下令调查俄罗斯田径运动员禁药指控</a>
+</h2>
+<p>世界反兴奋剂机构（WADA）的调查委员会揭露田径运动员可能存在“系统性”禁药问题后，俄罗斯总统首次就相关事件发表言论。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_spain_catalonia_independence_bid" target="bbc-mirror">加泰罗尼亚誓言将继续推进独立进程</a>
+</h2>
+<p>尽管西班牙宪法法院宣布暂停执行由独立派政党提出的独立路线图决议，但西班牙东北部自治区加泰罗尼亚独立派领导人誓言将继续推动独立进程。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_aviation_satellite_tracking" target="bbc-mirror">防马航失联重演 卫星追踪客机达协议</a>
 </h2>
 <p>受马航MH370航班失踪事件的影响，世界无线电通信大会做出决定，留出专门无线电频率，供卫星跟踪飞机航行线路系统使用。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_tsai_ing_wen_facebook" target="bbc-mirror">蔡英文脸书帐户突然出现大量中国网友</a>
 </h2>
 <p>台湾民进党总统参选人蔡英文的脸书周二晚间突然涌入许多简体字使用者的留言，与台湾网友笔战。蔡英文周三中午发文表示“欢迎大家来到脸书的世界！”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_tsai_ing_wen_facebook" target="bbc-mirror">大量中国网友浏览蔡英文脸书</a>
-</h2>
-<p>台湾民进党总统参选人蔡英文的脸书周二晚间突然涌入许多简体字使用者的留言，与台湾网友笔战。蔡英文周三中午发文表示“欢迎大家来到脸书的世界！”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151111_fooc_india_modi_uk" target="bbc-mirror">记者来鸿：伦敦即将刮起“莫迪疯”？</a>
-</h2>
-<p>大大刚走，莫迪来了。他会宣传印度是比中国更可靠的亚洲伙伴。红地毯比不上习近平的红，但侨民粉丝团实力庞大、热情如潮。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
