@@ -51,7 +51,7 @@
 </h2>
 <p>缅甸军方总司令敏昂莱，祝贺昂山素季领导的全国民主联盟在国会大选中赢得多数议席，并计划与她会晤。这是军方在大选后首次发表言论。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_china_pakistan_gwadar" target="bbc-mirror">能源博弈 巴基斯坦向中国移交瓜达尔港</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>“光棍节”网上购物是全世界最大的网上购物活动，其交易额已经超过了美国感恩节购物季星期四至星期一5天网络交易额的总合。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_japan_us_china_sea" target="bbc-mirror">安倍称将就向南海派自卫队问题进行研究</a>
 </h2>
