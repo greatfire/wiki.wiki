@@ -21,7 +21,7 @@
 </h2>
 <p>日本政府为了执行首相安倍晋三提倡的妇女发挥工作能力的政策，准备修订现行的《男女雇佣机会均等法》。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_anastasia_lin_china_visa" target="bbc-mirror">世界小姐候选人称因批评中国而参赛受阻</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>缅甸军方总司令敏昂莱，祝贺昂山素季领导的全国民主联盟在国会大选中赢得多数议席，并计划与她会晤。这是军方在大选后首次发表言论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_china_pakistan_gwadar" target="bbc-mirror">能源博弈 巴基斯坦向中国移交瓜达尔港</a>
 </h2>
