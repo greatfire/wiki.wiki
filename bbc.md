@@ -21,13 +21,13 @@
 </h2>
 <p>广东岭南师范学院教师梁新生因在网络发表多篇言论过激的文章，“有损党和国家形象，造成不良社会影响”，受到行政开除处理。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151112_vid_blue_diamond" target="bbc-mirror">视频：香港富商天价拍下稀有蓝钻石</a>
 </h2>
 <p>据信这位神秘买家就是香港富商刘銮雄。苏富比拍卖行说，拍卖竞争十分激烈。 两位买家通过电话争相抢购。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151112_press_review" target="bbc-mirror">英媒：“消费主义是中国的新‘主义’”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>俄罗斯统一民主党即“亚博卢”党创始人亚夫林斯基认为中俄关系过于政治化。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151112_taiwan_china_usa_eric-chu" target="bbc-mirror">朱立伦：将向美国传递务实可行两岸政策</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>世界反兴奋剂机构（WADA）的调查委员会揭露田径运动员可能存在“系统性”禁药问题后，俄罗斯总统首次就相关事件发表言论。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_spain_catalonia_independence_bid" target="bbc-mirror">加泰罗尼亚誓言将继续推进独立进程</a>
 </h2>
 <p>尽管西班牙宪法法院宣布暂停执行由独立派政党提出的独立路线图决议，但西班牙东北部自治区加泰罗尼亚独立派领导人誓言将继续推动独立进程。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_aviation_satellite_tracking" target="bbc-mirror">防马航失联重演 卫星追踪客机达协议</a>
 </h2>
