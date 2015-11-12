@@ -21,7 +21,7 @@
 </h2>
 <p>联合国和世界银行说，妇女因怀孕和生孩子而导致死亡的人数自90年代以来已经减少一半。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151112_pelosi_tibet_china" target="bbc-mirror">包括佩罗西在内的美国会代表团访问西藏</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>广东岭南师范学院教师梁新生因在网络发表多篇言论过激的文章，“有损党和国家形象，造成不良社会影响”，受到行政开除处理。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151112_vid_blue_diamond" target="bbc-mirror">视频：香港富商天价拍下稀有蓝钻石</a>
 </h2>

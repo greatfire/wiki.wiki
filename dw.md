@@ -342,7 +342,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4K4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">应对难民潮  瑞典恢复边检</a>
 </h2>
