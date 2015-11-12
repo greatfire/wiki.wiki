@@ -27,7 +27,7 @@
 </h2>
 <p>透明国际发表最新报告指出，在打击公司洗钱方面，英国作为最多，美国和中国表现最差。报告称，20国集团必须采取有力措施，扫除结构性问题。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151112_vid_china_human_rights" target="bbc-mirror">视频：前律师唐吉田谈警察滥用刑讯逼供</a>
 </h2>
