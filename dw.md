@@ -17,6 +17,71 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H4K4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞典恢复边检 德国担心难民滞留</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）位于申根协议区内的瑞典周四中午开始实施边境检查。该国与丹麦、德国的边境目前已经需要检查证件。</p>
+<p>
+此前，瑞典内政大臣伊格曼（Anders Ygeman）周三（１１月１１日）晚间宣布，鉴于难民数量过于庞大，从周四午间起，瑞典恢复实施边境检查，出入人员必须出示护照。新政策暂定实施１０天。</p>
+<p>
+自今年９月起，已有８万庇护申请人进入瑞典，在边境站点出现混乱状况。恢复实施边检旨在重建秩序、有条不紊接收难民。相对而言，瑞典在欧盟各国中迄今接收难民人数最多，在如何安置难民方面面临越来越的困难。移民事务大臣约翰森（Morgan Johansson）数天前申明，瑞典将碍难保障能继续向难民提供住宿，新难民必须被送回丹麦或德国，或自己寻找住宿。他说，瑞典"已达到了能做的极限"。</p>
+<p>
+正在马耳他出席欧盟特别峰会的瑞典首相勒文(Stefan Löfven)表示，瑞典此举符合欧盟的相关法规。他强调，“我们必须能够知道究竟是谁来了瑞典。” </p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-18844532/15631925" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,15631925_404,00.jpg" alt="Bildergalerie Dänemark EU Ratspräsidentschaft Öresundbrücke" title="连接瑞典和丹麦的厄勒跨海大桥"></a>
+<p>连接瑞典和丹麦的厄勒跨海大桥</p>
+</div> <p>
+根据申根协议，成员国如果认为其公共安全受到了威胁，可以临时性地对申根内部边界实施边防检查。目前，已有包括德国在内的多个欧盟成员国重新实施边检。除了瑞典，德国、奥地利也已经实施临时边检，而法国则计划在年底的全球气候峰会期间临时管控边界。</p>
+<p>
+瑞典只有挪威与芬兰两个陆上邻国，后两者也都是申根成员国。不过，此次瑞典的边检措施只涉及通往德国、丹麦的渡轮以及连接欧洲大陆的厄勒海峡大桥。该桥也是瑞典通往欧洲大陆的唯一陆上通道。周四下午，瑞典警方已经在通过该桥的火车上拦截了大约30人，这些人都表示要申请避难。而在德国波罗的海港口罗斯托克，周四早晨也有大约50名难民被拒绝登船前往瑞典。德国当局数据显示，今年十月，每天经由德国北部的石荷州前往北欧的难民大约有1000人。德国目前担心，瑞典引入边检可能导致一些过境难民在北部滞留。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E6%B6%8C%E5%85%A5%E8%BF%87%E5%BF%AB-%E7%91%9E%E5%85%B8%E5%90%83%E4%B8%8D%E6%B6%88/a-18831860" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">难民涌入过快 瑞典"吃不消"</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E6%9C%AA%E6%9D%A5%E5%8F%96%E5%86%B3%E4%BA%8E%E5%BE%B7%E5%9B%BD%E9%9A%BE%E6%B0%91%E6%94%BF%E7%AD%96/a-18837862" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“欧盟未来取决于德国难民政策”</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E5%90%84%E5%9B%BD%E5%88%86%E6%AD%A7%E4%BE%9D%E6%97%A7-%E9%9A%BE%E6%B0%91%E5%88%86%E9%85%8D%E9%9A%BE%E8%BE%BE%E5%85%B1%E8%AF%86/a-18837723" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟各国分歧依旧 难民分配难达共识</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E5%8D%B1%E6%9C%BA%E9%BB%98%E5%85%8B%E5%B0%94%E8%A6%81%E5%A4%A7%E5%AE%B6%E5%9B%A2%E7%BB%93-%E9%9D%9E%E6%B4%B2%E8%A6%81%E6%AC%A7%E7%9B%9F%E5%A4%9A%E7%BB%99%E9%92%B1/a-18844181" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">难民危机：默克尔要大家团结 非洲要欧盟多给钱</h2>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<strong>欧-非紧急峰会</strong></p>
+<p>
+在马耳他举行的欧盟和非洲国家首脑难民危机特别会议今天结束，将通过一项共同行动计划。为向非洲国家提供更好的财政支持，将设置一个数十亿欧元的托管基金。</p>
+<p>
+出席此次峰会的有来自６０多个国家的高层领导人。德国由政府总理默克尔为代表。</p>
+<p>
+欧委会主席容克表示，欧盟国家应向新设置的非洲紧急基金投入更多资金。容克昨天在马耳他首都瓦莱塔指出，欧委会已拨出１８亿欧元，"但这一数字远远不够"。他批评说，迄今，全部２８个成员国中有２５个国家表示愿意向该基金提供资金，但数量都不大。</p>
+<p>
+联合国秘书长潘基文日前警告说，不能以开发援助资金转用于难民。潘基文在纽约表示，如果在这一困难的时刻挪用那些对穷困地区来说必不可少的开发资金，"有可能只会使挑战变得更严峻"，"谁要是缩减开发援助，以应付难民潮，只会适得其反，只会导致产生一种怪圈，对世界各地千百万弱势人群的健康、教育和追求好一些的生活的机会造成影响"。一段时间以来，多个国家宣布，为能为收容难民融资，将缩减开发援助资金。</p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H4lm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体:环保远虑 经济近忧</a>
 </h2>
 <p>
@@ -421,7 +486,7 @@ $('.share_whatsapp').show();
 加泰罗尼亚人口数量为750万，创造的经济产值占西班牙全国的20%。今年12月20日，这里将选举新议会。独立问题将贯穿于议会选举。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4SU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿里巴巴和"双十一"：网店很火  股价难红</a>
 </h2>
@@ -869,33 +934,6 @@ $('.share_whatsapp').show();
 <p>
 欧盟和非洲国家参与的马耳他特别峰会预计将在11月12日出台一项共同行动计划。不过就在各方呼吁大家团结协作的同时，斯洛文尼亚11月11日在与克罗地亚的边界处开始架起铁丝网。总理米罗斯拉夫·采拉尔（Miroslav Cerar）表示，斯洛文尼亚不是打算关闭边界，但要对如潮的难民进行分批入境和经转分配。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H46F?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中泰空军即将举行首次联合军演</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据法新社报道，泰国军方称，泰中两国联合军演将于下周一（11月16日）正式举行，持续时间为11天。双方都将派出战斗机参加。</p>
-<p>
-泰国空军一名高层人士说："这是我们首次和中国举行联合军事演习，属于两国军队合作的一部分。军演将集中于战略训练。"</p>
-<p>
-泰国派出的5架战斗机是瑞典研制的鹰狮战斗机。另外中方也将在军演中投入6架战斗机。</p>
-<p>
-新华社报道称，军事演习将在呵叻泰国皇家空军基地举行，这里距离首都曼谷约300公里。</p>
-<p>
-中国空军新闻发言人申进科上校说，"此次联合训练，旨在增进两国空军航空兵部队相互学习和了解，深化中泰两军务实合作，增进互信和友谊"。</p>
-<p>
-冷战时期，泰国算得上是美国反共堡垒中最紧密的盟友之一。但是最新发生的一次泰国军事政变后，军政府同华盛顿之间的关系有些变冷。而北京方面则迅速表示对军政府予以支持。双方还举行了一系列高级别会晤。</p>
-<p>
-美国方面多次批评泰国民主出现倒退，对泰国军事政变也持批评态度。</p>
-<p>
-尽管在军事政变后，美国暂停了对泰国的一些军事援助，但是仍参加了美泰两国间已经持续了30多年的"金色眼镜蛇"联合军演。这一联合军演始于1982年，是东南亚地区规模最大的联合军事演习。</p>
-<p>
-分析人士认为，泰国总理巴育和他在内阁以及军队的支持者们对同中国开展更多的军事合作持开放态度。</p>
-<p>
-与东南亚其它一些国家不同，在南中国海主权归属的问题上，泰国没有对南中国海的主权主张。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>

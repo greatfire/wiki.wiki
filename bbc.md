@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_us_china_sea_b52" target="bbc-mirror">英媒：美军B52轰炸机飞越南海人工岛礁</a>
+</h2>
+<p>美国五角大楼表示，美军一架B-52战略轰炸机飞越中国在南海的人造岛礁，中方地面控制人员试图与飞机联络，但轰炸机继续执行任务，没有受到阻碍。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_sweden_border_control" target="bbc-mirror">面对移民潮 瑞典采取临时边境控制措施</a>
+</h2>
+<p>瑞典有关当局表示，瑞典的临时边境控制已经在当地时间星期四（11月12日）中午开始生效，初步决定持续10天。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/11/151112_tw_letter_limbo_us" target="bbc-mirror">台湾来鸿：台湾的灵博狱</a>
 </h2>
 <p>曾任英国最后一任港督的彭定康发表评论文章，论及香港一国两制及两岸体制差异的文章中，他将台湾的国家地位称为处于＂灵博狱＂。</p>
@@ -87,7 +99,7 @@
 </h2>
 <p>据信这位神秘买家就是香港富商刘銮雄。苏富比拍卖行说，拍卖竞争十分激烈。 两位买家通过电话争相抢购。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151112_press_review" target="bbc-mirror">英媒：“消费主义是中国的新‘主义’”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151112_russia_iv_yavlinsky" target="bbc-mirror">走进俄国：专访“亚博卢”党创始人亚夫林斯基</a>
 </h2>
 <p>俄罗斯统一民主党即“亚博卢”党创始人亚夫林斯基认为中俄关系过于政治化。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151112_taiwan_china_usa_eric-chu" target="bbc-mirror">朱立伦：将向美国传递务实可行两岸政策</a>
-</h2>
-<p>正在美国访问的国民党主席、2016年台湾大选候选人朱立伦周三（11月11日）从洛杉矶转抵华盛顿，继续美国行程第二站。他表示这次访美，会向美方传递国民党“务实可行”的两岸政策。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151112_china_wto_dumping" target="bbc-mirror">反倾销条款到期在即  中国廉价商品出口将提速</a>
-</h2>
-<p>中国将从2016年12月11日起自动成为“市场经济国家”。对于市场经济国家，不能用进口国和出口国价格比较作为倾销依据。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
