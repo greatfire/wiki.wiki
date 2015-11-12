@@ -111,7 +111,7 @@
 </h2>
 <p>据信这位神秘买家就是香港富商刘銮雄。苏富比拍卖行说，拍卖竞争十分激烈。 两位买家通过电话争相抢购。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151112_press_review" target="bbc-mirror">英媒：“消费主义是中国的新‘主义’”</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>缅甸总统登盛的发言人对BBC确认，登盛已向昂山素季道贺她领导的反对党取得大选胜利。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_japan_birthrate_pregnancy_discrimination" target="bbc-mirror">特写：日本“怀孕歧视”现状与低出生率关系</a>
 </h2>
