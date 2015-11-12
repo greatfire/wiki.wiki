@@ -57,7 +57,7 @@
 </h2>
 <p>透明国际发表最新报告指出，在打击公司洗钱方面，英国作为最多，美国和中国表现最差。报告称，20国集团必须采取有力措施，扫除结构性问题。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151112_vid_china_human_rights" target="bbc-mirror">视频：前律师唐吉田谈警察滥用刑讯逼供</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>中国最主要的电子商贸平台阿里巴巴一天之内获得超过70亿英镑的销售额，打破了去年创下的世界纪录。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151112_fooc_top_athlete" target="bbc-mirror">记者来鸿：从毛派女游击队员到超级明星</a>
 </h2>
