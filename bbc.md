@@ -69,7 +69,7 @@
 </h2>
 <p>据信这位神秘买家就是香港富商刘銮雄。苏富比拍卖行说，拍卖竞争十分激烈。 两位买家通过电话争相抢购。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151112_press_review" target="bbc-mirror">英媒：“消费主义是中国的新‘主义’”</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>俄罗斯统一民主党即“亚博卢”党创始人亚夫林斯基认为中俄关系过于政治化。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151112_taiwan_china_usa_eric-chu" target="bbc-mirror">朱立伦：将向美国传递务实可行两岸政策</a>
 </h2>
