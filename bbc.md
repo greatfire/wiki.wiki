@@ -63,7 +63,7 @@
 </h2>
 <p>专家表示，中国控制瓜达尔港意味着从非洲和中东的进口石油和天然气的运输路程将减少数千公里。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151111_uk_chinese_business_meeting" target="bbc-mirror">华人经济峰会登场 中国经济成为焦点</a>
 </h2>
