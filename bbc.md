@@ -39,7 +39,7 @@
 </h2>
 <p>瑞典有关当局表示，瑞典的临时边境控制已经在当地时间星期四（11月12日）中午开始生效，初步决定持续10天。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/11/151112_tw_letter_limbo_us" target="bbc-mirror">台湾来鸿：台湾的灵博狱</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>知名的苹果电脑为一件被当事人形容为“歧视”的事件，向6名被墨尔本苹果专卖店请出店外的学童道歉。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151112_guangdong_teacher_punished" target="bbc-mirror">广东高校教师发表“有害”言论被开除</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>少女时代为逃避人生束缚离家，加入游击队为理想而战。现在这位尼泊尔女郎惊艳世界，成为偶像级明星！未来又会怎样呢？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_myanmar_election_president" target="bbc-mirror">缅甸大选：总统登盛已向昂山素季道贺</a>
 </h2>
