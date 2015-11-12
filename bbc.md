@@ -33,7 +33,7 @@
 </h2>
 <p>独立中文笔会会长贝岭对BBC中文网表示，虽然他不能确定日前突然“人间蒸发”的香港出版人桂民海目前是否身在中国，但事件背后肯定是“神秘的国家力量”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_skorea_sewol_captain_lijunxi" target="bbc-mirror">世越号船难三审定谳船长维持无期徒刑判决</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>缅甸总统登盛的发言人对BBC确认，登盛已向昂山素季道贺她领导的反对党取得大选胜利。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_japan_birthrate_pregnancy_discrimination" target="bbc-mirror">特写：日本“怀孕歧视”现状与低出生率关系</a>
 </h2>
