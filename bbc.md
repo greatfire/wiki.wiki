@@ -39,7 +39,7 @@
 </h2>
 <p>国际特赦组织周四发布有关中国以酷刑逼供的最新报告，报告指出，虽然中国在过去五年推出不同的措施去改善司法系统严刑逼供的问题，但中国在这方面仍然不符合国际法规定。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_russia_doping_investigation_putin" target="bbc-mirror">普京下令调查俄罗斯田径运动员禁药指控</a>
 </h2>
