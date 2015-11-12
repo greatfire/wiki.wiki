@@ -57,7 +57,7 @@
 </h2>
 <p>中国允许美国一个高级的国会代表团访问西藏，代表团中有长期以来一直批评中国的人权纪录的众议院民主党领袖佩洛西。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_apple_apologised_australia" target="bbc-mirror">苹果为“歧视事件”向澳大利亚学童道歉</a>
 </h2>
