@@ -27,7 +27,7 @@
 </h2>
 <p>尽管缅甸大选的正式结果还没有公布，美国总统奥巴马已经打电话给缅甸全国民主联盟领袖昂山素季表示祝贺。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_us_china_sea_b52" target="bbc-mirror">英媒：美军B52轰炸机飞越南海人工岛礁</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>韩国大法院12日以「不作为的杀人」为由，维持对世越号船长李俊锡的无期徒刑裁决。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_skorea_sewol_captain_lijunxi" target="bbc-mirror">韩国法院维持对世越号船长无期徒刑判决</a>
 </h2>
 <p>韩国大法院12日以「不作为的杀人」为由，维持对世越号船长李俊锡的无期徒刑裁决。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/11/151112_maternal_mortality" target="bbc-mirror">全球孕妇死亡率自90年代以来减少一半</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>中国允许美国一个高级的国会代表团访问西藏，代表团中有长期以来一直批评中国的人权纪录的众议院民主党领袖佩洛西。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_apple_apologised_australia" target="bbc-mirror">苹果为“歧视事件”向澳大利亚学童道歉</a>
 </h2>
