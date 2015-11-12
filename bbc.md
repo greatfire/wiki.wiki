@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_myanmar_election_president" target="bbc-mirror">缅甸大选：总统登盛已向昂山素季道贺</a>
+</h2>
+<p>缅甸总统登盛的发言人对BBC确认，登盛已向昂山素季道贺她领导的反对党取得大选胜利。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_japan_birthrate_pregnancy_discrimination" target="bbc-mirror">特写：日本“怀孕歧视”现状与低出生率关系</a>
 </h2>
 <p>日本政府为了执行首相安倍晋三提倡的妇女发挥工作能力的政策，准备修订现行的《男女雇佣机会均等法》。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>国际特赦组织周四发布有关中国以酷刑逼供的最新报告，报告指出，虽然中国在过去五年推出不同的措施去改善司法系统严刑逼供的问题，但中国在这方面仍然不符合国际法规定。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_russia_doping_investigation_putin" target="bbc-mirror">普京下令调查俄罗斯田径运动员禁药指控</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151111_coc_guangdong_uni-student_suicide" target="bbc-mirror">大家谈中国：大学生的心理健康不容忽视</a>
 </h2>
 <p>著名学者易中天称中国教育扼杀了人才，他认为，真正的人的标准是真实、善良、健康、快乐。 而健康包括身体和心理健康，心理健康则比身体健康更重要。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151111_press_review" target="bbc-mirror">英媒：英国政府向中国大力推介英国酒</a>
-</h2>
-<p>习近平在英国喝啤酒继续是英国主流报章炒作的焦点；中国的双十一网购节的假货问题引起了报章的注意。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
