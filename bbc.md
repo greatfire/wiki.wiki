@@ -21,7 +21,7 @@
 </h2>
 <p>正在美国访问的国民党主席、2016年台湾大选候选人朱立伦周三（11月11日）从洛杉矶转抵华盛顿，继续美国行程第二站。他表示这次访美，会向美方传递国民党“务实可行”的两岸政策。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151112_china_wto_dumping" target="bbc-mirror">反倾销条款到期在即  中国廉价商品出口将提速</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>第七届世界华人经济峰会在伦敦举行，与会嘉宾均不约而同地集中讨论中国经济的走势以及对全球经济的影响。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_china_singles_day_shopping" target="bbc-mirror">中国“光棍节”网上购物创下新纪录</a>
 </h2>
