@@ -78,7 +78,7 @@
 遇难者家属希望在船体打捞后可以找到失踪的9名乘客，并且最终找出客船失事的原因。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4Rt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">研发核武鱼雷？俄电视台泄露“天机”</a>
 </h2>
@@ -104,7 +104,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4RZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊大罢工导致公共服务系统瘫痪</a>
 </h2>
