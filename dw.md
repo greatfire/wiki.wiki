@@ -17,6 +17,78 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H4lm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体:环保远虑 经济近忧</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)<b>德国《世界报》</b>驻华记者以"中国悼念'老朋友'施密特"为题，关注了中国国内对刚刚去世的德国前总理施密特(Helmut Schmidt)的悼念。</p>
+<p>
+"北京高规格悼念德国前总理施密特，而且其方式也不寻常。国家主席习近平以及总理李克强都不仅仅以职务身份，还以个人身份进行了吊唁。值得注意的是，周三晚的央视《新闻联播》也在首要位置播发了这两位国家领导人的唁电。" </p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18846250/17563133" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17563133_404,00.jpg" alt="Helmut Schmidt und Ehefrau Loki in China " title="1975年施密特以总理身份访华"></a>
+<p>1975年施密特以总理身份访华</p>
+</div> <p>
+作为一档通常只注重国内政治内容的新闻节目，《新闻联播》随后还播出了介绍施密特生平的短片，并将他称作"中国人民的老朋友"。各大报刊则刊文赞扬施密特撰写的有关中国的书籍与文章。《环球时报》认为施密特代表了 "独特而深刻的立场与观点"。施密特的著作也都被译成了中文，获得了相当高的销量。在微博等社交平台上，许多网友也为这位德国社民党人点了蜡烛。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%8F%91%E5%94%81%E7%94%B5%E6%82%BC%E5%BF%B5%E5%BE%B7%E5%9B%BD%E5%89%8D%E6%80%BB%E7%90%86%E6%96%BD%E5%AF%86%E7%89%B9/a-18842811" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平发唁电悼念德国前总理施密特</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国前总理施密特去世后，欧洲国家和欧盟机构代表对施密特的历史贡献做出了肯定。包括习近平在内的多个国家领导人向德国政府发来唁电。 (11.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E6%96%BD%E5%AF%86%E7%89%B9%E6%AF%9B%E6%B3%BD%E4%B8%9C%E7%AD%89/a-18844289" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泽林视点：施密特、毛泽东等</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国之声专栏作者泽林认为，没有哪一名德国政治家像赫尔穆特·施密特这样从那么早就开始一直如此密切地关注中国的发展。 (11.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B2%88%E9%98%B3%E9%81%87%E6%9C%80%E9%87%8D%E9%9B%BE%E9%9C%BE-%E9%83%BD%E6%98%AF%E4%BE%9B%E6%9A%96%E6%83%B9%E7%9A%84%E7%A5%B8/a-18835784" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">沈阳遇最重雾霾 都是供暖惹的祸？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>作为中国老工业基地的辽宁几天来空气污染持续爆表，尤其是省会沈阳空气质量已达极度危险水平，全城12小时陷入雾霾。网民发问，难到是供暖惹的祸？ (09.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+而审查官则密切注意中国社交媒体，确保只有对施密特的正面言论才能出现在网上。对于中国的维权人士而言，施密特是一个充满争议的人物。他们批评施密特对北京政权侵犯人权行为的理解，而他抨击西方指手画脚的言论，也饱受人权人士的非议。施密特对89年六四事件的言论，也备受批评。对于施密特的批评言论根本不为微博所容。</p>
+<p>
+<b>德国《商报》</b>则将目光投向了中国东北近日肆虐的雾霾。文章以"中国有多脏"为题，指出中国虽然在环保领域雄心勃勃，但是真正的考验还在后头。</p>
+<p>
+"关键问题是，如果中国的经济增长率进一步跌破6.5%，北京当局会作出怎样的反应。这不仅仅事关经济刺激方案，还事关生态转型与经济增长之间的关系。如果届时环保意味着工作岗位的流失，中央政府是否还会坚持严格的环保法规？"</p>
+<p>
+文章接着以东北地区为例，指出东北是经济转型中牺牲最大的地区。"辽宁省、黑龙江省的经济陷入了衰退，大规模的失业难以避免。现在，不少人呼吁在推行环保新规时，留出更多的过渡时间。而与此同时，入冬以来，东北地区的雾霾令人窒息。上周末沈阳的细颗粒物浓度达到了1200ppm，甚至还有一监测点测到了1400ppm的峰值。绿色和平将其称为雾霾新纪录。"</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18846250/18835799" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18835799_404,00.jpg" alt="China Luftverschmutzung Smog in Shenyang" title="雾霾中的沈阳"></a>
+<p>雾霾中的沈阳</p>
+</div> <p>
+作者在文末写道："中国有机会去兑现其绿色未来的承诺，中央政府制订了雄心勃勃的目标，还有望成为巴黎气候会议上的推动性力量。我们也只能希望，即便中国在经济陷入困境时，也依然能坚持这样的目标。这既符合中国的利益，也是全球各国的利益所在。"</p>
+<p>
+[摘编自其他媒体的内容，不代表德国之声的立场或观点]</p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H4du?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国之声学院５０年</a>
 </h2>
 <p>
@@ -214,7 +286,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4YG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">普京下令调查兴奋剂指控  俄选手前途难卜</a>
 </h2>
@@ -676,7 +748,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4K4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">应对难民潮  瑞典恢复边检</a>
 </h2>
@@ -824,49 +896,6 @@ $('.share_whatsapp').show();
 分析人士认为，泰国总理巴育和他在内阁以及军队的支持者们对同中国开展更多的军事合作持开放态度。</p>
 <p>
 与东南亚其它一些国家不同，在南中国海主权归属的问题上，泰国没有对南中国海的主权主张。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H47H?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国媒体：狂欢中国和网购成“疯”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）《柏林日报》周三（11月11日）在其经济版发表署名文章"沉浸于购物狂欢中的中国（China im Kaufrausch "。文章向读者介绍了阿里巴巴六年前推出双11打折活动的初衷是为了慰藉这一天过节的"光棍"，六年来，阿里巴巴不断扩大这一活动的规模。该报的作者写道：</p>
-<p>
-"中国人平日里就热爱消费，光棍节这一天更是变得彻底疯狂。作为比较：电商Ebay的全球每月销售额达60亿欧元。而阿里巴巴11月11日的单日销售额比Ebay整月的都高。"</p>
-<p>
-<b>限制少</b> <b>销量大</b></p>
-<p>
-《柏林日报》的记者采访了一位名为Tina Su的中国消费者，写道："她来自一个富有的家庭，也拥有相应的标准。她抱怨说：'我总觉得没有合适的衣服穿。'她请人将家里的一个小房间整个打造成大衣柜，来放她的衬衫、长短裙、鞋裤。同一款式的衣服，她经常会买几件不同颜色的来搭配衣服。"</p>
-<p>
-文章继续写道："与其他国家相比，中国消费者在网上购买的东西的限制可能更少。他们可以网购食物如新鲜的芒果、珠宝首饰，小到铅笔刀、大到汽车，他们都能毫不犹豫地下单。"</p>
-<p>
-"专家估计，今年销量最好的估计又是手机。平价手机制造商小米去年一天就销售了120万部手机，而且有信心今年创下新记录。同时，用户的网购习惯也发生了变化：他们用手机网购。像Tina Su这样用电脑扫货的人今年估计要首次成为少数人群了。大多数人使用手机上的应用网购。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18843739/18840766" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18840766_401,00.jpg" alt="China Alibaba Group - Jack Ma Yun & Feng Xiaogang" title="今年，双十一的前一晚，阿里巴巴还组织了一场明星阵容强大的晚会"></a>
-<p>今年，"双十一"的前一晚，阿里巴巴还组织了一场明星阵容强大的晚会</p>
-</div> <p>
-<b>点鼠标"点疯了"</b></p>
-<p>
-德国《商报》当天也将目光投向网购成"疯"的中国人，该报记者从北京发来文章"点疯了（Klicken wie verrueckt）"。中国DCCI互联网研究院院长刘兴亮向这名记者坦言："这是全年最重要的节日。对于年轻人而言甚至比春节还重要。"</p>
-<p>
-文章继续指出："阿里巴巴的最大挑战者京东也不甘示弱。这家公司想在欠发达的中国西部地区率先取得优势。京东全球购业务总负责人邱煌在接受《商报》采访时表示：'顾客11点以前下单，我们当天就能送达。我们的竞争者都做不到这一点。'"</p>
-<p>
-<b>互掐只为博眼球？</b></p>
-<p>
-文章介绍，京东十月份在其网站上增加了德国商品的专卖区。"邱煌介绍：'特别是那些名气较小的制造商可以从'德国制造'的良好声誉中获益。我们现在就能预计需求量会很大。"</p>
-<p>
-《商报》也注意到阿里巴巴和京东"互掐"一事。"咨询师刘兴亮说，11月，这就是一场秀。双方都习惯了你来我往的唇枪舌剑，都是为了博眼球，只是一场公关运动而已。"</p>
-<p>
-文章最后总结："中国市场是跳级发展的：与欧洲不同，中国零售商的传统没有那么悠久。在欠发达的中国西部，专业零售店并不是随处可见的。因此许多消费者在网上购物。……中国的网上销售现在已经超过所有其他国家。长远来看，只剩下最大电商如何划分市场的问题。"<br><br></p>
-<p>
-<em> [摘编自其他媒体的内容，不代表德国之声的立场或观点]</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
