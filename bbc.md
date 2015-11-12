@@ -27,7 +27,7 @@
 </h2>
 <p>中国将从2016年12月11日起自动成为“市场经济国家”。对于市场经济国家，不能用进口国和出口国价格比较作为倾销依据。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151112_amnesty_report_china_torture" target="bbc-mirror">国际特赦组织：严刑逼供在中国仍是常态</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>第七届世界华人经济峰会在伦敦举行，与会嘉宾均不约而同地集中讨论中国经济的走势以及对全球经济的影响。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_china_singles_day_shopping" target="bbc-mirror">中国“光棍节”网上购物创下新纪录</a>
 </h2>
