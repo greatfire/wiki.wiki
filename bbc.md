@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151112_vid_blue_diamond" target="bbc-mirror">视频：香港富商天价拍下稀有蓝钻石</a>
+</h2>
+<p>据信这位神秘买家就是香港富商刘銮雄。苏富比拍卖行说，拍卖竞争十分激烈。 两位买家通过电话争相抢购。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151112_press_review" target="bbc-mirror">英媒：“消费主义是中国的新‘主义’”</a>
+</h2>
+<p>中国最主要的电子商贸平台阿里巴巴一天之内获得超过70亿英镑的销售额，打破了去年创下的世界纪录。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151112_fooc_top_athlete" target="bbc-mirror">记者来鸿：从毛派女游击队员到超级明星</a>
+</h2>
+<p>少女时代为逃避人生束缚离家，加入游击队为理想而战。现在这位尼泊尔女郎惊艳世界，成为偶像级明星！未来又会怎样呢？</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_myanmar_election_president" target="bbc-mirror">缅甸大选：总统登盛已向昂山素季道贺</a>
 </h2>
 <p>缅甸总统登盛的发言人对BBC确认，登盛已向昂山素季道贺她领导的反对党取得大选胜利。</p>
@@ -32,6 +50,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_anastasia_lin_china_visa" target="bbc-mirror">世界小姐候选人称因批评中国而参赛受阻</a>
 </h2>
 <p>曾在美国国会评论中国人权状况的华裔加拿大世界小姐冠军林耶凡表示，她至今未获得邀请函参加12月在三亚举行的世姐决赛。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151112_russia_iv_yavlinsky" target="bbc-mirror">走进俄国：专访“亚博卢”党创始人亚夫林斯基</a>
+</h2>
+<p>俄罗斯统一民主党即“亚博卢”党创始人亚夫林斯基认为中俄关系过于政治化。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -110,30 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151111_vid_pinkdiamond" target="bbc-mirror">视频：中国富豪天价购得稀世粉色钻石</a>
 </h2>
 <p>一颗罕见的粉色钻石在日内瓦的拍卖会上被一名神秘的中国买家以超过2800万美元买下。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151111_google_hangout_trailer" target="bbc-mirror">视频讨论：美舰“进了12海里” 中国如何出牌</a>
-</h2>
-<p>如果美国进一步兑现在南海巡航“常态化”，中美­双方的对抗是否会不可避免的升级、“擦枪走火”的危险有多大？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151111_vid_taiwan_scooter" target="bbc-mirror">视频：摩托车王国台湾推动电动车</a>
-</h2>
-<p>有摩托车王国之称的台湾正推动驾驶人改为使用电动车，减少废气排放。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_indonesia_china_dispute" target="bbc-mirror">印尼称可能会就南中国海把中国告上法庭</a>
-</h2>
-<p>印度尼西亚安全部长星期三说，如果不能与北京就南中国海的领土主权问题通过对话来解决，印尼有可能把中国告上国际法庭。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151111_coc_guangdong_uni-student_suicide" target="bbc-mirror">大家谈中国：大学生的心理健康不容忽视</a>
-</h2>
-<p>著名学者易中天称中国教育扼杀了人才，他认为，真正的人的标准是真实、善良、健康、快乐。 而健康包括身体和心理健康，心理健康则比身体健康更重要。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
