@@ -33,13 +33,13 @@
 </h2>
 <p>韩国大法院12日以「不作为的杀人」为由，维持对世越号船长李俊锡的无期徒刑裁决。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_skorea_sewol_captain_lijunxi" target="bbc-mirror">韩国法院维持对世越号船长无期徒刑判决</a>
 </h2>
 <p>韩国大法院12日以「不作为的杀人」为由，维持对世越号船长李俊锡的无期徒刑裁决。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/11/151112_maternal_mortality" target="bbc-mirror">全球孕妇死亡率自90年代以来减少一半</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>中国最主要的电子商贸平台阿里巴巴一天之内获得超过70亿英镑的销售额，打破了去年创下的世界纪录。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151112_fooc_top_athlete" target="bbc-mirror">记者来鸿：从毛派女游击队员到超级明星</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>中国将从2016年12月11日起自动成为“市场经济国家”。对于市场经济国家，不能用进口国和出口国价格比较作为倾销依据。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151112_amnesty_report_china_torture" target="bbc-mirror">国际特赦组织：严刑逼供在中国仍是常态</a>
 </h2>
