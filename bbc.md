@@ -33,7 +33,7 @@
 </h2>
 <p>曾在美国国会评论中国人权状况的华裔加拿大世界小姐冠军林耶凡表示，她至今未获得邀请函参加12月在三亚举行的世姐决赛。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151112_taiwan_china_usa_eric-chu" target="bbc-mirror">朱立伦：将向美国传递务实可行两岸政策</a>
 </h2>
