@@ -75,7 +75,7 @@
 </h2>
 <p>英国首相卡梅伦说，印度总理纳伦德拉·莫迪访问英国为英国和印度创造了“一个历史性机会”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151112_hongkong_publisher_missing" target="bbc-mirror">贝岭：香港出版人失踪背后是“神秘力量”</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>联合国和世界银行说，妇女因怀孕和生孩子而导致死亡的人数自90年代以来已经减少一半。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151112_pelosi_tibet_china" target="bbc-mirror">包括佩罗西在内的美国会代表团访问西藏</a>
 </h2>
