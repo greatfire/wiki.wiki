@@ -69,7 +69,7 @@
 </h2>
 <p>如果美国进一步兑现在南海巡航“常态化”，中美­双方的对抗是否会不可避免的升级、“擦枪走火”的危险有多大？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151111_vid_taiwan_scooter" target="bbc-mirror">视频：摩托车王国台湾推动电动车</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>印度尼西亚安全部长星期三说，如果不能与北京就南中国海的领土主权问题通过对话来解决，印尼有可能把中国告上国际法庭。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151111_coc_guangdong_uni-student_suicide" target="bbc-mirror">大家谈中国：大学生的心理健康不容忽视</a>
 </h2>
