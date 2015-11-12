@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_skorea_sewol_captain_lijunxi" target="bbc-mirror">世越号船难三审定谳船长维持无期徒刑判决</a>
+</h2>
+<p>韩国大法院12日以「不作为的杀人」为由，维持对世越号船长李俊锡的无期徒刑裁决。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/11/151112_maternal_mortality" target="bbc-mirror">全球孕妇死亡率自90年代以来减少一半</a>
 </h2>
 <p>联合国和世界银行说，妇女因怀孕和生孩子而导致死亡的人数自90年代以来已经减少一半。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>中国允许美国一个高级的国会代表团访问西藏，代表团中有长期以来一直批评中国的人权纪录的众议院民主党领袖佩洛西。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_apple_apologised_australia" target="bbc-mirror">苹果为“歧视事件”向澳大利亚学童道歉</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_china_pakistan_gwadar" target="bbc-mirror">能源博弈 巴基斯坦向中国移交瓜达尔港</a>
 </h2>
 <p>专家表示，中国控制瓜达尔港意味着从非洲和中东的进口石油和天然气的运输路程将减少数千公里。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151111_uk_chinese_business_meeting" target="bbc-mirror">华人经济峰会登场 中国经济成为焦点</a>
-</h2>
-<p>第七届世界华人经济峰会在伦敦举行，与会嘉宾均不约而同地集中讨论中国经济的走势以及对全球经济的影响。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

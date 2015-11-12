@@ -17,6 +17,205 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H4du?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国之声学院５０年</a>
+</h2>
+<p>
+
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="18845728">
+<div class="mediaItem" data-media-id="18845728">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="0"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="http://tv-download.dw.com/Events/mp4/vdt_zh/2015/bchi151112_001_dw_01v_sd.mp4"><input type="hidden" name="file_duration" value="122"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="德国之声学院５０年"><input type="hidden" name="media_id" value="18845728"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2015/bchi151112_001_dw_01v.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">	02:02
+</span>
+</div>
+
+</div>
+
+<div class="teaserContentWrap share" style="display:none;">
+<div class="buttons">
+<span class="button right closeShare"></span>
+</div>
+<div class="shareInfo">
+<h4>分享</h4>
+<h2>德国之声学院５０年</h2>
+<p>
+<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/101388/18845728">发送</a>
+<span dir="ltr">
+<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1H4dM" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4', '18845728', '18', 'facebook')">Facebook</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4+http%3A%2F%2Fdw.com%2Fp%2F1H4dM&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4', '18845728', '18', 'twitter')">推特</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4%2Fav-18845728" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4', '18845728', '18', 'google')">Google+</a>
+</span>
+
+<span dir="ltr" class="share_whatsapp" style="display: none;">
+<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4%20-%20%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%E8%87%AA%EF%BC%95%EF%BC%90%E5%B9%B4%E4%BB%A3%E8%BF%9B%E5%85%A5%E9%9D%9E%E6%B4%B2%EF%BC%8C%E5%BD%93%E6%97%B6%E5%AE%83%E8%BF%98%E5%8F%AB%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%9F%B9%E8%AE%AD%E4%B8%AD%E5%BF%83%E2%80%9D%EF%BC%8C%E4%BB%8E%E5%8D%A2%E6%97%BA%E8%BE%BE%E5%BC%80%E5%A7%8B%E4%BC%A0%E6%8E%88%E5%B9%BF%E6%92%AD%E6%8A%80%E6%9C%AF%E3%80%82%E4%BB%8A%E5%A4%A9%EF%BC%8C%E5%AE%83%E5%B7%B2%E7%BB%8F%E6%88%90%E4%B8%BA%E5%9B%BD%E9%99%85%E5%AA%92%E4%BD%93%E5%8F%91%E5%B1%95%E9%A2%86%E5%9F%9F%E7%9A%84%E9%A2%86%E5%86%9B%E6%9C%BA%E6%9E%84%EF%BC%8C%E5%B9%B4%E5%A4%8D%E4%B8%80%E5%B9%B4%E5%9C%B0%E5%9F%B9%E8%AE%AD%E7%9D%80%EF%BC%95%EF%BC%90%EF%BC%90%EF%BC%90%E5%A4%9A%E5%90%8D%E6%9D%A5%E8%87%AA%E4%B8%96%E7%95%8C%E5%90%84%E5%9C%B0%E7%9A%84%E5%AD%A6%E5%91%98%E3%80%82%20http%3A%2F%2Fdw.com%2Fp%2F1H4dM" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4', '18845728', '18', 'whatsapp')">Whatsapp</a>
+</span>
+
+<script type="text/javascript">
+$(document).ready(function(){
+if (typeof MobileEsp != undefined) {
+if (MobileEsp.DetectIphoneOrIpod() || MobileEsp.DetectAndroid()) {
+$('.share_whatsapp').show();
+}
+}
+});
+</script><span dir="ltr" class="share_tumblr">
+<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4%2Fav-18845728&name=%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4&description=%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%E8%87%AA%EF%BC%95%EF%BC%90%E5%B9%B4%E4%BB%A3%E8%BF%9B%E5%85%A5%E9%9D%9E%E6%B4%B2%EF%BC%8C%E5%BD%93%E6%97%B6%E5%AE%83%E8%BF%98%E5%8F%AB%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%9F%B9%E8%AE%AD%E4%B8%AD%E5%BF%83%E2%80%9D%EF%BC%8C%E4%BB%8E%E5%8D%A2%E6%97%BA%E8%BE%BE%E5%BC%80%E5%A7%8B%E4%BC%A0%E6%8E%88%E5%B9%BF%E6%92%AD%E6%8A%80%E6%9C%AF%E3%80%82%E4%BB%8A%E5%A4%A9%EF%BC%8C%E5%AE%83%E5%B7%B2%E7%BB%8F%E6%88%90%E4%B8%BA%E5%9B%BD%E9%99%85%E5%AA%92%E4%BD%93%E5%8F%91%E5%B1%95%E9%A2%86%E5%9F%9F%E7%9A%84%E9%A2%86%E5%86%9B%E6%9C%BA%E6%9E%84%EF%BC%8C%E5%B9%B4%E5%A4%8D%E4%B8%80%E5%B9%B4%E5%9C%B0%E5%9F%B9%E8%AE%AD%E7%9D%80%EF%BC%95%EF%BC%90%EF%BC%90%EF%BC%90%E5%A4%9A%E5%90%8D%E6%9D%A5%E8%87%AA%E4%B8%96%E7%95%8C%E5%90%84%E5%9C%B0%E7%9A%84%E5%AD%A6%E5%91%98%E3%80%82" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4', '18845728', '18', 'tumblr')">Tumblr</a>
+</span>
+
+
+
+<span dir="ltr" class="share_qzone">
+<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4%2Fav-18845728" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4', '18845728', '18', 'qzone')">Qzone</a>
+</span>
+
+
+
+<span dir="ltr" class="share_weibo">
+<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4%2Fav-18845728&title=%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4', '18845728', '18', 'weibo')">Weibo</a>
+</span>
+
+
+
+<span dir="ltr" class="share_renren">
+<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4%2Fav-18845728&title=%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4', '18845728', '18', 'renren')">Renren</a>
+</span>
+
+
+
+<span dir="ltr" class="share_douban">
+<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4%2Fav-18845728%7D&title=%7B%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4', '18845728', '18', 'douban')">Douban</a>
+</span>
+
+
+
+<span dir="ltr" class="share_kaixin">
+<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4%2Fav-18845728&title=%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4', '18845728', '18', 'kaixin')">Kaixin</a>
+</span>
+
+
+
+<span dir="ltr" class="share_digg">
+<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4%2Fav-18845728&title=%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4', '18845728', '18', 'digg')">Digg</a>
+</span>
+
+
+
+<span dir="ltr" class="share_newsvine">
+<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4%2Fav-18845728&tags=&blurb=%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4', '18845728', '18', 'newsvine')">Newsvine</a>
+</span>
+
+
+</p>
+<p><strong>固定链接</strong> http://dw.com/p/1H4dM</p>
+</div>
+</div>
+<div class="teaserContentWrap information">
+<h2>德国之声学院５０年</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div> 
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1H4bE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">透明国际：G20未兑现反腐承诺</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）透明国际周四（11月12日）发布的最新报告称，每年洗钱的金额高达2万亿美元（约合1.9万亿欧元）。这些钱经常透过由匿名实体组成的复杂网络、以跨越司法管辖权的方式隐藏其踪迹。报告称，20国集团必须采取更有力的措施，扫除结构性问题。</p>
+<p>
+该报告发布正值20国集团峰会即将在土耳其举行之际。一年前，G20峰会在澳大利亚举行，各国领导人承诺增强透明度，阻止"皮包公司"的非法营生。</p>
+<p>
+但透明国际指出，G20国家中，只有英国"积极采取措施，令腐败者隐藏资金的难度变大"。世界最大的经济体美国和中国则属于表现最差之列。</p>
+<p>
+"看看过去一段时间的腐败丑闻，无论是巴西石油、国际足联还是乌克兰的亚努科维奇，总是利用一个秘密公司来支付贿赂、转移和隐藏非法资金、或者在伦敦、纽约这样的地方购买奢侈地产，"透明国际执行主任斯沃特（Cobus de Swardt）说道。</p>
+<p>
+反腐败倡议人士多次呼吁20国集团采取措施，要求企业公开更多的信息。G20占全球经济的85%。 </p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18845596/18366771" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18366771_404,00.jpg" alt="Logo Transparency International"></a>
+
+</div>
+<p><b>谁是真正的"金主"？</b></p>
+<p>
+在2014年峰会上，G20领导人承诺打击腐败、逃税、洗钱活动，扫除匿名公司转移腐败"黑金"的法律结构。</p>
+<p>
+透明国际呼吁政府设立中央注册机构，登记企业背后真正的"金主"，加强对这些企业的监管。</p>
+<p>
+报告称，目前只有英国和印度要求企业记录其实际拥有人的信息。巴西和南非甚至尚未对"受益所有权"（beneficial ownership）的概念作出定义。</p>
+<p>
+<b>"黑金"转帐、购买奢侈地产并非难事</b></p>
+<p>
+报告称，在8个国家，包括纽约、东京、上海、悉尼这样的金融中心，银行在不知道资金背后真正的持有人身份的情况下，就会完成全部转帐程序。</p>
+<p>
+报告还写道，在伦敦和纽约有价值数千亿美元的房地产由秘密身份者持有，因为G20国家中有7个不要求房屋买卖者提供真实持有者的身份信息。</p>
+<p>
+土耳其表示，打击公共和私有领域的腐败及逃税问题将是G20峰会的日程之一。不过，该峰会的主题是叙利亚冲突和移民危机。峰会将于11月15-16日在地中海度假胜地安塔利亚举行。</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1H4bD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟基金资助非洲减少难民</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）关于如何抑制涌向欧洲的难民潮，与会的欧盟和非洲各国已在峰会的首日，就计划采取的措施和资金方案达成了一致。周二（11月12日）会议签署了一份17页的文件。这份行动计划的重点是建立一个托管基金，向非洲国家提供财政支持，以解决产生难民的根源问题。</p>
+<p>
+欧盟国家将为这个所谓的"应急托管基金"出资18亿欧元。欧盟委员会主席容克（ Jean-Claude Juncker）相信，各成员国还将进一步提供资金，目的是将基金数额提高至36亿欧元。匈牙利总理奥尔班（Viktor Orban）表示，匈牙利和波兰、斯洛伐克、捷克等国都会为基金出资，他说："我认为这是可行的"，解决难民危机的途径应该是，让这些人在自己出生的国家过上像样的生活。"</p>
+<p>
+欧盟议会议长舒尔茨（Martin Schulz）强调，这一计划不会在短期内解决问题。他说，非洲人应该在他们的家乡过上安全的好生活，同时资金不能流进腐败的政治家和独裁者的腰包。除了上述基金，欧盟还每年向非洲提供200亿欧元的发展援助资金。</p>
+<p>
+从中获益的将是撒哈拉以南和乍得湖周边、非洲之角和北非这三个地区的共23个国家。这笔资金将主要用于解决年轻人就业，以及让从欧洲返乡者重新融入当地社会，此外还将用于打击偷渡犯罪和加强边境监控。</p>
+<p>
+<b>难民数量？--不清楚</b></p>
+<p>
+德国是许多难民的目的地。但德国政府日前承认，到底有多少难民已被安置在收容所，尚没有可靠的统计数字。内政部官员回复绿党议员的有关询问时称，目前对德国各收容场所最初安置的避难申请者的总数，以及分配到地方城镇的难民人数没有确切的统计，但指出，从今年一月初到11月初，联邦移民和难民局电脑系统登记的难民数量为77万人。</p>
+<p>
+社民党秘书长法西米（Yasmin Fahimi）周四在接受媒体采访时也证实了这一情况。 对此，反对党绿党议员屈纳斯特（Renate Künast）提出批评，认为政府竟然不知道收容机构安置出初到难民的数量，太让人尴尬。连可信的数字都拿不出来，合理的难民政策又何从谈起？</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-18845595/18752686" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18752686_404,00.jpg" alt="Deutschland Bundestag Asylrechtsänderung Thomas de Maizière" title="德国内政部长德迈齐埃"></a>
+<p>德国内政部长德迈齐埃</p>
+</div> <p>
+与此同时，德国联合政府内部在难民问题上立场分歧、缺乏沟通的状况日益显现。周二，德国内政部出人意料地表示，《都柏林协议》重新适用于包括叙利亚在内的所有难民来源国。第二天，联邦总理府称对上述决定不知情。社民党也表示意外，称执政联盟没有对此进行磋商。</p>
+<p>
+根据《都柏林协议》，难民只能在首先进入的欧盟国家提交庇护申请。德国内政部长长德迈齐埃（Thomas de Maizière）表示，由于进入德国的难民数量激增，今年8月，德国对来自叙利亚的难民暂时不再使用这一规定，但已于10月恢复实施。内政部还强调，这并不意味着许多大批难民会被遣送出境。</p>
+<p>
+上周，德迈齐埃还曾宣布，叙利亚难民将无权申请家庭团聚，而且在德国居留的时间受到限制。但话音未落，内政部又传出消息：由于尚未在执政联盟内部就此取得一致意见，这一决定暂不实施。在野党、教会和非政府组织则对上述意图收紧避难法规的举措提出批评。</p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H4YG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">普京下令调查兴奋剂指控  俄选手前途难卜</a>
 </h2>
 <p>
@@ -46,7 +245,7 @@
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4Zw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：中国酷刑，世界的痛</a>
 </h2>
@@ -179,7 +378,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4SN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“世越号”船长终审被判终身监禁</a>
 </h2>
@@ -668,118 +867,6 @@
 文章最后总结："中国市场是跳级发展的：与欧洲不同，中国零售商的传统没有那么悠久。在欠发达的中国西部，专业零售店并不是随处可见的。因此许多消费者在网上购物。……中国的网上销售现在已经超过所有其他国家。长远来看，只剩下最大电商如何划分市场的问题。"<br><br></p>
 <p>
 <em> [摘编自其他媒体的内容，不代表德国之声的立场或观点]</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H47H?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：狂欢中国和网购成“疯”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）《柏林日报》周三（11月11日）在其经济版发表署名文章"沉浸于购物狂欢中的中国（China im Kaufrausch "。文章向读者介绍了阿里巴巴六年前推出双11打折活动的初衷是为了慰藉这一天过节的"光棍"，六年来，阿里巴巴不断扩大这一活动的规模。该报的作者写道：</p>
-<p>
-"中国人平日里就热爱消费，光棍节这一天更是变得彻底疯狂。作为比较：电商Ebay的全球每月销售额达60亿欧元。而阿里巴巴11月11日的单日销售额比Ebay整月的都高。"</p>
-<p>
-<b>限制少</b> <b>销量大</b></p>
-<p>
-《柏林日报》的记者采访了一位名为Tina Su的中国消费者，写道："她来自一个富有的家庭，也拥有相应的标准。她抱怨说：'我总觉得没有合适的衣服穿。'她请人将家里的一个小房间整个打造成大衣柜，来放她的衬衫、长短裙、鞋裤。同一款式的衣服，她经常会买几件不同颜色的来搭配衣服。"</p>
-<p>
-文章继续写道："与其他国家相比，中国消费者在网上购买的东西的限制可能更少。他们可以网购食物如新鲜的芒果、珠宝首饰，小到铅笔刀、大到汽车，他们都能毫不犹豫地下单。"</p>
-<p>
-"专家估计，今年销量最好的估计又是手机。平价手机制造商小米去年一天就销售了120万部手机，而且有信心今年创下新记录。同时，用户的网购习惯也发生了变化：他们用手机网购。像Tina Su这样用电脑扫货的人今年估计要首次成为少数人群了。大多数人使用手机上的应用网购。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18843739/18840766" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18840766_401,00.jpg" alt="China Alibaba Group - Jack Ma Yun & Feng Xiaogang" title="今年，双十一的前一晚，阿里巴巴还组织了一场明星阵容强大的晚会"></a>
-<p>今年，"双十一"的前一晚，阿里巴巴还组织了一场明星阵容强大的晚会</p>
-</div> <p>
-<b>点鼠标"点疯了"</b></p>
-<p>
-德国《商报》当天也将目光投向网购成"疯"的中国人，该报记者从北京发来文章"点疯了（Klicken wie verrueckt）"。中国DCCI互联网研究院院长刘兴亮向这名记者坦言："这是全年最重要的节日。对于年轻人而言甚至比春节还重要。"</p>
-<p>
-文章继续指出："阿里巴巴的最大挑战者京东也不甘示弱。这家公司想在欠发达的中国西部地区率先取得优势。京东全球购业务总负责人邱煌在接受《商报》采访时表示：'顾客11点以前下单，我们当天就能送达。我们的竞争者都做不到这一点。'"</p>
-<p>
-<b>互掐只为博眼球？</b></p>
-<p>
-文章介绍，京东十月份在其网站上增加了德国商品的专卖区。"邱煌介绍：'特别是那些名气较小的制造商可以从'德国制造'的良好声誉中获益。我们现在就能预计需求量会很大。"</p>
-<p>
-《商报》也注意到阿里巴巴和京东"互掐"一事。"咨询师刘兴亮说，11月，这就是一场秀。双方都习惯了你来我往的唇枪舌剑，都是为了博眼球，只是一场公关运动而已。"</p>
-<p>
-文章最后总结："中国市场是跳级发展的：与欧洲不同，中国零售商的传统没有那么悠久。在欠发达的中国西部，专业零售店并不是随处可见的。因此许多消费者在网上购物。……中国的网上销售现在已经超过所有其他国家。长远来看，只剩下最大电商如何划分市场的问题。"<br><br></p>
-<p>
-<em> [摘编自其他媒体的内容，不代表德国之声的立场或观点]</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H3yT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">加泰罗尼亚启动分离进程 马德里上诉宪法法院</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）本周一（11月9日），加泰罗尼亚自治区议会在首府巴塞罗那以72票赞成、63票反对，批准一项文本，启动建立独立国家的进程。</p>
-<p>
-加泰罗尼亚政府主席马斯（Artur Mas）所在的分离派政党"一起说是"（Allianz Junts pel Sí）以及联合执政的左派政党CUP为该决议投了赞成票。</p>
-<p>
-该决议被视为接下来历时18个月的分离进程的"路线图"。根据该决议，加泰罗尼亚议会须在30天内制定出独立的社会保险系统、财政管理体系的基础内容。</p>
-<p>
-<b>马德里提起上诉</b></p>
-<p>
-马德里中央政府周三（11月11日）向宪法法院提起上诉。马德里认为，宪法明确规定国家的不可分割，该地区的分离是不被容许的。保守派首相拉霍伊此前已表示，将通过向宪法法院的上诉确保加泰罗尼亚议会的决议不会产生任何后果。</p>
-<p>
-但加泰罗尼亚的分离派人士此前也表示，不会认可西班牙法院的裁决。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18843193/18836609" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18836609_401,00.jpg" alt="Spanien das Regionalparlament von Katalonien beschließt Abspaltung" title="等待议会决议结果的加泰罗尼亚独立派支持者"></a>
-<p>等待议会决议结果的加泰罗尼亚独立派支持者</p>
-</div> <p>
-<b>"民主委任状"</b></p>
-<p>
-加泰罗尼亚执政党"一起说是"（Allianz Junts pel Sí）以及左派政党CUP于10月底在巴塞罗那就旨在建立一个独立国家的决议草案达成一致。该草案认为，9月27日在地区选举中的胜利赋予了加泰罗尼亚脱离西班牙的"民主委任状"。</p>
-<p>
-<b>分离主义阵营的挫折</b></p>
-<p>
-不过，加泰罗尼亚分离派阵营周二（11月10日）也经受一次挫折。该地区选举政府主席时，现任主席马斯未获多数。</p>
-<p>
-马斯所在的"一起说是"（Allianz Junts pel Sí）政党尽管在9月7日地区选举中获得最多议席，但未获绝对多数。因此，马斯在议会中需要依靠左派分裂主义政党CUP的支持。后者拒绝马斯连任，理由是，马斯未对他所在政党的一系列腐败丑闻采取措施。如果2个月内未选出新的政府主席，将须重新进行议会选举。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18843193/18744970" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18744970_401,00.jpg" alt="Spanien Katalonien Wahlen Artur Mas " title="加泰罗尼亚政府主席马斯未获连任"></a>
-<p>加泰罗尼亚政府主席马斯未获连任</p>
-</div> <p>
-<b>等待宪法法院裁决</b></p>
-<p>
-如果宪法法院裁决马德里政府的上诉合理，加泰罗尼亚地区议会的决议将自动失效。倘若加泰罗尼亚地区领导人仍推动分离计划，宪法法院将裁决免去其职务。</p>
-<p>
-加泰罗尼亚自治区有750万人口，占西班牙经济的五分之一。独立派认为，加泰罗尼亚向西班牙政府提供的税收，超过该地区所获得回报：脱离西班牙将带来120亿欧元的额外税收。西班牙首相拉霍伊则警告，加泰罗尼亚脱离西班牙，将导致该地区经济陷入衰退以及资本外逃。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H3ya?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国情报部门挫败一起恐怖袭击</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）法国内政部表示，法国情报部门DGSI挫败了一起针对土伦地区军事设施的恐怖袭击行动。法国内政部长卡兹纳夫（Bernard Cazeneuve）说，一名嫌疑人于10月29日被逮捕。这名嫌疑人去从年起已经因为极端化和支持伊斯兰恐怖主义而被情报机构监视调查。据悉，这名25岁的嫌疑人试图为实施恐怖袭击准备武器。</p>
-<p>
-<b>与"伊斯兰国"恐怖组织的关联</b></p>
-<p>
-据报道，法国检察机构方面称，这名嫌疑人承认他原本打算前往叙利亚加入极端伊斯兰组织。后来由于他的护照被没收，所以他计划在法国本土开展恐怖袭击。</p>
-<p>
-法国BFM电台报道称，这名男子同"伊斯兰国"恐怖组织的一名成员取得过联系。法国另一家媒体报道称，被捕的嫌疑人曾准备袭击法国海军士兵。</p>
-<p>
-内政部长卡兹纳夫表示，在打击恐怖主义的行动中警方总共逮捕了370人。但是他没有介绍打击恐怖主义的行动是在哪个时间段开展的。过去的一年间，法国多次成为恐怖袭击的对象。极端伊斯兰分子在法国讽刺性杂志《查理周刊》枪击事件以及巴黎一家犹太人超市遭袭后，法国加强了安全防卫措施。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
