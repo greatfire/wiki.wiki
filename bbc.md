@@ -21,7 +21,7 @@
 </h2>
 <p>联合国和世界银行说，妇女因怀孕和生孩子而导致死亡的人数自90年代以来已经减少一半。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151112_pelosi_tibet_china" target="bbc-mirror">包括佩罗西在内的美国会代表团访问西藏</a>
 </h2>
