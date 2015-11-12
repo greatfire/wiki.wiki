@@ -69,13 +69,13 @@
 </h2>
 <p>如果美国进一步兑现在南海巡航“常态化”，中美­双方的对抗是否会不可避免的升级、“擦枪走火”的危险有多大？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151111_vid_taiwan_scooter" target="bbc-mirror">视频：摩托车王国台湾推动电动车</a>
 </h2>
 <p>有摩托车王国之称的台湾正推动驾驶人改为使用电动车，减少废气排放。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_indonesia_china_dispute" target="bbc-mirror">印尼称可能会就南中国海把中国告上法庭</a>
 </h2>
