@@ -134,7 +134,7 @@
 与东南亚其它一些国家不同，在南中国海主权归属的问题上，泰国没有对南中国海的主权主张。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H47H?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国媒体：狂欢中国和网购成“疯”</a>
 </h2>
