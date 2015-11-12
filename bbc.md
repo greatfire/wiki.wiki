@@ -17,17 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151112_guangdong_teacher_punished" target="bbc-mirror">广东高校教师发表“有害”言论被开除</a>
+</h2>
+<p>广东岭南师范学院教师梁新生因在网络发表多篇言论过激的文章，“有损党和国家形象，造成不良社会影响”，受到行政开除处理。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151112_vid_blue_diamond" target="bbc-mirror">视频：香港富商天价拍下稀有蓝钻石</a>
 </h2>
 <p>据信这位神秘买家就是香港富商刘銮雄。苏富比拍卖行说，拍卖竞争十分激烈。 两位买家通过电话争相抢购。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151112_press_review" target="bbc-mirror">英媒：“消费主义是中国的新‘主义’”</a>
 </h2>
 <p>中国最主要的电子商贸平台阿里巴巴一天之内获得超过70亿英镑的销售额，打破了去年创下的世界纪录。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151112_fooc_top_athlete" target="bbc-mirror">记者来鸿：从毛派女游击队员到超级明星</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>中国将从2016年12月11日起自动成为“市场经济国家”。对于市场经济国家，不能用进口国和出口国价格比较作为倾销依据。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151112_amnesty_report_china_torture" target="bbc-mirror">国际特赦组织：严刑逼供在中国仍是常态</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_ana_sun_taiwan" target="bbc-mirror">特稿：台湾还有谁记得“国父”孙中山？</a>
 </h2>
 <p>11月12日是“国父诞辰纪念日”，但是在台湾如今还有谁记得这位号称“领导革命、创建中华”的“国父孙中山”？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151111_vid_pinkdiamond" target="bbc-mirror">视频：中国富豪天价购得稀世粉色钻石</a>
-</h2>
-<p>一颗罕见的粉色钻石在日内瓦的拍卖会上被一名神秘的中国买家以超过2800万美元买下。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
