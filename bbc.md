@@ -21,7 +21,7 @@
 </h2>
 <p>独立中文笔会会长贝岭对BBC中文网表示，虽然他不能确定日前突然“人间蒸发”的香港出版人桂民海目前是否身在中国，但事件背后肯定是“神秘的国家力量”。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_skorea_sewol_captain_lijunxi" target="bbc-mirror">世越号船难三审定谳船长维持无期徒刑判决</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>缅甸总统登盛的发言人对BBC确认，登盛已向昂山素季道贺她领导的反对党取得大选胜利。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_japan_birthrate_pregnancy_discrimination" target="bbc-mirror">特写：日本“怀孕歧视”现状与低出生率关系</a>
 </h2>
@@ -123,13 +123,13 @@
 </h2>
 <p>世界反兴奋剂机构（WADA）的调查委员会揭露田径运动员可能存在“系统性”禁药问题后，俄罗斯总统首次就相关事件发表言论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_spain_catalonia_independence_bid" target="bbc-mirror">加泰罗尼亚誓言将继续推进独立进程</a>
 </h2>
 <p>尽管西班牙宪法法院宣布暂停执行由独立派政党提出的独立路线图决议，但西班牙东北部自治区加泰罗尼亚独立派领导人誓言将继续推动独立进程。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_aviation_satellite_tracking" target="bbc-mirror">防马航失联重演 卫星追踪客机达协议</a>
 </h2>
