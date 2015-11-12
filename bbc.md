@@ -51,7 +51,7 @@
 </h2>
 <p>日本首相安倍晋三在参院预算委员会上就是否派遣自卫队前往南海开展警戒监视活动的问题表示：“将在考虑各种选项的同时进行充分的研究。”</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_ana_sun_taiwan" target="bbc-mirror">特稿：台湾还有谁记得“国父”孙中山？</a>
 </h2>
