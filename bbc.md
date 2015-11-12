@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_apple_apologised_australia" target="bbc-mirror">苹果为“歧视事件”向澳大利亚学童道歉</a>
+</h2>
+<p>知名的苹果电脑为一件被当事人形容为“歧视”的事件，向6名被墨尔本苹果专卖店请出店外的学童道歉。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151112_guangdong_teacher_punished" target="bbc-mirror">广东高校教师发表“有害”言论被开除</a>
 </h2>
 <p>广东岭南师范学院教师梁新生因在网络发表多篇言论过激的文章，“有损党和国家形象，造成不良社会影响”，受到行政开除处理。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_japan_us_china_sea" target="bbc-mirror">安倍称将就向南海派自卫队问题进行研究</a>
 </h2>
 <p>日本首相安倍晋三在参院预算委员会上就是否派遣自卫队前往南海开展警戒监视活动的问题表示：“将在考虑各种选项的同时进行充分的研究。”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_ana_sun_taiwan" target="bbc-mirror">特稿：台湾还有谁记得“国父”孙中山？</a>
-</h2>
-<p>11月12日是“国父诞辰纪念日”，但是在台湾如今还有谁记得这位号称“领导革命、创建中华”的“国父孙中山”？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
