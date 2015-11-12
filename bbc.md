@@ -75,7 +75,7 @@
 </h2>
 <p>独立中文笔会会长贝岭对BBC中文网表示，虽然他不能确定日前突然“人间蒸发”的香港出版人桂民海目前是否身在中国，但事件背后肯定是“神秘的国家力量”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_skorea_sewol_captain_lijunxi" target="bbc-mirror">世越号船难三审定谳船长维持无期徒刑判决</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>据信这位神秘买家就是香港富商刘銮雄。苏富比拍卖行说，拍卖竞争十分激烈。 两位买家通过电话争相抢购。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151112_press_review" target="bbc-mirror">英媒：“消费主义是中国的新‘主义’”</a>
 </h2>
