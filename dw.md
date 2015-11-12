@@ -310,7 +310,7 @@
 奥巴马过去三年曾两次访问缅甸。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4Kc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人权组织:中国普遍存在酷刑  嫌犯律师都遭殃</a>
 </h2>
