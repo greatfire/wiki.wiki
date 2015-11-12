@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_anastasia_lin_china_visa" target="bbc-mirror">世界小姐候选人称因批评中国而参赛受阻</a>
+</h2>
+<p>曾在美国国会评论中国人权状况的华裔加拿大世界小姐冠军林耶凡表示，她至今未获得邀请函参加12月在三亚举行的世姐决赛。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151112_taiwan_china_usa_eric-chu" target="bbc-mirror">朱立伦：将向美国传递务实可行两岸政策</a>
 </h2>
 <p>正在美国访问的国民党主席、2016年台湾大选候选人朱立伦周三（11月11日）从洛杉矶转抵华盛顿，继续美国行程第二站。他表示这次访美，会向美方传递国民党“务实可行”的两岸政策。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_suu_kyi_seeks_talks" target="bbc-mirror">缅甸大选：昂山素季寻求与军方会谈</a>
 </h2>
 <p>缅甸反对党领导人昂山素季要求下个星期与军方支持的领导人举行会谈，讨论民族和解问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_suu_kyi_seeks_talks" target="bbc-mirror">缅甸总统吴登盛祝贺反对党领袖昂山素季</a>
-</h2>
-<p>吴登盛还在自己的脸书上说，他的政府将会接受大选的结果，并移交权力。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
