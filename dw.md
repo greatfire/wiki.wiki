@@ -286,7 +286,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4YG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">普京下令调查兴奋剂指控  俄选手前途难卜</a>
 </h2>
@@ -748,7 +748,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4K4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">应对难民潮  瑞典恢复边检</a>
 </h2>
