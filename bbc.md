@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/11/151112_maternal_mortality" target="bbc-mirror">全球孕妇死亡率自90年代以来减少一半</a>
+</h2>
+<p>联合国和世界银行说，妇女因怀孕和生孩子而导致死亡的人数自90年代以来已经减少一半。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151112_pelosi_tibet_china" target="bbc-mirror">包括佩罗西在内的美国会代表团访问西藏</a>
+</h2>
+<p>中国允许美国一个高级的国会代表团访问西藏，代表团中有长期以来一直批评中国的人权纪录的众议院民主党领袖佩洛西。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_apple_apologised_australia" target="bbc-mirror">苹果为“歧视事件”向澳大利亚学童道歉</a>
 </h2>
 <p>知名的苹果电脑为一件被当事人形容为“歧视”的事件，向6名被墨尔本苹果专卖店请出店外的学童道歉。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151111_uk_chinese_business_meeting" target="bbc-mirror">华人经济峰会登场 中国经济成为焦点</a>
 </h2>
 <p>第七届世界华人经济峰会在伦敦举行，与会嘉宾均不约而同地集中讨论中国经济的走势以及对全球经济的影响。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151111_china_singles_day_shopping" target="bbc-mirror">中国“光棍节”网上购物创下新纪录</a>
-</h2>
-<p>“光棍节”网上购物是全世界最大的网上购物活动，其交易额已经超过了美国感恩节购物季星期四至星期一5天网络交易额的总合。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_japan_us_china_sea" target="bbc-mirror">安倍称将就向南海派自卫队问题进行研究</a>
-</h2>
-<p>日本首相安倍晋三在参院预算委员会上就是否派遣自卫队前往南海开展警戒监视活动的问题表示：“将在考虑各种选项的同时进行充分的研究。”</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
