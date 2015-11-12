@@ -57,13 +57,13 @@
 </h2>
 <p>世界反兴奋剂机构（WADA）的调查委员会揭露田径运动员可能存在“系统性”禁药问题后，俄罗斯总统首次就相关事件发表言论。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_spain_catalonia_independence_bid" target="bbc-mirror">加泰罗尼亚誓言将继续推进独立进程</a>
 </h2>
 <p>尽管西班牙宪法法院宣布暂停执行由独立派政党提出的独立路线图决议，但西班牙东北部自治区加泰罗尼亚独立派领导人誓言将继续推动独立进程。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151111_aviation_satellite_tracking" target="bbc-mirror">防马航失联重演 卫星追踪客机达协议</a>
 </h2>
