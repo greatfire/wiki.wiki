@@ -17,17 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_myanmar_elections_obama" target="bbc-mirror">奥巴马祝贺缅甸全国民主联盟大选成果</a>
+</h2>
+<p>尽管缅甸大选的正式结果还没有公布，美国总统奥巴马已经打电话给缅甸全国民主联盟领袖昂山素季表示祝贺。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_us_china_sea_b52" target="bbc-mirror">英媒：美军B52轰炸机飞越南海人工岛礁</a>
 </h2>
 <p>美国五角大楼表示，美军一架B-52战略轰炸机飞越中国在南海的人造岛礁，中方地面控制人员试图与飞机联络，但轰炸机继续执行任务，没有受到阻碍。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_us_china_sea_b52" target="bbc-mirror">美军B52轰炸机飞越南海人工岛礁</a>
 </h2>
 <p>美国五角大楼证实，美军一架B-52战略轰炸机飞越中国在南海的人造岛礁，中方地面控制人员试图与飞机联络，但轰炸机继续执行任务，没有受到阻碍。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_sweden_border_control" target="bbc-mirror">面对移民潮 瑞典采取临时边境控制措施</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_japan_birthrate_pregnancy_discrimination" target="bbc-mirror">特写：日本“怀孕歧视”现状与低出生率关系</a>
 </h2>
 <p>日本政府为了执行首相安倍晋三提倡的妇女发挥工作能力的政策，准备修订现行的《男女雇佣机会均等法》。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_anastasia_lin_china_visa" target="bbc-mirror">世界小姐候选人称因批评中国而参赛受阻</a>
-</h2>
-<p>曾在美国国会评论中国人权状况的华裔加拿大世界小姐冠军林耶凡表示，她至今未获得邀请函参加12月在三亚举行的世姐决赛。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
