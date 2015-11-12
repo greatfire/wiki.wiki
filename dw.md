@@ -138,7 +138,7 @@ $('.share_whatsapp').show();
 </div> 
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4bE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">透明国际：G20未兑现反腐承诺</a>
 </h2>
@@ -179,7 +179,7 @@ $('.share_whatsapp').show();
 土耳其表示，打击公共和私有领域的腐败及逃税问题将是G20峰会的日程之一。不过，该峰会的主题是叙利亚冲突和移民危机。峰会将于11月15-16日在地中海度假胜地安塔利亚举行。</p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4bD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟基金资助非洲减少难民</a>
 </h2>
@@ -214,7 +214,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4YG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">普京下令调查兴奋剂指控  俄选手前途难卜</a>
 </h2>
@@ -245,7 +245,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4Zw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：中国酷刑，世界的痛</a>
 </h2>
