@@ -93,7 +93,7 @@
 </h2>
 <p>渴望财源广进的心情无可厚非，崇拜马云打造了“双十一”也无可厚非，但将这种期冀与崇拜上升到跪拜，即是文明的倒退，也颠覆了商业伦理。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_jihad_john_drone_attack" target="bbc-mirror">美军空袭打击伊斯兰国的“圣战者约翰”</a>
 </h2>
@@ -105,13 +105,13 @@
 </h2>
 <p>英媒13日关注的中国话题：美B52飞越南海；香港大亨17亿港元拍下绝世巨钻。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151113_fooc_greenland_winter" target="bbc-mirror">记者来鸿：冷艳之都的冬天</a>
 </h2>
 <p>格陵兰岛的冬天，长夜漫漫、冰雪茫茫，但景色曼妙脱俗，当地人坚韧刚毅。惊鸿一瞥，领略造物之奇，感悟心灵震撼。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151113_britain_focus_dda" target="bbc-mirror">漫话英伦：残疾人挺身抗争改变了什么？</a>
 </h2>
