@@ -334,7 +334,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5F8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国经济增速放缓 消费热情空前</a>
 </h2>
@@ -474,7 +474,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H56g?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟将与土耳其举行难民问题峰会</a>
 </h2>
