@@ -176,7 +176,7 @@ rechts
 [摘编自其他媒体的内容，不代表德国之声的立场或观点]</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4du?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国之声学院５０年</a>
 </h2>
@@ -491,7 +491,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4Xw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">西班牙宪法法院裁定中止加泰罗尼亚独立进程</a>
 </h2>
@@ -510,7 +510,7 @@ $('.share_whatsapp').show();
 加泰罗尼亚人口数量为750万，创造的经济产值占西班牙全国的20%。今年12月20日，这里将选举新议会。独立问题将贯穿于议会选举。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4SU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿里巴巴和"双十一"：网店很火  股价难红</a>
 </h2>
