@@ -17,6 +17,35 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H5NG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国联邦议院通过反兴奋剂法</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）经过体育界和政界人士长时间的激烈辩论，德国联邦议院终于以多数通过反兴奋剂法。一旦联邦参议院表决通过，该法便可以从2016年奥林匹克年伊始开始生效。根据联盟党和社民党执政联盟通过的这项法律，运动员自行
+<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E7%94%B0%E8%81%94%E6%96%B0%E4%B8%BB%E5%B8%AD%E5%B8%8C%E6%9C%9B%E6%9C%8D%E8%8D%AF-%E8%BF%90%E5%8A%A8%E5%91%98%E7%BB%88%E8%BA%AB%E7%A6%81%E8%B5%9B/a-18667127">服用兴奋剂</a>
+和拥有相应物质也在违禁之列。</p>
+<p>
+德国司法部长马斯（Heiko Maas ）说，该法规是对"欺骗行径的宣战。"它将使体育变得"更干净、更安全和更诚实。"违规者将受到多达3年监禁的制裁。在情节尤其严重的情况下，幕后指使者甚至会被判处高达10年的有期徒刑。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18848574/18628151" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18628151_401,00.jpg" alt="Bundesjustizminister Heiko Maas" title="德国司法部长Heiko Maas"></a>
+<p>德国司法部长Heiko Maas</p>
+</div> <p>
+<b>"并非所有成绩优秀的运动员都作假"</b></p>
+<p>
+德国绿党的代表明确表示，对体育欺骗行为负有责任的应该是体育协会而不是检察院。绿党体育政策发言人穆特鲁（Özcan Mutlu）表示："动用刑法应该是最后的手段。"绿党议会党团对反兴奋剂法投了反对票，左翼党议会党团弃权。表决时法律顺利通过。</p>
+<p>
+主管体育事务的联邦内政部长德迈齐埃（Thomas de Maizière）认为
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%B8%A5%E5%8E%89%E7%9A%84%E5%8F%8D%E5%85%B4%E5%A5%8B%E5%89%82%E6%B3%95%E5%8D%B3%E5%B0%86%E5%87%BA%E5%8F%B0/a-18345823">反兴奋剂法</a>
+的通过是在反对体育欺骗斗争中迈出的重要一步。他说，"该法律应该起到威慑作用，并有助于揭露使用兴奋剂的刑事犯罪行径。"</p>
+
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H5Lm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“纳粹奶奶”因否认大屠杀被判十个月监禁</a>
 </h2>
 <p>
@@ -68,7 +97,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5F8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国经济增速放缓 消费热情空前</a>
 </h2>
@@ -790,37 +819,6 @@ $('.share_whatsapp').show();
 根据《都柏林协议》，难民只能在首先进入的欧盟国家提交庇护申请。德国内政部长长德迈齐埃（Thomas de Maizière）表示，由于进入德国的难民数量激增，今年8月，德国对来自叙利亚的难民暂时不再使用这一规定，但已于10月恢复实施。内政部还强调，这并不意味着许多大批难民会被遣送出境。</p>
 <p>
 上周，德迈齐埃还曾宣布，叙利亚难民将无权申请家庭团聚，而且在德国居留的时间受到限制。但话音未落，内政部又传出消息：由于尚未在执政联盟内部就此取得一致意见，这一决定暂不实施。在野党、教会和非政府组织则对上述意图收紧避难法规的举措提出批评。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H4YG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">普京下令调查兴奋剂指控  俄选手前途难卜</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）与俄罗斯体育界高级官员会面后，俄罗斯总统普京周三（11月11日）表示："我们有必要展开内部调查，而且，我想要强调的是，要与国际反兴奋剂体系进行最公开的专业合作。"他还补充说："我促请体育部长以及体育界同僚对此问题给予最大的重视。"</p>
-<p>
-本周早些时候，俄罗斯前国家兴奋剂测试实验室负责人罗德其科夫（Grigory Rodchenkov）被指有渎职行为，曾故意损坏了逾1400个检测结果为阳性的样品，并对运动员勒索敲诈。</p>
-<p>
-罗德其科夫本人在周二（11月10日）辞职。同一天，世界反兴奋剂机构（WADA）宣布，
-<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E7%94%B0%E5%BE%84%E8%BF%90%E5%8A%A8%E5%91%98%E9%9D%A2%E4%B8%B4%E5%85%A8%E7%90%83%E7%A6%81%E8%B5%9B%E5%8F%AF%E8%83%BD/a-18837544">暂停莫斯科反兴奋剂中心的注册资格</a>
-。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18845412/18836874" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18836874_404,00.jpg" alt="WADA PK zum Russland Ausschluss " title="WADA本周公布了俄罗斯田径界禁药使用情况调查报告"></a>
-<p>WADA本周公布了俄罗斯田径界禁药使用情况调查报告</p>
-</div> <p>
-俄选手或遭禁赛</p>
-<p>
-国际田联（IAAF）将会在本周五举行会议，决定是否禁止俄罗斯田径选手参加2016年里约热内卢奥运会。普京在会议之前做出了这番声明。</p>
-<p>
-国际奥委会（IOC）主席托马斯·巴赫（Thomas Bach）表示："国际田联已经通知我们，他们将采取必要的措施。"</p>
-<p>
-普京周三还表示，无论如何，不能因为个人的行为而惩罚俄罗斯，他说："违反反兴奋剂规定的个人应承担责任。……不仅俄罗斯存在这个问题，但如果我们的外国同事提出疑问，我们必须做出回答。"</p>
 
 </p>
 <p>
