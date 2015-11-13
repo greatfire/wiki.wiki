@@ -27,7 +27,7 @@
 </h2>
 <p>美国国家安全顾问苏珊·赖斯（Susan Rice）表示，奥巴马下周出席东亚和东盟的会议，预计不会达成任何实质性协议。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_beirut_bomb_attack" target="bbc-mirror">黎巴嫩贝鲁特自杀式攻击37死逾百伤</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>曾任英国最后一任港督的彭定康发表评论文章，论及香港一国两制及两岸体制差异的文章中，他将台湾的国家地位称为处于＂灵博狱＂。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151112_world_business_corruption" target="bbc-mirror">透明国际：英反洗钱作为多 美中表现差</a>
 </h2>
