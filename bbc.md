@@ -57,7 +57,7 @@
 </h2>
 <p>爆炸发生在贝鲁特南郊什叶派伊斯兰组织真主党控制的一个区域，3名攻击者已经在爆炸中身亡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_myanmar_elections_obama" target="bbc-mirror">奥巴马祝贺缅甸全国民主联盟大选成果</a>
 </h2>
