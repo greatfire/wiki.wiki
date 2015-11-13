@@ -122,7 +122,7 @@
 </h2>
 <p>西班牙经济增速升至3%，自2014年起新增超过100万个工作岗位，但经济复苏前景并不乐观。大部分新增岗位只是兼职性质，薪水较低。(翻译：Desheng Liu)                Samuel Aranda for The New York Times                50岁的安海尔和妻子在西班牙萨拉戈萨的家中。他失去了室内设计师的工作，也一直没有找到新工作。二人只好依赖食物救济站，但是担心被取消资格。                                    Samuel Aranda for The New York Times            ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151112/c12dalailama/" target="nyt-mirror">中共在西藏“整风”，查处党内达赖喇嘛追随者</a>
 </h2>
