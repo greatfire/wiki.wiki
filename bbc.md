@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_jihad_john_drone_attack" target="bbc-mirror">美军空袭打击伊斯兰国的“圣战者约翰”</a>
+</h2>
+<p>五角大楼透露，美军针对伊斯兰国的武装分子“圣战者约翰”发动了空袭。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_russia_kazan_18_school" target="bbc-mirror">走进俄国：喀山中小学的汉语热</a>
 </h2>
 <p>BBC中文网记者子川到访俄罗斯鞑靼斯坦共和国首府喀山，观摩一所中小学的汉语课。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>克里姆林宫表示，俄罗斯研发远程核武鱼雷系统——“斯塔图斯-6”的绝密计划不应当出现在俄罗斯电视新闻画面中。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_obama_asia_visit_territorial_dispute" target="bbc-mirror">美国安全顾问：南海是奥巴马访亚中心议题</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>爆炸发生在贝鲁特南郊什叶派伊斯兰组织真主党控制的一个区域，3名攻击者已经在爆炸中身亡。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_myanmar_elections_obama" target="bbc-mirror">奥巴马祝贺缅甸全国民主联盟大选成果</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/11/151112_maternal_mortality" target="bbc-mirror">全球孕妇死亡率自90年代以来减少一半</a>
 </h2>
 <p>联合国和世界银行说，妇女因怀孕和生孩子而导致死亡的人数自90年代以来已经减少一半。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151112_pelosi_tibet_china" target="bbc-mirror">包括佩罗西在内的美国会代表团访问西藏</a>
-</h2>
-<p>中国允许美国一个高级的国会代表团访问西藏，代表团中有长期以来一直批评中国的人权纪录的众议院民主党领袖佩洛西。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
