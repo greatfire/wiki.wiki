@@ -27,7 +27,7 @@
 </h2>
 <p>尽管缅甸大选的正式结果还没有公布，美国总统奥巴马已经打电话给缅甸全国民主联盟领袖昂山素季表示祝贺。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_us_china_sea_b52" target="bbc-mirror">英媒：美军B52轰炸机飞越南海人工岛礁</a>
 </h2>
