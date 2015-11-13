@@ -27,7 +27,7 @@
 </h2>
 <p>格陵兰岛的冬天，长夜漫漫、冰雪茫茫，但景色曼妙脱俗，当地人坚韧刚毅。惊鸿一瞥，领略造物之奇，感悟心灵震撼。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_russia_kazan_18_school" target="bbc-mirror">走进俄国：喀山中小学的汉语热</a>
 </h2>
