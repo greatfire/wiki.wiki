@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_russia_doping" target="bbc-mirror">俄国称将就反兴奋剂同国际田联全面合作</a>
+</h2>
+<p>俄罗斯体育部长穆特科说，俄罗斯愿意完全按照国际田径联合会的指示行事，但是对俄罗斯田径运动员采取集体处罚的措施将是“可笑的”。</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_tw_us_visit_richard_bush" target="bbc-mirror">卜睿哲:蔡英文两岸政策有疑问</a>
+</h2>
+<p>国民党主席、台湾总统候选人朱立伦在华盛顿与美国专家会谈后，主持会谈的前美国在台协会理事主席卜睿哲向媒体报告了会谈情况。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_is_militant_strike_success" target="bbc-mirror">美国确信对“圣战者约翰”空袭获得成功</a>
 </h2>
 <p>美国国防部发言人说，美国“有理由确信”，伊斯兰国（IS）武装分子“圣战者约翰”已经在美军针对他发动的无人机空袭中死亡。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>中共纪律检查机关宣布，中国证券监督管理委员会副主席姚刚涉嫌“严重违纪”，目前正接受调查。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_tw_xi-ma_meeting_no_secret" target="bbc-mirror">马英九称习马会＂绝无黑箱＂</a>
 </h2>
@@ -105,7 +117,7 @@
 </h2>
 <p>整整20年前的11月，英国议会通过了一项立法，对残疾人的歧视成为非法行为。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_russia_kazan_18_school" target="bbc-mirror">走进俄国：喀山中小学的汉语热</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_gm_china_automobile_imports" target="bbc-mirror">通用汽车公司计划在美销售中国产汽车</a>
 </h2>
 <p>据《华尔街日报》报道，通用汽车（GM）计划从明年初起在美国销售中国制造的汽车，这是国际大型汽车公司首次进口中国汽车。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_russia_nuclear_torpedo_tv_leak" target="bbc-mirror">俄罗斯电视台画面“泄露”绝密核武鱼雷</a>
-</h2>
-<p>克里姆林宫表示，俄罗斯研发远程核武鱼雷系统——“斯塔图斯-6”的绝密计划不应当出现在俄罗斯电视新闻画面中。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_obama_asia_visit_territorial_dispute" target="bbc-mirror">美国安全顾问：南海是奥巴马访亚中心议题</a>
-</h2>
-<p>美国国家安全顾问苏珊·赖斯（Susan Rice）表示，奥巴马下周出席东亚和东盟的会议，预计不会达成任何实质性协议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
