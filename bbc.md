@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_burma_eletion_explainer" target="bbc-mirror">缅甸2015年大选：谁将出任总统</a>
+</h2>
+<p>到目前为止，民盟已经赢得了它所需要的三分之二的选票，来控制上下议院，并选出下届总统。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151113_vid_new_rmb_100" target="bbc-mirror">视频：中国推出新百元人民币</a>
 </h2>
 <p>我们为大家介绍一下中国2015年版第五套百元纸币的主要防伪特征。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_sweden_border_control" target="bbc-mirror">面对移民潮 瑞典采取临时边境控制措施</a>
 </h2>
 <p>瑞典有关当局表示，瑞典的临时边境控制已经在当地时间星期四（11月12日）中午开始生效，初步决定持续10天。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/11/151112_tw_letter_limbo_us" target="bbc-mirror">台湾来鸿：台湾的灵博狱</a>
-</h2>
-<p>曾任英国最后一任港督的彭定康发表评论文章，论及香港一国两制及两岸体制差异的文章中，他将台湾的国家地位称为处于＂灵博狱＂。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
