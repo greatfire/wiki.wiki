@@ -28,7 +28,7 @@
 社民党籍的施密特从1974至1983年担任联邦德国政府总理。本周二，他以９６岁高龄在家乡汉堡去世。数天来，德国和欧洲高层政界人士纷纷表达对他的悼念之意，称他是欧洲战后历史上最有影响的人物之一。</p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4xe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸揭开历史新页</a>
 </h2>
@@ -77,7 +77,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4yJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美B52轰炸机飞越南海 奥巴马访亚聚焦领土争端</a>
 </h2>
