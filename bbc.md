@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_gm_china_automobile_imports" target="bbc-mirror">通用汽车公司计划在美销售中国产汽车</a>
+</h2>
+<p>据《华尔街日报》报道，通用汽车（GM）计划从明年初起在美国销售中国制造的汽车，这是国际大型汽车公司首次进口中国汽车。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_russia_nuclear_torpedo_tv_leak" target="bbc-mirror">俄罗斯电视台画面“泄露”绝密核武鱼雷</a>
 </h2>
 <p>克里姆林宫表示，俄罗斯研发远程核武鱼雷系统——“斯塔图斯-6”的绝密计划不应当出现在俄罗斯电视新闻画面中。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151112_guangdong_teacher_punished" target="bbc-mirror">广东高校教师发表“有害”言论被开除</a>
 </h2>
 <p>广东岭南师范学院教师梁新生因在网络发表多篇言论过激的文章，“有损党和国家形象，造成不良社会影响”，受到行政开除处理。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151112_vid_blue_diamond" target="bbc-mirror">视频：香港富商天价拍下稀有蓝钻石</a>
-</h2>
-<p>据信这位神秘买家就是香港富商刘銮雄。苏富比拍卖行说，拍卖竞争十分激烈。 两位买家通过电话争相抢购。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
