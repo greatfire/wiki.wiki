@@ -21,13 +21,13 @@
 </h2>
 <p>法国巴黎市中心一家酒吧发生枪击事件，造成人员伤亡。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_paris_shooting" target="bbc-mirror">法国巴黎市中心发生枪击事件 造成伤亡</a>
 </h2>
 <p>此外，位于巴黎北部的法兰西体育场附近的一座酒吧发生爆炸，目前还不清楚这两起事件是不是有牵连。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_russia_doping" target="bbc-mirror">俄国称将就反兴奋剂同国际田联全面合作</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美国国防部发言人说，美国“有理由确信”，伊斯兰国（IS）武装分子“圣战者约翰”已经在美军针对他发动的无人机空袭中死亡。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_kmt_usa_visit" target="bbc-mirror">朱立伦:台湾需要与中国大陆继续和解</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>俄罗斯鞑靼斯坦共和国首府喀山第18学校学生谈学中文的感受。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151113_coc_china_jack-ma" target="bbc-mirror">大家谈中国：排队跪拜马云是一种怎样的病态</a>
 </h2>
