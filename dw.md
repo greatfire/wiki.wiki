@@ -17,6 +17,19 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H51d?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">施密特国葬日期确定</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国联邦政府内政部在柏林宣布，联邦总统高克已确定于11月23日为已故前总理赫尔穆特·施密特举行国葬。内政部暂未提供葬礼安排的具体细节。</p>
+<p>
+《世界报》网上版报道说，追悼仪式计划在汉堡的圣米夏埃利斯教堂（St. Michaelis）举行。该报援引市府未透露姓名人士报道，此外，还将遵照施密特本人遗愿，在汉堡市府大楼为特邀客人举行招待会。</p>
+<p>
+社民党籍的施密特从1974至1983年担任联邦德国政府总理。本周二，他以９６岁高龄在家乡汉堡去世。数天来，德国和欧洲高层政界人士纷纷表达对他的悼念之意，称他是欧洲战后历史上最有影响的人物之一。</p>
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H4xe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸揭开历史新页</a>
 </h2>
 <p>
@@ -839,86 +852,6 @@ $('.share_whatsapp').show();
 <b>"德国应证明自己的可靠性"</b></p>
 <p>
 德国国防部长冯·德莱恩昨晚在庆祝联邦国防军建立60年庆祝仪式上强调，有关阿富汗使命，德国必须证明自己的可靠性。她指出，数天后，来自２０个国家的代表将聚集柏林，磋商在阿富汗的下一步共同行动。这位基民盟籍人士指出，数十年来，德国在伙伴国的安全保护承诺下得以不断建设，现在，伙伴们期待着德方作出反馈，希望德国在紧急情况下能动用自己的全部能力，与它们站在一起，并也为此提前作出部署。不过，冯·德莱恩在讲话中未提及阿富汗新使命。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H4ND?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朱立伦访美  意外成为马习会信使</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）国民党主席暨总统参选人朱立伦11月10日展开其7天6夜的美国行。双方原本将就两岸政策、台美关系、东亚安全和区域经济等议题，交换意见。但因为刚刚举行过"马习会"，专家认为，"马习会"也将成为重要议题。</p>
-<p>
-<b>拜见官员智库</b></p>
-<p>
-朱立伦目前来到美国首府华盛顿，预计停留两日，将访问白宫、国务院、国防部及美国贸易代表署。据称，朱立伦将会见到等同于民进党总统参选人蔡英文6月份访美时相同层级的美国行政官员。朱立伦多次强调，"该见的都会见到"。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%B1%E7%AB%8B%E4%BC%A6%E5%B0%86%E8%B5%B4%E7%BE%8E-%E5%B7%A9%E5%9B%BA%E5%9B%BD%E6%B0%91%E5%85%9A%E5%92%8C%E7%BE%8E%E5%9B%BD%E5%85%B3%E7%B3%BB/a-18799844" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朱立伦将赴美 巩固国民党和美国关系</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>距台湾大选投票日不到90天，国民党总统参选人朱立伦仍决定11月中以前赴美，学者专家剖析朱立伦赴美的必要性和可能传达的讯息。 (22.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9B%BD%E6%B0%91%E5%85%9A%E6%9C%80%E5%90%8E%E5%85%B3%E5%A4%B4%E6%8D%A2%E6%9F%B1%E6%9C%B1%E7%AB%8B%E4%BC%A6%E8%BF%8E%E6%88%98%E8%94%A1%E8%8B%B1%E6%96%87/a-18788531" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国民党最后关头"换柱"，朱立伦迎战蔡英文</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾执政的国民党周六做出决定，废止提名洪秀柱参选台湾总统，同时征召党主席朱立伦迎战目前气势高昂的民进党总统侯选人蔡英文。 (17.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AD%A6%E8%80%85%E8%94%A1%E8%8B%B1%E6%96%87%E8%AE%BF%E7%BE%8E%E9%9D%A2%E8%AF%95%E5%BA%94%E8%BF%87%E5%85%B3/a-18497265" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">学者：蔡英文访美“面试”应过关</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>蔡英文此刻正在美国访问、公开演讲、投书媒体、会晤包括美国副国务卿在内的美国官员、智库学者，蓝、绿学者均认为蔡此行成功。 (05.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-在华府停留期间，朱立伦将参加布鲁金斯研究院（Brookings Institution）的闭门研讨会，之后，接受"华盛顿邮报"专访。在纽约停留期间，还会接受"美国之音"专访。此外，在每一个城市都安排和侨胞晚宴，争取侨胞的支持。</p>
-<p>
-<b>深化台美关系</b></p>
-<p>
-传统上，台湾总统候选人选前都会访问美国，向美国政府和智库说明其政治理念和政策主轴，以争取美方的支持。今年6月，民进党主席暨总统参选人蔡英文赴美时，甚至被外界称为是赴美"面试"。金门大学国际暨大陆事务学系助理教授邱垂正在接受德国之声采访时称："基于长期台美互动的关系，台湾未来的总统必须经常对其大陆政策或是台美政策和美国沟通，所以最好是美国熟悉的面孔。"向美方说明自己的立场和看法，是朱立伦此行的主要目的。</p>
-<p>
-另外，美国因素始终是两岸关系的重要变数；台、美如紧密合作，台湾在面对大陆时会比较要信心；特别是在军事支持及国际空间的拓展上，美国一向都是台湾最重要的支持力量。因此，邱垂正认同，朱立伦此行应加强和美国的联系，深化台美关系。</p>
-<p>
-就选战而言，邱垂正认为朱立伦至少必须取得和蔡英文6月份访美时一样的成功，获得同等的接待规格，才能巩固朱立伦在国民党内的声望，鼓舞士气。</p>
-<p>
-<b>不忘选举"出口转内销"</b></p>
-<p>
-台湾中山大学政治学研究所所长廖达琪对德国之声记者说，朱立伦一再强调会拜访那些机构，见到那些官员，明显有和蔡英文"拼场"的味道；旨在告诉台湾选民，谁和美国的关系比较密切，谁的外交能力比较强，是一种"出口转内销"的选举手法。</p>
-<p>
-邱垂正不排除朱立伦会借着美国行，发表一些选举语言，或制造一些新闻，对象却是台湾选民，然后将这些讯息回销国内，以"出口转内销"的方式，继续打选战。此行有30名记者随团采访，可见其用意。</p>
-<p>
-廖达琪称，朱立伦此次赴美首要任务毋庸置疑是深化和美国的关系；另一项重要任务则是向侨胞说明"柱下朱上"的理由，因为侨民中有不少挺洪秀柱的深蓝支持者，对国民党"换柱"极为不满，朱立伦必须大力安抚他们的情绪，争取他们的支持，并鼓励他们回台投票；另一个重大的任务则是向美国解释"马习会"的过程和结果。</p>
-<p>
-<b>"马习会信使"</b></p>
-<p>
-在朱立伦访美行程确定之后，才有了11月7日的"马习会"，因此廖达棋笑称，朱立伦意外成为"马习会信使"，衔命去向美方说明"马习会"的相关问题。据称，马英九总统在朱立伦赴美之前还特别和他通了电话。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18844727/18788548" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18788548_404,00.jpg" alt="Taiwan präsidentschaftswahl Eric Chu Tsai Ing-wen" title="2015年双十节上朱立伦同蔡英文"></a>
-<p>2015年双十节上朱立伦同蔡英文</p>
-</div> <p>
-廖达琪称，台湾社会对马习会的评价虽然看法分歧，但是国民党传统支持者大致上还是肯定马习会；因此，朱立伦是否继承马英九的"亲中路线"？国民党对南海问题的立场？是否有"马习二会"？是否邀请习近平访台？这些问题应该都是美国关注的。</p>
-<p>
-邱垂正也认为，美国一定会询问朱立伦有关"马习会"的谈判过程，因为美国似乎也被"马习会""惊讶"到。邱垂正称，马英九是台湾领导人中，在两岸关系上比较"亲北京"的第一人，其他领导人多半采取"拉拢美、日，抗衡北京"的路线。朱立伦日后是否继续马英九的路线？和美国保持那种距离？等距离？朱立伦此行都将交待清楚。</p>
 
 </p>
 <p>
