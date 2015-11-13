@@ -75,13 +75,13 @@
 </h2>
 <p>英媒13日关注的中国话题：美B52飞越南海；香港大亨17亿港元拍下绝世巨钻。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151113_fooc_greenland_winter" target="bbc-mirror">记者来鸿：冷艳之都的冬天</a>
 </h2>
 <p>格陵兰岛的冬天，长夜漫漫、冰雪茫茫，但景色曼妙脱俗，当地人坚韧刚毅。惊鸿一瞥，领略造物之奇，感悟心灵震撼。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151113_britain_focus_dda" target="bbc-mirror">漫话英伦：残疾人挺身抗争改变了什么？</a>
 </h2>
