@@ -17,6 +17,81 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H58k?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“圣战者约翰”或已身亡</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）由于他操着一口"伦敦音"，所以有人管他叫"圣战者约翰"。如今这位真名为恩瓦济的极端残忍恐怖分子可能已经死于美军无人机的一次袭击。英国媒体BBC援引一位不愿意透露姓名的军方人士报道了这一消息。报道称，美国认为，这位来自科威特的英国籍极端分子已经被击毙。</p>
+<p>
+"圣战者约翰"是逊尼派极端武装组织"伊斯兰国"（ＩＳ）最有名的人物之一。２０１４年８月，他第一次出现在显示斩首美国记者弗莱（James Foley）的视频中。这名英国人参与了多次斩首行动。在"伊斯兰国"的相关视频里，他说英语并蒙面出现。</p>
+<p>
+<b>观察机构证实一名英国人死亡</b></p>
+<p>
+美国国防部证实，曾向停留在"伊斯兰国"重镇拉卡（Al-Rakka）的恩瓦济发动无人机轰炸。但没有官方阐明恩瓦济是否已经身亡。美国防部发言人库克（Peter Cook)周五晨间表示："我们目前正在评估昨晚行动的结果"。英国政府声称，在寻找这名恐怖份子的过程中与美军进行了合作。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E6%81%90%E6%80%96%E4%B8%BB%E4%B9%89%E8%A2%AD%E5%87%BB-%E4%B8%80%E4%BA%BA%E8%A2%AB%E6%96%A9%E9%A6%96/a-18543249" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国“恐怖主义”袭击 一人被斩首</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周五上午，至少一名可疑极端伊斯兰分子在法国东部城市里昂附近一家化工厂制造袭击。一人被斩首，其头颅被悬挂在门上。另有至少两人在爆炸中受伤。以色列一名政府部长呼吁法国犹太人尽快“回家”。 (26.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E5%AE%A3%E7%A7%B0%E6%96%A9%E9%A6%96%E4%B8%80%E5%90%8D%E7%BE%8E%E5%9B%BD%E5%85%AC%E6%B0%91/a-18068176" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“伊斯兰国”宣称斩首一名美国公民</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>“伊斯兰国”宣称将美国公民彼得·卡西格斩首，并公布一则视频。 (16.11.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E5%86%8D%E6%AC%A1%E6%9D%80%E5%AE%B3%E8%A5%BF%E6%96%B9%E4%BA%BA%E8%B4%A8/a-17973372" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“伊斯兰国”再次杀害西方人质</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>恐怖组织“伊斯兰国”（IS）再次杀害一名外国人。在互联网上传播的一段视频显示，一名志愿前往叙利亚参加援助工作的英国人、两个孩子的父亲被斩首。 (04.10.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%BA%BA%E8%B4%A8%E6%98%AF%E5%90%A6%E4%B9%9F%E9%9D%A2%E4%B8%B4%E8%A2%AB%E6%96%A9%E9%A6%96%E5%8D%B1%E9%99%A9/a-17957244" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国人质是否也面临被斩首危险？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p> 一名法国人质在阿尔及利亚被杀害之后，两名在菲律宾被绑架的德国人质的安全引更令人担忧。他们面临的危险有多大？他们是否也受到斩首威胁？
+(26.09.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E4%BA%BA%E8%B4%A8%E9%81%AD%E6%96%A9%E9%A6%96-%E5%A5%A5%E6%9C%97%E5%BE%B7%E7%A7%B0%E5%86%B3%E4%B8%8D%E5%B1%88%E6%9C%8D/a-17954522" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国人质遭斩首 奥朗德称决不屈服</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>极端恐怖主义组织“伊斯兰国”及其分支继续行凶，一名法国公民在阿尔及利亚被杀害。 (25.09.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>英国首相卡梅伦（David Cameron）表示，向这位"圣战者约翰"发动空袭"是一件正确的事情"。因为他"有意杀害更多的人……所以这是一次自卫行动。"。卡梅伦声称："目前还无法知道空袭是否成功"。但有多家媒体报道称，卡梅伦表示恩瓦济很有可能在美国周四对叙利亚"伊斯兰国"武装力量发起的空袭中丧生。</p>
+<p>
+叙利亚人权观察机构证实一名"伊斯兰国"高层的英国籍领导人已经身亡。该机构宣称，在最新的一次袭击中，总共有四名ＩＳ组织的极端武装分子被打死。</p>
+<p>
+美国《华盛顿邮报》曾报道称，恩瓦济属于从英国投奔"伊斯兰国"的武装分子之一，这些人在该组织内部被称为"披头士"，与一英国知名的摇滚乐队同名。据称恩瓦济手段残忍，一名曾经的被俘人员透露，恩瓦济也在被ＩＳ捕获的战俘身上动用过"水刑 "（Waterboarding）。</p>
+<p>
+ＢＢＣ曾于今年２月报道称，恩瓦济出生于科威特，多年来一直是英国情报机关关注的对象。但最后他仍然能够前往叙利亚，加入恐怖组织。</p>
+<p>
+据《纽约时报》报道，美国如今加大了对叙利亚东部受ＩＳ控制油田的袭击力度，目的是摧毁"伊斯兰国"武装力量最重要的经济来源之一。</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H57w?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">尽管难民危机 德国仍保持预算平衡</a>
 </h2>
 <p>
@@ -176,7 +251,7 @@ rechts
 赖斯表示，美国方面的一贯立场是："必须通过和平、合法的手段解决领土争端。"她补充说："促使地区内国家之间，尤其是在诸多声称拥有主权的国家之间制定一套行为准则将会是向前迈出的积极一步……但我不期待（奥巴马的）此次访问能带来实质性的结果。"</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4yJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美军B52轰炸机飞越南海 奥巴马访亚聚焦领土争端</a>
 </h2>
@@ -830,32 +905,6 @@ $('.share_whatsapp').show();
 韩国方面向中国交通运输部上海打捞局支付了7400万美元，委托该公司打捞6800吨重的"世越号"客船。今年10月，交通运输部上海打捞局中韩企业联合体正式宣布"世越号"打捞第一阶段沉船预调查和抽油作业结束。预计明年7月船体将被打捞上岸。</p>
 <p>
 遇难者家属希望在船体打捞后可以找到失踪的9名乘客，并且最终找出客船失事的原因。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H4Rt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">研发核武鱼雷？俄电视台泄露“天机”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）两家电视频道播出的"泄密视频"拍摄于普京与军方高层在索契举行的一次会议期间。在一段画面中，一名俄罗斯军官正在查看一份机密档案。</p>
-<p>
-普京发言人佩斯科夫（Dmitry Peskov）周三对媒体承认，确实有些机密信息被拍摄下来，但这些画面目前已被删除。</p>
-<p>
-两家受到克里姆林宫控制的电视台NTV和Channel One最初没有发现这一问题，并在周二播出了这段画面。尽管原始素材已经删除，但视频截图依然出现在许多网站上。</p>
-<p>
-<b>"</b><b>Status-6</b><b>"核武鱼雷</b></p>
-<p>
-这份机密档案在画面上显现长达数秒，核武鱼雷的草图和信息清晰可见。据信，这一新式武器由圣彼得堡的鲁宾公司（Rubin）研发。该公司是一家核潜艇制造商。</p>
-<p>
-档案文字显示，研发中的"Status-6"鱼雷武器系统的潜在打击目标是"具有经济重要性的敌对沿海设施"，并能够形成"放射核污染严重的区域，使得这些区域在长时间内无法进行军事或经济活动。</p>
-<p>
-目前外界仍不清楚，这份绝密文件的画面为何会在电视上播出。一般而言，俄罗斯媒体报道都会受到较为严格的审查。</p>
-<p>
-普京发言人佩斯科夫表示，今后俄罗斯政府"毫无疑问会采取预防措施，以避免类似事件再次发生。"</p>
-<p>
-本周二，普京曾发出警告称，俄罗斯将专注于研发能够突破美国"反导弹盾牌"的新型核导弹。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>

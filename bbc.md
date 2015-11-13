@@ -81,7 +81,7 @@
 </h2>
 <p>据《华尔街日报》报道，通用汽车（GM）计划从明年初起在美国销售中国制造的汽车，这是国际大型汽车公司首次进口中国汽车。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_russia_nuclear_torpedo_tv_leak" target="bbc-mirror">俄罗斯电视台画面“泄露”绝密核武鱼雷</a>
 </h2>
