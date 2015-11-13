@@ -21,13 +21,13 @@
 </h2>
 <p>法国巴黎市中心一家酒吧发生枪击事件，造成人员伤亡。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_paris_shooting" target="bbc-mirror">法国巴黎市中心发生枪击事件 造成伤亡</a>
 </h2>
 <p>此外，位于巴黎北部的法兰西体育场附近的一座酒吧发生爆炸，目前还不清楚这两起事件是不是有牵连。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_russia_doping" target="bbc-mirror">俄国称将就反兴奋剂同国际田联全面合作</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>渴望财源广进的心情无可厚非，崇拜马云打造了“双十一”也无可厚非，但将这种期冀与崇拜上升到跪拜，即是文明的倒退，也颠覆了商业伦理。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_jihad_john_drone_attack" target="bbc-mirror">美军空袭打击伊斯兰国的“圣战者约翰”</a>
 </h2>
