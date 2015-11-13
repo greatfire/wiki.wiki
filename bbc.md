@@ -69,7 +69,7 @@
 </h2>
 <p>瑞典有关当局表示，瑞典的临时边境控制已经在当地时间星期四（11月12日）中午开始生效，初步决定持续10天。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/11/151112_tw_letter_limbo_us" target="bbc-mirror">台湾来鸿：台湾的灵博狱</a>
 </h2>
