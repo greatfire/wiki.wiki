@@ -33,7 +33,7 @@
 </h2>
 <p>德国警方说，他们在德国与捷克边境附近的一个小镇（Wallenfels）发现了七名婴儿的尸体。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151113_vid_stately_house" target="bbc-mirror">视频：香港公司收购的英国巨宅</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>俄罗斯鞑靼斯坦共和国首府喀山第18学校学生谈学中文的感受。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151113_coc_china_jack-ma" target="bbc-mirror">大家谈中国：排队跪拜马云是一种怎样的病态</a>
 </h2>
