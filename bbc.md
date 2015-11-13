@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_russia_nuclear_torpedo_tv_leak" target="bbc-mirror">俄罗斯电视台画面“泄露”绝密核武鱼雷</a>
+</h2>
+<p>克里姆林宫表示，俄罗斯研发远程核武鱼雷系统——“斯塔图斯-6”的绝密计划不应当出现在俄罗斯电视新闻画面中。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_obama_asia_visit_territorial_dispute" target="bbc-mirror">美国安全顾问：南海是奥巴马访亚中心议题</a>
 </h2>
 <p>美国国家安全顾问苏珊·赖斯（Susan Rice）表示，奥巴马下周出席东亚和东盟的会议，预计不会达成任何实质性协议。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151112_vid_blue_diamond" target="bbc-mirror">视频：香港富商天价拍下稀有蓝钻石</a>
 </h2>
 <p>据信这位神秘买家就是香港富商刘銮雄。苏富比拍卖行说，拍卖竞争十分激烈。 两位买家通过电话争相抢购。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151112_press_review" target="bbc-mirror">英媒：“消费主义是中国的新‘主义’”</a>
-</h2>
-<p>中国最主要的电子商贸平台阿里巴巴一天之内获得超过70亿英镑的销售额，打破了去年创下的世界纪录。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
