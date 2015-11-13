@@ -38,7 +38,7 @@
 </h2>
 <p>全美成年人吸烟的比例逐年降低，但收入和受教育程度与吸烟率密切相关。约三分之一的低收入者吸烟，在高收入人群，这个比例仅13%。（欢迎读者试译本文。）摘要：全美成人吸烟率逐年降低，但收入和受教育程度与吸烟率呈现出紧密相关的关系。低收入者中约三分之一吸烟，在高收入人群中，这个比例仅为13%。受教育程度较低的美国人有43%吸烟，有大学学历的美国人中，仅有5%。WASHINGTON — Smoking, the leading cause of preventable death in the United States, continued to decline last year, federal ...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151113/c13first-draft-hillary/" target="nyt-mirror">希拉里民主党初选支持率遥遥领先</a>
 </h2>
@@ -104,7 +104,7 @@
 </h2>
 <p>中国今年又有155座火电厂被批准建设，预计未来很多厂面临产能过剩。中国宣称扭转经济增长模式和投资清洁能源，大批火电厂的上马与这个承诺背道而驰。                Gilles Sabrie for The New York Times                朔州一座发电厂附近的农民。批评者称，获准建立的大多数或全部155座发电厂都是不必要的。                河北东仙坡——就在北京西南的边界之外，一个新的燃煤发电及供热厂正在河北省的村庄东仙坡施工兴建。水泥搅拌车在施工地点开动，起重机下方是一片金属网架。这座电厂完工后，将由北京市政府下属的一家公司经营，预计装机...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20151112/c12australia-reader/" target="nyt-mirror">澳大利亚新减排目标被批力度不够</a>
 </h2>
