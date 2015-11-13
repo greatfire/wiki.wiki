@@ -69,13 +69,13 @@
 </h2>
 <p>中国前律师唐吉田谈警察滥用刑讯逼供。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151112_modi_uk_visit" target="bbc-mirror">莫迪访问英国为双方带来“历史性机会”</a>
 </h2>
 <p>英国首相卡梅伦说，印度总理纳伦德拉·莫迪访问英国为英国和印度创造了“一个历史性机会”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151112_hongkong_publisher_missing" target="bbc-mirror">贝岭：香港出版人失踪背后是“神秘力量”</a>
 </h2>
