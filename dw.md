@@ -174,7 +174,7 @@
 据《纽约时报》报道，美国如今加大了对叙利亚东部受ＩＳ控制油田的袭击力度，目的是摧毁"伊斯兰国"武装力量最重要的经济来源之一。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H57w?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">尽管难民危机 德国仍保持预算平衡</a>
 </h2>
@@ -421,7 +421,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4xe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸最大在野党获新议会绝对多数</a>
 </h2>
@@ -433,7 +433,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4vG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">黎巴嫩爆炸事件造成数十人丧生</a>
 </h2>

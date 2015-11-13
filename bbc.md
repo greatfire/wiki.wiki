@@ -45,13 +45,13 @@
 </h2>
 <p>台湾总统马英九召开记者会说，他与中国国家主席习近平在新加坡的会面，绝无黑箱且得到了台湾人民与国际上的支持。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_burma_eletion_explainer" target="bbc-mirror">缅甸2015年大选：谁将出任总统</a>
 </h2>
 <p>到目前为止，民盟已经赢得了它所需要的三分之二的选票，来控制上下议院，并选出下届总统。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151113_vid_new_rmb_100" target="bbc-mirror">视频：中国推出新百元人民币</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>缅甸选举官员说，昂山素季领导的缅甸全国民主联盟在大选中赢得议会上下两院绝对多数席位，获得历史性胜利，结束了军方支持的统治。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_gm_china_automobile_imports" target="bbc-mirror">通用汽车公司计划在美销售中国产汽车</a>
 </h2>
