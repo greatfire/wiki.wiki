@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_tw_xi-ma_meeting_no_secret" target="bbc-mirror">马英九称习马会＂绝无黑箱＂</a>
+</h2>
+<p>台湾总统马英九召开记者会说，他与中国国家主席习近平在新加坡的会面，绝无黑箱且得到了台湾人民与国际上的支持。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_burma_eletion_explainer" target="bbc-mirror">缅甸2015年大选：谁将出任总统</a>
 </h2>
 <p>到目前为止，民盟已经赢得了它所需要的三分之二的选票，来控制上下议院，并选出下届总统。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>俄罗斯鞑靼斯坦共和国首府喀山第18学校学生谈学中文的感受。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151113_coc_china_jack-ma" target="bbc-mirror">大家谈中国：排队跪拜马云是一种怎样的病态</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>美国国家安全顾问苏珊·赖斯（Susan Rice）表示，奥巴马下周出席东亚和东盟的会议，预计不会达成任何实质性协议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_beirut_bomb_attack" target="bbc-mirror">黎巴嫩贝鲁特自杀式攻击37死逾百伤</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_us_china_sea_b52" target="bbc-mirror">美两架B52轰炸机飞越南海人工岛附近海域</a>
 </h2>
 <p>美国五角大楼证实，美军一架B-52战略轰炸机飞越中国在南海的人造岛礁附近海域，中方地面控制人员试图与飞机联络，但轰炸机继续执行任务。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_sweden_border_control" target="bbc-mirror">面对移民潮 瑞典采取临时边境控制措施</a>
-</h2>
-<p>瑞典有关当局表示，瑞典的临时边境控制已经在当地时间星期四（11月12日）中午开始生效，初步决定持续10天。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
