@@ -21,7 +21,7 @@
 </h2>
 <p>俄罗斯体育部长穆特科说，俄罗斯愿意完全按照国际田径联合会的指示行事，但是对俄罗斯田径运动员采取集体处罚的措施将是“可笑的”。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_tw_us_visit_richard_bush" target="bbc-mirror">卜睿哲:蔡英文两岸政策有疑问</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>正在美国访问的国民党台湾大选候选人朱立伦周五（11月13日）说，台湾需要持续现行政策架构，与中国大陆继续和解，维持现状。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_germany_dead_bodies" target="bbc-mirror">德国边境小镇发现多名死亡婴儿尸体</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>香港一家投资公司收购了英国最大规模的私宅。这个宅邸的未来命运将会如何呢？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_yao_gang_under_investigation" target="bbc-mirror">证督会副主席姚刚涉嫌“严重违纪”被查</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>我们为大家介绍一下中国2015年版第五套百元纸币的主要防伪特征。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_tw_zhulilun_visit_usa" target="bbc-mirror">朱立伦在美会晤美国副国务卿布林肯</a>
 </h2>
