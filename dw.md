@@ -121,7 +121,7 @@
 极端组织"伊斯兰国"目前已经通过一个网站宣布对爆炸负责。该组织称，在一群什叶派人附近，先是一枚安装在摩托车上的炸弹爆炸，然后另一名"伊斯兰国"武装人员在同一地点引爆了自爆背心。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4K4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞典恢复边检 德国担心难民滞留</a>
 </h2>
