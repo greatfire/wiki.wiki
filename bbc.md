@@ -63,7 +63,7 @@
 </h2>
 <p>正在美国访问的中国国民党主席兼总统参选人朱立伦周四（12日）在华盛顿与多位美国高级官员见面，其中包括美国国务院第二号人物布林肯。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151113_vid_kazan_school" target="bbc-mirror">视频：俄罗斯喀山第18学校学生热爱汉语</a>
 </h2>
