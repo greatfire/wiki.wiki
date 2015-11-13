@@ -45,19 +45,19 @@
 </h2>
 <p>美国五角大楼表示，美军一架B-52战略轰炸机飞越中国在南海的人造岛礁，中方地面控制人员试图与飞机联络，但轰炸机继续执行任务，没有受到阻碍。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_us_china_sea_b52" target="bbc-mirror">美军B52轰炸机飞越南海人工岛礁</a>
 </h2>
 <p>美国五角大楼证实，美军一架B-52战略轰炸机飞越中国在南海的人造岛礁，中方地面控制人员试图与飞机联络，但轰炸机继续执行任务，没有受到阻碍。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_us_china_sea_b52" target="bbc-mirror">美两架B52轰炸机飞越南海人工岛附近海域</a>
 </h2>
 <p>美国五角大楼证实，美军一架B-52战略轰炸机飞越中国在南海的人造岛礁附近海域，中方地面控制人员试图与飞机联络，但轰炸机继续执行任务。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_sweden_border_control" target="bbc-mirror">面对移民潮 瑞典采取临时边境控制措施</a>
 </h2>
