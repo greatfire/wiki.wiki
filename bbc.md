@@ -27,7 +27,7 @@
 </h2>
 <p>缅甸选举官员说，昂山素季领导的缅甸全国民主联盟在大选中赢得议会上下两院绝对多数席位，获得历史性胜利，结束了军方支持的统治。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_gm_china_automobile_imports" target="bbc-mirror">通用汽车公司计划在美销售中国产汽车</a>
 </h2>
