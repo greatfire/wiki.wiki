@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H5XK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎发生枪击及爆炸事件  数十人死亡</a>
+</h2>
+<p>
+<p>
+<font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#000000"><font face="Arial"><font size="3"><span lang="zh-CN">（德国之声中文网）巴黎警方表示</span></font></font></font><font color="#000000"><font face="Arial"><font size="3"><span lang="zh-CN"> </span></font></font></font><font color="#000000"><font face="Arial"><font size="3"><span lang="zh-CN">，周五晚间当地第十区一家餐馆内发生枪击事件，造成至少数人伤亡。</span></font></font></font></span></font></font></p>
+<p>
+<font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#000000"><font face="Arial"><font size="3"><span lang="zh-CN">此外，巴黎市中心巴塔克兰音乐厅（</span></font></font></font></span></font></font><font color="#3e3e3e"><font face="Arial, serif"><font size="3"><span lang="en-US"><span style="background: #ffffff">Bataclan concert hall</span></span></font></font></font><font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#000000"><font face="Arial"><font size="3"><span lang="zh-CN">）也发生劫持人质事件，目前已经造成至少</span></font></font></font></span></font></font><font color="#000000"><font face="Arial, serif"><font size="3"><span lang="en-US">15</span></font></font></font><font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#000000"><font face="Arial"><font size="3"><span lang="zh-CN">人死亡。</span></font></font></font><font color="#000000"><font face="Arial"><font size="3"><span lang="zh-CN"> </span></font></font></font></span></font></font></p>
+<p>
+<font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#000000"><font face="Arial"><font size="3"><span lang="zh-CN">而位于该市北部的法兰西足球场附近，一家酒吧内发生炸弹爆炸。球场内民众表示，听见两次爆炸声。</span></font></font></font></span></font></font></p>
+<p>
+<font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#000000"><font face="Arial"><font size="3"><span lang="zh-CN">截至发稿时，人质危机仍未解除。此外，尚不清楚这些袭击事件之间是否存在关联性。</span></font></font></font></span></font></font></p>
+<p>
+<font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">美联社报道称，两起袭击事件已经至少造成</span></font></font></font></span></font></font><font color="#3e3e3e"><font face="Arial, serif"><font size="3"><span lang="en-US">26</span></font></font></font><font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">人死亡。据媒体报道，法国总统奥朗德已经前往内政部召开紧急会议。</span></font></font></font></span></font></font></p>
+<p>
+<font color="#3e3e3e"><font face="Arial, serif"><font size="3"><span lang="de-DE"> 
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18849198/18849182" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18849182_401,00.jpg" alt="Frankreich Paris Schießerei Explosion bei Länderspiel" title="巴黎安全力量在事发地点附近疏散民众"></a>
+<p>巴黎安全力量在事发地点附近疏散民众</p>
+</div> </span></font></font></font><font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN"><b>周五早</b></span></font></font></font><font color="#3e3e3e"><font face="Times New Roman Tur"><font size="3"><span lang="zh-CN"><b>间</b></span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN"><b>的炸</b></span></font></font></font><font color="#3e3e3e"><font face="Times New Roman Tur"><font size="3"><span lang="zh-CN"><b>弹</b></span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN"><b>警告</b></span></font></font></font></span></font></font></p>
+<p>
+<font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">周五当晚，德国国家足球</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">队</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">正在巴黎</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">与法国队举行一场友谊赛。周五早间，德国队下榻酒店曾收到匿名人士发出的炸弹袭击警告。</span></font></font></font></span></font></font></p>
+<p>
+<font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">警方此后派出排爆警犬搜</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">查</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">，但并未</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">发现</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">爆炸物，德国</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">队</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">球</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">员</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">随后返回酒店。</span></font></font></font></span></font></font></p>
+<p>
+<font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">周五晚</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">间</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">的比</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">赛并未受到袭击事件的影响，</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">最后以法国</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">队</span></font></font></font></span></font></font><font color="#3e3e3e"><font face="Arial, serif"><font size="3"><span lang="de-DE">2</span></font></font></font><font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">：</span></font></font></font></span></font></font><font color="#3e3e3e"><font face="Arial, serif"><font size="3"><span lang="de-DE">0</span></font></font></font><font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">战胜德国队。</span></font></font></font></span></font></font></p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H5W0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：以施密特为榜样</a>
 </h2>
 <p>
@@ -471,7 +504,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H51d?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">施密特国葬日期确定</a>
 </h2>
@@ -825,129 +858,6 @@ rechts
 作者在文末写道："中国有机会去兑现其绿色未来的承诺，中央政府制订了雄心勃勃的目标，还有望成为巴黎气候会议上的推动性力量。我们也只能希望，即便中国在经济陷入困境时，也依然能坚持这样的目标。这既符合中国的利益，也是全球各国的利益所在。"</p>
 <p>
 [摘编自其他媒体的内容，不代表德国之声的立场或观点]</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H4du?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国之声学院５０年</a>
-</h2>
-<p>
-
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="18845728">
-<div class="mediaItem" data-media-id="18845728">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="0"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="http://tv-download.dw.com/Events/mp4/vdt_zh/2015/bchi151112_001_dw_01v_sd.mp4"><input type="hidden" name="file_duration" value="122"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="德国之声学院５０年"><input type="hidden" name="media_id" value="18845728"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2015/bchi151112_001_dw_01v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">	02:02
-</span>
-</div>
-
-</div>
-
-<div class="teaserContentWrap share" style="display:none;">
-<div class="buttons">
-<span class="button right closeShare"></span>
-</div>
-<div class="shareInfo">
-<h4>分享</h4>
-<h2>德国之声学院５０年</h2>
-<p>
-<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/101388/18845728">发送</a>
-<span dir="ltr">
-<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1H4dM" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4', '18845728', '18', 'facebook')">Facebook</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4+http%3A%2F%2Fdw.com%2Fp%2F1H4dM&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4', '18845728', '18', 'twitter')">推特</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4%2Fav-18845728" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4', '18845728', '18', 'google')">Google+</a>
-</span>
-
-<span dir="ltr" class="share_whatsapp" style="display: none;">
-<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4%20-%20%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%E8%87%AA%EF%BC%95%EF%BC%90%E5%B9%B4%E4%BB%A3%E8%BF%9B%E5%85%A5%E9%9D%9E%E6%B4%B2%EF%BC%8C%E5%BD%93%E6%97%B6%E5%AE%83%E8%BF%98%E5%8F%AB%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%9F%B9%E8%AE%AD%E4%B8%AD%E5%BF%83%E2%80%9D%EF%BC%8C%E4%BB%8E%E5%8D%A2%E6%97%BA%E8%BE%BE%E5%BC%80%E5%A7%8B%E4%BC%A0%E6%8E%88%E5%B9%BF%E6%92%AD%E6%8A%80%E6%9C%AF%E3%80%82%E4%BB%8A%E5%A4%A9%EF%BC%8C%E5%AE%83%E5%B7%B2%E7%BB%8F%E6%88%90%E4%B8%BA%E5%9B%BD%E9%99%85%E5%AA%92%E4%BD%93%E5%8F%91%E5%B1%95%E9%A2%86%E5%9F%9F%E7%9A%84%E9%A2%86%E5%86%9B%E6%9C%BA%E6%9E%84%EF%BC%8C%E5%B9%B4%E5%A4%8D%E4%B8%80%E5%B9%B4%E5%9C%B0%E5%9F%B9%E8%AE%AD%E7%9D%80%EF%BC%95%EF%BC%90%EF%BC%90%EF%BC%90%E5%A4%9A%E5%90%8D%E6%9D%A5%E8%87%AA%E4%B8%96%E7%95%8C%E5%90%84%E5%9C%B0%E7%9A%84%E5%AD%A6%E5%91%98%E3%80%82%20http%3A%2F%2Fdw.com%2Fp%2F1H4dM" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4', '18845728', '18', 'whatsapp')">Whatsapp</a>
-</span>
-
-<script type="text/javascript">
-$(document).ready(function(){
-if (typeof MobileEsp != undefined) {
-if (MobileEsp.DetectIphoneOrIpod() || MobileEsp.DetectAndroid()) {
-$('.share_whatsapp').show();
-}
-}
-});
-</script><span dir="ltr" class="share_tumblr">
-<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4%2Fav-18845728&name=%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4&description=%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%E8%87%AA%EF%BC%95%EF%BC%90%E5%B9%B4%E4%BB%A3%E8%BF%9B%E5%85%A5%E9%9D%9E%E6%B4%B2%EF%BC%8C%E5%BD%93%E6%97%B6%E5%AE%83%E8%BF%98%E5%8F%AB%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%9F%B9%E8%AE%AD%E4%B8%AD%E5%BF%83%E2%80%9D%EF%BC%8C%E4%BB%8E%E5%8D%A2%E6%97%BA%E8%BE%BE%E5%BC%80%E5%A7%8B%E4%BC%A0%E6%8E%88%E5%B9%BF%E6%92%AD%E6%8A%80%E6%9C%AF%E3%80%82%E4%BB%8A%E5%A4%A9%EF%BC%8C%E5%AE%83%E5%B7%B2%E7%BB%8F%E6%88%90%E4%B8%BA%E5%9B%BD%E9%99%85%E5%AA%92%E4%BD%93%E5%8F%91%E5%B1%95%E9%A2%86%E5%9F%9F%E7%9A%84%E9%A2%86%E5%86%9B%E6%9C%BA%E6%9E%84%EF%BC%8C%E5%B9%B4%E5%A4%8D%E4%B8%80%E5%B9%B4%E5%9C%B0%E5%9F%B9%E8%AE%AD%E7%9D%80%EF%BC%95%EF%BC%90%EF%BC%90%EF%BC%90%E5%A4%9A%E5%90%8D%E6%9D%A5%E8%87%AA%E4%B8%96%E7%95%8C%E5%90%84%E5%9C%B0%E7%9A%84%E5%AD%A6%E5%91%98%E3%80%82" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4', '18845728', '18', 'tumblr')">Tumblr</a>
-</span>
-
-
-
-<span dir="ltr" class="share_qzone">
-<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4%2Fav-18845728" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4', '18845728', '18', 'qzone')">Qzone</a>
-</span>
-
-
-
-<span dir="ltr" class="share_weibo">
-<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4%2Fav-18845728&title=%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4', '18845728', '18', 'weibo')">Weibo</a>
-</span>
-
-
-
-<span dir="ltr" class="share_renren">
-<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4%2Fav-18845728&title=%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4', '18845728', '18', 'renren')">Renren</a>
-</span>
-
-
-
-<span dir="ltr" class="share_douban">
-<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4%2Fav-18845728%7D&title=%7B%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4', '18845728', '18', 'douban')">Douban</a>
-</span>
-
-
-
-<span dir="ltr" class="share_kaixin">
-<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4%2Fav-18845728&title=%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4', '18845728', '18', 'kaixin')">Kaixin</a>
-</span>
-
-
-
-<span dir="ltr" class="share_digg">
-<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4%2Fav-18845728&title=%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4', '18845728', '18', 'digg')">Digg</a>
-</span>
-
-
-
-<span dir="ltr" class="share_newsvine">
-<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4%2Fav-18845728&tags=&blurb=%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%AD%A6%E9%99%A2%EF%BC%95%EF%BC%90%E5%B9%B4', '18845728', '18', 'newsvine')">Newsvine</a>
-</span>
-
-
-</p>
-<p><strong>固定链接</strong> http://dw.com/p/1H4dM</p>
-</div>
-</div>
-<div class="teaserContentWrap information">
-<h2>德国之声学院５０年</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div> 
 </p>
 <p>
 	<small> ============== 1天前</small>
