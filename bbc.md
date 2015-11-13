@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_kmt_usa_visit" target="bbc-mirror">朱立伦:台湾需要与中国大陆继续和解</a>
+</h2>
+<p>正在美国访问的国民党台湾大选候选人朱立伦周五（11月13日）说，台湾需要持续现行政策架构，与中国大陆继续和解，维持现状。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_germany_dead_bodies" target="bbc-mirror">德国边境小镇发现多名死亡婴儿尸体</a>
 </h2>
 <p>德国警方说，他们在德国与捷克边境附近的一个小镇（Wallenfels）发现了七名婴儿的尸体。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151113_vid_stately_house" target="bbc-mirror">视频：香港公司收购的英国巨宅</a>
+</h2>
+<p>香港一家投资公司收购了英国最大规模的私宅。这个宅邸的未来命运将会如何呢？</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_beirut_bomb_attack" target="bbc-mirror">黎巴嫩贝鲁特自杀式攻击37死逾百伤</a>
 </h2>
 <p>爆炸发生在贝鲁特南郊什叶派伊斯兰组织真主党控制的一个区域，3名攻击者已经在爆炸中身亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_myanmar_elections_obama" target="bbc-mirror">奥巴马祝贺缅甸全国民主联盟大选成果</a>
-</h2>
-<p>尽管缅甸大选的正式结果还没有公布，美国总统奥巴马已经打电话给缅甸全国民主联盟领袖昂山素季表示祝贺。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_us_china_sea_b52" target="bbc-mirror">英媒：美军B52轰炸机飞越南海人工岛礁</a>
-</h2>
-<p>美国五角大楼表示，美军一架B-52战略轰炸机飞越中国在南海的人造岛礁，中方地面控制人员试图与飞机联络，但轰炸机继续执行任务，没有受到阻碍。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

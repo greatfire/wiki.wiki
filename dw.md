@@ -17,6 +17,37 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H5Lm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“纳粹奶奶”因否认大屠杀被判十个月监禁</a>
+</h2>
+<p>
+<p>
+德国媒体将哈韦尔贝克称之为"Nazi-Oma"，就是"纳粹奶奶"的意思。她在汉堡法庭上说，在1940年至1945年间至少造成125万人死亡的集中营"纯属想象"。</p>
+<p>
+这位住在德国西部法洛托（Vlotho）小镇的右翼退休老人曾经有过前科，有过两次罚款以及因煽动罪被判缓期的记录。</p>
+<p>
+她还曾在一个极右翼培训中心担任主席，因宣扬纳粹思想该中心于2008年被关闭。</p>
+<p>
+这位臭名昭著的极端分子被法院传唤，随后在今年四月的电视声明中表示"纳粹大屠杀是历史上最大、最持久的谎言。"同时，她还呼吁释放94岁的前党卫军看守奥斯卡·戈罗宁。</p>
+<p>
+哈韦尔贝克没有对自己的言论表示悔意，她在法庭上得意洋洋地说："不错，我说的都是实话。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18848482/18798683" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18798683_404,00.jpg" alt="Deutschland Rechtsradikale" title="德国极右翼分子集会"></a>
+<p>德国极右翼分子集会</p>
+</div> <p>
+在周四的判决中，审判长约恩森（Bjoern Joensson）表示，对她在这样的年龄仍然如此活跃，用她充沛的精力去散布如此耸人听闻的瞎话，实在是令人感到遗憾。</p>
+<p>
+周四，反极右人士强行占据了法庭中的大部分长椅，将哈弗尔贝克的支持者排挤到外面。</p>
+<p>
+否认大屠杀的不只是哈弗尔贝克一个人，她在离开法庭时支持者聚在一起报以热烈的掌声。"当然，他们不会接受这一判决"，德国《日报》引述哈弗尔贝克的话说。</p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H5KJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国证监会高官落马</a>
 </h2>
 <p>
@@ -790,91 +821,6 @@ $('.share_whatsapp').show();
 国际奥委会（IOC）主席托马斯·巴赫（Thomas Bach）表示："国际田联已经通知我们，他们将采取必要的措施。"</p>
 <p>
 普京周三还表示，无论如何，不能因为个人的行为而惩罚俄罗斯，他说："违反反兴奋剂规定的个人应承担责任。……不仅俄罗斯存在这个问题，但如果我们的外国同事提出疑问，我们必须做出回答。"</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H4Zw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：中国酷刑，世界的痛</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）11月4日，张六毛的家属收到消息：这位广州维权人士在警方拘押过程中死亡。和中国很多维权人士一样，张六毛被控"寻衅滋事"，但是拘捕过程如同黑社会绑架，始终没有正式逮捕通知，也不允许会见律师。在火化之前，官方拒绝家属检视遗体。家属相信，张六毛遭受酷刑而死。两周以后，即11月17-18日，联合国禁止酷刑委员会将审议中国执行《禁止酷刑》公约的官方报告。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BA%BA%E6%9D%83%E7%BB%84%E7%BB%87%E4%B8%AD%E5%9B%BD%E6%99%AE%E9%81%8D%E5%AD%98%E5%9C%A8%E9%85%B7%E5%88%91-%E5%AB%8C%E7%8A%AF%E5%BE%8B%E5%B8%88%E9%83%BD%E9%81%AD%E6%AE%83/a-18844566" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">人权组织:中国普遍存在酷刑 嫌犯律师都遭殃 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>人权组织"大赦国际"周四发布的一份报告指出，犯罪嫌疑人遭到警方严刑逼供的现象在中国普遍存在，而处理一些敏感案件的律师也遭到殴打。律师尚宝军接受本台采访时表示，尤其是在上级要求限时破案时，刑讯逼供的情况更多。 (12.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%8F%82%E8%AE%AE%E9%99%A2%E9%80%9A%E8%BF%87%E7%A6%81%E6%AD%A2%E9%85%B7%E5%88%91%E6%B3%95%E6%A1%88/a-18522052" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国参议院通过禁止酷刑法案</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>作为对美国中央情报局酷刑报告的反应，美国国会参议院以明显多数通过一项法案，禁止所谓的“强化审讯手段”—酷刑。
-(17.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%BA%BA%E6%9D%83%E4%B8%93%E5%91%98%E4%B8%AD%E5%9B%BD%E9%95%BF%E6%9C%9F%E7%9B%AE%E6%A0%87%E5%BA%94%E5%BA%9F%E9%99%A4%E6%AD%BB%E5%88%91/a-18353432" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国人权专员：中国长期目标应废除死刑</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>人权组织大赦国际周三发表2014全球死刑报告称，虽然世界各国执行死刑的数量减少，但判处死刑的次数却大幅增加。大赦国际认为，中国执行死刑的数字再次多于世界其他地方的总合。 (01.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-《禁止酷刑公约》的全称是"禁止酷刑和其他残忍、不人道或有辱人格的待遇或处罚公约"，于1984年由联合国大会通过，1987年生效。中国1988年批准加入该公约后，已经四次提交官方报告接受委员会审议。这些报告被认为避重就轻，语焉不详，回避委员会专家质询，而且对国际人权组织的呼吁置之不理。</p>
-<p>
-这些报告中不会涉及张六毛的死亡。甚至曹顺利，一位知名的人权律师，2013年9月准备赴日内瓦参与联合国人权理事会"普遍定期审议"会议时，在北京首都机场被警方拦截，2014年3月在拘押中死亡。还有西藏高僧丹增德勒仁波切，被监禁多年后，于今年7月死于狱中。国际人权组织获悉，他在审讯及监禁过程中遭遇酷刑。</p>
-<p>
-<b>中国酷刑遍地开花</b></p>
-<p>
-根据联合国的相关规定，大赦国际（AI）、中国人权捍卫者（CHRD）和人权观察（<b>HRW</b><b>）</b>等组织已经提交报告，对中国酷刑的严重情况进行了补充和揭示。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-18845516/17665334" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17665334_404,00.jpg" alt="Chinesischer Journalist Chang Ping"></a>
-
-</div> <p>
-中国广泛存在酷刑是人尽皆知的事实。举世关注的反腐败，竟然是由并不具备执法资格、一个党的组织机构中纪委主导。纪委工作人员并非警察，却可以堂而皇之把人抓起来，关押和审讯，即所谓"双规"。他们采用的手段，多为残忍的身体折磨和威胁恐吓。人权律师浦志强曾经拍记录片揭露中共纪委"双规"酷刑，而他现在也身陷囹圄。</p>
-<p>
-近年来中共对政治异议和新闻自由的镇压有增无减。有些人批评政府被抓，警方找不到一个像样的罪名，于是就采用完全非法的手段进行关押、羞辱和毒打。在整个过程中，有些警察和工作人员连身份都不透露。</p>
-<p>
-在正式的拘押场所，无论是未经审判服刑的劳教人员，还是经过审判获刑的囚犯，都可能受到难以想象的酷刑。马三家女子劳教所里，女囚们被电击乳房、用毛刷捅阴道，身体和精神都遭受巨大的痛苦，但是至今没有立案调查。普通牢房里，看守警察利用牢头狱霸以暴力和羞辱来管理囚犯，也是公开的秘密。</p>
-<p>
-近年来警方和中央电视台、新华社、人民日报等官方媒体合作，逼迫未经审判的被囚者面对镜头认罪、忏悔，进行公开的羞辱和自我羞辱，是一种愈演愈烈的精神酷刑。</p>
-<p>
-<b>难以制止的罪恶</b></p>
-<p>
-中国法律规定禁止刑讯逼供，但是许多执法人员相信，刑讯逼供、羞辱、威胁等方式是与犯罪作斗争的有力武器。因此，法律没有建立非法证据排除制度，使得对酷刑的禁止性规定成为一纸空文。</p>
-<p>
-中国政府明显地有意纵容和利用酷刑，因此法律规定中的酷刑仅止于刑讯逼供罪、暴力取证罪和体罚虐待被监管人员罪。除非这些作为导致严重后果，比如被审讯者死亡，并引起强烈的舆论反弹，这些罪行通常也得不到追究。而对于《反酷刑公约》定义的精神酷刑，即蓄意令人在精神上遭受巨大痛苦，法律只字未提，而且通常被审讯人员视为一种心理战术，比如以家人甚至幼小的孩子的处境来威胁和折磨受审者。</p>
-<p>
-由于公安、检察院和法院都是在党的政法委领导下的"一家亲"，酷刑受害者难以控告和申诉，不仅障碍重重，而且常常遭到打击报复。</p>
-<p>
-酷刑的帮凶是新闻管制。酷刑报道被宣传部门规定为禁忌话题，记者揭露酷刑将会面临极大的风险。2003年《南方都市报》报道孙志刚被警方殴打致死，遭到广州警方公然疯狂报复，总编辑、总经理及分管社委都被抓捕，众多职员及合作者遭到调查，其中两人获刑数年。加上其他敏感报道和评论，该报不仅损失了核心主力，而且继续遭到打压，直到今天也未能恢复活力。</p>
-<p>
-值得注意的是，中国酷刑正在蔓延。据报道，香港民主党主席刘慧卿将首次出席联合国审议会议，向委员会反应新增酷刑情况，特别是"雨伞运动"期间，香港警方使用过份武力对待和平示威者。在中国周边国家，中国警方还迫使当地警方合作，绑架异议人士。</p>
-<p>
-酷刑是人类残留的最野蛮行径之一。联合国禁止酷刑委员会的定期审议，无疑对遏制酷刑泛滥功不可没。但是，中国政府越来越清楚包括联合国在内的国际组织的绥靖态度，对待这些审议监督，也越来越应对自如，油盐不进。人类政治文明面临新的困境。</p>
-<p>
-<em>长平是中国资深媒体人、时事评论作家，现居德国。</em></p>
-<p>
-<em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 
 </p>
 <p>
