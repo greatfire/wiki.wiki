@@ -39,7 +39,7 @@
 </h2>
 <p>尽管缅甸大选的正式结果还没有公布，美国总统奥巴马已经打电话给缅甸全国民主联盟领袖昂山素季表示祝贺。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_us_china_sea_b52" target="bbc-mirror">英媒：美军B52轰炸机飞越南海人工岛礁</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>透明国际发表最新报告指出，在打击公司洗钱方面，英国作为最多，美国和中国表现最差。报告称，20国集团必须采取有力措施，扫除结构性问题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151112_vid_china_human_rights" target="bbc-mirror">视频：前律师唐吉田谈警察滥用刑讯逼供</a>
 </h2>
