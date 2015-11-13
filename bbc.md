@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_myanmar_election_national_league_majority" target="bbc-mirror">昂山素季的民盟赢得缅甸议会绝对多数议席</a>
+</h2>
+<p>缅甸选举官员说，昂山素季领导的缅甸全国民主联盟在大选中赢得议会上下两院绝对多数席位，获得历史性胜利，结束了军方支持的统治。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_gm_china_automobile_imports" target="bbc-mirror">通用汽车公司计划在美销售中国产汽车</a>
 </h2>
 <p>据《华尔街日报》报道，通用汽车（GM）计划从明年初起在美国销售中国制造的汽车，这是国际大型汽车公司首次进口中国汽车。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_apple_apologised_australia" target="bbc-mirror">苹果为“歧视事件”向澳大利亚学童道歉</a>
 </h2>
 <p>知名的苹果电脑为一件被当事人形容为“歧视”的事件，向6名被墨尔本苹果专卖店请出店外的学童道歉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151112_guangdong_teacher_punished" target="bbc-mirror">广东高校教师发表“有害”言论被开除</a>
-</h2>
-<p>广东岭南师范学院教师梁新生因在网络发表多篇言论过激的文章，“有损党和国家形象，造成不良社会影响”，受到行政开除处理。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

@@ -27,7 +27,7 @@
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4vG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">黎巴嫩爆炸事件造成数十人丧生</a>
 </h2>
