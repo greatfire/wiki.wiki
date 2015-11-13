@@ -33,7 +33,7 @@
 
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H58k?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“圣战者约翰”或已身亡</a>
 </h2>
@@ -172,7 +172,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H51d?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">施密特国葬日期确定</a>
 </h2>
@@ -304,7 +304,7 @@ rechts
 赖斯表示，美国方面的一贯立场是："必须通过和平、合法的手段解决领土争端。"她补充说："促使地区内国家之间，尤其是在诸多声称拥有主权的国家之间制定一套行为准则将会是向前迈出的积极一步……但我不期待（奥巴马的）此次访问能带来实质性的结果。"</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4xe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸面临历史转折：最大在野党获新议会绝对多数</a>
 </h2>

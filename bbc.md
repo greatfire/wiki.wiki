@@ -27,7 +27,7 @@
 </h2>
 <p>我们为大家介绍一下中国2015年版第五套百元纸币的主要防伪特征。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_tw_zhulilun_visit_usa" target="bbc-mirror">朱立伦在美会晤美国副国务卿布林肯</a>
 </h2>
