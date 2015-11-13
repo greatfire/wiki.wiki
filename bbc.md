@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_tw_zhulilun_visit_usa" target="bbc-mirror">朱立伦在美会晤美国副国务卿布林肯</a>
+</h2>
+<p>正在美国访问的中国国民党主席兼总统参选人朱立伦周四（12日）在华盛顿与多位美国高级官员见面，其中包括美国国务院第二号人物布林肯。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151113_vid_kazan_school" target="bbc-mirror">视频：俄罗斯喀山第18学校学生热爱汉语</a>
 </h2>
 <p>俄罗斯鞑靼斯坦共和国首府喀山第18学校学生谈学中文的感受。</p>
@@ -39,13 +45,13 @@
 </h2>
 <p>英媒13日关注的中国话题：美B52飞越南海；香港大亨17亿港元拍下绝世巨钻。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151113_fooc_greenland_winter" target="bbc-mirror">记者来鸿：冷艳之都的冬天</a>
 </h2>
 <p>格陵兰岛的冬天，长夜漫漫、冰雪茫茫，但景色曼妙脱俗，当地人坚韧刚毅。惊鸿一瞥，领略造物之奇，感悟心灵震撼。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151113_britain_focus_dda" target="bbc-mirror">漫话英伦：残疾人挺身抗争改变了什么？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151112_world_business_corruption" target="bbc-mirror">透明国际：英反洗钱作为多 美中表现差</a>
 </h2>
 <p>透明国际发表最新报告指出，在打击公司洗钱方面，英国作为最多，美国和中国表现最差。报告称，20国集团必须采取有力措施，扫除结构性问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151112_vid_china_human_rights" target="bbc-mirror">视频：前律师唐吉田谈警察滥用刑讯逼供</a>
-</h2>
-<p>中国前律师唐吉田谈警察滥用刑讯逼供。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
