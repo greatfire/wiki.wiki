@@ -81,7 +81,7 @@
 </h2>
 <p>渴望财源广进的心情无可厚非，崇拜马云打造了“双十一”也无可厚非，但将这种期冀与崇拜上升到跪拜，即是文明的倒退，也颠覆了商业伦理。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_jihad_john_drone_attack" target="bbc-mirror">美军空袭打击伊斯兰国的“圣战者约翰”</a>
 </h2>
