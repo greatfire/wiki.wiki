@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_paris_shooting" target="bbc-mirror">法国巴黎发生枪击和爆炸事件 造成伤亡</a>
+</h2>
+<p>法国警方表示，法国首都巴黎星期五（11月13日）晚间发生枪击和爆炸事件，至少造成18人死亡。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_paris_shooting" target="bbc-mirror">法国巴黎市中心发生枪击事件 造成伤亡</a>
 </h2>
 <p>此外，位于巴黎北部的法兰西体育场附近的一座酒吧发生爆炸，目前还不清楚这两起事件是不是有牵连。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>俄罗斯体育部长穆特科说，俄罗斯愿意完全按照国际田径联合会的指示行事，但是对俄罗斯田径运动员采取集体处罚的措施将是“可笑的”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_tw_us_visit_richard_bush" target="bbc-mirror">卜睿哲:蔡英文两岸政策有疑问</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151113_britain_focus_dda" target="bbc-mirror">漫话英伦：残疾人挺身抗争改变了什么？</a>
 </h2>
 <p>整整20年前的11月，英国议会通过了一项立法，对残疾人的歧视成为非法行为。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_russia_kazan_18_school" target="bbc-mirror">走进俄国：喀山中小学的汉语热</a>
-</h2>
-<p>BBC中文网记者子川到访俄罗斯鞑靼斯坦共和国首府喀山，观摩一所中小学的汉语课。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
