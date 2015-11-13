@@ -381,7 +381,7 @@
       
       </p>
 <p>
-	<small> ============== 19天前</small>
+	<small> ============== 20天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//yongguandangan/20151023/15223.html" target="rmjd-mirror">黑龙江同时双开两名县委书记 </a>
 </h2>

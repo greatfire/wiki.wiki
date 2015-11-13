@@ -21,7 +21,13 @@
 </h2>
 <p>法国巴黎市中心一家酒吧发生枪击事件，造成人员伤亡。</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_paris_shooting" target="bbc-mirror">法国巴黎市中心发生枪击事件 造成伤亡</a>
+</h2>
+<p>此外，位于巴黎北部的法兰西体育场附近的一座酒吧发生爆炸，目前还不清楚这两起事件是不是有牵连。</p>
+<p>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_russia_doping" target="bbc-mirror">俄国称将就反兴奋剂同国际田联全面合作</a>
 </h2>
@@ -33,7 +39,7 @@
 </h2>
 <p>国民党主席、台湾总统候选人朱立伦在华盛顿与美国专家会谈后，主持会谈的前美国在台协会理事主席卜睿哲向媒体报告了会谈情况。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_is_militant_strike_success" target="bbc-mirror">美国确信对“圣战者约翰”空袭获得成功</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_russia_kazan_18_school" target="bbc-mirror">走进俄国：喀山中小学的汉语热</a>
 </h2>
 <p>BBC中文网记者子川到访俄罗斯鞑靼斯坦共和国首府喀山，观摩一所中小学的汉语课。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_myanmar_election_national_league_majority" target="bbc-mirror">昂山素季的民盟赢得缅甸议会绝对多数议席</a>
-</h2>
-<p>缅甸选举官员说，昂山素季领导的缅甸全国民主联盟在大选中赢得议会上下两院绝对多数席位，获得历史性胜利，结束了军方支持的统治。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
