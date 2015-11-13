@@ -27,7 +27,7 @@
 </h2>
 <p>正在美国访问的中国国民党主席兼总统参选人朱立伦周四（12日）在华盛顿与多位美国高级官员见面，其中包括美国国务院第二号人物布林肯。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151113_vid_kazan_school" target="bbc-mirror">视频：俄罗斯喀山第18学校学生热爱汉语</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>克里姆林宫表示，俄罗斯研发远程核武鱼雷系统——“斯塔图斯-6”的绝密计划不应当出现在俄罗斯电视新闻画面中。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_obama_asia_visit_territorial_dispute" target="bbc-mirror">美国安全顾问：南海是奥巴马访亚中心议题</a>
 </h2>
