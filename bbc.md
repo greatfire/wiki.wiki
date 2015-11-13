@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151113_press_b52_scs_diamond_hk" target="bbc-mirror">英媒：B52飞南海 香港“千金”钻</a>
+</h2>
+<p>英媒13日关注的中国话题：美B52飞越南海；香港大亨17亿港元拍下绝世巨钻。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151113_fooc_greenland_winter" target="bbc-mirror">记者来鸿：冷艳之都的冬天</a>
 </h2>
 <p>格陵兰岛的冬天，长夜漫漫、冰雪茫茫，但景色曼妙脱俗，当地人坚韧刚毅。惊鸿一瞥，领略造物之奇，感悟心灵震撼。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>缅甸选举官员说，昂山素季领导的缅甸全国民主联盟在大选中赢得议会上下两院绝对多数席位，获得历史性胜利，结束了军方支持的统治。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_gm_china_automobile_imports" target="bbc-mirror">通用汽车公司计划在美销售中国产汽车</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151112_vid_china_human_rights" target="bbc-mirror">视频：前律师唐吉田谈警察滥用刑讯逼供</a>
 </h2>
 <p>中国前律师唐吉田谈警察滥用刑讯逼供。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151112_modi_uk_visit" target="bbc-mirror">莫迪访问英国为双方带来“历史性机会”</a>
-</h2>
-<p>英国首相卡梅伦说，印度总理纳伦德拉·莫迪访问英国为英国和印度创造了“一个历史性机会”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
