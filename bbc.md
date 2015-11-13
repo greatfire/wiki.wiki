@@ -105,7 +105,7 @@
 </h2>
 <p>整整20年前的11月，英国议会通过了一项立法，对残疾人的歧视成为非法行为。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_russia_kazan_18_school" target="bbc-mirror">走进俄国：喀山中小学的汉语热</a>
 </h2>
