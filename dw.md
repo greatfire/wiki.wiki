@@ -46,7 +46,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5KJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国证监会高官落马</a>
 </h2>
@@ -335,7 +335,7 @@ rechts
 赖斯表示，美国方面的一贯立场是："必须通过和平、合法的手段解决领土争端。"她补充说："促使地区内国家之间，尤其是在诸多声称拥有主权的国家之间制定一套行为准则将会是向前迈出的积极一步……但我不期待（奥巴马的）此次访问能带来实质性的结果。"</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H4yJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美军B52轰炸机飞越南海 奥巴马访亚聚焦领土争端</a>
 </h2>
