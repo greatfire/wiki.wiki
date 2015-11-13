@@ -38,13 +38,13 @@
 </h2>
 <p>全美成年人吸烟的比例逐年降低，但收入和受教育程度与吸烟率密切相关。约三分之一的低收入者吸烟，在高收入人群，这个比例仅13%。（欢迎读者试译本文。）摘要：全美成人吸烟率逐年降低，但收入和受教育程度与吸烟率呈现出紧密相关的关系。低收入者中约三分之一吸烟，在高收入人群中，这个比例仅为13%。受教育程度较低的美国人有43%吸烟，有大学学历的美国人中，仅有5%。WASHINGTON — Smoking, the leading cause of preventable death in the United States, continued to decline last year, federal ...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151113/c13first-draft-hillary/" target="nyt-mirror">希拉里民主党初选支持率遥遥领先</a>
 </h2>
 <p>周四公布的最新民调显示，希拉里·克林顿在民主党初选选民中的支持率超过50%，摇摇领先于竞争对手。左翼候选人桑德斯猛烈攻击克林顿，但没有明显成效。                Kevin D. Liles for The New York Times                希拉里·克林顿上个月在克拉克亚特兰大大学演讲。                                    Isaac Brekken for The New York Times                    本周，在拉斯维加斯的一个集会上，支持者倾听来自佛蒙特州的联邦参议员伯尼·桑德斯发表演讲。...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151113/c13amnesty/" target="nyt-mirror">调查报告称中国人权律师遭受酷刑虐待</a>
 </h2>

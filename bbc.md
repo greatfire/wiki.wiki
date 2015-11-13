@@ -57,7 +57,7 @@
 </h2>
 <p>五角大楼透露，美军针对伊斯兰国的武装分子“圣战者约翰”发动了空袭。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151113_press_b52_scs_diamond_hk" target="bbc-mirror">英媒：B52飞南海 香港“千金”钻</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>BBC中文网记者子川到访俄罗斯鞑靼斯坦共和国首府喀山，观摩一所中小学的汉语课。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_myanmar_election_national_league_majority" target="bbc-mirror">昂山素季的民盟赢得缅甸议会绝对多数议席</a>
 </h2>
