@@ -21,7 +21,7 @@
 </h2>
 <p>五角大楼透露，美军针对伊斯兰国的武装分子“圣战者约翰”发动了空袭。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_russia_kazan_18_school" target="bbc-mirror">走进俄国：喀山中小学的汉语热</a>
 </h2>
