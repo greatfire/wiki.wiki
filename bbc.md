@@ -21,7 +21,7 @@
 </h2>
 <p>德国警方说，他们在德国与捷克边境附近的一个小镇（Wallenfels）发现了七名婴儿的尸体。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_yao_gang_under_investigation" target="bbc-mirror">证督会副主席姚刚涉嫌“严重违纪”被查</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>渴望财源广进的心情无可厚非，崇拜马云打造了“双十一”也无可厚非，但将这种期冀与崇拜上升到跪拜，即是文明的倒退，也颠覆了商业伦理。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_jihad_john_drone_attack" target="bbc-mirror">美军空袭打击伊斯兰国的“圣战者约翰”</a>
 </h2>
