@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151113_vid_new_rmb_100" target="bbc-mirror">视频：中国推出新百元人民币</a>
+</h2>
+<p>我们为大家介绍一下中国2015年版第五套百元纸币的主要防伪特征。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_tw_zhulilun_visit_usa" target="bbc-mirror">朱立伦在美会晤美国副国务卿布林肯</a>
 </h2>
 <p>正在美国访问的中国国民党主席兼总统参选人朱立伦周四（12日）在华盛顿与多位美国高级官员见面，其中包括美国国务院第二号人物布林肯。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/11/151112_tw_letter_limbo_us" target="bbc-mirror">台湾来鸿：台湾的灵博狱</a>
 </h2>
 <p>曾任英国最后一任港督的彭定康发表评论文章，论及香港一国两制及两岸体制差异的文章中，他将台湾的国家地位称为处于＂灵博狱＂。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151112_world_business_corruption" target="bbc-mirror">透明国际：英反洗钱作为多 美中表现差</a>
-</h2>
-<p>透明国际发表最新报告指出，在打击公司洗钱方面，英国作为最多，美国和中国表现最差。报告称，20国集团必须采取有力措施，扫除结构性问题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
