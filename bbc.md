@@ -45,7 +45,7 @@
 </h2>
 <p>德国警方说，他们在德国与捷克边境附近的一个小镇（Wallenfels）发现了七名婴儿的尸体。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151113_vid_stately_house" target="bbc-mirror">视频：香港公司收购的英国巨宅</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>俄罗斯鞑靼斯坦共和国首府喀山第18学校学生谈学中文的感受。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151113_coc_china_jack-ma" target="bbc-mirror">大家谈中国：排队跪拜马云是一种怎样的病态</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>五角大楼透露，美军针对伊斯兰国的武装分子“圣战者约翰”发动了空袭。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151113_press_b52_scs_diamond_hk" target="bbc-mirror">英媒：B52飞南海 香港“千金”钻</a>
 </h2>
