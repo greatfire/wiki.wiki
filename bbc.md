@@ -63,7 +63,7 @@
 </h2>
 <p>台湾总统马英九召开记者会说，他与中国国家主席习近平在新加坡的会面，绝无黑箱且得到了台湾人民与国际上的支持。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_burma_eletion_explainer" target="bbc-mirror">缅甸2015年大选：谁将出任总统</a>
 </h2>
