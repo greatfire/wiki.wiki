@@ -63,7 +63,7 @@
 </h2>
 <p>透明国际发表最新报告指出，在打击公司洗钱方面，英国作为最多，美国和中国表现最差。报告称，20国集团必须采取有力措施，扫除结构性问题。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151112_vid_china_human_rights" target="bbc-mirror">视频：前律师唐吉田谈警察滥用刑讯逼供</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>韩国大法院12日以「不作为的杀人」为由，维持对世越号船长李俊锡的无期徒刑裁决。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_skorea_sewol_captain_lijunxi" target="bbc-mirror">韩国法院维持对世越号船长无期徒刑判决</a>
 </h2>
 <p>韩国大法院12日以「不作为的杀人」为由，维持对世越号船长李俊锡的无期徒刑裁决。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/11/151112_maternal_mortality" target="bbc-mirror">全球孕妇死亡率自90年代以来减少一半</a>
 </h2>
