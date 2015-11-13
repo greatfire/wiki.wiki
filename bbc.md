@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_is_militant_strike_success" target="bbc-mirror">美国确信对“圣战者约翰”空袭获得成功</a>
+</h2>
+<p>美国国防部发言人说，美国“有理由确信”，伊斯兰国（IS）武装分子“圣战者约翰”已经在美军针对他发动的无人机空袭中死亡。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_kmt_usa_visit" target="bbc-mirror">朱立伦:台湾需要与中国大陆继续和解</a>
 </h2>
 <p>正在美国访问的国民党台湾大选候选人朱立伦周五（11月13日）说，台湾需要持续现行政策架构，与中国大陆继续和解，维持现状。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>到目前为止，民盟已经赢得了它所需要的三分之二的选票，来控制上下议院，并选出下届总统。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151113_vid_new_rmb_100" target="bbc-mirror">视频：中国推出新百元人民币</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>正在美国访问的中国国民党主席兼总统参选人朱立伦周四（12日）在华盛顿与多位美国高级官员见面，其中包括美国国务院第二号人物布林肯。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151113_vid_kazan_school" target="bbc-mirror">视频：俄罗斯喀山第18学校学生热爱汉语</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_obama_asia_visit_territorial_dispute" target="bbc-mirror">美国安全顾问：南海是奥巴马访亚中心议题</a>
 </h2>
 <p>美国国家安全顾问苏珊·赖斯（Susan Rice）表示，奥巴马下周出席东亚和东盟的会议，预计不会达成任何实质性协议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_beirut_bomb_attack" target="bbc-mirror">黎巴嫩贝鲁特自杀式攻击37死逾百伤</a>
-</h2>
-<p>爆炸发生在贝鲁特南郊什叶派伊斯兰组织真主党控制的一个区域，3名攻击者已经在爆炸中身亡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
