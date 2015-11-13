@@ -161,7 +161,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5NG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国联邦议院通过反兴奋剂法</a>
 </h2>
@@ -190,7 +190,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5Lm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“纳粹奶奶”因否认大屠杀被判十个月监禁</a>
 </h2>
