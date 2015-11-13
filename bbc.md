@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151113_fooc_greenland_winter" target="bbc-mirror">记者来鸿：冷艳之都的冬天</a>
+</h2>
+<p>格陵兰岛的冬天，长夜漫漫、冰雪茫茫，但景色曼妙脱俗，当地人坚韧刚毅。惊鸿一瞥，领略造物之奇，感悟心灵震撼。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_russia_kazan_18_school" target="bbc-mirror">走进俄国：喀山中小学的汉语热</a>
 </h2>
 <p>BBC中文网记者子川到访俄罗斯鞑靼斯坦共和国首府喀山，观摩一所中小学的汉语课。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_skorea_sewol_captain_lijunxi" target="bbc-mirror">韩国法院维持对世越号船长无期徒刑判决</a>
 </h2>
 <p>韩国大法院12日以「不作为的杀人」为由，维持对世越号船长李俊锡的无期徒刑裁决。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/11/151112_maternal_mortality" target="bbc-mirror">全球孕妇死亡率自90年代以来减少一半</a>
-</h2>
-<p>联合国和世界银行说，妇女因怀孕和生孩子而导致死亡的人数自90年代以来已经减少一半。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
