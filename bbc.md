@@ -21,7 +21,7 @@
 </h2>
 <p>德国警方说，他们在德国与捷克边境附近的一个小镇（Wallenfels）发现了七名婴儿的尸体。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_yao_gang_under_investigation" target="bbc-mirror">证督会副主席姚刚涉嫌“严重违纪”被查</a>
 </h2>
