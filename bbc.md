@@ -39,7 +39,7 @@
 </h2>
 <p>美国国家安全顾问苏珊·赖斯（Susan Rice）表示，奥巴马下周出席东亚和东盟的会议，预计不会达成任何实质性协议。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151112_beirut_bomb_attack" target="bbc-mirror">黎巴嫩贝鲁特自杀式攻击37死逾百伤</a>
 </h2>
