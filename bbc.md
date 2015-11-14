@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_live_paris_attacks" target="bbc-mirror">滚动播报：法国巴黎连环袭击</a>
+</h2>
+<p>法国巴黎发生连环袭击与劫持人质事件，死伤者众。总统奥朗德宣布全国进入“紧急状态”，并关闭边界。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_paris_shooting" target="bbc-mirror">法国巴黎市中心发生枪击事件</a>
 </h2>
 <p>法国巴黎市中心一家酒吧发生枪击事件，造成人员伤亡。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>中共纪律检查机关宣布，中国证券监督管理委员会副主席姚刚涉嫌“严重违纪”，目前正接受调查。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_tw_xi-ma_meeting_no_secret" target="bbc-mirror">马英九称习马会＂绝无黑箱＂</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_jihad_john_drone_attack" target="bbc-mirror">美军空袭打击伊斯兰国的“圣战者约翰”</a>
 </h2>
 <p>五角大楼透露，美军针对伊斯兰国的武装分子“圣战者约翰”发动了空袭。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151113_press_b52_scs_diamond_hk" target="bbc-mirror">英媒：B52飞南海 香港“千金”钻</a>
-</h2>
-<p>英媒13日关注的中国话题：美B52飞越南海；香港大亨17亿港元拍下绝世巨钻。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
