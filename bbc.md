@@ -93,7 +93,7 @@
 </h2>
 <p>正在美国访问的国民党台湾大选候选人朱立伦周五（11月13日）说，台湾需要持续现行政策架构，与中国大陆继续和解，维持现状。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_germany_dead_bodies" target="bbc-mirror">德国边境小镇发现多名死亡婴儿尸体</a>
 </h2>
