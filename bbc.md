@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_france_attack_us_lei" target="bbc-mirror">白宫：美国并未受到明确或可信的威胁</a>
+</h2>
+<p>美国总统奥巴马在周六出发赴土耳其、菲律宾和马来西亚之前，特别听取国家安全委员会关于巴黎暴力袭击的最新报告。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_france_attack_song" target="bbc-mirror">观点：巴黎如何避免下一次恐怖袭击？</a>
 </h2>
 <p>巴黎一向以花都、时尚之都、浪漫之都著称于世。然而2015年，巴黎却成为全球瞩目的恐怖之都。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_attack_uk_victim" target="bbc-mirror">英国公布在巴黎攻击中丧生英国公民姓名</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_attack_chinese_reax" target="bbc-mirror">巴黎连环袭击：习近平向奥朗德致慰问电</a>
 </h2>
 <p>中国国家主席习近平就巴黎遇袭事件致电法国总统奥朗德，表示中国愿同国际社会一道共同打击恐怖主义。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_russia_athletics_suspension" target="bbc-mirror">俄罗斯被暂时禁止参加田径国际赛事</a>
-</h2>
-<p>由于俄罗斯面临的禁药指控，国际田联（IAAF）作出迄今为止最严厉的制裁措施，暂时禁止该国田径运动员参加国际赛事，包括奥运会。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
