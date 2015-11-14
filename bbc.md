@@ -17,7 +17,19 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_attack" target="bbc-mirror">巴黎连环袭击已致逾120人死亡</a>
+</h2>
+<p>法国巴黎多地同一天发生枪击和炸弹袭击，已有超过120人死亡；总统奥朗德宣布全国进入“紧急状态”，并同时关闭法国边界。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_attack_chinese_community" target="bbc-mirror">巴黎袭击：当地华人“不敢出外”</a>
+</h2>
+<p>巴黎全城进入紧急状态，当地的华裔居民以及中国游客均表示，未来几天可能会避免外出。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_attack_chinese_community" target="bbc-mirror">巴黎袭击：当地华人“不敢外出”</a>
 </h2>
 <p>巴黎全城进入紧急状态，当地的华裔居民以及中国游客均表示，未来几天可能会避免外出。</p>
 <p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_tw_zhulilun_visit_usa" target="bbc-mirror">朱立伦在美会晤美国副国务卿布林肯</a>
 </h2>
 <p>正在美国访问的中国国民党主席兼总统参选人朱立伦周四（12日）在华盛顿与多位美国高级官员见面，其中包括美国国务院第二号人物布林肯。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151113_vid_kazan_school" target="bbc-mirror">视频：俄罗斯喀山第18学校学生热爱汉语</a>
-</h2>
-<p>俄罗斯鞑靼斯坦共和国首府喀山第18学校学生谈学中文的感受。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151113_coc_china_jack-ma" target="bbc-mirror">大家谈中国：排队跪拜马云是一种怎样的病态</a>
-</h2>
-<p>渴望财源广进的心情无可厚非，崇拜马云打造了“双十一”也无可厚非，但将这种期冀与崇拜上升到跪拜，即是文明的倒退，也颠覆了商业伦理。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
