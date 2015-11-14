@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_gal_paris_shootings_explosions" target="bbc-mirror">图辑：巴黎连环枪击和炸弹袭击</a>
+</h2>
+<p>法国首都巴黎多地同时发生的连环枪击和炸弹袭击已经造成超过120人死亡，这是现场的新闻图片集。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_attack" target="bbc-mirror">巴黎连环袭击已致逾120人死亡</a>
 </h2>
 <p>法国巴黎多地同一天发生枪击和炸弹袭击，已有超过120人死亡；总统奥朗德宣布全国进入“紧急状态”，并同时关闭法国边界。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151113_vid_new_rmb_100" target="bbc-mirror">视频：中国推出新百元人民币</a>
 </h2>
 <p>我们为大家介绍一下中国2015年版第五套百元纸币的主要防伪特征。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_tw_zhulilun_visit_usa" target="bbc-mirror">朱立伦在美会晤美国副国务卿布林肯</a>
-</h2>
-<p>正在美国访问的中国国民党主席兼总统参选人朱立伦周四（12日）在华盛顿与多位美国高级官员见面，其中包括美国国务院第二号人物布林肯。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
