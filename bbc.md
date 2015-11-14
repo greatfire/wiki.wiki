@@ -63,7 +63,7 @@
 </h2>
 <p>国民党主席、台湾总统候选人朱立伦在华盛顿与美国专家会谈后，主持会谈的前美国在台协会理事主席卜睿哲向媒体报告了会谈情况。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_is_militant_strike_success" target="bbc-mirror">美国确信对“圣战者约翰”空袭获得成功</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>中共纪律检查机关宣布，中国证券监督管理委员会副主席姚刚涉嫌“严重违纪”，目前正接受调查。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_tw_xi-ma_meeting_no_secret" target="bbc-mirror">马英九称习马会＂绝无黑箱＂</a>
 </h2>
