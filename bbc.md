@@ -21,7 +21,7 @@
 </h2>
 <p>一列法国高速列车在斯特拉斯堡附近出轨，造成5人死亡，7人受伤。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_world_paris_street" target="bbc-mirror">实地报道：受袭后的巴黎一片死寂</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>梵蒂冈发表声明，形容巴黎袭击是“对全人类的袭击”。中国国家主席习近平也向法国总统奥朗德致电慰问。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_france_paris_sites" target="bbc-mirror">巴黎袭击：主要发生地点和情况</a>
 </h2>
