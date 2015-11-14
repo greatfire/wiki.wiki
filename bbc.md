@@ -21,7 +21,7 @@
 </h2>
 <p>BBC中文网驻巴黎特约记者翁素云实地报道法国首都受到连环袭击之后的景象。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_skorea_protest" target="bbc-mirror">抗议者和警察在首尔街头发生冲突</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>11月13日晚，巴黎多处同时发生连环枪击和炸弹袭击，法国宣布进入全国紧急状态。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_attack_chinese_reax" target="bbc-mirror">巴黎连环袭击：习近平向奥朗德致慰问电</a>
 </h2>
