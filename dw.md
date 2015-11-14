@@ -53,7 +53,7 @@
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5mo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎恐袭阴影下的叙利亚问题国际会议</a>
 </h2>
@@ -90,7 +90,7 @@
 李京慧/乐然 (路透社、德新社、法新社、美联社)</p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5j3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯遭国际田联严厉制裁全面禁赛</a>
 </h2>
@@ -332,7 +332,7 @@ rechts
 在中国社交媒体和脸书（Facebook）上，一些网友直接将矛头指向伊斯兰教，甚至德、法等国的难民政策。另一些网友则强调，恐怖主义不分肤色、信仰、种族，"是对人性的仇恨"。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5hY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：不能让恐怖分子得胜</a>
 </h2>

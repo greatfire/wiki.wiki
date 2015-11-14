@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/11/151114_is_parisattack" target="bbc-mirror">新闻背景：“伊斯兰国”和巴黎袭击</a>
+</h2>
+<p>“伊斯兰国”2014年迅速占据叙利亚和伊拉克大片领土，跃居国际舞台。如今又宣布发动巴黎连环攻击。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151114_chinese_embassy_paris" target="bbc-mirror">中国驻法使馆：尚无公民伤亡通报</a>
 </h2>
 <p>中国使馆建议在巴黎中国公民提高防范意识，并建议游客今日尽量不要外出旅游。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>法国巴黎多地同一天发生枪击和炸弹袭击，已有超过120人死亡；总统奥朗德宣布全国进入“紧急状态”，并同时关闭法国边界。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_attack_chinese_community" target="bbc-mirror">巴黎袭击：当地华人“不敢出外”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_paris_shooting" target="bbc-mirror">巴黎发生枪击和爆炸事件 数十人死亡</a>
 </h2>
 <p>法国警方表示，法国首都巴黎星期五（11月13日）晚间发生枪击和爆炸事件，造成数十人人死亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_paris_shooting" target="bbc-mirror">法国巴黎市中心发生枪击事件 造成伤亡</a>
-</h2>
-<p>此外，位于巴黎北部的法兰西体育场附近的一座酒吧发生爆炸，目前还不清楚这两起事件是不是有牵连。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
