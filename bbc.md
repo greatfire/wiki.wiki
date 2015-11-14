@@ -57,19 +57,19 @@
 </h2>
 <p>由于俄罗斯面临的禁药指控，国际田联（IAAF）作出迄今为止最严厉的制裁措施，暂时禁止该国田径运动员参加国际赛事，包括奥运会。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_shooting_japan_reax" target="bbc-mirror">巴黎多起恐袭事件震惊日本 当局提升警戒</a>
 </h2>
 <p>巴黎多处遭遇恐怖袭击的事件震惊日本社会，周六（11月14日）到下午为止，事件成为日本各大传媒不断滚动、更新的头条。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_shooting_japan_reax" target="bbc-mirror">巴黎多起袭击事件震惊日本 当局提升警戒</a>
 </h2>
 <p>巴黎多处遭遇袭击事件震惊日本社会，周六（11月14日）到下午为止，事件成为日本各大传媒不断滚动、更新的头条。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_gal_paris_shootings_explosions" target="bbc-mirror">图辑：巴黎连环枪击和炸弹袭击</a>
 </h2>
