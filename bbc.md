@@ -93,7 +93,7 @@
 </h2>
 <p>香港一家投资公司收购了英国最大规模的私宅。这个宅邸的未来命运将会如何呢？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_yao_gang_under_investigation" target="bbc-mirror">证督会副主席姚刚涉嫌“严重违纪”被查</a>
 </h2>
