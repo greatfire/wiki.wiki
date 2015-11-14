@@ -50,6 +50,86 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1H5XK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎发生连环恐怖袭击事件  上百人死亡</a>
+</h2>
+<p>
+<p>
+<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">（德国之声中文网）法新社称，周五（11月13日）晚间，巴黎至少7处地点遭到恐怖袭击。</span></font></font></font><font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">其中巴黎市中心能容纳1500名观众的巴塔克兰音乐厅（</span></font></font><font face="ÀŒÃÂ, serif"><font size="3" style="font-size: 13pt"><span style="background: #ffffff">Bataclan concert hall</span></font></font><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">）发生劫持人质事件，导致至少100人死亡</span></font></font><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">。</span></font></font></font></p>
+<p>
+<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">事发时该音乐厅内正举行一场美国摇滚乐队“Eagles of Death Metal”的音乐会，据称当晚门票销售一空。多家通讯社引述现场目击者称，袭击者在开枪时高呼“真主至上”</span></font></font></font><font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">（Allahu akbar）的口号，并投掷爆炸物。</span></font></font></font></p>
+<p>
+<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN"><font color="#000000"><font face="ÀŒÃÂ, serif"><font size="3" style="font-size: 13pt"> 
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18849198/18849182" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18849182_401,00.jpg" alt="Frankreich Paris Schießerei Explosion bei Länderspiel" title="巴黎安全力量在事发地点附近疏散民众"></a>
+<p>巴黎安全力量在事发地点附近疏散民众</p>
+</div> </font></font></font>此后警方对巴塔克兰音乐厅采取强攻行动，打死至少三名袭击者。</span></font></font></font></p>
+<p>
+<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">此外，</span></font></font></font><font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">巴黎警方表示 ，当地第十一区一家柬埔寨餐馆内发生枪击事件，造成十数人伤亡。</span></font></font></font></p>
+<p>
+<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">而位于该市北部的法兰西足球场附近，一家酒吧内发生炸弹爆炸。球场内民众表示，听见两次爆炸声。有消息称，至少一次爆炸是由自杀式袭击者制造。</span></font></font></font></p>
+<p>
+<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">截至发稿时，尚不清楚这些袭击事件之间是否存在关联性。</span></font></font></font></p>
+<p>
+<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN"><font color="#000000"><font face="ÀŒÃÂ, serif"><font size="3" style="font-size: 13pt"> 
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18849198/18849256" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18849256_401,00.jpg" alt="Frankreich Terroranschlag, Hollande bei Frensehansprache" title="法国总统奥朗德宣布全国进入紧急状态"></a>
+<p>法国总统奥朗德宣布全国进入紧急状态</p>
+</div> </font></font></font>事发后，法国总统奥朗德前往内政部召开会议，并随后发表电视讲话，宣布全国进入紧急状态，关闭边境。奥朗德表示，巴黎正遭遇“史无前例的恐怖袭击”。</span></font></font></font></p>
+<p>
+<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">奥朗德同时取消周末前往土耳其首都安卡拉参与二十国集团峰会的计划。</span></font></font></font></p>
+<p>
+<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">今年</span></font></font><font face="ÀŒÃÂ, serif"><font size="3" style="font-size: 13pt">1</font></font><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">月</span></font></font><font face="ÀŒÃÂ, serif"><font size="3" style="font-size: 13pt">7</font></font><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">日至</span></font></font><font face="ÀŒÃÂ, serif"><font size="3" style="font-size: 13pt">9</font></font><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">日，巴黎及周边地区曾发生系列恐怖袭击，其中包括针对讽刺漫画杂志《查理周刊》编辑部的袭击行动，共造成包括袭击者在内的</span></font></font><font face="ÀŒÃÂ, serif"><font size="3" style="font-size: 13pt">20</font></font><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">人死亡。</span></font></font></font></p>
+<p>
+<strong><font color="#000000"><font face="ÀŒÃÂ, serif"><font size="3" style="font-size: 13pt"><span lang="en-US"></span></font></font></font></strong></p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18849198/18849184" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18849184_401,00.jpg" alt="Frankreich Paris Schießerei Explosion bei Länderspiel" title="救援人员抵达事发地点之一"></a>
+<p>救援人员抵达事发地点之一</p>
+</div>
+<p><font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">国际社会反应</span></font></font></span></font></font></p>
+<p>
+<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">得到巴黎发生恐怖袭击的消息后，国际社会领袖人物纷纷表态谴责。德国总理默克尔通过发言人表示，对此次“显然为恐怖袭击”事件感到“极度震惊”。</span></font></font></font></p>
+<p>
+<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">联合国秘书长潘基文指责袭击行动“卑鄙可耻”。</span></font></font></font></p>
+<p>
+<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">美国总统奥巴马称，袭击事件旨在恐吓民众，“令人发指”。</span></font></font></font></p>
+<p>
+<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">英国首相卡梅伦表示，袭击事件“令人震惊”。卡梅伦在推特上发文对法国民众表示慰问，并承诺提供一切力所能及的援助。</span></font></font></font></p>
+<p>
+<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">俄罗斯政府谴责袭击者“毫无人性”，并表示愿意为调查行动提供帮护。</span></font></font></font></p>
+<p>
+<font color="#000000"><font face="ÀŒÃÂ, serif"><font size="3" style="font-size: 13pt"> 
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18849198/18849217" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18849217_401,00.jpg" alt="Paris Stade de France Zuschauer " title="法德比赛结束后观众离场"></a>
+<p>法德比赛结束后观众离场</p>
+</div> </font></font><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN"><b>周五早间的炸弹警告</b></span></font></font></font></p>
+<p>
+<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">周五当晚，德国国家足球队正在巴黎与法国队举行一场友谊赛。周五早间，德国队下榻酒店曾收到匿名人士发出的炸弹袭击警告。</span></font></font></font></p>
+<p>
+<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">警方此后派出排爆警犬搜查，但并未发现爆炸物，德国队球员随后返回酒店。</span></font></font></font></p>
+<p>
+<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">周五晚间的比赛并未受到袭击事件的影响，最后以法国队</span></font></font><font face="ÀŒÃÂ, serif"><font size="3" style="font-size: 13pt">2</font></font><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">：</span></font></font><font face="ÀŒÃÂ, serif"><font size="3" style="font-size: 13pt">0</font></font><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">战胜德国队。</span></font></font></font></p>
+<p>
+<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">但比赛结束后，球场广播员以“场外事件”为由，提示球迷避开一些特定出口，但并未进一步解释缘由。人群起初出现暂时慌乱情绪，但此后人们互相搀扶离开，并通过手机了解最新事态发展。也有部分球迷出于担心，而不愿离开球场。</span></font></font></font></p>
+</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H5W0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：以施密特为榜样</a>
 </h2>
 <p>
@@ -786,78 +866,6 @@ rechts
 欧委会主席容克表示，欧盟国家应向新设置的非洲紧急基金投入更多资金。容克昨天在马耳他首都瓦莱塔指出，欧委会已拨出１８亿欧元，"但这一数字远远不够"。他批评说，迄今，全部２８个成员国中有２５个国家表示愿意向该基金提供资金，但数量都不大。</p>
 <p>
 联合国秘书长潘基文日前警告说，不能以开发援助资金转用于难民。潘基文在纽约表示，如果在这一困难的时刻挪用那些对穷困地区来说必不可少的开发资金，"有可能只会使挑战变得更严峻"，"谁要是缩减开发援助，以应付难民潮，只会适得其反，只会导致产生一种怪圈，对世界各地千百万弱势人群的健康、教育和追求好一些的生活的机会造成影响"。一段时间以来，多个国家宣布，为能为收容难民融资，将缩减开发援助资金。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H4lm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体:环保远虑 经济近忧</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)<b>德国《世界报》</b>驻华记者以"中国悼念'老朋友'施密特"为题，关注了中国国内对刚刚去世的德国前总理施密特(Helmut Schmidt)的悼念。</p>
-<p>
-"北京高规格悼念德国前总理施密特，而且其方式也不寻常。国家主席习近平以及总理李克强都不仅仅以职务身份，还以个人身份进行了吊唁。值得注意的是，周三晚的央视《新闻联播》也在首要位置播发了这两位国家领导人的唁电。" </p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18846250/17563133" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17563133_404,00.jpg" alt="Helmut Schmidt und Ehefrau Loki in China " title="1975年施密特以总理身份访华"></a>
-<p>1975年施密特以总理身份访华</p>
-</div> <p>
-作为一档通常只注重国内政治内容的新闻节目，《新闻联播》随后还播出了介绍施密特生平的短片，并将他称作"中国人民的老朋友"。各大报刊则刊文赞扬施密特撰写的有关中国的书籍与文章。《环球时报》认为施密特代表了 "独特而深刻的立场与观点"。施密特的著作也都被译成了中文，获得了相当高的销量。在微博等社交平台上，许多网友也为这位德国社民党人点了蜡烛。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%8F%91%E5%94%81%E7%94%B5%E6%82%BC%E5%BF%B5%E5%BE%B7%E5%9B%BD%E5%89%8D%E6%80%BB%E7%90%86%E6%96%BD%E5%AF%86%E7%89%B9/a-18842811" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平发唁电悼念德国前总理施密特</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国前总理施密特去世后，欧洲国家和欧盟机构代表对施密特的历史贡献做出了肯定。包括习近平在内的多个国家领导人向德国政府发来唁电。 (11.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E6%96%BD%E5%AF%86%E7%89%B9%E6%AF%9B%E6%B3%BD%E4%B8%9C%E7%AD%89/a-18844289" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泽林视点：施密特、毛泽东等</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国之声专栏作者泽林认为，没有哪一名德国政治家像赫尔穆特·施密特这样从那么早就开始一直如此密切地关注中国的发展。 (11.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B2%88%E9%98%B3%E9%81%87%E6%9C%80%E9%87%8D%E9%9B%BE%E9%9C%BE-%E9%83%BD%E6%98%AF%E4%BE%9B%E6%9A%96%E6%83%B9%E7%9A%84%E7%A5%B8/a-18835784" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">沈阳遇最重雾霾 都是供暖惹的祸？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>作为中国老工业基地的辽宁几天来空气污染持续爆表，尤其是省会沈阳空气质量已达极度危险水平，全城12小时陷入雾霾。网民发问，难到是供暖惹的祸？ (09.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-而审查官则密切注意中国社交媒体，确保只有对施密特的正面言论才能出现在网上。对于中国的维权人士而言，施密特是一个充满争议的人物。他们批评施密特对北京政权侵犯人权行为的理解，而他抨击西方指手画脚的言论，也饱受人权人士的非议。施密特对89年六四事件的言论，也备受批评。对于施密特的批评言论根本不为微博所容。</p>
-<p>
-<b>德国《商报》</b>则将目光投向了中国东北近日肆虐的雾霾。文章以"中国有多脏"为题，指出中国虽然在环保领域雄心勃勃，但是真正的考验还在后头。</p>
-<p>
-"关键问题是，如果中国的经济增长率进一步跌破6.5%，北京当局会作出怎样的反应。这不仅仅事关经济刺激方案，还事关生态转型与经济增长之间的关系。如果届时环保意味着工作岗位的流失，中央政府是否还会坚持严格的环保法规？"</p>
-<p>
-文章接着以东北地区为例，指出东北是经济转型中牺牲最大的地区。"辽宁省、黑龙江省的经济陷入了衰退，大规模的失业难以避免。现在，不少人呼吁在推行环保新规时，留出更多的过渡时间。而与此同时，入冬以来，东北地区的雾霾令人窒息。上周末沈阳的细颗粒物浓度达到了1200ppm，甚至还有一监测点测到了1400ppm的峰值。绿色和平将其称为雾霾新纪录。"</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18846250/18835799" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18835799_404,00.jpg" alt="China Luftverschmutzung Smog in Shenyang" title="雾霾中的沈阳"></a>
-<p>雾霾中的沈阳</p>
-</div> <p>
-作者在文末写道："中国有机会去兑现其绿色未来的承诺，中央政府制订了雄心勃勃的目标，还有望成为巴黎气候会议上的推动性力量。我们也只能希望，即便中国在经济陷入困境时，也依然能坚持这样的目标。这既符合中国的利益，也是全球各国的利益所在。"</p>
-<p>
-[摘编自其他媒体的内容，不代表德国之声的立场或观点]</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
