@@ -72,7 +72,7 @@
 [摘编自其他媒体的内容，不代表德国之声的立场与观点]</p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5qK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国队球员返回家中 德荷比赛待定</a>
 </h2>
@@ -173,7 +173,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5mo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎恐袭阴影下的叙利亚问题国际会议</a>
 </h2>

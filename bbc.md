@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_world_paris_street" target="bbc-mirror">实地报道：受袭后的巴黎一片死寂</a>
+</h2>
+<p>BBC中文网驻巴黎特约记者翁素云实地报道法国首都受到连环袭击之后的景象。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_skorea_protest" target="bbc-mirror">抗议者和警察在首尔街头发生冲突</a>
+</h2>
+<p>韩国爆发近年来最大规模街头抗议，安全部队人员和抗议者在街头发生冲突。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151114_china_xi_g20_turkey" target="bbc-mirror">习近平抵达土耳其参加G20峰会</a>
 </h2>
 <p>习近平抵达土耳其安塔利亚准备参加G20峰会。预计国际反恐将成为首要议题。</p>
@@ -39,13 +51,13 @@
 </h2>
 <p>“伊斯兰国”2014年迅速占据叙利亚和伊拉克大片领土，跃居国际舞台。如今又宣布发动巴黎连环攻击。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151114_chinese_embassy_paris" target="bbc-mirror">中国驻法使馆：尚无公民伤亡通报</a>
 </h2>
 <p>中国使馆建议在巴黎中国公民提高防范意识，并建议游客今日尽量不要外出旅游。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151114_paris_xinjiang" target="bbc-mirror">新疆警方巴黎袭击时宣布“反恐战果”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_live_paris_attacks" target="bbc-mirror">滚动播报：巴黎袭击 127死180伤</a>
 </h2>
 <p>法国巴黎发生连环袭击与劫持人质事件，死伤惨重。总统奥朗德宣布全国进入“紧急状态”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_live_paris_attacks" target="bbc-mirror">滚动播报：法国巴黎连环袭击</a>
-</h2>
-<p>法国巴黎发生连环袭击与劫持人质事件，死伤者众。总统奥朗德宣布全国进入“紧急状态”，并关闭边界。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_live_paris_attacks" target="bbc-mirror">滚动播报：巴黎袭击是“战争行为”</a>
-</h2>
-<p>法国巴黎连环袭击事件死伤惨重。总统奥朗德称袭击是“伊斯兰国”战争行为。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
