@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151114_chinese_embassy_paris" target="bbc-mirror">中国驻法使馆：尚无公民伤亡通报</a>
+</h2>
+<p>中国使馆建议在巴黎中国公民提高防范意识，并建议游客今日尽量不要外出旅游。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151114_paris_xinjiang" target="bbc-mirror">新疆警方巴黎袭击时宣布“反恐战果”</a>
 </h2>
 <p>周五巴黎发生恶性连环袭击之际，中国警方宣布在新疆“取得反恐重大战果”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_paris_shooting" target="bbc-mirror">法国巴黎市中心发生枪击事件 造成伤亡</a>
 </h2>
 <p>此外，位于巴黎北部的法兰西体育场附近的一座酒吧发生爆炸，目前还不清楚这两起事件是不是有牵连。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_paris_shooting" target="bbc-mirror">巴黎发生枪击和爆炸 至少40人死亡</a>
-</h2>
-<p>还有消息称，在Bataclan区一家音乐厅发生劫持人质事件，大约100人遭到劫持。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
