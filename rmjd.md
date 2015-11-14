@@ -37,7 +37,7 @@
       
       </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//yongguandangan/20151111/15233.html" target="rmjd-mirror">北京市委副书记吕锡文被查 </a>
 </h2>
@@ -314,7 +314,7 @@
       
       </p>
 <p>
-	<small> ============== 16天前</small>
+	<small> ============== 17天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//shehuijilu/20151025/15224.html" target="rmjd-mirror">被拐18年，她终于找到回家的路 </a>
 </h2>
