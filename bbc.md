@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_attack_chinese_reax" target="bbc-mirror">巴黎连环袭击：习近平向奥朗德致慰问电</a>
+</h2>
+<p>中国国家主席习近平就巴黎遇袭事件致电法国总统奥朗德，表示中国愿同国际社会一道共同打击恐怖主义。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_russia_athletics_suspension" target="bbc-mirror">俄罗斯被暂时禁止参加田径国际赛事</a>
+</h2>
+<p>由于俄罗斯面临的禁药指控，国际田联（IAAF）作出迄今为止最严厉的制裁措施，暂时禁止该国田径运动员参加国际赛事，包括奥运会。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_shooting_japan_reax" target="bbc-mirror">巴黎多起恐袭事件震惊日本 当局提升警戒</a>
 </h2>
 <p>巴黎多处遭遇恐怖袭击的事件震惊日本社会，周六（11月14日）到下午为止，事件成为日本各大传媒不断滚动、更新的头条。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_yao_gang_under_investigation" target="bbc-mirror">证督会副主席姚刚涉嫌“严重违纪”被查</a>
 </h2>
 <p>中共纪律检查机关宣布，中国证券监督管理委员会副主席姚刚涉嫌“严重违纪”，目前正接受调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_tw_xi-ma_meeting_no_secret" target="bbc-mirror">马英九称习马会＂绝无黑箱＂</a>
-</h2>
-<p>台湾总统马英九召开记者会说，他与中国国家主席习近平在新加坡的会面，绝无黑箱且得到了台湾人民与国际上的支持。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_burma_eletion_explainer" target="bbc-mirror">缅甸2015年大选：谁将出任总统</a>
-</h2>
-<p>到目前为止，民盟已经赢得了它所需要的三分之二的选票，来控制上下议院，并选出下届总统。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
