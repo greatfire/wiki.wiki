@@ -21,7 +21,7 @@
 </h2>
 <p>这名男子现年41岁，来自法国旺多姆，被捕前把一件物品扔到了盖特威克机场北候机楼的一个垃圾箱里。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_france_train_derail" target="bbc-mirror">法国高速列车出轨 5人死亡 7人受伤</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>11月13日晚，巴黎多处同时发生连环枪击和炸弹袭击，法国宣布进入全国紧急状态。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_attack_chinese_reax" target="bbc-mirror">巴黎连环袭击：习近平向奥朗德致慰问电</a>
 </h2>

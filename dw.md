@@ -56,7 +56,7 @@
 而在周六，阿萨德就巴黎恐怖袭击向西方喊话，认为西方对恐怖主义的蔓延也负有责任。他说，周五发生在巴黎的恐怖袭击和五年来叙利亚所经历的事情不可分割，"以法国为首的西方国家之错误政策也为恐怖主义的扩散推波助澜。"</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5sk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：向欧洲宣战</a>
 </h2>
