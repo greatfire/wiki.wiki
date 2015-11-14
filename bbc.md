@@ -87,7 +87,7 @@
 </h2>
 <p>11月13日晚，巴黎多处同时发生连环枪击和炸弹袭击，法国宣布进入全国紧急状态。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_attack_chinese_reax" target="bbc-mirror">巴黎连环袭击：习近平向奥朗德致慰问电</a>
 </h2>
@@ -105,13 +105,13 @@
 </h2>
 <p>巴黎多处遭遇恐怖袭击的事件震惊日本社会，周六（11月14日）到下午为止，事件成为日本各大传媒不断滚动、更新的头条。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_shooting_japan_reax" target="bbc-mirror">巴黎多起袭击事件震惊日本 当局提升警戒</a>
 </h2>
 <p>巴黎多处遭遇袭击事件震惊日本社会，周六（11月14日）到下午为止，事件成为日本各大传媒不断滚动、更新的头条。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_gal_paris_shootings_explosions" target="bbc-mirror">图辑：巴黎连环枪击和炸弹袭击</a>
 </h2>
