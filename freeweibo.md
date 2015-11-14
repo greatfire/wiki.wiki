@@ -20,6 +20,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://freeweibo.com/weibo/3909238029897027" target="freeweibo-mirror">那些恨美国的人，通常只是看过美剧、好莱坞大片和洋毛片，接触过…</a>
+</h2>
+<p>那些恨美国的人，通常只是看过美剧、好莱坞大片和洋毛片，接触过不少美国汽车，见过他大大跟美国奥黑握手，除此以外，没机会啥其他接触。//@大藏布:转发微博</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3909170006763306" target="freeweibo-mirror">#解读巴黎恐怖袭击#//@早睡早起的老头://@斯韦爵: /…</a>
 </h2>
 <p>#解读巴黎恐怖袭击#//@早睡早起的老头://@斯韦爵: //@海子cn3:2014年6月，IS宣布建国，将新疆纳入版图。<br><br>RE: 该单位被网友戏称为isis住天朝宣传部<br><img src="http://ww1.sinaimg.cn/large/52038d40gw1ey0gpovfzkj20f90lx40k.jpg"></p>
@@ -42,7 +48,7 @@
 </h2>
 <p>对比一下，幸福，感谢。//@府天的微博: [good]//@笑笑努力抽苗: 致敬//@菁瓜:致敬//@丞_素乌冬绝配咖喱:致敬//@RainWong02: //@ChAosdEm9N://@工口光环://@万智锦鲤型石秋瞳改二: //@凛冬冥: 这条要转，致敬//@不止之雨://@风小餮tie:中国不是没有危险，只是危险被一些人挡在了远离我们的地方。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3909123701253486" target="freeweibo-mirror">马赛克好评！点赞！</a>
 </h2>
@@ -78,7 +84,7 @@
 </h2>
 <p>神评 //@谓贤:正常社会要养党？//@杨子评:转发微博<br><br>RE: 环球时报说是因为人们把正常社会里用来养两三个孩子的钱用来养一个孩子了，所以才会嚷嚷“养不起”，还说这才是畸形的教育。网友神回复：人们把正常社会里用来养两三个党的钱用来养一个党了，所以才会民不聊生，这才是畸形的国家。<br><img src="http://ww3.sinaimg.cn/large/c6477a12gw1exzmuvqkezj20h809ujt6.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3909071368974422" target="freeweibo-mirror">赞同最右。//@心儿吃浪分店: 最右→_→//@五月花号在幂…</a>
 </h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3908799930323330" target="freeweibo-mirror">SPAM 七年了。//@诗人刀哥:回复@李军林导演:还要四年…</a>
 </h2>
 <p>SPAM 七年了。//@诗人刀哥:回复@李军林导演:还要四年啊？//@李军林导演:四年后，刘先生就出来了。<br><br>RE: 新京报：关押刘晓波的辽宁锦州监狱副监狱长在家自缢身亡。<br><img src="http://ww3.sinaimg.cn/large/55758575jw1exz1ppo0jgj20ku112teh.jpg"></p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3908799762676663" target="freeweibo-mirror">SPAM 回复@李军林导演:还要四年啊？//@李军林导演:四…</a>
-</h2>
-<p>SPAM 回复@李军林导演:还要四年啊？//@李军林导演:四年后，刘先生就出来了。<br><br>RE: 新京报：关押刘晓波的辽宁锦州监狱副监狱长在家自缢身亡。<br><img src="http://ww3.sinaimg.cn/large/55758575jw1exz1ppo0jgj20ku112teh.jpg"></p>
 <p>
 	<small> ============== 1天前</small>
 </p>
