@@ -28,7 +28,7 @@
 按照计划，这段高铁线路应在2016年4月正式通车，届时，从斯特拉斯堡前往巴黎只需要1小时50分钟左右，比现在缩短了半个小时。德国慕尼黑、斯图加特、法兰克福等地前往巴黎的高铁列车也有望提速。</p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5uW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚问题国际会议 各方达成一致</a>
 </h2>
@@ -319,7 +319,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5XK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“伊斯兰国”对巴黎恐怖袭击负责</a>
 </h2>
