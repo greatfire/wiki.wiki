@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_france_train_derail" target="bbc-mirror">法国高速列车出轨 5人死亡 7人受伤</a>
+</h2>
+<p>一列法国高速列车在斯特拉斯堡附近出轨，造成5人死亡，7人受伤。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_world_paris_street" target="bbc-mirror">实地报道：受袭后的巴黎一片死寂</a>
 </h2>
 <p>BBC中文网驻巴黎特约记者翁素云实地报道法国首都受到连环袭击之后的景象。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_skorea_protest" target="bbc-mirror">抗议者和警察在首尔街头发生冲突</a>
 </h2>
@@ -33,7 +39,7 @@
 </h2>
 <p>习近平抵达土耳其安塔利亚准备参加G20峰会。预计国际反恐将成为首要议题。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_taiwan_dpp_deputy_chan" target="bbc-mirror">“蔡英文竞选副手确定是陈建仁”</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>周五巴黎发生恶性连环袭击之际，中国警方宣布在新疆“取得反恐重大战果”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_is_responsability" target="bbc-mirror">奥朗德：伊斯兰国要为巴黎袭击负责</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_attack_chinese_community" target="bbc-mirror">巴黎袭击：当地华人“不敢外出”</a>
 </h2>
 <p>巴黎全城进入紧急状态，当地的华裔居民以及中国游客均表示，未来几天可能会避免外出。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_live_paris_attacks" target="bbc-mirror">滚动播报：巴黎袭击 127死180伤</a>
-</h2>
-<p>法国巴黎发生连环袭击与劫持人质事件，死伤惨重。总统奥朗德宣布全国进入“紧急状态”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
