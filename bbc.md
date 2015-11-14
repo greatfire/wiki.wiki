@@ -27,7 +27,7 @@
 </h2>
 <p>法国巴黎发生连环袭击与劫持人质事件，死伤者众。总统奥朗德宣布全国进入“紧急状态”，并关闭边界。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_paris_shooting" target="bbc-mirror">法国巴黎市中心发生枪击事件</a>
 </h2>
