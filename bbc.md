@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151114_china_xi_g20_turkey" target="bbc-mirror">习近平抵达土耳其参加G20峰会</a>
+</h2>
+<p>习近平抵达土耳其安塔利亚准备参加G20峰会。预计国际反恐将成为首要议题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_taiwan_dpp_deputy_chan" target="bbc-mirror">“蔡英文竞选副手确定是陈建仁”</a>
 </h2>
 <p>蔡英文竞选总部主委陈菊证实，蔡英文的副手就是中央研究院副院长陈建仁。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>周五巴黎发生恶性连环袭击之际，中国警方宣布在新疆“取得反恐重大战果”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_is_responsability" target="bbc-mirror">奥朗德：伊斯兰国要为巴黎袭击负责</a>
 </h2>
@@ -125,15 +131,9 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_live_paris_attacks" target="bbc-mirror">滚动播报：巴黎袭击 128死180伤</a>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_live_paris_attacks" target="bbc-mirror">滚动播报：巴黎袭击是“战争行为”</a>
 </h2>
-<p>法国巴黎发生连环袭击与劫持人质事件，死伤惨重。总统奥朗德宣布全国进入“紧急状态”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_paris_shooting" target="bbc-mirror">法国巴黎市中心发生枪击事件</a>
-</h2>
-<p>法国巴黎市中心一家酒吧发生枪击事件，造成人员伤亡。</p>
+<p>法国巴黎连环袭击事件死伤惨重。总统奥朗德称袭击是“伊斯兰国”战争行为。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
