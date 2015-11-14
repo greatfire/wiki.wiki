@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_is_responsability" target="bbc-mirror">奥朗德：伊斯兰国要为巴黎袭击负责</a>
+</h2>
+<p>法国总统奥朗德发表电视讲话，指责伊斯兰国组织对巴黎袭击负责，并誓言将做出反击。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_internationalrex" target="bbc-mirror">巴黎袭击：国际社会纷纷作出反应</a>
 </h2>
 <p>梵蒂冈发表声明，形容巴黎袭击是“对全人类的袭击”。中国国家主席习近平也向法国总统奥朗德致电慰问。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>法国巴黎多地同一天发生枪击和炸弹袭击，已有超过120人死亡；总统奥朗德宣布全国进入“紧急状态”，并同时关闭法国边界。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_attack_chinese_community" target="bbc-mirror">巴黎袭击：当地华人“不敢出外”</a>
 </h2>
@@ -81,13 +87,13 @@
 </h2>
 <p>法国巴黎发生连环袭击与劫持人质事件，死伤者众。总统奥朗德宣布全国进入“紧急状态”，并关闭边界。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_live_paris_attacks" target="bbc-mirror">滚动播报：巴黎袭击 128死180伤</a>
 </h2>
 <p>法国巴黎发生连环袭击与劫持人质事件，死伤惨重。总统奥朗德宣布全国进入“紧急状态”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_paris_shooting" target="bbc-mirror">法国巴黎市中心发生枪击事件</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_tw_us_visit_richard_bush" target="bbc-mirror">卜睿哲:蔡英文两岸政策有疑问</a>
 </h2>
 <p>国民党主席、台湾总统候选人朱立伦在华盛顿与美国专家会谈后，主持会谈的前美国在台协会理事主席卜睿哲向媒体报告了会谈情况。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_is_militant_strike_success" target="bbc-mirror">美国确信对“圣战者约翰”空袭获得成功</a>
-</h2>
-<p>美国国防部发言人说，美国“有理由确信”，伊斯兰国（IS）武装分子“圣战者约翰”已经在美军针对他发动的无人机空袭中死亡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
