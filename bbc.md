@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_france_train_derail" target="bbc-mirror">法国高速列车试车出轨 至少7人死亡</a>
+</h2>
+<p>当地警方和法国铁路公司说，事件发生在星期六（11月14日），这列火车当时正在从巴黎到斯特拉斯堡的新线路上试车。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_world_paris_street" target="bbc-mirror">实地报道：受袭后的巴黎一片死寂</a>
 </h2>
 <p>BBC中文网驻巴黎特约记者翁素云实地报道法国首都受到连环袭击之后的景象。</p>
@@ -99,7 +105,7 @@
 </h2>
 <p>由于俄罗斯面临的禁药指控，国际田联（IAAF）作出迄今为止最严厉的制裁措施，暂时禁止该国田径运动员参加国际赛事，包括奥运会。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_shooting_japan_reax" target="bbc-mirror">巴黎多起恐袭事件震惊日本 当局提升警戒</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_attack_chinese_community" target="bbc-mirror">巴黎袭击：当地华人“不敢出外”</a>
-</h2>
-<p>巴黎全城进入紧急状态，当地的华裔居民以及中国游客均表示，未来几天可能会避免外出。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_attack_chinese_community" target="bbc-mirror">巴黎袭击：当地华人“不敢外出”</a>
 </h2>
 <p>巴黎全城进入紧急状态，当地的华裔居民以及中国游客均表示，未来几天可能会避免外出。</p>
 <p>
