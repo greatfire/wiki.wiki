@@ -17,6 +17,73 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H5ha?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“同巴黎一起哭泣”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"在此法国人民悲伤的时刻，我谨代表中国政府和人民，并以我个人的名义，对这一野蛮行径予以最强烈的谴责，向不幸遇难者表示深切的哀悼，向伤员和遇难者家属表示诚挚的慰问"，中国党和国家一把手习近平在致法国总统奥朗德的慰问电中这样说。</p>
+<p>
+据中国官媒报道，习近平称，中国愿同法国及国际社会一道，加强安全领域合作，共同打击恐怖主义，维护各国人民生命安全。</p>
+<p>
+<b>"对全人类的袭击"</b></p>
+<p>
+在周五（11月13日）的袭击事件发生后，美国总统奥巴马第一时间做出反应，称其是"试图恐吓民众、令人发指的行径"，同时表示将给予法国一切所需要的帮助。奥巴马还称，这是"对全人类的袭击"。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18849834/18849683" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18849683_404,00.jpg" alt="Angela Merkel zu den Terroranschlägen in Frankreich " title="默克尔对法国说：“德国能感受到你们的痛苦和悲恸。”"></a>
+<p>默克尔对法国说：“德国能感受到你们的痛苦和悲恸。”</p>
+</div> <p>
+英国首相卡梅伦、土耳其总理达武特奥卢和德国总理默克尔也使用了类似的字眼，表达对法国的支持。</p>
+<p>
+默克尔在当地时间周六早晨向法国表示团结："德国能感受到你们的痛苦和悲恸。我们与你们一同哭泣。"</p>
+<p>
+与奥巴马一样，默克尔同样许诺将给予全力支持，她将在周六与德国各部长会晤，对局势进行商议。与此同时，这位德国女总理谴责这场已经造成120多人死亡的袭击事件是对自由的攻击。</p>
+<p>
+<b>"</b><b>Cette fois, c'est la guerre</b><b>"(这一次，是战争）</b></p>
+<p>
+罗马天主教廷也在周六声明中谴责袭击是"令人发指的恐怖主义暴力"，并称要对这类"谋杀式的仇恨"做出坚决回应。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18849834/18849783" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18849783_401,00.jpg" alt="Nach Attentaten von Paris Presse" title="《巴黎人报》头版大标题写道：Cette fois, c'est la guerre(这一次，是战争）"></a>
+<p>《巴黎人报》头版大标题写道："Cette fois, c'est la guerre"(这一次，是战争）</p>
+</div> <p>
+俄罗斯总统普京和伊朗总统鲁哈尼也谴责袭击是"没有人性的罪行"。普京同时表示，做好了协助调查的准备。</p>
+<p>
+欧委会主席容克则表达了对法国民众的信心，称相信法国民众能够再次战胜浩劫。</p>
+<p>
+11月14日清晨，刚出版的《巴黎人报》头版大标题"Cette fois, c'est la guerre"(这一次，是战争）。</p>
+<p>
+<b>"我们不会向恐惧让步"</b></p>
+<p>
+对于巴黎民众而言，则是不安情绪中掺杂着恐惧、愤怒和反抗。查尔斯是
+<a href="http://dw.com/zh/%E5%A5%A5%E6%9C%97%E5%BE%B7%E6%8C%87%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E5%AF%B9%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E8%B4%9F%E8%B4%A3/a-18849198">周五晚发生人质劫持事件、造成百余人丧生的巴塔克兰音乐厅</a>
+的一名观众。他对法新社说："生活还将继续，我们不会向恐惧让步。让他们（恐怖分子们）去见鬼吧！"</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18849834/18849677" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18849677_404,00.jpg" alt="Frankreich Terror in Paris " title="恐怖袭击后的巴黎"></a>
+<p>恐怖袭击后的巴黎</p>
+</div> <p>
+在推特上，网民发起了"PrayForParis"（"为巴黎祈祷"）的标签，向法国民众展示团结。</p>
+<p>
+据音乐厅现场目击者称，袭击者在开枪时高呼"真主至上"（Allahu akbar）的口号，并称这是对法国在叙利亚军事行动的报复。</p>
+<p>
+在中国社交媒体和脸书（Facebook）上，一些网友直接将矛头指向伊斯兰教，甚至德、法等国的难民政策。另一些网友则强调，恐怖主义不分肤色、信仰、种族，"是对人性的仇恨"。</p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H5hY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：不能让恐怖分子得胜</a>
 </h2>
 <p>
@@ -881,18 +948,6 @@ rechts
 美国政府日前发表声明，要求修改缅甸宪法，从而能使得到多数缅甸民众支持的昂山素季有望成为国家总统。</p>
 <p>
 奥巴马总统外交事务顾问罗德斯（Ben Rhodes）强调，华盛顿近年来一再指出，修宪是在缅甸这个东南亚国家全面转向民主、文职政府制度的一大前提。他指出，现行宪法的相关条文禁止昂山素季竞选总统，在此次选举中，仍有四分之一席位预留给了军方。罗德斯表示，这一问题最终必须由缅甸政治家和人民加以解决。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H4xe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸最大在野党获新议会绝对多数</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）诺贝尔和平奖得主昂山素季所在的缅甸最大在野党-全国民主联盟（NLD）正式赢得上周日举行的大选。根据全国选举委员会今天（11月13日）公布的正式计票结果，全国民主联盟将在新议会中拥有348席，其中，在总共298席的下院中获238席，总共133席的上院中获110席，从而拥有绝对多数，并能够决定该国下届总统的人选。</p>
-<p>
-消息传来之日正值前军政府解除对昂山素季多年软禁满5年。上周日，缅甸选民25年来首次举行自由选举，确定新议会的组成。选举结果显示，多数选民明确拒绝亲近军方的执政党-联邦巩固与发展党（USD）。</p>
 
 </p>
 <p>
