@@ -80,7 +80,7 @@
 <font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">周五晚</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">间</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">的比</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">赛并未受到袭击事件的影响，</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">最后以法国</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">队</span></font></font></font></span></font></font><font color="#3e3e3e"><font face="Arial, serif"><font size="3"><span lang="de-DE">2</span></font></font></font><font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">：</span></font></font></font></span></font></font><font color="#3e3e3e"><font face="Arial, serif"><font size="3"><span lang="de-DE">0</span></font></font></font><font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">战胜德国队。</span></font></font></font></span></font></font></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5XK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎发生连环恐怖袭击事件  上百人死亡</a>
 </h2>
@@ -160,7 +160,7 @@
 <font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">但比赛结束后，球场广播员以“场外事件”为由，提示球迷避开一些特定出口，但并未进一步解释缘由。人群起初出现暂时慌乱情绪，但此后人们互相搀扶离开，并通过手机了解最新事态发展。也有部分球迷出于担心，而不愿离开球场。</span></font></font></font></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5XK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥朗德指“伊斯兰国”对恐怖袭击负责</a>
 </h2>
@@ -245,7 +245,7 @@
 比赛结束后，球场广播员以“场外事件”为由，提示球迷避开一些特定出口，但并未进一步解释缘由。人群起初出现暂时慌乱情绪，但此后人们互相搀扶离开，并通过手机了解最新事态发展。也有部分球迷出于担心，而不愿离开球场。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5W0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：以施密特为榜样</a>
 </h2>
