@@ -57,31 +57,31 @@
 </h2>
 <p>法国巴黎市中心一家酒吧发生枪击事件，造成人员伤亡。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_paris_shooting" target="bbc-mirror">法国巴黎发生枪击和爆炸事件 造成伤亡</a>
 </h2>
 <p>法国警方表示，法国首都巴黎星期五（11月13日）晚间发生枪击和爆炸事件，至少造成18人死亡。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_paris_shooting" target="bbc-mirror">巴黎发生枪击和爆炸事件 数十人死亡</a>
 </h2>
 <p>法国警方表示，法国首都巴黎星期五（11月13日）晚间发生枪击和爆炸事件，造成数十人人死亡。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_paris_shooting" target="bbc-mirror">法国巴黎市中心发生枪击事件 造成伤亡</a>
 </h2>
 <p>此外，位于巴黎北部的法兰西体育场附近的一座酒吧发生爆炸，目前还不清楚这两起事件是不是有牵连。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_paris_shooting" target="bbc-mirror">巴黎发生枪击和爆炸 至少40人死亡</a>
 </h2>
 <p>还有消息称，在Bataclan区一家音乐厅发生劫持人质事件，大约100人遭到劫持。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_russia_doping" target="bbc-mirror">俄国称将就反兴奋剂同国际田联全面合作</a>
 </h2>
