@@ -48,7 +48,7 @@
 </h2>
 <p>//@迟夙生律师: //@天地律师:这孙子也被销号了！[哈哈]<br><br>RE: 【点评巴黎恐怖袭击之后】著名爱国主义教育普及专家，优秀道德模范，党和人民的好孙子。@杨三材 失联了！[吃惊]<br><img src="http://ww4.sinaimg.cn/large/0068kcoQgw1ey0gj9c4faj30yi1pc4ba.jpg"></p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3909079749285443" target="freeweibo-mirror">该单位被网友戏称为isis住天朝宣传部</a>
 </h2>
@@ -84,7 +84,7 @@
 </h2>
 <p>恐怖主义的恐怖在你不接受他的信仰就得接受他的毁灭。IS是急性的，马列是慢性的。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3908861398063806" target="freeweibo-mirror">河北人上次掩护了一个三鹿，这次又掩护卓达。牛吹大了也有不能破…</a>
 </h2>

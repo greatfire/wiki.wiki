@@ -53,7 +53,7 @@
 
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5mo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎恐袭阴影下的叙利亚问题国际会议</a>
 </h2>
@@ -90,7 +90,7 @@
 李京慧/乐然 (路透社、德新社、法新社、美联社)</p>
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5j3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯遭国际田联严厉制裁全面禁赛</a>
 </h2>
