@@ -17,6 +17,63 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H5qd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：竞争对手正在成长</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) <b>瑞士《新苏黎世报》</b>以"人民币又跨越了一个障碍"为题，注意到了国际货币基金组织建议将人民币纳入特别提款权的一篮子货币中。</p>
+<p>
+"如果该组织执行董事会采纳了这一建议，中国的人民币就将获得全球储备货币的地位。国际货币基金组织每五年对一揽子货币的组成与权重进行评估。一国货币要被纳入特别提款权中，必须符合可自由使用这一前提，且其发行国也必须是全球最重要的出口国之一。"</p>
+<p>
+"重要出口国这一前提中国早已满足。而根据国际货币基金组织总裁拉加德(Christine Lagarde)所称，人民币现在也符合了自由使用这一前提。根据该组织的定义，自由使用意味着该货币在国际交易支付中被广泛使用，且在各主要外汇市场中都被广泛交易。"</p>
+<p>
+"人民币将成为继美元、欧元、英镑、日元之后的第五种一篮子储备货币。根据国际货币基金组织早先的一项分析研究，人民币将在这一篮子货币中获得大约15%的权重。执行董事会将在11月30日作出最终决定，并有望于2016年10月生效。" </p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BA%BA%E6%B0%91%E5%B8%81%E8%87%AA%E7%94%B1%E5%85%91%E6%8D%A2%E5%B0%86%E5%86%99%E5%85%A5%E5%8D%81%E4%B8%89%E4%BA%94/a-18824179" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">人民币自由兑换将写入“十三五”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>根据中国媒体公布的有关十三五规划的最新文件，中国计划到2020年实现人民币的自由兑换。 (03.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E9%A6%96%E6%9E%B6%E5%9B%BD%E4%BA%A7%E5%AE%A2%E6%9C%BAc919%E6%8F%AD%E5%BC%80%E7%A5%9E%E7%A7%98%E9%9D%A2%E7%BA%B1/a-18821656" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国首架国产客机C919揭开神秘面纱</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>11月2日，中国自主研发的首架大客机C919在上海浦东基地总装下线。对于一直希望拥有本土客机，与波音、空客竞争的中国当局而言，这具有里程碑意义。 (02.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+文章认为，这一建议被决定采纳的机会很大。"就在一周前，美国财长雅各布·卢(Jacob Lew)还对中国副总理汪洋许诺说，只要中国货币符合国际货币基金组织的标准，美国支持人民币被纳入特别提款权之一的货币。"</p>
+<p>
+<b>《汉堡晚报》</b>将目光投向了汉堡市长朔尔茨(Olaf Scholz)的中国之行。他周四(11月12日)参观访问了位于上海的中国商飞集团。</p>
+<p>
+"就在10天前，中国商飞为其中程客机C919下线举行了庆典，不少汉堡人认为这是对空客最畅销的A320客机宣战(A320的主要总装线位于汉堡的空客工厂)。……朔尔茨则积极看待这一新的竞争。今后10年，中国对中程客机的需求预计将有3000架，朔尔茨认为，各大飞机制造商都能从这一迅猛增长中有所获益。汉堡市长同时也强调，就目前而言，A320的地位'无可撼动'。但是业内人士却对此忧心忡忡，毕竟A320销量的1/5都是前往中国。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18850395/18820566" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18820566_404,00.jpg" alt="China Passagierflugzeug C919" title="11月2日，首架C919下线"></a>
+<p>11月2日，首架C919下线</p>
+</div> <p>
+<b>德国《世界报》</b>也注意到了汉堡市长有意让该市的航空制造业与中国商飞开展合作。文章指出："朔尔茨其实别无选择。预计到2020年，中国的中程客机C919就有望投入运营。这一机型最高载客量为174人，从而对畅销的空客A320构成直接竞争。一万多名员工在快马加鞭研制C919，其中七成员工不满35岁。这给随行的汉堡空客工厂主管梅克(Georg Mecke)留下了深刻印象，他说：'一个竞争对手正在成长。'"</p>
+<p>
+[摘编自其他媒体的内容，不代表德国之声的立场与观点]</p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H5qK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国队球员返回家中 德荷比赛待定</a>
 </h2>
 <p>
@@ -153,7 +210,7 @@
 李京慧/乐然 (路透社、德新社、法新社、美联社)</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5j3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯遭国际田联严厉制裁全面禁赛</a>
 </h2>
@@ -940,81 +997,6 @@ $('.share_whatsapp').show();
 <p>
 2013年，人们偶然在巴伐利亚Bad Alexandersbad的一个建筑工地发现了2具婴儿的尸体。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H58k?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“圣战者约翰”或已身亡</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）由于他操着一口"伦敦音"，所以有人管他叫"圣战者约翰"。如今这位真名为恩瓦济的极端残忍恐怖分子可能已经死于美军无人机的一次袭击。英国媒体BBC援引一位不愿意透露姓名的军方人士报道了这一消息。报道称，美国认为，这位来自科威特的英国籍极端分子已经被击毙。</p>
-<p>
-"圣战者约翰"是逊尼派极端武装组织"伊斯兰国"（ＩＳ）最有名的人物之一。２０１４年８月，他第一次出现在显示斩首美国记者弗莱（James Foley）的视频中。这名英国人参与了多次斩首行动。在"伊斯兰国"的相关视频里，他说英语并蒙面出现。</p>
-<p>
-<b>观察机构证实一名英国人死亡</b></p>
-<p>
-美国国防部证实，曾向停留在"伊斯兰国"重镇拉卡（Al-Rakka）的恩瓦济发动无人机轰炸。但没有官方阐明恩瓦济是否已经身亡。美国防部发言人库克（Peter Cook)周五晨间表示："我们目前正在评估昨晚行动的结果"。英国政府声称，在寻找这名恐怖份子的过程中与美军进行了合作。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E6%81%90%E6%80%96%E4%B8%BB%E4%B9%89%E8%A2%AD%E5%87%BB-%E4%B8%80%E4%BA%BA%E8%A2%AB%E6%96%A9%E9%A6%96/a-18543249" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国“恐怖主义”袭击 一人被斩首</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周五上午，至少一名可疑极端伊斯兰分子在法国东部城市里昂附近一家化工厂制造袭击。一人被斩首，其头颅被悬挂在门上。另有至少两人在爆炸中受伤。以色列一名政府部长呼吁法国犹太人尽快“回家”。 (26.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E5%AE%A3%E7%A7%B0%E6%96%A9%E9%A6%96%E4%B8%80%E5%90%8D%E7%BE%8E%E5%9B%BD%E5%85%AC%E6%B0%91/a-18068176" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“伊斯兰国”宣称斩首一名美国公民</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>“伊斯兰国”宣称将美国公民彼得·卡西格斩首，并公布一则视频。 (16.11.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E5%86%8D%E6%AC%A1%E6%9D%80%E5%AE%B3%E8%A5%BF%E6%96%B9%E4%BA%BA%E8%B4%A8/a-17973372" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“伊斯兰国”再次杀害西方人质</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>恐怖组织“伊斯兰国”（IS）再次杀害一名外国人。在互联网上传播的一段视频显示，一名志愿前往叙利亚参加援助工作的英国人、两个孩子的父亲被斩首。 (04.10.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%BA%BA%E8%B4%A8%E6%98%AF%E5%90%A6%E4%B9%9F%E9%9D%A2%E4%B8%B4%E8%A2%AB%E6%96%A9%E9%A6%96%E5%8D%B1%E9%99%A9/a-17957244" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国人质是否也面临被斩首危险？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p> 一名法国人质在阿尔及利亚被杀害之后，两名在菲律宾被绑架的德国人质的安全引更令人担忧。他们面临的危险有多大？他们是否也受到斩首威胁？
-(26.09.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E4%BA%BA%E8%B4%A8%E9%81%AD%E6%96%A9%E9%A6%96-%E5%A5%A5%E6%9C%97%E5%BE%B7%E7%A7%B0%E5%86%B3%E4%B8%8D%E5%B1%88%E6%9C%8D/a-17954522" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国人质遭斩首 奥朗德称决不屈服</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>极端恐怖主义组织“伊斯兰国”及其分支继续行凶，一名法国公民在阿尔及利亚被杀害。 (25.09.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>英国首相卡梅伦（David Cameron）表示，向这位"圣战者约翰"发动空袭"是一件正确的事情"。因为他"有意杀害更多的人……所以这是一次自卫行动。"。卡梅伦声称："目前还无法知道空袭是否成功"。但有多家媒体报道称，卡梅伦表示恩瓦济很有可能在美国周四对叙利亚"伊斯兰国"武装力量发起的空袭中丧生。</p>
-<p>
-叙利亚人权观察机构证实一名"伊斯兰国"高层的英国籍领导人已经身亡。该机构宣称，在最新的一次袭击中，总共有四名ＩＳ组织的极端武装分子被打死。</p>
-<p>
-美国《华盛顿邮报》曾报道称，恩瓦济属于从英国投奔"伊斯兰国"的武装分子之一，这些人在该组织内部被称为"披头士"，与一英国知名的摇滚乐队同名。据称恩瓦济手段残忍，一名曾经的被俘人员透露，恩瓦济也在被ＩＳ捕获的战俘身上动用过"水刑 "（Waterboarding）。</p>
-<p>
-ＢＢＣ曾于今年２月报道称，恩瓦济出生于科威特，多年来一直是英国情报机关关注的对象。但最后他仍然能够前往叙利亚，加入恐怖组织。</p>
-<p>
-据《纽约时报》报道，美国如今加大了对叙利亚东部受ＩＳ控制油田的袭击力度，目的是摧毁"伊斯兰国"武装力量最重要的经济来源之一。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
