@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_gatwick_frenchman_arrest" target="bbc-mirror">英国警察在盖特威克机场逮捕法国嫌疑人</a>
+</h2>
+<p>这名男子现年41岁，来自法国旺多姆，被捕前把一件物品扔到了盖特威克机场北候机楼的一个垃圾箱里。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_france_train_derail" target="bbc-mirror">法国高速列车出轨 5人死亡 7人受伤</a>
 </h2>
 <p>一列法国高速列车在斯特拉斯堡附近出轨，造成5人死亡，7人受伤。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>蔡英文竞选总部主委陈菊证实，蔡英文的副手就是中央研究院副院长陈建仁。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151114_uk_gatwick_evacuation" target="bbc-mirror">伦敦南部大机场疏散 警方逮捕一人</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_attack" target="bbc-mirror">巴黎连环袭击已致逾120人死亡</a>
 </h2>
 <p>法国巴黎多地同一天发生枪击和炸弹袭击，已有超过120人死亡；总统奥朗德宣布全国进入“紧急状态”，并同时关闭法国边界。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_attack_chinese_community" target="bbc-mirror">巴黎袭击：当地华人“不敢出外”</a>
-</h2>
-<p>巴黎全城进入紧急状态，当地的华裔居民以及中国游客均表示，未来几天可能会避免外出。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
