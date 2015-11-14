@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151114_uk_gatwick_evacuation" target="bbc-mirror">伦敦南部大机场疏散 警方逮捕一人</a>
+</h2>
+<p>警方在伦敦南部加特维克机场北候机楼逮捕一名男子，并疏散了整个机场。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/11/151114_is_parisattack" target="bbc-mirror">新闻背景：“伊斯兰国”和巴黎袭击</a>
 </h2>
 <p>“伊斯兰国”2014年迅速占据叙利亚和伊拉克大片领土，跃居国际舞台。如今又宣布发动巴黎连环攻击。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>法国巴黎多地同一天发生枪击和炸弹袭击，已有超过120人死亡；总统奥朗德宣布全国进入“紧急状态”，并同时关闭法国边界。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_attack_chinese_community" target="bbc-mirror">巴黎袭击：当地华人“不敢出外”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_paris_shooting" target="bbc-mirror">法国巴黎发生枪击和爆炸事件 造成伤亡</a>
 </h2>
 <p>法国警方表示，法国首都巴黎星期五（11月13日）晚间发生枪击和爆炸事件，至少造成18人死亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_paris_shooting" target="bbc-mirror">巴黎发生枪击和爆炸事件 数十人死亡</a>
-</h2>
-<p>法国警方表示，法国首都巴黎星期五（11月13日）晚间发生枪击和爆炸事件，造成数十人人死亡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
