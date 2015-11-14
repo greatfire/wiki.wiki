@@ -162,6 +162,91 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1H5XK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥朗德指“伊斯兰国”对恐怖袭击负责</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）世界震惊了，法国进入了紧急状态：周五（11月13日）晚间，巴黎七处地点遭到恐怖袭击。其中巴黎市中心能容纳1500名观众的巴塔克兰音乐厅（Bataclan concert hall）的袭击事件，就导致了约100人死亡。</p>
+<p>
+事发时该音乐厅内正举行一场美国摇滚乐队“Eagles of Death Metal”的音乐会，据称当晚门票销售一空。</p>
+<p>
+多家通讯社引述现场目击者称，袭击者在开枪时高呼“真主至上”（Allahu akbar）的口号，并投掷爆炸物。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18849198/18849524" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18849524_401,00.jpg" alt="Bataclan Paris 2" title="巴黎巴塔克兰音乐厅"></a>
+<p>巴黎巴塔克兰音乐厅</p>
+</div> <p>
+警方对巴塔克兰音乐厅采取了强攻行动。4名袭击者全部身亡。警方称，其中3人死于自杀式炸弹袭击。</p>
+<p>
+此外，巴黎警方表示，当地第十区一家餐馆内发生枪击事件，造成十数人伤亡。</p>
+<p>
+位于巴黎北部的法兰西足球场附近，发生了3起爆炸事件，其中包括一次自杀式炸弹袭击。至少4人在爆炸中丧生，其中包括3名袭击者。</p>
+<p>
+调查者称，在系列袭击中，共有8名袭击者身亡，其中七人是（炸弹袭击）自杀，一人被警方击毙。法国警方周六凌晨表示，袭击者可能已经全部身亡。</p>
+<p>
+<strong>对法国在叙军事行动的报复？</strong></p>
+<p>
+据目击者称，袭击者表示，爆炸是对法国在叙利亚军事行动的报复。当晚在巴塔克兰音乐厅现场的记者亚那扎克（Pierre Janazak）说：“我听到他们（袭击者）对人质说，‘这是奥朗德的过错，是你们总统的过错。他不应该插手叙利亚’。”</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18849198/18849256" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18849256_401,00.jpg" alt="Frankreich Terroranschlag, Hollande bei Frensehansprache" title="法国总统奥朗德宣布全国进入紧急状态"></a>
+<p>法国总统奥朗德宣布全国进入紧急状态</p>
+</div> <p>
+事发后，法国总统奥朗德前往内政部召开会议，并随后发表电视讲话，宣布全国进入紧急状态，关闭边境。奥朗德表示，巴黎遭遇“史无前例的恐怖袭击”，并誓言对恐怖分子“绝不留情”。奥朗德同时取消周末前往土耳其首都安卡拉参与二十国集团峰会的计划。</p>
+<p>
+今年1月7日至9日，巴黎及周边地区曾发生系列恐怖袭击，其中包括针对讽刺漫画杂志《查理周刊》编辑部的袭击行动，共造成包括袭击者在内的20人死亡。而引人注意的是，11月13日晚遭遇袭击的巴塔克兰音乐厅距离《查理周刊》编辑部仅三个街区。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18849198/18849343" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18849343_404,00.jpg" alt="Frankreich Terror in Paris Reax Obama"></a>
+
+</div> <p>
+<strong>国际社会反应</strong></p>
+<p>
+得到巴黎发生恐怖袭击的消息后，国际社会领袖人物纷纷表态谴责。德国总理默克尔通过发言人表示，对此次“显然为恐怖袭击”事件感到“极度震惊”。</p>
+<p>
+事发后，中国领导层迅速对巴黎恐怖袭击事件进行强烈谴责，表示支持法国打击恐怖主义。</p>
+<p>
+联合国秘书长潘基文指责袭击行动“卑鄙可耻”。</p>
+<p>
+美国总统奥巴马称，袭击事件旨在恐吓民众，“令人发指”。</p>
+<p>
+英国首相卡梅伦表示，袭击事件“令人震惊”。卡梅伦在推特上发文对法国民众表示慰问，并承诺提供一切力所能及的援助。</p>
+<p>
+俄罗斯政府谴责袭击者“毫无人性”，并表示愿意为调查行动提供帮护。</p>
+<p>
+<strong>周五早间的炸弹警告</strong></p>
+<p>
+周五当晚，德国国家足球队正在巴黎与法国队举行一场友谊赛。法国总统奥朗德当时也在场内观战，爆炸发生后，他被安全人员紧急撤离。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18849198/18849355" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18849355_401,00.jpg" alt="Frankreich Terror in Paris Stade de France" title="比赛结束后的法兰西球场"></a>
+<p>比赛结束后的法兰西球场</p>
+</div> <p>
+而当天早间，德国队下榻酒店曾收到匿名人士发出的炸弹袭击警告。警方此后派出排爆警犬搜查，但并未发现爆炸物，德国队球员随后返回酒店。</p>
+<p>
+周五晚间的比赛并未受到袭击事件的影响，最后以法国队2：0战胜德国队。</p>
+<p>
+比赛结束后，球场广播员以“场外事件”为由，提示球迷避开一些特定出口，但并未进一步解释缘由。人群起初出现暂时慌乱情绪，但此后人们互相搀扶离开，并通过手机了解最新事态发展。也有部分球迷出于担心，而不愿离开球场。</p>
+</p>
+<p>
+	<small> ============== 12小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H5W0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：以施密特为榜样</a>
 </h2>
 <p>
@@ -812,30 +897,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H4vG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">黎巴嫩爆炸事件造成数十人丧生</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)爆炸发生在贝鲁特市南部，居民密集。在该区内，极端伊斯兰派别的黎巴嫩真主党非常活跃。</p>
-<p>
-黎巴嫩官方通讯社报道称，周四晚间(11月12日)，间隔5分钟、相距150米总共发生了两起爆炸，当地电视台消息称，总共有4名自杀式袭击者参与了这次行动。除了两人成功引爆了炸弹之外，还有一人在逃。而另一名袭击着则在引爆炸弹之前被击毙。</p>
-<p>
-爆炸发生后，黎巴嫩政府军士兵以及真主党成员都要求当地居民赶紧离开。医院则呼吁大家踊跃献血。总理萨拉姆(Tammam Salam)已经将周五宣布为哀悼日。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18846838/18846795" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18846795_404,00.jpg" alt="Libanon Flüchtlingslager" title="482万人口的黎巴嫩接纳了至少100万叙利亚难民！"></a>
-<p>482万人口的黎巴嫩接纳了至少100万叙利亚难民！</p>
-</div> <p>
-近两年来，贝鲁特市南部已经发生过数次类似的袭击事件。而由于邻国叙利亚的内战，黎巴嫩的政治也陷入了危机：真主党武装人员也加入了邻国的内战，并且支持阿萨德政权；而黎巴嫩的逊尼派穆斯林则支持叙利亚的温和反对派；此外，涌入黎巴嫩的叙利亚难民多达一百多万。</p>
-<p>
-极端组织"伊斯兰国"目前已经通过一个网站宣布对爆炸负责。该组织称，在一群什叶派人附近，先是一枚安装在摩托车上的炸弹爆炸，然后另一名"伊斯兰国"武装人员在同一地点引爆了自爆背心。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
