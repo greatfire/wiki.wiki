@@ -235,7 +235,7 @@ rechts
 [摘编自其他媒体的内容，不代表德国之声的立场与观点]</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5qK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国队球员返回家中 德荷比赛待定</a>
 </h2>
@@ -418,7 +418,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5XK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“伊斯兰国”对巴黎恐怖袭击负责</a>
 </h2>
