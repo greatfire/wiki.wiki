@@ -21,7 +21,7 @@
 </h2>
 <p>警方在伦敦南部加特维克机场北候机楼逮捕一名男子，并疏散了整个机场。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/11/151114_is_parisattack" target="bbc-mirror">新闻背景：“伊斯兰国”和巴黎袭击</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>梵蒂冈发表声明，形容巴黎袭击是“对全人类的袭击”。中国国家主席习近平也向法国总统奥朗德致电慰问。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_france_paris_sites" target="bbc-mirror">巴黎袭击：主要发生地点和情况</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>法国首都巴黎多地同时发生的连环枪击和炸弹袭击已经造成超过120人死亡，这是现场的新闻图片集。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_attack" target="bbc-mirror">巴黎连环袭击已致逾120人死亡</a>
 </h2>
