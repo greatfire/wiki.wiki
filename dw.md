@@ -101,7 +101,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5vQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国高铁试运行出轨 至少7人丧生</a>
 </h2>
@@ -634,7 +634,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5XK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎发生枪击及爆炸事件  数十人死亡</a>
 </h2>
