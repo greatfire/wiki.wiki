@@ -32,7 +32,7 @@
 </h2>
 <p>袭击发生于多个地点，包括Le Carillon咖啡馆、Le Petit Cambodge餐厅，法兰西体育场，凶徒还在巴塔克兰音乐厅持枪挟持杀害多名人质。法国警方表示，巴黎当地时间星期五晚间发生多起枪击和爆炸事件，至少造成100人死亡。 相关文章:巴黎发生多起连环枪击爆炸，逾100人遇难纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151114/cc14paris-blog/" target="nyt-mirror">实时播报：巴黎警方称袭击者已全部死亡</a>
 </h2>
