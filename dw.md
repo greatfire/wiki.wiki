@@ -17,6 +17,38 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H5hY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：不能让恐怖分子得胜</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）法国遭袭，欧洲震惊。卑鄙无耻的恐怖分子的目标不仅仅是令人扼腕的巴黎无辜受害者，而是我们所有人，所有文明人。就像美国总统奥巴马所说，是全人类。</p>
+<p>
+人们不得不在愕然和愤怒中目睹恐怖分子如何施行计划、滥杀百姓。法国、欧洲、世界现在必须团结起来予以回击，必须用一切手段抗击伊斯兰暴徒，必须找出丧尽天良的凶手背后的精神领袖和指使者，尽快将其铲除，不管他们是在叙利亚、伊拉克还是其它地方。所谓的"伊斯兰国"不仅是在向法国，也是在向所有自由的人们宣战。</p>
+<p>
+全世界必须在法国传统的价值观，即自由、平等、博爱的精神下拍案而起，直面恐怖主义。周日在土耳其安塔利亚开始召开的20国集团峰会就是一个很好的机会。美国、俄罗斯、甚至欧洲的北约部队必须尽快在叙利亚和伊拉克共同针对恐怖组织"伊斯兰国"采取行动。巴黎今年1月发生系列恐怖袭击后，各国政治家举行了令人印象深刻的团结游行。这是一个好姿态，但还不够。凶残的袭击者看来只懂得暴力语言。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-18849832/18472405" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18472405_404,00.jpg" alt="Riegert Bernd Kommentarbild App"></a>
+
+</div> 
+<p>
+人们对恐怖分子在欧洲年轻人中招募潜在袭击者的做法听之任之已经太久了。针对这种极端化的趋势必须采取有力的预防措施。如果欧洲公民前往叙利亚或者伊拉克参加圣战者的训练，至少必须采取一切措施阻止他们返回欧洲。</p>
+<p>
+每个国家都可能成为袭击目标</p>
+<p>
+各国现在必须搁置所有其它冲突，因为每个国家都可能成为下一个袭击目标。俄罗斯周五也拉响了恐袭警报。土耳其10月份成为袭击目标。马德里和伦敦分别在2004年和2005年遭到恐怖袭击，没有人清楚地知道，有哪些潜伏的恐怖分子和恐怖组织在欧洲或者美国等待发动袭击的指令。在摧毁"伊斯兰国"这一可怕势力后，国际社会仍然还可以再来关注叙利亚当权者阿萨德的命运。</p>
+<p>
+现在，欧洲除了难民危机外又遭遇恐怖主义危机，一个始料未及的威胁。欧洲必须证明自己能够团结起来，一致行动。公民安全受到了威胁，和平生活受到威胁。欧、美、俄政治领导人的回答现在必须是：我们要保卫我们自己！</p>
+<p>
+<em><b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></em></p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H5XK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎发生枪击及爆炸事件  数十人死亡</a>
 </h2>
 <p>
@@ -801,71 +833,6 @@ rechts
 近两年来，贝鲁特市南部已经发生过数次类似的袭击事件。而由于邻国叙利亚的内战，黎巴嫩的政治也陷入了危机：真主党武装人员也加入了邻国的内战，并且支持阿萨德政权；而黎巴嫩的逊尼派穆斯林则支持叙利亚的温和反对派；此外，涌入黎巴嫩的叙利亚难民多达一百多万。</p>
 <p>
 极端组织"伊斯兰国"目前已经通过一个网站宣布对爆炸负责。该组织称，在一群什叶派人附近，先是一枚安装在摩托车上的炸弹爆炸，然后另一名"伊斯兰国"武装人员在同一地点引爆了自爆背心。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H4K4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞典恢复边检 德国担心难民滞留</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）位于申根协议区内的瑞典周四中午开始实施边境检查。该国与丹麦、德国的边境目前已经需要检查证件。</p>
-<p>
-此前，瑞典内政大臣伊格曼（Anders Ygeman）周三（１１月１１日）晚间宣布，鉴于难民数量过于庞大，从周四午间起，瑞典恢复实施边境检查，出入人员必须出示护照。新政策暂定实施１０天。</p>
-<p>
-自今年９月起，已有８万庇护申请人进入瑞典，在边境站点出现混乱状况。恢复实施边检旨在重建秩序、有条不紊接收难民。相对而言，瑞典在欧盟各国中迄今接收难民人数最多，在如何安置难民方面面临越来越的困难。移民事务大臣约翰森（Morgan Johansson）数天前申明，瑞典将碍难保障能继续向难民提供住宿，新难民必须被送回丹麦或德国，或自己寻找住宿。他说，瑞典"已达到了能做的极限"。</p>
-<p>
-正在马耳他出席欧盟特别峰会的瑞典首相勒文(Stefan Löfven)表示，瑞典此举符合欧盟的相关法规。他强调，“我们必须能够知道究竟是谁来了瑞典。” </p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-18844532/15631925" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,15631925_404,00.jpg" alt="Bildergalerie Dänemark EU Ratspräsidentschaft Öresundbrücke" title="连接瑞典和丹麦的厄勒跨海大桥"></a>
-<p>连接瑞典和丹麦的厄勒跨海大桥</p>
-</div> <p>
-根据申根协议，成员国如果认为其公共安全受到了威胁，可以临时性地对申根内部边界实施边防检查。目前，已有包括德国在内的多个欧盟成员国重新实施边检。除了瑞典，德国、奥地利也已经实施临时边检，而法国则计划在年底的全球气候峰会期间临时管控边界。</p>
-<p>
-瑞典只有挪威与芬兰两个陆上邻国，后两者也都是申根成员国。不过，此次瑞典的边检措施只涉及通往德国、丹麦的渡轮以及连接欧洲大陆的厄勒海峡大桥。该桥也是瑞典通往欧洲大陆的唯一陆上通道。周四下午，瑞典警方已经在通过该桥的火车上拦截了大约30人，这些人都表示要申请避难。而在德国波罗的海港口罗斯托克，周四早晨也有大约50名难民被拒绝登船前往瑞典。德国当局数据显示，今年十月，每天经由德国北部的石荷州前往北欧的难民大约有1000人。德国目前担心，瑞典引入边检可能导致一些过境难民在北部滞留。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E6%B6%8C%E5%85%A5%E8%BF%87%E5%BF%AB-%E7%91%9E%E5%85%B8%E5%90%83%E4%B8%8D%E6%B6%88/a-18831860" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">难民涌入过快 瑞典"吃不消"</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E6%9C%AA%E6%9D%A5%E5%8F%96%E5%86%B3%E4%BA%8E%E5%BE%B7%E5%9B%BD%E9%9A%BE%E6%B0%91%E6%94%BF%E7%AD%96/a-18837862" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“欧盟未来取决于德国难民政策”</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E5%90%84%E5%9B%BD%E5%88%86%E6%AD%A7%E4%BE%9D%E6%97%A7-%E9%9A%BE%E6%B0%91%E5%88%86%E9%85%8D%E9%9A%BE%E8%BE%BE%E5%85%B1%E8%AF%86/a-18837723" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟各国分歧依旧 难民分配难达共识</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E5%8D%B1%E6%9C%BA%E9%BB%98%E5%85%8B%E5%B0%94%E8%A6%81%E5%A4%A7%E5%AE%B6%E5%9B%A2%E7%BB%93-%E9%9D%9E%E6%B4%B2%E8%A6%81%E6%AC%A7%E7%9B%9F%E5%A4%9A%E7%BB%99%E9%92%B1/a-18844181" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">难民危机：默克尔要大家团结 非洲要欧盟多给钱</h2>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<strong>欧-非紧急峰会</strong></p>
-<p>
-在马耳他举行的欧盟和非洲国家首脑难民危机特别会议今天结束，将通过一项共同行动计划。为向非洲国家提供更好的财政支持，将设置一个数十亿欧元的托管基金。</p>
-<p>
-出席此次峰会的有来自６０多个国家的高层领导人。德国由政府总理默克尔为代表。</p>
-<p>
-欧委会主席容克表示，欧盟国家应向新设置的非洲紧急基金投入更多资金。容克昨天在马耳他首都瓦莱塔指出，欧委会已拨出１８亿欧元，"但这一数字远远不够"。他批评说，迄今，全部２８个成员国中有２５个国家表示愿意向该基金提供资金，但数量都不大。</p>
-<p>
-联合国秘书长潘基文日前警告说，不能以开发援助资金转用于难民。潘基文在纽约表示，如果在这一困难的时刻挪用那些对穷困地区来说必不可少的开发资金，"有可能只会使挑战变得更严峻"，"谁要是缩减开发援助，以应付难民潮，只会适得其反，只会导致产生一种怪圈，对世界各地千百万弱势人群的健康、教育和追求好一些的生活的机会造成影响"。一段时间以来，多个国家宣布，为能为收容难民融资，将缩减开发援助资金。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
