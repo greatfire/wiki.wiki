@@ -21,7 +21,7 @@
 </h2>
 <p>警方在伦敦南部加特维克机场北候机楼逮捕一名男子，并疏散了整个机场。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/11/151114_is_parisattack" target="bbc-mirror">新闻背景：“伊斯兰国”和巴黎袭击</a>
 </h2>
