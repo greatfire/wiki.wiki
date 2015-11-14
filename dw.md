@@ -178,7 +178,7 @@ rechts
 11月13日是我们感到无力的一天。是像一个噩梦一样困扰法国人和欧洲人的一天。这是沮丧、无助的一天，也是迷茫愤怒的一天。但也就是在这一天，这个古老大陆上自由、开放的社会必须自豪的宣称：我们不会改变我们的生活方式。而且，这一天，我们必须清醒地认识到：要想与造成难民潮的根源作斗争，就必须和阿萨德以及"伊斯兰国"做斗争。"伊斯兰国"的宣战让西方--也不仅仅是西方--别无选择。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5qd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：竞争对手正在成长</a>
 </h2>
@@ -298,7 +298,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5n0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">APEC峰会在即 菲律宾安保升级</a>
 </h2>
@@ -615,7 +615,7 @@ rechts
 在中国社交媒体和脸书（Facebook）上，一些网友直接将矛头指向伊斯兰教，甚至德、法等国的难民政策。另一些网友则强调，恐怖主义不分肤色、信仰、种族，"是对人性的仇恨"。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5hY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：不能让恐怖分子得胜</a>
 </h2>
