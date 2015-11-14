@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151114_paris_xinjiang" target="bbc-mirror">新疆警方巴黎袭击时宣布“反恐战果”</a>
+</h2>
+<p>周五巴黎发生恶性连环袭击之际，中国警方宣布在新疆“取得反恐重大战果”。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_is_responsability" target="bbc-mirror">奥朗德：伊斯兰国要为巴黎袭击负责</a>
 </h2>
 <p>法国总统奥朗德发表电视讲话，指责伊斯兰国组织对巴黎袭击负责，并誓言将做出反击。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_internationalrex" target="bbc-mirror">巴黎袭击：国际社会纷纷作出反应</a>
 </h2>
@@ -83,6 +89,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_live_paris_attacks" target="bbc-mirror">滚动播报：巴黎袭击 127死180伤</a>
+</h2>
+<p>法国巴黎发生连环袭击与劫持人质事件，死伤惨重。总统奥朗德宣布全国进入“紧急状态”。</p>
+<p>
+	<small> ============== 11小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_live_paris_attacks" target="bbc-mirror">滚动播报：法国巴黎连环袭击</a>
 </h2>
 <p>法国巴黎发生连环袭击与劫持人质事件，死伤者众。总统奥朗德宣布全国进入“紧急状态”，并关闭边界。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_paris_shooting" target="bbc-mirror">巴黎发生枪击和爆炸 至少40人死亡</a>
 </h2>
 <p>还有消息称，在Bataclan区一家音乐厅发生劫持人质事件，大约100人遭到劫持。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_russia_doping" target="bbc-mirror">俄国称将就反兴奋剂同国际田联全面合作</a>
-</h2>
-<p>俄罗斯体育部长穆特科说，俄罗斯愿意完全按照国际田径联合会的指示行事，但是对俄罗斯田径运动员采取集体处罚的措施将是“可笑的”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_tw_us_visit_richard_bush" target="bbc-mirror">卜睿哲:蔡英文两岸政策有疑问</a>
-</h2>
-<p>国民党主席、台湾总统候选人朱立伦在华盛顿与美国专家会谈后，主持会谈的前美国在台协会理事主席卜睿哲向媒体报告了会谈情况。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
