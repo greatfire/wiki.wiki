@@ -75,7 +75,7 @@
 </h2>
 <p>法国总统奥朗德发表电视讲话，指责伊斯兰国组织对巴黎袭击负责，并誓言将做出反击。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_internationalrex" target="bbc-mirror">巴黎袭击：国际社会纷纷作出反应</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>中国国家主席习近平就巴黎遇袭事件致电法国总统奥朗德，表示中国愿同国际社会一道共同打击恐怖主义。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_russia_athletics_suspension" target="bbc-mirror">俄罗斯被暂时禁止参加田径国际赛事</a>
 </h2>
