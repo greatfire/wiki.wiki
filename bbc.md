@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_france_attack_song" target="bbc-mirror">观点：巴黎如何避免下一次恐怖袭击？</a>
+</h2>
+<p>巴黎一向以花都、时尚之都、浪漫之都著称于世。然而2015年，巴黎却成为全球瞩目的恐怖之都。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_attack_uk_victim" target="bbc-mirror">英国公布在巴黎攻击中丧生英国公民姓名</a>
+</h2>
+<p>一名英国受害者名叫尼克·亚历山大，在巴塔克兰音乐厅遭受的攻击中死亡，据信他一直在那个音乐厅售货。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_france_attack_details" target="bbc-mirror">法国称三个攻击小组发动了巴黎恐怖攻击</a>
 </h2>
 <p>巴黎检察官莫林斯说，7名死亡的攻击者中包括一名30岁的法国公民，这名男子有犯罪记录，但是从来没有在狱中服刑。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_russia_athletics_suspension" target="bbc-mirror">俄罗斯被暂时禁止参加田径国际赛事</a>
 </h2>
 <p>由于俄罗斯面临的禁药指控，国际田联（IAAF）作出迄今为止最严厉的制裁措施，暂时禁止该国田径运动员参加国际赛事，包括奥运会。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_shooting_japan_reax" target="bbc-mirror">巴黎多起恐袭事件震惊日本 当局提升警戒</a>
-</h2>
-<p>巴黎多处遭遇恐怖袭击的事件震惊日本社会，周六（11月14日）到下午为止，事件成为日本各大传媒不断滚动、更新的头条。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_shooting_japan_reax" target="bbc-mirror">巴黎多起袭击事件震惊日本 当局提升警戒</a>
-</h2>
-<p>巴黎多处遭遇袭击事件震惊日本社会，周六（11月14日）到下午为止，事件成为日本各大传媒不断滚动、更新的头条。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
