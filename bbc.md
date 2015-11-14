@@ -21,13 +21,13 @@
 </h2>
 <p>“伊斯兰国”2014年迅速占据叙利亚和伊拉克大片领土，跃居国际舞台。如今又宣布发动巴黎连环攻击。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151114_chinese_embassy_paris" target="bbc-mirror">中国驻法使馆：尚无公民伤亡通报</a>
 </h2>
 <p>中国使馆建议在巴黎中国公民提高防范意识，并建议游客今日尽量不要外出旅游。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151114_paris_xinjiang" target="bbc-mirror">新疆警方巴黎袭击时宣布“反恐战果”</a>
 </h2>
@@ -93,13 +93,13 @@
 </h2>
 <p>巴黎全城进入紧急状态，当地的华裔居民以及中国游客均表示，未来几天可能会避免外出。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_attack_chinese_community" target="bbc-mirror">巴黎袭击：当地华人“不敢外出”</a>
 </h2>
 <p>巴黎全城进入紧急状态，当地的华裔居民以及中国游客均表示，未来几天可能会避免外出。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_live_paris_attacks" target="bbc-mirror">滚动播报：巴黎袭击 127死180伤</a>
 </h2>
