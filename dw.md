@@ -101,7 +101,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5vQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国高铁试运行出轨 至少7人丧生</a>
 </h2>
@@ -114,7 +114,20 @@ rechts
 按照计划，这段高铁线路应在2016年4月正式通车，届时，从斯特拉斯堡前往巴黎只需要1小时50分钟左右，比现在缩短了半个小时。德国慕尼黑、斯图加特、法兰克福等地前往巴黎的高铁列车也有望提速。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1H5vQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国高铁试运行出轨 至少10人丧生</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）目前，列车出轨的原因尚不清楚。据《阿尔萨斯新消息报》称，这起试运营事故和恐怖主义没有关联。</p>
+<p>
+法新社则援引下莱茵省当局消息称，事发时，列车上载有约50名技术人员；列车出轨后还引发了火灾，部分车厢落入铁路边的运河中。</p>
+<p>
+按照计划，这段高铁线路应在2016年4月正式通车，届时，从斯特拉斯堡前往巴黎只需要1小时50分钟左右，比现在缩短了半个小时。德国慕尼黑、斯图加特、法兰克福等地前往巴黎的高铁列车也有望提速。</p>
+</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5uW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚问题国际会议 各方达成一致</a>
 </h2>
@@ -405,7 +418,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5XK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“伊斯兰国”对巴黎恐怖袭击负责</a>
 </h2>
@@ -1033,35 +1046,6 @@ $('.share_whatsapp').show();
 默克尔表示，这是迈向"公平分摊负担" 的一步。她指出，这条道路上"还有许多需要克服的障碍。"</p>
 <p>
 根据德国二台(ZDF)老牌节目"政治晴雨表"(Politbarometer)最新发布的民调，有50%的被访人认为，德国承受不住难民浪潮。47%的人持相反意见。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H5NG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国联邦议院通过反兴奋剂法</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）经过体育界和政界人士长时间的激烈辩论，德国联邦议院终于以多数通过反兴奋剂法。一旦联邦参议院表决通过，该法便可以从2016年奥林匹克年伊始开始生效。根据联盟党和社民党执政联盟通过的这项法律，运动员自行
-<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E7%94%B0%E8%81%94%E6%96%B0%E4%B8%BB%E5%B8%AD%E5%B8%8C%E6%9C%9B%E6%9C%8D%E8%8D%AF-%E8%BF%90%E5%8A%A8%E5%91%98%E7%BB%88%E8%BA%AB%E7%A6%81%E8%B5%9B/a-18667127">服用兴奋剂</a>
-和拥有相应物质也在违禁之列。</p>
-<p>
-德国司法部长马斯（Heiko Maas ）说，该法规是对"欺骗行径的宣战。"它将使体育变得"更干净、更安全和更诚实。"违规者将受到多达3年监禁的制裁。在情节尤其严重的情况下，幕后指使者甚至会被判处高达10年的有期徒刑。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18848574/18628151" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18628151_401,00.jpg" alt="Bundesjustizminister Heiko Maas" title="德国司法部长Heiko Maas"></a>
-<p>德国司法部长Heiko Maas</p>
-</div> <p>
-<b>"并非所有成绩优秀的运动员都作假"</b></p>
-<p>
-德国绿党的代表明确表示，对体育欺骗行为负有责任的应该是体育协会而不是检察院。绿党体育政策发言人穆特鲁（Özcan Mutlu）表示："动用刑法应该是最后的手段。"绿党议会党团对反兴奋剂法投了反对票，左翼党议会党团弃权。表决时法律顺利通过。</p>
-<p>
-主管体育事务的联邦内政部长德迈齐埃（Thomas de Maizière）认为
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%B8%A5%E5%8E%89%E7%9A%84%E5%8F%8D%E5%85%B4%E5%A5%8B%E5%89%82%E6%B3%95%E5%8D%B3%E5%B0%86%E5%87%BA%E5%8F%B0/a-18345823">反兴奋剂法</a>
-的通过是在反对体育欺骗斗争中迈出的重要一步。他说，"该法律应该起到威慑作用，并有助于揭露使用兴奋剂的刑事犯罪行径。"</p>
 
 </p>
 <p>
