@@ -21,13 +21,13 @@
 </h2>
 <p>巴黎多处遭遇恐怖袭击的事件震惊日本社会，周六（11月14日）到下午为止，事件成为日本各大传媒不断滚动、更新的头条。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_gal_paris_shootings_explosions" target="bbc-mirror">图辑：巴黎连环枪击和炸弹袭击</a>
 </h2>
 <p>法国首都巴黎多地同时发生的连环枪击和炸弹袭击已经造成超过120人死亡，这是现场的新闻图片集。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_attack" target="bbc-mirror">巴黎连环袭击已致逾120人死亡</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>美国国防部发言人说，美国“有理由确信”，伊斯兰国（IS）武装分子“圣战者约翰”已经在美军针对他发动的无人机空袭中死亡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_kmt_usa_visit" target="bbc-mirror">朱立伦:台湾需要与中国大陆继续和解</a>
 </h2>
