@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_france_paris_sites" target="bbc-mirror">巴黎袭击：主要发生地点和情况</a>
+</h2>
+<p>11月13日晚，巴黎多处同时发生连环枪击和炸弹袭击，法国宣布进入全国紧急状态。</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_attack_chinese_reax" target="bbc-mirror">巴黎连环袭击：习近平向奥朗德致慰问电</a>
 </h2>
 <p>中国国家主席习近平就巴黎遇袭事件致电法国总统奥朗德，表示中国愿同国际社会一道共同打击恐怖主义。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_germany_dead_bodies" target="bbc-mirror">德国边境小镇发现多名死亡婴儿尸体</a>
 </h2>
 <p>德国警方说，他们在德国与捷克边境附近的一个小镇（Wallenfels）发现了七名婴儿的尸体。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151113_vid_stately_house" target="bbc-mirror">视频：香港公司收购的英国巨宅</a>
-</h2>
-<p>香港一家投资公司收购了英国最大规模的私宅。这个宅邸的未来命运将会如何呢？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
