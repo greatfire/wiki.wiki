@@ -98,7 +98,7 @@
 </h2>
 <p>周四公布的最新民调显示，希拉里·克林顿在民主党初选选民中的支持率超过50%，摇摇领先于竞争对手。左翼候选人桑德斯猛烈攻击克林顿，但没有明显成效。                Kevin D. Liles for The New York Times                希拉里·克林顿上个月在克拉克亚特兰大大学演讲。                                    Isaac Brekken for The New York Times                    本周，在拉斯维加斯的一个集会上，支持者倾听来自佛蒙特州的联邦参议员伯尼·桑德斯发表演讲。...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151113/c13amnesty/" target="nyt-mirror">调查报告称中国人权律师遭受酷刑虐待</a>
 </h2>
