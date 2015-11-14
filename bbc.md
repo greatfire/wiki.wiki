@@ -21,7 +21,7 @@
 </h2>
 <p>巴黎多处遭遇恐怖袭击的事件震惊日本社会，周六（11月14日）到下午为止，事件成为日本各大传媒不断滚动、更新的头条。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_gal_paris_shootings_explosions" target="bbc-mirror">图辑：巴黎连环枪击和炸弹袭击</a>
 </h2>
@@ -39,13 +39,13 @@
 </h2>
 <p>巴黎全城进入紧急状态，当地的华裔居民以及中国游客均表示，未来几天可能会避免外出。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_attack_chinese_community" target="bbc-mirror">巴黎袭击：当地华人“不敢外出”</a>
 </h2>
 <p>巴黎全城进入紧急状态，当地的华裔居民以及中国游客均表示，未来几天可能会避免外出。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_live_paris_attacks" target="bbc-mirror">滚动播报：法国巴黎连环袭击</a>
 </h2>
