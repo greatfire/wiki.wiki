@@ -48,7 +48,7 @@
 <font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">周五晚</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">间</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">的比</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">赛并未受到袭击事件的影响，</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">最后以法国</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">队</span></font></font></font></span></font></font><font color="#3e3e3e"><font face="Arial, serif"><font size="3"><span lang="de-DE">2</span></font></font></font><font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">：</span></font></font></font></span></font></font><font color="#3e3e3e"><font face="Arial, serif"><font size="3"><span lang="de-DE">0</span></font></font></font><font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">战胜德国队。</span></font></font></font></span></font></font></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5XK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎发生连环恐怖袭击事件  上百人死亡</a>
 </h2>
@@ -128,7 +128,7 @@
 <font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">但比赛结束后，球场广播员以“场外事件”为由，提示球迷避开一些特定出口，但并未进一步解释缘由。人群起初出现暂时慌乱情绪，但此后人们互相搀扶离开，并通过手机了解最新事态发展。也有部分球迷出于担心，而不愿离开球场。</span></font></font></font></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5W0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：以施密特为榜样</a>
 </h2>
@@ -186,7 +186,7 @@ rechts
 <p>
 德国的汽车、足球、兴许还有德国的环保标准代表了德国的形象。我们不能信誓旦旦地以为这一形象就此不会改变。施密特则代表了这样一种观点：和一个国家的关系必须不断地有所更新。即便施密特已经去世，但在这一方面，我们依然可以以他为榜样。比这更重要的是：我们得像榜样一样行事。</p></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5Vc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔谈难民危机：一切尽在掌控之中</a>
 </h2>
