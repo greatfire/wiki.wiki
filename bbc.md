@@ -87,7 +87,7 @@
 </h2>
 <p>俄罗斯体育部长穆特科说，俄罗斯愿意完全按照国际田径联合会的指示行事，但是对俄罗斯田径运动员采取集体处罚的措施将是“可笑的”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_tw_us_visit_richard_bush" target="bbc-mirror">卜睿哲:蔡英文两岸政策有疑问</a>
 </h2>
