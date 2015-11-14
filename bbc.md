@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_internationalrex" target="bbc-mirror">巴黎袭击：国际社会纷纷作出反应</a>
+</h2>
+<p>梵蒂冈发表声明，形容巴黎袭击是“对全人类的袭击”。中国国家主席习近平也向法国总统奥朗德致电慰问。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_france_paris_sites" target="bbc-mirror">巴黎袭击：主要发生地点和情况</a>
 </h2>
 <p>11月13日晚，巴黎多处同时发生连环枪击和炸弹袭击，法国宣布进入全国紧急状态。</p>
@@ -63,13 +69,13 @@
 </h2>
 <p>巴黎全城进入紧急状态，当地的华裔居民以及中国游客均表示，未来几天可能会避免外出。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_attack_chinese_community" target="bbc-mirror">巴黎袭击：当地华人“不敢外出”</a>
 </h2>
 <p>巴黎全城进入紧急状态，当地的华裔居民以及中国游客均表示，未来几天可能会避免外出。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_live_paris_attacks" target="bbc-mirror">滚动播报：法国巴黎连环袭击</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_is_militant_strike_success" target="bbc-mirror">美国确信对“圣战者约翰”空袭获得成功</a>
 </h2>
 <p>美国国防部发言人说，美国“有理由确信”，伊斯兰国（IS）武装分子“圣战者约翰”已经在美军针对他发动的无人机空袭中死亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_kmt_usa_visit" target="bbc-mirror">朱立伦:台湾需要与中国大陆继续和解</a>
-</h2>
-<p>正在美国访问的国民党台湾大选候选人朱立伦周五（11月13日）说，台湾需要持续现行政策架构，与中国大陆继续和解，维持现状。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
