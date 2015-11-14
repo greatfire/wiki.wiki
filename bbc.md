@@ -27,13 +27,13 @@
 </h2>
 <p>一列法国高速列车在斯特拉斯堡附近出轨，造成5人死亡，7人受伤。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_france_train_derail" target="bbc-mirror">法国高速列车试车出轨 至少7人死亡</a>
 </h2>
 <p>当地警方和法国铁路公司说，事件发生在星期六（11月14日），这列火车当时正在从巴黎到斯特拉斯堡的新线路上试车。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_world_paris_street" target="bbc-mirror">实地报道：受袭后的巴黎一片死寂</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>警方在伦敦南部加特维克机场北候机楼逮捕一名男子，并疏散了整个机场。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/11/151114_is_parisattack" target="bbc-mirror">新闻背景：“伊斯兰国”和巴黎袭击</a>
 </h2>
