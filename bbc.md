@@ -51,7 +51,7 @@
 </h2>
 <p>BBC中文网驻巴黎特约记者翁素云实地报道法国首都受到连环袭击之后的景象。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_skorea_protest" target="bbc-mirror">抗议者和警察在首尔街头发生冲突</a>
 </h2>
