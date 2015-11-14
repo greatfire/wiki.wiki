@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_shooting_japan_reax" target="bbc-mirror">巴黎多起袭击事件震惊日本 当局提升警戒</a>
+</h2>
+<p>巴黎多处遭遇袭击事件震惊日本社会，周六（11月14日）到下午为止，事件成为日本各大传媒不断滚动、更新的头条。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_gal_paris_shootings_explosions" target="bbc-mirror">图辑：巴黎连环枪击和炸弹袭击</a>
 </h2>
 <p>法国首都巴黎多地同时发生的连环枪击和炸弹袭击已经造成超过120人死亡，这是现场的新闻图片集。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>法国巴黎多地同一天发生枪击和炸弹袭击，已有超过120人死亡；总统奥朗德宣布全国进入“紧急状态”，并同时关闭法国边界。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_attack_chinese_community" target="bbc-mirror">巴黎袭击：当地华人“不敢出外”</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>法国巴黎发生连环袭击与劫持人质事件，死伤者众。总统奥朗德宣布全国进入“紧急状态”，并关闭边界。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151113_paris_shooting" target="bbc-mirror">法国巴黎市中心发生枪击事件</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151113_vid_stately_house" target="bbc-mirror">视频：香港公司收购的英国巨宅</a>
 </h2>
 <p>香港一家投资公司收购了英国最大规模的私宅。这个宅邸的未来命运将会如何呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151113_yao_gang_under_investigation" target="bbc-mirror">证督会副主席姚刚涉嫌“严重违纪”被查</a>
-</h2>
-<p>中共纪律检查机关宣布，中国证券监督管理委员会副主席姚刚涉嫌“严重违纪”，目前正接受调查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
