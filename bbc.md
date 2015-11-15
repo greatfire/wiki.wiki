@@ -75,19 +75,19 @@
 </h2>
 <p>从这些连环袭击看，目标人群显然针对疏于防范的平民。有三起自杀式袭击发生在餐饮场所，这是非常罕见的，袭击指向了“平民及工薪阶层的生活区域，而不是旅游点”</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_ana_paris_attack_target" target="bbc-mirror">分析：巴黎为何连遭屠杀</a>
 </h2>
 <p>从这些连环袭击看，目标人群显然针对疏于防范的平民。有三起自杀式袭击发生在餐饮场所，这是非常罕见的，袭击指向了“平民及工薪阶层的生活区域，而不是旅游点”</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_g20_summit_china_turkey" target="bbc-mirror">习近平会见土耳其总统 强调共同打击恐怖主义</a>
 </h2>
 <p>中国国家主席习近平抵达土耳其出席20国集团领导人峰会。习近平和土耳其总统埃尔多安一致赞同国际社会加强合作，共同打击恐怖主义。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_paris_attack_is_tatics" target="bbc-mirror">巴黎连环袭击：“伊斯兰国”的策略在改变</a>
 </h2>
