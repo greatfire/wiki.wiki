@@ -51,7 +51,7 @@
 </h2>
 <p>从古至今，人类用文明应对死亡，战胜死亡，也在这过程中更新文明，用自由升华生命。在这场新世纪捍卫生命和自由的斗争中，我们都别无抉择！</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_france_car_weapons" target="bbc-mirror">巴黎袭击案：凶嫌逃跑汽车中发现武器</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>法国调查人员已经确定，参与周五晚巴黎暴力袭击的其中一人是29岁的法国公民伊斯梅尔·奥马尔·穆斯塔费。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_ana_paris_attack_target" target="bbc-mirror">分析：巴黎为何屡屡成为连环袭击的目标</a>
 </h2>
