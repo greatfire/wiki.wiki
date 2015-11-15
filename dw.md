@@ -831,7 +831,7 @@ rechts
 在中国社交媒体和脸书（Facebook）上，一些网友直接将矛头指向伊斯兰教，甚至德、法等国的难民政策。另一些网友则强调，恐怖主义不分肤色、信仰、种族，"是对人性的仇恨"。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5hY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：不能让恐怖分子得胜</a>
 </h2>

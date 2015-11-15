@@ -105,7 +105,7 @@
 </h2>
 <p>美国国会众议院民主党领袖佩洛西发表声明，重申“尊重西藏宗教和言论自由势在必行”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151115_uk_cobra_meeting" target="bbc-mirror">巴黎袭击：英国召开内阁紧急应变会议</a>
 </h2>
