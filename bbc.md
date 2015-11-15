@@ -27,7 +27,7 @@
 </h2>
 <p>巴黎袭击惨案之后，全球股市周一(16日)开盘预计也将经历动荡。业界人士预测，与法国与旅游业有关的个股将受冲击。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_attack_policy_influence" target="bbc-mirror">分析：巴黎袭击案对欧洲移民政策的影响</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>法国司法部门透露，在巴黎袭击者逃跑时使用的一辆汽车中，找到几支AK47冲锋枪。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_france_car_weapons" target="bbc-mirror">巴黎袭击案：凶险逃跑汽车中发现武器</a>
 </h2>
 <p>法国司法部门透露，在巴黎袭击者逃跑时使用的一辆汽车中，找到几支AK47冲锋枪。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151115_hk_china_football" target="bbc-mirror">世预赛：港中足球大战在即 赛场加强安保</a>
 </h2>
