@@ -93,7 +93,7 @@
 </h2>
 <p>周五发生在巴黎的连环袭击显示，所谓“伊斯兰国”（IS）发动的攻击范围持续扩大，且已经达到了一个新的广度。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_g20_curtain_raiser" target="bbc-mirror">巴黎连环袭击笼罩下  没有音乐的G20峰会开幕</a>
 </h2>
