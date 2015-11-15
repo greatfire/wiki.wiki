@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151115_paris_attack_china_view" target="bbc-mirror">观点：遥望巴黎的“部分”中国人</a>
+</h2>
+<p>巴黎距离中国很远，但最远的不是地理的距离或人类的情感，而是在关切的遥望当中，思想被专制囚禁的“那部分人”心中如极端宗教般的笃信。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_paris_suspect_salah" target="bbc-mirror">巴黎袭击案：法国警方通缉在逃嫌疑人</a>
 </h2>
 <p>法国警方签发通缉令，配有巴黎恐怖袭击案在逃嫌疑人照片：26岁、出生于比利时的萨拉赫（Abdeslam Salah）。</p>
 <p>
 	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151115_britain_security" target="bbc-mirror">“巴黎袭击后英国特种部队受派帮助警方”</a>
+</h2>
+<p>英国内政大臣特里莎·梅告诉BBC称，已经做出了相应安排，在必要的时候为警方提供军事帮助。</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151115_britain_security" target="bbc-mirror">“巴黎恐袭后英国特种部队受派帮助警方”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_g20_summit_china_turkey" target="bbc-mirror">习近平会见土耳其总统 强调共同打击恐怖主义</a>
 </h2>
 <p>中国国家主席习近平抵达土耳其出席20国集团领导人峰会。习近平和土耳其总统埃尔多安一致赞同国际社会加强合作，共同打击恐怖主义。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_paris_attack_is_tatics" target="bbc-mirror">巴黎连环袭击：“伊斯兰国”的策略在改变</a>
-</h2>
-<p>周五发生在巴黎的连环袭击显示，所谓“伊斯兰国”（IS）发动的攻击范围持续扩大，且已经达到了一个新的广度。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_g20_curtain_raiser" target="bbc-mirror">巴黎连环袭击笼罩下  没有音乐的G20峰会开幕</a>
-</h2>
-<p>由于巴黎连环袭击的原因，包括当天晚上的正式晚宴在内，所有伴奏音乐都被取消，以对袭击中的遇难者表示哀悼。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
