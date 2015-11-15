@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_france_car_weapons" target="bbc-mirror">巴黎袭击案：凶险逃跑汽车中发现武器</a>
+</h2>
+<p>法国司法部门透露，在巴黎袭击者逃跑时使用的一辆汽车中，找到几支AK47冲锋枪。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151115_hk_china_football" target="bbc-mirror">世预赛：港中足球大战在即 赛场加强安保</a>
 </h2>
 <p>香港足球队主场对阵中国队的世界杯预选赛在即，赛事主办方及香港警方将采取特别措施，首次分隔双方球迷出入口及活动范围，实名制入场。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>美国国会众议院民主党领袖佩洛西发表声明，重申“尊重西藏宗教和言论自由势在必行”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151115_uk_cobra_meeting" target="bbc-mirror">巴黎袭击：英国召开内阁紧急应变会议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_attack_uk_victim" target="bbc-mirror">英国公布在巴黎攻击中丧生英国公民姓名</a>
 </h2>
 <p>一名英国受害者名叫尼克·亚历山大，在巴塔克兰音乐厅遭受的攻击中死亡，据信他一直在那个音乐厅售货。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_france_attack_details" target="bbc-mirror">法国称三个攻击小组发动了巴黎恐怖攻击</a>
-</h2>
-<p>巴黎检察官莫林斯说，7名死亡的攻击者中包括一名30岁的法国公民，这名男子有犯罪记录，但是从来没有在狱中服刑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
