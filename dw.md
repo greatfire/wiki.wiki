@@ -17,6 +17,46 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H67d?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">情报部门“招兵买马” 对抗恐怖主义与极右翼</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据《周日图片报》报道，德国政府将在情报领域增加500个工作岗位，其中联邦情报局（BND）增加的225个岗位中，有125个是针对打击恐怖主义。此外，联邦宪法保卫局将增设第二个副局长和250个新岗--其中150个是为对抗极右翼势力。</p>
+<p>
+报道称，联邦议会负责情报工作预算的专门委员会在周四（11月12日）已经对此作出决议。"鉴于伊斯兰极端分子和右翼极端势力带来的恐怖主义威胁，加强情报领域的人员配备绝对必要"，该报纸援引一名政府官员的话说。</p>
+<p>
+<b>安保措施升级</b></p>
+<p>
+周五，巴黎发生连环袭击案，造成120余人伤亡、数百人受伤。在这一背景下，德国政府也决定，大力提高安保措施。据德国内政部长德迈齐埃（Thomas de Maizière）称，这其中包括在火车站和机场增强配武警察的部署，以及加大德法边境的检查力度。这位内政部长在参加过安全小组会议后表示，德国受到国际恐怖主义威胁的可能性较大。</p>
+<p>
+与此同时，德国联邦政府也要求各州更好地保护难民住所。据《中德意志报》援引柏林安保人员报道，这是为了避免德国右翼极端分子以巴黎袭击为由挑起事端。报道称，德迈齐埃称，目前对避难申请者的袭击已经达到"骇人听闻的规模"。</p>
+<p>
+<b>数百起针对难民的犯罪行为</b></p>
+<p>
+据德国联邦刑事犯罪调查局统计，仅今年第三季度，就有285起针对难民住所的犯罪行为，这比去年全年的数字都要多。</p>
+<p>
+昨夜在德国乌瑟多姆（Usedom），一处筹划为难民住所的房屋起火，当地警方称目前起火原因不详。按照原计划，15名难民于下周中入住，而如今这栋楼已经无法住人了。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18851449/18623106" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18623106_404,00.jpg" alt="Symbolbild Landesverrat" title="德国宪法保卫局局长马森"></a>
+<p>德国宪法保卫局局长马森</p>
+</div> <p>
+伴随着入境德国的难民人数增加，针对难民住所的纵火事件屡出不穷。据德国《世界报》11月初援引联邦刑警局的统计数字报道，今年以来已经发生了53起针对难民住所的纵火袭击案。而去年全年的同类案件只有28起。宪法保卫局局长马森（Hans-Georg Maaßen）也在周六（11月14日）对德国社会极端化的发展趋势提出警告。</p>
+<p>
+<b>伊斯兰极端分子的算盘</b></p>
+<p>
+在接受媒体采访时，马森谈到了自己的另一个担忧：德国的伊斯兰极端分子想要招揽难民，加入其网络。"我们确定，伊斯兰极端分子在难民营有目的地接触难民"，这位联邦宪法保卫局局长说。其机构目前已发现了上百起类似事件。</p>
+<p>
+《柏林报》援引柏林安保部门称，据估测，德国本土的伊斯兰极端危险分子的人数没有太大波动，仍在300人左右，与今年年初《查理周刊》血案发生时基本持平。</p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H66i?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">浙江丽水山体滑坡事故遇难人数增加</a>
 </h2>
 <p>
@@ -835,91 +875,6 @@ rechts
 <font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">周五晚间的比赛并未受到袭击事件的影响，最后以法国队</span></font></font><font face="ÀŒÃÂ, serif"><font size="3" style="font-size: 13pt">2</font></font><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">：</span></font></font><font face="ÀŒÃÂ, serif"><font size="3" style="font-size: 13pt">0</font></font><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">战胜德国队。</span></font></font></font></p>
 <p>
 <font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">但比赛结束后，球场广播员以“场外事件”为由，提示球迷避开一些特定出口，但并未进一步解释缘由。人群起初出现暂时慌乱情绪，但此后人们互相搀扶离开，并通过手机了解最新事态发展。也有部分球迷出于担心，而不愿离开球场。</span></font></font></font></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H5XK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥朗德指“伊斯兰国”对恐怖袭击负责</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）世界震惊了，法国进入了紧急状态：周五（11月13日）晚间，巴黎七处地点遭到恐怖袭击。其中巴黎市中心能容纳1500名观众的巴塔克兰音乐厅（Bataclan concert hall）的袭击事件，就导致了约100人死亡。</p>
-<p>
-事发时该音乐厅内正举行一场美国摇滚乐队“Eagles of Death Metal”的音乐会，据称当晚门票销售一空。</p>
-<p>
-多家通讯社引述现场目击者称，袭击者在开枪时高呼“真主至上”（Allahu akbar）的口号，并投掷爆炸物。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18849198/18849524" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18849524_401,00.jpg" alt="Bataclan Paris 2" title="巴黎巴塔克兰音乐厅"></a>
-<p>巴黎巴塔克兰音乐厅</p>
-</div> <p>
-警方对巴塔克兰音乐厅采取了强攻行动。4名袭击者全部身亡。警方称，其中3人死于自杀式炸弹袭击。</p>
-<p>
-此外，巴黎警方表示，当地第十区一家餐馆内发生枪击事件，造成十数人伤亡。</p>
-<p>
-位于巴黎北部的法兰西足球场附近，发生了3起爆炸事件，其中包括一次自杀式炸弹袭击。至少4人在爆炸中丧生，其中包括3名袭击者。</p>
-<p>
-调查者称，在系列袭击中，共有8名袭击者身亡，其中七人是（炸弹袭击）自杀，一人被警方击毙。法国警方周六凌晨表示，袭击者可能已经全部身亡。</p>
-<p>
-<strong>对法国在叙军事行动的报复？</strong></p>
-<p>
-据目击者称，袭击者表示，爆炸是对法国在叙利亚军事行动的报复。当晚在巴塔克兰音乐厅现场的记者亚那扎克（Pierre Janazak）说：“我听到他们（袭击者）对人质说，‘这是奥朗德的过错，是你们总统的过错。他不应该插手叙利亚’。”</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18849198/18849256" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18849256_401,00.jpg" alt="Frankreich Terroranschlag, Hollande bei Frensehansprache" title="法国总统奥朗德宣布全国进入紧急状态"></a>
-<p>法国总统奥朗德宣布全国进入紧急状态</p>
-</div> <p>
-事发后，法国总统奥朗德前往内政部召开会议，并随后发表电视讲话，宣布全国进入紧急状态，关闭边境。奥朗德表示，巴黎遭遇“史无前例的恐怖袭击”，并誓言对恐怖分子“绝不留情”。奥朗德同时取消周末前往土耳其首都安卡拉参与二十国集团峰会的计划。</p>
-<p>
-今年1月7日至9日，巴黎及周边地区曾发生系列恐怖袭击，其中包括针对讽刺漫画杂志《查理周刊》编辑部的袭击行动，共造成包括袭击者在内的20人死亡。而引人注意的是，11月13日晚遭遇袭击的巴塔克兰音乐厅距离《查理周刊》编辑部仅三个街区。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18849198/18849343" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18849343_404,00.jpg" alt="Frankreich Terror in Paris Reax Obama"></a>
-
-</div> <p>
-<strong>国际社会反应</strong></p>
-<p>
-得到巴黎发生恐怖袭击的消息后，国际社会领袖人物纷纷表态谴责。德国总理默克尔通过发言人表示，对此次“显然为恐怖袭击”事件感到“极度震惊”。</p>
-<p>
-事发后，中国领导层迅速对巴黎恐怖袭击事件进行强烈谴责，表示支持法国打击恐怖主义。</p>
-<p>
-联合国秘书长潘基文指责袭击行动“卑鄙可耻”。</p>
-<p>
-美国总统奥巴马称，袭击事件旨在恐吓民众，“令人发指”。</p>
-<p>
-英国首相卡梅伦表示，袭击事件“令人震惊”。卡梅伦在推特上发文对法国民众表示慰问，并承诺提供一切力所能及的援助。</p>
-<p>
-俄罗斯政府谴责袭击者“毫无人性”，并表示愿意为调查行动提供帮护。</p>
-<p>
-<strong>周五早间的炸弹警告</strong></p>
-<p>
-周五当晚，德国国家足球队正在巴黎与法国队举行一场友谊赛。法国总统奥朗德当时也在场内观战，爆炸发生后，他被安全人员紧急撤离。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18849198/18849355" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18849355_401,00.jpg" alt="Frankreich Terror in Paris Stade de France" title="比赛结束后的法兰西球场"></a>
-<p>比赛结束后的法兰西球场</p>
-</div> <p>
-而当天早间，德国队下榻酒店曾收到匿名人士发出的炸弹袭击警告。警方此后派出排爆警犬搜查，但并未发现爆炸物，德国队球员随后返回酒店。</p>
-<p>
-周五晚间的比赛并未受到袭击事件的影响，最后以法国队2：0战胜德国队。</p>
-<p>
-比赛结束后，球场广播员以“场外事件”为由，提示球迷避开一些特定出口，但并未进一步解释缘由。人群起初出现暂时慌乱情绪，但此后人们互相搀扶离开，并通过手机了解最新事态发展。也有部分球迷出于担心，而不愿离开球场。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
