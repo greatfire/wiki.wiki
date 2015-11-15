@@ -33,13 +33,13 @@
 </h2>
 <p>法国司法部门透露，在巴黎袭击者逃跑时使用的一辆汽车中，找到几支AK47冲锋枪。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_france_car_weapons" target="bbc-mirror">巴黎袭击案：凶险逃跑汽车中发现武器</a>
 </h2>
 <p>法国司法部门透露，在巴黎袭击者逃跑时使用的一辆汽车中，找到几支AK47冲锋枪。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151115_hk_china_football" target="bbc-mirror">世预赛：港中足球大战在即 赛场加强安保</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>由于巴黎连环袭击的原因，包括当天晚上的正式晚宴在内，所有伴奏音乐都被取消，以对袭击中的遇难者表示哀悼。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_g20_curtain_raiser" target="bbc-mirror">巴黎恐袭笼罩下  没有音乐的G20峰会开幕</a>
 </h2>
 <p>由于巴黎连环恐怖袭击的原因，包括当天晚上的正式晚宴在内，所有伴奏音乐都被取消，以对恐怖袭击中的遇难者表示哀悼。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_paris_attack_suspects_migrants" target="bbc-mirror">巴黎连环袭击：至少一名枪手登记为叙利亚难民</a>
 </h2>
