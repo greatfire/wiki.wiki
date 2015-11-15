@@ -63,7 +63,7 @@
 </h2>
 <p>一名英国受害者名叫尼克·亚历山大，在巴塔克兰音乐厅遭受的攻击中死亡，据信他一直在那个音乐厅售货。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_france_attack_details" target="bbc-mirror">法国称三个攻击小组发动了巴黎恐怖攻击</a>
 </h2>
