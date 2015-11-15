@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_turkey_china_missile" target="bbc-mirror">土耳其撤消向中国采购远程防空导弹合约</a>
+</h2>
+<p>土耳其政府撤消向中国采购"红旗9"远程防空导弹的合约，转而自行研制远程防空系统，土耳其总理府表示，总理达武特奥卢这个星期将会签字。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_france_paris_attack" target="bbc-mirror">观点：捍卫生命和自由之战——评巴黎恐怖袭击</a>
 </h2>
 <p>从古至今，人类用文明应对死亡，战胜死亡，也在这过程中更新文明，用自由升华生命。在这场新世纪捍卫生命和自由的斗争中，我们都别无抉择！</p>
@@ -93,13 +99,13 @@
 </h2>
 <p>由于巴黎连环袭击的原因，包括当天晚上的正式晚宴在内，所有伴奏音乐都被取消，以对袭击中的遇难者表示哀悼。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_g20_curtain_raiser" target="bbc-mirror">巴黎恐袭笼罩下  没有音乐的G20峰会开幕</a>
 </h2>
 <p>由于巴黎连环恐怖袭击的原因，包括当天晚上的正式晚宴在内，所有伴奏音乐都被取消，以对恐怖袭击中的遇难者表示哀悼。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_paris_attack_suspects_migrants" target="bbc-mirror">巴黎连环袭击：至少一名枪手登记为叙利亚难民</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151114_vid_paris_mourning_london" target="bbc-mirror">视频：旅英法国侨民悼念巴黎连环袭击</a>
 </h2>
 <p>巴黎发生连串袭击造成过百人伤亡后，旅居伦敦的法国侨民来到法国驻英国大使馆外吊唁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_france_attack_us_lei" target="bbc-mirror">白宫：美国并未受到明确或可信的威胁</a>
-</h2>
-<p>美国总统奥巴马在周六出发赴土耳其、菲律宾和马来西亚之前，特别听取国家安全委员会关于巴黎暴力袭击的最新报告。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
