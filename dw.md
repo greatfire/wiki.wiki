@@ -55,7 +55,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H66i?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">浙江丽水山体滑坡事故遇难人数增加</a>
 </h2>
@@ -132,7 +132,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5XK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎袭击案 一恐怖分子持有叙利亚护照</a>
 </h2>
