@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_paris_belgium_arrest" target="bbc-mirror">法国警方查明袭击案另外两名攻击者身份</a>
+</h2>
+<p>二人都是法国公民，住在布鲁塞尔。至今已经被法国警方确定和披露的巴黎袭击案攻击者共有4位，而且均是法国人。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_paris_belgium_arrest" target="bbc-mirror">法国警方查明恐袭案另外两名攻击者身份</a>
 </h2>
 <p>法国警方查明了在巴黎恐怖袭击事件中另外两名攻击者的身份，他们二人都是法国公民，住在布鲁塞尔。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_g20_curtain_raiser" target="bbc-mirror">巴黎连环袭击笼罩下  没有音乐的G20峰会开幕</a>
 </h2>
 <p>由于巴黎连环袭击的原因，包括当天晚上的正式晚宴在内，所有伴奏音乐都被取消，以对袭击中的遇难者表示哀悼。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_g20_curtain_raiser" target="bbc-mirror">巴黎恐袭笼罩下  没有音乐的G20峰会开幕</a>
-</h2>
-<p>由于巴黎连环恐怖袭击的原因，包括当天晚上的正式晚宴在内，所有伴奏音乐都被取消，以对恐怖袭击中的遇难者表示哀悼。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
