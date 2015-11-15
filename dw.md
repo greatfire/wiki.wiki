@@ -48,7 +48,7 @@
 由于中国精密机械进出口公司同伊朗、叙利亚和朝鲜等国有出口导弹技术的贸易往来，被美国政府列入制裁的黑名单。目前，土耳其军队没有装备导弹防御系统，防御工作暂交由北约盟友美国、德国、西班牙负责。近年来，土耳其的邻国叙利亚深陷内战，而北约盟友的"爱国者"导弹防御系统保护土耳其本国领土免受来自叙利亚的导弹袭击。</p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H67d?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">情报部门“招兵买马” 对抗恐怖主义与极右翼</a>
 </h2>
@@ -156,6 +156,72 @@
 在比利时布鲁塞尔的莫伦贝克-圣约翰地区，警方逮捕了首批巴黎恐爆案的嫌犯，其中一人周五晚就身处巴黎。</p>
 <p>
 比利时司法部长向媒体表示，警方行动原因之一是周五遭袭的巴塔克兰音乐厅附近发现了一辆挂有比利时牌照的汽车。该车属于租赁车辆。比利时内政部长宣称，已逮捕了租车者和多名可能相关的嫌犯。目前，调查正在进行中。</p>
+<p>
+<b>伪装为难民入境？</b></p>
+<p>
+据法新社援引警方消息，在周五身亡的7名自杀式袭击者中，其中一人被发现持有一本叙利亚护照。据称，他是十月初以难民身份从土耳其进入欧盟国家希腊的。而据希腊广播电台ERT援引警方报道，可能还有另外一名通过土耳其入境希腊的男子参与了巴黎恐怖袭击。</p>
+<p>
+这是欧洲十余年来最严重的恐怖袭击。上次类似规模的血案是2004年的马德里火车袭击，该案当时造成了191人丧生、近2000人受伤，其策划者也是伊斯兰恐怖分子。</p>
+
+</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1H64G?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国誓言“消灭敌人” 线索指向比利时</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"纳比尔（Abu Nabil）和圣战约翰已死"，五角大楼在报告空袭"伊斯兰国"（IS）成果时说--上述两人均为该恐怖组织头目。而经历了周五的梦魇后，法国政府也发誓，要全力打击、消灭IS极端分子。</p>
+<p>
+法国总统奥朗德已经于周六宣布，巴黎连环恐怖袭击是"伊斯兰国"实施的，而该恐怖组织也在一份网络声明中宣布对事件负责，并称巴黎袭击是对侮辱伊斯兰先知和法国空袭的回应。该恐怖组织还警告称，如果法国继续其目前的政策，将继续是该组织的主要打击目标。</p>
+<p>
+法国政府周六晚间称，法不会停止在叙利亚的空袭行动。奥朗德和总理瓦尔斯已经向该恐怖武装力量宣战。</p>
+<p>
+瓦尔斯对TF1电视台说，"对，我们现在处于战争中"。他还称，法国将使用不同寻常的手段消灭敌人，"我们将会赢得这场战争"，瓦尔斯在其推特上写道。</p>
+<p>
+德国总统高克在周日（11月15日）的讲话中也使用了“战争”一词。他说，“我们生活在这样一个时代，在这个时代下我们为成为一种新形式战争牺牲品的人们惋惜”。“这是一群以伊斯兰原教旨主义之名，与不追随他们野蛮意识形态的民主国家、普世价值、穆斯林为敌的恐怖分子”，这位联邦总统说，袭击不仅针对法国，也针对整个开放社会。</p>
+<p>
+<b>血洗巴黎</b></p>
+<p>
+周五的空袭目前已经造成129人丧生、超过350人受伤。据检察官穆兰(François Molins)在周六晚的新闻发布会上透露，死亡数字还可能进一步增加。不少重伤者目前依旧没有脱离生命危险。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18851240/18850040" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18850040_404,00.jpg" alt="Frankreich Polizei vor dem Eiffelturm" title="在遭遇恐怖袭击后，巴黎加强了安保措施"></a>
+<p>在遭遇恐怖袭击后，巴黎加强了安保措施</p>
+</div> <p>
+据调查，策划、实施恐怖袭击的是一批"伊斯兰国"的簇拥者。穆兰说，周五晚间，可能共三伙恐怖分子在事先协调一致的情况下，使用AK自动步枪以及构造完全相同的炸弹发动了总共7起袭击。6个地点的爆炸几乎是同时发生。</p>
+<p>
+伤亡最惨重的是针对巴塔克兰音乐厅的袭击，造成至少80人丧生。另外还有3起爆炸发生在法兰西大球场旁边，事发时场内正在举行法国队与德国队的友谊赛。</p>
+<p>
+凶徒们本来可能还计划了更大规模的血腥袭击。据《华尔街日报》报道，德法周五举行友谊赛、8万球迷到场的体育馆或为袭击目标--至少一名袭击者持有该赛事门票，但所幸未能被允许入场。总统奥朗德当晚也在体育场内观看比赛。</p>
+<p>
+<b>线索指向比利时</b></p>
+<p>
+最先被确认身份的袭击者是29岁的穆斯塔法（Omar Ismail Mostefai）。这名1985年出生于巴黎南部的男子已有犯罪前科，法国警方此前就注意到了此人的极端主义倾向。据法新社援引调查人士消息，穆斯塔法的父亲和一名兄弟在周六晚被拘留。</p>
+<p>
+检察机关指出，在周五的连环袭击中，共有7名袭击者身亡（开始报道称8名），其中6人在炸弹袭击中自杀，1人被警方击毙。据比利时检方称，凶徒中有2人是生活在布鲁塞尔的法国人。</p>
+<p>
+在比利时布鲁塞尔的莫伦贝克-圣约翰地区，警方逮捕了首批7名可能与巴黎恐爆案有关联的嫌犯，其中一人周五晚就身处巴黎。</p>
+<p>
+比利时司法部长向媒体表示，警方行动原因之一是在周五遭袭的巴塔克兰音乐厅附近发现了一辆挂有比利时牌照的汽车。该车属于租赁车辆。比利时内政部长宣称，已逮捕了租车者和多名可能相关的嫌犯。目前，调查正在进行中。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18851240/18851157" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18851157_401,00.jpg" alt="Paris Attentat Fahndung nach Tätern "></a>
+
+</div> <p>
+<strong>发现第二辆作案汽车</strong></p>
+<p>
+据检察官穆兰援引目击证人称，凶徒们在袭击一家酒吧和一家饭店时，使用了一辆黑色西亚特牌轿车进行扫射。据BFMTV电视台报道，调查人员目前已经在巴黎东部郊区蒙特勒伊发现了周五恐袭案的这辆作案汽车。警方在这辆汽车中发现了三把AK47冲锋枪。</p>
+<p>
+据Europe1电视台援引警方推测称，发现这第二辆作案汽车意味着，三组凶徒中的其中一组可能已经逃跑。目前不清楚的是，凶徒是否就在周六比利时的被捕者中。</p>
 <p>
 <b>伪装为难民入境？</b></p>
 <p>
@@ -798,39 +864,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H5XK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎发生枪击及爆炸事件  数十人死亡</a>
-</h2>
-<p>
-<p>
-<font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#000000"><font face="Arial"><font size="3"><span lang="zh-CN">（德国之声中文网）巴黎警方表示</span></font></font></font><font color="#000000"><font face="Arial"><font size="3"><span lang="zh-CN"> </span></font></font></font><font color="#000000"><font face="Arial"><font size="3"><span lang="zh-CN">，周五晚间当地第十区一家餐馆内发生枪击事件，造成至少数人伤亡。</span></font></font></font></span></font></font></p>
-<p>
-<font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#000000"><font face="Arial"><font size="3"><span lang="zh-CN">此外，巴黎市中心巴塔克兰音乐厅（</span></font></font></font></span></font></font><font color="#3e3e3e"><font face="Arial, serif"><font size="3"><span lang="en-US"><span style="background: #ffffff">Bataclan concert hall</span></span></font></font></font><font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#000000"><font face="Arial"><font size="3"><span lang="zh-CN">）也发生劫持人质事件，目前已经造成至少</span></font></font></font></span></font></font><font color="#000000"><font face="Arial, serif"><font size="3"><span lang="en-US">15</span></font></font></font><font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#000000"><font face="Arial"><font size="3"><span lang="zh-CN">人死亡。</span></font></font></font><font color="#000000"><font face="Arial"><font size="3"><span lang="zh-CN"> </span></font></font></font></span></font></font></p>
-<p>
-<font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#000000"><font face="Arial"><font size="3"><span lang="zh-CN">而位于该市北部的法兰西足球场附近，一家酒吧内发生炸弹爆炸。球场内民众表示，听见两次爆炸声。</span></font></font></font></span></font></font></p>
-<p>
-<font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#000000"><font face="Arial"><font size="3"><span lang="zh-CN">截至发稿时，人质危机仍未解除。此外，尚不清楚这些袭击事件之间是否存在关联性。</span></font></font></font></span></font></font></p>
-<p>
-<font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">美联社报道称，两起袭击事件已经至少造成</span></font></font></font></span></font></font><font color="#3e3e3e"><font face="Arial, serif"><font size="3"><span lang="en-US">26</span></font></font></font><font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">人死亡。据媒体报道，法国总统奥朗德已经前往内政部召开紧急会议。</span></font></font></font></span></font></font></p>
-<p>
-<font color="#3e3e3e"><font face="Arial, serif"><font size="3"><span lang="de-DE"> 
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18849198/18849182" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18849182_401,00.jpg" alt="Frankreich Paris Schießerei Explosion bei Länderspiel" title="巴黎安全力量在事发地点附近疏散民众"></a>
-<p>巴黎安全力量在事发地点附近疏散民众</p>
-</div> </span></font></font></font><font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN"><b>周五早</b></span></font></font></font><font color="#3e3e3e"><font face="Times New Roman Tur"><font size="3"><span lang="zh-CN"><b>间</b></span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN"><b>的炸</b></span></font></font></font><font color="#3e3e3e"><font face="Times New Roman Tur"><font size="3"><span lang="zh-CN"><b>弹</b></span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN"><b>警告</b></span></font></font></font></span></font></font></p>
-<p>
-<font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">周五当晚，德国国家足球</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">队</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">正在巴黎</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">与法国队举行一场友谊赛。周五早间，德国队下榻酒店曾收到匿名人士发出的炸弹袭击警告。</span></font></font></font></span></font></font></p>
-<p>
-<font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">警方此后派出排爆警犬搜</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">查</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">，但并未</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">发现</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">爆炸物，德国</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">队</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">球</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">员</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">随后返回酒店。</span></font></font></font></span></font></font></p>
-<p>
-<font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">周五晚</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">间</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">的比</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">赛并未受到袭击事件的影响，</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">最后以法国</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">队</span></font></font></font></span></font></font><font color="#3e3e3e"><font face="Arial, serif"><font size="3"><span lang="de-DE">2</span></font></font></font><font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">：</span></font></font></font></span></font></font><font color="#3e3e3e"><font face="Arial, serif"><font size="3"><span lang="de-DE">0</span></font></font></font><font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">战胜德国队。</span></font></font></font></span></font></font></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
