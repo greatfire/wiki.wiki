@@ -21,7 +21,7 @@
 </h2>
 <p>比利时说，已经抓获七名与巴黎恐怖袭击案有关的嫌疑人。检控方还说，恐袭中被击毙的两名攻击者是法国公民，住在布鲁塞尔。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_turkey_china_missile" target="bbc-mirror">土耳其撤消向中国采购远程防空导弹合约</a>
 </h2>
