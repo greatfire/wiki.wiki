@@ -81,7 +81,7 @@
 </h2>
 <p>巴黎检察官莫林斯说，7名死亡的攻击者中包括一名30岁的法国公民，这名男子有犯罪记录，但是从来没有在狱中服刑。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_gatwick_frenchman_arrest" target="bbc-mirror">英国警察在盖特威克机场逮捕法国嫌疑人</a>
 </h2>
