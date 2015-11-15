@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H6Ci?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其出尔反尔 再次取消从中国订购导弹合同</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在中国国家主席习近平与其它G20集团成员国领导人于土耳其出席新一届G20峰会的同时，土耳其政府表示，已经取消了从中国购买远程防空和反导弹系统的合同。</p>
+<p>
+土耳其的一位政府官员周日告诉法新社，由于该国从中国订购导弹的做法引起了其北约盟国伙伴的警惕，土耳其政府决定撤消这一价值数十亿美元的合同。这位官员就职于土耳其总理达武特奥的办公室。他向法新社表示，取消合同的主要原因是土耳其启动了自己的导弹研发项目。</p>
+<p>
+<b>土耳其出尔反尔的历史</b></p>
+<p>
+2013年9月，土耳其国防部长在一份声明中宣布，中国精密机械进出口公司 (CPMIEC)在竟标中胜出，获得承建该国第一个远程防空和导弹防御系统的合同。这项决定引起其西方盟友的不满。美国和北约官方表示，土耳其和中国在导弹防御系统领域的合作会引发武器系统的兼容性以及安全性方面的问题。</p>
+<p>
+整整一年后，土耳其总统埃尔多安表示，由于与中国的谈判无法达成一致，土耳其正在和法国Eurosam公司商讨购买远程防御导弹系统的具体事宜。Eurosam公司是一家由法国和意大利合资的导弹制造商MBDA公司和法国泰雷兹集团(THALES)联合控股的公司。在2013年土耳其政府的招标过程中输给了中国精密机械进出口公司(CPMIEC)34亿美元的报价，位居第二。</p>
+<p>
+2015年2月，土耳其国防部长耶尔马兹 （Ismet Yilmaz）表示，该国将按照原定计划斥资34亿美元向中国采购导弹防御系统，不过这一系统将不会纳入北约的导弹系统。数小时后，一名负责国防采购的高层官员却出面澄清，表示并未就这笔军购案作出最终决定。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18851764/17130066" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17130066_401,00.jpg" alt="China Luftabwehrsystem FD-2000" title="中国的导弹技术逐渐取得了国际竞争力"></a>
+<p>中国的导弹技术逐渐取得了国际竞争力</p>
+</div> <p>
+<b>中方拒绝技术转让是关键</b></p>
+<p>
+有关报道显示，土耳其政府在北约盟友的压力下，长期未做最终决定。而中国公司拒绝转移技术，是落实双方合约的最大障碍。</p>
+<p>
+由于中国精密机械进出口公司同伊朗、叙利亚和朝鲜等国有出口导弹技术的贸易往来，被美国政府列入制裁的黑名单。目前，土耳其军队没有装备导弹防御系统，防御工作暂交由北约盟友美国、德国、西班牙负责。近年来，土耳其的邻国叙利亚深陷内战，而北约盟友的"爱国者"导弹防御系统保护土耳其本国领土免受来自叙利亚的导弹袭击。</p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H67d?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">情报部门“招兵买马” 对抗恐怖主义与极右翼</a>
 </h2>
 <p>
@@ -795,86 +828,6 @@ rechts
 <font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">警方此后派出排爆警犬搜</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">查</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">，但并未</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">发现</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">爆炸物，德国</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">队</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">球</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">员</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">随后返回酒店。</span></font></font></font></span></font></font></p>
 <p>
 <font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">周五晚</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">间</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">的比</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">赛并未受到袭击事件的影响，</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">最后以法国</span></font></font></font><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">队</span></font></font></font></span></font></font><font color="#3e3e3e"><font face="Arial, serif"><font size="3"><span lang="de-DE">2</span></font></font></font><font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">：</span></font></font></font></span></font></font><font color="#3e3e3e"><font face="Arial, serif"><font size="3"><span lang="de-DE">0</span></font></font></font><font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font color="#3e3e3e"><font face="Arial"><font size="3"><span lang="zh-CN">战胜德国队。</span></font></font></font></span></font></font></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H5XK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎发生连环恐怖袭击事件  上百人死亡</a>
-</h2>
-<p>
-<p>
-<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">（德国之声中文网）法新社称，周五（11月13日）晚间，巴黎至少7处地点遭到恐怖袭击。</span></font></font></font><font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">其中巴黎市中心能容纳1500名观众的巴塔克兰音乐厅（</span></font></font><font face="ÀŒÃÂ, serif"><font size="3" style="font-size: 13pt"><span style="background: #ffffff">Bataclan concert hall</span></font></font><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">）发生劫持人质事件，导致至少100人死亡</span></font></font><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">。</span></font></font></font></p>
-<p>
-<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">事发时该音乐厅内正举行一场美国摇滚乐队“Eagles of Death Metal”的音乐会，据称当晚门票销售一空。多家通讯社引述现场目击者称，袭击者在开枪时高呼“真主至上”</span></font></font></font><font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">（Allahu akbar）的口号，并投掷爆炸物。</span></font></font></font></p>
-<p>
-<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN"><font color="#000000"><font face="ÀŒÃÂ, serif"><font size="3" style="font-size: 13pt"> 
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18849198/18849182" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18849182_401,00.jpg" alt="Frankreich Paris Schießerei Explosion bei Länderspiel" title="巴黎安全力量在事发地点附近疏散民众"></a>
-<p>巴黎安全力量在事发地点附近疏散民众</p>
-</div> </font></font></font>此后警方对巴塔克兰音乐厅采取强攻行动，打死至少三名袭击者。</span></font></font></font></p>
-<p>
-<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">此外，</span></font></font></font><font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">巴黎警方表示 ，当地第十一区一家柬埔寨餐馆内发生枪击事件，造成十数人伤亡。</span></font></font></font></p>
-<p>
-<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">而位于该市北部的法兰西足球场附近，一家酒吧内发生炸弹爆炸。球场内民众表示，听见两次爆炸声。有消息称，至少一次爆炸是由自杀式袭击者制造。</span></font></font></font></p>
-<p>
-<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">截至发稿时，尚不清楚这些袭击事件之间是否存在关联性。</span></font></font></font></p>
-<p>
-<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN"><font color="#000000"><font face="ÀŒÃÂ, serif"><font size="3" style="font-size: 13pt"> 
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18849198/18849256" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18849256_401,00.jpg" alt="Frankreich Terroranschlag, Hollande bei Frensehansprache" title="法国总统奥朗德宣布全国进入紧急状态"></a>
-<p>法国总统奥朗德宣布全国进入紧急状态</p>
-</div> </font></font></font>事发后，法国总统奥朗德前往内政部召开会议，并随后发表电视讲话，宣布全国进入紧急状态，关闭边境。奥朗德表示，巴黎正遭遇“史无前例的恐怖袭击”。</span></font></font></font></p>
-<p>
-<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">奥朗德同时取消周末前往土耳其首都安卡拉参与二十国集团峰会的计划。</span></font></font></font></p>
-<p>
-<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">今年</span></font></font><font face="ÀŒÃÂ, serif"><font size="3" style="font-size: 13pt">1</font></font><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">月</span></font></font><font face="ÀŒÃÂ, serif"><font size="3" style="font-size: 13pt">7</font></font><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">日至</span></font></font><font face="ÀŒÃÂ, serif"><font size="3" style="font-size: 13pt">9</font></font><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">日，巴黎及周边地区曾发生系列恐怖袭击，其中包括针对讽刺漫画杂志《查理周刊》编辑部的袭击行动，共造成包括袭击者在内的</span></font></font><font face="ÀŒÃÂ, serif"><font size="3" style="font-size: 13pt">20</font></font><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">人死亡。</span></font></font></font></p>
-<p>
-<strong><font color="#000000"><font face="ÀŒÃÂ, serif"><font size="3" style="font-size: 13pt"><span lang="en-US"></span></font></font></font></strong></p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18849198/18849184" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18849184_401,00.jpg" alt="Frankreich Paris Schießerei Explosion bei Länderspiel" title="救援人员抵达事发地点之一"></a>
-<p>救援人员抵达事发地点之一</p>
-</div>
-<p><font face="SimSun"><font size="2" style="font-size: 10pt"><span lang="zh-CN"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">国际社会反应</span></font></font></span></font></font></p>
-<p>
-<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">得到巴黎发生恐怖袭击的消息后，国际社会领袖人物纷纷表态谴责。德国总理默克尔通过发言人表示，对此次“显然为恐怖袭击”事件感到“极度震惊”。</span></font></font></font></p>
-<p>
-<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">联合国秘书长潘基文指责袭击行动“卑鄙可耻”。</span></font></font></font></p>
-<p>
-<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">美国总统奥巴马称，袭击事件旨在恐吓民众，“令人发指”。</span></font></font></font></p>
-<p>
-<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">英国首相卡梅伦表示，袭击事件“令人震惊”。卡梅伦在推特上发文对法国民众表示慰问，并承诺提供一切力所能及的援助。</span></font></font></font></p>
-<p>
-<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">俄罗斯政府谴责袭击者“毫无人性”，并表示愿意为调查行动提供帮护。</span></font></font></font></p>
-<p>
-<font color="#000000"><font face="ÀŒÃÂ, serif"><font size="3" style="font-size: 13pt"> 
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18849198/18849217" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18849217_401,00.jpg" alt="Paris Stade de France Zuschauer " title="法德比赛结束后观众离场"></a>
-<p>法德比赛结束后观众离场</p>
-</div> </font></font><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN"><b>周五早间的炸弹警告</b></span></font></font></font></p>
-<p>
-<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">周五当晚，德国国家足球队正在巴黎与法国队举行一场友谊赛。周五早间，德国队下榻酒店曾收到匿名人士发出的炸弹袭击警告。</span></font></font></font></p>
-<p>
-<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">警方此后派出排爆警犬搜查，但并未发现爆炸物，德国队球员随后返回酒店。</span></font></font></font></p>
-<p>
-<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">周五晚间的比赛并未受到袭击事件的影响，最后以法国队</span></font></font><font face="ÀŒÃÂ, serif"><font size="3" style="font-size: 13pt">2</font></font><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">：</span></font></font><font face="ÀŒÃÂ, serif"><font size="3" style="font-size: 13pt">0</font></font><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">战胜德国队。</span></font></font></font></p>
-<p>
-<font color="#000000"><font face="Times New Roman Tur"><font size="3" style="font-size: 13pt"><span lang="zh-CN">但比赛结束后，球场广播员以“场外事件”为由，提示球迷避开一些特定出口，但并未进一步解释缘由。人群起初出现暂时慌乱情绪，但此后人们互相搀扶离开，并通过手机了解最新事态发展。也有部分球迷出于担心，而不愿离开球场。</span></font></font></font></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
