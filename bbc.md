@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_g20_summit_china_turkey" target="bbc-mirror">习近平会见土耳其总统 强调共同打击恐怖主义</a>
+</h2>
+<p>中国国家主席习近平抵达土耳其出席20国集团领导人峰会。习近平和土耳其总统埃尔多安一致赞同国际社会加强合作，共同打击恐怖主义。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_g20_curtain_raiser" target="bbc-mirror">巴黎连环袭击笼罩下  没有音乐的G20峰会开幕</a>
 </h2>
 <p>由于巴黎连环袭击的原因，包括当天晚上的正式晚宴在内，所有伴奏音乐都被取消，以对袭击中的遇难者表示哀悼。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>美国总统奥巴马在周六出发赴土耳其、菲律宾和马来西亚之前，特别听取国家安全委员会关于巴黎暴力袭击的最新报告。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_france_attack_song" target="bbc-mirror">观点：巴黎如何避免下一次恐怖袭击？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_taiwan_dpp_deputy_chan" target="bbc-mirror">“蔡英文竞选副手确定是陈建仁”</a>
 </h2>
 <p>蔡英文竞选总部主委陈菊证实，蔡英文的副手就是中央研究院副院长陈建仁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151114_uk_gatwick_evacuation" target="bbc-mirror">伦敦南部大机场疏散 警方逮捕一人</a>
-</h2>
-<p>警方在伦敦南部加特维克机场北候机楼逮捕一名男子，并疏散了整个机场。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
