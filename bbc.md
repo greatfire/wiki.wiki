@@ -75,7 +75,7 @@
 </h2>
 <p>缅甸总统吴登盛向选民承诺，在反对党全国民主联盟获得大选胜利后，权力将平稳交接。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151115_pelosi_china_tibet_statement" target="bbc-mirror">美国会资深议员访西藏 强调宗教言论自由</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>周五发生在巴黎的连环袭击显示，所谓“伊斯兰国”（IS）发动的攻击范围持续扩大，且已经达到了一个新的广度。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_g20_curtain_raiser" target="bbc-mirror">巴黎连环袭击笼罩下  没有音乐的G20峰会开幕</a>
 </h2>
