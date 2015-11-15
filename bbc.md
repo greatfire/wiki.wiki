@@ -21,7 +21,7 @@
 </h2>
 <p>法国司法部门透露，在巴黎袭击者逃跑时使用的一辆汽车中，找到几支AK47冲锋枪。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151115_hk_china_football" target="bbc-mirror">世预赛：港中足球大战在即 赛场加强安保</a>
 </h2>
