@@ -21,7 +21,7 @@
 </h2>
 <p>中国国家主席习近平抵达土耳其出席20国集团领导人峰会。习近平和土耳其总统埃尔多安一致赞同国际社会加强合作，共同打击恐怖主义。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_g20_curtain_raiser" target="bbc-mirror">巴黎连环袭击笼罩下  没有音乐的G20峰会开幕</a>
 </h2>
