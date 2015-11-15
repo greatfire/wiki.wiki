@@ -39,13 +39,13 @@
 </h2>
 <p>巴黎检察官莫林斯说，7名死亡的攻击者中包括一名30岁的法国公民，这名男子有犯罪记录，但是从来没有在狱中服刑。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_gatwick_frenchman_arrest" target="bbc-mirror">英国警察在盖特威克机场逮捕法国嫌疑人</a>
 </h2>
 <p>这名男子现年41岁，来自法国旺多姆，被捕前把一件物品扔到了盖特威克机场北候机楼的一个垃圾箱里。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_france_train_derail" target="bbc-mirror">法国高速列车出轨 5人死亡 7人受伤</a>
 </h2>
