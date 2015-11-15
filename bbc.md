@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151115_hk_china_football" target="bbc-mirror">世预赛：港中足球大战在即 赛场加强安保</a>
+</h2>
+<p>香港足球队主场对阵中国队的世界杯预选赛在即，赛事主办方及香港警方将采取特别措施，首次分隔双方球迷出入口及活动范围，实名制入场。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151115_pelosi_china_tibet_statement" target="bbc-mirror">美国会资深议员访西藏 强调宗教言论自由</a>
 </h2>
 <p>美国国会众议院民主党领袖佩洛西发表声明，重申“尊重西藏宗教和言论自由势在必行”。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>周五发生在巴黎的连环袭击显示，所谓“伊斯兰国”（IS）发动的攻击范围持续扩大，且已经达到了一个新的广度。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_g20_curtain_raiser" target="bbc-mirror">巴黎连环袭击笼罩下  没有音乐的G20峰会开幕</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_gatwick_frenchman_arrest" target="bbc-mirror">英国警察在盖特威克机场逮捕法国嫌疑人</a>
 </h2>
 <p>这名男子现年41岁，来自法国旺多姆，被捕前把一件物品扔到了盖特威克机场北候机楼的一个垃圾箱里。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_france_train_derail" target="bbc-mirror">法国高速列车出轨 5人死亡 7人受伤</a>
-</h2>
-<p>一列法国高速列车在斯特拉斯堡附近出轨，造成5人死亡，7人受伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
