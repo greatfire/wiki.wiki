@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_france_airstrikes" target="bbc-mirror">法国对叙利亚的IS目标发动空袭</a>
+</h2>
+<p>法国在周日晚（11月15日）对叙利亚境内的伊斯兰国（IS）目标进行了攻击。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151115_paris_attack_market" target="bbc-mirror">巴黎袭击案 全球股市预计开盘动荡</a>
+</h2>
+<p>巴黎袭击惨案之后，全球股市周一(16日)开盘预计也将经历动荡。业界人士预测，与法国与旅游业有关的个股将受冲击。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_attack_policy_influence" target="bbc-mirror">分析：巴黎袭击案对欧洲移民政策的影响</a>
+</h2>
+<p>虽然难民不一定与此次巴黎发生的杀人惨案有关，但这一事件已经使欧洲难民危机变得更为复杂，而且更难处理。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151115_paris_attack_china_view" target="bbc-mirror">观点：遥望巴黎的“部分”中国人</a>
 </h2>
 <p>巴黎距离中国很远，但最远的不是地理的距离或人类的情感，而是在关切的遥望当中，思想被专制囚禁的“那部分人”心中如极端宗教般的笃信。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_paris_attack_french_gunman" target="bbc-mirror">巴黎袭击者之一已确定为法国当地人</a>
 </h2>
 <p>法国调查人员已经确定，参与周五晚巴黎暴力袭击的其中一人是29岁的法国公民伊斯梅尔·奥马尔·穆斯塔费。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_ana_paris_attack_target" target="bbc-mirror">分析：巴黎为何屡屡成为连环袭击的目标</a>
-</h2>
-<p>从这些连环袭击看，目标人群显然针对疏于防范的平民。有三起自杀式袭击发生在餐饮场所，这是非常罕见的，袭击指向了“平民及工薪阶层的生活区域，而不是旅游点”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_ana_paris_attack_target" target="bbc-mirror">分析：巴黎为何连遭屠杀</a>
-</h2>
-<p>从这些连环袭击看，目标人群显然针对疏于防范的平民。有三起自杀式袭击发生在餐饮场所，这是非常罕见的，袭击指向了“平民及工薪阶层的生活区域，而不是旅游点”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_g20_summit_china_turkey" target="bbc-mirror">习近平会见土耳其总统 强调共同打击恐怖主义</a>
-</h2>
-<p>中国国家主席习近平抵达土耳其出席20国集团领导人峰会。习近平和土耳其总统埃尔多安一致赞同国际社会加强合作，共同打击恐怖主义。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
