@@ -21,7 +21,7 @@
 </h2>
 <p>英国内政大臣特里莎·梅告诉BBC称，已经做出了相应安排，在必要的时候为警方提供军事帮助。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_paris_belgium_arrest" target="bbc-mirror">比利时抓获七名与巴黎恐袭有关的嫌疑人</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>香港足球队主场对阵中国队的世界杯预选赛在即，赛事主办方及香港警方将采取特别措施，首次分隔双方球迷出入口及活动范围，实名制入场。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_myanmar_election_president" target="bbc-mirror">缅甸大选：总统承诺权力将平稳移交</a>
 </h2>
