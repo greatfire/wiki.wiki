@@ -33,7 +33,7 @@
 </h2>
 <p>香港足球队主场对阵中国队的世界杯预选赛在即，赛事主办方及香港警方将采取特别措施，首次分隔双方球迷出入口及活动范围，实名制入场。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_myanmar_election_president" target="bbc-mirror">缅甸大选：总统承诺权力将平稳移交</a>
 </h2>
@@ -111,13 +111,13 @@
 </h2>
 <p>周五在巴黎发生的连环枪击与炸弹袭击中，身亡人员来自超过10个国家。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_french_attack_victims_nationalities" target="bbc-mirror">各国公布在法国公民伤亡状况</a>
 </h2>
 <p>周五在巴黎发生的连环枪击与炸弹袭击中，身亡人员来自超过10个国家。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151114_vid_paris_mourning_london" target="bbc-mirror">视频：旅英法国侨民悼念巴黎连环袭击</a>
 </h2>
