@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_g20_curtain_raiser" target="bbc-mirror">巴黎恐袭笼罩下  没有音乐的G20峰会开幕</a>
+</h2>
+<p>由于巴黎连环恐怖袭击的原因，包括当天晚上的正式晚宴在内，所有伴奏音乐都被取消，以对恐怖袭击中的遇难者表示哀悼。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_french_attack_victims_nationalities" target="bbc-mirror">巴黎连环袭击：各国公布公民伤亡状况</a>
+</h2>
+<p>周五在巴黎发生的连环枪击与炸弹袭击中，身亡人员来自超过10个国家。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151114_vid_paris_mourning_london" target="bbc-mirror">视频：旅英法国侨民悼念巴黎连环袭击</a>
 </h2>
 <p>巴黎发生连串袭击造成过百人伤亡后，旅居伦敦的法国侨民来到法国驻英国大使馆外吊唁。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_is_responsability" target="bbc-mirror">奥朗德：伊斯兰国要为巴黎袭击负责</a>
 </h2>
 <p>法国总统奥朗德发表电视讲话，指责伊斯兰国组织对巴黎袭击负责，并誓言将做出反击。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_internationalrex" target="bbc-mirror">巴黎袭击：国际社会纷纷作出反应</a>
-</h2>
-<p>梵蒂冈发表声明，形容巴黎袭击是“对全人类的袭击”。中国国家主席习近平也向法国总统奥朗德致电慰问。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_france_paris_sites" target="bbc-mirror">巴黎袭击：主要发生地点和情况</a>
-</h2>
-<p>11月13日晚，巴黎多处同时发生连环枪击和炸弹袭击，法国宣布进入全国紧急状态。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
