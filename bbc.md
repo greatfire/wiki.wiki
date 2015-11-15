@@ -39,7 +39,7 @@
 </h2>
 <p>一名英国受害者名叫尼克·亚历山大，在巴塔克兰音乐厅遭受的攻击中死亡，据信他一直在那个音乐厅售货。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_france_attack_details" target="bbc-mirror">法国称三个攻击小组发动了巴黎恐怖攻击</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>韩国爆发近年来最大规模街头抗议，安全部队人员和抗议者在街头发生冲突。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151114_china_xi_g20_turkey" target="bbc-mirror">习近平抵达土耳其参加G20峰会</a>
 </h2>
