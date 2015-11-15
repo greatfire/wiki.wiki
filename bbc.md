@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_paris_attack_suspects_migrants" target="bbc-mirror">巴黎连环恐袭：至少一名枪手登记为叙利亚难民</a>
+</h2>
+<p>法国巴黎连环恐怖袭击原因正在调查中，法国检察官指这起事件有多国组织参与，希腊官方表示至少一名攻击者是以叙利亚难民身分进入欧洲。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_french_attack_victims_nationalities" target="bbc-mirror">巴黎连环袭击：各国公布公民伤亡状况</a>
 </h2>
 <p>周五在巴黎发生的连环枪击与炸弹袭击中，身亡人员来自超过10个国家。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>美国总统奥巴马在周六出发赴土耳其、菲律宾和马来西亚之前，特别听取国家安全委员会关于巴黎暴力袭击的最新报告。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_france_attack_song" target="bbc-mirror">观点：巴黎如何避免下一次恐怖袭击？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151114_paris_xinjiang" target="bbc-mirror">新疆警方巴黎袭击时宣布“反恐战果”</a>
 </h2>
 <p>周五巴黎发生恶性连环袭击之际，中国警方宣布在新疆“取得反恐重大战果”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_is_responsability" target="bbc-mirror">奥朗德：伊斯兰国要为巴黎袭击负责</a>
-</h2>
-<p>法国总统奥朗德发表电视讲话，指责伊斯兰国组织对巴黎袭击负责，并誓言将做出反击。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
