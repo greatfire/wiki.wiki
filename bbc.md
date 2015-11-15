@@ -33,7 +33,7 @@
 </h2>
 <p>目前，英国将恐怖袭击危险程度定为“严峻”，不过首相卡梅伦表示，将重新评估目前的恐怖袭击危险性。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_paris_attack_french_gunman" target="bbc-mirror">巴黎袭击者之一已确定为法国当地人</a>
 </h2>
