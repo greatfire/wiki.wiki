@@ -33,13 +33,13 @@
 </h2>
 <p>法国巴黎连环袭击原因正在调查中，法国检察官指这起事件有多国组织参与，希腊官方表示至少一名攻击者是以叙利亚难民身分进入欧洲。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_paris_attack_suspects_migrants" target="bbc-mirror">巴黎连环恐袭：至少一名枪手登记为叙利亚难民</a>
 </h2>
 <p>法国巴黎连环恐怖袭击原因正在调查中，法国检察官指这起事件有多国组织参与，希腊官方表示至少一名攻击者是以叙利亚难民身分进入欧洲。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_french_attack_victims_nationalities" target="bbc-mirror">巴黎连环袭击：各国公布公民伤亡状况</a>
 </h2>
