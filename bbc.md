@@ -57,19 +57,19 @@
 </h2>
 <p>一列法国高速列车在斯特拉斯堡附近出轨，造成5人死亡，7人受伤。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_france_train_derail" target="bbc-mirror">法国高速列车试车出轨 至少10人死亡</a>
 </h2>
 <p>当地警方和法国铁路公司说，事件发生在星期六（11月14日），这列火车当时正在从巴黎到斯特拉斯堡的新线路上试车。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_france_train_derail" target="bbc-mirror">法国高速列车试车出轨 至少7人死亡</a>
 </h2>
 <p>当地警方和法国铁路公司说，事件发生在星期六（11月14日），这列火车当时正在从巴黎到斯特拉斯堡的新线路上试车。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_world_paris_street" target="bbc-mirror">实地报道：受袭后的巴黎一片死寂</a>
 </h2>
