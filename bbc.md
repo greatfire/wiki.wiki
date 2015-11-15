@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_paris_attack_suspects_migrants" target="bbc-mirror">巴黎连环袭击：至少一名枪手登记为叙利亚难民</a>
+</h2>
+<p>法国巴黎连环袭击原因正在调查中，法国检察官指这起事件有多国组织参与，希腊官方表示至少一名攻击者是以叙利亚难民身分进入欧洲。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_paris_attack_suspects_migrants" target="bbc-mirror">巴黎连环恐袭：至少一名枪手登记为叙利亚难民</a>
 </h2>
 <p>法国巴黎连环恐怖袭击原因正在调查中，法国检察官指这起事件有多国组织参与，希腊官方表示至少一名攻击者是以叙利亚难民身分进入欧洲。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151114_uk_gatwick_evacuation" target="bbc-mirror">伦敦南部大机场疏散 警方逮捕一人</a>
 </h2>
 <p>警方在伦敦南部加特维克机场北候机楼逮捕一名男子，并疏散了整个机场。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/11/151114_is_parisattack" target="bbc-mirror">新闻背景：“伊斯兰国”和巴黎袭击</a>
-</h2>
-<p>“伊斯兰国”2014年迅速占据叙利亚和伊拉克大片领土，跃居国际舞台。如今又宣布发动巴黎连环攻击。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
