@@ -260,7 +260,7 @@ rechts
 按照计划，德国队4周后将再次前往巴黎，参加明年6月10日至7月10日在法国举行的欧洲杯的预选赛。欧洲杯决赛赛事将在法国境内9座城市举行，共有24支球队参加。负责这一赛事的欧洲足联在巴黎恐袭事件后还没有表态。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5nQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马英九向全民报告 朱立伦对美国沟通</a>
 </h2>
