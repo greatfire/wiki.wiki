@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_france_paris_attack" target="bbc-mirror">观点：捍卫生命和自由之战——评巴黎恐怖袭击</a>
+</h2>
+<p>从古至今，人类用文明应对死亡，战胜死亡，也在这过程中更新文明，用自由升华生命。在这场新世纪捍卫生命和自由的斗争中，我们都别无抉择！</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_france_car_weapons" target="bbc-mirror">巴黎袭击案：凶嫌逃跑汽车中发现武器</a>
 </h2>
 <p>法国司法部门透露，在巴黎袭击者逃跑时使用的一辆汽车中，找到几支AK47冲锋枪。</p>
@@ -63,19 +69,19 @@
 </h2>
 <p>从这些连环袭击看，目标人群显然针对疏于防范的平民。有三起自杀式袭击发生在餐饮场所，这是非常罕见的，袭击指向了“平民及工薪阶层的生活区域，而不是旅游点”</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_ana_paris_attack_target" target="bbc-mirror">分析：巴黎为何连遭屠杀</a>
 </h2>
 <p>从这些连环袭击看，目标人群显然针对疏于防范的平民。有三起自杀式袭击发生在餐饮场所，这是非常罕见的，袭击指向了“平民及工薪阶层的生活区域，而不是旅游点”</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_g20_summit_china_turkey" target="bbc-mirror">习近平会见土耳其总统 强调共同打击恐怖主义</a>
 </h2>
 <p>中国国家主席习近平抵达土耳其出席20国集团领导人峰会。习近平和土耳其总统埃尔多安一致赞同国际社会加强合作，共同打击恐怖主义。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_paris_attack_is_tatics" target="bbc-mirror">巴黎连环袭击：“伊斯兰国”的策略在改变</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_france_attack_us_lei" target="bbc-mirror">白宫：美国并未受到明确或可信的威胁</a>
 </h2>
 <p>美国总统奥巴马在周六出发赴土耳其、菲律宾和马来西亚之前，特别听取国家安全委员会关于巴黎暴力袭击的最新报告。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_france_attack_song" target="bbc-mirror">观点：巴黎如何避免下一次恐怖袭击？</a>
-</h2>
-<p>巴黎一向以花都、时尚之都、浪漫之都著称于世。然而2015年，巴黎却成为全球瞩目的恐怖之都。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
