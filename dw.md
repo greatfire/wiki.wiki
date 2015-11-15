@@ -101,7 +101,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H5vQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国高铁试运行出轨 至少7人丧生</a>
 </h2>
