@@ -21,7 +21,7 @@
 </h2>
 <p>由于巴黎连环恐怖袭击的原因，包括当天晚上的正式晚宴在内，所有伴奏音乐都被取消，以对恐怖袭击中的遇难者表示哀悼。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_french_attack_victims_nationalities" target="bbc-mirror">巴黎连环袭击：各国公布公民伤亡状况</a>
 </h2>
