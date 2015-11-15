@@ -27,7 +27,7 @@
 </h2>
 <p>法国警方签发通缉令，配有巴黎恐怖袭击案在逃嫌疑人照片：26岁、出生于比利时的萨拉赫（Abdeslam Salah）。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151115_britain_security" target="bbc-mirror">“巴黎袭击后英国特种部队受派帮助警方”</a>
 </h2>
@@ -105,13 +105,13 @@
 </h2>
 <p>美国国会众议院民主党领袖佩洛西发表声明，重申“尊重西藏宗教和言论自由势在必行”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151115_uk_cobra_meeting" target="bbc-mirror">巴黎袭击：英国召开内阁紧急应变会议</a>
 </h2>
 <p>目前，英国将恐怖袭击危险程度定为“严峻”，不过首相卡梅伦表示，将重新评估目前的恐怖袭击危险性。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_paris_attack_french_gunman" target="bbc-mirror">巴黎袭击者之一已确定为法国当地人</a>
 </h2>
