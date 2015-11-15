@@ -27,7 +27,7 @@
 </h2>
 <p>美国总统奥巴马在周六出发赴土耳其、菲律宾和马来西亚之前，特别听取国家安全委员会关于巴黎暴力袭击的最新报告。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_france_attack_song" target="bbc-mirror">观点：巴黎如何避免下一次恐怖袭击？</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>BBC中文网驻巴黎特约记者翁素云实地报道法国首都受到连环袭击之后的景象。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_skorea_protest" target="bbc-mirror">抗议者和警察在首尔街头发生冲突</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>蔡英文竞选总部主委陈菊证实，蔡英文的副手就是中央研究院副院长陈建仁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151114_uk_gatwick_evacuation" target="bbc-mirror">伦敦南部大机场疏散 警方逮捕一人</a>
 </h2>
