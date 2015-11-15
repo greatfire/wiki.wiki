@@ -17,6 +17,54 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H64G?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国向“伊斯兰国”宣战</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"纳比尔（Abu Nabil）和圣战约翰已死"，五角大楼在报告空袭"伊斯兰国"（IS）成果时说--上述两人均为该恐怖组织头目。而经历了周五的梦魇后，法国政府也发誓，要全力打击、消灭IS极端分子。</p>
+<p>
+法国总统奥朗德已经于周六宣布，巴黎连环恐怖袭击是"伊斯兰国"实施的，而该恐怖组织也在一份网络声明中宣布对事件负责，并称巴黎袭击是对侮辱伊斯兰先知和法国空袭的回应。该恐怖组织还警告称，如果法国继续其目前的政策，将继续是该组织的主要打击目标。</p>
+<p>
+法国政府周六晚间称，法不会停止在叙利亚的空袭行动。奥朗德和总理瓦尔斯已经向该恐怖武装力量宣战。</p>
+<p>
+瓦尔斯对TF1电视台说，"对，我们现在处于战争中"。他还称，法国将使用不同寻常的手段消灭敌人，"我们将会赢得这场战争"，瓦尔斯在其推特上写道。</p>
+<p>
+<b>血洗巴黎</b></p>
+<p>
+周五的空袭目前已经造成129人丧生、超过350人受伤。据检察官穆兰(François Molins)在周六晚的新闻发布会上透露，死亡数字还可能进一步增加。不少重伤者目前依旧没有脱离生命危险。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18851240/18850040" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18850040_404,00.jpg" alt="Frankreich Polizei vor dem Eiffelturm" title="在遭遇恐怖袭击后，巴黎加强了安保措施"></a>
+<p>在遭遇恐怖袭击后，巴黎加强了安保措施</p>
+</div> <p>
+据调查，策划、实施恐怖袭击的是一批"伊斯兰国"的簇拥者。穆兰说，周五晚间，可能共三伙恐怖分子在事先协调一致的情况下，使用AK自动步枪以及构造完全相同的炸弹发动了总共7起袭击。其中伤亡最惨重的是针对巴塔克兰音乐厅的袭击，共造成至少80人丧生。另外，还有3起爆炸发生在法兰西大球场旁边，事发时场内正在举行法国队与德国队的友谊赛。</p>
+<p>
+凶徒们本来可能还计划了更大规模的血腥袭击。据《华尔街日报》报道，德法周五举行友谊赛、8万球迷到场的体育馆或为袭击目标--至少一名袭击者持有该赛事门票，但所幸未能被允许入场。总统奥朗德当晚也在体育场内观看比赛。</p>
+<p>
+<b>线索指向比利时</b></p>
+<p>
+最先被确认身份的袭击者是29岁的穆斯塔法（Omar Ismail Mostefai）。这名1985年出生于巴黎南部的男子已有犯罪前科，法国警方此前就注意到了此人的极端主义倾向。据法新社援引调查人士消息，穆斯塔法的父亲和一名兄弟在周六晚被拘留。</p>
+<p>
+检察机关指出，在周五的连环袭击中，共有7名袭击者身亡（开始报道称8名），其中6人在炸弹袭击中自杀，1人被警方击毙。</p>
+<p>
+在比利时布鲁塞尔的莫伦贝克-圣约翰地区，警方逮捕了首批巴黎恐爆案的嫌犯，其中一人周五晚就身处巴黎。</p>
+<p>
+比利时司法部长向媒体表示，警方行动原因之一是周五遭袭的巴塔克兰音乐厅附近发现了一辆挂有比利时牌照的汽车。该车属于租赁车辆。比利时内政部长宣称，已逮捕了租车者和多名可能相关的嫌犯。目前，调查正在进行中。</p>
+<p>
+<b>伪装为难民入境？</b></p>
+<p>
+据法新社援引警方消息，在周五身亡的7名自杀式袭击者中，其中一人被发现持有一本叙利亚护照。据称，他是十月初以难民身份从土耳其进入欧盟国家希腊的。而据希腊广播电台ERT援引警方报道，可能还有另外一名通过土耳其入境希腊的男子参与了巴黎恐怖袭击。</p>
+<p>
+这是欧洲十余年来最严重的恐怖袭击。上次类似规模的血案是2004年的马德里火车袭击，该案当时造成了191人丧生、近2000人受伤，其策划者也是伊斯兰恐怖分子。</p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H5XK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎袭击案 一恐怖分子持有叙利亚护照</a>
 </h2>
 <p>
@@ -902,152 +950,6 @@ rechts
 <b>不断更新德中关系</b></p>
 <p>
 德国的汽车、足球、兴许还有德国的环保标准代表了德国的形象。我们不能信誓旦旦地以为这一形象就此不会改变。施密特则代表了这样一种观点：和一个国家的关系必须不断地有所更新。即便施密特已经去世，但在这一方面，我们依然可以以他为榜样。比这更重要的是：我们得像榜样一样行事。</p></p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H5Vc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔谈难民危机：一切尽在掌控之中</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在德国电视二台周五晚间（11月13日）播出的节目"默克尔女士，现在怎么办？" （Was nun, Frau Merkel?）中，默克尔接受了两位资深媒体人的采访，她表示，自己的难民政策不会动摇："我有一幅蓝图，我将会为此奋斗。" 她在采访中再次强调："我们能够做到。"</p>
-<p>
-她说：我认为，我们应该展示德国友好的一面，这是我眼中的欢迎文化。"</p>
-<p>
-此前，内政部长德迈齐埃（Thomas de Maizière）和财政部长朔依布勒（Wolfgang Schäuble）在难民问题上都公开表示了不同立场，默克尔的领导能力因此受到质疑。在接受采访中，默克尔反驳了权力被削弱的说法，她说："德国总理掌控局面，也掌控整个联邦政府。"</p>
-<p>
-面对记者提出的是否要参加下一届大选的问题，她没有给出答案。</p>
-<p>
-反对制定上限</p>
-<p>
-联盟内部出现了限制难民数量上限的声音，默克尔对此表示反对，她说："我们不能决定，谁能来德国，谁不能来。……我不能单方面定义上限。"</p>
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="18722361">
-<div class="mediaItem" data-media-id="18722361">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2015/bchi150918_001_suche_01v_sd"><input type="hidden" name="file_duration" value="127"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="冒险穿越边境"><input type="hidden" name="media_id" value="18722361"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2015/bchi150918_001_suche_01v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">	02:07
-</span>
-</div>
-
-</div>
-
-<div class="teaserContentWrap share" style="display:none;">
-<div class="buttons">
-<span class="button right closeShare"></span>
-</div>
-<div class="shareInfo">
-<h4>分享</h4>
-<h2>冒险穿越边境</h2>
-<p>
-<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/32487/18722361">发送</a>
-<span dir="ltr">
-<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1GYXZ" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'facebook')">Facebook</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83+http%3A%2F%2Fdw.com%2Fp%2F1GYXZ&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'twitter')">推特</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'google')">Google+</a>
-</span>
-
-<span dir="ltr" class="share_whatsapp" style="display: none;">
-<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%20-%20%E4%BB%96%E4%BB%AC%E5%81%9A%E5%88%B0%E4%BA%86%E5%8E%9F%E6%9C%AC%E5%B7%B2%E4%B8%8D%E5%86%8D%E5%8F%AF%E8%83%BD%E7%9A%84%E4%BA%8B%E6%83%85%EF%BC%8C%E6%88%90%E5%8A%9F%E7%A9%BF%E8%B6%8A%E7%BB%BF%E8%89%B2%E8%BE%B9%E7%95%8C%E5%88%B0%E8%BE%BE%E4%BA%86%E5%8C%88%E7%89%99%E5%88%A9%E5%90%8E%EF%BC%8C%E8%B4%BE%E9%87%8C%E5%B0%94%E5%92%8C%E5%85%B6%E4%BB%96%E6%9D%A5%E8%87%AA%E4%BC%8A%E6%8B%89%E5%85%8B%E7%9A%84%E6%9C%8B%E5%8F%8B%E4%BB%AC%E5%B7%B2%E7%BB%8F%E7%B2%BE%E7%96%B2%E5%8A%9B%E5%B0%BD%E3%80%82%20http%3A%2F%2Fdw.com%2Fp%2F1GYXZ" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'whatsapp')">Whatsapp</a>
-</span>
-
-<script type="text/javascript">
-$(document).ready(function(){
-if (typeof MobileEsp != undefined) {
-if (MobileEsp.DetectIphoneOrIpod() || MobileEsp.DetectAndroid()) {
-$('.share_whatsapp').show();
-}
-}
-});
-</script><span dir="ltr" class="share_tumblr">
-<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361&name=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83&description=%E4%BB%96%E4%BB%AC%E5%81%9A%E5%88%B0%E4%BA%86%E5%8E%9F%E6%9C%AC%E5%B7%B2%E4%B8%8D%E5%86%8D%E5%8F%AF%E8%83%BD%E7%9A%84%E4%BA%8B%E6%83%85%EF%BC%8C%E6%88%90%E5%8A%9F%E7%A9%BF%E8%B6%8A%E7%BB%BF%E8%89%B2%E8%BE%B9%E7%95%8C%E5%88%B0%E8%BE%BE%E4%BA%86%E5%8C%88%E7%89%99%E5%88%A9%E5%90%8E%EF%BC%8C%E8%B4%BE%E9%87%8C%E5%B0%94%E5%92%8C%E5%85%B6%E4%BB%96%E6%9D%A5%E8%87%AA%E4%BC%8A%E6%8B%89%E5%85%8B%E7%9A%84%E6%9C%8B%E5%8F%8B%E4%BB%AC%E5%B7%B2%E7%BB%8F%E7%B2%BE%E7%96%B2%E5%8A%9B%E5%B0%BD%E3%80%82" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'tumblr')">Tumblr</a>
-</span>
-
-
-
-<span dir="ltr" class="share_qzone">
-<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'qzone')">Qzone</a>
-</span>
-
-
-
-<span dir="ltr" class="share_weibo">
-<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361&title=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'weibo')">Weibo</a>
-</span>
-
-
-
-<span dir="ltr" class="share_renren">
-<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361&title=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'renren')">Renren</a>
-</span>
-
-
-
-<span dir="ltr" class="share_douban">
-<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361%7D&title=%7B%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'douban')">Douban</a>
-</span>
-
-
-
-<span dir="ltr" class="share_kaixin">
-<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361&title=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'kaixin')">Kaixin</a>
-</span>
-
-
-
-<span dir="ltr" class="share_digg">
-<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361&title=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'digg')">Digg</a>
-</span>
-
-
-
-<span dir="ltr" class="share_newsvine">
-<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361&tags=&blurb=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'newsvine')">Newsvine</a>
-</span>
-
-
-</p>
-<p><strong>固定链接</strong> http://dw.com/p/1GYXZ</p>
-</div>
-</div>
-<div class="teaserContentWrap information">
-<h2>冒险穿越边境</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div>
-<p>她说，现在的首要任务是厘清和掌控现状："只有我们解决了难民潮出现的根本问题，我们才能减少难民数量。" 接下来的一步将是完善欧洲的边界保护，在欧洲实施公平的难民分摊制度。</p>
-<p>
-她也就德国财长朔依布勒的雪崩言论作出回应表示："有些问题我持有不同的看法。"她还强调她的脑中没有这样的画面。</p>
-<p>
-本周三（11月11日），德国财长朔依布勒参加一场活动时将难民潮比喻为雪崩。周四，社民党主席、德国副总理加布里尔（Sigmar Gabriel）和社民党人士、联邦司法部长马斯（Heiko Maas ）都不愿就朔依布勒的言论发出表态。加布里尔仅仅简短地表示："我不会做出这样的比喻。"与这种态度相反，雪崩论受到了反对党阵营以及人权组织的严厉批评。</p>
-<p>
-在节目播出之前，默克尔在周五表示，赞同重新恢复《都柏林协议》。德国内政部长德迈齐埃（Thomas de Maizére）曾提出了这个饱受争议的建议。</p>
-<p>
-默克尔表示，这是迈向"公平分摊负担" 的一步。她指出，这条道路上"还有许多需要克服的障碍。"</p>
-<p>
-根据德国二台(ZDF)老牌节目"政治晴雨表"(Politbarometer)最新发布的民调，有50%的被访人认为，德国承受不住难民浪潮。47%的人持相反意见。</p>
-
-</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
