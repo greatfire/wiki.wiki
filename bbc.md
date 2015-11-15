@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151115_pelosi_china_tibet_statement" target="bbc-mirror">美国会资深议员访西藏 强调宗教言论自由</a>
+</h2>
+<p>美国国会众议院民主党领袖佩洛西发表声明，重申“尊重西藏宗教和言论自由势在必行”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151115_uk_cobra_meeting" target="bbc-mirror">巴黎袭击：英国召开内阁紧急应变会议</a>
+</h2>
+<p>目前，英国将恐怖袭击危险程度定为“严峻”，不过首相卡梅伦表示，将重新评估目前的恐怖袭击危险性。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_paris_attack_french_gunman" target="bbc-mirror">巴黎袭击者之一已确定为法国当地人</a>
 </h2>
 <p>法国调查人员已经确定，参与周五晚巴黎暴力袭击的其中一人是29岁的法国公民伊斯梅尔·奥马尔·穆斯塔费。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_france_train_derail" target="bbc-mirror">法国高速列车出轨 5人死亡 7人受伤</a>
 </h2>
 <p>一列法国高速列车在斯特拉斯堡附近出轨，造成5人死亡，7人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_france_train_derail" target="bbc-mirror">法国高速列车试车出轨 至少10人死亡</a>
-</h2>
-<p>当地警方和法国铁路公司说，事件发生在星期六（11月14日），这列火车当时正在从巴黎到斯特拉斯堡的新线路上试车。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_france_train_derail" target="bbc-mirror">法国高速列车试车出轨 至少7人死亡</a>
-</h2>
-<p>当地警方和法国铁路公司说，事件发生在星期六（11月14日），这列火车当时正在从巴黎到斯特拉斯堡的新线路上试车。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
