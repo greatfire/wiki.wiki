@@ -21,7 +21,7 @@
 </h2>
 <p>香港足球队主场对阵中国队的世界杯预选赛在即，赛事主办方及香港警方将采取特别措施，首次分隔双方球迷出入口及活动范围，实名制入场。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151115_pelosi_china_tibet_statement" target="bbc-mirror">美国会资深议员访西藏 强调宗教言论自由</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>巴黎发生连串袭击造成过百人伤亡后，旅居伦敦的法国侨民来到法国驻英国大使馆外吊唁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_france_attack_us_lei" target="bbc-mirror">白宫：美国并未受到明确或可信的威胁</a>
 </h2>
