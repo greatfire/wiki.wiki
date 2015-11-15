@@ -21,7 +21,7 @@
 </h2>
 <p>从古至今，人类用文明应对死亡，战胜死亡，也在这过程中更新文明，用自由升华生命。在这场新世纪捍卫生命和自由的斗争中，我们都别无抉择！</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_france_car_weapons" target="bbc-mirror">巴黎袭击案：凶嫌逃跑汽车中发现武器</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>法国调查人员已经确定，参与周五晚巴黎暴力袭击的其中一人是29岁的法国公民伊斯梅尔·奥马尔·穆斯塔费。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_ana_paris_attack_target" target="bbc-mirror">分析：巴黎为何屡屡成为连环袭击的目标</a>
 </h2>
@@ -105,13 +105,13 @@
 </h2>
 <p>法国巴黎连环袭击原因正在调查中，法国检察官指这起事件有多国组织参与，希腊官方表示至少一名攻击者是以叙利亚难民身分进入欧洲。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_paris_attack_suspects_migrants" target="bbc-mirror">巴黎连环恐袭：至少一名枪手登记为叙利亚难民</a>
 </h2>
 <p>法国巴黎连环恐怖袭击原因正在调查中，法国检察官指这起事件有多国组织参与，希腊官方表示至少一名攻击者是以叙利亚难民身分进入欧洲。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_french_attack_victims_nationalities" target="bbc-mirror">巴黎连环袭击：各国公布公民伤亡状况</a>
 </h2>
