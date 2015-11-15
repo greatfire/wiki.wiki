@@ -21,7 +21,7 @@
 </h2>
 <p>巴黎发生连串袭击造成过百人伤亡后，旅居伦敦的法国侨民来到法国驻英国大使馆外吊唁。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_france_attack_us_lei" target="bbc-mirror">白宫：美国并未受到明确或可信的威胁</a>
 </h2>
