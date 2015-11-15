@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_paris_belgium_arrest" target="bbc-mirror">法国警方查明恐袭案另外两名攻击者身份</a>
+</h2>
+<p>法国警方查明了在巴黎恐怖袭击事件中另外两名攻击者的身份，他们二人都是法国公民，住在布鲁塞尔。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_paris_belgium_arrest" target="bbc-mirror">比利时抓获七名与巴黎恐袭有关的嫌疑人</a>
 </h2>
 <p>比利时说，已经抓获七名与巴黎恐怖袭击案有关的嫌疑人。检控方还说，恐袭中被击毙的两名攻击者是法国公民，住在布鲁塞尔。</p>
@@ -99,19 +105,19 @@
 </h2>
 <p>从这些连环袭击看，目标人群显然针对疏于防范的平民。有三起自杀式袭击发生在餐饮场所，这是非常罕见的，袭击指向了“平民及工薪阶层的生活区域，而不是旅游点”</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_ana_paris_attack_target" target="bbc-mirror">分析：巴黎为何连遭屠杀</a>
 </h2>
 <p>从这些连环袭击看，目标人群显然针对疏于防范的平民。有三起自杀式袭击发生在餐饮场所，这是非常罕见的，袭击指向了“平民及工薪阶层的生活区域，而不是旅游点”</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_g20_summit_china_turkey" target="bbc-mirror">习近平会见土耳其总统 强调共同打击恐怖主义</a>
 </h2>
 <p>中国国家主席习近平抵达土耳其出席20国集团领导人峰会。习近平和土耳其总统埃尔多安一致赞同国际社会加强合作，共同打击恐怖主义。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_paris_attack_is_tatics" target="bbc-mirror">巴黎连环袭击：“伊斯兰国”的策略在改变</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_g20_curtain_raiser" target="bbc-mirror">巴黎恐袭笼罩下  没有音乐的G20峰会开幕</a>
 </h2>
 <p>由于巴黎连环恐怖袭击的原因，包括当天晚上的正式晚宴在内，所有伴奏音乐都被取消，以对恐怖袭击中的遇难者表示哀悼。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_paris_attack_suspects_migrants" target="bbc-mirror">巴黎连环袭击：至少一名枪手登记为叙利亚难民</a>
-</h2>
-<p>法国巴黎连环袭击原因正在调查中，法国检察官指这起事件有多国组织参与，希腊官方表示至少一名攻击者是以叙利亚难民身分进入欧洲。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
