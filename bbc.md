@@ -87,7 +87,7 @@
 </h2>
 <p>习近平抵达土耳其安塔利亚准备参加G20峰会。预计国际反恐将成为首要议题。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_taiwan_dpp_deputy_chan" target="bbc-mirror">“蔡英文竞选副手确定是陈建仁”</a>
 </h2>
