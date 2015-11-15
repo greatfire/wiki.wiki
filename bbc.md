@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_france_car_weapons" target="bbc-mirror">巴黎袭击案：凶嫌逃跑汽车中发现武器</a>
+</h2>
+<p>法国司法部门透露，在巴黎袭击者逃跑时使用的一辆汽车中，找到几支AK47冲锋枪。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_france_car_weapons" target="bbc-mirror">巴黎袭击案：凶险逃跑汽车中发现武器</a>
 </h2>
 <p>法国司法部门透露，在巴黎袭击者逃跑时使用的一辆汽车中，找到几支AK47冲锋枪。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>缅甸总统吴登盛向选民承诺，在反对党全国民主联盟获得大选胜利后，权力将平稳交接。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151115_pelosi_china_tibet_statement" target="bbc-mirror">美国会资深议员访西藏 强调宗教言论自由</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_france_attack_song" target="bbc-mirror">观点：巴黎如何避免下一次恐怖袭击？</a>
 </h2>
 <p>巴黎一向以花都、时尚之都、浪漫之都著称于世。然而2015年，巴黎却成为全球瞩目的恐怖之都。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151114_paris_attack_uk_victim" target="bbc-mirror">英国公布在巴黎攻击中丧生英国公民姓名</a>
-</h2>
-<p>一名英国受害者名叫尼克·亚历山大，在巴塔克兰音乐厅遭受的攻击中死亡，据信他一直在那个音乐厅售货。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
