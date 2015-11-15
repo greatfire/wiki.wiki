@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_paris_belgium_arrest" target="bbc-mirror">比利时抓获七名与巴黎恐袭有关的嫌疑人</a>
+</h2>
+<p>比利时说，已经抓获七名与巴黎恐怖袭击案有关的嫌疑人。检控方还说，恐袭中被击毙的两名攻击者是法国公民，住在布鲁塞尔。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_turkey_china_missile" target="bbc-mirror">土耳其撤消向中国采购远程防空导弹合约</a>
 </h2>
 <p>土耳其政府撤消向中国采购"红旗9"远程防空导弹的合约，转而自行研制远程防空系统，土耳其总理府表示，总理达武特奥卢这个星期将会签字。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_eu_refugees_juncker" target="bbc-mirror">巴黎枪击案：欧盟高层称难民政策不变</a>
+</h2>
+<p>容克促请世界各国领导人不要把难民当成恐怖主义者对待。他说，难民们要逃离的正是组织和发起巴黎袭击的这类人。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -45,7 +57,7 @@
 </h2>
 <p>香港足球队主场对阵中国队的世界杯预选赛在即，赛事主办方及香港警方将采取特别措施，首次分隔双方球迷出入口及活动范围，实名制入场。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_myanmar_election_president" target="bbc-mirror">缅甸大选：总统承诺权力将平稳移交</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_french_attack_victims_nationalities" target="bbc-mirror">巴黎连环袭击：各国公布公民伤亡状况</a>
 </h2>
 <p>周五在巴黎发生的连环枪击与炸弹袭击中，身亡人员来自超过10个国家。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_french_attack_victims_nationalities" target="bbc-mirror">各国公布在法国公民伤亡状况</a>
-</h2>
-<p>周五在巴黎发生的连环枪击与炸弹袭击中，身亡人员来自超过10个国家。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151114_vid_paris_mourning_london" target="bbc-mirror">视频：旅英法国侨民悼念巴黎连环袭击</a>
-</h2>
-<p>巴黎发生连串袭击造成过百人伤亡后，旅居伦敦的法国侨民来到法国驻英国大使馆外吊唁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
