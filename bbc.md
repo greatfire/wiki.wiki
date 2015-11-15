@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_french_attack_victims_nationalities" target="bbc-mirror">各国公布在法国公民伤亡状况</a>
+</h2>
+<p>周五在巴黎发生的连环枪击与炸弹袭击中，身亡人员来自超过10个国家。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151114_vid_paris_mourning_london" target="bbc-mirror">视频：旅英法国侨民悼念巴黎连环袭击</a>
 </h2>
 <p>巴黎发生连串袭击造成过百人伤亡后，旅居伦敦的法国侨民来到法国驻英国大使馆外吊唁。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151114_chinese_embassy_paris" target="bbc-mirror">中国驻法使馆：尚无公民伤亡通报</a>
 </h2>
 <p>中国使馆建议在巴黎中国公民提高防范意识，并建议游客今日尽量不要外出旅游。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151114_paris_xinjiang" target="bbc-mirror">新疆警方巴黎袭击时宣布“反恐战果”</a>
-</h2>
-<p>周五巴黎发生恶性连环袭击之际，中国警方宣布在新疆“取得反恐重大战果”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
