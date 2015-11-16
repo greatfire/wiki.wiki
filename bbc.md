@@ -27,7 +27,7 @@
 </h2>
 <p>巴黎连环枪击案后，英国内政大臣特里莎·梅在议会发表讲话称，英国大城市的各项活动以及边境都将加强安保措施。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_world_paris_attacks_hollande" target="bbc-mirror">奥朗德国会讲话发誓“法国将摧毁伊斯兰国”</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>在浙江省发生山体滑坡的村庄2,000多搜救人员正在寻找幸存者，滑坡至少造成25人死亡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151116_cr_xijinping_diplomacy" target="bbc-mirror">点评中国：习近平时代中国外交的十大特色</a>
 </h2>
