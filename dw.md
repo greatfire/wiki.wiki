@@ -17,6 +17,55 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H6Qk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国称恐袭在叙策划 巴黎只是前奏？</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 用法国总理瓦尔斯的话称，来自"伊斯兰国"的恐怖威胁还指向欧洲其他国家。瓦尔斯在德国私营电视台RTL晨间节目上表示，"我们知道，已经发生的和仍在策划的袭击，不只是针对法国，还有欧洲其他国家。"</p>
+<p>
+瓦尔斯还表示，恐怖分子是"有备而来"，"而且袭击的组织、策划和预谋都是在叙利亚进行的。"</p>
+<p>
+<b>嫌犯逃向西班牙？</b></p>
+<p>
+在法国与比利时警方对萨拉赫（Abdeslam Salah）发出国际通缉令后，有人担心，萨拉赫可能已经逃向西班牙。</p>
+<p>
+西班牙《国家报》（El País）报道称，法国当局调查部门对西班牙警方发出警告称，国际通缉令上的嫌犯萨拉赫可能已经"溜入"西班牙。</p>
+<p>
+此前有报道称，在巴黎巴塔克兰剧场（Bataclan）遭恐袭后不久，萨拉赫驾驶一辆租来的汽车曾在法国北部坎布莱镇（Cambrai ）附近接受过边境警员的身份检查，并记录了他的个人信息。随后他和车上其他两人被允许放行。萨拉赫涉嫌参与11月13日晚的袭击事件。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18852634/18852261" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18852261_401,00.jpg" alt="Frankreich Grenzkontrolle nach Terroranschlägen in Paris" title="空袭后法国警方加大搜查力度"></a>
+<p>空袭后法国警方加大搜查力度</p>
+</div> <p>
+<b>法国反恐行动开始</b></p>
+<p>
+德国《图片报》（BILD）引述法国媒体报道称，法国司法当局对东南部城市格勒诺布尔（Grenoble）及周边15处地方进行了搜查行动。</p>
+<p>
+此外，警方还对该国西北部城市加莱(Calais)进行了大搜查。</p>
+<p>
+美联社称，以上消息来自三名不愿透露姓名的法国警察和一名安保人员。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18852634/18852575" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18852575_401,00.jpg" alt="Frankreich Trauer nach Terroranschlägen in Paris" title="民众为巴黎恐袭遇难者点燃蜡烛"></a>
+<p>民众为巴黎恐袭遇难者点燃蜡烛</p>
+</div> <p>
+<b>"让我们一起默哀1分钟"</b></p>
+<p>
+周一（11月16日），欧盟国家和政府领导人呼吁所有欧洲人在当地时间中午12点，为巴黎遇难者举行默哀1分钟。</p>
+<p>
+另据法国《费加罗报》消息，11月15日至17日被法国定位全国哀悼日。16日中午12点，法国也将举行全国默哀1分钟。</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H6MM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲跨国追捕嫌犯 法国对叙"IS"发动空袭</a>
 </h2>
 <p>
@@ -791,69 +840,6 @@ rechts
 <p>连环恐怖袭击后的巴黎</p>
 </div> <p>
 事发后，法国总统奥朗德前往内政部召开会议，并随后发表电视讲话，宣布全国进入紧急状态，关闭边境。奥朗德表示，巴黎遭遇“史无前例的恐怖袭击”，并誓言对恐怖分子“绝不留情”。奥朗德同时取消周末前往土耳其首都安卡拉参与二十国集团峰会的计划。</p>
-<p>
-今年1月7日至9日，巴黎及周边地区曾发生系列恐怖袭击，其中包括针对讽刺漫画杂志《查理周刊》编辑部的袭击行动，共造成包括袭击者在内的20人死亡。而引人注意的是，11月13日晚遭遇袭击的巴塔克兰音乐厅距离《查理周刊》编辑部仅三个街区。</p>
-<p>
-<strong>周五早间的炸弹警告</strong></p>
-<p>
-周五当晚，德国国家足球队正在巴黎与法国队举行一场友谊赛。法国总统奥朗德当时也在场内观战，爆炸发生后，他被安全人员紧急撤离。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18849198/18849355" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18849355_401,00.jpg" alt="Frankreich Terror in Paris Stade de France" title="比赛结束后的法兰西球场"></a>
-<p>比赛结束后的法兰西球场</p>
-</div> <p>
-而当天早间，德国队下榻酒店曾收到匿名人士发出的炸弹袭击警告。警方此后派出排爆警犬搜查，但并未发现爆炸物，德国队球员随后返回酒店。</p>
-<p>
-周五晚间的比赛并未受到袭击事件的影响，最后以法国队2：0战胜德国队。</p>
-<p>
-比赛结束后，球场广播员以“场外事件”为由，提示球迷避开一些特定出口，但并未进一步解释缘由。人群起初出现暂时慌乱情绪，但此后人们互相搀扶离开，并通过手机了解最新事态发展。也有部分球迷出于担心，而不愿离开球场。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H5XK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥朗德指“伊斯兰国”对巴黎恐怖袭击负责</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）世界震惊，法国进入了紧急状态：周五（11月13日）晚间，巴黎七处地点遭到恐怖袭击。其中巴黎市中心能容纳1500名观众的巴塔克兰音乐厅（Bataclan concert hall）的袭击事件，就导致了约100人死亡。事发时该音乐厅内正举行一场美国摇滚乐队“Eagles of Death Metal”音乐会，据称当晚门票销售一空。</p>
-<p>
-多家通讯社引述现场目击者称，袭击者在开枪时高呼“真主至上”（Allahu akbar）的口号，并投掷爆炸物。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18849198/18849524" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18849524_401,00.jpg" alt="Bataclan Paris 2" title="巴黎巴塔克兰音乐厅"></a>
-<p>巴黎巴塔克兰音乐厅</p>
-</div> <p>
-警方对巴塔克兰音乐厅采取了强攻行动。4名袭击者全部身亡。警方称，其中3人死于自杀式炸弹袭击。</p>
-<p>
-此外，巴黎警方表示，当地第十区一家餐馆内发生枪击事件，造成十数人伤亡。</p>
-<p>
-位于巴黎北部的法兰西足球场附近，发生了3起爆炸事件，其中包括一次自杀式炸弹袭击。至少4人在爆炸中丧生，其中包括3名袭击者。</p>
-<p>
-调查者称，在系列袭击中，共有8名袭击者身亡，其中七人是（炸弹袭击）自杀，一人被警方击毙。截至周六上午，至少128人在袭击事件中丧生。</p>
-<p>
-<strong>对法国在叙军事行动的报复？</strong></p>
-<p>
-据目击者称，袭击者表示，爆炸是对法国在叙利亚军事行动的报复。当晚在巴塔克兰音乐厅现场的记者亚那扎克（Pierre Janazak）说：“我听到他们（袭击者）对人质说，‘这是奥朗德的过错，是你们总统的过错。他不应该插手叙利亚’。”</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18849198/18849635" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18849635_401,00.jpg" alt="Frankreich Terror in Paris Stade de France " title="连环恐怖袭击后的巴黎"></a>
-<p>连环恐怖袭击后的巴黎</p>
-</div> <p>
-事发后，法国总统奥朗德前往内政部召开会议，并随后发表电视讲话，宣布全国进入紧急状态，关闭边境。奥朗德表示，巴黎遭遇“史无前例的恐怖袭击”，并誓言对恐怖分子“绝不留情”。奥朗德同时取消周末前往土耳其首都安卡拉参与二十国集团峰会的计划。</p>
-<p>
-周六上午，奥朗德表示，巴黎连环恐怖袭击是恐怖组织“伊斯兰国”（IS）实施的。</p>
 <p>
 今年1月7日至9日，巴黎及周边地区曾发生系列恐怖袭击，其中包括针对讽刺漫画杂志《查理周刊》编辑部的袭击行动，共造成包括袭击者在内的20人死亡。而引人注意的是，11月13日晚遭遇袭击的巴塔克兰音乐厅距离《查理周刊》编辑部仅三个街区。</p>
 <p>
