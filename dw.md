@@ -17,6 +17,119 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H6dz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">达赖喇嘛：21世纪的问题必须通过对话来解决</a>
+</h2>
+<p>
+<p>
+<b>德国之声: </b><b>你怎样看待巴黎发生的恐怖袭击案？全世界范围内这类袭击不断增加的原因是什么？应采取怎样的对策？</b></p>
+<p>
+达赖喇嘛：二十世纪是最为血腥的时代，超过两亿人死于暴力。它一定会给本世纪留下影响。如果我们重视非暴力原则以及和谐的理念，也许我们本世纪还会开启不同的篇章。除非我们认真地开始尝试，否则我们会看到暴力在二十一世纪重演。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E4%BC%9A%E4%BB%A3%E8%A1%A8%E5%9B%A2%E6%82%84%E8%AE%BF%E8%A5%BF%E8%97%8F-%E6%9C%AA%E9%80%8F%E9%9C%B2%E8%A1%8C%E7%A8%8B/a-18844801" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国会代表团悄访西藏 未透露行程</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>一个由美国国会资深议员组成的代表团在访华期间得以到西藏访问。但这一行程事先丝毫没有对外界透露。 (12.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B5%81%E4%BA%A1%E8%97%8F%E4%BA%BA%E9%80%89%E4%B8%BE%E6%96%B0%E9%A2%86%E5%AF%BC%E4%BA%BA/a-18789497" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">流亡藏人选举新领导人 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>数万名流亡藏人周日投票，对西藏流亡政府司政和议会成员进行初选。 (18.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%BE%BE%E8%B5%96%E5%96%87%E5%98%9B%E4%BC%A0%E8%AE%B0%E4%BD%9C%E8%80%85%E5%9B%9E%E5%88%B0%E4%B8%AD%E5%9B%BD%E5%AE%9A%E5%B1%85/a-18744574" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">达赖喇嘛传记作者回到中国定居</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>隶属中共中央统战部的中国西藏网报道称，曾为达赖喇嘛撰写传记的西藏流亡政府前高官安曲活佛回到四川阿坝定居。 (27.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E5%BA%86%E8%A5%BF%E8%97%8F%E8%87%AA%E6%B2%BB%E5%8C%BA-%E6%89%B9%E8%BE%BE%E8%B5%96%E5%96%87%E5%98%9B/a-18699688" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京庆西藏自治区 批达赖喇嘛</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国政府在世界屋脊庆祝西藏自治区成立50周年。中国国家媒体抨击西藏流亡精神领袖达赖喇嘛。 (08.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+每人都希望和平生活。恐怖主义目光短浅。他们的情绪失控，这就是自杀袭击得以发生的原因。光是祈祷，我们将解决不了这个问题。我是个佛教徒，我会祈祷念佛。但我们（人类）制造了这个问题，现在我们却请求神的帮助。这是不合逻辑的。神会说，自己去解决问题吧。因为是我们自己制造了它。</p>
+<p>
+我们需要伸张一个整体人类的价值观。如果我们现在开始这一尝试，本世纪内会出现另一个世界。这同每个人有关。让我们同家庭和社会一道，创造出和平的氛围，而不是去一味期待上帝、菩萨抑或某个政府的帮助。</p>
+<p>
+<b>德国之声：您表达的中心含义是和平、同情和宗教宽容。但世界却是朝着相反的方向发展。在"伊斯兰国"及不认同他们信仰的群体之间，战斗不是越发激烈了吗？</b></p>
+<p>
+达赖喇嘛：完全不是。我想世界上有70多亿人，只有不到1%的人，即不到100万人认同这一点。我们都属人类，没有杀人的基础。如果你把别人当作自己的兄弟姐妹，并尊重他们的权利，那么凶杀和暴力便失去了空间。</p>
+<p>
+我们当今面对的所有问题，都是因为我们过于强调我们的不同，包括宗教信仰、不同的国家。其实我们都是同样的人。</p>
+<p>
+<b>德国之声</b><b>：许多国家领导人，甚至世界领袖都在奉行"金钱高于道德"。在中国不断强大的经济实力的背景下，您对其他国家的这一做法是否感到忧虑？它们应该更多地顾及道德吗？</b></p>
+<p>
+达赖喇嘛：这是唯一的出路。没有道德原则，问题便会持续存在，即便是不再增加。对包括有宗教信仰的人以及政治家而言，道德是非常重要的。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18853455/18699430" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18699430_401,00.jpg" alt="Blick auf den Potala-Palast in Lhasa in Tibet " title="布达拉宫"></a>
+<p>布达拉宫</p>
+</div> <p>
+<b>德国之声</b><b>：您一直认为，中间道路是解决西藏问题的最佳途径。您认为，这条路切实可行吗？ </b></p>
+<p>
+出于对现实的考虑，这是一条最佳路径。我的许多朋友，包括印度、美国、欧洲国家的领导人，都认为这是最佳、也是最现实的一条路。西藏有政治头脑的人，中国知识分子和大学生，都支持我们的中间道路。会晤中国大学生和其他人士时，我都对他们说，我们不是寻求独立，那是过去的事情。他们理解我们的诉求，愿意靠近我们。不管怎样，不仅是西藏问题，我们生活在二十一世纪，问题必须通过对话、而不是暴力解决。</p>
+<p>
+<b>德国之声</b><b>：谁会是15世达赖喇嘛？</b></p>
+<p>
+达赖喇嘛：对此我并不关心。早在2011年我就正式宣布，达赖喇嘛这一机构性职务是否继续存在下去，将由藏人决定。如果人民觉得，这一职务不再重要，它便会自动停止。这并不重要。我不再肩负政治责任，我现在担忧的是西藏的环境。</p>
+<p>
+<b>德国之声</b><b>：在印度，人们正在激烈辩论政界对宗教的非宽容做法。您对此有怎样的思考？</b></p>
+<p>
+那不过是为数不多的几个人以及他们的政治利益在鼓噪，一些政党的政策应对此负责。我想，它不能代表真正的印度。刚刚结束的比哈尔邦选举告诉人们，印度教的大多数仍然相信和谐。</p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1H6dc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蔡英文脸书再被灌水  交锋骂战继续上演</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）台湾民进党党主席蔡英文脸书（Facebook）页面再次出现了大量简体字的留言。她近日发布的帖子下都有大量跟贴、评论。其中依然存在许多对蔡英文和对民进党的攻击文字。</p>
+<p>
+上个星期，
+<a href="http://dw.com/zh/%E8%94%A1%E8%8B%B1%E6%96%87%E8%84%B8%E4%B9%A6%E9%81%AD%E7%AE%80%E4%BD%93%E5%AD%97%E7%81%8C%E6%B0%B4%E5%BC%95%E5%8F%91%E7%BD%91%E5%8F%8B%E9%AA%82%E6%88%98/a-18842673">蔡英文脸书上突然出现海量简体留言</a>
+，其中一则《开源小猪，全民共享》文告的跟贴达到数万。其中有大量批评留言，这引来蔡英文支持者的反击，双方一度陷入对骂战。蔡英文随后在脸书上发声，表示"欢迎光临 "，她写道："希望这难得的全体体验，可以让'新朋友'更完整的看见民主、自由、多元的台湾。欢迎大家来到脸书的世界！"</p>
+<p>
+<strong>蔡英文在脸书上公布竞选副手的帖子下留言截屏</strong></p>
+
+<div class="picBox	portrait
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18853432/18853547" rel="nofollow" style="cursor: pointer;">
+<img width="460" height="613" border="0" src="http://dw.com/image/0,,18853547_401,00.jpg" alt="Screenshot Tsai Ing-wen Facebookseite"></a>
+
+</div>
+<p>据台湾《中央通讯社》相关报道，因为大陆网友对脸书十分陌生，围攻期间有人在网上询问怎样使用这个社交平台。有人在"天涯论坛"上发布了使用指南，指出，参与者除了多留言之外，还要多按赞，也可以对蔡英文的支持者"个别回复"。台湾《苹果日报》上周报道，台北市长柯文哲被问及蔡英文脸书账户被灌爆时，他先是疑惑问道，大陆现在可以用Facebook吗？后表示"欢迎"，并表示，凡事都有利弊，表面上蔡英文脸书被灌爆，但大陆脸书解禁，他倒是想看看发生什么事。</p>
+<p>
+本周一（11月16日），蔡英文公布她的竞选副手是台湾中央研究院副院长陈建仁。这一消息在她的脸书帐号上发布后也引来了大批回复，值得注意的是，也有一些简体留言的内容是给蔡英文加油打气，一些繁体留言有侮辱骂人的字眼。</p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H6dW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时怎么就成了“贼窝”？</a>
 </h2>
 <p>
@@ -866,86 +979,6 @@ rechts
 本次国际会议被认为是叙利亚内战爆发以来最为认真的一次外交努力，一共有17个国家的代表与会，其中包括安理会五常以及德国、伊朗、沙特等国。各方的主要争执点在于阿萨德政权究竟应该扮演怎样的角色。</p>
 <p>
 而在周六，阿萨德就巴黎恐怖袭击向西方喊话，认为西方对恐怖主义的蔓延也负有责任。他说，周五发生在巴黎的恐怖袭击和五年来叙利亚所经历的事情不可分割，"以法国为首的西方国家之错误政策也为恐怖主义的扩散推波助澜。"</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H5sk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：向欧洲宣战</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）2015年的11月13日将被载入历史史册。对于法国、对于欧洲和整个西方来说，这都是黑暗的一天。这次恐怖袭击--更准确的说：这次策划周密、在巴黎这座世界上最美城市之一的不同地点进行的恐怖袭击是"伊斯兰国"的一次宣战，一次伊斯兰圣战主义向我们所有欧洲人的宣战。它针对我们的生活方式、生活习惯，针对我们在政治上和人道上对自由的理解。在袭击过去一天后，它让我们欧洲人惘然若失，也让我们前所未有地感到与法国兄弟情深。这让我们感到触动、让我们感到沮丧，当然，也让我们感到愤怒。对"伊斯兰国"的滥杀无辜感到愤怒。这场屠杀已经造成超过120人丧生，更别提那些许多受伤和受重伤的人们。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-18850526/18376509" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18376509_404,00.jpg" alt="Kudascheff Alexander Kommentarbild App" title="德国之声主编Alexander Kudascheff"></a>
-<p>德国之声主编Alexander Kudascheff</p>
-</div>
-<p>这次袭击好比在欧洲人的心上刺了一刀。这一刀刺在了我们对生活的认知上。这种恐怖行为是刺向法国的夺命一刀。尽管这个国家拥有最新、最全面的监视手段，却仍然没能保护好它的国民。这次谋杀式袭击同时也打击了法国的政治版图。事后，法国向右倾斜是板上钉钉的事情。法国可能会把自己与外界隔离开来，想要退出全球化的进程。在法国，11月13日噩梦的政治赢家将会是国民阵线（Front National）。而既不走运，也不受人爱戴的法国总统奥朗德将成为最大的输家。</p>
-<p>
-这个"黑色星期五"将改变欧洲。虽然没有人知道这些"伊斯兰国"的自杀袭击者都来自哪里。他们是来自法国的郊区？来自那些早已经和法国社会脱节，有穆斯林背景的年轻人。来自就像阿尔及利亚作家桑萨尔（Boualem Sansal）笔下写的那样认为"只有留胡子的人才有发言权"、并全盘抵触法国和西方生活方式的人群。或者这些恐怖分子来自叙利亚或伊拉克，或者是圣战归国人员、甚至是假扮难民的自杀袭击者？这将给欧洲以及德国层面上的讨论火上浇油。</p>
-<p>
-11月13日是我们感到无力的一天。是像一个噩梦一样困扰法国人和欧洲人的一天。这是沮丧、无助的一天，也是迷茫愤怒的一天。但也就是在这一天，这个古老大陆上自由、开放的社会必须自豪的宣称：我们不会改变我们的生活方式。而且，这一天，我们必须清醒地认识到：要想与造成难民潮的根源作斗争，就必须和阿萨德以及"伊斯兰国"做斗争。"伊斯兰国"的宣战让西方--也不仅仅是西方--别无选择。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H5qd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：竞争对手正在成长</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) <b>瑞士《新苏黎世报》</b>以"人民币又跨越了一个障碍"为题，注意到了国际货币基金组织建议将人民币纳入特别提款权的一篮子货币中。</p>
-<p>
-"如果该组织执行董事会采纳了这一建议，中国的人民币就将获得全球储备货币的地位。国际货币基金组织每五年对一揽子货币的组成与权重进行评估。一国货币要被纳入特别提款权中，必须符合可自由使用这一前提，且其发行国也必须是全球最重要的出口国之一。"</p>
-<p>
-"重要出口国这一前提中国早已满足。而根据国际货币基金组织总裁拉加德(Christine Lagarde)所称，人民币现在也符合了自由使用这一前提。根据该组织的定义，自由使用意味着该货币在国际交易支付中被广泛使用，且在各主要外汇市场中都被广泛交易。"</p>
-<p>
-"人民币将成为继美元、欧元、英镑、日元之后的第五种一篮子储备货币。根据国际货币基金组织早先的一项分析研究，人民币将在这一篮子货币中获得大约15%的权重。执行董事会将在11月30日作出最终决定，并有望于2016年10月生效。" </p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BA%BA%E6%B0%91%E5%B8%81%E8%87%AA%E7%94%B1%E5%85%91%E6%8D%A2%E5%B0%86%E5%86%99%E5%85%A5%E5%8D%81%E4%B8%89%E4%BA%94/a-18824179" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">人民币自由兑换将写入“十三五”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>根据中国媒体公布的有关十三五规划的最新文件，中国计划到2020年实现人民币的自由兑换。 (03.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E9%A6%96%E6%9E%B6%E5%9B%BD%E4%BA%A7%E5%AE%A2%E6%9C%BAc919%E6%8F%AD%E5%BC%80%E7%A5%9E%E7%A7%98%E9%9D%A2%E7%BA%B1/a-18821656" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国首架国产客机C919揭开神秘面纱</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>11月2日，中国自主研发的首架大客机C919在上海浦东基地总装下线。对于一直希望拥有本土客机，与波音、空客竞争的中国当局而言，这具有里程碑意义。 (02.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-文章认为，这一建议被决定采纳的机会很大。"就在一周前，美国财长雅各布·卢(Jacob Lew)还对中国副总理汪洋许诺说，只要中国货币符合国际货币基金组织的标准，美国支持人民币被纳入特别提款权之一的货币。"</p>
-<p>
-<b>《汉堡晚报》</b>将目光投向了汉堡市长朔尔茨(Olaf Scholz)的中国之行。他周四(11月12日)参观访问了位于上海的中国商飞集团。</p>
-<p>
-"就在10天前，中国商飞为其中程客机C919下线举行了庆典，不少汉堡人认为这是对空客最畅销的A320客机宣战(A320的主要总装线位于汉堡的空客工厂)。……朔尔茨则积极看待这一新的竞争。今后10年，中国对中程客机的需求预计将有3000架，朔尔茨认为，各大飞机制造商都能从这一迅猛增长中有所获益。汉堡市长同时也强调，就目前而言，A320的地位'无可撼动'。但是业内人士却对此忧心忡忡，毕竟A320销量的1/5都是前往中国。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18850395/18820566" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18820566_404,00.jpg" alt="China Passagierflugzeug C919" title="11月2日，首架C919下线"></a>
-<p>11月2日，首架C919下线</p>
-</div> <p>
-<b>德国《世界报》</b>也注意到了汉堡市长有意让该市的航空制造业与中国商飞开展合作。文章指出："朔尔茨其实别无选择。预计到2020年，中国的中程客机C919就有望投入运营。这一机型最高载客量为174人，从而对畅销的空客A320构成直接竞争。一万多名员工在快马加鞭研制C919，其中七成员工不满35岁。这给随行的汉堡空客工厂主管梅克(Georg Mecke)留下了深刻印象，他说：'一个竞争对手正在成长。'"</p>
-<p>
-[摘编自其他媒体的内容，不代表德国之声的立场与观点]</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
