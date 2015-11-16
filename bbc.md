@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151116_china_beijing_financial_street_official_investigated" target="bbc-mirror">北京金融街控股两名董事接受官方调查</a>
+</h2>
+<p>金融街控股是北京西城区最大的国有商业地产公司。被调查者之一王功伟是金融街投资集团与金融街的创始人，曾任金融街控股董事长。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_un_ban_ki_moon_visit" target="bbc-mirror">韩联社：联合国秘书长潘基文将访问朝鲜</a>
+</h2>
+<p>韩国联合通讯社星期一（11月16日）报道，联合国秘书长潘基文将在本周访问朝鲜。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_paris_attack_from_syria" target="bbc-mirror">巴黎恐怖袭击“是从叙利亚境内策划的&quot;</a>
 </h2>
 <p>法国总理曼纽尔·瓦尔斯说，周五伊斯兰激进分子在巴黎发动的攻击是从叙利亚境内策划和组织的。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_turkey_china_missile" target="bbc-mirror">土耳其撤消向中国采购远程防空导弹合约</a>
 </h2>
 <p>土耳其政府撤消向中国采购"红旗9"远程防空导弹的合约，转而自行研制远程防空系统，土耳其总理府表示，总理达武特奥卢这个星期将会签字。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_eu_refugees_juncker" target="bbc-mirror">巴黎枪击案：欧盟高层称难民政策不变</a>
-</h2>
-<p>容克促请世界各国领导人不要把难民当成恐怖主义者对待。他说，难民们要逃离的正是组织和发起巴黎袭击的这类人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_france_paris_attack" target="bbc-mirror">观点：捍卫生命和自由之战——评巴黎恐怖袭击</a>
-</h2>
-<p>从古至今，人类用文明应对死亡，战胜死亡，也在这过程中更新文明，用自由升华生命。在这场新世纪捍卫生命和自由的斗争中，我们都别无抉择！</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
