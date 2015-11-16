@@ -63,7 +63,7 @@
 </h2>
 <p>虽然难民不一定与此次巴黎发生的杀人惨案有关，但这一事件已经使欧洲难民危机变得更为复杂，而且更难处理。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151115_paris_attack_china_view" target="bbc-mirror">观点：遥望巴黎的“部分”中国人</a>
 </h2>
