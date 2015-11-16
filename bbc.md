@@ -69,7 +69,7 @@
 </h2>
 <p>日本内阁府发表今年第三季度GDP国内生产总值速报，说明扣除物价变动影响因素后，实质GDP比第二季度下跌0.2%，连续两个季度负增长。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151116_shanghai_us_destroyer" target="bbc-mirror">中美南海争端紧张之际美驱逐舰停靠上海</a>
 </h2>
