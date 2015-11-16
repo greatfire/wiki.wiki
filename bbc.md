@@ -111,7 +111,7 @@
 </h2>
 <p>英国政府宣布，将向英国3大情报机构增拨15%的经费，以应对来自伊斯兰国等极端穆斯林组织的威胁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151116_tw_election_candidate" target="bbc-mirror">台湾大选：民进党蔡英文公布副手人选</a>
 </h2>
