@@ -260,7 +260,7 @@ G20峰会就国际范围反恐合作中的一系列具体措施达成了一致�
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6dW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时怎么就成了“贼窝”？</a>
 </h2>
@@ -494,7 +494,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6Tr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“真正的问题在于圣战，而非难民”</a>
 </h2>
@@ -540,7 +540,7 @@ rechts
 德国穆斯林中央理事会主席马兹耶克(Aiman Mazyek)也持相似的观点。他认为，不应当把恐怖袭击与难民涌入混为一谈。马兹耶克指出，许多难民正是因为想要逃离恐怖分子，才希望来"和平、安全、法治、民主的德国"生活。他强调，"难民不是带来恐怖主义的人，而是试图逃离恐怖主义的人。"</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6Sn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">省时省钱 在法兰克福用人民币做生意</a>
 </h2>
