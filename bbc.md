@@ -33,7 +33,7 @@
 </h2>
 <p>BBC中文网记者子川在俄罗斯喀山和莫斯科了解中俄文化交流情况。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_g20_russia_us_syria" target="bbc-mirror">G20峰会：俄罗斯对叙利亚空袭受到指责</a>
 </h2>
