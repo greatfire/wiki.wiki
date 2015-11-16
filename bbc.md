@@ -87,7 +87,7 @@
 </h2>
 <p>美国海军一艘驱逐舰周一（11月16日）在上海停靠。尽管南海争端令中美两国关系紧张，中美交往仍然进行。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151116_press" target="bbc-mirror">英媒：中国经济趋稳 外资回流上升</a>
 </h2>
