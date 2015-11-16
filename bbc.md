@@ -39,7 +39,7 @@
 </h2>
 <p>即将赴英伦举办演唱会的90后香港女歌手邓紫棋对BBC中文网表示，自己的音乐理想是一辈子创作。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151116_uk_increasing_fund_striking_is" target="bbc-mirror">英三大情报机构获额外拨款打击伊斯兰国</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>在浙江省发生山体滑坡的村庄2,000多搜救人员正在寻找幸存者，滑坡至少造成25人死亡。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151116_cr_xijinping_diplomacy" target="bbc-mirror">点评中国：习近平时代中国外交的十大特色</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>法国总理曼纽尔·瓦尔斯说，周五伊斯兰激进分子在巴黎发动的攻击是从叙利亚境内策划和组织的。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151116_fooc_jp_olympics" target="bbc-mirror">记者来鸿：日本打响奥运发令枪</a>
 </h2>
 <p>能拿下橄榄球世界杯、奥运会两大赛事主办权，靠的应该不仅仅是好运。现在，日本开始在体育红利追逐赛中加速……</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151116_g20_china_wang_yi" target="bbc-mirror">中国外长在G20呼吁组织“反恐统一战线”</a>
 </h2>
