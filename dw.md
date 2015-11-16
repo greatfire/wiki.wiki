@@ -17,6 +17,105 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H6dW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时怎么就成了“贼窝”？</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 柏林科学与政治基金会的恐怖问题专家迪法拉欧（Asiem El Difraoui）认为，比利时当局对当地极端势力监控、预防不力是一重要原因。他对德国之声表示，比利时国内弗莱芒语区和法语区长期对立，造成该国无暇去顾及伊斯兰极端势力。</p>
+<p>
+伦敦大学国王学院国际激进主义研究中心(ICSR)的一项研究显示，2011年底至2013年底期间，大约有1.1万名极端伊斯兰主义者涌入叙利亚或伊拉克参与圣战，其中大约有1/5是来自西欧地区，296人来自比利时。而人口为比利时八倍的德国，则"仅仅"为之"贡献"了240名圣战者。换言之，每百万名比利时居民中，就有27人成为了极端伊斯兰武装人员前往中东参与"圣战"，该比例位居全欧洲之首。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18853426/18195602" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18195602_404,00.jpg" alt="Belgien Anti-Terror-Einsatz 15.01.2015" title="2015年初，两名极端伊斯兰主义者被比利时警方击毙"></a>
+<p>2015年初，两名极端伊斯兰主义者被比利时警方击毙</p>
+</div> <p>
+<b>穷镇贼窝</b></p>
+<p>
+比利时东部小镇韦尔维耶(Verviers)就是一个典型例子。列日大学的研究团队在该镇进行了调查，想弄明白究竟是什么吸引人们去参加极端伊斯兰武装组织。</p>
+<p>
+韦尔维耶是比利时经济最为落后的地区之一，而且，当地5.3万居民中，大约15%具有移民背景。小镇上的居民国籍也五花八门，分别来自117个国家。比利时第二大的车臣人社区也位于韦尔维耶镇，这也被认为是一个伊斯兰极端武装人员扎堆的地方。</p>
+<p>
+2015年初，比利时警方接到预谋实施恐怖袭击的线索，因而对该地进行了先发制人的搜查。两名极端伊斯兰主义者用自动步枪向警察开火，随后被
+<a href="http://dw.com/zh/%E4%B8%A4%E5%90%8D%E6%B6%89%E5%AB%8C%E6%81%90%E6%80%96%E5%88%86%E5%AD%90%E5%9C%A8%E6%AF%94%E5%88%A9%E6%97%B6%E8%A2%AB%E5%87%BB%E6%AF%99/a-18195124">击毙</a>
+。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E8%B7%A8%E5%9B%BD%E8%BF%BD%E6%8D%95%E5%AB%8C%E7%8A%AF-%E6%B3%95%E5%9B%BD%E5%AF%B9%E5%8F%99is%E5%8F%91%E5%8A%A8%E7%A9%BA%E8%A2%AD/a-18852362" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧洲跨国追捕嫌犯 法国对叙IS发动空袭</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>巴黎系列恐袭发生后，多国正展开紧张的调查。法国已对一名在比利时出生的袭击嫌犯发出全球通缉。在加强边境检查的同时，法国对叙利亚境内"伊斯兰国"（IS）的重要据点发动空袭。 (16.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E8%AA%93%E8%A8%80%E6%B6%88%E7%81%AD%E6%95%8C%E4%BA%BA-%E7%BA%BF%E7%B4%A2%E6%8C%87%E5%90%91%E6%AF%94%E5%88%A9%E6%97%B6/a-18851240" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国誓言“消灭敌人” 线索指向比利时</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在经历了周五严重袭击后，法国政府表示将继续对“伊斯兰国”进行空袭，发誓“消灭敌人”。目前，调查人员已经发现第二辆作案汽车，推测可能有一组凶徒逃跑。同时发现的是，至少一名凶徒是10月初以难民身份入境欧盟的。 (15.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E6%A3%80%E6%96%B9%E5%88%97%E8%BD%A6%E6%9E%AA%E6%89%8B%E6%84%8F%E5%9B%BE%E5%AE%9E%E6%96%BD%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB/a-18672066" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国检方：列车枪手意图实施恐怖袭击</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>虽然法国最新列车枪击案的枪手一直否认自己和恐怖主义有关，但是巴黎检察官表示，最新的证据显示，嫌犯曾意图实施恐怖袭击，目前已对其正式展开司法调查。 (25.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AF%94%E5%88%A9%E6%97%B6%E5%BD%93%E5%B1%80%E5%9D%9A%E5%AE%9A%E5%8F%8D%E6%81%90/a-18195660" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">比利时当局:“坚定反恐”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>比利时政府称，在韦尔维耶的反恐行动已经结束，安全部队及时挫败了一起恐怖袭击图谋，显示了比利时反恐的坚定决心。
+(16.01.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%A4%E5%90%8D%E6%B6%89%E5%AB%8C%E6%81%90%E6%80%96%E5%88%86%E5%AD%90%E5%9C%A8%E6%AF%94%E5%88%A9%E6%97%B6%E8%A2%AB%E5%87%BB%E6%AF%99/a-18195124" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">两名涉嫌恐怖分子在比利时被击毙</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>比利时警方周四在韦尔维耶市（Vervier）东部展开反恐行动，两名恐怖分子被击毙，另一人被抓获。 (15.01.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>就业歧视助长极端势力</b></p>
+<p>
+在求职过程中，遭受歧视的其实不仅仅是极端穆斯林。比利时全国人口的6%是穆斯林。欧洲反种族主义组织的一项调查显示，即便他们以弗莱芒语或法语为母语，也依然会被视为外国人。2012年，那些在欧盟以外出生的人的失业率是比利时出生者的三倍。</p>
+<p>
+人权组织"大赦国际"则批评比利时当局没有为移民融入作出足够的努力。该组织2012年的一项调研指出，比利时的企业可以轻易地出于宗教原因拒绝一个求职者--尤其是佩戴头巾的女性穆斯林。而极端宗教组织则利用了这种现象，尝试向当事人灌输极端理念。</p>
+<p>
+<b>治标还是治本？</b></p>
+<p>
+尽管这些问题早已为人所知，但是比利时当局依然没有采取切实有效的移民融入措施，相反只是推行了一些样板政策装点门面。比如，安特卫普市2009年出台禁令，禁止在公众场合佩戴头巾。2011年，比利时大张旗鼓地在全国范围内颁布了禁止全身罩袍的法令，不论是在公交车上，还是在电影院里，公众场合身着罩袍的女性将被罚款137.50欧元。在全国20万名穆斯林女性中，迄今只有270人遭到罚款。</p>
+<p>
+除了罩袍禁令，比利时当局也选择和极端组织正面对抗。绵延数年的针对激进宗教组织"Sharia4Belgium"("比利时实行沙里亚教法")的审判为公众广为关注。该组织2012年被正式禁止。2014年，该组织首脑被判12年监禁。比利时也在不断提高安保级别。2015年初，该国发生了多起袭击，比利时政府再次提高反恐警戒，并且加大了对电话通信的监听力度。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18853426/18478508" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18478508_404,00.jpg" alt="GMF 2015 WS56 Asiem El Difraoui" title="柏林科学与政治基金会恐怖问题专家迪法拉欧"></a>
+<p>柏林科学与政治基金会恐怖问题专家迪法拉欧</p>
+</div> <p>
+恐怖问题专家迪法拉欧则认为，巴黎袭击案发生之后，比利时政府更应该加倍努力促使穆斯林真正融入当地社会，这才是消除滋生极端伊斯兰势力土壤的前提。他指出，如果有必要的话，外国应该就此向比利时施压，"要是比利时今后依旧这么无所作为的话，光法国就绝对不会答应。"</p>
+</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H6b1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔或携内阁集体观战"德荷比赛"</a>
 </h2>
 <p>
@@ -847,31 +946,6 @@ rechts
 <b>德国《世界报》</b>也注意到了汉堡市长有意让该市的航空制造业与中国商飞开展合作。文章指出："朔尔茨其实别无选择。预计到2020年，中国的中程客机C919就有望投入运营。这一机型最高载客量为174人，从而对畅销的空客A320构成直接竞争。一万多名员工在快马加鞭研制C919，其中七成员工不满35岁。这给随行的汉堡空客工厂主管梅克(Georg Mecke)留下了深刻印象，他说：'一个竞争对手正在成长。'"</p>
 <p>
 [摘编自其他媒体的内容，不代表德国之声的立场与观点]</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H5qK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国队球员返回家中 德荷比赛待定</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周六早晨，德国国家足球队队员在警察的护送下直接从法兰西足球场前往机场，没有再回巴黎的酒店。先前有报道说，德国队队员周五凌晨2:15乘坐小型巴士离开了球场，但车里其实坐的是球员们的朋友。</p>
-<p>
-德国队本来计划周日上午才返回德国，并直接飞往下场比赛的主办地汉诺威。在提前返德后，队员们从法兰克福机场各自返回自己家中。目前，德国队和荷兰队周二的比赛是否会如期举行尚未做出决定，但球队周六和周日的活动全部取消。德国足协在一项声明中说， 如果与荷兰队的比赛如期举行，队员们周一将从各自家中前往汉诺威。</p>
-<p>
-在德法比赛之前，德国队下榻的位于巴黎第16区的莫利托酒店（Molitor）周五曾受到炸弹袭击警告。警方之后疏散了酒店里的所有人员并对酒店进行了数小时检查，未发现炸弹。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18850376/18849975" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18849975_404,00.jpg" alt="DFB Facebookprofil" title="德国队在自己的脸书网页上登出了黑底白字的我们团结在一起的口号"></a>
-<p>德国队在自己的脸书网页上登出了黑底白字的"我们团结在一起"的口号</p>
-</div> 
-<p>
-在德法周五的比赛中，足球场内可以听到场外三次爆炸声。德国足协临时主席劳巴尔（Reinhard Rauball)在德国队抵达法兰克福机场后表示，"我们必须讨论下一步怎么办，但我们不能向恐怖主义屈服。"德国国家足球队经理比尔霍夫（Oliver Bierhoff）表示，现在还没有做出最后决定，德荷比赛还在日程上，但将进行内部讨论。德国队在自己的脸书网页上登出了黑底白字的"我们团结在一起"的口号，多名球员也在社交媒体上对死者表示哀悼。</p>
-<p>
-按照计划，德国队4周后将再次前往巴黎，参加明年6月10日至7月10日在法国举行的欧洲杯的预选赛。欧洲杯决赛赛事将在法国境内9座城市举行，共有24支球队参加。负责这一赛事的欧洲足联在巴黎恐袭事件后还没有表态。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
