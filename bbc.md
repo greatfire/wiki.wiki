@@ -33,7 +33,7 @@
 </h2>
 <p>巴黎连环枪击案后，英国内政大臣特里莎·梅在议会发表讲话称，英国大城市的各项活动以及边境都将加强安保措施。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_world_paris_attacks_hollande" target="bbc-mirror">奥朗德国会讲话发誓“法国将摧毁伊斯兰国”</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>即将赴英伦举办演唱会的90后香港女歌手邓紫棋对BBC中文网表示，自己的音乐理想是一辈子创作。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151116_uk_increasing_fund_striking_is" target="bbc-mirror">英三大情报机构获额外拨款打击伊斯兰国</a>
 </h2>
