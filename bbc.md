@@ -51,7 +51,7 @@
 </h2>
 <p>习近平接掌政权后，完全抛弃了江泽民和胡锦涛时期的外交政策，目前的外交政策更主动、自信，而且更重视国际制度建设的参与。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151116_china_beijing_financial_street_official_investigated" target="bbc-mirror">北京金融街控股两名董事接受官方调查</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>BBC中文网记者子川在俄罗斯喀山和莫斯科了解中俄文化交流情况。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_g20_russia_us_syria" target="bbc-mirror">G20峰会：俄罗斯对叙利亚空袭受到指责</a>
 </h2>
