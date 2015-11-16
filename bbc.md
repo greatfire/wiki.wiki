@@ -21,7 +21,7 @@
 </h2>
 <p>东京汇市开盘后欧元出现暴跌。投资者或许会寻求更传统的安全选择，比如黄金、美元和日元。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_g20_russia_us_syria" target="bbc-mirror">G20峰会：俄罗斯对叙利亚空袭受到指责</a>
 </h2>
