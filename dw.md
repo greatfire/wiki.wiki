@@ -260,7 +260,7 @@ G20峰会就国际范围反恐合作中的一系列具体措施达成了一致�
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6dW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时怎么就成了“贼窝”？</a>
 </h2>
@@ -494,7 +494,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6Tr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“真正的问题在于圣战，而非难民”</a>
 </h2>
@@ -596,7 +596,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6Qk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国称恐袭在叙策划 巴黎只是前奏？</a>
 </h2>
