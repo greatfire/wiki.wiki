@@ -21,7 +21,7 @@
 </h2>
 <p>BBC中文网在巴黎特约记者报道，法国人带着沉痛心情哀悼上周五巴黎恐怖攻击受害者，今天周一( 16日) 首都居民的生活大致恢复正常。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_police_hunt_france" target="bbc-mirror">巴黎恐袭后警方全国各地行动逮捕了23人</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中国市场的资金外流趋势逆转，中国对拉美投资呈现多元，澳大利亚政府重新考虑是否把达尔文港出租给中国。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151116_coc_online_shopping_fakes" target="bbc-mirror">大家谈中国：网购“打非”少一些“运动式”执法</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>金融街控股是北京西城区最大的国有商业地产公司。被调查者之一王功伟是金融街投资集团与金融街的创始人，曾任金融街控股董事长。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_un_ban_ki_moon_visit" target="bbc-mirror">韩联社：联合国秘书长潘基文将访问朝鲜</a>
 </h2>
