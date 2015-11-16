@@ -21,7 +21,7 @@
 </h2>
 <p>香港队将在周二进行的世界杯预选赛上迎战国足，香港当局正为这场比赛布置严格的安保措施。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_paris_attack_mastermind" target="bbc-mirror">巴黎枪击案：一比利时极端分子或是主谋</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>俄国“亚博卢”党创始人亚夫林斯基接受BBC中文网专访。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_manila_apec_meeting" target="bbc-mirror">APEC峰会料将聚焦南海争端与TPP</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>即将赴英伦举办演唱会的90后香港女歌手邓紫棋对BBC中文网表示，自己的音乐理想是一辈子创作。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151116_uk_increasing_fund_striking_is" target="bbc-mirror">英三大情报机构获额外拨款打击伊斯兰国</a>
 </h2>
