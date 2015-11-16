@@ -27,7 +27,7 @@
 </h2>
 <p>在对巴黎暴力袭击极端分子的大规模搜捕行动中，法国警方认为，袭击的幕后主谋可能是比利时籍极端分子阿巴伍德。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151116_uk_security_may" target="bbc-mirror">英内政大臣：将加强城市及边境安保措施</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>美国总统奥巴马和中国国家主席习近平出席亚太经合论坛，南海主权争端以及跨太平洋伙伴关系协议将是峰会的两大重点。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_paris_latest" target="bbc-mirror">巴黎市民生活大致恢复正常</a>
 </h2>
