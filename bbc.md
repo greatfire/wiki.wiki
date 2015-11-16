@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_us_paris_law" target="bbc-mirror">美中情局长：巴黎袭击不会是一次性事件</a>
+</h2>
+<p>美国中情局局长布伦南表示，他不认为巴黎连环袭击是一次性事件。他说对事件不感到惊讶，但是情报部门正面临多重挑战。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151116_vid_yavlinsky" target="bbc-mirror">视频：俄国“亚博卢”党创始人谈中俄关系</a>
 </h2>
 <p>俄国“亚博卢”党创始人亚夫林斯基接受BBC中文网专访。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>中国市场的资金外流趋势逆转，中国对拉美投资呈现多元，澳大利亚政府重新考虑是否把达尔文港出租给中国。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151116_coc_online_shopping_fakes" target="bbc-mirror">大家谈中国：网购“打非”少一些“运动式”执法</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>金融街控股是北京西城区最大的国有商业地产公司。被调查者之一王功伟是金融街投资集团与金融街的创始人，曾任金融街控股董事长。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_un_ban_ki_moon_visit" target="bbc-mirror">韩联社：联合国秘书长潘基文将访问朝鲜</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_paris_attack_from_syria" target="bbc-mirror">巴黎恐怖袭击“是从叙利亚境内策划的”</a>
 </h2>
 <p>法国总理曼纽尔·瓦尔斯说，周五伊斯兰激进分子在巴黎发动的攻击是从叙利亚境内策划和组织的。</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151116_fooc_jp_olympics" target="bbc-mirror">记者来鸿：日本打响奥运发令枪</a>
-</h2>
-<p>能拿下橄榄球世界杯、奥运会两大赛事主办权，靠的应该不仅仅是好运。现在，日本开始在体育红利追逐赛中加速……</p>
 <p>
 	<small> ============== 8小时前</small>
 </p>
