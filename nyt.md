@@ -122,7 +122,7 @@
 </h2>
 <p>袭击事件遇难者的身份逐渐得到确认，其中多数似乎都是外出玩乐的年轻人。包括一位26岁的律师、一位23岁的美国大学生。一位遇难者的姐姐说，她只想带妹妹的遗体回家。                Dmitry Kostyukov for The New York Times                在巴黎协和广场，人们留下鲜花，点亮蜡烛以祭奠逝者。                随着世界各地与巴黎人一同为周五晚间恐怖袭击事件遇难者哀悼，遇难者的身份慢慢开始确认，其中包括一名年轻律师、一名乐评人和一名美国学生。26岁的瓦朗坦·里贝(Valentin Ribet)是霍金路伟( Hogan Love...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151115/c15reconstruct/" target="nyt-mirror">“他们没有给任何人留机会”</a>
 </h2>
