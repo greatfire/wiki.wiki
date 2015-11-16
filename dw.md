@@ -43,7 +43,7 @@
 如今，这一现代文化象征被收纳入了纽约现代艺术博物馆。达利(Salvador Dali)、安迪·沃荷(Andy Warhol)等艺术家也纷纷让可乐瓶进入了他们的作品中。其中，安迪·沃荷1962年创作的系列作品《可乐瓶》最为人所知。2013年11月，其中一幅作品在伦敦卖出了4270万美元的天价。而在音乐史、电影史中，可乐瓶也占有一席之地。梦露(Marilyn Monroe)、嘉宝(Greta Garbo)、"猫王"普莱斯利(Elvis Presley)都曾经"亲吻"过可乐瓶。</p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6dz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">达赖喇嘛：21世纪的问题必须通过对话来解决</a>
 </h2>
@@ -156,7 +156,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6dW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时怎么就成了“贼窝”？</a>
 </h2>
@@ -390,7 +390,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6Tr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“真正的问题在于圣战，而非难民”</a>
 </h2>
@@ -492,7 +492,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6Qk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国称恐袭在叙策划 巴黎只是前奏？</a>
 </h2>
