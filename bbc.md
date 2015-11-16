@@ -21,11 +21,17 @@
 </h2>
 <p>台湾民进党主席、该党总统候选人蔡英文宣布由公共卫生出身的陈建仁为其竞选搭档，作为副总统人选。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151116_china_land_slide" target="bbc-mirror">浙江山体滑坡25人遇难 搜救仍在进行</a>
 </h2>
 <p>在浙江省发生山体滑坡的村庄2,000多搜救人员正在寻找幸存者，滑坡至少造成25人死亡。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151116_cr_xijinping_diplomacy" target="bbc-mirror">点评中国：习近平时代中国外交的十大特色</a>
+</h2>
+<p>习近平接掌政权后，完全抛弃了江泽民和胡锦涛时期的外交政策，目前的外交政策更主动、自信，而且更重视国际制度建设的参与。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>法国国营铁路公司首席执行官纪尧姆•佩皮称，车上载有儿童不是测试的内容。该公司表示，可能有铁路工作人员的子女当时在车上。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_france_airstrikes" target="bbc-mirror">法国对叙利亚的IS目标发动空袭</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_paris_belgium_arrest" target="bbc-mirror">法国警方查明袭击案另外两名攻击者身份</a>
 </h2>
 <p>二人都是法国公民，住在布鲁塞尔。至今已经被法国警方确定和披露的巴黎袭击案攻击者共有4位，而且均是法国人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_paris_belgium_arrest" target="bbc-mirror">法国警方查明恐袭案另外两名攻击者身份</a>
-</h2>
-<p>法国警方查明了在巴黎恐怖袭击事件中另外两名攻击者的身份，他们二人都是法国公民，住在布鲁塞尔。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
