@@ -123,7 +123,7 @@
 </h2>
 <p>欧洲理事会主席图斯克表示，俄罗斯在叙利亚的军事行动造成越来越多的难民。他认为俄罗斯应将军事行动的焦点放在伊斯兰国（IS）而非打击“温和的叙利亚反对势力”</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151116_tgv_crash_chidren_on_train" target="bbc-mirror">法国高铁出轨追踪 车上载有数名儿童</a>
 </h2>
