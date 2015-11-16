@@ -33,7 +33,7 @@
 </h2>
 <p>台湾民进党主席、该党总统候选人蔡英文宣布由公共卫生出身的陈建仁为其竞选搭档，作为副总统人选。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151116_china_land_slide" target="bbc-mirror">浙江山体滑坡25人遇难 搜救仍在进行</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>韩国联合通讯社星期一（11月16日）报道，联合国秘书长潘基文将在本周访问朝鲜。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_paris_attack_from_syria" target="bbc-mirror">巴黎恐怖袭击“是从叙利亚境内策划的&quot;</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>中国外长王毅称，中国在暴力事件频发的新疆地区打击伊斯兰武装份子的行动也应该成为“国际反恐行动中重要的一部分”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151116_asia_market_reax_after_paris_attacks" target="bbc-mirror">亚洲股市普遍低开 巴黎袭击影响尚不明显</a>
 </h2>
