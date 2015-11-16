@@ -21,7 +21,7 @@
 </h2>
 <p>台湾民进党主席、该党总统候选人蔡英文宣布由公共卫生出身的陈建仁为其竞选搭档，作为副总统人选。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151116_china_land_slide" target="bbc-mirror">浙江山体滑坡25人遇难 搜救仍在进行</a>
 </h2>
