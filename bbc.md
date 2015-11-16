@@ -111,7 +111,7 @@
 </h2>
 <p>台湾民进党主席、该党总统候选人蔡英文宣布由公共卫生出身的陈建仁为其竞选搭档，作为副总统人选。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151116_china_land_slide" target="bbc-mirror">浙江山体滑坡25人遇难 搜救仍在进行</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>习近平接掌政权后，完全抛弃了江泽民和胡锦涛时期的外交政策，目前的外交政策更主动、自信，而且更重视国际制度建设的参与。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151116_china_beijing_financial_street_official_investigated" target="bbc-mirror">北京金融街控股两名董事接受官方调查</a>
 </h2>
