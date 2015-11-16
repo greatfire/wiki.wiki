@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_police_hunt_france" target="bbc-mirror">巴黎恐袭后警方全国各地行动逮捕了23人</a>
+</h2>
+<p>法国官员说，在法国各地进行的突击搜捕中有23人被捕，数十件武器被收缴。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151116_vid_how_parisians_feel" target="bbc-mirror">视频：巴黎人如何表达对恐袭后的感受</a>
+</h2>
+<p>悲痛把巴黎人团结起来，但人们对巴黎空袭的感受却不尽相同。如果只用一个字来表达这一感受，你会选什么字呢？</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151116_japan_recession" target="bbc-mirror">日本经济连续两季度受中国影响显示负增长</a>
 </h2>
 <p>日本内阁府发表今年第三季度GDP国内生产总值速报，说明扣除物价变动影响因素后，实质GDP比第二季度下跌0.2%，连续两个季度负增长。</p>
@@ -26,6 +38,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151116_shanghai_us_destroyer" target="bbc-mirror">中美南海争端紧张之际美驱逐舰停靠上海</a>
 </h2>
 <p>美国海军一艘驱逐舰周一（11月16日）在上海停靠。尽管南海争端令中美两国关系紧张，中美交往仍然进行。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151116_press" target="bbc-mirror">英媒：中国经济趋稳 外资回流上升</a>
+</h2>
+<p>中国市场的资金外流趋势逆转，中国对拉美投资呈现多元，澳大利亚政府重新考虑是否把达尔文港出租给中国。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -39,7 +57,7 @@
 </h2>
 <p>即将赴英伦举办演唱会的90后香港女歌手邓紫棋对BBC中文网表示，自己的音乐理想是一辈子创作。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151116_uk_increasing_fund_striking_is" target="bbc-mirror">英三大情报机构获额外拨款打击伊斯兰国</a>
 </h2>
@@ -57,7 +75,7 @@
 </h2>
 <p>在浙江省发生山体滑坡的村庄2,000多搜救人员正在寻找幸存者，滑坡至少造成25人死亡。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151116_cr_xijinping_diplomacy" target="bbc-mirror">点评中国：习近平时代中国外交的十大特色</a>
 </h2>
@@ -87,19 +105,19 @@
 </h2>
 <p>法国总理曼纽尔·瓦尔斯说，周五伊斯兰激进分子在巴黎发动的攻击是从叙利亚境内策划和组织的。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_paris_attack_from_syria" target="bbc-mirror">巴黎恐怖袭击“是从叙利亚境内策划的”</a>
 </h2>
 <p>法国总理曼纽尔·瓦尔斯说，周五伊斯兰激进分子在巴黎发动的攻击是从叙利亚境内策划和组织的。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151116_fooc_jp_olympics" target="bbc-mirror">记者来鸿：日本打响奥运发令枪</a>
 </h2>
 <p>能拿下橄榄球世界杯、奥运会两大赛事主办权，靠的应该不仅仅是好运。现在，日本开始在体育红利追逐赛中加速……</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151116_g20_china_wang_yi" target="bbc-mirror">中国外长在G20呼吁组织“反恐统一战线”</a>
 </h2>
@@ -118,24 +136,6 @@
 <p>BBC中文网记者子川在俄罗斯喀山和莫斯科了解中俄文化交流情况。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_g20_russia_us_syria" target="bbc-mirror">G20峰会：俄罗斯对叙利亚空袭受到指责</a>
-</h2>
-<p>欧洲理事会主席图斯克表示，俄罗斯在叙利亚的军事行动造成越来越多的难民。他认为俄罗斯应将军事行动的焦点放在伊斯兰国（IS）而非打击“温和的叙利亚反对势力”</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151116_tgv_crash_chidren_on_train" target="bbc-mirror">法国高铁出轨追踪 车上载有数名儿童</a>
-</h2>
-<p>法国国营铁路公司首席执行官纪尧姆•佩皮称，车上载有儿童不是测试的内容。该公司表示，可能有铁路工作人员的子女当时在车上。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_france_airstrikes" target="bbc-mirror">法国对叙利亚的IS目标发动空袭</a>
-</h2>
-<p>法国在周日晚（11月15日）对叙利亚境内的伊斯兰国（IS）目标进行了攻击。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
