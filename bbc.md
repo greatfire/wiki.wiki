@@ -105,7 +105,7 @@
 </h2>
 <p>东京汇市开盘后欧元出现暴跌。投资者或许会寻求更传统的安全选择，比如黄金、美元和日元。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151116_russia_china_culture_exchanges" target="bbc-mirror">走进俄国：中俄文化交流—官方与民间并进</a>
 </h2>
