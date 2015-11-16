@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151116_tgv_crash_chidren_on_train" target="bbc-mirror">法国高铁出轨追踪 车上载有数名儿童</a>
+</h2>
+<p>法国国营铁路公司首席执行官纪尧姆•佩皮称，车上载有儿童不是测试的内容。该公司表示，可能有铁路工作人员的子女当时在车上。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_france_airstrikes" target="bbc-mirror">法国对叙利亚的IS目标发动空袭</a>
 </h2>
 <p>法国在周日晚（11月15日）对叙利亚境内的伊斯兰国（IS）目标进行了攻击。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>法国警方签发通缉令，配有巴黎恐怖袭击案在逃嫌疑人照片：26岁、出生于比利时的萨拉赫（Abdeslam Salah）。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151115_britain_security" target="bbc-mirror">“巴黎袭击后英国特种部队受派帮助警方”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151115_uk_cobra_meeting" target="bbc-mirror">巴黎袭击：英国召开内阁紧急应变会议</a>
 </h2>
 <p>目前，英国将恐怖袭击危险程度定为“严峻”，不过首相卡梅伦表示，将重新评估目前的恐怖袭击危险性。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_paris_attack_french_gunman" target="bbc-mirror">巴黎袭击者之一已确定为法国当地人</a>
-</h2>
-<p>法国调查人员已经确定，参与周五晚巴黎暴力袭击的其中一人是29岁的法国公民伊斯梅尔·奥马尔·穆斯塔费。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
