@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_g20_russia_us_syria" target="bbc-mirror">G20峰会：俄罗斯对叙利亚空袭受到指责</a>
+</h2>
+<p>欧洲理事会主席图斯克表示，俄罗斯在叙利亚的军事行动造成越来越多的难民。他认为俄罗斯应将军事行动的焦点放在伊斯兰国（IS）而非打击“温和的叙利亚反对势力”</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151116_tgv_crash_chidren_on_train" target="bbc-mirror">法国高铁出轨追踪 车上载有数名儿童</a>
 </h2>
 <p>法国国营铁路公司首席执行官纪尧姆•佩皮称，车上载有儿童不是测试的内容。该公司表示，可能有铁路工作人员的子女当时在车上。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151115_pelosi_china_tibet_statement" target="bbc-mirror">美国会资深议员访西藏 强调宗教言论自由</a>
 </h2>
 <p>美国国会众议院民主党领袖佩洛西发表声明，重申“尊重西藏宗教和言论自由势在必行”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151115_uk_cobra_meeting" target="bbc-mirror">巴黎袭击：英国召开内阁紧急应变会议</a>
-</h2>
-<p>目前，英国将恐怖袭击危险程度定为“严峻”，不过首相卡梅伦表示，将重新评估目前的恐怖袭击危险性。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
