@@ -51,13 +51,13 @@
 </h2>
 <p>英国内政大臣特里莎·梅告诉BBC称，已经做出了相应安排，在必要的时候为警方提供军事帮助。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151115_britain_security" target="bbc-mirror">“巴黎恐袭后英国特种部队受派帮助警方”</a>
 </h2>
 <p>英国内政大臣特里莎·梅告诉BBC称，已经做出了相应安排，在必要的时候为警方提供军事帮助。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_paris_belgium_arrest" target="bbc-mirror">法国警方查明袭击案另外两名攻击者身份</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>土耳其政府撤消向中国采购"红旗9"远程防空导弹的合约，转而自行研制远程防空系统，土耳其总理府表示，总理达武特奥卢这个星期将会签字。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_eu_refugees_juncker" target="bbc-mirror">巴黎枪击案：欧盟高层称难民政策不变</a>
 </h2>
