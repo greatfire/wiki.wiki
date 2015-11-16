@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_paris_latest" target="bbc-mirror">巴黎市民生活大致恢复正常</a>
+</h2>
+<p>BBC中文网在巴黎特约记者报道，法国人带着沉痛心情哀悼上周五巴黎恐怖攻击受害者，今天周一( 16日) 首都居民的生活大致恢复正常。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_police_hunt_france" target="bbc-mirror">巴黎恐袭后警方全国各地行动逮捕了23人</a>
 </h2>
 <p>法国官员说，在法国各地进行的突击搜捕中有23人被捕，数十件武器被收缴。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>悲痛把巴黎人团结起来，但人们对巴黎空袭的感受却不尽相同。如果只用一个字来表达这一感受，你会选什么字呢？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151116_japan_recession" target="bbc-mirror">日本经济连续两季度受中国影响显示负增长</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151116_asia_market_reax_after_paris_attacks" target="bbc-mirror">亚洲股市普遍低开 巴黎袭击影响尚不明显</a>
 </h2>
 <p>东京汇市开盘后欧元出现暴跌。投资者或许会寻求更传统的安全选择，比如黄金、美元和日元。</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151116_russia_china_culture_exchanges" target="bbc-mirror">走进俄国：中俄文化交流—官方与民间并进</a>
-</h2>
-<p>BBC中文网记者子川在俄罗斯喀山和莫斯科了解中俄文化交流情况。</p>
 <p>
 	<small> ============== 8小时前</small>
 </p>

@@ -100,7 +100,7 @@
 那不过是为数不多的几个人以及他们的政治利益在鼓噪，一些政党的政策应对此负责。我想，它不能代表真正的印度。刚刚结束的比哈尔邦选举告诉人们，印度教的大多数仍然相信和谐。</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6dc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蔡英文脸书再被灌水  交锋骂战继续上演</a>
 </h2>
@@ -128,7 +128,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6dW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时怎么就成了“贼窝”？</a>
 </h2>
@@ -362,7 +362,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6Tr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“真正的问题在于圣战，而非难民”</a>
 </h2>
@@ -464,7 +464,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6Qk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国称恐袭在叙策划 巴黎只是前奏？</a>
 </h2>
