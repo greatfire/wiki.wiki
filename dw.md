@@ -232,7 +232,7 @@ G20峰会就国际范围反恐合作中的一系列具体措施达成了一致�
 那不过是为数不多的几个人以及他们的政治利益在鼓噪，一些政党的政策应对此负责。我想，它不能代表真正的印度。刚刚结束的比哈尔邦选举告诉人们，印度教的大多数仍然相信和谐。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6dc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蔡英文脸书再被灌水  交锋骂战继续上演</a>
 </h2>
@@ -645,7 +645,7 @@ rechts
 另据法国《费加罗报》消息，11月15日至17日被法国定位全国哀悼日。16日中午12点，法国也将举行全国默哀1分钟。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6MM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲跨国追捕嫌犯 法国对叙"IS"发动空袭</a>
 </h2>
