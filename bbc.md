@@ -63,13 +63,13 @@
 </h2>
 <p>英国内政大臣特里莎·梅告诉BBC称，已经做出了相应安排，在必要的时候为警方提供军事帮助。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151115_britain_security" target="bbc-mirror">“巴黎恐袭后英国特种部队受派帮助警方”</a>
 </h2>
 <p>英国内政大臣特里莎·梅告诉BBC称，已经做出了相应安排，在必要的时候为警方提供军事帮助。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_paris_belgium_arrest" target="bbc-mirror">法国警方查明袭击案另外两名攻击者身份</a>
 </h2>
