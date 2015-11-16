@@ -73,6 +73,62 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1H6MM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲跨国追捕嫌犯 法国对叙IS发动空袭</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在巴黎恐袭发生48小时后，至少一名嫌犯在逃。法国与比利时警方已对26岁的萨拉赫（Abdeslam Salah）发出国际通缉令。</p>
+<p>
+法国《世界报》（Le Monde）在其官网报道称，周六（11月14日），萨拉赫驾车在法国北部坎布莱镇（Cambrai ）附近曾接受过边境警员的身份检查后被放行。</p>
+<p>
+而萨拉赫所在的汽车中还有两人。萨拉赫接受检查时，正是法国当局公布巴塔克兰剧场（Bataclan）遭恐袭后不久。萨拉赫租用的这辆汽车正是参与袭击的恐怖分子所使用的汽车。仅这一处袭击就造成至少90人死亡。</p>
+<p>
+人们担心，可能仍有一组恐怖分子或他们的支持者藏匿法国。德国联邦内政部长德迈齐埃（Thomas de Maizière）周日（11月13日）晚间对德国电视二台也表示，"最令人担忧的是，可能仍有一组袭击者的同伙在法国逃窜。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18852362/18852020" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18852020_401,00.jpg" alt="Frankreich Paris Terroranschläge Fahndungsfoto Abdeslam Salah" title="恐怖袭击嫌犯国际通缉令"></a>
+<p>恐怖袭击嫌犯国际通缉令</p>
+</div> <p>
+<b>体育场的血腥屠杀计划</b></p>
+<p>
+与此同时，法国检查官表示，在巴黎连环恐袭中，已确定是由三个攻击小组发动的袭击。其中一起袭击发生在法国队与德国队在法兰西体育场进行的比赛期间。恐怖分子本想在电视直播和体育场内约80000名观众面前上演"血腥屠杀"。</p>
+<p>
+<b>遇难者中发现1名德国人</b></p>
+<p>
+截至目前，周五发生的恐袭系列事件中至少129人丧生，超过350人受伤，其中部分为重伤。死者中至少1人为德国公民。这名28岁的遇难者长期以来生活在巴黎。尚不清楚的是，遇难者中是否还有其他德国公民。</p>
+<p>
+法国警方证实，周五，至少7名袭击者被打死，其中3人身份已被确认。一名对巴塔克兰剧场攻击的恐怖分子持有法国护照。另外两名被击毙的袭击者来自布鲁塞尔，都是法国公民。</p>
+<p>
+另外，周日（15日），比利时警方抓获了7名与巴黎恐袭案有关的嫌疑人。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18852362/18744396" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18744396_401,00.jpg" alt="Frankreich Kampfjet Kampfflugzeug Rafale" title="法国迄今对叙最大空袭行动"></a>
+<p>法国迄今对叙最大空袭行动</p>
+</div> <p>
+<b>法国对"伊斯兰国"据点发动空袭</b></p>
+<p>
+巴黎恐袭发生两天后，周日当晚，法国对叙利亚境内"伊斯兰国（IS）"的两个重要据点发动空袭。</p>
+<p>
+法国国防部表示，法国战斗机向拉卡投掷了20颗炸弹。目标包括一个指挥中心、弹药库和训练营。</p>
+<p>
+国防部称，"两个空袭目标均被摧毁。"</p>
+<p>
+这是法国自2014年9月来，在叙利亚境内打击"伊斯兰国"行动中进行的最大一次打击。</p>
+<p>
+法国总统奥朗德誓言，将对"伊斯兰国"的袭击实施"无情的打击"。</p>
+
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H6Ci?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其出尔反尔 再次取消从中国订购导弹合同</a>
 </h2>
 <p>
@@ -818,73 +874,6 @@ rechts
 周五晚间的比赛并未受到袭击事件的影响，最后以法国队2：0战胜德国队。</p>
 <p>
 比赛结束后，球场广播员以“场外事件”为由，提示球迷避开一些特定出口，但并未进一步解释缘由。人群起初出现暂时慌乱情绪，但此后人们互相搀扶离开，并通过手机了解最新事态发展。也有部分球迷出于担心，而不愿离开球场。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H5ha?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“同巴黎一起哭泣”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"在此法国人民悲伤的时刻，我谨代表中国政府和人民，并以我个人的名义，对这一野蛮行径予以最强烈的谴责，向不幸遇难者表示深切的哀悼，向伤员和遇难者家属表示诚挚的慰问"，中国党和国家一把手习近平在致法国总统奥朗德的慰问电中这样说。</p>
-<p>
-据中国官媒报道，习近平称，中国愿同法国及国际社会一道，加强安全领域合作，共同打击恐怖主义，维护各国人民生命安全。</p>
-<p>
-<b>"对全人类的袭击"</b></p>
-<p>
-在周五（11月13日）的袭击事件发生后，美国总统奥巴马第一时间做出反应，称其是"试图恐吓民众、令人发指的行径"，同时表示将给予法国一切所需要的帮助。奥巴马还称，这是"对全人类的袭击"。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18849834/18849683" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18849683_404,00.jpg" alt="Angela Merkel zu den Terroranschlägen in Frankreich " title="默克尔对法国说：“德国能感受到你们的痛苦和悲恸。”"></a>
-<p>默克尔对法国说：“德国能感受到你们的痛苦和悲恸。”</p>
-</div> <p>
-英国首相卡梅伦、土耳其总理达武特奥卢和德国总理默克尔也使用了类似的字眼，表达对法国的支持。</p>
-<p>
-默克尔在当地时间周六早晨向法国表示团结："德国能感受到你们的痛苦和悲恸。我们与你们一同哭泣。"</p>
-<p>
-与奥巴马一样，默克尔同样许诺将给予全力支持，她将在周六与德国各部长会晤，对局势进行商议。与此同时，这位德国女总理谴责这场已经造成120多人死亡的袭击事件是对自由的攻击。</p>
-<p>
-<b>"</b><b>Cette fois, c'est la guerre</b><b>"(这一次，是战争）</b></p>
-<p>
-罗马天主教廷也在周六声明中谴责袭击是"令人发指的恐怖主义暴力"，并称要对这类"谋杀式的仇恨"做出坚决回应。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18849834/18849783" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18849783_401,00.jpg" alt="Nach Attentaten von Paris Presse" title="《巴黎人报》头版大标题写道：Cette fois, c'est la guerre(这一次，是战争）"></a>
-<p>《巴黎人报》头版大标题写道："Cette fois, c'est la guerre"(这一次，是战争）</p>
-</div> <p>
-俄罗斯总统普京和伊朗总统鲁哈尼也谴责袭击是"没有人性的罪行"。普京同时表示，做好了协助调查的准备。</p>
-<p>
-欧委会主席容克则表达了对法国民众的信心，称相信法国民众能够再次战胜浩劫。</p>
-<p>
-11月14日清晨，刚出版的《巴黎人报》头版大标题"Cette fois, c'est la guerre"(这一次，是战争）。</p>
-<p>
-<b>"我们不会向恐惧让步"</b></p>
-<p>
-对于巴黎民众而言，则是不安情绪中掺杂着恐惧、愤怒和反抗。查尔斯是
-<a href="http://dw.com/zh/%E5%A5%A5%E6%9C%97%E5%BE%B7%E6%8C%87%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E5%AF%B9%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E8%B4%9F%E8%B4%A3/a-18849198">周五晚发生人质劫持事件、造成百余人丧生的巴塔克兰音乐厅</a>
-的一名观众。他对法新社说："生活还将继续，我们不会向恐惧让步。让他们（恐怖分子们）去见鬼吧！"</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18849834/18849677" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18849677_404,00.jpg" alt="Frankreich Terror in Paris " title="恐怖袭击后的巴黎"></a>
-<p>恐怖袭击后的巴黎</p>
-</div> <p>
-在推特上，网民发起了"PrayForParis"（"为巴黎祈祷"）的标签，向法国民众展示团结。</p>
-<p>
-据音乐厅现场目击者称，袭击者在开枪时高呼"真主至上"（Allahu akbar）的口号，并称这是对法国在叙利亚军事行动的报复。</p>
-<p>
-在中国社交媒体和脸书（Facebook）上，一些网友直接将矛头指向伊斯兰教，甚至德、法等国的难民政策。另一些网友则强调，恐怖主义不分肤色、信仰、种族，"是对人性的仇恨"。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
