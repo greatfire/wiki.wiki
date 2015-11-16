@@ -47,7 +47,7 @@
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6kL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“只有傻子才会相信北京”</a>
 </h2>
@@ -327,7 +327,7 @@ rechts
 恐怖问题专家迪法拉欧则认为，巴黎袭击案发生之后，比利时政府更应该加倍努力促使穆斯林真正融入当地社会，这才是消除滋生极端伊斯兰势力土壤的前提。他指出，如果有必要的话，外国应该就此向比利时施压，"要是比利时今后依旧这么无所作为的话，光法国就绝对不会答应。"</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6b1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔或携内阁集体观战"德荷比赛"</a>
 </h2>
