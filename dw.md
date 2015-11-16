@@ -55,7 +55,7 @@
 <em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">[摘编自其他媒体的内容，不代表德国之声的立场或观点]</em></p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6jc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">可乐瓶100岁了！</a>
 </h2>
@@ -83,7 +83,7 @@
 如今，这一现代文化象征被收纳入了纽约现代艺术博物馆。达利(Salvador Dali)、安迪·沃荷(Andy Warhol)等艺术家也纷纷让可乐瓶进入了他们的作品中。其中，安迪·沃荷1962年创作的系列作品《可乐瓶》最为人所知。2013年11月，其中一幅作品在伦敦卖出了4270万美元的天价。而在音乐史、电影史中，可乐瓶也占有一席之地。梦露(Marilyn Monroe)、嘉宝(Greta Garbo)、"猫王"普莱斯利(Elvis Presley)都曾经"亲吻"过可乐瓶。</p>
 </p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6dz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">达赖喇嘛：21世纪的问题必须通过对话来解决</a>
 </h2>
