@@ -39,7 +39,7 @@
 </h2>
 <p>金融街控股是北京西城区最大的国有商业地产公司。被调查者之一王功伟是金融街投资集团与金融街的创始人，曾任金融街控股董事长。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_un_ban_ki_moon_visit" target="bbc-mirror">韩联社：联合国秘书长潘基文将访问朝鲜</a>
 </h2>

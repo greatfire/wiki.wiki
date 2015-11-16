@@ -17,6 +17,52 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H6Tr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“真正的问题在于圣战，而非难民”</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)德国福音教会(EKD)主席贝特福德-施特罗姆(Heinrich Bedford-Strohm)对媒体表示，这次袭击不应该被利用为迫使难民政策转变的工具；在有关袭击以及难民的讨论中，"人"始终应该占据核心位置。他强调，巴黎袭击并没有"改变一切"。</p>
+<p>
+福音教会主席的这番表态和巴伐利亚州财政部长索德尔（Markus Söder）针锋相对。这位保守派阵营的基社盟人士此前说，巴黎袭击"改变了一切"，并要求彻底终结"完全敞开大门之政策"。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18852827/18759623" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18759623_404,00.jpg" alt="Markus Söder " title="索德尔：立刻终结完全敞开大门之政策"></a>
+<p>索德尔：立刻终结完全敞开大门之政策</p>
+</div> <p>
+科隆天主教区红衣主教沃尔基(Rainer Maria Woelki)呼吁大家保持清醒。他在科隆地方报纸《快报》上撰文指出，世界并非是按照宗教或者文化而划分界线的，真正的区别在于"自由或者不自由"；红衣主教呼吁，巴黎遭袭后，大家不应作出"没有头脑、没有尊严"的反应。德国各州内政部长联席会议主席列文茨(Roger Lewentz)也指出，不应在匆忙间作出过快的反应。</p>
+<p>
+德国绿党议员布兰特纳(Franziska Brantner)则认为，公众应将讨论的重点放在来自欧洲本土的极端圣战主义者，而非难民。柏林科学与政治基金会的恐怖问题专家迪法拉欧（Asiem El Difraoui）也持同样的观点。他说，警方缺少针对性的培训，公众总体上对这些人极端思想的形成知之甚少。迪法拉欧在接受《法兰克福汇报》采访时指出，这些极端思想通常和真正的伊斯兰教义没有什么关联，而是"很快让人成为圣战主义者 "。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18852827/17936873" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17936873_404,00.jpg" alt="Amtseinführung Kölner Erzbischof Kardinal Rainer Maria Woelki" title="科隆红衣主教：世界并非是按照宗教或者文化而划分界线的，真正的区别在于自由或者不自由"></a>
+<p>科隆红衣主教：世界并非是按照宗教或者文化而划分界线的，真正的区别在于"自由或者不自由"</p>
+</div> <p>
+周一早晨的德国电视一台晨间节目中，作客的宗教极端思潮研究专家诺伊曼(Peter Neumann)指出，"伊斯兰国"想让外界承认它才代表了真正的伊斯兰教，"但实际上它根本不是"。诺伊曼指出，"伊斯兰国"认为自己处于战争状态，因此(欧洲国家的)操之过急的反应或者强硬的宣战言辞会正中极端分子的下怀。</p>
+<p>
+一天前，德国总统高克发表讲话时，使用了"战争"一词。他说，"我们生活在这样一个时代，在这个时代下我们为成为一种新形式战争牺牲品的人们惋惜。"</p>
+<p>
+同样作客德国电视一台晨间节目的德国司法部长马斯(Heiko Maas)则强调，通过常规手段无法赢得这场战争。同时他也认为，不应当草率地将恐怖袭击与难民问题联系起来；在自杀式袭击者身边
+<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E8%A2%AD%E5%87%BB%E6%A1%88-%E4%B8%80%E6%81%90%E6%80%96%E5%88%86%E5%AD%90%E6%8C%81%E6%9C%89%E5%8F%99%E5%88%A9%E4%BA%9A%E6%8A%A4%E7%85%A7/a-18849198">发现的叙利亚护照</a>
+也有可能是"伊斯兰国"故意放置的。马斯说，目前"还没有任何确切证据"指出恐怖主义与难民之间存在关联。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18852827/18462703" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18462703_404,00.jpg" alt="Aiman Mazyek" title="德国穆斯林中央理事会主席：难民不是带来恐怖主义的人，而是试图逃离恐怖主义的人"></a>
+<p>德国穆斯林中央理事会主席：难民不是带来恐怖主义的人，而是试图逃离恐怖主义的人</p>
+</div> <p>
+德国穆斯林中央理事会主席马兹耶克(Aiman Mazyek)也持相似的观点。他认为，不应当把恐怖袭击与难民涌入混为一谈。马兹耶克指出，许多难民正是因为想要逃离恐怖分子，才希望来"和平、安全、法治、民主的德国"生活。他强调，"难民不是带来恐怖主义的人，而是试图逃离恐怖主义的人。"</p>
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H6Sn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">省时省钱 在法兰克福用人民币做生意</a>
 </h2>
 <p>
@@ -176,7 +222,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6MM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲跨国追捕嫌犯 法国对叙IS发动空袭</a>
 </h2>
@@ -232,7 +278,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6Ci?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其出尔反尔 再次取消从中国订购导弹合同</a>
 </h2>
@@ -804,51 +850,6 @@ rechts
 能够在和平解决叙利亚冲突问题上取得进展。</p>
 <p>
 李京慧/乐然 (路透社、德新社、法新社、美联社)</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H5j3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯遭国际田联严厉制裁全面禁赛</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）俄罗斯田径运动员面临着无缘参加2016里约热内卢奥运会的威胁。周五晚上，国际田联举行有24个成员国代表参加的电话会议，做出了取消俄罗斯田协的会员资格，并对其运动员
-<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E7%94%B0%E5%BE%84%E8%BF%90%E5%8A%A8%E5%91%98%E9%9D%A2%E4%B8%B4%E5%85%A8%E7%90%83%E7%A6%81%E8%B5%9B%E5%8F%AF%E8%83%BD/a-18837544">全面禁赛</a>
-的临时决定。</p>
-<p>
-根据这份禁赛决议，俄罗斯田径运动员及所有相关人员被禁止参加包括世界田径系列赛和2016年里约热内卢奥运会在内的全部比赛，直至禁令终止。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18849925/18849168" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18849168_404,00.jpg" alt="Weltverband IAAF-Präsident Sebastian Coe" title="国际田联主席塞巴斯蒂安·科"></a>
-<p>国际田联主席塞巴斯蒂安·科</p>
-</div> <p>
-<b>所能作出的最严厉的制裁</b></p>
-<p>
-据称，由于俄罗斯代表无权投票，国际田联的这一决定以22：1的票数获得通过，其中1票弃权。国际田联主席塞巴斯蒂安·科（Sebastian Coe）说："这是一记耻辱的警钟。我们一致认为，任何层面的欺骗行为都不应被姑息。"他还表示，这是我们此时对俄罗斯田协所能作出的最严厉的制裁和惩罚。</p>
-<p>
-本周一，（11月9日）世界反
-<a href="http://dw.com/zh/%E6%99%AE%E4%BA%AC%E4%B8%8B%E4%BB%A4%E8%B0%83%E6%9F%A5%E5%85%B4%E5%A5%8B%E5%89%82%E6%8C%87%E6%8E%A7-%E4%BF%84%E9%80%89%E6%89%8B%E5%89%8D%E9%80%94%E9%9A%BE%E5%8D%9C/a-18845412">兴奋剂</a>
-组织的一个委员会公布了一份长达300多页的报告，抨击俄罗斯田协贪污腐败，系统性使用兴奋剂，并建议国际田联取消俄罗斯田协的会员资格，对俄罗斯5名田径运动员、4名教练和一名运动医学医务人员
-<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E7%94%B0%E8%81%94%E6%96%B0%E4%B8%BB%E5%B8%AD%E5%B8%8C%E6%9C%9B%E6%9C%8D%E8%8D%AF-%E8%BF%90%E5%8A%A8%E5%91%98%E7%BB%88%E8%BA%AB%E7%A6%81%E8%B5%9B/a-18667127">终身禁赛</a>
-、禁教和禁止从医。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18849925/18849167" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18849167_404,00.jpg" alt="Weltverband IAAF Leichtathletik Doping Skandal Russland" title="俄罗斯暂时被禁止参加所有国际田径比赛"></a>
-<p>俄罗斯暂时被禁止参加所有国际田径比赛</p>
-</div>
-<p>俄罗斯世界级撑杆跳名将伊辛巴耶娃（Jelena Issinbajewa）说："对于俄罗斯国家队来说，目前的情况令人悲哀。但是我相信，不会对所有运动员一刀切。"她说："禁止无辜和没有服用兴奋剂的运动员参加国际比赛或者禁止参加2016年里约热内卢奥运会是不公正的。"</p>
-<p>
-<strong>"无辜运动员必须受到保护"</strong></p>
-<p>
-在国际田联对俄罗斯田协做出制裁决定之前，俄罗斯体育部长维塔利·穆特科（Vitaly Mutko）就已承诺将采取更为有效的反兴奋剂步骤。他表示："我们准备公开并自愿额外采取措施。必要的话我们将改变系统。"但是他认为对俄罗斯田协的有些指责是"荒谬的。"他警告国际田联不要对俄罗斯运动员进行"集体惩罚"。他说："无辜运动员必须受到保护。"</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
