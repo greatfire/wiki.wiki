@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151116_tw_election_candidate" target="bbc-mirror">台湾大选：民进党蔡英文公布副手人选</a>
+</h2>
+<p>台湾民进党主席、该党总统候选人蔡英文宣布由公共卫生出身的陈建仁为其竞选搭档，作为副总统人选。</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151116_china_beijing_financial_street_official_investigated" target="bbc-mirror">北京金融街控股两名董事接受官方调查</a>
 </h2>
 <p>金融街控股是北京西城区最大的国有商业地产公司。被调查者之一王功伟是金融街投资集团与金融街的创始人，曾任金融街控股董事长。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>欧洲理事会主席图斯克表示，俄罗斯在叙利亚的军事行动造成越来越多的难民。他认为俄罗斯应将军事行动的焦点放在伊斯兰国（IS）而非打击“温和的叙利亚反对势力”</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151116_tgv_crash_chidren_on_train" target="bbc-mirror">法国高铁出轨追踪 车上载有数名儿童</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>巴黎袭击惨案之后，全球股市周一(16日)开盘预计也将经历动荡。业界人士预测，与法国与旅游业有关的个股将受冲击。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_attack_policy_influence" target="bbc-mirror">分析：巴黎袭击案对欧洲移民政策的影响</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_paris_belgium_arrest" target="bbc-mirror">比利时抓获七名与巴黎恐袭有关的嫌疑人</a>
 </h2>
 <p>比利时说，已经抓获七名与巴黎恐怖袭击案有关的嫌疑人。检控方还说，恐袭中被击毙的两名攻击者是法国公民，住在布鲁塞尔。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_turkey_china_missile" target="bbc-mirror">土耳其撤消向中国采购远程防空导弹合约</a>
-</h2>
-<p>土耳其政府撤消向中国采购"红旗9"远程防空导弹的合约，转而自行研制远程防空系统，土耳其总理府表示，总理达武特奥卢这个星期将会签字。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
