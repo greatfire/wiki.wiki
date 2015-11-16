@@ -21,7 +21,13 @@
 </h2>
 <p>台湾民进党主席、该党总统候选人蔡英文宣布由公共卫生出身的陈建仁为其竞选搭档，作为副总统人选。</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151116_china_land_slide" target="bbc-mirror">浙江山体滑坡25人遇难 搜救仍在进行</a>
+</h2>
+<p>在浙江省发生山体滑坡的村庄2,000多搜救人员正在寻找幸存者，滑坡至少造成25人死亡。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151116_china_beijing_financial_street_official_investigated" target="bbc-mirror">北京金融街控股两名董事接受官方调查</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>法国在周日晚（11月15日）对叙利亚境内的伊斯兰国（IS）目标进行了攻击。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151115_paris_attack_market" target="bbc-mirror">巴黎袭击案 全球股市预计开盘动荡</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_paris_belgium_arrest" target="bbc-mirror">法国警方查明恐袭案另外两名攻击者身份</a>
 </h2>
 <p>法国警方查明了在巴黎恐怖袭击事件中另外两名攻击者的身份，他们二人都是法国公民，住在布鲁塞尔。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_paris_belgium_arrest" target="bbc-mirror">比利时抓获七名与巴黎恐袭有关的嫌疑人</a>
-</h2>
-<p>比利时说，已经抓获七名与巴黎恐怖袭击案有关的嫌疑人。检控方还说，恐袭中被击毙的两名攻击者是法国公民，住在布鲁塞尔。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
