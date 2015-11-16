@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151116_sports_hongkong_china_world_cup" target="bbc-mirror">中港世足大战在即 逾千警力安保戒备</a>
+</h2>
+<p>香港队将在周二进行的世界杯预选赛上迎战国足，香港当局正为这场比赛布置严格的安保措施。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_paris_attack_mastermind" target="bbc-mirror">巴黎枪击案：一比利时极端分子或是主谋</a>
 </h2>
 <p>在对巴黎暴力袭击极端分子的大规模搜捕行动中，法国警方认为，袭击的幕后主谋可能是比利时籍极端分子阿巴伍德。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>悲痛把巴黎人团结起来，但人们对巴黎空袭的感受却不尽相同。如果只用一个字来表达这一感受，你会选什么字呢？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151116_japan_recession" target="bbc-mirror">日本经济连续两季度受中国影响显示负增长</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151116_china_beijing_financial_street_official_investigated" target="bbc-mirror">北京金融街控股两名董事接受官方调查</a>
 </h2>
 <p>金融街控股是北京西城区最大的国有商业地产公司。被调查者之一王功伟是金融街投资集团与金融街的创始人，曾任金融街控股董事长。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_un_ban_ki_moon_visit" target="bbc-mirror">韩联社：联合国秘书长潘基文将访问朝鲜</a>
-</h2>
-<p>韩国联合通讯社星期一（11月16日）报道，联合国秘书长潘基文将在本周访问朝鲜。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
