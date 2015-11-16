@@ -45,7 +45,7 @@
 </h2>
 <p>英国政府宣布，将向英国3大情报机构增拨15%的经费，以应对来自伊斯兰国等极端穆斯林组织的威胁。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151116_tw_election_candidate" target="bbc-mirror">台湾大选：民进党蔡英文公布副手人选</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>法国国营铁路公司首席执行官纪尧姆•佩皮称，车上载有儿童不是测试的内容。该公司表示，可能有铁路工作人员的子女当时在车上。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_france_airstrikes" target="bbc-mirror">法国对叙利亚的IS目标发动空袭</a>
 </h2>
