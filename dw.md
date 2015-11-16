@@ -17,6 +17,81 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H6Wo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">戒严气氛中，联合国教科文组织迎来70岁生日</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）1945年11月，整个世界还未能从刚刚结束的战争中得到恢复。当时英国教育大臣维德金森（ Ellen Witkinson）召集了37个国家的代表在伦敦聚会，商讨怎样以文化作为长久维护和平的有效手段。在她看来，一切战争都是在人类的头脑中首先酝酿诞生的，那么，和平也应该深深地植根于人类的大脑中。当年11月16日，出席伦敦会议的人们签署了联合国教科文组织宪章。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E5%86%8D%E6%AF%81%E7%8F%8D%E8%B4%B5%E5%8F%A4%E8%BF%B9/a-18693995" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“伊斯兰国”再毁珍贵古迹</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>恐怖组织“伊斯兰国”继续大肆破坏叙利亚古城帕尔米拉。继两座古庙被毁后，“伊斯兰国”又炸毁了至少两座塔墓。 (04.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%81%94%E5%90%88%E5%9B%BD%E8%AF%81%E5%AE%9E%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E6%AF%81%E5%9D%8F%E5%8D%83%E5%B9%B4%E7%A5%9E%E5%BA%99/a-18684236" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">联合国证实“伊斯兰国”毁坏千年神庙</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>“伊斯兰国”继续在叙利亚绿洲城市巴尔米拉古城大肆破坏，古城最著名的建筑巴尔夏明神庙遭到无法弥补的损毁。联合国教科文组织痛斥该行径是战争罪行。 (01.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%96%E7%95%8C%E9%81%97%E4%BA%A7%E5%A7%94%E5%91%98%E4%BC%9A%E6%8B%89%E5%93%8D%E7%BA%A2%E8%89%B2%E8%AD%A6%E6%8A%A5/a-18557461" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">世界遗产委员会拉响红色警报</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>正在波恩召开会议的世界遗产委员会对恐怖组织“伊斯兰国”肆意破坏文化古迹的行径予以回应。该组织将伊拉克哈特拉古城列入了濒危遗产红色名录。 (02.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%80%8E%E6%A0%B7%E6%89%8D%E8%83%BD%E6%88%90%E4%B8%BA%E4%B8%96%E7%95%8C%E6%96%87%E5%8C%96%E9%81%97%E4%BA%A7/a-18544810" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">怎样才能成为世界文化遗产？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>目前全球共有1007处地址被列入世界文化遗产名单。其中有纪念碑、历史古迹，但是也有瀑布、或者山中洞穴。然而，怎样才能被列入久负盛名的世界文化遗产名单呢？ (28.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+这个文件的总纲中写道："建立在政府间政治与经济协定基础上的和平，无法取代世界各民族一致、长久与真诚的支持。要让和平不遭受失败，必须把它植根于人类的精神与道德之中。"</p>
+<p>
+联合国教科文组织在战争结束前的构想阶段，首先被设计成一个对话平台，参与国进行双边协商并签订协定。随着联合国框架的雏形逐渐得到广泛接受，教科文组织的设计者们认为，在联合国框架下该组织展开全球性活动的机会才能够得以保障，于是，教科文组织在成立之初便是联合国的一个下属机构。</p>
+<p>
+开始时，该机构是以美国为首的西方阵营的代言人。随着时代的变迁，尤其在上世纪60年代之后，联合国教科文组织参与国当中，东西方以及南北方之间的比例发生了变化，因此领导结构也随之发生变化。德意志电台举例报道，1974年，教科文组织秘书长首次由一名非洲人担任。这个创先河之举招致了即便被看作是自由派媒体的《华盛顿邮报》的激烈抨击："联合国教科文组织被第三世界的共产主义者集体劫持。他们对消除文盲的计划并不感兴趣，他们更热衷的是搞意识形态的大辩论，更垂涎豪华的生活方式。"</p>
+<p>
+<strong>美国停交会费</strong></p>
+<p>
+一直以来联合国教科文组织的全体大会奉行"一国一票"的原则。这样一个结构很难让美国主导的西方推动并贯彻他们的理念。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18853010/18126439" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18126439_404,00.jpg" alt="Kaiserkanal in China" title="大运河与2014年被列入世界文化遗产名册"></a>
+<p>大运河与2014年被列入世界文化遗产名册</p>
+</div> <p>
+2011年，该组织全体大会以三分之二多数通过了接纳巴勒斯坦为观察国成员的决议，该事件导致教科文组织的最大金主美国停止缴纳会费。美国缴纳的会费占该组织会费总额的22%。 作为成员国的以色列也配合了美国的行动停止缴纳会费。</p>
+<p>
+此后，联合国教科文组织的财政状况陷入极度窘境，尤其是世界文化遗产委员会（World Heritage Committee） 更是深受其苦。该委员会每年举行年会，期间做出接收新的文化遗产并将其列入世界文化遗产名录的决定，以及哪些已经入册的人类文化遗产受到威胁（上了红名单）或将之删除。</p>
+<p>
+1978年，世界文化遗产委员会首次颁发"世界文化遗产"的称号。截止到2014年来，全世界161个国家和地区的1007个自然景观和建筑获得这一荣誉。</p>
+<p>
+原计划在今年11月16日这一天，联合国教科文组织在巴黎举行盛大的纪念该机构成立70周年仪式，将迎来许多国家的首脑。但造成近130人死亡的恐怖袭击事件发生后，一些贵宾如伊朗总统卢哈尼已取消行程，加上法国实施戒严令，这一活动是否如期举行，截稿时还未能知晓。</p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H6WE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国：新疆地区也应是反恐重点</a>
 </h2>
 <p>
@@ -805,44 +880,6 @@ rechts
 <p>
 台湾是在美国与中国大陆两大强权夹缝中寻求生存空间。朱立伦意图藉由"马习会"稳住两岸与外交的战略优势。即使力挺"马习会"，但朱立伦也向美方提及评估中国大陆对台湾的意图，意谓两岸大交流时代也会存有戒心。这是讲给美国听，同时也是讲给台湾的中间选民听。</p>
 
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H5n0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">APEC峰会在即 菲律宾安保升级</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）奥巴马、习近平、安倍晋三--这些世界大国的一把手都计划于11月18-19日，赶赴马尼拉参加一年一度的亚太经合组织峰会。而
-<a href="http://dw.com/zh/%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E5%AF%B9%E5%B7%B4%E9%BB%8E%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E8%B4%9F%E8%B4%A3/a-18849198">本周五（11月13日）造成100多人丧生的巴黎连环袭击案</a>
-更对峰会的安全问题提出严峻的挑战。</p>
-<p>
-"目前没有发现可信的威胁，但是让我们都保持警惕、齐心协力"，总统阿基诺（Benigno Aquino）在一份声明中称，同时向法国表示慰问与团结。</p>
-<p>
-这位菲律宾总统的发言人表示，阿基诺晚些时候将与其高层安全顾问们会面，确保会议准备到位、做好应对突发事件的准备。</p>
-<p>
-菲律宾政府宣布，该国12.5万兵力和15万警力周六开始"高度戒备"。该国安保力量周六还在APEC峰会地点进行了反恐模拟演习。</p>
-<p>
-<b>"更高级别的安保"</b></p>
-<p>
-被问及巴黎袭击对APEC峰会的影响时，参与会议组织的菲律宾外交部副部长德尔罗萨里奥（Laura del Rosario）对法新社说，"更高级别的安保"。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18850170/17917532" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17917532_404,00.jpg" alt="Philippinen President Benigno Aquino " title="菲总统阿基诺表示，要保持警惕、齐心协力"></a>
-<p>菲总统阿基诺表示，要保持警惕、齐心协力</p>
-</div> <p>
-该国警方发言人表示，菲律宾当局在该国"没有发现任何具体、直接的威胁"，尽管如此，当局还是加强了重要设施的安保，特别是针对海港、机场、铁路的保护措施得到进一步提升，最大限度遏制突发事件的发生。</p>
-<p>
-会议组织方面还表示，菲律宾取消了超过一千个航班，部署了1.8万警力，并将于会议期间在马尼拉放假，确保峰会的安全、高效。</p>
-<p>
-平日拥堵的马尼拉的主要街道封路，以保障代表团道路上的快捷畅通，而警察也要求居民关窗，防止狙击手。</p>
-<p>
-在菲律宾南部距离首都马尼拉1000公里的地区，多年来一直有伊斯兰军事武装势力，而极端分子们也曾在马尼拉实施恐怖袭击。2004年，与基地组织有关联的武装组织阿布沙耶夫发动了马尼拉湾渡轮爆炸，导致100多人丧生。此外，外国游客被劫持以及南部商场、教堂爆炸事件也时有发生。</p>
 
 </p>
 <p>
