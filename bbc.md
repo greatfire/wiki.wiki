@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151116_coc_online_shopping_fakes" target="bbc-mirror">大家谈中国：网购“打非”少一些“运动式”执法</a>
+</h2>
+<p>电商已改变了民众生活，成为一种不可阻挡的消费潮流。网店商品鱼龙混杂，假冒品牌泛滥，即损害消费者权益，也扰乱良性网络交易市场秩序。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/11/151116_iv_gem_deng" target="bbc-mirror">专访香港歌手邓紫棋：音乐是唯一语言</a>
 </h2>
 <p>即将赴英伦举办演唱会的90后香港女歌手邓紫棋对BBC中文网表示，自己的音乐理想是一辈子创作。</p>
@@ -59,6 +65,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_un_ban_ki_moon_visit" target="bbc-mirror">“联合国秘书长潘基文将到访朝鲜”</a>
+</h2>
+<p>韩国联合通讯社星期一（11月16日）报道，联合国秘书长潘基文将在本周访问朝鲜。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_paris_attack_from_syria" target="bbc-mirror">巴黎恐怖袭击“是从叙利亚境内策划的&quot;</a>
 </h2>
 <p>法国总理曼纽尔·瓦尔斯说，周五伊斯兰激进分子在巴黎发动的攻击是从叙利亚境内策划和组织的。</p>
@@ -81,7 +93,7 @@
 </h2>
 <p>东京汇市开盘后欧元出现暴跌。投资者或许会寻求更传统的安全选择，比如黄金、美元和日元。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151116_russia_china_culture_exchanges" target="bbc-mirror">走进俄国：中俄文化交流—官方与民间并进</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151115_paris_attack_china_view" target="bbc-mirror">观点：遥望巴黎的“部分”中国人</a>
 </h2>
 <p>巴黎距离中国很远，但最远的不是地理的距离或人类的情感，而是在关切的遥望当中，思想被专制囚禁的“那部分人”心中如极端宗教般的笃信。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_paris_suspect_salah" target="bbc-mirror">巴黎袭击案：法国警方通缉在逃嫌疑人</a>
-</h2>
-<p>法国警方签发通缉令，配有巴黎恐怖袭击案在逃嫌疑人照片：26岁、出生于比利时的萨拉赫（Abdeslam Salah）。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151115_britain_security" target="bbc-mirror">“巴黎袭击后英国特种部队受派帮助警方”</a>
-</h2>
-<p>英国内政大臣特里莎·梅告诉BBC称，已经做出了相应安排，在必要的时候为警方提供军事帮助。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
