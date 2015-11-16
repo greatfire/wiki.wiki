@@ -90,7 +90,7 @@
 原计划在今年11月16日这一天，联合国教科文组织在巴黎举行盛大的纪念该机构成立70周年仪式，将迎来许多国家的首脑。但造成近130人死亡的恐怖袭击事件发生后，一些贵宾如伊朗总统卢哈尼已取消行程，加上法国实施戒严令，这一活动是否如期举行，截稿时还未能知晓。</p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6WE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国：新疆地区也应是反恐重点</a>
 </h2>
@@ -121,7 +121,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6Tr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“真正的问题在于圣战，而非难民”</a>
 </h2>
@@ -223,7 +223,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6Qk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国称恐袭在叙策划 巴黎只是前奏？</a>
 </h2>
