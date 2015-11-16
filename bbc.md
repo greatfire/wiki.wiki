@@ -21,7 +21,7 @@
 </h2>
 <p>法国在周日晚（11月15日）对叙利亚境内的伊斯兰国（IS）目标进行了攻击。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151115_paris_attack_market" target="bbc-mirror">巴黎袭击案 全球股市预计开盘动荡</a>
 </h2>
