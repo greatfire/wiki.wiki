@@ -99,7 +99,7 @@
 </h2>
 <p>法国国营铁路公司首席执行官纪尧姆•佩皮称，车上载有儿童不是测试的内容。该公司表示，可能有铁路工作人员的子女当时在车上。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_france_airstrikes" target="bbc-mirror">法国对叙利亚的IS目标发动空袭</a>
 </h2>
