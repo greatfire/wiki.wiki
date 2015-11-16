@@ -27,7 +27,7 @@
 </h2>
 <p>巴黎袭击惨案之后，全球股市周一(16日)开盘预计也将经历动荡。业界人士预测，与法国与旅游业有关的个股将受冲击。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_attack_policy_influence" target="bbc-mirror">分析：巴黎袭击案对欧洲移民政策的影响</a>
 </h2>
