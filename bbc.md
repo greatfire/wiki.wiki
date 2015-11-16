@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151116_japan_recession" target="bbc-mirror">日本经济连续两季度受中国影响显示负增长</a>
+</h2>
+<p>日本内阁府发表今年第三季度GDP国内生产总值速报，说明扣除物价变动影响因素后，实质GDP比第二季度下跌0.2%，连续两个季度负增长。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151116_shanghai_us_destroyer" target="bbc-mirror">中美南海争端紧张之际美驱逐舰停靠上海</a>
+</h2>
+<p>美国海军一艘驱逐舰周一（11月16日）在上海停靠。尽管南海争端令中美两国关系紧张，中美交往仍然进行。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151116_coc_online_shopping_fakes" target="bbc-mirror">大家谈中国：网购“打非”少一些“运动式”执法</a>
 </h2>
 <p>电商已改变了民众生活，成为一种不可阻挡的消费潮流。网店商品鱼龙混杂，假冒品牌泛滥，即损害消费者权益，也扰乱良性网络交易市场秩序。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>即将赴英伦举办演唱会的90后香港女歌手邓紫棋对BBC中文网表示，自己的音乐理想是一辈子创作。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151116_uk_increasing_fund_striking_is" target="bbc-mirror">英三大情报机构获额外拨款打击伊斯兰国</a>
 </h2>
@@ -45,7 +57,7 @@
 </h2>
 <p>在浙江省发生山体滑坡的村庄2,000多搜救人员正在寻找幸存者，滑坡至少造成25人死亡。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151116_cr_xijinping_diplomacy" target="bbc-mirror">点评中国：习近平时代中国外交的十大特色</a>
 </h2>
@@ -75,13 +87,13 @@
 </h2>
 <p>法国总理曼纽尔·瓦尔斯说，周五伊斯兰激进分子在巴黎发动的攻击是从叙利亚境内策划和组织的。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151116_fooc_jp_olympics" target="bbc-mirror">记者来鸿：日本打响奥运发令枪</a>
 </h2>
 <p>能拿下橄榄球世界杯、奥运会两大赛事主办权，靠的应该不仅仅是好运。现在，日本开始在体育红利追逐赛中加速……</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151116_g20_china_wang_yi" target="bbc-mirror">中国外长在G20呼吁组织“反恐统一战线”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151115_paris_attack_market" target="bbc-mirror">巴黎袭击案 全球股市预计开盘动荡</a>
 </h2>
 <p>巴黎袭击惨案之后，全球股市周一(16日)开盘预计也将经历动荡。业界人士预测，与法国与旅游业有关的个股将受冲击。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_attack_policy_influence" target="bbc-mirror">分析：巴黎袭击案对欧洲移民政策的影响</a>
-</h2>
-<p>虽然难民不一定与此次巴黎发生的杀人惨案有关，但这一事件已经使欧洲难民危机变得更为复杂，而且更难处理。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151115_paris_attack_china_view" target="bbc-mirror">观点：遥望巴黎的“部分”中国人</a>
-</h2>
-<p>巴黎距离中国很远，但最远的不是地理的距离或人类的情感，而是在关切的遥望当中，思想被专制囚禁的“那部分人”心中如极端宗教般的笃信。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
