@@ -47,7 +47,7 @@ G20峰会就国际范围反恐合作中的一系列具体措施达成了一致�
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6qN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥朗德：法国拟修宪配合反恐</a>
 </h2>
@@ -79,7 +79,7 @@ G20峰会就国际范围反恐合作中的一系列具体措施达成了一致�
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6kL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“只有傻子才会相信北京”</a>
 </h2>
