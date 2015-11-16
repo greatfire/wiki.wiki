@@ -93,13 +93,13 @@
 </h2>
 <p>中国市场的资金外流趋势逆转，中国对拉美投资呈现多元，澳大利亚政府重新考虑是否把达尔文港出租给中国。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151116_coc_online_shopping_fakes" target="bbc-mirror">大家谈中国：网购“打非”少一些“运动式”执法</a>
 </h2>
 <p>电商已改变了民众生活，成为一种不可阻挡的消费潮流。网店商品鱼龙混杂，假冒品牌泛滥，即损害消费者权益，也扰乱良性网络交易市场秩序。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/11/151116_iv_gem_deng" target="bbc-mirror">专访香港歌手邓紫棋：音乐是唯一语言</a>
 </h2>
