@@ -44,7 +44,7 @@
 
 </p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 10分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6Wo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">戒严气氛中，联合国教科文组织迎来70岁生日</a>
 </h2>
