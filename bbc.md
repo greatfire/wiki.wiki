@@ -93,7 +93,7 @@
 </h2>
 <p>中国市场的资金外流趋势逆转，中国对拉美投资呈现多元，澳大利亚政府重新考虑是否把达尔文港出租给中国。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151116_coc_online_shopping_fakes" target="bbc-mirror">大家谈中国：网购“打非”少一些“运动式”执法</a>
 </h2>
