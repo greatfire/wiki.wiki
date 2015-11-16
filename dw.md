@@ -121,7 +121,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6Tr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“真正的问题在于圣战，而非难民”</a>
 </h2>
@@ -223,7 +223,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6Qk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国称恐袭在叙策划 巴黎只是前奏？</a>
 </h2>
