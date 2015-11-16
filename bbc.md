@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_paris_attack_from_syria" target="bbc-mirror">巴黎恐怖袭击“是从叙利亚境内策划的&quot;</a>
+</h2>
+<p>法国总理曼纽尔·瓦尔斯说，周五伊斯兰激进分子在巴黎发动的攻击是从叙利亚境内策划和组织的。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151116_fooc_jp_olympics" target="bbc-mirror">记者来鸿：日本打响奥运发令枪</a>
+</h2>
+<p>能拿下橄榄球世界杯、奥运会两大赛事主办权，靠的应该不仅仅是好运。现在，日本开始在体育红利追逐赛中加速……</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151116_g20_china_wang_yi" target="bbc-mirror">中国外长在G20呼吁组织“反恐统一战线”</a>
 </h2>
 <p>中国外长王毅称，中国在暴力事件频发的新疆地区打击伊斯兰武装份子的行动也应该成为“国际反恐行动中重要的一部分”。</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>欧洲理事会主席图斯克表示，俄罗斯在叙利亚的军事行动造成越来越多的难民。他认为俄罗斯应将军事行动的焦点放在伊斯兰国（IS）而非打击“温和的叙利亚反对势力”</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151116_tgv_crash_chidren_on_train" target="bbc-mirror">法国高铁出轨追踪 车上载有数名儿童</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_france_paris_attack" target="bbc-mirror">观点：捍卫生命和自由之战——评巴黎恐怖袭击</a>
 </h2>
 <p>从古至今，人类用文明应对死亡，战胜死亡，也在这过程中更新文明，用自由升华生命。在这场新世纪捍卫生命和自由的斗争中，我们都别无抉择！</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_france_car_weapons" target="bbc-mirror">巴黎袭击案：凶嫌逃跑汽车中发现武器</a>
-</h2>
-<p>法国司法部门透露，在巴黎袭击者逃跑时使用的一辆汽车中，找到几支AK47冲锋枪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151115_france_car_weapons" target="bbc-mirror">巴黎袭击案：凶险逃跑汽车中发现武器</a>
-</h2>
-<p>法国司法部门透露，在巴黎袭击者逃跑时使用的一辆汽车中，找到几支AK47冲锋枪。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
