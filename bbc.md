@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_manila_apec_meeting" target="bbc-mirror">APEC峰会料将聚焦南海争端与TPP</a>
+</h2>
+<p>美国总统奥巴马和中国国家主席习近平出席亚太经合论坛，南海主权争端以及跨太平洋伙伴关系协议将是峰会的两大重点。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_paris_latest" target="bbc-mirror">巴黎市民生活大致恢复正常</a>
 </h2>
 <p>BBC中文网在巴黎特约记者报道，法国人带着沉痛心情哀悼上周五巴黎恐怖攻击受害者，今天周一( 16日) 首都居民的生活大致恢复正常。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_police_hunt_france" target="bbc-mirror">巴黎恐袭后警方全国各地行动逮捕了23人</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>美国海军一艘驱逐舰周一（11月16日）在上海停靠。尽管南海争端令中美两国关系紧张，中美交往仍然进行。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151116_press" target="bbc-mirror">英媒：中国经济趋稳 外资回流上升</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中国外长王毅称，中国在暴力事件频发的新疆地区打击伊斯兰武装份子的行动也应该成为“国际反恐行动中重要的一部分”。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151116_asia_market_reax_after_paris_attacks" target="bbc-mirror">亚洲股市普遍低开 巴黎袭击影响尚不明显</a>
-</h2>
-<p>东京汇市开盘后欧元出现暴跌。投资者或许会寻求更传统的安全选择，比如黄金、美元和日元。</p>
-<p>
-	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
