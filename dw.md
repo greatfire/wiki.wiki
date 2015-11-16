@@ -356,7 +356,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6Wo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">戒严气氛中，联合国教科文组织迎来70岁生日</a>
 </h2>
@@ -613,7 +613,7 @@ rechts
 另据法国《费加罗报》消息，11月15日至17日被法国定位全国哀悼日。16日中午12点，法国也将举行全国默哀1分钟。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6MM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲跨国追捕嫌犯 法国对叙"IS"发动空袭</a>
 </h2>
@@ -669,7 +669,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6MM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲跨国追捕嫌犯 法国对叙IS发动空袭</a>
 </h2>
@@ -725,7 +725,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6Ci?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其出尔反尔 再次取消从中国订购导弹合同</a>
 </h2>
