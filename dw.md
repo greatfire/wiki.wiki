@@ -96,7 +96,7 @@
 袭击前，欧盟委员会便持法国在今后两年内无法达标的观点，即将当年新债控制在经济总量的3%以下。不过施耐德说，即便法国离达标越来越远，欧盟也不会处罚法国，因为"袭击是外部攻击，它超出了需要遵守的原则范围。"</p>
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6za?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前往巴黎的游客现在需要注意什么？</a>
 </h2>
@@ -124,7 +124,7 @@
 民宿网站Airbnb在巴黎恐怖袭击案发生后提供了灾难救急专页，用户在网页上可以提供在巴黎的免费住宿，有需求的用户也可以通过这个专页预订住宿。设置救灾专页的目的是为恐怖袭击案中遇难者和受伤者的家属在巴黎提供免费住处。</p>
 </p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6wP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时提高恐怖威胁级别 取消友谊赛</a>
 </h2>
