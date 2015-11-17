@@ -119,7 +119,7 @@ G20峰会就国际范围反恐合作中的一系列具体措施达成了一致�
 <em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">[摘编自其他媒体的内容，不代表德国之声的立场或观点]</em></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6jc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">可乐瓶100岁了！</a>
 </h2>
@@ -790,7 +790,7 @@ rechts
 由于中国精密机械进出口公司同伊朗、叙利亚和朝鲜等国有出口导弹技术的贸易往来，被美国政府列入制裁的黑名单。目前，土耳其军队没有装备导弹防御系统，防御工作暂交由北约盟友美国、德国、西班牙负责。近年来，土耳其的邻国叙利亚深陷内战，而北约盟友的"爱国者"导弹防御系统保护土耳其本国领土免受来自叙利亚的导弹袭击。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H67d?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">情报部门“招兵买马” 对抗恐怖主义与极右翼</a>
 </h2>
