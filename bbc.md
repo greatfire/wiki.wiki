@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_china_us_cyber_war" target="bbc-mirror">美国会委员会称美对中国网络战缺乏准备</a>
+</h2>
+<p>“美中经济与安全评估委员会”发表年度报告说，中国日益严重的网络间谍活动使美国公司为修补黑客行为造成的破坏而损失了巨额资金。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_germany_football_cancelled" target="bbc-mirror">担忧球场安全 德荷友谊赛被取消</a>
 </h2>
 <p>由于担心球场安全，原计划在周二晚在德国汉诺威体育场举行的德国队和荷兰队的友谊赛在开赛前不到两小时被取消。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>世界杯亚洲区预选赛次圈小组赛事，香港代表队主场再次以0比0逼平中国国家队。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/11/151117_us_actor_sheen_hiv" target="bbc-mirror">查理·辛承认吸毒嫖妓携带艾滋病毒</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>长年从事中国游客赴欧旅游的欧美嘉旅行社工作人员告诉BBC中文网记者，建议游客避开即将到来的圣诞假期，考虑在明年1月以后再前往法国等欧洲国家旅游。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_paris_attacks_security_service" target="bbc-mirror">巴黎袭击：官方已调动11.5万名安保人员</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_hkreview_housing_policy" target="bbc-mirror">香港观察：评述董建华智库倡议的房屋政策</a>
 </h2>
 <p>由香港前特首董建华担任主席的智库-------团结香港基金上周发表首份研究报告，香港各大报章均广泛报导，评论也多，风头之劲，一时无两。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_taiwan_passport_stickers" target="bbc-mirror">台湾外交部预告修法“台湾国护照贴纸”将违法</a>
-</h2>
-<p>台湾外交部表示，将修改《护照条例施行细则》，明定不能擅自变更护照封面。有民众质疑是针对已发放25万份的“台湾国”护照封面贴纸而修法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

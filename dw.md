@@ -188,7 +188,7 @@
 她说："我们拒绝德国军事介入。我们坚信，这（军事介入）完全是错误的回应。"瓦根克内希特表示，德国更应该承担起责任，为叙利亚冲突找到外交上的解决方案。此外，左翼党还呼吁联邦政府，应该加大对发展援助的投资力度。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7OB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国足协新主席人选出炉</a>
 </h2>
@@ -403,7 +403,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H79J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎恐袭之后的德国：高度警觉，但不是害怕</a>
 </h2>
@@ -927,7 +927,7 @@ APEC会议前，习近平11月15日在土耳其安塔利亚举行的G20峰会上
 民宿网站Airbnb在巴黎恐怖袭击案发生后提供了灾难救急专页，用户在网页上可以提供在巴黎的免费住宿，有需求的用户也可以通过这个专页预订住宿。设置救灾专页的目的是为恐怖袭击案中遇难者和受伤者的家属在巴黎提供免费住处。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6wP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时提高恐怖威胁级别 取消友谊赛</a>
 </h2>
