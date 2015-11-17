@@ -39,13 +39,13 @@
 </h2>
 <p>上周五发生在巴黎的连环袭击事件，在中国社交媒体上重燃“应该如何对待中国西北部有恐怖份子嫌疑族群”的讨论。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_paris_attacks_us_kissinger" target="bbc-mirror">特写：基辛格如何看待巴黎连环袭击？</a>
 </h2>
 <p>美国前国务卿基辛格（Henry Kissinger）周一（11月16日）在华盛顿说，他认为巴黎袭击对欧洲的未来提出了一个真正的挑战。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_paris_attacks_us_syrian_refugees" target="bbc-mirror">巴黎袭击案：美国十多州拒绝接受叙利亚难民</a>
 </h2>
@@ -89,6 +89,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_us_paris_law" target="bbc-mirror">美中情局长：巴黎袭击不会是单一事件</a>
+</h2>
+<p>美国中情局局长布伦南表示，他不认为巴黎连环袭击是单一事件。他说对事件不感到惊讶，但是情报部门正面临多重挑战。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_us_paris_law" target="bbc-mirror">美中情局长：巴黎袭击不会是一次性事件</a>
 </h2>
 <p>美国中情局局长布伦南表示，他不认为巴黎连环袭击是一次性事件。他说对事件不感到惊讶，但是情报部门正面临多重挑战。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151116_japan_recession" target="bbc-mirror">日本经济连续两季度受中国影响显示负增长</a>
 </h2>
 <p>日本内阁府发表今年第三季度GDP国内生产总值速报，说明扣除物价变动影响因素后，实质GDP比第二季度下跌0.2%，连续两个季度负增长。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151116_shanghai_us_destroyer" target="bbc-mirror">中美南海争端紧张之际美驱逐舰停靠上海</a>
-</h2>
-<p>美国海军一艘驱逐舰周一（11月16日）在上海停靠。尽管南海争端令中美两国关系紧张，中美交往仍然进行。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
