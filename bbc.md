@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_paris_attacks_china_netizens_xinjiang" target="bbc-mirror">中国网民在巴黎袭击事件后呼吁重审新疆议题　</a>
+</h2>
+<p>上周五发生在巴黎的连环袭击事件，在中国社交媒体上重燃“应该如何对待中国西北部有恐怖份子嫌疑族群”的讨论。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_paris_attacks_us_kissinger" target="bbc-mirror">特写：基辛格如何看待巴黎连环袭击？</a>
 </h2>
 <p>美国前国务卿基辛格（Henry Kissinger）周一（11月16日）在华盛顿说，他认为巴黎袭击对欧洲的未来提出了一个真正的挑战。</p>
@@ -27,13 +33,13 @@
 </h2>
 <p>巴黎连环袭击事件发生后，由于担心安全问题，美国有十多个州已表示将拒绝接受叙利亚难民。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_paris_attacks_us_syrian_refugees" target="bbc-mirror">巴黎袭击：美国十多州拒绝接受叙利亚难民</a>
 </h2>
 <p>巴黎连环袭击事件发生后，由于担心安全问题，美国有十多个州已表示将拒绝接受叙利亚难民。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_uk_attack_defence" target="bbc-mirror">分析：英国准备好应付可能发生的袭击吗？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/11/151116_iv_gem_deng" target="bbc-mirror">专访香港歌手邓紫棋：音乐是唯一语言</a>
 </h2>
 <p>即将赴英伦举办演唱会的90后香港女歌手邓紫棋对BBC中文网表示，自己的音乐理想是一辈子创作。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151116_uk_increasing_fund_striking_is" target="bbc-mirror">英三大情报机构获额外拨款打击伊斯兰国</a>
-</h2>
-<p>英国政府宣布，将向英国3大情报机构增拨15%的经费，以应对来自伊斯兰国等极端穆斯林组织的威胁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
