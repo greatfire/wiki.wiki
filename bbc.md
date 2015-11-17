@@ -57,7 +57,7 @@
 </h2>
 <p>香港队将在周二进行的世界杯预选赛上迎战国足，香港当局正为这场比赛布置严格的安保措施。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_paris_attack_mastermind" target="bbc-mirror">巴黎枪击案：一比利时极端分子或是主谋</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>巴黎连环枪击案后，英国内政大臣特里莎·梅在议会发表讲话称，英国大城市的各项活动以及边境都将加强安保措施。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_world_paris_attacks_hollande" target="bbc-mirror">奥朗德国会讲话发誓“法国将摧毁伊斯兰国”</a>
 </h2>
