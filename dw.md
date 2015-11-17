@@ -29,7 +29,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H79J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎恐袭之后的德国：高度警觉，但不是害怕</a>
 </h2>
@@ -232,7 +232,7 @@ AFD民调成为第三大政党</p>
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H77w?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">APEC峰会在即，南海争议似隐似现</a>
 </h2>
