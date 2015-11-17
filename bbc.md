@@ -51,7 +51,7 @@
 </h2>
 <p>在对巴黎暴力袭击极端分子的大规模搜捕行动中，法国警方认为，袭击的幕后主谋可能是比利时籍极端分子阿巴伍德。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151116_uk_security_may" target="bbc-mirror">英内政大臣：将加强城市及边境安保措施</a>
 </h2>
