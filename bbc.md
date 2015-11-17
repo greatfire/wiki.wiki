@@ -21,7 +21,7 @@
 </h2>
 <p>联合国没有透露被遣返中国异见人士的身份，但中国活动人士认为他们包括‎董广平和江野飞。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151117_vid_1_min_today" target="bbc-mirror">视频：一分钟看世局</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>香港队和中国队将要在世界杯亚洲区C组预选赛的关键一战中相遇，两支在传统意义上都不算世界劲旅的球队在过去几个月里一直积聚着张力。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_paris_attacks_china_netizens_xinjiang" target="bbc-mirror">中国网民在巴黎袭击事件后呼吁重审新疆议题　</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>美国前国务卿基辛格（Henry Kissinger）周一（11月16日）在华盛顿说，他认为巴黎袭击对欧洲的未来提出了一个真正的挑战。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_paris_attacks_us_syrian_refugees" target="bbc-mirror">巴黎袭击案：美国十多州拒绝接受叙利亚难民</a>
 </h2>

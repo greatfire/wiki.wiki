@@ -17,6 +17,51 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H790?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">表情符"笑哭了"成为年度热词</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）牛津词典每年都会公布一个年度热词，但是在今年却首次出现表情符替代文字，成为最能体现年度精神的热词。</p>
+<p>
+表情符"笑哭了"被评为年度热词这一消息公布后，新浪微博上中国网友纷纷表示不服。不少人认为，"笑哭了"已经过气，"单身狗"表情符才正in。</p>
+<p>
+牛津词典方面表示，虽然表情符90年代末期就已经出现，但是真正在网络上被如此密集广泛地运用起来还要算2015年。类似于"笑哭了"（Face with Tears of Joy）这样的表情符主要在社交媒体脸书（facebook）、聊天应用程序Whatsapp等社交通讯工具上使用。</p>
+<p>
+牛津词典负责人格拉茨沃尔（Caspar Grathwohl）说："表情符已经成为了交流沟通过程中的一种重要的形式。这种沟通形式超越了语言的界限。"</p>
+<p>
+德国青少年刊物《Bento》为了吸引年轻人对古典文学的兴趣，还用表情符制作了几套有关莎士比亚著作的谜语。读者朋友们，你们猜到了吗？</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18855378/18855865" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18855865_401,00.jpg" alt="Screenshot Bento Emojis Romeo & Julia "></a>
+
+</div> 
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18855378/18855871" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18855871_401,00.jpg" alt="Screenshot Bento Emojis Hamlet "></a>
+
+</div> 
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18855378/18855878" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18855878_401,00.jpg" alt="Screenshot Bento Emojis Macbeth "></a>
+
+</div> <p>
+答案见下一页:-)</p>
+<p>
+
+</p></p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H7CA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国警方逮捕3名恐怖嫌疑人</a>
 </h2>
 <p>
@@ -444,7 +489,7 @@ APEC会议前，习近平11月15日在土耳其安塔利亚举行的G20峰会上
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H70k?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐怖主义的代价</a>
 </h2>
@@ -578,7 +623,7 @@ APEC会议前，习近平11月15日在土耳其安塔利亚举行的G20峰会上
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6w2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国计划向欧盟伙伴求助打击IS</a>
 </h2>
@@ -974,81 +1019,6 @@ rechts
 同时，荷兰足协对德国足协如期举行比赛的决定表示欢迎。荷兰足协一名发言人说，"我们认为这是一个很好的决定，我们很期待这场比赛，尽管在巴黎发生系列恐怖袭击这一刻，用'喜悦'（来形容此刻心情）绝对是一个错误的描述。"他表示，这是一个重要也是正确的决定，是表达不向恐怖主义低头的决心。</p>
 
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H6Wo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">戒严气氛中，联合国教科文组织迎来70岁生日</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）1945年11月，整个世界还未能从刚刚结束的战争中得到恢复。当时英国教育大臣维德金森（ Ellen Witkinson）召集了37个国家的代表在伦敦聚会，商讨怎样以文化作为长久维护和平的有效手段。在她看来，一切战争都是在人类的头脑中首先酝酿诞生的，那么，和平也应该深深地植根于人类的大脑中。当年11月16日，出席伦敦会议的人们签署了联合国教科文组织宪章。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E5%86%8D%E6%AF%81%E7%8F%8D%E8%B4%B5%E5%8F%A4%E8%BF%B9/a-18693995" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“伊斯兰国”再毁珍贵古迹</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>恐怖组织“伊斯兰国”继续大肆破坏叙利亚古城帕尔米拉。继两座古庙被毁后，“伊斯兰国”又炸毁了至少两座塔墓。 (04.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%81%94%E5%90%88%E5%9B%BD%E8%AF%81%E5%AE%9E%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E6%AF%81%E5%9D%8F%E5%8D%83%E5%B9%B4%E7%A5%9E%E5%BA%99/a-18684236" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">联合国证实“伊斯兰国”毁坏千年神庙</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>“伊斯兰国”继续在叙利亚绿洲城市巴尔米拉古城大肆破坏，古城最著名的建筑巴尔夏明神庙遭到无法弥补的损毁。联合国教科文组织痛斥该行径是战争罪行。 (01.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%96%E7%95%8C%E9%81%97%E4%BA%A7%E5%A7%94%E5%91%98%E4%BC%9A%E6%8B%89%E5%93%8D%E7%BA%A2%E8%89%B2%E8%AD%A6%E6%8A%A5/a-18557461" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">世界遗产委员会拉响红色警报</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>正在波恩召开会议的世界遗产委员会对恐怖组织“伊斯兰国”肆意破坏文化古迹的行径予以回应。该组织将伊拉克哈特拉古城列入了濒危遗产红色名录。 (02.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%80%8E%E6%A0%B7%E6%89%8D%E8%83%BD%E6%88%90%E4%B8%BA%E4%B8%96%E7%95%8C%E6%96%87%E5%8C%96%E9%81%97%E4%BA%A7/a-18544810" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">怎样才能成为世界文化遗产？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>目前全球共有1007处地址被列入世界文化遗产名单。其中有纪念碑、历史古迹，但是也有瀑布、或者山中洞穴。然而，怎样才能被列入久负盛名的世界文化遗产名单呢？ (28.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-这个文件的总纲中写道："建立在政府间政治与经济协定基础上的和平，无法取代世界各民族一致、长久与真诚的支持。要让和平不遭受失败，必须把它植根于人类的精神与道德之中。"</p>
-<p>
-联合国教科文组织在战争结束前的构想阶段，首先被设计成一个对话平台，参与国进行双边协商并签订协定。随着联合国框架的雏形逐渐得到广泛接受，教科文组织的设计者们认为，在联合国框架下该组织展开全球性活动的机会才能够得以保障，于是，教科文组织在成立之初便是联合国的一个下属机构。</p>
-<p>
-开始时，该机构是以美国为首的西方阵营的代言人。随着时代的变迁，尤其在上世纪60年代之后，联合国教科文组织参与国当中，东西方以及南北方之间的比例发生了变化，因此领导结构也随之发生变化。德意志电台举例报道，1974年，教科文组织秘书长首次由一名非洲人担任。这个创先河之举招致了即便被看作是自由派媒体的《华盛顿邮报》的激烈抨击："联合国教科文组织被第三世界的共产主义者集体劫持。他们对消除文盲的计划并不感兴趣，他们更热衷的是搞意识形态的大辩论，更垂涎豪华的生活方式。"</p>
-<p>
-<strong>美国停交会费</strong></p>
-<p>
-一直以来联合国教科文组织的全体大会奉行"一国一票"的原则。这样一个结构很难让美国主导的西方推动并贯彻他们的理念。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18853010/18126439" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18126439_404,00.jpg" alt="Kaiserkanal in China" title="大运河与2014年被列入世界文化遗产名册"></a>
-<p>大运河与2014年被列入世界文化遗产名册</p>
-</div> <p>
-2011年，该组织全体大会以三分之二多数通过了接纳巴勒斯坦为观察国成员的决议，该事件导致教科文组织的最大金主美国停止缴纳会费。美国缴纳的会费占该组织会费总额的22%。 作为成员国的以色列也配合了美国的行动停止缴纳会费。</p>
-<p>
-此后，联合国教科文组织的财政状况陷入极度窘境，尤其是世界文化遗产委员会（World Heritage Committee） 更是深受其苦。该委员会每年举行年会，期间做出接收新的文化遗产并将其列入世界文化遗产名录的决定，以及哪些已经入册的人类文化遗产受到威胁（上了红名单）或将之删除。</p>
-<p>
-1978年，世界文化遗产委员会首次颁发"世界文化遗产"的称号。截止到2014年来，全世界161个国家和地区的1007个自然景观和建筑获得这一荣誉。</p>
-<p>
-原计划在今年11月16日这一天，联合国教科文组织在巴黎举行盛大的纪念该机构成立70周年仪式，将迎来许多国家的首脑。但造成近130人死亡的恐怖袭击事件发生后，一些贵宾如伊朗总统卢哈尼已取消行程，加上法国实施戒严令，这一活动是否如期举行，截稿时还未能知晓。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
