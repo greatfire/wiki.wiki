@@ -21,7 +21,7 @@
 </h2>
 <p>巴黎连环袭击事件发生后，由于担心安全问题，美国有十多个州已表示将拒绝接受叙利亚难民。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_uk_attack_defence" target="bbc-mirror">分析：英国准备好应付可能发生的袭击吗？</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>美国中情局局长布伦南表示，他不认为巴黎连环袭击是一次性事件。他说对事件不感到惊讶，但是情报部门正面临多重挑战。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151116_vid_yavlinsky" target="bbc-mirror">视频：俄国“亚博卢”党创始人谈中俄关系</a>
 </h2>
