@@ -30,7 +30,7 @@
 <span lang="ZH">在巴黎恐怖袭击事件中，足球场也是袭击目标之一。因此汉诺威警方加强了赛前的安全措施，大量全副武装的警员在市内巡逻。德国总理默克尔和其他一些政界要人都准备到汉诺威观看比赛。宣布比赛取消的消息时，其中一些人已经来到体育场，他们也被警方撤离。</span></p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7RG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国警方逮捕7名嫌疑人 当天获释</a>
 </h2>
@@ -623,7 +623,7 @@ APEC会议前，习近平11月15日在土耳其安塔利亚举行的G20峰会上
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H72S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">历史回顾：针对文化的恐怖袭击</a>
 </h2>
@@ -858,7 +858,7 @@ APEC会议前，习近平11月15日在土耳其安塔利亚举行的G20峰会上
 袭击前，欧盟委员会便持法国在今后两年内无法达标的观点，即将当年新债控制在经济总量的3%以下。不过施耐德说，即便法国离达标越来越远，欧盟也不会处罚法国，因为"袭击是外部攻击，它超出了需要遵守的原则范围。"</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6za?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前往巴黎的游客现在需要注意什么？</a>
 </h2>
@@ -911,7 +911,7 @@ APEC会议前，习近平11月15日在土耳其安塔利亚举行的G20峰会上
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6w2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国计划向欧盟伙伴求助打击IS</a>
 </h2>
