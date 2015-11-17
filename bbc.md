@@ -21,7 +21,7 @@
 </h2>
 <p>法国内政部长卡泽纳夫表示，在巴黎袭击案发生后，法国政府至今已经在全国调动了11.5万安保人员搜捕涉嫌袭击者。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_russia_terror_act" target="bbc-mirror">俄安全首脑：客机坠毁西奈因“恐怖袭击”</a>
 </h2>
@@ -35,6 +35,18 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151117_fooc_afghanistan_female_conductor" target="bbc-mirror">记者来鸿：梦想惊艳世界舞台的少女</a>
+</h2>
+<p>战火不休之地，豆蔻年华一样有凌云之志。这名酷爱音乐的少女战胜传统、偏见的束缚，不畏暴力，成为阿富汗第一位女指挥。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_hkreview_housing_policy" target="bbc-mirror">香港观察：评述董建华智库倡议的房屋政策</a>
+</h2>
+<p>由香港前特首董建华担任主席的智库-------团结香港基金上周发表首份研究报告，香港各大报章均广泛报导，评论也多，风头之劲，一时无两。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_taiwan_passport_stickers" target="bbc-mirror">台湾外交部预告修法“台湾国护照贴纸”将违法</a>
 </h2>
 <p>台湾外交部表示，将修改《护照条例施行细则》，明定不能擅自变更护照封面。有民众质疑是针对已发放25万份的“台湾国”护照封面贴纸而修法。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>中国外交部副部长刘振民表示，中国政府在南海争议中表现出了“极大的克制”，否则中国完全可以将他所称的其它国家占领的岛礁夺回来。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_hk_china_football_blog" target="bbc-mirror">BBC记者博客：港中对垒是足球还是政治？</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151116_vid_yavlinsky" target="bbc-mirror">视频：俄国“亚博卢”党创始人谈中俄关系</a>
 </h2>
 <p>俄国“亚博卢”党创始人亚夫林斯基接受BBC中文网专访。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_manila_apec_meeting" target="bbc-mirror">APEC峰会料将聚焦南海争端与TPP</a>
-</h2>
-<p>美国总统奥巴马和中国国家主席习近平出席亚太经合论坛，南海主权争端以及跨太平洋伙伴关系协议将是峰会的两大重点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_paris_latest" target="bbc-mirror">巴黎市民生活大致恢复正常</a>
-</h2>
-<p>BBC中文网在巴黎特约记者报道，法国人带着沉痛心情哀悼上周五巴黎恐怖攻击受害者，今天周一( 16日) 首都居民的生活大致恢复正常。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
