@@ -69,7 +69,7 @@
 </h2>
 <p>美国中情局局长布伦南表示，他不认为巴黎连环袭击是一次性事件。他说对事件不感到惊讶，但是情报部门正面临多重挑战。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151116_vid_yavlinsky" target="bbc-mirror">视频：俄国“亚博卢”党创始人谈中俄关系</a>
 </h2>
