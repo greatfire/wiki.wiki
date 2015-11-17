@@ -63,7 +63,7 @@
 </h2>
 <p>法国总统奥朗德在议会上、下两院发表讲话发誓摧毁“伊斯兰国”，并将于近日会见美国总统奥巴马和俄罗斯总统普京。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_us_paris_law" target="bbc-mirror">美中情局长：巴黎袭击不会是一次性事件</a>
 </h2>
