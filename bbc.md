@@ -45,7 +45,7 @@
 </h2>
 <p>美国中情局局长布伦南表示，他不认为巴黎连环袭击是一次性事件。他说对事件不感到惊讶，但是情报部门正面临多重挑战。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151116_vid_yavlinsky" target="bbc-mirror">视频：俄国“亚博卢”党创始人谈中俄关系</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>BBC中文网在巴黎特约记者报道，法国人带着沉痛心情哀悼上周五巴黎恐怖攻击受害者，今天周一( 16日) 首都居民的生活大致恢复正常。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_police_hunt_france" target="bbc-mirror">巴黎恐袭后警方全国各地行动逮捕了23人</a>
 </h2>
