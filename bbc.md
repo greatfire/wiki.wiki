@@ -87,7 +87,7 @@
 </h2>
 <p>法国内政部长卡泽纳夫表示，在巴黎袭击案发生后，法国政府至今已经在全国调动了11.5万安保人员搜捕涉嫌袭击者。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_russia_terror_act" target="bbc-mirror">俄安全首脑：客机坠毁西奈因“恐怖袭击”</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>台湾外交部表示，将修改《护照条例施行细则》，明定不能擅自变更护照封面。有民众质疑是针对已发放25万份的“台湾国”护照封面贴纸而修法。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_south-china-sea_china" target="bbc-mirror">刘振民：中国在南海争议中“非常克制”</a>
 </h2>
