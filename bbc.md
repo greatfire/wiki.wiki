@@ -33,7 +33,7 @@
 </h2>
 <p>奥巴马出席亚太经合组织峰会之际，登上菲律宾“德尔毕拉尔”号巡逻舰参观，他表示美国会确保亚洲海域的航行自由。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_hk_china_football_cup" target="bbc-mirror">世预赛：香港队二度逼平中国队再创奇迹</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>联合国没有透露被遣返中国异见人士的身份，但中国活动人士认为他们包括‎董广平和江野飞。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151117_vid_1_min_today" target="bbc-mirror">视频：一分钟看世局</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>在法国的穆斯林青年对巴黎袭击事件感到震惊的同时，也感到穆斯林青年男子备受针对。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_chinese_tourists_paris_attacks" target="bbc-mirror">巴黎连环袭击影响中国游客欧洲游</a>
 </h2>
@@ -93,13 +93,13 @@
 </h2>
 <p>俄罗斯联邦安全局局长向总统普京报告说，10月底在埃及西奈坠毁的俄航A321航班残骸中发现“外来爆炸物痕迹”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151117_coc_nursary" target="bbc-mirror">大家谈中国：全面二孩“入园”会难上加难吗？</a>
 </h2>
 <p>二孩的全面放开，肯定会带来一个新的入园高峰。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_paris_attacks_schools" target="bbc-mirror">受袭后的巴黎：寻常校园中的不寻常</a>
 </h2>
@@ -111,13 +111,13 @@
 </h2>
 <p>战火不休之地，豆蔻年华一样有凌云之志。这名酷爱音乐的少女战胜传统、偏见的束缚，不畏暴力，成为阿富汗第一位女指挥。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151117_press_hk_football_scs_apec" target="bbc-mirror">英媒：港中大战听嘘声·基督教能否中国化</a>
 </h2>
 <p>英国报纸17日与中国相关报道包括港中足球赛成为宣示对北京不满窗口，以及中国试图利用“基督教中国化”会“招安”地下教会的消息。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_hkreview_housing_policy" target="bbc-mirror">香港观察：评述董建华智库倡议的房屋政策</a>
 </h2>
