@@ -17,6 +17,31 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H7OB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国足协新主席人选出炉</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周二（11月17日），德国足协各州分会在汉诺威达成一致，推举现任财务总监格林德尔（Reinhard Grindel）为德国足协（DFB）新任主席候选人，接替刚刚辞职的尼尔斯巴赫（Wolfgang Niersbach）。格林德尔来自下萨克森州，是执政党基民盟（CDU）的联邦议员，同时也是联邦议院体育委员会的主席。</p>
+<p>
+德国足协目前的两位代理主席之一、原巴伐利亚足协主席科赫（Rainer Koch）表示，德足协将尽快选举新主席。科赫已宣布放弃竞选主席一职。因此格林德尔有望在德足协的全国代表大会上当选。各州分会在德国足协代表大会上拥有三分之二多数席位。</p>
+<p>
+因德国足协陷入2006世界杯贿选指责以及涉嫌漏税事件，主席尼尔斯巴赫上周宣布辞职。科赫强调，对于有关2006年世界杯主办权贿选的指责，将在新任主席的领导下得到全面澄清。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18856319/18837441" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18837441_404,00.jpg" alt="DFB Wolfgang Niersbach " title="尼尔斯巴赫辞去德国足协主席一职"></a>
+<p>尼尔斯巴赫辞去德国足协主席一职</p>
+</div> 
+<p>
+在德国足协各州分会作出这一决定之前，绿党议员穆特鲁（Özcan Mutlu）就对该组织仓促选定继任人选的做法提出批评。他认为在有关丑闻还丝毫没有得到澄清的情况下，德国足协就开始急于分配职位，并质问现任代理主席为什么不留任至足协下一次代表大会，以便能对人选进行考虑。他还指出，德国足协急需建立透明的组织结构，因此应该为改革进行充分准备，而不应仓促行事。</p>
+
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H7MD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中港大战再度赛和 港迷继续嘘中国国歌</a>
 </h2>
 <p>
@@ -909,91 +934,6 @@ G20峰会就国际范围反恐合作中的一系列具体措施达成了一致�
 当然，弧线瓶的设计也并非一成不变。起初的肥大瓶身尽显蹒跚萌态，而随着时间推移，瓶身越来越修长。这可不仅仅是因为审美眼光的变化：修长的瓶身更适合于现代化的灌装设备。</p>
 <p>
 如今，这一现代文化象征被收纳入了纽约现代艺术博物馆。达利(Salvador Dali)、安迪·沃荷(Andy Warhol)等艺术家也纷纷让可乐瓶进入了他们的作品中。其中，安迪·沃荷1962年创作的系列作品《可乐瓶》最为人所知。2013年11月，其中一幅作品在伦敦卖出了4270万美元的天价。而在音乐史、电影史中，可乐瓶也占有一席之地。梦露(Marilyn Monroe)、嘉宝(Greta Garbo)、"猫王"普莱斯利(Elvis Presley)都曾经"亲吻"过可乐瓶。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H6dz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">达赖喇嘛：21世纪的问题必须通过对话来解决</a>
-</h2>
-<p>
-<p>
-<b>德国之声: </b><b>你怎样看待巴黎发生的恐怖袭击案？全世界范围内这类袭击不断增加的原因是什么？应采取怎样的对策？</b></p>
-<p>
-达赖喇嘛：二十世纪是最为血腥的时代，超过两亿人死于暴力。它一定会给本世纪留下影响。如果我们重视非暴力原则以及和谐的理念，也许我们本世纪还会开启不同的篇章。除非我们认真地开始尝试，否则我们会看到暴力在二十一世纪重演。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E4%BC%9A%E4%BB%A3%E8%A1%A8%E5%9B%A2%E6%82%84%E8%AE%BF%E8%A5%BF%E8%97%8F-%E6%9C%AA%E9%80%8F%E9%9C%B2%E8%A1%8C%E7%A8%8B/a-18844801" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国会代表团悄访西藏 未透露行程</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>一个由美国国会资深议员组成的代表团在访华期间得以到西藏访问。但这一行程事先丝毫没有对外界透露。 (12.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B5%81%E4%BA%A1%E8%97%8F%E4%BA%BA%E9%80%89%E4%B8%BE%E6%96%B0%E9%A2%86%E5%AF%BC%E4%BA%BA/a-18789497" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">流亡藏人选举新领导人 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>数万名流亡藏人周日投票，对西藏流亡政府司政和议会成员进行初选。 (18.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%BE%BE%E8%B5%96%E5%96%87%E5%98%9B%E4%BC%A0%E8%AE%B0%E4%BD%9C%E8%80%85%E5%9B%9E%E5%88%B0%E4%B8%AD%E5%9B%BD%E5%AE%9A%E5%B1%85/a-18744574" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">达赖喇嘛传记作者回到中国定居</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>隶属中共中央统战部的中国西藏网报道称，曾为达赖喇嘛撰写传记的西藏流亡政府前高官安曲活佛回到四川阿坝定居。 (27.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E5%BA%86%E8%A5%BF%E8%97%8F%E8%87%AA%E6%B2%BB%E5%8C%BA-%E6%89%B9%E8%BE%BE%E8%B5%96%E5%96%87%E5%98%9B/a-18699688" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京庆西藏自治区 批达赖喇嘛</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国政府在世界屋脊庆祝西藏自治区成立50周年。中国国家媒体抨击西藏流亡精神领袖达赖喇嘛。 (08.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-每人都希望和平生活。恐怖主义目光短浅。他们的情绪失控，这就是自杀袭击得以发生的原因。光是祈祷，我们将解决不了这个问题。我是个佛教徒，我会祈祷念佛。但我们（人类）制造了这个问题，现在我们却请求神的帮助。这是不合逻辑的。神会说，自己去解决问题吧。因为是我们自己制造了它。</p>
-<p>
-我们需要伸张一个整体人类的价值观。如果我们现在开始这一尝试，本世纪内会出现另一个世界。这同每个人有关。让我们同家庭和社会一道，创造出和平的氛围，而不是去一味期待上帝、菩萨抑或某个政府的帮助。</p>
-<p>
-<b>德国之声：您表达的中心含义是和平、同情和宗教宽容。但世界却是朝着相反的方向发展。在"伊斯兰国"及不认同他们信仰的群体之间，战斗不是越发激烈了吗？</b></p>
-<p>
-达赖喇嘛：完全不是。我想世界上有70多亿人，只有不到1%的人，即不到100万人认同这一点。我们都属人类，没有杀人的基础。如果你把别人当作自己的兄弟姐妹，并尊重他们的权利，那么凶杀和暴力便失去了空间。</p>
-<p>
-我们当今面对的所有问题，都是因为我们过于强调我们的不同，包括宗教信仰、不同的国家。其实我们都是同样的人。</p>
-<p>
-<b>德国之声</b><b>：许多国家领导人，甚至世界领袖都在奉行"金钱高于道德"。在中国不断强大的经济实力的背景下，您对其他国家的这一做法是否感到忧虑？它们应该更多地顾及道德吗？</b></p>
-<p>
-达赖喇嘛：这是唯一的出路。没有道德原则，问题便会持续存在，即便是不再增加。对包括有宗教信仰的人以及政治家而言，道德是非常重要的。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18853455/18699430" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18699430_401,00.jpg" alt="Blick auf den Potala-Palast in Lhasa in Tibet " title="布达拉宫"></a>
-<p>布达拉宫</p>
-</div> <p>
-<b>德国之声</b><b>：您一直认为，中间道路是解决西藏问题的最佳途径。您认为，这条路切实可行吗？ </b></p>
-<p>
-出于对现实的考虑，这是一条最佳路径。我的许多朋友，包括印度、美国、欧洲国家的领导人，都认为这是最佳、也是最现实的一条路。西藏有政治头脑的人，中国知识分子和大学生，都支持我们的中间道路。会晤中国大学生和其他人士时，我都对他们说，我们不是寻求独立，那是过去的事情。他们理解我们的诉求，愿意靠近我们。不管怎样，不仅是西藏问题，我们生活在二十一世纪，问题必须通过对话、而不是暴力解决。</p>
-<p>
-<b>德国之声</b><b>：谁会是15世达赖喇嘛？</b></p>
-<p>
-达赖喇嘛：对此我并不关心。早在2011年我就正式宣布，达赖喇嘛这一机构性职务是否继续存在下去，将由藏人决定。如果人民觉得，这一职务不再重要，它便会自动停止。这并不重要。我不再肩负政治责任，我现在担忧的是西藏的环境。</p>
-<p>
-<b>德国之声</b><b>：在印度，人们正在激烈辩论政界对宗教的非宽容做法。您对此有怎样的思考？</b></p>
-<p>
-那不过是为数不多的几个人以及他们的政治利益在鼓噪，一些政党的政策应对此负责。我想，它不能代表真正的印度。刚刚结束的比哈尔邦选举告诉人们，印度教的大多数仍然相信和谐。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
