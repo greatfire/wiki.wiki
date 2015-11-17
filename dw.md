@@ -63,7 +63,7 @@
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7IG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“北京继续允许酷刑”</a>
 </h2>
@@ -278,7 +278,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H79J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎恐袭之后的德国：高度警觉，但不害怕</a>
 </h2>
@@ -351,7 +351,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H754?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国举行融合峰会 选项党民调支持率上升</a>
 </h2>
