@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151117_uk_cyber_security" target="bbc-mirror">英国财相警告IS正在策划极端网络攻击</a>
+</h2>
+<p>为应对前所未有网络袭击，英国财相奥斯本将增加英国打击网络犯罪的经费，到2020年达19亿英镑。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151117_vid_paris_muslim" target="bbc-mirror">视频：法国穆斯林如何看巴黎攻击事件？</a>
+</h2>
+<p>在法国的穆斯林青年对巴黎袭击事件感到震惊的同时，也感到穆斯林青年男子备受针对。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_chinese_tourists_paris_attacks" target="bbc-mirror">巴黎连环袭击影响中国游客欧洲游</a>
 </h2>
 <p>长年从事中国游客赴欧旅游的欧美嘉旅行社工作人员告诉BBC中文网记者，建议游客避开即将到来的圣诞假期，考虑在明年1月以后再前往法国等欧洲国家旅游。</p>
@@ -50,6 +62,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151117_fooc_afghanistan_female_conductor" target="bbc-mirror">记者来鸿：梦想惊艳世界舞台的少女</a>
 </h2>
 <p>战火不休之地，豆蔻年华一样有凌云之志。这名酷爱音乐的少女战胜传统、偏见的束缚，不畏暴力，成为阿富汗第一位女指挥。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151117_press_hk_football_scs_apec" target="bbc-mirror">英媒：港中大战听嘘声·基督教能否中国化</a>
+</h2>
+<p>英国报纸17日与中国相关报道包括港中足球赛成为宣示对北京不满窗口，以及中国试图利用“基督教中国化”会“招安”地下教会的消息。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_paris_attack_mastermind" target="bbc-mirror">巴黎枪击案：一比利时极端分子或是主谋</a>
 </h2>
 <p>在对巴黎暴力袭击极端分子的大规模搜捕行动中，法国警方认为，袭击的幕后主谋可能是比利时籍极端分子阿巴伍德。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151116_uk_security_may" target="bbc-mirror">英内政大臣：将加强城市及边境安保措施</a>
-</h2>
-<p>巴黎连环枪击案后，英国内政大臣特里莎·梅在议会发表讲话称，英国大城市的各项活动以及边境都将加强安保措施。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_world_paris_attacks_hollande" target="bbc-mirror">奥朗德国会讲话发誓“法国将摧毁伊斯兰国”</a>
-</h2>
-<p>法国总统奥朗德在议会上、下两院发表讲话发誓摧毁“伊斯兰国”，并将于近日会见美国总统奥巴马和俄罗斯总统普京。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_us_paris_law" target="bbc-mirror">美中情局长：巴黎袭击不会是单一事件</a>
-</h2>
-<p>美国中情局局长布伦南表示，他不认为巴黎连环袭击是单一事件。他说对事件不感到惊讶，但是情报部门正面临多重挑战。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
