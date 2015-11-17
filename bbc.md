@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_france_england_match" target="bbc-mirror">英法伦敦举行友谊赛 球迷同唱马赛曲</a>
+</h2>
+<p>英国女王的长孙威廉王子和首相卡梅伦在伦敦温布利体育场观看了这场比赛，球场上的数万名观众唱起了法国国歌“马赛曲”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_apec_meeting_statement" target="bbc-mirror">APEC部长会议声明 主张推进亚太自贸区</a>
 </h2>
 <p>亚太经济合作会议21个成员在马尼拉发表部长级会议强调，为实现网罗区域内各地的亚太自由贸易区，应进一步推进相关工作。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>花一分钟，看世界各地动态。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_hk_china_football" target="bbc-mirror">世预赛：中国队再被香港逼平出线渺茫</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151117_fooc_afghanistan_female_conductor" target="bbc-mirror">记者来鸿：梦想惊艳世界舞台的少女</a>
 </h2>
 <p>战火不休之地，豆蔻年华一样有凌云之志。这名酷爱音乐的少女战胜传统、偏见的束缚，不畏暴力，成为阿富汗第一位女指挥。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151117_press_hk_football_scs_apec" target="bbc-mirror">英媒：港中大战听嘘声·基督教能否中国化</a>
-</h2>
-<p>英国报纸17日与中国相关报道包括港中足球赛成为宣示对北京不满窗口，以及中国试图利用“基督教中国化”会“招安”地下教会的消息。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
