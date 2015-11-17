@@ -33,7 +33,7 @@
 </h2>
 <p>长年从事中国游客赴欧旅游的欧美嘉旅行社工作人员告诉BBC中文网记者，建议游客避开即将到来的圣诞假期，考虑在明年1月以后再前往法国等欧洲国家旅游。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_paris_attacks_security_service" target="bbc-mirror">巴黎袭击：官方已调动11.5万名安保人员</a>
 </h2>
