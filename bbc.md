@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_germany_football_cancelled" target="bbc-mirror">担忧“炸弹威胁” 德荷友谊赛被取消</a>
+</h2>
+<p>由于担心“严重炸弹威胁”，原计划在周二晚在德国汉诺威体育场举行的德国队和荷兰队的友谊赛在开赛前不到两小时被取消。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151117_cameron_syria_vote" target="bbc-mirror">卡梅伦称将说服议会空袭叙境内IS目标</a>
 </h2>
 <p>2013年，英国议会投票否决了英国对叙利亚阿萨德政权采取军事行动，以阻止其使用化学武器的建议。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>法国内政部长卡泽纳夫表示，在巴黎袭击案发生后，法国政府至今已经在全国调动了11.5万安保人员搜捕涉嫌袭击者。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_russia_terror_act" target="bbc-mirror">俄安全首脑：客机坠毁西奈因“恐怖袭击”</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>11月16日周一，恐怖袭击已经过去两天，巴黎的天空有些阴霾，十多度的气温并不算十分寒冷，但嗖嗖的冷风让人不禁裹紧了外套。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151117_fooc_afghanistan_female_conductor" target="bbc-mirror">记者来鸿：梦想惊艳世界舞台的少女</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_taiwan_passport_stickers" target="bbc-mirror">台湾外交部预告修法“台湾国护照贴纸”将违法</a>
 </h2>
 <p>台湾外交部表示，将修改《护照条例施行细则》，明定不能擅自变更护照封面。有民众质疑是针对已发放25万份的“台湾国”护照封面贴纸而修法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_south-china-sea_china" target="bbc-mirror">刘振民：中国在南海争议中“非常克制”</a>
-</h2>
-<p>中国外交部副部长刘振民表示，中国政府在南海争议中表现出了“极大的克制”，否则中国完全可以将他所称的其它国家占领的岛礁夺回来。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
