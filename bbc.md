@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151117_vid_1_min_today" target="bbc-mirror">视频：一分钟看世局</a>
+</h2>
+<p>花一分钟，看世界各地动态。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_hk_china_football" target="bbc-mirror">世预赛：中国队再被香港逼平出线渺茫</a>
 </h2>
 <p>世界杯亚洲区预选赛次圈小组赛事，香港代表队主场再次以0比0逼平中国国家队。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/11/151117_us_actor_sheen_hiv" target="bbc-mirror">查理·辛承认吸毒嫖妓携带艾滋病毒</a>
+</h2>
+<p>好莱坞男星查理·辛承认携带艾滋病毒四年，但否认将病毒传给任何人。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -117,23 +129,11 @@
 </h2>
 <p>巴黎连环袭击事件发生后，由于担心安全问题，美国有十多个州已表示将拒绝接受叙利亚难民。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_paris_attacks_us_syrian_refugees" target="bbc-mirror">巴黎袭击：美国十多州拒绝接受叙利亚难民</a>
 </h2>
 <p>巴黎连环袭击事件发生后，由于担心安全问题，美国有十多个州已表示将拒绝接受叙利亚难民。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_uk_attack_defence" target="bbc-mirror">分析：英国准备好应付可能发生的袭击吗？</a>
-</h2>
-<p>各种证据显示，最近在巴黎发生的暴力袭击有可能发生在伦敦，英国安保主管们也为这一可能性做好了策划。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151116_sports_hongkong_china_world_cup" target="bbc-mirror">中港世足大战在即 逾千警力安保戒备</a>
-</h2>
-<p>香港队将在周二进行的世界杯预选赛上迎战国足，香港当局正为这场比赛布置严格的安保措施。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
