@@ -27,7 +27,7 @@
 </h2>
 <p>中国外交部副部长刘振民表示，中国政府在南海争议中表现出了“极大的克制”，否则中国完全可以将他所称的其它国家占领的岛礁夺回来。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_hk_china_football_blog" target="bbc-mirror">BBC记者博客：港中对垒是足球还是政治？</a>
 </h2>
