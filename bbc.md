@@ -21,7 +21,13 @@
 </h2>
 <p>由于担心球场安全，原计划在周二晚在德国汉诺威体育场举行的德国队和荷兰队的友谊赛在开赛前不到两小时被取消。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151117_cameron_syria_vote" target="bbc-mirror">卡梅伦称将说服议会空袭叙境内IS目标</a>
+</h2>
+<p>2013年，英国议会投票否决了英国对叙利亚阿萨德政权采取军事行动，以阻止其使用化学武器的建议。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_us_philippines_obama_see" target="bbc-mirror">奥巴马登菲律宾战舰 强调南海航行自由</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_south-china-sea_china" target="bbc-mirror">刘振民：中国在南海争议中“非常克制”</a>
 </h2>
 <p>中国外交部副部长刘振民表示，中国政府在南海争议中表现出了“极大的克制”，否则中国完全可以将他所称的其它国家占领的岛礁夺回来。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_hk_china_football_blog" target="bbc-mirror">BBC记者博客：港中对垒是足球还是政治？</a>
-</h2>
-<p>香港队和中国队将要在世界杯亚洲区C组预选赛的关键一战中相遇，两支在传统意义上都不算世界劲旅的球队在过去几个月里一直积聚着张力。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
