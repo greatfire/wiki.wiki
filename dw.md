@@ -47,7 +47,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7Qw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国副总理反对“战争论”</a>
 </h2>
@@ -100,7 +100,7 @@
 她说："我们拒绝德国军事介入。我们坚信，这（军事介入）完全是错误的回应。"瓦根克内希特表示，德国更应该承担起责任，为叙利亚冲突找到外交上的解决方案。此外，左翼党还呼吁联邦政府，应该加大对发展援助的投资力度。</p>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7OB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国足协新主席人选出炉</a>
 </h2>
@@ -315,7 +315,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H79J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎恐袭之后的德国：高度警觉，但不是害怕</a>
 </h2>
@@ -889,7 +889,7 @@ APEC会议前，习近平11月15日在土耳其安塔利亚举行的G20峰会上
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6sh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">G20峰会落幕：加强反恐 援助难民</a>
 </h2>
