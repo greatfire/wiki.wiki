@@ -40,7 +40,7 @@
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7MD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中港大战再度赛和 港迷继续嘘中国国歌</a>
 </h2>
@@ -125,7 +125,7 @@
 <em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">[摘编自其他媒体的内容，不代表德国之声的立场或观点]</em></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7H8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：双重标准可以休矣</a>
 </h2>
@@ -433,7 +433,7 @@ AFD民调成为第三大政党</p>
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H77w?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">APEC峰会在即，南海争议似隐似现</a>
 </h2>
