@@ -56,7 +56,7 @@
 在与奥朗德举行商谈后，美国务卿克里表示，鉴于IS发起的恐怖袭击，美国将加大打击圣战分子的力度。克里表态称："在黎巴嫩、埃及、安卡拉、土耳其和现在巴黎的这一切发生后，每个人都会理解我们为什么要加大打击其核心部分的力度，也就是他们策划这一切的地方。"</p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7Ty?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德荷足球友谊赛因安全原因临时取消</a>
 </h2>
@@ -71,7 +71,7 @@
 <span lang="ZH">在巴黎恐怖袭击事件中，足球场也是袭击目标之一。因此汉诺威警方加强了赛前的安全措施，大量全副武装的警员在市内巡逻。德国总理默克尔和其他一些政界要人都准备到汉诺威观看比赛。宣布比赛取消的消息时，其中一些人已经来到体育场，他们也被警方撤离。</span></p>
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7RG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国警方逮捕7名嫌疑人 当天获释</a>
 </h2>
@@ -213,7 +213,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7MD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中港大战再度赛和 港迷继续嘘中国国歌</a>
 </h2>
