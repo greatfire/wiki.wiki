@@ -21,7 +21,7 @@
 </h2>
 <p>2018年俄罗斯世界杯亚洲预选赛次圈C组赛事，香港代表队主场再次以0比0逼平中国国家队。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_un_chinese_dissidents" target="bbc-mirror">联合国“深切担忧”被泰国遣返中国异见人士</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>花一分钟，看世界各地动态。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_hk_china_football" target="bbc-mirror">世预赛：中国队再被香港逼平出线渺茫</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>11月16日周一，恐怖袭击已经过去两天，巴黎的天空有些阴霾，十多度的气温并不算十分寒冷，但嗖嗖的冷风让人不禁裹紧了外套。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151117_fooc_afghanistan_female_conductor" target="bbc-mirror">记者来鸿：梦想惊艳世界舞台的少女</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>台湾外交部表示，将修改《护照条例施行细则》，明定不能擅自变更护照封面。有民众质疑是针对已发放25万份的“台湾国”护照封面贴纸而修法。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_south-china-sea_china" target="bbc-mirror">刘振民：中国在南海争议中“非常克制”</a>
 </h2>
