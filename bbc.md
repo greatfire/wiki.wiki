@@ -69,7 +69,7 @@
 </h2>
 <p>法国官员说，在法国各地进行的突击搜捕中有23人被捕，数十件武器被收缴。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151116_vid_how_parisians_feel" target="bbc-mirror">视频：巴黎人如何表达对恐袭后的感受</a>
 </h2>
