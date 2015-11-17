@@ -43,7 +43,7 @@
 民宿网站Airbnb在巴黎恐怖袭击案发生后提供了灾难救急专页，用户在网页上可以提供在巴黎的免费住宿，有需求的用户也可以通过这个专页预订住宿。设置救灾专页的目的是为恐怖袭击案中遇难者和受伤者的家属在巴黎提供免费住处。</p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6wP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时提高恐怖威胁级别 取消友谊赛</a>
 </h2>
