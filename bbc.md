@@ -105,13 +105,13 @@
 </h2>
 <p>战火不休之地，豆蔻年华一样有凌云之志。这名酷爱音乐的少女战胜传统、偏见的束缚，不畏暴力，成为阿富汗第一位女指挥。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151117_press_hk_football_scs_apec" target="bbc-mirror">英媒：港中大战听嘘声·基督教能否中国化</a>
 </h2>
 <p>英国报纸17日与中国相关报道包括港中足球赛成为宣示对北京不满窗口，以及中国试图利用“基督教中国化”会“招安”地下教会的消息。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_hkreview_housing_policy" target="bbc-mirror">香港观察：评述董建华智库倡议的房屋政策</a>
 </h2>
