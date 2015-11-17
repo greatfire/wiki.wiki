@@ -17,6 +17,89 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H7IG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“北京继续允许酷刑”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国《日报》本周二（11月17日）发表了题为"北京继续允许酷刑"（Peking lässt weiterhin foltern）的文章，认为中国虽然形式上取消了"劳教"制度，但仍然有受害者表示遭遇了系统性的酷刑。如今，联合国反酷刑委员会将关注商讨这一问题。</p>
+<p>
+生活在北京的作者在文章开头写道："他在骗人吗？这是视而不见？还是他真的不知道这个国家的监狱里是什么情况？中国外交部发言人上周四否认系统性的实施酷刑在中国仍然是常规做法。在面对外国记者的提问时，他表示'中国法律命令禁止刑讯逼供……我们将继续改善有关人权和法律保护的规则，让每个人受到公平、平等的待遇。'"</p>
+<p>
+作者继续写道："有关指责确实很严重。大赦国际组织上周公开的纪录记载了许多囚犯在狱中受酷刑的情况。这一人权组织的报告内容令人震惊。不仅仅是监狱的情况非常糟糕。嫌犯经常要面对数个小时的审讯，挨打挨踢。不让他们睡觉，也不给他们提供水、食物和药品。他们必须在事先起草好的认罪书上签名。如果不服，警察就会动用其它的酷刑。"</p>
+<p>
+<b>中国官员必须做出回应</b></p>
+<p>
+本周二，联合国的反酷刑委员会在日内瓦关注中国监狱的现状。这个联合国委员会负责监督遵守联合国反酷刑公约的情况，将在讨论过程中注意到大赦国际以及其它人权组织的有关报告。中国1986年签署了反酷刑公约。所以，政府代表必须于本周三就相关指责做出回应。</p>
+<p>
+作者随后引述中国维权律师余文生在狱中遭遇酷刑的经历写道："余文生不是个别现象。仅今年一年，中国安全部门就逮捕了大约300名律师和其工作人员。许多人都表示遭受了酷刑和严重的虐待。大赦国际的中国问题专家潘嘉伟（Patrick Poon）表示：'如果律师都会受到酷刑的话，那在这个体系中的被告们还能抱什么希望呢？'"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18855952/17736285" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17736285_401,00.jpg" alt="Folter Asien Symbolbild Inszenierung UNSCHARF VERFREMDET" title="在中国，律师也免不了受酷刑折磨（摆拍资料图片）"></a>
+<p>在中国，律师也免不了受酷刑折磨（摆拍资料图片）</p>
+</div> <p>
+文章指出："中国国家领导人习近平三年前上台后，多次强调依法治国，承诺提高司法和政府机关的透明度。他取消了臭名昭著的'劳教所'。在那里盛行的酷刑手段本应一去不复返。但人权组织'人权观察'继续向中国发出严厉的指责。人权问题专家理查森（Sophie Richardson）批评称'酷刑仍然是中国的日常现实。'她呼吁中国政府回答，'为什么这些问题仍然存在'。"</p>
+<p>
+<b>律师们遭遇的酷刑待遇</b><br></p>
+<p>
+《法兰克福汇报》不久前也发文关注中国监狱里的酷刑问题。该报指出，虽然官方严禁实施酷刑，但在中国的监狱和拘留所中，犯人仍然会饱受折磨，在暴力下被迫认罪。大赦国际组织11月12日公布的一份报告指出，中国司法体系仍然相信那些通过虐待和酷刑手段所签署的认罪书。同时，那些为异议人士和国家机关为所欲为的受害者辩护的律师们也成为了被实施酷刑的对象。<br></p>
+<p>
+随后作者详细列举了几个受害律师的经历。包括"律师唐吉田原本计划2014年考察一处劳改机构的现状，他被捕后被绑在一个铁板凳上，挨打直至失去意识。一个来自湖南的律师声称，他被挂在一块木板上好几个小时。另外一名律师说，被戴上手铐的他要面对难以忍受的疼痛。国际大赦组织在报告中提及了37名中国律师，他们受到了酷刑包括不准睡觉、不准进食进水。"</p>
+<p>
+<em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">[摘编自其他媒体的内容，不代表德国之声的立场或观点]</em></p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1H7H8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：双重标准可以休矣</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）就在巴黎袭击事件发生的当日，中国公安部治安局的官方微博发布一条消息，称"新疆警方追击56天，全歼一批暴恐分子"，并配发了数张警察执行任务的照片。正当网民们称赞中国反恐得力时，相关微博、照片及报道被命令悉数删除。</p>
+<p>
+但是，这并不妨碍网民们在官方媒体的引导下，谴责西方媒体在报道新疆恐怖袭击时持双重标准。中国外交部长王毅在土耳其出席G20峰会期间，也呼吁"反恐要形成合力，致力于标本兼治，不能搞双重标准"。</p>
+<p>
+王毅部长、中国官媒和部分网民所称"双重标准"，显然是指西方媒体对中共的言论管控和少数民族政策持批评态度。事实上，正是因为西方媒体持同样的标准，才会发出这些批评。中国政府经常辩称"中国国情特殊"，倒是希望西方媒体对待中国持有别于本国的"特殊标准"。</p>
+<p>
+<strong>批评言论自由</strong></p>
+<p>
+据分析，那条在网络上一闪而过的"反恐捷报"，说的是9月发生在新疆阿克苏一宗矿山恐怖袭击。那场袭击导致40余人死亡。中国政府不想让民众了解新疆的真相，让人们相信目前的政策最有效地防止了恐怖袭击，因此严禁媒体报道。如有宣传需要，只允许转发新华社报道。</p>
+<p>
+试想，假如巴黎袭击事件发生之后，法国政府首先禁止媒体报道，强令各个媒体在规定位置完全照搬官方统一消息，而且消息不涉及袭击事件详情，不透露死亡和受伤人数，只说领导人如何高度重视，立即批示严肃处理，亲切看望伤员，武警战士英勇顽强，勇斗歹徒，军民团结如一人……西方媒体会怎么办？不用说，它们对法国政府发出的批评，一点儿也不会比批评中国政府少，甚至直到把当权者轰下台为止。</p>
+<p>
+当年"9.11"事件发生之后，美国媒体出现爱国主义倾向，很快受到学者和评论人的批评。若干年之后，这都还是新闻学院课堂上的反面教材。上次巴黎《查理周刊》编辑部遇袭，西方国家领导人表达团结反恐，也有不少文章表达了反思性批评。</p>
+<p>
+<strong>批评族群歧视</strong></p>
+<p>
+西方媒体对中国政府的另一个主要批评，是其歧视性的少数民族政策。在这方面，更不能说西方媒体双重标准。恐怖袭击发生之后，西方主流舆论都主张将恐怖分子和穆斯林、阿拉伯人、叙利亚人区分开来。中国官方从来将恐怖分子和"分裂分子"混为一谈，民间舆论则将其与新疆人、维吾尔族人划等号。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-18855882/18851740" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18851740_401,00.jpg" alt="Frankreich Paris Terroranschläge Trauer"></a>
+
+</div> 
+<p>
+一则受到很多人赞同的微博这样写道："当巴黎遭受恐怖袭击，全中国联合起来声援。当新疆遭到恐怖袭击，全国抵制新疆人。"且不说新疆人中有很多汉人、哈萨克人和其他民族人，就算是指的是维吾尔人，也是典型的族群歧视。这些不自知的错误言论，也是西方媒体批评中国政府歧视性宣传教育的例子。</p>
+<p>
+针对平民无差别杀戮的恐怖袭击，毫无疑问应该受到坚决的谴责与打击。但是，这并不意味着中国政府的民族政策不应该受到批评。我们同样可以假设，法国政府不管是占领一个民族地区还是在国内划定一片民族地区，允诺其自治却不允许该民族人在政府部门担任一把手官职，派遣大量军队和武警进行管制，限制该民族宗教活动，留胡子戴面纱可能会被判刑，该民族人外出旅行需要特别证件，甚至旅店、酒吧和网吧拒绝为其提供服务……西方媒体会怎么办？不用说，它们对法国政府发出的批评，同样一点儿也不会比批评中国政府少。</p>
+<p>
+西方社会的确有极端右翼分子，而且近年来有日趋活跃之势。他们有一些舆论平台，从那里可以听到对少数族群和外国人极端歧视和仇视的声音。他们形成组织，游行示威，甚至引发骚乱。他们还组成政党，谋求政治权力。但是，在言论开放的西方社会，主流舆论和政治力量，对极右倾向都坚决反对，并高度警惕。更多的时候，警察对付的是他们，而不是被他们歧视的少数民族。</p>
+<p>
+中国呼吁西方媒体持同一标准，这是值得肯定的诉求。这首先要求中共以西方政党同样的标准要求自己，中国政府要遵循普世人权准则。否则，同一标准从而谈起？</p>
+<p>
+<em>长平是中国资深媒体人、时事评论作家，现居德国。</em></p>
+<p>
+<em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
+
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H790?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">表情符"笑哭了"成为年度热词</a>
 </h2>
 <p>
@@ -60,7 +143,7 @@
 
 </p></p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7CA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国警方逮捕3名恐怖嫌疑人</a>
 </h2>
@@ -890,134 +973,6 @@ G20峰会就国际范围反恐合作中的一系列具体措施达成了一致�
 <p>据台湾《中央通讯社》相关报道，因为大陆网友对脸书十分陌生，围攻期间有人在网上询问怎样使用这个社交平台。有人在"天涯论坛"上发布了使用指南，指出，参与者除了多留言之外，还要多按赞，也可以对蔡英文的支持者"个别回复"。台湾《苹果日报》上周报道，台北市长柯文哲被问及蔡英文脸书账户被灌爆时，他先是疑惑问道，大陆现在可以用Facebook吗？后表示"欢迎"，并表示，凡事都有利弊，表面上蔡英文脸书被灌爆，但大陆脸书解禁，他倒是想看看发生什么事。</p>
 <p>
 本周一（11月16日），蔡英文公布她的竞选副手是台湾中央研究院副院长陈建仁。这一消息在她的脸书帐号上发布后也引来了大批回复，值得注意的是，也有一些简体留言的内容是给蔡英文加油打气，一些繁体留言有侮辱骂人的字眼。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H6dW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时怎么就成了“贼窝”？</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 柏林科学与政治基金会的恐怖问题专家迪法拉欧（Asiem El Difraoui）认为，比利时当局对当地极端势力监控、预防不力是一重要原因。他对德国之声表示，比利时国内弗莱芒语区和法语区长期对立，造成该国无暇去顾及伊斯兰极端势力。</p>
-<p>
-伦敦大学国王学院国际激进主义研究中心(ICSR)的一项研究显示，2011年底至2013年底期间，大约有1.1万名极端伊斯兰主义者涌入叙利亚或伊拉克参与圣战，其中大约有1/5是来自西欧地区，296人来自比利时。而人口为比利时八倍的德国，则"仅仅"为之"贡献"了240名圣战者。换言之，每百万名比利时居民中，就有27人成为了极端伊斯兰武装人员前往中东参与"圣战"，该比例位居全欧洲之首。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18853426/18195602" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18195602_404,00.jpg" alt="Belgien Anti-Terror-Einsatz 15.01.2015" title="2015年初，两名极端伊斯兰主义者被比利时警方击毙"></a>
-<p>2015年初，两名极端伊斯兰主义者被比利时警方击毙</p>
-</div> <p>
-<b>穷镇贼窝</b></p>
-<p>
-比利时东部小镇韦尔维耶(Verviers)就是一个典型例子。列日大学的研究团队在该镇进行了调查，想弄明白究竟是什么吸引人们去参加极端伊斯兰武装组织。</p>
-<p>
-韦尔维耶是比利时经济最为落后的地区之一，而且，当地5.3万居民中，大约15%具有移民背景。小镇上的居民国籍也五花八门，分别来自117个国家。比利时第二大的车臣人社区也位于韦尔维耶镇，这也被认为是一个伊斯兰极端武装人员扎堆的地方。</p>
-<p>
-2015年初，比利时警方接到预谋实施恐怖袭击的线索，因而对该地进行了先发制人的搜查。两名极端伊斯兰主义者用自动步枪向警察开火，随后被
-<a href="http://dw.com/zh/%E4%B8%A4%E5%90%8D%E6%B6%89%E5%AB%8C%E6%81%90%E6%80%96%E5%88%86%E5%AD%90%E5%9C%A8%E6%AF%94%E5%88%A9%E6%97%B6%E8%A2%AB%E5%87%BB%E6%AF%99/a-18195124">击毙</a>
-。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E8%B7%A8%E5%9B%BD%E8%BF%BD%E6%8D%95%E5%AB%8C%E7%8A%AF-%E6%B3%95%E5%9B%BD%E5%AF%B9%E5%8F%99is%E5%8F%91%E5%8A%A8%E7%A9%BA%E8%A2%AD/a-18852362" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧洲跨国追捕嫌犯 法国对叙IS发动空袭</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>巴黎系列恐袭发生后，多国正展开紧张的调查。法国已对一名在比利时出生的袭击嫌犯发出全球通缉。在加强边境检查的同时，法国对叙利亚境内"伊斯兰国"（IS）的重要据点发动空袭。 (16.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E8%AA%93%E8%A8%80%E6%B6%88%E7%81%AD%E6%95%8C%E4%BA%BA-%E7%BA%BF%E7%B4%A2%E6%8C%87%E5%90%91%E6%AF%94%E5%88%A9%E6%97%B6/a-18851240" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国誓言“消灭敌人” 线索指向比利时</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在经历了周五严重袭击后，法国政府表示将继续对“伊斯兰国”进行空袭，发誓“消灭敌人”。目前，调查人员已经发现第二辆作案汽车，推测可能有一组凶徒逃跑。同时发现的是，至少一名凶徒是10月初以难民身份入境欧盟的。 (15.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E6%A3%80%E6%96%B9%E5%88%97%E8%BD%A6%E6%9E%AA%E6%89%8B%E6%84%8F%E5%9B%BE%E5%AE%9E%E6%96%BD%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB/a-18672066" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国检方：列车枪手意图实施恐怖袭击</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>虽然法国最新列车枪击案的枪手一直否认自己和恐怖主义有关，但是巴黎检察官表示，最新的证据显示，嫌犯曾意图实施恐怖袭击，目前已对其正式展开司法调查。 (25.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AF%94%E5%88%A9%E6%97%B6%E5%BD%93%E5%B1%80%E5%9D%9A%E5%AE%9A%E5%8F%8D%E6%81%90/a-18195660" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">比利时当局:“坚定反恐”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>比利时政府称，在韦尔维耶的反恐行动已经结束，安全部队及时挫败了一起恐怖袭击图谋，显示了比利时反恐的坚定决心。
-(16.01.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%A4%E5%90%8D%E6%B6%89%E5%AB%8C%E6%81%90%E6%80%96%E5%88%86%E5%AD%90%E5%9C%A8%E6%AF%94%E5%88%A9%E6%97%B6%E8%A2%AB%E5%87%BB%E6%AF%99/a-18195124" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">两名涉嫌恐怖分子在比利时被击毙</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>比利时警方周四在韦尔维耶市（Vervier）东部展开反恐行动，两名恐怖分子被击毙，另一人被抓获。 (15.01.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>就业歧视助长极端势力</b></p>
-<p>
-在求职过程中，遭受歧视的其实不仅仅是极端穆斯林。比利时全国人口的6%是穆斯林。欧洲反种族主义组织的一项调查显示，即便他们以弗莱芒语或法语为母语，也依然会被视为外国人。2012年，那些在欧盟以外出生的人的失业率是比利时出生者的三倍。</p>
-<p>
-人权组织"大赦国际"则批评比利时当局没有为移民融入作出足够的努力。该组织2012年的一项调研指出，比利时的企业可以轻易地出于宗教原因拒绝一个求职者--尤其是佩戴头巾的女性穆斯林。而极端宗教组织则利用了这种现象，尝试向当事人灌输极端理念。</p>
-<p>
-<b>治标还是治本？</b></p>
-<p>
-尽管这些问题早已为人所知，但是比利时当局依然没有采取切实有效的移民融入措施，相反只是推行了一些样板政策装点门面。比如，安特卫普市2009年出台禁令，禁止在公众场合佩戴头巾。2011年，比利时大张旗鼓地在全国范围内颁布了禁止全身罩袍的法令，不论是在公交车上，还是在电影院里，公众场合身着罩袍的女性将被罚款137.50欧元。在全国20万名穆斯林女性中，迄今只有270人遭到罚款。</p>
-<p>
-除了罩袍禁令，比利时当局也选择和极端组织正面对抗。绵延数年的针对激进宗教组织"Sharia4Belgium"("比利时实行沙里亚教法")的审判为公众广为关注。该组织2012年被正式禁止。2014年，该组织首脑被判12年监禁。比利时也在不断提高安保级别。2015年初，该国发生了多起袭击，比利时政府再次提高反恐警戒，并且加大了对电话通信的监听力度。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18853426/18478508" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18478508_404,00.jpg" alt="GMF 2015 WS56 Asiem El Difraoui" title="柏林科学与政治基金会恐怖问题专家迪法拉欧"></a>
-<p>柏林科学与政治基金会恐怖问题专家迪法拉欧</p>
-</div> <p>
-恐怖问题专家迪法拉欧则认为，巴黎袭击案发生之后，比利时政府更应该加倍努力促使穆斯林真正融入当地社会，这才是消除滋生极端伊斯兰势力土壤的前提。他指出，如果有必要的话，外国应该就此向比利时施压，"要是比利时今后依旧这么无所作为的话，光法国就绝对不会答应。"</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H6b1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔或携内阁集体观战"德荷比赛"</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国国家足球队、德国总理默克尔及联邦各部长的这一举动无疑是对恐怖主义的一次"示威"。11月13日，巴黎发生震惊世界的系列恐怖袭击造成超过120人遇难。当晚德国足球队与法国足球队的比赛现场，曾有自杀式袭击者在体育馆入口及附近引爆炸弹。在经过几天的"缓冲"后，周二（11月16日），勒夫将带领德国国家队如期与荷兰队进行热身赛。</p>
-<p>
-德国《图片报》（Bild）报道称，除总理默克尔外，甚至其全体内阁成员都将出现在看台。</p>
-<p>
-周日（11月15日），德国足协在同协会高层及国家队教练勒夫（ Joachim Löw）和球队经理比尔霍夫（Oliver Bierhoff）达成内部一致后决定，周二晚间在汉诺威的比赛照常举行。</p>
-<p>
-比尔霍夫表示，"我们将和法国人民及遇难者家属站在一起。"</p>
-<p>
-德国足协临时主席劳巴尔（Reinhard Rauball)在足协发布的一份声明中表示，"我们要转递的信息是明确的：我们不会被恐怖主义吓倒。"</p>
-<p>
-足协另一名临时主席科赫（Rainer Koch）也表示，"恐怖主义决不会取得胜利。"</p>
-<p>
-<b>汉诺威期待默克尔的到来</b></p>
-<p>
-德国《图片报》引述德国社民党主席、联邦经济部长加布里尔（Sigmar Gabriel）称，"尤其是现在，我们不能向恐怖主义示弱。"</p>
-<p>
-德国足协临时主席科赫在德国电视二台表示，"民主必须有抵抗力。我们必须共同打击恐怖主义。而足球在这一刻具有重要的社会政治功能。"</p>
-<p>
-同时，荷兰足协对德国足协如期举行比赛的决定表示欢迎。荷兰足协一名发言人说，"我们认为这是一个很好的决定，我们很期待这场比赛，尽管在巴黎发生系列恐怖袭击这一刻，用'喜悦'（来形容此刻心情）绝对是一个错误的描述。"他表示，这是一个重要也是正确的决定，是表达不向恐怖主义低头的决心。</p>
-
 
 </p>
 <p>
