@@ -27,13 +27,13 @@
 </h2>
 <p>上周五发生在巴黎的连环袭击事件，在中国社交媒体上重燃“应该如何对待中国西北部有恐怖份子嫌疑族群”的讨论。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_paris_attacks_us_kissinger" target="bbc-mirror">特写：基辛格如何看待巴黎连环袭击？</a>
 </h2>
 <p>美国前国务卿基辛格（Henry Kissinger）周一（11月16日）在华盛顿说，他认为巴黎袭击对欧洲的未来提出了一个真正的挑战。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_paris_attacks_us_syrian_refugees" target="bbc-mirror">巴黎袭击案：美国十多州拒绝接受叙利亚难民</a>
 </h2>
