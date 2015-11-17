@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_us_philippines_obama_see" target="bbc-mirror">奥巴马登菲律宾战舰 强调南海航行自由</a>
+</h2>
+<p>奥巴马出席亚太经合组织峰会之际，登上菲律宾“德尔毕拉尔”号巡逻舰参观，他表示美国会确保亚洲海域的航行自由。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_hk_china_football_cup" target="bbc-mirror">世预赛：香港队二度逼平中国队再创奇迹</a>
 </h2>
 <p>2018年俄罗斯世界杯亚洲预选赛次圈C组赛事，香港代表队主场再次以0比0逼平中国国家队。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_paris_attacks_china_netizens_xinjiang" target="bbc-mirror">中国网民在巴黎袭击事件后呼吁重审新疆议题　</a>
 </h2>
 <p>上周五发生在巴黎的连环袭击事件，在中国社交媒体上重燃“应该如何对待中国西北部有恐怖份子嫌疑族群”的讨论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_paris_attacks_us_kissinger" target="bbc-mirror">特写：基辛格如何看待巴黎连环袭击？</a>
-</h2>
-<p>美国前国务卿基辛格（Henry Kissinger）周一（11月16日）在华盛顿说，他认为巴黎袭击对欧洲的未来提出了一个真正的挑战。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
