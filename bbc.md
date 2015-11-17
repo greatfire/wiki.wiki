@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_un_chinese_dissidents" target="bbc-mirror">联合国“深切担忧”被泰国遣返中国异见人士</a>
+</h2>
+<p>联合国没有透露被遣返中国异见人士的身份，但中国活动人士认为他们包括‎董广平和江野飞。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151117_vid_1_min_today" target="bbc-mirror">视频：一分钟看世局</a>
 </h2>
 <p>花一分钟，看世界各地动态。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_hk_china_football" target="bbc-mirror">世预赛：中国队再被香港逼平出线渺茫</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>11月16日周一，恐怖袭击已经过去两天，巴黎的天空有些阴霾，十多度的气温并不算十分寒冷，但嗖嗖的冷风让人不禁裹紧了外套。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151117_fooc_afghanistan_female_conductor" target="bbc-mirror">记者来鸿：梦想惊艳世界舞台的少女</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>台湾外交部表示，将修改《护照条例施行细则》，明定不能擅自变更护照封面。有民众质疑是针对已发放25万份的“台湾国”护照封面贴纸而修法。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_south-china-sea_china" target="bbc-mirror">刘振民：中国在南海争议中“非常克制”</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_paris_attacks_us_syrian_refugees" target="bbc-mirror">巴黎袭击案：美国十多州拒绝接受叙利亚难民</a>
-</h2>
-<p>巴黎连环袭击事件发生后，由于担心安全问题，美国有十多个州已表示将拒绝接受叙利亚难民。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_paris_attacks_us_syrian_refugees" target="bbc-mirror">巴黎袭击：美国十多州拒绝接受叙利亚难民</a>
 </h2>
 <p>巴黎连环袭击事件发生后，由于担心安全问题，美国有十多个州已表示将拒绝接受叙利亚难民。</p>
 <p>
