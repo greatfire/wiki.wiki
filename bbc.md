@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_paris_attacks_security_service" target="bbc-mirror">巴黎袭击：官方已调动11.5万名安保人员</a>
+</h2>
+<p>法国内政部长卡泽纳夫表示，在巴黎袭击案发生后，法国政府至今已经在全国调动了11.5万安保人员搜捕涉嫌袭击者。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_russia_terror_act" target="bbc-mirror">俄安全首脑：客机坠毁西奈因“恐怖袭击”</a>
 </h2>
 <p>俄罗斯联邦安全局局长向总统普京报告说，10月底在埃及西奈坠毁的俄航A321航班残骸中发现“外来爆炸物痕迹”。</p>
@@ -63,13 +69,13 @@
 </h2>
 <p>巴黎连环袭击事件发生后，由于担心安全问题，美国有十多个州已表示将拒绝接受叙利亚难民。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_paris_attacks_us_syrian_refugees" target="bbc-mirror">巴黎袭击：美国十多州拒绝接受叙利亚难民</a>
 </h2>
 <p>巴黎连环袭击事件发生后，由于担心安全问题，美国有十多个州已表示将拒绝接受叙利亚难民。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_uk_attack_defence" target="bbc-mirror">分析：英国准备好应付可能发生的袭击吗？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_paris_latest" target="bbc-mirror">巴黎市民生活大致恢复正常</a>
 </h2>
 <p>BBC中文网在巴黎特约记者报道，法国人带着沉痛心情哀悼上周五巴黎恐怖攻击受害者，今天周一( 16日) 首都居民的生活大致恢复正常。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_police_hunt_france" target="bbc-mirror">巴黎恐袭后警方全国各地行动逮捕了23人</a>
-</h2>
-<p>法国官员说，在法国各地进行的突击搜捕中有23人被捕，数十件武器被收缴。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
