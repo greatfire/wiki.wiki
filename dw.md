@@ -88,7 +88,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H754?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国举行融合峰会 选项党民调支持率上升</a>
 </h2>
@@ -516,7 +516,7 @@ APEC会议前，习近平11月15日在土耳其安塔利亚举行的G20峰会上
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6sh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">G20峰会落幕：加强反恐 援助难民</a>
 </h2>
