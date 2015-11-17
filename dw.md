@@ -17,6 +17,34 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H6za?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前往巴黎的游客现在需要注意什么？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）上周末巴黎发生系列恐怖袭击案以来，巴黎城中著名景点埃菲尔铁塔一直处于对游客关闭的状态。以往这处地标性的景点每天都会迎来1.5万至2万名游客。巴黎郊外的迪斯尼乐园到本周二也都关门谢客。但是卢浮宫从周一下午起重新开门迎接参观者的到来。</p>
+<p>
+法国总统奥朗德上周五夜间宣布法国进入紧急状态，并且此后的三天为国家哀悼日。很多旅游景点、咖啡馆和饭馆上周末都关门不营业。</p>
+<p>
+<b>公共交通正常运行</b></p>
+<p>
+巴黎机场以及火车站、地铁站运营正常。不过乘客需要接受严格的证件以及行李检查，因此出行所需时间要比平日里更长。安全部门还加强了对巴黎一些重点街道和高速公路的监控。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18854794/18429758" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18429758_401,00.jpg" alt="Bildergalerie Eiffelturm Scheinwerfer Austausch"></a>
+
+</div> <p>
+<b>旅行社鼎力相助</b></p>
+<p>
+德国两家大型旅行社TUI和Thomas Cook为顾客提供免费取消巴黎游的服务。汉莎公司也表示，到周三为止，顾客可以免费改订机票。</p>
+<p>
+民宿网站Airbnb在巴黎恐怖袭击案发生后提供了灾难救急专页，用户在网页上可以提供在巴黎的免费住宿，有需求的用户也可以通过这个专页预订住宿。设置救灾专页的目的是为恐怖袭击案中遇难者和受伤者的家属在巴黎提供免费住处。</p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H6wP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时提高恐怖威胁级别 取消友谊赛</a>
 </h2>
 <p>
@@ -40,7 +68,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6w2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国计划向欧盟伙伴求助打击IS</a>
 </h2>
@@ -878,35 +906,6 @@ rechts
 <p>
 《柏林报》援引柏林安保部门称，据估测，德国本土的伊斯兰极端危险分子的人数没有太大波动，仍在300人左右，与今年年初《查理周刊》血案发生时基本持平。</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H66i?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">浙江丽水山体滑坡事故遇难人数增加</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）包括"央视新闻"在内的中国官方媒体本周日（11月15日）报道称，救援人员于当天下午在浙江丽水山体滑坡现场又找到三位遇难者。截至目前，遇难人数已升至21人，16人失联，1人在医院接受治疗。目前，抢险救灾工作还在进行。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18851392/18851367" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18851367_401,00.jpg" alt="China Erdrutsch in Lishui" title="救援工作连夜进行"></a>
-<p>救援工作连夜进行</p>
-</div> <p>
-中国媒体报道称，13日22时50分许，浙江省丽水市莲都区雅溪镇里东村发生山体滑坡，半个村庄被掩埋在土里。中国政府组织军队和地方救援力量共2300余人，搜救犬7只，大型机械30余台，专业救援车辆33辆，开展搜救工作。至14日中午，生命探测仪探测到塌方体中仍有生命迹象。各方救援人员正用大型机械和徒手扒开土石的方法进行搜救。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18851392/18851362" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18851362_401,00.jpg" alt="China Erdrutsch in Lishui" title="山体滑坡塌方量30余万立方米，导致27户房屋被埋"></a>
-<p>山体滑坡塌方量30余万立方米，导致27户房屋被埋</p>
-</div> <p>
-报道显示，据目前初步掌握情况，山体滑坡塌方量30余万立方米，导致27户房屋被埋，21户房屋进水。因事发在深夜，当地绝大多数居民都已经睡下。雅溪镇里东村原名岭东，位于莲都区西北部，村边上就是金丽温高速公路和丽雅公路。里东村整体村域面积约7平方公里，村庄占地面积150亩。全村现有户籍人口1550人，其中常住人口600人，外出务工人口950人。30户受灾村民将先获保险赔付2.25万。目前事发处仍存在再次塌方的危险，周边300多名村民已得到撤离安置。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
