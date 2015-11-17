@@ -157,7 +157,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7MD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中港大战再度赛和 港迷继续嘘中国国歌</a>
 </h2>
