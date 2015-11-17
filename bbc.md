@@ -51,7 +51,7 @@
 </h2>
 <p>各种证据显示，最近在巴黎发生的暴力袭击有可能发生在伦敦，英国安保主管们也为这一可能性做好了策划。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151116_sports_hongkong_china_world_cup" target="bbc-mirror">中港世足大战在即 逾千警力安保戒备</a>
 </h2>
