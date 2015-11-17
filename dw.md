@@ -88,7 +88,80 @@
 
 </p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1H79J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎恐袭之后的德国：高度警觉，但不害怕</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德法边界以及德法之间的航班目前都加强了检查力度。比平时更多的警察被派遣到德国的火车站和机场执行任务，他们全副武装，毫不掩饰佩带的武器。联邦内政部的一名发言人说，事关德国的安全，每个线索都不会放过。距离政府区仅数米开外，施普雷河里，警方的一艘巡逻艇正在严格检查每一寸河道。这里是政府的心脏地带，办公大楼一座紧连另一座。帝国议会大厦的执勤保安，仔细盘查每一位来访者。然而，气氛井然有序，毫不慌张。外交部大楼前，法国国旗下半旗致哀，德国向法国显示团结。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BA%A0%E7%BB%93%E7%9A%84%E5%BE%B7%E5%9B%BD%E9%98%9F%E4%B8%BB%E5%B8%85%E5%8B%92%E5%A4%AB/a-18854898" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">纠结的德国队主帅勒夫</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国国家队主教练勒夫身经百战，但周二晚对荷兰的友谊赛却令他心情沉重。面对这场象征大于实质的比赛，他不希望现场响起呐喊与喝彩。 (17.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%81%90%E6%80%96%E4%B8%BB%E4%B9%89%E7%9A%84%E4%BB%A3%E4%BB%B7/a-18854866" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">恐怖主义的代价</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>除了对生命的残杀以及最直接的物质损失，巴黎恐怖袭击案也给该国造成严重的经济后果。旅游业和零售业将首当其冲受到重创。 (17.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E8%AE%A1%E5%88%92%E5%90%91%E6%AC%A7%E7%9B%9F%E4%BC%99%E4%BC%B4%E6%B1%82%E5%8A%A9%E6%89%93%E5%87%BBis/a-18854574" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国计划向欧盟伙伴求助打击IS </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>巴黎遭遇恐袭后，欧盟各国防长周二将会举行会议。普遍认为，届时，法国将会正式向欧盟国家寻求帮助。同一天，美国国务卿克里将与法国总统奥朗德在巴黎会晤，商讨反恐计划。 (17.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/g20%E5%B3%B0%E4%BC%9A%E8%90%BD%E5%B9%95%E5%8A%A0%E5%BC%BA%E5%8F%8D%E6%81%90-%E6%8F%B4%E5%8A%A9%E9%9A%BE%E6%B0%91/a-18854367" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">G20峰会落幕：加强反恐 援助难民</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在巴黎恐怖袭击事件的阴影下，在土耳其举行的20国集团峰会周一落下帷幕。与会各国同意在打击恐怖主义和援助难民方面采取更多措施，加强合作。
+(16.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+人们的警觉虽已提到很高的程度，但联邦政府还没有通报具体的危险。在接受电视一台采访时，联邦司法部长马斯（Heiko Maas）说，德国目前受到的威胁并没有比巴黎袭击前更严峻；德国也是恐怖主义袭击的目标，"不过是一个抽象的目标。"他保证说，极端伊斯兰阵营的"潜在危害者"受到严格的监督；同法国安全部门的合作"非常密切"。他还对法国警方侦破恐怖袭击案的快速进展给予了赞赏。</p>
+<p>
+<b>德国不参与军事行动</b></p>
+<p>
+德国联邦政府没有因为巴黎遭遇恐怖袭击而转变立场。德国奉行的政策是，向位于伊拉克北部同IS作战的库尔德游击队提供武器，但德国不介入叙利亚战争。德国外长施泰因迈尔认为，联合国安理会最终达成一项叙利亚决议的机会在增大，他的理由是，上周六有关叙利亚的谈判带来希望，自始至终充满了一种建设性气氛，这也是由于巴黎恐怖袭击造成的影响。</p>
+<p>
+在维也纳国际会议期间，人们为叙利亚的政治过渡进程制定了时间表，6个月之内，叙利亚就将组建过渡政府。施泰因迈尔表示，会议期间各方立场不再针锋相对。那么，德国出动军队的可能性有多大？默克尔总理对此避而不答，但指出，叙利亚的政治过渡进程将会带来停火的局面。而法国则引用自卫原则向盘踞在叙利亚的IS发动了空袭。IS声称对巴黎袭击案负责。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18855397/18853504" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18853504_401,00.jpg" alt="Deutschland Trauer nach Anschlag in Paris" title="法国驻柏林使馆前"></a>
+<p>法国驻柏林使馆前</p>
+</div> <p>
+<b>向恐怖主义说不</b></p>
+<p>
+周二晚，默克尔总理同其他内阁成员一道前往汉诺威观看德国同荷兰的一场友谊足球赛，向伊斯兰恐怖主义说"不"。周五巴黎连环袭击案是以袭击"法兰西体育场"开始的，当时正在进行德法两国的友谊足球赛，奥朗德总统和施泰因迈尔外长就在场内的贵宾席上。比赛结束后，德国球员们都没有离开球场并在那里的地下室过夜。</p>
+<p>
+期间曾有过取消周二汉诺威赛事的考虑。不过后来荷兰内政部长比斯托雷斯（Boris Pistorius）表示，"我们要告诉世界，告诉恐怖分子：我们不会低下头。"德国副总理、社民党主席加布里尔建议，为显示同法国团结一致，在球场上演奏法国国歌马赛曲。</p>
+
+</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H754?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国举行融合峰会 选项党民调支持率上升</a>
 </h2>
@@ -993,52 +1066,6 @@ rechts
 <p>
 巴黎上周五遭到恐怖袭击，造成至少132人死亡。事情发生后，许多中国网友表示微信朋友圈被"刷屏"。在微博上，这个话题也引起了关注和热议。有网友发出感慨、为遇难者祈祷。也有人借此事件指责中国的信息不透明，表示："要是发生在天朝，估计没几个人知道"。也有网民也借此对维族人发出攻击，指责穆斯利是激进分子，在互联网上引起了激烈的争辩，其中不乏极端的对骂之声。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H6Tr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“真正的问题在于圣战，而非难民”</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)德国福音教会(EKD)主席贝特福德-施特罗姆(Heinrich Bedford-Strohm)对媒体表示，这次袭击不应该被利用为迫使难民政策转变的工具；在有关袭击以及难民的讨论中，"人"始终应该占据核心位置。他强调，巴黎袭击并没有"改变一切"。</p>
-<p>
-福音教会主席的这番表态和巴伐利亚州财政部长索德尔（Markus Söder）针锋相对。这位保守派阵营的基社盟人士此前说，巴黎袭击"改变了一切"，并要求彻底终结"完全敞开大门之政策"。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18852827/18759623" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18759623_404,00.jpg" alt="Markus Söder " title="索德尔：立刻终结完全敞开大门之政策"></a>
-<p>索德尔：立刻终结完全敞开大门之政策</p>
-</div> <p>
-科隆天主教区红衣主教沃尔基(Rainer Maria Woelki)呼吁大家保持清醒。他在科隆地方报纸《快报》上撰文指出，世界并非是按照宗教或者文化而划分界线的，真正的区别在于"自由或者不自由"；红衣主教呼吁，巴黎遭袭后，大家不应作出"没有头脑、没有尊严"的反应。德国各州内政部长联席会议主席列文茨(Roger Lewentz)也指出，不应在匆忙间作出过快的反应。</p>
-<p>
-德国绿党议员布兰特纳(Franziska Brantner)则认为，公众应将讨论的重点放在来自欧洲本土的极端圣战主义者，而非难民。柏林科学与政治基金会的恐怖问题专家迪法拉欧（Asiem El Difraoui）也持同样的观点。他说，警方缺少针对性的培训，公众总体上对这些人极端思想的形成知之甚少。迪法拉欧在接受《法兰克福汇报》采访时指出，这些极端思想通常和真正的伊斯兰教义没有什么关联，而是"很快让人成为圣战主义者 "。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18852827/17936873" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17936873_404,00.jpg" alt="Amtseinführung Kölner Erzbischof Kardinal Rainer Maria Woelki" title="科隆红衣主教：世界并非是按照宗教或者文化而划分界线的，真正的区别在于自由或者不自由"></a>
-<p>科隆红衣主教：世界并非是按照宗教或者文化而划分界线的，真正的区别在于"自由或者不自由"</p>
-</div> <p>
-周一早晨的德国电视一台晨间节目中，作客的宗教极端思潮研究专家诺伊曼(Peter Neumann)指出，"伊斯兰国"想让外界承认它才代表了真正的伊斯兰教，"但实际上它根本不是"。诺伊曼指出，"伊斯兰国"认为自己处于战争状态，因此(欧洲国家的)操之过急的反应或者强硬的宣战言辞会正中极端分子的下怀。</p>
-<p>
-一天前，德国总统高克发表讲话时，使用了"战争"一词。他说，"我们生活在这样一个时代，在这个时代下我们为成为一种新形式战争牺牲品的人们惋惜。"</p>
-<p>
-同样作客德国电视一台晨间节目的德国司法部长马斯(Heiko Maas)则强调，通过常规手段无法赢得这场战争。同时他也认为，不应当草率地将恐怖袭击与难民问题联系起来；在自杀式袭击者身边
-<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E8%A2%AD%E5%87%BB%E6%A1%88-%E4%B8%80%E6%81%90%E6%80%96%E5%88%86%E5%AD%90%E6%8C%81%E6%9C%89%E5%8F%99%E5%88%A9%E4%BA%9A%E6%8A%A4%E7%85%A7/a-18849198">发现的叙利亚护照</a>
-也有可能是"伊斯兰国"故意放置的。马斯说，目前"还没有任何确切证据"指出恐怖主义与难民之间存在关联。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18852827/18462703" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18462703_404,00.jpg" alt="Aiman Mazyek" title="德国穆斯林中央理事会主席：难民不是带来恐怖主义的人，而是试图逃离恐怖主义的人"></a>
-<p>德国穆斯林中央理事会主席：难民不是带来恐怖主义的人，而是试图逃离恐怖主义的人</p>
-</div> <p>
-德国穆斯林中央理事会主席马兹耶克(Aiman Mazyek)也持相似的观点。他认为，不应当把恐怖袭击与难民涌入混为一谈。马兹耶克指出，许多难民正是因为想要逃离恐怖分子，才希望来"和平、安全、法治、民主的德国"生活。他强调，"难民不是带来恐怖主义的人，而是试图逃离恐怖主义的人。"</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
