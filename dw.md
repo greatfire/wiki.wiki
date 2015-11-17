@@ -56,7 +56,7 @@
 在与奥朗德举行商谈后，美国务卿克里表示，鉴于IS发起的恐怖袭击，美国将加大打击圣战分子的力度。克里表态称："在黎巴嫩、埃及、安卡拉、土耳其和现在巴黎的这一切发生后，每个人都会理解我们为什么要加大打击其核心部分的力度，也就是他们策划这一切的地方。"</p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7Ty?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德荷足球友谊赛因安全原因临时取消</a>
 </h2>
@@ -188,7 +188,7 @@
 她说："我们拒绝德国军事介入。我们坚信，这（军事介入）完全是错误的回应。"瓦根克内希特表示，德国更应该承担起责任，为叙利亚冲突找到外交上的解决方案。此外，左翼党还呼吁联邦政府，应该加大对发展援助的投资力度。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7OB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国足协新主席人选出炉</a>
 </h2>
@@ -403,7 +403,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H79J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎恐袭之后的德国：高度警觉，但不是害怕</a>
 </h2>
