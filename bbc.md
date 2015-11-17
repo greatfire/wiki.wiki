@@ -21,7 +21,7 @@
 </h2>
 <p>长年从事中国游客赴欧旅游的欧美嘉旅行社工作人员告诉BBC中文网记者，建议游客避开即将到来的圣诞假期，考虑在明年1月以后再前往法国等欧洲国家旅游。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_paris_attacks_security_service" target="bbc-mirror">巴黎袭击：官方已调动11.5万名安保人员</a>
 </h2>
@@ -32,6 +32,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_russia_terror_act" target="bbc-mirror">俄安全首脑：客机坠毁西奈因“恐怖袭击”</a>
 </h2>
 <p>俄罗斯联邦安全局局长向总统普京报告说，10月底在埃及西奈坠毁的俄航A321航班残骸中发现“外来爆炸物痕迹”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151117_coc_nursary" target="bbc-mirror">大家谈中国：全面二孩“入园”会难上加难吗？</a>
+</h2>
+<p>二孩的全面放开，肯定会带来一个新的入园高峰。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_us_paris_law" target="bbc-mirror">美中情局长：巴黎袭击不会是单一事件</a>
 </h2>
 <p>美国中情局局长布伦南表示，他不认为巴黎连环袭击是单一事件。他说对事件不感到惊讶，但是情报部门正面临多重挑战。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_us_paris_law" target="bbc-mirror">美中情局长：巴黎袭击不会是一次性事件</a>
-</h2>
-<p>美国中情局局长布伦南表示，他不认为巴黎连环袭击是一次性事件。他说对事件不感到惊讶，但是情报部门正面临多重挑战。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
