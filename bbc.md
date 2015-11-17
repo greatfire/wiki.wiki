@@ -21,7 +21,7 @@
 </h2>
 <p>为应对前所未有网络袭击，英国财相奥斯本将增加英国打击网络犯罪的经费，到2020年达19亿英镑。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151117_vid_paris_muslim" target="bbc-mirror">视频：法国穆斯林如何看巴黎攻击事件？</a>
 </h2>
