@@ -105,7 +105,7 @@
 </h2>
 <p>11月16日周一，恐怖袭击已经过去两天，巴黎的天空有些阴霾，十多度的气温并不算十分寒冷，但嗖嗖的冷风让人不禁裹紧了外套。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151117_fooc_afghanistan_female_conductor" target="bbc-mirror">记者来鸿：梦想惊艳世界舞台的少女</a>
 </h2>
