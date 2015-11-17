@@ -52,7 +52,7 @@
 <em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">[摘编自其他媒体的内容，不代表德国之声的立场或观点]</em></p>
 </p>
 <p>
-	<small> ============== 7分钟前</small>
+	<small> ============== 12分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7H8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：双重标准可以休矣</a>
 </h2>
@@ -98,7 +98,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H790?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">表情符"笑哭了"成为年度热词</a>
 </h2>
@@ -143,7 +143,7 @@
 
 </p></p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7CA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国警方逮捕3名恐怖嫌疑人</a>
 </h2>
@@ -535,7 +535,7 @@ APEC会议前，习近平11月15日在土耳其安塔利亚举行的G20峰会上
 在印度出生、后在英国长大的作家萨尔曼·拉什迪1988年出版小说《撒旦诗篇》后，声名如日中天。评论认为，该书有很高的文学价值。但伊斯兰世界则指责这本书亵渎真主。1989年4月，伊朗革命领导人霍梅尼呼吁穆斯林民众对这名作家执行死刑并悬赏280万美元。拉什迪此后受到警方更严格的保护，隐藏踪迹直到1999年。《查理周刊》遭袭击事件后，拉什迪立即发表严词谴责。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H72K?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"发审皇帝"下台  落马关键词"令计划"？</a>
 </h2>
@@ -681,7 +681,7 @@ APEC会议前，习近平11月15日在土耳其安塔利亚举行的G20峰会上
 民宿网站Airbnb在巴黎恐怖袭击案发生后提供了灾难救急专页，用户在网页上可以提供在巴黎的免费住宿，有需求的用户也可以通过这个专页预订住宿。设置救灾专页的目的是为恐怖袭击案中遇难者和受伤者的家属在巴黎提供免费住处。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6wP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时提高恐怖威胁级别 取消友谊赛</a>
 </h2>
