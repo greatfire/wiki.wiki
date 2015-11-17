@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_paris_attacks_us_syrian_refugees" target="bbc-mirror">巴黎袭击：美国十多州拒绝接受叙利亚难民</a>
+</h2>
+<p>巴黎连环袭击事件发生后，由于担心安全问题，美国有十多个州已表示将拒绝接受叙利亚难民。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_uk_attack_defence" target="bbc-mirror">分析：英国准备好应付可能发生的袭击吗？</a>
+</h2>
+<p>各种证据显示，最近在巴黎发生的暴力袭击有可能发生在伦敦，英国安保主管们也为这一可能性做好了策划。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151116_sports_hongkong_china_world_cup" target="bbc-mirror">中港世足大战在即 逾千警力安保戒备</a>
 </h2>
 <p>香港队将在周二进行的世界杯预选赛上迎战国足，香港当局正为这场比赛布置严格的安保措施。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151116_china_land_slide" target="bbc-mirror">浙江山体滑坡25人遇难 搜救仍在进行</a>
 </h2>
 <p>在浙江省发生山体滑坡的村庄2,000多搜救人员正在寻找幸存者，滑坡至少造成25人死亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151116_cr_xijinping_diplomacy" target="bbc-mirror">点评中国：习近平时代中国外交的十大特色</a>
-</h2>
-<p>习近平接掌政权后，完全抛弃了江泽民和胡锦涛时期的外交政策，目前的外交政策更主动、自信，而且更重视国际制度建设的参与。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151116_china_beijing_financial_street_official_investigated" target="bbc-mirror">北京金融街控股两名董事接受官方调查</a>
-</h2>
-<p>金融街控股是北京西城区最大的国有商业地产公司。被调查者之一王功伟是金融街投资集团与金融街的创始人，曾任金融街控股董事长。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
