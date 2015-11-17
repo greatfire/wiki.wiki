@@ -51,7 +51,7 @@
 </h2>
 <p>香港队将在周二进行的世界杯预选赛上迎战国足，香港当局正为这场比赛布置严格的安保措施。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_paris_attack_mastermind" target="bbc-mirror">巴黎枪击案：一比利时极端分子或是主谋</a>
 </h2>
