@@ -51,7 +51,7 @@
 </h2>
 <p>2018年俄罗斯世界杯亚洲预选赛次圈C组赛事，香港代表队主场再次以0比0逼平中国国家队。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_un_chinese_dissidents" target="bbc-mirror">联合国“深切担忧”被泰国遣返中国异见人士</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>好莱坞男星查理·辛承认携带艾滋病毒四年，但否认将病毒传给任何人。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151117_uk_cyber_security" target="bbc-mirror">英国财相警告IS正在策划极端网络攻击</a>
 </h2>
 <p>为应对前所未有网络袭击，英国财相奥斯本将增加英国打击网络犯罪的经费，到2020年达19亿英镑。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151117_vid_paris_muslim" target="bbc-mirror">视频：法国穆斯林如何看巴黎攻击事件？</a>
 </h2>
