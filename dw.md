@@ -56,7 +56,7 @@
 在与奥朗德举行商谈后，美国务卿克里表示，鉴于IS发起的恐怖袭击，美国将加大打击圣战分子的力度。克里表态称："在黎巴嫩、埃及、安卡拉、土耳其和现在巴黎的这一切发生后，每个人都会理解我们为什么要加大打击其核心部分的力度，也就是他们策划这一切的地方。"</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7Ty?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德荷足球友谊赛因安全原因临时取消</a>
 </h2>
@@ -135,7 +135,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7Qw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国副总理反对“战争论”</a>
 </h2>
@@ -476,7 +476,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H79J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎恐袭之后的德国：高度警觉，但不害怕</a>
 </h2>
@@ -549,7 +549,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H754?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国举行融合峰会 选项党民调支持率上升</a>
 </h2>
