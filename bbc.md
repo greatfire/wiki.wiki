@@ -63,7 +63,7 @@
 </h2>
 <p>BBC中文网在巴黎特约记者报道，法国人带着沉痛心情哀悼上周五巴黎恐怖攻击受害者，今天周一( 16日) 首都居民的生活大致恢复正常。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_police_hunt_france" target="bbc-mirror">巴黎恐袭后警方全国各地行动逮捕了23人</a>
 </h2>
