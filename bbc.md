@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_paris_attacks_schools" target="bbc-mirror">受袭后的巴黎：寻常校园中的不寻常</a>
+</h2>
+<p>11月16日周一，恐怖袭击已经过去两天，巴黎的天空有些阴霾，十多度的气温并不算十分寒冷，但嗖嗖的冷风让人不禁裹紧了外套。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_taiwan_passport_stickers" target="bbc-mirror">台湾外交部预告修法“台湾国护照贴纸”将违法</a>
 </h2>
 <p>台湾外交部表示，将修改《护照条例施行细则》，明定不能擅自变更护照封面。有民众质疑是针对已发放25万份的“台湾国”护照封面贴纸而修法。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_police_hunt_france" target="bbc-mirror">巴黎恐袭后警方全国各地行动逮捕了23人</a>
 </h2>
 <p>法国官员说，在法国各地进行的突击搜捕中有23人被捕，数十件武器被收缴。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151116_vid_how_parisians_feel" target="bbc-mirror">视频：巴黎人如何表达对恐袭后的感受</a>
-</h2>
-<p>悲痛把巴黎人团结起来，但人们对巴黎空袭的感受却不尽相同。如果只用一个字来表达这一感受，你会选什么字呢？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

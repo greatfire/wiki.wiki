@@ -17,6 +17,87 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H70k?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐怖主义的代价</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）法国每年迎来8000万游客，是全球最受喜爱的旅游目的地。在法国国民经济总产值中，旅游业占据7%。巴黎恐怖袭击发生后，人们开始担心旅游者今后不再青睐法国，而这种担心反映到股市，便是出现周一法国航空公司以及该国最大连锁酒店雅高国际酒店集团(ACCOR)纷纷股值下跌。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%81%90%E6%80%96%E4%B8%BB%E4%B9%89%E7%9A%84%E7%BB%8F%E6%B5%8E%E5%BD%B1%E5%93%8D/a-15046274" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">恐怖主义的经济影响</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>仅9.11恐怖袭击就给美国在经济上造成约600亿美元的损害。但恐怖主义给全球整体经济的影响是难以估量的。 (03.05.2011)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E6%81%90%E8%A2%AD%E9%98%B4%E5%BD%B1%E4%B8%8B%E7%9A%84g20%E5%9B%BD%E5%B3%B0%E4%BC%9A/a-18851329" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">巴黎恐袭阴影下的G20国峰会</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在巴黎系列恐怖袭击事件阴影的笼罩下，原本更多关注经济议题的G20国峰会如今把目光转向打击恐怖主义和“伊斯兰国”。东道主土耳其总统埃尔多安表示：恐怖主义没有宗教信仰，没有祖国，没有好坏之分。 (15.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E6%81%90%E6%80%96%E4%B8%BB%E4%B9%89%E4%B8%8D%E4%BB%85%E5%A8%81%E8%83%81%E8%A5%BF%E6%96%B9/a-18551824" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泽林视点：恐怖主义不仅威胁西方</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>上星期，狂热分子不仅仅袭击了突尼斯、科威特以及法国；中国同样也面临着伊斯兰极端恐怖主义。德国之声专栏作者泽林指出，中国对待恐怖主义的方式和西方有很大不同。 (30.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E6%81%90%E6%80%96%E4%B8%BB%E4%B9%89%E4%B8%8D%E4%BB%85%E5%A8%81%E8%83%81%E8%A5%BF%E6%96%B9/a-18551824" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泽林视点：恐怖主义不仅威胁西方</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>上星期，狂热分子不仅仅袭击了突尼斯、科威特以及法国；中国同样也面临着伊斯兰极端恐怖主义。德国之声专栏作者泽林指出，中国对待恐怖主义的方式和西方有很大不同。 (30.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+"目前每个人都会思考是否在近期前往巴黎度假。许多人会放弃这一念头。"说这番话的是林茨大学经济学者施耐德（ Friedrich Schneider），他多年来的主要研究课题是恐怖活动与经济后果之间的关系。"如果旅游业仅短期回落，就能造成数亿欧元的经济损失。"</p>
+<p>
+他对德国之声说，直接受损的是咖啡馆、音乐厅以及音乐活动承办方等等。"保险公司会提出增加保险费的要求，因为它们地处一个危险的城市，保险风险的价格也高于正常价格。"</p>
+<p>
+<b>会减少消费？</b></p>
+<p>
+老百姓在恐怖袭击之后消费热情也可能降低。日常购物不会受到影响，但因为游客减少，奢侈品的购买会减少。施耐德估计，"高价时装店的销售额在袭击后的半年内会减少20%至30%。"</p>
+<p>
+不过，德国商业银行的总经济师克莱默（Jörg Krämer）却告诉德国之声，9.11美国受到恐怖分子的袭击后，零售业在很短时间内便得以恢复，"只是在袭击发生的9月份，销售额表现疲弱。"他说，3个月内销售情形就被稳定下来。</p>
+<p>
+瑞士国民经济学者弗莱（Bruno Frey）在一篇文章中指出，许多调研都得出结论认为，投资领域会因恐怖袭击受到负面影响。1975年至1991年期间，西班牙和希腊频繁受到有政治背景的恐怖袭击，而这段时间外国直接投资在西班牙降低了14%，希腊降低了12%。此外，恐怖主义给外贸也带来深重灾难，弗莱认为，这是因为安全措施和监控手段都得到加强。一份涉及了200个国家和地区的国际资本流通分析报告指出，在1960至1993年间，国际贸易总量降低了4%，而这段期间正是在恐怖袭击的频繁程度翻了一倍之后。</p>
+<p>
+<b>不创造价值</b></p>
+<p>
+然而，商业银行的克莱默却表示，美国在9.11之后并没有"明显减少"在世界贸易中的份额，他的结论是，"9.11后加强的安全措施对国际贸易没有产生负面影响。"</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18854866/18852131" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18852131_401,00.jpg" alt="Frankreich Luftwaffe Kampfjets" title="法国自2015年9月以来派战斗机空袭IS"></a>
+<p>法国自2015年9月以来派战斗机空袭IS</p>
+</div> <p>
+不过，安全措施本身耗资巨大，警力、安全人员以及监控手段都必须增加。施耐德说，以经济学角度看，这笔超常的支出几乎不创造价值，"如果把这笔钱用于教育和基建，则会有更高的生产力。"他说，法国在恐袭之前就表现出力不从心，无法消除财政赤字以及降低国家债务。在这种情况下，"如果其他开支照旧，他们无法承受为警察和情报机构增加数千人的开支。其他领域很有可能被削减。"</p>
+<p>
+<b>昂贵的军事手段</b></p>
+<p>
+军事出击需要大量资金。法国总统奥朗德称IS发动的恐怖袭击是"战争行为"。周日，法国空军向叙利亚的IS阵地发动了空袭。施耐德指出，"扩大军事打击行动耗资很大。它将进一步加重法国财政负担。"</p>
+<p>
+袭击前，欧盟委员会便持法国在今后两年内无法达标的观点，即将当年新债控制在经济总量的3%以下。不过施耐德说，即便法国离达标越来越远，欧盟也不会处罚法国，因为"袭击是外部攻击，它超出了需要遵守的原则范围。"</p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H6za?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前往巴黎的游客现在需要注意什么？</a>
 </h2>
 <p>
@@ -43,7 +124,7 @@
 民宿网站Airbnb在巴黎恐怖袭击案发生后提供了灾难救急专页，用户在网页上可以提供在巴黎的免费住宿，有需求的用户也可以通过这个专页预订住宿。设置救灾专页的目的是为恐怖袭击案中遇难者和受伤者的家属在巴黎提供免费住处。</p>
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6wP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时提高恐怖威胁级别 取消友谊赛</a>
 </h2>
@@ -866,46 +947,6 @@ rechts
 有关报道显示，土耳其政府在北约盟友的压力下，长期未做最终决定。而中国公司拒绝转移技术，是落实双方合约的最大障碍。</p>
 <p>
 由于中国精密机械进出口公司同伊朗、叙利亚和朝鲜等国有出口导弹技术的贸易往来，被美国政府列入制裁的黑名单。目前，土耳其军队没有装备导弹防御系统，防御工作暂交由北约盟友美国、德国、西班牙负责。近年来，土耳其的邻国叙利亚深陷内战，而北约盟友的"爱国者"导弹防御系统保护土耳其本国领土免受来自叙利亚的导弹袭击。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H67d?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">情报部门“招兵买马” 对抗恐怖主义与极右翼</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据《周日图片报》报道，德国政府将在情报领域增加500个工作岗位，其中联邦情报局（BND）增加的225个岗位中，有125个是针对打击恐怖主义。此外，联邦宪法保卫局将增设第二个副局长和250个新岗--其中150个是为对抗极右翼势力。</p>
-<p>
-报道称，联邦议会负责情报工作预算的专门委员会在周四（11月12日）已经对此作出决议。"鉴于伊斯兰极端分子和右翼极端势力带来的恐怖主义威胁，加强情报领域的人员配备绝对必要"，该报纸援引一名政府官员的话说。</p>
-<p>
-<b>安保措施升级</b></p>
-<p>
-周五，巴黎发生连环袭击案，造成120余人伤亡、数百人受伤。在这一背景下，德国政府也决定，大力提高安保措施。据德国内政部长德迈齐埃（Thomas de Maizière）称，这其中包括在火车站和机场增强配武警察的部署，以及加大德法边境的检查力度。这位内政部长在参加过安全小组会议后表示，德国受到国际恐怖主义威胁的可能性较大。</p>
-<p>
-与此同时，德国联邦政府也要求各州更好地保护难民住所。据《中德意志报》援引柏林安保人员报道，这是为了避免德国右翼极端分子以巴黎袭击为由挑起事端。报道称，德迈齐埃称，目前对避难申请者的袭击已经达到"骇人听闻的规模"。</p>
-<p>
-<b>数百起针对难民的犯罪行为</b></p>
-<p>
-据德国联邦刑事犯罪调查局统计，仅今年第三季度，就有285起针对难民住所的犯罪行为，这比去年全年的数字都要多。</p>
-<p>
-昨夜在德国乌瑟多姆（Usedom），一处筹划为难民住所的房屋起火，当地警方称目前起火原因不详。按照原计划，15名难民于下周中入住，而如今这栋楼已经无法住人了。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18851449/18623106" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18623106_404,00.jpg" alt="Symbolbild Landesverrat" title="德国宪法保卫局局长马森"></a>
-<p>德国宪法保卫局局长马森</p>
-</div> <p>
-伴随着入境德国的难民人数增加，针对难民住所的纵火事件屡出不穷。据德国《世界报》11月初援引联邦刑警局的统计数字报道，今年以来已经发生了53起针对难民住所的纵火袭击案。而去年全年的同类案件只有28起。宪法保卫局局长马森（Hans-Georg Maaßen）也在周六（11月14日）对德国社会极端化的发展趋势提出警告。</p>
-<p>
-<b>伊斯兰极端分子的算盘</b></p>
-<p>
-在接受媒体采访时，马森谈到了自己的另一个担忧：德国的伊斯兰极端分子想要招揽难民，加入其网络。"我们确定，伊斯兰极端分子在难民营有目的地接触难民"，这位联邦宪法保卫局局长说。其机构目前已发现了上百起类似事件。</p>
-<p>
-《柏林报》援引柏林安保部门称，据估测，德国本土的伊斯兰极端危险分子的人数没有太大波动，仍在300人左右，与今年年初《查理周刊》血案发生时基本持平。</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
