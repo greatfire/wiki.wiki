@@ -63,7 +63,7 @@
 </h2>
 <p>花一分钟，看世界各地动态。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_hk_china_football" target="bbc-mirror">世预赛：中国队再被香港逼平出线渺茫</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>法国内政部长卡泽纳夫表示，在巴黎袭击案发生后，法国政府至今已经在全国调动了11.5万安保人员搜捕涉嫌袭击者。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_russia_terror_act" target="bbc-mirror">俄安全首脑：客机坠毁西奈因“恐怖袭击”</a>
 </h2>
