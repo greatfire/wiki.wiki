@@ -75,7 +75,7 @@
 </h2>
 <p>世界杯亚洲区预选赛次圈小组赛事，香港代表队主场再次以0比0逼平中国国家队。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/11/151117_us_actor_sheen_hiv" target="bbc-mirror">查理·辛承认吸毒嫖妓携带艾滋病毒</a>
 </h2>
