@@ -57,7 +57,7 @@
 </h2>
 <p>巴黎连环枪击案后，英国内政大臣特里莎·梅在议会发表讲话称，英国大城市的各项活动以及边境都将加强安保措施。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_world_paris_attacks_hollande" target="bbc-mirror">奥朗德国会讲话发誓“法国将摧毁伊斯兰国”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>俄国“亚博卢”党创始人亚夫林斯基接受BBC中文网专访。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_manila_apec_meeting" target="bbc-mirror">APEC峰会料将聚焦南海争端与TPP</a>
 </h2>
