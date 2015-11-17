@@ -45,7 +45,7 @@
 </h2>
 <p>各种证据显示，最近在巴黎发生的暴力袭击有可能发生在伦敦，英国安保主管们也为这一可能性做好了策划。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151116_sports_hongkong_china_world_cup" target="bbc-mirror">中港世足大战在即 逾千警力安保戒备</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>法国总统奥朗德在议会上、下两院发表讲话发誓摧毁“伊斯兰国”，并将于近日会见美国总统奥巴马和俄罗斯总统普京。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_us_paris_law" target="bbc-mirror">美中情局长：巴黎袭击不会是一次性事件</a>
 </h2>
