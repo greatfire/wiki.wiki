@@ -52,7 +52,7 @@
 
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H70k?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐怖主义的代价</a>
 </h2>
@@ -211,7 +211,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6sh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">G20峰会落幕：加强反恐 援助难民</a>
 </h2>
