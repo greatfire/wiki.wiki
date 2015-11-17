@@ -117,13 +117,13 @@
 </h2>
 <p>香港队和中国队将要在世界杯亚洲区C组预选赛的关键一战中相遇，两支在传统意义上都不算世界劲旅的球队在过去几个月里一直积聚着张力。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_paris_attacks_china_netizens_xinjiang" target="bbc-mirror">中国网民在巴黎袭击事件后呼吁重审新疆议题　</a>
 </h2>
 <p>上周五发生在巴黎的连环袭击事件，在中国社交媒体上重燃“应该如何对待中国西北部有恐怖份子嫌疑族群”的讨论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_paris_attacks_us_kissinger" target="bbc-mirror">特写：基辛格如何看待巴黎连环袭击？</a>
 </h2>
