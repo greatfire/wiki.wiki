@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151116/c16japangdp/" target="nyt-mirror">日本经济再陷衰退</a>
+</h2>
+<p>第三季度日本GDP萎缩0.8%，严重恶化超过预期。这是2008年金融危机以来日本经济第五次衰退。这加剧了人们对“安倍经济学”的质疑。东京——日本政府周一公布的数据显示，日本经济在第三季度严重恶化，程度超过预期，致使日本经济连续两个季度负增长，陷入技术性衰退。内阁府表示，根据初步估算，日本经济产出按年率计算萎缩了0.8%。新闻机构调查的经济学家曾预计会出现平均0.3%的收缩。商业信心的减弱似乎在一定程度上导致经济出现衰退。数据显示，各个公司在本季度缩减投资，减少库存，而不是增加产量。随着劳动力的减少，日本经济即便在最好的情况下，增长速度也低于其他国家。小挫折很容易导致经济出现倒退。这是自2008...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20151117/cc17well-five/" target="nyt-mirror">5个维护健康的智能手机功能你知道吗（英文）</a>
 </h2>
 <p>智能手机的新功能可以帮你创建电子病历、监测健康情况，甚至能追踪家人的下落和语音紧急报警。让科技帮助保障健康的生活。（中文网欢迎读者试译本文。）摘要：也许医生告诉你关掉手机才是健康之道，但智能手机制造者正在不断开发维护健康的功能，下面就是几个可能会很有帮助的小应用。A doctor friend once told me the best thing I could do for my health was to turn off my cellphone. But that was before smartphone makers began building health and safet...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20151116/c16diamond-reader/" target="nyt-mirror">让穷学生能买得起钻石的新技术</a>
 </h2>
 <p>一家硅谷创业公司曾在太阳能领域的竞争中不敌中国企业，但他们把相关技术运用到制作钻石上，将大幅降低钻石成本，令其不再“高不可攀”。（翻译：Molly Wu）                Jason Henry for The New York Times                在高强度的等离子体流场中，将连续的碳原子曾置放在天然钻石的薄片上，钻石便可以“生长”。                                    Jason Henry for The New York Times                    加利福尼亚州圣卡洛斯，Diamond Found...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151116/c16militants/" target="nyt-mirror">ISIS策略转变：远程实施恐怖袭击攻击平民</a>
-</h2>
-<p>发生在巴黎和贝鲁特的袭击说明ISIS在伊拉克和叙利亚之外也变得日益危险，他们不再专注于占领土地建国，而是远程实施恐怖袭击攻击平民。这可能促使西方加大镇压力度。华盛顿——尽管西方国家做出了种种努力来在战场上对抗伊斯兰国(Islamic State)，该组织的影响范围和组织能力却在逐渐增加，在伊拉克和叙利亚境外的据点变得日益危险，策略上也越来越鼓励使用引人注目的暴力行为来攻击平民。不过，周五晚上，在武装分子袭击了整个巴黎的同时，美国对伊斯兰国在利比亚的头目发动了空袭。该地近年成为了伊斯兰国在北非的关键据点。在巴黎发生恐怖袭击前，此次空袭就已策划多日。多个月来，英美两国的特种部队在利比亚进行秘密监控...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
