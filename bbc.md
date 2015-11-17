@@ -51,7 +51,7 @@
 </h2>
 <p>战火不休之地，豆蔻年华一样有凌云之志。这名酷爱音乐的少女战胜传统、偏见的束缚，不畏暴力，成为阿富汗第一位女指挥。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_hkreview_housing_policy" target="bbc-mirror">香港观察：评述董建华智库倡议的房屋政策</a>
 </h2>
