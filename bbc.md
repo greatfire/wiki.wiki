@@ -39,7 +39,7 @@
 </h2>
 <p>法国总统奥朗德在议会上、下两院发表讲话发誓摧毁“伊斯兰国”，并将于近日会见美国总统奥巴马和俄罗斯总统普京。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_us_paris_law" target="bbc-mirror">美中情局长：巴黎袭击不会是一次性事件</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>法国官员说，在法国各地进行的突击搜捕中有23人被捕，数十件武器被收缴。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151116_vid_how_parisians_feel" target="bbc-mirror">视频：巴黎人如何表达对恐袭后的感受</a>
 </h2>
