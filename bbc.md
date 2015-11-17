@@ -17,23 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_apec_meeting_statement" target="bbc-mirror">APEC部长会议声明 主张推进亚太自贸区</a>
+</h2>
+<p>亚太经济合作会议21个成员在马尼拉发表部长级会议强调，为实现网罗区域内各地的亚太自由贸易区，应进一步推进相关工作。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_china_us_cyber_war" target="bbc-mirror">美国会委员会称美对中国网络战缺乏准备</a>
 </h2>
 <p>“美中经济与安全评估委员会”发表年度报告说，中国日益严重的网络间谍活动使美国公司为修补黑客行为造成的破坏而损失了巨额资金。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_germany_football_cancelled" target="bbc-mirror">担忧球场安全 德荷友谊赛被取消</a>
 </h2>
 <p>由于担心球场安全，原计划在周二晚在德国汉诺威体育场举行的德国队和荷兰队的友谊赛在开赛前不到两小时被取消。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_germany_football_cancelled" target="bbc-mirror">担忧“炸弹威胁” 德荷友谊赛被取消</a>
 </h2>
 <p>由于担心“严重炸弹威胁”，原计划在周二晚在德国汉诺威体育场举行的德国队和荷兰队的友谊赛在开赛前不到两小时被取消。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151117_cameron_syria_vote" target="bbc-mirror">卡梅伦称将说服议会空袭叙境内IS目标</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151117_press_hk_football_scs_apec" target="bbc-mirror">英媒：港中大战听嘘声·基督教能否中国化</a>
 </h2>
 <p>英国报纸17日与中国相关报道包括港中足球赛成为宣示对北京不满窗口，以及中国试图利用“基督教中国化”会“招安”地下教会的消息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_hkreview_housing_policy" target="bbc-mirror">香港观察：评述董建华智库倡议的房屋政策</a>
-</h2>
-<p>由香港前特首董建华担任主席的智库-------团结香港基金上周发表首份研究报告，香港各大报章均广泛报导，评论也多，风头之劲，一时无两。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
