@@ -21,13 +21,13 @@
 </h2>
 <p>2018年俄罗斯世界杯亚洲预选赛次圈C组赛事，香港代表队主场再次以0比0逼平中国国家队。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_un_chinese_dissidents" target="bbc-mirror">联合国“深切担忧”被泰国遣返中国异见人士</a>
 </h2>
 <p>联合国没有透露被遣返中国异见人士的身份，但中国活动人士认为他们包括‎董广平和江野飞。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151117_vid_1_min_today" target="bbc-mirror">视频：一分钟看世局</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>在法国的穆斯林青年对巴黎袭击事件感到震惊的同时，也感到穆斯林青年男子备受针对。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_chinese_tourists_paris_attacks" target="bbc-mirror">巴黎连环袭击影响中国游客欧洲游</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>俄罗斯联邦安全局局长向总统普京报告说，10月底在埃及西奈坠毁的俄航A321航班残骸中发现“外来爆炸物痕迹”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151117_coc_nursary" target="bbc-mirror">大家谈中国：全面二孩“入园”会难上加难吗？</a>
 </h2>
 <p>二孩的全面放开，肯定会带来一个新的入园高峰。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_paris_attacks_schools" target="bbc-mirror">受袭后的巴黎：寻常校园中的不寻常</a>
 </h2>
