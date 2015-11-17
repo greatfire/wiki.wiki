@@ -132,7 +132,7 @@
 在印度出生、后在英国长大的作家萨尔曼·拉什迪1988年出版小说《撒旦诗篇》后，声名如日中天。评论认为，该书有很高的文学价值。但伊斯兰世界则指责这本书亵渎真主。1989年4月，伊朗革命领导人霍梅尼呼吁穆斯林民众对这名作家执行死刑并悬赏280万美元。拉什迪此后受到警方更严格的保护，隐藏踪迹直到1999年。《查理周刊》遭袭击事件后，拉什迪立即发表严词谴责。</p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H72K?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"发审皇帝"下台  落马关键词"令计划"？</a>
 </h2>
@@ -169,7 +169,7 @@
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H70k?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐怖主义的代价</a>
 </h2>
@@ -303,7 +303,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6w2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国计划向欧盟伙伴求助打击IS</a>
 </h2>
