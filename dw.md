@@ -17,6 +17,79 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H79J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎恐袭之后的德国：高度警觉，但不是害怕</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德法边界以及德法之间的航班目前都加强了检查力度。比平时更多的警察被派遣到德国的火车站和机场执行任务，他们全副武装，毫不掩饰佩带的武器。联邦内政部的一名发言人说，事关德国的安全，每个线索都不会放过。距离政府区仅数米开外，施普雷河里，警方的一艘巡逻艇正在严格检查每一寸河道。这里是政府的心脏地带，办公大楼一座紧连另一座。帝国议会大厦的执勤保安，仔细盘查每一位来访者。然而，气氛井然有序，毫不慌张。外交部大楼前，法国国旗下半旗致哀，德国向法国显示团结。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BA%A0%E7%BB%93%E7%9A%84%E5%BE%B7%E5%9B%BD%E9%98%9F%E4%B8%BB%E5%B8%85%E5%8B%92%E5%A4%AB/a-18854898" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">纠结的德国队主帅勒夫</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国国家队主教练勒夫身经百战，但周二晚对荷兰的友谊赛却令他心情沉重。面对这场象征大于实质的比赛，他不希望现场响起呐喊与喝彩。 (17.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%81%90%E6%80%96%E4%B8%BB%E4%B9%89%E7%9A%84%E4%BB%A3%E4%BB%B7/a-18854866" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">恐怖主义的代价</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>除了对生命的残杀以及最直接的物质损失，巴黎恐怖袭击案也给该国造成严重的经济后果。旅游业和零售业将首当其冲受到重创。 (17.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E8%AE%A1%E5%88%92%E5%90%91%E6%AC%A7%E7%9B%9F%E4%BC%99%E4%BC%B4%E6%B1%82%E5%8A%A9%E6%89%93%E5%87%BBis/a-18854574" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国计划向欧盟伙伴求助打击IS </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>巴黎遭遇恐袭后，欧盟各国防长周二将会举行会议。普遍认为，届时，法国将会正式向欧盟国家寻求帮助。同一天，美国国务卿克里将与法国总统奥朗德在巴黎会晤，商讨反恐计划。 (17.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/g20%E5%B3%B0%E4%BC%9A%E8%90%BD%E5%B9%95%E5%8A%A0%E5%BC%BA%E5%8F%8D%E6%81%90-%E6%8F%B4%E5%8A%A9%E9%9A%BE%E6%B0%91/a-18854367" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">G20峰会落幕：加强反恐 援助难民</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在巴黎恐怖袭击事件的阴影下，在土耳其举行的20国集团峰会周一落下帷幕。与会各国同意在打击恐怖主义和援助难民方面采取更多措施，加强合作。
+(16.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+人们的警觉虽已提到很高的程度，但联邦政府还没有通报具体的危险。在接受电视一台采访时，联邦司法部长马斯（Heiko Maas）说，德国目前受到的威胁并没有比巴黎袭击前更严峻；德国也是恐怖主义袭击的目标，"不过是一个抽象的目标。"他保证说，极端伊斯兰阵营的"潜在危害者"受到严格的监督；同法国安全部门的合作"非常密切"。他还对法国警方侦破恐怖袭击案的快速进展给予了赞赏。</p>
+<p>
+<b>德国不参与军事行动</b></p>
+<p>
+德国联邦政府没有因为巴黎遭遇恐怖袭击而转变立场。德国奉行的政策是，向位于伊拉克北部同IS作战的库尔德游击队提供武器，但德国不介入叙利亚战争。德国外长施泰因迈尔认为，联合国安理会最终达成一项叙利亚决议的机会在增大，他的理由是，上周六有关叙利亚的谈判带来希望，自始至终充满了一种建设性气氛，这也是由于巴黎恐怖袭击造成的影响。</p>
+<p>
+在维也纳国际会议期间，人们为叙利亚的政治过渡进程制定了时间表，6个月之内，叙利亚就将组建过渡政府。施泰因迈尔表示，会议期间各方立场不再针锋相对。那么，德国出动军队的可能性有多大？默克尔总理对此避而不答，但指出，叙利亚的政治过渡进程将会带来停火的局面。而法国则引用自卫原则向盘踞在叙利亚的IS发动了空袭。IS声称对巴黎袭击案负责。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18855397/18853504" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18853504_401,00.jpg" alt="Deutschland Trauer nach Anschlag in Paris" title="法国驻柏林使馆前"></a>
+<p>法国驻柏林使馆前</p>
+</div> <p>
+<b>向恐怖主义说不</b></p>
+<p>
+周二晚，默克尔总理同其他内阁成员一道前往汉诺威观看德国同荷兰的一场友谊足球赛，向伊斯兰恐怖主义说"不"。周五巴黎连环袭击案是以袭击"法兰西体育场"开始的，当时正在进行德法两国的友谊足球赛，奥朗德总统和施泰因迈尔外长就在场内的贵宾席上。比赛结束后，德国球员们都没有离开球场并在那里的地下室过夜。</p>
+<p>
+期间曾有过取消周二汉诺威赛事的考虑。不过后来荷兰内政部长比斯托雷斯（Boris Pistorius）表示，"我们要告诉世界，告诉恐怖分子：我们不会低下头。"德国副总理、社民党主席加布里尔建议，为显示同法国团结一致，在球场上演奏法国国歌马赛曲。</p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H754?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国举行融合峰会 选项党民调支持率上升</a>
 </h2>
 <p>
@@ -72,7 +145,7 @@ AFD民调成为第三大政党</p>
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H77w?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">APEC峰会在即，南海争议似隐似现</a>
 </h2>
@@ -130,7 +203,7 @@ APEC会议前，习近平11月15日在土耳其安塔利亚举行的G20峰会上
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H72S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">历史回顾：针对文化的恐怖袭击</a>
 </h2>
@@ -365,7 +438,7 @@ APEC会议前，习近平11月15日在土耳其安塔利亚举行的G20峰会上
 袭击前，欧盟委员会便持法国在今后两年内无法达标的观点，即将当年新债控制在经济总量的3%以下。不过施耐德说，即便法国离达标越来越远，欧盟也不会处罚法国，因为"袭击是外部攻击，它超出了需要遵守的原则范围。"</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6za?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前往巴黎的游客现在需要注意什么？</a>
 </h2>
@@ -966,62 +1039,6 @@ rechts
 <p>德国穆斯林中央理事会主席：难民不是带来恐怖主义的人，而是试图逃离恐怖主义的人</p>
 </div> <p>
 德国穆斯林中央理事会主席马兹耶克(Aiman Mazyek)也持相似的观点。他认为，不应当把恐怖袭击与难民涌入混为一谈。马兹耶克指出，许多难民正是因为想要逃离恐怖分子，才希望来"和平、安全、法治、民主的德国"生活。他强调，"难民不是带来恐怖主义的人，而是试图逃离恐怖主义的人。"</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H6Sn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">省时省钱 在法兰克福用人民币做生意</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）麦思特（Bernd Meist）感到满意，但也没有太兴奋。这位中国银行法兰克福分行行长表示，尽管德国企业在与中国贸易伙伴的交易中越来越多地使用人民币支付，但进展比预期要缓慢。</p>
-<p>
-去年11月17日以来，企业可以在法兰克福的中国银行清算行结算与中国贸易伙伴的业务。这样更简单、更快捷。</p>
-<p>
-麦思特表示："我们的结算额接近1.252万亿元人民币。"这相当于约1825亿欧元，比中国银行此前一年的结算额增加了三分之一。</p>
-<p>
-这位分行行长总结说，进展尽管令人满意，但并非"极为积极"。原因之一可能是，中国经济2015年的增速不如往年。此外，如今在卢森堡、巴黎和伦敦也开设了清算行。</p>
-<p>
-麦思特强调，目前，有超过1000家企业在法兰克福清算行开设人民币帐户。此外，近50家银行是法兰克福清算行的客户。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18852761/15743843" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,15743843_401,00.jpg" alt="China EU Währung Symbolbild Frau in Peking vor Euro Logo" title="欧元区未设立人民币清算行以前，类似业务需要中转香港办理"></a>
-<p>欧元区未设立人民币清算行以前，类似业务需要中转香港办理</p>
-</div> <p>
-<b>化货币风险为贸易折扣</b></p>
-<p>
-法兰克福人民币清算行于2014年11月17日启动，中国银行法兰克福分行是中国央行指定的执行银行。据中国官方媒体《人民日报》报道，法兰克福人民币清算银行的职能包括为其他银行和企业开设人民币账户，并办理欧元和人民币业务。此前，类似业务需要中转香港办理，交易成本和风险都较高。</p>
-<p>
-金融界联合会Frankfurt Main Finance的负责人维特（Hubertus Väth）解释说："同一时区、同种语言，与在香港通过美元结算相比，只有一次货币兑换的费用。这特别有利于中型企业。"</p>
-<p>
-对中国贸易伙伴而言，同样是利好消息。维特说："用欧元结算，有八成情况是中国贸易伙伴承担货币风险。如果欧洲企业能用人民币结算，那中国贸易伙伴就不再承担货币风险。他们就可以提供2-6%的折扣，从而促进业务。"</p>
-<p>
-在法兰克福设立人民币清算行，对德国也是有利的。人民币在世界贸易中的重要性飞速增加。中国不仅是世界第二大经济体和出口冠军，同时致力于人民币国际化。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18852761/18445624" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18445624_401,00.jpg" alt="Deutschland Entdecken Frankfurt" title="在法兰克福设立清算行的优势之一是，德国是中国在欧洲最大的贸易伙伴"></a>
-<p>在法兰克福设立清算行的优势之一是，德国是中国在欧洲最大的贸易伙伴</p>
-</div> <p>
-<b>人民币成第四大货币</b></p>
-<p>
-2012年8月，人民币在全球支付货币中还居第12位。2015年8月，人民币首次超过日元位列第四。</p>
-<p>
-维特说，加拿大元和澳元早已落在人民币的后面。"事实上，2015年8月，人民币的结算额占到近2.8%。如今只有美元、欧元和英镑更为重要。"</p>
-<p>
-维特强调，尽管还有差距，但人民币作为贸易货币的意义持续增加。"在法兰克福设立清算行的优势之一是，德国是中国在欧洲最大的贸易伙伴，且遥遥领先。"同时，中国也是德国在亚洲最重要的贸易伙伴。</p>
-<p>
-德国联邦银行7月作出积极评价：人民币贸易在德国的发展趋势良好。</p>
-<p>
-法兰克福人民币清算行成立一周年之际，德国联邦银行董事纳格尔（Joachim Nagel）鼓励企业更好地利用这样的服务。"法兰克福清算行的营业额目前肯定还有上升的空间。"不过，他也表示，企业改变结算方式的确也需要时间。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
