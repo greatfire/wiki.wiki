@@ -65,7 +65,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6sh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">G20峰会落幕：加强反恐 援助难民</a>
 </h2>
