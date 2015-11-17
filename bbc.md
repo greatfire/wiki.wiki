@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_germany_football_cancelled" target="bbc-mirror">担忧球场安全 德荷友谊赛被取消</a>
+</h2>
+<p>由于担心球场安全，原计划在周二晚在德国汉诺威体育场举行的德国队和荷兰队的友谊赛在开赛前不到两小时被取消。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_us_philippines_obama_see" target="bbc-mirror">奥巴马登菲律宾战舰 强调南海航行自由</a>
 </h2>
 <p>奥巴马出席亚太经合组织峰会之际，登上菲律宾“德尔毕拉尔”号巡逻舰参观，他表示美国会确保亚洲海域的航行自由。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_hk_china_football_cup" target="bbc-mirror">世预赛：香港队二度逼平中国队再创奇迹</a>
 </h2>
@@ -33,7 +39,7 @@
 </h2>
 <p>联合国没有透露被遣返中国异见人士的身份，但中国活动人士认为他们包括‎董广平和江野飞。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151117_vid_1_min_today" target="bbc-mirror">视频：一分钟看世局</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>在法国的穆斯林青年对巴黎袭击事件感到震惊的同时，也感到穆斯林青年男子备受针对。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_chinese_tourists_paris_attacks" target="bbc-mirror">巴黎连环袭击影响中国游客欧洲游</a>
 </h2>
@@ -81,13 +87,13 @@
 </h2>
 <p>俄罗斯联邦安全局局长向总统普京报告说，10月底在埃及西奈坠毁的俄航A321航班残骸中发现“外来爆炸物痕迹”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151117_coc_nursary" target="bbc-mirror">大家谈中国：全面二孩“入园”会难上加难吗？</a>
 </h2>
 <p>二孩的全面放开，肯定会带来一个新的入园高峰。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_paris_attacks_schools" target="bbc-mirror">受袭后的巴黎：寻常校园中的不寻常</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_hk_china_football_blog" target="bbc-mirror">BBC记者博客：港中对垒是足球还是政治？</a>
 </h2>
 <p>香港队和中国队将要在世界杯亚洲区C组预选赛的关键一战中相遇，两支在传统意义上都不算世界劲旅的球队在过去几个月里一直积聚着张力。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_paris_attacks_china_netizens_xinjiang" target="bbc-mirror">中国网民在巴黎袭击事件后呼吁重审新疆议题　</a>
-</h2>
-<p>上周五发生在巴黎的连环袭击事件，在中国社交媒体上重燃“应该如何对待中国西北部有恐怖份子嫌疑族群”的讨论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
