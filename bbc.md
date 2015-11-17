@@ -45,7 +45,7 @@
 </h2>
 <p>奥巴马出席亚太经合组织峰会之际，登上菲律宾“德尔毕拉尔”号巡逻舰参观，他表示美国会确保亚洲海域的航行自由。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_hk_china_football_cup" target="bbc-mirror">世预赛：香港队二度逼平中国队再创奇迹</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>联合国没有透露被遣返中国异见人士的身份，但中国活动人士认为他们包括‎董广平和江野飞。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151117_vid_1_min_today" target="bbc-mirror">视频：一分钟看世局</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>在法国的穆斯林青年对巴黎袭击事件感到震惊的同时，也感到穆斯林青年男子备受针对。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_chinese_tourists_paris_attacks" target="bbc-mirror">巴黎连环袭击影响中国游客欧洲游</a>
 </h2>
