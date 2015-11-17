@@ -71,7 +71,7 @@
 <span lang="ZH">在巴黎恐怖袭击事件中，足球场也是袭击目标之一。因此汉诺威警方加强了赛前的安全措施，大量全副武装的警员在市内巡逻。德国总理默克尔和其他一些政界要人都准备到汉诺威观看比赛。宣布比赛取消的消息时，其中一些人已经来到体育场，他们也被警方撤离。</span></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7RG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国警方逮捕7名嫌疑人 当天获释</a>
 </h2>
@@ -213,7 +213,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7MD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中港大战再度赛和 港迷继续嘘中国国歌</a>
 </h2>
