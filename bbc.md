@@ -27,7 +27,7 @@
 </h2>
 <p>2013年，英国议会投票否决了英国对叙利亚阿萨德政权采取军事行动，以阻止其使用化学武器的建议。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_us_philippines_obama_see" target="bbc-mirror">奥巴马登菲律宾战舰 强调南海航行自由</a>
 </h2>
