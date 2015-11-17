@@ -17,6 +17,123 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H72S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">历史回顾：针对文化的恐怖袭击</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国摇滚乐队"死亡金属之鹰"的演唱会门票售罄：容纳1500名观众的巴黎巴塔克兰剧院在2015年11月13日的晚上座无虚席。当3名男子手持AK47步枪冲入音乐厅时，观众一片恐慌。袭击者打死89人，还有很多人受伤。</p>
+<p>
+在一封声称对此事件负责的信中写道，"伊斯兰国"代表之所以选择该音乐厅，是因为那里是"异教徒令人谴责和变态的庆祝"的场所。此外，巴塔克兰剧院的所有者是一名犹太人。但这是否是袭击者选定该袭击目标的原因，并不清楚。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18854972/18657526" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18657526_401,00.jpg" alt="Khaled al-Asaad" title="文物负责人哈立德·阿萨德"></a>
+<p>文物负责人哈立德·阿萨德</p>
+</div> <p>
+<b>惨无人道的斩首</b></p>
+<p>
+2015年8月，"伊斯兰国"武装分子将这位巴尔米拉遗址的负责人斩首。圣战主义者将哈立德·阿萨德（Khaled Asaad）绑在博物馆前广场的一根柱子上，将戴着眼镜的首级放在尸体的脚下。哈立德·阿萨德负责这座叙利亚沙漠中的古罗马遗迹长达半个世纪。5月，恐怖主义武装向该地进发后，他拒绝离开自己的家乡。</p>
+<p>
+<b>国家博物馆袭击事件</b></p>
+<p>
+2015年3月，恐怖分子在突尼斯巴杜国家博物馆劫持多名人质。此次袭击事件中有20余人死亡，其中包括多名游客。恐怖武装"伊斯兰国"宣称对此事件负责。2011年茉莉花革命、本·阿里下台后，突尼斯不断发生袭击事件，特别是警察和军队成为袭击的目标。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18854972/18843602" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18843602_401,00.jpg" alt="Je suis Charlie Stifte Banner Kerzen Papier La Rochelle Frankreich " title="《查理周刊》遭袭事件"></a>
+<p>《查理周刊》遭袭事件</p>
+</div> <p>
+<b>#</b><b>我们是查理</b></p>
+<p>
+2015年1月7日，两名蒙面男子冲入法国讽刺杂志《查理周刊》编辑部。他们打死11人，打伤多人，在逃亡途中又打死一名警察。袭击者之后宣称属于基地恐怖组织的也门分支。《查理周刊》曾以伊斯兰教先知穆罕默德为漫画主体，恐怖主义者视之为侮辱。基地组织在阿拉伯半岛的头目之一Nasser Ben Ali al-Anassi宣称，袭击是"为先知的报复"。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18854972/18123891" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18123891_401,00.jpg" alt="Afghanistan Kabul Theater Performance vor Selbstmordanschlag 11.12.2014" title="喀布尔剧院遭袭前"></a>
+<p>喀布尔剧院遭袭前</p>
+</div> <p>
+<b>心跳与沉寂</b></p>
+<p>
+2014年12月12日，喀布尔一家剧院演出期间，一名年轻的自杀式袭击者引爆炸弹，他本人与另外两人死亡。塔利班之后宣称对此事件负责。他们称：演出不合道德，企图"侮辱伊斯兰价值观、散播反对圣战的宣传"。</p>
+<p>
+当时上演的剧目题为"爆炸后的心跳与沉寂"，其主题恰恰是：自杀式袭击。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18854972/15876906" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,15876906_401,00.jpg" alt="Die Macht der digitalen Bilder" title="图像的力量"></a>
+<p>图像的力量</p>
+</div> <p>
+<b>穆哈默德漫画</b></p>
+<p>
+2005年9月，丹麦《日德兰邮报》刊登了12幅系列漫画，题为"穆罕默德的面目"。其中一幅漫画中，先知穆罕默德头顶的不是包头巾、而是一枚炸弹。漫画作者名为韦斯特加德（Kurt Westergaard）。这幅漫画在伊斯兰世界流传后，韦斯特加德受到死亡威胁。</p>
+<p>
+韦斯特加德认为，在西方，他拥有言论自由。尽管如此，他和妻子仍不得不接受警方保护，必须经常搬家、在秘密地点生活。2010年新年之际，他与一次袭击擦肩而过。袭击者与基地组织有关联。</p>
+<p>
+韦斯特加德获得多个奖项，包括莱比锡"媒体自由与未来奖"。但同样受邀前往的诺贝尔和平奖得主伊巴迪（Shirin Ebadi）和另一名伊朗人对韦斯特加德的出席表示不满。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18854972/18175729" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18175729_401,00.jpg" alt="Ermordeter Filmemacher Theo van Gogh" title="遇害导演提奥·梵高"></a>
+<p>遇害导演提奥·梵高</p>
+</div> <p>
+<b>侮辱古兰经</b></p>
+<p>
+2004年11月2日早晨9点，在荷兰出生的摩洛哥移民之子布耶里（Mohammed Bouyeri）在阿姆斯特丹的大街上杀害了电影导演提奥·梵高（Theo van Gogh）。</p>
+<p>
+26岁的布耶里原本被视为很好地融入了荷兰社会，然而，不知何时，他突然变成宗教极端分子。在他看来，导演提奥·梵高侮辱伊斯兰教。起因是后者的一部11分钟的短片"顺服"。片中的古兰经章节投影在透明外袍的女性身体上。该片引发强烈批评。提奥·梵高因仇外言论而久为人知。他曾称穆斯林与山羊有性关系。</p>
+<p>
+对提奥·梵高的袭击事件后数周，"童话王国"荷兰发生多起袭击事件，清真寺和教堂都受到损坏，右翼仇外主义者和极端伊斯兰分子均有参与。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18854972/18853462" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18853462_401,00.jpg" alt="Ägypten Luxor Hatschepsut-Tempel Schauplatz Terroranschlag 1997" title="卢克索遗址"></a>
+<p>卢克索遗址</p>
+</div> <p>
+<b>女法老宫殿袭击事件</b></p>
+<p>
+1997年11月，武装分子冲入埃及女法老哈特谢普苏特庙。这起袭击事件导致60余人死亡，被称为"卢克索屠杀"，是埃及历史上悲哀的一页。极端伊斯兰地下组织Gamaa Islamija宣称对此事件负责。袭击事件后，埃及旅游业遭受重创。</p>
+<p>
+<b>"魔鬼的音乐"</b></p>
+<p>
+在埃及，重金属乐队在"阿拉伯之春"以前处境艰难。重金属乐队只能地下演出。其演出被称为"魔鬼的音乐"。1997年的一次重金属音乐会上，80名年轻人被逮捕。革命后，乐队和乐迷的处境有显著改善。</p>
+<p>
+<b>锡瓦斯纵火事件</b></p>
+<p>
+1993年7月，愤怒的、受到宗教煽动的人群聚集在土耳其锡瓦斯市举办的阿列维派音乐节上。音乐节的参加者--包括作家、音乐家和诗人居住在一栋全木结构的宾馆中。愤怒的人群向宾馆投掷燃烧物，宾馆很快成为一片火海。35人丧生，包括土耳其知名的音乐家和诗人。阿列维派称此事件为"锡瓦斯屠杀"。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18854972/16275787" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,16275787_401,00.jpg" alt="Salman Rushdie in Berlin" title="作家拉什迪"></a>
+<p>作家拉什迪</p>
+</div> <p>
+<b>《撒旦诗篇》</b></p>
+<p>
+在印度出生、后在英国长大的作家萨尔曼·拉什迪1988年出版小说《撒旦诗篇》后，声名如日中天。评论认为，该书有很高的文学价值。但伊斯兰世界则指责这本书亵渎真主。1989年4月，伊朗革命领导人霍梅尼呼吁穆斯林民众对这名作家执行死刑并悬赏280万美元。拉什迪此后受到警方更严格的保护，隐藏踪迹直到1999年。《查理周刊》遭袭击事件后，拉什迪立即发表严词谴责。</p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H72K?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"发审皇帝"下台  落马关键词"令计划"？</a>
 </h2>
 <p>
@@ -52,7 +169,7 @@
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H70k?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐怖主义的代价</a>
 </h2>
@@ -844,62 +961,6 @@ rechts
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6MM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲跨国追捕嫌犯 法国对叙"IS"发动空袭</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在巴黎恐袭发生48小时后，至少一名嫌犯在逃。法国与比利时警方已对26岁的萨拉赫（Abdeslam Salah）发出国际通缉令。</p>
-<p>
-法国《世界报》（Le Monde）在其官网报道称，周六（11月14日），萨拉赫驾车在法国北部坎布莱镇（Cambrai ）附近曾接受过边境警员的身份检查后被放行。</p>
-<p>
-而萨拉赫所在的汽车中还有两人。萨拉赫接受检查时，正是法国当局公布巴塔克兰剧场（Bataclan）遭恐袭后不久。萨拉赫租用的这辆汽车正是参与袭击的恐怖分子所使用的汽车。仅这一处袭击就造成至少90人死亡。</p>
-<p>
-人们担心，可能仍有一组恐怖分子或他们的支持者藏匿法国。德国联邦内政部长德迈齐埃（Thomas de Maizière）周日（11月13日）晚间对德国电视二台也表示，"最令人担忧的是，可能仍有一组袭击者的同伙在法国逃窜。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18852362/18852020" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18852020_401,00.jpg" alt="Frankreich Paris Terroranschläge Fahndungsfoto Abdeslam Salah" title="恐怖袭击嫌犯国际通缉令"></a>
-<p>恐怖袭击嫌犯国际通缉令</p>
-</div> <p>
-<b>体育场的血腥屠杀计划</b></p>
-<p>
-与此同时，法国检查官表示，在巴黎连环恐袭中，已确定是由三个攻击小组发动的袭击。其中一起袭击发生在法国队与德国队在法兰西体育场进行的比赛期间。恐怖分子本想在电视直播和体育场内约80000名观众面前上演"血腥屠杀"。</p>
-<p>
-<b>遇难者中发现1名德国人</b></p>
-<p>
-截至目前，周五发生的恐袭系列事件中至少129人丧生，超过350人受伤，其中部分为重伤。死者中至少1人为德国公民。这名28岁的遇难者长期以来生活在巴黎。尚不清楚的是，遇难者中是否还有其他德国公民。</p>
-<p>
-法国警方证实，周五，至少7名袭击者被打死，其中3人身份已被确认。一名对巴塔克兰剧场攻击的恐怖分子持有法国护照。另外两名被击毙的袭击者来自布鲁塞尔，都是法国公民。</p>
-<p>
-另外，周日（15日），比利时警方抓获了7名与巴黎恐袭案有关的嫌疑人。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18852362/18744396" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18744396_401,00.jpg" alt="Frankreich Kampfjet Kampfflugzeug Rafale" title="法国迄今对叙最大空袭行动"></a>
-<p>法国迄今对叙最大空袭行动</p>
-</div> <p>
-<b>法国对"伊斯兰国"据点发动空袭</b></p>
-<p>
-巴黎恐袭发生两天后，周日当晚，法国对叙利亚境内"伊斯兰国（IS）"的两个重要据点发动空袭。</p>
-<p>
-法国国防部表示，法国战斗机向拉卡投掷了20颗炸弹。目标包括一个指挥中心、弹药库和训练营。</p>
-<p>
-国防部称，"两个空袭目标均被摧毁。"</p>
-<p>
-这是法国自2014年9月来，在叙利亚境内打击"伊斯兰国"行动中进行的最大一次打击。</p>
-<p>
-法国总统奥朗德誓言，将对"伊斯兰国"的袭击实施"无情的打击"。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H6MM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲跨国追捕嫌犯 法国对叙IS发动空袭</a>
 </h2>
 <p>
 <p>
