@@ -51,7 +51,7 @@
 </h2>
 <p>花一分钟，看世界各地动态。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_hk_china_football" target="bbc-mirror">世预赛：中国队再被香港逼平出线渺茫</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>由香港前特首董建华担任主席的智库-------团结香港基金上周发表首份研究报告，香港各大报章均广泛报导，评论也多，风头之劲，一时无两。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_taiwan_passport_stickers" target="bbc-mirror">台湾外交部预告修法“台湾国护照贴纸”将违法</a>
 </h2>
