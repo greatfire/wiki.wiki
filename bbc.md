@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_south-china-sea_china" target="bbc-mirror">刘振民：中国在南海争议中“非常克制”</a>
+</h2>
+<p>中国外交部副部长刘振民表示，中国政府在南海争议中表现出了“极大的克制”，否则中国完全可以将他所称的其它国家占领的岛礁夺回来。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_hk_china_football_blog" target="bbc-mirror">BBC记者博客：港中对垒是足球还是政治？</a>
 </h2>
 <p>香港队和中国队将要在世界杯亚洲区C组预选赛的关键一战中相遇，两支在传统意义上都不算世界劲旅的球队在过去几个月里一直积聚着张力。</p>
@@ -39,13 +45,13 @@
 </h2>
 <p>巴黎连环袭击事件发生后，由于担心安全问题，美国有十多个州已表示将拒绝接受叙利亚难民。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_paris_attacks_us_syrian_refugees" target="bbc-mirror">巴黎袭击：美国十多州拒绝接受叙利亚难民</a>
 </h2>
 <p>巴黎连环袭击事件发生后，由于担心安全问题，美国有十多个州已表示将拒绝接受叙利亚难民。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151116_uk_attack_defence" target="bbc-mirror">分析：英国准备好应付可能发生的袭击吗？</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>在对巴黎暴力袭击极端分子的大规模搜捕行动中，法国警方认为，袭击的幕后主谋可能是比利时籍极端分子阿巴伍德。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151116_uk_security_may" target="bbc-mirror">英内政大臣：将加强城市及边境安保措施</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151116_press" target="bbc-mirror">英媒：中国经济趋稳 外资回流上升</a>
 </h2>
 <p>中国市场的资金外流趋势逆转，中国对拉美投资呈现多元，澳大利亚政府重新考虑是否把达尔文港出租给中国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151116_coc_online_shopping_fakes" target="bbc-mirror">大家谈中国：网购“打非”少一些“运动式”执法</a>
-</h2>
-<p>电商已改变了民众生活，成为一种不可阻挡的消费潮流。网店商品鱼龙混杂，假冒品牌泛滥，即损害消费者权益，也扰乱良性网络交易市场秩序。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
