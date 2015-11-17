@@ -430,7 +430,7 @@ APEC会议前，习近平11月15日在土耳其安塔利亚举行的G20峰会上
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H70k?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐怖主义的代价</a>
 </h2>
@@ -564,7 +564,7 @@ APEC会议前，习近平11月15日在土耳其安塔利亚举行的G20峰会上
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6w2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国计划向欧盟伙伴求助打击IS</a>
 </h2>
