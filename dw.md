@@ -56,7 +56,7 @@ rechts
 周三中午，法国海军唯一的航母“戴高乐号”从南部的土伦军港启航，开赴前线打击盘踞在叙利亚以及伊拉克的“伊斯兰国”极端武装分子。早在两周前，总统奥朗德就宣布要再次派遣“戴高乐号”前往中东地区空袭极端伊斯兰组织。英国国防大臣法伦(Michael Fallon)则表示，皇家海军驱逐舰“保卫者号”将在地中海东部海域与“戴高乐号”组成编队，加强后者的防空力量。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H8dz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：不无“私心”的“秀肌肉”</a>
 </h2>
@@ -458,7 +458,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7cY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蒋经国杭州故居被改洋快餐引争议</a>
 </h2>
