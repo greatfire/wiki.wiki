@@ -81,37 +81,37 @@
 </h2>
 <p>巴黎警方称，突袭行动中有警察受伤，双方发生了交火。现场记者称，此次行动的目标是巴黎袭击案的幕后主谋阿巴伍德（Abdelhamid Abaaoud）。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_police_raid_north_suburb" target="bbc-mirror">巴黎袭击案：警方已结束巴黎北郊的围捕行动</a>
 </h2>
 <p>法国政府证实，在巴黎北郊圣丹尼区进行的围捕行动已经结束。有关行动是在周三（18日）凌晨展开的。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_police_raid_north_suburb" target="bbc-mirror">巴黎袭击案：警方突袭巴黎北郊公寓并发生枪战</a>
 </h2>
 <p>巴黎警方称，突袭行动中有警察受伤，双方发生了交火。现场记者称，此次行动的目标是巴黎袭击案的幕后主谋阿巴伍德（Abdelhamid Abaaoud）。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_police_raid_north_suburb" target="bbc-mirror">巴黎袭击案：警方仍在巴黎北郊进行围剿行动</a>
 </h2>
 <p>来自巴黎当地的最新报道说，全副武装的警员目前仍在巴黎北郊圣丹尼（Saint Denis）区围剿怀疑袭击者。此前，警方在周三（18日）凌晨突袭了位于巴黎北郊圣丹尼（Saint Denis）的一座公寓。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_police_raid_north_suburb" target="bbc-mirror">巴黎袭击案：警方突袭巴黎北郊公寓“三人死亡”</a>
 </h2>
 <p>巴黎警方称，突袭行动中有至少3名警察受伤，双方发生了交火。现场记者称，此次行动的目标是巴黎袭击案的幕后主谋阿巴伍德（Abdelhamid Abaaoud）。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_police_raid_north_suburb" target="bbc-mirror">巴黎袭击案：警方突袭巴黎北郊公寓双方交火</a>
 </h2>
 <p>巴黎警方称，突袭行动中有至少4名警察受伤，双方发生了交火。现场记者称，此次行动的目标是巴黎袭击案的幕后主谋阿巴伍德（Abdelhamid Abaaoud）。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_apec_japan_abe_east_summit" target="bbc-mirror">安倍有意在地区连串峰会提南海问题</a>
 </h2>
