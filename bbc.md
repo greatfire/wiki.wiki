@@ -21,13 +21,13 @@
 </h2>
 <p>巴黎检察官表示，警方对首都圣丹尼区一座公寓楼开展围捕行动后，目前仍然不知道周五巴黎暴力攻击案主谋的下落。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151118_taiwan_election_candidates" target="bbc-mirror">特稿：台总统选举三组正副参选人到位</a>
 </h2>
 <p>台湾总统选举的三组人马全部到位，继民进党的蔡英文后，国民党朱立伦及亲民党宋楚瑜也分别宣布了其副总统人选。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_is_china_hostage" target="bbc-mirror">伊斯兰国声称处决所劫持中国和挪威人质</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>英国首相卡梅伦表示，英国参与空袭在叙利亚的伊斯兰国，不需要得到联合国授权。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151118_press_review" target="bbc-mirror">报摘：奥巴马警告中国并承诺保护亚太盟友</a>
 </h2>
