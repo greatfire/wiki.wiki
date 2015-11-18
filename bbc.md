@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_russia_bomb_syria" target="bbc-mirror">俄用远程轰炸机和海基导弹打击伊斯兰国</a>
+</h2>
+<p>在莫斯科证实是炸弹爆炸导致俄罗斯客机在西奈半岛坠毁后，俄罗斯也用远程轰炸机和从海上发射的导弹袭击了在叙利亚的伊斯兰国的目标。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_profile_abaaoud" target="bbc-mirror">新闻人物：巴黎袭击案怀疑主谋-阿巴伍德</a>
 </h2>
 <p>法国警方怀疑今年27岁、在比利时布鲁塞尔长大的阿巴伍德（Abdelhamid Abaaoud）是策划巴黎袭击案的主谋。BBC中文网为您介绍这位新闻人物。</p>
@@ -105,7 +111,7 @@
 </h2>
 <p>法国安保消息人士表示，监视器画面显示造成129人死亡的巴黎连环袭击案可能有第九名袭击者。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_apec_obama_philippines_china" target="bbc-mirror">奥巴马：中国必须停止在南海填海造地</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_china_us_cyber_war" target="bbc-mirror">美国会委员会称美对中国网络战缺乏准备</a>
 </h2>
 <p>“美中经济与安全评估委员会”发表年度报告说，中国日益严重的网络间谍活动使美国公司为修补黑客行为造成的破坏而损失了巨额资金。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_germany_football_cancelled" target="bbc-mirror">担忧球场安全 德荷友谊赛被取消</a>
-</h2>
-<p>由于担心球场安全，原计划在周二晚在德国汉诺威体育场举行的德国队和荷兰队的友谊赛在开赛前不到两小时被取消。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
