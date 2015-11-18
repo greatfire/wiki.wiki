@@ -39,7 +39,7 @@
 </h2>
 <p>英国首相卡梅伦表示，英国参与空袭在叙利亚的伊斯兰国，不需要得到联合国授权。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151118_press_review" target="bbc-mirror">报摘：奥巴马警告中国并承诺保护亚太盟友</a>
 </h2>
