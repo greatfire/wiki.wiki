@@ -63,7 +63,7 @@
 </h2>
 <p>《泰晤士报》星期三（18日）报道了美国总统奥巴马在亚太经合峰会上警告中国在南中国海行为的消息。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151118_vid_abaaoud_profile" target="bbc-mirror">视频：巴黎袭击“主谋”阿巴伍德</a>
 </h2>
@@ -75,19 +75,19 @@
 </h2>
 <p>习近平的外交战略的核心和想要实现的目标是什么？中国如何适应自己的大国角色？世界又如何适应加入大国俱乐部的中国。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151118_china_xinjiang_police_kill" target="bbc-mirror">中国军警据报在新疆打死17人</a>
 </h2>
 <p>在美国的自由亚洲电台报道，中国军警在新疆打死了17人，其中包括妇女和儿童。据称这些人同袭击煤矿有关，警方说那些持刀攻击者是分离主义者。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_russia_bomb_syria" target="bbc-mirror">俄用远程轰炸机和海基导弹打击伊斯兰国</a>
 </h2>
 <p>在莫斯科证实是炸弹爆炸导致俄罗斯客机在西奈半岛坠毁后，俄罗斯也用远程轰炸机和从海上发射的导弹袭击了在叙利亚的伊斯兰国的目标。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_profile_abaaoud" target="bbc-mirror">新闻人物：巴黎袭击案怀疑主谋-阿巴伍德</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>冷战时期中国同美国一起支援阿富汗圣战者抵抗苏军，现在俄罗斯介入叙利亚被说成重演阿富汗战争，历史会重演吗？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151118_china_anti-graft_campaign" target="bbc-mirror">栗战书：中共反腐败斗争不能停步</a>
 </h2>
