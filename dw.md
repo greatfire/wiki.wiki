@@ -52,7 +52,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H8TK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"伊斯兰国"称已处决中国和挪威人质</a>
 </h2>
@@ -223,7 +223,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7fl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：与俄罗斯人的团结精神在哪？</a>
 </h2>
