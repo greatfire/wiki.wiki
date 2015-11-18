@@ -21,13 +21,13 @@
 </h2>
 <p>明年不论是谁当选台湾的总统，势必就要面对台湾如何提振产业、促进经济的问题，而生医是蓝绿两大阵营都说要大力推动的产业。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151118_taiwan_election_james_soong" target="bbc-mirror">台湾总统参选人宋楚瑜宣布副手为“女博士”徐欣莹</a>
 </h2>
 <p>台湾亲民党总统参选人宋楚瑜周三上午宣布，由民国党党主席徐欣莹担任副手。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_attacks_video_ninth_attacker" target="bbc-mirror">巴黎袭击案：监视录像显示“有第九名袭击者”</a>
 </h2>
