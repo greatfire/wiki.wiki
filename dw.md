@@ -664,7 +664,7 @@ APEC会议前，习近平11月15日在土耳其安塔利亚举行的G20峰会上
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H72S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">历史回顾：针对文化的恐怖袭击</a>
 </h2>
