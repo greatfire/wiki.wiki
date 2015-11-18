@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_police_raid_north_suburb" target="bbc-mirror">巴黎袭击案：警方仍在巴黎北郊进行围剿行动</a>
+</h2>
+<p>来自巴黎当地的最新报道说，全副武装的警员目前仍在巴黎北郊圣丹尼（Saint Denis）区围剿怀疑袭击者。此前，警方在周三（18日）凌晨突袭了位于巴黎北郊圣丹尼（Saint Denis）的一座公寓。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_police_raid_north_suburb" target="bbc-mirror">巴黎袭击案：警方突袭巴黎北郊公寓“三人死亡”</a>
 </h2>
 <p>巴黎警方称，突袭行动中有至少3名警察受伤，双方发生了交火。现场记者称，此次行动的目标是巴黎袭击案的幕后主谋阿巴伍德（Abdelhamid Abaaoud）。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_us_philippines_obama_see" target="bbc-mirror">奥巴马登菲律宾战舰 强调南海航行自由</a>
 </h2>
 <p>奥巴马出席亚太经合组织峰会之际，登上菲律宾“德尔毕拉尔”号巡逻舰参观，他表示美国会确保亚洲海域的航行自由。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_hk_china_football_cup" target="bbc-mirror">世预赛：香港队二度逼平中国队再创奇迹</a>
-</h2>
-<p>2018年俄罗斯世界杯亚洲预选赛次圈C组赛事，香港代表队主场再次以0比0逼平中国国家队。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
