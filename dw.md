@@ -70,7 +70,7 @@
 "世界哪有真情yby"："学校，是培养建设社会的各类人才，不是培养党政领导的地方，所以，此举，不妥！！"</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7x7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">昂山素季：特别重视与中国的关系</a>
 </h2>
@@ -222,7 +222,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7ff?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐怖袭击威胁 德国人还能去圣诞市场吗？</a>
 </h2>
@@ -385,7 +385,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7ZA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国警方与恐怖嫌犯交火 至少2人丧生</a>
 </h2>
@@ -410,7 +410,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7U6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯和法国结成反IS联盟</a>
 </h2>
