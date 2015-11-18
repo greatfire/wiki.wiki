@@ -39,7 +39,7 @@
 </h2>
 <p>请跟随BBC中文网记者子川的镜头了解喀山这座古老的城市。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151118_syria_cameron_air_strike" target="bbc-mirror">卡梅伦考虑参与空袭叙利亚伊斯兰国目标</a>
 </h2>
