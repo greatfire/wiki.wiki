@@ -17,6 +17,43 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H7fT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：谨慎并不意味着软弱</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 恐怖分子胜利了么？他们是否将我们玩弄于股掌之中、在我们之间播下了恐惧与不信任的种子？在最后时刻将这么一场具有象征意义的比赛取消，这是否又是一场耻辱？包括德国总理、联邦部长在内的所有人，他们本来是要昂首进入球场的，而他们现在掉转头去寻求安全，这样做是否必要？</p>
+<p>
+现在，苦涩的感觉的人群中弥漫。取消球赛是否必要？要问这个问题的，可不仅仅是球迷。尽管在周二晚(11月17日)的发布会上，德国内政部长德迈齐埃(Thomas de Maizière)就已经表示
+<a href="http://dw.com/zh/%E5%BE%B7%E8%8D%B7%E8%B6%B3%E7%90%83%E5%8F%8B%E8%B0%8A%E8%B5%9B%E5%9B%A0%E5%AE%89%E5%85%A8%E5%8E%9F%E5%9B%A0%E4%B8%B4%E6%97%B6%E5%8F%96%E6%B6%88/a-18856678">取消球赛</a>
+确有必要，但是他却没有给出中肯的理由。德迈齐埃只是请求公众给予信任。他说他不想引发不安情绪，但也不想阻碍调查。在这个节骨眼上，如果太多信息予以披露，还真有可能阻碍调查工作。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-18857391/18856752" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18856752_404,00.jpg" alt="PK von Innenminister de Maiziere zur Absage des Länderspiels Deutschland Niederlande" title="德梅齐埃在事后的新闻发布会上解释缘由"></a>
+<p>德梅齐埃在事后的新闻发布会上解释缘由</p>
+</div> <p>
+德迈齐埃还说，取消比赛具备充足的理由；当天傍晚出现的多条线索让人意识到取消比赛已经是不可避免的决定。对于我而言，德迈齐埃的言辞已经具备了说服力。但是现在依然有人指责，认为内政部长以及安全机关轻信了谣言，或是中了圈套，抑或是弄错了情报。确实，在周二的早些时候，根据民众提供的线索，警方在亚琛市郊突然拘捕了7名嫌疑人，一度让大家以为是追捕工作取得了重大胜利，结果10个小时后，发现这只是空欢喜一场，7名被捕者也
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%AD%A6%E6%96%B9%E9%80%AE%E6%8D%957%E5%90%8D%E5%AB%8C%E7%96%91%E4%BA%BA-%E5%BD%93%E5%A4%A9%E8%8E%B7%E9%87%8A/a-18856510">重新被释放</a>
+。</p>
+<p>
+事后诸葛亮谁都可以，但是有疑点时，还是谨慎为上。周二晚上取消比赛的决定，一定是考虑再三之后才作出的。对于内政部长德迈齐埃而言，这也必然不是一个轻松的决定；但他对数万人的安危担有职责，这可比一场比赛的象征意义更为重要。如果体育场内真的发生了爆炸事件，那后果不堪设想。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-18857391/18556151" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18556151_404,00.jpg" alt="Kommentarfoto Sabine Kinkartz Hauptstadtstudio NEU" title="德国之声记者Sabine Kinkartz"></a>
+<p>德国之声记者Sabine Kinkartz</p>
+</div> <p>
+<b>谨慎并不意味着退却</b></p>
+<p>
+这起事件，也有可圈可点的地方。汉诺威的警方确实很好地掌控了局势：他们镇定地引导观众退场回家，完全没有引起恐慌和混乱。一切都有条不紊地进行。看到这一点，让人很欣慰。在反恐斗争中，这决不会是最后一次警方出面的行动。在今后的很长一段时间内，我们都必须和这种风险共存，学会理智而谨慎地应对这种危险。这样的做法其实也能体现我们的强大，谨慎并不意味着我们必须当缩头乌龟。</p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H7cj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">证监会风云不断  "发审皇帝" 前下属也被带走</a>
 </h2>
 <p>
@@ -762,123 +799,6 @@ APEC会议前，习近平11月15日在土耳其安塔利亚举行的G20峰会上
 <p>
 分析家认为，习近平在明天开始举行的APEC会议上将继续这一主调，强调合作愿望，营造"和谐气氛"，提振国际社会对中国经济发展的信心。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H72S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">历史回顾：针对文化的恐怖袭击</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国摇滚乐队"死亡金属之鹰"的演唱会门票售罄：容纳1500名观众的巴黎巴塔克兰剧院在2015年11月13日的晚上座无虚席。当3名男子手持AK47步枪冲入音乐厅时，观众一片恐慌。袭击者打死89人，还有很多人受伤。</p>
-<p>
-在一封声称对此事件负责的信中写道，"伊斯兰国"代表之所以选择该音乐厅，是因为那里是"异教徒令人谴责和变态的庆祝"的场所。此外，巴塔克兰剧院的所有者是一名犹太人。但这是否是袭击者选定该袭击目标的原因，并不清楚。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18854972/18657526" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18657526_401,00.jpg" alt="Khaled al-Asaad" title="文物负责人哈立德·阿萨德"></a>
-<p>文物负责人哈立德·阿萨德</p>
-</div> <p>
-<b>惨无人道的斩首</b></p>
-<p>
-2015年8月，"伊斯兰国"武装分子将这位巴尔米拉遗址的负责人斩首。圣战主义者将哈立德·阿萨德（Khaled Asaad）绑在博物馆前广场的一根柱子上，将戴着眼镜的首级放在尸体的脚下。哈立德·阿萨德负责这座叙利亚沙漠中的古罗马遗迹长达半个世纪。5月，恐怖主义武装向该地进发后，他拒绝离开自己的家乡。</p>
-<p>
-<b>国家博物馆袭击事件</b></p>
-<p>
-2015年3月，恐怖分子在突尼斯巴杜国家博物馆劫持多名人质。此次袭击事件中有20余人死亡，其中包括多名游客。恐怖武装"伊斯兰国"宣称对此事件负责。2011年茉莉花革命、本·阿里下台后，突尼斯不断发生袭击事件，特别是警察和军队成为袭击的目标。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18854972/18843602" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18843602_401,00.jpg" alt="Je suis Charlie Stifte Banner Kerzen Papier La Rochelle Frankreich " title="《查理周刊》遭袭事件"></a>
-<p>《查理周刊》遭袭事件</p>
-</div> <p>
-<b>#</b><b>我们是查理</b></p>
-<p>
-2015年1月7日，两名蒙面男子冲入法国讽刺杂志《查理周刊》编辑部。他们打死11人，打伤多人，在逃亡途中又打死一名警察。袭击者之后宣称属于基地恐怖组织的也门分支。《查理周刊》曾以伊斯兰教先知穆罕默德为漫画主体，恐怖主义者视之为侮辱。基地组织在阿拉伯半岛的头目之一Nasser Ben Ali al-Anassi宣称，袭击是"为先知的报复"。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18854972/18123891" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18123891_401,00.jpg" alt="Afghanistan Kabul Theater Performance vor Selbstmordanschlag 11.12.2014" title="喀布尔剧院遭袭前"></a>
-<p>喀布尔剧院遭袭前</p>
-</div> <p>
-<b>心跳与沉寂</b></p>
-<p>
-2014年12月12日，喀布尔一家剧院演出期间，一名年轻的自杀式袭击者引爆炸弹，他本人与另外两人死亡。塔利班之后宣称对此事件负责。他们称：演出不合道德，企图"侮辱伊斯兰价值观、散播反对圣战的宣传"。</p>
-<p>
-当时上演的剧目题为"爆炸后的心跳与沉寂"，其主题恰恰是：自杀式袭击。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18854972/15876906" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,15876906_401,00.jpg" alt="Die Macht der digitalen Bilder" title="图像的力量"></a>
-<p>图像的力量</p>
-</div> <p>
-<b>穆哈默德漫画</b></p>
-<p>
-2005年9月，丹麦《日德兰邮报》刊登了12幅系列漫画，题为"穆罕默德的面目"。其中一幅漫画中，先知穆罕默德头顶的不是包头巾、而是一枚炸弹。漫画作者名为韦斯特加德（Kurt Westergaard）。这幅漫画在伊斯兰世界流传后，韦斯特加德受到死亡威胁。</p>
-<p>
-韦斯特加德认为，在西方，他拥有言论自由。尽管如此，他和妻子仍不得不接受警方保护，必须经常搬家、在秘密地点生活。2010年新年之际，他与一次袭击擦肩而过。袭击者与基地组织有关联。</p>
-<p>
-韦斯特加德获得多个奖项，包括莱比锡"媒体自由与未来奖"。但同样受邀前往的诺贝尔和平奖得主伊巴迪（Shirin Ebadi）和另一名伊朗人对韦斯特加德的出席表示不满。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18854972/18175729" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18175729_401,00.jpg" alt="Ermordeter Filmemacher Theo van Gogh" title="遇害导演提奥·梵高"></a>
-<p>遇害导演提奥·梵高</p>
-</div> <p>
-<b>侮辱古兰经</b></p>
-<p>
-2004年11月2日早晨9点，在荷兰出生的摩洛哥移民之子布耶里（Mohammed Bouyeri）在阿姆斯特丹的大街上杀害了电影导演提奥·梵高（Theo van Gogh）。</p>
-<p>
-26岁的布耶里原本被视为很好地融入了荷兰社会，然而，不知何时，他突然变成宗教极端分子。在他看来，导演提奥·梵高侮辱伊斯兰教。起因是后者的一部11分钟的短片"顺服"。片中的古兰经章节投影在透明外袍的女性身体上。该片引发强烈批评。提奥·梵高因仇外言论而久为人知。他曾称穆斯林与山羊有性关系。</p>
-<p>
-对提奥·梵高的袭击事件后数周，"童话王国"荷兰发生多起袭击事件，清真寺和教堂都受到损坏，右翼仇外主义者和极端伊斯兰分子均有参与。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18854972/18853462" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18853462_401,00.jpg" alt="Ägypten Luxor Hatschepsut-Tempel Schauplatz Terroranschlag 1997" title="卢克索遗址"></a>
-<p>卢克索遗址</p>
-</div> <p>
-<b>女法老宫殿袭击事件</b></p>
-<p>
-1997年11月，武装分子冲入埃及女法老哈特谢普苏特庙。这起袭击事件导致60余人死亡，被称为"卢克索屠杀"，是埃及历史上悲哀的一页。极端伊斯兰地下组织Gamaa Islamija宣称对此事件负责。袭击事件后，埃及旅游业遭受重创。</p>
-<p>
-<b>"魔鬼的音乐"</b></p>
-<p>
-在埃及，重金属乐队在"阿拉伯之春"以前处境艰难。重金属乐队只能地下演出。其演出被称为"魔鬼的音乐"。1997年的一次重金属音乐会上，80名年轻人被逮捕。革命后，乐队和乐迷的处境有显著改善。</p>
-<p>
-<b>锡瓦斯纵火事件</b></p>
-<p>
-1993年7月，愤怒的、受到宗教煽动的人群聚集在土耳其锡瓦斯市举办的阿列维派音乐节上。音乐节的参加者--包括作家、音乐家和诗人居住在一栋全木结构的宾馆中。愤怒的人群向宾馆投掷燃烧物，宾馆很快成为一片火海。35人丧生，包括土耳其知名的音乐家和诗人。阿列维派称此事件为"锡瓦斯屠杀"。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18854972/16275787" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,16275787_401,00.jpg" alt="Salman Rushdie in Berlin" title="作家拉什迪"></a>
-<p>作家拉什迪</p>
-</div> <p>
-<b>《撒旦诗篇》</b></p>
-<p>
-在印度出生、后在英国长大的作家萨尔曼·拉什迪1988年出版小说《撒旦诗篇》后，声名如日中天。评论认为，该书有很高的文学价值。但伊斯兰世界则指责这本书亵渎真主。1989年4月，伊朗革命领导人霍梅尼呼吁穆斯林民众对这名作家执行死刑并悬赏280万美元。拉什迪此后受到警方更严格的保护，隐藏踪迹直到1999年。《查理周刊》遭袭击事件后，拉什迪立即发表严词谴责。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
