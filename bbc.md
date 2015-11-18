@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_is_china_hostage" target="bbc-mirror">伊斯兰国声称处决所劫持中国和挪威人质</a>
+</h2>
+<p>来自北京的自由职业者樊京辉现年50岁，据信是被伊斯兰国组织绑架，索要赎金，并最后杀害的第一个中国人。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_france_raids_witness" target="bbc-mirror">巴黎警方搜捕爆发枪战 华裔男子目击过程</a>
 </h2>
 <p>法国警方在圣丹尼追捕巴黎袭击案在逃嫌疑人，双方激烈交火。当地华裔居民许贤斌对BBC中文网讲述交火过程。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>《泰晤士报》星期三（18日）报道了美国总统奥巴马在亚太经合峰会上警告中国在南中国海行为的消息。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151118_vid_abaaoud_profile" target="bbc-mirror">视频：巴黎袭击“主谋”阿巴伍德</a>
 </h2>
@@ -57,19 +63,19 @@
 </h2>
 <p>习近平的外交战略的核心和想要实现的目标是什么？中国如何适应自己的大国角色？世界又如何适应加入大国俱乐部的中国。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151118_china_xinjiang_police_kill" target="bbc-mirror">中国军警据报在新疆打死17人</a>
 </h2>
 <p>在美国的自由亚洲电台报道，中国军警在新疆打死了17人，其中包括妇女和儿童。据称这些人同袭击煤矿有关，警方说那些持刀攻击者是分离主义者。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_russia_bomb_syria" target="bbc-mirror">俄用远程轰炸机和海基导弹打击伊斯兰国</a>
 </h2>
 <p>在莫斯科证实是炸弹爆炸导致俄罗斯客机在西奈半岛坠毁后，俄罗斯也用远程轰炸机和从海上发射的导弹袭击了在叙利亚的伊斯兰国的目标。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_profile_abaaoud" target="bbc-mirror">新闻人物：巴黎袭击案怀疑主谋-阿巴伍德</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_police_raid_north_suburb" target="bbc-mirror">巴黎袭击案：警方突袭巴黎北郊公寓“三人死亡”</a>
 </h2>
 <p>巴黎警方称，突袭行动中有至少3名警察受伤，双方发生了交火。现场记者称，此次行动的目标是巴黎袭击案的幕后主谋阿巴伍德（Abdelhamid Abaaoud）。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_police_raid_north_suburb" target="bbc-mirror">巴黎袭击案：警方突袭巴黎北郊公寓双方交火</a>
-</h2>
-<p>巴黎警方称，突袭行动中有至少4名警察受伤，双方发生了交火。现场记者称，此次行动的目标是巴黎袭击案的幕后主谋阿巴伍德（Abdelhamid Abaaoud）。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
