@@ -128,7 +128,7 @@
 </h2>
 <p>中国制造业、建筑业等持续疲软，造成日本重工业出口不断萎缩。虽然零售业和旅游业因中国市场获益，日本经济总体仍然难以提振。日本经济在上季度陷入七年中的第五次衰退。                Kentaro Takahashi for The New York Times                随着中国经济增长放缓，生和勉金工工厂这样的日本企业的生意也出现了下滑。                                    Kentaro Takahashi for The New York Times                    生和勉表示自己的生意受到了中国经济增...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151117/c17attackers/" target="nyt-mirror">巴黎袭击事件多名袭击者身份查明</a>
 </h2>
