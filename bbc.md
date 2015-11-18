@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151118_vid_abaaoud_profile" target="bbc-mirror">视频：巴黎袭击“主谋”阿巴伍德</a>
+</h2>
+<p>被认为策划11月13日晚巴黎连环攻击的阿巴伍德27岁，在布鲁塞尔长大，他在2013年加入“伊斯兰国”组织。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151118_google_hangout" target="bbc-mirror">直播讨论：习近平外交与中国崛起的挑战</a>
 </h2>
 <p>习近平的外交战略的核心和想要实现的目标是什么？中国如何适应自己的大国角色？世界又如何适应加入大国俱乐部的中国。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>冷战时期中国同美国一起支援阿富汗圣战者抵抗苏军，现在俄罗斯介入叙利亚被说成重演阿富汗战争，历史会重演吗？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151118_china_anti-graft_campaign" target="bbc-mirror">栗战书：中共反腐败斗争不能停步</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>台湾亲民党总统参选人宋楚瑜周三上午宣布，由民国党党主席徐欣莹担任副手。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_attacks_video_ninth_attacker" target="bbc-mirror">巴黎袭击案：监视录像显示“有第九名袭击者”</a>
-</h2>
-<p>法国安保消息人士表示，监视器画面显示造成129人死亡的巴黎连环袭击案可能有第九名袭击者。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
