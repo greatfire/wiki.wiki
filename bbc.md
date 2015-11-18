@@ -63,7 +63,7 @@
 </h2>
 <p>被认为策划11月13日晚巴黎连环攻击的阿巴伍德27岁，在布鲁塞尔长大，他在2013年加入“伊斯兰国”组织。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151118_google_hangout" target="bbc-mirror">直播讨论：习近平外交与中国崛起的挑战</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>冷战时期中国同美国一起支援阿富汗圣战者抵抗苏军，现在俄罗斯介入叙利亚被说成重演阿富汗战争，历史会重演吗？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151118_china_anti-graft_campaign" target="bbc-mirror">栗战书：中共反腐败斗争不能停步</a>
 </h2>
