@@ -111,7 +111,7 @@
 </h2>
 <p>国民党总统参选人朱立伦宣布律师出身的前劳委会主委王如玄为竞选搭档。 王如玄曾获大陆的中国人民大学法学博士学位。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151118_fooc_paris-attack_relives_mumbai-2008horro" target="bbc-mirror">记者来鸿：巴黎流血掀开孟买人心灵伤疤</a>
 </h2>
