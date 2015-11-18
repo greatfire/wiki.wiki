@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151118_taiwan-election_new-hope_industries" target="bbc-mirror">台湾大选：蓝绿共推的台湾新希望产业</a>
+</h2>
+<p>明年不论是谁当选台湾的总统，势必就要面对台湾如何提振产业、促进经济的问题，而生医是蓝绿两大阵营都说要大力推动的产业。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151118_taiwan_election_james_soong" target="bbc-mirror">台湾总统参选人宋楚瑜宣布副手为“女博士”徐欣莹</a>
+</h2>
+<p>台湾亲民党总统参选人宋楚瑜周三上午宣布，由民国党党主席徐欣莹担任副手。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_attacks_video_ninth_attacker" target="bbc-mirror">巴黎袭击案：监视录像显示“有第九名袭击者”</a>
 </h2>
 <p>法国安保消息人士表示，监视器画面显示造成129人死亡的巴黎连环袭击案可能有第九名袭击者。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>正在马尼拉出席亚太经合组织领导人峰会的美国总统奥巴马星期三（11月18日）表示，中国必须停止在南海有主权争议的海域填海造岛。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_france_england_match" target="bbc-mirror">英法伦敦举行友谊赛 球迷同唱马赛曲</a>
 </h2>
@@ -39,7 +51,7 @@
 </h2>
 <p>亚太经济合作会议21个成员在马尼拉发表部长级会议强调，为实现网罗区域内各地的亚太自由贸易区，应进一步推进相关工作。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_china_us_cyber_war" target="bbc-mirror">美国会委员会称美对中国网络战缺乏准备</a>
 </h2>
@@ -69,7 +81,7 @@
 </h2>
 <p>奥巴马出席亚太经合组织峰会之际，登上菲律宾“德尔毕拉尔”号巡逻舰参观，他表示美国会确保亚洲海域的航行自由。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_hk_china_football_cup" target="bbc-mirror">世预赛：香港队二度逼平中国队再创奇迹</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_paris_attacks_security_service" target="bbc-mirror">巴黎袭击：官方已调动11.5万名安保人员</a>
 </h2>
 <p>法国内政部长卡泽纳夫表示，在巴黎袭击案发生后，法国政府至今已经在全国调动了11.5万安保人员搜捕涉嫌袭击者。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_russia_terror_act" target="bbc-mirror">俄安全首脑：客机坠毁西奈因“恐怖袭击”</a>
-</h2>
-<p>俄罗斯联邦安全局局长向总统普京报告说，10月底在埃及西奈坠毁的俄航A321航班残骸中发现“外来爆炸物痕迹”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151117_coc_nursary" target="bbc-mirror">大家谈中国：全面二孩“入园”会难上加难吗？</a>
-</h2>
-<p>二孩的全面放开，肯定会带来一个新的入园高峰。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
