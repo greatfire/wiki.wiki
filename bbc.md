@@ -21,7 +21,7 @@
 </h2>
 <p>中共中央办公厅主任栗战书周三（18日）在《人民日报》发表文章强调说，反腐倡廉永远在路上。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_police_raid_north_suburb" target="bbc-mirror">巴黎袭击案：警方突袭巴黎北郊一座公寓</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>台湾亲民党总统参选人宋楚瑜周三上午宣布，由民国党党主席徐欣莹担任副手。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_attacks_video_ninth_attacker" target="bbc-mirror">巴黎袭击案：监视录像显示“有第九名袭击者”</a>
 </h2>
