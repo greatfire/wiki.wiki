@@ -21,7 +21,13 @@
 </h2>
 <p>习近平的外交战略的核心和想要实现的目标是什么？中国如何适应自己的大国角色？世界又如何适应加入大国俱乐部的中国。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151118_china_xinjiang_police_kill" target="bbc-mirror">中国军警据报在新疆打死17人</a>
+</h2>
+<p>在美国的自由亚洲电台报道，中国军警在新疆打死了17人，其中包括妇女和儿童。据称这些人同袭击煤矿有关，警方说那些持刀攻击者是分离主义者。</p>
+<p>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_russia_bomb_syria" target="bbc-mirror">俄用远程轰炸机和海基导弹打击伊斯兰国</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>为法兰西亮灯，孟买或许最为凄美动人。遭遇的袭击惊人类似，“阴森诡异”让孟买人“不寒而栗”，再次记起昔日惊恐和伤痛。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/11/151118_china_watch_paris_terror_china" target="bbc-mirror">透视中国：中国能加入“国际反恐”吗？</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>法国安保消息人士表示，监视器画面显示造成129人死亡的巴黎连环袭击案可能有第九名袭击者。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_apec_obama_philippines_china" target="bbc-mirror">奥巴马：中国必须停止在南海填海造地</a>
-</h2>
-<p>正在马尼拉出席亚太经合组织领导人峰会的美国总统奥巴马星期三（11月18日）表示，中国必须停止在南海有主权争议的海域填海造岛。</p>
-<p>
-	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
