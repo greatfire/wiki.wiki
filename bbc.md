@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_profile_abaaoud" target="bbc-mirror">新闻人物：巴黎袭击案怀疑主谋-阿巴伍德</a>
+</h2>
+<p>法国警方怀疑今年27岁、在比利时布鲁塞尔长大的阿巴伍德（Abdelhamid Abaaoud）是策划巴黎袭击案的主谋。BBC中文网为您介绍这位新闻人物。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151118_taiwan_election_chu_wang" target="bbc-mirror">朱立伦宣布前劳委会主委王如玄为竞选搭档</a>
+</h2>
+<p>国民党总统参选人朱立伦宣布律师出身的前劳委会主委王如玄为竞选搭档。 王如玄曾获大陆的中国人民大学法学博士学位。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151118_fooc_paris-attack_relives_mumbai-2008horro" target="bbc-mirror">记者来鸿：巴黎流血掀开孟买人心灵伤疤</a>
 </h2>
 <p>为法兰西亮灯，孟买或许最为凄美动人。遭遇的袭击惊人类似，“阴森诡异”让孟买人“不寒而栗”，再次记起昔日惊恐和伤痛。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>中共中央办公厅主任栗战书周三（18日）在《人民日报》发表文章强调说，反腐倡廉永远在路上。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_police_raid_north_suburb" target="bbc-mirror">巴黎袭击案：警方突袭巴黎北郊一座公寓</a>
 </h2>
@@ -81,7 +93,7 @@
 </h2>
 <p>虽然峰会目的是促进贸易，但此次年会热点却被南中国海议题占据。美国总统奥巴马在会前宣布了一项海军援助计划，包括向菲律宾提供一艘军舰。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151118_taiwan_election_james_soong" target="bbc-mirror">台湾总统参选人宋楚瑜宣布副手为“女博士”徐欣莹</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_germany_football_cancelled" target="bbc-mirror">担忧球场安全 德荷友谊赛被取消</a>
 </h2>
 <p>由于担心球场安全，原计划在周二晚在德国汉诺威体育场举行的德国队和荷兰队的友谊赛在开赛前不到两小时被取消。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_germany_football_cancelled" target="bbc-mirror">担忧“炸弹威胁” 德荷友谊赛被取消</a>
-</h2>
-<p>由于担心“严重炸弹威胁”，原计划在周二晚在德国汉诺威体育场举行的德国队和荷兰队的友谊赛在开赛前不到两小时被取消。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151117_cameron_syria_vote" target="bbc-mirror">卡梅伦称将说服议会空袭叙境内IS目标</a>
-</h2>
-<p>2013年，英国议会投票否决了英国对叙利亚阿萨德政权采取军事行动，以阻止其使用化学武器的建议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
