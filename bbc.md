@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_police_raid_north_suburb" target="bbc-mirror">巴黎袭击案：警方突袭巴黎北郊一座公寓</a>
+</h2>
+<p>巴黎警方称，突袭行动中有警察受伤，双方发生了交火。现场记者称，此次行动的目标是巴黎袭击案的幕后主谋阿巴伍德（Abdelhamid Abaaoud）。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_apec_japan_abe_east_summit" target="bbc-mirror">安倍有意在地区连串峰会提南海问题</a>
 </h2>
 <p>日本首相安倍晋三周三（11月8日）早上携夫人安倍昭惠从东京羽田机场出发、前往菲律宾和马来西亚，出席周三开幕的亚太经合组织峰会和稍后的东亚峰会。</p>
@@ -75,13 +81,13 @@
 </h2>
 <p>由于担心球场安全，原计划在周二晚在德国汉诺威体育场举行的德国队和荷兰队的友谊赛在开赛前不到两小时被取消。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_germany_football_cancelled" target="bbc-mirror">担忧“炸弹威胁” 德荷友谊赛被取消</a>
 </h2>
 <p>由于担心“严重炸弹威胁”，原计划在周二晚在德国汉诺威体育场举行的德国队和荷兰队的友谊赛在开赛前不到两小时被取消。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151117_cameron_syria_vote" target="bbc-mirror">卡梅伦称将说服议会空袭叙境内IS目标</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151117_uk_cyber_security" target="bbc-mirror">英国财相警告IS正在策划极端网络攻击</a>
 </h2>
 <p>为应对前所未有网络袭击，英国财相奥斯本将增加英国打击网络犯罪的经费，到2020年达19亿英镑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151117_vid_paris_muslim" target="bbc-mirror">视频：法国穆斯林如何看巴黎攻击事件？</a>
-</h2>
-<p>在法国的穆斯林青年对巴黎袭击事件感到震惊的同时，也感到穆斯林青年男子备受针对。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
