@@ -17,6 +17,45 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H7ZA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎近郊反恐行动 击毙2人捕获7人</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)法国媒体披露，其中一名嫌犯很可能就是来自比利时的阿巴乌德(Abdelhamid Abaaoud)，他被认为是上周五巴黎袭击事件的策划人之一。这名具有摩洛哥血统的极端伊斯兰主义者此前曾居住在布鲁塞尔的问题街区莫伦贝克(Molenbeek)，还曾前往叙利亚参加过"伊斯兰国"的"圣战"。今年1月比利时东部小镇韦尔维耶(Verviers)一起被及时挫败的恐怖袭击中，阿巴乌德也被认为是恐怖分子团伙的头目。</p>
+<p>
+正在圣丹尼斯(St. Denis)的前方记者报道称，警方与嫌犯的交火大约发生在4:30与5:30之间，空中还有直升机盘旋警戒。镇上的大片区域已经被警方封锁，民众被呼吁留在家中切勿外出。当地的学校以及其他公共机构周三被关闭一天，前往圣丹尼斯的公共交通也已经被切断。警方反恐行动一直持续到中午约11:30左右。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18857000/18857521" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18857521_404,00.jpg" alt="Frankreich Schießerei bei Polizeiaktion in Saint-Denis Paris" title="多名警察在交火中受伤"></a>
+<p>多名警察在交火中受伤</p>
+</div> <p>
+圣丹尼斯就在法兰西大球场附近。周五晚的连环恐怖袭击中，有三起爆炸就发生在该球场边。法国一政府圈内人士对媒体透露，圣丹尼斯的嫌疑人还策划对巴黎发动新一轮的恐怖袭击。</p>
+<p>
+法国警方还透露，在行动中，已经有多名警察受伤。检察方则表示，被捕的嫌疑人共有7名，还有两名嫌疑人在行动中丧生。检察官穆兰(Francois Molins)称，其中一名女性嫌疑人在特警展开强攻时引爆了身上的炸弹，随后特警在爆炸现场还发现了另一具“被子弹及弹片击中”的遗体。</p>
+<p>
+<b>法航客机紧急改降</b></p>
+<p>
+就在警方在圣丹尼斯展开行动前几个小时，两架正分别由美国洛杉矶以及华盛顿飞往巴黎的法航客机受到匿名人士的炸弹威胁，因而紧急改降盐湖城以及加拿大的哈利法克斯。法国航空公司称，收到匿名威胁后，公司出于安全考虑指挥两架飞机就近改降。目前，两个航班上的全部乘客都已经安全地离开了飞机。机场当地警方则对飞机进行了仔细的检查，所有乘客以及行李也重新接受了安检；不过最终警方并没有发现炸弹线索，旅客也重新登机准备继续前往法国的行程。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18857000/18830797" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18830797_404,00.jpg" alt="Charles de Gaulle Flugzeugträger Frankreich " title="戴高乐号航母启程"></a>
+<p>戴高乐号航母启程</p>
+</div> <p>
+<strong>法国准备延长紧急状态三个月</strong></p>
+<p>
+法国政府发言人勒福尔(Stéphane Le Foll)周三对外界表示，内阁已经起草了一份草案，准备将目前实施的紧急状态再延长3个月。本周四，法国国民议会将对该草案进行表决；法国参议院也将在周五对此案进行审议。按照法国的法律，持续12天以上的紧急状态必须经由国会上下两院批准方可实行。</p>
+<p>
+周三中午，法国海军唯一的航母“戴高乐号”从南部的土伦军港启航，开赴前线打击盘踞在叙利亚以及伊拉克的“伊斯兰国”极端武装分子。早在两周前，总统奥朗德就宣布要再次派遣“戴高乐号”前往中东地区空袭极端伊斯兰组织。英国国防大臣法伦(Michael Fallon)则表示，皇家海军驱逐舰“保卫者号”将在地中海东部海域与“戴高乐号”组成编队，加强后者的防空力量。</p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H7iO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">自由亚洲电台：新疆反恐行动致17人丧生</a>
 </h2>
 <p>
@@ -653,79 +692,6 @@ rechts
 警方周二上午在当地劳动局门口拘捕了这3名外籍人。警方称这几名嫌疑人正在接受询问，在当地的调查 工作当天下午继续。阿尔斯多夫位于德国、比利时和荷兰三国交界地带，人口有5万。</p>
 <p>
 受到国际通缉的巴黎恐怖袭击嫌疑人、26岁的阿布德萨拉姆（Salah Abdeslam）于两个月前曾到过德国和奥地利。奥地利内政部发言人周二称，阿布德萨拉姆于9月9日与另外两人从德国起前往奥地利。他的兄弟布拉西姆（Brahim Abdeslam）上周五在巴黎一家咖啡馆引爆了身上的炸弹。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H79J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎恐袭之后的德国：高度警觉，但不是害怕</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德法边界以及德法之间的航班目前都加强了检查力度。比平时更多的警察被派遣到德国的火车站和机场执行任务，他们全副武装，毫不掩饰佩带的武器。联邦内政部的一名发言人说，事关德国的安全，每个线索都不会放过。距离政府区仅数米开外，施普雷河里，警方的一艘巡逻艇正在严格检查每一寸河道。这里是政府的心脏地带，办公大楼一座紧连另一座。帝国议会大厦的执勤保安，仔细盘查每一位来访者。然而，气氛井然有序，毫不慌张。外交部大楼前，法国国旗下半旗致哀，德国向法国显示团结。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BA%A0%E7%BB%93%E7%9A%84%E5%BE%B7%E5%9B%BD%E9%98%9F%E4%B8%BB%E5%B8%85%E5%8B%92%E5%A4%AB/a-18854898" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">纠结的德国队主帅勒夫</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国国家队主教练勒夫身经百战，但周二晚对荷兰的友谊赛却令他心情沉重。面对这场象征大于实质的比赛，他不希望现场响起呐喊与喝彩。 (17.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%81%90%E6%80%96%E4%B8%BB%E4%B9%89%E7%9A%84%E4%BB%A3%E4%BB%B7/a-18854866" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">恐怖主义的代价</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>除了对生命的残杀以及最直接的物质损失，巴黎恐怖袭击案也给该国造成严重的经济后果。旅游业和零售业将首当其冲受到重创。 (17.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E8%AE%A1%E5%88%92%E5%90%91%E6%AC%A7%E7%9B%9F%E4%BC%99%E4%BC%B4%E6%B1%82%E5%8A%A9%E6%89%93%E5%87%BBis/a-18854574" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国计划向欧盟伙伴求助打击IS </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>巴黎遭遇恐袭后，欧盟各国防长周二将会举行会议。普遍认为，届时，法国将会正式向欧盟国家寻求帮助。同一天，美国国务卿克里将与法国总统奥朗德在巴黎会晤，商讨反恐计划。 (17.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/g20%E5%B3%B0%E4%BC%9A%E8%90%BD%E5%B9%95%E5%8A%A0%E5%BC%BA%E5%8F%8D%E6%81%90-%E6%8F%B4%E5%8A%A9%E9%9A%BE%E6%B0%91/a-18854367" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">G20峰会落幕：加强反恐 援助难民</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在巴黎恐怖袭击事件的阴影下，在土耳其举行的20国集团峰会周一落下帷幕。与会各国同意在打击恐怖主义和援助难民方面采取更多措施，加强合作。
-(16.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-人们的警觉虽已提到很高的程度，但联邦政府还没有通报具体的危险。在接受电视一台采访时，联邦司法部长马斯（Heiko Maas）说，德国目前受到的威胁并没有比巴黎袭击前更严峻；德国也是恐怖主义袭击的目标，"不过是一个抽象的目标。"他保证说，极端伊斯兰阵营的"潜在危害者"受到严格的监督；同法国安全部门的合作"非常密切"。他还对法国警方侦破恐怖袭击案的快速进展给予了赞赏。</p>
-<p>
-<b>德国不参与军事行动</b></p>
-<p>
-德国联邦政府没有因为巴黎遭遇恐怖袭击而转变立场。德国奉行的政策是，向位于伊拉克北部同IS作战的库尔德游击队提供武器，但德国不介入叙利亚战争。德国外长施泰因迈尔认为，联合国安理会最终达成一项叙利亚决议的机会在增大，他的理由是，上周六有关叙利亚的谈判带来希望，自始至终充满了一种建设性气氛，这也是由于巴黎恐怖袭击造成的影响。</p>
-<p>
-在维也纳国际会议期间，人们为叙利亚的政治过渡进程制定了时间表，6个月之内，叙利亚就将组建过渡政府。施泰因迈尔表示，会议期间各方立场不再针锋相对。那么，德国出动军队的可能性有多大？默克尔总理对此避而不答，但指出，叙利亚的政治过渡进程将会带来停火的局面。而法国则引用自卫原则向盘踞在叙利亚的IS发动了空袭。IS声称对巴黎袭击案负责。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18855397/18853504" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18853504_401,00.jpg" alt="Deutschland Trauer nach Anschlag in Paris" title="法国驻柏林使馆前"></a>
-<p>法国驻柏林使馆前</p>
-</div> <p>
-<b>向恐怖主义说不</b></p>
-<p>
-周二晚，默克尔总理同其他内阁成员一道前往汉诺威观看德国同荷兰的一场友谊足球赛，向伊斯兰恐怖主义说"不"。周五巴黎连环袭击案是以袭击"法兰西体育场"开始的，当时正在进行德法两国的友谊足球赛，奥朗德总统和施泰因迈尔外长就在场内的贵宾席上。比赛结束后，德国球员们都没有离开球场并在那里的地下室过夜。</p>
-<p>
-期间曾有过取消周二汉诺威赛事的考虑。不过后来荷兰内政部长比斯托雷斯（Boris Pistorius）表示，"我们要告诉世界，告诉恐怖分子：我们不会低下头。"德国副总理、社民党主席加布里尔建议，为显示同法国团结一致，在球场上演奏法国国歌马赛曲。</p>
 
 </p>
 <p>
