@@ -56,7 +56,7 @@ rechts
 周三中午，法国海军唯一的航母“戴高乐号”从南部的土伦军港启航，开赴前线打击盘踞在叙利亚以及伊拉克的“伊斯兰国”极端武装分子。早在两周前，总统奥朗德就宣布要再次派遣“戴高乐号”前往中东地区空袭极端伊斯兰组织。英国国防大臣法伦(Michael Fallon)则表示，皇家海军驱逐舰“保卫者号”将在地中海东部海域与“戴高乐号”组成编队，加强后者的防空力量。</p>
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H8dz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：不无“私心”的“秀肌肉”</a>
 </h2>
@@ -91,7 +91,7 @@ rechts
 <em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">[摘编自其他媒体的内容，不代表德国之声的立场或观点]</em></p>
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H8dh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平APEC演讲：对中国经济有信心</a>
 </h2>
@@ -141,7 +141,7 @@ rechts
 "伊斯兰国"周二还声称该组织原计划在西奈半岛袭击一架西方国家飞机，后来在俄罗斯开始在叙利亚实施空袭后，改变策略，将目标瞄准俄罗斯航班。IS称其成员携带炸弹登上了从埃及飞往俄罗斯的客机。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H849?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">勤上网、须入党 高校辅导员会很忙</a>
 </h2>
