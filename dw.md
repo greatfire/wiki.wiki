@@ -183,7 +183,7 @@ rechts
 "世界哪有真情yby"："学校，是培养建设社会的各类人才，不是培养党政领导的地方，所以，此举，不妥！！"</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7x7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">昂山素季：特别重视与中国的关系</a>
 </h2>
@@ -335,7 +335,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7ff?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐怖袭击威胁 德国人还能去圣诞市场吗？</a>
 </h2>
