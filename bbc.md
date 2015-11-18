@@ -45,7 +45,7 @@
 </h2>
 <p>来自北京的自由职业者樊京辉现年50岁，据信是被伊斯兰国组织绑架，索要赎金，并最后杀害的第一个中国人。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_france_raids_witness" target="bbc-mirror">巴黎警方搜捕爆发枪战 华裔男子目击过程</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>国民党总统参选人朱立伦宣布律师出身的前劳委会主委王如玄为竞选搭档。 王如玄曾获大陆的中国人民大学法学博士学位。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151118_fooc_paris-attack_relives_mumbai-2008horro" target="bbc-mirror">记者来鸿：巴黎流血掀开孟买人心灵伤疤</a>
 </h2>
