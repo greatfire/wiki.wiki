@@ -21,7 +21,7 @@
 </h2>
 <p>中共中央办公厅主任栗战书周三（18日）在《人民日报》发表文章强调说，反腐倡廉永远在路上。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_police_raid_north_suburb" target="bbc-mirror">巴黎袭击案：警方突袭巴黎北郊一座公寓</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>虽然峰会目的是促进贸易，但此次年会热点却被南中国海议题占据。美国总统奥巴马在会前宣布了一项海军援助计划，包括向菲律宾提供一艘军舰。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151118_taiwan_election_james_soong" target="bbc-mirror">台湾总统参选人宋楚瑜宣布副手为“女博士”徐欣莹</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>“美中经济与安全评估委员会”发表年度报告说，中国日益严重的网络间谍活动使美国公司为修补黑客行为造成的破坏而损失了巨额资金。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_germany_football_cancelled" target="bbc-mirror">担忧球场安全 德荷友谊赛被取消</a>
 </h2>
