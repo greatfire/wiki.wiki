@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151118_taiwan_election_candidates" target="bbc-mirror">特稿：台总统选举三组正副参选人到位</a>
+</h2>
+<p>台湾总统选举的三组人马全部到位，继民进党的蔡英文后，国民党朱立伦及亲民党宋楚瑜也分别宣布了其副总统人选。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_is_china_hostage" target="bbc-mirror">伊斯兰国声称处决所劫持中国和挪威人质</a>
 </h2>
 <p>来自北京的自由职业者樊京辉现年50岁，据信是被伊斯兰国组织绑架，索要赎金，并最后杀害的第一个中国人。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>法国警方怀疑今年27岁、在比利时布鲁塞尔长大的阿巴伍德（Abdelhamid Abaaoud）是策划巴黎袭击案的主谋。BBC中文网为您介绍这位新闻人物。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151118_taiwan_election_chu_wang" target="bbc-mirror">朱立伦宣布前劳委会主委王如玄为竞选搭档</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_police_raid_north_suburb" target="bbc-mirror">巴黎袭击案：警方仍在巴黎北郊进行围剿行动</a>
 </h2>
 <p>来自巴黎当地的最新报道说，全副武装的警员目前仍在巴黎北郊圣丹尼（Saint Denis）区围剿怀疑袭击者。此前，警方在周三（18日）凌晨突袭了位于巴黎北郊圣丹尼（Saint Denis）的一座公寓。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_police_raid_north_suburb" target="bbc-mirror">巴黎袭击案：警方突袭巴黎北郊公寓“三人死亡”</a>
-</h2>
-<p>巴黎警方称，突袭行动中有至少3名警察受伤，双方发生了交火。现场记者称，此次行动的目标是巴黎袭击案的幕后主谋阿巴伍德（Abdelhamid Abaaoud）。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
