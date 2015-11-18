@@ -52,7 +52,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H8TK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"伊斯兰国"称已处决中国和挪威人质</a>
 </h2>
@@ -347,7 +347,7 @@ rechts
 这起事件，也有可圈可点的地方。汉诺威的警方确实很好地掌控了局势：他们镇定地引导观众退场回家，完全没有引起恐慌和混乱。一切都有条不紊地进行。看到这一点，让人很欣慰。在反恐斗争中，这决不会是最后一次警方出面的行动。在今后的很长一段时间内，我们都必须和这种风险共存，学会理智而谨慎地应对这种危险。这样的做法其实也能体现我们的强大，谨慎并不意味着我们必须当缩头乌龟。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7cj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">证监会风云不断  "发审皇帝" 前下属也被带走</a>
 </h2>
