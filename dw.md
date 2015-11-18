@@ -188,7 +188,7 @@
 她说："我们拒绝德国军事介入。我们坚信，这（军事介入）完全是错误的回应。"瓦根克内希特表示，德国更应该承担起责任，为叙利亚冲突找到外交上的解决方案。此外，左翼党还呼吁联邦政府，应该加大对发展援助的投资力度。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7OB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国足协新主席人选出炉</a>
 </h2>
@@ -389,7 +389,7 @@
 
 </p></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7CA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国警方逮捕3名恐怖嫌疑人</a>
 </h2>
