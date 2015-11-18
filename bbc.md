@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/11/151118_china_watch_paris_terror_china" target="bbc-mirror">透视中国：中国能加入“国际反恐”吗？</a>
+</h2>
+<p>冷战时期中国同美国一起支援阿富汗圣战者抵抗苏军，现在俄罗斯介入叙利亚被说成重演阿富汗战争，历史会重演吗？</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151118_china_anti-graft_campaign" target="bbc-mirror">栗战书：中共反腐败斗争不能停步</a>
 </h2>
 <p>中共中央办公厅主任栗战书周三（18日）在《人民日报》发表文章强调说，反腐倡廉永远在路上。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_police_raid_north_suburb" target="bbc-mirror">巴黎袭击案：警方突袭巴黎北郊一座公寓</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>虽然峰会目的是促进贸易，但此次年会热点却被南中国海议题占据。美国总统奥巴马在会前宣布了一项海军援助计划，包括向菲律宾提供一艘军舰。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151118_taiwan_election_james_soong" target="bbc-mirror">台湾总统参选人宋楚瑜宣布副手为“女博士”徐欣莹</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_hk_china_football_cup" target="bbc-mirror">世预赛：香港队二度逼平中国队再创奇迹</a>
 </h2>
 <p>2018年俄罗斯世界杯亚洲预选赛次圈C组赛事，香港代表队主场再次以0比0逼平中国国家队。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_un_chinese_dissidents" target="bbc-mirror">联合国“深切担忧”被泰国遣返中国异见人士</a>
-</h2>
-<p>联合国没有透露被遣返中国异见人士的身份，但中国活动人士认为他们包括‎董广平和江野飞。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
