@@ -27,7 +27,7 @@
 </h2>
 <p>法国警方在圣丹尼追捕巴黎袭击案在逃嫌疑人，双方激烈交火。当地华裔居民许贤斌对BBC中文网讲述交火过程。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151118_vid_saint_denis" target="bbc-mirror">视频：巴黎北郊围捕现场街道冷清</a>
 </h2>
