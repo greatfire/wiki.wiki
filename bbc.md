@@ -27,7 +27,7 @@
 </h2>
 <p>法国警方怀疑今年27岁、在比利时布鲁塞尔长大的阿巴伍德（Abdelhamid Abaaoud）是策划巴黎袭击案的主谋。BBC中文网为您介绍这位新闻人物。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151118_taiwan_election_chu_wang" target="bbc-mirror">朱立伦宣布前劳委会主委王如玄为竞选搭档</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>明年不论是谁当选台湾的总统，势必就要面对台湾如何提振产业、促进经济的问题，而生医是蓝绿两大阵营都说要大力推动的产业。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_china_america_apec_influence" target="bbc-mirror">中美继续借南海问题角逐亚太影响力</a>
 </h2>
