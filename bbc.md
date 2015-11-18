@@ -17,17 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151118_uk_syria_vote" target="bbc-mirror">英政府相信议会将批准空袭叙利亚IS目标</a>
+</h2>
+<p>英国首相府说，究竟何时举行有关把英军在伊拉克的行动扩大到叙利亚的议会投票，目前还没有确定的时间表，可能在圣诞节前举行。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_france_carrier_syria" target="bbc-mirror">法国航母前往地中海参与打击伊斯兰国</a>
 </h2>
 <p>法国“戴高乐”号航母周三驶离土伦军港，前往地中海东部海域，将尽快参与打击极端组织“伊斯兰国”的行动，预计20日抵达目的地。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_vietnam_history_education" target="bbc-mirror">越南计划取消中小学单科历史课引起不满</a>
 </h2>
 <p>越南历史学家、河内国立大学教授于堂宁在接受BBC电话采访时难以掩饰自己的愤怒，形容这项计划是反科学、反国家的。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_attack_suspect_latest" target="bbc-mirror">法国：围捕行动后仍不知袭击案主谋下落</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>请跟随BBC中文网记者子川的镜头了解喀山这座古老的城市。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151118_syria_cameron_air_strike" target="bbc-mirror">卡梅伦考虑参与空袭叙利亚伊斯兰国目标</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/11/151118_china_watch_paris_terror_china" target="bbc-mirror">透视中国：中国能加入“国际反恐”吗？</a>
 </h2>
 <p>冷战时期中国同美国一起支援阿富汗圣战者抵抗苏军，现在俄罗斯介入叙利亚被说成重演阿富汗战争，历史会重演吗？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151118_china_anti-graft_campaign" target="bbc-mirror">栗战书：中共反腐败斗争不能停步</a>
-</h2>
-<p>中共中央办公厅主任栗战书周三（18日）在《人民日报》发表文章强调说，反腐倡廉永远在路上。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
