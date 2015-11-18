@@ -17,6 +17,48 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H849?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">勤上网、须入党 高校辅导员会很忙</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）根据中国官媒新华社本周三（11月18日）报道，教育部在其网站公布了《普通高等学校辅导员队伍建设规定》修改草案并向各地教育部门征求意见。与此前相比，新规对高校辅导员的政治要求更高，要求必须是中共党员。另外，规定还称，辅导员应积极运用现代技术，及时了解网络舆情信息，密切关注学生的网络动态。</p>
+<p>
+今年1月，中国教育部长袁贵仁指出，
+<a href="http://dw.com/zh/%E6%95%99%E8%82%B2%E9%83%A8%E7%A6%81%E4%BC%A0%E6%92%AD%E8%A5%BF%E6%96%B9%E4%BB%B7%E5%80%BC%E8%A7%82%E5%BF%B5-%E8%80%81%E5%B8%88%E5%9B%9E%E5%BA%94%E6%B2%A1%E6%B3%95%E4%B8%8A%E8%AF%BE/a-18226426">要加强对中国高校的意识形态管理</a>
+,。高等教育中应保持意识形态纯洁性，防止西方价值观"浸染"课堂。他表示："绝不能传播西方价值观念的教材进入我们的课堂"。</p>
+<p>
+这番表述引起了许多中国知识分子的关注和担忧，一些教育界人士表示，这种观点难以让高校接受。北京大学法学院教授贺卫方早前接受本台采访时说："100多年来，中国现代化的过程本身就是一个不断引进西方价值观、西方制度到中国的过程。无论是民国期间的西方主流价值，还是1949年以后的社会主义观念都是从西方引进的。我觉得已经到了21世纪，突然冒出来要抵制西方观点的说法，我觉得这基本上是不可能的事情。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18858921/18225355" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18225355_404,00.jpg" alt="China Bildungsminister Yuan Guiren" title="中国教育部长袁贵仁（资料图片）"></a>
+<p>中国教育部长袁贵仁（资料图片）</p>
+</div> <p>
+有担忧表示，中国学术界在习近平时代将继续受到打压。</p>
+<p>
+人民网本周三一篇关于《普通高等学校辅导员队伍建设规定》修订草案的报道指出，新规定还要求，辅导员要加强与学生的网络互动，敏锐把握一些苗头性、倾向性、群体性问题。确保每一名专职辅导员每5年参加1次国家级或省级培训。</p>
+<p>
+新规受到了网民的关注和热议，网友在相关新闻留下大量评论：</p>
+<p>
+有人批评说："这是绝对政治绑架，教育本是传递真理教书育人，并不应该带有政治因素和政治色彩！当教育被政治绑架带有统治者的个人色彩时，这个国家的未来也就彻底没救了"。</p>
+<p>
+也有网友讽刺表示："以后发展到幼师也必须是党员，思想教育从娃娃抓起。。。那画面太美不敢想象了"。</p>
+<p>
+"昵称人生得意"问道："大学变成党校？倒车，请注意"。</p>
+<p>
+"网友RF0813写道"："干脆以后神州大地不是你们党的都赶出中国吧"。</p>
+<p>
+"岛民___章"："辅导员要变特务了！！！"</p>
+<p>
+"臣民2805369177"写道："又红又专，怎么感觉又回到文革了"</p>
+<p>
+"世界哪有真情yby"："学校，是培养建设社会的各类人才，不是培养党政领导的地方，所以，此举，不妥！！"</p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H7x7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">昂山素季：特别重视与中国的关系</a>
 </h2>
 <p>
@@ -131,7 +173,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7fl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：与俄罗斯人的团结精神在哪？</a>
 </h2>
@@ -683,51 +725,6 @@ rechts
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 
 </p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H790?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">表情符"笑哭了"成为年度热词</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）牛津词典每年都会公布一个年度热词，但是在今年却首次出现表情符替代文字，成为最能体现年度精神的热词。</p>
-<p>
-表情符"笑哭了"被评为年度热词这一消息公布后，新浪微博上中国网友纷纷表示不服。不少人认为，"笑哭了"已经过气，"单身狗"表情符才正in。</p>
-<p>
-牛津词典方面表示，虽然表情符90年代末期就已经出现，但是真正在网络上被如此密集广泛地运用起来还要算2015年。类似于"笑哭了"（Face with Tears of Joy）这样的表情符主要在社交媒体脸书（facebook）、聊天应用程序Whatsapp等社交通讯工具上使用。</p>
-<p>
-牛津词典负责人格拉茨沃尔（Caspar Grathwohl）说："表情符已经成为了交流沟通过程中的一种重要的形式。这种沟通形式超越了语言的界限。"</p>
-<p>
-德国青少年刊物《Bento》为了吸引年轻人对古典文学的兴趣，还用表情符制作了几套有关莎士比亚著作的谜语。读者朋友们，你们猜到了吗？</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18855378/18855865" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18855865_401,00.jpg" alt="Screenshot Bento Emojis Romeo & Julia "></a>
-
-</div> 
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18855378/18855871" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18855871_401,00.jpg" alt="Screenshot Bento Emojis Hamlet "></a>
-
-</div> 
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18855378/18855878" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18855878_401,00.jpg" alt="Screenshot Bento Emojis Macbeth "></a>
-
-</div> <p>
-答案见下一页:-)</p>
-<p>
-
-</p></p>
 <p>
 	<small> ============== 1天前</small>
 </p>
