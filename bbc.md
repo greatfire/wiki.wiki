@@ -105,7 +105,7 @@
 </h2>
 <p>亚太经济合作会议21个成员在马尼拉发表部长级会议强调，为实现网罗区域内各地的亚太自由贸易区，应进一步推进相关工作。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_china_us_cyber_war" target="bbc-mirror">美国会委员会称美对中国网络战缺乏准备</a>
 </h2>
