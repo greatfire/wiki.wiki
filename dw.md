@@ -17,6 +17,35 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H7iO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">自由亚洲电台：新疆反恐行动致17人丧生</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据自由亚洲电台报道，新疆警察本周二向该电台表示，9月18日拜城袭击的"所有恐怖分子"都在一次警方行动中丧生。一名叫Ghalip Memethe的警察说："我从参加这次行动的同事那里听说，士兵炸毁了嫌疑人藏匿的山洞，所有人都被炸死了，我方没有伤亡。爆炸后共找到17具尸体。"另一名拜城警察说，他从上级那里接到所有恐怖分子已被打死，但必须继续保持警惕的通知。他们还被告知在有关行动的正式消息公布前不要庆祝，甚至不要过多谈论此事。自由亚洲电台报道中没有提到此次官方行动的具体时间。</p>
+<p>
+自由亚洲报道说，被打死的嫌疑人包括46岁的Tursun Jume，47岁的Musa Toxtiniyaz，60岁的Memet Eysa。死去的还有他们的7名家人，其中包括Eysa9岁的养孙女，Jume家1名1岁和1名6岁的儿童，Jume44岁的妻子，Eysa55岁的妻子以及他的两名儿媳。他们都是跟随嫌疑人逃到Kanchi县的。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18857572/17656443" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17656443_404,00.jpg" alt="China Sicherheitsmaßnahmen Xinjiang 23.05.2014" title="巴黎恐袭后，中国政府称新疆也应属反恐重点"></a>
+<p>巴黎恐袭后，中国政府称新疆也应属反恐重点</p>
+</div> <p>
+中国公安部曾发微博宣告新疆警方取得重大成果</p>
+<p>
+据自由亚洲报道，9月18日凌晨，新疆阿克苏地区拜城县发生
+<a href="http://dw.com/zh/%E5%AA%92%E4%BD%93%E6%96%B0%E7%96%86%E4%B8%80%E7%85%A4%E7%9F%BF%E4%B8%A4%E5%91%A8%E5%89%8D%E9%81%AD%E6%9A%B4%E8%A2%AD50%E4%BA%BA%E6%AD%BB%E4%BA%A1/a-18752659">严重暴力袭击事件</a>
+，导致50人死亡，其中包括5名警察，另有50人受伤。该起恐袭事件发生在拜城县铁热克镇附近的一座煤矿。据称，数名维族人拿着刀袭击了该煤矿宿舍。袭击者还驾驶运煤车冲撞警车。事后当局封锁该区域，大批警察在直升机的协助下，搜捕涉案的维族人。中国媒体没有报道该事件。</p>
+<p>
+外国媒体在新疆地区的报道受到极大限制，来自该地区的消息往往滞后且难以得到证实。德新社打电话希望新疆自治区政府置评，但没有得到回应。</p>
+<p>
+巴黎恐袭数小时后，中国公安部曾在微博上发布消息说："@公安部打四黑除四害：11月13日，黑色星期五，法国巴黎遭遇史上最严重的恐怖袭击，数百人死伤。地球另一边，中国新疆警方，历经56天追击，对暴恐分子发动总攻，取得重大战果！"该消息周日（11月15日）被从微博上删除。</p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H7fl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：与俄罗斯人的团结精神在哪？</a>
 </h2>
 <p>
@@ -630,79 +659,6 @@ rechts
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H79J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎恐袭之后的德国：高度警觉，但不是害怕</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德法边界以及德法之间的航班目前都加强了检查力度。比平时更多的警察被派遣到德国的火车站和机场执行任务，他们全副武装，毫不掩饰佩带的武器。联邦内政部的一名发言人说，事关德国的安全，每个线索都不会放过。距离政府区仅数米开外，施普雷河里，警方的一艘巡逻艇正在严格检查每一寸河道。这里是政府的心脏地带，办公大楼一座紧连另一座。帝国议会大厦的执勤保安，仔细盘查每一位来访者。然而，气氛井然有序，毫不慌张。外交部大楼前，法国国旗下半旗致哀，德国向法国显示团结。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BA%A0%E7%BB%93%E7%9A%84%E5%BE%B7%E5%9B%BD%E9%98%9F%E4%B8%BB%E5%B8%85%E5%8B%92%E5%A4%AB/a-18854898" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">纠结的德国队主帅勒夫</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国国家队主教练勒夫身经百战，但周二晚对荷兰的友谊赛却令他心情沉重。面对这场象征大于实质的比赛，他不希望现场响起呐喊与喝彩。 (17.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%81%90%E6%80%96%E4%B8%BB%E4%B9%89%E7%9A%84%E4%BB%A3%E4%BB%B7/a-18854866" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">恐怖主义的代价</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>除了对生命的残杀以及最直接的物质损失，巴黎恐怖袭击案也给该国造成严重的经济后果。旅游业和零售业将首当其冲受到重创。 (17.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E8%AE%A1%E5%88%92%E5%90%91%E6%AC%A7%E7%9B%9F%E4%BC%99%E4%BC%B4%E6%B1%82%E5%8A%A9%E6%89%93%E5%87%BBis/a-18854574" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国计划向欧盟伙伴求助打击IS </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>巴黎遭遇恐袭后，欧盟各国防长周二将会举行会议。普遍认为，届时，法国将会正式向欧盟国家寻求帮助。同一天，美国国务卿克里将与法国总统奥朗德在巴黎会晤，商讨反恐计划。 (17.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/g20%E5%B3%B0%E4%BC%9A%E8%90%BD%E5%B9%95%E5%8A%A0%E5%BC%BA%E5%8F%8D%E6%81%90-%E6%8F%B4%E5%8A%A9%E9%9A%BE%E6%B0%91/a-18854367" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">G20峰会落幕：加强反恐 援助难民</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在巴黎恐怖袭击事件的阴影下，在土耳其举行的20国集团峰会周一落下帷幕。与会各国同意在打击恐怖主义和援助难民方面采取更多措施，加强合作。
-(16.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-人们的警觉虽已提到很高的程度，但联邦政府还没有通报具体的危险。在接受电视一台采访时，联邦司法部长马斯（Heiko Maas）说，德国目前受到的威胁并没有比巴黎袭击前更严峻；德国也是恐怖主义袭击的目标，"不过是一个抽象的目标。"他保证说，极端伊斯兰阵营的"潜在危害者"受到严格的监督；同法国安全部门的合作"非常密切"。他还对法国警方侦破恐怖袭击案的快速进展给予了赞赏。</p>
-<p>
-<b>德国不参与军事行动</b></p>
-<p>
-德国联邦政府没有因为巴黎遭遇恐怖袭击而转变立场。德国奉行的政策是，向位于伊拉克北部同IS作战的库尔德游击队提供武器，但德国不介入叙利亚战争。德国外长施泰因迈尔认为，联合国安理会最终达成一项叙利亚决议的机会在增大，他的理由是，上周六有关叙利亚的谈判带来希望，自始至终充满了一种建设性气氛，这也是由于巴黎恐怖袭击造成的影响。</p>
-<p>
-在维也纳国际会议期间，人们为叙利亚的政治过渡进程制定了时间表，6个月之内，叙利亚就将组建过渡政府。施泰因迈尔表示，会议期间各方立场不再针锋相对。那么，德国出动军队的可能性有多大？默克尔总理对此避而不答，但指出，叙利亚的政治过渡进程将会带来停火的局面。而法国则引用自卫原则向盘踞在叙利亚的IS发动了空袭。IS声称对巴黎袭击案负责。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18855397/18853504" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18853504_401,00.jpg" alt="Deutschland Trauer nach Anschlag in Paris" title="法国驻柏林使馆前"></a>
-<p>法国驻柏林使馆前</p>
-</div> <p>
-<b>向恐怖主义说不</b></p>
-<p>
-周二晚，默克尔总理同其他内阁成员一道前往汉诺威观看德国同荷兰的一场友谊足球赛，向伊斯兰恐怖主义说"不"。周五巴黎连环袭击案是以袭击"法兰西体育场"开始的，当时正在进行德法两国的友谊足球赛，奥朗德总统和施泰因迈尔外长就在场内的贵宾席上。比赛结束后，德国球员们都没有离开球场并在那里的地下室过夜。</p>
-<p>
-期间曾有过取消周二汉诺威赛事的考虑。不过后来荷兰内政部长比斯托雷斯（Boris Pistorius）表示，"我们要告诉世界，告诉恐怖分子：我们不会低下头。"德国副总理、社民党主席加布里尔建议，为显示同法国团结一致，在球场上演奏法国国歌马赛曲。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H79J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎恐袭之后的德国：高度警觉，但不害怕</a>
 </h2>
 <p>
 <p>
