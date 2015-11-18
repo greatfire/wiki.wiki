@@ -17,6 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H7cY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蒋经国杭州故居被改洋快餐引争议</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据法新社报道，上周末，国际知名连锁快餐店麦当劳的一家门店在杭州蒋经国故居正式开张营业。中国媒体《澎湃新闻》报道称，蒋经国在杭州的故居是一处落成于20世纪30年代的西式砖木别墅，占地1000多平方米，由主副两幢楼组成。据悉，"其主楼现成为麦当劳一家门店，而副楼早在一个多月前就开出了星巴克"。</p>
+<p>
+《扬子晚报》在一篇相关报道中提到这栋建筑，"1948年10月至11月，蒋经国携妻儿在杭期间，作为其暂时的寓所。2003年，杭州市园林文物局将这座蒋经国旧居列为文物保护点"。</p>
+<p>
+蒋介石的曾孙蒋友柏对于祖父蒋经国故居被改做商用的做法表示不满。10月31日，他在新浪微博上发表题为《有些事，就是不愿意做》的文章。他在文章中写道："我不解的是，在故居里开麦当劳，到底是如何符合文化地产的正确使用规范？"</p>
+<p>
+《扬子晚报》记者采访的浙江省机关事务管理局一位相关负责人表示，被改为商用的旧宅子"事实上留下的只有一个主体建筑，内部原貌早已不是当年蒋家住的样子了"。他还表示，"这个房子，蒋经国住的时间太短"。这位负责人强调，"因建筑太老，这些年曾多次出钱修缮，所以用于商业经营的初衷是以房养房。且法律并未禁止名人故居用作经营，只要求不改变外立面和主体结构，内部不使用明火"。</p>
+<p>
+这一事件在网上引发争论。网友观点也各不相同。有人认为，"如果能保持原貌去改造的话还算不错，但希望能融入到环境里"。也有人认为，"蒋经国出生在宁波奉化。如果他居住过的地方都算作旧居要保护，那上海的，江西的……多了去了。要不要莫斯科的也去保护啊？ "还有人讽刺道："怎么不在延安根据地开肯德基呢？！"但也有人认为，"中国的名人居所太多了，完全可以拆除一部分价值不高的"。</p>
+<p>
+2007年北京曾发生过一桩相当出名的"星巴克事件"。当年年初，时任中央电视台主持人的芮成钢在个人博客中抨击星巴克在北京故宫开设的分店，"是对中国传统文化的糟蹋"。他以个人名义抗议并要求其搬出故宫。此事经过媒体报道后迅速发酵，舆论反响十分强烈。后来迫于舆论压力，星巴克咖啡馆在半年后搬离了故宫。事实上，此事发生前，星巴克这家分店已经在故宫经营了6年之久。</p>
+<p>
+有报道称，据北京文物部门相关资料显示，目前北京地区保存下来的元代以来的名人故居共1500余处，但其中绝大多数尚未认定为文物保护单位。北京城内现有的308处较为知名的名人故居中，保护较好的只有74处，不及总数的四分之一。有人分析认为，保护资金不到位关系自然是造成这一现象的原因之一，"但最重要的是城市决策者和文物、文化管理部门的不重视"。</p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H7ZV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">APEC峰会开幕 南海议题先引争议</a>
 </h2>
 <p>
@@ -860,87 +881,6 @@ APEC会议前，习近平11月15日在土耳其安塔利亚举行的G20峰会上
 <p>
 中国股市今年跌宕起伏，证券界也持续地震。据《新京报》盘点，除了姚刚之外，证监会主席助理张育军也因涉嫌违纪而接受调查。被调查的还有券商、私募高层，包括中信证券中信证券总经理程博明。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H70k?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐怖主义的代价</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）法国每年迎来8000万游客，是全球最受喜爱的旅游目的地。在法国国民经济总产值中，旅游业占据7%。巴黎恐怖袭击发生后，人们开始担心旅游者今后不再青睐法国，而这种担心反映到股市，便是出现周一法国航空公司以及该国最大连锁酒店雅高国际酒店集团(ACCOR)纷纷股值下跌。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%81%90%E6%80%96%E4%B8%BB%E4%B9%89%E7%9A%84%E7%BB%8F%E6%B5%8E%E5%BD%B1%E5%93%8D/a-15046274" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">恐怖主义的经济影响</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>仅9.11恐怖袭击就给美国在经济上造成约600亿美元的损害。但恐怖主义给全球整体经济的影响是难以估量的。 (03.05.2011)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E6%81%90%E8%A2%AD%E9%98%B4%E5%BD%B1%E4%B8%8B%E7%9A%84g20%E5%9B%BD%E5%B3%B0%E4%BC%9A/a-18851329" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">巴黎恐袭阴影下的G20国峰会</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在巴黎系列恐怖袭击事件阴影的笼罩下，原本更多关注经济议题的G20国峰会如今把目光转向打击恐怖主义和“伊斯兰国”。东道主土耳其总统埃尔多安表示：恐怖主义没有宗教信仰，没有祖国，没有好坏之分。 (15.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E6%81%90%E6%80%96%E4%B8%BB%E4%B9%89%E4%B8%8D%E4%BB%85%E5%A8%81%E8%83%81%E8%A5%BF%E6%96%B9/a-18551824" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泽林视点：恐怖主义不仅威胁西方</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>上星期，狂热分子不仅仅袭击了突尼斯、科威特以及法国；中国同样也面临着伊斯兰极端恐怖主义。德国之声专栏作者泽林指出，中国对待恐怖主义的方式和西方有很大不同。 (30.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E6%81%90%E6%80%96%E4%B8%BB%E4%B9%89%E4%B8%8D%E4%BB%85%E5%A8%81%E8%83%81%E8%A5%BF%E6%96%B9/a-18551824" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泽林视点：恐怖主义不仅威胁西方</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>上星期，狂热分子不仅仅袭击了突尼斯、科威特以及法国；中国同样也面临着伊斯兰极端恐怖主义。德国之声专栏作者泽林指出，中国对待恐怖主义的方式和西方有很大不同。 (30.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-"目前每个人都会思考是否在近期前往巴黎度假。许多人会放弃这一念头。"说这番话的是林茨大学经济学者施耐德（ Friedrich Schneider），他多年来的主要研究课题是恐怖活动与经济后果之间的关系。"如果旅游业仅短期回落，就能造成数亿欧元的经济损失。"</p>
-<p>
-他对德国之声说，直接受损的是咖啡馆、音乐厅以及音乐活动承办方等等。"保险公司会提出增加保险费的要求，因为它们地处一个危险的城市，保险风险的价格也高于正常价格。"</p>
-<p>
-<b>会减少消费？</b></p>
-<p>
-老百姓在恐怖袭击之后消费热情也可能降低。日常购物不会受到影响，但因为游客减少，奢侈品的购买会减少。施耐德估计，"高价时装店的销售额在袭击后的半年内会减少20%至30%。"</p>
-<p>
-不过，德国商业银行的总经济师克莱默（Jörg Krämer）却告诉德国之声，9.11美国受到恐怖分子的袭击后，零售业在很短时间内便得以恢复，"只是在袭击发生的9月份，销售额表现疲弱。"他说，3个月内销售情形就被稳定下来。</p>
-<p>
-瑞士国民经济学者弗莱（Bruno Frey）在一篇文章中指出，许多调研都得出结论认为，投资领域会因恐怖袭击受到负面影响。1975年至1991年期间，西班牙和希腊频繁受到有政治背景的恐怖袭击，而这段时间外国直接投资在西班牙降低了14%，希腊降低了12%。此外，恐怖主义给外贸也带来深重灾难，弗莱认为，这是因为安全措施和监控手段都得到加强。一份涉及了200个国家和地区的国际资本流通分析报告指出，在1960至1993年间，国际贸易总量降低了4%，而这段期间正是在恐怖袭击的频繁程度翻了一倍之后。</p>
-<p>
-<b>不创造价值</b></p>
-<p>
-然而，商业银行的克莱默却表示，美国在9.11之后并没有"明显减少"在世界贸易中的份额，他的结论是，"9.11后加强的安全措施对国际贸易没有产生负面影响。"</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18854866/18852131" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18852131_401,00.jpg" alt="Frankreich Luftwaffe Kampfjets" title="法国自2015年9月以来派战斗机空袭IS"></a>
-<p>法国自2015年9月以来派战斗机空袭IS</p>
-</div> <p>
-不过，安全措施本身耗资巨大，警力、安全人员以及监控手段都必须增加。施耐德说，以经济学角度看，这笔超常的支出几乎不创造价值，"如果把这笔钱用于教育和基建，则会有更高的生产力。"他说，法国在恐袭之前就表现出力不从心，无法消除财政赤字以及降低国家债务。在这种情况下，"如果其他开支照旧，他们无法承受为警察和情报机构增加数千人的开支。其他领域很有可能被削减。"</p>
-<p>
-<b>昂贵的军事手段</b></p>
-<p>
-军事出击需要大量资金。法国总统奥朗德称IS发动的恐怖袭击是"战争行为"。周日，法国空军向叙利亚的IS阵地发动了空袭。施耐德指出，"扩大军事打击行动耗资很大。它将进一步加重法国财政负担。"</p>
-<p>
-袭击前，欧盟委员会便持法国在今后两年内无法达标的观点，即将当年新债控制在经济总量的3%以下。不过施耐德说，即便法国离达标越来越远，欧盟也不会处罚法国，因为"袭击是外部攻击，它超出了需要遵守的原则范围。"</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
