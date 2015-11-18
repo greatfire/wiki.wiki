@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151118_vid_saint_denis" target="bbc-mirror">视频：巴黎北郊围捕现场街道冷清</a>
+</h2>
+<p>法国警方在巴黎北部市郊圣丹尼区进行突袭，BBC的布里奇（Tom Burridge）在当地见到大批警察和士兵。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151118_pic_gal_kazan" target="bbc-mirror">图辑：俄罗斯鞑靼斯坦共和国首府喀山</a>
+</h2>
+<p>请跟随BBC中文网记者子川的镜头了解喀山这座古老的城市。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151118_syria_cameron_air_strike" target="bbc-mirror">卡梅伦考虑参与空袭叙利亚伊斯兰国目标</a>
+</h2>
+<p>英国首相卡梅伦表示，英国参与空袭在叙利亚的伊斯兰国，不需要得到联合国授权。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151118_press_review" target="bbc-mirror">报摘：奥巴马警告中国并承诺保护亚太盟友</a>
 </h2>
 <p>《泰晤士报》星期三（18日）报道了美国总统奥巴马在亚太经合峰会上警告中国在南中国海行为的消息。</p>
@@ -51,7 +69,7 @@
 </h2>
 <p>法国警方怀疑今年27岁、在比利时布鲁塞尔长大的阿巴伍德（Abdelhamid Abaaoud）是策划巴黎袭击案的主谋。BBC中文网为您介绍这位新闻人物。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151118_taiwan_election_chu_wang" target="bbc-mirror">朱立伦宣布前劳委会主委王如玄为竞选搭档</a>
 </h2>
@@ -118,24 +136,6 @@
 <p>日本首相安倍晋三周三（11月8日）早上携夫人安倍昭惠从东京羽田机场出发、前往菲律宾和马来西亚，出席周三开幕的亚太经合组织峰会和稍后的东亚峰会。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151118_taiwan-election_new-hope_industries" target="bbc-mirror">台湾大选：蓝绿共推的台湾新希望产业</a>
-</h2>
-<p>明年不论是谁当选台湾的总统，势必就要面对台湾如何提振产业、促进经济的问题，而生医是蓝绿两大阵营都说要大力推动的产业。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_china_america_apec_influence" target="bbc-mirror">中美继续借南海问题角逐亚太影响力</a>
-</h2>
-<p>虽然峰会目的是促进贸易，但此次年会热点却被南中国海议题占据。美国总统奥巴马在会前宣布了一项海军援助计划，包括向菲律宾提供一艘军舰。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151118_taiwan_election_james_soong" target="bbc-mirror">台湾总统参选人宋楚瑜宣布副手为徐欣莹</a>
-</h2>
-<p>台湾亲民党总统参选人宋楚瑜周三上午宣布，由民国党党主席徐欣莹担任副手。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
