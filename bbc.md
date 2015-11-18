@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_apec_japan_abe_east_summit" target="bbc-mirror">安倍有意在地区连串峰会提南海问题</a>
+</h2>
+<p>日本首相安倍晋三周三（11月8日）早上携夫人安倍昭惠从东京羽田机场出发、前往菲律宾和马来西亚，出席周三开幕的亚太经合组织峰会和稍后的东亚峰会。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151118_taiwan-election_new-hope_industries" target="bbc-mirror">台湾大选：蓝绿共推的台湾新希望产业</a>
 </h2>
 <p>明年不论是谁当选台湾的总统，势必就要面对台湾如何提振产业、促进经济的问题，而生医是蓝绿两大阵营都说要大力推动的产业。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151117_vid_paris_muslim" target="bbc-mirror">视频：法国穆斯林如何看巴黎攻击事件？</a>
 </h2>
 <p>在法国的穆斯林青年对巴黎袭击事件感到震惊的同时，也感到穆斯林青年男子备受针对。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_chinese_tourists_paris_attacks" target="bbc-mirror">巴黎连环袭击影响中国游客欧洲游</a>
-</h2>
-<p>长年从事中国游客赴欧旅游的欧美嘉旅行社工作人员告诉BBC中文网记者，建议游客避开即将到来的圣诞假期，考虑在明年1月以后再前往法国等欧洲国家旅游。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
