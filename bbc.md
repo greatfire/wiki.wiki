@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_france_raids_witness" target="bbc-mirror">巴黎警方搜捕爆发枪战 华裔男子目击过程</a>
+</h2>
+<p>法国警方在圣丹尼追捕巴黎袭击案在逃嫌疑人，双方激烈交火。当地华裔居民许贤斌对BBC中文网讲述交火过程。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151118_vid_saint_denis" target="bbc-mirror">视频：巴黎北郊围捕现场街道冷清</a>
 </h2>
 <p>法国警方在巴黎北部市郊圣丹尼区进行突袭，BBC的布里奇（Tom Burridge）在当地见到大批警察和士兵。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>国民党总统参选人朱立伦宣布律师出身的前劳委会主委王如玄为竞选搭档。 王如玄曾获大陆的中国人民大学法学博士学位。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151118_fooc_paris-attack_relives_mumbai-2008horro" target="bbc-mirror">记者来鸿：巴黎流血掀开孟买人心灵伤疤</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>中共中央办公厅主任栗战书周三（18日）在《人民日报》发表文章强调说，反腐倡廉永远在路上。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_police_raid_north_suburb" target="bbc-mirror">巴黎袭击案：警方突袭巴黎北郊一座公寓</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>巴黎警方称，突袭行动中有至少4名警察受伤，双方发生了交火。现场记者称，此次行动的目标是巴黎袭击案的幕后主谋阿巴伍德（Abdelhamid Abaaoud）。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_apec_japan_abe_east_summit" target="bbc-mirror">安倍有意在地区连串峰会提南海问题</a>
-</h2>
-<p>日本首相安倍晋三周三（11月8日）早上携夫人安倍昭惠从东京羽田机场出发、前往菲律宾和马来西亚，出席周三开幕的亚太经合组织峰会和稍后的东亚峰会。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
