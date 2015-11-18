@@ -87,7 +87,7 @@
 </h2>
 <p>奥巴马出席亚太经合组织峰会之际，登上菲律宾“德尔毕拉尔”号巡逻舰参观，他表示美国会确保亚洲海域的航行自由。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151117_hk_china_football_cup" target="bbc-mirror">世预赛：香港队二度逼平中国队再创奇迹</a>
 </h2>
