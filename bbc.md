@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_france_carrier_syria" target="bbc-mirror">法国航母前往地中海参与打击伊斯兰国</a>
+</h2>
+<p>法国“戴高乐”号航母周三驶离土伦军港，前往地中海东部海域，将尽快参与打击极端组织“伊斯兰国”的行动，预计20日抵达目的地。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_vietnam_history_education" target="bbc-mirror">越南计划取消中小学单科历史课引起不满</a>
 </h2>
 <p>越南历史学家、河内国立大学教授于堂宁在接受BBC电话采访时难以掩饰自己的愤怒，形容这项计划是反科学、反国家的。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>来自北京的自由职业者樊京辉现年50岁，据信是被伊斯兰国组织绑架，索要赎金，并最后杀害的第一个中国人。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_france_raids_witness" target="bbc-mirror">巴黎警方搜捕爆发枪战 华裔男子目击过程</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151118_china_anti-graft_campaign" target="bbc-mirror">栗战书：中共反腐败斗争不能停步</a>
 </h2>
 <p>中共中央办公厅主任栗战书周三（18日）在《人民日报》发表文章强调说，反腐倡廉永远在路上。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_police_raid_north_suburb" target="bbc-mirror">巴黎袭击案：警方突袭巴黎北郊一座公寓</a>
-</h2>
-<p>巴黎警方称，突袭行动中有警察受伤，双方发生了交火。现场记者称，此次行动的目标是巴黎袭击案的幕后主谋阿巴伍德（Abdelhamid Abaaoud）。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
