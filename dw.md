@@ -63,7 +63,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7ZA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎近郊反恐行动 击毙2人捕获7人</a>
 </h2>
@@ -290,7 +290,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7cY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蒋经国杭州故居被改洋快餐引争议</a>
 </h2>
