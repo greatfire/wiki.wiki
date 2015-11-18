@@ -99,7 +99,7 @@
 </h2>
 <p>“美中经济与安全评估委员会”发表年度报告说，中国日益严重的网络间谍活动使美国公司为修补黑客行为造成的破坏而损失了巨额资金。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_germany_football_cancelled" target="bbc-mirror">担忧球场安全 德荷友谊赛被取消</a>
 </h2>
