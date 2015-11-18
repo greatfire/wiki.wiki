@@ -21,7 +21,7 @@
 </h2>
 <p>巴黎警方称，突袭行动中有警察受伤，双方发生了交火。现场记者称，此次行动的目标是巴黎袭击案的幕后主谋阿巴伍德（Abdelhamid Abaaoud）。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_apec_japan_abe_east_summit" target="bbc-mirror">安倍有意在地区连串峰会提南海问题</a>
 </h2>
