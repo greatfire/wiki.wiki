@@ -17,6 +17,47 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H7ZA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎近郊反恐行动 击毙2人捕获8人</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)此前有法国媒体报道，被捕的一名嫌犯很可能就是来自比利时的阿巴乌德(Abdelhamid Abaaoud)，他被认为是上周五巴黎袭击事件的策划人之一。这名具有摩洛哥血统的极端伊斯兰主义者此前曾居住在布鲁塞尔的问题街区莫伦贝克(Molenbeek)，还曾前往叙利亚参加过"伊斯兰国"的"圣战"。今年1月比利时东部小镇韦尔维耶(Verviers)一起被及时挫败的恐怖袭击中，阿巴乌德也被认为是恐怖分子团伙的头目。</p>
+<p>
+警方与嫌犯的交火大约发生在4:30与5:30之间，空中还有直升机盘旋警戒。镇上的大片区域已经被警方封锁，民众被呼吁留在家中切勿外出。当地的学校以及其他公共机构周三被关闭一天，前往圣丹尼斯的公共交通也已经被切断。警方反恐行动一直持续到中午约11:30左右。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18857000/18857521" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18857521_404,00.jpg" alt="Frankreich Schießerei bei Polizeiaktion in Saint-Denis Paris" title="多名警察在交火中受伤"></a>
+<p>多名警察在交火中受伤</p>
+</div> 
+<p>
+检察方表示，被捕的嫌疑人共有8名，还有两名嫌疑人在行动中丧生。其中一名女性嫌疑人在特警展开强攻时引爆了身上的炸弹，随后特警在爆炸现场还发现了另一具尸体体。但在被逮捕的8名嫌疑人中，并没有阿巴乌德。截至发稿，多处中弹的嫌疑人尸体身份尚未被确认。</p>
+<p>
+巴黎地区的检察官穆兰（François Molins）周三晚间对媒体表示，当天的缉捕行动可能阻止了一起新的恐怖袭击的发生。因为，显然有可能制造新的袭击的“又一个恐怖分子团伙被起获”。他说根据缴获的武器、这个团伙有组织的结构及其果断的行动来判断，恐怖分子已经做好了实施袭击的准备。</p>
+<p>
+<b>法航客机紧急改降</b></p>
+<p>
+就在警方在圣丹尼斯展开行动前几个小时，两架正分别由美国洛杉矶以及华盛顿飞往巴黎的法航客机受到匿名人士的炸弹威胁，因而紧急改降盐湖城以及加拿大的哈利法克斯。法国航空公司称，收到匿名威胁后，公司出于安全考虑指挥两架飞机就近改降。目前，两个航班上的全部乘客都已经安全地离开了飞机。机场当地警方则对飞机进行了仔细的检查，所有乘客以及行李也重新接受了安检；不过最终警方并没有发现炸弹线索，旅客也重新登机准备继续前往法国的行程。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18857000/18830797" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18830797_404,00.jpg" alt="Charles de Gaulle Flugzeugträger Frankreich " title="戴高乐号航母启程"></a>
+<p>戴高乐号航母启程</p>
+</div> 
+<p>
+<strong>法国准备延长紧急状态三个月</strong></p>
+<p>
+法国政府发言人勒福尔(Stéphane Le Foll)周三对外界表示，内阁已经起草了一份草案，准备将目前实施的紧急状态再延长3个月。本周四，法国国民议会将对该草案进行表决；法国参议院也将在周五对此案进行审议。按照法国的法律，持续12天以上的紧急状态必须经由国会上下两院批准方可实行。</p>
+<p>
+周三中午，法国海军唯一的航母“戴高乐号”从南部的土伦军港启航，开赴前线打击盘踞在叙利亚以及伊拉克的“伊斯兰国”极端武装分子。早在两周前，总统奥朗德就宣布要再次派遣“戴高乐号”前往中东地区空袭极端伊斯兰组织。英国国防大臣法伦(Michael Fallon)则表示，皇家海军驱逐舰“保卫者号”将在地中海东部海域与“戴高乐号”组成编队，加强后者的防空力量。</p>
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H8dz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：不无“私心”的“秀肌肉”</a>
 </h2>
 <p>
@@ -50,7 +91,7 @@
 <em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">[摘编自其他媒体的内容，不代表德国之声的立场或观点]</em></p>
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H8dh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平APEC演讲：对中国经济有信心</a>
 </h2>
@@ -653,31 +694,6 @@ rechts
 的背景下，德国联邦军不能参与其中。</p>
 <p>
 她说："我们拒绝德国军事介入。我们坚信，这（军事介入）完全是错误的回应。"瓦根克内希特表示，德国更应该承担起责任，为叙利亚冲突找到外交上的解决方案。此外，左翼党还呼吁联邦政府，应该加大对发展援助的投资力度。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H7OB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国足协新主席人选出炉</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周二（11月17日），德国足协各州分会在汉诺威达成一致，推举现任财务总监格林德尔（Reinhard Grindel）为德国足协（DFB）新任主席候选人，接替刚刚辞职的尼尔斯巴赫（Wolfgang Niersbach）。格林德尔来自下萨克森州，是执政党基民盟（CDU）的联邦议员，同时也是联邦议院体育委员会的主席。</p>
-<p>
-德国足协目前的两位代理主席之一、原巴伐利亚足协主席科赫（Rainer Koch）表示，德足协将尽快选举新主席。科赫已宣布放弃竞选主席一职。因此格林德尔有望在德足协的全国代表大会上当选。各州分会在德国足协代表大会上拥有三分之二多数席位。</p>
-<p>
-因德国足协陷入2006世界杯贿选指责以及涉嫌漏税事件，主席尼尔斯巴赫上周宣布辞职。科赫强调，对于有关2006年世界杯主办权贿选的指责，将在新任主席的领导下得到全面澄清。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18856319/18837441" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18837441_404,00.jpg" alt="DFB Wolfgang Niersbach " title="尼尔斯巴赫辞去德国足协主席一职"></a>
-<p>尼尔斯巴赫辞去德国足协主席一职</p>
-</div> 
-<p>
-在德国足协各州分会作出这一决定之前，绿党议员穆特鲁（Özcan Mutlu）就对该组织仓促选定继任人选的做法提出批评。他认为在有关丑闻还丝毫没有得到澄清的情况下，德国足协就开始急于分配职位，并质问现任代理主席为什么不留任至足协下一次代表大会，以便能对人选进行考虑。他还指出，德国足协急需建立透明的组织结构，因此应该为改革进行充分准备，而不应仓促行事。</p>
-
-
 </p>
 <p>
 	<small> ============== 1天前</small>
