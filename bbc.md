@@ -69,7 +69,7 @@
 </h2>
 <p>台湾亲民党总统参选人宋楚瑜周三上午宣布，由民国党党主席徐欣莹担任副手。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_attacks_video_ninth_attacker" target="bbc-mirror">巴黎袭击案：监视录像显示“有第九名袭击者”</a>
 </h2>
