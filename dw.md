@@ -17,6 +17,54 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H7x7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">昂山素季：特别重视与中国的关系</a>
+</h2>
+<p>
+<p>
+(德国之声中文网）在接受新华社采访时，昂山素季说，缅甸没有敌人，但与邻国的关系比与其它国家的关系更敏感，需要谨慎处理,缅甸将特别重视与邻国之间的关系，使其变得更融洽、有效、明晰。</p>
+<p>
+昂山素季尤其指出，缅甸的外交基于平衡政策，她相信中缅能够建立良好的关系。"我们和远近的朋友都保持了友好关系。如果双方愿意，没有理由不能建立起友好的关系。"</p>
+<p>
+中国在缅甸的影响面临挑战</p>
+<p>
+缅甸军政府统治从1962年一直持续至2011年。以美国为首的西方国家制裁导致西方企业和金融机构无法与缅甸发展经贸往来，而中国却在20年的时间里成为这个落后邻国的生命线。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18858485/18521335" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18521335_404,00.jpg" alt="Xi Jinping und Aung San Suu Kyi" title="习近平今年6月在北京会见昂山素季"></a>
+<p>习近平今年6月在北京会见昂山素季</p>
+</div> <p>
+然而，如今的中国企业将面临更激烈的商业竞争。在美国对缅甸予以更多关注，日本等亚洲企业在缅甸竞标的背景下，中国在缅甸维持影响力面临挑战。许多欧洲和美国企业都期待在缅甸完成组阁后在当地安家落户。中国还面临的一个问题是，中国在缅甸的投资传统上不受欢迎。中国企业和军政权的合作充斥着腐败、土地和自然资源掠夺以及灰色交易的问题。而缅甸全国民主联盟正在进一步削弱和中国企业关系密切的残余军方势力。</p>
+<p>
+昂山素季在接受新华社采访时说，至关重要的是，着眼缅甸的投资者需要赢得公众的支持，政府需要透明并且欢迎那些符合缅甸利益的企业。她在此没有特别点名中国。</p>
+<p>
+中国的角色</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18858485/18318060" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18318060_404,00.jpg" alt="Bildergalerie China Myanmar Konflikt" title="果敢的军事冲突波及中国"></a>
+<p>果敢的军事冲突波及中国</p>
+</div> <p>
+至于中国在缅甸和平进程中扮演的角色，缅甸国内也仍然有不信任声音。缅甸的边境冲突甚至已经波及中国。除了大量难民逃往中国外，
+<a href="http://dw.com/zh/%E7%BC%85%E7%94%B8%E5%B0%B1%E5%86%9B%E6%9C%BA%E7%82%B8%E6%AD%BB%E4%B8%AD%E5%9B%BD%E8%BE%B9%E6%B0%91%E4%BA%8B%E4%BB%B6%E9%81%93%E6%AD%89/a-18358655">来自缅甸的炸弹还造成云南村民伤亡</a>
+。今年2月政府与缅甸民族民主联盟军（简称果敢同盟军）爆发军事冲突之后，缅甸开始在果敢地区实施军事管制。而果敢同盟军则是从中国以前支持的缅甸共产党发展而来的。</p>
+<p>
+本周三（11月18日），缅甸总统府通过媒体公布总统吴登盛签署的总统令，宣布缅甸政府取消对位于掸邦北部果敢自治区的军事管制。总统令从１７日起生效。其中写道，果敢地区已经回归正常的管理和法律秩序，村庄也恢复安宁。</p>
+<p>
+但据法新社本周三报道，在缅甸北部克钦邦和掸邦的一些地区，政府军与反叛武装的战斗仍在继续。11月8日的大选中，缅甸大选委员会就因战事无法保证大选安全而取消了掸邦四地、克钦邦、克伦邦等地的选举。</p>
+<p>
+昂山素季领导的全国民主联盟在11月8日的大选中取得
+<a href="http://dw.com/zh/%E7%BC%85%E7%94%B8%E6%8F%AD%E5%BC%80%E5%8E%86%E5%8F%B2%E6%96%B0%E9%A1%B5/a-18846986">历史性胜利</a>
+后，缅甸新议会将于明年2月成立。</p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H7ZA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎近郊反恐行动 击毙2人捕获7人</a>
 </h2>
 <p>
@@ -119,7 +167,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7ff?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐怖袭击威胁 德国人还能去圣诞市场吗？</a>
 </h2>
@@ -282,7 +330,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7ZA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国警方与恐怖嫌犯交火 至少2人丧生</a>
 </h2>
@@ -307,7 +355,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7U6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯和法国结成反IS联盟</a>
 </h2>
@@ -680,20 +728,6 @@ rechts
 <p>
 
 </p></p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H7CA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国警方逮捕3名恐怖嫌疑人</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周二（11月17日）德国警方在西部城市亚琛附近的小城阿尔斯多夫（Alsdorf）逮捕了两名女性和一名男子。警方得到线索称，与巴黎恐怖袭击案有关联的一名嫌疑人有可能正在当地。</p>
-<p>
-警方周二上午在当地劳动局门口拘捕了这3名外籍人。警方称这几名嫌疑人正在接受询问，在当地的调查 工作当天下午继续。阿尔斯多夫位于德国、比利时和荷兰三国交界地带，人口有5万。</p>
-<p>
-受到国际通缉的巴黎恐怖袭击嫌疑人、26岁的阿布德萨拉姆（Salah Abdeslam）于两个月前曾到过德国和奥地利。奥地利内政部发言人周二称，阿布德萨拉姆于9月9日与另外两人从德国起前往奥地利。他的兄弟布拉西姆（Brahim Abdeslam）上周五在巴黎一家咖啡馆引爆了身上的炸弹。</p>
-
-</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
