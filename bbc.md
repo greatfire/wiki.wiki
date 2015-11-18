@@ -87,7 +87,7 @@
 </h2>
 <p>好莱坞男星查理·辛承认携带艾滋病毒四年，但否认将病毒传给任何人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151117_uk_cyber_security" target="bbc-mirror">英国财相警告IS正在策划极端网络攻击</a>
 </h2>
