@@ -51,7 +51,7 @@
 </h2>
 <p>日本首相安倍晋三周三（11月8日）早上携夫人安倍昭惠从东京羽田机场出发、前往菲律宾和马来西亚，出席周三开幕的亚太经合组织峰会和稍后的东亚峰会。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151118_taiwan-election_new-hope_industries" target="bbc-mirror">台湾大选：蓝绿共推的台湾新希望产业</a>
 </h2>
