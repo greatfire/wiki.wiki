@@ -39,7 +39,7 @@
 </h2>
 <p>明年不论是谁当选台湾的总统，势必就要面对台湾如何提振产业、促进经济的问题，而生医是蓝绿两大阵营都说要大力推动的产业。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_china_america_apec_influence" target="bbc-mirror">中美继续借南海问题角逐亚太影响力</a>
 </h2>
