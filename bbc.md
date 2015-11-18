@@ -33,7 +33,7 @@
 </h2>
 <p>法国警方在巴黎北部市郊圣丹尼区进行突袭，BBC的布里奇（Tom Burridge）在当地见到大批警察和士兵。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151118_pic_gal_kazan" target="bbc-mirror">图辑：俄罗斯鞑靼斯坦共和国首府喀山</a>
 </h2>
@@ -111,31 +111,31 @@
 </h2>
 <p>巴黎警方称，突袭行动中有警察受伤，双方发生了交火。现场记者称，此次行动的目标是巴黎袭击案的幕后主谋阿巴伍德（Abdelhamid Abaaoud）。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_police_raid_north_suburb" target="bbc-mirror">巴黎袭击案：警方已结束巴黎北郊的围捕行动</a>
 </h2>
 <p>法国政府证实，在巴黎北郊圣丹尼区进行的围捕行动已经结束。有关行动是在周三（18日）凌晨展开的。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_police_raid_north_suburb" target="bbc-mirror">巴黎袭击案：警方突袭巴黎北郊公寓并发生枪战</a>
 </h2>
 <p>巴黎警方称，突袭行动中有警察受伤，双方发生了交火。现场记者称，此次行动的目标是巴黎袭击案的幕后主谋阿巴伍德（Abdelhamid Abaaoud）。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_police_raid_north_suburb" target="bbc-mirror">巴黎袭击案：警方仍在巴黎北郊进行围剿行动</a>
 </h2>
 <p>来自巴黎当地的最新报道说，全副武装的警员目前仍在巴黎北郊圣丹尼（Saint Denis）区围剿怀疑袭击者。此前，警方在周三（18日）凌晨突袭了位于巴黎北郊圣丹尼（Saint Denis）的一座公寓。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_police_raid_north_suburb" target="bbc-mirror">巴黎袭击案：警方突袭巴黎北郊公寓“三人死亡”</a>
 </h2>
 <p>巴黎警方称，突袭行动中有至少3名警察受伤，双方发生了交火。现场记者称，此次行动的目标是巴黎袭击案的幕后主谋阿巴伍德（Abdelhamid Abaaoud）。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
