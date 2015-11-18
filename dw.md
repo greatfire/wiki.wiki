@@ -28,7 +28,7 @@
 "伊斯兰国"周二还声称该组织原计划在西奈半岛袭击一架西方国家飞机，后来在俄罗斯开始在叙利亚实施空袭后，改变策略，将目标瞄准俄罗斯航班。IS称其成员携带炸弹登上了从埃及飞往俄罗斯的客机。</p>
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H849?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">勤上网、须入党 高校辅导员会很忙</a>
 </h2>
@@ -345,7 +345,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7cY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蒋经国杭州故居被改洋快餐引争议</a>
 </h2>
