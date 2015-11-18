@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_apec_obama_philippines_china" target="bbc-mirror">奥巴马：中国必须停止在南海填海造地</a>
+</h2>
+<p>正在马尼拉出席亚太经合组织领导人峰会的美国总统奥巴马星期三（11月18日）表示，中国必须停止在南海有主权争议的海域填海造岛。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_france_england_match" target="bbc-mirror">英法伦敦举行友谊赛 球迷同唱马赛曲</a>
 </h2>
 <p>英国女王的长孙威廉王子和首相卡梅伦在伦敦温布利体育场观看了这场比赛，球场上的数万名观众唱起了法国国歌“马赛曲”。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>2013年，英国议会投票否决了英国对叙利亚阿萨德政权采取军事行动，以阻止其使用化学武器的建议。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_us_philippines_obama_see" target="bbc-mirror">奥巴马登菲律宾战舰 强调南海航行自由</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_paris_attacks_schools" target="bbc-mirror">受袭后的巴黎：寻常校园中的不寻常</a>
 </h2>
 <p>11月16日周一，恐怖袭击已经过去两天，巴黎的天空有些阴霾，十多度的气温并不算十分寒冷，但嗖嗖的冷风让人不禁裹紧了外套。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151117_fooc_afghanistan_female_conductor" target="bbc-mirror">记者来鸿：梦想惊艳世界舞台的少女</a>
-</h2>
-<p>战火不休之地，豆蔻年华一样有凌云之志。这名酷爱音乐的少女战胜传统、偏见的束缚，不畏暴力，成为阿富汗第一位女指挥。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
