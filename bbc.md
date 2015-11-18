@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151118_fooc_paris-attack_relives_mumbai-2008horro" target="bbc-mirror">记者来鸿：巴黎流血掀开孟买人心灵伤疤</a>
+</h2>
+<p>为法兰西亮灯，孟买或许最为凄美动人。遭遇的袭击惊人类似，“阴森诡异”让孟买人“不寒而栗”，再次记起昔日惊恐和伤痛。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/11/151118_china_watch_paris_terror_china" target="bbc-mirror">透视中国：中国能加入“国际反恐”吗？</a>
 </h2>
 <p>冷战时期中国同美国一起支援阿富汗圣战者抵抗苏军，现在俄罗斯介入叙利亚被说成重演阿富汗战争，历史会重演吗？</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151117_cameron_syria_vote" target="bbc-mirror">卡梅伦称将说服议会空袭叙境内IS目标</a>
 </h2>
 <p>2013年，英国议会投票否决了英国对叙利亚阿萨德政权采取军事行动，以阻止其使用化学武器的建议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_us_philippines_obama_see" target="bbc-mirror">奥巴马登菲律宾战舰 强调南海航行自由</a>
-</h2>
-<p>奥巴马出席亚太经合组织峰会之际，登上菲律宾“德尔毕拉尔”号巡逻舰参观，他表示美国会确保亚洲海域的航行自由。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
