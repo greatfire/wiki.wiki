@@ -21,7 +21,7 @@
 </h2>
 <p>英国女王的长孙威廉王子和首相卡梅伦在伦敦温布利体育场观看了这场比赛，球场上的数万名观众唱起了法国国歌“马赛曲”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_apec_meeting_statement" target="bbc-mirror">APEC部长会议声明 主张推进亚太自贸区</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>世界杯亚洲区预选赛次圈小组赛事，香港代表队主场再次以0比0逼平中国国家队。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/11/151117_us_actor_sheen_hiv" target="bbc-mirror">查理·辛承认吸毒嫖妓携带艾滋病毒</a>
 </h2>
