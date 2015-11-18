@@ -51,7 +51,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7ff?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐怖袭击威胁 德国人还能去圣诞市场吗？</a>
 </h2>
@@ -102,7 +102,7 @@
 洛希尔说，Lanxess体育馆执行最高的安检标准：个人检查、搜查提包。有些活动上甚至会使用X光机和探测器。"后台房间严格封锁，保安人员经验丰富。我们有详细的安保规划，也经常有警察在现场治安。我们也有详细的疏散方案。最近的警察局距离体育馆只有200米远。这些都有助于安保。但是，一旦发生武装袭击，我们没有办法说有相应的解决方案。过去10年、20年的经验看来，没有人有100%的安全。"</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7fT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：谨慎并不意味着软弱</a>
 </h2>
