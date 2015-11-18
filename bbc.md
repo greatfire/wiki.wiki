@@ -81,7 +81,7 @@
 </h2>
 <p>被认为策划11月13日晚巴黎连环攻击的阿巴伍德27岁，在布鲁塞尔长大，他在2013年加入“伊斯兰国”组织。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151118_google_hangout" target="bbc-mirror">直播讨论：习近平外交与中国崛起的挑战</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>在莫斯科证实是炸弹爆炸导致俄罗斯客机在西奈半岛坠毁后，俄罗斯也用远程轰炸机和从海上发射的导弹袭击了在叙利亚的伊斯兰国的目标。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_profile_abaaoud" target="bbc-mirror">新闻人物：巴黎袭击案怀疑主谋-阿巴伍德</a>
 </h2>
