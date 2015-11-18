@@ -63,7 +63,7 @@
 </h2>
 <p>为法兰西亮灯，孟买或许最为凄美动人。遭遇的袭击惊人类似，“阴森诡异”让孟买人“不寒而栗”，再次记起昔日惊恐和伤痛。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/11/151118_china_watch_paris_terror_china" target="bbc-mirror">透视中国：中国能加入“国际反恐”吗？</a>
 </h2>
