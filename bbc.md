@@ -57,7 +57,7 @@
 </h2>
 <p>法国警方在巴黎北部市郊圣丹尼区进行突袭，BBC的布里奇（Tom Burridge）在当地见到大批警察和士兵。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151118_pic_gal_kazan" target="bbc-mirror">图辑：俄罗斯鞑靼斯坦共和国首府喀山</a>
 </h2>
