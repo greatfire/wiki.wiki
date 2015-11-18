@@ -21,7 +21,7 @@
 </h2>
 <p>正在马尼拉出席亚太经合组织领导人峰会的美国总统奥巴马星期三（11月18日）表示，中国必须停止在南海有主权争议的海域填海造岛。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151117_france_england_match" target="bbc-mirror">英法伦敦举行友谊赛 球迷同唱马赛曲</a>
 </h2>
