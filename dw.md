@@ -82,7 +82,7 @@
 
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H8vT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世界反兴奋剂机构冻结俄罗斯会员资格</a>
 </h2>
@@ -205,7 +205,7 @@
 周三，瑞典当局也对一名未公布身份者下达了逮捕令并且提高了安全警戒级别。丹麦和挪威也提高了安全级别。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H8hz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎官方消息：恐袭主谋被证实身亡</a>
 </h2>
@@ -235,7 +235,7 @@
 周三，瑞典当局也对一名未公布身份者下达了逮捕令并且提高了安全警戒级别。丹麦和挪威也提高了安全级别。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H8oq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：欧盟必须进行反思</a>
 </h2>
@@ -413,7 +413,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H8hx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国确认“伊斯兰国”杀害中国人质 习近平强烈谴责</a>
 </h2>
