@@ -14,6 +14,38 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.rmjdw.com//fanfuqianshao/20151118/15238.html" target="rmjd-mirror">厦门市副市长李栋梁被调查 </a>
+</h2>
+<p>
+	  <div>
+	<span style="font-size:18px;">    福建省纪委监察厅18日晚间通报称，厦门市人民政府党组成员、副市长李栋梁涉嫌严重违纪，目前正接受组织调查。</span>
+</div>
+<div>
+	 </div>
+<div>
+	<span style="font-size:18px;">　　资料显示，李栋梁，男，汉族，1962年8月出生，福建同安人，1982年7月加入中国共产党，1979年11月入伍，大学学历。2011年9月至2011年10月任厦门市人民政府党组成员；2011年10月至2011年11月任厦门市人民政府党组成员、副市长；2011年11月起任厦门市人民政府党组成员、副市长，厦门火炬高新区管委会主任。</span>
+</div>
+<div>
+	 </div>
+<div>
+	<span style="font-size:18px;">　　记者当晚登陆厦门市人民政府官方网站发现，李栋梁仍在厦门市政府领导名单中，排在厦门市委常委、市人民政府副市长、党组成员郑云峰以及厦门市人民政府副市长国桂荣之间。</span>
+</div>
+<div>
+	 </div>
+<div>
+	<span style="font-size:18px;">　　据《厦门日报》14日报道，13日，厦门市副市长李栋梁会见360公司副总裁陈熙同一行。李栋梁当时说，厦门市将坚持以“发展高科技、实现产业化”为导向，以“转方式、调结构、强创新”为主线，以推动两化融合、应用促进产业发展为手段，推进厦门市软件和信息业发展升级，争创最具特色的“中国软件名城”、智慧名城和信息消费示范城市。 </span>
+</div>
+<div>
+	 </div>
+<div>
+	<span style="font-size:18px;">　　另外，11月18日上午，福建省纪检监察机关“监督执纪信息管理系统”正式上线运行，中共福建省委常委、省纪委书记倪岳峰出席活动并讲话。</span>
+</div>
+
+      
+      </p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.rmjdw.com//guanzhuzhongguo/20151114/15237.html" target="rmjd-mirror">官员不堪情人丈夫敲诈将其炸死 </a>
 </h2>
 <p>
@@ -1194,38 +1226,6 @@
       </p>
 <p>
 	<small> ============== 62天前</small>
-</p><h2>
-	<a href="http://www.rmjdw.com//gonggao/2015/0914/15179.html" target="rmjd-mirror">中国反贪污网假冒镜像实施诈骗 </a>
-</h2>
-<p>
-	  <div style="text-align: center;">
-	<span style="font-size:18px;">   <img alt="" src="http://www.rmjdw.com/uploads/150914/3-150914094953O9.jpg"><br><strong><span style="color:#ff0000;">图：广东东莞不法分子假冒人民监督网镜像制作的“中国反贪污网”</span></strong></span>
-</div>
-<div>
-	<br><span style="font-size:18px;">    广东东莞不法分子假冒人民监督网的镜像，制作所谓的“中国反贪污网”，多次冒充人民监督网工作人员实施诈骗。</span>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">    2013年初，人民监督网接到访民举报，广东东莞市不法分子租用一大厦内的写字楼的房间，假冒人民监督网的镜像并注册域名WWW.RMJDW44.COM 误导访民实施诈骗，人民监督网及时在微博和网站上发表声明提醒民众以防上当受骗。</span>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">    最近，广东东莞不法分子又注册了www.cnfantan.com域名假冒人民监督网的镜像并更名为“中国反贪污网”继续实施诈骗。经调查确认该域名是不法分子在厦门商中在线科技股份有限公司，简称商务中国购买，人民监督网拨打该公司的电话：0592-2577888 进行了投诉，至今未见结果。</span>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">    不法分子的行为严重扰乱了人民监督网的正常工作，给人民监督网声誉造成不良影响。敬请各位网友注意甄别并及时向公安机关报案！</span>
-</div>
-<div>
-	 </div>
-
-      
-      </p>
-<p>
-	<small> ============== 66天前</small>
 </p>
 <table>
     <tr>
