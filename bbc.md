@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_australia_china_port" target="bbc-mirror">澳洲总理为向中国公司租赁达尔文港辩护</a>
+</h2>
+<p>澳大利亚总理特恩布尔说，澳大利亚没有失去对这个港口的控制，可以在必要的情况下，出于国防目的，控制这样的基础设施。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_russia_china_su35_fighters" target="bbc-mirror">中国向俄购买24架苏35战机涉资20亿美元</a>
 </h2>
 <p>俄罗斯与中国正式签署供应24架苏-35型多功能战机，成交额20亿美元。 这是近10年来中国向俄罗斯采购最大宗军火交易。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>这些“怪物”曾被当地人戏称为“斯大林的最后一支大军”，大举攻入挪威水域，后来居然成了摇钱树！这是怎么一回事？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_taiwan_philippines_fisheries_agreement" target="bbc-mirror">台湾证实两周前与菲律宾签订渔业协定协议</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>《中国国防报》报道，今年10月底，一名男性“外国间谍”在吉林省长白县因为涉嫌刺探军事情报被捕，但报道没有披露被捕者的国籍。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_paris_attack_us_band" target="bbc-mirror">巴黎袭击案：事件中受袭美国乐团首次发表声明</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_is_hostages_china_reax" target="bbc-mirror">中国证实樊京辉被“伊斯兰国”绑架并杀害</a>
-</h2>
-<p>中国外交部星期四（11月19日）发表声明，强烈谴责“伊斯兰国”绑架并杀害中国公民樊京辉，并誓言“一定要将犯罪分子绳之以法”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_is_hostages_china_reax" target="bbc-mirror">中国外交部证实樊京辉被“伊斯兰国”绑架并杀害</a>
 </h2>
 <p>中国外交部星期四（11月19日）发表声明，强烈谴责“伊斯兰国”绑架并杀害中国公民樊京辉，并誓言“一定要将犯罪分子绳之以法”。</p>
 <p>
