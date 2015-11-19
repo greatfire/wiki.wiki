@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_south_china_sea_dispute" target="bbc-mirror">观点：南海争执，一张一弛</a>
+</h2>
+<p>中国目前在南海面临的形势是相当严峻的，处理不好的话，以往辛辛苦苦几十年建立起来的与东南亚国家的良好关系会前功尽弃，也使中国的长远国际战略受挫国门。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151119_vid_isis_victims" target="bbc-mirror">视频：IS武装受害者涉多国人士</a>
 </h2>
 <p>在法国当局继续追捕巴黎连环袭击凶徒之际，我们看看这年多以来死于IS武装下有什么人。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>法国当局说，据信策划了上周巴黎连环攻击的主谋阿巴伍德在周三警方在巴黎郊区发动的搜捕行动中被打死。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151119_coc_carer" target="bbc-mirror">大家谈中国：养老护理人员缺千万不必大惊小怪</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_china_guangdong_economy_investment" target="bbc-mirror">走进广东珠三角：经济转型下的撤资挑战</a>
 </h2>
 <p>中国经济增速放缓至GDP增速的6.9%，折射在地方则是广东面临撤资的情况。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_paris_attacks_us_carter" target="bbc-mirror">美防长卡特：美国“铁定决心”打败“伊斯兰国”</a>
-</h2>
-<p>美国国防部长卡特（Ash Carter）周三（11月18日）在乔治华盛顿大学演讲时表示，巴黎连环袭击让美国“铁定决心”打败“伊斯兰国”极端组织。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
