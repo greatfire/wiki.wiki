@@ -21,7 +21,7 @@
 </h2>
 <p>这些“怪物”曾被当地人戏称为“斯大林的最后一支大军”，大举攻入挪威水域，后来居然成了摇钱树！这是怎么一回事？</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_taiwan_philippines_fisheries_agreement" target="bbc-mirror">台湾证实两周前与菲律宾签订渔业协定协议</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>《中国国防报》报道，今年10月底，一名男性“外国间谍”在吉林省长白县因为涉嫌刺探军事情报被捕，但报道没有披露被捕者的国籍。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_paris_attack_us_band" target="bbc-mirror">巴黎袭击案：事件中受袭美国乐团首次发表声明</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>英国首相府说，究竟何时举行有关把英军在伊拉克的行动扩大到叙利亚的议会投票，目前还没有确定的时间表，可能在圣诞节前举行。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_france_carrier_syria" target="bbc-mirror">法国航母前往地中海参与打击伊斯兰国</a>
 </h2>
