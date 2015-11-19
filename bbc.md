@@ -33,7 +33,7 @@
 </h2>
 <p>中国经济增速放缓至GDP增速的6.9%，折射在地方则是广东面临撤资的情况。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_paris_attacks_us_carter" target="bbc-mirror">美防长卡特：美国“铁定决心”打败“伊斯兰国”</a>
 </h2>
@@ -63,19 +63,19 @@
 </h2>
 <p>巴黎检察官表示，警方对首都圣丹尼区一座公寓楼开展围捕行动后，目前仍然不知道周五巴黎袭击案主谋的下落。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_attack_suspect_latest" target="bbc-mirror">法国：围捕行动后仍不知枪击案主谋下落</a>
 </h2>
 <p>巴黎检察官表示，警方对首都圣丹尼区一座公寓楼开展围捕行动后，目前仍然不知道周五巴黎暴力攻击案主谋的下落。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151118_taiwan_election_candidates" target="bbc-mirror">特稿：台总统选举三组正副参选人到位</a>
 </h2>
 <p>台湾总统选举的三组人马全部到位，继民进党的蔡英文后，国民党朱立伦及亲民党宋楚瑜也分别宣布了其副总统人选。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_is_china_hostage" target="bbc-mirror">伊斯兰国声称处决所劫持中国和挪威人质</a>
 </h2>
