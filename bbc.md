@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_is_hostages_china_reax" target="bbc-mirror">中国证实樊京辉被“伊斯兰国”绑架并杀害</a>
+</h2>
+<p>中国外交部星期四（11月19日）发表声明，强烈谴责“伊斯兰国”绑架并杀害中国公民樊京辉，并誓言“一定要将犯罪分子绳之以法”。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_is_hostages_china_reax" target="bbc-mirror">中国外交部证实樊京辉被“伊斯兰国”绑架并杀害</a>
 </h2>
 <p>中国外交部星期四（11月19日）发表声明，强烈谴责“伊斯兰国”绑架并杀害中国公民樊京辉，并誓言“一定要将犯罪分子绳之以法”。</p>
@@ -45,13 +51,13 @@
 </h2>
 <p>中国经济增速放缓至GDP增速的6.9%，折射在地方则是广东面临撤资的情况。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_china_guangdong_economy_investment" target="bbc-mirror">走进广东珠三角：经济转型下的撤资挑战</a>
 </h2>
 <p>中国经济增速放缓至GDP增速的6.9%，折射在地方则是广东面临撤资的情况。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_paris_attacks_us_carter" target="bbc-mirror">美防长卡特：美国“铁定决心”打败“伊斯兰国”</a>
 </h2>
@@ -81,13 +87,13 @@
 </h2>
 <p>巴黎检察官表示，警方对首都圣丹尼区一座公寓楼开展围捕行动后，目前仍然不知道周五巴黎袭击案主谋的下落。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_attack_suspect_latest" target="bbc-mirror">法国：围捕行动后仍不知枪击案主谋下落</a>
 </h2>
 <p>巴黎检察官表示，警方对首都圣丹尼区一座公寓楼开展围捕行动后，目前仍然不知道周五巴黎暴力攻击案主谋的下落。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151118_taiwan_election_candidates" target="bbc-mirror">特稿：台总统选举三组正副参选人到位</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151118_press_review" target="bbc-mirror">报摘：奥巴马警告中国并承诺保护亚太盟友</a>
 </h2>
 <p>《泰晤士报》星期三（18日）报道了美国总统奥巴马在亚太经合峰会上警告中国在南中国海行为的消息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151118_vid_abaaoud_profile" target="bbc-mirror">视频：巴黎袭击“主谋”阿巴伍德</a>
-</h2>
-<p>被认为策划11月13日晚巴黎连环攻击的阿巴伍德27岁，在布鲁塞尔长大，他在2013年加入“伊斯兰国”组织。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
