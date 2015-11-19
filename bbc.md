@@ -27,7 +27,7 @@
 </h2>
 <p>中国政府对巴黎袭击以及人质被杀事件不断表态，显示出中国在国际反恐合作方面表现出较以往更积极的政策迹象，此中不无中国新国际战略的信息。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/11/151119_tw_letter_election_small_parties" target="bbc-mirror">台湾来鸿：选举中小型政党的生存空间</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>英国《卫报》报道说，中国国家主席习近平对樊京辉遇害感到愤怒，中国发誓要讨回公道。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/11/151119_china_superbug_gene" target="bbc-mirror">研究人员在牲畜身上发现“超级细菌”</a>
 </h2>
