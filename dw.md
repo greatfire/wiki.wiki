@@ -70,7 +70,7 @@ rechts
 美国信息咨询公司IHS相信，恐怖分子不会在短期内得不到从事更多袭击行为所需的资金，因此，尽管在叙利亚和伊拉克遭受军事失利，"伊斯兰国"的恐袭能力不会变小，相反，它很可能会扩大行动范围，指望通过更多恐袭行为招募到更多战士。</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H8pB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：锅炉里的压力</a>
 </h2>
@@ -106,7 +106,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H8l3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德内政部长“半截子话” 遭网民吐槽</a>
 </h2>

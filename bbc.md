@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151119_press_review" target="bbc-mirror">英媒：人质被杀   中国发誓要讨回公道</a>
+</h2>
+<p>英国《卫报》报道说，中国国家主席习近平对樊京辉遇害感到愤怒，中国发誓要讨回公道。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/11/151119_china_superbug_gene" target="bbc-mirror">研究人员在牲畜身上发现“超级细菌”</a>
 </h2>
 <p>研究人员在中国的牲畜和人身上发现了能对抗最有效抗生素的超级细菌，包括有可能造成传染病的细菌。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>一些交通违法行为已被纳入犯罪。这意味着党员交通违法可能招致撤销党内职务、留党察看或者开除党籍处分。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_is_hostages_china_reax" target="bbc-mirror">中国证实樊京辉被“伊斯兰国”绑架并杀害</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>媒体曾报道，李栋梁少年时候就开始习武，堪称“武林高手”。亦文亦武的李栋梁把自己的人生历练和武术紧紧相融，收获多多。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_china_guangdong_economy_investment" target="bbc-mirror">珠三角转型观察：资本撤离的挑战</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_attack_suspect_latest" target="bbc-mirror">法国：围捕行动后仍不知枪击案主谋下落</a>
 </h2>
 <p>巴黎检察官表示，警方对首都圣丹尼区一座公寓楼开展围捕行动后，目前仍然不知道周五巴黎暴力攻击案主谋的下落。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151118_taiwan_election_candidates" target="bbc-mirror">特稿：台总统选举三组正副参选人到位</a>
-</h2>
-<p>台湾总统选举的三组人马全部到位，继民进党的蔡英文后，国民党朱立伦及亲民党宋楚瑜也分别宣布了其副总统人选。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
