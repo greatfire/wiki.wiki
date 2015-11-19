@@ -63,7 +63,7 @@
 </h2>
 <p>台湾农委会证实协商两年多的《台菲渔业事务执法合作协定》已于两周多前签订，暂搁置“邻接区”争议，达成三大共识。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_climate_change_paris_china_xie" target="bbc-mirror">解振华：期待巴黎气候大会达成共识</a>
 </h2>
