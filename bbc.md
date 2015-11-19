@@ -47,6 +47,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_china_guangdong_economy_investment" target="bbc-mirror">走进广东珠三角：经济转型下的撤资挑战</a>
+</h2>
+<p>中国经济增速放缓至GDP增速的6.9%，折射在地方则是广东面临撤资的情况。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_paris_attacks_us_carter" target="bbc-mirror">美防长卡特：美国“铁定决心”打败“伊斯兰国”</a>
 </h2>
 <p>美国国防部长卡特（Ash Carter）周三（11月18日）在乔治华盛顿大学演讲时表示，巴黎连环袭击让美国“铁定决心”打败“伊斯兰国”极端组织。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151118_vid_abaaoud_profile" target="bbc-mirror">视频：巴黎袭击“主谋”阿巴伍德</a>
 </h2>
 <p>被认为策划11月13日晚巴黎连环攻击的阿巴伍德27岁，在布鲁塞尔长大，他在2013年加入“伊斯兰国”组织。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151118_google_hangout" target="bbc-mirror">直播讨论：习近平外交与中国崛起的挑战</a>
-</h2>
-<p>习近平的外交战略的核心和想要实现的目标是什么？中国如何适应自己的大国角色？世界又如何适应加入大国俱乐部的中国。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
