@@ -81,7 +81,7 @@
 </h2>
 <p>来自北京的自由职业者樊京辉现年50岁，据信是被伊斯兰国组织绑架，索要赎金，并最后杀害的第一个中国人。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_france_raids_witness" target="bbc-mirror">巴黎警方搜捕爆发枪战 华裔男子目击过程</a>
 </h2>
