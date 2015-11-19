@@ -21,7 +21,7 @@
 </h2>
 <p>今年的100名妇女中有多位华人，包括中国大陆的女权人士李婷婷，以及香港的年轻企业家何佩嵘和辛婥琳。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_un_is_hostages_reactions" target="bbc-mirror">安理会谴责伊斯兰国杀害挪威和中国人质</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>BBC巾帼百名特辑从世界各地选出100名杰出的女性，其中包括30位不到30岁的商界人士。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_south_china_sea_dispute" target="bbc-mirror">观点：南海争执，一张一弛</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>巴黎气候大会召开在即，中国周四公布《中国应对气候变化的政策与行动2015年度报告》。中国气候变化事务特别代表解振华表示，希望各国兑现作出的承诺。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_china_japan_spy" target="bbc-mirror">中国军媒：一名&quot;外国间谍&quot;在吉林被捕</a>
 </h2>
