@@ -21,7 +21,7 @@
 </h2>
 <p>法国当局说，据信策划了上周巴黎连环攻击的主谋阿巴伍德在周三警方在巴黎郊区发动的搜捕行动中被打死。</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151119_coc_carer" target="bbc-mirror">大家谈中国：养老护理人员缺千万不必大惊小怪</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>上周五在巴黎的音乐会会场成为连环袭击攻击目标之一的美国乐团“死亡金属之鹰”返回美国后，在周三首度发表声明。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_communist_party_discipline_explanation" target="bbc-mirror">中共开始阐释“最严党纪” 交通违法可遭党内处分</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>美国国防部长卡特（Ash Carter）周三（11月18日）在乔治华盛顿大学演讲时表示，巴黎连环袭击让美国“铁定决心”打败“伊斯兰国”极端组织。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151118_uk_syria_vote" target="bbc-mirror">英政府相信议会将批准空袭叙利亚IS目标</a>
 </h2>
