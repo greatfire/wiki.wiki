@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_china_paris_attack_military" target="bbc-mirror">观点：巴黎袭击与中国对合作反恐的新认知</a>
+</h2>
+<p>中国政府对巴黎袭击以及人质被杀事件不断表态，显示出中国在国际反恐合作方面表现出较以往更积极的政策迹象，此中不无中国新国际战略的信息。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/11/151119_tw_letter_election_small_parties" target="bbc-mirror">台湾来鸿：选举中小型政党的生存空间</a>
 </h2>
 <p>这几天在台湾采访了一位绿党和社会民主党联盟也就是绿社盟的立法委员候选人，看到了小党在希望在明年选举中打出一片天空。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_taiwan_philippines_fisheries_agreement" target="bbc-mirror">台湾证实两周前与菲律宾签订渔业协定协议</a>
 </h2>
 <p>台湾农委会证实协商两年多的《台菲渔业事务执法合作协定》已于两周多前签订，暂搁置“邻接区”争议，达成三大共识。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_climate_change_paris_china_xie" target="bbc-mirror">解振华：期待巴黎气候大会达成共识</a>
-</h2>
-<p>巴黎气候大会召开在即，中国周四公布《中国应对气候变化的政策与行动2015年度报告》。中国气候变化事务特别代表解振华表示，希望各国兑现作出的承诺。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
