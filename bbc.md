@@ -123,13 +123,13 @@
 </h2>
 <p>伊斯兰国组织宣布，他们已经杀死了一名中国人质和一名挪威人质。中国外交部也证实了这一消息。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151119_fooc_russians_are_coming" target="bbc-mirror">记者来鸿：俄国“红色大军”入侵挪威？</a>
 </h2>
 <p>这些“怪物”曾被当地人戏称为“斯大林的最后一支大军”，大举攻入挪威水域，后来居然成了摇钱树！这是怎么一回事？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_taiwan_philippines_fisheries_agreement" target="bbc-mirror">台湾证实两周前与菲律宾签订渔业协定协议</a>
 </h2>
