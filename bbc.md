@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151119_100w_vid_michelle_sun" target="bbc-mirror">巾帼百名系列：香港年青女商家辛婥琳</a>
+</h2>
+<p>BBC巾帼百名特辑从世界各地选出100名杰出的女性，其中包括30位不到30岁的商界人士。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_south_china_sea_dispute" target="bbc-mirror">观点：南海争执，一张一弛</a>
 </h2>
 <p>中国目前在南海面临的形势是相当严峻的，处理不好的话，以往辛辛苦苦几十年建立起来的与东南亚国家的良好关系会前功尽弃，也使中国的长远国际战略受挫国门。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_xiamen_deputy_mayor_investigation" target="bbc-mirror">厦门市副市长李栋梁被调查 媒体曾称“武林高手”</a>
 </h2>
 <p>媒体曾报道，李栋梁少年时候就开始习武，堪称“武林高手”。亦文亦武的李栋梁把自己的人生历练和武术紧紧相融，收获多多。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_china_guangdong_economy_investment" target="bbc-mirror">珠三角转型观察：资本撤离的挑战</a>
-</h2>
-<p>中国经济增速放缓至GDP增速的6.9%，折射在地方则是广东面临撤资的情况。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
