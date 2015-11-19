@@ -21,7 +21,7 @@
 </h2>
 <p>英国首相府说，究竟何时举行有关把英军在伊拉克的行动扩大到叙利亚的议会投票，目前还没有确定的时间表，可能在圣诞节前举行。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_france_carrier_syria" target="bbc-mirror">法国航母前往地中海参与打击伊斯兰国</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>法国警方在巴黎北部市郊圣丹尼区进行突袭，BBC的布里奇（Tom Burridge）在当地见到大批警察和士兵。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151118_pic_gal_kazan" target="bbc-mirror">图辑：俄罗斯鞑靼斯坦共和国首府喀山</a>
 </h2>
