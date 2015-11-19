@@ -21,7 +21,7 @@
 </h2>
 <p>伊斯兰国组织宣布，他们已经杀死了一名中国人质和一名挪威人质。中国外交部也证实了这一消息。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151119_fooc_russians_are_coming" target="bbc-mirror">记者来鸿：俄国“红色大军”入侵挪威？</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>上周五在巴黎的音乐会会场成为连环袭击攻击目标之一的美国乐团“死亡金属之鹰”返回美国后，在周三首度发表声明。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_communist_party_discipline_explanation" target="bbc-mirror">中共开始阐释“最严党纪” 交通违法可遭党内处分</a>
 </h2>
