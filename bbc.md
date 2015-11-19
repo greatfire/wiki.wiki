@@ -21,7 +21,7 @@
 </h2>
 <p>在法国议员在巴黎恐怖袭击后就是否延长紧急状态辩论的时候，法国总理瓦尔斯警告说，法国可能面临来自恐怖组织的生化袭击。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151119_press_review" target="bbc-mirror">英媒：人质被杀   中国发誓要讨回公道</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>这些“怪物”曾被当地人戏称为“斯大林的最后一支大军”，大举攻入挪威水域，后来居然成了摇钱树！这是怎么一回事？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_taiwan_philippines_fisheries_agreement" target="bbc-mirror">台湾证实两周前与菲律宾签订渔业协定协议</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>《中国国防报》报道，今年10月底，一名男性“外国间谍”在吉林省长白县因为涉嫌刺探军事情报被捕，但报道没有披露被捕者的国籍。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_paris_attack_us_band" target="bbc-mirror">巴黎袭击案：事件中受袭美国乐团首次发表声明</a>
 </h2>
