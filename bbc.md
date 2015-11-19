@@ -39,7 +39,7 @@
 </h2>
 <p>BBC巾帼百名特辑从世界各地选出100名杰出的女性，其中包括30位不到30岁的商界人士。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_south_china_sea_dispute" target="bbc-mirror">观点：南海争执，一张一弛</a>
 </h2>
