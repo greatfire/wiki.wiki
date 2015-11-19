@@ -33,13 +33,13 @@
 </h2>
 <p>法国“戴高乐”号航母周三驶离土伦军港，前往地中海东部海域，将尽快参与打击极端组织“伊斯兰国”的行动，预计20日抵达目的地。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_vietnam_history_education" target="bbc-mirror">越南计划取消中小学单科历史课引起不满</a>
 </h2>
 <p>越南历史学家、河内国立大学教授于堂宁在接受BBC电话采访时难以掩饰自己的愤怒，形容这项计划是反科学、反国家的。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_attack_suspect_latest" target="bbc-mirror">法国：围捕行动后仍不知袭击案主谋下落</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>请跟随BBC中文网记者子川的镜头了解喀山这座古老的城市。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151118_syria_cameron_air_strike" target="bbc-mirror">卡梅伦考虑参与空袭叙利亚伊斯兰国目标</a>
 </h2>
 <p>英国首相卡梅伦表示，英国参与空袭在叙利亚的伊斯兰国，不需要得到联合国授权。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151118_press_review" target="bbc-mirror">报摘：奥巴马警告中国并承诺保护亚太盟友</a>
 </h2>
