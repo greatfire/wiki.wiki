@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151119/cc19bits-drone/" target="nyt-mirror">无人机有了“航空管制”（英文）</a>
+</h2>
+<p>中国无人机制造公司发布了有“地理围栏”功能的新系统，可以禁止无人机飞过限定的区域。这为人工智能领域的隐私及安全问题提供新办法。（中文网欢迎读者试译本文。）摘要：中国无人机制造公司大疆发布了有“地理围栏”功能的新系统，可以禁止无人机飞过限定的区域。这为人工智能领域的隐私及安全问题提供新的解决办法。Maybe drone makers can ease some of the pressure on themselves by building limits on their own machines.DJI, a Chinese company that makes more small-sca...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151119/c19iht-edchappatte/" target="nyt-mirror">浪漫之都沦为杀人场（漫画）</a>
 </h2>
 <p>伊斯兰国武装分子在巴黎制造血案，129人死亡。小股恐怖分子不断从叙利亚向欧洲大陆渗透，扬言要屠杀“不信神”的人。D’après Doisneau. （杜瓦诺的视角。）相关文章:纽约时报中文网 国际纵览</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151119/cc19hostages/" target="nyt-mirror">习近平谴责ISIS杀害中国人质</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151117/c17lebanon/" target="nyt-mirror">巴黎袭击背后，被遗忘的贝鲁特</a>
 </h2>
 <p>巴黎获得了所有的同情，43名在黎巴嫩贝首都的袭击中遇难的平民却被世界遗忘了。西方对贝鲁特的悲剧不以为意，也许是因为他们认为杀戮在此已是常态，但事实并非如此。黎巴嫩贝鲁特——当发生第一次炸弹袭击时，14岁的阿里·阿瓦德(Ali Awad)正在切菜；阿德尔·托尔木斯(Adel Tormous)正坐在不远处的一个咖啡摊上，不久以后他就会在与第二个爆炸袭击者扭打时死去；注册护士霍德尔·阿莱·德恩(Khodr Alaa Deen)，正在前往贝鲁特美国大学(American University at Beirut)教学医院上夜班的途中。他们三个人都在贝鲁特周四发生的两次自杀式袭击中失去了生命。他们与另外...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151117/c17attackers/" target="nyt-mirror">关于巴黎袭击凶徒，我们知道些什么？</a>
-</h2>
-<p>已死亡的7名袭击者中，有4名法国人。其中一名袭击者曾被控参与恐怖主义图谋，另一人曾公开在社交媒体上发表攻击西方的宣言。当局仍在追捕第八名嫌疑人和行动主谋。上周五晚间巴黎发生的协同恐怖袭击是由三组伊斯兰国(Islamic State)袭击者实施的。法国总统弗朗索瓦·奥朗德(François Hollande)称其“在叙利亚谋划，在比利时组织，然后里应外合，在法国实施。”七名袭击者已经死亡。周一，当局在寻找第八名嫌疑人，以及袭击行动的主谋。官方正在寻找曾在叙利亚为伊斯兰国作战的27岁比利时男子阿卜德勒哈米德·阿巴阿奥德(Abdelhamid Abaaoud)。阿巴阿奥德因与今年1月被挫败的一起恐怖...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
