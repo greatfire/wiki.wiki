@@ -41,7 +41,7 @@
 
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9C8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日、菲就防务设备转移达共识</a>
 </h2>
@@ -538,7 +538,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H8hz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎恐袭主谋被证实身亡</a>
 </h2>

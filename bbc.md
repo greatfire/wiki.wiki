@@ -57,7 +57,7 @@
 </h2>
 <p>中国目前在南海面临的形势是相当严峻的，处理不好的话，以往辛辛苦苦几十年建立起来的与东南亚国家的良好关系会前功尽弃，也使中国的长远国际战略受挫国门。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151119_vid_isis_victims" target="bbc-mirror">视频：IS武装受害者涉多国人士</a>
 </h2>
