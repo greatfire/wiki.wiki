@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_japan_philippines_defence" target="bbc-mirror">日菲首脑就签定防卫装备转移协定达共识</a>
+</h2>
+<p>日本首相安倍晋三在马尼拉与总统阿基诺举行会谈，双方就签订防卫装备及技术转移协定达成了基本协议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_south_china_sea_dispute" target="bbc-mirror">观点：南海争执，一张一弛</a>
 </h2>
 <p>中国目前在南海面临的形势是相当严峻的，处理不好的话，以往辛辛苦苦几十年建立起来的与东南亚国家的良好关系会前功尽弃，也使中国的长远国际战略受挫国门。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>台湾农委会证实协商两年多的《台菲渔业事务执法合作协定》已于两周多前签订，暂搁置“邻接区”争议，达成三大共识。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_climate_change_paris_china_xie" target="bbc-mirror">解振华：期待巴黎气候大会达成共识</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_china_guangdong_economy_investment" target="bbc-mirror">珠三角转型观察：资本撤离的挑战</a>
-</h2>
-<p>中国经济增速放缓至GDP增速的6.9%，折射在地方则是广东面临撤资的情况。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_china_guangdong_economy_investment" target="bbc-mirror">走进广东珠三角：经济转型下的撤资挑战</a>
 </h2>
 <p>中国经济增速放缓至GDP增速的6.9%，折射在地方则是广东面临撤资的情况。</p>
 <p>
