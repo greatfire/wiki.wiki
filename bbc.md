@@ -105,7 +105,7 @@
 </h2>
 <p>调查资料显示，我国县级专业医院护理人员工薪在4000元左右，养老机构护工工薪约2000元左右，如此巨大的工薪落差，让很多人不愿意当养老护理工。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_france_biochemical_warning" target="bbc-mirror">法国总理警告法国可能面临生化恐怖袭击</a>
 </h2>
