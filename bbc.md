@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_is_hostage_china_fanjinghui" target="bbc-mirror">新闻人物：谁是遭伊斯兰国杀害的中国人质？</a>
+</h2>
+<p>伊斯兰国组织宣布，他们已经杀死了一名中国人质和一名挪威人质。中国外交部也证实了这一消息。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151119_fooc_russians_are_coming" target="bbc-mirror">记者来鸿：俄国“红色大军”入侵挪威？</a>
 </h2>
 <p>这些“怪物”曾被当地人戏称为“斯大林的最后一支大军”，大举攻入挪威水域，后来居然成了摇钱树！这是怎么一回事？</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>巴黎气候大会召开在即，中国周四公布《中国应对气候变化的政策与行动2015年度报告》。中国气候变化事务特别代表解振华表示，希望各国兑现作出的承诺。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_china_japan_spy" target="bbc-mirror">中国军媒：一名&quot;外国间谍&quot;在吉林被捕</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_is_china_hostage" target="bbc-mirror">伊斯兰国声称处决所劫持中国和挪威人质</a>
 </h2>
 <p>来自北京的自由职业者樊京辉现年50岁，据信是被伊斯兰国组织绑架，索要赎金，并最后杀害的第一个中国人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_france_raids_witness" target="bbc-mirror">巴黎警方搜捕爆发枪战 华裔男子目击过程</a>
-</h2>
-<p>法国警方在圣丹尼追捕巴黎袭击案在逃嫌疑人，双方激烈交火。当地华裔居民许贤斌对BBC中文网讲述交火过程。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
