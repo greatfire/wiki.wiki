@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_russia_china_su35_fighters" target="bbc-mirror">中国向俄购买24架苏35战机涉资20亿美元</a>
+</h2>
+<p>俄罗斯与中国正式签署供应24架苏-35型多功能战机，成交额20亿美元。 这是近10年来中国向俄罗斯采购最大宗军火交易。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_japan_philippines_defence" target="bbc-mirror">日菲首脑就签定防卫装备转移协定达共识</a>
 </h2>
 <p>日本首相安倍晋三在马尼拉与总统阿基诺举行会谈，双方就签订防卫装备及技术转移协定达成了基本协议。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>BBC巾帼百名特辑从世界各地选出100名杰出的女性，其中包括30位不到30岁的商界人士。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_south_china_sea_dispute" target="bbc-mirror">观点：南海争执，一张一弛</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_is_hostages_china_reax" target="bbc-mirror">中国外交部证实樊京辉被“伊斯兰国”绑架并杀害</a>
 </h2>
 <p>中国外交部星期四（11月19日）发表声明，强烈谴责“伊斯兰国”绑架并杀害中国公民樊京辉，并誓言“一定要将犯罪分子绳之以法”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_xiamen_deputy_mayor_investigation" target="bbc-mirror">厦门市副市长李栋梁被调查 媒体曾称“武林高手”</a>
-</h2>
-<p>媒体曾报道，李栋梁少年时候就开始习武，堪称“武林高手”。亦文亦武的李栋梁把自己的人生历练和武术紧紧相融，收获多多。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
