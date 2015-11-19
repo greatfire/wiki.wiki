@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_china_japan_spy" target="bbc-mirror">中国军媒：一名&quot;外国间谍&quot;在吉林被捕</a>
+</h2>
+<p>《中国国防报》报道，今年10月底，一名男性“外国间谍”在吉林省长白县因为涉嫌刺探军事情报被捕，但报道没有披露被捕者的国籍。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_paris_attack_us_band" target="bbc-mirror">巴黎袭击案：事件中受袭美国乐团首次发表声明</a>
 </h2>
 <p>上周五在巴黎的音乐会会场成为连环袭击攻击目标之一的美国乐团“死亡金属之鹰”返回美国后，在周三首度发表声明。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>英国首相府说，究竟何时举行有关把英军在伊拉克的行动扩大到叙利亚的议会投票，目前还没有确定的时间表，可能在圣诞节前举行。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_france_carrier_syria" target="bbc-mirror">法国航母前往地中海参与打击伊斯兰国</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151118_syria_cameron_air_strike" target="bbc-mirror">卡梅伦考虑参与空袭叙利亚伊斯兰国目标</a>
 </h2>
 <p>英国首相卡梅伦表示，英国参与空袭在叙利亚的伊斯兰国，不需要得到联合国授权。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151118_press_review" target="bbc-mirror">报摘：奥巴马警告中国并承诺保护亚太盟友</a>
-</h2>
-<p>《泰晤士报》星期三（18日）报道了美国总统奥巴马在亚太经合峰会上警告中国在南中国海行为的消息。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
