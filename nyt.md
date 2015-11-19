@@ -38,7 +38,7 @@
 </h2>
 <p>中国无人机制造公司发布了有“地理围栏”功能的新系统，可以禁止无人机飞过限定的区域。这为人工智能领域的隐私及安全问题提供新办法。（中文网欢迎读者试译本文。）摘要：中国无人机制造公司大疆发布了有“地理围栏”功能的新系统，可以禁止无人机飞过限定的区域。这为人工智能领域的隐私及安全问题提供新的解决办法。Maybe drone makers can ease some of the pressure on themselves by building limits on their own machines.DJI, a Chinese company that makes more small-sca...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151119/c19iht-edchappatte/" target="nyt-mirror">浪漫之都沦为杀人场（漫画）</a>
 </h2>
@@ -56,7 +56,7 @@
 </h2>
 <p>巴黎北郊爆发的枪战十分激烈，持续近一个小时，全副武装的特警发射了5000多发子弹。当局证实，两名凶嫌已死，另有八人被捕。但两个主要目标下落不明。法国圣但尼——本周三晚，负责主持巴黎恐怖袭击调查的检察官表示，警方早些时候突袭巴黎北部郊区圣但尼的一所公寓之后，当局正在确认，疑为主犯的比利时武装分子阿卜杜勒哈米德·阿巴奥德(Abdelhamid Abaaoud)是否已经在这次行动中丧命。行动中至少有两人死亡，包括一名引爆了装有炸药的腰带或背心的女子，另一个人则全身布满枪孔和弹片——此外还有八人被逮捕。检察官弗朗索瓦·莫兰(François Molins)说，本次逮捕的人中没有阿巴奥德和另一在逃嫌犯萨...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151119/c19carson/" target="nyt-mirror">中国出兵叙利亚？美总统参选人闹笑话</a>
 </h2>
