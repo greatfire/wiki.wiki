@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151119_100_women_2015" target="bbc-mirror">BBC推出2015年“巾帼百名”系列节目</a>
+</h2>
+<p>今年的100名妇女中有多位华人，包括中国大陆的女权人士李婷婷，以及香港的年轻企业家何佩嵘和辛婥琳。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_un_is_hostages_reactions" target="bbc-mirror">安理会谴责伊斯兰国杀害挪威和中国人质</a>
+</h2>
+<p>联合国安理会谴责极端组织“伊斯兰国”以“令人发指的懦夫方式”杀害中国人质樊京辉及挪威人质奥夫斯塔，并要求将罪犯绳之以法。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_australia_china_port" target="bbc-mirror">澳洲总理为向中国公司租赁达尔文港辩护</a>
 </h2>
 <p>澳大利亚总理特恩布尔说，澳大利亚没有失去对这个港口的控制，可以在必要的情况下，出于国防目的，控制这样的基础设施。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>俄罗斯与中国正式签署供应24架苏-35型多功能战机，成交额20亿美元。 这是近10年来中国向俄罗斯采购最大宗军火交易。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_japan_philippines_defence" target="bbc-mirror">日菲首脑就签定防卫装备转移协定达共识</a>
 </h2>
@@ -63,7 +75,7 @@
 </h2>
 <p>法国当局说，据信策划了上周巴黎连环攻击的主谋阿巴伍德在周三警方在巴黎郊区发动的搜捕行动中被打死。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151119_coc_carer" target="bbc-mirror">大家谈中国：养老护理人员缺千万不必大惊小怪</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_paris_attack_us_band" target="bbc-mirror">巴黎袭击案：事件中受袭美国乐团首次发表声明</a>
 </h2>
 <p>上周五在巴黎的音乐会会场成为连环袭击攻击目标之一的美国乐团“死亡金属之鹰”返回美国后，在周三首度发表声明。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_communist_party_discipline_explanation" target="bbc-mirror">中共开始阐释“最严党纪” 交通违法可遭党内处分</a>
-</h2>
-<p>一些交通违法行为已被纳入犯罪。这意味着党员交通违法可能招致撤销党内职务、留党察看或者开除党籍处分。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_is_hostages_china_reax" target="bbc-mirror">中国证实樊京辉被“伊斯兰国”绑架并杀害</a>
-</h2>
-<p>中国外交部星期四（11月19日）发表声明，强烈谴责“伊斯兰国”绑架并杀害中国公民樊京辉，并誓言“一定要将犯罪分子绳之以法”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
