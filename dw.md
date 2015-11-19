@@ -17,6 +17,73 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H8wY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">斯图加特警民冲突案：示威者获全胜</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）这是一次对五年前备受争议的出动警察制止示威者抗议事件的判决。那天，警方为了驱散示威者近距离动用了高压水龙以及警棍。混乱中，有100多人受伤，其中个别人伤势严重，比如已上了年纪的男子瓦格纳（Dietrich Wagner）被打得几乎失明，而记录他双眼鲜血不止的照片则家喻户晓，成了谴责警方暴力的铁证。因为那一天是星期四，以后人们就称那天为"黑色星期四"。事件发生后，根本不用等五年后法庭判决，老百姓早就有了公论，不仅把当时在巴符州长期执政的基民盟选下台，而且把政治责任者告上了法庭。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B7%B4%E7%AC%A6%E5%B7%9E%E5%A4%9A%E6%95%B0%E5%85%AC%E6%B0%91%E8%B5%9E%E6%88%90%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B921%E5%B7%A5%E7%A8%8B/a-15561098" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">巴符州多数公民赞成“斯图加特21”工程</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p> (28.11.2011)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%E4%B8%87%E4%BA%BA%E5%86%8D%E6%AC%A1%E7%A4%BA%E5%A8%81%E5%8F%8D%E5%AF%B9%E9%93%81%E8%B7%AF%E6%94%B9%E9%80%A0%E5%B7%A5%E7%A8%8B/a-15223631" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">斯图加特万人再次示威反对铁路改造工程</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p> (09.07.2011)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B921%E9%83%A8%E5%88%86%E6%9A%82%E5%81%9C-%E6%8A%97%E8%AE%AE%E8%80%85%E7%A7%B0%E5%B0%86%E6%8A%97%E4%BA%89%E5%88%B0%E5%BA%95/a-6080817" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">"斯图加特21"部分暂停 抗议者称将抗争到底</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>巴符州州长周二(10月5日)宣布将暂时部分停止斯图加特火车站的拆除工程。但是他同时也指出，暂停并不等于是火车站改建工程下马。工程反对抗议者已经表示将继续进行抗议。
+(05.10.2010)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+对当年的示威者而言，周三的判决不仅是一场司法意义上的胜利，更是一次同权势斗争中的道德胜利。法官的判决明确指出，2010年示威者在斯图加特宫殿花园举行的抗议活动是一次受到德国基本法特别保护的集会，因此，警察干预这样的活动有着很高的门槛。警方虽然可以追究个别犯罪行为，但不能对整个集会活动动用水龙、警棍以及胡椒喷剂加以阻止。</p>
+<p>
+<b>等待国家的赔偿</b></p>
+<p>
+为反对国家机器不恰当使用暴力，7名抗议者将诉状递到了斯图加特行政法院。现在这一胜诉大大提升了原告以及当时的受害者得到国家赔偿的机会。原告律师对周三的判决非常满意，他表示等待巴符州发出谈判赔偿的邀请，现在最好的方式是庭外解决赔偿一事，否则，他们会利用民法诉讼，直到法庭判决赔偿的数目。他期待几乎失明的瓦格纳（Dietrich Wagner）应得到10万欧元的赔偿费。瓦格纳本人在判决公布后说，"对民主而言，今天是个好日子"。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18862294/17832584" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17832584_404,00.jpg" alt="Bildergalerie 4 jahre Stuttgart 21" title="遭遇高压水枪袭击，眼睛严重受伤的瓦格纳"></a>
+<p>遭遇高压水枪袭击，眼睛严重受伤的瓦格纳</p>
+</div> <p>
+2010年9月30日，为修建斯图加特市中心火车站，周围不远处宫殿花园的百年老树必须让位，当天是计划中搬离第一批大树的日子。数千名示威者当天早已闻讯并赶到现场，他们的行动表面上是保护树木，实质是反对修建新的火车站。在他们看来，耗费巨资所带来的"现代化"没有任何说服力。计划中，这个火车站项目耗资数十亿欧元，将现在的路面车站改成地下的贯穿式车站。</p>
+<p>
+<b>即便给国家制造了障碍，集会原则仍然有效</b></p>
+<p>
+当地报纸《斯图加特日报》在判决宣布后写道："斯图加特的法官们作出的判决再清晰不过了。在他们看来，那天发生的事情自始至终全盘皆错。遗憾的是，公民为这项重要判决需要等待如此之长久。不可理解，法庭将这个案子冻结了这么长时间。这里牵涉到的都是原则性问题，而它们在已了解的案子中本应扮演中心角色。"</p>
+<p>
+《日报》则提醒人们不要忘记集会自由这一不容动摇的原则：</p>
+<p>
+"2010年9月30日，警方在斯图加特宫殿花园打出了凌厉的警棍，然而，不仅不合适，而且是彻彻底底的错。斯图加特行政法院作出的判决明确之至，它的信号意义远远超出了巴符州之外。法庭明确地提醒道，即便示威是临时发动的，并部分地给国家行为制造了障碍，集会自由原则仍然有效。这一权利虽然有效，但看来并非每个警方的责任者都对此明了。"</p>
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H8vT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世界反兴奋剂机构冻结俄罗斯会员资格</a>
 </h2>
 <p>
@@ -47,7 +114,7 @@
 并没有对陷入兴奋剂丑闻的肯尼亚予以制裁，仅仅要求该国对其兴奋剂审核程序作出解释。除了俄罗斯之外，安道尔、以色列、阿根廷、玻利维亚和乌克兰等国家的反兴奋剂机构也因违规被取消世界反兴奋剂机构成员资格。比利时、下届奥运会东道主巴西、足球欧锦赛主办国法国、希腊、墨西哥和西班牙则被列入观察名单。</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H8t2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">尼日利亚连环恐怖袭击 人肉炸弹年仅11岁</a>
 </h2>
@@ -728,42 +795,6 @@ rechts
 外国媒体在新疆地区的报道受到极大限制，来自该地区的消息往往滞后且难以得到证实。德新社打电话希望新疆自治区政府置评，但没有得到回应。</p>
 <p>
 巴黎恐袭数小时后，中国公安部曾在微博上发布消息说："@公安部打四黑除四害：11月13日，黑色星期五，法国巴黎遭遇史上最严重的恐怖袭击，数百人死伤。地球另一边，中国新疆警方，历经56天追击，对暴恐分子发动总攻，取得重大战果！"该消息周日（11月15日）被从微博上删除。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H7fl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：与俄罗斯人的团结精神在哪？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）现在，俄罗斯官方也相信，二星期前一架俄罗斯客机在埃及西奈半岛坠落的的肇因是一枚炸弹。俄罗斯主要情报机构-联邦安全局（FSB）局长伯尔特尼科夫（Alexander Bortnikow）本周二（11月18日）作了相关通报。他称，在俄罗斯航空公司Metrojet失事客机A321残骸及乘客行李上发现炸药痕迹。</p>
-<p>
-务实调查</p>
-<p>
-安全机构用两星期时间，平心静气调查灾难原因，而不是匆忙表态、提出怀疑对象，这并非不同寻常。但另一方面：涉及与俄罗斯和俄罗斯人的关系，目前在西方一切都不正常。</p>
-<p>
-当西方情报部门在空难发生数天后便确信这是一起袭击事件时，莫斯科未马上表示赞同。对此，西方人很快作了偏颇的诠释：恐袭论不符合克里姆林宫的口味，所以，俄当局避讳提及。西方称，若真是恐袭，克里姆林宫就会失去国内公众对不久前发动的、在西方引起争议的俄在叙军事行动的支持。按这一看法，俄联邦安全局昨天的通告被解释成是一种延后的修正。西方人在做此解释时还不忘提醒说：俄方是在巴黎残暴恐袭事件发生数天后作出这一修正的。</p>
-<p>
-俄百姓支持莫斯科对叙政策</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-18857409/18406498" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18406498_404,00.jpg" alt="Mannteufel Ingo Kommentarbild App" title="德国之声评论员Ingo Mannteufel"></a>
-<p>德国之声评论员Ingo Mannteufel</p>
-</div>
-<p>西方的论点应该受到强烈质疑。根据该论点，客机是被炸这一真情若曝光，俄罗斯社会对克里姆林宫叙利亚政策的支持会受到强烈质疑。其实，情况正好相反：就像眼下的法国一样，对俄游客的恐怖袭击反而会让俄罗斯军事行动在民族主义情绪高涨的现今俄公众中获得更多支持。怀疑克里姆林宫害怕恐袭论，只说明，西方不懂俄罗斯。</p>
-<p>
-但是，对俄罗斯与西方的关系而言，更有害的还是另一点：欧洲境内早早就传布了客机遇袭论，却没有像巴黎"11.13"恐袭事件发生后那样，出现公众对俄罗斯遇难者的团结宣示。俄罗斯人不会不注意到这一情况。</p>
-<p>
-遇难者是游客</p>
-<p>
-你可以认为俄罗斯的叙利亚政策是错误的和不负责任的，尤其是可以指控克里姆林宫在东乌克兰的攻击性政策和绝对违反国际法的对克里米亚的吞并；但是，成了伊斯兰恐怖主义分子牺牲品的俄罗斯游客理应得到我们毫无保留的同情！</p>
-<p>
-正如巴黎大街上、音乐厅或体育馆内的人们对法国的外交政策没有任何责任一样，客机上224名俄罗斯和乌克兰乘客对克里姆林宫在叙利亚的政策亦无责任。倘我们西方人有理由不愿再让人指控我们按双重标准行事，那么，在得知俄罗斯客机是遇袭这一事实后，我们应该表达对俄罗斯人的同情和支持，大声说："我们是俄罗斯人！ "</p>
 
 </p>
 <p>
