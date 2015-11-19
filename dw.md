@@ -17,6 +17,67 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H8t2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">尼日利亚连环恐怖袭击 人肉炸弹年仅11岁</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 本周二发生在尼日利亚北部的袭击就已经导致32人死亡、30多人受伤。袭击者在约拉市(Yola)一停车场引爆了炸弹。该地过去已经发生过多起由极端伊斯兰组织"博科圣地"发起的袭击事件。</p>
+<p>
+而在周三，尼日利亚北部大城市卡诺又发生两起炸弹爆炸事件。警方透露，两名年龄分别为11岁以及18岁的少女发动了此次自杀式袭击。警方发言人马基亚(Musa Magaji Majia)说："其中一人进入了一座商场，另一人则留在门外，然后她们引爆了炸弹背心。"这次爆炸共造成了袭击者之外的15人身亡。目击者更是声称丧生人数高达25人。有消息称，两名少女是从一辆中巴车上下车后发起袭击的；爆炸发生后，警方封锁了通往卡诺市的道路，希望能够截住这辆中巴车。马基亚说，除了2名少女，中巴车上还载有其他4名女性乘客。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18862076/18861254" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18861254_401,00.jpg" alt="Selbstmordattentate auf dem Marktplatz in der nigerianischen Stadt Kano" title="卡诺市发生炸弹袭击的商场"></a>
+<p>卡诺市发生炸弹袭击的商场</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%9A%E7%A7%91%E5%9C%A3%E5%9C%B0%E5%9C%A8%E5%B0%BC%E6%97%A5%E5%88%A9%E4%BA%9A%E6%9D%80%E5%AE%B3%E8%BF%91150%E4%BA%BA/a-18558769" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">博科圣地在尼日利亚杀害近150人</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>过去两天，尼日利亚东北部村庄和清真寺多次受到极端伊斯兰分子袭击，近150人死亡。 (02.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%9B%98%E6%A0%B9%E9%94%99%E8%8A%82%E7%9A%84%E5%8D%9A%E7%A7%91%E5%9C%A3%E5%9C%B0/a-18304709" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">盘根错节的博科圣地</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>博科圣地已经向极端恐怖组织“伊斯兰国”效忠。此外，还有线索显示，博科圣地与非洲的其他恐怖组织也有合作关系。 (09.03.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%9A%E7%A7%91%E5%9C%A3%E5%9C%B0%E6%94%BB%E5%87%BB%E5%B0%BC%E6%97%A5%E5%88%A9%E4%BA%9A%E7%99%BE%E4%B8%87%E4%BA%BA%E5%8F%A3%E5%9F%8E%E5%B8%82/a-18228899" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“博科圣地”攻击尼日利亚百万人口城市</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>极端伊斯兰武装“博科圣地”再次向尼日利亚东北部城市迈杜古里发动攻击。当地居民陷入恐慌。 (01.02.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+卡诺也是"博科圣地"的重灾区。伊斯兰极端势力有意选择人群密集的地方发动自杀式袭击，从而制造尽可能大的伤亡数字。"博科圣地"经常选择女性甚至少女作为"人肉炸弹"。有猜测称，这些女性可能不知道自己身上背负着炸药。</p>
+<p>
+尼日利亚总统布哈里(Muhammadu Buhari)表示，这几起袭击极其"野蛮而怯懦"。布哈里强调，政府决心将尼日利亚的"博科圣地"彻底消灭，军事行动将"很快取得胜利"。</p>
+<p>
+尼日利亚北部居住着众多穆斯林民众。极端伊斯兰势力因而希望在当地建立一个实行伊斯兰教法的国家。2009年以来，多起袭击以及恐怖组织与政府军的战斗已经造成了至少1.7万人丧生。</p>
+<p>
+今年3月，"博科圣地"已经宣布效忠"伊斯兰国"。</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H8hz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎恐袭主谋被证实身亡</a>
 </h2>
 <p>
@@ -45,7 +106,7 @@
 周三，瑞典当局也对一名未公布身份者下达了逮捕令并且提高了安全警戒级别。丹麦和挪威也提高了安全级别。</p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H8hz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎官方消息：恐袭主谋被证实身亡</a>
 </h2>
@@ -75,7 +136,7 @@
 周三，瑞典当局也对一名未公布身份者下达了逮捕令并且提高了安全警戒级别。丹麦和挪威也提高了安全级别。</p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H8oq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：欧盟必须进行反思</a>
 </h2>
@@ -253,7 +314,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H8hx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国确认“伊斯兰国”杀害中国人质 习近平强烈谴责</a>
 </h2>
@@ -723,43 +784,6 @@ rechts
 科隆的Lanxess体育馆能容纳近20000名观众。这里经常举办大型体育赛事，以及世界明星的音乐会。"小甜甜"布莱尼、麦当娜、U2都曾在此演出。体育馆的经理是史蒂凡·洛希尔（Stefan Löcher）。他要为每年约140万人次的观众安全负责。</p>
 <p>
 洛希尔说，Lanxess体育馆执行最高的安检标准：个人检查、搜查提包。有些活动上甚至会使用X光机和探测器。"后台房间严格封锁，保安人员经验丰富。我们有详细的安保规划，也经常有警察在现场治安。我们也有详细的疏散方案。最近的警察局距离体育馆只有200米远。这些都有助于安保。但是，一旦发生武装袭击，我们没有办法说有相应的解决方案。过去10年、20年的经验看来，没有人有100%的安全。"</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H7fT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：谨慎并不意味着软弱</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 恐怖分子胜利了么？他们是否将我们玩弄于股掌之中、在我们之间播下了恐惧与不信任的种子？在最后时刻将这么一场具有象征意义的比赛取消，这是否又是一场耻辱？包括德国总理、联邦部长在内的所有人，他们本来是要昂首进入球场的，而他们现在掉转头去寻求安全，这样做是否必要？</p>
-<p>
-现在，苦涩的感觉的人群中弥漫。取消球赛是否必要？要问这个问题的，可不仅仅是球迷。尽管在周二晚(11月17日)的发布会上，德国内政部长德迈齐埃(Thomas de Maizière)就已经表示
-<a href="http://dw.com/zh/%E5%BE%B7%E8%8D%B7%E8%B6%B3%E7%90%83%E5%8F%8B%E8%B0%8A%E8%B5%9B%E5%9B%A0%E5%AE%89%E5%85%A8%E5%8E%9F%E5%9B%A0%E4%B8%B4%E6%97%B6%E5%8F%96%E6%B6%88/a-18856678">取消球赛</a>
-确有必要，但是他却没有给出中肯的理由。德迈齐埃只是请求公众给予信任。他说他不想引发不安情绪，但也不想阻碍调查。在这个节骨眼上，如果太多信息予以披露，还真有可能阻碍调查工作。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-18857391/18856752" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18856752_404,00.jpg" alt="PK von Innenminister de Maiziere zur Absage des Länderspiels Deutschland Niederlande" title="德梅齐埃在事后的新闻发布会上解释缘由"></a>
-<p>德梅齐埃在事后的新闻发布会上解释缘由</p>
-</div> <p>
-德迈齐埃还说，取消比赛具备充足的理由；当天傍晚出现的多条线索让人意识到取消比赛已经是不可避免的决定。对于我而言，德迈齐埃的言辞已经具备了说服力。但是现在依然有人指责，认为内政部长以及安全机关轻信了谣言，或是中了圈套，抑或是弄错了情报。确实，在周二的早些时候，根据民众提供的线索，警方在亚琛市郊突然拘捕了7名嫌疑人，一度让大家以为是追捕工作取得了重大胜利，结果10个小时后，发现这只是空欢喜一场，7名被捕者也
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%AD%A6%E6%96%B9%E9%80%AE%E6%8D%957%E5%90%8D%E5%AB%8C%E7%96%91%E4%BA%BA-%E5%BD%93%E5%A4%A9%E8%8E%B7%E9%87%8A/a-18856510">重新被释放</a>
-。</p>
-<p>
-事后诸葛亮谁都可以，但是有疑点时，还是谨慎为上。周二晚上取消比赛的决定，一定是考虑再三之后才作出的。对于内政部长德迈齐埃而言，这也必然不是一个轻松的决定；但他对数万人的安危担有职责，这可比一场比赛的象征意义更为重要。如果体育场内真的发生了爆炸事件，那后果不堪设想。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-18857391/18556151" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18556151_404,00.jpg" alt="Kommentarfoto Sabine Kinkartz Hauptstadtstudio NEU" title="德国之声记者Sabine Kinkartz"></a>
-<p>德国之声记者Sabine Kinkartz</p>
-</div> <p>
-<b>谨慎并不意味着退却</b></p>
-<p>
-这起事件，也有可圈可点的地方。汉诺威的警方确实很好地掌控了局势：他们镇定地引导观众退场回家，完全没有引起恐慌和混乱。一切都有条不紊地进行。看到这一点，让人很欣慰。在反恐斗争中，这决不会是最后一次警方出面的行动。在今后的很长一段时间内，我们都必须和这种风险共存，学会理智而谨慎地应对这种危险。这样的做法其实也能体现我们的强大，谨慎并不意味着我们必须当缩头乌龟。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
