@@ -63,7 +63,7 @@
 </h2>
 <p>俄罗斯与中国正式签署供应24架苏-35型多功能战机，成交额20亿美元。 这是近10年来中国向俄罗斯采购最大宗军火交易。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_japan_philippines_defence" target="bbc-mirror">日菲首脑就签定防卫装备转移协定达共识</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>法国当局说，据信策划了上周巴黎连环攻击的主谋阿巴伍德在周三警方在巴黎郊区发动的搜捕行动中被打死。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151119_coc_carer" target="bbc-mirror">大家谈中国：养老护理人员缺千万不必大惊小怪</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>在法国议员在巴黎恐怖袭击后就是否延长紧急状态辩论的时候，法国总理瓦尔斯警告说，法国可能面临来自恐怖组织的生化袭击。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151119_press_review" target="bbc-mirror">英媒：人质被杀   中国发誓要讨回公道</a>
 </h2>
