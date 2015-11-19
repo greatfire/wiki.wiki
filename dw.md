@@ -17,6 +17,49 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H8l3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德内政部长“半截子话” 遭网民吐槽</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）原定在汉诺威举行的德国与荷兰友谊赛周二（11月17日）在开赛前两个小时宣布取消。德国内政部长德迈齐埃（Thomas de Maizière）在就此举行的新闻发布会上表示有"具体的威胁"，但是没有解释具体原因，他的理由是："答案的一部分会让民众不安"。</p>
+<p>
+不少德国网民认为，这句"半截子话"反而让人更加不安。德迈齐埃这种回答问题的方式更是成为网民争相嘲讽的对象。 "#DoItLikeDeMaiziere"（英语：像德迈齐埃那样干）随即成为社交媒体推特（Twitter）上的热门话题。许多人想出各种问题，然后将"无可奉告，答案的一部分会让你不安"作为回答写在后面。</p>
+<p>
+"-我们的政府是否有行动能力？-无可奉告，答案的一部分会让你不安"</p>
+<p>
+"-亲爱的，你爱我吗？-无可奉告，答案的一部分会让你不安"</p>
+<p>
+"-我穿这件裙子显胖吗？-无可奉告，答案的一部分会让你不安"</p>
+<p>
+"-作为内政部长您每天都在做啥？-答案的一部分会让你不安"</p>
+<p>
+也有人上传了加入对话框的照片：</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
+<p lang="und" dir="ltr"><a href="https://twitter.com/hashtag/DoItLikeDeMaiziere?src=hash">#DoItLikeDeMaiziere</a> 
+<a href="https://twitter.com/hashtag/DeMaiziere?src=hash">#DeMaiziere</a>
+<a href="https://twitter.com/hashtag/gerned?src=hash">#gerned</a>
+<a href="https://twitter.com/hashtag/LetzterzudemThema?src=hash">#LetzterzudemThema</a> <a href="https://t.co/TOl0smgTfN">pic.twitter.com/TOl0smgTfN</a></p>— Micky Beisenherz (@MickyBeisenherz) <a href="https://twitter.com/MickyBeisenherz/status/666879820001882112">November 18, 2015</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+上图中的德迈齐埃问默克尔："你觉得我内政部长当得怎么样"，默克尔回答："答案的一部分会让你不安"</p>
+<p>
+还有网民发现:"金规玉律也适用于此：政治家不能说谎，但是他们不必说出所有他们知道的事。"</p>
+<p>
+虽然嘲讽占大多数，但也可以听到表示理解的声音。</p>
+<p>
+有人质问道："难道你们想让他公布具体的信息，让可疑分子提前受到警告吗？"</p>
+<p>
+《汉诺威汇报》总结说，德迈齐埃没有公布具体信息也许并没有错，但是他的表达方式实在是欠妥。</p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H8hx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国确认“伊斯兰国”杀害中国人质 习近平强烈谴责</a>
 </h2>
 <p>
@@ -643,38 +686,6 @@ rechts
 <span lang="ZH">在此前一小时，因在赛场外发现一件可疑物体，体育场周边区域被暂时封锁，但稍后警报解除。多家媒体报道称，可疑物体是一个无人认领的手提箱。赛场周围街道上行驶的车辆被严格检查，造成交通堵塞。</span></p>
 <p>
 <span lang="ZH">在巴黎恐怖袭击事件中，足球场也是袭击目标之一。因此汉诺威警方加强了赛前的安全措施，大量全副武装的警员在市内巡逻。德国总理默克尔和其他一些政界要人都准备到汉诺威观看比赛。宣布比赛取消的消息时，其中一些人已经来到体育场，他们也被警方撤离。</span></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H7RG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国警方逮捕7名嫌疑人 当天获释</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周二（11月17日）德国警方在西部城市亚琛附近的小城阿尔斯多夫（Alsdorf）展开行动，警方称此前得到有关嫌疑人员的线索，但没有透露更多细节。阿尔斯多夫位于德国、比利时和荷兰三国交界地带，人口有5万。</p>
-<p>
-<b>特别行动队出动</b></p>
-<p>
-据目击者称，手持冲锋枪的蒙面特警人员先是封锁了阿尔斯多夫的一条街道，据称，当天首先被逮捕的3名嫌疑人的住所就在这条街道。他们3人是在从当地劳动局离开时被拘捕的。</p>
-<p>
-据警方介绍，最先被逮捕的是一名男子和两名女性，均持有外国护照。据《明镜在线》报道，提供这3名嫌疑人线索的是当地一家超市的一位女售货员。她相信自己认出了在巴黎恐怖袭击后受到国际通缉的嫌疑人阿布德萨拉姆（Salah Abdeslam），但事后证明是个误会。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18856510/18855681" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18855681_404,00.jpg" alt="Deutschland Polizei Festnahme in Alsdorf bei Aachen" title="三名嫌疑人在劳动局门口被捕"></a>
-<p>三名嫌疑人在劳动局门口被捕</p>
-</div> 
-<p>
-阿布德萨拉姆的兄弟布拉西姆（Brahim Abdeslam）参与了上周五在巴黎的自杀袭击，在一家咖啡馆引爆了身上的炸弹。他本人也被怀疑参与了恐怖袭击，据比利时警方公布的新的通缉令，阿布德萨拉姆可能携带致命武器，极其危险。26岁的阿布德萨拉姆（Salah Abdeslam）居住地是布鲁塞尔，于两个月前曾到过德国和奥地利。</p>
-<p>
-<b>"与巴黎袭击案并无直接关联"</b></p>
-<p>
-警方先后逮捕了7名嫌疑人，其中包括两名女性，还搜查了有关人员的住所。至周二晚间，这7人已全部被释放。警方表示，经过确认，没有证据表明这些人与恐怖袭击有关。</p>
-<p>
-德国内政部长德迈齐埃（Thomas de Maizière）当天也在柏林表示，亚琛的逮捕行动，"根据目前掌握的信息，看来与巴黎发生的袭击并没有十分紧密的关联"。他强调，由于担心还有一名袭击者逃往法国的邻国，保持和加强边境监控是正确的举措。</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
