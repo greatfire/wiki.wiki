@@ -63,13 +63,13 @@
 </h2>
 <p>中国经济增速放缓至GDP增速的6.9%，折射在地方则是广东面临撤资的情况。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_china_guangdong_economy_investment" target="bbc-mirror">走进广东珠三角：经济转型下的撤资挑战</a>
 </h2>
 <p>中国经济增速放缓至GDP增速的6.9%，折射在地方则是广东面临撤资的情况。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_paris_attacks_us_carter" target="bbc-mirror">美防长卡特：美国“铁定决心”打败“伊斯兰国”</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>越南历史学家、河内国立大学教授于堂宁在接受BBC电话采访时难以掩饰自己的愤怒，形容这项计划是反科学、反国家的。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_attack_suspect_latest" target="bbc-mirror">法国：围捕行动后仍不知袭击案主谋下落</a>
 </h2>
