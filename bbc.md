@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/11/151119_china_superbug_gene" target="bbc-mirror">研究人员在牲畜身上发现“超级细菌”</a>
+</h2>
+<p>研究人员在中国的牲畜和人身上发现了能对抗最有效抗生素的超级细菌，包括有可能造成传染病的细菌。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_is_hostage_china_fanjinghui" target="bbc-mirror">新闻人物：谁是遭伊斯兰国杀害的中国人质？</a>
 </h2>
 <p>伊斯兰国组织宣布，他们已经杀死了一名中国人质和一名挪威人质。中国外交部也证实了这一消息。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151119_fooc_russians_are_coming" target="bbc-mirror">记者来鸿：俄国“红色大军”入侵挪威？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151118_taiwan_election_candidates" target="bbc-mirror">特稿：台总统选举三组正副参选人到位</a>
 </h2>
 <p>台湾总统选举的三组人马全部到位，继民进党的蔡英文后，国民党朱立伦及亲民党宋楚瑜也分别宣布了其副总统人选。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_is_china_hostage" target="bbc-mirror">伊斯兰国声称处决所劫持中国和挪威人质</a>
-</h2>
-<p>来自北京的自由职业者樊京辉现年50岁，据信是被伊斯兰国组织绑架，索要赎金，并最后杀害的第一个中国人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
