@@ -154,7 +154,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H90e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访:人质被杀 中国任何应对？</a>
 </h2>
@@ -419,7 +419,7 @@ rechts
 并没有对陷入兴奋剂丑闻的肯尼亚予以制裁，仅仅要求该国对其兴奋剂审核程序作出解释。除了俄罗斯之外，安道尔、以色列、阿根廷、玻利维亚和乌克兰等国家的反兴奋剂机构也因违规被取消世界反兴奋剂机构成员资格。比利时、下届奥运会东道主巴西、足球欧锦赛主办国法国、希腊、墨西哥和西班牙则被列入观察名单。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H8t2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">尼日利亚连环恐怖袭击 人肉炸弹年仅11岁</a>
 </h2>
@@ -584,7 +584,7 @@ rechts
 <em><b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></em></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H8oZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"伊斯兰国"钱从哪来？</a>
 </h2>
@@ -753,7 +753,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H8hz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎恐袭主谋已身亡？</a>
 </h2>
@@ -784,7 +784,7 @@ rechts
 周三，瑞典当局也对一名未公布身份者下达了逮捕令并且提高了安全警戒级别。丹麦和挪威也提高了安全级别。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H8hx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国确认“伊斯兰国”杀害人质 习近平强烈谴责</a>
 </h2>
@@ -819,7 +819,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7ZA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎近郊反恐行动 击毙2人捕获8人</a>
 </h2>
