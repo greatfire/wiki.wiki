@@ -119,7 +119,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H90e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访:人质被杀 中国任何应对？</a>
 </h2>
@@ -223,7 +223,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H90P?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐袭阴影笼罩 各国如何应对威胁？</a>
 </h2>
