@@ -44,7 +44,7 @@
 </h2>
 <p>伊斯兰国武装分子在巴黎制造血案，129人死亡。小股恐怖分子不断从叙利亚向欧洲大陆渗透，扬言要屠杀“不信神”的人。D’après Doisneau. （杜瓦诺的视角。）相关文章:纽约时报中文网 国际纵览</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151119/cc19hostages/" target="nyt-mirror">习近平谴责ISIS杀害中国人质</a>
 </h2>
