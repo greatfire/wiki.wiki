@@ -108,7 +108,7 @@
 </h2>
 <p>向反暴政英雄谢文飞、王墨致敬！[赞]✊[话筒][围观]<br><img src="http://ww1.sinaimg.cn/large/006f9AIGgw1ey67nk7l7vj30hb0ezq4b.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3910873237745166" target="freeweibo-mirror">SPAM #你是我一生的依偎#我勒个去，简直壕无人性！@iv…</a>
 </h2>
