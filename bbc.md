@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_paris_attack_us_band" target="bbc-mirror">巴黎袭击案：事件中受袭美国乐团首次发表声明</a>
+</h2>
+<p>上周五在巴黎的音乐会会场成为连环袭击攻击目标之一的美国乐团“死亡金属之鹰”返回美国后，在周三首度发表声明。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_communist_party_discipline_explanation" target="bbc-mirror">中共开始阐释“最严党纪” 交通违法可遭党内处分</a>
 </h2>
 <p>一些交通违法行为已被纳入犯罪。这意味着党员交通违法可能招致撤销党内职务、留党察看或者开除党籍处分。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>中国外交部星期四（11月19日）发表声明，强烈谴责“伊斯兰国”绑架并杀害中国公民樊京辉，并誓言“一定要将犯罪分子绳之以法”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_xiamen_deputy_mayor_investigation" target="bbc-mirror">厦门市副市长李栋梁被调查 媒体曾称“武林高手”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151118_google_hangout" target="bbc-mirror">直播讨论：习近平外交与中国崛起的挑战</a>
 </h2>
 <p>习近平的外交战略的核心和想要实现的目标是什么？中国如何适应自己的大国角色？世界又如何适应加入大国俱乐部的中国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151118_china_xinjiang_police_kill" target="bbc-mirror">中国军警据报在新疆打死17人</a>
-</h2>
-<p>在美国的自由亚洲电台报道，中国军警在新疆打死了17人，其中包括妇女和儿童。据称这些人同袭击煤矿有关，警方说那些持刀攻击者是分离主义者。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
