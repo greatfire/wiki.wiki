@@ -32,13 +32,13 @@
 </h2>
 <p>伊斯兰国在其最新一期网络杂志中宣称，已经杀死了一名中国人质和一名挪威人质。两个月前ISIS曾提出要求用赎金交换人质。伊斯兰国(Islamic State)在其最新一期网络杂志中宣称，已经杀死了一名中国人质和一名挪威人质。两个月前ISIS曾提出要求用赎金交换人质。这两名人质被确认为50岁的中国公民樊京辉和48岁的挪威公民奥勒·约翰·格里姆斯高-奥夫斯塔(Ole Johan Grimsgaard-Ofstad)。杂志的文章描述了对两人的处决，称他们“被异教徒国家和组织抛弃”。意指人质所在国拒绝支付赎金。就目前所知，樊京辉是伊斯兰国绑架的第一位中国公民。相关文章:伊斯兰国绑架中国公民索要赎金伊拉克称...</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151119/cc19bits-drone/" target="nyt-mirror">无人机有了“航空管制”（英文）</a>
 </h2>
 <p>中国无人机制造公司发布了有“地理围栏”功能的新系统，可以禁止无人机飞过限定的区域。这为人工智能领域的隐私及安全问题提供新办法。（中文网欢迎读者试译本文。）摘要：中国无人机制造公司大疆发布了有“地理围栏”功能的新系统，可以禁止无人机飞过限定的区域。这为人工智能领域的隐私及安全问题提供新的解决办法。Maybe drone makers can ease some of the pressure on themselves by building limits on their own machines.DJI, a Chinese company that makes more small-sca...</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151119/c19iht-edchappatte/" target="nyt-mirror">浪漫之都沦为杀人场（漫画）</a>
 </h2>
