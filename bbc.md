@@ -69,7 +69,7 @@
 </h2>
 <p>调查资料显示，我国县级专业医院护理人员工薪在4000元左右，养老机构护工工薪约2000元左右，如此巨大的工薪落差，让很多人不愿意当养老护理工。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_france_biochemical_warning" target="bbc-mirror">法国总理警告法国可能面临生化恐怖袭击</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>巴黎气候大会召开在即，中国周四公布《中国应对气候变化的政策与行动2015年度报告》。中国气候变化事务特别代表解振华表示，希望各国兑现作出的承诺。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_china_japan_spy" target="bbc-mirror">中国军媒：一名&quot;外国间谍&quot;在吉林被捕</a>
 </h2>
