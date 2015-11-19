@@ -17,6 +17,38 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H9C8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日、菲就防务设备转移达共识</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）日本首相安倍晋三与菲律宾总统阿基诺在马尼拉举行双边会谈后，双方表示希望将在近期开始设备转移。安倍还表示，日本会"考虑"阿基诺提出的通过"大型巡逻舰"武装菲律宾海岸警卫队的要求。</p>
+<p>
+"我们希望尽早签署该（防务设备转移）协定"，阿基诺在会谈后的联合新闻发布会上说。</p>
+<p>
+阿基诺今年6月访问日本时首次谈到了防务设备转移的问题。周四在APEC峰会尾声的会谈是他与安倍的第7次会面。</p>
+<p>
+作为本次APEC峰会东道主的阿基诺没有具体提及与北京的海事争端。但是安倍说："我们都对于在南中国海上大面积填海、建哨岗等单方面改变现状的行为而深感忧虑。"</p>
+<p>
+这位日本首相还表示，"与此同时，我们基于保护开放、自由、和平海洋的法律条例，肯定了国际社会中伙伴合作的重要性"。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18863260/18861349" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18861349_401,00.jpg" alt="Philippinen APEC Gipfel Familienfoto" title="APEC峰会合影"></a>
+<p>APEC峰会合影</p>
+</div> <p>
+日本和菲律宾分别在东中国海和南中国海与中国存在主权争端。</p>
+<p>
+菲律宾近来对于中国在南海争议岛礁填海造岛的行为发出警报，促使其多年来的盟友美国在人工岛屿周边巡航。</p>
+<p>
+本周早些时候，美国总统奥巴马宣布向华盛顿在东南亚的盟友们提供超过2.5亿美元的海事援助，其中也包括给菲律宾提供一艘战舰。</p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H99z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：强势中国遭遇美国战舰外交</a>
 </h2>
 <p>
@@ -154,7 +186,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H90e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访:人质被杀 中国任何应对？</a>
 </h2>
@@ -419,7 +451,7 @@ rechts
 并没有对陷入兴奋剂丑闻的肯尼亚予以制裁，仅仅要求该国对其兴奋剂审核程序作出解释。除了俄罗斯之外，安道尔、以色列、阿根廷、玻利维亚和乌克兰等国家的反兴奋剂机构也因违规被取消世界反兴奋剂机构成员资格。比利时、下届奥运会东道主巴西、足球欧锦赛主办国法国、希腊、墨西哥和西班牙则被列入观察名单。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H8t2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">尼日利亚连环恐怖袭击 人肉炸弹年仅11岁</a>
 </h2>
@@ -584,7 +616,7 @@ rechts
 <em><b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></em></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H8oZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"伊斯兰国"钱从哪来？</a>
 </h2>
@@ -930,19 +962,6 @@ rechts
 <p>
 亚太经合组织（APEC）的21个成员国，其经济规模总和占全球经济的近60%。成员国中既有美国、中国这样的大国，也有澳大利亚等中等规模国家以及亚洲和南美洲的发展中国家。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H8TK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"伊斯兰国"称已处决中国和挪威人质</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"伊斯兰国"在其周三发行的英文刊物中宣称，杀死了一名中国和一名挪威人质，并刊出疑似显示两名男子尸体的多幅照片。有文字说明称他们已被"执行处决"。此前，伊斯兰国曾声称有两名人质"代价而沽"。</p>
-<p>
-该组织在两个月前称劫持了两名人质，分别为48岁的挪威人Ole Johan Grimsgaard-Ofstad和50岁的中国人方京辉(音译)。</p>
-<p>
-"伊斯兰国"周二还声称该组织原计划在西奈半岛袭击一架西方国家飞机，后来在俄罗斯开始在叙利亚实施空袭后，改变策略，将目标瞄准俄罗斯航班。IS称其成员携带炸弹登上了从埃及飞往俄罗斯的客机。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
