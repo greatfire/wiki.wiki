@@ -21,7 +21,7 @@
 </h2>
 <p>在法国议员在巴黎恐怖袭击后就是否延长紧急状态辩论的时候，法国总理瓦尔斯警告说，法国可能面临来自恐怖组织的生化袭击。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151119_press_review" target="bbc-mirror">英媒：人质被杀   中国发誓要讨回公道</a>
 </h2>
