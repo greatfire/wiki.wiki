@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_climate_change_paris_china_xie" target="bbc-mirror">解振华：期待巴黎气候大会达成共识</a>
+</h2>
+<p>巴黎气候大会召开在即，中国周四公布《中国应对气候变化的政策与行动2015年度报告》。中国气候变化事务特别代表解振华表示，希望各国兑现作出的承诺。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_china_japan_spy" target="bbc-mirror">中国军媒：一名&quot;外国间谍&quot;在吉林被捕</a>
 </h2>
 <p>《中国国防报》报道，今年10月底，一名男性“外国间谍”在吉林省长白县因为涉嫌刺探军事情报被捕，但报道没有披露被捕者的国籍。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151118_pic_gal_kazan" target="bbc-mirror">图辑：俄罗斯鞑靼斯坦共和国首府喀山</a>
 </h2>
 <p>请跟随BBC中文网记者子川的镜头了解喀山这座古老的城市。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151118_syria_cameron_air_strike" target="bbc-mirror">卡梅伦考虑参与空袭叙利亚伊斯兰国目标</a>
-</h2>
-<p>英国首相卡梅伦表示，英国参与空袭在叙利亚的伊斯兰国，不需要得到联合国授权。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
