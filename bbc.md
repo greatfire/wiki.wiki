@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_paris_attacks_suspect" target="bbc-mirror">法国当局确认巴黎攻击主嫌已被打死</a>
+</h2>
+<p>法国当局说，据信策划了上周巴黎连环攻击的主谋阿巴伍德在周三警方在巴黎郊区发动的搜捕行动中被打死。</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151119_coc_carer" target="bbc-mirror">大家谈中国：养老护理人员缺千万不必大惊小怪</a>
 </h2>
 <p>调查资料显示，我国县级专业医院护理人员工薪在4000元左右，养老机构护工工薪约2000元左右，如此巨大的工薪落差，让很多人不愿意当养老护理工。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_france_biochemical_warning" target="bbc-mirror">法国总理警告法国可能面临生化恐怖袭击</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>巴黎气候大会召开在即，中国周四公布《中国应对气候变化的政策与行动2015年度报告》。中国气候变化事务特别代表解振华表示，希望各国兑现作出的承诺。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_china_japan_spy" target="bbc-mirror">中国军媒：一名&quot;外国间谍&quot;在吉林被捕</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_france_carrier_syria" target="bbc-mirror">法国航母前往地中海参与打击伊斯兰国</a>
 </h2>
 <p>法国“戴高乐”号航母周三驶离土伦军港，前往地中海东部海域，将尽快参与打击极端组织“伊斯兰国”的行动，预计20日抵达目的地。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_vietnam_history_education" target="bbc-mirror">越南计划取消中小学单科历史课引起不满</a>
-</h2>
-<p>越南历史学家、河内国立大学教授于堂宁在接受BBC电话采访时难以掩饰自己的愤怒，形容这项计划是反科学、反国家的。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
