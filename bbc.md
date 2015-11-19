@@ -27,7 +27,7 @@
 </h2>
 <p>媒体曾报道，李栋梁少年时候就开始习武，堪称“武林高手”。亦文亦武的李栋梁把自己的人生历练和武术紧紧相融，收获多多。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_china_guangdong_economy_investment" target="bbc-mirror">珠三角转型观察：资本撤离的挑战</a>
 </h2>
