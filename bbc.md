@@ -27,7 +27,7 @@
 </h2>
 <p>在法国当局继续追捕巴黎连环袭击凶徒之际，我们看看这年多以来死于IS武装下有什么人。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_assad_syria_political_deadline" target="bbc-mirror">阿萨德：恐怖分子还在就不能政治过渡</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>在法国议员在巴黎恐怖袭击后就是否延长紧急状态辩论的时候，法国总理瓦尔斯警告说，法国可能面临来自恐怖组织的生化袭击。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151119_press_review" target="bbc-mirror">英媒：人质被杀   中国发誓要讨回公道</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>研究人员在中国的牲畜和人身上发现了能对抗最有效抗生素的超级细菌，包括有可能造成传染病的细菌。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_is_hostage_china_fanjinghui" target="bbc-mirror">新闻人物：谁是遭伊斯兰国杀害的中国人质？</a>
 </h2>
