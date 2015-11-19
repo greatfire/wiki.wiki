@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_syria_refugees_us_vote" target="bbc-mirror">美国会众议院通过限制叙利亚移民新法案</a>
+</h2>
+<p>尽管美国白宫对这项法案持反对立场，仍然有数十名民主党议员加入共和党人的行列，促使法案以289对137票获得通过。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_china_paris_attack_military" target="bbc-mirror">观点：巴黎袭击与中国对合作反恐的新认知</a>
 </h2>
 <p>中国政府对巴黎袭击以及人质被杀事件不断表态，显示出中国在国际反恐合作方面表现出较以往更积极的政策迹象，此中不无中国新国际战略的信息。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151119_fooc_russians_are_coming" target="bbc-mirror">记者来鸿：俄国“红色大军”入侵挪威？</a>
 </h2>
 <p>这些“怪物”曾被当地人戏称为“斯大林的最后一支大军”，大举攻入挪威水域，后来居然成了摇钱树！这是怎么一回事？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_taiwan_philippines_fisheries_agreement" target="bbc-mirror">台湾证实两周前与菲律宾签订渔业协定协议</a>
-</h2>
-<p>台湾农委会证实协商两年多的《台菲渔业事务执法合作协定》已于两周多前签订，暂搁置“邻接区”争议，达成三大共识。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
