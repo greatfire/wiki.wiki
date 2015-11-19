@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_assad_syria_political_deadline" target="bbc-mirror">阿萨德：恐怖分子还在就不能政治过渡</a>
+</h2>
+<p>叙利亚总统阿萨德说，在叙利亚还被“恐怖分子”占领的时候，不能开始结束叙利亚血腥内战的政治进程。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_paris_attacks_suspect" target="bbc-mirror">法国当局确认巴黎攻击主嫌已被打死</a>
 </h2>
 <p>法国当局说，据信策划了上周巴黎连环攻击的主谋阿巴伍德在周三警方在巴黎郊区发动的搜捕行动中被打死。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>台湾农委会证实协商两年多的《台菲渔业事务执法合作协定》已于两周多前签订，暂搁置“邻接区”争议，达成三大共识。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_climate_change_paris_china_xie" target="bbc-mirror">解振华：期待巴黎气候大会达成共识</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151118_uk_syria_vote" target="bbc-mirror">英政府相信议会将批准空袭叙利亚IS目标</a>
 </h2>
 <p>英国首相府说，究竟何时举行有关把英军在伊拉克的行动扩大到叙利亚的议会投票，目前还没有确定的时间表，可能在圣诞节前举行。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_france_carrier_syria" target="bbc-mirror">法国航母前往地中海参与打击伊斯兰国</a>
-</h2>
-<p>法国“戴高乐”号航母周三驶离土伦军港，前往地中海东部海域，将尽快参与打击极端组织“伊斯兰国”的行动，预计20日抵达目的地。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
