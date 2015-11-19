@@ -91,7 +91,7 @@ rechts
 <em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">[摘编自其他媒体的内容，不代表德国之声的立场或观点]</em></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H8dh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平APEC演讲：对中国经济有信心</a>
 </h2>
@@ -128,7 +128,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H8TK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"伊斯兰国"称已处决中国和挪威人质</a>
 </h2>
@@ -564,7 +564,7 @@ rechts
 在与奥朗德举行商谈后，美国务卿克里表示，鉴于IS发起的恐怖袭击，美国将加大打击圣战分子的力度。克里表态称："在黎巴嫩、埃及、安卡拉、土耳其和现在巴黎的这一切发生后，每个人都会理解我们为什么要加大打击其核心部分的力度，也就是他们策划这一切的地方。"</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H7Ty?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德荷足球友谊赛因安全原因临时取消</a>
 </h2>
