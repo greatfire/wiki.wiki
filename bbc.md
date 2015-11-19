@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_communist_party_discipline_explanation" target="bbc-mirror">中共开始阐释“最严党纪” 交通违法可遭党内处分</a>
+</h2>
+<p>一些交通违法行为已被纳入犯罪。这意味着党员交通违法可能招致撤销党内职务、留党察看或者开除党籍处分。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_is_hostages_china_reax" target="bbc-mirror">中国外交部证实樊京辉被“伊斯兰国”绑架并杀害</a>
 </h2>
 <p>中国外交部星期四（11月19日）发表声明，强烈谴责“伊斯兰国”绑架并杀害中国公民樊京辉，并誓言“一定要将犯罪分子绳之以法”。</p>
@@ -51,13 +57,13 @@
 </h2>
 <p>法国“戴高乐”号航母周三驶离土伦军港，前往地中海东部海域，将尽快参与打击极端组织“伊斯兰国”的行动，预计20日抵达目的地。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_vietnam_history_education" target="bbc-mirror">越南计划取消中小学单科历史课引起不满</a>
 </h2>
 <p>越南历史学家、河内国立大学教授于堂宁在接受BBC电话采访时难以掩饰自己的愤怒，形容这项计划是反科学、反国家的。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_attack_suspect_latest" target="bbc-mirror">法国：围捕行动后仍不知袭击案主谋下落</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151118_china_xinjiang_police_kill" target="bbc-mirror">中国军警据报在新疆打死17人</a>
 </h2>
 <p>在美国的自由亚洲电台报道，中国军警在新疆打死了17人，其中包括妇女和儿童。据称这些人同袭击煤矿有关，警方说那些持刀攻击者是分离主义者。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_russia_bomb_syria" target="bbc-mirror">俄用远程轰炸机和海基导弹打击伊斯兰国</a>
-</h2>
-<p>在莫斯科证实是炸弹爆炸导致俄罗斯客机在西奈半岛坠毁后，俄罗斯也用远程轰炸机和从海上发射的导弹袭击了在叙利亚的伊斯兰国的目标。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
