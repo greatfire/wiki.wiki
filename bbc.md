@@ -21,19 +21,19 @@
 </h2>
 <p>今年的100名妇女中有多位华人，包括中国大陆的女权人士李婷婷，以及香港的年轻企业家何佩嵘和辛婥琳。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_un_is_hostages_reactions" target="bbc-mirror">安理会谴责伊斯兰国杀害挪威和中国人质</a>
 </h2>
 <p>联合国安理会谴责极端组织“伊斯兰国”以“令人发指的懦夫方式”杀害中国人质樊京辉及挪威人质奥夫斯塔，并要求将罪犯绳之以法。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_australia_china_port" target="bbc-mirror">澳洲总理为向中国公司租赁达尔文港辩护</a>
 </h2>
 <p>澳大利亚总理特恩布尔说，澳大利亚没有失去对这个港口的控制，可以在必要的情况下，出于国防目的，控制这样的基础设施。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_russia_china_su35_fighters" target="bbc-mirror">中国向俄购买24架苏35战机涉资20亿美元</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>日本首相安倍晋三在马尼拉与总统阿基诺举行会谈，双方就签订防卫装备及技术转移协定达成了基本协议。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151119_100w_vid_michelle_sun" target="bbc-mirror">巾帼百名系列：香港年青女商家辛婥琳</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>台湾农委会证实协商两年多的《台菲渔业事务执法合作协定》已于两周多前签订，暂搁置“邻接区”争议，达成三大共识。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_climate_change_paris_china_xie" target="bbc-mirror">解振华：期待巴黎气候大会达成共识</a>
 </h2>
