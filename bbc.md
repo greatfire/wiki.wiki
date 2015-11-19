@@ -81,13 +81,13 @@
 </h2>
 <p>法国“戴高乐”号航母周三驶离土伦军港，前往地中海东部海域，将尽快参与打击极端组织“伊斯兰国”的行动，预计20日抵达目的地。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_vietnam_history_education" target="bbc-mirror">越南计划取消中小学单科历史课引起不满</a>
 </h2>
 <p>越南历史学家、河内国立大学教授于堂宁在接受BBC电话采访时难以掩饰自己的愤怒，形容这项计划是反科学、反国家的。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_attack_suspect_latest" target="bbc-mirror">法国：围捕行动后仍不知袭击案主谋下落</a>
 </h2>
