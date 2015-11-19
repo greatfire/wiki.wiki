@@ -87,7 +87,7 @@
 </h2>
 <p>法国“戴高乐”号航母周三驶离土伦军港，前往地中海东部海域，将尽快参与打击极端组织“伊斯兰国”的行动，预计20日抵达目的地。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_vietnam_history_education" target="bbc-mirror">越南计划取消中小学单科历史课引起不满</a>
 </h2>
