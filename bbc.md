@@ -69,7 +69,7 @@
 </h2>
 <p>叙利亚总统阿萨德说，在叙利亚还被“恐怖分子”占领的时候，不能开始结束叙利亚血腥内战的政治进程。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_paris_attacks_suspect" target="bbc-mirror">法国当局确认巴黎攻击主嫌已被打死</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>英国《卫报》报道说，中国国家主席习近平对樊京辉遇害感到愤怒，中国发誓要讨回公道。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/11/151119_china_superbug_gene" target="bbc-mirror">研究人员在牲畜身上发现“超级细菌”</a>
 </h2>
