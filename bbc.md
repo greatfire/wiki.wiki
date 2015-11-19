@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_france_biochemical_warning" target="bbc-mirror">法国总理警告法国可能面临生化恐怖袭击</a>
+</h2>
+<p>在法国议员在巴黎恐怖袭击后就是否延长紧急状态辩论的时候，法国总理瓦尔斯警告说，法国可能面临来自恐怖组织的生化袭击。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151119_press_review" target="bbc-mirror">英媒：人质被杀   中国发誓要讨回公道</a>
 </h2>
 <p>英国《卫报》报道说，中国国家主席习近平对樊京辉遇害感到愤怒，中国发誓要讨回公道。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>台湾农委会证实协商两年多的《台菲渔业事务执法合作协定》已于两周多前签订，暂搁置“邻接区”争议，达成三大共识。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_climate_change_paris_china_xie" target="bbc-mirror">解振华：期待巴黎气候大会达成共识</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>美国国防部长卡特（Ash Carter）周三（11月18日）在乔治华盛顿大学演讲时表示，巴黎连环袭击让美国“铁定决心”打败“伊斯兰国”极端组织。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151118_uk_syria_vote" target="bbc-mirror">英政府相信议会将批准空袭叙利亚IS目标</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_attack_suspect_latest" target="bbc-mirror">法国：围捕行动后仍不知袭击案主谋下落</a>
 </h2>
 <p>巴黎检察官表示，警方对首都圣丹尼区一座公寓楼开展围捕行动后，目前仍然不知道周五巴黎袭击案主谋的下落。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_paris_attack_suspect_latest" target="bbc-mirror">法国：围捕行动后仍不知枪击案主谋下落</a>
-</h2>
-<p>巴黎检察官表示，警方对首都圣丹尼区一座公寓楼开展围捕行动后，目前仍然不知道周五巴黎暴力攻击案主谋的下落。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
