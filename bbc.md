@@ -21,7 +21,7 @@
 </h2>
 <p>中国外交部星期四（11月19日）发表声明，强烈谴责“伊斯兰国”绑架并杀害中国公民樊京辉，并誓言“一定要将犯罪分子绳之以法”。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_xiamen_deputy_mayor_investigation" target="bbc-mirror">厦门市副市长李栋梁被调查 媒体曾称“武林高手”</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>法国警方在圣丹尼追捕巴黎袭击案在逃嫌疑人，双方激烈交火。当地华裔居民许贤斌对BBC中文网讲述交火过程。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151118_vid_saint_denis" target="bbc-mirror">视频：巴黎北郊围捕现场街道冷清</a>
 </h2>
