@@ -21,7 +21,7 @@
 </h2>
 <p>美国国防部长卡特（Ash Carter）周三（11月18日）在乔治华盛顿大学演讲时表示，巴黎连环袭击让美国“铁定决心”打败“伊斯兰国”极端组织。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151118_uk_syria_vote" target="bbc-mirror">英政府相信议会将批准空袭叙利亚IS目标</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>法国警方在圣丹尼追捕巴黎袭击案在逃嫌疑人，双方激烈交火。当地华裔居民许贤斌对BBC中文网讲述交火过程。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151118_vid_saint_denis" target="bbc-mirror">视频：巴黎北郊围捕现场街道冷清</a>
 </h2>
