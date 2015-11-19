@@ -28,17 +28,23 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151119/cc19hostages/" target="nyt-mirror">ISIS宣称处决中国及挪威人质</a>
+</h2>
+<p>伊斯兰国在其最新一期网络杂志中宣称，已经杀死了一名中国人质和一名挪威人质。两个月前ISIS曾提出要求用赎金交换人质。伊斯兰国(Islamic State)在其最新一期网络杂志中宣称，已经杀死了一名中国人质和一名挪威人质。两个月前ISIS曾提出要求用赎金交换人质。这两名人质被确认为50岁的中国公民樊京辉和48岁的挪威公民奥勒·约翰·格里姆斯高-奥夫斯塔(Ole Johan Grimsgaard-Ofstad)。杂志的文章描述了对两人的处决，称他们“被异教徒国家和组织抛弃”。意指人质所在国拒绝支付赎金。就目前所知，樊京辉是伊斯兰国绑架的第一位中国公民。相关文章:伊斯兰国绑架中国公民索要赎金伊拉克称...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151119/cc19bits-drone/" target="nyt-mirror">无人机有了“航空管制”（英文）</a>
 </h2>
 <p>中国无人机制造公司发布了有“地理围栏”功能的新系统，可以禁止无人机飞过限定的区域。这为人工智能领域的隐私及安全问题提供新办法。（中文网欢迎读者试译本文。）摘要：中国无人机制造公司大疆发布了有“地理围栏”功能的新系统，可以禁止无人机飞过限定的区域。这为人工智能领域的隐私及安全问题提供新的解决办法。Maybe drone makers can ease some of the pressure on themselves by building limits on their own machines.DJI, a Chinese company that makes more small-sca...</p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151119/c19iht-edchappatte/" target="nyt-mirror">浪漫之都沦为杀人场（漫画）</a>
 </h2>
 <p>伊斯兰国武装分子在巴黎制造血案，129人死亡。小股恐怖分子不断从叙利亚向欧洲大陆渗透，扬言要屠杀“不信神”的人。D’après Doisneau. （杜瓦诺的视角。）相关文章:纽约时报中文网 国际纵览</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151119/cc19hostages/" target="nyt-mirror">习近平谴责ISIS杀害中国人质</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151117/c17france/" target="nyt-mirror">法国反穆斯林情绪渐涨，族群对立加剧</a>
 </h2>
 <p>袭击过后，愤怒和不安令法国转向右倾。穆斯林和非穆斯林族群间的信任开始走向瓦解，甚至产生敌意。恐惧、猜忌无处不在，针对穆斯林的死亡威胁涌现在社交媒体上。巴黎──11月的情况与1月不同。这个想法透过许多法国政治人物的言论和新闻媒体的报道传达出来，而且多数民众似乎也能够理解。与讽刺报纸《查理周报》(Charlie Hebdo)遭遇袭击，各处共17人死亡后的反应不同，在周五导致129人死亡的袭击事件之后，大众并没有发起与穆斯林站在同一边的活动。没有集会游行，几乎也没有人呼吁，不要将信仰伊斯兰教的人与鼓吹圣战的人混为一谈。取而代之的是明显的恐惧，甚至愤怒。法国总统弗朗索瓦‧奥朗德(François Ho...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151117/c17lebanon/" target="nyt-mirror">巴黎袭击背后，被遗忘的贝鲁特</a>
-</h2>
-<p>巴黎获得了所有的同情，43名在黎巴嫩贝首都的袭击中遇难的平民却被世界遗忘了。西方对贝鲁特的悲剧不以为意，也许是因为他们认为杀戮在此已是常态，但事实并非如此。黎巴嫩贝鲁特——当发生第一次炸弹袭击时，14岁的阿里·阿瓦德(Ali Awad)正在切菜；阿德尔·托尔木斯(Adel Tormous)正坐在不远处的一个咖啡摊上，不久以后他就会在与第二个爆炸袭击者扭打时死去；注册护士霍德尔·阿莱·德恩(Khodr Alaa Deen)，正在前往贝鲁特美国大学(American University at Beirut)教学医院上夜班的途中。他们三个人都在贝鲁特周四发生的两次自杀式袭击中失去了生命。他们与另外...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
