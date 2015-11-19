@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_xiamen_deputy_mayor_investigation" target="bbc-mirror">厦门市副市长李栋梁被调查 媒体曾称“武林高手”</a>
+</h2>
+<p>媒体曾报道，李栋梁少年时候就开始习武，堪称“武林高手”。亦文亦武的李栋梁把自己的人生历练和武术紧紧相融，收获多多。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_china_guangdong_economy_investment" target="bbc-mirror">珠三角转型观察：资本撤离的挑战</a>
 </h2>
 <p>中国经济增速放缓至GDP增速的6.9%，折射在地方则是广东面临撤资的情况。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>法国警方在圣丹尼追捕巴黎袭击案在逃嫌疑人，双方激烈交火。当地华裔居民许贤斌对BBC中文网讲述交火过程。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151118_vid_saint_denis" target="bbc-mirror">视频：巴黎北郊围捕现场街道冷清</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151118_profile_abaaoud" target="bbc-mirror">新闻人物：巴黎袭击案怀疑主谋-阿巴伍德</a>
 </h2>
 <p>法国警方怀疑今年27岁、在比利时布鲁塞尔长大的阿巴伍德（Abdelhamid Abaaoud）是策划巴黎袭击案的主谋。BBC中文网为您介绍这位新闻人物。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151118_taiwan_election_chu_wang" target="bbc-mirror">朱立伦宣布前劳委会主委王如玄为竞选搭档</a>
-</h2>
-<p>国民党总统参选人朱立伦宣布律师出身的前劳委会主委王如玄为竞选搭档。 王如玄曾获大陆的中国人民大学法学博士学位。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
