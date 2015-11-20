@@ -87,7 +87,7 @@
 </h2>
 <p>在法国当局继续追捕巴黎连环袭击凶徒之际，我们看看这年多以来死于IS武装下有什么人。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_assad_syria_political_deadline" target="bbc-mirror">阿萨德：恐怖分子还在就不能政治过渡</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>法国当局说，据信策划了上周巴黎连环攻击的主谋阿巴伍德在周三警方在巴黎郊区发动的搜捕行动中被打死。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151119_coc_carer" target="bbc-mirror">大家谈中国：养老护理人员缺千万不必大惊小怪</a>
 </h2>
