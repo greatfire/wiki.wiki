@@ -63,7 +63,7 @@
 “鉴于近期巴马科治安状况不断恶化，中国驻马里使馆提醒在马中资机构和华侨华人加强安全防范，减少不必要外出，避免前往上述场所及人员聚集区，确保人身安全。 如遇紧急情况，请及时报警并与使馆联系寻求帮助。”　</p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9qm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">火烧眉毛 欧盟内政部长决定加强边检</a>
 </h2>
@@ -799,7 +799,7 @@ rechts
 ，事后警方还专门向他们赔礼道歉。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9Lf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马里丽笙酒店遭袭事件：170名人质中80多人获释</a>
 </h2>
