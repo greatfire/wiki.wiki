@@ -21,7 +21,7 @@
 </h2>
 <p>东亚峰会将于本周末在马来西亚吉隆坡召开，中国与东南亚多个邻国就南海岛礁主权产生的争端预料将成为峰会挥之不去的话题。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_paris_attacks_france_eu" target="bbc-mirror">巴黎袭击案：法国呼吁欧洲在威胁面前“觉醒”</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>俄罗斯与中国正式签署供应24架苏-35型多功能战机，成交额20亿美元。 这是近10年来中国向俄罗斯采购最大宗军火交易。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_japan_philippines_defence" target="bbc-mirror">日菲首脑就签定防卫装备转移协定达共识</a>
 </h2>
