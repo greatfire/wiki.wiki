@@ -57,7 +57,7 @@
 </h2>
 <p>中共总书记习近平星期五（11月20日）出席在北京举行的纪念中共前领导人胡耀邦100周年诞辰座谈会并发表了讲话。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151120_russia_china_tatarstan_investment" target="bbc-mirror">走进俄国：锐意吸引中国投资的鞑靼斯坦</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>日本内阁官房长官菅义伟周五（11月20日）表示，日本首相安倍晋三与美国总统奥巴马在马尼拉就南海问题的会谈“极有意义”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151120_robots_guangdong" target="bbc-mirror">走进广东珠三角：“机器换人”浪潮到车间</a>
 </h2>
