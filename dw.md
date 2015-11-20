@@ -94,7 +94,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9MR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"伪装的生活"！巴黎自杀女嫌犯何许人也？</a>
 </h2>
@@ -158,7 +158,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9Lm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿尔及利亚难民的神秘字条</a>
 </h2>
@@ -300,7 +300,7 @@ BBC援引该集团的声明报道称："根据我们的消息，两名枪手挟�
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9Fz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国向联合国安理会提交反恐决议草案</a>
 </h2>
