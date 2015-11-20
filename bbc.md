@@ -47,6 +47,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里当局表示“不放过任何人质劫持者”</a>
+</h2>
+<p>马里内政部长特拉奥雷在酒店外召开的新闻发布会上说，他们已经封锁了饭店的所有出口，将不会放过任何一个人质劫持者。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里酒店发生劫持其中有数名中国人质</a>
 </h2>
 <p>马里首都巴马科市中心的丽笙酒店星期五（11月20日）早发生枪战，并发生人质劫持事件，其中有多名中国旅客被困。</p>
@@ -111,7 +117,7 @@
 </h2>
 <p>东亚峰会将于本周末在马来西亚吉隆坡召开，中国与东南亚多个邻国就南海岛礁主权产生的争端预料将成为峰会挥之不去的话题。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_paris_attacks_france_eu" target="bbc-mirror">巴黎袭击案：法国呼吁欧洲在威胁面前“觉醒”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_syria_refugees_us_vote" target="bbc-mirror">美国会众议院通过限制叙利亚移民新法案</a>
 </h2>
 <p>尽管美国白宫对这项法案持反对立场，仍然有数十名民主党议员加入共和党人的行列，促使法案以289对137票获得通过。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_china_paris_attack_military" target="bbc-mirror">观点：巴黎袭击与中国对合作反恐的新认知</a>
-</h2>
-<p>中国政府对巴黎袭击以及人质被杀事件不断表态，显示出中国在国际反恐合作方面表现出较以往更积极的政策迹象，此中不无中国新国际战略的信息。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
