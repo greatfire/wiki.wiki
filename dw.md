@@ -108,7 +108,7 @@ rechts
 <b><i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></b></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9XC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“IS”利用家用游戏机策划恐袭？</a>
 </h2>
@@ -294,7 +294,7 @@ BBC援引该集团的声明报道称："根据我们的消息，两名枪手挟�
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9MK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东盟峰会将宣布经济共同体启动</a>
 </h2>
@@ -373,7 +373,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9MR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"伪装的生活"！巴黎自杀女嫌犯何许人也？</a>
 </h2>
@@ -437,7 +437,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9Lm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿尔及利亚难民的神秘字条</a>
 </h2>
@@ -650,7 +650,7 @@ BBC援引该集团的声明报道称："根据我们的消息，两名枪手挟�
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9Fz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国向联合国安理会提交反恐决议草案</a>
 </h2>
