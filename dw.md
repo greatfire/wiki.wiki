@@ -17,6 +17,55 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H9Ty?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉诺威火车上的炸弹疑似物：虚惊一场</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）巴黎造成近130人死亡的恐怖袭击案发生后，德国也陷入紧张。虽然从政府到公民都在发誓般地表示"我们不怕"，不向恐怖主义低头，但一场旨在表达这种感情、表达与巴黎紧紧团结在一起的宣誓性球赛（德国队与荷兰队的友谊赛）还是在最后一刻取消了，到目前为止，导致取消这一公众活动的恐怖主义线索究竟是什么，警方没有交代。有人私下里说，神经过分紧张了。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%86%85%E6%94%BF%E9%83%A8%E9%95%BF%E5%8D%8A%E6%88%AA%E5%AD%90%E8%AF%9D-%E9%81%AD%E7%BD%91%E6%B0%91%E5%90%90%E6%A7%BD/a-18861581" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德内政部长“半截子话” 遭网民吐槽</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德荷友谊赛取消后，德国内政部长说了句本想避免引起恐慌的话，反而让不少人感觉不安。内政部长这种回答问题的方式更是遭到网民的各种嘲讽。 (19.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%A8%81%E8%83%81-%E5%BE%B7%E5%9B%BD%E4%BA%BA%E8%BF%98%E8%83%BD%E5%8E%BB%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E5%90%97/a-18857403" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">恐怖袭击威胁 德国人还能去圣诞市场吗？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德荷友谊赛在开赛前一个半小时取消，德国内政部长称原因是恐袭迹象增加，但他不能透露详情。对这样的信息政策，德国民众不无微词。同时，今年还能否心情轻松地去逛圣诞市场呢？ (18.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%8D%B7%E8%B6%B3%E7%90%83%E5%8F%8B%E8%B0%8A%E8%B5%9B%E5%9B%A0%E5%AE%89%E5%85%A8%E5%8E%9F%E5%9B%A0%E4%B8%B4%E6%97%B6%E5%8F%96%E6%B6%88/a-18856678" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德荷足球友谊赛因安全原因临时取消</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>巴黎恐怖袭击发生4天后，出于安全考虑，定于本周二晚间举行的德国与荷兰国家足球队的友谊比赛在开赛前一个半小时被临时取消。 (17.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+取消球赛几个小时之后，恰恰也是在原定球赛举办地汉诺威，警觉的公民在火车停靠该市站台后，发现车厢里放了一件无人认领的包裹，于是报警，并向警察描述"作案人听到呼叫后仍逃之夭夭"。爆破专家对可疑包裹作了透视检查，发现里面有电子元件。在对 "整体形势进行了分析之后"很快决定，该列火车停止行驶并对其仔细搜查，此外还关闭了几条铁轨。联邦警察根据案情迅速拍板，全国通缉这名"嫌疑凶犯"并同时告知媒体，发现的包裹是伪装的很巧妙的炸弹疑似物。</p>
+<p>
+然而周五早上，各报登出快讯：搞错了！那个被怀疑成炸药包的东西是一名工程师忘在火车上的物品，小箱子里有电线，还有电子元件。联邦警察署发言人说，已找到了物件的主人，他将东西忘记在车厢里了，因为下车时匆忙，要去赶另一趟车。警方说，这名来自鲁尔区的工程师的讲述是"可信的"。</p>
+<p>
+并不是警方的通缉令发挥了作用将工程师"捉拿归案"。这名工程师根本不知道，他遗忘的小箱子拉响了寻找恐怖分子的警告。他发觉丢了东西之后，于次日跑到鲁尔区一个失物招领处挂失。以后的事情就没那么戏剧性了，工程师自然需要反复发誓说"决无恶意 "，而警察自然做了一番接一番的调查，最后确信"此人没有说谎"。</p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H9MK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东盟峰会将宣布经济共同体启动</a>
 </h2>
 <p>
@@ -216,6 +265,39 @@ rechts
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1H9Lf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马里丽笙酒店遭袭事件：170名人质中80多人获释</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）马里内政部官员周五（11月20日）对德新社表示，被挟持的170名人质中目前已经有超过80人获救。马里ORTM电台同样对此进行了报道。</p>
+<p>
+周五的袭击发生在西非国家马里首都巴马科（Bamako）的丽笙酒店（Radisson Blu）。消息人士和酒店经营者称，袭击者在酒店内劫持了170人。</p>
+<p>
+据路透社援引一名安保人员称，马里特警在中欧时间午间采取了突击行动，冲入了酒店。路透社此前报道称，枪手释放了一些人质，其中包括可以背诵《古兰经》的人。</p>
+<p>
+目前，袭击者身份不明。消息人士称，约10名持枪者闯入酒店开枪，并大喊"真主伟大"。该名人士还称，至少有两名保安受伤。<br><br><strong>“中国游客被困”</strong></p>
+<p>
+据新华社报道称，一名中国游客通过微信对该社表示，他和其他多名中国游客被困酒店内。新华社稍后称，至少7名中国旅客被困。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18863851/18863929" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18863929_404,00.jpg" alt="Mali Geiselnahme Hotel in Bamako" title="发生人质劫持事件的马里巴马科丽笙酒店"></a>
+<p>发生人质劫持事件的马里巴马科丽笙酒店</p>
+</div> <p>
+遭袭击的酒店位于巴马科市区西部，附近有许多政府部门的办公地。丽笙酒店是卡尔森瑞德酒店集团(Carlson Rezidor Hotel Group)旗下的品牌。卡尔森瑞德集团表示，他们获悉有两名枪手袭击了酒店。</p>
+<p>
+BBC援引该集团的声明报道称："根据我们的消息，两名枪手挟持了140名客人和30名员工。"</p>
+<p>
+截至目前，马里国家安全部的一名发言人向法新社表示，该国安全力量已进入酒店，解救了一些人质。安全部还称，至少有3名人质在“圣战分子”袭击酒店时被杀。</p>
+<p>
+中国驻马里共和国大使馆当日发布信息称，目前警方已封锁（酒店）周围地带。“鉴于近期巴马科治安状况不断恶化，中国驻马里使馆提醒在马中资机构和华侨华人加强安全防范，减少不必要外出，避免前往上述场所及人员聚集区，确保人身安全。 如遇紧急情况，请及时报警并与使馆联系寻求帮助。使馆领事保护电话：00223-78110040，00223-20213597。”　</p>
+</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H9Lf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马里豪华酒店遭袭 “有多名中国游客被困”</a>
 </h2>
 <p>
@@ -270,7 +352,7 @@ BBC援引该集团的声明报道称："根据我们的消息，两名枪手挟�
 本周五（11月20日），美国要求大众汽车公司就如何解决尾气作假问题发表声明的最后期限已到。加州环保局负责人尼科尔斯警告说，如果大众不能遵守所达成的协议，很有可能就必须禁止所有受到影响的车辆上路行驶。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9JO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">贝肯鲍尔打破沉默  斥德足协掌门人“啥水平”</a>
 </h2>
@@ -356,7 +438,7 @@ BBC援引该集团的声明报道称："根据我们的消息，两名枪手挟�
 奥巴马总统希望在2016年秋天之前接纳大约1万名叙利亚难民。而根据众议院目前通过的决议，只有在联邦情报局、国土安全部以及联邦情报总监都确认不会威胁美国安全的情况下，方才能够接纳难民。众议院议长莱恩 (Paul Ryan) 表示，美国政府目前还无法证实难民不会危害国家安全。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9Fn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新疆警方击毙28名境外操控的"暴恐"成员</a>
 </h2>
@@ -942,80 +1024,6 @@ rechts
 周二晚11点，警方确实在汉诺威火车站发现爆炸装置并对其进行了引爆。</p>
 <p>
 周三，瑞典当局也对一名未公布身份者下达了逮捕令并且提高了安全警戒级别。丹麦和挪威也提高了安全级别。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H8hz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎官方消息：恐袭主谋被证实身亡</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）《华盛顿邮报》最初援引两名欧洲高级情报人员消息称巴黎袭击案主要嫌疑犯阿巴伍德（Abdelhamid Abaaoud）已身亡，但没有透露更多细节。巴黎检察院周四下午证实了该消息。检察官莫林（François Molins）前一天表示，巴黎郊区圣丹尼斯（Saint-Denis)反恐行动逮捕的人中没有比利时籍的阿巴伍德，也没有在逃的涉嫌袭击者阿布德斯拉姆（Salah Abdeslam）。但他同时强调，这次反恐行动中被打死的嫌疑人还没有验证出身份。</p>
-<p>
-先前，警方从窃听到的电话中得到了阿巴伍德逗留在圣丹尼斯一处公寓里的线索。这位28岁的比利时人曾在叙利亚为"伊斯兰国"作战，之前生活在布鲁塞尔穆斯林移民聚居区莫伦比克（Molenbeek）。</p>
-<p>
-<b>重大突破</b></p>
-<p>
-警方在圣丹尼斯的突击行动持续了7小时，共向该建筑物射出了约5000发子弹。之前，附近的居民被紧急疏散。该行动也可能让恐怖分子新的袭击计划落了空。检察官莫林表示，从他们的武装、组织以及顽抗到底的决心来看，这些人可能将发动新的袭击。突袭行动中，一名女子在公寓内引爆自杀式炸弹身亡。另一名男子被子弹和弹片击中。这名男子后被证实为阿巴乌德。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18861391/18857534" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18857534_404,00.jpg" alt="Frankreich Schießerei bei Polizeiaktion in Saint-Denis Paris" title="法国警方在巴黎郊区圣丹尼斯展开行动"></a>
-<p>法国警方在巴黎郊区圣丹尼斯展开行动</p>
-</div> <p>
-<b>汉诺威曾是恐怖份子袭击目标</b></p>
-<p>
-据德国《图片报》本周四报道，周二（11月17日）18:33分,德国内政部接到了有关恐怖份子将在举办德荷友谊赛的汉诺威球场发动袭击的情报。该情报基于一家外国情报机构掌握的线索：恐怖份子计划用救护车将炸弹偷运到球场，恐怖份子头目将混入观众中进入球场并拍摄袭击画面。此外，袭击者还计划午夜时在汉诺威火车站制造袭击。</p>
-<p>
-周二晚11点，警方确实在汉诺威火车站发现爆炸装置并对其进行了引爆。</p>
-<p>
-周三，瑞典当局也对一名未公布身份者下达了逮捕令并且提高了安全警戒级别。丹麦和挪威也提高了安全级别。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H8oq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：欧盟必须进行反思</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）欧洲情报机构进一步加强合作，打击网络上的极端伊斯兰主义宣传，阻止前往"伊斯兰国"培训营地的极端青年出境，加强对欧盟涉外边境的控制以及对欧盟内部所谓危险分子的监督。这些是不是听起来很耳熟？<br><br>
-这是最近
-<a href="http://dw.com/zh/%E6%81%90%E8%A2%AD%E8%BF%87%E5%90%8E-%E8%BF%98%E8%83%BD%E5%8E%BB%E5%B7%B4%E9%BB%8E%E6%97%85%E6%B8%B8%E5%90%97/a-18860966">巴黎发生恐怖袭击</a>
-之后，欧盟内政部长会议召开之前，现在人们再次提出的要求和讨论的议题。</p>
-<p>
-<br>
-然而这绝不是新的建议。一月份巴黎发生袭击事件之后，人们就提出了完全相同的建议，不久后比利时发生未遂袭击之后，欧盟内政部长对这些同样的措施进行了讨论。在2013和2014年，也就是《查理周刊》事件发生前，这些旨在遏制恐怖袭击危险的应对措施就一再引发激烈争论。成立欧盟情报机构或者加强对互联网通信和旅行数据的监控也是人们讨论和争议的话题。<br><br>
-现在，整个过程再次开始重复。所有漂亮的决定显然很少得到落实，至少落实的程度不足以阻止最新发生的血腥袭击。法国总理瓦尔斯（Manuel Valls）现在承诺将增加警方和调查机构的人力，制定计划打击法国激进伊斯兰犯罪团伙。他们很清楚，一月份巴黎发生第一次恐怖袭击事件之后，他们就做出了同样的承诺。但是到现在具体做了些什么？显然承诺落实太少。<br><br><b>如何保护本国公民</b><br><br></p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-18861816/18472405" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18472405_404,00.jpg" alt="Riegert Bernd Kommentarbild App" title="本台记者Bernd Riegert"></a>
-<p>本台记者Bernd Riegert</p>
-</div>
-<p>现在的新话题是战争，一场必须进行的打击叙利亚或者伊拉克"伊斯兰国"恐怖首脑的战争。但是这场必要的战争是有助于
-<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E8%BF%91%E9%83%8A%E5%8F%8D%E6%81%90%E8%A1%8C%E5%8A%A8-%E5%87%BB%E6%AF%992%E4%BA%BA%E6%8D%95%E8%8E%B78%E4%BA%BA/a-18857000">结束我们欧洲这里的恐怖行动</a>
-，还是会进一步火上浇油呢？<br><br>
-因为肇事者就在我们中间。这是我们自己的孩子，是持有比利时、法国和其它欧洲国家护照的人。</p>
-<p>
-<br>
-据估计目前有3000到5000名来自欧洲的极端分子在叙利亚加入"伊斯兰国"的战斗行列，其中10%的人重返欧洲，是准备实施恐怖行动的"危险分子"。 仅德国情报机构的最新统计，这类"危险分子"就有420人。对他们不可能进行万无一失的严密监控，最近比利时发生的不幸例子就足以证明。</p>
-<p>
-<br>
-来自布鲁塞尔莫伦贝克的罪犯中至少有一人之前就已经被列入欧洲的通缉犯名单。他此前可以到处旅行，在偶然受到检查时曾被认出，但是什么事情也没有发生。另一名幕后嫌犯穿梭于比利时和叙利亚，并且在互联网上嘲笑边境管理机构的愚蠢。<br><br><b>滥用旅行自由</b></p>
-<p>
-在这方面欧盟内政部长必须尽快采取行动。无论是在欧盟外部边界还是在多年来早已对广大安分守己的欧盟公民取消了过境检查的申根地区，欧盟的人员监督都存在严重不足。</p>
-<p>
-而
-<a href="http://dw.com/zh/%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%A8%81%E8%83%81-%E5%BE%B7%E5%9B%BD%E4%BA%BA%E8%BF%98%E8%83%BD%E5%8E%BB%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E5%90%97/a-18857403">危险分子</a>
-则充分利用这一自由。申根条例因此面临考验。欧盟一贯强调，签署申根协定是欧盟取得的最大成就之一，这听起来不错。遗憾的是，事实上欧盟国家对这一成果的管理力不从心。</p>
-<p>
-如果我们想挖出我们中间的肇事者，就需要制定更严格的规定。不仅欧洲以外的人，而且欧盟公民，也必须系统地受到监督。恐怖分子早已在欧洲开展跨界活动。只有调查机构和警方仍然处于小国割据状态。这种状况不能再继续下去。</p>
-<p>
-<em><b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
