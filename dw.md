@@ -78,7 +78,7 @@
 按照媒体报道，实际上，阿布拉森以往的生活习惯与穆斯林的生活习惯有很大区别，直到最近，巴黎东北部塞纳-圣但尼省（Seine-Saint-Denis）还对阿布拉森因涉嫌贩毒展开调查。</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9m3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：北京对樊京辉被杀作何反应？</a>
 </h2>
@@ -116,7 +116,7 @@
 <em>[摘编自其他媒体的内容，不代表德国之声的立场或观点]</em></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9aK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆选战遭袭女市长正式就任</a>
 </h2>
@@ -256,7 +256,7 @@ rechts
 <strong>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9Lf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马里丽笙酒店袭击事件：人质获释</a>
 </h2>
