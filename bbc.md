@@ -21,7 +21,7 @@
 </h2>
 <p>马里政府的一名部长说，一度在丽笙酒店劫持170名人质的枪手手中已经没有人质。</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151120_video_100w_london_chinese_entrepreneurs" target="bbc-mirror">巾帼百名系列：伦敦华裔女性谈海外创业</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>BBC中文网记者子川日前实地走访了位于伏尔加河流域的俄罗斯鞑靼斯坦自治共和国，当地近年来正在努力争取中国企业进驻。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151120_britain_focus_sugar" target="bbc-mirror">漫话英伦：一代英国人面对的“甜蜜杀手”</a>
 </h2>
