@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_paris_attacks_france_eu" target="bbc-mirror">巴黎袭击案：法国呼吁欧洲在威胁面前“觉醒”</a>
+</h2>
+<p>法国内政部长卡泽纳夫表示，在巴黎连环袭击案导致129人死亡后，欧洲国家必须在恐怖威胁面前“觉醒”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_uk_french_ship_rescue" target="bbc-mirror">法邮轮南大西洋失火 英军救起数百人</a>
+</h2>
+<p>法国邮轮“北冕”号驶至南大西洋英国的福克兰群岛附近海域时失火，官员与船公司表示，英国军方协助救起347名乘客与船员。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_syria_refugees_us_vote" target="bbc-mirror">美国会众议院通过限制叙利亚移民新法案</a>
 </h2>
 <p>尽管美国白宫对这项法案持反对立场，仍然有数十名民主党议员加入共和党人的行列，促使法案以289对137票获得通过。</p>
@@ -39,25 +51,25 @@
 </h2>
 <p>今年的100名妇女中有多位华人，包括中国大陆的女权人士李婷婷，以及香港的年轻企业家何佩嵘和辛婥琳。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_un_is_hostages_reactions" target="bbc-mirror">安理会谴责伊斯兰国杀害挪威和中国人质</a>
 </h2>
 <p>联合国安理会谴责极端组织“伊斯兰国”以“令人发指的懦夫方式”杀害中国人质樊京辉及挪威人质奥夫斯塔，并要求将罪犯绳之以法。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_un_is_hostages_reactions" target="bbc-mirror">安理会谴责伊斯兰国杀害中国和挪威人质</a>
 </h2>
 <p>联合国安理会谴责极端组织“伊斯兰国”以“令人发指的懦夫方式”杀害中国人质樊京辉及挪威人质奥夫斯塔，并要求将罪犯绳之以法。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_australia_china_port" target="bbc-mirror">澳洲总理为向中国公司租赁达尔文港辩护</a>
 </h2>
 <p>澳大利亚总理特恩布尔说，澳大利亚没有失去对这个港口的控制，可以在必要的情况下，出于国防目的，控制这样的基础设施。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_russia_china_su35_fighters" target="bbc-mirror">中国向俄购买24架苏35战机涉资20亿美元</a>
 </h2>
@@ -69,7 +81,7 @@
 </h2>
 <p>日本首相安倍晋三在马尼拉与总统阿基诺举行会谈，双方就签订防卫装备及技术转移协定达成了基本协议。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151119_100w_vid_michelle_sun" target="bbc-mirror">巾帼百名系列：香港年青女商家辛婥琳</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/11/151119_china_superbug_gene" target="bbc-mirror">研究人员在牲畜身上发现“超级细菌”</a>
 </h2>
 <p>研究人员在中国的牲畜和人身上发现了能对抗最有效抗生素的超级细菌，包括有可能造成传染病的细菌。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_is_hostage_china_fanjinghui" target="bbc-mirror">新闻人物：谁是遭伊斯兰国杀害的中国人质？</a>
-</h2>
-<p>伊斯兰国组织宣布，他们已经杀死了一名中国人质和一名挪威人质。中国外交部也证实了这一消息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151119_fooc_russians_are_coming" target="bbc-mirror">记者来鸿：俄国“红色大军”入侵挪威？</a>
-</h2>
-<p>这些“怪物”曾被当地人戏称为“斯大林的最后一支大军”，大举攻入挪威水域，后来居然成了摇钱树！这是怎么一回事？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
