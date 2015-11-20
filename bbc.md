@@ -87,7 +87,7 @@
 </h2>
 <p>中共总书记习近平星期五（11月20日）出席在北京举行的纪念中共前领导人胡耀邦100周年诞辰座谈会并发表了讲话。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151120_russia_china_tatarstan_investment" target="bbc-mirror">走进俄国：锐意吸引中国投资的鞑靼斯坦</a>
 </h2>
