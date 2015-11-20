@@ -17,6 +17,53 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H9XC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“IS”利用家用游戏机策划恐袭？</a>
+</h2>
+<p>
+<p>
+<b>德国之声：现在看来，"伊斯兰国"很早就开始策划对巴黎的恐袭了。他们为何能够躲过法国及其他国家的监控网呢？</b></p>
+<p>
+杰米•巴特利特（Jamie Bartlett）：这个问题目前还很难回答，不久我们肯定可以了解到更多情况。一般来说，ISIS以及其他大部分恐怖组织都擅长于使用加密通信系统的最新技术，譬如说使用匿名浏览器上网并相互联系，从而大大增加了情报部门对其跟踪的难度。过去数月，有些情报部门就一再表示，鉴于斯诺登披露的文件，一部分互联网变“暗”了。</p>
+<p>
+像"伊斯兰国"这样的恐怖分子就使用加密的通信软件，互相联系。有些应用软件使用所谓的端到端加密技术，意味着只有发件人和收件人才能读到信件内容，而该信件在网上传送途中，其内容看上去是杂乱无章的。尽管情报部门对网上通信采取了广泛的监控措施，但还是很难破解这样的加密通信。</p>
+<p>
+<strong>比利时今年就在反恐调查框架下，逮捕了几个嫌疑人，这些人使用WhatsApp进行了沟通。巴黎恐袭前三天，比利时内政大臣让•雅姆邦就曾表示，恐怖分子若使用很流行的视频家用游戏机PlayStation 4进行沟通，就很难予以监控，因为很难对其进行解密。为什么很难破解PlayStation 4传送的信息呢？</strong></p>
+<p>
+巴特利特：就PlayStation本身我根本说不上什么。不过我们过去几年发现的是，许多企业原则上都增强了用户通信的安全性，使用了有效性大为提高的加密技术，有时甚至使用了自己也无法解密的加密技术。企业这样做，是为了满足消费者的希求。消费者希望自己与他人的通信能得到非常安全的保护。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-18864566/18853965" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18853965_404,00.jpg" alt="Jamie Bartlett Director Centre for the Analysis of Social Media " title="“社交媒体分析中心”的杰米•巴特利特（Jamie Bartlett）"></a>
+<p>“社交媒体分析中心”的杰米•巴特利特（Jamie Bartlett）</p>
+</div>
+<p>我在这儿所指的并非恐怖分子或其他什么坏人，而是指你和我，指使用通信门户网站的所有个人。人们一方面不愿受到国家的监控，另一方面也担心自己的数据落入他人手中或被黑客有目的地盗取。恰因如此，大部分企业才改进了其通信安全性，也就是说，出于完全正当的理由。</p>
+<p>
+现在的问题是，像"伊斯兰国"这样的组织也在时刻关注这方面的发展，并在不断试探哪种通信途径更为安全。一旦发现更安全的，就立刻予以采纳。他们这样做并不为奇，完全可以预料。</p>
+<p>
+<b>德国之声：可以推测，袭击巴黎的恐怖分子在策划这次行动时是通过PlayStation 4互相沟通的吗？</b></p>
+<p>
+巴特利特：很有可能，但也可能他们使用了像"Telegram"这样的加密通信软件。他们具体是怎么做的，我知道得当然并不确切。或许他们使用了匿名浏览器，隐藏了自己在互联网上留下的痕迹。我可以想象，他们为此使用了类似PlayStation这样的东西。</p>
+<p>
+但这并不说明，应用软件提供商负有什么同谋罪责。很多这样的服务软件，如洋葱浏览器（TOR-Browser），是特为记者、维权人士以及其他一些人开发的，以帮助他们开展其公益事业。</p>
+<p>
+<b>德国之声：一方面是恐怖分子，另一方面是维权人士--有没有什么办法解决这个在使用层面上的矛盾呢？</b></p>
+<p>
+巴特利特：有些问题是无法轻易解决的。不过我想，情报部门必须改变他们的工作方式。在过去十几年中，情报部门在开发大规模监控互联网的监控系统方面，实力发展得很强。斯诺登披露的部分文件就与此有关。</p>
+<p>
+不过现在，因为越来越多的人使用加密通信服务，使用匿名浏览器，情报部门的这种监控方式越来越不凑效了。因此，情报部门必须将其时间和资源，更多地投到渗透一个组织，发展线人方面。你可以说这是老掉牙的方式，但你必须有针对性地盯住某些目标组织，而不是像过去十几年那样依靠广泛监控。</p>
+<p>
+然后就是假若警方和情报部门能够意识到加密技术的好处的话，将是很好的一件事，因为很多网上犯罪活动原本是可以避免的，如果人们对保护自己的网上通信安全更有意识，从而自己也使用加密技术的话。这将会带来几十亿的节省效益，而这笔钱就可以用到我所建议的新型情报工作上了。</p>
+<p>
+<strong>杰米•巴特利特（Jamie Bartlett）是“社交媒体分析中心（Centre for the Analysis of Social Media）”的负责人，著有《The Dark Net》（《暗网》）一书，介绍网上的地下活动。</strong></p>
+<p>
+<strong>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong></p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H9Lf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马里丽笙酒店遭袭：170名人质中80余人获释</a>
 </h2>
 <p>
@@ -975,67 +1022,6 @@ rechts
 然而，
 <a href="http://dw.com/zh/wada%E8%81%94%E6%89%8B%E4%B8%AD%E5%9B%BD%E6%89%93%E5%87%BB%E7%A6%81%E8%8D%AF/a-18731432">世界反兴奋剂机构</a>
 并没有对陷入兴奋剂丑闻的肯尼亚予以制裁，仅仅要求该国对其兴奋剂审核程序作出解释。除了俄罗斯之外，安道尔、以色列、阿根廷、玻利维亚和乌克兰等国家的反兴奋剂机构也因违规被取消世界反兴奋剂机构成员资格。比利时、下届奥运会东道主巴西、足球欧锦赛主办国法国、希腊、墨西哥和西班牙则被列入观察名单。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H8t2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">尼日利亚连环恐怖袭击 人肉炸弹年仅11岁</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 本周二发生在尼日利亚北部的袭击就已经导致32人死亡、30多人受伤。袭击者在约拉市(Yola)一停车场引爆了炸弹。该地过去已经发生过多起由极端伊斯兰组织"博科圣地"发起的袭击事件。</p>
-<p>
-而在周三，尼日利亚北部大城市卡诺又发生两起炸弹爆炸事件。警方透露，两名年龄分别为11岁以及18岁的少女发动了此次自杀式袭击。警方发言人马基亚(Musa Magaji Majia)说："其中一人进入了一座商场，另一人则留在门外，然后她们引爆了炸弹背心。"这次爆炸共造成了袭击者之外的15人身亡。目击者更是声称丧生人数高达25人。有消息称，两名少女是从一辆中巴车上下车后发起袭击的；爆炸发生后，警方封锁了通往卡诺市的道路，希望能够截住这辆中巴车。马基亚说，除了2名少女，中巴车上还载有其他4名女性乘客。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18862076/18861254" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18861254_401,00.jpg" alt="Selbstmordattentate auf dem Marktplatz in der nigerianischen Stadt Kano" title="卡诺市发生炸弹袭击的商场"></a>
-<p>卡诺市发生炸弹袭击的商场</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%9A%E7%A7%91%E5%9C%A3%E5%9C%B0%E5%9C%A8%E5%B0%BC%E6%97%A5%E5%88%A9%E4%BA%9A%E6%9D%80%E5%AE%B3%E8%BF%91150%E4%BA%BA/a-18558769" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">博科圣地在尼日利亚杀害近150人</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>过去两天，尼日利亚东北部村庄和清真寺多次受到极端伊斯兰分子袭击，近150人死亡。 (02.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%9B%98%E6%A0%B9%E9%94%99%E8%8A%82%E7%9A%84%E5%8D%9A%E7%A7%91%E5%9C%A3%E5%9C%B0/a-18304709" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">盘根错节的博科圣地</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>博科圣地已经向极端恐怖组织“伊斯兰国”效忠。此外，还有线索显示，博科圣地与非洲的其他恐怖组织也有合作关系。 (09.03.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%9A%E7%A7%91%E5%9C%A3%E5%9C%B0%E6%94%BB%E5%87%BB%E5%B0%BC%E6%97%A5%E5%88%A9%E4%BA%9A%E7%99%BE%E4%B8%87%E4%BA%BA%E5%8F%A3%E5%9F%8E%E5%B8%82/a-18228899" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“博科圣地”攻击尼日利亚百万人口城市</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>极端伊斯兰武装“博科圣地”再次向尼日利亚东北部城市迈杜古里发动攻击。当地居民陷入恐慌。 (01.02.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-卡诺也是"博科圣地"的重灾区。伊斯兰极端势力有意选择人群密集的地方发动自杀式袭击，从而制造尽可能大的伤亡数字。"博科圣地"经常选择女性甚至少女作为"人肉炸弹"。有猜测称，这些女性可能不知道自己身上背负着炸药。</p>
-<p>
-尼日利亚总统布哈里(Muhammadu Buhari)表示，这几起袭击极其"野蛮而怯懦"。布哈里强调，政府决心将尼日利亚的"博科圣地"彻底消灭，军事行动将"很快取得胜利"。</p>
-<p>
-尼日利亚北部居住着众多穆斯林民众。极端伊斯兰势力因而希望在当地建立一个实行伊斯兰教法的国家。2009年以来，多起袭击以及恐怖组织与政府军的战斗已经造成了至少1.7万人丧生。</p>
-<p>
-今年3月，"博科圣地"已经宣布效忠"伊斯兰国"。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>

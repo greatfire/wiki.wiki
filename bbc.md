@@ -63,7 +63,7 @@
 </h2>
 <p>BBC中文网记者子川日前实地走访了位于伏尔加河流域的俄罗斯鞑靼斯坦自治共和国，当地近年来正在努力争取中国企业进驻。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151120_britain_focus_sugar" target="bbc-mirror">漫话英伦：一代英国人面对的“甜蜜杀手”</a>
 </h2>
