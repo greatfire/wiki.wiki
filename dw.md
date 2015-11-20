@@ -17,6 +17,205 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H9MK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东盟峰会将宣布经济共同体启动</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）东盟的10个经济发展参差不齐、文化传统又迥异的国家将成为一个共同体。该组织峰会将在周末宣布这一酝酿已久的项目。但即便东盟共同体出现之后，各成员国也将继续保持经济和金融领域的独立性。它不会建立像欧洲央行那样的机构，也不会有"东盟议会"或者"东盟法院"，更不会出现统一的"东盟货币"。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8Eb52%E8%BD%B0%E7%82%B8%E6%9C%BA%E9%A3%9E%E8%B6%8A%E5%8D%97%E6%B5%B7-%E5%A5%A5%E5%B7%B4%E9%A9%AC%E8%AE%BF%E4%BA%9A%E8%81%9A%E7%84%A6%E9%A2%86%E5%9C%9F%E4%BA%89%E7%AB%AF/a-18847027" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美B52轰炸机飞越南海 奥巴马访亚聚焦领土争端</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国总统奥巴马访亚前夕，两架美军B52型轰炸机飞越了中国声称拥有主权的南中国海领空。美方表示，该国军机没有理会中国方面的警告。美国坚持有在南中国海国际领空巡航的权利。 (13.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%9C%E7%9B%9F%E9%98%B2%E9%95%BF%E4%BC%9A%E8%AE%AE%E8%B0%88%E5%B4%A9-%E8%81%94%E5%90%88%E5%A3%B0%E6%98%8E%E6%B5%81%E4%BA%A7/a-18825399" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">东盟防长会议"谈崩" 联合声明流产</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周三，东盟防长扩大会议在没有发表联合声明的情况下在吉隆坡落下帷幕，路透社引述马来西亚国防部长希沙姆丁·侯赛因表示，因无法达成共识，这次会议不会发表联合声明。 (04.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E9%98%B2%E9%95%BF%E9%87%8D%E7%94%B3%E7%BE%8E%E5%86%9B%E5%B0%86%E7%BB%A7%E7%BB%AD%E5%9C%A8%E5%8D%97%E4%B8%AD%E5%9B%BD%E6%B5%B7%E8%A1%8C%E5%8A%A8/a-18824732" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美防长重申美军将继续在南中国海行动</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>正在吉隆坡出席东盟防长扩大会议的美国国防部长卡特周二会晤中国防长常万全时强调，美国海军将继续在南中国海执行任务，显示美国无意改变迄今在相关问题上采取的立场。 (03.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+宣布东盟共同体成立后，也不会立刻出现巨大的变化，这是因为过去5年间很多措施都分期分批地得到了贯彻，这一点尤其表现在内部贸易往来很大程度上实现了低关税政策。然而，农业市场以及钢铁以及汽车等市场的改革仍有很大空间。</p>
+<p>
+今年早些时候，亚洲发展银行在一份报告中指出，东盟经济共同体在2015年12月31日前还不能有效运行。该组织面临的挑战包括，成员国经济改革缺乏动力，基础建设条件差，劳工技能低。怎样促进盟内贸易以及投资、消除关税壁垒以及加快工业化进程，都是东盟面临的难题。东盟10国之间的贸易额只占成员国贸易总额的24%，而欧盟的比例却是60%。</p>
+<p>
+东盟峰会在周六和周日举行两天，谈论的内容还包括如何同人口走私作斗争以及气候保护和妇女权益问题。</p>
+<p>
+东盟成员国包括文莱、柬埔寨、老挝、印尼、缅甸、马来西亚、菲律宾、新加坡、泰国以及越南。该组织于1967年成立，目前的成员国共有超过6亿的人口。2011年，该组织的经济总量为2万亿美元。国际货币基金预计，这个数字在2020年时将达到4万亿美元。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18863892/18749491" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18749491_404,00.jpg" alt="Chinatown in Kuala Lumpur, Indonesien" title="吉隆坡街景"></a>
+<p>吉隆坡街景</p>
+</div> <p>
+东盟峰会每年举行一次，主席采取轮流制。它的决议建立在"共识"基础上，即每个成员国的立场都要加以考虑。而这种"避免冲突"的原则也遭到人们的批评，认为这恰恰暴露了该组织的弱点。</p>
+<p>
+<b>东盟峰会也讨论南海争端</b></p>
+<p>
+作为对峰会的最后准备，东盟各国外长已先行一步于周五赶往吉隆坡。德新社报道，南中国海主权争议海域也将成为会议的主题。马来西亚外长阿尼法·阿曼（Anifah Aman）对媒体表示，东盟10国领导人将主要讨论经济议题，敲定今年年底前启动东盟统一市场计划以及开始同周边国家的贸易伙伴关系。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18863892/18857174" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18857174_404,00.jpg" alt="Philippinen Apec Gipfel in Manila" title="奥巴马在菲律宾"></a>
+<p>奥巴马在菲律宾</p>
+</div> <p>
+东盟峰会期间，许多非东盟国家领导人也前往吉隆坡，举行各类双边会议。中国国家总理李克强周五已动身前往马来西亚，参加同东盟的所谓10加1会谈，此外还有一系列双边会晤。韩国总统朴槿惠和日本首相安倍晋三将同中国总理李克强一道，与东盟举行10加3会议。</p>
+<p>
+此外，澳大利亚、新西兰、俄罗斯、印度以及美国也在马来西亚首都参加系列会议。联合国秘书长潘基文也应邀到场。</p>
+<p>
+美国总统奥巴马于周五抵达吉隆坡。据信他会在会谈时谈及南中国海事宜并向北京就填海造地工程施加压力。</p>
+<p>
+巴黎恐怖袭击后，东盟峰会也无法避开展开反恐合作的议题。马来西亚副总理哈米迪（ Zahid Hamidi ）担心恐怖分子会效仿巴黎血案，在东南亚国家进行类似的恐怖活动。峰会期间，出入马来西亚的所有地点的安全检查都提到很高程度，会议地点、下榻酒店以及其他重要战略地带共有１万名警力和士兵把守。美国、中国以及俄罗斯的国家领导人更是可以带上自己的武装保卫团队。</p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1H9MR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"伪装的生活"！巴黎自杀女嫌犯何许人也？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国明镜在线（Spiegel Online）的报道中将哈斯娜·阿布拉森（Hasna Ait Boulahcen）描述为一个寻欢作乐、嗜酒如命的"豪放女"。两年前，哈斯娜·阿布拉森甚至还掌管一家建筑公司。现在她成为欧洲第一个女性人肉炸弹。</p>
+<p>
+报道称，在法国警方11月18日对巴黎近郊圣丹尼展开的反恐行动中，反恐人员在包围恐怖分子藏匿的公寓时，阿布拉森从窗口向楼外警员大喊"救我、救我"。</p>
+<p>
+据目击者称，当特种部队试图冲入恐怖分子所在房间时，该名女子是第一个向警方开火的人。</p>
+<p>
+当时，警方曾试图与阿布拉森交谈。向屋内喊话："你男朋友在哪？"她只回答说，"他不是我男友。"几秒后便引爆了炸弹背心。</p>
+<p>
+<b>乔装打扮策划更多袭击</b></p>
+<p>
+强大的爆炸力作用下，警方后来在公寓建筑外街道上找到了阿布拉森的部分头部残骸和脊椎骨。</p>
+<p>
+安全力量相信，阿布拉森故意进行了伪装，把头发染成了金色。为的是计划在巴黎发起进一步袭击事件。巴黎商业区拉德芳斯和巴黎奥利机场被认为是潜在目标。</p>
+<p>
+随着阿布拉森这枚"人肉炸弹"的爆炸，她也成为"伊斯兰国（IS）"第一个发起自杀式袭击的女性。而她也是巴黎恐袭案主谋阿卜杜勒·阿巴乌德的表妹。德语媒体将两人称为"恐怖分子兄妹"。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18863899/18862380" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18862380_401,00.jpg" alt="Abdelhamid Abaaoud Mastermind der Anschlagsserie von Paris" title="巴黎恐袭案主谋阿卜杜勒·阿巴乌德"></a>
+<p>巴黎恐袭案主谋阿卜杜勒·阿巴乌德</p>
+</div> <p>
+<b>走向极端</b></p>
+<p>
+阿布拉森出生于1989年，巴黎西北部郊区的克里希拉加尔纳（Clichy-la-Garenne ）。父母上世纪70年代从摩洛哥移民法国，拥有双重国籍。</p>
+<p>
+2013年5月，阿布拉森在巴黎郊区的小镇皮奈苏塞纳尔（Épinay-sur-Seine）登记成立一家小型建筑公司。于是这位年轻女性便成了公司的负责人。</p>
+<p>
+"明镜在线"文章认为，或许阿布拉森的公司只是一个空壳公司，因为没有迹象显示，她实际上经营了这家公司。根据户籍登记信息显示，在公司成立期间，她在距离公司所在地皮奈苏塞纳尔400公里的小镇克勒特兹瓦尔 （Creutzwald）登记落户，而这里紧邻德国边境。公司成立7个月来，阿布拉森对公司状况"撒手不管"。2014年2月，公司进行破产清算。</p>
+<p>
+<b>"她爱喝酒、蹦迪、化妆"</b></p>
+<p>
+德国《图片报》采访了一位阿布拉森的邻居。这位男性邻居回忆说，"阿布拉森并不是穆斯林，从没进过清真寺，而且还嗜酒。我觉得，她问题缠身。我曾在一个迪厅碰到过她。她外表看上去和普通欧洲人没区别。化妆、喝酒，穿着时髦。"</p>
+<p>
+这位邻居还说，"当我从电视里看到关于她的消息后，感到十分震惊。"</p>
+<p>
+德语媒体刊出了多张阿布拉森在社交媒体上传的照片。在阿布拉森Facebook帐号被删除前，比利时报纸"DH"对阿布拉森Facebook帐号内容进行了评估。该报称，阿布拉森对今年1月，巴黎东部一家犹太人超市袭击案中1名逃脱的女劫匪布美迪安（Hayat Boumedienne）的举动表示了赞赏。此女是被击毙的男劫匪库里巴利（Amedy Coulibaly）的女友。</p>
+<p>
+此外，阿布拉森在社交媒体Facebook上还曾对一位黑帮背景的女歌手点赞。在她上传的一张照片上显示，阿布拉森双手比出"胜利"的手势。此举与身上的罩袍很不相称。</p>
+<p>
+按照媒体报道，实际上，阿布拉森以往的生活习惯与穆斯林的生活习惯有很大区别，直到最近，巴黎东北部塞纳-圣但尼省（Seine-Saint-Denis）还对阿布拉森因涉嫌贩毒展开调查。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18863899/18857521" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18857521_401,00.jpg" alt="Frankreich Schießerei bei Polizeiaktion in Saint-Denis Paris" title="11月18日，法国警方对巴黎近郊圣丹尼展开围剿恐怖分子行动"></a>
+<p>11月18日，法国警方对巴黎近郊圣丹尼展开围剿恐怖分子行动</p>
+</div> <p>
+<b>又发现一具女尸残骸</b></p>
+<p>
+巴黎恐袭案发生1周之际，11月20日，巴黎检察院报告称，在阿布拉森引爆炸弹的公寓中，又发现一具女性死者的残骸。目前，死者身份尚不清楚。</p>
+
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1H9Lm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿尔及利亚难民的神秘字条</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)"阿里巴巴 11月13日 巴黎"(Ali Baba 13.11. Paris)。连续数天来，这张神秘字条让德国警方伤破了脑筋。</p>
+<p>
+警方是在上周六(11月14日)，即巴黎恐怖袭击案发生后一天发现这张字条。字条当时在德国阿恩斯贝格难民营一间房间内的大橱背后。这间房间内原本居住着一名来自阿尔及利亚的39岁男性难民。之前有两名叙利亚难民举报称，这名阿尔及利亚难民在巴黎袭击发生前好几天就宣称法国首都即将发生暴力事件。</p>
+<p>
+这个阿尔及利亚难民是否真的事先获知了巴黎恐怖袭击？</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18863858/18863897" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18863897_404,00.jpg" alt="Festnahme in Arnsberg " title="这名阿尔及利亚难民的房间已经被多特蒙德警察总局贴了封条。"></a>
+<p>这名阿尔及利亚难民的房间已经被多特蒙德警察总局贴了封条。</p>
+</div> <p>
+<b>德法两国当局早已关注此人</b></p>
+<p>
+德国西南广播电台的调查显示，德法警察与海关合作中心早先就已经注意到了这名阿尔及利亚难民，法国当局已经禁止他入境。</p>
+<p>
+不过，警方目前的调查结果还无法准确证实他究竟是否真的写下了这张神秘字条。面对德国警方的审问，这名阿尔及利亚男子坚称自己是无辜的。目前，他依然处于被拘留状态，继续接受调查。从法律角度而言，他被怀疑"对预谋犯罪行为知情不报"。</p>
+<p>
+如果这一和恐怖主义有关的指控成立，德国联邦总检察院就必须接手此案。目前，总检察院已经介入。检方一名发言人说："我们将仔细调查案件。"</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18863858/18856681" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18856681_404,00.jpg" alt="Absage Fußball Länderspiel Deutschland Niederlande" title="周二的德国与荷兰队之间的足球友谊赛因安全原因临时取消。"></a>
+<p>周二的德国与荷兰队之间的足球友谊赛因安全原因临时取消。</p>
+</div> <p>
+<b>高度紧张的德国当局</b></p>
+<p>
+在巴黎袭击案发生后，德国检察院的工作量骤然增加：巴黎恐怖袭击遇难者中也有德国公民；周二的德国与荷兰队之间的足球友谊赛
+<a href="http://dw.com/zh/%E5%BE%B7%E8%8D%B7%E8%B6%B3%E7%90%83%E5%8F%8B%E8%B0%8A%E8%B5%9B%E5%9B%A0%E5%AE%89%E5%85%A8%E5%8E%9F%E5%9B%A0%E4%B8%B4%E6%97%B6%E5%8F%96%E6%B6%88/a-18856678">因安全原因临时取消</a>
+，此案也必须由总检察院调查。而在德国北部沿海的库克斯港，也有一起案件正让调查人员大伤脑筋。</p>
+<p>
+就在巴黎恐怖袭击发生的当晚，就有证人向库克斯港警方举报，称一名年轻男子之前向他们说起了这一袭击。警方其实早先也注意到了这个年轻人，他曾经因发表对"伊斯兰国"同情的言论而在青少年法庭受审，不过并没有被判刑。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18863858/18855971" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18855971_404,00.jpg" alt="Deutschland Polizei Festnahme in Alsdorf bei Aachen" title="亚琛警方先是拘捕、随后又释放了7人。"></a>
+<p>亚琛警方先是拘捕、随后又释放了7人。</p>
+</div> <p>
+库克斯港的证人无法向警方明确说明，这名年轻人究竟是何时提及袭击案。换言之，此名年轻男子也有可能是通过媒体得知了巴黎恐怖袭击之后再向证人说起此事的。但是，鉴于目前的形势，德国安全机关现在对这类线索都十分重视，担心巴黎袭击案和德国方面有关联。</p>
+<p>
+而这种高度警惕，也会有一些副作用。就在本周二，警方接到证人举报，在亚琛拘捕了7人，其中一人被认为是巴黎袭击案的逃犯。但是几个小时后，德国警方发现情报有误，上述7人
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%AD%A6%E6%96%B9%E9%80%AE%E6%8D%957%E5%90%8D%E5%AB%8C%E7%96%91%E4%BA%BA-%E5%BD%93%E5%A4%A9%E8%8E%B7%E9%87%8A/a-18856510">获得释放</a>
+，事后警方还专门向他们赔礼道歉。</p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H9Lf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马里豪华酒店遭袭 “有多名中国游客被困”</a>
 </h2>
 <p>
@@ -37,7 +236,7 @@ BBC援引该集团的声明报道称："根据我们的消息，两名枪手挟�
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9LC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众供应商博世也因“柴油门”被查</a>
 </h2>
@@ -817,140 +1016,6 @@ rechts
 如果我们想挖出我们中间的肇事者，就需要制定更严格的规定。不仅欧洲以外的人，而且欧盟公民，也必须系统地受到监督。恐怖分子早已在欧洲开展跨界活动。只有调查机构和警方仍然处于小国割据状态。这种状况不能再继续下去。</p>
 <p>
 <em><b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H8oZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"伊斯兰国"钱从哪来？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）有一点非常明确：恐怖主义组织"伊斯兰国"拥有巨大财政手段。德国联邦政府估计，该组织拥有的资金最多可达20亿美元。</p>
-<p>
-"伊斯兰国"恐怖分子们的长线收入也十分丰厚，从原油和古董走私，到抢劫银行、没收个人财产、敲诈赎金和保护金，一直到税收和捐款，来源众多。</p>
-<p>
-<b>对外依赖性小</b></p>
-<p>
-与"基地"这样的组织不同，"伊斯兰国"并非一种松散的恐怖网络组织，而是像一个国家一样运作。它控制着地区、那里的资源和住民。联邦德国政府相信，鉴于这一背景，"伊斯兰国"对外来资金的依赖性很小。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18861799/18858889" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18858889_404,00.jpg" alt="Waffen Gewehre Maschinengewehre Kämpfer Syrien Symbolbild " title="恐怖分子在黑市上很容易弄到武器"></a>
-<p>恐怖分子在黑市上很容易弄到武器</p>
-</div> <p>
-隶属国际经合组织的国际反洗钱金融行动特别工作组（FATF）估计，由于油价低，也由于当局在土耳其、伊拉克和库尔德区的控制有所改善，"伊斯兰国"的原油走私收入回落。不过，该特别工作组在一份报告中指出，国际社会还需采取更多措施，需掌握有关"伊斯兰国"的原油来源、中间人、买家、运输人、交易人及交货渠道的更多信息。</p>
-<p>
-根据今年年初联邦政府提出的一项估计数字，"伊斯兰国"来自原油生意的日收入最高可达20万美元，相当于每月600万美元。当然，还有高得多的估计数字。这方面，可靠信息寥寥。</p>
-<p>
-<b>高收入，高耗费</b></p>
-<p>
-"伊斯兰国"的另一个重要收入源是来自其占领区的税赋。德国联邦政府估计，"伊斯兰国"所占区住民必须交纳占其收入5%至15%的税金。此外，还有非穆斯林居民特别税，以及电、水、房产、电信、交通和货物运输税。</p>
-<p>
-对"伊斯兰国"的军事打击直接影响到它的收入。美国信息咨询公司IHS在最新一期报告中指出，今年7月以来，"伊斯兰国"不断失去地盘和收入，"这也减小了它为其战士付钱的能力"。</p>
-<p>
-对"伊斯兰国"部队规模的各种估计相差很大。 美国中情局2014年底称，"伊斯兰国"约有3万武装分子；乔治敦大学的美国安全事务专家加尔滕施泰恩-罗斯（Daveed Gartenstein-Ross）认为，"伊斯兰国"很可能拥有10万战士。要维持如此规模的一支部队，需有大量资金。根据德国政府获得的情报，一名"伊斯兰国"普通武装分子的月饷约为400至500美元；指挥官是3000美元。这样，即使是保守估计，光用于支付武装分子们的薪金，"伊斯兰国"每月就需拿出1500万美元。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18861799/18854651" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18854651_404,00.jpg" alt="Syrien Frankreich Luftangriffe auf Rakka" title="法国战机投入轰炸叙利亚境内“伊斯兰国”目标"></a>
-<p>法国战机投入轰炸叙利亚境内“伊斯兰国”目标</p>
-</div> <p>
-<b>税赋</b></p>
-<p>
-上周日，国际反洗钱金融行动特别工作组向G20峰会提交了一份新的报告。根据该报告，2010年以来，因向恐怖组织融资，在沙特阿拉伯有863人被判刑，排名第一；美国判刑约100人，名列第二。但报告指出，总体而言，有关的判刑少而又少，在接受调查的194国中，只有33个国家中有人因出钱资助恐怖主义行为而获刑。根据该报告，有37个国家自己对相关个人及组织实施制裁，冻结其帐户。依据所冻结资金额度，沙特也排名第一。至今年8月中旬，沙特共冻结了相当于3100万欧元的资金；美国冻结了2000万，以色列是600万。报告作出如下结论：尽管有某些进展，针对恐怖主义融资行为的斗争总体上进展缓慢，在多数国家，相关法律手段尚未得到充分使用。</p>
-<p>
-另一个问题是，资金转汇行为常在正式的银行系统之外进行。伯尔尼大学伊斯兰教学者舒尔茨（Reinhard Schulz）指出，"伊斯兰国"建起了一个极不正规的转汇系统，该系统很可能以阿拉伯哈瓦拉（Hawala）系统为基础。 哈瓦拉系统是一种非正规的转汇系统，主要建立在个人之间的信赖关系上，其根源可追溯至中世纪。</p>
-<p>
-<b>低预算恐怖主义</b></p>
-<p>
-有一个问题与"伊斯兰国"的财政状况无关，那就是：巴黎那样的恐袭行动无需多少资金就可以进行。挪威防务研究所对从1994到2013年在欧洲发生的40起最血腥恐袭事件作了研究，结果表明，三分之二的恐袭行为耗资低于1万美元。</p>
-<p>
-正是这一特点使得对资金流的控制变得异常困难。德国联邦金融监管局（Bafin)）预防洗钱部专家汉斯-马丁·朗（Hans-Martin Lang）就在接受德国之声的采访中指出，"在黑市上以相对较少的钱就可以弄到卡拉什尼科夫冲锋枪和用于自杀式爆炸行动的炸药"，"主要问题就在于，许多支付行为在暗中进行，金融机构根本无法知道"。</p>
-<p>
-美国信息咨询公司IHS相信，恐怖分子不会在短期内得不到从事更多袭击行为所需的资金，因此，尽管在叙利亚和伊拉克遭受军事失利，"伊斯兰国"的恐袭能力不会变小，相反，它很可能会扩大行动范围，指望通过更多恐袭行为招募到更多战士。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H8pB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：锅炉里的压力</a>
-</h2>
-<p>
-<p>
-(德国之声中文网）出席在土尔其安塔利亚举行的20国集团峰会后，中国国家主席习近平和美国总统奥巴马都立即赶赴菲律宾首都马尼拉参加为期两天的21国APEC峰会。之后，奥巴马又继续奔赴吉隆坡，以嘉宾身份参加东盟峰会。习近平则派总理李克强作为代表前往。俄罗斯总统普京则在G20峰会后就告辞了。他忙于叙利亚事务，因此派总理梅德韦杰夫参加APEC峰会。</p>
-<p>
-亚洲的会议过去几年主要围绕自贸区、贸易合作这些经济话题，当然也有南海冲突。现如今却围绕恐怖威胁。就连在G20峰会上，总统们也无暇顾及彼此的敌意：奥巴马和普京突然坐在一起，举行了俄罗斯在叙利亚展开轰炸后的首次面谈，就好像西方从来没有对普京制裁过。而中国直到本周才表示在打击"伊斯兰国"恐怖组织（IS)的斗争中予以合作，因为削弱在新疆边界地区的武装团体也符合北京的利益。</p>
-<p>
-<strong>伊斯兰恐怖主义也威胁亚洲</strong></p>
-<p>
-东南亚也必须和伊斯兰恐怖主义作斗争：菲律宾、印尼和泰国面对伊斯兰组织阿布沙耶夫（Abu Sayyaf）和伊斯兰祈祷团（Jemaah Islamiah）的袭击。菲律宾南部也一再发生袭击和绑架事件。在泰国南部穆斯林聚居区，极端分子也不断杀害民众制造恐慌，以削弱泰国政府。在印尼这个人口2.5亿的世界上穆斯林人数最多的国家，旅游者也时常遭到袭击。本周初，马来西亚有5名男子被捕，他们涉嫌策划袭击东盟峰会。</p>
-<p>
-但是，奥巴马并没有因巴黎和亚洲的恐袭而停止在南海问题上向中国施压。奥巴马周二抵达菲律宾后视察了该国海军。这是对北京发出的明确信号。中国根本不愿在马尼拉峰会上谈南海主权争端。峰会召开前，中国就试图不让南海问题列入议事日程，但对奥巴马来说却是不谈不行。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101356/c-18861837/18561289" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18561289_404,00.jpg" alt="Frank Sieren *PROVISORISCH*" title="德国之声专栏作者泽林（Frank Sieren)"></a>
-<p>德国之声专栏作者泽林（Frank Sieren)</p>
-</div> <p>
-南海之争反映出中美在该地区的力量对比。华盛顿过去几周派美军编队在南沙群岛中方填海而造的岛礁附近水域进行了巡逻。让北京极为恼怒的是，美方不仅进入了12海里区，还进入了中国宣称拥有主权的空域。如今，奥巴马还宣布向菲律宾及其它盟国的海军投资2.5亿美元，以加强"海上安全"。</p>
-<p>
-<b>亚洲不肯让中国收编</b></p>
-<p>
-习近平试图通过对邻国投资改变力量对比。中国的巨额资金流向邻国的基础设施和其它项目建设。这虽然让这些国家在与美国合作时有所犹豫，但却不能阻止21个APEC国家中12个与美国签署跨太平洋自贸协议，简称TPP。中国则被该协议拒之门外。该协议包括取消对美国出口商品的18000项贸易壁垒等等。在亚洲，奥巴马看起来事关北京时并不那么讲实用主义。而普京的大胆却带来了运气，因为奥巴马现在更需要普京，而不是习。普京加入了叙利亚的角力，而中国人还在那儿犹犹豫豫。</p>
-<p>
-<i>德国之声专栏作者泽林（</i><i> Frank Sieren </i><i>）已经在北京生活了</i><i>20</i><i>年。</i></p>
-<p>
-德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H8l3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德内政部长“半截子话” 遭网民吐槽</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）原定在汉诺威举行的德国与荷兰友谊赛周二（11月17日）在开赛前两个小时宣布取消。德国内政部长德迈齐埃（Thomas de Maizière）在就此举行的新闻发布会上表示有"具体的威胁"，但是没有解释具体原因，他的理由是："答案的一部分会让民众不安"。</p>
-<p>
-不少德国网民认为，这句"半截子话"反而让人更加不安。德迈齐埃这种回答问题的方式更是成为网民争相嘲讽的对象。 "#DoItLikeDeMaiziere"（英语：像德迈齐埃那样干）随即成为社交媒体推特（Twitter）上的热门话题。许多人想出各种问题，然后将"无可奉告，答案的一部分会让你不安"作为回答写在后面。</p>
-<p>
-"-我们的政府是否有行动能力？-无可奉告，答案的一部分会让你不安"</p>
-<p>
-"-亲爱的，你爱我吗？-无可奉告，答案的一部分会让你不安"</p>
-<p>
-"-我穿这件裙子显胖吗？-无可奉告，答案的一部分会让你不安"</p>
-<p>
-"-作为内政部长您每天都在做啥？-答案的一部分会让你不安"</p>
-<p>
-也有人上传了加入对话框的照片：</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
-<p lang="und" dir="ltr"><a href="https://twitter.com/hashtag/DoItLikeDeMaiziere?src=hash">#DoItLikeDeMaiziere</a> 
-<a href="https://twitter.com/hashtag/DeMaiziere?src=hash">#DeMaiziere</a>
-<a href="https://twitter.com/hashtag/gerned?src=hash">#gerned</a>
-<a href="https://twitter.com/hashtag/LetzterzudemThema?src=hash">#LetzterzudemThema</a> <a href="https://t.co/TOl0smgTfN">pic.twitter.com/TOl0smgTfN</a></p>— Micky Beisenherz (@MickyBeisenherz) <a href="https://twitter.com/MickyBeisenherz/status/666879820001882112">November 18, 2015</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-上图中的德迈齐埃问默克尔："你觉得我内政部长当得怎么样"，默克尔回答："答案的一部分会让你不安"</p>
-<p>
-还有网民发现:"金规玉律也适用于此：政治家不能说谎，但是他们不必说出所有他们知道的事。"</p>
-<p>
-虽然嘲讽占大多数，但也可以听到表示理解的声音。</p>
-<p>
-有人质问道："难道你们想让他公布具体的信息，让可疑分子提前受到警告吗？"</p>
-<p>
-《汉诺威汇报》总结说，德迈齐埃没有公布具体信息也许并没有错，但是他的表达方式实在是欠妥。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
