@@ -47,6 +47,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151120_press_australia_china_land_port" target="bbc-mirror">英媒：澳否决中企收购案　北京能力受质疑</a>
+</h2>
+<p>英媒20日主要中国相关消息：澳大利亚否决中企收购牧场交易；北京经济管理能力受质疑。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151120_fooc_poland_apple" target="bbc-mirror">记者来鸿：吃个国产苹果  聊聊国家大事</a>
 </h2>
 <p>波兰变天了。原来的执政党提升了经济、创造了就业，为什么被选民一脚踢开呢？故事，还是从那个国产苹果说起吧……</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>新疆官方新闻门户网站《天山网》周五（20日）报道说，新疆警方经过56天“顽强作战”，打掉一境外极端组织直接指挥的“暴恐”团伙，除1人投降自首外，其余28名“暴徒”被全部歼灭。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_south-china-sea_abe_obama" target="bbc-mirror">日美马尼拉峰会谈南海问题“极有意义”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_un_is_hostages_reactions" target="bbc-mirror">安理会谴责伊斯兰国杀害中国和挪威人质</a>
 </h2>
 <p>联合国安理会谴责极端组织“伊斯兰国”以“令人发指的懦夫方式”杀害中国人质樊京辉及挪威人质奥夫斯塔，并要求将罪犯绳之以法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_australia_china_port" target="bbc-mirror">澳洲总理为向中国公司租赁达尔文港辩护</a>
-</h2>
-<p>澳大利亚总理特恩布尔说，澳大利亚没有失去对这个港口的控制，可以在必要的情况下，出于国防目的，控制这样的基础设施。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
