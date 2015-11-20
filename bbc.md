@@ -27,7 +27,7 @@
 </h2>
 <p>俄罗斯军方表示，他们在星期五（11月20日）发射了18枚巡航导弹，摧毁了位于拉卡省、伊德利卜省和阿勒颇省的7个伊斯兰武装目标。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_singapore_church_sentence" target="bbc-mirror">新加坡“城市丰收教会”高级成员被判监禁</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>朝鲜向韩国提议26日在板门店举行促进当局会谈的预备接触，韩国统一部立刻答应。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里首都发生挟持人质事件</a>
 </h2>
