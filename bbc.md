@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里国家媒体说酒店80人质获得释放</a>
+</h2>
+<p>马里首都巴马科市中心的丽笙酒店星期五（11月20日）早发生人质劫持事件，目前已有80人质获释。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里酒店发生劫持其中有数名中国人质</a>
 </h2>
 <p>马里首都巴马科市中心的丽笙酒店星期五（11月20日）早发生枪战，并发生人质劫持事件，其中有多名中国旅客被困。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>据新疆天山网说，新疆警方打掉今年9月制造拜城煤矿袭击案的警方所称的“暴恐”团伙，并打死28名团伙成员。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_south-china-sea_summit_china" target="bbc-mirror">南海争端预料将笼罩本周末东亚峰会</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_un_is_hostages_reactions" target="bbc-mirror">安理会谴责伊斯兰国杀害挪威和中国人质</a>
-</h2>
-<p>联合国安理会谴责极端组织“伊斯兰国”以“令人发指的懦夫方式”杀害中国人质樊京辉及挪威人质奥夫斯塔，并要求将罪犯绳之以法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_un_is_hostages_reactions" target="bbc-mirror">安理会谴责伊斯兰国杀害中国和挪威人质</a>
 </h2>
 <p>联合国安理会谴责极端组织“伊斯兰国”以“令人发指的懦夫方式”杀害中国人质樊京辉及挪威人质奥夫斯塔，并要求将罪犯绳之以法。</p>
 <p>
