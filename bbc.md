@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里首都发生挟持人质事件</a>
+</h2>
+<p>马里首都巴马科市中心的丽笙酒店星期五（11月20日）发生人质劫持事件，170多人被扣为人质，特种部队冲入酒店，目前已有80人获释。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里首都一家酒店发生人质挟持事件</a>
 </h2>
 <p>马里首都巴马科市中心的丽笙酒店星期五（11月20日）早发生枪战，并发生人质劫持事件，其中有多名中国旅客被困。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/11/151119_tw_letter_election_small_parties" target="bbc-mirror">台湾来鸿：选举中小型政党的生存空间</a>
 </h2>
 <p>这几天在台湾采访了一位绿党和社会民主党联盟也就是绿社盟的立法委员候选人，看到了小党在希望在明年选举中打出一片天空。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151119_100_women_2015" target="bbc-mirror">BBC推出2015年“巾帼百名”系列节目</a>
-</h2>
-<p>今年的100名妇女中有多位华人，包括中国大陆的女权人士李婷婷，以及香港的年轻企业家何佩嵘和辛婥琳。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
