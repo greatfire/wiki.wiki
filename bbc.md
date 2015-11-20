@@ -51,7 +51,7 @@
 </h2>
 <p>法国邮轮“北冕”号驶至南大西洋英国的福克兰群岛附近海域时失火，官员与船公司表示，英国军方协助救起347名乘客与船员。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_syria_refugees_us_vote" target="bbc-mirror">美国会众议院通过限制叙利亚移民新法案</a>
 </h2>
