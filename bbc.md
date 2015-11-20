@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151120_china_xinjiang" target="bbc-mirror">观察：新疆最新袭击案报道的背后</a>
+</h2>
+<p>新疆官方新闻门户网站《天山网》周五（20日）报道说，新疆警方经过56天“顽强作战”，打掉一境外极端组织直接指挥的“暴恐”团伙，除1人投降自首外，其余28名“暴徒”被全部歼灭。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_south-china-sea_abe_obama" target="bbc-mirror">日美马尼拉峰会谈南海问题“极有意义”</a>
 </h2>
 <p>日本内阁官房长官菅义伟周五（11月20日）表示，日本首相安倍晋三与美国总统奥巴马在马尼拉就南海问题的会谈“极有意义”。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>据新疆天山网说，新疆警方打掉今年9月制造拜城煤矿袭击案的警方所称的“暴恐”团伙，并打死28名团伙成员。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_south-china-sea_summit_china" target="bbc-mirror">南海争端预料将笼罩本周末东亚峰会</a>
 </h2>
@@ -63,13 +69,13 @@
 </h2>
 <p>中国政府对巴黎袭击以及人质被杀事件不断表态，显示出中国在国际反恐合作方面表现出较以往更积极的政策迹象，此中不无中国新国际战略的信息。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/11/151119_tw_letter_election_small_parties" target="bbc-mirror">台湾来鸿：选举中小型政党的生存空间</a>
 </h2>
 <p>这几天在台湾采访了一位绿党和社会民主党联盟也就是绿社盟的立法委员候选人，看到了小党在希望在明年选举中打出一片天空。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151119_100_women_2015" target="bbc-mirror">BBC推出2015年“巾帼百名”系列节目</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_assad_syria_political_deadline" target="bbc-mirror">阿萨德：恐怖分子还在就不能政治过渡</a>
 </h2>
 <p>叙利亚总统阿萨德说，在叙利亚还被“恐怖分子”占领的时候，不能开始结束叙利亚血腥内战的政治进程。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_paris_attacks_suspect" target="bbc-mirror">法国当局确认巴黎攻击主嫌已被打死</a>
-</h2>
-<p>法国当局说，据信策划了上周巴黎连环攻击的主谋阿巴伍德在周三警方在巴黎郊区发动的搜捕行动中被打死。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
