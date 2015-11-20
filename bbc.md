@@ -81,7 +81,7 @@
 </h2>
 <p>朝鲜向韩国提议26日在板门店举行促进当局会谈的预备接触，韩国统一部立刻答应。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里首都发生挟持人质事件</a>
 </h2>
