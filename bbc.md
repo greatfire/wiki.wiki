@@ -81,7 +81,7 @@
 </h2>
 <p>澳大利亚总理特恩布尔说，澳大利亚没有失去对这个港口的控制，可以在必要的情况下，出于国防目的，控制这样的基础设施。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_russia_china_su35_fighters" target="bbc-mirror">中国向俄购买24架苏35战机涉资20亿美元</a>
 </h2>
