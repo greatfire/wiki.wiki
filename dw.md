@@ -17,6 +17,44 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H9m3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：北京对樊京辉被杀作何反应？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）“中国党和国家一把手习近平谴责
+<a href="http://dw.com/zh/%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E7%A7%B0%E5%B7%B2%E5%A4%84%E5%86%B3%E4%B8%AD%E5%9B%BD%E5%92%8C%E6%8C%AA%E5%A8%81%E4%BA%BA%E8%B4%A8/a-18860482">‘伊斯兰国’（IS）极端分子谋杀中国人质（樊京辉）</a>
+，……宣布要更严厉打击恐怖分子。一名中国外交部发言人也表示，‘一定要将犯罪分子绳之以法’。然而观察人士认为，中国在打击IS方面不太可能有任何军事参与”，《南德意志报》周五（11月20日）政治版的一篇文章在开头这样写道。</p>
+<p>
+文章写道，中国政府和国家媒体在巴黎恐怖袭击后，立刻将国际反恐与其在新疆的维稳行动联系起来。</p>
+<p>
+“如今，北京将新疆的任何暴力行为都称作是受到国际伊斯兰恐怖主义影响的恐怖活动。中国官媒在一年前报道称，已有300余名中国公民前往叙利亚、伊拉克，与‘伊斯兰国’并肩作战。流亡维吾尔人及大赦国际等独立人权机构，则将新疆日益严重的打压和对维族人宗教自由的限制看作是很多动乱起因。”</p>
+<p>
+文章写道，在本周土耳其的20国峰会上，中国外长王毅要求国际社会支持其在新疆的反恐战，称“中国也是恐怖主义受害者，打击东突恐怖势力应成国际反恐的重要组成部分”。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18865487/18624557" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18624557_404,00.jpg" alt="Syrien Ariha Absturz Kampfjet Trümmer " title="叙利亚西北部的伊德里卜战事频繁"></a>
+<p>叙利亚西北部的伊德里卜战事频繁</p>
+</div> <p>
+<strong>“遭审查的民愤”</strong><br><br>
+《法兰克福汇报》周五一篇名为“被审查的民愤”的文章也关注了北京对中国人质被杀事件的反应。</p>
+<p>
+“‘如果IS要打仗，我们就应该与之打’，在IS周三宣布谋杀了一名中国公民后，中国博客上出现了这些尚武的评论。那些最激烈的言论很快就被中国审查机构删除了，毕竟中国至今完全没考虑要对叙利亚进行军事干预。”</p>
+<p>
+文章表示，北京政府虽然承诺要将杀害樊京辉的人“绳之以法”，与国际社会合作打击恐怖主义。“然而北京也抱怨，西方在反恐问题上持双重标准，没有正视中国国内的恐怖主义问题。”</p>
+<p>
+“为了凸显中国也因恐怖主义遭殃，中国安保部门在巴黎袭击发生后第二天首次证实，维吾尔团伙在9月新疆的一座山区煤矿发动袭击，导致50名工人和安保人员丧生。……中国外交部在巴黎袭击后呼吁，打击国际恐怖主义也应针对中国的维吾尔分离分子。中国打击分离分子应该被看作是为反恐作贡献。”</p>
+<p>
+文章在最后写道，中国迄今一直拒绝军事干预叙利亚。与在大部分国际冲突中一样，北京政府力求要“通过谈判和平解决”，并在叙利亚政策上站在俄罗斯一边。“IS杀害中国公民以及中国网络上的激烈反应，给政府提供了一个三思其叙利亚政策的机会。”</p>
+<p>
+<em>[摘编自其他媒体的内容，不代表德国之声的立场或观点]</em></p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H9aK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆选战遭袭女市长正式就任</a>
 </h2>
 <p>
@@ -832,110 +870,6 @@ BBC援引该集团的声明报道称："根据我们的消息，两名枪手挟�
 文章写道，在APEC会议场边，如今似乎形成了一个明显围绕TPP（跨太平洋伙伴关系协定）网络的联盟。"从官方上，APEC峰会是关于建立一个全面的亚太自由贸易区以及经济合作。然而越来越显而易见的却是：一面是中国，另一面是美国与亚洲伙伴形成新的联盟和新的力量制衡。"</p>
 <p>
 <i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点]</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H90e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访:人质被杀 中国如何应对？</a>
-</h2>
-<p>
-<p>
-<b>德国之声：今天中国外交部确认了此前遭"伊斯兰国"绑架的中国公民樊京辉已经遇难。这是否说明，中国的反恐形势进入了新阶段、反恐工作面临着新挑战？</b></p>
-<p>
-张家栋：其实不是。中国公民在海外被绑架或者被残杀的案件，在过去几年中已经逐渐增加。而且这一趋势不仅仅体现在中东地区，还包括非洲、拉美、南亚等地。而这一次的人质遇害事件之所以引起如此多的关注，主要是因为肇事方是"伊斯兰国"，而且又处于该恐怖组织对巴黎等地发起一系列重大袭击后的不久。各方现在都比较关注中国对"伊斯兰国"等恐怖组织的立场。</p>
-<p>
-<b>德国之声：也就是说，中国的反恐一直面临着很多的挑战？</b></p>
-<p>
-张家栋：过去几年，在保护中国海外公民方面，压力越来越大。我国在海外的人群越来越多，区域也越来越分散，包括危险、战乱国家。这是过去几年日益突显的趋势。樊京辉遇难只是诸多案子之一。</p>
-<p>
-<b>德国之声：总理李克强已经指示政府相关部门要加强对海外公民以及机构的安保工作。这一方面可以有哪些措施？</b></p>
-<p>
-张家栋：我们过去已经采取了一些措施，但这些措施和美国等西方国家不太一样。中国政府有一个"不干涉他国内政"之原则，我们的力量也有限，无法像美国那样能够为海外公民提供直接保护。我们的措施主要还是要依赖东道国，依靠外交渠道向东道国施加影响，要求其向中国海外公民提供针对性的保护。比如在巴基斯坦，该国就建立了一直专门保护中国工人及技术人员的安保队伍。也有很多国家做不到这一点，但我们仍然要求东道国加强安保措施。</p>
-<p>
-另一方面，外交系统内部，领事保护机构等也专门加强了信息搜集工作，还有许多紧急电话号码。中国公民海外遇险，第一时间可以拨打中国使领馆以及北京外交部的紧急电话。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-18862548/18360202" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18360202_404,00.jpg" alt="China lässt Staatsbürger aus dem Jemen bringen" title="今年4月，中国海军派遣舰队前往也门撤离中国以及其他国家的公民。"></a>
-<p>今年4月，中国海军派遣舰队前往也门撤离中国以及其他国家的公民。</p>
-</div> 
-<p>
-<b>德国之声：尽管已经有过多次撤离行动，但在伊拉克等战乱地区，依然有一些中国公民在生活与工作。对于这些国家的中国海外公民而言，东道国自顾不暇，那您所说的依靠东道国加强安保，岂不是要落空？</b></p>
-<p>
-张家栋：这确实很难。走向任何一个领域都会有风险，零风险是不可能的。每个走向这类地区的海外中国公民，其实心里多少是做好准备的。对于战乱地区，我们目前能做的确实比较少。主要手段就是告诉中国公民哪些地方有危险，外交部经常会因此发布旅行警报，劝阻中国不要去那些地方。但是，总是有少数中国公民非常勇敢，很有探索精神，抱着文化保护等目的前往战乱地区。比如他们担心有些东西会在战乱中消失，要用相机去把它纪录下来。有些人就因为这种个人英雄主义行为而付出了代价。对此我们感到很惋惜，但客观来说个人英雄主义也是无法100%排除的。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%A1%AE%E8%AE%A4%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E6%9D%80%E5%AE%B3%E4%BA%BA%E8%B4%A8-%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%BC%BA%E7%83%88%E8%B0%B4%E8%B4%A3/a-18861389" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国确认“伊斯兰国”杀害人质 习近平强烈谴责</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国外交部周四确认，此前“伊斯兰国”宣称杀害的中国人质，确系来自北京市的樊京辉。国家主席习近平强烈谴责这一事件，称恐怖分子在挑战人类文明底线。总理李克强则表示将加强中国公民以及机构的境外安保工作。 (19.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E9%87%8D%E7%94%B3%E5%8F%8D%E5%AF%B9%E6%AD%A6%E5%8A%9B%E8%A7%A3%E5%86%B3%E5%8F%99%E5%88%A9%E4%BA%9A%E5%8D%B1%E6%9C%BA/a-18786374" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国重申反对武力解决叙利亚危机</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国外长王毅在访问保加利亚期间表示，中国支持在国际法框架下的国际反恐行动，军事行动无助于叙利亚危机的解决。 (16.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E5%AE%A3%E7%A7%B0%E5%8A%AB%E6%8C%81%E4%B8%80%E5%90%8D%E4%B8%AD%E5%9B%BD%E4%BA%BA%E8%B4%A8/a-18704797" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“伊斯兰国”宣称劫持一名中国人质</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>极端伊斯兰组织“伊斯兰国”（IS）宣称，分别劫持了一名挪威和中国人质，要求赎金。 (10.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94is%E7%BB%91%E6%9E%B6%E4%BA%BA%E8%B4%A8-%E9%BB%84%E8%89%B2%E5%9B%9A%E6%9C%8D%E6%9C%89%E5%90%AB%E4%B9%89/a-18708838" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中方回应"IS"绑架人质 黄色囚服有含义？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>极端组织"伊斯兰国（IS）"宣称绑架1名中国人质和1挪威人质的事件发生后，中国外交部回应称，极端组织公布的中国人质的信息与1名海外失踪中国公民特征相符。当局现已启动应急机制，但拒绝回应是否将支付赎金。 (11.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%80%E5%90%8D%E5%9C%A8%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%A2%AB%E5%8A%AB%E6%8C%81%E7%9A%84%E4%B8%AD%E5%9B%BD%E6%B8%B8%E5%AE%A2%E8%8E%B7%E9%87%8A/a-18667410" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">一名在巴基斯坦被劫持的中国游客获释</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>巴基斯坦内政部长表示，一年多前被塔利班劫持的一名中国游客获释。 (23.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-<b>德国之声：您也提到了中国的"不干涉他国内政"原则。但是今天中国国家主席李克强已经强硬表态要坚决打击国际恐怖主义，这是否意味着中国的某些政策会出现微调？</b></p>
-<p>
-张家栋：有可能会出现调整。但我想这一微调不太会是针对某个具体的组织或者某个具体的战乱地区直接进行打击。毕竟这不是中国的传统和习惯。我想，中国可能会在今后促进、加强相关国家乃至整个国际社会的反恐合作。近年来，大国间的反恐合作做得非常差，很多时候其实在相互拆台，而非相互合作。这也是导致"伊斯兰国"坐大的重要外部因素。所以中国可以在今后促进国际合作，力争达成国际反恐共识。</p>
-<p>
-<b>德国之声：您之前在接受中国国内媒体采访时说，中国可以"以恰当的方式参与到国际反恐行动中"。您这"恰当的方式"具体是指什么？</b></p>
-<p>
-张家栋：就是我刚才所说的，促进达成国际反恐共识，并加强大国间的反恐工作协调。比如，中国应该尽量促进俄罗斯与美国在中东一些关键问题上形成一致。这对全球反恐而言非常重要。此外，全球各地的恐怖主义，其根源都不在恐怖组织本身，而是当地政府失去了治理能力。而且，涉及到这些地区的世界大国，正为了地缘政治以及其他利益而相互竞争，进一步恶化了局势，增添了混乱。中国政府应该不会介入到这种纷争之中。我们要做的是帮助这些战乱国家增强治理能力，增强其维护安全和稳定的能力。中东乱局的核心其实是稳定与安全的问题，也是经济问题。之所以有那么多人铤而走险，加入恐怖组织，是因为他们无法通过正常渠道进行就业、获得稳定收入。许多人其实也是被逼无奈。我认为，如果不能解决这些经济问题，就算加大投入派遣更多的军队，打垮了"基地"再打垮了"伊斯兰国"，也依然会再出现类似的极端组织。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-18862548/18862606" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18862606_404,00.jpg" alt="Chinesische Blauhelme im Sudan" title="驻扎在南苏丹的中国维和部队。"></a>
-<p>驻扎在南苏丹的中国维和部队。</p>
-</div> 
-<p>
-<b>德国之声：也有一些其他中国反恐专家认为，中国应当通过加入集体安全条约组织快速反应部队。您觉得中国有没有可能向战乱地区派兵参与军事维和行动？</b></p>
-<p>
-张家栋：加入联合国维和行动的可能性是很高的。比如我们的维和部队在南苏丹就承担了很多功能。在黎巴嫩南部，也有中国维和部队的军营。这种形式的军队介入是很有可能的，但其前提一定是联合国授权、东道国邀请。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
