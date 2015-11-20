@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_south-china-sea_abe_obama" target="bbc-mirror">日美马尼拉峰会谈南海问题“极有意义”</a>
+</h2>
+<p>日本内阁官房长官菅义伟周五（11月20日）表示，日本首相安倍晋三与美国总统奥巴马在马尼拉就南海问题的会谈“极有意义”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151120_robots_guangdong" target="bbc-mirror">走进广东珠三角：“机器换人”浪潮到车间</a>
+</h2>
+<p>珠三角经济圈的广东要从传统的制造大省向制造强省转变，企业转型迫在眉睫。不少企业已经将机器人引入生产线，但“机器换人”背后给员工带来的失业担忧在所难免。而摆在企业面前的机器的精准和劳工成本之间的博弈还在继续。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151120_china_xinjiang_security" target="bbc-mirror">新疆天山网：警方击毙28名“暴恐”团伙成员</a>
 </h2>
 <p>据新疆天山网说，新疆警方打掉今年9月制造拜城煤矿袭击案的警方所称的“暴恐”团伙，并打死28名团伙成员。</p>
@@ -63,7 +75,7 @@
 </h2>
 <p>今年的100名妇女中有多位华人，包括中国大陆的女权人士李婷婷，以及香港的年轻企业家何佩嵘和辛婥琳。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_un_is_hostages_reactions" target="bbc-mirror">安理会谴责伊斯兰国杀害挪威和中国人质</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_paris_attacks_suspect" target="bbc-mirror">法国当局确认巴黎攻击主嫌已被打死</a>
 </h2>
 <p>法国当局说，据信策划了上周巴黎连环攻击的主谋阿巴伍德在周三警方在巴黎郊区发动的搜捕行动中被打死。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151119_coc_carer" target="bbc-mirror">大家谈中国：养老护理人员缺千万不必大惊小怪</a>
-</h2>
-<p>调查资料显示，我国县级专业医院护理人员工薪在4000元左右，养老机构护工工薪约2000元左右，如此巨大的工薪落差，让很多人不愿意当养老护理工。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_france_biochemical_warning" target="bbc-mirror">法国总理警告法国可能面临生化恐怖袭击</a>
-</h2>
-<p>在法国议员在巴黎恐怖袭击后就是否延长紧急状态辩论的时候，法国总理瓦尔斯警告说，法国可能面临来自恐怖组织的生化袭击。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
