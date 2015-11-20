@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_nkorea_skorea_talks" target="bbc-mirror">韩朝双方将举行高层预备会谈</a>
+</h2>
+<p>朝鲜向韩国提议26日在板门店举行促进当局会谈的预备接触，韩国统一部立刻答应。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里首都一家酒店发生人质挟持事件</a>
 </h2>
 <p>马里首都巴马科市中心的丽笙酒店星期五（11月20日）早发生枪战，并发生人质劫持事件，其中有多名中国旅客被困。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>新疆官方新闻门户网站《天山网》周五（20日）报道说，新疆警方经过56天“顽强作战”，打掉一境外极端组织直接指挥的“暴恐”团伙，除1人投降自首外，其余28名“暴徒”被全部歼灭。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_south-china-sea_abe_obama" target="bbc-mirror">日美马尼拉峰会谈南海问题“极有意义”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151119_100_women_2015" target="bbc-mirror">BBC推出2015年“巾帼百名”系列节目</a>
 </h2>
 <p>今年的100名妇女中有多位华人，包括中国大陆的女权人士李婷婷，以及香港的年轻企业家何佩嵘和辛婥琳。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_un_is_hostages_reactions" target="bbc-mirror">安理会谴责伊斯兰国杀害挪威和中国人质</a>
-</h2>
-<p>联合国安理会谴责极端组织“伊斯兰国”以“令人发指的懦夫方式”杀害中国人质樊京辉及挪威人质奥夫斯塔，并要求将罪犯绳之以法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
