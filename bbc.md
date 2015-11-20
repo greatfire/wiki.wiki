@@ -27,7 +27,7 @@
 </h2>
 <p>日本内阁官房长官菅义伟周五（11月20日）表示，日本首相安倍晋三与美国总统奥巴马在马尼拉就南海问题的会谈“极有意义”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151120_robots_guangdong" target="bbc-mirror">走进广东珠三角：“机器换人”浪潮到车间</a>
 </h2>
