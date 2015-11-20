@@ -57,25 +57,25 @@
 </h2>
 <p>今年的100名妇女中有多位华人，包括中国大陆的女权人士李婷婷，以及香港的年轻企业家何佩嵘和辛婥琳。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_un_is_hostages_reactions" target="bbc-mirror">安理会谴责伊斯兰国杀害挪威和中国人质</a>
 </h2>
 <p>联合国安理会谴责极端组织“伊斯兰国”以“令人发指的懦夫方式”杀害中国人质樊京辉及挪威人质奥夫斯塔，并要求将罪犯绳之以法。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_un_is_hostages_reactions" target="bbc-mirror">安理会谴责伊斯兰国杀害中国和挪威人质</a>
 </h2>
 <p>联合国安理会谴责极端组织“伊斯兰国”以“令人发指的懦夫方式”杀害中国人质樊京辉及挪威人质奥夫斯塔，并要求将罪犯绳之以法。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_australia_china_port" target="bbc-mirror">澳洲总理为向中国公司租赁达尔文港辩护</a>
 </h2>
 <p>澳大利亚总理特恩布尔说，澳大利亚没有失去对这个港口的控制，可以在必要的情况下，出于国防目的，控制这样的基础设施。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_russia_china_su35_fighters" target="bbc-mirror">中国向俄购买24架苏35战机涉资20亿美元</a>
 </h2>
