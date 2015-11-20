@@ -39,7 +39,7 @@
 </h2>
 <p>中国政府对巴黎袭击以及人质被杀事件不断表态，显示出中国在国际反恐合作方面表现出较以往更积极的政策迹象，此中不无中国新国际战略的信息。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/11/151119_tw_letter_election_small_parties" target="bbc-mirror">台湾来鸿：选举中小型政党的生存空间</a>
 </h2>
