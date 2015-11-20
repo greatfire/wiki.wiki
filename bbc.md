@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151120_afc_china_uae" target="bbc-mirror">亚冠杯：广州恒大决战阿赫利为中国足球争胜</a>
+</h2>
+<p>2015年亚足联冠军联赛决赛次回合将于周六在广州进行，广州恒大期望第二度夺冠，阿尔阿赫利则在争取成为四年来首次西亚冠军球队。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostage" target="bbc-mirror">马里酒店已无人质但枪手仍在躲藏</a>
+</h2>
+<p>马里官员说，一度在丽笙酒店劫持170名人质的枪手手中已经没有人质。但枪手仍在躲藏，安全行动尚未结束。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostage" target="bbc-mirror">马里官员：劫持枪手的手中已无人质</a>
 </h2>
 <p>马里政府的一名部长说，一度在丽笙酒店劫持170名人质的枪手手中已经没有人质。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>法国检查官表示，在巴黎北郊圣德尼区公寓楼中搜寻与上周巴黎袭击有关的犯罪现场的警察找到了第三具尸体。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_nkorea_skorea_talks" target="bbc-mirror">韩朝双方将举行高层预备会谈</a>
 </h2>
@@ -111,7 +123,7 @@
 </h2>
 <p>波兰变天了。原来的执政党提升了经济、创造了就业，为什么被选民一脚踢开呢？故事，还是从那个国产苹果说起吧……</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151120_china_xinjiang" target="bbc-mirror">观察：新疆最新袭击案报道的背后</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_south-china-sea_abe_obama" target="bbc-mirror">日美马尼拉峰会谈南海问题“极有意义”</a>
 </h2>
 <p>日本内阁官房长官菅义伟周五（11月20日）表示，日本首相安倍晋三与美国总统奥巴马在马尼拉就南海问题的会谈“极有意义”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151120_robots_guangdong" target="bbc-mirror">走进广东珠三角：“机器换人”浪潮到车间</a>
-</h2>
-<p>珠三角经济圈的广东要从传统的制造大省向制造强省转变，企业转型迫在眉睫。不少企业已经将机器人引入生产线，但“机器换人”背后给员工带来的失业担忧在所难免。而摆在企业面前的机器的精准和劳工成本之间的博弈还在继续。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151120_china_xinjiang_security" target="bbc-mirror">新疆天山网：警方击毙28名“暴恐”团伙成员</a>
-</h2>
-<p>据新疆天山网说，新疆警方打掉今年9月制造拜城煤矿袭击案的警方所称的“暴恐”团伙，并打死28名团伙成员。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
