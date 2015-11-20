@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151120_china_taiwan_ximahui" target="bbc-mirror">特写：台湾大学生心目中的“马习会”</a>
+</h2>
+<p>2015年11月7日在新加坡举行的“马习会”成为台湾社会的关注焦点。BBC中文网特别走访了数位来自台湾不同地区的大学生，了解他们对“马习会”的看法。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_singapore_church_sentence" target="bbc-mirror">新加坡“城市丰收教会”高级成员被判监禁</a>
 </h2>
 <p>新加坡国家法院曾在上个月认定，这个犯罪团伙滥用教会资金，用来打造教会创始人康希的妻子何耀珊的音乐事业。</p>
@@ -117,23 +123,17 @@
 </h2>
 <p>一听汽水饮料一饮而尽，爽！你等于把10小勺糖也跟着灌进了肚里，了得！</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151120_press_australia_china_land_port" target="bbc-mirror">英媒：澳否决中企收购案　北京能力受质疑</a>
 </h2>
 <p>英媒20日主要中国相关消息：澳大利亚否决中企收购牧场交易；北京经济管理能力受质疑。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151120_fooc_poland_apple" target="bbc-mirror">记者来鸿：吃个国产苹果  聊聊国家大事</a>
 </h2>
 <p>波兰变天了。原来的执政党提升了经济、创造了就业，为什么被选民一脚踢开呢？故事，还是从那个国产苹果说起吧……</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151120_china_xinjiang" target="bbc-mirror">观察：新疆最新袭击案报道的背后</a>
-</h2>
-<p>新疆官方新闻门户网站《天山网》周五（20日）报道说，新疆警方经过56天“顽强作战”，打掉一境外极端组织直接指挥的“暴恐”团伙，除1人投降自首外，其余28名“暴徒”被全部歼灭。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
