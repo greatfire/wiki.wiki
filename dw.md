@@ -57,7 +57,7 @@ BBC援引该集团的声明报道称："根据我们的消息，两名枪手挟�
 中国驻马里共和国大使馆当日发布信息称，目前警方已封锁（酒店）周围地带。“鉴于近期巴马科治安状况不断恶化，中国驻马里使馆提醒在马中资机构和华侨华人加强安全防范，减少不必要外出，避免前往上述场所及人员聚集区，确保人身安全。 如遇紧急情况，请及时报警并与使馆联系寻求帮助。使馆领事保护电话：00223-78110040，00223-20213597。”　</p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9Ty?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉诺威火车上的炸弹疑似物：虚惊一场</a>
 </h2>
@@ -106,7 +106,7 @@ BBC援引该集团的声明报道称："根据我们的消息，两名枪手挟�
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9MK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东盟峰会将宣布经济共同体启动</a>
 </h2>
@@ -305,7 +305,7 @@ rechts
 ，事后警方还专门向他们赔礼道歉。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9Lf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马里丽笙酒店遭袭事件：170名人质中80多人获释</a>
 </h2>
