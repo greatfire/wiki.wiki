@@ -51,7 +51,7 @@
 </h2>
 <p>法国内政部长卡泽纳夫表示，在巴黎连环袭击案导致129人死亡后，欧洲国家必须在恐怖威胁面前“觉醒”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_uk_french_ship_rescue" target="bbc-mirror">法邮轮南大西洋失火 英军救起数百人</a>
 </h2>
