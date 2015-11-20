@@ -17,6 +17,48 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H9Lf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马里丽笙酒店遭袭：170名人质中80余人获释</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）马里内政部官员周五（11月20日）对德新社表示，被挟持的170名人质中目前已经有超过80人获救。马里ORTM电台同样对此进行了报道。</p>
+<p>
+本周五的袭击发生在西非国家马里首都巴马科（Bamako）的丽笙酒店（Radisson Blu）。消息人士和酒店经营者称，袭击者在酒店内劫持了170人。</p>
+<p>
+据路透社援引一名安保人员称，马里特警在中欧时间午间采取突击行动，冲入了酒店。路透社此前报道称，枪手释放了一些人质，其中包括可以背诵《古兰经》的人。</p>
+<p>
+目前，袭击者身份不明。消息人士称，约10名持枪者闯入酒店开枪，并大喊"真主伟大"。该名人士还称，至少有两名保安受伤。<br><br><strong>“中国游客被困”</strong></p>
+<p>
+据新华社报道称，一名中国游客通过微信对该社表示，他和其他多名中国游客被困酒店内。新华社稍后称，至少7名中国旅客被困。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
+<p lang="en" dir="ltr">Cell phone video filmed by Chinese tourist taken hostage in Bamako, <a href="https://twitter.com/hashtag/Mali?src=hash">#Mali</a>. The Chinese national is among 170 trapped
+<a href="https://t.co/0QSaS5wMSs">https://t.co/0QSaS5wMSs</a></p>— China Xinhua News (@XHNews) <a href="https://twitter.com/XHNews/status/667650177453289472">November 20, 2015</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+遭袭击的酒店位于巴马科市区西部，附近有许多政府部门的办公地。丽笙酒店是卡尔森瑞德酒店集团(Carlson Rezidor Hotel Group)旗下的品牌。卡尔森瑞德集团表示，他们获悉有两名枪手袭击了酒店。</p>
+<p>
+BBC援引该集团的声明报道称："根据我们的消息，两名枪手挟持了140名客人和30名员工。"</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18863851/18863929" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18863929_404,00.jpg" alt="Mali Geiselnahme Hotel in Bamako" title="发生人质劫持事件的马里巴马科丽笙酒店"></a>
+<p>发生人质劫持事件的马里巴马科丽笙酒店</p>
+</div> <p>
+截至目前，马里国家安全部的一名发言人向法新社表示，该国安全力量已进入酒店，解救了一些人质。安全部还称，至少有3名人质在“圣战分子”袭击酒店时被杀。</p>
+<p>
+中国驻马里共和国大使馆当日发布信息称，目前警方已封锁（酒店）周围地带。“鉴于近期巴马科治安状况不断恶化，中国驻马里使馆提醒在马中资机构和华侨华人加强安全防范，减少不必要外出，避免前往上述场所及人员聚集区，确保人身安全。 如遇紧急情况，请及时报警并与使馆联系寻求帮助。使馆领事保护电话：00223-78110040，00223-20213597。”　</p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H9Ty?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉诺威火车上的炸弹疑似物：虚惊一场</a>
 </h2>
 <p>
@@ -64,7 +106,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9MK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东盟峰会将宣布经济共同体启动</a>
 </h2>
@@ -296,7 +338,7 @@ BBC援引该集团的声明报道称："根据我们的消息，两名枪手挟�
 中国驻马里共和国大使馆当日发布信息称，目前警方已封锁（酒店）周围地带。“鉴于近期巴马科治安状况不断恶化，中国驻马里使馆提醒在马中资机构和华侨华人加强安全防范，减少不必要外出，避免前往上述场所及人员聚集区，确保人身安全。 如遇紧急情况，请及时报警并与使馆联系寻求帮助。使馆领事保护电话：00223-78110040，00223-20213597。”　</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9Lf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马里豪华酒店遭袭 “有多名中国游客被困”</a>
 </h2>
@@ -318,7 +360,7 @@ BBC援引该集团的声明报道称："根据我们的消息，两名枪手挟�
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9LC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众供应商博世也因“柴油门”被查</a>
 </h2>
@@ -994,36 +1036,6 @@ rechts
 <p>
 今年3月，"博科圣地"已经宣布效忠"伊斯兰国"。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H8hz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎恐袭主谋被证实身亡</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）《华盛顿邮报》最初援引两名欧洲高级情报人员消息称巴黎袭击案主要嫌疑犯阿巴伍德（Abdelhamid Abaaoud）已身亡，但没有透露更多细节。巴黎检察院周四下午证实了该消息。检察官莫林（François Molins）前一天表示，巴黎郊区圣丹尼斯（Saint-Denis)反恐行动逮捕的人中没有比利时籍的阿巴伍德，也没有在逃的涉嫌袭击者阿布德斯拉姆（Salah Abdeslam）。但他同时强调，这次反恐行动中被打死的嫌疑人还没有验证出身份。</p>
-<p>
-先前，警方从窃听到的电话中得到了阿巴伍德逗留在圣丹尼斯一处公寓里的线索。这位28岁的比利时人曾在叙利亚为"伊斯兰国"作战，之前生活在布鲁塞尔穆斯林移民聚居区莫伦比克（Molenbeek）。</p>
-<p>
-<b>重大突破</b></p>
-<p>
-警方在圣丹尼斯的突击行动持续了7小时，共向该建筑物射出了约5000发子弹。之前，附近的居民被紧急疏散。该行动也可能让恐怖分子新的袭击计划落了空。检察官莫林表示，从他们的武装、组织以及顽抗到底的决心来看，这些人可能将发动新的袭击。突袭行动中，一名女子在公寓内引爆自杀式炸弹身亡。另一名男子被子弹和弹片击中。这名男子后被证实为阿巴乌德。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18861391/18857534" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18857534_404,00.jpg" alt="Frankreich Schießerei bei Polizeiaktion in Saint-Denis Paris" title="法国警方在巴黎郊区圣丹尼斯展开行动"></a>
-<p>法国警方在巴黎郊区圣丹尼斯展开行动</p>
-</div> <p>
-<b>汉诺威曾是恐怖份子袭击目标</b></p>
-<p>
-据德国《图片报》本周四报道，周二（11月17日）18:33分,德国内政部接到了有关恐怖份子将在举办德荷友谊赛的汉诺威球场发动袭击的情报。该情报基于一家外国情报机构掌握的线索：恐怖份子计划用救护车将炸弹偷运到球场，恐怖份子头目将混入观众中进入球场并拍摄袭击画面。此外，袭击者还计划午夜时在汉诺威火车站制造袭击。</p>
-<p>
-周二晚11点，警方确实在汉诺威火车站发现爆炸装置并对其进行了引爆。</p>
-<p>
-周三，瑞典当局也对一名未公布身份者下达了逮捕令并且提高了安全警戒级别。丹麦和挪威也提高了安全级别。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
