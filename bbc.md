@@ -63,7 +63,7 @@
 </h2>
 <p>法国检查官表示，在巴黎北郊圣德尼区公寓楼中搜寻与上周巴黎袭击有关的犯罪现场的警察找到了第三具尸体。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_nkorea_skorea_talks" target="bbc-mirror">韩朝双方将举行高层预备会谈</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>中共总书记习近平星期五（11月20日）出席在北京举行的纪念中共前领导人胡耀邦100周年诞辰座谈会并发表了讲话。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151120_russia_china_tatarstan_investment" target="bbc-mirror">走进俄国：锐意吸引中国投资的鞑靼斯坦</a>
 </h2>
