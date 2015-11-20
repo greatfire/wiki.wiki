@@ -21,13 +21,13 @@
 </h2>
 <p>马里首都巴马科市中心的丽笙酒店星期五（11月20日）早发生枪战，并发生人质劫持事件，其中有多名中国旅客被困。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里酒店发生劫持其中有数名中国人质</a>
 </h2>
 <p>马里首都巴马科市中心的丽笙酒店星期五（11月20日）早发生枪战，并发生人质劫持事件，其中有多名中国旅客被困。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151120_hu_yaobang_100" target="bbc-mirror">习近平出席胡耀邦百年诞辰座谈会</a>
 </h2>
