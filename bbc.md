@@ -63,7 +63,7 @@
 </h2>
 <p>波兰变天了。原来的执政党提升了经济、创造了就业，为什么被选民一脚踢开呢？故事，还是从那个国产苹果说起吧……</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151120_china_xinjiang" target="bbc-mirror">观察：新疆最新袭击案报道的背后</a>
 </h2>
