@@ -21,7 +21,7 @@
 </h2>
 <p>2015年11月7日在新加坡举行的“马习会”成为台湾社会的关注焦点。BBC中文网特别走访了数位来自台湾不同地区的大学生，了解他们对“马习会”的看法。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_russia_syria_raids" target="bbc-mirror">俄罗斯加强对叙利亚境内IS目标空袭</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>新加坡国家法院曾在上个月认定，这个犯罪团伙滥用教会资金，用来打造教会创始人康希的妻子何耀珊的音乐事业。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151120_afc_china_uae" target="bbc-mirror">亚冠杯：广州恒大决战阿赫利为中国足球争胜</a>
 </h2>
@@ -50,6 +50,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostage" target="bbc-mirror">马里官员：劫持枪手的手中已无人质</a>
 </h2>
 <p>马里政府的一名部长说，一度在丽笙酒店劫持170名人质的枪手手中已经没有人质。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostage" target="bbc-mirror">马里酒店袭击中3名中国人遇难</a>
+</h2>
+<p>联合国官员说，马里袭击事件导致至少27人死亡。中国驻马里使馆说，3名中国公民遇难。</p>
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
@@ -75,43 +81,43 @@
 </h2>
 <p>马里首都巴马科市中心的丽笙酒店星期五（11月20日）发生人质劫持事件，170多人被扣为人质，特种部队冲入酒店，目前已有80人获释。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里首都一家酒店发生人质挟持事件</a>
 </h2>
 <p>马里首都巴马科市中心的丽笙酒店星期五（11月20日）早发生枪战，并发生人质劫持事件，其中有多名中国旅客被困。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里人质事件:不放过任何人质劫持者</a>
 </h2>
 <p>马里内政部长特拉奥雷在酒店外召开的新闻发布会上说，他们已经封锁了饭店的所有出口，将不会放过任何一个人质劫持者。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里当局证实打死三名人质劫持者</a>
 </h2>
 <p>马里当局证实，他们打死了三名人质劫持者。目前特种部队已经封锁了饭店的所有出口。饭店里仍有138人被困在里面。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里国家媒体说酒店80人质获得释放</a>
 </h2>
 <p>马里首都巴马科市中心的丽笙酒店星期五（11月20日）早发生人质劫持事件，目前已有80人质获释。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里当局表示“不放过任何人质劫持者”</a>
 </h2>
 <p>马里内政部长特拉奥雷在酒店外召开的新闻发布会上说，他们已经封锁了饭店的所有出口，将不会放过任何一个人质劫持者。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里酒店发生劫持其中有数名中国人质</a>
 </h2>
 <p>马里首都巴马科市中心的丽笙酒店星期五（11月20日）早发生枪战，并发生人质劫持事件，其中有多名中国旅客被困。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151120_hu_yaobang_100" target="bbc-mirror">习近平出席胡耀邦百年诞辰座谈会</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151120_britain_focus_sugar" target="bbc-mirror">漫话英伦：一代英国人面对的“甜蜜杀手”</a>
 </h2>
 <p>一听汽水饮料一饮而尽，爽！你等于把10小勺糖也跟着灌进了肚里，了得！</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151120_press_australia_china_land_port" target="bbc-mirror">英媒：澳否决中企收购案　北京能力受质疑</a>
-</h2>
-<p>英媒20日主要中国相关消息：澳大利亚否决中企收购牧场交易；北京经济管理能力受质疑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

@@ -892,7 +892,7 @@ BBC援引该集团的声明报道称："根据我们的消息，两名枪手挟�
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9LC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众供应商博世也因“柴油门”被查</a>
 </h2>
@@ -926,7 +926,7 @@ BBC援引该集团的声明报道称："根据我们的消息，两名枪手挟�
 本周五（11月20日），美国要求大众汽车公司就如何解决尾气作假问题发表声明的最后期限已到。加州环保局负责人尼科尔斯警告说，如果大众不能遵守所达成的协议，很有可能就必须禁止所有受到影响的车辆上路行驶。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9JO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">贝肯鲍尔打破沉默  斥德足协掌门人“啥水平”</a>
 </h2>
