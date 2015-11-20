@@ -58,7 +58,7 @@
 周五在布鲁塞尔的会议还有一个中心内容，那就是各国情报机构加强在潜在恐怖分子、伊斯兰极端分子和所谓的危险人物相关信息上的交流共享。欧盟内政事务专员阿夫拉莫普洛斯（Dimitris Avramopoulos）证实，目前在28个欧盟国家中，只有五国实行了恐怖分子信息交流。各国部长一致认为，这一局面必须改变。不过，有关各成员国是否会真的愿意交出一些国家机密信息的怀疑也不无道理。阿夫拉莫普洛斯也承认，"统一的欧盟情报机构还只是一个远景概念"。</p>
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9US?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港区议会选举：占领过后 选情难料</a>
 </h2>
@@ -112,7 +112,7 @@ rechts
 他指出，"伞兵"的出现或对建制派有牵制作用，但他们参选人数不多，动员能力有限，而区议会选举着重根深柢固的地区服务，若他们是"空降""出选，对选战未必有太大影响。他更看淡泛民主派选情，"若保得住现届议席数目，已经当赢。到底有多少人会受到雨伞运动刺激走出来，投票支持民主派，这确实是个未知之数。"</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9qP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎血腥恐袭一周后</a>
 </h2>
@@ -273,7 +273,7 @@ rechts
 <em>[摘编自其他媒体的内容，不代表德国之声的立场或观点]</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9aK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆选战遭袭女市长正式就任</a>
 </h2>
@@ -413,7 +413,7 @@ rechts
 <strong>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9Lf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马里丽笙酒店袭击事件：人质获释</a>
 </h2>
