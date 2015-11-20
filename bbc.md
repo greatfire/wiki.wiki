@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_paris_st_denis_3rd_body" target="bbc-mirror">巴黎袭击：警方突袭公寓发现第三具尸体</a>
+</h2>
+<p>法国检查官表示，在巴黎北郊圣德尼区公寓楼中搜寻与上周巴黎袭击有关的犯罪现场的警察找到了第三具尸体。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_nkorea_skorea_talks" target="bbc-mirror">韩朝双方将举行高层预备会谈</a>
 </h2>
 <p>朝鲜向韩国提议26日在板门店举行促进当局会谈的预备接触，韩国统一部立刻答应。</p>
@@ -123,19 +129,13 @@
 </h2>
 <p>据新疆天山网说，新疆警方打掉今年9月制造拜城煤矿袭击案的警方所称的“暴恐”团伙，并打死28名团伙成员。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_south-china-sea_summit_china" target="bbc-mirror">南海争端预料将笼罩本周末东亚峰会</a>
 </h2>
 <p>东亚峰会将于本周末在马来西亚吉隆坡召开，中国与东南亚多个邻国就南海岛礁主权产生的争端预料将成为峰会挥之不去的话题。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_paris_attacks_france_eu" target="bbc-mirror">巴黎袭击案：法国呼吁欧洲在威胁面前“觉醒”</a>
-</h2>
-<p>法国内政部长卡泽纳夫表示，在巴黎连环袭击案导致129人死亡后，欧洲国家必须在恐怖威胁面前“觉醒”。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
