@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151120_video_100w_london_chinese_entrepreneurs" target="bbc-mirror">巾帼百名系列：伦敦华裔女性谈海外创业</a>
+</h2>
+<p>BBC“巾帼百名” 系列节目上演，BBC中文将目光投向在伦敦的华裔女性，听听她们的创业故事和心得。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_nkorea_skorea_talks" target="bbc-mirror">韩朝双方将举行高层预备会谈</a>
 </h2>
 <p>朝鲜向韩国提议26日在板门店举行促进当局会谈的预备接触，韩国统一部立刻答应。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_paris_attacks_france_eu" target="bbc-mirror">巴黎袭击案：法国呼吁欧洲在威胁面前“觉醒”</a>
 </h2>
 <p>法国内政部长卡泽纳夫表示，在巴黎连环袭击案导致129人死亡后，欧洲国家必须在恐怖威胁面前“觉醒”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_uk_french_ship_rescue" target="bbc-mirror">法邮轮南大西洋失火 英军救起数百人</a>
-</h2>
-<p>法国邮轮“北冕”号驶至南大西洋英国的福克兰群岛附近海域时失火，官员与船公司表示，英国军方协助救起347名乘客与船员。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
