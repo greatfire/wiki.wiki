@@ -21,7 +21,7 @@
 </h2>
 <p>马里政府的一名部长说，一度在丽笙酒店劫持170名人质的枪手手中已经没有人质。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151120_video_100w_london_chinese_entrepreneurs" target="bbc-mirror">巾帼百名系列：伦敦华裔女性谈海外创业</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>一听汽水饮料一饮而尽，爽！你等于把10小勺糖也跟着灌进了肚里，了得！</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151120_press_australia_china_land_port" target="bbc-mirror">英媒：澳否决中企收购案　北京能力受质疑</a>
 </h2>
 <p>英媒20日主要中国相关消息：澳大利亚否决中企收购牧场交易；北京经济管理能力受质疑。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151120_fooc_poland_apple" target="bbc-mirror">记者来鸿：吃个国产苹果  聊聊国家大事</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>珠三角经济圈的广东要从传统的制造大省向制造强省转变，企业转型迫在眉睫。不少企业已经将机器人引入生产线，但“机器换人”背后给员工带来的失业担忧在所难免。而摆在企业面前的机器的精准和劳工成本之间的博弈还在继续。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151120_china_xinjiang_security" target="bbc-mirror">新疆天山网：警方击毙28名“暴恐”团伙成员</a>
 </h2>
