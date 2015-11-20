@@ -17,6 +17,97 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H9Fz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国向联合国安理会提交反恐决议草案</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E5%BB%B6%E9%95%BF%E7%B4%A7%E6%80%A5%E7%8A%B6%E6%80%81-%E6%AF%99%E5%91%BD%E5%87%B6%E5%AB%8C%E6%88%96%E7%AD%96%E5%88%92%E6%9B%B4%E5%A4%9A%E8%A2%AD%E5%87%BB/a-18863228" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国延长紧急状态 毙命凶嫌或策划更多袭击 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>巴黎恐怖袭击的主谋之一阿布伍德被证实在周三的警方缉捕行动中丧生，调查方指其可能参与了更多的恐怖袭击策划。周四，法国国民议会通过法案，将紧急状态延长3个月。
+(19.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E8%BF%91%E9%83%8A%E5%8F%8D%E6%81%90%E8%A1%8C%E5%8A%A8-%E5%87%BB%E6%AF%992%E4%BA%BA%E6%8D%95%E8%8E%B78%E4%BA%BA/a-18857000" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">巴黎近郊反恐行动 击毙2人捕获8人</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周三，法国警方在巴黎近郊圣丹尼斯展开的反恐行动中共逮捕了8人，但当中并没有被认为是恐怖袭击幕后策划人的名比利时人阿巴乌德。 (18.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>(德国之声中文网) 法国递交的提案中强烈谴责了巴黎发生的恐怖袭击，并呼吁各国加强合作，努力打击伊斯兰国。而在此之前，法国总统奥朗德已经宣布将扩大对"伊斯兰国"武装势力的打击范围。法军一名发言人表示，巴黎恐怖袭击后，法国发动的三轮空袭已经摧毁了"伊斯兰国"的35个目标。</p>
+<p>
+目前，法国海军"戴高乐号"航母正在赶赴地中海东部海域，计划在数天后进入战斗状态，加入对"伊斯兰国"的空袭。</p>
+<p>
+法国驻联合国代表团一发言人表示，法国希望提交的决议草案能够尽快获得通过。英国驻联合国大使里克罗夫特(Matthew Rycroft)对此充满信心，他说："法国的提案将重点放在了容易取得共识的领域。"</p>
+<p>
+而就在此前一天，俄罗斯已经抢先一步提交了一份叙利亚问题的决议草案。不过该提案要求各方与阿萨德政权进行合作，因此不少安理会成员国对此都无法接受。尤其是西方国家一直在指责俄罗斯，认为其目的在于扶持阿萨德政权打击温和反对派，而非真正打击伊斯兰国。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18863499/18862511" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18862511_404,00.jpg" alt="Frankreich Flugzeugträger Charles-de-Gaulle in Toulon" title="法国海军戴高乐号航母周三从土伦军港"></a>
+<p>法国海军戴高乐号航母周三从土伦军港</p>
+</div> <p>
+<b>美国众议院欲提高难民入美门槛</b></p>
+<p>
+持续近五年的叙利亚危机已经造成大约25万人丧生。这也是目前欧洲难民危机的最主要成因--1100万叙利亚人流离失所，其中大约有400万人逃亡国外。</p>
+<p>
+本周四，美国国会众议院以289票对137票决定，仅在严格的检查与审核后方才接纳叙利亚以及伊拉克的难民入境。目前，在野的共和党在众议院内占多数；即便总统奥巴马反对这项决定，此次压倒性多数的表决也能够绕开总统的否决权。该决定现在还有待参议院批准。</p>
+<p>
+奥巴马总统希望在2016年秋天之前接纳大约1万名叙利亚难民。而根据众议院目前通过的决议，只有在联邦情报局、国土安全部以及联邦情报总监都确认不会威胁美国安全的情况下，方才能够接纳难民。众议院议长莱恩 (Paul Ryan) 表示，美国政府目前还无法证实难民不会危害国家安全。</p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1H9Fn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新疆警方击毙28名境外操控的"暴恐"成员</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）《新疆日报》周五（11月20日）引述当局的话称，被剿灭的"暴恐"团伙今年9月在新疆阿克苏拜城县一座山区煤矿发动袭击，导致16人死亡，18人受伤。</p>
+<p>
+新疆门户网站《天山网》报道称，自今年9月份开始，新疆当局每天动用逾万人警力对逃窜至深山的这批武装分子进行围剿。经过56天的作战，除1人投降外，警方在11月12日击毙全部凶徒。</p>
+<p>
+报道称，调查发现，这是一宗由境外极端组织直接指挥的恐怖袭击案件。</p>
+<p>
+香港媒体引述新疆警方的调查称，2008年起，该组织成员收看极端宗教影片，形成宗教极端思想。案发前曾多次与境外极端组成成员联络。甚至在新疆警方追逃期间多次向境外组织汇报，请求"战术"指导。</p>
+<p>
+美国自由亚洲电台早前报道，9月18日凌晨，新疆阿克苏地区拜城县发生的严重暴力袭击事件，曾导致50人死亡，其中包括5名警察，另有50人受伤。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18863487/17467810" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17467810_401,00.jpg" alt="China Bahnhof Kunming Anschlag" title="2014年3月，昆明火车站发生暴力恐怖袭击事件"></a>
+<p>2014年3月，昆明火车站发生暴力恐怖袭击事件</p>
+</div> <p>
+<strong>暴力不断</strong></p>
+<p>
+新疆生活着说突厥语的维族人，数十年来该地区传统的习俗和文化信仰遭到北京的压迫。西部省份新疆不断有暴力发生。北京则将反政府武装视为恐怖分子。</p>
+<p>
+中国当局表示其在新疆打击恐怖分子，而人权组织、流亡组织表示，北京对新疆的镇压是引发骚乱的原因。</p>
+<p>
+过去三年中，新疆因为镇压而引发的动乱已导致数百人死亡，其中大部分是维吾尔人。</p>
+<p>
+2014年3月，昆明火车站发生的暴力恐袭事件造成31人死亡，4名袭击者当场被击毙。官方媒体甚至把昆明火车站的暴力袭击称为中国的"911"。而在两个月后在乌鲁木齐发生的汽车炸弹袭击事件，则造成39人死亡。</p>
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H9CO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">申根区拟引入系统性外部边境检查</a>
 </h2>
 <p>
@@ -73,7 +164,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H99z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：强势中国遭遇美国战舰外交</a>
 </h2>
@@ -875,82 +966,6 @@ rechts
 <p>
 虽然习近平就中国人质遇害作出了强硬表态，但是目前依然没有迹象表明，中国将会在叙利亚问题上转变其立场。北京方面一直表示，叙利亚人民需要寻求一政治解决方案。而在联合国安理会，中国已经多次与俄罗斯一起对叙利亚问题决议投出反对票。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H7ZA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎近郊反恐行动 击毙2人捕获8人</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)此前有法国媒体报道，被捕的一名嫌犯很可能就是来自比利时的阿巴乌德(Abdelhamid Abaaoud)，他被认为是上周五巴黎袭击事件的策划人之一。这名具有摩洛哥血统的极端伊斯兰主义者此前曾居住在布鲁塞尔的问题街区莫伦贝克(Molenbeek)，还曾前往叙利亚参加过"伊斯兰国"的"圣战"。今年1月比利时东部小镇韦尔维耶(Verviers)一起被及时挫败的恐怖袭击中，阿巴乌德也被认为是恐怖分子团伙的头目。</p>
-<p>
-警方与嫌犯的交火大约发生在4:30与5:30之间，空中还有直升机盘旋警戒。镇上的大片区域已经被警方封锁，民众被呼吁留在家中切勿外出。当地的学校以及其他公共机构周三被关闭一天，前往圣丹尼斯的公共交通也已经被切断。警方反恐行动一直持续到中午约11:30左右。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18857000/18857521" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18857521_404,00.jpg" alt="Frankreich Schießerei bei Polizeiaktion in Saint-Denis Paris" title="多名警察在交火中受伤"></a>
-<p>多名警察在交火中受伤</p>
-</div> 
-<p>
-检察方表示，被捕的嫌疑人共有8名，还有两名嫌疑人在行动中丧生。其中一名女性嫌疑人在特警展开强攻时引爆了身上的炸弹，随后特警在爆炸现场还发现了另一具尸体体。但在被逮捕的8名嫌疑人中，并没有阿巴乌德。截至发稿，多处中弹的嫌疑人尸体身份尚未被确认。</p>
-<p>
-巴黎地区的检察官穆兰（François Molins）周三晚间对媒体表示，当天的缉捕行动可能阻止了一起新的恐怖袭击的发生。因为，显然有可能制造新的袭击的“又一个恐怖分子团伙被起获”。他说根据缴获的武器、这个团伙有组织的结构及其果断的行动来判断，恐怖分子已经做好了实施袭击的准备。</p>
-<p>
-<b>法航客机紧急改降</b></p>
-<p>
-就在警方在圣丹尼斯展开行动前几个小时，两架正分别由美国洛杉矶以及华盛顿飞往巴黎的法航客机受到匿名人士的炸弹威胁，因而紧急改降盐湖城以及加拿大的哈利法克斯。法国航空公司称，收到匿名威胁后，公司出于安全考虑指挥两架飞机就近改降。目前，两个航班上的全部乘客都已经安全地离开了飞机。机场当地警方则对飞机进行了仔细的检查，所有乘客以及行李也重新接受了安检；不过最终警方并没有发现炸弹线索，旅客也重新登机准备继续前往法国的行程。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18857000/18830797" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18830797_404,00.jpg" alt="Charles de Gaulle Flugzeugträger Frankreich " title="戴高乐号航母启程"></a>
-<p>戴高乐号航母启程</p>
-</div> 
-<p>
-<strong>法国准备延长紧急状态三个月</strong></p>
-<p>
-法国政府发言人勒福尔(Stéphane Le Foll)周三对外界表示，内阁已经起草了一份草案，准备将目前实施的紧急状态再延长3个月。本周四，法国国民议会将对该草案进行表决；法国参议院也将在周五对此案进行审议。按照法国的法律，持续12天以上的紧急状态必须经由国会上下两院批准方可实行。</p>
-<p>
-周三中午，法国海军唯一的航母“戴高乐号”从南部的土伦军港启航，开赴前线打击盘踞在叙利亚以及伊拉克的“伊斯兰国”极端武装分子。早在两周前，总统奥朗德就宣布要再次派遣“戴高乐号”前往中东地区空袭极端伊斯兰组织。英国国防大臣法伦(Michael Fallon)则表示，皇家海军驱逐舰“保卫者号”将在地中海东部海域与“戴高乐号”组成编队，加强后者的防空力量。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H8dz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：不无“私心”的“秀肌肉”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）新一轮APEC峰会召开之际，德国《法兰克福汇报》发表了题为"美国和中国准备就绪"（Amerikaner und Chinesen bringen sich in Stellung）的文章。指出，APEC经济峰会召开之前，双方就开始了相互"秀肌肉"的行动。贸易协定和战舰是实力的体现。</p>
-<p>
-文章在开头写道："美国国防部长卡特(Ashton Carter)一般来说考虑更多的是武器，而不是贸易。但贸易协定有些时候也是有用的：他表示，那个在欧洲几乎不受人注意的"跨太平洋伙伴关系协定"（TPP）的重要性，就好比在中国海岸线新部署一艘航空母舰。"<br></p>
-<p>
-文章随后关注奥巴马抵达菲律宾后，首先参观美国赠送给菲律宾的"德尔毕拉尔"号护卫舰所传递出的象征意义。随后又关注习近平和奥巴马在G20峰会后的再次见面，以及中美两国在太平洋地区的战略冲突。指出："当美国人和中国人，或者说中国人和日本人像这几周以来，在海上或空中相遇的时候，摩擦就会显现。美国轰炸机的飞越，或者派军舰进入中国声称拥有主权的南海海域其实都是表面文章。更重要的是奥巴马的贸易条约：凭着TPP，12个国家聚集在美国周围。其中包括日本，但不包括中国……对于奥巴马来说，这个贸易协定是美国重返亚洲战略的核心组成部分。"</p>
-<p>
-作者继续写道："中国人凭着成立亚洲基础设施投资银行（AIIB）再次表明，它拥有怎样的影响力。因为事到如今，包括英国或者德国在内的许多美国的西方伙伴国都加入了这一新成立的开发银行。它的成立削弱了由中国的对手--日本和美国领导的亚洲开发银行（ADB）的主导地位。通过亚投行，中国获得了一个在太平洋地区结识朋友，让人对其有所依赖的金融工具。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18861143/18857217" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18857217_401,00.jpg" alt="Philippinen Apec Gipfel in Manila Xi Jinping" title="习近平在APEC峰会上不想谈南中国海领土争端的问题"></a>
-<p>习近平在APEC峰会上不想谈南中国海领土争端的问题</p>
-</div> <p>
-文章最后写道："在过去的时间里，随着一次次APEC峰会的召开，中国越来越强。但今年却有所变弱：因为它在一个高水平的基础上迎来了25年来最低的经济增长率。日本首相安倍也是带着重担赴会，因为他的国家又陷入萧条。于此相对的是，奥巴马却可以在他出席的最后一届APEC峰会上宣布美国经济复苏的消息。所以，习近平这几天也会强调，中国经济不会放缓，会带动整个地区。奥巴马则在过去几周内已经证明了美国在这一地区内的实力--用真枪实炮的战舰以及拥有同等攻击力的贸易协定。"</p>
-<p>
-<b>"美国保护神"</b></p>
-<p>
-德国《商报》同时也关注APEC峰会上的中美角力。发表了题为"美国保护神"（Der amerikanische Schutzpatron）的文章。指出，美国总统奥巴马要在APEC峰会上表现出和盟友的团结--这样做也不是没有私心的。<br></p>
-<p>
-文章首先也关注奥巴马抵达菲律宾后，首先参观美国赠送给菲律宾的"德尔毕拉尔"号护卫舰的举动，并写道："登舰拜访是另一种表态，表明亚太经济体（APEC）在马尼拉召开的这次会议不仅仅和经济合作有关。奥巴马和习近平于本周三及周四和其它19个国家的政府领导人坐在一起时，这些政治人物总是会说到南中国海上的岛屿争端：中国对这一海域的80%声称拥有主权。而该海域对全球货物运输来说有着至关重要的意义。中国政府虽然多次表示，不会在此次峰会上谈及这个问题。但奥巴马的安全事务顾问赖斯（Susan Rice）已经宣称，她认为岛屿主权争端是此次APEC峰会的'中心议题'。"</p>
-<p>
-作者指出："在峰会召开之前，奥巴马就加强了威胁的攻势：他向目标水域派遣了一艘驱逐舰，不久后又让两架战略轰炸机飞过有争议岛屿附近地区。如此一来，奥巴马在政治上也突出强调了他多次提出的重返亚洲战略。"</p>
-<p>
-<em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">[摘编自其他媒体的内容，不代表德国之声的立场或观点]</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
