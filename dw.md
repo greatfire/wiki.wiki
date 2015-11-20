@@ -17,6 +17,54 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H9Lf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马里丽笙酒店袭击事件：3名中国人遇难</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）法新社援引马里安全官员称，已没有人质被控制在袭击者手中。据美联社报道，这起袭击事件造成至少27人丧生。据中国官媒援引驻马里大使馆消息，遇难者中包括3名中国公民。</p>
+<p>
+与“基地”组织有关联的极端伊斯兰武装“莫拉比顿”（al-Mourabitoun）周五在推特上声称，对袭击事件负责。</p>
+<p>
+法国国防部长表示，该袭击很可能是该臭名昭著的武装组织进行的，但他并不完全确定。</p>
+<p>
+“莫拉比顿”成立于大约两年前，其总部在撒哈拉沙漠，其头目是前“基地”武装分子。该组织之前也声称，对马里数起恶性袭击事件负责，其中包括8月对马里中部塞瓦雷一家酒店的袭击，该袭击当时造成了17人丧生。</p>
+<p>
+<strong>豪华酒店遭伊斯兰极端分子袭击</strong></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18863851/18863929" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18863929_404,00.jpg" alt="Mali Geiselnahme Hotel in Bamako" title="发生人质劫持事件的马里巴马科丽笙酒店"></a>
+<p>发生人质劫持事件的马里巴马科丽笙酒店</p>
+</div> <p>
+周五的袭击发生在西非国家马里首都巴马科（Bamako）的丽笙酒店（Radisson Blu）。马里是前法国殖民地，一周前，巴黎发生了震惊世界的恐怖袭击，造成至少130人丧生、数百人受伤。</p>
+<p>
+据消息人士和酒店经营者称，袭击者在酒店内劫持了170人。多名持枪者闯入酒店开枪，并大喊"真主伟大"。马里特警在中欧时间午间采取突击行动，冲入了酒店。<br><br><strong>“中国游客被困”</strong></p>
+<p>
+新华社此前报道称，一名中国游客通过微信对该社表示，他和其他多名中国游客被困酒店内。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
+<p lang="en" dir="ltr">Cell phone video filmed by Chinese tourist taken hostage in Bamako, <a href="https://twitter.com/hashtag/Mali?src=hash">#Mali</a>. The Chinese national is among 170 trapped
+<a href="https://t.co/0QSaS5wMSs">https://t.co/0QSaS5wMSs</a></p>— China Xinhua News (@XHNews) <a href="https://twitter.com/XHNews/status/667650177453289472">November 20, 2015</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+事发后，中国驻马里大使馆人员在电话中对德国之声表示，大约有8名中国人困在酒店中，领事保护人员当时已在前方进行救援。</p>
+<p>
+遭袭击的酒店位于巴马科市区西部，附近有许多政府部门的办公地。丽笙酒店是卡尔森瑞德酒店集团(Carlson Rezidor Hotel Group)旗下的品牌。</p>
+<p>
+中国驻马里共和国大使馆当日发布信息称，警方在事发后封锁了（酒店）周围地带。</p>
+<p>
+“鉴于近期巴马科治安状况不断恶化，中国驻马里使馆提醒在马中资机构和华侨华人加强安全防范，减少不必要外出，避免前往上述场所及人员聚集区，确保人身安全。 如遇紧急情况，请及时报警并与使馆联系寻求帮助。”　</p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H9qm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">火烧眉毛 欧盟内政部长决定加强边检</a>
 </h2>
 <p>
@@ -58,7 +106,7 @@
 周五在布鲁塞尔的会议还有一个中心内容，那就是各国情报机构加强在潜在恐怖分子、伊斯兰极端分子和所谓的危险人物相关信息上的交流共享。欧盟内政事务专员阿夫拉莫普洛斯（Dimitris Avramopoulos）证实，目前在28个欧盟国家中，只有五国实行了恐怖分子信息交流。各国部长一致认为，这一局面必须改变。不过，有关各成员国是否会真的愿意交出一些国家机密信息的怀疑也不无道理。阿夫拉莫普洛斯也承认，"统一的欧盟情报机构还只是一个远景概念"。</p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9US?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港区议会选举：占领过后 选情难料</a>
 </h2>
@@ -112,7 +160,7 @@ rechts
 他指出，"伞兵"的出现或对建制派有牵制作用，但他们参选人数不多，动员能力有限，而区议会选举着重根深柢固的地区服务，若他们是"空降""出选，对选战未必有太大影响。他更看淡泛民主派选情，"若保得住现届议席数目，已经当赢。到底有多少人会受到雨伞运动刺激走出来，投票支持民主派，这确实是个未知之数。"</p>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9qP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎血腥恐袭一周后</a>
 </h2>
@@ -235,7 +283,7 @@ rechts
 按照媒体报道，实际上，阿布拉森以往的生活习惯与穆斯林的生活习惯有很大区别，直到最近，巴黎东北部塞纳-圣但尼省（Seine-Saint-Denis）还对阿布拉森因涉嫌贩毒展开调查。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9m3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：北京对樊京辉被杀作何反应？</a>
 </h2>
@@ -844,7 +892,7 @@ BBC援引该集团的声明报道称："根据我们的消息，两名枪手挟�
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9LC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众供应商博世也因“柴油门”被查</a>
 </h2>
@@ -878,7 +926,7 @@ BBC援引该集团的声明报道称："根据我们的消息，两名枪手挟�
 本周五（11月20日），美国要求大众汽车公司就如何解决尾气作假问题发表声明的最后期限已到。加州环保局负责人尼科尔斯警告说，如果大众不能遵守所达成的协议，很有可能就必须禁止所有受到影响的车辆上路行驶。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9JO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">贝肯鲍尔打破沉默  斥德足协掌门人“啥水平”</a>
 </h2>
@@ -909,62 +957,6 @@ BBC援引该集团的声明报道称："根据我们的消息，两名枪手挟�
 </p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H9Fz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国向联合国安理会提交反恐决议草案</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E5%BB%B6%E9%95%BF%E7%B4%A7%E6%80%A5%E7%8A%B6%E6%80%81-%E6%AF%99%E5%91%BD%E5%87%B6%E5%AB%8C%E6%88%96%E7%AD%96%E5%88%92%E6%9B%B4%E5%A4%9A%E8%A2%AD%E5%87%BB/a-18863228" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国延长紧急状态 毙命凶嫌或策划更多袭击 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>巴黎恐怖袭击的主谋之一阿布伍德被证实在周三的警方缉捕行动中丧生，调查方指其可能参与了更多的恐怖袭击策划。周四，法国国民议会通过法案，将紧急状态延长3个月。
-(19.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E8%BF%91%E9%83%8A%E5%8F%8D%E6%81%90%E8%A1%8C%E5%8A%A8-%E5%87%BB%E6%AF%992%E4%BA%BA%E6%8D%95%E8%8E%B78%E4%BA%BA/a-18857000" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">巴黎近郊反恐行动 击毙2人捕获8人</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周三，法国警方在巴黎近郊圣丹尼斯展开的反恐行动中共逮捕了8人，但当中并没有被认为是恐怖袭击幕后策划人的名比利时人阿巴乌德。 (18.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>(德国之声中文网) 法国递交的提案中强烈谴责了巴黎发生的恐怖袭击，并呼吁各国加强合作，努力打击伊斯兰国。而在此之前，法国总统奥朗德已经宣布将扩大对"伊斯兰国"武装势力的打击范围。法军一名发言人表示，巴黎恐怖袭击后，法国发动的三轮空袭已经摧毁了"伊斯兰国"的35个目标。</p>
-<p>
-目前，法国海军"戴高乐号"航母正在赶赴地中海东部海域，计划在数天后进入战斗状态，加入对"伊斯兰国"的空袭。</p>
-<p>
-法国驻联合国代表团一发言人表示，法国希望提交的决议草案能够尽快获得通过。英国驻联合国大使里克罗夫特(Matthew Rycroft)对此充满信心，他说："法国的提案将重点放在了容易取得共识的领域。"</p>
-<p>
-而就在此前一天，俄罗斯已经抢先一步提交了一份叙利亚问题的决议草案。不过该提案要求各方与阿萨德政权进行合作，因此不少安理会成员国对此都无法接受。尤其是西方国家一直在指责俄罗斯，认为其目的在于扶持阿萨德政权打击温和反对派，而非真正打击伊斯兰国。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18863499/18862511" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18862511_404,00.jpg" alt="Frankreich Flugzeugträger Charles-de-Gaulle in Toulon" title="法国海军戴高乐号航母周三从土伦军港"></a>
-<p>法国海军戴高乐号航母周三从土伦军港</p>
-</div> <p>
-<b>美国众议院欲提高难民入美门槛</b></p>
-<p>
-持续近五年的叙利亚危机已经造成大约25万人丧生。这也是目前欧洲难民危机的最主要成因--1100万叙利亚人流离失所，其中大约有400万人逃亡国外。</p>
-<p>
-本周四，美国国会众议院以289票对137票决定，仅在严格的检查与审核后方才接纳叙利亚以及伊拉克的难民入境。目前，在野的共和党在众议院内占多数；即便总统奥巴马反对这项决定，此次压倒性多数的表决也能够绕开总统的否决权。该决定现在还有待参议院批准。</p>
-<p>
-奥巴马总统希望在2016年秋天之前接纳大约1万名叙利亚难民。而根据众议院目前通过的决议，只有在联邦情报局、国土安全部以及联邦情报总监都确认不会威胁美国安全的情况下，方才能够接纳难民。众议院议长莱恩 (Paul Ryan) 表示，美国政府目前还无法证实难民不会危害国家安全。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>

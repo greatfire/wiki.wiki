@@ -27,7 +27,7 @@
 </h2>
 <p>2015年亚足联冠军联赛决赛次回合将于周六在广州进行，广州恒大期望第二度夺冠，阿尔阿赫利则在争取成为四年来首次西亚冠军球队。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostage" target="bbc-mirror">马里酒店已无人质但枪手仍在躲藏</a>
 </h2>
@@ -63,43 +63,43 @@
 </h2>
 <p>马里首都巴马科市中心的丽笙酒店星期五（11月20日）发生人质劫持事件，170多人被扣为人质，特种部队冲入酒店，目前已有80人获释。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里首都一家酒店发生人质挟持事件</a>
 </h2>
 <p>马里首都巴马科市中心的丽笙酒店星期五（11月20日）早发生枪战，并发生人质劫持事件，其中有多名中国旅客被困。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里人质事件:不放过任何人质劫持者</a>
 </h2>
 <p>马里内政部长特拉奥雷在酒店外召开的新闻发布会上说，他们已经封锁了饭店的所有出口，将不会放过任何一个人质劫持者。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里当局证实打死三名人质劫持者</a>
 </h2>
 <p>马里当局证实，他们打死了三名人质劫持者。目前特种部队已经封锁了饭店的所有出口。饭店里仍有138人被困在里面。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里国家媒体说酒店80人质获得释放</a>
 </h2>
 <p>马里首都巴马科市中心的丽笙酒店星期五（11月20日）早发生人质劫持事件，目前已有80人质获释。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里当局表示“不放过任何人质劫持者”</a>
 </h2>
 <p>马里内政部长特拉奥雷在酒店外召开的新闻发布会上说，他们已经封锁了饭店的所有出口，将不会放过任何一个人质劫持者。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里酒店发生劫持其中有数名中国人质</a>
 </h2>
 <p>马里首都巴马科市中心的丽笙酒店星期五（11月20日）早发生枪战，并发生人质劫持事件，其中有多名中国旅客被困。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151120_hu_yaobang_100" target="bbc-mirror">习近平出席胡耀邦百年诞辰座谈会</a>
 </h2>
