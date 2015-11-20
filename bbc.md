@@ -21,13 +21,13 @@
 </h2>
 <p>马里政府的一名部长说，一度在丽笙酒店劫持170名人质的枪手手中已经没有人质。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151120_video_100w_london_chinese_entrepreneurs" target="bbc-mirror">巾帼百名系列：伦敦华裔女性谈海外创业</a>
 </h2>
 <p>BBC“巾帼百名” 系列节目上演，BBC中文将目光投向在伦敦的华裔女性，听听她们的创业故事和心得。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_paris_st_denis_3rd_body" target="bbc-mirror">巴黎袭击：警方突袭公寓发现第三具尸体</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>据新疆天山网说，新疆警方打掉今年9月制造拜城煤矿袭击案的警方所称的“暴恐”团伙，并打死28名团伙成员。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
