@@ -21,7 +21,7 @@
 </h2>
 <p>马里首都巴马科市中心的丽笙酒店星期五（11月20日）早发生枪战，并发生人质劫持事件，其中有多名中国旅客被困。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151120_russia_china_tatarstan_investment" target="bbc-mirror">走进俄国：锐意吸引中国投资的鞑靼斯坦</a>
 </h2>
