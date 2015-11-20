@@ -414,7 +414,7 @@ rechts
 <b><i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></b></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9XC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“IS”利用家用游戏机策划恐袭？</a>
 </h2>
@@ -600,7 +600,7 @@ BBC援引该集团的声明报道称："根据我们的消息，两名枪手挟�
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9MK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东盟峰会将宣布经济共同体启动</a>
 </h2>
