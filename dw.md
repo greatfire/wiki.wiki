@@ -17,6 +17,50 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H9aK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆选战遭袭女市长正式就任</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）何珂（Henriette Reker）出院后与公众第一次见面的地点选择在科隆市路德维希艺术博物馆，她希望以问答的形式将其任职市长的设想介绍给民众。这也是她在市长职位上正式开始工作的第一天。科隆新闻办公室告知，何珂的健康状况恢复的不错，过去几天里，她已在家里开始处理公务。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E4%B8%80%E4%B8%AA%E5%88%86%E8%A3%82%E7%9A%84%E7%A4%BE%E4%BC%9A/a-18792613" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：一个分裂的社会</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>行凶之后，袭击者说，他是为了我们和我们的孩子才这样做的。德国之声记者Felix Steiner认为，难民危机正在以前所未有的方式向德国社会发出挑战。 (20.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%A7%91%E9%9A%86%E5%B8%82%E9%95%BF%E5%80%99%E9%80%89%E4%BA%BA%E9%81%87%E8%A2%AD-%E5%87%BA%E4%BA%8E%E4%BB%87%E5%A4%96%E7%9A%84%E8%A1%8C%E5%87%B6/a-18788611" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">科隆市长候选人遇袭 出于仇外的行凶？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在德国科隆市长选举前一天，一名女独立候选人及其他四人参加宣传活动时遇刺受伤。警方称，作案者是出于“仇外动机”，其行凶与当前的难民政策有关。 (17.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+何珂作为市长的活动日程已安排了一些，其中包括在颁发伯尔奖的仪式上为获奖者赫塔·米勒致赞词。不过，何珂的状况还没有完全进入正常生活状态，头几次的公开活动，都会有特殊的警察保护。</p>
+<p>
+今年10月中旬，这位现年58岁的无党籍人士在竞选科隆市市长的最后一天，遭到一名44岁男子持刀袭击，身受重伤，被送往医院急救。</p>
+<p>
+凶手自首并被逮捕，其罪名是企图谋杀以及多次对他人进行严重的身体伤害。警方调查员认为，犯罪嫌疑人作案出于仇外动机。北威州宪法保护局称，此人是一名油漆工，失业在家，多年来同右翼团伙保持着联系。</p>
+<p>
+当选科隆市长前，何珂担任该市社会事务局局长，她的工作范围包括安置难民。在竞选期间何珂多次强调将难民融入社会的重要性。</p>
+<p>
+10月18日，科隆市长选举揭晓，受到基民盟、自民党以及绿党联合支持的无党派候选人何珂当选，成为科隆历史上第一位女市长。不过当时的她正处在人工休克阶段，但不久后她便在病床上宣誓就任科隆市长一职。</p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H9Yt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：把胡耀邦夺回来？</a>
 </h2>
 <p>
@@ -153,7 +197,7 @@ BBC援引该集团的声明报道称："根据我们的消息，两名枪手挟�
 中国驻马里共和国大使馆当日发布信息称，目前警方已封锁（酒店）周围地带。“鉴于近期巴马科治安状况不断恶化，中国驻马里使馆提醒在马中资机构和华侨华人加强安全防范，减少不必要外出，避免前往上述场所及人员聚集区，确保人身安全。 如遇紧急情况，请及时报警并与使馆联系寻求帮助。使馆领事保护电话：00223-78110040，00223-20213597。”　</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9Ty?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉诺威火车上的炸弹疑似物：虚惊一场</a>
 </h2>
@@ -971,73 +1015,6 @@ rechts
 奥地利总理法伊曼周四对《南德意志报》说，对袭击的答案只能是各国团结、共同打击恐怖主义、捍卫自由。"这个共同体在很多方面都面临挑战。"</p>
 <p>
 他同时提醒，不能在政治对话中将难民与恐怖分子混为一谈。"难民是受害者"，这位社民党总理说。他为德国总理默克尔今年夏天向难民开放边境的政策辩护，称一个看重生命价值、人权和避难权的社会，不会发生人道主义灾难。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H8wY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">斯图加特警民冲突案：示威者获全胜</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）这是一次对五年前备受争议的出动警察制止示威者抗议事件的判决。那天，警方为了驱散示威者近距离动用了高压水龙以及警棍。混乱中，有100多人受伤，其中个别人伤势严重，比如已上了年纪的男子瓦格纳（Dietrich Wagner）被打得几乎失明，而记录他双眼鲜血不止的照片则家喻户晓，成了谴责警方暴力的铁证。因为那一天是星期四，以后人们就称那天为"黑色星期四"。事件发生后，根本不用等五年后法庭判决，老百姓早就有了公论，不仅把当时在巴符州长期执政的基民盟选下台，而且把政治责任者告上了法庭。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%B4%E7%AC%A6%E5%B7%9E%E5%A4%9A%E6%95%B0%E5%85%AC%E6%B0%91%E8%B5%9E%E6%88%90%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B921%E5%B7%A5%E7%A8%8B/a-15561098" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">巴符州多数公民赞成“斯图加特21”工程</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p> (28.11.2011)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%E4%B8%87%E4%BA%BA%E5%86%8D%E6%AC%A1%E7%A4%BA%E5%A8%81%E5%8F%8D%E5%AF%B9%E9%93%81%E8%B7%AF%E6%94%B9%E9%80%A0%E5%B7%A5%E7%A8%8B/a-15223631" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">斯图加特万人再次示威反对铁路改造工程</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p> (09.07.2011)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B921%E9%83%A8%E5%88%86%E6%9A%82%E5%81%9C-%E6%8A%97%E8%AE%AE%E8%80%85%E7%A7%B0%E5%B0%86%E6%8A%97%E4%BA%89%E5%88%B0%E5%BA%95/a-6080817" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">"斯图加特21"部分暂停 抗议者称将抗争到底</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>巴符州州长周二(10月5日)宣布将暂时部分停止斯图加特火车站的拆除工程。但是他同时也指出，暂停并不等于是火车站改建工程下马。工程反对抗议者已经表示将继续进行抗议。
-(05.10.2010)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-对当年的示威者而言，周三的判决不仅是一场司法意义上的胜利，更是一次同权势斗争中的道德胜利。法官的判决明确指出，2010年示威者在斯图加特宫殿花园举行的抗议活动是一次受到德国基本法特别保护的集会，因此，警察干预这样的活动有着很高的门槛。警方虽然可以追究个别犯罪行为，但不能对整个集会活动动用水龙、警棍以及胡椒喷剂加以阻止。</p>
-<p>
-<b>等待国家的赔偿</b></p>
-<p>
-为反对国家机器不恰当使用暴力，7名抗议者将诉状递到了斯图加特行政法院。现在这一胜诉大大提升了原告以及当时的受害者得到国家赔偿的机会。原告律师对周三的判决非常满意，他表示等待巴符州发出谈判赔偿的邀请，现在最好的方式是庭外解决赔偿一事，否则，他们会利用民法诉讼，直到法庭判决赔偿的数目。他期待几乎失明的瓦格纳（Dietrich Wagner）应得到10万欧元的赔偿费。瓦格纳本人在判决公布后说，"对民主而言，今天是个好日子"。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18862294/17832584" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17832584_404,00.jpg" alt="Bildergalerie 4 jahre Stuttgart 21" title="遭遇高压水枪袭击，眼睛严重受伤的瓦格纳"></a>
-<p>遭遇高压水枪袭击，眼睛严重受伤的瓦格纳</p>
-</div> <p>
-2010年9月30日，为修建斯图加特市中心火车站，周围不远处宫殿花园的百年老树必须让位，当天是计划中搬离第一批大树的日子。数千名示威者当天早已闻讯并赶到现场，他们的行动表面上是保护树木，实质是反对修建新的火车站。在他们看来，耗费巨资所带来的"现代化"没有任何说服力。计划中，这个火车站项目耗资数十亿欧元，将现在的路面车站改成地下的贯穿式车站。</p>
-<p>
-<b>即便给国家制造了障碍，集会原则仍然有效</b></p>
-<p>
-当地报纸《斯图加特日报》在判决宣布后写道："斯图加特的法官们作出的判决再清晰不过了。在他们看来，那天发生的事情自始至终全盘皆错。遗憾的是，公民为这项重要判决需要等待如此之长久。不可理解，法庭将这个案子冻结了这么长时间。这里牵涉到的都是原则性问题，而它们在已了解的案子中本应扮演中心角色。"</p>
-<p>
-《日报》则提醒人们不要忘记集会自由这一不容动摇的原则：</p>
-<p>
-"2010年9月30日，警方在斯图加特宫殿花园打出了凌厉的警棍，然而，不仅不合适，而且是彻彻底底的错。斯图加特行政法院作出的判决明确之至，它的信号意义远远超出了巴符州之外。法庭明确地提醒道，即便示威是临时发动的，并部分地给国家行为制造了障碍，集会自由原则仍然有效。这一权利虽然有效，但看来并非每个警方的责任者都对此明了。"</p>
 
 </p>
 <p>
