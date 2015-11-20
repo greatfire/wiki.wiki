@@ -21,13 +21,13 @@
 </h2>
 <p>2015年11月7日在新加坡举行的“马习会”成为台湾社会的关注焦点。BBC中文网特别走访了数位来自台湾不同地区的大学生，了解他们对“马习会”的看法。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_singapore_church_sentence" target="bbc-mirror">新加坡“城市丰收教会”高级成员被判监禁</a>
 </h2>
 <p>新加坡国家法院曾在上个月认定，这个犯罪团伙滥用教会资金，用来打造教会创始人康希的妻子何耀珊的音乐事业。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151120_afc_china_uae" target="bbc-mirror">亚冠杯：广州恒大决战阿赫利为中国足球争胜</a>
 </h2>
