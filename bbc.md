@@ -21,7 +21,7 @@
 </h2>
 <p>朝鲜向韩国提议26日在板门店举行促进当局会谈的预备接触，韩国统一部立刻答应。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里首都发生挟持人质事件</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>法国内政部长卡泽纳夫表示，在巴黎连环袭击案导致129人死亡后，欧洲国家必须在恐怖威胁面前“觉醒”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_uk_french_ship_rescue" target="bbc-mirror">法邮轮南大西洋失火 英军救起数百人</a>
 </h2>
