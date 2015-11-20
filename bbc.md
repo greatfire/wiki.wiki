@@ -21,7 +21,7 @@
 </h2>
 <p>马里政府的一名部长说，一度在丽笙酒店劫持170名人质的枪手手中已经没有人质。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151120_video_100w_london_chinese_entrepreneurs" target="bbc-mirror">巾帼百名系列：伦敦华裔女性谈海外创业</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>一听汽水饮料一饮而尽，爽！你等于把10小勺糖也跟着灌进了肚里，了得！</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151120_press_australia_china_land_port" target="bbc-mirror">英媒：澳否决中企收购案　北京能力受质疑</a>
 </h2>
 <p>英媒20日主要中国相关消息：澳大利亚否决中企收购牧场交易；北京经济管理能力受质疑。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151120_fooc_poland_apple" target="bbc-mirror">记者来鸿：吃个国产苹果  聊聊国家大事</a>
 </h2>
