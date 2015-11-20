@@ -45,7 +45,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9Fz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国向联合国安理会提交反恐决议草案</a>
 </h2>
