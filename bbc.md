@@ -33,7 +33,7 @@
 </h2>
 <p>尽管美国白宫对这项法案持反对立场，仍然有数十名民主党议员加入共和党人的行列，促使法案以289对137票获得通过。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_china_paris_attack_military" target="bbc-mirror">观点：巴黎袭击与中国对合作反恐的新认知</a>
 </h2>
