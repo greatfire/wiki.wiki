@@ -157,6 +157,54 @@ rechts
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1H9Lf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马里丽笙酒店袭击事件：人质获释</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据法新社援引马里安全官员称，已经没有人质被控制在袭击者手中。据该通讯社援引外国安保人士消息称，至少18人在事件中丧生。</p>
+<p>
+与“基地”组织有关联的极端伊斯兰武装“莫拉比顿”（al-Mourabitoun）周五在推特上声称，对袭击事件负责。这一声明目前还没有得到证实。</p>
+<p>
+“莫拉比顿”成立于大约两年前，其总部在撒哈拉沙漠，其头目是前“基地”武装分子。该组织之前也曾声称，对马里另外数起恶性袭击事件负责，其中包括8月对马里中部塞瓦雷一家酒店的袭击，该袭击当时造成了17人丧生。</p>
+<p>
+<strong>豪华酒店遭伊斯兰极端分子袭击</strong></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18863851/18863929" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18863929_404,00.jpg" alt="Mali Geiselnahme Hotel in Bamako" title="发生人质劫持事件的马里巴马科丽笙酒店"></a>
+<p>发生人质劫持事件的马里巴马科丽笙酒店</p>
+</div> <p>
+本周五的袭击发生在西非国家马里首都巴马科（Bamako）的丽笙酒店（Radisson Blu）。消息人士和酒店经营者称，袭击者在酒店内劫持了170人。</p>
+<p>
+据路透社援引一名安保人员称，马里特警在中欧时间午间采取突击行动，冲入了酒店。</p>
+<p>
+消息人士称，约10名持枪者闯入酒店开枪，并大喊"真主伟大"。该名人士还称，至少两名保安受伤。<br><br><strong>“中国游客被困”</strong></p>
+<p>
+新华社此前报道称，一名中国游客通过微信对该社表示，他和其他多名中国游客被困酒店内。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
+<p lang="en" dir="ltr">Cell phone video filmed by Chinese tourist taken hostage in Bamako, <a href="https://twitter.com/hashtag/Mali?src=hash">#Mali</a>. The Chinese national is among 170 trapped
+<a href="https://t.co/0QSaS5wMSs">https://t.co/0QSaS5wMSs</a></p>— China Xinhua News (@XHNews) <a href="https://twitter.com/XHNews/status/667650177453289472">November 20, 2015</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+事发后，中国驻马里大使馆人员在电话中对德国之声表示，大约有10名中国人困在酒店中，目前没有受到人身威胁的消息，领事保护人员已经在前方进行救援。</p>
+<p>
+遭袭击的酒店位于巴马科市区西部，附近有许多政府部门的办公地。丽笙酒店是卡尔森瑞德酒店集团(Carlson Rezidor Hotel Group)旗下的品牌。</p>
+<p>
+中国驻马里共和国大使馆当日发布信息称，警方在事发后封锁了（酒店）周围地带。</p>
+<p>
+“鉴于近期巴马科治安状况不断恶化，中国驻马里使馆提醒在马中资机构和华侨华人加强安全防范，减少不必要外出，避免前往上述场所及人员聚集区，确保人身安全。 如遇紧急情况，请及时报警并与使馆联系寻求帮助。使馆领事保护电话：00223-78110040，00223-20213597。”　</p>
+</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H9Lf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马里丽笙酒店遭袭：170名人质中80余人获释</a>
 </h2>
 <p>
@@ -478,7 +526,7 @@ BBC援引该集团的声明报道称："根据我们的消息，两名枪手挟�
 中国驻马里共和国大使馆当日发布信息称，目前警方已封锁（酒店）周围地带。“鉴于近期巴马科治安状况不断恶化，中国驻马里使馆提醒在马中资机构和华侨华人加强安全防范，减少不必要外出，避免前往上述场所及人员聚集区，确保人身安全。 如遇紧急情况，请及时报警并与使馆联系寻求帮助。使馆领事保护电话：00223-78110040，00223-20213597。”　</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9Lf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马里豪华酒店遭袭 “有多名中国游客被困”</a>
 </h2>
@@ -500,7 +548,7 @@ BBC援引该集团的声明报道称："根据我们的消息，两名枪手挟�
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9LC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“柴油门”丑闻迫使大众减少投资</a>
 </h2>
@@ -789,110 +837,6 @@ BBC援引该集团的声明报道称："根据我们的消息，两名枪手挟�
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H90e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访:人质被杀 中国如何应对？</a>
-</h2>
-<p>
-<p>
-<b>德国之声：今天中国外交部确认了此前遭"伊斯兰国"绑架的中国公民樊京辉已经遇难。这是否说明，中国的反恐形势进入了新阶段、反恐工作面临着新挑战？</b></p>
-<p>
-张家栋：其实不是。中国公民在海外被绑架或者被残杀的案件，在过去几年中已经逐渐增加。而且这一趋势不仅仅体现在中东地区，还包括非洲、拉美、南亚等地。而这一次的人质遇害事件之所以引起如此多的关注，主要是因为肇事方是"伊斯兰国"，而且又处于该恐怖组织对巴黎等地发起一系列重大袭击后的不久。各方现在都比较关注中国对"伊斯兰国"等恐怖组织的立场。</p>
-<p>
-<b>德国之声：也就是说，中国的反恐一直面临着很多的挑战？</b></p>
-<p>
-张家栋：过去几年，在保护中国海外公民方面，压力越来越大。我国在海外的人群越来越多，区域也越来越分散，包括危险、战乱国家。这是过去几年日益突显的趋势。樊京辉遇难只是诸多案子之一。</p>
-<p>
-<b>德国之声：总理李克强已经指示政府相关部门要加强对海外公民以及机构的安保工作。这一方面可以有哪些措施？</b></p>
-<p>
-张家栋：我们过去已经采取了一些措施，但这些措施和美国等西方国家不太一样。中国政府有一个"不干涉他国内政"之原则，我们的力量也有限，无法像美国那样能够为海外公民提供直接保护。我们的措施主要还是要依赖东道国，依靠外交渠道向东道国施加影响，要求其向中国海外公民提供针对性的保护。比如在巴基斯坦，该国就建立了一直专门保护中国工人及技术人员的安保队伍。也有很多国家做不到这一点，但我们仍然要求东道国加强安保措施。</p>
-<p>
-另一方面，外交系统内部，领事保护机构等也专门加强了信息搜集工作，还有许多紧急电话号码。中国公民海外遇险，第一时间可以拨打中国使领馆以及北京外交部的紧急电话。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-18862548/18360202" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18360202_404,00.jpg" alt="China lässt Staatsbürger aus dem Jemen bringen" title="今年4月，中国海军派遣舰队前往也门撤离中国以及其他国家的公民。"></a>
-<p>今年4月，中国海军派遣舰队前往也门撤离中国以及其他国家的公民。</p>
-</div> 
-<p>
-<b>德国之声：尽管已经有过多次撤离行动，但在伊拉克等战乱地区，依然有一些中国公民在生活与工作。对于这些国家的中国海外公民而言，东道国自顾不暇，那您所说的依靠东道国加强安保，岂不是要落空？</b></p>
-<p>
-张家栋：这确实很难。走向任何一个领域都会有风险，零风险是不可能的。每个走向这类地区的海外中国公民，其实心里多少是做好准备的。对于战乱地区，我们目前能做的确实比较少。主要手段就是告诉中国公民哪些地方有危险，外交部经常会因此发布旅行警报，劝阻中国不要去那些地方。但是，总是有少数中国公民非常勇敢，很有探索精神，抱着文化保护等目的前往战乱地区。比如他们担心有些东西会在战乱中消失，要用相机去把它纪录下来。有些人就因为这种个人英雄主义行为而付出了代价。对此我们感到很惋惜，但客观来说个人英雄主义也是无法100%排除的。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%A1%AE%E8%AE%A4%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E6%9D%80%E5%AE%B3%E4%BA%BA%E8%B4%A8-%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%BC%BA%E7%83%88%E8%B0%B4%E8%B4%A3/a-18861389" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国确认“伊斯兰国”杀害人质 习近平强烈谴责</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国外交部周四确认，此前“伊斯兰国”宣称杀害的中国人质，确系来自北京市的樊京辉。国家主席习近平强烈谴责这一事件，称恐怖分子在挑战人类文明底线。总理李克强则表示将加强中国公民以及机构的境外安保工作。 (19.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E9%87%8D%E7%94%B3%E5%8F%8D%E5%AF%B9%E6%AD%A6%E5%8A%9B%E8%A7%A3%E5%86%B3%E5%8F%99%E5%88%A9%E4%BA%9A%E5%8D%B1%E6%9C%BA/a-18786374" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国重申反对武力解决叙利亚危机</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国外长王毅在访问保加利亚期间表示，中国支持在国际法框架下的国际反恐行动，军事行动无助于叙利亚危机的解决。 (16.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E5%AE%A3%E7%A7%B0%E5%8A%AB%E6%8C%81%E4%B8%80%E5%90%8D%E4%B8%AD%E5%9B%BD%E4%BA%BA%E8%B4%A8/a-18704797" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“伊斯兰国”宣称劫持一名中国人质</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>极端伊斯兰组织“伊斯兰国”（IS）宣称，分别劫持了一名挪威和中国人质，要求赎金。 (10.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94is%E7%BB%91%E6%9E%B6%E4%BA%BA%E8%B4%A8-%E9%BB%84%E8%89%B2%E5%9B%9A%E6%9C%8D%E6%9C%89%E5%90%AB%E4%B9%89/a-18708838" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中方回应"IS"绑架人质 黄色囚服有含义？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>极端组织"伊斯兰国（IS）"宣称绑架1名中国人质和1挪威人质的事件发生后，中国外交部回应称，极端组织公布的中国人质的信息与1名海外失踪中国公民特征相符。当局现已启动应急机制，但拒绝回应是否将支付赎金。 (11.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%80%E5%90%8D%E5%9C%A8%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%A2%AB%E5%8A%AB%E6%8C%81%E7%9A%84%E4%B8%AD%E5%9B%BD%E6%B8%B8%E5%AE%A2%E8%8E%B7%E9%87%8A/a-18667410" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">一名在巴基斯坦被劫持的中国游客获释</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>巴基斯坦内政部长表示，一年多前被塔利班劫持的一名中国游客获释。 (23.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-<b>德国之声：您也提到了中国的"不干涉他国内政"原则。但是今天中国国家主席李克强已经强硬表态要坚决打击国际恐怖主义，这是否意味着中国的某些政策会出现微调？</b></p>
-<p>
-张家栋：有可能会出现调整。但我想这一微调不太会是针对某个具体的组织或者某个具体的战乱地区直接进行打击。毕竟这不是中国的传统和习惯。我想，中国可能会在今后促进、加强相关国家乃至整个国际社会的反恐合作。近年来，大国间的反恐合作做得非常差，很多时候其实在相互拆台，而非相互合作。这也是导致"伊斯兰国"坐大的重要外部因素。所以中国可以在今后促进国际合作，力争达成国际反恐共识。</p>
-<p>
-<b>德国之声：您之前在接受中国国内媒体采访时说，中国可以"以恰当的方式参与到国际反恐行动中"。您这"恰当的方式"具体是指什么？</b></p>
-<p>
-张家栋：就是我刚才所说的，促进达成国际反恐共识，并加强大国间的反恐工作协调。比如，中国应该尽量促进俄罗斯与美国在中东一些关键问题上形成一致。这对全球反恐而言非常重要。此外，全球各地的恐怖主义，其根源都不在恐怖组织本身，而是当地政府失去了治理能力。而且，涉及到这些地区的世界大国，正为了地缘政治以及其他利益而相互竞争，进一步恶化了局势，增添了混乱。中国政府应该不会介入到这种纷争之中。我们要做的是帮助这些战乱国家增强治理能力，增强其维护安全和稳定的能力。中东乱局的核心其实是稳定与安全的问题，也是经济问题。之所以有那么多人铤而走险，加入恐怖组织，是因为他们无法通过正常渠道进行就业、获得稳定收入。许多人其实也是被逼无奈。我认为，如果不能解决这些经济问题，就算加大投入派遣更多的军队，打垮了"基地"再打垮了"伊斯兰国"，也依然会再出现类似的极端组织。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-18862548/18862606" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18862606_404,00.jpg" alt="Chinesische Blauhelme im Sudan" title="驻扎在南苏丹的中国维和部队。"></a>
-<p>驻扎在南苏丹的中国维和部队。</p>
-</div> 
-<p>
-<b>德国之声：也有一些其他中国反恐专家认为，中国应当通过加入集体安全条约组织快速反应部队。您觉得中国有没有可能向战乱地区派兵参与军事维和行动？</b></p>
-<p>
-张家栋：加入联合国维和行动的可能性是很高的。比如我们的维和部队在南苏丹就承担了很多功能。在黎巴嫩南部，也有中国维和部队的军营。这种形式的军队介入是很有可能的，但其前提一定是联合国授权、东道国邀请。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H90e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访:人质被杀 中国任何应对？</a>
 </h2>
 <p>
 <p>
