@@ -39,13 +39,13 @@
 </h2>
 <p>马里官员说，一度在丽笙酒店劫持170名人质的枪手手中已经没有人质。但枪手仍在躲藏，安全行动尚未结束。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostage" target="bbc-mirror">马里官员：劫持枪手的手中已无人质</a>
 </h2>
 <p>马里政府的一名部长说，一度在丽笙酒店劫持170名人质的枪手手中已经没有人质。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151120_video_100w_london_chinese_entrepreneurs" target="bbc-mirror">巾帼百名系列：伦敦华裔女性谈海外创业</a>
 </h2>
