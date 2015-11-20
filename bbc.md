@@ -63,7 +63,7 @@
 </h2>
 <p>俄罗斯与中国正式签署供应24架苏-35型多功能战机，成交额20亿美元。 这是近10年来中国向俄罗斯采购最大宗军火交易。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_japan_philippines_defence" target="bbc-mirror">日菲首脑就签定防卫装备转移协定达共识</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>在法国当局继续追捕巴黎连环袭击凶徒之际，我们看看这年多以来死于IS武装下有什么人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_assad_syria_political_deadline" target="bbc-mirror">阿萨德：恐怖分子还在就不能政治过渡</a>
 </h2>
