@@ -21,7 +21,7 @@
 </h2>
 <p>新疆官方新闻门户网站《天山网》周五（20日）报道说，新疆警方经过56天“顽强作战”，打掉一境外极端组织直接指挥的“暴恐”团伙，除1人投降自首外，其余28名“暴徒”被全部歼灭。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_south-china-sea_abe_obama" target="bbc-mirror">日美马尼拉峰会谈南海问题“极有意义”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>尽管美国白宫对这项法案持反对立场，仍然有数十名民主党议员加入共和党人的行列，促使法案以289对137票获得通过。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_china_paris_attack_military" target="bbc-mirror">观点：巴黎袭击与中国对合作反恐的新认知</a>
 </h2>
