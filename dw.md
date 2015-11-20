@@ -69,7 +69,7 @@ rechts
 他指出，"伞兵"的出现或对建制派有牵制作用，但他们参选人数不多，动员能力有限，而区议会选举着重根深柢固的地区服务，若他们是"空降""出选，对选战未必有太大影响。他更看淡泛民主派选情，"若保得住现届议席数目，已经当赢。到底有多少人会受到雨伞运动刺激走出来，投票支持民主派，这确实是个未知之数。"</p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9qP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎血腥恐袭一周后</a>
 </h2>
@@ -129,7 +129,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9MR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"伪装的生活"！巴黎恐袭女嫌犯何许人也？</a>
 </h2>
@@ -274,7 +274,7 @@ rechts
 10月18日，科隆市长选举揭晓，受到基民盟、自民党以及绿党联合支持的无党派候选人何珂当选，成为科隆历史上第一位女市长。不过当时的她正处在人工休克阶段，但不久后她便在病床上宣誓就任科隆市长一职。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9Yt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：把胡耀邦夺回来？</a>
 </h2>
