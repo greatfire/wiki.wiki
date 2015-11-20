@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_south-china-sea_summit_china" target="bbc-mirror">南海争端预料将笼罩本周末东亚峰会</a>
+</h2>
+<p>东亚峰会将于本周末在马来西亚吉隆坡召开，中国与东南亚多个邻国就南海岛礁主权产生的争端预料将成为峰会挥之不去的话题。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_paris_attacks_france_eu" target="bbc-mirror">巴黎袭击案：法国呼吁欧洲在威胁面前“觉醒”</a>
 </h2>
 <p>法国内政部长卡泽纳夫表示，在巴黎连环袭击案导致129人死亡后，欧洲国家必须在恐怖威胁面前“觉醒”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151119_press_review" target="bbc-mirror">英媒：人质被杀   中国发誓要讨回公道</a>
 </h2>
 <p>英国《卫报》报道说，中国国家主席习近平对樊京辉遇害感到愤怒，中国发誓要讨回公道。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/11/151119_china_superbug_gene" target="bbc-mirror">研究人员在牲畜身上发现“超级细菌”</a>
-</h2>
-<p>研究人员在中国的牲畜和人身上发现了能对抗最有效抗生素的超级细菌，包括有可能造成传染病的细菌。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
