@@ -21,7 +21,13 @@
 </h2>
 <p>马里首都巴马科市中心的丽笙酒店星期五（11月20日）早发生枪战，并发生人质劫持事件，其中有多名中国旅客被困。</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151120_russia_china_tatarstan_investment" target="bbc-mirror">走进俄国：锐意吸引中国投资的鞑靼斯坦</a>
+</h2>
+<p>BBC中文网记者子川日前实地走访了位于伏尔加河流域的俄罗斯鞑靼斯坦自治共和国，当地近年来正在努力争取中国企业进驻。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151120_china_xinjiang" target="bbc-mirror">观察：新疆最新袭击案报道的背后</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>法国内政部长卡泽纳夫表示，在巴黎连环袭击案导致129人死亡后，欧洲国家必须在恐怖威胁面前“觉醒”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_uk_french_ship_rescue" target="bbc-mirror">法邮轮南大西洋失火 英军救起数百人</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_south_china_sea_dispute" target="bbc-mirror">观点：南海争执，一张一弛</a>
 </h2>
 <p>中国目前在南海面临的形势是相当严峻的，处理不好的话，以往辛辛苦苦几十年建立起来的与东南亚国家的良好关系会前功尽弃，也使中国的长远国际战略受挫国门。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151119_vid_isis_victims" target="bbc-mirror">视频：IS武装受害者涉多国人士</a>
-</h2>
-<p>在法国当局继续追捕巴黎连环袭击凶徒之际，我们看看这年多以来死于IS武装下有什么人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
