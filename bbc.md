@@ -27,7 +27,7 @@
 </h2>
 <p>法国检查官表示，在巴黎北郊圣德尼区公寓楼中搜寻与上周巴黎袭击有关的犯罪现场的警察找到了第三具尸体。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_nkorea_skorea_talks" target="bbc-mirror">韩朝双方将举行高层预备会谈</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>波兰变天了。原来的执政党提升了经济、创造了就业，为什么被选民一脚踢开呢？故事，还是从那个国产苹果说起吧……</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151120_china_xinjiang" target="bbc-mirror">观察：新疆最新袭击案报道的背后</a>
 </h2>

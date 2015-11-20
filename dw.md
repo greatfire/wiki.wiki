@@ -108,7 +108,7 @@ rechts
 <b><i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></b></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9XC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“IS”利用家用游戏机策划恐袭？</a>
 </h2>
@@ -246,7 +246,7 @@ BBC援引该集团的声明报道称："根据我们的消息，两名枪手挟�
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9MK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东盟峰会将宣布经济共同体启动</a>
 </h2>
@@ -325,7 +325,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9MR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"伪装的生活"！巴黎自杀女嫌犯何许人也？</a>
 </h2>
@@ -389,7 +389,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9Lm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿尔及利亚难民的神秘字条</a>
 </h2>
@@ -502,6 +502,44 @@ BBC援引该集团的声明报道称："根据我们的消息，两名枪手挟�
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1H9LC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“柴油门”丑闻迫使大众减少投资</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）因尾气丑闻导致巨额损失，德国大众被迫减少2016年的投资额。迄今大众每年资产投资大约170亿欧元，2016年将最多投资120亿欧元。<br><br>
+这是自2009年以来大众汽车公司首次因尾气作假丑闻减少投资。大众公司董事会负责人米勒（ Matthias Müller）周五宣布，2016年的资产投资将减少到120亿欧元。同时，公司将在明年为替代驱动系统增加投资1亿欧元。因柴油车作假丑闻，大众将加强电动车的研发。<br><br><strong>损失高达200至400亿欧元</strong><br><br>
+在与美国环保当局长时间交涉之后，9月份大众承认使用软件操纵尾气值检测数据。估计将因此交纳巨额罚款和赔偿金。分析家认为公司可能损失高达200至400亿欧元。<br><br>
+大众在美国销售了大约50万辆安装作假软件的柴油车。截至本周五，德国大众必须向美国环保当局提供一份如何召回这些车辆的具体计划。<br></p>
+<p>
+多位知情人对路透社记者表示，美国司法部的检察官对位于德国斯图加特的博世公司是否
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%BF%9D%E6%8A%A4%E7%8E%AF%E5%A2%83%E7%BB%84%E7%BB%87%E6%94%BF%E5%BA%9C%E6%97%A9%E7%9F%A5%E5%A4%A7%E4%BC%97%E4%BD%9C%E5%81%87/a-18750669">隐瞒大众公司多年造假</a>
+行为或者是否参与造假展开调查。</p>
+<p>
+目前正在进行初步调查，尚无迹象表明可以找到
+<a href="http://dw.com/zh/%E5%8D%9A%E4%B8%96%E8%A6%81%E7%BF%BB%E5%80%8D%E4%B8%AD%E5%9B%BD%E6%8A%95%E8%B5%84-%E5%A4%A7%E8%B5%84%E9%87%91%E6%B3%A8%E5%85%A5%E5%B9%BF%E5%91%8A/a-1441378">博世公司</a>
+参与造假的证据。无论是博世公司还是美国司法部门都拒绝对调查进展情况发表意见。</p>
+<p>
+大众汽车公司承认对数百万辆柴油车安装了可令汽车尾气检测达标的电脑软件。该丑闻的曝光使大众汽车公司陷入一场严重的危机。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18863822/15849325" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,15849325_404,00.jpg" alt="Führungswechsel bei Bosch" title="博世公司也受大众“柴油门”丑闻牵连被美国调查"></a>
+<p>博世公司也受大众“柴油门”丑闻牵连被美国调查</p>
+</div> <p>
+<b>加州的限期已到</b></p>
+<p>
+大众很可能必须回购在美国销售的50万辆涉案柴油车的一部分。美国加州环保局负责人尼科尔斯（Mary Nichols）表示，根据迄今的经验，进行改装后的汽车，其功能往往不如原装。因此很有可能大众至少要出钱从部分车主手中
+<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E6%9C%89%E6%84%8F%E7%BD%91%E5%BC%80%E4%B8%80%E9%9D%A2%E6%9C%9F%E5%B0%BE%E6%B0%94%E9%97%A8%E7%9F%A5%E6%83%85%E4%BA%BA%E4%BA%A4%E5%BE%85/a-18818520">回收所售车辆</a>
+。</p>
+<p>
+这位加州环保局负责人还要求大众公司提交一份对汽车尾气排放超标进行补偿的环保方案。她说："在报纸上刊登整版的声明，并且为顾客提供1000美元的赔偿，这种做法很感人。但是远远不足以对所造成的危害进行最基本的补偿。"</p>
+
+</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H9LC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众供应商博世也因“柴油门”被查</a>
 </h2>
 <p>
@@ -564,7 +602,7 @@ BBC援引该集团的声明报道称："根据我们的消息，两名枪手挟�
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9Fz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国向联合国安理会提交反恐决议草案</a>
 </h2>
@@ -953,68 +991,6 @@ rechts
 <b>德国之声：也有一些其他中国反恐专家认为，中国应当通过加入集体安全条约组织快速反应部队。您觉得中国有没有可能向战乱地区派兵参与军事维和行动？</b></p>
 <p>
 张家栋：加入联合国维和行动的可能性是很高的。比如我们的维和部队在南苏丹就承担了很多功能。在黎巴嫩南部，也有中国维和部队的军营。这种形式的军队介入是很有可能的，但其前提一定是联合国授权、东道国邀请。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H90P?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐袭阴影笼罩 各国如何应对威胁？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）" 恐怖威胁将持续很长一段时间"，德国联邦刑事调查局局长苦涩地说。目前德国加强了对来自法国的火车、航班以及德法边境的检查力度，并计划于年底建立新的反恐特警队伍。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18862533/18861954" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18861954_404,00.jpg" alt="Deutschland Herbsttagung Bundeskriminalamt 2015 Holger Münch" title="德国联邦刑事调查局局长"></a>
-<p>德国联邦刑事调查局局长</p>
-</div> <p>
-未来几天，德国很多城市的圣诞市场将开业。在恐怖袭击威胁的阴影下，
-<a href="http://dw.com/zh/%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%A8%81%E8%83%81-%E5%BE%B7%E5%9B%BD%E4%BA%BA%E8%BF%98%E8%83%BD%E5%8E%BB%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E5%90%97/a-18857403">民众对于人口集中、缺乏安全管控的圣诞市场难免心存不安</a>
-。</p>
-<p>
-据德新社周四（11月19日）报道，可能是伊斯兰极端分子对德国黑森州弗里德里希斯多夫的圣诞市场网页进行了黑客袭击，发布了威胁信息。黑客们声称与“基地”组织有关联，并用英文写道，不要招惹叙利亚的“穆斯林与圣战者”。</p>
-<p>
-<b>法国计划延长紧急状态</b></p>
-<p>
-周四，法国国民议会通过了将紧急状态延长3个月的政府提案，其生效还需要参议院通过。法国参议会计划本周五举行相关会议。紧急状态方便警方进行搜捕行动，对嫌疑人进行逮捕。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18862533/18853888" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18853888_404,00.jpg" alt="Frankreich - Präsident Hollande spricht vor der Nationalversammlung und dem Senat" title="法国国民议会周四通过了将紧急状态延长3个月的政府提案"></a>
-<p>法国国民议会周四通过了将紧急状态延长3个月的政府提案</p>
-</div> <p>
-法国警方发言人称，在紧急状态下，法国警方在非执勤时也可以选择持枪，以便在公共场所保证自身及民众的安全。不过为了避免造成误会，持枪时应在手臂上佩戴"警察"的标志。</p>
-<p>
-鉴于不久前的巴黎恐袭，历史悠久、颇受欢迎的里昂灯光节今年取消了。里昂市长在推特上写道，"我们会将灯光节改为袭击遇难者的纪念活动"，活动将于12月8日举行。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18862533/18851592" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18851592_404,00.jpg" alt="Belgien Brüssel Stadteil Molenbeek"></a>
-
-</div> <p>
-<b>比利时展开更多搜捕行动</b></p>
-<p>
-在比利时布鲁塞尔的莫伦贝克，警方周四展开更多搜捕行动。据路透社报道，警方在行动中控制住了两名嫌犯。据检方消息，比利时警方在对布鲁塞尔进行多次搜查后，逮捕一人。该国首相米歇尔（Charles Michel）也宣布，将扩大警方权限、更严厉地打击恐怖分子。</p>
-<p>
-其他欧盟国家也加强了针对伊斯兰极端分子的措施。意大利外长对RAI电视台说，可能存在针对罗马圣彼得大教堂和米兰斯卡拉歌剧院的恐怖袭击，自周三起，已经对5人展开缉捕。</p>
-<p>
-与此同时，欧盟各国的内政部长计划在本周五做出决议，收紧与申根区之外地域的边检。</p>
-<p>
-<b>奥地利总理：不能将难民与恐怖分子混为一谈</b></p>
-<p>
-奥地利总理法伊曼周四对《南德意志报》说，对袭击的答案只能是各国团结、共同打击恐怖主义、捍卫自由。"这个共同体在很多方面都面临挑战。"</p>
-<p>
-他同时提醒，不能在政治对话中将难民与恐怖分子混为一谈。"难民是受害者"，这位社民党总理说。他为德国总理默克尔今年夏天向难民开放边境的政策辩护，称一个看重生命价值、人权和避难权的社会，不会发生人道主义灾难。</p>
 
 </p>
 <p>
