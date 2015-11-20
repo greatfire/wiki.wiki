@@ -21,7 +21,7 @@
 </h2>
 <p>法国内政部长卡泽纳夫表示，在巴黎连环袭击案导致129人死亡后，欧洲国家必须在恐怖威胁面前“觉醒”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_uk_french_ship_rescue" target="bbc-mirror">法邮轮南大西洋失火 英军救起数百人</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>BBC巾帼百名特辑从世界各地选出100名杰出的女性，其中包括30位不到30岁的商界人士。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151119_south_china_sea_dispute" target="bbc-mirror">观点：南海争执，一张一弛</a>
 </h2>
