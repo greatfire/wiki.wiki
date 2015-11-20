@@ -160,7 +160,7 @@ rechts
 他指出，"伞兵"的出现或对建制派有牵制作用，但他们参选人数不多，动员能力有限，而区议会选举着重根深柢固的地区服务，若他们是"空降""出选，对选战未必有太大影响。他更看淡泛民主派选情，"若保得住现届议席数目，已经当赢。到底有多少人会受到雨伞运动刺激走出来，投票支持民主派，这确实是个未知之数。"</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9qP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎血腥恐袭一周后</a>
 </h2>
@@ -283,7 +283,7 @@ rechts
 按照媒体报道，实际上，阿布拉森以往的生活习惯与穆斯林的生活习惯有很大区别，直到最近，巴黎东北部塞纳-圣但尼省（Seine-Saint-Denis）还对阿布拉森因涉嫌贩毒展开调查。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9m3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：北京对樊京辉被杀作何反应？</a>
 </h2>
