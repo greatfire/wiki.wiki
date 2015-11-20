@@ -45,7 +45,7 @@
 </h2>
 <p>东亚峰会将于本周末在马来西亚吉隆坡召开，中国与东南亚多个邻国就南海岛礁主权产生的争端预料将成为峰会挥之不去的话题。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_paris_attacks_france_eu" target="bbc-mirror">巴黎袭击案：法国呼吁欧洲在威胁面前“觉醒”</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>法国邮轮“北冕”号驶至南大西洋英国的福克兰群岛附近海域时失火，官员与船公司表示，英国军方协助救起347名乘客与船员。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151119_syria_refugees_us_vote" target="bbc-mirror">美国会众议院通过限制叙利亚移民新法案</a>
 </h2>
