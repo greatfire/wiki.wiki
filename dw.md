@@ -52,7 +52,7 @@
 按计划，此次峰会还将最终敲定东盟经济共同体的条款，这些条款将涉及消除关税壁垒和减少签证限制。这些条款预计将于今年年底前生效。</p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9uV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布鲁塞尔面临"紧迫威胁" 警戒调至"最高"</a>
 </h2>
