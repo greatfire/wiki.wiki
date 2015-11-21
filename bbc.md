@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_viewpoint_china_hu_yaobang" target="bbc-mirror">观点：中共应该向胡耀邦学习什么</a>
+</h2>
+<p>今年11月20日是中共已故总书记胡耀邦百年诞辰，执政党高调进行了纪念，七常委都出席了座谈会。从规格上说，胡耀邦已经被恢复了作为主要领导人应有的历史待遇。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_mali_attack_us" target="bbc-mirror">马里酒店袭击：美国指事件已结束</a>
 </h2>
 <p>美国官员指，马里武装分子手中已没有劫持的人质，美国国家安全委员会谴责首都巴马科袭击是“极端邪恶”。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>2015年11月7日在新加坡举行的“马习会”成为台湾社会的关注焦点。BBC中文网特别走访了数位来自台湾不同地区的大学生，了解他们对“马习会”的看法。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_russia_syria_raids" target="bbc-mirror">俄罗斯加强对叙利亚境内IS目标空袭</a>
 </h2>
@@ -51,13 +57,13 @@
 </h2>
 <p>新加坡国家法院曾在上个月认定，这个犯罪团伙滥用教会资金，用来打造教会创始人康希的妻子何耀珊的音乐事业。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151120_afc_china_uae" target="bbc-mirror">亚冠杯：广州恒大决战阿赫利为中国足球争胜</a>
 </h2>
 <p>2015年亚足联冠军联赛决赛次回合将于周六在广州进行，广州恒大期望第二度夺冠，阿尔阿赫利则在争取成为四年来首次西亚冠军球队。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostage" target="bbc-mirror">马里酒店已无人质但枪手仍在躲藏</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里国家媒体说酒店80人质获得释放</a>
 </h2>
 <p>马里首都巴马科市中心的丽笙酒店星期五（11月20日）早发生人质劫持事件，目前已有80人质获释。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里当局表示“不放过任何人质劫持者”</a>
-</h2>
-<p>马里内政部长特拉奥雷在酒店外召开的新闻发布会上说，他们已经封锁了饭店的所有出口，将不会放过任何一个人质劫持者。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
