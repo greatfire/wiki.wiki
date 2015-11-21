@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151121_cameron_hollande_meeting" target="bbc-mirror">英相周一访法 商讨反恐合作</a>
+</h2>
+<p>英法官方宣布，卡梅伦首相周一（23日）访巴黎，与奥朗德总统共商反恐合作事宜。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_mali_crcc_xijinping" target="bbc-mirror">中国公民马里遇害 习近平强烈谴责</a>
 </h2>
 <p>中国官媒称，中国国家主席习近平要求相关部门加大投入，加强境外公民和机构安全。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostage" target="bbc-mirror">马里官员：劫持枪手的手中已无人质</a>
 </h2>
 <p>马里政府的一名部长说，一度在丽笙酒店劫持170名人质的枪手手中已经没有人质。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostage" target="bbc-mirror">马里酒店袭击中3名中国人遇难</a>
-</h2>
-<p>联合国官员说，马里袭击事件导致至少27人死亡。中国驻马里使馆说，3名中国公民遇难。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
