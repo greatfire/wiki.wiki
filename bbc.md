@@ -21,13 +21,13 @@
 </h2>
 <p>BBC中文网记者子川前不久走访俄国北方大城市圣彼得堡，用镜头记录那里地标景观。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151121_sport_handa_asia_champion" target="bbc-mirror">亚冠决赛：恒大一球小胜阿赫利夺冠</a>
 </h2>
 <p>2015年亚冠联赛，广州恒大凭借埃尔克森进球1比0击败迪拜阿赫利三年二度夺冠。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_zuckerberg_paternity_leave" target="bbc-mirror">扎克伯格将为女儿出生休“产假”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国官媒称，中国国家主席习近平要求相关部门加大投入，加强境外公民和机构安全。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_world_belgium_alert" target="bbc-mirror">布鲁塞尔提升恐怖预警 地铁停运</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>外国记者就一定是外媒记者吗？国际化的今天，那些对中国充满好奇和探索欲的欧美年轻人来到中国就职于中国的国家媒体，承担着宣传任务。但他们从小接受着西方国家关于言论和新闻自由的教育，他们又怎样在新闻真相和中国宣传工作的博弈中取得平衡？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_guangdong_2015_media_tour" target="bbc-mirror">记者手记：中国外宣队伍里的洋面孔</a>
 </h2>
 <p>外国记者就一定是外媒记者吗？国际化的今天，那些对中国充满好奇和探索欲的欧美年轻人来到中国就职于中国的国家媒体，承担着宣传任务。但他们从小接受着西方国家关于言论和新闻自由的教育，他们又怎样在新闻真相和中国宣传工作的博弈中取得平衡？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_china_mine_accident" target="bbc-mirror">黑龙江煤矿火灾事故至少21人遇难</a>
 </h2>
