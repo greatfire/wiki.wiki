@@ -45,7 +45,7 @@
 </h2>
 <p>比利时首都提升恐怖预警级别；政府宣布地铁停运，并建议民众避免人多地方。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_china_crcc_business" target="bbc-mirror">新闻背景：在非洲大展拳脚的中国铁建</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>美国官员指，马里武装分子手中已没有劫持的人质，美国国家安全委员会谴责首都巴马科袭击是“极端邪恶”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_paris-attacks_un_is" target="bbc-mirror">巴黎袭击案：联合国支持对IS“采取所有必要手段”</a>
 </h2>
