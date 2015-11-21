@@ -55,7 +55,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9qM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港区议会选举：“伞兵”与小市民 欲改议会版图</a>
 </h2>
@@ -417,7 +417,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9MR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"伪装的生活"！巴黎恐袭女嫌犯何许人也？</a>
 </h2>

@@ -33,7 +33,7 @@
 </h2>
 <p>今年11月20日是中共已故总书记胡耀邦百年诞辰，执政党高调进行了纪念，七常委都出席了座谈会。从规格上说，胡耀邦已经被恢复了作为主要领导人应有的历史待遇。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_mali_attack_us" target="bbc-mirror">马里酒店袭击：美国指事件已结束</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>联合国安理会星期五（11月20日）一致通过决议，呼吁所有成员国协调行动，防止“伊斯兰国”（IS）和其它极端组织在巴黎袭击案后发动进一步的袭击。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_paris_attack_hasna" target="bbc-mirror">法国称穆斯林女性哈斯娜没在突袭中自杀</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>俄罗斯军方表示，他们在星期五（11月20日）发射了18枚巡航导弹，摧毁了位于拉卡省、伊德利卜省和阿勒颇省的7个伊斯兰武装目标。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_singapore_church_sentence" target="bbc-mirror">新加坡“城市丰收教会”高级成员被判监禁</a>
 </h2>
