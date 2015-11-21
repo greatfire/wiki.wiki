@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_world_belgium_alert" target="bbc-mirror">布鲁塞尔提升恐怖预警 地铁停运</a>
+</h2>
+<p>比利时首都提升恐怖预警级别；政府宣布地铁停运，并建议民众避免人多地方。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_china_crcc_business" target="bbc-mirror">新闻背景：在非洲大展拳脚的中国铁建</a>
 </h2>
 <p>马里袭击中，有三名中国公民丧生，而这三名死者都是中国国企中国铁建的高层。中国铁建积极发展非洲业务，近年屡次获得大额订单。但这次事件显示，中国企业在非洲投资还是有一定风险。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>今年11月20日是中共已故总书记胡耀邦百年诞辰，执政党高调进行了纪念，七常委都出席了座谈会。从规格上说，胡耀邦已经被恢复了作为主要领导人应有的历史待遇。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_mali_attack_us" target="bbc-mirror">马里酒店袭击：美国指事件已结束</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>联合国安理会星期五（11月20日）一致通过决议，呼吁所有成员国协调行动，防止“伊斯兰国”（IS）和其它极端组织在巴黎袭击案后发动进一步的袭击。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_paris_attack_hasna" target="bbc-mirror">法国称穆斯林女性哈斯娜没在突袭中自杀</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_nkorea_skorea_talks" target="bbc-mirror">韩朝双方将举行高层预备会谈</a>
 </h2>
 <p>朝鲜向韩国提议26日在板门店举行促进当局会谈的预备接触，韩国统一部立刻答应。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里首都发生挟持人质事件</a>
-</h2>
-<p>马里首都巴马科市中心的丽笙酒店星期五（11月20日）发生人质劫持事件，170多人被扣为人质，特种部队冲入酒店，目前已有80人获释。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
