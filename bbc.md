@@ -21,7 +21,7 @@
 </h2>
 <p>法国警方曾经表示，巴黎恐怖攻击主谋的表妹、26岁的穆斯林女性哈斯娜在星期三警察突袭巴黎北郊一座公寓楼时引爆炸弹自杀身亡。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151120_china_taiwan_ximahui" target="bbc-mirror">特写：台湾大学生心目中的“马习会”</a>
 </h2>
