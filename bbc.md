@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_taipei_underground_racism" target="bbc-mirror">英国人台北捷运遭遇“种族歧视”惹争议</a>
+</h2>
+<p>英国男子与台湾女友在台北捷运上遭辱骂，引发有关台湾人种族歧视的讨论。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_world_belgium_pm_statement" target="bbc-mirror">比利时：可能发生类似巴黎方式袭击</a>
 </h2>
 <p>比利时首都提升恐怖预警级别；政府宣布地铁停运，并建议民众避免人多地方。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151120_afc_china_uae" target="bbc-mirror">亚冠杯：广州恒大决战阿赫利为中国足球争胜</a>
 </h2>
 <p>2015年亚足联冠军联赛决赛次回合将于周六在广州进行，广州恒大期望第二度夺冠，阿尔阿赫利则在争取成为四年来首次西亚冠军球队。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostage" target="bbc-mirror">马里酒店已无人质但枪手仍在躲藏</a>
-</h2>
-<p>马里官员说，一度在丽笙酒店劫持170名人质的枪手手中已经没有人质。但枪手仍在躲藏，安全行动尚未结束。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
