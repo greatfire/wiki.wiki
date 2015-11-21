@@ -105,7 +105,7 @@
 </h2>
 <p>联合国安理会星期五（11月20日）一致通过决议，呼吁所有成员国协调行动，防止“伊斯兰国”（IS）和其它极端组织在巴黎袭击案后发动进一步的袭击。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_paris_attack_hasna" target="bbc-mirror">法国称穆斯林女性哈斯娜没在突袭中自杀</a>
 </h2>
