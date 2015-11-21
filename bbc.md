@@ -51,7 +51,7 @@
 </h2>
 <p>有包括中国人在内21人死亡的酒店袭击案后，马里进入紧急状态并继续追捕漏网嫌犯。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_taipei_underground_racism" target="bbc-mirror">英国人台北捷运遭遇“种族歧视”惹争议</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>比利时首都提升恐怖预警级别；政府宣布地铁停运，并建议民众避免人多地方。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_china_crcc_business" target="bbc-mirror">新闻背景：在非洲大展拳脚的中国铁建</a>
 </h2>

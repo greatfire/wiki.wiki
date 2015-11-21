@@ -77,7 +77,7 @@ rechts
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9uV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布鲁塞尔:恐怖分子或策划类似在巴黎的袭击</a>
 </h2>
@@ -321,7 +321,7 @@ rechts
 （德国之声曾经向沙田碧湖选区另外两名候选人黄冰芬和刘伟伦，查询有关翁爱明指他们未有在反围标事宜表态，但两人至截稿前都未回覆。）</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H95V?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国境内的伊斯兰主义者团伙</a>
 </h2>
