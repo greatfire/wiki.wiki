@@ -21,7 +21,7 @@
 </h2>
 <p>中国官媒称，中国国家主席习近平要求相关部门加大投入，加强境外公民和机构安全。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_world_belgium_alert" target="bbc-mirror">布鲁塞尔提升恐怖预警 地铁停运</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>外国记者就一定是外媒记者吗？国际化的今天，那些对中国充满好奇和探索欲的欧美年轻人来到中国就职于中国的国家媒体，承担着宣传任务。但他们从小接受着西方国家关于言论和新闻自由的教育，他们又怎样在新闻真相和中国宣传工作的博弈中取得平衡？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_china_mine_accident" target="bbc-mirror">黑龙江煤矿火灾事故至少21人遇难</a>
 </h2>
@@ -56,6 +56,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_viewpoint_china_hu_yaobang" target="bbc-mirror">观点：中共应该向胡耀邦学习什么</a>
 </h2>
 <p>今年11月20日是中共已故总书记胡耀邦百年诞辰，执政党高调进行了纪念，七常委都出席了座谈会。从规格上说，胡耀邦已经被恢复了作为主要领导人应有的历史待遇。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_viewpoint_china_hu_yaobang" target="bbc-mirror">观点：应从胡耀邦政治遗产中学什么</a>
+</h2>
+<p>今年11月20日是中共已故总书记胡耀邦百年诞辰，执政党高调纪念。规格上说，胡已被恢复应有历史待遇。</p>
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151120_video_100w_london_chinese_entrepreneurs" target="bbc-mirror">巾帼百名系列：伦敦华裔女性谈海外创业</a>
 </h2>
 <p>BBC“巾帼百名” 系列节目上演，BBC中文将目光投向在伦敦的华裔女性，听听她们的创业故事和心得。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_paris_st_denis_3rd_body" target="bbc-mirror">巴黎袭击：警方突袭公寓发现第三具尸体</a>
-</h2>
-<p>法国检查官表示，在巴黎北郊圣德尼区公寓楼中搜寻与上周巴黎袭击有关的犯罪现场的警察找到了第三具尸体。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
