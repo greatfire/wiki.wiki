@@ -62,7 +62,7 @@
 （德国之声曾经向沙田碧湖选区另外两名候选人黄冰芬和刘伟伦，查询有关翁爱明指他们未有在反围标事宜表态，但两人至截稿前都未回覆。）</p>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H95V?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国境内的伊斯兰主义者团伙</a>
 </h2>
@@ -220,7 +220,7 @@ rechts
 “鉴于近期巴马科治安状况不断恶化，中国驻马里使馆提醒在马中资机构和华侨华人加强安全防范，减少不必要外出，避免前往上述场所及人员聚集区，确保人身安全。 如遇紧急情况，请及时报警并与使馆联系寻求帮助。”　</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9qm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">火烧眉毛 欧盟内政部长决定加强边检</a>
 </h2>
