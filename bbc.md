@@ -27,11 +27,17 @@
 </h2>
 <p>比利时首都提升恐怖预警级别；政府宣布地铁停运，并建议民众避免人多地方。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_china_crcc_business" target="bbc-mirror">新闻背景：在非洲大展拳脚的中国铁建</a>
 </h2>
 <p>马里袭击中，有三名中国公民丧生，而这三名死者都是中国国企中国铁建的高层。中国铁建积极发展非洲业务，近年屡次获得大额订单。但这次事件显示，中国企业在非洲投资还是有一定风险。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_china_crcc_business" target="bbc-mirror">新闻背景：非洲大展拳脚的中国铁建</a>
+</h2>
+<p>马里三名丧生中国人都是中国铁建经理。国企大力发展非洲业务同时，事件亦显投资风险。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -42,6 +48,12 @@
 	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_guangdong_2015_media_tour" target="bbc-mirror">广东行记者手记：中国外宣队伍里的洋面孔</a>
+</h2>
+<p>外国记者就一定是外媒记者吗？国际化的今天，那些对中国充满好奇和探索欲的欧美年轻人来到中国就职于中国的国家媒体，承担着宣传任务。但他们从小接受着西方国家关于言论和新闻自由的教育，他们又怎样在新闻真相和中国宣传工作的博弈中取得平衡？</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_guangdong_2015_media_tour" target="bbc-mirror">记者手记：中国外宣队伍里的洋面孔</a>
 </h2>
 <p>外国记者就一定是外媒记者吗？国际化的今天，那些对中国充满好奇和探索欲的欧美年轻人来到中国就职于中国的国家媒体，承担着宣传任务。但他们从小接受着西方国家关于言论和新闻自由的教育，他们又怎样在新闻真相和中国宣传工作的博弈中取得平衡？</p>
 <p>
@@ -69,7 +81,7 @@
 </h2>
 <p>美国官员指，马里武装分子手中已没有劫持的人质，美国国家安全委员会谴责首都巴马科袭击是“极端邪恶”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_paris-attacks_un_is" target="bbc-mirror">巴黎袭击案：联合国支持对IS“采取所有必要手段”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostage" target="bbc-mirror">马里酒店袭击中3名中国人遇难</a>
 </h2>
 <p>联合国官员说，马里袭击事件导致至少27人死亡。中国驻马里使馆说，3名中国公民遇难。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostage" target="bbc-mirror">马里酒店袭击中三名中国人遇难</a>
-</h2>
-<p>中国外交部发言人洪磊证实，马里袭击事件中有3名中国公民死亡，另有4名中国公民获救。中国驻马里使馆说，在事件中遇难的是中国铁建公司三名员工。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151120_video_100w_london_chinese_entrepreneurs" target="bbc-mirror">巾帼百名系列：伦敦华裔女性谈海外创业</a>
-</h2>
-<p>BBC“巾帼百名” 系列节目上演，BBC中文将目光投向在伦敦的华裔女性，听听她们的创业故事和心得。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
