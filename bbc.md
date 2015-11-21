@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_south_korea_kim_young_sam" target="bbc-mirror">韩国前总统金泳三逝世享年88岁</a>
+</h2>
+<p>韩国前总统金泳三周日（11月22日）凌晨在首尔逝世，享年88岁。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_taiwan_golden_horse_awards" target="bbc-mirror">金马奖一扫台湾电影阴霾 侯孝贤最大赢家</a>
+</h2>
+<p>第52届金马奖周六晚间在台北举行，《刺客聂隐娘》获得五项大奖，导演侯孝贤表示会持续耕耘电影，“再拼十年”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151121_asia_schampion_indepth" target="bbc-mirror">亚冠决赛：广州恒大三年内二度夺冠</a>
 </h2>
 <p>2015年亚足联俱乐部冠军联赛第二回合比赛，广州恒大凭借埃尔克森的进球以1比0击败迪拜阿尔阿赫利（Al Ahli），三年内第二度夺得这项赛事冠军。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>美国总统奥巴马开玩笑地承认说，他不会染发，不像其他一些世界领导人那样。他还开玩笑的表示不会泄露哪些国家领导人染发。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151121_pic_gal_st_petersburg" target="bbc-mirror">图辑：俄罗斯历史文化名城圣彼得堡</a>
 </h2>
@@ -51,7 +63,7 @@
 </h2>
 <p>美国社交网站公司Facebook总裁扎克伯格表示，女儿出生后将休二个月产假。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_mali_hunt_attackers" target="bbc-mirror">马里安全部队继续追捕漏网袭击嫌犯</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_guangdong_2015_media_tour" target="bbc-mirror">记者手记：中国外宣队伍里的洋面孔</a>
 </h2>
 <p>外国记者就一定是外媒记者吗？国际化的今天，那些对中国充满好奇和探索欲的欧美年轻人来到中国就职于中国的国家媒体，承担着宣传任务。但他们从小接受着西方国家关于言论和新闻自由的教育，他们又怎样在新闻真相和中国宣传工作的博弈中取得平衡？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_china_mine_accident" target="bbc-mirror">黑龙江煤矿火灾事故至少21人遇难</a>
-</h2>
-<p>中国媒体说，黑龙江省龙煤集团下属一个煤矿发生火灾事故，至少造成21人遇难，一人失踪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_viewpoint_china_hu_yaobang" target="bbc-mirror">观点：中共应该向胡耀邦学习什么</a>
-</h2>
-<p>今年11月20日是中共已故总书记胡耀邦百年诞辰，执政党高调进行了纪念，七常委都出席了座谈会。从规格上说，胡耀邦已经被恢复了作为主要领导人应有的历史待遇。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
