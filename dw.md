@@ -17,6 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H9zW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">谍战剧"德国83年"美国走红</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）《德国83年（Deutschland 83）》在美国播映后取得了巨大的成功。德国私营电视台RTL在线报道称，媒体和评论家都热衷对这部德国"谍战"剧发表看法，并给出好评。美国《纽约时报》盛赞，这是一部久违的"谍战动作大片"。</p>
+<p>
+剧中男主角由德国90后男演员尤纳斯·内（Jonas Nay）扮演。故事描述的是1983年一位前东德士兵马丁·劳赫（Martin Rauch）被安插到西德当间谍的故事。在剧中，这位年轻战士负责窥探1983年北约名为"优秀射手（Able Archer ）"的军演计划，及1983年开始在西德部署"潘兴II"导弹的情况。</p>
+<p>
+在柏林刚刚举行的新剧发布会上，男主角尤纳斯·内表示，"很高兴在柏林这样一个在剧中具有重要意义的地方举行发布会，这部剧可以说凝聚了所有创作人员的心血，它就如同我们的孩子。"</p>
+
+<div class="picBox	full
+
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,5098024_4,00.jpg" alt=" Filmszene: Das Leben der Anderen /Ulrich Mühe / Artikelbild" title="《窃听风暴》剧照"><p>《窃听风暴》剧照</p>
+</div> <p>
+美国付费电视频台"Sundance TV（日舞频道）"今年6月开始首播这部年代题材剧"德国83年"。美国市场开始将目光放向德国，甚至由美国Netflix公司自制的新剧《超感猎杀Sense8》也邀请了一位德国导演汤姆·提克威（Tom Tykwer）亲自指导。似乎美国生产商已渐渐意识到德国电视剧制作人的潜力。</p>
+<p>
+实际上除美国市场外，近年来已有多部德国电影和电视剧作品在国际上引起广泛影响。例如同样是间谍题材的德国电影《窃听风暴（Das Leben der anderen）》就在07年获得奥斯卡最佳外语片奖。二战题材的电视剧《我们的父辈（Unsere Vaeter, unsere Muetter）》播出后也在国际上获得关注。对德国人来说，这类带有历史和政治背景题材的作品可以说是他们的父辈和母辈对于战争的记忆。</p>
+<p>
+本月底的11月26日，这部"德国制造"的谍战巨作"德国83年"将同德国观众见面。</p>
+
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1H9vB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东盟峰会开幕   反恐“喧宾夺主”</a>
 </h2>
 <p>
@@ -1027,62 +1054,6 @@ rechts
 <p>
 巴黎恐袭案发生1周之际，11月20日，巴黎检察院报告称，在阿布拉森引爆炸弹的公寓中，又发现一具女性死者的残骸。目前，死者身份尚不清楚。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H9Lm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿尔及利亚难民的神秘字条</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)"阿里巴巴 11月13日 巴黎"(Ali Baba 13.11. Paris)。连续数天来，这张神秘字条让德国警方伤破了脑筋。</p>
-<p>
-警方是在上周六(11月14日)，即巴黎恐怖袭击案发生后一天发现这张字条。字条当时在德国阿恩斯贝格难民营一间房间内的大橱背后。这间房间内原本居住着一名来自阿尔及利亚的39岁男性难民。之前有两名叙利亚难民举报称，这名阿尔及利亚难民在巴黎袭击发生前好几天就宣称法国首都即将发生暴力事件。</p>
-<p>
-这个阿尔及利亚难民是否真的事先获知了巴黎恐怖袭击？</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18863858/18863897" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18863897_404,00.jpg" alt="Festnahme in Arnsberg " title="这名阿尔及利亚难民的房间已经被多特蒙德警察总局贴了封条。"></a>
-<p>这名阿尔及利亚难民的房间已经被多特蒙德警察总局贴了封条。</p>
-</div> <p>
-<b>德法两国当局早已关注此人</b></p>
-<p>
-德国西南广播电台的调查显示，德法警察与海关合作中心早先就已经注意到了这名阿尔及利亚难民，法国当局已经禁止他入境。</p>
-<p>
-不过，警方目前的调查结果还无法准确证实他究竟是否真的写下了这张神秘字条。面对德国警方的审问，这名阿尔及利亚男子坚称自己是无辜的。目前，他依然处于被拘留状态，继续接受调查。从法律角度而言，他被怀疑"对预谋犯罪行为知情不报"。</p>
-<p>
-如果这一和恐怖主义有关的指控成立，德国联邦总检察院就必须接手此案。目前，总检察院已经介入。检方一名发言人说："我们将仔细调查案件。"</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18863858/18856681" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18856681_404,00.jpg" alt="Absage Fußball Länderspiel Deutschland Niederlande" title="周二的德国与荷兰队之间的足球友谊赛因安全原因临时取消。"></a>
-<p>周二的德国与荷兰队之间的足球友谊赛因安全原因临时取消。</p>
-</div> <p>
-<b>高度紧张的德国当局</b></p>
-<p>
-在巴黎袭击案发生后，德国检察院的工作量骤然增加：巴黎恐怖袭击遇难者中也有德国公民；周二的德国与荷兰队之间的足球友谊赛
-<a href="http://dw.com/zh/%E5%BE%B7%E8%8D%B7%E8%B6%B3%E7%90%83%E5%8F%8B%E8%B0%8A%E8%B5%9B%E5%9B%A0%E5%AE%89%E5%85%A8%E5%8E%9F%E5%9B%A0%E4%B8%B4%E6%97%B6%E5%8F%96%E6%B6%88/a-18856678">因安全原因临时取消</a>
-，此案也必须由总检察院调查。而在德国北部沿海的库克斯港，也有一起案件正让调查人员大伤脑筋。</p>
-<p>
-就在巴黎恐怖袭击发生的当晚，就有证人向库克斯港警方举报，称一名年轻男子之前向他们说起了这一袭击。警方其实早先也注意到了这个年轻人，他曾经因发表对"伊斯兰国"同情的言论而在青少年法庭受审，不过并没有被判刑。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18863858/18855971" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18855971_404,00.jpg" alt="Deutschland Polizei Festnahme in Alsdorf bei Aachen" title="亚琛警方先是拘捕、随后又释放了7人。"></a>
-<p>亚琛警方先是拘捕、随后又释放了7人。</p>
-</div> <p>
-库克斯港的证人无法向警方明确说明，这名年轻人究竟是何时提及袭击案。换言之，此名年轻男子也有可能是通过媒体得知了巴黎恐怖袭击之后再向证人说起此事的。但是，鉴于目前的形势，德国安全机关现在对这类线索都十分重视，担心巴黎袭击案和德国方面有关联。</p>
-<p>
-而这种高度警惕，也会有一些副作用。就在本周二，警方接到证人举报，在亚琛拘捕了7人，其中一人被认为是巴黎袭击案的逃犯。但是几个小时后，德国警方发现情报有误，上述7人
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%AD%A6%E6%96%B9%E9%80%AE%E6%8D%957%E5%90%8D%E5%AB%8C%E7%96%91%E4%BA%BA-%E5%BD%93%E5%A4%A9%E8%8E%B7%E9%87%8A/a-18856510">获得释放</a>
-，事后警方还专门向他们赔礼道歉。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
