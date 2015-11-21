@@ -21,7 +21,7 @@
 </h2>
 <p>2015年亚足联俱乐部冠军联赛第二回合比赛，广州恒大凭借埃尔克森的进球以1比0击败迪拜阿尔阿赫利（Al Ahli），三年内第二度夺得这项赛事冠军。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_us_obama_greying_hair" target="bbc-mirror">美国总统奥巴马渐生华发但拒绝染发</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>有包括中国人在内21人死亡的酒店袭击案后，马里进入紧急状态并继续追捕漏网嫌犯。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_taipei_underground_racism" target="bbc-mirror">英国人台北捷运遭遇“种族歧视”惹争议</a>
 </h2>
