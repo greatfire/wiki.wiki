@@ -21,7 +21,7 @@
 </h2>
 <p>中国媒体说，黑龙江省龙煤集团下属一个煤矿发生火灾事故，至少造成21人遇难，一人失踪。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_viewpoint_china_hu_yaobang" target="bbc-mirror">观点：中共应该向胡耀邦学习什么</a>
 </h2>
