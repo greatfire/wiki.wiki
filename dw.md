@@ -62,7 +62,7 @@
 （德国之声曾经向沙田碧湖选区另外两名候选人黄冰芬和刘伟伦，查询有关翁爱明指他们未有在反围标事宜表态，但两人至截稿前都未回覆。）</p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H95V?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国境内的伊斯兰主义者团伙</a>
 </h2>
@@ -172,7 +172,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9Lf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马里丽笙酒店袭击事件：3名中国人遇难</a>
 </h2>
@@ -263,7 +263,7 @@ rechts
 周五在布鲁塞尔的会议还有一个中心内容，那就是各国情报机构加强在潜在恐怖分子、伊斯兰极端分子和所谓的危险人物相关信息上的交流共享。欧盟内政事务专员阿夫拉莫普洛斯（Dimitris Avramopoulos）证实，目前在28个欧盟国家中，只有五国实行了恐怖分子信息交流。各国部长一致认为，这一局面必须改变。不过，有关各成员国是否会真的愿意交出一些国家机密信息的怀疑也不无道理。阿夫拉莫普洛斯也承认，"统一的欧盟情报机构还只是一个远景概念"。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9US?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港区议会选举：占领过后 选情难料</a>
 </h2>
