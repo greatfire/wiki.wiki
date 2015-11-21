@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151121_sport_blatter_platini_sanctions" target="bbc-mirror">国际足联建议处分布拉特和普拉蒂尼</a>
+</h2>
+<p>国际足联负责调查贪腐指称的小组建议对主席和副主席作出“处分”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151121_sport_handa_asia_champion" target="bbc-mirror">亚冠决赛：恒大一球小胜阿赫利夺冠</a>
 </h2>
 <p>2015年亚冠联赛，广州恒大凭借埃尔克森进球1比0击败迪拜阿赫利三年二度夺冠。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>亚太经合论坛不久前刚在菲律宾落幕，南海主权备受瞩目，而于周六（21日）在马来西亚吉隆坡召开的东亚峰会上，预料南海争端依旧会是焦点课题。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_guangdong_2015_media_tour" target="bbc-mirror">广东行记者手记：中国外宣队伍里的洋面孔</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>中国媒体说，黑龙江省龙煤集团下属一个煤矿发生火灾事故，至少造成21人遇难，一人失踪。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_viewpoint_china_hu_yaobang" target="bbc-mirror">观点：中共应该向胡耀邦学习什么</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_mali_attack_us" target="bbc-mirror">马里酒店袭击：美国指事件已结束</a>
 </h2>
 <p>美国官员指，马里武装分子手中已没有劫持的人质，美国国家安全委员会谴责首都巴马科袭击是“极端邪恶”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_paris-attacks_un_is" target="bbc-mirror">巴黎袭击案：联合国支持对IS“采取所有必要手段”</a>
-</h2>
-<p>联合国安理会星期五（11月20日）一致通过决议，呼吁所有成员国协调行动，防止“伊斯兰国”（IS）和其它极端组织在巴黎袭击案后发动进一步的袭击。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
