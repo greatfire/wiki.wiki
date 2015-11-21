@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_china_crcc_business" target="bbc-mirror">新闻背景：在非洲大展拳脚的中国铁建</a>
+</h2>
+<p>马里袭击中，有三名中国公民丧生，而这三名死者都是中国国企中国铁建的高层。中国铁建积极发展非洲业务，近年屡次获得大额订单。但这次事件显示，中国企业在非洲投资还是有一定风险。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_south-china-sea_asean_malaysia_china" target="bbc-mirror">东亚峰会：南海问题“让中国形象受挫”</a>
 </h2>
 <p>亚太经合论坛不久前刚在菲律宾落幕，南海主权备受瞩目，而于周六（21日）在马来西亚吉隆坡召开的东亚峰会上，预料南海争端依旧会是焦点课题。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里首都一家酒店发生人质挟持事件</a>
 </h2>
 <p>马里首都巴马科市中心的丽笙酒店星期五（11月20日）早发生枪战，并发生人质劫持事件，其中有多名中国旅客被困。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里人质事件:不放过任何人质劫持者</a>
-</h2>
-<p>马里内政部长特拉奥雷在酒店外召开的新闻发布会上说，他们已经封锁了饭店的所有出口，将不会放过任何一个人质劫持者。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
