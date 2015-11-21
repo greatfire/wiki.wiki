@@ -63,7 +63,7 @@
 </h2>
 <p>英法官方宣布，卡梅伦首相周一（23日）访巴黎，与奥朗德总统共商反恐合作事宜。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_mali_crcc_xijinping" target="bbc-mirror">中国公民马里遇害 习近平强烈谴责</a>
 </h2>
