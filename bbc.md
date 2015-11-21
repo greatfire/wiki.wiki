@@ -21,7 +21,7 @@
 </h2>
 <p>联合国安理会星期五（11月20日）一致通过决议，呼吁所有成员国协调行动，防止“伊斯兰国”（IS）和其它极端组织在巴黎袭击案后发动进一步的袭击。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_paris_attack_hasna" target="bbc-mirror">法国称穆斯林女性哈斯娜没在突袭中自杀</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>俄罗斯军方表示，他们在星期五（11月20日）发射了18枚巡航导弹，摧毁了位于拉卡省、伊德利卜省和阿勒颇省的7个伊斯兰武装目标。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_singapore_church_sentence" target="bbc-mirror">新加坡“城市丰收教会”高级成员被判监禁</a>
 </h2>
