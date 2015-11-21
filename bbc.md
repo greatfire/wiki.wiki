@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_china_mine_accident" target="bbc-mirror">黑龙江煤矿火灾事故至少21人遇难</a>
+</h2>
+<p>中国媒体说，黑龙江省龙煤集团下属一个煤矿发生火灾事故，至少造成21人遇难，一人失踪。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_viewpoint_china_hu_yaobang" target="bbc-mirror">观点：中共应该向胡耀邦学习什么</a>
 </h2>
 <p>今年11月20日是中共已故总书记胡耀邦百年诞辰，执政党高调进行了纪念，七常委都出席了座谈会。从规格上说，胡耀邦已经被恢复了作为主要领导人应有的历史待遇。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里当局证实打死三名人质劫持者</a>
 </h2>
 <p>马里当局证实，他们打死了三名人质劫持者。目前特种部队已经封锁了饭店的所有出口。饭店里仍有138人被困在里面。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里国家媒体说酒店80人质获得释放</a>
-</h2>
-<p>马里首都巴马科市中心的丽笙酒店星期五（11月20日）早发生人质劫持事件，目前已有80人质获释。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
