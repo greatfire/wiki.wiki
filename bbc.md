@@ -27,13 +27,19 @@
 </h2>
 <p>亚太经合论坛不久前刚在菲律宾落幕，南海主权备受瞩目，而于周六（21日）在马来西亚吉隆坡召开的东亚峰会上，预料南海争端依旧会是焦点课题。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_guangdong_2015_media_tour" target="bbc-mirror">广东行记者手记：中国外宣队伍里的洋面孔</a>
+</h2>
+<p>外国记者就一定是外媒记者吗？国际化的今天，那些对中国充满好奇和探索欲的欧美年轻人来到中国就职于中国的国家媒体，承担着宣传任务。但他们从小接受着西方国家关于言论和新闻自由的教育，他们又怎样在新闻真相和中国宣传工作的博弈中取得平衡？</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_china_mine_accident" target="bbc-mirror">黑龙江煤矿火灾事故至少21人遇难</a>
 </h2>
 <p>中国媒体说，黑龙江省龙煤集团下属一个煤矿发生火灾事故，至少造成21人遇难，一人失踪。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_viewpoint_china_hu_yaobang" target="bbc-mirror">观点：中共应该向胡耀邦学习什么</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里首都发生挟持人质事件</a>
 </h2>
 <p>马里首都巴马科市中心的丽笙酒店星期五（11月20日）发生人质劫持事件，170多人被扣为人质，特种部队冲入酒店，目前已有80人获释。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里首都一家酒店发生人质挟持事件</a>
-</h2>
-<p>马里首都巴马科市中心的丽笙酒店星期五（11月20日）早发生枪战，并发生人质劫持事件，其中有多名中国旅客被困。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
