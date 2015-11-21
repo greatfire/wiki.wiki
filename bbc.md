@@ -33,7 +33,7 @@
 </h2>
 <p>国际足联负责调查贪腐指称的小组建议对主席和副主席作出“处分”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151121_sport_handa_asia_champion" target="bbc-mirror">亚冠决赛：恒大一球小胜阿赫利夺冠</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>英法官方宣布，卡梅伦首相周一（23日）访巴黎，与奥朗德总统共商反恐合作事宜。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_mali_crcc_xijinping" target="bbc-mirror">中国公民马里遇害 习近平强烈谴责</a>
 </h2>
