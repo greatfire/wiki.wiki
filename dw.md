@@ -259,7 +259,7 @@
 （德国之声曾经向沙田碧湖选区另外两名候选人黄冰芬和刘伟伦，查询有关翁爱明指他们未有在反围标事宜表态，但两人至截稿前都未回覆。）</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H95V?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国境内的伊斯兰主义者团伙</a>
 </h2>
