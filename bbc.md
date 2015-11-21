@@ -105,7 +105,7 @@
 </h2>
 <p>亚太经合论坛不久前刚在菲律宾落幕，南海主权备受瞩目，而于周六（21日）在马来西亚吉隆坡召开的东亚峰会上，预料南海争端依旧会是焦点课题。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_guangdong_2015_media_tour" target="bbc-mirror">广东行记者手记：中国外宣队伍里的洋面孔</a>
 </h2>
