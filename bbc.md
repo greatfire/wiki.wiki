@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151121_sport_handa_asia_champion" target="bbc-mirror">亚冠决赛：恒大一球小胜阿赫利夺冠</a>
+</h2>
+<p>2015年亚冠联赛，广州恒大凭借埃尔克森进球1比0击败迪拜阿赫利三年二度夺冠。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_zuckerberg_paternity_leave" target="bbc-mirror">扎克伯格将为女儿出生休“产假”</a>
 </h2>
 <p>美国社交网站公司Facebook总裁扎克伯格表示，女儿出生后将休二个月产假。</p>
@@ -41,11 +47,17 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_world_belgium_pm_statement" target="bbc-mirror">比利时高度戒备 严防巴黎式袭击</a>
+</h2>
+<p>比利时总理警告：多名携带武器和爆炸物的个人，可能在多处发动袭击。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151121_cameron_hollande_meeting" target="bbc-mirror">英相周一访法 商讨反恐合作</a>
 </h2>
 <p>英法官方宣布，卡梅伦首相周一（23日）访巴黎，与奥朗德总统共商反恐合作事宜。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_mali_crcc_xijinping" target="bbc-mirror">中国公民马里遇害 习近平强烈谴责</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_paris_attack_hasna" target="bbc-mirror">法国称穆斯林女性哈斯娜没在突袭中自杀</a>
 </h2>
 <p>法国警方曾经表示，巴黎恐怖攻击主谋的表妹、26岁的穆斯林女性哈斯娜在星期三警察突袭巴黎北郊一座公寓楼时引爆炸弹自杀身亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151120_china_taiwan_ximahui" target="bbc-mirror">特写：台湾大学生心目中的“马习会”</a>
-</h2>
-<p>2015年11月7日在新加坡举行的“马习会”成为台湾社会的关注焦点。BBC中文网特别走访了数位来自台湾不同地区的大学生，了解他们对“马习会”的看法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_russia_syria_raids" target="bbc-mirror">俄罗斯加强对叙利亚境内IS目标空袭</a>
-</h2>
-<p>俄罗斯军方表示，他们在星期五（11月20日）发射了18枚巡航导弹，摧毁了位于拉卡省、伊德利卜省和阿勒颇省的7个伊斯兰武装目标。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
