@@ -21,7 +21,7 @@
 </h2>
 <p>BBC中文网记者子川前不久走访俄国北方大城市圣彼得堡，用镜头记录那里地标景观。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151121_sport_handa_asia_champion" target="bbc-mirror">亚冠决赛：恒大一球小胜阿赫利夺冠</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>比利时首都提升恐怖预警级别；政府宣布地铁停运，并建议民众避免人多地方。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_world_belgium_pm_statement" target="bbc-mirror">比利时高度戒备 严防巴黎式袭击</a>
 </h2>
 <p>比利时总理警告：多名携带武器和爆炸物的个人，可能在多处发动袭击。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151121_cameron_hollande_meeting" target="bbc-mirror">英相周一访法 商讨反恐合作</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>马里袭击中，有三名中国公民丧生，而这三名死者都是中国国企中国铁建的高层。中国铁建积极发展非洲业务，近年屡次获得大额订单。但这次事件显示，中国企业在非洲投资还是有一定风险。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_china_crcc_business" target="bbc-mirror">新闻背景：非洲大展拳脚的中国铁建</a>
 </h2>
 <p>马里三名丧生中国人都是中国铁建经理。国企大力发展非洲业务同时，事件亦显投资风险。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_south-china-sea_asean_malaysia_china" target="bbc-mirror">东亚峰会：南海问题“让中国形象受挫”</a>
 </h2>
