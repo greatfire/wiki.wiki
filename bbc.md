@@ -51,7 +51,7 @@
 </h2>
 <p>2015年11月7日在新加坡举行的“马习会”成为台湾社会的关注焦点。BBC中文网特别走访了数位来自台湾不同地区的大学生，了解他们对“马习会”的看法。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_russia_syria_raids" target="bbc-mirror">俄罗斯加强对叙利亚境内IS目标空袭</a>
 </h2>
