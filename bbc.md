@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_mali_attack_us" target="bbc-mirror">马里酒店袭击：美国指事件已结束</a>
+</h2>
+<p>美国官员指，马里武装分子手中已没有劫持的人质，美国国家安全委员会谴责首都巴马科袭击是“极端邪恶”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_paris-attacks_un_is" target="bbc-mirror">巴黎袭击案：联合国支持对IS“采取所有必要手段”</a>
 </h2>
 <p>联合国安理会星期五（11月20日）一致通过决议，呼吁所有成员国协调行动，防止“伊斯兰国”（IS）和其它极端组织在巴黎袭击案后发动进一步的袭击。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_paris_attack_hasna" target="bbc-mirror">法国称穆斯林女性哈斯娜没在突袭中自杀</a>
 </h2>
@@ -39,7 +45,7 @@
 </h2>
 <p>俄罗斯军方表示，他们在星期五（11月20日）发射了18枚巡航导弹，摧毁了位于拉卡省、伊德利卜省和阿勒颇省的7个伊斯兰武装目标。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_singapore_church_sentence" target="bbc-mirror">新加坡“城市丰收教会”高级成员被判监禁</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里当局表示“不放过任何人质劫持者”</a>
 </h2>
 <p>马里内政部长特拉奥雷在酒店外召开的新闻发布会上说，他们已经封锁了饭店的所有出口，将不会放过任何一个人质劫持者。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里酒店发生劫持其中有数名中国人质</a>
-</h2>
-<p>马里首都巴马科市中心的丽笙酒店星期五（11月20日）早发生枪战，并发生人质劫持事件，其中有多名中国旅客被困。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
