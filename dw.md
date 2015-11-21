@@ -63,7 +63,7 @@
 “鉴于近期巴马科治安状况不断恶化，中国驻马里使馆提醒在马中资机构和华侨华人加强安全防范，减少不必要外出，避免前往上述场所及人员聚集区，确保人身安全。 如遇紧急情况，请及时报警并与使馆联系寻求帮助。”　</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9qm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">火烧眉毛 欧盟内政部长决定加强边检</a>
 </h2>
@@ -321,7 +321,7 @@ rechts
 <em>[摘编自其他媒体的内容，不代表德国之声的立场或观点]</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9aK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆选战遭袭女市长正式就任</a>
 </h2>
