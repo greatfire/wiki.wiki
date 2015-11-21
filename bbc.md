@@ -69,13 +69,13 @@
 </h2>
 <p>比利时首都提升恐怖预警级别；政府宣布地铁停运，并建议民众避免人多地方。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_world_belgium_pm_statement" target="bbc-mirror">比利时高度戒备 严防巴黎式袭击</a>
 </h2>
 <p>比利时总理警告：多名携带武器和爆炸物的个人，可能在多处发动袭击。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151121_cameron_hollande_meeting" target="bbc-mirror">英相周一访法 商讨反恐合作</a>
 </h2>
