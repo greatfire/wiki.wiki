@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_mali_hunt_attackers" target="bbc-mirror">马里安全部队继续追捕漏网袭击嫌犯</a>
+</h2>
+<p>有包括中国人在内21人死亡的酒店袭击案后，马里进入紧急状态并继续追捕漏网嫌犯。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_taipei_underground_racism" target="bbc-mirror">英国人台北捷运遭遇“种族歧视”惹争议</a>
 </h2>
 <p>英国男子与台湾女友在台北捷运上遭辱骂，引发有关台湾人种族歧视的讨论。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_singapore_church_sentence" target="bbc-mirror">新加坡“城市丰收教会”高级成员被判监禁</a>
 </h2>
 <p>新加坡国家法院曾在上个月认定，这个犯罪团伙滥用教会资金，用来打造教会创始人康希的妻子何耀珊的音乐事业。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151120_afc_china_uae" target="bbc-mirror">亚冠杯：广州恒大决战阿赫利为中国足球争胜</a>
-</h2>
-<p>2015年亚足联冠军联赛决赛次回合将于周六在广州进行，广州恒大期望第二度夺冠，阿尔阿赫利则在争取成为四年来首次西亚冠军球队。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
