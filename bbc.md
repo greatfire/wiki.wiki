@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_south-china-sea_asean_malaysia_china" target="bbc-mirror">东亚峰会：南海问题“让中国形象受挫”</a>
+</h2>
+<p>亚太经合论坛不久前刚在菲律宾落幕，南海主权备受瞩目，而于周六（21日）在马来西亚吉隆坡召开的东亚峰会上，预料南海争端依旧会是焦点课题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_china_mine_accident" target="bbc-mirror">黑龙江煤矿火灾事故至少21人遇难</a>
 </h2>
 <p>中国媒体说，黑龙江省龙煤集团下属一个煤矿发生火灾事故，至少造成21人遇难，一人失踪。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>法国警方曾经表示，巴黎恐怖攻击主谋的表妹、26岁的穆斯林女性哈斯娜在星期三警察突袭巴黎北郊一座公寓楼时引爆炸弹自杀身亡。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151120_china_taiwan_ximahui" target="bbc-mirror">特写：台湾大学生心目中的“马习会”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里人质事件:不放过任何人质劫持者</a>
 </h2>
 <p>马里内政部长特拉奥雷在酒店外召开的新闻发布会上说，他们已经封锁了饭店的所有出口，将不会放过任何一个人质劫持者。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里当局证实打死三名人质劫持者</a>
-</h2>
-<p>马里当局证实，他们打死了三名人质劫持者。目前特种部队已经封锁了饭店的所有出口。饭店里仍有138人被困在里面。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
