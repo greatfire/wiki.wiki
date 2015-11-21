@@ -27,7 +27,7 @@
 </h2>
 <p>法国警方曾经表示，巴黎恐怖攻击主谋的表妹、26岁的穆斯林女性哈斯娜在星期三警察突袭巴黎北郊一座公寓楼时引爆炸弹自杀身亡。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151120_china_taiwan_ximahui" target="bbc-mirror">特写：台湾大学生心目中的“马习会”</a>
 </h2>
@@ -68,6 +68,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostage" target="bbc-mirror">马里酒店袭击中3名中国人遇难</a>
 </h2>
 <p>联合国官员说，马里袭击事件导致至少27人死亡。中国驻马里使馆说，3名中国公民遇难。</p>
+<p>
+	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostage" target="bbc-mirror">马里酒店袭击中三名中国人遇难</a>
+</h2>
+<p>中国外交部发言人洪磊证实，马里袭击事件中有3名中国公民死亡，另有4名中国公民获救。中国驻马里使馆说，在事件中遇难的是中国铁建公司三名员工。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_mali_hostages" target="bbc-mirror">马里酒店发生劫持其中有数名中国人质</a>
 </h2>
 <p>马里首都巴马科市中心的丽笙酒店星期五（11月20日）早发生枪战，并发生人质劫持事件，其中有多名中国旅客被困。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151120_hu_yaobang_100" target="bbc-mirror">习近平出席胡耀邦百年诞辰座谈会</a>
-</h2>
-<p>中共总书记习近平星期五（11月20日）出席在北京举行的纪念中共前领导人胡耀邦100周年诞辰座谈会并发表了讲话。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
