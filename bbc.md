@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_bangladesh_hanging" target="bbc-mirror">孟加拉国以战争罪绞死两名反对党领导人</a>
+</h2>
+<p>孟加拉国以1971年对巴基斯坦独立战争中犯有战争罪的罪名绞死了两名反对党领导人。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_south_korea_kim_young_sam" target="bbc-mirror">韩国前总统金泳三逝世享年88岁</a>
 </h2>
 <p>韩国前总统金泳三周日（11月22日）凌晨在首尔逝世，享年88岁。</p>
@@ -27,13 +33,13 @@
 </h2>
 <p>第52届金马奖周六晚间在台北举行，《刺客聂隐娘》获得五项大奖，导演侯孝贤表示会持续耕耘电影，“再拼十年”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151121_asia_schampion_indepth" target="bbc-mirror">亚冠决赛：广州恒大三年内二度夺冠</a>
 </h2>
 <p>2015年亚足联俱乐部冠军联赛第二回合比赛，广州恒大凭借埃尔克森的进球以1比0击败迪拜阿尔阿赫利（Al Ahli），三年内第二度夺得这项赛事冠军。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_us_obama_greying_hair" target="bbc-mirror">美国总统奥巴马渐生华发但拒绝染发</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>有包括中国人在内21人死亡的酒店袭击案后，马里进入紧急状态并继续追捕漏网嫌犯。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_taipei_underground_racism" target="bbc-mirror">英国人台北捷运遭遇“种族歧视”惹争议</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_guangdong_2015_media_tour" target="bbc-mirror">广东行记者手记：中国外宣队伍里的洋面孔</a>
-</h2>
-<p>外国记者就一定是外媒记者吗？国际化的今天，那些对中国充满好奇和探索欲的欧美年轻人来到中国就职于中国的国家媒体，承担着宣传任务。但他们从小接受着西方国家关于言论和新闻自由的教育，他们又怎样在新闻真相和中国宣传工作的博弈中取得平衡？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_guangdong_2015_media_tour" target="bbc-mirror">记者手记：中国外宣队伍里的洋面孔</a>
 </h2>
 <p>外国记者就一定是外媒记者吗？国际化的今天，那些对中国充满好奇和探索欲的欧美年轻人来到中国就职于中国的国家媒体，承担着宣传任务。但他们从小接受着西方国家关于言论和新闻自由的教育，他们又怎样在新闻真相和中国宣传工作的博弈中取得平衡？</p>
 <p>
