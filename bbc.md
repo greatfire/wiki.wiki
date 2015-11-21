@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_mali_crcc_xijinping" target="bbc-mirror">中国公民马里遇害 习近平强烈谴责</a>
+</h2>
+<p>中国官媒称，中国国家主席习近平要求相关部门加大投入，加强境外公民和机构安全。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_world_belgium_alert" target="bbc-mirror">布鲁塞尔提升恐怖预警 地铁停运</a>
 </h2>
 <p>比利时首都提升恐怖预警级别；政府宣布地铁停运，并建议民众避免人多地方。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_paris_st_denis_3rd_body" target="bbc-mirror">巴黎袭击：警方突袭公寓发现第三具尸体</a>
 </h2>
 <p>法国检查官表示，在巴黎北郊圣德尼区公寓楼中搜寻与上周巴黎袭击有关的犯罪现场的警察找到了第三具尸体。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151120_nkorea_skorea_talks" target="bbc-mirror">韩朝双方将举行高层预备会谈</a>
-</h2>
-<p>朝鲜向韩国提议26日在板门店举行促进当局会谈的预备接触，韩国统一部立刻答应。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
