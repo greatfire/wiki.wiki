@@ -21,13 +21,13 @@
 </h2>
 <p>东盟领导人周日在马来西亚首都吉隆坡签署了起建立统一共同体的宣言，这将使东盟10国的政治和经济合作更加统一化。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_asean_community" target="bbc-mirror">东盟十国签署宣言 明年底成立共同体</a>
 </h2>
 <p>东盟领导人周日在马来西亚首都吉隆坡签署了起建立统一共同体的宣言，这将使东盟10国的政治和经济合作更加统一化。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/11/151122_jim_young_sam_orb" target="bbc-mirror">韩国前总统金泳三逝世 回顾其“功过”</a>
 </h2>
