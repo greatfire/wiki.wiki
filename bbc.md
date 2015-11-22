@@ -27,7 +27,7 @@
 </h2>
 <p>韩国前总统金泳三周日（11月22日）凌晨在首尔逝世，享年88岁。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_taiwan_golden_horse_awards" target="bbc-mirror">金马奖一扫台湾电影阴霾 侯孝贤最大赢家</a>
 </h2>
