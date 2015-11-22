@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151122_taiwan_elections_marriage" target="bbc-mirror">台湾大选：一场另类婚礼透露出来的信息</a>
+</h2>
+<p>一对新人决定在他们的婚礼上不但是作出终身厮守的誓约，也要展露出他们对社会现状的不满。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_brussels_alert_highest" target="bbc-mirror">比利时：安全警戒将维持在最高级别</a>
 </h2>
 <p>比利时总理米歇尔宣布，鉴于“严重和随时可能”发生巴黎式袭击的威胁仍然存在，布鲁塞尔的安全警戒将维持在最高级别。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151121_asia_schampion_indepth" target="bbc-mirror">亚冠决赛：广州恒大三年内二度夺冠</a>
 </h2>
 <p>2015年亚足联俱乐部冠军联赛第二回合比赛，广州恒大凭借埃尔克森的进球以1比0击败迪拜阿尔阿赫利（Al Ahli），三年内第二度夺得这项赛事冠军。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_us_obama_greying_hair" target="bbc-mirror">美国总统奥巴马渐生华发但拒绝染发</a>
-</h2>
-<p>美国总统奥巴马开玩笑地承认说，他不会染发，不像其他一些世界领导人那样。他还开玩笑的表示不会泄露哪些国家领导人染发。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
