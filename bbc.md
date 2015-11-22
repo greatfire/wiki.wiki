@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151122_renminbi_imf_sdr" target="bbc-mirror">人民币将如何获得“特别提款权”</a>
+</h2>
+<p>国际货币基金组织将于月底召开董事会，讨论是否将人民币纳入特别提款权货币篮子。但人民币成为世界储备货币的道路不会一帆风顺。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_myanmar_kachin_jade_mine" target="bbc-mirror">缅甸克钦一采玉场崩塌 至少50人丧生</a>
+</h2>
+<p>发生崩塌的采玉矿场位于缅甸东北部的克钦族自治邦，意外至少造成50人丧生，一名目击者告诉BBC记者。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_bangladesh_hanging" target="bbc-mirror">孟加拉国以战争罪绞死两名反对党领导人</a>
 </h2>
 <p>孟加拉国以1971年对巴基斯坦独立战争中犯有战争罪的罪名绞死了两名反对党领导人。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_china_crcc_business" target="bbc-mirror">新闻背景：非洲大展拳脚的中国铁建</a>
 </h2>
 <p>马里三名丧生中国人都是中国铁建经理。国企大力发展非洲业务同时，事件亦显投资风险。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_south-china-sea_asean_malaysia_china" target="bbc-mirror">东亚峰会：南海问题“让中国形象受挫”</a>
-</h2>
-<p>亚太经合论坛不久前刚在菲律宾落幕，南海主权备受瞩目，而于周六（21日）在马来西亚吉隆坡召开的东亚峰会上，预料南海争端依旧会是焦点课题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_guangdong_2015_media_tour" target="bbc-mirror">广东行记者手记：中国外宣队伍里的洋面孔</a>
-</h2>
-<p>外国记者就一定是外媒记者吗？国际化的今天，那些对中国充满好奇和探索欲的欧美年轻人来到中国就职于中国的国家媒体，承担着宣传任务。但他们从小接受着西方国家关于言论和新闻自由的教育，他们又怎样在新闻真相和中国宣传工作的博弈中取得平衡？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
