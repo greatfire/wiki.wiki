@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151123/c23chinanuclear/" target="nyt-mirror">中国加快核电站建设，安全隐患引发担忧</a>
+</h2>
+<p>为实现减排承诺，减少对煤炭的依赖，中国将核电站建设的步伐由沿海地区向内陆省份推进。但对环境的威胁及中国工业灾难的不良纪录，使相关项目引发当地民众的担忧。                    Ko Sasaki for The New York Times                    去年，从日本福岛核电站运出的污染物排成长路。                    中国湖滨村——这个位于一座水坝旁边的安静、绿茵小村庄很难让人想像为中国努力减少雾霾和温室气体排放的下一个试验场。但是，在这里的玉米田以及被柿子树环绕的破旧石头房子之间，政府正打算建造一座核电站。“他们要在这里建，就在这里...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151122/c22chimps/" target="nyt-mirror">美国停止用黑猩猩进行生物医学研究</a>
 </h2>
 <p>美国卫生研究院决定不再支持对黑猩猩的侵入式研究，并将为研究保留的最后50只黑猩猩放归保护区。2013年该机构就已经让大部分黑猩猩退役；黑猩猩已被列为濒危物种。美国国家卫生研究院(National Institutes of Health)日前宣布不再支持对黑猩猩进行侵入式研究，而它为未来生物医学研究保留的50只黑猩猩也将退役。本周三宣布的这一决定，给多年来关于联邦政府资助的灵长类动物实验的争论画上了句号。国家卫生研究院2013年曾决定，除50只黑猩猩之外，其他都放归动物保护区。两年半之后，没有任何要求使用剩余黑猩猩的计划在向前推进，该院院长弗朗西斯·S·柯林斯(Francis S. Colli...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151119/cc19bits-drone/" target="nyt-mirror">无人机有了“航空管制”（英文）</a>
 </h2>
 <p>中国无人机制造公司发布了有“地理围栏”功能的新系统，可以禁止无人机飞过限定的区域。这为人工智能领域的隐私及安全问题提供新办法。（中文网欢迎读者试译本文。）摘要：中国无人机制造公司大疆发布了有“地理围栏”功能的新系统，可以禁止无人机飞过限定的区域。这为人工智能领域的隐私及安全问题提供新的解决办法。Maybe drone makers can ease some of the pressure on themselves by building limits on their own machines.DJI, a Chinese company that makes more small-sca...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151119/c19iht-edchappatte/" target="nyt-mirror">浪漫之都沦为杀人场（漫画）</a>
-</h2>
-<p>伊斯兰国武装分子在巴黎制造血案，129人死亡。小股恐怖分子不断从叙利亚向欧洲大陆渗透，扬言要屠杀“不信神”的人。D’après Doisneau. （杜瓦诺的视角。）相关文章:纽约时报中文网 国际纵览</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
