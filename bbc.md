@@ -27,7 +27,7 @@
 </h2>
 <p>中国外交部副外长刘振民在东盟会议上指责美国政治挑衅，以航行自由为名，实际上是检验中国会做什么样的反应。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151122_archbishop_doubt_god" target="bbc-mirror">坎特伯雷大主教因巴黎袭击“怀疑”上帝</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>全副武装的安全部队在布鲁塞尔街头巡逻，追踪在逃的萨拉赫·阿布德斯兰的行动仍在继续。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_turkish_airline_divert" target="bbc-mirror">土耳其航空客机因炸弹威胁转降加拿大</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>香港周日（22日）举行区议会选举，312万名登记选民将从867名候选人中选出363席区议员。这是自去年政改方案被否决及“占中”以来的首次大型选举。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151122_renminbi_imf_sdr" target="bbc-mirror">人民币将如何获得“特别提款权”</a>
 </h2>
