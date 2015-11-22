@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_turkish_airline_divert" target="bbc-mirror">土耳其航空客机因炸弹威胁转降加拿大</a>
+</h2>
+<p>加拿大官方周日透露，一架从纽约出发，原定飞往伊斯坦布尔的土耳其航空客机，在收到炸弹威胁后转往加拿大哈利法克斯国际机场降落。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151122_hongkong_district_council_election" target="bbc-mirror">“占中”后首次大型选举 香港民选议员数创纪录</a>
 </h2>
 <p>香港周日（22日）举行区议会选举，312万名登记选民将从867名候选人中选出363席区议员。这是自去年政改方案被否决及“占中”以来的首次大型选举。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_world_belgium_alert" target="bbc-mirror">布鲁塞尔提升恐怖预警 地铁停运</a>
 </h2>
 <p>比利时首都提升恐怖预警级别；政府宣布地铁停运，并建议民众避免人多地方。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_china_crcc_business" target="bbc-mirror">新闻背景：在非洲大展拳脚的中国铁建</a>
-</h2>
-<p>马里袭击中，有三名中国公民丧生，而这三名死者都是中国国企中国铁建的高层。中国铁建积极发展非洲业务，近年屡次获得大额订单。但这次事件显示，中国企业在非洲投资还是有一定风险。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
