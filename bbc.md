@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_brussels_alert_highest" target="bbc-mirror">比利时：安全警戒将维持在最高级别</a>
+</h2>
+<p>比利时总理米歇尔宣布，鉴于“严重和随时可能”发生巴黎式袭击的威胁仍然存在，布鲁塞尔的安全警戒将维持在最高级别。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_us_reporter_iran_sentence" target="bbc-mirror">伊朗判处美国华盛顿邮报记者雷萨安监禁</a>
 </h2>
 <p>现年39岁的雷萨安在一年多以前遭到拘押，上个月被伊朗法庭认定犯有间谍罪等项罪行。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_us_obama_greying_hair" target="bbc-mirror">美国总统奥巴马渐生华发但拒绝染发</a>
 </h2>
 <p>美国总统奥巴马开玩笑地承认说，他不会染发，不像其他一些世界领导人那样。他还开玩笑的表示不会泄露哪些国家领导人染发。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151121_pic_gal_st_petersburg" target="bbc-mirror">图辑：俄罗斯历史文化名城圣彼得堡</a>
-</h2>
-<p>BBC中文网记者子川前不久走访俄国北方大城市圣彼得堡，用镜头记录那里地标景观。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
