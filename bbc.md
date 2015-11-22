@@ -27,7 +27,7 @@
 </h2>
 <p>国际货币基金组织将于月底召开董事会，讨论是否将人民币纳入特别提款权货币篮子。但人民币成为世界储备货币的道路不会一帆风顺。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_myanmar_kachin_jade_mine" target="bbc-mirror">缅甸克钦一采玉场崩塌 至少50人丧生</a>
 </h2>
