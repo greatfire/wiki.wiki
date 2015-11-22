@@ -39,7 +39,7 @@
 缅甸以盛产珍贵玉石闻名。非政府组织"全球见证"（Global Witness ）公布的一份报告指出，2014年缅甸玉石采掘带来290亿欧元的收益。但是只有十分之一的玉石通过正规途径被贩卖，而剩余的绝大部分被走私到中国。</p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HAGU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">雨伞运动后首次选举  演译民情两种面情</a>
 </h2>
@@ -136,7 +136,7 @@ rechts
 连锁店Tchibo正在致力于根据需求调整供应。去年，Tchibo品牌下的服装厂使用了6000吨有机棉原料。今年的有机棉材料在全部面料服装生产中所占的比例将提升至80%。该企业发言人李特克（Arndt Liedtke）说，Tchibo的目标是100%地使用有机棉。他说，为了防止供应出现瓶颈，Tchibo公司现在不单和印度、土耳其的有机棉种植商合作，同样也开始扶持撒哈拉以南的农民种植有机棉。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H83z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德俄对话10年 归还艺术品仍难实现</a>
 </h2>
