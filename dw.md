@@ -17,6 +17,73 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1H9Vp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">担任联邦总理十年的默克尔</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）她有时会做出令其朋友和敌人都感到震惊的决定。尤其是在2015年夏季，当来自中东、非洲和巴尔干的大量难民朝着德国的方向蜂拥而至之时，其人数不是几千、几万， 而是几十万甚至上百万。</p>
+<p>
+当许多人都在考虑何时关闭边界的问题时，一向小心谨慎、喜欢观望的默克尔却一语惊人。她说："避难法没有上限！"这一表态突如其来，出乎所有人的意料之外。人们也因此提出一大疑问：她是否知道她在做什么？</p>
+<p>
+
+<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E5%8D%B1%E6%9C%BA%E5%BE%B7%E6%80%BB%E7%BB%9F%E4%B8%8E%E9%BB%98%E5%85%8B%E5%B0%94%E4%BF%9D%E6%8C%81%E8%B7%9D%E7%A6%BB/a-18745465">难民问题</a>
+是她迄今所面临的最大挑战，而现在还要加上恐怖主义危险。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18864481/18847447" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18847447_404,00.jpg" alt="Deutschland Flüchtlinge am Bahnhof München Foto Flüchtlingskanzlerin" title="抵达德国的难民感激默克尔"></a>
+<p>抵达德国的难民感激默克尔</p>
+</div> <p>
+<b>成功的秘诀：先观察 后决定</b></p>
+<p>
+在美国国家安全局监听问题上，这位联邦女总理显示了她与众不同的应对能力。对于默克尔来说，情报机构的窃听丑闻无论在内政还是外政方面都是一个重磅炸弹。而且恰恰是德国最亲密的盟友美国不惜一切手段的对其德国朋友进行窃听。她说："对朋友进行窃听是完全错误的。冷战已经结束。"</p>
+<p>
+在这一问题上她先是保持沉默，之后才通过其发言人表示愤慨。历史学家沃尔夫鲁姆（Edgar Wolfrum）批评说，"她让所有有争议的问题不了了之。"遇到问题她先是坐等旁观，最后再采纳多数人的意见。对她的这一执政风格人们
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E9%BB%98%E5%85%8B%E5%B0%94%E8%BF%98%E6%9C%89%E6%95%91%E5%90%97/a-18748426">褒贬不一</a>
+。</p>
+<p>
+在欧洲政治舞台上，她充分展示自己真正强硬的一面。自2008年以来，这位女总理尤其以危机管理人的角色受到欢迎。在希腊经济陷入困境之际，她试图拯救欧元。</p>
+<p>
+她说强调："自2010年以来，我一再强调，德国的政策目标是，让希腊继续留在欧元区"。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18864481/18535355" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18535355_404,00.jpg" alt="Belgien Angela Merkel Krisengipfel Eurogruppe Griechenland in Brüssel" title="默克尔全力拯救欧元"></a>
+<p>默克尔全力拯救欧元</p>
+</div>
+<p>在雅典，或者说在整个南欧，这位德国女总理很少受到恭维。但是她的欧元政策在国际上赢得绝大多数人的赞同。</p>
+<p>
+<b>政治生涯始于偶然</b></p>
+<p>
+默克尔很晚才步入政坛，可以说是偶然的机会为其开辟了从政之路。当年，35岁的默克尔成为前东德最后一位总理，也是第一位民选总理洛塔·德迈齐埃（ Lothar de Maizière）的副新闻发言人，这项工作为她创造了充分发挥其组织和联络能力的机会。此时的默克尔刚刚加入基民盟不久，勤奋并且雄心勃勃。　　　　</p>
+<p>
+1994年，她在联邦总理科尔的内阁中出任环境部长，主要负责核反应堆的安全事务。对于这位物理学博士来说，这是一个重要而且与其所学专业对口的领域。对于无论是当时还是现在都存在争议的放射性垃圾的处理问题，默克尔曾态度坚决。在发生福岛核事故之前，她始终坚持认为核能可以掌控并且不可取代。</p>
+<p>
+1998年，赫尔穆特·科尔在联邦议院选举中失败，所有基民盟成员一时不知所措。但是安格拉·默克尔却并非如此。她看到了她在后
+<a href="http://dw.com/zh/%E5%89%8D%E6%80%BB%E7%90%86%E7%A7%91%E5%B0%94%E6%8B%92%E7%BB%9D%E5%8F%91%E8%AA%93/a-354777">科尔时代</a>
+巩固自己地位的机会。当时的联盟党主席的朔依布勒（Wolfgang Schäuble）任命默克尔出任联盟党总干事。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18864481/17470501" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17470501_404,00.jpg" alt="Audioslideshow Helmut Kohl " title="默克尔与其前任老联邦总理科尔"></a>
+<p>默克尔与其前任老联邦总理科尔</p>
+</div> <p>
+<b>将会以怎样的形象卸任？</b></p>
+<p>
+2000年4月，默克尔当选为基民盟主席。在2005年的联邦议院大选中，她成为该党首席总理候选人。虽然基民盟的选票只够与社民党结成大执政联盟，但是毕竟默克尔当选为联邦总理。　</p>
+<p>
+15年来，默克尔一直是基民盟的领导人。十年来，一直担任着联邦总理。党内对手无一例外地遭到挫败。她办事不动声色，任凭基民盟的男人们吵吵闹闹。在她担任总理十周年之际，有可能将对其政治命运做出决定。她早已将自己载入史册，她的任期成了一个时代。不过其难民政策将决定默克尔以怎样的形象告别总理职位。</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HA9D?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：如何预防青少年被极端势力洗脑</a>
 </h2>
 <p>
@@ -975,48 +1042,6 @@ rechts
 中国驻马里共和国大使馆当日发布信息称，警方在事发后封锁了（酒店）周围地带。</p>
 <p>
 “鉴于近期巴马科治安状况不断恶化，中国驻马里使馆提醒在马中资机构和华侨华人加强安全防范，减少不必要外出，避免前往上述场所及人员聚集区，确保人身安全。 如遇紧急情况，请及时报警并与使馆联系寻求帮助。使馆领事保护电话：00223-78110040，00223-20213597。”　</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H9Lf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马里丽笙酒店遭袭：170名人质中80余人获释</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）马里内政部官员周五（11月20日）对德新社表示，被挟持的170名人质中目前已经有超过80人获救。马里ORTM电台同样对此进行了报道。</p>
-<p>
-本周五的袭击发生在西非国家马里首都巴马科（Bamako）的丽笙酒店（Radisson Blu）。消息人士和酒店经营者称，袭击者在酒店内劫持了170人。</p>
-<p>
-据路透社援引一名安保人员称，马里特警在中欧时间午间采取突击行动，冲入了酒店。路透社此前报道称，枪手释放了一些人质，其中包括可以背诵《古兰经》的人。</p>
-<p>
-目前，袭击者身份不明。消息人士称，约10名持枪者闯入酒店开枪，并大喊"真主伟大"。该名人士还称，至少有两名保安受伤。<br><br><strong>“中国游客被困”</strong></p>
-<p>
-据新华社报道称，一名中国游客通过微信对该社表示，他和其他多名中国游客被困酒店内。新华社稍后称，至少7名中国旅客被困。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
-<p lang="en" dir="ltr">Cell phone video filmed by Chinese tourist taken hostage in Bamako, <a href="https://twitter.com/hashtag/Mali?src=hash">#Mali</a>. The Chinese national is among 170 trapped
-<a href="https://t.co/0QSaS5wMSs">https://t.co/0QSaS5wMSs</a></p>— China Xinhua News (@XHNews) <a href="https://twitter.com/XHNews/status/667650177453289472">November 20, 2015</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-遭袭击的酒店位于巴马科市区西部，附近有许多政府部门的办公地。丽笙酒店是卡尔森瑞德酒店集团(Carlson Rezidor Hotel Group)旗下的品牌。卡尔森瑞德集团表示，他们获悉有两名枪手袭击了酒店。</p>
-<p>
-BBC援引该集团的声明报道称："根据我们的消息，两名枪手挟持了140名客人和30名员工。"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18863851/18863929" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18863929_404,00.jpg" alt="Mali Geiselnahme Hotel in Bamako" title="发生人质劫持事件的马里巴马科丽笙酒店"></a>
-<p>发生人质劫持事件的马里巴马科丽笙酒店</p>
-</div> <p>
-截至目前，马里国家安全部的一名发言人向法新社表示，该国安全力量已进入酒店，解救了一些人质。安全部还称，至少有3名人质在“圣战分子”袭击酒店时被杀。</p>
-<p>
-中国驻马里共和国大使馆当日发布信息称，目前警方已封锁（酒店）周围地带。“鉴于近期巴马科治安状况不断恶化，中国驻马里使馆提醒在马中资机构和华侨华人加强安全防范，减少不必要外出，避免前往上述场所及人员聚集区，确保人身安全。 如遇紧急情况，请及时报警并与使馆联系寻求帮助。使馆领事保护电话：00223-78110040，00223-20213597。”　</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
