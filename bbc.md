@@ -45,7 +45,7 @@
 </h2>
 <p>第52届金马奖周六晚间在台北举行，《刺客聂隐娘》获得五项大奖，导演侯孝贤表示会持续耕耘电影，“再拼十年”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151121_asia_schampion_indepth" target="bbc-mirror">亚冠决赛：广州恒大三年内二度夺冠</a>
 </h2>
