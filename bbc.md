@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_asean_community" target="bbc-mirror">东盟十国签署宣言 明年底成立共同体</a>
+</h2>
+<p>东盟领导人周日在马来西亚首都吉隆坡签署了起建立统一共同体的宣言，这将使东盟10国的政治和经济合作更加统一化。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/11/151122_jim_young_sam_orb" target="bbc-mirror">韩国前总统金泳三逝世 回顾其“功过”</a>
 </h2>
 <p>曾于1992到97年执政的韩国前总统金泳三，11月22日凌晨病逝。现代史上，金泳三长期作为对抗独裁的反政府阵营领袖，后来成为首位“文人总统”。但他的“变节”及任期末发生亚洲金融风暴，让韩国经济崩盘，使其饱受批判。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_taipei_underground_racism" target="bbc-mirror">英国人台北捷运遭遇“种族歧视”惹争议</a>
 </h2>
 <p>英国男子与台湾女友在台北捷运上遭辱骂，引发有关台湾人种族歧视的讨论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_world_belgium_pm_statement" target="bbc-mirror">比利时：可能发生类似巴黎方式袭击</a>
-</h2>
-<p>比利时首都提升恐怖预警级别；政府宣布地铁停运，并建议民众避免人多地方。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
