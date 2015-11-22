@@ -51,7 +51,7 @@
 </h2>
 <p>BBC中文网记者子川前不久走访俄国北方大城市圣彼得堡，用镜头记录那里地标景观。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151121_sport_blatter_platini_sanctions" target="bbc-mirror">国际足联建议处分布拉特和普拉蒂尼</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>2015年亚冠联赛，广州恒大凭借埃尔克森进球1比0击败迪拜阿赫利三年二度夺冠。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_zuckerberg_paternity_leave" target="bbc-mirror">扎克伯格将为女儿出生休“产假”</a>
 </h2>
