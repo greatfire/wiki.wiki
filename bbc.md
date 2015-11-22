@@ -27,7 +27,7 @@
 </h2>
 <p>韩国前总统金泳三周日（11月22日）凌晨在首尔逝世，享年88岁。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_taiwan_golden_horse_awards" target="bbc-mirror">金马奖一扫台湾电影阴霾 侯孝贤最大赢家</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>国际足联负责调查贪腐指称的小组建议对主席和副主席作出“处分”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151121_sport_handa_asia_champion" target="bbc-mirror">亚冠决赛：恒大一球小胜阿赫利夺冠</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>美国社交网站公司Facebook总裁扎克伯格表示，女儿出生后将休二个月产假。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_mali_hunt_attackers" target="bbc-mirror">马里安全部队继续追捕漏网袭击嫌犯</a>
 </h2>
