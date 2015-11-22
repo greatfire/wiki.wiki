@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/11/151122_jim_young_sam_orb" target="bbc-mirror">韩国前总统金泳三逝世 回顾其“功过”</a>
+</h2>
+<p>曾于1992到97年执政的韩国前总统金泳三，11月22日凌晨病逝。现代史上，金泳三长期作为对抗独裁的反政府阵营领袖，后来成为首位“文人总统”。但他的“变节”及任期末发生亚洲金融风暴，让韩国经济崩盘，使其饱受批判。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_is_obama" target="bbc-mirror">奥巴马：美国和盟友对IS“绝不手软”</a>
+</h2>
+<p>奥巴马在吉隆坡参加东盟国家峰会时表示，美国将继续在国际打击消灭极端组织的行动中发挥领导作用。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_brussels_shutdown" target="bbc-mirror">比利时首都为防袭击继续全城戒备</a>
 </h2>
 <p>全副武装的安全部队在布鲁塞尔街头巡逻，追踪在逃的萨拉赫·阿布德斯兰的行动仍在继续。</p>
@@ -27,13 +39,13 @@
 </h2>
 <p>加拿大官方周日透露，一架从纽约出发，原定飞往伊斯坦布尔的土耳其航空客机，在收到炸弹威胁后转往加拿大哈利法克斯国际机场降落。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151122_hongkong_district_council_election" target="bbc-mirror">“占中”后首次大型选举 香港民选议员数创纪录</a>
 </h2>
 <p>香港周日（22日）举行区议会选举，312万名登记选民将从867名候选人中选出363席区议员。这是自去年政改方案被否决及“占中”以来的首次大型选举。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151122_renminbi_imf_sdr" target="bbc-mirror">人民币将如何获得“特别提款权”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_world_belgium_pm_statement" target="bbc-mirror">比利时高度戒备 严防巴黎式袭击</a>
 </h2>
 <p>比利时总理警告：多名携带武器和爆炸物的个人，可能在多处发动袭击。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151121_cameron_hollande_meeting" target="bbc-mirror">英相周一访法 商讨反恐合作</a>
-</h2>
-<p>英法官方宣布，卡梅伦首相周一（23日）访巴黎，与奥朗德总统共商反恐合作事宜。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_mali_crcc_xijinping" target="bbc-mirror">中国公民马里遇害 习近平强烈谴责</a>
-</h2>
-<p>中国官媒称，中国国家主席习近平要求相关部门加大投入，加强境外公民和机构安全。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
