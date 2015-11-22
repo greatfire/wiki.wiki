@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_asean_community" target="bbc-mirror">东盟十国签署宣言 年底成立共同体</a>
+</h2>
+<p>东盟领导人周日在马来西亚首都吉隆坡签署了起建立统一共同体的宣言，这将使东盟10国的政治和经济合作更加统一化。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_asean_community" target="bbc-mirror">东盟十国签署宣言 明年底成立共同体</a>
 </h2>
 <p>东盟领导人周日在马来西亚首都吉隆坡签署了起建立统一共同体的宣言，这将使东盟10国的政治和经济合作更加统一化。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>奥巴马在吉隆坡参加东盟国家峰会时表示，美国将继续在国际打击消灭极端组织的行动中发挥领导作用。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_brussels_shutdown" target="bbc-mirror">比利时首都为防袭击继续全城戒备</a>
 </h2>
@@ -45,13 +51,13 @@
 </h2>
 <p>加拿大官方周日透露，一架从纽约出发，原定飞往伊斯坦布尔的土耳其航空客机，在收到炸弹威胁后转往加拿大哈利法克斯国际机场降落。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151122_hongkong_district_council_election" target="bbc-mirror">“占中”后首次大型选举 香港民选议员数创纪录</a>
 </h2>
 <p>香港周日（22日）举行区议会选举，312万名登记选民将从867名候选人中选出363席区议员。这是自去年政改方案被否决及“占中”以来的首次大型选举。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151122_renminbi_imf_sdr" target="bbc-mirror">人民币将如何获得“特别提款权”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_mali_hunt_attackers" target="bbc-mirror">马里安全部队继续追捕漏网袭击嫌犯</a>
 </h2>
 <p>有包括中国人在内21人死亡的酒店袭击案后，马里进入紧急状态并继续追捕漏网嫌犯。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_taipei_underground_racism" target="bbc-mirror">英国人台北捷运遭遇“种族歧视”惹争议</a>
-</h2>
-<p>英国男子与台湾女友在台北捷运上遭辱骂，引发有关台湾人种族歧视的讨论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
