@@ -51,7 +51,7 @@
 </h2>
 <p>2015年亚足联俱乐部冠军联赛第二回合比赛，广州恒大凭借埃尔克森的进球以1比0击败迪拜阿尔阿赫利（Al Ahli），三年内第二度夺得这项赛事冠军。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_us_obama_greying_hair" target="bbc-mirror">美国总统奥巴马渐生华发但拒绝染发</a>
 </h2>
