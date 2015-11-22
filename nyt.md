@@ -140,7 +140,7 @@
 </h2>
 <p>中国无人机制造公司发布了有“地理围栏”功能的新系统，可以禁止无人机飞过限定的区域。这为人工智能领域的隐私及安全问题提供新办法。（中文网欢迎读者试译本文。）摘要：中国无人机制造公司大疆发布了有“地理围栏”功能的新系统，可以禁止无人机飞过限定的区域。这为人工智能领域的隐私及安全问题提供新的解决办法。Maybe drone makers can ease some of the pressure on themselves by building limits on their own machines.DJI, a Chinese company that makes more small-sca...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151119/c19iht-edchappatte/" target="nyt-mirror">浪漫之都沦为杀人场（漫画）</a>
 </h2>
