@@ -39,13 +39,13 @@
 </h2>
 <p>现年39岁的雷萨安在一年多以前遭到拘押，上个月被伊朗法庭认定犯有间谍罪等项罪行。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_mali_attack_suspects" target="bbc-mirror">马里袭击案：警方追捕三名嫌疑人</a>
 </h2>
 <p>马里安全力量全力追捕与巴马科酒店袭击案有关的三名嫌疑人。不过现在还不清楚这三人是参与袭击的枪手还是帮凶。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151122_china_southchinasea" target="bbc-mirror">中国批评美国挑衅 担忧“南海军事化“</a>
 </h2>
