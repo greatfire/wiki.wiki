@@ -35,7 +35,7 @@
 香港选举管理委员会就选举投票日，接获逾千宗投诉，主要与选举广告及拉票有关。</p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HALq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东盟建共同体抗衡中印 中批评美南海挑衅</a>
 </h2>
@@ -93,7 +93,7 @@
 缅甸以盛产珍贵玉石闻名。非政府组织"全球见证"（Global Witness ）公布的一份报告指出，2014年缅甸玉石采掘带来290亿欧元的收益。但是只有十分之一的玉石通过正规途径被贩卖，而剩余的绝大部分被走私到中国。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HAGU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">雨伞运动后首次选举  演译民情两种面情</a>
 </h2>
