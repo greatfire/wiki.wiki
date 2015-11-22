@@ -45,7 +45,7 @@
 </h2>
 <p>中国外交部副外长刘振民在东盟会议上指责美国政治挑衅，以航行自由为名，实际上是检验中国会做什么样的反应。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151122_archbishop_doubt_god" target="bbc-mirror">坎特伯雷大主教因巴黎袭击“怀疑”上帝</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>奥巴马在吉隆坡参加东盟国家峰会时表示，美国将继续在国际打击消灭极端组织的行动中发挥领导作用。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_brussels_shutdown" target="bbc-mirror">比利时首都为防袭击继续全城戒备</a>
 </h2>
