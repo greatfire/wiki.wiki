@@ -27,7 +27,7 @@
 </h2>
 <p>一对新人决定在他们的婚礼上不但是作出终身厮守的誓约，也要展露出他们对社会现状的不满。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_brussels_alert_highest" target="bbc-mirror">比利时：安全警戒将维持在最高级别</a>
 </h2>
