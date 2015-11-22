@@ -75,13 +75,13 @@
 </h2>
 <p>发生崩塌的采玉矿场位于缅甸东北部的克钦族自治邦，意外至少造成50人丧生，一名目击者告诉BBC记者。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_myanmar_kachin_jade_mine" target="bbc-mirror">缅甸克钦一采玉场崩塌 90人丧生</a>
 </h2>
 <p>发生崩塌的采玉矿场位于缅甸东北部的克钦族自治邦，目前仍有多人失踪，预计死亡人数还将增加。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_bangladesh_hanging" target="bbc-mirror">孟加拉国以战争罪绞死两名反对党领导人</a>
 </h2>
