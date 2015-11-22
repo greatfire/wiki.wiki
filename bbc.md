@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_attack_siemens_warning" target="bbc-mirror">西门子公司总裁称恐怖攻击打击投资信心</a>
+</h2>
+<p>德国西门子公司总裁克泽尔（Joe Kaeser）对英国《金融时报》说，“投资事关信念，事关未来，所以当发生这类事件的时候，人们会等待。”</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_argentina_poll_runoff" target="bbc-mirror">出口民调：反对派赢得阿根廷大选第二轮</a>
 </h2>
 <p>阿根廷总统大选22日举行第二轮投票。出口民调显示，反对派候选人、中偏右“变革”联盟的领导人马克里胜出。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_south_korea_kim_young_sam" target="bbc-mirror">韩国前总统金泳三逝世享年88岁</a>
 </h2>
 <p>韩国前总统金泳三周日（11月22日）凌晨在首尔逝世，享年88岁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_taiwan_golden_horse_awards" target="bbc-mirror">金马奖一扫台湾电影阴霾 侯孝贤最大赢家</a>
-</h2>
-<p>第52届金马奖周六晚间在台北举行，《刺客聂隐娘》获得五项大奖，导演侯孝贤表示会持续耕耘电影，“再拼十年”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
