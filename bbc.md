@@ -27,7 +27,7 @@
 </h2>
 <p>阿根廷总统大选22日举行第二轮投票。出口民调显示，反对派候选人、中偏右“变革”联盟的领导人马克里胜出。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151122_taiwan_elections_marriage" target="bbc-mirror">台湾大选：一场另类婚礼透露出来的信息</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中国外交部副外长刘振民在东盟会议上指责美国政治挑衅，以航行自由为名，实际上是检验中国会做什么样的反应。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151122_archbishop_doubt_god" target="bbc-mirror">坎特伯雷大主教因巴黎袭击“怀疑”上帝</a>
 </h2>
