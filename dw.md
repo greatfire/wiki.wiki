@@ -31,7 +31,7 @@
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6jd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">有机棉服装成为市场新俏</a>
 </h2>
@@ -140,7 +140,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9Vp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">担任联邦总理十年的默克尔</a>
 </h2>

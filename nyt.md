@@ -80,7 +80,7 @@
 </h2>
 <p>巴黎袭击和俄坠机调查结果让三国形成了新的反ISIS同盟。虽然有法国充当桥梁，但美国对俄罗斯打击ISIS的坚决程度仍持怀疑，利益冲突仍可能将合作变为表面文章。                    Doug Mills/The New York Times                    九月，美国总统奥巴马和俄罗斯总统弗拉基米尔·V·普京在联合国大会会面。                    巴黎——通过对远离其领土的平民目标发动袭击，伊斯兰国(Islamic State)看来完成了外交官未能做到的事情。突然间，国际秩序紧急组合，把美国、俄罗斯和法国聚集为一个针对这一恐怖组织的可能联盟...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20151120/c20transgender-reader/" target="nyt-mirror">美国发生多起跨性别者被暴力袭击事件</a>
 </h2>
