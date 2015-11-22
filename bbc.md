@@ -51,7 +51,7 @@
 </h2>
 <p>BBC中文网记者子川前不久走访俄国北方大城市圣彼得堡，用镜头记录那里地标景观。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151121_sport_blatter_platini_sanctions" target="bbc-mirror">国际足联建议处分布拉特和普拉蒂尼</a>
 </h2>
