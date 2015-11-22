@@ -620,7 +620,7 @@
       
       </p>
 <p>
-	<small> ============== 39天前</small>
+	<small> ============== 40天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//jiaodianwangtan/20151011/15216.html" target="rmjd-mirror">王儒林：国企领导被双规前与情妇开房 </a>
 </h2>
