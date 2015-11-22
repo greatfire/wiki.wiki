@@ -46,7 +46,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HAOi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">占领后香港首场大型选举 146万人投票创新高</a>
 </h2>
