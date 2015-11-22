@@ -57,7 +57,7 @@
 </h2>
 <p>奥巴马在吉隆坡参加东盟国家峰会时表示，美国将继续在国际打击消灭极端组织的行动中发挥领导作用。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_brussels_shutdown" target="bbc-mirror">比利时首都为防袭击继续全城戒备</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>加拿大官方周日透露，一架从纽约出发，原定飞往伊斯坦布尔的土耳其航空客机，在收到炸弹威胁后转往加拿大哈利法克斯国际机场降落。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151122_hongkong_district_council_election" target="bbc-mirror">“占中”后首次大型选举 香港民选议员数创纪录</a>
 </h2>
