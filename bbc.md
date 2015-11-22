@@ -21,19 +21,19 @@
 </h2>
 <p>国际货币基金组织将于月底召开董事会，讨论是否将人民币纳入特别提款权货币篮子。但人民币成为世界储备货币的道路不会一帆风顺。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_myanmar_kachin_jade_mine" target="bbc-mirror">缅甸克钦一采玉场崩塌 至少50人丧生</a>
 </h2>
 <p>发生崩塌的采玉矿场位于缅甸东北部的克钦族自治邦，意外至少造成50人丧生，一名目击者告诉BBC记者。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_bangladesh_hanging" target="bbc-mirror">孟加拉国以战争罪绞死两名反对党领导人</a>
 </h2>
 <p>孟加拉国以1971年对巴基斯坦独立战争中犯有战争罪的罪名绞死了两名反对党领导人。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_south_korea_kim_young_sam" target="bbc-mirror">韩国前总统金泳三逝世享年88岁</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>美国总统奥巴马开玩笑地承认说，他不会染发，不像其他一些世界领导人那样。他还开玩笑的表示不会泄露哪些国家领导人染发。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151121_pic_gal_st_petersburg" target="bbc-mirror">图辑：俄罗斯历史文化名城圣彼得堡</a>
 </h2>
