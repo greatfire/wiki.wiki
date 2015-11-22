@@ -69,13 +69,13 @@
 </h2>
 <p>奥巴马在吉隆坡参加东盟国家峰会时表示，美国将继续在国际打击消灭极端组织的行动中发挥领导作用。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_brussels_shutdown" target="bbc-mirror">比利时首都为防袭击继续全城戒备</a>
 </h2>
 <p>全副武装的安全部队在布鲁塞尔街头巡逻，追踪在逃的萨拉赫·阿布德斯兰的行动仍在继续。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_turkish_airline_divert" target="bbc-mirror">土耳其航空客机因炸弹威胁转降加拿大</a>
 </h2>
