@@ -168,7 +168,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HAGB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其客机受炸弹威胁迫降加拿大</a>
 </h2>
@@ -293,7 +293,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9Vp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">担任联邦总理十年的默克尔</a>
 </h2>
