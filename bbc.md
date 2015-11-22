@@ -21,7 +21,7 @@
 </h2>
 <p>香港周日（22日）举行区议会选举，312万名登记选民将从867名候选人中选出363席区议员。这是自去年政改方案被否决及“占中”以来的首次大型选举。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151122_renminbi_imf_sdr" target="bbc-mirror">人民币将如何获得“特别提款权”</a>
 </h2>
