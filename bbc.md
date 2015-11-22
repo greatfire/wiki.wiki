@@ -27,7 +27,7 @@
 </h2>
 <p>韩国前总统金泳三周日（11月22日）凌晨在首尔逝世，享年88岁。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_taiwan_golden_horse_awards" target="bbc-mirror">金马奖一扫台湾电影阴霾 侯孝贤最大赢家</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>国际足联负责调查贪腐指称的小组建议对主席和副主席作出“处分”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151121_sport_handa_asia_champion" target="bbc-mirror">亚冠决赛：恒大一球小胜阿赫利夺冠</a>
 </h2>
