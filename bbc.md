@@ -63,19 +63,19 @@
 </h2>
 <p>东盟领导人周日在马来西亚首都吉隆坡签署了起建立统一共同体的宣言，这将使东盟10国的政治和经济合作更加统一化。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_asean_community" target="bbc-mirror">东盟十国签署宣言 明年底成立共同体</a>
 </h2>
 <p>东盟领导人周日在马来西亚首都吉隆坡签署了起建立统一共同体的宣言，这将使东盟10国的政治和经济合作更加统一化。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/11/151122_jim_young_sam_orb" target="bbc-mirror">韩国前总统金泳三逝世 回顾其“功过”</a>
 </h2>
 <p>曾于1992到97年执政的韩国前总统金泳三，11月22日凌晨病逝。现代史上，金泳三长期作为对抗独裁的反政府阵营领袖，后来成为首位“文人总统”。但他的“变节”及任期末发生亚洲金融风暴，让韩国经济崩盘，使其饱受批判。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_is_obama" target="bbc-mirror">奥巴马：美国和盟友对IS“绝不手软”</a>
 </h2>
