@@ -51,7 +51,7 @@
 </h2>
 <p>孟加拉国以1971年对巴基斯坦独立战争中犯有战争罪的罪名绞死了两名反对党领导人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_south_korea_kim_young_sam" target="bbc-mirror">韩国前总统金泳三逝世享年88岁</a>
 </h2>
