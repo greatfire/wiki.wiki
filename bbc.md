@@ -63,7 +63,7 @@
 </h2>
 <p>2015年亚冠联赛，广州恒大凭借埃尔克森进球1比0击败迪拜阿赫利三年二度夺冠。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_zuckerberg_paternity_leave" target="bbc-mirror">扎克伯格将为女儿出生休“产假”</a>
 </h2>
