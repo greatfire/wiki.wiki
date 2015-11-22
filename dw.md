@@ -751,7 +751,7 @@ rechts
 按照媒体报道，实际上，阿布拉森以往的生活习惯与穆斯林的生活习惯有很大区别，直到最近，巴黎东北部塞纳-圣但尼省（Seine-Saint-Denis）还对阿布拉森因涉嫌贩毒展开调查。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9m3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：北京对樊京辉被杀作何反应？</a>
 </h2>
