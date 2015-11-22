@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_mali_attack_suspects" target="bbc-mirror">马里袭击案：警方追捕三名嫌疑人</a>
+</h2>
+<p>马里安全力量全力追捕与巴马科酒店袭击案有关的三名嫌疑人。不过现在还不清楚这三人是参与袭击的枪手还是帮凶。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151122_china_southchinasea" target="bbc-mirror">中国批评美国挑衅 担忧“南海军事化“</a>
+</h2>
+<p>中国外交部副外长刘振民在东盟会议上指责美国政治挑衅，以航行自由为名，实际上是检验中国会做什么样的反应。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151122_archbishop_doubt_god" target="bbc-mirror">坎特伯雷大主教因巴黎袭击“怀疑”上帝</a>
 </h2>
 <p>英国坎特伯雷大主教贾斯廷·韦尔比在BBC《赞美颂歌》节目中透露，巴黎发生的杀戮袭击刺中他信仰的“软肋”。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151121_sport_blatter_platini_sanctions" target="bbc-mirror">国际足联建议处分布拉特和普拉蒂尼</a>
 </h2>
 <p>国际足联负责调查贪腐指称的小组建议对主席和副主席作出“处分”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151121_sport_handa_asia_champion" target="bbc-mirror">亚冠决赛：恒大一球小胜阿赫利夺冠</a>
-</h2>
-<p>2015年亚冠联赛，广州恒大凭借埃尔克森进球1比0击败迪拜阿赫利三年二度夺冠。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_zuckerberg_paternity_leave" target="bbc-mirror">扎克伯格将为女儿出生休“产假”</a>
-</h2>
-<p>美国社交网站公司Facebook总裁扎克伯格表示，女儿出生后将休二个月产假。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
