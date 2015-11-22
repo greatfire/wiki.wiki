@@ -21,7 +21,7 @@
 </h2>
 <p>孟加拉国以1971年对巴基斯坦独立战争中犯有战争罪的罪名绞死了两名反对党领导人。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_south_korea_kim_young_sam" target="bbc-mirror">韩国前总统金泳三逝世享年88岁</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美国总统奥巴马开玩笑地承认说，他不会染发，不像其他一些世界领导人那样。他还开玩笑的表示不会泄露哪些国家领导人染发。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151121_pic_gal_st_petersburg" target="bbc-mirror">图辑：俄罗斯历史文化名城圣彼得堡</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>美国社交网站公司Facebook总裁扎克伯格表示，女儿出生后将休二个月产假。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_mali_hunt_attackers" target="bbc-mirror">马里安全部队继续追捕漏网袭击嫌犯</a>
 </h2>
