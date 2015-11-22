@@ -69,7 +69,7 @@
       
       </p>
 <p>
-	<small> ============== 7天前</small>
+	<small> ============== 8天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//yongguandangan/20151111/15233.html" target="rmjd-mirror">北京市委副书记吕锡文被查 </a>
 </h2>
