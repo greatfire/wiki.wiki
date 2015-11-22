@@ -69,7 +69,7 @@
 </h2>
 <p>奥巴马在吉隆坡参加东盟国家峰会时表示，美国将继续在国际打击消灭极端组织的行动中发挥领导作用。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_brussels_shutdown" target="bbc-mirror">比利时首都为防袭击继续全城戒备</a>
 </h2>

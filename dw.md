@@ -542,7 +542,7 @@ rechts
 另据新华社报道，李克强周六在东盟峰会举行期间会见澳洲总理特恩布尔（Malcolm Turnbul）宣布，中方将出资2000万澳元推动继续对马航MH370客机的搜救工作。 李克强表示，中方本著对“人”的最大尊重，作出上述宣布，希望马来西亚和澳洲在该搜救工作上，与中方保持有效沟通。自从去年3月8日MH370消失以来，澳大利亚一直领导着搜寻工作。本月早些时候，马来西亚交通部部长廖中莱（Liow Tiong Lai）表示，马来西亚为搜寻MH370已花费5395万美元。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9vB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东盟峰会开幕   反恐“喧宾夺主”</a>
 </h2>
@@ -579,7 +579,7 @@ rechts
 按计划，此次峰会还将最终敲定东盟经济共同体的条款，这些条款将涉及消除关税壁垒和减少签证限制。这些条款预计将于今年年底前生效。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H9uV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布鲁塞尔面临"紧迫威胁" 警戒调至"最高"</a>
 </h2>
