@@ -21,7 +21,7 @@
 </h2>
 <p>孟加拉国以1971年对巴基斯坦独立战争中犯有战争罪的罪名绞死了两名反对党领导人。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_south_korea_kim_young_sam" target="bbc-mirror">韩国前总统金泳三逝世享年88岁</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美国总统奥巴马开玩笑地承认说，他不会染发，不像其他一些世界领导人那样。他还开玩笑的表示不会泄露哪些国家领导人染发。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151121_pic_gal_st_petersburg" target="bbc-mirror">图辑：俄罗斯历史文化名城圣彼得堡</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>国际足联负责调查贪腐指称的小组建议对主席和副主席作出“处分”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/11/151121_sport_handa_asia_champion" target="bbc-mirror">亚冠决赛：恒大一球小胜阿赫利夺冠</a>
 </h2>
