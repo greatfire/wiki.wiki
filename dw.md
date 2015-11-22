@@ -75,7 +75,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1H6jd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">有机棉服装成为市场新俏</a>
 </h2>
