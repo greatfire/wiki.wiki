@@ -75,7 +75,7 @@
 </h2>
 <p>有包括中国人在内21人死亡的酒店袭击案后，马里进入紧急状态并继续追捕漏网嫌犯。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151121_taipei_underground_racism" target="bbc-mirror">英国人台北捷运遭遇“种族歧视”惹争议</a>
 </h2>
