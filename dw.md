@@ -66,7 +66,7 @@
 香港选举管理委员会就选举投票日，接获逾千宗投诉，主要与选举广告及拉票有关。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HALq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东盟建共同体抗衡中印 中批评美南海挑衅</a>
 </h2>
