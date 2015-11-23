@@ -57,7 +57,7 @@
 </h2>
 <p>比利时总理米歇尔宣布，鉴于“严重和随时可能”发生巴黎式袭击的威胁仍然存在，布鲁塞尔的安全警戒将维持在最高级别。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_us_reporter_iran_sentence" target="bbc-mirror">伊朗判处美国华盛顿邮报记者雷萨安监禁</a>
 </h2>
