@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151123_world_pfizer_deal" target="bbc-mirror">辉瑞制药千亿美元收购肉毒杆菌生产商</a>
+</h2>
+<p>美国医药巨头辉瑞制药将以1600亿美元价格收购生产肉毒杆菌的“厄勒根”公司。该并购案创下世界医药史上最大一笔交易。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151123_dmg_ebc_taiwan" target="bbc-mirror">疑有中资背景  台湾或“从严审查”东森收购案</a>
 </h2>
 <p>台湾表示要从严审查美国媒体商人丹密茨对台湾东森电视集团的收购案。早些时候，这项收购提议引发了中资背景猜疑。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>历史证明，军事同盟是导致战争和对抗的一个因素。而中国对地区安全的一个被忽略的贡献就是他一直在建立同美国对抗的军事同盟这点上保持了相当克制。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151123_bbc_eroded" target="bbc-mirror">BBC总裁：BBC的独立性“受到了侵蚀”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151122_taiwan_elections_marriage" target="bbc-mirror">台湾大选：一场另类婚礼透露出来的信息</a>
 </h2>
 <p>一对新人决定在他们的婚礼上不但是作出终身厮守的誓约，也要展露出他们对社会现状的不满。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_brussels_alert_highest" target="bbc-mirror">比利时：安全警戒将维持在最高级别</a>
-</h2>
-<p>比利时总理米歇尔宣布，鉴于“严重和随时可能”发生巴黎式袭击的威胁仍然存在，布鲁塞尔的安全警戒将维持在最高级别。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
