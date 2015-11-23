@@ -51,7 +51,7 @@
 </h2>
 <p>一对新人决定在他们的婚礼上不但是作出终身厮守的誓约，也要展露出他们对社会现状的不满。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_brussels_alert_highest" target="bbc-mirror">比利时：安全警戒将维持在最高级别</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>马里安全力量全力追捕与巴马科酒店袭击案有关的三名嫌疑人。不过现在还不清楚这三人是参与袭击的枪手还是帮凶。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151122_china_southchinasea" target="bbc-mirror">中国批评美国挑衅 担忧“南海军事化“</a>
 </h2>
