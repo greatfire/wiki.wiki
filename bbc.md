@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151123_belgium_police_arrest_16_suspects" target="bbc-mirror">比利时警方逮捕16人  主嫌萨拉赫依然在逃</a>
+</h2>
+<p>比利时检察官范德席普特（Eric van der Sypt）透露，周日警方在布鲁塞尔和沙勒罗瓦一共展开了22次突袭行动。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_attack_siemens_warning" target="bbc-mirror">西门子公司总裁称恐怖攻击打击投资信心</a>
 </h2>
 <p>德国西门子公司总裁克泽尔（Joe Kaeser）对英国《金融时报》说，“投资事关信念，事关未来，所以当发生这类事件的时候，人们会等待。”</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>比利时总理米歇尔宣布，鉴于“严重和随时可能”发生巴黎式袭击的威胁仍然存在，布鲁塞尔的安全警戒将维持在最高级别。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_us_reporter_iran_sentence" target="bbc-mirror">伊朗判处美国华盛顿邮报记者雷萨安监禁</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_myanmar_kachin_jade_mine" target="bbc-mirror">缅甸克钦一采玉场崩塌 90人丧生</a>
 </h2>
 <p>发生崩塌的采玉矿场位于缅甸东北部的克钦族自治邦，目前仍有多人失踪，预计死亡人数还将增加。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_bangladesh_hanging" target="bbc-mirror">孟加拉国以战争罪绞死两名反对党领导人</a>
-</h2>
-<p>孟加拉国以1971年对巴基斯坦独立战争中犯有战争罪的罪名绞死了两名反对党领导人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
