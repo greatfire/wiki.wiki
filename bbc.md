@@ -51,7 +51,7 @@
 </h2>
 <p>法国总统奥朗德说，法国将加强对伊斯兰国在伊拉克和叙利亚境内目标的打击力度。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151123_vid_brussel_terror_raid" target="bbc-mirror">视频：比利时逮捕多名疑犯但巴黎主犯仍在逃</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>即便是在“新常态”下，中国这世界第二大经济体的活力，还是被普遍认为能带动亚太区域的经济增长。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151123_yasukuni_shrine_blast" target="bbc-mirror">日本靖国神社一公厕发生小型爆炸</a>
 </h2>
