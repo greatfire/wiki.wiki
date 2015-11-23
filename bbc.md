@@ -21,7 +21,7 @@
 </h2>
 <p>巾帼百名系列：香港瑞雅礼仪创始人何佩嵘</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151123_france_strike_is" target="bbc-mirror">法国誓言加大对“伊斯兰国”空中打击力度</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>今年8月以来爆发的中国股灾让中国金融监管部门和和券商受到普遍关注和指责。中共中央随后于10月底派出专项巡视组进驻金融行业，此后多位业内名人落马。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151123_belgium_police_arrest_16_suspects" target="bbc-mirror">比利时警方逮捕16人  主嫌萨拉赫依然在逃</a>
 </h2>
