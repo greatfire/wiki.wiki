@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151123_dmg_ebc_taiwan" target="bbc-mirror">疑有中资背景  台湾或“从严审查”东森收购案</a>
+</h2>
+<p>台湾表示要从严审查美国媒体商人丹密茨对台湾东森电视集团的收购案。早些时候，这项收购提议引发了中资背景猜疑。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151123_vid_sara_jane" target="bbc-mirror">巾帼百名系列：香港瑞雅礼仪创始人何佩嵘</a>
 </h2>
 <p>巾帼百名系列：香港瑞雅礼仪创始人何佩嵘</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_brussels_alert_highest" target="bbc-mirror">比利时：安全警戒将维持在最高级别</a>
 </h2>
 <p>比利时总理米歇尔宣布，鉴于“严重和随时可能”发生巴黎式袭击的威胁仍然存在，布鲁塞尔的安全警戒将维持在最高级别。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_us_reporter_iran_sentence" target="bbc-mirror">伊朗判处美国华盛顿邮报记者雷萨安监禁</a>
-</h2>
-<p>现年39岁的雷萨安在一年多以前遭到拘押，上个月被伊朗法庭认定犯有间谍罪等项罪行。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
