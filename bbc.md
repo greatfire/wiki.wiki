@@ -63,7 +63,7 @@
 </h2>
 <p>英国坎特伯雷大主教贾斯廷·韦尔比在BBC《赞美颂歌》节目中透露，巴黎发生的杀戮袭击刺中他信仰的“软肋”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_asean_community" target="bbc-mirror">东盟十国签署宣言 年底成立共同体</a>
 </h2>
