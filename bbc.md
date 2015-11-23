@@ -21,7 +21,7 @@
 </h2>
 <p>美国医药巨头辉瑞制药将以1600亿美元价格收购生产肉毒杆菌的“厄勒根”公司。该并购案创下世界医药史上最大一笔交易。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151123_dmg_ebc_taiwan" target="bbc-mirror">疑有中资背景  台湾或“从严审查”东森收购案</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>BBC总裁声称，BBC的政治独立性正在逐渐遭到侵蚀。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151123_cr_china_asia-pacific" target="bbc-mirror">点评中国：中国落力、亚太振兴</a>
 </h2>
