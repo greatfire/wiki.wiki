@@ -69,19 +69,19 @@
 </h2>
 <p>法国总统奥朗德说，法国将加强对伊斯兰国在伊拉克和叙利亚境内目标的打击力度。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151123_vid_brussel_terror_raid" target="bbc-mirror">视频：比利时逮捕多名疑犯但巴黎主犯仍在逃</a>
 </h2>
 <p>比利时逮捕多名疑犯但巴黎主犯仍在逃</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151123_press_review" target="bbc-mirror">英媒：美中在亚太峰会上就南海发生争执</a>
 </h2>
 <p>《金融时报》报道说，南海争议持续造成紧张的时候，周末在亚太经合峰会上中国和美国在南海问题上彼此指责对方造成地区“军事化”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151123_uk_strike_brigades" target="bbc-mirror">英国计划建立两支“快速打击部队”</a>
 </h2>
