@@ -45,7 +45,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HAY5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民危机：这个冬天会很冷</a>
 </h2>
@@ -148,7 +148,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HAUo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">与施密特做最后的"告别"</a>
 </h2>
