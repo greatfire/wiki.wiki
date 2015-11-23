@@ -33,7 +33,7 @@
 </h2>
 <p>BBC总裁声称，BBC的政治独立性正在逐渐遭到侵蚀。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151123_cr_china_asia-pacific" target="bbc-mirror">点评中国：中国落力、亚太振兴</a>
 </h2>
