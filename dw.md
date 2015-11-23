@@ -80,7 +80,7 @@ rechts
 不过，阿布多万德也认为，做出天然气出口国，俄罗斯和伊朗是竞争对手。伊朗虽然和俄罗斯差距很大，但却有更多机会："伊朗需要1000亿美元才能与国际天然气市场接轨，伊朗尤其需要液化天然气装置，这样才能满足南亚和东南亚的需要。但是，伊朗在资本市场上获得投资的机会比俄罗斯好，因为对伊朗的制裁即将取消，而俄罗斯仍将面对制裁。"</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HAql?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国之声呼吁改判高瑜无罪</a>
 </h2>
@@ -236,7 +236,7 @@ rechts
 蔡子强又表示，52个参选的“伞兵“平均得票率达36%，即使与泛民“撞区“的选区也有约20%进帐。他认为，年轻人有一定政治实力，传统泛民质疑“鎅票“的指控未必再成立。这次选举伞兵与年轻泛民政党成员，成绩都较泛民明星级人物好，显示选民寻求政治新面孔。泛民主派藉此应思考政党新老交替，在明年立法会“超级区议会“选举派新人参选接捧。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HAdJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众“排放门”：TÜV 痛批政治决策层</a>
 </h2>
@@ -512,7 +512,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HAXA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">靖国神社惊现爆炸  疑为恶意攻击</a>
 </h2>
