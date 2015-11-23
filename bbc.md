@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151123_france_air_strikes" target="bbc-mirror">法国战机首次从航母起飞轰炸伊斯国</a>
+</h2>
+<p>法国战斗机首次从新部署在地中海的戴高乐号航空母舰上执行任务，轰炸伊斯兰国目标。法国军方说，战斗机击中了在伊拉克境内的目标。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151123_uk_bbcws_funding_boost" target="bbc-mirror">BBC国际台将获英国政府大笔资助</a>
+</h2>
+<p>为加强对俄罗斯、朝鲜、中东和非洲的新闻覆盖，英国政府计划将每年给BBC国际台投入8500万英镑。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151123_world_pfizer_deal" target="bbc-mirror">辉瑞制药千亿美元收购肉毒杆菌生产商</a>
 </h2>
 <p>美国医药巨头辉瑞制药将以1600亿美元价格收购生产肉毒杆菌的“厄勒根”公司。该并购案创下世界医药史上最大一笔交易。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_argentina_poll_runoff" target="bbc-mirror">阿根廷反对派候选人马克里赢得大选</a>
 </h2>
 <p>执政党宣布退出。阿根廷总统大选投票结果显示，反对派候选人、中偏右“变革”联盟的领导人马克里已确认胜出。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_argentina_poll_runoff" target="bbc-mirror">出口民调：反对派赢得阿根廷大选第二轮</a>
-</h2>
-<p>阿根廷总统大选22日举行第二轮投票。出口民调显示，反对派候选人、中偏右“变革”联盟的领导人马克里胜出。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151122_taiwan_elections_marriage" target="bbc-mirror">台湾大选：一场另类婚礼透露出来的信息</a>
-</h2>
-<p>一对新人决定在他们的婚礼上不但是作出终身厮守的誓约，也要展露出他们对社会现状的不满。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
