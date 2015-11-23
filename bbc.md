@@ -27,7 +27,7 @@
 </h2>
 <p>台湾表示要从严审查美国媒体商人丹密茨对台湾东森电视集团的收购案。早些时候，这项收购提议引发了中资背景猜疑。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151123_vid_sara_jane" target="bbc-mirror">巾帼百名系列：香港瑞雅礼仪创始人何佩嵘</a>
 </h2>
@@ -45,13 +45,13 @@
 </h2>
 <p>比利时逮捕多名疑犯但巴黎主犯仍在逃</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151123_press_review" target="bbc-mirror">英媒：美中在亚太峰会上就南海发生争执</a>
 </h2>
 <p>《金融时报》报道说，南海争议持续造成紧张的时候，周末在亚太经合峰会上中国和美国在南海问题上彼此指责对方造成地区“军事化”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151123_uk_strike_brigades" target="bbc-mirror">英国计划建立两支“快速打击部队”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>即便是在“新常态”下，中国这世界第二大经济体的活力，还是被普遍认为能带动亚太区域的经济增长。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151123_yasukuni_shrine_blast" target="bbc-mirror">日本靖国神社一公厕发生小型爆炸</a>
 </h2>
