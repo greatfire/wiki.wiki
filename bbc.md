@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151123_vid_sara_jane" target="bbc-mirror">巾帼百名系列：香港瑞雅礼仪创始人何佩嵘</a>
+</h2>
+<p>巾帼百名系列：香港瑞雅礼仪创始人何佩嵘</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151123_france_strike_is" target="bbc-mirror">法国誓言加大对“伊斯兰国”空中打击力度</a>
+</h2>
+<p>法国总统奥朗德说，法国将加强对伊斯兰国在伊拉克和叙利亚境内目标的打击力度。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151123_vid_brussel_terror_raid" target="bbc-mirror">视频：比利时逮捕多名疑犯但巴黎主犯仍在逃</a>
 </h2>
 <p>比利时逮捕多名疑犯但巴黎主犯仍在逃</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_us_reporter_iran_sentence" target="bbc-mirror">伊朗判处美国华盛顿邮报记者雷萨安监禁</a>
 </h2>
 <p>现年39岁的雷萨安在一年多以前遭到拘押，上个月被伊朗法庭认定犯有间谍罪等项罪行。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_mali_attack_suspects" target="bbc-mirror">马里袭击案：警方追捕三名嫌疑人</a>
-</h2>
-<p>马里安全力量全力追捕与巴马科酒店袭击案有关的三名嫌疑人。不过现在还不清楚这三人是参与袭击的枪手还是帮凶。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151122_china_southchinasea" target="bbc-mirror">中国批评美国挑衅 担忧“南海军事化“</a>
-</h2>
-<p>中国外交部副外长刘振民在东盟会议上指责美国政治挑衅，以航行自由为名，实际上是检验中国会做什么样的反应。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
