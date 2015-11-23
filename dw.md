@@ -50,7 +50,7 @@
 第五场音乐会上，在指挥拉特尔的带领下，柏林爱乐乐团的演出达到了高潮。气势、力度、情感和节奏把握的恰倒好处，处处显露出巨匠风格。《纽约古典乐评》（New York Classical Review）文章充分肯定了柏林爱乐乐团出色的表演，称之为令人难忘、值得纪念的音乐会。一位年迈的乐迷用另外一种方式进行表达，他带着儿子来看音乐会，第一个音符响起直到最后一个音符落下，这位老先生的脸上一直挂着满足的微笑。</p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HAgD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">占中后政党新老交替 "伞兵"走进议会</a>
 </h2>
@@ -203,7 +203,7 @@ TÜV NORD呼吁柏林尽快矫正现况，允许督察员对问题软件进行�
 今年6月，包括中国核电、国泰君安等一批"IPO巨无霸"的密集上市，结束了中国A股的牛市，拉开了"股灾"的序幕。中国政府随后强力介入市场，并集中组织力量调查金融领域内幕关联交易、"违规"做空等行为。中纪委也于今年10月针对金融系统开展了最新一轮反腐调查，目标是14个主要金融机构。调查范围包括中国央行、银监会、保监会、证监会以及上海和深圳证券交易所。此外，中国最大的国有政策性银行及商业银行、包括国家开发银行和中国工商银行也属于中纪委的调查范畴。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HAaS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">反对派候选人马克里赢得阿根廷大选</a>
 </h2>
@@ -266,7 +266,7 @@ TÜV NORD呼吁柏林尽快矫正现况，允许督察员对问题软件进行�
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HAY5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民危机：这个冬天会很冷</a>
 </h2>
@@ -369,7 +369,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HAUo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">与施密特做最后的"告别"</a>
 </h2>
