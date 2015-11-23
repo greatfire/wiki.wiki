@@ -75,7 +75,7 @@
 </h2>
 <p>历史证明，军事同盟是导致战争和对抗的一个因素。而中国对地区安全的一个被忽略的贡献就是他一直在建立同美国对抗的军事同盟这点上保持了相当克制。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151123_bbc_eroded" target="bbc-mirror">BBC总裁：BBC的独立性“受到了侵蚀”</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>茫茫大漠，地球上最不宜居的地方，成了圣战者、走私犯、强盗、人蛇的乐园。马里酒店遇袭，凸显联合国维和任务之艰巨、危险。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151123_profile_argentina_elected_president" target="bbc-mirror">新闻人物：从首富之子成阿根廷总统的马克里</a>
 </h2>
