@@ -53,7 +53,7 @@ rechts
 这位本人也是土耳其移民后裔的绿党主席批评基社盟挑起矛盾的做法是"毫无头脑"的，他呼吁政府不要再进行无谓的争吵。当务之急就是加快难民登记和避难申请程序的处理速度，重新建立起在欧盟外部边界的难民登记机制，"这样我们才能知道到底有谁来到了欧洲"，厄茨德米尔说。他还敦促政府尽快对目前已经进入德国的难民进行全面的登记统计工作。</p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HAY4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥朗德全力打造反恐联盟</a>
 </h2>
@@ -96,7 +96,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HAXA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">靖国神社惊现爆炸  疑为恶意攻击</a>
 </h2>
