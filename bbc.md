@@ -27,13 +27,13 @@
 </h2>
 <p>为加强对俄罗斯、朝鲜、中东和非洲的新闻覆盖，英国政府计划将每年给BBC国际台投入8500万英镑。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151123_world_pfizer_deal" target="bbc-mirror">辉瑞制药千亿美元收购肉毒杆菌生产商</a>
 </h2>
 <p>美国医药巨头辉瑞制药将以1600亿美元价格收购生产肉毒杆菌的“厄勒根”公司。该并购案创下世界医药史上最大一笔交易。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151123_dmg_ebc_taiwan" target="bbc-mirror">疑有中资背景  台湾或“从严审查”东森收购案</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>BBC总裁声称，BBC的政治独立性正在逐渐遭到侵蚀。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151123_cr_china_asia-pacific" target="bbc-mirror">点评中国：中国落力、亚太振兴</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>爆炸没有导致伤亡，但厕所的屋顶、地板和墙体受损。爆炸原因目前尚不清楚。警方怀疑这起爆炸是专门针对靖国神社的破坏行为。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151123_fooc_mali_peacekeeping" target="bbc-mirror">记者来鸿：马里—维和难于上青天？</a>
 </h2>
