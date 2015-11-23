@@ -78,7 +78,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HApu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：从不相容到合作</a>
 </h2>
@@ -245,7 +245,7 @@ TÜV NORD的负责人莱提格（Guido Rettig）周一对德国《世界报》�
 TÜV NORD呼吁柏林尽快矫正现况，允许督察员对问题软件进行检查，并表示，该组织也应该负责例如牵引阻力等一些参数的检测。截至目前，行驶阻力数据都是由车商自己提供给TÜV NORD，而对于数据的准确性督察人员们无法核实。<br><br><br></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HAc3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国金融界反腐震波持续</a>
 </h2>
@@ -382,7 +382,7 @@ TÜV NORD呼吁柏林尽快矫正现况，允许督察员对问题软件进行�
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HAZU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">克里米亚再被断电 幕后主谋成焦点</a>
 </h2>
