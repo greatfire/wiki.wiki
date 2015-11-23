@@ -21,7 +21,7 @@
 </h2>
 <p>马克里此次在总统大选中胜出，意味已经垄断阿根廷政坛长达12年之久的执政党宣告下台。但马克里也将立即面对不少挑战，首要任务就是要推行经济改革。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151123_guotai_junan_intenational_securities_scandal" target="bbc-mirror">国泰君安国际宣布董事会主席阎峰失联</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>比利时检察官范德席普特（Eric van der Sypt）透露，周日警方在布鲁塞尔和沙勒罗瓦一共展开了22次突袭行动。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_attack_siemens_warning" target="bbc-mirror">西门子公司总裁称恐怖攻击打击投资信心</a>
 </h2>
