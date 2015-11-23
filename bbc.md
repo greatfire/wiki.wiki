@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151123_yasukuni_shrine_blast" target="bbc-mirror">日本靖国神社一公厕发生小型爆炸</a>
+</h2>
+<p>爆炸没有导致伤亡，但厕所的屋顶、地板和墙体受损。爆炸原因目前尚不清楚。警方怀疑这起爆炸是专门针对靖国神社的破坏行为。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151123_fooc_mali_peacekeeping" target="bbc-mirror">记者来鸿：马里—维和难于上青天？</a>
+</h2>
+<p>茫茫大漠，地球上最不宜居的地方，成了圣战者、走私犯、强盗、人蛇的乐园。马里酒店遇袭，凸显联合国维和任务之艰巨、危险。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151123_profile_argentina_elected_president" target="bbc-mirror">新闻人物：从首富之子成阿根廷总统的马克里</a>
 </h2>
 <p>马克里此次在总统大选中胜出，意味已经垄断阿根廷政坛长达12年之久的执政党宣告下台。但马克里也将立即面对不少挑战，首要任务就是要推行经济改革。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>德国西门子公司总裁克泽尔（Joe Kaeser）对英国《金融时报》说，“投资事关信念，事关未来，所以当发生这类事件的时候，人们会等待。”</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_argentina_poll_runoff" target="bbc-mirror">阿根廷反对派候选人马克里赢得大选</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_brussels_shutdown" target="bbc-mirror">比利时首都为防袭击继续全城戒备</a>
 </h2>
 <p>全副武装的安全部队在布鲁塞尔街头巡逻，追踪在逃的萨拉赫·阿布德斯兰的行动仍在继续。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_turkish_airline_divert" target="bbc-mirror">土耳其航空客机因炸弹威胁转降加拿大</a>
-</h2>
-<p>加拿大官方周日透露，一架从纽约出发，原定飞往伊斯坦布尔的土耳其航空客机，在收到炸弹威胁后转往加拿大哈利法克斯国际机场降落。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151122_hongkong_district_council_election" target="bbc-mirror">“占中”后首次大型选举 香港民选议员数创纪录</a>
-</h2>
-<p>香港周日（22日）举行区议会选举，312万名登记选民将从867名候选人中选出363席区议员。这是自去年政改方案被否决及“占中”以来的首次大型选举。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

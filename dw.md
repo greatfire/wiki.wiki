@@ -17,6 +17,28 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HAXA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">靖国神社惊现爆炸  疑为恶意攻击</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）靖国神社周一（11月23日）突然起火，接到报警电话后，超过百名警力、消防人员以及官员赶到现场。东京消防厅表示，工作人员到达的时候，火势已被扑灭。</p>
+<p>
+警方表示，他们发现了电池、电线等可能用于引爆的物品，当局认为，这一事件或存在政治动机。美联社报道指出，事件没有造成人员伤亡。</p>
+<p>
+东京警视厅在一份声明中表示，有人致电报警，表示靖国神社出现爆炸，建筑物冒出烟雾。消防部门赶到现场，发现厕所的墙壁和天花板受损。</p>
+<p>
+事件发生的原因目前还并不清楚，警方和消防部门拒绝进一步透露细节。</p>
+<p>
+靖国神社每年都会接待许多参拜者以及游客，包括一些日本家庭。事发的当天是日本的公众假日。</p>
+<p>
+根据日本共同社相关报道，周一，许多家庭因祈愿孩子健康成长的传统活动而到访靖国神社。该神社南门附近一处公共厕所的男性单间内天花板和墙壁被烧，地上散乱着干电池。东京警视厅怀疑这是一起刑事案件，已在当地警署设立专案组展开调查。</p>
+<p>
+具有争议性质的靖国神社有145年的历史，供奉有250万日本为国捐躯者的灵位，也包括14位二战甲级战犯的灵位。二战中被日本占领的邻国视之为日本军国主义历史的象征。日本政界人士参拜靖国神社被视为东京仍未与军国主义的过去划清界限。日本首相安倍晋三2013年12月参拜靖国神社，曾引发中韩的愤怒反应。</p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HAUo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">与施密特做最后的"告别"</a>
 </h2>
 <p>
@@ -73,7 +95,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HAPK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布鲁塞尔警方搜捕两名潜在袭击者</a>
 </h2>
@@ -835,54 +857,6 @@ rechts
 </p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H9Lf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马里丽笙酒店袭击事件：3名中国人遇难</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）法新社援引马里安全官员称，已没有人质被控制在袭击者手中。据美联社报道，这起袭击事件造成至少27人丧生。据中国官媒援引驻马里大使馆消息，遇难者中包括3名中国公民。</p>
-<p>
-与“基地”组织有关联的极端伊斯兰武装“莫拉比顿”（al-Mourabitoun）周五在推特上声称，对袭击事件负责。</p>
-<p>
-法国国防部长表示，该袭击很可能是该臭名昭著的武装组织进行的，但他并不完全确定。</p>
-<p>
-“莫拉比顿”成立于大约两年前，其总部在撒哈拉沙漠，其头目是前“基地”武装分子。该组织之前也声称，对马里数起恶性袭击事件负责，其中包括8月对马里中部塞瓦雷一家酒店的袭击，该袭击当时造成了17人丧生。</p>
-<p>
-<strong>豪华酒店遭伊斯兰极端分子袭击</strong></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18863851/18863929" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18863929_404,00.jpg" alt="Mali Geiselnahme Hotel in Bamako" title="发生人质劫持事件的马里巴马科丽笙酒店"></a>
-<p>发生人质劫持事件的马里巴马科丽笙酒店</p>
-</div> <p>
-周五的袭击发生在西非国家马里首都巴马科（Bamako）的丽笙酒店（Radisson Blu）。马里是前法国殖民地，一周前，巴黎发生了震惊世界的恐怖袭击，造成至少130人丧生、数百人受伤。</p>
-<p>
-据消息人士和酒店经营者称，袭击者在酒店内劫持了170人。多名持枪者闯入酒店开枪，并大喊"真主伟大"。马里特警在中欧时间午间采取突击行动，冲入了酒店。<br><br><strong>“中国游客被困”</strong></p>
-<p>
-新华社此前报道称，一名中国游客通过微信对该社表示，他和其他多名中国游客被困酒店内。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
-<p lang="en" dir="ltr">Cell phone video filmed by Chinese tourist taken hostage in Bamako, <a href="https://twitter.com/hashtag/Mali?src=hash">#Mali</a>. The Chinese national is among 170 trapped
-<a href="https://t.co/0QSaS5wMSs">https://t.co/0QSaS5wMSs</a></p>— China Xinhua News (@XHNews) <a href="https://twitter.com/XHNews/status/667650177453289472">November 20, 2015</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-事发后，中国驻马里大使馆人员在电话中对德国之声表示，大约有8名中国人困在酒店中，领事保护人员当时已在前方进行救援。</p>
-<p>
-遭袭击的酒店位于巴马科市区西部，附近有许多政府部门的办公地。丽笙酒店是卡尔森瑞德酒店集团(Carlson Rezidor Hotel Group)旗下的品牌。</p>
-<p>
-中国驻马里共和国大使馆当日发布信息称，警方在事发后封锁了（酒店）周围地带。</p>
-<p>
-“鉴于近期巴马科治安状况不断恶化，中国驻马里使馆提醒在马中资机构和华侨华人加强安全防范，减少不必要外出，避免前往上述场所及人员聚集区，确保人身安全。 如遇紧急情况，请及时报警并与使馆联系寻求帮助。”　</p>
-</p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
