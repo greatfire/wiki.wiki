@@ -21,7 +21,7 @@
 </h2>
 <p>今年8月以来爆发的中国股灾让中国金融监管部门和和券商受到普遍关注和指责。中共中央随后于10月底派出专项巡视组进驻金融行业，此后多位业内名人落马。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151123_belgium_police_arrest_16_suspects" target="bbc-mirror">比利时警方逮捕16人  主嫌萨拉赫依然在逃</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>现年39岁的雷萨安在一年多以前遭到拘押，上个月被伊朗法庭认定犯有间谍罪等项罪行。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_mali_attack_suspects" target="bbc-mirror">马里袭击案：警方追捕三名嫌疑人</a>
 </h2>
 <p>马里安全力量全力追捕与巴马科酒店袭击案有关的三名嫌疑人。不过现在还不清楚这三人是参与袭击的枪手还是帮凶。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151122_china_southchinasea" target="bbc-mirror">中国批评美国挑衅 担忧“南海军事化“</a>
 </h2>
