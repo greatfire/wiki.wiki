@@ -87,7 +87,7 @@
 </h2>
 <p>英国计划在2025年前建立两支5千人的“快速打击部队”，可以迅速部署对付各类威胁。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151123_coc_china_non-alignment_policy" target="bbc-mirror">大家谈中国：中国是否应该放弃不结盟政策？</a>
 </h2>
