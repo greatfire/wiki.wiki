@@ -36,7 +36,7 @@
 蔡子强又表示，52个参选的“伞兵“平均得票率达36%，即使与泛民“撞区“的选区也有约20%进帐。他认为，年轻人有一定政治实力，传统泛民质疑“鎅票“的指控未必再成立。这次选举伞兵与年轻泛民政党成员，成绩都较泛民明星级人物好，显示选民寻求政治新面孔。泛民主派藉此应思考政党新老交替，在明年立法会“超级区议会“选举派新人参选接捧。</p>
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HAdJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众“排放门”：TÜV 痛批政治决策层</a>
 </h2>
@@ -312,7 +312,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HAXA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">靖国神社惊现爆炸  疑为恶意攻击</a>
 </h2>
@@ -392,7 +392,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HAPK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布鲁塞尔警方搜捕两名潜在袭击者</a>
 </h2>
