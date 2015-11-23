@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151123_profile_argentina_elected_president" target="bbc-mirror">新闻人物：从首富之子成阿根廷总统的马克里</a>
+</h2>
+<p>马克里此次在总统大选中胜出，意味已经垄断阿根廷政坛长达12年之久的执政党宣告下台。但马克里也将立即面对不少挑战，首要任务就是要推行经济改革。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151123_guotai_junan_intenational_securities_scandal" target="bbc-mirror">国泰君安国际宣布董事会主席阎峰失联</a>
 </h2>
 <p>今年8月以来爆发的中国股灾让中国金融监管部门和和券商受到普遍关注和指责。中共中央随后于10月底派出专项巡视组进驻金融行业，此后多位业内名人落马。</p>
@@ -39,13 +45,13 @@
 </h2>
 <p>执政党宣布退出。阿根廷总统大选投票结果显示，反对派候选人、中偏右“变革”联盟的领导人马克里已确认胜出。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_argentina_poll_runoff" target="bbc-mirror">出口民调：反对派赢得阿根廷大选第二轮</a>
 </h2>
 <p>阿根廷总统大选22日举行第二轮投票。出口民调显示，反对派候选人、中偏右“变革”联盟的领导人马克里胜出。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151122_taiwan_elections_marriage" target="bbc-mirror">台湾大选：一场另类婚礼透露出来的信息</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151122_renminbi_imf_sdr" target="bbc-mirror">人民币将如何获得“特别提款权”</a>
 </h2>
 <p>国际货币基金组织将于月底召开董事会，讨论是否将人民币纳入特别提款权货币篮子。但人民币成为世界储备货币的道路不会一帆风顺。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_myanmar_kachin_jade_mine" target="bbc-mirror">缅甸克钦一采玉场崩塌 至少50人丧生</a>
-</h2>
-<p>发生崩塌的采玉矿场位于缅甸东北部的克钦族自治邦，意外至少造成50人丧生，一名目击者告诉BBC记者。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
