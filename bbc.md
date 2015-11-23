@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151123_ana_hongkong_district_council_election_result" target="bbc-mirror">分析：香港区议会选举与“占中”后政治新格局</a>
+</h2>
+<p>投票率创新高，“伞兵”空降，传统的建制派、泛民派两派都有资深议员落败，“素人”参选成绩斐然。选民希望在“香港政坛长期由同一堆人占据”的情况下能够“出现新面孔”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151123_guotai_junan_intenational_securities_scandal" target="bbc-mirror">国泰君安国际宣布董事会主席阎峰失联</a>
 </h2>
 <p>今年8月以来爆发的中国股灾让中国金融监管部门和和券商受到普遍关注和指责。中共中央随后于10月底派出专项巡视组进驻金融行业，此后多位业内名人落马。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151122_hongkong_district_council_election" target="bbc-mirror">“占中”后首次大型选举 香港民选议员数创纪录</a>
 </h2>
 <p>香港周日（22日）举行区议会选举，312万名登记选民将从867名候选人中选出363席区议员。这是自去年政改方案被否决及“占中”以来的首次大型选举。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151122_renminbi_imf_sdr" target="bbc-mirror">人民币将如何获得“特别提款权”</a>
-</h2>
-<p>国际货币基金组织将于月底召开董事会，讨论是否将人民币纳入特别提款权货币篮子。但人民币成为世界储备货币的道路不会一帆风顺。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
