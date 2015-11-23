@@ -17,11 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151123_brussels_alert" target="bbc-mirror">布鲁塞尔继续维持最高戒备状态</a>
+</h2>
+<p>比利时总理米歇尔说，首都布鲁塞尔地区至少将再维持4级最高戒备状态一个星期。但是从星期三开始，学校重新开学，首都的地铁也将重新运行。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151123_opinion_xijinping_huyaobang" target="bbc-mirror">观点：解析习近平纪念胡耀邦讲话的含义</a>
+</h2>
+<p>习近平领导的中共中央给了胡耀邦一个结论，但是真正的胡耀邦只能通过民心民意复活，不可能通过中共中央复活。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151123_china_xinjiang_raid" target="bbc-mirror">中国警方在新疆行动中“使用火焰喷射器”</a>
+</h2>
+<p>一家中国军方报纸对日前在新疆打掉涉嫌暴恐团伙的行动进行了详细的介绍。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151123_france_air_strikes" target="bbc-mirror">法国战机首次从航母起飞轰炸伊斯国</a>
 </h2>
 <p>法国战斗机首次从新部署在地中海的戴高乐号航空母舰上执行任务，轰炸伊斯兰国目标。法国军方说，战斗机击中了在伊拉克境内的目标。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151123_uk_bbcws_funding_boost" target="bbc-mirror">BBC国际台将获英国政府大笔资助</a>
 </h2>
@@ -75,7 +93,7 @@
 </h2>
 <p>历史证明，军事同盟是导致战争和对抗的一个因素。而中国对地区安全的一个被忽略的贡献就是他一直在建立同美国对抗的军事同盟这点上保持了相当克制。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151123_bbc_eroded" target="bbc-mirror">BBC总裁：BBC的独立性“受到了侵蚀”</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151123_guotai_junan_intenational_securities_scandal" target="bbc-mirror">国泰君安国际宣布董事会主席阎峰失联</a>
 </h2>
 <p>今年8月以来爆发的中国股灾让中国金融监管部门和和券商受到普遍关注和指责。中共中央随后于10月底派出专项巡视组进驻金融行业，此后多位业内名人落马。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151123_belgium_police_arrest_16_suspects" target="bbc-mirror">比利时警方逮捕16人  主嫌萨拉赫依然在逃</a>
-</h2>
-<p>比利时检察官范德席普特（Eric van der Sypt）透露，周日警方在布鲁塞尔和沙勒罗瓦一共展开了22次突袭行动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_attack_siemens_warning" target="bbc-mirror">西门子公司总裁称恐怖攻击打击投资信心</a>
-</h2>
-<p>德国西门子公司总裁克泽尔（Joe Kaeser）对英国《金融时报》说，“投资事关信念，事关未来，所以当发生这类事件的时候，人们会等待。”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_argentina_poll_runoff" target="bbc-mirror">阿根廷反对派候选人马克里赢得大选</a>
-</h2>
-<p>执政党宣布退出。阿根廷总统大选投票结果显示，反对派候选人、中偏右“变革”联盟的领导人马克里已确认胜出。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
