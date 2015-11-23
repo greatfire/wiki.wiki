@@ -39,7 +39,7 @@
 </h2>
 <p>历史证明，军事同盟是导致战争和对抗的一个因素。而中国对地区安全的一个被忽略的贡献就是他一直在建立同美国对抗的军事同盟这点上保持了相当克制。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151123_bbc_eroded" target="bbc-mirror">BBC总裁：BBC的独立性“受到了侵蚀”</a>
 </h2>
