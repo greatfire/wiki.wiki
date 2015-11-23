@@ -33,7 +33,47 @@
 
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HATx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时涉嫌首要恐怖分子依然在逃</a>
+</h2>
+<p>
+
+
+<p>
+（德国之声中文网）比利时警方上周末分别在首都布鲁塞尔大区和瓦隆尼亚工业城市沙勒罗瓦（Charleroi）实施了22次反恐搜捕行动。该国检察院一名发言人昨天（11月22日）夜间通报，共有16人被临时拘捕，但搜捕行动中未发现任何武器或爆炸物。在布鲁塞尔伊斯兰分子重镇莫伦贝克（Molenbeek），有一人在搜捕行动中受伤。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18868209/18868177" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18868177_404,00.jpg" alt="Belgien höchste Terrorwarnstufe in Brüssel" title="比利时延长紧急状态"></a>
+<p>比利时延长紧急状态</p>
+</div> 
+
+<p>
+通报称，遭国际通缉的巴黎恐袭案主要嫌犯阿卜杜勒萨拉姆（Salah Abdeslam）不在被捕者众。巴黎恐袭事件导致１３０人丧生。据安全部门获得的信息，这名现年２６岁的嫌犯曾租用过一辆汽车。恐袭事件后，该量汽车在巴黎被发现。调查人员认为，阿卜杜勒萨拉姆参与了巴黎连环恐袭行动。阿卜杜勒萨拉姆出生于布鲁塞尔。系列恐袭事件发生后，他成功逃回了布鲁塞尔。</p>
+<p>
+延长紧急状态</p>
+<p>
+昨天下午，比利时政府宣布延长最高第四级恐怖警告级别至少２４小时，并于周一下午对安全局势再做评估。与此同时，比利时增派了安全力量，军警在街上巡逻，学校停课，地铁停驶。在布鲁塞尔国际机场，空运继续，但安全措施加强。从上周末起，集市暂停，大型公众活动也被取消。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18868209/18868185" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18868185_404,00.jpg" alt="Belgien höchste Terrorwarnstufe in Brüssel - Premierminister Michel" title="比利时首相米歇尔在记者会上（2015.11.22）"></a>
+<p>比利时首相米歇尔在记者会上（2015.11.22）</p>
+</div>
+<p>比利时首相米歇尔在国家安全委员会结束后举行的记者会上表示，比利时仍面临严峻危险，有可能发生类似于巴黎那样的恐袭事件，购物中心、商店和公共近程交通都是可能的恐袭目标。</p>
+<p>
+伊斯兰分子巴黎恐袭事件发生８天后，比利时政府上周六首次宣布将国内恐怖警告级别提升至最高第４级。巴黎恐袭案的策划人和参与者中有一部分人在布鲁塞尔问题区莫伦贝克居住，或至少同该区有联系。极端伊斯兰圣战者民兵组织"伊斯兰国"宣布对巴黎恐袭行为负责。</p>
+
+
+</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HAPK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布鲁塞尔警方搜捕两名潜在袭击者</a>
 </h2>
@@ -801,58 +841,6 @@ rechts
 <p>
 <p>
 （德国之声中文网）法新社援引马里安全官员称，已没有人质被控制在袭击者手中。据美联社报道，这起袭击事件造成至少27人丧生。据中国官媒援引驻马里大使馆消息，遇难者中包括3名中国公民。</p>
-<p>
-与“基地”组织有关联的极端伊斯兰武装“莫拉比顿”（al-Mourabitoun）周五在推特上声称，对袭击事件负责。</p>
-<p>
-法国国防部长表示，该袭击很可能是该臭名昭著的武装组织进行的，但他并不完全确定。</p>
-<p>
-“莫拉比顿”成立于大约两年前，其总部在撒哈拉沙漠，其头目是前“基地”武装分子。该组织之前也声称，对马里数起恶性袭击事件负责，其中包括8月对马里中部塞瓦雷一家酒店的袭击，该袭击当时造成了17人丧生。</p>
-<p>
-<strong>豪华酒店遭伊斯兰极端分子袭击</strong></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18863851/18863929" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18863929_404,00.jpg" alt="Mali Geiselnahme Hotel in Bamako" title="发生人质劫持事件的马里巴马科丽笙酒店"></a>
-<p>发生人质劫持事件的马里巴马科丽笙酒店</p>
-</div> <p>
-周五的袭击发生在西非国家马里首都巴马科（Bamako）的丽笙酒店（Radisson Blu）。马里是前法国殖民地，一周前，巴黎发生了震惊世界的恐怖袭击，造成至少130人丧生、数百人受伤。</p>
-<p>
-据消息人士和酒店经营者称，袭击者在酒店内劫持了170人。多名持枪者闯入酒店开枪，并大喊"真主伟大"。马里特警在中欧时间午间采取突击行动，冲入了酒店。<br><br><strong>“中国游客被困”</strong></p>
-<p>
-新华社此前报道称，一名中国游客通过微信对该社表示，他和其他多名中国游客被困酒店内。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
-<p lang="en" dir="ltr">Cell phone video filmed by Chinese tourist taken hostage in Bamako, <a href="https://twitter.com/hashtag/Mali?src=hash">#Mali</a>. The Chinese national is among 170 trapped
-<a href="https://t.co/0QSaS5wMSs">https://t.co/0QSaS5wMSs</a></p>— China Xinhua News (@XHNews) <a href="https://twitter.com/XHNews/status/667650177453289472">November 20, 2015</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-事发后，中国驻马里大使馆人员在电话中对德国之声表示，大约有8名中国人困在酒店中，领事保护人员当时已在前方进行救援。</p>
-<p>
-遭袭击的酒店位于巴马科市区西部，附近有许多政府部门的办公地。丽笙酒店是卡尔森瑞德酒店集团(Carlson Rezidor Hotel Group)旗下的品牌。</p>
-<p>
-中国驻马里共和国大使馆当日发布信息称，警方在事发后封锁了（酒店）周围地带。</p>
-<p>
-“鉴于近期巴马科治安状况不断恶化，中国驻马里使馆提醒在马中资机构和华侨华人加强安全防范，减少不必要外出，避免前往上述场所及人员聚集区，确保人身安全。 如遇紧急情况，请及时报警并与使馆联系寻求帮助。”　</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H9Lf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">三名中国公民遇害  习近平强烈谴责马里袭击事件</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据马里官方消息，目前人质事件已结束，两名袭击者被击毙，事件造成27人死亡，多人受伤。中国驻该国大使馆证实，有三名中国公民遇难。</p>
-<p>
-中国官媒21日报道称，中国国家主席习近平就名中国国公民在马里人质劫持事件中遇害作出重要批示，对这一残暴行径予以强烈谴责，向遇难者家属表示深切慰问，要求有关部门加大投入和保障，加强境外安全保护工作，确保中国公民和机构安全。他还表示：“中国将加强同国际社会的合作，坚决打击残害无辜生命的暴力恐怖活动，维护世界和平与安宁。”</p>
-<p>
-中国驻马里大使馆已确认受害者身份，三人都是中国铁建赴马里交通部洽谈合作项目的员工。他们分别是：中国铁建国际集团总经理周天想，中国铁建国际集团副总经理王选尚，中国铁建国际集团西非公司总经理常学辉。。</p>
 <p>
 与“基地”组织有关联的极端伊斯兰武装“莫拉比顿”（al-Mourabitoun）周五在推特上声称，对袭击事件负责。</p>
 <p>
