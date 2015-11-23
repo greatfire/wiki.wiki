@@ -48,13 +48,13 @@
 </h2>
 <p>当今时代，外部再强，中国不会亡！若某一天中国烽烟再起、四分五裂、民不聊生，正如“西式民主”的利比亚、伊拉克、叙利亚一样，贺卫方及其图中的炮灰小屁孩“功”不可没！</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3912445070291909" target="freeweibo-mirror">SPAM 成人片，伤害了谁？</a>
 </h2>
 <p>SPAM 成人片，伤害了谁？<br><br>RE: SPAM 成人片，伤害了谁？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3912427361801004" target="freeweibo-mirror">//@我是伏起: //@云中鹤138: //@hehuanl…</a>
 </h2>
@@ -80,6 +80,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://freeweibo.com/weibo/3912383044544581" target="freeweibo-mirror">三次延后，明天开庭复审。[话筒][围观]</a>
+</h2>
+<p>三次延后，明天开庭复审。[话筒][围观]<br><img src="http://ww4.sinaimg.cn/large/006dqvefgw1eyb03eyifej30go0rs775.jpg"></p>
+<p>
+	<small> ============== 9小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3912373745822502" target="freeweibo-mirror">//@笨笨an:他们自己就是？//@谓贤:虽然很恐怖，但那年…</a>
 </h2>
 <p>//@笨笨an:他们自己就是？//@谓贤:虽然很恐怖，但那年代还没有恐怖主义或恐怖分子这类新名词。<br><br>RE: 【毛伟人枪决了15万中华民族的良心】1968年4月27日上海交响乐团指挥陆洪恩等6人判处死刑立即执行，拉开了屠杀思想犯、言论犯的序幕。两天后林昭被枪决，次年五一又集中枪决51人作为祭奠五一。至1970年“一打三反”运动，全国由政府宣判被枪决的思想犯、言论犯逾15万人，其中包括遇罗克、王佩英等。转</p>
@@ -90,13 +96,13 @@
 </h2>
 <p>[微笑]<br><br>RE: 【央视胡耀邦纪录片 《人民日报》头版报道遭篡改】央视纪录片中出现了一份《人民日报》，头版标题是“胡耀邦任总书记邓小平任军委主席”，但时任中央政治局常委的赵紫阳的头像，被李先念的头像取代。李先念的头像原本是放在报纸对折线下的第二排领导人头像中的。http://t.cn/RU3QcQd<br><img src="http://ww3.sinaimg.cn/large/9dcb59c7jw1eyaqrjm3tbj20rs126jvm.jpg"></p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3912339310679223" target="freeweibo-mirror">这还是纪录片吗？真实性在哪里？//@民间治堵人陈哲宏: 这就…</a>
 </h2>
 <p>这还是纪录片吗？真实性在哪里？//@民间治堵人陈哲宏: 这就是实事求是吗？ //@老徐时评:习大大号召学习胡耀邦的实事求是精神，这样做是实事求是吗？[思考]<br><br>RE: 【央视胡耀邦纪录片 《人民日报》头版报道遭篡改】央视纪录片中出现了一份《人民日报》，头版标题是“胡耀邦任总书记邓小平任军委主席”，但时任中央政治局常委的赵紫阳的头像，被李先念的头像取代。李先念的头像原本是放在报纸对折线下的第二排领导人头像中的。http://t.cn/RU3QcQd<br><img src="http://ww3.sinaimg.cn/large/9dcb59c7jw1eyaqrjm3tbj20rs126jvm.jpg"></p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3912338375267781" target="freeweibo-mirror">...//@Acyric-Running: //@蔡斯图:这…</a>
 </h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3912327097655706" target="freeweibo-mirror">→_→ //@孔先生v:→_→ //@李彤律师:→_→ //…</a>
 </h2>
 <p>→_→ //@孔先生v:→_→ //@李彤律师:→_→ //@管荣君同志: 篡改历史是我们的一贯作风。<br><br>RE: 【央视胡耀邦纪录片 《人民日报》头版报道遭篡改】央视纪录片中出现了一份《人民日报》，头版标题是“胡耀邦任总书记邓小平任军委主席”，但时任中央政治局常委的赵紫阳的头像，被李先念的头像取代。李先念的头像原本是放在报纸对折线下的第二排领导人头像中的。http://t.cn/RU3QcQd<br><img src="http://ww3.sinaimg.cn/large/9dcb59c7jw1eyaqrjm3tbj20rs126jvm.jpg"></p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3912320381741237" target="freeweibo-mirror">不尊重历史，不实事求是，自信何在？</a>
-</h2>
-<p>不尊重历史，不实事求是，自信何在？<br><br>RE: 【央视胡耀邦纪录片 《人民日报》头版报道遭篡改】央视纪录片中出现了一份《人民日报》，头版标题是“胡耀邦任总书记邓小平任军委主席”，但时任中央政治局常委的赵紫阳的头像，被李先念的头像取代。李先念的头像原本是放在报纸对折线下的第二排领导人头像中的。http://t.cn/RU3QcQd<br><img src="http://ww3.sinaimg.cn/large/9dcb59c7jw1eyaqrjm3tbj20rs126jvm.jpg"></p>
 <p>
 	<small> ============== 1天前</small>
 </p>
