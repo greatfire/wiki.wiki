@@ -159,7 +159,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HAXA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">靖国神社惊现爆炸  疑为恶意攻击</a>
 </h2>
@@ -239,7 +239,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HAPK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布鲁塞尔警方搜捕两名潜在袭击者</a>
 </h2>
