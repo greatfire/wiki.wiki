@@ -33,7 +33,7 @@
 </h2>
 <p>英国计划在2025年前建立两支5千人的“快速打击部队”，可以迅速部署对付各类威胁。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151123_coc_china_non-alignment_policy" target="bbc-mirror">大家谈中国：中国是否应该放弃不结盟政策？</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>投票率创新高，“伞兵”空降，传统的建制派、泛民派两派都有资深议员落败，“素人”参选成绩斐然。选民希望在“香港政坛长期由同一堆人占据”的情况下能够“出现新面孔”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151123_guotai_junan_intenational_securities_scandal" target="bbc-mirror">国泰君安国际宣布董事会主席阎峰失联</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>比利时检察官范德席普特（Eric van der Sypt）透露，周日警方在布鲁塞尔和沙勒罗瓦一共展开了22次突袭行动。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_attack_siemens_warning" target="bbc-mirror">西门子公司总裁称恐怖攻击打击投资信心</a>
 </h2>
