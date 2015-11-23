@@ -17,6 +17,110 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HAc3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国金融界反腐震波持续</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国共产党中央委员会的检查监督机关--中央纪律检查委员会（简称：中纪委）加大了对中国国有金融监管系统的反腐调查力度，近日通过其官方网站公布了查处银行业协会党委书记王岩岫等4人的消息。</p>
+<p>
+中纪委在11月20日公布的一条官方消息中透露，中国银监会已经"严肃查处"了银行业协会党委书记王岩岫（正局长级）、辽宁银监局党委书记、局长李林、银监会党委组织部副部长、人事部副主任窦仁政、河南南阳银监分局原党委书记、局长姜凤黎4起违纪案件。</p>
+<p>
+<b>"长期隐瞒其配偶加入美国国籍的事实"</b></p>
+<p>
+中纪委指出：王岩岫作为党员领导干部，在巡视期间"不向组织如实说明有关情况"，严重违反"党的政治纪律和政治规矩"；长期隐瞒其配偶加入美国国籍的事实，不如实填写《领导干部个人有关事项报告表》，多次未经批准出席有关论坛、会议，违反中央 "八项规定精神"，违反党的组织纪律；违规收取报酬，并超标准接受接待，违反党的廉洁纪律。中纪委"依据有关规定，给予王岩岫撤销党内职务、行政降级处分。"</p>
+<p>
+中纪委的调查人员还发现，2011年，辽宁银监局党委临时动议、违反程序提拔干部。该局党委书记、局长李林"履职不到位"，对干部任职相关程序性规定不落实负有领导责任，"导致不良后果，违反党的组织纪律"。中纪委决定给予李林党内警告处分。</p>
+<p>
+另外，银监会党委组织部副部长、人事部副主任窦仁政被发现曾于2007年因赌博被公安机关行政拘留五日。事后，窦仁政未上报这一情况。因此受到党内严重警告处分，同时调离现岗位。</p>
+<p>
+而河南南阳银监分局原党委书记、局长姜凤黎则在得知河南银监局党委已决定其职务调整的情况下，仍召开党委会议研究决定干部并签发任命文件。另外，其女儿结婚时还曾收受分局职工礼金。中纪委决定，给予姜凤黎撤销党内职务、行政撤职处分。</p>
+<p>
+<b>国不泰 君不安</b></p>
+<p>
+同时，中纪委对金融监管机构的反腐调查也波及到中国金融业的其它领域。今年6月在中国A股上市的大型券商"国泰君安"近日在香港发公告表示："该公司自2015年11月18日开始未能与本公司董事会主席丶执行董事及行政总裁阎峰取得联络"，已经委任他人代行其董事会主席职务。消息发出后，该公司股票在香港交易市场的市值暴跌12%。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18868711/18848388" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18848388_401,00.jpg" alt="China Securities Regulatory Commission - Yao Gang Rede in Peking" title="证监会副主席姚刚（资料图片）"></a>
+<p>证监会副主席姚刚（资料图片）</p>
+</div> <p>
+而据"搜狐财经"从"香港投行界资深人士"获取最新的消息，阎峰与外界失联的原因并非传言中所指的"跑路"，而是他目前因涉证监会副主席姚刚案已经被有关部门带走。该知情人士声称，阎峰曾在资金方面为姚刚效力。而姚刚是证监会有史以来"接受调查 "的最高级别在任官员，因涉严重违纪于11月13日被中纪委带走调查。</p>
+<p>
+包括"和讯网"在内的中国金融类媒体报道称，阎峰现年52岁，于1993年加入国泰君安证券股份有限公司，并于2000年加入国泰君安国际，负责公司整体业务管理事务。阎峰在证券业拥有逾20年经验，为高级经济师，持有中国社科院研究生院经济学博士学位及清华大学环境工程学学士学位。</p>
+<p>
+<b>国泰君安和证监会副主席的"交集"</b></p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%81%E7%9B%91%E4%BC%9A%E9%A3%8E%E4%BA%91%E4%B8%8D%E6%96%AD-%E5%8F%91%E5%AE%A1%E7%9A%87%E5%B8%9D-%E5%89%8D%E4%B8%8B%E5%B1%9E%E4%B9%9F%E8%A2%AB%E5%B8%A6%E8%B5%B0/a-18857221" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">证监会风云不断 "发审皇帝" 前下属也被带走</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>有"发审皇帝"之称的证监会副主席姚刚落马后，这个监管中国股市的机构再掀波澜：中国媒体《财新》周三报道称，姚刚的前下属、证监会稽查总队副队长习龙生被从办公室带走。 (18.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E7%BA%AA%E5%A7%94%E5%8F%8D%E8%85%90%E5%88%A9%E5%89%91%E6%8C%87%E5%90%91%E9%87%91%E8%9E%8D%E9%A2%86%E5%9F%9F/a-18803215" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中纪委反腐“利剑”指向金融领域</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中纪委拉开了新一轮中央巡视工作的序幕，金融领域各主要机构均在被巡查之列。在经历了股市泡沫破裂之后，当局开始加强对金融机构的反腐和监管。 (24.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%AF%81%E7%9B%91%E4%BC%9A%E9%AB%98%E5%AE%98%E8%90%BD%E9%A9%AC/a-18848391" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国证监会高官落马</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>多家中国媒体周五报道称，中国证监会副主席姚刚涉嫌严重违纪，目前正接受调查。今年早些时候，纪检委曾宣布要对证监会在内的主要金融机构加强巡视监督。 (13.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%81%E7%9B%91%E4%BC%9A%E4%B8%BB%E5%B8%AD%E5%8A%A9%E7%90%86%E5%BC%A0%E8%82%B2%E5%86%9B%E6%B6%89%E5%AB%8C%E8%BF%9D%E7%BA%AA%E8%A2%AB%E8%B0%83%E6%9F%A5/a-18719096" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">证监会主席助理张育军涉嫌违纪被调查</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据中国证监会发布的消息，证监会主席助理张育军因涉嫌违纪接受调查。中国媒体称，这是十八大以来中国证券监管系统落马的最高级别官员。
+(17.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%AF%81%E7%9B%91%E4%BC%9A%E5%B1%95%E5%BC%80%E8%B0%83%E6%9F%A5/a-18673183" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国证监会展开调查</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>今年7月，中国证券监督管理委员会预告，将严厉打击市场操控行为。在近期发生股市震荡后，该机构果然付诸行动。被调查对象中亦包括媒体人士。
+(26.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%91%A8%E4%B8%80%E8%82%A1%E5%B8%82%E8%B7%8C%E5%B9%85%E5%88%9B8%E5%B9%B4%E4%B9%8B%E6%9C%80/a-18611540" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：周一股市跌幅创8年之最</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国的股市一年来如过山车，暴涨之后猛跌。周一8.5%的跌幅更是创下2007年以来的单日最痛纪录。 (28.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>之前，也有中国媒体发现国泰君安和不久前"落马"的证监会副主席姚刚之间确实存在"交集"。"腾讯证券"报道称，姚刚作为唯一有过券商从业经验的证监会落马高官，主导过当时国内最大券商君安与国泰证券的合并。</p>
+<p>
+报道显示，1999年7月，当时国内最大券商-君安证券数名高管因一起管理层收购（MBO）事件而被调查，其业务与人事也随之发生动荡。1998年初，君安财务部门发现有10亿元公款不知去向，开始引起监管层注意。事发后，时任证监会期货监管部主任的姚刚受上级调派，火线驰援君安，被任命为君安证券董事长，主持君安与国泰的合并事宜。完成相关工作后，姚刚于2002年调回证监会任发行监管部主任。</p>
+<p>
+今年6月，包括中国核电、国泰君安等一批"IPO巨无霸"的密集上市，结束了中国A股的牛市，拉开了"股灾"的序幕。中国政府随后强力介入市场，并集中组织力量调查金融领域内幕关联交易、"违规"做空等行为。中纪委也于今年10月针对金融系统开展了最新一轮反腐调查，目标是14个主要金融机构。调查范围包括中国央行、银监会、保监会、证监会以及上海和深圳证券交易所。此外，中国最大的国有政策性银行及商业银行、包括国家开发银行和中国工商银行也属于中纪委的调查范畴。</p>
+</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HAaS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">反对派候选人马克里赢得阿根廷大选</a>
 </h2>
 <p>
@@ -116,7 +220,7 @@ rechts
 这位本人也是土耳其移民后裔的绿党主席批评基社盟挑起矛盾的做法是"毫无头脑"的，他呼吁政府不要再进行无谓的争吵。当务之急就是加快难民登记和避难申请程序的处理速度，重新建立起在欧盟外部边界的难民登记机制，"这样我们才能知道到底有谁来到了欧洲"，厄茨德米尔说。他还敦促政府尽快对目前已经进入德国的难民进行全面的登记统计工作。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HAY4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥朗德全力打造反恐联盟</a>
 </h2>
@@ -719,51 +823,6 @@ rechts
 <p>
 本月底的11月26日，这部"德国制造"的谍战巨作"德国83年"将同德国观众见面。</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H9vB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东盟峰会开幕 反恐、南海成焦点</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周六（11月21日），马来西亚首相纳吉布（Najib Razak）宣布第27届东盟峰会正式开幕，并呼吁世界领导人共同打击以伊斯兰名义进行的恐怖主义。</p>
-<p>
-纳吉布就马里和巴黎的恐怖袭击表示：“这些胆小野蛮的行凶者不代表任何种族、宗教和信仰，我们也不允许他们提出这样的主张。”</p>
-<p>
-他还指出，其原本计划的峰会开幕词是以经济融合为主题，但是过去一周的事件“使我们所有人都蒙上了阴影”。</p>
-<p>
-纳吉布在致辞中还表示，如马来西亚等穆斯林占多数的国家，有责任揭露“这些极端分子宣传的导致残暴行为的思想”。“他们是恐怖分子，必须受到相应的对待，受到严厉的法律制裁。”</p>
-<p>
-美国总统奥巴马周六也对马里的酒店遇袭事件表示谴责，他强调：“这种暴行只会加强我们对抗这些挑战的决心。”</p>
-<p>
-<strong>南中国海争议</strong></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18866053/18774462" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18774462_404,00.jpg" alt="Spratly Islands Inseln" title="南中国海争议问题受关注"></a>
-<p>南中国海争议问题受关注</p>
-</div>
-<p>中国与马来西亚、越南、菲律宾、文莱和台湾等在南中国海领土主权问题上皆有争议。外界指责中国兴建人工岛以扩大其在南中国海的军事影响。</p>
-<p>
-然而，据路透社报道，此次东盟峰会的主席声明草案中却没有提到南中国海的争端。纳吉布表示：“我们呼吁各方保持克制，避免采取可能使局势复杂化以及紧张加剧的行为。”</p>
-<p>
-奥巴马周六在吉隆坡向东盟十国领导人表示，为了维持区内稳定，各主权申诉国应停止(在南中国海)有争议海域填海造地，并避免把争端军事化,。</p>
-<p>
-中国方面表示，希望南海问题不要成为此次吉隆坡各项会议的焦点。与会的中国总理李克强总理尚未就南中国海争议发表评论。</p>
-<p>
-<strong>和平解决问题？</strong></p>
-<p>
-受邀参加峰会的奥巴马还指出，争端问题需要得到解决。他在有关贸易的经济融合的讲话中指出：“我们认为经济争端应该通过对话解决，而不是采取威胁或强迫的手段。”“美国致力于支持航行自由和确保地区争端得到和平解决，”奥巴马如是说，其中没有提到任何具体的国家和领导人。</p>
-<p>
-上个月，美军一艘导弹驱逐舰在南海中国所建人工岛礁12海里海域"巡逻"，引起外界担心：这可能会加剧全球两大经济体之间的紧张关系。</p>
-<p>
-按计划，此次峰会还讨论建成东盟经济共同体，共同体将加大力度削减关税壁垒和减少签证限制。这些条款预计将于今年年底前生效。</p>
-<p>
-另据新华社报道，李克强周六在东盟峰会举行期间会见澳洲总理特恩布尔（Malcolm Turnbul）宣布，中方将出资2000万澳元推动继续对马航MH370客机的搜救工作。 李克强表示，中方本著对“人”的最大尊重，作出上述宣布，希望马来西亚和澳洲在该搜救工作上，与中方保持有效沟通。自从去年3月8日MH370消失以来，澳大利亚一直领导着搜寻工作。本月早些时候，马来西亚交通部部长廖中莱（Liow Tiong Lai）表示，马来西亚为搜寻MH370已花费5395万美元。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
