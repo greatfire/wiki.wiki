@@ -39,7 +39,7 @@
 </h2>
 <p>法国总统奥朗德说，法国将加强对伊斯兰国在伊拉克和叙利亚境内目标的打击力度。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151123_vid_brussel_terror_raid" target="bbc-mirror">视频：比利时逮捕多名疑犯但巴黎主犯仍在逃</a>
 </h2>
