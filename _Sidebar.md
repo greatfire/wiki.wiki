@@ -10,6 +10,9 @@
 
 <a href="https://raw.githubusercontent.com/greatfire/z/master/FreeBrowser.apk"><img
 	src="https://raw.githubusercontent.com/greatfire/images/master/fb.qr.png" /></a>
+x86版本
+<a href="https://github.com/greatfire/z/raw/master/FreeBrowser-x86.apk"><img
+	src="https://raw.githubusercontent.com/greatfire/images/master/fb86.qr.png" /></a>
 
 如果站点访问不正常，请发邮件到 support@greatfire.org。
 
