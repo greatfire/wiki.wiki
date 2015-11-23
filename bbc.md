@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151123_press_review" target="bbc-mirror">英媒：美中在亚太峰会上就南海发生争执</a>
+</h2>
+<p>《金融时报》报道说，南海争议持续造成紧张的时候，周末在亚太经合峰会上中国和美国在南海问题上彼此指责对方造成地区“军事化”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151123_uk_strike_brigades" target="bbc-mirror">英国计划建立两支“快速打击部队”</a>
 </h2>
 <p>英国计划在2025年前建立两支5千人的“快速打击部队”，可以迅速部署对付各类威胁。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151122_china_southchinasea" target="bbc-mirror">中国批评美国挑衅 担忧“南海军事化“</a>
 </h2>
 <p>中国外交部副外长刘振民在东盟会议上指责美国政治挑衅，以航行自由为名，实际上是检验中国会做什么样的反应。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151122_archbishop_doubt_god" target="bbc-mirror">坎特伯雷大主教因巴黎袭击“怀疑”上帝</a>
-</h2>
-<p>英国坎特伯雷大主教贾斯廷·韦尔比在BBC《赞美颂歌》节目中透露，巴黎发生的杀戮袭击刺中他信仰的“软肋”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
