@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151123_guotai_junan_intenational_securities_scandal" target="bbc-mirror">国泰君安国际宣布董事会主席阎峰失联</a>
+</h2>
+<p>今年8月以来爆发的中国股灾让中国金融监管部门和和券商受到普遍关注和指责。中共中央随后于10月底派出专项巡视组进驻金融行业，此后多位业内名人落马。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151123_belgium_police_arrest_16_suspects" target="bbc-mirror">比利时警方逮捕16人  主嫌萨拉赫依然在逃</a>
 </h2>
 <p>比利时检察官范德席普特（Eric van der Sypt）透露，周日警方在布鲁塞尔和沙勒罗瓦一共展开了22次突袭行动。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_myanmar_kachin_jade_mine" target="bbc-mirror">缅甸克钦一采玉场崩塌 至少50人丧生</a>
 </h2>
 <p>发生崩塌的采玉矿场位于缅甸东北部的克钦族自治邦，意外至少造成50人丧生，一名目击者告诉BBC记者。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_myanmar_kachin_jade_mine" target="bbc-mirror">缅甸克钦一采玉场崩塌 90人丧生</a>
-</h2>
-<p>发生崩塌的采玉矿场位于缅甸东北部的克钦族自治邦，目前仍有多人失踪，预计死亡人数还将增加。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
