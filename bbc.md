@@ -51,7 +51,7 @@
 </h2>
 <p>一对新人决定在他们的婚礼上不但是作出终身厮守的誓约，也要展露出他们对社会现状的不满。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_brussels_alert_highest" target="bbc-mirror">比利时：安全警戒将维持在最高级别</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>现年39岁的雷萨安在一年多以前遭到拘押，上个月被伊朗法庭认定犯有间谍罪等项罪行。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_mali_attack_suspects" target="bbc-mirror">马里袭击案：警方追捕三名嫌疑人</a>
 </h2>
