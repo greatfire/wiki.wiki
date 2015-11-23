@@ -21,7 +21,7 @@
 </h2>
 <p>比利时检察官范德席普特（Eric van der Sypt）透露，周日警方在布鲁塞尔和沙勒罗瓦一共展开了22次突袭行动。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_attack_siemens_warning" target="bbc-mirror">西门子公司总裁称恐怖攻击打击投资信心</a>
 </h2>
@@ -33,13 +33,13 @@
 </h2>
 <p>执政党宣布退出。阿根廷总统大选投票结果显示，反对派候选人、中偏右“变革”联盟的领导人马克里已确认胜出。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_argentina_poll_runoff" target="bbc-mirror">出口民调：反对派赢得阿根廷大选第二轮</a>
 </h2>
 <p>阿根廷总统大选22日举行第二轮投票。出口民调显示，反对派候选人、中偏右“变革”联盟的领导人马克里胜出。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151122_taiwan_elections_marriage" target="bbc-mirror">台湾大选：一场另类婚礼透露出来的信息</a>
 </h2>
