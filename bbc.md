@@ -21,7 +21,7 @@
 </h2>
 <p>比利时检察官范德席普特（Eric van der Sypt）透露，周日警方在布鲁塞尔和沙勒罗瓦一共展开了22次突袭行动。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_attack_siemens_warning" target="bbc-mirror">西门子公司总裁称恐怖攻击打击投资信心</a>
 </h2>
