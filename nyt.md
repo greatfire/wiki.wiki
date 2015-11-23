@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151122/cc22myanmar/" target="nyt-mirror">缅甸玉石矿场山体滑坡，约100人遇难</a>
+</h2>
+<p>克钦邦一处玉石矿场的废料堆崩塌，造成约100人遇难，超过100人失踪。事发地是全球品质最高的玉石产地之一，许多穷人依靠挖掘矿场的残渣废料谋生。缅甸仰光——缅甸北部克钦邦一处玉石矿场周六发生山体滑坡事故，造成约100人遇难，超过100人失踪。当地的一位玉石商人介绍说，滑坡发生在周六下午，矿场的一座巨大废料堆崩塌，许多人被埋。“肯定不止70人，”他说，“实在是太糟糕了。”缅甸最近刚刚经历了半个世纪来第一次民主选举，而作为世界上品质最高的玉石产地之一，地处中缅边境的帕敢地区每年产生数十亿美元的丰厚利润，却仍然处于极度贫困之中。据调查，大部分财富都被私人公司和缅甸军政府获取。当地的大量非正式旷工，则常...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151123/c23chinanuclear/" target="nyt-mirror">中国加快核电站建设，安全隐患引发担忧</a>
 </h2>
 <p>为实现减排承诺，减少对煤炭的依赖，中国将核电站建设的步伐由沿海地区向内陆省份推进。但对环境的威胁及中国工业灾难的不良纪录，使相关项目引发当地民众的担忧。                    Ko Sasaki for The New York Times                    去年，从日本福岛核电站运出的污染物排成长路。                    中国湖滨村——这个位于一座水坝旁边的安静、绿茵小村庄很难让人想像为中国努力减少雾霾和温室气体排放的下一个试验场。但是，在这里的玉米田以及被柿子树环绕的破旧石头房子之间，政府正打算建造一座核电站。“他们要在这里建，就在这里...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151122/c22chimps/" target="nyt-mirror">美国停止用黑猩猩进行生物医学研究</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151119/cc19hostages/" target="nyt-mirror">ISIS宣称处决中国及挪威人质</a>
 </h2>
 <p>伊斯兰国在其最新一期网络杂志中宣称，已经杀死了一名中国人质和一名挪威人质。两个月前ISIS曾提出要求用赎金交换人质。伊斯兰国(Islamic State)在其最新一期网络杂志中宣称，已经杀死了一名中国人质和一名挪威人质。两个月前ISIS曾提出要求用赎金交换人质。这两名人质被确认为50岁的中国公民樊京辉和48岁的挪威公民奥勒·约翰·格里姆斯高-奥夫斯塔(Ole Johan Grimsgaard-Ofstad)。杂志的文章描述了对两人的处决，称他们“被异教徒国家和组织抛弃”。意指人质所在国拒绝支付赎金。就目前所知，樊京辉是伊斯兰国绑架的第一位中国公民。相关文章:伊斯兰国绑架中国公民索要赎金伊拉克称...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151119/cc19bits-drone/" target="nyt-mirror">无人机有了“航空管制”（英文）</a>
-</h2>
-<p>中国无人机制造公司发布了有“地理围栏”功能的新系统，可以禁止无人机飞过限定的区域。这为人工智能领域的隐私及安全问题提供新办法。（中文网欢迎读者试译本文。）摘要：中国无人机制造公司大疆发布了有“地理围栏”功能的新系统，可以禁止无人机飞过限定的区域。这为人工智能领域的隐私及安全问题提供新的解决办法。Maybe drone makers can ease some of the pressure on themselves by building limits on their own machines.DJI, a Chinese company that makes more small-sca...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
