@@ -17,6 +17,92 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HAql?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国之声呼吁改判高瑜无罪</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"我非常希望法庭很快释放高瑜，希望中国领导人最终认识到，对她判处这样严厉的徒刑是可耻的"，林堡表示。德国之声和高瑜的律师保持着联系。<br><br>
+高瑜2014年4月被逮捕，一年后被判处7年有期徒刑 。她被迫承认向境外提供了国家秘密，但之后予以否认。在狱中，高瑜的身体状况恶化。她还患有心脏病。</p>
+<p>
+自高瑜被捕以来，德国之声一直呼吁让高瑜获得符合法治国家原则的审理，同时也呼吁保障其他批评政府的记者和博客作者的言论自由。林堡先前批评说，中国央视播放高瑜认罪的录像"不符合人的尊严。"</p>
+<p>
+高瑜是中国最著名的记者之一，多次获得国际奖项。</p>
+<p>
+2015年11月23日</p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HApu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：从不相容到合作</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) <b>瑞士《新苏黎世报》</b>以"中国经济奇迹还没有远去"为题，认为今后中国经济将更加依靠消费，中国市场的进一步开放将增大其对投资者的吸引力。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%8B%89%E5%8A%A0%E5%BE%B7%E5%AF%B9%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E8%A1%A8%E7%A4%BA%E4%B9%90%E8%A7%82/a-18771930" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">拉加德对中国经济表示乐观</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>经济增长乏力，股市如过山车般地剧烈震荡，中国经济的发展是否已经走到了尽头？对此许多经济界人士给出了不同的回答。国际货币基金组织总裁拉加德表示，中国经济并非是一片糟糕愁云惨淡。 (09.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9B%BD%E4%BC%81%E6%94%B9%E9%9D%A9-%E8%84%B1%E8%83%8E%E6%8D%A2%E9%AA%A8%E8%B0%88%E4%BD%95%E5%AE%B9%E6%98%93/a-18712928" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国企改革 脱胎换骨谈何容易</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>国企改革方案揭开神秘面纱，北京计划通过引入私有资产投资来推进改革重组。由于经济数据仍不乐观，股市对改革蓝图的公布反应冷淡。 (14.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B9%84%E5%85%AC%E6%B2%B3%E4%BA%94%E5%9B%BD%E5%B0%86%E8%8E%B7%E6%97%A5%E6%9C%AC%E8%B5%84%E9%87%91%E6%8F%B4%E5%8A%A9/a-18561039" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“湄公河五国”将获日本资金援助</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>日本周六承诺向柬埔寨、老挝、缅甸、泰国以及越南提供总额为61亿美元的资金援助。日本希望此举能够促进本国的基础设施出口，并相应扩大在该地区的影响力。中国也同样在东南亚地区寻求扩大影响。 (04.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B6%85%E5%A4%A7%E5%9E%8B%E7%9A%84%E6%8B%A6%E6%B2%B3%E5%A4%A7%E5%9D%9D/a-17899186" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">超大型的拦河大坝</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国正在修建世界最高的拦河大坝。专栏作者泽林认为，这一工程在带来清洁能源的同时，也引发了邻国的愤怒。 (04.09.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+"本年度最让投资者担心的话题莫过于中国的经济形势。长期以来，中国经济都被认为是全球增长的引擎。而在过去的几个月间，中国经济明显疲软。瑞士企业也能从订单减少中体会到这一点。瑞士的经理们都在抱怨中国业务不再像以前那样兴旺。但是，中国经济的降温到底有多快？这一疲软期又将持续多久？"</p>
+<p>
+文章接着指出，中国经济正面临着转型，这其中就蕴藏着机遇。"中共有着雄心勃勃的经济规划。工业与信息化部长苗圩希望，到2025年前，中国的工业化程度可以达到德国以及日本在工业化起步时的水平。按照这一构想，中国应当成为全球十大生产基地之一。由于工资成本逐年上升、劳动力日益紧缺，一些省份已经宣布将促进机器人取代人工。分析人士指出，中共希望引入基于网络的生产模式，并为此购买国外的技术。"</p>
+<p>
+<b>《新德意志报》</b>则将目光投向了东南亚，注意到中国正在当地积极活动，建立了澜沧江-湄公河对话合作机制。</p>
+<p>
+"新生的婴儿'澜沧江-湄公河对话合作机制'在昆明睁开了眼睛。六个沿岸国家的外长上星期首次正式会晤。这一合作机制囊括了从定期峰会到具体技术层面的多项内容。"</p>
+<p>
+"该机制的内容包括加强在政治安全、经济和可持续发展、社会人文三个重点领域的合作。同时，还将进一步促进民众间的直接交流。78个旨在改善跨境基础设施、扩大合作生产的具体项目将是经济合作的初步成果。同时，合作机制还兼顾水资源的可持续利用，并共同抗击贫困。为实现这些目标，签署国将从国际机构以及开发银行获得资金。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18869570/16807467" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16807467_404,00.jpg" alt="Wasserkraft Mekong" title="澜沧江上的云南漫湾水电站"></a>
+<p>澜沧江上的云南漫湾水电站</p>
+</div> <p>
+"在这一新合作平台中，中国则以领导者的姿态出现。尽管泰国多少还在坚称合作机制是他们的主意，但是北京方面却全力、有针对性地操办此事，没有人会怀疑中国的野心。以大国为核心的合作体系更容易掌控；而分析人士指出，之前的合作平台总是全面排除政治合作。这有可能是历史的原因。曾经不相容的政体，逐步从共存走向合作。现在，澜沧江-湄公河合作机制将中国、老挝、越南这三个名义上依然是共产主义的国家与中间政党执政的柬埔寨王国、刚刚民主觉醒的缅甸以及军政府统治的泰国拉到了一起。"</p>
+</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HAnM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉莎空乘很生气  再次掀起罢工潮</a>
 </h2>
 <p>
@@ -401,7 +487,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HATx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时涉嫌首要恐怖分子依然在逃</a>
 </h2>
@@ -607,115 +693,6 @@ rechts
 飞机降落后，机上256名乘客和机组人员被迅速疏散转移。加拿大警方之后对飞机进行严密搜查。</p>
 <p>
 上周，法航两架从美国飞往巴黎的客机因为安全缘故被迫中途降落。一架原计划从洛杉矶飞往巴黎，中途在犹他州盐湖城迫降。另一架搭载了262名乘客和机组人员的客机从华盛顿起飞，之后同样紧急迫降在加拿大哈利法克斯国际机场。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H6jd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">有机棉服装成为市场新俏</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）有机类商品也可以做到价廉。你看，商场和超市的货架上摆放的带小点点图案的紧身裤两条才12欧元，有机棉质地的婴儿帽子系列7.95欧元就可以买下。人们可能会误以为绝大多数有机棉都被环保类设计师买走，其实最大的买家是大型服装集团。杜塞尔多夫大型服装连锁店C&A甚至是全球范围内采购有机棉数量最多的企业，紧随其后的是瑞典的服装品牌H&M以及来自汉堡的连锁店Tchibo。这些数据都出自行业内最新报告《有机棉市场报告》。报告指出，有机棉市场仍存在着巨大的发展潜力。</p>
-<p>
-全球范围内有机棉的年产量仅为2680万吨，不足全部棉产量的1%。所谓有机棉就是种植过程中不使用农药，不使用转基因技术，而且采用节省的农田灌溉方式。非盈利组织"纺织交易所"指出，74%的有机棉来自印度，而且不含转基因的棉花种子在印度则十分紧缺。该组织批评服装纺织企业将有机棉的种植过于集中于几个国家，应该向所有棉花种植地区都推广种植有机棉，与此同时还应该在转型过程中为小农提供支持和补贴。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18853805/18069723" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18069723_404,00.jpg" alt="China Baumwolle Pflücken Archiv" title="全球范围内有机棉的年产量仅为2680万吨"></a>
-<p>全球范围内有机棉的年产量仅为2680万吨</p>
-</div> 
-<p>
-反过来服装企业也在抱怨供货不足的问题。货源的问题会影响这些企业实现持久提供有机棉服装的承诺。例如C&A曾表示，到2020年只生产有机棉为材料的服装。而目前C&A品牌销售的服装中只有38%可以带上有机棉标签。C&A使用的有机棉中90%来自印度。但是现在该企业也开始大规模投入加强在北非和中国等地的生产与采购。</p>
-<p>
-去年，C&A售出的有机棉服装达到1.35亿件。消费者们值得高兴的事是，服装材料改用有机棉，但是服装价格却没有上涨，而且质量也没有区别。</p>
-<p>
-虽然有机棉材料成本比化纤类材料贵15%，但是与常规服装商品不同，有机棉服装是抢手货，不会滞销。C&A发言人罗尔夫斯（Thorsten Rolfes）说，换季的时候有机棉服装也不会出现大幅降价甩卖的现象。所以消费者没有多花钱，但是企业同样也赚到了钱。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18853805/18012084" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18012084_404,00.jpg" alt="Bildergallarie Baumwolle in Afghanistan " title="棉花加工过程需要使用大量的水"></a>
-<p>棉花加工过程需要使用大量的水</p>
-</div> 
-<p>
-关注劳工权益的组织Christian Initiative Romero的服装纺织问题专家普福劳姆（Maik Pflaum）对持久性的看法与企业不尽相同。棉花种植和加工过程都需要大量水源。另外，被标有有机标志的服装也并不一定意味着工人的生产条件是公平合理的。他说："在德国，人们更看重有机的商标，而不是商品背后生产流程的公平性。例如生产一件T恤衫所需原材料的工资仅占这件T恤衫最终售价的1%。"</p>
-<p>
-连锁店Tchibo正在致力于根据需求调整供应。去年，Tchibo品牌下的服装厂使用了6000吨有机棉原料。今年的有机棉材料在全部面料服装生产中所占的比例将提升至80%。该企业发言人李特克（Arndt Liedtke）说，Tchibo的目标是100%地使用有机棉。他说，为了防止供应出现瓶颈，Tchibo公司现在不单和印度、土耳其的有机棉种植商合作，同样也开始扶持撒哈拉以南的农民种植有机棉。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H83z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德俄对话10年 归还艺术品仍难实现</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）两年前，著名的"艾伯斯瓦德的珍宝"（Goldschatz von Eberswalde）在俄罗斯圣彼得堡的埃尔米塔日博物馆（Eremitage）展出，开幕当天，默克尔总理亲自前往剪彩，并受到东道主普京总统的欢迎。这一文化事件之所以得到德俄两国领导的高度重视，原因在于，二战结束后，这一铜器时代的出土文物首次同观众见面，在此之前，该文物存放在莫斯科普希金博物馆，不对外开放。</p>
-<p>
-终于实现在俄罗斯的埃尔米塔日博物馆举办展展览，要归功于"德俄博物馆对话"。在它的框架内，一个由两国科学家组成的工作小组制定出一套方案。不过这套方案的实施包含了一个明显的弱点：只在俄罗斯、而不在德国展出。究其原因，两国政界无法达成共识。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18858911/18684186" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18684186_401,00.jpg" alt="Russland St. Petersburg Eremitage Museum" title="俄罗斯圣彼得堡的埃尔米塔日博物馆"></a>
-<p>俄罗斯圣彼得堡的埃尔米塔日博物馆</p>
-</div> 
-<p>
-1998年，俄罗斯杜马通过的一项法案对来自德国的"战利艺术品"进行了规定，根据这条法律，几乎所有的这类艺术品都被宣告为俄罗斯的国家财产。此举是对二战期间德军在俄罗斯抢劫和摧毁俄罗斯艺术品的赔偿。</p>
-<p>
-<b>德方：战利艺术品法律违反国际法</b></p>
-<p>
-但德国政府不承认俄方的这一立场，并称"战利艺术品"法律同国际法背道而驰，他们要求来自德国的艺术品必须归还德国。争执的结果：艾伯斯瓦德的珍宝不能在德国展出，原因是，如果在德国展出，那么俄方将要求德国政府为每个单件艺术品都出具归还声明。而一旦德国这样做了，便等于同意了俄罗斯的立场。自然德国政府不愿这样做。</p>
-<p>
-德俄博物馆对话启动于2005年，普鲁士文化基金会、各州文化基金会以及80多个德国博物馆的代表参与了这项活动。这个对话的目标是，推动德俄两国的博物馆在专业的层面上进行互动并展开合作，而共同澄清双方在战争中的文化损失，则是博物馆对话要完成的首要任务。失踪的艺术品目前在何处？它们还能找到吗？它们的情形怎样？这些是科学家首先要回答的问题。为此，他们要走访当时的证人，同公共与私人艺术收藏机构建立联系，尤其要对当年苏联战利品的运输目录进行评估，苏联红军内部负责管理艺术品的是"战利品支队"。二次世界大战期间苏联博物馆经历了怎样的变迁，也是这个对话工作小组研究的课题。</p>
-<p>
-<b>著名的琥珀厅：琥珀哪去了？</b></p>
-<p>
-二战期间，德军从1941年秋季到1944年1月对圣彼得堡展开围攻，虽然攻城不下，但许多博物馆受到德军抢劫，不过埃尔米塔日博物馆幸免于难。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18858911/18682798" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18682798_404,00.jpg" alt="Prof. Hermann Parzinger und Herr Piotrowski" title="德俄专家在工作：皮奥特洛夫斯基（左）同帕辛格"></a>
-<p>德俄专家在工作：皮奥特洛夫斯基（左）同帕辛格</p>
-</div> 
-<p>
-博物馆对话的俄方发言人皮奥特洛夫斯基（Michail Piotrowski）认为，10年对话的重要结论之一"是我们不再说'双方'，好像我们经受了同样的损失。"目前担任埃尔米塔日博物馆馆长的他自然同时认为，这里谈的是艺术和文化，而非政治。普鲁士文化基金会主席、博物馆对话的德方发言人帕辛格（Hermann Parzinger）表示，德国发动了战争，抢劫博物馆是德军开始的，在各类对话前澄清以上两点非常必要。"有太多的艺术品被毁掉。纳粹意识形态的卑鄙性，不仅表现在盗窃艺术上，同时他们也彻底毁灭了无数图书馆。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18858911/18853729" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18853729_401,00.jpg" alt="St. Petersburg Puschkin Zarskoje Selo Katharinenpalast Bernsteinzimmer Rekonstruktion " title="2003年用来自德国的资金修复了琥珀厅"></a>
-<p>2003年用来自德国的资金修复了琥珀厅</p>
-</div>
-<p>最著名的例子：圣彼得堡附近的沙皇村Zarskoje Selo有一座叶卡捷琳娜宫殿，那里的琥珀厅最为有名，它是弗里德里希·威廉一世送给彼得大帝的礼物。1942年，纳粹士兵将镶在墙上的琥珀敲下拿走，直到今天，没有人能说清那些价值连城的琥珀哪里去了。人们只知道，它们失踪了。</p>
-<p>
-<b>拿回艺术品作为留念</b></p>
-<p>
-当年，有些德国士兵也到苏联博物馆和教堂"拿走"艺术品。"二战中的俄罗斯博物馆"项目负责人艾希维瑟（Wolfgang Eichwese）表示，这些士兵"往往没有'这样做不对'的意识"。他们把艺术品当成了"纪念品"，带给家人作为留念。前不久，在科隆一个私人公寓里发现了一把出自19世纪的短剑，现已物归原主，通过柏林的博得博物馆（Bode-Museum）将之归还给诺夫哥罗德博物馆（Nowgorod）。柏林国立图书馆也将一件收藏还给了它的法定主人：一本出自1651年的以教会斯拉夫语撰写的弥撒文本，上面盖有诺夫哥罗德博物馆的印章。帕辛格说，"这样的事情，我们从不讨价还价，问我们得到怎样的回报。不能这样做，而是立即归还。"</p>
-<p>
-<b>"我们避谈归还"</b></p>
-<p>
-俄罗斯已将很大一部分战利艺术品归还了德国。不过值得一提的是，归还给了前东德。人们估计，二战结束后，有大约400万件艺术品以及古董被运往前苏联。50年代，苏联将其中的160万件艺术品归还了东德，其中包括著名的"帕加马祭坛"（Pergamonaltar），正是它让柏林再次跻身于世界博物馆城市的行列。</p>
-<p>
-过去10年里向德国归还战利艺术品事宜也有进展：位于奥德河畔法兰克福的圣母院重新得到了铅玻璃窗。该窗的一部分于1977年在圣彼得堡的埃尔米塔日博物馆被发现，2008年在莫斯科普希金博物馆又发现了该窗的其他部分。它们都被送回德国。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18858911/18853669" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18853669_401,00.jpg" alt="Frankfurt (Oder) Marienkirche Wiedereinbau Bleiglasfensterscheiben Beutekunst " title="奥德河畔法兰克福的圣母院重得铅制玻璃窗"></a>
-<p>奥德河畔法兰克福的圣母院重得铅制玻璃窗</p>
-</div> 
-<p>
-然而，仍有大约250件艺术品或其他珍品不知其下落。现在，至少德方科学家可以走访所有收藏机构，一件一件寻找，并了解它们所处的状况。博物馆对话的德方发言人帕辛格说，必须要澄清，"我们避谈归还，因为这是政界的事情。"而政界目前所关注的重点可不是这些。</p>
 
 </p>
 <p>
