@@ -81,7 +81,7 @@
 </h2>
 <p>爆炸没有导致伤亡，但厕所的屋顶、地板和墙体受损。爆炸原因目前尚不清楚。警方怀疑这起爆炸是专门针对靖国神社的破坏行为。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151123_fooc_mali_peacekeeping" target="bbc-mirror">记者来鸿：马里—维和难于上青天？</a>
 </h2>
