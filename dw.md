@@ -34,7 +34,7 @@
 德国基社盟此间一再要求联邦政府对接收的难民人数做出限制。但是德国内政部发言人在接受《世界报》采访时表示，联邦政府对这一提议仍持否定态度。</p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HApi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">普京访德黑兰-叙利亚问题成非正式议题</a>
 </h2>
