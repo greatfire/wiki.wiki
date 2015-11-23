@@ -23,11 +23,17 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_argentina_poll_runoff" target="bbc-mirror">阿根廷反对派候选人马克里赢得大选</a>
+</h2>
+<p>执政党宣布退出。阿根廷总统大选投票结果显示，反对派候选人、中偏右“变革”联盟的领导人马克里已确认胜出。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_argentina_poll_runoff" target="bbc-mirror">出口民调：反对派赢得阿根廷大选第二轮</a>
 </h2>
 <p>阿根廷总统大选22日举行第二轮投票。出口民调显示，反对派候选人、中偏右“变革”联盟的领导人马克里胜出。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151122_taiwan_elections_marriage" target="bbc-mirror">台湾大选：一场另类婚礼透露出来的信息</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>中国外交部副外长刘振民在东盟会议上指责美国政治挑衅，以航行自由为名，实际上是检验中国会做什么样的反应。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151122_archbishop_doubt_god" target="bbc-mirror">坎特伯雷大主教因巴黎袭击“怀疑”上帝</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_bangladesh_hanging" target="bbc-mirror">孟加拉国以战争罪绞死两名反对党领导人</a>
 </h2>
 <p>孟加拉国以1971年对巴基斯坦独立战争中犯有战争罪的罪名绞死了两名反对党领导人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151121_south_korea_kim_young_sam" target="bbc-mirror">韩国前总统金泳三逝世享年88岁</a>
-</h2>
-<p>韩国前总统金泳三周日（11月22日）凌晨在首尔逝世，享年88岁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
