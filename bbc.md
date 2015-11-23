@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151123_coc_china_non-alignment_policy" target="bbc-mirror">大家谈中国：中国是否应该放弃不结盟政策？</a>
+</h2>
+<p>历史证明，军事同盟是导致战争和对抗的一个因素。而中国对地区安全的一个被忽略的贡献就是他一直在建立同美国对抗的军事同盟这点上保持了相当克制。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151123_bbc_eroded" target="bbc-mirror">BBC总裁：BBC的独立性“受到了侵蚀”</a>
 </h2>
 <p>BBC总裁声称，BBC的政治独立性正在逐渐遭到侵蚀。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151122_archbishop_doubt_god" target="bbc-mirror">坎特伯雷大主教因巴黎袭击“怀疑”上帝</a>
 </h2>
 <p>英国坎特伯雷大主教贾斯廷·韦尔比在BBC《赞美颂歌》节目中透露，巴黎发生的杀戮袭击刺中他信仰的“软肋”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_asean_community" target="bbc-mirror">东盟十国签署宣言 年底成立共同体</a>
-</h2>
-<p>东盟领导人周日在马来西亚首都吉隆坡签署了起建立统一共同体的宣言，这将使东盟10国的政治和经济合作更加统一化。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
