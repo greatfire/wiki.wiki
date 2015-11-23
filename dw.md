@@ -17,6 +17,36 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HAZU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">克里米亚再被断电 幕后主谋成焦点</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）克里米亚虽然被俄罗斯吞并，但在电力和能源等方面仍依赖乌克兰。周日（11月22日），克里米亚陷入"一片漆黑"：电灯、互联网、电视、暖气都处于"停电"状态。克里米亚半岛约200万人受到影响。当局宣布克里米亚已进入紧急状态。</p>
+<p>
+蓄意破坏</p>
+<p>
+乌克兰国家电力公司（Ukrenergo）证实，周六，乌克兰赫尔松州靠近克里米亚边界发生了爆炸，导致两座向克里米亚半岛输电的电塔被炸毁。该公司在其官方网站上刊出了被损毁电塔的照片，并声明现场有爆炸装置留下的痕迹。周五发生的爆炸已经损毁了两根高压输电杆，事发地也找到爆炸物留下的碎片。恢复电力的修复工作预计持续两天。</p>
+<p>
+克里米亚当局一位发言人称，目前局势"稳定"，已得到"控制"。现在克里米亚凭借燃气轮机和柴油机发电，至少已恢复了部分地区的供电能力，尤其是在一些大城市。另外，克里米亚黑海地区室外温度18摄氏度的情况下，即使停电也不会带来较大影响。用于供暖的燃料储备可持续几周。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18868552/18868106" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18868106_401,00.jpg" alt="Russland Ukraine Krim - Stromauswall" title="黑暗中的“光芒”"></a>
+<p>黑暗中的“光芒”</p>
+</div> <p>
+幕后主谋是谁？</p>
+<p>
+克里米亚政府领导人阿克斯约诺夫（Sergej Axionow）称，乌克兰要为此次破坏行动负责。他说，"我不认为，乌克兰会搜捕肇事者"，"因为可能这就是乌克兰自己的特工所为。我猜测，肇事者已获得了来自乌克兰当局的认可。而乌克兰内政部发言人纳塔利娅·斯塔蒂沃（Natalia Statiwko）则强调，乌克兰当局对此并不知情，调查仍在继续。</p>
+<p>
+两个多月来，克里米亚少数民族鞑靼人和乌克兰民族主义者封锁了进入克里米亚半岛的货物运输。他们也曾向亲西方的基辅领导人发出呼吁，要求切断对克里米亚的电力供应，以确保在俄罗斯被俘的乌克兰人获得释放，并取消对克里米亚鞑靼族政治家的入境禁令。</p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HAY5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民危机：这个冬天会很冷</a>
 </h2>
 <p>
@@ -53,7 +83,7 @@ rechts
 这位本人也是土耳其移民后裔的绿党主席批评基社盟挑起矛盾的做法是"毫无头脑"的，他呼吁政府不要再进行无谓的争吵。当务之急就是加快难民登记和避难申请程序的处理速度，重新建立起在欧盟外部边界的难民登记机制，"这样我们才能知道到底有谁来到了欧洲"，厄茨德米尔说。他还敦促政府尽快对目前已经进入德国的难民进行全面的登记统计工作。</p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HAY4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥朗德全力打造反恐联盟</a>
 </h2>
@@ -96,7 +126,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HAXA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">靖国神社惊现爆炸  疑为恶意攻击</a>
 </h2>
@@ -738,46 +768,6 @@ rechts
 上个月，美军一艘导弹驱逐舰在南海中国所建人工岛礁12海里海域"巡逻"，引起外界担心：这可能会加剧全球两大经济体之间的紧张关系。</p>
 <p>
 按计划，此次峰会还将最终敲定东盟经济共同体的条款，这些条款将涉及消除关税壁垒和减少签证限制。这些条款预计将于今年年底前生效。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1H9uV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布鲁塞尔面临"紧迫威胁" 警戒调至"最高"</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）比利时威胁评估协调机构(OCAM)报告称，根据一项"最新评估"显示，鉴于目前的情况，将该国首都布鲁塞尔的恐袭警戒层级调至最高四级。国家其他地区将继续保持3级的恐袭警戒，以应对"可能"或"很有可能"发生的袭击。</p>
-<p>
-国家危机处理中心在阐述提高警戒级别时表示，布鲁塞尔大区目前已受到"需要采取特殊安全措施，并向民众提供详细应对建议"的严重威胁。市民应避免到人群聚集的场所。但危机处理中心发言人拒绝透露提高警戒的具体原因。</p>
-<p>
-<b>"莫伦贝克区"问题多多</b></p>
-<p>
-巴黎恐袭发生一周来，比利时在调查时一直将重点放在寻找可能的帮凶和参与恐袭的"伊斯兰国"的支持者。原因是多名袭击者和在逃嫌犯都来自布鲁塞尔或与那里保持联系。其中一些袭击者就生活在布鲁塞尔的移民区莫伦贝克（Molenbeek），那里被视为比利时伊斯兰极端分子的大本营。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18866011/18854544" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18854544_401,00.jpg" alt="Belgien Brüssel Stadtteil Molenbeek nach Terroranschlägen in Paris" title="布鲁塞尔移民区莫伦贝克"></a>
-<p>布鲁塞尔移民区莫伦贝克</p>
-</div> <p>
-巴黎恐袭发生以来，欧洲各国逮捕了大量嫌疑人，其中还包括袭击者的多名亲属。一些已被释放，但3名嫌疑人受到正式起诉。</p>
-<p>
-周五（11月20日），比利时联邦检察院对此前一天，警方在对与巴黎恐袭案嫌疑人有关联的地点发起突袭行动中逮捕的一名嫌疑人提出起诉。他被指控参与恐怖活动并加入恐怖组织。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18866011/18854035" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18854035_401,00.jpg" alt="Belgien Brüssel Bombenalarm Razzia Anti Terror Einsatz EU Kommission " title="11月16日比利时警方围捕嫌犯的突袭行动"></a>
-<p>11月16日比利时警方围捕嫌犯的突袭行动</p>
-</div> <p>
-上周六，比利时警方逮捕的另外两名嫌疑人，目前仍被拘押。落网的布鲁塞尔居民阿图(Hamza Attou)和摩洛哥裔男子阿姆里(Mohamed Amri)，在恐袭发生后的当晚用汽车将当时在逃嫌犯阿布德萨拉姆（Salah Abdeslam）用汽车接至比利时。阿布德萨拉姆被怀疑参与了11月13日巴黎发生的恐袭，向咖啡馆和餐厅的人群扫射。</p>
-<p>
-按人口比例，比利时是前往叙利亚等地成为"圣战者"最多的欧洲国家。据当局估计，比利时1100万人口中，有约500人到中东参加"圣战"组织。</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
