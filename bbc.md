@@ -21,7 +21,7 @@
 </h2>
 <p>马克里此次在总统大选中胜出，意味已经垄断阿根廷政坛长达12年之久的执政党宣告下台。但马克里也将立即面对不少挑战，首要任务就是要推行经济改革。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151123_guotai_junan_intenational_securities_scandal" target="bbc-mirror">国泰君安国际宣布董事会主席阎峰失联</a>
 </h2>
