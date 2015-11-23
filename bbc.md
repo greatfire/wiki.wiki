@@ -21,7 +21,7 @@
 </h2>
 <p>德国西门子公司总裁克泽尔（Joe Kaeser）对英国《金融时报》说，“投资事关信念，事关未来，所以当发生这类事件的时候，人们会等待。”</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_argentina_poll_runoff" target="bbc-mirror">阿根廷反对派候选人马克里赢得大选</a>
 </h2>
