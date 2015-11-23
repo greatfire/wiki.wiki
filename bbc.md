@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151123_vid_brussel_terror_raid" target="bbc-mirror">视频：比利时逮捕多名疑犯但巴黎主犯仍在逃</a>
+</h2>
+<p>比利时逮捕多名疑犯但巴黎主犯仍在逃</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151123_uk_strike_brigades" target="bbc-mirror">英国计划建立两支“快速打击部队”</a>
 </h2>
 <p>英国计划在2025年前建立两支5千人的“快速打击部队”，可以迅速部署对付各类威胁。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151123_bbc_eroded" target="bbc-mirror">BBC总裁：BBC的独立性“受到了侵蚀”</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_asean_community" target="bbc-mirror">东盟十国签署宣言 年底成立共同体</a>
-</h2>
-<p>东盟领导人周日在马来西亚首都吉隆坡签署了起建立统一共同体的宣言，这将使东盟10国的政治和经济合作更加统一化。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151122_asean_community" target="bbc-mirror">东盟十国签署宣言 明年底成立共同体</a>
 </h2>
 <p>东盟领导人周日在马来西亚首都吉隆坡签署了起建立统一共同体的宣言，这将使东盟10国的政治和经济合作更加统一化。</p>
 <p>
