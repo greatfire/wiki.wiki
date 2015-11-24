@@ -51,7 +51,7 @@
 </h2>
 <p>土耳其战机据报在叙利亚边境打下一架俄罗斯战机。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151124_tw_election_younth" target="bbc-mirror">台湾大选：台湾年轻世代发出的声音</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>北京高院当天上午以不公开审理方式对高瑜一案进行了二审。本周四早上9点此案将进行公开宣判。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151124_press" target="bbc-mirror">南中国海纠纷能靠多边对话解决吗？</a>
 </h2>

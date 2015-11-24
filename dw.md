@@ -200,7 +200,7 @@ rechts
 在俄罗斯开始对叙利亚进行空袭后，土耳其方面曾多次指责俄方飞机侵犯土耳其领空，并向俄方提出警告，称会"毫不犹豫地击落侵犯该国领空的飞机"。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HBoU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众“尾气门”：奥迪承认安装违禁软件</a>
 </h2>
@@ -603,7 +603,7 @@ rechts
 由于经济危机和高失业率，奥朗德在法国民众当中的民调支持率一直走低，似乎寻求连任的胜算是微乎其微。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HB6x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中泰关系升温 举行联合军演</a>
 </h2>
