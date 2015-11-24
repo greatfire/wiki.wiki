@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151124_turkey_russia_plane" target="bbc-mirror">土耳其击落俄罗斯战机的瞬间</a>
+</h2>
+<p>土耳其战机据报在叙利亚边境打下一架俄罗斯战机。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_putin_turkey_statement" target="bbc-mirror">普京：“恐怖分子同盟”捅俄刀子</a>
 </h2>
 <p>俄罗斯总统普京说，这架苏-24战机是被土耳其的空对空导弹击中的。普京称这是“恐怖分子的同盟”在俄罗斯背后捅刀子。</p>
@@ -81,13 +87,13 @@
 </h2>
 <p>只有进入议会，才能改变议会，才有可能改变政治生态。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_turkey_shot_down_russian_plane" target="bbc-mirror">土耳其“在叙利亚边境打下一架俄罗斯战机”</a>
 </h2>
 <p>俄罗斯国际文传电讯社援引俄国国防部说，一架苏-24战机在叙利亚北部坠毁，两名飞行员弹射逃生。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151124_taiwan_china_trade_negotiation" target="bbc-mirror">台湾称两岸货贸谈判＂取得重大进展＂</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>2007年到2012年，李昆学一直以市委常委身份兼任公安局长。中共十八大前夕，李昆学升任成都市委副书记，同时兼任政法委书记。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151123_brussels_alert" target="bbc-mirror">布鲁塞尔继续维持最高戒备状态</a>
-</h2>
-<p>比利时总理米歇尔说，首都布鲁塞尔地区至少将再维持4级最高戒备状态一个星期。但是从星期三开始，学校重新开学，首都的地铁也将重新运行。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
