@@ -57,7 +57,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HB6z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国又一省级官员"受组织调查"</a>
 </h2>
