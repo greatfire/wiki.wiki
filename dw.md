@@ -81,7 +81,7 @@ rechts
 谷歌官方暂时没有对重返中国的消息置评。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HAwz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国犹太人中央理事会要求限制来德难民人数</a>
 </h2>
@@ -709,7 +709,7 @@ rechts
 香港选举管理委员会就选举投票日，接获逾千宗投诉，主要与选举广告及拉票有关。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
