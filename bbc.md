@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151124_fooc_paris" target="bbc-mirror">记者来鸿：对景伤情—重访喋血后的巴黎</a>
+</h2>
+<p>记者重返巴黎，感受不安和恐惧、低调和坚韧。世界今非昔比，生活仍在继续。不变的旧景中，巴黎人或许可以找到些许安慰？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/11/151124_hkreview_political_democratic_game" target="bbc-mirror">香港观察：改变香港政治生态的民主游戏</a>
+</h2>
+<p>只有进入议会，才能改变议会，才有可能改变政治生态。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_turkey_shot_down_russian_plane" target="bbc-mirror">土耳其“在叙利亚边境打下一架俄罗斯战机”</a>
 </h2>
 <p>俄罗斯国际文传电讯社援引俄国国防部说，一架苏-24战机在叙利亚北部坠毁，两名飞行员弹射逃生。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151123_france_strike_is" target="bbc-mirror">法国誓言加大对“伊斯兰国”空中打击力度</a>
 </h2>
 <p>法国总统奥朗德说，法国将加强对伊斯兰国在伊拉克和叙利亚境内目标的打击力度。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151123_vid_brussel_terror_raid" target="bbc-mirror">视频：比利时逮捕多名疑犯但巴黎主犯仍在逃</a>
-</h2>
-<p>比利时逮捕多名疑犯但巴黎主犯仍在逃</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151123_press_review" target="bbc-mirror">英媒：美中在亚太峰会上就南海发生争执</a>
-</h2>
-<p>《金融时报》报道说，南海争议持续造成紧张的时候，周末在亚太经合峰会上中国和美国在南海问题上彼此指责对方造成地区“军事化”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
