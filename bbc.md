@@ -21,7 +21,7 @@
 </h2>
 <p>俄罗斯国际文传电讯社援引俄国国防部说，一架苏-24战机在叙利亚北部坠毁，两名飞行员弹射逃生。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151124_taiwan_china_trade_negotiation" target="bbc-mirror">台湾称两岸货贸谈判＂取得重大进展＂</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>一系列的油罐车袭击表明美军在打击IS的战术上进行了改变。此前，由于担心可能对平民造成影响，盟军一直尽力避免涉及石油供应相关目标。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_us_travel_alert" target="bbc-mirror">美国发出全球旅游警报</a>
 </h2>
