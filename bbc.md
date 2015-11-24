@@ -21,7 +21,7 @@
 </h2>
 <p>俄罗斯一架苏-24战机星期二（11月24日）在叙利亚和土耳其边界地区被土耳其击落，这是半个世纪以来首次有一个北约成员国击落一架俄罗斯战机。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_paris_attack_new_suspect" target="bbc-mirror">巴黎恐袭：比利时通缉新嫌疑人阿布里尼</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>香港区议会选举投票率创下新高，今年登记做选民的人数也较去年高出两倍以上。BBC中文网访问了年龄从20岁到64岁的“首投族”，她们大部份表示“占中”促使她们投下人生第一票。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_thailand_blast_suspects" target="bbc-mirror">泰国法院起诉两名涉曼谷爆炸疑犯</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>北京高院当天上午以不公开审理方式对高瑜一案进行了二审。本周四早上9点此案将进行公开宣判。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151124_press" target="bbc-mirror">南中国海纠纷能靠多边对话解决吗？</a>
 </h2>
