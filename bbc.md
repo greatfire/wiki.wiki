@@ -57,7 +57,7 @@
 </h2>
 <p>2016年1月16日，台湾将举行下一任总统大选。BBC中文网在台湾走访了近十位来自不同出生背景并已在社会工作4到5年的年轻一族，探究他们对此次大选的看法。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_kimchi_unesco" target="bbc-mirror">朝鲜向联合国申请将朝鲜泡菜列入文化遗产</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>每日电讯报的专家点评说，面对中国在南中国海的主权声称，东盟国家软弱的多边谈判政策只能把水搅得更浑。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_background_daesh_funding_sources" target="bbc-mirror">深度特写：支撑“伊斯兰国”的立国财源</a>
 </h2>
