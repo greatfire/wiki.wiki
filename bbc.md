@@ -21,13 +21,13 @@
 </h2>
 <p>泰国警方说，爆炸是为了报复泰国打击人口走私活动，他们说这与泰国7月份把109名维吾尔族穆斯林遣返回中国“没有关系”。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_europe_far_right_hsiaohung_pai" target="bbc-mirror">观点：欧洲面临极右势力主流化危机</a>
 </h2>
 <p>巴黎恐怖袭击的那一夜，电视荧幕前的英国人在惊愕困惑中度过。有人回不过神，有种“911”的似乎难以辨识真伪的恍惚感。也有人直接情绪反应，无法克制愤怒，必须迅速找寻代罪羔羊。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151124_gaoyu_second_sentence" target="bbc-mirror">中国记者高瑜“泄密”案周四公布终审判决</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>领导干部只有管好下属和家属，才会让自己身边少些诱惑，才有清清白白为官的可能性。只有管好下属和家属，才能做到身正不怕影子歪。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151124_fooc_paris" target="bbc-mirror">记者来鸿：对景伤情—重访喋血后的巴黎</a>
 </h2>
