@@ -65,7 +65,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HB2E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美政府发布全球"旅行警告"</a>
 </h2>
