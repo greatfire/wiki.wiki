@@ -17,6 +17,300 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HBBC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">多数英国人赞同"退欧"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）从今年6月份以来，英国主流媒体之一的《独立报》每月对2000名英国公民作相关询问。在本月问卷调查中，首次有超过50%的被询问者表示赞同"Brexit-英国退出（欧盟）"，赞同继续留在欧盟内的公民比例为48%。</p>
+<p>
+这一调查结果证实了数周以来的趋势，因为，在其它民意调查中，赞同欧盟的英人数量也在下降。</p>
+<p>
+导致产生这一趋势的原因难以确定。《独立报》在其网站上写道，或许，这一趋势是对巴黎恐袭事件以及难民危机作出的反应；卡梅伦首相试图说服国民同意留在欧盟内的努力似乎未能结出果实。</p>
+<p>
+上月初，卡梅伦首相曾向布鲁塞尔正式提出关于英国留在欧盟的条件。他宣布，他将致力于在欧盟内促成有利于英国的改革。</p>
+<p>
+<b>警告</b></p>
+<p>
+在今年5月的大选中，卡梅伦曾许诺，若胜选，他将安排至迟于2017年底前在英国举行有关是否继续留在欧盟内的全民公投，由公民决定，英国是否应继续保留欧盟成员身份。赞同继续留在欧盟内的人士警告说，"英国退欧"有可能削弱英国的经济，并加速英王国分崩离析。</p>
+
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HB77?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄战机被土耳其空军击落 一名飞行员恐已丧生</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据俄罗斯国际文传电讯社本周二（11月24日）援引该国国防部消息称，俄罗斯一架战机在叙利亚被击落。此后，克林姆林宫对此作出表态，称其为“非常严重的事件”。俄罗斯总统普京称此事是“背后捅一刀”。</p>
+<p>
+安卡拉方面称，俄罗斯的战机侵犯了其领空。而俄罗斯国防部强调，其SU-24战机没有侵犯土耳其领空，同时表示飞行员们在飞机坠毁前已经跳伞。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18870637/18870500" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18870500_404,00.jpg" alt="Türkei Kampfjet f-16 " title="土耳其军方的F-16战斗机"></a>
+<p>土耳其军方的F-16战斗机</p>
+</div> <p>
+土耳其军方表示，在对侵犯土耳其领空的两架俄战机在5分钟内提出多次警告后，将其中一架击落。土耳其阿纳多卢通讯社（Anadolu）播出了一段飞机坠毁时的视频。视频中可以看到， 着火的飞机坠毁，两名飞行员跳伞逃生。</p>
+<p>
+<strong>一名飞行员恐已丧生</strong></p>
+<p>
+据路透社援引俄罗斯通讯社报道，俄方已派出直升机，寻找跳伞的飞行员。土耳其方面报道称，两名跳伞逃生的飞行员中的一名被叙利亚反对派抓获。</p>
+<p>
+据德新社消息，一个叙利亚反叛组织表示，一名跳伞逃生的飞行员已死。<span class="st">反叛组织“蒙面旅</span>”在网上发布了一个视频，其中可以看到一具身着制服的尸体，并称其死于“反叛力量之手”。这部视频的真实性目前还没有得到证实。</p>
+<p>
+据法新社援引叙利亚反对派方面消息，一名飞行员在跳伞时被反叛武装射杀，另一名飞行员目前下落不明。</p>
+<p>
+<strong>北约召开紧急会议</strong></p>
+<p>
+据美联社援引一名消息人士称，在土耳其的要求下，北约决定周二召开紧急会议。会议将在格林威治时间下午3点举行，“这个北约特别会议的目的是让土耳其向盟国汇报击落俄罗斯飞机一事”。</p>
+<p>
+在俄罗斯开始对叙利亚进行空袭后，土耳其方面曾多次指责俄方飞机侵犯土耳其领空，并向俄方提出警告，称会"毫不犹豫地击落侵犯该国领空的飞机"。</p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HBWY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海争议未定 李克强访大马“抛橄榄枝”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）按照中国媒体报道，李克强在马来西亚的四天行程（11月20日至23日）安排异常紧凑。他首先出席了在当地举行的东亚合作领导人系列会议，还对马来西亚举行了正式访问，总共出席20多个活动。</p>
+<p>
+
+
+</p>
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E6%B3%B0%E5%85%B3%E7%B3%BB%E5%8D%87%E6%B8%A9-%E4%B8%BE%E8%A1%8C%E8%81%94%E5%90%88%E5%86%9B%E6%BC%94/a-18870627" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中泰关系升温 举行联合军演 </h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%B6%8A%E5%8D%97%E8%A1%8C-%E8%A7%A3%E5%BC%80%E4%B8%A4%E5%9B%BD%E8%8A%A5%E8%92%82/a-18831450" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平越南行 解开两国芥蒂？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中越关系去年因中国在南中国海部署钻井平台而急剧恶化。中国国家领导人习近平此次访问越南发出示好信号。路透社观察认为，从此次中越领导人会晤看不出两国关系有任何裂痕。
+(06.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%9C%E7%9B%9F%E5%BB%BA%E5%85%B1%E5%90%8C%E4%BD%93%E6%8A%97%E8%A1%A1%E4%B8%AD%E5%8D%B0-%E4%B8%AD%E6%89%B9%E8%AF%84%E7%BE%8E%E5%8D%97%E6%B5%B7%E6%8C%91%E8%A1%85/a-18867706" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">东盟建共同体抗衡中印 中批评美南海挑衅</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>东盟10国领导人本周日（11月22日）签署成立共同体（AEC)公告。按计划，该共同体将于12月31日正式成立。南中国海争端也是本届东盟峰会的重要议题。中方提出了5点倡议。 (22.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%9C%E7%9B%9F%E5%B3%B0%E4%BC%9A%E5%BC%80%E5%B9%95-%E5%8F%8D%E6%81%90%E5%8D%97%E6%B5%B7%E6%88%90%E7%84%A6%E7%82%B9/a-18866053" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">东盟峰会开幕 反恐、南海成焦点</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>东盟峰会21日在马来西亚首都吉隆坡开幕。鉴于近日发生的恐怖袭击，共同反恐成为峰会的焦点话题。此外，南海争议继续受到关注，美国总统奥巴马呼吁各方避免把争端军事化。 (21.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+李克强对马来西亚的访问议程主要聚焦于经贸合作。李克强在该国首都吉隆坡出席双边经贸论坛时表示，中国将购买更多的马来西亚国债，中国宣布向马来西亚提供500亿元人民币合格境外机构投资者（RQFII）额度，并帮助该国建设造价低廉的基础设施。
+<p>
+由于货币贬值、出口不振，马来西亚经济正遭遇低谷，而围绕首相纳吉布的贪污丑闻则更是对投资者信心造成打击。纳吉布被怀疑将政府全资拥有的一马发展公司（1MDB）巨额资产纳为己有。</p>
+<p>
+<b>马来西亚获投资中国股市额度</b></p>
+<p>
+在李克强公布的几项协议中，较为引人注目的是马来西亚获得500亿元RQFII额度，这使得马来西亚可以投资中国股市。《南华早报》引述马来西亚政府对华经济问题特使黄家定称，马来西亚央行一直对此有所期待，只是中方允诺的额度之大甚至让马方都颇感惊讶。</p>
+<p>
+路透社周一引述中国央行报道称，截止6月底，中国国家外汇管理局已向132家海外机构授出RQFII额度共计3909亿元，涉及包括香港、英国、新加坡、法国、韩国、德国、澳大利亚等七个国家和地区。其中香港额度排名第一，高达2700亿元，其次是新加坡的1000亿元，德国、英国、法国和韩国的额度均为800亿元。</p>
+<p>
+中国股市今年6月以来持续大跌，引发投资者高度忧虑。中国政府此后誓言打击股市操作中的非法行为，多名业内人士及证监会高层人员遭到调查。</p>
+<p>
+
+</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18872214/18570157" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18570157_404,00.jpg" alt="Symbolbild Börse Schanghai" title="中国股市今年6月之后曾持续下跌"></a>
+<p>中国股市今年6月之后曾持续下跌</p>
+</div>
+<p>中国大力推广基建合作</p>
+<p>
+除了向马来西亚提供投资中国股市的渠道之外，李克强还呼吁两国在基础设施建设方面加强合作。他表示，中国可以提供廉价建材，以帮助减少建设成本。为了应对本国出口行业及内需市场持续低迷的局面，中国政府近来在包括东南亚地区在内的海外市场大力推广包括铁路与能源在内的基建项目。</p>
+<p>
+除了计划参与印尼、越南、泰国和老挝的铁路工程建设之外，李克强此次访问马来西亚期间还大力"推销"中国公司参与建设马来西亚-新加坡高铁和马来西亚南部铁路项目。</p>
+<p>
+与此同时，中国广核集团（CGN）宣布将以23亿美元的价格收购一马发展公司下辖的能源业务分支。不过，这一计划在马来西亚国内遭到反对派质疑。马来西亚《星洲日报》引述该国反对党-人民公正党总秘书拉菲兹称，将国有能源资产卖给外国投资者可能会动摇国家能源公司的"策略性地位"。此外拉菲兹还担心会因此导致马来西亚国内电费涨价。</p>
+<p>
+<b>南中国海主权争议仍存</b></p>
+<p>
+11月22日，李克强在紧凑的访问行程用半天时间访问马六甲。中国媒体称，此举意在"向世人宣誓中国的和平信仰"。马六甲海峡是中国明朝太监郑和下西洋的重要通道，李克强在当地访问时表示，他这次来马来西亚，"也是继承祖先传统，追求和平，追求友谊，解决矛盾，推动交流。"</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18872214/18873102" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18873102_404,00.jpg" alt="Malaysia, Li Keqiang zu Besuch" title="李克强访问马六甲郑和博物馆"></a>
+<p>李克强访问马六甲郑和博物馆</p>
+</div>
+<p>但东盟领导人几乎与此同时发表声明称，对中国可能进一步加速南中国海"军事化"的做法感到担忧。</p>
+<p>
+中国对几乎整个南中国海提出主权诉求，在部分岛礁进行填海工程，设立军事设施，并因此与越南、菲律宾等周边国家关系紧张。美国也多次派遣军舰与飞机进入该海域，以表明立场。</p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HB9s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中美承诺加强商业秘密保护</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）本次会议是中国国家主席习近平9月访问华盛顿并会晤奥巴马总统以来，中美双方最高级别的会议。据中国媒体报道，中国国务院副总理汪洋和美国商务部长普利茨克、贸易代表弗罗曼共同主持会议，美国农业部长维尔萨克与会。</p>
+<p>
+两国政府同意在食品安全、打击非法捕鱼、非法采伐和野生动物贩运，化妆品监管方面更加紧密地合作。</p>
+<p>
+<b>中美投资协议尚无进展</b></p>
+<p>
+但在大的议题上，比如在推进中美投资协议方面，没有取得显著进展。双方的争议点包括中国对该国银行允许使用的信息安全技术设限，华盛顿对在美投资的安全审查程序，以及外国企业进入中国的保险业及其它服务业市场。</p>
+<p>
+中美政府在会议上承诺加强对商业秘密的保护，这是美国企业非常敏感的议题。美企一直谴责中方没有采取有效措施制止侵犯知识产权以及窃取工业秘密的行为。据美国代表团的一项声明，北京方面向美国企业承诺将采取更好的合法手段，而美国议员也在考虑制定相关法律，让联邦法院能够更容易受理有关商业秘密的指控。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18870808/18029319" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18029319_404,00.jpg" alt="Kreditkarte Kreditkartenfirmen Symbolbild China Visa " title="美国及其它商业机构抱怨北京没有按照承诺开放金融领域"></a>
+<p>美国及其它商业机构抱怨北京没有按照承诺开放金融领域</p>
+</div> <p>
+<b>"安全可控"的</b><b>IT</b><b>设备？</b></p>
+<p>
+中国共产党承诺进一步开放经济，但美国及其他商业机构则抱怨北京没有按照承诺开放金融及技术工业等工业领域。</p>
+<p>
+中国政府从今年3月中旬起实施要求商业银行采购"安全可控"IT设备的新规，包括要求IT供货商向银监会提交源代码，要求国有银行购买国内厂家的IT设备等。在外国供货商的反对下，中方于今年4月暂停推进该规定。</p>
+<p>
+据美国代表团的声明，双方同意在购买信息技术时不适用安全规定中"对国别的限制和条件"。声明还说，北京承诺，指导方针从公布到实施有30天的征求意见期。</p>
+
+</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HAmr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布鲁塞尔的萨拉菲派重镇</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）这个伊斯兰中心—布鲁塞尔的最大清真寺位于欧盟区中心的“五十周年纪念公园”（Cinquantenaire）外围，与欧委会总部大楼只几分钟的步行距离。上周五（11月20日），当教徒们前来做礼拜时，清真寺领导层召开了记者会，目的之一是要“以正视听”，要让人们感觉到，作为比利时萨拉菲派中心的该清真寺并不致力于穆斯林的极端化。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18869381/18864737" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18864737_404,00.jpg" alt="Moschee in Brüssel" title="“五十周年公园清真寺”的两名伊玛目和负责人（2015.11.20）"></a>
+<p>“五十周年公园清真寺”的两名伊玛目和负责人（2015.11.20）</p>
+</div> <p>
+使用阿拉伯语</p>
+<p>
+布鲁塞尔的这个伊斯兰及文化中心的伊玛目恩迪亚耶（Mohamed Ndiaye）概要介绍了该清真寺的活动。根据他的介绍，除布道、传经、祈祷外，该清真寺还开设了阿拉伯语班、安排与欧盟代表和比利时公民的会见、培训伊玛目，有不下700名少年儿童在该中心学习可兰经，等等。按照他的描绘，该清真寺早已融入比利时社会，其任务是促进不同文化之间的理解。</p>
+<p>
+恩迪亚耶用娴熟的法语作报告。在他之后，清真寺最高伊玛目塞维夫（Abdelhadi Sewif）发表讲话。他用的则是阿拉伯语。他强调，伊斯兰是一种行善的和平宗教，与巴黎那样的恐怖主义暴力没有任何关系。中心主任莫门纳赫（Jamal Momenah）也表示，不能把这个清真寺同莫伦贝克（Molenbeek）区的极端伊斯兰主义者们相提并论。</p>
+<p>
+莫门纳赫是沙特的代表，塞维夫来自埃及。他俩都表示，那些极端伊斯兰分子都没有正确理解伊斯兰，就像一个家庭一样，有时，某个家庭成员会做坏事。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18869381/18864716" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18864716_404,00.jpg" alt="Prinz Faisal v. Saudi-Arabien Ausschnitt" title="沙特前国王费萨尔"></a>
+<p>沙特前国王费萨尔</p>
+</div> <p>
+有记者问，为什么他的清真寺不利用其有利的地位对莫伦贝克多年来就有名的山东仇恨的布道者施加好的影响，莫门纳赫不作正面回答，只是说，每个人都应对自己负责。尽管已在布鲁塞尔待了3年，他对记者说阿拉伯语。伊玛目塞维夫甚至从2004年起就住在比利时。</p>
+<p>
+记者问，如果清真寺内只用所在国的语言传经布道，他们怎么看？回答是：反正，一切都要翻译的。他们还强调指出，坚持用阿拉伯语并不会鼓励穆斯林并行社会的存在。</p>
+<p>
+与沙特王室的交易</p>
+<p>
+与这个伊斯兰中心的自我介绍完全相反，媒体对之有大量批评性报道。例如，法国《解放报》在巴黎恐袭事件发生前数天就曾写道，“五十周年公园”内的这个比利时最大清真寺30年来都是萨拉菲主义的活跃温床，是构建萨拉菲派网络的沃土。</p>
+<p>
+这个规模宏大的清真寺由伊斯兰世界联盟融资。该联盟的资金主要来自沙特国库。该清真寺的历史起于1967年。当时，比利时国库拮据，正寻求廉价石油。时任国王博杜安（Baudouin）因此与沙特国王费萨尔（Faisal Ibn Abd al-Aziz al-Saud）作了一笔交易：比利时从沙特获得廉价石油，作为交换，比利时将设在五十周年公园内的世博会东方展厅租借给沙特，为期９９年。同时，比利时方面让沙特朋友们负责为数量不断增加的非洲和马格勒布国家的移民培训穆斯林伊玛目。对沙特王室而言，这不廪是一张传布萨拉菲教义的自由通行证。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18869381/18864653" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18864653_404,00.jpg" alt="König Baudouin von Belgien" title="比利时前国王博杜安"></a>
+<p>比利时前国王博杜安</p>
+</div> <p>
+丑闻</p>
+<p>
+去年，爆料门户网站维基解密将该清真寺历史上的灰暗一页公之于众。该爆料驳斥了清真寺上层关于该清真寺致力于和平与族群理解的官方说法。根据这一爆料，沙特驻比利时大使就在2012年4月就曾被告知，比利时政府对清真寺负责人阿拉布里（Khalid Alabri）非常不满。爆料称，当时的一位证人曾对比利时电视台RTBF表示，阿拉布里的布道是萨拉菲主义的、反以色列、反西方的，布道的最高原则是宣称萨拉菲教义高于一切。阿拉布里的布道之极端甚至超越了比利时人规定的红线。以后，阿拉布里被悄悄撤走了。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18869381/18853693" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18853693_404,00.jpg" alt="Brüssel Belgien Molenbeek Razzia Anti Terror Einsatz " title="比利时安全力量在布鲁塞尔莫伦贝克区实施反恐行动（2015.11.16）"></a>
+<p>比利时安全力量在布鲁塞尔莫伦贝克区实施反恐行动（2015.11.16）</p>
+</div>
+<p>多年来，比利时各清真寺的官方组织“在比穆斯林执行委员会”不得不因“五十周年公园”的这个大清真寺的所作所为而采取攻势。到今年年底，执行委员会将重新组建，以便对这个由沙特操控的清真寺有所抵制。执委会中来自摩洛哥的伊玛目们透露，拉巴特政府也感到萨拉菲派的影响力过大。</p>
+<p>
+比利时记者、恐怖主义问题专家莫尼克特（Claude Moniquet）认为，比利时对言论自由的特别宽松的诠释使该国多年里宽容了极端意识形态的传播，此外，比利时政界看重社会和平，不愿发生与移民的冲突。他指出，现在，要调转船头，补回打击伊斯兰主义方面失去的年份，会非常困难。</p>
+
+</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HB8J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">反恐：继续警戒 继续搜捕 没有突破</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在巴黎遭遇恐怖袭击之后，法国总统奥朗德继续铸造打击恐怖组织"伊斯兰国"的全球联盟。周二，他启程前往华盛顿，与美国总统奥巴马进行会谈；紧接着周三他还要回到巴黎接待来访的德国总理默克尔；周四，他又要飞往莫斯科，与俄罗斯总统普京会面。在当前的背景之下，奥朗德与各位政要的会谈主题想必是离不开反恐的。</p>
+<p>
+<b>布鲁塞尔继续全城警戒</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18870711/18870189" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18870189_404,00.jpg" alt="Belgien höchste Terrorwarnstufe in Brüssel" title="布鲁塞尔的最高警戒暂定延长到下周一"></a>
+<p>布鲁塞尔的最高警戒暂定延长到下周一</p>
+</div>
+<p>在比利时首都布鲁塞尔，目前仍然持续着最高警戒状态。周一晚间，该国安全机构出于"严重而直接的恐怖威胁"，将这一状态继续延长至下周一。不过，从周三开始，学校将恢复上课，地铁也将恢复运营。</p>
+<p>
+与此同时，警方对于巴黎恐怖袭击的26岁主嫌疑犯萨拉赫·阿卜德斯拉姆（Salah Abdeslam）的追捕仍然没有取得成功。这名在逃嫌疑人31岁的哥哥布拉西姆（Brahim Abdeslam）是巴黎恐袭当晚的自杀式袭击者之一。而萨拉赫·阿卜德斯拉姆据信在造成130人死亡数百人受伤的系列恐怖袭击中扮演了重要角色。比利时内政部长让邦（Jan Jambon）表示，警方正在致力于追捕萨拉赫·阿卜德斯拉姆以及该组织的其他成员。在未来几天，警方还会展开多项调查搜捕行动，"直到查明真相"。他也承认，到目前为止的行动没有取得预期的成果，"很明显，问题还没有解决"。</p>
+<p>
+<b>警方找到炸弹腰带</b></p>
+<p>
+与此同时，警方周一在巴黎郊区找到了一条被丢弃的炸弹腰带。据警方透露，这一可疑物品是在蒙鲁日（Montrouge）的一个垃圾桶里发现的。在此之前，警方没有将这个巴黎西南部的小镇作为调查的重点。不过，在距离该镇不远的夏提隆（Châtillon），警方曾在恐怖袭击发生的当晚定位到了萨拉赫·阿卜德斯拉姆的手机信号。目前还不能确定这条可能原计划用于自杀式袭击的炸弹腰带与这名目前被全球通缉的男子是否有关。警方一名发言人周一晚表示，调查工作还在进行中。在巴黎恐袭当晚，多名自杀式袭击者引爆了身上的炸弹腰带。</p>
+<p>
+与此同时，法国军队从部署在地中海的"戴高乐号"航空母舰上派出战斗机，轰炸"伊斯兰国"目标。据法国国防部通报，空军已经歼灭了位于伊拉克西部安巴尔省省会城市拉马迪（Al-Ramadi）一支恐怖武装。此外，法国军机还对叙利亚的多个"伊斯兰国"目标进行了轰炸。</p>
+<p>
+<b>塞翁失马：奥朗德民众好感度上升</b></p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18870711/18868327" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18868327_404,00.jpg" alt="Frankreich Francois Hollande & David Cameron" title="11月23日，奥朗德与来访的英国首相卡梅伦会谈，并共同悼念恐袭遇难者"></a>
+<p>11月23日，奥朗德与来访的英国首相卡梅伦会谈，并共同悼念恐袭遇难者</p>
+</div>
+<p>据法新社报道，在巴黎恐怖袭击事件之后，法国总统奥朗德的民意支持率出现回升。研究机构Odoxa周二公布的一项民调结果显示，32%的受访者认为，奥朗德是一名称职的"好总统"，这一比例已经比10月份的水平增加了10个百分点，而认为奥朗德不称职的民众比例也相应降低到67%。</p>
+<p>
+在今年1月《查理周刊》（Charlie Hebdo）编辑部遭袭之后，这位来自社会党的总统在民众当中的好感度也曾一度飙升。不过，这种"战斗英雄效应"虽然时常在民调结果中有所体现，但往往只能持续很短的时间。</p>
+<p>
+由于经济危机和高失业率，奥朗德在法国民众当中的民调支持率一直走低，似乎寻求连任的胜算是微乎其微。</p>
+</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HB6x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中泰关系升温 举行联合军演</a>
 </h2>
 <p>
@@ -524,257 +818,6 @@ rechts
 11月初，汉莎空乘人员刚刚进行了为期一周的罢工，这是汉莎史上最长的罢工行动，大约50万名乘客的出行因此受到影响。</p>
 <p>
 空乘人员工会和汉莎的谈判已经进行了两年。工会首先反对汉莎削减养老金和过渡期补贴的计划。这是为空乘人员因身体原因在年满65岁之前提前退休而支付的补贴款。空乘人员目前的平均退休年龄为56岁。汉莎方面称，由于利率低、开销大，公司已无力按现在的水平支付过渡时期补贴。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HAiv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林爱乐乐团赴美登台  纽约客纷纷点赞</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）音乐会开始之前，观众之一高达赖特（Felipe Godaret）表示，他对这场音乐会有着很高的期待。这是他首次在纽约卡内基音乐厅（Carnegie Hall）现场欣赏贝多芬第9交响曲。音乐会结束后，他再次接受采访时表示，此次不虚此行，音乐会的精彩甚至超出了他的想象。许多观众与他有着同感，柏林爱乐乐团连续5天的马拉松式表演都收获了热烈的掌声。交响乐迷这次过足了瘾，爱乐乐团演奏了在这几天演奏了全部9个贝多芬交响曲。</p>
-<p>
-纽约人给予乐团的掌声并不慷慨，通常来讲，音乐会结束，场内响起数秒钟掌声后，观众便会匆匆离席。不过柏林爱乐乐团这几天的演出却受到了热情的回应：在第9交响曲演奏结束后，全场掌声此起彼伏，久久没有散场，许多观众都站起来鼓掌致敬。柏林爱乐乐团这次演出的首席指挥是西蒙·拉特尔爵士（Sir Simon Rattle）。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18869137/18866888" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18866888_404,00.jpg" alt=" Berliner Philharmoniker in New York" title="西蒙·拉特尔将从2017年起担任伦敦交响乐团的音乐总监"></a>
-<p>西蒙·拉特尔将从2017年起担任伦敦交响乐团的音乐总监</p>
-</div>
-<p>每年，
-<a href="http://dw.com/zh/%E6%9F%8F%E6%9E%97%E7%88%B1%E4%B9%90%E9%9F%B3%E4%B9%90%E5%8E%8550%E5%B9%B4%E9%9D%9E%E5%87%A1%E5%8E%86%E7%A8%8B/a-17156978">柏林爱乐乐团</a>
-都会赴纽约，在卡内基音乐厅“献艺”。今年的主题是三方聚会，即：全球最负盛名乐团在具有传奇色彩的纽约卡内基音乐厅演出最为著名的交响曲集。这个想法虽然得到了大多数公众的认可，不过也出现了一些不满的声音。</p>
-<p>
-演唱会还没有开始，《纽约时报》的评论家就毫不留情的公开对节目单表示不满，虽然文章对西蒙·拉特尔的成绩做出肯定，表示，这名出色的指挥家在21世纪将乐团的国际声誉带入了高峰。但作者发出疑问：拉特尔以创新驰名，但为何他现在回归保守，带着传统的交响乐集来到纽约呢？这未免缺乏勇气。</p>
-<p>
-柏林爱乐乐团董事里格尔鲍尔（Peter Riegelbauer）接受德国之声采访时回应称，这种指责是极不专业的。在短短时间内演奏完全部贝多芬交响曲目是乐团愿意迎接的一项挑战。</p>
-<p>
-告别之作？</p>
-<p>
-拉特尔将在不久之后
-<a href="http://dw.com/zh/%E6%9F%8F%E6%9E%97%E7%88%B1%E4%B9%90%E6%96%B0%E9%A6%96%E5%B8%AD%E6%8C%87%E6%8C%A5%E5%90%8D%E8%8A%B1%E6%9C%89%E4%B8%BB/a-18531766">期满卸任</a>
-，不再担任柏林爱乐乐团的首席指挥，是否可以将这场音乐马拉松看作是他“最后一唱”呢？格尔鲍尔对此说法并不认同。两年前，拉特尔爵士宣布无意延长合作期限，将从2017年起转任伦敦交响乐团首席指挥，并于2018年卸下在柏林的现职。在这一过渡年期间，他将在伦敦和柏林之间奔波。</p>
-<p>
-第五场音乐会上，在指挥拉特尔的带领下，柏林爱乐乐团的演出达到了高潮。气势、力度、情感和节奏把握的恰倒好处，处处显露出巨匠风格。《纽约古典乐评》（New York Classical Review）文章充分肯定了柏林爱乐乐团出色的表演，称之为令人难忘、值得纪念的音乐会。一位年迈的乐迷用另外一种方式进行表达，他带着儿子来看音乐会，第一个音符响起直到最后一个音符落下，这位老先生的脸上一直挂着满足的微笑。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HAgD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">占中后政党新老交替 "伞兵"走进议会</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）这届区议会选举有146.8万人投票，投票率达47%，打破2003年的44.1%，创历史新高。从选举结果看，建制派议席与上届相约，仍占整体近七成议席，至于泛民主派则占两成半。这次选举被视为雨伞运动后的民意指标，结果有8位打着“伞兵“旗号的参选人突围而出当选。</p>
-<p>
-亲北京的民建联是最大赢家，有119席，保住上届数目，其余建制派政党，包括工联会得29席，新民党26席，经民联10席，自由党9席。<br><br><br><strong>泛民议席有增长　但政治明星败阵</strong><br><br>
-至于泛民主派主要政党，他们的总共议席稍为有所增加，其中民主党较上届多1席，有43席，其次是民协有18席。新民主同党派出16人参选，15人当选，是众多政党得胜率最高。另外，公民党有10席，街工5席，工党3席。社民连丶人民力量及热血公民的激进民主派全军覆没。<br><br>
-这届选举显示出新老交替的情况。民主党及民协多名“第二梯队“成员都高票当选，反观党中的政治明星却落败。透过“超级区议会“议席进身立法会的民主党何俊仁和民协的冯检基，受到建制派及其他泛民人士夹击，分别输给建制派的候选人，未能在传统泛民阵营的选区连任。有意角逐明年立法会“超级区议会“选举的公民党立法会议员陈家洛，"空降"港岛的海怡东区，以300多票落败。结果势必影响泛民在“超级区议会“选举的部署。<br><br><br><strong>建制有得有失　受“首投族“影响</strong><br><br>
-建制派方面，打算明年参加立法会“超级区议会“的政治明星，如民建联的李慧琼丶工联会王国兴丶独立的谢伟俊，都顺利当选。不过，民建联两名立法会议员锺树根及葛佩帆，分别败给首次参选的伞兵及工党残疾社区主任的叶荣。他们两人认为与占领後“首投族“的年轻人踊跃投票有关，民建联主席李慧琼就认为，可能与个别地区工作做得不够好有关。<br><br><br><strong>伞兵初次挑战　8人成功突围</strong><br><br>
-这届选举另外一个特色，是有不少占领后参政的“伞兵”与小市民参选，结果有8人当选。其中以年轻人为骨干的组织“青年新政“，9人参选，只有黄埔西选区邝葆贤险胜对手，其馀8人败阵。不过，他们认为今次总得票约有1.25万票，每票都是鼓励，同时反映市民求变心态，未来会继续花时间在地区工作，亦会考虑出战明年初立法会新界东补选的选举。该选举是由於退出公民党的前立法会议员汤家骅，在政改否决之后辞职而出缺。<br></p>
-<p>
-<strong>学者：政党新老交替　年轻人有实力</strong></p>
-<p>
-香港中文大学政治与行政学系高级讲师蔡子强接受德国之声访问时分析，2003年受《基本法》23条立法事件影响，支持泛民主派市民在区议会选举踊出来投票，形成一面倒局面。但这次高投票率源於占中促使正反两方选民都出来投票，因此泛民与建制阵营在得票均有上升。但他指出，值得注意是泛民在226个选区中，平均每区得票有47%，高於上届的43%，至於建制派每区得票比率与上届相约，显示高投票率仍对泛民稍有优势。</p>
-<p>
-蔡子强又表示，52个参选的“伞兵“平均得票率达36%，即使与泛民“撞区“的选区也有约20%进帐。他认为，年轻人有一定政治实力，传统泛民质疑“鎅票“的指控未必再成立。这次选举伞兵与年轻泛民政党成员，成绩都较泛民明星级人物好，显示选民寻求政治新面孔。泛民主派藉此应思考政党新老交替，在明年立法会“超级区议会“选举派新人参选接捧。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HAdJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众“排放门”：TÜV 痛批政治决策层</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）从事质量管理、技术督察的德国TÜV NORD周一（11月23日）痛批了国家决策层，称汽车工业的说客向柏林施加影响，阻止督察人员检查汽车的发动机电子控制软件。今年9月，大众“排放门”爆出。该公司承认，使用软件操纵尾气值检测数据。该丑闻给大众带来巨额经济损失，并令其形象蒙羞。</p>
-<p>
-TÜV NORD的负责人莱提格（Guido Rettig）周一对德国《世界报》说，其组织曾在多年里坚持要求，对类似软件进行定期检查应该成为德国技术督察工作的一部分。</p>
-<p>
-“然而，我们为此作出的所有努力都失败了”，莱提格说。他还表示，汽车工业领导层对此作出的解释是要为技术保密，而政治决策层也站在车商一边。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18868789/18843794" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18843794_404,00.jpg" alt="Deutschland Auspuff eines VW Tiguan in Wolfsburg"></a>
-
-</div> 
-<p>
-<strong>要求改变</strong></p>
-<p>
-“我们从来没有得到机会，仔细检查这些如今成为焦点的软件”，这位TÜV NORD负责人说。“因此，我们的督察员无法知道，这些柴油汽车发动机的尾气值被做了手脚。”</p>
-<p>
-TÜV NORD呼吁柏林尽快矫正现况，允许督察员对问题软件进行检查，并表示，该组织也应该负责例如牵引阻力等一些参数的检测。截至目前，行驶阻力数据都是由车商自己提供给TÜV NORD，而对于数据的准确性督察人员们无法核实。<br><br><br></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HAc3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国金融界反腐震波持续</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国共产党中央委员会的检查监督机关--中央纪律检查委员会（简称：中纪委）加大了对中国国有金融监管系统的反腐调查力度，近日通过其官方网站公布了查处银行业协会党委书记王岩岫等4人的消息。</p>
-<p>
-中纪委在11月20日公布的一条官方消息中透露，中国银监会已经"严肃查处"了银行业协会党委书记王岩岫（正局长级）、辽宁银监局党委书记、局长李林、银监会党委组织部副部长、人事部副主任窦仁政、河南南阳银监分局原党委书记、局长姜凤黎4起违纪案件。</p>
-<p>
-<b>"长期隐瞒其配偶加入美国国籍的事实"</b></p>
-<p>
-中纪委指出：王岩岫作为党员领导干部，在巡视期间"不向组织如实说明有关情况"，严重违反"党的政治纪律和政治规矩"；长期隐瞒其配偶加入美国国籍的事实，不如实填写《领导干部个人有关事项报告表》，多次未经批准出席有关论坛、会议，违反中央 "八项规定精神"，违反党的组织纪律；违规收取报酬，并超标准接受接待，违反党的廉洁纪律。中纪委"依据有关规定，给予王岩岫撤销党内职务、行政降级处分。"</p>
-<p>
-中纪委的调查人员还发现，2011年，辽宁银监局党委临时动议、违反程序提拔干部。该局党委书记、局长李林"履职不到位"，对干部任职相关程序性规定不落实负有领导责任，"导致不良后果，违反党的组织纪律"。中纪委决定给予李林党内警告处分。</p>
-<p>
-另外，银监会党委组织部副部长、人事部副主任窦仁政被发现曾于2007年因赌博被公安机关行政拘留五日。事后，窦仁政未上报这一情况。因此受到党内严重警告处分，同时调离现岗位。</p>
-<p>
-而河南南阳银监分局原党委书记、局长姜凤黎则在得知河南银监局党委已决定其职务调整的情况下，仍召开党委会议研究决定干部并签发任命文件。另外，其女儿结婚时还曾收受分局职工礼金。中纪委决定，给予姜凤黎撤销党内职务、行政撤职处分。</p>
-<p>
-<b>国不泰 君不安</b></p>
-<p>
-同时，中纪委对金融监管机构的反腐调查也波及到中国金融业的其它领域。今年6月在中国A股上市的大型券商"国泰君安"近日在香港发公告表示："该公司自2015年11月18日开始未能与本公司董事会主席丶执行董事及行政总裁阎峰取得联络"，已经委任他人代行其董事会主席职务。消息发出后，该公司股票在香港交易市场的市值暴跌12%。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18868711/18848388" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18848388_401,00.jpg" alt="China Securities Regulatory Commission - Yao Gang Rede in Peking" title="证监会副主席姚刚（资料图片）"></a>
-<p>证监会副主席姚刚（资料图片）</p>
-</div> <p>
-而据"搜狐财经"从"香港投行界资深人士"获取最新的消息，阎峰与外界失联的原因并非传言中所指的"跑路"，而是他目前因涉证监会副主席姚刚案已经被有关部门带走。该知情人士声称，阎峰曾在资金方面为姚刚效力。而姚刚是证监会有史以来"接受调查 "的最高级别在任官员，因涉严重违纪于11月13日被中纪委带走调查。</p>
-<p>
-包括"和讯网"在内的中国金融类媒体报道称，阎峰现年52岁，于1993年加入国泰君安证券股份有限公司，并于2000年加入国泰君安国际，负责公司整体业务管理事务。阎峰在证券业拥有逾20年经验，为高级经济师，持有中国社科院研究生院经济学博士学位及清华大学环境工程学学士学位。</p>
-<p>
-<b>国泰君安和证监会副主席的"交集"</b></p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%81%E7%9B%91%E4%BC%9A%E9%A3%8E%E4%BA%91%E4%B8%8D%E6%96%AD-%E5%8F%91%E5%AE%A1%E7%9A%87%E5%B8%9D-%E5%89%8D%E4%B8%8B%E5%B1%9E%E4%B9%9F%E8%A2%AB%E5%B8%A6%E8%B5%B0/a-18857221" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">证监会风云不断 "发审皇帝" 前下属也被带走</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>有"发审皇帝"之称的证监会副主席姚刚落马后，这个监管中国股市的机构再掀波澜：中国媒体《财新》周三报道称，姚刚的前下属、证监会稽查总队副队长习龙生被从办公室带走。 (18.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E7%BA%AA%E5%A7%94%E5%8F%8D%E8%85%90%E5%88%A9%E5%89%91%E6%8C%87%E5%90%91%E9%87%91%E8%9E%8D%E9%A2%86%E5%9F%9F/a-18803215" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中纪委反腐“利剑”指向金融领域</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中纪委拉开了新一轮中央巡视工作的序幕，金融领域各主要机构均在被巡查之列。在经历了股市泡沫破裂之后，当局开始加强对金融机构的反腐和监管。 (24.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%AF%81%E7%9B%91%E4%BC%9A%E9%AB%98%E5%AE%98%E8%90%BD%E9%A9%AC/a-18848391" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国证监会高官落马</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>多家中国媒体周五报道称，中国证监会副主席姚刚涉嫌严重违纪，目前正接受调查。今年早些时候，纪检委曾宣布要对证监会在内的主要金融机构加强巡视监督。 (13.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%81%E7%9B%91%E4%BC%9A%E4%B8%BB%E5%B8%AD%E5%8A%A9%E7%90%86%E5%BC%A0%E8%82%B2%E5%86%9B%E6%B6%89%E5%AB%8C%E8%BF%9D%E7%BA%AA%E8%A2%AB%E8%B0%83%E6%9F%A5/a-18719096" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">证监会主席助理张育军涉嫌违纪被调查</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据中国证监会发布的消息，证监会主席助理张育军因涉嫌违纪接受调查。中国媒体称，这是十八大以来中国证券监管系统落马的最高级别官员。
-(17.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%AF%81%E7%9B%91%E4%BC%9A%E5%B1%95%E5%BC%80%E8%B0%83%E6%9F%A5/a-18673183" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国证监会展开调查</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>今年7月，中国证券监督管理委员会预告，将严厉打击市场操控行为。在近期发生股市震荡后，该机构果然付诸行动。被调查对象中亦包括媒体人士。
-(26.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%91%A8%E4%B8%80%E8%82%A1%E5%B8%82%E8%B7%8C%E5%B9%85%E5%88%9B8%E5%B9%B4%E4%B9%8B%E6%9C%80/a-18611540" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：周一股市跌幅创8年之最</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国的股市一年来如过山车，暴涨之后猛跌。周一8.5%的跌幅更是创下2007年以来的单日最痛纪录。 (28.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>之前，也有中国媒体发现国泰君安和不久前"落马"的证监会副主席姚刚之间确实存在"交集"。"腾讯证券"报道称，姚刚作为唯一有过券商从业经验的证监会落马高官，主导过当时国内最大券商君安与国泰证券的合并。</p>
-<p>
-报道显示，1999年7月，当时国内最大券商-君安证券数名高管因一起管理层收购（MBO）事件而被调查，其业务与人事也随之发生动荡。1998年初，君安财务部门发现有10亿元公款不知去向，开始引起监管层注意。事发后，时任证监会期货监管部主任的姚刚受上级调派，火线驰援君安，被任命为君安证券董事长，主持君安与国泰的合并事宜。完成相关工作后，姚刚于2002年调回证监会任发行监管部主任。</p>
-<p>
-今年6月，包括中国核电、国泰君安等一批"IPO巨无霸"的密集上市，结束了中国A股的牛市，拉开了"股灾"的序幕。中国政府随后强力介入市场，并集中组织力量调查金融领域内幕关联交易、"违规"做空等行为。中纪委也于今年10月针对金融系统开展了最新一轮反腐调查，目标是14个主要金融机构。调查范围包括中国央行、银监会、保监会、证监会以及上海和深圳证券交易所。此外，中国最大的国有政策性银行及商业银行、包括国家开发银行和中国工商银行也属于中纪委的调查范畴。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HAaS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">反对派候选人马克里赢得阿根廷大选</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）获得大选胜利后，56岁的布伊诺斯艾利斯市长马克里将于12月10日接替克里斯蒂娜·费尔南德斯·德基什内尔（Cristina Fernandez de Kirchner)担任总统。马克里获得了近52%的选票，其竞选对手施奥利（Daniel Scioli)获得了48%的选票。</p>
-<p>
-得知获胜消息后，马克里表示，阿根廷将迎来"时代性的变革"。施奥利承认败选，并向马克里表示祝贺。他一次电视亮相中说："按照人民的愿望，新选出的总统是毛里西奥·马克里。"</p>
-<p>
-马克里希望为阿根廷带来新开端</p>
-<p>
-马克里的支持者在布伊诺斯艾利斯"变革"联盟（Cambiemos）的竞选总部前举行了庆祝。在投票站关闭前１５分钟，"变革"联盟的重要代表，包括即将上台的政府总理裴纳（Marcos Pena）信心满怀地向支持者表示感谢。马克里被视为本次选举的黑马。但他成功地将自己组建的右翼党派共和国方案党（PRO）和中左翼政党UCR组成了广泛的联盟。马克里在投票后表示："历史性的这一天将改变我们的生活，阿根廷将进入新阶段。"</p>
-<p>
-５８岁的执政联盟候选人施奥利是布宜诺斯艾利斯省省长，拥有很大影响力。他在１０月２５日的首轮选举中位居第一，但之后支持率步步跌落。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18868612/18864634" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18864634_404,00.jpg" alt="Argentinien Präsidentschaftswahl Daniel Scioli" title="左翼执政联盟候选人施奥利（Daniel Scioli)"></a>
-<p>左翼执政联盟候选人施奥利（Daniel Scioli)</p>
-</div> <p>
-沉重的遗产</p>
-<p>
-马克里的获胜宣告阿根廷１２年来深受庇隆主义影响的左翼政策的结束。这些年里，克里斯蒂娜和她５年前去世的丈夫遵循以社会主义和保护主义为导向的政策，给该国的命运打上了鲜明烙印。按规定，从２００７年来担任两届总统的克里斯蒂娜不能再次竞选。</p>
-<p>
-马克里希望在危机四伏的阿根廷实行亲商政策，结束前任的经济保护主义。他的担子很重：作为拉美第三大经济体，阿根廷面临着高通胀。据有争议的官方统计，通胀率目前达到１５％。而许多观察家分析，实际通胀还要高，甚至可能达到２５％。民众非常担心该国货币比索继续贬值以及出现新的金融危机。阿根廷经济处于衰退边缘。但马克里无论在众议院还是参议院都没有取得执政多数，因此需要缔结联盟，以在两院中推行自己的政策。</p>
-<p>
-阿根廷共有３２００万选民。该国１８岁至７０岁的公民有选举权。选举日上，游乐设施不许营业。选举前一天起，商家就不能卖酒。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HAZU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">克里米亚再被断电 幕后主谋成焦点</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）克里米亚虽然被俄罗斯吞并，但在电力和能源等方面仍依赖乌克兰。周日（11月22日），克里米亚陷入"一片漆黑"：电灯、互联网、电视、暖气都处于"停电"状态。克里米亚半岛约200万人受到影响。当局宣布克里米亚已进入紧急状态。</p>
-<p>
-蓄意破坏</p>
-<p>
-乌克兰国家电力公司（Ukrenergo）证实，周六，乌克兰赫尔松州靠近克里米亚边界发生了爆炸，导致两座向克里米亚半岛输电的电塔被炸毁。该公司在其官方网站上刊出了被损毁电塔的照片，并声明现场有爆炸装置留下的痕迹。周五发生的爆炸已经损毁了两根高压输电杆，事发地也找到爆炸物留下的碎片。恢复电力的修复工作预计持续两天。</p>
-<p>
-克里米亚当局一位发言人称，目前局势"稳定"，已得到"控制"。现在克里米亚凭借燃气轮机和柴油机发电，至少已恢复了部分地区的供电能力，尤其是在一些大城市。另外，克里米亚黑海地区室外温度18摄氏度的情况下，即使停电也不会带来较大影响。用于供暖的燃料储备可持续几周。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18868552/18868106" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18868106_401,00.jpg" alt="Russland Ukraine Krim - Stromauswall" title="黑暗中的“光芒”"></a>
-<p>黑暗中的“光芒”</p>
-</div> <p>
-幕后主谋是谁？</p>
-<p>
-克里米亚政府领导人阿克斯约诺夫（Sergej Axionow）称，乌克兰要为此次破坏行动负责。他说，"我不认为，乌克兰会搜捕肇事者"，"因为可能这就是乌克兰自己的特工所为。我猜测，肇事者已获得了来自乌克兰当局的认可。而乌克兰内政部发言人纳塔利娅·斯塔蒂沃（Natalia Statiwko）则强调，乌克兰当局对此并不知情，调查仍在继续。</p>
-<p>
-两个多月来，克里米亚少数民族鞑靼人和乌克兰民族主义者封锁了进入克里米亚半岛的货物运输。他们也曾向亲西方的基辅领导人发出呼吁，要求切断对克里米亚的电力供应，以确保在俄罗斯被俘的乌克兰人获得释放，并取消对克里米亚鞑靼族政治家的入境禁令。</p>
 
 </p>
 <p>
