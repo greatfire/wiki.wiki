@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151124_taiwan_china_trade_negotiation" target="bbc-mirror">台湾称两岸货贸谈判＂取得重大进展＂</a>
+</h2>
+<p>两岸货品贸易协议在台北进行第十二轮谈判后仍未达最终共识，但台湾谈判代表说此次在货贸文本取得重大进展.</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_argentina_new_president" target="bbc-mirror">马克里称将纠正上届政府的“错误”</a>
 </h2>
 <p>阿根廷候任总统毛里西奥‧马克里（Mauricio Macri）说，他会导正上届政府的“错误”，例如控制货币的一些措施。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151123_coc_china_non-alignment_policy" target="bbc-mirror">大家谈中国：中国是否应该放弃不结盟政策？</a>
 </h2>
 <p>历史证明，军事同盟是导致战争和对抗的一个因素。而中国对地区安全的一个被忽略的贡献就是他一直在建立同美国对抗的军事同盟这点上保持了相当克制。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151123_bbc_eroded" target="bbc-mirror">BBC总裁：BBC的独立性“受到了侵蚀”</a>
-</h2>
-<p>BBC总裁声称，BBC的政治独立性正在逐渐遭到侵蚀。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
