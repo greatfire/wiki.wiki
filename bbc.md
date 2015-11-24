@@ -51,7 +51,7 @@
 </h2>
 <p>每日电讯报的专家点评说，面对中国在南中国海的主权声称，东盟国家软弱的多边谈判政策只能把水搅得更浑。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_background_daesh_funding_sources" target="bbc-mirror">深度特写：支撑“伊斯兰国”的立国财源</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>2007年到2012年，李昆学一直以市委常委身份兼任公安局长。中共十八大前夕，李昆学升任成都市委副书记，同时兼任政法委书记。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151123_brussels_alert" target="bbc-mirror">布鲁塞尔继续维持最高戒备状态</a>
 </h2>
