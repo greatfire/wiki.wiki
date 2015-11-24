@@ -111,13 +111,13 @@
 </h2>
 <p>只有进入议会，才能改变议会，才有可能改变政治生态。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_turkey_shot_down_russian_plane" target="bbc-mirror">土耳其“在叙利亚边境打下一架俄罗斯战机”</a>
 </h2>
 <p>俄罗斯国际文传电讯社援引俄国国防部说，一架苏-24战机在叙利亚北部坠毁，两名飞行员弹射逃生。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151124_taiwan_china_trade_negotiation" target="bbc-mirror">台湾称两岸货贸谈判＂取得重大进展＂</a>
 </h2>
