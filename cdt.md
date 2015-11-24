@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d25am4jn3jtwv.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1zg4pcthrwbwl.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,9 +21,29 @@
                 <td></td>
                 
         
-        <td><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2015/11/%E6%96%87%E5%B1%B1%E5%A8%83%EF%BC%9A%E6%A8%8A%E4%BA%AC%E8%BE%89%E5%A6%82%E4%BD%95%E5%9C%A8%E5%BE%AE%E5%8D%9A%E4%B8%80%E6%AD%A5%E6%AD%A5%E6%88%90%E4%B8%BA%E7%8E%8B%E5%8A%9F%E6%9D%83/" target="cdt-mirror">文山娃：樊京辉如何在微博“成为”王功权秘书、叙利亚带路党</a>
+</h2>
+<p><p><a href="http://chinadigitaltimes.net/chinese/files/2015/11/%E4%B8%8D%E4%BF%A1%E6%8A%AC%E5%A4%B4%E7%9C%8B%E8%8B%8D%E5%A4%A9%E9%A5%B6%E8%BF%87%E8%B0%81-e1448091388425.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/11/%E4%B8%8D%E4%BF%A1%E6%8A%AC%E5%A4%B4%E7%9C%8B%E8%8B%8D%E5%A4%A9%E9%A5%B6%E8%BF%87%E8%B0%81-e1448091388425.jpg" alt="不信抬头看苍天饶过谁" width="550" height="336"></a><br><em>（网络图片）</em></p>
+<blockquote><p><strong>相关阅读</strong>：</p>
+<ul><li><a href="http://chinadigitaltimes.net/chinese/2015/11/%E6%96%87%E6%B6%9B%EF%BD%9C%E5%91%A8%E5%B0%8F%E5%B9%B3%EF%BC%9A%E3%80%8E%E5%88%B0%E5%BA%95%E6%98%AF%E8%B0%81%E5%AE%B3%E6%AD%BB%E4%BA%86%E4%B8%AD%E5%9B%BD%E4%BA%BA%E8%B4%A8%E3%80%8F%E7%AC%AC%E4%BA%8C/">文涛｜周小平：『到底是谁害死了中国人质?』第二版</a></li>
+<li><a href="http://chinadigitaltimes.net/chinese/2015/11/%E5%91%A8%E5%B0%8F%E5%B9%B3%E7%A7%B0%E6%A8%8A%E4%BA%AC%E8%BE%89%E6%88%96%E6%9B%BE%E4%B8%BA%E7%8E%8B%E5%8A%9F%E6%9D%83%E3%80%81%E8%AE%B8%E5%BF%97%E6%B0%B8%E5%B7%A5%E4%BD%9C%EF%BC%8C%E6%81%B0/">周小平称樊京辉或曾为王功权、许志永工作，遇害时机“蹊跷” </a></li>
+</ul></blockquote>
+<p>来源：新浪微博<a href="http://weibo.com/1707905652">@文山娃</a></p>
+<blockquote><p><strong><a href="http://weibo.com/1707905652/D5dWb9heC">@文山娃</a></strong>：11月19日，蔡小心老師首發，爆出樊姓人質是王功權秘書、白岩松朋友和敘利亞自由軍顧問等信息；鮑迪克老師接力發帖；次日中午，周小平老師發表了『到底是谁害死了中国人质?』，增補了許志永等細節；同日中午，張清老師增補了王功權不交贖金等細節；此外，千鈞客老師積極跟帖，起到了穿針引錢的作用。</p></blockquote>
+<p><a href="http://chinadigitaltimes.net/chinese/files/2015/11/%E7%8E%8B%E5%8A%9F%E6%9D%831.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/11/%E7%8E%8B%E5%8A%9F%E6%9D%831.jpg" alt="王功权1" width="575" height=""></a><br><a href="http://chinadigitaltimes.net/chinese/files/2015/11/%E7%8E%8B%E5%8A%9F%E6%9D%832.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/11/%E7%8E%8B%E5%8A%9F%E6%9D%832.jpg" alt="王功权2" width="575" height=""></a><br><a href="http://chinadigitaltimes.net/chinese/files/2015/11/%E7%8E%8B%E5%8A%9F%E6%9D%833.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/11/%E7%8E%8B%E5%8A%9F%E6%9D%833.jpg" alt="王功权3" width="575" height=""></a><a href="http://chinadigitaltimes.net/chinese/files/2015/11/%E7%8E%8B%E5%8A%9F%E6%9D%834.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/11/%E7%8E%8B%E5%8A%9F%E6%9D%834.jpg" alt="王功权4" width="575" height=""></a><br><a href="http://chinadigitaltimes.net/chinese/files/2015/11/%E7%8E%8B%E5%8A%9F%E6%9D%838.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/11/%E7%8E%8B%E5%8A%9F%E6%9D%838.jpg" alt="王功权8" width="550" height=""></a></p>
+<p><a href="http://chinadigitaltimes.net/chinese/files/2015/11/%E7%8E%8B%E5%8A%9F%E6%9D%835.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/11/%E7%8E%8B%E5%8A%9F%E6%9D%835.jpg" alt="王功权5" width="435" height="8910"></a><br><a href="http://chinadigitaltimes.net/chinese/files/2015/11/%E7%8E%8B%E5%8A%9F%E6%9D%836.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/11/%E7%8E%8B%E5%8A%9F%E6%9D%836.jpg" alt="王功权6" width="400" height="710"></a><br><a href="http://chinadigitaltimes.net/chinese/files/2015/11/%E7%8E%8B%E5%8A%9F%E6%9D%837.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/11/%E7%8E%8B%E5%8A%9F%E6%9D%837.jpg" alt="王功权7" width="400" height="710"></a></p>
+<p><a href="http://chinadigitaltimes.net/chinese/files/2015/11/%E7%8E%8B%E5%8A%9F%E6%9D%839.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/11/%E7%8E%8B%E5%8A%9F%E6%9D%839.jpg" alt="王功权9" width="400" height=""></a></p>
+<hr><p><small>© Sandra Fu for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
+<a href="https://chinadigitaltimes.net/chinese/2015/11/%E6%96%87%E5%B1%B1%E5%A8%83%EF%BC%9A%E6%A8%8A%E4%BA%AC%E8%BE%89%E5%A6%82%E4%BD%95%E5%9C%A8%E5%BE%AE%E5%8D%9A%E4%B8%80%E6%AD%A5%E6%AD%A5%E6%88%90%E4%B8%BA%E7%8E%8B%E5%8A%9F%E6%9D%83/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%91%A8%E5%B8%A6%E9%B1%BC/?category=18271" rel="tag">周带鱼</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AE%98%E8%B0%A3/?category=18271" rel="tag">官谣</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%84%8F%E8%AF%86%E5%BD%A2%E6%80%81/?category=18271" rel="tag">意识形态</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%A8%8A%E4%BA%AC%E8%BE%89/?category=18271" rel="tag">樊京辉</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%AD%A3%E8%83%BD%E9%87%8F/?category=18271" rel="tag">正能量</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%AF%9B%E5%B7%A6/?category=18271" rel="tag">毛左</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BD%91%E5%AE%A3%E5%91%98/?category=18271" rel="tag">网宣员</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BD%91%E7%BB%9C%E4%B8%8A%E7%94%98%E5%B2%AD/?category=18271" rel="tag">网络上甘岭</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BD%91%E8%AF%84%E5%91%98/?category=18271" rel="tag">网评员</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%88%86%E8%AE%BA%E6%96%97%E4%BA%89/?category=18271" rel="tag">舆论斗争</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%AB%98%E7%BA%A7%E4%BA%94%E6%AF%9B/?category=18271" rel="tag">高级五毛</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/11/%E3%80%90%E6%B2%B3%E8%9F%B9%E6%A1%A3%E6%A1%88%E3%80%91%E5%A4%AE%E8%A7%86%E7%AF%A1%E6%94%B9%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%8C%E8%BF%98%E6%9C%89%E4%BB%80%E4%B9%88%E8%84%B8%E8%AE%A9%E6%97%A5/" target="cdt-mirror">【河蟹档案】央视篡改人民日报，还有什么脸让日本正视历史</a>
 </h2>
 <p><p><em><a href="https://freeweibo.com/"><img src="https://freeweibo.com/img/freeweibo.png?2" alt="自由微博" width="160"></a>以下被新浪审查删除的微博来自<a href="https://freeweibo.com/">自由微博网站</a>以及其他来源，数字时代编辑整理：</em></p>
@@ -38,7 +58,23 @@
 Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/ccav/?category=18271" rel="tag">ccav</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5/?category=18271" rel="tag">人民日报</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BD%93%E5%88%B6%E5%A4%96%E5%A4%A7%E4%BD%AC/?category=18271" rel="tag">体制外大佬</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%86%9B%E5%A7%94%E4%B8%BB%E5%B8%AD/?category=18271" rel="tag">军委主席</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E5%8D%8E%E6%97%A9%E6%8A%A5/?category=18271" rel="tag">南华早报</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8E%86%E5%8F%B2%E8%99%9A%E6%97%A0%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">历史虚无主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A4%AE%E8%A7%86/?category=18271" rel="tag">央视</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%94%BF%E6%B2%BB%E5%B1%80%E5%B8%B8%E5%A7%94/?category=18271" rel="tag">政治局常委</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9D%8E%E5%85%88%E5%BF%B5/?category=18271" rel="tag">李先念</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9D%A8%E6%98%8E%E7%8E%89/?category=18271" rel="tag">杨明玉</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9D%A8%E6%9E%97/?category=18271" rel="tag">杨林</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B1%9F%E6%B3%BD%E6%B0%91/?category=18271" rel="tag">江泽民</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B5%A6%E5%BF%97%E5%BC%BA/?category=18271" rel="tag">浦志强</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%85%BD%E5%8A%A8%E9%A2%A0%E8%A6%86/?category=18271" rel="tag">煽动颠覆</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%A9%BF%E5%86%85%E8%A3%A4%E5%8F%8D%E5%85%9A/?category=18271" rel="tag">穿内裤反党</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%AF%A1%E6%94%B9%E5%8E%86%E5%8F%B2/?category=18271" rel="tag">篡改历史</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BA%AA%E5%BD%95%E7%89%87/?category=18271" rel="tag">纪录片</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88/?category=18271" rel="tag">维权律师</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%83%A1%E8%80%80%E9%82%A6/?category=18271" rel="tag">胡耀邦</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%89%AF%E5%BF%83%E8%AE%B0%E8%80%85/?category=18271" rel="tag">良心记者</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%9B%A4%E4%B8%9D/?category=18271" rel="tag">蛤丝</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%B5%B5%E7%B4%AB%E9%98%B3/?category=18271" rel="tag">赵紫阳</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%82%93%E5%B0%8F%E5%B9%B3/?category=18271" rel="tag">邓小平</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%AB%98%E7%91%9C/?category=18271" rel="tag">高瑜</a><br>
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="https://chinadigitaltimes.net/chinese/2015/11/%E3%80%90%E6%B2%B3%E8%9F%B9%E6%A1%A3%E6%A1%88%E3%80%91%E5%A4%AE%E8%A7%86%E7%AF%A1%E6%94%B9%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%8C%E8%BF%98%E6%9C%89%E4%BB%80%E4%B9%88%E8%84%B8%E8%AE%A9%E6%97%A5/" target="cdt-mirror">【河蟹档案】CCAV篡改党史，封杀赵紫阳</a>
+</h2>
+<p><p><em><a href="https://freeweibo.com/"><img src="https://freeweibo.com/img/freeweibo.png?2" alt="自由微博" width="160"></a>以下被新浪审查删除的微博来自<a href="https://freeweibo.com/">自由微博网站</a>以及其他来源，数字时代编辑整理：</em></p>
+<p>*<a href="https://freeweibo.com/weibo/%40SCMP_%E5%8D%97%E8%8F%AF%E6%97%A9%E5%A0%B1">SCMP_南華早報</a>：央视[胡耀邦]纪录片中出现了一份《人民日报》，头版标题是“胡耀邦任总书记邓小平任军委主席”，但时任中央政治局常委的赵紫阳的头像，被李先念的头像取代。//*<a href="https://freeweibo.com/weibo/%40%E8%94%A1%E6%96%AF%E5%9B%BE">@蔡斯图</a>:这么搞太恶心了，还有什么脸让日本人正视历史。 //*<a href="https://freeweibo.com/weibo/%40%E7%9F%B3%E6%89%89%E5%AE%A22014">@石扉客2014</a>:马云老师需要加大收购步伐啊。<em>相关阅读｜《南华早报<em>｜</em><a href="http://www.nanzao.com/sc/national/15132589f7f7a07/yang-shi-hu-yao-bang-ji-lu-pian-ren-min-ri-bao-tou-ban-bao-dao-zao-cuan-gai">央视胡耀邦纪录片 <人民日报>头版报道遭篡改</a>》；《<a href="https://zh.wikipedia.org/wiki/%E8%B5%B5%E7%B4%AB%E9%98%B3">维基百科<em><em>｜赵紫阳</em></em></a>》</em><br><a href="http://chinadigitaltimes.net/chinese/files/2015/11/22.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/11/22.jpg" alt="22" width="546" height="751"></a><br><a href="http://chinadigitaltimes.net/chinese/files/2015/11/33.png"><img src="http://chinadigitaltimes.net/chinese/files/2015/11/33.png" alt="33" width="539" height="333"></a><br><a href="http://chinadigitaltimes.net/chinese/files/2015/11/4443.png"><img src="http://chinadigitaltimes.net/chinese/files/2015/11/4443.png" alt="444" width="538" height="308"></a><br><a href="https://freeweibo.com/weibo/3912318079364944" target="/weibo/391">2015年11月23日</a></p>
+<p>*<a href="https://freeweibo.com/weibo/%40%E6%9D%8E%E6%96%B9%E5%B9%B3%E5%BE%8B%E5%B8%88">李方平律师</a>：【穿内裤“反党”案今在深圳中院宣判】在深工伤受害者杨明玉煽动颠覆国家政权案羁押近两年半、开庭19个月后11月24日宣判。最可笑罪状是杨穿条内裤称“为了包着党的尊严，特来到深圳市委门口前抗议，如果共产党不要脸，我把底裤也脱下来”，照片被外媒刊登。杨此前还因辱骂公安被控妨害公务劳教一年。<em>相关阅读｜</em>《<em><a href="http://www.voachinese.com/content/yang-lin-shenzheng-rights-lawyer-charged-sedition/1727592.html">美国之音｜深圳维权人士杨林（原名杨明玉）被控“煽动颠覆国家政权罪”</a></em>》<br><a href="http://chinadigitaltimes.net/chinese/files/2015/11/44429.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/11/44429.jpg" alt="444" width="537" height="403"></a><br><a href="https://freeweibo.com/weibo/3912603354912303" target="/weibo/391">2015年11月24</a></p>
+<p>*<a href="https://freeweibo.com/weibo/%40%E8%B0%A2%E8%8B%8F%E6%98%8E014">谢苏明014</a>：被再次“依法”延长三个月审期，您已经被不明不白关押了18个月多，延长三月审期到期日是2016年2月18日，农历正月初十一春节期间，情人节后第四天。<em>相关阅读｜《<a href="http://chinadigitaltimes.net/chinese/2015/11/%E4%B8%9C%E7%BD%91-%E5%8D%97%E6%A1%A5%EF%BC%9A%E6%B5%A6%E5%BF%97%E5%BC%BA%E6%A1%88%EF%BC%8C%E6%AC%B2%E5%8A%A0%E4%B9%8B%E7%BD%AA%E5%A6%82%E4%BD%95%E6%94%B6%E5%9C%BA/">东网<em>｜</em>南桥：浦志强案，欲加之罪如何收场</a>》</em><br><a href="http://chinadigitaltimes.net/chinese/files/2015/11/44431.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/11/44431.jpg" alt="444" width="337" height="447"></a><br><a href="https://freeweibo.com/weibo/3912330616032976" target="/weibo/391">2015年11月23日</a></p>
+<p>*<a href="https://freeweibo.com/weibo/%40%E4%B8%98%E5%BE%AE%E5%8D%9A%E5%A3%AB">丘微博士</a>：三次延后，明天开庭复审。<em>相关阅读｜</em>《<em><a href="http://chinadigitaltimes.net/chinese/2015/11/%E8%87%AA%E7%94%B1%E4%BA%9A%E6%B4%B2%EF%BD%9C%E9%AB%98%E7%91%9C%E6%A1%88%E4%BA%8C%E5%AE%A1%E5%BC%80%E5%BA%AD%E5%89%8D%E8%A7%81%E5%BE%8B%E5%B8%88/">自由亚洲｜高瑜案二审开庭前见律师</a></em>》<br><a href="http://chinadigitaltimes.net/chinese/files/2015/11/44430.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/11/44430.jpg" alt="444" width="369" height="615"></a><br><a href="https://freeweibo.com/weibo/3912383044544581" target="/weibo/391">2015年11月23日</a></p>
+<p>*<a href="https://freeweibo.com/weibo/%40%E5%93%9F%E5%A4%A7%E8%B1%AA%E7%88%B7">哟大豪爷</a>：雪蛤。<em>相关阅读｜</em>《<em><a href="http://cn.nytimes.com/china/20151021/c21sino-jiang/">纽约时报｜“膜蛤文化”盛行中国网络，或为影射习近平</a></em>》<br><a href="http://chinadigitaltimes.net/chinese/files/2015/11/3331.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/11/3331.jpg" alt="333" width="385" height="513"></a><br><a href="https://freeweibo.com/weibo/3912123568413395" target="/weibo/391">2015年11月22日</a></p>
+<hr><p><small>© Tony Nima for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
+<a href="https://chinadigitaltimes.net/chinese/2015/11/%E3%80%90%E6%B2%B3%E8%9F%B9%E6%A1%A3%E6%A1%88%E3%80%91%E5%A4%AE%E8%A7%86%E7%AF%A1%E6%94%B9%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%8C%E8%BF%98%E6%9C%89%E4%BB%80%E4%B9%88%E8%84%B8%E8%AE%A9%E6%97%A5/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/ccav/?category=18271" rel="tag">ccav</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5/?category=18271" rel="tag">人民日报</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BD%93%E5%88%B6%E5%A4%96%E5%A4%A7%E4%BD%AC/?category=18271" rel="tag">体制外大佬</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%AD%E5%9B%9B/?category=18271" rel="tag">六四</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%86%9B%E5%A7%94%E4%B8%BB%E5%B8%AD/?category=18271" rel="tag">军委主席</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E5%8D%8E%E6%97%A9%E6%8A%A5/?category=18271" rel="tag">南华早报</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8E%86%E5%8F%B2%E8%99%9A%E6%97%A0%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">历史虚无主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A4%AE%E8%A7%86/?category=18271" rel="tag">央视</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%94%BF%E6%B2%BB%E5%B1%80%E5%B8%B8%E5%A7%94/?category=18271" rel="tag">政治局常委</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9D%8E%E5%85%88%E5%BF%B5/?category=18271" rel="tag">李先念</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9D%A8%E6%98%8E%E7%8E%89/?category=18271" rel="tag">杨明玉</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9D%A8%E6%9E%97/?category=18271" rel="tag">杨林</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B1%9F%E6%B3%BD%E6%B0%91/?category=18271" rel="tag">江泽民</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B5%A6%E5%BF%97%E5%BC%BA/?category=18271" rel="tag">浦志强</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%85%BD%E5%8A%A8%E9%A2%A0%E8%A6%86/?category=18271" rel="tag">煽动颠覆</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%A9%BF%E5%86%85%E8%A3%A4%E5%8F%8D%E5%85%9A/?category=18271" rel="tag">穿内裤反党</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%AF%A1%E6%94%B9%E5%8E%86%E5%8F%B2/?category=18271" rel="tag">篡改历史</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BA%AA%E5%BD%95%E7%89%87/?category=18271" rel="tag">纪录片</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88/?category=18271" rel="tag">维权律师</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%83%A1%E8%80%80%E9%82%A6/?category=18271" rel="tag">胡耀邦</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%89%AF%E5%BF%83%E8%AE%B0%E8%80%85/?category=18271" rel="tag">良心记者</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%9B%A4%E4%B8%9D/?category=18271" rel="tag">蛤丝</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%B5%B5%E7%B4%AB%E9%98%B3/?category=18271" rel="tag">赵紫阳</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%82%93%E5%B0%8F%E5%B9%B3/?category=18271" rel="tag">邓小平</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%AB%98%E7%91%9C/?category=18271" rel="tag">高瑜</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/11/%E5%8D%9A%E8%B0%88%E7%BD%91%EF%BD%9C%E4%B8%AD%E5%A4%AE%E6%94%BF%E6%B2%BB%E5%B1%80%E4%BC%9A%E8%AE%AE%E8%A6%81%E5%85%9A%E5%91%98%E5%AF%B9%E5%85%9A%E7%BB%9D%E5%AF%B9%E5%BF%A0%E8%AF%9A/" target="cdt-mirror">博谈网｜中央政治局会议要党员对党绝对忠诚</a>
 </h2>
@@ -905,149 +941,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8F%8D%E8%85%90
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2015/11/%E6%80%9D%E4%B9%90%E4%B9%A6-%E5%AF%87%E5%BB%B6%E4%B8%81%EF%BC%9A%E6%97%A0%E5%8F%AF%E6%95%91%E8%8D%AF%E7%9A%84%E6%B8%A9%E5%92%8C%E5%BB%BA%E8%AE%BE%E8%80%85/" target="cdt-mirror">思乐书 | 寇延丁：“无可救药”的温和建设者</a>
-</h2>
-<p><p>文｜赵思乐 编辑版刊于端传媒 https://theinitium.com/article/20151121-mainland-charity-writer/ 此为作者增补版，与端传媒版本略有不同</p>
-<p>转载请注明作者、来源和链接</p>
-<p><a href="http://chinadigitaltimes.net/chinese/files/2015/11/82046dd738e64b2fa54ea754081b4d07sml.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/11/82046dd738e64b2fa54ea754081b4d07sml.jpg" alt="82046dd738e64b2fa54ea754081b4d07sml" width="550" height="367"></a></p>
-<p>11月20日凌晨5点多，天还没亮，作家寇延丁就出门了，深秋的山东泰山不到10摄氏度，浓雾中能见度不过几米，但天气并没有减损她的兴奋，即使后来下起冷飕飕的小雨来也没有，她在山间公路一路小跑，这是她期待已久的日子。</p>
-<p>这一天，50岁的寇延丁用14小时跑了72公里，89641步。</p>
-<p>同一个时间，在香港麦理浩径，她久违的队友们正在参加一年一度的乐施会毅行。这条风景壮阔、支援系统成熟的毅行线路上，有她熟悉的山海之间的热闹。因为“政治原因”两度缺席香港毅行的遗憾——去年11月毅行时，她正被关押在秘密地点夜以继日地审讯，今年她仍被定义为“犯罪嫌疑人”不得出境；寇延丁今年决定在千里之外的泰山“同步毅行”，1个人，100公里。</p>
-<p>与此同时，寇延丁的朋友有的从香港远道而来为她做途中支援，有的远程帮她在Facebook上进行图文直播，有的持续把她的动态转发到各微信群和朋友圈，还有的晒出自己的运动记录表示与她异地同走。</p>
-<p>前往支援的艺术家田螺（化名）甚至在寇延丁路经的水塘里为她表演了一个行为艺术：艺术家颈绕白气球在水塘中默立直到所有气球飘走。“我本来没有想停下来看那么久，肌肉和体力都到了极限，停下来对我的身体很不好。”寇延丁说，“但这个行为艺术冻僵了我，我觉得水里那个人就是我，一个很绝望、很无奈的人，想用几个气球弄在脖子上，把自己给飘起来，在冬天的冻水里。”田螺说，她在过程中想的就是寇延丁的口号“走到哪里算哪里”，“你可以把它理解得很积极，也可以把它理解得很绝望。”</p>
-<p>11月21日，寇延丁走完最后的28公里。“还是有点累，脚丫子都变形了。”她对朋友们说。</p>
-<p><strong>128天地狱之旅</strong></p>
-<p>在中国的公益NGO界，很多人叫寇延丁“扣子姐姐”。她说话不多，做事不少，常年关注残障人士的救助和中国公民社会的成长。2008年四川地震后，她在青川设立的关注因地震致残人士的NGO，是7年来极少数持续坚持下来的民间公益组织。她同时也以研究和记录公民社会为主题写作，她写的《一切从改变自己开始》和《可操作的民主》等被视为了解大陆公益生态的入门书。</p>
-<p>从2012年开始，寇延丁将目光从大陆转向香港与台湾，希望通过写作梳理台港公民社会发展的历史、经验，并促进中港台公民社会建设者的交流。她对“中国往何处去”这类命题不感兴趣，但执着于培育中国的“公民社会精神”。</p>
-<p>转向台港经验，原本是问题意识的自然发展，却没想到撞上了突变的政治时局。</p>
-<p>2014年9月下旬，台湾“太阳花学运”余波方定、香港“占领中环”蓄势待发，寇延丁恰巧在这时在台湾协助组织了一次两岸三地行动者的培训。培训以“非暴力不合作”理念为核心，寇延丁则将之理解为“寻求共识的技术”。</p>
-<p>这在台港早已是街知巷闻的理念，甚至常被更激进的行动者认为太过温和，但对北京当局来说，敏感的时间、敏感的内容，共同触发了空前敏感的神经。</p>
-<p>2014年10月10日中午，寇延丁结束培训从台湾经香港回到北京，当晚10点半，她搭上K617次火车前往山西省五台山拉练备战毅行。11点多，火车即将驶出北京，卧铺上的寇延丁被火车乘警推醒，刺眼的手电筒光打在脸上。</p>
-<p>来人问她：“寇延丁是你吗？”她答是。来人说：“别睡了，穿上衣服起来，跟我们走。”</p>
-<p>“就这么简单，承认寇延丁是我，就被抓了。”寇延丁回忆道，她被两个高壮乘警一前一后夹在中间，在窄窄的卧铺车厢里走得跌跌撞撞。</p>
-<p>火车停靠在一个叫“白涧”的小站，它本不该在此逗留。北方初秋的深夜，寒意已重，月台上，寇延丁站在两个警察中间被拍照，她被命令抬起头、睁开眼睛、头向左偏、头向右偏……她记得单反相机的闪光灯一张又一张，有领导模样的人指示多拍几张“确保发出的照片清晰”。</p>
-<p>K617次在“白涧”停了很久。安静的月台上没有“临时停车”的广播，车厢里是黑的，站台也没有灯火通明，除了当事人，或许不会有人因此惊醒，或许没有人会知道列车曾在此停靠。被警察拥进车站派出所时，寇延丁回头看一眼月台上的列车，“这趟车通向天堂，而我，去往地狱。”她回忆时说。</p>
-<p>与她同往五台山的朋友也被带下车押回北京，不顾威胁将消息传出，外界因此得知寇延丁被抓，但这之后这名交游广阔的公益人就消失了。整整128天，杳无音信，家人朋友无一收到警方的通知。</p>
-<p>那128天，“比死恐怖一万倍。”寇延丁说。</p>
-<p>她至今无法向任何人完整述说那段经历，“我不知道一旦开始（述说），我自己会变成什么样。”</p>
-<p>那个她至今不知道在哪的囚室的模样，寇延丁记忆犹新：宾馆标间式的房间经过全面改造，房间里到处是摄像头，内墙从地板起高至两米左右全部裹着厚约寸许的宝丽龙泡沫板。床头、床体、椅子、审讯专用的写字台也被严密包上，显然是为了防止囚徒撞墙自杀，但也不可能有机会撞上去，她身体一米之内永远都两个年轻的守卫，每两小时轮班一次，24小时无休。</p>
-<p>“原来我遇过的难、遇过的很多东西，和那个绝顶的大恐惧一比全不是事儿。”寇延丁说，“现在想想我都挺佩服自己没疯，在那个极端恐惧都临界点上，你就知道疯与不疯是可以选择的，在面对和不面对之间，你本可以选择更容易的那一个。”</p>
-<p>审讯的内容从她的家庭和童年开始，一直问到公益行动、机构工作、写作出版，以及寇延丁所有的交往合作关系，反反复复、事无巨细，被问到的机构和人包括但不限于：立人图书馆、传知行研究所、香港乐施会、民进党元老简锡堦，还有梁晓燕、徐晓、冉云飞、刘苏里、滕彪等诸多中国民间的知名人物。</p>
-<p>“当时不知道自己会牵连到多少人，会牵连到什么程度。”寇延丁说，“NGO雪崩都有可能。”但她现在也认为当时在信息闭塞情况下自己可能对严重程度有所放大。</p>
-<p>在寇延丁前后被抓的与那次台湾培训相关者有近10人，其中不乏大陆公益、文化领域的知名人士，部分培训参与者所在的“传知行社会经济研究所”也被牵涉其中，负者人被关押、办公室被查抄。有曾看过相关被抓者的审讯案卷的匿名人士分析，当局在搜寻中国大陆发生类似“占中”的事件的可能。</p>
-<p>2014年12月24日，寇延丁被调换了监房，审讯关押的严酷程度稍减。她并不知道的是，此时“占中”刚被全面清场，前述的近10名被捕者也陆续获释。但直到今年春节前夕的2月14日，寇延丁才突然被送回老家泰安“取保候审”，除了在今年9月获释的“传知行”的创始人郭玉闪和行政主管何正军，她是最后被释放的。</p>
-<p><strong>128天迂回抗争</strong></p>
-<p>然而获释并不意味着自由。寇延丁与所有因政治原因被抓了又放的人一样，“取保候审”的她在官方定义中仍是一名“犯罪嫌疑人”，需要“随传随到”。许多获释者都透露自己曾遭警方警告：若不听话，随时可能再被抓。</p>
-<p>寇延丁从一个被宝丽龙泡沫包裹的小牢笼被换进了一个更大的、边界模糊的牢笼。如果有朋友来访，她当天就会接到国保（注：负责保卫国内安全的警察）的电话，要找她“聊聊”；如果她和家人在房间里谈了什么话题，过几天国保就会来找她就同一个话题“谈心”；她想要去其他城市，国保要求她提交申请，列明什么原因、要去哪里、要见谁，结果却是不予批准。</p>
-<p>刚开始时，寇延丁以对外宣称“闭关”的方式表现对警方的配合姿态，但在警方正式拒绝她去五台山拉练及到香港毅行的要求后，寇延丁决定要用自己的方式打破封锁——行走。</p>
-<p>今年10月10日，从K617上被带走的一周年，寇延丁宣布开始一场“128天耐力行走”：每天或走或跑或轮滑，在家旁边的泰山进行不低于10公里的山地运动，持续128天，从被抓纪念日走到取保候审期满的2月14日获释纪念日，并且每天在朋友圈里做图文播报。</p>
-<p>寇延丁自己对这个“运动”的定位十分明确：“我就是要争取自由，用我一如既往的温和建设者的方式。”这在她自己看来再巧妙不过，既满足她此刻对安全对需求、符合她对警方呈现的姿态，又与她一向的自我认同相一致。</p>
-<p>与“温和”的定位相适应，寇延丁不仅不直接违反警察的禁令，而且不对外控诉警方的种种威胁和控制，不直接表达对自由的诉求，甚至不会正面阐释她的独走与争取自由之间的联系——她绝不想给警察一点点把柄，即使她的朋友有时会觉得她过于谨慎。</p>
-<p>但寇延丁在行动中埋下“自由”的暗语。比如，她在第一天行走了50公里，第二天她在朋友圈中表明，后25公里是为去年几乎同时被捕的郭玉闪走的，她计划在朋友们的被抓和被释放日都走更远路程；她在行走时穿上去年“毅行者”的队服，提醒人们自己的因故缺席；寇延丁的朋友们邀请她到自己到城市行走，她就趁机说出遭警察禁止出行的境况……但除了寇延丁自己，或许没有多少人会注意到这些精心安排的小包袱。</p>
-<p>寇延丁对这个计划有着堂吉诃德式的执着和兴奋：“我不怕玩成悲剧，但我不想让小伙伴都看怕了，我要尽量玩成喜剧，要让小伙伴们一起happy。”她希望更多人会通过打赏、转发、异地同行，以及秀运动量时加配相关图像等方式参与到她的“行为艺术”中。</p>
-<p>寇延丁的朋友们为了助她实现愿望，斟酌选定“女阿甘”的标签，用阿甘跑步的图片制作了活动海报，还制定了一整套配合传播策略，她的知识分子好友发表介绍文章，合作的公益媒体同步刊载她的著作，为她重回公众视野造势。</p>
-<p>作为128天“耐力行走”的一部分，11月20、21日的“同步毅行”寄托着寇延丁特别高的期许。她希望能在社交媒体上引起“疯狂转发”和“大众围观”。然而事与愿违，这依然只是一个小圈子事件，甚至小圈子内部都不甚积极。近几年公益机构被普遍打压带来的寒蝉效应一点没有要被打破的迹象。</p>
-<p>在寇延丁的律师朋友燕薪看来，“耐力行走”呈现的目标和诉求模糊，方式本身的抗争性也不明确，难以作为一场“运动”吸引人们的参与，“大多数参与的人都是出于对她个人的敬佩和支持吧。”燕薪说。寇延丁多年的合作伙伴、参与推广“耐力行走”的高天则认为，活动响应有限一方面是因为人们确实不见得能理解其迂回的内涵，另一方面即使有些人能明白其内涵，也像“装睡的人”一样只想作壁上观。</p>
-<p>然而，公众参与程度不如预期并不十分影响寇延丁的情绪，这场行走，除了公共目的之外，对她个人而言，还在于拯救自己。就在“128天耐力行走”开始前不久，寇延丁还在长时间单独关押和高压审讯带来的、前所未有的身体崩溃中挣扎。</p>
-<p>寇延丁刚被释放时，创作欲望不可收拾，一口气写出了她计划中的三个系列著述的总序言和分系列序言，本打算用几十天再写完一本新书，但不待她开写，身体就开始了崩溃。“就好像拿针把一个气球戳破了一样。”寇延丁说，当时的她连日卧床不起，走路是飘的，要用劲才能把自己稳住，一个感冒要四五十天才能好。</p>
-<p>“咳嗽的时候，两肋刺痛，痛到什么程度呢，每当要咳嗽的时候，我就这样：”寇延丁示范着，她走向一面墙，双手撑着墙，弓起腰，低下头，“把人完全放松下来，然后开始咳。”她说，“我从来没有碎得那么彻底，发现自己是垮了的时候，我的焦虑是向内的。”寇延丁坦言，那段时间，她在修整自家院落时，曾有过强烈的用电锯挥向自己手臂的冲动。</p>
-<p>寇延丁强撑着接待过一两拨来看她的朋友，但当知道自己视作“闺蜜”的好友高天要来的时候，她一遍遍地对自己说：无论高天跟谁一起来，我一定要告诉他，我很糟糕。</p>
-<p>“她担心自己丧失了写作的能力，对自己产生了怀疑。”高天听到寇延丁的倾诉后觉得他人能帮她的很少，“我只能尽量地听她说，但她能说出来的还是很有限，她自己还是积压着很多。”</p>
-<p>寇延丁的状态真正好起来，是在下定决心要进行“耐力行走”之后。虽然她知道自己还远远没有“走出来”，从被抓到现在她也没法睡出一个囫囵觉，但行动的计划让她的精神进入兴奋状态，她也有意以此测试自己的身体还中不中用。当她成功走下第一天的50公里，一周后又跑下了人生中第一个半程马拉松，寇延丁雀跃着对朋友说：“我现在高兴得就像一个偷到瓜的孩子，然后看瓜的老头还没撵着我！”</p>
-<p><a href="http://chinadigitaltimes.net/chinese/files/2015/11/9b2ed99e6a2744acb732aae13ac19b7bsml.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/11/9b2ed99e6a2744acb732aae13ac19b7bsml.jpg" alt="9b2ed99e6a2744acb732aae13ac19b7bsml" width="550" height="367"></a></p>
-<p><strong>20年温和建设</strong></p>
-<p>“颠覆国家政权”，是写在11月初寇延丁签下的“指定地点监视居住”通知书上的罪名，她坦言从未想到过自己能配上这么“高端大气上档次”的罪名，也笑说有许多好朋友本该比她先“进去”。</p>
-<p>寇延丁回忆，就连警察在审讯时都问她：“你一个只有高中文化程度的小城下岗女工，是怎么跟这些著名人物、跟这些大事件连在一起的？”</p>
-<p>1965年出生的寇延丁高中毕业后曾到“总参三部”（注：即中国人民解放军总参谋部技术侦察部，与国家安全部、中国人民解放军总参谋部情报部等，共同构成中国的情报网络）服役，1985年退役后回到泰安，辗转在多个体制内基层企事业单位工作过。当时的她对体制的规训照单全收：“我不仅仅是信那一套东西，我就是那一套东西。”</p>
-<p>尽管90年代初已在单位里见过不少国企改革中假公济私的乱象，寇延丁说自己反应迟钝，当时“脑子是懵的”。那个她所相信的世界第一次给她真正的打击是在1996年，她发现自己所在的纸箱厂的厂长伪造发票多领报销，她带着“别人没发现让我发现了”的自豪向上级单位举报，不料厂长没有告倒，自己反被下岗了。祸不单行，寇延丁苦心经营的婚姻也在这时破裂。</p>
-<p>一个小城里的下岗离婚女人，还带着一个孩子，生活的艰难不足为外人道。寇延丁不否认自己经历过许多创伤，“但很多东西都被我自己覆盖掉了。”她说。</p>
-<p>警察抓捕寇延丁后到她家里抄家，抄走了两百多本日记本，“我写日记不是为了记住，恰恰是为了忘记。”记录，然后忘记、覆盖，这是她处理伤痛的方法，沿用至今。</p>
-<p>幸运的，寇延丁头脑聪慧，学一样成一样，她做过时装设计师、活动策划、电视台编导，加上给各地的报刊杂志投稿写散文或纪实文章，竟能比往日的单位同事还挣多些。</p>
-<p>与此同时，由于身边有残障的朋友和亲人，寇延丁越来越多地关注残障人群的保障和服务工作，2001年当她第一次了解到NGO的概念，她感到好奇而兴奋，想弄明白NGO是怎么回事、要怎么做。寇延丁选择用“写一本关于NGO的书”的方式去了解NGO，这就是后来的《一切从改变自己开始》。2004年，寇延丁创立“北京手牵手文化交流中心”，是大陆首个残障美术家推广机构，正式开始了她的“公益人”生涯。</p>
-<p>从2004年到至今，寇延丁在她五花八门的公益实践中逐渐形成了自己的核心关注——公民自组织，即公民社群的自我民主治理。</p>
-<p>寇延丁曾在挫折中怀疑过，在中国，即使是进步人士是否真的会用民主的方式生活工作，也在度过困难后，相信“民主的问题都能用更多的民主解决”。她认识到，民主需要公民有意识地学习和练习，而这需要从现在就开始。她观察、研究乡村民主议事的方法，写出《可操作的民主》，又在服务因地震受伤孩子的志愿者组织中进行自治实验，后来通过行走与毅行，希望带动社群参与，抵制体制的阴影，“公民自治”的思路在寇延丁的事业里一脉相承。</p>
-<p>这种从自我和自治出发的运动方式意义为何，不同的人有不同的看法。以她新近投入的“耐力行走”为例，人权律师燕薪肯定其对寇延丁个人克服焦虑、重建自信和宣示意志力的作用，但认为这无法称为一个运动，“不必做过多的自我解读”。</p>
-<p>公益人高天则认为，这个行动最低限度可以带动一些人用积极的方式生活，进一步是认同和参与公益，能更深层地理解其社运意义的人会支持寇延丁的无罪、自由诉求，进而对个人权利追求有“照镜”式的启发。</p>
-<p>民间工作在中国大陆的政治环境下向来阻力重重，与许多公益人一样，寇延丁在多年实践中形成了一套自己的博弈方法。当NGO工作遇上警方的严重骚扰，她会主动前往沟通，软硬兼施，一方面介绍自己的工作，表明没有“危险”意图，同时也会对警察撂狠话：“你只要让我把这件事做得下去，我怎么着都可以委屈求全，你要是让我做不下去，非得让我碎个瓶子踢个响的话，我让它全世界都是玻璃碴子！”</p>
-<p>寇延丁认为，类似的妥协和沟通并不代表服从权威，仅仅是为了办成事情的必要付出，如同现在她也会向监管警察申请出行，并在申请书上“卖萌”地称呼“警察叔叔”。她承认自己会在“恶法亦法”的框架下行事，但坚持这依然是“不服从”的，她说：“我是根本地无视他们。”</p>
-<p>长期关注大陆民间运动的评论者野渡则认为，以温和建设的姿态寻求与体制的良性互动，在过去或许有成效，但随着2011年后政权开放性急剧下降，全面控制社会的“国安模式”确立，这种思路很难再像08奥运前后那样得到体制的接纳或民间的广泛认同，“这几年民间呈现‘社会运动下沉化’，运动主体越来越趋向底层，他们更多采用政治化、对抗化、直接行动的方式。”至于与体制沟通达成妥协，野渡认为这是现实中难以避免的策略，但将之称为“不服从”则是矛盾的，甚至难免有“自我欺骗”之嫌。</p>
-<p>近年来当局确对“温和建设”也不吝打击，寇延丁自身的经历即是实例，但她笑称自己是一个“无可救药的温和建设者”，相信在原子化的个体和权力打压之间总有社会的发育空间，也因应形势调整自己的做法，“实在不行我就关起门来朝天过。”寇延丁说。</p>
-<p>如今她已开始实践一种半自给自足的生活，自己打井、发电、种瓜果蔬菜、泡制酵素，她计划明年实现基本的自给自足，并向其他人推广这种生活样态，寇延丁将之视为一种消解权力的方式。“同步毅行”之后她更剃光头发，明此孤绝之志。</p>
-<p>“这并没有超出中国传统文人‘达则兼济天下，穷则独善其身’的思路。”野渡评价说，“这从个人选择来说无可厚非，但从抗争政治角度是很难达到消解权力的作用的，个体的独立姿态是无法对极权政体的社会控制造成打击的。”</p>
-<p>高天这样理解寇延丁的行为和心态：“想象一个镜头，扣子姐姐（寇延丁的昵称）走过来说：‘我们一起走吧’，有人会回答：‘你自己玩去吧。’有人会说：‘好啊’，那么你可以试试跟她一起走一段，如果你可以跟得上的话还可以跟她聊聊天，也有人会走到她前面去，无论是哪一种，扣子都会坦然接受。”</p>
-<p>涉入过许多方式和路线争议的律师滕彪，则做了一个相当滴水不漏的评价：“一个社会的运动会有各种各样的人的参与，大多数人按自己的理解和愿意承担多少风险去选择做什么事情，相关的阐释和争论很有意思，也会一直持续下去。”</p>
-<p> </p>
-<hr><p><small>© 审查你妹 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
-<a href="https://chinadigitaltimes.net/chinese/2015/11/%E6%80%9D%E4%B9%90%E4%B9%A6-%E5%AF%87%E5%BB%B6%E4%B8%81%EF%BC%9A%E6%97%A0%E5%8F%AF%E6%95%91%E8%8D%AF%E7%9A%84%E6%B8%A9%E5%92%8C%E5%BB%BA%E8%AE%BE%E8%80%85/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/ngo/?category=18271" rel="tag">NGO</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AF%87%E5%BB%B6%E4%B8%81/?category=18271" rel="tag">寇延丁</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AF%87%E5%BB%B6%E4%B8%81128%E5%A4%A9%E8%80%90%E5%8A%9B%E8%A1%8C%E8%B5%B0/?category=18271" rel="tag">寇延丁128天耐力行走</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B0%91%E9%97%B4%E7%BB%84%E7%BB%87/?category=18271" rel="tag">民间组织</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%B5%B5%E6%80%9D%E4%B9%90/?category=18271" rel="tag">赵思乐</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%83%AD%E7%8E%89%E9%97%AA/?category=18271" rel="tag">郭玉闪</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%A2%A0%E8%A6%86%E5%9B%BD%E5%AE%B6%E6%94%BF%E6%9D%83%E7%BD%AA/?category=18271" rel="tag">颠覆国家政权罪</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2015/11/%E7%AB%AF%E4%BC%A0%E5%AA%92-%E7%8B%AC%E5%AE%B6%E8%A7%A3%E8%AF%BB%EF%BC%9A%E8%83%A1%E8%80%80%E9%82%A6%E8%AF%9E%E8%BE%B0%E7%99%BE%E5%B9%B4%E7%BA%AA%E5%BF%B5%E6%B4%BB%E5%8A%A8%E8%83%8C%E5%90%8E/" target="cdt-mirror">端传媒 | 独家解读：胡耀邦诞辰百年纪念活动背后的博弈</a>
-</h2>
-<p><p>表面上官方的高规格纪念，并不代表对胡耀邦的纪念毫无限制。恰恰相反，对于胡耀邦的纪念，多处都体现着严格“管制”的痕迹。</p>
-<p><a href="http://chinadigitaltimes.net/chinese/files/2015/11/Screen-Shot-2015-11-21-at-%E4%B8%8A%E5%8D%889.56.30.png"><img src="http://chinadigitaltimes.net/chinese/files/2015/11/Screen-Shot-2015-11-21-at-%E4%B8%8A%E5%8D%889.56.30.png" alt="Screen Shot 2015-11-21 at 上午9.56.30" width="618" height="410"></a><br>
-中国旅客参加胡耀邦铜像揭幕仪式。摄：JIA CE / IMAGINECHINA/ AFP</p>
-<p>在胡耀邦诞辰百年之际，从已知的消息来看，官方会举行高调的纪念活动，除了今天将在人民大会堂召开高规格的纪念座谈会以外，出版发行的《胡耀邦文选》，也值得玩味和解读。</p>
-<p>表面上官方的高规格纪念，并不代表对胡耀邦的纪念毫无限制。恰恰相反，对于胡耀邦的纪念，多处都体现着严格“管制”的痕迹。</p>
-<p> </p>
-<p><strong>《胡耀邦文选》出版，名义上的最高规格</strong></p>
-<blockquote><p>《胡选》编辑出版过程，由有关党和国家领导人直接统筹。</p></blockquote>
-<p>以昨天正式发布消息的《胡耀邦文选》来看——赶在20日之前，发布出版发行消息的《胡选》，名义上虽然是最高规格，但据笔者了解，从文选的多处细节来看，《胡选》编辑出版背后，存在着不少的博弈。</p>
-<p>中共建政以来，关于中共领导人出书形成了一套严密的规定。领导人出书的最高规格，是以名字＋“选集”（“文选”、“文集”）命名，以中央文献编辑委员会名义编辑、人民出版社出版。除毛泽东、周恩来、刘少奇、朱德、邓小平、陈云等老一辈领导人，新世纪以来只有前中共中央总书记江泽民出版过《江泽民文选》。</p>
-<p>从规格上看，此次《胡选》也由中央文献编辑委员会名义编辑、人民出版社出版，名义上看是给予了最高规格的安排。另外，笔者了解到，《胡选》编辑出版过程中，由有关党和国家领导人直接统筹，也体现着《胡选》出版“兹事体大”。</p>
-<p>不过，对于《胡选》的一些细节安排，仍然值得注意。</p>
-<p>从《胡选》内容看，该书《出版说明》中称“收入胡耀邦同志1952年5月至1986年10月这段时间内的重要著作77篇，包括文章、讲话、报告、谈话、批示、书信、题词等，相当一部分是第一次公开发行。”从这个角度来看，本书的含金量无疑是很高的。</p>
-<p>然而，从本书的具体篇目，仍存在一些遗憾。</p>
-<p> </p>
-<p><strong>文选收录背后，是胡家代表与有关学者的强烈争取</strong></p>
-<blockquote><p>胡家代表甚至发火，认为收录篇目不够且不具有代表性。有关学者还提交了书面建议，强烈要求收录代表性的篇目。</p></blockquote>
-<p>《胡耀邦文选》的第一个遗憾，就是是篇目较少，仅有一卷77篇。</p>
-<p>按照一般流程，领导人著作的前期整理工作，会专门组织文稿小组完成，文稿小组成员不仅仅包括领导人的现任秘书，还会从不同单位借调领导人的前任秘书和身边工作人员以及相关研究学者。</p>
-<p>前期整理工作完成后，形成初步书稿，然后在小范围内向领导人家属、部分身边工作人员、学者征求意见。笔者了解到，此次《胡选》初稿收录的篇目，只有70篇。</p>
-<p>在今年8月份征求意见的过程中，胡耀邦生前身边工作人员提出了意见，而胡家代表甚至发火，认为收录篇目不够且不具有代表性。征求意见的过程中，有关学者还提交了书面建议，强烈要求收录其他代表性的篇目。</p>
-<p>根据笔者了解，最后面世的77篇中，《对当前如何治理国家的建议》、《要坚持实践是检验真理的唯一标准》、《四化建设和改革问题》等篇目，都是后期再征求意见时加上的。</p>
-<p>可以说，这些后收录的篇目，都十分具有代表性。比如以《对当前如何治理国家的建议》为例：1976年10月，粉碎“四人帮”以后，叶剑英即派他的儿子叶选宁去看望胡耀邦，并征求胡对治理国家的建议。胡耀邦给叶帅提了三条建议“停止批邓，人心大顺；冤案一理，人心大喜；生产狠狠抓，人心乐开花”。</p>
-<p>事后胡耀邦回忆，为了便于记忆和传播，这三句押韵的顺口溜他前后想了一天。这三条建议，后来也被称作“隆中三策”。</p>
-<p>提交建议的学者认为，胡耀邦提出的这三条建议，切中了当时国家的时弊。从文革后一段时期的工作来看，也主要是围绕这三方面展开，体现了胡耀邦看问题的精准以及前瞻性，此篇目如不收录，《胡选》的含金量会大大降低。</p>
-<p> </p>
-<p><strong>政治体制改革论述仅收录一篇</strong></p>
-<blockquote><p>胡耀邦对全面改革有过许多精辟的论述，其中也涉及到很多政治改革的部分。对于政改篇目的选择，也反映着当局对纪念胡耀邦的尺度。</p></blockquote>
-<p>从最后出版的77篇目来看，对于一些题材的选择仍然不具有代表性。作为改革派的代表人物，胡耀邦在上世纪80年代对全面改革有过许多精辟的论述，其中也涉及到很多政治改革的部分。</p>
-<p>不过《胡选》中，专门阐述政改的仅有《政治体制改革是社会主义制度的自我完善》一篇简短的文章，这肯定是不够的。对于政改篇目的选择，也反映着当局对纪念胡耀邦的尺度。</p>
-<p>另外，《胡选》收录的是胡耀邦1952年5月至1986年10月间的著作，收录文章的截止时间点也耐人寻味。大家知道，胡耀邦是在1987年1月因为“反对资产阶级自由化不力”而被迫辞去中共中央总书记职务。换而言之，《胡选》并未收录胡耀邦不再担任中共中央总书记后的有关著作。</p>
-<p>事实上，胡耀邦在1987年辞去总书记职务后，他仍然在当年当选中央政治局委员，其后也仍然有大量公开活动讲话或各类书信手迹等，不过很遗憾，这些都并未收录进《胡选》。</p>
-<p> </p>
-<p><strong>国内市场化媒体不能自行报道</strong></p>
-<blockquote><p>媒体对于政治上拿不准，在习近平今天讲话发表之前，不知道官方对于胡耀邦纪念讲话的重点，宣传部则要求相关报道只能转发官方媒体通稿，不允许市场化媒体自行操作。</p></blockquote>
-<p>《胡选》编辑出版博弈之外，关于胡耀邦百年诞辰纪念活动的宣传报道背后也透露出各种博弈的痕迹。</p>
-<p>今天（11月20日）正值胡耀邦诞辰百周年纪念，中共中央将在人民大会堂举办高规格纪念座谈会，最高领导人讲发表对胡耀邦的纪念谈话。不过吊诡的是，从今天内地各家媒体的报道来看，多数都只转发了昨天新华社发布的关于《胡选》的简短消息，少数市场化媒体刊载了《胡选》中的部分选段，具有代表性的北京、广东、上海等地影响力较大的市场化媒体，基本没有纪念胡耀邦文章的“自选动作”。</p>
-<p>按照常理而言，遇到胡耀邦诞辰百年类似的重大选题，应该是“兵家必争之地”，各大媒体都力图藉此报道彰显自身的影响力。笔者认为，出现今天这样各报几乎没有“自选动作”报道的局面，原因不外乎有两个：</p>
-<p>一个是这些媒体对于政治上拿不准，在习近平今天讲话发表之前，不知道官方对于胡耀邦纪念讲话的重点，如果媒体事先报道角度有偏差，可能引起一定的误会和风波。</p>
-<p>而更重要的原因则是宣传部门对胡耀邦百年诞辰的纪念报道予以了限制，要求相关报道只能转发新华社、央视等官方媒体通稿，不允许市场化媒体自行操作。</p>
-<p> </p>
-<p><strong>纪念胡耀邦，不会对“89学运”有所松动</strong></p>
-<blockquote><p>最高领导人出席胡耀邦纪念座谈会并发表讲话并不代表对“89学运”的态度有所松动。</p></blockquote>
-<p>不难发现，在胡耀邦诞辰纪念问题上，官方的纪念和宣传报道的尺度和民间对胡耀邦的爱戴形成的期望，可以说存在明显的距离。</p>
-<p>究其原因，一方面可能是胡耀邦生前因为反对“自由化”不力而被迫下台，逝世后又引发89学生运动，而种种迹象表明，“资产阶级自由化”“89学运”都是现中央领导层所并不认同的。另外，领导层也并不排除一些势力和个人，借着胡耀邦诞辰百年，出来发表各种言论，或者“利用”胡耀邦的政治遗产为自己站台。因此，官方刻意压低胡耀邦纪念宣传报道的规模，从一个侧面也减少了这些人发声的机会，减少对官方不利的杂音。</p>
-<p>最后，从种种迹象来看，即使最高领导人出席胡耀邦纪念座谈会并发表讲话，也并不代表官方对“89学运”的态度有所松动。</p>
-<p> </p>
-<p><strong>利用胡耀邦的政治遗产</strong></p>
-<blockquote><p>对于胡耀邦在改革篇目的论述，将占据习近平讲话的很大一部分。</p></blockquote>
-<p>纪念胡耀邦更多的是继承他个人的政治遗产，尤其是胡耀邦坚持改革开放，锐意进取的精神。作为“改革闯将”，胡耀邦被公认为在改革开放起步阶段，在解放思想、拨乱反正等方面作出了很大贡献。他留下的这些“政治遗产”对于今天仍然有着重要意义。</p>
-<p>目前，中国正值“全面深化改革”攻坚克难之际，对改革者的个人品行和工作作风都有着极高要求，胡耀邦身上所代表的的老一辈共产主义革命家、改革家身上的担当、使命感，正是现在改革者应该具备的素养。</p>
-<p>借纪念胡耀邦，最高领导人习近平可以向外界宣示中共继续传承早期共产党人的理想主义精神，进一步开拓进取的决心，这无疑将得到人民群众尤其是广大知识分子群体对于中国共产党的拥护。可以预计，对于胡耀邦在改革篇目的论述，将占据习近平讲话的很大一部分。</p>
-<p><strong>（端传媒将于近期，持续观察与分析“胡耀邦百年诞辰纪念座谈会”，本文是第一篇独家解读。）</strong></p>
-<hr><p><small>© 审查你妹 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
-<a href="https://chinadigitaltimes.net/chinese/2015/11/%E7%AB%AF%E4%BC%A0%E5%AA%92-%E7%8B%AC%E5%AE%B6%E8%A7%A3%E8%AF%BB%EF%BC%9A%E8%83%A1%E8%80%80%E9%82%A6%E8%AF%9E%E8%BE%B0%E7%99%BE%E5%B9%B4%E7%BA%AA%E5%BF%B5%E6%B4%BB%E5%8A%A8%E8%83%8C%E5%90%8E/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E3%80%8A%E8%83%A1%E8%80%80%E9%82%A6%E6%96%87%E9%80%89%E3%80%8B/?category=18271" rel="tag">《胡耀邦文选》</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%AB%AF%E4%BC%A0%E5%AA%92/?category=18271" rel="tag">端传媒</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BA%AA%E5%BF%B5%E8%83%A1%E8%80%80%E9%82%A6/?category=18271" rel="tag">纪念胡耀邦</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%83%A1%E8%80%80%E9%82%A6/?category=18271" rel="tag">胡耀邦</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%83%A1%E8%80%80%E9%82%A6%E8%AF%9E%E8%BE%B0100%E5%91%A8%E5%B9%B4/?category=18271" rel="tag">胡耀邦诞辰100周年</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
@@ -1059,7 +952,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E3%80%8A%E8%83%A1
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1nfzinqpp07se.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1zg4pcthrwbwl.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -1069,5 +962,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E3%80%8A%E8%83%A1
                 <td></td>
                 
         
-        <td><a href="https://d1nfzinqpp07se.cloudfront.net">https://d1nfzinqpp07se.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d33nkrvz012k0m.cloudfront.net">https://d33nkrvz012k0m.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d33nkrvz012k0m.cloudfront.net">https://d33nkrvz012k0m.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/></td>    </tr>
 </table>
