@@ -129,13 +129,13 @@
 </h2>
 <p>只有进入议会，才能改变议会，才有可能改变政治生态。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_turkey_shot_down_russian_plane" target="bbc-mirror">土耳其“在叙利亚边境打下一架俄罗斯战机”</a>
 </h2>
 <p>俄罗斯国际文传电讯社援引俄国国防部说，一架苏-24战机在叙利亚北部坠毁，两名飞行员弹射逃生。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
