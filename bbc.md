@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_putin_turkey_statement" target="bbc-mirror">普京：“恐怖分子同盟”捅俄刀子</a>
+</h2>
+<p>俄罗斯总统普京说，这架苏-24战机是被土耳其的空对空导弹击中的。普京称这是“恐怖分子的同盟”在俄罗斯背后捅刀子。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_vietnam_recognizes_transgender" target="bbc-mirror">越南通过法律将承认变性人及其相关权利</a>
 </h2>
 <p>越南周二（24日）通过法律 ，将承认变性人（transgender）以及变性人的相关权利。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151123_brussels_alert" target="bbc-mirror">布鲁塞尔继续维持最高戒备状态</a>
 </h2>
 <p>比利时总理米歇尔说，首都布鲁塞尔地区至少将再维持4级最高戒备状态一个星期。但是从星期三开始，学校重新开学，首都的地铁也将重新运行。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151123_opinion_xijinping_huyaobang" target="bbc-mirror">观点：解析习近平纪念胡耀邦讲话的含义</a>
-</h2>
-<p>习近平领导的中共中央给了胡耀邦一个结论，但是真正的胡耀邦只能通过民心民意复活，不可能通过中共中央复活。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
