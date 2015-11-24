@@ -169,7 +169,7 @@ rechts
 谷歌官方暂时没有对重返中国的消息置评。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HAwz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国犹太人中央理事会要求限制来德难民人数</a>
 </h2>

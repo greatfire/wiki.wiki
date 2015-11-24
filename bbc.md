@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_us_airforce_destroy_oil_trucks_is" target="bbc-mirror">打击IS 美国持续空袭叙利亚境内油罐车</a>
+</h2>
+<p>一系列的油罐车袭击表明美军在打击IS的战术上进行了改变。此前，由于担心可能对平民造成影响，盟军一直尽力避免涉及石油供应相关目标。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_us_travel_alert" target="bbc-mirror">美国颁布全球旅游警报</a>
 </h2>
 <p>国务院声明称，近期有信息表明伊斯兰国、基地组织、极端组织“博科圣地”（Boko Haram）等正在持续“策划针对多个地区的恐怖袭击”。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>2007年到2012年，李昆学一直以市委常委身份兼任公安局长。中共十八大前夕，李昆学升任成都市委副书记，同时兼任政法委书记。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151123_brussels_alert" target="bbc-mirror">布鲁塞尔继续维持最高戒备状态</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151123_cr_china_asia-pacific" target="bbc-mirror">点评中国：中国落力、亚太振兴</a>
 </h2>
 <p>即便是在“新常态”下，中国这世界第二大经济体的活力，还是被普遍认为能带动亚太区域的经济增长。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151123_yasukuni_shrine_blast" target="bbc-mirror">日本靖国神社一公厕发生小型爆炸</a>
-</h2>
-<p>爆炸没有导致伤亡，但厕所的屋顶、地板和墙体受损。爆炸原因目前尚不清楚。警方怀疑这起爆炸是专门针对靖国神社的破坏行为。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
