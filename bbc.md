@@ -69,7 +69,7 @@
 </h2>
 <p>俄罗斯总统普京说，这架苏-24战机是被土耳其的空对空导弹击中的。普京称这是“恐怖分子的同盟”在俄罗斯背后捅刀子。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151124_china_hukou_unaccounted_population" target="bbc-mirror">中国着手解决1300万“黑户”问题</a>
 </h2>
