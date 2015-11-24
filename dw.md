@@ -603,7 +603,7 @@ rechts
 由于经济危机和高失业率，奥朗德在法国民众当中的民调支持率一直走低，似乎寻求连任的胜算是微乎其微。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HB6x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中泰关系升温 举行联合军演</a>
 </h2>
@@ -695,7 +695,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HB66?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿里巴巴收购《南华早报》有望不久签约</a>
 </h2>
