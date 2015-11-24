@@ -17,6 +17,115 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HBoU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众“尾气门”：奥迪承认安装违禁软件</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国政府机关的指责变成了事实：在大众和旗下品牌奥迪的大排量柴油汽车里，也有一种违禁软件能让汽车在测试时减少排量。本周一晚间，奥迪承认在V63.0的涡轮柴油直喷发动机（TDI）上安装了一款在美国市场被视为非法的作弊软件。</p>
+<p>
+到目前为止，大众在美国只是承认对2.0排量的发动机动了"手脚"。今年9月大众"尾气门"爆发后，过了一段时间才宣布辞职的前总裁文德恩（Martin Winterkorn）很快就以集团公司的名义全面承担责任。但在面对美国国家环境保护局（EPA）和加利福尼亚州空气资源委员会（CARB）今年11月针对旗下品牌奥迪研发的大排量发动机的作弊指责时，大众到目前为止一直矢口否认。</p>
+<p>
+<b>和监管部门的"误会"</b></p>
+<p>
+大众一直努力把这一指责和已经承认的丑闻分开，将其称为和美国监管部门的一种"误会"，意思是发动机中的相关软件其实是合规的。但如今奥迪宣称，从2009年开始，在申请上路许可期间隐瞒美国政府部门使用了三种软件。据称，其中一种软件按照现行美国的法律属于"减效装置"（Defeat Device）。这也是美国国家环境保护局和加利福尼亚州空气资源委员会对违禁测试减排软件的总称。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18873326/18825476" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18825476_401,00.jpg" alt="VW Auspuff Abgasskandal Diesel Benzin Öl Wirtschaft " title="“尾气门”让大众面临巨额罚款"></a>
+<p>“尾气门”让大众面临巨额罚款</p>
+</div> <p>
+这种"减效装置"可以识别一辆汽车是否正处于尾气排放测试的状态，此时，汽车完全启动尾气过滤装置。而在正常行驶的过程中，相关车辆的尾气污染物排放量则远远高于测试时的排放量，因为过滤装置没有高效启动。安装这种软件违反美国的气候保护法规，可以导致十分严厉的处罚。大众为此要面对巨额罚款、昂贵的法律诉讼以及召回产品的高额成本。</p>
+<p>
+<b>奥迪：不是故意的</b></p>
+<p>
+现在，奥迪不承认故意作弊。该公司的一位发言人表示，有争议的相关软件不是作弊软件："因为如果是这样，整个系统在测试台上的性能表现就会和在普通路面上的表现不同，但事实却不是这样的。汽车无法知道它是否正处于尾气测试状态。"但对于美国政府的监管部门来说，最重要的是这款软件在美国属于非法。生产商多年来也没有按照要求上报使用了该软件。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E6%8E%92%E6%94%BE%E9%97%A8t%C3%BCv-%E7%97%9B%E6%89%B9%E6%94%BF%E6%B2%BB%E5%86%B3%E7%AD%96%E5%B1%82/a-18868789" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众“排放门”：TÜV 痛批政治决策层</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>针对大众汽车在尾气排放值上作假问题，德国技术督察部门称，政治决策层也有部分责任，他们一直没允许督察人员对发动机电子控制软件进行检查。 (23.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9F%B4%E6%B2%B9%E9%97%A8%E4%B8%91%E9%97%BB%E8%BF%AB%E4%BD%BF%E5%A4%A7%E4%BC%97%E5%87%8F%E5%B0%91%E6%8A%95%E8%B5%84/a-18863822" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“柴油门”丑闻迫使大众减少投资</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据知情者报料，德国大众汽车公司尾气检测作假丑闻也使一些零部件供应商受到波及。其中的罗伯特·博世（Robert Bosch）公司已经成为美国的调查对象。
+(20.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8/a-18841168" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">丑闻缠身的大众公司</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>对大众来说麻烦不断，先是尾气排放值丑闻，之后又爆出了二氧化碳弄虚作假的消息，所涉及的汽车数量高达数十万台。沃尔斯堡大众公司将面临数十亿的巨额罚款以及法律后果。 (10.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%BD%AF%E4%BB%B6%E6%9B%B4%E6%96%B0%E4%B9%9F%E6%B2%A1%E7%94%A8-%E5%A4%A7%E4%BC%97%E8%B5%94%E5%81%BF%E5%B0%86%E5%9B%A0%E5%9B%BD%E8%80%8C%E5%BC%82/a-18837601" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">软件更新也没用？ 大众赔偿将“因国而异”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国汽车监管机构称，单纯的软件更新无法解决50多万辆受“尾气门”影响的大众柴油车的问题。大众还公司表示，将对各个市场采取不同的赔偿措施。 (09.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E8%BF%9110%E4%B8%87%E8%BE%86%E6%B1%BD%E6%B2%B9%E8%BD%A6%E8%99%9A%E6%8A%A5%E6%B8%A9%E5%AE%A4%E6%B0%94%E4%BD%93%E6%8E%92%E9%87%8F/a-18829026" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众近10万辆汽油车虚报温室气体排量</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国交通部长多布林德（Alexander Dobrindt）向联邦议院表示，涉及二氧化碳排放量作假的大众汽车也包括9.8万辆汽油车。 (04.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BF%9D%E6%97%B6%E6%8D%B7%E5%8D%B7%E5%85%A5%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB-%E5%8F%AB%E5%81%9C%E5%8D%A1%E5%AE%B4%E9%94%80%E5%94%AE/a-18824955" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">保时捷卷入大众丑闻 叫停卡宴销售</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国环保局EPA宣布大众旗下大排量柴油车同样安装了操作尾气测试数据的软件，其中包括保时捷卡宴的消息之后，保时捷宣布暂停卡宴在北美地区的销售。 (04.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>奥迪声称，已经和美国环保机关就进一步合作达成共识，将全力配合。目前已经延长了有关车型的禁售期限。奥迪将对相关软件进行修改，仔细记录，并重新向美国的监管机构递交准用申请。该公司预计，将为此花费大约5千万美元。</p>
+<p>
+加利福尼亚州空气资源委员会则表示，奥迪的表态不会改变政府部门的行动计划。上周五，该委员会威胁将向大众开出更高额的罚单。之前曝光的消息显示，相关违法软件不仅仅出现在2014年至2016年期间大众、奥迪和保时捷的多个车型中，而且大众从2009年开始就使用这些软件。如此一来，受此影响的汽车数量就从10000辆上升至85000辆。除此以外，大众集团9月份还承认在超过48万辆大众和奥迪2.0排量的柴油车中，也安全装了作弊软件。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18873326/18864280" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18864280_404,00.jpg" alt="Deutschland VW CEO Matthias Müller" title="大众公司总裁穆勒（ Matthias Müller）"></a>
+<p>大众公司总裁穆勒（ Matthias Müller）</p>
+</div>
+<p>同时，大众至少在欧洲跨出了走出危机的一步。大众公司总裁穆勒（ Matthias Müller）本周一宣布，已经为欧洲超过90%受"尾气门"影响的汽车找到了解决方案。他表示，该方案德额外支出在"技术、人工和资金方面处于可控范围"。德新社是从穆勒的发言稿中获取上述信息的。</p>
+<p>
+穆勒还表示，对于1.6升排量的汽车来说，不需要像大众之前所估计的那样直接对引擎做出调整。对于这些车型来说，除了更新软件以外，虽然也需要对硬件进行调整，但这种调整都仅局限于空气过滤设备。</p>
+<p>
+<b>从"尾气门"到"逃税门"？</b></p>
+<p>
+大众尾气作弊软件的焦点是有损人体健康的氮氧化物。今年9月，大众汽车集团承认在全球范围内的约1100万辆柴油汽车上安装了违禁软件。此外，大众还谎报了大约80万辆汽车的二氧化碳排量。集团总裁穆勒宣称，将于今年12月中旬公开有关"尾气门"的最新报告。</p>
+<p>
+而目前困扰大众的不仅仅是一个个"尾气门"，德国检察机关的一位最高检察官本周二宣称，将针对大众汽车展开逃税调查。这一调查与大众汽车谎报二氧化碳排量有关。</p>
+</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HBBC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">多数英国人赞同"退欧"</a>
 </h2>
 <p>
@@ -309,7 +418,7 @@ rechts
 由于经济危机和高失业率，奥朗德在法国民众当中的民调支持率一直走低，似乎寻求连任的胜算是微乎其微。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HB6x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中泰关系升温 举行联合军演</a>
 </h2>
@@ -805,20 +914,6 @@ rechts
 <p>澜沧江上的云南漫湾水电站</p>
 </div> <p>
 "在这一新合作平台中，中国则以领导者的姿态出现。尽管泰国多少还在坚称合作机制是他们的主意，但是北京方面却全力、有针对性地操办此事，没有人会怀疑中国的野心。以大国为核心的合作体系更容易掌控；而分析人士指出，之前的合作平台总是全面排除政治合作。这有可能是历史的原因。曾经不相容的政体，逐步从共存走向合作。现在，澜沧江-湄公河合作机制将中国、老挝、越南这三个名义上依然是共产主义的国家与中间政党执政的柬埔寨王国、刚刚民主觉醒的缅甸以及军政府统治的泰国拉到了一起。"</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HAnM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉莎空乘很生气  再次掀起罢工潮</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）空乘人员工会（Ufo）表示，在养老金和过渡期补贴的问题上，汉莎公司依然没能提供更好的条件，因此，空乘人员将再次举行罢工进行抗议。</p>
-<p>
-11月初，汉莎空乘人员刚刚进行了为期一周的罢工，这是汉莎史上最长的罢工行动，大约50万名乘客的出行因此受到影响。</p>
-<p>
-空乘人员工会和汉莎的谈判已经进行了两年。工会首先反对汉莎削减养老金和过渡期补贴的计划。这是为空乘人员因身体原因在年满65岁之前提前退休而支付的补贴款。空乘人员目前的平均退休年龄为56岁。汉莎方面称，由于利率低、开销大，公司已无力按现在的水平支付过渡时期补贴。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
