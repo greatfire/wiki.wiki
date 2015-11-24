@@ -21,7 +21,7 @@
 </h2>
 <p>土耳其战机据报在叙利亚边境打下一架俄罗斯战机。</p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_putin_turkey_statement" target="bbc-mirror">普京：“恐怖分子同盟”捅俄刀子</a>
 </h2>
