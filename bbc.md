@@ -75,7 +75,7 @@
 </h2>
 <p>中国公安部讨论1300万“黑户”问题。“黑户”问题或将得到解决。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_vietnam_recognizes_transgender" target="bbc-mirror">越南通过法律将承认变性人及其相关权利</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>只有进入议会，才能改变议会，才有可能改变政治生态。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
