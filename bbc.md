@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_turkey_russia_plane_pilots" target="bbc-mirror">被土击落俄战机两名机员之一据信已死亡</a>
+</h2>
+<p>俄罗斯一架苏-24战机星期二（11月24日）在叙利亚和土耳其边界地区被土耳其击落，这是半个世纪以来首次有一个北约成员国击落一架俄罗斯战机。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_paris_attack_new_suspect" target="bbc-mirror">巴黎恐袭：比利时通缉新嫌疑人阿布里尼</a>
 </h2>
 <p>比利时法官签发了欧洲和国际逮捕令通缉名为穆罕默德·阿布里尼（Mohamed Abrini）的涉嫌巴黎袭击的30岁的嫌疑人。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>土耳其战机据报在叙利亚边境打下一架俄罗斯战机。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151124_tw_election_younth" target="bbc-mirror">台湾大选：台湾年轻世代发出的声音</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>伊斯兰国攻城略地，承受住美俄轮番打击。BBC中文网为您剖析其得以“立国”的各路财源。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151124_coc_families_subordinate" target="bbc-mirror">大家谈中国：管好“家属下属”为何如此重要？</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>俄罗斯国际文传电讯社援引俄国国防部说，一架苏-24战机在叙利亚北部坠毁，两名飞行员弹射逃生。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151124_taiwan_china_trade_negotiation" target="bbc-mirror">台湾称两岸货贸谈判＂取得重大进展＂</a>
-</h2>
-<p>两岸货品贸易协议在台北进行第十二轮谈判后仍未达最终共识，但台湾谈判代表说此次在货贸文本取得重大进展.</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
