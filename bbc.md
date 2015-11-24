@@ -21,7 +21,7 @@
 </h2>
 <p>美国的州律师说，一名去年向黑人少年开了16枪的芝加哥白人警察被控一级谋杀 。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151124_taiwan_miss_earth_strap" target="bbc-mirror">台湾小姐参加选美因背带称呼遭禁赛</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>联合国表示，南北朝鲜制作的泡菜“都很鲜美”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_putin_turkey_statement" target="bbc-mirror">普京：“恐怖分子同盟”捅俄刀子</a>
 </h2>
