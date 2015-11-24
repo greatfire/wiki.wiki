@@ -39,7 +39,7 @@
 </h2>
 <p>法国战斗机首次从新部署在地中海的戴高乐号航空母舰上执行任务，轰炸伊斯兰国目标。法国军方说，战斗机击中了在伊拉克境内的目标。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151123_uk_bbcws_funding_boost" target="bbc-mirror">BBC国际台将获英国政府大笔资助</a>
 </h2>
