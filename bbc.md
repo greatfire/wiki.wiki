@@ -21,7 +21,7 @@
 </h2>
 <p>一系列的油罐车袭击表明美军在打击IS的战术上进行了改变。此前，由于担心可能对平民造成影响，盟军一直尽力避免涉及石油供应相关目标。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_us_travel_alert" target="bbc-mirror">美国颁布全球旅游警报</a>
 </h2>
