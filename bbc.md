@@ -75,7 +75,7 @@
 </h2>
 <p>每日电讯报的专家点评说，面对中国在南中国海的主权声称，东盟国家软弱的多边谈判政策只能把水搅得更浑。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_background_daesh_funding_sources" target="bbc-mirror">深度特写：支撑“伊斯兰国”的立国财源</a>
 </h2>
