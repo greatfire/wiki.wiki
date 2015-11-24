@@ -57,7 +57,7 @@
 </h2>
 <p>台湾表示要从严审查美国媒体商人丹密茨对台湾东森电视集团的收购案。早些时候，这项收购提议引发了中资背景猜疑。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151123_vid_sara_jane" target="bbc-mirror">巾帼百名系列：香港瑞雅礼仪创始人何佩嵘</a>
 </h2>
