@@ -21,7 +21,7 @@
 </h2>
 <p>比利时法官签发了欧洲和国际逮捕令通缉名为穆罕默德·阿布里尼（Mohamed Abrini）的涉嫌巴黎袭击的30岁的嫌疑人。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_police_black_murder" target="bbc-mirror">枪杀黑人青年的美国白人警察被控谋杀</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国公安部讨论1300万“黑户”问题。“黑户”问题或将得到解决。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_vietnam_recognizes_transgender" target="bbc-mirror">越南通过法律将承认变性人及其相关权利</a>
 </h2>
