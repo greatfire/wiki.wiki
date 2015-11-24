@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151124_hongkong_district_council_election_vioters" target="bbc-mirror">人生第一票：港区议会选举中的女性“首投族”</a>
+</h2>
+<p>香港区议会选举投票率创下新高，今年登记做选民的人数也较去年高出两倍以上。BBC中文网访问了年龄从20岁到64岁的“首投族”，她们大部份表示“占中”促使她们投下人生第一票。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_thailand_blast_suspects" target="bbc-mirror">泰国法院起诉两名涉曼谷爆炸疑犯</a>
 </h2>
 <p>泰国警方说，爆炸是为了报复泰国打击人口走私活动，他们说这与泰国7月份把109名维吾尔族穆斯林遣返回中国“没有关系”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151123_france_air_strikes" target="bbc-mirror">法国战机首次从航母起飞轰炸伊斯国</a>
 </h2>
 <p>法国战斗机首次从新部署在地中海的戴高乐号航空母舰上执行任务，轰炸伊斯兰国目标。法国军方说，战斗机击中了在伊拉克境内的目标。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151123_uk_bbcws_funding_boost" target="bbc-mirror">BBC国际台将获英国政府大笔资助</a>
-</h2>
-<p>为加强对俄罗斯、朝鲜、中东和非洲的新闻覆盖，英国政府计划将每年给BBC国际台投入8500万英镑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
