@@ -559,7 +559,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HB6z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国又一省级官员"受组织调查"</a>
 </h2>
@@ -628,7 +628,7 @@ rechts
 <br></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HB2x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">曼谷爆炸案嫌犯被起诉 罪名不含恐怖主义</a>
 </h2>
