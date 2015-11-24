@@ -103,7 +103,7 @@
 。林堡表示，"希望中国领导人最终认识到，对她判处这样严厉的徒刑是可耻的"。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HAyU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德黑兰支持普京打击恐怖组织伊斯兰国</a>
 </h2>
