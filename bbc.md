@@ -33,7 +33,7 @@
 </h2>
 <p>土耳其战机据报在叙利亚边境打下一架俄罗斯战机。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151124_tw_election_younth" target="bbc-mirror">台湾大选：台湾年轻世代发出的声音</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>伊斯兰国攻城略地，承受住美俄轮番打击。BBC中文网为您剖析其得以“立国”的各路财源。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151124_coc_families_subordinate" target="bbc-mirror">大家谈中国：管好“家属下属”为何如此重要？</a>
 </h2>
