@@ -21,11 +21,23 @@
 </h2>
 <p>土耳其战机据报在叙利亚边境打下一架俄罗斯战机。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_kimchi_unesco" target="bbc-mirror">朝鲜向联合国申请将朝鲜泡菜列入文化遗产</a>
+</h2>
+<p>联合国表示，南北朝鲜制作的泡菜“都很鲜美”。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_putin_turkey_statement" target="bbc-mirror">普京：“恐怖分子同盟”捅俄刀子</a>
 </h2>
 <p>俄罗斯总统普京说，这架苏-24战机是被土耳其的空对空导弹击中的。普京称这是“恐怖分子的同盟”在俄罗斯背后捅刀子。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151124_china_hukou_unaccounted_population" target="bbc-mirror">中国着手解决1300万“黑户”问题</a>
+</h2>
+<p>中国公安部讨论1300万“黑户”问题。“黑户”问题或将得到解决。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -81,7 +93,7 @@
 </h2>
 <p>记者重返巴黎，感受不安和恐惧、低调和坚韧。世界今非昔比，生活仍在继续。不变的旧景中，巴黎人或许可以找到些许安慰？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/11/151124_hkreview_political_democratic_game" target="bbc-mirror">香港观察：改变香港政治生态的民主游戏</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>国务院声明称，近期有信息表明伊斯兰国、基地组织、极端组织“博科圣地”（Boko Haram）等正在持续“策划针对多个地区的恐怖袭击”。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_belgium_fourth_suspect" target="bbc-mirror">比利时逮捕第四名嫌犯 巴黎再现自杀式炸弹</a>
-</h2>
-<p>比利时联邦检察官称，当地警方正式批捕第四名巴黎连环袭击相关的嫌犯。这名不具名的嫌犯是周日全城大搜捕中逮捕的16人之一，其余15人已被释放。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151124_likunxue_chengdu_official_investigated" target="bbc-mirror">成都市委副书记李昆学被查 曾长期任公安局长</a>
-</h2>
-<p>2007年到2012年，李昆学一直以市委常委身份兼任公安局长。中共十八大前夕，李昆学升任成都市委副书记，同时兼任政法委书记。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
