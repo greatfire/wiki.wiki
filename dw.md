@@ -460,7 +460,7 @@ rechts
 中国对几乎整个南中国海提出主权诉求，在部分岛礁进行填海工程，设立军事设施，并因此与越南、菲律宾等周边国家关系紧张。美国也多次派遣军舰与飞机进入该海域，以表明立场。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HB9s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中美承诺加强商业秘密保护</a>
 </h2>
