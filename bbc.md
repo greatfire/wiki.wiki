@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151124_likunxue_chengdu_official_investigated" target="bbc-mirror">成都市委副书记李昆学被查 曾长期任公安局长</a>
+</h2>
+<p>2007年到2012年，李昆学一直以市委常委身份兼任公安局长。中共十八大前夕，李昆学升任成都市委副书记，同时兼任政法委书记。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151123_brussels_alert" target="bbc-mirror">布鲁塞尔继续维持最高戒备状态</a>
 </h2>
 <p>比利时总理米歇尔说，首都布鲁塞尔地区至少将再维持4级最高戒备状态一个星期。但是从星期三开始，学校重新开学，首都的地铁也将重新运行。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151123_ana_hongkong_district_council_election_result" target="bbc-mirror">分析：香港区议会选举与“占中”后政治新格局</a>
 </h2>
 <p>投票率创新高，“伞兵”空降，传统的建制派、泛民派两派都有资深议员落败，“素人”参选成绩斐然。选民希望在“香港政坛长期由同一堆人占据”的情况下能够“出现新面孔”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151123_guotai_junan_intenational_securities_scandal" target="bbc-mirror">国泰君安国际宣布董事会主席阎峰失联</a>
-</h2>
-<p>今年8月以来爆发的中国股灾让中国金融监管部门和和券商受到普遍关注和指责。中共中央随后于10月底派出专项巡视组进驻金融行业，此后多位业内名人落马。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
