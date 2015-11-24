@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_argentina_new_president" target="bbc-mirror">马克里称将纠正上届政府的“错误”</a>
+</h2>
+<p>阿根廷候任总统毛里西奥‧马克里（Mauricio Macri）说，他会导正上届政府的“错误”，例如控制货币的一些措施。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_us_airforce_destroy_oil_trucks_is" target="bbc-mirror">打击IS 美国持续空袭叙利亚境内油罐车</a>
 </h2>
 <p>一系列的油罐车袭击表明美军在打击IS的战术上进行了改变。此前，由于担心可能对平民造成影响，盟军一直尽力避免涉及石油供应相关目标。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151123_bbc_eroded" target="bbc-mirror">BBC总裁：BBC的独立性“受到了侵蚀”</a>
 </h2>
 <p>BBC总裁声称，BBC的政治独立性正在逐渐遭到侵蚀。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151123_cr_china_asia-pacific" target="bbc-mirror">点评中国：中国落力、亚太振兴</a>
-</h2>
-<p>即便是在“新常态”下，中国这世界第二大经济体的活力，还是被普遍认为能带动亚太区域的经济增长。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
