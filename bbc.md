@@ -57,7 +57,7 @@
 </h2>
 <p>为加强对俄罗斯、朝鲜、中东和非洲的新闻覆盖，英国政府计划将每年给BBC国际台投入8500万英镑。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151123_world_pfizer_deal" target="bbc-mirror">辉瑞制药千亿美元收购肉毒杆菌生产商</a>
 </h2>
