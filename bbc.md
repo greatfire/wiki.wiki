@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_paris_attack_new_suspect" target="bbc-mirror">巴黎恐袭：比利时通缉新嫌疑人阿布里尼</a>
+</h2>
+<p>比利时法官签发了欧洲和国际逮捕令通缉名为穆罕默德·阿布里尼（Mohamed Abrini）的涉嫌巴黎袭击的30岁的嫌疑人。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_police_black_murder" target="bbc-mirror">枪杀黑人青年的美国白人警察被控谋杀</a>
 </h2>
 <p>美国的州律师说，一名去年向黑人少年开了16枪的芝加哥白人警察被控一级谋杀 。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>越南周二（24日）通过法律 ，将承认变性人（transgender）以及变性人的相关权利。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151124_hongkong_district_council_election_vioters" target="bbc-mirror">人生第一票：港区议会选举中的女性“首投族”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151124_taiwan_china_trade_negotiation" target="bbc-mirror">台湾称两岸货贸谈判＂取得重大进展＂</a>
 </h2>
 <p>两岸货品贸易协议在台北进行第十二轮谈判后仍未达最终共识，但台湾谈判代表说此次在货贸文本取得重大进展.</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_argentina_new_president" target="bbc-mirror">马克里称将纠正上届政府的“错误”</a>
-</h2>
-<p>阿根廷候任总统毛里西奥‧马克里（Mauricio Macri）说，他会导正上届政府的“错误”，例如控制货币的一些措施。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
