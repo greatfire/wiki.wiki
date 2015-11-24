@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151124_taiwan_miss_earth_strap" target="bbc-mirror">台湾小姐参加选美因背带称呼遭禁赛</a>
+</h2>
+<p>一名参加奥地利一场选美比赛的台湾小姐丁文茵因为背带称呼问题而遭到禁赛，这样的背带涉及了台湾在国际上被称呼为什么的问题。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151124_turkey_russia_plane" target="bbc-mirror">土耳其击落俄罗斯战机的瞬间</a>
 </h2>
 <p>土耳其战机据报在叙利亚边境打下一架俄罗斯战机。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151124_tw_election_younth" target="bbc-mirror">台湾大选：台湾年轻世代发出的声音</a>
+</h2>
+<p>2016年1月16日，台湾将举行下一任总统大选。BBC中文网在台湾走访了近十位来自不同出生背景并已在社会工作4到5年的年轻一族，探究他们对此次大选的看法。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -27,7 +39,7 @@
 </h2>
 <p>联合国表示，南北朝鲜制作的泡菜“都很鲜美”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_putin_turkey_statement" target="bbc-mirror">普京：“恐怖分子同盟”捅俄刀子</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_us_airforce_destroy_oil_trucks_is" target="bbc-mirror">打击IS 美国持续空袭叙利亚境内油罐车</a>
 </h2>
 <p>一系列的油罐车袭击表明美军在打击IS的战术上进行了改变。此前，由于担心可能对平民造成影响，盟军一直尽力避免涉及石油供应相关目标。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_us_travel_alert" target="bbc-mirror">美国发出全球旅游警报</a>
-</h2>
-<p>美国国务院声明称，近期有信息表明伊斯兰国、基地组织、极端组织“博科圣地”（Boko Haram）等正在持续“策划针对多个地区的恐怖袭击”。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_us_travel_alert" target="bbc-mirror">美国颁布全球旅游警报</a>
-</h2>
-<p>国务院声明称，近期有信息表明伊斯兰国、基地组织、极端组织“博科圣地”（Boko Haram）等正在持续“策划针对多个地区的恐怖袭击”。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
