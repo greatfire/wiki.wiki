@@ -63,7 +63,7 @@
 </h2>
 <p>两岸货品贸易协议在台北进行第十二轮谈判后仍未达最终共识，但台湾谈判代表说此次在货贸文本取得重大进展.</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_argentina_new_president" target="bbc-mirror">马克里称将纠正上届政府的“错误”</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>美国国务院声明称，近期有信息表明伊斯兰国、基地组织、极端组织“博科圣地”（Boko Haram）等正在持续“策划针对多个地区的恐怖袭击”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_us_travel_alert" target="bbc-mirror">美国颁布全球旅游警报</a>
 </h2>
 <p>国务院声明称，近期有信息表明伊斯兰国、基地组织、极端组织“博科圣地”（Boko Haram）等正在持续“策划针对多个地区的恐怖袭击”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_belgium_fourth_suspect" target="bbc-mirror">比利时逮捕第四名嫌犯 巴黎再现自杀式炸弹</a>
 </h2>
