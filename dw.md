@@ -17,6 +17,56 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HB2x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">曼谷爆炸案嫌犯被起诉 罪名不含恐怖主义</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据通讯社援引泰国媒体报道，8月17日曼谷爆炸案的主嫌犯阿德姆·卡拉达格（Adem Karadag）与米尔艾力·玉苏甫（Yusufu Mieraili）周二（11月24日）被泰国一家军事法庭以十项罪名起诉。</p>
+<p>
+周二早上，两人带着手铐，被警察押送至曼谷军事法庭。两名被告在听证会期间都没有进行抗辩。</p>
+<p>
+<b>十项罪名中不包括从事恐怖主义</b></p>
+<p>
+被告的辩护律师楚查特·坎派（Chuchart Kanpai）对美联社称，十项罪名包括预谋杀人、策划爆炸。他还表示，起诉在两名被告尚未抵达的情况下就开始了，媒体也没有被允许进入军事法庭。</p>
+<p>
+卡拉达格与玉苏甫自8月底、9月初被捕以来，一直被拘留在一个军事基地。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18870379/18681225" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18681225_404,00.jpg" alt="Thailand Adem Karadag in Bangkok " title="卡拉达格在9月称，他是来自中国西部的维族人"></a>
+<p>卡拉达格在9月称，他是来自中国西部的维族人</p>
+</div> <p>
+现年28岁的卡拉达格被捕时被发现拥有制造炸弹的装置、持有伪造土耳其护照，他在9月对其律师表示，他是来自中国西部的维族人。</p>
+<p>
+现年25岁的玉苏甫9月初在泰国、柬埔寨边境落网时被发现持有一本中国护照，警方鉴定护照是真的，上面标有他的出生地为新疆。</p>
+<p>
+那场恶性炸弹袭击发生在8月17日曼谷著名景点"四面佛堂"，事件当时造成了20人丧生、超过120人受伤，遇难者中包括7名中国公民。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18870379/18711095" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18711095_404,00.jpg" alt="Thailand Bangkok Bombenanschlag Einkaufszentrum öffentliche Tatortbegehung" title="米尔艾力·玉苏甫九月初在泰国与柬埔寨边界落网"></a>
+<p>米尔艾力·玉苏甫九月初在泰国与柬埔寨边界落网</p>
+</div> <p>
+<b>公众质疑泰方的解读</b></p>
+<p>
+泰国官员称，该袭击事件背后没有政治、宗教动机，然而由于泰方的大量错报、自相矛盾和保密性调查，很多人对于泰国警方对案件的解读表示怀疑。</p>
+<p>
+泰国官员曾表示，曼谷袭击的背后是一个从事偷渡维吾尔人的人贩子组织，该组织利用泰国作为中国与土耳其之间的中转点。泰官员还称，该案件是在贩卖人口组织遭到警方破获被激怒后进行的报复行为。</p>
+<p>
+在调查早期，泰国警方还曾表示，他们认为该行动的幕后策划已逃离泰国，目前仍逍遥法外。</p>
+<p>
+本周四、周五，中国和泰国空军将举行两国的首次联合军事演习。周二，双方先进行了飞行表演。联合军演被外界普遍看作是泰国政府与北京渐行渐近的表现。</p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HB2E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美政府发布全球"旅行警告"</a>
 </h2>
 <p>
@@ -735,46 +785,6 @@ rechts
 按计划，德国联邦国防军士兵与军仪队将护送载有施密特灵柩的汽车从圣米夏埃利斯教堂前出发，经汉堡市政厅，以较慢的速度行驶约12公里至汉堡郊区的奥斯多夫公墓（Friedhof Ohlsdorf）。施密特的遗体将在奥斯多夫进行火化和安葬。</p>
 <p>
 11月10日，赫尔穆特·施密特在家乡汉堡逝世，享年96岁。施密特于1974年至1982年任西德总理。曾领导德国度过了两次石油危机及"红军派"炸弹恐怖袭击事件。与西欧国家共同促成"北约双重决议"。这位当年的争议性人物，在退出政坛后，又成为德国《时代周报》的发行人之一，同时也成为德国精神上和道德上的标杆人物。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HATx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时涉嫌首要恐怖分子依然在逃</a>
-</h2>
-<p>
-
-
-<p>
-（德国之声中文网）比利时警方上周末分别在首都布鲁塞尔大区和瓦隆尼亚工业城市沙勒罗瓦（Charleroi）实施了22次反恐搜捕行动。该国检察院一名发言人昨天（11月22日）夜间通报，共有16人被临时拘捕，但搜捕行动中未发现任何武器或爆炸物。在布鲁塞尔伊斯兰分子重镇莫伦贝克（Molenbeek），有一人在搜捕行动中受伤。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18868209/18868177" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18868177_404,00.jpg" alt="Belgien höchste Terrorwarnstufe in Brüssel" title="比利时延长紧急状态"></a>
-<p>比利时延长紧急状态</p>
-</div> 
-
-<p>
-通报称，遭国际通缉的巴黎恐袭案主要嫌犯阿卜杜勒萨拉姆（Salah Abdeslam）不在被捕者众。巴黎恐袭事件导致１３０人丧生。据安全部门获得的信息，这名现年２６岁的嫌犯曾租用过一辆汽车。恐袭事件后，该量汽车在巴黎被发现。调查人员认为，阿卜杜勒萨拉姆参与了巴黎连环恐袭行动。阿卜杜勒萨拉姆出生于布鲁塞尔。系列恐袭事件发生后，他成功逃回了布鲁塞尔。</p>
-<p>
-延长紧急状态</p>
-<p>
-昨天下午，比利时政府宣布延长最高第四级恐怖警告级别至少２４小时，并于周一下午对安全局势再做评估。与此同时，比利时增派了安全力量，军警在街上巡逻，学校停课，地铁停驶。在布鲁塞尔国际机场，空运继续，但安全措施加强。从上周末起，集市暂停，大型公众活动也被取消。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18868209/18868185" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18868185_404,00.jpg" alt="Belgien höchste Terrorwarnstufe in Brüssel - Premierminister Michel" title="比利时首相米歇尔在记者会上（2015.11.22）"></a>
-<p>比利时首相米歇尔在记者会上（2015.11.22）</p>
-</div>
-<p>比利时首相米歇尔在国家安全委员会结束后举行的记者会上表示，比利时仍面临严峻危险，有可能发生类似于巴黎那样的恐袭事件，购物中心、商店和公共近程交通都是可能的恐袭目标。</p>
-<p>
-伊斯兰分子巴黎恐袭事件发生８天后，比利时政府上周六首次宣布将国内恐怖警告级别提升至最高第４级。巴黎恐袭案的策划人和参与者中有一部分人在布鲁塞尔问题区莫伦贝克居住，或至少同该区有联系。极端伊斯兰圣战者民兵组织"伊斯兰国"宣布对巴黎恐袭行为负责。</p>
-
 
 </p>
 <p>
