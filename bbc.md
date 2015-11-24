@@ -39,7 +39,7 @@
 </h2>
 <p>美国的州律师说，一名去年向黑人少年开了16枪的芝加哥白人警察被控一级谋杀 。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151124_taiwan_miss_earth_strap" target="bbc-mirror">台湾小姐参加选美因背带称呼遭禁赛</a>
 </h2>
