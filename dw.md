@@ -57,7 +57,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HB6z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国又一省级官员"受组织调查"</a>
 </h2>
@@ -81,7 +81,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HB77?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄战机被土耳其空军击落 飞行员恐落入叙反对派手中</a>
 </h2>

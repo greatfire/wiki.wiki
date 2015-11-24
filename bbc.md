@@ -45,7 +45,7 @@
 </h2>
 <p>阿根廷候任总统毛里西奥‧马克里（Mauricio Macri）说，他会导正上届政府的“错误”，例如控制货币的一些措施。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_us_airforce_destroy_oil_trucks_is" target="bbc-mirror">打击IS 美国持续空袭叙利亚境内油罐车</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>比利时总理米歇尔说，首都布鲁塞尔地区至少将再维持4级最高戒备状态一个星期。但是从星期三开始，学校重新开学，首都的地铁也将重新运行。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151123_opinion_xijinping_huyaobang" target="bbc-mirror">观点：解析习近平纪念胡耀邦讲话的含义</a>
 </h2>
