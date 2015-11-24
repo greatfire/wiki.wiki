@@ -21,7 +21,7 @@
 </h2>
 <p>两岸货品贸易协议在台北进行第十二轮谈判后仍未达最终共识，但台湾谈判代表说此次在货贸文本取得重大进展.</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_argentina_new_president" target="bbc-mirror">马克里称将纠正上届政府的“错误”</a>
 </h2>
@@ -35,11 +35,17 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_us_travel_alert" target="bbc-mirror">美国发出全球旅游警报</a>
+</h2>
+<p>美国国务院声明称，近期有信息表明伊斯兰国、基地组织、极端组织“博科圣地”（Boko Haram）等正在持续“策划针对多个地区的恐怖袭击”。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_us_travel_alert" target="bbc-mirror">美国颁布全球旅游警报</a>
 </h2>
 <p>国务院声明称，近期有信息表明伊斯兰国、基地组织、极端组织“博科圣地”（Boko Haram）等正在持续“策划针对多个地区的恐怖袭击”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_belgium_fourth_suspect" target="bbc-mirror">比利时逮捕第四名嫌犯 巴黎再现自杀式炸弹</a>
 </h2>
@@ -63,13 +69,13 @@
 </h2>
 <p>习近平领导的中共中央给了胡耀邦一个结论，但是真正的胡耀邦只能通过民心民意复活，不可能通过中共中央复活。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151123_china_xinjiang_raid" target="bbc-mirror">中国警方在新疆行动中“使用火焰喷射器”</a>
 </h2>
 <p>一家中国军方报纸对日前在新疆打掉涉嫌暴恐团伙的行动进行了详细的介绍。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151123_france_air_strikes" target="bbc-mirror">法国战机首次从航母起飞轰炸伊斯兰国</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151123_uk_strike_brigades" target="bbc-mirror">英国计划建立两支“快速打击部队”</a>
 </h2>
 <p>英国计划在2025年前建立两支5千人的“快速打击部队”，可以迅速部署对付各类威胁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151123_coc_china_non-alignment_policy" target="bbc-mirror">大家谈中国：中国是否应该放弃不结盟政策？</a>
-</h2>
-<p>历史证明，军事同盟是导致战争和对抗的一个因素。而中国对地区安全的一个被忽略的贡献就是他一直在建立同美国对抗的军事同盟这点上保持了相当克制。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
