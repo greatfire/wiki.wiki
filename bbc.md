@@ -21,7 +21,7 @@
 </h2>
 <p>一系列的油罐车袭击表明美军在打击IS的战术上进行了改变。此前，由于担心可能对平民造成影响，盟军一直尽力避免涉及石油供应相关目标。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_us_travel_alert" target="bbc-mirror">美国颁布全球旅游警报</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>比利时联邦检察官称，当地警方正式批捕第四名巴黎连环袭击相关的嫌犯。这名不具名的嫌犯是周日全城大搜捕中逮捕的16人之一，其余15人已被释放。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151124_likunxue_chengdu_official_investigated" target="bbc-mirror">成都市委副书记李昆学被查 曾长期任公安局长</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>法国战斗机首次从新部署在地中海的戴高乐号航空母舰上执行任务，轰炸伊斯兰国目标。法国军方说，战斗机击中了在伊拉克境内的目标。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151123_france_air_strikes" target="bbc-mirror">法国战机首次从航母起飞轰炸伊斯国</a>
 </h2>
 <p>法国战斗机首次从新部署在地中海的戴高乐号航空母舰上执行任务，轰炸伊斯兰国目标。法国军方说，战斗机击中了在伊拉克境内的目标。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151123_uk_bbcws_funding_boost" target="bbc-mirror">BBC国际台将获英国政府大笔资助</a>
 </h2>
