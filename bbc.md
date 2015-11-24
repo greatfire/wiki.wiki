@@ -21,7 +21,7 @@
 </h2>
 <p>国务院声明称，近期有信息表明伊斯兰国、基地组织、极端组织“博科圣地”（Boko Haram）等正在持续“策划针对多个地区的恐怖袭击”。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_belgium_fourth_suspect" target="bbc-mirror">比利时逮捕第四名嫌犯 巴黎再现自杀式炸弹</a>
 </h2>
