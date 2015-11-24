@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_turkey_shot_down_russian_plane" target="bbc-mirror">土耳其“在叙利亚边境打下一架俄罗斯战机”</a>
+</h2>
+<p>俄罗斯国际文传电讯社援引俄国国防部说，一架苏-24战机在叙利亚北部坠毁，两名飞行员弹射逃生。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151124_taiwan_china_trade_negotiation" target="bbc-mirror">台湾称两岸货贸谈判＂取得重大进展＂</a>
 </h2>
 <p>两岸货品贸易协议在台北进行第十二轮谈判后仍未达最终共识，但台湾谈判代表说此次在货贸文本取得重大进展.</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>比利时联邦检察官称，当地警方正式批捕第四名巴黎连环袭击相关的嫌犯。这名不具名的嫌犯是周日全城大搜捕中逮捕的16人之一，其余15人已被释放。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151124_likunxue_chengdu_official_investigated" target="bbc-mirror">成都市委副书记李昆学被查 曾长期任公安局长</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151123_press_review" target="bbc-mirror">英媒：美中在亚太峰会上就南海发生争执</a>
 </h2>
 <p>《金融时报》报道说，南海争议持续造成紧张的时候，周末在亚太经合峰会上中国和美国在南海问题上彼此指责对方造成地区“军事化”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151123_uk_strike_brigades" target="bbc-mirror">英国计划建立两支“快速打击部队”</a>
-</h2>
-<p>英国计划在2025年前建立两支5千人的“快速打击部队”，可以迅速部署对付各类威胁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
