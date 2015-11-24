@@ -17,6 +17,62 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HB77?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄战机被土耳其击落 普京称“这是背后捅一刀”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）“我们的飞机在叙利亚境内被土耳其一架F16型战机发出的空对空导弹击落。飞机坠毁在距离土耳其边境4公里的叙利亚领土上”，普京在电视讲话中说。“我们的飞行员和飞机完全没有给土耳其造成威胁。”</p>
+<p>
+普京还称，土耳其击落俄罗斯战机是“背后捅一刀”，是“恐怖主义的帮凶”，并警告将有“严重后果”。</p>
+<p>
+<strong>土耳其空军击落俄战机</strong></p>
+<p>
+周二（11月24日）早晨，一架俄罗斯SU-24战斗机在叙利亚边境地带被土耳其空军击落。俄方两名飞行员在飞机坠毁前跳伞。对此，俄罗斯国防部已经召见土耳其驻俄使馆武官。</p>
+<p>
+安卡拉方面称，俄罗斯的战机侵犯了其领空。土耳其总理达武特奥卢（Ahmet Davutoglu）在事件后表示，土耳其有责任对任何侵犯其边界者采取行动。</p>
+<p>
+一名土耳其官员对路透社称，该国外交部已经召唤联合国安理会的五个常任理事国代表，对土耳其击落俄罗斯战机一事作简报。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18870637/18870500" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18870500_404,00.jpg" alt="Türkei Kampfjet f-16 " title="土耳其军方的F-16战斗机"></a>
+<p>土耳其军方的F-16战斗机</p>
+</div> <p>
+土耳其军方表示，在对侵犯土耳其领空的两架俄战机在5分钟内提出多次警告后，将其中一架击落。土耳其阿纳多卢通讯社（Anadolu）播出了一段飞机坠毁时的视频。视频中可以看到， 着火的飞机坠毁，两名飞行员跳伞逃生。</p>
+<p>
+<strong>一名飞行员恐已丧生</strong></p>
+<p>
+据路透社援引俄罗斯通讯社报道，俄方已派出直升机，寻找跳伞的飞行员。土耳其方面报道称，两名跳伞逃生的飞行员中的一名被叙利亚反对派抓获。</p>
+<p>
+据德新社消息，一个叙利亚反叛组织表示，一名跳伞逃生的飞行员已死。<span class="st">反叛组织“蒙面旅</span>”在网上发布了一个视频，其中可以看到一具身着制服的尸体，并称其死于“反叛力量之手”。这部视频的真实性目前还没有得到证实。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18870637/18873380" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18873380_401,00.jpg" alt="Türkei Syrien Kampfjet Russland Abschuss Grenzgebiet " title="俄罗斯SU-24战斗机被土耳其空军击落、坠毁"></a>
+<p>俄罗斯SU-24战斗机被土耳其空军击落、坠毁</p>
+</div> <p>
+据法新社援引叙利亚反对派方面消息，一名飞行员在跳伞时被反叛武装射杀，另一名飞行员目前下落不明。据美联社援引反叛势力发言人称，该组织正在寻找另一名俄战机飞行员。</p>
+<p>
+<strong>一架俄罗斯直升机也遭遇炮击</strong><br><br>
+据德新社援引叙利亚人权观察组织消息，叙利亚反叛力量还在该国西北部击中了一架俄罗斯直升机。该组织称，在遭遇炮击后，直升机紧急降落在叙利亚政府所控制的区域，目前没有伤亡消息。</p>
+<p>
+据叙利亚反对派称，直升机是在周二早晨俄罗斯战机被击落的区域受到反坦克武器攻击的。</p>
+<p>
+<strong>北约召开紧急会议</strong></p>
+<p>
+据美联社援引一名消息人士称，在土耳其的要求下，北约决定周二召开紧急会议。会议将在格林威治时间下午3点举行，“这个北约特别会议的目的是让土耳其向盟国汇报击落俄罗斯飞机一事”。</p>
+<p>
+在俄罗斯开始对叙利亚进行空袭后，土耳其方面曾多次指责俄方飞机侵犯土耳其领空，并向俄方提出警告，称会"毫不犹豫地击落侵犯该国领空的飞机"。</p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HBoU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众“尾气门”：奥迪承认安装违禁软件</a>
 </h2>
 <p>
@@ -373,7 +429,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HB8J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">反恐：继续警戒 继续搜捕 没有突破</a>
 </h2>
@@ -579,7 +635,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HB2E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美政府发布全球"旅行警告"</a>
 </h2>
@@ -845,75 +901,6 @@ rechts
 <p>
 2015年11月23日</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HApu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：从不相容到合作</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) <b>瑞士《新苏黎世报》</b>以"中国经济奇迹还没有远去"为题，认为今后中国经济将更加依靠消费，中国市场的进一步开放将增大其对投资者的吸引力。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%8B%89%E5%8A%A0%E5%BE%B7%E5%AF%B9%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E8%A1%A8%E7%A4%BA%E4%B9%90%E8%A7%82/a-18771930" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">拉加德对中国经济表示乐观</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>经济增长乏力，股市如过山车般地剧烈震荡，中国经济的发展是否已经走到了尽头？对此许多经济界人士给出了不同的回答。国际货币基金组织总裁拉加德表示，中国经济并非是一片糟糕愁云惨淡。 (09.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9B%BD%E4%BC%81%E6%94%B9%E9%9D%A9-%E8%84%B1%E8%83%8E%E6%8D%A2%E9%AA%A8%E8%B0%88%E4%BD%95%E5%AE%B9%E6%98%93/a-18712928" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国企改革 脱胎换骨谈何容易</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>国企改革方案揭开神秘面纱，北京计划通过引入私有资产投资来推进改革重组。由于经济数据仍不乐观，股市对改革蓝图的公布反应冷淡。 (14.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B9%84%E5%85%AC%E6%B2%B3%E4%BA%94%E5%9B%BD%E5%B0%86%E8%8E%B7%E6%97%A5%E6%9C%AC%E8%B5%84%E9%87%91%E6%8F%B4%E5%8A%A9/a-18561039" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“湄公河五国”将获日本资金援助</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>日本周六承诺向柬埔寨、老挝、缅甸、泰国以及越南提供总额为61亿美元的资金援助。日本希望此举能够促进本国的基础设施出口，并相应扩大在该地区的影响力。中国也同样在东南亚地区寻求扩大影响。 (04.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B6%85%E5%A4%A7%E5%9E%8B%E7%9A%84%E6%8B%A6%E6%B2%B3%E5%A4%A7%E5%9D%9D/a-17899186" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">超大型的拦河大坝</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国正在修建世界最高的拦河大坝。专栏作者泽林认为，这一工程在带来清洁能源的同时，也引发了邻国的愤怒。 (04.09.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-"本年度最让投资者担心的话题莫过于中国的经济形势。长期以来，中国经济都被认为是全球增长的引擎。而在过去的几个月间，中国经济明显疲软。瑞士企业也能从订单减少中体会到这一点。瑞士的经理们都在抱怨中国业务不再像以前那样兴旺。但是，中国经济的降温到底有多快？这一疲软期又将持续多久？"</p>
-<p>
-文章接着指出，中国经济正面临着转型，这其中就蕴藏着机遇。"中共有着雄心勃勃的经济规划。工业与信息化部长苗圩希望，到2025年前，中国的工业化程度可以达到德国以及日本在工业化起步时的水平。按照这一构想，中国应当成为全球十大生产基地之一。由于工资成本逐年上升、劳动力日益紧缺，一些省份已经宣布将促进机器人取代人工。分析人士指出，中共希望引入基于网络的生产模式，并为此购买国外的技术。"</p>
-<p>
-<b>《新德意志报》</b>则将目光投向了东南亚，注意到中国正在当地积极活动，建立了澜沧江-湄公河对话合作机制。</p>
-<p>
-"新生的婴儿'澜沧江-湄公河对话合作机制'在昆明睁开了眼睛。六个沿岸国家的外长上星期首次正式会晤。这一合作机制囊括了从定期峰会到具体技术层面的多项内容。"</p>
-<p>
-"该机制的内容包括加强在政治安全、经济和可持续发展、社会人文三个重点领域的合作。同时，还将进一步促进民众间的直接交流。78个旨在改善跨境基础设施、扩大合作生产的具体项目将是经济合作的初步成果。同时，合作机制还兼顾水资源的可持续利用，并共同抗击贫困。为实现这些目标，签署国将从国际机构以及开发银行获得资金。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18869570/16807467" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16807467_404,00.jpg" alt="Wasserkraft Mekong" title="澜沧江上的云南漫湾水电站"></a>
-<p>澜沧江上的云南漫湾水电站</p>
-</div> <p>
-"在这一新合作平台中，中国则以领导者的姿态出现。尽管泰国多少还在坚称合作机制是他们的主意，但是北京方面却全力、有针对性地操办此事，没有人会怀疑中国的野心。以大国为核心的合作体系更容易掌控；而分析人士指出，之前的合作平台总是全面排除政治合作。这有可能是历史的原因。曾经不相容的政体，逐步从共存走向合作。现在，澜沧江-湄公河合作机制将中国、老挝、越南这三个名义上依然是共产主义的国家与中间政党执政的柬埔寨王国、刚刚民主觉醒的缅甸以及军政府统治的泰国拉到了一起。"</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
