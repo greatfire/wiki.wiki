@@ -57,7 +57,7 @@
 </h2>
 <p>记者重返巴黎，感受不安和恐惧、低调和坚韧。世界今非昔比，生活仍在继续。不变的旧景中，巴黎人或许可以找到些许安慰？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/11/151124_hkreview_political_democratic_game" target="bbc-mirror">香港观察：改变香港政治生态的民主游戏</a>
 </h2>
