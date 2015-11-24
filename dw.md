@@ -17,6 +17,94 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HB1m?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">律师：高瑜案二审周四宣判</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）高瑜的代理律师尚宝军向德国之声表示，当地时间周二上午9点，高瑜案二审在北京高级人民法院开庭。当天庭审过程约一个小时。"很正常的走程序，法庭调查、辩论、最后陈述，之后合议庭合议，择期宣判"。</p>
+<p>
+另据尚宝军透露，法庭将在周四上午9点宣布二审结果。由于本案不公开审理，在此之前他无法向外界进一步透露相关案情。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%91%BC%E5%90%81%E6%94%B9%E5%88%A4%E9%AB%98%E7%91%9C%E6%97%A0%E7%BD%AA/a-18869623" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国之声呼吁改判高瑜无罪</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>三次延期后，中国法院预计将于本周二（11月24日）对德国之声自由撰稿人高瑜进行二审。德国之声台长林堡（Peter Limbourg）再次对中国司法部门对待这位71岁女记者的做法予以批评。 (23.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%AB%98%E7%91%9C%E6%A1%88%E4%BA%8C%E5%AE%A1%E5%91%A8%E4%BA%8C%E5%BC%80%E5%BA%AD/a-18867415" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">高瑜案二审周二开庭</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国资深记者高瑜所涉及的“为境外非法提供国家秘密”案二审于周二开庭。高瑜的代理律师尚宝军在接受德国之声采访时表示，二审判决不排除轻判甚至改判无罪的可能性。 (22.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BA%BA%E6%9D%83%E7%BB%84%E7%BB%87%E4%B8%AD%E5%9B%BD%E6%99%AE%E9%81%8D%E5%AD%98%E5%9C%A8%E9%85%B7%E5%88%91-%E5%AB%8C%E7%8A%AF%E5%BE%8B%E5%B8%88%E9%83%BD%E9%81%AD%E6%AE%83/a-18844566" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">人权组织:中国普遍存在酷刑 嫌犯律师都遭殃 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>人权组织"大赦国际"周四发布的一份报告指出，犯罪嫌疑人遭到警方严刑逼供的现象在中国普遍存在，而处理一些敏感案件的律师也遭到殴打。律师尚宝军接受本台采访时表示，尤其是在上级要求限时破案时，刑讯逼供的情况更多。 (12.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%AB%98%E7%91%9C%E6%A1%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E5%BB%B6%E6%9C%9F-%E5%BE%8B%E5%B8%88%E4%BC%9A%E9%9D%A2/a-18778419" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">高瑜案第三次延期 律师会面</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国资深记者高瑜的案件二审再次延期三个月。其律师表示，年届七旬的高瑜近日突发心脏病，连续输液七天，心脏病发病频率越来越高。 (13.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E9%AB%98%E7%91%9C%E5%81%A5%E5%BA%B7%E7%8A%B6%E5%86%B5%E4%B8%8D%E4%BD%B3-%E5%B0%86%E6%8F%90%E5%8F%96%E4%BF%9D%E5%80%99%E5%AE%A1/a-18615391" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：高瑜健康状况不佳 将提取保候审</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国资深记者高瑜传出在狱中健康恶化的情况。其代理律师莫少平对德国之声表示，高瑜目前身体状况不佳，接受全面体检后查出脖子两侧淋巴出现病变，将尽快向法院为其提出取保候审。 (29.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%AB%98%E7%91%9C%E5%81%A5%E5%BA%B7%E7%8A%B6%E5%86%B5%E6%81%B6%E5%8C%96-%E5%BD%93%E5%B1%80%E8%A6%81%E6%B1%82%E6%92%A4%E6%8D%A2%E5%BE%8B%E5%B8%88/a-18615459" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">高瑜健康状况恶化 当局要求撤换律师</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>身陷囹圄的中国资深记者高瑜再传健康恶化的消息。其代理律师表示，高瑜经过体检后发现脖子两侧出现淋巴病变，心血管出现梗塞痕迹。高瑜还向律师透露，公安机关要求她更换律师。 (29.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>此外尚宝军表示，71岁的高瑜在出庭时身体情况还可以，"情绪也平静，应该说是正常地走完了开庭过程"。</p>
+<p>
+尚宝军在此前接受德国之声采访时曾分析称，二审判决结果将比一审判决更轻，甚至不排除无罪判决的可能。二审开庭之后，他依然维持这一判断。</p>
+<p>
+<b>二审三次延期</b></p>
+<p>
+2014年，高瑜遭中国当局逮捕，一年后被一审判处7年监禁，罪名是"为境外非法提供国家秘密"。中国央视还曾播出高瑜所谓的"认罪视频"，但高瑜此后通过律师表示，是在官方逼迫下"认罪"。</p>
+<p>
+虽然官方从未透露高瑜到底泄露了哪些国家机密，但一般认为，对她的判刑与中共中央办公厅下发到地、师级的2013年九号文件有关。该文件正式名称为《关于当前意识形态领域情况的通报》，其中要求对"西方民主宪政"思潮等七大危险提高警惕，防止政权遭"颠覆"。</p>
+<p>
+在周二开庭之前，高瑜一案的二审经历
+<a href="http://dw.com/zh/%E9%AB%98%E7%91%9C%E6%A1%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E5%BB%B6%E6%9C%9F-%E5%BE%8B%E5%B8%88%E4%BC%9A%E9%9D%A2/a-18778419">三次延期</a>
+。高瑜被关押期间多次传出
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E9%AB%98%E7%91%9C%E5%81%A5%E5%BA%B7%E7%8A%B6%E5%86%B5%E4%B8%8D%E4%BD%B3-%E5%B0%86%E6%8F%90%E5%8F%96%E4%BF%9D%E5%80%99%E5%AE%A1/a-18615391">身体健康状况恶化</a>
+的消息，她本人多年患有心脏疾病和美尼尔综合症等。</p>
+<p>
+高瑜是德国之声自由撰稿人，被捕前时常为"北京观察"等栏目供稿。在二审开庭之前，德国之声台长林堡发表声明，
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%91%BC%E5%90%81%E6%94%B9%E5%88%A4%E9%AB%98%E7%91%9C%E6%97%A0%E7%BD%AA/a-18869623">希望法院尽快释放高瑜</a>
+。林堡表示，"希望中国领导人最终认识到，对她判处这样严厉的徒刑是可耻的"。</p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HAyU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德黑兰支持普京打击恐怖组织伊斯兰国</a>
 </h2>
 <p>
@@ -81,7 +169,7 @@ rechts
 谷歌官方暂时没有对重返中国的消息置评。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HAwz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国犹太人中央理事会要求限制来德难民人数</a>
 </h2>
@@ -687,26 +775,6 @@ rechts
 目前，比利时安全理事会和专家还在讨论是否延长布鲁塞尔最高恐怖袭击警告的时效。该国其它地区实行的是第3级恐袭警告。</p>
 
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HAOi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">占领后香港首场大型选举 146万人投票创新高</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）这届香港区议会有458个议席，扣除27名当然议员及在无对手下自动当选的68名议员，馀下363席由312万选民用单议席单票制方式选出。全日投票情况都较上届踊跃，每小时公布的投票率均高於上届，至晚上8时半，距离结束投票还有两小时，投票人数已超越上届约120万人，投票率突破40%，结果全日计整体投票率约47%，超越2003年的44.1%，创历史新高。<br><br>
-投票率达47%　高於2003年七一后<br><br>
-选举前的一周，不论建制泛民及学者均形容气氛较往年平淡，但到周日的投票日，选战气氛却变得热烈。至截稿前，各个选区进入点票阶段。而香港大学民意研究计划在投票结束後，公布在多个选区票站外的民意调查结果，发现多个泛民与建制竞争激烈选区，均出现"机会均等"的情况。<br><br>
-香港特区行政长官梁振英在投票结束後巡视票站，此後他表示对於投票率高，与客观情况是今届要竞逐议席的数目，较上届多一成有关，又指市民踊跃投票，显示市民重视区议会职能。<br><br>
-香港中文大学政治与行政学系系主任马岳分析，高投票率或与占领运动有关，除了俗称“首投族“的年轻人因占领投票，同时相信不少市民眼见近年香港核心价值受到冲击，因而出来投票。不过，由於建制派亦有动员对占领运动反感的人出来投票，因此高投票率有利於泛民抑或建制，结果未揭盅，仍是未知之数。<br><br>
-多区"机会均等"　建制泛民难料选情<br><br>
-宏观这场选战，选情最激烈之一是屯门乐翠选区，现任区议员兼民主党立法会议员何俊仁争取连任，但就面对另外5名对手，他形容今次选情最激烈，希望当选保住泛民声音。他的主要对手是有乡事及建制派支持的何君尧，获前民政事务局局长蓝鸿震及立法会议员马逢国等人，到场为他拉票。当区候选人还有“热血公民”组织的郑松泰丶沈锦添丶张永伟丶阮伟忠。候选人助选团在街上拉票时，一度发生口角推撞，要由警员调停。<br><br>
-此外，多名立法会议员锐意争取明年立法会选举“超级区议会“议席的入场券，必先要当选今届区议员才有资格，选情亦为紧张。其中民协立法会议员冯检基争取在深水埗丽阁连任，该区投票率一直高於整体投票率，他的对手分别是获建制两大党派民建联及工联会支持的陈颖欣，以及前党友黄仲棋，三人全日大打“告急“牌。至於在东区小西湾选区，工联会王国兴与人民力量谭得志的支持者，多次发生口角，同区另一候选人为朱日安。<br><br>
-港媒：有组织接载长者到票站投票<br><br>
-继上届区议会选举触发种票疑云，传媒揭发有前往投票长者掌心有候选人号码标记的事件。多间香港媒体再次发现长者被带到票站投票的情况。其中香港《now新闻台》报道，在该选区票站发现有人多次，带同其他投票的长者来回进出，并怀疑将写有候选人号码的纸长交予长者，但有关人士拒绝回应。<br><br>
-另外，据香港《苹果日报》丶《有线电视》及《南华早报》报道，居住安老院舍的长者被人接载前往票站投票。其中《南华早报》报道，在九龙红磡选区，有长者称在“义工“陪同下，由私家车接送到票站投票，但长者称不认识任何一名候选人，只是有年轻人教导他们把票投给指定候选人。《苹果日报》记者亦在同区发现，有中港车牌私家车接送长者到票站投票，又在大埔区发现有人从安老院舍带长者投票後不顾而去。<br><br>
-香港选举管理委员会就选举投票日，接获逾千宗投诉，主要与选举广告及拉票有关。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
