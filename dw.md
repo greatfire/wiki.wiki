@@ -41,7 +41,7 @@
 斯托尔滕贝格还强调说，此前他已经多次表达了对俄方在北约边界附近采取军事干涉行动的担忧。他指出，这件事也显示出相互协商对于避免此类事件发生有多么得重要。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HC2H?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其击落俄战机  美德作出表态</a>
 </h2>
@@ -645,7 +645,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HB6z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国又一省级官员"受组织调查"</a>
 </h2>
