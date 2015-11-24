@@ -21,7 +21,7 @@
 </h2>
 <p>两岸货品贸易协议在台北进行第十二轮谈判后仍未达最终共识，但台湾谈判代表说此次在货贸文本取得重大进展.</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_argentina_new_president" target="bbc-mirror">马克里称将纠正上届政府的“错误”</a>
 </h2>
