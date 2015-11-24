@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_us_travel_alert" target="bbc-mirror">美国颁布全球旅游警报</a>
+</h2>
+<p>国务院声明称，近期有信息表明伊斯兰国、基地组织、极端组织“博科圣地”（Boko Haram）等正在持续“策划针对多个地区的恐怖袭击”。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_belgium_fourth_suspect" target="bbc-mirror">比利时逮捕第四名嫌犯 巴黎再现自杀式炸弹</a>
 </h2>
 <p>比利时联邦检察官称，当地警方正式批捕第四名巴黎连环袭击相关的嫌犯。这名不具名的嫌犯是周日全城大搜捕中逮捕的16人之一，其余15人已被释放。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151123_yasukuni_shrine_blast" target="bbc-mirror">日本靖国神社一公厕发生小型爆炸</a>
 </h2>
 <p>爆炸没有导致伤亡，但厕所的屋顶、地板和墙体受损。爆炸原因目前尚不清楚。警方怀疑这起爆炸是专门针对靖国神社的破坏行为。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151123_fooc_mali_peacekeeping" target="bbc-mirror">记者来鸿：马里—维和难于上青天？</a>
-</h2>
-<p>茫茫大漠，地球上最不宜居的地方，成了圣战者、走私犯、强盗、人蛇的乐园。马里酒店遇袭，凸显联合国维和任务之艰巨、危险。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
