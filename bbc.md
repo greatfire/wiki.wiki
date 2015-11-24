@@ -39,13 +39,19 @@
 </h2>
 <p>习近平领导的中共中央给了胡耀邦一个结论，但是真正的胡耀邦只能通过民心民意复活，不可能通过中共中央复活。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151123_china_xinjiang_raid" target="bbc-mirror">中国警方在新疆行动中“使用火焰喷射器”</a>
 </h2>
 <p>一家中国军方报纸对日前在新疆打掉涉嫌暴恐团伙的行动进行了详细的介绍。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151123_france_air_strikes" target="bbc-mirror">法国战机首次从航母起飞轰炸伊斯兰国</a>
+</h2>
+<p>法国战斗机首次从新部署在地中海的戴高乐号航空母舰上执行任务，轰炸伊斯兰国目标。法国军方说，战斗机击中了在伊拉克境内的目标。</p>
+<p>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151123_france_air_strikes" target="bbc-mirror">法国战机首次从航母起飞轰炸伊斯国</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>为加强对俄罗斯、朝鲜、中东和非洲的新闻覆盖，英国政府计划将每年给BBC国际台投入8500万英镑。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151123_world_pfizer_deal" target="bbc-mirror">辉瑞制药千亿美元收购肉毒杆菌生产商</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151123_fooc_mali_peacekeeping" target="bbc-mirror">记者来鸿：马里—维和难于上青天？</a>
 </h2>
 <p>茫茫大漠，地球上最不宜居的地方，成了圣战者、走私犯、强盗、人蛇的乐园。马里酒店遇袭，凸显联合国维和任务之艰巨、危险。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151123_profile_argentina_elected_president" target="bbc-mirror">新闻人物：从首富之子成阿根廷总统的马克里</a>
-</h2>
-<p>马克里此次在总统大选中胜出，意味已经垄断阿根廷政坛长达12年之久的执政党宣告下台。但马克里也将立即面对不少挑战，首要任务就是要推行经济改革。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
