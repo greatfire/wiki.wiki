@@ -27,7 +27,7 @@
 </h2>
 <p>阿根廷候任总统毛里西奥‧马克里（Mauricio Macri）说，他会导正上届政府的“错误”，例如控制货币的一些措施。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_us_airforce_destroy_oil_trucks_is" target="bbc-mirror">打击IS 美国持续空袭叙利亚境内油罐车</a>
 </h2>
