@@ -122,7 +122,7 @@
 </h2>
 <p>加州旱灾持续到第四年。各地对政府节水政策的执行体现出鲜明的贫富差异：工薪阶层努力节约，仍然收到罚单，富豪之家却继续享受护城河一般的游泳池。                Monica Almeida/The New York Times                                                    Monica Almeida/The New York Times                    加州苹果谷的临时市长巴尔布·斯坦顿。尽管用水节约，但该市很多居民仍面临用水附加罚款。她形容洛杉矶的夫人时说，“他们有可观的可支配收入，却根本不节约用水。”...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151122/cc22myanmar/" target="nyt-mirror">缅甸玉石矿场山体滑坡，约100人遇难</a>
 </h2>
