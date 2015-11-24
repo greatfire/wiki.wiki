@@ -58,7 +58,7 @@ rechts
 <em>[摘编自其他媒体的内容，不代表德国之声的立场与观点]</em></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HB77?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄战机被土耳其击落 普京称“这是背后捅一刀”</a>
 </h2>
@@ -710,7 +710,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HB1m?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">律师：高瑜案二审周四宣判</a>
 </h2>

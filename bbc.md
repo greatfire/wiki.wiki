@@ -57,7 +57,7 @@
 </h2>
 <p>越南周二（24日）通过法律 ，将承认变性人（transgender）以及变性人的相关权利。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151124_hongkong_district_council_election_vioters" target="bbc-mirror">人生第一票：港区议会选举中的女性“首投族”</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>两岸货品贸易协议在台北进行第十二轮谈判后仍未达最终共识，但台湾谈判代表说此次在货贸文本取得重大进展.</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_argentina_new_president" target="bbc-mirror">马克里称将纠正上届政府的“错误”</a>
 </h2>
