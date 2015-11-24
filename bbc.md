@@ -33,7 +33,7 @@
 </h2>
 <p>2016年1月16日，台湾将举行下一任总统大选。BBC中文网在台湾走访了近十位来自不同出生背景并已在社会工作4到5年的年轻一族，探究他们对此次大选的看法。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_kimchi_unesco" target="bbc-mirror">朝鲜向联合国申请将朝鲜泡菜列入文化遗产</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>记者重返巴黎，感受不安和恐惧、低调和坚韧。世界今非昔比，生活仍在继续。不变的旧景中，巴黎人或许可以找到些许安慰？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/11/151124_hkreview_political_democratic_game" target="bbc-mirror">香港观察：改变香港政治生态的民主游戏</a>
 </h2>
