@@ -27,7 +27,7 @@
 </h2>
 <p>香港区议会选举投票率创下新高，今年登记做选民的人数也较去年高出两倍以上。BBC中文网访问了年龄从20岁到64岁的“首投族”，她们大部份表示“占中”促使她们投下人生第一票。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_thailand_blast_suspects" target="bbc-mirror">泰国法院起诉两名涉曼谷爆炸疑犯</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>北京高院当天上午以不公开审理方式对高瑜一案进行了二审。本周四早上9点此案将进行公开宣判。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151124_coc_families_subordinate" target="bbc-mirror">大家谈中国：管好“家属下属”为何如此重要？</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>比利时联邦检察官称，当地警方正式批捕第四名巴黎连环袭击相关的嫌犯。这名不具名的嫌犯是周日全城大搜捕中逮捕的16人之一，其余15人已被释放。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151124_likunxue_chengdu_official_investigated" target="bbc-mirror">成都市委副书记李昆学被查 曾长期任公安局长</a>
 </h2>
