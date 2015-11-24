@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_thailand_blast_suspects" target="bbc-mirror">泰国法院起诉两名涉曼谷爆炸疑犯</a>
+</h2>
+<p>泰国警方说，爆炸是为了报复泰国打击人口走私活动，他们说这与泰国7月份把109名维吾尔族穆斯林遣返回中国“没有关系”。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_europe_far_right_hsiaohung_pai" target="bbc-mirror">观点：欧洲面临极右势力主流化危机</a>
+</h2>
+<p>巴黎恐怖袭击的那一夜，电视荧幕前的英国人在惊愕困惑中度过。有人回不过神，有种“911”的似乎难以辨识真伪的恍惚感。也有人直接情绪反应，无法克制愤怒，必须迅速找寻代罪羔羊。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151124_gaoyu_second_sentence" target="bbc-mirror">中国记者高瑜“泄密”案周四公布终审判决</a>
+</h2>
+<p>北京高院当天上午以不公开审理方式对高瑜一案进行了二审。本周四早上9点此案将进行公开宣判。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151124_coc_families_subordinate" target="bbc-mirror">大家谈中国：管好“家属下属”为何如此重要？</a>
 </h2>
 <p>领导干部只有管好下属和家属，才会让自己身边少些诱惑，才有清清白白为官的可能性。只有管好下属和家属，才能做到身正不怕影子歪。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151123_uk_bbcws_funding_boost" target="bbc-mirror">BBC国际台将获英国政府大笔资助</a>
 </h2>
 <p>为加强对俄罗斯、朝鲜、中东和非洲的新闻覆盖，英国政府计划将每年给BBC国际台投入8500万英镑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151123_world_pfizer_deal" target="bbc-mirror">辉瑞制药千亿美元收购肉毒杆菌生产商</a>
-</h2>
-<p>美国医药巨头辉瑞制药将以1600亿美元价格收购生产肉毒杆菌的“厄勒根”公司。该并购案创下世界医药史上最大一笔交易。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151123_dmg_ebc_taiwan" target="bbc-mirror">疑有中资背景  台湾或“从严审查”东森收购案</a>
-</h2>
-<p>台湾表示要从严审查美国媒体商人丹密茨对台湾东森电视集团的收购案。早些时候，这项收购提议引发了中资背景猜疑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151123_vid_sara_jane" target="bbc-mirror">巾帼百名系列：香港瑞雅礼仪创始人何佩嵘</a>
-</h2>
-<p>巾帼百名系列：香港瑞雅礼仪创始人何佩嵘</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
