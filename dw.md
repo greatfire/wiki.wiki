@@ -47,7 +47,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HB1m?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">律师：高瑜案二审周四宣判</a>
 </h2>
@@ -158,7 +158,7 @@
 同俄罗斯一样，伊朗也支持叙利亚总统阿萨德。德黑兰方面认为，对阿萨德个人去留问题的讨论只会给伊斯兰国继续壮大的机会，同时也会造成更多的难民涌入欧洲，并造成更多类似巴黎连环恐怖袭击案那样的案例。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HAxg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">谷歌将悄悄回归中国？</a>
 </h2>
