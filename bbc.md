@@ -21,7 +21,7 @@
 </h2>
 <p>比利时联邦检察官称，当地警方正式批捕第四名巴黎连环袭击相关的嫌犯。这名不具名的嫌犯是周日全城大搜捕中逮捕的16人之一，其余15人已被释放。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151124_likunxue_chengdu_official_investigated" target="bbc-mirror">成都市委副书记李昆学被查 曾长期任公安局长</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>台湾表示要从严审查美国媒体商人丹密茨对台湾东森电视集团的收购案。早些时候，这项收购提议引发了中资背景猜疑。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151123_vid_sara_jane" target="bbc-mirror">巾帼百名系列：香港瑞雅礼仪创始人何佩嵘</a>
 </h2>
