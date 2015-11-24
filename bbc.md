@@ -51,7 +51,7 @@
 </h2>
 <p>香港区议会选举投票率创下新高，今年登记做选民的人数也较去年高出两倍以上。BBC中文网访问了年龄从20岁到64岁的“首投族”，她们大部份表示“占中”促使她们投下人生第一票。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_thailand_blast_suspects" target="bbc-mirror">泰国法院起诉两名涉曼谷爆炸疑犯</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>北京高院当天上午以不公开审理方式对高瑜一案进行了二审。本周四早上9点此案将进行公开宣判。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151124_press" target="bbc-mirror">南中国海纠纷能靠多边对话解决吗？</a>
 </h2>
