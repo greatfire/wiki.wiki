@@ -51,7 +51,7 @@
 </h2>
 <p>比利时总理米歇尔说，首都布鲁塞尔地区至少将再维持4级最高戒备状态一个星期。但是从星期三开始，学校重新开学，首都的地铁也将重新运行。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151123_opinion_xijinping_huyaobang" target="bbc-mirror">观点：解析习近平纪念胡耀邦讲话的含义</a>
 </h2>
