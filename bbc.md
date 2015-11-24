@@ -27,13 +27,13 @@
 </h2>
 <p>习近平领导的中共中央给了胡耀邦一个结论，但是真正的胡耀邦只能通过民心民意复活，不可能通过中共中央复活。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151123_china_xinjiang_raid" target="bbc-mirror">中国警方在新疆行动中“使用火焰喷射器”</a>
 </h2>
 <p>一家中国军方报纸对日前在新疆打掉涉嫌暴恐团伙的行动进行了详细的介绍。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151123_france_air_strikes" target="bbc-mirror">法国战机首次从航母起飞轰炸伊斯国</a>
 </h2>
