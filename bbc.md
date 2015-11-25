@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_tw_is_being_named" target="bbc-mirror">台湾遭伊斯兰国点名引起不同反应</a>
+</h2>
+<p>台湾在遭到伊斯兰国点名为全球反伊斯兰国的成员之一后在台引起不同反应，官方则说人们对此无需恐慌。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151125_alibaba_schina_morning_post" target="bbc-mirror">阿里巴巴集团“正在洽购”香港《南华早报》</a>
 </h2>
 <p>香港《南华早报》多名不愿透露姓名的消息人士对BBC中文网证实，中国著名富豪马云控制的电子商务集团阿里巴巴的确正在洽谈收购这份英文报章。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>俄罗斯驻法大使透露，被土耳其击落的俄国战机的一名飞行员在跳伞逃生后被叙利亚军队营救。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151125_fooc_skorea_pretending_to_un_nkorea" target="bbc-mirror">记者来鸿：假装管理朝鲜的44名韩国人</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_climate_change_paris_obama_xi_modi" target="bbc-mirror">奥巴马将在巴黎气候大会与习近平和莫迪会晤</a>
 </h2>
 <p>美国白宫说，美国总统奥巴马将在巴黎气候大会召开首日与中国国家主席习近平和印度总理莫迪会面。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151124_china_cloning_factory" target="bbc-mirror">中国建全世界最大动物克隆工厂引起争议</a>
-</h2>
-<p>据中国媒体报道，这座克隆工厂将在明年投产，最初实现年产10万个牛胚胎，随后实现年产100万个牛胚胎的目标。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
