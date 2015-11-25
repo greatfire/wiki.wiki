@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_us_syria_" target="bbc-mirror">美反恐专家：美无意派大量地面部队到叙利亚</a>
+</h2>
+<p>法国总统奥朗德周二（11月24日）访问华盛顿，在白宫与美国总统奥巴马谈反恐合作，共同打击“伊斯兰国”极端组织。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151125_taiwan_election_eric-chu_jennifer_wang" target="bbc-mirror">台湾大选：朱立伦王如玄登记参选正副总统</a>
 </h2>
 <p>国民党总统参选人朱立伦和副总统参选人王如玄星期三（11月25日）上午前往中央选举委员会，登记参选正、副总统。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>俄罗斯一架苏-24战机星期二（11月24日）在叙利亚和土耳其边界地区被土耳其击落，这是半个世纪以来首次有一个北约成员国击落一架俄罗斯战机。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_paris_attack_new_suspect" target="bbc-mirror">巴黎恐袭：袭击者头目当时在巴塔克兰剧院</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151124_gaoyu_second_sentence" target="bbc-mirror">中国记者高瑜“泄密”案周四公布终审判决</a>
 </h2>
 <p>北京高院当天上午以不公开审理方式对高瑜一案进行了二审。本周四早上9点此案将进行公开宣判。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151124_press" target="bbc-mirror">南中国海纠纷能靠多边对话解决吗？</a>
-</h2>
-<p>每日电讯报的专家点评说，面对中国在南中国海的主权声称，东盟国家软弱的多边谈判政策只能把水搅得更浑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
