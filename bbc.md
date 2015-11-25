@@ -21,7 +21,7 @@
 </h2>
 <p>国民党总统参选人朱立伦和副总统参选人王如玄星期三（11月25日）上午前往中央选举委员会，登记参选正、副总统。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_climate_change_paris_obama_xi_modi" target="bbc-mirror">奥巴马将在巴黎气候大会与习近平和莫迪会晤</a>
 </h2>
