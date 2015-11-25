@@ -21,7 +21,7 @@
 </h2>
 <p>国民党总统参选人朱立伦和副总统参选人王如玄星期三（11月25日）上午前往中央选举委员会，登记参选正、副总统。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_hollande_obama_meeting_is" target="bbc-mirror">奥朗德与奥巴马宣布加强打击“伊斯兰国”</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>检察官说，被怀疑是巴黎袭击首犯的嫌疑人当时在巴塔克兰剧院。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_paris_attack_new_suspect" target="bbc-mirror">巴黎恐袭：比利时通缉新嫌疑人阿布里尼</a>
 </h2>
 <p>比利时法官签发了欧洲和国际逮捕令通缉名为穆罕默德·阿布里尼（Mohamed Abrini）的涉嫌巴黎袭击的30岁的嫌疑人。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_police_black_murder" target="bbc-mirror">枪杀黑人青年的美国白人警察被控谋杀</a>
 </h2>
