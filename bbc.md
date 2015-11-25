@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_hongkong_fans_fifa_investigation" target="bbc-mirror">国际足联再就香港球迷嘘声事件展开调查</a>
+</h2>
+<p>香港足球代表队主场对阵中国国家队的世界杯预选赛中再现倒彩，世界足球最高管理机构正在展开调查。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_us_syria_" target="bbc-mirror">美反恐专家：美无意派大量地面部队到叙利亚</a>
 </h2>
 <p>法国总统奥朗德周二（11月24日）访问华盛顿，在白宫与美国总统奥巴马谈反恐合作，共同打击“伊斯兰国”极端组织。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>美国白宫说，美国总统奥巴马将在巴黎气候大会召开首日与中国国家主席习近平和印度总理莫迪会面。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151124_china_cloning_factory" target="bbc-mirror">中国建全世界最大动物克隆工厂引起争议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_vietnam_recognizes_transgender" target="bbc-mirror">越南通过法律将承认变性人及其相关权利</a>
 </h2>
 <p>越南周二（24日）通过法律 ，将承认变性人（transgender）以及变性人的相关权利。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151124_hongkong_district_council_election_vioters" target="bbc-mirror">人生第一票：港区议会选举中的女性“首投族”</a>
-</h2>
-<p>香港区议会选举投票率创下新高，今年登记做选民的人数也较去年高出两倍以上。BBC中文网访问了年龄从20岁到64岁的“首投族”，她们大部份表示“占中”促使她们投下人生第一票。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
