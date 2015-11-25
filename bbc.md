@@ -23,6 +23,18 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151125_vid_taiwan_chiang_wan_an" target="bbc-mirror">视频：参加选举的蒋家第四代--蒋万安</a>
+</h2>
+<p>蒋万安是蒋介石家族中唯一有意参政的后代，他的父亲蒋孝严是蒋经国庶出的儿子，也曾经当选立法委员，但是四年前党内初选失利，现在已经淡出政坛。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151125_china_judge" target="bbc-mirror">法官给情人写七封离婚保证书 盖法庭公章</a>
+</h2>
+<p>江苏丰县法官黄涛向媒体承认，保证书确是其所写，不过指称公章是情人偷盖的。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151125_press_review" target="bbc-mirror">英媒：让机器人伴儿快乐成长？</a>
 </h2>
 <p>《泰晤士报》星期三（25日）刊登一篇文章说，机器人玩具让中国的独生子女不再孤独。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>俄罗斯驻法大使透露，被土耳其击落的俄国战机的一名飞行员在跳伞逃生后被叙利亚军队营救。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151125_fooc_skorea_pretending_to_un_nkorea" target="bbc-mirror">记者来鸿：假装管理朝鲜的44名韩国人</a>
 </h2>
@@ -93,13 +105,13 @@
 </h2>
 <p>张琳琳是“羚羊早安”围巾品牌的创始人，她经历了互联网早期创业时中国社会大环境的不理解和贷款难等问题。关于事业与家庭，事业与学业，张琳琳现在似乎平衡得恰到好处。在她眼里，“创业”过的人又有着一种怎样的气质？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151125_video_100_women_zhanglinlin" target="bbc-mirror">巾帼百名系列：羚羊早安创始人张琳琳谈女性创业</a>
 </h2>
 <p>张琳琳是“羚羊早安”围巾品牌的创始人，关于事业与家庭，事业与学业，张琳琳现在似乎平衡得恰到好处。在她眼里，创业过的人又有着一种怎样的气质？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_hollande_obama_meeting_is" target="bbc-mirror">奥朗德与奥巴马宣布加强打击“伊斯兰国”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/11/151125_focusonchina_cop21" target="bbc-mirror">透视中国：巴黎峰会中国举措将受关注</a>
 </h2>
 <p>巴黎全球气候变化峰会召开在即，作为经济发展迅速的全球最大碳排放国，中国的态度是各国关注的焦点之一。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_turkey_russia_plane_pilots" target="bbc-mirror">被土击落俄战机两名机员之一据信已死亡</a>
-</h2>
-<p>俄罗斯一架苏-24战机星期二（11月24日）在叙利亚和土耳其边界地区被土耳其击落，这是半个世纪以来首次有一个北约成员国击落一架俄罗斯战机。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_paris_attack_new_suspect" target="bbc-mirror">巴黎恐袭：袭击者头目当时在巴塔克兰剧院</a>
-</h2>
-<p>检察官说，被怀疑是巴黎袭击首犯的嫌疑人当时在巴塔克兰剧院。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
