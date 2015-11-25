@@ -62,7 +62,7 @@
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HCOX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">普京证实被击落战机的一名飞行员获救</a>
 </h2>
@@ -231,7 +231,7 @@
 在这一专项行动中，大批维吾尔人受到审讯和判刑。人权组织对这一强力打压政策予以谴责。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HCB1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平将在巴黎气候峰会上发言</a>
 </h2>
@@ -272,7 +272,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HCAM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海仲裁案审理拉开帷幕</a>
 </h2>
