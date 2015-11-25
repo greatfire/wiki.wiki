@@ -105,7 +105,7 @@
 </h2>
 <p>法国总统奥朗德周二（11月24日）访问华盛顿，在白宫与美国总统奥巴马谈反恐合作，共同打击“伊斯兰国”极端组织。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151125_taiwan_election_eric-chu_jennifer_wang" target="bbc-mirror">台湾大选：朱立伦王如玄登记参选正副总统</a>
 </h2>
