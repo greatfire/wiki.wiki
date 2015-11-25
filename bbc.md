@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/11/151125_scmp_purchase_confirmation" target="bbc-mirror">《南华早报》承认有人正接洽收购其股份</a>
+</h2>
+<p>香港《南华早报》所属的传媒集团总裁胡以晨已经证实，有人有兴趣购买该集团包括《南华早报》在内的媒体业务并进行了初步接触，但他没有透露有意购买方的身份。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151125_vd_adelaide_bushfire" target="bbc-mirror">视频：扑救澳洲阿德莱德附近的丛林大火</a>
+</h2>
+<p>澳大利亚的消防人员正在极力控制南部城市阿德莱德附近发生的大规模丛林火灾。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_tw_is_being_named" target="bbc-mirror">台湾遭伊斯兰国点名引起不同反应</a>
 </h2>
 <p>台湾在遭到伊斯兰国点名为全球反伊斯兰国的成员之一后在台引起不同反应，官方则说人们对此无需恐慌。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151125_video_100_women_zhanglinlin" target="bbc-mirror">巾帼百名系列：羚羊早安创始人张琳琳谈女性创业</a>
 </h2>
 <p>张琳琳是“羚羊早安”围巾品牌的创始人，关于事业与家庭，事业与学业，张琳琳现在似乎平衡得恰到好处。在她眼里，创业过的人又有着一种怎样的气质？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_hollande_obama_meeting_is" target="bbc-mirror">奥朗德与奥巴马宣布加强打击“伊斯兰国”</a>
-</h2>
-<p>法、美两国领导人在联合记者会上宣布将进一步加强打击“伊斯兰国”组织的力度，同时呼吁俄罗斯加入全球合作。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_climate_change_paris_obama_xi_modi" target="bbc-mirror">奥巴马将在巴黎气候大会与习近平和莫迪会晤</a>
-</h2>
-<p>美国白宫说，美国总统奥巴马将在巴黎气候大会召开首日与中国国家主席习近平和印度总理莫迪会面。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
