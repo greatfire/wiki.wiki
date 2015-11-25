@@ -32,7 +32,7 @@
 </h2>
 <p>法国总统奥朗德在华盛顿与奥巴马会面，商讨联合俄罗斯打击ISIS。但俄方在支持叙利亚总统阿萨德的问题上立场坚定，给奥巴马出了难题。                Patrick Chappatte                                法国总统弗朗索瓦·奥朗德(François Hollande)前往华盛顿与美国总统奥巴马会面。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151124/c24turkey/" target="nyt-mirror">土耳其击落俄罗斯战机，叙利亚局势或再恶化</a>
 </h2>
@@ -110,7 +110,7 @@
 </h2>
 <p>火星曾经也有和地球差不多的大气层，但为什么快速流失？NASA最新研究揭示答案：太阳风暴喷射的粒子不断冲击，让火星大气越来越稀薄。（翻译：Zhenglei An）周二，科学家宣布，火星上仅存的空气正在消失，每秒大约有两磅重的大气喷射到太空中。拒信，火星早期的大气曾经和现在的地球一样多，或者比地球更多。但是经历了45亿年的火星大气为何衰退到今天这么少，缓慢的泄露好像并不能解释这一问题。但是，有关最新报道NASA’s Mars Atmosphere and Volatile Evolution mission，简称Maven，展示了当火星遭受太阳风暴时，太阳因子的猛烈攻击会更加快速的剥离火星上层的大...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151124/c24chinatrade/" target="nyt-mirror">中美贸易谈判取得进展，触及敏感议题</a>
 </h2>
