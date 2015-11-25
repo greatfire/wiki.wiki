@@ -27,7 +27,7 @@
 </h2>
 <p>香港《南华早报》所属的传媒集团总裁胡以晨已经证实，有人有兴趣购买该集团包括《南华早报》在内的媒体业务并进行了初步接触，但他没有透露有意购买方的身份。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_annonymous_profile" target="bbc-mirror">匿名者：谁是攻击伊斯兰国的秘密黑客组织</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>比利时首都布鲁塞尔的学校和大部分地铁地站今天（25日）重新开放。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151125_coc_henan_anyang" target="bbc-mirror">大家谈中国：干部懒政怠政拖坏了群众</a>
 </h2>
 <p>近日在河南省纪委通报的安阳市三起懒政怠政为官不为典型问题中，让群众们看到了不少干部在对待群众的问题上的懒政怠政的一面。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151125_tw_election_jiang_wan-an" target="bbc-mirror">台湾大选：为国民党出征的蒋家第四代</a>
 </h2>
