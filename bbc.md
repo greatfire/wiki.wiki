@@ -33,7 +33,7 @@
 </h2>
 <p>在英国财政大臣奥斯本做完政府开支计划报告之后，反对党工党影子财政大臣麦克唐奈拿出了一本毛主席的“小红书”，令议员们感到惊讶。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_turkey_russia_pilot" target="bbc-mirror">俄国生还飞行员否认飞机进入土耳其领空</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>台湾在遭到伊斯兰国点名为全球反伊斯兰国的成员之一后在台引起不同反应，官方则说人们对此无需恐慌。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151125_alibaba_schina_morning_post" target="bbc-mirror">阿里巴巴集团“正在洽购”香港《南华早报》</a>
 </h2>
