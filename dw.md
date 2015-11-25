@@ -17,6 +17,80 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HCDi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港媒：中国军队改革正式启动</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）《南华早报》周三（11月25日）发布消息称，中国正式开始对军队进行大规模改革。该报援引接近中国军方人士称，习近平召集中国人民解放军高层将领于11月24日召开"中央军委深化国防和军队改革领导小组"全会，宣布计划已久的中国军队改革启动。</p>
+<p>
+该小组成立于2014年3月，是中国共产党中央军事委员会关于深化国防和军队改革的最高领导机构，由习近平亲自担任组长。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%86%9B%E6%96%B9%E8%AD%A6%E5%91%8A%E8%A3%81%E5%86%9B%E5%8F%AA%E6%98%AF%E5%BC%80%E5%A7%8B%E6%94%B9%E9%9D%A9%E4%BC%9A%E6%9B%B4%E9%9A%BE/a-18693066" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国军方警告"裁军只是开始、改革会更难"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家主席习近平在抗战70周年阅兵式上宣布裁军30万的消息后，军方警告说，中国军队的改革将面临困难和危险，因为这不仅需要思想上的彻底改变，还可能给特殊利益集团带来影响。 (04.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%B8%BE%E8%A1%8C%E9%98%85%E5%85%B5-%E5%B9%B6%E5%AE%A3%E5%B8%83%E5%B0%86%E8%A3%81%E5%86%9B30%E4%B8%87/a-18690987" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国举行阅兵 并宣布将裁军30万</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周四上午，中国在北京天安门广场举行阅兵式，纪念二战胜利70周年。这也是中国首次在国庆以外的时间举行阅兵。在阅兵式开始前，国家主席习近平还宣布中国将裁军30万。 (03.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%98%85%E5%85%B5%E5%90%8E%E4%B8%AD%E5%9B%BD%E5%86%9B%E9%98%9F%E6%88%96%E5%B0%86%E9%9D%A2%E4%B8%B430%E5%B9%B4%E6%9C%80%E5%A4%A7%E8%B0%83%E6%95%B4/a-18688975" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">阅兵后中国军队或将面临30年"最大调整"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>"九三大阅兵"之后，中国军队或将面临一次彻底的编制改革，实施军官职业化，大幅裁减现役军官。由习近平主导的此次解放军大调整意在向西方国家看齐。 (02.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>报道称，与会人员中包括中国军队七军区（北京、沈阳、济南、南京、广州、成都、兰州），四总部（总参谋部、总政治部、总后勤部、总装备部），海陆空及导弹部队和武警部队的高级将领。</p>
+<p>
+按照此前媒体广泛报道，此轮中国军队改革的一项重要内容是，打破现有七大军区的编制，新建四大战区。有分析称，这次改革将打散此前以苏联模式为样本的军队组织结构，改为更为接近美军的架构。此外，四总部也可能精简为一个总参谋部，其余三部的职能可由总参和国防部分别承担。</p>
+<p>
+此外，在今年"9·3阅兵"期间中国官方曾宣布将裁军30万，将总编制人员数量减少到200万人。《南华早报》当时曾报道称，将有17万军官因此而遭裁撤。</p>
+<p>
+据消息人士之一对《南华早报》表示，习近平在会议上要求军队领导层配合此项长期而深入的重组工作，以便将中国军队建设为符合国际标准的现代化军队。</p>
+<p>
+<b>改革当前 北京一再强调军队纪律</b></p>
+<p>
+该名人士同时表示，一定会有部分高层将领在改革过程中遭到淘汰，这也是习近平命令军队高层遵守纪律的原因。</p>
+<p>
+今年4月，中共中央军委印发《严格军队党员领导干部纪律约束的若干规定》。按照中国媒体报道，该份文件"紧紧围绕实现党在新形势下的强军目标，认真落实依法治军、从严治军要求，对严格军队党员领导干部纪律约束作出明确规定"。</p>
+<p>
+"新形势下的强军目标"是习近平掌权后提出的说法，按照中国官媒报道，其具体内容是"建设一支听党指挥、能打胜仗、作风优良的人民军队"</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18874890/17501773" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17501773_404,00.jpg" alt="General Xu Caihou" title="徐才厚是受到调查的军队高级将领之一"></a>
+<p>徐才厚是受到调查的军队高级将领之一</p>
+</div>
+<p>中国《解放军报》今年10月曾发表文章称，军队改革"不可避免地触及深层次利益矛盾，牵动既有利益格局变化"。</p>
+<p>
+而在11月24日"中央军委深化国防和军队改革领导小组"全会召开当天，该报再次发表文章强调"严守政治纪律和组织纪律，强化拥护改革的政治自觉，坚决做到顾大局、守规矩、听招呼"。</p>
+<p>
+自习近平上台以来持续进行的反腐运动也已经触及中国军队高层。曾长期担任军委副主席的郭伯雄、徐才厚先后受到"贪腐"指控，并且都被开除党籍。徐才厚此后因病去世，而郭伯雄则至今仍在接受军事法庭调查。</p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HCBT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国人权专员批评中国 呼吁释放高瑜</a>
 </h2>
 <p>
@@ -50,7 +124,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HCAO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">徐海荣：有党员干部支持参与暴恐</a>
 </h2>
@@ -885,48 +959,6 @@ rechts
 在今年1月《查理周刊》（Charlie Hebdo）编辑部遭袭之后，这位来自社会党的总统在民众当中的好感度也曾一度飙升。不过，这种"战斗英雄效应"虽然时常在民调结果中有所体现，但往往只能持续很短的时间。</p>
 <p>
 由于经济危机和高失业率，奥朗德在法国民众当中的民调支持率一直走低，似乎寻求连任的胜算是微乎其微。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HB6x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中泰关系升温 举行联合军演</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周二（11月24日），中、泰军方举行了一场飞行表演，为两国周四、周五的联合空军演习预热。这是中、泰的首次联合军演，被外界看作是两国关系升温的标志。中方称，联合军演是为了增强"友谊与互信"。</p>
-<p>
-自2014年5月的政变以来，泰国军方将领一直试图该国与华盛顿的关系，开始向其邻国中国抛出橄榄枝。</p>
-<p>
-<b>中泰交往频繁</b></p>
-<p>
-"泰国已经为此努力了一段时间了"，泰国空军元帅、泰国皇家空军行政长官帕努彭（Bhanupong Seyayongka）对路透社说。"我们对于这个计划已经研究了很长时间。"</p>
-<p>
-对于2014年的政变，美国持批评态度，并将美、泰联合军事演习和训练降级，称要在泰国举行普选后再予以恢复。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18870627/18870659" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18870659_404,00.jpg" alt=" Air Show Flugshow Thailand " title="周二的中、泰飞行表演"></a>
-<p>周二的中、泰飞行表演</p>
-</div> <p>
-与此同时，中国与泰国近来交往频繁。这其中就包括泰国海军计划从中国购买价值10亿美元的潜水艇，以及一条从中国南部通过老挝延伸至泰国的铁路线。</p>
-<p>
-此外，尽管
-<a href="http://dw.com/zh/%E6%9B%BC%E8%B0%B7%E7%88%86%E7%82%B8%E6%A1%88%E5%AB%8C%E7%8A%AF%E8%A2%AB%E8%B5%B7%E8%AF%89-%E7%BD%AA%E5%90%8D%E4%B8%8D%E5%90%AB%E6%81%90%E6%80%96%E4%B8%BB%E4%B9%89/a-18870379">今夏在曼谷景点"四面佛堂"发生恶性炸弹袭击事件</a>
-、导致包括7名中国游客在内的20人丧生，然而今年中国前往泰国的游客量仍达到破纪录的700万人次，比去年的463万大幅增加。</p>
-<p>
-<b>"我们不是要利用中国制衡美国"</b></p>
-<p>
-尽管如此，一名泰国资深政府官员表示，尽管在2014年政变后，曼谷和华盛顿外交关系遇冷，但该国并不是在外交上180度大转弯、转投中国。</p>
-<p>
-泰国少将、副政府发言人维拉雄（Werachon Sukhondhapatipak）称，泰国的外交政策是和所有人为友，也包括美国。</p>
-<p>
-"我们不是要利用中国来制衡美国。我们的外交政策是没有敌人，与所有人为友"，维拉雄对路透社说。他还表示，泰国也会继续与美国进行军事演习。</p>
-<p>
-在东南亚，中国因为其在存在主权争议的南中国海上越来越强势的姿态和作为，引起了多国不满。与中国在南海存在主权争议的包括菲律宾、马来西亚、台湾和文莱。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
