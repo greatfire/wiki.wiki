@@ -124,7 +124,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HCAO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">徐海荣：有党员干部支持参与暴恐</a>
 </h2>
@@ -214,7 +214,7 @@
 <p>
 预计，听证会将持续到下周一（11月30日），全程为闭门会议，但是来自澳大利亚、印尼、日本、马来西亚、新加坡、泰国和越南的代表被允许出席旁听。</p></p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HBoS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一碟子泡菜引发的战争</a>
 </h2>
@@ -251,7 +251,7 @@
 也许编剧是无心，但这样的一句台词却在韩国影迷当中引起了公愤。不少影迷认为那不仅是对韩国食物的诋毁，也是对韩国文化的攻击。很多韩国网民表示要等到片方给出合理解释后才去观看影片。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HC1l?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">如何反恐  法美策略不尽一致</a>
 </h2>
@@ -312,7 +312,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HC1l?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">如何反恐  法美立场不尽一致</a>
 </h2>
@@ -373,7 +373,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HC3M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">突尼斯总统卫队巴士遭遇恐怖袭击</a>
 </h2>
