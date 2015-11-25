@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_eu_migrant_crisis" target="bbc-mirror">移民危机：“欧洲不能接受更多移民”</a>
+</h2>
+<p>法国总理瓦尔斯在《南德意志报》发表的评论说，要加强控制欧盟的外部边界，这事关欧盟的命运。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/11/151125_scmp_purchase_confirmation" target="bbc-mirror">《南华早报》承认有人正接洽收购其股份</a>
 </h2>
 <p>香港《南华早报》所属的传媒集团总裁胡以晨已经证实，有人有兴趣购买该集团包括《南华早报》在内的媒体业务并进行了初步接触，但他没有透露有意购买方的身份。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151125_100_women_china_gender_quality" target="bbc-mirror">观察：女性在中国面临“性别不平等”问题吗？</a>
 </h2>
 <p>在BBC女性系列专题《巾帼百名》（100 Women 2015）第三年播出之际，BBC国际媒体观察部也检视了性别平等议题在中国媒体中如何被呈现。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_hongkong_fans_fifa_investigation" target="bbc-mirror">国际足联再就香港球迷嘘声事件展开调查</a>
-</h2>
-<p>香港足球代表队主场对阵中国国家队的世界杯预选赛中再现倒彩，世界足球最高管理机构正在展开调查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
