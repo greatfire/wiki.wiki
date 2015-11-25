@@ -21,7 +21,7 @@
 </h2>
 <p>被土耳其击落的俄罗斯战机飞行员穆拉欣说，土耳其在发动攻击前没有发出警告，而且他的飞机也没有进入土耳其领空。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/11/151125_scmp_purchase_confirmation" target="bbc-mirror">《南华早报》承认有人正接洽收购其股份</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>王嘉琳是绣花鞋店的第三代传人。她诉说她要如何复兴这个家族生意。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_china_russia_turkey" target="bbc-mirror">土耳其击落俄战机 中国媒体同情声援俄国</a>
 </h2>
