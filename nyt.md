@@ -32,7 +32,7 @@
 </h2>
 <p>法国总统奥朗德在华盛顿与奥巴马会面，商讨联合俄罗斯打击ISIS。但俄方在支持叙利亚总统阿萨德的问题上立场坚定，给奥巴马出了难题。                Patrick Chappatte                                法国总统弗朗索瓦·奥朗德(François Hollande)前往华盛顿与美国总统奥巴马会面。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151124/c24turkey/" target="nyt-mirror">土耳其击落俄罗斯战机，叙利亚局势或再恶化</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>消息人士透露，阿里巴巴的马云正与香港报纸《南华早报》进行收购谈判。如果马云真的接管，他将办出一份优秀的报纸，还是把《南华早报》变成中共的喉舌？                Jonathan Ernst/Reuters                马云，中国互联网巨头阿里巴巴的创始人和掌门人。                香港——直接了解有关讨论的一位消息人士透露，互联网巨头阿里巴巴集团董事局主席马云正在就收购《南华早报》(South China Morning Post)一事进行谈判。《南华早报》是总部设在香港的一份有影响力的英文报纸。如果做成，这笔交易将是2013年亚马逊创始人杰弗里·...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151124/c24brussels/" target="nyt-mirror">高度警戒持续三日，布鲁塞尔变“空城”</a>
 </h2>
