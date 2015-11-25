@@ -27,7 +27,7 @@
 </h2>
 <p>中国证券业协会周二（24日）公布的报告指出，中国最大券商──中信证券半年内累计虚增互换业务规模达1.06万亿人民币。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_fifa_ban_platini" target="bbc-mirror">FIFA丑闻：普拉蒂尼或面临终身禁职</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>美国白宫说，美国总统奥巴马将在巴黎气候大会召开首日与中国国家主席习近平和印度总理莫迪会面。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151124_china_cloning_factory" target="bbc-mirror">中国建全世界最大动物克隆工厂引起争议</a>
 </h2>
