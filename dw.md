@@ -93,7 +93,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HCZG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《南华早报》确认有第三方洽收购</a>
 </h2>
@@ -372,7 +372,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HCAO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">徐海荣：有党员干部支持参与暴恐</a>
 </h2>
