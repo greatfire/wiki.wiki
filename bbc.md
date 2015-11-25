@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151125_alibaba_schina_morning_post" target="bbc-mirror">阿里巴巴集团“正在洽购”香港《南华早报》</a>
+</h2>
+<p>香港《南华早报》多名不愿透露姓名的消息人士对BBC中文网证实，中国著名富豪马云控制的电子商务集团阿里巴巴的确正在洽谈收购这份英文报章。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151125_press_review" target="bbc-mirror">英媒：让机器人伴儿快乐成长？</a>
 </h2>
 <p>《泰晤士报》星期三（25日）刊登一篇文章说，机器人玩具让中国的独生子女不再孤独。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_brussels_reopen" target="bbc-mirror">布鲁塞尔学校地铁重新开放</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>首尔展出柏林墙提醒人们不忘统一。其实，韩国还有个政府部门，理论上讲职责是管理朝鲜。不过那里的干部好像不太忙，网购？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151125_china_citic_inflate" target="bbc-mirror">中证协报告指中信证券半年内虚增逾1万亿元</a>
 </h2>
@@ -57,13 +63,13 @@
 </h2>
 <p>律师表示，国际足联目前正在寻求对停职中的副主席米歇尔·普拉蒂尼进一步处以终身禁止参与足球活动的处罚。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151125_100_women_china_gender_quality" target="bbc-mirror">观察：女性在中国面临“性别不平等”问题吗？</a>
 </h2>
 <p>在BBC女性系列专题《巾帼百名》（100 Women 2015）第三年播出之际，BBC国际媒体观察部也检视了性别平等议题在中国媒体中如何被呈现。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_hongkong_fans_fifa_investigation" target="bbc-mirror">国际足联再就香港球迷嘘声事件展开调查</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_paris_attack_new_suspect" target="bbc-mirror">巴黎恐袭：袭击者头目当时在巴塔克兰剧院</a>
 </h2>
 <p>检察官说，被怀疑是巴黎袭击首犯的嫌疑人当时在巴塔克兰剧院。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_paris_attack_new_suspect" target="bbc-mirror">巴黎恐袭：比利时通缉新嫌疑人阿布里尼</a>
-</h2>
-<p>比利时法官签发了欧洲和国际逮捕令通缉名为穆罕默德·阿布里尼（Mohamed Abrini）的涉嫌巴黎袭击的30岁的嫌疑人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
