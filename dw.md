@@ -34,7 +34,7 @@
 事情过后，麦唐纳的一名发言人对媒体解释说，麦唐纳在议会上掏出《毛主席语录》只是开一个玩笑。</p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HCbk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯：土击落俄机为“预谋的挑衅”</a>
 </h2>
@@ -240,7 +240,7 @@
 俄罗斯总统普京周三还要求本国公民，不要再到土耳其去旅游。此前俄外交部也已经发出了相关建议。"在我们的一架飞机被击落，并且一名飞行员身亡之后，这是必要的措施"，普京在电视直播的讲话中说，"我们的公民在土耳其可能会遇到危险。"</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HCDi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港媒：中国军队改革正式启动</a>
 </h2>
