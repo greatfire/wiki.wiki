@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_china_russia_turkey" target="bbc-mirror">土耳其击落俄战机 中国媒体同情声援俄国</a>
+</h2>
+<p>在俄国总统普京公开谴责土耳其击落俄罗斯战机后，中国媒体对普京和俄国政府表示声援。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_tw_is_being_named" target="bbc-mirror">台湾遭伊斯兰国点名引起不同反应</a>
 </h2>
 <p>台湾在遭到伊斯兰国点名为全球反伊斯兰国的成员之一后在台引起不同反应，官方则说人们对此无需恐慌。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151125_taiwan_election_eric-chu_jennifer_wang" target="bbc-mirror">台湾大选：朱立伦王如玄登记参选正副总统</a>
 </h2>
 <p>国民党总统参选人朱立伦和副总统参选人王如玄星期三（11月25日）上午前往中央选举委员会，登记参选正、副总统。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151125_video_100_women_zhanglinlin" target="bbc-mirror">巾帼百名系列：羚羊早安创始人张琳琳谈互联网创业</a>
-</h2>
-<p>张琳琳是“羚羊早安”围巾品牌的创始人，她经历了互联网早期创业时中国社会大环境的不理解和贷款难等问题。关于事业与家庭，事业与学业，张琳琳现在似乎平衡得恰到好处。在她眼里，“创业”过的人又有着一种怎样的气质？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
