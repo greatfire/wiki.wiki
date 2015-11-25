@@ -31,7 +31,7 @@
 <p>
 预计，听证会将持续到下周一（11月30日），全程为闭门会议，但是来自澳大利亚、印尼、日本、马来西亚、新加坡、泰国和越南的代表被允许出席旁听。</p></p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HBoS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一碟子泡菜引发的战争</a>
 </h2>
