@@ -27,7 +27,7 @@
 </h2>
 <p>国民党总统参选人朱立伦和副总统参选人王如玄星期三（11月25日）上午前往中央选举委员会，登记参选正、副总统。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_hollande_obama_meeting_is" target="bbc-mirror">奥朗德与奥巴马宣布加强打击“伊斯兰国”</a>
 </h2>
