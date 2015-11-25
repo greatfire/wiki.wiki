@@ -128,7 +128,7 @@
 </h2>
 <p>农业是人类社会文明发展中的重要因素，而最新的一项研究发现，农业传播到欧洲后，古代人类的身高、肤色、消化及免疫系统也随之发生了改变。（中文网欢迎读者试译本文。）摘要：农业是人类社会文明发展中的重要因素，而最新的一项研究发现，它也参与了人类基因演变的进程。8500年前，农业传播到欧洲，人类的身高、肤色、消化和免疫系统等也随之逐渐发生改变。The agricultural revolution was one of the most profound events in human history, leading to the rise of modern civilization. Now, i...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151123/c23xinjiang/" target="nyt-mirror">新疆官方称击毙28名涉煤矿案暴恐分子</a>
 </h2>
