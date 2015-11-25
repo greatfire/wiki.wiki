@@ -33,7 +33,7 @@
 </h2>
 <p>据中国媒体报道，这座克隆工厂将在明年投产，最初实现年产10万个牛胚胎，随后实现年产100万个牛胚胎的目标。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_turkey_russia_plane_pilots" target="bbc-mirror">被土击落俄战机两名机员之一据信已死亡</a>
 </h2>
