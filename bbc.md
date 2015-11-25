@@ -33,7 +33,7 @@
 </h2>
 <p>香港足球代表队主场对阵中国国家队的世界杯预选赛中再现倒彩，世界足球最高管理机构正在展开调查。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_us_syria_" target="bbc-mirror">美反恐专家：美无意派大量地面部队到叙利亚</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>国民党总统参选人朱立伦和副总统参选人王如玄星期三（11月25日）上午前往中央选举委员会，登记参选正、副总统。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151125_video_100_women_zhanglinlin" target="bbc-mirror">巾帼百名系列：羚羊早安创始人张琳琳谈互联网创业</a>
 </h2>
