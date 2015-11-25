@@ -21,7 +21,7 @@
 </h2>
 <p>被土耳其击落的俄罗斯战机飞行员穆拉欣说，土耳其在发动攻击前没有发出警告，而且他的飞机也没有进入土耳其领空。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/11/151125_scmp_purchase_confirmation" target="bbc-mirror">《南华早报》承认有人正接洽收购其股份</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>俄罗斯驻法大使透露，被土耳其击落的俄国战机的一名飞行员在跳伞逃生后被叙利亚军队营救。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151125_fooc_skorea_pretending_to_un_nkorea" target="bbc-mirror">记者来鸿：假装管理朝鲜的44名韩国人</a>
 </h2>
