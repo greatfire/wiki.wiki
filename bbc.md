@@ -57,7 +57,7 @@
 </h2>
 <p>一名参加奥地利一场选美比赛的台湾小姐丁文茵因为背带称呼问题而遭到禁赛，这样的背带涉及了台湾在国际上被称呼为什么的问题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151124_turkey_russia_plane" target="bbc-mirror">土耳其击落俄罗斯战机的瞬间</a>
 </h2>
