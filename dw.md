@@ -189,7 +189,7 @@
 陈牧民则称，发展太平岛的观光，不免徒劳无功。因为从台湾坐船到太平岛需要4天的航程，来回8天，光靠一个小岛的自然景色，恐怕不够吸引人。想要发展太平岛成为人道救灾中心，也必须和邻近岛礁的所有国先洽谈，而不是一厢情愿的计划。再者，各岛礁相去不远，受难渔民大可去其他地方求援。陈牧民更提醒，南海问题在台湾内部并没有共识，也许民进党上台后会有其他的考量。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HCLe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本仍向难民紧闭大门</a>
 </h2>
@@ -372,7 +372,7 @@
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HCAO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">徐海荣：有党员干部支持参与暴恐</a>
 </h2>
@@ -462,7 +462,7 @@
 <p>
 预计，听证会将持续到下周一（11月30日），全程为闭门会议，但是来自澳大利亚、印尼、日本、马来西亚、新加坡、泰国和越南的代表被允许出席旁听。</p></p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HBoS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一碟子泡菜引发的战争</a>
 </h2>
