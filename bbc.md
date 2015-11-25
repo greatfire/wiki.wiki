@@ -45,7 +45,7 @@
 </h2>
 <p>在俄国总统普京公开谴责土耳其击落俄罗斯战机后，中国媒体对普京和俄国政府表示声援。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_tw_is_being_named" target="bbc-mirror">台湾遭伊斯兰国点名引起不同反应</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>香港《南华早报》多名不愿透露姓名的消息人士对BBC中文网证实，中国著名富豪马云控制的电子商务集团阿里巴巴的确正在洽谈收购这份英文报章。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151125_vid_taiwan_chiang_wan_an" target="bbc-mirror">视频：参加选举的蒋家第四代--蒋万安</a>
 </h2>
