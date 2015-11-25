@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151125_fooc_skorea_pretending_to_un_nkorea" target="bbc-mirror">记者来鸿：假装管理朝鲜的44名韩国人</a>
+</h2>
+<p>首尔展出柏林墙提醒人们不忘统一。其实，韩国还有个政府部门，理论上讲职责是管理朝鲜。不过那里的干部好像不太忙，网购？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151125_china_citic_inflate" target="bbc-mirror">中证协报告指中信证券半年内虚增逾1万亿元</a>
 </h2>
 <p>中国证券业协会周二（24日）公布的报告指出，中国最大券商──中信证券半年内累计虚增互换业务规模达1.06万亿人民币。</p>
@@ -57,13 +63,13 @@
 </h2>
 <p>张琳琳是“羚羊早安”围巾品牌的创始人，她经历了互联网早期创业时中国社会大环境的不理解和贷款难等问题。关于事业与家庭，事业与学业，张琳琳现在似乎平衡得恰到好处。在她眼里，“创业”过的人又有着一种怎样的气质？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151125_video_100_women_zhanglinlin" target="bbc-mirror">巾帼百名系列：羚羊早安创始人张琳琳谈女性创业</a>
 </h2>
 <p>张琳琳是“羚羊早安”围巾品牌的创始人，关于事业与家庭，事业与学业，张琳琳现在似乎平衡得恰到好处。在她眼里，创业过的人又有着一种怎样的气质？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_hollande_obama_meeting_is" target="bbc-mirror">奥朗德与奥巴马宣布加强打击“伊斯兰国”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_kimchi_unesco" target="bbc-mirror">朝鲜向联合国申请将朝鲜泡菜列入文化遗产</a>
 </h2>
 <p>联合国表示，南北朝鲜制作的泡菜“都很鲜美”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_putin_turkey_statement" target="bbc-mirror">普京：“恐怖分子同盟”捅俄刀子</a>
-</h2>
-<p>俄罗斯总统普京说，这架苏-24战机是被土耳其的空对空导弹击中的。普京称这是“恐怖分子的同盟”在俄罗斯背后捅刀子。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
