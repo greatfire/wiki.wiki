@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_us_msf_attack_investigation" target="bbc-mirror">美承认轰炸无国界医生医院由于人为错误</a>
+</h2>
+<p>调查发现，美军AC-130战机的机员把这所医院误认为是附近一所被塔利班夺取的政府建筑。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151125_chu_interview" target="bbc-mirror">网上互动：向国民党主席朱立伦提问</a>
 </h2>
 <p>BBC中文主编李文将在台北专访台湾国民党总统候选人朱立伦，欢迎您向朱立伦提出问题。</p>
@@ -99,7 +105,7 @@
 </h2>
 <p>《泰晤士报》星期三（25日）刊登一篇文章说，机器人玩具让中国的独生子女不再孤独。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_brussels_reopen" target="bbc-mirror">布鲁塞尔学校地铁重新开放</a>
 </h2>
@@ -117,7 +123,7 @@
 </h2>
 <p>台湾2016年1月16日除了举行总统大选之外，同时还要选出立法委员，候选人当中包括了蒋介石的曾孙—蒋万安。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_russian_jet_pilot" target="bbc-mirror">失踪俄国战机飞行员“生还并状态良好”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151125_fooc_skorea_pretending_to_un_nkorea" target="bbc-mirror">记者来鸿：假装管理朝鲜的44名韩国人</a>
 </h2>
 <p>首尔展出柏林墙提醒人们不忘统一。其实，韩国还有个政府部门，理论上讲职责是管理朝鲜。不过那里的干部好像不太忙，网购？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151125_china_citic_inflate" target="bbc-mirror">中证协报告指中信证券半年内虚增逾1万亿元</a>
-</h2>
-<p>中国证券业协会周二（24日）公布的报告指出，中国最大券商──中信证券半年内累计虚增互换业务规模达1.06万亿人民币。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
