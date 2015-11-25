@@ -63,7 +63,7 @@
 </h2>
 <p>台湾在遭到伊斯兰国点名为全球反伊斯兰国的成员之一后在台引起不同反应，官方则说人们对此无需恐慌。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151125_alibaba_schina_morning_post" target="bbc-mirror">阿里巴巴集团“正在洽购”香港《南华早报》</a>
 </h2>
