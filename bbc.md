@@ -21,7 +21,7 @@
 </h2>
 <p>俄罗斯一架苏-24战机星期二（11月24日）在叙利亚和土耳其边界地区被土耳其击落，这是半个世纪以来首次有一个北约成员国击落一架俄罗斯战机。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_paris_attack_new_suspect" target="bbc-mirror">巴黎恐袭：袭击者头目当时在巴塔克兰剧院</a>
 </h2>
