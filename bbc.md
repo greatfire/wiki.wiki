@@ -69,7 +69,7 @@
 </h2>
 <p>法、美两国领导人在联合记者会上宣布将进一步加强打击“伊斯兰国”组织的力度，同时呼吁俄罗斯加入全球合作。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_climate_change_paris_obama_xi_modi" target="bbc-mirror">奥巴马将在巴黎气候大会与习近平和莫迪会晤</a>
 </h2>
