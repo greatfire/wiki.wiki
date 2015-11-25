@@ -21,7 +21,7 @@
 </h2>
 <p>调查发现，美军AC-130战机的机员把这所医院误认为是附近一所被塔利班夺取的政府建筑。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151125_chu_interview" target="bbc-mirror">网上互动：向国民党主席朱立伦提问</a>
 </h2>
