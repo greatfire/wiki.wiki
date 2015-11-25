@@ -105,7 +105,7 @@
 </h2>
 <p>国民党总统参选人朱立伦和副总统参选人王如玄星期三（11月25日）上午前往中央选举委员会，登记参选正、副总统。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151125_video_100_women_zhanglinlin" target="bbc-mirror">巾帼百名系列：羚羊早安创始人张琳琳谈互联网创业</a>
 </h2>
