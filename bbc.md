@@ -39,7 +39,7 @@
 </h2>
 <p>江苏丰县法官黄涛向媒体承认，保证书确是其所写，不过指称公章是情人偷盖的。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151125_press_review" target="bbc-mirror">英媒：让机器人伴儿快乐成长？</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>台湾2016年1月16日除了举行总统大选之外，同时还要选出立法委员，候选人当中包括了蒋介石的曾孙—蒋万安。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_russian_jet_pilot" target="bbc-mirror">失踪俄国战机飞行员“生还并状态良好”</a>
 </h2>
