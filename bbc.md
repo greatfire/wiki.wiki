@@ -39,7 +39,7 @@
 </h2>
 <p>要找到匿名者可不容易，因为他们的名字本身就表明他们希望能够小心地隐秘自己的身份。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151125_vd_adelaide_bushfire" target="bbc-mirror">视频：扑救澳洲阿德莱德附近的丛林大火</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>蒋万安是蒋介石家族中唯一有意参政的后代，他的父亲蒋孝严是蒋经国庶出的儿子，也曾经当选立法委员，但是四年前党内初选失利，现在已经淡出政坛。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151125_china_judge" target="bbc-mirror">法官给情人写七封离婚保证书 盖法庭公章</a>
 </h2>
