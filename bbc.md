@@ -81,7 +81,7 @@
 </h2>
 <p>江苏丰县法官黄涛向媒体承认，保证书确是其所写，不过指称公章是情人偷盖的。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151125_press_review" target="bbc-mirror">英媒：让机器人伴儿快乐成长？</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>台湾2016年1月16日除了举行总统大选之外，同时还要选出立法委员，候选人当中包括了蒋介石的曾孙—蒋万安。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_russian_jet_pilot" target="bbc-mirror">失踪俄国战机飞行员“生还并状态良好”</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>首尔展出柏林墙提醒人们不忘统一。其实，韩国还有个政府部门，理论上讲职责是管理朝鲜。不过那里的干部好像不太忙，网购？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151125_china_citic_inflate" target="bbc-mirror">中证协报告指中信证券半年内虚增逾1万亿元</a>
 </h2>
