@@ -27,7 +27,7 @@
 </h2>
 <p>比利时首都布鲁塞尔的学校和大部分地铁地站今天（25日）重新开放。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151125_tw_election_jiang_wan-an" target="bbc-mirror">台湾大选：为国民党出征的蒋家第四代</a>
 </h2>
