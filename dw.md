@@ -17,6 +17,67 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HC1l?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">如何反恐  法美策略不尽一致</a>
+</h2>
+<p>
+<div>
+<p>
+（德国之声中文网）会谈结束后，东道主奥巴马和客人奥朗德举行联合新闻会，两人两次拥抱，显示团结，令人印象深刻，但两位领导人接下来的表态却显示，美法两国在如何应对“伊斯兰国”和如何处理与俄罗斯关系问题上有微妙区别。</p>
+</div>
+
+<p>
+奥朗德访美被看作是法国联系世界各国联合反恐的一场外交努力。11月13日晚间，巴黎城内多处发生系列恐怖袭击事件，造成至少129人丧生，超过350人受伤。</p>
+
+<p>
+在会谈中，奥朗德呼吁奥巴马同意与俄罗斯方面协同合作，共同打击极端恐怖分子。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18874149/18873785" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18873785_404,00.jpg" alt="USA, Francois Hollande und Barack Obama"></a>
+
+</div> 
+
+<p>
+在白宫的会谈举行了近1小时，议题包括打击叙利亚和伊拉克境内的恐怖组织伊斯兰国、俄罗斯与土耳其两国关系等等。当天，一架俄罗斯SU-24战斗机在叙利亚边境地带被土耳其空军击落事件给两人的会谈蒙上一层阴影。</p>
+
+<p>
+据美联社报道，美国军方一位不具名人士表示，美国军方没有卷入土耳其空军击落俄罗斯战机一事。</p>
+
+<p>
+奥巴马在新闻发布会上表达了美国对法国的支持与团结。他说："无论发生什么，我们美国人都会支持我们的朋友。"他说，"我们不能屈服于内心的恐惧。不要有任何疑问，我们就是要战胜伊斯兰国之类的恐怖组织。"</p>
+
+<p>
+在谈到土耳其空军击落俄罗斯战机一事时，奥巴马表示，土俄两国必须进行谈判以逐步平息事态。他强调土耳其"像所有国家一样，有权利保卫自己的领土和领空"。</p>
+<p>
+<strong>未作更多承诺</strong></p>
+<p>
+关于俄罗斯在共同打击“伊斯兰国”事业上可能扮演的角色，奥巴马总统强调，俄罗斯能够扮演关键角色，但俄军的空袭目标必须是“伊斯兰国”，而不是反对叙利亚阿萨德政权的反对派武装。</p>
+
+<p>
+奥朗德表示，法国不会向叙利亚出动地面部队打击伊斯兰国。但是他强调法国会加强对恐怖组织的空中打击。他还强调有必要关闭土耳其与叙利亚间的边境，以防止恐怖分子借道进入欧洲。</p>
+<p>
+奥朗德还表示，不会对叙利亚总统阿萨德的下台做出时间表，但是阿萨德应该尽快交出权力。</p>
+<p>
+本周一奥朗德已经同英国首相卡梅伦举行过会晤商谈联合打击伊斯兰国的问题。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18874149/18874117" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18874117_404,00.jpg" alt="USA, Francois Hollande und Barack Obama"></a>
+
+</div> 
+<p>
+美国智库哈得逊研究所专家多兰在接受德国之声采访时表示，在制定新战略和扩大美国作为方面，奥巴马总统都未作为更多承诺，未给予奥朗德本希望得到的东西。</p>
+<p>
+为打造国际反恐联盟，奥朗德日程排得满满：本周三，在巴黎会晤来访的联邦德国总理默克尔；周四，在莫斯科会见俄罗斯总统普京；周日会晤出席联合国巴黎气候大会的中国主席习近平。</p>
+
+</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HC1l?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">如何反恐  法美立场不尽一致</a>
 </h2>
 <p>
@@ -76,7 +137,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HC3M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">突尼斯总统卫队巴士遭遇恐怖袭击</a>
 </h2>
@@ -855,94 +916,6 @@ rechts
 在"11.13"巴黎恐袭事件中，有至少130人丧生。"伊斯兰国"宣布从事了袭击行为。事件发生以来，法国政府致力于组成一个广泛的军事联盟，打击在叙利亚和伊拉克的"伊斯兰国"势力。今天，美国总统奥巴马将在白宫会晤来访的奥朗德，就下一步行动举行磋商。美国之后，奥朗德将于本周四访问俄罗斯，会晤俄总统普京。</p>
 
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HB1m?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">律师：高瑜案二审周四宣判</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）高瑜的代理律师尚宝军向德国之声表示，当地时间周二上午9点，高瑜案二审在北京高级人民法院开庭。当天庭审过程约一个小时。"很正常的走程序，法庭调查、辩论、最后陈述，之后合议庭合议，择期宣判"。</p>
-<p>
-另据尚宝军透露，法庭将在周四上午9点宣布二审结果。由于本案不公开审理，在此之前他无法向外界进一步透露相关案情。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%91%BC%E5%90%81%E6%94%B9%E5%88%A4%E9%AB%98%E7%91%9C%E6%97%A0%E7%BD%AA/a-18869623" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国之声呼吁改判高瑜无罪</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>三次延期后，中国法院预计将于本周二（11月24日）对德国之声自由撰稿人高瑜进行二审。德国之声台长林堡（Peter Limbourg）再次对中国司法部门对待这位71岁女记者的做法予以批评。 (23.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%AB%98%E7%91%9C%E6%A1%88%E4%BA%8C%E5%AE%A1%E5%91%A8%E4%BA%8C%E5%BC%80%E5%BA%AD/a-18867415" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">高瑜案二审周二开庭</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国资深记者高瑜所涉及的“为境外非法提供国家秘密”案二审于周二开庭。高瑜的代理律师尚宝军在接受德国之声采访时表示，二审判决不排除轻判甚至改判无罪的可能性。 (22.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BA%BA%E6%9D%83%E7%BB%84%E7%BB%87%E4%B8%AD%E5%9B%BD%E6%99%AE%E9%81%8D%E5%AD%98%E5%9C%A8%E9%85%B7%E5%88%91-%E5%AB%8C%E7%8A%AF%E5%BE%8B%E5%B8%88%E9%83%BD%E9%81%AD%E6%AE%83/a-18844566" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">人权组织:中国普遍存在酷刑 嫌犯律师都遭殃 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>人权组织"大赦国际"周四发布的一份报告指出，犯罪嫌疑人遭到警方严刑逼供的现象在中国普遍存在，而处理一些敏感案件的律师也遭到殴打。律师尚宝军接受本台采访时表示，尤其是在上级要求限时破案时，刑讯逼供的情况更多。 (12.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%AB%98%E7%91%9C%E6%A1%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E5%BB%B6%E6%9C%9F-%E5%BE%8B%E5%B8%88%E4%BC%9A%E9%9D%A2/a-18778419" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">高瑜案第三次延期 律师会面</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国资深记者高瑜的案件二审再次延期三个月。其律师表示，年届七旬的高瑜近日突发心脏病，连续输液七天，心脏病发病频率越来越高。 (13.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E9%AB%98%E7%91%9C%E5%81%A5%E5%BA%B7%E7%8A%B6%E5%86%B5%E4%B8%8D%E4%BD%B3-%E5%B0%86%E6%8F%90%E5%8F%96%E4%BF%9D%E5%80%99%E5%AE%A1/a-18615391" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：高瑜健康状况不佳 将提取保候审</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国资深记者高瑜传出在狱中健康恶化的情况。其代理律师莫少平对德国之声表示，高瑜目前身体状况不佳，接受全面体检后查出脖子两侧淋巴出现病变，将尽快向法院为其提出取保候审。 (29.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%AB%98%E7%91%9C%E5%81%A5%E5%BA%B7%E7%8A%B6%E5%86%B5%E6%81%B6%E5%8C%96-%E5%BD%93%E5%B1%80%E8%A6%81%E6%B1%82%E6%92%A4%E6%8D%A2%E5%BE%8B%E5%B8%88/a-18615459" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">高瑜健康状况恶化 当局要求撤换律师</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>身陷囹圄的中国资深记者高瑜再传健康恶化的消息。其代理律师表示，高瑜经过体检后发现脖子两侧出现淋巴病变，心血管出现梗塞痕迹。高瑜还向律师透露，公安机关要求她更换律师。 (29.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>此外尚宝军表示，71岁的高瑜在出庭时身体情况还可以，"情绪也平静，应该说是正常地走完了开庭过程"。</p>
-<p>
-尚宝军在此前接受德国之声采访时曾分析称，二审判决结果将比一审判决更轻，甚至不排除无罪判决的可能。二审开庭之后，他依然维持这一判断。</p>
-<p>
-<b>二审三次延期</b></p>
-<p>
-2014年，高瑜遭中国当局逮捕，一年后被一审判处7年监禁，罪名是"为境外非法提供国家秘密"。中国央视还曾播出高瑜所谓的"认罪视频"，但高瑜此后通过律师表示，是在官方逼迫下"认罪"。</p>
-<p>
-虽然官方从未透露高瑜到底泄露了哪些国家机密，但一般认为，对她的判刑与中共中央办公厅下发到地、师级的2013年九号文件有关。该文件正式名称为《关于当前意识形态领域情况的通报》，其中要求对"西方民主宪政"思潮等七大危险提高警惕，防止政权遭"颠覆"。</p>
-<p>
-在周二开庭之前，高瑜一案的二审经历
-<a href="http://dw.com/zh/%E9%AB%98%E7%91%9C%E6%A1%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E5%BB%B6%E6%9C%9F-%E5%BE%8B%E5%B8%88%E4%BC%9A%E9%9D%A2/a-18778419">三次延期</a>
-。高瑜被关押期间多次传出
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E9%AB%98%E7%91%9C%E5%81%A5%E5%BA%B7%E7%8A%B6%E5%86%B5%E4%B8%8D%E4%BD%B3-%E5%B0%86%E6%8F%90%E5%8F%96%E4%BF%9D%E5%80%99%E5%AE%A1/a-18615391">身体健康状况恶化</a>
-的消息，她本人多年患有心脏疾病和美尼尔综合症等。</p>
-<p>
-高瑜是德国之声自由撰稿人，被捕前时常为"北京观察"等栏目供稿。在二审开庭之前，德国之声台长林堡发表声明，
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%91%BC%E5%90%81%E6%94%B9%E5%88%A4%E9%AB%98%E7%91%9C%E6%97%A0%E7%BD%AA/a-18869623">希望法院尽快释放高瑜</a>
-。林堡表示，"希望中国领导人最终认识到，对她判处这样严厉的徒刑是可耻的"。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
