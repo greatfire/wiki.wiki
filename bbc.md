@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151125_taiwan_election_eric-chu_jennifer_wang" target="bbc-mirror">台湾大选：朱立伦王如玄登记参选正副总统</a>
+</h2>
+<p>国民党总统参选人朱立伦和副总统参选人王如玄星期三（11月25日）上午前往中央选举委员会，登记参选正、副总统。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_climate_change_paris_obama_xi_modi" target="bbc-mirror">奥巴马将在巴黎气候大会与习近平和莫迪会晤</a>
 </h2>
 <p>美国白宫说，美国总统奥巴马将在巴黎气候大会召开首日与中国国家主席习近平和印度总理莫迪会面。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_background_daesh_funding_sources" target="bbc-mirror">深度特写：支撑“伊斯兰国”的立国财源</a>
 </h2>
 <p>伊斯兰国攻城略地，承受住美俄轮番打击。BBC中文网为您剖析其得以“立国”的各路财源。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151124_coc_families_subordinate" target="bbc-mirror">大家谈中国：管好“家属下属”为何如此重要？</a>
-</h2>
-<p>领导干部只有管好下属和家属，才会让自己身边少些诱惑，才有清清白白为官的可能性。只有管好下属和家属，才能做到身正不怕影子歪。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
