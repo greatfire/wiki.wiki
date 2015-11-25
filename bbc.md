@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151125_tw_election_jiang_wan-an" target="bbc-mirror">台湾大选：为国民党出征的蒋家第四代</a>
+</h2>
+<p>台湾2016年1月16日除了举行总统大选之外，同时还要选出立法委员，候选人当中包括了蒋介石的曾孙—蒋万安。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_russian_jet_pilot" target="bbc-mirror">失踪俄国战机飞行员“生还并状态良好”</a>
 </h2>
 <p>俄罗斯驻法大使透露，被土耳其击落的俄国战机的一名飞行员在跳伞逃生后被叙利亚军队营救。</p>
@@ -95,6 +101,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/11/151125_focusonchina_cop21" target="bbc-mirror">透视中国：巴黎峰会中国举措将受关注</a>
+</h2>
+<p>巴黎全球气候变化峰会召开在即，作为经济发展迅速的全球最大碳排放国，中国的态度是各国关注的焦点之一。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_turkey_russia_plane_pilots" target="bbc-mirror">被土击落俄战机两名机员之一据信已死亡</a>
 </h2>
 <p>俄罗斯一架苏-24战机星期二（11月24日）在叙利亚和土耳其边界地区被土耳其击落，这是半个世纪以来首次有一个北约成员国击落一架俄罗斯战机。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151124_taiwan_miss_earth_strap" target="bbc-mirror">台湾小姐参加选美因背带称呼遭禁赛</a>
 </h2>
 <p>一名参加奥地利一场选美比赛的台湾小姐丁文茵因为背带称呼问题而遭到禁赛，这样的背带涉及了台湾在国际上被称呼为什么的问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151124_turkey_russia_plane" target="bbc-mirror">土耳其击落俄罗斯战机的瞬间</a>
-</h2>
-<p>土耳其战机据报在叙利亚边境打下一架俄罗斯战机。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151124_tw_election_younth" target="bbc-mirror">台湾大选：台湾年轻世代发出的声音</a>
-</h2>
-<p>2016年1月16日，台湾将举行下一任总统大选。BBC中文网在台湾走访了近十位来自不同出生背景并已在社会工作4到5年的年轻一族，探究他们对此次大选的看法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
