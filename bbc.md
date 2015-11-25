@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_turkey_russia_pilot" target="bbc-mirror">俄国生还飞行员否认飞机进入土耳其领空</a>
+</h2>
+<p>被土耳其击落的俄罗斯战机飞行员穆拉欣说，土耳其在发动攻击前没有发出警告，而且他的飞机也没有进入土耳其领空。</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/11/151125_scmp_purchase_confirmation" target="bbc-mirror">《南华早报》承认有人正接洽收购其股份</a>
 </h2>
 <p>香港《南华早报》所属的传媒集团总裁胡以晨已经证实，有人有兴趣购买该集团包括《南华早报》在内的媒体业务并进行了初步接触，但他没有透露有意购买方的身份。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>在俄国总统普京公开谴责土耳其击落俄罗斯战机后，中国媒体对普京和俄国政府表示声援。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_tw_is_being_named" target="bbc-mirror">台湾遭伊斯兰国点名引起不同反应</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>香港《南华早报》多名不愿透露姓名的消息人士对BBC中文网证实，中国著名富豪马云控制的电子商务集团阿里巴巴的确正在洽谈收购这份英文报章。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151125_vid_taiwan_chiang_wan_an" target="bbc-mirror">视频：参加选举的蒋家第四代--蒋万安</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_hongkong_fans_fifa_investigation" target="bbc-mirror">国际足联再就香港球迷嘘声事件展开调查</a>
 </h2>
 <p>香港足球代表队主场对阵中国国家队的世界杯预选赛中再现倒彩，世界足球最高管理机构正在展开调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_us_syria_" target="bbc-mirror">美反恐专家：美无意派大量地面部队到叙利亚</a>
-</h2>
-<p>法国总统奥朗德周二（11月24日）访问华盛顿，在白宫与美国总统奥巴马谈反恐合作，共同打击“伊斯兰国”极端组织。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
