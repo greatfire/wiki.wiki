@@ -21,7 +21,7 @@
 </h2>
 <p>台湾2016年1月16日除了举行总统大选之外，同时还要选出立法委员，候选人当中包括了蒋介石的曾孙—蒋万安。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_russian_jet_pilot" target="bbc-mirror">失踪俄国战机飞行员“生还并状态良好”</a>
 </h2>
