@@ -27,7 +27,7 @@
 </h2>
 <p>澳大利亚的消防人员正在极力控制南部城市阿德莱德附近发生的大规模丛林火灾。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_tw_is_being_named" target="bbc-mirror">台湾遭伊斯兰国点名引起不同反应</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>法国总统奥朗德周二（11月24日）访问华盛顿，在白宫与美国总统奥巴马谈反恐合作，共同打击“伊斯兰国”极端组织。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151125_taiwan_election_eric-chu_jennifer_wang" target="bbc-mirror">台湾大选：朱立伦王如玄登记参选正副总统</a>
 </h2>
