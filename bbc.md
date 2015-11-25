@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_hollande_obama_meeting_is" target="bbc-mirror">奥朗德与奥巴马宣布加强打击“伊斯兰国”</a>
+</h2>
+<p>法、美两国领导人在联合记者会上宣布将进一步加强打击“伊斯兰国”组织的力度，同时呼吁俄罗斯加入全球合作。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_climate_change_paris_obama_xi_modi" target="bbc-mirror">奥巴马将在巴黎气候大会与习近平和莫迪会晤</a>
 </h2>
 <p>美国白宫说，美国总统奥巴马将在巴黎气候大会召开首日与中国国家主席习近平和印度总理莫迪会面。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151124_press" target="bbc-mirror">南中国海纠纷能靠多边对话解决吗？</a>
 </h2>
 <p>每日电讯报的专家点评说，面对中国在南中国海的主权声称，东盟国家软弱的多边谈判政策只能把水搅得更浑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_background_daesh_funding_sources" target="bbc-mirror">深度特写：支撑“伊斯兰国”的立国财源</a>
-</h2>
-<p>伊斯兰国攻城略地，承受住美俄轮番打击。BBC中文网为您剖析其得以“立国”的各路财源。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
