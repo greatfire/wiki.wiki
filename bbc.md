@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151125_uk_parliament_mao" target="bbc-mirror">英国影子财相读毛主席语录教训财政大臣</a>
+</h2>
+<p>在英国财政大臣奥斯本做完政府开支计划报告之后，反对党工党影子财政大臣麦克唐奈拿出了一本毛主席的“小红书”，令议员们感到惊讶。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_turkey_russia_pilot" target="bbc-mirror">俄国生还飞行员否认飞机进入土耳其领空</a>
 </h2>
 <p>被土耳其击落的俄罗斯战机飞行员穆拉欣说，土耳其在发动攻击前没有发出警告，而且他的飞机也没有进入土耳其领空。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>要找到匿名者可不容易，因为他们的名字本身就表明他们希望能够小心地隐秘自己的身份。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151125_vd_adelaide_bushfire" target="bbc-mirror">视频：扑救澳洲阿德莱德附近的丛林大火</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>蒋万安是蒋介石家族中唯一有意参政的后代，他的父亲蒋孝严是蒋经国庶出的儿子，也曾经当选立法委员，但是四年前党内初选失利，现在已经淡出政坛。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151125_china_judge" target="bbc-mirror">法官给情人写七封离婚保证书 盖法庭公章</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_fifa_ban_platini" target="bbc-mirror">FIFA丑闻：普拉蒂尼或面临终身禁职</a>
 </h2>
 <p>律师表示，国际足联目前正在寻求对停职中的副主席米歇尔·普拉蒂尼进一步处以终身禁止参与足球活动的处罚。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151125_100_women_china_gender_quality" target="bbc-mirror">观察：女性在中国面临“性别不平等”问题吗？</a>
-</h2>
-<p>在BBC女性系列专题《巾帼百名》（100 Women 2015）第三年播出之际，BBC国际媒体观察部也检视了性别平等议题在中国媒体中如何被呈现。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
