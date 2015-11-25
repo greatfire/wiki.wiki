@@ -93,7 +93,7 @@
 </h2>
 <p>《泰晤士报》星期三（25日）刊登一篇文章说，机器人玩具让中国的独生子女不再孤独。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_brussels_reopen" target="bbc-mirror">布鲁塞尔学校地铁重新开放</a>
 </h2>
