@@ -21,7 +21,7 @@
 </h2>
 <p>在BBC女性系列专题《巾帼百名》（100 Women 2015）第三年播出之际，BBC国际媒体观察部也检视了性别平等议题在中国媒体中如何被呈现。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_hongkong_fans_fifa_investigation" target="bbc-mirror">国际足联再就香港球迷嘘声事件展开调查</a>
 </h2>
