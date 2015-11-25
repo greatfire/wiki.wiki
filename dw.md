@@ -93,7 +93,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HCZG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《南华早报》确认有第三方洽收购</a>
 </h2>
@@ -462,7 +462,7 @@
 <p>
 预计，听证会将持续到下周一（11月30日），全程为闭门会议，但是来自澳大利亚、印尼、日本、马来西亚、新加坡、泰国和越南的代表被允许出席旁听。</p></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HBoS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一碟子泡菜引发的战争</a>
 </h2>
