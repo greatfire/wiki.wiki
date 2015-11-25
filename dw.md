@@ -17,6 +17,42 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HCWx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：入乡随俗和习的中国人权恶化</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）《法兰克福汇报》周三（11月25日）关注德中新一轮人权对话，在其政治版发表署名文章"入乡随俗（Andere Länder, andere Sitten）"。文章开头指出，当中国外交部国际司司长李军华周二被问及在押记者高瑜的案件时，他显然有些被激怒了。</p>
+<p>
+德中人权对话举行当天恰逢中国资深记者、德国之声自由撰稿人高瑜被控"泄密"案二审在北京开庭。《法兰克福汇报》的文章继续写道，德国联邦政府人权专员克里斯多夫·施特拉瑟（Christoph Strässer)在对话后表示，人权是德中关系中分歧最多的问题。"李军华补充道，虽然有一些共识，但也有许多难以调和的矛盾。从李军华的表态不难看出，中国政府的态度比此前更加强硬。李军华拒绝回答有关中国司法中个别案件的问题，并称这是干涉中国内政。"</p>
+<p>
+李军华还建议德方关注中国的"十三五"规划，他指出，"十三五"规划建议提出的"人民民主更加健全，司法体系基本完成，司法公信力明显提高"，将促进中国社会向更加公平的方向发展。《法兰克福汇报》的文章称，李军华表示，中国的人权观不同于德国的人权观：德国的个人权利高于一切，而中国则尤其看重集体权利。</p>
+<p>
+文章最后指出，德国联邦政府人权专员施特拉瑟并不同意这种观点。"他反驳说，社会和政治权利是一个奖牌的两面，不可分割，人们不能鉴于文化不同而选出自己想要的人权，抛弃不想要的，这将是一种退步，是对人权普世性的质疑。"</p>
+<p>
+<b>人权恶化</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18876083/17504026" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17504026_404,00.jpg" alt="Menschenrechtsaktivistin Pablo Diez" title="《新苏黎世报》的文章提及北京维权人士曹顺利的遭遇"></a>
+<p>《新苏黎世报》的文章提及北京维权人士曹顺利的遭遇</p>
+</div>
+<p>瑞士《新苏黎世报》当天也将目光投向中国的人权问题，并在其国际版发表署名文章"酷刑、连作和恣意司法（Folter, Sippenhaft, Willkürjustiz）"，副标题："中国的人权状况在习近平执政期间恶化"。</p>
+<p>
+文章开头讲述了中国维权律师余文生的遭遇，并指出这一例子折射出中国对人权和法制的理解。余文生涉嫌支持"香港占中"于去年10月被捕，在被羁押的九十九天内多次遭遇酷刑。《新苏黎世报》的文章写道："（安全部门）的目的一目了然：中国为数不多的维权律师应受到威慑、并放弃工作。"</p>
+<p>
+人权组织"大赦国际"研究员潘嘉伟（Patrick Poon）向《新苏黎世报》表示："习近平上台以来，（中国的人权）状况恶化。"该报继续写道："许多其他担忧地关注中国人权发展的活动人士也持类似观点。潘嘉伟强调，中国虽然不断重申要坚持走法治国家道路，但是余文生和其他维权律师的经历却表明他们正在逆向而行。中国最高人民法院拒绝实行西方的三权分立。中共的监管无处不在，行政影响审判依旧普遍存在。"</p>
+<p>
+《新苏黎世报》的文章随后具体介绍了余文生所受的酷刑，并提及北京维权人士曹顺利在狱中因患数病不治身亡的遭遇。文章称，中国虽然于1988年批准了《联合国反对酷刑公约》，但离落实尚远。</p>
+<p>
+文章最后写道："余文生称赞了德法（在敦促改善人权方面）作出的努力，但是他却对（美国总统）奥巴马表示失望。他认为，奥巴马上台以来，华盛顿和北京主要谈经济问题，人权在双边关系中并不太重要，然而，美国却是唯一一个可以在人权领域影响中国的国家。"</p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HCUI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马英九拟登太平岛</a>
 </h2>
 <p>
@@ -839,102 +875,6 @@ rechts
 据美联社援引一名消息人士称，在土耳其的要求下，北约决定周二召开紧急会议。会议将在格林威治时间下午3点举行，“这个北约特别会议的目的是让土耳其向盟国汇报击落俄罗斯飞机一事”。</p>
 <p>
 在俄罗斯开始对叙利亚进行空袭后，土耳其方面曾多次指责俄方飞机侵犯土耳其领空，并向俄方提出警告，称会"毫不犹豫地击落侵犯该国领空的飞机"。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HBWY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海争议未定 李克强访大马“抛橄榄枝”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）按照中国媒体报道，李克强在马来西亚的四天行程（11月20日至23日）安排异常紧凑。他首先出席了在当地举行的东亚合作领导人系列会议，还对马来西亚举行了正式访问，总共出席20多个活动。</p>
-<p>
-
-
-</p>
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E6%B3%B0%E5%85%B3%E7%B3%BB%E5%8D%87%E6%B8%A9-%E4%B8%BE%E8%A1%8C%E8%81%94%E5%90%88%E5%86%9B%E6%BC%94/a-18870627" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中泰关系升温 举行联合军演 </h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%B6%8A%E5%8D%97%E8%A1%8C-%E8%A7%A3%E5%BC%80%E4%B8%A4%E5%9B%BD%E8%8A%A5%E8%92%82/a-18831450" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平越南行 解开两国芥蒂？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中越关系去年因中国在南中国海部署钻井平台而急剧恶化。中国国家领导人习近平此次访问越南发出示好信号。路透社观察认为，从此次中越领导人会晤看不出两国关系有任何裂痕。
-(06.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%9C%E7%9B%9F%E5%BB%BA%E5%85%B1%E5%90%8C%E4%BD%93%E6%8A%97%E8%A1%A1%E4%B8%AD%E5%8D%B0-%E4%B8%AD%E6%89%B9%E8%AF%84%E7%BE%8E%E5%8D%97%E6%B5%B7%E6%8C%91%E8%A1%85/a-18867706" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">东盟建共同体抗衡中印 中批评美南海挑衅</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>东盟10国领导人本周日（11月22日）签署成立共同体（AEC)公告。按计划，该共同体将于12月31日正式成立。南中国海争端也是本届东盟峰会的重要议题。中方提出了5点倡议。 (22.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%9C%E7%9B%9F%E5%B3%B0%E4%BC%9A%E5%BC%80%E5%B9%95-%E5%8F%8D%E6%81%90%E5%8D%97%E6%B5%B7%E6%88%90%E7%84%A6%E7%82%B9/a-18866053" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">东盟峰会开幕 反恐、南海成焦点</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>东盟峰会21日在马来西亚首都吉隆坡开幕。鉴于近日发生的恐怖袭击，共同反恐成为峰会的焦点话题。此外，南海争议继续受到关注，美国总统奥巴马呼吁各方避免把争端军事化。 (21.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-李克强对马来西亚的访问议程主要聚焦于经贸合作。李克强在该国首都吉隆坡出席双边经贸论坛时表示，中国将购买更多的马来西亚国债，中国宣布向马来西亚提供500亿元人民币合格境外机构投资者（RQFII）额度，并帮助该国建设造价低廉的基础设施。
-<p>
-由于货币贬值、出口不振，马来西亚经济正遭遇低谷，而围绕首相纳吉布的贪污丑闻则更是对投资者信心造成打击。纳吉布被怀疑将政府全资拥有的一马发展公司（1MDB）巨额资产纳为己有。</p>
-<p>
-<b>马来西亚获投资中国股市额度</b></p>
-<p>
-在李克强公布的几项协议中，较为引人注目的是马来西亚获得500亿元RQFII额度，这使得马来西亚可以投资中国股市。《南华早报》引述马来西亚政府对华经济问题特使黄家定称，马来西亚央行一直对此有所期待，只是中方允诺的额度之大甚至让马方都颇感惊讶。</p>
-<p>
-路透社周一引述中国央行报道称，截止6月底，中国国家外汇管理局已向132家海外机构授出RQFII额度共计3909亿元，涉及包括香港、英国、新加坡、法国、韩国、德国、澳大利亚等七个国家和地区。其中香港额度排名第一，高达2700亿元，其次是新加坡的1000亿元，德国、英国、法国和韩国的额度均为800亿元。</p>
-<p>
-中国股市今年6月以来持续大跌，引发投资者高度忧虑。中国政府此后誓言打击股市操作中的非法行为，多名业内人士及证监会高层人员遭到调查。</p>
-<p>
-
-</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18872214/18570157" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18570157_404,00.jpg" alt="Symbolbild Börse Schanghai" title="中国股市今年6月之后曾持续下跌"></a>
-<p>中国股市今年6月之后曾持续下跌</p>
-</div>
-<p>中国大力推广基建合作</p>
-<p>
-除了向马来西亚提供投资中国股市的渠道之外，李克强还呼吁两国在基础设施建设方面加强合作。他表示，中国可以提供廉价建材，以帮助减少建设成本。为了应对本国出口行业及内需市场持续低迷的局面，中国政府近来在包括东南亚地区在内的海外市场大力推广包括铁路与能源在内的基建项目。</p>
-<p>
-除了计划参与印尼、越南、泰国和老挝的铁路工程建设之外，李克强此次访问马来西亚期间还大力"推销"中国公司参与建设马来西亚-新加坡高铁和马来西亚南部铁路项目。</p>
-<p>
-与此同时，中国广核集团（CGN）宣布将以23亿美元的价格收购一马发展公司下辖的能源业务分支。不过，这一计划在马来西亚国内遭到反对派质疑。马来西亚《星洲日报》引述该国反对党-人民公正党总秘书拉菲兹称，将国有能源资产卖给外国投资者可能会动摇国家能源公司的"策略性地位"。此外拉菲兹还担心会因此导致马来西亚国内电费涨价。</p>
-<p>
-<b>南中国海主权争议仍存</b></p>
-<p>
-11月22日，李克强在紧凑的访问行程用半天时间访问马六甲。中国媒体称，此举意在"向世人宣誓中国的和平信仰"。马六甲海峡是中国明朝太监郑和下西洋的重要通道，李克强在当地访问时表示，他这次来马来西亚，"也是继承祖先传统，追求和平，追求友谊，解决矛盾，推动交流。"</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18872214/18873102" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18873102_404,00.jpg" alt="Malaysia, Li Keqiang zu Besuch" title="李克强访问马六甲郑和博物馆"></a>
-<p>李克强访问马六甲郑和博物馆</p>
-</div>
-<p>但东盟领导人几乎与此同时发表声明称，对中国可能进一步加速南中国海"军事化"的做法感到担忧。</p>
-<p>
-中国对几乎整个南中国海提出主权诉求，在部分岛礁进行填海工程，设立军事设施，并因此与越南、菲律宾等周边国家关系紧张。美国也多次派遣军舰与飞机进入该海域，以表明立场。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>

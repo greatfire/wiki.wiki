@@ -32,7 +32,7 @@
 </h2>
 <p>法国总统奥朗德在华盛顿与奥巴马会面，商讨联合俄罗斯打击ISIS。但俄方在支持叙利亚总统阿萨德的问题上立场坚定，给奥巴马出了难题。                Patrick Chappatte                                法国总统弗朗索瓦·奥朗德(François Hollande)前往华盛顿与美国总统奥巴马会面。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151124/c24turkey/" target="nyt-mirror">土耳其击落俄罗斯战机，叙利亚局势或再恶化</a>
 </h2>
