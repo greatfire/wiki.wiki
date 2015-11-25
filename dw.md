@@ -76,7 +76,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HC1l?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">如何反恐  法美立场不尽一致</a>
 </h2>
@@ -137,7 +137,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HC3M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">突尼斯总统卫队巴士遭遇恐怖袭击</a>
 </h2>
