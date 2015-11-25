@@ -129,7 +129,7 @@
 </h2>
 <p>香港足球代表队主场对阵中国国家队的世界杯预选赛中再现倒彩，世界足球最高管理机构正在展开调查。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_us_syria_" target="bbc-mirror">美反恐专家：美无意派大量地面部队到叙利亚</a>
 </h2>
