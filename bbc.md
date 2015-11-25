@@ -21,7 +21,7 @@
 </h2>
 <p>香港《南华早报》所属的传媒集团总裁胡以晨已经证实，有人有兴趣购买该集团包括《南华早报》在内的媒体业务并进行了初步接触，但他没有透露有意购买方的身份。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151125_vd_adelaide_bushfire" target="bbc-mirror">视频：扑救澳洲阿德莱德附近的丛林大火</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>香港《南华早报》多名不愿透露姓名的消息人士对BBC中文网证实，中国著名富豪马云控制的电子商务集团阿里巴巴的确正在洽谈收购这份英文报章。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151125_vid_taiwan_chiang_wan_an" target="bbc-mirror">视频：参加选举的蒋家第四代--蒋万安</a>
 </h2>
