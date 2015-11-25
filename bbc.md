@@ -39,7 +39,7 @@
 </h2>
 <p>美国白宫说，美国总统奥巴马将在巴黎气候大会召开首日与中国国家主席习近平和印度总理莫迪会面。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151124_china_cloning_factory" target="bbc-mirror">中国建全世界最大动物克隆工厂引起争议</a>
 </h2>
