@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_climate_change_paris_obama_xi_modi" target="bbc-mirror">奥巴马将在巴黎气候大会与习近平和莫迪会晤</a>
+</h2>
+<p>美国白宫说，美国总统奥巴马将在巴黎气候大会召开首日与中国国家主席习近平和印度总理莫迪会面。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151124_china_cloning_factory" target="bbc-mirror">中国建全世界最大动物克隆工厂引起争议</a>
+</h2>
+<p>据中国媒体报道，这座克隆工厂将在明年投产，最初实现年产10万个牛胚胎，随后实现年产100万个牛胚胎的目标。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_turkey_russia_plane_pilots" target="bbc-mirror">被土击落俄战机两名机员之一据信已死亡</a>
 </h2>
 <p>俄罗斯一架苏-24战机星期二（11月24日）在叙利亚和土耳其边界地区被土耳其击落，这是半个世纪以来首次有一个北约成员国击落一架俄罗斯战机。</p>
@@ -27,13 +39,13 @@
 </h2>
 <p>检察官说，被怀疑是巴黎袭击首犯的嫌疑人当时在巴塔克兰剧院。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_paris_attack_new_suspect" target="bbc-mirror">巴黎恐袭：比利时通缉新嫌疑人阿布里尼</a>
 </h2>
 <p>比利时法官签发了欧洲和国际逮捕令通缉名为穆罕默德·阿布里尼（Mohamed Abrini）的涉嫌巴黎袭击的30岁的嫌疑人。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_police_black_murder" target="bbc-mirror">枪杀黑人青年的美国白人警察被控谋杀</a>
 </h2>
@@ -45,7 +57,7 @@
 </h2>
 <p>一名参加奥地利一场选美比赛的台湾小姐丁文茵因为背带称呼问题而遭到禁赛，这样的背带涉及了台湾在国际上被称呼为什么的问题。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151124_turkey_russia_plane" target="bbc-mirror">土耳其击落俄罗斯战机的瞬间</a>
 </h2>
@@ -57,7 +69,7 @@
 </h2>
 <p>2016年1月16日，台湾将举行下一任总统大选。BBC中文网在台湾走访了近十位来自不同出生背景并已在社会工作4到5年的年轻一族，探究他们对此次大选的看法。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_kimchi_unesco" target="bbc-mirror">朝鲜向联合国申请将朝鲜泡菜列入文化遗产</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151124_coc_families_subordinate" target="bbc-mirror">大家谈中国：管好“家属下属”为何如此重要？</a>
 </h2>
 <p>领导干部只有管好下属和家属，才会让自己身边少些诱惑，才有清清白白为官的可能性。只有管好下属和家属，才能做到身正不怕影子歪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151124_fooc_paris" target="bbc-mirror">记者来鸿：对景伤情—重访喋血后的巴黎</a>
-</h2>
-<p>记者重返巴黎，感受不安和恐惧、低调和坚韧。世界今非昔比，生活仍在继续。不变的旧景中，巴黎人或许可以找到些许安慰？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/11/151124_hkreview_political_democratic_game" target="bbc-mirror">香港观察：改变香港政治生态的民主游戏</a>
-</h2>
-<p>只有进入议会，才能改变议会，才有可能改变政治生态。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
