@@ -45,13 +45,13 @@
 </h2>
 <p>比利时首都布鲁塞尔的学校和大部分地铁地站今天（25日）重新开放。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151125_coc_henan_anyang" target="bbc-mirror">大家谈中国：干部懒政怠政拖坏了群众</a>
 </h2>
 <p>近日在河南省纪委通报的安阳市三起懒政怠政为官不为典型问题中，让群众们看到了不少干部在对待群众的问题上的懒政怠政的一面。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151125_tw_election_jiang_wan-an" target="bbc-mirror">台湾大选：为国民党出征的蒋家第四代</a>
 </h2>
