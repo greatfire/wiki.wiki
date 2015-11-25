@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_fifa_ban_platini" target="bbc-mirror">FIFA丑闻：普拉蒂尼或面临终身禁职</a>
+</h2>
+<p>律师表示，国际足联目前正在寻求对停职中的副主席米歇尔·普拉蒂尼进一步处以终身禁止参与足球活动的处罚。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151125_100_women_china_gender_quality" target="bbc-mirror">观察：女性在中国面临“性别不平等”问题吗？</a>
 </h2>
 <p>在BBC女性系列专题《巾帼百名》（100 Women 2015）第三年播出之际，BBC国际媒体观察部也检视了性别平等议题在中国媒体中如何被呈现。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>法国总统奥朗德周二（11月24日）访问华盛顿，在白宫与美国总统奥巴马谈反恐合作，共同打击“伊斯兰国”极端组织。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151125_taiwan_election_eric-chu_jennifer_wang" target="bbc-mirror">台湾大选：朱立伦王如玄登记参选正副总统</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151124_china_hukou_unaccounted_population" target="bbc-mirror">中国着手解决1300万“黑户”问题</a>
 </h2>
 <p>中国公安部讨论1300万“黑户”问题。“黑户”问题或将得到解决。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_vietnam_recognizes_transgender" target="bbc-mirror">越南通过法律将承认变性人及其相关权利</a>
-</h2>
-<p>越南周二（24日）通过法律 ，将承认变性人（transgender）以及变性人的相关权利。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
