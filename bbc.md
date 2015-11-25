@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151125_chu_interview" target="bbc-mirror">网上互动：向国民党主席朱立伦提问</a>
+</h2>
+<p>BBC中文主编李文将在台北专访台湾国民党总统候选人朱立伦，欢迎您向朱立伦提出问题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151125_uk_parliament_mao" target="bbc-mirror">英国影子财相读毛主席语录教训财政大臣</a>
 </h2>
 <p>在英国财政大臣奥斯本做完政府开支计划报告之后，反对党工党影子财政大臣麦克唐奈拿出了一本毛主席的“小红书”，令议员们感到惊讶。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151125_china_citic_inflate" target="bbc-mirror">中证协报告指中信证券半年内虚增逾1万亿元</a>
 </h2>
 <p>中国证券业协会周二（24日）公布的报告指出，中国最大券商──中信证券半年内累计虚增互换业务规模达1.06万亿人民币。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_fifa_ban_platini" target="bbc-mirror">FIFA丑闻：普拉蒂尼或面临终身禁职</a>
-</h2>
-<p>律师表示，国际足联目前正在寻求对停职中的副主席米歇尔·普拉蒂尼进一步处以终身禁止参与足球活动的处罚。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
