@@ -21,7 +21,7 @@
 </h2>
 <p>在英国财政大臣奥斯本做完政府开支计划报告之后，反对党工党影子财政大臣麦克唐奈拿出了一本毛主席的“小红书”，令议员们感到惊讶。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_turkey_russia_pilot" target="bbc-mirror">俄国生还飞行员否认飞机进入土耳其领空</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>法国总理瓦尔斯在《南德意志报》发表的评论说，要加强控制欧盟的外部边界，这事关欧盟的命运。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/11/151125_scmp_purchase_confirmation" target="bbc-mirror">《南华早报》承认有人正接洽收购其股份</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>俄罗斯驻法大使透露，被土耳其击落的俄国战机的一名飞行员在跳伞逃生后被叙利亚军队营救。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151125_fooc_skorea_pretending_to_un_nkorea" target="bbc-mirror">记者来鸿：假装管理朝鲜的44名韩国人</a>
 </h2>
