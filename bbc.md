@@ -33,7 +33,7 @@
 </h2>
 <p>江苏丰县法官黄涛向媒体承认，保证书确是其所写，不过指称公章是情人偷盖的。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151125_press_review" target="bbc-mirror">英媒：让机器人伴儿快乐成长？</a>
 </h2>
@@ -47,11 +47,17 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151125_coc_henan_anyang" target="bbc-mirror">大家谈中国：干部懒政怠政拖坏了群众</a>
+</h2>
+<p>近日在河南省纪委通报的安阳市三起懒政怠政为官不为典型问题中，让群众们看到了不少干部在对待群众的问题上的懒政怠政的一面。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151125_tw_election_jiang_wan-an" target="bbc-mirror">台湾大选：为国民党出征的蒋家第四代</a>
 </h2>
 <p>台湾2016年1月16日除了举行总统大选之外，同时还要选出立法委员，候选人当中包括了蒋介石的曾孙—蒋万安。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_russian_jet_pilot" target="bbc-mirror">失踪俄国战机飞行员“生还并状态良好”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151124_china_cloning_factory" target="bbc-mirror">中国建全世界最大动物克隆工厂引起争议</a>
 </h2>
 <p>据中国媒体报道，这座克隆工厂将在明年投产，最初实现年产10万个牛胚胎，随后实现年产100万个牛胚胎的目标。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/11/151125_focusonchina_cop21" target="bbc-mirror">透视中国：巴黎峰会中国举措将受关注</a>
-</h2>
-<p>巴黎全球气候变化峰会召开在即，作为经济发展迅速的全球最大碳排放国，中国的态度是各国关注的焦点之一。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
