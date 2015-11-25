@@ -52,7 +52,7 @@
 也许编剧是无心，但这样的一句台词却在韩国影迷当中引起了公愤。不少影迷认为那不仅是对韩国食物的诋毁，也是对韩国文化的攻击。很多韩国网民表示要等到片方给出合理解释后才去观看影片。</p>
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HC1l?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">如何反恐  法美策略不尽一致</a>
 </h2>
