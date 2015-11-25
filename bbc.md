@@ -21,7 +21,7 @@
 </h2>
 <p>在BBC女性系列专题《巾帼百名》（100 Women 2015）第三年播出之际，BBC国际媒体观察部也检视了性别平等议题在中国媒体中如何被呈现。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_us_syria_" target="bbc-mirror">美反恐专家：美无意派大量地面部队到叙利亚</a>
 </h2>
@@ -38,6 +38,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151125_video_100_women_zhanglinlin" target="bbc-mirror">巾帼百名系列：羚羊早安创始人张琳琳谈互联网创业</a>
 </h2>
 <p>张琳琳是“羚羊早安”围巾品牌的创始人，她经历了互联网早期创业时中国社会大环境的不理解和贷款难等问题。关于事业与家庭，事业与学业，张琳琳现在似乎平衡得恰到好处。在她眼里，“创业”过的人又有着一种怎样的气质？</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151125_video_100_women_zhanglinlin" target="bbc-mirror">巾帼百名系列：羚羊早安创始人张琳琳谈女性创业</a>
+</h2>
+<p>张琳琳是“羚羊早安”围巾品牌的创始人，关于事业与家庭，事业与学业，张琳琳现在似乎平衡得恰到好处。在她眼里，创业过的人又有着一种怎样的气质？</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151124_hongkong_district_council_election_vioters" target="bbc-mirror">人生第一票：港区议会选举中的女性“首投族”</a>
 </h2>
 <p>香港区议会选举投票率创下新高，今年登记做选民的人数也较去年高出两倍以上。BBC中文网访问了年龄从20岁到64岁的“首投族”，她们大部份表示“占中”促使她们投下人生第一票。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151124_thailand_blast_suspects" target="bbc-mirror">泰国法院起诉两名涉曼谷爆炸疑犯</a>
-</h2>
-<p>泰国警方说，爆炸是为了报复泰国打击人口走私活动，他们说这与泰国7月份把109名维吾尔族穆斯林遣返回中国“没有关系”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
