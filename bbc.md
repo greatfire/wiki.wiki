@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_annonymous_profile" target="bbc-mirror">匿名者：谁是攻击伊斯兰国的秘密黑客组织</a>
+</h2>
+<p>要找到匿名者可不容易，因为他们的名字本身就表明他们希望能够小心地隐秘自己的身份。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151125_vd_adelaide_bushfire" target="bbc-mirror">视频：扑救澳洲阿德莱德附近的丛林大火</a>
 </h2>
 <p>澳大利亚的消防人员正在极力控制南部城市阿德莱德附近发生的大规模丛林火灾。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>台湾在遭到伊斯兰国点名为全球反伊斯兰国的成员之一后在台引起不同反应，官方则说人们对此无需恐慌。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151125_alibaba_schina_morning_post" target="bbc-mirror">阿里巴巴集团“正在洽购”香港《南华早报》</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>中国证券业协会周二（24日）公布的报告指出，中国最大券商──中信证券半年内累计虚增互换业务规模达1.06万亿人民币。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_fifa_ban_platini" target="bbc-mirror">FIFA丑闻：普拉蒂尼或面临终身禁职</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_us_syria_" target="bbc-mirror">美反恐专家：美无意派大量地面部队到叙利亚</a>
 </h2>
 <p>法国总统奥朗德周二（11月24日）访问华盛顿，在白宫与美国总统奥巴马谈反恐合作，共同打击“伊斯兰国”极端组织。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151125_taiwan_election_eric-chu_jennifer_wang" target="bbc-mirror">台湾大选：朱立伦王如玄登记参选正副总统</a>
-</h2>
-<p>国民党总统参选人朱立伦和副总统参选人王如玄星期三（11月25日）上午前往中央选举委员会，登记参选正、副总统。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
