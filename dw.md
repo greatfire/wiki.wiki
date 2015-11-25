@@ -38,7 +38,7 @@
 本周，奥朗德先后已与英国首相卡梅伦、美国总统奥巴马和德国总理默克尔举行过会晤。未来几天他还将与意大利总理伦齐、俄罗斯总统普京就国际事务举行磋商。</p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HCeV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国议员用红宝书讽刺政府依赖中国投资</a>
 </h2>
@@ -93,7 +93,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HCZG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《南华早报》确认有第三方洽收购</a>
 </h2>
@@ -499,7 +499,7 @@
 也许编剧是无心，但这样的一句台词却在韩国影迷当中引起了公愤。不少影迷认为那不仅是对韩国食物的诋毁，也是对韩国文化的攻击。很多韩国网民表示要等到片方给出合理解释后才去观看影片。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HC1l?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">如何反恐  法美策略不尽一致</a>
 </h2>
