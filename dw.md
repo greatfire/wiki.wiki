@@ -34,7 +34,7 @@
 事情过后，麦唐纳的一名发言人对媒体解释说，麦唐纳在议会上掏出《毛主席语录》只是开一个玩笑。</p>
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HCbk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯：土击落俄机为“预谋的挑衅”</a>
 </h2>
@@ -314,7 +314,7 @@
 自习近平上台以来持续进行的反腐运动也已经触及中国军队高层。曾长期担任军委副主席的郭伯雄、徐才厚先后受到"贪腐"指控，并且都被开除党籍。徐才厚此后因病去世，而郭伯雄则至今仍在接受军事法庭调查。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HCBT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国人权专员批评中国 呼吁释放高瑜</a>
 </h2>
