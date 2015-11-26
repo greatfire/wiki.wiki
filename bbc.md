@@ -21,7 +21,7 @@
 </h2>
 <p>法国总统奥朗德星期四（11月26日）到访莫斯科，与俄国总统普京举行会谈，商讨如何打击叙利亚的伊斯兰国激进分子。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151126_fooc_oasis_uncertain_world" target="bbc-mirror">记者来鸿：俄国星城—乱世中的绿洲</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>遭国民党党内撤换下总统参选人身份的洪秀柱以立法院副院长身份辅选，幕僚周三透露，洪有意角逐立法委员选举，可能与朱立伦派系成员同区竞选。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151126_scmp_statement" target="bbc-mirror">《南华早报》公告确认第三方收购</a>
 </h2>
