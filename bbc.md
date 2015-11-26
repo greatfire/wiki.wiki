@@ -69,7 +69,7 @@
 </h2>
 <p>王嘉琳是绣花鞋店的第三代传人。她诉说她要如何复兴这个家族生意。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_china_russia_turkey" target="bbc-mirror">土耳其击落俄战机 中国媒体同情声援俄国</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>台湾在遭到伊斯兰国点名为全球反伊斯兰国的成员之一后在台引起不同反应，官方则说人们对此无需恐慌。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151125_alibaba_schina_morning_post" target="bbc-mirror">阿里巴巴集团“正在洽购”香港《南华早报》</a>
 </h2>
