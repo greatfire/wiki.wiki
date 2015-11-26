@@ -17,6 +17,43 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HD38?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被拒登机入境中国　加拿大小组滞留香港</a>
+</h2>
+<p>
+<div style="FONT-SIZE: 14px">
+（德国之声中文网）林耶凡在社交网站facebook发表声明，表示自己在香港时间周四（26日）早上抵达香港，原定再转机前往海南三亚，出席12月19日举行的世界小姐总决赛。她事前并没有收到中国主办当局邀请，亦未能获批签证，对方亦从未作出任何解释。但根据中国法例，持加拿大护照的公民有权在抵达三亚後申请落地签证，因此她才尝试继续目的地。</div>
+<div style="FONT-SIZE: 14px">
+</div>
+<div style="FONT-SIZE: 14px">
+林耶凡：阻她参赛出於政治原因</div>
+<div style="FONT-SIZE: 14px">
+</div>
+<div style="FONT-SIZE: 14px">
+当她抵达香港国际机场，却被拒登上前往三亚的航班，机场当局人员并无任何解释。她形容被拒入境是不幸，但非意料之外，认为中国政府阻止她参赛，是出於政治原因，惩罚她就中国人权问题发声。她将在香港时间周五早上，於香港一间酒店召开记者会详述事件。</div>
+<div style="FONT-SIZE: 14px">
+</div>
+<div style="FONT-SIZE: 14px">
+现年25岁丶出生在中国的林耶凡，13岁移居加拿大，是一名演员和法轮功学员，今年五月获得加拿大小姐的称号。今年七月曾经就中国迫害法轮功问题，在美国国会的听证会上作证。此後，其父受到中国官方的骚扰，而她前往中国参加选美决赛的签证未获批准。</div>
+<div style="FONT-SIZE: 14px">
+</div>
+<div style="FONT-SIZE: 14px">
+就人权问题发言 父受中国公安骚扰 </div>
+<div style="FONT-SIZE: 14px">
+</div>
+<div style="FONT-SIZE: 14px">
+加拿大世界小姐选举主办方负责人曾称，如果林耶凡获准参加总决赛，将专注于比赛，不会谈论人权问题。但林表示，自己没有同意就中国侵犯人权的行为保持沉默，并於上周六（21日）发起网络签名活动，呼吁中国国家主席习近平允许她入境参赛。</div>
+<div style="FONT-SIZE: 14px">
+</div>
+<div style="FONT-SIZE: 14px">
+她在声明中又表示，小时候在中国内地成长，年少时担任学生会会长工作之一就是替同学”洗脑”，要求他们看共产党的宣传，到移居加拿大後，才明白自由地思考，不用担心随意惩罚或报复的生活。她指出，世界小姐比赛的口号是” 美丽有目标“，她的目标就是倡导不能为自己发声的人，例如在监狱或劳教营的人，甚至是被打压或审查言论的人，鼓励他们。</div>
+<div style="FONT-SIZE: 14px">
+</div>
+<div style="FONT-SIZE: 14px">
+中国官媒新华网周一（23日）报道，"随着美丽之冠绿卡2015年第65届世界小姐总决赛参赛佳丽的全部抵达，本届大赛举办地三亚现已正式进入世姐时间。"但却未有提及林耶凡的事件。</div>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HD1N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">消除对妇女暴力日前夕 相关艺术展被叫停</a>
 </h2>
 <p>
@@ -42,7 +79,7 @@
 参展的艺术家们聚集在画廊附近的一个烤鸭店，女权艺术家佟玉洁向艺术家们表示："我们的展览不能举行，但我们的态度和立场是不变的。"</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HD1N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"国际消除对妇女暴力日"之际  反暴力艺术展被叫停</a>
 </h2>
@@ -69,7 +106,7 @@
 参展的艺术家们聚集在画廊附近的一个烤鸭店，女权艺术家佟玉洁向艺术家们表示："我们的展览不能举行，但我们的态度和立场是不变的。"</p>
 </p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HD18?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉堡：关于申奥的纠结与争论</a>
 </h2>
@@ -377,7 +414,7 @@
 德国政府人权专员克里斯多夫·施特拉瑟（Christoph Strässer）在获悉司法机构对高瑜的改判消息之后，也在德国驻华大使馆的官方网页上发表声明称，他对于辨方提出的改判无罪的申请被当局驳回感到“深深的遗憾”。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HCjs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其称击落俄战机因“国籍不明”</a>
 </h2>
@@ -741,80 +778,6 @@
 周二，土耳其在与叙利亚的边境地区击落了一架俄罗斯战斗机。土军方称，尽管发出多次警告，这架俄战机仍然进入了土耳其的领空。美国军方和北约都对土耳其的这一说法予以证实。俄罗斯国防部则反驳了这一说法，坚持称这架苏-24战斗机一直在叙利亚领空内飞行。这一事件加剧了莫斯科与安卡拉之间的紧张关系，在此之前，土耳其就已经多次批评俄罗斯战机侵犯其领空。</p>
 <p>
 俄罗斯总统普京周三还要求本国公民，不要再到土耳其去旅游。此前俄外交部也已经发出了相关建议。"在我们的一架飞机被击落，并且一名飞行员身亡之后，这是必要的措施"，普京在电视直播的讲话中说，"我们的公民在土耳其可能会遇到危险。"</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HCDi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港媒：中国军队改革正式启动</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）《南华早报》周三（11月25日）发布消息称，中国正式开始对军队进行大规模改革。该报援引接近中国军方人士称，习近平召集中国人民解放军高层将领于11月24日召开"中央军委深化国防和军队改革领导小组"全会，宣布计划已久的中国军队改革启动。</p>
-<p>
-该小组成立于2014年3月，是中国共产党中央军事委员会关于深化国防和军队改革的最高领导机构，由习近平亲自担任组长。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%86%9B%E6%96%B9%E8%AD%A6%E5%91%8A%E8%A3%81%E5%86%9B%E5%8F%AA%E6%98%AF%E5%BC%80%E5%A7%8B%E6%94%B9%E9%9D%A9%E4%BC%9A%E6%9B%B4%E9%9A%BE/a-18693066" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国军方警告"裁军只是开始、改革会更难"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国家主席习近平在抗战70周年阅兵式上宣布裁军30万的消息后，军方警告说，中国军队的改革将面临困难和危险，因为这不仅需要思想上的彻底改变，还可能给特殊利益集团带来影响。 (04.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%B8%BE%E8%A1%8C%E9%98%85%E5%85%B5-%E5%B9%B6%E5%AE%A3%E5%B8%83%E5%B0%86%E8%A3%81%E5%86%9B30%E4%B8%87/a-18690987" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国举行阅兵 并宣布将裁军30万</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周四上午，中国在北京天安门广场举行阅兵式，纪念二战胜利70周年。这也是中国首次在国庆以外的时间举行阅兵。在阅兵式开始前，国家主席习近平还宣布中国将裁军30万。 (03.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%98%85%E5%85%B5%E5%90%8E%E4%B8%AD%E5%9B%BD%E5%86%9B%E9%98%9F%E6%88%96%E5%B0%86%E9%9D%A2%E4%B8%B430%E5%B9%B4%E6%9C%80%E5%A4%A7%E8%B0%83%E6%95%B4/a-18688975" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">阅兵后中国军队或将面临30年"最大调整"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>"九三大阅兵"之后，中国军队或将面临一次彻底的编制改革，实施军官职业化，大幅裁减现役军官。由习近平主导的此次解放军大调整意在向西方国家看齐。 (02.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>报道称，与会人员中包括中国军队七军区（北京、沈阳、济南、南京、广州、成都、兰州），四总部（总参谋部、总政治部、总后勤部、总装备部），海陆空及导弹部队和武警部队的高级将领。</p>
-<p>
-按照此前媒体广泛报道，此轮中国军队改革的一项重要内容是，打破现有七大军区的编制，新建四大战区。有分析称，这次改革将打散此前以苏联模式为样本的军队组织结构，改为更为接近美军的架构。此外，四总部也可能精简为一个总参谋部，其余三部的职能可由总参和国防部分别承担。</p>
-<p>
-此外，在今年"9·3阅兵"期间中国官方曾宣布将裁军30万，将总编制人员数量减少到200万人。《南华早报》当时曾报道称，将有17万军官因此而遭裁撤。</p>
-<p>
-据消息人士之一对《南华早报》表示，习近平在会议上要求军队领导层配合此项长期而深入的重组工作，以便将中国军队建设为符合国际标准的现代化军队。</p>
-<p>
-<b>改革当前 北京一再强调军队纪律</b></p>
-<p>
-该名人士同时表示，一定会有部分高层将领在改革过程中遭到淘汰，这也是习近平命令军队高层遵守纪律的原因。</p>
-<p>
-今年4月，中共中央军委印发《严格军队党员领导干部纪律约束的若干规定》。按照中国媒体报道，该份文件"紧紧围绕实现党在新形势下的强军目标，认真落实依法治军、从严治军要求，对严格军队党员领导干部纪律约束作出明确规定"。</p>
-<p>
-"新形势下的强军目标"是习近平掌权后提出的说法，按照中国官媒报道，其具体内容是"建设一支听党指挥、能打胜仗、作风优良的人民军队"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18874890/17501773" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17501773_404,00.jpg" alt="General Xu Caihou" title="徐才厚是受到调查的军队高级将领之一"></a>
-<p>徐才厚是受到调查的军队高级将领之一</p>
-</div>
-<p>中国《解放军报》今年10月曾发表文章称，军队改革"不可避免地触及深层次利益矛盾，牵动既有利益格局变化"。</p>
-<p>
-而在11月24日"中央军委深化国防和军队改革领导小组"全会召开当天，该报再次发表文章强调"严守政治纪律和组织纪律，强化拥护改革的政治自觉，坚决做到顾大局、守规矩、听招呼"。</p>
-<p>
-自习近平上台以来持续进行的反腐运动也已经触及中国军队高层。曾长期担任军委副主席的郭伯雄、徐才厚先后受到"贪腐"指控，并且都被开除党籍。徐才厚此后因病去世，而郭伯雄则至今仍在接受军事法庭调查。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
