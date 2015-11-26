@@ -122,7 +122,7 @@
 </h2>
 <p>100年前的11月25日，爱因斯坦写下了那个解释万物的方程式。它是如此简洁、神秘如同古代文字；它又如此威力无穷，世人心目中宇宙的样子被它彻底改变。                Chad Hagen                                                    Ferdinand Schmutzer/ÖNB-Bildarchiv, via, Picturedesk                    “我认为，如果一个没有物质的世界是可能存在的，那是无法令人满意的。”——阿尔伯特‧爱因斯坦                    新泽西普林斯顿——191...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151125/c25db-alibaba/" target="nyt-mirror">马云收购《南华早报》，谈判进行中</a>
 </h2>
