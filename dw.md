@@ -55,7 +55,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HD38?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被拒登机入境中国　加拿大小姐滞留香港</a>
 </h2>
@@ -212,7 +212,7 @@ rechts
 参展的艺术家们聚集在画廊附近的一个烤鸭店，女权艺术家佟玉洁向艺术家们表示："我们的展览不能举行，但我们的态度和立场是不变的。"</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HD18?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉堡：关于申奥的纠结与争论</a>
 </h2>
@@ -520,7 +520,7 @@ rechts
 德国政府人权专员克里斯多夫·施特拉瑟（Christoph Strässer）在获悉司法机构对高瑜的改判消息之后，也在德国驻华大使馆的官方网页上发表声明称，他对于辨方提出的改判无罪的申请被当局驳回感到“深深的遗憾”。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HCjs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其称击落俄战机因“国籍不明”</a>
 </h2>
