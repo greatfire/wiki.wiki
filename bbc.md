@@ -21,7 +21,7 @@
 </h2>
 <p>调查发现，美军AC-130战机的机员把这所医院误认为是附近一所被塔利班夺取的政府建筑。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151125_chu_interview" target="bbc-mirror">网上互动：向国民党主席朱立伦提问</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>被土耳其击落的俄罗斯战机飞行员穆拉欣说，土耳其在发动攻击前没有发出警告，而且他的飞机也没有进入土耳其领空。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_eu_migrant_crisis" target="bbc-mirror">移民危机：“欧洲不能接受更多移民”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>澳大利亚的消防人员正在极力控制南部城市阿德莱德附近发生的大规模丛林火灾。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151125_vid_slippers" target="bbc-mirror">视频：复兴香港绣花鞋工艺</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>在俄国总统普京公开谴责土耳其击落俄罗斯战机后，中国媒体对普京和俄国政府表示声援。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_tw_is_being_named" target="bbc-mirror">台湾遭伊斯兰国点名引起不同反应</a>
 </h2>
