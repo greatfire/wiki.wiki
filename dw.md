@@ -431,7 +431,7 @@ rechts
 参展的艺术家们聚集在画廊附近的一个烤鸭店，女权艺术家佟玉洁向艺术家们表示："我们的展览不能举行，但我们的态度和立场是不变的。"</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HD18?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉堡：关于申奥的纠结与争论</a>
 </h2>
