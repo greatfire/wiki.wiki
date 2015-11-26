@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_china_military_commentry" target="bbc-mirror">观点：中国军事体制改革的两大重心</a>
+</h2>
+<p>习近平在最新举行的中央军委改革会议上的讲话呈现了人们期待已久的军事改革框架和路线图，标志着本轮军事改革的启动。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_us_thanksgiving_security" target="bbc-mirror">纽约感恩节节日大游行加强保安戒备</a>
 </h2>
 <p>这个星期四（26日）是美国一年一度的感恩节，届时纽约将会有350万人参加感恩节的大游行庆祝活动，而纽约部署的警察人数也将创下纪录。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_russia_turkey_sactions" target="bbc-mirror">俄国将对土耳其采取大规模经济制裁</a>
 </h2>
@@ -45,13 +51,13 @@
 </h2>
 <p>相较于过去总统大选，这次三组总统候选人不约而同，在最后一刻才公布了自己的副手人选，陈建仁、王如玄、徐欣莹，能为他们的搭档，产生什么样的作用？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_china_military_reform" target="bbc-mirror">中国宣布军改 或将触及多部门利益</a>
 </h2>
 <p>此次改革将通过调整军委总部体制、实行军委多部门制，组建陆军领导机构、健全军兵种领导管理体制等举措，构建军委——战区——部队的作战指挥体系和军委——军种——部队的领导管理体系。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151126_press_review" target="bbc-mirror">英媒：英国议会的“毛主席语录”风波</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_china_gao_yu_sentence" target="bbc-mirror">中国记者高瑜改判五年 监外执行</a>
-</h2>
-<p>律师证实，71岁的高瑜被控非法向境外涉露国家机密案在上诉后在北京高院二审改判为有期徒刑五年，剥夺政治权利一年。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_china_gao_yu_sentence" target="bbc-mirror">中国记者高瑜涉密案二审改判有期徒刑五年</a>
 </h2>
 <p>律师证实，71岁的高瑜被控非法向境外涉露国家机密案在上诉后在北京高院二审改判为有期徒刑五年，剥夺政治权利一年。</p>
 <p>
