@@ -21,13 +21,25 @@
 </h2>
 <p>俄国为报复土耳其击落俄罗斯战机，准备对土耳其采取大规模经济制裁。</p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151126_china_citic_investage" target="bbc-mirror">中国最大券商中信证券遭证监会调查</a>
+</h2>
+<p>中信证券发表公告表示，该公司收到中国证监会的调查通知书，指中信证券涉嫌违反《证券公司监督管理条例》相关规定，要接受立案调查。</p>
+<p>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_cameron_syria_strike" target="bbc-mirror">卡梅伦称空袭叙利亚符合英国国家利益</a>
 </h2>
 <p>英国首相卡梅伦说，对叙利亚的伊斯兰国激进分子实施空袭符合英国的国家利益。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_twletter_election_three_candidates" target="bbc-mirror">台湾来鸿：三位副手能为总统选情，加（减）多少分？</a>
+</h2>
+<p>相较于过去总统大选，这次三组总统候选人不约而同，在最后一刻才公布了自己的副手人选，陈建仁、王如玄、徐欣莹，能为他们的搭档，产生什么样的作用？</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_china_military_reform" target="bbc-mirror">中国宣布军改 或将触及多部门利益</a>
 </h2>
@@ -63,13 +75,13 @@
 </h2>
 <p>中国国防部星期四（11月26日）对有消息称美国将宣布10亿美元对台军售做出反应，表示“坚决反对任何国家向台湾出售武器”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_us_taiwan_military_sale_2015" target="bbc-mirror">美或宣布对台10亿美元军售   中国表示“坚决反对”</a>
 </h2>
 <p>中国国防部星期四（11月26日）对有消息称美国将宣布10亿美元对台军售做出反应，表示“坚决反对任何国家向台湾出售武器”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151126_michael_jackson_neverland_sale" target="bbc-mirror">视频：迈克尔杰克逊的梦幻庄园“Neverland”</a>
 </h2>
@@ -111,29 +123,17 @@
 </h2>
 <p>律师证实，71岁的高瑜被控非法向境外涉露国家机密案在上诉后在北京高院二审改判为有期徒刑五年，剥夺政治权利一年。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_china_gao_yu_sentence" target="bbc-mirror">中国记者高瑜涉密案二审改判有期徒刑五年</a>
 </h2>
 <p>律师证实，71岁的高瑜被控非法向境外涉露国家机密案在上诉后在北京高院二审改判为有期徒刑五年，剥夺政治权利一年。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_us_msf_attack_investigation" target="bbc-mirror">美承认轰炸无国界医生医院由于人为错误</a>
 </h2>
 <p>调查发现，美军AC-130战机的机员把这所医院误认为是附近一所被塔利班夺取的政府建筑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151125_chu_interview" target="bbc-mirror">网上互动：向国民党主席朱立伦提问</a>
-</h2>
-<p>BBC中文主编李文将在台北专访台湾国民党总统候选人朱立伦，欢迎您向朱立伦提出问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151125_uk_parliament_mao" target="bbc-mirror">英国影子财相读毛主席语录教训财政大臣</a>
-</h2>
-<p>在英国财政大臣奥斯本做完政府开支计划报告之后，反对党工党影子财政大臣麦克唐奈拿出了一本毛主席的“小红书”，令议员们感到惊讶。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
