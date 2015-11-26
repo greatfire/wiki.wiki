@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151126/c26afghanistan/" target="nyt-mirror">美军证实无国界医生医院空袭是“人为失误”</a>
+</h2>
+<p>美军在周三证实，上月在昆都士对无国界医生组织医院发动的空袭是“人为失误”及技术故障造成的。但有人质疑此次误袭属于司令部高层没有遵循既定程序、违反规则所致。                Pool photo by Massoud Hossaini                驻阿富汗美军最高司令约翰·F·坎贝尔上将称，美军上个月在昆都士对无国界医生组织的医院发动的空袭，是一个“悲剧性的错误”。                阿富汗喀布尔——驻阿富汗美军最高司令约翰·F·坎贝尔(John F. Campbell)上将在周三表示，美军就美国上个月在昆都士对无国界医生组织(Doctors With...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151126/c26anonymous/" target="nyt-mirror">反ISIS的网络战，黑客起了什么作用</a>
 </h2>
 <p>巴黎袭击后，黑客组织在Twitter上加强了对ISIS的攻击，封锁其宣传内容，阻止招募新成员的活动，但有时错误地删除了记者和情报组织的账号，招致争议和抱怨。                Reuters                巴黎袭击发生一天后，一个和黑客组织“匿名者”有关的男子带着面具发表声明。                几个月以来，各种黑客组织的成员一直试图封锁散布宣传内容、并企图为伊斯兰国(Islamic State)招募武装分子的社交媒体账号，但巴黎袭击过后，这些行动在Twitter上势头增强。这些行动似乎取得了成效。#OpParis和#OpISIS等标签，让公众得以看到它...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151125/c25chicago/" target="nyt-mirror">芝加哥警察打死黑人少年，视频终获公开</a>
 </h2>
 <p>遵照法官命令，芝加哥官方公开了当地白人警察开枪打死17岁黑人少年的视频。在一年前的这起案件中，该警察在数秒内对受害人连开16枪。他面临一级谋杀指控。                Antonio Perez/Chicago Tribune, via Associated Press                芝加哥警员杰森·范戴克被指控谋杀了麦克唐纳。本周二，他抵达芝加哥雷顿刑事法院。                                    Zbigniew Bzdak/Chicago Tribune, via Corbis                    17岁麦克唐...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151125/c25brooks/" target="nyt-mirror">怎样从恐怖袭击的创痛中重获新生</a>
-</h2>
-<p>恐怖主义时代，人类面对创伤的复原能力已变得更加强大。乐观积极、理性思考能帮助人们度过伤痛。对国家或个人来说都是如此。                    Josh Haner/The New York Times                    戴维·布鲁克斯                    恐怖主义时代是充满震惊的时代。意料不到的持刀伤人、枪击及炸弹袭击事件令个人、家庭及整个社会心碎。这当然很可怕，但在过去几年中，有关这些创伤带来的影响的学术研究，已经转向更加积极的方向。人类的复原能力比我们之前想象的要强得多。很多人从不幸中振作起来，获得显著的创伤后成长。首先，患创伤后应激障碍...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
