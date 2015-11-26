@@ -23,11 +23,17 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151126_scmp_statement" target="bbc-mirror">《南华早报》公告确认第三方收购</a>
+</h2>
+<p>《南华早报》集团有限公司周三晚间在香港证交所发表公告，确认可能进行涉及媒体业务的交易，公告没有提及收购方的具体名字。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151126_scmp_statement" target="bbc-mirror">《南华早报》公告确认第三方收购 股票停牌</a>
 </h2>
 <p>《南华早报》集团有限公司周三晚间在香港证交所发表公告，确认可能进行设计媒体业务的交易，公告没有提及收购方的具体名字。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_turkey_audio_russia_jet" target="bbc-mirror">土耳其军方公布“警告”被击落俄战机录音</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151125_press_review" target="bbc-mirror">英媒：让机器人伴儿快乐成长？</a>
 </h2>
 <p>《泰晤士报》星期三（25日）刊登一篇文章说，机器人玩具让中国的独生子女不再孤独。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_brussels_reopen" target="bbc-mirror">布鲁塞尔学校地铁重新开放</a>
-</h2>
-<p>比利时首都布鲁塞尔的学校和大部分地铁地站今天（25日）重新开放。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
