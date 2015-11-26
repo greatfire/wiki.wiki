@@ -27,7 +27,7 @@
 </h2>
 <p>坦桑尼亚首都达累斯萨拉姆北部基农多尼区（Kinondoni）区长马孔达（Paul Makonda）命令警察把这些开会迟到的官员抓了起来。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_china_military_commentry" target="bbc-mirror">观点：中国军事体制改革的两大重心</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>莫斯科郊外有个神奇的地方：一代代宇航员从这里飞向太空。来参观，最好不提俄国现在的那些窘事：叙利亚、制裁、兴奋剂……</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151126_googlehanout_trailer_climate_change" target="bbc-mirror">视频节目预告:巴黎气候峰会你怎么看？</a>
 </h2>
