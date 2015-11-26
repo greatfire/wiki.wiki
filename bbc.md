@@ -39,13 +39,13 @@
 </h2>
 <p>相较于过去总统大选，这次三组总统候选人不约而同，在最后一刻才公布了自己的副手人选，陈建仁、王如玄、徐欣莹，能为他们的搭档，产生什么样的作用？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_china_military_reform" target="bbc-mirror">中国宣布军改 或将触及多部门利益</a>
 </h2>
 <p>此次改革将通过调整军委总部体制、实行军委多部门制，组建陆军领导机构、健全军兵种领导管理体制等举措，构建军委——战区——部队的作战指挥体系和军委——军种——部队的领导管理体系。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151126_press_review" target="bbc-mirror">英媒：英国议会的“毛主席语录”风波</a>
 </h2>
