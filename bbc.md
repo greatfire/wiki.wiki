@@ -21,13 +21,13 @@
 </h2>
 <p>英国工党领导人科尔宾（Jeremy Corbyn）写信给工党议员说他不能支持英国针对在叙利亚的所谓伊斯兰国的空袭。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_tanzania_workers_jailed" target="bbc-mirror">坦桑尼亚地方官把上班迟到官员关进监狱</a>
 </h2>
 <p>坦桑尼亚首都达累斯萨拉姆北部基农多尼区（Kinondoni）区长马孔达（Paul Makonda）命令警察把这些开会迟到的官员抓了起来。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_china_military_commentry" target="bbc-mirror">观点：中国军事体制改革的两大重心</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>莫斯科郊外有个神奇的地方：一代代宇航员从这里飞向太空。来参观，最好不提俄国现在的那些窘事：叙利亚、制裁、兴奋剂……</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151126_googlehanout_trailer_climate_change" target="bbc-mirror">视频节目预告:巴黎气候峰会你怎么看？</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>已故流行天王迈克尔杰克逊位于美国加州的梦幻庄园“Neverland”，自今年五月开始，已登陆亚洲进行公开销售。这所价值超过1亿美金的豪宅地产包括了大别墅，数间客房，农场和湖泊。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_koreans_talk" target="bbc-mirror">朝韩举行罕见会谈寻求改善关系</a>
 </h2>
