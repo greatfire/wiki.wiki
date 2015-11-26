@@ -39,7 +39,7 @@
 </h2>
 <p>英国首相卡梅伦说，对叙利亚的伊斯兰国激进分子实施空袭符合英国的国家利益。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_twletter_election_three_candidates" target="bbc-mirror">台湾来鸿：三位副手能为总统选情，加（减）多少分？</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>中国国防部星期四（11月26日）对有消息称美国将宣布10亿美元对台军售做出反应，表示“坚决反对任何国家向台湾出售武器”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_us_taiwan_military_sale_2015" target="bbc-mirror">美或宣布对台10亿美元军售   中国表示“坚决反对”</a>
 </h2>
 <p>中国国防部星期四（11月26日）对有消息称美国将宣布10亿美元对台军售做出反应，表示“坚决反对任何国家向台湾出售武器”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151126_michael_jackson_neverland_sale" target="bbc-mirror">视频：迈克尔杰克逊的梦幻庄园“Neverland”</a>
 </h2>
