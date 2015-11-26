@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_taiwan_election_hung_hsiu_chu_legislator" target="bbc-mirror">台湾大选：幕僚透露洪秀柱考虑参选立法委员</a>
+</h2>
+<p>遭国民党党内撤换下总统参选人身份的洪秀柱以立法院副院长身份辅选，幕僚周三透露，洪有意角逐立法委员选举，可能与朱立伦派系成员同区竞选。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151126_scmp_statement" target="bbc-mirror">《南华早报》公告确认第三方收购 股票停牌</a>
 </h2>
 <p>《南华早报》集团有限公司周三晚间在香港证交所发表公告，确认可能进行设计媒体业务的交易，公告没有提及收购方的具体名字。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>土耳其军方公布的一段录音，称俄罗斯一架战机在靠近叙利亚边境被击落前，土耳其军方曾向其发出“警告”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_china_gao_yu_sentence" target="bbc-mirror">中国记者高瑜涉密案二审改判有期徒刑五年</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>BBC中文主编李文将在台北专访台湾国民党总统候选人朱立伦，欢迎您向朱立伦提出问题。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151125_uk_parliament_mao" target="bbc-mirror">英国影子财相读毛主席语录教训财政大臣</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_brussels_reopen" target="bbc-mirror">布鲁塞尔学校地铁重新开放</a>
 </h2>
 <p>比利时首都布鲁塞尔的学校和大部分地铁地站今天（25日）重新开放。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151125_coc_henan_anyang" target="bbc-mirror">大家谈中国：干部懒政怠政拖坏了群众</a>
-</h2>
-<p>近日在河南省纪委通报的安阳市三起懒政怠政为官不为典型问题中，让群众们看到了不少干部在对待群众的问题上的懒政怠政的一面。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

@@ -32,7 +32,7 @@
 </h2>
 <p>他们在越南被扣并被移交给中国警方，其中包括一名婴儿。脱北者被遣返后往往会遭受严厉惩罚，韩国及人权组织呼吁中国停止遣返行为。中国多年来拒绝承认脱北者为难民。                    Jorge Silva/Reuters                    韩国总统朴槿惠                    韩国首尔——本周三，韩国总统朴槿惠(Park Geun-hye)的办公室表示，政府正在努力为九名朝鲜人争取自由，其中包括一名婴儿。一家人权组织称，这些人面临着从中国遣返朝鲜并因脱北而遭受严厉惩罚的危险。“我们的政府正在动员所有的外交努力，确保这些朝鲜人不会违背本意地被强行遣...</p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151126/c26gaoyu/" target="nyt-mirror">记者泄密案二审宣判，高瑜获减刑两年</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>专注中国反恐政策的国际关系专家克里斯蒂娜·林认为，中国正在寻求更加积极地参与全球反恐合作，同时，在海外恐怖主义事件的影响下，其新疆政策也会加强。                Habibou Kouyate/Agence France-Presse — Getty Images                安全部队将一名男女子从马里巴马科的丽笙酒店营救出来。上周，在这里发生的恐怖袭击造成至少19人死亡，包括三名中国人。                                    Courtesy of Christina Lin                    克里斯蒂娜·林...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151125/c25iht-edchappatte/" target="nyt-mirror">打ISIS就得“认敌为友”？（漫画）</a>
 </h2>
