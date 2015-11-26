@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_koreans_talk" target="bbc-mirror">朝韩举行罕见会谈寻求改善关系</a>
+</h2>
+<p>朝鲜和韩国的官员在非军事区域进行罕见会谈，希望改善双方长期僵持的关系。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_taiwan_election_hung_hsiu_chu_legislator" target="bbc-mirror">台湾大选：幕僚透露洪秀柱考虑参选立法委员</a>
 </h2>
 <p>遭国民党党内撤换下总统参选人身份的洪秀柱以立法院副院长身份辅选，幕僚周三透露，洪有意角逐立法委员选举，可能与朱立伦派系成员同区竞选。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151125_china_judge" target="bbc-mirror">法官给情人写七封离婚保证书 盖法庭公章</a>
 </h2>
 <p>江苏丰县法官黄涛向媒体承认，保证书确是其所写，不过指称公章是情人偷盖的。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151125_press_review" target="bbc-mirror">英媒：让机器人伴儿快乐成长？</a>
-</h2>
-<p>《泰晤士报》星期三（25日）刊登一篇文章说，机器人玩具让中国的独生子女不再孤独。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
