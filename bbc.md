@@ -21,7 +21,7 @@
 </h2>
 <p>法国总统奥朗德星期四（11月26日）到访莫斯科，与俄国总统普京举行会谈，商讨如何打击叙利亚的伊斯兰国激进分子。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151126_fooc_oasis_uncertain_world" target="bbc-mirror">记者来鸿：俄国星城—乱世中的绿洲</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>已故流行天王迈克尔杰克逊位于美国加州的梦幻庄园“Neverland”，自今年五月开始，已登陆亚洲进行公开销售。这所价值超过1亿美金的豪宅地产包括了大别墅，数间客房，农场和湖泊。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_koreans_talk" target="bbc-mirror">朝韩举行罕见会谈寻求改善关系</a>
 </h2>
@@ -69,13 +69,13 @@
 </h2>
 <p>《南华早报》集团有限公司周三晚间在香港证交所发表公告，确认可能进行涉及媒体业务的交易，公告没有提及收购方的具体名字。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151126_scmp_statement" target="bbc-mirror">《南华早报》公告确认第三方收购 股票停牌</a>
 </h2>
 <p>《南华早报》集团有限公司周三晚间在香港证交所发表公告，确认可能进行设计媒体业务的交易，公告没有提及收购方的具体名字。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_turkey_audio_russia_jet" target="bbc-mirror">土耳其军方公布“警告”被击落俄战机录音</a>
 </h2>
