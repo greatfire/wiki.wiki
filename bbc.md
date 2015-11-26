@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_us_thanksgiving_security" target="bbc-mirror">纽约感恩节节日大游行加强保安戒备</a>
+</h2>
+<p>这个星期四（26日）是美国一年一度的感恩节，届时纽约将会有350万人参加感恩节的大游行庆祝活动，而纽约部署的警察人数也将创下纪录。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_russia_turkey_sactions" target="bbc-mirror">俄国将对土耳其采取大规模经济制裁</a>
 </h2>
 <p>俄国为报复土耳其击落俄罗斯战机，准备对土耳其采取大规模经济制裁。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>星期四（26日）英国的主要报纸都报道了英国反对党工党影子财政大臣麦克唐奈在议会辩论时引用中共前领导人毛泽东的“小红宝书”的消息。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_france_russia_visit" target="bbc-mirror">奥朗德到访莫斯科与普京商讨如何反恐</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_china_gao_yu_sentence" target="bbc-mirror">中国记者高瑜涉密案二审改判有期徒刑五年</a>
 </h2>
 <p>律师证实，71岁的高瑜被控非法向境外涉露国家机密案在上诉后在北京高院二审改判为有期徒刑五年，剥夺政治权利一年。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_us_msf_attack_investigation" target="bbc-mirror">美承认轰炸无国界医生医院由于人为错误</a>
-</h2>
-<p>调查发现，美军AC-130战机的机员把这所医院误认为是附近一所被塔利班夺取的政府建筑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
