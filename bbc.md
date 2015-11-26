@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_saudi_execute" target="bbc-mirror">报道称沙特将处决大批犯人 人权组织关切</a>
+</h2>
+<p>据沙特阿拉伯媒体报道说，沙特当局将很快处决五十多名犯有恐怖罪行的罪犯，但人权组织对这一消息深表关切。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151126_corbyn_against_attack" target="bbc-mirror">英国工党领袖不支持英国空袭伊斯兰国</a>
 </h2>
 <p>英国工党领导人科尔宾（Jeremy Corbyn）写信给工党议员说他不能支持英国针对在叙利亚的所谓伊斯兰国的空袭。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>俄国为报复土耳其击落俄罗斯战机，准备对土耳其采取大规模经济制裁。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151126_china_citic_investage" target="bbc-mirror">中国最大券商中信证券遭证监会调查</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>法国总统奥朗德星期四（11月26日）到访莫斯科，与俄国总统普京举行会谈，商讨如何打击叙利亚的伊斯兰国激进分子。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151126_fooc_oasis_uncertain_world" target="bbc-mirror">记者来鸿：俄国星城—乱世中的绿洲</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151126_scmp_statement" target="bbc-mirror">《南华早报》公告确认第三方收购</a>
 </h2>
 <p>《南华早报》集团有限公司周三晚间在香港证交所发表公告，确认可能进行涉及媒体业务的交易，公告没有提及收购方的具体名字。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151126_scmp_statement" target="bbc-mirror">《南华早报》公告确认第三方收购 股票停牌</a>
-</h2>
-<p>《南华早报》集团有限公司周三晚间在香港证交所发表公告，确认可能进行设计媒体业务的交易，公告没有提及收购方的具体名字。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
