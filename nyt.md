@@ -44,7 +44,7 @@
 </h2>
 <p>专注中国反恐政策的国际关系专家克里斯蒂娜·林认为，中国正在寻求更加积极地参与全球反恐合作，同时，在海外恐怖主义事件的影响下，其新疆政策也会加强。                Habibou Kouyate/Agence France-Presse — Getty Images                安全部队将一名男女子从马里巴马科的丽笙酒店营救出来。上周，在这里发生的恐怖袭击造成至少19人死亡，包括三名中国人。                                    Courtesy of Christina Lin                    克里斯蒂娜·林...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151126/c26turkey/" target="nyt-mirror">土耳其为何击落俄罗斯战机？</a>
 </h2>
@@ -110,7 +110,7 @@
 </h2>
 <p>遵照法官命令，芝加哥官方公开了当地白人警察开枪打死17岁黑人少年的视频。在一年前的这起案件中，该警察在数秒内对受害人连开16枪。他面临一级谋杀指控。                Antonio Perez/Chicago Tribune, via Associated Press                芝加哥警员杰森·范戴克被指控谋杀了麦克唐纳。本周二，他抵达芝加哥雷顿刑事法院。                                    Zbigniew Bzdak/Chicago Tribune, via Corbis                    17岁麦克唐...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151125/c25brooks/" target="nyt-mirror">怎样从恐怖袭击的创痛中重获新生</a>
 </h2>
