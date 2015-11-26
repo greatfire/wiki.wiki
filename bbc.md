@@ -21,7 +21,7 @@
 </h2>
 <p>英国工党领导人科尔宾（Jeremy Corbyn）写信给工党议员说他不能支持英国针对在叙利亚的所谓伊斯兰国的空袭。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_tanzania_workers_jailed" target="bbc-mirror">坦桑尼亚地方官把上班迟到官员关进监狱</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>习近平在最新举行的中央军委改革会议上的讲话呈现了人们期待已久的军事改革框架和路线图，标志着本轮军事改革的启动。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_us_thanksgiving_security" target="bbc-mirror">纽约感恩节节日大游行加强保安戒备</a>
 </h2>
