@@ -21,7 +21,7 @@
 </h2>
 <p>据沙特阿拉伯媒体报道说，沙特当局将很快处决五十多名犯有恐怖罪行的罪犯，但人权组织对这一消息深表关切。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151126_corbyn_against_attack" target="bbc-mirror">英国工党领袖不支持英国空袭伊斯兰国</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>星期四（26日）英国的主要报纸都报道了英国反对党工党影子财政大臣麦克唐奈在议会辩论时引用中共前领导人毛泽东的“小红宝书”的消息。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_france_russia_visit" target="bbc-mirror">奥朗德到访莫斯科与普京商讨如何反恐</a>
 </h2>
