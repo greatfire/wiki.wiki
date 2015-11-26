@@ -141,7 +141,7 @@
 事情过后，麦唐纳的一名发言人对媒体解释说，麦唐纳在议会上掏出《毛主席语录》只是开一个玩笑。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HCbk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯：土击落俄机为“预谋的挑衅”</a>
 </h2>
