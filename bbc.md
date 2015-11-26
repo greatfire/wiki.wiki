@@ -33,7 +33,7 @@
 </h2>
 <p>土耳其军方公布的一段录音，称俄罗斯一架战机在靠近叙利亚边境被击落前，土耳其军方曾向其发出“警告”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_china_gao_yu_sentence" target="bbc-mirror">中国记者高瑜涉密案二审改判有期徒刑五年</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>BBC中文主编李文将在台北专访台湾国民党总统候选人朱立伦，欢迎您向朱立伦提出问题。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151125_uk_parliament_mao" target="bbc-mirror">英国影子财相读毛主席语录教训财政大臣</a>
 </h2>
