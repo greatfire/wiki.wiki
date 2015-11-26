@@ -116,7 +116,7 @@
 </h2>
 <p>据统计，美国的“银发离婚”比十几年前增加了至少两倍。女性不断提升的社会地位、更高的情感需求及经济独立，让她们无惧走出婚姻，寻求更好的人生。（翻译：张天润）                Jessica Kourkounis for The New York Times                Hilary Stephens在结束了28年的婚姻生活后，重新开始骑马。                在希拉里·斯蒂芬斯57岁时，她觉得自己已经受够了 - 她受够了她的职业，受够了照料别人，受够了她28年的婚姻。于是，她做了一件很多人都梦想的事：她离开了这一切。“有时候这是唯一的解决办法，”斯蒂芬...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151125/c25chinatextbook/" target="nyt-mirror">中国同性恋大学生与教育部官员对话</a>
 </h2>
