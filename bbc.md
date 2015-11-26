@@ -27,7 +27,7 @@
 </h2>
 <p>朝鲜和韩国的官员在非军事区域进行罕见会谈，希望改善双方长期僵持的关系。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_taiwan_election_hung_hsiu_chu_legislator" target="bbc-mirror">台湾大选：幕僚透露洪秀柱考虑参选立法委员</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>BBC中文主编李文将在台北专访台湾国民党总统候选人朱立伦，欢迎您向朱立伦提出问题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151125_uk_parliament_mao" target="bbc-mirror">英国影子财相读毛主席语录教训财政大臣</a>
 </h2>
