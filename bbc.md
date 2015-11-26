@@ -21,7 +21,7 @@
 </h2>
 <p>遭国民党党内撤换下总统参选人身份的洪秀柱以立法院副院长身份辅选，幕僚周三透露，洪有意角逐立法委员选举，可能与朱立伦派系成员同区竞选。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151126_scmp_statement" target="bbc-mirror">《南华早报》公告确认第三方收购 股票停牌</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>法国总理瓦尔斯在《南德意志报》发表的评论说，要加强控制欧盟的外部边界，这事关欧盟的命运。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/11/151125_scmp_purchase_confirmation" target="bbc-mirror">《南华早报》承认有人正接洽收购其股份</a>
 </h2>
