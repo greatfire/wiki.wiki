@@ -42,7 +42,7 @@
 </h2>
 <p>看到蒼蒼白髮的高瑜記者，不寒而栗，心頭特別難受[泪][泪][泪]高牆之內還有多少綠林好漢！！！<br><img src="http://ww1.sinaimg.cn/large/e441729bgw1eyekzezb36j20f00qojtp.jpg"></p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3913489670600300" target="freeweibo-mirror">SPAM #把雾化带回家#最常见的照顾宝宝的五大错误方式，宝…</a>
 </h2>
@@ -60,7 +60,7 @@
 </h2>
 <p>SPAM No zuo No die<br><br>RE: ISIS、意思意思！發生在深圳龍崗的事！<br><img src="http://ww4.sinaimg.cn/large/5937c055jw1eye7bxarkmj20er0hsn0k.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3913374011813856" target="freeweibo-mirror">SPAM //@少女花影: 卐卐卐卐卐卐卐△▽○□◆♀☽☜×…</a>
 </h2>
