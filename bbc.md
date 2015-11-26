@@ -21,7 +21,7 @@
 </h2>
 <p>中国国防部星期四（11月26日）对有消息称美国将宣布10亿美元对台军售做出反应，表示“坚决反对任何国家向台湾出售武器”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151126_michael_jackson_neverland_sale" target="bbc-mirror">视频：迈克尔杰克逊的梦幻庄园“Neverland”</a>
 </h2>
