@@ -63,7 +63,7 @@
 </h2>
 <p>被土耳其击落的俄罗斯战机飞行员穆拉欣说，土耳其在发动攻击前没有发出警告，而且他的飞机也没有进入土耳其领空。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_eu_migrant_crisis" target="bbc-mirror">移民危机：“欧洲不能接受更多移民”</a>
 </h2>
