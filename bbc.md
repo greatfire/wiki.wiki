@@ -21,7 +21,7 @@
 </h2>
 <p>《南华早报》集团有限公司周三晚间在香港证交所发表公告，确认可能进行设计媒体业务的交易，公告没有提及收购方的具体名字。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_turkey_audio_russia_jet" target="bbc-mirror">土耳其军方公布“警告”被击落俄战机录音</a>
 </h2>
