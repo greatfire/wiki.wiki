@@ -21,7 +21,7 @@
 </h2>
 <p>土耳其军方公布的一段录音，称俄罗斯一架战机在靠近叙利亚边境被击落前，土耳其军方曾向其发出“警告”。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_us_msf_attack_investigation" target="bbc-mirror">美承认轰炸无国界医生医院由于人为错误</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>BBC中文主编李文将在台北专访台湾国民党总统候选人朱立伦，欢迎您向朱立伦提出问题。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151125_uk_parliament_mao" target="bbc-mirror">英国影子财相读毛主席语录教训财政大臣</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>香港《南华早报》所属的传媒集团总裁胡以晨已经证实，有人有兴趣购买该集团包括《南华早报》在内的媒体业务并进行了初步接触，但他没有透露有意购买方的身份。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_annonymous_profile" target="bbc-mirror">匿名者：谁是攻击伊斯兰国的秘密黑客组织</a>
 </h2>
