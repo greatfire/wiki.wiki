@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_turkey_audio_russia_jet" target="bbc-mirror">土耳其军方公布“警告”被击落俄战机录音</a>
+</h2>
+<p>土耳其军方公布的一段录音，称俄罗斯一架战机在靠近叙利亚边境被击落前，土耳其军方曾向其发出“警告”。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_us_msf_attack_investigation" target="bbc-mirror">美承认轰炸无国界医生医院由于人为错误</a>
 </h2>
 <p>调查发现，美军AC-130战机的机员把这所医院误认为是附近一所被塔利班夺取的政府建筑。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151125_chu_interview" target="bbc-mirror">网上互动：向国民党主席朱立伦提问</a>
 </h2>
@@ -39,7 +45,7 @@
 </h2>
 <p>被土耳其击落的俄罗斯战机飞行员穆拉欣说，土耳其在发动攻击前没有发出警告，而且他的飞机也没有进入土耳其领空。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_eu_migrant_crisis" target="bbc-mirror">移民危机：“欧洲不能接受更多移民”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_russian_jet_pilot" target="bbc-mirror">失踪俄国战机飞行员“生还并状态良好”</a>
 </h2>
 <p>俄罗斯驻法大使透露，被土耳其击落的俄国战机的一名飞行员在跳伞逃生后被叙利亚军队营救。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151125_fooc_skorea_pretending_to_un_nkorea" target="bbc-mirror">记者来鸿：假装管理朝鲜的44名韩国人</a>
-</h2>
-<p>首尔展出柏林墙提醒人们不忘统一。其实，韩国还有个政府部门，理论上讲职责是管理朝鲜。不过那里的干部好像不太忙，网购？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
