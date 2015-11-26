@@ -57,7 +57,7 @@
 </h2>
 <p>英国首相卡梅伦说，对叙利亚的伊斯兰国激进分子实施空袭符合英国的国家利益。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_twletter_election_three_candidates" target="bbc-mirror">台湾来鸿：三位副手能为总统选情，加（减）多少分？</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>有195国和欧盟的领导人出席的联合国气候变化巴黎峰会即将于下周一开幕。BBC中文网本周五（11月27日）邀请在中国、印度和英国的数位人士就此进行一次谷歌环聊视频讨论。欢迎参与和收看。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_us_taiwan_military_sale_2015" target="bbc-mirror">美或宣布对台军售   中国表示“坚决反对”</a>
 </h2>
