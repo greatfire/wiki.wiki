@@ -21,7 +21,7 @@
 </h2>
 <p>俄国为报复土耳其击落俄罗斯战机，准备对土耳其采取大规模经济制裁。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151126_china_citic_investage" target="bbc-mirror">中国最大券商中信证券遭证监会调查</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>遭国民党党内撤换下总统参选人身份的洪秀柱以立法院副院长身份辅选，幕僚周三透露，洪有意角逐立法委员选举，可能与朱立伦派系成员同区竞选。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151126_scmp_statement" target="bbc-mirror">《南华早报》公告确认第三方收购</a>
 </h2>
