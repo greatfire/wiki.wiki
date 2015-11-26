@@ -63,7 +63,7 @@
 </h2>
 <p>澳大利亚的消防人员正在极力控制南部城市阿德莱德附近发生的大规模丛林火灾。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151125_vid_slippers" target="bbc-mirror">视频：复兴香港绣花鞋工艺</a>
 </h2>
