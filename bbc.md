@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_china_military_reform" target="bbc-mirror">中国宣布军改 或将触及多部门利益</a>
+</h2>
+<p>此次改革将通过调整军委总部体制、实行军委多部门制，组建陆军领导机构、健全军兵种领导管理体制等举措，构建军委——战区——部队的作战指挥体系和军委——军种——部队的领导管理体系。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151126_press_review" target="bbc-mirror">英媒：英国议会的“毛主席语录”风波</a>
+</h2>
+<p>星期四（26日）英国的主要报纸都报道了英国反对党工党影子财政大臣麦克唐奈在议会辩论时引用中共前领导人毛泽东的“小红宝书”的消息。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_france_russia_visit" target="bbc-mirror">奥朗德到访莫斯科与普京商讨如何反恐</a>
 </h2>
 <p>法国总统奥朗德星期四（11月26日）到访莫斯科，与俄国总统普京举行会谈，商讨如何打击叙利亚的伊斯兰国激进分子。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_eu_migrant_crisis" target="bbc-mirror">移民危机：“欧洲不能接受更多移民”</a>
 </h2>
 <p>法国总理瓦尔斯在《南德意志报》发表的评论说，要加强控制欧盟的外部边界，这事关欧盟的命运。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/11/151125_scmp_purchase_confirmation" target="bbc-mirror">《南华早报》承认有人正接洽收购其股份</a>
-</h2>
-<p>香港《南华早报》所属的传媒集团总裁胡以晨已经证实，有人有兴趣购买该集团包括《南华早报》在内的媒体业务并进行了初步接触，但他没有透露有意购买方的身份。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_annonymous_profile" target="bbc-mirror">匿名者：谁是攻击伊斯兰国的秘密黑客组织</a>
-</h2>
-<p>要找到匿名者可不容易，因为他们的名字本身就表明他们希望能够小心地隐秘自己的身份。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
