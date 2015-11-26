@@ -46,7 +46,7 @@
 而在今年夏天，一场同样史无前例的抓捕潮中，大约有300名律师、律师事务所工作人员、人权人士及其家属被捕、或遭到软禁。目前，依然有30人左右被羁押。真正的法制安全绝不是这样。外国投资者以及经贸合作伙伴非常看重法治安全。尽管高瑜的刑期获减、得以监外执行，但依然要明确：这种"恩赐"手段不能替代真正的法制安全。</p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HDCv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国将派狂风侦察战机参与打击伊斯兰国</a>
 </h2>
@@ -217,7 +217,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HD38?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被拒登机入境中国　加拿大小姐滞留香港</a>
 </h2>
@@ -347,7 +347,7 @@ rechts
 参展的艺术家们聚集在画廊附近的一个烤鸭店，女权艺术家佟玉洁向艺术家们表示："我们的展览不能举行，但我们的态度和立场是不变的。"</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HD1N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"国际消除对妇女暴力日"之际  反暴力艺术展被叫停</a>
 </h2>
