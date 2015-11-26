@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151127/c27iht-edmurong/" target="nyt-mirror">脆弱的和危险的：中国制造</a>
+</h2>
+<p>中国的建筑质量问题和安全事故层出不穷，随着中国资本向海外扩张，好大喜功、决策草率、建设和监管马虎这些危险做法也可能被“出口”。                Jasper Rietman                                                                                            “就像核弹爆炸了一样，”卡车司机赵振诚告诉美联社记者，“我从没想过会看到这样的场景。”那是2015年8月12日深夜，在离北京138公里的天津，一座存有大量危险物品的货柜码头发生爆炸，共导致超过170人死亡。伤者数以百计。在中国的社...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151126/c26northkorea/" target="nyt-mirror">9名脱北者或遭中国强制遣返</a>
 </h2>
 <p>他们在越南被扣并被移交给中国警方，其中包括一名婴儿。脱北者被遣返后往往会遭受严厉惩罚，韩国及人权组织呼吁中国停止遣返行为。中国多年来拒绝承认脱北者为难民。                    Jorge Silva/Reuters                    韩国总统朴槿惠                    韩国首尔——本周三，韩国总统朴槿惠(Park Geun-hye)的办公室表示，政府正在努力为九名朝鲜人争取自由，其中包括一名婴儿。一家人权组织称，这些人面临着从中国遣返朝鲜并因脱北而遭受严厉惩罚的危险。“我们的政府正在动员所有的外交努力，确保这些朝鲜人不会违背本意地被强行遣...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151125/c25db-alibaba/" target="nyt-mirror">马云收购《南华早报》，谈判进行中</a>
 </h2>
 <p>消息人士透露，阿里巴巴的马云正与香港报纸《南华早报》进行收购谈判。如果马云真的接管，他将办出一份优秀的报纸，还是把《南华早报》变成中共的喉舌？                Jonathan Ernst/Reuters                马云，中国互联网巨头阿里巴巴的创始人和掌门人。                香港——直接了解有关讨论的一位消息人士透露，互联网巨头阿里巴巴集团董事局主席马云正在就收购《南华早报》(South China Morning Post)一事进行谈判。《南华早报》是总部设在香港的一份有影响力的英文报纸。如果做成，这笔交易将是2013年亚马逊创始人杰弗里·...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151125/c25chicago/" target="nyt-mirror">芝加哥警察打死黑人少年，视频终获公开</a>
-</h2>
-<p>遵照法官命令，芝加哥官方公开了当地白人警察开枪打死17岁黑人少年的视频。在一年前的这起案件中，该警察在数秒内对受害人连开16枪。他面临一级谋杀指控。                Antonio Perez/Chicago Tribune, via Associated Press                芝加哥警员杰森·范戴克被指控谋杀了麦克唐纳。本周二，他抵达芝加哥雷顿刑事法院。                                    Zbigniew Bzdak/Chicago Tribune, via Corbis                    17岁麦克唐...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
