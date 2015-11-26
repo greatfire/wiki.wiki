@@ -21,7 +21,7 @@
 </h2>
 <p>据沙特阿拉伯媒体报道说，沙特当局将很快处决五十多名犯有恐怖罪行的罪犯，但人权组织对这一消息深表关切。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151126_corbyn_against_attack" target="bbc-mirror">英国工党领袖不支持英国空袭伊斯兰国</a>
 </h2>
