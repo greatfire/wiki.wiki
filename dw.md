@@ -52,7 +52,7 @@
 中国官媒新华网周一（23日）报道，"随着美丽之冠绿卡2015年第65届世界小姐总决赛参赛佳丽的全部抵达，本届大赛举办地三亚现已正式进入世姐时间。"但却未有提及林耶凡的事件。</div>
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HD1N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">消除对妇女暴力日前夕 相关艺术展被叫停</a>
 </h2>
@@ -251,7 +251,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HCnD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国欲与非洲加强反恐合作</a>
 </h2>
