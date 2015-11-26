@@ -63,7 +63,7 @@
 </h2>
 <p>星期四（26日）英国的主要报纸都报道了英国反对党工党影子财政大臣麦克唐奈在议会辩论时引用中共前领导人毛泽东的“小红宝书”的消息。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_france_russia_visit" target="bbc-mirror">奥朗德到访莫斯科与普京商讨如何反恐</a>
 </h2>
