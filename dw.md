@@ -17,6 +17,81 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HD8u?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：置身事外还能坚持多久？</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)<strong>《明镜周刊》</strong>网站周四以"打击'伊斯兰国'：气恼而迟疑的中国"为题，指出尽管"伊斯兰国"不断杀戮中国公民，但是中国政府依然在避免直接和恐怖分子作战。</p>
+<p>
+"樊京辉被害、马里的中企员工在恐怖袭击中丧生，这两起对中国公民的袭击让国际主席习近平明显提高了声调。他强烈谴责恐怖分子的暴行，并宣布北京将'坚决打击'恐怖主义。但是，除了强烈的措辞，中国并不会有更多举措。事实上，中国政府采取的是谨慎的姿态。"</p>
+<p>
+作者认为，中国不愿更多地被牵扯到中东危机之中，有着充分的理由。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%AC%E6%B0%91%E6%88%90%E4%B8%BA%E6%B5%B7%E5%A4%96%E6%81%90%E8%A2%AD%E7%9B%AE%E6%A0%87-%E4%B8%AD%E5%9B%BD%E5%A6%82%E4%BD%95%E5%9B%9E%E5%BA%94/a-18875751" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">公民成为海外恐袭目标 中国如何回应？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国公民日益成为恐怖主义行动的受害者，而这也让习近平陷入困境。一直奉行“不干涉别国内政”的北京该如何面对这一局势？中国的外交政策是否会因此而作出调整？ (25.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%8C%97%E4%BA%AC%E5%AF%B9%E6%A8%8A%E4%BA%AC%E8%BE%89%E8%A2%AB%E6%9D%80%E4%BD%9C%E4%BD%95%E5%8F%8D%E5%BA%94/a-18865487" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：北京对樊京辉被杀作何反应？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周五的德语媒体关注了中国人质樊京辉被“伊斯兰国”杀害一事，落脚点主要是北京对于国际恐怖主义所做的反应。 (20.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%87%AA%E7%94%B1%E4%BA%9A%E6%B4%B2%E7%94%B5%E5%8F%B0%E6%96%B0%E7%96%86%E5%8F%8D%E6%81%90%E8%A1%8C%E5%8A%A8%E8%87%B417%E4%BA%BA%E4%B8%A7%E7%94%9F/a-18857572" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">自由亚洲电台：新疆反恐行动致17人丧生</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据德新社和路透社援引自由亚洲电台本周三的报道，中国警方在新疆的一次行动中炸死17人，包括9月18日阿克苏地区拜城县暴力袭击事件的嫌疑人及包括妇女儿童在内的嫌疑人家属。 (18.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%96%B0%E7%96%86%E5%9C%B0%E5%8C%BA%E4%B9%9F%E5%BA%94%E6%98%AF%E5%8F%8D%E6%81%90%E9%87%8D%E7%82%B9/a-18852974" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国：新疆地区也应是反恐重点</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在土耳其参加G20峰会的中国外长王毅表示，在频发暴力的新疆地区打击伊斯兰极端势力应成为国际反恐的"重要组成部分"。 (16.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+"首先，如果中国积极参与到打击恐怖主义的战斗中去，将会危及数以万计的海外公民的安全。仅在阿尔及利亚就有4.2万名中国人在工作，还有5万中国人在利比亚。如果中国介入叙利亚战事，这些中国人将可能会成为恐怖分子的袭击目标。"</p>
+<p>
+"其次，2014年前往境外旅游的中国游客数量达1.2亿。如果中国积极地军事敢于中东局势，这些游客也会面临更高的风险。"</p>
+<p>
+"而且，如果中国积极参与反恐战斗，本土的伊斯兰极端势力发动袭击的风险也会显著增加。新疆近年来已经发生多起由维吾尔极端势力发起的暴力袭击。这一普遍信仰穆斯林的少数民族，尽管大部分人都是平和的，但依然遭到了中央政府的强力压制。因此，极端组织'伊斯兰国'去年制订了一张名单，列出了20个强行剥夺穆斯林权利的国家，中国位于该名单之榜首。在中国生活的穆斯林大约有2000万，'伊斯兰国'也将中国西部视作其哈里发国家的一部分。根据中国中央政府的数据，目前大约有300名维吾尔人已经加入了'伊斯兰国'、前往叙利亚以及伊拉克作战。"</p>
+<p>
+作者随后问道，尽管面临着上述风险，但中国置身事外的做法还能坚持多久呢？"英国也已经宣布将参与正由美国、法国、俄罗斯分别主导的空袭'伊斯兰国'之行动，中国现在就是唯一一个指望靠政治方案解决叙利亚问题的安理会常任理事国。北京很快就会面临巨大的压力。"</p>
+<div class="picBox	medium
+
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,6124689_4,00.jpg" alt="Symbolbild Klonen Embryonen Forschung PID NO FLASH " title="克隆技术此前还从来没有被运用于大规模养殖业。"><p>克隆技术此前还从来没有被运用于大规模养殖业。</p>
+</div> <p>
+<strong>奥地利《新闻报》</strong>则将目光投向了中国的畜牧业。文章以"中国计划大规模养殖克隆牲畜"为题，报道了一间计划利用克隆牛来大规模提高肉奶产量的工厂。</p>
+<p>
+"只要有用就行。至少在生物科技领域，中国近来都尊崇这一信条。数以万计的科学家、实验员都在进行克隆试验。现在，有一个项目要出人意料地开始大规模生产：多个中国生物科技企业以及研究所要在天津的一个巨大的工厂里展开合作，克隆牲畜以及宠物。按照计划，第一年将会克隆10万头牛，此后的产量将提升到每年100万头以上。"</p>
+<p>
+作者回顾了数十年来中国不断增长的奶制品需求，并提到了中国目前对进口奶制品、牛肉的依赖。而在文章末尾，作者又指出，在中国，针对克隆动物的公众讨论并不多。"但在社交网站上，有人不无讽刺地说，国家要关心民众的福祉固然很不错，但是掌权者应该带头吃克隆肉。还有人说，天津先是祸害自己的民众，现在要祸害全国人民。就在这间克隆工厂厂址的附近，一座危险品仓库今年8月发生爆炸，造成165人丧生。"</p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HD6X?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美或宣布对台军售</a>
 </h2>
 <p>
@@ -729,42 +804,6 @@ rechts
 此前，彭博与中国财新网均引述消息称，阿里巴巴集团主席马云入股收购香港《南华早报》，谈判已进入最後阶段，并快将公布签约仪式。</div>
 <div>
 新加坡《海峡时报》周三（25日）报道，中国内地一些观察认为，此宗收购交易或与北京政府打算加强对香港媒体控制有关。该报向《南华早报》集团大股东丶在中国内地有不少业务的郭鹤年查询，若他减持《南早》股份是否对他来说减轻政治担子，郭鹤年回应指，若出售股权是商业决定，他对政治并无影响力。</div>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HCWx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：入乡随俗和习的中国人权恶化</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）《法兰克福汇报》周三（11月25日）关注德中新一轮人权对话，在其政治版发表署名文章"入乡随俗（Andere Länder, andere Sitten）"。文章开头指出，当中国外交部国际司司长李军华周二被问及在押记者高瑜的案件时，他显然有些被激怒了。</p>
-<p>
-德中人权对话举行当天恰逢中国资深记者、德国之声自由撰稿人高瑜被控"泄密"案二审在北京开庭。《法兰克福汇报》的文章继续写道，德国联邦政府人权专员克里斯多夫·施特拉瑟（Christoph Strässer)在对话后表示，人权是德中关系中分歧最多的问题。"李军华补充道，虽然有一些共识，但也有许多难以调和的矛盾。从李军华的表态不难看出，中国政府的态度比此前更加强硬。李军华拒绝回答有关中国司法中个别案件的问题，并称这是干涉中国内政。"</p>
-<p>
-李军华还建议德方关注中国的"十三五"规划，他指出，"十三五"规划建议提出的"人民民主更加健全，司法体系基本完成，司法公信力明显提高"，将促进中国社会向更加公平的方向发展。《法兰克福汇报》的文章称，李军华表示，中国的人权观不同于德国的人权观：德国的个人权利高于一切，而中国则尤其看重集体权利。</p>
-<p>
-文章最后指出，德国联邦政府人权专员施特拉瑟并不同意这种观点。"他反驳说，社会和政治权利是一个奖牌的两面，不可分割，人们不能鉴于文化不同而选出自己想要的人权，抛弃不想要的，这将是一种退步，是对人权普世性的质疑。"</p>
-<p>
-<b>人权恶化</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18876083/17504026" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17504026_404,00.jpg" alt="Menschenrechtsaktivistin Pablo Diez" title="《新苏黎世报》的文章提及北京维权人士曹顺利的遭遇"></a>
-<p>《新苏黎世报》的文章提及北京维权人士曹顺利的遭遇</p>
-</div>
-<p>瑞士《新苏黎世报》当天也将目光投向中国的人权问题，并在其国际版发表署名文章"酷刑、连作和恣意司法（Folter, Sippenhaft, Willkürjustiz）"，副标题："中国的人权状况在习近平执政期间恶化"。</p>
-<p>
-文章开头讲述了中国维权律师余文生的遭遇，并指出这一例子折射出中国对人权和法制的理解。余文生涉嫌支持"香港占中"于去年10月被捕，在被羁押的九十九天内多次遭遇酷刑。《新苏黎世报》的文章写道："（安全部门）的目的一目了然：中国为数不多的维权律师应受到威慑、并放弃工作。"</p>
-<p>
-人权组织"大赦国际"研究员潘嘉伟（Patrick Poon）向《新苏黎世报》表示："习近平上台以来，（中国的人权）状况恶化。"该报继续写道："许多其他担忧地关注中国人权发展的活动人士也持类似观点。潘嘉伟强调，中国虽然不断重申要坚持走法治国家道路，但是余文生和其他维权律师的经历却表明他们正在逆向而行。中国最高人民法院拒绝实行西方的三权分立。中共的监管无处不在，行政影响审判依旧普遍存在。"</p>
-<p>
-《新苏黎世报》的文章随后具体介绍了余文生所受的酷刑，并提及北京维权人士曹顺利在狱中因患数病不治身亡的遭遇。文章称，中国虽然于1988年批准了《联合国反对酷刑公约》，但离落实尚远。</p>
-<p>
-文章最后写道："余文生称赞了德法（在敦促改善人权方面）作出的努力，但是他却对（美国总统）奥巴马表示失望。他认为，奥巴马上台以来，华盛顿和北京主要谈经济问题，人权在双边关系中并不太重要，然而，美国却是唯一一个可以在人权领域影响中国的国家。"</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
