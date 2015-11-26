@@ -274,7 +274,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HD38?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被拒登机入境中国　加拿大小姐滞留香港</a>
 </h2>
@@ -404,7 +404,7 @@ rechts
 参展的艺术家们聚集在画廊附近的一个烤鸭店，女权艺术家佟玉洁向艺术家们表示："我们的展览不能举行，但我们的态度和立场是不变的。"</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HD1N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"国际消除对妇女暴力日"之际  反暴力艺术展被叫停</a>
 </h2>
