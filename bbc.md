@@ -69,7 +69,7 @@
 </h2>
 <p>莫斯科郊外有个神奇的地方：一代代宇航员从这里飞向太空。来参观，最好不提俄国现在的那些窘事：叙利亚、制裁、兴奋剂……</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151126_googlehanout_trailer_climate_change" target="bbc-mirror">视频节目预告:巴黎气候峰会你怎么看？</a>
 </h2>
