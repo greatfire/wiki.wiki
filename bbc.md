@@ -21,13 +21,13 @@
 </h2>
 <p>遭国民党党内撤换下总统参选人身份的洪秀柱以立法院副院长身份辅选，幕僚周三透露，洪有意角逐立法委员选举，可能与朱立伦派系成员同区竞选。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151126_scmp_statement" target="bbc-mirror">《南华早报》公告确认第三方收购 股票停牌</a>
 </h2>
 <p>《南华早报》集团有限公司周三晚间在香港证交所发表公告，确认可能进行设计媒体业务的交易，公告没有提及收购方的具体名字。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_turkey_audio_russia_jet" target="bbc-mirror">土耳其军方公布“警告”被击落俄战机录音</a>
 </h2>
