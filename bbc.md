@@ -33,7 +33,7 @@
 </h2>
 <p>有195国和欧盟的领导人出席的联合国气候变化巴黎峰会即将于下周一开幕。BBC中文网本周五（11月27日）邀请在中国、印度和英国的数位人士就此进行一次谷歌环聊视频讨论。欢迎参与和收看。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_us_taiwan_military_sale_2015" target="bbc-mirror">美或宣布对台军售   中国表示“坚决反对”</a>
 </h2>
@@ -83,11 +83,17 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_china_gao_yu_sentence" target="bbc-mirror">中国记者高瑜改判五年 监外执行</a>
+</h2>
+<p>律师证实，71岁的高瑜被控非法向境外涉露国家机密案在上诉后在北京高院二审改判为有期徒刑五年，剥夺政治权利一年。</p>
+<p>
+	<small> ============== 10小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_china_gao_yu_sentence" target="bbc-mirror">中国记者高瑜涉密案二审改判有期徒刑五年</a>
 </h2>
 <p>律师证实，71岁的高瑜被控非法向境外涉露国家机密案在上诉后在北京高院二审改判为有期徒刑五年，剥夺政治权利一年。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_us_msf_attack_investigation" target="bbc-mirror">美承认轰炸无国界医生医院由于人为错误</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_annonymous_profile" target="bbc-mirror">匿名者：谁是攻击伊斯兰国的秘密黑客组织</a>
 </h2>
 <p>要找到匿名者可不容易，因为他们的名字本身就表明他们希望能够小心地隐秘自己的身份。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151125_vd_adelaide_bushfire" target="bbc-mirror">视频：扑救澳洲阿德莱德附近的丛林大火</a>
-</h2>
-<p>澳大利亚的消防人员正在极力控制南部城市阿德莱德附近发生的大规模丛林火灾。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
