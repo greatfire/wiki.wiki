@@ -49,7 +49,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HCif?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高瑜案终审判决公布 刑期五年</a>
 </h2>
@@ -753,7 +753,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HC3B?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北约称俄战机确曾侵入土耳其领空</a>
 </h2>
