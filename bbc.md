@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151126_michael_jackson_neverland_sale" target="bbc-mirror">视频：迈克尔杰克逊的梦幻庄园“Neverland”</a>
+</h2>
+<p>已故流行天王迈克尔杰克逊位于美国加州的梦幻庄园“Neverland”，自今年五月开始，已登陆亚洲进行公开销售。这所价值超过1亿美金的豪宅地产包括了大别墅，数间客房，农场和湖泊。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_koreans_talk" target="bbc-mirror">朝韩举行罕见会谈寻求改善关系</a>
 </h2>
 <p>朝鲜和韩国的官员在非军事区域进行罕见会谈，希望改善双方长期僵持的关系。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151125_vid_taiwan_chiang_wan_an" target="bbc-mirror">视频：参加选举的蒋家第四代--蒋万安</a>
 </h2>
 <p>蒋万安是蒋介石家族中唯一有意参政的后代，他的父亲蒋孝严是蒋经国庶出的儿子，也曾经当选立法委员，但是四年前党内初选失利，现在已经淡出政坛。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151125_china_judge" target="bbc-mirror">法官给情人写七封离婚保证书 盖法庭公章</a>
-</h2>
-<p>江苏丰县法官黄涛向媒体承认，保证书确是其所写，不过指称公章是情人偷盖的。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
