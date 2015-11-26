@@ -42,7 +42,7 @@
 参展的艺术家们聚集在画廊附近的一个烤鸭店，女权艺术家佟玉洁向艺术家们表示："我们的展览不能举行，但我们的态度和立场是不变的。"</p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HD1N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"国际消除对妇女暴力日"之际  反暴力艺术展被叫停</a>
 </h2>
@@ -69,7 +69,7 @@
 参展的艺术家们聚集在画廊附近的一个烤鸭店，女权艺术家佟玉洁向艺术家们表示："我们的展览不能举行，但我们的态度和立场是不变的。"</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HD18?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉堡：关于申奥的纠结与争论</a>
 </h2>
@@ -102,7 +102,7 @@
 对于安全预算是否符合现实，德国奥林匹克体育联合会（DOSB）主席霍尔曼（Alfons Hörmann）表示："现在还很难说。对于2024年奥运会的安全局势，将会到2020年之后才能够确定，到那时候我们才能对安全预算的高低与否进行严肃的评判。"为什么汉堡认为，只需要伦敦奥运会四分之一多一点的安全预算，就可以办好奥运会，这还是个未解之谜。鉴于即将于周日举行的全民公投也可能会遭遇失败，不管是内政部长德迈齐埃，还是汉堡方面，目前都不太愿意公开对此进行讨论。所以，在周日之前，人们需要做的就是：眼一闭，心一横，挺过去！</p>
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HCu8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔：将难民拒之门外不能解决问题</a>
 </h2>
@@ -145,7 +145,7 @@
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HCqI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：中国“走边门”进欧洲</a>
 </h2>
@@ -249,7 +249,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HCif?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高瑜案终审改判五年</a>
 </h2>
