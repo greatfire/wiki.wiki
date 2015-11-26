@@ -99,7 +99,7 @@
 </h2>
 <p>朝鲜和韩国的官员在非军事区域进行罕见会谈，希望改善双方长期僵持的关系。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_taiwan_election_hung_hsiu_chu_legislator" target="bbc-mirror">台湾大选：幕僚透露洪秀柱考虑参选立法委员</a>
 </h2>
