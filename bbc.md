@@ -81,7 +81,7 @@
 </h2>
 <p>土耳其军方公布的一段录音，称俄罗斯一架战机在靠近叙利亚边境被击落前，土耳其军方曾向其发出“警告”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_china_gao_yu_sentence" target="bbc-mirror">中国记者高瑜改判五年 监外执行</a>
 </h2>
