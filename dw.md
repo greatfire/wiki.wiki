@@ -106,7 +106,7 @@
 德国政府人权专员克里斯多夫·施特拉瑟（Christoph Strässer）在获悉司法机构对高瑜的改判消息之后，也在德国驻华大使馆的官方网页上发表声明称，他对于辨方提出的改判无罪的申请被当局驳回感到“深深的遗憾”。他还再次呼吁中国当局释放所有“和高瑜一样和平使用言论自由”却身陷囹圄的中国人。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HCif?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高瑜案终审改判五年 德国之声台长谴责</a>
 </h2>
