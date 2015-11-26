@@ -146,7 +146,7 @@ rechts
 中国官媒新华网周一（23日）报道，"随着美丽之冠绿卡2015年第65届世界小姐总决赛参赛佳丽的全部抵达，本届大赛举办地三亚现已正式进入世姐时间。"但却未有提及林耶凡的事件。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HD4Y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国协商在吉布提建立军事后勤基地</a>
 </h2>
@@ -629,7 +629,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HCif?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高瑜案终审判决公布 刑期五年</a>
 </h2>
@@ -713,7 +713,7 @@ rechts
 <p>2014年4月高瑜被当局拘捕。5月初，中国央视播出高瑜“认罪视频”，但此后高瑜通过律师表示所谓“认罪”是在官方施压逼迫下的结果。2015年4月，高瑜被一审判决有罪，随后提出上诉。在历经三次延期后，11月24日本案二审开始。而根据中国法律规定，周四的二审判决即为终审结果，当事人不得再次上诉。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HCgT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国希望德国更多支持军事打击恐怖组织</a>
 </h2>
