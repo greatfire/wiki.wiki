@@ -45,7 +45,7 @@
 </h2>
 <p>在英国财政大臣奥斯本做完政府开支计划报告之后，反对党工党影子财政大臣麦克唐奈拿出了一本毛主席的“小红书”，令议员们感到惊讶。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_turkey_russia_pilot" target="bbc-mirror">俄国生还飞行员否认飞机进入土耳其领空</a>
 </h2>
