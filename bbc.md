@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_tanzania_workers_jailed" target="bbc-mirror">坦桑尼亚地方官把上班迟到官员关进监狱</a>
+</h2>
+<p>坦桑尼亚首都达累斯萨拉姆北部基农多尼区（Kinondoni）区长马孔达（Paul Makonda）命令警察把这些开会迟到的官员抓了起来。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_china_military_commentry" target="bbc-mirror">观点：中国军事体制改革的两大重心</a>
 </h2>
 <p>习近平在最新举行的中央军委改革会议上的讲话呈现了人们期待已久的军事改革框架和路线图，标志着本轮军事改革的启动。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_turkey_audio_russia_jet" target="bbc-mirror">土耳其军方公布“警告”被击落俄战机录音</a>
 </h2>
 <p>土耳其军方公布的一段录音，称俄罗斯一架战机在靠近叙利亚边境被击落前，土耳其军方曾向其发出“警告”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_china_gao_yu_sentence" target="bbc-mirror">中国记者高瑜改判五年 监外执行</a>
-</h2>
-<p>律师证实，71岁的高瑜被控非法向境外涉露国家机密案在上诉后在北京高院二审改判为有期徒刑五年，剥夺政治权利一年。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
