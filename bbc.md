@@ -39,7 +39,7 @@
 </h2>
 <p>中信证券发表公告表示，该公司收到中国证监会的调查通知书，指中信证券涉嫌违反《证券公司监督管理条例》相关规定，要接受立案调查。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_cameron_syria_strike" target="bbc-mirror">卡梅伦称空袭叙利亚符合英国国家利益</a>
 </h2>
