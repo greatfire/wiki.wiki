@@ -71,7 +71,7 @@
 不过德国联邦国防军是否可以去叙利亚和伊拉克参加反恐军事行动，这还需要经过德国联邦议院的批准。联盟党议会党团表示，最好还能获得联合国的授权。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HD8u?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：置身事外还能坚持多久？</a>
 </h2>
