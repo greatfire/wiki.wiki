@@ -51,7 +51,7 @@
 </h2>
 <p>香港《南华早报》所属的传媒集团总裁胡以晨已经证实，有人有兴趣购买该集团包括《南华早报》在内的媒体业务并进行了初步接触，但他没有透露有意购买方的身份。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151125_annonymous_profile" target="bbc-mirror">匿名者：谁是攻击伊斯兰国的秘密黑客组织</a>
 </h2>
