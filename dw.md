@@ -122,7 +122,7 @@
 本周，奥朗德先后已与英国首相卡梅伦、美国总统奥巴马和德国总理默克尔举行过会晤。未来几天他还将与意大利总理伦齐、俄罗斯总统普京就国际事务举行磋商。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HCeV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国议员用红宝书讽刺政府依赖中国投资</a>
 </h2>
