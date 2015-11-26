@@ -44,7 +44,7 @@
 美国总统奥巴马在与法国总统奥朗德举行会晤后曾表示，俄罗斯参与打击"伊斯兰国"的作用明显。但是他和奥朗德都坚持叙利亚能实现政权更替。俄罗斯则与美法的态度不一样，莫斯科方面是阿萨德最坚定的盟友。</p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HDEw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：一种“宽恕”，并非平反</a>
 </h2>
@@ -76,6 +76,34 @@
 </p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HDCv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国将派狂风侦察战机参与打击"伊斯兰国"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）本周四，德国政府表示，将派遣大约4至6架狂风侦察战机参与打击恐怖组织伊斯兰国的军事行动。此前一天，德国总理默克尔访问法国时曾许诺，德国将帮助法国打击恐怖主义。</p>
+<p>
+德新社报道称，总理默克尔和相关部长在柏林做出这一决定。联邦总理默克尔表示，派遣联邦国防军参与反恐行动是打击恐怖主义的必要行动。她强调，不能坐看伊斯兰国势力逐渐坐大。</p>
+<p>
+另外德国联邦国防军还将投入一艘驱逐舰、至少一架空中加油机以及卫星侦察设备参与反恐行动。驱逐舰将为法国戴高乐号航空母舰护航。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18878685/18878667" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18878667_401,00.jpg" alt="Frank-Walter Steinmeier und Ursula von der Leyen" title="德国国防部长冯·德·莱恩周日在联盟党、社民党议会党团召开特别会议后表示，联邦政府做出“艰难但正确且必要的决定"></a>
+<p>德国国防部长冯·德·莱恩周日在联盟党、社民党议会党团召开特别会议后表示，联邦政府做出“艰难但正确且必要的决定</p>
+</div> <p>
+德国准备派出的狂风多用途战机可以对叙利亚和伊拉克北部的地面详细情况进行影像记录。北约只有少数成员国拥有具备这一出色侦察功能的战机。</p>
+<p>
+基民盟内主管国防问题的基泽维特(Roderich Kiesewetter)在接受德国之声采访时说，这一型号的战机可以侦察伊斯兰国的据点和作战指挥部。他表示德国不太可能派出轰炸机，"我们德国人应该体现出别人不具备的优势。"</p>
+<p>
+狂风侦察战机可以通过电子干扰或者发射导弹等方式摧毁伊斯兰国的防空设施。基泽维特说，伊斯兰国拥有现代化的伊朗制防空导弹，"实力不可低估"。</p>
+<p>
+不过德国联邦国防军是否可以去叙利亚和伊拉克参加反恐军事行动，这还需要经过德国联邦议院的批准。联盟党议会党团表示，最好还能获得联合国的授权。</p>
+</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HDCv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国将派狂风侦察战机参与打击伊斯兰国</a>
 </h2>
@@ -743,90 +771,6 @@ rechts
 <p>
 11月25日，俄罗斯方面宣布将在叙利亚西北部地区部署尖端防空武器S/400型防空导弹系统，美国军方一位代表对俄罗斯此举表示了担忧。这位美国军方代表周三对法新社表示："该武器系统可以对所有国家构成巨大威胁。"美国也在对叙利亚"伊斯兰国"进行空袭。为了避免空中冲突，美国军方与俄罗斯军方之间达成相关协议。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HCif?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高瑜案终审判决公布 刑期五年</a>
-</h2>
-<p>
-<p>
-（德国）北京时间周四（11月26日）上午9点，北京高级人民法院开庭宣布高瑜案二审结果，将一审判决的七年有期徒刑，剥夺政治权利一年，改为五年有期徒刑，剥夺政治权利一年。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%BA%BA%E6%9D%83%E4%B8%93%E5%91%98%E6%89%B9%E8%AF%84%E4%B8%AD%E5%9B%BD-%E5%91%BC%E5%90%81%E9%87%8A%E6%94%BE%E9%AB%98%E7%91%9C/a-18874751" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国人权专员批评中国 呼吁释放高瑜</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%8B%E5%B8%88%E9%AB%98%E7%91%9C%E6%A1%88%E4%BA%8C%E5%AE%A1%E5%91%A8%E5%9B%9B%E5%AE%A3%E5%88%A4/a-18870306" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">律师：高瑜案二审周四宣判</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国记者、德国之声自由撰稿人高瑜所涉“为境外非法提供国家秘密案”周二二审开庭。律师透露称，法庭将在周四宣布二审判决结果。德国之声呼吁改判高瑜无罪。 (24.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%91%BC%E5%90%81%E6%94%B9%E5%88%A4%E9%AB%98%E7%91%9C%E6%97%A0%E7%BD%AA/a-18869623" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国之声呼吁改判高瑜无罪</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>三次延期后，中国法院预计将于本周二（11月24日）对德国之声自由撰稿人高瑜进行二审。德国之声台长林堡（Peter Limbourg）再次对中国司法部门对待这位71岁女记者的做法予以批评。 (23.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%AB%98%E7%91%9C%E6%A1%88%E4%BA%8C%E5%AE%A1%E5%91%A8%E4%BA%8C%E5%BC%80%E5%BA%AD/a-18867415" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">高瑜案二审周二开庭</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国资深记者高瑜所涉及的“为境外非法提供国家秘密”案二审于周二开庭。高瑜的代理律师尚宝军在接受德国之声采访时表示，二审判决不排除轻判甚至改判无罪的可能性。 (22.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%AB%98%E7%91%9C%E6%A1%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E5%BB%B6%E6%9C%9F-%E5%BE%8B%E5%B8%88%E4%BC%9A%E9%9D%A2/a-18778419" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">高瑜案第三次延期 律师会面</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国资深记者高瑜的案件二审再次延期三个月。其律师表示，年届七旬的高瑜近日突发心脏病，连续输液七天，心脏病发病频率越来越高。 (13.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E9%AB%98%E7%91%9C%E5%81%A5%E5%BA%B7%E7%8A%B6%E5%86%B5%E4%B8%8D%E4%BD%B3-%E5%B0%86%E6%8F%90%E5%8F%96%E4%BF%9D%E5%80%99%E5%AE%A1/a-18615391" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：高瑜健康状况不佳 将提取保候审</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国资深记者高瑜传出在狱中健康恶化的情况。其代理律师莫少平对德国之声表示，高瑜目前身体状况不佳，接受全面体检后查出脖子两侧淋巴出现病变，将尽快向法院为其提出取保候审。 (29.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>代理高瑜案的律师之一莫少平对德国之声表示，辩方的意见当然是认为本案事实不清，证据不足，希望二审法院改判高瑜无罪。"但是北京市高院改判五年，总比维持一审有期徒刑七年要好"。</p>
-<p>
-根据莫少平的陈述，北京高院在判决书对于改判所给出的理由是："在二审期间，高瑜如实供述犯罪事实，表示认罪，依法从轻处罚"。对于法院的这一表述，莫少平指出，这是"具有中国特色"的辩诉交易。</p>
-<p>
-<b>律师：保外就医希望较大</b></p>
-<p>
-莫少平同时表示，鉴于现年71岁的高瑜身体状况不佳，患有多种疾病，不适于羁押，因此希望法庭能够允许高瑜以保外就医的方式执行。相关申请程序目前正在进行中。莫少平表示，他认为申请成功的可能性比较大，如果一切顺利的话，高瑜有望在不久之后就能够回家保外就医。</p>
-<p>
-中国司法当局认为高瑜将“中办九号文件”交给境外媒体，并以此为由指控她犯有“向境外非法提供国家秘密”。高瑜否认这一指控。</p>
-<p>
-“九号文件”的主要内容是反对包括普世价值、新闻自由、司法独立等西方价值观。根据网上广泛流传的相关文本，文件中要求“确保新闻媒体的领导权，始终掌握在同以习近平同志为总书记的党中央保持一致的人手中”。<br><br></p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18876809/18870378" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18870378_404,00.jpg" alt="Gao Yu China Peking Gerichtsgebäude Außenansicht " title="高瑜案二审开庭当天法院外场景"></a>
-<p>高瑜案二审开庭当天法院外场景</p>
-</div>
-<p>2014年4月高瑜被当局拘捕。5月初，中国央视播出高瑜“认罪视频”，但此后高瑜通过律师表示所谓“认罪”是在官方施压逼迫下的结果。2015年4月，高瑜被一审判决有罪，随后提出上诉。在历经三次延期后，11月24日本案二审开始。而根据中国法律规定，周四的二审判决即为终审结果，当事人不得再次上诉。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
