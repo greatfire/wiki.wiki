@@ -431,7 +431,7 @@ rechts
 参展的艺术家们聚集在画廊附近的一个烤鸭店，女权艺术家佟玉洁向艺术家们表示："我们的展览不能举行，但我们的态度和立场是不变的。"</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HD18?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉堡：关于申奥的纠结与争论</a>
 </h2>
@@ -557,7 +557,7 @@ rechts
 <b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HCsV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高瑜案二审改判5年，暂予监外执行</a>
 </h2>
