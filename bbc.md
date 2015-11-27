@@ -33,7 +33,7 @@
 </h2>
 <p>中国是世界上最大的温室气体排放国，没有中国的参与，全球控制温室气体的协议难以达成。中国的承诺到底是什么？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_paris_memorial_hollande_attacks" target="bbc-mirror">巴黎袭击：法国隆重仪式悼念罹难者</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>中国广州市天河区法院周五宣判，维权人士郭飞雄被判监禁六年、孙德胜被判两年六个月、刘远东三年有期徒刑。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_taiwan_election_parties" target="bbc-mirror">台湾大选：小党出征、第三势力围剿大党</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>因在报道中宣称土耳其情报单位协助将武器运送给位于叙利亚的“伊斯兰国”武装，土耳其两名知名记者被控间谍罪。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_miss_world_ban_china_hongkong" target="bbc-mirror">加拿大华裔世界小姐候选人香港转机被拒</a>
 </h2>
