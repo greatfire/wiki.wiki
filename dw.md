@@ -17,6 +17,85 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HD7q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">报告：经济疲软或威胁到中国减排目标的实现</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）联合国气候大会即将在巴黎召开。据德新社报道，柏林智库墨卡托中国研究中心（Merics）周四表示，中国经济增长速度的严重放缓可能会影响其有关温室气体减排方面许诺的兑现。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%B0%86%E5%9C%A8%E5%B7%B4%E9%BB%8E%E6%B0%94%E5%80%99%E5%B3%B0%E4%BC%9A%E4%B8%8A%E5%8F%91%E8%A8%80/a-18874723" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平将在巴黎气候峰会上发言</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>北京确认，习近平主席将出席气候变化巴黎大会开幕式活动，并发表讲话。中国外交部官员称，中方不会提出新减排目标。
+(25.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E6%B0%94%E5%80%99%E7%BD%AA%E4%BA%BA%E7%9A%84%E6%89%BF%E8%AF%BA/a-18785678" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：“气候罪人”的承诺</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>伴随着巴黎气候大会的临近，环保问题成为媒体焦点。《时代周报》文章称，中、美这两个温室气体排放大户如今声称要一起环保减排，然而其承诺缺乏实际约束力。《新苏黎世报》则关注了中国碳排放交易问题。 (15.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E5%BE%B7%E5%9B%BD%E7%8E%AF%E5%A2%83%E9%83%A8%E9%95%BF%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%86%B7%E6%97%A0%E7%A2%8D%E4%B8%AD%E5%9B%BD%E6%B0%94%E5%80%99%E4%BF%9D%E6%8A%A4/a-18681433" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访德国环境部长:经济转冷无碍中国气候保护</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国环境部长亨德里克斯(Barbara Hendricks)相信，今年12月的巴黎峰会将取得成功。同时，她还认为，中国经济放缓不会影响中国气候保护的决心。 (29.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%A0%94%E7%A9%B6%E7%A7%B0%E4%B8%AD%E5%9B%BD%E7%A2%B3%E6%8E%92%E6%94%BE%E9%87%8F%E9%95%BF%E6%9C%9F%E8%A2%AB%E9%AB%98%E4%BC%B0/a-18659560" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">研究称中国碳排放量长期被高估</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>一项最新研究显示，过去十多年，中国的温室气体排放量一直被高估。同时中国的能源消耗量则被低估了。 (20.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%B8%A9%E5%AE%A4%E6%B0%94%E4%BD%93%E6%8E%92%E6%94%BE2025%E5%B9%B4%E5%8F%AF%E8%BE%BE%E5%B3%B0%E5%80%BC/a-18502625" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“中国温室气体排放2025年可达峰值”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>2014年底，中国国家主席习近平和美国总统奥巴马会晤后发表声明，宣布中国至迟到2030年达到二氧化碳排放峰值。据英国研究人员现在发表的一项研究，中国有望提前达到这一目标。 (08.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>"由于维持经济增长和防止失业率居高的目标享有优先地位，所以长期的结构调整可能会被推迟"，该机构在一份报告中还预测，中国领导层可能会面临转向通过一些高排放产业来短期刺激经济的"诱惑"，比如建筑业和基础设施建设等。</p>
+<p>
+此前中国采取的类似提振措施虽然都在刺激经济增长方面取得一定成效，但是对"控制煤炭消费和二氧化碳排放领域却造成了破坏性的影响"。</p>
+<p>
+中国和美国--全球两大温室气体排放国--在2014年11月共同宣布要加强在气候保护方面的努力。本月，中国和法国发表了一份联合声明，致力于在即将召开的巴黎气候大会上达成一份"雄心勃勃的、具有法律约束力的协议"。</p>
+<p>
+墨卡托中国研究中心的这份报告认为，中国到目前为止提出的具体减排许诺还"相当模糊"。</p>
+<p>
+北京表示将争取在2030年之前二氧化碳排放量达到峰值，并且将每单位国内生产总值二氧化碳排放比2005年降低60%-65%。但是这些都并非具体量化的减排指标。</p>
+<p>
+该报告指出，在月底开幕的气候大会上，气候保护问题的谈判者们必须考虑到中国经济增长减速的因素，鼓励提倡采取"绿色环保的刺激经济措施"。</p>
+<p>
+上述"绿色刺激"措施可以包括在清洁能源领域创造就业的一些试验性项目。</p>
+<p>
+中国国内生产总值在2015年第三季度的增长率为6.9%，低于之前中国政府为全年经济增长设定的目标值7%。</p>
+<p>
+中国国家主席习近平本月表示，中国在未来五年内的年经济增长率应该至少保持在6.5%以上。</p>
+<p>
+此前北京将中国2014年GDP增长率从原来公布的7.4%调低到7.3%，这是24年来的最低水平。</p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HDIp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德防长为军事参与打击"伊斯兰国"作辩护</a>
 </h2>
 <p>
@@ -692,97 +771,6 @@ rechts
 德国之声台长还宣布，未来将会“利用任何有可能的渠道以及任何机会，为促成高瑜尽快获释而做出努力”。“我希望，中国当局领导层能够改变僵硬立场。除此之外的任何决定都是可耻的，现在是，未来也是”，林堡说。</p>
 <p>
 德国政府人权专员克里斯多夫·施特拉瑟（Christoph Strässer）在获悉司法机构对高瑜的改判消息之后，也在德国驻华大使馆的官方网页上发表声明称，他对于辨方提出的改判无罪的申请被当局驳回感到“深深的遗憾”。他还再次呼吁中国当局释放所有“和高瑜一样和平使用言论自由”却身陷囹圄的中国人。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HCif?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高瑜案终审改判五年 德国之声台长谴责</a>
-</h2>
-<p>
-<p>
-（德国）北京时间周四（11月26日）上午9点，北京高级人民法院开庭宣布高瑜案二审结果，将一审判决的七年有期徒刑，剥夺政治权利一年，改为五年有期徒刑，剥夺政治权利一年。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%BA%BA%E6%9D%83%E4%B8%93%E5%91%98%E6%89%B9%E8%AF%84%E4%B8%AD%E5%9B%BD-%E5%91%BC%E5%90%81%E9%87%8A%E6%94%BE%E9%AB%98%E7%91%9C/a-18874751" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国人权专员批评中国 呼吁释放高瑜</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%8B%E5%B8%88%E9%AB%98%E7%91%9C%E6%A1%88%E4%BA%8C%E5%AE%A1%E5%91%A8%E5%9B%9B%E5%AE%A3%E5%88%A4/a-18870306" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">律师：高瑜案二审周四宣判</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国记者、德国之声自由撰稿人高瑜所涉“为境外非法提供国家秘密案”周二二审开庭。律师透露称，法庭将在周四宣布二审判决结果。德国之声呼吁改判高瑜无罪。 (24.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E5%91%BC%E5%90%81%E6%94%B9%E5%88%A4%E9%AB%98%E7%91%9C%E6%97%A0%E7%BD%AA/a-18869623" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国之声呼吁改判高瑜无罪</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>三次延期后，中国法院预计将于本周二（11月24日）对德国之声自由撰稿人高瑜进行二审。德国之声台长林堡（Peter Limbourg）再次对中国司法部门对待这位71岁女记者的做法予以批评。 (23.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%AB%98%E7%91%9C%E6%A1%88%E4%BA%8C%E5%AE%A1%E5%91%A8%E4%BA%8C%E5%BC%80%E5%BA%AD/a-18867415" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">高瑜案二审周二开庭</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国资深记者高瑜所涉及的“为境外非法提供国家秘密”案二审于周二开庭。高瑜的代理律师尚宝军在接受德国之声采访时表示，二审判决不排除轻判甚至改判无罪的可能性。 (22.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%AB%98%E7%91%9C%E6%A1%88%E7%AC%AC%E4%B8%89%E6%AC%A1%E5%BB%B6%E6%9C%9F-%E5%BE%8B%E5%B8%88%E4%BC%9A%E9%9D%A2/a-18778419" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">高瑜案第三次延期 律师会面</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国资深记者高瑜的案件二审再次延期三个月。其律师表示，年届七旬的高瑜近日突发心脏病，连续输液七天，心脏病发病频率越来越高。 (13.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E9%AB%98%E7%91%9C%E5%81%A5%E5%BA%B7%E7%8A%B6%E5%86%B5%E4%B8%8D%E4%BD%B3-%E5%B0%86%E6%8F%90%E5%8F%96%E4%BF%9D%E5%80%99%E5%AE%A1/a-18615391" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：高瑜健康状况不佳 将提取保候审</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国资深记者高瑜传出在狱中健康恶化的情况。其代理律师莫少平对德国之声表示，高瑜目前身体状况不佳，接受全面体检后查出脖子两侧淋巴出现病变，将尽快向法院为其提出取保候审。 (29.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>代理高瑜案的律师之一莫少平对德国之声表示，辩方的意见当然是认为本案事实不清，证据不足，希望二审法院改判高瑜无罪。"但是北京市高院改判五年，总比维持一审有期徒刑七年要好"。</p>
-<p>
-根据莫少平的陈述，北京高院在判决书对于改判所给出的理由是："在二审期间，高瑜如实供述犯罪事实，表示认罪，依法从轻处罚"。对于法院的这一表述，莫少平指出，这是"具有中国特色"的辩诉交易。</p>
-<p>
-<b>律师：保外就医希望较大</b></p>
-<p>
-莫少平同时表示，鉴于现年71岁的高瑜身体状况不佳，患有多种疾病，不适于羁押，因此希望法庭能够允许高瑜以保外就医的方式执行。相关申请程序目前正在进行中。莫少平认为申请成功的可能性比较大。如果一切顺利的话，高瑜有望在不久之后就能够回到家中接受治疗。</p>
-<p>
-中国司法当局认为高瑜将“中办九号文件”交给境外媒体，并以此为由指控她犯有“向境外非法提供国家秘密”。高瑜否认这一指控。</p>
-<p>
-“九号文件”的主要内容是反对包括普世价值、新闻自由、司法独立等西方价值观。根据网上广泛流传的相关文本，文件中要求“确保新闻媒体的领导权，始终掌握在同以习近平同志为总书记的党中央保持一致的人手中”。<br><br></p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18876809/18870378" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18870378_404,00.jpg" alt="Gao Yu China Peking Gerichtsgebäude Außenansicht " title="高瑜案二审开庭当天法院外场景"></a>
-<p>高瑜案二审开庭当天法院外场景</p>
-</div>
-<p>2014年4月高瑜被当局拘捕。5月初，中国央视播出高瑜“认罪视频”，但此后高瑜通过律师表示所谓“认罪”是在官方施压逼迫下的结果。2015年4月，高瑜被一审判决有罪，随后提出上诉。在历经三次延期后，11月24日本案二审开始。而根据中国法律规定，周四的二审判决即为终审结果，当事人不得再次上诉。</p>
-<p>
-<strong>德国之声台长：将利用各种渠道为促成高瑜获释而努力</strong></p>
-<p>
-高瑜是德国之声自由撰稿人，被捕前时常为"北京观察"等栏目供稿。目前正在亚洲进行访问的德国之声台长林堡（Peter Limbourg）对于北京法院对高瑜做出的判决表示震惊：“对高瑜的严厉判决令我们感到十分失望。我们原本期待中国当局能够出于人道主义的原因将其释放。”71岁的高瑜目前深受心脏病和其它病痛的困扰，林堡认为，“鉴于她的年龄和身体状态”，仅仅改判减刑的决定更显示出“缺乏诚意”。<br><br>
-德国之声台长还宣布，未来将会“利用任何有可能的渠道以及任何机会，为促成高瑜尽快获释而做出努力”。“我希望，中国当局领导层能够改变僵硬立场。除此之外的任何决定都是可耻的，现在是，未来也是”，林堡说。</p>
-<p>
-德国政府人权专员克里斯多夫·施特拉瑟（Christoph Strässer）在获悉司法机构对高瑜的改判消息之后，也在德国驻华大使馆的官方网页上发表声明称，他对于辨方提出的改判无罪的申请被当局驳回感到“深深的遗憾”。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
