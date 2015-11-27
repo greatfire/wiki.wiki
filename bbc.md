@@ -21,7 +21,7 @@
 </h2>
 <p>由于中国主要证券公司中信、国信先后被查，中国股市周五（27日）显著下滑，其中证券股跌幅最大。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_ana_climate_change_china" target="bbc-mirror">分析：巴黎峰会上的中国角色</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>坦桑尼亚首都达累斯萨拉姆北部基农多尼区（Kinondoni）区长马孔达（Paul Makonda）命令警察把这些开会迟到的官员抓了起来。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_china_military_commentry" target="bbc-mirror">观点：中国军事体制改革的两大重心</a>
 </h2>
