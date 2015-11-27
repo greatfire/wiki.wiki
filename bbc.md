@@ -39,7 +39,7 @@
 </h2>
 <p>台湾2016年总统与立法委员选举在立委的部分有许多年轻一代的候选人，他们的学历不低，充满理想主义色彩。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_tsai_ing-wen_registration" target="bbc-mirror">台湾大选：蔡英文陈建仁正式登记参选</a>
 </h2>
