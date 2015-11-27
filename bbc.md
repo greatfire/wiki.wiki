@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151127_vid_climate_change" target="bbc-mirror">视频：气候变化倒底是怎么回事</a>
+</h2>
+<p>各国领导人，科学家和活动人士将在11月底聚集巴黎参加联合国气候变化会议， 希望达成具有约束性的应对措施。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_paris_attacks_sixth_suspect" target="bbc-mirror">比利时起诉巴黎袭击案第六名嫌疑人</a>
+</h2>
+<p>比利时当局说，涉嫌巴黎攻击事件的第六名嫌疑人已经被正式以恐怖谋杀罪起诉。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_turkey_russia_visa" target="bbc-mirror">俄国宣布取消对土耳其公民免签证待遇</a>
 </h2>
 <p>俄罗斯外交部长拉夫罗夫在莫斯科同叙利亚外交部长穆阿利姆举行会谈之后向媒体宣布了取消对土耳其公民免签证待遇的决定。</p>
@@ -105,7 +117,7 @@
 </h2>
 <p>安卡拉面对各方压力，在击落俄国战机问题上开始缓和口径，但仍拒绝道歉。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151127_china_share_market" target="bbc-mirror">中国主要券商先后被查 沪深股市大跌</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_china_rights_activist_guofeixiong" target="bbc-mirror">中国维权人士郭飞雄被判监禁六年</a>
 </h2>
 <p>中国广州市天河区法院周五宣判，维权人士郭飞雄被判监禁六年、孙德胜被判两年六个月、刘远东三年有期徒刑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_taiwan_election_parties" target="bbc-mirror">台湾大选：小党出征、第三势力围剿大党</a>
-</h2>
-<p>台湾2016年总统与立法委员选举在立委的部分有许多年轻一代的候选人，他们的学历不低，充满理想主义色彩。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_tsai_ing-wen_registration" target="bbc-mirror">台湾大选：蔡英文陈建仁正式登记参选</a>
-</h2>
-<p>台湾民进党总统参选人蔡英文以及副总统参选人陈建仁在期限最后一天正式登记成为候选人，她表示让台湾恢复自信是他们的责任。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
