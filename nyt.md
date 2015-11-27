@@ -56,7 +56,7 @@
 </h2>
 <p>土耳其击落俄罗斯战机之后，两国关系面临全面破裂。俄罗斯威胁切断双边经贸关系，土耳其则坚持不道歉。法国苦心经营的反ISIS联盟遭遇挫折。                Pool photo by Stephane De Sakutin                俄罗斯总统普京（右）和法国总统奥朗德本周四在莫斯科会面。                                    Umit Bektas/Reuters                    土耳其总统埃尔多安在安卡拉对官员们说，保卫领空不被俄罗斯侵犯是土耳其的权利。                    莫斯科——俄罗...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151127/c27chinabase/" target="nyt-mirror">中国将在非洲之角建永久军用设施</a>
 </h2>
