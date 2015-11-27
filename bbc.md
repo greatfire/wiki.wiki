@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151127_coc_mao_ning_took_drug" target="bbc-mirror">大家谈中国：毛宁吸毒被抓，“涛声”无法“依旧”</a>
+</h2>
+<p>毛宁作为娱乐圈人士，外表俊朗，又是知名人物，本多做社会公益事业，成为社会的正面典型。哪知却因为吸毒而滑向了深渊。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151127_video_china_climate_change_promise" target="bbc-mirror">动漫视频：中国对气候变化做出了哪些承诺？</a>
 </h2>
 <p>中国是世界上最大的温室气体排放国，没有中国的参与，全球控制温室气体的协议难以达成。中国的承诺到底是什么？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_paris_memorial_hollande_attacks" target="bbc-mirror">巴黎袭击：法国隆重仪式悼念罹难者</a>
+</h2>
+<p>巴黎袭击两周，法国隆重悼念130罹难者；总统奥朗德发誓“根除”伊斯兰国。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -27,7 +39,7 @@
 </h2>
 <p>贝尔格莱德最后一家“调味”香水店，给那些消费不起奢侈的人送去一点点情调和甜美。记者听大师讲历史变迁、说今日五味。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_china_schinasea_resolving_way" target="bbc-mirror">观点：第三方仲裁是解决领土领海争端的唯一合法手段</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_china_military_commentry" target="bbc-mirror">观点：中国军事体制改革的两大重心</a>
 </h2>
 <p>习近平在最新举行的中央军委改革会议上的讲话呈现了人们期待已久的军事改革框架和路线图，标志着本轮军事改革的启动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_us_thanksgiving_security" target="bbc-mirror">纽约感恩节节日大游行加强保安戒备</a>
-</h2>
-<p>这个星期四（26日）是美国一年一度的感恩节，届时纽约将会有350万人参加感恩节的大游行庆祝活动，而纽约部署的警察人数也将创下纪录。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_russia_turkey_sactions" target="bbc-mirror">俄国将对土耳其采取大规模经济制裁</a>
-</h2>
-<p>俄国为报复土耳其击落俄罗斯战机，准备对土耳其采取大规模经济制裁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
