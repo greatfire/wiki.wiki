@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151127_china_share_market" target="bbc-mirror">中国主要券商先后被查 沪深股市大跌</a>
+</h2>
+<p>由于中国主要证券公司中信、国信先后被查，中国股市周五（27日）显著下滑，其中证券股跌幅最大。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_ana_climate_change_china" target="bbc-mirror">分析：巴黎峰会上的中国角色</a>
+</h2>
+<p>气候变化国际峰会将于11月30日至12月11日在巴黎召开。会议举行正值全球经济复苏乏力、新兴经济体努力谋求转型发展之际。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_china_rights_activist_guofeixiong" target="bbc-mirror">中国维权人士郭飞雄被判监禁六年</a>
 </h2>
 <p>中国广州市天河区法院周五宣判，维权人士郭飞雄被判监禁六年、孙德胜被判两年六个月、刘远东三年有期徒刑。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151126_press_review" target="bbc-mirror">英媒：英国议会的“毛主席语录”风波</a>
 </h2>
 <p>星期四（26日）英国的主要报纸都报道了英国反对党工党影子财政大臣麦克唐奈在议会辩论时引用中共前领导人毛泽东的“小红宝书”的消息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_france_russia_visit" target="bbc-mirror">奥朗德到访莫斯科与普京商讨如何反恐</a>
-</h2>
-<p>法国总统奥朗德星期四（11月26日）到访莫斯科，与俄国总统普京举行会谈，商讨如何打击叙利亚的伊斯兰国激进分子。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151126_fooc_oasis_uncertain_world" target="bbc-mirror">记者来鸿：俄国星城—乱世中的绿洲</a>
-</h2>
-<p>莫斯科郊外有个神奇的地方：一代代宇航员从这里飞向太空。来参观，最好不提俄国现在的那些窘事：叙利亚、制裁、兴奋剂……</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
