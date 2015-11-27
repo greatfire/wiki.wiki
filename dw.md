@@ -61,7 +61,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HDF7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法俄表示将加强反恐军事合作</a>
 </h2>
@@ -90,7 +90,7 @@ rechts
 美国总统奥巴马在与法国总统奥朗德举行会晤后曾表示，俄罗斯参与打击"伊斯兰国"的作用明显。但是他和奥朗德都坚持叙利亚能实现政权更替。俄罗斯则与美法的态度不一样，莫斯科方面是阿萨德最坚定的盟友。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HDEw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：一种“宽恕”，并非平反</a>
 </h2>
