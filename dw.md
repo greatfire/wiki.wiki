@@ -68,7 +68,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HDi1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平的军改战略意在何为？</a>
 </h2>
@@ -596,7 +596,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HDF7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法俄表示将加强反恐军事合作</a>
 </h2>
