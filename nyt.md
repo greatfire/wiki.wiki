@@ -28,6 +28,24 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151023/c23hongkong/" target="nyt-mirror">香港绿色丧葬遭遇传统观念抵制</a>
+</h2>
+<p>随着人口增加，香港墓地空间日益不足。政府大力推广“绿色丧葬”，鼓励公众将骨灰撒在花园和大海里。但此举挑战传统观念，被认为“对死者不敬”，遭到民众和殡葬业抗议。                Lam Yik Fei for The New York Times                港人去位于香港北部的和合石坟场为亲人扫墓。                                    Lam Yik Fei for The New York Times                    和合石坟场内的骨灰堂。                                 ...</p>
+<p>
+	<small> ============== 1分钟前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151009/c09haze/" target="nyt-mirror">印尼烟雾污染再度危害邻国</a>
+</h2>
+<p>印度尼西亚棕榈油行业烧林垦荒造成的烟雾影响整个东南亚。印尼政府控制污染不力，与邻国互打嘴仗。公开的批评和诉讼无济于事。棕榈油、造纸等行业也互相指责推诿。                Wallace Woon/European Pressphoto Agency                新加坡的鱼尾狮公园，雾霾天里的观光客。由于印度尼西亚烧林垦荒，浓重烟雾笼罩着这个岛国，并已向马来西亚和泰国南部扩散。                                    Ulet Ifansasti/Getty Images                    印度尼西亚南苏门答腊省，...</p>
+<p>
+	<small> ============== 3分钟前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151101/c01chinalegal/" target="nyt-mirror">计划外的中国黑户：社会边缘人</a>
+</h2>
+<p>因为父母“超生”，李雪在出生后没有户口、身份证，不能上学，找不到工作，不能结婚。当局通过拒发身份证件惩罚超生家庭，让中国数百万“计划外”黑户成为社会边缘人。                ASSOCIATED PRESS                遂宁市的一名新生儿。中国现在允许夫妇生二胎。                                    Reuters                    富塘村墙上的标语写道，“全体公民要学法、知法、守法！独生子女光荣！”                    北京——22年来，李雪（音）活得像个幽灵，中国的一胎政策致使她远离主流...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151127/c27russia/" target="nyt-mirror">战机事件让俄罗斯与土耳其撕破脸</a>
 </h2>
 <p>土耳其击落俄罗斯战机之后，两国关系面临全面破裂。俄罗斯威胁切断双边经贸关系，土耳其则坚持不道歉。法国苦心经营的反ISIS联盟遭遇挫折。                Pool photo by Stephane De Sakutin                俄罗斯总统普京（右）和法国总统奥朗德本周四在莫斯科会面。                                    Umit Bektas/Reuters                    土耳其总统埃尔多安在安卡拉对官员们说，保卫领空不被俄罗斯侵犯是土耳其的权利。                    莫斯科——俄罗...</p>
@@ -129,24 +147,6 @@
 <p>高瑜案二审今日宣判，维持有罪判决，但刑期从七年减少为五年。71岁的高瑜今年4月因“为境外非法提供国家秘密罪”获刑。其律师称将继续争取保外就医。                Kin Cheung/Associated Press                2012年，高瑜在香港。她目前正在服刑，这是她第三次因与政治有关的指控入狱。                更新：新华社报道称，鉴于高瑜在二审期间“如实供述犯罪事实，认罪悔罪”，法院酌情对其量刑予以改判。经高瑜本人申请，法院认为高瑜确系患有严重疾病，决定对高瑜暂予监外执行。北京——周四，北京的一家法庭缩短了著名记者高瑜的刑期，她的律师透露...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151126/c26arctic/" target="nyt-mirror">北冰洋公海禁渔计划能实现吗？</a>
-</h2>
-<p>美国计划在12月促成一项北极渔业国际协议，希望以公海禁渔来保护北极生物。北极地区缺乏管治的现状，让海洋生物受到过度捕捞的威胁。                    Jon Bowermaster                    电影人乔恩·鲍尔马斯特制作的合成照片。其中展示活动近期不大可能出现在中央北冰洋公海。                    今晚，皮尤慈善信托基金(Pew Charitable Trusts)的倡导项目“最北面的海洋：保护北极生物”(Oceans North: Protecting Life in the Arctic)的通讯联络主管露丝·泰希罗布(Ruth T...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151125/c25iht-edchappatte/" target="nyt-mirror">打ISIS就得“认敌为友”？（漫画）</a>
-</h2>
-<p>法国总统奥朗德在华盛顿与奥巴马会面，商讨联合俄罗斯打击ISIS。但俄方在支持叙利亚总统阿萨德的问题上立场坚定，给奥巴马出了难题。                Patrick Chappatte                                法国总统弗朗索瓦·奥朗德(François Hollande)前往华盛顿与美国总统奥巴马会面。相关文章:纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151124/c24turkey/" target="nyt-mirror">土耳其击落俄罗斯战机，叙利亚局势或再恶化</a>
-</h2>
-<p>土耳其称俄战机闯入本国领空，土方警告多次遭无视，俄罗斯予以否认。北约和俄罗斯之间的紧张局面染上冷战色彩，西方争取与俄联手打击ISIS的努力也可能落空。莫斯科——本周二，在叙利亚内战中支持不同派别的两个大国发生了冲突：土耳其战斗机击落了一架俄罗斯战机，称其闯入了本国领空。俄罗斯坚决否认了土耳其的说法，作为回应，安卡拉请求北约召开了紧急会议，从而进一步引发了俄罗斯的愤怒和嘲笑，紧张的局面立刻染上了冷战色彩。会后，北约秘书长延斯·斯托尔滕贝格(Jens Stoltenberg)呼吁各方“保持冷静、化解冲突”，并称北约盟友“与土耳其团结一心”。据信，这是半个世纪以来，北约国家第一次击落俄罗斯飞机。虽然...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
