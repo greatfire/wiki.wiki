@@ -39,7 +39,7 @@
 </h2>
 <p>习近平在最新举行的中央军委改革会议上的讲话呈现了人们期待已久的军事改革框架和路线图，标志着本轮军事改革的启动。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_us_thanksgiving_security" target="bbc-mirror">纽约感恩节节日大游行加强保安戒备</a>
 </h2>
