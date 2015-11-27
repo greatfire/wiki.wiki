@@ -17,6 +17,108 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HDi1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平的军改战略意在何为？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国柏林墨卡托中国研究中心（MERICS）的中国军事问题研究员龙纳诚（Nabil Alsabah）解释了为什么中国人民解放军的现代化进程是习近平"中国梦"的关键组成部分。</p>
+<p>
+他说，和习近平的前任们不同，这位国家主席非常明白，要想让军队实现现代化转型，仅仅依靠提升军费支出、购买新式武器是不够的。"人民解放军需要根本性的改革"。</p>
+<p>
+<b>人民解放军的美国化？</b></p>
+<p>
+龙纳诚指出，早已在经济领域被中国摒弃的苏联模式仍然存在于中国军界，这种模式现在也必须被摒弃。他认为，这也是为什么习近平如今希望在关键领域将解放军的组织结构"美国化"的原因。</p>
+<p>
+他说，比如北京不仅应该关注网络战和先进的信息技术，同时还要注意如何通过集中军队的指挥权，避免中国军队被"巴尔干化"。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18880613/18691202" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18691202_401,00.jpg" alt="China Militärparade in Peking 70. Jahrestag Ende 2. Weltkrieg Bildergalerie " title="中国立志于把军队从“苏联式”改造为“西方式”"></a>
+<p>中国立志于把军队从“苏联式”改造为“西方式”</p>
+</div> <p>
+美国智库--兰德公司(RAND Corporation)的中国问题专家恩斯特龙（Jeffrey Engstrom）和切斯(Michael Chase)解释说："对于中国共产党来说，解放军能够高效、专业的承担起中国附近地区，并越来越多地承担起全球范围内的任务具有重要的政治意义。"</p>
+<p>
+<b>新的战略区域</b></p>
+<p>
+此外，中国军队里还有一些其他领域也可能发生变革。香港《南华早报》曾援引不愿意透露姓名的消息人士报道称，这份早已在预料之中的军队改革计划包括地理上的重组，将目前的７大军区重新分为４个战略区域。</p>
+<p>
+恩斯特龙和切斯都认为，这种战区的定义可以被看作为一种从国土防御到更加对外的战略转换。这种多样的对外战略部署是基于多种潜在威胁的考虑上产生的。</p>
+<p>
+<b>让军队缩编</b></p>
+<p>
+此外，中国领导层今年９月还公布了在接下来的两年里裁军３０万人的消息，而中国军队现有的预计规模已达２３０万人。"改革中国人民解放军是一个长久的过程。中国国家主席已经表现出了他不怕得罪人的态度。无论是他之前的江泽民或是胡锦涛都没敢走那么远，" 墨卡托中国研究中心的龙纳诚说。</p>
+<p>
+而恩斯特龙和切斯从军事角度指出，裁军很有可能会帮助解放军更好的集中资源，购买高尖端的军事装备，提高人员素质。"就像过去的做法一样，这３０万人有可能被转送至武警，或者通过自然的裁员被慢慢淘汰。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18880613/18692439" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18692439_401,00.png" alt="Infografik Rüstungswachstum in Asien Englisch" title="亚太地区部分国家2013至14年军费增加幅度对比"></a>
+<p>亚太地区部分国家2013至14年军费增加幅度对比</p>
+</div> <p>
+<b>"</b><b>任务为重</b><b>"</b><b>的解放军</b></p>
+<p>
+但为什么要有这么大的调整呢？"目的是简化解放军的组织结构，让它变得更加机动，更加以任务为重。这包括在未来有可能爆发战争的中国境外地区采取行动"， 香港浸会大学政治及国际关系学系教授高敬文（Jean Pierre Cabestan）如是说。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B8%AF%E5%AA%92%E4%B8%AD%E5%9B%BD%E5%86%9B%E9%98%9F%E6%94%B9%E9%9D%A9%E6%AD%A3%E5%BC%8F%E5%90%AF%E5%8A%A8/a-18874890" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">港媒：中国军队改革正式启动</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>香港媒体《南华早报》引述消息人士称，习近平主持军方高层会议正式宣布启动军队改革进程。此外，军中既得利益集团是否会对改革形成阻力引发外界关注。 (25.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E8%A3%81%E4%BB%80%E4%B9%88%E5%86%9B%E6%89%A9%E4%BB%80%E4%B9%88%E5%86%9B/a-18706137" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：裁什么军，扩什么军？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>习近平宣布裁军三十万人。时评人长平分析，武警部队将会扩充，表明中共将会强化对内镇压。 (10.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%86%9B%E6%96%B9%E8%AD%A6%E5%91%8A%E8%A3%81%E5%86%9B%E5%8F%AA%E6%98%AF%E5%BC%80%E5%A7%8B%E6%94%B9%E9%9D%A9%E4%BC%9A%E6%9B%B4%E9%9A%BE/a-18693066" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国军方警告"裁军只是开始、改革会更难"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家主席习近平在抗战70周年阅兵式上宣布裁军30万的消息后，军方警告说，中国军队的改革将面临困难和危险，因为这不仅需要思想上的彻底改变，还可能给特殊利益集团带来影响。 (04.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%B8%BE%E8%A1%8C%E9%98%85%E5%85%B5-%E5%B9%B6%E5%AE%A3%E5%B8%83%E5%B0%86%E8%A3%81%E5%86%9B30%E4%B8%87/a-18690987" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国举行阅兵 并宣布将裁军30万</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周四上午，中国在北京天安门广场举行阅兵式，纪念二战胜利70周年。这也是中国首次在国庆以外的时间举行阅兵。在阅兵式开始前，国家主席习近平还宣布中国将裁军30万。 (03.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>这位专家指出，中国军队仍然无法在它自认为需要的高水准上开展联合行动。而这有可能让其无法有效地完成一系列作战任务，包括反恐。高敬文教授称，人民解放军另一个潜在的"短板"就是它已经超过３０年没有参与过战争。"从来没有在一场真正的战争环境中经过考验，所以它的适应能力究竟有多强也仍待检验。"</p>
+<p>
+<b>改革的反对派？</b></p>
+<p>
+计划中的改革也将使党能继续保持对军队的严格掌控，这是一个非常复杂的过程。所以，分析人士认为这些改革会耗时长久，甚至需要几年的时间。</p>
+<p>
+因此，目前最重要的问题可能是在习近平大刀阔斧的改革下，中国军队会走向何方。龙纳诚指出，上周《解放军报》曾发文警告军队改革有可能令社会"不稳"。他表示，虽然这篇网络文章不久后就被删除，但外界的疑问依然存在：这支世界上最大规模的军队是否有本事抗衡中国最强势的一代领导人。</p>
+<p>
+在这个问题上，恩斯特龙和切斯的看法是，虽然中国军队的改革有可能面对反对的声音，但习近平的反腐运动也很有可能成为他促成改革的有力杠杆。</p>
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HDdC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：南方街头的彻底反对</a>
 </h2>
 <p>
@@ -441,7 +543,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HDF7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法俄表示将加强反恐军事合作</a>
 </h2>
@@ -657,46 +759,6 @@ rechts
 "只要有用就行。至少在生物科技领域，中国近来都尊崇这一信条。数以万计的科学家、实验员都在进行克隆试验。现在，有一个项目要出人意料地开始大规模生产：多个中国生物科技企业以及研究所要在天津的一个巨大的工厂里展开合作，克隆牲畜以及宠物。按照计划，第一年将会克隆10万头牛，此后的产量将提升到每年100万头以上。"</p>
 <p>
 作者回顾了数十年来中国不断增长的奶制品需求，并提到了中国目前对进口奶制品、牛肉的依赖。而在文章末尾，作者又指出，在中国，针对克隆动物的公众讨论并不多。"但在社交网站上，有人不无讽刺地说，国家要关心民众的福祉固然很不错，但是掌权者应该带头吃克隆肉。还有人说，天津先是祸害自己的民众，现在要祸害全国人民。就在这间克隆工厂厂址的附近，一座危险品仓库今年8月发生爆炸，造成165人丧生。"</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HD6X?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美或宣布对台军售</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据彭博社周三（11月25日）报道，美国政府将在巴黎气候峰会之后以及台湾1月中旬的大选前宣布10亿美元对台军售案，这将是4年多来美国首次对台军售。报道说，奥巴马政府尚未确定何时通知美国国会这项军售案，但美方已准备好大陆方面会对此做出强烈反应。</p>
-<p>
-据中国媒体报道，在本周四中国国防部举行的例行记者会上，有记者提及该消息，并询问中方将采取哪些应对措施。对此，国防部发言人吴谦上校说，"台湾问题事关中国的主权和领土完整，涉及中国核心利益。中方维护国家主权、领土完整的决心意志坚定不移。坚决反对任何国家向台湾出售武器，这是中方的一贯立场。"</p>
-<p>
-彭博社在报道中称，美国国会两大党都支持尽快落实对台军售案。美国参议院外交关系委员会民主党参议员本‧卡丁(Ben Cardin)及参议院军事委员会主席共和党麦凯恩（John McCain）上周已写信向奥巴马总统施压。奥巴马上任后以批准了120亿美元的对台军售，但上次军售距今也已四年。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18878289/17661014" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17661014_404,00.jpg" alt="Militärmanöver USA Thailand" title="美对台军售案可能包括两栖车"></a>
-<p>美对台军售案可能包括两栖车</p>
-</div> <p>
-<b>驱逐舰、两栖车</b></p>
-<p>
-彭博社记者罗金（Josh Rogin）在文中说，美国官员向他透露，军售清单尚未出炉，但华盛顿可能将向台北出售导弹驱逐舰、10多辆AAV7两栖车、1架新型AH-64阿帕契直升机以及刺针防空导弹、标枪反坦克导弹与拖式反坦克导弹。不过，战机不在此次军售之列。</p>
-<p>
-罗金预测，一旦美国宣布对台军售案，中国政府可能和以往一样取消和美国的一些军事交流或者对参与对台军售的美国国防企业采取制裁。但是，根据华盛顿一家研究所的分析，中方的这些措施都是暂时的，中美双方总是会恢复正常生意往来。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18878289/17584134" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17584134_404,00.jpg" alt="Apache Kampfhelikopter " title="AH-64阿帕契直升机"></a>
-<p>AH-64阿帕契直升机</p>
-</div> <p>
-<b>台湾表示欢迎</b></p>
-<p>
-台湾外交部发言人王佩玲本周四表示，欢迎美方持续依据《台湾关系法》及"六项保证"履行对台提供防卫性武器，维持台海和平稳定的承诺。但在美国政府部门未就个别军售案正式通知国会前，台方都不予评论。</p>
-<p>
-按照1979年生效的《与台湾关系法》以及1982年里根做出的"六项保证"，美国将不对停止对台军售设立期限，军售前也不会和中国商量。</p>
 
 </p>
 <p>
