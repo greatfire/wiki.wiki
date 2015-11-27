@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_nigeria_bombing" target="bbc-mirror">尼日利亚什叶派穆斯林遭自杀式炸弹攻击</a>
+</h2>
+<p>非洲国家尼日利亚北部卡诺州一个什叶派穆斯林的祈祷活动受到自杀式炸弹攻击，至少造成21人死亡。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151127_vid_climate_change" target="bbc-mirror">视频：气候变化倒底是怎么回事</a>
 </h2>
 <p>各国领导人，科学家和活动人士将在11月底聚集巴黎参加联合国气候变化会议， 希望达成具有约束性的应对措施。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>中国是世界上最大的温室气体排放国，没有中国的参与，全球控制温室气体的协议难以达成。中国的承诺到底是什么？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_paris_memorial_hollande_attacks" target="bbc-mirror">巴黎袭击：法国隆重仪式悼念罹难者</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_ana_climate_change_china" target="bbc-mirror">分析：巴黎峰会上的中国角色</a>
 </h2>
 <p>气候变化国际峰会将于11月30日至12月11日在巴黎召开。会议举行正值全球经济复苏乏力、新兴经济体努力谋求转型发展之际。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_china_rights_activist_guofeixiong" target="bbc-mirror">中国维权人士郭飞雄被判监禁六年</a>
-</h2>
-<p>中国广州市天河区法院周五宣判，维权人士郭飞雄被判监禁六年、孙德胜被判两年六个月、刘远东三年有期徒刑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

@@ -276,7 +276,7 @@ rechts
 巴黎政府迄今拒绝与阿萨德政权合作。不过，在发生巴黎恐袭事件后，奥朗德总统力图构建打击"伊斯兰国"国际联盟。本周四，奥朗德在莫斯科同俄罗斯总统普京就打击"伊斯兰国"事宜举行了磋商。为鼓励莫斯科参与国际社会共同打击"伊斯兰国"，法国政界近日有人建议，欧盟取消因俄罗斯吞并克里米亚半岛及其乌克兰政策而对之实施的制裁。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HDQi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐怖分子计划袭击多特蒙德？</a>
 </h2>
@@ -349,7 +349,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HDOw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">加拿大小姐：从没想过被列入中国的黑名单</a>
 </h2>
@@ -378,7 +378,7 @@ rechts
 世界小姐总决赛将于12月19日在三亚举行。中国官媒新华网本周初报道指，“随着美丽之冠绿卡2015年第65届世界小姐总决赛参赛佳丽的全部抵达，本届大赛举办地三亚现已正式进入世姐时间。”但报道并未提及林耶凡的事件。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HDOQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“黑色星期五” 沪指迎“股灾”后最大跌幅</a>
 </h2>
