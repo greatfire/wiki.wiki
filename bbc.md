@@ -87,7 +87,7 @@
 </h2>
 <p>著名的“清洁空气法案”60周年来临之际，人们呼吁出台一个新的清洁空气法，对付今天的的雾霾。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_turkey_russia_calming" target="bbc-mirror">土耳其试图缓解击落俄国战机危机</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>在台湾明年初举行的大选当中，成立不久的民国党引起了人们的注目，前不久说党员已经超过十万人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_turkish_journalists_charged" target="bbc-mirror">土耳其两位知名记者因武器报道被控间谍罪</a>
 </h2>
