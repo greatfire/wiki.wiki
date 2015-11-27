@@ -32,25 +32,25 @@
 </h2>
 <p>关于中共领导人内幕的“禁书”在香港主要书店已难见踪影。中央政府通过资本控股钳制出版自由；业内人士在高压下进行自我审查。                Lam Yik Fei for The New York Times                部分是由于内地游客被导游告知不允许携带禁书或杂志，专营中文禁书的1908书社经历了业务上的显著下滑。                                    Lam Yik Fei for The New York Times                    香港商务印书馆的十四家书店之一，这里不出售在中国被禁的书籍。     ...</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151023/c23hongkong/" target="nyt-mirror">香港绿色丧葬遭遇传统观念抵制</a>
 </h2>
 <p>随着人口增加，香港墓地空间日益不足。政府大力推广“绿色丧葬”，鼓励公众将骨灰撒在花园和大海里。但此举挑战传统观念，被认为“对死者不敬”，遭到民众和殡葬业抗议。                Lam Yik Fei for The New York Times                港人去位于香港北部的和合石坟场为亲人扫墓。                                    Lam Yik Fei for The New York Times                    和合石坟场内的骨灰堂。                                 ...</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151009/c09haze/" target="nyt-mirror">印尼烟雾污染再度危害邻国</a>
 </h2>
 <p>印度尼西亚棕榈油行业烧林垦荒造成的烟雾影响整个东南亚。印尼政府控制污染不力，与邻国互打嘴仗。公开的批评和诉讼无济于事。棕榈油、造纸等行业也互相指责推诿。                Wallace Woon/European Pressphoto Agency                新加坡的鱼尾狮公园，雾霾天里的观光客。由于印度尼西亚烧林垦荒，浓重烟雾笼罩着这个岛国，并已向马来西亚和泰国南部扩散。                                    Ulet Ifansasti/Getty Images                    印度尼西亚南苏门答腊省，...</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151101/c01chinalegal/" target="nyt-mirror">计划外的中国黑户：社会边缘人</a>
 </h2>
 <p>因为父母“超生”，李雪在出生后没有户口、身份证，不能上学，找不到工作，不能结婚。当局通过拒发身份证件惩罚超生家庭，让中国数百万“计划外”黑户成为社会边缘人。                ASSOCIATED PRESS                遂宁市的一名新生儿。中国现在允许夫妇生二胎。                                    Reuters                    富塘村墙上的标语写道，“全体公民要学法、知法、守法！独生子女光荣！”                    北京——22年来，李雪（音）活得像个幽灵，中国的一胎政策致使她远离主流...</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151127/c27russia/" target="nyt-mirror">战机事件让俄罗斯与土耳其撕破脸</a>
 </h2>
