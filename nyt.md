@@ -32,7 +32,7 @@
 </h2>
 <p>土耳其击落俄罗斯战机之后，两国关系面临全面破裂。俄罗斯威胁切断双边经贸关系，土耳其则坚持不道歉。法国苦心经营的反ISIS联盟遭遇挫折。                Pool photo by Stephane De Sakutin                俄罗斯总统普京（右）和法国总统奥朗德本周四在莫斯科会面。                                    Umit Bektas/Reuters                    土耳其总统埃尔多安在安卡拉对官员们说，保卫领空不被俄罗斯侵犯是土耳其的权利。                    莫斯科——俄罗...</p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151127/c27chinabase/" target="nyt-mirror">中国将在非洲之角建永久军用设施</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>中国的建筑质量问题和安全事故层出不穷，随着中国资本向海外扩张，好大喜功、决策草率、建设和监管马虎这些危险做法也可能被“出口”。                Jasper Rietman                                                                                            “就像核弹爆炸了一样，”卡车司机赵振诚告诉美联社记者，“我从没想过会看到这样的场景。”那是2015年8月12日深夜，在离北京138公里的天津，一座存有大量危险物品的货柜码头发生爆炸，共导致超过170人死亡。伤者数以百计。在中国的社...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151126/c26northkorea/" target="nyt-mirror">9名脱北者或遭中国强制遣返</a>
 </h2>
