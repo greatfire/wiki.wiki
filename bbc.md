@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151127_london_livingstone" target="bbc-mirror">伦敦前市长：前首相布莱尔要为“7·7事件”负责</a>
+</h2>
+<p>伦敦前市长利文斯通在BBC的一档节目中说，英国前首相布莱尔因为忽视了安全机构的警告，最终让伦敦发生了7·7爆炸事件。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/11/151127_science_ponds_everest" target="bbc-mirror">喜马拉雅冰川融化 威胁登山安全</a>
+</h2>
+<p>英国科学家研究显示，气候变化导致喜马拉雅山脉冰川湖扩大，增加登山的危险。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_tw_hung_hsiu-chu_not_election_legislation" target="bbc-mirror">国民党洪秀柱称不参选立法委员</a>
 </h2>
 <p>此前被国民党提名为总统候选人但后来又被撤换的洪秀柱，举行记者会说她将不接受新党提名参选下届立委，并会留在国民党内。</p>
@@ -57,7 +69,7 @@
 </h2>
 <p>贝尔格莱德最后一家“调味”香水店，给那些消费不起奢侈的人送去一点点情调和甜美。记者听大师讲历史变迁、说今日五味。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151127_press_shanghai_maths" target="bbc-mirror">英媒：上海老师教数学 英国孩子盼高分</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_turkish_journalists_charged" target="bbc-mirror">土耳其两位知名记者因武器报道被控间谍罪</a>
 </h2>
 <p>因在报道中宣称土耳其情报单位协助将武器运送给位于叙利亚的“伊斯兰国”武装，土耳其两名知名记者被控间谍罪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_miss_world_ban_china_hongkong" target="bbc-mirror">加拿大华裔世界小姐候选人香港转机被拒</a>
-</h2>
-<p>此前自称因批评中国的言论而未获邀请函前往三亚参赛的林耶凡在香港机场尝试转机时被拒绝登机。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_turkey_putin" target="bbc-mirror">普京：土耳其明知俄罗斯飞机仍将其击落</a>
-</h2>
-<p>俄罗斯反驳了土耳其关于击落飞机的说法，即土耳其不知道在叙利亚边界被击落的飞机属于俄罗斯。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
