@@ -27,7 +27,7 @@
 </h2>
 <p>英国工党领导人科尔宾（Jeremy Corbyn）写信给工党议员说他不能支持英国针对在叙利亚的所谓伊斯兰国的空袭。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_tanzania_workers_jailed" target="bbc-mirror">坦桑尼亚地方官把上班迟到官员关进监狱</a>
 </h2>
@@ -45,13 +45,13 @@
 </h2>
 <p>这个星期四（26日）是美国一年一度的感恩节，届时纽约将会有350万人参加感恩节的大游行庆祝活动，而纽约部署的警察人数也将创下纪录。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_russia_turkey_sactions" target="bbc-mirror">俄国将对土耳其采取大规模经济制裁</a>
 </h2>
 <p>俄国为报复土耳其击落俄罗斯战机，准备对土耳其采取大规模经济制裁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151126_china_citic_investage" target="bbc-mirror">中国最大券商中信证券遭证监会调查</a>
 </h2>
