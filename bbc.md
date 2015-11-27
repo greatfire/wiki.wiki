@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_taiwan_election_minkuotang" target="bbc-mirror">台湾大选：异军突起的新政党——民国党</a>
+</h2>
+<p>在台湾明年初举行的大选当中，成立不久的民国党引起了人们的注目，前不久说党员已经超过十万人。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_turkish_journalists_charged" target="bbc-mirror">土耳其两位知名记者因武器报道被控间谍罪</a>
 </h2>
 <p>因在报道中宣称土耳其情报单位协助将武器运送给位于叙利亚的“伊斯兰国”武装，土耳其两名知名记者被控间谍罪。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_us_taiwan_military_sale_2015" target="bbc-mirror">美或宣布对台10亿美元军售   中国表示“坚决反对”</a>
 </h2>
 <p>中国国防部星期四（11月26日）对有消息称美国将宣布10亿美元对台军售做出反应，表示“坚决反对任何国家向台湾出售武器”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151126_michael_jackson_neverland_sale" target="bbc-mirror">视频：迈克尔杰克逊的梦幻庄园“Neverland”</a>
-</h2>
-<p>已故流行天王迈克尔杰克逊位于美国加州的梦幻庄园“Neverland”，自今年五月开始，已登陆亚洲进行公开销售。这所价值超过1亿美金的豪宅地产包括了大别墅，数间客房，农场和湖泊。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
