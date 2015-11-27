@@ -21,7 +21,7 @@
 </h2>
 <p>在台湾明年初举行的大选当中，成立不久的民国党引起了人们的注目，前不久说党员已经超过十万人。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_turkish_journalists_charged" target="bbc-mirror">土耳其两位知名记者因武器报道被控间谍罪</a>
 </h2>
