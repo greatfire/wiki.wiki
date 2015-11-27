@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_taiwan_election_parties" target="bbc-mirror">台湾大选：小党出征、第三势力围剿大党</a>
+</h2>
+<p>台湾2016年总统与立法委员选举在立委的部分有许多年轻一代的候选人，他们的学历不低，充满理想主义色彩。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_taiwan_election_minkuotang" target="bbc-mirror">台湾大选：异军突起的新政党——民国党</a>
 </h2>
 <p>在台湾明年初举行的大选当中，成立不久的民国党引起了人们的注目，前不久说党员已经超过十万人。</p>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_us_taiwan_military_sale_2015" target="bbc-mirror">美或宣布对台军售   中国表示“坚决反对”</a>
-</h2>
-<p>中国国防部星期四（11月26日）对有消息称美国将宣布10亿美元对台军售做出反应，表示“坚决反对任何国家向台湾出售武器”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_us_taiwan_military_sale_2015" target="bbc-mirror">美或宣布对台10亿美元军售   中国表示“坚决反对”</a>
 </h2>
 <p>中国国防部星期四（11月26日）对有消息称美国将宣布10亿美元对台军售做出反应，表示“坚决反对任何国家向台湾出售武器”。</p>
 <p>
