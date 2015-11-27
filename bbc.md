@@ -21,7 +21,7 @@
 </h2>
 <p>此前被国民党提名为总统候选人但后来又被撤换的洪秀柱，举行记者会说她将不接受新党提名参选下届立委，并会留在国民党内。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151127_vid_taiwan_small_party" target="bbc-mirror">视频：台湾挑战两大政党的小党候选人</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>因在报道中宣称土耳其情报单位协助将武器运送给位于叙利亚的“伊斯兰国”武装，土耳其两名知名记者被控间谍罪。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_miss_world_ban_china_hongkong" target="bbc-mirror">加拿大华裔世界小姐候选人香港转机被拒</a>
 </h2>
