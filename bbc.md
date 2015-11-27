@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_miss_world_ban_china_hongkong" target="bbc-mirror">加拿大华裔世界小姐候选人香港转机被拒</a>
+</h2>
+<p>此前自称因批评中国的言论而未获邀请函前往三亚参赛的林耶凡在香港机场尝试转机时被拒绝登机。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_turkey_putin" target="bbc-mirror">普京：土耳其明知俄罗斯飞机仍将其击落</a>
 </h2>
 <p>俄罗斯反驳了土耳其关于击落飞机的说法，即土耳其不知道在叙利亚边界被击落的飞机属于俄罗斯。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151126_michael_jackson_neverland_sale" target="bbc-mirror">视频：迈克尔杰克逊的梦幻庄园“Neverland”</a>
 </h2>
 <p>已故流行天王迈克尔杰克逊位于美国加州的梦幻庄园“Neverland”，自今年五月开始，已登陆亚洲进行公开销售。这所价值超过1亿美金的豪宅地产包括了大别墅，数间客房，农场和湖泊。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_koreans_talk" target="bbc-mirror">朝韩举行罕见会谈寻求改善关系</a>
-</h2>
-<p>朝鲜和韩国的官员在非军事区域进行罕见会谈，希望改善双方长期僵持的关系。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
