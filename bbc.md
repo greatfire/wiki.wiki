@@ -27,7 +27,7 @@
 </h2>
 <p>因在报道中宣称土耳其情报单位协助将武器运送给位于叙利亚的“伊斯兰国”武装，土耳其两名知名记者被控间谍罪。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_miss_world_ban_china_hongkong" target="bbc-mirror">加拿大华裔世界小姐候选人香港转机被拒</a>
 </h2>
