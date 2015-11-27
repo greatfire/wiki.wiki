@@ -395,7 +395,7 @@
 此前北京将中国2014年GDP增长率从原来公布的7.4%调低到7.3%，这是24年来的最低水平。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HDIp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德防长为军事参与打击"伊斯兰国"作辩护</a>
 </h2>
