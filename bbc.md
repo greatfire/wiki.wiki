@@ -75,7 +75,7 @@
 </h2>
 <p>BBC和特邀专家分析认为，首相卡梅伦有关空袭导致伊斯兰国丧失领土的说法不准确。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151127_coc_mao_ning_took_drug" target="bbc-mirror">大家谈中国：毛宁吸毒被抓，“涛声”无法“依旧”</a>
 </h2>
