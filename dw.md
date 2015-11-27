@@ -417,7 +417,7 @@ rechts
 下周二，中国官方的制造业商务活动指数月度报告将公布。路透社进行的调查显示，外界普遍预计该指数将连续四个月出现下滑，显示世界第二大经济体依然没有摆脱衰退的阴影。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HDNc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：  德国不愿作壁上观</a>
 </h2>
