@@ -33,7 +33,7 @@
 </h2>
 <p>俄罗斯外交部长拉夫罗夫在莫斯科同叙利亚外交部长穆阿利姆举行会谈之后向媒体宣布了取消对土耳其公民免签证待遇的决定。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_japan_boats_bodies" target="bbc-mirror">日本沿海漂泊木船上发现腐烂尸体</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>上海的数学老师能给英国孩子带来什么？中国在国际角力中最强大的武器是什么？这是今天英国报刊上可圈可点的文章。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_china_schinasea_resolving_way" target="bbc-mirror">观点：第三方仲裁是解决领土领海争端的唯一合法手段</a>
 </h2>
