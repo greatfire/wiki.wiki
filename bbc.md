@@ -69,7 +69,7 @@
 </h2>
 <p>王宝萱是绿党与社会民主党桃园市第一选区（龟山、芦竹）的立法委员候选人，挑战国民党和民进党，能否成功？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_world_is_territory" target="bbc-mirror">分析：空袭是否使IS领土缩水？</a>
 </h2>
