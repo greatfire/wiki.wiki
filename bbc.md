@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151127_britain_focus_london_smog" target="bbc-mirror">漫话英伦：伦敦面临21世纪“大雾霾”威胁</a>
+</h2>
+<p>著名的“清洁空气法案”60周年来临之际，人们呼吁出台一个新的清洁空气法，对付今天的的雾霾。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151127_china_share_market" target="bbc-mirror">中国主要券商先后被查 沪深股市大跌</a>
 </h2>
 <p>由于中国主要证券公司中信、国信先后被查，中国股市周五（27日）显著下滑，其中证券股跌幅最大。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>中国广州市天河区法院周五宣判，维权人士郭飞雄被判监禁六年、孙德胜被判两年六个月、刘远东三年有期徒刑。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_taiwan_election_parties" target="bbc-mirror">台湾大选：小党出征、第三势力围剿大党</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>因在报道中宣称土耳其情报单位协助将武器运送给位于叙利亚的“伊斯兰国”武装，土耳其两名知名记者被控间谍罪。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_miss_world_ban_china_hongkong" target="bbc-mirror">加拿大华裔世界小姐候选人香港转机被拒</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>俄罗斯反驳了土耳其关于击落飞机的说法，即土耳其不知道在叙利亚边界被击落的飞机属于俄罗斯。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_saudi_execute" target="bbc-mirror">报道称沙特将处决大批犯人 人权组织关切</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_twletter_election_three_candidates" target="bbc-mirror">台湾来鸿：三位副手能为总统选情，加（减）多少分？</a>
 </h2>
 <p>相较于过去总统大选，这次三组总统候选人不约而同，在最后一刻才公布了自己的副手人选，陈建仁、王如玄、徐欣莹，能为他们的搭档，产生什么样的作用？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_china_military_reform" target="bbc-mirror">中国宣布军改 或将触及多部门利益</a>
-</h2>
-<p>此次改革将通过调整军委总部体制、实行军委多部门制，组建陆军领导机构、健全军兵种领导管理体制等举措，构建军委——战区——部队的作战指挥体系和军委——军种——部队的领导管理体系。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
