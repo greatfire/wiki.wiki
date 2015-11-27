@@ -51,7 +51,7 @@
 </h2>
 <p>台湾民进党总统参选人蔡英文以及副总统参选人陈建仁在期限最后一天正式登记成为候选人，她表示让台湾恢复自信是他们的责任。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_taiwan_election_minkuotang" target="bbc-mirror">台湾大选：异军突起的新政党——民国党</a>
 </h2>
