@@ -111,7 +111,7 @@
 </h2>
 <p>由于中国主要证券公司中信、国信先后被查，中国股市周五（27日）显著下滑，其中证券股跌幅最大。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_ana_climate_change_china" target="bbc-mirror">分析：巴黎峰会上的中国角色</a>
 </h2>
