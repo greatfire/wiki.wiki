@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_china_schinasea_resolving_way" target="bbc-mirror">观点：第三方仲裁是解决领土领海争端的唯一合法手段</a>
+</h2>
+<p>仲裁，有理说理，谁主张谁举证。国际贸易中的争端大多是通过仲裁解决的。为什么政治领域就不行呢？主权本来就不是一成不变的。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151127_china_share_market" target="bbc-mirror">中国主要券商先后被查 沪深股市大跌</a>
 </h2>
 <p>由于中国主要证券公司中信、国信先后被查，中国股市周五（27日）显著下滑，其中证券股跌幅最大。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_china_military_reform" target="bbc-mirror">中国宣布军改 或将触及多部门利益</a>
 </h2>
 <p>此次改革将通过调整军委总部体制、实行军委多部门制，组建陆军领导机构、健全军兵种领导管理体制等举措，构建军委——战区——部队的作战指挥体系和军委——军种——部队的领导管理体系。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151126_press_review" target="bbc-mirror">英媒：英国议会的“毛主席语录”风波</a>
-</h2>
-<p>星期四（26日）英国的主要报纸都报道了英国反对党工党影子财政大臣麦克唐奈在议会辩论时引用中共前领导人毛泽东的“小红宝书”的消息。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
