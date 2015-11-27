@@ -69,7 +69,7 @@
 </h2>
 <p>安卡拉面对各方压力，在击落俄国战机问题上开始缓和口径，但仍拒绝道歉。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151127_china_share_market" target="bbc-mirror">中国主要券商先后被查 沪深股市大跌</a>
 </h2>
