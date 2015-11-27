@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_turkey_russia_calming" target="bbc-mirror">土耳其试图缓解击落俄国战机危机</a>
+</h2>
+<p>安卡拉面对各方压力，在击落俄国战机问题上开始缓和口径，但仍拒绝道歉。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151127_china_share_market" target="bbc-mirror">中国主要券商先后被查 沪深股市大跌</a>
 </h2>
 <p>由于中国主要证券公司中信、国信先后被查，中国股市周五（27日）显著下滑，其中证券股跌幅最大。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_cameron_syria_strike" target="bbc-mirror">卡梅伦称空袭叙利亚符合英国国家利益</a>
 </h2>
 <p>英国首相卡梅伦说，对叙利亚的伊斯兰国激进分子实施空袭符合英国的国家利益。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_twletter_election_three_candidates" target="bbc-mirror">台湾来鸿：三位副手能为总统选情，加（减）多少分？</a>
-</h2>
-<p>相较于过去总统大选，这次三组总统候选人不约而同，在最后一刻才公布了自己的副手人选，陈建仁、王如玄、徐欣莹，能为他们的搭档，产生什么样的作用？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
