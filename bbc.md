@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_turkey_russia_visa" target="bbc-mirror">俄国宣布取消对土耳其公民免签证待遇</a>
+</h2>
+<p>俄罗斯外交部长拉夫罗夫在莫斯科同叙利亚外交部长穆阿利姆举行会谈之后向媒体宣布了取消对土耳其公民免签证待遇的决定。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_japan_boats_bodies" target="bbc-mirror">日本沿海漂泊木船上发现腐烂尸体</a>
 </h2>
 <p>日本沿海发现11艘船只在漂泊，上面有腐烂的尸体，日本官员正在对事件展开调查。海岸警卫队一名发言人说，10月到11月期间，在这些漂泊的木船上发现了大约20具尸体。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>王宝萱是绿党与社会民主党桃园市第一选区（龟山、芦竹）的立法委员候选人，挑战国民党和民进党，能否成功？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_world_is_territory" target="bbc-mirror">分析：空袭是否使IS领土缩水？</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>巴黎袭击两周，法国隆重悼念130罹难者；总统奥朗德发誓“根除”伊斯兰国。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151127_fooc_the_last_perfum_belgrade" target="bbc-mirror">记者来鸿：闻香识人—听大师说古论今</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>仲裁，有理说理，谁主张谁举证。国际贸易中的争端大多是通过仲裁解决的。为什么政治领域就不行呢？主权本来就不是一成不变的。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151127_britain_focus_london_smog" target="bbc-mirror">漫话英伦：伦敦面临21世纪“大雾霾”威胁</a>
 </h2>
@@ -123,17 +129,11 @@
 </h2>
 <p>台湾2016年总统与立法委员选举在立委的部分有许多年轻一代的候选人，他们的学历不低，充满理想主义色彩。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_tsai_ing-wen_registration" target="bbc-mirror">台湾大选：蔡英文陈建仁正式登记参选</a>
 </h2>
 <p>台湾民进党总统参选人蔡英文以及副总统参选人陈建仁在期限最后一天正式登记成为候选人，她表示让台湾恢复自信是他们的责任。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_taiwan_election_minkuotang" target="bbc-mirror">台湾大选：异军突起的新政党——民国党</a>
-</h2>
-<p>在台湾明年初举行的大选当中，成立不久的民国党引起了人们的注目，前不久说党员已经超过十万人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
