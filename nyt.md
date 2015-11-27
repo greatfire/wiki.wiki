@@ -32,7 +32,7 @@
 </h2>
 <p>关于中共领导人内幕的“禁书”在香港主要书店已难见踪影。中央政府通过资本控股钳制出版自由；业内人士在高压下进行自我审查。                Lam Yik Fei for The New York Times                部分是由于内地游客被导游告知不允许携带禁书或杂志，专营中文禁书的1908书社经历了业务上的显著下滑。                                    Lam Yik Fei for The New York Times                    香港商务印书馆的十四家书店之一，这里不出售在中国被禁的书籍。     ...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151023/c23hongkong/" target="nyt-mirror">香港绿色丧葬遭遇传统观念抵制</a>
 </h2>
@@ -140,7 +140,7 @@
 </h2>
 <p>专注中国反恐政策的国际关系专家克里斯蒂娜·林认为，中国正在寻求更加积极地参与全球反恐合作，同时，在海外恐怖主义事件的影响下，其新疆政策也会加强。                Habibou Kouyate/Agence France-Presse — Getty Images                安全部队将一名男女子从马里巴马科的丽笙酒店营救出来。上周，在这里发生的恐怖袭击造成至少19人死亡，包括三名中国人。                                    Courtesy of Christina Lin                    克里斯蒂娜·林...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151126/c26turkey/" target="nyt-mirror">土耳其为何击落俄罗斯战机？</a>
 </h2>

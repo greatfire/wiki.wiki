@@ -27,7 +27,7 @@
 </h2>
 <p>著名的“清洁空气法案”60周年来临之际，人们呼吁出台一个新的清洁空气法，对付今天的的雾霾。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151127_china_share_market" target="bbc-mirror">中国主要券商先后被查 沪深股市大跌</a>
 </h2>
