@@ -30,7 +30,7 @@
 </h2>
 <p>「韩国电影《深情触摸》片段」想看全片？so easy#武汉生活#<br><img src="http://ww2.sinaimg.cn/large/006gDiumgw1eyex61mxh0g309w05knpd.gif"></p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3913571413262652" target="freeweibo-mirror">SPAM 祝福高瑜！//@山高路远N://@爱-花之-人：回…</a>
 </h2>
