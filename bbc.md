@@ -63,7 +63,7 @@
 </h2>
 <p>英国工党领导人科尔宾（Jeremy Corbyn）写信给工党议员说他不能支持英国针对在叙利亚的所谓伊斯兰国的空袭。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_tanzania_workers_jailed" target="bbc-mirror">坦桑尼亚地方官把上班迟到官员关进监狱</a>
 </h2>
