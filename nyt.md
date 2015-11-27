@@ -140,7 +140,7 @@
 </h2>
 <p>土耳其击落俄战机的背后，隐藏着两国复杂尖锐的矛盾。俄罗斯打击叙利亚反政府军，破坏了土耳其推翻阿萨德的计划。俄军轰炸土库曼人也让土耳其愤怒。                Ozan Kose/Agence France-Presse — Getty Images                本周二，抗议者聚集在伊斯坦布尔的俄罗斯领事馆外面。土耳其曾多次召见俄罗斯大使，抱怨俄罗斯在其边境附近对叙利亚的空袭。                                    Reuters                    周二，持有手持防控武器的叙利亚土库曼战士在叙利亚靠近土耳其边境的村...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151126/c26up-tech/" target="nyt-mirror">当硅谷不再年轻，为工作不能不顾家</a>
 </h2>
