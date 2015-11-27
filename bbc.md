@@ -21,7 +21,7 @@
 </h2>
 <p>台湾2016年总统与立法委员选举在立委的部分有许多年轻一代的候选人，他们的学历不低，充满理想主义色彩。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_taiwan_election_minkuotang" target="bbc-mirror">台湾大选：异军突起的新政党——民国党</a>
 </h2>
@@ -39,13 +39,13 @@
 </h2>
 <p>此前自称因批评中国的言论而未获邀请函前往三亚参赛的林耶凡在香港机场尝试转机时被拒绝登机。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_turkey_putin" target="bbc-mirror">普京：土耳其明知俄罗斯飞机仍将其击落</a>
 </h2>
 <p>俄罗斯反驳了土耳其关于击落飞机的说法，即土耳其不知道在叙利亚边界被击落的飞机属于俄罗斯。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_saudi_execute" target="bbc-mirror">报道称沙特将处决大批犯人 人权组织关切</a>
 </h2>
