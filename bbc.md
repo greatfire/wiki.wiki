@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_turkish_journalists_charged" target="bbc-mirror">土耳其两位知名记者因武器报道被控间谍罪</a>
+</h2>
+<p>因在报道中宣称土耳其情报单位协助将武器运送给位于叙利亚的“伊斯兰国”武装，土耳其两名知名记者被控间谍罪。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_turkey_putin" target="bbc-mirror">普京：土耳其明知俄罗斯飞机仍将其击落</a>
+</h2>
+<p>俄罗斯反驳了土耳其关于击落飞机的说法，即土耳其不知道在叙利亚边界被击落的飞机属于俄罗斯。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_saudi_execute" target="bbc-mirror">报道称沙特将处决大批犯人 人权组织关切</a>
 </h2>
 <p>据沙特阿拉伯媒体报道说，沙特当局将很快处决五十多名犯有恐怖罪行的罪犯，但人权组织对这一消息深表关切。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>英国工党领导人科尔宾（Jeremy Corbyn）写信给工党议员说他不能支持英国针对在叙利亚的所谓伊斯兰国的空袭。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_tanzania_workers_jailed" target="bbc-mirror">坦桑尼亚地方官把上班迟到官员关进监狱</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_koreans_talk" target="bbc-mirror">朝韩举行罕见会谈寻求改善关系</a>
 </h2>
 <p>朝鲜和韩国的官员在非军事区域进行罕见会谈，希望改善双方长期僵持的关系。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_taiwan_election_hung_hsiu_chu_legislator" target="bbc-mirror">台湾大选：幕僚透露洪秀柱考虑参选立法委员</a>
-</h2>
-<p>遭国民党党内撤换下总统参选人身份的洪秀柱以立法院副院长身份辅选，幕僚周三透露，洪有意角逐立法委员选举，可能与朱立伦派系成员同区竞选。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151126_scmp_statement" target="bbc-mirror">《南华早报》公告确认第三方收购</a>
-</h2>
-<p>《南华早报》集团有限公司周三晚间在香港证交所发表公告，确认可能进行涉及媒体业务的交易，公告没有提及收购方的具体名字。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
