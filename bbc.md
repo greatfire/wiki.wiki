@@ -51,7 +51,7 @@
 </h2>
 <p>在台湾明年初举行的大选当中，成立不久的民国党引起了人们的注目，前不久说党员已经超过十万人。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_turkish_journalists_charged" target="bbc-mirror">土耳其两位知名记者因武器报道被控间谍罪</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>据沙特阿拉伯媒体报道说，沙特当局将很快处决五十多名犯有恐怖罪行的罪犯，但人权组织对这一消息深表关切。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151126_corbyn_against_attack" target="bbc-mirror">英国工党领袖不支持英国空袭伊斯兰国</a>
 </h2>
