@@ -51,7 +51,7 @@
 </h2>
 <p>俄国为报复土耳其击落俄罗斯战机，准备对土耳其采取大规模经济制裁。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151126_china_citic_investage" target="bbc-mirror">中国最大券商中信证券遭证监会调查</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>相较于过去总统大选，这次三组总统候选人不约而同，在最后一刻才公布了自己的副手人选，陈建仁、王如玄、徐欣莹，能为他们的搭档，产生什么样的作用？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_china_military_reform" target="bbc-mirror">中国宣布军改 或将触及多部门利益</a>
 </h2>
