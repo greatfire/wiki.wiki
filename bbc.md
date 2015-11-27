@@ -39,7 +39,7 @@
 </h2>
 <p>英国科学家研究显示，气候变化导致喜马拉雅山脉冰川湖扩大，增加登山的危险。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_tw_hung_hsiu-chu_not_election_legislation" target="bbc-mirror">国民党洪秀柱称不参选立法委员</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>毛宁作为娱乐圈人士，外表俊朗，又是知名人物，本多做社会公益事业，成为社会的正面典型。哪知却因为吸毒而滑向了深渊。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151127_video_china_climate_change_promise" target="bbc-mirror">动漫视频：中国对气候变化做出了哪些承诺？</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>上海的数学老师能给英国孩子带来什么？中国在国际角力中最强大的武器是什么？这是今天英国报刊上可圈可点的文章。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_china_schinasea_resolving_way" target="bbc-mirror">观点：第三方仲裁是解决领土领海争端的唯一合法手段</a>
 </h2>
