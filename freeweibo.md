@@ -32,6 +32,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="https://freeweibo.com/weibo/3913779316317978" target="freeweibo-mirror">//@逆风蝴蝶://@烹肘:若有人带刀带枪上飞机被拒绝，是不…</a>
+</h2>
+<p>//@逆风蝴蝶://@烹肘:若有人带刀带枪上飞机被拒绝，是不是也要质疑全世界都对管治没信心？？如此不安分的找事的，拦下就说明对了。//@三思柯南:哈哈哈，南华早报真逗，为啥在倒数第5段才说出她是轮子的人，南华早报是否对读者没有信心？<br><br>RE: 【加国世姐在港被拒登机赴三亚：对自己的管治没信心吗？】曾公开批评中国人权状况的世界小姐加拿大赛区冠军林耶凡（Anastasia Lin），昨日被拒绝在香港机场登上前往海南三亚的飞机，海南官员告知其“不符合落地签证的资格”。她则反问中国政府是否对管治没有信心。http://t.cn/RUrDCLY<br><img src="http://ww3.sinaimg.cn/large/9dcb59c7jw1eyfdxdurwoj20by2l2txj.jpg"></p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3913758340127787" target="freeweibo-mirror">SPAM [笑cry][笑cry]</a>
 </h2>
 <p>SPAM [笑cry][笑cry]<br><br>RE: 韩国的卫生间还是蛮干净的，这要是在国内，卫生间都被各种小广告占满了吧……[喵喵]剧情看图不动点大GET方式看图五[抓狂]<br><img src="http://ww2.sinaimg.cn/large/006b4LjVgw1eyfctov5a9g309c07s7wj.gif"></p>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3913425329157600" target="freeweibo-mirror">#成都爆炸#全城听到巨响，来报一下坐标，你在哪里？听到爆炸声…</a>
 </h2>
 <p>#成都爆炸#全城听到巨响，来报一下坐标，你在哪里？听到爆炸声没？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3913423903833292" target="freeweibo-mirror">SPAM No zuo No die</a>
-</h2>
-<p>SPAM No zuo No die<br><br>RE: ISIS、意思意思！發生在深圳龍崗的事！<br><img src="http://ww4.sinaimg.cn/large/5937c055jw1eye7bxarkmj20er0hsn0k.jpg"></p>
 <p>
 	<small> ============== 1天前</small>
 </p>
