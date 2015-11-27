@@ -45,7 +45,7 @@
 </h2>
 <p>这个星期四（26日）是美国一年一度的感恩节，届时纽约将会有350万人参加感恩节的大游行庆祝活动，而纽约部署的警察人数也将创下纪录。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_russia_turkey_sactions" target="bbc-mirror">俄国将对土耳其采取大规模经济制裁</a>
 </h2>
