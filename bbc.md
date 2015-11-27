@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_tw_hung_hsiu-chu_not_election_legislation" target="bbc-mirror">国民党洪秀柱称不参选立法委员</a>
+</h2>
+<p>此前被国民党提名为总统候选人但后来又被撤换的洪秀柱，举行记者会说她将不接受新党提名参选下届立委，并会留在国民党内。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151127_vid_taiwan_small_party" target="bbc-mirror">视频：台湾挑战两大政党的小党候选人</a>
 </h2>
 <p>王宝萱是绿党与社会民主党桃园市第一选区（龟山、芦竹）的立法委员候选人，挑战国民党和民进党，能否成功？</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_turkey_putin" target="bbc-mirror">普京：土耳其明知俄罗斯飞机仍将其击落</a>
 </h2>
 <p>俄罗斯反驳了土耳其关于击落飞机的说法，即土耳其不知道在叙利亚边界被击落的飞机属于俄罗斯。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_saudi_execute" target="bbc-mirror">报道称沙特将处决大批犯人 人权组织关切</a>
-</h2>
-<p>据沙特阿拉伯媒体报道说，沙特当局将很快处决五十多名犯有恐怖罪行的罪犯，但人权组织对这一消息深表关切。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
