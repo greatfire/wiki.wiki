@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151127_vid_taiwan_small_party" target="bbc-mirror">视频：台湾挑战两大政党的小党候选人</a>
+</h2>
+<p>王宝萱是绿党与社会民主党桃园市第一选区（龟山、芦竹）的立法委员候选人，挑战国民党和民进党，能否成功？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151127_coc_mao_ning_took_drug" target="bbc-mirror">大家谈中国：毛宁吸毒被抓，“涛声”无法“依旧”</a>
 </h2>
 <p>毛宁作为娱乐圈人士，外表俊朗，又是知名人物，本多做社会公益事业，成为社会的正面典型。哪知却因为吸毒而滑向了深渊。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>台湾民进党总统参选人蔡英文以及副总统参选人陈建仁在期限最后一天正式登记成为候选人，她表示让台湾恢复自信是他们的责任。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_taiwan_election_minkuotang" target="bbc-mirror">台湾大选：异军突起的新政党——民国党</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_tanzania_workers_jailed" target="bbc-mirror">坦桑尼亚地方官把上班迟到官员关进监狱</a>
 </h2>
 <p>坦桑尼亚首都达累斯萨拉姆北部基农多尼区（Kinondoni）区长马孔达（Paul Makonda）命令警察把这些开会迟到的官员抓了起来。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151126_china_military_commentry" target="bbc-mirror">观点：中国军事体制改革的两大重心</a>
-</h2>
-<p>习近平在最新举行的中央军委改革会议上的讲话呈现了人们期待已久的军事改革框架和路线图，标志着本轮军事改革的启动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
