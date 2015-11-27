@@ -33,7 +33,7 @@
 </h2>
 <p>伦敦前市长利文斯通在BBC的一档节目中说，英国前首相布莱尔因为忽视了安全机构的警告，最终让伦敦发生了7·7爆炸事件。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/11/151127_science_ponds_everest" target="bbc-mirror">喜马拉雅冰川融化 威胁登山安全</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>此前被国民党提名为总统候选人但后来又被撤换的洪秀柱，举行记者会说她将不接受新党提名参选下届立委，并会留在国民党内。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151127_vid_taiwan_small_party" target="bbc-mirror">视频：台湾挑战两大政党的小党候选人</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>BBC和特邀专家分析认为，首相卡梅伦有关空袭导致伊斯兰国丧失领土的说法不准确。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151127_coc_mao_ning_took_drug" target="bbc-mirror">大家谈中国：毛宁吸毒被抓，“涛声”无法“依旧”</a>
 </h2>
@@ -111,13 +111,13 @@
 </h2>
 <p>由于中国主要证券公司中信、国信先后被查，中国股市周五（27日）显著下滑，其中证券股跌幅最大。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_ana_climate_change_china" target="bbc-mirror">分析：巴黎峰会上的中国角色</a>
 </h2>
 <p>气候变化国际峰会将于11月30日至12月11日在巴黎召开。会议举行正值全球经济复苏乏力、新兴经济体努力谋求转型发展之际。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_china_rights_activist_guofeixiong" target="bbc-mirror">中国维权人士郭飞雄被判监禁六年</a>
 </h2>
