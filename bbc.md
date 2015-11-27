@@ -105,7 +105,7 @@
 </h2>
 <p>仲裁，有理说理，谁主张谁举证。国际贸易中的争端大多是通过仲裁解决的。为什么政治领域就不行呢？主权本来就不是一成不变的。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151127_britain_focus_london_smog" target="bbc-mirror">漫话英伦：伦敦面临21世纪“大雾霾”威胁</a>
 </h2>
