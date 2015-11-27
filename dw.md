@@ -259,7 +259,7 @@ rechts
 《图片报》报道说，在11月初，可能有人通过互联网在德国的一位军火商那里定订购了四支卡拉什尼科夫步枪（Kalaschnikow）。购买日期是11月7日。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HDR1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国不反对叙政府军参与打击"伊斯兰国"</a>
 </h2>
