@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_world_is_territory" target="bbc-mirror">分析：空袭是否使IS领土缩水？</a>
+</h2>
+<p>BBC和特邀专家分析认为，首相卡梅伦有关空袭导致伊斯兰国丧失领土的说法不准确。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151127_coc_mao_ning_took_drug" target="bbc-mirror">大家谈中国：毛宁吸毒被抓，“涛声”无法“依旧”</a>
 </h2>
 <p>毛宁作为娱乐圈人士，外表俊朗，又是知名人物，本多做社会公益事业，成为社会的正面典型。哪知却因为吸毒而滑向了深渊。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>安卡拉面对各方压力，在击落俄国战机问题上开始缓和口径，但仍拒绝道歉。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151127_china_share_market" target="bbc-mirror">中国主要券商先后被查 沪深股市大跌</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151126_saudi_execute" target="bbc-mirror">报道称沙特将处决大批犯人 人权组织关切</a>
 </h2>
 <p>据沙特阿拉伯媒体报道说，沙特当局将很快处决五十多名犯有恐怖罪行的罪犯，但人权组织对这一消息深表关切。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151126_corbyn_against_attack" target="bbc-mirror">英国工党领袖不支持英国空袭伊斯兰国</a>
-</h2>
-<p>英国工党领导人科尔宾（Jeremy Corbyn）写信给工党议员说他不能支持英国针对在叙利亚的所谓伊斯兰国的空袭。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
