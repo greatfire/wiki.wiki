@@ -21,13 +21,13 @@
 </h2>
 <p>各国领导人，科学家和活动人士将在11月底聚集巴黎参加联合国气候变化会议， 希望达成具有约束性的应对措施。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_paris_attacks_sixth_suspect" target="bbc-mirror">比利时起诉巴黎袭击案第六名嫌疑人</a>
 </h2>
 <p>比利时当局说，涉嫌巴黎攻击事件的第六名嫌疑人已经被正式以恐怖谋杀罪起诉。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_turkey_russia_visa" target="bbc-mirror">俄国宣布取消对土耳其公民免签证待遇</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>巴黎袭击两周，法国隆重悼念130罹难者；总统奥朗德发誓“根除”伊斯兰国。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151127_fooc_the_last_perfum_belgrade" target="bbc-mirror">记者来鸿：闻香识人—听大师说古论今</a>
 </h2>
