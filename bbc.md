@@ -21,7 +21,7 @@
 </h2>
 <p>台湾2016年总统与立法委员选举在立委的部分有许多年轻一代的候选人，他们的学历不低，充满理想主义色彩。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_taiwan_election_minkuotang" target="bbc-mirror">台湾大选：异军突起的新政党——民国党</a>
 </h2>
