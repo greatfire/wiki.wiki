@@ -29,11 +29,17 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_tsai_ing-wen_registration" target="bbc-mirror">台湾大选：蔡英文陈建仁正式登记参选</a>
+</h2>
+<p>台湾民进党总统参选人蔡英文以及副总统参选人陈建仁在期限最后一天正式登记成为候选人，她表示让台湾恢复自信是他们的责任。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_taiwan_election_minkuotang" target="bbc-mirror">台湾大选：异军突起的新政党——民国党</a>
 </h2>
 <p>在台湾明年初举行的大选当中，成立不久的民国党引起了人们的注目，前不久说党员已经超过十万人。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_turkish_journalists_charged" target="bbc-mirror">土耳其两位知名记者因武器报道被控间谍罪</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151126_fooc_oasis_uncertain_world" target="bbc-mirror">记者来鸿：俄国星城—乱世中的绿洲</a>
 </h2>
 <p>莫斯科郊外有个神奇的地方：一代代宇航员从这里飞向太空。来参观，最好不提俄国现在的那些窘事：叙利亚、制裁、兴奋剂……</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151126_googlehanout_trailer_climate_change" target="bbc-mirror">视频节目预告:巴黎气候峰会你怎么看？</a>
-</h2>
-<p>有195国和欧盟的领导人出席的联合国气候变化巴黎峰会即将于下周一开幕。BBC中文网本周五（11月27日）邀请在中国、印度和英国的数位人士就此进行一次谷歌环聊视频讨论。欢迎参与和收看。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
