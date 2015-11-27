@@ -17,6 +17,59 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HDkj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国和西方之间的鸿沟</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周四，北京司法机关对中国记者高瑜进行二审判决引发国际关注。周五（11月27日），瑞士《新苏黎世报》就北京法院对高瑜的二审判决发表了一篇题为"担心形象受损"（Angst vor Imageverlust）的文章。作者称："周四，身陷囹圄和患有重病的高瑜经历了跌宕起伏的一天。先是北京最高法院拒绝出于人道停止对其关押，仅将一审刑期7
+<a href="http://dw.com/zh/%E9%AB%98%E7%91%9C%E6%A1%88%E7%BB%88%E5%AE%A1%E6%94%B9%E5%88%A4%E4%BA%94%E5%B9%B4/a-18876809">减少到5年</a>
+。但是当天晚上，北京第三中级人民法院又宣布，因医院检查确诊高瑜身患有严重疾病，决定对她其暂予监外执行。"</p>
+<p>
+《新苏黎世报》的文章作者认为，"医院的诊断以及对高瑜暂时监外执行的判决也可以解释为是中国当权者担心身患重病的高难以将'牢底坐穿'。这位知名
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E4%B8%80%E7%A7%8D%E5%AE%BD%E6%81%95%E5%B9%B6%E9%9D%9E%E5%B9%B3%E5%8F%8D/a-18878810">记者的命运</a>
+在国际上引起高度关注，令中国的声誉受损。本周，德国联邦政府人权政策和人道主义援助专员施特雷塞尔（ Christoph Strässer）在中德人权对话的框架内谈到高瑜一案并要求中国政府出于人道释放高瑜。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18880781/17602280" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17602280_404,00.jpg" alt="Cinesche Journalistin Gao Yu" title="高瑜二审判决引起全世界关注"></a>
+<p>高瑜二审判决引起全世界关注</p>
+</div>
+<p><br><br>
+"在过去的数年中，中国一再发生被关押或者提前释放的异议人士因在狱中健康状况受损而死亡的事件。今年7月，因'恐怖主义和煽动分裂'被判终身监禁的西藏僧侣丹增德勒仁波切（Tenzin Delek Rinpoche）便在狱中与世长辞。</p>
+<p>
+<br>
+去年3月，人权活动家曹顺利也因在狱中患病得不到医治，提前释放后不久死于器官衰竭。<br><br>
+尽管1988年批准了联合国反酷刑公约，但是中国监狱中普遍存在虐待犯人的情况。法庭同样采信严刑逼供下产生的'供词'。"<br></p>
+<p>
+<b>东西方之间的鸿沟</b></p>
+<p>
+<br>
+《新苏黎世报》的文章接着指出，中德人权对话充分说明，在人权和法治国家问题上，中国和西方之间是多么的不同。在周三（11月25日）举行的新闻发布会上，凸显了双方之间不同寻常的差距。中国外交部人权专员李军华警告不要质疑中国司法的独立性，而在政府的影响面前，这不过是一个讽刺。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18880781/18870376" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18870376_404,00.jpg" alt="Gao Yu China Peking Plakate Journalistin " title="全世界人权组织要求无罪释放高瑜"></a>
+<p>全世界人权组织要求无罪释放高瑜</p>
+</div>
+<p>周五，德国《世界报》也就高瑜的二审判决发表文章说，中国坚持严厉处罚这位71岁的女记者，允许她离开监狱只是因为她心脏有问题。</p>
+<p>
+文章写道："尽管法院工作人员用'这场庭审并不具有国际意义'来打发各国外交官们，但北京很清楚，全世界都在关注着判决。德国总理默克尔、美国政府以及全世界的人权组织都在努力争取这位持不同政见的女作家和记者的
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%BA%BA%E6%9D%83%E4%B8%93%E5%91%98%E6%89%B9%E8%AF%84%E4%B8%AD%E5%9B%BD-%E5%91%BC%E5%90%81%E9%87%8A%E6%94%BE%E9%AB%98%E7%91%9C/a-18874751">无罪释放</a>
+。他们呼吁中国政府，至少出于人道主义原因将其释放，以使她的心脏病得到治疗。"</p>
+<p>
+文章的作者认为，目前来自中国的信号意味着中国政府将进一步强化国内政策。11月25日，中宣部举行庆祝前"意识形态沙皇"和政治改革的反对者邓力群诞辰100周年纪念活动，这被视为对自由力量进行恐吓的一个新讯号。</p>
+<p>
+<em>[摘编自其他媒体的内容，不代表德国之声的立场与观点]</em></p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HDi1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平的军改战略意在何为？</a>
 </h2>
 <p>
@@ -206,7 +259,7 @@
 《图片报》报道说，在11月初，可能有人通过互联网在德国的一位军火商那里定订购了四支卡拉什尼科夫步枪（Kalaschnikow）。购买日期是11月7日。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HDR1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国不反对叙政府军参与打击"伊斯兰国"</a>
 </h2>
@@ -685,81 +738,6 @@ rechts
 狂风侦察战机可以通过电子干扰或者发射导弹等方式摧毁伊斯兰国的防空设施。基泽维特说，伊斯兰国拥有现代化的伊朗制防空导弹，"实力不可低估"。</p>
 <p>
 不过德国联邦国防军是否可以去叙利亚和伊拉克参加反恐军事行动，这还需要经过德国联邦议院的批准。联盟党议会党团表示，最好还能获得联合国的授权。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HD8u?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：置身事外还能坚持多久？</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)<strong>《明镜周刊》</strong>网站周四以"打击'伊斯兰国'：气恼而迟疑的中国"为题，指出尽管"伊斯兰国"不断杀戮中国公民，但是中国政府依然在避免直接和恐怖分子作战。</p>
-<p>
-"樊京辉被害、马里的中企员工在恐怖袭击中丧生，这两起对中国公民的袭击让国际主席习近平明显提高了声调。他强烈谴责恐怖分子的暴行，并宣布北京将'坚决打击'恐怖主义。但是，除了强烈的措辞，中国并不会有更多举措。事实上，中国政府采取的是谨慎的姿态。"</p>
-<p>
-作者认为，中国不愿更多地被牵扯到中东危机之中，有着充分的理由。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%AC%E6%B0%91%E6%88%90%E4%B8%BA%E6%B5%B7%E5%A4%96%E6%81%90%E8%A2%AD%E7%9B%AE%E6%A0%87-%E4%B8%AD%E5%9B%BD%E5%A6%82%E4%BD%95%E5%9B%9E%E5%BA%94/a-18875751" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">公民成为海外恐袭目标 中国如何回应？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国公民日益成为恐怖主义行动的受害者，而这也让习近平陷入困境。一直奉行“不干涉别国内政”的北京该如何面对这一局势？中国的外交政策是否会因此而作出调整？ (25.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%8C%97%E4%BA%AC%E5%AF%B9%E6%A8%8A%E4%BA%AC%E8%BE%89%E8%A2%AB%E6%9D%80%E4%BD%9C%E4%BD%95%E5%8F%8D%E5%BA%94/a-18865487" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：北京对樊京辉被杀作何反应？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周五的德语媒体关注了中国人质樊京辉被“伊斯兰国”杀害一事，落脚点主要是北京对于国际恐怖主义所做的反应。 (20.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%87%AA%E7%94%B1%E4%BA%9A%E6%B4%B2%E7%94%B5%E5%8F%B0%E6%96%B0%E7%96%86%E5%8F%8D%E6%81%90%E8%A1%8C%E5%8A%A8%E8%87%B417%E4%BA%BA%E4%B8%A7%E7%94%9F/a-18857572" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">自由亚洲电台：新疆反恐行动致17人丧生</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据德新社和路透社援引自由亚洲电台本周三的报道，中国警方在新疆的一次行动中炸死17人，包括9月18日阿克苏地区拜城县暴力袭击事件的嫌疑人及包括妇女儿童在内的嫌疑人家属。 (18.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%96%B0%E7%96%86%E5%9C%B0%E5%8C%BA%E4%B9%9F%E5%BA%94%E6%98%AF%E5%8F%8D%E6%81%90%E9%87%8D%E7%82%B9/a-18852974" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国：新疆地区也应是反恐重点</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在土耳其参加G20峰会的中国外长王毅表示，在频发暴力的新疆地区打击伊斯兰极端势力应成为国际反恐的"重要组成部分"。 (16.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-"首先，如果中国积极参与到打击恐怖主义的战斗中去，将会危及数以万计的海外公民的安全。仅在阿尔及利亚就有4.2万名中国人在工作，还有5万中国人在利比亚。如果中国介入叙利亚战事，这些中国人将可能会成为恐怖分子的袭击目标。"</p>
-<p>
-"其次，2014年前往境外旅游的中国游客数量达1.2亿。如果中国积极地军事敢于中东局势，这些游客也会面临更高的风险。"</p>
-<p>
-"而且，如果中国积极参与反恐战斗，本土的伊斯兰极端势力发动袭击的风险也会显著增加。新疆近年来已经发生多起由维吾尔极端势力发起的暴力袭击。这一普遍信仰穆斯林的少数民族，尽管大部分人都是平和的，但依然遭到了中央政府的强力压制。因此，极端组织'伊斯兰国'去年制订了一张名单，列出了20个强行剥夺穆斯林权利的国家，中国位于该名单之榜首。在中国生活的穆斯林大约有2000万，'伊斯兰国'也将中国西部视作其哈里发国家的一部分。根据中国中央政府的数据，目前大约有300名维吾尔人已经加入了'伊斯兰国'、前往叙利亚以及伊拉克作战。"</p>
-<p>
-作者随后问道，尽管面临着上述风险，但中国置身事外的做法还能坚持多久呢？"英国也已经宣布将参与正由美国、法国、俄罗斯分别主导的空袭'伊斯兰国'之行动，中国现在就是唯一一个指望靠政治方案解决叙利亚问题的安理会常任理事国。北京很快就会面临巨大的压力。"</p>
-<div class="picBox	medium
-
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,6124689_4,00.jpg" alt="Symbolbild Klonen Embryonen Forschung PID NO FLASH " title="克隆技术此前还从来没有被运用于大规模养殖业。"><p>克隆技术此前还从来没有被运用于大规模养殖业。</p>
-</div> <p>
-<strong>奥地利《新闻报》</strong>则将目光投向了中国的畜牧业。文章以"中国计划大规模养殖克隆牲畜"为题，报道了一间计划利用克隆牛来大规模提高肉奶产量的工厂。</p>
-<p>
-"只要有用就行。至少在生物科技领域，中国近来都尊崇这一信条。数以万计的科学家、实验员都在进行克隆试验。现在，有一个项目要出人意料地开始大规模生产：多个中国生物科技企业以及研究所要在天津的一个巨大的工厂里展开合作，克隆牲畜以及宠物。按照计划，第一年将会克隆10万头牛，此后的产量将提升到每年100万头以上。"</p>
-<p>
-作者回顾了数十年来中国不断增长的奶制品需求，并提到了中国目前对进口奶制品、牛肉的依赖。而在文章末尾，作者又指出，在中国，针对克隆动物的公众讨论并不多。"但在社交网站上，有人不无讽刺地说，国家要关心民众的福祉固然很不错，但是掌权者应该带头吃克隆肉。还有人说，天津先是祸害自己的民众，现在要祸害全国人民。就在这间克隆工厂厂址的附近，一座危险品仓库今年8月发生爆炸，造成165人丧生。"</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
