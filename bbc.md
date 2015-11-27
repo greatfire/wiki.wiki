@@ -33,7 +33,7 @@
 </h2>
 <p>俄罗斯外交部长拉夫罗夫在莫斯科同叙利亚外交部长穆阿利姆举行会谈之后向媒体宣布了取消对土耳其公民免签证待遇的决定。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_japan_boats_bodies" target="bbc-mirror">日本沿海漂泊木船上发现腐烂尸体</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>著名的“清洁空气法案”60周年来临之际，人们呼吁出台一个新的清洁空气法，对付今天的的雾霾。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_turkey_russia_calming" target="bbc-mirror">土耳其试图缓解击落俄国战机危机</a>
 </h2>
