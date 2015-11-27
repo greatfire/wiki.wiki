@@ -117,7 +117,7 @@
 在这个问题上，恩斯特龙和切斯的看法是，虽然中国军队的改革有可能面对反对的声音，但习近平的反腐运动也很有可能成为他促成改革的有力杠杆。</p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HDdC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：南方街头的彻底反对</a>
 </h2>
@@ -364,7 +364,7 @@
 下周二，中国官方的制造业商务活动指数月度报告将公布。路透社进行的调查显示，外界普遍预计该指数将连续四个月出现下滑，显示世界第二大经济体依然没有摆脱衰退的阴影。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HDNc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：  德国不愿作壁上观</a>
 </h2>
