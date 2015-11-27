@@ -27,13 +27,13 @@
 </h2>
 <p>各国领导人，科学家和活动人士将在11月底聚集巴黎参加联合国气候变化会议， 希望达成具有约束性的应对措施。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_paris_attacks_sixth_suspect" target="bbc-mirror">比利时起诉巴黎袭击案第六名嫌疑人</a>
 </h2>
 <p>比利时当局说，涉嫌巴黎攻击事件的第六名嫌疑人已经被正式以恐怖谋杀罪起诉。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_turkey_russia_visa" target="bbc-mirror">俄国宣布取消对土耳其公民免签证待遇</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>王宝萱是绿党与社会民主党桃园市第一选区（龟山、芦竹）的立法委员候选人，挑战国民党和民进党，能否成功？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_world_is_territory" target="bbc-mirror">分析：空袭是否使IS领土缩水？</a>
 </h2>
