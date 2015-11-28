@@ -21,7 +21,7 @@
 </h2>
 <p>土耳其一位知名的亲库尔德族的律师和人权活动者在东南部城市迪亚巴克尔遭到枪击身亡。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_macedonia_fence" target="bbc-mirror">移民危机：马其顿边境设栅栏引爆冲突</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>日本不顾国际间的强烈反对，在停止一年多后，再次决定恢复南极捕鲸。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_usa_colorad_springs_shooting" target="bbc-mirror">美国科罗拉多州枪击案三人死亡</a>
 </h2>
