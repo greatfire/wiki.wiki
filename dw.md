@@ -56,7 +56,7 @@
 
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HE05?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国驻马里维和部队遭袭</a>
 </h2>
@@ -86,7 +86,7 @@
 巴黎系列恐怖袭击事件过后，德国政府决定，支持法国的反恐行动，扩大马里驻军的规模。德国联邦军计划派遣最多650名士兵参与马里的军事行动。</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HDxR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日中两国军机再次“过招”</a>
 </h2>
