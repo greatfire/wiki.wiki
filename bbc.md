@@ -21,11 +21,17 @@
 </h2>
 <p>康师父集团在台湾的顶新集团劣油案，被彰化地方法院一审判决公司高层全部无罪，此一宣判引起台湾舆论哗然。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151128_china_rights_activist" target="bbc-mirror">观点：中国特色梦中的高瑜案——密令与法官</a>
 </h2>
 <p>2015年11月26日，北京法院判决：无罪释放高瑜。北京的法院判决书中，比较平实地描述了明镜媒体和我个人，并没有将我们戴上“境外间谍机构”、“反动组织”的帽子，相信他们是作了细致的取证。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151128_south_korea_china_fta" target="bbc-mirror">韩中FTA国会批准遭延迟 朴槿惠“内外两难”</a>
+</h2>
+<p>年关将至，韩中FTA却在韩国国会，因朝野无法对受害产业的补偿对策达成共识，面临延后批准的难局。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/11/151127_coc_mao_ning_took_drug" target="bbc-mirror">大家谈中国：毛宁吸毒被抓，“涛声”无法“依旧”</a>
 </h2>
 <p>毛宁作为娱乐圈人士，外表俊朗，又是知名人物，本多做社会公益事业，成为社会的正面典型。哪知却因为吸毒而滑向了深渊。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151127_video_china_climate_change_promise" target="bbc-mirror">动漫视频：中国对气候变化做出了哪些承诺？</a>
-</h2>
-<p>中国是世界上最大的温室气体排放国，没有中国的参与，全球控制温室气体的协议难以达成。中国的承诺到底是什么？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
