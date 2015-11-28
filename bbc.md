@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151128_sanglan_controversy" target="bbc-mirror">桑兰争议继续发酵 新华社称她撒谎</a>
+</h2>
+<p>新华网报告指责桑兰17年前在美国摔伤事件中“撒谎”，遭到桑兰微博反驳。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_world_pyramid_secret_chamber" target="bbc-mirror">埃及：图坦卡蒙金字塔发现“密室”</a>
+</h2>
+<p>考古专家称九成把握在图坦卡蒙法老金字塔发现“密室”；三千年艳后谜有望获解。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_world_mali_un_attacked" target="bbc-mirror">驻马里联合国营地遇袭三死二十伤</a>
 </h2>
 <p>联合国强烈谴责袭击维和部队行为。马里近日刚发生过有三名中国人在内多人死亡的酒店袭击。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>“大嘴”特朗普支持率一周大跌十二百分点，但仍傲视共和党参选群雄。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_japan_waling" target="bbc-mirror">忽视国际裁决 日本恢复南极捕鲸</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151127_vid_climate_change" target="bbc-mirror">视频：气候变化倒底是怎么回事</a>
 </h2>
 <p>各国领导人，科学家和活动人士将在11月底聚集巴黎参加联合国气候变化会议， 希望达成具有约束性的应对措施。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_paris_attacks_sixth_suspect" target="bbc-mirror">比利时起诉巴黎袭击案第六名嫌疑人</a>
-</h2>
-<p>比利时当局说，涉嫌巴黎攻击事件的第六名嫌疑人已经被正式以恐怖谋杀罪起诉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_turkey_russia_visa" target="bbc-mirror">俄国宣布取消对土耳其公民免签证待遇</a>
-</h2>
-<p>俄罗斯外交部长拉夫罗夫在莫斯科同叙利亚外交部长穆阿利姆举行会谈之后向媒体宣布了取消对土耳其公民免签证待遇的决定。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
