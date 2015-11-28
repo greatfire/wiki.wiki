@@ -45,7 +45,7 @@
 到目前为止，西方国家一直排除和叙利亚阿萨德政府军进行合作的可能性。</p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HDur?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">披露政府向IS偷运武器 土耳其记者遭逮捕</a>
 </h2>
@@ -99,7 +99,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HDtu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾谨慎应对"反恐"</a>
 </h2>
