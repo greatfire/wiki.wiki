@@ -93,7 +93,7 @@
 </h2>
 <p>教宗方济各的生态顾问呼吁天主教徒参与周日的气候游行。在一封写给各地主教的内部信件中，彼得·图克森枢机说人们应该受“鼓励”去行使“生态公民权”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151128_vid_anastasia_lin_hongkong" target="bbc-mirror">视频：加拿大华裔世界小姐候选人香港转机被拒</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>195个国家的代表将出席周一（11月30）的巴黎气候大会，商讨应对全球气候变暖问题，中、美、印等国家都有可能推动或阻止达成协议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_nigeria_bombing" target="bbc-mirror">尼日利亚什叶派穆斯林遭自杀式炸弹攻击</a>
 </h2>
