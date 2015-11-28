@@ -99,7 +99,7 @@
 </h2>
 <p>康师父集团在台湾的顶新集团劣油案，被彰化地方法院一审判决公司高层全部无罪，此一宣判引起台湾舆论哗然。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151128_china_rights_activist" target="bbc-mirror">观点：中国特色梦中的高瑜案——密令与法官</a>
 </h2>
