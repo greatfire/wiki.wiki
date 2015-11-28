@@ -117,7 +117,7 @@
 </h2>
 <p>BBC推出2015年度100 Women （“巾帼百名”）系列节目。BBC中文网将在12月1日连同BBC国际台十多个语言组进行谷歌环聊（Google Hangout），讨论有关女性的议题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_church_climate_change" target="bbc-mirror">巴黎气候峰会：教宗幕僚促信众参与气候游行</a>
 </h2>
