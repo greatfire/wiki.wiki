@@ -33,7 +33,7 @@
 </h2>
 <p>“大嘴”特朗普支持率一周大跌十二百分点，但仍傲视共和党参选群雄。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_japan_waling" target="bbc-mirror">忽视国际裁决 日本恢复南极捕鲸</a>
 </h2>
