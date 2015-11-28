@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_russia_turkey_sanction" target="bbc-mirror">俄罗斯宣布对土耳其制裁方案</a>
+</h2>
+<p>俄罗斯宣布对土耳其实施经济制裁方案，以报复本周二土耳其在叙利亚边界击落了一架俄罗斯战机。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_turkey_kurdish_lawyer" target="bbc-mirror">土耳其知名亲库尔德律师遭枪击身亡</a>
 </h2>
 <p>土耳其一位知名的亲库尔德族的律师和人权活动者在东南部城市迪亚巴克尔遭到枪击身亡。</p>
@@ -51,13 +57,13 @@
 </h2>
 <p>考古专家称九成把握在图坦卡门法老墓穴发现“密室”；三千年艳后谜有望获解。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_world_pyramid_secret_chamber" target="bbc-mirror">埃及：图坦卡蒙金字塔发现“密室”</a>
 </h2>
 <p>考古专家称九成把握在图坦卡蒙法老金字塔发现“密室”；三千年艳后谜有望获解。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_world_mali_un_attacked" target="bbc-mirror">驻马里联合国营地遇袭三死二十伤</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151128_1201_google_hangout_trailer" target="bbc-mirror">视频讨论预告：如何看21世纪中国女性地位？</a>
 </h2>
 <p>BBC推出2015年度100 Women （“巾帼百名”）系列节目。BBC中文网将在12月1日连同BBC国际台十多个语言组进行谷歌环聊（Google Hangout），讨论有关女性的议题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_church_climate_change" target="bbc-mirror">巴黎气候峰会：教宗幕僚促信众参与气候游行</a>
-</h2>
-<p>教宗方济各的生态顾问呼吁天主教徒参与周日的气候游行。在一封写给各地主教的内部信件中，彼得·图克森枢机说人们应该受“鼓励”去行使“生态公民权”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
