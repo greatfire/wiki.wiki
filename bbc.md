@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_world_trump_rating_fall" target="bbc-mirror">特朗普民调受挫 仍领跑共和党阵营</a>
+</h2>
+<p>“大嘴”特朗普支持率一周大跌十二百分点，但仍傲视共和党参选群雄。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_japan_waling" target="bbc-mirror">忽视国际裁决 日本恢复南极捕鲸</a>
+</h2>
+<p>日本不顾国际间的强烈反对，在停止一年多后，再次决定恢复南极捕鲸。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_usa_colorad_springs_shooting" target="bbc-mirror">美国科罗拉多州枪击案三人死亡</a>
 </h2>
 <p>美国科罗拉多一计划生育诊所发生枪击案，两名平民及一名警察死亡，凶嫌被捕。</p>
@@ -51,7 +63,7 @@
 </h2>
 <p>年关将至，韩中FTA却在韩国国会，因朝野无法对受害产业的补偿对策达成共识，面临延后批准的难局。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_turkey_russia_moscow_defences_syria" target="bbc-mirror">莫斯科强化叙利亚境内基地防空措施</a>
 </h2>
@@ -75,7 +87,7 @@
 </h2>
 <p>加拿大华裔世界小姐候选人林耶凡11月26日尝试从香港转机前往三亚参加选美决赛，但在香港机场被拒绝登机。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151128_ana_climate_change_china_challenges" target="bbc-mirror">分析：巴黎峰会上的中国任务</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151127_london_livingstone" target="bbc-mirror">伦敦前市长：前首相布莱尔要为“7·7事件”负责</a>
 </h2>
 <p>伦敦前市长利文斯通在BBC的一档节目中说，英国前首相布莱尔因为忽视了安全机构的警告，最终让伦敦发生了7·7爆炸事件。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/11/151127_science_ponds_everest" target="bbc-mirror">喜马拉雅冰川融化 威胁登山安全</a>
-</h2>
-<p>英国科学家研究显示，气候变化导致喜马拉雅山脉冰川湖扩大，增加登山的危险。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_tw_hung_hsiu-chu_not_election_legislation" target="bbc-mirror">国民党洪秀柱称不参选立法委员</a>
-</h2>
-<p>此前被国民党提名为总统候选人但后来又被撤换的洪秀柱，举行记者会说她将不接受新党提名参选下届立委，并会留在国民党内。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
