@@ -75,7 +75,7 @@
 </h2>
 <p>溺亡土耳其海岸的叙利亚儿童艾伦·科迪家人声称，加拿大表示愿意收留他们全家族。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_world_trump_rating_fall" target="bbc-mirror">特朗普民调受挫 仍领跑共和党阵营</a>
 </h2>
