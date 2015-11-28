@@ -63,7 +63,7 @@
 </h2>
 <p>195个国家的代表将出席周一（11月30）的巴黎气候大会，商讨应对全球气候变暖问题，中、美、印等国家都有可能推动或阻止达成协议。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_nigeria_bombing" target="bbc-mirror">尼日利亚什叶派穆斯林遭自杀式炸弹攻击</a>
 </h2>
