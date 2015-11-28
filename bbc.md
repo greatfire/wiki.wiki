@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151128_vid_anastasia_lin_hongkong" target="bbc-mirror">视频：加拿大华裔世界小姐候选人香港转机被拒</a>
+</h2>
+<p>加拿大华裔世界小姐候选人林耶凡11月26日尝试从香港转机前往三亚参加选美决赛，但在香港机场被拒绝登机。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151128_ana_climate_change_china_challenges" target="bbc-mirror">分析：巴黎峰会上的中国任务</a>
 </h2>
 <p>气候变化国际峰会将于11月30日至12月11日在巴黎召开。会议举行正值全球经济复苏乏力、新兴经济体努力谋求转型发展之际。</p>
@@ -33,13 +39,13 @@
 </h2>
 <p>各国领导人，科学家和活动人士将在11月底聚集巴黎参加联合国气候变化会议， 希望达成具有约束性的应对措施。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_paris_attacks_sixth_suspect" target="bbc-mirror">比利时起诉巴黎袭击案第六名嫌疑人</a>
 </h2>
 <p>比利时当局说，涉嫌巴黎攻击事件的第六名嫌疑人已经被正式以恐怖谋杀罪起诉。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_turkey_russia_visa" target="bbc-mirror">俄国宣布取消对土耳其公民免签证待遇</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_turkey_russia_calming" target="bbc-mirror">土耳其试图缓解击落俄国战机危机</a>
 </h2>
 <p>安卡拉面对各方压力，在击落俄国战机问题上开始缓和口径，但仍拒绝道歉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151127_china_share_market" target="bbc-mirror">中国主要券商先后被查 沪深股市大跌</a>
-</h2>
-<p>由于中国主要证券公司中信、国信先后被查，中国股市周五（27日）显著下滑，其中证券股跌幅最大。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
