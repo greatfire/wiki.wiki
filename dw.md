@@ -215,7 +215,7 @@ rechts
 <b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HDcp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德政府欲军事参与打击“IS”   在野党不买账</a>
 </h2>
@@ -259,7 +259,7 @@ rechts
 《图片报》报道说，在11月初，可能有人通过互联网在德国的一位军火商那里定订购了四支卡拉什尼科夫步枪（Kalaschnikow）。购买日期是11月7日。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HDR1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国不反对叙政府军参与打击"伊斯兰国"</a>
 </h2>
