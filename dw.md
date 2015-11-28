@@ -17,6 +17,87 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HDxR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日中两国军机再次“过招”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）日本时事通讯社援引该国防卫省报道称，有六架中国军机周五晨间飞越了日本南部冲绳和宫古岛屿地区附近的领空。飞越领空距离东京西南1700公里。据称，中国军机当时从东中国海地区飞向太平洋。其中包括4架轰6型轰炸机，一架图-154型侦察机和一架运8型预警机。被日军发现后，它们随即调头返航。</p>
+<p>
+日方报道称，这是今年7月份以来，中国军机首次进行此类飞行。整个飞行过程没有入侵日本领空。时事通讯社报道称，同时有另外4架轰6型轰炸机和一架运8型预警机没有前往日本岛屿附近领空，而是直接返回中国。</p>
+<p>
+法新社也报道了总共有11架中国军机飞临南日本岛附近领空的消息。并援引北京方面的消息报道称，此次行动是一次提高军队远距离作战能力的演习。日本防卫省宣称，一部分中国军机从冲绳和宫古岛之间穿过，而另一些则在靠近其附近岛屿的地方飞行。</p>
+<p>
+中国空军新闻发言人申进科27日证实了这一消息，称空军当日组织轰－６Ｋ等多型飞机飞越宫古海峡赴西太平洋远海训练，飞出第一岛链１０００余公里；同时出动轰－６Ｋ和多型歼击机、多型预警机在东海防空识别区远海警巡。他表示，组织航空兵远海训练，是濒海国家空军的普遍做法，是中国国防和军队建设的正常需要。依照相关国际法和国际实践，中国空军航空兵出第一岛链开展远海训练，仍会依据情况进行。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18881569/17779102" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17779102_401,00.jpg" alt="Japan China Spannungen im Chinesischen Meer Militärflugzeuge 12.06.2014" title="中国军方于2014年6月公布了日本F15战机接近中国图154侦察机的视频"></a>
+<p>中国军方于2014年6月公布了日本F15战机接近中国图154侦察机的视频</p>
+</div> 
+<p>
+<b>"常态化空中警巡"</b></p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B0%83%E6%9F%A5%E4%B8%AD%E6%97%A5%E4%B8%A4%E5%9B%BD%E5%BC%80%E6%88%98%E6%9C%BA%E4%BC%9A%E5%A4%A7/a-17911949" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">调查：中日两国开战机会大？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中日外交争端激化已有两年，最新一份调查显示，过半数中国受访者认为两国将在未来开战。 (10.09.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BA%9A%E6%B4%B2%E5%90%84%E5%9B%BD%E5%8A%A0%E5%BC%BA%E5%86%9B%E5%A4%87%E6%8A%97%E8%A1%A1%E4%B8%AD%E5%9B%BD/a-17915291" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">亚洲各国加强军备抗衡中国</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>越南军费增加了近一倍，日本正在审批该国迄今最高的国防预算，菲律宾忙着打造一支更强大的海军。多个亚洲国家都在加强军备，应对越来越强大的中国。 (13.09.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E6%97%A5%E5%86%B2%E7%AA%81%E6%A0%B9%E6%9C%AC%E6%97%A0%E8%A7%A3/a-17906078" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“中日冲突根本无解”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>澳大利亚前总理向德语媒体表示，亚洲当前虽然冲突四起，但与一战前的欧洲不能同日而语。亚洲局势复杂，需要用21世纪的手段来面对一系列源于19世纪的安全问题。 (06.09.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E6%88%98%E6%96%97%E6%9C%BA%E4%BA%8C%E5%AD%A3%E5%BA%A6%E7%8C%9B%E6%8B%A6%E4%B8%AD%E4%BF%84%E5%86%9B%E6%9C%BA/a-17781069" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本战斗机二季度猛拦中、俄军机</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>伴随着日本与邻国在领土问题上关系吃紧，日本航空自卫队在今年第二季度拦截中、俄飞机进入其领空的次数空前。 (12.07.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%A5%E4%B8%AD%E5%8F%88%E7%9B%B8%E4%BA%92%E6%8A%97%E8%AE%AE%E5%AF%B9%E6%96%B9%E5%86%9B%E6%9C%BA%E5%8D%B1%E9%99%A9%E6%8E%A5%E8%BF%91/a-17702123" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日中又相互抗议对方军机“危险接近”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>东中国海空域昨天又发生两国军机“危险接近”事件，东京和北京再度相互指控。 (12.06.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>中国空军表示，中国划设东海防空识别区两年来，空军按照《中华人民共和国东海防空识别区航空器识别规则公告》，一直保持常态化空中警巡。对进入防空识别区的外国军机及时识别、判明类别，并进行了全程监视。对异常和不明空情，根据不同空中威胁采取相应措施。而包括美国、日本在内的太平洋军事力量则不承认中国定义的东海防空识别区。</p>
+<p>
+在日本《读卖新闻》看来，此次演习并不是中国所称"常态化的"空中巡逻。该报在报道中表示，中国派遣如此大规模的飞行编队靠近日本领空"并不平常"，日本防卫省正在分析中国此次行动的目的。</p>
+<p>
+每年，日本会上百次出动战机防卫该国领空，一方面针对俄罗斯，一方面针对中国。2014年6月11日就曾发生过日本F15型战机与中国图-154侦察机接近的状况。日本称，中国战机"异常接近"日本自卫队侦察机，对日本战机造成威胁。而中国方面则表示图-154侦察机在"中国近海有关空域正常飞行时"，遭到"日本2架F-15飞机抵近跟踪，最近距离约30米，严重影响中方飞行安全。"一天后，日本政府约见中国驻日大使，抗议两架中国苏-27战机日前在东海上空两国防空识别区重叠空域飞至距日机仅30米的地方。日本官方长官菅义伟称，"这是一种令人非常遗憾的、不能容忍的行为"。而中国国防部则表示，被日本军机追踪的是中国的图154侦察机，中方也在网上公布了记录日本军机接近的视频录像。</p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HDut?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德媒：俄罗斯地面部队已进驻叙利亚</a>
 </h2>
 <p>
@@ -775,35 +856,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HDF7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法俄表示将加强反恐军事合作</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）法国总统奥朗德在莫斯科与俄罗斯总统普京举行会晤时表示："我们需要带头加强打击恐怖主义。"他说："恐怖主义是我们的敌人。我们清楚，它的名字就叫'伊斯兰国'。"</p>
-<p>
-恐怖组织"伊斯兰国"宣布对11月13日巴黎发生的系列恐怖袭击以及10月31日俄罗斯客机在埃及西奈半岛坠机事件负责。</p>
-<p>
-俄罗斯总统普京对巴黎恐怖袭击案以及俄罗斯坠机事件中的受害者表示哀悼。他对奥朗德努力建成反恐联盟的努力表示称赞。普京说，莫斯科方面对于进一步加强反恐合作持开放态度。</p>
-<p>
-会晤之后双方表示，将加强反恐信息的交换。奥朗德还表示，俄法双方一致认为应该避免对站在反恐同一战线的军事力量形成进攻。奥朗德还说，叙利亚内战需要政治解决方案。</p>
-<p>
-普京在接受俄罗斯媒体采访时，再次谴责土耳其空军击落俄罗斯SU-24战机一事。他说："一个被我们看作是反恐盟友的国家背后捅刀，这样的事怎么也说不通。"他希望安卡拉最高层能对此事道歉、做出赔偿并惩处"凶手"。</p>
-<p>
-此间，德国政府宣布将派遣狂风侦察机参与打击伊斯兰国的军事行动。</p>
-<p>
-在访问莫斯科前，奥朗德已经分别同英国首相卡梅伦、美国总统奥巴马以及德国总理默克尔举行过会晤。</p>
-<p>
-俄罗斯战机被土耳其空军击落事件发生后，奥朗德的游说工作变得更为困难。</p>
-<p>
-奥朗德希望在多哥问题上能够取得进展，其中包括：集中空袭"伊斯兰国"，但不要伤及温和反对派；推动叙利亚实现政治过渡。</p>
-<p>
-法国外交圈一位不具名人士表示，法国也希望俄罗斯和土耳其能够避免冲突进一步升级。</p>
-<p>
-美国总统奥巴马在与法国总统奥朗德举行会晤后曾表示，俄罗斯参与打击"伊斯兰国"的作用明显。但是他和奥朗德都坚持叙利亚能实现政权更替。俄罗斯则与美法的态度不一样，莫斯科方面是阿萨德最坚定的盟友。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
