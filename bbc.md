@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151128_ana_climate_change_china_challenges" target="bbc-mirror">分析：巴黎峰会上的中国任务</a>
+</h2>
+<p>气候变化国际峰会将于11月30日至12月11日在巴黎召开。会议举行正值全球经济复苏乏力、新兴经济体努力谋求转型发展之际。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_nigeria_bombing" target="bbc-mirror">尼日利亚什叶派穆斯林遭自杀式炸弹攻击</a>
 </h2>
 <p>非洲国家尼日利亚北部卡诺州一个什叶派穆斯林的祈祷活动受到自杀式炸弹攻击，至少造成21人死亡。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>俄罗斯外交部长拉夫罗夫在莫斯科同叙利亚外交部长穆阿利姆举行会谈之后向媒体宣布了取消对土耳其公民免签证待遇的决定。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_japan_boats_bodies" target="bbc-mirror">日本沿海漂泊木船上发现腐烂尸体</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>英国科学家研究显示，气候变化导致喜马拉雅山脉冰川湖扩大，增加登山的危险。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_tw_hung_hsiu-chu_not_election_legislation" target="bbc-mirror">国民党洪秀柱称不参选立法委员</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151127_china_share_market" target="bbc-mirror">中国主要券商先后被查 沪深股市大跌</a>
 </h2>
 <p>由于中国主要证券公司中信、国信先后被查，中国股市周五（27日）显著下滑，其中证券股跌幅最大。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_ana_climate_change_china" target="bbc-mirror">分析：巴黎峰会上的中国角色</a>
-</h2>
-<p>气候变化国际峰会将于11月30日至12月11日在巴黎召开。会议举行正值全球经济复苏乏力、新兴经济体努力谋求转型发展之际。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
