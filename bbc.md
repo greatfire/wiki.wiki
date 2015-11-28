@@ -105,7 +105,7 @@
 </h2>
 <p>气候变化国际峰会将于11月30日至12月11日在巴黎召开。会议举行正值全球经济复苏乏力、新兴经济体努力谋求转型发展之际。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_paris_climate_conference_players" target="bbc-mirror">新闻背景：巴黎气候大会哪些国家可能左右大局</a>
 </h2>
