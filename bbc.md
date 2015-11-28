@@ -57,13 +57,13 @@
 </h2>
 <p>考古专家称九成把握在图坦卡门法老墓穴发现“密室”；三千年艳后谜有望获解。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_world_pyramid_secret_chamber" target="bbc-mirror">埃及：图坦卡蒙金字塔发现“密室”</a>
 </h2>
 <p>考古专家称九成把握在图坦卡蒙法老金字塔发现“密室”；三千年艳后谜有望获解。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_world_mali_un_attacked" target="bbc-mirror">驻马里联合国营地遇袭三死二十伤</a>
 </h2>
