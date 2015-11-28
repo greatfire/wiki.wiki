@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151128_china_rights_activist" target="bbc-mirror">观点：中国特色梦中的高瑜案——密令与法官</a>
+</h2>
+<p>2015年11月26日，北京法院判决：无罪释放高瑜。北京的法院判决书中，比较平实地描述了明镜媒体和我个人，并没有将我们戴上“境外间谍机构”、“反动组织”的帽子，相信他们是作了细致的取证。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_turkey_russia_moscow_defences_syria" target="bbc-mirror">莫斯科强化叙利亚境内基地防空措施</a>
 </h2>
 <p>通过在叙利亚海岸附近部署一艘巡洋舰，并在驻叙利亚基地部署新的防空导弹系统，莫斯科已强化叙利亚境内基地的防空措施。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>气候变化国际峰会将于11月30日至12月11日在巴黎召开。会议举行正值全球经济复苏乏力、新兴经济体努力谋求转型发展之际。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_paris_climate_conference_players" target="bbc-mirror">新闻背景：巴黎气候大会哪些国家可能左右大局</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_paris_memorial_hollande_attacks" target="bbc-mirror">巴黎袭击：法国隆重仪式悼念罹难者</a>
 </h2>
 <p>巴黎袭击两周，法国隆重悼念130罹难者；总统奥朗德发誓“根除”伊斯兰国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151127_fooc_the_last_perfum_belgrade" target="bbc-mirror">记者来鸿：闻香识人—听大师说古论今</a>
-</h2>
-<p>贝尔格莱德最后一家“调味”香水店，给那些消费不起奢侈的人送去一点点情调和甜美。记者听大师讲历史变迁、说今日五味。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
