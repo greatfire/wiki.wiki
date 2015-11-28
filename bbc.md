@@ -21,13 +21,13 @@
 </h2>
 <p>马其顿军队在该国南部沿着希腊的边境设立两米高的栅栏，引发滞留当地的移民和警方爆发肢体冲突。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_turkey_erdogan_sadden" target="bbc-mirror">埃尔多安：对击落俄国战机感到悲哀</a>
 </h2>
 <p>土耳其总统埃尔多安在拒绝向俄国道歉同时，表示对击落俄国战机感到悲哀。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_merkel_china" target="bbc-mirror">默克尔吁中国制定和兑现减排指标</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>溺亡土耳其海岸的叙利亚儿童艾伦·科迪家人声称，加拿大表示愿意收留他们全家族。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_world_trump_rating_fall" target="bbc-mirror">特朗普民调受挫 仍领跑共和党阵营</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>中国军方证实包括H-6K轰炸机在内的多种型号飞机在其划定的航空识别区巡航，日本战机紧急起飞戒备。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_china_military_jets_japan" target="bbc-mirror">中国多型战机飞临日本岛屿巡航</a>
 </h2>
 <p>北京证实包括轰6K在内多型战机在中国划定航空识别区巡航，日本战机起飞戒备。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151128_taiwan_food_scandal" target="bbc-mirror">台湾顶新劣油案获判无罪引起哗然</a>
 </h2>
