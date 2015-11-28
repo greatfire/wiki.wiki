@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151128_taiwan_food_scandal" target="bbc-mirror">台湾顶新劣油案获判无罪引起哗然</a>
+</h2>
+<p>康师父集团在台湾的顶新集团劣油案，被彰化地方法院一审判决公司高层全部无罪，此一宣判引起台湾舆论哗然。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151128_china_rights_activist" target="bbc-mirror">观点：中国特色梦中的高瑜案——密令与法官</a>
 </h2>
 <p>2015年11月26日，北京法院判决：无罪释放高瑜。北京的法院判决书中，比较平实地描述了明镜媒体和我个人，并没有将我们戴上“境外间谍机构”、“反动组织”的帽子，相信他们是作了细致的取证。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151127_video_china_climate_change_promise" target="bbc-mirror">动漫视频：中国对气候变化做出了哪些承诺？</a>
 </h2>
 <p>中国是世界上最大的温室气体排放国，没有中国的参与，全球控制温室气体的协议难以达成。中国的承诺到底是什么？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_paris_memorial_hollande_attacks" target="bbc-mirror">巴黎袭击：法国隆重仪式悼念罹难者</a>
-</h2>
-<p>巴黎袭击两周，法国隆重悼念130罹难者；总统奥朗德发誓“根除”伊斯兰国。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
