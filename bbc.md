@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_world_mali_un_attacked" target="bbc-mirror">驻马里联合国营地遇袭三死二十伤</a>
+</h2>
+<p>联合国强烈谴责袭击维和部队行为。马里近日刚发生过有三名中国人在内多人死亡的酒店袭击。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_world_trump_rating_fall" target="bbc-mirror">特朗普民调受挫 仍领跑共和党阵营</a>
 </h2>
 <p>“大嘴”特朗普支持率一周大跌十二百分点，但仍傲视共和党参选群雄。</p>
@@ -39,13 +45,13 @@
 </h2>
 <p>中国军方证实包括H-6K轰炸机在内的多种型号飞机在其划定的航空识别区巡航，日本战机紧急起飞戒备。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_china_military_jets_japan" target="bbc-mirror">中国多型战机飞临日本岛屿巡航</a>
 </h2>
 <p>北京证实包括轰6K在内多型战机在中国划定航空识别区巡航，日本战机起飞戒备。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151128_taiwan_food_scandal" target="bbc-mirror">台湾顶新劣油案获判无罪引起哗然</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>2015年11月26日，北京法院判决：无罪释放高瑜。北京的法院判决书中，比较平实地描述了明镜媒体和我个人，并没有将我们戴上“境外间谍机构”、“反动组织”的帽子，相信他们是作了细致的取证。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151128_south_korea_china_fta" target="bbc-mirror">韩中FTA国会批准遭延迟 朴槿惠“内外两难”</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>BBC推出2015年度100 Women （“巾帼百名”）系列节目。BBC中文网将在12月1日连同BBC国际台十多个语言组进行谷歌环聊（Google Hangout），讨论有关女性的议题。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_church_climate_change" target="bbc-mirror">巴黎气候峰会：教宗幕僚促信众参与气候游行</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_japan_boats_bodies" target="bbc-mirror">日本沿海漂泊木船上发现腐烂尸体</a>
 </h2>
 <p>日本沿海发现11艘船只在漂泊，上面有腐烂的尸体，日本官员正在对事件展开调查。海岸警卫队一名发言人说，10月到11月期间，在这些漂泊的木船上发现了大约20具尸体。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151127_london_livingstone" target="bbc-mirror">伦敦前市长：前首相布莱尔要为“7·7事件”负责</a>
-</h2>
-<p>伦敦前市长利文斯通在BBC的一档节目中说，英国前首相布莱尔因为忽视了安全机构的警告，最终让伦敦发生了7·7爆炸事件。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
