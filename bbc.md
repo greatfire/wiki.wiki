@@ -87,13 +87,13 @@
 </h2>
 <p>中国军方证实包括H-6K轰炸机在内的多种型号飞机在其划定的航空识别区巡航，日本战机紧急起飞戒备。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_china_military_jets_japan" target="bbc-mirror">中国多型战机飞临日本岛屿巡航</a>
 </h2>
 <p>北京证实包括轰6K在内多型战机在中国划定航空识别区巡航，日本战机起飞戒备。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151128_taiwan_food_scandal" target="bbc-mirror">台湾顶新劣油案获判无罪引起哗然</a>
 </h2>
