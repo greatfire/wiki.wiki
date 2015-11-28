@@ -93,7 +93,7 @@
 </h2>
 <p>通过在叙利亚海岸附近部署一艘巡洋舰，并在驻叙利亚基地部署新的防空导弹系统，莫斯科已强化叙利亚境内基地的防空措施。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151128_1201_google_hangout_trailer" target="bbc-mirror">视频讨论预告：如何看21世纪中国女性地位？</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>加拿大华裔世界小姐候选人林耶凡11月26日尝试从香港转机前往三亚参加选美决赛，但在香港机场被拒绝登机。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151128_ana_climate_change_china_challenges" target="bbc-mirror">分析：巴黎峰会上的中国任务</a>
 </h2>
