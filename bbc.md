@@ -57,7 +57,7 @@
 </h2>
 <p>非洲国家尼日利亚北部卡诺州一个什叶派穆斯林的祈祷活动受到自杀式炸弹攻击，至少造成21人死亡。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151127_vid_climate_change" target="bbc-mirror">视频：气候变化倒底是怎么回事</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>日本沿海发现11艘船只在漂泊，上面有腐烂的尸体，日本官员正在对事件展开调查。海岸警卫队一名发言人说，10月到11月期间，在这些漂泊的木船上发现了大约20具尸体。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151127_london_livingstone" target="bbc-mirror">伦敦前市长：前首相布莱尔要为“7·7事件”负责</a>
 </h2>
