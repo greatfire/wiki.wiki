@@ -51,7 +51,7 @@
 </h2>
 <p>伦敦前市长利文斯通在BBC的一档节目中说，英国前首相布莱尔因为忽视了安全机构的警告，最终让伦敦发生了7·7爆炸事件。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/11/151127_science_ponds_everest" target="bbc-mirror">喜马拉雅冰川融化 威胁登山安全</a>
 </h2>
