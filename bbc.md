@@ -21,7 +21,7 @@
 </h2>
 <p>俄罗斯宣布对土耳其实施经济制裁方案，以报复本周二土耳其在叙利亚边界击落了一架俄罗斯战机。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_turkey_kurdish_lawyer" target="bbc-mirror">土耳其知名亲库尔德律师遭枪击身亡</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>“大嘴”特朗普支持率一周大跌十二百分点，但仍傲视共和党参选群雄。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_japan_waling" target="bbc-mirror">忽视国际裁决 日本恢复南极捕鲸</a>
 </h2>

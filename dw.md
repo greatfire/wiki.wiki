@@ -17,6 +17,198 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1CsTk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“伊斯兰国”来龙去脉</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)"伊斯兰国"(IS)，此前也曾称"伊拉克与黎凡特伊斯兰国"(ISIL)或"伊拉克与叙利亚伊斯兰国"(ISIS)。这一逊尼派伊斯兰极端组织主要由基地组织在伊拉克的残部组成。该组织试图用暴力手段建立一个政教合一的神权国家，涵盖叙利亚、伊拉克、黎巴嫩、约旦、以色列等大片地区，打破原先
+<a href="http://dw.com/zh/%E4%B8%80%E4%BB%BD%E5%8E%86%E5%8F%B2%E5%8D%8F%E8%AE%AE%E5%9F%8B%E4%B8%8B%E7%9A%84%E7%99%BE%E5%B9%B4%E9%9A%90%E6%82%A3/a-17733846">欧洲殖民者在中东地区划分的边界</a>
+。"伊斯兰国"2013年之后，以其残暴手段而逐渐为人所知。该组织一度占领了叙利亚及伊拉克的大片地区，而在多国部队开始军事介入后，该组织撤出了一些区域，但依然牢牢控制着叙利亚拉卡等一些重要城镇。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-17845692/18870201" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18870201_404,00.jpg" alt="Frankreich Flugzeugträger Charles de Gaulle Einsatz Syrien IS" title="法国海军战机正从“戴高乐号”航母上起飞，前去轰炸“伊斯兰国”阵地。"></a>
+<p>法国海军战机正从“戴高乐号”航母上起飞，前去轰炸“伊斯兰国”阵地。</p>
+</div> <p>
+<b>反对阿萨德</b> <b>也反对美国</b></p>
+<p>
+不少分析人士认为，"伊斯兰国"最初是在沙特、卡塔尔、科威特、阿联酋等国的
+<a href="http://dw.com/zh/%E8%B0%81%E5%9C%A8%E4%B8%BAisis%E6%8F%90%E4%BE%9B%E8%B4%A2%E6%94%BF%E6%8F%B4%E5%8A%A9/a-17721582">资助</a>
+下发展壮大的，这些中东国家原本想借此来推翻叙利亚的阿萨德政权。不过，这一说法目前还暂时无法证实。现在，"伊斯兰国"大约有1万名武装人员，其中包括来自北非以及波斯湾地区的逊尼派穆斯林，甚至还有一些皈依伊斯兰教的欧美人士。</p>
+<p>
+2003年，美军攻入伊拉克，推翻了逊尼派的萨达姆政权，并解散了其军队。逊尼派穆斯林被排除出政府机关等公共机构，日益边缘化，许多人还被投入了监狱。"伊斯兰国"的武装人员，在那时是针对美军的抵抗力量。不过，这些逊尼派极端穆斯林并不仅仅袭击美军，他们还对当地的什叶派穆斯林以及基督徒发动攻击。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A5%A5%E6%9C%97%E5%BE%B7%E5%85%A8%E5%8A%9B%E6%89%93%E9%80%A0%E5%8F%8D%E6%81%90%E8%81%94%E7%9B%9F/a-18868464" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥朗德全力打造反恐联盟</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>巴黎血腥恐袭事件发生以后，法国决心接管打击“伊斯兰国”斗争的领导角色。本周，奥朗德总统将会晤一系列国家元首，有意缔结国际反“伊斯兰国”联盟。 (23.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8E%86%E5%8F%B2%E5%9B%9E%E9%A1%BE%E9%92%88%E5%AF%B9%E6%96%87%E5%8C%96%E7%9A%84%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB/a-18854972" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">历史回顾：针对文化的恐怖袭击</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>巴黎恐怖袭击中，巴塔克兰剧院有89人死亡，很多人受伤。文化界人士和文化场所屡屡成为恐怖袭击的目标。德国之声回顾重大的事件。 (17.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%86%9B%E5%9C%A8%E4%BC%8A%E6%8B%89%E5%85%8B%E5%AF%B9%E4%BC%8A%E6%96%AF%E5%85%B0%E6%AD%A6%E8%A3%85%E5%B1%95%E5%BC%80%E7%A9%BA%E8%A2%AD/a-17840925" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美军在伊拉克对伊斯兰武装展开空袭</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BC%8A%E6%8B%89%E5%85%8B%E9%9B%85%E5%85%B9%E8%BF%AA%E4%BA%BA%E7%94%9F%E6%AD%BB%E6%94%B8%E5%85%B3/a-17838169" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伊拉克雅兹迪人生死攸关</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BC%8A%E6%8B%89%E5%85%8B%E5%B1%80%E5%8A%BF%E7%B4%A7%E5%BC%A0-%E5%A4%A7%E6%89%B9%E5%B9%B3%E6%B0%91%E9%80%83%E9%9A%BE/a-17744180" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伊拉克局势紧张 大批平民逃难</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BC%8A%E6%96%AF%E5%85%B0%E5%BB%BA%E5%9B%BD%E4%B9%8B%E4%BA%89/a-17751652" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伊斯兰建国之争</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%80%E4%BB%BD%E5%8E%86%E5%8F%B2%E5%8D%8F%E8%AE%AE%E5%9F%8B%E4%B8%8B%E7%9A%84%E7%99%BE%E5%B9%B4%E9%9A%90%E6%82%A3/a-17733846" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">一份历史协议埋下的百年隐患</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/isis%E5%8F%AB%E5%9A%A3%E4%BC%8A%E6%8B%89%E5%85%8B%E7%9A%84%E4%BB%8A%E5%A4%A9%E5%B0%B1%E6%98%AF%E7%BA%A6%E6%97%A6%E7%9A%84%E6%98%8E%E5%A4%A9/a-17732992" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">ISIS叫嚣伊拉克的今天就是约旦的明天</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B0%81%E5%9C%A8%E4%B8%BAisis%E6%8F%90%E4%BE%9B%E8%B4%A2%E6%94%BF%E6%8F%B4%E5%8A%A9/a-17721582" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">谁在为ISIS提供财政援助？ </h2>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>首任领袖来自约旦</b></p>
+<p>
+最初，"伊斯兰国"的武装人员以当年萨达姆政权的军人以及追随者为主。约旦人扎卡维(Abu Musab al-Sarkawi)执掌该组织时，其成员进一步极端化。扎卡维早先因较轻的犯罪被监禁在约旦的监狱中，期间他接触到了极端思想。1989年至1992年间，他在阿富汗武装反抗喀布尔政权。1994年，扎卡维再次被约旦当局逮捕，五年后约旦实行大赦，扎卡维重获自由。</p>
+<p>
+随后，扎卡维再次回到阿富汗。不过，2001年后，美军击溃了阿富汗的塔利班政权，扎卡维不得不逃离阿富汗，来到了伊拉克北部。后来，他成立了基地组织在伊拉克的分支团队(AQI)。</p>
+<p>
+<b>伊拉克内战枭雄</b></p>
+<p>
+2006年，基地组织伊拉克分支袭击了什叶派穆斯林的圣地萨马拉城，金顶清真寺被部分炸毁。这次袭击引起了什叶派与逊尼派之间的严重对立，一直到2008年才有所缓和。</p>
+<p>
+扎卡维的武装力量杀人如麻，最终连逊尼派穆斯林也看不下去。在伊拉克西部的安巴尔省，许多逊尼派武装都选择了与美军合作，一同打击扎卡维的基地组织伊拉克分支。2006年6月，扎卡维在一次美军空袭中丧生。</p>
+<p>
+此后，该武装力量还曾由马斯里(Abu Ayyub al-Masri)以及阿布·奥马尔·巴格达迪(Abu Omar al-Baghdadi)执掌，其名称，也从"基地组织伊拉克分支"(AQI)变更为"伊拉克伊斯兰国"(ISI)。2009年，美军以及伊拉克政府军在一次攻击中同时击毙了马斯里和巴格达迪。此后，伊拉克的暴力冲突明显减少，"伊拉克伊斯兰国"似乎已经被击溃。</p>
+<p>
+2011年底，美军从伊拉克撤离。也就是从这时起，"伊拉克伊斯兰国"开始在新领袖阿布·贝克尔·巴格达迪(Abu Bakr al-Baghdadi)的麾下重组。该组织也在这时更换了新名字："伊拉克与大叙利亚伊斯兰国"(ISIS)。这也彰显了该组织更大的野心。</p>
+<p>
+而叙利亚的内战也为该组织提供了可乘之机。期间，这一极端组织越过了边界，从伊拉克来到了叙利亚，加入了抗击阿萨德政权的战斗。与此同时，该组织与基地组织总部发生了严重分歧。基地组织领导人扎瓦希里(Ayman al-Zawahiri)拒绝与"伊拉克与大叙利亚伊斯兰国"在叙利亚展开军事合作。</p>
+<p>
+<b>成立"伊斯兰国"</b></p>
+<p>
+和基地组织闹翻并没有妨碍"伊拉克与大叙利亚伊斯兰国"取得军事胜利。他们不仅仅打击阿萨德政权，也同样打击其他相对温和的叙利亚反对派。在叙利亚东北部地区站稳脚跟后，该组织往伊拉克杀了个回马枪。2014年6月初，伊拉克第二大城市
+摩苏尔被占领 
+。而伊拉克政府军作战不利、节节败退，更是导致极端武装攻占了伊拉克西北部的大片领土。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-17845692/18880855" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18880855_404,00.jpg" alt="Irak IS Öl" title="控制产油区，为该恐怖组织带来了重要财源"></a>
+<p>控制产油区，为该恐怖组织带来了重要财源</p>
+</div> <p>
+2014年6月底，该组织宣布成立"伊斯兰国"(IS)，阿布·奥马尔·巴格达迪担任哈里发。在"伊斯兰国"掌控的区域内，强行推行伊斯兰教法；妇女必须佩带面纱，否则将受到死亡威胁。而基督徒以及
+<a href="http://dw.com/zh/%E4%BC%8A%E6%8B%89%E5%85%8B%E9%9B%85%E5%85%B9%E8%BF%AA%E4%BA%BA%E7%94%9F%E6%AD%BB%E6%94%B8%E5%85%B3/a-17838169">雅兹迪派穆斯林</a>
+则不得不
+<a href="http://dw.com/zh/%E4%BC%8A%E6%8B%89%E5%85%8B%E5%B1%80%E5%8A%BF%E7%B4%A7%E5%BC%A0-%E5%A4%A7%E6%89%B9%E5%B9%B3%E6%B0%91%E9%80%83%E9%9A%BE/a-17744180">逃离该地区</a>
+。</p>
+<p>
+"伊斯兰国"占领了伊拉克以及叙利亚的大片产油区，截获了大量资产。许多美军遗留的武器也被"伊斯兰国"收入囊中。而从前萨达姆军队里受过良好训练的逊尼派军官以及士兵，此时也纷纷加入了这一极端组织，想要借机报复打压他们的什叶派时任伊拉克总统马利基(Nuri al-Maliki)。</p>
+<p>
+宣布成立“伊斯兰国”后，该极端组织也吸引了许多欧洲的年轻人前往中东参与“圣战”。来自德国的“圣战者”就有上百人。美茵茨大学的阿拉伯问题研究专家迈耶尔(Günter Meyer)指出，目前大约有5万名武装人员效力于“伊斯兰国”，而后者也由于“生财有道”，向这些武装人员开出了丰厚报酬。</p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HE7t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃尔多安服软 普京依旧挥大棒</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 土耳其总统埃尔多安(Recep Tayyip Erdogan)周六表示，俄土两国应当尝试"以积极的方式应对这一事件"。他说，对于俄军战机被土耳其击落，"我真的感到很遗憾。……我们都希望这一切没有发生，但是它却发生了。"</p>
+<p>
+埃尔多安还补充说，下周在巴黎进行的气候峰会，将是弥合两国分歧的契机。此前，埃尔多安已经透露，他将利用峰会之机，寻求和普京面谈。土耳其总统强调，击落事件不应该持久地损害两国关系。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18882217/18873792" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18873792_404,00.jpg" alt="Türkei Syrien Kampfjet Russland Abschuss Grenzgebiet " title="俄罗斯：击落战机是背后捅刀"></a>
+<p>俄罗斯：击落战机是背后捅刀</p>
+</div> <p>
+<b>俄罗斯颁布制裁措施</b></p>
+<p>
+与此同时，土耳其政府则建议本国公民避免在非必要的情况下前往俄罗斯。土耳其外长恰武什奥卢(Mevlüt Cavusoglu)表示，在局势没有明朗之前，计划前往俄罗斯度假的土耳其游客应当推迟行程。</p>
+<p>
+而俄罗斯方面则已经抢先一步单方面宣布取消对土耳其公民的免签证入境待遇，该决定将在2016年1月1日生效。俄土两国的互免签证政策2011年4月出台，主要受益的是两国的游客以及旅游业。而在击落事件发生后，许多旅行社纷纷取消了前往土耳其的旅行团。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%8D%E9%81%93%E6%AD%89%E5%B0%B1%E5%88%B6%E8%A3%81-%E4%BF%84%E5%9C%9F%E8%88%8C%E6%88%98%E4%B8%8D%E5%81%9C/a-18880969" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">不道歉就制裁 俄土舌战不停</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p> 继表示将对土耳其实施大规模经济制裁后，俄罗斯又宣布取消对土耳其人的免签待遇。与此同时，两国围绕飞机击落事件展开的舌战也愈演愈烈。 (27.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E7%A7%B0%E5%87%BB%E8%90%BD%E4%BF%84%E6%88%98%E6%9C%BA%E5%9B%A0%E5%9B%BD%E7%B1%8D%E4%B8%8D%E6%98%8E/a-18876884" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其称击落俄战机因“国籍不明”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周三土耳其击落一架俄罗斯战机之后，两国关系越加紧张。土耳其公布“警告”被击落俄战机的录音，试图进一步澄清原因并表示愿意与俄罗斯开展“任何形式的合作”。
+(26.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E5%9C%9F%E5%87%BB%E8%90%BD%E4%BF%84%E6%9C%BA%E4%B8%BA%E9%A2%84%E8%B0%8B%E7%9A%84%E6%8C%91%E8%A1%85/a-18876380" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯：土击落俄机为“预谋的挑衅”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>俄罗斯的战斗机被土耳其击落后，两国关系受到严重破坏。俄罗斯外长确信，此举为有意而为之。 (25.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+周六，克里姆林宫还宣布了一系列针对土耳其的临时经济制裁措施，不少土耳其产品被限制进口，土耳其企业在俄罗斯境内的一些行为也将受限。俄罗斯国内的旅行社被禁止提供前往土耳其旅游的相关产品，航空公司也不准在俄罗斯与土耳其之间经营包机业务。</p>
+<p>
+<b>克里姆林宫：普京已经做好了"一切准备"</b></p>
+<p>
+当天，克里姆林宫一名发言人还强硬地表态，指责土耳其空军的行为"彻底疯狂"；安卡拉政府的所作所为就像"一场闹剧"。这名发言人指出，普京总统已经为局势的一切发展做好了准备。不过，莫斯科方面没有透露普京与埃尔多安是否会在巴黎峰会上单独会晤。周五，普京已经拒绝过与埃尔多安直接通话；他的理由是：埃尔多安至今没有作出道歉。</p>
+
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HE7t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃尔多安想见普京：“真希望这一切没有发生”</a>
 </h2>
 <p>
@@ -431,7 +623,7 @@
 到目前为止，西方国家一直排除和叙利亚阿萨德政府军进行合作的可能性。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HDur?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">披露政府向IS偷运武器 土耳其记者遭逮捕</a>
 </h2>
@@ -838,50 +1030,6 @@ rechts
 <b>寻找盟友</b></p>
 <p>
 巴黎政府迄今拒绝与阿萨德政权合作。不过，在发生巴黎恐袭事件后，奥朗德总统力图构建打击"伊斯兰国"国际联盟。本周四，奥朗德在莫斯科同俄罗斯总统普京就打击"伊斯兰国"事宜举行了磋商。为鼓励莫斯科参与国际社会共同打击"伊斯兰国"，法国政界近日有人建议，欧盟取消因俄罗斯吞并克里米亚半岛及其乌克兰政策而对之实施的制裁。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HDQi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐怖分子计划袭击多特蒙德？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）柏林的恐怖分子是否计划在多特蒙德发动一次袭击？在两名疑为伊斯兰主义者于柏林被捕后，周五，针对他们的调查仍在继续。他们一个是叙利亚人，一个是突尼斯人，与恐怖组织“伊斯兰国”关系密切。调查人员已经找到在多特蒙德计划发动恐怖袭击的证据。柏林《每日镜报》的相关消息已在周四晚上得到德新社的证实。</p>
-<p>
-专业人士周四在一个清真寺和一辆可能属于犯罪嫌疑人的小型货车里寻找炸药。警方晚间宣布没有找到危险物质。因为怀疑他们预谋一起严重的危害国家的罪行，警方决定对这两名年龄分别为28和46岁的男子予以调查。</p>
-<p>
-根据警方监控获得的信息，当局怀疑，爆炸装置的一部分，也许还有武器零件，可能将由慕尼黑运往柏林夏洛滕堡的一个穆斯林文化协会所属的清真寺。用以发动恐怖袭击的武器和炸药也可能由那里运往多特蒙德。</p>
-<p>
-柏林市警察局长克劳斯·坎特（Klaus Kandt）说，没有证据表明柏林会出现恐怖袭击。“对柏林来说，危险不存在。”至于是否发现在别的联邦州进行恐怖袭击计划的证据，警察局长不愿提及。“对于别的联邦州的安全形势，我不愿意发表评论。”</p>
-<p>
-周四下午，警察带着专门搜索炸药的警犬搜查了伊斯兰文化中心所属的这家清真寺，没有找到可疑物品。警方表示，对清真寺的搜索是“排查危险状况”。</p>
-<p>
-周四晚上，在柏林布里茨区，就是逮捕两名犯罪嫌疑人的地方，这辆挂柏林车牌的小型运货车也遭到搜查。因为调查人员起初怀疑车上的一个可疑的包里有炸药，所以附近的约120名居民被疏散了一段时间。到场的还有负责拆除炸弹引线的专家。但是目前仍不清楚，嫌疑人是生活在柏林，还是来自外国。警方说，他们并非出生在柏林。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HDQi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德警方释放两名涉恐嫌疑人</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）因为被怀疑从事恐怖活动在柏林被捕的两名涉嫌伊斯兰主义者已经被释放。周五，一位警察局的发言人说，在周四对一座清真寺和一辆汽车的检查中没有发现任何危险物品。这两名分别为28和46岁的男子曾被怀疑属于恐怖组织“伊斯兰国”。他们在柏林市布里茨区被逮捕。警方曾怀疑他们在一辆小汽车中藏有炸药，但后来无法证实。在逮捕他们以前，一座清真寺被搜查，因为也怀疑那里藏有炸药，但是最终也没有找到。</p>
-<p>
-<br>
-根据警方最初说法，因为怀疑他们预谋一起严重的危害国家的罪行，警方决定对这两名可能是伊斯兰主义者的男子予以调查。但是目前仍不清楚，嫌疑人是曾生活在柏林，还是来自外国。警方说，他们并非出生在柏林。</p>
-<p>
-<br><strong>“对柏林来说，危险不存在”</strong></p>
-<p>
-<br>
-柏林市警察局长克劳斯·坎特（Klaus Kandt）说，没有证据表明柏林会出现恐怖袭击。“对柏林来说，危险不存在。”至于是否发现在别的联邦州进行恐怖袭击计划的证据，警察局长不愿提及。“对于别的联邦州的安全形势，我不愿意发表评论。”</p>
-<p>
-<br>
-周四下午，警察带着专门搜索炸药的警犬搜查了伊斯兰文化中心所属的这家清真寺，没有找到可疑物品。警方表示，对清真寺的搜索是“排查危险状况”。</p>
-<p>
-<br><strong>搜查时采取了疏散措施</strong></p>
-<p>
-<br>
-周四晚上，在柏林布里茨区，就是逮捕两名犯罪嫌疑人的地方，一辆挂柏林车牌的小型运货车也遭到搜查。因为调查人员起初怀疑车上的一个可疑的包里有炸药，所以附近的约120名居民被疏散了一段时间。到场的还有负责拆除炸弹引线的专家。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
