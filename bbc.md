@@ -21,7 +21,7 @@
 </h2>
 <p>2015年11月26日，北京法院判决：无罪释放高瑜。北京的法院判决书中，比较平实地描述了明镜媒体和我个人，并没有将我们戴上“境外间谍机构”、“反动组织”的帽子，相信他们是作了细致的取证。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_turkey_russia_moscow_defences_syria" target="bbc-mirror">莫斯科强化叙利亚境内基地防空措施</a>
 </h2>
