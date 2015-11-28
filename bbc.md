@@ -21,7 +21,7 @@
 </h2>
 <p>2015年11月26日，北京法院判决：无罪释放高瑜。北京的法院判决书中，比较平实地描述了明镜媒体和我个人，并没有将我们戴上“境外间谍机构”、“反动组织”的帽子，相信他们是作了细致的取证。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_turkey_russia_moscow_defences_syria" target="bbc-mirror">莫斯科强化叙利亚境内基地防空措施</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>教宗方济各的生态顾问呼吁天主教徒参与周日的气候游行。在一封写给各地主教的内部信件中，彼得·图克森枢机说人们应该受“鼓励”去行使“生态公民权”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151128_vid_anastasia_lin_hongkong" target="bbc-mirror">视频：加拿大华裔世界小姐候选人香港转机被拒</a>
 </h2>
