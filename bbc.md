@@ -17,9 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_turkey_erdogan_sadden" target="bbc-mirror">埃尔多安：对击落俄国战机感到悲哀</a>
+</h2>
+<p>土耳其总统埃尔多安在拒绝向俄国道歉同时，表示对击落俄国战机感到悲哀。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_merkel_china" target="bbc-mirror">默克尔吁中国制定和兑现减排指标</a>
+</h2>
+<p>巴黎气候大会前夜，德国总理默克尔对中国减排承诺表欢迎，但希望能真正兑现。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151128_sanglan_controversy" target="bbc-mirror">桑兰争议继续发酵 新华社称她撒谎</a>
 </h2>
 <p>新华网报告指责桑兰17年前在美国摔伤事件中“撒谎”，遭到桑兰微博反驳。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_world_pyramid_secret_chamber" target="bbc-mirror">埃及：图坦卡门墓穴发现“密室”</a>
+</h2>
+<p>考古专家称九成把握在图坦卡门法老墓穴发现“密室”；三千年艳后谜有望获解。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -57,7 +75,7 @@
 </h2>
 <p>美国科罗拉多一计划生育诊所发生枪击案，两名平民及一名警察死亡，凶嫌被捕。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_china_military_jets_japan" target="bbc-mirror">中国空军多型飞机飞至日本岛屿附近巡航</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151128_ana_climate_change_china_challenges" target="bbc-mirror">分析：巴黎峰会上的中国任务</a>
 </h2>
 <p>气候变化国际峰会将于11月30日至12月11日在巴黎召开。会议举行正值全球经济复苏乏力、新兴经济体努力谋求转型发展之际。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_paris_climate_conference_players" target="bbc-mirror">新闻背景：巴黎气候大会哪些国家可能左右大局</a>
-</h2>
-<p>195个国家的代表将出席周一（11月30）的巴黎气候大会，商讨应对全球气候变暖问题，中、美、印等国家都有可能推动或阻止达成协议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_nigeria_bombing" target="bbc-mirror">尼日利亚什叶派穆斯林遭自杀式炸弹攻击</a>
-</h2>
-<p>非洲国家尼日利亚北部卡诺州一个什叶派穆斯林的祈祷活动受到自杀式炸弹攻击，至少造成21人死亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151127_vid_climate_change" target="bbc-mirror">视频：气候变化倒底是怎么回事</a>
-</h2>
-<p>各国领导人，科学家和活动人士将在11月底聚集巴黎参加联合国气候变化会议， 希望达成具有约束性的应对措施。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
