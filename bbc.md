@@ -81,13 +81,13 @@
 </h2>
 <p>日本不顾国际间的强烈反对，在停止一年多后，再次决定恢复南极捕鲸。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_usa_colorad_springs_shooting" target="bbc-mirror">美国科罗拉多州枪击案三人死亡</a>
 </h2>
 <p>美国科罗拉多一计划生育诊所发生枪击案，两名平民及一名警察死亡，凶嫌被捕。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_china_military_jets_japan" target="bbc-mirror">中国空军多型飞机飞至日本岛屿附近巡航</a>
 </h2>
