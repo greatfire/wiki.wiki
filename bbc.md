@@ -57,7 +57,7 @@
 </h2>
 <p>联合国强烈谴责袭击维和部队行为。马里近日刚发生过有三名中国人在内多人死亡的酒店袭击。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_alan_kurdi_canada" target="bbc-mirror">加拿大将接收溺死海滩小难民全家</a>
 </h2>
