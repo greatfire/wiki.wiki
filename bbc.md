@@ -105,13 +105,13 @@
 </h2>
 <p>年关将至，韩中FTA却在韩国国会，因朝野无法对受害产业的补偿对策达成共识，面临延后批准的难局。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_turkey_russia_moscow_defences_syria" target="bbc-mirror">莫斯科强化叙利亚境内基地防空措施</a>
 </h2>
 <p>通过在叙利亚海岸附近部署一艘巡洋舰，并在驻叙利亚基地部署新的防空导弹系统，莫斯科已强化叙利亚境内基地的防空措施。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151128_1201_google_hangout_trailer" target="bbc-mirror">视频讨论预告：如何看21世纪中国女性地位？</a>
 </h2>
