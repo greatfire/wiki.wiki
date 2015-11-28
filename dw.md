@@ -17,6 +17,87 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HE5N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：货币战争，谁将出局？</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)<b>《法兰克福评论报》</b>关注了人民币有望被纳入IMF特别提款权(SDR)之一揽子货币中。作者分析指出，这将是中国货币的加冕礼，而在此之前，人民币早已成为全球资本主义的重量级货币。</p>
+<p>
+"人民币被纳入一揽子货币，其短期影响并不会太大。中国在国际货币基金组织(IMF)的地位将有所上升，全球市场对人民币的需求也会增长。据英国渣打银行估计，增长幅度约为10亿美元。长期来看，中国将会凭借人民币挑战当前的世界霸权。问题的关键是：谁家的货币会被认作全球硬通货？"</p>
+<p>
+"现在主宰地球的是美元。在美元背后，则是美国冠绝全球的经济以及军事实力。在全球范围内，美元都是储备、支付、信贷工具。这一世界性的需求为美国带来了许多好处：比如融资方便。尽管美国是全球最大的负债国，但是他们依然几乎不用支付利息。这是因为华盛顿是'终极财产安全港'，同时也是美元这一世界货币的发行方。" </p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BA%BA%E6%B0%91%E5%B8%81%E8%87%AA%E7%94%B1%E5%85%91%E6%8D%A2%E5%B0%86%E5%86%99%E5%85%A5%E5%8D%81%E4%B8%89%E4%BA%94/a-18824179" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">人民币自由兑换将写入“十三五”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>根据中国媒体公布的有关十三五规划的最新文件，中国计划到2020年实现人民币的自由兑换。 (03.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BA%BA%E6%B0%91%E5%B8%81%E5%85%A5%E7%AF%AE%E4%B9%8B%E8%B7%AF%E8%B6%8A%E8%B5%B0%E8%B6%8A%E9%A1%BA/a-18695656" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">人民币“入篮”之路越走越顺</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在土耳其安卡拉举行的G20国财长会议上，几乎已听不到强烈反对人民币被纳入国际货币基金组织储备货币篮的声音。与此同时，美国方面敦促中国避免竞争性贬值。 (05.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%8D%8F%E5%95%86%E5%9C%A8%E5%90%89%E5%B8%83%E6%8F%90%E5%BB%BA%E7%AB%8B%E5%86%9B%E4%BA%8B%E5%90%8E%E5%8B%A4%E5%9F%BA%E5%9C%B0/a-18878166" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国协商在吉布提建立军事后勤基地</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>目前，中国军方正与非洲国家吉布提就在该国建设后勤设施进行协商。如果进展顺利，这将是中国在非洲的首个军事后勤基地。 (26.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%8B%93%E5%B1%95%E7%8F%8D%E7%8F%A0%E9%93%BE%E4%B8%AD%E5%9B%BD%E6%80%BB%E5%8F%82%E8%B0%8B%E9%95%BF%E8%AE%BF%E5%90%89%E5%B8%83%E6%8F%90/a-18840513" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">拓展“珍珠链”？中国总参谋长访吉布提 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国军队总参谋长房峰辉访问吉布提，再次引发外界对于北京政府计划在非洲之角建立军事基地的猜测。尽管中国政府迄今没有确认这一消息，但中吉两国贸易关系近年来迅速升温。 (10.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%A8%E5%90%89%E5%B8%83%E6%8F%90%E8%AE%BE%E7%AB%8B%E6%B5%B7%E5%86%9B%E5%9F%BA%E5%9C%B0%E5%8C%97%E4%BA%AC%E4%B8%8D%E7%BD%AE%E5%8F%AF%E5%90%A6/a-18540979" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">在吉布提设立海军基地？北京不置可否</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国防部周四（6月25日）拒绝确认有关正在与吉布提商讨设立海外军事基地的报道。但有关中国海军与位于非洲之角的这个国家之间关系密切，确实不争的事实。 (25.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+"而且，全球的资金都倾向于存到美国。美国企业可以用本国货币直接支付给境外供应商，也能够容易地找到投资者，还能直接用美元进行全球投资。正是这些好处，促使了一些欧洲国家打造了欧元。"</p>
+<p>
+"长期来看，人民币可能会成为美元与欧元的竞争对手。中国政府近年来一直在努力促使人民币国际化。一方面，继美元、欧元、日元之后，人民币将成为全球资本的又一选择。同时这也有助于给北京'松绑'：一旦人民币成为了自主的国际性货币，中国就不再需要为了金融安全而储备巨额外汇，这些钱就可以用来投资。此外，国际化的人民币，还能让中国市场进一步开放，吸引全球的人民币资产前来储蓄。这将打破西方对国际金融市场的垄断。"</p>
+<p>
+作者在文章最后，将货币竞争与地缘政治竞争相提并论，认为人民币成为国际性重要货币的趋势不可阻挡。"而问题的关键依然是，谁会被挤出局。毕竟，在国际货币体系的顶端，没有那么多的空间容纳所有竞争者。"</p>
+<p>
+<b>《南德意志报》</b>则注意到了中国将在吉布提建立军事后勤补给基地。文章指出，这是中国向世界发出的一个明确的信号。</p>
+<p>
+"位于非洲之角的小国吉布提仅有87万人口。一段时间以来，吉布提已经成为了东非地区具有重要军事以及商贸意义的战略枢纽。吉布提扼守连通印度洋与红海的曼德海峡。如果要派遣无人侦察飞机前往苏丹、索马里、阿拉伯半岛、也门等地，这里是理想的基地。中国已经在该国大量投资，用于建设公路以及铁路。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18882061/18429430" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18429430_404,00.jpg" alt="Dschibuti Hafen" title="夕阳下的吉布提港口"></a>
+<p>夕阳下的吉布提港口</p>
+</div> <p>
+"按照传统，中国的军队主要任务是边防以及国内事务。目前，拥有220万现役兵员的人民解放军是全球最大规模的军队，其中，陆军占了主要地位。在中国的新军事战略中，海军的地位越发重要。而且，海军不仅仅将增强近海防御的实力。通过在吉布提建设补给基地，中国将极大地扩大其军事影响力。"</p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HE2T?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马其顿加入修铁栏挡难民行列</a>
 </h2>
 <p>
@@ -773,33 +854,6 @@ rechts
 另外，周五公布的统计数字显示，中国工业企业利润在10月下跌4.6%，连续五个月走低，这也让股市承受相当压力。</p>
 <p>
 下周二，中国官方的制造业商务活动指数月度报告将公布。路透社进行的调查显示，外界普遍预计该指数将连续四个月出现下滑，显示世界第二大经济体依然没有摆脱衰退的阴影。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HDNc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：  德国不愿作壁上观</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）对法国的恐怖袭击改变了一切。它们对欧洲是沉重一击。欧洲现在反击了，而且是全线反击。默克尔本周三（11月25日）在联邦议院表示，“伊斯兰国”只能以军事手段战胜之。此言让人惊怵。迄今，德国避免与“伊斯兰国”做直接军事交锋，而只是向在伊拉克北部的库尔德“自由斗士”民兵提供支持。这或许是一大贡献，但，发生了巴黎恐袭血案后，德国已无法继续只提供这样的贡献了。</p>
-<p>
-随着法国总统奥朗德恳请德国有更多投入，情势剧变。默克尔总理闻风而动。由此观之，她表现出了与受重创的法国友人的真正团结精神。联邦政府不是一直都在强调，在大危机年代不会作壁上观？此话并非只指军事，但包括军事。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-18879348/18693952" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18693952_404,00.jpg" alt="Werkhäuser Nina Kommentarbild App PROVISORISCH" title="本文作者"></a>
-<p>本文作者</p>
-</div>
-<p>于是，联邦国防军现在将为打击恐怖武装做出自己的贡献。这可以理解。因为，它事关德国的信誉。但它也有些出人意外。此前，德方以为，随着制定出扩大在马里行动范围的计划，似乎是找到了一种恰当的解决办法，能够让联邦国防军在远离叙利亚的地方做出自己的相关贡献。</p>
-<p>
-现在，联邦政府以飞快速度制定了向反伊斯兰联盟提供军事支持的一揽子计划：派遣旋风式战机用于侦察、派遣一艘护卫舰护卫法国航母、提供空中加油。这是一个谨慎拟就的一揽子计划，它既要能满足盟友对德国的期待，同时又绝不让德国士兵走上一场残酷内战的最前线。护卫、侦察、后勤—联邦国防军都行；派遣地面部队或对“伊斯兰国”重镇实施空袭，则排除在外。</p>
-<p>
-所以，这一行动计划，法国方面会感激，并接受，但又不致让联邦国防军感到力不从心。如此，德国表现出了团结精神，但也因此进入了一个两难境地：不动用军事手段无法战胜“伊斯兰国”；但，军事压力越大，恐怖主义报复行动的危险便也越大。对德国而言，也是这样。</p>
-<p>
-<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
