@@ -27,7 +27,7 @@
 </h2>
 <p>土耳其一位知名的亲库尔德族的律师和人权活动者在东南部城市迪亚巴克尔遭到枪击身亡。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_macedonia_fence" target="bbc-mirror">移民危机：马其顿边境设栅栏引爆冲突</a>
 </h2>

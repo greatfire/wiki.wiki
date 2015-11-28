@@ -302,7 +302,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HE7A?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">气候峰会前夕 默克尔大赞中国、亦提要求</a>
 </h2>
@@ -332,7 +332,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HE5N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：货币战争，谁将出局？</a>
 </h2>
