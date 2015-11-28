@@ -45,7 +45,7 @@
 </h2>
 <p>美国科罗拉多一计划生育诊所发生枪击案，两名平民及一名警察死亡，凶嫌被捕。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_china_military_jets_japan" target="bbc-mirror">中国空军多型飞机飞至日本岛屿附近巡航</a>
 </h2>
