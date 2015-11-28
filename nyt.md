@@ -86,7 +86,7 @@
 </h2>
 <p>刚刚遭受恐怖袭击的巴黎又迎来一个高规格安全挑战：全球气候峰会。届时包括习近平和奥巴马在内的政要都将出席。法国承诺增派近3000名警察保护与会者。                Jacques Brinon/Associated Press                本周，宪兵在巴黎巡逻。法国将增派3000警力，保护将于本周日开始陆续抵达巴黎参加气候大会的约5万名访客与147位国家元首。                                    Patrick Kovarik/Agence France-Presse — Getty Images                 ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151127/c27chinaclone/" target="nyt-mirror">世界最大动物克隆中心落户天津，中国人买账吗？</a>
 </h2>
