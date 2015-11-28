@@ -56,7 +56,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HE05?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国驻马里维和部队遭袭</a>
 </h2>
@@ -86,7 +86,7 @@
 巴黎系列恐怖袭击事件过后，德国政府决定，支持法国的反恐行动，扩大马里驻军的规模。德国联邦军计划派遣最多650名士兵参与马里的军事行动。</p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HDxR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日中两国军机再次“过招”</a>
 </h2>
@@ -167,7 +167,7 @@
 每年，日本会上百次出动战机防卫该国领空，一方面针对俄罗斯，一方面针对中国。2014年6月11日就曾发生过日本F15型战机与中国图-154侦察机接近的状况。日本称，中国战机"异常接近"日本自卫队侦察机，对日本战机造成威胁。而中国方面则表示图-154侦察机在"中国近海有关空域正常飞行时"，遭到"日本2架F-15飞机抵近跟踪，最近距离约30米，严重影响中方飞行安全。"一天后，日本政府约见中国驻日大使，抗议两架中国苏-27战机日前在东海上空两国防空识别区重叠空域飞至距日机仅30米的地方。日本官方长官菅义伟称，"这是一种令人非常遗憾的、不能容忍的行为"。而中国国防部则表示，被日本军机追踪的是中国的图154侦察机，中方也在网上公布了记录日本军机接近的视频录像。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HDut?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德媒：俄罗斯地面部队已进驻叙利亚</a>
 </h2>
@@ -288,7 +288,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HCVR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国警察反恐能力有多强？</a>
 </h2>
