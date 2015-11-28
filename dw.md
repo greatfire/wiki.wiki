@@ -184,7 +184,7 @@
 九月中旬，匈牙利就与塞尔维亚接壤的边境地区建起了围栏，之后又封锁了其和克罗地亚的边境。作为回应，斯洛文尼亚也开始在和克罗地亚的边境上修筑栅栏。鉴于难民的大量涌入，奥地利则加强了其与斯洛文尼亚的边境管控。措施之一就是一两个月内在奥地利的施泰尔马克（Steiermark）建成一个近四公里长、2.2米高的过境区。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HE0u?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎恐怖袭击犯或有德国同伙</a>
 </h2>
@@ -225,7 +225,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HE05?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国驻马里维和部队遭袭</a>
 </h2>
@@ -420,7 +420,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HDtu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾谨慎应对"反恐"</a>
 </h2>
