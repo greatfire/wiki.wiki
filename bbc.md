@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_usa_colorad_springs_shooting" target="bbc-mirror">美国科罗拉多州枪击案三人死亡</a>
+</h2>
+<p>美国科罗拉多一计划生育诊所发生枪击案，两名平民及一名警察死亡，凶嫌被捕。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_china_military_jets_japan" target="bbc-mirror">中国空军多型飞机飞至日本岛屿附近巡航</a>
 </h2>
 <p>中国军方证实包括H-6K轰炸机在内的多种型号飞机在其划定的航空识别区巡航，日本战机紧急起飞戒备。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151127_vid_taiwan_small_party" target="bbc-mirror">视频：台湾挑战两大政党的小党候选人</a>
 </h2>
 <p>王宝萱是绿党与社会民主党桃园市第一选区（龟山、芦竹）的立法委员候选人，挑战国民党和民进党，能否成功？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_world_is_territory" target="bbc-mirror">分析：空袭是否使IS领土缩水？</a>
-</h2>
-<p>BBC和特邀专家分析认为，首相卡梅伦有关空袭导致伊斯兰国丧失领土的说法不准确。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
