@@ -63,7 +63,7 @@
 </h2>
 <p>康师父集团在台湾的顶新集团劣油案，被彰化地方法院一审判决公司高层全部无罪，此一宣判引起台湾舆论哗然。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151128_china_rights_activist" target="bbc-mirror">观点：中国特色梦中的高瑜案——密令与法官</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>气候变化国际峰会将于11月30日至12月11日在巴黎召开。会议举行正值全球经济复苏乏力、新兴经济体努力谋求转型发展之际。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_paris_climate_conference_players" target="bbc-mirror">新闻背景：巴黎气候大会哪些国家可能左右大局</a>
 </h2>
