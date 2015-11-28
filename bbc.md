@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_turkey_russia_moscow_defences_syria" target="bbc-mirror">莫斯科强化叙利亚境内基地防空措施</a>
+</h2>
+<p>通过在叙利亚海岸附近部署一艘巡洋舰，并在驻叙利亚基地部署新的防空导弹系统，莫斯科已强化叙利亚境内基地的防空措施。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151128_1201_google_hangout_trailer" target="bbc-mirror">视频讨论预告：如何看21世纪中国女性地位？</a>
+</h2>
+<p>BBC推出2015年度100 Women （“巾帼百名”）系列节目。BBC中文网将在12月1日连同BBC国际台十多个语言组进行谷歌环聊（Google Hangout），讨论有关女性的议题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_church_climate_change" target="bbc-mirror">巴黎气候峰会：教宗幕僚促信众参与气候游行</a>
+</h2>
+<p>教宗方济各的生态顾问呼吁天主教徒参与周日的气候游行。在一封写给各地主教的内部信件中，彼得·图克森枢机说人们应该受“鼓励”去行使“生态公民权”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151128_vid_anastasia_lin_hongkong" target="bbc-mirror">视频：加拿大华裔世界小姐候选人香港转机被拒</a>
 </h2>
 <p>加拿大华裔世界小姐候选人林耶凡11月26日尝试从香港转机前往三亚参加选美决赛，但在香港机场被拒绝登机。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151127_press_shanghai_maths" target="bbc-mirror">英媒：上海老师教数学 英国孩子盼高分</a>
 </h2>
 <p>上海的数学老师能给英国孩子带来什么？中国在国际角力中最强大的武器是什么？这是今天英国报刊上可圈可点的文章。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151127_china_schinasea_resolving_way" target="bbc-mirror">观点：第三方仲裁是解决领土领海争端的唯一合法手段</a>
-</h2>
-<p>仲裁，有理说理，谁主张谁举证。国际贸易中的争端大多是通过仲裁解决的。为什么政治领域就不行呢？主权本来就不是一成不变的。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151127_britain_focus_london_smog" target="bbc-mirror">漫话英伦：伦敦面临21世纪“大雾霾”威胁</a>
-</h2>
-<p>著名的“清洁空气法案”60周年来临之际，人们呼吁出台一个新的清洁空气法，对付今天的的雾霾。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_turkey_russia_calming" target="bbc-mirror">土耳其试图缓解击落俄国战机危机</a>
-</h2>
-<p>安卡拉面对各方压力，在击落俄国战机问题上开始缓和口径，但仍拒绝道歉。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
