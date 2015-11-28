@@ -63,7 +63,7 @@
 </h2>
 <p>此前被国民党提名为总统候选人但后来又被撤换的洪秀柱，举行记者会说她将不接受新党提名参选下届立委，并会留在国民党内。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151127_vid_taiwan_small_party" target="bbc-mirror">视频：台湾挑战两大政党的小党候选人</a>
 </h2>
