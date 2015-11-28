@@ -105,7 +105,7 @@
 </h2>
 <p>2015年11月26日，北京法院判决：无罪释放高瑜。北京的法院判决书中，比较平实地描述了明镜媒体和我个人，并没有将我们戴上“境外间谍机构”、“反动组织”的帽子，相信他们是作了细致的取证。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151128_south_korea_china_fta" target="bbc-mirror">韩中FTA国会批准遭延迟 朴槿惠“内外两难”</a>
 </h2>
