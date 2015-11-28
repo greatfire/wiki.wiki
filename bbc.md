@@ -51,7 +51,7 @@
 </h2>
 <p>伦敦前市长利文斯通在BBC的一档节目中说，英国前首相布莱尔因为忽视了安全机构的警告，最终让伦敦发生了7·7爆炸事件。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/11/151127_science_ponds_everest" target="bbc-mirror">喜马拉雅冰川融化 威胁登山安全</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>此前被国民党提名为总统候选人但后来又被撤换的洪秀柱，举行记者会说她将不接受新党提名参选下届立委，并会留在国民党内。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151127_vid_taiwan_small_party" target="bbc-mirror">视频：台湾挑战两大政党的小党候选人</a>
 </h2>
