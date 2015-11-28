@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_turkey_kurdish_lawyer" target="bbc-mirror">土耳其知名亲库尔德律师遭枪击身亡</a>
+</h2>
+<p>土耳其一位知名的亲库尔德族的律师和人权活动者在东南部城市迪亚巴克尔遭到枪击身亡。</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_macedonia_fence" target="bbc-mirror">移民危机：马其顿边境设栅栏引爆冲突</a>
 </h2>
 <p>马其顿军队在该国南部沿着希腊的边境设立两米高的栅栏，引发滞留当地的移民和警方爆发肢体冲突。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>“大嘴”特朗普支持率一周大跌十二百分点，但仍傲视共和党参选群雄。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_japan_waling" target="bbc-mirror">忽视国际裁决 日本恢复南极捕鲸</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_church_climate_change" target="bbc-mirror">巴黎气候峰会：教宗幕僚促信众参与气候游行</a>
 </h2>
 <p>教宗方济各的生态顾问呼吁天主教徒参与周日的气候游行。在一封写给各地主教的内部信件中，彼得·图克森枢机说人们应该受“鼓励”去行使“生态公民权”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151128_vid_anastasia_lin_hongkong" target="bbc-mirror">视频：加拿大华裔世界小姐候选人香港转机被拒</a>
-</h2>
-<p>加拿大华裔世界小姐候选人林耶凡11月26日尝试从香港转机前往三亚参加选美决赛，但在香港机场被拒绝登机。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
