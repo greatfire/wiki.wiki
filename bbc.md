@@ -21,7 +21,7 @@
 </h2>
 <p>俄罗斯宣布对土耳其实施经济制裁方案，以报复本周二土耳其在叙利亚边界击落了一架俄罗斯战机。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_turkey_kurdish_lawyer" target="bbc-mirror">土耳其知名亲库尔德律师遭枪击身亡</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>联合国强烈谴责袭击维和部队行为。马里近日刚发生过有三名中国人在内多人死亡的酒店袭击。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_alan_kurdi_canada" target="bbc-mirror">加拿大将接收溺死海滩小难民全家</a>
 </h2>
