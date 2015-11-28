@@ -17,6 +17,47 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HE0u?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎恐怖袭击犯或有德国同伙</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）迄今，德国人对巴黎恐怖袭击犯与德国极端分子之间可能的联系知之甚少。德国联邦司法部长马斯（Heiko Mass）迄今表示，德国安全机构拿不出德国与巴黎恐怖袭击案有关联的确凿证据。</p>
+<p>
+然而，据德国《明镜周刊》获得的信息，巴黎恐怖袭击案的主谋阿巴伍德（Abdelhamid Abaaoud）及其比利时和法国同伙与德国境内的伊斯兰主义者团伙-所谓的洛贝格旅（Lohberger Brigade）非常熟悉。该组织的成员是一些来自莱茵河下游丁斯拉肯市洛贝格区的年轻人。自2011年以来，他们建立了一个
+<a href="http://dw.com/zh/%E6%8E%A7%E5%88%B6%E6%9A%B4%E5%8A%9B%E8%90%A8%E6%8B%89%E8%8F%B2%E5%88%86%E5%AD%90%E9%98%B2%E6%82%A3%E4%BA%8E%E6%9C%AA%E7%84%B6/a-17276558">萨拉斐派小组</a>
+。2013年，多名"圣战者"前往叙利亚，加入所谓的"伊斯兰国"。</p>
+<p>
+<b>曾在叙利亚同吃同住？</b></p>
+<p>
+据《明镜周刊》报道，2014年年初，阿巴伍德及其同伙同"洛贝格旅"的数名成员共同居住在叙利亚北部阿萨斯市的同一栋房子内。同年2月，两个团伙的圣战分子曾在市中心一座雕像前拿着被斩首级合影。11月18日，阿巴伍德在法国警方在巴黎郊区的一次大搜捕行动中被击毙。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18881784/18860846" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18860846_401,00.jpg" alt="Frankreich Schießerei bei Polizeiaktion in Saint-Denis Paris" title="巴黎恐怖袭击后警方在巴黎郊区进行大搜捕"></a>
+<p>巴黎恐怖袭击后警方在巴黎郊区进行大搜捕</p>
+</div> 
+<p>
+迄今官方所获得的消息是，2007年和2008年，恐怖分子阿巴伍德曾分别在科隆购买了一辆汽车并开往比利时。2014年，他还从科隆/波恩机场转机飞往土耳其。</p>
+<p>
+联邦司法部长马斯表示，目前联邦总检察院正在对近200名涉嫌卷入叙利亚和伊拉克"伊斯兰国"冲突的被告启动约120个调查程序。这说明，"试图通过野蛮的恐怖行动在我们这里散布恐惧者，将受到法治国家的严厉制裁。"</p>
+<p>
+斯图加特检察院当下正在审核一名德国人涉嫌
+<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E6%81%90%E8%A2%AD%E6%AD%A6%E5%99%A8%E5%8F%AF%E8%83%BD%E6%9D%A5%E8%87%AA%E5%BE%B7%E5%9B%BD%E5%86%9B%E7%81%AB%E5%95%86/a-18879814">向巴黎一个买家提供了4支冲锋枪</a>
+事件是否与巴黎恐怖袭击有关。周四（11月26日），来自德国巴符州的该名24岁嫌疑人被拘捕调查。</p>
+<p>
+<b>"德国是潜在的袭击目标"</b></p>
+<p>
+联邦司法部长马斯认为德国的反恐局势很严峻。他说："
+<a href="http://dw.com/zh/%E6%9E%81%E7%AB%AF%E4%BC%8A%E6%96%AF%E5%85%B0%E5%AF%B9%E5%BE%B7%E5%9B%BD%E6%9E%84%E6%88%90%E8%87%B4%E5%91%BD%E5%8D%B1%E9%99%A9/a-17719482">德国是潜在的袭击目标</a>
+。"因此有必要提高警惕，加强对所谓的危险分子的监督以及重要机构和地区的警力。但是马斯拒绝了制定更严厉的安全法的要求。他说，德国的反恐怖主义刑法已经极其严厉。</p>
+
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HE05?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国驻马里维和部队遭袭</a>
 </h2>
 <p>
@@ -45,7 +86,7 @@
 巴黎系列恐怖袭击事件过后，德国政府决定，支持法国的反恐行动，扩大马里驻军的规模。德国联邦军计划派遣最多650名士兵参与马里的军事行动。</p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HDxR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日中两国军机再次“过招”</a>
 </h2>
@@ -758,85 +799,6 @@ rechts
 所以，这一行动计划，法国方面会感激，并接受，但又不致让联邦国防军感到力不从心。如此，德国表现出了团结精神，但也因此进入了一个两难境地：不动用军事手段无法战胜“伊斯兰国”；但，军事压力越大，恐怖主义报复行动的危险便也越大。对德国而言，也是这样。</p>
 
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HD7q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">报告：经济疲软或威胁到中国减排目标的实现</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）联合国气候大会即将在巴黎召开。据德新社报道，柏林智库墨卡托中国研究中心（Merics）周四表示，中国经济增长速度的严重放缓可能会影响其有关温室气体减排方面许诺的兑现。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%B0%86%E5%9C%A8%E5%B7%B4%E9%BB%8E%E6%B0%94%E5%80%99%E5%B3%B0%E4%BC%9A%E4%B8%8A%E5%8F%91%E8%A8%80/a-18874723" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平将在巴黎气候峰会上发言</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>北京确认，习近平主席将出席气候变化巴黎大会开幕式活动，并发表讲话。中国外交部官员称，中方不会提出新减排目标。
-(25.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E6%B0%94%E5%80%99%E7%BD%AA%E4%BA%BA%E7%9A%84%E6%89%BF%E8%AF%BA/a-18785678" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：“气候罪人”的承诺</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>伴随着巴黎气候大会的临近，环保问题成为媒体焦点。《时代周报》文章称，中、美这两个温室气体排放大户如今声称要一起环保减排，然而其承诺缺乏实际约束力。《新苏黎世报》则关注了中国碳排放交易问题。 (15.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E5%BE%B7%E5%9B%BD%E7%8E%AF%E5%A2%83%E9%83%A8%E9%95%BF%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%86%B7%E6%97%A0%E7%A2%8D%E4%B8%AD%E5%9B%BD%E6%B0%94%E5%80%99%E4%BF%9D%E6%8A%A4/a-18681433" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访德国环境部长:经济转冷无碍中国气候保护</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国环境部长亨德里克斯(Barbara Hendricks)相信，今年12月的巴黎峰会将取得成功。同时，她还认为，中国经济放缓不会影响中国气候保护的决心。 (29.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%A0%94%E7%A9%B6%E7%A7%B0%E4%B8%AD%E5%9B%BD%E7%A2%B3%E6%8E%92%E6%94%BE%E9%87%8F%E9%95%BF%E6%9C%9F%E8%A2%AB%E9%AB%98%E4%BC%B0/a-18659560" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">研究称中国碳排放量长期被高估</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>一项最新研究显示，过去十多年，中国的温室气体排放量一直被高估。同时中国的能源消耗量则被低估了。 (20.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%B8%A9%E5%AE%A4%E6%B0%94%E4%BD%93%E6%8E%92%E6%94%BE2025%E5%B9%B4%E5%8F%AF%E8%BE%BE%E5%B3%B0%E5%80%BC/a-18502625" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“中国温室气体排放2025年可达峰值”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>2014年底，中国国家主席习近平和美国总统奥巴马会晤后发表声明，宣布中国至迟到2030年达到二氧化碳排放峰值。据英国研究人员现在发表的一项研究，中国有望提前达到这一目标。 (08.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>"由于维持经济增长和防止失业率居高的目标享有优先地位，所以长期的结构调整可能会被推迟"，该机构在一份报告中还预测，中国领导层可能会面临转向通过一些高排放产业来短期刺激经济的"诱惑"，比如建筑业和基础设施建设等。</p>
-<p>
-此前中国采取的类似提振措施虽然都在刺激经济增长方面取得一定成效，但是对"控制煤炭消费和二氧化碳排放领域却造成了破坏性的影响"。</p>
-<p>
-中国和美国--全球两大温室气体排放国--在2014年11月共同宣布要加强在气候保护方面的努力。本月，中国和法国发表了一份联合声明，致力于在即将召开的巴黎气候大会上达成一份"雄心勃勃的、具有法律约束力的协议"。</p>
-<p>
-墨卡托中国研究中心的这份报告认为，中国到目前为止提出的具体减排许诺还"相当模糊"。</p>
-<p>
-北京表示将争取在2030年之前二氧化碳排放量达到峰值，并且将每单位国内生产总值二氧化碳排放比2005年降低60%-65%。但是这些都并非具体量化的减排指标。</p>
-<p>
-该报告指出，在月底开幕的气候大会上，气候保护问题的谈判者们必须考虑到中国经济增长减速的因素，鼓励提倡采取"绿色环保的刺激经济措施"。</p>
-<p>
-上述"绿色刺激"措施可以包括在清洁能源领域创造就业的一些试验性项目。</p>
-<p>
-中国国内生产总值在2015年第三季度的增长率为6.9%，低于之前中国政府为全年经济增长设定的目标值7%。</p>
-<p>
-中国国家主席习近平本月表示，中国在未来五年内的年经济增长率应该至少保持在6.5%以上。</p>
-<p>
-此前北京将中国2014年GDP增长率从原来公布的7.4%调低到7.3%，这是24年来的最低水平。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
