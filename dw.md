@@ -17,6 +17,71 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HE7t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃尔多安想见普京：“真希望这一切没有发生”</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 土耳其总统埃尔多安(Recep Tayyip Erdogan)周六表示，俄土两国应当尝试"以积极的方式应对这一事件"。他说，对于俄军战机被土耳其击落，"我真的感到很遗憾。……我们都希望这一切没有发生，但是它却发生了。"</p>
+<p>
+埃尔多安还补充说，下周在巴黎进行的气候峰会，将是弥合两国分歧的契机。此前，埃尔多安已经透露，他将利用峰会之机，寻求和普京面谈。土耳其总统强调，击落事件不应该持久地损害两国关系。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18882217/18873792" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18873792_404,00.jpg" alt="Türkei Syrien Kampfjet Russland Abschuss Grenzgebiet " title="俄罗斯：击落战机是背后捅刀"></a>
+<p>俄罗斯：击落战机是背后捅刀</p>
+</div> <p>
+<b>俄罗斯颁布制裁措施</b></p>
+<p>
+与此同时，土耳其政府则建议本国公民避免在非必要的情况下前往俄罗斯。土耳其外长恰武什奥卢(Mevlüt Cavusoglu)表示，在局势没有明朗之前，计划前往俄罗斯度假的土耳其游客应当推迟行程。</p>
+<p>
+而俄罗斯方面则已经抢先一步单方面宣布取消对土耳其公民的免签证入境待遇，该决定将在2016年1月1日生效。俄土两国的互免签证政策2011年4月出台，主要受益的是两国的游客以及旅游业。而在击落事件发生后，许多旅行社纷纷取消了前往土耳其的旅行团。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%8D%E9%81%93%E6%AD%89%E5%B0%B1%E5%88%B6%E8%A3%81-%E4%BF%84%E5%9C%9F%E8%88%8C%E6%88%98%E4%B8%8D%E5%81%9C/a-18880969" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">不道歉就制裁 俄土舌战不停</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p> 继表示将对土耳其实施大规模经济制裁后，俄罗斯又宣布取消对土耳其人的免签待遇。与此同时，两国围绕飞机击落事件展开的舌战也愈演愈烈。 (27.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E7%A7%B0%E5%87%BB%E8%90%BD%E4%BF%84%E6%88%98%E6%9C%BA%E5%9B%A0%E5%9B%BD%E7%B1%8D%E4%B8%8D%E6%98%8E/a-18876884" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其称击落俄战机因“国籍不明”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周三土耳其击落一架俄罗斯战机之后，两国关系越加紧张。土耳其公布“警告”被击落俄战机的录音，试图进一步澄清原因并表示愿意与俄罗斯开展“任何形式的合作”。
+(26.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E5%9C%9F%E5%87%BB%E8%90%BD%E4%BF%84%E6%9C%BA%E4%B8%BA%E9%A2%84%E8%B0%8B%E7%9A%84%E6%8C%91%E8%A1%85/a-18876380" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯：土击落俄机为“预谋的挑衅”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>俄罗斯的战斗机被土耳其击落后，两国关系受到严重破坏。俄罗斯外长确信，此举为有意而为之。 (25.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+周六，克里姆林宫还宣布了一系列针对土耳其的临时经济制裁措施，不少土耳其产品被限制进口，土耳其企业在俄罗斯境内的一些行为也将受限。俄罗斯国内的旅行社被禁止提供前往土耳其旅游的相关产品，航空公司也不准在俄罗斯与土耳其之间经营包机业务。</p>
+<p>
+<b>克里姆林宫：普京已经做好了"一切准备"</b></p>
+<p>
+当天，克里姆林宫一名发言人还强硬地表态，指责土耳其空军的行为"彻底疯狂"；安卡拉政府的所作所为就像"一场闹剧"。这名发言人指出，普京总统已经为局势的一切发展做好了准备。不过，莫斯科方面没有透露普京与埃尔多安是否会在巴黎峰会上单独会晤。周五，普京已经拒绝过与埃尔多安直接通话；他的理由是：埃尔多安至今没有作出道歉。</p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HE7A?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">气候峰会召开在即 默克尔大赞中国、亦提要求</a>
 </h2>
 <p>
@@ -817,35 +882,6 @@ rechts
 <p>
 <br>
 周四晚上，在柏林布里茨区，就是逮捕两名犯罪嫌疑人的地方，一辆挂柏林车牌的小型运货车也遭到搜查。因为调查人员起初怀疑车上的一个可疑的包里有炸药，所以附近的约120名居民被疏散了一段时间。到场的还有负责拆除炸弹引线的专家。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HDOo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">紧张气氛有望降温  韩朝拟举行高级别会谈</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）韩国和朝鲜双方代表本周四（11月26日）在板门店举行会议。双方同意将会在12月11日在朝鲜境内的
-<a href="http://dw.com/zh/%E8%A5%BF%E6%96%B9%E5%9C%9F%E8%B1%AA%E6%98%AF%E5%90%A6%E6%84%BF%E5%90%91%E6%9C%9D%E9%B2%9C%E5%BC%80%E5%9F%8E%E5%B7%A5%E4%B8%9A%E5%8C%BA%E6%95%A3%E8%B4%A2/a-17613046">开城联合工业区</a>
-举行高级别会谈。</p>
-<p>
-根据韩联社本周五（11月27日）报道，韩朝双方在一份联合新闻稿中表示，会谈首席代表级别定为副部长级，会谈议题为"有关改善韩朝关系的问题"。届时双方可以就解决离散家属、重启金刚山旅游等韩朝之间悬而未决的问题全面展开磋商。</p>
-<div class="picBox	
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,5516744_4,00.jpg" alt="Trauer in Südkorea nach gesunkenem Kriegsschiff" title="韩国为天安号军舰遇难士兵遗体告别仪式（摄于2010年4月）"><p>韩国为"天安号"军舰遇难士兵遗体告别仪式（摄于2010年4月）</p>
-</div> <p>
-德新社指出，平壤和首尔的这次副部长级会议是双方自今年8月
-<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E5%8D%8A%E5%B2%9B%E5%B1%80%E5%8A%BF%E7%BB%A7%E7%BB%AD%E6%9C%9D%E5%90%91%E7%BC%93%E5%92%8C/a-18672407">"地雷爆炸事件"</a>
-以来试图缓和关系的一个标志。今年8月初，两名韩国士兵触及地雷严重受伤。韩国谴责朝鲜埋设地雷。朝鲜则拒绝承认与事件有关。</p>
-<p>
-韩朝之间的高级别会谈自2010年陷入停滞，今年12月份的会晤将会是双方重启对话的新尝试。2010年，韩国军舰"天安号"被鱼雷击沉，韩国认为是鱼雷是朝鲜潜艇发射的。但是平壤方面否认与"天安号"沉没事件有任何牵连。</p>
-<p>
-然而，十二月的会谈是否能够举行并非板上钉钉。原本定于2013年6月举行的一次高级别对话在既定日期到来数天前被取消。</p>
-<p>
-自1950至1953的朝鲜战争结束以来，韩朝两国在理论上仍处于战争状态。双方仅签署了停战协议，并没有签订和平条约。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
