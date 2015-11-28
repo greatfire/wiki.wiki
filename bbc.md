@@ -69,7 +69,7 @@
 </h2>
 <p>联合国强烈谴责袭击维和部队行为。马里近日刚发生过有三名中国人在内多人死亡的酒店袭击。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_alan_kurdi_canada" target="bbc-mirror">加拿大将接收溺死海滩小难民全家</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>“大嘴”特朗普支持率一周大跌十二百分点，但仍傲视共和党参选群雄。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_japan_waling" target="bbc-mirror">忽视国际裁决 日本恢复南极捕鲸</a>
 </h2>
