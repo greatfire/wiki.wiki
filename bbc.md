@@ -47,6 +47,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_paris_climate_conference_players" target="bbc-mirror">新闻背景：巴黎气候大会哪些国家可能左右大局</a>
+</h2>
+<p>195个国家的代表将出席周一（11月30）的巴黎气候大会，商讨应对全球气候变暖问题，中、美、印等国家都有可能推动或阻止达成协议。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151127_nigeria_bombing" target="bbc-mirror">尼日利亚什叶派穆斯林遭自杀式炸弹攻击</a>
 </h2>
 <p>非洲国家尼日利亚北部卡诺州一个什叶派穆斯林的祈祷活动受到自杀式炸弹攻击，至少造成21人死亡。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151127_fooc_the_last_perfum_belgrade" target="bbc-mirror">记者来鸿：闻香识人—听大师说古论今</a>
 </h2>
 <p>贝尔格莱德最后一家“调味”香水店，给那些消费不起奢侈的人送去一点点情调和甜美。记者听大师讲历史变迁、说今日五味。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151127_press_shanghai_maths" target="bbc-mirror">英媒：上海老师教数学 英国孩子盼高分</a>
-</h2>
-<p>上海的数学老师能给英国孩子带来什么？中国在国际角力中最强大的武器是什么？这是今天英国报刊上可圈可点的文章。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
