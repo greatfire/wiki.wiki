@@ -51,7 +51,7 @@
 </h2>
 <p>新华网报告指责桑兰17年前在美国摔伤事件中“撒谎”，遭到桑兰微博反驳。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_world_pyramid_secret_chamber" target="bbc-mirror">埃及：图坦卡门墓穴发现“密室”</a>
 </h2>
