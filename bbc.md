@@ -21,7 +21,7 @@
 </h2>
 <p>正在非洲多国访问的罗马天主教皇方济各已经抵达中非共和国。这是他非洲之行的最后一站。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151129_fallon" target="bbc-mirror">英国防大臣：在英可能发生巴黎式袭击事件</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>在土耳其于叙利亚边境击落俄罗斯战机后，俄罗斯宣布对土耳其实施严厉的经济制裁。BBC俄语组分析这次经济制裁中受影响最大的几个贸易项目。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_facebook_parental_leave" target="bbc-mirror">Facebook带薪陪产假扩展至海外员工</a>
 </h2>
