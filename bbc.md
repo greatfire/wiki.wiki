@@ -63,7 +63,7 @@
 </h2>
 <p>英国国防大臣法伦表示，伦敦、曼彻斯特或者格拉斯哥可能“很容易”发生类似巴黎袭击式的攻击。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_turkey_rissia_pilot" target="bbc-mirror">土耳其将向俄国移交被击落战机机员尸体</a>
 </h2>
