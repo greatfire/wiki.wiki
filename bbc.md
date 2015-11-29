@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151129_china_pollution" target="bbc-mirror">中国北方多个城市受灰霾重度污染</a>
+</h2>
+<p>中国环保部通报，受污染排放和不利气象条件影响，京津冀及周边地区空气被严重污染，持续几天。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/11/151129_princess_charlotte_photos" target="bbc-mirror">剑桥公爵夫妇再秀夏洛特公主新萌照</a>
 </h2>
 <p>夏洛特公主半岁了！英国剑桥公爵夫妇发布两张小公主萌照。肯辛顿宫声明说，公爵夫妇希望大家和他们一样喜欢新照片。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_merkel_china" target="bbc-mirror">默克尔吁中国制定和兑现减排指标</a>
 </h2>
 <p>巴黎气候大会前夜，德国总理默克尔对中国减排承诺表欢迎，但希望能真正兑现。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151128_sanglan_controversy" target="bbc-mirror">桑兰争议继续发酵 新华社称她撒谎</a>
-</h2>
-<p>新华网报告指责桑兰17年前在美国摔伤事件中“撒谎”，遭到桑兰微博反驳。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
