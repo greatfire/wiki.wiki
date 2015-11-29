@@ -21,13 +21,13 @@
 </h2>
 <p>正在非洲多国访问的罗马天主教皇方济各已经抵达中非共和国。这是他非洲之行的最后一站。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151129_fallon" target="bbc-mirror">英国防大臣：在英可能发生巴黎式袭击事件</a>
 </h2>
 <p>英国国防大臣法伦表示，伦敦、曼彻斯特或者格拉斯哥可能“很容易”发生类似巴黎袭击式的攻击。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_turkey_rissia_pilot" target="bbc-mirror">土耳其将向俄国移交被击落战机机员尸体</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>眷村是许多台湾人的共同记忆，但是为什么这次台湾眷村改建的住宅会成为争议的焦点？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_turkey_russia_trade_sanction" target="bbc-mirror">分析：经济制裁对土俄两国的影响</a>
 </h2>

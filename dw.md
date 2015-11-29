@@ -209,6 +209,72 @@ rechts
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://dw.com/p/1HE7t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其将向俄罗斯移交击落战机飞行员遗体</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 土耳其总统埃尔多安(Recep Tayyip Erdogan)周六表示，俄土两国应当尝试"以积极的方式应对这一事件"。他说，对于俄军战机被土耳其击落，"我真的感到很遗憾。……我们都希望这一切没有发生，但是它却发生了。"</p>
+<p>
+埃尔多安还补充说，下周在巴黎进行的气候峰会，将是弥合两国分歧的契机。此前，埃尔多安已经透露，他将利用峰会之机，寻求和普京面谈。土耳其总统强调，击落事件不应该持久地损害两国关系。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18882217/18873792" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18873792_404,00.jpg" alt="Türkei Syrien Kampfjet Russland Abschuss Grenzgebiet " title="俄罗斯：击落战机是背后捅刀"></a>
+<p>俄罗斯：击落战机是背后捅刀</p>
+</div> <p>
+<b>俄罗斯颁布制裁措施</b></p>
+<p>
+与此同时，土耳其政府则建议本国公民避免在非必要的情况下前往俄罗斯。土耳其外长恰武什奥卢(Mevlüt Cavusoglu)表示，在局势没有明朗之前，计划前往俄罗斯度假的土耳其游客应当推迟行程。</p>
+<p>
+而俄罗斯方面则已经抢先一步单方面宣布取消对土耳其公民的免签证入境待遇，该决定将在2016年1月1日生效。俄土两国的互免签证政策2011年4月出台，主要受益的是两国的游客以及旅游业。而在击落事件发生后，许多旅行社纷纷取消了前往土耳其的旅行团。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%8D%E9%81%93%E6%AD%89%E5%B0%B1%E5%88%B6%E8%A3%81-%E4%BF%84%E5%9C%9F%E8%88%8C%E6%88%98%E4%B8%8D%E5%81%9C/a-18880969" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">不道歉就制裁 俄土舌战不停</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p> 继表示将对土耳其实施大规模经济制裁后，俄罗斯又宣布取消对土耳其人的免签待遇。与此同时，两国围绕飞机击落事件展开的舌战也愈演愈烈。 (27.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E7%A7%B0%E5%87%BB%E8%90%BD%E4%BF%84%E6%88%98%E6%9C%BA%E5%9B%A0%E5%9B%BD%E7%B1%8D%E4%B8%8D%E6%98%8E/a-18876884" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其称击落俄战机因“国籍不明”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周三土耳其击落一架俄罗斯战机之后，两国关系越加紧张。土耳其公布“警告”被击落俄战机的录音，试图进一步澄清原因并表示愿意与俄罗斯开展“任何形式的合作”。
+(26.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E5%9C%9F%E5%87%BB%E8%90%BD%E4%BF%84%E6%9C%BA%E4%B8%BA%E9%A2%84%E8%B0%8B%E7%9A%84%E6%8C%91%E8%A1%85/a-18876380" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯：土击落俄机为“预谋的挑衅”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>俄罗斯的战斗机被土耳其击落后，两国关系受到严重破坏。俄罗斯外长确信，此举为有意而为之。 (25.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+周六，克里姆林宫还宣布了一系列针对土耳其的临时经济制裁措施，不少土耳其产品被限制进口，土耳其企业在俄罗斯境内的一些行为也将受限。俄罗斯国内的旅行社被禁止提供前往土耳其旅游的相关产品，航空公司也不准在俄罗斯与土耳其之间经营包机业务。</p>
+<p>
+<b>克里姆林宫：普京已经做好了"一切准备"</b></p>
+<p>
+当天，克里姆林宫一名发言人还强硬地表态，指责土耳其空军的行为"彻底疯狂"；安卡拉政府的所作所为就像"一场闹剧"。这名发言人指出，普京总统已经为局势的一切发展做好了准备。不过，莫斯科方面没有透露普京与埃尔多安是否会在巴黎峰会上单独会晤。周五，普京已经拒绝过与埃尔多安直接通话；他的理由是：埃尔多安至今没有作出道歉。</p>
+<p>
+法新社29日报道，土耳其总理达乌特奥卢在前往布鲁塞尔与欧盟领导人会面前表示，土耳其方面已经在叙利亚土耳其边境地区接收了被击落俄战机飞行员的遗体，并将尽快将其交还俄罗斯。</p>
+</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HE7t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃尔多安想见普京：“真希望这一切没有发生”</a>
 </h2>
 <p>
@@ -1013,23 +1079,6 @@ rechts
 据发言人称，该男子将警示用武器改装成为真正的武器，所需的零件可能是他自己制造的。但他仅仅改装手枪。</p>
 <p>
 《图片报》报道说，在11月初，可能有人通过互联网在德国的一位军火商那里定订购了四支卡拉什尼科夫步枪（Kalaschnikow）。购买日期是11月7日。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HDR1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国不反对叙政府军参与打击"伊斯兰国"</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）寻求建立共同打击"伊斯兰国"国际联盟的法国政府不再排除与巴沙尔·阿萨德总统的叙利亚政府军进行合作。 法国外长法比尤斯（Laurent Fabius）周五（11月27日）在RTL电视台上表示，打击"伊斯兰国"，需要空袭，另一方面，也需要地面部队。构成地面部队的应是反政府的自由叙利亚军、逊尼派阿拉伯武装，也可以是叙政府军。法比尤斯外长明确表示，地面部队不应由法国派遣。</p>
-<p>
-<b>反对派拒绝</b></p>
-<p>
-法比尤斯外长的这一动议遭到叙利亚反政府力量的抵触。总部位于土耳其伊斯坦布尔的反对派联盟组织-叙利亚全国委员会领导成员拉马丹（Ahmed Ramadan）指出，此举只会有利于最大的"恐怖主义分子"阿萨德。他强调，作为叙利亚总统，阿萨德才是恐怖主义元凶。他指出，"我们都知道，在'伊斯兰国'和叙当局之间存在共同利益"。</p>
-<p>
-<b>寻找盟友</b></p>
-<p>
-巴黎政府迄今拒绝与阿萨德政权合作。不过，在发生巴黎恐袭事件后，奥朗德总统力图构建打击"伊斯兰国"国际联盟。本周四，奥朗德在莫斯科同俄罗斯总统普京就打击"伊斯兰国"事宜举行了磋商。为鼓励莫斯科参与国际社会共同打击"伊斯兰国"，法国政界近日有人建议，欧盟取消因俄罗斯吞并克里米亚半岛及其乌克兰政策而对之实施的制裁。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
