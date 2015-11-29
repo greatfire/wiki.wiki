@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/11/151129_princess_charlotte_photos" target="bbc-mirror">剑桥公爵夫妇再秀夏洛特公主新萌照</a>
+</h2>
+<p>夏洛特公主半岁了！英国剑桥公爵夫妇发布两张小公主萌照。肯辛顿宫声明说，公爵夫妇希望大家和他们一样喜欢新照片。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_iran_oilcontracts" target="bbc-mirror">伊朗发布新版油气合同 外国投资者更受益</a>
 </h2>
 <p>伊朗对有关为国外能源公司提供合同的方式进行修改，目的是吸引多达300亿美元的新投资。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151128_sanglan_controversy" target="bbc-mirror">桑兰争议继续发酵 新华社称她撒谎</a>
 </h2>
 <p>新华网报告指责桑兰17年前在美国摔伤事件中“撒谎”，遭到桑兰微博反驳。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_world_pyramid_secret_chamber" target="bbc-mirror">埃及：图坦卡门墓穴发现“密室”</a>
-</h2>
-<p>考古专家称九成把握在图坦卡门法老墓穴发现“密室”；三千年艳后谜有望获解。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
