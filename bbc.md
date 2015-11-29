@@ -21,7 +21,7 @@
 </h2>
 <p>巴黎气候变化峰会前夕，欧洲、美国、澳洲、拉美等国家许多城市的人走上街头，集会示威，要求采取更多环保行动。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151129_china_pollution" target="bbc-mirror">中国北方多个城市受灰霾重度污染</a>
 </h2>
