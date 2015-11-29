@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151129_turkey_eu_migrant_deal" target="bbc-mirror">土耳其和欧盟达成控制难民流动协议</a>
+</h2>
+<p>双方在布鲁塞尔连续谈判多天之后达成协议。土耳其将严格控制边界，将从欧盟获得30亿欧元、用于帮助境内的叙利亚难民。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_cop21_world_rallies" target="bbc-mirror">世界城市大游行向气候峰会施压</a>
 </h2>
 <p>巴黎气候变化峰会前夕，欧洲、美国、澳洲、拉美等国家许多城市的人走上街头，集会示威，要求采取更多环保行动。</p>
@@ -27,13 +33,13 @@
 </h2>
 <p>中国环保部通报，受污染排放和不利气象条件影响，京津冀及周边地区空气被严重污染，持续几天。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/11/151129_princess_charlotte_photos" target="bbc-mirror">剑桥公爵夫妇再秀夏洛特公主新萌照</a>
 </h2>
 <p>夏洛特公主半岁了！英国剑桥公爵夫妇发布两张小公主萌照。肯辛顿宫声明说，公爵夫妇希望大家和他们一样喜欢新照片。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_iran_oilcontracts" target="bbc-mirror">伊朗发布新版油气合同 外国投资者更受益</a>
 </h2>
@@ -63,13 +69,13 @@
 </h2>
 <p>被土耳其击落的俄罗斯苏-24战机上一名死亡机员的尸体目前正在土耳其手中，将移交给俄罗斯方面。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_ana_paris_cop21_guide" target="bbc-mirror">初学者指南：什么是气候变化峰会？</a>
 </h2>
 <p>什么是气候变化峰会？为什么它有个这么奇怪的名字？BBC环境事务记者为初次接触气候变化峰会议题的“初学者”撰写了知识指南。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_cop21_paris_curtain_raiser" target="bbc-mirror">巴黎气候大会：袭击事件或令协议“更有可能”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_macedonia_fence" target="bbc-mirror">移民危机：马其顿边境设栅栏引爆冲突</a>
 </h2>
 <p>马其顿军队在该国南部沿着希腊的边境设立两米高的栅栏，引发滞留当地的移民和警方爆发肢体冲突。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_turkey_erdogan_sadden" target="bbc-mirror">埃尔多安：对击落俄国战机感到悲哀</a>
-</h2>
-<p>土耳其总统埃尔多安在拒绝向俄国道歉同时，表示对击落俄国战机感到悲哀。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
