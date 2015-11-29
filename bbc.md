@@ -39,7 +39,7 @@
 </h2>
 <p>土耳其总统埃尔多安在拒绝向俄国道歉同时，表示对击落俄国战机感到悲哀。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_merkel_china" target="bbc-mirror">默克尔吁中国制定和兑现减排指标</a>
 </h2>
