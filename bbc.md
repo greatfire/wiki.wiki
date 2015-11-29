@@ -45,25 +45,25 @@
 </h2>
 <p>巴黎气候大会前夜，德国总理默克尔对中国减排承诺表欢迎，但希望能真正兑现。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151128_sanglan_controversy" target="bbc-mirror">桑兰争议继续发酵 新华社称她撒谎</a>
 </h2>
 <p>新华网报告指责桑兰17年前在美国摔伤事件中“撒谎”，遭到桑兰微博反驳。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_world_pyramid_secret_chamber" target="bbc-mirror">埃及：图坦卡门墓穴发现“密室”</a>
 </h2>
 <p>考古专家称九成把握在图坦卡门法老墓穴发现“密室”；三千年艳后谜有望获解。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_world_pyramid_secret_chamber" target="bbc-mirror">埃及：图坦卡蒙金字塔发现“密室”</a>
 </h2>
 <p>考古专家称九成把握在图坦卡蒙法老金字塔发现“密室”；三千年艳后谜有望获解。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_world_mali_un_attacked" target="bbc-mirror">驻马里联合国营地遇袭三死二十伤</a>
 </h2>
