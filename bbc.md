@@ -27,7 +27,7 @@
 </h2>
 <p>在土耳其于叙利亚边境击落俄罗斯战机后，俄罗斯宣布对土耳其实施严厉的经济制裁。BBC俄语组分析这次经济制裁中受影响最大的几个贸易项目。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_facebook_parental_leave" target="bbc-mirror">Facebook带薪陪产假扩展至海外员工</a>
 </h2>
