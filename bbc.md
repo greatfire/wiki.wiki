@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151129_juancun_property_taiwan" target="bbc-mirror">台湾大选：从竹篱笆到“豪宅”--眷村</a>
+</h2>
+<p>眷村是许多台湾人的共同记忆，但是为什么这次台湾眷村改建的住宅会成为争议的焦点？</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_turkey_russia_trade_sanction" target="bbc-mirror">分析：经济制裁对土俄两国的影响</a>
 </h2>
 <p>在土耳其于叙利亚边境击落俄罗斯战机后，俄罗斯宣布对土耳其实施严厉的经济制裁。BBC俄语组分析这次经济制裁中受影响最大的几个贸易项目。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>在首席执行官扎克伯格宣布休两个月陪产假后，Facebook进一步宣布将四个月陪产假的福利扩展到全球员工，领养婴儿的同性伴侣也包括在内。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_kameroon_suicide_explosions" target="bbc-mirror">喀麦隆发生两起自杀式爆炸 多人死伤</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_china_military_jets_japan" target="bbc-mirror">中国空军多型飞机飞至日本岛屿附近巡航</a>
 </h2>
 <p>中国军方证实包括H-6K轰炸机在内的多种型号飞机在其划定的航空识别区巡航，日本战机紧急起飞戒备。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_china_military_jets_japan" target="bbc-mirror">中国多型战机飞临日本岛屿巡航</a>
-</h2>
-<p>北京证实包括轰6K在内多型战机在中国划定航空识别区巡航，日本战机起飞戒备。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
