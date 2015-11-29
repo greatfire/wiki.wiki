@@ -140,7 +140,7 @@
 </h2>
 <p>巴黎袭击后，黑客组织在Twitter上加强了对ISIS的攻击，封锁其宣传内容，阻止招募新成员的活动，但有时错误地删除了记者和情报组织的账号，招致争议和抱怨。                Reuters                巴黎袭击发生一天后，一个和黑客组织“匿名者”有关的男子带着面具发表声明。                几个月以来，各种黑客组织的成员一直试图封锁散布宣传内容、并企图为伊斯兰国(Islamic State)招募武装分子的社交媒体账号，但巴黎袭击过后，这些行动在Twitter上势头增强。这些行动似乎取得了成效。#OpParis和#OpISIS等标签，让公众得以看到它...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151126/c26bits-gardening/" target="nyt-mirror">在城市当农民：中国人种菜，美国人种大麻</a>
 </h2>
