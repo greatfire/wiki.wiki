@@ -33,13 +33,13 @@
 </h2>
 <p>土耳其一位知名的亲库尔德族的律师和人权活动者在东南部城市迪亚巴克尔遭到枪击身亡。土耳其多个城市爆发示威，总理表示将彻查。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_turkey_kurdish_lawyer" target="bbc-mirror">土耳其知名亲库尔德律师遭枪击身亡</a>
 </h2>
 <p>土耳其一位知名的亲库尔德族的律师和人权活动者在东南部城市迪亚巴克尔遭到枪击身亡。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_macedonia_fence" target="bbc-mirror">移民危机：马其顿边境设栅栏引爆冲突</a>
 </h2>
