@@ -27,13 +27,13 @@
 </h2>
 <p>中国环保部通报，受污染排放和不利气象条件影响，京津冀及周边地区空气被严重污染，持续几天。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/11/151129_princess_charlotte_photos" target="bbc-mirror">剑桥公爵夫妇再秀夏洛特公主新萌照</a>
 </h2>
 <p>夏洛特公主半岁了！英国剑桥公爵夫妇发布两张小公主萌照。肯辛顿宫声明说，公爵夫妇希望大家和他们一样喜欢新照片。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_iran_oilcontracts" target="bbc-mirror">伊朗发布新版油气合同 外国投资者更受益</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>被土耳其击落的俄罗斯苏-24战机上一名死亡机员的尸体目前正在土耳其手中，将移交给俄罗斯方面。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_ana_paris_cop21_guide" target="bbc-mirror">初学者指南：什么是气候变化峰会？</a>
 </h2>
 <p>什么是气候变化峰会？为什么它有个这么奇怪的名字？BBC环境事务记者为初次接触气候变化峰会议题的“初学者”撰写了知识指南。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_cop21_paris_curtain_raiser" target="bbc-mirror">巴黎气候大会：袭击事件或令协议“更有可能”</a>
 </h2>
