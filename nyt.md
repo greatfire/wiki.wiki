@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20151129/cc29well-run/" target="nyt-mirror">跑步虽好，但不是跑得越多越好（英文）</a>
+</h2>
+<p>专家建议最有益于健康的跑步频率是每周2次，每次二三十分钟。而每天跑步超过1小时反而会增加患心脏病的概率，还可能带来运动伤害。（中文网欢迎读者试译本文。）                iStock                                摘要：医学专家为科学跑步的强度和频率提供了建议：每周跑两次，每次1.5至3英里或二三十分钟。相比于没有跑步习惯的人而言，这样可以降低患肥胖、高血压、糖尿病等疾病的概率。不过，每天跑步超过一小时，反而会增加患心脏疾病的概率，还有可能带来和跑步相关的伤病。Question:How many weekly miles should I run ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151021/c21sino-hkbookstore/" target="nyt-mirror">北京高压下，香港出版自由收紧</a>
 </h2>
 <p>关于中共领导人内幕的“禁书”在香港主要书店已难见踪影。中央政府通过资本控股钳制出版自由；业内人士在高压下进行自我审查。                Lam Yik Fei for The New York Times                部分是由于内地游客被导游告知不允许携带禁书或杂志，专营中文禁书的1908书社经历了业务上的显著下滑。                                    Lam Yik Fei for The New York Times                    香港商务印书馆的十四家书店之一，这里不出售在中国被禁的书籍。     ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151126/cc26xijinping/" target="nyt-mirror">习近平宣布全面军队改革计划</a>
 </h2>
 <p>新华社播发习近平在中央军委会议上的讲话，提出改革军队体制，包括调整军委总部和战区划设等。习近平说，改革目标是建设能打赢信息化战争的军队。                Ng Han Guan/Associated Press                中国国家主席习近平在庆祝抗战胜利70周年阅兵式上。                新华社今日播发习近平在一次中央军委会议上的讲话，提出全面改革军队，提高军队战斗力的计划。讲话涵盖军队体制调整、作战指挥改革、人才培养和军队反腐等领域，透露了中国改革强军以适应未来战争的总体意图。据新华社报道，习近平是在周二发表此番讲话的。习近平说，改革的目标是要...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151126/c26chinalin/" target="nyt-mirror">访谈：反恐将如何影响中国的内外政策</a>
-</h2>
-<p>专注中国反恐政策的国际关系专家克里斯蒂娜·林认为，中国正在寻求更加积极地参与全球反恐合作，同时，在海外恐怖主义事件的影响下，其新疆政策也会加强。                Habibou Kouyate/Agence France-Presse — Getty Images                安全部队将一名男女子从马里巴马科的丽笙酒店营救出来。上周，在这里发生的恐怖袭击造成至少19人死亡，包括三名中国人。                                    Courtesy of Christina Lin                    克里斯蒂娜·林...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
