@@ -32,7 +32,7 @@
 </h2>
 <p>中央政府大幅缩减和限制藏语教学，推行汉语授课，关停僧侣学校，引发藏民关于民族文化传统存亡的焦虑，也加深了怨恨，甚至有藏民不惜通过自焚以示抗争。                Gilles Sabrie for The New York Times                中国玉树，在创古寺的藏语写作课上学习的小僧侣。北京限制教授少数民族使用的语言。                                    Gilles Sabrie for The New York Times                    刻着藏文的石头。寺院被下令不得教俗人藏语。         ...</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151129/c29chinahouse/" target="nyt-mirror">中国人投资美国梦，巨额现金流注入当地楼市</a>
 </h2>
