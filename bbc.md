@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_facebook_parental_leave" target="bbc-mirror">Facebook带薪陪产假扩展至海外员工</a>
+</h2>
+<p>在首席执行官扎克伯格宣布休两个月陪产假后，Facebook进一步宣布将四个月陪产假的福利扩展到全球员工，领养婴儿的同性伴侣也包括在内。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_kameroon_suicide_explosions" target="bbc-mirror">喀麦隆发生两起自杀式爆炸 多人死伤</a>
 </h2>
 <p>周六发生在喀麦隆北部小镇达班加（Dabanga）的两起自杀式炸弹袭击已至少导致5人死亡和12人受伤。还没有任何组织对这起袭击负责</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151128_taiwan_food_scandal" target="bbc-mirror">台湾顶新劣油案获判无罪引起哗然</a>
 </h2>
 <p>康师父集团在台湾的顶新集团劣油案，被彰化地方法院一审判决公司高层全部无罪，此一宣判引起台湾舆论哗然。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151128_china_rights_activist" target="bbc-mirror">观点：中国特色梦中的高瑜案——密令与法官</a>
-</h2>
-<p>2015年11月26日，北京法院判决：无罪释放高瑜。北京的法院判决书中，比较平实地描述了明镜媒体和我个人，并没有将我们戴上“境外间谍机构”、“反动组织”的帽子，相信他们是作了细致的取证。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
