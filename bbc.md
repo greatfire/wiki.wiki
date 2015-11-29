@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151129_fallon" target="bbc-mirror">英国防大臣：在英可能发生巴黎式袭击事件</a>
+</h2>
+<p>英国国防大臣法伦表示，伦敦、曼彻斯特或者格拉斯哥可能“很容易”发生类似巴黎袭击式的攻击。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_turkey_rissia_pilot" target="bbc-mirror">土耳其将向俄国移交被击落战机机员尸体</a>
 </h2>
 <p>被土耳其击落的俄罗斯苏-24战机上一名死亡机员的尸体目前正在土耳其手中，将移交给俄罗斯方面。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>原计划在巴黎气候大会期间于多个城市进行的环保游行活动，由于安保原因缩小规模，但活动人士仍计划在马路上筑起“人链”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_russia_turkey_sanction" target="bbc-mirror">俄罗斯宣布对土耳其制裁方案</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_alan_kurdi_canada" target="bbc-mirror">加拿大将接收溺死海滩小难民全家</a>
 </h2>
 <p>溺亡土耳其海岸的叙利亚儿童艾伦·科迪家人声称，加拿大表示愿意收留他们全家族。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_world_trump_rating_fall" target="bbc-mirror">特朗普民调受挫 仍领跑共和党阵营</a>
-</h2>
-<p>“大嘴”特朗普支持率一周大跌十二百分点，但仍傲视共和党参选群雄。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
