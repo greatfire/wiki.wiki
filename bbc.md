@@ -75,7 +75,7 @@
 </h2>
 <p>周六发生在喀麦隆北部小镇达班加（Dabanga）的两起自杀式炸弹袭击已至少导致5人死亡和12人受伤。还没有任何组织对这起袭击负责</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_paris_climate_activism" target="bbc-mirror">气候大会：巴黎环保大游行“改头换面”</a>
 </h2>
