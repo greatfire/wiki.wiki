@@ -21,7 +21,7 @@
 </h2>
 <p>夏洛特公主半岁了！英国剑桥公爵夫妇发布两张小公主萌照。肯辛顿宫声明说，公爵夫妇希望大家和他们一样喜欢新照片。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_iran_oilcontracts" target="bbc-mirror">伊朗发布新版油气合同 外国投资者更受益</a>
 </h2>
