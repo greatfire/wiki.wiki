@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_turkey_rissia_pilot" target="bbc-mirror">土耳其将向俄国移交被击落战机机员尸体</a>
+</h2>
+<p>被土耳其击落的俄罗斯苏-24战机上一名死亡机员的尸体目前正在土耳其手中，将移交给俄罗斯方面。</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_cop21_paris_curtain_raiser" target="bbc-mirror">巴黎气候大会：袭击事件或令协议“更有可能”</a>
+</h2>
+<p>各国元首齐聚巴黎参加联合国气候变化大会，而最近巴黎连环袭击所投下的阴影可能令协议达成的机会增加。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151129_juancun_property_taiwan" target="bbc-mirror">台湾大选：从竹篱笆到“豪宅”--眷村</a>
 </h2>
 <p>眷村是许多台湾人的共同记忆，但是为什么这次台湾眷村改建的住宅会成为争议的焦点？</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_japan_waling" target="bbc-mirror">忽视国际裁决 日本恢复南极捕鲸</a>
 </h2>
 <p>日本不顾国际间的强烈反对，在停止一年多后，再次决定恢复南极捕鲸。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_usa_colorad_springs_shooting" target="bbc-mirror">美国科罗拉多州枪击案三人死亡</a>
-</h2>
-<p>美国科罗拉多一计划生育诊所发生枪击案，两名平民及一名警察死亡，凶嫌被捕。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_china_military_jets_japan" target="bbc-mirror">中国空军多型飞机飞至日本岛屿附近巡航</a>
-</h2>
-<p>中国军方证实包括H-6K轰炸机在内的多种型号飞机在其划定的航空识别区巡航，日本战机紧急起飞戒备。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
