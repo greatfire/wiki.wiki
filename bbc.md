@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151129_kingdom_tower_saudi" target="bbc-mirror">沙特落实资金 打造世界第一塔</a>
+</h2>
+<p>沙特开发商29日表示，已经落实足够资金，建成世界第一、高过一公里的摩天大楼 。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_hanburg_vote_against_olympics" target="bbc-mirror">德国汉堡公投否决申办2024奥运会</a>
+</h2>
+<p>德国汉堡居民周日（11月29日）举行公投，对2024年主办奥运会和残奥会说“NO”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151129_turkey_eu_migrant_deal" target="bbc-mirror">土耳其和欧盟达成控制难民流动协议</a>
 </h2>
 <p>双方在布鲁塞尔连续谈判多天之后达成协议。土耳其将严格控制边界，将从欧盟获得30亿欧元、用于帮助境内的叙利亚难民。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_turkey_kurdish_lawyer" target="bbc-mirror">土耳其总理要求彻查律师枪击案</a>
 </h2>
 <p>土耳其一位知名的亲库尔德族的律师和人权活动者在东南部城市迪亚巴克尔遭到枪击身亡。土耳其多个城市爆发示威，总理表示将彻查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_turkey_kurdish_lawyer" target="bbc-mirror">土耳其知名亲库尔德律师遭枪击身亡</a>
-</h2>
-<p>土耳其一位知名的亲库尔德族的律师和人权活动者在东南部城市迪亚巴克尔遭到枪击身亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_macedonia_fence" target="bbc-mirror">移民危机：马其顿边境设栅栏引爆冲突</a>
-</h2>
-<p>马其顿军队在该国南部沿着希腊的边境设立两米高的栅栏，引发滞留当地的移民和警方爆发肢体冲突。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
