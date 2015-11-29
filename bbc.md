@@ -21,7 +21,7 @@
 </h2>
 <p>眷村是许多台湾人的共同记忆，但是为什么这次台湾眷村改建的住宅会成为争议的焦点？</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_turkey_russia_trade_sanction" target="bbc-mirror">分析：经济制裁对土俄两国的影响</a>
 </h2>
