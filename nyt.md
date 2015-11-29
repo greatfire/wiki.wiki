@@ -32,7 +32,7 @@
 </h2>
 <p>国内经济下行造成的不安全感进一步加剧了中国人抢购海外房产的趋势。今年，中国家庭已成为在美置业的最大海外群体，美国中西部原先相对低廉的房价正被推高。                Brandon Thibodeaux for The New York Times                德克萨斯州普莱诺的猎人谷房地产项目在达拉斯的郊区地带，这里颇受中国买家的欢迎。                                    -                    2005年至2013年间中国境外投资净额，其中中国在朝鲜的投资占该国所有外资的93%，在津巴布韦占其所有外资的82%...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151129/c29chinathai/" target="nyt-mirror">中国证实羁押两名从泰国返回异见者</a>
 </h2>
@@ -98,7 +98,7 @@
 </h2>
 <p>华裔加拿大小姐林耶凡本周因被中国政府拒绝入境，无缘海南举行的世界小姐大赛。她因为练法轮功并公开批评中国人权状况，被中国政府视为不受欢迎的人。                Ian Willms for The New York Times                25岁的加拿大小姐林耶凡在多伦多时的选美装扮。她被中国禁止入境，无法参加本周在海南举办的国际选美大赛。                                    Kin Cheung/Associated Press                    在香港机场的华裔加拿大小姐林耶凡，被拒签后，她无法继续自己的世...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151127/c27iht-edmurong/" target="nyt-mirror">脆弱的和危险的：中国建造</a>
 </h2>
