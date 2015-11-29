@@ -45,7 +45,7 @@
 </h2>
 <p>巴黎气候大会前夜，德国总理默克尔对中国减排承诺表欢迎，但希望能真正兑现。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151128_sanglan_controversy" target="bbc-mirror">桑兰争议继续发酵 新华社称她撒谎</a>
 </h2>
