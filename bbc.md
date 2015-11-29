@@ -21,7 +21,7 @@
 </h2>
 <p>周六发生在喀麦隆北部小镇达班加（Dabanga）的两起自杀式炸弹袭击已至少导致5人死亡和12人受伤。还没有任何组织对这起袭击负责</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_russia_turkey_sanction" target="bbc-mirror">俄罗斯宣布对土耳其制裁方案</a>
 </h2>
