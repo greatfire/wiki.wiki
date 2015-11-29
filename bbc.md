@@ -21,7 +21,7 @@
 </h2>
 <p>正在非洲多国访问的罗马天主教皇方济各已经抵达中非共和国。这是他非洲之行的最后一站。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151129_fallon" target="bbc-mirror">英国防大臣：在英可能发生巴黎式袭击事件</a>
 </h2>
