@@ -45,7 +45,7 @@
 </h2>
 <p>原计划在巴黎气候大会期间于多个城市进行的环保游行活动，由于安保原因缩小规模，但活动人士仍计划在马路上筑起“人链”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_russia_turkey_sanction" target="bbc-mirror">俄罗斯宣布对土耳其制裁方案</a>
 </h2>
