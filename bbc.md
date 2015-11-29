@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_cop21_world_rallies" target="bbc-mirror">世界城市大游行向气候峰会施压</a>
+</h2>
+<p>巴黎气候变化峰会前夕，欧洲、美国、澳洲、拉美等国家许多城市的人走上街头，集会示威，要求采取更多环保行动。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151129_china_pollution" target="bbc-mirror">中国北方多个城市受灰霾重度污染</a>
 </h2>
 <p>中国环保部通报，受污染排放和不利气象条件影响，京津冀及周边地区空气被严重污染，持续几天。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_turkey_erdogan_sadden" target="bbc-mirror">埃尔多安：对击落俄国战机感到悲哀</a>
 </h2>
 <p>土耳其总统埃尔多安在拒绝向俄国道歉同时，表示对击落俄国战机感到悲哀。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_merkel_china" target="bbc-mirror">默克尔吁中国制定和兑现减排指标</a>
-</h2>
-<p>巴黎气候大会前夜，德国总理默克尔对中国减排承诺表欢迎，但希望能真正兑现。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
