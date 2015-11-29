@@ -27,7 +27,7 @@
 </h2>
 <p>在首席执行官扎克伯格宣布休两个月陪产假后，Facebook进一步宣布将四个月陪产假的福利扩展到全球员工，领养婴儿的同性伴侣也包括在内。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_kameroon_suicide_explosions" target="bbc-mirror">喀麦隆发生两起自杀式爆炸 多人死伤</a>
 </h2>
