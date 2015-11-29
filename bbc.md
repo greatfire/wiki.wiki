@@ -33,7 +33,7 @@
 </h2>
 <p>俄罗斯宣布对土耳其实施经济制裁方案，以报复本周二土耳其在叙利亚边界击落了一架俄罗斯战机。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_turkey_kurdish_lawyer" target="bbc-mirror">土耳其总理要求彻查律师枪击案</a>
 </h2>
