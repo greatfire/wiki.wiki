@@ -134,7 +134,7 @@
 </h2>
 <p>美军在周三证实，上月在昆都士对无国界医生组织医院发动的空袭是“人为失误”及技术故障造成的。但有人质疑此次误袭属于司令部高层没有遵循既定程序、违反规则所致。                Pool photo by Massoud Hossaini                驻阿富汗美军最高司令约翰·F·坎贝尔上将称，美军上个月在昆都士对无国界医生组织的医院发动的空袭，是一个“悲剧性的错误”。                阿富汗喀布尔——驻阿富汗美军最高司令约翰·F·坎贝尔(John F. Campbell)上将在周三表示，美军就美国上个月在昆都士对无国界医生组织(Doctors With...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151126/c26anonymous/" target="nyt-mirror">反ISIS的网络战，黑客起了什么作用</a>
 </h2>
