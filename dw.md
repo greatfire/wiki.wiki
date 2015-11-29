@@ -207,7 +207,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HE7t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃尔多安想见普京：“真希望这一切没有发生”</a>
 </h2>
@@ -272,7 +272,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HE7A?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">气候峰会召开在即 默克尔大赞中国、亦提要求</a>
 </h2>
