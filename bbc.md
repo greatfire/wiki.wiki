@@ -45,7 +45,7 @@
 </h2>
 <p>马其顿军队在该国南部沿着希腊的边境设立两米高的栅栏，引发滞留当地的移民和警方爆发肢体冲突。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_turkey_erdogan_sadden" target="bbc-mirror">埃尔多安：对击落俄国战机感到悲哀</a>
 </h2>
