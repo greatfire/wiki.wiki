@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_turkey_kurdish_lawyer" target="bbc-mirror">土耳其总理要求彻查律师枪击案</a>
+</h2>
+<p>土耳其一位知名的亲库尔德族的律师和人权活动者在东南部城市迪亚巴克尔遭到枪击身亡。土耳其多个城市爆发示威，总理表示将彻查。</p>
+<p>
+	<small> ============== 9小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_turkey_kurdish_lawyer" target="bbc-mirror">土耳其知名亲库尔德律师遭枪击身亡</a>
 </h2>
 <p>土耳其一位知名的亲库尔德族的律师和人权活动者在东南部城市迪亚巴克尔遭到枪击身亡。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151128_south_korea_china_fta" target="bbc-mirror">韩中FTA国会批准遭延迟 朴槿惠“内外两难”</a>
 </h2>
 <p>年关将至，韩中FTA却在韩国国会，因朝野无法对受害产业的补偿对策达成共识，面临延后批准的难局。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_turkey_russia_moscow_defences_syria" target="bbc-mirror">莫斯科强化叙利亚境内基地防空措施</a>
-</h2>
-<p>通过在叙利亚海岸附近部署一艘巡洋舰，并在驻叙利亚基地部署新的防空导弹系统，莫斯科已强化叙利亚境内基地的防空措施。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
