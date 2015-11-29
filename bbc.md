@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_pope" target="bbc-mirror">教皇非洲之行最后一站希望传达和平信息</a>
+</h2>
+<p>正在非洲多国访问的罗马天主教皇方济各已经抵达中非共和国。这是他非洲之行的最后一站。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151129_fallon" target="bbc-mirror">英国防大臣：在英可能发生巴黎式袭击事件</a>
 </h2>
 <p>英国国防大臣法伦表示，伦敦、曼彻斯特或者格拉斯哥可能“很容易”发生类似巴黎袭击式的攻击。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_world_mali_un_attacked" target="bbc-mirror">驻马里联合国营地遇袭三死二十伤</a>
 </h2>
 <p>联合国强烈谴责袭击维和部队行为。马里近日刚发生过有三名中国人在内多人死亡的酒店袭击。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_alan_kurdi_canada" target="bbc-mirror">加拿大将接收溺死海滩小难民全家</a>
-</h2>
-<p>溺亡土耳其海岸的叙利亚儿童艾伦·科迪家人声称，加拿大表示愿意收留他们全家族。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
