@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_iran_oilcontracts" target="bbc-mirror">伊朗发布新版油气合同 外国投资者更受益</a>
+</h2>
+<p>伊朗对有关为国外能源公司提供合同的方式进行修改，目的是吸引多达300亿美元的新投资。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151129_beijing_smog" target="bbc-mirror">北京启动今年第一个空气重污染橙色预警</a>
 </h2>
 <p>据当地媒体报道说，星期日，浓重的雾霾盘踞北京，空气能见度较低，周末外出的市民戴着各式口罩。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_world_pyramid_secret_chamber" target="bbc-mirror">埃及：图坦卡门墓穴发现“密室”</a>
 </h2>
 <p>考古专家称九成把握在图坦卡门法老墓穴发现“密室”；三千年艳后谜有望获解。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_world_pyramid_secret_chamber" target="bbc-mirror">埃及：图坦卡蒙金字塔发现“密室”</a>
-</h2>
-<p>考古专家称九成把握在图坦卡蒙法老金字塔发现“密室”；三千年艳后谜有望获解。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
