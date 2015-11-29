@@ -142,7 +142,7 @@ rechts
 宣布成立“伊斯兰国”后，该极端组织也吸引了许多欧洲的年轻人前往中东参与“圣战”。来自德国的“圣战者”就有上百人。美茵茨大学的阿拉伯问题研究专家迈耶尔(Günter Meyer)指出，目前大约有5万名武装人员效力于“伊斯兰国”，而后者也由于“生财有道”，向这些武装人员开出了丰厚报酬。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HE7t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃尔多安服软 普京依旧挥大棒</a>
 </h2>
