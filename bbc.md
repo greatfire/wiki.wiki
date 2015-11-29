@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_kameroon_suicide_explosions" target="bbc-mirror">喀麦隆发生两起自杀式爆炸 多人死伤</a>
+</h2>
+<p>周六发生在喀麦隆北部小镇达班加（Dabanga）的两起自杀式炸弹袭击已至少导致5人死亡和12人受伤。还没有任何组织对这起袭击负责</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_russia_turkey_sanction" target="bbc-mirror">俄罗斯宣布对土耳其制裁方案</a>
 </h2>
 <p>俄罗斯宣布对土耳其实施经济制裁方案，以报复本周二土耳其在叙利亚边界击落了一架俄罗斯战机。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_turkey_russia_moscow_defences_syria" target="bbc-mirror">莫斯科强化叙利亚境内基地防空措施</a>
 </h2>
 <p>通过在叙利亚海岸附近部署一艘巡洋舰，并在驻叙利亚基地部署新的防空导弹系统，莫斯科已强化叙利亚境内基地的防空措施。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151128_1201_google_hangout_trailer" target="bbc-mirror">视频讨论预告：如何看21世纪中国女性地位？</a>
-</h2>
-<p>BBC推出2015年度100 Women （“巾帼百名”）系列节目。BBC中文网将在12月1日连同BBC国际台十多个语言组进行谷歌环聊（Google Hangout），讨论有关女性的议题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
