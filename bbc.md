@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_ana_paris_cop21_guide" target="bbc-mirror">初学者指南：什么是气候变化峰会？</a>
+</h2>
+<p>什么是气候变化峰会？为什么它有个这么奇怪的名字？BBC环境事务记者为初次接触气候变化峰会议题的“初学者”撰写了知识指南。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_cop21_paris_curtain_raiser" target="bbc-mirror">巴黎气候大会：袭击事件或令协议“更有可能”</a>
 </h2>
 <p>各国元首齐聚巴黎参加联合国气候变化大会，而最近巴黎连环袭击所投下的阴影可能令协议达成的机会增加。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>在土耳其于叙利亚边境击落俄罗斯战机后，俄罗斯宣布对土耳其实施严厉的经济制裁。BBC俄语组分析这次经济制裁中受影响最大的几个贸易项目。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_facebook_parental_leave" target="bbc-mirror">Facebook带薪陪产假扩展至海外员工</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_world_trump_rating_fall" target="bbc-mirror">特朗普民调受挫 仍领跑共和党阵营</a>
 </h2>
 <p>“大嘴”特朗普支持率一周大跌十二百分点，但仍傲视共和党参选群雄。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_japan_waling" target="bbc-mirror">忽视国际裁决 日本恢复南极捕鲸</a>
-</h2>
-<p>日本不顾国际间的强烈反对，在停止一年多后，再次决定恢复南极捕鲸。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
