@@ -45,7 +45,7 @@
 </h2>
 <p>各国元首齐聚巴黎参加联合国气候变化大会，而最近巴黎连环袭击所投下的阴影可能令协议达成的机会增加。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151129_juancun_property_taiwan" target="bbc-mirror">台湾大选：从竹篱笆到“豪宅”--眷村</a>
 </h2>
