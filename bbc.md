@@ -57,7 +57,7 @@
 </h2>
 <p>伊朗对有关为国外能源公司提供合同的方式进行修改，目的是吸引多达300亿美元的新投资。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151129_beijing_smog" target="bbc-mirror">北京启动今年第一个空气重污染橙色预警</a>
 </h2>
