@@ -276,7 +276,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HE7t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其将向俄罗斯移交击落战机飞行员遗体</a>
 </h2>
@@ -342,7 +342,7 @@ rechts
 法新社29日报道，土耳其总理达乌特奥卢在前往布鲁塞尔与欧盟领导人会面前表示，土耳其方面已经在叙利亚土耳其边境地区接收了被击落俄战机飞行员的遗体，并将尽快将其交还俄罗斯。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HE7t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃尔多安想见普京：“真希望这一切没有发生”</a>
 </h2>
@@ -407,7 +407,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HE7A?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">气候峰会召开在即 默克尔大赞中国、亦提要求</a>
 </h2>
