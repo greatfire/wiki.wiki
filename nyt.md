@@ -44,13 +44,19 @@
 </h2>
 <p>洛杉矶湖人队明星科比·布莱恩特周日宣布本赛季后退役。这是他在NBA的第20个赛季。他写诗《亲爱的篮球》作别：“没有关系。我已准备好放手让你走。”                Mike Stobe/Getty Images                科比·布莱恩特本月早些时候在湖人队击败布鲁克林网队之后。                洛杉矶湖人队明星科比·布莱恩特周日宣布本赛季后退役。这是他在NBA的第20个赛季。“你给予一个6岁男孩一个湖人的梦，为此我永远爱你。但我无法忘乎所以地继续爱你，”布莱恩特在他的一首诗《亲爱的篮球》里这样写道。“这个赛季是我最后的付出。我的心可以承受那狂跳。我...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151130/c30tibet/" target="nyt-mirror">挽救藏语，中国藏民的艰辛反抗</a>
 </h2>
 <p>中央政府大幅缩减和限制藏语教学，推行汉语授课，关停僧侣学校，引发藏民关于民族文化传统存亡的焦虑，也加深了怨恨，甚至有藏民不惜通过自焚以示抗争。                Gilles Sabrie for The New York Times                中国玉树，在创古寺的藏语写作课上学习的小僧侣。北京限制教授少数民族使用的语言。                                    Gilles Sabrie for The New York Times                    刻着藏文的石头。寺院被下令不得教俗人藏语。         ...</p>
 <p>
 	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151130/cc30egypt/" target="nyt-mirror">寻找著名埃及王后之墓（英文）</a>
+</h2>
+<p>如果图坦卡蒙墓室真的隐藏着埃及王后奈费尔提蒂的墓葬，那将不只是考古学的一大发现，也给今天的埃及带来旅游业复苏的希望。（中文网欢迎读者试译本文。）                Amr Nabil/Associated Press                埃及帝王谷中的图坦卡门法老的墓室。研究人员相信在墙体后面还有很多中空墓穴。                                    European Pressphoto Agency                    一位雷达专家渡边广胜利用他的设备对皇家墓穴入口外部区域进行调查。                   ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151130/c30indo-islam/" target="nyt-mirror">意识形态战争：印尼穆斯林对ISIS教义宣战</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151127/c27iht-edmurong/" target="nyt-mirror">脆弱的和危险的：中国制造</a>
 </h2>
 <p>中国的建筑质量问题和安全事故层出不穷，随着中国资本向海外扩张，好大喜功、决策草率、建设和监管马虎这些危险做法也可能被“出口”。                Jasper Rietman                                                                                            “就像核弹爆炸了一样，”卡车司机赵振诚告诉美联社记者，“我从没想过会看到这样的场景。”那是2015年8月12日深夜，在离北京138公里的天津，一座存有大量危险物品的货柜码头发生爆炸，共导致超过170人死亡。伤者数以百计。在中国的社...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151127/c27pageant/" target="nyt-mirror">倡导人权、练法轮功，加拿大小姐被中国禁止入境</a>
-</h2>
-<p>华裔加拿大小姐林耶凡本周因被中国政府拒绝入境，无缘海南举行的世界小姐大赛。她因为练法轮功并公开批评中国人权状况，被中国政府视为不受欢迎的人。                Ian Willms for The New York Times                25岁的加拿大小姐林耶凡在多伦多时的选美装扮。她被中国禁止入境，无法参加本周在海南举办的国际选美大赛。                                    Kin Cheung/Associated Press                    在香港机场的华裔加拿大小姐林耶凡，被拒签后，她无法继续自己的世...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>

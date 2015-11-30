@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151130_china_entrepreneur_needed" target="bbc-mirror">观点：中国需要什么样的企业家? ——与许家印、马云先生商榷</a>
+</h2>
+<p>中国企业家不应该只是一群游走在规则和潜规则之间，与资本和权力捆绑的“经济枭雄”。而更应该是引领和坚守商业道德，为中国创立经济规则的企业典范。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151130_taiwan_china_spy_deal" target="bbc-mirror">台湾国防部证实两岸被关押间谍获释</a>
 </h2>
 <p>台湾国防部周一证实，在中国被关押九年的“台谍”朱恭训、徐章国已返台，关押在台的“共谍”李志豪也获释。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_turkey_russia_trade_sanction" target="bbc-mirror">分析：经济制裁对土俄两国的影响</a>
 </h2>
 <p>在土耳其于叙利亚边境击落俄罗斯战机后，俄罗斯宣布对土耳其实施严厉的经济制裁。BBC俄语组分析这次经济制裁中受影响最大的几个贸易项目。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_facebook_parental_leave" target="bbc-mirror">Facebook带薪陪产假扩展至海外员工</a>
-</h2>
-<p>在首席执行官扎克伯格宣布休两个月陪产假后，Facebook进一步宣布将四个月陪产假的福利扩展到全球员工，领养婴儿的同性伴侣也包括在内。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
