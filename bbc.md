@@ -75,7 +75,7 @@
 </h2>
 <p>美国总统奥巴马到巴黎参加联合国气候变化大会，先前往11月中旬发生连环袭击事件，伤亡最惨重的巴塔克兰音乐厅。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151129_kingdom_tower_saudi" target="bbc-mirror">沙特落实资金 打造世界第一塔</a>
 </h2>
