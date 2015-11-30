@@ -32,13 +32,13 @@
 </h2>
 <p>中国国家主席习近平12月初将访问津巴布韦和南非，会见两国领导人并签署相关领域的合作协议。中国向外输出贷款和工程或又添加新动作。                Heng                                中国国家主席习近平12月处将访问津巴布韦和南非。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/real-estate/20151129/t29gh-wyg/" target="nyt-mirror">300万美元在美国可以买到什么房</a>
 </h2>
 <p>300万美元可以在马萨诸塞州买一栋七卧五卫的詹姆士一世风格住宅；在巴尔的摩市买一套三卧四卫的顶层豪华共管公寓；在明尼阿波利斯市买一栋五卧六卫的湖滨当代住宅。                Jenn Ackerman for The New York Times                                马萨诸塞州的布鲁克莱恩镇(BROOKLINE, MASS.)待售房产：一栋詹姆士一世(Jacobean)风格的住宅，带七间卧室、四间卫浴和一间卫生间价格：299.5万美元（约合人民币1913万元）面积：5631平方英尺（约180平方米）每平方英尺单价：532美元（每平方米约合...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151130/c30chinaclimate/" target="nyt-mirror">气候报告显示中国环境形势严峻</a>
 </h2>
