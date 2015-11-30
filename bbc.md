@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/11/151130_cr_chinese_foreign_policy" target="bbc-mirror">点评中国：中国对外政策的内部视野</a>
+</h2>
+<p>中国的传统政治学有浓厚历史保守的思维特色。应对新危机的现实政策往往以复兴旧物的修辞推出。 这一基本特征和趋势短期不会改变。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151130_cant_sciworld_audio" target="bbc-mirror">节目重温：科技天地（粤语）</a>
 </h2>
 <p>节目重温：科技天地（粤语）</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_pope" target="bbc-mirror">教皇非洲之行最后一站希望传达和平信息</a>
 </h2>
 <p>正在非洲多国访问的罗马天主教皇方济各已经抵达中非共和国。这是他非洲之行的最后一站。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151129_fallon" target="bbc-mirror">英国防大臣：在英可能发生巴黎式袭击事件</a>
-</h2>
-<p>英国国防大臣法伦表示，伦敦、曼彻斯特或者格拉斯哥可能“很容易”发生类似巴黎袭击式的攻击。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
