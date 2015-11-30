@@ -21,7 +21,7 @@
 </h2>
 <p>BBC新闻调查节目《全景》掌握了英国最大的烟草公司之一的“英美烟草公司”实施贿赂的证据。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_world_obama_turning_point" target="bbc-mirror">奥巴马：巴黎峰会有望成为转折点</a>
 </h2>
@@ -105,19 +105,19 @@
 </h2>
 <p>联合国气候变化大会即将在巴黎召开，法国总统奥朗德和联合国秘书长潘基文抵达会场，迎接出席会议的150名世界领袖。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_cop21_climate_summit" target="bbc-mirror">巴黎气候大会开幕 逾百名世界领袖出席</a>
 </h2>
 <p>联合国气候变化大会在巴黎开幕，大会主席、法国外长法比尤斯表示，成功在望，但是他警告说，目前还有许多工作要做。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_cop21_climate_summit" target="bbc-mirror">巴黎气候会议开幕 逾百名世界领袖出席</a>
 </h2>
 <p>联合国气候变化大会即将在巴黎召开，法国总统奥朗德和联合国秘书长潘基文抵达会场，迎接出席会议的147名世界领袖。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151130_china_entrepreneur_needed" target="bbc-mirror">观点：中国需要什么样的企业家? ——与许家印、马云先生商榷</a>
 </h2>
