@@ -33,7 +33,7 @@
 </h2>
 <p>世界各地的十多万名人士聚集到巴黎参加气候峰会，使得巴黎近郊的的人气温度猛增。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/11/151130_adele_breaks_us_record" target="bbc-mirror">英国歌手阿黛尔专辑《25》打破美国纪录</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>围绕澳大利亚海军新一代潜艇的联合研发生产国甄选事宜，力争拿到订单的日本政府向澳政府提交了最终建造方案。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/11/151130_top-gear_new_show_timing" target="bbc-mirror">《疯狂汽车秀》将于明年5月返回BBC</a>
 </h2>
@@ -81,19 +81,19 @@
 </h2>
 <p>中国的传统政治学有浓厚历史保守的思维特色。应对新危机的现实政策往往以复兴旧物的修辞推出。 这一基本特征和趋势短期不会改变。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151130_cant_sciworld_audio" target="bbc-mirror">节目重温：科技天地（粤语）</a>
 </h2>
 <p>节目重温：科技天地（粤语）</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151130_100_women_urban_daughters_zichuan" target="bbc-mirror">巾帼百名系列：计划生育政策赋权城市独生女现象观察</a>
 </h2>
 <p>BBC中文网记者子川深入了解城市独生女如何成为计划生育政策受益者。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151130_qingdao_accident_case" target="bbc-mirror">青岛输油管爆炸事故一审14人获刑</a>
 </h2>
