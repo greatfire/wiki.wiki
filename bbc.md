@@ -93,7 +93,7 @@
 </h2>
 <p>中国的传统政治学有浓厚历史保守的思维特色。应对新危机的现实政策往往以复兴旧物的修辞推出。 这一基本特征和趋势短期不会改变。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151130_cant_sciworld_audio" target="bbc-mirror">节目重温：科技天地（粤语）</a>
 </h2>
