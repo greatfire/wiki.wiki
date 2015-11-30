@@ -21,7 +21,7 @@
 </h2>
 <p>英国歌手阿黛尔（Adele）回归秀专辑《25》在美国销售的第一周就售出338万张，已经打破纪录。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_japan_australia_submarine" target="bbc-mirror">日本向澳大利亚提交潜艇竞标最终方案</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>李学勇在辞职请求中说，由于年龄原因，根据《地方组织法》的有关规定，现请求辞去江苏省省长职务。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_obama_visit_paris_attack_scene" target="bbc-mirror">奥巴马到访巴黎第一站 赴巴塔克兰音乐厅献花</a>
 </h2>
