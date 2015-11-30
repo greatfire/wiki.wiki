@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/real-estate/20151129/t29gh-wyg/" target="nyt-mirror">300万美元在美国可以买到什么房</a>
+</h2>
+<p>300万美元可以在马萨诸塞州买一栋七卧五卫的詹姆士一世风格住宅；在巴尔的摩市买一套三卧四卫的顶层豪华共管公寓；在明尼阿波利斯市买一栋五卧六卫的湖滨当代住宅。                Jenn Ackerman for The New York Times                                马萨诸塞州的布鲁克莱恩镇(BROOKLINE, MASS.)待售房产：一栋詹姆士一世(Jacobean)风格的住宅，带七间卧室、四间卫浴和一间卫生间价格：299.5万美元（约合人民币1913万元）面积：5631平方英尺（约180平方米）每平方英尺单价：532美元（每平方米约合...</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151130/c30chinaclimate/" target="nyt-mirror">气候报告显示中国环境形势严峻</a>
 </h2>
 <p>冰川消融、冻土层融解......巴黎气候峰会前夕，中国政府发布最新气候变化报告，显示中国面临严峻环境危机。专家认为，中国必须做好准备，承担减排压力。                Agence France-Presse — Getty Images                中国的三峡大坝是世界上最大的水坝之一。一份报告称，降雨模式的改变最终将意味着三峡大坝在旱季遭遇更加频繁的缺水，在雨季经受更加猛烈的洪水。                北京——日益升高的海平面围困中国极为重要沿海经济区。降雨模式的剧变和冻土层的融化，给三峡大坝和西藏铁路这些巨大的基础设施成就蒙上了阴影。而在喜马拉雅边...</p>
@@ -64,6 +70,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151129/t29martian/" target="nyt-mirror">《火星救援》，为孤独绘制的悲哀肖像</a>
+</h2>
+<p>《火星救援》如同一部太空西部片，马特·达蒙在片中饰演了一个太空版的鲁滨逊·克罗索，学着在绝望孤岛上生存。它是一段既向外太空探索，同时又深入内心的双重旅程。                20th Century Fox Film                马特·达蒙在《火星救援》中饰演一个身处困境的宇航员，该片由雷利·斯科特执导。                                    Giles Keyte/20th Century Fox                    《火星救援》由雷利·斯科特执导，根据安迪·威尔的小说改编，马特·达蒙在其中饰演一个被团队意外丢在...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151130/c30indo-islam/" target="nyt-mirror">意识形态战争：印尼穆斯林对ISIS教义宣战</a>
 </h2>
 <p>一场伊斯兰教内部的意识形态战争正在打响。战斗的一方是伊斯兰国代表的极端主义，另一方则是印度尼西亚的穆斯林群体。他们努力用宽容和普世价值去诠释伊斯兰教。                Nyimas Laula/Reuters                斋月期间，穆斯林在雅加达的一座清真寺祷告。该国拥有世界上最多的穆斯林人口。                                    LibForAll Foundation and the International Institute of Quranic Studies                    印尼伊联的精神领袖...</p>
@@ -85,6 +97,12 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151130/c30climate-shoes/" target="nyt-mirror">巴黎禁止游行，1万双鞋表达环保心愿</a>
 </h2>
 <p>巴黎气候大会开幕，恐袭之后因为安全原因，当局禁止游行。人们于是在广场摆满1.1万双鞋，表达对环保行动的支持。除了普通人的之外，其中还有教皇和潘基文穿过的鞋。                Eric Gaillard/Reuters                游行因安全考虑而取消后，周日，游行者将上万双鞋放置在共和国广场内，作为替代。                巴黎——有一双教皇方济各(Pope Francis)穿过的鞋，还有一双联合国秘书长潘基文(Ban-Ki Moon)的运动鞋。不过大部分鞋都来自普通人，比如65岁的巴黎人格洛丽亚·蒙特内格罗(Gloria Montenegro)。她...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151127/t27modern/" target="nyt-mirror">有时候你不得不失去爱情，才能找回它</a>
+</h2>
+<p>真正的爱一旦盛放就永远不会消失。如果你失去过爱人，并为之感到痛苦悔恨，那么就应该在还能挽回的时候大声说出来。别太晚，别等到20年后再后悔为何要保持沉默。                    Brian Rea                                        当我抛出最后一个问题时，我对贾斯汀·麦克劳德(Justin McLeod)的采访轻松了下来。我问他：“你爱过吗？”这位长着一张娃娃脸的首席执行官设计了一款新的约会应用Hinge。我的问题显然是脱口而出的。贾斯汀一脸惶恐。他说，从来没有人在采访中问过这个问题。“是的，”他终于回答道。“但我意识到时，已经太晚了。...</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
@@ -112,41 +130,23 @@
 <p>
 	<small> ============== 2天前</small>
 </p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151021/c21sino-hkbookstore/" target="nyt-mirror">北京高压下，香港出版自由收紧</a>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151125/t25japan-monthly/" target="nyt-mirror">夫妇须同姓？日本辩论废除相关法</a>
 </h2>
-<p>关于中共领导人内幕的“禁书”在香港主要书店已难见踪影。中央政府通过资本控股钳制出版自由；业内人士在高压下进行自我审查。                Lam Yik Fei for The New York Times                部分是由于内地游客被导游告知不允许携带禁书或杂志，专营中文禁书的1908书社经历了业务上的显著下滑。                                    Lam Yik Fei for The New York Times                    香港商务印书馆的十四家书店之一，这里不出售在中国被禁的书籍。     ...</p>
+<p>日本法律规定夫妇在登记结婚时，必须选用其中一方的姓氏。一些人认为，允许人们用不同的姓氏，会更好地反映现实情况。但也有人反对这种做法，认为它会破坏传统家庭结构。                SATOKO KAWASAKI                日本上议院议员福岛瑞穗和她的伴侣海渡雄一为了保留各自的姓氏，始终没有正式结婚。                内容自《日本时报》，印刷版发表于12月号的《国际纽约时报月刊》日本版。日本上议院议员福岛瑞穗和她的伴侣海渡雄一在一起已经大约40年了。然而，他们不会庆祝什么纪念日，因为他们从未正式结婚。几十年前，两人共同决定放弃结婚。原因很简单：他们想保...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151023/c23hongkong/" target="nyt-mirror">香港绿色丧葬遭遇传统观念抵制</a>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20151126/t26japan3-monthly/" target="nyt-mirror">外国游客罕至的“小江户”川越</a>
 </h2>
-<p>随着人口增加，香港墓地空间日益不足。政府大力推广“绿色丧葬”，鼓励公众将骨灰撒在花园和大海里。但此举挑战传统观念，被认为“对死者不敬”，遭到民众和殡葬业抗议。                Lam Yik Fei for The New York Times                港人去位于香港北部的和合石坟场为亲人扫墓。                                    Lam Yik Fei for The New York Times                    和合石坟场内的骨灰堂。                                 ...</p>
+<p>多年来，素有“小江户”之称的川越市一直在保护修缮其文化建筑，包括民宅、藏造街巷等。但对于非日籍游客而言，这座城市或许只能在旅游指南中赢得简短的篇幅，实属遗憾。                MELYNIE YONEDA                川越最古老的藏造建筑是大泽家住宅，现在它的一楼设立了商铺，出售民间手工艺品。                                    -                    喜多院一尊面带微笑的罗汉塑像。                    内容自《日本时报》，印刷版发表于12月号的《国际纽约时报月刊》日本版。随着我的智能手机上的...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151009/c09haze/" target="nyt-mirror">印尼烟雾污染再度危害邻国</a>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151127/t27japan2-monthly/" target="nyt-mirror">用照片来诠释冲绳冲突的摄影师</a>
 </h2>
-<p>印度尼西亚棕榈油行业烧林垦荒造成的烟雾影响整个东南亚。印尼政府控制污染不力，与邻国互打嘴仗。公开的批评和诉讼无济于事。棕榈油、造纸等行业也互相指责推诿。                Wallace Woon/European Pressphoto Agency                新加坡的鱼尾狮公园，雾霾天里的观光客。由于印度尼西亚烧林垦荒，浓重烟雾笼罩着这个岛国，并已向马来西亚和泰国南部扩散。                                    Ulet Ifansasti/Getty Images                    印度尼西亚南苏门答腊省，...</p>
+<p>42岁的初沢自2013年开始，用15个月拍摄了冲绳丰富而幽默的日常生活，但坚称自己不是一个摄影记者，因为记者关注不公，而他强调的是荒谬，这种荒谬包括自己在内。                ARI HATSUZAWA                今年5月17日，那霸民众高举写有“不屈”字样的标牌抗议将美国海军陆战队普天间基地迁至边野古的计划。                内容自《日本时报》，印刷版发表于12月号的《国际纽约时报月刊》日本版。把自己看成一个压迫者并不容易。尽管日本近几十年来享受到了空前繁荣，但摄影师初沢亚利(Ari Hatsuzawa)表示，冲绳居民承受的负担却根本不为外人理...</p>
 <p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151101/c01chinalegal/" target="nyt-mirror">计划外的中国黑户：社会边缘人</a>
-</h2>
-<p>因为父母“超生”，李雪在出生后没有户口、身份证，不能上学，找不到工作，不能结婚。当局通过拒发身份证件惩罚超生家庭，让中国数百万“计划外”黑户成为社会边缘人。                ASSOCIATED PRESS                遂宁市的一名新生儿。中国现在允许夫妇生二胎。                                    Reuters                    富塘村墙上的标语写道，“全体公民要学法、知法、守法！独生子女光荣！”                    北京——22年来，李雪（音）活得像个幽灵，中国的一胎政策致使她远离主流...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151127/c27russia/" target="nyt-mirror">战机事件让俄罗斯与土耳其撕破脸</a>
-</h2>
-<p>土耳其击落俄罗斯战机之后，两国关系面临全面破裂。俄罗斯威胁切断双边经贸关系，土耳其则坚持不道歉。法国苦心经营的反ISIS联盟遭遇挫折。                Pool photo by Stephane De Sakutin                俄罗斯总统普京（右）和法国总统奥朗德本周四在莫斯科会面。                                    Umit Bektas/Reuters                    土耳其总统埃尔多安在安卡拉对官员们说，保卫领空不被俄罗斯侵犯是土耳其的权利。                    莫斯科——俄罗...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151127/c27chinabase/" target="nyt-mirror">中国将在非洲之角建永久军用设施</a>
-</h2>
-<p>中国正与非洲吉布提协商，将在当地建造军用设施，用于海军的后勤补给。这或将成为中国第一处永久性海外军事设施。美国在非洲的军事基地也在吉布提。北京——中国周四表示计划在吉布提建立一个军事设施，吉布提位于具有重要战略意义的非洲之角，该设施看来是中国军队在海外的第一个永久性驻地，展示了中国海军不断扩大的影响范围。外交部在宣布中国正在与吉布提谈判建立所谓的“后勤保障设施”时表示，该设施将有助于为执行国际任务的海军舰只提供补给，中国海军参加了联合国自2008年起在亚丁湾展开的反海盗行动。外交部新闻发言人洪磊看来特地避免对设施使用军事基地的说法。他没有说建设项目什么时候开始、或何时完成。美国在非洲大陆的唯一...</p>
-<p>
-	<small> ============== 3天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
