@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/sports/20151130/c30kobe/" target="nyt-mirror">NBA明星科比·布莱恩特宣布退役</a>
+</h2>
+<p>洛杉矶湖人队明星科比·布莱恩特周日宣布本赛季后退役。这是他在NBA的第20个赛季。他写诗《亲爱的篮球》作别：“没有关系。我已准备好放手让你走。”                Mike Stobe/Getty Images                科比·布莱恩特本月早些时候在湖人队击败布鲁克林网队之后。                洛杉矶湖人队明星科比·布莱恩特周日宣布本赛季后退役。这是他在NBA的第20个赛季。“你给予一个6岁男孩一个湖人的梦，为此我永远爱你。但我无法忘乎所以地继续爱你，”布莱恩特在他的一首诗《亲爱的篮球》里这样写道。“这个赛季是我最后的付出。我的心可以承受那狂跳。我...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151130/c30tibet/" target="nyt-mirror">挽救藏语，中国藏民的艰辛反抗</a>
 </h2>
 <p>中央政府大幅缩减和限制藏语教学，推行汉语授课，关停僧侣学校，引发藏民关于民族文化传统存亡的焦虑，也加深了怨恨，甚至有藏民不惜通过自焚以示抗争。                Gilles Sabrie for The New York Times                中国玉树，在创古寺的藏语写作课上学习的小僧侣。北京限制教授少数民族使用的语言。                                    Gilles Sabrie for The New York Times                    刻着藏文的石头。寺院被下令不得教俗人藏语。         ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151126/c26afghanistan/" target="nyt-mirror">美军证实无国界医生医院空袭是“人为失误”</a>
 </h2>
 <p>美军在周三证实，上月在昆都士对无国界医生组织医院发动的空袭是“人为失误”及技术故障造成的。但有人质疑此次误袭属于司令部高层没有遵循既定程序、违反规则所致。                Pool photo by Massoud Hossaini                驻阿富汗美军最高司令约翰·F·坎贝尔上将称，美军上个月在昆都士对无国界医生组织的医院发动的空袭，是一个“悲剧性的错误”。                阿富汗喀布尔——驻阿富汗美军最高司令约翰·F·坎贝尔(John F. Campbell)上将在周三表示，美军就美国上个月在昆都士对无国界医生组织(Doctors With...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151126/c26anonymous/" target="nyt-mirror">反ISIS的网络战，黑客起了什么作用</a>
-</h2>
-<p>巴黎袭击后，黑客组织在Twitter上加强了对ISIS的攻击，封锁其宣传内容，阻止招募新成员的活动，但有时错误地删除了记者和情报组织的账号，招致争议和抱怨。                Reuters                巴黎袭击发生一天后，一个和黑客组织“匿名者”有关的男子带着面具发表声明。                几个月以来，各种黑客组织的成员一直试图封锁散布宣传内容、并企图为伊斯兰国(Islamic State)招募武装分子的社交媒体账号，但巴黎袭击过后，这些行动在Twitter上势头增强。这些行动似乎取得了成效。#OpParis和#OpISIS等标签，让公众得以看到它...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
