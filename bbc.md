@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/11/151130_adele_breaks_us_record" target="bbc-mirror">英国歌手阿黛尔专辑《25》打破美国纪录</a>
+</h2>
+<p>英国歌手阿黛尔（Adele）回归秀专辑《25》在美国销售的第一周就售出338万张，已经打破纪录。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_japan_australia_submarine" target="bbc-mirror">日本向澳大利亚提交潜艇竞标最终方案</a>
 </h2>
 <p>围绕澳大利亚海军新一代潜艇的联合研发生产国甄选事宜，力争拿到订单的日本政府向澳政府提交了最终建造方案。</p>
@@ -63,13 +69,13 @@
 </h2>
 <p>节目重温：科技天地（粤语）</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151130_100_women_urban_daughters_zichuan" target="bbc-mirror">巾帼百名系列：计划生育政策赋权城市独生女现象观察</a>
 </h2>
 <p>BBC中文网记者子川深入了解城市独生女如何成为计划生育政策受益者。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151130_qingdao_accident_case" target="bbc-mirror">青岛输油管爆炸事故一审14人获刑</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151129_kingdom_tower_saudi" target="bbc-mirror">沙特落实资金 打造世界第一塔</a>
 </h2>
 <p>沙特开发商29日表示，已经落实足够资金，建成世界第一、高过一公里的摩天大楼 。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_hanburg_vote_against_olympics" target="bbc-mirror">德国汉堡公投否决申办2024奥运会</a>
-</h2>
-<p>德国汉堡居民周日（11月29日）举行公投，对2024年主办奥运会和残奥会说“NO”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
