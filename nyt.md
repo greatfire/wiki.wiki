@@ -32,7 +32,7 @@
 </h2>
 <p>冰川消融、冻土层融解......巴黎气候峰会前夕，中国政府发布最新气候变化报告，显示中国面临严峻环境危机。专家认为，中国必须做好准备，承担减排压力。                Agence France-Presse — Getty Images                中国的三峡大坝是世界上最大的水坝之一。一份报告称，降雨模式的改变最终将意味着三峡大坝在旱季遭遇更加频繁的缺水，在雨季经受更加猛烈的洪水。                北京——日益升高的海平面围困中国极为重要沿海经济区。降雨模式的剧变和冻土层的融化，给三峡大坝和西藏铁路这些巨大的基础设施成就蒙上了阴影。而在喜马拉雅边...</p>
 <p>
-	<small> ============== 7分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/sports/20151130/c30kobe/" target="nyt-mirror">NBA明星科比·布莱恩特宣布退役</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>中央政府大幅缩减和限制藏语教学，推行汉语授课，关停僧侣学校，引发藏民关于民族文化传统存亡的焦虑，也加深了怨恨，甚至有藏民不惜通过自焚以示抗争。                Gilles Sabrie for The New York Times                中国玉树，在创古寺的藏语写作课上学习的小僧侣。北京限制教授少数民族使用的语言。                                    Gilles Sabrie for The New York Times                    刻着藏文的石头。寺院被下令不得教俗人藏语。         ...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151129/c29chinahouse/" target="nyt-mirror">中国人投资美国梦，巨额现金流注入当地楼市</a>
 </h2>
