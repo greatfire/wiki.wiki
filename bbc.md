@@ -33,7 +33,7 @@
 </h2>
 <p>中国青岛市黄岛区法院对青岛“11·22”中石化东黄输油管道泄漏爆炸事故相关的四起刑事案件一审宣判，14人被判3年至5年不等的刑期。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_cop21_climate_summit" target="bbc-mirror">巴黎气候会议开幕 150名世界领袖出席</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中国企业家不应该只是一群游走在规则和潜规则之间，与资本和权力捆绑的“经济枭雄”。而更应该是引领和坚守商业道德，为中国创立经济规则的企业典范。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151130_taiwan_china_spy_deal" target="bbc-mirror">台湾国防部证实两岸被关押间谍获释</a>
 </h2>
