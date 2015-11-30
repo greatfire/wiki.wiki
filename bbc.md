@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151130_qingdao_accident_case" target="bbc-mirror">青岛输油管爆炸事故一审14人获刑</a>
+</h2>
+<p>中国青岛市黄岛区法院对青岛“11·22”中石化东黄输油管道泄漏爆炸事故相关的四起刑事案件一审宣判，14人被判3年至5年不等的刑期。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_cop21_climate_summit" target="bbc-mirror">巴黎气候会议开幕 150名世界领袖出席</a>
 </h2>
 <p>联合国气候变化大会即将在巴黎召开，法国总统奥朗德和联合国秘书长潘基文抵达会场，迎接出席会议的150名世界领袖。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_cop21_climate_summit" target="bbc-mirror">巴黎气候大会开幕 逾百名世界领袖出席</a>
+</h2>
+<p>联合国气候变化大会在巴黎开幕，大会主席、法国外长法比尤斯表示，成功在望，但是他警告说，目前还有许多工作要做。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_turkey_rissia_pilot" target="bbc-mirror">土耳其将向俄国移交被击落战机机员尸体</a>
 </h2>
 <p>被土耳其击落的俄罗斯苏-24战机上一名死亡机员的尸体目前正在土耳其手中，将移交给俄罗斯方面。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_ana_paris_cop21_guide" target="bbc-mirror">初学者指南：什么是气候变化峰会？</a>
-</h2>
-<p>什么是气候变化峰会？为什么它有个这么奇怪的名字？BBC环境事务记者为初次接触气候变化峰会议题的“初学者”撰写了知识指南。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_cop21_paris_curtain_raiser" target="bbc-mirror">巴黎气候大会：袭击事件或令协议“更有可能”</a>
-</h2>
-<p>各国元首齐聚巴黎参加联合国气候变化大会，而最近巴黎连环袭击所投下的阴影可能令协议达成的机会增加。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
