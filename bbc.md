@@ -117,7 +117,7 @@
 </h2>
 <p>汤森路透数据显示，11月以来，人民币累计贬值1.2%，是自8月贬值2.6%以后的最大跌幅 。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151130_jiangsu_mayor_resign" target="bbc-mirror">江苏省长李学勇辞职 苏州书记接任代理省长</a>
 </h2>
