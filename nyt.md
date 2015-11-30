@@ -50,7 +50,7 @@
 </h2>
 <p>中央政府大幅缩减和限制藏语教学，推行汉语授课，关停僧侣学校，引发藏民关于民族文化传统存亡的焦虑，也加深了怨恨，甚至有藏民不惜通过自焚以示抗争。                Gilles Sabrie for The New York Times                中国玉树，在创古寺的藏语写作课上学习的小僧侣。北京限制教授少数民族使用的语言。                                    Gilles Sabrie for The New York Times                    刻着藏文的石头。寺院被下令不得教俗人藏语。         ...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151130/c30brussels/" target="nyt-mirror">欧盟将向土耳其提供30亿欧元以安置难民</a>
 </h2>
@@ -146,7 +146,7 @@
 </h2>
 <p>刚刚遭受恐怖袭击的巴黎又迎来一个高规格安全挑战：全球气候峰会。届时包括习近平和奥巴马在内的政要都将出席。法国承诺增派近3000名警察保护与会者。                Jacques Brinon/Associated Press                本周，宪兵在巴黎巡逻。法国将增派3000警力，保护将于本周日开始陆续抵达巴黎参加气候大会的约5万名访客与147位国家元首。                                    Patrick Kovarik/Agence France-Presse — Getty Images                 ...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p>
 <table>
     <tr>
