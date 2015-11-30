@@ -57,7 +57,7 @@
 </h2>
 <p>北京空气气重污染，自今年3月《北京市空气重污染应急预案》修订后，首次启动橙色级别的预警。学校停止了一切户外活动。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151130_fooc_paris_attacks" target="bbc-mirror">记者来鸿：欧洲一大关—自产圣战怎么办</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>中国青岛市黄岛区法院对青岛“11·22”中石化东黄输油管道泄漏爆炸事故相关的四起刑事案件一审宣判，14人被判3年至5年不等的刑期。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_cop21_climate_summit" target="bbc-mirror">巴黎气候会议开幕 150名世界领袖出席</a>
 </h2>
