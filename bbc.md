@@ -27,13 +27,13 @@
 </h2>
 <p>美国总统奥巴马到巴黎参加联合国气候变化大会，先前往11月中旬发生连环袭击事件，伤亡最惨重的巴塔克兰音乐厅。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151129_kingdom_tower_saudi" target="bbc-mirror">沙特落实资金 打造世界第一塔</a>
 </h2>
 <p>沙特开发商29日表示，已经落实足够资金，建成世界第一、高过一公里的摩天大楼 。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_hanburg_vote_against_olympics" target="bbc-mirror">德国汉堡公投否决申办2024奥运会</a>
 </h2>
