@@ -45,7 +45,7 @@
 </h2>
 <p>德国汉堡居民周日（11月29日）举行公投，对2024年主办奥运会和残奥会说“NO”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151129_turkey_eu_migrant_deal" target="bbc-mirror">土耳其和欧盟达成控制难民流动协议</a>
 </h2>
