@@ -45,7 +45,7 @@
 </h2>
 <p>围绕澳大利亚海军新一代潜艇的联合研发生产国甄选事宜，力争拿到订单的日本政府向澳政府提交了最终建造方案。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/11/151130_top-gear_new_show_timing" target="bbc-mirror">《疯狂汽车秀》将于明年5月返回BBC</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>中国的传统政治学有浓厚历史保守的思维特色。应对新危机的现实政策往往以复兴旧物的修辞推出。 这一基本特征和趋势短期不会改变。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151130_cant_sciworld_audio" target="bbc-mirror">节目重温：科技天地（粤语）</a>
 </h2>
