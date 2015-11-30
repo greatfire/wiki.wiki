@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/11/151130_top-gear_new_show_timing" target="bbc-mirror">《疯狂汽车秀》将于明年5月返回BBC</a>
+</h2>
+<p>英国广播公司的汽车电视节目Top Gear 《疯狂汽车秀》的新主持人克里斯·埃文斯透露，新版的Top Gear 将2016年5月开始播出。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151130_beijing_air_pollution_worst" target="bbc-mirror">北京及周边雾霾严重 当局拉响橙色预警</a>
 </h2>
 <p>北京空气气重污染，自今年3月《北京市空气重污染应急预案》修订后，首次启动橙色级别的预警。学校停止了一切户外活动。</p>
@@ -99,7 +105,7 @@
 </h2>
 <p>汤森路透数据显示，11月以来，人民币累计贬值1.2%，是自8月贬值2.6%以后的最大跌幅 。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151130_jiangsu_mayor_resign" target="bbc-mirror">江苏省长李学勇辞职 苏州书记接任代理省长</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151129_turkey_eu_migrant_deal" target="bbc-mirror">土耳其和欧盟达成控制难民流动协议</a>
 </h2>
 <p>双方在布鲁塞尔连续谈判多天之后达成协议。土耳其将严格控制边界，将从欧盟获得30亿欧元、用于帮助境内的叙利亚难民。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_cop21_world_rallies" target="bbc-mirror">世界城市大游行向气候峰会施压</a>
-</h2>
-<p>巴黎气候变化峰会前夕，欧洲、美国、澳洲、拉美等国家许多城市的人走上街头，集会示威，要求采取更多环保行动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
