@@ -51,7 +51,7 @@
 </h2>
 <p>中国的传统政治学有浓厚历史保守的思维特色。应对新危机的现实政策往往以复兴旧物的修辞推出。 这一基本特征和趋势短期不会改变。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151130_cant_sciworld_audio" target="bbc-mirror">节目重温：科技天地（粤语）</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>台湾国防部周一证实，在中国被关押九年的“台谍”朱恭训、徐章国已返台，关押在台的“共谍”李志豪也获释。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151130_imf_meeting_rmb_sdr" target="bbc-mirror">IMF会议将决定人民币能否成为储备货币</a>
 </h2>

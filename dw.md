@@ -48,7 +48,7 @@
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HEmP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察："三湾改编"升级版</a>
 </h2>
@@ -136,7 +136,7 @@ rechts
 目前，韩国是中国仅次于美国、香港、日本的第四大贸易伙伴。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HEcH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两个换一个    两岸互换被俘间谍</a>
 </h2>
