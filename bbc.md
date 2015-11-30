@@ -57,7 +57,7 @@
 </h2>
 <p>北京空气气重污染，自今年3月《北京市空气重污染应急预案》修订后，首次启动橙色级别的预警。学校停止了一切户外活动。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151130_fooc_paris_attacks" target="bbc-mirror">记者来鸿：欧洲一大关—自产圣战怎么办</a>
 </h2>
