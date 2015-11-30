@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151130_uk_bat_bribery" target="bbc-mirror">BBC调查：英美烟草公司存在秘密贿赂</a>
+</h2>
+<p>BBC新闻调查节目《全景》掌握了英国最大的烟草公司之一的“英美烟草公司”实施贿赂的证据。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_world_obama_turning_point" target="bbc-mirror">奥巴马：巴黎峰会有望成为转折点</a>
 </h2>
 <p>美国总统奥巴马说，正在巴黎举办的联合国气候峰会有望成为全球合力限制气温升高的“转折点”。</p>
@@ -129,13 +135,7 @@
 </h2>
 <p>汤森路透数据显示，11月以来，人民币累计贬值1.2%，是自8月贬值2.6%以后的最大跌幅 。</p>
 <p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151130_jiangsu_mayor_resign" target="bbc-mirror">江苏省长李学勇辞职 苏州书记接任代理省长</a>
-</h2>
-<p>李学勇在辞职请求中说，由于年龄原因，根据《地方组织法》的有关规定，现请求辞去江苏省省长职务。</p>
-<p>
-	<small> ============== 1天前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
