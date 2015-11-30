@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_world_china_us_cyber_talks" target="bbc-mirror">中美举行高级别对话  打击网络犯罪</a>
+</h2>
+<p>中美高级别官员将遵照两国于九月份签署的一项双边反黑客协议，准备在华盛顿举行网络安全对话的第一轮会晤。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_world_russia_turkey_oil" target="bbc-mirror">俄国指土耳其“为IS石油交易击落俄战机”</a>
+</h2>
+<p>俄罗斯指责土耳其日前在与叙利亚边境接壤地区击落其战机的实际动机，是为了保护土耳其和“伊斯兰国”之间的石油生意。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151130_uk_bat_bribery" target="bbc-mirror">BBC调查：英美烟草公司存在秘密贿赂</a>
 </h2>
 <p>BBC新闻调查节目《全景》掌握了英国最大的烟草公司之一的“英美烟草公司”实施贿赂的证据。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>美国总统奥巴马说，正在巴黎举办的联合国气候峰会有望成为全球合力限制气温升高的“转折点”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_paris_climate_report" target="bbc-mirror">“欢迎您专程到巴黎来保护地球”</a>
 </h2>
@@ -75,7 +87,7 @@
 </h2>
 <p>中国首都北京继续受到严重雾霾污染，官方空气质量指数处于严重水平。BBC北京记者站拍下了市面情况。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/11/151130_cr_chinese_foreign_policy" target="bbc-mirror">点评中国：中国对外政策的内部视野</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151130_china_entrepreneur_needed" target="bbc-mirror">观点：中国需要什么样的企业家? ——与许家印、马云先生商榷</a>
 </h2>
 <p>中国企业家不应该只是一群游走在规则和潜规则之间，与资本和权力捆绑的“经济枭雄”。而更应该是引领和坚守商业道德，为中国创立经济规则的企业典范。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151130_taiwan_china_spy_deal" target="bbc-mirror">台湾国防部证实两岸被关押间谍获释</a>
-</h2>
-<p>台湾国防部周一证实，在中国被关押九年的“台谍”朱恭训、徐章国已返台，关押在台的“共谍”李志豪也获释。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151130_imf_meeting_rmb_sdr" target="bbc-mirror">IMF会议将决定人民币能否成为储备货币</a>
-</h2>
-<p>汤森路透数据显示，11月以来，人民币累计贬值1.2%，是自8月贬值2.6%以后的最大跌幅 。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
