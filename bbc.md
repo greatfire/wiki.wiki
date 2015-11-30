@@ -21,7 +21,7 @@
 </h2>
 <p>中国企业家不应该只是一群游走在规则和潜规则之间，与资本和权力捆绑的“经济枭雄”。而更应该是引领和坚守商业道德，为中国创立经济规则的企业典范。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151130_taiwan_china_spy_deal" target="bbc-mirror">台湾国防部证实两岸被关押间谍获释</a>
 </h2>
