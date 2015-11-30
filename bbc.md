@@ -47,6 +47,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151130_100_women_urban_daughters_zichuan" target="bbc-mirror">巾帼百名系列：计划生育政策赋权城市独生女现象观察</a>
+</h2>
+<p>BBC中文网记者子川深入了解城市独生女如何成为计划生育政策受益者。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151130_qingdao_accident_case" target="bbc-mirror">青岛输油管爆炸事故一审14人获刑</a>
 </h2>
 <p>中国青岛市黄岛区法院对青岛“11·22”中石化东黄输油管道泄漏爆炸事故相关的四起刑事案件一审宣判，14人被判3年至5年不等的刑期。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151129_china_pollution" target="bbc-mirror">中国北方多个城市受灰霾重度污染</a>
 </h2>
 <p>中国环保部通报，受污染排放和不利气象条件影响，京津冀及周边地区空气被严重污染，持续几天。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/11/151129_princess_charlotte_photos" target="bbc-mirror">剑桥公爵夫妇再秀夏洛特公主新萌照</a>
-</h2>
-<p>夏洛特公主半岁了！英国剑桥公爵夫妇发布两张小公主萌照。肯辛顿宫声明说，公爵夫妇希望大家和他们一样喜欢新照片。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
