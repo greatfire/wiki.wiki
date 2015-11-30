@@ -51,7 +51,7 @@
 </h2>
 <p>英国广播公司的汽车电视节目Top Gear 《疯狂汽车秀》的新主持人克里斯·埃文斯透露，新版的Top Gear 将2016年5月开始播出。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151130_beijing_air_pollution_worst" target="bbc-mirror">北京及周边雾霾严重 当局拉响橙色预警</a>
 </h2>
@@ -105,19 +105,19 @@
 </h2>
 <p>联合国气候变化大会即将在巴黎召开，法国总统奥朗德和联合国秘书长潘基文抵达会场，迎接出席会议的150名世界领袖。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_cop21_climate_summit" target="bbc-mirror">巴黎气候大会开幕 逾百名世界领袖出席</a>
 </h2>
 <p>联合国气候变化大会在巴黎开幕，大会主席、法国外长法比尤斯表示，成功在望，但是他警告说，目前还有许多工作要做。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_cop21_climate_summit" target="bbc-mirror">巴黎气候会议开幕 逾百名世界领袖出席</a>
 </h2>
 <p>联合国气候变化大会即将在巴黎召开，法国总统奥朗德和联合国秘书长潘基文抵达会场，迎接出席会议的147名世界领袖。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151130_china_entrepreneur_needed" target="bbc-mirror">观点：中国需要什么样的企业家? ——与许家印、马云先生商榷</a>
 </h2>

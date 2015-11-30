@@ -17,6 +17,51 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HF3I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体:    利益合成"货币蓝"</a>
+</h2>
+<p>
+
+<p>
+（德国之声中文网）《南德意志报》"经济"栏目上的一篇署名文章指出，人民币获得全球主导货币地位将意味着北京在政治上加分。该文试图回答关于美元的统领地位是否由此受到了威胁这一问题。文章强调，西方诸强之所以最终放弃阻挠态度，同意把人民币收入国际储蓄货币蓝，首先是出于政治考量，而这一政治考量又恰正符合北京领导层的需要：</p>
+<p>
+对北京而言，"这事情似乎会成功，可算是挣足了面子。因为，它形象地显示了，过去这些年世界经济所经历的巨大力量移位，不是暂时现象，而将是长期的。同样重要的是：它强调了北京在政治上、经济上及金融市场上打破美国全球统领地位的要求。这个全球第二大经济体不愿再继续承受那个头号经济体所作财政和货币政策决定的结果。</p>
+<p>
+"其实，不仅对中国人，对IWF迄今的重量级国家-美国、日本、德国、法国和英国来说，也是出于此类全局性考虑：这些国家之所以不利用其重量级地位阻挠接纳人民共和国加入这个货币政治精英圈，同样首先是出于政治考量。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18885776/18034154" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18034154_404,00.jpg" alt="China Yuan Währung Geld" title="2016年起，人民币将成为“世界货币”"></a>
+<p>2016年起，人民币将成为“世界货币”</p>
+</div> 
+<p>
+"其一，那些旧有的世界经济秩序的代表希望能促使中国在地位上升的同时承担更多的国际责任，更多参与重要的协调机构。其二，西方希望，相关决定能增强北京内部的改革来力量，自由化政策能由此走上不归路。这一自由化政策的内容包括：市场进一步开放，外国企业获得更好的投资条件，迄今严格管制的货币缓慢松绑。</p>
+<p>
+"这里，西方的利益与北京领导人的利益走到了一起。虽然，下面的每一步经济改革对共产党的无限政治权力诉求来说都意味着风险，但反过来，国家主席习近平亟需一种新的经济增长。迄今，经济增长主要依靠借贷性融资，而现在，要建立在更广泛的基础上。</p>
+<p>
+"为此，除了更强大的金融市场外，他需要更多的外来投资，更多的竞争，更多的全球纽带，以及一种可在全球使用、兑换和接受的货币。"</p>
+<p>
+<b>路程尚长</b></p>
+<p>
+文章指出，为成为一种可自由兑换货币，中国方面还需做出大量艰苦努力：</p>
+<p>
+"最大障碍是：与美元和欧元不同，人民币依然还严格受控，兑换率便是每天由国家规定。……然而，人民币立即全面放开也不是一种选择。根据不同经济情势，此举有可能导致新的投机泡沫，或导致资本流失。"</p>
+<p>
+《明镜》在线"资金"栏目上的一篇文章指出，人民币晋升国际货币"甲级队"，最初可能只具象征意义，因为，此举是否真有实质性意义，需经由未来数年的全球商贸实践证明；而且，人民币成为世界储蓄货币蓝中的第5种货币虽可能标志着美元霸主地位开始走向终结，但整个过程将是长期的，北京尚需实施大量艰巨的改革措施：</p>
+<p>
+"有专家认为，国际货币基金组织的这一步骤是一个时代的转折点，从而是美元统治地位的终结。不过，即使会出现这一情况，至少也不会迅速来临。接纳元虽会在周一宣布，但将从2016年秋季才开始生效。市场有足够时间，为此作好准备。……</p>
+<p>
+"中国如何使元成为世界货币？就像全球贸易一样，中国在金融市场上也追逐这样的目标：挑战美国的领先地位。因此，北京多年来已经周密地推进了把元建构成一种不可小觑的美元的竞争对手。……</p>
+<p>
+"要让元有一天真能与美元并驾齐驱，中国还必须实施大量改革。元必须像美元和欧元那样，完全实现自由交易。而目前，这还很有限。汇率可以在多大程度上浮动，主要还是由国家而不是自由市场决定。"</p>
+
+<p>
+<em>[摘编自其他媒体的内容，不代表德国之声的立场与观点]</em></p>
+</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HF3I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">利益合成"货币蓝"</a>
 </h2>
 <p>
@@ -60,7 +105,7 @@
 <em>[摘编自其他媒体的内容，不代表德国之声的立场与观点]</em></p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HF3H?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其扣留千余难民</a>
 </h2>
@@ -112,7 +157,7 @@
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HEcs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币“入篮”与中国货币国际化</a>
 </h2>
@@ -746,7 +791,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HETq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎气候大会：期待满满  结果难料</a>
 </h2>
@@ -1129,71 +1174,6 @@ rechts
 当天，克里姆林宫一名发言人还强硬地表态，指责土耳其空军的行为"彻底疯狂"；安卡拉政府的所作所为就像"一场闹剧"。这名发言人指出，普京总统已经为局势的一切发展做好了准备。不过，莫斯科方面没有透露普京与埃尔多安是否会在巴黎峰会上单独会晤。周五，普京已经拒绝过与埃尔多安直接通话；他的理由是：埃尔多安至今没有作出道歉。</p>
 <p>
 法新社29日报道，土耳其总理达乌特奥卢在前往布鲁塞尔与欧盟领导人会面前表示，土耳其方面已经在叙利亚土耳其边境地区接收了被击落俄战机飞行员的遗体，并将尽快将其交还俄罗斯。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HE7t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃尔多安想见普京：“真希望这一切没有发生”</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 土耳其总统埃尔多安(Recep Tayyip Erdogan)周六表示，俄土两国应当尝试"以积极的方式应对这一事件"。他说，对于俄军战机被土耳其击落，"我真的感到很遗憾。……我们都希望这一切没有发生，但是它却发生了。"</p>
-<p>
-埃尔多安还补充说，下周在巴黎进行的气候峰会，将是弥合两国分歧的契机。此前，埃尔多安已经透露，他将利用峰会之机，寻求和普京面谈。土耳其总统强调，击落事件不应该持久地损害两国关系。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18882217/18873792" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18873792_404,00.jpg" alt="Türkei Syrien Kampfjet Russland Abschuss Grenzgebiet " title="俄罗斯：击落战机是背后捅刀"></a>
-<p>俄罗斯：击落战机是背后捅刀</p>
-</div> <p>
-<b>俄罗斯颁布制裁措施</b></p>
-<p>
-与此同时，土耳其政府则建议本国公民避免在非必要的情况下前往俄罗斯。土耳其外长恰武什奥卢(Mevlüt Cavusoglu)表示，在局势没有明朗之前，计划前往俄罗斯度假的土耳其游客应当推迟行程。</p>
-<p>
-而俄罗斯方面则已经抢先一步单方面宣布取消对土耳其公民的免签证入境待遇，该决定将在2016年1月1日生效。俄土两国的互免签证政策2011年4月出台，主要受益的是两国的游客以及旅游业。而在击落事件发生后，许多旅行社纷纷取消了前往土耳其的旅行团。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%8D%E9%81%93%E6%AD%89%E5%B0%B1%E5%88%B6%E8%A3%81-%E4%BF%84%E5%9C%9F%E8%88%8C%E6%88%98%E4%B8%8D%E5%81%9C/a-18880969" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">不道歉就制裁 俄土舌战不停</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p> 继表示将对土耳其实施大规模经济制裁后，俄罗斯又宣布取消对土耳其人的免签待遇。与此同时，两国围绕飞机击落事件展开的舌战也愈演愈烈。 (27.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E7%A7%B0%E5%87%BB%E8%90%BD%E4%BF%84%E6%88%98%E6%9C%BA%E5%9B%A0%E5%9B%BD%E7%B1%8D%E4%B8%8D%E6%98%8E/a-18876884" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其称击落俄战机因“国籍不明”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周三土耳其击落一架俄罗斯战机之后，两国关系越加紧张。土耳其公布“警告”被击落俄战机的录音，试图进一步澄清原因并表示愿意与俄罗斯开展“任何形式的合作”。
-(26.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E5%9C%9F%E5%87%BB%E8%90%BD%E4%BF%84%E6%9C%BA%E4%B8%BA%E9%A2%84%E8%B0%8B%E7%9A%84%E6%8C%91%E8%A1%85/a-18876380" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯：土击落俄机为“预谋的挑衅”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>俄罗斯的战斗机被土耳其击落后，两国关系受到严重破坏。俄罗斯外长确信，此举为有意而为之。 (25.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-周六，克里姆林宫还宣布了一系列针对土耳其的临时经济制裁措施，不少土耳其产品被限制进口，土耳其企业在俄罗斯境内的一些行为也将受限。俄罗斯国内的旅行社被禁止提供前往土耳其旅游的相关产品，航空公司也不准在俄罗斯与土耳其之间经营包机业务。</p>
-<p>
-<b>克里姆林宫：普京已经做好了"一切准备"</b></p>
-<p>
-当天，克里姆林宫一名发言人还强硬地表态，指责土耳其空军的行为"彻底疯狂"；安卡拉政府的所作所为就像"一场闹剧"。这名发言人指出，普京总统已经为局势的一切发展做好了准备。不过，莫斯科方面没有透露普京与埃尔多安是否会在巴黎峰会上单独会晤。周五，普京已经拒绝过与埃尔多安直接通话；他的理由是：埃尔多安至今没有作出道歉。</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
