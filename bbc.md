@@ -21,7 +21,7 @@
 </h2>
 <p>沙特开发商29日表示，已经落实足够资金，建成世界第一、高过一公里的摩天大楼 。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_hanburg_vote_against_olympics" target="bbc-mirror">德国汉堡公投否决申办2024奥运会</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>正在非洲多国访问的罗马天主教皇方济各已经抵达中非共和国。这是他非洲之行的最后一站。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151129_fallon" target="bbc-mirror">英国防大臣：在英可能发生巴黎式袭击事件</a>
 </h2>
