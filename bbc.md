@@ -45,7 +45,7 @@
 </h2>
 <p>世界各地的十多万名人士聚集到巴黎参加气候峰会，使得巴黎近郊的的人气温度猛增。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/11/151130_adele_breaks_us_record" target="bbc-mirror">英国歌手阿黛尔专辑《25》打破美国纪录</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>巴黎血案后，“出口”枪手的比利时遭到痛打。欧洲更清醒了：敌人就潜伏在身边。那么，如何铲除本土滋生恐怖、极端的温床？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151130_press_review" target="bbc-mirror">英媒：巴黎气候大会中国吸取过去失败教训</a>
 </h2>
