@@ -51,7 +51,7 @@
 </h2>
 <p>中国环保部通报，受污染排放和不利气象条件影响，京津冀及周边地区空气被严重污染，持续几天。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/11/151129_princess_charlotte_photos" target="bbc-mirror">剑桥公爵夫妇再秀夏洛特公主新萌照</a>
 </h2>
