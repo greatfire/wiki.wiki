@@ -39,7 +39,7 @@
 </h2>
 <p>双方在布鲁塞尔连续谈判多天之后达成协议。土耳其将严格控制边界，将从欧盟获得30亿欧元、用于帮助境内的叙利亚难民。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_cop21_world_rallies" target="bbc-mirror">世界城市大游行向气候峰会施压</a>
 </h2>
