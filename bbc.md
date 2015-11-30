@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_cop21_climate_summit" target="bbc-mirror">巴黎气候会议开幕 150名世界领袖出席</a>
+</h2>
+<p>联合国气候变化大会即将在巴黎召开，法国总统奥朗德和联合国秘书长潘基文抵达会场，迎接出席会议的150名世界领袖。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151130_china_entrepreneur_needed" target="bbc-mirror">观点：中国需要什么样的企业家? ——与许家印、马云先生商榷</a>
 </h2>
 <p>中国企业家不应该只是一群游走在规则和潜规则之间，与资本和权力捆绑的“经济枭雄”。而更应该是引领和坚守商业道德，为中国创立经济规则的企业典范。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151129_juancun_property_taiwan" target="bbc-mirror">台湾大选：从竹篱笆到“豪宅”--眷村</a>
 </h2>
 <p>眷村是许多台湾人的共同记忆，但是为什么这次台湾眷村改建的住宅会成为争议的焦点？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_turkey_russia_trade_sanction" target="bbc-mirror">分析：经济制裁对土俄两国的影响</a>
-</h2>
-<p>在土耳其于叙利亚边境击落俄罗斯战机后，俄罗斯宣布对土耳其实施严厉的经济制裁。BBC俄语组分析这次经济制裁中受影响最大的几个贸易项目。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
