@@ -69,7 +69,7 @@
 </h2>
 <p>李学勇在辞职请求中说，由于年龄原因，根据《地方组织法》的有关规定，现请求辞去江苏省省长职务。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_obama_visit_paris_attack_scene" target="bbc-mirror">奥巴马到访巴黎第一站 赴巴塔克兰音乐厅献花</a>
 </h2>
