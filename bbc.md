@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_japan_australia_submarine" target="bbc-mirror">日本向澳大利亚提交潜艇竞标最终方案</a>
+</h2>
+<p>围绕澳大利亚海军新一代潜艇的联合研发生产国甄选事宜，力争拿到订单的日本政府向澳政府提交了最终建造方案。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/11/151130_top-gear_new_show_timing" target="bbc-mirror">《疯狂汽车秀》将于明年5月返回BBC</a>
 </h2>
 <p>英国广播公司的汽车电视节目Top Gear 《疯狂汽车秀》的新主持人克里斯·埃文斯透露，新版的Top Gear 将2016年5月开始播出。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_hanburg_vote_against_olympics" target="bbc-mirror">德国汉堡公投否决申办2024奥运会</a>
 </h2>
 <p>德国汉堡居民周日（11月29日）举行公投，对2024年主办奥运会和残奥会说“NO”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151129_turkey_eu_migrant_deal" target="bbc-mirror">土耳其和欧盟达成控制难民流动协议</a>
-</h2>
-<p>双方在布鲁塞尔连续谈判多天之后达成协议。土耳其将严格控制边界，将从欧盟获得30亿欧元、用于帮助境内的叙利亚难民。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
