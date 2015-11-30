@@ -92,6 +92,97 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1HEcs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币“入篮”的多重意义</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 国际货币基金组织执行董事会议决定将人民币纳入特别提款权货币篮，2016年起生效。人民币由此成为像美元、日元、欧元、英镑一样的“世界货币”—国际储备货币。</p>
+<p>
+国际货币基金总裁拉加德(Christine Lagarde)在决定做出后表示，这是中国经济融入全球金融体系过程中的一个重要里程碑。</p>
+<p>
+会前，这位前法国财长曾表示，人民币已经满足了必须的前提。而在11月初，美国财长雅各布·卢(Jacob Lew)也对中国副总理汪洋许诺说，只要中国货币符合国际货币基金组织的标准，美国支持人民币被纳入特别提款权一揽子货币。</p>
+
+<div class="picBox	medium
+
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,6364575_4,00.jpg" alt="Flash-Galerie Jahresrückblick Wirtschaft 2010" title="相比人民币，跨国企业现在依然更愿意持有美元。但长期来看这一情况会发生转变。"><p>相比人民币，跨国企业现在依然更愿意持有美元。但长期来看这一情况会发生转变。</p>
+</div>
+<p>根据国际货币基金组织的规定，一国货币要被纳入特别提款权中，必须符合可自由使用这一前提，且其发行国也必须是全球最重要的出口国之一。</p>
+<p>
+路透社在其报道中援引多名市场分析人士指出，这是人民币国际化进程中的重要一步。一旦人民币成为了自主的国际性货币，中国就不再需要为了金融安全而储备巨额外汇，这些资金就可以用来投资。此外，国际化的人民币还有助于进一步开放中国市场，吸引全球的人民币资产前来储蓄。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%B3%E4%BA%8E%E4%BA%BA%E6%B0%91%E5%B8%81%E5%85%A5%E7%AF%AE-%E4%BD%A0%E4%B8%8D%E5%BE%97%E4%B8%8D%E7%9F%A5%E7%9A%84%E5%85%AD%E4%BB%B6%E4%BA%8B/a-18884068" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">关于人民币“入篮” 你不得不知的六件事</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>国际货币基金组织执行董事会将讨论人民币加入特别提款权的相关事宜。如果不出意外，人民币将正式成为第五种世界储备货币。对全球经济格局来说，会产生怎样的影响呢？ (30.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BA%BA%E6%B0%91%E5%B8%81%E8%87%AA%E7%94%B1%E5%85%91%E6%8D%A2%E5%B0%86%E5%86%99%E5%85%A5%E5%8D%81%E4%B8%89%E4%BA%94/a-18824179" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">人民币自由兑换将写入“十三五”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>根据中国媒体公布的有关十三五规划的最新文件，中国计划到2020年实现人民币的自由兑换。 (03.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E7%A7%B0%E4%BA%BA%E6%B0%91%E5%B8%81%E5%8D%87%E5%80%BC%E6%98%AF%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%88%90%E5%8A%9F%E8%BD%AC%E5%9E%8B%E7%9A%84%E5%85%B3%E9%94%AE/a-18792545" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国称人民币升值是中国经济成功转型的关键 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国近日再次呼吁中国，让人民币继续升值，称这对于这个世界第二大经济体具有关键作用，有利于中国经济的成功转型。 (20.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BA%BA%E6%B0%91%E5%B8%81%E5%9B%BD%E9%99%85%E5%8C%96%E6%8C%87%E6%97%A5%E5%8F%AF%E5%BE%85/a-18774444" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">人民币国际化指日可待</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国是世界第二大经济体和世界出口冠军。多年来，北京政府一直致力于让人民币跻身世界最重要货币之列。国际货币基金组织在利马举行秋季年会之际，中国将进一步明确这一发展方向。
+(10.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+<strong>国际化是“因”，SDR入篮是“果”</strong></p>
+<p>
+华东师范大学金融问题专家黄泽民教授则认为，上述观点“半对半错”。他说，一方面，拥有了自己的国际化货币后，中国确实就不再需要常年储备高额的外汇了，“但是纳入IMF特别提款权一揽子货币这件事其实不如想像中的那么重要；固然这对公众的心理有着正面的影响，但是决定‘入篮’的是人民币的国际地位，而决定人民币地位的，则是中国经济的总体国际地位。”</p>
+<p>
+而华东理工大学的宏观经济学者沈凌博士并不完全同意黄泽民教授的观点。他指出，人民币“入篮”，确实是象征意义大于实际意义，但是这一象征意义不容小觑。“一方面，SDR在全球央行储备中的占比不到3%，另一方面，它能够向市场发送一个非常重要的信号。一旦人民币真正确立了国际流通、储备货币的地位，各国央行的外汇储备中，都会将一定比例的储备转化为人民币。当然这是一个长期的趋势，不是两三个月内就会立刻发生的。”</p>
+<p>
+黄泽民教授则强调，不少媒体在“喧嚣”中弄反了因果关系：“不是‘入篮’推动国际化，而是人民币国际化推动‘入篮’。”他认为，人民币目前已经很大程度上实现了自由兑换，“对于一般的企业和个人而言，换汇几乎已经没有阻碍。当然，现在针对一些资本项，依然存在管制，但这只是局限在金融领域。” </p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18884138/18884887" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18884887_404,00.jpg" alt="IMF Scheine chinesisches Yuan"></a>
+
+</div> 
+<p>
+<strong>利大于弊</strong></p>
+<p>
+而这恰恰是沈凌认为人民币国际化进程尚有所缺失的地方。“尽管中国的出口贸易量已经非常高，但是资本账户的开放度却非常低。资本项管制一方面能为我们应对国际金融危机竖立‘防火墙’，但是其代价却是人民币国际化进程受阻。”</p>
+<p>
+沈凌还指出，虽然国际货币基金组织就SDR一揽子货币设定的“可自由使用”之前提人民币尚未完全满足，但“正如当初加入世贸组织一样，这可以倒逼我们改革。”</p>
+<p>
+沈凌对德国之声表示，人民币国际化“有利有弊”，但是长期来看必然是利大于弊。“国际化的人民币，可以成为各国央行的储备货币、国际贸易的支付货币。中国的很多对外贸易，就可以直接用人民币计价，而无须再去用美元、欧元等第三方货币，让欧美不出力却得好处。”</p>
+</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HEq0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中美将共推气候谈判进程</a>
 </h2>
 <p>
@@ -123,7 +214,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HEmP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察："三湾改编"升级版</a>
 </h2>
@@ -448,7 +539,7 @@ rechts
 据活跃人士的消息，"伊斯兰国"恐怖组织从一年半前成立神权国家以来，已在叙利亚因所谓"违规"处死了约3600人。按照叙利亚人权观察中心的记录，"伊斯兰国"过去4周里处死了53人，其中35人是平民。在11月中旬圣战者被库尔德民兵组织"自由斗士"赶走的伊拉克北部战略要地辛贾尔市（Sindschar），周末发现一个乱葬坑。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HEaH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京强调：“活佛转世，决定权在中央”</a>
 </h2>
@@ -580,7 +671,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HETp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉堡公投未过半 "奥运梦"破碎</a>
 </h2>
@@ -616,7 +707,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HEMv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧土峰会：阻止难民潮与提供现金、免签待遇</a>
 </h2>
@@ -1066,87 +1157,6 @@ rechts
 <p>
 与仅要求发达国家减排的《京都议定书》不同，新的气候协议将要求所有国家承担气候保护的责任。</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HE5N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：货币战争，谁将出局？</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)<b>《法兰克福评论报》</b>关注了人民币有望被纳入IMF特别提款权(SDR)之一揽子货币中。作者分析指出，这将是中国货币的加冕礼，而在此之前，人民币早已成为全球资本主义的重量级货币。</p>
-<p>
-"人民币被纳入一揽子货币，其短期影响并不会太大。中国在国际货币基金组织(IMF)的地位将有所上升，全球市场对人民币的需求也会增长。据英国渣打银行估计，增长幅度约为10亿美元。长期来看，中国将会凭借人民币挑战当前的世界霸权。问题的关键是：谁家的货币会被认作全球硬通货？"</p>
-<p>
-"现在主宰地球的是美元。在美元背后，则是美国冠绝全球的经济以及军事实力。在全球范围内，美元都是储备、支付、信贷工具。这一世界性的需求为美国带来了许多好处：比如融资方便。尽管美国是全球最大的负债国，但是他们依然几乎不用支付利息。这是因为华盛顿是'终极财产安全港'，同时也是美元这一世界货币的发行方。" </p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BA%BA%E6%B0%91%E5%B8%81%E8%87%AA%E7%94%B1%E5%85%91%E6%8D%A2%E5%B0%86%E5%86%99%E5%85%A5%E5%8D%81%E4%B8%89%E4%BA%94/a-18824179" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">人民币自由兑换将写入“十三五”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>根据中国媒体公布的有关十三五规划的最新文件，中国计划到2020年实现人民币的自由兑换。 (03.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BA%BA%E6%B0%91%E5%B8%81%E5%85%A5%E7%AF%AE%E4%B9%8B%E8%B7%AF%E8%B6%8A%E8%B5%B0%E8%B6%8A%E9%A1%BA/a-18695656" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">人民币“入篮”之路越走越顺</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在土耳其安卡拉举行的G20国财长会议上，几乎已听不到强烈反对人民币被纳入国际货币基金组织储备货币篮的声音。与此同时，美国方面敦促中国避免竞争性贬值。 (05.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%8D%8F%E5%95%86%E5%9C%A8%E5%90%89%E5%B8%83%E6%8F%90%E5%BB%BA%E7%AB%8B%E5%86%9B%E4%BA%8B%E5%90%8E%E5%8B%A4%E5%9F%BA%E5%9C%B0/a-18878166" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国协商在吉布提建立军事后勤基地</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>目前，中国军方正与非洲国家吉布提就在该国建设后勤设施进行协商。如果进展顺利，这将是中国在非洲的首个军事后勤基地。 (26.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%8B%93%E5%B1%95%E7%8F%8D%E7%8F%A0%E9%93%BE%E4%B8%AD%E5%9B%BD%E6%80%BB%E5%8F%82%E8%B0%8B%E9%95%BF%E8%AE%BF%E5%90%89%E5%B8%83%E6%8F%90/a-18840513" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">拓展“珍珠链”？中国总参谋长访吉布提 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国军队总参谋长房峰辉访问吉布提，再次引发外界对于北京政府计划在非洲之角建立军事基地的猜测。尽管中国政府迄今没有确认这一消息，但中吉两国贸易关系近年来迅速升温。 (10.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%A8%E5%90%89%E5%B8%83%E6%8F%90%E8%AE%BE%E7%AB%8B%E6%B5%B7%E5%86%9B%E5%9F%BA%E5%9C%B0%E5%8C%97%E4%BA%AC%E4%B8%8D%E7%BD%AE%E5%8F%AF%E5%90%A6/a-18540979" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">在吉布提设立海军基地？北京不置可否</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国防部周四（6月25日）拒绝确认有关正在与吉布提商讨设立海外军事基地的报道。但有关中国海军与位于非洲之角的这个国家之间关系密切，确实不争的事实。 (25.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-"而且，全球的资金都倾向于存到美国。美国企业可以用本国货币直接支付给境外供应商，也能够容易地找到投资者，还能直接用美元进行全球投资。正是这些好处，促使了一些欧洲国家打造了欧元。"</p>
-<p>
-"长期来看，人民币可能会成为美元与欧元的竞争对手。中国政府近年来一直在努力促使人民币国际化。一方面，继美元、欧元、日元之后，人民币将成为全球资本的又一选择。同时这也有助于给北京'松绑'：一旦人民币成为了自主的国际性货币，中国就不再需要为了金融安全而储备巨额外汇，这些钱就可以用来投资。此外，国际化的人民币，还能让中国市场进一步开放，吸引全球的人民币资产前来储蓄。这将打破西方对国际金融市场的垄断。"</p>
-<p>
-作者在文章最后，将货币竞争与地缘政治竞争相提并论，认为人民币成为国际性重要货币的趋势不可阻挡。"而问题的关键依然是，谁会被挤出局。毕竟，在国际货币体系的顶端，没有那么多的空间容纳所有竞争者。"</p>
-<p>
-<b>《南德意志报》</b>则注意到了中国将在吉布提建立军事后勤补给基地。文章指出，这是中国向世界发出的一个明确的信号。</p>
-<p>
-"位于非洲之角的小国吉布提仅有87万人口。一段时间以来，吉布提已经成为了东非地区具有重要军事以及商贸意义的战略枢纽。吉布提扼守连通印度洋与红海的曼德海峡。如果要派遣无人侦察飞机前往苏丹、索马里、阿拉伯半岛、也门等地，这里是理想的基地。中国已经在该国大量投资，用于建设公路以及铁路。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18882061/18429430" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18429430_404,00.jpg" alt="Dschibuti Hafen" title="夕阳下的吉布提港口"></a>
-<p>夕阳下的吉布提港口</p>
-</div> <p>
-"按照传统，中国的军队主要任务是边防以及国内事务。目前，拥有220万现役兵员的人民解放军是全球最大规模的军队，其中，陆军占了主要地位。在中国的新军事战略中，海军的地位越发重要。而且，海军不仅仅将增强近海防御的实力。通过在吉布提建设补给基地，中国将极大地扩大其军事影响力。"</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
