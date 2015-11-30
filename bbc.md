@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_obama_visit_paris_attack_scene" target="bbc-mirror">奥巴马到访巴黎第一站 赴巴塔克兰音乐厅献花</a>
+</h2>
+<p>美国总统奥巴马到巴黎参加联合国气候变化大会，先前往11月中旬发生连环袭击事件，伤亡最惨重的巴塔克兰音乐厅。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151129_kingdom_tower_saudi" target="bbc-mirror">沙特落实资金 打造世界第一塔</a>
 </h2>
 <p>沙特开发商29日表示，已经落实足够资金，建成世界第一、高过一公里的摩天大楼 。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>巴黎气候变化峰会前夕，欧洲、美国、澳洲、拉美等国家许多城市的人走上街头，集会示威，要求采取更多环保行动。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151129_china_pollution" target="bbc-mirror">中国北方多个城市受灰霾重度污染</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_russia_turkey_sanction" target="bbc-mirror">俄罗斯宣布对土耳其制裁方案</a>
 </h2>
 <p>俄罗斯宣布对土耳其实施经济制裁方案，以报复本周二土耳其在叙利亚边界击落了一架俄罗斯战机。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_turkey_kurdish_lawyer" target="bbc-mirror">土耳其总理要求彻查律师枪击案</a>
-</h2>
-<p>土耳其一位知名的亲库尔德族的律师和人权活动者在东南部城市迪亚巴克尔遭到枪击身亡。土耳其多个城市爆发示威，总理表示将彻查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
