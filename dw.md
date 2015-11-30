@@ -17,6 +17,198 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HEcH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两个换一个    两岸互换被俘间谍</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）习近平与马英九举行历史性会晤数周之前，大陆与台湾进行了换俘行动。台湾国防部本周一（11月30日）表示，大陆释放了两名已关押9年的台湾军情局官员。</p>
+<p>
+台湾释放了被判无期徒刑的大陆"双面间谍"李志豪。根据《星岛日报》报道，因为中国已经释放了台湾的两名情报员，所以有可能还会有一名中国间谍获得释放。该媒体指出，中国最想要求对方释放的是罗贤哲，台方并未同意释放，罗目前仍在狱中羁押。曾主导过台湾军方尖端通信系统的台湾陆军少将
+<a href="http://dw.com/zh/%E5%85%B1%E8%B0%8D%E7%BD%97%E8%B4%A4%E5%93%B2%E7%8B%B1%E4%B8%AD%E5%96%8A%E5%86%A4/a-17371514">罗贤哲</a>
+被指控为北京收集情报至少6年之久。</p>
+<p>
+根据《联合早报》本周一（11月30日）消息，台湾国防部发言人罗绍和表示，台湾军情局的两名上校，朱恭训与徐章国在2006年被中国政府以间谍罪名判处无期徒刑。关押9年多后，已于10月13日获释并搭机返台。</p>
+<p>
+该媒体指出，这两人是台湾被中国逮捕阶级最高的两名情报员。</p>
+<p>
+被台湾判无期徒刑的李志豪也获得释放。香港《南华早报》报道称，李志豪有两岸"军情史上最有名的双面谍"之称。入狱前，他曾潜伏台湾军情局十多年。</p>
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="18834378">
+<div class="mediaItem" data-media-id="18834378">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2015/bchi151107_002_chinataiwan_01v_sd"><input type="hidden" name="file_duration" value="108"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="历史性的握手"><input type="hidden" name="media_id" value="18834378"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="/image/0,,18833667_302,00.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">	01:48
+</span>
+</div>
+
+</div>
+
+<div class="teaserContentWrap share" style="display:none;">
+<div class="buttons">
+<span class="button right closeShare"></span>
+</div>
+<div class="shareInfo">
+<h4>分享</h4>
+<h2>历史性的握手</h2>
+<p>
+<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/1681/18834378">发送</a>
+<span dir="ltr">
+<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1H1gI%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B', '18834378', '18', 'facebook')">Facebook</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=http%3A%2F%2Fdw.com%2Fp%2F1H1gI%3Ftw+%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B', '18834378', '18', 'twitter')">推特</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B%2Fav-18834378%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B', '18834378', '18', 'google')">Google+</a>
+</span>
+
+<span dir="ltr" class="share_whatsapp" style="display: none;">
+<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B%2Fav-18834378%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B', '18834378', '18', 'whatsapp')">Whatsapp</a>
+</span>
+
+<script type="text/javascript">
+$(document).ready(function(){
+if (typeof MobileEsp != undefined) {
+if (MobileEsp.DetectIphoneOrIpod() || MobileEsp.DetectAndroid()) {
+$('.share_whatsapp').show();
+}
+}
+});
+</script><span dir="ltr" class="share_tumblr">
+<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B%2Fav-18834378%3Fmaca%3Dzh-Tumblr-sharing&name=%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B', '18834378', '18', 'tumblr')">Tumblr</a>
+</span>
+
+
+
+<span dir="ltr" class="share_qzone">
+<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B%2Fav-18834378%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B', '18834378', '18', 'qzone')">Qzone</a>
+</span>
+
+
+
+<span dir="ltr" class="share_weibo">
+<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B%2Fav-18834378%3Fmaca%3Dzh-Weibo-sharing&title=%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B', '18834378', '18', 'weibo')">Weibo</a>
+</span>
+
+
+
+<span dir="ltr" class="share_renren">
+<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B%2Fav-18834378%3Fmaca%3Dzh-Renren-sharing&title=%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B', '18834378', '18', 'renren')">Renren</a>
+</span>
+
+
+
+<span dir="ltr" class="share_douban">
+<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B%2Fav-18834378%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B', '18834378', '18', 'douban')">Douban</a>
+</span>
+
+
+
+<span dir="ltr" class="share_kaixin">
+<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B%2Fav-18834378%3Fmaca%3Dzh-Kaixin-sharing&title=%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B', '18834378', '18', 'kaixin')">Kaixin</a>
+</span>
+
+
+
+<span dir="ltr" class="share_digg">
+<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B%2Fav-18834378%3Fmaca%3Dzh-Digg-sharing&title=%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B', '18834378', '18', 'digg')">Digg</a>
+</span>
+
+
+
+<span dir="ltr" class="share_newsvine">
+<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B%2Fav-18834378%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B', '18834378', '18', 'newsvine')">Newsvine</a>
+</span>
+
+
+</p>
+<p><strong>固定链接</strong> http://dw.com/p/1H1gI</p>
+</div>
+</div>
+<div class="teaserContentWrap information">
+<h2>历史性的握手</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div>
+<p>《苹果日报》相关报道称，这是两岸首度交换被俘情报员。台湾总统发言人陈以信周一表示，这是基于"习马会"两岸互表善意所致，马英九希望两岸善意互动能够持续下去，未来并能获取更多具体成果。香港《now新闻台》则指出，台湾军方否认本次行动是"互换俘虏"，台湾国防部表示，李志豪是在服刑多年多次申请假释后获得批准。</p>
+<p>
+11月7日，
+<a href="http://dw.com/zh/%E5%85%A8%E7%90%83%E5%AA%92%E4%BD%93%E5%85%B3%E6%B3%A8%E9%A9%AC%E4%B9%A0%E4%BC%9A/a-18834650">"习马会"在新加坡举行</a>
+。这是1949年以来，两岸领导人首次举行会晤。</p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HEcu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎开气候峰会 北京迎严重雾霾</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国环保部周日（11月29日）表示，呛人的空气污染是由"不利"的气象因素引发。北方开始冬季供暖，再加上风速太低，导致污染物持续聚积无法散去。</p>
+<p>
+这是今年中国当局首次发布空气污染橙色预警，仅次于最高级红色预警。预计此次重度雾霾将持续三天。</p>
+<p>
+有害气体对天气造成的污染是中国当局面临的最大环境挑战之一，在周一巴黎召开的气候大会对气候保护协议进行重要会谈的背景下，中国究竟有多大的能力整顿燃煤发电带来的污染等问题成为关键议题。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18884140/18882850" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18882850_401,00.jpg" alt="Smog in Peking" title="雾霾“存照”"></a>
+<p>雾霾“存照”</p>
+</div> <p>
+恶劣的空气污染使北京2250万人口呼吸困难。</p>
+<p>
+生活在北京的一名26岁建筑师张衡（音译）说，"你可以看到，这样的天气，整个北京都被雾霾笼罩……每次起床，你的喉咙就会觉得特别不舒服。"</p>
+<p>
+周一（11月30日）北京部分地区空气污染指数飙升至500峰值的最高上限。根据中国当局的规定，空气污染指数超过300或以上时，建议居民留在家中，避免外出。</p>
+<p>
+北京市环保局周日要求，要求工厂、部分建筑作业停产，限制排污。</p>
+<p>
+环保局还表示，京津冀及周边地区有23个城市空气质量达到重度及以上污染。周三受冷空气影响，雾霾将有所好转。</p>
+<p>
+国家媒体新华社报道，周一山东发布大雾黄色预警，省内200多个高速公路收费站被关闭。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18884140/18883504" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18883504_401,00.jpg" alt="China Smog in Peking"></a>
+
+</div> <p>
+<b>"先治霾、再去开会"</b></p>
+<p>
+继去年北京及周边地区接连发生雾霾污染天气后，中国推出了"大气污染之战"。</p>
+<p>
+中国已誓言要削减煤炭消费、关闭污染严重的工业设施，但环保官员也承认，在2030年前，中国几乎不可能达到国家空气质量二级标准。</p>
+<p>
+减少煤炭的消耗，促进洁净能源的使用对中国实现气候保护承诺发挥着至关重要的作用，以实现温室气体排放在2030年左右达到峰值的目标。</p>
+<p>
+新华社报道称，中国国家主席习近平同夫人彭丽媛周一抵达巴黎，参加参加在那里举行的气候大会。有网民批评说，"还是先把北京的雾霾治理好，再去巴黎开会！" 还有人说，"事实证明，雾霾不是天灾是人祸。"在社交媒体#巴黎2015气候大会#讨论的主题下，网民疾呼"立法改善，救北京。"</p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HEb7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国“叙利亚使命”：危险而棘手</a>
 </h2>
 <p>
@@ -60,7 +252,7 @@ rechts
 据活跃人士的消息，"伊斯兰国"恐怖组织从一年半前成立神权国家以来，已在叙利亚因所谓"违规"处死了约3600人。按照叙利亚人权观察中心的记录，"伊斯兰国"过去4周里处死了53人，其中35人是平民。在11月中旬圣战者被库尔德民兵组织"自由斗士"赶走的伊拉克北部战略要地辛贾尔市（Sindschar），周末发现一个乱葬坑。</p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HEaH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京强调：“活佛转世，决定权在中央”</a>
 </h2>
@@ -939,90 +1131,6 @@ rechts
 在日本《读卖新闻》看来，此次演习并不是中国所称"常态化的"空中巡逻。该报在报道中表示，中国派遣如此大规模的飞行编队靠近日本领空"并不平常"，日本防卫省正在分析中国此次行动的目的。</p>
 <p>
 每年，日本会上百次出动战机防卫该国领空，一方面针对俄罗斯，一方面针对中国。2014年6月11日就曾发生过日本F15型战机与中国图-154侦察机接近的状况。日本称，中国战机"异常接近"日本自卫队侦察机，对日本战机造成威胁。而中国方面则表示图-154侦察机在"中国近海有关空域正常飞行时"，遭到"日本2架F-15飞机抵近跟踪，最近距离约30米，严重影响中方飞行安全。"一天后，日本政府约见中国驻日大使，抗议两架中国苏-27战机日前在东海上空两国防空识别区重叠空域飞至距日机仅30米的地方。日本官方长官菅义伟称，"这是一种令人非常遗憾的、不能容忍的行为"。而中国国防部则表示，被日本军机追踪的是中国的图154侦察机，中方也在网上公布了记录日本军机接近的视频录像。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HDut?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德媒：俄罗斯地面部队已进驻叙利亚</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）《明镜在线》（Spiegel Online）在本周五至周六的头条文章中指出，虽然普京矢口否认，但根据《明镜周刊》的调查结果，俄罗斯为了支持叙利亚阿萨德独裁政权，也在该国境内部署了地面部队和高射炮。两名俄罗斯特种部队"Spetsnaz"的士兵已经在叙利亚阵亡。</p>
-<p>
-报道指出，与普京总统的承诺有所不同，克里姆林宫仍在扩大对叙利亚阿萨德政权的军事支持力度。据《明镜周刊》掌握的消息，俄罗斯已经在叙利亚部署了地面部队。目前至少已经有两名士兵在叙利亚的作战行动中阵亡。他们都曾隶属于军事情报机构GRU的精英部队，确切的说是俄罗斯第22号特殊使命部队。该部队在俄罗斯的大本营位于顿河畔的罗斯托夫。这里也是11月12日两名阵亡士兵葬礼的举办地。文章称，俄罗斯媒体被禁止对此进行报道。</p>
-<p>
-《明镜在线》报道称，俄罗斯不仅通过空袭支持阿萨德政府，也为其提供地面部队和高射炮。俄罗斯动用了伊柳辛型军用飞机和M24型直升飞机将阿萨德的武装力量运至作战地区。此外，俄罗斯还向叙利亚军方提供了隶属于俄罗斯120炮兵旅的Msta-B型高射炮。该炮兵旅原本被部署在西伯利亚地区。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18881411/18771998" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18771998_401,00.jpg" alt="Russland Syrien Militärhilfe " title="俄罗斯米-24型攻击直升机（资料图片）"></a>
-<p>俄罗斯米-24型攻击直升机（资料图片）</p>
-</div> 
-<p>
-<b>《简氏周刊》的发现</b></p>
-<p>
-而在《明镜在线》之前，英国《简氏防务周刊》已经于11月18日报道了俄罗斯确认在叙利亚部署地面部队的消息。《简氏防务周刊》掌握的消息显示，美国政府的猜想已经得到证实，俄罗斯在叙利亚纵深地带部署了直升机和高射炮部队。该周刊注意到，俄罗斯国防部在一次电视直播新闻发布会期间，无意通过一张军事地图的特写，透露了俄军在叙利亚的参战情况。地图上是叙利亚霍姆斯省境内战场地图，图中可见有4架米-24直升机和米-8通用直升机部署在靠近战场的基地里，同时在叙利亚政府军阵地后方不远，有标注为120炮兵旅的俄军炮兵部队提供支援，他们使用的是6门2A65型牵引式远程高射炮。这种高射炮也就是《明镜在线》报道中提及的Msta-B型高射炮。另外，叙利亚政府军没有编号为120的部队。</p>
-<p>
-本周五，法国外长法比尤斯（Laurent Fabius）表示，在寻求建立共同打击"伊斯兰国"国际联盟的进程中，法国政府不再排除与巴沙尔·阿萨德总统的叙利亚政府军进行合作。法比尤斯在RTL电视台上表示，打击"伊斯兰国"，需要空袭，另一方面，也需要地面部队。构成地面部队的应是反政府的自由叙利亚军、逊尼派阿拉伯武装，也可以是叙政府军。法比尤斯外长明确表示，地面部队不应由法国派遣。</p>
-<p>
-到目前为止，西方国家一直排除和叙利亚阿萨德政府军进行合作的可能性。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HDur?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">披露政府向IS偷运武器 土耳其记者遭逮捕</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在难民危机的阴影下，土耳其总统埃尔多安（Recep Tayyip Erdogan）对批评政府的记者加强了管制。就在周日（11月29日）欧盟与土耳其召开特别峰会之前，安卡拉政府逮捕了2名记者，原因是他们撰写了有关土耳其情报机构向恐怖组织"伊斯兰国"提供武器的报道。或许安卡拉政府没有料到，此举引起的巨大反响甚至超越了国界。</p>
-<p>
-<b>限制新闻自由</b></p>
-<p>
-欧盟要求欧盟候选国土耳其必须保证其基本法符合欧盟标准。欧盟委员会一位发言人表示："我们将密切观察土耳其局势的发展情况。"欧盟委员会在最近一份有关土耳其局势的报告中，对该国限制新闻自由和:
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E5%AA%92%E4%BD%93%E6%91%86%E5%87%BA%E5%B8%8C%E7%89%B9%E5%8B%92%E6%9E%B6%E5%8A%BF%E7%9A%84%E7%BA%B3%E7%B2%B9%E6%96%B0%E5%A8%98/a-16796621">缺乏法治</a>
-的状况提出批评。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18881409/18880945" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18880945_404,00.jpg" alt="Türkei Istanbul Protest gegen Inhaftierung Can Dundar " title="安卡拉批评人士抗议政府逮捕记者"></a>
-<p>安卡拉批评人士抗议政府逮捕记者</p>
-</div> 
-<p>
-人权组织大赦国际的土耳其问题专家加德纳（Andrew Gardner）称，对共和报记者的逮捕是土耳其限制新闻自由的一个典型实例。加德纳说，在埃尔多安总统的统治下，如今记者因发表批评性报道而
-<a href="http://dw.com/zh/%E8%BF%91%E7%99%BE%E5%90%8D%E5%9C%9F%E8%80%B3%E5%85%B6%E8%AE%B0%E8%80%85%E5%9D%90%E7%89%A2/a-15855455">锒铛入狱</a>
-的情况屡见不鲜。</p>
-<p>
-除大赦国际之外，土耳其反对党代表、媒体协会、德国记者联合会和"记者无疆界"组织纷纷要求土耳其政府立即释放两位记者。</p>
-<p>
-<b>总统亲自出马</b></p>
-<p>
-在土耳其首都安卡拉，警方使用催泪弹对付抗议逮捕记者的示威民众。土耳其反对党-共和人民党的国会议员也参加了抗议集会。</p>
-<p>
-周四（11月26日）晚上，土耳其当局
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E5%AF%B9%E8%AE%B0%E8%80%85%E6%98%AF%E5%8D%8A%E5%BC%80%E7%9A%84%E7%9B%91%E7%8B%B1/a-16977833">下令逮捕</a>
-了《共和报》主编詹·丁达尔（Can Dündar）和办公室主任埃德姆·居尔（Erdem Gül）。逮捕的理由是涉嫌从事间谍活动和泄密。因该报在2014年1月公布有争议的照片，埃尔多安总统今年5月就亲自状告该报。据称这些图片展示土耳其秘密情报机构的一个车队在向叙利亚的"伊斯兰国"运送武器。</p>
-<p>
-<b>"将付出昂贵代价"</b></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18881409/18880939" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18880939_404,00.jpg" alt="Türkei Istanbul Zeitung Cumhuriyet Chefredakteur Can Dundar" title="被逮捕入狱的土耳其共和报主编丁达尔"></a>
-<p>被逮捕入狱的土耳其共和报主编丁达尔</p>
-</div>
-<p>土耳其政府先是对相关报道予以驳斥，但是现在否认的底气明显不足。批评人士早就指责安卡拉政府为叙利亚激进伊斯兰分子提供武器，支持他们反对叙利亚总统阿萨德（Baschar al-Assad）。</p>
-<p>
-《共和报》发表相关报道之后，10月底该报在伊斯坦布尔和安卡拉的编辑部遭到搜查。埃尔多安总统公开宣称，丁达尔将为此"付出高昂代价。"这位总编现在在法官面前表示，他既不是间谍也不是英雄，而只是一名记者。丁达尔和居尔面临着被判终身监禁的危险。</p>
-<p>
-李京慧/叶宣 (德新社、法新社)</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
