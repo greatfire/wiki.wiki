@@ -63,7 +63,7 @@
 </h2>
 <p>《金融时报》报道说，中国国内的高污染以及经济放缓让北京意识到应该与国际社会对话，找到应对气候变化的方案。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151130_vid_china_smog" target="bbc-mirror">视频：北京严重雾霾 当局发橙色预警</a>
 </h2>
