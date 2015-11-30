@@ -17,6 +17,58 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HF3H?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其扣留千余难民</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）土耳其警方在该国爱琴海沿岸暂时扣留了上千名叙利亚人、伊拉克人和阿富汗难民以及3名人贩子。据路透社报道，这是数月来土耳其警方针对偷渡难民采取的最大规模的行动，这些难民被送往一个遣送中心。当地政府告诉媒体，他们当中的一些人将被遣送回乡。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E5%9C%9F%E5%B3%B0%E4%BC%9A%E9%98%BB%E6%AD%A2%E9%9A%BE%E6%B0%91%E6%BD%AE%E4%B8%8E%E6%8F%90%E4%BE%9B%E7%8E%B0%E9%87%91%E5%85%8D%E7%AD%BE%E5%BE%85%E9%81%87/a-18883149" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧土峰会：阻止难民潮与提供现金、免签待遇</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周日土耳其总理前往布鲁塞尔同欧盟国家领导人举行峰会并签署一个行动计划。为解决难民潮问题，欧盟将向土耳其提供30亿欧元的紧急援助和对申根国家免签入境，以及重新启动搁置已久的土耳其入盟谈判。 (29.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E5%B0%86%E9%9A%BE%E6%B0%91%E6%8B%92%E4%B9%8B%E9%97%A8%E5%A4%96%E4%B8%8D%E8%83%BD%E8%A7%A3%E5%86%B3%E9%97%AE%E9%A2%98/a-18877520" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0"> 默克尔：将难民拒之门外不能解决问题</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>最近几天，反对党对默克尔难民政策的赞扬声似乎多于她所在的联盟党。尽管如此，默克尔仍然坚持其立场。
+(26.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E5%8D%B1%E6%9C%BA%E8%BF%99%E4%B8%AA%E5%86%AC%E5%A4%A9%E4%BC%9A%E5%BE%88%E5%86%B7/a-18868465" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">难民危机：这个冬天会很冷</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国多地已经迎来入冬第一场雪。难民人数今冬可能不降反升。除了严寒之外，德国政府在难民政策上面临诸多考验。绿党主席也明确表示，不是每个人都能留下来。 (23.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+安卡拉政府在周日的欧土峰会上作出承诺，不再让难民潮毫无阻拦地前往西欧；那些不符合难民条件的人不能从土耳其出境前往欧洲，并收留被拒绝的避难者。土耳其还答应更好地维护海岸边界，同人贩子及其蛇头作坚决的斗争。</p>
+<p>
+作为回报，土耳其从欧盟得到30亿欧元的资金用于改善220万外国难民的处境，并从明年10月开始土耳其公民可免签进入进入申根区。此外，安卡拉的入盟进程也会加速进行。</p>
+<p>
+据联合国难民署的估计，仅在今年内就至少有80万叙利亚人和利比亚人为躲避内战，经过土耳其、地中海抵达希腊，再经过巴尔干国家前往德国或瑞典。数百名难民已葬身凶险的地中海，其中很多是儿童。</p>
+<p>
+周一（2015.11.30）在希腊沿海城市勒斯伯斯（Lesbos）附近，一艘葡萄牙水手驾驶的欧盟救生船营救了25名儿童和27名成年人。</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HEcs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币“入篮”与中国货币国际化</a>
 </h2>
 <p>
@@ -1102,36 +1154,6 @@ rechts
 	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HE7A?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">气候峰会召开在即 默克尔大赞中国、亦提要求</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国总理默克尔周六（11月28日）在其最新的视频播客中表示，值得注意的是，中国作为新兴工业国家首次提出了排放峰值时间，"但是光有目标，我们是不会达到阻止地球气温上升摄氏两度的目标，也就是说，我们还需要有约束力的后续过程。如果我们达到了这一点，那我们至少已经步入了正轨，之后我们只需要坚定不移地走完它。（有约束力的后续过程）将是一个开端，我希望这次能在巴黎看到这个开端。"</p>
-<p>
-在下周一举行的第21届全球气候峰会上，世界各国的代表希望达成一份控制气候变暖的协议，代替2020年到期的《京都议定书》。除了默克尔以外、法国总统奥朗德、中国国家主席习近平、美国总统奥巴马和俄罗斯总统普京等150多位国家领导人将出席会议。</p>
-<p>
-默克尔还表示，新兴工业国家如果不采取行动，将气温控制在比前工业时期水平高两度的上限以内的目标将无法实现。因此她对中国公布的2030年减排时间表尤其表示欢迎。她说，这意味着一个新时代的到来：从此之后不仅工业国肩负减排的义务，新兴工业国也有同样的责任。"从现在开始我们要共同承担责任，当然因为我们有不同的方式以及迥异的前期发展情况，所以我们的分工也不同。我们作为工业国要为新兴工业国和发展中国家发展它们可以需要的技术。"</p>
-<p>
-默克尔还介绍，中国、包括印度都走上了高标准的能源转型之路，德国和这两个国家在这个领域皆有合作。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18882172/17687721" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17687721_401,00.jpg" alt="Symbolbild - Kohlekraftwerk China" title="新的气候协议将要求所有国家承担气候保护的责任"></a>
-<p>新的气候协议将要求所有国家承担气候保护的责任</p>
-</div> <p>
-绿党的政治家霍夫莱特（Anton Hofreiter）并不看好众人对巴黎气候峰会的期望。他周六向德意志电台表示，虽然各国代表很可能会就一份新的全球协议达成一致，但是这个协议将会很弱，以至于它根本不会有实际作用。霍夫莱特认为，有必要的是在有约束力的基础上制定规定。他要求联邦政府，在减少有害温室气体排放上做出更多努力，否则，气候保护领头羊德国将会出丑。</p>
-<p>
-与此同时，德国联盟党的政治家警告不要制订过于昂贵和给国民经济造成过大负荷的目标。德国议会经济委员会主席拉姆绍尔(Peter Ramsauer)向德国《焦点》杂志表示，如果减少二氧化碳排放的目标只能通过巨额耗资完成，那么不论是从政治还是经济角度而言，都是不明智之举。</p>
-<p>
-与仅要求发达国家减排的《京都议定书》不同，新的气候协议将要求所有国家承担气候保护的责任。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HE7A?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">气候峰会前夕 默克尔大赞中国、亦提要求</a>
 </h2>
 <p>
 <p>
