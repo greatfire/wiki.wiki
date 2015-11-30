@@ -21,7 +21,7 @@
 </h2>
 <p>美国总统奥巴马说，正在巴黎举办的联合国气候峰会有望成为全球合力限制气温升高的“转折点”。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_paris_climate_report" target="bbc-mirror">“欢迎您专程到巴黎来保护地球”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>《金融时报》报道说，中国国内的高污染以及经济放缓让北京意识到应该与国际社会对话，找到应对气候变化的方案。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151130_vid_china_smog" target="bbc-mirror">视频：北京严重雾霾 当局发橙色预警</a>
 </h2>
