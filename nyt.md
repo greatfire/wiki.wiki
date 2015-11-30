@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151130/c30indo-islam/" target="nyt-mirror">意识形态战争：印尼穆斯林对ISIS教义宣战</a>
+</h2>
+<p>一场伊斯兰教内部的意识形态战争正在打响。战斗的一方是伊斯兰国代表的极端主义，另一方则是印度尼西亚的穆斯林群体。他们努力用宽容和普世价值去诠释伊斯兰教。                Nyimas Laula/Reuters                斋月期间，穆斯林在雅加达的一座清真寺祷告。该国拥有世界上最多的穆斯林人口。                                    LibForAll Foundation and the International Institute of Quranic Studies                    印尼伊联的精神领袖...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151130/c30kristof/" target="nyt-mirror">警惕你身边的有毒化学品</a>
 </h2>
 <p>最近的两份独立报告警告我们留意日常用品所含的有毒物质。这些物质存在于洗发水、收音机小票、罐头包装等，会导致癌症和婴儿畸形。                Bertrand Guay/Agence France-Presse — Getty Images                2014年3月，活动者在巴黎抗议公司在普通家用产品中使用内分泌干扰素。                                    Damon Winter/The New York Times                    纪思道                    最近几周，有两家主要医疗机...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151127/c27pageant/" target="nyt-mirror">倡导人权、练法轮功，加拿大小姐被中国禁止入境</a>
 </h2>
 <p>华裔加拿大小姐林耶凡本周因被中国政府拒绝入境，无缘海南举行的世界小姐大赛。她因为练法轮功并公开批评中国人权状况，被中国政府视为不受欢迎的人。                Ian Willms for The New York Times                25岁的加拿大小姐林耶凡在多伦多时的选美装扮。她被中国禁止入境，无法参加本周在海南举办的国际选美大赛。                                    Kin Cheung/Associated Press                    在香港机场的华裔加拿大小姐林耶凡，被拒签后，她无法继续自己的世...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151127/c27iht-edmurong/" target="nyt-mirror">脆弱的和危险的：中国建造</a>
-</h2>
-<p>中国的建筑质量问题和安全事故层出不穷，随着中国资本向海外扩张，好大喜功、决策草率、建设和监管马虎这些危险做法也可能被“出口”。                Jasper Rietman                                                                                            “就像核弹爆炸了一样，”卡车司机赵振诚告诉美联社记者，“我从没想过会看到这样的场景。”那是2015年8月12日深夜，在离北京138公里的天津，一座存有大量危险物品的货柜码头发生爆炸，共导致超过170人死亡。伤者数以百计。在中国的社...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
