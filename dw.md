@@ -17,6 +17,55 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HEgu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">首尔通过中韩自贸协定 超9成产品渐免关税</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）这份自贸协定签署于今年6月，需经过两国国内程序批准后方能生效。据中国澎湃新闻报道，韩国总统朴槿惠此前曾批评该国国会"玩忽职守"，称"中韩自贸协定生效每推迟一天，就会丧失40亿韩元的出口机会"。</p>
+<p>
+周一（11月30日），韩国国会批准了中韩自贸协定以及一份针对农渔业、总额14亿美元的纾困措施。</p>
+<p>
+<b>韩国农、渔业的担心</b></p>
+<p>
+在韩国反对派国会议员们的力主下，国会先就未来十年在税务减免和针对农民、渔民的其他补贴援助上达成一致，然后才通过了中韩自贸协定。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18884388/17756595" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17756595_404,00.jpg" alt="Xi Jinping mit Park 03.07.2014 Seoul"></a>
+
+</div> <p>
+韩国最大的反对派政党反对批准中韩自贸协定，称其将损害该国农业和渔业。韩国的这两个行业都担心来自中国廉价进口的激烈竞争。</p>
+<p>
+为了缓解这种担忧，韩国国会同意在未来十年里，寻款建立一万亿韩元（折合14亿美元）针对农、渔业的基金。</p>
+<p>
+<b>"91%出口中国的产品将取消关税"</b></p>
+<p>
+11月早些时候，韩国总统朴槿惠与中国总理李克强在首尔就年底前批准自贸协定达成一致。计划年底前生效的自贸协定，将会降低两国之间的贸易壁垒。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18884388/15807198" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,15807198_404,00.jpg" alt="Basamatireis auf Leinensack" title="自贸协定没有取消对大米和汽车行业的贸易限制"></a>
+<p>自贸协定没有取消对大米和汽车行业的贸易限制</p>
+</div> <p>
+据中国媒体援引韩联社报道称，两国将在未来20年里，分别取消中国出口韩国92%的产品和韩国出口中国91%产品的关税。据路透社报道，这意味着取消中对韩420亿美元、韩对中730亿美元出口的关税。不过这份协定没有取消对大米和汽车行业的贸易限制。</p>
+<p>
+凭借智能手机、平板电视等电子产品的出口，韩国是世界上少数的几个与中国实现贸易顺差的国家。据韩国总统办公室数据，2014年韩国对中国的贸易顺差为552亿美元。</p>
+<p>
+韩国政府称，该协定将在未来10年里创造5.4万个就业岗位，并能带来很多其他经济效益，例如促进韩国时尚品牌、化妆品、电子产品领域的中小企业在中国的销售。</p>
+<p>
+截至今年10月，韩国出口额同比下降近16%，这是6年以来最大幅的下滑。而这个亚洲第四大经济体急于刺激出口的增长。</p>
+<p>
+目前，韩国是中国仅次于美国、香港、日本的第四大贸易伙伴。</p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HEcH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两个换一个    两岸互换被俘间谍</a>
 </h2>
 <p>
@@ -1050,87 +1099,6 @@ rechts
 为了减轻法国的负担，国际社会决定将稳定马里局势的行动一分为二。德国派出了200名联邦军士兵在局势相对稳定的南部地区执行欧盟培训任务。与此相对的是，处境更为危险的马里稳定团负责维护该国北部的和平。目前，只有10名德国士兵参与其中。</p>
 <p>
 巴黎系列恐怖袭击事件过后，德国政府决定，支持法国的反恐行动，扩大马里驻军的规模。德国联邦军计划派遣最多650名士兵参与马里的军事行动。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HDxR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日中两国军机再次“过招”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）日本时事通讯社援引该国防卫省报道称，有六架中国军机周五晨间飞越了日本南部冲绳和宫古岛屿地区附近的领空。飞越领空距离东京西南1700公里。据称，中国军机当时从东中国海地区飞向太平洋。其中包括4架轰6型轰炸机，一架图-154型侦察机和一架运8型预警机。被日军发现后，它们随即调头返航。</p>
-<p>
-日方报道称，这是今年7月份以来，中国军机首次进行此类飞行。整个飞行过程没有入侵日本领空。时事通讯社报道称，同时有另外4架轰6型轰炸机和一架运8型预警机没有前往日本岛屿附近领空，而是直接返回中国。</p>
-<p>
-法新社也报道了总共有11架中国军机飞临南日本岛附近领空的消息。并援引北京方面的消息报道称，此次行动是一次提高军队远距离作战能力的演习。日本防卫省宣称，一部分中国军机从冲绳和宫古岛之间穿过，而另一些则在靠近其附近岛屿的地方飞行。</p>
-<p>
-中国空军新闻发言人申进科27日证实了这一消息，称空军当日组织轰－６Ｋ等多型飞机飞越宫古海峡赴西太平洋远海训练，飞出第一岛链１０００余公里；同时出动轰－６Ｋ和多型歼击机、多型预警机在东海防空识别区远海警巡。他表示，组织航空兵远海训练，是濒海国家空军的普遍做法，是中国国防和军队建设的正常需要。依照相关国际法和国际实践，中国空军航空兵出第一岛链开展远海训练，仍会依据情况进行。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18881569/17779102" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17779102_401,00.jpg" alt="Japan China Spannungen im Chinesischen Meer Militärflugzeuge 12.06.2014" title="中国军方于2014年6月公布了日本F15战机接近中国图154侦察机的视频"></a>
-<p>中国军方于2014年6月公布了日本F15战机接近中国图154侦察机的视频</p>
-</div> 
-<p>
-<b>"常态化空中警巡"</b></p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B0%83%E6%9F%A5%E4%B8%AD%E6%97%A5%E4%B8%A4%E5%9B%BD%E5%BC%80%E6%88%98%E6%9C%BA%E4%BC%9A%E5%A4%A7/a-17911949" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">调查：中日两国开战机会大？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中日外交争端激化已有两年，最新一份调查显示，过半数中国受访者认为两国将在未来开战。 (10.09.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BA%9A%E6%B4%B2%E5%90%84%E5%9B%BD%E5%8A%A0%E5%BC%BA%E5%86%9B%E5%A4%87%E6%8A%97%E8%A1%A1%E4%B8%AD%E5%9B%BD/a-17915291" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">亚洲各国加强军备抗衡中国</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>越南军费增加了近一倍，日本正在审批该国迄今最高的国防预算，菲律宾忙着打造一支更强大的海军。多个亚洲国家都在加强军备，应对越来越强大的中国。 (13.09.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E6%97%A5%E5%86%B2%E7%AA%81%E6%A0%B9%E6%9C%AC%E6%97%A0%E8%A7%A3/a-17906078" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“中日冲突根本无解”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>澳大利亚前总理向德语媒体表示，亚洲当前虽然冲突四起，但与一战前的欧洲不能同日而语。亚洲局势复杂，需要用21世纪的手段来面对一系列源于19世纪的安全问题。 (06.09.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E6%88%98%E6%96%97%E6%9C%BA%E4%BA%8C%E5%AD%A3%E5%BA%A6%E7%8C%9B%E6%8B%A6%E4%B8%AD%E4%BF%84%E5%86%9B%E6%9C%BA/a-17781069" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本战斗机二季度猛拦中、俄军机</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>伴随着日本与邻国在领土问题上关系吃紧，日本航空自卫队在今年第二季度拦截中、俄飞机进入其领空的次数空前。 (12.07.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%97%A5%E4%B8%AD%E5%8F%88%E7%9B%B8%E4%BA%92%E6%8A%97%E8%AE%AE%E5%AF%B9%E6%96%B9%E5%86%9B%E6%9C%BA%E5%8D%B1%E9%99%A9%E6%8E%A5%E8%BF%91/a-17702123" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日中又相互抗议对方军机“危险接近”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>东中国海空域昨天又发生两国军机“危险接近”事件，东京和北京再度相互指控。 (12.06.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>中国空军表示，中国划设东海防空识别区两年来，空军按照《中华人民共和国东海防空识别区航空器识别规则公告》，一直保持常态化空中警巡。对进入防空识别区的外国军机及时识别、判明类别，并进行了全程监视。对异常和不明空情，根据不同空中威胁采取相应措施。而包括美国、日本在内的太平洋军事力量则不承认中国定义的东海防空识别区。</p>
-<p>
-在日本《读卖新闻》看来，此次演习并不是中国所称"常态化的"空中巡逻。该报在报道中表示，中国派遣如此大规模的飞行编队靠近日本领空"并不平常"，日本防卫省正在分析中国此次行动的目的。</p>
-<p>
-每年，日本会上百次出动战机防卫该国领空，一方面针对俄罗斯，一方面针对中国。2014年6月11日就曾发生过日本F15型战机与中国图-154侦察机接近的状况。日本称，中国战机"异常接近"日本自卫队侦察机，对日本战机造成威胁。而中国方面则表示图-154侦察机在"中国近海有关空域正常飞行时"，遭到"日本2架F-15飞机抵近跟踪，最近距离约30米，严重影响中方飞行安全。"一天后，日本政府约见中国驻日大使，抗议两架中国苏-27战机日前在东海上空两国防空识别区重叠空域飞至距日机仅30米的地方。日本官方长官菅义伟称，"这是一种令人非常遗憾的、不能容忍的行为"。而中国国防部则表示，被日本军机追踪的是中国的图154侦察机，中方也在网上公布了记录日本军机接近的视频录像。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
