@@ -90,7 +90,7 @@
 沈凌对德国之声表示，人民币国际化“有利有弊”，但是长期来看必然是利大于弊。“国际化的人民币，可以成为各国央行的储备货币、国际贸易的支付货币。中国的很多对外贸易，就可以直接用人民币计价，而无须再去用美元、欧元等第三方货币，让欧美不出力却得好处。”</p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HEq0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中美将共推气候谈判进程</a>
 </h2>
@@ -123,7 +123,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HEmP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察："三湾改编"升级版</a>
 </h2>
@@ -448,7 +448,7 @@ rechts
 据活跃人士的消息，"伊斯兰国"恐怖组织从一年半前成立神权国家以来，已在叙利亚因所谓"违规"处死了约3600人。按照叙利亚人权观察中心的记录，"伊斯兰国"过去4周里处死了53人，其中35人是平民。在11月中旬圣战者被库尔德民兵组织"自由斗士"赶走的伊拉克北部战略要地辛贾尔市（Sindschar），周末发现一个乱葬坑。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HEaH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京强调：“活佛转世，决定权在中央”</a>
 </h2>
@@ -580,7 +580,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HETp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉堡公投未过半 "奥运梦"破碎</a>
 </h2>
@@ -616,7 +616,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HEMv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧土峰会：阻止难民潮与提供现金、免签待遇</a>
 </h2>
