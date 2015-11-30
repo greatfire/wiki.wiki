@@ -17,6 +17,81 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HEcs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币“入篮”与中国货币国际化</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 如果会议决定将人民币纳入特别提款权一揽子货币，人民币便会成为像美元、日元、欧元、英镑一样的国际储备货币。根据国际货币基金组织的规定，一国货币要被纳入特别提款权中，必须符合可自由使用这一前提，且其发行国也必须是全球最重要的出口国之一。总裁拉加德(Christine Lagarde)此前曾表示，人民币已经满足了这些前提。而在11月初，美国财长雅各布·卢(Jacob Lew)也对中国副总理汪洋许诺说，只要中国货币符合国际货币基金组织的标准，美国支持人民币被纳入特别提款权一揽子货币。</p>
+<p>
+路透社在其报道中援引多名市场分析人士指出，这是人民币国际化进程中的重要一步。一旦人民币成为了自主的国际性货币，中国就不再需要为了金融安全而储备巨额外汇，这些资金就可以用来投资。此外，国际化的人民币还有助于进一步开放中国市场，吸引全球的人民币资产前来储蓄。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%B3%E4%BA%8E%E4%BA%BA%E6%B0%91%E5%B8%81%E5%85%A5%E7%AF%AE-%E4%BD%A0%E4%B8%8D%E5%BE%97%E4%B8%8D%E7%9F%A5%E7%9A%84%E5%85%AD%E4%BB%B6%E4%BA%8B/a-18884068" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">关于人民币“入篮” 你不得不知的六件事</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>国际货币基金组织执行董事会将讨论人民币加入特别提款权的相关事宜。如果不出意外，人民币将正式成为第五种世界储备货币。对全球经济格局来说，会产生怎样的影响呢？ (30.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BA%BA%E6%B0%91%E5%B8%81%E8%87%AA%E7%94%B1%E5%85%91%E6%8D%A2%E5%B0%86%E5%86%99%E5%85%A5%E5%8D%81%E4%B8%89%E4%BA%94/a-18824179" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">人民币自由兑换将写入“十三五”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>根据中国媒体公布的有关十三五规划的最新文件，中国计划到2020年实现人民币的自由兑换。 (03.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E7%A7%B0%E4%BA%BA%E6%B0%91%E5%B8%81%E5%8D%87%E5%80%BC%E6%98%AF%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%88%90%E5%8A%9F%E8%BD%AC%E5%9E%8B%E7%9A%84%E5%85%B3%E9%94%AE/a-18792545" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国称人民币升值是中国经济成功转型的关键 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国近日再次呼吁中国，让人民币继续升值，称这对于这个世界第二大经济体具有关键作用，有利于中国经济的成功转型。 (20.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BA%BA%E6%B0%91%E5%B8%81%E5%9B%BD%E9%99%85%E5%8C%96%E6%8C%87%E6%97%A5%E5%8F%AF%E5%BE%85/a-18774444" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">人民币国际化指日可待</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国是世界第二大经济体和世界出口冠军。多年来，北京政府一直致力于让人民币跻身世界最重要货币之列。国际货币基金组织在利马举行秋季年会之际，中国将进一步明确这一发展方向。
+(10.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<strong>国际化是“因”，SDR入篮是“果”</strong></p>
+<p>
+华东师范大学金融问题专家黄泽民教授则认为，上述观点“半对半错”。他说，一方面，拥有了自己的国际化货币后，中国确实就不再需要常年储备高额的外汇了，“但是纳入IMF特别提款权一揽子货币这件事其实不如想像中的那么重要；固然这对公众的心理有着正面的影响，但是决定‘入篮’的是人民币的国际地位，而决定人民币地位的，则是中国经济的总体国际地位。”</p>
+<p>
+而华东理工大学的宏观经济学者沈凌博士并不完全同意黄泽民教授的观点。他指出，人民币“入篮”，确实是象征意义大于实际意义，但是这一象征意义不容小觑。“一方面，SDR在全球央行储备中的占比不到3%，另一方面，它能够向市场发送一个非常重要的信号。一旦人民币真正确立了国际流通、储备货币的地位，各国央行的外汇储备中，都会将一定比例的储备转化为人民币。当然这是一个长期的趋势，不是两三个月内就会立刻发生的。”</p>
+<p>
+黄泽民教授则强调，不少媒体在“喧嚣”中弄反了因果关系：“不是‘入篮’推动国际化，而是人民币国际化推动‘入篮’。”他认为，人民币目前已经很大程度上实现了自由兑换，“对于一般的企业和个人而言，换汇几乎已经没有阻碍。当然，现在针对一些资本项，依然存在管制，但这只是局限在金融领域。” </p>
+<div class="picBox	medium
+
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,6364575_4,00.jpg" alt="Flash-Galerie Jahresrückblick Wirtschaft 2010" title="相比人民币，跨国企业现在依然更愿意持有美元。但长期来看这一情况会发生转变。"><p>相比人民币，跨国企业现在依然更愿意持有美元。但长期来看这一情况会发生转变。</p>
+</div> <p>
+<strong>有利有弊 利大于弊</strong></p>
+<p>
+而这恰恰是沈凌认为人民币国际化进程尚有所缺失的地方。“尽管中国的出口贸易量已经非常高，但是资本账户的开放度却非常低。资本项管制一方面能为我们应对国际金融危机竖立‘防火墙’，但是其代价却是人民币国际化进程受阻。”</p>
+<p>
+沈凌还指出，虽然国际货币基金组织就SDR一揽子货币设定的“可自由使用”之前提人民币尚未完全满足，但“正如当初加入世贸组织一样，这可以倒逼我们改革。”</p>
+<p>
+沈凌对德国之声表示，人民币国际化“有利有弊”，但是长期来看必然是利大于弊。“国际化的人民币，可以成为各国央行的储备货币、国际贸易的支付货币。中国的很多对外贸易，就可以直接用人民币计价，而无须再去用美元、欧元等第三方货币，让欧美不出力却得好处。”</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HEq0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中美将共推气候谈判进程</a>
 </h2>
 <p>
@@ -136,7 +211,7 @@ rechts
 目前，韩国是中国仅次于美国、香港、日本的第四大贸易伙伴。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HEcH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两个换一个    两岸互换被俘间谍</a>
 </h2>
@@ -1072,34 +1147,6 @@ rechts
 <p>夕阳下的吉布提港口</p>
 </div> <p>
 "按照传统，中国的军队主要任务是边防以及国内事务。目前，拥有220万现役兵员的人民解放军是全球最大规模的军队，其中，陆军占了主要地位。在中国的新军事战略中，海军的地位越发重要。而且，海军不仅仅将增强近海防御的实力。通过在吉布提建设补给基地，中国将极大地扩大其军事影响力。"</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HE2T?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马其顿加入修铁栏挡难民行列</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周六（11月28日），马其顿士兵使用重型器械将三米高的铁柱固定在地上。一名政府发言人称：“我们要强调的是：这一边境将保持开放。”他介绍，该国和希腊边境上的这一铁栅栏旨在引导难民前往控制点。难民们将在控制点接受注册和照料。<br>
-本周四，数百名绝望的难民试图扯倒马其顿和希腊边境的铁丝网。部分向边境警察投掷石头，还有人高喊：“我们要去德国！”</p>
-<p>
-<strong>“难民无法受到相应的照料”</strong></p>
-<p>
-马其顿位于所谓的“巴尔干路线”上。迄今为止，已有数十万难民从土耳其经由希腊抵达西、北欧，几乎没有难民留在马其顿。然而，如果北部的欧洲国家对接收更多难民表现出愈加抵制的态度，并且自己开始修筑边境铁网，那么情况将会出现变化。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18881881/18881609" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18881609_401,00.png" alt="Karte Mazedonien Griechanland Nachbarländer Englisch"></a>
-
-</div> <p>
-马其顿总统格奥尔基·伊万诺夫（Gjorge Ivanov）直言道，马其顿没有准备好长期照料大批难民。正如塞尔维亚和克罗地亚，约一周以来，马其顿也只为来自叙利亚、阿富汗和伊拉克的难民放行。其他国家的难民则被视作经济难民。因此越来越多的难民搁浅于位于马其顿边境的希腊小镇Idomeni。据悉，目前约有两千多名难民滞留在那里。</p>
-<p>
-<strong>匈牙利、斯洛文尼亚和奥地利……</strong></p>
-<p>
-九月中旬，匈牙利就与塞尔维亚接壤的边境地区建起了围栏，之后又封锁了其和克罗地亚的边境。作为回应，斯洛文尼亚也开始在和克罗地亚的边境上修筑栅栏。鉴于难民的大量涌入，奥地利则加强了其与斯洛文尼亚的边境管控。措施之一就是一两个月内在奥地利的施泰尔马克（Steiermark）建成一个近四公里长、2.2米高的过境区。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
