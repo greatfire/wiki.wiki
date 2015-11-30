@@ -57,13 +57,13 @@
 </h2>
 <p>伊朗对有关为国外能源公司提供合同的方式进行修改，目的是吸引多达300亿美元的新投资。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151129_beijing_smog" target="bbc-mirror">北京启动今年第一个空气重污染橙色预警</a>
 </h2>
 <p>据当地媒体报道说，星期日，浓重的雾霾盘踞北京，空气能见度较低，周末外出的市民戴着各式口罩。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_pope" target="bbc-mirror">教皇非洲之行最后一站希望传达和平信息</a>
 </h2>
