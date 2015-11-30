@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151130_cant_sciworld_audio" target="bbc-mirror">节目重温：科技天地（粤语）</a>
+</h2>
+<p>节目重温：科技天地（粤语）</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151130_qingdao_accident_case" target="bbc-mirror">青岛输油管爆炸事故一审14人获刑</a>
 </h2>
 <p>中国青岛市黄岛区法院对青岛“11·22”中石化东黄输油管道泄漏爆炸事故相关的四起刑事案件一审宣判，14人被判3年至5年不等的刑期。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151129_fallon" target="bbc-mirror">英国防大臣：在英可能发生巴黎式袭击事件</a>
 </h2>
 <p>英国国防大臣法伦表示，伦敦、曼彻斯特或者格拉斯哥可能“很容易”发生类似巴黎袭击式的攻击。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_turkey_rissia_pilot" target="bbc-mirror">土耳其将向俄国移交被击落战机机员尸体</a>
-</h2>
-<p>被土耳其击落的俄罗斯苏-24战机上一名死亡机员的尸体目前正在土耳其手中，将移交给俄罗斯方面。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
