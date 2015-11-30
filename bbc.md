@@ -21,7 +21,7 @@
 </h2>
 <p>美国总统奥巴马说，正在巴黎举办的联合国气候峰会有望成为全球合力限制气温升高的“转折点”。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_paris_climate_report" target="bbc-mirror">“欢迎您专程到巴黎来保护地球”</a>
 </h2>
