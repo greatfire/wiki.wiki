@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151130_jiangsu_mayor_resign" target="bbc-mirror">江苏省长李学勇辞职 苏州书记接任代理省长</a>
+</h2>
+<p>李学勇在辞职请求中说，由于年龄原因，根据《地方组织法》的有关规定，现请求辞去江苏省省长职务。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_obama_visit_paris_attack_scene" target="bbc-mirror">奥巴马到访巴黎第一站 赴巴塔克兰音乐厅献花</a>
 </h2>
 <p>美国总统奥巴马到巴黎参加联合国气候变化大会，先前往11月中旬发生连环袭击事件，伤亡最惨重的巴塔克兰音乐厅。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_paris_climate_activism" target="bbc-mirror">气候大会：巴黎环保大游行“改头换面”</a>
 </h2>
 <p>原计划在巴黎气候大会期间于多个城市进行的环保游行活动，由于安保原因缩小规模，但活动人士仍计划在马路上筑起“人链”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151128_russia_turkey_sanction" target="bbc-mirror">俄罗斯宣布对土耳其制裁方案</a>
-</h2>
-<p>俄罗斯宣布对土耳其实施经济制裁方案，以报复本周二土耳其在叙利亚边界击落了一架俄罗斯战机。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
