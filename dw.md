@@ -155,7 +155,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HEcu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎开气候峰会 北京迎严重雾霾</a>
 </h2>
@@ -207,7 +207,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HEb7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国“叙利亚使命”：危险而棘手</a>
 </h2>
