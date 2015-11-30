@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151130_fooc_paris_attacks" target="bbc-mirror">记者来鸿：欧洲一大关—自产圣战怎么办</a>
+</h2>
+<p>巴黎血案后，“出口”枪手的比利时遭到痛打。欧洲更清醒了：敌人就潜伏在身边。那么，如何铲除本土滋生恐怖、极端的温床？</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151130_press_review" target="bbc-mirror">英媒：巴黎气候大会中国吸取过去失败教训</a>
+</h2>
+<p>《金融时报》报道说，中国国内的高污染以及经济放缓让北京意识到应该与国际社会对话，找到应对气候变化的方案。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151130_vid_china_smog" target="bbc-mirror">视频：北京严重雾霾 当局发橙色预警</a>
 </h2>
 <p>中国首都北京继续受到严重雾霾污染，官方空气质量指数处于严重水平。BBC北京记者站拍下了市面情况。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/11/151129_princess_charlotte_photos" target="bbc-mirror">剑桥公爵夫妇再秀夏洛特公主新萌照</a>
 </h2>
 <p>夏洛特公主半岁了！英国剑桥公爵夫妇发布两张小公主萌照。肯辛顿宫声明说，公爵夫妇希望大家和他们一样喜欢新照片。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_iran_oilcontracts" target="bbc-mirror">伊朗发布新版油气合同 外国投资者更受益</a>
-</h2>
-<p>伊朗对有关为国外能源公司提供合同的方式进行修改，目的是吸引多达300亿美元的新投资。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151129_beijing_smog" target="bbc-mirror">北京启动今年第一个空气重污染橙色预警</a>
-</h2>
-<p>据当地媒体报道说，星期日，浓重的雾霾盘踞北京，空气能见度较低，周末外出的市民戴着各式口罩。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
