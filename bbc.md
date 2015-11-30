@@ -87,13 +87,13 @@
 </h2>
 <p>节目重温：科技天地（粤语）</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151130_100_women_urban_daughters_zichuan" target="bbc-mirror">巾帼百名系列：计划生育政策赋权城市独生女现象观察</a>
 </h2>
 <p>BBC中文网记者子川深入了解城市独生女如何成为计划生育政策受益者。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151130_qingdao_accident_case" target="bbc-mirror">青岛输油管爆炸事故一审14人获刑</a>
 </h2>
