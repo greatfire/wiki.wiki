@@ -27,7 +27,7 @@
 </h2>
 <p>台湾国防部周一证实，在中国被关押九年的“台谍”朱恭训、徐章国已返台，关押在台的“共谍”李志豪也获释。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151130_imf_meeting_rmb_sdr" target="bbc-mirror">IMF会议将决定人民币能否成为储备货币</a>
 </h2>
