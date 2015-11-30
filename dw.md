@@ -38,7 +38,7 @@
 峰会开始前，土耳其总理达武特奥卢表示，"今天是土耳其入盟进程的新的开始。"他对路透社说，"我们今天将同欧盟国家领导人一道制定出我们的任务，共同面对全球性经济危机以及地区性挑战，其中包括难民问题。""为这个新开端，我对欧盟领导人表示谢意。"</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HEIy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：红色行动方案</a>
 </h2>
@@ -1061,7 +1061,7 @@ rechts
 在这个问题上，恩斯特龙和切斯的看法是，虽然中国军队的改革有可能面对反对的声音，但习近平的反腐运动也很有可能成为他促成改革的有力杠杆。</p>
 </p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HDdC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：南方街头的彻底反对</a>
 </h2>
