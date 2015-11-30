@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151130_beijing_air_pollution_worst" target="bbc-mirror">北京及周边雾霾严重 当局拉响橙色预警</a>
+</h2>
+<p>北京空气气重污染，自今年3月《北京市空气重污染应急预案》修订后，首次启动橙色级别的预警。学校停止了一切户外活动。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151130_fooc_paris_attacks" target="bbc-mirror">记者来鸿：欧洲一大关—自产圣战怎么办</a>
 </h2>
 <p>巴黎血案后，“出口”枪手的比利时遭到痛打。欧洲更清醒了：敌人就潜伏在身边。那么，如何铲除本土滋生恐怖、极端的温床？</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>中国首都北京继续受到严重雾霾污染，官方空气质量指数处于严重水平。BBC北京记者站拍下了市面情况。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/11/151130_cr_chinese_foreign_policy" target="bbc-mirror">点评中国：中国对外政策的内部视野</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>美国总统奥巴马到巴黎参加联合国气候变化大会，先前往11月中旬发生连环袭击事件，伤亡最惨重的巴塔克兰音乐厅。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151129_kingdom_tower_saudi" target="bbc-mirror">沙特落实资金 打造世界第一塔</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_cop21_world_rallies" target="bbc-mirror">世界城市大游行向气候峰会施压</a>
 </h2>
 <p>巴黎气候变化峰会前夕，欧洲、美国、澳洲、拉美等国家许多城市的人走上街头，集会示威，要求采取更多环保行动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151129_china_pollution" target="bbc-mirror">中国北方多个城市受灰霾重度污染</a>
-</h2>
-<p>中国环保部通报，受污染排放和不利气象条件影响，京津冀及周边地区空气被严重污染，持续几天。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

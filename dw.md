@@ -54,7 +54,7 @@
 
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HEgu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">首尔通过中韩自贸协定 超9成产品渐免关税</a>
 </h2>
@@ -243,7 +243,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HEcu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎开气候峰会 北京迎严重雾霾</a>
 </h2>
@@ -295,7 +295,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HEb7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国“叙利亚使命”：危险而棘手</a>
 </h2>
