@@ -48,7 +48,7 @@
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HEmP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察："三湾改编"升级版</a>
 </h2>
@@ -373,7 +373,7 @@ rechts
 据活跃人士的消息，"伊斯兰国"恐怖组织从一年半前成立神权国家以来，已在叙利亚因所谓"违规"处死了约3600人。按照叙利亚人权观察中心的记录，"伊斯兰国"过去4周里处死了53人，其中35人是平民。在11月中旬圣战者被库尔德民兵组织"自由斗士"赶走的伊拉克北部战略要地辛贾尔市（Sindschar），周末发现一个乱葬坑。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HEaH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京强调：“活佛转世，决定权在中央”</a>
 </h2>
@@ -505,7 +505,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HETp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉堡公投未过半 "奥运梦"破碎</a>
 </h2>
@@ -541,7 +541,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HEMv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧土峰会：阻止难民潮与提供现金、免签待遇</a>
 </h2>
