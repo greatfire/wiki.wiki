@@ -51,7 +51,7 @@
 </h2>
 <p>中国首都北京继续受到严重雾霾污染，官方空气质量指数处于严重水平。BBC北京记者站拍下了市面情况。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/11/151130_cr_chinese_foreign_policy" target="bbc-mirror">点评中国：中国对外政策的内部视野</a>
 </h2>
