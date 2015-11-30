@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151130_taiwan_china_spy_deal" target="bbc-mirror">台湾国防部证实两岸被关押间谍获释</a>
+</h2>
+<p>台湾国防部周一证实，在中国被关押九年的“台谍”朱恭训、徐章国已返台，关押在台的“共谍”李志豪也获释。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151130_imf_meeting_rmb_sdr" target="bbc-mirror">IMF会议将决定人民币能否成为储备货币</a>
 </h2>
 <p>汤森路透数据显示，11月以来，人民币累计贬值1.2%，是自8月贬值2.6%以后的最大跌幅 。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151130_jiangsu_mayor_resign" target="bbc-mirror">江苏省长李学勇辞职 苏州书记接任代理省长</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_facebook_parental_leave" target="bbc-mirror">Facebook带薪陪产假扩展至海外员工</a>
 </h2>
 <p>在首席执行官扎克伯格宣布休两个月陪产假后，Facebook进一步宣布将四个月陪产假的福利扩展到全球员工，领养婴儿的同性伴侣也包括在内。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151129_kameroon_suicide_explosions" target="bbc-mirror">喀麦隆发生两起自杀式爆炸 多人死伤</a>
-</h2>
-<p>周六发生在喀麦隆北部小镇达班加（Dabanga）的两起自杀式炸弹袭击已至少导致5人死亡和12人受伤。还没有任何组织对这起袭击负责</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
