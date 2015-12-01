@@ -21,7 +21,7 @@
 </h2>
 <p>中国北京持续遭遇今年以来最严重空气污染，周二测得超出安全标准35倍的PM2.5浓度。数千座工厂停工，超过30航班受影响，各级学校停止户外活动。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151201_china_imf_rmb_sdr" target="bbc-mirror">分析：人民币入篮占第三大权重说明了什么</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>中美高级别官员将遵照两国于九月份签署的一项双边反黑客协议，准备在华盛顿举行网络安全对话的第一轮会晤。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_world_russia_turkey_oil" target="bbc-mirror">俄国指土耳其“为IS石油交易击落俄战机”</a>
 </h2>
