@@ -27,7 +27,7 @@
 </h2>
 <p>苏富比拍卖行宣布，拟拍卖一封由毛泽东写给英国工党首相艾德礼的打印信件，信纸上清晰可见当时毛泽东和朱德的亲笔签名。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_china_zimbabwe" target="bbc-mirror">习近平访问津巴布韦 巩固中国外交基石</a>
 </h2>
