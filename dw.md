@@ -59,7 +59,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFGU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国内阁准许联邦国防军出兵打击IS</a>
 </h2>
@@ -152,7 +152,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFE9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">气候谈判博弈开始  达成协议并非无望</a>
 </h2>
