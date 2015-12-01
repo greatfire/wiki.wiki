@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151201_fooc_india_railway" target="bbc-mirror">记者来鸿：“被退休”的浪漫小火车</a>
+</h2>
+<p>站台上的美食，车厢中的人情，也都要成历史了。印度这段窄轨铁路沿途风光无限、仍然是当地人的“生命线”，为什么说关就关？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151201_beijing_air_pollution" target="bbc-mirror">北京持续重度雾霾　网民：“北京没了”</a>
 </h2>
 <p>中国北京持续遭遇今年以来最严重空气污染，周二测得超出安全标准35倍的PM2.5浓度。数千座工厂停工，超过30航班受影响，各级学校停止户外活动。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151130_fooc_paris_attacks" target="bbc-mirror">记者来鸿：欧洲一大关—自产圣战怎么办</a>
 </h2>
 <p>巴黎血案后，“出口”枪手的比利时遭到痛打。欧洲更清醒了：敌人就潜伏在身边。那么，如何铲除本土滋生恐怖、极端的温床？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151130_press_review" target="bbc-mirror">英媒：巴黎气候大会中国吸取过去失败教训</a>
-</h2>
-<p>《金融时报》报道说，中国国内的高污染以及经济放缓让北京意识到应该与国际社会对话，找到应对气候变化的方案。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
