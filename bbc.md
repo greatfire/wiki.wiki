@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_japanese_whaling_antarctic_hunt" target="bbc-mirror">日本捕鲸船队出发前往南极海域</a>
+</h2>
+<p>日本媒体说，尽管受到国际社会的反对，但日本捕鲸船队仍然出发前往南极海域，展开引发争议的一年一度的“科研捕鲸”活动。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151201_taiwan_china_meeting_softpower" target="bbc-mirror">海协会长陈德铭访台七天六夜考察台湾“软实力”　</a>
+</h2>
+<p>中国海峡关系协会会长陈德铭周一率团访问台湾，将参观八个县市，为期七天六夜。周二行程聚焦于老人安养和文化创意产业。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151201_china_official_pmi_nov" target="bbc-mirror">中国11月官方制造业PMI再创新低</a>
 </h2>
 <p>11月份中国制造业官方PMI为49.6%，比上月回落0.2个百分点。创2012年8月以来新低，且连续四个月保持在临界点50以下。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151130_qingdao_accident_case" target="bbc-mirror">青岛输油管爆炸事故一审14人获刑</a>
 </h2>
 <p>中国青岛市黄岛区法院对青岛“11·22”中石化东黄输油管道泄漏爆炸事故相关的四起刑事案件一审宣判，14人被判3年至5年不等的刑期。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_cop21_climate_summit" target="bbc-mirror">巴黎气候会议开幕 150名世界领袖出席</a>
-</h2>
-<p>联合国气候变化大会即将在巴黎召开，法国总统奥朗德和联合国秘书长潘基文抵达会场，迎接出席会议的150名世界领袖。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_cop21_climate_summit" target="bbc-mirror">巴黎气候大会开幕 逾百名世界领袖出席</a>
-</h2>
-<p>联合国气候变化大会在巴黎开幕，大会主席、法国外长法比尤斯表示，成功在望，但是他警告说，目前还有许多工作要做。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
