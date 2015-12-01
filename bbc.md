@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_china_zimbabwe" target="bbc-mirror">习近平访问津巴布韦 巩固中国外交基石</a>
+</h2>
+<p>中国国家主席习近平抵达津巴布韦展开国事访问,是近年来到访的最重量级外国元首。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_germany_syria_military" target="bbc-mirror">德国内阁决定军事参与打击“伊斯兰国”</a>
 </h2>
 <p>德国联邦内阁决定军事参与打击叙利亚的“伊斯兰国”极端组织，将向该地区派出一架旋风侦察机，一艘护卫舰和1200人的部队。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>习总的中国梦，要把中国治理得成为世界的先进大国，应该先把书禁 ，言禁深化改革了。才能有真正的先进中国。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151201_fooc_india_railway" target="bbc-mirror">记者来鸿：“被退休”的浪漫小火车</a>
 </h2>
@@ -63,13 +69,13 @@
 </h2>
 <p>正在法国巴黎出席气候峰会的日本首相安倍晋三巴黎时间周一（11月30日）下午主动向会场上的中国国家主席习近平打招呼，于是实现了约4分钟的“站立交谈”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_paris_japan_china_abe_xi" target="bbc-mirror">巴黎“习安会”达成推进改善关系共识</a>
 </h2>
 <p>正在法国巴黎出席气候峰会的日本首相安倍晋三巴黎时间周一（11月30日）下午主动向会场上的中国国家主席习近平打招呼，于是实现了约4分钟的“站立交谈”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_south_china_sea_court_manila_claims" target="bbc-mirror">南海仲裁案：菲律宾寻求反驳中国对南海岛礁诉求</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>11月份中国制造业官方PMI为49.6%，比上月回落0.2个百分点。创2012年8月以来新低，且连续四个月保持在临界点50以下。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_syria_conflict_turkey_russia_us" target="bbc-mirror">叙利亚危机：美俄首脑就政治解决方案举行磋商</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_paris_climate_report" target="bbc-mirror">“欢迎您专程到巴黎来保护地球”</a>
 </h2>
 <p>世界各地的十多万名人士聚集到巴黎参加气候峰会，使得巴黎近郊的的人气温度猛增。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/11/151130_adele_breaks_us_record" target="bbc-mirror">英国歌手阿黛尔专辑《25》打破美国纪录</a>
-</h2>
-<p>英国歌手阿黛尔（Adele）回归秀专辑《25》在美国销售的第一周就售出338万张，已经打破纪录。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
