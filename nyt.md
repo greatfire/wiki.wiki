@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151201/cc01smog/" target="nyt-mirror">雾霾日：今天你那里霾了吗？</a>
+</h2>
+<p>中国北方地区再次雾霾笼罩。连续两天，北京出现年内最严重的空气污染，可吸入颗粒物指标达到健康水平的20倍。你所在的地方情况如何？欢迎随手拍空气，与我们分享！                China Network/Reuters                周一，一名骑车人穿过浓重雾霾笼罩的中国街道。同日，世界气候大会在巴黎开幕。                中国北方地区再次雾霾笼罩。连续两天，北京出现年内最严重的空气污染，可吸入颗粒物指标爆表，达到健康水平的20倍。你所在的城市今天雾霾了吗？欢迎将你身边的雾霾景象拍下来发给我们，我们将选登部分照片。图片可发送邮件至cn.letters@n...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151130/c30heng/" target="nyt-mirror">中国走向非洲（漫画）</a>
 </h2>
 <p>中国国家主席习近平12月初将访问津巴布韦和南非，会见两国领导人并签署相关领域的合作协议。中国向外输出贷款和工程或又添加新动作。                Heng                                中国国家主席习近平12月处将访问津巴布韦和南非。相关文章:纽约时报中文网 国际纵览...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151129/t29martian/" target="nyt-mirror">《火星救援》，为孤独绘制的悲哀肖像</a>
 </h2>
 <p>《火星救援》如同一部太空西部片，马特·达蒙在片中饰演了一个太空版的鲁滨逊·克罗索，学着在绝望孤岛上生存。它是一段既向外太空探索，同时又深入内心的双重旅程。                20th Century Fox Film                马特·达蒙在《火星救援》中饰演一个身处困境的宇航员，该片由雷利·斯科特执导。                                    Giles Keyte/20th Century Fox                    《火星救援》由雷利·斯科特执导，根据安迪·威尔的小说改编，马特·达蒙在其中饰演一个被团队意外丢在...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151130/c30indo-islam/" target="nyt-mirror">意识形态战争：印尼穆斯林对ISIS教义宣战</a>
-</h2>
-<p>一场伊斯兰教内部的意识形态战争正在打响。战斗的一方是伊斯兰国代表的极端主义，另一方则是印度尼西亚的穆斯林群体。他们努力用宽容和普世价值去诠释伊斯兰教。                Nyimas Laula/Reuters                斋月期间，穆斯林在雅加达的一座清真寺祷告。该国拥有世界上最多的穆斯林人口。                                    LibForAll Foundation and the International Institute of Quranic Studies                    印尼伊联的精神领袖...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
