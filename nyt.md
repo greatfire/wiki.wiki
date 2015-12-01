@@ -56,7 +56,7 @@
 </h2>
 <p>奥巴马承认美国在制造气候问题上负有责任，承诺将履行职责应对问题，并敦促各国加入这一行列。开幕前奥巴马与习近平举行会谈，称将推进气候大会达成目标。                Stephen Crowley/The New York Times                周一，联合国气候大会开幕前，奥巴马和习近平在巴黎附近的勒布尔热举行双边会谈。                                    Stephen Crowley/The New York Times                    周日晚上，奥巴马在奥朗德和巴黎市长安妮·希达尔戈的陪同下，为11月1...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151201/c01chinaclimate/" target="nyt-mirror">气候变化对中国构成多重威胁</a>
 </h2>
