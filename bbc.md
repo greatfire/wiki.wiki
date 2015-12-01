@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151201_uk_vote_syria" target="bbc-mirror">卡梅伦：议会将表决是否空袭叙利亚IS</a>
+</h2>
+<p>英国首相卡梅伦将要求内阁批准周三在议会就空袭叙利亚IS武装问题展开一天的特别辩论并投票表决。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151201_coc_books" target="bbc-mirror">大家谈中国：对图书的尊重</a>
+</h2>
+<p>习总的中国梦，要把中国治理得成为世界的先进大国，应该先把书禁 ，言禁深化改革了。才能有真正的先进中国。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151201_fooc_india_railway" target="bbc-mirror">记者来鸿：“被退休”的浪漫小火车</a>
 </h2>
 <p>站台上的美食，车厢中的人情，也都要成历史了。印度这段窄轨铁路沿途风光无限、仍然是当地人的“生命线”，为什么说关就关？</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/11/151130_top-gear_new_show_timing" target="bbc-mirror">《疯狂汽车秀》将于明年5月返回BBC</a>
 </h2>
 <p>英国广播公司的汽车电视节目Top Gear 《疯狂汽车秀》的新主持人克里斯·埃文斯透露，新版的Top Gear 将2016年5月开始播出。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151130_beijing_air_pollution_worst" target="bbc-mirror">北京及周边雾霾严重 当局拉响橙色预警</a>
-</h2>
-<p>北京空气气重污染，自今年3月《北京市空气重污染应急预案》修订后，首次启动橙色级别的预警。学校停止了一切户外活动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/11/151130_fooc_paris_attacks" target="bbc-mirror">记者来鸿：欧洲一大关—自产圣战怎么办</a>
-</h2>
-<p>巴黎血案后，“出口”枪手的比利时遭到痛打。欧洲更清醒了：敌人就潜伏在身边。那么，如何铲除本土滋生恐怖、极端的温床？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
