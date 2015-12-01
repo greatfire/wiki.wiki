@@ -57,7 +57,7 @@
 </h2>
 <p>BBC新闻调查节目《全景》掌握了英国最大的烟草公司之一的“英美烟草公司”实施贿赂的证据。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_world_obama_turning_point" target="bbc-mirror">奥巴马：巴黎峰会有望成为转折点</a>
 </h2>
