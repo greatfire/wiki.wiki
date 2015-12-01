@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20151201/c01salmon-reader/" target="nyt-mirror">美国批准全球首例可食用转基因三文鱼</a>
+</h2>
+<p>FDA批准一种生长快速的转基因三文鱼用于人类消费，这是全球首例获准供人类食用的转基因动物。一些消费者和环境组织强烈反对这一决定。（翻译：Molly Wu）                Paul Darrow for The New York Times                AquaBounth技术公司开发的基因工程三文鱼，（图后方）和一只传统养殖的三文鱼。两只年龄基本相当。                美国食品药品监督管理局（FDA）周四批准上市了一种转基因三文鱼，这是首例获准供上市和食用的转基因动物。自从上世纪90年代开始，一家名为AquaBounty Technologies...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151201/cc01climate-responses/" target="nyt-mirror">中国环境危机，这事你怎么看？</a>
 </h2>
 <p>巴黎气候大会本周举行。碳排放问题给你居住的城市或乡村、给你的生活带来了哪些影响？你认为自己的行为是否能影响气候变化的趋势？欢迎来信告诉我们。                Jason Lee/Reuters                6月，从中国湖南省的一座火力发电厂看出去的景象。中国每年因化石燃料燃烧和水泥生产排放100亿吨二氧化碳。                巴黎气候大会周一开幕。各国代表将就全球减排目标举行艰难磋商。作为经济总量和碳排放的大国，中国面临减排的巨大压力。与此同时，中国环境问题正在日益严重地影响国人生活。环境问题是一个国际议题，同时也是每个人每天需要面对的现实。你对气...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151130/c30redmercury1/" target="nyt-mirror">ISIS的“终极武器”幻想（一）：神秘的红水银</a>
 </h2>
 <p>红水银是世界末日爱好者的梦。传说若与高性能炸药一同引爆，其威力堪比核子弹，但学界称之为核能骗局。2014年，伊斯兰国委托走私者加入了追寻这一终极武器的行列。                Illustration by Boris Pelcer                                终极武器的追寻之旅始于2014年1月。当时，为伊斯兰国采买物品的走私贩阿布‧奥马尔(Abu Omar)在靠近土耳其边界的叙利亚城镇泰勒艾卜耶德(Tal Abyad)遇到一名圣战指挥官。几天前，伊斯兰国才刚在泰勒艾卜耶德升起黑旗，而这位原本是香烟摊贩的指挥官，成了新的安全负责人，他名叫蒂姆萨(...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151130/c30tibet/" target="nyt-mirror">挽救藏语，中国藏民的艰辛反抗</a>
-</h2>
-<p>中央政府大幅缩减和限制藏语教学，推行汉语授课，关停僧侣学校，引发藏民关于民族文化传统存亡的焦虑，也加深了怨恨，甚至有藏民不惜通过自焚以示抗争。                Gilles Sabrie for The New York Times                中国玉树，在创古寺的藏语写作课上学习的小僧侣。北京限制教授少数民族使用的语言。                                    Gilles Sabrie for The New York Times                    刻着藏文的石头。寺院被下令不得教俗人藏语。         ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
