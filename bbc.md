@@ -63,7 +63,7 @@
 </h2>
 <p>中国国家主席习近平抵达津巴布韦展开国事访问,是近年来到访的最重量级外国元首。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151201_skorea_china_fta" target="bbc-mirror">韩国国会批准与中国的自由贸易协定</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>中国北京持续遭遇今年以来最严重空气污染，周二测得超出安全标准35倍的PM2.5浓度。数千座工厂停工，超过30航班受影响，各级学校停止户外活动。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151201_china_imf_rmb_sdr" target="bbc-mirror">分析：人民币入篮占第三大权重说明了什么</a>
 </h2>
 <p>国际货币基金组织（IMF）执行董事会11月30日决定将人民币纳入特别提款权（SDR）货币篮子，生效日期为2016年10月1日。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_paris_japan_china_abe_xi" target="bbc-mirror">巴黎“习安会”推进改善关系意向共有</a>
 </h2>
