@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151201/c01up-china/" target="nyt-mirror">国际化的人民币能成为下一个美元吗？</a>
+</h2>
+<p>被纳入SDR后，中国面临艰难抉择：是否需要让人民币的重要性达到美元的程度。要成为世界金融领导者，需要付出减少对汇率、资本流动的控制权的代价。这种交换是否值得？                Nicky Loh/Reuters                                在中国的财政部和央行，肯定有人举着香槟碰杯庆祝，也或许是与此相当的中式庆祝。国际货币基金（International Monetary Fund，简称IMF）组织周一做出那些官员梦寐以求的决定后，他们现在就是骄傲的“全球储备货币”守护人了。但他们很快便会发现，此举在中国的国际角色上带来的问题比它回答的问题还多，...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151201/c01prexy/" target="nyt-mirror">巴黎气候大会开幕， 多国领袖表态</a>
 </h2>
 <p>奥巴马承认美国在制造气候问题上负有责任，承诺将履行职责应对问题，并敦促各国加入这一行列。开幕前奥巴马与习近平举行会谈，称将推进气候大会达成目标。                Stephen Crowley/The New York Times                周一，联合国气候大会开幕前，奥巴马和习近平在巴黎附近的勒布尔热举行双边会谈。                                    Stephen Crowley/The New York Times                    周日晚上，奥巴马在奥朗德和巴黎市长安妮·希达尔戈的陪同下，为11月1...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151130/t30chinalu/" target="nyt-mirror">“重口味”艺术家陆扬谈身体、宗教与艺术</a>
 </h2>
 <p>爱上“哔哩哔哩”的艺术家陆扬创作了一系列大胆的多媒体作品，身体和宗教是其中的两大主题。最著名的如《子宫战士》，主人公驾驶“骨盆战车”，把护翼卫生巾当作滑板。                Beijing Commune                陆扬《移动神佛》的视频截图。                                    Courtesy of Beijing Commune                    陆扬                                        Beijing Commune                    《...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151130/t30brief-hiv/" target="nyt-mirror">特鲁瓦达：被遗忘的预防HIV特效药</a>
-</h2>
-<p>美国卫生官员称，每日服用特鲁瓦达可几乎完全预防HIV，但有三分之一的初级保健医生和护士从未听说过该药。男同性恋者每日服用特鲁瓦达可实现逾90%的保护率。                Nicole Bengiveno/The New York Times                美国的联邦卫生官员表示，美国有三分之一的初级保健医生和护士从来没有听说过特鲁瓦达——一种可预防H.I.V.感染的药物。                美国的联邦卫生官员在本周表示，虽然每日服用一种药片几乎可以完全预防H.I.V.（人类免疫缺陷病毒）感染，但在美国，有三分之一的初级保健医生和护士从来没有听说过它。美...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

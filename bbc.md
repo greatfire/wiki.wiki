@@ -21,7 +21,7 @@
 </h2>
 <p>北京持续遭遇今年以来最严重的空气污染，星期二（12月1日）北京测出的PM2.5浓度超出安全标准几十倍。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151201_uk_vote_syria" target="bbc-mirror">卡梅伦：议会将表决是否空袭叙利亚IS</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>站台上的美食，车厢中的人情，也都要成历史了。印度这段窄轨铁路沿途风光无限、仍然是当地人的“生命线”，为什么说关就关？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151201_beijing_air_pollution" target="bbc-mirror">北京持续重度雾霾　网民：“北京没了”</a>
 </h2>
