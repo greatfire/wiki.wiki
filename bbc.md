@@ -75,7 +75,7 @@
 </h2>
 <p>仲裁法庭结束了菲律宾申诉内容的相关申辩程序，并表示将在2016年内做出裁决。法庭称对相关事项具有管辖权，这意味着仲裁法庭已正式受理此案。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_japanese_whaling_antarctic_hunt" target="bbc-mirror">日本捕鲸船队出发前往南极海域</a>
 </h2>
