@@ -17,6 +17,157 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HFTu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“德国制造”的空气净化器到底多靠谱？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）随着北京这几天遭遇罕见雾霾污染，如何在家中滤化PM2.5"自救"再度成为大众关注的话题。其中，尤其有众多消费者信赖"德国制造"的质量标准，将德国产品作为购买首选。</p>
+<p>
+翻看一些中国著名的网购网站，会发现许多商家都用"德国制造"、"德国技术"来推销自己的空气净化器。但仔细一看，只能看到很少一些在德国市场上也能够见到的空气净化装置。其中包括号称德国制造的"文塔"（Venta）空气清洗器。中国商家的广告里将其称为"均衡空气专家"，是"欧洲第一净化器品牌……连续10年蝉联欧洲净化器销售第一的桂冠。"部分商家在产品介绍的网站上贴出了"德国权威报告"，指出"文塔"系列产品开机一个小时后，"小于２．５微米的颗粒物自然衰减百分比高达７０％左右"。</p>
+<p>
+<b>"文塔"无法过滤ＰＭ２．５</b></p>
+
+<div class="picBox	
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18887426/18886213" rel="nofollow" style="cursor: pointer;">
+<img width="220" height="293" border="0" src="http://dw.com/image/0,,18886213_404,00.jpg" alt="China Smog in Peking" title="空气过滤器已经成为中国民众家中的标准家电"></a>
+<p>空气过滤器已经成为中国民众家中的标准家电</p>
+</div>
+<p>然而，德国之声咨询德国"文塔"公司德国总部后发现，中国商家的上述表态有明显误导倾向，近乎欺骗。德国"文塔"公司技术服务部门的负责人本多夫（Anke Penndorf）表示，"文塔"公司的所有空气净化产品都无法过滤空气中的PM2.5颗粒，该公司产品能够过滤微粒的最小直径为１０微米，是ＰＭ２．５的4倍。本多夫解释说，因为德国的空气质量和亚洲国家，特别是中国有很大不同，德国厂商没有必要为欧洲市场生产能够过滤ＰＭ２．５的空气净化设备。"文塔"等德国厂商生产的过滤设备主要针对欧洲大量的花粉或粉尘过敏者。但从技术理论上来说，生产能过滤ＰＭ２．５颗粒的产品不是一件难事，而且也能够让普通家用消费者能够承担得起。但本多夫坦言自己也不知道哪些德国厂商目前正在生产这样的产品。</p>
+<p>
+要想寻找有关德国厂商，就不得不依靠独立质量检测机构或消费者协会的帮助。产品测试基金会（Stiftung Warentest）是德国权威的商品和服务评测机构。该基金会从90年代开始，就没有推出任何有关空气净化装置的监测对比报告。基金会的发言人告诉德国之声，原因是近几十年德国和欧洲的空气质量没有过滤净化的必要。德国的"消费者协会"（Verbraucherzentrale）也表示没有专人关注空气过滤产品。</p>
+<p>
+<b>"谜一般"的Ｒｏｔｏ</b></p>
+<p>
+所以，在德国要想找到能够过滤PM2.5 的家用空气净化设备，还真不是一件容易的事情。在包括"淘宝"在内的中国网购网站上，除了文塔以外，还有包括"Comedes"和"Roto"在内的"德国品牌"空气净化器。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E9%9B%BE%E9%9C%BE%E8%BF%9E%E7%88%86%E8%A1%A8-%E7%99%BE%E5%A7%93%E6%97%A0%E5%A5%88%E9%BD%90%E7%9B%BC%E9%A3%8E%E6%9D%A5/a-18886038" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京雾霾连爆表 百姓无奈齐盼风来</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>北京自上周以来罕见严重雾霾天，在周二（12月1日）也不见好转。 (01.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E8%AE%A9%E5%A4%A7%E5%AE%B6%E5%85%B1%E4%BA%AB%E6%9B%B4%E5%A5%BD%E7%9A%84%E7%A9%BA%E6%B0%94/a-18885732" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泽林视点：让大家共享更好的空气</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>如果中国投资清洁能源，受益的不仅是中国人民，全世界都会得到好处。德国之声专栏作者泽林认为，北京也会由此成为同气候变化作斗争的巨大推动力。 (30.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E5%BC%80%E6%B0%94%E5%80%99%E5%B3%B0%E4%BC%9A-%E5%8C%97%E4%BA%AC%E8%BF%8E%E4%B8%A5%E9%87%8D%E9%9B%BE%E9%9C%BE/a-18884140" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">巴黎开气候峰会 北京迎严重雾霾 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>重度雾霾再次降临北京。中国首都拉响空气重污染二级"橙色"预警。高速公路暂时关闭，部分工厂、建筑工地停止作业，当局警告市民避免外出，而这一切正值巴黎气候大会召开之际。 (30.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E9%81%AD%E9%81%87%E5%85%A5%E5%86%AC%E4%BB%A5%E6%9D%A5%E6%9C%80%E4%B8%A5%E9%87%8D%E9%9B%BE%E9%9C%BE/a-18881353" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京遭遇入冬以来最严重雾霾</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德新社报道称，北京周六迎来了这个冬天最严重的一次雾霾。据美国政府掌握的测量结果，北京周六的空气污染程度将近为世界卫生组织所设最高上限的20倍。 (28.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>其中Roto公司的产品号称是"德国工学艺术完美体现"，产品设计风格与美国苹果公司的产品接近。据称，公司诞生于杜塞尔多夫，创始人是Leo Dieck先生，于2008年在中国建立研发、生产基地。该公司自称"产品的PM2.5净化效率在十分钟后能够超过99%"。德国之声试图找出该公司在德国的地址，并与其技术部门取得联系。但调查结果发现，德国本土目前没有名为"Roto"的空气净化器生产商。通过德国人常使用的亚马逊、E-Bay等大型网购网站也无法搜索到Roto公司的任何产品。</p>
+<p>
+<b>并非高科技</b></p>
+<p>
+与"Roto"公司不同，在互联网上确实能够找到"Comedes"公司的网页。浏览其产品介绍，发现该公司旗下一款型号为"LR130"的产品据称能过滤室内空气中99.95%的直径小于0.3微米的细微颗粒，也就是PM0.3。公司负责人谭胡伯尔（Philipp <b>Thannhuber</b>）向德国之声透露：能够过滤ＰＭ２．５的空气净化器不是什么高科技产品。不过，由于全球生产相关过滤装置的厂家只有６到７家，所以空气净化器厂商在核心部件上的选择非常有限。按照现在过滤装置的生产技术，许多厂商都可以生产出能够过滤空气中ＰＭ２．５的民用产品。</p>
+<p>
+但这并不意味着这样的设备能够"过滤房间中的99%的PM2.5 污染微粒"，只能说明设备能够把经过过滤装置的空气中99%以上的PM2.5过滤掉。技术出身的谭胡伯尔解释说，一个３５平米房间的空气何时才能够被过滤成符合世界卫生组织的标准，也就是ＰＭ２．５颗粒物在２４小时内的平均浓度为每立方米２５微克，取决于这个房间的取暖、通风等情况。另外，有多少人在房间内，以及房间内空气原本的污染程度都将严重影响空气过滤装置的净化效果。</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HFTW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：北京“错误地理解现实”</a>
+</h2>
+<p>
+<p>
+<i>德国之声：原德国之声自由撰稿人高瑜被允许监外执行，该诉讼程序符合法治国家原则吗？</i></p>
+<p>
+施特拉瑟：就我们所知，不符合。我们反复通过德国驻京大使馆，尝试对诉讼过程进行观测。我们听说了，高瑜曾经翻供。而过去几周的上诉程序都没有得到公布。根据我们的标准--这不仅是联邦德国的标准，也是世界各国的标准，这不是符合法治国家原则的法律程序。</p>
+<p>
+<i>德国之声：德国政府和其他一些西方政府曾多次为释放高瑜作出努力。德国之声也对此案进行了详细的报导。您认为，各国政府和自由媒体对本案的世界性关注是否对高瑜有所帮助？</i></p>
+<p>
+
+</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-18887402/18564901" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18564901_404,00.jpg" alt="DW-Video Gao Yu" title="媒体人高瑜二审改判五年监外执行"></a>
+<p>媒体人高瑜二审改判五年监外执行</p>
+</div> 
+<p>
+施特拉瑟：从结果来看，是的。现在很难具体说，究竟哪些情况让监外执行得以实现。我们曾反复指出，单单是出于人道主义原因，让高瑜获得足够的医治就很重要。她在10月份曾经发生心肌梗塞。我认为,媒体、公众以及外交领域的坚持，最终都起到了帮助作用。</p>
+<p>
+<i>德国之声：作为德国政府人权政策和人道主义援助专员，您向您在中国的对话伙伴指出了中国具体侵犯人权的行为，这是否属于您北京对话伙伴所批评的"干涉中国内政"？</i></p>
+<p>
+施特拉瑟：不，在我看来，这是错误地理解现实。</p>
+<p>
+当我们谈到个案时，我们总是依据国际上对于符合法治国家原则的程序和遵循准则的约定、共识。因此，当谈到某个问题时，例如谈到言论、媒体自由问题时，不是干涉他国内政。</p>
+<p>
+出于国际责任，我们必须这样做，而中国在很大程度上也承担这些国际责任。</p>
+<p>
+<i>德国之声：鉴于中国政府的回绝态度，德中人权对话是否还有意义？</i></p>
+<p>
+施特拉瑟：这个对话正因此而有意义。我们可以在很多方面表明态度。我们在中国进行了公开的表态。我们已经是第二次在人权对话后紧接着召开记者会，向德方和中方记者公开了所有这些问题。</p>
+<p>
+如果真的结束对话，那么我想不出其他的交流形式可以让中方明白，我们非常严肃地要求保证人权、公民权和政治权。</p>
+<p>
+<i>德国之声：如果默克尔总理与李克强总理直接就这些问题进行对话，不是更快捷吗？</i></p>
+<p>
+施特拉瑟：我想，她（默克尔）是这样做的。我没有参加那些会谈，但就我所知，这（总理直接对话）时常发生。因此，继续外交对话是有意义的。</p>
+<p>
+<i>德国之声：如今，德国和中国在以经贸、创新为首的很多领域都是战略合作伙伴。亲密伙伴之间也可以公开批评吗？</i></p>
+<p>
+施特拉瑟：这是良好伙伴关系的一个基础。如果关系好到互相之间完全没有问题，那就需要在另一个不同的层面上进行对话。但是中方了解这一点，并对我们明确地表示，（双方）在一些领域--特别是针对人权的普世价值方面，存在严重分歧。因此，好伙伴之间也应该发声，这是好伙伴之间对话的一部分。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-18887402/18590404" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18590404_404,00.jpg" alt="zum Thema - Unterdrückung der Rechtsanwälte in China" title="2015年夏天300余名致力于人权和民权的律师和律所人员被捕"></a>
+<p>2015年夏天300余名致力于人权和民权的律师和律所人员被捕</p>
+</div> <p>
+<i>德国之声：您批评中国人权状况"倒退"，为什么（这样说）？</i></p>
+<p>
+施特拉瑟：今年有一些以"安保"为名的措施，例如，2015年夏天300余名致力于人权和民权的律师和律所人员被逮捕，其中30人至今还被关押。</p>
+<p>
+当询问究竟发生了什么、这些人有何过错时，只有类似于这是"犯罪团伙"的简短答复。当询问是凭何作出的这种判断时，没有答复。</p>
+<p>
+对于我们而言--我认为也对于所有观察中国情形的人而言，这是新一层的（侵犯人权）。我们也向中方伙伴表明了这一点，这对我们很重要。</p>
+<p>
+<i>德国之声：您这次也去了西藏。您是否认为，虽然其精神领袖达赖喇嘛的图像被禁，但藏人可以自由发展其宗教、语言？</i></p>
+<p>
+施特拉瑟：我们在那里了解到的当然只是当地现实的冰山一角。几十年来，德国一直有针对西藏问题的讨论，让我们对西藏有一种不同的看法。讨论中谈到达赖喇嘛的支持者没有宗教活动自由，因为达赖喇嘛在中国被看作是想要促进藏独的人；其支持者总是因为其政治属向而面临权利受侵的危险；这也时常出现逮捕和一些对这些人非常不利的状况。</p>
+<p>
+<i>德国之声：这不是明显违背宗教自由吗？</i></p>
+<p>
+施特拉瑟：在我们看来，这是对当地情况现实的判断。当然，要考虑到，我们只有通过坚定的对话才能实现这一点：中国政府将达赖喇嘛看作是想要分裂国家的人。我们则必须反复指出，当达赖喇嘛来德国时，他在这里是被看作是宗教领袖，而据我们所知，他并没有想要让西藏脱离中国独立。</p>
+<p>
+<b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HFK8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：中国黑客攻击香港泛民</a>
 </h2>
 <p>
@@ -1054,198 +1205,6 @@ rechts
 截至今年10月，韩国出口额同比下降近16%，这是6年以来最大幅的下滑。而这个亚洲第四大经济体急于刺激出口的增长。</p>
 <p>
 目前，韩国是中国仅次于美国、香港、日本的第四大贸易伙伴。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HEcH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两个换一个    两岸互换被俘间谍</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）习近平与马英九举行历史性会晤数周之前，大陆与台湾进行了换俘行动。台湾国防部本周一（11月30日）表示，大陆释放了两名已关押9年的台湾军情局官员。</p>
-<p>
-台湾释放了被判无期徒刑的大陆"双面间谍"李志豪。根据《星岛日报》报道，因为中国已经释放了台湾的两名情报员，所以有可能还会有一名中国间谍获得释放。该媒体指出，中国最想要求对方释放的是罗贤哲，台方并未同意释放，罗目前仍在狱中羁押。曾主导过台湾军方尖端通信系统的台湾陆军少将
-<a href="http://dw.com/zh/%E5%85%B1%E8%B0%8D%E7%BD%97%E8%B4%A4%E5%93%B2%E7%8B%B1%E4%B8%AD%E5%96%8A%E5%86%A4/a-17371514">罗贤哲</a>
-被指控为北京收集情报至少6年之久。</p>
-<p>
-根据《联合早报》本周一（11月30日）消息，台湾国防部发言人罗绍和表示，台湾军情局的两名上校，朱恭训与徐章国在2006年被中国政府以间谍罪名判处无期徒刑。关押9年多后，已于10月13日获释并搭机返台。</p>
-<p>
-该媒体指出，这两人是台湾被中国逮捕阶级最高的两名情报员。</p>
-<p>
-被台湾判无期徒刑的李志豪也获得释放。香港《南华早报》报道称，李志豪有两岸"军情史上最有名的双面谍"之称。入狱前，他曾潜伏台湾军情局十多年。</p>
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="18834378">
-<div class="mediaItem" data-media-id="18834378">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2015/bchi151107_002_chinataiwan_01v_sd"><input type="hidden" name="file_duration" value="108"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="历史性的握手"><input type="hidden" name="media_id" value="18834378"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="/image/0,,18833667_302,00.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">	01:48
-</span>
-</div>
-
-</div>
-
-<div class="teaserContentWrap share" style="display:none;">
-<div class="buttons">
-<span class="button right closeShare"></span>
-</div>
-<div class="shareInfo">
-<h4>分享</h4>
-<h2>历史性的握手</h2>
-<p>
-<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/1681/18834378">发送</a>
-<span dir="ltr">
-<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1H1gI%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B', '18834378', '18', 'facebook')">Facebook</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=http%3A%2F%2Fdw.com%2Fp%2F1H1gI%3Ftw+%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B', '18834378', '18', 'twitter')">推特</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B%2Fav-18834378%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B', '18834378', '18', 'google')">Google+</a>
-</span>
-
-<span dir="ltr" class="share_whatsapp" style="display: none;">
-<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B%2Fav-18834378%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B', '18834378', '18', 'whatsapp')">Whatsapp</a>
-</span>
-
-<script type="text/javascript">
-$(document).ready(function(){
-if (typeof MobileEsp != undefined) {
-if (MobileEsp.DetectIphoneOrIpod() || MobileEsp.DetectAndroid()) {
-$('.share_whatsapp').show();
-}
-}
-});
-</script><span dir="ltr" class="share_tumblr">
-<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B%2Fav-18834378%3Fmaca%3Dzh-Tumblr-sharing&name=%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B', '18834378', '18', 'tumblr')">Tumblr</a>
-</span>
-
-
-
-<span dir="ltr" class="share_qzone">
-<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B%2Fav-18834378%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B', '18834378', '18', 'qzone')">Qzone</a>
-</span>
-
-
-
-<span dir="ltr" class="share_weibo">
-<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B%2Fav-18834378%3Fmaca%3Dzh-Weibo-sharing&title=%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B', '18834378', '18', 'weibo')">Weibo</a>
-</span>
-
-
-
-<span dir="ltr" class="share_renren">
-<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B%2Fav-18834378%3Fmaca%3Dzh-Renren-sharing&title=%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B', '18834378', '18', 'renren')">Renren</a>
-</span>
-
-
-
-<span dir="ltr" class="share_douban">
-<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B%2Fav-18834378%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B', '18834378', '18', 'douban')">Douban</a>
-</span>
-
-
-
-<span dir="ltr" class="share_kaixin">
-<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B%2Fav-18834378%3Fmaca%3Dzh-Kaixin-sharing&title=%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B', '18834378', '18', 'kaixin')">Kaixin</a>
-</span>
-
-
-
-<span dir="ltr" class="share_digg">
-<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B%2Fav-18834378%3Fmaca%3Dzh-Digg-sharing&title=%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B', '18834378', '18', 'digg')">Digg</a>
-</span>
-
-
-
-<span dir="ltr" class="share_newsvine">
-<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B%2Fav-18834378%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8E%86%E5%8F%B2%E6%80%A7%E7%9A%84%E6%8F%A1%E6%89%8B', '18834378', '18', 'newsvine')">Newsvine</a>
-</span>
-
-
-</p>
-<p><strong>固定链接</strong> http://dw.com/p/1H1gI</p>
-</div>
-</div>
-<div class="teaserContentWrap information">
-<h2>历史性的握手</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div>
-<p>《苹果日报》相关报道称，这是两岸首度交换被俘情报员。台湾总统发言人陈以信周一表示，这是基于"习马会"两岸互表善意所致，马英九希望两岸善意互动能够持续下去，未来并能获取更多具体成果。香港《now新闻台》则指出，台湾军方否认本次行动是"互换俘虏"，台湾国防部表示，李志豪是在服刑多年多次申请假释后获得批准。</p>
-<p>
-11月7日，
-<a href="http://dw.com/zh/%E5%85%A8%E7%90%83%E5%AA%92%E4%BD%93%E5%85%B3%E6%B3%A8%E9%A9%AC%E4%B9%A0%E4%BC%9A/a-18834650">"习马会"在新加坡举行</a>
-。这是1949年以来，两岸领导人首次举行会晤。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HEcu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎开气候峰会 北京迎严重雾霾</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国环保部周日（11月29日）表示，呛人的空气污染是由"不利"的气象因素引发。北方开始冬季供暖，再加上风速太低，导致污染物持续聚积无法散去。</p>
-<p>
-这是今年中国当局首次发布空气污染橙色预警，仅次于最高级红色预警。预计此次重度雾霾将持续三天。</p>
-<p>
-有害气体对天气造成的污染是中国当局面临的最大环境挑战之一，在周一巴黎召开的气候大会对气候保护协议进行重要会谈的背景下，中国究竟有多大的能力整顿燃煤发电带来的污染等问题成为关键议题。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18884140/18882850" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18882850_401,00.jpg" alt="Smog in Peking" title="雾霾“存照”"></a>
-<p>雾霾“存照”</p>
-</div> <p>
-恶劣的空气污染使北京2250万人口呼吸困难。</p>
-<p>
-生活在北京的一名26岁建筑师张衡（音译）说，"你可以看到，这样的天气，整个北京都被雾霾笼罩……每次起床，你的喉咙就会觉得特别不舒服。"</p>
-<p>
-周一（11月30日）北京部分地区空气污染指数飙升至500峰值的最高上限。根据中国当局的规定，空气污染指数超过300或以上时，建议居民留在家中，避免外出。</p>
-<p>
-北京市环保局周日要求，要求工厂、部分建筑作业停产，限制排污。</p>
-<p>
-环保局还表示，京津冀及周边地区有23个城市空气质量达到重度及以上污染。周三受冷空气影响，雾霾将有所好转。</p>
-<p>
-国家媒体新华社报道，周一山东发布大雾黄色预警，省内200多个高速公路收费站被关闭。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18884140/18883504" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18883504_401,00.jpg" alt="China Smog in Peking"></a>
-
-</div> <p>
-<b>"先治霾、再去开会"</b></p>
-<p>
-继去年北京及周边地区接连发生雾霾污染天气后，中国推出了"大气污染之战"。</p>
-<p>
-中国已誓言要削减煤炭消费、关闭污染严重的工业设施，但环保官员也承认，在2030年前，中国几乎不可能达到国家空气质量二级标准。</p>
-<p>
-减少煤炭的消耗，促进洁净能源的使用对中国实现气候保护承诺发挥着至关重要的作用，以实现温室气体排放在2030年左右达到峰值的目标。</p>
-<p>
-新华社报道称，中国国家主席习近平同夫人彭丽媛周一抵达巴黎，参加参加在那里举行的气候大会。有网民批评说，"还是先把北京的雾霾治理好，再去巴黎开会！" 还有人说，"事实证明，雾霾不是天灾是人祸。"在社交媒体#巴黎2015气候大会#讨论的主题下，网民疾呼"立法改善，救北京。"</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>

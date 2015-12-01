@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151201_vid_china_climate_impact" target="bbc-mirror">视频：中国改变对气候变化的立场</a>
+</h2>
+<p>气候灾难促使中国改变对气候变化的立场。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151201_china_manchester_city" target="bbc-mirror">中国财团买进曼城足球俱乐部13%股权</a>
 </h2>
 <p>华人文化产业基金联手中信资本以4亿美元收购曼城俱乐部母公司城市足球集团13%的股份。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>德国联邦内阁决定军事参与打击叙利亚的“伊斯兰国”极端组织，将向该地区派出一架旋风侦察机，一艘护卫舰和1200人的部队。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151201_video_100w_hongkong_mum_life" target="bbc-mirror">视频：角色与挑战——香港妈妈繁忙的一天</a>
 </h2>
@@ -75,13 +81,13 @@
 </h2>
 <p>英国首相卡梅伦将要求内阁批准周三在议会就空袭叙利亚IS武装问题展开一天的特别辩论并投票表决。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151201_press_sdr_paris_pm2d5" target="bbc-mirror">英媒：人民币纳入SDR·北京德里雾霾</a>
 </h2>
 <p>英国各大报章报道主要围绕人民币获得IMF特别提款权资格，以及有关巴黎气候大会和中国未来是否能成功走出低碳发展之路等话题。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151201_coc_books" target="bbc-mirror">大家谈中国：对图书的尊重</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_japanese_whaling_antarctic_hunt" target="bbc-mirror">日本捕鲸船队出发前往南极海域</a>
 </h2>
 <p>日本媒体说，尽管受到国际社会的反对，但日本捕鲸船队仍然出发前往南极海域，展开引发争议的一年一度的“科研捕鲸”活动。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151201_taiwan_china_meeting_softpower" target="bbc-mirror">海协会长陈德铭访台七天六夜考察台湾“软实力”　</a>
-</h2>
-<p>中国海峡关系协会会长陈德铭周一率团访问台湾，将参观八个县市，为期七天六夜。周二行程聚焦于老人安养和文化创意产业。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
