@@ -33,13 +33,13 @@
 </h2>
 <p>正在法国巴黎出席气候峰会的日本首相安倍晋三巴黎时间周一（11月30日）下午主动向会场上的中国国家主席习近平打招呼，于是实现了约4分钟的“站立交谈”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_paris_japan_china_abe_xi" target="bbc-mirror">巴黎“习安会”达成推进改善关系共识</a>
 </h2>
 <p>正在法国巴黎出席气候峰会的日本首相安倍晋三巴黎时间周一（11月30日）下午主动向会场上的中国国家主席习近平打招呼，于是实现了约4分钟的“站立交谈”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_south_china_sea_court_manila_claims" target="bbc-mirror">南海仲裁案：菲律宾寻求反驳中国对南海岛礁诉求</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>11月份中国制造业官方PMI为49.6%，比上月回落0.2个百分点。创2012年8月以来新低，且连续四个月保持在临界点50以下。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_syria_conflict_turkey_russia_us" target="bbc-mirror">叙利亚危机：美俄首脑就政治解决方案举行磋商</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>俄罗斯指责土耳其日前在与叙利亚边境接壤地区击落其战机的实际动机，是为了保护土耳其和“伊斯兰国”之间的石油生意。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151130_uk_bat_bribery" target="bbc-mirror">BBC调查：英美烟草公司存在秘密贿赂</a>
 </h2>
