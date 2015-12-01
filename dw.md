@@ -69,7 +69,7 @@
 在12月1日的会议上，加拿大外长迪翁（Stephane Dion）表示"支持土耳其"。德国和丹麦均向驻扎在地中海东部的北约舰队派遣了军舰。</p>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFZO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平抵津巴布韦访问</a>
 </h2>
@@ -645,7 +645,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFE9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">气候谈判博弈开始  达成协议并非无望</a>
 </h2>
@@ -977,7 +977,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HF3I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体:    利益合成"货币蓝"</a>
 </h2>

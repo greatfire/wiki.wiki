@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_iraq_us_special_force" target="bbc-mirror">美国防长：美将在伊拉克部署特种部队</a>
+</h2>
+<p>美国国防部长卡特说，美国将在伊拉克部署特种部队增加对伊斯兰国武装的压力。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151201_russia_china_vladmir_village" target="bbc-mirror">走进俄国：探访“莫斯科-喀山”高铁争议村庄</a>
 </h2>
 <p>BBC中文网记者子川前往俄罗斯弗拉基米尔市附近的一座村庄，了解当地人对很可能给他们生活带来巨变的“莫斯科—喀山”高铁的看法。</p>
@@ -45,13 +51,13 @@
 </h2>
 <p>气候灾难促使中国改变对气候变化的立场。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151201_china_manchester_city" target="bbc-mirror">中国财团买进曼城足球俱乐部13%股权</a>
 </h2>
 <p>华人文化产业基金联手中信资本以4亿美元收购曼城俱乐部母公司城市足球集团13%的股份。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151201_uk_immigration" target="bbc-mirror">分析：如何解读英国第三季度移民数据</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中国北京持续遭遇今年以来最严重空气污染，周二测得超出安全标准35倍的PM2.5浓度。数千座工厂停工，超过30航班受影响，各级学校停止户外活动。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151201_china_imf_rmb_sdr" target="bbc-mirror">分析：人民币入篮占第三大权重说明了什么</a>
-</h2>
-<p>国际货币基金组织（IMF）执行董事会11月30日决定将人民币纳入特别提款权（SDR）货币篮子，生效日期为2016年10月1日。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
