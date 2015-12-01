@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151201_uk_immigration" target="bbc-mirror">分析：如何解读英国第三季度移民数据</a>
+</h2>
+<p>英国移民局日前发布了2015年第三季度英国签证官方数据，数据包括全球范围内的全部英国签证类型。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_mao_letter_auction" target="bbc-mirror">伦敦将拍卖毛泽东致艾德礼英文信函</a>
 </h2>
 <p>苏富比拍卖行宣布，拟拍卖一封由毛泽东写给英国工党首相艾德礼的打印信件，信纸上清晰可见当时毛泽东和朱德的亲笔签名。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_syria_conflict_turkey_russia_us" target="bbc-mirror">叙利亚危机：美俄首脑就政治解决方案举行磋商</a>
 </h2>
 <p>俄罗斯总统普京表示，他与美国总统奥巴马就如何推动以政治方案解决叙利亚危机达成谅解，但土耳其击落俄国战机的举动妨碍在打击极端组织方面的合作。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_world_china_us_cyber_talks" target="bbc-mirror">中美举行高级别对话  打击网络犯罪</a>
-</h2>
-<p>中美高级别官员将遵照两国于九月份签署的一项双边反黑客协议，准备在华盛顿举行网络安全对话的第一轮会晤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
