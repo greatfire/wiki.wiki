@@ -33,7 +33,7 @@
 </h2>
 <p>BBC新闻调查节目《全景》掌握了英国最大的烟草公司之一的“英美烟草公司”实施贿赂的证据。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_world_obama_turning_point" target="bbc-mirror">奥巴马：巴黎峰会有望成为转折点</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>英国广播公司的汽车电视节目Top Gear 《疯狂汽车秀》的新主持人克里斯·埃文斯透露，新版的Top Gear 将2016年5月开始播出。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151130_beijing_air_pollution_worst" target="bbc-mirror">北京及周边雾霾严重 当局拉响橙色预警</a>
 </h2>
