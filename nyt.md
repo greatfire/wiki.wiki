@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151201/c01iht-edchappatte/" target="nyt-mirror">巴黎气候大会，谈气候还是谈恐怖主义？</a>
+</h2>
+<p>巴黎袭击发生仅两周后，法国已经开始全力备战另一个安全挑战：近5万名访客和147位国家元首陆续抵达巴黎，参加巴黎气候大会。                Patrick Chappatte                                巴黎恐怖袭击事件发生两周后，法国正在备战举办气候变化领域的全球性大型会议——巴黎气候大会。相关文章:巴黎气候大会开幕， 多国领袖表态纽约时报中文网 国际纵览...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151201/cc01climate-responses/" target="nyt-mirror">气候大会来了，讲讲你对中国环境的看法</a>
 </h2>
 <p>巴黎气候大会本周举行。碳排放问题给你居住的城市或乡村、给你的生活带来了哪些影响？你认为自己的行为是否能影响气候变化的趋势？欢迎来信告诉我们。                Jason Lee/Reuters                6月，从中国湖南省的一座火力发电厂看出去的景象。中国每年因化石燃料燃烧和水泥生产排放100亿吨二氧化碳。                巴黎气候大会周一开幕。各国代表将就全球减排目标举行艰难磋商。作为经济总量和碳排放的大国，中国面临减排的巨大压力。与此同时，中国环境问题正在日益严重地影响国人生活。环境问题是一个国际议题，同时也是每个人每天需要面对的现实。你对气...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151130/c30indo-islam/" target="nyt-mirror">意识形态战争：印尼穆斯林对ISIS教义宣战</a>
 </h2>
 <p>一场伊斯兰教内部的意识形态战争正在打响。战斗的一方是伊斯兰国代表的极端主义，另一方则是印度尼西亚的穆斯林群体。他们努力用宽容和普世价值去诠释伊斯兰教。                Nyimas Laula/Reuters                斋月期间，穆斯林在雅加达的一座清真寺祷告。该国拥有世界上最多的穆斯林人口。                                    LibForAll Foundation and the International Institute of Quranic Studies                    印尼伊联的精神领袖...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151130/c30kristof/" target="nyt-mirror">警惕你身边的有毒化学品</a>
-</h2>
-<p>最近的两份独立报告警告我们留意日常用品所含的有毒物质。这些物质存在于洗发水、收音机小票、罐头包装等，会导致癌症和婴儿畸形。                Bertrand Guay/Agence France-Presse — Getty Images                2014年3月，活动者在巴黎抗议公司在普通家用产品中使用内分泌干扰素。                                    Damon Winter/The New York Times                    纪思道                    最近几周，有两家主要医疗机...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
