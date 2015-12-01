@@ -17,6 +17,84 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HFBV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国制造业PMI创三年来新低</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）根据中国国家统计局12月1日最新公布的数字，11月份制造业PMI为49.6%，比上月小幅回落0.2个百分点，也低于路透社之前49.8的预测值，实现持续四个月连跌。</p>
+<p>
+中国国家统计局指出，造成11月份ＰＭＩ继续下跌的主要原因一是受国内外市场需求不振和生产淡季等影响，"生产扩张动力有所减弱"；二是近期大宗商品价格持续震荡走低，主要原材料购进价格持续回落；三是面对经济下行的压力，企业采购活动有所减缓，补充库存意愿不足。</p>
+<p>
+采购经理指数是一种每月发布，通过对企业采购经理的月度调查而得出的经济指数，它能够综合性的反映经济发展状况。一般分为制造业ＰＭＩ和服务业ＰＭＩ。５０％是该指数的荣枯分水线。一般认为，当PMI大于50％时，说明经济在发展，当PMI小于50％时，说明经济在衰退。PMI是通过汇总出来的指数，反映了经济的变化趋势。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18886285/18238056" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18238056_401,00.jpg" alt="Hafen von Shanghai " title="与全球其它许多国家一样 互联网商务的蓬勃发展也给中国的物流业带来了勃勃生机"></a>
+<p>与全球其它许多国家一样 互联网商务的蓬勃发展也给中国的物流业带来了勃勃生机</p>
+</div> <p>
+在制造业继续萎缩的同时，１１月份中国非制造业商务活动指数则继续保持增长态势，达到53.6％，环比上月增加了0.5个百分点。其中服务业商务活动指数为52.8%，比十月上升0.5个百分点，增速有所加快。中国国家统计局分析称，受 "双十一"促销活动等因素的影响，邮政快递、仓储配送等物流行业运行加快，业务量较快增长。批发零售、电信互联网软件、银行、证券、保险以及居民服务等行业商务活动指数均明显高于临界点，表现出较强的扩张态势。</p>
+<p>
+<b>给政策层的建议</b></p>
+<p>
+中国官方最新的统计数字公布后，澳新银行(ANZ)的经济学家刘利刚(Li-Gang Liu)和路易斯·兰姆(Louis Lam)在一份研究报告中指出："随着增长势头变弱和通缩压力不断增加，我们预计中国当局会进一步放宽货币政策，继续实施扩张性的财政政策，防止中国经济发展２０１６年继续放缓。"</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E4%B8%9A%E8%BF%9E%E7%BB%AD%E4%B8%89%E6%9C%88%E6%94%B6%E7%BC%A9/a-18819834" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国制造业连续三月收缩</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据中国统计局公布的消息，中国10月份的制造业采购经理指数（PMI）为49.8%。与9月持平。这是制造业连续第三个月处于收缩状态，令外界担心中国经济放缓幅度超过官方公布的数字。 (01.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E9%99%B7%E5%9B%B0%E5%A2%83-%E4%BA%A7%E4%B8%9A%E5%8A%B3%E5%B7%A5%E5%BA%A6%E6%97%A5%E9%9A%BE/a-18779404" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国经济陷困境 产业劳工度日难</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国经济遭遇数十年未遇的艰难时刻。而与此同时，一份调查数据显示，制造业工人罢工抗争事件日益频繁上演。劳工成为中国经济下滑的最大受害者？ (17.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD8%E6%9C%88%E5%B7%A5%E4%B8%9A%E4%BC%81%E4%B8%9A%E5%88%A9%E6%B6%A6%E5%90%8C%E6%AF%94%E5%A4%A7%E8%B7%8C88/a-18745267" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国8月工业企业利润同比大跌8.8%</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家统计局周一（9月28日）宣布，今年8月份规模以上企业同比利润下降8.8%。官方表示，股市和汇率的波动对企业利润造成重大影响。 (28.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%B4%A2%E6%96%B0pmi%E5%88%9D%E5%80%BC%E9%99%8D%E8%87%B36%E5%B9%B4%E5%8D%8A%E6%9C%80%E4%BD%8E/a-18731160" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国财新PMI初值降至6年半最低</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据《财新》本周三（9月23日）公布的预估，中国9月份制造业采购经理指数初值报47，低于市场先前预测的47.5。这也是2009年3月以来的最低值。 (23.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>同时，11月财新中国通用制造业采购经理人指数（PMI）被定位在４８．６％，高于预期中的４８．３％。虽然与10月份的48.3％相比略有回升，为６个月以来的最高水平，但仍然连续第９个月低于50％。</p>
+<p>
+财新中国通用制造业采购经理人指数主要关注中小型企业，这些企业在经济增长长期放缓，融资成本高居不下的情况中所受压力更大。而中国官方版本的采购经理指数则更加关注大型国有企业。</p>
+<p>
+<b>７％左右不保？</b></p>
+<p>
+法新社报道称，外界广泛猜测，在关键经济领域表现不佳，尤其是房地产市场持续走弱的情况下，中国经济今年可能无法达到官方定义的"增长７％左右"的目标。德国商业银行驻新加坡经济分析师周颢（音）向法新社表示："由于房地产市场的疲软，中国制造业仍然处于低迷状态……虽然在中国一线城市的带领下，房价有所回转，但住房投资继续放缓，反映了房产存量明显过剩的局势。"</p>
+<p>
+虽然，中国政府已经推出了一系列促进经济增长的政策，包括一年来的６次降息。但经济增长仍然缺乏动力。部分分析人士向路透社表示，中国经济会于今年第四季度走出低谷，因为北京政府推出的一系列刺激性政策逐渐开始生效。但也有许多观察人士仍然担忧中国经济的未来走向。</p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HF77?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎气候大会进入具体谈判</a>
 </h2>
 <p>
@@ -994,133 +1072,6 @@ rechts
 </p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1CsTk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“伊斯兰国”来龙去脉</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)"伊斯兰国"(IS)，此前也曾称"伊拉克与黎凡特伊斯兰国"(ISIL)或"伊拉克与叙利亚伊斯兰国"(ISIS)。这一逊尼派伊斯兰极端组织主要由基地组织在伊拉克的残部组成。该组织试图用暴力手段建立一个政教合一的神权国家，涵盖叙利亚、伊拉克、黎巴嫩、约旦、以色列等大片地区，打破原先
-<a href="http://dw.com/zh/%E4%B8%80%E4%BB%BD%E5%8E%86%E5%8F%B2%E5%8D%8F%E8%AE%AE%E5%9F%8B%E4%B8%8B%E7%9A%84%E7%99%BE%E5%B9%B4%E9%9A%90%E6%82%A3/a-17733846">欧洲殖民者在中东地区划分的边界</a>
-。"伊斯兰国"2013年之后，以其残暴手段而逐渐为人所知。该组织一度占领了叙利亚及伊拉克的大片地区，而在多国部队开始军事介入后，该组织撤出了一些区域，但依然牢牢控制着叙利亚拉卡等一些重要城镇。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-17845692/18870201" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18870201_404,00.jpg" alt="Frankreich Flugzeugträger Charles de Gaulle Einsatz Syrien IS" title="法国海军战机正从“戴高乐号”航母上起飞，前去轰炸“伊斯兰国”阵地。"></a>
-<p>法国海军战机正从“戴高乐号”航母上起飞，前去轰炸“伊斯兰国”阵地。</p>
-</div> <p>
-<b>反对阿萨德</b> <b>也反对美国</b></p>
-<p>
-不少分析人士认为，"伊斯兰国"最初是在沙特、卡塔尔、科威特、阿联酋等国的
-<a href="http://dw.com/zh/%E8%B0%81%E5%9C%A8%E4%B8%BAisis%E6%8F%90%E4%BE%9B%E8%B4%A2%E6%94%BF%E6%8F%B4%E5%8A%A9/a-17721582">资助</a>
-下发展壮大的，这些中东国家原本想借此来推翻叙利亚的阿萨德政权。不过，这一说法目前还暂时无法证实。现在，"伊斯兰国"大约有1万名武装人员，其中包括来自北非以及波斯湾地区的逊尼派穆斯林，甚至还有一些皈依伊斯兰教的欧美人士。</p>
-<p>
-2003年，美军攻入伊拉克，推翻了逊尼派的萨达姆政权，并解散了其军队。逊尼派穆斯林被排除出政府机关等公共机构，日益边缘化，许多人还被投入了监狱。"伊斯兰国"的武装人员，在那时是针对美军的抵抗力量。不过，这些逊尼派极端穆斯林并不仅仅袭击美军，他们还对当地的什叶派穆斯林以及基督徒发动攻击。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A5%A5%E6%9C%97%E5%BE%B7%E5%85%A8%E5%8A%9B%E6%89%93%E9%80%A0%E5%8F%8D%E6%81%90%E8%81%94%E7%9B%9F/a-18868464" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥朗德全力打造反恐联盟</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>巴黎血腥恐袭事件发生以后，法国决心接管打击“伊斯兰国”斗争的领导角色。本周，奥朗德总统将会晤一系列国家元首，有意缔结国际反“伊斯兰国”联盟。 (23.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8E%86%E5%8F%B2%E5%9B%9E%E9%A1%BE%E9%92%88%E5%AF%B9%E6%96%87%E5%8C%96%E7%9A%84%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB/a-18854972" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">历史回顾：针对文化的恐怖袭击</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>巴黎恐怖袭击中，巴塔克兰剧院有89人死亡，很多人受伤。文化界人士和文化场所屡屡成为恐怖袭击的目标。德国之声回顾重大的事件。 (17.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%86%9B%E5%9C%A8%E4%BC%8A%E6%8B%89%E5%85%8B%E5%AF%B9%E4%BC%8A%E6%96%AF%E5%85%B0%E6%AD%A6%E8%A3%85%E5%B1%95%E5%BC%80%E7%A9%BA%E8%A2%AD/a-17840925" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美军在伊拉克对伊斯兰武装展开空袭</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BC%8A%E6%8B%89%E5%85%8B%E9%9B%85%E5%85%B9%E8%BF%AA%E4%BA%BA%E7%94%9F%E6%AD%BB%E6%94%B8%E5%85%B3/a-17838169" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伊拉克雅兹迪人生死攸关</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BC%8A%E6%8B%89%E5%85%8B%E5%B1%80%E5%8A%BF%E7%B4%A7%E5%BC%A0-%E5%A4%A7%E6%89%B9%E5%B9%B3%E6%B0%91%E9%80%83%E9%9A%BE/a-17744180" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伊拉克局势紧张 大批平民逃难</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BC%8A%E6%96%AF%E5%85%B0%E5%BB%BA%E5%9B%BD%E4%B9%8B%E4%BA%89/a-17751652" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伊斯兰建国之争</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%80%E4%BB%BD%E5%8E%86%E5%8F%B2%E5%8D%8F%E8%AE%AE%E5%9F%8B%E4%B8%8B%E7%9A%84%E7%99%BE%E5%B9%B4%E9%9A%90%E6%82%A3/a-17733846" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">一份历史协议埋下的百年隐患</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/isis%E5%8F%AB%E5%9A%A3%E4%BC%8A%E6%8B%89%E5%85%8B%E7%9A%84%E4%BB%8A%E5%A4%A9%E5%B0%B1%E6%98%AF%E7%BA%A6%E6%97%A6%E7%9A%84%E6%98%8E%E5%A4%A9/a-17732992" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">ISIS叫嚣伊拉克的今天就是约旦的明天</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B0%81%E5%9C%A8%E4%B8%BAisis%E6%8F%90%E4%BE%9B%E8%B4%A2%E6%94%BF%E6%8F%B4%E5%8A%A9/a-17721582" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">谁在为ISIS提供财政援助？ </h2>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>首任领袖来自约旦</b></p>
-<p>
-最初，"伊斯兰国"的武装人员以当年萨达姆政权的军人以及追随者为主。约旦人扎卡维(Abu Musab al-Sarkawi)执掌该组织时，其成员进一步极端化。扎卡维早先因较轻的犯罪被监禁在约旦的监狱中，期间他接触到了极端思想。1989年至1992年间，他在阿富汗武装反抗喀布尔政权。1994年，扎卡维再次被约旦当局逮捕，五年后约旦实行大赦，扎卡维重获自由。</p>
-<p>
-随后，扎卡维再次回到阿富汗。不过，2001年后，美军击溃了阿富汗的塔利班政权，扎卡维不得不逃离阿富汗，来到了伊拉克北部。后来，他成立了基地组织在伊拉克的分支团队(AQI)。</p>
-<p>
-<b>伊拉克内战枭雄</b></p>
-<p>
-2006年，基地组织伊拉克分支袭击了什叶派穆斯林的圣地萨马拉城，金顶清真寺被部分炸毁。这次袭击引起了什叶派与逊尼派之间的严重对立，一直到2008年才有所缓和。</p>
-<p>
-扎卡维的武装力量杀人如麻，最终连逊尼派穆斯林也看不下去。在伊拉克西部的安巴尔省，许多逊尼派武装都选择了与美军合作，一同打击扎卡维的基地组织伊拉克分支。2006年6月，扎卡维在一次美军空袭中丧生。</p>
-<p>
-此后，该武装力量还曾由马斯里(Abu Ayyub al-Masri)以及阿布·奥马尔·巴格达迪(Abu Omar al-Baghdadi)执掌，其名称，也从"基地组织伊拉克分支"(AQI)变更为"伊拉克伊斯兰国"(ISI)。2009年，美军以及伊拉克政府军在一次攻击中同时击毙了马斯里和巴格达迪。此后，伊拉克的暴力冲突明显减少，"伊拉克伊斯兰国"似乎已经被击溃。</p>
-<p>
-2011年底，美军从伊拉克撤离。也就是从这时起，"伊拉克伊斯兰国"开始在新领袖阿布·贝克尔·巴格达迪(Abu Bakr al-Baghdadi)的麾下重组。该组织也在这时更换了新名字："伊拉克与大叙利亚伊斯兰国"(ISIS)。这也彰显了该组织更大的野心。</p>
-<p>
-而叙利亚的内战也为该组织提供了可乘之机。期间，这一极端组织越过了边界，从伊拉克来到了叙利亚，加入了抗击阿萨德政权的战斗。与此同时，该组织与基地组织总部发生了严重分歧。基地组织领导人扎瓦希里(Ayman al-Zawahiri)拒绝与"伊拉克与大叙利亚伊斯兰国"在叙利亚展开军事合作。</p>
-<p>
-<b>成立"伊斯兰国"</b></p>
-<p>
-和基地组织闹翻并没有妨碍"伊拉克与大叙利亚伊斯兰国"取得军事胜利。他们不仅仅打击阿萨德政权，也同样打击其他相对温和的叙利亚反对派。在叙利亚东北部地区站稳脚跟后，该组织往伊拉克杀了个回马枪。2014年6月初，伊拉克第二大城市
-摩苏尔被占领 
-。而伊拉克政府军作战不利、节节败退，更是导致极端武装攻占了伊拉克西北部的大片领土。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-17845692/18880855" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18880855_404,00.jpg" alt="Irak IS Öl" title="控制产油区，为该恐怖组织带来了重要财源"></a>
-<p>控制产油区，为该恐怖组织带来了重要财源</p>
-</div> <p>
-2014年6月底，该组织宣布成立"伊斯兰国"(IS)，阿布·奥马尔·巴格达迪担任哈里发。在"伊斯兰国"掌控的区域内，强行推行伊斯兰教法；妇女必须佩带面纱，否则将受到死亡威胁。而基督徒以及
-<a href="http://dw.com/zh/%E4%BC%8A%E6%8B%89%E5%85%8B%E9%9B%85%E5%85%B9%E8%BF%AA%E4%BA%BA%E7%94%9F%E6%AD%BB%E6%94%B8%E5%85%B3/a-17838169">雅兹迪派穆斯林</a>
-则不得不
-<a href="http://dw.com/zh/%E4%BC%8A%E6%8B%89%E5%85%8B%E5%B1%80%E5%8A%BF%E7%B4%A7%E5%BC%A0-%E5%A4%A7%E6%89%B9%E5%B9%B3%E6%B0%91%E9%80%83%E9%9A%BE/a-17744180">逃离该地区</a>
-。</p>
-<p>
-"伊斯兰国"占领了伊拉克以及叙利亚的大片产油区，截获了大量资产。许多美军遗留的武器也被"伊斯兰国"收入囊中。而从前萨达姆军队里受过良好训练的逊尼派军官以及士兵，此时也纷纷加入了这一极端组织，想要借机报复打压他们的什叶派时任伊拉克总统马利基(Nuri al-Maliki)。</p>
-<p>
-宣布成立“伊斯兰国”后，该极端组织也吸引了许多欧洲的年轻人前往中东参与“圣战”。来自德国的“圣战者”就有上百人。美茵茨大学的阿拉伯问题研究专家迈耶尔(Günter Meyer)指出，目前大约有5万名武装人员效力于“伊斯兰国”，而后者也由于“生财有道”，向这些武装人员开出了丰厚报酬。</p>
-</p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
