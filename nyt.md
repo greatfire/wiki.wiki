@@ -32,7 +32,7 @@
 </h2>
 <p>巴黎袭击发生仅两周后，法国已经开始全力备战另一个安全挑战：近5万名访客和147位国家元首陆续抵达巴黎，参加巴黎气候大会。                Patrick Chappatte                                巴黎恐怖袭击事件发生两周后，法国正在备战举办气候变化领域的全球性大型会议——巴黎气候大会。相关文章:巴黎气候大会开幕， 多国领袖表态纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151201/cc01climate-responses/" target="nyt-mirror">气候大会来了，讲讲你对中国环境的看法</a>
 </h2>
@@ -56,7 +56,7 @@
 </h2>
 <p>奥巴马承认美国在制造气候问题上负有责任，承诺将履行职责应对问题，并敦促各国加入这一行列。开幕前奥巴马与习近平举行会谈，称将推进气候大会达成目标。                Stephen Crowley/The New York Times                周一，联合国气候大会开幕前，奥巴马和习近平在巴黎附近的勒布尔热举行双边会谈。                                    Stephen Crowley/The New York Times                    周日晚上，奥巴马在奥朗德和巴黎市长安妮·希达尔戈的陪同下，为11月1...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151130/c30heng/" target="nyt-mirror">中国走向非洲（漫画）</a>
 </h2>
