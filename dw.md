@@ -17,6 +17,101 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HFT9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本计划在争议岛礁附近部署军队</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AE%89%E5%80%8D%E5%91%BC%E5%90%81%E6%97%A5%E4%B8%AD%E5%85%B3%E7%B3%BB%E5%90%91%E5%89%8D%E7%9C%8B/a-18781359" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安倍呼吁日中关系“向前看”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>日本首相安倍晋三会见了来访的中国国务委员杨洁篪，呼吁两国关系不要“过度聚焦不幸的历史”。他们还就尽快建立两国海空交流机制以避免擦枪走火达成一致。 (14.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%A7%B0%E5%BC%80%E5%8F%91%E4%B8%9C%E6%B5%B7%E4%B8%AD%E9%97%B4%E7%BA%BF%E9%99%84%E8%BF%91%E6%B2%B9%E6%B0%94%E8%B5%84%E6%BA%90%E6%AD%A3%E5%BD%93%E5%90%88%E6%B3%95/a-18606619" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国称开发东海中间线附近油气资源“正当合法”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周早些时候，日本发布了防卫白皮书，指责中国在东海争议海域附近采取单边行动，开发油气资源。而中国外交部周五回应称，这些油气开发活动是在无争议的中国管辖海域进行的；并且强调，中国不承认日本提出的“东海中间线”。 (24.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%BC%80%E5%8F%91%E4%B8%9C%E6%B5%B7%E6%B0%94%E7%94%B0%E7%85%A7%E7%89%87%E5%85%AC%E5%B8%83-%E5%8C%97%E4%BA%AC%E7%A7%B0%E6%97%A5%E6%9C%AC%E5%88%B6%E9%80%A0%E5%AF%B9%E7%AB%8B/a-18602981" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国开发东海气田照片公布 北京称日本制造对立</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>日本方面公布了一些有关中国在东海海域开发天然气田的照片。中国外交部回应称，“日方的作法是有意制造对立，对管控东海局势、推动两国关系改善不具有任何建设性意义”。 (23.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E4%BC%97%E8%AE%AE%E9%99%A2%E6%89%B9%E5%87%86%E4%BA%89%E8%AE%AE%E5%AE%89%E5%85%A8%E6%B3%95%E6%A1%88/a-18587848" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本众议院批准争议安全法案</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>日本首相安倍晋三希望赋予该国“集体自卫权”。如今，众议院批准了相关的安全法案。但宪法专家和许多民众并未信服。 (16.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E6%8A%97%E8%AE%AE%E4%B8%AD%E5%9B%BD%E8%88%B9%E5%8F%AA%E8%BF%9B%E5%85%A5%E4%BA%89%E8%AE%AE%E5%B2%9B%E5%B1%BF%E6%B5%B7%E5%9F%9F/a-18389144" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本抗议中国船只进入争议岛屿海域</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>三艘中国海警船于周五（17日）被发现接近位于东海的争议岛屿。就此，日本于向中国提出抗议。 (17.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>(德国之声中文网) 据日本媒体报道，日本防卫副大臣若宫健嗣11月26日与冲绳县石垣市市长进行了会晤，并介绍了部署军队的方案。石垣岛距离日中争议岛屿仅有170公里左右。</p>
+<p>
+英文出版的《日本时报》称，日本政府的这一计划是为了应对中国舰艇越发频繁地进入东海争议岛礁海域。就在本周一(11月30日)，三艘中国海监船进入了该海域。日方表示，这是今年中国舰只第32次"侵入日本海域"。</p>
+<p>
+上周六(11月28日)，几架包括轰炸机在内的中国军机飞到了冲绳附近的空域。日本方面派出了F-15战机应对。而在今年10月，日本政府发布消息称，今年4月以来，日本战机已经紧急出动231次拦截中国飞机。</p>
+<p>
+在这一背景下，日本政府尚未正式公布的驻军计划便可以被理解为对咄咄逼人的中国的反应。同时，日本还将在宫古岛以及奄美大岛上增加驻军数量，以提升这一地区的兵力。不过，日本并不计划在争议岛礁上直接驻军，以避免激怒中国、增加地区局势的紧张程度。</p>
+<p>
+目前，北京方面在南海上也采取了咄咄逼人的态势，在争议岛礁上大兴土木，并且忽略周边国家的抗议。面对这一形势，与中国在东海上也有领土争端的日本感到了紧张。日本天普大学亚洲研究所主任金斯顿(Jeff Kingston)对德国之声表示，日本重新部署其军力是应对中国崛起的直接反应。</p>
+<p>
+在安倍晋三出任首相后，日本的这一进程明显加快。金斯顿说："安倍坚信日本需要为地区安全作出更多贡献。而这也是美国对其盟友的期望。"</p>
+<p>
+如果说日本对中国在南中国海的行为感到紧张，是因为南海是日本能源进口的关键航线的话，那日本对尖阁列岛/钓鱼岛的担心，则是因为在这里的中国威胁离日本本土更近。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18887379/16522917" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,16522917_401,00.jpg" alt="Karte Senkaku-Inseln" title="钓鱼岛/尖阁列岛(Senkaku)与冲绳群岛(Okinawa)的位置关系。"></a>
+<p>钓鱼岛/尖阁列岛(Senkaku)与冲绳群岛(Okinawa)的位置关系。</p>
+</div> <p>
+<b>军备竞赛？</b></p>
+<p>
+目前，日本正在投入大量资源，升级其军事装备，以保卫其远离本土的岛屿。日本扩充军力的目的还包括在岛屿遭到入侵后重新夺回的能力。日本已经为此购买了17架美制V-22"鱼鹰"运输机，还计划用F-35隐身战斗机替换其老迈的F-4战斗机，并添置"全球鹰"无人侦察机。新一代"出云级"直升机护卫舰也已经开始服役。</p>
+<p>
+日本自卫队还正在组建一支680人的特种部队，从而能够在远离本土岛屿被外国占领时能够发动反击并且夺回该岛。</p>
+<p>
+2015年度日本的军费预算为4.98万亿日元(约合421亿美元)。这也是日本军费连续第三年增长。而2016年度的军费预算也有望继续增长。日本明治大学访问学者奥村准说："过去30年间，中国军费预算每年约增长10%，其中大部分增加的军费都投入给了海军以及导弹部队。因此，日本将中国视为对其领土完整的威胁就再自然不过了。"奥村准还对德国之声表示，日本正在其西南岛屿上逐渐增强军力；面对这一情况，日中两军的沟通以及相遇守则就显得尤其重要。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18887379/18340602" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18340602_404,00.jpg" alt="Japan Hubschrauberträger Izumo" title="拥有直通式甲板的“出云号”护卫舰"></a>
+<p>拥有直通式甲板的“出云号”护卫舰</p>
+</div> <p>
+分析人士指出，如果没有合适的规则，一起意外的摩擦很快就能升级为一起较大规模的国际冲突。不过，日本天普大学亚洲研究所主任金斯顿并不认为中国会在钓鱼岛/尖阁列岛上采取其在南海上的咄咄逼人态势，"美国在冲绳、西太平洋地区拥有不少驻军。尽管双方都会严密互相监视，但中国入侵争议岛屿的可能性几乎不存在。"</p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HFTu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“德国制造”的空气净化器到底多靠谱？</a>
 </h2>
 <p>
@@ -1156,55 +1251,6 @@ rechts
 <p>
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HEgu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">首尔通过中韩自贸协定 超9成产品渐免关税</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）这份自贸协定签署于今年6月，需经过两国国内程序批准后方能生效。据中国澎湃新闻报道，韩国总统朴槿惠此前曾批评该国国会"玩忽职守"，称"中韩自贸协定生效每推迟一天，就会丧失40亿韩元的出口机会"。</p>
-<p>
-周一（11月30日），韩国国会批准了中韩自贸协定以及一份针对农渔业、总额14亿美元的纾困措施。</p>
-<p>
-<b>韩国农、渔业的担心</b></p>
-<p>
-在韩国反对派国会议员们的力主下，国会先就未来十年在税务减免和针对农民、渔民的其他补贴援助上达成一致，然后才通过了中韩自贸协定。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18884388/17756595" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17756595_404,00.jpg" alt="Xi Jinping mit Park 03.07.2014 Seoul"></a>
-
-</div> <p>
-韩国最大的反对派政党反对批准中韩自贸协定，称其将损害该国农业和渔业。韩国的这两个行业都担心来自中国廉价进口的激烈竞争。</p>
-<p>
-为了缓解这种担忧，韩国国会同意在未来十年里，寻款建立一万亿韩元（折合14亿美元）针对农、渔业的基金。</p>
-<p>
-<b>"91%出口中国的产品将取消关税"</b></p>
-<p>
-11月早些时候，韩国总统朴槿惠与中国总理李克强在首尔就年底前批准自贸协定达成一致。计划年底前生效的自贸协定，将会降低两国之间的贸易壁垒。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18884388/15807198" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,15807198_404,00.jpg" alt="Basamatireis auf Leinensack" title="自贸协定没有取消对大米和汽车行业的贸易限制"></a>
-<p>自贸协定没有取消对大米和汽车行业的贸易限制</p>
-</div> <p>
-据中国媒体援引韩联社报道称，两国将在未来20年里，分别取消中国出口韩国92%的产品和韩国出口中国91%产品的关税。据路透社报道，这意味着取消中对韩420亿美元、韩对中730亿美元出口的关税。不过这份协定没有取消对大米和汽车行业的贸易限制。</p>
-<p>
-凭借智能手机、平板电视等电子产品的出口，韩国是世界上少数的几个与中国实现贸易顺差的国家。据韩国总统办公室数据，2014年韩国对中国的贸易顺差为552亿美元。</p>
-<p>
-韩国政府称，该协定将在未来10年里创造5.4万个就业岗位，并能带来很多其他经济效益，例如促进韩国时尚品牌、化妆品、电子产品领域的中小企业在中国的销售。</p>
-<p>
-截至今年10月，韩国出口额同比下降近16%，这是6年以来最大幅的下滑。而这个亚洲第四大经济体急于刺激出口的增长。</p>
-<p>
-目前，韩国是中国仅次于美国、香港、日本的第四大贸易伙伴。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
