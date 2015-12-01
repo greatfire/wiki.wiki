@@ -27,7 +27,7 @@
 </h2>
 <p>俄罗斯总统普京表示，他与美国总统奥巴马就如何推动以政治方案解决叙利亚危机达成谅解，但土耳其击落俄国战机的举动妨碍在打击极端组织方面的合作。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_world_china_us_cyber_talks" target="bbc-mirror">中美举行高级别对话  打击网络犯罪</a>
 </h2>
