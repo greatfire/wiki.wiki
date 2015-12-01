@@ -17,6 +17,185 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HFE9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">气候谈判博弈开始  达成协议并非无望</a>
+</h2>
+<p>
+<div>
+<p>
+（德国之声中文网）在各国领导人发表讲话，誓言抑制气候变化之后，
+<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E6%B0%94%E5%80%99%E5%A4%A7%E4%BC%9A%E6%9C%9F%E5%BE%85%E6%BB%A1%E6%BB%A1-%E7%BB%93%E6%9E%9C%E9%9A%BE%E6%96%99/a-18883578">巴黎气候变化大会</a>
+周二（12月1日）进入了技术谈判阶段。上月的波恩气候会议通过了一份声明草案，这份文件是巴黎气候大会的讨论基础。波恩会议的主持人乔格拉夫（Ahmed Djoghlaf）承认，草案中还包含着许多相互矛盾的建议和未澄清的争议点。巴黎气候大会上，与会者将会逐字逐句地就这份文件的内容进行讨论。</p>
+<p>
+<strong>有用的策略 </strong></p>
+<p>
+环保组织“德国观察”负责人巴尔斯(Christoph Bals)认为，这次巴黎气候会议上的两个创新或有助于谈判取得成功。其一，各国政府首脑的表态不止是说给外界听的：“代表们会与国家领导人的说法步调一致，不会做出与之相悖的事情。”其二，法国总统在会议开始之间就敲定了议事日程。辩论环节因此不会被喜爱高谈阔论的代表们延长，大会日程就不会被打乱。在未来几天，4个小组会同时进行讨论。</p>
+<p>
+<strong>谁可能是会议的绊脚石？</strong></p>
+<p>
+如果俄罗斯总统普京提到美国和欧盟因乌克兰问题对俄的制裁举措，把放松制裁与气候协议联系到一起，就可能会影响到谈判结果。巴尔斯指出，巴黎虽然出现了这方面的传言，不过普京在发表讲话时并没有做出相关表态。</p>
+</div>
+<!-- PictureGallery -->
+
+<div class="gallery col2">
+<div class="imgTeaserM slideshow noDim" data-title="抗议气候变迁的全球行动" data-id="17938892" data-date="20140922" data-datetime="201409220914">
+<ul class="slides">
+<!-- Picture gallery - related image --><li class="first">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,17938842_302,00.jpg" alt="Leo DiCaprio New York Protest 21.09.2014" title="游行中的大明星“小李子”">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>抗议气候变迁的全球行动</h4>
+<h2>游行中的大明星“小李子”</h2>
+<p>大明星莱昂纳多·迪卡普里奥现身周日（9月21日）纽约中央公园开始的游行队伍。这位好莱坞巨星周六刚刚被联合国秘书长潘基文委任为关注气候变化的“联合国和平大使”。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,17937788_302,00.jpg" alt="Verhüllte Christus-Statue in Rio de Janeiro. Foto: REUTERS/Pilar Olivares " title="抗议的耶稣">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>抗议气候变迁的全球行动</h4>
+<h2>抗议的耶稣</h2>
+<p>在里约热内卢，环保主义者让巨型耶稣雕像成为行动日的广告牌。气候变迁可能导致巴西天气状况发生剧烈变化，出现更多干旱和洪灾。在这个问题上，巴西砍伐热带雨林也难逃其咎。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,17937861_302,00.jpg" alt="Proteste in Indien vor dem UN-Klimagipfel am 23.09.2014. SAJJAD HUSSAIN/AFP/Getty Images" title="新德里的“民众气候游行”">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>抗议气候变迁的全球行动</h4>
+<h2>新德里的“民众气候游行”</h2>
+<p>上升的气温，减少的季雨林：未来的气候变化首先会给印度农业带来严重后果。在新德里环保人士的眼中，政府在对抗气候变化方面做的太少。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,17937842_302,00.jpg" alt="Proteste in Australien vor dem UN-Klimagipfel am 23.09.2014. REUTERS/David Gray " title="澳大利亚：控制气候变暖">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>抗议气候变迁的全球行动</h4>
+<h2>澳大利亚：控制气候变暖</h2>
+<p>在澳大利亚，上万抗议者要求总理阿博特在对抗气候变迁上做更多努力。“我们只有一个地球”——在抗议日这句标语传遍世界各地。气候专家表示，要把气候变暖控制2度之内，就必须将每年的全球温室气体排放减少5%以上。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,17937879_302,00.jpg" alt="Flashmob zum Klimagipfel. Foto: Jörg Carstensen/dpa " title="柏林施普雷河上的快闪族">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>抗议气候变迁的全球行动</h4>
+<h2>柏林施普雷河上的快闪族</h2>
+<p>“救命！我们正在下沉！”柏林的活动人士想出了一个特别的抗议方式。近日，他们通过自制的船筏，对世界海平面的上升提出警告。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,17938238_302,00.jpg" alt="Klimawandel Protest in Berlin" title="勃兰登堡门前的抗议">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>抗议气候变迁的全球行动</h4>
+<h2>勃兰登堡门前的抗议</h2>
+<p>这个周日（9月21日），数千人在柏林市中心聚集，朝着勃兰登堡门挺进。抗议游行活动的一名组织者表示，“气候变迁不仅是环境保护者的课题，也关系着我们所有人”。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,17937878_302,00.jpg" alt="Aufforderung an Bundeskanzlerin, am Klimagipfel teilzunehmen. Foto: dpa." title="“总理女士，请亲自前往！”">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>抗议气候变迁的全球行动</h4>
+<h2>“总理女士，请亲自前往！”</h2>
+<p>通过向柏林议会大厦投影，活动人士要求德国总理默克尔亲自去参加气候峰会。而默克尔还是派环境部长亨德里克斯（Barbara Hendricks）前往纽约。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,17937782_302,00.jpg" alt="Klimamarsch-Prostest in Los Angeles. Foto: UPI/Jim Ruymen /LANDOV" title="“阳光州”的团结一心">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>抗议气候变迁的全球行动</h4>
+<h2>“阳光州”的团结一心</h2>
+<p>在洛杉矶的威尔希尔大道，数百人表达了对地球母亲的关心。科学家们在峰会召开前警告称，如果二氧化碳排放量继续保持现在这么高，其将在30年内超过警戒水平。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,17938071_302,00.jpg" alt="Klimawandel Protest in Paris" title="放眼巴黎">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>抗议气候变迁的全球行动</h4>
+<h2>放眼巴黎</h2>
+<p>巴黎的人们也走上街头，其中不乏绿党政客。对于抗议者而言，巴黎意义非凡。因为2015年的气候峰会将在巴黎举行，就减排目标达成一致。周二开始的纽约峰会将为明年的巴黎峰会做准备。</p>
+<p id="author">	
+作者: Jeanette Seiffert/万方
+</p>	
+</div>
+</li>	</ul>
+<div class="teaserNavWrap">
+<div class="slidePagination">
+<div style="float: right">
+<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
+</div>
+<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
+<span class="slideshowNav"></span>
+</div>
+</div>	
+</div>
+</div>
+<div class="longText"> <p>
+在全面放弃煤炭、石油、天然气等化石能源方面，以沙特阿拉伯为首的石油生产国或会是道路上的绊脚石。人们必须要为他们提供后石油时代的经济和技术发展前景。</p>
+<p>
+此外，委内瑞拉和厄瓜多尔等一些单一国家也是谈判的阻碍因素：这两个国家都自居为贫穷国家的救星，其实，他们最在乎的是保护自身利益。</p>
+<p>
+一个关键问题是：会议是否会释放出至本世纪中叶逐步放弃化石能源的信号。与之关联的是，每五年一次的盘点机制是否能够得到通过。按照这个机制，协议伙伴国有义务接受检查，公开接受检验是否履行减排承诺。同时，各国应逐步做出更多
+<a href="http://dw.com/zh/%E6%B0%94%E5%80%99%E5%8F%98%E6%9A%96%E8%AE%A9%E4%BA%BA%E7%B1%BB%E4%BB%98%E5%87%BA%E4%BB%A3%E4%BB%B7/a-18884815">保护气候的行动</a>
+。</p>
+<p>
+人们可以将这场谈判想象成为一个多维棋盘，代表们穿梭在不同的小组中进行博弈。谈判的目标是达成几个平衡：富国和贫国之间的利益、新兴工业国家和尤其受到气候变化影响的小国之间的利益、温室气体排放大国和那些对全球变暖几乎没有造成影响的、世界上最不发达国家之间的利益。</p>
+</div>
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HFC3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中美打击网络犯罪 周二举行高层会谈</a>
 </h2>
 <p>
@@ -1045,29 +1224,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HEMv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧土峰会：阻止难民潮与提供现金、免签待遇</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）欧盟28个国家的首脑和政府总理周日（2015.11.29）齐聚布鲁塞尔，同土耳其总理达武特奥卢一道举行欧盟-土耳其峰会。会议桌上已放置了等待双方签署的共同行动计划，里面含有各方必须完成的具体的"家庭作业"，其中最重要的核心内容，是土耳其必须阻止不具难民条件的人入境欧盟。</p>
-<p>
-<b>欧盟将对土耳其免签？</b></p>
-<p>
-为使土耳其在战胜难民危机问题上同欧盟齐心合力，后者向安卡拉提供了免签进入欧盟作为近期可能实现的目标。本次峰会的闭幕宣言草本已事先传送到媒体，这份草本里有这样的文字，"欧盟致力于在2016年10月起免除土耳其公民的签证义务，前提是，土耳其届时满足了欧方所提的要求。"这一点正中土耳其政府的下怀，长期以来，保守伊斯兰倾向的正义与发展党就不断向欧盟提出对土耳其公民实施免签的做法，希望对其开放申根区。</p>
-<p>
-此外，根据这份宣言草本，欧盟将在今后两年里先向土耳其提供30亿欧元的款项，以改善难民在当地的境况，今后是否还需进一步援助，根据难民危机的发展情形而定。30亿欧元这一数字不难确定，但怎样筹集这笔资金，各国又是按照怎样的比例分配支付这笔资金，都还是未知数。</p>
-<p>
-<b>重启入盟谈判</b></p>
-<p>
-在难民危机的背景下，土耳其成了战胜这场危机的关键，而这回的格局不同往常，此次是欧盟有求于土耳其。于是便不难理解欧盟认真考虑土耳其开出的价码，其中包括在政治层面重新启动入盟谈判。自1999年以来土耳其就在争取加入欧盟，2005年双方终于启动了谈判，但一直未能突破。在目前的新形势下，双方都有求于对方，于是作出决定，今年12月开始就与入盟有关的议题开始谈判。除此之外，欧土双方还计划今后每年举行两次峰会。由此可见，这场峰会不啻是欧盟同土耳其之间的一次交易。</p>
-<p>
-欧盟议会议长舒尔茨却说，"不，这不是交易，而是必须。"他认为，就难民潮而言，"如果我们能够改变土耳其的生活条件，那么难民就会愿意留在那里，而不致自愿落入人贩子之手。"</p>
-<p>
-峰会开始前，土耳其总理达武特奥卢表示，"今天是土耳其入盟进程的新的开始。"他对路透社说，"我们今天将同欧盟国家领导人一道制定出我们的任务，共同面对全球性经济危机以及地区性挑战，其中包括难民问题。""为这个新开端，我对欧盟领导人表示谢意。"</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
