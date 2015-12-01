@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151201_beijing_air_pollution" target="bbc-mirror">北京持续重度雾霾　网民：“北京没了”</a>
+</h2>
+<p>中国北京持续遭遇今年以来最严重空气污染，周二测得超出安全标准35倍的PM2.5浓度。数千座工厂停工，超过30航班受影响，各级学校停止户外活动。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151201_china_imf_rmb_sdr" target="bbc-mirror">分析：人民币入篮占第三大权重说明了什么</a>
 </h2>
 <p>国际货币基金组织（IMF）执行董事会11月30日决定将人民币纳入特别提款权（SDR）货币篮子，生效日期为2016年10月1日。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>俄罗斯指责土耳其日前在与叙利亚边境接壤地区击落其战机的实际动机，是为了保护土耳其和“伊斯兰国”之间的石油生意。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151130_uk_bat_bribery" target="bbc-mirror">BBC调查：英美烟草公司存在秘密贿赂</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151130_press_review" target="bbc-mirror">英媒：巴黎气候大会中国吸取过去失败教训</a>
 </h2>
 <p>《金融时报》报道说，中国国内的高污染以及经济放缓让北京意识到应该与国际社会对话，找到应对气候变化的方案。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151130_vid_china_smog" target="bbc-mirror">视频：北京严重雾霾 当局发橙色预警</a>
-</h2>
-<p>中国首都北京继续受到严重雾霾污染，官方空气质量指数处于严重水平。BBC北京记者站拍下了市面情况。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
