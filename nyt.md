@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151201/c01chinaclimate/" target="nyt-mirror">气候变化对中国构成多重威胁</a>
+</h2>
+<p>根据官方评估，中国的平均气温升高速度高于世界水平，未来可能发生旱涝不均，水土流失，威胁农业生产和粮食安全。海平面升高威胁着沿海经济发达地区。                Fred Dufour/Agence France-Presse — Getty Images                周一，一名戴着口罩的女子经过北京市中心。北京当天创下今年以来最糟糕的危害性颗粒物雾霾记录，达到健康水平的近20倍。此时，习近平和其他国家领导人正在巴黎参加气候变化谈判，                巴黎气候变化谈判召开之前，中国政府发布了最新科学评估报告，阐述了全球变暖对该国已经造成的影响，以及未来...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151201/c01korea/" target="nyt-mirror">韩国称朝鲜试射导弹未取得成功</a>
 </h2>
 <p>韩国议员称，根据该国情报机构消息，朝鲜周末在平壤以东的港口城市试射了一枚导弹。导弹未有任何飞行轨迹，但碎片稍后浮现在海面上。朝鲜领导人金正恩到场观看。                KCNA, via Agence France-Presse — Getty Images                朝鲜领导人金正恩本月在江原道视察。                韩国首尔—— 韩国的一位议员表示，根据国家情报院周一在国会进行的闭门通报，朝鲜于周末罕见地试射了一枚潜射弹道导弹，然而以失败告终。执政党议员、国会情报委员长朱豪英(Joo Ho-young)引述国家情报院官员的说法，称朝鲜这次试射...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20151130/c30indoorplants-readers/" target="nyt-mirror">室内植物有益健康吗？</a>
 </h2>
 <p>室内植物有益健康吗？有专家称，室内植物的好处可能略逊于室外植物，甚至可能影响免疫系统。但也有实验证明室内植物可缓解心情和压力。（翻译：Joanne Chiang）                Randy Harris for The New York Times                                问：在室内养盆栽真的有益健康吗？答：研究结果多半认为，接触自然与绿地跟心理生理健康的增进有关联，但是室内植物带来类似效益的证据却仍然不足，而且位于厄巴纳-香槟的伊利诺大学自然资源与环境科学副教授法兰西丝·E·郭说：效果“与室外大自然相比”可能比较微弱。植物吸收二氧化碳释出...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151130/cc30egypt/" target="nyt-mirror">寻找著名埃及王后之墓（英文）</a>
-</h2>
-<p>如果图坦卡蒙墓室真的隐藏着埃及王后奈费尔提蒂的墓葬，那将不只是考古学的一大发现，也给今天的埃及带来旅游业复苏的希望。（中文网欢迎读者试译本文。）                Amr Nabil/Associated Press                埃及帝王谷中的图坦卡门法老的墓室。研究人员相信在墙体后面还有很多中空墓穴。                                    European Pressphoto Agency                    一位雷达专家渡边广胜利用他的设备对皇家墓穴入口外部区域进行调查。                   ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
