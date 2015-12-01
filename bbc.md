@@ -21,7 +21,7 @@
 </h2>
 <p>国际货币基金组织（IMF）执行董事会11月30日决定将人民币纳入特别提款权（SDR）货币篮子，生效日期为2016年10月1日。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_paris_japan_china_abe_xi" target="bbc-mirror">巴黎“习安会”推进改善关系意向共有</a>
 </h2>

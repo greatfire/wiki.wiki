@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HF77?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎气候大会进入具体谈判</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）巴黎气候变化大会周二（12月1日）进入谈判环节，就一份初步协议草案的内容进行讨论。</p>
+<p>
+上月的波恩气候会议通过了一份声明草案，这份文件是巴黎气候大会的讨论基础。这场会议的主持人乔格拉夫（Ahmed Djoghlaf）承认，草案中还包含着许多相互矛盾的建议和未澄清的争议点。</p>
+<p>
+
+<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E5%BC%80%E6%B0%94%E5%80%99%E5%B3%B0%E4%BC%9A-%E5%8C%97%E4%BA%AC%E8%BF%8E%E4%B8%A5%E9%87%8D%E9%9B%BE%E9%9C%BE/a-18884140">气候大会</a>
+周一开幕当天，法国总统奥朗德发出呼吁，希望谈判能够取得成功。美国总统奥巴马和德国总理默克尔也表示了共同应对气候变化的决心。发展中国家希望，工业国家能够提供更多的资金资助。</p>
+<p>
+环保组织"德国观察"负责人巴尔斯(Christoph Bals) 分析表示："在逐步淘汰煤、石油和天然气等化石燃料方面，以沙特阿拉伯为首的石油生产国会是（协议的）阻碍因素。"</p>
+<p>
+这位专家还补充指出，新兴国家还不能凭借自身力量应对气候的转变，需要外界的帮助。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18886013/18883906" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18883906_404,00.jpg" alt="Frankreich Klimagipfel in Paris Obama und Xi" title="参加气候大会期间，习近平与奥巴马举行了会晤"></a>
+<p>参加气候大会期间，习近平与奥巴马举行了会晤</p>
+</div>
+<p>来自全球各地的国家领导人齐聚巴黎参加会议，大会的主旨是制定首个
+<a href="http://dw.com/zh/%E4%B8%AD%E7%BE%8E%E5%B0%86%E5%85%B1%E6%8E%A8%E6%B0%94%E5%80%99%E8%B0%88%E5%88%A4%E8%BF%9B%E7%A8%8B/a-18884952">全球性气候公约</a>
+，按照计划，该会议将于12月11日闭幕。</p>
+<p>
+两个星期前遭到了恐怖袭击的巴黎采取了严密的安保措施。这次袭击造成导致至少130人丧生、数百人受伤。参加会议的俄罗斯总统普京在发表讲话时向土耳其发出指责，认为其向"伊斯兰国"购买石油。不过总统埃尔多安在周一晚间否认了这项指控，称土耳其进口的石油来自合法渠道。</p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HF3I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体:    利益合成"货币蓝"</a>
 </h2>
 <p>
@@ -1088,71 +1121,6 @@ rechts
 </p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HE7t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃尔多安服软 普京依旧挥大棒</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 土耳其总统埃尔多安(Recep Tayyip Erdogan)周六表示，俄土两国应当尝试"以积极的方式应对这一事件"。他说，对于俄军战机被土耳其击落，"我真的感到很遗憾。……我们都希望这一切没有发生，但是它却发生了。"</p>
-<p>
-埃尔多安还补充说，下周在巴黎进行的气候峰会，将是弥合两国分歧的契机。此前，埃尔多安已经透露，他将利用峰会之机，寻求和普京面谈。土耳其总统强调，击落事件不应该持久地损害两国关系。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18882217/18873792" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18873792_404,00.jpg" alt="Türkei Syrien Kampfjet Russland Abschuss Grenzgebiet " title="俄罗斯：击落战机是背后捅刀"></a>
-<p>俄罗斯：击落战机是背后捅刀</p>
-</div> <p>
-<b>俄罗斯颁布制裁措施</b></p>
-<p>
-与此同时，土耳其政府则建议本国公民避免在非必要的情况下前往俄罗斯。土耳其外长恰武什奥卢(Mevlüt Cavusoglu)表示，在局势没有明朗之前，计划前往俄罗斯度假的土耳其游客应当推迟行程。</p>
-<p>
-而俄罗斯方面则已经抢先一步单方面宣布取消对土耳其公民的免签证入境待遇，该决定将在2016年1月1日生效。俄土两国的互免签证政策2011年4月出台，主要受益的是两国的游客以及旅游业。而在击落事件发生后，许多旅行社纷纷取消了前往土耳其的旅行团。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%8D%E9%81%93%E6%AD%89%E5%B0%B1%E5%88%B6%E8%A3%81-%E4%BF%84%E5%9C%9F%E8%88%8C%E6%88%98%E4%B8%8D%E5%81%9C/a-18880969" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">不道歉就制裁 俄土舌战不停</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p> 继表示将对土耳其实施大规模经济制裁后，俄罗斯又宣布取消对土耳其人的免签待遇。与此同时，两国围绕飞机击落事件展开的舌战也愈演愈烈。 (27.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E7%A7%B0%E5%87%BB%E8%90%BD%E4%BF%84%E6%88%98%E6%9C%BA%E5%9B%A0%E5%9B%BD%E7%B1%8D%E4%B8%8D%E6%98%8E/a-18876884" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其称击落俄战机因“国籍不明”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周三土耳其击落一架俄罗斯战机之后，两国关系越加紧张。土耳其公布“警告”被击落俄战机的录音，试图进一步澄清原因并表示愿意与俄罗斯开展“任何形式的合作”。
-(26.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E5%9C%9F%E5%87%BB%E8%90%BD%E4%BF%84%E6%9C%BA%E4%B8%BA%E9%A2%84%E8%B0%8B%E7%9A%84%E6%8C%91%E8%A1%85/a-18876380" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯：土击落俄机为“预谋的挑衅”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>俄罗斯的战斗机被土耳其击落后，两国关系受到严重破坏。俄罗斯外长确信，此举为有意而为之。 (25.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-周六，克里姆林宫还宣布了一系列针对土耳其的临时经济制裁措施，不少土耳其产品被限制进口，土耳其企业在俄罗斯境内的一些行为也将受限。俄罗斯国内的旅行社被禁止提供前往土耳其旅游的相关产品，航空公司也不准在俄罗斯与土耳其之间经营包机业务。</p>
-<p>
-<b>克里姆林宫：普京已经做好了"一切准备"</b></p>
-<p>
-当天，克里姆林宫一名发言人还强硬地表态，指责土耳其空军的行为"彻底疯狂"；安卡拉政府的所作所为就像"一场闹剧"。这名发言人指出，普京总统已经为局势的一切发展做好了准备。不过，莫斯科方面没有透露普京与埃尔多安是否会在巴黎峰会上单独会晤。周五，普京已经拒绝过与埃尔多安直接通话；他的理由是：埃尔多安至今没有作出道歉。</p>
-
-</p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
