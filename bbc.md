@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151201_syria_corbyn" target="bbc-mirror">叙利亚空袭：科尔宾称法美应侧重和平方案</a>
+</h2>
+<p>英国工党领袖科尔宾对BBC表示，法国和美国应该把“努力放在”为叙利亚内战找出和平的解决方案。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_iraq_us_special_force" target="bbc-mirror">美国防长：美将在伊拉克部署特种部队</a>
 </h2>
 <p>美国国防部长卡特说，美国将在伊拉克部署特种部队增加对伊斯兰国武装的压力。</p>
@@ -130,12 +136,6 @@
 <p>站台上的美食，车厢中的人情，也都要成历史了。印度这段窄轨铁路沿途风光无限、仍然是当地人的“生命线”，为什么说关就关？</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151201_beijing_air_pollution" target="bbc-mirror">北京持续重度雾霾　网民：“北京没了”</a>
-</h2>
-<p>中国北京持续遭遇今年以来最严重空气污染，周二测得超出安全标准35倍的PM2.5浓度。数千座工厂停工，超过30航班受影响，各级学校停止户外活动。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
