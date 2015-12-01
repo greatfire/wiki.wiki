@@ -17,6 +17,50 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HFHt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海仲裁案结束听证 2016年做出裁决</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）尽管北京拒绝参加海牙国际仲裁法院的听证会，法官仍然给了北京一个月的时间，可以在到1月1日之前对马尼拉的申辩进行书面反驳。</p>
+<p>
+"我们将中国看作是宝贵的朋友，也正是为了保护这种友谊，我们发起了这个仲裁"，法庭陈述文件显示，菲律宾外长罗萨里奥（Albert Ferreros del Rosario）在周一（11月30日）结束口头申辩时这样说。</p>
+<p>
+<b>菲方的指责</b></p>
+<p>
+依据中华民国政府在20世纪40年代勘定的
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B8%AD%E5%9B%BD%E7%9A%84%E4%B9%9D%E6%AE%B5%E7%BA%BF%E6%B2%A1%E6%9C%89%E5%9B%BD%E9%99%85%E6%B3%95%E5%9F%BA%E7%A1%80/a-18610510">南海九段线</a>
+，北京对几乎整个南中国海提出主权要求，引起了菲律宾等邻国的不满。同时，中国也是《联合国海洋法公约》（简称《公约》）的签署者。</p>
+<p>
+马尼拉指责北京无视《公约》，要求海牙国际仲裁法院对纠纷进行仲裁。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18886681/18774462" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18774462_404,00.jpg" alt="Spratly Islands Inseln" title="菲方称，即便是在马尼拉开始诉讼流程后，北京仍然人工填海造岛，导致紧张加剧"></a>
+<p>菲方称，即便是在马尼拉开始诉讼流程后，北京仍然人工填海造岛，导致紧张加剧</p>
+</div> <p>
+周一发布的法庭陈述文件中写道，菲律宾方面称，"中方针对南中国海海事领域的主权、管辖权和历史权利的主张……是违背《公约》的"。</p>
+<p>
+文件中还称，菲律宾方面也认为，北京没能阻止其国人在菲律宾的主权领土上开发资源，没能在斯卡伯勒浅滩（中称"黄岩岛"）尊重传统捕鱼权，也没能保护海洋环境，而是采用氰化物和炸药等破坏性的捕鱼方式、给海洋造成危害。</p>
+<p>
+此外，菲律宾官员在庭上称，即便是在马尼拉开始诉讼流程后，北京仍然在其目前控制下的几乎全部岛礁附近人工填海造岛，导致紧张加剧。</p>
+<p>
+听证会是闭门举行的，但澳大利亚、印尼、日本、马来西亚、新加坡、泰国和越南的观察员被允许在场旁听。</p>
+<p>
+<b>资源丰富、战略重要的南中国海</b></p>
+<p>
+南中国海渔业资源丰富，战略意义重要，大约全世界三分之一的石油贸易都航经这里。北京对该海域约90%的区域提出领土要求，并在官方地图中标出绵延至东南亚海域深处的"九段线" （由9条断续的线组成的南海海域国界线）。</p>
+<p>
+此外，南中国海也成为华盛顿与北京这两个世界军事、经济第一、第二大国势力之争的舞台。</p>
+<p>
+无论中方出席与否，海牙都将在2016年对南海争议作出裁决。菲律宾政府在2013年将该争议提交海牙仲裁。而北京方面一直坚称，"对南中国海的岛礁及其附近海域，拥有无可争辩的主权"，并曾称这场由菲律宾发起的南海仲裁案是想要"向中国施加政治压力的卑鄙企图"。</p>
+
+</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HFGU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国内阁准许联邦国防军出兵打击IS</a>
 </h2>
 <p>
@@ -1201,60 +1245,6 @@ rechts
 。</p>
 <p>
 达赖喇嘛对于北京选出的十一世班禅不予承认，而路透社报道称，很多藏人也持相同观点。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HEZT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科比告别篮球 吟诗一首</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）11月30日，美国NBA巨星科比·布莱恩特（Kobe Bryant）在"球员论坛"（The Player's Tribune）上宣布，本赛季结束后他将告别篮坛。(
-<a href="http://www.theplayerstribune.com/dear-basketball/" rel="nofollow" target="external" class="icon external">全文在此</a>
-)</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18883927/18511103" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18511103_401,00.jpg" alt="USA Basketball NBA Los Angeles Lakers Kobe Bryant "></a>
-
-</div> <p>
-现年37岁的科比，来自篮球运动员世家，父亲乔也曾是NBA球星。科比最初接触篮球运动时只有6岁，儿时的他就已经立志要成为职业篮球运动员。科比自1996年起效力洛杉矶湖人队。今年是他在NBA的第20个赛季，也将是最后一个。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18883927/17022840" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17022840_401,00.jpg" alt="Lenovo Smartphones China Promotion-Aktion" title="科比在中国也有庞大粉丝群"></a>
-<p>科比在中国也有庞大粉丝群</p>
-</div> <p>
-对于科比的过人球技，世人已经太过熟悉。而在宣布退役时，他展现了鲜为人知的文采和柔情一面，献上小诗一首。"亲爱的篮球"是首句，接下来一共49行，字里行间充满对篮球的爱与感谢。爱是从心、到身体、到灵魂的爱；感谢是因为篮球让一个6岁男孩实现了梦想，并为之倾其所有。</p>
-<p>
-科比在这首写在告别篮球之际的诗的最后说："我已经准备好让你离我而去，我希望你知道，在目前还剩下的时间里，我们尽情享受每一刻。"</p>
-<p>
-科比在推特上转发了这首诗，这条推文在几小时内得到8万6000多个"赞"，被转推了10万次。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
-<p lang="en" dir="ltr">Dear Basketball: <a href="https://t.co/KDecft6BO2">https://t.co/KDecft6BO2</a> <a href="https://twitter.com/hashtag/KB20?src=hash">#KB20</a></p>— Kobe Bryant (@kobebryant) <a href="https://twitter.com/kobebryant/status/671113940584275968">November 29, 2015</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-科比在NBA已经成为传奇人物，曾获NBA年度最有价值球员奖、两届总决赛最有价值球员奖、四届全明星赛最有价值球员奖，带领湖人队五次赢得总冠军。单场比赛81分的个人纪录更让他的"最佳得分手"头衔名不虚传。也有人甚至称其"过于疯狂"。他在突破、防守、投篮、三分、罚球等几乎所有方面都驾轻就熟。</p>
-<div class="picBox	full
-
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,6039349_4,00.jpg" alt="Los Angeles Lakers Kobe Bryant Flash-Galerie">
-</div> <p>
-在整个职业篮球生涯中，有"小飞侠"别名的科比经常被拿来和"空中飞人"乔丹做比较。科比也坦言，一直把乔丹视为偶像和榜样。科比11月30日在记者会上说，今年夏天的时候已在考虑退役，并把这个想法第一个告诉了乔丹。</p>
 
 </p>
 <p>
