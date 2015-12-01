@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151201_china_official_pmi_nov" target="bbc-mirror">中国11月官方制造业PMI再创新低</a>
+</h2>
+<p>11月份中国制造业官方PMI为49.6%，比上月回落0.2个百分点。创2012年8月以来新低，且连续四个月保持在临界点50以下。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_syria_conflict_turkey_russia_us" target="bbc-mirror">叙利亚危机：美俄首脑就政治解决方案举行磋商</a>
 </h2>
 <p>俄罗斯总统普京表示，他与美国总统奥巴马就如何推动以政治方案解决叙利亚危机达成谅解，但土耳其击落俄国战机的举动妨碍在打击极端组织方面的合作。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_cop21_climate_summit" target="bbc-mirror">巴黎气候大会开幕 逾百名世界领袖出席</a>
 </h2>
 <p>联合国气候变化大会在巴黎开幕，大会主席、法国外长法比尤斯表示，成功在望，但是他警告说，目前还有许多工作要做。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_cop21_climate_summit" target="bbc-mirror">巴黎气候会议开幕 逾百名世界领袖出席</a>
-</h2>
-<p>联合国气候变化大会即将在巴黎召开，法国总统奥朗德和联合国秘书长潘基文抵达会场，迎接出席会议的147名世界领袖。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
