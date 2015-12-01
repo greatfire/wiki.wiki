@@ -21,7 +21,7 @@
 </h2>
 <p>中国北京持续遭遇今年以来最严重空气污染，周二测得超出安全标准35倍的PM2.5浓度。数千座工厂停工，超过30航班受影响，各级学校停止户外活动。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151201_china_imf_rmb_sdr" target="bbc-mirror">分析：人民币入篮占第三大权重说明了什么</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中国海峡关系协会会长陈德铭周一率团访问台湾，将参观八个县市，为期七天六夜。周二行程聚焦于老人安养和文化创意产业。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151201_china_official_pmi_nov" target="bbc-mirror">中国11月官方制造业PMI再创新低</a>
 </h2>
