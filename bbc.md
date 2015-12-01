@@ -21,7 +21,7 @@
 </h2>
 <p>印尼官员表示，针对去年12月发生的亚行坠机事件进行的调查发现，零件故障是导致坠机的“主要因素”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151201_paris_climate_lixin" target="bbc-mirror">中国的绿色转变可能让巴黎气候峰会成功</a>
 </h2>
