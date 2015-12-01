@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151201/cc01climate-responses/" target="nyt-mirror">中国环境危机，这事你怎么看？</a>
+</h2>
+<p>巴黎气候大会本周举行。碳排放问题给你居住的城市或乡村、给你的生活带来了哪些影响？你认为自己的行为是否能影响气候变化的趋势？欢迎来信告诉我们。                Jason Lee/Reuters                6月，从中国湖南省的一座火力发电厂看出去的景象。中国每年因化石燃料燃烧和水泥生产排放100亿吨二氧化碳。                巴黎气候大会周一开幕。各国代表将就全球减排目标举行艰难磋商。作为经济总量和碳排放的大国，中国面临减排的巨大压力。与此同时，中国环境问题正在日益严重地影响国人生活。环境问题是一个国际议题，同时也是每个人每天需要面对的现实。你对气...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151201/c01climate-shells/" target="nyt-mirror">气候变化让海洋软体动物失去硬壳</a>
 </h2>
 <p>除了站在小块冰层上的北极熊，被称为海蝴蝶的翼足目软体动物也反映了气候变化的影响。人类产生的二氧化碳让海水酸度升高，导致软体动物的外壳溶解，海洋食物链遭破坏。                National Oceanic and Atmospheric Administration                脊背溶解，呈现出磨蚀、污浊的翼目足软体动物。                                    National Oceanic and Atmospheric Administration                    健康的翼目足动物。         ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151130/c30tibet/" target="nyt-mirror">挽救藏语，中国藏民的艰辛反抗</a>
 </h2>
 <p>中央政府大幅缩减和限制藏语教学，推行汉语授课，关停僧侣学校，引发藏民关于民族文化传统存亡的焦虑，也加深了怨恨，甚至有藏民不惜通过自焚以示抗争。                Gilles Sabrie for The New York Times                中国玉树，在创古寺的藏语写作课上学习的小僧侣。北京限制教授少数民族使用的语言。                                    Gilles Sabrie for The New York Times                    刻着藏文的石头。寺院被下令不得教俗人藏语。         ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151130/c30jacobs/" target="nyt-mirror">驻华八年，回望我身后的那个中国</a>
-</h2>
-<p>经济的增长为中国带来现代化的虚饰，相比于80年代，它好像停止不前。当局对言论极为胆怯，对公民活动不懈打压。民众在挣扎中寻找希望。                Ng Han Guan/Associated Press                北京，一幅宣传某家电商网站的广告。                北京——前两天的一个晚上，我和一些朋友在一家餐厅小聚，朋友里有中国人，也有外国人。在背景的巴萨诺瓦音乐中，我们抿着法国梅洛，用iPhone拍下彼此做鬼脸的样子。从远处看，这场聚会完全表现出，在经历三十年不间断的经济增长后，在中国终于成为大国的心态带动下，近年来北京已经变得多么国际化。但...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
