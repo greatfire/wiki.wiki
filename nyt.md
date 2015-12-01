@@ -32,13 +32,13 @@
 </h2>
 <p>IMF将人民币纳入国际储备货币之列，突显了中国日益增强的金融和经济实力。中国被迫放弃了对人民币的一些严格管控，这可能会给中国经济增添新的波动。                    Agence France-Presse — Getty Images                    在中国领导人看来，人民币加入IMF精英储备货币行列十分重要，今年10月，他们将其列为中国未来几年经济政策的重中之重。                    本周一，国际货币基金组织(IMF)将中国人民币纳入世界精英货币之列，这是一个重要里程碑，突显了中国日益增强的金融和经济实力。这一决定将有助于铺平道路，让...</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151201/c01prexy/" target="nyt-mirror">巴黎气候大会开幕， 多国领袖表态</a>
 </h2>
 <p>奥巴马承认美国在制造气候问题上负有责任，承诺将履行职责应对问题，并敦促各国加入这一行列。开幕前奥巴马与习近平举行会谈，称将推进气候大会达成目标。                Stephen Crowley/The New York Times                周一，联合国气候大会开幕前，奥巴马和习近平在巴黎附近的勒布尔热举行双边会谈。                                    Stephen Crowley/The New York Times                    周日晚上，奥巴马在奥朗德和巴黎市长安妮·希达尔戈的陪同下，为11月1...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151130/c30heng/" target="nyt-mirror">中国走向非洲（漫画）</a>
 </h2>
