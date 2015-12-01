@@ -17,6 +17,57 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HFaa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美将向伊拉克派特种部队 什叶派说不</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国国防部长卡特(Ash Carter) 周二表示，美国将向伊拉克派遣新的特种行动部队，完成袭击、解救人质、抓获"伊斯兰国"首领等任务。卡特在众议院军事委员会表示，这个执行特殊任务的团队将同伊拉克政府进行密切合作，并向伊拉克以及库尔德游击队等军事力量提供支持。但目前还不清楚美国国防部计划的这支特别行动队包括多少士兵，但卡特说，"它将具备发动进入叙利亚的单边军事行动的能力"。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%AA%92%E4%BF%84%E7%BD%97%E6%96%AF%E5%9C%B0%E9%9D%A2%E9%83%A8%E9%98%9F%E5%B7%B2%E8%BF%9B%E9%A9%BB%E5%8F%99%E5%88%A9%E4%BA%9A/a-18881411" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德媒：俄罗斯地面部队已进驻叙利亚</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>虽然俄罗斯不愿承认，但根据德国《明镜在线》的调查结果：俄罗斯的地面作战部队已经在叙利亚开展行动。同时法国为了打击“伊斯兰国”，也“破天荒”地宣布不排除和阿萨德政府军进行合作的可能。 (28.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%99%E5%88%A9%E4%BA%9A%E9%97%AE%E9%A2%98%E4%BC%9A%E8%AE%AE%E5%85%B1%E8%AF%86%E6%9C%89%E5%88%86%E6%AD%A7%E5%9C%A8%E4%B8%A4%E5%91%A8%E5%86%85%E5%86%8D%E7%BA%A6/a-18818148" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙利亚问题会议：共识有、分歧在、两周内再约</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>维也纳叙利亚问题会议结束后，德国外长表示，这场会晤取得了进展。他还透露，可能会在未来两周之内再次就叙危机举行会谈。在诸多国家努力通过外交途径解决问题的同时，美国宣布将扩大在叙利亚的军事存在。 (30.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8A%A0%E6%8B%BF%E5%A4%A7%E5%86%B3%E5%AE%9A%E9%80%80%E5%87%BA%E6%89%93%E5%87%BB%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E7%9A%84%E7%A9%BA%E8%A2%AD%E8%A1%8C%E5%8A%A8/a-18794461" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">加拿大决定退出打击"伊斯兰国"的空袭行动</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>刚在竞选中获胜的加拿大侯任总理特鲁多在选战时就已发出类似承诺：要撤走参与多国部队针对"伊斯兰国"展开空袭的加拿大战机。现在特鲁多要将这一承诺付诸实施。 (21.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+此前，美国已向叙利亚派遣过包括50人的特种部队，他们的任务是配合华盛顿支持的反对派，进行地面战斗。</p>
+<p>
+<strong>伊拉克什叶派：来了就打！</strong></p>
+<p>
+来自华盛顿的消息传出后，伊拉克境内多个什叶派穆斯林武装团体周二立即表示，拒绝美国在该国部署兵力，并宣誓将以武力进行打击。他们当中的一个组织的发言人胡塞尼（Jafaar Hussaini）说，"这类的美国军队将是我们打击的首要目标。我们曾经同他们作战，现在也不惜再次开战。"其他受到伊朗支持的什叶派民兵组织也向媒体做出了类似表述。他们说，2003年美国主导发动了对伊拉克的入侵，推翻了萨达姆政权并对伊拉克实施占领，之后，他们失去了对美国的信任。</p>
+<p>
+伊拉克境内的这些民兵组织，协同自愿战斗人员，并在巴格达政府的支持下，形成当地抗击"伊斯兰国"的主力军，而目前对这个盛产石油的国家构成最大威胁的就是所谓的"伊斯兰国"。鉴于俄罗斯在邻国叙利亚的势力逐渐坐大，加上莫斯科插手巴格达的一个包括伊朗和叙利亚在内的安全协调机构，美国担心自己在该地的战略计划将不敌对手，付诸东流。</p>
+
+</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HFZT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北约计划提高土耳其的空防能力</a>
 </h2>
 <p>
@@ -120,6 +171,50 @@ rechts
 <p>
 <p>
 （德国之声中文网）津巴布韦总统穆加贝在机场亲自欢迎来访的中国主席习近平。随后，两人驱车前往穆加贝位于哈拉雷以北约40公里的农场。两位领导人预期会签署包括能源、运输、电信和基础设施领域在内的一系列经合协议。</p>
+<p>
+前津巴布韦驻华大使穆茨万格瓦（Christopher Mutsvangwa）对德新社表示，自西方启动对津巴布韦的制裁以来，中国一直是津巴布韦的全天候朋友，津巴布韦方面期待着在习近平主席的此次为期两天访问中将达成若干协议。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18887766/18887730" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18887730_404,00.jpg" alt="Simbabwe Harare Besuch Xi Jinping" title="习近平在哈拉雷机场受到民众欢迎场面（2015.12.1）"></a>
+<p>习近平在哈拉雷机场受到民众欢迎场面（2015.12.1）</p>
+</div> 
+<p>
+本周三，习近平主席将前往南非访问，并主持在那里举行的中-非合作论坛峰会。</p>
+<p>
+没收约6000个白人农场和侵犯人权行为，使津巴布韦同欧盟和美国的关系受到严重影响。欧美对该国实施禁运、冻结数十名权力人物在境外的资产。</p>
+<p>
+穆加贝寻求同中国建立新联盟，不过，由于津巴布韦前款偿还不力，债务不断增加，北京无意提供更多贷款，以扶持津巴布韦经济。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18887766/17877758" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17877758_404,00.jpg" alt="Mugabe bei Xi 25.08.2014 Peking" title="津巴布韦总统穆加贝2014年曾访华"></a>
+<p>津巴布韦总统穆加贝2014年曾访华</p>
+</div>
+<p>据津巴布韦投资当局称，中国是津巴布韦的最大投资国，2010年至2013年，中国共向该国注资27亿美元。这远高于邻国南非。作为地区超强，南非企业在2003年至2013年10年间向津巴布韦的投资总数为10亿美元。</p>
+<p>
+北京也是哈拉雷德最大贸易伙伴之一，双边年贸易量超过10亿美元。</p>
+<p>
+根据新华社的一篇报道，习近平在抵达哈拉雷发表的讲话中也称，中津两国是"全天候朋友"。</p>
+<p>
+习近平此前出席了联合国气候变化巴黎大会。</p>
+
+</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HFZO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平访问津巴布韦 两国签署多项合作协议</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国主席习近平在抵达该国首都哈拉雷机场时受到21响礼炮欢迎。津巴布韦总统穆加贝在机场亲自欢迎。随后，两人驱车前往穆加贝位于哈拉雷以北约40公里的农场。两位领导人签署了包括能源、运输、电信和基础设施领域在内的共10项经合协议，其中包括扩建这个非洲南部国家最大的热电站，中国进出口银行同意为该项目提供超过10亿美元贷款。</p>
+<p>
+习近平是1996年以来访问津巴布韦的首位中国国家元首。</p>
 <p>
 前津巴布韦驻华大使穆茨万格瓦（Christopher Mutsvangwa）对德新社表示，自西方启动对津巴布韦的制裁以来，中国一直是津巴布韦的全天候朋友，津巴布韦方面期待着在习近平主席的此次为期两天访问中将达成若干协议。</p>
 <div class="picBox	medium
@@ -1106,103 +1201,6 @@ rechts
 "要让元有一天真能与美元并驾齐驱，中国还必须实施大量改革。元必须像美元和欧元那样，完全实现自由交易。而目前，这还很有限。汇率可以在多大程度上浮动，主要还是由国家而不是自由市场决定。"</p>
 <p>
 <em>[摘编自其他媒体的内容，不代表德国之声的立场与观点]</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HF3I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">利益合成"货币蓝"</a>
-</h2>
-<p>
-
-<p>
-（德国之声中文网）《南德意志报》"经济"栏目上的一篇署名文章指出，人民币获得全球主导货币地位将意味着北京在政治上加分。该文试图回答关于美元的统领地位是否由此受到了威胁这一问题。文章强调，西方诸强之所以最终放弃阻挠态度，同意把人民币收入国际储蓄货币蓝，首先是出于政治考量，而这一政治考量又恰正符合北京领导层的需要：</p>
-<p>
-对北京而言，"这事情似乎会成功，可算是挣足了面子。因为，它形象地显示了，过去这些年世界经济所经历的巨大力量移位，不是暂时现象，而将是长期的。同样重要的是：它强调了北京在政治上、经济上及金融市场上打破美国全球统领地位的要求。这个全球第二大经济体不愿再继续承受那个头号经济体所作财政和货币政策决定的结果。</p>
-<p>
-"其实，不仅对中国人，对IWF迄今的重量级国家-美国、日本、德国、法国和英国来说，也是出于此类全局性考虑：这些国家之所以不利用其重量级地位阻挠接纳人民共和国加入这个货币政治精英圈，同样首先是出于政治考量。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18885776/18034154" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18034154_404,00.jpg" alt="China Yuan Währung Geld" title="2016年起，人民币将成为“世界货币”"></a>
-<p>2016年起，人民币将成为“世界货币”</p>
-</div> 
-<p>
-"其一，那些旧有的世界经济秩序的代表希望能促使中国在地位上升的同时承担更多的国际责任，更多参与重要的协调机构。其二，西方希望，相关决定能增强北京内部的改革来力量，自由化政策能由此走上不归路。这一自由化政策的内容包括：市场进一步开放，外国企业获得更好的投资条件，迄今严格管制的货币缓慢松绑。</p>
-<p>
-"这里，西方的利益与北京领导人的利益走到了一起。虽然，下面的每一步经济改革对共产党的无限政治权力诉求来说都意味着风险，但反过来，国家主席习近平亟需一种新的经济增长。迄今，经济增长主要依靠借贷性融资，而现在，要建立在更广泛的基础上。</p>
-<p>
-"为此，除了更强大的金融市场外，他需要更多的外来投资，更多的竞争，更多的全球纽带，以及一种可在全球使用、兑换和接受的货币。"</p>
-<p>
-<b>路程尚长</b></p>
-<p>
-文章指出，为成为一种可自由兑换货币，中国方面还需做出大量艰苦努力：</p>
-<p>
-"最大障碍是：与美元和欧元不同，人民币依然还严格受控，兑换率便是每天由国家规定。……然而，人民币立即全面放开也不是一种选择。根据不同经济情势，此举有可能导致新的投机泡沫，或导致资本流失。"</p>
-<p>
-《明镜》在线"资金"栏目上的一篇文章指出，人民币晋升国际货币"甲级队"，最初可能只具象征意义，因为，此举是否真有实质性意义，需经由未来数年的全球商贸实践证明；而且，人民币成为世界储蓄货币蓝中的第5种货币虽可能标志着美元霸主地位开始走向终结，但整个过程将是长期的，北京尚需实施大量艰巨的改革措施：</p>
-<p>
-"有专家认为，国际货币基金组织的这一步骤是一个时代的转折点，从而是美元统治地位的终结。不过，即使会出现这一情况，至少也不会迅速来临。接纳元虽会在周一宣布，但将从2016年秋季才开始生效。市场有足够时间，为此作好准备。……</p>
-<p>
-"中国如何使元成为世界货币？就像全球贸易一样，中国在金融市场上也追逐这样的目标：挑战美国的领先地位。因此，北京多年来已经周密地推进了把元建构成一种不可小觑的美元的竞争对手。……</p>
-<p>
-"要让元有一天真能与美元并驾齐驱，中国还必须实施大量改革。元必须像美元和欧元那样，完全实现自由交易。而目前，这还很有限。汇率可以在多大程度上浮动，主要还是由国家而不是自由市场决定。"</p>
-
-<p>
-<em>[摘编自其他媒体的内容，不代表德国之声的立场与观点]</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HF3H?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其扣留千余难民</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）土耳其警方在该国爱琴海沿岸暂时扣留了上千名叙利亚人、伊拉克人和阿富汗难民以及3名人贩子。据路透社报道，这是数月来土耳其警方针对偷渡难民采取的最大规模的行动，这些难民被送往一个遣送中心。当地政府告诉媒体，他们当中的一些人将被遣送回乡。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E5%9C%9F%E5%B3%B0%E4%BC%9A%E9%98%BB%E6%AD%A2%E9%9A%BE%E6%B0%91%E6%BD%AE%E4%B8%8E%E6%8F%90%E4%BE%9B%E7%8E%B0%E9%87%91%E5%85%8D%E7%AD%BE%E5%BE%85%E9%81%87/a-18883149" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧土峰会：阻止难民潮与提供现金、免签待遇</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周日土耳其总理前往布鲁塞尔同欧盟国家领导人举行峰会并签署一个行动计划。为解决难民潮问题，欧盟将向土耳其提供30亿欧元的紧急援助和对申根国家免签入境，以及重新启动搁置已久的土耳其入盟谈判。 (29.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E5%B0%86%E9%9A%BE%E6%B0%91%E6%8B%92%E4%B9%8B%E9%97%A8%E5%A4%96%E4%B8%8D%E8%83%BD%E8%A7%A3%E5%86%B3%E9%97%AE%E9%A2%98/a-18877520" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0"> 默克尔：将难民拒之门外不能解决问题</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>最近几天，反对党对默克尔难民政策的赞扬声似乎多于她所在的联盟党。尽管如此，默克尔仍然坚持其立场。
-(26.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E5%8D%B1%E6%9C%BA%E8%BF%99%E4%B8%AA%E5%86%AC%E5%A4%A9%E4%BC%9A%E5%BE%88%E5%86%B7/a-18868465" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">难民危机：这个冬天会很冷</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国多地已经迎来入冬第一场雪。难民人数今冬可能不降反升。除了严寒之外，德国政府在难民政策上面临诸多考验。绿党主席也明确表示，不是每个人都能留下来。 (23.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-安卡拉政府在周日的欧土峰会上作出承诺，不再让难民潮毫无阻拦地前往西欧；那些不符合难民条件的人不能从土耳其出境前往欧洲，并收留被拒绝的避难者。土耳其还答应更好地维护海岸边界，同人贩子及其蛇头作坚决的斗争。</p>
-<p>
-作为回报，土耳其从欧盟得到30亿欧元的资金用于改善220万外国难民的处境，并从明年10月开始土耳其公民可免签进入进入申根区。此外，安卡拉的入盟进程也会加速进行。</p>
-<p>
-据联合国难民署的估计，仅在今年内就至少有80万叙利亚人和利比亚人为躲避内战，经过土耳其、地中海抵达希腊，再经过巴尔干国家前往德国或瑞典。数百名难民已葬身凶险的地中海，其中很多是儿童。</p>
-<p>
-周一（2015.11.30）在希腊沿海城市勒斯伯斯（Lesbos）附近，一艘葡萄牙水手驾驶的欧盟救生船营救了25名儿童和27名成年人。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
