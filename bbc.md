@@ -81,7 +81,7 @@
 </h2>
 <p>中国国家主席习近平抵达津巴布韦展开国事访问,是近年来到访的最重量级外国元首。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151201_skorea_china_fta" target="bbc-mirror">韩国国会批准与中国的自由贸易协定</a>
 </h2>
@@ -129,13 +129,13 @@
 </h2>
 <p>站台上的美食，车厢中的人情，也都要成历史了。印度这段窄轨铁路沿途风光无限、仍然是当地人的“生命线”，为什么说关就关？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151201_beijing_air_pollution" target="bbc-mirror">北京持续重度雾霾　网民：“北京没了”</a>
 </h2>
 <p>中国北京持续遭遇今年以来最严重空气污染，周二测得超出安全标准35倍的PM2.5浓度。数千座工厂停工，超过30航班受影响，各级学校停止户外活动。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
