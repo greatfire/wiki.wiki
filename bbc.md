@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151201_china_manchester_city" target="bbc-mirror">中国财团买进曼城足球俱乐部13%股权</a>
+</h2>
+<p>华人文化产业基金联手中信资本以4亿美元收购曼城俱乐部母公司城市足球集团13%的股份。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151201_uk_immigration" target="bbc-mirror">分析：如何解读英国第三季度移民数据</a>
 </h2>
 <p>英国移民局日前发布了2015年第三季度英国签证官方数据，数据包括全球范围内的全部英国签证类型。</p>
@@ -130,12 +136,6 @@
 <p>中国海峡关系协会会长陈德铭周一率团访问台湾，将参观八个县市，为期七天六夜。周二行程聚焦于老人安养和文化创意产业。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151201_china_official_pmi_nov" target="bbc-mirror">中国11月官方制造业PMI再创新低</a>
-</h2>
-<p>11月份中国制造业官方PMI为49.6%，比上月回落0.2个百分点。创2012年8月以来新低，且连续四个月保持在临界点50以下。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
