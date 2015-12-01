@@ -45,7 +45,7 @@
 </h2>
 <p>英国环保非政府组织在巴黎气候大会期间发布报告称，中国绿色转变是这次巴黎气候峰会可能成功的一个关键因素。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151201_vid_100w_chinese_women_debate" target="bbc-mirror">视频讨论：21世纪中国女性地位</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>英国移民局日前发布了2015年第三季度英国签证官方数据，数据包括全球范围内的全部英国签证类型。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_mao_letter_auction" target="bbc-mirror">伦敦将拍卖毛泽东致艾德礼英文信函</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>繁忙都市香港，工作、教育、妈妈，各种角色对女性带来怎样的挑战，她们又是从中如何寻找平衡？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151201_vid_beijing_smog" target="bbc-mirror">视频：北京持续空气污染PM2.5严重超标</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>英国首相卡梅伦将要求内阁批准周三在议会就空袭叙利亚IS武装问题展开一天的特别辩论并投票表决。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151201_press_sdr_paris_pm2d5" target="bbc-mirror">英媒：人民币纳入SDR·北京德里雾霾</a>
 </h2>
 <p>英国各大报章报道主要围绕人民币获得IMF特别提款权资格，以及有关巴黎气候大会和中国未来是否能成功走出低碳发展之路等话题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151201_coc_books" target="bbc-mirror">大家谈中国：对图书的尊重</a>
 </h2>
