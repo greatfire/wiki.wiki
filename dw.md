@@ -71,6 +71,50 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1HFZO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平抵津巴布韦访问 两国签署多项合作协议</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国主席习近平在抵达该国首都哈拉雷机场时受到21响礼炮欢迎。津巴布韦总统穆加贝在机场亲自欢迎。随后，两人驱车前往穆加贝位于哈拉雷以北约40公里的农场。两位领导人签署了包括能源、运输、电信和基础设施领域在内的共10项经合协议，其中包括扩建这个非洲南部国家最大的热电站，中国进出口银行同意为该项目提供超过10亿美元贷款。</p>
+<p>
+习近平是1996年以来访问津巴布韦的首位中国国家元首。</p>
+<p>
+前津巴布韦驻华大使穆茨万格瓦（Christopher Mutsvangwa）对德新社表示，自西方启动对津巴布韦的制裁以来，中国一直是津巴布韦的全天候朋友，津巴布韦方面期待着在习近平主席的此次为期两天访问中将达成若干协议。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18887766/18887730" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18887730_404,00.jpg" alt="Simbabwe Harare Besuch Xi Jinping" title="习近平在哈拉雷机场受到民众欢迎场面（2015.12.1）"></a>
+<p>习近平在哈拉雷机场受到民众欢迎场面（2015.12.1）</p>
+</div> 
+<p>
+本周三，习近平主席将前往南非访问，并主持在那里举行的中-非合作论坛峰会。</p>
+<p>
+没收约6000个白人农场和侵犯人权行为，使津巴布韦同欧盟和美国的关系受到严重影响。欧美对该国实施禁运、冻结数十名权力人物在境外的资产。</p>
+<p>
+穆加贝寻求同中国建立新联盟，不过，由于津巴布韦前款偿还不力，债务不断增加，北京无意提供更多贷款，以扶持津巴布韦经济。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18887766/17877758" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17877758_404,00.jpg" alt="Mugabe bei Xi 25.08.2014 Peking" title="津巴布韦总统穆加贝2014年曾访华"></a>
+<p>津巴布韦总统穆加贝2014年曾访华</p>
+</div>
+<p>据津巴布韦投资当局称，中国是津巴布韦的最大投资国，2010年至2013年，中国共向该国注资27亿美元。这远高于邻国南非。作为地区超强，南非企业在2003年至2013年10年间向津巴布韦的投资总数为10亿美元。</p>
+<p>
+北京也是哈拉雷德最大贸易伙伴之一，双边年贸易量超过10亿美元。</p>
+<p>
+根据新华社的一篇报道，习近平在抵达哈拉雷发表的讲话中也称，中津两国是"全天候朋友"。</p>
+<p>
+习近平此前出席了联合国气候变化巴黎大会。</p>
+
+</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HFZO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平抵津巴布韦访问</a>
 </h2>
 <p>
@@ -161,7 +205,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFT9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本计划在争议岛礁附近部署军队</a>
 </h2>
@@ -591,7 +635,7 @@ rechts
 德国国防部长冯德莱恩说："包含阿萨德在内的未来是不存在的。与阿萨德领导的军队的合作也是不存在的。"她强调说，大马士革政权迟早有一天要对用"集束炸弹和毒气"戕害自己人民的行为负责。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFFu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国智库：人民币“入篮”不是正确决定</a>
 </h2>
@@ -1159,81 +1203,6 @@ rechts
 <p>
 周一（2015.11.30）在希腊沿海城市勒斯伯斯（Lesbos）附近，一艘葡萄牙水手驾驶的欧盟救生船营救了25名儿童和27名成年人。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HEcs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币“入篮”与中国货币国际化</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 如果会议决定将人民币纳入特别提款权一揽子货币，人民币便会成为像美元、日元、欧元、英镑一样的国际储备货币。根据国际货币基金组织的规定，一国货币要被纳入特别提款权中，必须符合可自由使用这一前提，且其发行国也必须是全球最重要的出口国之一。总裁拉加德(Christine Lagarde)此前曾表示，人民币已经满足了这些前提。而在11月初，美国财长雅各布·卢(Jacob Lew)也对中国副总理汪洋许诺说，只要中国货币符合国际货币基金组织的标准，美国支持人民币被纳入特别提款权一揽子货币。</p>
-<p>
-路透社在其报道中援引多名市场分析人士指出，这是人民币国际化进程中的重要一步。一旦人民币成为了自主的国际性货币，中国就不再需要为了金融安全而储备巨额外汇，这些资金就可以用来投资。此外，国际化的人民币还有助于进一步开放中国市场，吸引全球的人民币资产前来储蓄。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%B3%E4%BA%8E%E4%BA%BA%E6%B0%91%E5%B8%81%E5%85%A5%E7%AF%AE-%E4%BD%A0%E4%B8%8D%E5%BE%97%E4%B8%8D%E7%9F%A5%E7%9A%84%E5%85%AD%E4%BB%B6%E4%BA%8B/a-18884068" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">关于人民币“入篮” 你不得不知的六件事</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>国际货币基金组织执行董事会将讨论人民币加入特别提款权的相关事宜。如果不出意外，人民币将正式成为第五种世界储备货币。对全球经济格局来说，会产生怎样的影响呢？ (30.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BA%BA%E6%B0%91%E5%B8%81%E8%87%AA%E7%94%B1%E5%85%91%E6%8D%A2%E5%B0%86%E5%86%99%E5%85%A5%E5%8D%81%E4%B8%89%E4%BA%94/a-18824179" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">人民币自由兑换将写入“十三五”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>根据中国媒体公布的有关十三五规划的最新文件，中国计划到2020年实现人民币的自由兑换。 (03.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E7%A7%B0%E4%BA%BA%E6%B0%91%E5%B8%81%E5%8D%87%E5%80%BC%E6%98%AF%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%88%90%E5%8A%9F%E8%BD%AC%E5%9E%8B%E7%9A%84%E5%85%B3%E9%94%AE/a-18792545" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国称人民币升值是中国经济成功转型的关键 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国近日再次呼吁中国，让人民币继续升值，称这对于这个世界第二大经济体具有关键作用，有利于中国经济的成功转型。 (20.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BA%BA%E6%B0%91%E5%B8%81%E5%9B%BD%E9%99%85%E5%8C%96%E6%8C%87%E6%97%A5%E5%8F%AF%E5%BE%85/a-18774444" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">人民币国际化指日可待</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国是世界第二大经济体和世界出口冠军。多年来，北京政府一直致力于让人民币跻身世界最重要货币之列。国际货币基金组织在利马举行秋季年会之际，中国将进一步明确这一发展方向。
-(10.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<strong>国际化是“因”，SDR入篮是“果”</strong></p>
-<p>
-华东师范大学金融问题专家黄泽民教授则认为，上述观点“半对半错”。他说，一方面，拥有了自己的国际化货币后，中国确实就不再需要常年储备高额的外汇了，“但是纳入IMF特别提款权一揽子货币这件事其实不如想像中的那么重要；固然这对公众的心理有着正面的影响，但是决定‘入篮’的是人民币的国际地位，而决定人民币地位的，则是中国经济的总体国际地位。”</p>
-<p>
-而华东理工大学的宏观经济学者沈凌博士并不完全同意黄泽民教授的观点。他指出，人民币“入篮”，确实是象征意义大于实际意义，但是这一象征意义不容小觑。“一方面，SDR在全球央行储备中的占比不到3%，另一方面，它能够向市场发送一个非常重要的信号。一旦人民币真正确立了国际流通、储备货币的地位，各国央行的外汇储备中，都会将一定比例的储备转化为人民币。当然这是一个长期的趋势，不是两三个月内就会立刻发生的。”</p>
-<p>
-黄泽民教授则强调，不少媒体在“喧嚣”中弄反了因果关系：“不是‘入篮’推动国际化，而是人民币国际化推动‘入篮’。”他认为，人民币目前已经很大程度上实现了自由兑换，“对于一般的企业和个人而言，换汇几乎已经没有阻碍。当然，现在针对一些资本项，依然存在管制，但这只是局限在金融领域。” </p>
-<div class="picBox	medium
-
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,6364575_4,00.jpg" alt="Flash-Galerie Jahresrückblick Wirtschaft 2010" title="相比人民币，跨国企业现在依然更愿意持有美元。但长期来看这一情况会发生转变。"><p>相比人民币，跨国企业现在依然更愿意持有美元。但长期来看这一情况会发生转变。</p>
-</div> <p>
-<strong>有利有弊 利大于弊</strong></p>
-<p>
-而这恰恰是沈凌认为人民币国际化进程尚有所缺失的地方。“尽管中国的出口贸易量已经非常高，但是资本账户的开放度却非常低。资本项管制一方面能为我们应对国际金融危机竖立‘防火墙’，但是其代价却是人民币国际化进程受阻。”</p>
-<p>
-沈凌还指出，虽然国际货币基金组织就SDR一揽子货币设定的“可自由使用”之前提人民币尚未完全满足，但“正如当初加入世贸组织一样，这可以倒逼我们改革。”</p>
-<p>
-沈凌对德国之声表示，人民币国际化“有利有弊”，但是长期来看必然是利大于弊。“国际化的人民币，可以成为各国央行的储备货币、国际贸易的支付货币。中国的很多对外贸易，就可以直接用人民币计价，而无须再去用美元、欧元等第三方货币，让欧美不出力却得好处。”</p>
 </p>
 <p>
 	<small> ============== 1天前</small>

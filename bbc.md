@@ -87,7 +87,7 @@
 </h2>
 <p>中国国家主席习近平抵达津巴布韦展开国事访问,是近年来到访的最重量级外国元首。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151201_skorea_china_fta" target="bbc-mirror">韩国国会批准与中国的自由贸易协定</a>
 </h2>
