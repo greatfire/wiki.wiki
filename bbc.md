@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_cuba_doctors" target="bbc-mirror">古巴恢复旅游许可令限制医生出国防人才外流</a>
+</h2>
+<p>古巴为了 防止人才外流，恢复实施旅游许可令，限制医生离开该国前往美国或者其它国家工作。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151201_syria_corbyn" target="bbc-mirror">叙利亚空袭：科尔宾称法美应侧重和平方案</a>
 </h2>
 <p>英国工党领袖科尔宾对BBC表示，法国和美国应该把“努力放在”为叙利亚内战找出和平的解决方案。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>苏富比拍卖行宣布，拟拍卖一封由毛泽东写给英国工党首相艾德礼的打印信件，信纸上清晰可见当时毛泽东和朱德的亲笔签名。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151201_uk_china_conductor_xiang_zhang" target="bbc-mirror">BBC有史以来首聘华裔首席指挥</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151201_coc_books" target="bbc-mirror">大家谈中国：对图书的尊重</a>
 </h2>
 <p>习总的中国梦，要把中国治理得成为世界的先进大国，应该先把书禁 ，言禁深化改革了。才能有真正的先进中国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151201_fooc_india_railway" target="bbc-mirror">记者来鸿：“被退休”的浪漫小火车</a>
-</h2>
-<p>站台上的美食，车厢中的人情，也都要成历史了。印度这段窄轨铁路沿途风光无限、仍然是当地人的“生命线”，为什么说关就关？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
