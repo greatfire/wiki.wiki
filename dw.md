@@ -120,7 +120,7 @@
 在12月1日的会议上，加拿大外长迪翁（Stephane Dion）表示"支持土耳其"。德国和丹麦均向驻扎在地中海东部的北约舰队派遣了军舰。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFZO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平抵津巴布韦访问 两国签署多项合作协议</a>
 </h2>
@@ -784,7 +784,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFE9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">气候谈判博弈开始  达成协议并非无望</a>
 </h2>
@@ -1005,7 +1005,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFBV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国制造业PMI创三年来新低</a>
 </h2>
