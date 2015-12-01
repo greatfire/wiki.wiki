@@ -17,7 +17,19 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151201_china_imf_rmb_sdr" target="bbc-mirror">分析：人民币入篮占第三大权重说明了什么</a>
+</h2>
+<p>国际货币基金组织（IMF）执行董事会11月30日决定将人民币纳入特别提款权（SDR）货币篮子，生效日期为2016年10月1日。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_paris_japan_china_abe_xi" target="bbc-mirror">巴黎“习安会”推进改善关系意向共有</a>
+</h2>
+<p>正在法国巴黎出席气候峰会的日本首相安倍晋三巴黎时间周一（11月30日）下午主动向会场上的中国国家主席习近平打招呼，于是实现了约4分钟的“站立交谈”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_paris_japan_china_abe_xi" target="bbc-mirror">巴黎“习安会”达成推进改善关系共识</a>
 </h2>
 <p>正在法国巴黎出席气候峰会的日本首相安倍晋三巴黎时间周一（11月30日）下午主动向会场上的中国国家主席习近平打招呼，于是实现了约4分钟的“站立交谈”。</p>
 <p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151130_vid_china_smog" target="bbc-mirror">视频：北京严重雾霾 当局发橙色预警</a>
 </h2>
 <p>中国首都北京继续受到严重雾霾污染，官方空气质量指数处于严重水平。BBC北京记者站拍下了市面情况。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/11/151130_cr_chinese_foreign_policy" target="bbc-mirror">点评中国：中国对外政策的内部视野</a>
-</h2>
-<p>中国的传统政治学有浓厚历史保守的思维特色。应对新危机的现实政策往往以复兴旧物的修辞推出。 这一基本特征和趋势短期不会改变。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151130_cant_sciworld_audio" target="bbc-mirror">节目重温：科技天地（粤语）</a>
-</h2>
-<p>节目重温：科技天地（粤语）</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
