@@ -32,7 +32,7 @@
 </h2>
 <p>巴黎袭击发生仅两周后，法国已经开始全力备战另一个安全挑战：近5万名访客和147位国家元首陆续抵达巴黎，参加巴黎气候大会。                Patrick Chappatte                                巴黎恐怖袭击事件发生两周后，法国正在备战举办气候变化领域的全球性大型会议——巴黎气候大会。相关文章:巴黎气候大会开幕， 多国领袖表态纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151201/cc01climate-responses/" target="nyt-mirror">气候大会来了，讲讲你对中国环境的看法</a>
 </h2>
@@ -57,6 +57,12 @@
 <p>奥巴马承认美国在制造气候问题上负有责任，承诺将履行职责应对问题，并敦促各国加入这一行列。开幕前奥巴马与习近平举行会谈，称将推进气候大会达成目标。                Stephen Crowley/The New York Times                周一，联合国气候大会开幕前，奥巴马和习近平在巴黎附近的勒布尔热举行双边会谈。                                    Stephen Crowley/The New York Times                    周日晚上，奥巴马在奥朗德和巴黎市长安妮·希达尔戈的陪同下，为11月1...</p>
 <p>
 	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20151201/c01virginia-reader/" target="nyt-mirror">记者枪击案引枪支法争议</a>
+</h2>
+<p>美国记者枪杀案发生后，遇害者父亲在媒体上呼吁对枪支使用实施更加严格的管控。凶手的精神状况成为关注焦点，同时引发两党争论。(翻译：Alton Cheung)                Paul J. Richards/Agence France-Presse — Getty Images                周四，一位WDBJ电视台气象播报员来到在电视台大门前所设立的纪念点，悼念前一天遇害的两位同事。                维吉尼亚州洛亚诺克市—一天前遇害记者的同事们于星期四早上带着满腔悲伤回到他们的工作单位。他们透过互相的依赖去获得心灵上的支持，但他们因不能确定外出采访是...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151201/c01climate-price/" target="nyt-mirror">碳应该有一个全球价格吗？</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151130/t30firstwords/" target="nyt-mirror">生活在“灰色地带”的西方穆斯林</a>
 </h2>
 <p>人们感到害怕的时候，生活在灰色地带的穆斯林就成了靶子。政客和学者不仅不谴责这种仇恨，反而煽动它，让灰色地带越来越小。在西方世界做一名穆斯林，就要常常接受审判。                Illustration by Javier Jaén                                几个月前，在亚利桑那州的斯科茨代尔，我向一群读者朗诵了自己最新创作的小说选段。在随后的讨论环节，一位女士让我谈谈在摩洛哥的成长经历。我告诉自己，读者既然来聆听一部作品，想要了解作者是很正常的事。我仍然这么想，即使是在话题转移到了伊斯兰教，甚至是伊斯兰国(ISIS)之后。终于，另一名女士举起手...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/books/20151130/t30notablebooks/" target="nyt-mirror">《纽约时报》2015年度图书100本</a>
-</h2>
-<p>《纽约时报书评》的编辑们评选出了2015年的100本图书，其中包括斯大林女儿的传记，一本以北京出租车司机为主人公的小说，以及大富翁这款游戏背后的真实故事。                João Fazenda                                                    João Fazenda                                                            João Fazenda                                        本年度最佳虚构、诗歌和非虚构类图书，由...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
