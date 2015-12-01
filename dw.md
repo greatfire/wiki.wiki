@@ -66,7 +66,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFZT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北约计划提高土耳其的空防能力</a>
 </h2>
@@ -647,7 +647,7 @@ rechts
 此外，在年轻化成为艾滋病新趋势的当今，已有学生感染者被迫休学。据官方报道，今年1月到10月，中国15至24岁的群体中，有1.4万人感染艾滋病，与去年同期增长了10%。这也是中国防艾道路上面临的一道新的难题。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFHt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海仲裁案结束听证 2016年做出裁决</a>
 </h2>

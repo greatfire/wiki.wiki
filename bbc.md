@@ -75,7 +75,7 @@
 </h2>
 <p>苏富比拍卖行宣布，拟拍卖一封由毛泽东写给英国工党首相艾德礼的打印信件，信纸上清晰可见当时毛泽东和朱德的亲笔签名。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151201_uk_china_conductor_xiang_zhang" target="bbc-mirror">BBC有史以来首聘华裔首席指挥</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>站台上的美食，车厢中的人情，也都要成历史了。印度这段窄轨铁路沿途风光无限、仍然是当地人的“生命线”，为什么说关就关？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
