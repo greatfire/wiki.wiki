@@ -81,7 +81,7 @@
 </h2>
 <p>韩国国会表决通过了韩中自由贸易协定批准案，将给韩国带来更多的出口机会，但中国廉价产品的涌入也将冲击韩国农渔产业。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_germany_syria_military" target="bbc-mirror">德国内阁决定军事参与打击“伊斯兰国”</a>
 </h2>
