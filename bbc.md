@@ -57,7 +57,7 @@
 </h2>
 <p>日本媒体说，尽管受到国际社会的反对，但日本捕鲸船队仍然出发前往南极海域，展开引发争议的一年一度的“科研捕鲸”活动。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151201_taiwan_china_meeting_softpower" target="bbc-mirror">海协会长陈德铭访台七天六夜考察台湾“软实力”　</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>中美高级别官员将遵照两国于九月份签署的一项双边反黑客协议，准备在华盛顿举行网络安全对话的第一轮会晤。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_world_russia_turkey_oil" target="bbc-mirror">俄国指土耳其“为IS石油交易击落俄战机”</a>
 </h2>
