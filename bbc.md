@@ -27,7 +27,7 @@
 </h2>
 <p>英国环保非政府组织在巴黎气候大会期间发布报告称，中国绿色转变是这次巴黎气候峰会可能成功的一个关键因素。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151201_vid_china_climate_impact" target="bbc-mirror">视频：中国改变对气候变化的立场</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>英国移民局日前发布了2015年第三季度英国签证官方数据，数据包括全球范围内的全部英国签证类型。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_mao_letter_auction" target="bbc-mirror">伦敦将拍卖毛泽东致艾德礼英文信函</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>繁忙都市香港，工作、教育、妈妈，各种角色对女性带来怎样的挑战，她们又是从中如何寻找平衡？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151201_vid_beijing_smog" target="bbc-mirror">视频：北京持续空气污染PM2.5严重超标</a>
 </h2>
