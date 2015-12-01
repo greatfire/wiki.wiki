@@ -81,7 +81,7 @@
 </h2>
 <p>中国海峡关系协会会长陈德铭周一率团访问台湾，将参观八个县市，为期七天六夜。周二行程聚焦于老人安养和文化创意产业。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151201_china_official_pmi_nov" target="bbc-mirror">中国11月官方制造业PMI再创新低</a>
 </h2>
