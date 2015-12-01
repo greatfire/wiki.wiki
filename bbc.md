@@ -33,7 +33,7 @@
 </h2>
 <p>德国联邦内阁决定军事参与打击叙利亚的“伊斯兰国”极端组织，将向该地区派出一架旋风侦察机，一艘护卫舰和1200人的部队。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151201_video_100w_hongkong_mum_life" target="bbc-mirror">视频：角色与挑战——香港妈妈繁忙的一天</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>英国首相卡梅伦将要求内阁批准周三在议会就空袭叙利亚IS武装问题展开一天的特别辩论并投票表决。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151201_press_sdr_paris_pm2d5" target="bbc-mirror">英媒：人民币纳入SDR·北京德里雾霾</a>
 </h2>
 <p>英国各大报章报道主要围绕人民币获得IMF特别提款权资格，以及有关巴黎气候大会和中国未来是否能成功走出低碳发展之路等话题。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151201_coc_books" target="bbc-mirror">大家谈中国：对图书的尊重</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>俄罗斯总统普京表示，他与美国总统奥巴马就如何推动以政治方案解决叙利亚危机达成谅解，但土耳其击落俄国战机的举动妨碍在打击极端组织方面的合作。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_world_china_us_cyber_talks" target="bbc-mirror">中美举行高级别对话  打击网络犯罪</a>
 </h2>
