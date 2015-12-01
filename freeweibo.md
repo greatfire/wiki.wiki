@@ -42,7 +42,7 @@
 </h2>
 <p>http://t.cn/RUR1kUk 跟紧@简单行b 防走丢</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3915008230922378" target="freeweibo-mirror">SPAM 加入潮 .流一族~</a>
 </h2>
@@ -66,7 +66,7 @@
 </h2>
 <p>王市长啥时退休？//@张国庆看天下:军令状[沙尘暴][沙尘暴][沙尘暴]</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3914977632756612" target="freeweibo-mirror">【2014年北京市长王安顺曾向国务院立治霾"生死状"：治不好…</a>
 </h2>
