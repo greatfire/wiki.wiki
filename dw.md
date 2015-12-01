@@ -17,6 +17,102 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HFZT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北约计划提高土耳其的空防能力</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）北约秘书长施托尔滕贝格（Jens Stoltenberg）周二在布鲁塞尔表示，该组织正在考虑加强土耳其的防务能力。作为有28个成员国的政治军事联盟的领导人，施托尔滕贝格强调，此举同土耳其不久前击落一架俄罗斯战机没有关系，不过他在讲话中没有透露正在考虑的新措施中包括哪些内容，但他表示，北约多年来一直在帮助土耳其提高空中防务能力。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%B0%86%E6%B4%BE%E7%8B%82%E9%A3%8E%E4%BE%A6%E5%AF%9F%E6%88%98%E6%9C%BA%E5%8F%82%E4%B8%8E%E6%89%93%E5%87%BB%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD/a-18878685" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国将派狂风侦察战机参与打击"伊斯兰国"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国国防部长冯·德·莱恩周日在联盟党、社民党议会党团召开特别会议后表示，联邦政府做出“艰难但正确且必要的决定”：联邦国防军派遣狂风侦察战机参与打击恐怖组织"伊斯兰国"的军事行动。 (26.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E7%BA%A6%E7%A7%B0%E4%BF%84%E6%88%98%E6%9C%BA%E7%A1%AE%E6%9B%BE%E4%BE%B5%E5%85%A5%E5%9C%9F%E8%80%B3%E5%85%B6%E9%A2%86%E7%A9%BA/a-18874237" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北约称俄战机确曾侵入土耳其领空</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>北约在布鲁塞尔召开特别会议，对成员国土耳其表达了团结之心。 (24.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BF%84%E6%88%98%E6%9C%BA%E8%A2%AB%E5%9C%9F%E8%80%B3%E5%85%B6%E5%87%BB%E8%90%BD-%E6%99%AE%E4%BA%AC%E7%A7%B0%E8%BF%99%E6%98%AF%E8%83%8C%E5%90%8E%E6%8D%85%E4%B8%80%E5%88%80/a-18870637" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄战机被土耳其击落 普京称“这是背后捅一刀”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其空军周二击落了一架俄罗斯战机，引发莫斯科严厉谴责。北约就此在当日下午召开紧急会议。叙利亚反叛力量称，两名跳伞逃生飞行员中的一名已死。 (24.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+北约目前正在寻求同俄罗斯在打击"伊斯兰国"事宜上进行合作。北约秘书长说，"早在击落军机事件上周发生前，我们就谈论过援助土耳其的必要性。目前的焦点是，我们怎样使土俄紧张局势得以缓解。"</p>
+<p>
+目前，北约28个国家的外长正在布鲁塞尔举行为期两天的会议，主要议题是叙利亚内战、乌克兰、俄罗斯以及阿富汗的未来计划。北约急需做出决定，填补德国和美国撤出爱国者导弹防御系统后出现的空缺。德国国防军空军在土耳其南部靠近叙利亚的边界地带部署了这个被称作"主动防御"的导弹系统，这个北约领导的项目开始于2012年，德国联邦议院做出的授权截止到今年年底。今年8月中旬，联邦国防军决定不再向议会提出延长这一海外作战项目的申请。德、美撤离后，西班牙将是北约唯一在该地保留导弹系统的国家。数年前部署这类导弹的考量是，在土叙边境防御叙利亚战火燃及土耳其境内。</p>
+<p>
+面对目前的局势，施托尔滕贝格表示，"我们谈及怎样扩大土耳其的空中防务以及急需执行以往的既定计划。"</p>
+<p>
+俄罗斯战机遭到土耳其击落后，莫斯科拒绝同安卡拉举行谈判。上周俄罗斯称已将先进的S-400空中防御系统部署在了位于叙利亚境内拉塔基亚军事基地。该系统可以拦截并击毁400公里之内的导弹以及飞机。</p>
+<p>
+直至目前，美国在土耳其部署了F-15战机，英国答应将向该地派遣飞机。</p>
+<p>
+在12月1日的会议上，加拿大外长迪翁（Stephane Dion）表示"支持土耳其"。德国和丹麦均向驻扎在地中海东部的北约舰队派遣了军舰。</p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HFZO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平抵津巴布韦访问</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）津巴布韦总统穆加贝在机场亲自欢迎来访的中国主席习近平。随后，两人驱车前往穆加贝位于哈拉雷以北约40公里的农场。两位领导人预期会签署包括能源、运输、电信和基础设施领域在内的一系列经合协议。</p>
+<p>
+前津巴布韦驻华大使穆茨万格瓦（Christopher Mutsvangwa）对德新社表示，自西方启动对津巴布韦的制裁以来，中国一直是津巴布韦的全天候朋友，津巴布韦方面期待着在习近平主席的此次为期两天访问中将达成若干协议。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18887766/18887730" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18887730_404,00.jpg" alt="Simbabwe Harare Besuch Xi Jinping" title="习近平在哈拉雷机场受到民众欢迎场面（2015.12.1）"></a>
+<p>习近平在哈拉雷机场受到民众欢迎场面（2015.12.1）</p>
+</div> 
+<p>
+本周三，习近平主席将前往南非访问，并主持在那里举行的中-非合作论坛峰会。</p>
+<p>
+没收约6000个白人农场和侵犯人权行为，使津巴布韦同欧盟和美国的关系受到严重影响。欧美对该国实施禁运、冻结数十名权力人物在境外的资产。</p>
+<p>
+穆加贝寻求同中国建立新联盟，不过，由于津巴布韦前款偿还不力，债务不断增加，北京无意提供更多贷款，以扶持津巴布韦经济。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18887766/17877758" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17877758_404,00.jpg" alt="Mugabe bei Xi 25.08.2014 Peking" title="津巴布韦总统穆加贝2014年曾访华"></a>
+<p>津巴布韦总统穆加贝2014年曾访华</p>
+</div>
+<p>据津巴布韦投资当局称，中国是津巴布韦的最大投资国，2010年至2013年，中国共向该国注资27亿美元。这远高于邻国南非。作为地区超强，南非企业在2003年至2013年10年间向津巴布韦的投资总数为10亿美元。</p>
+<p>
+北京也是哈拉雷德最大贸易伙伴之一，双边年贸易量超过10亿美元。</p>
+<p>
+根据新华社的一篇报道，习近平在抵达哈拉雷发表的讲话中也称，中津两国是"全天候朋友"。</p>
+<p>
+习近平此前出席了联合国气候变化巴黎大会。</p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HFWy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：    中国外交政策的"新"与"不新"</a>
 </h2>
 <p>
@@ -1138,130 +1234,6 @@ rechts
 沈凌还指出，虽然国际货币基金组织就SDR一揽子货币设定的“可自由使用”之前提人民币尚未完全满足，但“正如当初加入世贸组织一样，这可以倒逼我们改革。”</p>
 <p>
 沈凌对德国之声表示，人民币国际化“有利有弊”，但是长期来看必然是利大于弊。“国际化的人民币，可以成为各国央行的储备货币、国际贸易的支付货币。中国的很多对外贸易，就可以直接用人民币计价，而无须再去用美元、欧元等第三方货币，让欧美不出力却得好处。”</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HEcs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币“入篮”的多重意义</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 国际货币基金组织执行董事会议决定将人民币纳入特别提款权货币篮，2016年起生效。人民币由此成为像美元、日元、欧元、英镑一样的“世界货币”—国际储备货币。</p>
-<p>
-国际货币基金总裁拉加德(Christine Lagarde)在决定做出后表示，这是中国经济融入全球金融体系过程中的一个重要里程碑。</p>
-<p>
-会前，这位前法国财长曾表示，人民币已经满足了必须的前提。而在11月初，美国财长雅各布·卢(Jacob Lew)也对中国副总理汪洋许诺说，只要中国货币符合国际货币基金组织的标准，美国支持人民币被纳入特别提款权一揽子货币。</p>
-
-<div class="picBox	medium
-
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,6364575_4,00.jpg" alt="Flash-Galerie Jahresrückblick Wirtschaft 2010" title="相比人民币，跨国企业现在依然更愿意持有美元。但长期来看这一情况会发生转变。"><p>相比人民币，跨国企业现在依然更愿意持有美元。但长期来看这一情况会发生转变。</p>
-</div>
-<p>根据国际货币基金组织的规定，一国货币要被纳入特别提款权中，必须符合可自由使用这一前提，且其发行国也必须是全球最重要的出口国之一。</p>
-<p>
-路透社在其报道中援引多名市场分析人士指出，这是人民币国际化进程中的重要一步。一旦人民币成为了自主的国际性货币，中国就不再需要为了金融安全而储备巨额外汇，这些资金就可以用来投资。此外，国际化的人民币还有助于进一步开放中国市场，吸引全球的人民币资产前来储蓄。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%B3%E4%BA%8E%E4%BA%BA%E6%B0%91%E5%B8%81%E5%85%A5%E7%AF%AE-%E4%BD%A0%E4%B8%8D%E5%BE%97%E4%B8%8D%E7%9F%A5%E7%9A%84%E5%85%AD%E4%BB%B6%E4%BA%8B/a-18884068" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">关于人民币“入篮” 你不得不知的六件事</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>国际货币基金组织执行董事会将讨论人民币加入特别提款权的相关事宜。如果不出意外，人民币将正式成为第五种世界储备货币。对全球经济格局来说，会产生怎样的影响呢？ (30.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BA%BA%E6%B0%91%E5%B8%81%E8%87%AA%E7%94%B1%E5%85%91%E6%8D%A2%E5%B0%86%E5%86%99%E5%85%A5%E5%8D%81%E4%B8%89%E4%BA%94/a-18824179" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">人民币自由兑换将写入“十三五”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>根据中国媒体公布的有关十三五规划的最新文件，中国计划到2020年实现人民币的自由兑换。 (03.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E7%A7%B0%E4%BA%BA%E6%B0%91%E5%B8%81%E5%8D%87%E5%80%BC%E6%98%AF%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%88%90%E5%8A%9F%E8%BD%AC%E5%9E%8B%E7%9A%84%E5%85%B3%E9%94%AE/a-18792545" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国称人民币升值是中国经济成功转型的关键 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国近日再次呼吁中国，让人民币继续升值，称这对于这个世界第二大经济体具有关键作用，有利于中国经济的成功转型。 (20.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BA%BA%E6%B0%91%E5%B8%81%E5%9B%BD%E9%99%85%E5%8C%96%E6%8C%87%E6%97%A5%E5%8F%AF%E5%BE%85/a-18774444" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">人民币国际化指日可待</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国是世界第二大经济体和世界出口冠军。多年来，北京政府一直致力于让人民币跻身世界最重要货币之列。国际货币基金组织在利马举行秋季年会之际，中国将进一步明确这一发展方向。
-(10.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-<strong>国际化是“因”，SDR入篮是“果”</strong></p>
-<p>
-华东师范大学金融问题专家黄泽民教授则认为，上述观点“半对半错”。他说，一方面，拥有了自己的国际化货币后，中国确实就不再需要常年储备高额的外汇了，“但是纳入IMF特别提款权一揽子货币这件事其实不如想像中的那么重要；固然这对公众的心理有着正面的影响，但是决定‘入篮’的是人民币的国际地位，而决定人民币地位的，则是中国经济的总体国际地位。”</p>
-<p>
-而华东理工大学的宏观经济学者沈凌博士并不完全同意黄泽民教授的观点。他指出，人民币“入篮”，确实是象征意义大于实际意义，但是这一象征意义不容小觑。“一方面，SDR在全球央行储备中的占比不到3%，另一方面，它能够向市场发送一个非常重要的信号。一旦人民币真正确立了国际流通、储备货币的地位，各国央行的外汇储备中，都会将一定比例的储备转化为人民币。当然这是一个长期的趋势，不是两三个月内就会立刻发生的。”</p>
-<p>
-黄泽民教授则强调，不少媒体在“喧嚣”中弄反了因果关系：“不是‘入篮’推动国际化，而是人民币国际化推动‘入篮’。”他认为，人民币目前已经很大程度上实现了自由兑换，“对于一般的企业和个人而言，换汇几乎已经没有阻碍。当然，现在针对一些资本项，依然存在管制，但这只是局限在金融领域。” </p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18884138/18884887" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18884887_404,00.jpg" alt="IMF Scheine chinesisches Yuan"></a>
-
-</div> 
-<p>
-<strong>利大于弊</strong></p>
-<p>
-而这恰恰是沈凌认为人民币国际化进程尚有所缺失的地方。“尽管中国的出口贸易量已经非常高，但是资本账户的开放度却非常低。资本项管制一方面能为我们应对国际金融危机竖立‘防火墙’，但是其代价却是人民币国际化进程受阻。”</p>
-<p>
-沈凌还指出，虽然国际货币基金组织就SDR一揽子货币设定的“可自由使用”之前提人民币尚未完全满足，但“正如当初加入世贸组织一样，这可以倒逼我们改革。”</p>
-<p>
-沈凌对德国之声表示，人民币国际化“有利有弊”，但是长期来看必然是利大于弊。“国际化的人民币，可以成为各国央行的储备货币、国际贸易的支付货币。中国的很多对外贸易，就可以直接用人民币计价，而无须再去用美元、欧元等第三方货币，让欧美不出力却得好处。”</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HEq0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中美将共推气候谈判进程</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在巴黎气候大会会议期间，习近平与奥巴马举行了会面，奥巴马表示，两人已经达成共识，作为
-<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E5%BC%80%E6%B0%94%E5%80%99%E5%B3%B0%E4%BC%9A-%E5%8C%97%E4%BA%AC%E8%BF%8E%E4%B8%A5%E9%87%8D%E9%9B%BE%E9%9C%BE/a-18884140">全球最大的两个碳排放国</a>
-，中国和美国有责任采取行动，抑制气候变化。美国这次参加大会就是要展示解决问题的决心。</p>
-<p>
-巴黎气候大会被巴黎恐袭事件蒙上阴影。奥巴马表示，他与习近平会面时，两人也谈到了恐怖组织"伊斯兰国" 的问题。一名中国人质此前遭"伊斯兰国"杀害。奥巴马向中方表示慰问，他指出"这说明，（'伊斯兰国'）是我们所有国家面临的威胁。"</p>
-<p>
-习近平发出呼吁，中美应该构建新的合作模式，他说，世界经济复苏乏力，恐怖势力正在增长，气候问题是一个巨大的挑战。国际形势的不确定性和不稳定因素都在增加。根据新华社引述习近平称，当前国际形势复杂多变，面临一系列紧迫问题和挑战，中美应该加强战略沟通和协调，为推动重大国际和地区问题妥善解决作出更大贡献。</p>
-<p>
-他在讲话中表示，气候协议必须要考虑到国情的不同。此外，每个国家应该有机会在解决气候变化的问题上走自己的道路。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18884952/18883319" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18883319_404,00.jpg" alt="Klimagipfel Paris" title="按照计划，巴黎气候大会将于12月11日闭幕"></a>
-<p>按照计划，巴黎气候大会将于12月11日闭幕</p>
-</div> <p>
-美联社指出，全球温室气体排放总量中，中国和美国的占比分别为约30％和16％。</p>
-<p>
-在去年的一份联合声明中，奥巴马承诺未来十年内将美国的温室气体排放量下降28％。而习近平宣布中国的目标是，至2030年或在这之前，中国达到二氧化碳排放峰值。</p>
-<p>
-巴黎全球气候大会本周一拉开帷幕，美国国务院在当天宣布，华盛顿将会提供5100万美元的援助资金帮助贫穷国家适应气候变化的影响。</p>
-<p>
-习近平今年9月访问美国时曾许下诺言，要打击网络间谍活动。在奥巴马和习近平会面后，白宫表示，两人见面时，奥巴马敦促中国要兑现这一承诺，另外，这位美国总统也强调了解决地区问题，包括海上分歧的重要性。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
