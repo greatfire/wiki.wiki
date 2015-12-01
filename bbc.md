@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_germany_syria_military" target="bbc-mirror">德国内阁决定军事参与打击“伊斯兰国”</a>
+</h2>
+<p>德国联邦内阁决定军事参与打击叙利亚的“伊斯兰国”极端组织，将向该地区派出一架旋风侦察机，一艘护卫舰和1200人的部队。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151201_vid_beijing_smog" target="bbc-mirror">视频：北京持续空气污染PM2.5严重超标</a>
 </h2>
 <p>北京持续遭遇今年以来最严重的空气污染，星期二（12月1日）北京测出的PM2.5浓度超出安全标准几十倍。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151201_uk_vote_syria" target="bbc-mirror">卡梅伦：议会将表决是否空袭叙利亚IS</a>
 </h2>
@@ -39,7 +45,7 @@
 </h2>
 <p>站台上的美食，车厢中的人情，也都要成历史了。印度这段窄轨铁路沿途风光无限、仍然是当地人的“生命线”，为什么说关就关？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151201_beijing_air_pollution" target="bbc-mirror">北京持续重度雾霾　网民：“北京没了”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/11/151130_adele_breaks_us_record" target="bbc-mirror">英国歌手阿黛尔专辑《25》打破美国纪录</a>
 </h2>
 <p>英国歌手阿黛尔（Adele）回归秀专辑《25》在美国销售的第一周就售出338万张，已经打破纪录。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_japan_australia_submarine" target="bbc-mirror">日本向澳大利亚提交潜艇竞标最终方案</a>
-</h2>
-<p>围绕澳大利亚海军新一代潜艇的联合研发生产国甄选事宜，力争拿到订单的日本政府向澳政府提交了最终建造方案。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

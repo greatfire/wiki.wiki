@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151201/c01conversation/" target="nyt-mirror">带领中国进入世界天文学俱乐部的何子山</a>
+</h2>
+<p>在北大任教的美籍天文学家何子山说，天文的魅力之一在于它与世俗世界无关。但探索宇宙的面貌，需要世俗的投入。他看好中国在科学领域的大举投资，并希望为之做出贡献。                Gilles Sabrie for The New York Times                何子山说，“像黑洞这么小的东西，如何能影响整个星系本身？目前人们相信，它们之间能够互动。”                今年48岁的何子山(Luis Ho)是北京大学科维理天文与天体物理研究所(Kavli Institute for Astronomy and Astrophysics)所长，北京大学教授...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151201/c01up-china/" target="nyt-mirror">国际化的人民币能成为下一个美元吗？</a>
 </h2>
 <p>被纳入SDR后，中国面临艰难抉择：是否需要让人民币的重要性达到美元的程度。要成为世界金融领导者，需要付出减少对汇率、资本流动的控制权的代价。这种交换是否值得？                Nicky Loh/Reuters                                在中国的财政部和央行，肯定有人举着香槟碰杯庆祝，也或许是与此相当的中式庆祝。国际货币基金（International Monetary Fund，简称IMF）组织周一做出那些官员梦寐以求的决定后，他们现在就是骄傲的“全球储备货币”守护人了。但他们很快便会发现，此举在中国的国际角色上带来的问题比它回答的问题还多，...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/sports/20151130/c30kobe/" target="nyt-mirror">NBA明星科比·布莱恩特宣布退役</a>
 </h2>
 <p>洛杉矶湖人队明星科比·布莱恩特周日宣布本赛季后退役。这是他在NBA的第20个赛季。他写诗《亲爱的篮球》作别：“没有关系。我已准备好放手让你走。”                Mike Stobe/Getty Images                科比·布莱恩特本月早些时候在湖人队击败布鲁克林网队之后。                洛杉矶湖人队明星科比·布莱恩特周日宣布本赛季后退役。这是他在NBA的第20个赛季。“你给予一个6岁男孩一个湖人的梦，为此我永远爱你。但我无法忘乎所以地继续爱你，”布莱恩特在他的一首诗《亲爱的篮球》里这样写道。“这个赛季是我最后的付出。我的心可以承受那狂跳。我...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151130/t30chinalu/" target="nyt-mirror">“重口味”艺术家陆扬谈身体、宗教与艺术</a>
-</h2>
-<p>爱上“哔哩哔哩”的艺术家陆扬创作了一系列大胆的多媒体作品，身体和宗教是其中的两大主题。最著名的如《子宫战士》，主人公驾驶“骨盆战车”，把护翼卫生巾当作滑板。                Beijing Commune                陆扬《移动神佛》的视频截图。                                    Courtesy of Beijing Commune                    陆扬                                        Beijing Commune                    《...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
