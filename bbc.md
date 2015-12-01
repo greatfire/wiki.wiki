@@ -21,13 +21,13 @@
 </h2>
 <p>BBC中文网记者子川前往俄罗斯弗拉基米尔市附近的一座村庄，了解当地人对很可能给他们生活带来巨变的“莫斯科—喀山”高铁的看法。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_airasia_crash" target="bbc-mirror">亚航空难：系统故障加机组操作不当致坠机</a>
 </h2>
 <p>印尼官员表示，针对去年12月发生的亚行坠机事件进行的调查发现，零件故障是导致坠机的“主要因素”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151201_paris_climate_lixin" target="bbc-mirror">中国的绿色转变可能让巴黎气候峰会成功</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>国际货币基金组织（IMF）执行董事会11月30日决定将人民币纳入特别提款权（SDR）货币篮子，生效日期为2016年10月1日。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
