@@ -21,7 +21,7 @@
 </h2>
 <p>11月份中国制造业官方PMI为49.6%，比上月回落0.2个百分点。创2012年8月以来新低，且连续四个月保持在临界点50以下。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_syria_conflict_turkey_russia_us" target="bbc-mirror">叙利亚危机：美俄首脑就政治解决方案举行磋商</a>
 </h2>
