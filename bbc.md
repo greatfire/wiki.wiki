@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_syria_conflict_turkey_russia_us" target="bbc-mirror">叙利亚危机：美俄首脑就政治解决方案举行磋商</a>
+</h2>
+<p>俄罗斯总统普京表示，他与美国总统奥巴马就如何推动以政治方案解决叙利亚危机达成谅解，但土耳其击落俄国战机的举动妨碍在打击极端组织方面的合作。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_world_china_us_cyber_talks" target="bbc-mirror">中美举行高级别对话  打击网络犯罪</a>
 </h2>
 <p>中美高级别官员将遵照两国于九月份签署的一项双边反黑客协议，准备在华盛顿举行网络安全对话的第一轮会晤。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_cop21_climate_summit" target="bbc-mirror">巴黎气候会议开幕 逾百名世界领袖出席</a>
 </h2>
 <p>联合国气候变化大会即将在巴黎召开，法国总统奥朗德和联合国秘书长潘基文抵达会场，迎接出席会议的147名世界领袖。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151130_china_entrepreneur_needed" target="bbc-mirror">观点：中国需要什么样的企业家? ——与许家印、马云先生商榷</a>
-</h2>
-<p>中国企业家不应该只是一群游走在规则和潜规则之间，与资本和权力捆绑的“经济枭雄”。而更应该是引领和坚守商业道德，为中国创立经济规则的企业典范。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
