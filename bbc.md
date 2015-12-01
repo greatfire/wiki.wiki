@@ -75,7 +75,7 @@
 </h2>
 <p>70后辽宁丹东出生的张弦，成为BBC有史以来第一位聘任的华裔首席指挥。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_china_zimbabwe" target="bbc-mirror">习近平访问津巴布韦 巩固中国外交基石</a>
 </h2>
