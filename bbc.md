@@ -105,7 +105,7 @@
 </h2>
 <p>北京持续遭遇今年以来最严重的空气污染，星期二（12月1日）北京测出的PM2.5浓度超出安全标准几十倍。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151201_uk_vote_syria" target="bbc-mirror">卡梅伦：议会将表决是否空袭叙利亚IS</a>
 </h2>
