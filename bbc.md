@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_airasia_crash" target="bbc-mirror">亚航空难：系统故障加机组操作不当致坠机</a>
+</h2>
+<p>印尼官员表示，针对去年12月发生的亚行坠机事件进行的调查发现，零件故障是导致坠机的“主要因素”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151201_paris_climate_lixin" target="bbc-mirror">中国的绿色转变可能让巴黎气候峰会成功</a>
 </h2>
 <p>英国环保非政府组织在巴黎气候大会期间发布报告称，中国绿色转变是这次巴黎气候峰会可能成功的一个关键因素。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>韩国国会表决通过了韩中自由贸易协定批准案，将给韩国带来更多的出口机会，但中国廉价产品的涌入也将冲击韩国农渔产业。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_germany_syria_military" target="bbc-mirror">德国内阁决定军事参与打击“伊斯兰国”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_paris_japan_china_abe_xi" target="bbc-mirror">巴黎“习安会”达成推进改善关系共识</a>
 </h2>
 <p>正在法国巴黎出席气候峰会的日本首相安倍晋三巴黎时间周一（11月30日）下午主动向会场上的中国国家主席习近平打招呼，于是实现了约4分钟的“站立交谈”。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_south_china_sea_court_manila_claims" target="bbc-mirror">南海仲裁案：菲律宾寻求反驳中国对南海岛礁诉求</a>
-</h2>
-<p>仲裁法庭结束了菲律宾申诉内容的相关申辩程序，并表示将在2016年内做出裁决。法庭称对相关事项具有管辖权，这意味着仲裁法庭已正式受理此案。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
