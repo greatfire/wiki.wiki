@@ -92,7 +92,7 @@
 但这并不意味着这样的设备能够"过滤房间中的99%的PM2.5 污染微粒"，只能说明设备能够把经过过滤装置的空气中99%以上的PM2.5过滤掉。技术出身的谭胡伯尔解释说，一个３５平米房间的空气何时才能够被过滤成符合世界卫生组织的标准，也就是ＰＭ２．５颗粒物在２４小时内的平均浓度为每立方米２５微克，取决于这个房间的取暖、通风等情况。另外，有多少人在房间内，以及房间内空气原本的污染程度都将严重影响空气过滤装置的净化效果。</p>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFTW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：北京“错误地理解现实”</a>
 </h2>
@@ -227,7 +227,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFJO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">歧视比比皆是 艾滋患者维权难</a>
 </h2>
@@ -703,7 +703,7 @@ rechts
 虽然，中国政府已经推出了一系列促进经济增长的政策，包括一年来的６次降息。但经济增长仍然缺乏动力。部分分析人士向路透社表示，中国经济会于今年第四季度走出低谷，因为北京政府推出的一系列刺激性政策逐渐开始生效。但也有许多观察人士仍然担忧中国经济的未来走向。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HF77?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎气候大会进入具体谈判</a>
 </h2>
