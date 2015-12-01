@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151201_skorea_china_fta" target="bbc-mirror">韩国国会批准与中国的自由贸易协定</a>
+</h2>
+<p>韩国国会表决通过了韩中自由贸易协定批准案，将给韩国带来更多的出口机会，但中国廉价产品的涌入也将冲击韩国农渔产业。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_germany_syria_military" target="bbc-mirror">德国内阁决定军事参与打击“伊斯兰国”</a>
 </h2>
 <p>德国联邦内阁决定军事参与打击叙利亚的“伊斯兰国”极端组织，将向该地区派出一架旋风侦察机，一艘护卫舰和1200人的部队。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_world_obama_turning_point" target="bbc-mirror">奥巴马：巴黎峰会有望成为转折点</a>
 </h2>
 <p>美国总统奥巴马说，正在巴黎举办的联合国气候峰会有望成为全球合力限制气温升高的“转折点”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_paris_climate_report" target="bbc-mirror">“欢迎您专程到巴黎来保护地球”</a>
-</h2>
-<p>世界各地的十多万名人士聚集到巴黎参加气候峰会，使得巴黎近郊的的人气温度猛增。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
