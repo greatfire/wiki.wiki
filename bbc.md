@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151201_russia_china_vladmir_village" target="bbc-mirror">走进俄国：探访“莫斯科-喀山”高铁争议村庄</a>
+</h2>
+<p>BBC中文网记者子川前往俄罗斯弗拉基米尔市附近的一座村庄，了解当地人对很可能给他们生活带来巨变的“莫斯科—喀山”高铁的看法。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_airasia_crash" target="bbc-mirror">亚航空难：系统故障加机组操作不当致坠机</a>
 </h2>
 <p>印尼官员表示，针对去年12月发生的亚行坠机事件进行的调查发现，零件故障是导致坠机的“主要因素”。</p>
@@ -28,6 +34,12 @@
 <p>英国环保非政府组织在巴黎气候大会期间发布报告称，中国绿色转变是这次巴黎气候峰会可能成功的一个关键因素。</p>
 <p>
 	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151201_vid_100w_chinese_women_debate" target="bbc-mirror">视频讨论：21世纪中国女性地位</a>
+</h2>
+<p>BBC中文讨论会探讨当今社会对女性的期待、中国大陆和香港男女平等的现状和问题。这是BBC“巾帼百名”系列（100 Women）的一部分。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151201_vid_china_climate_impact" target="bbc-mirror">视频：中国改变对气候变化的立场</a>
 </h2>
@@ -75,7 +87,7 @@
 </h2>
 <p>德国联邦内阁决定军事参与打击叙利亚的“伊斯兰国”极端组织，将向该地区派出一架旋风侦察机，一艘护卫舰和1200人的部队。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151201_video_100w_hongkong_mum_life" target="bbc-mirror">视频：角色与挑战——香港妈妈繁忙的一天</a>
 </h2>
@@ -93,13 +105,13 @@
 </h2>
 <p>英国首相卡梅伦将要求内阁批准周三在议会就空袭叙利亚IS武装问题展开一天的特别辩论并投票表决。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151201_press_sdr_paris_pm2d5" target="bbc-mirror">英媒：人民币纳入SDR·北京德里雾霾</a>
 </h2>
 <p>英国各大报章报道主要围绕人民币获得IMF特别提款权资格，以及有关巴黎气候大会和中国未来是否能成功走出低碳发展之路等话题。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151201_coc_books" target="bbc-mirror">大家谈中国：对图书的尊重</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>国际货币基金组织（IMF）执行董事会11月30日决定将人民币纳入特别提款权（SDR）货币篮子，生效日期为2016年10月1日。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_paris_japan_china_abe_xi" target="bbc-mirror">巴黎“习安会”推进改善关系意向共有</a>
-</h2>
-<p>正在法国巴黎出席气候峰会的日本首相安倍晋三巴黎时间周一（11月30日）下午主动向会场上的中国国家主席习近平打招呼，于是实现了约4分钟的“站立交谈”。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_paris_japan_china_abe_xi" target="bbc-mirror">巴黎“习安会”达成推进改善关系共识</a>
-</h2>
-<p>正在法国巴黎出席气候峰会的日本首相安倍晋三巴黎时间周一（11月30日）下午主动向会场上的中国国家主席习近平打招呼，于是实现了约4分钟的“站立交谈”。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
