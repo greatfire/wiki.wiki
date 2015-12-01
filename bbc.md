@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_mao_letter_auction" target="bbc-mirror">伦敦将拍卖毛泽东致艾德礼英文信函</a>
+</h2>
+<p>苏富比拍卖行宣布，拟拍卖一封由毛泽东写给英国工党首相艾德礼的打印信件，信纸上清晰可见当时毛泽东和朱德的亲笔签名。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_china_zimbabwe" target="bbc-mirror">习近平访问津巴布韦 巩固中国外交基石</a>
 </h2>
 <p>中国国家主席习近平抵达津巴布韦展开国事访问,是近年来到访的最重量级外国元首。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>繁忙都市香港，工作、教育、妈妈，各种角色对女性带来怎样的挑战，她们又是从中如何寻找平衡？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151201_vid_beijing_smog" target="bbc-mirror">视频：北京持续空气污染PM2.5严重超标</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>仲裁法庭结束了菲律宾申诉内容的相关申辩程序，并表示将在2016年内做出裁决。法庭称对相关事项具有管辖权，这意味着仲裁法庭已正式受理此案。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_japanese_whaling_antarctic_hunt" target="bbc-mirror">日本捕鲸船队出发前往南极海域</a>
 </h2>
@@ -123,17 +129,11 @@
 </h2>
 <p>俄罗斯总统普京表示，他与美国总统奥巴马就如何推动以政治方案解决叙利亚危机达成谅解，但土耳其击落俄国战机的举动妨碍在打击极端组织方面的合作。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_world_china_us_cyber_talks" target="bbc-mirror">中美举行高级别对话  打击网络犯罪</a>
 </h2>
 <p>中美高级别官员将遵照两国于九月份签署的一项双边反黑客协议，准备在华盛顿举行网络安全对话的第一轮会晤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_world_russia_turkey_oil" target="bbc-mirror">俄国指土耳其“为IS石油交易击落俄战机”</a>
-</h2>
-<p>俄罗斯指责土耳其日前在与叙利亚边境接壤地区击落其战机的实际动机，是为了保护土耳其和“伊斯兰国”之间的石油生意。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

@@ -17,6 +17,67 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HFK8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：中国黑客攻击香港泛民</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）路透社引述民主党人士及在Google所见的记录指，上月香港区议会选举期间，最少有20个民主党成员的Gmail帐户，被黑客入侵。而在今年4至6月期间，被入侵的帐户都会转发电邮至lovechina8964@gmail.com。该党的电脑专家发现，黑客的IP地址，均是来自中国。</p>
+<p>
+<b>外国专家: 黑客IP来自中国</b></p>
+<p>
+民主党总干事林卓廷接受路透社访问时称，民主党是中国境内最为组织有力的反对党，有理由假设，北京政府在背后操控这些攻击活动。他指，该党的网页及党员的电邮帐户都成为黑客攻击的目标。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%A0%E4%B8%AD%E5%90%8E%E6%94%BF%E5%85%9A%E6%96%B0%E8%80%81%E4%BA%A4%E6%9B%BF-%E4%BC%9E%E5%85%B5%E8%B5%B0%E8%BF%9B%E8%AE%AE%E4%BC%9A/a-18868969" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">占中后政党新老交替 "伞兵"走进议会</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>占中后香港首场区议会选举结果出炉，在占领效应下，146.8万人投票，投票率达47%，创历史新高。建制派仍然占绝大优势，泛民主要政党议席稍有增长。 (23.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%9B%A8%E4%BC%9E%E8%BF%90%E5%8A%A8%E5%90%8E%E9%A6%96%E6%AC%A1%E9%80%89%E4%B8%BE-%E6%BC%94%E8%AF%91%E6%B0%91%E6%83%85%E4%B8%A4%E7%A7%8D%E9%9D%A2%E6%83%85/a-18867374" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">雨伞运动后首次选举 演译民情两种面情</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>当大部份市民仍然沉醉于港中足球赛掀起的木土意识的余温, 区议会选举己悄然而至。今届选举于本周日（11月22日）举行。 (22.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%AE%98%E5%AA%92%E7%8B%A0%E6%89%B9%E5%9B%BD%E8%B6%B3%E5%90%81%E9%87%8D%E7%BD%9A%E6%B8%AF%E7%90%83%E8%BF%B7%E5%98%98%E5%9B%BD%E6%AD%8C/a-18858832" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国官媒狠批国足　吁重罚港球迷嘘国歌</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>世界杯预选赛香港主场对中国踢平后，官媒新华社发表文章，指中国队两次被香港逼和，也输给卡塔尔，几乎刷新"史上最耻辱纪录"。《环球时报》社评则指，不应忽略香港球迷"恶劣表现"，要求国际足联重罚港足。 (18.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+事实上去年占中期间，已有香港传媒机构、政党及学者表示受到黑客网络攻击。媒体报道引述外国电脑保安专家指，黑客会把恶意软件上载到Dropbox和Google Drive等分享文件的平台，待目标下载有关软件时盗取敏感资料。黑客更加利用精密的技术，把锁定攻击目标对象列入"白名单"，在他们攻击的网站中，只有特定的访客才会感染电脑病毒。有专家表示，有关技术只有中国及俄罗斯黑客才会使用。</p>
+<p>
+<b>透过分享文件平台监控目标</b></p>
+<p>
+美国网络保安公司FireEye表示，透过分享文件平台作网络攻击，主要是用来对付北京政府的监视对象，当局可以提早取得泛民主派计划示威等资讯。该公司指，今年上半年，他们半数来自香港及台湾的客户，均遭到政府及专业黑客入侵，数字是全球平均水平的2.5倍。</p>
+<p>
+路透社称，中国外交部丶公安部丶中联办均没有对该事件做出回应，中国国防部则指不属于其职权范围。香港警方表示，网络安全及科技罪案调查科会与不同执法机关打击跨境罪案，但没有回应与中国内地当局分享多少资料，以及有关攻击的来源等。</p>
+<p>
+<b>港社运界加密个人资料避监控</b></p>
+<p>
+而为了避开有关监控，香港社运人士都采取对策，部分人士特意配备多部手提电话及不同SIM卡，将短讯加密丶设定自动删除信息等。如果他们发现短讯的讨论内容，可能有机会导致成员被捕，所有人就会退出有关讨论群组。</p>
+<p>
+香港学生组织"学民思潮"成员林淳轩表示，如果他们有话想说，便会发出一些讯号，或者说一些看似奇怪的话，令对方知道有事要秘密地谈。占中发起人之一的香港大学法律学院副教授戴耀廷亦指，他的个人资料例如电邮及电话号码等，会储存在一个外置硬盘，只在没有互联网连接的电脑上使用。几乎每周被黑客入侵的香港《苹果日报》也表示，已加强对于电脑网络的保安措施，同时要求报社律师以速递寄件，避免使用电邮通讯。</p>
+
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HFJO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">歧视比比皆是 艾滋患者维权难</a>
 </h2>
 <p>
@@ -1185,51 +1246,6 @@ $('.share_whatsapp').show();
 <p>
 新华社报道称，中国国家主席习近平同夫人彭丽媛周一抵达巴黎，参加参加在那里举行的气候大会。有网民批评说，"还是先把北京的雾霾治理好，再去巴黎开会！" 还有人说，"事实证明，雾霾不是天灾是人祸。"在社交媒体#巴黎2015气候大会#讨论的主题下，网民疾呼"立法改善，救北京。"</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HEb7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国“叙利亚使命”：危险而棘手</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）
-<a href="http://dw.com/zh/%E5%BE%B7%E9%98%B2%E9%95%BF%E4%B8%BA%E5%86%9B%E4%BA%8B%E5%8F%82%E4%B8%8E%E6%89%93%E5%87%BB%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E4%BD%9C%E8%BE%A9%E6%8A%A4/a-18879051">德国国防部长冯德莱恩</a>
-对叙利亚政府军参与打击恐怖组织"伊斯兰国"的国际行动持开放态度。这位基民盟政治家在周日晚（11月29日）接受德国电视二台采访时表示，"未来没有阿萨德的位置，这是清楚的。但是，叙利亚的部分军队-正如在伊拉克成功培训的一些地方部队一样-也可以加入。"</p>
-<p>
-冯德莱恩强调，人们希望一个没有阿萨德的过渡时期，但也要维护叙利亚国家机构的存在，因此，应该讨论如果过渡期很快开始，阿萨德的命运有了定数后，叙利亚军队该扮演什么角色。</p>
-<p>
-<strong>旋风式战机、军舰和超过1000名士兵</strong></p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18884029/18878788" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18878788_404,00.jpg" alt="Tornado Pilot" title="德国狂风式（Tornado) 侦察机"></a>
-<p>德国狂风式（Tornado) 侦察机</p>
-</div> <p>
-为了对遭受巴黎恐袭的法国表示支持，德国计划派出
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%B0%86%E6%B4%BE%E7%8B%82%E9%A3%8E%E4%BE%A6%E5%AF%9F%E6%88%98%E6%9C%BA%E5%8F%82%E4%B8%8E%E6%89%93%E5%87%BB%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD/a-18878685">狂风式（Tornado) 侦察机</a>
-、一艘战舰以及人数远超过1000人的联邦军士兵参与打击"伊斯兰国"。这将是德国联邦军目前最大的境外使命。上周四，德国对参加此次军事使命做出了
-<a href="http://dw.com/zh/%E5%BE%B7%E6%94%BF%E5%BA%9C%E6%AC%B2%E5%86%9B%E4%BA%8B%E5%8F%82%E4%B8%8E%E6%89%93%E5%87%BBis-%E5%9C%A8%E9%87%8E%E5%85%9A%E4%B8%8D%E4%B9%B0%E8%B4%A6/a-18880291">原则性决定</a>
-。本周二，德国内阁将做出决定，之后不久，联邦议院将进行表决。</p>
-<p>
-<strong>争议要点：叙利亚政府军的角色</strong></p>
-<p>
-在德国引起争议的是法国牵头的与叙利亚政府军的合作问题。德国绿党议会党团主席格林-埃卡特（Katrin Göring-Eckardt）向《帕绍新媒体》报表示，"我很难想象能赞同一项和阿萨德并肩战斗的军事使命。"德国左翼党反对该军事使命。该党议会党团主席萨拉·瓦根克内希特（Sahra Wagenknecht）向该报表示，"炸弹不能削弱'伊斯兰国'这样的恐怖组织，而只会让其更为强大。"</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18884029/18007840" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18007840_404,00.jpg" alt="Hans-Christian Ströbele Bundestag NSA Debatte 15.01.2014" title="绿党联邦议员克里斯蒂安·施特吕博勒（Christian Ströbele）反对德国联邦军参加叙利亚使命"></a>
-<p>绿党联邦议员克里斯蒂安·施特吕博勒（Christian Ströbele）反对德国联邦军参加叙利亚使命</p>
-</div> <p>
-慕尼黑安全会议主席沃尔夫冈·伊辛格（Wolfgang Ischinger）则向《商报》表示，"唯一可以考虑的地面部队只有阿萨德的政府军"，因此，只能"继续忍受阿萨德"。绿党联邦议员克里斯蒂安·施特吕博勒（Christian Ströbele）对德国联邦军参加叙利亚使命明确表示反对。他向《中德意志报》表示，"我不会赞同这项使命，因为这既非常危险，又是错误的。我在近14年前经历过类似的情况。当时阿富汗使命的理由也是对美国表示无限支持。但仅凭这一点不足以成为战争的理由。"</p>
-<p>
-<strong>"伊斯兰国"继续暴行</strong></p>
-<p>
-据活跃人士的消息，"伊斯兰国"恐怖组织从一年半前成立神权国家以来，已在叙利亚因所谓"违规"处死了约3600人。按照叙利亚人权观察中心的记录，"伊斯兰国"过去4周里处死了53人，其中35人是平民。在11月中旬圣战者被库尔德民兵组织"自由斗士"赶走的伊拉克北部战略要地辛贾尔市（Sindschar），周末发现一个乱葬坑。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>

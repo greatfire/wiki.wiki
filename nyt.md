@@ -34,6 +34,24 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20151202/t02scotland/" target="nyt-mirror">在苏格兰寻找独立的血脉依据</a>
+</h2>
+<p>一般人大概不会到苏格兰寻找北欧文化的痕迹。但在去年独立公投前， 这成了热门话题。许多民族主义者提出，维京文化的血脉是苏格兰身份认同的一部分，进而成为独立依据。                Andy Haslam for The New York Times                                                    Andy Haslam for The New York Times                    一匹设得兰矮种马。                                        Andy Haslam for ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151202/t02well-taichi/" target="nyt-mirror">受失眠和炎症的困扰？试试打太极拳吧</a>
+</h2>
+<p>新的研究表明，太极拳和认知行为疗法或可同时减少失眠和炎症，继而降低患心脏病、抑郁症和癌症等疾病的风险。专家称用太极拳和认知行为疗法来治疗是为避免产生药物副作用。                Stuart Isett for The New York Times                                睡眠不足与炎症增加相关，而后者可能会导致心脏病和其他多种疾病。一项新研究表明，认知行为疗法和中国的锻炼技法太极拳或可同时减少失眠和炎症。研究人员研究了123名年龄超过55岁的失眠症患者，并将他们随机分入3组。第一组接受了每周两小时，持续四个月的认知行为疗法，第二组进行同样数...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151202/t02nannies/" target="nyt-mirror">好莱坞婚姻新杀手：性感的保姆</a>
+</h2>
+<p>丈夫和保姆出轨已成为好莱坞婚姻决裂的一大原因。年轻漂亮的保姆成了大众想象中的潜在“小三”，如同埋在家里的定时炸弹。于是明星妻子找保姆时都要求：我不要长得漂亮的。                Francois Durand/Getty Images                盖文·罗斯戴尔和格温·史蒂芬妮，他们的保姆最近制造了一系列小报头条。                                    Rose Prouser/Reuters                    伊桑·霍克与乌玛·瑟曼离婚，娶了他们孩子的保姆。                          ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151201/cc01climate-responses/" target="nyt-mirror">气候大会来了，讲讲你对中国环境的看法</a>
 </h2>
 <p>巴黎气候大会本周举行。碳排放问题给你居住的城市或乡村、给你的生活带来了哪些影响？你认为自己的行为是否能影响气候变化的趋势？欢迎来信告诉我们。                Jason Lee/Reuters                6月，从中国湖南省的一座火力发电厂看出去的景象。中国每年因化石燃料燃烧和水泥生产排放100亿吨二氧化碳。                巴黎气候大会周一开幕。各国代表将就全球减排目标举行艰难磋商。作为经济总量和碳排放的大国，中国面临减排的巨大压力。与此同时，中国环境问题正在日益严重地影响国人生活。环境问题是一个国际议题，同时也是每个人每天需要面对的现实。你对气...</p>
@@ -127,24 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151201/c01korea/" target="nyt-mirror">韩国称朝鲜试射导弹未取得成功</a>
 </h2>
 <p>韩国议员称，根据该国情报机构消息，朝鲜周末在平壤以东的港口城市试射了一枚导弹。导弹未有任何飞行轨迹，但碎片稍后浮现在海面上。朝鲜领导人金正恩到场观看。                KCNA, via Agence France-Presse — Getty Images                朝鲜领导人金正恩本月在江原道视察。                韩国首尔—— 韩国的一位议员表示，根据国家情报院周一在国会进行的闭门通报，朝鲜于周末罕见地试射了一枚潜射弹道导弹，然而以失败告终。执政党议员、国会情报委员长朱豪英(Joo Ho-young)引述国家情报院官员的说法，称朝鲜这次试射...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151201/cc01smog/" target="nyt-mirror">雾霾日：今天你那里霾了吗？</a>
-</h2>
-<p>中国北方地区再次雾霾笼罩。连续两天，北京出现年内最严重的空气污染，可吸入颗粒物指标达到健康水平的20倍。你所在的地方情况如何？欢迎随手拍空气，与我们分享！                China Network/Reuters                周一，一名骑车人穿过浓重雾霾笼罩的中国街道。同日，世界气候大会在巴黎开幕。                中国北方地区再次雾霾笼罩。连续两天，北京出现年内最严重的空气污染，可吸入颗粒物指标爆表，达到健康水平的20倍。你所在的城市今天雾霾了吗？欢迎将你身边的雾霾景象拍下来发给我们，我们将选登部分照片。图片可发送邮件至cn.letters@n...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151130/c30heng/" target="nyt-mirror">中国走向非洲（漫画）</a>
-</h2>
-<p>中国国家主席习近平12月初将访问津巴布韦和南非，会见两国领导人并签署相关领域的合作协议。中国向外输出贷款和工程或又添加新动作。                Heng                                中国国家主席习近平12月处将访问津巴布韦和南非。相关文章:纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/real-estate/20151129/t29gh-wyg/" target="nyt-mirror">300万美元在美国可以买到什么房</a>
-</h2>
-<p>300万美元可以在马萨诸塞州买一栋七卧五卫的詹姆士一世风格住宅；在巴尔的摩市买一套三卧四卫的顶层豪华共管公寓；在明尼阿波利斯市买一栋五卧六卫的湖滨当代住宅。                Jenn Ackerman for The New York Times                                马萨诸塞州的布鲁克莱恩镇(BROOKLINE, MASS.)待售房产：一栋詹姆士一世(Jacobean)风格的住宅，带七间卧室、四间卫浴和一间卫生间价格：299.5万美元（约合人民币1913万元）面积：5631平方英尺（约180平方米）每平方英尺单价：532美元（每平方米约合...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
