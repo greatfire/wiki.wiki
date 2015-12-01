@@ -51,7 +51,7 @@
 </h2>
 <p>英国歌手阿黛尔（Adele）回归秀专辑《25》在美国销售的第一周就售出338万张，已经打破纪录。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_japan_australia_submarine" target="bbc-mirror">日本向澳大利亚提交潜艇竞标最终方案</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>巴黎血案后，“出口”枪手的比利时遭到痛打。欧洲更清醒了：敌人就潜伏在身边。那么，如何铲除本土滋生恐怖、极端的温床？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/11/151130_press_review" target="bbc-mirror">英媒：巴黎气候大会中国吸取过去失败教训</a>
 </h2>
