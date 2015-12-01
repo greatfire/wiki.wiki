@@ -51,7 +51,7 @@
 </h2>
 <p>英国歌手阿黛尔（Adele）回归秀专辑《25》在美国销售的第一周就售出338万张，已经打破纪录。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_japan_australia_submarine" target="bbc-mirror">日本向澳大利亚提交潜艇竞标最终方案</a>
 </h2>
