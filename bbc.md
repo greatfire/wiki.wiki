@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151201_paris_climate_lixin" target="bbc-mirror">中国的绿色转变可能让巴黎气候峰会成功</a>
+</h2>
+<p>英国环保非政府组织在巴黎气候大会期间发布报告称，中国绿色转变是这次巴黎气候峰会可能成功的一个关键因素。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151201_vid_china_climate_impact" target="bbc-mirror">视频：中国改变对气候变化的立场</a>
 </h2>
 <p>气候灾难促使中国改变对气候变化的立场。</p>
@@ -130,12 +136,6 @@
 <p>仲裁法庭结束了菲律宾申诉内容的相关申辩程序，并表示将在2016年内做出裁决。法庭称对相关事项具有管辖权，这意味着仲裁法庭已正式受理此案。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_japanese_whaling_antarctic_hunt" target="bbc-mirror">日本捕鲸船队出发前往南极海域</a>
-</h2>
-<p>日本媒体说，尽管受到国际社会的反对，但日本捕鲸船队仍然出发前往南极海域，展开引发争议的一年一度的“科研捕鲸”活动。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
