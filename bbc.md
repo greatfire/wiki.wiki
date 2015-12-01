@@ -45,7 +45,7 @@
 </h2>
 <p>世界各地的十多万名人士聚集到巴黎参加气候峰会，使得巴黎近郊的的人气温度猛增。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/11/151130_adele_breaks_us_record" target="bbc-mirror">英国歌手阿黛尔专辑《25》打破美国纪录</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>围绕澳大利亚海军新一代潜艇的联合研发生产国甄选事宜，力争拿到订单的日本政府向澳政府提交了最终建造方案。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/11/151130_top-gear_new_show_timing" target="bbc-mirror">《疯狂汽车秀》将于明年5月返回BBC</a>
 </h2>
