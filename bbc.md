@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_south_china_sea_court_manila_claims" target="bbc-mirror">南海仲裁案：菲律宾寻求反驳中国对南海岛礁诉求</a>
+</h2>
+<p>仲裁法庭结束了菲律宾申诉内容的相关申辩程序，并表示将在2016年内做出裁决。法庭称对相关事项具有管辖权，这意味着仲裁法庭已正式受理此案。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_japanese_whaling_antarctic_hunt" target="bbc-mirror">日本捕鲸船队出发前往南极海域</a>
 </h2>
 <p>日本媒体说，尽管受到国际社会的反对，但日本捕鲸船队仍然出发前往南极海域，展开引发争议的一年一度的“科研捕鲸”活动。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>俄罗斯总统普京表示，他与美国总统奥巴马就如何推动以政治方案解决叙利亚危机达成谅解，但土耳其击落俄国战机的举动妨碍在打击极端组织方面的合作。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151130_world_china_us_cyber_talks" target="bbc-mirror">中美举行高级别对话  打击网络犯罪</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151130_cant_sciworld_audio" target="bbc-mirror">节目重温：科技天地（粤语）</a>
 </h2>
 <p>节目重温：科技天地（粤语）</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151130_100_women_urban_daughters_zichuan" target="bbc-mirror">巾帼百名系列：计划生育政策赋权城市独生女现象观察</a>
-</h2>
-<p>BBC中文网记者子川深入了解城市独生女如何成为计划生育政策受益者。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
