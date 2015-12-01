@@ -111,7 +111,7 @@
 </h2>
 <p>日本媒体说，尽管受到国际社会的反对，但日本捕鲸船队仍然出发前往南极海域，展开引发争议的一年一度的“科研捕鲸”活动。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151201_taiwan_china_meeting_softpower" target="bbc-mirror">海协会长陈德铭访台七天六夜考察台湾“软实力”　</a>
 </h2>
