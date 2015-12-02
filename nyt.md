@@ -38,11 +38,17 @@
 </h2>
 <p>承诺在一封扎克伯格夫妇致新生女儿麦克斯的公开信中做出，所涉及股票目前的市值为450亿美元。扎克伯格夫妇说这笔钱将用于支持教育、医疗和社区建设。                Facebook, via Agence France-Presse — Getty Images                Facebook首席执行官马克·扎克伯格和妻子普莉希拉·陈、女儿麦克斯。                旧金山——本周二，Facebook联合创始人暨首席执行官马克·扎克伯格(Mark Zuckerberg)宣布，他和妻子将把“我们一生中”99%的Facebook股票用于慈善事业；这些股票目前市...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151202/c02chinabrick/" target="nyt-mirror">行为艺术家吸尘百日制“北京雾霾砖”</a>
 </h2>
 <p>北京连续两天陷入重霾，时隔近两年重启空气污染橙色预警。艺术家“坚果兄弟”的“尘埃计划”此时引发关注，他游走北京吸尘制作“雾霾砖”，呼吁人们关注污染问题。                 Dong Dalu/CFP                11月15日，艺术家“坚果兄弟”在北京国家体育场附近吸尘。当时，他将北京的污染制作成砖块的计划进行到了第87天。                                    Dong Dalu/CFP                    河北唐山的一间砖厂，“坚果兄弟”和他未完成的砖块。“在这样的雾霾中，”他说，“无处可逃。”        ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151203/t03mag-talk/" target="nyt-mirror">专访纽约客漫画编辑：漫画也要做事实核查</a>
+</h2>
+<p>采访中，《纽约客》杂志漫画编辑鲍勃·曼科夫确认了这样两件事：漫画需要做事实核查和逻辑一致性的检查；漫画也需要编辑。而且，他也指出猫比狗更适合作为漫画素材。                    Andrew T. Warman for The New York Times                    鲍勃·曼科夫                    问：你是《纽约客》的漫画编辑，HBO纪录片《幽默的严肃》(Very Semi-Serious)的主角。在影片中，当你不买账的时候，漫画家们就会向你尝试解释他们的作品。 你真的会被说服吗？鲍勃·曼科夫(Bob Mankoff)：我并非绝对...</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151201/c01renminbi/" target="nyt-mirror">IMF批准人民币成为国际储备货币</a>
 </h2>
 <p>IMF将人民币纳入国际储备货币之列，突显了中国日益增强的金融和经济实力。中国被迫放弃了对人民币的一些严格管控，这可能会给中国经济增添新的波动。                    Agence France-Presse — Getty Images                    在中国领导人看来，人民币加入IMF精英储备货币行列十分重要，今年10月，他们将其列为中国未来几年经济政策的重中之重。                    本周一，国际货币基金组织(IMF)将中国人民币纳入世界精英货币之列，这是一个重要里程碑，突显了中国日益增强的金融和经济实力。这一决定将有助于铺平道路，让...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151201/c01conversation/" target="nyt-mirror">带领中国进入世界天文学俱乐部的何子山</a>
-</h2>
-<p>在北大任教的美籍天文学家何子山说，天文的魅力之一在于它与世俗世界无关。但探索宇宙的面貌，需要世俗的投入。他看好中国在科学领域的大举投资，并希望为之做出贡献。                Gilles Sabrie for The New York Times                何子山说，“像黑洞这么小的东西，如何能影响整个星系本身？目前人们相信，它们之间能够互动。”                今年48岁的何子山(Luis Ho)是北京大学科维理天文与天体物理研究所(Kavli Institute for Astronomy and Astrophysics)所长，北京大学教授...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
