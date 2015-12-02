@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151202_vid_chinese_peacekeeping_mission_south-sudan" target="bbc-mirror">视频：中国驻南苏丹维和步兵营</a>
+</h2>
+<p>今年早些时候，中国开始在南苏丹部署成百上千的军队，以增援当地的联合国维和任务。这是中国在海外维和行动中派出的第一个步兵营。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151202_china_japan_party_exchanges" target="bbc-mirror">中日恢复中断六年的执政党交流机制</a>
+</h2>
+<p>日本执政自民党干事长谷垣祯一和公明党干事长井上义久周三（12月2日）启程访问青岛和北京，预定在4天访华行程中，恢复与中国共产党中断了6年的中日执政党交流机制。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151202_china_hiv_rise" target="bbc-mirror">中国学生和外国人艾滋病感染“呈上升趋势”</a>
 </h2>
 <p>据中国艾滋病专家透露，2015年1月至10月间，中国大陆年轻学生以及外国人的艾滋病确诊感染病例均比过去有明显上升的趋势。</p>
@@ -39,19 +51,19 @@
 </h2>
 <p>中国财政部副部长朱光耀周二（12月1日）说人民币可以实现自由兑换前，中国仍将继续实施有管理的浮动汇率机制。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151202_boc_daily_fine_counterfeit_us" target="bbc-mirror">拒绝配合假货调查 中国银行在美面临高额罚款</a>
 </h2>
 <p>这家中国国有银行上周在美国曼哈顿一家法院遭到起诉，罪名是拒绝提供相关客户数据和蔑视法庭。中国银行称，提供这些信息会侵犯隐私权。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_china_usa_cyber_talk" target="bbc-mirror">中美网络安全对话：同意建立热线机制</a>
 </h2>
 <p>中国与美国在华盛顿首次就打击网络犯罪进行高级别联合对话，正式决定建立网络安全热线机制。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_australia_sydney_police_shooting_threat" target="bbc-mirror">澳大利亚悉尼警方因安全威胁搜查两栋住宅</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_mao_letter_auction" target="bbc-mirror">伦敦将拍卖毛泽东致艾德礼英文信函</a>
 </h2>
 <p>苏富比拍卖行宣布，拟拍卖一封由毛泽东写给英国工党首相艾德礼的打印信件，信纸上清晰可见当时毛泽东和朱德的亲笔签名。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151201_uk_china_conductor_xiang_zhang" target="bbc-mirror">BBC有史以来首聘华裔首席指挥</a>
-</h2>
-<p>70后辽宁丹东出生的张弦，成为BBC有史以来第一位聘任的华裔首席指挥。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_china_zimbabwe" target="bbc-mirror">习近平访问津巴布韦 巩固中国外交基石</a>
-</h2>
-<p>中国国家主席习近平抵达津巴布韦展开国事访问,是近年来到访的最重量级外国元首。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
