@@ -17,6 +17,57 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HFxu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北约邀黑山加盟 俄宣称报复</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周三（12月2日），北约外长为期两天的会议进入到第二天。当日，秘书长斯托尔滕贝格（Jens Stoltenberg）宣布了这一"历史性的"邀请。</p>
+<p>
+斯托尔滕贝格表示，邀请黑山共和国（Montenegro）加盟再次确认北约向包括格鲁吉亚在内的有可能成为成员的国家保持门户开放政策。斯托尔滕贝格还称，之后将发表声明，"再次承诺我们支持格鲁吉亚加入北约的愿望"--这将是另一个会惹怒俄罗斯的举动。</p>
+<p>
+美国国务卿克里称："今天，通过邀请黑山加盟，我们又向欧洲全面融合和共同防御迈进了一步。"</p>
+<p>
+<b>北约、俄罗斯关系紧张</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18889286/18888583" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18888583_404,00.jpg" alt="Belgien Nato-Außenministertreffen Jens Stoltenberg" title="秘书长斯托尔滕贝格周三宣布了这一历史性的邀请"></a>
+<p>秘书长斯托尔滕贝格周三宣布了这一"历史性的"邀请</p>
+</div>
+<p>2009年，被视作"冷战产物"的北约的成员国增至28个。如今的再次扩张正值北约和俄罗斯的关系日益紧张之际。由于叙利亚危机、东乌克兰冲突、俄罗斯吞并克里米亚及其面对北欧国家的强硬姿态等一系列问题，北约和俄罗斯的关系不断恶化。</p>
+<p>
+俄罗斯对北约邀请黑山提出抗议。黑山是一个受俄罗斯人欢迎的旅游胜地和投资地点。俄罗斯总统普京的发言人佩斯科夫（Dmitry Peskov）表示，俄罗斯将寻求可能采取的报复措施。</p>
+<p>
+俄罗斯联邦议会防御委员会主席奥泽罗夫（Viktor Ozerov）周三向俄罗斯国际新闻通讯社（RIA Novosti）表示，俄罗斯将冻结包括防御合作在内的俄黑合作项目。</p>
+<p>
+克里尝试消除莫斯科的顾虑说："北约不会对任何国家构成威胁。北约不是一个进攻性的组织，它是一个防御联盟，仅仅旨在提供安全。它不会专门针对俄罗斯或者任何一个其他国家。"</p>
+<p>
+<b>黑山国内亦存争议</b></p>
+<p>
+黑山国防部部长久里希奇（Milica Pejanovic Djurisic）称，北约的邀请"证实我们在防御和其他与加入北约相关的领域取得巨大进步。"</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18889286/18856489" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18856489_404,00.jpg" alt="Russen in Montenegro Immobilien Küstenstadt Budva " title="黑山是一个受俄罗斯人欢迎的旅游胜地和投资地"></a>
+<p>黑山是一个受俄罗斯人欢迎的旅游胜地和投资地</p>
+</div>
+<p>1999年，黑山与塞尔维亚组成的南斯拉夫联盟共和国遭到北约空袭的严重破坏。空袭的起因是寻求独立的科索沃阿尔巴尼亚族遭到塞尔维亚的暴力镇压。经过三个月的轰炸后，黑山成为塞尔维亚亲西方反对派领导人和异议人士的避难之地。这些异议人士曾遭遇塞尔维亚领导人米洛舍维奇（Slobodan Milosevic）的迫害。</p>
+<p>
+黑山亲俄罗派反对派领导人米里奇（Srdjan Milic）周三称，北约的正式要求意味着"对我国人民和平、稳定和安全的侵犯"。</p>
+<p>
+最近几次由数千黑山民众参加的、反对亲北约政府的抗议引发暴力冲突。宣布邀请的决定意味着加盟进程的启动，直至黑山正式加入北约尚需数月的时间。斯托尔滕贝格说，北约所有成员国批准这一决定前，黑山将以无表决权的与会者身份出席会议。</p>
+<p>
+北约上一次吸收新成员是在2009年。当时加入的是巴尔干国家阿尔巴尼亚和克罗地亚。</p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HFux?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">未受恐袭影响　巴黎续居最佳留学城市</a>
 </h2>
 <p>
@@ -143,7 +194,7 @@ rechts
 明年，德国依旧会创造许多需要有专业技能的岗位。纽伦堡就业市场与职业研究所指出，企业服务行业的人才需求量的增幅最大，所需人才包括企业咨询师、广告代理商、税务顾问、建筑师、审计师和市场调研人员等。另外，建筑行业也会新聘不少专业人员。就业市场的研究人员还称，鉴于难民人数的上升，拥有较少技能的人员也有相应的就业机会：数月以来，保安和门卫的需求量也在不断增加。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFjL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伦敦民众示威 反对英国空袭叙利亚</a>
 </h2>
@@ -373,7 +424,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFaa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美将向伊拉克派特种部队 什叶派说不</a>
 </h2>
@@ -946,67 +997,6 @@ rechts
 <em>长平是中国资深媒体人、时事评论作家，现居德国。</em></p>
 <p>
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HFK8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：中国黑客攻击香港泛民</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）路透社引述民主党人士及在Google所见的记录指，上月香港区议会选举期间，最少有20个民主党成员的Gmail帐户，被黑客入侵。而在今年4至6月期间，被入侵的帐户都会转发电邮至lovechina8964@gmail.com。该党的电脑专家发现，黑客的IP地址，均是来自中国。</p>
-<p>
-<b>外国专家: 黑客IP来自中国</b></p>
-<p>
-民主党总干事林卓廷接受路透社访问时称，民主党是中国境内最为组织有力的反对党，有理由假设，北京政府在背后操控这些攻击活动。他指，该党的网页及党员的电邮帐户都成为黑客攻击的目标。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%A0%E4%B8%AD%E5%90%8E%E6%94%BF%E5%85%9A%E6%96%B0%E8%80%81%E4%BA%A4%E6%9B%BF-%E4%BC%9E%E5%85%B5%E8%B5%B0%E8%BF%9B%E8%AE%AE%E4%BC%9A/a-18868969" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">占中后政党新老交替 "伞兵"走进议会</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>占中后香港首场区议会选举结果出炉，在占领效应下，146.8万人投票，投票率达47%，创历史新高。建制派仍然占绝大优势，泛民主要政党议席稍有增长。 (23.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%9B%A8%E4%BC%9E%E8%BF%90%E5%8A%A8%E5%90%8E%E9%A6%96%E6%AC%A1%E9%80%89%E4%B8%BE-%E6%BC%94%E8%AF%91%E6%B0%91%E6%83%85%E4%B8%A4%E7%A7%8D%E9%9D%A2%E6%83%85/a-18867374" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">雨伞运动后首次选举 演译民情两种面情</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>当大部份市民仍然沉醉于港中足球赛掀起的木土意识的余温, 区议会选举己悄然而至。今届选举于本周日（11月22日）举行。 (22.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%AE%98%E5%AA%92%E7%8B%A0%E6%89%B9%E5%9B%BD%E8%B6%B3%E5%90%81%E9%87%8D%E7%BD%9A%E6%B8%AF%E7%90%83%E8%BF%B7%E5%98%98%E5%9B%BD%E6%AD%8C/a-18858832" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国官媒狠批国足　吁重罚港球迷嘘国歌</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>世界杯预选赛香港主场对中国踢平后，官媒新华社发表文章，指中国队两次被香港逼和，也输给卡塔尔，几乎刷新"史上最耻辱纪录"。《环球时报》社评则指，不应忽略香港球迷"恶劣表现"，要求国际足联重罚港足。 (18.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-事实上去年占中期间，已有香港传媒机构、政党及学者表示受到黑客网络攻击。媒体报道引述外国电脑保安专家指，黑客会把恶意软件上载到Dropbox和Google Drive等分享文件的平台，待目标下载有关软件时盗取敏感资料。黑客更加利用精密的技术，把锁定攻击目标对象列入"白名单"，在他们攻击的网站中，只有特定的访客才会感染电脑病毒。有专家表示，有关技术只有中国及俄罗斯黑客才会使用。</p>
-<p>
-<b>透过分享文件平台监控目标</b></p>
-<p>
-美国网络保安公司FireEye表示，透过分享文件平台作网络攻击，主要是用来对付北京政府的监视对象，当局可以提早取得泛民主派计划示威等资讯。该公司指，今年上半年，他们半数来自香港及台湾的客户，均遭到政府及专业黑客入侵，数字是全球平均水平的2.5倍。</p>
-<p>
-路透社称，中国外交部丶公安部丶中联办均没有对该事件做出回应，中国国防部则指不属于其职权范围。香港警方表示，网络安全及科技罪案调查科会与不同执法机关打击跨境罪案，但没有回应与中国内地当局分享多少资料，以及有关攻击的来源等。</p>
-<p>
-<b>港社运界加密个人资料避监控</b></p>
-<p>
-而为了避开有关监控，香港社运人士都采取对策，部分人士特意配备多部手提电话及不同SIM卡，将短讯加密丶设定自动删除信息等。如果他们发现短讯的讨论内容，可能有机会导致成员被捕，所有人就会退出有关讨论群组。</p>
-<p>
-香港学生组织"学民思潮"成员林淳轩表示，如果他们有话想说，便会发出一些讯号，或者说一些看似奇怪的话，令对方知道有事要秘密地谈。占中发起人之一的香港大学法律学院副教授戴耀廷亦指，他的个人资料例如电邮及电话号码等，会储存在一个外置硬盘，只在没有互联网连接的电脑上使用。几乎每周被黑客入侵的香港《苹果日报》也表示，已加强对于电脑网络的保安措施，同时要求报社律师以速递寄件，避免使用电邮通讯。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>

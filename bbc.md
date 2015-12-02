@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151202_vid_zhangxian" target="bbc-mirror">视频：华裔女指挥家张弦谈职场面临挑战</a>
+</h2>
+<p>华裔女指挥家张弦将成为BBC威尔士国家乐团首席客座指挥。她说自己在男性世界中须要大声疾呼。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_aung_san_suu_kyi_talks" target="bbc-mirror">昂山素季与缅总统及军方会晤讨论权力移交</a>
 </h2>
 <p>在上月缅甸大选中赢得多数选票的反对党领导人昂山素季与现任总统吴登盛举行会谈，讨论政权移交问题。</p>
@@ -130,12 +136,6 @@
 <p>中国财政部副部长朱光耀周二（12月1日）说人民币可以实现自由兑换前，中国仍将继续实施有管理的浮动汇率机制。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151202_boc_daily_fine_counterfeit_us" target="bbc-mirror">拒绝配合假货调查 中国银行在美面临高额罚款</a>
-</h2>
-<p>这家中国国有银行上周在美国曼哈顿一家法院遭到起诉，罪名是拒绝提供相关客户数据和蔑视法庭。中国银行称，提供这些信息会侵犯隐私权。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
