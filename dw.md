@@ -54,7 +54,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HG85?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">加州发生枪击案</a>
 </h2>
@@ -66,7 +66,7 @@ CNN报道，当地警方证实出现意外，并向居民发出不要出门的�
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFyl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：深灰色警报</a>
 </h2>
@@ -503,7 +503,7 @@ rechts
 美联社的报道由此猜测，高智晟可能因为发声而再次受到惩罚。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFeT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德军“旋风”侦察机能起飞的不到一半</a>
 </h2>
