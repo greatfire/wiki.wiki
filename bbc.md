@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_facebook_donation_99_shares" target="bbc-mirror">庆祝女儿诞生脸书创办人捐99%股份用于慈善</a>
+</h2>
+<p>社交网站“脸书”创办人马克·扎克伯格和华裔妻子普莉希拉·陈宣布，他们将捐出99%脸书股份，让刚出生的女儿马克斯“在比我们更美好的世界里成长”。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_facebook_donation_99_shares" target="bbc-mirror">脸书创办人扎克伯格为新生爱女捐出99%股份</a>
 </h2>
 <p>社交网站“脸书”创办人马克·扎克伯格和华裔妻子普莉希拉·陈宣布，他们将捐出99%脸书股份，让刚出生的女儿马克斯“在比我们更美好的世界里成长”</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_china_zimbabwe" target="bbc-mirror">习近平访问津巴布韦 巩固中国外交基石</a>
 </h2>
 <p>中国国家主席习近平抵达津巴布韦展开国事访问,是近年来到访的最重量级外国元首。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151201_skorea_china_fta" target="bbc-mirror">韩国国会批准与中国的自由贸易协定</a>
-</h2>
-<p>韩国国会表决通过了韩中自由贸易协定批准案，将给韩国带来更多的出口机会，但中国廉价产品的涌入也将冲击韩国农渔产业。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
