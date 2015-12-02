@@ -46,6 +46,18 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151203/t03art-holiday/" target="nyt-mirror">新年假期，纽约艺术观赏指南</a>
+</h2>
+<p>从圣诞到新年，是许多博物馆一年之中最忙碌的时刻。秘诀就是选择周三，或者下午三点后，或者跨年当天的下午。本文列出了纽约大小美术馆正在举办的重要展览，以及闭馆时间。                2015 Frank Stella/Artists Rights Society (ARS), New York;  Hiroko Masuike/The New York Times                在惠特尼美术馆展出的《弗兰克·斯特拉：回顾展》。                                    Philip Greenberg for The New York Ti...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151202/c02redmercury3/" target="nyt-mirror">ISIS的“终极武器”幻想（三）：缝纫机里的黑魔法</a>
+</h2>
+<p>走私者称奸商经常在红水银上作假；若要识破骗局，需要用黄金和大蒜验货。红水银有冷、热之分；只有热红水银才能用于核武器中。谣传红水银经常被藏匿在旧缝纫机中。                Illustration by Boris Pelcer                                ISIS的“终极武器”幻想（一）：神秘的红水银ISIS的“终极武器”幻想（二）：坚定的信徒萨非·萨非(Safi al-Safi)是一名独立作业的反叛者，也是三流走私客，专门偷运武器、古董和假证件。他坐在叙利亚和土耳其边界的露天咖啡座，边抽着调味水烟，边讨论这桩跨国水银交易。“红水银颜色是红色，也...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151203/t03eggs/" target="nyt-mirror">美国人民更爱“自由鸡”和它们的蛋</a>
 </h2>
 <p>一对美国夫妻10年前为了培养儿子们的责任心买的150只鸡，如今却意外发展成兄弟俩庞大的土鸡蛋生意。禽流感的爆发，让美国人开始更青睐放养的“自由鸡”下的土鸡蛋。                Ruth Fremson/The New York Times                                                    Ruth Fremson/The New York Times                    亚历山大一家在加州克莱桑特市的农场上。                    十年前，一对在北加利福尼亚经营乳品业的夫妻去门诺特(Mennon...</p>
@@ -135,18 +147,6 @@
 <p>在北大任教的美籍天文学家何子山说，天文的魅力之一在于它与世俗世界无关。但探索宇宙的面貌，需要世俗的投入。他看好中国在科学领域的大举投资，并希望为之做出贡献。                Gilles Sabrie for The New York Times                何子山说，“像黑洞这么小的东西，如何能影响整个星系本身？目前人们相信，它们之间能够互动。”                今年48岁的何子山(Luis Ho)是北京大学科维理天文与天体物理研究所(Kavli Institute for Astronomy and Astrophysics)所长，北京大学教授...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151201/c01up-china/" target="nyt-mirror">国际化的人民币能成为下一个美元吗？</a>
-</h2>
-<p>被纳入SDR后，中国面临艰难抉择：是否需要让人民币的重要性达到美元的程度。要成为世界金融领导者，需要付出减少对汇率、资本流动的控制权的代价。这种交换是否值得？                Nicky Loh/Reuters                                在中国的财政部和央行，肯定有人举着香槟碰杯庆祝，也或许是与此相当的中式庆祝。国际货币基金（International Monetary Fund，简称IMF）组织周一做出那些官员梦寐以求的决定后，他们现在就是骄傲的“全球储备货币”守护人了。但他们很快便会发现，此举在中国的国际角色上带来的问题比它回答的问题还多，...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151201/c01prexy/" target="nyt-mirror">巴黎气候大会开幕， 多国领袖表态</a>
-</h2>
-<p>奥巴马承认美国在制造气候问题上负有责任，承诺将履行职责应对问题，并敦促各国加入这一行列。开幕前奥巴马与习近平举行会谈，称将推进气候大会达成目标。                Stephen Crowley/The New York Times                周一，联合国气候大会开幕前，奥巴马和习近平在巴黎附近的勒布尔热举行双边会谈。                                    Stephen Crowley/The New York Times                    周日晚上，奥巴马在奥朗德和巴黎市长安妮·希达尔戈的陪同下，为11月1...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
