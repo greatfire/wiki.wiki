@@ -57,13 +57,13 @@
 </h2>
 <p>英国媒体关注中国大举投资非洲领先西方一步、人民币纳入国际货币基金组织储备货币篮子对国际货币秩序带来挑战。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/12/151202_focusonchina_chinese_currency" target="bbc-mirror">透视中国：“中国货币”入篮后看改革</a>
 </h2>
 <p>讨论已久的人民币是否加入国际货币基金组织特别提款权的货币篮子，终于答案揭晓。但是分析人士说，人民币入篮的象征意义大于实际意义。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_syria_vote_bomb" target="bbc-mirror">英议会将投票表决是否空袭叙境内IS武装</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>北约正式邀请巴尔干半岛国家黑山共和国加盟，这是6年以来首次再次东扩。北约秘书长斯托尔滕贝格形容这是一项“具有历史意义的”决定。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151202_paris_climate_3" target="bbc-mirror">库布其治沙：中国一带一路的开弓之箭</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>据中国艾滋病专家透露，2015年1月至10月间，中国大陆年轻学生以及外国人的艾滋病确诊感染病例均比过去有明显上升的趋势。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_facebook_donation_99_shares" target="bbc-mirror">庆祝女儿诞生脸书创办人捐99%股份用于慈善</a>
 </h2>
