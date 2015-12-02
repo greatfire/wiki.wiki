@@ -21,7 +21,7 @@
 </h2>
 <p>俄罗斯国防部指责土耳其总统埃尔多安的家人直接参与了同伊斯兰国组织的石油贸易。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_syria_airstrike_facts" target="bbc-mirror">英对叙IS空袭：你所需要了解的一些事实</a>
 </h2>
@@ -57,19 +57,19 @@
 </h2>
 <p>香港粤剧发烧友陈惠坚讲述爱上这个艺术的点点滴滴。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151202_press_review" target="bbc-mirror">英媒：中国入非洲领先 人民币入篮挑战</a>
 </h2>
 <p>英国媒体关注中国大举投资非洲领先西方一步、人民币纳入国际货币基金组织储备货币篮子对国际货币秩序带来挑战。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/12/151202_focusonchina_chinese_currency" target="bbc-mirror">透视中国：“中国货币”入篮后看改革</a>
 </h2>
 <p>讨论已久的人民币是否加入国际货币基金组织特别提款权的货币篮子，终于答案揭晓。但是分析人士说，人民币入篮的象征意义大于实际意义。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_syria_vote_bomb" target="bbc-mirror">英议会将投票表决是否空袭叙境内IS武装</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>北约正式邀请巴尔干半岛国家黑山共和国加盟，这是6年以来首次再次东扩。北约秘书长斯托尔滕贝格形容这是一项“具有历史意义的”决定。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151202_paris_climate_3" target="bbc-mirror">库布其治沙：中国一带一路的开弓之箭</a>
 </h2>
