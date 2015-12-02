@@ -42,7 +42,7 @@
 中国自2009年起一直是非洲最大的贸易伙伴。今年双边贸易额预计可超过3000亿美元。</p>
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFgg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">耿和：高智晟撰文声援郭飞雄后失联</a>
 </h2>
@@ -73,7 +73,7 @@
 美联社的报道由此猜测，高智晟可能因为发声而再次受到惩罚。</p>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFeT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德军“旋风”侦察机能起飞的不到一半</a>
 </h2>
