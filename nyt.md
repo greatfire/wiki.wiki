@@ -38,7 +38,7 @@
 </h2>
 <p>承诺在一封扎克伯格夫妇致新生女儿麦克斯的公开信中做出，所涉及股票目前的市值为450亿美元。扎克伯格夫妇说这笔钱将用于支持教育、医疗和社区建设。                Facebook, via Agence France-Presse — Getty Images                Facebook首席执行官马克·扎克伯格和妻子普莉希拉·陈、女儿麦克斯。                旧金山——本周二，Facebook联合创始人暨首席执行官马克·扎克伯格(Mark Zuckerberg)宣布，他和妻子将把“我们一生中”99%的Facebook股票用于慈善事业；这些股票目前市...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151202/c02chinabrick/" target="nyt-mirror">行为艺术家吸尘百日制“北京雾霾砖”</a>
 </h2>
@@ -134,7 +134,7 @@
 </h2>
 <p>走私贩奥马尔称自己亲眼目睹过红水银的威力，土耳其的一家通讯社也报道过缴获红水银火箭弹头的新闻。ISIS甚至握有红水银的图片，他们愿为每一件付出400万美元。                Illustration by Boris Pelcer                                ISIS的“终极武器”幻想（一）：神秘的红水银鳄鱼下单的时候，阿布·奥马尔说，走私者问伊斯兰国愿意付多少钱，得到的答案很含糊。伊斯兰国会付钱的，他说，“不管要多少。”这不是生意人要听的实际答案，所以鳄鱼给出了更具体的回答。如果与他通过WhatsApp传给阿布·奥马尔的一组图片相符，每一件红水...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20151201/c01virginia-reader/" target="nyt-mirror">记者枪击案引枪支法争议</a>
 </h2>

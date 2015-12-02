@@ -45,7 +45,7 @@
 但近一段时间，在涉及重大交易时，中国企业多次因澳方的安全顾虑而在招标中被排斥出局。例如2013年华为在澳大利亚全国宽带网络工程竞标中被拒之门外，该项目涉及金额达数百亿美元。</p>
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFiT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">打破禁忌：希特勒《我的奋斗》德国出版</a>
 </h2>
@@ -127,7 +127,7 @@
 到目前为止，读者在德国市场只能买到该书的摘抄或删减版本。而在美国和英国的书店中，早已经可以买到该书的德语完整版。读者在中国目前无法通过正规渠道购买《我的奋斗》一书，但通过网络下载和台湾的出版机构，也可以获取该书的中文翻译版。</p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFh2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平二访南非 大赞友谊和合作</a>
 </h2>
@@ -214,7 +214,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFaa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美将向伊拉克派特种部队 什叶派说不</a>
 </h2>
