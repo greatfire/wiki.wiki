@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151202/cc02moon/" target="nyt-mirror">地球上的金矿和月球有什么关系？（英文）</a>
+</h2>
+<p>电脑模型证实，月球形成之初，太阳系内的“巨石”不断从月球身边掠过，造成月球轨道倾斜；其中一些巨石富含贵金属，撞击地球，留下了黄金和白金。（欢迎读者试译本文。）摘要：电脑模型支持科学家的一个假说：月球形成之初，太阳系内“巨石”横飞，不断从月球身边掠过，造成月球轨道倾斜；其中一些巨石富含贵金属，撞击地球，留下了黄金和白金。The moon’s orbit is askew, and two planetary scientists believe that they have come up with a good reason.Intriguingly, their idea also expl...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151201/c01iht-edchappatte/" target="nyt-mirror">巴黎气候大会，谈气候还是谈恐怖主义？</a>
 </h2>
 <p>巴黎袭击发生仅两周后，法国已经开始全力备战另一个安全挑战：近5万名访客和147位国家元首陆续抵达巴黎，参加巴黎气候大会。                Patrick Chappatte                                巴黎恐怖袭击事件发生两周后，法国正在备战举办气候变化领域的全球性大型会议——巴黎气候大会。相关文章:巴黎气候大会开幕， 多国领袖表态纽约时报中文网 国际纵览...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20151201/c01salmon-reader/" target="nyt-mirror">美国批准全球首例可食用转基因三文鱼</a>
 </h2>
 <p>FDA批准一种生长快速的转基因三文鱼用于人类消费，这是全球首例获准供人类食用的转基因动物。一些消费者和环境组织强烈反对这一决定。（翻译：Molly Wu）                Paul Darrow for The New York Times                AquaBounth技术公司开发的基因工程三文鱼，（图后方）和一只传统养殖的三文鱼。两只年龄基本相当。                美国食品药品监督管理局（FDA）周四批准上市了一种转基因三文鱼，这是首例获准供上市和食用的转基因动物。自从上世纪90年代开始，一家名为AquaBounty Technologies...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151201/cc01climate-responses/" target="nyt-mirror">中国环境危机，这事你怎么看？</a>
-</h2>
-<p>巴黎气候大会本周举行。碳排放问题给你居住的城市或乡村、给你的生活带来了哪些影响？你认为自己的行为是否能影响气候变化的趋势？欢迎来信告诉我们。                Jason Lee/Reuters                6月，从中国湖南省的一座火力发电厂看出去的景象。中国每年因化石燃料燃烧和水泥生产排放100亿吨二氧化碳。                巴黎气候大会周一开幕。各国代表将就全球减排目标举行艰难磋商。作为经济总量和碳排放的大国，中国面临减排的巨大压力。与此同时，中国环境问题正在日益严重地影响国人生活。环境问题是一个国际议题，同时也是每个人每天需要面对的现实。你对气...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
