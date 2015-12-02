@@ -38,7 +38,7 @@
 </h2>
 <p>承诺在一封扎克伯格夫妇致新生女儿麦克斯的公开信中做出，所涉及股票目前的市值为450亿美元。扎克伯格夫妇说这笔钱将用于支持教育、医疗和社区建设。                Facebook, via Agence France-Presse — Getty Images                Facebook首席执行官马克·扎克伯格和妻子普莉希拉·陈、女儿麦克斯。                旧金山——本周二，Facebook联合创始人暨首席执行官马克·扎克伯格(Mark Zuckerberg)宣布，他和妻子将把“我们一生中”99%的Facebook股票用于慈善事业；这些股票目前市...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151202/tc02smog/" target="nyt-mirror">读者记录“十面霾伏”的中国</a>
 </h2>
