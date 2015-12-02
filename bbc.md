@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_america_shooting" target="bbc-mirror">美国加州发生枪击受害者多达20人</a>
+</h2>
+<p>美国加利福尼亚州的圣贝纳迪诺郡（San Bernardino）发生枪击，报道说受害者多达20人，据说有三名枪手开枪。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_america_shooting" target="bbc-mirror">美国加州发生枪击，受害者多达20人。</a>
 </h2>
 <p>美国加利福尼亚州的圣贝纳迪诺郡（San Bernardino）发生枪击，报道说受害者多达20人。</p>
@@ -117,7 +123,7 @@
 </h2>
 <p>当巴黎气候大会更多关注减少温室气体之际，中国的一位民营企业家却提出治理荒漠减少全球变暖的思路。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_south_sudan_chinese_peacekeeping_mission" target="bbc-mirror">特写：中国赴南苏丹维和步兵营</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_australia_weather_bureau_hacked" target="bbc-mirror">澳大利亚气象局拒绝对中国黑客攻击发表评论</a>
-</h2>
-<p>澳大利亚气象局拒绝对气象局网站被中国网络黑客攻击的报道发表评论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_australia_weather_bureau_hacked" target="bbc-mirror">澳洲气象局拒绝对中国黑客攻击报道发表评论</a>
 </h2>
 <p>澳大利亚气象局拒绝对气象局网站被中国网络黑客攻击的报道发表评论。</p>
 <p>
