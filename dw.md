@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HG85?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">加州发生枪击案</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）圣伯纳迪诺消防部门在推特上写道，枪击案有超过"20名受害者"，但人们并不知道死者和伤者的具体人数。美国电视画面可以看到当地出现了数辆救护车和警车。</p>
+<p>
+CNN报道，当地警方证实出现意外，并向居民发出不要出门的警告。德新社报道称，一共有三名嫌疑人。</p>
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HFyl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：深灰色警报</a>
 </h2>
 <p>
@@ -394,7 +406,7 @@ rechts
 到目前为止，读者在德国市场只能买到该书的摘抄或删减版本。而在美国和英国的书店中，早已经可以买到该书的德语完整版。读者在中国目前无法通过正规渠道购买《我的奋斗》一书，但通过网络下载和台湾的出版机构，也可以获取该书的中文翻译版。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFh2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平二访南非 大赞友谊和合作</a>
 </h2>
@@ -859,83 +871,6 @@ rechts
 </div> <p>
 分析人士指出，如果没有合适的规则，一起意外的摩擦很快就能升级为一起较大规模的国际冲突。不过，日本天普大学亚洲研究所主任金斯顿并不认为中国会在钓鱼岛/尖阁列岛上采取其在南海上的咄咄逼人态势，"美国在冲绳、西太平洋地区拥有不少驻军。尽管双方都会严密互相监视，但中国入侵争议岛屿的可能性几乎不存在。"</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HFTu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“德国制造”的空气净化器到底多靠谱？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）随着北京这几天遭遇罕见雾霾污染，如何在家中滤化PM2.5"自救"再度成为大众关注的话题。其中，尤其有众多消费者信赖"德国制造"的质量标准，将德国产品作为购买首选。</p>
-<p>
-翻看一些中国著名的网购网站，会发现许多商家都用"德国制造"、"德国技术"来推销自己的空气净化器。但仔细一看，只能看到很少一些在德国市场上也能够见到的空气净化装置。其中包括号称德国制造的"文塔"（Venta）空气清洗器。中国商家的广告里将其称为"均衡空气专家"，是"欧洲第一净化器品牌……连续10年蝉联欧洲净化器销售第一的桂冠。"部分商家在产品介绍的网站上贴出了"德国权威报告"，指出"文塔"系列产品开机一个小时后，"小于２．５微米的颗粒物自然衰减百分比高达７０％左右"。</p>
-<p>
-<b>"文塔"无法过滤ＰＭ２．５</b></p>
-
-<div class="picBox	
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18887426/18886213" rel="nofollow" style="cursor: pointer;">
-<img width="220" height="293" border="0" src="http://dw.com/image/0,,18886213_404,00.jpg" alt="China Smog in Peking" title="空气过滤器已经成为中国民众家中的标准家电"></a>
-<p>空气过滤器已经成为中国民众家中的标准家电</p>
-</div>
-<p>然而，德国之声咨询德国"文塔"公司德国总部后发现，中国商家的上述表态有明显误导倾向，近乎欺骗。德国"文塔"公司技术服务部门的负责人本多夫（Anke Penndorf）表示，"文塔"公司的所有空气净化产品都无法过滤空气中的PM2.5颗粒，该公司产品能够过滤微粒的最小直径为１０微米，是ＰＭ２．５的4倍。本多夫解释说，因为德国的空气质量和亚洲国家，特别是中国有很大不同，德国厂商没有必要为欧洲市场生产能够过滤ＰＭ２．５的空气净化设备。"文塔"等德国厂商生产的过滤设备主要针对欧洲大量的花粉或粉尘过敏者。但从技术理论上来说，生产能过滤ＰＭ２．５颗粒的产品不是一件难事，而且也能够让普通家用消费者能够承担得起。但本多夫坦言自己也不知道哪些德国厂商目前正在生产这样的产品。</p>
-<p>
-要想寻找有关德国厂商，就不得不依靠独立质量检测机构或消费者协会的帮助。产品测试基金会（Stiftung Warentest）是德国权威的商品和服务评测机构。该基金会从90年代开始，就没有推出任何有关空气净化装置的监测对比报告。基金会的发言人告诉德国之声，原因是近几十年德国和欧洲的空气质量没有过滤净化的必要。德国的"消费者协会"（Verbraucherzentrale）也表示没有专人关注空气过滤产品。</p>
-<p>
-<b>"谜一般"的Ｒｏｔｏ</b></p>
-<p>
-所以，在德国要想找到能够过滤PM2.5 的家用空气净化设备，还真不是一件容易的事情。在包括"淘宝"在内的中国网购网站上，除了文塔以外，还有包括"Comedes"和"Roto"在内的"德国品牌"空气净化器。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E9%9B%BE%E9%9C%BE%E8%BF%9E%E7%88%86%E8%A1%A8-%E7%99%BE%E5%A7%93%E6%97%A0%E5%A5%88%E9%BD%90%E7%9B%BC%E9%A3%8E%E6%9D%A5/a-18886038" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京雾霾连爆表 百姓无奈齐盼风来</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>北京自上周以来罕见严重雾霾天，在周二（12月1日）也不见好转。 (01.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E8%AE%A9%E5%A4%A7%E5%AE%B6%E5%85%B1%E4%BA%AB%E6%9B%B4%E5%A5%BD%E7%9A%84%E7%A9%BA%E6%B0%94/a-18885732" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泽林视点：让大家共享更好的空气</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>如果中国投资清洁能源，受益的不仅是中国人民，全世界都会得到好处。德国之声专栏作者泽林认为，北京也会由此成为同气候变化作斗争的巨大推动力。 (30.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E5%BC%80%E6%B0%94%E5%80%99%E5%B3%B0%E4%BC%9A-%E5%8C%97%E4%BA%AC%E8%BF%8E%E4%B8%A5%E9%87%8D%E9%9B%BE%E9%9C%BE/a-18884140" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">巴黎开气候峰会 北京迎严重雾霾 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>重度雾霾再次降临北京。中国首都拉响空气重污染二级"橙色"预警。高速公路暂时关闭，部分工厂、建筑工地停止作业，当局警告市民避免外出，而这一切正值巴黎气候大会召开之际。 (30.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E9%81%AD%E9%81%87%E5%85%A5%E5%86%AC%E4%BB%A5%E6%9D%A5%E6%9C%80%E4%B8%A5%E9%87%8D%E9%9B%BE%E9%9C%BE/a-18881353" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京遭遇入冬以来最严重雾霾</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德新社报道称，北京周六迎来了这个冬天最严重的一次雾霾。据美国政府掌握的测量结果，北京周六的空气污染程度将近为世界卫生组织所设最高上限的20倍。 (28.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>其中Roto公司的产品号称是"德国工学艺术完美体现"，产品设计风格与美国苹果公司的产品接近。据称，公司诞生于杜塞尔多夫，创始人是Leo Dieck先生，于2008年在中国建立研发、生产基地。该公司自称"产品的PM2.5净化效率在十分钟后能够超过99%"。德国之声试图找出该公司在德国的地址，并与其技术部门取得联系。但调查结果发现，德国本土目前没有名为"Roto"的空气净化器生产商。通过德国人常使用的亚马逊、E-Bay等大型网购网站也无法搜索到Roto公司的任何产品。</p>
-<p>
-<b>并非高科技</b></p>
-<p>
-与"Roto"公司不同，在互联网上确实能够找到"Comedes"公司的网页。浏览其产品介绍，发现该公司旗下一款型号为"LR130"的产品据称能过滤室内空气中99.95%的直径小于0.3微米的细微颗粒，也就是PM0.3。公司负责人谭胡伯尔（Philipp <b>Thannhuber</b>）向德国之声透露：能够过滤ＰＭ２．５的空气净化器不是什么高科技产品。不过，由于全球生产相关过滤装置的厂家只有６到７家，所以空气净化器厂商在核心部件上的选择非常有限。按照现在过滤装置的生产技术，许多厂商都可以生产出能够过滤空气中ＰＭ２．５的民用产品。</p>
-<p>
-但这并不意味着这样的设备能够"过滤房间中的99%的PM2.5 污染微粒"，只能说明设备能够把经过过滤装置的空气中99%以上的PM2.5过滤掉。技术出身的谭胡伯尔解释说，一个３５平米房间的空气何时才能够被过滤成符合世界卫生组织的标准，也就是ＰＭ２．５颗粒物在２４小时内的平均浓度为每立方米２５微克，取决于这个房间的取暖、通风等情况。另外，有多少人在房间内，以及房间内空气原本的污染程度都将严重影响空气过滤装置的净化效果。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
