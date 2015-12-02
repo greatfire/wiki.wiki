@@ -93,7 +93,7 @@
 </h2>
 <p>当巴黎气候大会更多关注减少温室气体之际，中国的一位民营企业家却提出治理荒漠减少全球变暖的思路。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_south_sudan_chinese_peacekeeping_mission" target="bbc-mirror">特写：中国赴南苏丹维和步兵营</a>
 </h2>
