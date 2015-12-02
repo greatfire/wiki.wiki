@@ -120,7 +120,7 @@
 在12月1日的会议上，加拿大外长迪翁（Stephane Dion）表示"支持土耳其"。德国和丹麦均向驻扎在地中海东部的北约舰队派遣了军舰。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFZO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平抵津巴布韦访问 两国签署多项合作协议</a>
 </h2>
