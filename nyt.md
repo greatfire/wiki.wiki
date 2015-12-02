@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151202/t02nannies/" target="nyt-mirror">好莱坞婚姻新杀手：性感的小保姆</a>
+</h2>
+<p>丈夫和保姆出轨已成为好莱坞婚姻决裂的一大原因。年轻漂亮的保姆成了大众想象中的潜在“小三”，如同埋在家里的定时炸弹。于是明星妻子找保姆时都要求：我不要长得漂亮的。                Francois Durand/Getty Images                盖文·罗斯戴尔和格温·史蒂芬妮，他们的保姆最近制造了一系列小报头条。                                    Rose Prouser/Reuters                    伊桑·霍克与乌玛·瑟曼离婚，娶了他们孩子的保姆。                          ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151202/cc02moon/" target="nyt-mirror">地球上的金矿和月球有什么关系？（英文）</a>
 </h2>
 <p>电脑模型证实，月球形成之初，太阳系内的“巨石”不断从月球身边掠过，造成月球轨道倾斜；其中一些巨石富含贵金属，撞击地球，留下了黄金和白金。（欢迎读者试译本文。）摘要：电脑模型支持科学家的一个假说：月球形成之初，太阳系内“巨石”横飞，不断从月球身边掠过，造成月球轨道倾斜；其中一些巨石富含贵金属，撞击地球，留下了黄金和白金。The moon’s orbit is askew, and two planetary scientists believe that they have come up with a good reason.Intriguingly, their idea also expl...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151201/c01climate-price/" target="nyt-mirror">碳应该有一个全球价格吗？</a>
 </h2>
 <p>已有90国承诺在减排计划中采用碳定价机制，对碳排放征税，或交易碳排放权，美国不在其中。法德等国呼吁建立全球性的定价体系；能源行业反对碳税的态度也日渐转变。法国布尔歇——碳应该有一个全球价格吗？很多国家认为应该有。约40个国家和23个地区、州和城市已经建立了碳定价机制，它们总共占全球温室气体排放量的12%。90个国家已承诺，将在其减排计划中采用碳定价机制，具体方式可以是对碳排放征税，也可以用市场机制来开展碳排放权交易——称为“排放限额与交易”系统。美国不在那90个国家之列，而这个问题太过敏感，无法成为巴黎气候大会的议程。但在周一的会谈期间，加拿大、智利、埃塞俄比亚、法国、德国和墨西哥的领导人以加...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20151201/c01salmon-reader/" target="nyt-mirror">美国批准全球首例可食用转基因三文鱼</a>
-</h2>
-<p>FDA批准一种生长快速的转基因三文鱼用于人类消费，这是全球首例获准供人类食用的转基因动物。一些消费者和环境组织强烈反对这一决定。（翻译：Molly Wu）                Paul Darrow for The New York Times                AquaBounth技术公司开发的基因工程三文鱼，（图后方）和一只传统养殖的三文鱼。两只年龄基本相当。                美国食品药品监督管理局（FDA）周四批准上市了一种转基因三文鱼，这是首例获准供上市和食用的转基因动物。自从上世纪90年代开始，一家名为AquaBounty Technologies...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
