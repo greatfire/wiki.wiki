@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_xi_africa" target="bbc-mirror">习近平抵达南非出席中非领导人峰会</a>
+</h2>
+<p>中国国家主席习近平抵达南非准备出席为期两天的中国-非洲峰会，与非洲领导人寻求更多的投资合作。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151202_vid_zhangxian" target="bbc-mirror">视频：华裔女指挥家张弦谈职场面临挑战</a>
 </h2>
 <p>华裔女指挥家张弦将成为BBC威尔士国家乐团首席客座指挥。她说自己在男性世界中须要大声疾呼。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>当巴黎气候大会更多关注减少温室气体之际，中国的一位民营企业家却提出治理荒漠减少全球变暖的思路。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_south_sudan_chinese_peacekeeping_mission" target="bbc-mirror">特写：中国赴南苏丹维和步兵营</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_facebook_donation_99_shares" target="bbc-mirror">脸书创办人扎克伯格为新生爱女捐出99%股份</a>
 </h2>
 <p>社交网站“脸书”创办人马克·扎克伯格和华裔妻子普莉希拉·陈宣布，他们将捐出99%脸书股份，让刚出生的女儿马克斯“在比我们更美好的世界里成长”</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151202_imf_china_renminbi_sdr" target="bbc-mirror">朱光耀：人民币加入SDR不是中国改革终点</a>
-</h2>
-<p>中国财政部副部长朱光耀周二（12月1日）说人民币可以实现自由兑换前，中国仍将继续实施有管理的浮动汇率机制。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
