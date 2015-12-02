@@ -33,7 +33,7 @@
 </h2>
 <p>英国加入对叙利亚境内“伊斯兰国”武装的空袭能起到多大的作用？能否阻止恐怖分子对英国发动的袭击呢？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_xi_africa" target="bbc-mirror">习近平抵达南非出席中非领导人峰会</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>澳大利亚气象局拒绝对气象局网站被中国网络黑客攻击的报道发表评论。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_australia_weather_bureau_hacked" target="bbc-mirror">澳洲气象局拒绝对中国黑客攻击报道发表评论</a>
 </h2>
 <p>澳大利亚气象局拒绝对气象局网站被中国网络黑客攻击的报道发表评论。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151202_vid_chinese_peacekeeping_mission_south-sudan" target="bbc-mirror">视频：中国驻南苏丹维和步兵营</a>
 </h2>
