@@ -33,7 +33,7 @@
 </h2>
 <p>香港粤剧发烧友陈惠坚讲述爱上这个艺术的点点滴滴。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151202_press_review" target="bbc-mirror">英媒：中国入非洲领先 人民币入篮挑战</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>日本执政自民党干事长谷垣祯一和公明党干事长井上义久周三（12月2日）启程访问青岛和北京，预定在4天访华行程中，恢复与中国共产党中断了6年的中日执政党交流机制。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151202_china_hiv_rise" target="bbc-mirror">中国学生和外国人艾滋病感染“呈上升趋势”</a>
 </h2>
