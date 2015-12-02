@@ -21,13 +21,13 @@
 </h2>
 <p>这家中国国有银行上周在美国曼哈顿一家法院遭到起诉，罪名是拒绝提供相关客户数据和蔑视法庭。中国银行称，提供这些信息会侵犯隐私权。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_china_usa_cyber_talk" target="bbc-mirror">中美网络安全对话：同意建立热线机制</a>
 </h2>
 <p>中国与美国在华盛顿首次就打击网络犯罪进行高级别联合对话，正式决定建立网络安全热线机制。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_australia_sydney_police_shooting_threat" target="bbc-mirror">澳大利亚悉尼警方因安全威胁搜查两栋住宅</a>
 </h2>
@@ -51,19 +51,19 @@
 </h2>
 <p>美国国防部长卡特说，美国将在伊拉克部署特种部队增加对伊斯兰国武装的压力。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151201_russia_china_vladmir_village" target="bbc-mirror">走进俄国：探访“莫斯科-喀山”高铁争议村庄</a>
 </h2>
 <p>BBC中文网记者子川前往俄罗斯弗拉基米尔市附近的一座村庄，了解当地人对很可能给他们生活带来巨变的“莫斯科—喀山”高铁的看法。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_airasia_crash" target="bbc-mirror">亚航空难：系统故障加机组操作不当致坠机</a>
 </h2>
 <p>印尼官员表示，针对去年12月发生的亚行坠机事件进行的调查发现，零件故障是导致坠机的“主要因素”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151201_paris_climate_lixin" target="bbc-mirror">中国的绿色转变可能让巴黎气候峰会成功</a>
 </h2>
