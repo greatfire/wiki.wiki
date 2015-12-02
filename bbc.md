@@ -75,13 +75,13 @@
 </h2>
 <p>华裔女指挥家张弦将成为BBC威尔士国家乐团首席客座指挥。她说自己在男性世界中须要大声疾呼。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_aung_san_suu_kyi_talks" target="bbc-mirror">昂山素季与缅总统及军方会晤讨论权力移交</a>
 </h2>
 <p>在上月缅甸大选中赢得多数选票的反对党领导人昂山素季与现任总统吴登盛举行会谈，讨论政权移交问题。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/12/151202_hkreview_high_speed_rail" target="bbc-mirror">香港观察：一地两检与两地一检</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>当一名官员的理想信念出现了偏差，党性修养缺失，便会经受不住糖衣炮弹的诱惑，行为出现偏差，滑向万劫不复的深渊。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_nato_montenegro_membership" target="bbc-mirror">北约继续东扩 邀请黑山共和国加盟</a>
 </h2>
