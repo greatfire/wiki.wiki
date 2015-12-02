@@ -63,13 +63,13 @@
 </h2>
 <p>气候灾难促使中国改变对气候变化的立场。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151201_china_manchester_city" target="bbc-mirror">中国财团买进曼城足球俱乐部13%股权</a>
 </h2>
 <p>华人文化产业基金联手中信资本以4亿美元收购曼城俱乐部母公司城市足球集团13%的股份。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151201_uk_immigration" target="bbc-mirror">分析：如何解读英国第三季度移民数据</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>70后辽宁丹东出生的张弦，成为BBC有史以来第一位聘任的华裔首席指挥。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_china_zimbabwe" target="bbc-mirror">习近平访问津巴布韦 巩固中国外交基石</a>
 </h2>
