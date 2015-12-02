@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151202_paris_climate_3" target="bbc-mirror">库布其治沙：中国一带一路的开弓之箭</a>
+</h2>
+<p>当巴黎气候大会更多关注减少温室气体之际，中国的一位民营企业家却提出治理荒漠减少全球变暖的思路。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_south_sudan_chinese_peacekeeping_mission" target="bbc-mirror">特写：中国赴南苏丹维和步兵营</a>
 </h2>
 <p>作为非洲最大贸易伙伴，中国在非洲大陆的维和任务和生意相伴而行。中国在非洲扮演的新角色如何常态化？伙伴多元化是否已成为非洲的自然选择？</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151201_vid_100w_chinese_women_debate" target="bbc-mirror">视频讨论：21世纪中国女性地位</a>
 </h2>
 <p>BBC中文讨论会探讨当今社会对女性的期待、中国大陆和香港男女平等的现状和问题。这是BBC“巾帼百名”系列（100 Women）的一部分。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151201_vid_china_climate_impact" target="bbc-mirror">视频：中国改变对气候变化的立场</a>
-</h2>
-<p>气候灾难促使中国改变对气候变化的立场。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
