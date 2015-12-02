@@ -57,7 +57,7 @@
 </h2>
 <p>高铁工程虽有延误，但一地两检的问题和解决方案终露端倪，甚至有可能动摇一国两制。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151202_vid_cantonopera" target="bbc-mirror">视频：一个爱上粤剧的青年</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>澳大利亚气象局拒绝对气象局网站被中国网络黑客攻击的报道发表评论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_australia_weather_bureau_hacked" target="bbc-mirror">澳洲气象局拒绝对中国黑客攻击报道发表评论</a>
 </h2>
 <p>澳大利亚气象局拒绝对气象局网站被中国网络黑客攻击的报道发表评论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151202_vid_chinese_peacekeeping_mission_south-sudan" target="bbc-mirror">视频：中国驻南苏丹维和步兵营</a>
 </h2>
