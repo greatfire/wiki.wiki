@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_syria_airstrike_facts" target="bbc-mirror">英对叙IS空袭：你所需要了解的一些事实</a>
+</h2>
+<p>英国加入对叙利亚境内“伊斯兰国”武装的空袭能起到多大的作用？能否阻止恐怖分子对英国发动的袭击呢？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_xi_africa" target="bbc-mirror">习近平抵达南非出席中非领导人峰会</a>
 </h2>
 <p>中国国家主席习近平抵达南非准备出席为期两天的中国-非洲峰会，与非洲领导人寻求更多的投资合作。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>作为非洲最大贸易伙伴，中国在非洲大陆的维和任务和生意相伴而行。中国在非洲扮演的新角色如何常态化？伙伴多元化是否已成为非洲的自然选择？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_australia_weather_bureau_hacked" target="bbc-mirror">澳大利亚气象局拒绝对中国黑客攻击发表评论</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_facebook_donation_99_shares" target="bbc-mirror">庆祝女儿诞生脸书创办人捐99%股份用于慈善</a>
 </h2>
 <p>社交网站“脸书”创办人马克·扎克伯格和华裔妻子普莉希拉·陈宣布，他们将捐出99%脸书股份，让刚出生的女儿马克斯“在比我们更美好的世界里成长”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_facebook_donation_99_shares" target="bbc-mirror">脸书创办人扎克伯格为新生爱女捐出99%股份</a>
-</h2>
-<p>社交网站“脸书”创办人马克·扎克伯格和华裔妻子普莉希拉·陈宣布，他们将捐出99%脸书股份，让刚出生的女儿马克斯“在比我们更美好的世界里成长”</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
