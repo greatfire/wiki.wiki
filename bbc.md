@@ -33,19 +33,19 @@
 </h2>
 <p>中国财政部副部长朱光耀周二（12月1日）说人民币可以实现自由兑换前，中国仍将继续实施有管理的浮动汇率机制。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151202_boc_daily_fine_counterfeit_us" target="bbc-mirror">拒绝配合假货调查 中国银行在美面临高额罚款</a>
 </h2>
 <p>这家中国国有银行上周在美国曼哈顿一家法院遭到起诉，罪名是拒绝提供相关客户数据和蔑视法庭。中国银行称，提供这些信息会侵犯隐私权。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_china_usa_cyber_talk" target="bbc-mirror">中美网络安全对话：同意建立热线机制</a>
 </h2>
 <p>中国与美国在华盛顿首次就打击网络犯罪进行高级别联合对话，正式决定建立网络安全热线机制。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_australia_sydney_police_shooting_threat" target="bbc-mirror">澳大利亚悉尼警方因安全威胁搜查两栋住宅</a>
 </h2>
