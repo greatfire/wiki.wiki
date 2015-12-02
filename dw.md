@@ -56,7 +56,7 @@ rechts
 明年，德国依旧会创造许多需要有专业技能的岗位。纽伦堡就业市场与职业研究所指出，企业服务行业的人才需求量的增幅最大，所需人才包括企业咨询师、广告代理商、税务顾问、建筑师、审计师和市场调研人员等。另外，建筑行业也会新聘不少专业人员。就业市场的研究人员还称，鉴于难民人数的上升，拥有较少技能的人员也有相应的就业机会：数月以来，保安和门卫的需求量也在不断增加。</p>
 </p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFjL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伦敦民众示威 反对英国空袭叙利亚</a>
 </h2>
@@ -226,7 +226,7 @@ rechts
 中国自2009年起一直是非洲最大的贸易伙伴。今年双边贸易额预计可超过3000亿美元。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFgg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">耿和：高智晟撰文声援郭飞雄后失联</a>
 </h2>

@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_aung_san_suu_kyi_talks" target="bbc-mirror">昂山素季与缅总统及军方会晤讨论权力移交</a>
+</h2>
+<p>在上月缅甸大选中赢得多数选票的反对党领导人昂山素季与现任总统吴登盛举行会谈，讨论政权移交问题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/12/151202_hkreview_high_speed_rail" target="bbc-mirror">香港观察：一地两检与两地一检</a>
 </h2>
 <p>高铁工程虽有延误，但一地两检的问题和解决方案终露端倪，甚至有可能动摇一国两制。</p>
 <p>
 	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151202_vid_cantonopera" target="bbc-mirror">视频：一个爱上粤剧的青年</a>
+</h2>
+<p>香港粤剧发烧友陈惠坚讲述爱上这个艺术的点点滴滴。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/12/151202_focusonchina_chinese_currency" target="bbc-mirror">透视中国：“中国货币”入篮后看改革</a>
 </h2>
@@ -39,11 +51,17 @@
 </h2>
 <p>见了外国记者，北京人大多噤声，拉各斯人滔滔不绝？从中国调去尼日利亚，感悟异同，探讨非洲大国能否仿效亚洲巨人实现转变。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151202_coc_bribery" target="bbc-mirror">大家谈中国：“受贿系大环境所致”是大实话？</a>
 </h2>
 <p>当一名官员的理想信念出现了偏差，党性修养缺失，便会经受不住糖衣炮弹的诱惑，行为出现偏差，滑向万劫不复的深渊。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_nato_montenegro_membership" target="bbc-mirror">北约继续东扩 邀请黑山共和国加盟</a>
+</h2>
+<p>北约正式邀请巴尔干半岛国家黑山共和国加盟，这是6年以来首次再次东扩。北约秘书长斯托尔滕贝格形容这是一项“具有历史意义的”决定。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -118,24 +136,6 @@
 <p>中国与美国在华盛顿首次就打击网络犯罪进行高级别联合对话，正式决定建立网络安全热线机制。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_australia_sydney_police_shooting_threat" target="bbc-mirror">澳大利亚悉尼警方因安全威胁搜查两栋住宅</a>
-</h2>
-<p>澳大利亚悉尼警方对该市两处住宅进行了搜查，此前悉尼一个警察局被怀疑受到威胁。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_cuba_doctors" target="bbc-mirror">古巴恢复旅游许可令限制医生出国防人才外流</a>
-</h2>
-<p>古巴为了 防止人才外流，恢复实施旅游许可令，限制医生离开该国前往美国或者其它国家工作。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151201_syria_corbyn" target="bbc-mirror">叙利亚空袭：科尔宾称法美应侧重和平方案</a>
-</h2>
-<p>英国工党领袖科尔宾对BBC表示，法国和美国应该把“努力放在”为叙利亚内战找出和平的解决方案。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
