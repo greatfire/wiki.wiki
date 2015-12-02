@@ -75,7 +75,7 @@
 </h2>
 <p>见了外国记者，北京人大多噤声，拉各斯人滔滔不绝？从中国调去尼日利亚，感悟异同，探讨非洲大国能否仿效亚洲巨人实现转变。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151202_coc_bribery" target="bbc-mirror">大家谈中国：“受贿系大环境所致”是大实话？</a>
 </h2>
