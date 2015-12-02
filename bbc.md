@@ -21,13 +21,13 @@
 </h2>
 <p>美国加利福尼亚州的圣贝纳迪诺郡（San Bernardino）发生枪击，报道说受害者多达20人。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_guantanamo_wrongful_imprisonment" target="bbc-mirror">美国承认一关湾囚徒被误认坐13年冤狱</a>
 </h2>
 <p>美国官员承认，一名也门人被错认为“基地”组织恐怖分子，在古巴关塔那摩湾基地被囚13年。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151202_vid_live_britain_syria_vote" target="bbc-mirror">视频直播：英下院辩论空袭叙利亚IS武装</a>
 </h2>
