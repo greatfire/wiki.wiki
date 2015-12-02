@@ -81,7 +81,7 @@
 </h2>
 <p>作为非洲最大贸易伙伴，中国在非洲大陆的维和任务和生意相伴而行。中国在非洲扮演的新角色如何常态化？伙伴多元化是否已成为非洲的自然选择？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_australia_weather_bureau_hacked" target="bbc-mirror">澳大利亚气象局拒绝对中国黑客攻击发表评论</a>
 </h2>
