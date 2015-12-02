@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_australia_weather_bureau_hacked" target="bbc-mirror">澳洲气象局拒绝对中国黑客攻击报道发表评论</a>
+</h2>
+<p>澳大利亚气象局拒绝对气象局网站被中国网络黑客攻击的报道发表评论。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151202_vid_chinese_peacekeeping_mission_south-sudan" target="bbc-mirror">视频：中国驻南苏丹维和步兵营</a>
 </h2>
 <p>今年早些时候，中国开始在南苏丹部署成百上千的军队，以增援当地的联合国维和任务。这是中国在海外维和行动中派出的第一个步兵营。</p>
@@ -45,13 +51,13 @@
 </h2>
 <p>社交网站“脸书”创办人马克·扎克伯格和华裔妻子普莉希拉·陈宣布，他们将捐出99%脸书股份，让刚出生的女儿马克斯“在比我们更美好的世界里成长”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_facebook_donation_99_shares" target="bbc-mirror">脸书创办人扎克伯格为新生爱女捐出99%股份</a>
 </h2>
 <p>社交网站“脸书”创办人马克·扎克伯格和华裔妻子普莉希拉·陈宣布，他们将捐出99%脸书股份，让刚出生的女儿马克斯“在比我们更美好的世界里成长”</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151202_imf_china_renminbi_sdr" target="bbc-mirror">朱光耀：人民币加入SDR不是中国改革终点</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151201_china_manchester_city" target="bbc-mirror">中国财团买进曼城足球俱乐部13%股权</a>
 </h2>
 <p>华人文化产业基金联手中信资本以4亿美元收购曼城俱乐部母公司城市足球集团13%的股份。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151201_uk_immigration" target="bbc-mirror">分析：如何解读英国第三季度移民数据</a>
-</h2>
-<p>英国移民局日前发布了2015年第三季度英国签证官方数据，数据包括全球范围内的全部英国签证类型。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
