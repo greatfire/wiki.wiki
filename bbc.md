@@ -27,7 +27,7 @@
 </h2>
 <p>社交网站“脸书”创办人马克·扎克伯格和华裔妻子普莉希拉·陈宣布，他们将捐出99%脸书股份，让刚出生的女儿马克斯“在比我们更美好的世界里成长”</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151202_imf_china_renminbi_sdr" target="bbc-mirror">朱光耀：人民币加入SDR不是中国改革终点</a>
 </h2>
