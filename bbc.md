@@ -57,13 +57,13 @@
 </h2>
 <p>社交网站“脸书”创办人马克·扎克伯格和华裔妻子普莉希拉·陈宣布，他们将捐出99%脸书股份，让刚出生的女儿马克斯“在比我们更美好的世界里成长”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_facebook_donation_99_shares" target="bbc-mirror">脸书创办人扎克伯格为新生爱女捐出99%股份</a>
 </h2>
 <p>社交网站“脸书”创办人马克·扎克伯格和华裔妻子普莉希拉·陈宣布，他们将捐出99%脸书股份，让刚出生的女儿马克斯“在比我们更美好的世界里成长”</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151202_imf_china_renminbi_sdr" target="bbc-mirror">朱光耀：人民币加入SDR不是中国改革终点</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>古巴为了 防止人才外流，恢复实施旅游许可令，限制医生离开该国前往美国或者其它国家工作。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151201_syria_corbyn" target="bbc-mirror">叙利亚空袭：科尔宾称法美应侧重和平方案</a>
 </h2>
