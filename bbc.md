@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151202_boc_daily_fine_counterfeit_us" target="bbc-mirror">拒绝配合假货调查 中国银行在美面临高额罚款</a>
+</h2>
+<p>这家中国国有银行上周在美国曼哈顿一家法院遭到起诉，罪名是拒绝提供相关客户数据和蔑视法庭。中国银行称，提供这些信息会侵犯隐私权。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_australia_sydney_police_shooting_threat" target="bbc-mirror">澳大利亚悉尼警方因安全威胁搜查两栋住宅</a>
+</h2>
+<p>澳大利亚悉尼警方对该市两处住宅进行了搜查，此前悉尼一个警察局被怀疑受到威胁。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_cuba_doctors" target="bbc-mirror">古巴恢复旅游许可令限制医生出国防人才外流</a>
 </h2>
 <p>古巴为了 防止人才外流，恢复实施旅游许可令，限制医生离开该国前往美国或者其它国家工作。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151201_syria_corbyn" target="bbc-mirror">叙利亚空袭：科尔宾称法美应侧重和平方案</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151201_uk_vote_syria" target="bbc-mirror">卡梅伦：议会将表决是否空袭叙利亚IS</a>
 </h2>
 <p>英国首相卡梅伦将要求内阁批准周三在议会就空袭叙利亚IS武装问题展开一天的特别辩论并投票表决。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151201_press_sdr_paris_pm2d5" target="bbc-mirror">英媒：人民币纳入SDR·北京德里雾霾</a>
-</h2>
-<p>英国各大报章报道主要围绕人民币获得IMF特别提款权资格，以及有关巴黎气候大会和中国未来是否能成功走出低碳发展之路等话题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151201_coc_books" target="bbc-mirror">大家谈中国：对图书的尊重</a>
-</h2>
-<p>习总的中国梦，要把中国治理得成为世界的先进大国，应该先把书禁 ，言禁深化改革了。才能有真正的先进中国。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
