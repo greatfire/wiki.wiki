@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151202/c02zuckerberg/" target="nyt-mirror">扎克伯格夫妇承诺捐赠99%Facebook股份</a>
+</h2>
+<p>承诺在一封扎克伯格夫妇致新生女儿麦克斯的公开信中做出，所涉及股票目前的市值为450亿美元。扎克伯格夫妇说这笔钱将用于支持教育、医疗和社区建设。                Facebook, via Agence France-Presse — Getty Images                Facebook首席执行官马克·扎克伯格和妻子普莉希拉·陈、女儿麦克斯。                旧金山——本周二，Facebook联合创始人暨首席执行官马克·扎克伯格(Mark Zuckerberg)宣布，他和妻子将把“我们一生中”99%的Facebook股票用于慈善事业；这些股票目前市...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151202/c02chinabrick/" target="nyt-mirror">行为艺术家吸尘百日制“北京雾霾砖”</a>
 </h2>
 <p>北京连续两天陷入重霾，时隔近两年重启空气污染橙色预警。艺术家“坚果兄弟”的“尘埃计划”此时引发关注，他游走北京吸尘制作“雾霾砖”，呼吁人们关注污染问题。                 Dong Dalu/CFP                11月15日，艺术家“坚果兄弟”在北京国家体育场附近吸尘。当时，他将北京的污染制作成砖块的计划进行到了第87天。                                    Dong Dalu/CFP                    河北唐山的一间砖厂，“坚果兄弟”和他未完成的砖块。“在这样的雾霾中，”他说，“无处可逃。”        ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151201/c01climate-shells/" target="nyt-mirror">气候变化让海洋软体动物失去硬壳</a>
 </h2>
 <p>除了站在小块冰层上的北极熊，被称为海蝴蝶的翼足目软体动物也反映了气候变化的影响。人类产生的二氧化碳让海水酸度升高，导致软体动物的外壳溶解，海洋食物链遭破坏。                National Oceanic and Atmospheric Administration                脊背溶解，呈现出磨蚀、污浊的翼目足软体动物。                                    National Oceanic and Atmospheric Administration                    健康的翼目足动物。         ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151201/c01chinaclimate/" target="nyt-mirror">气候变化对中国构成多重威胁</a>
-</h2>
-<p>根据官方评估，中国的平均气温升高速度高于世界水平，未来可能发生旱涝不均，水土流失，威胁农业生产和粮食安全。海平面升高威胁着沿海经济发达地区。                Fred Dufour/Agence France-Presse — Getty Images                周一，一名戴着口罩的女子经过北京市中心。北京当天创下今年以来最糟糕的危害性颗粒物雾霾记录，达到健康水平的近20倍。此时，习近平和其他国家领导人正在巴黎参加气候变化谈判，                巴黎气候变化谈判召开之前，中国政府发布了最新科学评估报告，阐述了全球变暖对该国已经造成的影响，以及未来...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
