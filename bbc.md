@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_south_sudan_chinese_peacekeeping_mission" target="bbc-mirror">特写：中国赴南苏丹维和步兵营</a>
+</h2>
+<p>作为非洲最大贸易伙伴，中国在非洲大陆的维和任务和生意相伴而行。中国在非洲扮演的新角色如何常态化？伙伴多元化是否已成为非洲的自然选择？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_australia_weather_bureau_hacked" target="bbc-mirror">澳大利亚气象局拒绝对中国黑客攻击发表评论</a>
 </h2>
 <p>澳大利亚气象局拒绝对气象局网站被中国网络黑客攻击的报道发表评论。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>古巴为了 防止人才外流，恢复实施旅游许可令，限制医生离开该国前往美国或者其它国家工作。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151201_syria_corbyn" target="bbc-mirror">叙利亚空袭：科尔宾称法美应侧重和平方案</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151201_vid_china_climate_impact" target="bbc-mirror">视频：中国改变对气候变化的立场</a>
 </h2>
 <p>气候灾难促使中国改变对气候变化的立场。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151201_china_manchester_city" target="bbc-mirror">中国财团买进曼城足球俱乐部13%股权</a>
-</h2>
-<p>华人文化产业基金联手中信资本以4亿美元收购曼城俱乐部母公司城市足球集团13%的股份。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

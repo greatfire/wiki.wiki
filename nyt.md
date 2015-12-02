@@ -32,7 +32,7 @@
 </h2>
 <p>奥巴马结束巴黎之行，他在记者会上为在打击ISIS之余参加气候会谈进行辩护，称美国有义务参与排放规则的制定。对共和党阻挠其环保政策，奥巴马不以为然。                Stephen Crowley/The New York Times                华盛顿，美国总统贝拉克·奥巴马在去往巴黎前发表讲话并回答提问。                                    Stephen Crowley/The New York Times                    周二，奥巴马和五个岛国的领导人在巴黎。奥巴马说，即使只是地图上的一个小点，在国际...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151202/c02zuckerberg/" target="nyt-mirror">扎克伯格夫妇承诺捐赠99%Facebook股份</a>
 </h2>
