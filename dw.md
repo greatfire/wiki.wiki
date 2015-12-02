@@ -66,7 +66,7 @@ rechts
 北约上一次吸收新成员是在2009年。当时加入的是巴尔干国家阿尔巴尼亚和克罗地亚。</p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFux?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">未受恐袭影响　巴黎续居最佳留学城市</a>
 </h2>
@@ -337,7 +337,7 @@ rechts
 到目前为止，读者在德国市场只能买到该书的摘抄或删减版本。而在美国和英国的书店中，早已经可以买到该书的德语完整版。读者在中国目前无法通过正规渠道购买《我的奋斗》一书，但通过网络下载和台湾的出版机构，也可以获取该书的中文翻译版。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFh2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平二访南非 大赞友谊和合作</a>
 </h2>
