@@ -57,7 +57,7 @@
 </h2>
 <p>高铁工程虽有延误，但一地两检的问题和解决方案终露端倪，甚至有可能动摇一国两制。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151202_vid_cantonopera" target="bbc-mirror">视频：一个爱上粤剧的青年</a>
 </h2>
