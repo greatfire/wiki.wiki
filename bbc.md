@@ -69,7 +69,7 @@
 </h2>
 <p>据中国艾滋病专家透露，2015年1月至10月间，中国大陆年轻学生以及外国人的艾滋病确诊感染病例均比过去有明显上升的趋势。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_facebook_donation_99_shares" target="bbc-mirror">庆祝女儿诞生脸书创办人捐99%股份用于慈善</a>
 </h2>
