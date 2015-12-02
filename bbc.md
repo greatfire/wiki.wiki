@@ -69,7 +69,7 @@
 </h2>
 <p>英国议会即将就是否支持英军对叙利亚境内“伊斯兰国”极端武装展开空袭的动议进行投票表决，投票前议员们将进行10个小时的辩论。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151202_fooc_china_conomic_transformation" target="bbc-mirror">记者来鸿：学习北京好榜样？</a>
 </h2>
