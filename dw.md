@@ -17,6 +17,88 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HFiT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">打破禁忌：希特勒《我的奋斗》德国出版</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）有关的出版社于本周二（１２月１日）发布了这一消息。慕尼黑当代历史研究所所长魏尔辛（Andreas Wirsching）透露，希特勒的这一自传将于明年年初重新与读者见面，上架时间为１月８日至１月１１日之间。</p>
+<p>
+魏尔辛表示，即将销售的版本将分为上下两部，包含３５００处注释，总共１９４８页，售价５９欧元。他从２００９年就开始负责这一项目。</p>
+<p>
+他表示，此次《希特勒，我的奋斗：批判版》首次发行量将大约在３５００至４０００本之间。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18888329/16749510" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,16749510_401,00.jpg" alt="Afghanistan - Adolf Hitler Mein Kampf" title="《我的奋斗》已经被译成许多语言出版，包括阿富汗语"></a>
+<p>《我的奋斗》已经被译成许多语言出版，包括阿富汗语</p>
+</div> <p>
+<b>"打破神话"</b></p>
+<p>
+推出该书新版的计划一直备受争议，尤其引起了犹太组织的强烈抗议。这些组织表示，该书十分危险，应该永远不再印刷出版。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9C%89%E5%B8%8C%E7%89%B9%E5%8B%92%E7%AD%BE%E5%90%8D%E7%9A%84%E6%88%91%E7%9A%84%E5%A5%8B%E6%96%97%E5%B0%86%E5%9C%A8%E6%B4%9B%E6%9D%89%E7%9F%B6%E6%8B%8D%E5%8D%96/a-18343328" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">有希特勒签名的《我的奋斗》将在洛杉矶拍卖</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在德国，《我的奋斗》一书遭禁，—直至2015年年底。从2016年起，该书的著作权保护期保护期届满。在美国洛杉矶，有希特勒签名的一本《我的奋斗》将于近期拍卖。 (26.03.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B8%8C%E7%89%B9%E5%8B%92%E6%88%91%E7%9A%84%E5%A5%8B%E6%96%97%E8%A7%A3%E7%A6%81%E5%89%8D%E5%A4%95%E5%BC%95%E5%85%B3%E6%B3%A8/a-17926126" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">希特勒《我的奋斗》解禁前夕引关注 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>世界犹太人大会希望阻止希特勒作品“我的奋斗”一书再版，也反对出版带有注释的版本。直到今天，这部作品都受新纳粹团体所信奉。
+(16.09.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B8%8C%E7%89%B9%E5%8B%92%E8%87%AA%E4%BC%A0%E6%88%91%E7%9A%84%E5%A5%8B%E6%96%97%E7%94%B5%E5%AD%90%E7%89%88%E7%83%AD%E9%94%80/a-17357283" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">希特勒自传“我的奋斗”电子版热销</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>希特勒自传“我的奋斗”一书在德国属于禁书，但是这本书的英文电子版却在 iTunes 和亚马逊（Amazon）网站的 Kindle 电子书店赢得众多读者。
+(12.01.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%88%91%E7%9A%84%E5%A5%8B%E6%96%97%E7%A6%81%E6%AD%A2%E8%BF%98%E6%98%AF%E5%87%BA%E7%89%88/a-17297354" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">《我的奋斗》：禁止？还是出版？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>希特勒臭名昭著的自传得到了历史学家的点评，批判版的《我的奋斗》本来有望出版，却被德国巴伐利亚州政府拦了下来。不过，这次德国当代历史研究所似乎铁了心要出版这本书。 (14.12.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>但魏尔辛认为，重新推出带专家注释的版本有助于"打破有关这本书的神话"。希特勒１９２４年发动政变失败后，在狱中写下了这本自传。</p>
+<p>
+二战结束后，盟军向德国南部的巴伐利亚政府转交了该书的版权。</p>
+<p>
+在过去的７０年里，巴伐利亚州政府出于对纳粹政权受害者的尊重以及避免煽动仇恨的考虑，一直不允许再次出版此书。</p>
+<p>
+<b>版权过期</b></p>
+<p>
+但该书的版权将于２０１５年年底过期。《我的奋斗》从２０１６年１月１号起将属于公共领域的作品。</p>
+<p>
+参与该书出版发行项目的历史学家哈特曼（Christian Hartmann）表示，这本书"不仅仅只是一个研究纳粹思想体系的信息来源，也具有象征意义，是第三帝国最后的遗迹之一。"</p>
+<p>
+到目前为止，读者在德国市场只能买到该书的摘抄或删减版本。而在美国和英国的书店中，早已经可以买到该书的德语完整版。读者在中国目前无法通过正规渠道购买《我的奋斗》一书，但通过网络下载和台湾的出版机构，也可以获取该书的中文翻译版。</p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HFh2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平二访南非 大赞友谊和合作</a>
 </h2>
 <p>
@@ -1090,84 +1172,6 @@ rechts
 <p>
 在黑客攻击方面，中国、俄罗斯、伊朗是美国的主要对手。路透社称，美方官员曾在不公开场合指责中国是今年超过2200万美国联邦政府员工敏感信息被窃一事的幕后指使。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HFBV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国制造业PMI创三年来新低</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）根据中国国家统计局12月1日最新公布的数字，11月份制造业PMI为49.6%，比上月小幅回落0.2个百分点，也低于路透社之前49.8的预测值，实现持续四个月连跌。</p>
-<p>
-中国国家统计局指出，造成11月份ＰＭＩ继续下跌的主要原因一是受国内外市场需求不振和生产淡季等影响，"生产扩张动力有所减弱"；二是近期大宗商品价格持续震荡走低，主要原材料购进价格持续回落；三是面对经济下行的压力，企业采购活动有所减缓，补充库存意愿不足。</p>
-<p>
-采购经理指数是一种每月发布，通过对企业采购经理的月度调查而得出的经济指数，它能够综合性的反映经济发展状况。一般分为制造业ＰＭＩ和服务业ＰＭＩ。５０％是该指数的荣枯分水线。一般认为，当PMI大于50％时，说明经济在发展，当PMI小于50％时，说明经济在衰退。PMI是通过汇总出来的指数，反映了经济的变化趋势。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18886285/18238056" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18238056_401,00.jpg" alt="Hafen von Shanghai " title="与全球其它许多国家一样 互联网商务的蓬勃发展也给中国的物流业带来了勃勃生机"></a>
-<p>与全球其它许多国家一样 互联网商务的蓬勃发展也给中国的物流业带来了勃勃生机</p>
-</div> <p>
-在制造业继续萎缩的同时，１１月份中国非制造业商务活动指数则继续保持增长态势，达到53.6％，环比上月增加了0.5个百分点。其中服务业商务活动指数为52.8%，比十月上升0.5个百分点，增速有所加快。中国国家统计局分析称，受 "双十一"促销活动等因素的影响，邮政快递、仓储配送等物流行业运行加快，业务量较快增长。批发零售、电信互联网软件、银行、证券、保险以及居民服务等行业商务活动指数均明显高于临界点，表现出较强的扩张态势。</p>
-<p>
-<b>给政策层的建议</b></p>
-<p>
-中国官方最新的统计数字公布后，澳新银行(ANZ)的经济学家刘利刚(Li-Gang Liu)和路易斯·兰姆(Louis Lam)在一份研究报告中指出："随着增长势头变弱和通缩压力不断增加，我们预计中国当局会进一步放宽货币政策，继续实施扩张性的财政政策，防止中国经济发展２０１６年继续放缓。"</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E4%B8%9A%E8%BF%9E%E7%BB%AD%E4%B8%89%E6%9C%88%E6%94%B6%E7%BC%A9/a-18819834" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国制造业连续三月收缩</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据中国统计局公布的消息，中国10月份的制造业采购经理指数（PMI）为49.8%。与9月持平。这是制造业连续第三个月处于收缩状态，令外界担心中国经济放缓幅度超过官方公布的数字。 (01.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E9%99%B7%E5%9B%B0%E5%A2%83-%E4%BA%A7%E4%B8%9A%E5%8A%B3%E5%B7%A5%E5%BA%A6%E6%97%A5%E9%9A%BE/a-18779404" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国经济陷困境 产业劳工度日难</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国经济遭遇数十年未遇的艰难时刻。而与此同时，一份调查数据显示，制造业工人罢工抗争事件日益频繁上演。劳工成为中国经济下滑的最大受害者？ (17.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD8%E6%9C%88%E5%B7%A5%E4%B8%9A%E4%BC%81%E4%B8%9A%E5%88%A9%E6%B6%A6%E5%90%8C%E6%AF%94%E5%A4%A7%E8%B7%8C88/a-18745267" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国8月工业企业利润同比大跌8.8%</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国家统计局周一（9月28日）宣布，今年8月份规模以上企业同比利润下降8.8%。官方表示，股市和汇率的波动对企业利润造成重大影响。 (28.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%B4%A2%E6%96%B0pmi%E5%88%9D%E5%80%BC%E9%99%8D%E8%87%B36%E5%B9%B4%E5%8D%8A%E6%9C%80%E4%BD%8E/a-18731160" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国财新PMI初值降至6年半最低</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据《财新》本周三（9月23日）公布的预估，中国9月份制造业采购经理指数初值报47，低于市场先前预测的47.5。这也是2009年3月以来的最低值。 (23.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>同时，11月财新中国通用制造业采购经理人指数（PMI）被定位在４８．６％，高于预期中的４８．３％。虽然与10月份的48.3％相比略有回升，为６个月以来的最高水平，但仍然连续第９个月低于50％。</p>
-<p>
-财新中国通用制造业采购经理人指数主要关注中小型企业，这些企业在经济增长长期放缓，融资成本高居不下的情况中所受压力更大。而中国官方版本的采购经理指数则更加关注大型国有企业。</p>
-<p>
-<b>７％左右不保？</b></p>
-<p>
-法新社报道称，外界广泛猜测，在关键经济领域表现不佳，尤其是房地产市场持续走弱的情况下，中国经济今年可能无法达到官方定义的"增长７％左右"的目标。德国商业银行驻新加坡经济分析师周颢（音）向法新社表示："由于房地产市场的疲软，中国制造业仍然处于低迷状态……虽然在中国一线城市的带领下，房价有所回转，但住房投资继续放缓，反映了房产存量明显过剩的局势。"</p>
-<p>
-虽然，中国政府已经推出了一系列促进经济增长的政策，包括一年来的６次降息。但经济增长仍然缺乏动力。部分分析人士向路透社表示，中国经济会于今年第四季度走出低谷，因为北京政府推出的一系列刺激性政策逐渐开始生效。但也有许多观察人士仍然担忧中国经济的未来走向。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>

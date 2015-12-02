@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151202_fooc_china_conomic_transformation" target="bbc-mirror">记者来鸿：学习北京好榜样？</a>
+</h2>
+<p>见了外国记者，北京人大多噤声，拉各斯人滔滔不绝？从中国调去尼日利亚，感悟异同，探讨非洲大国能否仿效亚洲巨人实现转变。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151202_coc_bribery" target="bbc-mirror">大家谈中国：“受贿系大环境所致”是大实话？</a>
 </h2>
 <p>当一名官员的理想信念出现了偏差，党性修养缺失，便会经受不住糖衣炮弹的诱惑，行为出现偏差，滑向万劫不复的深渊。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>作为非洲最大贸易伙伴，中国在非洲大陆的维和任务和生意相伴而行。中国在非洲扮演的新角色如何常态化？伙伴多元化是否已成为非洲的自然选择？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_australia_weather_bureau_hacked" target="bbc-mirror">澳大利亚气象局拒绝对中国黑客攻击发表评论</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_airasia_crash" target="bbc-mirror">亚航空难：系统故障加机组操作不当致坠机</a>
 </h2>
 <p>印尼官员表示，针对去年12月发生的亚行坠机事件进行的调查发现，零件故障是导致坠机的“主要因素”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151201_paris_climate_lixin" target="bbc-mirror">中国的绿色转变可能让巴黎气候峰会成功</a>
-</h2>
-<p>英国环保非政府组织在巴黎气候大会期间发布报告称，中国绿色转变是这次巴黎气候峰会可能成功的一个关键因素。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

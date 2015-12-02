@@ -140,7 +140,7 @@
 </h2>
 <p>美国记者枪杀案发生后，遇害者父亲在媒体上呼吁对枪支使用实施更加严格的管控。凶手的精神状况成为关注焦点，同时引发两党争论。(翻译：Alton Cheung)                Paul J. Richards/Agence France-Presse — Getty Images                周四，一位WDBJ电视台气象播报员来到在电视台大门前所设立的纪念点，悼念前一天遇害的两位同事。                维吉尼亚州洛亚诺克市—一天前遇害记者的同事们于星期四早上带着满腔悲伤回到他们的工作单位。他们透过互相的依赖去获得心灵上的支持，但他们因不能确定外出采访是...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151201/c01climate-price/" target="nyt-mirror">碳应该有一个全球价格吗？</a>
 </h2>
