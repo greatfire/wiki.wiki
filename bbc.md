@@ -63,7 +63,7 @@
 </h2>
 <p>当一名官员的理想信念出现了偏差，党性修养缺失，便会经受不住糖衣炮弹的诱惑，行为出现偏差，滑向万劫不复的深渊。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_nato_montenegro_membership" target="bbc-mirror">北约继续东扩 邀请黑山共和国加盟</a>
 </h2>
