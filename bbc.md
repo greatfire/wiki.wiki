@@ -63,7 +63,7 @@
 </h2>
 <p>英国议会下议院辩论是否加入空袭叙利亚“伊斯兰国”（IS）武装行动，BBC现场直播辩论过程。（英语）</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_russia_turkey_accusation" target="bbc-mirror">俄指土耳其总统家人同伊斯兰国石油交易</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>在上月缅甸大选中赢得多数选票的反对党领导人昂山素季与现任总统吴登盛举行会谈，讨论政权移交问题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/12/151202_hkreview_high_speed_rail" target="bbc-mirror">香港观察：一地两检与两地一检</a>
 </h2>
