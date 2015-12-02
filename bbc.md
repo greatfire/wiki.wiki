@@ -63,7 +63,7 @@
 </h2>
 <p>美国国防部长卡特说，美国将在伊拉克部署特种部队增加对伊斯兰国武装的压力。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151201_russia_china_vladmir_village" target="bbc-mirror">走进俄国：探访“莫斯科-喀山”高铁争议村庄</a>
 </h2>
