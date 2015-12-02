@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151202_coc_bribery" target="bbc-mirror">大家谈中国：“受贿系大环境所致”是大实话？</a>
+</h2>
+<p>当一名官员的理想信念出现了偏差，党性修养缺失，便会经受不住糖衣炮弹的诱惑，行为出现偏差，滑向万劫不复的深渊。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151202_paris_climate_3" target="bbc-mirror">库布其治沙：中国一带一路的开弓之箭</a>
 </h2>
 <p>当巴黎气候大会更多关注减少温室气体之际，中国的一位民营企业家却提出治理荒漠减少全球变暖的思路。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>澳大利亚悉尼警方对该市两处住宅进行了搜查，此前悉尼一个警察局被怀疑受到威胁。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_cuba_doctors" target="bbc-mirror">古巴恢复旅游许可令限制医生出国防人才外流</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151201_paris_climate_lixin" target="bbc-mirror">中国的绿色转变可能让巴黎气候峰会成功</a>
 </h2>
 <p>英国环保非政府组织在巴黎气候大会期间发布报告称，中国绿色转变是这次巴黎气候峰会可能成功的一个关键因素。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151201_vid_100w_chinese_women_debate" target="bbc-mirror">视频讨论：21世纪中国女性地位</a>
-</h2>
-<p>BBC中文讨论会探讨当今社会对女性的期待、中国大陆和香港男女平等的现状和问题。这是BBC“巾帼百名”系列（100 Women）的一部分。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
