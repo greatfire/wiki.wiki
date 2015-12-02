@@ -46,6 +46,18 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151203/t03eggs/" target="nyt-mirror">美国人民更爱“自由鸡”和它们的蛋</a>
+</h2>
+<p>一对美国夫妻10年前为了培养儿子们的责任心买的150只鸡，如今却意外发展成兄弟俩庞大的土鸡蛋生意。禽流感的爆发，让美国人开始更青睐放养的“自由鸡”下的土鸡蛋。                Ruth Fremson/The New York Times                                                    Ruth Fremson/The New York Times                    亚历山大一家在加州克莱桑特市的农场上。                    十年前，一对在北加利福尼亚经营乳品业的夫妻去门诺特(Mennon...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151202/c02climate-peru/" target="nyt-mirror">气候谈判上的秘鲁印第安土著面孔</a>
+</h2>
+<p>来自亚马逊丛林的秘鲁印第安人身着传统服饰不远万里来到巴黎。他们并非气候谈判的正式成员，但希望在这里为生存而战。土地退化、水质污染和森林砍伐正在危害他们的家园。                Christophe Ena/Associated Press                巴黎北部勒布尔热，左起：海克特·马丁·曼奇、艾斯特·迪奎·罗哈斯、林登·皮沙瓦·琴苏亚。他们是秘鲁亚马孙地区的原住民代表，正在为从秘鲁而来参加气候大会的谈判者提供建议。                法国勒布尔热——他们生活在丛林中，每天都穿传统服饰，而不仅仅是在特殊场合才穿着，虽然他们中的很多人从来没有到过离家这...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151202/c02germany/" target="nyt-mirror">封禁70年，希特勒《我的奋斗》将出新版</a>
 </h2>
 <p>根据德国法律，希特勒自传《我的奋斗》的版权今年到期。历史学家因此将有机会再版这本禁书。这将是一个包含约3500条学术注释的版本，学者希望“用评论包围希特勒”。                Russ Juskalian for The New York Times                希特勒所著《我的奋斗》的版权将在今年12月31日，作者过世第70年之际到期。这给予了一个历史学家团队发行新版本的机会。                柏林——1945年，同盟国把希特勒的宣言《我的奋斗》(Mein Kampf)列为禁书，同时又将其版权授予了巴伐利亚州，自那之后，该书就没有在德国正式出版过...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151201/c01prexy/" target="nyt-mirror">巴黎气候大会开幕， 多国领袖表态</a>
 </h2>
 <p>奥巴马承认美国在制造气候问题上负有责任，承诺将履行职责应对问题，并敦促各国加入这一行列。开幕前奥巴马与习近平举行会谈，称将推进气候大会达成目标。                Stephen Crowley/The New York Times                周一，联合国气候大会开幕前，奥巴马和习近平在巴黎附近的勒布尔热举行双边会谈。                                    Stephen Crowley/The New York Times                    周日晚上，奥巴马在奥朗德和巴黎市长安妮·希达尔戈的陪同下，为11月1...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/inyt-monthly/20151201/c01redmercury2/" target="nyt-mirror">ISIS的“终极武器”幻想（二）：坚定的信徒</a>
-</h2>
-<p>走私贩奥马尔称自己亲眼目睹过红水银的威力，土耳其的一家通讯社也报道过缴获红水银火箭弹头的新闻。ISIS甚至握有红水银的图片，他们愿为每一件付出400万美元。                Illustration by Boris Pelcer                                ISIS的“终极武器”幻想（一）：神秘的红水银鳄鱼下单的时候，阿布·奥马尔说，走私者问伊斯兰国愿意付多少钱，得到的答案很含糊。伊斯兰国会付钱的，他说，“不管要多少。”这不是生意人要听的实际答案，所以鳄鱼给出了更具体的回答。如果与他通过WhatsApp传给阿布·奥马尔的一组图片相符，每一件红水...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20151201/c01virginia-reader/" target="nyt-mirror">记者枪击案引枪支法争议</a>
-</h2>
-<p>美国记者枪杀案发生后，遇害者父亲在媒体上呼吁对枪支使用实施更加严格的管控。凶手的精神状况成为关注焦点，同时引发两党争论。(翻译：Alton Cheung)                Paul J. Richards/Agence France-Presse — Getty Images                周四，一位WDBJ电视台气象播报员来到在电视台大门前所设立的纪念点，悼念前一天遇害的两位同事。                维吉尼亚州洛亚诺克市—一天前遇害记者的同事们于星期四早上带着满腔悲伤回到他们的工作单位。他们透过互相的依赖去获得心灵上的支持，但他们因不能确定外出采访是...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
