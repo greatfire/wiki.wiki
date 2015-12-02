@@ -51,7 +51,7 @@
 </h2>
 <p>英国工党领袖科尔宾对BBC表示，法国和美国应该把“努力放在”为叙利亚内战找出和平的解决方案。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151201_iraq_us_special_force" target="bbc-mirror">美国防长：美将在伊拉克部署特种部队</a>
 </h2>
