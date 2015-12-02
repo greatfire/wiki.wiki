@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_america_shooting" target="bbc-mirror">美国加州枪击多人死伤  多名枪手在逃</a>
+</h2>
+<p>美国加利福尼亚州的圣贝纳迪诺郡（San Bernardino）发生枪击，多达14人死亡，另有14人受伤。多名枪手在逃。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_america_shooting" target="bbc-mirror">美国加州发生枪击 据报多名枪手在逃</a>
 </h2>
 <p>美国加利福尼亚州的圣贝纳迪诺郡（San Bernardino）发生枪击，报道说受害者多达20人。据报多名枪手在逃。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_nato_montenegro_membership" target="bbc-mirror">北约继续东扩 邀请黑山共和国加盟</a>
 </h2>
 <p>北约正式邀请巴尔干半岛国家黑山共和国加盟，这是6年以来首次再次东扩。北约秘书长斯托尔滕贝格形容这是一项“具有历史意义的”决定。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151202_paris_climate_3" target="bbc-mirror">库布其治沙：中国一带一路的开弓之箭</a>
-</h2>
-<p>当巴黎气候大会更多关注减少温室气体之际，中国的一位民营企业家却提出治理荒漠减少全球变暖的思路。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
