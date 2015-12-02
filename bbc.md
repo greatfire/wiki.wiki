@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_russia_turkey_accusation" target="bbc-mirror">俄指土耳其总统家人同伊斯兰国石油交易</a>
+</h2>
+<p>俄罗斯国防部指责土耳其总统埃尔多安的家人直接参与了同伊斯兰国组织的石油贸易。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_syria_airstrike_facts" target="bbc-mirror">英对叙IS空袭：你所需要了解的一些事实</a>
 </h2>
 <p>英国加入对叙利亚境内“伊斯兰国”武装的空袭能起到多大的作用？能否阻止恐怖分子对英国发动的袭击呢？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_xi_africa" target="bbc-mirror">习近平抵达南非出席中非领导人峰会</a>
 </h2>
@@ -105,13 +111,13 @@
 </h2>
 <p>澳大利亚气象局拒绝对气象局网站被中国网络黑客攻击的报道发表评论。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_australia_weather_bureau_hacked" target="bbc-mirror">澳洲气象局拒绝对中国黑客攻击报道发表评论</a>
 </h2>
 <p>澳大利亚气象局拒绝对气象局网站被中国网络黑客攻击的报道发表评论。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151202_vid_chinese_peacekeeping_mission_south-sudan" target="bbc-mirror">视频：中国驻南苏丹维和步兵营</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151202_china_hiv_rise" target="bbc-mirror">中国学生和外国人艾滋病感染“呈上升趋势”</a>
 </h2>
 <p>据中国艾滋病专家透露，2015年1月至10月间，中国大陆年轻学生以及外国人的艾滋病确诊感染病例均比过去有明显上升的趋势。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_facebook_donation_99_shares" target="bbc-mirror">庆祝女儿诞生脸书创办人捐99%股份用于慈善</a>
-</h2>
-<p>社交网站“脸书”创办人马克·扎克伯格和华裔妻子普莉希拉·陈宣布，他们将捐出99%脸书股份，让刚出生的女儿马克斯“在比我们更美好的世界里成长”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
