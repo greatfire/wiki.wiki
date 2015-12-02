@@ -51,7 +51,7 @@
 </h2>
 <p>英国议会即将就是否支持英军对叙利亚境内“伊斯兰国”极端武装展开空袭的动议进行投票表决，投票前议员们将进行10个小时的辩论。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151202_fooc_china_conomic_transformation" target="bbc-mirror">记者来鸿：学习北京好榜样？</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>社交网站“脸书”创办人马克·扎克伯格和华裔妻子普莉希拉·陈宣布，他们将捐出99%脸书股份，让刚出生的女儿马克斯“在比我们更美好的世界里成长”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_facebook_donation_99_shares" target="bbc-mirror">脸书创办人扎克伯格为新生爱女捐出99%股份</a>
 </h2>
 <p>社交网站“脸书”创办人马克·扎克伯格和华裔妻子普莉希拉·陈宣布，他们将捐出99%脸书股份，让刚出生的女儿马克斯“在比我们更美好的世界里成长”</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151202_imf_china_renminbi_sdr" target="bbc-mirror">朱光耀：人民币加入SDR不是中国改革终点</a>
 </h2>
