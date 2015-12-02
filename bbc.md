@@ -21,7 +21,7 @@
 </h2>
 <p>英国议会下议院辩论是否加入空袭叙利亚“伊斯兰国”（IS）武装行动，BBC现场直播辩论过程。（英语）</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_russia_turkey_accusation" target="bbc-mirror">俄指土耳其总统家人同伊斯兰国石油交易</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>当一名官员的理想信念出现了偏差，党性修养缺失，便会经受不住糖衣炮弹的诱惑，行为出现偏差，滑向万劫不复的深渊。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_nato_montenegro_membership" target="bbc-mirror">北约继续东扩 邀请黑山共和国加盟</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>今年早些时候，中国开始在南苏丹部署成百上千的军队，以增援当地的联合国维和任务。这是中国在海外维和行动中派出的第一个步兵营。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151202_china_japan_party_exchanges" target="bbc-mirror">中日恢复中断六年的执政党交流机制</a>
 </h2>
