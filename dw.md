@@ -185,7 +185,7 @@
 美联社的报道由此猜测，高智晟可能因为发声而再次受到惩罚。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFeT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德军“旋风”侦察机能起飞的不到一半</a>
 </h2>
