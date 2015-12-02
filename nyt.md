@@ -128,19 +128,19 @@
 </h2>
 <p>一般人大概不会到苏格兰寻找北欧文化的痕迹。但在去年独立公投前， 这成了热门话题。许多民族主义者提出，维京文化的血脉是苏格兰身份认同的一部分，进而成为独立依据。                Andy Haslam for The New York Times                                                    Andy Haslam for The New York Times                    一匹设得兰矮种马。                                        Andy Haslam for ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151202/t02well-taichi/" target="nyt-mirror">受失眠和炎症的困扰？试试打太极拳吧</a>
 </h2>
 <p>新的研究表明，太极拳和认知行为疗法或可同时减少失眠和炎症，继而降低患心脏病、抑郁症和癌症等疾病的风险。专家称用太极拳和认知行为疗法来治疗是为避免产生药物副作用。                Stuart Isett for The New York Times                                睡眠不足与炎症增加相关，而后者可能会导致心脏病和其他多种疾病。一项新研究表明，认知行为疗法和中国的锻炼技法太极拳或可同时减少失眠和炎症。研究人员研究了123名年龄超过55岁的失眠症患者，并将他们随机分入3组。第一组接受了每周两小时，持续四个月的认知行为疗法，第二组进行同样数...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151202/t02nannies/" target="nyt-mirror">好莱坞婚姻新杀手：性感的保姆</a>
 </h2>
 <p>丈夫和保姆出轨已成为好莱坞婚姻决裂的一大原因。年轻漂亮的保姆成了大众想象中的潜在“小三”，如同埋在家里的定时炸弹。于是明星妻子找保姆时都要求：我不要长得漂亮的。                Francois Durand/Getty Images                盖文·罗斯戴尔和格温·史蒂芬妮，他们的保姆最近制造了一系列小报头条。                                    Rose Prouser/Reuters                    伊桑·霍克与乌玛·瑟曼离婚，娶了他们孩子的保姆。                          ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151201/cc01climate-responses/" target="nyt-mirror">气候大会来了，讲讲你对中国环境的看法</a>
 </h2>
