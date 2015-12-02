@@ -21,7 +21,7 @@
 </h2>
 <p>今年早些时候，中国开始在南苏丹部署成百上千的军队，以增援当地的联合国维和任务。这是中国在海外维和行动中派出的第一个步兵营。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151202_china_japan_party_exchanges" target="bbc-mirror">中日恢复中断六年的执政党交流机制</a>
 </h2>
