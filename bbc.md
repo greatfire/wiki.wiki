@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_guantanamo_wrongful_imprisonment" target="bbc-mirror">美国承认一关湾囚徒被误认坐13年冤狱</a>
+</h2>
+<p>美国官员承认，一名也门人被错认为“基地”组织恐怖分子，在古巴关塔那摩湾基地被囚13年。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151202_vid_live_britain_syria_vote" target="bbc-mirror">视频直播：英下院辩论空袭叙利亚IS武装</a>
 </h2>
 <p>英国议会下议院辩论是否加入空袭叙利亚“伊斯兰国”（IS）武装行动，BBC现场直播辩论过程。（英语）</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151202_vid_chinese_peacekeeping_mission_south-sudan" target="bbc-mirror">视频：中国驻南苏丹维和步兵营</a>
 </h2>
 <p>今年早些时候，中国开始在南苏丹部署成百上千的军队，以增援当地的联合国维和任务。这是中国在海外维和行动中派出的第一个步兵营。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151202_china_japan_party_exchanges" target="bbc-mirror">中日恢复中断六年的执政党交流机制</a>
-</h2>
-<p>日本执政自民党干事长谷垣祯一和公明党干事长井上义久周三（12月2日）启程访问青岛和北京，预定在4天访华行程中，恢复与中国共产党中断了6年的中日执政党交流机制。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
