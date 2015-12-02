@@ -395,7 +395,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFTu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“德国制造”的空气净化器到底多靠谱？</a>
 </h2>
@@ -472,7 +472,7 @@ rechts
 但这并不意味着这样的设备能够"过滤房间中的99%的PM2.5 污染微粒"，只能说明设备能够把经过过滤装置的空气中99%以上的PM2.5过滤掉。技术出身的谭胡伯尔解释说，一个３５平米房间的空气何时才能够被过滤成符合世界卫生组织的标准，也就是ＰＭ２．５颗粒物在２４小时内的平均浓度为每立方米２５微克，取决于这个房间的取暖、通风等情况。另外，有多少人在房间内，以及房间内空气原本的污染程度都将严重影响空气过滤装置的净化效果。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFTW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：北京“错误地理解现实”</a>
 </h2>
@@ -607,7 +607,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFJO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">歧视比比皆是 艾滋患者维权难</a>
 </h2>
@@ -647,7 +647,7 @@ rechts
 此外，在年轻化成为艾滋病新趋势的当今，已有学生感染者被迫休学。据官方报道，今年1月到10月，中国15至24岁的群体中，有1.4万人感染艾滋病，与去年同期增长了10%。这也是中国防艾道路上面临的一道新的难题。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFHt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海仲裁案结束听证 2016年做出裁决</a>
 </h2>
