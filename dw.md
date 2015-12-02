@@ -17,6 +17,45 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HG83?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平在南非 贸易合作是关键</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周三，习近平和南非总统祖马举行了会面。祖马表示，两国签署了价值65亿美元的贸易合同，合作范围涵盖了采矿、旅游等各个领域。</p>
+<p>
+根据"人民网"报道，与祖马会面时，习近平表示，中方重视发展中南"同志加兄弟"的特殊关系。双方要坚持做平等互利、合作共赢的发展伙伴，……推动海洋经济、产能、能源、贸易、投资等重点领域合作，促进双边贸易均衡、可持续发展。双方也要加大教育、文化、旅游、航空等领域合作。</p>
+<p>
+祖马表示，此次中非合作论坛峰会是一次历史性盛会，南非希望扩大双方经贸、科技、能源、海洋水产、商业航空、融资等领域合作，欢迎中国企业加大投资。</p>
+<p>
+会谈后，两名国家领导人共同出席了双方经贸、文化、科技等领域多项合作文件签字仪式。</p>
+<p>
+美联社援引南非政府发布的声明报道称，两位国家元首出席了双方企业和政府签订的价值共65亿美元的26项双边合同签署仪式，其中包括中方为南非电力公司Eskom提供5亿美元贷款。</p>
+<p>
+之前，南非财长内内（Nhlanhla Nene）接受路透社采访时表示："我希望，中国和南非会签署一些既加强双边关系，也促进双边贸易的协议。"</p>
+<p>
+习近平将主持周五在约翰内斯堡拉开帷幕的中非合作论坛峰会。多个非洲国家首脑，包括尼日利亚新任总统布哈里（Muhammadu Buhari）都将参加这次会议。</p>
+<p>
+届时，布哈里会将与习近平举行会晤，尼日利亚政府在一份声明中说，两人将会就沿海铁路项目进行讨论。中国铁建与尼日利亚政府去年签署了价值约120亿美元的沿海铁路项目合同。中国官方媒体报道称，这是中国对外工程承包史上单体合同金额最大的项目。</p>
+<p>
+普遍认为，尽管中国经济增长放缓，非洲国家依然希望北京能够提供更多的贷款。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18889915/18887724" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18887724_404,00.jpg" alt="Simbabwe Harare Besuch Xi Jinping" title="访问津巴布韦时，中国与津巴布韦签署了多项经贸合同"></a>
+<p>访问津巴布韦时，中国与津巴布韦签署了多项经贸合同</p>
+</div>
+<p>中国方面表示，2014年中国同非洲的贸易额达到2200亿美元，对非直接投资已达324亿美元，不过2015年上半年中国对非洲直接投资额为11.9亿美元，降幅超过40%。受南非民政部部长卢西吉加巴（Malusi Gigaba）新签证规定的影响，中国赴非洲旅游业务也有所下降，旅游业年损失达到5.4亿美元。</p>
+<p>
+不过本周三，卢西吉加巴表示，非洲埃博拉病毒给旅游业带来更多负面影响："将游客数量的减少归咎于新的签证要求，这种做法太偷懒了。"</p>
+<p>
+习近平非洲行的第一站是津巴布韦，两国在周二（12月1日）签署了多达10项经贸合作协议。</p>
+
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HG85?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">加州发生枪击案</a>
 </h2>
 <p>
@@ -27,7 +66,7 @@ CNN报道，当地警方证实出现意外，并向居民发出不要出门的�
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFyl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：深灰色警报</a>
 </h2>
@@ -57,7 +96,7 @@ CNN报道，当地警方证实出现意外，并向居民发出不要出门的�
 <em>[摘编自其它媒体的内容，不代表德国之声的立场与观点]</em></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFxl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">分摊难民决定令欧盟成为被告</a>
 </h2>
@@ -84,7 +123,7 @@ CNN报道，当地警方证实出现意外，并向居民发出不要出门的�
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFxu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北约邀黑山加盟 俄宣称报复</a>
 </h2>
@@ -775,101 +814,6 @@ rechts
 "经济学家们已看到下一步了：真正的市场开放-并且，作为长远目标，取代美元成为世界主导货币。大银行汇丰银行预期，中国将在两年内使其货币实现全面交易化，4年内，该国就可用本国货币作为其一半商品交易的结算货币。迄今，美元在此领域是主导货币，-在新的世界秩序里，美元的意义大失。……</p>
 <p>
 "自强人毛泽东时代以来，中国已有长足进展。……毛自己曾自豪地说过，他根本不懂货币政策。钱币不过是用于商品的一种交换手段。他的后继者们倒是认识到了，钱也是一种强力，并且，他们也知道，如何有效地运用这一知识。"</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HFT9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本计划在争议岛礁附近部署军队</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AE%89%E5%80%8D%E5%91%BC%E5%90%81%E6%97%A5%E4%B8%AD%E5%85%B3%E7%B3%BB%E5%90%91%E5%89%8D%E7%9C%8B/a-18781359" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安倍呼吁日中关系“向前看”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>日本首相安倍晋三会见了来访的中国国务委员杨洁篪，呼吁两国关系不要“过度聚焦不幸的历史”。他们还就尽快建立两国海空交流机制以避免擦枪走火达成一致。 (14.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%A7%B0%E5%BC%80%E5%8F%91%E4%B8%9C%E6%B5%B7%E4%B8%AD%E9%97%B4%E7%BA%BF%E9%99%84%E8%BF%91%E6%B2%B9%E6%B0%94%E8%B5%84%E6%BA%90%E6%AD%A3%E5%BD%93%E5%90%88%E6%B3%95/a-18606619" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国称开发东海中间线附近油气资源“正当合法”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周早些时候，日本发布了防卫白皮书，指责中国在东海争议海域附近采取单边行动，开发油气资源。而中国外交部周五回应称，这些油气开发活动是在无争议的中国管辖海域进行的；并且强调，中国不承认日本提出的“东海中间线”。 (24.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%BC%80%E5%8F%91%E4%B8%9C%E6%B5%B7%E6%B0%94%E7%94%B0%E7%85%A7%E7%89%87%E5%85%AC%E5%B8%83-%E5%8C%97%E4%BA%AC%E7%A7%B0%E6%97%A5%E6%9C%AC%E5%88%B6%E9%80%A0%E5%AF%B9%E7%AB%8B/a-18602981" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国开发东海气田照片公布 北京称日本制造对立</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>日本方面公布了一些有关中国在东海海域开发天然气田的照片。中国外交部回应称，“日方的作法是有意制造对立，对管控东海局势、推动两国关系改善不具有任何建设性意义”。 (23.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E4%BC%97%E8%AE%AE%E9%99%A2%E6%89%B9%E5%87%86%E4%BA%89%E8%AE%AE%E5%AE%89%E5%85%A8%E6%B3%95%E6%A1%88/a-18587848" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本众议院批准争议安全法案</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>日本首相安倍晋三希望赋予该国“集体自卫权”。如今，众议院批准了相关的安全法案。但宪法专家和许多民众并未信服。 (16.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E6%8A%97%E8%AE%AE%E4%B8%AD%E5%9B%BD%E8%88%B9%E5%8F%AA%E8%BF%9B%E5%85%A5%E4%BA%89%E8%AE%AE%E5%B2%9B%E5%B1%BF%E6%B5%B7%E5%9F%9F/a-18389144" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本抗议中国船只进入争议岛屿海域</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>三艘中国海警船于周五（17日）被发现接近位于东海的争议岛屿。就此，日本于向中国提出抗议。 (17.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>(德国之声中文网) 据日本媒体报道，日本防卫副大臣若宫健嗣11月26日与冲绳县石垣市市长进行了会晤，并介绍了部署军队的方案。石垣岛距离日中争议岛屿仅有170公里左右。</p>
-<p>
-英文出版的《日本时报》称，日本政府的这一计划是为了应对中国舰艇越发频繁地进入东海争议岛礁海域。就在本周一(11月30日)，三艘中国海监船进入了该海域。日方表示，这是今年中国舰只第32次"侵入日本海域"。</p>
-<p>
-上周六(11月28日)，几架包括轰炸机在内的中国军机飞到了冲绳附近的空域。日本方面派出了F-15战机应对。而在今年10月，日本政府发布消息称，今年4月以来，日本战机已经紧急出动231次拦截中国飞机。</p>
-<p>
-在这一背景下，日本政府尚未正式公布的驻军计划便可以被理解为对咄咄逼人的中国的反应。同时，日本还将在宫古岛以及奄美大岛上增加驻军数量，以提升这一地区的兵力。不过，日本并不计划在争议岛礁上直接驻军，以避免激怒中国、增加地区局势的紧张程度。</p>
-<p>
-目前，北京方面在南海上也采取了咄咄逼人的态势，在争议岛礁上大兴土木，并且忽略周边国家的抗议。面对这一形势，与中国在东海上也有领土争端的日本感到了紧张。日本天普大学亚洲研究所主任金斯顿(Jeff Kingston)对德国之声表示，日本重新部署其军力是应对中国崛起的直接反应。</p>
-<p>
-在安倍晋三出任首相后，日本的这一进程明显加快。金斯顿说："安倍坚信日本需要为地区安全作出更多贡献。而这也是美国对其盟友的期望。"</p>
-<p>
-如果说日本对中国在南中国海的行为感到紧张，是因为南海是日本能源进口的关键航线的话，那日本对尖阁列岛/钓鱼岛的担心，则是因为在这里的中国威胁离日本本土更近。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18887379/16522917" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,16522917_401,00.jpg" alt="Karte Senkaku-Inseln" title="钓鱼岛/尖阁列岛(Senkaku)与冲绳群岛(Okinawa)的位置关系。"></a>
-<p>钓鱼岛/尖阁列岛(Senkaku)与冲绳群岛(Okinawa)的位置关系。</p>
-</div> <p>
-<b>军备竞赛？</b></p>
-<p>
-目前，日本正在投入大量资源，升级其军事装备，以保卫其远离本土的岛屿。日本扩充军力的目的还包括在岛屿遭到入侵后重新夺回的能力。日本已经为此购买了17架美制V-22"鱼鹰"运输机，还计划用F-35隐身战斗机替换其老迈的F-4战斗机，并添置"全球鹰"无人侦察机。新一代"出云级"直升机护卫舰也已经开始服役。</p>
-<p>
-日本自卫队还正在组建一支680人的特种部队，从而能够在远离本土岛屿被外国占领时能够发动反击并且夺回该岛。</p>
-<p>
-2015年度日本的军费预算为4.98万亿日元(约合421亿美元)。这也是日本军费连续第三年增长。而2016年度的军费预算也有望继续增长。日本明治大学访问学者奥村准说："过去30年间，中国军费预算每年约增长10%，其中大部分增加的军费都投入给了海军以及导弹部队。因此，日本将中国视为对其领土完整的威胁就再自然不过了。"奥村准还对德国之声表示，日本正在其西南岛屿上逐渐增强军力；面对这一情况，日中两军的沟通以及相遇守则就显得尤其重要。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18887379/18340602" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18340602_404,00.jpg" alt="Japan Hubschrauberträger Izumo" title="拥有直通式甲板的“出云号”护卫舰"></a>
-<p>拥有直通式甲板的“出云号”护卫舰</p>
-</div> <p>
-分析人士指出，如果没有合适的规则，一起意外的摩擦很快就能升级为一起较大规模的国际冲突。不过，日本天普大学亚洲研究所主任金斯顿并不认为中国会在钓鱼岛/尖阁列岛上采取其在南海上的咄咄逼人态势，"美国在冲绳、西太平洋地区拥有不少驻军。尽管双方都会严密互相监视，但中国入侵争议岛屿的可能性几乎不存在。"</p>
 
 </p>
 <p>
