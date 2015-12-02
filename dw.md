@@ -44,7 +44,7 @@
 
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFaa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美将向伊拉克派特种部队 什叶派说不</a>
 </h2>
@@ -1190,7 +1190,7 @@ rechts
 <em>[摘编自其他媒体的内容，不代表德国之声的立场与观点]</em></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
