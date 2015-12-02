@@ -421,7 +421,7 @@ rechts
 中国自2009年起一直是非洲最大的贸易伙伴。今年双边贸易额预计可超过3000亿美元。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFgg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">耿和：高智晟撰文声援郭飞雄后失联</a>
 </h2>
