@@ -63,7 +63,7 @@
 </h2>
 <p>古巴为了 防止人才外流，恢复实施旅游许可令，限制医生离开该国前往美国或者其它国家工作。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151201_syria_corbyn" target="bbc-mirror">叙利亚空袭：科尔宾称法美应侧重和平方案</a>
 </h2>
