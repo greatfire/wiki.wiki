@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_china_usa_cyber_talk" target="bbc-mirror">中美网络安全对话：同意建立热线机制</a>
+</h2>
+<p>中国与美国在华盛顿首次就打击网络犯罪进行高级别联合对话，正式决定建立网络安全热线机制。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_australia_sydney_police_shooting_threat" target="bbc-mirror">澳大利亚悉尼警方因安全威胁搜查两栋住宅</a>
 </h2>
 <p>澳大利亚悉尼警方对该市两处住宅进行了搜查，此前悉尼一个警察局被怀疑受到威胁。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>英国环保非政府组织在巴黎气候大会期间发布报告称，中国绿色转变是这次巴黎气候峰会可能成功的一个关键因素。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151201_vid_100w_chinese_women_debate" target="bbc-mirror">视频讨论：21世纪中国女性地位</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151201_vid_beijing_smog" target="bbc-mirror">视频：北京持续空气污染PM2.5严重超标</a>
 </h2>
 <p>北京持续遭遇今年以来最严重的空气污染，星期二（12月1日）北京测出的PM2.5浓度超出安全标准几十倍。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151201_uk_vote_syria" target="bbc-mirror">卡梅伦：议会将表决是否空袭叙利亚IS</a>
-</h2>
-<p>英国首相卡梅伦将要求内阁批准周三在议会就空袭叙利亚IS武装问题展开一天的特别辩论并投票表决。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
