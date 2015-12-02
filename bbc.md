@@ -27,7 +27,7 @@
 </h2>
 <p>中国国家主席习近平抵达南非准备出席为期两天的中国-非洲峰会，与非洲领导人寻求更多的投资合作。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151202_vid_zhangxian" target="bbc-mirror">视频：华裔女指挥家张弦谈职场面临挑战</a>
 </h2>
