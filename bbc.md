@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151202_vid_live_britain_syria_vote" target="bbc-mirror">视频直播：英下院辩论空袭叙利亚IS武装</a>
+</h2>
+<p>英国议会下议院辩论是否加入空袭叙利亚“伊斯兰国”（IS）武装行动，BBC现场直播辩论过程。（英语）</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_russia_turkey_accusation" target="bbc-mirror">俄指土耳其总统家人同伊斯兰国石油交易</a>
 </h2>
 <p>俄罗斯国防部指责土耳其总统埃尔多安的家人直接参与了同伊斯兰国组织的石油贸易。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>当一名官员的理想信念出现了偏差，党性修养缺失，便会经受不住糖衣炮弹的诱惑，行为出现偏差，滑向万劫不复的深渊。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_nato_montenegro_membership" target="bbc-mirror">北约继续东扩 邀请黑山共和国加盟</a>
 </h2>
@@ -129,13 +135,7 @@
 </h2>
 <p>日本执政自民党干事长谷垣祯一和公明党干事长井上义久周三（12月2日）启程访问青岛和北京，预定在4天访华行程中，恢复与中国共产党中断了6年的中日执政党交流机制。</p>
 <p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151202_china_hiv_rise" target="bbc-mirror">中国学生和外国人艾滋病感染“呈上升趋势”</a>
-</h2>
-<p>据中国艾滋病专家透露，2015年1月至10月间，中国大陆年轻学生以及外国人的艾滋病确诊感染病例均比过去有明显上升的趋势。</p>
-<p>
-	<small> ============== 1天前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
