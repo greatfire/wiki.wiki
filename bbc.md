@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151202_press_review" target="bbc-mirror">英媒：中国入非洲领先 人民币入篮挑战</a>
+</h2>
+<p>英国媒体关注中国大举投资非洲领先西方一步、人民币纳入国际货币基金组织储备货币篮子对国际货币秩序带来挑战。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/12/151202_focusonchina_chinese_currency" target="bbc-mirror">透视中国：“中国货币”入篮后看改革</a>
 </h2>
 <p>讨论已久的人民币是否加入国际货币基金组织特别提款权的货币篮子，终于答案揭晓。但是分析人士说，人民币入篮的象征意义大于实际意义。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>当巴黎气候大会更多关注减少温室气体之际，中国的一位民营企业家却提出治理荒漠减少全球变暖的思路。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_south_sudan_chinese_peacekeeping_mission" target="bbc-mirror">特写：中国赴南苏丹维和步兵营</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151202_boc_daily_fine_counterfeit_us" target="bbc-mirror">拒绝配合假货调查 中国银行在美面临高额罚款</a>
 </h2>
 <p>这家中国国有银行上周在美国曼哈顿一家法院遭到起诉，罪名是拒绝提供相关客户数据和蔑视法庭。中国银行称，提供这些信息会侵犯隐私权。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_china_usa_cyber_talk" target="bbc-mirror">中美网络安全对话：同意建立热线机制</a>
-</h2>
-<p>中国与美国在华盛顿首次就打击网络犯罪进行高级别联合对话，正式决定建立网络安全热线机制。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
