@@ -57,7 +57,7 @@
 </h2>
 <p>BBC中文讨论会探讨当今社会对女性的期待、中国大陆和香港男女平等的现状和问题。这是BBC“巾帼百名”系列（100 Women）的一部分。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151201_vid_china_climate_impact" target="bbc-mirror">视频：中国改变对气候变化的立场</a>
 </h2>
