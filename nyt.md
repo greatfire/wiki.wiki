@@ -38,7 +38,13 @@
 </h2>
 <p>承诺在一封扎克伯格夫妇致新生女儿麦克斯的公开信中做出，所涉及股票目前的市值为450亿美元。扎克伯格夫妇说这笔钱将用于支持教育、医疗和社区建设。                Facebook, via Agence France-Presse — Getty Images                Facebook首席执行官马克·扎克伯格和妻子普莉希拉·陈、女儿麦克斯。                旧金山——本周二，Facebook联合创始人暨首席执行官马克·扎克伯格(Mark Zuckerberg)宣布，他和妻子将把“我们一生中”99%的Facebook股票用于慈善事业；这些股票目前市...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151202/c02indonesia/" target="nyt-mirror">亚航空难调查：技术故障与人为失误导致坠机</a>
+</h2>
+<p>调查人员称，失事航班的方向舵控制系统发生故障，机组人员为修复问题重置系统，导致自动驾驶系统解除，最终客机失控。去年12月的这场空难导致机上162人全部遇难。                Achmad Ibrahim/Associated Press                今年1月，亚航QZ8501的一大块尾翼残骸。                印度尼西亚雅加达——调查人员周二表示，去年亚航客机在印度尼西亚附近坠毁的原因是技术故障，以及机组人员解决故障的尝试失败，而非天气恶劣。失事飞机是一架空客A320-200。2014年12月28日，飞机从印尼泗水起飞前往新加坡，不到一个小时后坠入...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151202/c02haenam/" target="nyt-mirror">从控制人口到鼓励生育，韩国海南是这样做的</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151201/cc01climate-responses/" target="nyt-mirror">气候大会来了，讲讲你对中国环境的看法</a>
 </h2>
 <p>巴黎气候大会本周举行。碳排放问题给你居住的城市或乡村、给你的生活带来了哪些影响？你认为自己的行为是否能影响气候变化的趋势？欢迎来信告诉我们。                Jason Lee/Reuters                6月，从中国湖南省的一座火力发电厂看出去的景象。中国每年因化石燃料燃烧和水泥生产排放100亿吨二氧化碳。                巴黎气候大会周一开幕。各国代表将就全球减排目标举行艰难磋商。作为经济总量和碳排放的大国，中国面临减排的巨大压力。与此同时，中国环境问题正在日益严重地影响国人生活。环境问题是一个国际议题，同时也是每个人每天需要面对的现实。你对气...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151201/c01shanghai/" target="nyt-mirror">“四大名旦”，红色中国的最后风韵</a>
-</h2>
-<p>93岁的秦怡是“四大名旦”中唯一在世的成员，曾被周恩来赞美为中国最美丽的女性。“四大名旦”将职业生涯献给无产阶级价值观的影片，但文化大革命期间，她们的生活支离破碎。                Eric LeLeu for The New York Times                93岁的秦怡在自己位于上海的公寓内。她演出的电影有几十部以这座城市为背景。                                    Eric LeLeu for The New York Times                    今年11月，秦怡在她上海的公寓内浏览过去的老照片。  ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
