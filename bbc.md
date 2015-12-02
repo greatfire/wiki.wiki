@@ -111,13 +111,13 @@
 </h2>
 <p>英国议会即将就是否支持英军对叙利亚境内“伊斯兰国”极端武装展开空袭的动议进行投票表决，投票前议员们将进行10个小时的辩论。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151202_fooc_china_conomic_transformation" target="bbc-mirror">记者来鸿：学习北京好榜样？</a>
 </h2>
 <p>见了外国记者，北京人大多噤声，拉各斯人滔滔不绝？从中国调去尼日利亚，感悟异同，探讨非洲大国能否仿效亚洲巨人实现转变。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151202_coc_bribery" target="bbc-mirror">大家谈中国：“受贿系大环境所致”是大实话？</a>
 </h2>
