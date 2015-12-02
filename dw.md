@@ -76,7 +76,7 @@
 但近一段时间，在涉及重大交易时，中国企业多次因澳方的安全顾虑而在招标中被排斥出局。例如2013年华为在澳大利亚全国宽带网络工程竞标中被拒之门外，该项目涉及金额达数百亿美元。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFiT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">打破禁忌：希特勒《我的奋斗》德国出版</a>
 </h2>
