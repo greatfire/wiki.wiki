@@ -69,7 +69,7 @@
 </h2>
 <p>英国加入对叙利亚境内“伊斯兰国”武装的空袭能起到多大的作用？能否阻止恐怖分子对英国发动的袭击呢？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_xi_africa" target="bbc-mirror">习近平抵达南非出席中非领导人峰会</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>高铁工程虽有延误，但一地两检的问题和解决方案终露端倪，甚至有可能动摇一国两制。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151202_vid_cantonopera" target="bbc-mirror">视频：一个爱上粤剧的青年</a>
 </h2>
