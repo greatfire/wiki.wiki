@@ -45,7 +45,7 @@
 </h2>
 <p>瑞士警方在周四凌晨实施突击行动，再有超过十名国际足联（FIFA）官员被捕，其中包括南美足联和中北美及加勒比海足协的主席。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_south_africa_china_xi_contract" target="bbc-mirror">中国与南非签署65亿美元商业协议</a>
 </h2>
@@ -75,19 +75,19 @@
 </h2>
 <p>美国加州警方证实，一男一女共两名配备重武装的嫌疑犯，被警方射杀身亡，一名警察在枪战中受伤。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_california_shooting_suspects" target="bbc-mirror">加州枪击案14死 警方公布两嫌犯身份</a>
 </h2>
 <p>加州警方证实，一名疑犯是28岁的法鲁克，是当地卫生部一名雇员，另一名疑犯则是27岁的马利克。两人均配备突击式步枪和手枪。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_california_shooting_suspects" target="bbc-mirror">加州枪击案：警方公布两名嫌犯身份</a>
 </h2>
 <p>加州警方证实，一名疑犯是28岁的塞义德·法鲁克，是圣贝纳迪诺郡卫生部一名雇员，另一名疑犯则是27岁的塔什芬·马利克。两人均配备突击式步枪和手枪。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_british_bomber_take_off" target="bbc-mirror">英国战机从塞浦路斯升空执行空袭任务</a>
 </h2>
