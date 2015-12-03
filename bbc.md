@@ -111,7 +111,7 @@
 </h2>
 <p>中国国家主席习近平访问南非，双方签署26项总金额达65亿美元的贸易与贷款协议。习近平将在周五与南非方面共同主持中非合作论坛约翰内斯堡峰会。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151203_yunnan_vice_mayor_corruption_sentence" target="bbc-mirror">云南原副省长沈培平获刑12年</a>
 </h2>
