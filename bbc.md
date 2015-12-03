@@ -27,13 +27,13 @@
 </h2>
 <p>美国加利福尼亚州的圣贝纳迪诺郡（San Bernardino）发生枪击，多达14人死亡，另有14人受伤。多名枪手在逃。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151203_us_fed_interest_yellen" target="bbc-mirror">耶伦谈美联储七年首加息：我们都期盼这一天</a>
 </h2>
 <p>美国联邦储备局主席耶伦（Janet Yellen）周三（12月2日）在华盛顿释放出即将加息的强烈信号。她在华盛顿经济俱乐部演讲时表示，利率正常化的那一天是大家的期盼。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_brazil_rousseff_impeachment" target="bbc-mirror">巴西众议院对总统卢塞夫启动弹劾程序</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>英国加入对叙利亚境内“伊斯兰国”武装的空袭能起到多大的作用？能否阻止恐怖分子对英国发动的袭击呢？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_xi_africa" target="bbc-mirror">习近平抵达南非出席中非领导人峰会</a>
 </h2>
