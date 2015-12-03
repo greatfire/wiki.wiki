@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_south_africa_china_xi_contract" target="bbc-mirror">中国与南非签署65亿美元商业协议</a>
+</h2>
+<p>中国国家主席习近平访问南非，双方签署26项总金额达65亿美元的贸易与贷款协议。习近平将在周五与南非方面共同主持中非合作论坛约翰内斯堡峰会。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151203_yunnan_vice_mayor_corruption_sentence" target="bbc-mirror">云南原副省长沈培平获刑12年</a>
 </h2>
 <p>沈培平是十八大以来云南被调查的“第一只大老虎”。沈培平被查后，云南省官场“地震”不断，包括原省委书记白恩培等多名官员被查。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_russia_turkey_accusation" target="bbc-mirror">俄指土耳其总统家人同伊斯兰国石油交易</a>
 </h2>
 <p>俄罗斯国防部指责土耳其总统埃尔多安的家人直接参与了同伊斯兰国组织的石油贸易。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_syria_airstrike_facts" target="bbc-mirror">英对叙IS空袭：你所需要了解的一些事实</a>
-</h2>
-<p>英国加入对叙利亚境内“伊斯兰国”武装的空袭能起到多大的作用？能否阻止恐怖分子对英国发动的袭击呢？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
