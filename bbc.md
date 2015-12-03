@@ -63,7 +63,7 @@
 </h2>
 <p>英国议会下议院辩论是否加入空袭叙利亚“伊斯兰国”（IS）武装行动，BBC现场直播辩论过程。（英语）</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_russia_turkey_accusation" target="bbc-mirror">俄指土耳其总统家人同伊斯兰国石油交易</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>华裔女指挥家张弦将成为BBC威尔士国家乐团首席客座指挥。她说自己在男性世界中须要大声疾呼。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_aung_san_suu_kyi_talks" target="bbc-mirror">昂山素季与缅总统及军方会晤讨论权力移交</a>
 </h2>
