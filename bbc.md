@@ -93,7 +93,7 @@
 </h2>
 <p>瑞士警方在周四凌晨实施突击行动，再有超过十名国际足联（FIFA）官员被捕，其中包括南美足联和中北美及加勒比海足协的主席。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_south_africa_china_xi_contract" target="bbc-mirror">中国与南非签署65亿美元商业协议</a>
 </h2>
