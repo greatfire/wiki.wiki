@@ -27,7 +27,7 @@
 </h2>
 <p>领导干部做人应该低调，而做事应该高调，在这个过程中，让人看到的是不少人游走在法律的边缘，但是却忘记了“天网恢恢疏而不漏”这样的说法。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151203_fooc_north_korea_superpower" target="bbc-mirror">记者来鸿：朝鲜—举重强国怎样炼成的？</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>皇家空军的4架战机袭击了被“伊斯兰国”控制的叙利亚东部的一处油田。空袭集中于这一油田的6个目标点。轰炸油田的目的是切断极端分子的财政来源。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_fifa_new_arrests" target="bbc-mirror">FIFA丑闻：瑞士警方再拘捕多名官员</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国国家主席习近平访问南非，双方签署26项总金额达65亿美元的贸易与贷款协议。习近平将在周五与南非方面共同主持中非合作论坛约翰内斯堡峰会。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151203_yunnan_vice_mayor_corruption_sentence" target="bbc-mirror">云南原副省长沈培平获刑12年</a>
 </h2>
@@ -111,13 +111,13 @@
 </h2>
 <p>来自路透社的目击者消息称，在大约一个小时时间里，四架战机从位于塞浦路斯的皇家空军阿克罗蒂里基地成对升空，开始执行打击IS目标的任务。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_british_bomber_take_off" target="bbc-mirror">英国防部确认在叙利亚完成首轮空袭</a>
 </h2>
 <p>英国国防部确认，皇家空军的旋风式战机已完成对叙利亚境内的伊斯兰国（IS）目标的首轮打击。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_california_shooting" target="bbc-mirror">美国加州枪击案：至少14人死亡</a>
 </h2>
