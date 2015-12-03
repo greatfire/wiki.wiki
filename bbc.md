@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_california_shooting_suspects" target="bbc-mirror">加州枪击案：警方公布两名嫌犯身份</a>
+</h2>
+<p>加州警方证实，一名疑犯是28岁的塞义德·法鲁克，是圣贝纳迪诺郡卫生部一名雇员，另一名疑犯则是27岁的塔什芬·马利克。两人均配备突击式步枪和手枪。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_british_bomber_take_off" target="bbc-mirror">英国战机从塞浦路斯升空执行空袭任务</a>
 </h2>
 <p>来自路透社的目击者消息称，在大约一个小时时间里，四架战机从位于塞浦路斯的皇家空军阿克罗蒂里基地成对升空，开始执行打击IS目标的任务。</p>
@@ -111,7 +117,7 @@
 </h2>
 <p>美国官员承认，一名也门人被错认为“基地”组织恐怖分子，在古巴关塔那摩湾基地被囚13年。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151202_vid_live_britain_syria_vote" target="bbc-mirror">视频直播：英下院辩论空袭叙利亚IS武装</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_syria_airstrike_facts" target="bbc-mirror">英对叙IS空袭：你所需要了解的一些事实</a>
 </h2>
 <p>英国加入对叙利亚境内“伊斯兰国”武装的空袭能起到多大的作用？能否阻止恐怖分子对英国发动的袭击呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_xi_africa" target="bbc-mirror">习近平抵达南非出席中非领导人峰会</a>
-</h2>
-<p>中国国家主席习近平抵达南非准备出席为期两天的中国-非洲峰会，与非洲领导人寻求更多的投资合作。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
