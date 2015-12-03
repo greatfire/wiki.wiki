@@ -99,7 +99,7 @@
 </h2>
 <p>皇家空军的4架战机袭击了被“伊斯兰国”控制的叙利亚东部的一处油田。空袭集中于这一油田的6个目标点。轰炸油田的目的是切断极端分子的财政来源。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_fifa_new_arrests" target="bbc-mirror">FIFA丑闻：瑞士警方再拘捕多名官员</a>
 </h2>
