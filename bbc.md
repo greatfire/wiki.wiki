@@ -21,7 +21,7 @@
 </h2>
 <p>南非最高上诉法院裁定，南非“刀锋战士”皮斯托瑞斯在其女友被杀案中犯有谋杀罪，推翻原先“过失杀人罪”的判决。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151203_coc_drug_mayor" target="bbc-mirror">大家谈中国：吸毒市长争当“网红”没得用</a>
 </h2>
@@ -69,13 +69,13 @@
 </h2>
 <p>沈培平是十八大以来云南被调查的“第一只大老虎”。沈培平被查后，云南省官场“地震”不断，包括原省委书记白恩培等多名官员被查。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151203_vid_china_nulear_power" target="bbc-mirror">视频：专家批评中国核电“大跃进式”发展</a>
 </h2>
 <p>正在巴黎召开的气候峰会上，来自中国的故事似乎比应对气候变化的挑战更引人注目。中国近30年的迅速发展使其成为全球最大的温室气体排放者。中国提出将核能作为解决办法。但也有专家担忧核能的运用可能会对人类生活和健康造成威胁。BBC驻京记者沙磊发回报道：</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_mh370_search_australia" target="bbc-mirror">MH370客机搜寻：澳大利亚官员称“找对了地方”</a>
 </h2>
