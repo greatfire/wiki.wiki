@@ -57,13 +57,13 @@
 </h2>
 <p>沈培平是十八大以来云南被调查的“第一只大老虎”。沈培平被查后，云南省官场“地震”不断，包括原省委书记白恩培等多名官员被查。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151203_vid_china_nulear_power" target="bbc-mirror">视频：专家批评中国核电“大跃进式”发展</a>
 </h2>
 <p>正在巴黎召开的气候峰会上，来自中国的故事似乎比应对气候变化的挑战更引人注目。中国近30年的迅速发展使其成为全球最大的温室气体排放者。中国提出将核能作为解决办法。但也有专家担忧核能的运用可能会对人类生活和健康造成威胁。BBC驻京记者沙磊发回报道：</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_mh370_search_australia" target="bbc-mirror">MH370客机搜寻：澳大利亚官员称“找对了地方”</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>巴西众议院议长库尼亚宣布接纳议员呈请，对涉嫌贪污腐败的总统卢塞夫展开弹劾程序。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_america_shooting" target="bbc-mirror">美国加州发生枪击 受害者多达20人</a>
 </h2>
