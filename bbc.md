@@ -33,7 +33,7 @@
 </h2>
 <p>俄罗斯总统普京在发表国情咨文时表示，“如果任何人认为俄国的反应仅限于对土耳其的制裁上，那就错了”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151203_vid_kenya_mall" target="bbc-mirror">视频：中国在东非投资的博弈</a>
 </h2>

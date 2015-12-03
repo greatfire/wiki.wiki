@@ -17,6 +17,104 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HGp7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：中国对非援助讲究“接地气”</a>
+</h2>
+<p>
+<p>
+<b>德国之声：过去十年间，中非合作增长非常快，中国对非洲的贷款额度已经从</b><b>2009</b><b>年的</b><b>50</b><b>亿美元提升到</b><b>2014</b><b>年的</b><b>300</b><b>亿美元。您觉得在本届峰会上，中国是否会再追加新的贷款或投资承诺？</b></p>
+<p>
+杨宝荣：增长快部分是因为原先基数比较低。相比全球其他地区，非洲吸引外资的力度都是比较弱的，所以规模也比较小。这些年，国际社会对非洲的关注都集中在各种会议、各种承诺上，切实的推进却比较少。近年来，随着中非经贸的整体扩大、非洲投资环境的改善，中国对非洲国家的直接承诺也在增加。而是否能进一步扩大规模，则取决于具体的项目。贷款都是跟着项目走的，所以300亿美元的贷款额度依然有不小的提升空间。</p>
+<p>
+早先，中国和非洲国家的合作主要是在双边贸易以及一些援助项目领域。随着非洲的发展、市场环境的改善，非洲国家自己也提议了许多项目。我觉得今后中非将加大产业对接的力度。毕竟，相比其他国家，中国所能提供的产业对接更能够适应非洲发展的需要，比如说一些低端的产能。如果产业对接项目能够落地，直接投资的规模也将进一步增加。</p>
+<p>
+<b>德国之声：您是说，下一阶段的合作，除了基础设施建设，产业对接将是新的合作增长点？</b></p>
+<p>
+杨宝荣：对。非洲国家想要提高就业、提高产品的附加值。所以吸引对加工制造业的投资是工作重点。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18892585/17872630" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17872630_404,00.jpg" alt="China Mine Bergbau Abbau Rohstoffe Afrika Ghana" title="许多中资企业在加纳从事采矿业。"></a>
+<p>许多中资企业在加纳从事采矿业。</p>
+</div> <p>
+<b>德国之声：也就是说，中国正在为非洲进行产业升级。这和中国本身的经济结构转型有着怎样的关系？</b></p>
+<p>
+杨宝荣：中国经历了30多年的大规模工业发展，低端劳动力密集型产能面临着劳动力成本上升等各种问题。中国此时向外转移产能，是全球资本流动、跨国产能转移的新趋势。而且，随着非洲近年来基础设施的改善，许多非洲国家提出了工业化的目标。这也将是非洲提高产业竞争力、提高就业的重要手段。</p>
+<p>
+<b>德国之声：产业转移不是一朝一夕能完成。但是短期内，中国对原材料的需求正在下滑。这对依赖资源出口贸易的一些非洲国家会有怎样的影响？</b></p>
+<p>
+杨宝荣：中国的"新常态"意味着粗放型增长阶段告一段落，对原材料的需求确实会下降，这对国际大宗货品的价格近期会造成影响。许多非洲国家的经济也因此受到了影响。</p>
+<p>
+产能转移也确实是一个漫长的过程，而且中国和非洲国家的工业化合作还缺乏比较好的平台。非洲国家工业起点较低，而产业对接则需要很多前提条件。好在中国和非洲都有这方面的需求，相信双方都会在这一合作领域稳步推进。</p>
+<p>
+我认为，中非合作，现在的重点不应该只是中国方面的需求。毕竟非洲大陆本身也有十多亿人口，从经济学角度而言，必然是拉动投资、拉动原材料需求的强劲增长点。非洲的内生型增长在未来更加重要。因此，非洲的一些国家现在也在调整其经济结构，今后不再只是依托原材料出口。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18892585/17872378" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17872378_404,00.jpg" alt="Südafrika Chinesische Investionen FAW Autowerk " title="一汽集团在南非的生产线"></a>
+<p>一汽集团在南非的生产线</p>
+</div> <p>
+<b>德国之声：许多国家都在对非洲进行援助，但几十年过去了，非洲国家的发展依然非常落后。中国的对非援助是否也面临着同样的困扰？</b></p>
+<p>
+杨宝荣：中国作为后工业化国家，在工业化早期也是依靠援助起步的。所以如何更好地发挥援助的效能，在这一问题上，中国和西方国家的认识是不同的。相比西方的可能还包含价值观输出的援助，中国更讲究援助是否"接地气 "，即更多地考虑受援方的实际需求以及发展能力。而且，进行援助的西方国家，其产业阶段与非洲相差得更大，其技术要求往往与非洲国家的实际状况有些脱节。而中国刚刚完成了工业化的早期阶段，一些低端的生产技术正好切合非洲的产业对接需要，更符合非洲的现状。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E9%9D%9E%E5%90%88%E4%BD%9C%E8%AE%BA%E5%9D%9B%E9%9D%9E%E6%B4%B2%E5%85%84%E5%BC%9F%E7%9A%84%E8%AE%A8%E4%BB%B7%E8%BF%98%E4%BB%B7/a-18885079" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中非合作论坛：“非洲兄弟”的“讨价还价”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>新一轮中非合作论坛即将在南非开幕。在原油和大宗商品价格下跌的情况下，大幅从中国举债的非洲各国已经准备好了和习近平进行一番讨价还价。 (03.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%9C%A8%E5%8D%97%E9%9D%9E-%E8%B4%B8%E6%98%93%E5%90%88%E4%BD%9C%E6%98%AF%E5%85%B3%E9%94%AE/a-18889915" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平在南非 贸易合作是关键</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>习近平已经抵达南非，他与南非总统祖马举行了会面并出席了双方合作签字仪式，南非政府发布的声明指出，中南双方共签署了价值约65亿美元的26项贸易合同。 (02.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%BA%8C%E8%AE%BF%E5%8D%97%E9%9D%9E-%E5%A4%A7%E8%B5%9E%E5%8F%8B%E8%B0%8A%E5%92%8C%E5%90%88%E4%BD%9C/a-18888240" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平二访南非 大赞友谊和合作</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周五，中非合作论坛将在南非约翰内斯堡拉开帷幕。中国国家主席习近平周三到访南非。此前，习近平还在南非媒体上发表署名文章，强调合作双赢。 (02.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%AE%BF%E9%97%AE%E6%B4%A5%E5%B7%B4%E5%B8%83%E9%9F%A6-%E4%B8%A4%E5%9B%BD%E7%AD%BE%E7%BD%B2%E5%A4%9A%E9%A1%B9%E5%90%88%E4%BD%9C%E5%8D%8F%E8%AE%AE/a-18887766" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平访问津巴布韦 两国签署多项合作协议</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家主席习近平周二开始对津巴布韦进行国事访问，两国签署多达10项经贸合作协议。这个非洲南部国家期盼此次访问能给本国经济带来推动。
+(01.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>德国之声：中国对非援助，往往被非洲当地民众批评，称中国企业总是大量使用中国员工，没有为当地带去足够的工作岗位。中国如何可持续地扩大中非合作？</b></p>
+<p>
+杨宝荣：我们的调研显示，从中国企业的视角看，如果中国员工和非洲本土员工的效率、素质都相同的话，中国企业肯定不愿意从中国国内带去自己的员工，毕竟差旅费用很高。可是许多非洲国家劳动力的素质、技能、勤奋程度，和中国国内员工还有着很大的差距。所以不少中国企业宁可多支出一些费用，使用中国国内的劳工，以便满足工期、技术等各方面的要求。</p>
+<p>
+而非洲本地劳工，劳动效率、技能比较低；且由于缺乏工业化基础，非洲本地员工在守时、是否愿意加班等方面也往往难以满足中国企业的需求。</p>
+<p>
+当然，我们在中非合作中，也强调非洲的自主发展能力。所以中国现在也非常注重对非洲国家的技术转让，并对非洲本地员工提供大量的技术培训。只有这样，才能为下一阶段的中非产业合作准备好一批合格的产业工人。</p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HGsS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">亚洲开发银行向上微调中国经济增速</a>
 </h2>
 <p>
@@ -53,7 +151,7 @@
 报告略微下调对中亚的经济增速预测值：2015年为3.2%（原为3.3%）；2016年为3.3%（原为4.2%）。报告指出，尤其是油、气等原料价格低、俄罗斯联邦经济复苏缓慢，都使该地区经济受累。</p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HGsZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港高铁一地两检成宪制保卫战？</a>
 </h2>
@@ -115,7 +213,7 @@
 事实上，世界各地也有"一地两检"的例子。例如英国伦敦、比利时布鲁塞尔与法国巴黎之间欧洲之星列车，旅客可在出发地先办理出入境手续。美国和加拿大也有一地两检的安排。不过，袁国强曾表示，上述例子涉及两个主权国，相对较容易处理，但香港在一国两制的宪制下，无论在法律和技术上处理更为复杂。</p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HGpA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国崛起能否继续</a>
 </h2>
@@ -815,33 +913,6 @@ rechts
 参与该书出版发行项目的历史学家哈特曼（Christian Hartmann）表示，这本书"不仅仅只是一个研究纳粹思想体系的信息来源，也具有象征意义，是第三帝国最后的遗迹之一。"</p>
 <p>
 到目前为止，读者在德国市场只能买到该书的摘抄或删减版本。而在美国和英国的书店中，早已经可以买到该书的德语完整版。读者在中国目前无法通过正规渠道购买《我的奋斗》一书，但通过网络下载和台湾的出版机构，也可以获取该书的中文翻译版。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HFh2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平二访南非 大赞友谊和合作</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）12月2日，中国国家主席时隔不到三年第二次到访南非，准备出席本周五（12月5日）在约翰内斯堡举行的主题为""中非携手并进：合作共赢、共同发展"的中非合作论坛。这一活动备受中非和国际媒体关注。</p>
-<p>
-尽管中国经济增速放缓，非洲仍希望能获得来自中国的更多投资。预计，论坛上中国与非洲多国会宣布一系列在电力、基础设施建设、农业领域的合作。中国在过去的十几年内，为满足经济发展和巨大的能源需求，从非洲购买大量原油、金属等原料。随着中国经济发展进入"新常态"，中非的贸易合作也需要进行调整。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18888240/18887724" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18887724_401,00.jpg" alt="Simbabwe Harare Besuch Xi Jinping" title="抵达南非前，习近平与夫人彭丽媛访问津巴布韦"></a>
-<p>抵达南非前，习近平与夫人彭丽媛访问津巴布韦</p>
-</div> <p>
-在习近平抵达南非前一天（12月1日），中国外交部副部长张明在约翰内斯堡中非媒体领袖峰会上强调中非合作进入一个新的阶段，需要与时俱进，开拓创新。张明同时称即将召开的中非论坛对双方友好合作关系发展具有承前启后的里程碑意义。 </p>
-<p>
-南非总统祖马在同一媒体领袖峰会上致词时也表达对习近平主席来访的期待。</p>
-<p>
-在习近平抵达南非的前一天，这位中国国家主席在南非《星报》（The Star）上发表署名文章"让友谊、合作的彩虹更加绚丽夺目"，称南非是"镶嵌在非洲大陆最南端一颗耀眼的明珠"，自己"怀着对亲密兄弟的友好感情，再次踏上这片美丽的土地。"习近平在文中回顾了中国和南非从建交到建立并深化友好合作的历程，并坚信"只要我们携手努力，中南、中非关系必将百尺竿头、更进一步，跨越在亚非大陆之间的中南、中非友谊和合作的彩虹，必将更加绚丽夺目！"</p>
-<p>
-中国自2009年起一直是非洲最大的贸易伙伴。今年双边贸易额预计可超过3000亿美元。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
