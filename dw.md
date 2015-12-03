@@ -163,7 +163,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HGsS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">亚洲开发银行向上微调中国经济增速</a>
 </h2>
@@ -337,7 +337,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HGFG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国司法部起诉16名国际足联高官</a>
 </h2>
@@ -539,7 +539,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HGBJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">加州枪击案：警方公布两名凶嫌身份</a>
 </h2>
