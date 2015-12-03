@@ -17,6 +17,37 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HGpA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国崛起能否继续</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）人民币"入篮"给中国带来的国际地位变化继续成为德语媒体分析评论的话题。周四一期的《法兰克福汇报》发表署名文章"中国的'大跃进'"，对这个世界第二大经济体近年来飞速的崛起以及与之相并存的问题与矛盾进行了审视。"中国崛起的速度是令人瞠目结舌的"，作者首先进行了今昔对比，"十年前，人民币在中国国境以外几乎无人问津。而今天，中国的出口贸易总额超过了美国和德国两个国家的总和。在国际支付交易中，人民币的使用频率有时候甚至超过日元。"</p>
+<p>
+中国的发展的确是迅猛的，然而接下来不可避免的一个问题就是：这样的崛起能否持续下去？中国是否将取代美国，成为世界头号经济大国？作者没有直接回答这个问题："事实上，在有些工业领域，中国与西方之间的差距已经几乎不存在了。不久前，在上海刚刚展出了中国国产的首款大型客机。德国铁路公司正在考虑，是否未来要停止在慕尼黑的西门子集团订购列车，而是转而将订单交给中国。中国人将在英国修建核电站。在美国的西海岸，未来还将由中国人建成一条高速铁路线路。"</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18892588/18605170" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18605170_404,00.jpg" alt="China Smartphone der Marke Xiaomi" title="价格平易近人的小米手机在中国市场很受欢迎"></a>
+<p>价格平易近人的小米手机在中国市场很受欢迎</p>
+</div>
+<p>接着作者笔锋一转，指向了硬币的另一面："中国的经济规模是庞大的。然而，对于以技术创新为优势的西方经济来说，它还不足以构成威胁。中国版的苹果--小米智能手机，在西方并不知名。包括在纽约证交所上市的网络电商巨头阿里巴巴，也已经收回了原先所谓占领世界的雄心，继续回到本土市场捞金。"</p>
+<p>
+<b>"充满矛盾的国度"</b></p>
+<p>
+从经济社会的均衡发展来看，中国与西方相比也还有很长的路要走："这个国家充满了各种矛盾。在上海一家高级餐厅，一位顾客一顿晚餐的消费，相当于北方一名工厂工人一年的工资。"</p>
+<p>
+中国是否能够改变世界经济格局的力量对比，目前还没有定数。新时代版"大跃进"能否使中国跻身工业国家之列，也仍然存在疑问。在中国被视为改革者的财政部长楼继伟今年早些时候说过，中国有"一半的几率"落入"中等收入陷阱"。</p>
+<p>
+德国《每日镜报》（Tagesspiegel）的一篇评论文章也指出，要想继续推动经济发展，中国亟待实行的改革清单还很长："国有企业仍然占据中国经济的主导地位--尽管政府已经承诺要支持自由创业。与此同时，经济发展过分依赖于政府支出--鉴于不少地方财政越来越入不敷出，这已经构成了严重的问题。此外，还有很多在西方人眼中无法理解的东西：比如，领取社会福利的数额仍然要取决于出生地。新闻和言论自由的缺乏也就更不用提了。现在，中国有机会把这些延迟的改革补上。我们希望，这个国家能够充分利用这个机会。"</p>
+<p>
+<em>[摘编自其它媒体的内容，不代表德国之声的立场与观点]</em></p>
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HGF7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美中打击网络犯罪领域合作有进展</a>
 </h2>
 <p>
@@ -184,7 +215,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HGBJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">加州枪击案：警方公布两名凶嫌身份</a>
 </h2>
@@ -774,57 +805,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HFaa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美将向伊拉克派特种部队 什叶派说不</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国国防部长卡特(Ash Carter) 周二表示，美国将向伊拉克派遣新的特种行动部队，完成袭击、解救人质、抓获"伊斯兰国"首领等任务。卡特在众议院军事委员会表示，这个执行特殊任务的团队将同伊拉克政府进行密切合作，并向伊拉克以及库尔德游击队等军事力量提供支持。但目前还不清楚美国国防部计划的这支特别行动队包括多少士兵，但卡特说，"它将具备发动进入叙利亚的单边军事行动的能力"。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%AA%92%E4%BF%84%E7%BD%97%E6%96%AF%E5%9C%B0%E9%9D%A2%E9%83%A8%E9%98%9F%E5%B7%B2%E8%BF%9B%E9%A9%BB%E5%8F%99%E5%88%A9%E4%BA%9A/a-18881411" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德媒：俄罗斯地面部队已进驻叙利亚</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>虽然俄罗斯不愿承认，但根据德国《明镜在线》的调查结果：俄罗斯的地面作战部队已经在叙利亚开展行动。同时法国为了打击“伊斯兰国”，也“破天荒”地宣布不排除和阿萨德政府军进行合作的可能。 (28.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%99%E5%88%A9%E4%BA%9A%E9%97%AE%E9%A2%98%E4%BC%9A%E8%AE%AE%E5%85%B1%E8%AF%86%E6%9C%89%E5%88%86%E6%AD%A7%E5%9C%A8%E4%B8%A4%E5%91%A8%E5%86%85%E5%86%8D%E7%BA%A6/a-18818148" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙利亚问题会议：共识有、分歧在、两周内再约</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>维也纳叙利亚问题会议结束后，德国外长表示，这场会晤取得了进展。他还透露，可能会在未来两周之内再次就叙危机举行会谈。在诸多国家努力通过外交途径解决问题的同时，美国宣布将扩大在叙利亚的军事存在。 (30.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8A%A0%E6%8B%BF%E5%A4%A7%E5%86%B3%E5%AE%9A%E9%80%80%E5%87%BA%E6%89%93%E5%87%BB%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E7%9A%84%E7%A9%BA%E8%A2%AD%E8%A1%8C%E5%8A%A8/a-18794461" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">加拿大决定退出打击"伊斯兰国"的空袭行动</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>刚在竞选中获胜的加拿大侯任总理特鲁多在选战时就已发出类似承诺：要撤走参与多国部队针对"伊斯兰国"展开空袭的加拿大战机。现在特鲁多要将这一承诺付诸实施。 (21.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-此前，美国已向叙利亚派遣过包括50人的特种部队，他们的任务是配合华盛顿支持的反对派，进行地面战斗。</p>
-<p>
-<strong>伊拉克什叶派：来了就打！</strong></p>
-<p>
-来自华盛顿的消息传出后，伊拉克境内多个什叶派穆斯林武装团体周二立即表示，拒绝美国在该国部署兵力，并宣誓将以武力进行打击。他们当中的一个组织的发言人胡塞尼（Jafaar Hussaini）说，"这类的美国军队将是我们打击的首要目标。我们曾经同他们作战，现在也不惜再次开战。"其他受到伊朗支持的什叶派民兵组织也向媒体做出了类似表述。他们说，2003年美国主导发动了对伊拉克的入侵，推翻了萨达姆政权并对伊拉克实施占领，之后，他们失去了对美国的信任。</p>
-<p>
-伊拉克境内的这些民兵组织，协同自愿战斗人员，并在巴格达政府的支持下，形成当地抗击"伊斯兰国"的主力军，而目前对这个盛产石油的国家构成最大威胁的就是所谓的"伊斯兰国"。鉴于俄罗斯在邻国叙利亚的势力逐渐坐大，加上莫斯科插手巴格达的一个包括伊朗和叙利亚在内的安全协调机构，美国担心自己在该地的战略计划将不敌对手，付诸东流。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
