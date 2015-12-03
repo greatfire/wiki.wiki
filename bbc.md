@@ -57,7 +57,7 @@
 </h2>
 <p>瑞士警方在周四凌晨实施突击行动，再有超过十名国际足联（FIFA）官员被捕，其中包括南美足联和中北美及加勒比海足协的主席。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_south_africa_china_xi_contract" target="bbc-mirror">中国与南非签署65亿美元商业协议</a>
 </h2>
@@ -87,25 +87,25 @@
 </h2>
 <p>美国加州警方证实，一男一女共两名配备重武装的嫌疑犯，被警方射杀身亡，一名警察在枪战中受伤。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_california_shooting_suspects" target="bbc-mirror">加州枪击案14死17伤 已查明两嫌犯身份</a>
 </h2>
 <p>美国加州警方证实，一名男疑犯是28岁的法鲁克，是当地卫生部一名雇员，一名女疑犯是27岁的马利克。这对疑犯均配备突击式步枪和手枪。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_california_shooting_suspects" target="bbc-mirror">加州枪击案14死 警方公布两嫌犯身份</a>
 </h2>
 <p>加州警方证实，一名疑犯是28岁的法鲁克，是当地卫生部一名雇员，另一名疑犯则是27岁的马利克。两人均配备突击式步枪和手枪。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_california_shooting_suspects" target="bbc-mirror">加州枪击案：警方公布两名嫌犯身份</a>
 </h2>
 <p>加州警方证实，一名疑犯是28岁的塞义德·法鲁克，是圣贝纳迪诺郡卫生部一名雇员，另一名疑犯则是27岁的塔什芬·马利克。两人均配备突击式步枪和手枪。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_british_bomber_take_off" target="bbc-mirror">英国战机从塞浦路斯升空执行空袭任务</a>
 </h2>
@@ -123,19 +123,19 @@
 </h2>
 <p>美国加利福尼亚州的圣贝纳迪诺郡（San Bernardino）发生枪击，多达14人死亡，另有14人受伤。多名枪手在逃。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151203_us_fed_interest_yellen" target="bbc-mirror">耶伦谈美联储加息：我们都期盼这一天</a>
 </h2>
 <p>美国联邦储备局主席耶伦（Janet Yellen）周三（12月2日）在华盛顿释放出即将加息的强烈信号。她在华盛顿经济俱乐部演讲时表示，利率正常化的那一天是大家的期盼。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151203_us_fed_interest_yellen" target="bbc-mirror">耶伦谈美联储七年首加息：我们都期盼这一天</a>
 </h2>
 <p>美国联邦储备局主席耶伦（Janet Yellen）周三（12月2日）在华盛顿释放出即将加息的强烈信号。她在华盛顿经济俱乐部演讲时表示，利率正常化的那一天是大家的期盼。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
