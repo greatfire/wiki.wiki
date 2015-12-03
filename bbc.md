@@ -63,7 +63,7 @@
 </h2>
 <p>中国今年大举在东非投资基建，私人企业也随之而来。中国与非洲国家互相都有期望，但是否都能愿望成真呢？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_nkorea_new_tunnel" target="bbc-mirror">美国智库：朝鲜开挖新隧道但无核试迹象</a>
 </h2>
