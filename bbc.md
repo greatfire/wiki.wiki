@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_shooting_explosives" target="bbc-mirror">美国枪击事件：凶手家藏有“武器库”</a>
+</h2>
+<p>警方说，他们在这两名嫌犯家中发现了爆炸装置、武器和数千发子弹。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151203_cameron_isis_strike" target="bbc-mirror">英国首相说在叙空袭“伊斯兰国”或成持久战</a>
+</h2>
+<p>英国首相卡梅伦说，针对叙利亚所谓的伊斯兰国武装的打击任务可能需要“一些时间”，而且需要耐心。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/12/151203_taiwan_letters_master_kang_case" target="bbc-mirror">台湾来鸿：竞相撇清的无罪判决</a>
 </h2>
 <p>连日来，包括作出判决的法院及起诉的检方，对此一判决结果指责对方并撇清责任。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_fifa_reforms" target="bbc-mirror">FIFA丑闻：全盘改革计划在苏黎世初步过关</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151203_vid_china_nulear_power" target="bbc-mirror">视频：专家批评中国核电“大跃进式”发展</a>
 </h2>
 <p>正在巴黎召开的气候峰会上，来自中国的故事似乎比应对气候变化的挑战更引人注目。中国近30年的迅速发展使其成为全球最大的温室气体排放者。中国提出将核能作为解决办法。但也有专家担忧核能的运用可能会对人类生活和健康造成威胁。BBC驻京记者沙磊发回报道：</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_mh370_search_australia" target="bbc-mirror">MH370客机搜寻：澳大利亚官员称“找对了地方”</a>
-</h2>
-<p>澳大利亚官员表示，他们相信失联的马航MH370客机应该就在他们印度洋搜索范围的南端。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_california_shooting_suspects" target="bbc-mirror">加州枪击案：两名嫌犯被警方射杀身亡</a>
-</h2>
-<p>美国加州警方证实，一男一女共两名配备重武装的嫌疑犯，被警方射杀身亡，一名警察在枪战中受伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
