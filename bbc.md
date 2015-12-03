@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_california_shooting_suspects" target="bbc-mirror">加州枪击案：两名嫌犯被警方射杀身亡</a>
+</h2>
+<p>美国加州警方证实，一男一女共两名配备重武装的嫌疑犯，被警方射杀身亡，一名警察在枪战中受伤。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_british_bomber_take_off" target="bbc-mirror">英国战机从塞浦路斯升空执行空袭任务</a>
 </h2>
 <p>来自路透社的目击者消息称，在大约一个小时时间里，四架战机从位于塞浦路斯的皇家空军阿克罗蒂里基地成对升空，开始执行打击IS目标的任务。</p>
@@ -26,6 +32,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_california_shooting" target="bbc-mirror">美国加州枪击案：至少14人死亡</a>
 </h2>
 <p>美国加利福尼亚州的圣贝纳迪诺郡（San Bernardino）发生枪击，多达14人死亡，另有14人受伤。多名枪手在逃。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151203_us_fed_interest_yellen" target="bbc-mirror">耶伦谈美联储加息：我们都期盼这一天</a>
+</h2>
+<p>美国联邦储备局主席耶伦（Janet Yellen）周三（12月2日）在华盛顿释放出即将加息的强烈信号。她在华盛顿经济俱乐部演讲时表示，利率正常化的那一天是大家的期盼。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -39,7 +51,7 @@
 </h2>
 <p>巴西众议院议长库尼亚宣布接纳议员呈请，对涉嫌贪污腐败的总统卢塞夫展开弹劾程序。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_america_shooting" target="bbc-mirror">美国加州发生枪击 受害者多达20人</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151202_vid_cantonopera" target="bbc-mirror">视频：一个爱上粤剧的青年</a>
 </h2>
 <p>香港粤剧发烧友陈惠坚讲述爱上这个艺术的点点滴滴。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151202_press_review" target="bbc-mirror">英媒：中国入非洲领先 人民币入篮挑战</a>
-</h2>
-<p>英国媒体关注中国大举投资非洲领先西方一步、人民币纳入国际货币基金组织储备货币篮子对国际货币秩序带来挑战。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/12/151202_focusonchina_chinese_currency" target="bbc-mirror">透视中国：“中国货币”入篮后看改革</a>
-</h2>
-<p>讨论已久的人民币是否加入国际货币基金组织特别提款权的货币篮子，终于答案揭晓。但是分析人士说，人民币入篮的象征意义大于实际意义。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
