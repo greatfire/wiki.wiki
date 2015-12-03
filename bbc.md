@@ -51,7 +51,7 @@
 </h2>
 <p>巴西众议院议长库尼亚宣布接纳议员呈请，对涉嫌贪污腐败的总统卢塞夫展开弹劾程序。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_america_shooting" target="bbc-mirror">美国加州发生枪击 受害者多达20人</a>
 </h2>
