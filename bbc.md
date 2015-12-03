@@ -21,7 +21,7 @@
 </h2>
 <p>连日来，包括作出判决的法院及起诉的检方，对此一判决结果指责对方并撇清责任。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_fifa_reforms" target="bbc-mirror">FIFA丑闻：全盘改革计划在苏黎世初步过关</a>
 </h2>
