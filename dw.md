@@ -339,6 +339,82 @@ rechts
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1HGFG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国司法部起诉16名国际足联高官</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B8%83%E6%8B%89%E7%89%B92018%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E5%86%85%E5%AE%9A%E4%BF%84%E7%BD%97%E6%96%AF%E4%B8%BB%E5%8A%9E/a-18814730" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">布拉特：2018年世界杯内定俄罗斯主办</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>近来麻烦不断的国际足联主席布拉特发起“反攻”，指责英美因为申办世界杯不成而制造针对该组织的丑闻。他同时爆料，俄罗斯获得2018年世界杯主办权是幕后交易的结果。 (29.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E8%B6%B3%E8%81%94%E4%B8%BB%E5%B8%AD%E6%88%96%E6%99%9A%E8%8A%82%E9%9A%BE%E4%BF%9D/a-18743006" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国际足联主席或“晚节难保”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>继国际足联深陷一系列受贿丑闻之后，该组织再次遭遇“大地震”。曾经强大而不可一世的国际足联主席布拉特，在即将退位时却要面对司法机关的刑事调查。 (26.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B6%B3%E8%81%94%E5%86%8D%E9%9C%87%E8%8D%A1-%E5%B8%83%E6%8B%89%E7%89%B9%E6%99%AE%E6%8B%89%E8%92%82%E5%B0%BC%E5%9D%87%E8%A2%AB%E5%81%9C%E8%81%8C/a-18768183" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">足联再震荡： 布拉特、普拉蒂尼均被停职　</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>国际足联道德委员会决定，对国际足联主席布拉特和欧洲足联主席普拉蒂尼分别做出暂时停职90天的处理。国际足联道德委员会周四还宣布，国际足联秘书长瓦尔克也被停职。普拉蒂尼不服上诉。
+(08.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%80%E5%90%8Dfifa%E9%AB%98%E5%AE%98%E5%B7%B2%E8%A2%AB%E5%BC%95%E6%B8%A1%E8%87%B3%E7%BE%8E%E5%9B%BD/a-18590012" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">一名FIFA高官已被引渡至美国</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>国际足联丑闻的处理工作进入新的阶段。瑞士已将一位被捕的国际足联高层引渡到美国。不过瑞士司法部门并没有透露这名男子的具体身份。 (16.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E8%B6%B3%E8%81%94%E9%99%B7%E8%85%90%E8%B4%A5%E4%B8%91%E9%97%BB-%E4%B8%BB%E5%B8%AD%E5%B8%83%E6%8B%89%E7%89%B9%E5%AE%A3%E5%B8%83%E8%BE%9E%E8%81%8C/a-18492999" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国际足联陷腐败丑闻 主席布拉特宣布辞职</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周二晚间，刚刚连任不久的国际足联主席布拉特召开记者会，宣布辞去职务。 (02.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p> （德国之声中文网）周四美国联邦司法部部长、总检察长林奇（Loretty Lynch）宣布，就国际足联有关腐败的调查中将对16名官员进行起诉。新闻会上，她没有透露涉嫌腐败人员的名单，但美联社报道，16人当中包括5名现任和过去的国际足联执委会成员。<br><br>
+当天早晨，瑞士警方在苏黎世一豪华酒店展开突击搜查，拘捕了两名国际足联高级官员。据悉，这两名来自南美的高官涉嫌在市场推广中受贿。<br><br>
+瑞士检方已经在周四(12月3日)早间确认了这一消息。据德新社了解，被捕的两名官员系两名副主席，分别为来自巴拉圭的安格尔-纳波特(Juan Angel Napout)以及来自洪都拉斯的哈威特-巴内加斯(Alfredo Hawit Banegas)。目前，这两人都应美国司法机关的要求而被关押、等候引渡。他们被指控收受了数百万美元的贿赂。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18890362/18892434" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18892434_401,00.jpg" alt="FIFA Baur au Lac Hotel Polizei" title="瑞士警方在拘捕行动中"></a>
+<p>瑞士警方在拘捕行动中</p>
+</div>
+<p><br><br>
+今年5月27日，瑞士警方已经应美国方面的请求逮捕了7名涉嫌腐败的国际足联高官。其中，副主席韦伯(Jeffrey Webb)以及执委玛利亚-马林(José Maria Marin)目前已经被引渡前往美国。而在5月29日，身处腐败丑闻中的国际足联再次选举布拉特(Joseph Blatter)为主席。不过，布拉特不久后宣布将辞职。而到了10月7日，他以及欧足联主席普拉蒂尼(Michel Platini)都被国际足联停职。<br><br>
+涉嫌受贿<br><br>
+瑞士司法机关透露，11月29日，美国司法部向瑞士方面提出要求逮捕安格尔-纳波特以及哈威特-巴内加斯。《纽约时报》报道称，这两名官员在世界杯南美预选赛的市场推广工作中涉嫌受贿。<br><br>
+瑞士当局表示，之所以是由美国方面提出引渡要求，是因为嫌疑人的部分犯罪行为是在美国境内商议的，而且赃款的支付也是通过美国的银行进行的。瑞士官方并没有对两名被捕高官的身份进行证实。<br><br>
+国际足联则发表书面声明，表示已经了解到了由美国司法部发起的这次拘捕行动。<br><br><strong>剩余执委照常开会</strong><br><br>
+总部位于苏黎世的国际足联周四上午依然按照原定计划召开执委会议。不过，被捕的高官以及被停职的布拉特、普拉蒂尼没能参加会议。国际足联的此次会议主要讨论对该机构的全面改革方案。</p>
+</p>
+<p>
+	<small> ============== 10小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HGFG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞士警方又逮捕两名FIFA高官</a>
 </h2>
 <p>
@@ -505,7 +581,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HGBJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">加州枪击案：两名凶手被击毙</a>
 </h2>
@@ -851,36 +927,6 @@ rechts
 <a href="http://dw.com/zh/%E5%A4%9A%E5%9B%BD%E8%81%94%E7%9B%9F%E9%83%A8%E9%95%BF%E7%A3%8B%E5%95%86%E6%89%93%E5%87%BB%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E6%88%98%E7%95%A5/a-18107976">打击"伊斯兰国"的军事行动</a>
 给予支持。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HFiV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">澳大利亚气象局电脑疑遭中国黑客攻击</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）澳大利亚气象局拥有该国最大的超级计算机之一。据澳大利亚广播公司（ABC）报道，该机构掌握大量有价值的科研信息，并与多个政府敏感部门，包括国防部电脑系统存在网络连接。</p>
-<p>
-报道援引多个不具名的信息源称，此次黑客行动的源头应是中国。中国曾被指责入侵澳大利亚多个政府部门的电脑系统，窃取敏感信息。例如2013年澳大利亚情报机构总部新址建筑的机密图纸被盗，以及2011年澳大利亚总理、外长和国防部长的电脑被怀疑遭黑客攻击，怀疑的对象均指向中国。</p>
-<p>
-一位消息人士称，修复气象局电脑系统遭袭击造成的损失，费用或高达上亿美元。</p>
-<p>
-澳大利亚气象局在其网页上发布的一份声明中称，该机构对安全事宜概不置评，但人们正在与安全部门紧密合作，而气象局电脑系统运作正常。澳大利亚联邦警察署也拒绝对这一事件透露信息。国防部则在一份声明中表示，警方要求该部门不要对具体的网络安全事件公开发表评论。</p>
-<p>
-中国外交部对有关指责予以否认，称中国政府反对网络攻击行动，有关各方应加强对话，本着互相尊重的精神解决问题。外交部发言人华春莹在例行记者会上对相关提问表示，毫无根据的指责和猜测是起不到建设性作用的。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18888331/16877815" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16877815_404,00.jpg" alt="Hua Chunying Sprecherin chinesisches Außenministerium" title="外交部发言人华春莹"></a>
-<p>外交部发言人华春莹</p>
-</div> <p>
-中国一再被指责运用其技术资源入侵网络商务领域，以获得竞争优势，并实施网络间谍活动。今年6月，美国官员曾指责中国黑客盗取了联邦人事部门400万现任和原雇员的人事资料。中国方面否认称有关指责是毫不负责的。</p>
-<p>
-中国是澳大利亚最大的贸易伙伴，2013年双边贸易额达1100亿美元。2014年双方签署自由贸易协定，有望继续推进两国的商贸交流。 澳大利亚希望将其对中国的出口从依赖煤炭和铁矿石等原材料转型为以食品和农产品为主，开发亚洲不断扩大的中产阶层市场。</p>
-<p>
-但近一段时间，在涉及重大交易时，中国企业多次因澳方的安全顾虑而在招标中被排斥出局。例如2013年华为在澳大利亚全国宽带网络工程竞标中被拒之门外，该项目涉及金额达数百亿美元。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
