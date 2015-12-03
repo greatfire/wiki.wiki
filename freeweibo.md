@@ -24,7 +24,7 @@
 </h2>
 <p>SPAM 呵呵</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3916125747959721" target="freeweibo-mirror">SPAM 好文章。</a>
 </h2>
