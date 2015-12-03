@@ -27,7 +27,7 @@
 </h2>
 <p>国际足联（FIFA）两名副主席在苏黎世被瑞士警方逮捕之际，执委会初步通过了一系列反腐败改革方案。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_cambodia_jails_hiv_doctor" target="bbc-mirror">柬埔寨医生致两百人染艾滋病被判25年</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>据美国智囊机构说，根据最近的卫星图像显示，朝鲜正在它的核武试验基地修建一条新的隧道。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151203_pressreveiew_banned_book_tycoon_death" target="bbc-mirror">英媒：《走出帝制》被禁·中海油猝死案被查</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>短胳膊短腿身材理想？外人不知的训练秘诀？奖牌榜上称霸全球还不算，金正恩要在几年内把朝鲜打造成体育超级大国也有新举动。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151203_china_guofeixiong_appeal" target="bbc-mirror">中国维权人士郭飞雄上诉要求改判无罪</a>
 </h2>
