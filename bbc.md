@@ -21,7 +21,7 @@
 </h2>
 <p>来自路透社的目击者消息称，在大约一个小时时间里，四架战机从位于塞浦路斯的皇家空军阿克罗蒂里基地成对升空，开始执行打击IS目标的任务。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_california_shooting" target="bbc-mirror">美国加州枪击案：至少14人死亡</a>
 </h2>

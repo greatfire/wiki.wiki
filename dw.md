@@ -174,7 +174,7 @@ rechts
 北约上一次吸收新成员是在2009年。当时加入的是巴尔干国家阿尔巴尼亚和克罗地亚。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFux?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">未受恐袭影响　巴黎续居最佳留学城市</a>
 </h2>
