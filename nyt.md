@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151203/c03up-paternity/" target="nyt-mirror">像扎克伯格那样，洒脱地做个“陪产奶爸”</a>
+</h2>
+<p>研究证明双亲陪伴新生儿更有利于孩子和家庭，双亲产假政策也在逐渐普及，但男性休陪产假仍面临着社会偏见。支持者希望扎克伯格这样的杰出榜样能够改变人们的态度。                Facebook, via Agence France-Presse — Getty Images                马克·扎克伯格、普莉希拉·陈和他们的女儿马克思。他在上个月在Facebook写道，“研究显示，双职工父母花时间陪伴新生儿，其结果对孩子和家庭都会更好。”                带薪产假正获得越来越多的政治支持，很显然，如果有这样的机会，很多妈妈会去利用它。一直以来，相对不那么清...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151203/c03zambia/" target="nyt-mirror">中国“金主”光环黯淡，赞比亚经济遭遇重挫</a>
 </h2>
 <p>过去十年间，赞比亚等非洲国家增长令人瞩目，但过分依赖大宗商品出口和中国的投资，让它们在中国经济放缓时遭遇重挫。中国经济转型撼动了整个非洲大陆，甚至危及政局。                Joao Silva/The New York Times                赞比亚北部铜带省钦戈拉的中国铜矿有限公司正在开展维护工作。                                    Joao Silva/The New York Times                    恩多拉，中国企业修建的金碧山购物广场的施工现场。这座购物广场的计划五年前就已草拟，当时赞比亚的...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151203/t03mag-talk/" target="nyt-mirror">专访纽约客漫画编辑：漫画也要做事实核查</a>
 </h2>
 <p>采访中，《纽约客》杂志漫画编辑鲍勃·曼科夫确认了这样两件事：漫画需要做事实核查和逻辑一致性的检查；漫画也需要编辑。而且，他也指出猫比狗更适合作为漫画素材。                    Andrew T. Warman for The New York Times                    鲍勃·曼科夫                    问：你是《纽约客》的漫画编辑，HBO纪录片《幽默的严肃》(Very Semi-Serious)的主角。在影片中，当你不买账的时候，漫画家们就会向你尝试解释他们的作品。 你真的会被说服吗？鲍勃·曼科夫(Bob Mankoff)：我并非绝对...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151203/t03art-holiday/" target="nyt-mirror">新年假期，纽约艺术观赏指南</a>
-</h2>
-<p>从圣诞到新年，是许多博物馆一年之中最忙碌的时刻。秘诀就是选择周三，或者下午三点后，或者跨年当天的下午。本文列出了纽约大小美术馆正在举办的重要展览，以及闭馆时间。                2015 Frank Stella/Artists Rights Society (ARS), New York;  Hiroko Masuike/The New York Times                在惠特尼美术馆展出的《弗兰克·斯特拉：回顾展》。                                    Philip Greenberg for The New York Ti...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
