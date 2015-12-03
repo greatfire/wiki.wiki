@@ -113,7 +113,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HGsS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">亚洲开发银行向上微调中国经济增速</a>
 </h2>
@@ -151,7 +151,7 @@ rechts
 报告略微下调对中亚的经济增速预测值：2015年为3.2%（原为3.3%）；2016年为3.3%（原为4.2%）。报告指出，尤其是油、气等原料价格低、俄罗斯联邦经济复苏缓慢，都使该地区经济受累。</p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HGsZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港高铁一地两检成宪制保卫战？</a>
 </h2>
@@ -213,7 +213,7 @@ rechts
 事实上，世界各地也有"一地两检"的例子。例如英国伦敦、比利时布鲁塞尔与法国巴黎之间欧洲之星列车，旅客可在出发地先办理出入境手续。美国和加拿大也有一地两检的安排。不过，袁国强曾表示，上述例子涉及两个主权国，相对较容易处理，但香港在一国两制的宪制下，无论在法律和技术上处理更为复杂。</p>
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HGpA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国崛起能否继续</a>
 </h2>
