@@ -93,31 +93,31 @@
 </h2>
 <p>美国加利福尼亚州的圣贝纳迪诺郡（San Bernardino）发生枪击，报道说受害者多达20人，据说有三名枪手开枪。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_america_shooting" target="bbc-mirror">美国加州枪击多人死伤  多名枪手在逃</a>
 </h2>
 <p>美国加利福尼亚州的圣贝纳迪诺郡（San Bernardino）发生枪击，多达14人死亡，另有14人受伤。多名枪手在逃。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_america_shooting" target="bbc-mirror">美国加州发生枪击 据报多名枪手在逃</a>
 </h2>
 <p>美国加利福尼亚州的圣贝纳迪诺郡（San Bernardino）发生枪击，报道说受害者多达20人。据报多名枪手在逃。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_america_shooting" target="bbc-mirror">美国加州发生枪击受害者多达20人</a>
 </h2>
 <p>美国加利福尼亚州的圣贝纳迪诺郡（San Bernardino）发生枪击，报道说受害者多达20人，据说有三名枪手开枪。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_america_shooting" target="bbc-mirror">美国加州发生枪击，受害者多达20人。</a>
 </h2>
 <p>美国加利福尼亚州的圣贝纳迪诺郡（San Bernardino）发生枪击，报道说受害者多达20人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_guantanamo_wrongful_imprisonment" target="bbc-mirror">美国承认一关湾囚徒被误认坐13年冤狱</a>
 </h2>
