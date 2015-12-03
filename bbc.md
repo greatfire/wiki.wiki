@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151203_uk_air_strikes_is_syria" target="bbc-mirror">英国战机夜袭叙利亚东部一处油田</a>
+</h2>
+<p>皇家空军的4架战机袭击了被“伊斯兰国”控制的叙利亚东部的一处油田。空袭集中于这一油田的6个目标点。轰炸油田的目的是切断极端分子的财政来源。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_fifa_new_arrests" target="bbc-mirror">FIFA丑闻：瑞士警方再拘捕多名官员</a>
+</h2>
+<p>瑞士警方在周四凌晨实施突击行动，再有超过十名国际足联（FIFA）官员被捕，其中包括南美足联和中北美及加勒比海足协的主席。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_south_africa_china_xi_contract" target="bbc-mirror">中国与南非签署65亿美元商业协议</a>
 </h2>
 <p>中国国家主席习近平访问南非，双方签署26项总金额达65亿美元的贸易与贷款协议。习近平将在周五与南非方面共同主持中非合作论坛约翰内斯堡峰会。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_guantanamo_wrongful_imprisonment" target="bbc-mirror">美国承认一关湾囚徒被误认坐13年冤狱</a>
 </h2>
 <p>美国官员承认，一名也门人被错认为“基地”组织恐怖分子，在古巴关塔那摩湾基地被囚13年。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151202_vid_live_britain_syria_vote" target="bbc-mirror">视频直播：英下院辩论空袭叙利亚IS武装</a>
-</h2>
-<p>英国议会下议院辩论是否加入空袭叙利亚“伊斯兰国”（IS）武装行动，BBC现场直播辩论过程。（英语）</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_russia_turkey_accusation" target="bbc-mirror">俄指土耳其总统家人同伊斯兰国石油交易</a>
-</h2>
-<p>俄罗斯国防部指责土耳其总统埃尔多安的家人直接参与了同伊斯兰国组织的石油贸易。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

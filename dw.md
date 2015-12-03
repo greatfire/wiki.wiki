@@ -96,7 +96,7 @@ CNN报道，当地警方证实出现意外，并向居民发出不要出门的�
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFyl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：深灰色警报</a>
 </h2>
