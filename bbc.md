@@ -27,7 +27,7 @@
 </h2>
 <p>《金融时报》报道了清华教授秦晖新作《走出帝制》被禁以及中共当局调查中国海洋石油纪检组长张健伟猝死事件。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_oscar_murder_verdict" target="bbc-mirror">南非法院判决“刀锋战士”谋杀罪名成立</a>
 </h2>
