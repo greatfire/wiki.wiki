@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151203_coc_drug_mayor" target="bbc-mirror">大家谈中国：吸毒市长争当“网红”没得用</a>
+</h2>
+<p>领导干部做人应该低调，而做事应该高调，在这个过程中，让人看到的是不少人游走在法律的边缘，但是却忘记了“天网恢恢疏而不漏”这样的说法。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151203_fooc_north_korea_superpower" target="bbc-mirror">记者来鸿：朝鲜—举重强国怎样炼成的？</a>
 </h2>
 <p>短胳膊短腿身材理想？外人不知的训练秘诀？奖牌榜上称霸全球还不算，金正恩要在几年内把朝鲜打造成体育超级大国也有新举动。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>上周五一审被判六年有期徒刑的中国维权人士郭飞雄周四在一份上诉状中要求依法重审此案，改判无罪。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151203_vid_100_women_litingting" target="bbc-mirror">巾帼百名系列：女权主义者谈被羁押经历</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>澳大利亚官员表示，他们相信失联的马航MH370客机应该就在他们印度洋搜索范围的南端。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_california_shooting_suspects" target="bbc-mirror">加州枪击案：两名嫌犯被警方射杀身亡</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>美国联邦储备局主席耶伦（Janet Yellen）周三（12月2日）在华盛顿释放出即将加息的强烈信号。她在华盛顿经济俱乐部演讲时表示，利率正常化的那一天是大家的期盼。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_brazil_rousseff_impeachment" target="bbc-mirror">巴西众议院对总统卢塞夫启动弹劾程序</a>
-</h2>
-<p>巴西众议院议长库尼亚宣布接纳议员呈请，对涉嫌贪污腐败的总统卢塞夫展开弹劾程序。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
