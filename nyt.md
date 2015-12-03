@@ -128,7 +128,7 @@
 </h2>
 <p>从圣诞到新年，是许多博物馆一年之中最忙碌的时刻。秘诀就是选择周三，或者下午三点后，或者跨年当天的下午。本文列出了纽约大小美术馆正在举办的重要展览，以及闭馆时间。                2015 Frank Stella/Artists Rights Society (ARS), New York;  Hiroko Masuike/The New York Times                在惠特尼美术馆展出的《弗兰克·斯特拉：回顾展》。                                    Philip Greenberg for The New York Ti...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151202/c02redmercury3/" target="nyt-mirror">ISIS的“终极武器”幻想（三）：缝纫机里的黑魔法</a>
 </h2>
