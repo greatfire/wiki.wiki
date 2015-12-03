@@ -83,6 +83,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_california_shooting_suspects" target="bbc-mirror">加州枪击案14死17伤 已查明两嫌犯身份</a>
+</h2>
+<p>美国加州警方证实，一名男疑犯是28岁的法鲁克，是当地卫生部一名雇员，一名女疑犯是27岁的马利克。这对疑犯均配备突击式步枪和手枪。</p>
+<p>
+	<small> ============== 9小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_california_shooting_suspects" target="bbc-mirror">加州枪击案14死 警方公布两嫌犯身份</a>
 </h2>
 <p>加州警方证实，一名疑犯是28岁的法鲁克，是当地卫生部一名雇员，另一名疑犯则是27岁的马利克。两人均配备突击式步枪和手枪。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_brazil_rousseff_impeachment" target="bbc-mirror">巴西众议院对总统卢塞夫启动弹劾程序</a>
 </h2>
 <p>巴西众议院议长库尼亚宣布接纳议员呈请，对涉嫌贪污腐败的总统卢塞夫展开弹劾程序。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_america_shooting" target="bbc-mirror">美国加州发生枪击 受害者多达20人</a>
-</h2>
-<p>美国加利福尼亚州的圣贝纳迪诺郡（San Bernardino）发生枪击，报道说受害者多达20人，据说有三名枪手开枪。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
