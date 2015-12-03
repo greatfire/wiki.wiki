@@ -45,13 +45,13 @@
 </h2>
 <p>来自路透社的目击者消息称，在大约一个小时时间里，四架战机从位于塞浦路斯的皇家空军阿克罗蒂里基地成对升空，开始执行打击IS目标的任务。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_british_bomber_take_off" target="bbc-mirror">英国防部确认在叙利亚完成首轮空袭</a>
 </h2>
 <p>英国国防部确认，皇家空军的旋风式战机已完成对叙利亚境内的伊斯兰国（IS）目标的首轮打击。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_california_shooting" target="bbc-mirror">美国加州枪击案：至少14人死亡</a>
 </h2>
