@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/12/151203_taiwan_letters_master_kang_case" target="bbc-mirror">台湾来鸿：竞相撇清的无罪判决</a>
+</h2>
+<p>连日来，包括作出判决的法院及起诉的检方，对此一判决结果指责对方并撇清责任。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_fifa_reforms" target="bbc-mirror">FIFA丑闻：全盘改革计划在苏黎世初步过关</a>
+</h2>
+<p>国际足联（FIFA）两名副主席在苏黎世被瑞士警方逮捕之际，执委会初步通过了一系列反腐败改革方案。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_cambodia_jails_hiv_doctor" target="bbc-mirror">柬埔寨医生致两百人染艾滋病被判25年</a>
 </h2>
 <p>柬埔寨西北省份的一名无照医生由于重复使用不洁针头，使大约200名患者感染HIV艾滋病毒，有些感染者已经死亡。</p>
@@ -69,7 +81,7 @@
 </h2>
 <p>短胳膊短腿身材理想？外人不知的训练秘诀？奖牌榜上称霸全球还不算，金正恩要在几年内把朝鲜打造成体育超级大国也有新举动。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151203_china_guofeixiong_appeal" target="bbc-mirror">中国维权人士郭飞雄上诉要求改判无罪</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_california_shooting_suspects" target="bbc-mirror">加州枪击案：两名嫌犯被警方射杀身亡</a>
 </h2>
 <p>美国加州警方证实，一男一女共两名配备重武装的嫌疑犯，被警方射杀身亡，一名警察在枪战中受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_california_shooting_suspects" target="bbc-mirror">加州枪击案14死17伤 已查明两嫌犯身份</a>
-</h2>
-<p>美国加州警方证实，一名男疑犯是28岁的法鲁克，是当地卫生部一名雇员，一名女疑犯是27岁的马利克。这对疑犯均配备突击式步枪和手枪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_california_shooting_suspects" target="bbc-mirror">加州枪击案14死 警方公布两嫌犯身份</a>
-</h2>
-<p>加州警方证实，一名疑犯是28岁的法鲁克，是当地卫生部一名雇员，另一名疑犯则是27岁的马利克。两人均配备突击式步枪和手枪。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
