@@ -27,7 +27,7 @@
 </h2>
 <p>上周五一审被判六年有期徒刑的中国维权人士郭飞雄周四在一份上诉状中要求依法重审此案，改判无罪。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151203_vid_100_women_litingting" target="bbc-mirror">巾帼百名系列：女权主义者谈被羁押经历</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>澳大利亚官员表示，他们相信失联的马航MH370客机应该就在他们印度洋搜索范围的南端。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_california_shooting_suspects" target="bbc-mirror">加州枪击案：两名嫌犯被警方射杀身亡</a>
 </h2>
