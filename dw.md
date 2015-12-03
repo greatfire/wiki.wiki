@@ -17,6 +17,48 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HGBJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">加州枪击案：警方公布两名凶嫌身份</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）血案发生在加州圣伯纳迪诺（San Bernardino）市一个社会福利机构。警方将一男一女两名作案嫌疑人击毙，并逮捕了另一名嫌疑人，但仍不清楚此人是否确实参与了枪击。</p>
+<p>
+据警方公布的信息，至少两名枪手闯入这一机构时，正有上百名政府工作人员聚集在一个会议厅参加圣诞庆祝活动。持有手枪和自动步枪凶手向人群开枪后驾车逃逸。枪击至少造成14人身亡，17人受伤。警方在案发建筑进行初步搜寻后没有发现爆炸物。</p>
+<p>
+随后特警人员对嫌疑人所驾车进行追击，并在交火中将凶手击毙。有一名警察受伤。从美国电视新闻播放的空中拍摄画面看，汽车的挡风玻璃和轮胎布满弹孔。圣伯纳迪诺位于洛杉矶以东。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18890117/18890028" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18890028_401,00.jpg" alt="schießerei san bernardino kalifornien usa "></a>
+
+</div> 
+<p>
+枪击案发生在一个负责协调照料残障人士的社会福利机构。那里的670名工作人员负责为该地区30万残障居民组织扶助项目。该机构内的一个大厅当时由圣伯纳迪诺市政府租用为员工举办圣诞聚会。</p>
+<p>
+警方稍后确认了两名被击毙的嫌疑人身份，他们分别是28岁的市政府卫生机构职员法鲁克（Syed Farook）和他27岁的妻子或未婚妻马立克（Tashfeen Malik）。法鲁克本人参加了圣诞庆祝活动，但被怀疑与人发生争执后，提早离开的会场。据媒体报道，警方逮捕的另一名男性嫌疑人是圣伯纳迪诺居民，美国籍。</p>
+<p>
+枪击事件的动机和背景尚不清楚。联邦调查局官员表示，目前也不能排除恐怖袭击的可能性。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18890117/18889961" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18889961_401,00.jpg" alt="USA Schießerei bei Los Angeles"></a>
+
+</div> 
+<p>
+但当地警方则认为这是一起恐怖袭击。"从我们掌握的情况来看，他们是有备而来的"，警方负责人称，至少应该说这是一个"来自本地的恐怖行动"。</p>
+<p>
+美国总统奥巴马在一个电视采访中表示，需要制定更严格的枪械法案，对持枪者进行更严格的背景审查。在美国，几乎任何人都可以购买和持有枪支，而美国的持枪暴力犯罪比任何一个其它国家都更频繁。</p>
+<p>
+据非政府组织统计，这是今年内美国发生的第351起死伤人数超过4人的枪击事件。上周六，科罗拉多州一家实施堕胎手术的妇科诊所发生枪击案，造成3人死亡。</p>
+
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HGBJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">加州枪击案：两名凶手被击毙</a>
 </h2>
 <p>
@@ -718,50 +760,6 @@ rechts
 <p>
 <p>
 （德国之声中文网）津巴布韦总统穆加贝在机场亲自欢迎来访的中国主席习近平。随后，两人驱车前往穆加贝位于哈拉雷以北约40公里的农场。两位领导人预期会签署包括能源、运输、电信和基础设施领域在内的一系列经合协议。</p>
-<p>
-前津巴布韦驻华大使穆茨万格瓦（Christopher Mutsvangwa）对德新社表示，自西方启动对津巴布韦的制裁以来，中国一直是津巴布韦的全天候朋友，津巴布韦方面期待着在习近平主席的此次为期两天访问中将达成若干协议。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18887766/18887730" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18887730_404,00.jpg" alt="Simbabwe Harare Besuch Xi Jinping" title="习近平在哈拉雷机场受到民众欢迎场面（2015.12.1）"></a>
-<p>习近平在哈拉雷机场受到民众欢迎场面（2015.12.1）</p>
-</div> 
-<p>
-本周三，习近平主席将前往南非访问，并主持在那里举行的中-非合作论坛峰会。</p>
-<p>
-没收约6000个白人农场和侵犯人权行为，使津巴布韦同欧盟和美国的关系受到严重影响。欧美对该国实施禁运、冻结数十名权力人物在境外的资产。</p>
-<p>
-穆加贝寻求同中国建立新联盟，不过，由于津巴布韦前款偿还不力，债务不断增加，北京无意提供更多贷款，以扶持津巴布韦经济。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18887766/17877758" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17877758_404,00.jpg" alt="Mugabe bei Xi 25.08.2014 Peking" title="津巴布韦总统穆加贝2014年曾访华"></a>
-<p>津巴布韦总统穆加贝2014年曾访华</p>
-</div>
-<p>据津巴布韦投资当局称，中国是津巴布韦的最大投资国，2010年至2013年，中国共向该国注资27亿美元。这远高于邻国南非。作为地区超强，南非企业在2003年至2013年10年间向津巴布韦的投资总数为10亿美元。</p>
-<p>
-北京也是哈拉雷德最大贸易伙伴之一，双边年贸易量超过10亿美元。</p>
-<p>
-根据新华社的一篇报道，习近平在抵达哈拉雷发表的讲话中也称，中津两国是"全天候朋友"。</p>
-<p>
-习近平此前出席了联合国气候变化巴黎大会。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HFZO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平访问津巴布韦 两国签署多项合作协议</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国主席习近平在抵达该国首都哈拉雷机场时受到21响礼炮欢迎。津巴布韦总统穆加贝在机场亲自欢迎。随后，两人驱车前往穆加贝位于哈拉雷以北约40公里的农场。两位领导人签署了包括能源、运输、电信和基础设施领域在内的共10项经合协议，其中包括扩建这个非洲南部国家最大的热电站，中国进出口银行同意为该项目提供超过10亿美元贷款。</p>
-<p>
-习近平是1996年以来访问津巴布韦的首位中国国家元首。</p>
 <p>
 前津巴布韦驻华大使穆茨万格瓦（Christopher Mutsvangwa）对德新社表示，自西方启动对津巴布韦的制裁以来，中国一直是津巴布韦的全天候朋友，津巴布韦方面期待着在习近平主席的此次为期两天访问中将达成若干协议。</p>
 <div class="picBox	medium

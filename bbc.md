@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151203_fooc_north_korea_superpower" target="bbc-mirror">记者来鸿：朝鲜—举重强国怎样炼成的？</a>
+</h2>
+<p>短胳膊短腿身材理想？外人不知的训练秘诀？奖牌榜上称霸全球还不算，金正恩要在几年内把朝鲜打造成体育超级大国也有新举动。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151203_china_guofeixiong_appeal" target="bbc-mirror">中国维权人士郭飞雄上诉要求改判无罪</a>
 </h2>
 <p>上周五一审被判六年有期徒刑的中国维权人士郭飞雄周四在一份上诉状中要求依法重审此案，改判无罪。</p>
@@ -111,7 +117,7 @@
 </h2>
 <p>巴西众议院议长库尼亚宣布接纳议员呈请，对涉嫌贪污腐败的总统卢塞夫展开弹劾程序。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_america_shooting" target="bbc-mirror">美国加州发生枪击 受害者多达20人</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_america_shooting" target="bbc-mirror">美国加州发生枪击 据报多名枪手在逃</a>
 </h2>
 <p>美国加利福尼亚州的圣贝纳迪诺郡（San Bernardino）发生枪击，报道说受害者多达20人。据报多名枪手在逃。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_america_shooting" target="bbc-mirror">美国加州发生枪击受害者多达20人</a>
-</h2>
-<p>美国加利福尼亚州的圣贝纳迪诺郡（San Bernardino）发生枪击，报道说受害者多达20人，据说有三名枪手开枪。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
