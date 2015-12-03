@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151203/c03redmercury4/" target="nyt-mirror">ISIS的“终极武器”幻想（完）：末日骗局</a>
+</h2>
+<p>红水银的种种秘辛十分符合ISIS发动残忍、神秘的战争的本质，是一个可以为恐怖组织所用的末日武器。但它终究是一个骗局，甚至在真实世界里夺走了一些人的生命。                Illustration by Boris Pelcer                                 ISIS的“终极武器”幻想（一）：神秘的红水银 ISIS的“终极武器”幻想（二）：坚定的信徒 ISIS的“终极武器”幻想（三）：缝纫机里的黑魔法如果说这整件事看起来像是一个越开越大的糟糕玩笑，就当它是玩笑吧。当我向核物理学家彼得·齐默尔曼(Peter Zimmerman)提起大蒜–黄金的检验方...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151203/c03up-paternity/" target="nyt-mirror">像扎克伯格那样，洒脱地做个“陪产奶爸”</a>
 </h2>
 <p>研究证明双亲陪伴新生儿更有利于孩子和家庭，双亲产假政策也在逐渐普及，但男性休陪产假仍面临着社会偏见。支持者希望扎克伯格这样的杰出榜样能够改变人们的态度。                Facebook, via Agence France-Presse — Getty Images                马克·扎克伯格、普莉希拉·陈和他们的女儿马克思。他在上个月在Facebook写道，“研究显示，双职工父母花时间陪伴新生儿，其结果对孩子和家庭都会更好。”                带薪产假正获得越来越多的政治支持，很显然，如果有这样的机会，很多妈妈会去利用它。一直以来，相对不那么清...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151202/c02chinabrick/" target="nyt-mirror">行为艺术家吸尘百日制“北京雾霾砖”</a>
 </h2>
 <p>北京连续两天陷入重霾，时隔近两年重启空气污染橙色预警。艺术家“坚果兄弟”的“尘埃计划”此时引发关注，他游走北京吸尘制作“雾霾砖”，呼吁人们关注污染问题。                 Dong Dalu/CFP                11月15日，艺术家“坚果兄弟”在北京国家体育场附近吸尘。当时，他将北京的污染制作成砖块的计划进行到了第87天。                                    Dong Dalu/CFP                    河北唐山的一间砖厂，“坚果兄弟”和他未完成的砖块。“在这样的雾霾中，”他说，“无处可逃。”        ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151203/t03mag-talk/" target="nyt-mirror">专访纽约客漫画编辑：漫画也要做事实核查</a>
-</h2>
-<p>采访中，《纽约客》杂志漫画编辑鲍勃·曼科夫确认了这样两件事：漫画需要做事实核查和逻辑一致性的检查；漫画也需要编辑。而且，他也指出猫比狗更适合作为漫画素材。                    Andrew T. Warman for The New York Times                    鲍勃·曼科夫                    问：你是《纽约客》的漫画编辑，HBO纪录片《幽默的严肃》(Very Semi-Serious)的主角。在影片中，当你不买账的时候，漫画家们就会向你尝试解释他们的作品。 你真的会被说服吗？鲍勃·曼科夫(Bob Mankoff)：我并非绝对...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
