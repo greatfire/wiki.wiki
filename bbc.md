@@ -69,7 +69,7 @@
 </h2>
 <p>短胳膊短腿身材理想？外人不知的训练秘诀？奖牌榜上称霸全球还不算，金正恩要在几年内把朝鲜打造成体育超级大国也有新举动。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151203_china_guofeixiong_appeal" target="bbc-mirror">中国维权人士郭飞雄上诉要求改判无罪</a>
 </h2>
