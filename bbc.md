@@ -27,7 +27,7 @@
 </h2>
 <p>俄罗斯总统普京在发表国情咨文时表示，“如果任何人认为俄国的反应仅限于对土耳其的制裁上，那就错了”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151203_vid_kenya_mall" target="bbc-mirror">视频：中国在东非投资的博弈</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>澳大利亚官员表示，他们相信失联的马航MH370客机应该就在他们印度洋搜索范围的南端。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_california_shooting_suspects" target="bbc-mirror">加州枪击案：两名嫌犯被警方射杀身亡</a>
 </h2>
