@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_california_shooting" target="bbc-mirror">美国加州枪击案：至少14人死亡</a>
+</h2>
+<p>美国加利福尼亚州的圣贝纳迪诺郡（San Bernardino）发生枪击，多达14人死亡，另有14人受伤。多名枪手在逃。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_brazil_rousseff_impeachment" target="bbc-mirror">巴西众议院对总统卢塞夫启动弹劾程序</a>
 </h2>
 <p>巴西众议院议长库尼亚宣布接纳议员呈请，对涉嫌贪污腐败的总统卢塞夫展开弹劾程序。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_syria_vote_bomb" target="bbc-mirror">英议会将投票表决是否空袭叙境内IS武装</a>
 </h2>
 <p>英国议会即将就是否支持英军对叙利亚境内“伊斯兰国”极端武装展开空袭的动议进行投票表决，投票前议员们将进行10个小时的辩论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151202_fooc_china_conomic_transformation" target="bbc-mirror">记者来鸿：学习北京好榜样？</a>
-</h2>
-<p>见了外国记者，北京人大多噤声，拉各斯人滔滔不绝？从中国调去尼日利亚，感悟异同，探讨非洲大国能否仿效亚洲巨人实现转变。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
