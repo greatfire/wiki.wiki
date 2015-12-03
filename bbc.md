@@ -33,13 +33,13 @@
 </h2>
 <p>柬埔寨西北省份的一名无照医生由于重复使用不洁针头，使大约200名患者感染HIV艾滋病毒，有些感染者已经死亡。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151203_vid_chinese_in_kenya" target="bbc-mirror">视频：背井离乡的代价</a>
 </h2>
 <p>中国父母离开家乡的儿女，老远跑到非洲干活赚钱，为什么？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_putin_turkey_regret" target="bbc-mirror">普京：土耳其将为击落俄战机而后悔</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>南非最高上诉法院裁定，南非“刀锋战士”皮斯托瑞斯在其女友被杀案中犯有谋杀罪，推翻原先“过失杀人罪”的判决。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151203_coc_drug_mayor" target="bbc-mirror">大家谈中国：吸毒市长争当“网红”没得用</a>
 </h2>
