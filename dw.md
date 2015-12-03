@@ -17,6 +17,129 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HGF7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美中打击网络犯罪领域合作有进展</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国司法部周三（12月2日）通报说，美中代表本周在华盛顿举行的首次高级别联合对话中达成了《美中打击网络犯罪及相关事项指导原则》。美方代表中包括司法部长林奇（Loretta Lynch）、国土安全部长约翰逊（Jeh Johnson），中方代表中包括国务委员、公安部长郭声琨。</p>
+<p>
+美国司法部称，根据所达成的《指导原则》，两国将于明年春季，以共同认可的网络犯罪案件、恶意网络行为和网络保护为场景举行"桌面推演"，增进对于对方预期反应的理解，以及加强合作。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18890353/18515026" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18515026_404,00.jpg" alt="USA US-Bundesverwaltung OPM in Washington" title="美国联邦人事管理局大楼"></a>
+<p>美国联邦人事管理局大楼</p>
+</div>
+<p>此次高级别联合对话是依据两国领导人今年9月就网络安全达成的初步共识长期准备的结果。</p>
+<p>
+美司法部宣布，明年6月举行举行下一轮联合对话。</p>
+<p>
+中国公安部长郭声琨表示，《指导原则》将对网络安全措施的实施发挥"重要影响"。他补充说，双方决定，在相关事务上继续进行坦率讨论。</p>
+<p>
+郭声琨未提及新华社本周就有关去年美国联邦人事管理局大量敏感个人数据遭黑客窃取事件的一项报道。该报道称，相关黑客事件是刑事犯罪行为，并无官方背景，但报道被视为间接承认攻击者确实来自中国。据信，黑客共窃取了2200多万名美国联邦雇员的个人数据。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18890353/17505974" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17505974_404,00.jpg" alt="USA Pressekonferenz Jeh Johnson Operation gegen Kinderpornoring" title="美国土安全部长约翰逊"></a>
+<p>美国土安全部长约翰逊</p>
+</div> <p>
+《华盛顿邮报》周三报道说，中方逮捕了数名涉嫌与此案有关人士。接近美国官方的人士对路透社表示，他们相信，此次黑客攻击行为是政府支持的网络袭击行为，其对象是"合法的情报目标"。</p>
+<p>
+美国政府官员称，迄今尚未发生显示相关被盗数据用于任何恶意目的的事件。</p>
+<p>
+新华社今天公布的关于中美打击网路犯罪联合对话《成果声明》中称，中美两国决定本着"依法、对等、坦诚、务实"的原则，继续推进各项工作，开展经验交流，建设性管控分歧，为此，将建立双边相关热线，随时直接沟通。</p>
+<p>
+美中网络事件和网络保护专家定于周四会面，做细节性磋商。</p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HGFG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞士警方又逮捕两名FIFA高官</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B8%83%E6%8B%89%E7%89%B92018%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E5%86%85%E5%AE%9A%E4%BF%84%E7%BD%97%E6%96%AF%E4%B8%BB%E5%8A%9E/a-18814730" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">布拉特：2018年世界杯内定俄罗斯主办</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>近来麻烦不断的国际足联主席布拉特发起“反攻”，指责英美因为申办世界杯不成而制造针对该组织的丑闻。他同时爆料，俄罗斯获得2018年世界杯主办权是幕后交易的结果。 (29.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E8%B6%B3%E8%81%94%E4%B8%BB%E5%B8%AD%E6%88%96%E6%99%9A%E8%8A%82%E9%9A%BE%E4%BF%9D/a-18743006" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国际足联主席或“晚节难保”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>继国际足联深陷一系列受贿丑闻之后，该组织再次遭遇“大地震”。曾经强大而不可一世的国际足联主席布拉特，在即将退位时却要面对司法机关的刑事调查。 (26.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B6%B3%E8%81%94%E5%86%8D%E9%9C%87%E8%8D%A1-%E5%B8%83%E6%8B%89%E7%89%B9%E6%99%AE%E6%8B%89%E8%92%82%E5%B0%BC%E5%9D%87%E8%A2%AB%E5%81%9C%E8%81%8C/a-18768183" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">足联再震荡： 布拉特、普拉蒂尼均被停职　</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>国际足联道德委员会决定，对国际足联主席布拉特和欧洲足联主席普拉蒂尼分别做出暂时停职90天的处理。国际足联道德委员会周四还宣布，国际足联秘书长瓦尔克也被停职。普拉蒂尼不服上诉。
+(08.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%80%E5%90%8Dfifa%E9%AB%98%E5%AE%98%E5%B7%B2%E8%A2%AB%E5%BC%95%E6%B8%A1%E8%87%B3%E7%BE%8E%E5%9B%BD/a-18590012" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">一名FIFA高官已被引渡至美国</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>国际足联丑闻的处理工作进入新的阶段。瑞士已将一位被捕的国际足联高层引渡到美国。不过瑞士司法部门并没有透露这名男子的具体身份。 (16.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E8%B6%B3%E8%81%94%E9%99%B7%E8%85%90%E8%B4%A5%E4%B8%91%E9%97%BB-%E4%B8%BB%E5%B8%AD%E5%B8%83%E6%8B%89%E7%89%B9%E5%AE%A3%E5%B8%83%E8%BE%9E%E8%81%8C/a-18492999" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国际足联陷腐败丑闻 主席布拉特宣布辞职</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周二晚间，刚刚连任不久的国际足联主席布拉特召开记者会，宣布辞去职务。 (02.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p> (德国之声中文网)瑞士检方已经在周四(12月3日)早间确认了这一消息。据德新社了解，被捕的两名官员系两名副主席，分别为来自巴拉圭的安格尔-纳波特(Juan Angel Napout)以及来自洪都拉斯的哈威特-巴内加斯(Alfredo Hawit Banegas)。目前，这两人都应美国司法机关的要求而被关押、等候引渡。他们被指控收受了数百万美元的贿赂。</p>
+<p>
+今年5月27日，瑞士警方已经应美国方面的请求逮捕了7名涉嫌腐败的国际足联高官。其中，副主席韦伯(Jeffrey Webb)以及执委玛利亚-马林(José Maria Marin)目前已经被引渡前往美国。而在5月29日，身处腐败丑闻中的国际足联再次选举布拉特(Joseph Blatter)为主席。不过，布拉特不久后宣布将辞职。而到了10月7日，他以及欧足联主席普拉蒂尼(Michel Platini)都被国际足联停职。</p>
+<p>
+<b>涉嫌受贿</b></p>
+<p>
+瑞士司法机关透露，11月29日，美国司法部向瑞士方面提出要求逮捕安格尔-纳波特以及哈威特-巴内加斯。《纽约时报》报道称，这两名官员在世界杯南美预选赛的市场推广工作中涉嫌受贿。</p>
+<p>
+瑞士当局表示，之所以是由美国方面提出引渡要求，是因为嫌疑人的部分犯罪行为是在美国境内商议的，而且赃款的支付也是通过美国的银行进行的。瑞士官方并没有对两名被捕高官的身份进行证实。</p>
+<p>
+国际足联则发表书面声明，表示已经了解到了由美国司法部发起的这次拘捕行动。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18890362/18890097" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18890097_404,00.jpg" alt="Schweiz FIFA Hauptquartier in Zürich" title="国际足联周四上午照常开会"></a>
+<p>国际足联周四上午照常开会</p>
+</div> <p>
+<b>剩余执委照常开会</b></p>
+<p>
+总部位于苏黎世的国际足联周四上午依然按照原定计划召开执委会议。不过，被捕的高官以及被停职的布拉特、普拉蒂尼没能参加会议。国际足联的此次会议主要讨论对该机构的全面改革方案。</p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HGEc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">搜寻队伍离MH370残骸更近了</a>
 </h2>
 <p>
@@ -698,104 +821,6 @@ rechts
 来自华盛顿的消息传出后，伊拉克境内多个什叶派穆斯林武装团体周二立即表示，拒绝美国在该国部署兵力，并宣誓将以武力进行打击。他们当中的一个组织的发言人胡塞尼（Jafaar Hussaini）说，"这类的美国军队将是我们打击的首要目标。我们曾经同他们作战，现在也不惜再次开战。"其他受到伊朗支持的什叶派民兵组织也向媒体做出了类似表述。他们说，2003年美国主导发动了对伊拉克的入侵，推翻了萨达姆政权并对伊拉克实施占领，之后，他们失去了对美国的信任。</p>
 <p>
 伊拉克境内的这些民兵组织，协同自愿战斗人员，并在巴格达政府的支持下，形成当地抗击"伊斯兰国"的主力军，而目前对这个盛产石油的国家构成最大威胁的就是所谓的"伊斯兰国"。鉴于俄罗斯在邻国叙利亚的势力逐渐坐大，加上莫斯科插手巴格达的一个包括伊朗和叙利亚在内的安全协调机构，美国担心自己在该地的战略计划将不敌对手，付诸东流。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HFZT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北约计划提高土耳其的空防能力</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）北约秘书长施托尔滕贝格（Jens Stoltenberg）周二在布鲁塞尔表示，该组织正在考虑加强土耳其的防务能力。作为有28个成员国的政治军事联盟的领导人，施托尔滕贝格强调，此举同土耳其不久前击落一架俄罗斯战机没有关系，不过他在讲话中没有透露正在考虑的新措施中包括哪些内容，但他表示，北约多年来一直在帮助土耳其提高空中防务能力。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%B0%86%E6%B4%BE%E7%8B%82%E9%A3%8E%E4%BE%A6%E5%AF%9F%E6%88%98%E6%9C%BA%E5%8F%82%E4%B8%8E%E6%89%93%E5%87%BB%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD/a-18878685" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国将派狂风侦察战机参与打击"伊斯兰国"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国国防部长冯·德·莱恩周日在联盟党、社民党议会党团召开特别会议后表示，联邦政府做出“艰难但正确且必要的决定”：联邦国防军派遣狂风侦察战机参与打击恐怖组织"伊斯兰国"的军事行动。 (26.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E7%BA%A6%E7%A7%B0%E4%BF%84%E6%88%98%E6%9C%BA%E7%A1%AE%E6%9B%BE%E4%BE%B5%E5%85%A5%E5%9C%9F%E8%80%B3%E5%85%B6%E9%A2%86%E7%A9%BA/a-18874237" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北约称俄战机确曾侵入土耳其领空</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>北约在布鲁塞尔召开特别会议，对成员国土耳其表达了团结之心。 (24.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BF%84%E6%88%98%E6%9C%BA%E8%A2%AB%E5%9C%9F%E8%80%B3%E5%85%B6%E5%87%BB%E8%90%BD-%E6%99%AE%E4%BA%AC%E7%A7%B0%E8%BF%99%E6%98%AF%E8%83%8C%E5%90%8E%E6%8D%85%E4%B8%80%E5%88%80/a-18870637" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄战机被土耳其击落 普京称“这是背后捅一刀”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其空军周二击落了一架俄罗斯战机，引发莫斯科严厉谴责。北约就此在当日下午召开紧急会议。叙利亚反叛力量称，两名跳伞逃生飞行员中的一名已死。 (24.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-北约目前正在寻求同俄罗斯在打击"伊斯兰国"事宜上进行合作。北约秘书长说，"早在击落军机事件上周发生前，我们就谈论过援助土耳其的必要性。目前的焦点是，我们怎样使土俄紧张局势得以缓解。"</p>
-<p>
-目前，北约28个国家的外长正在布鲁塞尔举行为期两天的会议，主要议题是叙利亚内战、乌克兰、俄罗斯以及阿富汗的未来计划。北约急需做出决定，填补德国和美国撤出爱国者导弹防御系统后出现的空缺。德国国防军空军在土耳其南部靠近叙利亚的边界地带部署了这个被称作"主动防御"的导弹系统，这个北约领导的项目开始于2012年，德国联邦议院做出的授权截止到今年年底。今年8月中旬，联邦国防军决定不再向议会提出延长这一海外作战项目的申请。德、美撤离后，西班牙将是北约唯一在该地保留导弹系统的国家。数年前部署这类导弹的考量是，在土叙边境防御叙利亚战火燃及土耳其境内。</p>
-<p>
-面对目前的局势，施托尔滕贝格表示，"我们谈及怎样扩大土耳其的空中防务以及急需执行以往的既定计划。"</p>
-<p>
-俄罗斯战机遭到土耳其击落后，莫斯科拒绝同安卡拉举行谈判。上周俄罗斯称已将先进的S-400空中防御系统部署在了位于叙利亚境内拉塔基亚军事基地。该系统可以拦截并击毁400公里之内的导弹以及飞机。</p>
-<p>
-直至目前，美国在土耳其部署了F-15战机，英国答应将向该地派遣飞机。</p>
-<p>
-在12月1日的会议上，加拿大外长迪翁（Stephane Dion）表示"支持土耳其"。德国和丹麦均向驻扎在地中海东部的北约舰队派遣了军舰。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HFZO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平抵津巴布韦访问 两国签署多项合作协议</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国主席习近平在抵达该国首都哈拉雷机场时受到21响礼炮欢迎。津巴布韦总统穆加贝在机场亲自欢迎。随后，两人驱车前往穆加贝位于哈拉雷以北约40公里的农场。两位领导人签署了包括能源、运输、电信和基础设施领域在内的共10项经合协议，其中包括扩建这个非洲南部国家最大的热电站，中国进出口银行同意为该项目提供超过10亿美元贷款。</p>
-<p>
-习近平是1996年以来访问津巴布韦的首位中国国家元首。</p>
-<p>
-前津巴布韦驻华大使穆茨万格瓦（Christopher Mutsvangwa）对德新社表示，自西方启动对津巴布韦的制裁以来，中国一直是津巴布韦的全天候朋友，津巴布韦方面期待着在习近平主席的此次为期两天访问中将达成若干协议。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18887766/18887730" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18887730_404,00.jpg" alt="Simbabwe Harare Besuch Xi Jinping" title="习近平在哈拉雷机场受到民众欢迎场面（2015.12.1）"></a>
-<p>习近平在哈拉雷机场受到民众欢迎场面（2015.12.1）</p>
-</div> 
-<p>
-本周三，习近平主席将前往南非访问，并主持在那里举行的中-非合作论坛峰会。</p>
-<p>
-没收约6000个白人农场和侵犯人权行为，使津巴布韦同欧盟和美国的关系受到严重影响。欧美对该国实施禁运、冻结数十名权力人物在境外的资产。</p>
-<p>
-穆加贝寻求同中国建立新联盟，不过，由于津巴布韦前款偿还不力，债务不断增加，北京无意提供更多贷款，以扶持津巴布韦经济。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18887766/17877758" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17877758_404,00.jpg" alt="Mugabe bei Xi 25.08.2014 Peking" title="津巴布韦总统穆加贝2014年曾访华"></a>
-<p>津巴布韦总统穆加贝2014年曾访华</p>
-</div>
-<p>据津巴布韦投资当局称，中国是津巴布韦的最大投资国，2010年至2013年，中国共向该国注资27亿美元。这远高于邻国南非。作为地区超强，南非企业在2003年至2013年10年间向津巴布韦的投资总数为10亿美元。</p>
-<p>
-北京也是哈拉雷德最大贸易伙伴之一，双边年贸易量超过10亿美元。</p>
-<p>
-根据新华社的一篇报道，习近平在抵达哈拉雷发表的讲话中也称，中津两国是"全天候朋友"。</p>
-<p>
-习近平此前出席了联合国气候变化巴黎大会。</p>
 
 </p>
 <p>
