@@ -77,6 +77,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_california_shooting_suspects" target="bbc-mirror">加州枪击案14死 警方公布两嫌犯身份</a>
+</h2>
+<p>加州警方证实，一名疑犯是28岁的法鲁克，是当地卫生部一名雇员，另一名疑犯则是27岁的马利克。两人均配备突击式步枪和手枪。</p>
+<p>
+	<small> ============== 7小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_california_shooting_suspects" target="bbc-mirror">加州枪击案：警方公布两名嫌犯身份</a>
 </h2>
 <p>加州警方证实，一名疑犯是28岁的塞义德·法鲁克，是圣贝纳迪诺郡卫生部一名雇员，另一名疑犯则是27岁的塔什芬·马利克。两人均配备突击式步枪和手枪。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_america_shooting" target="bbc-mirror">美国加州枪击多人死伤  多名枪手在逃</a>
 </h2>
 <p>美国加利福尼亚州的圣贝纳迪诺郡（San Bernardino）发生枪击，多达14人死亡，另有14人受伤。多名枪手在逃。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_america_shooting" target="bbc-mirror">美国加州发生枪击 据报多名枪手在逃</a>
-</h2>
-<p>美国加利福尼亚州的圣贝纳迪诺郡（San Bernardino）发生枪击，报道说受害者多达20人。据报多名枪手在逃。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
