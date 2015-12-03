@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151203/c03zambia/" target="nyt-mirror">中国“金主”光环黯淡，赞比亚经济遭遇重挫</a>
+</h2>
+<p>过去十年间，赞比亚等非洲国家增长令人瞩目，但过分依赖大宗商品出口和中国的投资，让它们在中国经济放缓时遭遇重挫。中国经济转型撼动了整个非洲大陆，甚至危及政局。                Joao Silva/The New York Times                赞比亚北部铜带省钦戈拉的中国铜矿有限公司正在开展维护工作。                                    Joao Silva/The New York Times                    恩多拉，中国企业修建的金碧山购物广场的施工现场。这座购物广场的计划五年前就已草拟，当时赞比亚的...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151203/t03treasure/" target="nyt-mirror">沉船宝藏该归谁？民间寻宝活动引发争议</a>
 </h2>
 <p>由于技术进步，发现和重获海底宝藏变得更容易。但将谁有权拥有海底的历史文物？商业寻宝者不惜花大量金钱打捞，但受到政府、联合国和海洋考古学家的指责，甚至法律起诉。                Travis Dove for The New York Times                领导圣何塞号大帆船探索活动的船长丹·波特在南卡罗来纳州附近的巴拿马湾海域勘察。                                    Carol Tedesco                    IMDI公司保护实验室里从圣何塞号上打捞出水的银币。                     ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151203/t03art-holiday/" target="nyt-mirror">新年假期，纽约艺术观赏指南</a>
 </h2>
 <p>从圣诞到新年，是许多博物馆一年之中最忙碌的时刻。秘诀就是选择周三，或者下午三点后，或者跨年当天的下午。本文列出了纽约大小美术馆正在举办的重要展览，以及闭馆时间。                2015 Frank Stella/Artists Rights Society (ARS), New York;  Hiroko Masuike/The New York Times                在惠特尼美术馆展出的《弗兰克·斯特拉：回顾展》。                                    Philip Greenberg for The New York Ti...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151202/c02redmercury3/" target="nyt-mirror">ISIS的“终极武器”幻想（三）：缝纫机里的黑魔法</a>
-</h2>
-<p>走私者称奸商经常在红水银上作假；若要识破骗局，需要用黄金和大蒜验货。红水银有冷、热之分；只有热红水银才能用于核武器中。谣传红水银经常被藏匿在旧缝纫机中。                Illustration by Boris Pelcer                                ISIS的“终极武器”幻想（一）：神秘的红水银ISIS的“终极武器”幻想（二）：坚定的信徒萨非·萨非(Safi al-Safi)是一名独立作业的反叛者，也是三流走私客，专门偷运武器、古董和假证件。他坐在叙利亚和土耳其边界的露天咖啡座，边抽着调味水烟，边讨论这桩跨国水银交易。“红水银颜色是红色，也...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
