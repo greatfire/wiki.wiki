@@ -33,7 +33,7 @@
 </h2>
 <p>澳大利亚官员表示，他们相信失联的马航MH370客机应该就在他们印度洋搜索范围的南端。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_california_shooting_suspects" target="bbc-mirror">加州枪击案：两名嫌犯被警方射杀身亡</a>
 </h2>
