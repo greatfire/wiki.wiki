@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151203/t03treasure/" target="nyt-mirror">沉船宝藏该归谁？民间寻宝活动引发争议</a>
+</h2>
+<p>由于技术进步，发现和重获海底宝藏变得更容易。但将谁有权拥有海底的历史文物？商业寻宝者不惜花大量金钱打捞，但受到政府、联合国和海洋考古学家的指责，甚至法律起诉。                Travis Dove for The New York Times                领导圣何塞号大帆船探索活动的船长丹·波特在南卡罗来纳州附近的巴拿马湾海域勘察。                                    Carol Tedesco                    IMDI公司保护实验室里从圣何塞号上打捞出水的银币。                     ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/design/20151204/t04iht-gold23/" target="nyt-mirror">中国消费者为什么爱24K金</a>
 </h2>
 <p>对中国新娘来说，一对24K金的龙凤手镯可能是比钻石更满意的结婚礼物。但就算爱不持久，你也可以把黄金变现，总不吃亏。而今，珠宝商希望把亚洲人的传统黄金推向世界。                Lam Yik Fei for The New York Times                周大福的员工在店里摆放橱窗里的24K金首饰。这里是香港旺角的一家店。                                    Lam Yik Fei for The New York Times                    周大福的一件龙和孔雀样式的项链。               ...</p>
@@ -110,7 +116,7 @@
 </h2>
 <p>人民币地位的提升证明中国的经济改革卓有成效。但政府时而支持自由市场，时而严格管控的矛盾做法，很可能对中国和世界经济带来负面影响。                Dom Mckenzie                                早在2004年，当我还在国际货币基金组织(IMF)负责处理中国事务时，我的团队曾在与中国官员会面之前，向北京方面递交了一些问题。中国央行此前声称，人民币汇率是由市场机制决定。但在其他国家眼中，人民币汇率显然受到严格管控，从人民币对美元汇率保持不变就可见一斑。我们就此询问北京方面，如果汇率真的是由市场决定，这如何行得通。毕竟，重要货币的市场汇率都会上下...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151202/tc02smog/" target="nyt-mirror">读者记录“十面霾伏”的中国</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151202/c02redmercury3/" target="nyt-mirror">ISIS的“终极武器”幻想（三）：缝纫机里的黑魔法</a>
 </h2>
 <p>走私者称奸商经常在红水银上作假；若要识破骗局，需要用黄金和大蒜验货。红水银有冷、热之分；只有热红水银才能用于核武器中。谣传红水银经常被藏匿在旧缝纫机中。                Illustration by Boris Pelcer                                ISIS的“终极武器”幻想（一）：神秘的红水银ISIS的“终极武器”幻想（二）：坚定的信徒萨非·萨非(Safi al-Safi)是一名独立作业的反叛者，也是三流走私客，专门偷运武器、古董和假证件。他坐在叙利亚和土耳其边界的露天咖啡座，边抽着调味水烟，边讨论这桩跨国水银交易。“红水银颜色是红色，也...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151203/t03eggs/" target="nyt-mirror">美国人民更爱“自由鸡”和它们的蛋</a>
-</h2>
-<p>一对美国夫妻10年前为了培养儿子们的责任心买的150只鸡，如今却意外发展成兄弟俩庞大的土鸡蛋生意。禽流感的爆发，让美国人开始更青睐放养的“自由鸡”下的土鸡蛋。                Ruth Fremson/The New York Times                                                    Ruth Fremson/The New York Times                    亚历山大一家在加州克莱桑特市的农场上。                    十年前，一对在北加利福尼亚经营乳品业的夫妻去门诺特(Mennon...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
