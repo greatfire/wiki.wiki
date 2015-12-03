@@ -17,6 +17,56 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HHF8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲央行新决定：债券继续购 存款遭惩处</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）因通胀率远低于预期，欧洲央行行长德拉吉继续向金融系统输入廉价货币。欧洲央行周四做出决定，将购买债券总量提高到1.5万亿欧元。由此欧洲央行走上了一条同美联储截然不同的道路，有迹象显示，美联储主席耶伦（Janet Yellen）将于今年12月中旬提高指导利率，这将是近10年来的第一次。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%A4%AE%E8%A1%8C%E4%BD%95%E6%97%B6%E5%8A%A0%E6%81%AF/a-18808775" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国央行何时加息？ </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>世界早已习惯了廉价资金这个毒品。自2008年以来，美国的利率几乎为零。美联储决心开启利率转折，又担心这会引起全球“瘾君子”们的哗然而迟疑不决。
+(27.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E5%85%83%E5%8C%BA%E7%BB%8F%E6%B5%8E%E6%98%8E%E5%B9%B4%E5%B0%86%E5%B0%8F%E5%B9%85%E5%A4%8D%E8%8B%8F/a-18831119" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧元区经济明年将“小幅”复苏</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧元区19国经济预计明年将继续增长，但专家也警告说，金融不稳定的成员国必须削减赤字，增加投资。 (05.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+德拉吉周四表示，"我们进一步扩大已经采取的措施，因为它们已发挥作用。"他说，"我们有的放矢采取的措施是适当的，对此我们充满信心。" 德拉吉透露，对决定进行表决时，不是全票支持，但是"很大的一部分"同意。</p>
+<p>
+欧洲央行希望欧元区的通货膨胀率达到2%左右，而今年11月的通胀率同比只增长了0.1%，若不采取目前的措施，明年的通胀率将最多达1%。欧洲央行内部专家认为，通胀率在2016与2017年持续走低同能源价格有关。</p>
+<p>
+欧洲央行具体的决定是，将每月购买近600亿欧元债券的措施延长半年，至少延至2017年3月，追加购买3600亿欧元债券。</p>
+<p>
+此外，欧洲央行周四还做出决定，商业银行将为存放在央行的存款缴纳的负利息从原先的0.2%的升至负0.3%，各商业银行今后将资金存放在欧洲央行，费用将比现在更昂贵。与此同时，指导利率保持原先0.05%的历史最低水平。显然此举在于鼓励商业银行不要存放资金，而是将它们投资。欧洲央行希望借助以上手段提振欧元区的经济，并让通胀率恢复到正常水平。</p>
+<p>
+<strong>德国反对，IWF支持</strong></p>
+<p>
+欧洲央行购买成员国国家债券的做法受到一些国家的批评，首当其冲便是德国。央行的决定做出后，德国工商大会总干事万斯雷本（Martin Wansleben）表示，"欧洲央行太急于行动，太夸张了。"为德国政府做年度经济发展预测的所谓"五贤人"之一施纳波女士（ Isabel Schnabel）也认为这条路是错误的，因为越习惯这样做，便越难以退出。</p>
+<p>
+但国际货币基金组织却力挺德拉吉的做法。该组织一名发言人说，新步骤有助于消除欧元区经济复苏中出现的风险。</p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HGp7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：中国对非援助讲究“接地气”</a>
 </h2>
 <p>
@@ -831,88 +881,6 @@ rechts
 中国是澳大利亚最大的贸易伙伴，2013年双边贸易额达1100亿美元。2014年双方签署自由贸易协定，有望继续推进两国的商贸交流。 澳大利亚希望将其对中国的出口从依赖煤炭和铁矿石等原材料转型为以食品和农产品为主，开发亚洲不断扩大的中产阶层市场。</p>
 <p>
 但近一段时间，在涉及重大交易时，中国企业多次因澳方的安全顾虑而在招标中被排斥出局。例如2013年华为在澳大利亚全国宽带网络工程竞标中被拒之门外，该项目涉及金额达数百亿美元。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HFiT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">打破禁忌：希特勒《我的奋斗》德国出版</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）有关的出版社于本周二（１２月１日）发布了这一消息。慕尼黑当代历史研究所所长魏尔辛（Andreas Wirsching）透露，希特勒的这一自传将于明年年初重新与读者见面，上架时间为１月８日至１月１１日之间。</p>
-<p>
-魏尔辛表示，即将销售的版本将分为上下两部，包含３５００处注释，总共１９４８页，售价５９欧元。他从２００９年就开始负责这一项目。</p>
-<p>
-他表示，此次《希特勒，我的奋斗：批判版》首次发行量将大约在３５００至４０００本之间。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18888329/16749510" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,16749510_401,00.jpg" alt="Afghanistan - Adolf Hitler Mein Kampf" title="《我的奋斗》已经被译成许多语言出版，包括阿富汗语"></a>
-<p>《我的奋斗》已经被译成许多语言出版，包括阿富汗语</p>
-</div> <p>
-<b>"打破神话"</b></p>
-<p>
-推出该书新版的计划一直备受争议，尤其引起了犹太组织的强烈抗议。这些组织表示，该书十分危险，应该永远不再印刷出版。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%89%E5%B8%8C%E7%89%B9%E5%8B%92%E7%AD%BE%E5%90%8D%E7%9A%84%E6%88%91%E7%9A%84%E5%A5%8B%E6%96%97%E5%B0%86%E5%9C%A8%E6%B4%9B%E6%9D%89%E7%9F%B6%E6%8B%8D%E5%8D%96/a-18343328" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">有希特勒签名的《我的奋斗》将在洛杉矶拍卖</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在德国，《我的奋斗》一书遭禁，—直至2015年年底。从2016年起，该书的著作权保护期保护期届满。在美国洛杉矶，有希特勒签名的一本《我的奋斗》将于近期拍卖。 (26.03.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B8%8C%E7%89%B9%E5%8B%92%E6%88%91%E7%9A%84%E5%A5%8B%E6%96%97%E8%A7%A3%E7%A6%81%E5%89%8D%E5%A4%95%E5%BC%95%E5%85%B3%E6%B3%A8/a-17926126" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">希特勒《我的奋斗》解禁前夕引关注 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>世界犹太人大会希望阻止希特勒作品“我的奋斗”一书再版，也反对出版带有注释的版本。直到今天，这部作品都受新纳粹团体所信奉。
-(16.09.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B8%8C%E7%89%B9%E5%8B%92%E8%87%AA%E4%BC%A0%E6%88%91%E7%9A%84%E5%A5%8B%E6%96%97%E7%94%B5%E5%AD%90%E7%89%88%E7%83%AD%E9%94%80/a-17357283" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">希特勒自传“我的奋斗”电子版热销</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>希特勒自传“我的奋斗”一书在德国属于禁书，但是这本书的英文电子版却在 iTunes 和亚马逊（Amazon）网站的 Kindle 电子书店赢得众多读者。
-(12.01.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%88%91%E7%9A%84%E5%A5%8B%E6%96%97%E7%A6%81%E6%AD%A2%E8%BF%98%E6%98%AF%E5%87%BA%E7%89%88/a-17297354" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">《我的奋斗》：禁止？还是出版？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>希特勒臭名昭著的自传得到了历史学家的点评，批判版的《我的奋斗》本来有望出版，却被德国巴伐利亚州政府拦了下来。不过，这次德国当代历史研究所似乎铁了心要出版这本书。 (14.12.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>但魏尔辛认为，重新推出带专家注释的版本有助于"打破有关这本书的神话"。希特勒１９２４年发动政变失败后，在狱中写下了这本自传。</p>
-<p>
-二战结束后，盟军向德国南部的巴伐利亚政府转交了该书的版权。</p>
-<p>
-在过去的７０年里，巴伐利亚州政府出于对纳粹政权受害者的尊重以及避免煽动仇恨的考虑，一直不允许再次出版此书。</p>
-<p>
-<b>版权过期</b></p>
-<p>
-但该书的版权将于２０１５年年底过期。《我的奋斗》从２０１６年１月１号起将属于公共领域的作品。</p>
-<p>
-参与该书出版发行项目的历史学家哈特曼（Christian Hartmann）表示，这本书"不仅仅只是一个研究纳粹思想体系的信息来源，也具有象征意义，是第三帝国最后的遗迹之一。"</p>
-<p>
-到目前为止，读者在德国市场只能买到该书的摘抄或删减版本。而在美国和英国的书店中，早已经可以买到该书的德语完整版。读者在中国目前无法通过正规渠道购买《我的奋斗》一书，但通过网络下载和台湾的出版机构，也可以获取该书的中文翻译版。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
