@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_cambodia_jails_hiv_doctor" target="bbc-mirror">柬埔寨医生致两百人染艾滋病被判25年</a>
+</h2>
+<p>柬埔寨西北省份的一名无照医生由于重复使用不洁针头，使大约200名患者感染HIV艾滋病毒，有些感染者已经死亡。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151203_vid_chinese_in_kenya" target="bbc-mirror">视频：背井离乡的代价</a>
 </h2>
 <p>中国父母离开家乡的儿女，老远跑到非洲干活赚钱，为什么？</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_california_shooting_suspects" target="bbc-mirror">加州枪击案14死 警方公布两嫌犯身份</a>
 </h2>
 <p>加州警方证实，一名疑犯是28岁的法鲁克，是当地卫生部一名雇员，另一名疑犯则是27岁的马利克。两人均配备突击式步枪和手枪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_california_shooting_suspects" target="bbc-mirror">加州枪击案：警方公布两名嫌犯身份</a>
-</h2>
-<p>加州警方证实，一名疑犯是28岁的塞义德·法鲁克，是圣贝纳迪诺郡卫生部一名雇员，另一名疑犯则是27岁的塔什芬·马利克。两人均配备突击式步枪和手枪。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
