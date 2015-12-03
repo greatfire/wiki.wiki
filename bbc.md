@@ -33,7 +33,7 @@
 </h2>
 <p>英国首相卡梅伦说，针对叙利亚所谓的伊斯兰国武装的打击任务可能需要“一些时间”，而且需要耐心。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/12/151203_taiwan_letters_master_kang_case" target="bbc-mirror">台湾来鸿：竞相撇清的无罪判决</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>《金融时报》报道了清华教授秦晖新作《走出帝制》被禁以及中共当局调查中国海洋石油纪检组长张健伟猝死事件。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_oscar_murder_verdict" target="bbc-mirror">南非法院判决“刀锋战士”谋杀罪名成立</a>
 </h2>
