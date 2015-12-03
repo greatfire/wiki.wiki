@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_british_bomber_take_off" target="bbc-mirror">英国战机从塞浦路斯升空执行空袭任务</a>
+</h2>
+<p>来自路透社的目击者消息称，在大约一个小时时间里，四架战机从位于塞浦路斯的皇家空军阿克罗蒂里基地成对升空，开始执行打击IS目标的任务。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_california_shooting" target="bbc-mirror">美国加州枪击案：至少14人死亡</a>
 </h2>
 <p>美国加利福尼亚州的圣贝纳迪诺郡（San Bernardino）发生枪击，多达14人死亡，另有14人受伤。多名枪手在逃。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151203_us_fed_interest_yellen" target="bbc-mirror">耶伦谈美联储七年首加息：我们都期盼这一天</a>
+</h2>
+<p>美国联邦储备局主席耶伦（Janet Yellen）周三（12月2日）在华盛顿释放出即将加息的强烈信号。她在华盛顿经济俱乐部演讲时表示，利率正常化的那一天是大家的期盼。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -33,37 +45,37 @@
 </h2>
 <p>美国加利福尼亚州的圣贝纳迪诺郡（San Bernardino）发生枪击，报道说受害者多达20人，据说有三名枪手开枪。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_america_shooting" target="bbc-mirror">美国加州枪击多人死伤  多名枪手在逃</a>
 </h2>
 <p>美国加利福尼亚州的圣贝纳迪诺郡（San Bernardino）发生枪击，多达14人死亡，另有14人受伤。多名枪手在逃。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_america_shooting" target="bbc-mirror">美国加州发生枪击 据报多名枪手在逃</a>
 </h2>
 <p>美国加利福尼亚州的圣贝纳迪诺郡（San Bernardino）发生枪击，报道说受害者多达20人。据报多名枪手在逃。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_america_shooting" target="bbc-mirror">美国加州发生枪击受害者多达20人</a>
 </h2>
 <p>美国加利福尼亚州的圣贝纳迪诺郡（San Bernardino）发生枪击，报道说受害者多达20人，据说有三名枪手开枪。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_america_shooting" target="bbc-mirror">美国加州发生枪击，受害者多达20人。</a>
 </h2>
 <p>美国加利福尼亚州的圣贝纳迪诺郡（San Bernardino）发生枪击，报道说受害者多达20人。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_guantanamo_wrongful_imprisonment" target="bbc-mirror">美国承认一关湾囚徒被误认坐13年冤狱</a>
 </h2>
 <p>美国官员承认，一名也门人被错认为“基地”组织恐怖分子，在古巴关塔那摩湾基地被囚13年。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151202_vid_live_britain_syria_vote" target="bbc-mirror">视频直播：英下院辩论空袭叙利亚IS武装</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/12/151202_focusonchina_chinese_currency" target="bbc-mirror">透视中国：“中国货币”入篮后看改革</a>
 </h2>
 <p>讨论已久的人民币是否加入国际货币基金组织特别提款权的货币篮子，终于答案揭晓。但是分析人士说，人民币入篮的象征意义大于实际意义。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_syria_vote_bomb" target="bbc-mirror">英国议会投票表决授权空袭叙境内IS武装</a>
-</h2>
-<p>英国议会周三晚上就是否支持英国对叙利亚境内“伊斯兰国”武装展开空袭的动议进行投票表决，以397对223票通过了空袭授权。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151202_syria_vote_bomb" target="bbc-mirror">英议会将投票表决是否空袭叙境内IS武装</a>
-</h2>
-<p>英国议会即将就是否支持英军对叙利亚境内“伊斯兰国”极端武装展开空袭的动议进行投票表决，投票前议员们将进行10个小时的辩论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
