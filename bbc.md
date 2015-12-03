@@ -45,7 +45,7 @@
 </h2>
 <p>俄罗斯总统普京在发表国情咨文时表示，“如果任何人认为俄国的反应仅限于对土耳其的制裁上，那就错了”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151203_vid_kenya_mall" target="bbc-mirror">视频：中国在东非投资的博弈</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>上周五一审被判六年有期徒刑的中国维权人士郭飞雄周四在一份上诉状中要求依法重审此案，改判无罪。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151203_vid_100_women_litingting" target="bbc-mirror">巾帼百名系列：女权主义者谈被羁押经历</a>
 </h2>
