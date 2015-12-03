@@ -46,7 +46,7 @@
 <em>[摘编自其它媒体的内容，不代表德国之声的立场与观点]</em></p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HGF7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美中打击网络犯罪领域合作有进展</a>
 </h2>
@@ -169,7 +169,7 @@ rechts
 总部位于苏黎世的国际足联周四上午依然按照原定计划召开执委会议。不过，被捕的高官以及被停职的布拉特、普拉蒂尼没能参加会议。国际足联的此次会议主要讨论对该机构的全面改革方案。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HGEc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">搜寻队伍离MH370残骸更近了</a>
 </h2>
