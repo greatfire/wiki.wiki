@@ -51,7 +51,7 @@
 </h2>
 <p>中国今年大举在东非投资基建，私人企业也随之而来。中国与非洲国家互相都有期望，但是否都能愿望成真呢？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_nkorea_new_tunnel" target="bbc-mirror">美国智库：朝鲜开挖新隧道但无核试迹象</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>领导干部做人应该低调，而做事应该高调，在这个过程中，让人看到的是不少人游走在法律的边缘，但是却忘记了“天网恢恢疏而不漏”这样的说法。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151203_fooc_north_korea_superpower" target="bbc-mirror">记者来鸿：朝鲜—举重强国怎样炼成的？</a>
 </h2>
