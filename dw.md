@@ -455,7 +455,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HGBJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">加州枪击案：两名凶手被击毙</a>
 </h2>
@@ -485,7 +485,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HG83?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平在南非 贸易合作是关键</a>
 </h2>
