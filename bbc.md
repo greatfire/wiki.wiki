@@ -45,7 +45,7 @@
 </h2>
 <p>《金融时报》报道了清华教授秦晖新作《走出帝制》被禁以及中共当局调查中国海洋石油纪检组长张健伟猝死事件。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_oscar_murder_verdict" target="bbc-mirror">南非法院判决“刀锋战士”谋杀罪名成立</a>
 </h2>
@@ -117,25 +117,25 @@
 </h2>
 <p>美国加州警方证实，一男一女共两名配备重武装的嫌疑犯，被警方射杀身亡，一名警察在枪战中受伤。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_california_shooting_suspects" target="bbc-mirror">加州枪击案14死17伤 已查明两嫌犯身份</a>
 </h2>
 <p>美国加州警方证实，一名男疑犯是28岁的法鲁克，是当地卫生部一名雇员，一名女疑犯是27岁的马利克。这对疑犯均配备突击式步枪和手枪。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_california_shooting_suspects" target="bbc-mirror">加州枪击案14死 警方公布两嫌犯身份</a>
 </h2>
 <p>加州警方证实，一名疑犯是28岁的法鲁克，是当地卫生部一名雇员，另一名疑犯则是27岁的马利克。两人均配备突击式步枪和手枪。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_california_shooting_suspects" target="bbc-mirror">加州枪击案：警方公布两名嫌犯身份</a>
 </h2>
 <p>加州警方证实，一名疑犯是28岁的塞义德·法鲁克，是圣贝纳迪诺郡卫生部一名雇员，另一名疑犯则是27岁的塔什芬·马利克。两人均配备突击式步枪和手枪。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
