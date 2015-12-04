@@ -32,7 +32,7 @@
 </h2>
 <p>屠杀发生当天，法鲁克夫妇把孩子交给奶奶，托辞去医院。傍晚时分，两人全副武装闯入圣贝纳迪诺一家社会服务中心，打死至少14人。他们在随后与警方枪战中被击毙。                Matt Masin/The Orange County Register, via Associated Press                周三晚间，洛杉矶，嫌疑人赛义德·法鲁克的姻亲法尔汉·汗在新闻发布会上谴责圣贝纳迪诺的枪击事件。                                    California Department of Motor Vehicles           ...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151204/c04lyft/" target="nyt-mirror">滴滴快的与国际同业合作挑战优步</a>
 </h2>
