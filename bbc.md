@@ -21,7 +21,7 @@
 </h2>
 <p>美国搭车软件公司莱福特（Lyft）宣布与全球四家公司结成联盟来应对其对手优步（Uber）的竞争。莱福特明年将与来自中国的滴滴快的、印度的Ola和覆盖东南亚地区的打车软件GrabTaxi形成合作。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151204_taiwan_elections_kmt_eric_chu" target="bbc-mirror">朱立伦：要让不可能的任务变为可能</a>
 </h2>
