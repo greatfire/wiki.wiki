@@ -38,7 +38,7 @@
 </h2>
 <p>美国的Lyft与亚洲的GrabTaxi、Ola和滴滴快的宣布结成联盟，联手扩展国际市场，剑指世界最大的叫车公司优步。滴滴快的借此进入合作伙伴的市场。                Stephen Yang for The New York Times                早前的9月，Lyft联合创始人、总裁约翰·齐默尔和滴滴快的总裁柳青宣布合作。                由叫车公司组成的全球反优步联盟正式成立。周二，总部在美国的叫车初创公司Lyft宣布，与亚洲最大的三家叫车公司GrabTaxi、Ola和滴滴快的结成联盟。通过合作，这几家公司能够在彼此所在的国家开展业务，以新的途...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151204/c04chinajian/" target="nyt-mirror">汉字里的性别暴力与文化偏见</a>
 </h2>
@@ -122,7 +122,7 @@
 </h2>
 <p>由于技术进步，发现和重获海底宝藏变得更容易。但将谁有权拥有海底的历史文物？商业寻宝者不惜花大量金钱打捞，但受到政府、联合国和海洋考古学家的指责，甚至法律起诉。                Travis Dove for The New York Times                领导圣何塞号大帆船探索活动的船长丹·波特在南卡罗来纳州附近的巴拿马湾海域勘察。                                    Carol Tedesco                    IMDI公司保护实验室里从圣何塞号上打捞出水的银币。                     ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/design/20151204/t04iht-gold23/" target="nyt-mirror">中国消费者为什么爱24K金</a>
 </h2>
