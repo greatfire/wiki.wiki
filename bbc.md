@@ -33,7 +33,7 @@
 </h2>
 <p>中国国家主席习近平在中国非洲合作论坛约翰内斯堡峰会开幕式上告诉非洲领导人，中国将在今后三年向非洲投资600亿美元。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_egypt_blast" target="bbc-mirror">埃及开罗一餐馆遭燃烧弹袭击12死5伤</a>
 </h2>
