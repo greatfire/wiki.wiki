@@ -65,7 +65,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HGp7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：中国对非援助讲究“接地气”</a>
 </h2>
@@ -294,7 +294,7 @@ rechts
 <em>[摘编自其它媒体的内容，不代表德国之声的立场与观点]</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HGF7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美中打击网络犯罪领域合作有进展</a>
 </h2>
