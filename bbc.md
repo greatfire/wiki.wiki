@@ -63,7 +63,7 @@
 </h2>
 <p>英国首相卡梅伦说，对叙利亚境内“伊斯兰国”组织发动空袭，有利于解决叙利亚的政治问题。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_world_zuckerberg_defence" target="bbc-mirror">裸捐被质疑 扎克伯格称没获得税收利益</a>
 </h2>
@@ -129,13 +129,13 @@
 </h2>
 <p>埃及安全官员称，埃及开罗一家餐馆周五遭燃烧弹袭击。官员称，袭击者是被该餐馆开除的一名雇员。该餐馆位于开罗市中心的Agouza区。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_egypt_blast" target="bbc-mirror">埃及开罗一餐馆遭燃烧弹袭击16死</a>
 </h2>
 <p>埃及安全官员称，埃及开罗一家餐馆周五遭燃烧弹袭击。官员称，袭击者是被该餐馆开除的一名雇员。该餐馆位于开罗市中心的Agouza区。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
