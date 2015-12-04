@@ -14,6 +14,26 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.rmjdw.com//fazhizhongguo/20151204/15242.html" target="rmjd-mirror">湖南日报报业集团社长覃晓光被查 </a>
+</h2>
+<p>
+	  <center>
+	<span style="font-size:18px;"><img src="http://newpic.jxnews.com.cn/0/13/34/44/13344431_554793.jpg"></span>
+</center>
+<p style="text-align: center;">
+	<span style="font-size:18px;">　　覃晓光。资料图</span></p>
+<p>
+	<span style="font-size:18px;">　　中国经济网北京12月2日讯据湖南省纪委消息，湖南日报社党组书记、社长覃晓光涉嫌严重违纪，目前正接受组织调查。</span></p>
+<p>
+	<span style="font-size:18px;">　　<strong>覃晓光简历：</strong></span></p>
+<p>
+	<span style="font-size:18px;">　　覃晓光，男，1957年出生，湖南桃源人，中共党员，高级编辑，湖南大学研究生毕业，硕士学位。1980年3月任湖南电视台记者,1985年任湖南电视台新闻部副主任，1988年任湖南电视台新闻部主任；1993年任湖南电视台副台长；1996年1月起，任湖南省广播电视厅党组成员、副厅长、副总编辑并兼任湖南电视台副台长；2001年12月至2005年10月，任中共湖南省委宣传部副部长、湖南省新闻工作者协会主席；2005年10月至今任湖南日报报业集团(湖南日报社)党组书记、社长。</span></p>
+
+      
+      </p>
+<p>
+	<small> ============== 2分钟前</small>
+</p><h2>
 	<a href="http://www.rmjdw.com//guanzhuzhongguo/20151129/15241.html" target="rmjd-mirror">迷途白雪山 </a>
 </h2>
 <p>
@@ -1205,56 +1225,6 @@
       </p>
 <p>
 	<small> ============== 65天前</small>
-</p><h2>
-	<a href="http://www.rmjdw.com//fazhizhongguo/20150929/15212.html" target="rmjd-mirror">最高法原副院长奚晓明被双开  </a>
-</h2>
-<p>
-	  <div class="left_ph">
-	<div class="left_ph" style="text-align: center;">
-		<span style="font-size:18px;"><img alt="最高法原副院长奚晓明被双开泄露审判工作秘密" src="http://www.rmjdw.com/uploads/allimg/150929/115K53162-0.jpg"></span>
-</div>
-	<span style="font-size:18px;"><!--图片end--><!--正文start--></span>
-	<div class="left_zw" style="POSITION: relative">
-		<p>
-			<span style="font-size:18px;">　　日前，经中共中央批准，中共中央纪委对最高人民法院原副院长、党组成员奚晓明严重违纪问题进行了立案审查。</span></p>
-	</div>
-	<div class="left_zw" style="POSITION: relative">
-		<p>
-			<span style="font-size:18px;">　　经查，奚晓明严重违反政治纪律和政治规矩，严重违背依法治国决策部署；严重违反组织纪律，对党不忠诚、不老实，隐瞒不报个人有关事项；严重违反廉洁自律规定，利用职务上的便利为亲属经营活动谋取利益；严重违反中央八项规定精神，违规接受公款接待；违反保密纪律，泄露审判工作秘密；利用职务上的便利在民事诉讼等方面为他人谋取利益，收受财物。其中，利用职务便利为他人谋取利益，收受财物问题涉嫌犯罪。</span></p>
-		<p>
-			<span style="font-size:18px;">　　奚晓明身为党的高级领导干部，本应认真贯彻执行党的路线方针政策，但他理想信念丧失，严重违纪，且党的十八大后仍不收敛、不收手，性质恶劣、情节严重。依据《中国共产党纪律处分条例》等有关规定，经中央纪委常委会议审议并报中共中央批准，决定给予奚晓明开除党籍处分；由最高人民法院依据有关规定，给予其开除公职处分；责令退赔违纪款；将其涉嫌犯罪问题及所涉款物移送司法机关依法处理。</span><br><br>
-			 </p>
-	</div>
-</div>
-<p>
-	<span style="font-size:18px;">2015年7月，中央纪委监察部网站发布消息，最高人民法院副院长、党组成员奚晓明涉嫌严重违纪违法接受组织调查。</span></p>
-<p>
-	<span style="font-size:18px;">　　十二届全国人大常委会第十六次会议8月29日经过表决，免去奚晓明的最高人民法院副院长、审判委员会委员、审判员职务。</span></p>
-<p>
-	<span style="font-size:18px;">　　<strong>奚晓明简历：</strong></span></p>
-<p>
-	<span style="font-size:18px;">　　奚晓明，男，汉族，1954年6月生，江苏常州人，1972年1月参加工作，1975年9月加入中国共产党，北京大学法律系经济法专业毕业，研究生学历，法学博士学位。曾任最高人民法院党组成员、副院长、审判委员会委员，二级大法官。</span></p>
-<p>
-	<span style="font-size:18px;">　　1972.01-1978.03 沈阳市和平区公安局警察</span></p>
-<p>
-	<span style="font-size:18px;">　　1978.03-1982.01 吉林大学法律系学生，获法学学士</span></p>
-<p>
-	<span style="font-size:18px;">　　1982.01-1985.06 最高人民法院研究室书记员</span></p>
-<p>
-	<span style="font-size:18px;">　　1985.06-1993.07 最高人民法院研究室审判员(正处级)(其间：1985.10-1987.09天津市河西区法院、中级法院锻炼；1989.09-1993.01北京大学民法学专业研究生学习，获法学硕士学位；1991.09-1992.09在英国伦敦大学学习)</span></p>
-<p>
-	<span style="font-size:18px;">　　1993.07-2000.08 最高人民法院经济审判庭副庭长(其间：1997.09-1998.07在中央党校培训部中青班学习)</span></p>
-<p>
-	<span style="font-size:18px;">　　2000.08-2004.06 最高人民法院审判委员会委员、民事审判第二庭庭长(其间：1998.09-2002.07北京大学经济法学专业在职研究生学习，获法学博士学位；2003.08-2004.06挂职任中共上海市委政法委副书记)</span></p>
-<p>
-	<span style="font-size:18px;">　　2004.06-2015.08 最高人民法院党组成员、副院长、审判委员会委员</span></p>
-<div id="function_code_page">
-	 </div>
-
-      
-      </p>
-<p>
-	<small> ============== 66天前</small>
 </p>
 <table>
     <tr>
