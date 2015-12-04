@@ -45,7 +45,7 @@
 </h2>
 <p>据丹麦就是否加强与欧盟司法合作的全民公投结果显示，多数民众在公投中选择了“反对”票。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_salvador_taiwan_flores_perez" target="bbc-mirror">萨尔瓦多前总统涉台湾捐款案将受审</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>警方说，他们在这两名嫌犯家中发现了爆炸装置、武器和数千发子弹。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151203_cameron_isis_strike" target="bbc-mirror">英国首相说在叙空袭“伊斯兰国”或成持久战</a>
 </h2>

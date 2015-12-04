@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151204/c04chinaletter/" target="nyt-mirror">女性艺术展沉没在中国“江湖”</a>
+</h2>
+<p>探索性别暴力与歧视的艺术展《姦：性别暴力伤害的文化符号》在争议声中被取消。展览各方相互误解相互指责，没人知道取消的决定来自政府还是画廊。                    Courtesy of Tong Yujie                    11月25日北京的一个展览被取消后，艺术家陈庆庆在附近展示其装置作品“黑夜的玫瑰”的玫瑰斗篷。                                        Courtesy of Cui Guangxia                    王笑今（音）的作品“19700502 女孩”，原定于在这个以女性遭受暴力侵害为...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151204/c04readerdonate/" target="nyt-mirror">假如你有450亿美元，你会捐给谁？</a>
 </h2>
 <p>Facebook掌门人扎克伯格和妻子宣布将捐出所持公司股份的99%。如果你有450亿美元用于慈善项目，你会怎么用？时报读者的回答包罗万象。                Bryan Denton for The New York Times; Charles Platiau/Reuters; Mark Lennihan/Associated Press                儿童教育、气候变化、安顿无家可归的人是许多人提到的如果拥有捐赠款会支持的事业。                Facebook联合创始人兼首席执行官马克·扎克伯格(Mark Zuckerberg)和妻子普莉希拉·陈...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151203/c03myanmar/" target="nyt-mirror">昂山素季与军方谈判，多条红线决定权力分配</a>
 </h2>
 <p>会谈代表着缅甸的民主政治转型迈出了关键一步，军方接受了文官政府的想法，愿意放权，退出政治，不过是逐步放权。军方现下还有重大商业和政治利益不愿放弃。                Lynn Bo Bo/European Pressphoto Agency                周三，全国民主联盟领导人昂山素季和军方总指挥敏昂莱总司令在缅甸首都奈比多。                缅甸仰光——她曾是政治犯，但其领导的政党在上月的选举中胜出。他是军方最高指挥官，过去20年中的大部分时间，就是军方一直囚禁着她。作为缅甸最有权势的两个人，他们周三的会谈是一场尚不明朗的过渡的关键一步。通过这场过...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151202/c02prexy/" target="nyt-mirror">奥巴马：反恐也不应轻视气候变化</a>
-</h2>
-<p>奥巴马结束巴黎之行，他在记者会上为在打击ISIS之余参加气候会谈进行辩护，称美国有义务参与排放规则的制定。对共和党阻挠其环保政策，奥巴马不以为然。                Stephen Crowley/The New York Times                华盛顿，美国总统贝拉克·奥巴马在去往巴黎前发表讲话并回答提问。                                    Stephen Crowley/The New York Times                    周二，奥巴马和五个岛国的领导人在巴黎。奥巴马说，即使只是地图上的一个小点，在国际...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
