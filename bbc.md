@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_egypt_blast" target="bbc-mirror">埃及开罗一餐馆遭燃烧弹袭击12死5伤</a>
+</h2>
+<p>埃及安全官员称，埃及开罗一家餐馆周五遭燃烧弹袭击。官员称，袭击者是被该餐馆开除的一名雇员。该餐馆位于开罗市中心的Agouza区。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151204_fooc_legacy" target="bbc-mirror">记者来鸿：难忘英伦范的地中海明珠</a>
 </h2>
 <p>红邮筒、电话亭……虽然早就不再是英属殖民地，但马耳他人对英国、特别是女王仍有深厚感情。不过，钟爱英式早餐利大于弊。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>据中国维权网和自由亚洲电台3号（周四）报道，中国广东省4个关注劳工的非政府组织（NGO）遭到了警方“打压”，多名负责人被带走及失踪。其中4名人员在派出所做完笔录后获释，其余失联人员仍旧下落不明。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_denmark_eu_rules_vote" target="bbc-mirror">丹麦公投：选民对与欧盟司法紧密合作说“不”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151203_vid_kenya_mall" target="bbc-mirror">视频：中国在东非投资的博弈</a>
 </h2>
 <p>中国今年大举在东非投资基建，私人企业也随之而来。中国与非洲国家互相都有期望，但是否都能愿望成真呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_nkorea_new_tunnel" target="bbc-mirror">美国智库：朝鲜开挖新隧道但无核试迹象</a>
-</h2>
-<p>据美国智囊机构说，根据最近的卫星图像显示，朝鲜正在它的核武试验基地修建一条新的隧道。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
