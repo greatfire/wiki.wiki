@@ -33,7 +33,7 @@
 </h2>
 <p>英国首相卡梅伦说，对叙利亚境内“伊斯兰国”组织发动空袭，有利于解决叙利亚的政治问题。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_world_zuckerberg_defence" target="bbc-mirror">裸捐被质疑 扎克伯格称没获得税收利益</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>红邮筒、电话亭……虽然早就不再是英属殖民地，但马耳他人对英国、特别是女王仍有深厚感情。不过，钟爱英式早餐利大于弊。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_lyft_didikuaidi" target="bbc-mirror">莱福特与滴滴快的等结成联盟 对抗优步</a>
 </h2>

@@ -146,7 +146,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HHP8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平欲提升中非关系  承诺重金支持</a>
 </h2>
@@ -238,7 +238,7 @@ rechts
 在昨天的公投中，除右翼民粹主义的丹麦人民党外，左翼的统一名单党和自由派联盟的支持者们也对更接近欧盟的路线投了反对票。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HHLM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">开罗一餐馆发生袭击事件 多人死伤</a>
 </h2>
