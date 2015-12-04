@@ -21,7 +21,7 @@
 </h2>
 <p>美国媒体引用官员的话说，27岁的塔什芬·马利克（Tashfeen Malik）曾在脸书上以一个不同的帐户做出此举。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151204_china_author_jail" target="bbc-mirror">中国作家傅志彬因“洗脑”一书被判入狱</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>一份递交给巴基斯坦法庭的申请书指，英国皇室王冠上一颗著名的钻石属于旧印度城邦的历史遗物，要求将其归还。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151204_taiwan_elections_kmt_eric_chu" target="bbc-mirror">朱立伦：要让不可能的任务变为可能</a>
 </h2>
