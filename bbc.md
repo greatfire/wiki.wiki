@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_fifa_corruption_usa_new_charges" target="bbc-mirror">FIFA丑闻：美国再起诉16名官员</a>
+</h2>
+<p>在周四瑞士警方拘捕两名国际足联（FIFA）副主席之后，华盛顿司法部公布新的起诉书，指控包括巴西足协主席在内的16名足球官员。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151203_tech_linkedin_hackers" target="bbc-mirror">网络安全调查：黑客盯上“领英”用户</a>
 </h2>
 <p>网络安全公司赛门铁克（Symantec）在近期的一份调查报告中揭露了在该社交网站上几十个假帐户。他们的袭击目标针对不同行业的从业人员。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>匈牙利已经向法庭提交申诉，反对欧盟在成员国之间分配难民的计划。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_profile_putin" target="bbc-mirror">人物：俄罗斯的“硬汉”总统普京</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>警方说，他们在这两名嫌犯家中发现了爆炸装置、武器和数千发子弹。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151203_cameron_isis_strike" target="bbc-mirror">英国首相说在叙空袭“伊斯兰国”或成持久战</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151203_china_guofeixiong_appeal" target="bbc-mirror">中国维权人士郭飞雄上诉要求改判无罪</a>
 </h2>
 <p>上周五一审被判六年有期徒刑的中国维权人士郭飞雄周四在一份上诉状中要求依法重审此案，改判无罪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151203_vid_100_women_litingting" target="bbc-mirror">巾帼百名系列：女权主义者谈被羁押经历</a>
-</h2>
-<p>李婷婷，曾参与“带血的新娘”、“占领男厕所”、“文塔边剃光头”等女性维权行动。作为“三七女权”案的“女权五姐妹”之一，她向BBC记者讲述了在看守所被羁押的经历，也发表了对于目前中国女权运动发展的看法与期待。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
