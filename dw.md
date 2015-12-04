@@ -63,7 +63,7 @@
 石油输出国组织（OPEC）将在近日内决定其未来的开采政策。根据路透社的消息，尽管供过于求，该组织依然不会对石油生产作出限制。周四，一些投资者猜测会出现减少开采的情况。此后，油价显著上升。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HHIw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国议会批准派兵参与打击“伊斯兰国”</a>
 </h2>
