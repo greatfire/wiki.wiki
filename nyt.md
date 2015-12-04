@@ -116,7 +116,7 @@
 </h2>
 <p>安检排长龙、争抢公用插座、转机时在航站楼之间迷失方向，如果再加上航班取消、延误……你除了自备移动电源和足够的耐心，还可以读一读美国七大机场的搭机指南。                Denver International Airport                丹佛国际机场。                                    Kevin Liles for The New York Times                    亚特兰大哈茨菲尔德-杰克逊国际机场。                                                  ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151203/c03redmercury4/" target="nyt-mirror">ISIS的“终极武器”幻想（完）：末日骗局</a>
 </h2>
