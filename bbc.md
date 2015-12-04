@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_us_california_shooter_is" target="bbc-mirror">加州枪击凶手曾“宣誓效忠‘伊斯兰国’”</a>
+</h2>
+<p>美国媒体引用官员的话说，27岁的塔什芬·马利克（Tashfeen Malik）曾在脸书上以一个不同的帐户做出此举。</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151204_china_author_jail" target="bbc-mirror">中国作家傅志彬因“洗脑”一书被判入狱</a>
 </h2>
 <p>中国庆祝“宪法日”之际，作家傅志彬因出版销售《洗脑的历史》一书被有罪入狱。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>从12月1日起，英国威尔士居民，凡没有特别注册声明死后不愿捐献器官者，都被假定同意捐献器官。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151204_press_china_africa_academics" target="bbc-mirror">英媒：中国非洲投资前景·教育反腐整风</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>中国国家主席习近平在中国非洲合作论坛约翰内斯堡峰会开幕式上告诉非洲领导人，中国将在今后三年向非洲投资600亿美元。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_egypt_blast" target="bbc-mirror">埃及开罗一餐馆遭燃烧弹袭击12死5伤</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>国民党主席、总统候选人朱立伦在台北接受BBC中文网专访时承认，国民党的选情比较低迷，但表示，将尽最大的努力，争取那些尚未决定的选民支持。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151204_china_guangdong_rights_ngo" target="bbc-mirror">广东四个劳工维权非政府组织遭“打压”</a>
-</h2>
-<p>据中国维权网和自由亚洲电台3号（周四）报道，中国广东省4个关注劳工的非政府组织（NGO）遭到了警方“打压”，多名负责人被带走及失踪。其中4名人员在派出所做完笔录后获释，其余失联人员仍旧下落不明。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
