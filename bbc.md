@@ -51,7 +51,7 @@
 </h2>
 <p>柬埔寨西北省份的一名无照医生由于重复使用不洁针头，使大约200名患者感染HIV艾滋病毒，有些感染者已经死亡。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151203_vid_chinese_in_kenya" target="bbc-mirror">视频：背井离乡的代价</a>
 </h2>
