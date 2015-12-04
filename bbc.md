@@ -51,7 +51,7 @@
 </h2>
 <p>英国首相卡梅伦说，针对叙利亚所谓的伊斯兰国武装的打击任务可能需要“一些时间”，而且需要耐心。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/12/151203_taiwan_letters_master_kang_case" target="bbc-mirror">台湾来鸿：竞相撇清的无罪判决</a>
 </h2>
