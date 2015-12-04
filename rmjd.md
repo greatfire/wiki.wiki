@@ -631,7 +631,7 @@
       
       </p>
 <p>
-	<small> ============== 31天前</small>
+	<small> ============== 32天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//fanfuqianshao/20151029/15225.html" target="rmjd-mirror">辽宁省发改委书记张小普的“蜕变”之路 </a>
 </h2>
