@@ -51,7 +51,7 @@
 </h2>
 <p>匈牙利已经向法庭提交申诉，反对欧盟在成员国之间分配难民的计划。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_profile_putin" target="bbc-mirror">人物：俄罗斯的“硬汉”总统普京</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>警方说，他们在这两名嫌犯家中发现了爆炸装置、武器和数千发子弹。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151203_cameron_isis_strike" target="bbc-mirror">英国首相说在叙空袭“伊斯兰国”或成持久战</a>
 </h2>
