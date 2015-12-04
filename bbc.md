@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151204_vid_china_lonely_parents" target="bbc-mirror">视频：谁负责中国“失独”子女父母养老问题</a>
+</h2>
+<p>据估计，这样的“失独”父母在中国大约有100，他们不但承受失去唯一孩子的痛苦，养老也成为问题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151204_balachrishnan_cult" target="bbc-mirror">英国一个信仰组织的领导人因性侵获罪</a>
 </h2>
 <p>伦敦一个自称是毛泽东主义者的信仰组织领袖被认定对被囚禁的女性使用暴力、恐吓和性侵犯。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_lyft_didikuaidi" target="bbc-mirror">莱福特与滴滴快的等结成联盟 对抗优步</a>
 </h2>
 <p>美国搭车软件公司莱福特（Lyft）宣布与全球四家公司结成联盟来应对其对手优步（Uber）的竞争。莱福特明年将与来自中国的滴滴快的、印度的Ola和覆盖东南亚地区的打车软件GrabTaxi形成合作。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_koh-i-noor_diamond_petition" target="bbc-mirror">巴基斯坦律师要求英国归还“光之山”钻石</a>
-</h2>
-<p>一份递交给巴基斯坦法庭的申请书指，英国皇室王冠上一颗著名的钻石属于旧印度城邦的历史遗物，要求将其归还。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
