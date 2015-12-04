@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_lyft_didikuaidi" target="bbc-mirror">莱福特与滴滴快的等结成联盟 对抗优步</a>
+</h2>
+<p>美国搭车软件公司莱福特（Lyft）宣布与全球四家公司结成联盟来应对其对手优步（Uber）的竞争。莱福特明年将与来自中国的滴滴快的、印度的Ola和覆盖东南亚地区的打车软件GrabTaxi形成合作。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151204_taiwan_elections_kmt_eric_chu" target="bbc-mirror">朱立伦：要让不可能的任务变为可能</a>
 </h2>
 <p>国民党主席、总统候选人朱立伦在台北接受BBC中文网专访时承认，国民党的选情比较低迷，但表示，将尽最大的努力，争取那些尚未决定的选民支持。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>据中国维权网和自由亚洲电台3号（周四）报道，中国广东省4个关注劳工的非政府组织（NGO）遭到了警方“打压”，多名负责人被带走及失踪。其中4名人员在派出所做完笔录后获释，其余失联人员仍旧下落不明。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_denmark_eu_rules_vote" target="bbc-mirror">丹麦公投：选民对与欧盟司法紧密合作说“不”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_oscar_murder_verdict" target="bbc-mirror">南非法院判决“刀锋战士”谋杀罪名成立</a>
 </h2>
 <p>南非最高上诉法院裁定，南非“刀锋战士”皮斯托瑞斯在其女友被杀案中犯有谋杀罪，推翻原先“过失杀人罪”的判决。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151203_coc_drug_mayor" target="bbc-mirror">大家谈中国：吸毒市长争当“网红”没得用</a>
-</h2>
-<p>领导干部做人应该低调，而做事应该高调，在这个过程中，让人看到的是不少人游走在法律的边缘，但是却忘记了“天网恢恢疏而不漏”这样的说法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
