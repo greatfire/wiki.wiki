@@ -27,7 +27,7 @@
 </h2>
 <p>从12月1日起，英国威尔士居民，凡没有特别注册声明死后不愿捐献器官者，都被假定同意捐献器官。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151204_press_china_africa_academics" target="bbc-mirror">英媒：中国非洲投资前景·教育反腐整风</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中国国家主席习近平在中国非洲合作论坛约翰内斯堡峰会开幕式上告诉非洲领导人，中国将在今后三年向非洲投资600亿美元。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_egypt_blast" target="bbc-mirror">埃及开罗一餐馆遭燃烧弹袭击12死5伤</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>在周四瑞士警方拘捕两名国际足联（FIFA）副主席之后，华盛顿司法部公布新的起诉书，指控包括巴西足协主席在内的16名足球官员。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151203_tech_linkedin_hackers" target="bbc-mirror">网络安全调查：黑客盯上“领英”用户</a>
 </h2>
