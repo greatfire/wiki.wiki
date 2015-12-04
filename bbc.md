@@ -21,13 +21,13 @@
 </h2>
 <p>美国搭车软件公司莱福特（Lyft）宣布与全球四家公司结成联盟来应对其对手优步（Uber）的竞争。莱福特明年将与来自中国的滴滴快的、印度的Ola和覆盖东南亚地区的打车软件GrabTaxi形成合作。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151204_taiwan_elections_kmt_eric_chu" target="bbc-mirror">朱立伦：要让不可能的任务变为可能</a>
 </h2>
 <p>国民党主席、总统候选人朱立伦在台北接受BBC中文网专访时承认，国民党的选情比较低迷，但表示，将尽最大的努力，争取那些尚未决定的选民支持。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151204_china_guangdong_rights_ngo" target="bbc-mirror">广东四个劳工维权非政府组织遭“打压”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>在周四瑞士警方拘捕两名国际足联（FIFA）副主席之后，华盛顿司法部公布新的起诉书，指控包括巴西足协主席在内的16名足球官员。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151203_tech_linkedin_hackers" target="bbc-mirror">网络安全调查：黑客盯上“领英”用户</a>
 </h2>
