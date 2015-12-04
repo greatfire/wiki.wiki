@@ -21,7 +21,7 @@
 </h2>
 <p>这个名为乘客姓名记录（PNR）的系统里可以查询到航空乘客的姓名、联系方式和信用卡等信息。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_un_north_korea_human_rights" target="bbc-mirror">联合国安理会将讨论朝鲜人权 中国反对</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国庆祝“宪法日”之际，作家傅志彬因出版销售《洗脑的历史》一书被有罪入狱。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_uk_syria_cameron" target="bbc-mirror">英首相：空袭IS对政治解决叙问题有利</a>
 </h2>
