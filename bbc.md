@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_un_north_korea_human_rights" target="bbc-mirror">联合国安理会将讨论朝鲜人权 中国反对</a>
+</h2>
+<p>美国驻联合国大使萨曼莎·鲍尔（Samantha Power）说，只要朝鲜继续侵犯人权，安理会对此表达关注是“关键”的举动。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_belgium_new_suspects" target="bbc-mirror">巴黎袭击：警察正在寻找两名新的嫌疑人</a>
+</h2>
+<p>这两人“携带武器而且十分危险”，据信，他们在9月份帮助萨拉赫旅行前往匈牙利。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151204_vid_china_lonely_parents" target="bbc-mirror">视频：谁负责中国“失独”子女父母养老问题</a>
 </h2>
 <p>据估计，这样的“失独”父母在中国大约有100，他们不但承受失去唯一孩子的痛苦，养老也成为问题。</p>
@@ -32,6 +44,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_us_california_shooter_is" target="bbc-mirror">加州枪击凶手曾“宣誓效忠‘伊斯兰国’”</a>
 </h2>
 <p>美国媒体引用官员的话说，27岁的塔什芬·马利克（Tashfeen Malik）曾在脸书上以一个不同的帐户做出此举。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_us_california_shooter_is" target="bbc-mirror">美国警方以“恐怖主义行为”调查加州枪击案</a>
+</h2>
+<p>美国媒体此前报道说，本周加州袭击案中的女性枪手曾在社交媒体脸书上对“伊斯兰国”的领导人巴格达迪（Abu Bakr al-Baghdadi）宣誓效忠。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -57,7 +75,7 @@
 </h2>
 <p>非洲系列- 中国移民能否融入非洲？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_thailand_is_russia" target="bbc-mirror">“伊斯兰国”策划“袭击在泰国的俄国人”</a>
 </h2>
@@ -118,24 +136,6 @@
 <p>埃及安全官员称，埃及开罗一家餐馆周五遭燃烧弹袭击。官员称，袭击者是被该餐馆开除的一名雇员。该餐馆位于开罗市中心的Agouza区。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151204_uk_brimstone_missile" target="bbc-mirror">“硫磺”：皇家空军钟爱的精确制导导弹</a>
-</h2>
-<p>英国开始空袭叙利亚境内的“伊斯兰国”极端组织；各方聚焦皇家空军当世“最精确”的“硫磺”制导空地导弹。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151204_fooc_legacy" target="bbc-mirror">记者来鸿：难忘英伦范的地中海明珠</a>
-</h2>
-<p>红邮筒、电话亭……虽然早就不再是英属殖民地，但马耳他人对英国、特别是女王仍有深厚感情。不过，钟爱英式早餐利大于弊。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_lyft_didikuaidi" target="bbc-mirror">莱福特与滴滴快的等结成联盟 对抗优步</a>
-</h2>
-<p>美国搭车软件公司莱福特（Lyft）宣布与全球四家公司结成联盟来应对其对手优步（Uber）的竞争。莱福特明年将与来自中国的滴滴快的、印度的Ola和覆盖东南亚地区的打车软件GrabTaxi形成合作。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
