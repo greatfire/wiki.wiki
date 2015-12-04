@@ -140,7 +140,7 @@
 </h2>
 <p>天宇博物馆内藏有超1100件恐龙化石，还有大量鸟类标本和其他遗骸化石，吸引了世界古生物学家的关注。但在繁荣背后，仿造品、非法交易等给中国化石的未来蒙上了阴影。                Gilles Sabrie for The New York Times                天宇自然博物馆入口处的恐龙骨骼化石。根据吉尼斯世界纪录，该博物馆是世上最大的恐龙博物馆。                                    Gilles Sabrie for The New York Times                    天宇自然博物馆馆长兼创办人郑晓廷，...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151203/cc03climate-voices/" target="nyt-mirror">巴黎气候大会，中国读者有话说</a>
 </h2>
