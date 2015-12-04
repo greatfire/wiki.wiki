@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_world_zuckerberg_defence" target="bbc-mirror">裸捐被质疑 扎克伯格称没获得税收利益</a>
+</h2>
+<p>社交网站公司Facebook首席执行官马克·扎克伯格表示，他与妻子新设立的慈善项目是一家有限责任公司，不会从中获得税收优惠。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151204_vid_chinese_in_africa" target="bbc-mirror">视频：非洲系列- 中国移民能否融入非洲？</a>
 </h2>
 <p>非洲系列- 中国移民能否融入非洲？</p>
@@ -35,6 +41,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151204_pic_climatechange" target="bbc-mirror">图辑：巴黎气候大会五彩缤纷的科技文化</a>
+</h2>
+<p>11月30日至12月11日在巴黎举行的联合国气候大会上，各国家和地区纷纷展示自己的科技和文化。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151204_britain_focus_organ_wales" target="bbc-mirror">漫话英伦：假定你同意捐献器官</a>
 </h2>
 <p>从12月1日起，英国威尔士居民，凡没有特别注册声明死后不愿捐献器官者，都被假定同意捐献器官。</p>
@@ -45,19 +57,19 @@
 </h2>
 <p>中国国家主席习近平出席中非合作论坛峰会之际，英国报章点出两国经济合作前景的不确定因素。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_germany_vote_syria" target="bbc-mirror">德议会投票支持军事参与打击“伊斯兰国”</a>
 </h2>
 <p>德国议会投票表决支持军事参与打击叙利亚的“伊斯兰国”极端组织，将向该地区派出一架旋风侦察机，一艘护卫舰和1200人的部队。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_germany_vote_syria" target="bbc-mirror">德国议会批准派兵参与打击“伊斯兰国”</a>
 </h2>
 <p>德国议会投票表决支持军事参与打击叙利亚的“伊斯兰国”极端组织。 德国军方将派遣1200人、6架旋风式侦察机、加油机，以及一艘护卫舰。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_8_wrong_ideas_syria_is" target="bbc-mirror">分析：英打击“伊斯兰国”的8个评论误区</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_denmark_eu_rules_vote" target="bbc-mirror">丹麦公投：选民对与欧盟司法紧密合作说“不”</a>
 </h2>
 <p>据丹麦就是否加强与欧盟司法合作的全民公投结果显示，多数民众在公投中选择了“反对”票。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_salvador_taiwan_flores_perez" target="bbc-mirror">萨尔瓦多前总统涉台湾捐款案将受审</a>
-</h2>
-<p>萨尔瓦多法官裁定前总统弗朗西斯科‧弗洛雷斯Francisco Flores Pérez收受台湾捐款涉及诈欺、非法图利、屡传不到等罪名成立，宣布将对其进行正式审判。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_fifa_corruption_usa_new_charges" target="bbc-mirror">FIFA丑闻：美国再起诉16名官员</a>
-</h2>
-<p>在周四瑞士警方拘捕两名国际足联（FIFA）副主席之后，华盛顿司法部公布新的起诉书，指控包括巴西足协主席在内的16名足球官员。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
