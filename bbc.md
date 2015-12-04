@@ -27,7 +27,7 @@
 </h2>
 <p>这两人“携带武器而且十分危险”，据信，他们在9月份帮助萨拉赫旅行前往匈牙利。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151204_vid_china_lonely_parents" target="bbc-mirror">视频：谁负责中国“失独”子女父母养老问题</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>伦敦一个自称是毛泽东主义者的信仰组织领袖被认定对被囚禁的女性使用暴力、恐吓和性侵犯。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_us_california_shooter_is" target="bbc-mirror">加州枪击凶手曾“宣誓效忠‘伊斯兰国’”</a>
 </h2>
