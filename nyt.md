@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151204/c04farook/" target="nyt-mirror">加州枪案：夫妇疑凶初为父母，动机成谜</a>
+</h2>
+<p>屠杀发生当天，法鲁克夫妇把孩子交给奶奶，托辞去医院。傍晚时分，两人全副武装闯入圣贝纳迪诺一家社会服务中心，打死至少14人。他们在随后与警方枪战中被击毙。                Matt Masin/The Orange County Register, via Associated Press                周三晚间，洛杉矶，嫌疑人赛义德·法鲁克的姻亲法尔汉·汗在新闻发布会上谴责圣贝纳迪诺的枪击事件。                                    California Department of Motor Vehicles           ...</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151204/c04lyft/" target="nyt-mirror">滴滴快的与国际同业合作挑战优步</a>
 </h2>
 <p>美国的Lyft与亚洲的GrabTaxi、Ola和滴滴快的宣布结成联盟，联手扩展国际市场，剑指世界最大的叫车公司优步。滴滴快的借此进入合作伙伴的市场。                Stephen Yang for The New York Times                早前的9月，Lyft联合创始人、总裁约翰·齐默尔和滴滴快的总裁柳青宣布合作。                由叫车公司组成的全球反优步联盟正式成立。周二，总部在美国的叫车初创公司Lyft宣布，与亚洲最大的三家叫车公司GrabTaxi、Ola和滴滴快的结成联盟。通过合作，这几家公司能够在彼此所在的国家开展业务，以新的途...</p>
@@ -38,7 +44,7 @@
 </h2>
 <p>艺术展《姦：性别暴力伤害的文化符号》原定于11月25日在北京开幕，却被取消。策展人认为应该让更多中国人认识到汉字和汉语言中的性别歧视。                Courtesy of Cui Guangxia                向承美系列作品“女娲复苏”中的一张照片，它描绘了中国女性的从属地位，尽管中国神话中创造人类的女神女娲曾经备受尊敬。该照片原定在艺术展《姦：性别暴力伤害的文化符号》中展出，但该艺术展已被取消。                北京——如果英文中表示“强奸”(rape)、“亵渎”(defilement)、“通奸”(adultery)等意思的词是三个“女”字(...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151203/c04pollution/" target="nyt-mirror">中国将升级燃煤电厂，目标5年内污染排放量降6成</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151202/c02ham/" target="nyt-mirror">中国餐桌新宠：吃橡果的猪和伊比利亚火腿</a>
 </h2>
 <p>由于用橡果喂养猪，西班牙伊比利亚猪肉腌成的火腿带有甜美的坚果风味，口感独特。热爱猪肉类产品的中国食客热烈追捧高级火腿，而内地食品安全问题也让他们更信任进口货。                Laura Leon for The New York Times                在哈武戈的5J火腿公司，伊比利亚火腿悬挂在地窖顶部。一条最顶级的5J腌火腿——重约18磅（约合8千克)——在西班牙的售价大约为670美元（约合4300元人民币)。这个价格在美国还要翻上一番。单单一条5J牌最高档的腌火腿——重达18磅（约合8千克)——在西班牙的售价大约为670美元（约合4300元人民币)。（这个...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151202/c02zuckerberg/" target="nyt-mirror">扎克伯格夫妇承诺捐赠99%Facebook股份</a>
-</h2>
-<p>承诺在一封扎克伯格夫妇致新生女儿麦克斯的公开信中做出，所涉及股票目前的市值为450亿美元。扎克伯格夫妇说这笔钱将用于支持教育、医疗和社区建设。                Facebook, via Agence France-Presse — Getty Images                Facebook首席执行官马克·扎克伯格和妻子普莉希拉·陈、女儿麦克斯。                旧金山——本周二，Facebook联合创始人暨首席执行官马克·扎克伯格(Mark Zuckerberg)宣布，他和妻子将把“我们一生中”99%的Facebook股票用于慈善事业；这些股票目前市...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
