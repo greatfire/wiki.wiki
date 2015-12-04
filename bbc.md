@@ -39,7 +39,7 @@
 </h2>
 <p>一份递交给巴基斯坦法庭的申请书指，英国皇室王冠上一颗著名的钻石属于旧印度城邦的历史遗物，要求将其归还。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151204_taiwan_elections_kmt_eric_chu" target="bbc-mirror">朱立伦：要让不可能的任务变为可能</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>网络安全公司赛门铁克（Symantec）在近期的一份调查报告中揭露了在该社交网站上几十个假帐户。他们的袭击目标针对不同行业的从业人员。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_hungaria_quota_court" target="bbc-mirror">匈牙利法庭申诉 反对欧盟难民分配计划</a>
 </h2>
