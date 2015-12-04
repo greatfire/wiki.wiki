@@ -17,6 +17,128 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HHIw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国联邦议会将就叙利亚军事行动进行表决</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)联邦内阁本周二刚刚决定要派兵参与打击"伊斯兰国"的军事行动；而在周五上午，联邦议会就要对该提案进行表决。议员们只有不到三天时间来讨论德国是否应当派出1200名士兵以及侦察机、空中加油机、护卫舰前往中东。</p>
+<p>
+目前，执政的联盟党与社民党在联邦议会掌握着大约八成议席，外界预测执政党团内的绝大多数议员都会投赞成票。在野的绿党以及左翼党则都已经表示要投反对票，不过他们的反对理由并不相同：左翼党从原则上反对派兵，他们认为军事行动会带来难以估量的风险；而绿党则认为派兵的决定太过仓促，而且德国对于军事行动也缺乏相应的战略。绿党已经申请暂缓周五的表决程序，不过面对执政党团的压倒性多数，这一申请并不会起到什么作用。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18894434/18888969" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18888969_404,00.jpg" alt="Deutschland Bundestag Debatte zum Syrien-Einsatz der Bundeswehr" title="联邦议会从周三起就开始磋商派兵打击“伊斯兰国”事宜。图为外长施泰因迈尔以及国防部长冯·德·莱恩。"></a>
+<p>联邦议会从周三起就开始磋商派兵打击“伊斯兰国”事宜。图为外长施泰因迈尔以及国防部长冯·德·莱恩。</p>
+</div> <p>
+按照联邦内阁周二作出的决定，联邦国防军的一艘护卫舰将前往地中海东岸，为正在对"伊斯兰国"进行空袭行动的法国"戴高乐号"航母护航；6架"狂风"侦察机则将进驻土耳其南部的北约基地。土耳其外交圈内人士透露，届时该基地内将总共入驻约550名德军人员。</p>
+<p>
+联邦国防军的一支先遣队已经在上周末参访了这一名为Incirlik的基地。该基地距离叙利亚边境仅约100公里。自今年夏天起，美国空军也使用该基地发起对叙利亚境内"伊斯兰国"武装人员的空袭行动。美军目前在该基地驻有24架战斗机以及无人飞机。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%86%9B%E6%97%8B%E9%A3%8E%E4%BE%A6%E5%AF%9F%E6%9C%BA%E8%83%BD%E8%B5%B7%E9%A3%9E%E7%9A%84%E4%B8%8D%E5%88%B0%E4%B8%80%E5%8D%8A/a-18888081" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德军“狂风”侦察机能起飞的不到一半</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>按照德国内阁周二批准的计划，德军将参与打击IS的军事行动。但国防部报告指出，联邦国防军装备有严重问题，而且无望在近期得到改进。 (02.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E7%BA%A6%E8%AE%A1%E5%88%92%E6%8F%90%E9%AB%98%E5%9C%9F%E8%80%B3%E5%85%B6%E7%9A%84%E7%A9%BA%E9%98%B2%E8%83%BD%E5%8A%9B/a-18887771" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北约计划提高土耳其的空防能力</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>布鲁塞尔的北约外长会议决定帮助土耳其提高空中防御能力，但没有公布具体内容并称，此举同安卡拉上周击落一架俄罗斯战机没有丝毫联系。 (01.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%86%85%E9%98%81%E5%87%86%E8%AE%B8%E8%81%94%E9%82%A6%E5%9B%BD%E9%98%B2%E5%86%9B%E5%87%BA%E5%85%B5%E6%89%93%E5%87%BBis/a-18886594" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国内阁准许联邦国防军出兵打击IS</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国内阁批准德国联邦国防军参与在叙利亚和伊拉克打击极端恐怖组织“伊斯兰国”的军事行动。本周三，该使命还需要经过联邦议院的批准。 (01.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E6%94%BF%E5%BA%9C%E6%AC%B2%E5%86%9B%E4%BA%8B%E5%8F%82%E4%B8%8E%E6%89%93%E5%87%BBis-%E5%9C%A8%E9%87%8E%E5%85%9A%E4%B8%8D%E4%B9%B0%E8%B4%A6/a-18880291" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德政府欲军事参与打击“IS” 在野党不买账</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>联邦德国总理默克尔称，只能用军事手段才能战胜“伊斯兰国”，并许诺向盟友提供军事支持。这一政策遭致在野党批评。 (27.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%B0%86%E6%B4%BE%E7%8B%82%E9%A3%8E%E4%BE%A6%E5%AF%9F%E6%88%98%E6%9C%BA%E5%8F%82%E4%B8%8E%E6%89%93%E5%87%BB%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD/a-18878685" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国将派狂风侦察战机参与打击"伊斯兰国"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国国防部长冯·德·莱恩周日在联盟党、社民党议会党团召开特别会议后表示，联邦政府做出“艰难但正确且必要的决定”：联邦国防军派遣狂风侦察战机参与打击恐怖组织"伊斯兰国"的军事行动。 (26.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>大多数德国民众支持派兵</b></p>
+<p>
+一旦联邦议会予以批准，两架"狂风"侦察机将在下星期就入驻土耳其的北约基地；此外，德国空军的一架空中加油机也将使用该基地。德国国防部长冯·德·莱恩(Ursula von der Leyen)已经在周四下午与土耳其国防部长耶尔马兹(Ismet Yilmaz)就此进行了磋商。</p>
+<p>
+而在周四夜间，德国电视一台公布了最新的抽样民意调查结果。民调显示，58%的德国民众支持德国派兵参与针对"伊斯兰国"的军事行动。在具体的参与形式上，59%的民众认为应当派出侦察机以及空中加油机，34%的受访者认为还应该对"伊斯兰国"武装分子进行直接的空袭。认为应当派出地面部队的民众则只有22%。与此同时，63%的民众也认为，随着德国派兵参与打击"伊斯兰国"，德国将面临更多的恐怖主义威胁。</p>
+<p>
+<b>潘基文：有望很快实现停火</b></p>
+<p>
+联合国秘书长潘基文则对媒体表示，叙利亚有望很快实现停火。他说，和平进程已经开启，希望各方能够达成全国性的停火协议，"最好在2016年1月就能实现。"</p>
+<p>
+今年11月，17个国家的代表已经在维也纳召开了叙利亚问题国际会议，就叙利亚冲突的和平解决方案达成了共识：和平谈判应在1月启动，并且在18个月内组建过渡政府。各国代表本月中旬还将在纽约再召开一次叙利亚问题国际会议。</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HHIv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国计划向污染大户"索赔"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周四晚间（12月3日）中国国务院办公厅在其网站公布了《生态环境损害赔偿制度改革试点方案》。按照计划，2015至2017年将在中国部分省份选择改革试点，实行损害赔偿制度。2018年开始，在全国范围内试行。该计划针对的企业包括对水、空气、土壤、植物和动物造成环境污染损害的企业及责任人。</p>
+<p>
+由中国当局批准并已在政府注册至少五年的环保组织将对污染企业及责任者进行法律诉讼。</p>
+<p>
+官方媒体引述该计划负责人的表述称，根据中国现行《民事诉讼法》和《环保法》规定，"符合条件"的社会组织才能提起环境公益诉讼。也就是说，未经注册的民间环保组织无法参与对污染企业的诉讼。</p>
+<p>
+这位负责人还承认，建立生态环境损失赔偿制度需要从立法上对环境损害赔偿的范围、责任主体等细节进行评估，但目前立法条件还不成熟。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18894433/18883500" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18883500_401,00.jpg" alt="China Smog in Peking" title="橙色预警下的北京"></a>
+<p>橙色预警下的北京</p>
+</div> <p>
+<b>污染大户超标成常态</b></p>
+<p>
+中国的高污染水平已经在中国引起了广泛的社会动荡，成为国家领导层关注的重点议题。环保人士表示，一些"污染大户"早就超出了政府对污染物的排放限制，已成为司空见惯的常态。</p>
+<p>
+政府制定的新计划也引发了社交媒体上的讨论。有网民说，"企业污染、群众受害、政府买单"的困局是老问题。</p>
+<p>
+还有人提议，"应该对所有私家车征收污染补偿费，以补偿无车而受污染之害的人。"</p>
+<p>
+也有人表示，"首先要追究企业法人的刑责，不要什么事情罚款了之，如果企业排污不严惩责任人，而只是罚款，会严重影响企业员工的利益和企业发展所需资金，一定要严惩企业责任人和当地政府主要领导。"</p>
+<p>
+本周，首都北京遭遇令人"窒息"的严重雾霾，当局发布"橙色"预警，仅次于最高级别"红色"预警。当局采取关闭高速公路，暂停工厂、工地作业，并建议市民留在室内，避免外出。</p>
+<p>
+而这一切正值巴黎气候大会的召开。周三（12月3日）中国政府在与会后表态，中国的电力行业将于2020年前，削减主要的污染排放。</p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HHF8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲央行新决定：债券继续购 存款遭惩处</a>
 </h2>
 <p>
@@ -854,78 +976,6 @@ QS表示，纵使巴黎受上月中恐怖袭撃的阴霾笼罩，但由于这城
 来自外交官和石油企业的消息称，国际能源问题律师将仔细分析最后裁决是否对菲律宾和越南在争议海域的权利作出明确划分。</p>
 <p>
 越南支持马尼拉向国际仲裁法院提起南中国海诉讼，但没有对中国采取单独法律行动。印尼安全负责人上个月表示，雅加达可能因"９段线"问题将北京告上法庭。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HFnO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德失业人数创新低  明年前景不容乐观</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国联邦劳动局局长维泽（Frank-Jürgen Weise）周二宣布，德国11月份的失业率保持在6%，失业总人数为263.3万，创下24年以来的新低。两德统一后，只有1991年6月的失业人数低于这一数字。专家们几乎都认为，在可预见的时间里，这个数字应该不会再下降了。</p>
-<p>
-德新社报道称，虽然未来几年里，德国也不会面临真正的就业危机，但是失业人数可能会在今后多年内持续上升。联邦政府在其最新通过的养老金保险报告中指出，2018年，失业人数就可能再次超过300万。而2019年，这一数字甚至可能达到310万。</p>
-<p>
-纽伦堡就业市场与职业研究所(IAB)预计，明年就可能会再次出现失业率上升的趋势。经历多年不断下降的失业率后，这个联邦劳动局的智库首次预计，2016年失业人数可能会增加7万。</p>
-<p>
-<b>不容小觑的难民失业率</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18888634/18887555" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18887555_404,00.jpg" alt="Berlin Lageso Flüchtlinge Polizei" title="“很多人会先登记为失业者，之后就取决于难民多快能找到工作”"></a>
-<p>“很多人会先登记为失业者，之后就取决于难民多快能找到工作”</p>
-</div>
-<p>据纽伦堡就业市场与职业研究所的估计，经济发展势头虽然依旧强劲，足以避免造成另外六万人失业，但是鉴于明年就已不容忽视的难民失业率，这样的算盘可能就打不响了。该研究所"预测和结构分析部门"的负责人韦伯（Enzo Weber）预计，总共将有7万失业者加入2015年280万的“失业大军”。韦伯补充说："届时这个人数还不会封顶。"</p>
-<p>
-预计今明年将有两百万难民抵达德国，基于这个数字，韦伯估计，明年将有38万达到就业年龄、来自难民来源国的移民来到德国。2018年前这个数字会上升到64万。韦伯介绍，很多人会先登记为失业者，之后就取决于难民多快能找到工作。</p>
-<p>
-<b>"并非危机现象"</b></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18888634/18726737" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18726737_404,00.jpg" alt="Deutschland PK Frank-Jürgen Weise Bundesamt für Migration und Flüchtlinge" title="德国联邦劳动局局长维泽"></a>
-<p>德国联邦劳动局局长维泽</p>
-</div>
-<p>专家认为，这一预计持续走高的失业率并非危机现象，而是德国就业市场内在矛盾不断增长的体现。因为，市场和经济发展研究人员预计，未来稳健的经济发展势头将继续创造新的工作岗位。纽伦堡就业市场与职业研究所估计，仅明年一年就会新增25万就业人员。但是现在就已经有很多失业者不能胜任的岗位，因为他们缺少相应的学校和职业教育。</p>
-<p>
-明年，德国依旧会创造许多需要有专业技能的岗位。纽伦堡就业市场与职业研究所指出，企业服务行业的人才需求量的增幅最大，所需人才包括企业咨询师、广告代理商、税务顾问、建筑师、审计师和市场调研人员等。另外，建筑行业也会新聘不少专业人员。就业市场的研究人员还称，鉴于难民人数的上升，拥有较少技能的人员也有相应的就业机会：数月以来，保安和门卫的需求量也在不断增加。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HFjL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伦敦民众示威 反对英国空袭叙利亚</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在伦敦下院就空袭叙利亚"伊斯兰国"的计划进行表决的前夜，大约4000人再次在伦敦举行示威，反对英国对"伊斯兰国"圣战者民兵进行空袭。示威者高呼
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E6%9C%89%E6%88%90%E6%95%88/a-18379711">"停止战争"</a>
-"不要轰炸叙利亚"和"停止战争"等口号，从伦敦市中心的议会所在地游行至执政的保守党以及反对党工党的总部大楼。</p>
-<p>
-一名示威组织者表示："我们来这里只是为了说不要轰炸叙利亚。"反对者认为，2001年对阿富汗，2003年对伊拉克以及211年对利比亚的空袭都以失败告终。上周六（11月28日），就曾有大约5000人在伦敦举行示威，反对首相卡梅隆（David Cameron ）派遣英国军队参加对叙利亚空袭行动的计划。</p>
-<p>
-<b>空袭计划有望获得广泛支持</b></p>
-<p>
-周一(11月30日)，英国工党新任主席科宾（Jeremy Corbyn）取消了工党议会党团内统一投票的义务。因此，这一次卡梅隆可以期待其计划获得广泛支持。在伊拉克，英国已经加入以美国为首的
-<a href="http://dw.com/zh/%E5%A4%9A%E5%9B%BD%E8%81%94%E5%86%9B%E7%A9%BA%E8%A2%AD%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E7%82%BC%E6%B2%B9%E8%AE%BE%E6%96%BD/a-17955489">盟军部队对"伊斯兰国"的空袭行动</a>
-。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18888383/18779770" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18779770_401,00.jpg" alt="Irak Luftangriff Anti IS-Koalition " title="反“伊斯兰国”联盟空袭该组织伊拉克境内目标"></a>
-<p>反“伊斯兰国”联盟空袭该组织伊拉克境内目标</p>
-</div> <p>
-2013年8月，伦敦议会曾拒绝卡梅隆首相向叙利亚派兵的计划。11月13日"伊斯兰国"武装分子制造的巴黎袭击事件无疑导致了气氛的变化。法国总统奥朗德力图扩大和加强反"伊斯兰国"国际联盟。他在周五呼吁英国议员对
-<a href="http://dw.com/zh/%E5%A4%9A%E5%9B%BD%E8%81%94%E7%9B%9F%E9%83%A8%E9%95%BF%E7%A3%8B%E5%95%86%E6%89%93%E5%87%BB%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E6%88%98%E7%95%A5/a-18107976">打击"伊斯兰国"的军事行动</a>
-给予支持。</p>
 
 </p>
 <p>
