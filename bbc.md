@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151204_balachrishnan_cult" target="bbc-mirror">英国一个信仰组织的领导人因性侵获罪</a>
+</h2>
+<p>伦敦一个自称是毛泽东主义者的信仰组织领袖被认定对被囚禁的女性使用暴力、恐吓和性侵犯。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_us_california_shooter_is" target="bbc-mirror">加州枪击凶手曾“宣誓效忠‘伊斯兰国’”</a>
 </h2>
 <p>美国媒体引用官员的话说，27岁的塔什芬·马利克（Tashfeen Malik）曾在脸书上以一个不同的帐户做出此举。</p>
@@ -69,19 +75,19 @@
 </h2>
 <p>中国国家主席习近平出席中非合作论坛峰会之际，英国报章点出两国经济合作前景的不确定因素。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_germany_vote_syria" target="bbc-mirror">德议会投票支持军事参与打击“伊斯兰国”</a>
 </h2>
 <p>德国议会投票表决支持军事参与打击叙利亚的“伊斯兰国”极端组织，将向该地区派出一架旋风侦察机，一艘护卫舰和1200人的部队。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_germany_vote_syria" target="bbc-mirror">德国议会批准派兵参与打击“伊斯兰国”</a>
 </h2>
 <p>德国议会投票表决支持军事参与打击叙利亚的“伊斯兰国”极端组织。 德国军方将派遣1200人、6架旋风式侦察机、加油机，以及一艘护卫舰。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_8_wrong_ideas_syria_is" target="bbc-mirror">分析：英打击“伊斯兰国”的8个评论误区</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>一份递交给巴基斯坦法庭的申请书指，英国皇室王冠上一颗著名的钻石属于旧印度城邦的历史遗物，要求将其归还。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151204_taiwan_elections_kmt_eric_chu" target="bbc-mirror">朱立伦：要让不可能的任务变为可能</a>
-</h2>
-<p>国民党主席、总统候选人朱立伦在台北接受BBC中文网专访时承认，国民党的选情比较低迷，但表示，将尽最大的努力，争取那些尚未决定的选民支持。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
