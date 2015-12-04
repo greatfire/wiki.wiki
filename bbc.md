@@ -21,7 +21,7 @@
 </h2>
 <p>美国媒体引用官员的话说，27岁的塔什芬·马利克（Tashfeen Malik）曾在脸书上以一个不同的帐户做出此举。</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151204_china_author_jail" target="bbc-mirror">中国作家傅志彬因“洗脑”一书被判入狱</a>
 </h2>
