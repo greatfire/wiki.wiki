@@ -51,7 +51,7 @@
 </h2>
 <p>泰国警方说，他们接到来自莫斯科的情报，说有10名来自叙利亚的伊斯兰国分子已潜入泰国准备袭击当地的俄国人。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151204_pic_climatechange" target="bbc-mirror">图辑：巴黎气候大会五彩缤纷的科技文化</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>BBC中东事务分析员蒂姆·伊顿分析网络上有关英国打击叙利亚境内“伊斯兰国”极端组织的评论误区。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_xijinping_china_africa" target="bbc-mirror">中非峰会开幕 习近平承诺600亿美元投资</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>国民党主席、总统候选人朱立伦在台北接受BBC中文网专访时承认，国民党的选情比较低迷，但表示，将尽最大的努力，争取那些尚未决定的选民支持。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
