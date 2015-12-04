@@ -17,6 +17,52 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HHlV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：中国与非洲的一拍即合</a>
+</h2>
+<p>
+<div>
+（德国之声中文网）中国国家主席、中共总书记习近平这次令人吃惊地花了很多时间，用于走访非洲多个国家。周二，习近平对津巴布韦进行了上任以来的首次访问。他和津巴布韦总统穆加贝一道签署了有关新的基础设施建设项目的合作协议。91岁的穆加贝因为在人权领域的劣迹而在西方备受唾弃。</div>
+<div>
+其实目前中国就已经是津巴布韦最主要的投资国。去年双边贸易总额达到12.4亿美元，比前一年增长了13%。</div>
+<div>
+周三，习近平继续启程前往比勒陀利亚。中国与南非之间的经济合作未来也将得到扩展。两国计划的新合作项目总规模达到61亿欧元。其中，中国国家开发银行许诺向南非国家电力公司（Eskom）提供5亿美元的贷款。从国内生产总值来看，南非是非洲大陆第二大国民经济体，仅次于尼日利亚。然而该国的经济目前疲弱不堪，导致中国与南非之间的年贸易总额也不过在190亿美元左右而已。</div>
+<div>
+<strong>经济萧条也要投资</strong>
+</div>
+<div>
+中国经济目前也面临增长乏力的问题。不过，在中非峰会在约翰内斯堡举行之前，习近平已经明确发出信号，作为中国的盟友，非洲无需对此担忧。在今年上半年，由于中国经济动力不足，中国对非洲的直接投资比去年同期锐减了40%。</div>
+<div>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101356/c-18896205/18561289" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18561289_404,00.jpg" alt="Frank Sieren *PROVISORISCH*" title="德国之声专栏作者泽林"></a>
+<p>德国之声专栏作者泽林</p>
+</div>然而，中国人深知，非洲是一个增长速度远超西方世界的大陆。到2025年，非洲人口就将占到全球总人口的五分之一。这不仅仅意味着越来越多的人将会摆脱贫穷，而且更重要的是，非洲目前据估测总共3亿户家庭中，有三分之二届时将具备一定的购买力。对于一直将非洲视为机遇的中国人来说，上述预测数据简直就是天作之合。</div>
+<div>
+现在中国产品在非洲就已经很受欢迎。在过去几年中，中国还额外加大了对基础设施建设领域的投资。效仿自己国内的交通模式，中国希望通过铁路、公路和桥梁将非洲沿海地区和内陆地区联系贯通起来，这样中国建筑业和制造业的过剩产能就可以得到输出。包括从中国东南沿海穿过南中国海和印度洋直到非洲的所谓“海上丝绸之路”，也是遵循这一目标。</div>
+<div>
+对于那些之前希冀能够借中国经济疲软之机到非洲填补空缺、占据市场一席之地的德国乃至欧洲企业来说，这可是个坏消息。</div>
+<div>
+<strong>非洲人自有选择</strong>
+</div>
+<div>
+非洲各国政府可以自己选择合作的对象。他们可以和西方合作，但是西方政府常常会把改善人权和民主作为提供资金和技术的前提条件。他们也可以选择和北京合作，中国不但不会提这些条件，而且还会以更大的规模在非洲进行投资。在两者之间选择的结果，是不难猜测的。至于我们西方人如何看待这样的选择，是否认为它具有合理性和可持续性，如今对于非洲来说已经不像过去那么重要了。中国和非洲国家作为各自具有独立主权的主体，有权作出决定，无需询问西方国家的意见。</div>
+<div>
+北京在非洲的利益自然不仅仅具有经济属性。习近平许诺非盟，将为其提供1亿美元，帮助其组建一支新的危机反应部队。在东非国家吉布提，中国也有意设立其第一个海外军事基地。法国、日本和美国都已经在那里拥有军事基地。而随着上述安全合作承诺的作出，中国和非洲在军事领域又走得更近了一步。</div>
+<div>
+<strong>德国之声专栏作者泽林在北京生活了20多年。</strong>
+</div>
+<div>
+<strong>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong>
+</div>
+
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HHhc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：北京如何刁难一名法国女记者</a>
 </h2>
 <p>
@@ -304,7 +350,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HHPr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美军将向女兵开放所有作战兵种</a>
 </h2>
@@ -321,7 +367,7 @@
 自1957年以来，美国军事院校开始招收女生。1993年以来，女兵被允许驾驶战斗机，以及在战斗舰艇上服役。2013年初，美国国防部取消了此前不准女性参与地面作战的规定。到2016年初，军队有一个过渡期，在期限内必须制定出新的规则。现在这个新规则需要得到修订。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HHLM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">开罗一夜总会发生袭击事件 多人死伤</a>
 </h2>
@@ -901,86 +947,6 @@ rechts
 瑞士司法机关透露，11月29日，美国司法部向瑞士方面提出要求逮捕安格尔-纳波特以及哈威特-巴内加斯。《纽约时报》报道称，这两名官员在世界杯南美预选赛的市场推广工作中涉嫌受贿。<br><br>
 瑞士当局表示，之所以是由美国方面提出引渡要求，是因为嫌疑人的部分犯罪行为是在美国境内商议的，而且赃款的支付也是通过美国的银行进行的。瑞士官方并没有对两名被捕高官的身份进行证实。<br><br>
 国际足联则发表书面声明，表示已经了解到了由美国司法部发起的这次拘捕行动。<br><br><strong>剩余执委照常开会</strong><br><br>
-总部位于苏黎世的国际足联周四上午依然按照原定计划召开执委会议。不过，被捕的高官以及被停职的布拉特、普拉蒂尼没能参加会议。国际足联的此次会议主要讨论对该机构的全面改革方案。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HGFG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞士警方又逮捕两名FIFA高官</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B8%83%E6%8B%89%E7%89%B92018%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E5%86%85%E5%AE%9A%E4%BF%84%E7%BD%97%E6%96%AF%E4%B8%BB%E5%8A%9E/a-18814730" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">布拉特：2018年世界杯内定俄罗斯主办</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>近来麻烦不断的国际足联主席布拉特发起“反攻”，指责英美因为申办世界杯不成而制造针对该组织的丑闻。他同时爆料，俄罗斯获得2018年世界杯主办权是幕后交易的结果。 (29.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E8%B6%B3%E8%81%94%E4%B8%BB%E5%B8%AD%E6%88%96%E6%99%9A%E8%8A%82%E9%9A%BE%E4%BF%9D/a-18743006" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国际足联主席或“晚节难保”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>继国际足联深陷一系列受贿丑闻之后，该组织再次遭遇“大地震”。曾经强大而不可一世的国际足联主席布拉特，在即将退位时却要面对司法机关的刑事调查。 (26.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B6%B3%E8%81%94%E5%86%8D%E9%9C%87%E8%8D%A1-%E5%B8%83%E6%8B%89%E7%89%B9%E6%99%AE%E6%8B%89%E8%92%82%E5%B0%BC%E5%9D%87%E8%A2%AB%E5%81%9C%E8%81%8C/a-18768183" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">足联再震荡： 布拉特、普拉蒂尼均被停职　</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>国际足联道德委员会决定，对国际足联主席布拉特和欧洲足联主席普拉蒂尼分别做出暂时停职90天的处理。国际足联道德委员会周四还宣布，国际足联秘书长瓦尔克也被停职。普拉蒂尼不服上诉。
-(08.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%80%E5%90%8Dfifa%E9%AB%98%E5%AE%98%E5%B7%B2%E8%A2%AB%E5%BC%95%E6%B8%A1%E8%87%B3%E7%BE%8E%E5%9B%BD/a-18590012" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">一名FIFA高官已被引渡至美国</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>国际足联丑闻的处理工作进入新的阶段。瑞士已将一位被捕的国际足联高层引渡到美国。不过瑞士司法部门并没有透露这名男子的具体身份。 (16.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E8%B6%B3%E8%81%94%E9%99%B7%E8%85%90%E8%B4%A5%E4%B8%91%E9%97%BB-%E4%B8%BB%E5%B8%AD%E5%B8%83%E6%8B%89%E7%89%B9%E5%AE%A3%E5%B8%83%E8%BE%9E%E8%81%8C/a-18492999" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国际足联陷腐败丑闻 主席布拉特宣布辞职</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周二晚间，刚刚连任不久的国际足联主席布拉特召开记者会，宣布辞去职务。 (02.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p> (德国之声中文网)瑞士检方已经在周四(12月3日)早间确认了这一消息。据德新社了解，被捕的两名官员系两名副主席，分别为来自巴拉圭的安格尔-纳波特(Juan Angel Napout)以及来自洪都拉斯的哈威特-巴内加斯(Alfredo Hawit Banegas)。目前，这两人都应美国司法机关的要求而被关押、等候引渡。他们被指控收受了数百万美元的贿赂。</p>
-<p>
-今年5月27日，瑞士警方已经应美国方面的请求逮捕了7名涉嫌腐败的国际足联高官。其中，副主席韦伯(Jeffrey Webb)以及执委玛利亚-马林(José Maria Marin)目前已经被引渡前往美国。而在5月29日，身处腐败丑闻中的国际足联再次选举布拉特(Joseph Blatter)为主席。不过，布拉特不久后宣布将辞职。而到了10月7日，他以及欧足联主席普拉蒂尼(Michel Platini)都被国际足联停职。</p>
-<p>
-<b>涉嫌受贿</b></p>
-<p>
-瑞士司法机关透露，11月29日，美国司法部向瑞士方面提出要求逮捕安格尔-纳波特以及哈威特-巴内加斯。《纽约时报》报道称，这两名官员在世界杯南美预选赛的市场推广工作中涉嫌受贿。</p>
-<p>
-瑞士当局表示，之所以是由美国方面提出引渡要求，是因为嫌疑人的部分犯罪行为是在美国境内商议的，而且赃款的支付也是通过美国的银行进行的。瑞士官方并没有对两名被捕高官的身份进行证实。</p>
-<p>
-国际足联则发表书面声明，表示已经了解到了由美国司法部发起的这次拘捕行动。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18890362/18890097" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18890097_404,00.jpg" alt="Schweiz FIFA Hauptquartier in Zürich" title="国际足联周四上午照常开会"></a>
-<p>国际足联周四上午照常开会</p>
-</div> <p>
-<b>剩余执委照常开会</b></p>
-<p>
 总部位于苏黎世的国际足联周四上午依然按照原定计划召开执委会议。不过，被捕的高官以及被停职的布拉特、普拉蒂尼没能参加会议。国际足联的此次会议主要讨论对该机构的全面改革方案。</p>
 </p>
 <p>
