@@ -69,7 +69,7 @@
 </h2>
 <p>社交网站公司Facebook首席执行官马克·扎克伯格表示，他与妻子新设立的慈善项目是一家有限责任公司，不会从中获得税收优惠。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151204_vid_chinese_in_africa" target="bbc-mirror">视频：非洲系列- 中国移民能否融入非洲？</a>
 </h2>
