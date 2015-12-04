@@ -21,7 +21,7 @@
 </h2>
 <p>有柔道黑带的俄罗斯总统普京似乎象征着柔道这项武术的两个要素：伪装和攻击。63岁的普京并不隐瞒要重振俄罗斯实力的雄心。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_shooting_explosives" target="bbc-mirror">美国枪击事件：凶手家藏有“武器库”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国今年大举在东非投资基建，私人企业也随之而来。中国与非洲国家互相都有期望，但是否都能愿望成真呢？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_nkorea_new_tunnel" target="bbc-mirror">美国智库：朝鲜开挖新隧道但无核试迹象</a>
 </h2>
