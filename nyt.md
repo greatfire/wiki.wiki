@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151204/c04lyft/" target="nyt-mirror">滴滴快的与国际同业合作挑战优步</a>
+</h2>
+<p>美国的Lyft与亚洲的GrabTaxi、Ola和滴滴快的宣布结成联盟，联手扩展国际市场，剑指世界最大的叫车公司优步。滴滴快的借此进入合作伙伴的市场。                Stephen Yang for The New York Times                早前的9月，Lyft联合创始人、总裁约翰·齐默尔和滴滴快的总裁柳青宣布合作。                由叫车公司组成的全球反优步联盟正式成立。周二，总部在美国的叫车初创公司Lyft宣布，与亚洲最大的三家叫车公司GrabTaxi、Ola和滴滴快的结成联盟。通过合作，这几家公司能够在彼此所在的国家开展业务，以新的途...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151204/c04chinajian/" target="nyt-mirror">汉字里的性别暴力与文化偏见</a>
 </h2>
 <p>艺术展《姦：性别暴力伤害的文化符号》原定于11月25日在北京开幕，却被取消。策展人认为应该让更多中国人认识到汉字和汉语言中的性别歧视。                Courtesy of Cui Guangxia                向承美系列作品“女娲复苏”中的一张照片，它描绘了中国女性的从属地位，尽管中国神话中创造人类的女神女娲曾经备受尊敬。该照片原定在艺术展《姦：性别暴力伤害的文化符号》中展出，但该艺术展已被取消。                北京——如果英文中表示“强奸”(rape)、“亵渎”(defilement)、“通奸”(adultery)等意思的词是三个“女”字(...</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151203/c04pollution/" target="nyt-mirror">中国将升级燃煤电厂，目标5年内污染排放量降6成</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151202/c02zuckerberg/" target="nyt-mirror">扎克伯格夫妇承诺捐赠99%Facebook股份</a>
 </h2>
 <p>承诺在一封扎克伯格夫妇致新生女儿麦克斯的公开信中做出，所涉及股票目前的市值为450亿美元。扎克伯格夫妇说这笔钱将用于支持教育、医疗和社区建设。                Facebook, via Agence France-Presse — Getty Images                Facebook首席执行官马克·扎克伯格和妻子普莉希拉·陈、女儿麦克斯。                旧金山——本周二，Facebook联合创始人暨首席执行官马克·扎克伯格(Mark Zuckerberg)宣布，他和妻子将把“我们一生中”99%的Facebook股票用于慈善事业；这些股票目前市...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151202/c02indonesia/" target="nyt-mirror">亚航空难调查：技术故障与人为失误导致坠机</a>
-</h2>
-<p>调查人员称，失事航班的方向舵控制系统发生故障，机组人员为修复问题重置系统，导致自动驾驶系统解除，最终客机失控。去年12月的这场空难导致机上162人全部遇难。                Achmad Ibrahim/Associated Press                今年1月，亚航QZ8501的一大块尾翼残骸。                印度尼西亚雅加达——调查人员周二表示，去年亚航客机在印度尼西亚附近坠毁的原因是技术故障，以及机组人员解决故障的尝试失败，而非天气恶劣。失事飞机是一架空客A320-200。2014年12月28日，飞机从印尼泗水起飞前往新加坡，不到一个小时后坠入...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
