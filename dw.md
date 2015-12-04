@@ -102,7 +102,7 @@
 <em>[摘编自其它媒体的内容，不代表德国之声的立场与观点]</em></p>
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HHkT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">CNN：加州枪击案的女袭击者曾宣布效忠“伊斯兰国”</a>
 </h2>
@@ -147,7 +147,7 @@
 王凡/雨涵（路透社/法新社）</p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HHP8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">穆加贝：习在做我们曾希望前殖民者做的事情</a>
 </h2>
@@ -278,7 +278,7 @@
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HHP8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平欲提升中非关系  承诺重金支持</a>
 </h2>
