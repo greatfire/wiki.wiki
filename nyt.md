@@ -128,7 +128,7 @@
 </h2>
 <p>对中国新娘来说，一对24K金的龙凤手镯可能是比钻石更满意的结婚礼物。但就算爱不持久，你也可以把黄金变现，总不吃亏。而今，珠宝商希望把亚洲人的传统黄金推向世界。                Lam Yik Fei for The New York Times                周大福的员工在店里摆放橱窗里的24K金首饰。这里是香港旺角的一家店。                                    Lam Yik Fei for The New York Times                    周大福的一件龙和孔雀样式的项链。               ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151203/c03china/" target="nyt-mirror">中国：窃取美雇员信息系商业犯罪，非政府行为</a>
 </h2>
