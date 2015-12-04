@@ -21,7 +21,7 @@
 </h2>
 <p>这个名为乘客姓名记录（PNR）的系统里可以查询到航空乘客的姓名、联系方式和信用卡等信息。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_un_north_korea_human_rights" target="bbc-mirror">联合国安理会将讨论朝鲜人权 中国反对</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>从12月1日起，英国威尔士居民，凡没有特别注册声明死后不愿捐献器官者，都被假定同意捐献器官。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151204_press_china_africa_academics" target="bbc-mirror">英媒：中国非洲投资前景·教育反腐整风</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>BBC中东事务分析员蒂姆·伊顿分析网络上有关英国打击叙利亚境内“伊斯兰国”极端组织的评论误区。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_xijinping_china_africa" target="bbc-mirror">中非峰会开幕 习近平承诺600亿美元投资</a>
 </h2>
