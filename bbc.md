@@ -27,7 +27,7 @@
 </h2>
 <p>美国驻联合国大使萨曼莎·鲍尔（Samantha Power）说，只要朝鲜继续侵犯人权，安理会对此表达关注是“关键”的举动。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_belgium_new_suspects" target="bbc-mirror">巴黎袭击：警察正在寻找两名新的嫌疑人</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>泰国警方说，他们接到来自莫斯科的情报，说有10名来自叙利亚的伊斯兰国分子已潜入泰国准备袭击当地的俄国人。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151204_pic_climatechange" target="bbc-mirror">图辑：巴黎气候大会五彩缤纷的科技文化</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>从12月1日起，英国威尔士居民，凡没有特别注册声明死后不愿捐献器官者，都被假定同意捐献器官。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151204_press_china_africa_academics" target="bbc-mirror">英媒：中国非洲投资前景·教育反腐整风</a>
 </h2>
