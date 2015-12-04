@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151204_taiwan_elections_kmt_eric_chu" target="bbc-mirror">朱立伦：要让不可能的任务变为可能</a>
+</h2>
+<p>国民党主席、总统候选人朱立伦在台北接受BBC中文网专访时承认，国民党的选情比较低迷，但表示，将尽最大的努力，争取那些尚未决定的选民支持。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151204_china_guangdong_rights_ngo" target="bbc-mirror">广东四个劳工维权非政府组织遭“打压”</a>
 </h2>
 <p>据中国维权网和自由亚洲电台3号（周四）报道，中国广东省4个关注劳工的非政府组织（NGO）遭到了警方“打压”，多名负责人被带走及失踪。其中4名人员在派出所做完笔录后获释，其余失联人员仍旧下落不明。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>网络安全公司赛门铁克（Symantec）在近期的一份调查报告中揭露了在该社交网站上几十个假帐户。他们的袭击目标针对不同行业的从业人员。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_hungaria_quota_court" target="bbc-mirror">匈牙利法庭申诉 反对欧盟难民分配计划</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151203_coc_drug_mayor" target="bbc-mirror">大家谈中国：吸毒市长争当“网红”没得用</a>
 </h2>
 <p>领导干部做人应该低调，而做事应该高调，在这个过程中，让人看到的是不少人游走在法律的边缘，但是却忘记了“天网恢恢疏而不漏”这样的说法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151203_fooc_north_korea_superpower" target="bbc-mirror">记者来鸿：朝鲜—举重强国怎样炼成的？</a>
-</h2>
-<p>短胳膊短腿身材理想？外人不知的训练秘诀？奖牌榜上称霸全球还不算，金正恩要在几年内把朝鲜打造成体育超级大国也有新举动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
