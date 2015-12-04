@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_koh-i-noor_diamond_petition" target="bbc-mirror">巴基斯坦律师要求英国归还“光之山”钻石</a>
+</h2>
+<p>一份递交给巴基斯坦法庭的申请书指，英国皇室王冠上一颗著名的钻石属于旧印度城邦的历史遗物，要求将其归还。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151204_taiwan_elections_kmt_eric_chu" target="bbc-mirror">朱立伦：要让不可能的任务变为可能</a>
 </h2>
 <p>国民党主席、总统候选人朱立伦在台北接受BBC中文网专访时承认，国民党的选情比较低迷，但表示，将尽最大的努力，争取那些尚未决定的选民支持。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>萨尔瓦多法官裁定前总统弗朗西斯科‧弗洛雷斯Francisco Flores Pérez收受台湾捐款涉及诈欺、非法图利、屡传不到等罪名成立，宣布将对其进行正式审判。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_fifa_corruption_usa_new_charges" target="bbc-mirror">FIFA丑闻：美国再起诉16名官员</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151203_pressreveiew_banned_book_tycoon_death" target="bbc-mirror">英媒：《走出帝制》被禁·中海油猝死案被查</a>
 </h2>
 <p>《金融时报》报道了清华教授秦晖新作《走出帝制》被禁以及中共当局调查中国海洋石油纪检组长张健伟猝死事件。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_oscar_murder_verdict" target="bbc-mirror">南非法院判决“刀锋战士”谋杀罪名成立</a>
-</h2>
-<p>南非最高上诉法院裁定，南非“刀锋战士”皮斯托瑞斯在其女友被杀案中犯有谋杀罪，推翻原先“过失杀人罪”的判决。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

@@ -32,7 +32,7 @@
       
       </p>
 <p>
-	<small> ============== 2分钟前</small>
+	<small> ============== 7分钟前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//guanzhuzhongguo/20151129/15241.html" target="rmjd-mirror">迷途白雪山 </a>
 </h2>
