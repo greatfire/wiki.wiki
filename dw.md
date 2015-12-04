@@ -17,6 +17,115 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HHIw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国议会批准派兵参与打击“伊斯兰国”</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)联邦内阁本周二刚刚决定要派兵参与打击"伊斯兰国"的军事行动；而在周五上午，联邦议会就对该提案进行了表决。议员们在投票前只有不到三天时间来讨论德国是否应当派出1200名士兵以及侦察机、空中加油机、护卫舰前往中东。</p>
+<p>
+执政的联盟党与社民党在联邦议会掌握着大约八成议席，执政党团内的绝大多数议员都投了赞成票。在野的绿党以及左翼党则对议案持反对态度，不过他们的反对理由并不相同：左翼党从原则上反对派兵，他们认为军事行动会带来难以估量的风险；而绿党则认为派兵的决定太过仓促，而且德国对于军事行动也缺乏相应的战略。绿党一度申请暂缓周五的表决程序，不过面对执政党团的压倒性多数，这一申请并没有起到什么作用。</p>
+<div class="picBox	
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18894434/16609390" rel="nofollow" style="cursor: pointer;">
+<img width="220" height="293" border="0" src="http://dw.com/image/0,,16609390_404,00.jpg" alt="Luftbetankung eines Tornado ECR" title="德国空军两架“狂风”侦察机、一架空中加油机最快下周入驻土耳其的北约基地。图为一架德军空中加油机正在为“狂风”飞机加油。"></a>
+<p>德国空军两架“狂风”侦察机、一架空中加油机最快下周入驻土耳其的北约基地。图为一架德军空中加油机正在为“狂风”飞机加油。</p>
+</div> <p>
+按照计划，联邦国防军的一艘护卫舰将前往地中海东岸，为正在对"伊斯兰国"进行空袭行动的法国"戴高乐号"航母护航；6架"狂风"侦察机则将进驻土耳其南部的北约基地。土耳其外交圈内人士透露，届时该基地内将总共入驻约550名德军人员。</p>
+<p>
+联邦国防军的一支先遣队已经在上周末参访了这一名为Incirlik的基地。该基地距离叙利亚边境仅约100公里。自今年夏天起，美国空军也使用该基地发起对叙利亚境内"伊斯兰国"武装人员的空袭行动。美军目前在该基地驻有24架战斗机以及无人飞机。</p>
+<p>
+<b>大多数德国民众支持派兵</b></p>
+<p>
+两架"狂风"侦察机将在下星期就入驻土耳其的北约基地；此外，德国空军的一架空中加油机也将使用该基地。德国国防部长冯·德·莱恩(Ursula von der Leyen)已经在周四下午与土耳其国防部长耶尔马兹(Ismet Yilmaz)就此进行了磋商。联邦国防军此次的派兵总规模为1200人。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%86%9B%E7%8B%82%E9%A3%8E%E4%BE%A6%E5%AF%9F%E6%9C%BA%E8%83%BD%E8%B5%B7%E9%A3%9E%E7%9A%84%E4%B8%8D%E5%88%B0%E4%B8%80%E5%8D%8A/a-18888081" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德军“狂风”侦察机能起飞的不到一半</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>按照德国内阁周二批准的计划，德军将参与打击IS的军事行动。但国防部报告指出，联邦国防军装备有严重问题，而且无望在近期得到改进。 (02.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E7%BA%A6%E8%AE%A1%E5%88%92%E6%8F%90%E9%AB%98%E5%9C%9F%E8%80%B3%E5%85%B6%E7%9A%84%E7%A9%BA%E9%98%B2%E8%83%BD%E5%8A%9B/a-18887771" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北约计划提高土耳其的空防能力</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>布鲁塞尔的北约外长会议决定帮助土耳其提高空中防御能力，但没有公布具体内容并称，此举同安卡拉上周击落一架俄罗斯战机没有丝毫联系。 (01.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%86%85%E9%98%81%E5%87%86%E8%AE%B8%E8%81%94%E9%82%A6%E5%9B%BD%E9%98%B2%E5%86%9B%E5%87%BA%E5%85%B5%E6%89%93%E5%87%BBis/a-18886594" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国内阁准许联邦国防军出兵打击IS</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国内阁批准德国联邦国防军参与在叙利亚和伊拉克打击极端恐怖组织“伊斯兰国”的军事行动。本周三，该使命还需要经过联邦议院的批准。 (01.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E6%94%BF%E5%BA%9C%E6%AC%B2%E5%86%9B%E4%BA%8B%E5%8F%82%E4%B8%8E%E6%89%93%E5%87%BBis-%E5%9C%A8%E9%87%8E%E5%85%9A%E4%B8%8D%E4%B9%B0%E8%B4%A6/a-18880291" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德政府欲军事参与打击“IS” 在野党不买账</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>联邦德国总理默克尔称，只能用军事手段才能战胜“伊斯兰国”，并许诺向盟友提供军事支持。这一政策遭致在野党批评。 (27.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%B0%86%E6%B4%BE%E7%8B%82%E9%A3%8E%E4%BE%A6%E5%AF%9F%E6%88%98%E6%9C%BA%E5%8F%82%E4%B8%8E%E6%89%93%E5%87%BB%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD/a-18878685" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国将派狂风侦察战机参与打击"伊斯兰国"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国国防部长冯·德·莱恩周日在联盟党、社民党议会党团召开特别会议后表示，联邦政府做出“艰难但正确且必要的决定”：联邦国防军派遣狂风侦察战机参与打击恐怖组织"伊斯兰国"的军事行动。 (26.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+而在周四夜间，德国电视一台公布了最新的抽样民意调查结果。民调显示，58%的德国民众支持德国派兵参与针对"伊斯兰国"的军事行动。在具体的参与形式上，59%的民众认为应当派出侦察机以及空中加油机，34%的受访者认为还应该对"伊斯兰国"武装分子进行直接的空袭。认为应当派出地面部队的民众则只有22%。与此同时，63%的民众也认为，随着德国派兵参与打击"伊斯兰国"，德国将面临更多的恐怖主义威胁。</p>
+<p>
+<b>潘基文：有望很快实现停火</b></p>
+<p>
+联合国秘书长潘基文则对媒体表示，叙利亚有望很快实现停火。他说，和平进程已经开启，希望各方能够达成全国性的停火协议，"最好在2016年1月就能实现。"</p>
+<p>
+今年11月，17个国家的代表已经在维也纳召开了叙利亚问题国际会议，就叙利亚冲突的和平解决方案达成了共识：和平谈判应在1月启动，并且在18个月内组建过渡政府。各国代表本月中旬还将在纽约再召开一次叙利亚问题国际会议。</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HHP8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平欲提升中非关系  承诺重金支持</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国国家领导人习近平周五（12月4日）共同主持了中非合作论坛峰会。多位非洲国家领导人出席会议。习近平在约翰内斯堡举行的峰会开幕式上致辞时强调，为推进中非全面战略合作伙伴关系建设，中方愿在未来3年同非方重点实施"十大合作计划"，其中包括中非工业化合作计划、中非农业现代化合作计划、中非基础设施合作计划、中非金融合作计划、中非和平与安全合作计划。</p>
+<p>
+习近平随后表示，为确保这些合作计划成功实现，中国决定提供总额600亿美元的融资支持。中国官媒的报道中介绍，此次的资金支持包含50亿美元零息贷款，资金支持还包括350亿美元的出口信贷等贷款支持。习近平强调，中国将继续为非洲发展作出新的更大贡献，欢迎非洲搭乘中国发展的快车、便车，让中国发展成果更多惠及非洲人民。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18894818/17926585" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17926585_404,00.jpg" alt="Südsudan Ausländische Arbeiter Chinesen " title="十大合作计划包括中非基础设施合作计划、中非工业化合作计划"></a>
+<p>"十大合作计划"包括中非基础设施合作计划、中非工业化合作计划</p>
+</div>
+<p>据路透社报道，习近平表示希望与非洲建立对等关系。中国官媒称，习近平提议，将中非新型战略伙伴关系提升为全面战略合作伙伴关系。为此，他主张，中非应做强和夯实"五大支柱"：坚持政治上平等互信；坚持经济上合作共赢；坚持文明上交流互鉴；坚持安全上守望相助；坚持国际事务中团结协作。</p>
+<p>
+路透社的报道继续写道，习近平还表示，中国政府将在打击极端主义暴力方面，加强与非洲国家的合作。此外，中国仍将坚持不干涉内政的原则。</p>
+<p>
+路透社另外指出，非洲国家广泛认为中国是制衡西方影响的有益力量，尽管西方政府指责中国在非洲进行贸易和援助时对非洲的地区冲突和权力滥用视而不见。</p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HHPr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美军将向女兵开放所有作战兵种</a>
 </h2>
 <p>
@@ -32,7 +141,7 @@
 自1957年以来，美国军事院校开始招收女生。1993年以来，女兵被允许驾驶战斗机，以及在战斗舰艇上服役。2013年初，美国国防部取消了此前不准女性参与地面作战的规定。到2016年初，军队有一个过渡期，在期限内必须制定出新的规则。现在这个新规则需要得到修订。</p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HHLi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">丹麦对欧盟说"不"</a>
 </h2>
@@ -847,63 +956,6 @@ rechts
 （德国之声中文网）圣伯纳迪诺消防部门在推特上写道，枪击案有超过"20名受害者"，但人们并不知道死者和伤者的具体人数。美国电视画面可以看到当地出现了数辆救护车和警车。</p>
 <p>
 CNN报道，当地警方证实出现意外，并向居民发出不要出门的警告。德新社报道称，一共有三名嫌疑人。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HFyl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：深灰色警报</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）连日的严重雾霾不仅使广大华北地区居民苦不堪言，德语媒体的驻华记者也深有同感。《法兰克福汇报》驻京记者就在周三发表的文章中描述了身在"霾"中的生活：道路能见度极低，空气中有焦炭的味道，不少人出现咽喉疼痛、头痛、咳嗽和乏力等症状。但尽管如此，北京市政府仍然没有启动最高级别的红色警报。街道上的行人虽然明显减少，然而道路上的堵车长龙与平时相比并没有什么分别。</p>
-<p>
-记者也留意到网民们对此的反应："在网络上，民众抱怨连天。许多人在论坛上质问，究竟要严重到什么程度，政府才肯启动红色警报、实施机动车限行措施？因为华北地区的空气污染程度已经连续四天达到最严重等级，而政府方面仍然没有采取大刀阔斧的动作。不少在网络上发表的评论还在调侃，恰恰是巴黎气候大会召开、习主席在国际上展示作为具有环保意识的国家领导人形象的同时，北京和华北地区陷入了有毒的雾霾之中。不过，官方媒体显然意识到这两者之间的联系是棘手的，所以都刻意低调地报道雾霾天气，而高调突出习近平在巴黎的演讲，以及习和奥巴马的会面等。"</p>
-
-<div class="picBox	
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18889339/18888255" rel="nofollow" style="cursor: pointer;">
-<img width="220" height="293" border="0" src="http://dw.com/image/0,,18888255_404,00.jpg" alt="China Smog-Entwarnung in Peking" title="周三，大风吹散了雾霾。可谁知道下一次又是什么时候呢？"></a>
-<p>周三，大风吹散了雾霾。可谁知道下一次又是什么时候呢？</p>
-</div>
-<p>在这样的背景下，无数调侃雾霾、调侃政府以及民众无奈自嘲的笑话段子在网络上流传。这已经不是什么新鲜现象了。《法兰克福汇报》的文章接着分析道："民众对于雾霾的普遍不满对于中国政府来说是一个棘手话题。因为不断地有人发问，为什么在遇到奥运会、阅兵式这样关系到"国际形象"的大型活动时，政府总能采取各种手段，把北京及周边地区的空气变得清新， 然而面对平日里的雾霾，却总是束手无策。"</p>
-<p>
-<b>政策与实践之间究竟差多远</b></p>
-<p>
-然而，从表面上看，政府其实也并未袖手旁观。治理京津地区工业区环境污染的计划已经出台，其中包括对企业的更严格监管，以及对污染环境行为的更严厉惩罚。那么问题出在哪里呢？"在中国的许多政治领域，政令的贯彻实施存在严重缺陷。不少行政机构之间存在对立关系，而环保机构又太弱。地方政府常常会对企业提供庇护，因为他们是税收和就业的保障。"作者还继续指出，腐败也是环保工作不力的一个重要原因。今夏以来，包括环保部原副部长张力军、华北督查中心主任熊跃辉在内的环保官员纷纷落马。据称他们曾利用职权，将汽车尾气检测行业当"提款机"，非法牟取暴利。</p>
-<p>
-《南德意志报》也关注了中国政府在环保领域表现出的意愿和决心。该报驻京记者也发表评论指出，今年的巴黎气候大会上，中国所扮演的角色已经和六年前在哥本哈根峰会上截然不同。"如今北京尽一切努力展示出一个富有责任感的伙伴形象。该国已经承诺，最迟到2030年温室气体排放量开始回落。到2017年，中国也将引入碳排放交易体系。"</p>
-<p>
-承诺有了，意愿也有了。那么接下来的行动呢？作者接着写道："目前，中国所拥有的风能发电设备已经占到全世界的三分之一。然而最终的症结还是煤炭的消耗。今年3月，北京市政府宣布，到2016年，该市最后一家煤炭发电厂也将关闭。但与此同时，全国范围内今年前九个月批准新建的火力发电站就有155座。专家对于中国能否按照其许诺的那样控制煤炭消费持谨慎的乐观态度。据美国'伯克利地球'组织（Berkeley Earth）发布的研究报告，中国的空气污染每天导致4000人死亡。"</p>
-<p>
-<em>[摘编自其它媒体的内容，不代表德国之声的立场与观点]</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HFxl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">分摊难民决定令欧盟成为被告</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）为抵制欧盟
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E9%9A%BE%E6%B0%91%E5%88%86%E6%91%8A%E5%B9%B6%E9%9D%9E%E4%B8%80%E5%B8%86%E9%A3%8E%E9%A1%BA/a-18753867">强行分配难民</a>
-，斯洛伐克正式向欧洲法院递交了指控欧盟的诉讼状。斯洛伐克政府在诉讼状中要求位于卢森堡的欧洲法院对欧盟理事会的决定做出无效判决。周三(12月2日) ，斯洛伐克总理菲乔（ Robert Fico）公布了这一消息。</p>
-<p>
-9月22日，欧盟成员国内政部长不顾斯洛伐克、匈牙利、捷克和罗马尼亚等国的反对，决定将滞留在
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%9C%B0%E4%B8%AD%E6%B5%B7%E9%9A%BE%E6%B0%91%E4%B8%80%E4%B8%AA%E4%BD%A0%E6%8E%A8%E6%88%91%E8%AE%A9%E7%9A%84%E5%8C%85%E8%A2%B1/a-2608069">意大利和希腊难民营</a>
-中的12万难民分摊给欧盟各国。在欧盟做出该决定的第二天，斯洛伐克就威胁将状告欧洲法院。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18889277/18858515" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18858515_401,00.jpg" alt="Slowakei Robert Fico Premierminister EU-Afrika Gipfel Malta" title="斯洛伐克总理菲乔宣布因强行分摊难民将欧盟状告法庭"></a>
-<p>斯洛伐克总理菲乔宣布因强行分摊难民将欧盟状告法庭</p>
-</div> <p>
-匈牙利可能在本月内就做出与斯洛伐克一起诉讼的决定。波兰的保守党新政府现在也批评上届政府支持该建议是个错误。斯洛伐克和捷克均要求实行
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E5%9B%BD%E5%AE%B6%E5%88%86%E6%91%8A%E9%9A%BE%E6%B0%91%E4%BB%85%E5%87%AD%E8%87%AA%E6%84%BF/a-18541909">自愿接收难民</a>
-的原则。斯洛伐克只愿接收从一个伊拉克难民营挑选出的149位天主教难民。</p>
 
 </p>
 <p>
