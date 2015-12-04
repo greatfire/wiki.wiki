@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_uk_syria_cameron" target="bbc-mirror">英首相：空袭IS对政治解决叙问题有利</a>
+</h2>
+<p>英国首相卡梅伦说，对叙利亚境内“伊斯兰国”组织发动空袭，有利于解决叙利亚的政治问题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151204_vid_chinese_in_africa" target="bbc-mirror">视频：非洲系列- 中国移民能否融入非洲？</a>
+</h2>
+<p>非洲系列- 中国移民能否融入非洲？</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_thailand_is_russia" target="bbc-mirror">“伊斯兰国”策划“袭击在泰国的俄国人”</a>
 </h2>
 <p>泰国警方说，他们接到来自莫斯科的情报，说有10名来自叙利亚的伊斯兰国分子已潜入泰国准备袭击当地的俄国人。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_fifa_corruption_usa_new_charges" target="bbc-mirror">FIFA丑闻：美国再起诉16名官员</a>
 </h2>
 <p>在周四瑞士警方拘捕两名国际足联（FIFA）副主席之后，华盛顿司法部公布新的起诉书，指控包括巴西足协主席在内的16名足球官员。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151203_tech_linkedin_hackers" target="bbc-mirror">网络安全调查：黑客盯上“领英”用户</a>
-</h2>
-<p>网络安全公司赛门铁克（Symantec）在近期的一份调查报告中揭露了在该社交网站上几十个假帐户。他们的袭击目标针对不同行业的从业人员。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_hungaria_quota_court" target="bbc-mirror">匈牙利法庭申诉 反对欧盟难民分配计划</a>
-</h2>
-<p>匈牙利已经向法庭提交申诉，反对欧盟在成员国之间分配难民的计划。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
