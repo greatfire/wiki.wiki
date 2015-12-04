@@ -21,7 +21,7 @@
 </h2>
 <p>美国媒体引用官员的话说，27岁的塔什芬·马利克（Tashfeen Malik）曾在脸书上以一个不同的帐户做出此举。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151204_china_author_jail" target="bbc-mirror">中国作家傅志彬因“洗脑”一书被判入狱</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>11月30日至12月11日在巴黎举行的联合国气候大会上，各国家和地区纷纷展示自己的科技和文化。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151204_britain_focus_organ_wales" target="bbc-mirror">漫话英伦：假定你同意捐献器官</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>英国开始空袭叙利亚境内的“伊斯兰国”极端组织；各方聚焦皇家空军当世“最精确”的“硫磺”制导空地导弹。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151204_fooc_legacy" target="bbc-mirror">记者来鸿：难忘英伦范的地中海明珠</a>
 </h2>
