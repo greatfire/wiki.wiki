@@ -65,7 +65,7 @@
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HGp7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：中国对非援助讲究“接地气”</a>
 </h2>
@@ -201,7 +201,7 @@ rechts
 报告略微下调对中亚的经济增速预测值：2015年为3.2%（原为3.3%）；2016年为3.3%（原为4.2%）。报告指出，尤其是油、气等原料价格低、俄罗斯联邦经济复苏缓慢，都使该地区经济受累。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HGsZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港高铁一地两检成宪制保卫战？</a>
 </h2>
