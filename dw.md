@@ -17,6 +17,93 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HHhc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：北京如何刁难一名法国女记者</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）新闻自由一直是中国在人权领域的一个硬伤。在巴黎恐怖袭击事件发生之后，又一名外国驻华记者因为撰写批评性文章而遭到了北京的刁难。《世界报》驻京记者Johnny Erling周五发表文章评述了来自法国的一位同行近日来的遭遇："11月27日，这位法国女性（在外交部申请换发新的记者证时）碰了钉子。在办理窗口，她询问为什么不能发给她新的证件，对方只是耸耸肩，说她的证件还没有办好。而在她拨打咨询电话的时候，总是没有人接。……其实她自己也知道，问题究竟出在哪里。"</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E6%81%90%E6%80%96%E4%B8%BB%E4%B9%89%E4%BA%BA%E7%B1%BB%E5%85%AC%E6%95%8C/a-18864885" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泽林视点：恐怖主义——“人类公敌”</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E5%8F%8C%E9%87%8D%E6%A0%87%E5%87%86%E5%8F%AF%E4%BB%A5%E4%BC%91%E7%9F%A3/a-18855882" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：双重标准可以休矣</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>巴黎袭击事件后，中国批评西方媒体搞双重标准。时评人长平认为，西方媒体批评中国政府，正是基于同一准则。 (17.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%96%B0%E7%96%86%E5%9C%B0%E5%8C%BA%E4%B9%9F%E5%BA%94%E6%98%AF%E5%8F%8D%E6%81%90%E9%87%8D%E7%82%B9/a-18852974" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国：新疆地区也应是反恐重点</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在土耳其参加G20峰会的中国外长王毅表示，在频发暴力的新疆地区打击伊斯兰极端势力应成为国际反恐的"重要组成部分"。 (16.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E6%89%93%E5%87%BB%E7%BB%B4%E6%97%8F%E4%BC%8A%E6%96%AF%E5%85%B0%E9%A3%8E%E4%BF%97%E6%98%AF%E8%AF%AF%E5%88%A4%E5%BD%A2%E5%8A%BF/a-18444653" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：打击维族伊斯兰风俗是“误判形势”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据媒体报道，中国政府下令要求新疆和田地区维族人经营的商铺和餐厅贩卖穆斯林不得触碰的烟酒。中国问题专家米尔沃德认为，中国政府此举将带来反效果，甚至无益于“一带一路”规划。 (11.05.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AA%92%E4%BD%93%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90%E7%A6%81%E6%AD%A2%E5%85%AC%E5%85%B1%E5%9C%BA%E6%89%80%E7%A9%BF%E6%88%B4%E7%BD%A9%E8%A2%8D/a-18123390" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">媒体：乌鲁木齐禁止公共场所穿戴罩袍</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据中国媒体报道，乌鲁木齐人大通过公共场所禁止穿戴罩袍的规定。 (11.12.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%B0%86%E5%BB%BA%E7%AB%8B%E5%8F%8D%E6%81%90%E5%9B%BD%E5%AE%B6%E6%83%85%E6%8A%A5%E4%B8%AD%E5%BF%83/a-18023102" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国将建立反恐国家情报中心</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国拟定推出反恐法并修改国家安全法。反恐法草案中规定将建立国家反恐怖主义情报中心以及跨部门情报信息运行机制。 (27.10.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>法国人高洁（Ursula Gauthier）曾在北京大学就读中文专业，从2009年底以来担任法国周刊《新观察家》驻华记者。上个月的巴黎恐怖袭击之后，她曾经撰写了一篇新闻分析文章，认为中国对法国表示的团结背后，更多的是算计而不是真正的同情。因为北京希望借机在国际上为其所谓的反恐斗争寻求支持，尽管维吾尔族恐怖分子事实上更多是出于"内政问题动机"，而非受到国际极端伊斯兰网络的鼓动。</p>
+<p>
+在叙述了这一背景之后，德国《世界报》记者评论道："其实很多外国记者都对北京的立场进行了和高洁相类似的批评性评论。但是这位法国女记者不仅言辞更为激进，而且还把批评也指向了国家主席习近平。她写道：习向奥朗德许诺，在反恐斗争中占到法国人民的一边。接下来她又补充了一句评论：'听起来很团结，但也不是没有私心'。"</p>
+<p>
+这篇文章在发表两天之后，就引起了《环球时报》的回击。该报的一篇题为"法国《新观察家》，请你有点底线"的社评对高洁进行了严厉的抨击，指责她在反恐问题上"搞双重标准"，在有关中国的报道中扭曲事实，为维吾尔恐怖主义博取同情。紧随而来的，是一场针对这位女记者的网络攻击风暴。《世界报》记者接着写道："高洁的姓名、照片和住址都被曝光，威胁恐吓和报复言论接踵而至，荒诞可笑的阴谋论也得到广泛传播。中国外交部新闻司约谈了高洁，多次尝试劝说她承认自己散播虚假信息和谣言，但是她不为所动。外国驻华记者协会（FCCC）警告道：'受到批评是正常的'。但是这种形式的攻击'既不合适也不理性'。"</p>
+<p>
+<b>"事实上的驱逐"</b></p>
+<p>
+《世界报》这篇文章的作者总结认为，外国驻华记者因为在法国发表的一篇关于新疆的文章而遭到如此刁难，标志着"中国媒体行业所受到各种审查和控制程度达到又一个新高峰"。"它为关于争议和敏感话题的新闻报道树立了一个先例，当局将借此在这些领域对外国记者施加压力，其中包括从西藏、达赖喇嘛到南中国主权争议的各种棘手议题。……而拒绝换发新记者证的这种不明确说出来的威胁，成为当局轻易掌握的杠杆。因为在北京注册从事新闻工作的一共493名外国记者，每个人都必须凭借新换发的记者证件才能够去申请延长居留许可。如果签证不能得到续签，那么事实上就等同于被驱逐了。"</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18895964/18572474" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18572474_404,00.jpg" alt="China Uiguren" title="新疆的族群问题是中国新闻禁忌话题之一（资料图片）"></a>
+<p>新疆的族群问题是中国新闻禁忌话题之一（资料图片）</p>
+</div>
+<p>奥地利《维也纳日报》（Wiener Zeitung）的一篇文章关注了中国新闻自由领域的另一个引人忧虑的事件，那就是不久前公布的阿里巴巴收购《南华早报》的计划。文章在对这家拥有112年历史的香港媒体的专业素质予以赞许之后指出，"除了优秀的记者为之效力之外，这一切之所以成为可能，也是因为在香港特别行政区--与媒体审查严苛的大陆相比--新闻自由是基本得到保障的。"</p>
+<p>
+然而随着马云"染指"《南早》，分析人士普遍认为这是北京在"旋紧媒体控制的螺丝"。文章接着写道："虽然阿里巴巴名义上是一家独立的私营企业，但是马云本人是人大代表，也是权力精英阶层的成员。他的兴衰荣辱是和党的喜怒紧密相关的，不管他愿意与否，事实就是如此。通过收购《南华早报》，中国似乎开始转变其国际媒体战略：与大费周章地新建广播电台和网络平台却得不到国际关注相比，购买已经享有一定国际声誉的老牌媒体显然是更划算的。"</p>
+<p>
+<em>[摘编自其它媒体的内容，不代表德国之声的立场与观点]</em></p>
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HHkT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">CNN：加州枪击案的女袭击者曾宣布效忠“伊斯兰国”</a>
 </h2>
 <p>
@@ -60,7 +147,7 @@
 王凡/雨涵（路透社/法新社）</p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HHP8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">穆加贝：习在做我们曾希望前殖民者做的事情</a>
 </h2>
@@ -895,52 +982,6 @@ rechts
 <b>剩余执委照常开会</b></p>
 <p>
 总部位于苏黎世的国际足联周四上午依然按照原定计划召开执委会议。不过，被捕的高官以及被停职的布拉特、普拉蒂尼没能参加会议。国际足联的此次会议主要讨论对该机构的全面改革方案。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HGEc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">搜寻队伍离MH370残骸更近了</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）MH370失事一年半后，澳大利亚领导的水下搜索活动迄今尚未发现飞机残骸的踪迹。此次行动是史上最昂贵的搜索任务。</p>
-<p>
-澳大利亚副总理特拉斯（Warren Truss）周四（12月3日）称，搜索船只的数量将翻倍至四艘，其中一艘船将由中国提供。</p>
-<p>
-搜索行动迄今集中在南印度洋一块12万平方公里的海床地带，据信MH370坠毁于该区域。</p>
-<p>
-在澳大利亚交通安全局（ATSB）和国防部官员的陪同下，特拉斯宣布，他们认为该搜索区域的南端海域是飞机残骸最可能的所在地。</p>
-<p>
-特拉斯称这个区域为"紫色区块"，工作人员根据对采集自全球卫星网络的飞行数据、路径和信息进行的分析将其划出。</p>
-<p>
-澳大利亚助理国防部长切斯特（Darren Chester）在堪培拉举行的记者会上表示："我们很有信心正在正确的区域搜寻"。</p>
-<p>
-<b>批评的声音</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18890322/18633502" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18633502_404,00.jpg" alt="Australien Transportminister Warren Truss" title="澳大利亚副总理特拉斯称，他们找对了地方"></a>
-<p>澳大利亚副总理特拉斯称，他们找对了地方</p>
-</div>
-<p>有此前参与深水搜寻的专家指出，澳大利亚雇佣的荷兰辉固国际集团(FUGRO N.V.)在这一高度专业化的任务中使用不当的技术和缺乏经验的人员，因此搜寻队伍可能会轻易错过找到飞机的机会。</p>
-<p>
-辉固国际集团没有回应对这种批评的置评请求。</p>
-<p>
-目前搜寻队伍已搜寻了七万平方公里的范围。特拉斯说，整个海床的搜寻任务将于明年6月完成。</p>
-<p>
-今年7月29日在法属留尼汪岛发现的飞机襟副翼后
-<a href="http://dw.com/zh/%E7%A1%AE%E5%AE%9A%E7%95%99%E5%B0%BC%E6%B1%AA%E5%B2%9B%E9%A3%9E%E6%9C%BA%E6%AE%8B%E9%AA%B8%E6%9D%A5%E8%87%AAmh370/a-18693274">被确认为来自MH370</a>
-，这为飞机坠海的猜测提供了首个直接证据。特拉斯当时表示，留尼汪岛上发现的机翼残骸说明，马航MH370客机搜寻工作方向正确。此后至今，搜索人员未能找到其他残骸。</p>
-<p>
-2014年3月8日，由吉隆坡飞往北京的马航MH370客机在途中与塔台失去联系，机上载有239名乘客和机组人员，其中153人来自中国。</p>
-<p>
-对卫星数据的分析显示，飞机当天先是向西飞机，之后向南在印度洋南部上空继续飞行了六个小时后坠毁。</p>
-<p>
-马来西亚政府于今年1月29日正式宣布，马航MH370航班失事，推定机上239名机组人员及乘客已遇难。该起失踪事件是航空史上最大的谜案之一。</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
