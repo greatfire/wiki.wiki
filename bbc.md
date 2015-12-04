@@ -33,7 +33,7 @@
 </h2>
 <p>据估计，这样的“失独”父母在中国大约有100，他们不但承受失去唯一孩子的痛苦，养老也成为问题。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151204_balachrishnan_cult" target="bbc-mirror">英国一个信仰组织的领导人因性侵获罪</a>
 </h2>
@@ -45,13 +45,13 @@
 </h2>
 <p>美国媒体引用官员的话说，27岁的塔什芬·马利克（Tashfeen Malik）曾在脸书上以一个不同的帐户做出此举。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_us_california_shooter_is" target="bbc-mirror">美国警方以“恐怖主义行为”调查加州枪击案</a>
 </h2>
 <p>美国媒体此前报道说，本周加州袭击案中的女性枪手曾在社交媒体脸书上对“伊斯兰国”的领导人巴格达迪（Abu Bakr al-Baghdadi）宣誓效忠。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151204_china_author_jail" target="bbc-mirror">中国作家傅志彬因“洗脑”一书被判入狱</a>
 </h2>
