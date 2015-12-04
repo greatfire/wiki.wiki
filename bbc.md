@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151204_fooc_legacy" target="bbc-mirror">记者来鸿：难忘英伦范的地中海明珠</a>
+</h2>
+<p>红邮筒、电话亭……虽然早就不再是英属殖民地，但马耳他人对英国、特别是女王仍有深厚感情。不过，钟爱英式早餐利大于弊。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_lyft_didikuaidi" target="bbc-mirror">莱福特与滴滴快的等结成联盟 对抗优步</a>
 </h2>
 <p>美国搭车软件公司莱福特（Lyft）宣布与全球四家公司结成联盟来应对其对手优步（Uber）的竞争。莱福特明年将与来自中国的滴滴快的、印度的Ola和覆盖东南亚地区的打车软件GrabTaxi形成合作。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>萨尔瓦多法官裁定前总统弗朗西斯科‧弗洛雷斯Francisco Flores Pérez收受台湾捐款涉及诈欺、非法图利、屡传不到等罪名成立，宣布将对其进行正式审判。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_fifa_corruption_usa_new_charges" target="bbc-mirror">FIFA丑闻：美国再起诉16名官员</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_nkorea_new_tunnel" target="bbc-mirror">美国智库：朝鲜开挖新隧道但无核试迹象</a>
 </h2>
 <p>据美国智囊机构说，根据最近的卫星图像显示，朝鲜正在它的核武试验基地修建一条新的隧道。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151203_pressreveiew_banned_book_tycoon_death" target="bbc-mirror">英媒：《走出帝制》被禁·中海油猝死案被查</a>
-</h2>
-<p>《金融时报》报道了清华教授秦晖新作《走出帝制》被禁以及中共当局调查中国海洋石油纪检组长张健伟猝死事件。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
