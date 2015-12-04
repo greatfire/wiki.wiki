@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151204_china_guangdong_rights_ngo" target="bbc-mirror">广东四个劳工维权非政府组织遭“打压”</a>
+</h2>
+<p>据中国维权网和自由亚洲电台3号（周四）报道，中国广东省4个关注劳工的非政府组织（NGO）遭到了警方“打压”，多名负责人被带走及失踪。其中4名人员在派出所做完笔录后获释，其余失联人员仍旧下落不明。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_salvador_taiwan_flores_perez" target="bbc-mirror">萨尔瓦多前总统涉台湾捐款案将受审</a>
 </h2>
 <p>萨尔瓦多法官裁定前总统弗朗西斯科‧弗洛雷斯Francisco Flores Pérez收受台湾捐款涉及诈欺、非法图利、屡传不到等罪名成立，宣布将对其进行正式审判。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>连日来，包括作出判决的法院及起诉的检方，对此一判决结果指责对方并撇清责任。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_fifa_reforms" target="bbc-mirror">FIFA丑闻：全盘改革计划在苏黎世初步过关</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151203_vid_100_women_litingting" target="bbc-mirror">巾帼百名系列：女权主义者谈被羁押经历</a>
 </h2>
 <p>李婷婷，曾参与“带血的新娘”、“占领男厕所”、“文塔边剃光头”等女性维权行动。作为“三七女权”案的“女权五姐妹”之一，她向BBC记者讲述了在看守所被羁押的经历，也发表了对于目前中国女权运动发展的看法与期待。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151203_uk_air_strikes_is_syria" target="bbc-mirror">英国战机夜袭叙利亚东部一处油田</a>
-</h2>
-<p>皇家空军的4架战机袭击了被“伊斯兰国”控制的叙利亚东部的一处油田。空袭集中于这一油田的6个目标点。轰炸油田的目的是切断极端分子的财政来源。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
