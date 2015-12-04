@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_denmark_eu_rules_vote" target="bbc-mirror">丹麦公投：选民对与欧盟司法紧密合作说“不”</a>
+</h2>
+<p>据丹麦就是否加强与欧盟司法合作的全民公投结果显示，多数民众在公投中选择了“反对”票。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_salvador_taiwan_flores_perez" target="bbc-mirror">萨尔瓦多前总统涉台湾捐款案将受审</a>
 </h2>
 <p>萨尔瓦多法官裁定前总统弗朗西斯科‧弗洛雷斯Francisco Flores Pérez收受台湾捐款涉及诈欺、非法图利、屡传不到等罪名成立，宣布将对其进行正式审判。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151203_fooc_north_korea_superpower" target="bbc-mirror">记者来鸿：朝鲜—举重强国怎样炼成的？</a>
 </h2>
 <p>短胳膊短腿身材理想？外人不知的训练秘诀？奖牌榜上称霸全球还不算，金正恩要在几年内把朝鲜打造成体育超级大国也有新举动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151203_china_guofeixiong_appeal" target="bbc-mirror">中国维权人士郭飞雄上诉要求改判无罪</a>
-</h2>
-<p>上周五一审被判六年有期徒刑的中国维权人士郭飞雄周四在一份上诉状中要求依法重审此案，改判无罪。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
