@@ -98,7 +98,7 @@
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HHP8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平欲提升中非关系  承诺重金支持</a>
 </h2>
@@ -124,7 +124,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HHPr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美军将向女兵开放所有作战兵种</a>
 </h2>
@@ -141,7 +141,7 @@
 自1957年以来，美国军事院校开始招收女生。1993年以来，女兵被允许驾驶战斗机，以及在战斗舰艇上服役。2013年初，美国国防部取消了此前不准女性参与地面作战的规定。到2016年初，军队有一个过渡期，在期限内必须制定出新的规则。现在这个新规则需要得到修订。</p>
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HHLi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">丹麦对欧盟说"不"</a>
 </h2>
