@@ -692,7 +692,7 @@ CNN报道，当地警方证实出现意外，并向居民发出不要出门的�
 <em>[摘编自其它媒体的内容，不代表德国之声的立场与观点]</em></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFxl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">分摊难民决定令欧盟成为被告</a>
 </h2>
@@ -719,7 +719,7 @@ CNN报道，当地警方证实出现意外，并向居民发出不要出门的�
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HFxu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北约邀黑山加盟 俄宣称报复</a>
 </h2>

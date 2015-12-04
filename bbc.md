@@ -63,7 +63,7 @@
 </h2>
 <p>国际足联（FIFA）两名副主席在苏黎世被瑞士警方逮捕之际，执委会初步通过了一系列反腐败改革方案。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_cambodia_jails_hiv_doctor" target="bbc-mirror">柬埔寨医生致两百人染艾滋病被判25年</a>
 </h2>
