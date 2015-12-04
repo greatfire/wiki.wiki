@@ -53,6 +53,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151204_uk_brimstone_missile" target="bbc-mirror">“硫磺”：皇家空军钟爱的精确制导导弹</a>
+</h2>
+<p>英国开始空袭叙利亚境内的“伊斯兰国”极端组织；各方聚焦皇家空军当世“最精确”的“硫磺”制导空地导弹。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151204_fooc_legacy" target="bbc-mirror">记者来鸿：难忘英伦范的地中海明珠</a>
 </h2>
 <p>红邮筒、电话亭……虽然早就不再是英属殖民地，但马耳他人对英国、特别是女王仍有深厚感情。不过，钟爱英式早餐利大于弊。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>据丹麦就是否加强与欧盟司法合作的全民公投结果显示，多数民众在公投中选择了“反对”票。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_salvador_taiwan_flores_perez" target="bbc-mirror">萨尔瓦多前总统涉台湾捐款案将受审</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151203_cameron_isis_strike" target="bbc-mirror">英国首相说在叙空袭“伊斯兰国”或成持久战</a>
 </h2>
 <p>英国首相卡梅伦说，针对叙利亚所谓的伊斯兰国武装的打击任务可能需要“一些时间”，而且需要耐心。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/12/151203_taiwan_letters_master_kang_case" target="bbc-mirror">台湾来鸿：竞相撇清的无罪判决</a>
-</h2>
-<p>连日来，包括作出判决的法院及起诉的检方，对此一判决结果指责对方并撇清责任。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
