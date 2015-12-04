@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151204_press_china_africa_academics" target="bbc-mirror">英媒：中国非洲投资前景·教育反腐整风</a>
+</h2>
+<p>中国国家主席习近平出席中非合作论坛峰会之际，英国报章点出两国经济合作前景的不确定因素。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_germany_vote_syria" target="bbc-mirror">德议会投票支持军事参与打击“伊斯兰国”</a>
+</h2>
+<p>德国议会投票表决支持军事参与打击叙利亚的“伊斯兰国”极端组织，将向该地区派出一架旋风侦察机，一艘护卫舰和1200人的部队。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_xijinping_china_africa" target="bbc-mirror">中非峰会开幕 习近平承诺600亿美元投资</a>
+</h2>
+<p>中国国家主席习近平在中国非洲合作论坛约翰内斯堡峰会开幕式上告诉非洲领导人，中国将在今后三年向非洲投资600亿美元。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_egypt_blast" target="bbc-mirror">埃及开罗一餐馆遭燃烧弹袭击12死5伤</a>
 </h2>
 <p>埃及安全官员称，埃及开罗一家餐馆周五遭燃烧弹袭击。官员称，袭击者是被该餐馆开除的一名雇员。该餐馆位于开罗市中心的Agouza区。</p>
@@ -63,7 +81,7 @@
 </h2>
 <p>萨尔瓦多法官裁定前总统弗朗西斯科‧弗洛雷斯Francisco Flores Pérez收受台湾捐款涉及诈欺、非法图利、屡传不到等罪名成立，宣布将对其进行正式审判。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_fifa_corruption_usa_new_charges" target="bbc-mirror">FIFA丑闻：美国再起诉16名官员</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_cambodia_jails_hiv_doctor" target="bbc-mirror">柬埔寨医生致两百人染艾滋病被判25年</a>
 </h2>
 <p>柬埔寨西北省份的一名无照医生由于重复使用不洁针头，使大约200名患者感染HIV艾滋病毒，有些感染者已经死亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151203_vid_chinese_in_kenya" target="bbc-mirror">视频：背井离乡的代价</a>
-</h2>
-<p>中国父母离开家乡的儿女，老远跑到非洲干活赚钱，为什么？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_putin_turkey_regret" target="bbc-mirror">普京：土耳其将为击落俄战机而后悔</a>
-</h2>
-<p>俄罗斯总统普京在发表国情咨文时表示，“如果任何人认为俄国的反应仅限于对土耳其的制裁上，那就错了”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151203_vid_kenya_mall" target="bbc-mirror">视频：中国在东非投资的博弈</a>
-</h2>
-<p>中国今年大举在东非投资基建，私人企业也随之而来。中国与非洲国家互相都有期望，但是否都能愿望成真呢？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
