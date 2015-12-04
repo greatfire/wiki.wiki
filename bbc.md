@@ -21,7 +21,7 @@
 </h2>
 <p>埃及安全官员称，埃及开罗一家餐馆周五遭燃烧弹袭击。官员称，袭击者是被该餐馆开除的一名雇员。该餐馆位于开罗市中心的Agouza区。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151204_fooc_legacy" target="bbc-mirror">记者来鸿：难忘英伦范的地中海明珠</a>
 </h2>
