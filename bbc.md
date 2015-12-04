@@ -39,7 +39,7 @@
 </h2>
 <p>BBC中东事务分析员蒂姆·伊顿分析网络上有关英国打击叙利亚境内“伊斯兰国”极端组织的评论误区。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_xijinping_china_africa" target="bbc-mirror">中非峰会开幕 习近平承诺600亿美元投资</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>国民党主席、总统候选人朱立伦在台北接受BBC中文网专访时承认，国民党的选情比较低迷，但表示，将尽最大的努力，争取那些尚未决定的选民支持。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151204_china_guangdong_rights_ngo" target="bbc-mirror">广东四个劳工维权非政府组织遭“打压”</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>在周四瑞士警方拘捕两名国际足联（FIFA）副主席之后，华盛顿司法部公布新的起诉书，指控包括巴西足协主席在内的16名足球官员。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151203_tech_linkedin_hackers" target="bbc-mirror">网络安全调查：黑客盯上“领英”用户</a>
 </h2>

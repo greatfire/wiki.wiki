@@ -122,7 +122,7 @@
 </h2>
 <p>过去十年间，赞比亚等非洲国家增长令人瞩目，但过分依赖大宗商品出口和中国的投资，让它们在中国经济放缓时遭遇重挫。中国经济转型撼动了整个非洲大陆，甚至危及政局。                Joao Silva/The New York Times                赞比亚北部铜带省钦戈拉的中国铜矿有限公司正在开展维护工作。                                    Joao Silva/The New York Times                    恩多拉，中国企业修建的金碧山购物广场的施工现场。这座购物广场的计划五年前就已草拟，当时赞比亚的...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151203/t03treasure/" target="nyt-mirror">沉船宝藏该归谁？民间寻宝活动引发争议</a>
 </h2>
