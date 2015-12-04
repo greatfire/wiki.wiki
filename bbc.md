@@ -21,7 +21,7 @@
 </h2>
 <p>萨尔瓦多法官裁定前总统弗朗西斯科‧弗洛雷斯Francisco Flores Pérez收受台湾捐款涉及诈欺、非法图利、屡传不到等罪名成立，宣布将对其进行正式审判。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151203_tech_linkedin_hackers" target="bbc-mirror">网络安全调查：黑客盯上“领英”用户</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>柬埔寨西北省份的一名无照医生由于重复使用不洁针头，使大约200名患者感染HIV艾滋病毒，有些感染者已经死亡。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151203_vid_chinese_in_kenya" target="bbc-mirror">视频：背井离乡的代价</a>
 </h2>
