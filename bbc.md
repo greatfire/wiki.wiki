@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_thailand_is_russia" target="bbc-mirror">“伊斯兰国”策划“袭击在泰国的俄国人”</a>
+</h2>
+<p>泰国警方说，他们接到来自莫斯科的情报，说有10名来自叙利亚的伊斯兰国分子已潜入泰国准备袭击当地的俄国人。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151204_britain_focus_organ_wales" target="bbc-mirror">漫话英伦：假定你同意捐献器官</a>
 </h2>
 <p>从12月1日起，英国威尔士居民，凡没有特别注册声明死后不愿捐献器官者，都被假定同意捐献器官。</p>
@@ -27,13 +33,19 @@
 </h2>
 <p>中国国家主席习近平出席中非合作论坛峰会之际，英国报章点出两国经济合作前景的不确定因素。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_germany_vote_syria" target="bbc-mirror">德议会投票支持军事参与打击“伊斯兰国”</a>
 </h2>
 <p>德国议会投票表决支持军事参与打击叙利亚的“伊斯兰国”极端组织，将向该地区派出一架旋风侦察机，一艘护卫舰和1200人的部队。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_germany_vote_syria" target="bbc-mirror">德国议会批准派兵参与打击“伊斯兰国”</a>
+</h2>
+<p>德国议会投票表决支持军事参与打击叙利亚的“伊斯兰国”极端组织。 德国军方将派遣1200人、6架旋风式侦察机、加油机，以及一艘护卫舰。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_8_wrong_ideas_syria_is" target="bbc-mirror">分析：英打击“伊斯兰国”的8个评论误区</a>
 </h2>
@@ -48,6 +60,12 @@
 	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_egypt_blast" target="bbc-mirror">埃及开罗一餐馆遭燃烧弹袭击12死5伤</a>
+</h2>
+<p>埃及安全官员称，埃及开罗一家餐馆周五遭燃烧弹袭击。官员称，袭击者是被该餐馆开除的一名雇员。该餐馆位于开罗市中心的Agouza区。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_egypt_blast" target="bbc-mirror">埃及开罗一餐馆遭燃烧弹袭击16死</a>
 </h2>
 <p>埃及安全官员称，埃及开罗一家餐馆周五遭燃烧弹袭击。官员称，袭击者是被该餐馆开除的一名雇员。该餐馆位于开罗市中心的Agouza区。</p>
 <p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_hungaria_quota_court" target="bbc-mirror">匈牙利法庭申诉 反对欧盟难民分配计划</a>
 </h2>
 <p>匈牙利已经向法庭提交申诉，反对欧盟在成员国之间分配难民的计划。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_profile_putin" target="bbc-mirror">人物：俄罗斯的“硬汉”总统普京</a>
-</h2>
-<p>有柔道黑带的俄罗斯总统普京似乎象征着柔道这项武术的两个要素：伪装和攻击。63岁的普京并不隐瞒要重振俄罗斯实力的雄心。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_shooting_explosives" target="bbc-mirror">美国枪击事件：凶手家藏有“武器库”</a>
-</h2>
-<p>警方说，他们在这两名嫌犯家中发现了爆炸装置、武器和数千发子弹。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151203_cameron_isis_strike" target="bbc-mirror">英国首相说在叙空袭“伊斯兰国”或成持久战</a>
-</h2>
-<p>英国首相卡梅伦说，针对叙利亚所谓的伊斯兰国武装的打击任务可能需要“一些时间”，而且需要耐心。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
