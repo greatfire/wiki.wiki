@@ -39,7 +39,7 @@
 </h2>
 <p>网络安全公司赛门铁克（Symantec）在近期的一份调查报告中揭露了在该社交网站上几十个假帐户。他们的袭击目标针对不同行业的从业人员。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_hungaria_quota_court" target="bbc-mirror">匈牙利法庭申诉 反对欧盟难民分配计划</a>
 </h2>
