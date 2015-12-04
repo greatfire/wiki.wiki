@@ -27,7 +27,7 @@
 </h2>
 <p>红邮筒、电话亭……虽然早就不再是英属殖民地，但马耳他人对英国、特别是女王仍有深厚感情。不过，钟爱英式早餐利大于弊。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_lyft_didikuaidi" target="bbc-mirror">莱福特与滴滴快的等结成联盟 对抗优步</a>
 </h2>
