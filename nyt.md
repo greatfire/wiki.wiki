@@ -32,7 +32,7 @@
 </h2>
 <p>美国的Lyft与亚洲的GrabTaxi、Ola和滴滴快的宣布结成联盟，联手扩展国际市场，剑指世界最大的叫车公司优步。滴滴快的借此进入合作伙伴的市场。                Stephen Yang for The New York Times                早前的9月，Lyft联合创始人、总裁约翰·齐默尔和滴滴快的总裁柳青宣布合作。                由叫车公司组成的全球反优步联盟正式成立。周二，总部在美国的叫车初创公司Lyft宣布，与亚洲最大的三家叫车公司GrabTaxi、Ola和滴滴快的结成联盟。通过合作，这几家公司能够在彼此所在的国家开展业务，以新的途...</p>
 <p>
-	<small> ============== 7分钟前</small>
+	<small> ============== 12分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151204/c04chinajian/" target="nyt-mirror">汉字里的性别暴力与文化偏见</a>
 </h2>
