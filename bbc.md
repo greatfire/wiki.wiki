@@ -87,7 +87,7 @@
 </h2>
 <p>英国开始空袭叙利亚境内的“伊斯兰国”极端组织；各方聚焦皇家空军当世“最精确”的“硫磺”制导空地导弹。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151204_fooc_legacy" target="bbc-mirror">记者来鸿：难忘英伦范的地中海明珠</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>据丹麦就是否加强与欧盟司法合作的全民公投结果显示，多数民众在公投中选择了“反对”票。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_salvador_taiwan_flores_perez" target="bbc-mirror">萨尔瓦多前总统涉台湾捐款案将受审</a>
 </h2>
