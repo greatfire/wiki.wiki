@@ -63,7 +63,7 @@
 </h2>
 <p>从12月1日起，英国威尔士居民，凡没有特别注册声明死后不愿捐献器官者，都被假定同意捐献器官。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151204_press_china_africa_academics" target="bbc-mirror">英媒：中国非洲投资前景·教育反腐整风</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>中国国家主席习近平在中国非洲合作论坛约翰内斯堡峰会开幕式上告诉非洲领导人，中国将在今后三年向非洲投资600亿美元。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_egypt_blast" target="bbc-mirror">埃及开罗一餐馆遭燃烧弹袭击12死5伤</a>
 </h2>
