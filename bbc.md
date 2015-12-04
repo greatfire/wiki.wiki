@@ -17,11 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_salvador_taiwan_flores_perez" target="bbc-mirror">萨尔瓦多前总统涉台湾捐款案将受审</a>
+</h2>
+<p>萨尔瓦多法官裁定前总统弗朗西斯科‧弗洛雷斯Francisco Flores Pérez收受台湾捐款涉及诈欺、非法图利、屡传不到等罪名成立，宣布将对其进行正式审判。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151203_tech_linkedin_hackers" target="bbc-mirror">网络安全调查：黑客盯上“领英”用户</a>
+</h2>
+<p>网络安全公司赛门铁克（Symantec）在近期的一份调查报告中揭露了在该社交网站上几十个假帐户。他们的袭击目标针对不同行业的从业人员。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_hungaria_quota_court" target="bbc-mirror">匈牙利法庭申诉 反对欧盟难民分配计划</a>
+</h2>
+<p>匈牙利已经向法庭提交申诉，反对欧盟在成员国之间分配难民的计划。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_profile_putin" target="bbc-mirror">人物：俄罗斯的“硬汉”总统普京</a>
 </h2>
 <p>有柔道黑带的俄罗斯总统普京似乎象征着柔道这项武术的两个要素：伪装和攻击。63岁的普京并不隐瞒要重振俄罗斯实力的雄心。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_us_shooting_explosives" target="bbc-mirror">美国枪击事件：凶手家藏有“武器库”</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151203_uk_air_strikes_is_syria" target="bbc-mirror">英国战机夜袭叙利亚东部一处油田</a>
 </h2>
 <p>皇家空军的4架战机袭击了被“伊斯兰国”控制的叙利亚东部的一处油田。空袭集中于这一油田的6个目标点。轰炸油田的目的是切断极端分子的财政来源。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_fifa_new_arrests" target="bbc-mirror">FIFA丑闻：瑞士警方再拘捕多名官员</a>
-</h2>
-<p>瑞士警方在周四凌晨实施突击行动，再有超过十名国际足联（FIFA）官员被捕，其中包括南美足联和中北美及加勒比海足协的主席。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151203_south_africa_china_xi_contract" target="bbc-mirror">中国与南非签署65亿美元商业协议</a>
-</h2>
-<p>中国国家主席习近平访问南非，双方签署26项总金额达65亿美元的贸易与贷款协议。习近平将在周五与南非方面共同主持中非合作论坛约翰内斯堡峰会。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151203_yunnan_vice_mayor_corruption_sentence" target="bbc-mirror">云南原副省长沈培平获刑12年</a>
-</h2>
-<p>沈培平是十八大以来云南被调查的“第一只大老虎”。沈培平被查后，云南省官场“地震”不断，包括原省委书记白恩培等多名官员被查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
