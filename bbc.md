@@ -33,7 +33,7 @@
 </h2>
 <p>律师代表美国加州圣伯纳地诺枪击案嫌犯家属发声，表示对枪击案“感到十分震惊”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151205_syria_strike_tony_blair_comment" target="bbc-mirror">布莱尔：空袭叙利亚和伊拉克战争不同</a>
 </h2>
@@ -131,9 +131,9 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151204_pic_climatechange" target="bbc-mirror">图辑：巴黎气候大会五彩缤纷的科技文化</a>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_china_africa_international_column" target="bbc-mirror">国际纵横：中国放缓对非洲的影响</a>
 </h2>
-<p>11月30日至12月11日在巴黎举行的联合国气候大会上，各国家和地区纷纷展示自己的科技和文化。</p>
+<p>BBC国际台经济事务记者沃克分析中国经济放缓会否掣肘非洲经济发展。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
