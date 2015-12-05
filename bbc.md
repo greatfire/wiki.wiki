@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_climate_deal_draft" target="bbc-mirror">巴黎气候大会代表批准协议草案</a>
+</h2>
+<p>出席巴黎联合国气候大会的各国政府代表达成一份协议草案。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_california_shooting_obama_strong" target="bbc-mirror">奥巴马：美国“不会被恐怖吓倒”</a>
+</h2>
+<p>奥巴马在每周全国广播中表示：美国坚强不屈；伊斯兰国则庆贺加州袭击成功。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151205_paris_climate_chinese_delegate_li_xin" target="bbc-mirror">中欧企业届气候大会期间积极对话</a>
 </h2>
 <p>巴黎气候大会政府间谈判同时，中欧企业家也对话交流减排和建设低碳经济经验。</p>
@@ -40,6 +52,12 @@
 <p>巴黎气候大会有报道称，与会国在争议极大的“损失与损害”问题上有望取得进展。</p>
 <p>
 	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_california_shooting_suspects_family" target="bbc-mirror">加州枪击：嫌犯家人“被事件震惊”</a>
+</h2>
+<p>律师代表美国加州圣伯纳地诺枪击案嫌犯家属发声，表示对枪击案“感到十分震惊”。</p>
+<p>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_california_shooting_suspects_family" target="bbc-mirror">加州枪击案：嫌犯家人“对事件感到震惊”</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_us_california_shooter_is" target="bbc-mirror">美国警方以“恐怖主义行为”调查加州枪击案</a>
 </h2>
 <p>美国媒体此前报道说，本周加州袭击案中的女性枪手曾在社交媒体脸书上对“伊斯兰国”的领导人巴格达迪（Abu Bakr al-Baghdadi）宣誓效忠。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151204_china_author_jail" target="bbc-mirror">中国作家傅志彬因“洗脑”一书被判入狱</a>
-</h2>
-<p>中国庆祝“宪法日”之际，作家傅志彬因出版销售《洗脑的历史》一书被有罪入狱。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_uk_syria_cameron" target="bbc-mirror">英首相：空袭IS对政治解决叙问题有利</a>
-</h2>
-<p>英国首相卡梅伦说，对叙利亚境内“伊斯兰国”组织发动空袭，有利于解决叙利亚的政治问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_world_zuckerberg_defence" target="bbc-mirror">裸捐被质疑 扎克伯格称没获得税收利益</a>
-</h2>
-<p>社交网站公司Facebook首席执行官马克·扎克伯格表示，他与妻子新设立的慈善项目是一家有限责任公司，不会从中获得税收优惠。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
