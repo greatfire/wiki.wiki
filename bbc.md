@@ -51,7 +51,7 @@
 </h2>
 <p>英国开始对叙利亚境内的“伊斯兰国”（IS）组织实施空袭以来，皇家空军首次在塞浦路斯的基地派出台风战斗机执行任务。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_okinawa_us_air_base" target="bbc-mirror">日美称要推行冲绳美军基地迁移计划</a>
 </h2>
