@@ -270,7 +270,7 @@
 王凡/雨涵（路透社/法新社）</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HHP8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">穆加贝：习在做我们曾希望前殖民者做的事情</a>
 </h2>
