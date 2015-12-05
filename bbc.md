@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151205_pic_gal_vladimir_suzdal" target="bbc-mirror">俄国金环小镇弗拉基米尔·苏兹达尔</a>
+</h2>
+<p>BBC中文网记者子川带您领略俄国“金环”小镇13世纪历史遗迹的风采。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_climate_deal_draft" target="bbc-mirror">巴黎气候大会代表批准协议草案</a>
 </h2>
 <p>出席巴黎联合国气候大会的各国政府代表达成一份协议草案。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>中国中纪委监察部称，外逃美国13年的“贪官”黄玉荣12月5日回国投案自首。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_china_africa_trade" target="bbc-mirror">七个让人惊叹的中非贸易数字</a>
 </h2>
@@ -57,13 +63,13 @@
 </h2>
 <p>律师代表美国加州圣伯纳地诺枪击案嫌犯家属发声，表示对枪击案“感到十分震惊”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_california_shooting_suspects_family" target="bbc-mirror">加州枪击案：嫌犯家人“对事件感到震惊”</a>
 </h2>
 <p>律师代表美国加州圣伯纳地诺枪击案嫌犯家属发声，表示对枪击案“感到十分震惊”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151205_syria_strike_tony_blair_comment" target="bbc-mirror">布莱尔：空袭叙利亚和伊拉克战争不同</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_us_california_shooter_is" target="bbc-mirror">加州枪击凶手曾“宣誓效忠‘伊斯兰国’”</a>
 </h2>
 <p>美国媒体引用官员的话说，27岁的塔什芬·马利克（Tashfeen Malik）曾在脸书上以一个不同的帐户做出此举。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_us_california_shooter_is" target="bbc-mirror">美国警方以“恐怖主义行为”调查加州枪击案</a>
-</h2>
-<p>美国媒体此前报道说，本周加州袭击案中的女性枪手曾在社交媒体脸书上对“伊斯兰国”的领导人巴格达迪（Abu Bakr al-Baghdadi）宣誓效忠。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
