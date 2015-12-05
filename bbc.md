@@ -39,7 +39,7 @@
 </h2>
 <p>中国中纪委监察部称，外逃美国13年的“贪官”黄玉荣12月5日回国投案自首。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_china_africa_trade" target="bbc-mirror">七个让人惊叹的中非贸易数字</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>律师代表美国加州圣伯纳地诺枪击案嫌犯家属发声，表示对枪击案“感到十分震惊”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_california_shooting_suspects_family" target="bbc-mirror">加州枪击案：嫌犯家人“对事件感到震惊”</a>
 </h2>
 <p>律师代表美国加州圣伯纳地诺枪击案嫌犯家属发声，表示对枪击案“感到十分震惊”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151205_syria_strike_tony_blair_comment" target="bbc-mirror">布莱尔：空袭叙利亚和伊拉克战争不同</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>英国开始对叙利亚境内的“伊斯兰国”（IS）组织实施空袭以来，皇家空军首次在塞浦路斯的基地派出台风战斗机执行任务。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_okinawa_us_air_base" target="bbc-mirror">日美称要推行冲绳美军基地迁移计划</a>
 </h2>
