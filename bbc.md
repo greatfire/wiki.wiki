@@ -63,7 +63,7 @@
 </h2>
 <p>中国庆祝“宪法日”之际，作家傅志彬因出版销售《洗脑的历史》一书被有罪入狱。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_uk_syria_cameron" target="bbc-mirror">英首相：空袭IS对政治解决叙问题有利</a>
 </h2>
