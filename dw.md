@@ -213,7 +213,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HHoP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">IS宣称加州枪击案两枪手系其“追随者”</a>
 </h2>
