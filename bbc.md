@@ -33,7 +33,7 @@
 </h2>
 <p>阿塞拜疆国家石油公司说，里海的石油钻井平台在暴风雨中起火，已确定至少一名工人死亡，30人失踪，目前救援行动正在进行。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151205_pic_gal_vladimir_suzdal" target="bbc-mirror">俄国金环小镇弗拉基米尔·苏兹达尔</a>
 </h2>
