@@ -57,7 +57,7 @@
 </h2>
 <p>据估计，这样的“失独”父母在中国大约有100，他们不但承受失去唯一孩子的痛苦，养老也成为问题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151204_balachrishnan_cult" target="bbc-mirror">英国一个信仰组织的领导人因性侵获罪</a>
 </h2>
