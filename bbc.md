@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151205_syria_strike_tony_blair_comment" target="bbc-mirror">布莱尔：空袭叙利亚和伊拉克战争不同</a>
+</h2>
+<p>前英国首相托尼·布莱尔接受BBC访问时表示，英国对叙利亚实施空袭的行动与当年入侵伊拉克的战争并不一样。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_paris_attack_uk_link_report" target="bbc-mirror">巴黎连环袭击：主谋“与英国有联系”</a>
 </h2>
 <p>美国媒体报道巴黎连环袭击案主谋与英国有联系，英国内政部尚未证实消息。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_syria_airstrike_raf_cyprus" target="bbc-mirror">叙利亚空袭：英国空军战机从塞浦路斯出发</a>
 </h2>
@@ -33,7 +39,7 @@
 </h2>
 <p>日本和美国周五称要推行在具有重要战略地位的冲绳建设新航空基地，并且要加速归还冲绳的一些土地。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_europe_flights_pnr" target="bbc-mirror">欧盟将建立航空乘客信息共享系统</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_germany_vote_syria" target="bbc-mirror">德议会投票支持军事参与打击“伊斯兰国”</a>
 </h2>
 <p>德国议会投票表决支持军事参与打击叙利亚的“伊斯兰国”极端组织，将向该地区派出一架旋风侦察机，一艘护卫舰和1200人的部队。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_germany_vote_syria" target="bbc-mirror">德国议会批准派兵参与打击“伊斯兰国”</a>
-</h2>
-<p>德国议会投票表决支持军事参与打击叙利亚的“伊斯兰国”极端组织。 德国军方将派遣1200人、6架旋风式侦察机、加油机，以及一艘护卫舰。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
