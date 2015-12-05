@@ -45,7 +45,7 @@
 </h2>
 <p>这个名为乘客姓名记录（PNR）的系统里可以查询到航空乘客的姓名、联系方式和信用卡等信息。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_un_north_korea_human_rights" target="bbc-mirror">联合国安理会将讨论朝鲜人权 中国反对</a>
 </h2>
