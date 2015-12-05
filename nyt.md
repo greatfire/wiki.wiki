@@ -32,7 +32,7 @@
 </h2>
 <p>英、德、澳大利亚等美国盟友不顾华盛顿顾虑向中国靠拢。作为输出经济实力的工具，亚投行把矛头指向布雷顿森林体系，试图改变由来已久的游戏规则。奥巴马政府展开防卫战。                Greg Baker/Agence France-Presse — Getty Images                2014年11月，中国国家主席习近平在美国总统奥巴马和国务卿约翰·克里访华期间讲话。拥有大量财富和资源的中国正在全球经济的谈判桌上同美国较量。                                    Rolex Dela Pena/European Pressphoto ...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151204/c04farook/" target="nyt-mirror">加州枪案：夫妇疑凶初为父母，动机成谜</a>
 </h2>
@@ -140,7 +140,7 @@
 </h2>
 <p>过去十年间，赞比亚等非洲国家增长令人瞩目，但过分依赖大宗商品出口和中国的投资，让它们在中国经济放缓时遭遇重挫。中国经济转型撼动了整个非洲大陆，甚至危及政局。                Joao Silva/The New York Times                赞比亚北部铜带省钦戈拉的中国铜矿有限公司正在开展维护工作。                                    Joao Silva/The New York Times                    恩多拉，中国企业修建的金碧山购物广场的施工现场。这座购物广场的计划五年前就已草拟，当时赞比亚的...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151203/t03treasure/" target="nyt-mirror">沉船宝藏该归谁？民间寻宝活动引发争议</a>
 </h2>
