@@ -33,7 +33,7 @@
 </h2>
 <p>律师代表美国加州圣伯纳地诺枪击案嫌犯家属发声，表示对枪击案“感到十分震惊”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151205_syria_strike_tony_blair_comment" target="bbc-mirror">布莱尔：空袭叙利亚和伊拉克战争不同</a>
 </h2>
