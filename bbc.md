@@ -81,7 +81,7 @@
 </h2>
 <p>非洲系列- 中国移民能否融入非洲？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_thailand_is_russia" target="bbc-mirror">“伊斯兰国”策划“袭击在泰国的俄国人”</a>
 </h2>
