@@ -27,7 +27,7 @@
 </h2>
 <p>伊拉克政府召唤土耳其大使，要求土耳其立即撤回过去几天里派往伊拉克北部的部队。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_azerbaijan_off_shore_rig" target="bbc-mirror">阿塞拜疆里海钻油平台起火30人失踪</a>
 </h2>
