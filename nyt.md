@@ -98,7 +98,7 @@
 </h2>
 <p>探索性别暴力与歧视的艺术展《姦：性别暴力伤害的文化符号》在争议声中被取消。展览各方相互误解相互指责，没人知道取消的决定来自政府还是画廊。                    Courtesy of Tong Yujie                    11月25日北京的一个展览被取消后，艺术家陈庆庆在附近展示其装置作品“黑夜的玫瑰”的玫瑰斗篷。                                        Courtesy of Cui Guangxia                    王笑今（音）的作品“19700502 女孩”，原定于在这个以女性遭受暴力侵害为...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151204/c04readerdonate/" target="nyt-mirror">假如你有450亿美元，你会捐给谁？</a>
 </h2>
