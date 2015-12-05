@@ -46,7 +46,7 @@
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HHoQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎恐袭新增两名嫌犯 比利时"发动群众"</a>
 </h2>
@@ -94,7 +94,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HHoP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">FBI将加州枪击事件列为恐怖主义行为</a>
 </h2>
