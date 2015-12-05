@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_chad_attacks" target="bbc-mirror">乍得湖上发生3次自杀攻击27人死亡</a>
+</h2>
+<p>保安部门的消息人士说，在乍得湖的岛屿上发生了3次自杀攻击，至少27人死亡。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_iraq_turkey_troops" target="bbc-mirror">伊拉克要求土耳其从摩苏尔附近撤军</a>
+</h2>
+<p>伊拉克政府召唤土耳其大使，要求土耳其立即撤回过去几天里派往伊拉克北部的部队。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_azerbaijan_off_shore_rig" target="bbc-mirror">阿塞拜疆里海钻油平台起火30人失踪</a>
 </h2>
 <p>阿塞拜疆国家石油公司说，里海的石油钻井平台在暴风雨中起火，已确定至少一名工人死亡，30人失踪，目前救援行动正在进行。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_belgium_new_suspects" target="bbc-mirror">巴黎袭击：警察正在寻找两名新的嫌疑人</a>
 </h2>
 <p>这两人“携带武器而且十分危险”，据信，他们在9月份帮助萨拉赫旅行前往匈牙利。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151204_vid_china_lonely_parents" target="bbc-mirror">视频：中国“失独”父母养老谁负责</a>
-</h2>
-<p>据估计中国“失独”父母约有100万，他们不但承受失去孩子的痛苦，养老也成问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151204_vid_china_lonely_parents" target="bbc-mirror">视频：谁负责中国“失独”子女父母养老问题</a>
-</h2>
-<p>据估计，这样的“失独”父母在中国大约有100，他们不但承受失去唯一孩子的痛苦，养老也成为问题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
