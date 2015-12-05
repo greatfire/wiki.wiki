@@ -17,6 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HI0L?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">留学中国：收获与挑战</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）随着经济实力的不断增长，巨大的市场和丰富的机遇使中国逐渐成为吸引外国年轻人的磁场。如今已经不只是中国学生走出国门，到欧美求学深造了，越来越多来自西方国家的年轻人也开始走进中国高校，希望能够凭借在华留学的经历为自己的求职履历增添富有亮点的一笔。</p>
+<p>
+《世界报》在线版周六发表了该报驻上海记者的一篇报道，文章对于这些在华留学生的动机和职业前景进行了探讨。作者采访了一位31岁的德国人法比安·施鲁蒂（Fabian Schludi）。2006到2007年，他曾经在济南学习一年，除了学习中文之外，他还研究了中国古代哲学。作为一个"过来人"，如今已经说着一口流利中文、在上海一家建筑设计公司担任经理的法比安提醒那些准备踏上赴华留学之路的年轻人，首先要做好对于未来的规划，并且弄清楚希望凭借在中国留学的经历达到怎样的目标。</p>
+<p>
+<b>中国越来越受德国学生青睐</b></p>
+<p>
+根据德意志学术交流中心（DAAD）和德国高校与科学研究中心（DZHW）的统计，在最受德国学生青睐的留学目的地排名中，中国已经跻身第七名，仅次于奥地利、英国和美国这样的"经典"留学国家。目前掌握的数据显示，每年都有超过6200名德国大学生前往中国。</p>
+<p>
+在这些年轻人的留学动机中，职业前景是非常重要的一个因素。专家建议，应该事先就考虑清楚将来的理想去向。如果在学业结束之后回到欧洲求职，那么在中国的经历足以帮助他们在众多应聘者中脱颖而出。柏林科技大学负责协调与上海同济大学之间的学生交流项目的阿贝尔斯（Sigrun Abels）就对《世界报》记者表示，去中国留学在大学生当中越来越受欢迎，"我们收到的申请往往远远超出可以提供的名额"。</p>
+<p>
+不过，如果是希望留在中国求职发展的话，那么短短一年或者几个学期的交换项目是远远不够的。因为很多公司都对中文水平有很高的要求，对中国的国情和人文有一定了解，否则他们不会考虑德国应聘者，而是更愿意招收一些能说流利英文、同时又满足于不高的薪资水平的中国人。</p>
+<p>
+<b>学好中文才是硬道理</b></p>
+<p>
+法比安对此也深有体会。"要么你就得掌握流利的中文，要么你就别尝试"--这是他在为自己供职的公司招聘时所坚持的信条。很遗憾的是，大多数自称有"中国经验"的应聘者中文水平根本不够。"这样的条件在我这里是没有任何机会的"，法比安说，这虽然听起来很残酷，但事实就是如此。</p>
+<p>
+在汉堡经营一家人事中介公司的穆森博罗克（Dirk Mussenbrock）也强调，如今所谓的"中国通"在就业市场上明显的供过于求，如果没有优秀的中文水平作为筹码的话，已经很难找到立足之地。他提醒很多德国年轻人不要对在中国留学和发展抱有不切实际的幻想。如果希望在中国走上自己职业生涯的开端，那就要做好准备接受一份当地的就业合同以及符合当地收入状况的薪水。因为即使是西方企业，其在华分支机构所雇用的也大多数都是中国人，只有非常少数的高层职位是欧洲人。</p>
+<p>
+德意志学术交流中心在其官方网站上也详细列出了关于外国学生赴中国留学的各种信息。其中也包括，建议留学生在完成在高校的学业之后，继续申请实习。很多在华国际企业都愿意招收实习生，而通过实践经验的积累以及社会关系的建立，外国学生可以为自己今后在中国的职业道路奠定基础。</p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HHwz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：败兴而归的非洲伙伴们</a>
 </h2>
 <p>
@@ -764,56 +791,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HHF8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲央行新决定：债券继续购 存款遭惩处</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）因通胀率远低于预期，欧洲央行行长德拉吉继续向金融系统输入廉价货币。欧洲央行周四做出决定，将购买债券总量提高到1.5万亿欧元。由此欧洲央行走上了一条同美联储截然不同的道路，有迹象显示，美联储主席耶伦（Janet Yellen）将于今年12月中旬提高指导利率，这将是近10年来的第一次。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%A4%AE%E8%A1%8C%E4%BD%95%E6%97%B6%E5%8A%A0%E6%81%AF/a-18808775" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国央行何时加息？ </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>世界早已习惯了廉价资金这个毒品。自2008年以来，美国的利率几乎为零。美联储决心开启利率转折，又担心这会引起全球“瘾君子”们的哗然而迟疑不决。
-(27.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E5%85%83%E5%8C%BA%E7%BB%8F%E6%B5%8E%E6%98%8E%E5%B9%B4%E5%B0%86%E5%B0%8F%E5%B9%85%E5%A4%8D%E8%8B%8F/a-18831119" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧元区经济明年将“小幅”复苏</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧元区19国经济预计明年将继续增长，但专家也警告说，金融不稳定的成员国必须削减赤字，增加投资。 (05.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-德拉吉周四表示，"我们进一步扩大已经采取的措施，因为它们已发挥作用。"他说，"我们有的放矢采取的措施是适当的，对此我们充满信心。" 德拉吉透露，对决定进行表决时，不是全票支持，但是"很大的一部分"同意。</p>
-<p>
-欧洲央行希望欧元区的通货膨胀率达到2%左右，而今年11月的通胀率同比只增长了0.1%，若不采取目前的措施，明年的通胀率将最多达1%。欧洲央行内部专家认为，通胀率在2016与2017年持续走低同能源价格有关。</p>
-<p>
-欧洲央行具体的决定是，将每月购买近600亿欧元债券的措施延长半年，至少延至2017年3月，追加购买3600亿欧元债券。</p>
-<p>
-此外，欧洲央行周四还做出决定，商业银行将为存放在央行的存款缴纳的负利息从原先的0.2%的升至负0.3%，各商业银行今后将资金存放在欧洲央行，费用将比现在更昂贵。与此同时，指导利率保持原先0.05%的历史最低水平。显然此举在于鼓励商业银行不要存放资金，而是将它们投资。欧洲央行希望借助以上手段提振欧元区的经济，并让通胀率恢复到正常水平。</p>
-<p>
-<strong>德国反对，IWF支持</strong></p>
-<p>
-欧洲央行购买成员国国家债券的做法受到一些国家的批评，首当其冲便是德国。央行的决定做出后，德国工商大会总干事万斯雷本（Martin Wansleben）表示，"欧洲央行太急于行动，太夸张了。"为德国政府做年度经济发展预测的所谓"五贤人"之一施纳波女士（ Isabel Schnabel）也认为这条路是错误的，因为越习惯这样做，便越难以退出。</p>
-<p>
-但国际货币基金组织却力挺德拉吉的做法。该组织一名发言人说，新步骤有助于消除欧元区经济复苏中出现的风险。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
