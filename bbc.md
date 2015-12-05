@@ -39,7 +39,7 @@
 </h2>
 <p>巴黎气候大会有报道称，与会国在争议极大的“损失与损害”问题上有望取得进展。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_california_shooting_suspects_family" target="bbc-mirror">加州枪击案：嫌犯家人“对事件感到震惊”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>前英国首相托尼·布莱尔接受BBC访问时表示，英国对叙利亚实施空袭的行动与当年入侵伊拉克的战争并不一样。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_paris_attack_uk_link_report" target="bbc-mirror">巴黎连环袭击：主谋“与英国有联系”</a>
 </h2>

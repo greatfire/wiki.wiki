@@ -17,6 +17,34 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HHt3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国参与打击"伊斯兰国"还需更多士兵</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）作为对联邦议院最新通过的叙利亚军事部署议案的回应，德国联邦国防军联合会（DBwV）再次呼吁，要求向叙利亚派遣更多士兵。</p>
+<p>
+该联合会主席乌斯特纳尔（ André Wüstner）周六（12月5日）对《帕绍新报（Passauer Neuen Presse）》表示，"目前，我们至少需要5000到10000多名士兵。这也是必要的。""因为从明年1月开始，根据德国对法定工作时间的规定，不再允许影响健康的24小时的工作形式出现。"</p>
+<p>
+据该协会估计，联邦国防军精简兵力的幅度过大。主席乌斯特纳尔说，"2011年联邦国防军改革时，还没有发生乌克兰危机和打击'伊斯兰国'的军事行动。"当时这一政策并未考虑到，2016年德国需要超过2万名士兵参与军事行动或为难民提供帮助。乌斯特纳尔还说，"现在德国在阿富汗的维和重建使命还将延长，很快我们还要加强德国在伊拉克北部和马里的驻军。" </p>
+<div class="picBox	
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18896673/16684449" rel="nofollow" style="cursor: pointer;">
+<img width="220" height="293" border="0" src="http://dw.com/image/0,,16684449_404,00.jpg" alt="André Wüstner" title="德国联邦国防军联合会（DBwV）主席乌斯特纳尔"></a>
+<p>德国联邦国防军联合会（DBwV）主席乌斯特纳尔</p>
+</div> <p>
+<b>紧急情况派遣德国KSK特种部队</b></p>
+<p>
+周五（12月5日）联邦议院以绝对多数通过了参与军事打击恐怖组织"伊斯兰国"的议案。德国将派遣1200名士兵参与任务。德国《图片报》周六援引德国议院圈内人士的话称，联邦政府打算在紧急情况下向叙利亚派遣联邦国防军的特种部队（KSK）。德国国防部长冯德莱恩和德国联邦国防军总监察长维克尔（Volker Wieker）在国防委员会讲话时也表示，紧急情况下将派遣特种部队参与任务。可能的紧急任务包括，如果"狂风"战机在执行任务时发生意外，特种部队将参与解救飞行员的任务。</p>
+<p>
+事实上，德国除派遣到叙利亚参与打击行动的士兵外，还额外需要820名士兵前往阿富汗、伊拉克和马里。同时，德国派往土耳其参与导弹防御系统部署的300名士兵，其授权也将到期。由于从阿富汗的撤军，今年德国在国外部署士兵人数已降低到1990年以来的最低水平。目前驻扎在海外的只有德国联邦国防军的3000名士兵。顶峰时期曾有1万多名士兵。</p>
+<p>
+2010年联邦国防军启动改革期间，义务征兵制度终止。德国的兵力从当时的25万大幅下降。现在，新的"敌人"已出现，接踵而来的是一个又一个改革。</p>
+
+</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HHqV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"百名红通"第4号嫌犯从美国返京自首</a>
 </h2>
 <p>
@@ -46,7 +74,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HHoQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎恐袭新增两名嫌犯 比利时"发动群众"</a>
 </h2>
@@ -844,68 +872,6 @@ rechts
 报告预期，南亚将能实现原定目标，2015年和2016年的经济增速分别达到6.9%和7.3%。报告指出，印度工业生产、公共投资以及零售业销售的旺势增长有助于抵消不丹、马尔代夫和尼泊尔等国的疲弱增长。报告保持迄今对印度的预测值：今明两年，该国经济增速将分别是7.4%和7.86%。</p>
 <p>
 报告略微下调对中亚的经济增速预测值：2015年为3.2%（原为3.3%）；2016年为3.3%（原为4.2%）。报告指出，尤其是油、气等原料价格低、俄罗斯联邦经济复苏缓慢，都使该地区经济受累。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HGsZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港高铁一地两检成宪制保卫战？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）2010年，逾千人包围香港立法会，结果在争议中通过兴建高铁的拨款。从那一刻开始，五年以来有关高铁争议不断。负责工程的港铁公司多次宣布工程延误，通车期由初定的2015年年中，延至最新的目标2018年第三季。随之而来，就是工程造价不断上升，5年前拨款650亿元，增至800多亿元，超支约三成，因而令作为纳税人的部分市民担心，高铁是个无底深潭，更可能成为千亿工程。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E9%BB%91%E5%AE%A2%E6%94%BB%E5%87%BB%E9%A6%99%E6%B8%AF%E6%B3%9B%E6%B0%91/a-18886820" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">媒体：中国黑客攻击香港泛民</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>香港区议会选举刚在上月底落幕，选战背后原来还有一场网络攻防战。路透社报道，区议会选举前夕，至少20名民主党成员的电邮遭黑客入侵，专家称黑客IP地址来自中国。 (01.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%A0%E4%B8%AD%E5%90%8E%E6%94%BF%E5%85%9A%E6%96%B0%E8%80%81%E4%BA%A4%E6%9B%BF-%E4%BC%9E%E5%85%B5%E8%B5%B0%E8%BF%9B%E8%AE%AE%E4%BC%9A/a-18868969" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">占中后政党新老交替 "伞兵"走进议会</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>占中后香港首场区议会选举结果出炉，在占领效应下，146.8万人投票，投票率达47%，创历史新高。建制派仍然占绝大优势，泛民主要政党议席稍有增长。 (23.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%AE%98%E5%AA%92%E7%8B%A0%E6%89%B9%E5%9B%BD%E8%B6%B3%E5%90%81%E9%87%8D%E7%BD%9A%E6%B8%AF%E7%90%83%E8%BF%B7%E5%98%98%E5%9B%BD%E6%AD%8C/a-18858832" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国官媒狠批国足　吁重罚港球迷嘘国歌</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>世界杯预选赛香港主场对中国踢平后，官媒新华社发表文章，指中国队两次被香港逼和，也输给卡塔尔，几乎刷新"史上最耻辱纪录"。《环球时报》社评则指，不应忽略香港球迷"恶劣表现"，要求国际足联重罚港足。 (18.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>年间超支三成　须额外</b><b>200</b><b>亿公帑</b> </p>
-<p>
-最近，香港特区政府与负责工程的港铁公司就超支安排达成协议，双方同意以844亿元作为"封顶价"，如再有额外开支需要由港铁承担。就此，香港政府需要再向立法会申请194亿元拨款，期望立法会明年3月前通过。运输及房屋局局长张炳良明言，若工程最终"烂尾"，会是赔了夫人又折兵。建制派议员普遍认为，难以不支持拨款，否则工程"烂尾"后果更严重。但泛民主派表明反对，除了因为超支严重，"一地两检"问题更为重要。</p>
-<p>
-<b>"一地两检"须中方人员到港执法</b> </p>
-<p>
-所谓"一地两检"，就是在同一个地方完成旅客出境和入境的手续。现在中港两地只有在深圳湾口岸实施"一地两检"，口岸大楼位于深圳，当年中国全国人大常委会通过，授权香港政府派员在大楼内的港方口岸执行香港法律。</p>
-<p>
-但是，高铁香港段的"一地两检"处理却有不同，是要在香港西九龙的总站完成出境及入境手续，变相需要由香港授权内地人员在港执法，但此举涉及复杂的法律问题。因为全国性法律不适用于香港，而《基本法》列明香港特区享有高度自治权，如果允许内地人员来港执法，有可能会抵触《基本法》，反对者更认为会损害一国两制。</p>
-<p>
-香港律政司司长袁国强上月到北京，与中国相关部门商讨"一地两检"。他在会晤后表示，两地已有共识实施"一地两检"，更明言容许内地执法人员来港执法是无可避免，问题是如何解决宪制问题及内地人员有多大执法权力。此言一出，随即引来正反双方的笔战。</p>
-<p>
-<b>反对者忧损害一国两制</b> </p>
-<p>
-一直监察高铁工程问题的公共专业联盟政策召集人黎广德于香港《苹果日报》撰文。他指，《基本法》为保障一国两制而设计，精髓就是要排除内地人员在港执法的可能，否则公安入城，邓小平说"香港人生活方式不变"的承诺便烟消云散。他又称，"一地两检"最致命的地方，是为公安入城建立法理依据。今天特区政府自然会说公安执法只限于高铁西九总站，但如果这种违反《基本法》的安排被扭曲为符合《基本法》，将来公安扩权和扩大执法范围便只需本地立法。</p>
-<p>
-不过，中国全国港澳研究会会员丶深圳大学基本法研究中心教授宋小庄在香港《明报》撰文指，1990年全国人大《关于设立香港特别行政区的决定》订明，香港特别行政区的行政区域图由国务院另行公布，这不是《基本法》组成部分，修改也不受《基本法》限制。香港《基本法》第7条也规定，香港特别行政区境内的土地和自然资源属于国家所有，因此中央政府可以发出指令，将西九口岸一小部分土地或空间划归由内地边境检查站使用。</p>
-<p>
-事实上，世界各地也有"一地两检"的例子。例如英国伦敦、比利时布鲁塞尔与法国巴黎之间欧洲之星列车，旅客可在出发地先办理出入境手续。美国和加拿大也有一地两检的安排。不过，袁国强曾表示，上述例子涉及两个主权国，相对较容易处理，但香港在一国两制的宪制下，无论在法律和技术上处理更为复杂。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
