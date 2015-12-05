@@ -46,7 +46,7 @@
 
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HHoQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎恐袭新增两名嫌犯 比利时"发动群众"</a>
 </h2>
@@ -123,7 +123,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HHlV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：中国与非洲的一拍即合</a>
 </h2>
@@ -256,7 +256,7 @@
 <em>[摘编自其它媒体的内容，不代表德国之声的立场与观点]</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HHkT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">CNN：加州枪击案的女袭击者曾宣布效忠“伊斯兰国”</a>
 </h2>
