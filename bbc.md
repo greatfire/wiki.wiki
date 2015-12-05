@@ -27,7 +27,7 @@
 </h2>
 <p>美国媒体报道巴黎连环袭击案主谋与英国有联系，英国内政部尚未证实消息。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_syria_airstrike_raf_cyprus" target="bbc-mirror">叙利亚空袭：英国空军战机从塞浦路斯出发</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>日本和美国周五称要推行在具有重要战略地位的冲绳建设新航空基地，并且要加速归还冲绳的一些土地。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_europe_flights_pnr" target="bbc-mirror">欧盟将建立航空乘客信息共享系统</a>
 </h2>

@@ -17,6 +17,83 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HHoQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎恐袭新增两名嫌犯 比利时"发动群众"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）目前仍在逃的巴黎恐袭嫌犯萨拉赫，于9月在两名携带伪造身份证件男子的陪同下，经过匈牙利和奥地利边境时被警察拦截过。</p>
+<p>
+两人自称是比利时公民苏菲亚尼·卡耶奥（Soufiane Kayal ）和萨米尔·布齐德（Samir Bouzid）。目前尚不知道他们的真实姓名。</p>
+<p>
+警方还公布了两名嫌犯的肖像。</p>
+<p>
+<b>萨米尔·布齐德（</b><b>Samir Bouzid</b><b>）</b></p>
+<p>
+伪造身份的布齐德在巴黎发生恐袭4天后，曾将750欧元转进巴黎恐袭案主谋阿巴乌德（Abdelhamid Abaaoud）的表妹哈斯娜·阿布拉森（Hasna Ait Boulahcen）的帐户。</p>
+<p>
+阿巴乌德和阿布拉森两人在警方在巴黎北郊的一次搜捕行动中丧生。</p>
+<p>
+<b>苏菲亚尼·卡耶奥（</b><b>Soufiane Kayal </b><b>）</b></p>
+<p>
+卡耶奥的名字被用来在比利时南部"奥维莱斯（Auvelais）"租过房。据比利时媒体报道，恐袭嫌犯曾藏匿于这栋房子，策划恐袭及制造炸弹。</p>
+<p>
+比利时检查官在发表的一份声明中称，"比利时联邦检察官办公室和调查法官再次呼吁市民协助警方共同找出这两名新嫌犯。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18896386/18894565" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18894565_401,00.jpg" alt="Frankreich Cafe A La Bonne Biere Trauer nach den Anschlägen von Paris" title="遭遇恐袭的巴黎一处咖啡馆外仍有哀悼者献花"></a>
+<p>遭遇恐袭的巴黎一处咖啡馆外仍有哀悼者献花</p>
+</div> <p>
+<b>正在进行的搜捕</b></p>
+<p>
+包括两名新嫌犯在内，目前被列入国际通缉令名单中的共有4名巴黎恐袭嫌犯。此外，比利时还拘押了8名嫌犯。</p>
+<p>
+<b>与英国有联系？</b></p>
+<p>
+与此同时，法新社援引美国《华尔街日报》的消息称，被指控为巴黎恐袭主谋的阿巴乌德被怀疑与英国的几个人有联系。</p>
+<p>
+该报还称，其中一名巴黎袭击案炸弹手，在发动攻击前，曾打电话到一个伯明翰的电话号码。报道认为，至少有一名嫌犯，在袭击案发生前到过英国，同极端组织"伊斯兰国"的高层朱奈德·侯赛因（Junaid Hussain）见面。</p>
+<p>
+英国内政部尚未证实该报道的真实性。</p>
+<p>
+11月13日，巴黎多地发生的恐袭案，造成130人死亡，350多人受伤。</p>
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HHoP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">FBI将加州枪击事件列为恐怖主义行为</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国联邦调查局副局长博迪奇（David Bowdich）表示，FBI已将枪击案列为恐怖主义行为进行调查。到目前为止，人们还没有发现事件与"伊斯兰国"或者其他恐怖组织之间有关联系。调查人员认为，这是一起个案。人们没有发现袭击人是恐怖组织成员的迹象。两人很有可能受到圣战者和国际恐怖组织意识形态的影响而极端化。 </p>
+<p>
+博迪奇还表示，两人的行动无疑经过了策划。袭击者拥有武器库存。调查人员在他们的住处发现了12枚土制钢管炸弹和超过4500发子弹，另外，人们还发现了自制炸药的材料。这对夫妇有能力继续制造暴力事件。有可能他们还策划了其他的袭击。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18896385/18894133" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18894133_404,00.jpg" alt="USA Kalifornien Schießerei in San Bernardino" title="调查工作仍在继续"></a>
+<p>调查工作仍在继续</p>
+</div>
+<p>美国联邦调查局局长科米(James Comey)在华盛顿表示，没有发现作案者受到IS指使的线索。</p>
+<p>
+案发后，调查人员先是集中对男袭击者进行调查。不过，他的妻子显然扮演了决定性的角色。根据多家媒体的报道，27岁的女袭击者马立克（Tashfeen Malik）曾经在网络社交平台脸书上宣布
+<a href="http://dw.com/zh/cnn%E5%8A%A0%E5%B7%9E%E6%9E%AA%E5%87%BB%E6%A1%88%E7%9A%84%E5%A5%B3%E8%A2%AD%E5%87%BB%E8%80%85%E6%9B%BE%E5%AE%A3%E5%B8%83%E6%95%88%E5%BF%A0%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD/a-18896141">效忠伊斯兰国</a>
+头目阿布·贝克尔·巴格达迪（Abu Bakr al-Baghdadi）。根据CNN的报道，28岁的男袭击者法鲁克（Syed Rizwan Farook）是巴基斯坦移民后裔，他与马立克在网络上相识。马立克是巴基斯坦人，在嫁给法鲁克之前生活在沙特阿拉伯。</p>
+<p>
+12月2日在加州圣伯纳迪诺（San Bernardino）一家卫生机构，法鲁克和妻子发动枪袭，枪击案造成了14人死亡、21人受伤。法鲁克本人就在这家卫生机构供职，枪击发生在一场圣诞派对期间。遇难者年龄在26岁到60岁之间。</p>
+<p>
+枪手夫妇有一个6个月大的女儿。在试图逃逸时两人被警方击毙。袭击者家人律师表示，他们没有看到任何迹象显示这对夫妇"具有极端主义观点"。他们对血案的发生表示震惊，愿与调查部门进行密切合作。</p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HHlV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：中国与非洲的一拍即合</a>
 </h2>
 <p>
@@ -829,125 +906,6 @@ rechts
 德国《每日镜报》（Tagesspiegel）的一篇评论文章也指出，要想继续推动经济发展，中国亟待实行的改革清单还很长："国有企业仍然占据中国经济的主导地位--尽管政府已经承诺要支持自由创业。与此同时，经济发展过分依赖于政府支出--鉴于不少地方财政越来越入不敷出，这已经构成了严重的问题。此外，还有很多在西方人眼中无法理解的东西：比如，领取社会福利的数额仍然要取决于出生地。新闻和言论自由的缺乏也就更不用提了。现在，中国有机会把这些延迟的改革补上。我们希望，这个国家能够充分利用这个机会。"</p>
 <p>
 <em>[摘编自其它媒体的内容，不代表德国之声的立场与观点]</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HGF7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美中打击网络犯罪领域合作有进展</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国司法部周三（12月2日）通报说，美中代表本周在华盛顿举行的首次高级别联合对话中达成了《美中打击网络犯罪及相关事项指导原则》。美方代表中包括司法部长林奇（Loretta Lynch）、国土安全部长约翰逊（Jeh Johnson），中方代表中包括国务委员、公安部长郭声琨。</p>
-<p>
-美国司法部称，根据所达成的《指导原则》，两国将于明年春季，以共同认可的网络犯罪案件、恶意网络行为和网络保护为场景举行"桌面推演"，增进对于对方预期反应的理解，以及加强合作。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18890353/18515026" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18515026_404,00.jpg" alt="USA US-Bundesverwaltung OPM in Washington" title="美国联邦人事管理局大楼"></a>
-<p>美国联邦人事管理局大楼</p>
-</div>
-<p>此次高级别联合对话是依据两国领导人今年9月就网络安全达成的初步共识长期准备的结果。</p>
-<p>
-美司法部宣布，明年6月举行举行下一轮联合对话。</p>
-<p>
-中国公安部长郭声琨表示，《指导原则》将对网络安全措施的实施发挥"重要影响"。他补充说，双方决定，在相关事务上继续进行坦率讨论。</p>
-<p>
-郭声琨未提及新华社本周就有关去年美国联邦人事管理局大量敏感个人数据遭黑客窃取事件的一项报道。该报道称，相关黑客事件是刑事犯罪行为，并无官方背景，但报道被视为间接承认攻击者确实来自中国。据信，黑客共窃取了2200多万名美国联邦雇员的个人数据。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18890353/17505974" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17505974_404,00.jpg" alt="USA Pressekonferenz Jeh Johnson Operation gegen Kinderpornoring" title="美国土安全部长约翰逊"></a>
-<p>美国土安全部长约翰逊</p>
-</div> <p>
-《华盛顿邮报》周三报道说，中方逮捕了数名涉嫌与此案有关人士。接近美国官方的人士对路透社表示，他们相信，此次黑客攻击行为是政府支持的网络袭击行为，其对象是"合法的情报目标"。</p>
-<p>
-美国政府官员称，迄今尚未发生显示相关被盗数据用于任何恶意目的的事件。</p>
-<p>
-新华社今天公布的关于中美打击网路犯罪联合对话《成果声明》中称，中美两国决定本着"依法、对等、坦诚、务实"的原则，继续推进各项工作，开展经验交流，建设性管控分歧，为此，将建立双边相关热线，随时直接沟通。</p>
-<p>
-美中网络事件和网络保护专家定于周四会面，做细节性磋商。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HGFG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国司法部起诉16名国际足联高官</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B8%83%E6%8B%89%E7%89%B92018%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E5%86%85%E5%AE%9A%E4%BF%84%E7%BD%97%E6%96%AF%E4%B8%BB%E5%8A%9E/a-18814730" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">布拉特：2018年世界杯内定俄罗斯主办</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>近来麻烦不断的国际足联主席布拉特发起“反攻”，指责英美因为申办世界杯不成而制造针对该组织的丑闻。他同时爆料，俄罗斯获得2018年世界杯主办权是幕后交易的结果。 (29.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E8%B6%B3%E8%81%94%E4%B8%BB%E5%B8%AD%E6%88%96%E6%99%9A%E8%8A%82%E9%9A%BE%E4%BF%9D/a-18743006" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国际足联主席或“晚节难保”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>继国际足联深陷一系列受贿丑闻之后，该组织再次遭遇“大地震”。曾经强大而不可一世的国际足联主席布拉特，在即将退位时却要面对司法机关的刑事调查。 (26.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B6%B3%E8%81%94%E5%86%8D%E9%9C%87%E8%8D%A1-%E5%B8%83%E6%8B%89%E7%89%B9%E6%99%AE%E6%8B%89%E8%92%82%E5%B0%BC%E5%9D%87%E8%A2%AB%E5%81%9C%E8%81%8C/a-18768183" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">足联再震荡： 布拉特、普拉蒂尼均被停职　</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>国际足联道德委员会决定，对国际足联主席布拉特和欧洲足联主席普拉蒂尼分别做出暂时停职90天的处理。国际足联道德委员会周四还宣布，国际足联秘书长瓦尔克也被停职。普拉蒂尼不服上诉。
-(08.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%80%E5%90%8Dfifa%E9%AB%98%E5%AE%98%E5%B7%B2%E8%A2%AB%E5%BC%95%E6%B8%A1%E8%87%B3%E7%BE%8E%E5%9B%BD/a-18590012" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">一名FIFA高官已被引渡至美国</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>国际足联丑闻的处理工作进入新的阶段。瑞士已将一位被捕的国际足联高层引渡到美国。不过瑞士司法部门并没有透露这名男子的具体身份。 (16.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E8%B6%B3%E8%81%94%E9%99%B7%E8%85%90%E8%B4%A5%E4%B8%91%E9%97%BB-%E4%B8%BB%E5%B8%AD%E5%B8%83%E6%8B%89%E7%89%B9%E5%AE%A3%E5%B8%83%E8%BE%9E%E8%81%8C/a-18492999" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国际足联陷腐败丑闻 主席布拉特宣布辞职</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周二晚间，刚刚连任不久的国际足联主席布拉特召开记者会，宣布辞去职务。 (02.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p> （德国之声中文网）周四美国联邦司法部部长、总检察长林奇（Loretty Lynch）宣布，就国际足联有关腐败的调查中将对16名官员进行起诉。新闻会上，她没有透露涉嫌腐败人员的名单，但美联社报道，16人当中包括5名现任和过去的国际足联执委会成员。<br><br>
-当天早晨，瑞士警方在苏黎世一豪华酒店展开突击搜查，拘捕了两名国际足联高级官员。据悉，这两名来自南美的高官涉嫌在市场推广中受贿。<br><br>
-瑞士检方已经在周四(12月3日)早间确认了这一消息。据德新社了解，被捕的两名官员系两名副主席，分别为来自巴拉圭的安格尔-纳波特(Juan Angel Napout)以及来自洪都拉斯的哈威特-巴内加斯(Alfredo Hawit Banegas)。目前，这两人都应美国司法机关的要求而被关押、等候引渡。他们被指控收受了数百万美元的贿赂。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18890362/18892434" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18892434_401,00.jpg" alt="FIFA Baur au Lac Hotel Polizei" title="瑞士警方在拘捕行动中"></a>
-<p>瑞士警方在拘捕行动中</p>
-</div>
-<p><br><br>
-今年5月27日，瑞士警方已经应美国方面的请求逮捕了7名涉嫌腐败的国际足联高官。其中，副主席韦伯(Jeffrey Webb)以及执委玛利亚-马林(José Maria Marin)目前已经被引渡前往美国。而在5月29日，身处腐败丑闻中的国际足联再次选举布拉特(Joseph Blatter)为主席。不过，布拉特不久后宣布将辞职。而到了10月7日，他以及欧足联主席普拉蒂尼(Michel Platini)都被国际足联停职。<br><br>
-涉嫌受贿<br><br>
-瑞士司法机关透露，11月29日，美国司法部向瑞士方面提出要求逮捕安格尔-纳波特以及哈威特-巴内加斯。《纽约时报》报道称，这两名官员在世界杯南美预选赛的市场推广工作中涉嫌受贿。<br><br>
-瑞士当局表示，之所以是由美国方面提出引渡要求，是因为嫌疑人的部分犯罪行为是在美国境内商议的，而且赃款的支付也是通过美国的银行进行的。瑞士官方并没有对两名被捕高官的身份进行证实。<br><br>
-国际足联则发表书面声明，表示已经了解到了由美国司法部发起的这次拘捕行动。<br><br><strong>剩余执委照常开会</strong><br><br>
-总部位于苏黎世的国际足联周四上午依然按照原定计划召开执委会议。不过，被捕的高官以及被停职的布拉特、普拉蒂尼没能参加会议。国际足联的此次会议主要讨论对该机构的全面改革方案。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
