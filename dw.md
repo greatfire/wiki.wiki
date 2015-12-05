@@ -42,7 +42,7 @@
 德意志学术交流中心在其官方网站上也详细列出了关于外国学生赴中国留学的各种信息。其中也包括，建议留学生在完成在高校的学业之后，继续申请实习。很多在华国际企业都愿意招收实习生，而通过实践经验的积累以及社会关系的建立，外国学生可以为自己今后在中国的职业道路奠定基础。</p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HHwz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：败兴而归的非洲伙伴们</a>
 </h2>
@@ -224,7 +224,7 @@
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HHoP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">FBI将加州枪击事件列为恐怖主义行为</a>
 </h2>
@@ -253,7 +253,7 @@
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HHlV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：中国与非洲的一拍即合</a>
 </h2>

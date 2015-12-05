@@ -27,7 +27,7 @@
 </h2>
 <p>出席巴黎联合国气候大会的各国政府代表达成一份协议草案。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_california_shooting_obama_strong" target="bbc-mirror">奥巴马：美国“不会被恐怖吓倒”</a>
 </h2>
