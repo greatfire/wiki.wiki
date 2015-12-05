@@ -32,7 +32,7 @@
 </h2>
 <p>英、德、澳大利亚等美国盟友不顾华盛顿顾虑向中国靠拢。作为输出经济实力的工具，亚投行把矛头指向布雷顿森林体系，试图改变由来已久的游戏规则。奥巴马政府展开防卫战。                Greg Baker/Agence France-Presse — Getty Images                2014年11月，中国国家主席习近平在美国总统奥巴马和国务卿约翰·克里访华期间讲话。拥有大量财富和资源的中国正在全球经济的谈判桌上同美国较量。                                    Rolex Dela Pena/European Pressphoto ...</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151204/c04farook/" target="nyt-mirror">加州枪案：夫妇疑凶初为父母，动机成谜</a>
 </h2>
