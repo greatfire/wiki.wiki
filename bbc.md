@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_san_jose_galleon" target="bbc-mirror">哥伦比亚找到满载财宝的西班牙沉船</a>
+</h2>
+<p>哥伦比亚总统胡安·曼努埃尔·桑托斯说，在哥伦比亚沿海发现了300多年前被英国击沉的满载宝藏的西班牙沉船。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_chad_attacks" target="bbc-mirror">乍得湖上发生3次自杀攻击27人死亡</a>
 </h2>
 <p>保安部门的消息人士说，在乍得湖的岛屿上发生了3次自杀攻击，至少27人死亡。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_un_north_korea_human_rights" target="bbc-mirror">联合国安理会将讨论朝鲜人权 中国反对</a>
 </h2>
 <p>美国驻联合国大使萨曼莎·鲍尔（Samantha Power）说，只要朝鲜继续侵犯人权，安理会对此表达关注是“关键”的举动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_belgium_new_suspects" target="bbc-mirror">巴黎袭击：警察正在寻找两名新的嫌疑人</a>
-</h2>
-<p>这两人“携带武器而且十分危险”，据信，他们在9月份帮助萨拉赫旅行前往匈牙利。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
