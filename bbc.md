@@ -87,7 +87,7 @@
 </h2>
 <p>泰国警方说，他们接到来自莫斯科的情报，说有10名来自叙利亚的伊斯兰国分子已潜入泰国准备袭击当地的俄国人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151204_pic_climatechange" target="bbc-mirror">图辑：巴黎气候大会五彩缤纷的科技文化</a>
 </h2>
