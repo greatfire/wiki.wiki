@@ -33,7 +33,7 @@
 </h2>
 <p>英国开始对叙利亚境内的“伊斯兰国”（IS）组织实施空袭以来，皇家空军首次在塞浦路斯的基地派出台风战斗机执行任务。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_okinawa_us_air_base" target="bbc-mirror">日美称要推行冲绳美军基地迁移计划</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>美国驻联合国大使萨曼莎·鲍尔（Samantha Power）说，只要朝鲜继续侵犯人权，安理会对此表达关注是“关键”的举动。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_belgium_new_suspects" target="bbc-mirror">巴黎袭击：警察正在寻找两名新的嫌疑人</a>
 </h2>
