@@ -21,7 +21,7 @@
 </h2>
 <p>BBC中文网记者子川带您领略俄国“金环”小镇13世纪历史遗迹的风采。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_climate_deal_draft" target="bbc-mirror">巴黎气候大会代表批准协议草案</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>数以万计非洲人在中国工作生活；百万中国人在非创业。双边进出口数字令人乍舌。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_world_climate_summit_loss_damage" target="bbc-mirror">巴黎气候大会关键议题“有进展”</a>
 </h2>
