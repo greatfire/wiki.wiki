@@ -63,7 +63,7 @@
 </h2>
 <p>中国庆祝“宪法日”之际，作家傅志彬因出版销售《洗脑的历史》一书被有罪入狱。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_uk_syria_cameron" target="bbc-mirror">英首相：空袭IS对政治解决叙问题有利</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>社交网站公司Facebook首席执行官马克·扎克伯格表示，他与妻子新设立的慈善项目是一家有限责任公司，不会从中获得税收优惠。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151204_vid_chinese_in_africa" target="bbc-mirror">视频：非洲系列- 中国移民能否融入非洲？</a>
 </h2>
