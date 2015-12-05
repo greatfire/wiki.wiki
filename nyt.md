@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151205/c05chinabank/" target="nyt-mirror">亚投行，中国重建世界经济秩序的权杖（一）</a>
+</h2>
+<p>英、德、澳大利亚等美国盟友不顾华盛顿顾虑向中国靠拢。作为输出经济实力的工具，亚投行把矛头指向布雷顿森林体系，试图改变由来已久的游戏规则。奥巴马政府展开防卫战。                Greg Baker/Agence France-Presse — Getty Images                2014年11月，中国国家主席习近平在美国总统奥巴马和国务卿约翰·克里访华期间讲话。拥有大量财富和资源的中国正在全球经济的谈判桌上同美国较量。                                    Rolex Dela Pena/European Pressphoto ...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151204/c04farook/" target="nyt-mirror">加州枪案：夫妇疑凶初为父母，动机成谜</a>
 </h2>
 <p>屠杀发生当天，法鲁克夫妇把孩子交给奶奶，托辞去医院。傍晚时分，两人全副武装闯入圣贝纳迪诺一家社会服务中心，打死至少14人。他们在随后与警方枪战中被击毙。                Matt Masin/The Orange County Register, via Associated Press                周三晚间，洛杉矶，嫌疑人赛义德·法鲁克的姻亲法尔汉·汗在新闻发布会上谴责圣贝纳迪诺的枪击事件。                                    California Department of Motor Vehicles           ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151203/t03treasure/" target="nyt-mirror">沉船宝藏该归谁？民间寻宝活动引发争议</a>
 </h2>
 <p>由于技术进步，发现和重获海底宝藏变得更容易。但将谁有权拥有海底的历史文物？商业寻宝者不惜花大量金钱打捞，但受到政府、联合国和海洋考古学家的指责，甚至法律起诉。                Travis Dove for The New York Times                领导圣何塞号大帆船探索活动的船长丹·波特在南卡罗来纳州附近的巴拿马湾海域勘察。                                    Carol Tedesco                    IMDI公司保护实验室里从圣何塞号上打捞出水的银币。                     ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/design/20151204/t04iht-gold23/" target="nyt-mirror">中国消费者为什么爱24K金</a>
-</h2>
-<p>对中国新娘来说，一对24K金的龙凤手镯可能是比钻石更满意的结婚礼物。但就算爱不持久，你也可以把黄金变现，总不吃亏。而今，珠宝商希望把亚洲人的传统黄金推向世界。                Lam Yik Fei for The New York Times                周大福的员工在店里摆放橱窗里的24K金首饰。这里是香港旺角的一家店。                                    Lam Yik Fei for The New York Times                    周大福的一件龙和孔雀样式的项链。               ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
