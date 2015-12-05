@@ -69,7 +69,7 @@
 </h2>
 <p>英国首相卡梅伦说，对叙利亚境内“伊斯兰国”组织发动空袭，有利于解决叙利亚的政治问题。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_world_zuckerberg_defence" target="bbc-mirror">裸捐被质疑 扎克伯格称没获得税收利益</a>
 </h2>
