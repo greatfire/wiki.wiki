@@ -17,7 +17,19 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_azerbaijan_off_shore_rig" target="bbc-mirror">阿塞拜疆里海钻油平台起火30人失踪</a>
+</h2>
+<p>阿塞拜疆国家石油公司说，里海的石油钻井平台在暴风雨中起火，已确定至少一名工人死亡，30人失踪，目前救援行动正在进行。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151205_pic_gal_vladimir_suzdal" target="bbc-mirror">俄国金环小镇弗拉基米尔·苏兹达尔</a>
+</h2>
+<p>BBC中文网记者子川带您领略俄国“金环”小镇13世纪历史遗迹的风采。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151205_pic_gal_vladimir_suzdal" target="bbc-mirror">图辑：俄国金环小镇弗拉基米尔苏兹达尔</a>
 </h2>
 <p>BBC中文网记者子川带您领略俄国“金环”小镇13世纪历史遗迹的风采。</p>
 <p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151204_vid_china_lonely_parents" target="bbc-mirror">视频：谁负责中国“失独”子女父母养老问题</a>
 </h2>
 <p>据估计，这样的“失独”父母在中国大约有100，他们不但承受失去唯一孩子的痛苦，养老也成为问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151204_balachrishnan_cult" target="bbc-mirror">英国一个信仰组织的领导人因性侵获罪</a>
-</h2>
-<p>伦敦一个自称是毛泽东主义者的信仰组织领袖被认定对被囚禁的女性使用暴力、恐吓和性侵犯。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_us_california_shooter_is" target="bbc-mirror">加州枪击凶手曾“宣誓效忠‘伊斯兰国’”</a>
-</h2>
-<p>美国媒体引用官员的话说，27岁的塔什芬·马利克（Tashfeen Malik）曾在脸书上以一个不同的帐户做出此举。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
