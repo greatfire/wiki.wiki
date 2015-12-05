@@ -57,7 +57,7 @@
 </h2>
 <p>伦敦一个自称是毛泽东主义者的信仰组织领袖被认定对被囚禁的女性使用暴力、恐吓和性侵犯。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_us_california_shooter_is" target="bbc-mirror">加州枪击凶手曾“宣誓效忠‘伊斯兰国’”</a>
 </h2>
