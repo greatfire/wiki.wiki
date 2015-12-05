@@ -17,6 +17,47 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HHwz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：败兴而归的非洲伙伴们</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"在以往，中非峰会是喜气洋洋的会谈，伴随着新纪录。非洲国家的首脑带着越来越长的愿望单前往北京，而中国整修非洲铁路网络，建公路、体育馆和医院……中国成为了这个被西方所忽视的大陆最重要的贸易伙伴"，《柏林报》12月5日经济版一篇文章在开头这样写道。</p>
+<p>
+然而今年的情况有所不同。"周五（12月4日）开始的
+<a href="http://dw.com/zh/%E4%B8%AD%E9%9D%9E%E5%90%88%E4%BD%9C%E8%AE%BA%E5%9D%9B%E9%9D%9E%E6%B4%B2%E5%85%84%E5%BC%9F%E7%9A%84%E8%AE%A8%E4%BB%B7%E8%BF%98%E4%BB%B7/a-18885079">中非合作论坛峰会</a>
+的气氛第一次不是太好。51国代表第一次面临这种情况，他们的愿望单可能无法全部得到满足。中国的经济问题影响了这种'南南合作'。"</p>
+<p>
+文章写道：在今年上半年，中国对非洲的直接投资与从非洲的进口量都下降了超过40%。尼日利亚、安哥拉这些向中国寻求资本援助的国家败兴而归。赞比亚这样国家收入60%依赖铜出口--特别是向中国出口的国家，在铜价几乎折半的情况下，不得不开始实行紧缩措施，其货币也贬值了45%。该国商务部长说，"我们必须找到其他可以向中国出口的产品"，然而这又谈何容易。</p>
+<p>
+文章随即总结了双边关系的症结：非洲向亚洲出口的主要是原材料，而亚洲向非洲出口的主要是制成品。非洲纺织业受到来自中国的廉价纺织品的严重打击。"对于非洲急需的工业化，这个亚洲伙伴（中国）至今没提供什么帮助。"</p>
+<p>
+"如今，非洲国家首脑们希望，中国企业可以更多地把生产环节转移至非洲，至少从理论上来看，这在经济上是合理的，毕竟中国劳动力越来越昂贵，而从非洲货运至欧洲路更短。……然而专家提醒，不要被兴奋冲昏了头脑。因为：虽然北京可以吩咐中国国企在非洲修铁路、从这里买原材料，然而对于一家中国纺织企业是否把厂子开到非洲，北京没有太多的影响力。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18896917/18257673" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18257673_401,00.jpg" alt="Südkorea Schönheitsoperation für Touristen"></a>
+
+</div> <p>
+<b>"为职业梦想而整鼻子"</b></p>
+<p>
+《世界报》网络版本周关注了中国为找工作而整形的社会现实。文章在开头写道："好工作竞争非常激烈，大学毕业生人数不断增加，而经济增速放缓--在中国，美貌也成为了就业市场的资本，而整形手术越来越受欢迎。"</p>
+<p>
+文章以一名叫"叶子"（化名）的中国女孩为例，讲述了她垫高鼻梁、割双眼皮、美肤拉皮的故事。叶子为这些整形手术花了近7000欧元，而她前往韩国首尔的旅行费用还不包括在内。她说，自己刚35岁，设计时尚皮包品牌，希望看起来更年轻、更精神。</p>
+<p>
+"光有本事是不够的，美丽更重要"，叶子说。</p>
+<p>
+"像叶子一样，越来越多中国人开始在外形上投资。整形市场每年增长30%。中国整形美容协会表示，中国很快就会跻身整形手术量排行榜的三甲，仅次于巴西和美国。……《中国青年报》报道称，60%受访的年轻人表示愿意接受整形手术。"</p>
+<p>
+文章说，香港社会学者文华（音译）在她《购买美丽：中国整形手术》的书中总结道："这（整形）是为了提高美貌资本。在劳动市场上，仍然有年龄、性别、身高方面的歧视。"</p>
+<p>
+<i>[</i><i>摘编自其它媒体的内容，不代表德国之声的立场与观点]</i></p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HHt3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国参与打击"伊斯兰国"还需更多士兵</a>
 </h2>
 <p>
@@ -769,104 +810,6 @@ rechts
 欧洲央行购买成员国国家债券的做法受到一些国家的批评，首当其冲便是德国。央行的决定做出后，德国工商大会总干事万斯雷本（Martin Wansleben）表示，"欧洲央行太急于行动，太夸张了。"为德国政府做年度经济发展预测的所谓"五贤人"之一施纳波女士（ Isabel Schnabel）也认为这条路是错误的，因为越习惯这样做，便越难以退出。</p>
 <p>
 但国际货币基金组织却力挺德拉吉的做法。该组织一名发言人说，新步骤有助于消除欧元区经济复苏中出现的风险。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HGp7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：中国对非援助讲究“接地气”</a>
-</h2>
-<p>
-<p>
-<b>德国之声：过去十年间，中非合作增长非常快，中国对非洲的贷款额度已经从</b><b>2009</b><b>年的</b><b>50</b><b>亿美元提升到</b><b>2014</b><b>年的</b><b>300</b><b>亿美元。您觉得在本届峰会上，中国是否会再追加新的贷款或投资承诺？</b></p>
-<p>
-杨宝荣：增长快部分是因为原先基数比较低。相比全球其他地区，非洲吸引外资的力度都是比较弱的，所以规模也比较小。这些年，国际社会对非洲的关注都集中在各种会议、各种承诺上，切实的推进却比较少。近年来，随着中非经贸的整体扩大、非洲投资环境的改善，中国对非洲国家的直接承诺也在增加。而是否能进一步扩大规模，则取决于具体的项目。贷款都是跟着项目走的，所以300亿美元的贷款额度依然有不小的提升空间。</p>
-<p>
-早先，中国和非洲国家的合作主要是在双边贸易以及一些援助项目领域。随着非洲的发展、市场环境的改善，非洲国家自己也提议了许多项目。我觉得今后中非将加大产业对接的力度。毕竟，相比其他国家，中国所能提供的产业对接更能够适应非洲发展的需要，比如说一些低端的产能。如果产业对接项目能够落地，直接投资的规模也将进一步增加。</p>
-<p>
-<b>德国之声：您是说，下一阶段的合作，除了基础设施建设，产业对接将是新的合作增长点？</b></p>
-<p>
-杨宝荣：对。非洲国家想要提高就业、提高产品的附加值。所以吸引对加工制造业的投资是工作重点。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18892585/17872630" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17872630_404,00.jpg" alt="China Mine Bergbau Abbau Rohstoffe Afrika Ghana" title="许多中资企业在加纳从事采矿业。"></a>
-<p>许多中资企业在加纳从事采矿业。</p>
-</div> <p>
-<b>德国之声：也就是说，中国正在为非洲进行产业升级。这和中国本身的经济结构转型有着怎样的关系？</b></p>
-<p>
-杨宝荣：中国经历了30多年的大规模工业发展，低端劳动力密集型产能面临着劳动力成本上升等各种问题。中国此时向外转移产能，是全球资本流动、跨国产能转移的新趋势。而且，随着非洲近年来基础设施的改善，许多非洲国家提出了工业化的目标。这也将是非洲提高产业竞争力、提高就业的重要手段。</p>
-<p>
-<b>德国之声：产业转移不是一朝一夕能完成。但是短期内，中国对原材料的需求正在下滑。这对依赖资源出口贸易的一些非洲国家会有怎样的影响？</b></p>
-<p>
-杨宝荣：中国的"新常态"意味着粗放型增长阶段告一段落，对原材料的需求确实会下降，这对国际大宗货品的价格近期会造成影响。许多非洲国家的经济也因此受到了影响。</p>
-<p>
-产能转移也确实是一个漫长的过程，而且中国和非洲国家的工业化合作还缺乏比较好的平台。非洲国家工业起点较低，而产业对接则需要很多前提条件。好在中国和非洲都有这方面的需求，相信双方都会在这一合作领域稳步推进。</p>
-<p>
-我认为，中非合作，现在的重点不应该只是中国方面的需求。毕竟非洲大陆本身也有十多亿人口，从经济学角度而言，必然是拉动投资、拉动原材料需求的强劲增长点。非洲的内生型增长在未来更加重要。因此，非洲的一些国家现在也在调整其经济结构，今后不再只是依托原材料出口。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18892585/17872378" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17872378_404,00.jpg" alt="Südafrika Chinesische Investionen FAW Autowerk " title="一汽集团在南非的生产线"></a>
-<p>一汽集团在南非的生产线</p>
-</div> <p>
-<b>德国之声：许多国家都在对非洲进行援助，但几十年过去了，非洲国家的发展依然非常落后。中国的对非援助是否也面临着同样的困扰？</b></p>
-<p>
-杨宝荣：中国作为后工业化国家，在工业化早期也是依靠援助起步的。所以如何更好地发挥援助的效能，在这一问题上，中国和西方国家的认识是不同的。相比西方的可能还包含价值观输出的援助，中国更讲究援助是否"接地气 "，即更多地考虑受援方的实际需求以及发展能力。而且，进行援助的西方国家，其产业阶段与非洲相差得更大，其技术要求往往与非洲国家的实际状况有些脱节。而中国刚刚完成了工业化的早期阶段，一些低端的生产技术正好切合非洲的产业对接需要，更符合非洲的现状。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E9%9D%9E%E5%90%88%E4%BD%9C%E8%AE%BA%E5%9D%9B%E9%9D%9E%E6%B4%B2%E5%85%84%E5%BC%9F%E7%9A%84%E8%AE%A8%E4%BB%B7%E8%BF%98%E4%BB%B7/a-18885079" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中非合作论坛：“非洲兄弟”的“讨价还价”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>新一轮中非合作论坛即将在南非开幕。在原油和大宗商品价格下跌的情况下，大幅从中国举债的非洲各国已经准备好了和习近平进行一番讨价还价。 (03.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%9C%A8%E5%8D%97%E9%9D%9E-%E8%B4%B8%E6%98%93%E5%90%88%E4%BD%9C%E6%98%AF%E5%85%B3%E9%94%AE/a-18889915" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平在南非 贸易合作是关键</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>习近平已经抵达南非，他与南非总统祖马举行了会面并出席了双方合作签字仪式，南非政府发布的声明指出，中南双方共签署了价值约65亿美元的26项贸易合同。 (02.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%BA%8C%E8%AE%BF%E5%8D%97%E9%9D%9E-%E5%A4%A7%E8%B5%9E%E5%8F%8B%E8%B0%8A%E5%92%8C%E5%90%88%E4%BD%9C/a-18888240" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平二访南非 大赞友谊和合作</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周五，中非合作论坛将在南非约翰内斯堡拉开帷幕。中国国家主席习近平周三到访南非。此前，习近平还在南非媒体上发表署名文章，强调合作双赢。 (02.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%AE%BF%E9%97%AE%E6%B4%A5%E5%B7%B4%E5%B8%83%E9%9F%A6-%E4%B8%A4%E5%9B%BD%E7%AD%BE%E7%BD%B2%E5%A4%9A%E9%A1%B9%E5%90%88%E4%BD%9C%E5%8D%8F%E8%AE%AE/a-18887766" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平访问津巴布韦 两国签署多项合作协议</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国家主席习近平周二开始对津巴布韦进行国事访问，两国签署多达10项经贸合作协议。这个非洲南部国家期盼此次访问能给本国经济带来推动。
-(01.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>德国之声：中国对非援助，往往被非洲当地民众批评，称中国企业总是大量使用中国员工，没有为当地带去足够的工作岗位。中国如何可持续地扩大中非合作？</b></p>
-<p>
-杨宝荣：我们的调研显示，从中国企业的视角看，如果中国员工和非洲本土员工的效率、素质都相同的话，中国企业肯定不愿意从中国国内带去自己的员工，毕竟差旅费用很高。可是许多非洲国家劳动力的素质、技能、勤奋程度，和中国国内员工还有着很大的差距。所以不少中国企业宁可多支出一些费用，使用中国国内的劳工，以便满足工期、技术等各方面的要求。</p>
-<p>
-而非洲本地劳工，劳动效率、技能比较低；且由于缺乏工业化基础，非洲本地员工在守时、是否愿意加班等方面也往往难以满足中国企业的需求。</p>
-<p>
-当然，我们在中非合作中，也强调非洲的自主发展能力。所以中国现在也非常注重对非洲国家的技术转让，并对非洲本地员工提供大量的技术培训。只有这样，才能为下一阶段的中非产业合作准备好一批合格的产业工人。</p>
 
 </p>
 <p>
