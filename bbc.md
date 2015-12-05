@@ -69,7 +69,7 @@
 </h2>
 <p>巴黎气候大会有报道称，与会国在争议极大的“损失与损害”问题上有望取得进展。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_california_shooting_suspects_family" target="bbc-mirror">加州枪击：嫌犯家人“被事件震惊”</a>
 </h2>
