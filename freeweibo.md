@@ -20,6 +20,18 @@
             </tr>
 </table>
 <h2>
+	<a href="https://freeweibo.com/weibo/3916720143765836" target="freeweibo-mirror">是忠言逆耳还是肆意妄议？ //@牛宝宝max:@清华孙立平 …</a>
+</h2>
+<p>是忠言逆耳还是肆意妄议？ //@牛宝宝max:@清华孙立平 @张鸣 @陶景洲 @Ming_the_Great_大明 @王周生<br><br>RE: 福山：中国实际上还是一种封建王朝的运行模式。中国现在擅长的事情也是中国过去250年所擅长的，那就是官僚集团、快速决策、大量投资（基础设施）。但是，政府的合法性危机事实上在日益加重。合法性都押在经济上，但经济也在严重滑坡。还在玩马列主义的意识形态，但对合法性全无帮助，因为没人相信。<br><img src="http://ww3.sinaimg.cn/large/c57c1a49jw1eyoqhsohmwj20b408c0tc.jpg"></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3916719792087866" target="freeweibo-mirror">合法性能押宝？//@常州杨洪波://@饮水居士:建政70年以…</a>
+</h2>
+<p>合法性能押宝？//@常州杨洪波://@饮水居士:建政70年以来第二次严重的社会危机。<br><br>RE: 福山：中国实际上还是一种封建王朝的运行模式。中国现在擅长的事情也是中国过去250年所擅长的，那就是官僚集团、快速决策、大量投资（基础设施）。但是，政府的合法性危机事实上在日益加重。合法性都押在经济上，但经济也在严重滑坡。还在玩马列主义的意识形态，但对合法性全无帮助，因为没人相信。<br><img src="http://ww3.sinaimg.cn/large/c57c1a49jw1eyoqhsohmwj20b408c0tc.jpg"></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3916659717008113" target="freeweibo-mirror">SPAM @加措活佛-慈爱基金：马老师 皈依佛门了。随喜赞叹…</a>
 </h2>
 <p>SPAM @加措活佛-慈爱基金：马老师 皈依佛门了。随喜赞叹。<br><img src="http://ww4.sinaimg.cn/large/928aba1egw1eyon8z50sjj20k00zkaf9.jpg"></p>
@@ -36,7 +48,7 @@
 </h2>
 <p>SPAM 很多君子看后义愤填膺，但内心都想上她！语言上很坚决，但身体却很诚实！@隆裕太后<br><br>RE: 【我勒个去，女子裸体作画】近日，网上流传一组名为“才女雅芬作画全过程”的照片，照片中的美女画家，全裸身子作画，引起网友围观。自己的身体，展露在众目睽睽下，被“欣赏”，是让观众看画还是看人?用裸体来吸引人眼球，是艺术还是想一裸成名?http://t.cn/RUs4czv @大学生讲坛<br><img src="http://ww4.sinaimg.cn/large/54fc4ea7gw1eyohr9icm2j20dw0kvq4m.jpg"></p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3916640640727586" target="freeweibo-mirror">SPAM 近日马云先生在大宝法王足下领受皈依，如其发心和观想…</a>
 </h2>
@@ -125,18 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3916621959647468" target="freeweibo-mirror">SPAM [赞]//@逐渐成熟不断成熟:顶</a>
 </h2>
 <p>SPAM [赞]//@逐渐成熟不断成熟:顶<br><br>RE: 【这是真的吗？】总觉得有点儿像是在“挖坑”。让我不避“妄议”之嫌，说一句：是该警惕新闻宣传中的“个人崇拜”的时候了。<br><img src="http://ww3.sinaimg.cn/large/48866320jw1eyohmcdd7nj20fa0kdtbv.jpg"></p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3916620105686651" target="freeweibo-mirror">SPAM 转发收藏</a>
-</h2>
-<p>SPAM 转发收藏<br><br>RE: 【这是真的吗？】总觉得有点儿像是在“挖坑”。让我不避“妄议”之嫌，说一句：是该警惕新闻宣传中的“个人崇拜”的时候了。<br><img src="http://ww3.sinaimg.cn/large/48866320jw1eyohmcdd7nj20fa0kdtbv.jpg"></p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3916619027343610" target="freeweibo-mirror">SPAM 有年头没看人日了,肿么还是50年前的样子.[伤心]…</a>
-</h2>
-<p>SPAM 有年头没看人日了,肿么还是50年前的样子.[伤心]大大这不累毁了。[NO]<br><br>RE: 今天的人民日报@于建嵘<br><img src="http://ww3.sinaimg.cn/large/92388349jw1eyo0srcuozj20f00qoq54.jpg"></p>
 <p>
 	<small> ============== 8小时前</small>
 </p>
