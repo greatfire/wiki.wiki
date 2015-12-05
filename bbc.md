@@ -45,7 +45,7 @@
 </h2>
 <p>中国中纪委监察部称，外逃美国13年的“贪官”黄玉荣12月5日回国投案自首。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_china_africa_trade" target="bbc-mirror">七个让人惊叹的中非贸易数字</a>
 </h2>
