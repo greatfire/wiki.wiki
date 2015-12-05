@@ -27,7 +27,7 @@
 </h2>
 <p>日本和美国周五称要推行在具有重要战略地位的冲绳建设新航空基地，并且要加速归还冲绳的一些土地。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_europe_flights_pnr" target="bbc-mirror">欧盟将建立航空乘客信息共享系统</a>
 </h2>
