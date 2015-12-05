@@ -165,7 +165,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HHoQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎恐袭新增两名嫌犯 比利时"发动群众"</a>
 </h2>
@@ -677,7 +677,7 @@ rechts
 在昨天的公投中，除右翼民粹主义的丹麦人民党外，左翼的统一名单党和自由派联盟的支持者们也对更接近欧盟的路线投了反对票。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HHLM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">开罗一餐馆发生袭击事件 多人死伤</a>
 </h2>
