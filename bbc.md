@@ -63,7 +63,7 @@
 </h2>
 <p>巴黎气候大会政府间谈判同时，中欧企业家也对话交流减排和建设低碳经济经验。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151205_china_huangyurong_return" target="bbc-mirror">逃美13载“贪官”黄玉荣回国自首</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>巴黎气候大会有报道称，与会国在争议极大的“损失与损害”问题上有望取得进展。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_california_shooting_suspects_family" target="bbc-mirror">加州枪击：嫌犯家人“被事件震惊”</a>
 </h2>
