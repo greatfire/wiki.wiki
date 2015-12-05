@@ -57,7 +57,7 @@
 </h2>
 <p>美国媒体报道巴黎连环袭击案主谋与英国有联系，英国内政部尚未证实消息。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_syria_airstrike_raf_cyprus" target="bbc-mirror">叙利亚空袭：英国空军战机从塞浦路斯出发</a>
 </h2>
@@ -86,6 +86,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_belgium_new_suspects" target="bbc-mirror">巴黎袭击：警察正在寻找两名新的嫌疑人</a>
 </h2>
 <p>这两人“携带武器而且十分危险”，据信，他们在9月份帮助萨拉赫旅行前往匈牙利。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151204_vid_china_lonely_parents" target="bbc-mirror">视频：中国“失独”父母养老谁负责</a>
+</h2>
+<p>据估计中国“失独”父母约有100万，他们不但承受失去孩子的痛苦，养老也成问题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_world_zuckerberg_defence" target="bbc-mirror">裸捐被质疑 扎克伯格称没获得税收利益</a>
 </h2>
 <p>社交网站公司Facebook首席执行官马克·扎克伯格表示，他与妻子新设立的慈善项目是一家有限责任公司，不会从中获得税收优惠。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151204_vid_chinese_in_africa" target="bbc-mirror">视频：非洲系列- 中国移民能否融入非洲？</a>
-</h2>
-<p>非洲系列- 中国移民能否融入非洲？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
