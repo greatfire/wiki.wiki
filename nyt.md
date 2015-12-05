@@ -92,7 +92,7 @@
 </h2>
 <p>南非法院裁定，被称作“刀锋战士”的奥运明星皮斯托瑞斯2013年谋杀女友罪名成立，推翻了此前下级法院过失杀人的裁定。他将至少在狱中服刑15年。                Stephane De Sakutin/Agence France-Presse — Getty Images                奥斯卡·皮斯托瑞斯在2013年的一次庭审上。周四，一家上诉法院裁定他杀害女友里瓦·斯廷坎普的罪名成立。                                    Pool photo by Johan Pretorius                    周四，里瓦的母...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151204/c04chinaletter/" target="nyt-mirror">女性艺术展沉没在中国“江湖”</a>
 </h2>
