@@ -21,7 +21,7 @@
 </h2>
 <p>美国媒体报道，91岁的美国前总统卡特说，他的脑部癌症已经消失。今年8月，卡特宣布患有癌症，并已扩散。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151206_inner_mongolia_attack" target="bbc-mirror">中国内蒙一执法站遭百余蒙面人暴力袭击</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>法国地方选举自巴黎恐怖袭击事件之后于周日（12月6日）拉开帷幕，此次选举被视为是法国公众对政府应对袭击事件的支持态度的测试。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151206_yemen_aden_governor_death" target="bbc-mirror">也门城市亚丁市长在炸弹袭击中身亡</a>
 </h2>
