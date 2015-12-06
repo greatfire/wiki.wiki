@@ -111,7 +111,7 @@
       
       </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//fazhizhongguo/20151204/15242.html" target="rmjd-mirror">湖南日报报业集团社长覃晓光被查 </a>
 </h2>
@@ -798,7 +798,7 @@
       
       </p>
 <p>
-	<small> ============== 38天前</small>
+	<small> ============== 39天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//shehuijilu/20151025/15224.html" target="rmjd-mirror">被拐18年，她终于找到回家的路 </a>
 </h2>
