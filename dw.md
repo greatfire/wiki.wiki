@@ -129,7 +129,7 @@ IMF将人民币地位提升到国际储备货币，认为人民币适用于广�
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HICy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国举行首轮地方选举   恐袭后右翼势头更强</a>
 </h2>
