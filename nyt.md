@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151206/c06chinatrade/" target="nyt-mirror">尼日利亚，中国投资与援建的阴影之下（一）</a>
+</h2>
+<p>除了在当地投资数十亿美元用以支持基础设施建设，中国在尼日利亚还占据了贸易主导地位，大量廉价商品充斥该国市场。但产品质量安全、商业腐败等问题也让中国遭遇阻力。                Tyler Hicks/The New York Times                                尼日利亚拉各斯——能自己开办一家电脑培训中心，埃梅卡·埃泽卢格(Emeka Ezelugha)感到很高兴。他可以给自己的同胞传授技巧，又能以此谋生。但培训中心刚刚在尼日利亚拉各斯一座简陋的两层混凝土建筑里开业不久，它的主课堂就发生了一场火灾。大火烧毁了30台台式电脑，外加几台电视和空调。...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151205/c05chinabank/" target="nyt-mirror">亚投行，中国重建世界经济秩序的权杖（一）</a>
 </h2>
 <p>英、德、澳大利亚等美国盟友不顾华盛顿顾虑向中国靠拢。作为输出经济实力的工具，亚投行把矛头指向布雷顿森林体系，试图改变由来已久的游戏规则。奥巴马政府展开防卫战。                Greg Baker/Agence France-Presse — Getty Images                2014年11月，中国国家主席习近平在美国总统奥巴马和国务卿约翰·克里访华期间讲话。拥有大量财富和资源的中国正在全球经济的谈判桌上同美国较量。                                    Rolex Dela Pena/European Pressphoto ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151203/c03zambia/" target="nyt-mirror">中国“金主”光环黯淡，赞比亚经济遭遇重挫</a>
 </h2>
 <p>过去十年间，赞比亚等非洲国家增长令人瞩目，但过分依赖大宗商品出口和中国的投资，让它们在中国经济放缓时遭遇重挫。中国经济转型撼动了整个非洲大陆，甚至危及政局。                Joao Silva/The New York Times                赞比亚北部铜带省钦戈拉的中国铜矿有限公司正在开展维护工作。                                    Joao Silva/The New York Times                    恩多拉，中国企业修建的金碧山购物广场的施工现场。这座购物广场的计划五年前就已草拟，当时赞比亚的...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151203/t03treasure/" target="nyt-mirror">沉船宝藏该归谁？民间寻宝活动引发争议</a>
-</h2>
-<p>由于技术进步，发现和重获海底宝藏变得更容易。但将谁有权拥有海底的历史文物？商业寻宝者不惜花大量金钱打捞，但受到政府、联合国和海洋考古学家的指责，甚至法律起诉。                Travis Dove for The New York Times                领导圣何塞号大帆船探索活动的船长丹·波特在南卡罗来纳州附近的巴拿马湾海域勘察。                                    Carol Tedesco                    IMDI公司保护实验室里从圣何塞号上打捞出水的银币。                     ...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
