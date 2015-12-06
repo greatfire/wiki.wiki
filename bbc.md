@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_jimmy_carter_cancer" target="bbc-mirror">美国前总统卡特称脑部癌症已经消失</a>
+</h2>
+<p>美国媒体报道，91岁的美国前总统卡特说，他的脑部癌症已经消失。今年8月，卡特宣布患有癌症，并已扩散。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151206_inner_mongolia_attack" target="bbc-mirror">中国内蒙一执法站遭百余蒙面人暴力袭击</a>
 </h2>
 <p>中国官媒报道，内蒙古一家执法检查站6日遭百余名蒙面人暴力袭击，13名工作人员受伤，其中6人受重伤接受紧急救治。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_yemen_attack_is" target="bbc-mirror">IS出面为攻击也门亚丁市长车队承担责任</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_climate_deal_draft" target="bbc-mirror">巴黎气候大会代表批准协议草案</a>
 </h2>
 <p>出席巴黎联合国气候大会的各国政府代表达成一份协议草案。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_california_shooting_obama_strong" target="bbc-mirror">奥巴马：美国“不会被恐怖吓倒”</a>
-</h2>
-<p>奥巴马在每周全国广播中表示：美国坚强不屈；伊斯兰国则庆贺加州袭击成功。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
