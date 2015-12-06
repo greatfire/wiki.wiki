@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_venezuela" target="bbc-mirror">委内瑞拉大选开始投票 执政党面临挑战</a>
+</h2>
+<p>委内瑞拉民众正在为该国的议会选举进行投票。这被视为是17年来该国的社会党面临真正的挑战。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151206_xu_ming_death" target="bbc-mirror">涉薄熙来案前实德董事长徐明在狱中病逝</a>
 </h2>
 <p>据称，徐明在1992年创建实德集团，经人介绍认识了时任大连市长的薄熙来和他的妻子谷开来，生意迅速发展，成为薄熙来的“钱袋子”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151205_paris_climate_chinese_delegate_li_xin" target="bbc-mirror">中欧企业届气候大会期间积极对话</a>
 </h2>
 <p>巴黎气候大会政府间谈判同时，中欧企业家也对话交流减排和建设低碳经济经验。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151205_china_huangyurong_return" target="bbc-mirror">逃美13载“贪官”黄玉荣回国自首</a>
-</h2>
-<p>中国中纪委监察部称，外逃美国13年的“贪官”黄玉荣12月5日回国投案自首。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
