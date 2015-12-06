@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151206_inner_mongolia_attack" target="bbc-mirror">中国内蒙一执法站遭百余蒙面人暴力袭击</a>
+</h2>
+<p>中国官媒报道，内蒙古一家执法检查站6日遭百余名蒙面人暴力袭击，13名工作人员受伤，其中6人受重伤接受紧急救治。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_yemen_attack_is" target="bbc-mirror">IS出面为攻击也门亚丁市长车队承担责任</a>
 </h2>
 <p>也门南部港口城市亚丁发生炸弹袭击，市长贾法尔·穆罕默德·萨德身亡，伊斯兰国（IS）武装分子已经出面为这次袭击行动负责。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>希腊国会以非常微弱的优势通过了2016年的财政预算案。国会投票结果为153张支持，对145张反对，只有8票之差。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_frenchvoters" target="bbc-mirror">巴黎袭击后法国首轮地方选举拉开帷幕</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>缅甸军队前总司令将过去的敌人昂山素季视为国家“未来的领袖”，并在一个私密会议中表示了对她的支持。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151206_uk_storm_flooding" target="bbc-mirror">英国多地受风暴“德斯蒙德”侵袭</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_california_shooting_obama_strong" target="bbc-mirror">奥巴马：美国“不会被恐怖吓倒”</a>
 </h2>
 <p>奥巴马在每周全国广播中表示：美国坚强不屈；伊斯兰国则庆贺加州袭击成功。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151205_paris_climate_chinese_delegate_li_xin" target="bbc-mirror">中欧企业界气候大会期间积极对话</a>
-</h2>
-<p>巴黎气候大会政府间谈判同时，中欧企业家也对话交流减排和建设低碳经济经验。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
