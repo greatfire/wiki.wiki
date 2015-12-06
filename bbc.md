@@ -21,7 +21,7 @@
 </h2>
 <p>一名男子在英国伦敦雷顿斯通（Leytonstone）地铁站持刀伤人后被捕，警方已将案件列为“恐怖主义事件”。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_climate_hollande" target="bbc-mirror">奥朗德对气候大会协议草案表示欢迎</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>伊拉克政府召唤土耳其大使，要求土耳其立即撤回过去几天里派往伊拉克北部的部队。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_azerbaijan_off_shore_rig" target="bbc-mirror">阿塞拜疆里海钻油平台起火30人失踪</a>
 </h2>
