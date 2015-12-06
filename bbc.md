@@ -33,7 +33,7 @@
 </h2>
 <p>法国地方选举自巴黎恐怖袭击事件之后于周日（12月6日）拉开帷幕，此次选举被视为是法国公众对政府应对袭击事件的支持态度的测试。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151206_yemen_aden_governor_death" target="bbc-mirror">也门城市亚丁市长在炸弹袭击中身亡</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>一名男子在英国伦敦雷顿斯通（Leytonstone）地铁站持刀伤人后被捕，警方已将案件列为“恐怖主义事件”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151206_uk_london_tube_station_stabbing" target="bbc-mirror">英国伦敦地铁站发生持刀伤人事件</a>
 </h2>
 <p>一名男子在英国伦敦雷顿斯通（Leytonstone）地铁站持刀伤人后被捕，警方已将案件列为“恐怖主义事件”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_climate_hollande" target="bbc-mirror">奥朗德对气候大会协议草案表示欢迎</a>
 </h2>
