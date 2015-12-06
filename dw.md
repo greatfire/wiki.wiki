@@ -17,6 +17,50 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HIGf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">冰释前嫌 缅甸前军方领导人挺昂山素季</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）本月4日，缅甸前军方总司令丹瑞（Than Shwe）会见了民主运动领导人昂山素季。</p>
+<p>
+昂山素季领导的政党全国民主联盟(NLD)在10月举行的缅甸大选中以压倒性优势获胜，目前该政党正在筹备新政府。</p>
+<p>
+昂山素季曾因领导民主运动反对军方而被现已82岁的丹瑞囚禁了15年。此次会谈对昂山素季而言，是一次惊喜的转折点。</p>
+<p>
+丹瑞的孙子奈瑞提翁（Nay Shwe Thway Aung）引述祖父的话在脸书上发文表示："每个人都必须接受昂山素季女士赢得大选后将成为国家未来领导人的事实，如果她真的致力于国家发展，我会尽我所能支持她。"</p>
+<p>
+奈瑞提翁称自己扮演了中间人的角色促成会谈。</p>
+<p>
+全国民主联盟发言人温敏（Win Myint）证实了周五的会谈，并称这是双方自2003年以来的首次会晤。</p>
+<p>
+根据缅甸宪法， 子女持有外国国籍者不得担任总统 。昂山素季的儿子是英国国籍，昂山素季因此被剥夺出任总统的资格。批评人士指出，当年军政府在主导制定这部宪法的时候，有意将这一条写进去，为的就是阻止这位诺贝尔和平奖得主未来竞选总统。</p>
+<p>
+昂山素季在大选前夕表示："我将会执掌政府，我们已经有一名准备好当总统的候选人……我的地位将会高于总统。" 她补充表示，这一做法并不违宪，因为宪法中没有任何内容禁止这一点。</p>
+<p>
+2011年，丹瑞结束其对缅甸长达19年的军政府统治，将政权交给军方支持的半文官政府。</p>
+<p>
+<b>重要信号</b></p>
+<p>
+目前尚不清楚，丹瑞孙子援引的这一表态是否意味着他将支持昂山素季修改宪法，包括阻碍其成为总统的条例。</p>
+
+<div class="picBox	
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,6423429_4,00.jpg" alt="Senior General Than Shwe Myanmar Birma" title="缅甸前军方总司令丹瑞"><p>缅甸前军方总司令丹瑞</p>
+</div>
+<p>全国民主联盟在10月份的选举中获得近80%的议席。但是，缅甸军方的势力仍然强大。根据宪法，有25<i>%</i>的议席是为军方预留的，那些使军方控制国家安全部门的关键职位也由军方人员担任。</p>
+<p>
+全国民主联盟的领导人力求和军方达成和解，因为昂山素季意在实现权力顺利过渡。</p>
+<p>
+昂山素季上周还在首都內比都会见了现任总统吴登盛（Thein Sein）和军方领导人。</p>
+<p>
+政府否认了有关丹瑞在幕后指示吴登盛政府改革的传言。分析人士认为，丹瑞和昂山素季的会面是一个实现权力和平过渡的重要信号。</p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HID7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：北京出手能救谁？</a>
 </h2>
 <p>
@@ -183,7 +227,7 @@ rechts
 责编：李鱼</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HHuo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">圣诞节的大明星--圣诞老人尼古拉斯</a>
 </h2>
@@ -718,89 +762,6 @@ I</p>
 几个月以来，全球石油价格一直处于较低水平，自2014年6月以来，下跌超过一半。原因是美国采用有争议的“水力压裂法技术”后出现页岩气增产，造成供过于求。此外，全球经济不景气也导致需求萎缩。</p>
 <p>
 石油输出国组织（OPEC）将在近日内决定其未来的开采政策。根据路透社的消息，尽管供过于求，该组织依然不会对石油生产作出限制。周四，一些投资者猜测会出现减少开采的情况。此后，油价显著上升。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HHIw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国议会批准派兵参与打击“伊斯兰国”</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)联邦内阁本周二刚刚决定要派兵参与打击"伊斯兰国"的军事行动；而在周五上午，联邦议会就对该提案进行了表决。议员们在投票前只有不到三天时间来讨论德国是否应当派出1200名士兵以及侦察机、空中加油机、护卫舰前往中东。</p>
-<p>
-执政的联盟党与社民党在联邦议会掌握着大约八成议席，执政党团内的绝大多数议员都投了赞成票。在野的绿党以及左翼党则对议案持反对态度，不过他们的反对理由并不相同：左翼党从原则上反对派兵，他们认为军事行动会带来难以估量的风险；而绿党则认为派兵的决定太过仓促，而且德国对于军事行动也缺乏相应的战略。绿党一度申请暂缓周五的表决程序，不过面对执政党团的压倒性多数，这一申请并没有起到什么作用。</p>
-<div class="picBox	
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18894434/16609390" rel="nofollow" style="cursor: pointer;">
-<img width="220" height="293" border="0" src="http://dw.com/image/0,,16609390_404,00.jpg" alt="Luftbetankung eines Tornado ECR" title="德国空军两架“狂风”侦察机、一架空中加油机最快下周入驻土耳其的北约基地。图为一架德军空中加油机正在为“狂风”飞机加油。"></a>
-<p>德国空军两架“狂风”侦察机、一架空中加油机最快下周入驻土耳其的北约基地。图为一架德军空中加油机正在为“狂风”飞机加油。</p>
-</div> <p>
-按照计划，联邦国防军的一艘护卫舰将前往地中海东岸，为正在对"伊斯兰国"进行空袭行动的法国"戴高乐号"航母护航；6架"狂风"侦察机则将进驻土耳其南部的北约基地。土耳其外交圈内人士透露，届时该基地内将总共入驻约550名德军人员。</p>
-<p>
-联邦国防军的一支先遣队已经在上周末参访了这一名为Incirlik的基地。该基地距离叙利亚边境仅约100公里。自今年夏天起，美国空军也使用该基地发起对叙利亚境内"伊斯兰国"武装人员的空袭行动。美军目前在该基地驻有24架战斗机以及无人飞机。</p>
-<p>
-<b>大多数德国民众支持派兵</b></p>
-<p>
-两架"狂风"侦察机将在下星期就入驻土耳其的北约基地；此外，德国空军的一架空中加油机也将使用该基地。德国国防部长冯·德·莱恩(Ursula von der Leyen)已经在周四下午与土耳其国防部长耶尔马兹(Ismet Yilmaz)就此进行了磋商。联邦国防军此次的派兵总规模为1200人。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%86%9B%E7%8B%82%E9%A3%8E%E4%BE%A6%E5%AF%9F%E6%9C%BA%E8%83%BD%E8%B5%B7%E9%A3%9E%E7%9A%84%E4%B8%8D%E5%88%B0%E4%B8%80%E5%8D%8A/a-18888081" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德军“狂风”侦察机能起飞的不到一半</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>按照德国内阁周二批准的计划，德军将参与打击IS的军事行动。但国防部报告指出，联邦国防军装备有严重问题，而且无望在近期得到改进。 (02.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E7%BA%A6%E8%AE%A1%E5%88%92%E6%8F%90%E9%AB%98%E5%9C%9F%E8%80%B3%E5%85%B6%E7%9A%84%E7%A9%BA%E9%98%B2%E8%83%BD%E5%8A%9B/a-18887771" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北约计划提高土耳其的空防能力</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>布鲁塞尔的北约外长会议决定帮助土耳其提高空中防御能力，但没有公布具体内容并称，此举同安卡拉上周击落一架俄罗斯战机没有丝毫联系。 (01.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%86%85%E9%98%81%E5%87%86%E8%AE%B8%E8%81%94%E9%82%A6%E5%9B%BD%E9%98%B2%E5%86%9B%E5%87%BA%E5%85%B5%E6%89%93%E5%87%BBis/a-18886594" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国内阁准许联邦国防军出兵打击IS</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国内阁批准德国联邦国防军参与在叙利亚和伊拉克打击极端恐怖组织“伊斯兰国”的军事行动。本周三，该使命还需要经过联邦议院的批准。 (01.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E6%94%BF%E5%BA%9C%E6%AC%B2%E5%86%9B%E4%BA%8B%E5%8F%82%E4%B8%8E%E6%89%93%E5%87%BBis-%E5%9C%A8%E9%87%8E%E5%85%9A%E4%B8%8D%E4%B9%B0%E8%B4%A6/a-18880291" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德政府欲军事参与打击“IS” 在野党不买账</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>联邦德国总理默克尔称，只能用军事手段才能战胜“伊斯兰国”，并许诺向盟友提供军事支持。这一政策遭致在野党批评。 (27.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%B0%86%E6%B4%BE%E7%8B%82%E9%A3%8E%E4%BE%A6%E5%AF%9F%E6%88%98%E6%9C%BA%E5%8F%82%E4%B8%8E%E6%89%93%E5%87%BB%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD/a-18878685" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国将派狂风侦察战机参与打击"伊斯兰国"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国国防部长冯·德·莱恩周日在联盟党、社民党议会党团召开特别会议后表示，联邦政府做出“艰难但正确且必要的决定”：联邦国防军派遣狂风侦察战机参与打击恐怖组织"伊斯兰国"的军事行动。 (26.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-而在周四夜间，德国电视一台公布了最新的抽样民意调查结果。民调显示，58%的德国民众支持德国派兵参与针对"伊斯兰国"的军事行动。在具体的参与形式上，59%的民众认为应当派出侦察机以及空中加油机，34%的受访者认为还应该对"伊斯兰国"武装分子进行直接的空袭。认为应当派出地面部队的民众则只有22%。与此同时，63%的民众也认为，随着德国派兵参与打击"伊斯兰国"，德国将面临更多的恐怖主义威胁。</p>
-<p>
-<b>潘基文：有望很快实现停火</b></p>
-<p>
-联合国秘书长潘基文则对媒体表示，叙利亚有望很快实现停火。他说，和平进程已经开启，希望各方能够达成全国性的停火协议，"最好在2016年1月就能实现。"</p>
-<p>
-今年11月，17个国家的代表已经在维也纳召开了叙利亚问题国际会议，就叙利亚冲突的和平解决方案达成了共识：和平谈判应在1月启动，并且在18个月内组建过渡政府。各国代表本月中旬还将在纽约再召开一次叙利亚问题国际会议。</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
