@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_frenchvoters" target="bbc-mirror">巴黎袭击后法国首轮地方选举拉开帷幕</a>
+</h2>
+<p>法国地方选举自巴黎恐怖袭击事件之后于周日（12月6日）拉开帷幕，此次选举被视为是法国公众对政府应对袭击事件的支持态度的测试。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151206_yemen_aden_governor_death" target="bbc-mirror">也门城市亚丁市长在炸弹袭击中身亡</a>
+</h2>
+<p>当地安全部门称，也门南部城市亚丁一列车队遭遇炸弹袭击，市长萨德在事件中身亡。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_than_shwe_supports_leader" target="bbc-mirror">缅甸前军方统领丹瑞“支持新领导人”</a>
 </h2>
 <p>缅甸军队前总司令将过去的敌人昂山素季视为国家“未来的领袖”，并在一个私密会议中表示了对她的支持。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_california_shooting_suspects_family" target="bbc-mirror">加州枪击：嫌犯家人“被事件震惊”</a>
 </h2>
 <p>律师代表美国加州圣伯纳地诺枪击案嫌犯家属发声，表示对枪击案“感到十分震惊”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_california_shooting_suspects_family" target="bbc-mirror">加州枪击案：嫌犯家人“对事件感到震惊”</a>
-</h2>
-<p>律师代表美国加州圣伯纳地诺枪击案嫌犯家属发声，表示对枪击案“感到十分震惊”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151205_syria_strike_tony_blair_comment" target="bbc-mirror">布莱尔：空袭叙利亚和伊拉克战争不同</a>
-</h2>
-<p>前英国首相托尼·布莱尔接受BBC访问时表示，英国对叙利亚实施空袭的行动与当年入侵伊拉克的战争并不一样。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

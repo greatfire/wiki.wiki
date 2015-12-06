@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151206/t06danish-girl/" target="nyt-mirror">《丹麦女孩》：性开放的丹麦，跨性别的冒险</a>
+</h2>
+<p>《丹麦女孩》讲述世界最早的跨性人和妻子的故事，英国演员“小雀斑”男扮女装，大飙演技。在不断涌现同性恋、变性、情色题材电影的丹麦，这是最新的性别身份探索之作。                Focus Features                左起：艾丽西亚·维坎德与埃迪·雷德梅尼在《丹麦女孩》中。                                    Gerda Wegener                    格尔达·魏格纳绘制的《夏日》，图中艾娜·魏格纳站在画架后面，莉莉·埃尔伯裸露身体。                    将于11月27日星期五上映的《丹麦女...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151206/t06well-ebola/" target="nyt-mirror">性行为会传染埃博拉病毒吗？</a>
 </h2>
 <p>一项研究调查了塞拉利昂的93名埃博拉病毒男性幸存者后发现，近一半人的精液中带有病毒的遗传物质。随着时间的推移，数量呈下降趋势，但有人在近九个月后依然带病毒。                Frederick Murphy/CDC, via Associated Press                埃博拉病毒的一个病毒粒子.                问：为何埃博拉出血热的男性幸存者在康复后数月内精液中仍携带埃博拉病毒这一点没有被公之于众？为什么没有就此发布公共卫生警告？答：从1976年的第一次埃博拉疫情到今年为止，大多数专家都认为该病毒不会通过性传播，因为从来没有记录在案的此类病例。...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20151204/t04airportguide/" target="nyt-mirror">出行高峰如何搞定美国七大机场</a>
 </h2>
 <p>安检排长龙、争抢公用插座、转机时在航站楼之间迷失方向，如果再加上航班取消、延误……你除了自备移动电源和足够的耐心，还可以读一读美国七大机场的搭机指南。                Denver International Airport                丹佛国际机场。                                    Kevin Liles for The New York Times                    亚特兰大哈茨菲尔德-杰克逊国际机场。                                                  ...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151203/c03redmercury4/" target="nyt-mirror">ISIS的“终极武器”幻想（完）：末日骗局</a>
-</h2>
-<p>红水银的种种秘辛十分符合ISIS发动残忍、神秘的战争的本质，是一个可以为恐怖组织所用的末日武器。但它终究是一个骗局，甚至在真实世界里夺走了一些人的生命。                Illustration by Boris Pelcer                                 ISIS的“终极武器”幻想（一）：神秘的红水银 ISIS的“终极武器”幻想（二）：坚定的信徒 ISIS的“终极武器”幻想（三）：缝纫机里的黑魔法如果说这整件事看起来像是一个越开越大的糟糕玩笑，就当它是玩笑吧。当我向核物理学家彼得·齐默尔曼(Peter Zimmerman)提起大蒜–黄金的检验方...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
