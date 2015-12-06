@@ -92,7 +92,7 @@
 </h2>
 <p>这个开创性的决定推翻了五角大楼于1994年制定的限制女性在战斗职位上服役的规定。很多女性对此表示欢迎，但混编军队是否会影响军队的实际作战能力，各方说法不一。                John Bazemore/Associated Press                今年8月，陆军中尉沙亚·哈弗（中）和上尉克丽丝滕·格雷斯特（右）成为要求苛刻的美国陆军游骑兵学校的首批女毕业生。                                    Alex Wong/Getty Images                    周四，美国国防部长阿什顿·B·卡特在发布会上宣布，美...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20151204/cc04behavior-tv/" target="nyt-mirror">“沙发土豆”的噩耗：看电视有损大脑健康（英文）</a>
 </h2>
