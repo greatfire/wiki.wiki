@@ -157,7 +157,7 @@ IMF将人民币地位提升到国际储备货币，认为人民币适用于广�
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HIAR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">薄熙来前商业伙伴徐明狱中去世</a>
 </h2>
@@ -305,7 +305,7 @@ rechts
 I</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HI2V?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">乍得发生自杀式袭击 博科圣地疑为幕后黑手</a>
 </h2>
@@ -537,7 +537,7 @@ I</p>
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HHoP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">FBI将加州枪击事件列为恐怖主义行为</a>
 </h2>
@@ -566,7 +566,7 @@ I</p>
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HHlV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：中国与非洲的一拍即合</a>
 </h2>
