@@ -21,13 +21,13 @@
 </h2>
 <p>也门南部港口城市亚丁发生炸弹袭击，市长贾法尔·穆罕默德·萨德身亡，伊斯兰国（IS）武装分子已经出面为这次袭击行动负责。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_venezuela" target="bbc-mirror">委内瑞拉大选开始投票 执政党面临挑战</a>
 </h2>
 <p>委内瑞拉民众正在为该国的议会选举进行投票。这被视为是17年来该国的社会党面临真正的挑战。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151206_xu_ming_death" target="bbc-mirror">涉薄熙来案前实德董事长徐明在狱中病逝</a>
 </h2>
