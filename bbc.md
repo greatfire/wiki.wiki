@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151206_uk_london_tube_station_stabbing" target="bbc-mirror">伦敦地铁站发生持刀伤人事件</a>
+</h2>
+<p>一名男子在英国伦敦雷顿斯通（Leytonstone）地铁站持刀伤人后被捕，警方已将案件列为“恐怖主义事件”。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_climate_hollande" target="bbc-mirror">奥朗德对气候大会协议草案表示欢迎</a>
+</h2>
+<p>法国总统奥朗德对巴黎联合国气候大会的各国代表达成一份协议草案表示欢迎。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_san_jose_galleon" target="bbc-mirror">哥伦比亚找到满载财宝的西班牙沉船</a>
 </h2>
 <p>哥伦比亚总统胡安·曼努埃尔·桑托斯说，在哥伦比亚沿海发现了300多年前被英国击沉的满载宝藏的西班牙沉船。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_okinawa_us_air_base" target="bbc-mirror">日美称要推行冲绳美军基地迁移计划</a>
 </h2>
 <p>日本和美国周五称要推行在具有重要战略地位的冲绳建设新航空基地，并且要加速归还冲绳的一些土地。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_europe_flights_pnr" target="bbc-mirror">欧盟将建立航空乘客信息共享系统</a>
-</h2>
-<p>这个名为乘客姓名记录（PNR）的系统里可以查询到航空乘客的姓名、联系方式和信用卡等信息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151204_un_north_korea_human_rights" target="bbc-mirror">联合国安理会将讨论朝鲜人权 中国反对</a>
-</h2>
-<p>美国驻联合国大使萨曼莎·鲍尔（Samantha Power）说，只要朝鲜继续侵犯人权，安理会对此表达关注是“关键”的举动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
