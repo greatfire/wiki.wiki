@@ -27,7 +27,7 @@
 </h2>
 <p>中国官媒报道，内蒙古一家执法检查站6日遭百余名蒙面人暴力袭击，13名工作人员受伤，其中6人受重伤接受紧急救治。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_yemen_attack_is" target="bbc-mirror">IS出面为攻击也门亚丁市长车队承担责任</a>
 </h2>
