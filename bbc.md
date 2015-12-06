@@ -63,7 +63,7 @@
 </h2>
 <p>奥巴马在每周全国广播中表示：美国坚强不屈；伊斯兰国则庆贺加州袭击成功。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151205_paris_climate_chinese_delegate_li_xin" target="bbc-mirror">中欧企业届气候大会期间积极对话</a>
 </h2>
