@@ -27,7 +27,7 @@
 </h2>
 <p>风暴“德斯蒙德”（Desmond）侵袭英国多处形成强风暴雨，英格兰及苏格兰多地发布高级别灾害预警。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151206_uk_london_tube_station_stabbing" target="bbc-mirror">伦敦地铁站发生持刀伤人事件</a>
 </h2>
