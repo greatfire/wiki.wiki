@@ -33,7 +33,7 @@
 </h2>
 <p>伊拉克政府召唤土耳其大使，要求土耳其立即撤回过去几天里派往伊拉克北部的部队。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_azerbaijan_off_shore_rig" target="bbc-mirror">阿塞拜疆里海钻油平台起火30人失踪</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>奥巴马在每周全国广播中表示：美国坚强不屈；伊斯兰国则庆贺加州袭击成功。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151205_paris_climate_chinese_delegate_li_xin" target="bbc-mirror">中欧企业届气候大会期间积极对话</a>
 </h2>
