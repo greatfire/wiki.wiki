@@ -39,7 +39,7 @@
 </h2>
 <p>法国总统奥朗德对巴黎联合国气候大会的各国代表达成一份协议草案表示欢迎。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_san_jose_galleon" target="bbc-mirror">哥伦比亚找到满载财宝的西班牙沉船</a>
 </h2>
