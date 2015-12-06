@@ -45,13 +45,13 @@
 </h2>
 <p>BBC中文网记者子川带您领略俄国“金环”小镇13世纪历史遗迹的风采。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151205_pic_gal_vladimir_suzdal" target="bbc-mirror">图辑：俄国金环小镇弗拉基米尔苏兹达尔</a>
 </h2>
 <p>BBC中文网记者子川带您领略俄国“金环”小镇13世纪历史遗迹的风采。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_climate_deal_draft" target="bbc-mirror">巴黎气候大会代表批准协议草案</a>
 </h2>
