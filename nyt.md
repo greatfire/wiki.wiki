@@ -110,7 +110,7 @@
 </h2>
 <p>Facebook掌门人扎克伯格和妻子宣布将捐出所持公司股份的99%。如果你有450亿美元用于慈善项目，你会怎么用？时报读者的回答包罗万象。                Bryan Denton for The New York Times; Charles Platiau/Reuters; Mark Lennihan/Associated Press                儿童教育、气候变化、安顿无家可归的人是许多人提到的如果拥有捐赠款会支持的事业。                Facebook联合创始人兼首席执行官马克·扎克伯格(Mark Zuckerberg)和妻子普莉希拉·陈...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151203/c03db-yahoo/" target="nyt-mirror">困境中，雅虎考虑出售核心业务</a>
 </h2>
