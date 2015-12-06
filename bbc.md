@@ -45,7 +45,7 @@
 </h2>
 <p>法国地方选举自巴黎恐怖袭击事件之后于周日（12月6日）拉开帷幕，此次选举被视为是法国公众对政府应对袭击事件的支持态度的测试。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151206_yemen_aden_governor_death" target="bbc-mirror">也门城市亚丁市长在炸弹袭击中身亡</a>
 </h2>
