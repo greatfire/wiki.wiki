@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151206_xu_ming_death" target="bbc-mirror">涉薄熙来案前实德董事长徐明在狱中病逝</a>
+</h2>
+<p>据称，徐明在1992年创建实德集团，经人介绍认识了时任大连市长的薄熙来和他的妻子谷开来，生意迅速发展，成为薄熙来的“钱袋子”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_greece_budget" target="bbc-mirror">希腊国会通过2016财政预算案</a>
+</h2>
+<p>希腊国会以非常微弱的优势通过了2016年的财政预算案。国会投票结果为153张支持，对145张反对，只有8票之差。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_frenchvoters" target="bbc-mirror">巴黎袭击后法国首轮地方选举拉开帷幕</a>
 </h2>
 <p>法国地方选举自巴黎恐怖袭击事件之后于周日（12月6日）拉开帷幕，此次选举被视为是法国公众对政府应对袭击事件的支持态度的测试。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151206_yemen_aden_governor_death" target="bbc-mirror">也门城市亚丁市长在炸弹袭击中身亡</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151205_china_huangyurong_return" target="bbc-mirror">逃美13载“贪官”黄玉荣回国自首</a>
 </h2>
 <p>中国中纪委监察部称，外逃美国13年的“贪官”黄玉荣12月5日回国投案自首。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_china_africa_trade" target="bbc-mirror">七个让人惊叹的中非贸易数字</a>
-</h2>
-<p>数以万计非洲人在中国工作生活；百万中国人在非创业。双边进出口数字令人乍舌。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_world_climate_summit_loss_damage" target="bbc-mirror">巴黎气候大会关键议题“有进展”</a>
-</h2>
-<p>巴黎气候大会有报道称，与会国在争议极大的“损失与损害”问题上有望取得进展。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
