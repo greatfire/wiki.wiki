@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_than_shwe_supports_leader" target="bbc-mirror">缅甸前军方统领丹瑞“支持新领导人”</a>
+</h2>
+<p>缅甸军队前总司令将过去的敌人昂山素季视为国家“未来的领袖”，并在一个私密会议中表示了对她的支持。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151206_uk_storm_flooding" target="bbc-mirror">英国多地受风暴“德斯蒙德”侵袭</a>
 </h2>
 <p>风暴“德斯蒙德”（Desmond）侵袭英国多处形成强风暴雨，英格兰及苏格兰多地发布高级别灾害预警。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151205_syria_strike_tony_blair_comment" target="bbc-mirror">布莱尔：空袭叙利亚和伊拉克战争不同</a>
 </h2>
 <p>前英国首相托尼·布莱尔接受BBC访问时表示，英国对叙利亚实施空袭的行动与当年入侵伊拉克的战争并不一样。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_paris_attack_uk_link_report" target="bbc-mirror">巴黎连环袭击：主谋“与英国有联系”</a>
-</h2>
-<p>美国媒体报道巴黎连环袭击案主谋与英国有联系，英国内政部尚未证实消息。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
