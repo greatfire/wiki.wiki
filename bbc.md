@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151206_uk_storm_flooding" target="bbc-mirror">英国多地受风暴“德斯蒙德”侵袭</a>
+</h2>
+<p>风暴“德斯蒙德”（Desmond）侵袭英国多处形成强风暴雨，英格兰及苏格兰多地发布高级别灾害预警。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151206_uk_london_tube_station_stabbing" target="bbc-mirror">伦敦地铁站发生持刀伤人事件</a>
 </h2>
 <p>一名男子在英国伦敦雷顿斯通（Leytonstone）地铁站持刀伤人后被捕，警方已将案件列为“恐怖主义事件”。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>哥伦比亚总统胡安·曼努埃尔·桑托斯说，在哥伦比亚沿海发现了300多年前被英国击沉的满载宝藏的西班牙沉船。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_chad_attacks" target="bbc-mirror">乍得湖上发生3次自杀攻击27人死亡</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_paris_attack_uk_link_report" target="bbc-mirror">巴黎连环袭击：主谋“与英国有联系”</a>
 </h2>
 <p>美国媒体报道巴黎连环袭击案主谋与英国有联系，英国内政部尚未证实消息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_syria_airstrike_raf_cyprus" target="bbc-mirror">叙利亚空袭：英国空军战机从塞浦路斯出发</a>
-</h2>
-<p>英国开始对叙利亚境内的“伊斯兰国”（IS）组织实施空袭以来，皇家空军首次在塞浦路斯的基地派出台风战斗机执行任务。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
