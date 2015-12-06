@@ -43,7 +43,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HIGf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">冰释前嫌 缅甸前军方领导人挺昂山素季</a>
 </h2>
@@ -305,7 +305,7 @@ rechts
 I</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HI2V?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">乍得发生自杀式袭击 博科圣地疑为幕后黑手</a>
 </h2>
