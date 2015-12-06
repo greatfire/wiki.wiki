@@ -27,7 +27,7 @@
 </h2>
 <p>当地安全部门称，也门南部城市亚丁一列车队遭遇炸弹袭击，市长萨德在事件中身亡。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_than_shwe_supports_leader" target="bbc-mirror">缅甸前军方统领丹瑞“支持新领导人”</a>
 </h2>

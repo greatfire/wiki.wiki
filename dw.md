@@ -57,7 +57,7 @@ IMF将人民币地位提升到国际储备货币，认为人民币适用于广�
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HICy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国举行首轮地方选举   恐袭后右翼势头更强</a>
 </h2>
@@ -85,7 +85,7 @@ IMF将人民币地位提升到国际储备货币，认为人民币适用于广�
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HIAR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">薄熙来前商业伙伴徐明狱中去世</a>
 </h2>
@@ -233,7 +233,7 @@ rechts
 I</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HI2V?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">乍得发生自杀式袭击 博科圣地疑为幕后黑手</a>
 </h2>
