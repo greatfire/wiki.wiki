@@ -21,7 +21,7 @@
 </h2>
 <p>也门南部港口城市亚丁发生炸弹袭击，市长贾法尔·穆罕默德·萨德身亡，伊斯兰国（IS）武装分子已经出面为这次袭击行动负责。</p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_venezuela" target="bbc-mirror">委内瑞拉大选开始投票 执政党面临挑战</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>希腊国会以非常微弱的优势通过了2016年的财政预算案。国会投票结果为153张支持，对145张反对，只有8票之差。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_frenchvoters" target="bbc-mirror">巴黎袭击后法国首轮地方选举拉开帷幕</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>缅甸军队前总司令将过去的敌人昂山素季视为国家“未来的领袖”，并在一个私密会议中表示了对她的支持。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151206_uk_storm_flooding" target="bbc-mirror">英国多地受风暴“德斯蒙德”侵袭</a>
 </h2>
