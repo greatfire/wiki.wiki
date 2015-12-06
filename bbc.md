@@ -45,7 +45,7 @@
 </h2>
 <p>哥伦比亚总统胡安·曼努埃尔·桑托斯说，在哥伦比亚沿海发现了300多年前被英国击沉的满载宝藏的西班牙沉船。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_chad_attacks" target="bbc-mirror">乍得湖上发生3次自杀攻击27人死亡</a>
 </h2>
