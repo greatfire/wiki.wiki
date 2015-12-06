@@ -129,7 +129,7 @@ IMF将人民币地位提升到国际储备货币，认为人民币适用于广�
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HICy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国举行首轮地方选举   恐袭后右翼势头更强</a>
 </h2>
@@ -503,7 +503,7 @@ I</p>
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HHoP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">IS宣称加州枪击案两枪手系其“追随者”</a>
 </h2>
