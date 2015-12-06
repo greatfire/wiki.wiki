@@ -39,7 +39,7 @@
 </h2>
 <p>法国总统奥朗德对巴黎联合国气候大会的各国代表达成一份协议草案表示欢迎。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_san_jose_galleon" target="bbc-mirror">哥伦比亚找到满载财宝的西班牙沉船</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>伊拉克政府召唤土耳其大使，要求土耳其立即撤回过去几天里派往伊拉克北部的部队。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_azerbaijan_off_shore_rig" target="bbc-mirror">阿塞拜疆里海钻油平台起火30人失踪</a>
 </h2>
