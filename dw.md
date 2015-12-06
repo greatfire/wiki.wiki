@@ -48,7 +48,7 @@
 
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HIAQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伦敦地铁持刀伤人案 警方称恐怖袭击</a>
 </h2>
@@ -65,7 +65,7 @@
 I</p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HI2V?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">乍得发生自杀式袭击 博科圣地疑为幕后黑手</a>
 </h2>
