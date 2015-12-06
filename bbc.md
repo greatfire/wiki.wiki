@@ -45,7 +45,7 @@
 </h2>
 <p>保安部门的消息人士说，在乍得湖的岛屿上发生了3次自杀攻击，至少27人死亡。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_iraq_turkey_troops" target="bbc-mirror">伊拉克要求土耳其从摩苏尔附近撤军</a>
 </h2>
