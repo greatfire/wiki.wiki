@@ -39,7 +39,7 @@
 </h2>
 <p>据称，徐明在1992年创建实德集团，经人介绍认识了时任大连市长的薄熙来和他的妻子谷开来，生意迅速发展，成为薄熙来的“钱袋子”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_greece_budget" target="bbc-mirror">希腊国会通过2016财政预算案</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>当地安全部门称，也门南部城市亚丁一列车队遭遇炸弹袭击，市长萨德在事件中身亡。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_than_shwe_supports_leader" target="bbc-mirror">缅甸前军方统领丹瑞“支持新领导人”</a>
 </h2>
