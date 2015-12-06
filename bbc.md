@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151206_china_smog_alert" target="bbc-mirror">雾霾又来了 北京提前拉响预警</a>
+</h2>
+<p>中国中央气象台6日说，未来三天华北黄淮地区即将遭遇新一轮雾霾天气，为此发布霾黄色预警和大雾橙色预警。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_french_vote_fn" target="bbc-mirror">法国选举初步结果显示极右翼政党领先</a>
 </h2>
 <p>法国袭击事件后首次地方选举首轮投票结束。票站出口民调显示，极右翼政党“民族阵线”占据领先地位。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_azerbaijan_off_shore_rig" target="bbc-mirror">阿塞拜疆里海钻油平台起火30人失踪</a>
 </h2>
 <p>阿塞拜疆国家石油公司说，里海的石油钻井平台在暴风雨中起火，已确定至少一名工人死亡，30人失踪，目前救援行动正在进行。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151205_pic_gal_vladimir_suzdal" target="bbc-mirror">俄国金环小镇弗拉基米尔·苏兹达尔</a>
-</h2>
-<p>BBC中文网记者子川带您领略俄国“金环”小镇13世纪历史遗迹的风采。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
