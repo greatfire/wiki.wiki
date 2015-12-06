@@ -17,6 +17,56 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HHuo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">圣诞节的大明星--圣诞老人尼古拉斯</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）甚至在电玩游戏和平板电脑十分流行的今天，在大部分欧洲地区，人们还是保留着在12月6日"尼古拉斯日"迎接圣诞老人的传统。不过，美国的习俗与欧洲不同，在美国，圣诞老人在圣诞前夜的时候才会出现，他乘着驯鹿拉的雪橇到来，从烟囱爬进屋内，给孩子们留下礼物。这位白胡子圣诞老人的名字也不是欧洲人广泛熟知的尼古拉斯"Nikolaus"，而是圣·克劳斯"Santa Claus"。</p>
+<p>
+不过，这种情况或许会出现改变：在美国的密歇根，迈尔（Carol Myers）创立了一个虚拟信息网站"圣·尼古拉中心"，这个机构收集了关于圣诞老人的各种信息。该公司还举办了一个尼古拉斯展，在美国各城市举行巡回展览，让美国人对这位圣诞明星更为了解。</p>
+<p>
+接受采访时，迈尔表示："我们在密歇根的老家是由许多荷兰移民一起建起来的，到现在还保留着许多荷兰的传统。所以我们也会把'尼古拉斯日'作为一个节日，会拿出靴子迎接圣诞老人。"</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18896782/18136762" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18136762_401,00.jpg" alt="Deutsche Welle DW Camarote.21 " title="许多人都对可口可乐广告上和蔼可亲的圣诞老爷爷印象深刻"></a>
+<p>许多人都对可口可乐广告上和蔼可亲的圣诞老爷爷印象深刻</p>
+</div>
+<p>看起来，对尼古拉斯这个名字熟悉的美国人越来越多。也有愈发多的人意识到，圣·克劳斯的历史源于欧洲，而不是来自可口可乐的广告。上世纪30时代，可口可乐就推出了穿着红白套装的圣诞老人形象，这个形象十分成功，以至于许多人对圣诞老人的印象都停留在这个广告之上。</p>
+<p>
+迈尔表示，无关乎信仰，尼古拉斯给所有的人都带来欢乐。所以孩子们是欢迎尼古拉斯还是欢迎圣·克劳斯，这其实并不重要。</p>
+<p>
+北卡罗来纳州坎贝尔大学神学和哲学教授恩利施（Adam English）认为，圣诞老人突破了信仰的界限："与大多数只有虔诚基督教徒所尊敬的圣人不同，圣尼古拉斯不仅受到了对宗教不那么热衷的人的肯定，甚至还获得了没有信仰群体的认同。"</p>
+<p>
+尼古拉斯来了！</p>
+<p>
+他著有《变为圣诞老人的一位圣人》一书，书中详细地写出了圣·尼古拉斯的故事："他广为人知--从阿根廷到冰岛都受到欢迎。他被认为是俄罗斯和希腊的守护神。当然，他主要是孩子们的保护神。"</p>
+<p>
+而今，人们总是把尼古拉斯和幸福欢乐的孩子联系在一起。接受德国之声采访时，恩利施强调："许多人都认为我们忘记了圣诞节本身的意义和目标，只记得享乐和消费。但是人们欢笑和享受乐趣就是一件十分健康的事情。因此我们需要尼古拉斯这个偶像形象，要记得享受孩童般的欢乐和与家人、孩子互动的乐趣。"</p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HIAQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伦敦地铁持刀伤人案 警方称恐怖袭击</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）袭击事件周六晚间发生在伦敦东部的莱顿斯通（Leytonstone）地铁站。一名男子用刀刺伤3人，其中一人伤势较重，但没有生命危险。涉嫌凶手被警方抓获。据报道，他还曾威胁更多的路人和乘客，后被警察用电击枪制服。</p>
+<p>
+据多家英国媒体援引目击者报道，凶嫌在被警察带走时说："这就是你们侵犯母亲叙利亚的结果，你们将用鲜血偿还。"此外这名男子在行凶时高喊："这是为了叙利亚！"</p>
+<p>
+本周三，英国议会表决批准了英国空军参与在叙利亚打击"伊斯兰国"的军事行动。这一由首相卡梅伦提出的议案于周三晚在下院得到通过，周四英国空军就在叙利亚开始了首轮空袭。此前，卡梅伦试图推动英军参与在叙利亚空袭"伊斯兰国"，但未能在议会获得多数支持。</p>
+<p>
+警方认为，周六的伦敦地铁持刀伤人案是一起恐怖袭击，"我们把这个案件当作恐怖事件来对待"，警方还呼吁伦敦市民保持冷静。至周日晨间，莱顿斯通地铁车站被封锁，其所处的地铁线路的大部份路段停运。</p>
+<p>
+I</p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HI2V?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">乍得发生自杀式袭击 博科圣地疑为幕后黑手</a>
 </h2>
 <p>
@@ -675,104 +725,6 @@ rechts
 难民政策不是此次全民公决的内容。拉斯穆森首相此前表示，只要丹麦人没有在下一次公投中作出不同决定，难民政策就应继续属于丹麦管辖范围。人民党主席达尔相信，担心难民政策早晚会上交给欧盟，这一害怕情绪是导致多数选民在此次公投中说"不"的原因。</p>
 <p>
 在昨天的公投中，除右翼民粹主义的丹麦人民党外，左翼的统一名单党和自由派联盟的支持者们也对更接近欧盟的路线投了反对票。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HHLM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">开罗一餐馆发生袭击事件 多人死伤</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）袭击事件发生于当地时间周五（12月4日）早晨，地点位于开罗中心城区阿谷萨（Agusa）。目前事件具体细节仍不明朗，比如在有关袭击者人数方面，究竟是一人还是多人作案，尚没有定论。但可以确定的是，有人向餐馆投掷燃烧弹，并引起大火。</p>
-<p>
-袭击动机迄今为止也尚不清楚。但是据官方表示，先期调查显示，没有迹象表明这是一起具有政治动机的袭击事件。路透社报道称，袭击者曾在这家餐馆工作，此后遭到解雇。但目前这一消息无法得到证实。</p>
-<p>
-埃及曾多次发生具有伊斯兰极端主义背景的袭击事件，攻击目标往往是埃及安全力量。2013年夏季穆尔西总统所领导的政府被推翻之后，伊斯兰极端主义者已经打死数百名政府军士兵和警察。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HHIw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国联邦议会将就叙利亚军事行动进行表决</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)联邦内阁本周二刚刚决定要派兵参与打击"伊斯兰国"的军事行动；而在周五上午，联邦议会就要对该提案进行表决。议员们只有不到三天时间来讨论德国是否应当派出1200名士兵以及侦察机、空中加油机、护卫舰前往中东。</p>
-<p>
-目前，执政的联盟党与社民党在联邦议会掌握着大约八成议席，外界预测执政党团内的绝大多数议员都会投赞成票。在野的绿党以及左翼党则都已经表示要投反对票，不过他们的反对理由并不相同：左翼党从原则上反对派兵，他们认为军事行动会带来难以估量的风险；而绿党则认为派兵的决定太过仓促，而且德国对于军事行动也缺乏相应的战略。绿党已经申请暂缓周五的表决程序，不过面对执政党团的压倒性多数，这一申请并不会起到什么作用。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18894434/18888969" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18888969_404,00.jpg" alt="Deutschland Bundestag Debatte zum Syrien-Einsatz der Bundeswehr" title="联邦议会从周三起就开始磋商派兵打击“伊斯兰国”事宜。图为外长施泰因迈尔以及国防部长冯·德·莱恩。"></a>
-<p>联邦议会从周三起就开始磋商派兵打击“伊斯兰国”事宜。图为外长施泰因迈尔以及国防部长冯·德·莱恩。</p>
-</div> <p>
-按照联邦内阁周二作出的决定，联邦国防军的一艘护卫舰将前往地中海东岸，为正在对"伊斯兰国"进行空袭行动的法国"戴高乐号"航母护航；6架"狂风"侦察机则将进驻土耳其南部的北约基地。土耳其外交圈内人士透露，届时该基地内将总共入驻约550名德军人员。</p>
-<p>
-联邦国防军的一支先遣队已经在上周末参访了这一名为Incirlik的基地。该基地距离叙利亚边境仅约100公里。自今年夏天起，美国空军也使用该基地发起对叙利亚境内"伊斯兰国"武装人员的空袭行动。美军目前在该基地驻有24架战斗机以及无人飞机。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%86%9B%E6%97%8B%E9%A3%8E%E4%BE%A6%E5%AF%9F%E6%9C%BA%E8%83%BD%E8%B5%B7%E9%A3%9E%E7%9A%84%E4%B8%8D%E5%88%B0%E4%B8%80%E5%8D%8A/a-18888081" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德军“狂风”侦察机能起飞的不到一半</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>按照德国内阁周二批准的计划，德军将参与打击IS的军事行动。但国防部报告指出，联邦国防军装备有严重问题，而且无望在近期得到改进。 (02.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E7%BA%A6%E8%AE%A1%E5%88%92%E6%8F%90%E9%AB%98%E5%9C%9F%E8%80%B3%E5%85%B6%E7%9A%84%E7%A9%BA%E9%98%B2%E8%83%BD%E5%8A%9B/a-18887771" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北约计划提高土耳其的空防能力</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>布鲁塞尔的北约外长会议决定帮助土耳其提高空中防御能力，但没有公布具体内容并称，此举同安卡拉上周击落一架俄罗斯战机没有丝毫联系。 (01.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%86%85%E9%98%81%E5%87%86%E8%AE%B8%E8%81%94%E9%82%A6%E5%9B%BD%E9%98%B2%E5%86%9B%E5%87%BA%E5%85%B5%E6%89%93%E5%87%BBis/a-18886594" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国内阁准许联邦国防军出兵打击IS</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国内阁批准德国联邦国防军参与在叙利亚和伊拉克打击极端恐怖组织“伊斯兰国”的军事行动。本周三，该使命还需要经过联邦议院的批准。 (01.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E6%94%BF%E5%BA%9C%E6%AC%B2%E5%86%9B%E4%BA%8B%E5%8F%82%E4%B8%8E%E6%89%93%E5%87%BBis-%E5%9C%A8%E9%87%8E%E5%85%9A%E4%B8%8D%E4%B9%B0%E8%B4%A6/a-18880291" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德政府欲军事参与打击“IS” 在野党不买账</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>联邦德国总理默克尔称，只能用军事手段才能战胜“伊斯兰国”，并许诺向盟友提供军事支持。这一政策遭致在野党批评。 (27.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%B0%86%E6%B4%BE%E7%8B%82%E9%A3%8E%E4%BE%A6%E5%AF%9F%E6%88%98%E6%9C%BA%E5%8F%82%E4%B8%8E%E6%89%93%E5%87%BB%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD/a-18878685" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国将派狂风侦察战机参与打击"伊斯兰国"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国国防部长冯·德·莱恩周日在联盟党、社民党议会党团召开特别会议后表示，联邦政府做出“艰难但正确且必要的决定”：联邦国防军派遣狂风侦察战机参与打击恐怖组织"伊斯兰国"的军事行动。 (26.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>大多数德国民众支持派兵</b></p>
-<p>
-一旦联邦议会予以批准，两架"狂风"侦察机将在下星期就入驻土耳其的北约基地；此外，德国空军的一架空中加油机也将使用该基地。德国国防部长冯·德·莱恩(Ursula von der Leyen)已经在周四下午与土耳其国防部长耶尔马兹(Ismet Yilmaz)就此进行了磋商。</p>
-<p>
-而在周四夜间，德国电视一台公布了最新的抽样民意调查结果。民调显示，58%的德国民众支持德国派兵参与针对"伊斯兰国"的军事行动。在具体的参与形式上，59%的民众认为应当派出侦察机以及空中加油机，34%的受访者认为还应该对"伊斯兰国"武装分子进行直接的空袭。认为应当派出地面部队的民众则只有22%。与此同时，63%的民众也认为，随着德国派兵参与打击"伊斯兰国"，德国将面临更多的恐怖主义威胁。</p>
-<p>
-<b>潘基文：有望很快实现停火</b></p>
-<p>
-联合国秘书长潘基文则对媒体表示，叙利亚有望很快实现停火。他说，和平进程已经开启，希望各方能够达成全国性的停火协议，"最好在2016年1月就能实现。"</p>
-<p>
-今年11月，17个国家的代表已经在维也纳召开了叙利亚问题国际会议，就叙利亚冲突的和平解决方案达成了共识：和平谈判应在1月启动，并且在18个月内组建过渡政府。各国代表本月中旬还将在纽约再召开一次叙利亚问题国际会议。</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
