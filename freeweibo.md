@@ -66,7 +66,7 @@
 </h2>
 <p>http://t.cn/R4v27Av明年9月，徐明将刑满释放，但是前天却突然死于狱中。人们还记得他在公审时被薄质问时的窘态，以及关键证物法国别墅已被易手。徐明暴毙，令人不由想起其他污点证人，可还安好？<br><img src="http://ww2.sinaimg.cn/large/80f9a1a7gw1eyq5np48csj209q07c0sx.jpg"></p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3917122599790096" target="freeweibo-mirror">按计划死亡？</a>
 </h2>
@@ -120,7 +120,7 @@
 </h2>
 <p>【“好人”徐明去世，终年44岁】徐明在@济南中院 的“您是一个好官”。这句话十有八九被认为是一句阿谀奉承，溜须拍马的话，然而当时这句话的背景是出自一位身陷囵囤，自身都难保而被威逼利诱的"证人"的内心话、是一位被权贵视为"罪大恶极"的"罪犯"充满敬意和敬佩的话、也是众亿有良知人的心里话…<br><img src="http://ww1.sinaimg.cn/large/005KcKJygw1eypx3pyziaj30hk0b30t9.jpg"></p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3917048423932516" target="freeweibo-mirror">【老照片·徐明和他的朋友圈】徐明于12月4日在狱中因心肌梗塞…</a>
 </h2>
