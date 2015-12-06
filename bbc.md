@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_french_vote_fn" target="bbc-mirror">法国选举初步结果显示极右翼政党领先</a>
+</h2>
+<p>法国袭击事件后首次地方选举首轮投票结束。票站出口民调显示，极右翼政党“民族阵线”占据领先地位。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151206_china_electric_cars" target="bbc-mirror">中国今年成为全球第一大新能源汽车市场</a>
+</h2>
+<p>中国新能源汽车今年销量将达到22万到25万辆，而美国新能源汽车全年销量约为18万辆。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_jimmy_carter_cancer" target="bbc-mirror">美国前总统卡特称脑部癌症已经消失</a>
 </h2>
 <p>美国媒体报道，91岁的美国前总统卡特说，他的脑部癌症已经消失。今年8月，卡特宣布患有癌症，并已扩散。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151205_pic_gal_vladimir_suzdal" target="bbc-mirror">俄国金环小镇弗拉基米尔·苏兹达尔</a>
 </h2>
 <p>BBC中文网记者子川带您领略俄国“金环”小镇13世纪历史遗迹的风采。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151205_pic_gal_vladimir_suzdal" target="bbc-mirror">图辑：俄国金环小镇弗拉基米尔苏兹达尔</a>
-</h2>
-<p>BBC中文网记者子川带您领略俄国“金环”小镇13世纪历史遗迹的风采。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_climate_deal_draft" target="bbc-mirror">巴黎气候大会代表批准协议草案</a>
-</h2>
-<p>出席巴黎联合国气候大会的各国政府代表达成一份协议草案。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
