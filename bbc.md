@@ -27,7 +27,7 @@
 </h2>
 <p>北京跨界艺术家孔宁发起一场“嫁给蓝天”系列行为艺术活动，旨在引起社会，政府的反响，大家一起身体力行积极加入空气污染治理防护活动。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_beijing_smog_red_alert" target="bbc-mirror">雾霾持续 北京首次启动重污染红色预警</a>
 </h2>
