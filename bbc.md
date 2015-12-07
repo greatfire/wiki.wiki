@@ -27,7 +27,7 @@
 </h2>
 <p>周六在位于伦敦东部的雷顿斯通地铁站内持刀行凶的穆哈伊丁-迈尔，周一被控蓄意谋杀出庭受审。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_turkey_russia" target="bbc-mirror">火箭弹惊魂 土耳其召见俄罗斯大使抗议</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>北京跨界艺术家孔宁发起一场“嫁给蓝天”系列行为艺术活动，旨在引起社会，政府的反响，大家一起身体力行积极加入空气污染治理防护活动。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_beijing_smog_red_alert" target="bbc-mirror">雾霾持续 北京首次启动重污染红色预警</a>
 </h2>
