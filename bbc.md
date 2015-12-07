@@ -21,7 +21,7 @@
 </h2>
 <p>英国金融监测机构“IHS”日前发布的报告指出，“伊斯兰国”每月收入8000万美元。和基地组织不同，他们“基本不需要外国的资金援助”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_world_german_migrants" target="bbc-mirror">移民危机：今年德国难民申请人数近一百万</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>联合国巴黎气候大会进入第二周，各国工作组级别就可能达成的协议的具体内容的谈判结束，终于拿出了一份会议草案。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_turkey_iraq_troops" target="bbc-mirror">土耳其称在伊拉克驻军是“提供协助”</a>
 </h2>
