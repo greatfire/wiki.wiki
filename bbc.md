@@ -27,7 +27,7 @@
 </h2>
 <p>此次巴黎气候峰会能否达成一个有约束力的足以控制地球在本世纪升温不超过2摄氏度的协议，到现在仍然是一个未知数。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_coalition_syria_attack" target="bbc-mirror">多国部队否认空袭叙利亚政府军阵地</a>
 </h2>
