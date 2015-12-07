@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_germany_saudi" target="bbc-mirror">德国副总理批评沙特资助宗教极端主义者</a>
+</h2>
+<p>德国副总理、社民党主席加布里尔说，德国很多危险的伊斯兰极端主义者都来自沙特资助的清真寺。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151206_china_smog_alert" target="bbc-mirror">雾霾又来了 北京提前拉响预警</a>
 </h2>
 <p>中国中央气象台6日说，未来三天华北黄淮地区即将遭遇新一轮雾霾天气，为此发布霾黄色预警和大雾橙色预警。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_iraq_turkey_troops" target="bbc-mirror">伊拉克要求土耳其从摩苏尔附近撤军</a>
 </h2>
 <p>伊拉克政府召唤土耳其大使，要求土耳其立即撤回过去几天里派往伊拉克北部的部队。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_azerbaijan_off_shore_rig" target="bbc-mirror">阿塞拜疆里海钻油平台起火30人失踪</a>
-</h2>
-<p>阿塞拜疆国家石油公司说，里海的石油钻井平台在暴风雨中起火，已确定至少一名工人死亡，30人失踪，目前救援行动正在进行。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
