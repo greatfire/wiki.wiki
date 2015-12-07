@@ -28,6 +28,30 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20151207/t07underwear/" target="nyt-mirror">近500美元一条？奢侈品牌瞄准了男士内裤</a>
+</h2>
+<p>男人几乎没有在内裤上花过时间或税后收入。那是在贾斯汀·比伯之前，是穿低腰裤露出内裤之前，是巧妙打光的半裸自拍照出现于社交媒体之前。现在，男士内裤也能卖出长裤的价格。                Deidre Schoo for The New York Times                模特马修·麦克盖参加帕克&罗嫩高端内裤系列发布活动的模特挑选。                                    Evan Agostini/Invision, via Associated Press                    今年8月，拉斐尔·纳达尔在汤米·希尔费格...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20151207/t07san-francisco-hours/" target="nyt-mirror">36小时感受“新”旧金山</a>
+</h2>
+<p>Airbnb、Uber和Twitter，旧金山不仅是新兴数字经济的大本营和网络虚拟世界的实体总部，这里仍有一些始终没变的元素，而它们足以成为你故地重游的理由。                    Joe Fletcher for The New York Times                    旧金山                                        Joe Fletcher for The New York Times                    多洛雷斯公园(Dolores Park)，最近又增设了几个网球场和6英亩的草坪。        ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20151207/t07well-counting/" target="nyt-mirror">用咀嚼计数减肥，比计算卡路里简单有效</a>
+</h2>
+<p>常言道，逢年过节胖三圈。但一项新研究表明，如果我们在吃喝的时候能注意数数咽下了多少口，或许在接下来的几周体重非但不会增加，甚至还能减轻。此法比卡路里计数简单。                Getty Images                                常言道，逢年过节胖三圈。但一项新研究表明，如果我们在吃喝的时候能注意数数吃了多少口，或许在接下来的几周内体重非但不会增加，甚至还能减轻几磅。不论从科学还是逻辑上讲，要减肥，就得确保一天里的热量摄入低于消耗，人为地造成体内能源短缺。由于无法从当天的膳食中获取充足的燃料，我们的身体就会转而动用体内的储备能源（主要是脂肪）来给...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151207/c07chinabank2/" target="nyt-mirror">亚投行（二）：中国合纵连横，美国拒绝邀请</a>
+</h2>
+<p>成立一个亚洲银行的想法在胡锦涛时期被搁置，却因为契合习近平的大国战略而重新启动。中国展开了积极外交，欢迎美国参与规则的制定，但美国官员反应冷淡。                Pool photo by Kim Kyung-Hoon                美国国务卿约翰·克里起初对习近平有关银行的提议表现出了兴趣。奥巴马政府则不然。                                    Pool photo by Wang Zhao                    今年6月，各国代表在北京出席亚投行的签署仪式。创始成员国共有57个。                ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151205/c05chinabank/" target="nyt-mirror">亚投行（一）：中国重建世界经济秩序的权杖</a>
 </h2>
 <p>英德等美国盟友不顾华盛顿顾虑向中国靠拢。作为输出经济实力的工具，亚投行把矛头指向布雷顿森林体系，试图改变由来已久的规则。奥巴马政府展开防卫战。                Pool photo by Kim Kyung-Hoon                美国国务卿约翰·克里起初对习近平有关银行的提议表现出了兴趣。奥巴马政府则不然。                                    Stephane De Sakutin/Agence France-Presse — Getty Images                    中国国家主席习近平希望扩展北京在全球的...</p>
@@ -123,30 +147,6 @@
 <p>习近平参加中非峰会，宣布提高对非洲援助。中国一直被指责从不平衡的中非关系中获益。而由于中国经济放缓，对原材料需求下降，非洲各国经济受挫。中非合作面临转型。南非约翰内斯堡——中国周五承诺向非洲提供600亿美元的发展援助资金，帮助非洲国家推进工业化，推动中国与非洲大陆之间关系的发展，超越之前以攫取原材料为主的关系。习近平在中非合作论坛峰会上对与会的大部分非洲国家领导人发表讲话时，宣布援助金额提高到三年前参加上一次峰会时公布数额的三倍，在中国经济放缓的背景下，向听众重申了中国所做的承诺。今年，中国经济放缓的影响波及非洲各地。中国一直被指责，从不平衡的中非关系中获益，随着中国与很多非洲国家的贸易逆差不...</p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151205/c05chinabank/" target="nyt-mirror">亚投行，中国重建世界经济秩序的权杖（一）</a>
-</h2>
-<p>英、德、澳大利亚等美国盟友不顾华盛顿顾虑向中国靠拢。作为输出经济实力的工具，亚投行把矛头指向布雷顿森林体系，试图改变由来已久的游戏规则。奥巴马政府展开防卫战。                Greg Baker/Agence France-Presse — Getty Images                2014年11月，中国国家主席习近平在美国总统奥巴马和国务卿约翰·克里访华期间讲话。拥有大量财富和资源的中国正在全球经济的谈判桌上同美国较量。                                    Rolex Dela Pena/European Pressphoto ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151204/c04farook/" target="nyt-mirror">加州枪案：夫妇疑凶初为父母，动机成谜</a>
-</h2>
-<p>屠杀发生当天，法鲁克夫妇把孩子交给奶奶，托辞去医院。傍晚时分，两人全副武装闯入圣贝纳迪诺一家社会服务中心，打死至少14人。他们在随后与警方枪战中被击毙。                Matt Masin/The Orange County Register, via Associated Press                周三晚间，洛杉矶，嫌疑人赛义德·法鲁克的姻亲法尔汉·汗在新闻发布会上谴责圣贝纳迪诺的枪击事件。                                    California Department of Motor Vehicles           ...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/sports/20151204/c04fifa/" target="nyt-mirror">FIFA腐败丑闻进一步扩大，美国再起诉16人</a>
-</h2>
-<p>美国联邦官员公布了一份针对16名新被告的起诉书，其中包括前洪都拉斯总统，巴西现任和前任足联主席等。调查人员说这堪称“史上最复杂的国际金融调查案件之一”。                Fabrice Coffrini/Agence France-Presse — Getty Images                苏黎世FIFA总部的雕像。星期四，瑞士警方拘留了更多的足协官员。针对足球腐败和贿赂的调查进一步扩大。                华盛顿——周四，美国官员公布了一份新的起诉书，宣称存在一个跨越多个国家的范围广泛的犯罪网络，涉及到国际足球界最具影响力的一些人士，这显示出针对足球腐...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151204/c04lyft/" target="nyt-mirror">滴滴快的与国际同业合作挑战优步</a>
-</h2>
-<p>美国的Lyft与亚洲的GrabTaxi、Ola和滴滴快的宣布结成联盟，联手扩展国际市场，剑指世界最大的叫车公司优步。滴滴快的借此进入合作伙伴的市场。                Stephen Yang for The New York Times                早前的9月，Lyft联合创始人、总裁约翰·齐默尔和滴滴快的总裁柳青宣布合作。                由叫车公司组成的全球反优步联盟正式成立。周二，总部在美国的叫车初创公司Lyft宣布，与亚洲最大的三家叫车公司GrabTaxi、Ola和滴滴快的结成联盟。通过合作，这几家公司能够在彼此所在的国家开展业务，以新的途...</p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
