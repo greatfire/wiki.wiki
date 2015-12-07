@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_coalition_syria_attack" target="bbc-mirror">多国部队否认空袭叙利亚政府军阵地</a>
+</h2>
+<p>以美国为首的多国部队否认对“伊斯兰国”盘踞地点发动的空袭造成叙利亚政府军的死伤。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151207_vid_marry_blue_sky" target="bbc-mirror">视频：北京将首次启动空气重污染红色预警</a>
+</h2>
+<p>北京跨界艺术家孔宁发起一场“嫁给蓝天”系列行为艺术活动，旨在引起社会，政府的反响，大家一起身体力行积极加入空气污染治理防护活动。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_beijing_smog_red_alert" target="bbc-mirror">雾霾持续 北京首次启动重污染红色预警</a>
 </h2>
 <p>北京市应急办发布空气重污染红色预警，全市于12月8日7时至12月10日12时将启动预警措施。 这是北京市首次启动空气重污染红色预警。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151206_china_electric_cars" target="bbc-mirror">中国今年成为全球第一大新能源汽车市场</a>
 </h2>
 <p>中国新能源汽车今年销量将达到22万到25万辆，而美国新能源汽车全年销量约为18万辆。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_jimmy_carter_cancer" target="bbc-mirror">美国前总统卡特称脑部癌症已经消失</a>
-</h2>
-<p>美国媒体报道，91岁的美国前总统卡特说，他的脑部癌症已经消失。今年8月，卡特宣布患有癌症，并已扩散。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151206_inner_mongolia_attack" target="bbc-mirror">中国内蒙一执法站遭百余蒙面人暴力袭击</a>
-</h2>
-<p>中国官媒报道，内蒙古一家执法检查站6日遭百余名蒙面人暴力袭击，13名工作人员受伤，其中6人受重伤接受紧急救治。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
