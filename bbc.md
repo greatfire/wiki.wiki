@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_trump_muslims_ban" target="bbc-mirror">特朗普：美国应该全面禁止穆斯林入境</a>
+</h2>
+<p>美国共和党总统候选人唐纳德·特朗普呼吁，“暂时但全面”禁止穆斯林进入美国。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151207_uk_leytonstone_stabbings" target="bbc-mirror">伦敦地铁站持刀行凶者出庭受审</a>
 </h2>
 <p>周六在位于伦敦东部的雷顿斯通地铁站内持刀行凶的穆哈伊丁-迈尔，周一被控蓄意谋杀出庭受审。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_xu_ming_death_reaction" target="bbc-mirror">薄熙来金主徐明“狱中病逝”引各方揣测</a>
 </h2>
 <p>与中共前重庆市委书记薄熙来往来密切的中国前实德集团、实德俱乐部董事长徐明在狱中“因病去世”的消息引发中国网民议论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_iv_chinese_ypg_is" target="bbc-mirror">一中国公民加入叙民兵反抗“伊斯兰国”</a>
-</h2>
-<p>一名中国公民向BBC中文网表示，他只身前往叙利亚加入库尔德民兵组织，这是迄今为止加入这一组织反抗“伊斯兰国”的首位中国公民。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
