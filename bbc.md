@@ -45,7 +45,7 @@
 </h2>
 <p>在今年过去的11个月里，在德国政府注册申请难民庇护的人数已达964574人。据信，德国的难民申请总人数在今年将超过一百万人。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_taiwan_ke_junxiong" target="bbc-mirror">台湾影星柯俊雄因肺癌去世</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>国民党主席、总统候选人朱立伦在台北接受了BBC中文网专访。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151207_vid_marry_blue_sky" target="bbc-mirror">视频：北京将首次启动空气重污染红色预警</a>
 </h2>
