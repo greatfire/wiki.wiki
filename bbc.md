@@ -21,7 +21,13 @@
 </h2>
 <p>以美国为首的多国部队否认对“伊斯兰国”盘踞地点发动的空袭造成叙利亚政府军的死伤。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_iv_taiwan_kmt_eric" target="bbc-mirror">台湾大选专访全文实录：国民党主席朱立伦</a>
+</h2>
+<p>国民党主席、总统候选人朱立伦在台北接受了BBC中文网专访。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151207_vid_marry_blue_sky" target="bbc-mirror">视频：北京将首次启动空气重污染红色预警</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>与中共前重庆市委书记薄熙来往来密切的中国前实德集团、实德俱乐部董事长徐明在狱中“因病去世”的消息引发中国网民议论。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_iv_chinese_ypg_is" target="bbc-mirror">一中国公民加入叙民兵反抗“伊斯兰国”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_french_vote_fn" target="bbc-mirror">法国选举初步结果显示极右翼政党领先</a>
 </h2>
 <p>法国袭击事件后首次地方选举首轮投票结束。票站出口民调显示，极右翼政党“民族阵线”占据领先地位。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151206_china_electric_cars" target="bbc-mirror">中国今年成为全球第一大新能源汽车市场</a>
-</h2>
-<p>中国新能源汽车今年销量将达到22万到25万辆，而美国新能源汽车全年销量约为18万辆。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
