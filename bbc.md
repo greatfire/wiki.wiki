@@ -21,7 +21,7 @@
 </h2>
 <p>我们应该容许我们的公务员跳出官场去看看。外边的发展机遇可能会更多，创造出的价值也会更多，为社会作出的贡献也会更大！</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_paris_climate_6_li_xin" target="bbc-mirror">巴黎气候大会：一份草案两种表述</a>
 </h2>
