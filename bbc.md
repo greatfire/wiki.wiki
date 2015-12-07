@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151207_world_isis_revenues" target="bbc-mirror">报告称伊斯兰国“自给自足”无需援助</a>
+</h2>
+<p>英国金融监测机构“IHS”日前发布的报告指出，“伊斯兰国”每月收入8000万美元。和基地组织不同，他们“基本不需要外国的资金援助”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_world_german_migrants" target="bbc-mirror">移民危机：今年德国难民申请人数近一百万</a>
 </h2>
 <p>在今年过去的11个月里，在德国政府注册申请难民庇护的人数已达964574人。据信，德国的难民申请总人数在今年将超过一百万人。</p>
@@ -27,13 +33,13 @@
 </h2>
 <p>曾参选过香港立法会及台湾立法院的柯俊雄从影时曾获金马奖及亚太影展最佳男主角奖项。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_france_election" target="bbc-mirror">法国选举：巴黎枪击案冲高极右派得票</a>
 </h2>
 <p>在确定已经赢得6个地区首轮投票之后，极右翼的国民阵线领导人马琳·勒庞说，法国选民唾弃了“旧式政治阶级”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_vienna_river_money" target="bbc-mirror">多瑙河惊现大量欧元 奥地利小童忙打捞</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_inner_mongolia_checkpoint_attack" target="bbc-mirror">内蒙警方：执法站袭击与“边界纠纷”有关</a>
 </h2>
 <p>中国内蒙古警方定性当地一家执法检查站遭袭击事件为“严重治安事件”，并称事件因内蒙与甘肃的“边界纠纷”而起。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151207_citic_securities_probe" target="bbc-mirror">中国中信证券证实两名高层失联</a>
-</h2>
-<p>此前被中国证监会立案调查的中信证券向香港与上海交易所发公告，证实与其高层陈军与闫建霖失去联系。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
