@@ -21,7 +21,7 @@
 </h2>
 <p>BBC调查发现，美国联邦调查局正在调查国际足联主席布拉特在一起1亿美元贿赂丑闻中扮演的角色。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_china_smog" target="bbc-mirror">雾霾再袭　中国环保部称应对不力将问责</a>
 </h2>
