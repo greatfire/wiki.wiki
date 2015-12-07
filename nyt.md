@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20151207/cc07well-tooth/" target="nyt-mirror">洗牙足矣，抛光无益（英文）</a>
+</h2>
+<p>当牙医在给你的牙齿抛光时，那种像砂纸在打磨的感受，让人不禁担心，抛光真的对牙齿有益吗？新的研究表示，抛光并不必要，也没有健康益处。（中文网欢迎读者试译本文。）                Getty Images                                摘要：当牙医在洗牙后给牙齿抛光时，那种像砂纸在打磨牙齿的感受，让你不禁担心，抛光是否会损坏牙齿表面？这对牙齿有益吗？新的研究结果表示同意，称抛光牙齿并不必要，也对口腔健康没有益处。Question: Is tooth polishing necessary at the end of a dental visit?Whe...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151207/c07china/" target="nyt-mirror">商人徐明狱中病故，曾涉薄熙来案</a>
 </h2>
 <p>报道称44岁的徐明死于心脏病，其死亡到骨灰被带回大连仅隔2天。徐明与前中共领导人薄熙来关系深厚，被指控曾向薄贿赂数百万美元，包括一栋法国别墅。                2003/CFP                徐明                香港——一名44岁的中国富商死于狱中。他与一些共产党高层领导人建立联系，因此成为中国最富有的人之一，但那些官员突然失势。几家新闻媒体报道了商人徐明于周五死亡的消息，其中包括财经新闻网站财新网及中国政府旗下的香港《文汇报》。但中国主要的官方媒体没有报道相关新闻。财新网报道称，徐明因心梗死于中国中部城市武汉，他的骨灰周日被送往东北港口城市大连，...</p>
@@ -141,12 +147,6 @@
 <p>探索性别暴力与歧视的艺术展《姦：性别暴力伤害的文化符号》在争议声中被取消。展览各方相互误解相互指责，没人知道取消的决定来自政府还是画廊。                    Courtesy of Tong Yujie                    11月25日北京的一个展览被取消后，艺术家陈庆庆在附近展示其装置作品“黑夜的玫瑰”的玫瑰斗篷。                                        Courtesy of Cui Guangxia                    王笑今（音）的作品“19700502 女孩”，原定于在这个以女性遭受暴力侵害为...</p>
 <p>
 	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151204/c04readerdonate/" target="nyt-mirror">假如你有450亿美元，你会捐给谁？</a>
-</h2>
-<p>Facebook掌门人扎克伯格和妻子宣布将捐出所持公司股份的99%。如果你有450亿美元用于慈善项目，你会怎么用？时报读者的回答包罗万象。                Bryan Denton for The New York Times; Charles Platiau/Reuters; Mark Lennihan/Associated Press                儿童教育、气候变化、安顿无家可归的人是许多人提到的如果拥有捐赠款会支持的事业。                Facebook联合创始人兼首席执行官马克·扎克伯格(Mark Zuckerberg)和妻子普莉希拉·陈...</p>
-<p>
-	<small> ============== 4天前</small>
 </p>
 <table>
     <tr>
