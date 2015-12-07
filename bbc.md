@@ -17,11 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_turkey_iraq_troops" target="bbc-mirror">土耳其称在伊拉克驻军是“提供协助”</a>
+</h2>
+<p>土耳其外交部说，该国军队之所以会出现在伊拉克境内是因为他们“有责任”协助伊拉克武装力量对抗伊斯兰国。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_xu_ming_death_reaction" target="bbc-mirror">薄熙来金主徐明“狱中病逝”引各方揣测</a>
 </h2>
 <p>与中共前重庆市委书记薄熙来往来密切的中国前实德集团、实德俱乐部董事长徐明在狱中“因病去世”的消息引发中国网民议论。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_iv_chinese_ypg_is" target="bbc-mirror">一中国公民加入叙民兵反抗“伊斯兰国”</a>
+</h2>
+<p>一名中国公民向BBC中文网表示，他只身前往叙利亚加入库尔德民兵组织，这是迄今为止加入这一组织反抗“伊斯兰国”的首位中国公民。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151207_fooc_berlin_winter" target="bbc-mirror">记者来鸿：柏林—冬天很冷 难民很难</a>
+</h2>
+<p>刚过险峰、又遇峻岭。冒着生命危险总算闯到德国，难民的难关其实刚刚开始……看看身边家人，你会带他们走上如此不归路吗？</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_inner_mongolia_checkpoint_attack" target="bbc-mirror">内蒙警方：执法站袭击与“边界纠纷”有关</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_frenchvoters" target="bbc-mirror">巴黎袭击后法国首轮地方选举拉开帷幕</a>
 </h2>
 <p>法国地方选举自巴黎恐怖袭击事件之后于周日（12月6日）拉开帷幕，此次选举被视为是法国公众对政府应对袭击事件的支持态度的测试。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151206_yemen_aden_governor_death" target="bbc-mirror">也门城市亚丁市长在炸弹袭击中身亡</a>
-</h2>
-<p>当地安全部门称，也门南部城市亚丁一列车队遭遇炸弹袭击，市长萨德在事件中身亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_than_shwe_supports_leader" target="bbc-mirror">缅甸前军方统领丹瑞“支持新领导人”</a>
-</h2>
-<p>缅甸军队前总司令将过去的敌人昂山素季视为国家“未来的领袖”，并在一个私密会议中表示了对她的支持。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151206_uk_storm_flooding" target="bbc-mirror">英国多地受风暴“德斯蒙德”侵袭</a>
-</h2>
-<p>风暴“德斯蒙德”（Desmond）侵袭英国多处形成强风暴雨，英格兰及苏格兰多地发布高级别灾害预警。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
