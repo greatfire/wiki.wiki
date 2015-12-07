@@ -87,7 +87,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HID7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：北京出手能救谁？</a>
 </h2>
@@ -396,7 +396,7 @@ I</p>
 <i>[</i><i>摘编自其它媒体的内容，不代表德国之声的立场与观点]</i></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HHt3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国参与打击"伊斯兰国"还需更多士兵</a>
 </h2>
