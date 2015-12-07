@@ -66,7 +66,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HIUQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐袭阴影下 法国极右政党地方选举得胜</a>
 </h2>
