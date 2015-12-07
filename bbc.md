@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_world_german_migrants" target="bbc-mirror">移民危机：今年德国难民申请人数近一百万</a>
+</h2>
+<p>在今年过去的11个月里，在德国政府注册申请难民庇护的人数已达964574人。据信，德国的难民申请总人数在今年将超过一百万人。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_taiwan_ke_junxiong" target="bbc-mirror">台湾影星柯俊雄因肺癌去世</a>
 </h2>
 <p>曾参选过香港立法会及台湾立法院的柯俊雄从影时曾获金马奖及亚太影展最佳男主角奖项。</p>
@@ -117,7 +123,7 @@
 </h2>
 <p>刚过险峰、又遇峻岭。冒着生命危险总算闯到德国，难民的难关其实刚刚开始……看看身边家人，你会带他们走上如此不归路吗？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_inner_mongolia_checkpoint_attack" target="bbc-mirror">内蒙警方：执法站袭击与“边界纠纷”有关</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>此前被中国证监会立案调查的中信证券向香港与上海交易所发公告，证实与其高层陈军与闫建霖失去联系。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_fifa_blatter_us_probe" target="bbc-mirror">FIFA丑闻：FBI调查布拉特一亿美元收贿案</a>
-</h2>
-<p>BBC调查发现，美国联邦调查局正在调查国际足联主席布拉特在一起1亿美元贿赂丑闻中扮演的角色。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
