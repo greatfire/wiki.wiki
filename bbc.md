@@ -27,7 +27,7 @@
 </h2>
 <p>与中共前重庆市委书记薄熙来往来密切的中国前实德集团、实德俱乐部董事长徐明在狱中“因病去世”的消息引发中国网民议论。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_iv_chinese_ypg_is" target="bbc-mirror">一中国公民加入叙民兵反抗“伊斯兰国”</a>
 </h2>
