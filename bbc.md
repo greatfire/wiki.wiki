@@ -21,7 +21,7 @@
 </h2>
 <p>中国中央气象台针对华北黄淮地区发布新一轮雾霾预警，环保部要求启动预案与严查污染排放源。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_us_shooting_obama" target="bbc-mirror">美国加州枪击案：奥巴马称恐怖袭击个体化</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中国新能源汽车今年销量将达到22万到25万辆，而美国新能源汽车全年销量约为18万辆。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_jimmy_carter_cancer" target="bbc-mirror">美国前总统卡特称脑部癌症已经消失</a>
 </h2>
