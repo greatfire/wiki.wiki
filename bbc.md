@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_beijing_smog_red_alert" target="bbc-mirror">雾霾持续 北京首次启动重污染红色预警</a>
+</h2>
+<p>北京市应急办发布空气重污染红色预警，全市于12月8日7时至12月10日12时将启动预警措施。 这是北京市首次启动空气重污染红色预警。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151207_australia_business" target="bbc-mirror">澳大利亚宣布投入巨资鼓励“创意经济”</a>
 </h2>
 <p>澳大利亚政府宣布将投入约合8亿多美元的11亿澳元，推动以创意为主的经济、取代日益式微的矿业经济。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>英国媒体报道关注精英助长中国人对足球的狂热；中新社记者错把习近平“致辞”写成“辞职”引起的震动</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151207_coc_see_world" target="bbc-mirror">大家谈中国：世界那么大，容许去看看</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151206_inner_mongolia_attack" target="bbc-mirror">中国内蒙一执法站遭百余蒙面人暴力袭击</a>
 </h2>
 <p>中国官媒报道，内蒙古一家执法检查站6日遭百余名蒙面人暴力袭击，13名工作人员受伤，其中6人受重伤接受紧急救治。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_yemen_attack_is" target="bbc-mirror">IS出面为攻击也门亚丁市长车队承担责任</a>
-</h2>
-<p>也门南部港口城市亚丁发生炸弹袭击，市长贾法尔·穆罕默德·萨德身亡，伊斯兰国（IS）武装分子已经出面为这次袭击行动负责。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
