@@ -27,7 +27,7 @@
 </h2>
 <p>中国中央气象台6日说，未来三天华北黄淮地区即将遭遇新一轮雾霾天气，为此发布霾黄色预警和大雾橙色预警。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_french_vote_fn" target="bbc-mirror">法国选举初步结果显示极右翼政党领先</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>中国官媒报道，内蒙古一家执法检查站6日遭百余名蒙面人暴力袭击，13名工作人员受伤，其中6人受重伤接受紧急救治。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_yemen_attack_is" target="bbc-mirror">IS出面为攻击也门亚丁市长车队承担责任</a>
 </h2>
 <p>也门南部港口城市亚丁发生炸弹袭击，市长贾法尔·穆罕默德·萨德身亡，伊斯兰国（IS）武装分子已经出面为这次袭击行动负责。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_venezuela" target="bbc-mirror">委内瑞拉大选开始投票 执政党面临挑战</a>
 </h2>
