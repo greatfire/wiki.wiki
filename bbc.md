@@ -21,7 +21,7 @@
 </h2>
 <p>曾参选过香港立法会及台湾立法院的柯俊雄从影时曾获金马奖及亚太影展最佳男主角奖项。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_france_election" target="bbc-mirror">法国选举：巴黎枪击案冲高极右派得票</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>奥地利首都维也纳发现多瑙河河面上出现大量500欧元和100欧元现钞，一名男童跳入河中打捞。警方就此事展开调查。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_views_climate_change" target="bbc-mirror">观点：全球气候变化与文明转型</a>
 </h2>
