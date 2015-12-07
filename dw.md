@@ -58,7 +58,7 @@ rechts
 [摘编自其它媒体的内容，不代表德国之声的立场与观点]</p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HIfo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊拉克向土耳其发出最后通牒</a>
 </h2>
