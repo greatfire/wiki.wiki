@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_france_election" target="bbc-mirror">法国选举：巴黎枪击案冲高极右派得票</a>
+</h2>
+<p>在确定已经赢得6个地区首轮投票之后，极右翼的国民阵线领导人马琳·勒庞说，法国选民唾弃了“旧式政治阶级”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_vienna_river_money" target="bbc-mirror">多瑙河惊现大量欧元 奥地利小童忙打捞</a>
 </h2>
 <p>奥地利首都维也纳发现多瑙河河面上出现大量500欧元和100欧元现钞，一名男童跳入河中打捞。警方就此事展开调查。</p>
@@ -99,7 +105,7 @@
 </h2>
 <p>刚过险峰、又遇峻岭。冒着生命危险总算闯到德国，难民的难关其实刚刚开始……看看身边家人，你会带他们走上如此不归路吗？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_inner_mongolia_checkpoint_attack" target="bbc-mirror">内蒙警方：执法站袭击与“边界纠纷”有关</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_us_shooting_obama" target="bbc-mirror">美国加州枪击案：奥巴马称恐怖袭击个体化</a>
 </h2>
 <p>美国总统奥巴马就加州枪击案罕有地发表椭圆形办公室演说，警告美国的恐怖主义活动已经转向“个体化”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_germany_saudi" target="bbc-mirror">德国副总理批评沙特资助宗教极端主义者</a>
-</h2>
-<p>德国副总理、社民党主席加布里尔说，德国很多危险的伊斯兰极端主义者都来自沙特资助的清真寺。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
