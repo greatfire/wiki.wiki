@@ -33,7 +33,7 @@
 </h2>
 <p>德国副总理、社民党主席加布里尔说，德国很多危险的伊斯兰极端主义者都来自沙特资助的清真寺。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151206_china_smog_alert" target="bbc-mirror">雾霾又来了 北京提前拉响预警</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国官媒报道，内蒙古一家执法检查站6日遭百余名蒙面人暴力袭击，13名工作人员受伤，其中6人受重伤接受紧急救治。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_yemen_attack_is" target="bbc-mirror">IS出面为攻击也门亚丁市长车队承担责任</a>
 </h2>
