@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151207_coc_see_world" target="bbc-mirror">大家谈中国：世界那么大，容许去看看</a>
+</h2>
+<p>我们应该容许我们的公务员跳出官场去看看。外边的发展机遇可能会更多，创造出的价值也会更多，为社会作出的贡献也会更大！</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_paris_climate_6_li_xin" target="bbc-mirror">巴黎气候大会：一份草案两种表述</a>
+</h2>
+<p>联合国巴黎气候大会进入第二周，各国工作组级别就可能达成的协议的具体内容的谈判结束，终于拿出了一份会议草案。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_turkey_iraq_troops" target="bbc-mirror">土耳其称在伊拉克驻军是“提供协助”</a>
 </h2>
 <p>土耳其外交部说，该国军队之所以会出现在伊拉克境内是因为他们“有责任”协助伊拉克武装力量对抗伊斯兰国。</p>
@@ -69,13 +81,13 @@
 </h2>
 <p>美国总统奥巴马就加州枪击案罕有地发表椭圆形办公室演说，警告美国的恐怖主义活动已经转向“个体化”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_germany_saudi" target="bbc-mirror">德国副总理批评沙特资助宗教极端主义者</a>
 </h2>
 <p>德国副总理、社民党主席加布里尔说，德国很多危险的伊斯兰极端主义者都来自沙特资助的清真寺。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151206_china_smog_alert" target="bbc-mirror">雾霾又来了 北京提前拉响预警</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151206_xu_ming_death" target="bbc-mirror">涉薄熙来案前实德董事长徐明在狱中病逝</a>
 </h2>
 <p>据称，徐明在1992年创建实德集团，经人介绍认识了时任大连市长的薄熙来和他的妻子谷开来，生意迅速发展，成为薄熙来的“钱袋子”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_greece_budget" target="bbc-mirror">希腊国会通过2016财政预算案</a>
-</h2>
-<p>希腊国会以非常微弱的优势通过了2016年的财政预算案。国会投票结果为153张支持，对145张反对，只有8票之差。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_frenchvoters" target="bbc-mirror">巴黎袭击后法国首轮地方选举拉开帷幕</a>
-</h2>
-<p>法国地方选举自巴黎恐怖袭击事件之后于周日（12月6日）拉开帷幕，此次选举被视为是法国公众对政府应对袭击事件的支持态度的测试。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
