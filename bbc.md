@@ -45,7 +45,7 @@
 </h2>
 <p>联合国巴黎气候大会进入第二周，各国工作组级别就可能达成的协议的具体内容的谈判结束，终于拿出了一份会议草案。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_turkey_iraq_troops" target="bbc-mirror">土耳其称在伊拉克驻军是“提供协助”</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>美国总统奥巴马就加州枪击案罕有地发表椭圆形办公室演说，警告美国的恐怖主义活动已经转向“个体化”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_germany_saudi" target="bbc-mirror">德国副总理批评沙特资助宗教极端主义者</a>
 </h2>
