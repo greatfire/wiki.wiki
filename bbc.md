@@ -21,7 +21,7 @@
 </h2>
 <p>澳大利亚政府宣布将投入约合8亿多美元的11亿澳元，推动以创意为主的经济、取代日益式微的矿业经济。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151207_coc_see_world" target="bbc-mirror">大家谈中国：世界那么大，容许去看看</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>刚过险峰、又遇峻岭。冒着生命危险总算闯到德国，难民的难关其实刚刚开始……看看身边家人，你会带他们走上如此不归路吗？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_inner_mongolia_checkpoint_attack" target="bbc-mirror">内蒙警方：执法站袭击与“边界纠纷”有关</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>中国中央气象台针对华北黄淮地区发布新一轮雾霾预警，环保部要求启动预案与严查污染排放源。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_us_shooting_obama" target="bbc-mirror">美国加州枪击案：奥巴马称恐怖袭击个体化</a>
 </h2>
