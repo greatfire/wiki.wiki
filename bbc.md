@@ -57,13 +57,13 @@
 </h2>
 <p>德国副总理、社民党主席加布里尔说，德国很多危险的伊斯兰极端主义者都来自沙特资助的清真寺。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151206_china_smog_alert" target="bbc-mirror">雾霾又来了 北京提前拉响预警</a>
 </h2>
 <p>中国中央气象台6日说，未来三天华北黄淮地区即将遭遇新一轮雾霾天气，为此发布霾黄色预警和大雾橙色预警。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_french_vote_fn" target="bbc-mirror">法国选举初步结果显示极右翼政党领先</a>
 </h2>
