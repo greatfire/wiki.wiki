@@ -81,7 +81,7 @@
 </h2>
 <p>以美国为首的多国部队否认对“伊斯兰国”盘踞地点发动的空袭造成叙利亚政府军的死伤。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_iv_taiwan_kmt_eric" target="bbc-mirror">台湾大选专访全文实录：国民党主席朱立伦</a>
 </h2>
