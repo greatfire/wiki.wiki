@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151207/c07heng/" target="nyt-mirror">气候大会上的“拦路象”（漫画）</a>
+</h2>
+<p>巴黎气候大会上，作为排放大国的印度受到关注。印度总理认为发达国家应承担主导应对气候变暖的责任，要求达成平等但有区别的协议。                Heng                                在达成协议之前，新兴经济体会对发达国家提出多项要求。相关文章:纽约时报中文网 国际纵览...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20151207/cc07well-tooth/" target="nyt-mirror">洗牙足矣，抛光无益（英文）</a>
 </h2>
 <p>当牙医在给你的牙齿抛光时，那种像砂纸在打磨的感受，让人不禁担心，抛光真的对牙齿有益吗？新的研究表示，抛光并不必要，也没有健康益处。（中文网欢迎读者试译本文。）                Getty Images                                摘要：当牙医在洗牙后给牙齿抛光时，那种像砂纸在打磨牙齿的感受，让你不禁担心，抛光是否会损坏牙齿表面？这对牙齿有益吗？新的研究结果表示同意，称抛光牙齿并不必要，也对口腔健康没有益处。Question: Is tooth polishing necessary at the end of a dental visit?Whe...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151204/c04pistorius/" target="nyt-mirror">南非“刀锋战士”杀害女友案改判谋杀罪</a>
 </h2>
 <p>南非法院裁定，被称作“刀锋战士”的奥运明星皮斯托瑞斯2013年谋杀女友罪名成立，推翻了此前下级法院过失杀人的裁定。他将至少在狱中服刑15年。                Stephane De Sakutin/Agence France-Presse — Getty Images                奥斯卡·皮斯托瑞斯在2013年的一次庭审上。周四，一家上诉法院裁定他杀害女友里瓦·斯廷坎普的罪名成立。                                    Pool photo by Johan Pretorius                    周四，里瓦的母...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151204/c04chinaletter/" target="nyt-mirror">女性艺术展沉没在中国“江湖”</a>
-</h2>
-<p>探索性别暴力与歧视的艺术展《姦：性别暴力伤害的文化符号》在争议声中被取消。展览各方相互误解相互指责，没人知道取消的决定来自政府还是画廊。                    Courtesy of Tong Yujie                    11月25日北京的一个展览被取消后，艺术家陈庆庆在附近展示其装置作品“黑夜的玫瑰”的玫瑰斗篷。                                        Courtesy of Cui Guangxia                    王笑今（音）的作品“19700502 女孩”，原定于在这个以女性遭受暴力侵害为...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
