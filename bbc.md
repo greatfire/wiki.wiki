@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_vienna_river_money" target="bbc-mirror">多瑙河惊现大量欧元 奥地利小童忙打捞</a>
+</h2>
+<p>奥地利首都维也纳发现多瑙河河面上出现大量500欧元和100欧元现钞，一名男童跳入河中打捞。警方就此事展开调查。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_views_climate_change" target="bbc-mirror">观点：全球气候变化与文明转型</a>
 </h2>
 <p>此次巴黎气候峰会能否达成一个有约束力的足以控制地球在本世纪升温不超过2摄氏度的协议，到现在仍然是一个未知数。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>北京市应急办发布空气重污染红色预警，全市于12月8日7时至12月10日12时将启动预警措施。 这是北京市首次启动空气重污染红色预警。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151207_australia_business" target="bbc-mirror">澳大利亚宣布投入巨资鼓励“创意经济”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_germany_saudi" target="bbc-mirror">德国副总理批评沙特资助宗教极端主义者</a>
 </h2>
 <p>德国副总理、社民党主席加布里尔说，德国很多危险的伊斯兰极端主义者都来自沙特资助的清真寺。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151206_china_smog_alert" target="bbc-mirror">雾霾又来了 北京提前拉响预警</a>
-</h2>
-<p>中国中央气象台6日说，未来三天华北黄淮地区即将遭遇新一轮雾霾天气，为此发布霾黄色预警和大雾橙色预警。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
