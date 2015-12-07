@@ -21,7 +21,7 @@
 </h2>
 <p>英国金融监测机构“IHS”日前发布的报告指出，“伊斯兰国”每月收入8000万美元。和基地组织不同，他们“基本不需要外国的资金援助”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_world_german_migrants" target="bbc-mirror">移民危机：今年德国难民申请人数近一百万</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>联合国巴黎气候大会进入第二周，各国工作组级别就可能达成的协议的具体内容的谈判结束，终于拿出了一份会议草案。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_turkey_iraq_troops" target="bbc-mirror">土耳其称在伊拉克驻军是“提供协助”</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>一名中国公民向BBC中文网表示，他只身前往叙利亚加入库尔德民兵组织，这是迄今为止加入这一组织反抗“伊斯兰国”的首位中国公民。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151207_fooc_berlin_winter" target="bbc-mirror">记者来鸿：柏林—冬天很冷 难民很难</a>
 </h2>
