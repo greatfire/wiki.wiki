@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_views_climate_change" target="bbc-mirror">观点：全球气候变化与文明转型</a>
+</h2>
+<p>此次巴黎气候峰会能否达成一个有约束力的足以控制地球在本世纪升温不超过2摄氏度的协议，到现在仍然是一个未知数。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_coalition_syria_attack" target="bbc-mirror">多国部队否认空袭叙利亚政府军阵地</a>
 </h2>
 <p>以美国为首的多国部队否认对“伊斯兰国”盘踞地点发动的空袭造成叙利亚政府军的死伤。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>刚过险峰、又遇峻岭。冒着生命危险总算闯到德国，难民的难关其实刚刚开始……看看身边家人，你会带他们走上如此不归路吗？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_inner_mongolia_checkpoint_attack" target="bbc-mirror">内蒙警方：执法站袭击与“边界纠纷”有关</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>中国中央气象台针对华北黄淮地区发布新一轮雾霾预警，环保部要求启动预案与严查污染排放源。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_us_shooting_obama" target="bbc-mirror">美国加州枪击案：奥巴马称恐怖袭击个体化</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151206_china_smog_alert" target="bbc-mirror">雾霾又来了 北京提前拉响预警</a>
 </h2>
 <p>中国中央气象台6日说，未来三天华北黄淮地区即将遭遇新一轮雾霾天气，为此发布霾黄色预警和大雾橙色预警。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_french_vote_fn" target="bbc-mirror">法国选举初步结果显示极右翼政党领先</a>
-</h2>
-<p>法国袭击事件后首次地方选举首轮投票结束。票站出口民调显示，极右翼政党“民族阵线”占据领先地位。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
