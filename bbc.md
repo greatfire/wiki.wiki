@@ -123,7 +123,7 @@
 </h2>
 <p>中国中央气象台针对华北黄淮地区发布新一轮雾霾预警，环保部要求启动预案与严查污染排放源。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_us_shooting_obama" target="bbc-mirror">美国加州枪击案：奥巴马称恐怖袭击个体化</a>
 </h2>
