@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151207_press_review" target="bbc-mirror">英媒：中国足球“淘金热”·习近平“被辞职”</a>
+</h2>
+<p>英国媒体报道关注精英助长中国人对足球的狂热；中新社记者错把习近平“致辞”写成“辞职”引起的震动</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151207_coc_see_world" target="bbc-mirror">大家谈中国：世界那么大，容许去看看</a>
 </h2>
 <p>我们应该容许我们的公务员跳出官场去看看。外边的发展机遇可能会更多，创造出的价值也会更多，为社会作出的贡献也会更大！</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>联合国巴黎气候大会进入第二周，各国工作组级别就可能达成的协议的具体内容的谈判结束，终于拿出了一份会议草案。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_turkey_iraq_troops" target="bbc-mirror">土耳其称在伊拉克驻军是“提供协助”</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>美国总统奥巴马就加州枪击案罕有地发表椭圆形办公室演说，警告美国的恐怖主义活动已经转向“个体化”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_germany_saudi" target="bbc-mirror">德国副总理批评沙特资助宗教极端主义者</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_yemen_attack_is" target="bbc-mirror">IS出面为攻击也门亚丁市长车队承担责任</a>
 </h2>
 <p>也门南部港口城市亚丁发生炸弹袭击，市长贾法尔·穆罕默德·萨德身亡，伊斯兰国（IS）武装分子已经出面为这次袭击行动负责。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_venezuela" target="bbc-mirror">委内瑞拉大选开始投票 执政党面临挑战</a>
-</h2>
-<p>委内瑞拉民众正在为该国的议会选举进行投票。这被视为是17年来该国的社会党面临真正的挑战。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
