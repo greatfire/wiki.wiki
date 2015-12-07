@@ -87,7 +87,7 @@
 </h2>
 <p>澳大利亚政府宣布将投入约合8亿多美元的11亿澳元，推动以创意为主的经济、取代日益式微的矿业经济。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151207_press_review" target="bbc-mirror">英媒：中国足球“淘金热”·习近平“被辞职”</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>一名中国公民向BBC中文网表示，他只身前往叙利亚加入库尔德民兵组织，这是迄今为止加入这一组织反抗“伊斯兰国”的首位中国公民。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151207_fooc_berlin_winter" target="bbc-mirror">记者来鸿：柏林—冬天很冷 难民很难</a>
 </h2>
