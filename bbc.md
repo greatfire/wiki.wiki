@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151207_citic_securities_probe" target="bbc-mirror">中国中信证券证实两名高层失联</a>
+</h2>
+<p>此前被中国证监会立案调查的中信证券向香港与上海交易所发公告，证实与其高层陈军与闫建霖失去联系。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_fifa_blatter_us_probe" target="bbc-mirror">FIFA丑闻：FBI调查布拉特一亿美元收贿案</a>
 </h2>
 <p>BBC调查发现，美国联邦调查局正在调查国际足联主席布拉特在一起1亿美元贿赂丑闻中扮演的角色。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151206_uk_london_tube_station_stabbing" target="bbc-mirror">英国伦敦地铁站发生持刀伤人事件</a>
 </h2>
 <p>一名男子在英国伦敦雷顿斯通（Leytonstone）地铁站持刀伤人后被捕，警方已将案件列为“恐怖主义事件”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_climate_hollande" target="bbc-mirror">奥朗德对气候大会协议草案表示欢迎</a>
-</h2>
-<p>法国总统奥朗德对巴黎联合国气候大会的各国代表达成一份协议草案表示欢迎。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
