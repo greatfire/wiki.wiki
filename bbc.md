@@ -33,7 +33,7 @@
 </h2>
 <p>中国新能源汽车今年销量将达到22万到25万辆，而美国新能源汽车全年销量约为18万辆。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_jimmy_carter_cancer" target="bbc-mirror">美国前总统卡特称脑部癌症已经消失</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>委内瑞拉民众正在为该国的议会选举进行投票。这被视为是17年来该国的社会党面临真正的挑战。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151206_xu_ming_death" target="bbc-mirror">涉薄熙来案前实德董事长徐明在狱中病逝</a>
 </h2>
