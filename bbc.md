@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151207_australia_business" target="bbc-mirror">澳大利亚宣布投入巨资鼓励“创意经济”</a>
+</h2>
+<p>澳大利亚政府宣布将投入约合8亿多美元的11亿澳元，推动以创意为主的经济、取代日益式微的矿业经济。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151207_coc_see_world" target="bbc-mirror">大家谈中国：世界那么大，容许去看看</a>
 </h2>
 <p>我们应该容许我们的公务员跳出官场去看看。外边的发展机遇可能会更多，创造出的价值也会更多，为社会作出的贡献也会更大！</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_venezuela" target="bbc-mirror">委内瑞拉大选开始投票 执政党面临挑战</a>
 </h2>
 <p>委内瑞拉民众正在为该国的议会选举进行投票。这被视为是17年来该国的社会党面临真正的挑战。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151206_xu_ming_death" target="bbc-mirror">涉薄熙来案前实德董事长徐明在狱中病逝</a>
-</h2>
-<p>据称，徐明在1992年创建实德集团，经人介绍认识了时任大连市长的薄熙来和他的妻子谷开来，生意迅速发展，成为薄熙来的“钱袋子”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
