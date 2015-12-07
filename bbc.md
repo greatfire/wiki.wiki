@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_xu_ming_death_reaction" target="bbc-mirror">薄熙来金主徐明“狱中病逝”引各方揣测</a>
+</h2>
+<p>与中共前重庆市委书记薄熙来往来密切的中国前实德集团、实德俱乐部董事长徐明在狱中“因病去世”的消息引发中国网民议论。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_inner_mongolia_checkpoint_attack" target="bbc-mirror">内蒙警方：执法站袭击与“边界纠纷”有关</a>
+</h2>
+<p>中国内蒙古警方定性当地一家执法检查站遭袭击事件为“严重治安事件”，并称事件因内蒙与甘肃的“边界纠纷”而起。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151207_citic_securities_probe" target="bbc-mirror">中国中信证券证实两名高层失联</a>
 </h2>
 <p>此前被中国证监会立案调查的中信证券向香港与上海交易所发公告，证实与其高层陈军与闫建霖失去联系。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>中国中央气象台针对华北黄淮地区发布新一轮雾霾预警，环保部要求启动预案与严查污染排放源。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_us_shooting_obama" target="bbc-mirror">美国加州枪击案：奥巴马称恐怖袭击个体化</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151206_uk_storm_flooding" target="bbc-mirror">英国多地受风暴“德斯蒙德”侵袭</a>
 </h2>
 <p>风暴“德斯蒙德”（Desmond）侵袭英国多处形成强风暴雨，英格兰及苏格兰多地发布高级别灾害预警。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151206_uk_london_tube_station_stabbing" target="bbc-mirror">伦敦地铁站发生持刀伤人事件</a>
-</h2>
-<p>一名男子在英国伦敦雷顿斯通（Leytonstone）地铁站持刀伤人后被捕，警方已将案件列为“恐怖主义事件”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151206_uk_london_tube_station_stabbing" target="bbc-mirror">英国伦敦地铁站发生持刀伤人事件</a>
-</h2>
-<p>一名男子在英国伦敦雷顿斯通（Leytonstone）地铁站持刀伤人后被捕，警方已将案件列为“恐怖主义事件”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
