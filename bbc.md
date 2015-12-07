@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_fifa_blatter_us_probe" target="bbc-mirror">FIFA丑闻：FBI调查布拉特一亿美元收贿案</a>
+</h2>
+<p>BBC调查发现，美国联邦调查局正在调查国际足联主席布拉特在一起1亿美元贿赂丑闻中扮演的角色。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_china_smog" target="bbc-mirror">雾霾再袭　中国环保部称应对不力将问责</a>
 </h2>
 <p>中国中央气象台针对华北黄淮地区发布新一轮雾霾预警，环保部要求启动预案与严查污染排放源。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_climate_hollande" target="bbc-mirror">奥朗德对气候大会协议草案表示欢迎</a>
 </h2>
 <p>法国总统奥朗德对巴黎联合国气候大会的各国代表达成一份协议草案表示欢迎。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_san_jose_galleon" target="bbc-mirror">哥伦比亚找到满载财宝的西班牙沉船</a>
-</h2>
-<p>哥伦比亚总统胡安·曼努埃尔·桑托斯说，在哥伦比亚沿海发现了300多年前被英国击沉的满载宝藏的西班牙沉船。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
