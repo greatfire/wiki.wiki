@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_china_smog" target="bbc-mirror">雾霾再袭　中国环保部称应对不力将问责</a>
+</h2>
+<p>中国中央气象台针对华北黄淮地区发布新一轮雾霾预警，环保部要求启动预案与严查污染排放源。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_us_shooting_obama" target="bbc-mirror">美国加州枪击案：奥巴马称恐怖袭击个体化</a>
+</h2>
+<p>美国总统奥巴马就加州枪击案罕有地发表椭圆形办公室演说，警告美国的恐怖主义活动已经转向“个体化”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_germany_saudi" target="bbc-mirror">德国副总理批评沙特资助宗教极端主义者</a>
 </h2>
 <p>德国副总理、社民党主席加布里尔说，德国很多危险的伊斯兰极端主义者都来自沙特资助的清真寺。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_san_jose_galleon" target="bbc-mirror">哥伦比亚找到满载财宝的西班牙沉船</a>
 </h2>
 <p>哥伦比亚总统胡安·曼努埃尔·桑托斯说，在哥伦比亚沿海发现了300多年前被英国击沉的满载宝藏的西班牙沉船。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_chad_attacks" target="bbc-mirror">乍得湖上发生3次自杀攻击27人死亡</a>
-</h2>
-<p>保安部门的消息人士说，在乍得湖的岛屿上发生了3次自杀攻击，至少27人死亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151205_iraq_turkey_troops" target="bbc-mirror">伊拉克要求土耳其从摩苏尔附近撤军</a>
-</h2>
-<p>伊拉克政府召唤土耳其大使，要求土耳其立即撤回过去几天里派往伊拉克北部的部队。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
