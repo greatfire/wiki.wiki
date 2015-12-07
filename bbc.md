@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151207_google_hangout_2015_review" target="bbc-mirror">直播讨论：2015年中国政经外交大盘点</a>
+</h2>
+<p>世界各地的中国专家学者，对2015年中国政治社会、经济金融、军事外交等领域发生的重大事件及其意义、影响进行盘点分析。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_coalition_syria_attack" target="bbc-mirror">多国部队否认空袭叙利亚政府军阵地</a>
 </h2>
 <p>以美国为首的多国部队否认对“伊斯兰国”盘踞地点发动的空袭造成叙利亚政府军的死伤。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_china_smog" target="bbc-mirror">雾霾再袭　中国环保部称应对不力将问责</a>
 </h2>
 <p>中国中央气象台针对华北黄淮地区发布新一轮雾霾预警，环保部要求启动预案与严查污染排放源。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_us_shooting_obama" target="bbc-mirror">美国加州枪击案：奥巴马称恐怖袭击个体化</a>
-</h2>
-<p>美国总统奥巴马就加州枪击案罕有地发表椭圆形办公室演说，警告美国的恐怖主义活动已经转向“个体化”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
