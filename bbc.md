@@ -39,7 +39,7 @@
 </h2>
 <p>英国金融监测机构“IHS”日前发布的报告指出，“伊斯兰国”每月收入8000万美元。和基地组织不同，他们“基本不需要外国的资金援助”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_world_german_migrants" target="bbc-mirror">移民危机：今年德国难民申请人数近一百万</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>澳大利亚政府宣布将投入约合8亿多美元的11亿澳元，推动以创意为主的经济、取代日益式微的矿业经济。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151207_press_review" target="bbc-mirror">英媒：中国足球“淘金热”·习近平“被辞职”</a>
 </h2>
