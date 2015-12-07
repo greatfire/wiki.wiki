@@ -51,7 +51,7 @@
 </h2>
 <p>也门南部港口城市亚丁发生炸弹袭击，市长贾法尔·穆罕默德·萨德身亡，伊斯兰国（IS）武装分子已经出面为这次袭击行动负责。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151206_venezuela" target="bbc-mirror">委内瑞拉大选开始投票 执政党面临挑战</a>
 </h2>
