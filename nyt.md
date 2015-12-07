@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151205/c05chinabank/" target="nyt-mirror">亚投行（一）：中国重建世界经济秩序的权杖</a>
+</h2>
+<p>英德等美国盟友不顾华盛顿顾虑向中国靠拢。作为输出经济实力的工具，亚投行把矛头指向布雷顿森林体系，试图改变由来已久的规则。奥巴马政府展开防卫战。                Pool photo by Kim Kyung-Hoon                美国国务卿约翰·克里起初对习近平有关银行的提议表现出了兴趣。奥巴马政府则不然。                                    Stephane De Sakutin/Agence France-Presse — Getty Images                    中国国家主席习近平希望扩展北京在全球的...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151207/c07chinalabor/" target="nyt-mirror">中国警方逮捕广东工人维权运动领袖</a>
 </h2>
 <p>广东警方近日逮捕了至少三名工人运动领袖。观察人士认为工人维权运动引发了当局担心，借此以示警告。因劳资纠纷增多，广东劳工抗议活动时有发生。香港——劳工团体和活动人士周六表示，中国南方的警方近日逮捕了至少三名工人维权领导者。中国南部是世界上最重要的制造业中心之一，那里的劳工抗议正在日益增加，此时发生这样的事情，也令人担心中共对民间团体的最新一波打压活动扩展到了一个新的领域。位于香港的非营利性组织中国劳工通讯(China Labor Bulletin)和几名劳工活动人士透露，广东番禺打工族服务部负责人曾飞洋上周五遭到刑事拘留，罪名是“聚众扰乱社会秩序”。同样遭到拘留的还有劳工组织者朱小梅，以及佛山一...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151204/c04lyft/" target="nyt-mirror">滴滴快的与国际同业合作挑战优步</a>
 </h2>
 <p>美国的Lyft与亚洲的GrabTaxi、Ola和滴滴快的宣布结成联盟，联手扩展国际市场，剑指世界最大的叫车公司优步。滴滴快的借此进入合作伙伴的市场。                Stephen Yang for The New York Times                早前的9月，Lyft联合创始人、总裁约翰·齐默尔和滴滴快的总裁柳青宣布合作。                由叫车公司组成的全球反优步联盟正式成立。周二，总部在美国的叫车初创公司Lyft宣布，与亚洲最大的三家叫车公司GrabTaxi、Ola和滴滴快的结成联盟。通过合作，这几家公司能够在彼此所在的国家开展业务，以新的途...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151204/c04chinajian/" target="nyt-mirror">汉字里的性别暴力与文化偏见</a>
-</h2>
-<p>艺术展《姦：性别暴力伤害的文化符号》原定于11月25日在北京开幕，却被取消。策展人认为应该让更多中国人认识到汉字和汉语言中的性别歧视。                Courtesy of Cui Guangxia                向承美系列作品“女娲复苏”中的一张照片，它描绘了中国女性的从属地位，尽管中国神话中创造人类的女神女娲曾经备受尊敬。该照片原定在艺术展《姦：性别暴力伤害的文化符号》中展出，但该艺术展已被取消。                北京——如果英文中表示“强奸”(rape)、“亵渎”(defilement)、“通奸”(adultery)等意思的词是三个“女”字(...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>

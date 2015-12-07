@@ -45,7 +45,7 @@
 </h2>
 <p>英国媒体报道关注精英助长中国人对足球的狂热；中新社记者错把习近平“致辞”写成“辞职”引起的震动</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151207_coc_see_world" target="bbc-mirror">大家谈中国：世界那么大，容许去看看</a>
 </h2>
