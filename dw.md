@@ -34,7 +34,7 @@
 奥斯本还透露，有关欧盟政治改革的协商已经取得进展。</p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HIqU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：服务于和平的军港</a>
 </h2>
@@ -146,7 +146,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HId4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚士兵可能在美国主导的空袭中丧生</a>
 </h2>
@@ -446,7 +446,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HIHd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德执政党将对默克尔的难民政策表决</a>
 </h2>
