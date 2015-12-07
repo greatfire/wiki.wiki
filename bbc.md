@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_taiwan_ke_junxiong" target="bbc-mirror">台湾影星柯俊雄因肺癌去世</a>
+</h2>
+<p>曾参选过香港立法会及台湾立法院的柯俊雄从影时曾获金马奖及亚太影展最佳男主角奖项。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_france_election" target="bbc-mirror">法国选举：巴黎枪击案冲高极右派得票</a>
 </h2>
 <p>在确定已经赢得6个地区首轮投票之后，极右翼的国民阵线领导人马琳·勒庞说，法国选民唾弃了“旧式政治阶级”。</p>
@@ -111,7 +117,7 @@
 </h2>
 <p>刚过险峰、又遇峻岭。冒着生命危险总算闯到德国，难民的难关其实刚刚开始……看看身边家人，你会带他们走上如此不归路吗？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_inner_mongolia_checkpoint_attack" target="bbc-mirror">内蒙警方：执法站袭击与“边界纠纷”有关</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_fifa_blatter_us_probe" target="bbc-mirror">FIFA丑闻：FBI调查布拉特一亿美元收贿案</a>
 </h2>
 <p>BBC调查发现，美国联邦调查局正在调查国际足联主席布拉特在一起1亿美元贿赂丑闻中扮演的角色。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_china_smog" target="bbc-mirror">雾霾再袭　中国环保部称应对不力将问责</a>
-</h2>
-<p>中国中央气象台针对华北黄淮地区发布新一轮雾霾预警，环保部要求启动预案与严查污染排放源。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
