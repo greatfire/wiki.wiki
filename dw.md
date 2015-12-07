@@ -17,6 +17,103 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HIUQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐袭阴影下 法国极右政党地方选举得胜</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据路透社报道，在法国地方选举中，极右翼的"民族阵线"（Front National）成为明显的赢家。从周日夜晚的预测数据来看，这一具有排外立场并且对欧洲一体化持批评态度的政党应该拿下了大约30%的得票率，从而一跃成为力量最强大的政治力量。在法国的13个行政大区当中有6个大区都是民族阵线领先，而且其中有2个大区该党基本上已经是志在必得。只要在本周日即将举行的第二轮选举中能够拿下一个大区，对于马琳·勒庞（Marine Le Pen）领导的政党来说，这都将是一大突破，因为该党到目前为止仅仅在个别城市执政。如果继续这样的胜势，对于即将于2017年举行的法国总统和议会大选来说，民族阵线也会处于比较有利的地位。</p>
+<p>
+<b>恐袭、难民、失业：极右力量借机壮大</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18898990/18426759" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18426759_404,00.jpg" alt="Frankreich Marion Marechal-Le Pen" title="法国最年轻的议员马雷夏尔-勒庞"></a>
+<p>法国最年轻的议员马雷夏尔-勒庞</p>
+</div>
+<p>"这是一个历史性的、非同寻常的事件"，党魁勒庞的25岁外甥女、民族阵线议员马雷夏尔-勒庞（Marion Marechal-Le Pen）在投票结束之后的首次表态中指出，"旧的体制已经寿终正寝。"法国内政部在计票工作完成三分之二之后宣布，前总统萨科齐领导的共和党在全国的得票率仅次于民族阵线，为27.4%。而现任总统奥朗德领导的社会党则仅仅获得22.7%的选票，名列第三。本次地方选举是民族阵线胜利之势的继续，因为在2014年的欧盟议会选举时，该党就一跃成为法国最受欢迎的政党。</p>
+<p>
+根据选举规则，在第一轮投票中得票率超过10%的所有党派都能够参与第二轮的角逐。投票将12月13日进行，也就是巴黎恐怖袭击事件整整一个月之后。"伊斯兰国"的追随者在那场连环恐怖袭击中杀害了130名无辜民众，而民族阵线也正是从袭击之后的恐惧气氛中获益，与此同时法国人对于难民大批涌入欧洲的担忧，以及对于本国失业率创历史最高纪录的愤怒，也都成为该极右政党赢得选民的有利因素。</p>
+<p>
+<b>共和、社会两党联手？</b></p>
+<p>
+据路透社分析，决定第二轮选举结果的关键点在于，共和党和社会党能否在一些地区联手对抗民族阵线。比如说，这两个传统大党中的一个可以在某个地区放弃提名自己的候选人，这样就可以整合那些反对民族阵线的民众的选票。不过，萨科齐周日晚间就已经宣布，不会和社会党结成"战术联盟"。该党高层在周日到周一深夜就接下来的行动进行了磋商。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18898990/18898010" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18898010_404,00.jpg" alt="Frankreich Wahlen Francois Hollande " title="奥朗德的社会党遭受惨败"></a>
+<p>奥朗德的社会党遭受惨败</p>
+</div>
+<p>另据德新社报道，目前执政的社会党决定在与极右翼政党民族阵线的政治斗争中放弃提名自己的候选人。社会党第一书记冈巴德利斯（Jean-Christophe Cambadélis）周一宣布，在法国东北部的阿尔萨斯-香槟-阿登-洛林（Alsace-Champagne-Ardenne-Lorraine）大区，该党将不会参加第二轮选举的角逐。</p>
+<p>
+在周日晚选举初步结果显示该党遭遇失败之后，冈巴德利斯就已经宣布，在法国最北端的北方加莱海峡-皮卡迪大区（Nord-Pas-de-Calais-Picardie），以及东南部的普罗旺斯-阿尔卑斯-蔚蓝海岸大区（Provence-Alpes-Côte d'Azur），社会党将选择撤退。在这两个大区，民族阵线党主席马琳·勒庞和她的外甥女马雷夏尔-勒庞在第一轮投票中都各自得到了将近41%的高得票率。而在上面提到的阿尔萨斯-香槟-阿登-洛林大区，则是马琳·勒庞的亲信菲利波（Florian Philippot）以36%的得票率明显领先。</p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HIRQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“浦志强案”周二庭前会议　正式开庭日期未知</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）尚宝军表示，周一（12月7日）早上会见过浦志强。浦志强身体还好，但血糖稍高，双方主要是讨论计划于周二（12月8日）9点召开的庭前会议的准备工作，而浦志强对案件的立场，跟此前没有太大的变化。</p>
+<p>
+尚宝军又指，参与周二庭前会议包括控、辩、审三方，预计历时2小时，主要是讨论法律程序。至于会否定出正式开审的日期，他说到目前为止，从来都没有正式开庭或是判刑日期的消息。而过去其他案件都是在庭前会议之后的另外一个日子，才公布正式开庭日期。尚宝军表示，作为辩方律师处于被动地位，因此无法确定正式开庭会否再有拖延。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18898804/17614417" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17614417_404,00.jpg" alt="China Anwalt Pu Zhiqiang mit Ai Weiwei Archivbild 2012" title="浦志强曾参与艾未未税务案辩护工作"></a>
+<p>浦志强曾参与"艾未未税务案"辩护工作</p>
+</div> 
+<p>
+浦志强是中国知名维权律师，曾参与"艾未未税务案"、"谭作人案"等多起重大案件的辩护工作。他也是呼吁中国实行宪政的《零八宪章》签署者。</p>
+<p>
+2014年5月，浦志强参加"六四"25周年纪念活动后被当局以涉嫌"寻衅滋事"刑拘。一个月后，北京公安局以"寻衅滋事罪"和"非法获取公民个人信息罪"将浦志强正式逮捕。此后，
+<a href="http://dw.com/zh/%E5%BE%8B%E5%B8%88%E6%B5%A6%E5%BF%97%E5%BC%BA%E9%9D%A2%E4%B8%B4%E4%B8%A5%E9%87%8D%E6%8C%87%E6%8E%A7-%E6%9C%80%E9%AB%98%E5%8F%AF%E5%88%A4%E6%97%A0%E6%9C%9F/a-18121307">当局加重对其指控</a>
+，其中包括"煽动民族仇恨"和"分裂国家"。按照中国法律规定，如果罪名成立，最高可判其无期徒刑。今年5月，北京人民检察院第二分院宣布，以涉嫌煽动民族仇恨罪丶寻衅滋事罪对浦志强向北京市第二中级人民法院
+<a href="http://dw.com/zh/%E6%B5%A6%E5%BF%97%E5%BC%BA%E8%A2%AB%E6%8F%90%E8%B5%B7%E5%85%AC%E8%AF%89/a-18452038">提起公诉</a>
+。</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HISk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中信证券再掀波澜   两名高层不见了</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美联社报道，中信证券周日证实已与两名高层失联。中信证券昨日（12月6日）晚间发表一份公告称，暂时无法与两名高层官员陈军和闫建霖取得联系。</p>
+<p>
+《财新》上周五（12月4日）报道，陈军是中信证券投行业务负责人，闫建霖是中信证券国际投行业务负责人。两人都是中信执委会成员。尚不清楚他们被带走是接受调查还是协助调查。文章还指出，中信执委会是中信证券内部最高经营管理机构。截至目前，八名执委会成员中共有六人涉案。</p>
+<p>
+中信证券向香港与上海交易所发布的这份公告还表示"公司前期配合调查的员工中，已有一部分员工先后返回工作岗位。"但是并没有具体说明员工的身份。</p>
+<p>
+在经历了股市泡沫破裂之后，当局开始加强对金融机构的反腐和监管。中纪委对包括中国人民银行和中国证监会在内的一些主要金融机构加强巡视监督。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18898886/18670121" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18670121_404,00.jpg" alt="China Börsen rutschen weiter ab" title="在一年之内暴涨150%之后，中国沪深两市从今年6月进入泡沫破裂，暴跌趋势一直持续到8月。"></a>
+<p>在一年之内暴涨150%之后，中国沪深两市从今年6月进入泡沫破裂，暴跌趋势一直持续到8月。</p>
+</div>
+<p>新华社今年8月报道，中信证券的8名工作人员因涉嫌违法交易被调查。一个月后，中国公安部发布消息称，中信高管，其中包括
+<a href="http://dw.com/zh/%E4%B8%AD%E7%BA%AA%E5%A7%94%E5%8F%8D%E8%85%90%E5%88%A9%E5%89%91%E6%8C%87%E5%90%91%E9%87%91%E8%9E%8D%E9%A2%86%E5%9F%9F/a-18803215">中信总经理程博明</a>
+因涉嫌内幕交易、泄露内幕信息被公安机关要求接受调查。</p>
+<p>
+法新社报道，农业银行行长张云因个人原因辞去副董事长、行长等职务。上周五，农行发布公告称，张云的辞职信于当日送达董事会并生效。在新浪财经发表了张云被带走协助调查的文章之后，农行发布了这个消息。</p>
+<p>
+今年10月，中国多家媒体报道，国信证券总裁陈鸿桥在深圳家中自缢身亡，有消息称陈在死前留下五字遗书"请勿扰妻儿"。国信证券证实了其总裁的身亡，但没有说明死因。此前曾有媒体报道称，国信证券可能因涉嫌做空交易而被通报，管理层也被约谈。</p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HIRD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉莎一乘客试图开舱门 被集体"制服"</a>
 </h2>
 <p>
@@ -596,184 +693,6 @@ I</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HHlV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：中国与非洲的一拍即合</a>
-</h2>
-<p>
-<div>
-（德国之声中文网）中国国家主席、中共总书记习近平这次令人吃惊地花了很多时间，用于走访非洲多个国家。周二，习近平对津巴布韦进行了上任以来的首次访问。他和津巴布韦总统穆加贝一道签署了有关新的基础设施建设项目的合作协议。91岁的穆加贝因为在人权领域的劣迹而在西方备受唾弃。</div>
-<div>
-其实目前中国就已经是津巴布韦最主要的投资国。去年双边贸易总额达到12.4亿美元，比前一年增长了13%。</div>
-<div>
-周三，习近平继续启程前往比勒陀利亚。中国与南非之间的经济合作未来也将得到扩展。两国计划的新合作项目总规模达到61亿欧元。其中，中国国家开发银行许诺向南非国家电力公司（Eskom）提供5亿美元的贷款。从国内生产总值来看，南非是非洲大陆第二大国民经济体，仅次于尼日利亚。然而该国的经济目前疲弱不堪，导致中国与南非之间的年贸易总额也不过在190亿美元左右而已。</div>
-<div>
-<strong>经济萧条也要投资</strong>
-</div>
-<div>
-中国经济目前也面临增长乏力的问题。不过，在中非峰会在约翰内斯堡举行之前，习近平已经明确发出信号，作为中国的盟友，非洲无需对此担忧。在今年上半年，由于中国经济动力不足，中国对非洲的直接投资比去年同期锐减了40%。</div>
-<div>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101356/c-18896205/18561289" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18561289_404,00.jpg" alt="Frank Sieren *PROVISORISCH*" title="德国之声专栏作者泽林"></a>
-<p>德国之声专栏作者泽林</p>
-</div>然而，中国人深知，非洲是一个增长速度远超西方世界的大陆。到2025年，非洲人口就将占到全球总人口的五分之一。这不仅仅意味着越来越多的人将会摆脱贫穷，而且更重要的是，非洲目前据估测总共3亿户家庭中，有三分之二届时将具备一定的购买力。对于一直将非洲视为机遇的中国人来说，上述预测数据简直就是天作之合。</div>
-<div>
-现在中国产品在非洲就已经很受欢迎。在过去几年中，中国还额外加大了对基础设施建设领域的投资。效仿自己国内的交通模式，中国希望通过铁路、公路和桥梁将非洲沿海地区和内陆地区联系贯通起来，这样中国建筑业和制造业的过剩产能就可以得到输出。包括从中国东南沿海穿过南中国海和印度洋直到非洲的所谓“海上丝绸之路”，也是遵循这一目标。</div>
-<div>
-对于那些之前希冀能够借中国经济疲软之机到非洲填补空缺、占据市场一席之地的德国乃至欧洲企业来说，这可是个坏消息。</div>
-<div>
-<strong>非洲人自有选择</strong>
-</div>
-<div>
-非洲各国政府可以自己选择合作的对象。他们可以和西方合作，但是西方政府常常会把改善人权和民主作为提供资金和技术的前提条件。他们也可以选择和北京合作，中国不但不会提这些条件，而且还会以更大的规模在非洲进行投资。在两者之间选择的结果，是不难猜测的。至于我们西方人如何看待这样的选择，是否认为它具有合理性和可持续性，如今对于非洲来说已经不像过去那么重要了。中国和非洲国家作为各自具有独立主权的主体，有权作出决定，无需询问西方国家的意见。</div>
-<div>
-北京在非洲的利益自然不仅仅具有经济属性。习近平许诺非盟，将为其提供1亿美元，帮助其组建一支新的危机反应部队。在东非国家吉布提，中国也有意设立其第一个海外军事基地。法国、日本和美国都已经在那里拥有军事基地。而随着上述安全合作承诺的作出，中国和非洲在军事领域又走得更近了一步。</div>
-<div>
-<strong>德国之声专栏作者泽林在北京生活了20多年。</strong>
-</div>
-<div>
-<strong>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong>
-</div>
-
-</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HHhc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：北京如何刁难一名法国女记者</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）新闻自由一直是中国在人权领域的一个硬伤。在巴黎恐怖袭击事件发生之后，又一名外国驻华记者因为撰写批评性文章而遭到了北京的刁难。《世界报》驻京记者Johnny Erling周五发表文章评述了来自法国的一位同行近日来的遭遇："11月27日，这位法国女性（在外交部申请换发新的记者证时）碰了钉子。在办理窗口，她询问为什么不能发给她新的证件，对方只是耸耸肩，说她的证件还没有办好。而在她拨打咨询电话的时候，总是没有人接。……其实她自己也知道，问题究竟出在哪里。"</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E6%81%90%E6%80%96%E4%B8%BB%E4%B9%89%E4%BA%BA%E7%B1%BB%E5%85%AC%E6%95%8C/a-18864885" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泽林视点：恐怖主义——“人类公敌”</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E5%8F%8C%E9%87%8D%E6%A0%87%E5%87%86%E5%8F%AF%E4%BB%A5%E4%BC%91%E7%9F%A3/a-18855882" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：双重标准可以休矣</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>巴黎袭击事件后，中国批评西方媒体搞双重标准。时评人长平认为，西方媒体批评中国政府，正是基于同一准则。 (17.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%96%B0%E7%96%86%E5%9C%B0%E5%8C%BA%E4%B9%9F%E5%BA%94%E6%98%AF%E5%8F%8D%E6%81%90%E9%87%8D%E7%82%B9/a-18852974" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国：新疆地区也应是反恐重点</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在土耳其参加G20峰会的中国外长王毅表示，在频发暴力的新疆地区打击伊斯兰极端势力应成为国际反恐的"重要组成部分"。 (16.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E6%89%93%E5%87%BB%E7%BB%B4%E6%97%8F%E4%BC%8A%E6%96%AF%E5%85%B0%E9%A3%8E%E4%BF%97%E6%98%AF%E8%AF%AF%E5%88%A4%E5%BD%A2%E5%8A%BF/a-18444653" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：打击维族伊斯兰风俗是“误判形势”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据媒体报道，中国政府下令要求新疆和田地区维族人经营的商铺和餐厅贩卖穆斯林不得触碰的烟酒。中国问题专家米尔沃德认为，中国政府此举将带来反效果，甚至无益于“一带一路”规划。 (11.05.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AA%92%E4%BD%93%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90%E7%A6%81%E6%AD%A2%E5%85%AC%E5%85%B1%E5%9C%BA%E6%89%80%E7%A9%BF%E6%88%B4%E7%BD%A9%E8%A2%8D/a-18123390" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">媒体：乌鲁木齐禁止公共场所穿戴罩袍</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据中国媒体报道，乌鲁木齐人大通过公共场所禁止穿戴罩袍的规定。 (11.12.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%B0%86%E5%BB%BA%E7%AB%8B%E5%8F%8D%E6%81%90%E5%9B%BD%E5%AE%B6%E6%83%85%E6%8A%A5%E4%B8%AD%E5%BF%83/a-18023102" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国将建立反恐国家情报中心</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国拟定推出反恐法并修改国家安全法。反恐法草案中规定将建立国家反恐怖主义情报中心以及跨部门情报信息运行机制。 (27.10.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>法国人高洁（Ursula Gauthier）曾在北京大学就读中文专业，从2009年底以来担任法国周刊《新观察家》驻华记者。上个月的巴黎恐怖袭击之后，她曾经撰写了一篇新闻分析文章，认为中国对法国表示的团结背后，更多的是算计而不是真正的同情。因为北京希望借机在国际上为其所谓的反恐斗争寻求支持，尽管维吾尔族恐怖分子事实上更多是出于"内政问题动机"，而非受到国际极端伊斯兰网络的鼓动。</p>
-<p>
-在叙述了这一背景之后，德国《世界报》记者评论道："其实很多外国记者都对北京的立场进行了和高洁相类似的批评性评论。但是这位法国女记者不仅言辞更为激进，而且还把批评也指向了国家主席习近平。她写道：习向奥朗德许诺，在反恐斗争中占到法国人民的一边。接下来她又补充了一句评论：'听起来很团结，但也不是没有私心'。"</p>
-<p>
-这篇文章在发表两天之后，就引起了《环球时报》的回击。该报的一篇题为"法国《新观察家》，请你有点底线"的社评对高洁进行了严厉的抨击，指责她在反恐问题上"搞双重标准"，在有关中国的报道中扭曲事实，为维吾尔恐怖主义博取同情。紧随而来的，是一场针对这位女记者的网络攻击风暴。《世界报》记者接着写道："高洁的姓名、照片和住址都被曝光，威胁恐吓和报复言论接踵而至，荒诞可笑的阴谋论也得到广泛传播。中国外交部新闻司约谈了高洁，多次尝试劝说她承认自己散播虚假信息和谣言，但是她不为所动。外国驻华记者协会（FCCC）警告道：'受到批评是正常的'。但是这种形式的攻击'既不合适也不理性'。"</p>
-<p>
-<b>"事实上的驱逐"</b></p>
-<p>
-《世界报》这篇文章的作者总结认为，外国驻华记者因为在法国发表的一篇关于新疆的文章而遭到如此刁难，标志着"中国媒体行业所受到各种审查和控制程度达到又一个新高峰"。"它为关于争议和敏感话题的新闻报道树立了一个先例，当局将借此在这些领域对外国记者施加压力，其中包括从西藏、达赖喇嘛到南中国主权争议的各种棘手议题。……而拒绝换发新记者证的这种不明确说出来的威胁，成为当局轻易掌握的杠杆。因为在北京注册从事新闻工作的一共493名外国记者，每个人都必须凭借新换发的记者证件才能够去申请延长居留许可。如果签证不能得到续签，那么事实上就等同于被驱逐了。"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18895964/18572474" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18572474_404,00.jpg" alt="China Uiguren" title="新疆的族群问题是中国新闻禁忌话题之一（资料图片）"></a>
-<p>新疆的族群问题是中国新闻禁忌话题之一（资料图片）</p>
-</div>
-<p>奥地利《维也纳日报》（Wiener Zeitung）的一篇文章关注了中国新闻自由领域的另一个引人忧虑的事件，那就是不久前公布的阿里巴巴收购《南华早报》的计划。文章在对这家拥有112年历史的香港媒体的专业素质予以赞许之后指出，"除了优秀的记者为之效力之外，这一切之所以成为可能，也是因为在香港特别行政区--与媒体审查严苛的大陆相比--新闻自由是基本得到保障的。"</p>
-<p>
-然而随着马云"染指"《南早》，分析人士普遍认为这是北京在"旋紧媒体控制的螺丝"。文章接着写道："虽然阿里巴巴名义上是一家独立的私营企业，但是马云本人是人大代表，也是权力精英阶层的成员。他的兴衰荣辱是和党的喜怒紧密相关的，不管他愿意与否，事实就是如此。通过收购《南华早报》，中国似乎开始转变其国际媒体战略：与大费周章地新建广播电台和网络平台却得不到国际关注相比，购买已经享有一定国际声誉的老牌媒体显然是更划算的。"</p>
-<p>
-<em>[摘编自其它媒体的内容，不代表德国之声的立场与观点]</em></p>
-</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HHkT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">CNN：加州枪击案的女袭击者曾宣布效忠“伊斯兰国”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）CNN周五（12月4日）援引3名美国官员报道称，加州枪击案的女袭击者马立克（Tashfeen Malik）曾经宣布效忠伊斯兰国头目阿布·贝克尔·巴格达迪（Abu Bakr al-Baghdadi）。其中一名官员称，马立克曾经在社交媒体Facebook使用另外一个用户名的帖子中，称向巴格达迪效忠。</p>
-<p>
-27岁的马立克和她28岁的丈夫法鲁克（Syed Rizwan Farook）周三在加州圣伯纳迪诺（San Bernardino）对一家卫生机构进行了血腥扫射。法鲁克本人就在这家卫生机构供职，枪击发生在一场圣诞派对期间。晚些时候在与警方对峙中，法鲁克、马立克夫妇被击毙。</p>
-<p>
-与法鲁克在同一个清真寺进行礼拜的谢哈塔（Gasser Shehata）对法新社说："他（法鲁克）结婚了，有一个女儿，去年赚了7.7万美元。他本有一切幸福的理由。"</p>
-<p>
-<b>"娶了恐怖分子"？</b></p>
-<p>
-截至目前，调查主要集中在案件的背后动机，奥巴马和圣伯纳迪诺的警长都表示，袭击者可能受到了极端主义意识形态的影响。</p>
-<p>
-马立克是巴基斯坦人，在嫁给法鲁克之前生活在沙特阿拉伯。两人有一个6个月大的女儿。法鲁克的连襟法尔汉·汗（Farhan Khan）对NBC说，他已经开始了收养该女童的法律流程，他对法鲁克非常"不满和愤怒"。 </p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18896141/18895993" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18895993_401,00.jpg" alt="USA Kalifornien Schießerei in San Bernardino" title="枪击案袭击者所使用的武器"></a>
-<p>枪击案袭击者所使用的武器</p>
-</div>
-<p>"你留下了6个月大的女儿"，汗说。"有些人这辈子就不应该有孩子。真主给了你一个孩子作为礼物，然后你抛弃了她……你做到了什么呢？"</p>
-<p>
-据洛杉矶地区一家美国伊斯兰关系理事会的负责人介绍，法鲁克是巴基斯坦移民后裔，出生在美国伊利诺斯州。</p>
-<p>
-曾经与法鲁克共事5年的瓦迪克（Christian Nwadike）说，从沙特回来后，法鲁克整个人都不同了。法鲁克在今年年初前往沙特，带回了新婚妻子马立克。"我认为，他娶了一个恐怖分子"，瓦迪克说。</p>
-<p>
-<b>发现大量弹药</b></p>
-<p>
-据华盛顿熟悉内情的官员称，调查者目前正在检查这对枪手夫妇的电脑和手机，察看他们是否浏览了圣战分子的网页，或与武装组织进行过接触。</p>
-<p>
-警方表示，在法鲁克和马立克的车中找到2支突击式步枪、2支半自动手枪和1600发子弹，并在两人的家中发现12根雷管炸药。</p>
-<p>
-12月2日的枪击案造成了14人遇难、21人受伤，是美国自2012年康涅狄格州校园枪击案以来发生的死伤最严重的枪击案。14名遇难的受害者包括6名女性、8名男性，除了2人外，都是该卫生机构的员工。</p>
-<p>
-3000余人参加了周四晚的遇难者悼念活动。活动上，74岁的安德鲁（Dorothy Andrews）对法新社说，"这是一个悲剧，但是我们必须显示出，我们不害怕。"</p>
-<p>
-王凡/雨涵（路透社/法新社）</p>
-</p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
