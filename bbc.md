@@ -57,7 +57,7 @@
 </h2>
 <p>在确定已经赢得6个地区首轮投票之后，极右翼的国民阵线领导人马琳·勒庞说，法国选民唾弃了“旧式政治阶级”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_vienna_river_money" target="bbc-mirror">多瑙河惊现大量欧元 奥地利小童忙打捞</a>
 </h2>
