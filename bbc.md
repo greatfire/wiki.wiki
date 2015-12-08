@@ -123,7 +123,7 @@
 </h2>
 <p>中国影星章子怡控告台湾《壹周刊》诽谤案二审，台湾高等法院以《壹周刊》已作出道歉为由，驳回章子怡的上诉。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/12/151208_cr_china_yuan_sdr" target="bbc-mirror">点评中国：加入SDR将使人民币国际化更上一层楼</a>
 </h2>

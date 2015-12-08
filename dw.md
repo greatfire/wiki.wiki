@@ -202,7 +202,7 @@
 据美国之音报道，周一在华盛顿二战纪念碑前也举行了珍珠港事件74周年纪念仪式。文章强调，如今日本是美国的"坚定盟友"。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJIB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩海军向中国渔政船鸣枪示警</a>
 </h2>
@@ -229,7 +229,7 @@
 该边界曾于1999年、2002年和2009年发生造成人员死亡的朝韩海军冲突事件。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJGc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布拉特：后悔未及早卸任</a>
 </h2>
@@ -518,7 +518,7 @@ rechts
 经由南中国海航路的海事贸易金额每年约为5万亿美元。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJ2Y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国11月贸易继续下跌 内外需仍然疲软</a>
 </h2>
