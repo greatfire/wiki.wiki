@@ -195,7 +195,7 @@
 布拉特表示，他对足联伦理委员会的做法相当"失望"。国际足联伦理委员目前已经完成相关调查报告，预定在本月做出判决，布拉特可能面临终身不得参与足球事务的禁令。他指出，"这样的未审先判以及穷追猛打，近乎于旧天主教的异端审判"。"我很失望，有时也感到沮丧，不过却不以为苦。苦涩会带来嫉妒，进而产生仇恨。仇恨是人生最糟糕的伙伴。"</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJ9k?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本“新干线”挺进印度 东京也搞“高铁外交”？</a>
 </h2>
@@ -399,7 +399,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJ4P?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新加坡首次同意部署美国侦察机</a>
 </h2>
@@ -528,7 +528,7 @@ rechts
 据猜测，由于这个全球第二大国民经济体的增长不断减弱所引发的担忧日益严重，中国政府可能还会继续推出财政刺激政策，以拉动经济景气。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HIyB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英财相：美阻拦中国在IMF中提升地位是“悲剧”</a>
 </h2>
