@@ -116,7 +116,7 @@
 </h2>
 <p>当牙医在给你的牙齿抛光时，那种像砂纸在打磨的感受，让人不禁担心，抛光真的对牙齿有益吗？新的研究表示，抛光并不必要，也没有健康益处。（中文网欢迎读者试译本文。）                Getty Images                                摘要：当牙医在洗牙后给牙齿抛光时，那种像砂纸在打磨牙齿的感受，让你不禁担心，抛光是否会损坏牙齿表面？这对牙齿有益吗？新的研究结果表示同意，称抛光牙齿并不必要，也对口腔健康没有益处。Question: Is tooth polishing necessary at the end of a dental visit?Whe...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151207/c07china/" target="nyt-mirror">商人徐明狱中病故，曾涉薄熙来案</a>
 </h2>
