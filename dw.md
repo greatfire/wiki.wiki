@@ -68,7 +68,7 @@
 德国总统高克(Joachim Gauck)日前则呼吁国际社会应当为境遇悲惨的叙利亚难民付出更多努力。他在参访约旦邻近叙利亚边境的一座难民营时表示，为教育和培训投下的每一分钱，都是防止恐怖主义扩散的有效手段。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJQX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：一个前富豪的神秘之死</a>
 </h2>
@@ -105,7 +105,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJLa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"占中"殴打事件：七警提堂否认控罪</a>
 </h2>
@@ -350,7 +350,7 @@
 去年，一列印度客运火车创下运行时速新纪录，达到每小时160公里，但仅仅相当于日本新干线最高时速的一半左右。而中国高铁的速度下限是每小时200公里，试运行最高时速可达400公里以上。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJ7T?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“伊斯兰国”的武器从哪里来？</a>
 </h2>
@@ -581,7 +581,7 @@ rechts
 据猜测，由于这个全球第二大国民经济体的增长不断减弱所引发的担忧日益严重，中国政府可能还会继续推出财政刺激政策，以拉动经济景气。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HIyB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英财相：美阻拦中国在IMF中提升地位是“悲剧”</a>
 </h2>
