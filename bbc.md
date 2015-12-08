@@ -111,7 +111,7 @@
 </h2>
 <p>香港城市大学校长郭位教授在接受BBC中文网专访时指出，香港科研产业的关键在于政策制定，否则，香港的科研发展依然呆滞。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151208_coc_chengguan" target="bbc-mirror">大家谈中国：老百姓能惹得起城管吗？</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>来自韩国的消息说，该国海军在该国西部海域向“越过北方界线”的中国渔政船“进行示警射击”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151208_fooc_south_korea_history_books" target="bbc-mirror">记者来鸿：真实的谎言—历史教科书之争</a>
 </h2>
