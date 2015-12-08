@@ -57,7 +57,7 @@
 </h2>
 <p>曾参选过香港立法会及台湾立法院的柯俊雄从影时曾获金马奖及亚太影展最佳男主角奖项。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_france_election" target="bbc-mirror">法国选举：巴黎枪击案冲高极右派得票</a>
 </h2>
