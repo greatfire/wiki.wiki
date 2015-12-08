@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_us_destroyer_test" target="bbc-mirror">美国最大驱逐舰“朱姆沃尔特”号试航</a>
+</h2>
+<p>美国最大型的驱逐舰“朱姆沃尔特”号首次进行试航。预计该舰明年服役。 驱逐舰外型富有未来感，在雷达探测下看似一艘渔船，犹如“隐形”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151208_ukpressreview_china_anti-gay_bias_chinese_taste_music" target="bbc-mirror">英媒；“秋白打官司”·享受中餐要配乐</a>
 </h2>
 <p>《独立报》报道一名中国女大学生不满高校教材将同性恋视为病态，将中国教育部告上法庭。 《泰晤士报》说，吃中餐时，配上音乐，会食欲大增。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>南非短跑选手，绰号“刀锋战士”的皮斯托瑞斯获得法庭准予在判刑前暂时保释，他涉嫌在2013年杀害他的女友。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_paris_climate_7_ngo" target="bbc-mirror">巴黎气候大会上活跃的非政府组织</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>来自日本的消息称，东京与北京正协调中国副总理汪洋出席明年复办的“日中高层次经济对话”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_beijing_first_red_alert" target="bbc-mirror">北京雾霾：首发红色预警　私企员工照常上班</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_us_taiwan_arms_deal" target="bbc-mirror">共和党麦凯恩承认美国对台军售公布在即</a>
 </h2>
 <p>主持美国参议院军事委员会的麦凯恩向BBC中文网证实，“被耽搁已久的”新一轮对台军售宣布在即，他并不担心北京抗议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_trump_muslims_ban" target="bbc-mirror">特朗普：美国应该全面禁止穆斯林入境</a>
-</h2>
-<p>美国共和党总统候选人唐纳德·特朗普呼吁，“暂时但全面”禁止穆斯林进入美国。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
