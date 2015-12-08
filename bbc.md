@@ -27,7 +27,7 @@
 </h2>
 <p>被指上月巴黎袭击主谋阿巴伍德曾在今年一月遭希腊追捕，但他成功潜逃并最终作案。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_ana_venezuela_leung" target="bbc-mirror">分析：委内瑞拉变天对中国投资的影响</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>为帮助受伤士兵，美国医生将展开第一例阴茎移植手术。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_denmark_liutao" target="bbc-mirror">丹麦判盗窃刘涛珠宝嫌犯监禁13日</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>香港城市大学校长郭位教授在接受BBC中文网专访时指出，香港科研产业的关键在于政策制定，否则，香港的科研发展依然呆滞。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151208_coc_chengguan" target="bbc-mirror">大家谈中国：老百姓能惹得起城管吗？</a>
 </h2>
