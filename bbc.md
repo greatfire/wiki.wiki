@@ -33,7 +33,7 @@
 </h2>
 <p>美国最大型的驱逐舰“朱姆沃尔特”号首次进行试航。预计该舰明年服役。 驱逐舰外型富有未来感，在雷达探测下看似一艘渔船，犹如“隐形”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151208_ukpressreview_china_anti-gay_bias_chinese_taste_music" target="bbc-mirror">英媒；“秋白打官司”·享受中餐要配乐</a>
 </h2>
