@@ -129,7 +129,7 @@
 </h2>
 <p>掌握历史就掌握未来？历史真很重要，能激发各种热情，但如何诠释、学习目的何在容易引发争议。韩国、日本等地均出现争夺战。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_china_corruption_heilongjiang" target="bbc-mirror">黑龙江“第三虎”盖如垠接受中纪委调查</a>
 </h2>
