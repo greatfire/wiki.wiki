@@ -87,7 +87,7 @@
 </h2>
 <p>中国能源安全研究所所长高志凯：“到2035年前后，拿官方汇率来说，我国经济规模有望可以达到美国的两倍。”</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_us_singapore_defense" target="bbc-mirror">南海争议：美国在新加坡部署P-8侦察机</a>
 </h2>
