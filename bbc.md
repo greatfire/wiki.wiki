@@ -105,7 +105,7 @@
 </h2>
 <p>中国首都北京首次启动最高级别的雾霾预警，建议学校停课、弹性上班，但私普遍照常上班，一些雇员对BBC中文网表示无奈。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_venezuela_election_majority" target="bbc-mirror">委内瑞拉大选：反对阵营赢得三分二多数</a>
 </h2>
