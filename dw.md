@@ -17,6 +17,108 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HJ9k?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本“新干线”挺进印度 东京也搞“高铁外交”？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"日本经济新闻社"（日经社）引述匿名信息来源报道称，日本将承建印度的首条高速铁路，为此东京政府还将向新德里提供80亿美元贷款。</p>
+<p>
+根据该社报道，这条以日本"新干线"技术建造的高铁线路将连接孟买和艾哈迈达巴德（Ahmedabad）。本周六（12月12日）日本首相安倍晋三访问印度期间，两国将就此项目发表联合声明，双方目前正在就相关细节进行磋商。安倍此行还将与印度总理莫迪举行会晤。</p>
+<p>
+
+
+</p>
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%9C%A8%E5%8D%B0%E5%B0%BC%E9%AB%98%E9%93%81%E9%A1%B9%E7%9B%AE%E4%B8%AD%E8%83%9C%E5%87%BA/a-18786867" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国在印尼高铁项目中胜出</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周五来自中国的官员和财团在雅加达签署了在印尼建造高铁的协议，与日本激烈竞争的印尼高铁项目终于尘埃落地，同时也标志着中国高铁走出去的计划取得了突破性的进展。 (16.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%B0%E5%B0%BC%E9%93%81%E8%B7%AF%E7%AB%9E%E6%A0%87-%E6%97%A5%E6%9C%AC%E8%B4%A5%E5%8C%97-%E4%B8%AD%E5%9B%BD%E8%83%9C%E5%87%BA/a-18749961" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">印尼铁路竞标 日本败北 中国胜出</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>印尼本月初突然宣布将原定的万隆-雅加达高铁项目改为性价比更优的中速铁路项目，而主要竞标方依旧是中国与日本。本周二，日本政府透露，日本已经在竞标中败北，而赢家则是中国。印尼官方暂时还没有正式确认这一消息。 (29.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%BC%81%E4%B8%9A%E5%B0%86%E9%A6%96%E6%AC%A1%E5%9C%A8%E7%BE%8E%E5%8F%82%E4%B8%8E%E5%BB%BA%E9%80%A0%E9%AB%98%E9%93%81/a-18723283" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国企业将首次在美参与建造高铁</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>以中国中车为首的一个企业联合体计划在美国参与修建拉斯维加斯和洛杉矶之间的高速铁路。这是中国企业在美国承建的首个高铁项目。 (18.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%BC%81%E4%B8%9A%E5%B0%86%E9%A6%96%E6%AC%A1%E5%9C%A8%E7%BE%8E%E5%8F%82%E4%B8%8E%E5%BB%BA%E9%80%A0%E9%AB%98%E9%93%81/a-18723283" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国企业将首次在美参与建造高铁</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>以中国中车为首的一个企业联合体计划在美国参与修建拉斯维加斯和洛杉矶之间的高速铁路。这是中国企业在美国承建的首个高铁项目。 (18.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E6%B3%B0%E5%8A%A0%E5%BC%BA%E5%85%B3%E7%B3%BB%E5%A4%A7%E7%B1%B3%E6%8D%A2%E9%AB%98%E9%93%81%E5%BC%80%E5%A7%8B%E8%90%BD%E5%AE%9E/a-18894859" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中泰加强关系“大米换高铁”开始落实</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中泰两国政府代表本周四（12月3日）签署谅解备忘录，同意建设连接曼谷与泰国、老挝边境的约900公里的铁路。此外，中泰政府官员还签署了100万吨泰国大米的进口合同。 (04.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BA%89%E8%AE%AE%E6%9C%AA%E5%AE%9A-%E6%9D%8E%E5%85%8B%E5%BC%BA%E8%AE%BF%E5%A4%A7%E9%A9%AC%E6%8A%9B%E6%A9%84%E6%A6%84%E6%9E%9D/a-18872214" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海争议未定 李克强访大马“抛橄榄枝”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国总理李克强在访问马来西亚期间释放大量经济“利好”讯息，媒体评述认为，除了加强双边经贸关系之外，中国此举也旨在减少因南中国海主权争议而引发的地区紧张关系。 (24.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>"高铁竞争" <b>中国暂居优势</b></p>
+<p>
+2014年9月，中国国家主席习近平访问印度期间的议题之一就是投资印度铁路建设。而此后中国政府高层接连在世界各地"推销"中国高铁技术。</p>
+<p>
+今年年初，日本在印尼高铁项目的争夺战中败给中国。</p>
+<p>
+除印尼之外，迄今为止，越南、泰国和老挝也都与中国就铁路工程建设进行洽谈或达成协议。中国政府总理李克强上月访问马来西亚期间还极力推动中国参与建设新加坡高铁和马来西亚南部铁路项目。</p>
+<p>
+在欧洲，中国将与匈牙利和塞尔维亚合作建立连接贝尔格莱德和布达佩斯的匈塞铁路。</p>
+<div class="picBox	
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,1476389_4,00.jpg" alt="Hochgeschwindigkeitszug für Taiwan" title="台湾是日本“新干线”迄今为止唯一海外市场"><p>台湾是日本“新干线”迄今为止唯一海外市场</p>
+</div> 
+<p>
+如果赢得印度高铁项目，这将是日本高铁第二次走出国门。迄今为止，日本"新干线"高铁技术在海外市场的唯一成功之作是2007年开通的台湾高铁。日经社报道称，安倍政权将基础设施出口作为经济成长战略的支柱，力争促进日本企业在全球获得高铁建设订单。</p>
+<p>
+针对日本承建印度高铁的消息，法新社向日本经济产业省和国土交通省的两名官员求证。但两人均不愿确认日经社相关报道的真实性，仅仅表示日本政府正在"全力达成类似协议"。</p>
+<p>
+安倍晋三将在周五（12月11日）抵达印度开始访问行程。日经社报道称，日方将向印度承诺，在今后十年内为这一高铁项目提供总额达1万万亿日元（约合81亿美元）的贷款，超过高铁总造价的一半。</p>
+<p>
+莫迪于2014年5月当选印度总理。在此之前的选战中，将高铁线路和高速列车引入印度是莫迪的主要选战承诺之一。</p>
+<p>
+<b>印度的铁路市场</b></p>
+<p>
+印度拥有庞大的铁路网络，每日列车运营量高达12000辆，运载旅客人数2300万，连接全国各地约8000个车站。但数十年来，印度尽管经济发展迅速，但铁路设施年久失修。与此同时，个人拥有汽车数量猛增，廉价航空公司也大行其道。</p>
+<p>
+莫迪政府去年曾表示，将向外资开放铁路领域。在陆运、海运和空运的夹击之下，印度铁路的货运量日益减少。</p>
+<p>
+去年，一列印度客运火车创下运行时速新纪录，达到每小时160公里，但仅仅相当于日本新干线最高时速的一半左右。而中国高铁的速度下限是每小时200公里，试运行最高时速可达400公里以上。</p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HJ7T?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“伊斯兰国”的武器从哪里来？</a>
 </h2>
 <p>
@@ -702,50 +804,6 @@ rechts
 绿党籍的巴登-符滕堡州长克雷其曼（Winfried Kretschmann）则赞扬了默克尔对待难民问题的立场。"默克尔总理是欧洲的一大稳定因素"，他对《星期日世界报》表示："她还显示出卓越的远见。"克雷其曼指出，如果欧盟国家纷纷重修边界，无疑是历史的倒车，欧洲一体化面临失败的危险，默克尔就是要阻止这一情况的发生。"我完全站在她一边。"</p>
 <p>
 默克尔的难民政策不仅在基民盟、基社盟党内引起争议。多个欧盟国家，尤其是东欧国家均对德国政府的做法提出批评。本周，欧盟理事会主席图斯克（ Donald Tusk）也呼吁德国改变其难民政策。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HIGf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">冰释前嫌 缅甸前军方领导人挺昂山素季</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）本月4日，缅甸前军方总司令丹瑞（Than Shwe）会见了民主运动领导人昂山素季。</p>
-<p>
-昂山素季领导的政党全国民主联盟(NLD)在10月举行的缅甸大选中以压倒性优势获胜，目前该政党正在筹备新政府。</p>
-<p>
-昂山素季曾因领导民主运动反对军方而被现已82岁的丹瑞囚禁了15年。此次会谈对昂山素季而言，是一次惊喜的转折点。</p>
-<p>
-丹瑞的孙子奈瑞提翁（Nay Shwe Thway Aung）引述祖父的话在脸书上发文表示："每个人都必须接受昂山素季女士赢得大选后将成为国家未来领导人的事实，如果她真的致力于国家发展，我会尽我所能支持她。"</p>
-<p>
-奈瑞提翁称自己扮演了中间人的角色促成会谈。</p>
-<p>
-全国民主联盟发言人温敏（Win Myint）证实了周五的会谈，并称这是双方自2003年以来的首次会晤。</p>
-<p>
-根据缅甸宪法， 子女持有外国国籍者不得担任总统 。昂山素季的儿子是英国国籍，昂山素季因此被剥夺出任总统的资格。批评人士指出，当年军政府在主导制定这部宪法的时候，有意将这一条写进去，为的就是阻止这位诺贝尔和平奖得主未来竞选总统。</p>
-<p>
-昂山素季在大选前夕表示："我将会执掌政府，我们已经有一名准备好当总统的候选人……我的地位将会高于总统。" 她补充表示，这一做法并不违宪，因为宪法中没有任何内容禁止这一点。</p>
-<p>
-2011年，丹瑞结束其对缅甸长达19年的军政府统治，将政权交给军方支持的半文官政府。</p>
-<p>
-<b>重要信号</b></p>
-<p>
-目前尚不清楚，丹瑞孙子援引的这一表态是否意味着他将支持昂山素季修改宪法，包括阻碍其成为总统的条例。</p>
-
-<div class="picBox	
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,6423429_4,00.jpg" alt="Senior General Than Shwe Myanmar Birma" title="缅甸前军方总司令丹瑞"><p>缅甸前军方总司令丹瑞</p>
-</div>
-<p>全国民主联盟在10月份的选举中获得近80%的议席。但是，缅甸军方的势力仍然强大。根据宪法，有25<i>%</i>的议席是为军方预留的，那些使军方控制国家安全部门的关键职位也由军方人员担任。</p>
-<p>
-全国民主联盟的领导人力求和军方达成和解，因为昂山素季意在实现权力顺利过渡。</p>
-<p>
-昂山素季上周还在首都內比都会见了现任总统吴登盛（Thein Sein）和军方领导人。</p>
-<p>
-政府否认了有关丹瑞在幕后指示吴登盛政府改革的传言。分析人士认为，丹瑞和昂山素季的会面是一个实现权力和平过渡的重要信号。</p>
 
 </p>
 <p>
