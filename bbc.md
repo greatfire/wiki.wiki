@@ -17,9 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_beijing_first_red_alert" target="bbc-mirror">北京雾霾：首发红色预警　私企员工照常上班</a>
+</h2>
+<p>中国首都北京首次启动最高级别的雾霾预警，建议学校停课、弹性上班，但私普遍照常上班，一些雇员对BBC中文网表示无奈。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_venezuela_election_majority" target="bbc-mirror">委内瑞拉大选：反对阵营赢得三分二多数</a>
+</h2>
+<p>委内瑞拉反对派领袖指，反对派在刚过去的大选中已取得三分二多数议席。左翼总统马杜罗稍早前已承认落败。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_us_taiwan_arms_deal" target="bbc-mirror">共和党麦凯恩：美国对台军售公布在即</a>
 </h2>
 <p>主持美国参议院军事委员会的麦凯恩向BBC中文网表示，“被耽搁已久的”新一轮对台军售宣布在即，他并不担心北京抗议。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_us_taiwan_arms_deal" target="bbc-mirror">共和党麦凯恩承认美国对台军售公布在即</a>
+</h2>
+<p>主持美国参议院军事委员会的麦凯恩向BBC中文网证实，“被耽搁已久的”新一轮对台军售宣布在即，他并不担心北京抗议。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -45,7 +63,7 @@
 </h2>
 <p>英国金融监测机构“IHS”日前发布的报告指出，“伊斯兰国”每月收入8000万美元。和基地组织不同，他们“基本不需要外国的资金援助”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_world_german_migrants" target="bbc-mirror">移民危机：今年德国难民申请人数近一百万</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151207_press_review" target="bbc-mirror">英媒：中国足球“淘金热”·习近平“被辞职”</a>
 </h2>
 <p>英国媒体报道关注精英助长中国人对足球的狂热；中新社记者错把习近平“致辞”写成“辞职”引起的震动</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151207_coc_see_world" target="bbc-mirror">大家谈中国：世界那么大，容许去看看</a>
-</h2>
-<p>我们应该容许我们的公务员跳出官场去看看。外边的发展机遇可能会更多，创造出的价值也会更多，为社会作出的贡献也会更大！</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_paris_climate_6_li_xin" target="bbc-mirror">巴黎气候大会：一份草案两种表述</a>
-</h2>
-<p>联合国巴黎气候大会进入第二周，各国工作组级别就可能达成的协议的具体内容的谈判结束，终于拿出了一份会议草案。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_turkey_iraq_troops" target="bbc-mirror">土耳其称在伊拉克驻军是“提供协助”</a>
-</h2>
-<p>土耳其外交部说，该国军队之所以会出现在伊拉克境内是因为他们“有责任”协助伊拉克武装力量对抗伊斯兰国。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
