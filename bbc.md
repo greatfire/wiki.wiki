@@ -27,7 +27,7 @@
 </h2>
 <p>国民党副总统参选人王如玄召开记者会说明军宅买卖纪录，坦承共买卖过12户军宅，“道德上面我让一些人失望了”，将捐出投资全部获利。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_hongkong_research" target="bbc-mirror">专访香港城大校长郭位：香港科研成败在于政策</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中国影星章子怡控告台湾《壹周刊》诽谤案二审，台湾高等法院以《壹周刊》已作出道歉为由，驳回章子怡的上诉。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/12/151208_cr_china_yuan_sdr" target="bbc-mirror">点评中国：加入SDR将使人民币国际化更上一层楼</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>委内瑞拉反对派领袖指，反对派在刚过去的大选中已取得三分二多数议席。左翼总统马杜罗稍早前已承认落败。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_us_taiwan_arms_deal" target="bbc-mirror">共和党麦凯恩：美国对台军售公布在即</a>
 </h2>
