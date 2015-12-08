@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_china_corruption_heilongjiang" target="bbc-mirror">黑龙江“第三虎”盖如垠接受中纪委调查</a>
+</h2>
+<p>中共中央纪委公布，黑龙江省人大常委会党组书记、副主任盖如垠涉嫌“严重违纪”，目前正接受组织调查。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_taiwan_zhang_ziyi_ruling" target="bbc-mirror">章子怡控壹周刊诽谤　台湾高院宣判败诉</a>
 </h2>
 <p>中国影星章子怡控告台湾《壹周刊》诽谤案二审，台湾高等法院以《壹周刊》已作出道歉为由，驳回章子怡的上诉。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>美国共和党总统候选人唐纳德·特朗普呼吁，“暂时但全面”禁止穆斯林进入美国。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151207_uk_leytonstone_stabbings" target="bbc-mirror">伦敦地铁站持刀行凶者出庭受审</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_coalition_syria_attack" target="bbc-mirror">多国部队否认空袭叙利亚政府军阵地</a>
 </h2>
 <p>以美国为首的多国部队否认对“伊斯兰国”盘踞地点发动的空袭造成叙利亚政府军的死伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_iv_taiwan_kmt_eric" target="bbc-mirror">台湾大选专访全文实录：国民党主席朱立伦</a>
-</h2>
-<p>国民党主席、总统候选人朱立伦在台北接受了BBC中文网专访。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
