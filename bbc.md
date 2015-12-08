@@ -111,7 +111,7 @@
 </h2>
 <p>国民党副总统参选人王如玄召开记者会说明军宅买卖纪录，坦承共买卖过12户军宅，“道德上面我让一些人失望了”，将捐出投资全部获利。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_hongkong_research" target="bbc-mirror">专访香港城大校长郭位：香港科研成败在于政策</a>
 </h2>
