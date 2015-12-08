@@ -117,7 +117,7 @@
 </h2>
 <p>中共中央纪委公布，黑龙江省人大常委会党组书记、副主任盖如垠涉嫌“严重违纪”，目前正接受组织调查。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_taiwan_zhang_ziyi_ruling" target="bbc-mirror">章子怡控壹周刊诽谤　台湾高院宣判败诉</a>
 </h2>
