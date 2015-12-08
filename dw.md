@@ -17,6 +17,77 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HJ2Y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国11月贸易继续下跌 内外需仍然疲软</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国对外贸易在今年11月出现了连续第九个月的持续下降。据德新社援引中国官方媒体报道，海关数据显示，11月份贸易总额与去年同期相比下跌4.5%，降至2.16万亿元人民币。</p>
+<p>
+根据中国海关总署的统计，11月的出口降至1.25万亿元，跌幅为3.7%；进口则降至9100万亿元，跌幅为5.6%。贸易顺差为3431亿元，扩大2%。</p>
+<p>
+今年前11个月的贸易总额比去年同期降低了7.8%，为22万亿元人民币，其中包括出口12.7万亿元，跌幅2.2%；进口为9.4万亿元，跌幅14.4%。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E4%B8%9A%E8%BF%9E%E7%BB%AD%E4%B8%89%E6%9C%88%E6%94%B6%E7%BC%A9/a-18819834" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国制造业连续三月收缩</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据中国统计局公布的消息，中国10月份的制造业采购经理指数（PMI）为49.8%。与9月持平。这是制造业连续第三个月处于收缩状态，令外界担心中国经济放缓幅度超过官方公布的数字。 (01.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%E5%88%9B%E5%85%AD%E5%B9%B4%E6%9D%A5%E6%9C%80%E4%BD%8E%E6%B0%B4%E5%B9%B3/a-18790342" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国第三季度经济增长创六年来最低水平</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国公布的最新统计数据显示，今年第三季度国内生产总值（GDP）同比增长6.9%，是2009年初全球经济衰退以来的最低水准。 (19.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%A4%96%E8%B4%B8%E7%BB%AD%E5%91%88%E5%BC%B1%E5%8A%BF/a-18699549" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国外贸续呈弱势</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>官方公布的最新统计数字显示，中国对外贸易形势严峻程度超预期，上个月，进出口数字均大幅下降。
+(08.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/7%E6%9C%88%E6%95%B0%E6%8D%AE%E8%B5%B0%E4%BD%8E-%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF7%E6%88%96%E9%9A%BE%E4%BF%9D/a-18642537" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">7月数据走低 中国经济增长7%或难保</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>7月，中国工业产出、投资和零售额均走低。北京面临更大压力，采取措施提振经济。 (12.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>澳新银行（ANZ）周二分析认为，进口的持续锐减显示国内需求仍然维持疲弱。</p>
+<p>
+<b>世界市场需求疲软</b></p>
+<p>
+"总体的状况并没有发生什么改变。美国经济状况尚可，但是新兴市场所面对的困难的确很大"，香港大和资本市场（Daiwa Capital Markets）亚洲经济学家赖志文（Kevin Lai） 对路透社表示。</p>
+<p>
+在今年前11个月中，中国与其最大的贸易伙伴--欧盟之间的贸易总额达到3.16万亿元人民币，比去年同期下降7.7%。而与第二大贸易伙伴美国的双边贸易总额则不降反升，达到3.15万亿元，增幅为1.9%。</p>
+<p>
+私营企业的对外贸易额在今年前11个月的总额达到8.11万亿元人民币，比去年同期下降1.8%，在中国贸易总量中所占的比例为36.7%。</p>
+<p>
+在同样的时间段内，国有企业外贸额则暴跌至3.65万亿元，同比跌幅达到12.9%，目前占全国总贸易额的16.5%。</p>
+<p>
+分析人士认为，中国目前正在为完成2015年7%的经济增长目标而进行艰难的挣扎，尽管投资的增长仍然迟缓，出口也在持续下跌。</p>
+<p>
+据猜测，由于这个全球第二大国民经济体的增长不断减弱所引发的担忧日益严重，中国政府可能还会继续推出财政刺激政策，以拉动经济景气。</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HIyB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英财相：美阻拦中国在IMF中提升地位是“悲剧”</a>
 </h2>
 <p>
@@ -684,39 +755,6 @@ rechts
 作者：Viktoria Kleber 编译：任琛</p>
 <p>
 责编：李鱼</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HHuo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">圣诞节的大明星--圣诞老人尼古拉斯</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）甚至在电玩游戏和平板电脑十分流行的今天，在大部分欧洲地区，人们还是保留着在12月6日"尼古拉斯日"迎接圣诞老人的传统。不过，美国的习俗与欧洲不同，在美国，圣诞老人在圣诞前夜的时候才会出现，他乘着驯鹿拉的雪橇到来，从烟囱爬进屋内，给孩子们留下礼物。这位白胡子圣诞老人的名字也不是欧洲人广泛熟知的尼古拉斯"Nikolaus"，而是圣·克劳斯"Santa Claus"。</p>
-<p>
-不过，这种情况或许会出现改变：在美国的密歇根，迈尔（Carol Myers）创立了一个虚拟信息网站"圣·尼古拉中心"，这个机构收集了关于圣诞老人的各种信息。该公司还举办了一个尼古拉斯展，在美国各城市举行巡回展览，让美国人对这位圣诞明星更为了解。</p>
-<p>
-接受采访时，迈尔表示："我们在密歇根的老家是由许多荷兰移民一起建起来的，到现在还保留着许多荷兰的传统。所以我们也会把'尼古拉斯日'作为一个节日，会拿出靴子迎接圣诞老人。"</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18896782/18136762" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18136762_401,00.jpg" alt="Deutsche Welle DW Camarote.21 " title="许多人都对可口可乐广告上和蔼可亲的圣诞老爷爷印象深刻"></a>
-<p>许多人都对可口可乐广告上和蔼可亲的圣诞老爷爷印象深刻</p>
-</div>
-<p>看起来，对尼古拉斯这个名字熟悉的美国人越来越多。也有愈发多的人意识到，圣·克劳斯的历史源于欧洲，而不是来自可口可乐的广告。上世纪30时代，可口可乐就推出了穿着红白套装的圣诞老人形象，这个形象十分成功，以至于许多人对圣诞老人的印象都停留在这个广告之上。</p>
-<p>
-迈尔表示，无关乎信仰，尼古拉斯给所有的人都带来欢乐。所以孩子们是欢迎尼古拉斯还是欢迎圣·克劳斯，这其实并不重要。</p>
-<p>
-北卡罗来纳州坎贝尔大学神学和哲学教授恩利施（Adam English）认为，圣诞老人突破了信仰的界限："与大多数只有虔诚基督教徒所尊敬的圣人不同，圣尼古拉斯不仅受到了对宗教不那么热衷的人的肯定，甚至还获得了没有信仰群体的认同。"</p>
-<p>
-尼古拉斯来了！</p>
-<p>
-他著有《变为圣诞老人的一位圣人》一书，书中详细地写出了圣·尼古拉斯的故事："他广为人知--从阿根廷到冰岛都受到欢迎。他被认为是俄罗斯和希腊的守护神。当然，他主要是孩子们的保护神。"</p>
-<p>
-而今，人们总是把尼古拉斯和幸福欢乐的孩子联系在一起。接受德国之声采访时，恩利施强调："许多人都认为我们忘记了圣诞节本身的意义和目标，只记得享乐和消费。但是人们欢笑和享受乐趣就是一件十分健康的事情。因此我们需要尼古拉斯这个偶像形象，要记得享受孩童般的欢乐和与家人、孩子互动的乐趣。"</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
