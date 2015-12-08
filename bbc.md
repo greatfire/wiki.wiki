@@ -99,7 +99,7 @@
 </h2>
 <p>相比以往的联合国气候大会，巴黎气候大会的一个特点是民间社会参与度空前之高，来自中国的非政府组织在会场内外发挥着积极作用。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_taiwan_election_property_dispute" target="bbc-mirror">国民党副总统参选人王如玄为买卖军宅道歉</a>
 </h2>
