@@ -17,6 +17,64 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HJ4P?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新加坡首次同意部署美国侦察机</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）P8波塞冬侦察机将于2015年12月7日-14日在新加坡部署。新加坡国防部声明称，此举有助于推动地区军事力量的相互合作，为地区人道主义和救灾行动以及海事安全提供及时的支持。</p>
+<p>
+此次部署的P8侦察机数量尚不明确。</p>
+<p>
+与新加坡达成的此项协议将加强美国在南中国海附近地区的空中力量。目前，美国P8侦察机已从菲律宾和日本执行任务。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%8F%AF%E8%83%BD%E4%B8%BA%E5%8D%97%E4%B8%AD%E5%9B%BD%E6%B5%B7%E8%AF%89%E8%AE%BC%E4%BB%98%E5%87%BA%E5%9B%BD%E9%99%85%E4%BB%A3%E4%BB%B7/a-18888835" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国可能为南中国海诉讼付出国际代价？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周二，中国外交部重申，中国不会参与也不会接受海牙常设仲裁法院就菲律宾提出的诉讼作出的任何裁决。但专家认为，这一诉讼将让北京受到更大的外交和法律压力。 (02.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BA%89%E8%AE%AE%E6%9C%AA%E5%AE%9A-%E6%9D%8E%E5%85%8B%E5%BC%BA%E8%AE%BF%E5%A4%A7%E9%A9%AC%E6%8A%9B%E6%A9%84%E6%A6%84%E6%9E%9D/a-18872214" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海争议未定 李克强访大马“抛橄榄枝”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国总理李克强在访问马来西亚期间释放大量经济“利好”讯息，媒体评述认为，除了加强双边经贸关系之外，中国此举也旨在减少因南中国海主权争议而引发的地区紧张关系。 (24.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%BC%BA%E5%8A%BF%E4%B8%AD%E5%9B%BD%E9%81%AD%E9%81%87%E7%BE%8E%E5%9B%BD%E6%88%98%E8%88%B0%E5%A4%96%E4%BA%A4/a-18863127" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：强势中国遭遇美国战舰外交</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德语媒体周四继续关注APEC上的中美。《法兰克福汇报》认为，中国在南海问题上打错了算盘；《新苏黎世报》则写道，APEC主题原是关于自由贸易和一体化，但也越来越多关系着该地区的力量制衡。 (19.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>新加坡国立大学政治学助理教授庄嘉颖（Ja lan Chong）博士认为："从运作上讲，美国侦察机从新加坡执行任务意味着，美国对南中国海南部地区的覆盖能力增强。"</p>
+<p>
+此外，庄嘉颖认为，新加坡多年来的战略一直是让大国共同参与东南亚事务，其中也特别包括美国。他认为，美军在新加坡的立足，也促使美国更积极地参与该地区事务。</p>
+<p>
+此次侦察机部署乃为新加坡国防部长黄永宏与美国国防部长阿什顿周一（12月7日）在华盛顿签署的军事合作协议的部分内容。</p>
+<p>
+相关协议首次涵盖网络防御及生物安全领域。</p>
+<p>
+近来数月，南中国海紧张程度加剧。美军向争议海域派遣多艘战舰和一架军机，以强调航行自由的国际准则。北京称相关举动为非法。</p>
+<p>
+经由南中国海航路的海事贸易金额每年约为5万亿美元。</p>
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HJ2Y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国11月贸易继续下跌 内外需仍然疲软</a>
 </h2>
 <p>
@@ -86,7 +144,7 @@
 据猜测，由于这个全球第二大国民经济体的增长不断减弱所引发的担忧日益严重，中国政府可能还会继续推出财政刺激政策，以拉动经济景气。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HIyB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英财相：美阻拦中国在IMF中提升地位是“悲剧”</a>
 </h2>
@@ -709,52 +767,6 @@ rechts
 <p>
 涉嫌故意杀人罪的薄熙来之妻谷开来当时向法庭表示，薄熙来知道徐明为薄瓜瓜购买法国别墅。</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ATae?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国人今年圣诞消费创历史纪录</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）书籍、玩具和服装。这是德国人今年圣诞节最喜欢放在<a href="http://www.dw.de/%E5%9C%A3%E8%AF%9E%E8%8A%82%E5%88%B0%E5%BA%95%E8%AF%A5%E9%80%81%E4%BB%80%E4%B9%88/a-16473879">圣诞树下的礼物。</a>给最爱的人买礼物，不能小气。德国消费研究协会的一项调查结果显示，德国人今年平均每人购买圣诞礼物的预算为288欧元，比去年多了3欧。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-17273364/16403468" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16403468_404,00.jpg" alt="Bildergalerie Business Winter Knigge Mann Geschenk" title="德国人买圣诞礼物，越来越舍得花钱"></a>
-<p>德国人买圣诞礼物，越来越舍得花钱</p>
-</div> 
-<p>
-<b>圣诞节消费市场：800亿欧元 </b></p>
-<p>
-德国零售业已经感受到了这股消费热情，对圣诞季开始后第一个星期的销售成绩表示满意。德国零售业协会估计，今年德国整个圣诞节期间的消费规模将突破800亿欧元，比去年提高1.2%，创下历史新纪录。今年圣诞大家手头都比较松的原因有根多。德国商业协会的赫特尔（Stefan Hertel）表示："目前<a href="http://www.dw.de/%E5%A3%B0%E5%90%8D%E8%BF%9C%E6%89%AC%E7%9A%84%E5%BE%B7%E5%9B%BD%E5%9C%A3%E8%AF%9E%E9%A3%8E%E4%BF%97/a-16410262">圣诞节消费的大环境</a>不错"。德国当前的就业率很高，经济发展趋稳。赫特尔观察到："人们既有钱也有安全感，所以也愿意为自己和最亲爱的人慷慨解囊。"</p>
-<p>
-持续走低的利息也是人们慷慨解囊的原因。消费研究协会的布克尔（Rolf Bürkl）认为，消费者们更愿意花钱，而不愿意为了那微薄的利息把钱交给银行。另外，德国人在圣诞节期间如此乐于消费还有一个原因。"许多人能够得到第13个月的薪水，也愿意把这些钱花在圣诞礼物上。"</p>
-<p>
-圣诞节的到来可以拉动内需。这并不出乎人们的预料：消费研究协会的调查结果显示，德国消费者过去几周的购买热情已经达到6年以来的最高水平。也正因为德国人又开始花钱了，所以进口额也大幅增长。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-17273364/16451094" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16451094_404,00.jpg" alt="Weihnachten Einkauf Geschenk Tüte" title="大多数德国人会等到“最后一刻”出手买礼物"></a>
-<p>大多数德国人会等到“最后一刻”出手买礼物</p>
-</div> 
-<p>
-<b>不顾批评疯狂采购</b></p>
-<p>
-这让美国和欧盟委员会也有了高兴的理由。因为在过去几周内，德国总是受到出口额远超进口额的批评。德国今年的贸易顺差为924亿欧元。不仅仅只有美国总统奥巴马<a href="http://www.dw.de/%E7%BE%8E%E6%8C%87%E8%B4%A3%E5%BE%B7%E5%9B%BD%E8%BF%87%E5%BA%A6%E4%BE%9D%E8%B5%96%E5%87%BA%E5%8F%A3%E5%8D%B1%E5%AE%B3%E4%B8%96%E7%95%8C%E7%BB%8F%E6%B5%8E/a-17197076">指责德国的出口危害全球经济稳定。</a>欧盟委员会甚至要调查德国的出口盈余是否是一种经济发展不平衡的现象，会不会危及整个欧元区。最糟糕的情况下，德国要面对最多涉及价值25亿欧元的经济制裁。</p>
-<p>
-科隆德国经济研究所的马特斯（Jürgen Matthes）认为，仅仅是圣诞节还无法长期提振德国的进口。"最重要的是，明年的投资额能够增长--这其中就需要政策层有所作为，向市场释放明确信号。"</p>
-<p>
-这可能要等到圣诞节过后才会发生。在此之前，德国零售业可以好好"享受"一下客户的购买热情。而且，圣诞节的购物高峰还没有来临。距离圣诞夜越近，城市里的购物街和商店就会越拥挤。因为，大多数德国人都会在平安夜到来前的最后一刻出手购买圣诞礼物。</p>
-
-<p>
-作者：Viktoria Kleber 编译：任琛</p>
-<p>
-责编：李鱼</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
