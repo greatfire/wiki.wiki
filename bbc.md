@@ -27,7 +27,7 @@
 </h2>
 <p>有意代表共和党参选美国总统的特朗普因为先前抨击穆斯林的言论而受到党内和党外人士的强烈谴责。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_us_destroyer_test" target="bbc-mirror">美国最大驱逐舰“朱姆沃尔特”号试航</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>南非短跑选手，绰号“刀锋战士”的皮斯托瑞斯获得法庭准予在判刑前暂时保释，他涉嫌在2013年杀害他的女友。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_paris_climate_7_ngo" target="bbc-mirror">巴黎气候大会上活跃的非政府组织</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>来自日本的消息称，东京与北京正协调中国副总理汪洋出席明年复办的“日中高层次经济对话”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_beijing_first_red_alert" target="bbc-mirror">北京雾霾：首发红色预警　私企员工照常上班</a>
 </h2>
