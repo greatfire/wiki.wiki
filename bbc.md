@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_korea_china_fishingboat" target="bbc-mirror">韩国海军开火示警“逼退”中国渔政船</a>
+</h2>
+<p>来自韩国的消息说，该国海军在该国西部海域向“越过北方界线”的中国渔政船“进行示警射击”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_china_corruption_heilongjiang" target="bbc-mirror">黑龙江“第三虎”盖如垠接受中纪委调查</a>
 </h2>
 <p>中共中央纪委公布，黑龙江省人大常委会党组书记、副主任盖如垠涉嫌“严重违纪”，目前正接受组织调查。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_taiwan_zhang_ziyi_ruling" target="bbc-mirror">章子怡控壹周刊诽谤　台湾高院宣判败诉</a>
 </h2>
@@ -63,13 +69,13 @@
 </h2>
 <p>主持美国参议院军事委员会的麦凯恩向BBC中文网表示，“被耽搁已久的”新一轮对台军售宣布在即，他并不担心北京抗议。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_us_taiwan_arms_deal" target="bbc-mirror">共和党麦凯恩承认美国对台军售公布在即</a>
 </h2>
 <p>主持美国参议院军事委员会的麦凯恩向BBC中文网证实，“被耽搁已久的”新一轮对台军售宣布在即，他并不担心北京抗议。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_trump_muslims_ban" target="bbc-mirror">特朗普：美国应该全面禁止穆斯林入境</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151207_google_hangout_2015_review" target="bbc-mirror">直播讨论：2015年中国政经外交大盘点</a>
 </h2>
 <p>世界各地的中国专家学者，对2015年中国政治社会、经济金融、军事外交等领域发生的重大事件及其意义、影响进行盘点分析。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_coalition_syria_attack" target="bbc-mirror">多国部队否认空袭叙利亚政府军阵地</a>
-</h2>
-<p>以美国为首的多国部队否认对“伊斯兰国”盘踞地点发动的空袭造成叙利亚政府军的死伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
