@@ -45,7 +45,7 @@
 </h2>
 <p>在英美资源集团股价下跌10%之际，该公司宣布出售资产和裁员近三分之二的大规模重组计划。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_trump_condemned" target="bbc-mirror">特朗普“禁穆斯林入境美国”被各方围攻</a>
 </h2>
@@ -129,13 +129,13 @@
 </h2>
 <p>中国能源安全研究所所长高志凯：“到2035年前后，拿官方汇率来说，我国经济规模有望可以达到美国的两倍。”</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_us_singapore_defense" target="bbc-mirror">南海争议：美国在新加坡部署P-8侦察机</a>
 </h2>
 <p>美国首度派遣P-8海神空中侦察机到新加坡驻扎，被视为对中国南海领土议题的最新回应。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
