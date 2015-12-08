@@ -33,13 +33,13 @@
 </h2>
 <p>主持美国参议院军事委员会的麦凯恩向BBC中文网表示，“被耽搁已久的”新一轮对台军售宣布在即，他并不担心北京抗议。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_us_taiwan_arms_deal" target="bbc-mirror">共和党麦凯恩承认美国对台军售公布在即</a>
 </h2>
 <p>主持美国参议院军事委员会的麦凯恩向BBC中文网证实，“被耽搁已久的”新一轮对台军售宣布在即，他并不担心北京抗议。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_trump_muslims_ban" target="bbc-mirror">特朗普：美国应该全面禁止穆斯林入境</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>周六在位于伦敦东部的雷顿斯通地铁站内持刀行凶的穆哈伊丁-迈尔，周一被控蓄意谋杀出庭受审。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_turkey_russia" target="bbc-mirror">火箭弹惊魂 土耳其召见俄罗斯大使抗议</a>
 </h2>
 <p>土耳其媒体刊登照片显示，俄罗斯海军一艘战舰周末经过伊斯坦布尔时，军舰上有人将火箭发射器扛在肩上。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151207_world_isis_revenues" target="bbc-mirror">报告称伊斯兰国“自给自足”无需援助</a>
 </h2>
