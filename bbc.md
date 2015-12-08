@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_paris_climate_7_ngo" target="bbc-mirror">巴黎气候大会上活跃的非政府组织</a>
+</h2>
+<p>相比以往的联合国气候大会，巴黎气候大会的一个特点是民间社会参与度空前之高，来自中国的非政府组织在会场内外发挥着积极作用。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_taiwan_election_property_dispute" target="bbc-mirror">国民党副总统参选人王如玄为买卖军宅道歉</a>
+</h2>
+<p>国民党副总统参选人王如玄召开记者会说明军宅买卖纪录，坦承共买卖过12户军宅，“道德上面我让一些人失望了”，将捐出投资全部获利。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_hongkong_research" target="bbc-mirror">专访香港城大校长郭位：香港科研成败在于政策</a>
 </h2>
 <p>香港城市大学校长郭位教授在接受BBC中文网专访时指出，香港科研产业的关键在于政策制定，否则，香港的科研发展依然呆滞。</p>
@@ -51,7 +63,7 @@
 </h2>
 <p>中国能源安全研究所所长高志凯：“到2035年前后，拿官方汇率来说，我国经济规模有望可以达到美国的两倍。”</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_us_singapore_defense" target="bbc-mirror">南海争议：美国在新加坡部署P-8侦察机</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_world_german_migrants" target="bbc-mirror">移民危机：今年德国难民申请人数近一百万</a>
 </h2>
 <p>在今年过去的11个月里，在德国政府注册申请难民庇护的人数已达964574人。据信，德国的难民申请总人数在今年将超过一百万人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_taiwan_ke_junxiong" target="bbc-mirror">台湾影星柯俊雄因肺癌去世</a>
-</h2>
-<p>曾参选过香港立法会及台湾立法院的柯俊雄从影时曾获金马奖及亚太影展最佳男主角奖项。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_france_election" target="bbc-mirror">法国选举：巴黎枪击案冲高极右派得票</a>
-</h2>
-<p>在确定已经赢得6个地区首轮投票之后，极右翼的国民阵线领导人马琳·勒庞说，法国选民唾弃了“旧式政治阶级”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
