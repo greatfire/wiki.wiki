@@ -27,7 +27,7 @@
 </h2>
 <p>委内瑞拉反对派领袖指，反对派在刚过去的大选中已取得三分二多数议席。左翼总统马杜罗稍早前已承认落败。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_us_taiwan_arms_deal" target="bbc-mirror">共和党麦凯恩：美国对台军售公布在即</a>
 </h2>
