@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_southafrica_bladerunner" target="bbc-mirror">涉嫌杀害女友的南非“刀锋战士”获保释</a>
+</h2>
+<p>南非短跑选手，绰号“刀锋战士”的皮斯托瑞斯获得法庭准予在判刑前暂时保释，他涉嫌在2013年杀害他的女友。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_paris_climate_7_ngo" target="bbc-mirror">巴黎气候大会上活跃的非政府组织</a>
 </h2>
 <p>相比以往的联合国气候大会，巴黎气候大会的一个特点是民间社会参与度空前之高，来自中国的非政府组织在会场内外发挥着积极作用。</p>
@@ -45,7 +51,13 @@
 </h2>
 <p>来自韩国的消息说，该国海军在该国西部海域向“越过北方界线”的中国渔政船“进行示警射击”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151208_fooc_south_korea_history_books" target="bbc-mirror">记者来鸿：真实的谎言—历史教科书之争</a>
+</h2>
+<p>掌握历史就掌握未来？历史真很重要，能激发各种热情，但如何诠释、学习目的何在容易引发争议。韩国、日本等地均出现争夺战。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_china_corruption_heilongjiang" target="bbc-mirror">黑龙江“第三虎”盖如垠接受中纪委调查</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_turkey_russia" target="bbc-mirror">火箭弹惊魂 土耳其召见俄罗斯大使抗议</a>
 </h2>
 <p>土耳其媒体刊登照片显示，俄罗斯海军一艘战舰周末经过伊斯坦布尔时，军舰上有人将火箭发射器扛在肩上。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151207_world_isis_revenues" target="bbc-mirror">报告称伊斯兰国“自给自足”无需援助</a>
-</h2>
-<p>英国金融监测机构“IHS”日前发布的报告指出，“伊斯兰国”每月收入8000万美元。和基地组织不同，他们“基本不需要外国的资金援助”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_world_german_migrants" target="bbc-mirror">移民危机：今年德国难民申请人数近一百万</a>
-</h2>
-<p>在今年过去的11个月里，在德国政府注册申请难民庇护的人数已达964574人。据信，德国的难民申请总人数在今年将超过一百万人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
