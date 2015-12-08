@@ -86,7 +86,7 @@
 </h2>
 <p>成立一个亚洲银行的想法在胡锦涛时期被搁置，却因为契合习近平的大国战略而重新启动。中国展开了积极外交，欢迎美国参与规则的制定，但美国官员反应冷淡。                Pool photo by Kim Kyung-Hoon                美国国务卿约翰·克里起初对习近平有关银行的提议表现出了兴趣。奥巴马政府则不然。                                    Pool photo by Wang Zhao                    今年6月，各国代表在北京出席亚投行的签署仪式。创始成员国共有57个。                ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151205/c05chinabank/" target="nyt-mirror">亚投行（一）：中国重建世界经济秩序的权杖</a>
 </h2>
