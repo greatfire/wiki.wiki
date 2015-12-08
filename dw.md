@@ -73,7 +73,7 @@
 </div> 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJFy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国二战老兵出席珍珠港事件74周年纪念</a>
 </h2>
@@ -321,7 +321,7 @@
 目前尚不清楚正式的庭审日期定在哪一天，尚宝军律师表示在周二的庭前会议之后，没有得到相关的消息。但是按照法律程序，法院方面应该最迟在开庭前三天通知辩方律师。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJ5V?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">加州枪击案嫌犯夫妻曾“事先演练”</a>
 </h2>
