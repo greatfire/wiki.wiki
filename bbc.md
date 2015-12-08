@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_trump_pentagon_threat" target="bbc-mirror">五角大楼：特朗普讲话威胁国家安全</a>
+</h2>
+<p>五角大楼新闻发言人批评特朗普的禁止穆斯林入境讲话有助伊斯兰国政治宣传。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_syria_russia_sub" target="bbc-mirror">俄军尝试潜基巡航导弹打击伊斯兰国</a>
+</h2>
+<p>俄国军方称，首次从部署在地中海的基洛潜艇发射巡航导弹，打击伊斯兰国。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151208_pic_gallery_moscow" target="bbc-mirror">图辑：莫斯科红场和克里姆林宫</a>
 </h2>
 <p>莫斯科红场除了列宁墓，还有大型购物中心？BBC中文网记者子川带您了解今日俄罗斯。</p>
@@ -87,13 +99,13 @@
 </h2>
 <p>《独立报》报道一名中国女大学生不满高校教材将同性恋视为病态，将中国教育部告上法庭。 《泰晤士报》说，吃中餐时，配上音乐，会食欲大增。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151208_ukpressreview_china_anti-gay_bias_chinese_taste_music" target="bbc-mirror">英媒：“秋白打官司”·享受中餐要配乐</a>
 </h2>
 <p>《独立报》报道一名中国女大学生不满高校教材将同性恋视为病态，将中国教育部告上法庭。 《泰晤士报》说，吃中餐时，配上音乐，会食欲大增。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_southafrica_bladerunner" target="bbc-mirror">涉嫌杀害女友的南非“刀锋战士”获保释</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151208_coc_chengguan" target="bbc-mirror">大家谈中国：老百姓能惹得起城管吗？</a>
 </h2>
 <p>厅官称被三亚城管“欺负只剩裤衩”事件发生后，这名城管也别急着喊冤。小城管惹不起大厅官，难道老百姓就能惹起你们这些大城管了吗？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_korea_china_fishingboat" target="bbc-mirror">韩国海军开火示警“逼退”中国渔政船</a>
-</h2>
-<p>来自韩国的消息说，该国海军在该国西部海域向“越过北方界线”的中国渔政船“进行示警射击”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151208_fooc_south_korea_history_books" target="bbc-mirror">记者来鸿：真实的谎言—历史教科书之争</a>
-</h2>
-<p>掌握历史就掌握未来？历史真很重要，能激发各种热情，但如何诠释、学习目的何在容易引发争议。韩国、日本等地均出现争夺战。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
