@@ -33,7 +33,7 @@
 </h2>
 <p>来自韩国的消息说，该国海军在该国西部海域向“越过北方界线”的中国渔政船“进行示警射击”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_china_corruption_heilongjiang" target="bbc-mirror">黑龙江“第三虎”盖如垠接受中纪委调查</a>
 </h2>
