@@ -17,11 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/12/151208_hk_review_tech_wave" target="bbc-mirror">香港年青人 投入科创大潮正当时</a>
+</h2>
+<p>赶科研创业大潮，中台新韩年青人早已参与其中，遥遥领先香港了……</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_paris_attack_ringleader_greece" target="bbc-mirror">巴黎袭击“主谋”曾成功逃过追捕</a>
+</h2>
+<p>被指上月巴黎袭击主谋阿巴伍德曾在今年一月遭希腊追捕，但他成功潜逃并最终作案。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_ana_venezuela_leung" target="bbc-mirror">分析：委内瑞拉变天对中国投资的影响</a>
 </h2>
 <p>委内瑞拉左翼政党失去议会多数；中国在当地数百亿美元的投资会否竹篮打水？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_ana_venezuela_leung" target="bbc-mirror">分析：拉美变天对中国投资的影响</a>
+</h2>
+<p>委内瑞拉左翼政党失去议会多数；中国在当地数百亿美元的投资会否竹篮打水？</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_usa_penis_transplant" target="bbc-mirror">美国医生将为伤兵实施阴茎移植手术</a>
 </h2>
@@ -57,7 +75,7 @@
 </h2>
 <p>美国最大型的驱逐舰“朱姆沃尔特”号首次进行试航。预计该舰明年服役。 驱逐舰外型富有未来感，在雷达探测下看似一艘渔船，犹如“隐形”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151208_ukpressreview_china_anti-gay_bias_chinese_taste_music" target="bbc-mirror">英媒；“秋白打官司”·享受中餐要配乐</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_china_corruption_heilongjiang" target="bbc-mirror">黑龙江“第三虎”盖如垠接受中纪委调查</a>
 </h2>
 <p>中共中央纪委公布，黑龙江省人大常委会党组书记、副主任盖如垠涉嫌“严重违纪”，目前正接受组织调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_taiwan_zhang_ziyi_ruling" target="bbc-mirror">章子怡控壹周刊诽谤　台湾高院宣判败诉</a>
-</h2>
-<p>中国影星章子怡控告台湾《壹周刊》诽谤案二审，台湾高等法院以《壹周刊》已作出道歉为由，驳回章子怡的上诉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/12/151208_cr_china_yuan_sdr" target="bbc-mirror">点评中国：加入SDR将使人民币国际化更上一层楼</a>
-</h2>
-<p>中国能源安全研究所所长高志凯：“到2035年前后，拿官方汇率来说，我国经济规模有望可以达到美国的两倍。”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_us_singapore_defense" target="bbc-mirror">南海争议：美国在新加坡部署P-8侦察机</a>
-</h2>
-<p>美国首度派遣P-8海神空中侦察机到新加坡驻扎，被视为对中国南海领土议题的最新回应。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
