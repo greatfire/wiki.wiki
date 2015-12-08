@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151209/c08iht-green-scooter/" target="nyt-mirror">机车界的“特斯拉”？台湾电机车实践能源创新</a>
+</h2>
+<p>台湾新创公司Gogoro研发全电力转动系统的电动车，设置电池交换网，以求减少机车废气污染。该公司也在探索进入能源服务的可能性。台北政府积极鼓励民众购买电动机车。                Sean Marc Lee for The New York Times                台湾台北的早高峰。在这里，机车是人们首选的交通工具。                                    Sean Marc Lee for The New York Times                    Gogoro首席执行官陆学森表示，截至11月末，该公司的机车在台北电...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151208/cc08bluewhale/" target="nyt-mirror">巴黎竖起巨型蓝鲸像呼吁停止捕鲸（英文）</a>
 </h2>
 <p>巴黎气候大会期间，塞纳河边竖立起一座巨大蓝鲸雕塑，以抗议日本长期以“科学研究”为名大肆捕杀鲸鱼，警示世人濒危物种危在旦夕。（中文网欢迎读者试译本文。）                Benoit Tessier/Reuters                曾在1912年于南大西洋被捕获的鲸鱼Bluebelle的金属雕塑正在巴黎展出。                摘要：巴黎气候变化大会期间，在塞纳河左岸竖立起一座实物大小、高110英尺的巨大蓝鲸雕塑，警示着世界各地的与会代表，濒危物种危在旦夕，日本长期以“科学研究”为名大肆捕杀鲸鱼的行为亟待制止。PARIS — A life-size ins...</p>
@@ -86,7 +92,7 @@
 </h2>
 <p>英德等美国盟友不顾华盛顿顾虑向中国靠拢。作为输出经济实力的工具，亚投行把矛头指向布雷顿森林体系，试图改变由来已久的规则。奥巴马政府展开防卫战。                Pool photo by Kim Kyung-Hoon                美国国务卿约翰·克里起初对习近平有关银行的提议表现出了兴趣。奥巴马政府则不然。                                    Stephane De Sakutin/Agence France-Presse — Getty Images                    中国国家主席习近平希望扩展北京在全球的...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151207/c07chinalabor/" target="nyt-mirror">中国警方逮捕广东工人维权运动领袖</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20151207/cc07well-tooth/" target="nyt-mirror">洗牙足矣，抛光无益（英文）</a>
 </h2>
 <p>当牙医在给你的牙齿抛光时，那种像砂纸在打磨的感受，让人不禁担心，抛光真的对牙齿有益吗？新的研究表示，抛光并不必要，也没有健康益处。（中文网欢迎读者试译本文。）                Getty Images                                摘要：当牙医在洗牙后给牙齿抛光时，那种像砂纸在打磨牙齿的感受，让你不禁担心，抛光是否会损坏牙齿表面？这对牙齿有益吗？新的研究结果表示同意，称抛光牙齿并不必要，也对口腔健康没有益处。Question: Is tooth polishing necessary at the end of a dental visit?Whe...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151207/c07china/" target="nyt-mirror">商人徐明狱中病故，曾涉薄熙来案</a>
-</h2>
-<p>报道称44岁的徐明死于心脏病，其死亡到骨灰被带回大连仅隔2天。徐明与前中共领导人薄熙来关系深厚，被指控曾向薄贿赂数百万美元，包括一栋法国别墅。                2003/CFP                徐明                香港——一名44岁的中国富商死于狱中。他与一些共产党高层领导人建立联系，因此成为中国最富有的人之一，但那些官员突然失势。几家新闻媒体报道了商人徐明于周五死亡的消息，其中包括财经新闻网站财新网及中国政府旗下的香港《文汇报》。但中国主要的官方媒体没有报道相关新闻。财新网报道称，徐明因心梗死于中国中部城市武汉，他的骨灰周日被送往东北港口城市大连，...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
