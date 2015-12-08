@@ -33,7 +33,7 @@
 </h2>
 <p>莫斯科红场除了列宁墓，还有大型购物中心？BBC中文网记者子川带您了解今日俄罗斯。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/12/151208_hk_review_tech_wave" target="bbc-mirror">香港年青人 投入科创大潮正当时</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>伊拉克政府军宣称从伊斯兰国手中夺回五月份失守的中部重镇拉马迪大部城区。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151208_anglo_american_restructuring" target="bbc-mirror">英美资源集团宣布重组拟裁员8.5万人</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>有意代表共和党参选美国总统的特朗普因为先前抨击穆斯林的言论而受到党内和党外人士的强烈谴责。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_us_destroyer_test" target="bbc-mirror">美国最大驱逐舰“朱姆沃尔特”号试航</a>
 </h2>
