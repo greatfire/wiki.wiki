@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_iraq_ramadi_is" target="bbc-mirror">伊拉克政府军夺回IS占拉马迪大部</a>
+</h2>
+<p>伊拉克政府军宣称从伊斯兰国手中夺回五月份失守的中部重镇拉马迪大部城区。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151208_anglo_american_restructuring" target="bbc-mirror">英美资源集团宣布重组拟裁员8.5万人</a>
 </h2>
 <p>在英美资源集团股价下跌10%之际，该公司宣布出售资产和裁员近三分之二的大规模重组计划。</p>
@@ -111,7 +117,7 @@
 </h2>
 <p>美国首度派遣P-8海神空中侦察机到新加坡驻扎，被视为对中国南海领土议题的最新回应。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_hongkong_elsie_tu" target="bbc-mirror">香港政坛元老杜叶锡恩病逝　终年102岁</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_beijing_first_red_alert" target="bbc-mirror">北京雾霾：首发红色预警　私企员工照常上班</a>
 </h2>
 <p>中国首都北京首次启动最高级别的雾霾预警，建议学校停课、弹性上班，但私普遍照常上班，一些雇员对BBC中文网表示无奈。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_venezuela_election_majority" target="bbc-mirror">委内瑞拉大选：反对阵营赢得三分二多数</a>
-</h2>
-<p>委内瑞拉反对派领袖指，反对派在刚过去的大选中已取得三分二多数议席。左翼总统马杜罗稍早前已承认落败。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
