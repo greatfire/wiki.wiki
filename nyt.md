@@ -68,19 +68,19 @@
 </h2>
 <p>男人几乎没有在内裤上花过时间或税后收入。那是在贾斯汀·比伯之前，是穿低腰裤露出内裤之前，是巧妙打光的半裸自拍照出现于社交媒体之前。现在，男士内裤也能卖出长裤的价格。                Deidre Schoo for The New York Times                模特马修·麦克盖参加帕克&罗嫩高端内裤系列发布活动的模特挑选。                                    Evan Agostini/Invision, via Associated Press                    今年8月，拉斐尔·纳达尔在汤米·希尔费格...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20151207/t07san-francisco-hours/" target="nyt-mirror">36小时感受“新”旧金山</a>
 </h2>
 <p>Airbnb、Uber和Twitter，旧金山不仅是新兴数字经济的大本营和网络虚拟世界的实体总部，这里仍有一些始终没变的元素，而它们足以成为你故地重游的理由。                    Joe Fletcher for The New York Times                    旧金山                                        Joe Fletcher for The New York Times                    多洛雷斯公园(Dolores Park)，最近又增设了几个网球场和6英亩的草坪。        ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20151207/t07well-counting/" target="nyt-mirror">用咀嚼计数减肥，比计算卡路里简单有效</a>
 </h2>
 <p>常言道，逢年过节胖三圈。但一项新研究表明，如果我们在吃喝的时候能注意数数咽下了多少口，或许在接下来的几周体重非但不会增加，甚至还能减轻。此法比卡路里计数简单。                Getty Images                                常言道，逢年过节胖三圈。但一项新研究表明，如果我们在吃喝的时候能注意数数吃了多少口，或许在接下来的几周内体重非但不会增加，甚至还能减轻几磅。不论从科学还是逻辑上讲，要减肥，就得确保一天里的热量摄入低于消耗，人为地造成体内能源短缺。由于无法从当天的膳食中获取充足的燃料，我们的身体就会转而动用体内的储备能源（主要是脂肪）来给...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151207/c07chinabank2/" target="nyt-mirror">亚投行（二）：中国合纵连横，美国拒绝邀请</a>
 </h2>
