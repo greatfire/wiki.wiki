@@ -27,7 +27,7 @@
 </h2>
 <p>周六在位于伦敦东部的雷顿斯通地铁站内持刀行凶的穆哈伊丁-迈尔，周一被控蓄意谋杀出庭受审。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_turkey_russia" target="bbc-mirror">火箭弹惊魂 土耳其召见俄罗斯大使抗议</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>国民党主席、总统候选人朱立伦在台北接受了BBC中文网专访。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151207_vid_marry_blue_sky" target="bbc-mirror">视频：北京将首次启动空气重污染红色预警</a>
 </h2>
