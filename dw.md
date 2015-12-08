@@ -17,6 +17,64 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HJLa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"占中"殴打事件：七警提堂否认控罪</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）去年10月中旬，香港媒体公布警方在驱散占中示威者时，涉嫌殴打公民党成员曾健超的视频 。此后，
+<a href="http://dw.com/zh/%E5%8D%A0%E4%B8%AD%E6%AE%B4%E6%89%93%E4%BA%8B%E4%BB%B6%E6%89%93%E4%BA%BA%E8%80%85%E4%B8%8E%E8%A2%AB%E6%89%93%E8%80%85%E9%83%BD%E6%9C%89%E9%BA%BB%E7%83%A6/a-18784559">涉事的7名香港警察各被控一项有意图而导致他人身体受严重伤害罪</a>
+，其中一名警员被加控一项普通罪，指他当天在警署内接见室殴打曾健超。</p>
+<p>
+7名警员周二（12月8日）下午在区域法院应讯，他们在庭上由代理律师表示不会认罪。法官将案件押后到明年6月1日正式开审，预计审讯20天，期间7名警员继续获准保释。控方律政司将会传召42名证人，包括38名警员、2名市民、1名专家及1名医生。控方同时呈上10多条从网上下载当天不同媒体拍摄的影片作为呈堂证供，包括由无线新闻拍摄的影片。</p>
+<p>
+不过，法官在庭上质疑控方只从网上下载片段，曾否证明片段真确，没有受到干扰。代表律政司的副刑事检控专员梁卓然表示，片段属于开放资讯，比较过不同媒体拍摄的片段，内容类同，可以互相支持真确性。他又指，曾经联络无线电视查询当天负责拍摄片段的摄影师是谁，但无法取得资料。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18902286/17998395" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17998395_404,00.jpg" alt="Hongkong Proteste 15.10.2015 Ken Tsang Kin-chiu" title="去年10月，被殴打后的曾健超在医院接受治疗。"></a>
+<p>去年10月，被殴打后的曾健超在医院接受治疗。</p>
+</div> <p>
+法官质疑检控人员为何不发出传票，要求有关摄影师出庭作供。又强调，案件受到公众高度关注，影片是案中非常重要的证据，控方应该想到在审讯时会面对多大的挑战，认为有必要由专家鉴证真伪，不希望因为处理证据疏忽而达不到公义，影响聆讯公正性。</p>
+<p>
+辩方的律师代表就表明，会坚持质疑影片的真确性，直到得到专家的鉴定。案件会在明年3月作审前复核，法官希望到时候控方可以处理好有关争议。至于事件中另一主角曾健超，被控涉嫌袭警及阻差办公的案件，会在周三（12月9日）进行审前复核，预计需时三天。</p>
+
+<div class="col3">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserL video" data-media-id="17997893">
+<div class="mediaItem" data-media-id="17997893">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2014/bchi141015_004_hktunnel_01v_sd"><input type="hidden" name="file_duration" value="66"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="网络流传的TVB视频片断"><input type="hidden" name="media_id" value="17997893"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2014/bchi141015_004_hktunnel_01v.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">	01:06
+</span>
+</div>
+
+</div>
+<div class="teaserContentWrap information">
+<h2>网络流传的TVB视频片断</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div> 
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HJFy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国二战老兵出席珍珠港事件74周年纪念</a>
 </h2>
 <p>
@@ -775,33 +833,6 @@ rechts
 <p>另据德新社报道，目前执政的社会党决定在与极右翼政党民族阵线的政治斗争中放弃提名自己的候选人。社会党第一书记冈巴德利斯（Jean-Christophe Cambadélis）周一宣布，在法国东北部的阿尔萨斯-香槟-阿登-洛林（Alsace-Champagne-Ardenne-Lorraine）大区，该党将不会参加第二轮选举的角逐。</p>
 <p>
 在周日晚选举初步结果显示该党遭遇失败之后，冈巴德利斯就已经宣布，在法国最北端的北方加莱海峡-皮卡迪大区（Nord-Pas-de-Calais-Picardie），以及东南部的普罗旺斯-阿尔卑斯-蔚蓝海岸大区（Provence-Alpes-Côte d'Azur），社会党将选择撤退。在这两个大区，民族阵线党主席马琳·勒庞和她的外甥女马雷夏尔-勒庞在第一轮投票中都各自得到了将近41%的高得票率。而在上面提到的阿尔萨斯-香槟-阿登-洛林大区，则是马琳·勒庞的亲信菲利波（Florian Philippot）以36%的得票率明显领先。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HIRQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“浦志强案”周二庭前会议　正式开庭日期未知</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）尚宝军表示，周一（12月7日）早上会见过浦志强。浦志强身体还好，但血糖稍高，双方主要是讨论计划于周二（12月8日）9点召开的庭前会议的准备工作，而浦志强对案件的立场，跟此前没有太大的变化。</p>
-<p>
-尚宝军又指，参与周二庭前会议包括控、辩、审三方，预计历时2小时，主要是讨论法律程序。至于会否定出正式开审的日期，他说到目前为止，从来都没有正式开庭或是判刑日期的消息。而过去其他案件都是在庭前会议之后的另外一个日子，才公布正式开庭日期。尚宝军表示，作为辩方律师处于被动地位，因此无法确定正式开庭会否再有拖延。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18898804/17614417" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17614417_404,00.jpg" alt="China Anwalt Pu Zhiqiang mit Ai Weiwei Archivbild 2012" title="浦志强曾参与艾未未税务案辩护工作"></a>
-<p>浦志强曾参与"艾未未税务案"辩护工作</p>
-</div> 
-<p>
-浦志强是中国知名维权律师，曾参与"艾未未税务案"、"谭作人案"等多起重大案件的辩护工作。他也是呼吁中国实行宪政的《零八宪章》签署者。</p>
-<p>
-2014年5月，浦志强参加"六四"25周年纪念活动后被当局以涉嫌"寻衅滋事"刑拘。一个月后，北京公安局以"寻衅滋事罪"和"非法获取公民个人信息罪"将浦志强正式逮捕。此后，
-<a href="http://dw.com/zh/%E5%BE%8B%E5%B8%88%E6%B5%A6%E5%BF%97%E5%BC%BA%E9%9D%A2%E4%B8%B4%E4%B8%A5%E9%87%8D%E6%8C%87%E6%8E%A7-%E6%9C%80%E9%AB%98%E5%8F%AF%E5%88%A4%E6%97%A0%E6%9C%9F/a-18121307">当局加重对其指控</a>
-，其中包括"煽动民族仇恨"和"分裂国家"。按照中国法律规定，如果罪名成立，最高可判其无期徒刑。今年5月，北京人民检察院第二分院宣布，以涉嫌煽动民族仇恨罪丶寻衅滋事罪对浦志强向北京市第二中级人民法院
-<a href="http://dw.com/zh/%E6%B5%A6%E5%BF%97%E5%BC%BA%E8%A2%AB%E6%8F%90%E8%B5%B7%E5%85%AC%E8%AF%89/a-18452038">提起公诉</a>
-。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
