@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151208_anglo_american_restructuring" target="bbc-mirror">英美资源集团宣布重组拟裁员8.5万人</a>
+</h2>
+<p>在英美资源集团股价下跌10%之际，该公司宣布出售资产和裁员近三分之二的大规模重组计划。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_trump_condemned" target="bbc-mirror">特朗普“禁穆斯林入境美国”被各方围攻</a>
 </h2>
 <p>有意代表共和党参选美国总统的特朗普因为先前抨击穆斯林的言论而受到党内和党外人士的强烈谴责。</p>
@@ -123,17 +129,11 @@
 </h2>
 <p>中国首都北京首次启动最高级别的雾霾预警，建议学校停课、弹性上班，但私普遍照常上班，一些雇员对BBC中文网表示无奈。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_venezuela_election_majority" target="bbc-mirror">委内瑞拉大选：反对阵营赢得三分二多数</a>
 </h2>
 <p>委内瑞拉反对派领袖指，反对派在刚过去的大选中已取得三分二多数议席。左翼总统马杜罗稍早前已承认落败。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_us_taiwan_arms_deal" target="bbc-mirror">共和党麦凯恩：美国对台军售公布在即</a>
-</h2>
-<p>主持美国参议院军事委员会的麦凯恩向BBC中文网表示，“被耽搁已久的”新一轮对台军售宣布在即，他并不担心北京抗议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
