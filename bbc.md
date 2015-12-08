@@ -105,7 +105,7 @@
 </h2>
 <p>国民党副总统参选人王如玄召开记者会说明军宅买卖纪录，坦承共买卖过12户军宅，“道德上面我让一些人失望了”，将捐出投资全部获利。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_hongkong_research" target="bbc-mirror">专访香港城大校长郭位：香港科研成败在于政策</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>掌握历史就掌握未来？历史真很重要，能激发各种热情，但如何诠释、学习目的何在容易引发争议。韩国、日本等地均出现争夺战。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_china_corruption_heilongjiang" target="bbc-mirror">黑龙江“第三虎”盖如垠接受中纪委调查</a>
 </h2>
