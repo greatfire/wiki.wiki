@@ -75,7 +75,7 @@
 </h2>
 <p>世界各地的中国专家学者，对2015年中国政治社会、经济金融、军事外交等领域发生的重大事件及其意义、影响进行盘点分析。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_coalition_syria_attack" target="bbc-mirror">多国部队否认空袭叙利亚政府军阵地</a>
 </h2>
