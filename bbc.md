@@ -27,7 +27,7 @@
 </h2>
 <p>为帮助受伤士兵，美国医生将展开第一例阴茎移植手术。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_denmark_liutao" target="bbc-mirror">丹麦判盗窃刘涛珠宝嫌犯监禁13日</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>来自韩国的消息说，该国海军在该国西部海域向“越过北方界线”的中国渔政船“进行示警射击”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151208_fooc_south_korea_history_books" target="bbc-mirror">记者来鸿：真实的谎言—历史教科书之争</a>
 </h2>
