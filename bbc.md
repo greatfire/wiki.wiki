@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_hongkong_elsie_tu" target="bbc-mirror">香港政坛元老杜叶锡恩病逝　终年102岁</a>
+</h2>
+<p>英国出生的香港政坛元老杜叶锡恩病逝, 终年102岁，香港各界人士对她的离世表示哀悼。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_china_japan_economy_diplomacy" target="bbc-mirror">中日筹办中断五年的高层次经济对话</a>
+</h2>
+<p>来自日本的消息称，东京与北京正协调中国副总理汪洋出席明年复办的“日中高层次经济对话”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_beijing_first_red_alert" target="bbc-mirror">北京雾霾：首发红色预警　私企员工照常上班</a>
 </h2>
 <p>中国首都北京首次启动最高级别的雾霾预警，建议学校停课、弹性上班，但私普遍照常上班，一些雇员对BBC中文网表示无奈。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>美国共和党总统候选人唐纳德·特朗普呼吁，“暂时但全面”禁止穆斯林进入美国。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151207_uk_leytonstone_stabbings" target="bbc-mirror">伦敦地铁站持刀行凶者出庭受审</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_beijing_smog_red_alert" target="bbc-mirror">雾霾持续 北京首次启动重污染红色预警</a>
 </h2>
 <p>北京市应急办发布空气重污染红色预警，全市于12月8日7时至12月10日12时将启动预警措施。 这是北京市首次启动空气重污染红色预警。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151207_australia_business" target="bbc-mirror">澳大利亚宣布投入巨资鼓励“创意经济”</a>
-</h2>
-<p>澳大利亚政府宣布将投入约合8亿多美元的11亿澳元，推动以创意为主的经济、取代日益式微的矿业经济。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151207_press_review" target="bbc-mirror">英媒：中国足球“淘金热”·习近平“被辞职”</a>
-</h2>
-<p>英国媒体报道关注精英助长中国人对足球的狂热；中新社记者错把习近平“致辞”写成“辞职”引起的震动</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
