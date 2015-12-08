@@ -21,7 +21,7 @@
 </h2>
 <p>美国共和党总统候选人唐纳德·特朗普呼吁，“暂时但全面”禁止穆斯林进入美国。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151207_uk_leytonstone_stabbings" target="bbc-mirror">伦敦地铁站持刀行凶者出庭受审</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>曾参选过香港立法会及台湾立法院的柯俊雄从影时曾获金马奖及亚太影展最佳男主角奖项。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_france_election" target="bbc-mirror">法国选举：巴黎枪击案冲高极右派得票</a>
 </h2>
