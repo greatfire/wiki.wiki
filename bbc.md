@@ -45,7 +45,7 @@
 </h2>
 <p>在英美资源集团股价下跌10%之际，该公司宣布出售资产和裁员近三分之二的大规模重组计划。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_trump_condemned" target="bbc-mirror">特朗普“禁穆斯林入境美国”被各方围攻</a>
 </h2>
