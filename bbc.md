@@ -39,7 +39,7 @@
 </h2>
 <p>中国能源安全研究所所长高志凯：“到2035年前后，拿官方汇率来说，我国经济规模有望可以达到美国的两倍。”</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_hongkong_elsie_tu" target="bbc-mirror">香港政坛元老杜叶锡恩病逝　终年102岁</a>
 </h2>
