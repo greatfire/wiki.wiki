@@ -33,7 +33,7 @@
 </h2>
 <p>土耳其媒体刊登照片显示，俄罗斯海军一艘战舰周末经过伊斯坦布尔时，军舰上有人将火箭发射器扛在肩上。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151207_world_isis_revenues" target="bbc-mirror">报告称伊斯兰国“自给自足”无需援助</a>
 </h2>
