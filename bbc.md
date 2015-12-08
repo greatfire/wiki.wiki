@@ -81,13 +81,13 @@
 </h2>
 <p>《独立报》报道一名中国女大学生不满高校教材将同性恋视为病态，将中国教育部告上法庭。 《泰晤士报》说，吃中餐时，配上音乐，会食欲大增。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151208_ukpressreview_china_anti-gay_bias_chinese_taste_music" target="bbc-mirror">英媒：“秋白打官司”·享受中餐要配乐</a>
 </h2>
 <p>《独立报》报道一名中国女大学生不满高校教材将同性恋视为病态，将中国教育部告上法庭。 《泰晤士报》说，吃中餐时，配上音乐，会食欲大增。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_southafrica_bladerunner" target="bbc-mirror">涉嫌杀害女友的南非“刀锋战士”获保释</a>
 </h2>
