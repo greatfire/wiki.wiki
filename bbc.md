@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_ana_venezuela_leung" target="bbc-mirror">分析：委内瑞拉变天对中国投资的影响</a>
+</h2>
+<p>委内瑞拉左翼政党失去议会多数；中国在当地数百亿美元的投资会否竹篮打水？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_usa_penis_transplant" target="bbc-mirror">美国医生将为伤兵实施阴茎移植手术</a>
 </h2>
 <p>为帮助受伤士兵，美国医生将展开第一例阴茎移植手术。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_denmark_liutao" target="bbc-mirror">丹麦判盗窃刘涛珠宝嫌犯监禁13日</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>来自韩国的消息说，该国海军在该国西部海域向“越过北方界线”的中国渔政船“进行示警射击”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151208_fooc_south_korea_history_books" target="bbc-mirror">记者来鸿：真实的谎言—历史教科书之争</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>美国首度派遣P-8海神空中侦察机到新加坡驻扎，被视为对中国南海领土议题的最新回应。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_hongkong_elsie_tu" target="bbc-mirror">香港政坛元老杜叶锡恩病逝　终年102岁</a>
-</h2>
-<p>英国出生的香港政坛元老杜叶锡恩病逝, 终年102岁，香港各界人士对她的离世表示哀悼。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
