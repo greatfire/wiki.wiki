@@ -17,6 +17,59 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HJV5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">至少6名难民儿童在爱琴海溺水身亡</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)橡皮艇沉没后，土耳其海岸警卫队救起了船上的5名阿富汗难民，并寻获了6具儿童遗体。另有2人尚处失踪状态。不过，目前并不清楚橡皮艇上总共载有多少人。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18902875/18690867" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18690867_404,00.jpg" alt="Flüchtling Kinderleiche Türkei Bodrum Syrien Kos EINSCHRÄNKUNG" title="9月的难民男童遗体照片，在全球引发了巨大反响。"></a>
+<p>9月的难民男童遗体照片，在全球引发了巨大反响。</p>
+</div> <p>
+土耳其安纳托利亚通讯社还报道称，周一晚间，在切什梅海岸还发现了一具被海水冲上岸的女童尸体。据猜测，该名女童年龄5岁左右，来自叙利亚。</p>
+<p>
+这也是今年9月叙利亚难民儿童阿兰·库尔迪(Aylan Kurdi)溺水身亡、遗体被冲刷到土耳其海岸后，发生的又一起难民儿童在爱琴海身亡的事件。根据联合国的数据，2015年，已经有大约65万难民从土耳其坐船前往希腊在爱琴海上的岛屿，从而踏上欧盟的领土。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BA%A2%E8%A1%A3%E7%94%B7%E7%AB%A5%E9%AD%82%E6%96%AD%E5%9C%B0%E4%B8%AD%E6%B5%B7/a-18692115" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">红衣男童魂断地中海</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周四，一张照片在社交媒体上广泛流传：一个小男孩的尸体被海水冲上沙滩。他的家人本想通过蛇头偷渡逃往安全的欧洲，但是却途中丧命。
+(03.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E4%B8%80%E5%BC%A0%E8%AE%A9%E4%BA%BA%E5%8A%A8%E5%AE%B9%E7%9A%84%E7%85%A7%E7%89%87/a-18692143" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：一张让人动容的照片 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>我们展示这个画面，是因为我们感受到了难民的苦难，在紧张的新闻报道工作中，我们在这张图片前停下了脚步。
+(03.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>土耳其扮演关键角色</b></p>
+<p>
+根据一项土耳其与欧盟之间达成的协议，土耳其应当采取措施打击"蛇头"。这些"蛇头"往往让大量难民拥挤在一条破旧的充气橡皮艇内，并且在没有配足救生衣的情况下就让难民仓促上路。欧盟方面将向土耳其提供大约30亿欧元的资金援助，促使后者打击"蛇头"。</p>
+<p>
+德国总统高克(Joachim Gauck)日前则呼吁国际社会应当为境遇悲惨的叙利亚难民付出更多努力。他在参访约旦邻近叙利亚边境的一座难民营时表示，为教育和培训投下的每一分钱，都是防止恐怖主义扩散的有效手段。</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HJQX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：一个前富豪的神秘之死</a>
 </h2>
 <p>
@@ -110,7 +163,7 @@
 </div> 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJFy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国二战老兵出席珍珠港事件74周年纪念</a>
 </h2>
@@ -358,7 +411,7 @@
 目前尚不清楚正式的庭审日期定在哪一天，尚宝军律师表示在周二的庭前会议之后，没有得到相关的消息。但是按照法律程序，法院方面应该最迟在开庭前三天通知辩方律师。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJ5V?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">加州枪击案嫌犯夫妻曾“事先演练”</a>
 </h2>
@@ -780,57 +833,6 @@ BBC表示，布拉特拒绝对相关报道做出回应。</p>
 同样遭到指控的前国际足联副主席之一、来自特立尼达和多巴哥的沃纳（Jack Warner）则指责美国试图通过反腐调查"接管"国际足联，并剥夺卡塔尔和俄罗斯的世界杯主办权。此前有消息称，这两届世界杯的主办权竞争中也出现
 <a href="http://dw.com/zh/%E5%B8%83%E6%8B%89%E7%89%B92018%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E5%86%85%E5%AE%9A%E4%BF%84%E7%BD%97%E6%96%AF%E4%B8%BB%E5%8A%9E/a-18814730">舞弊行为</a>
 。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HIV2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马全国电视讲话：反恐不是对伊斯兰宣战</a>
-</h2>
-<p>
-
-
-
-<p>
-（德国之声中文网）讲话时间不长，只15分钟。54岁的奥巴马总统未提供多少新鲜的信息。简言之，即使在发生了一对穆斯林夫妇在加州的恐袭行为后，他的政府也不计划修订既有的反恐战略。</p>
-<p>
-奥巴马总统在讲话中指出，美国将继续在叙利亚和伊拉克实施空袭，以削弱"伊斯兰国"，并将致力于切断恐怖分子的资金来源。奥巴马总统表示，美国将支持当地武装，在地面打击伊斯兰分子，但"不会派遣美国青年，在外国土地上死亡"。他强调，美国不能再度被牵扯到一场长期战争中去，而"伊斯兰国"所希望的正是这一局面。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18899028/18896672" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18896672_404,00.jpg" alt="USA Kalifornien Schießerei in San Bernardino" title="加州圣贝纳迪奥恐袭事件在美国政坛引发如何反恐新争论"></a>
-<p>加州圣贝纳迪奥恐袭事件在美国政坛引发如何反恐新争论</p>
-</div> 
-<p>
-奥巴马指出，目前已有56个国家参与了美国领导的反恐联盟。他尤其提到了法国和德国。奥巴马称，"我们将摧毁'伊斯兰国'"，保持"强大和明智"。他指出，反恐不是向伊斯兰开战，穆斯林不应被妖魔化，"伊斯兰国"不代表伊斯兰，而只是杀手集团。他强调，拒绝歧视是所有美国人的责任："穆斯林是我们的朋友、邻居、体育英雄，作为战士，他们会不惜为美国捐躯"。奥巴马提醒说，全球范围，多数受难者是穆斯林，"我们必须视穆斯林社区为盟友"，不过，穆斯林社区及其领导人也必须开展铲除伊斯兰恐怖主义劣根的战斗。</p>
-<p>
-<b>共和党不满</b></p>
-<p>
-奥巴马在讲话中首次称上周三发生在加州圣贝纳迪诺（San Bernardino）市的屠杀事件是旨在杀害美国人的"恐怖主义行为"。不过，他同时指出，没有迹象显示，两名作案人是某个境外恐怖组织的成员。</p>
-<p>
-12月2日发生的对圣贝纳迪诺一个社会福利机构进行的恐袭行为中，一对穆斯林夫妇枪杀了14人，后被安全人员击毙。当局将袭击行为定义为恐怖事件，并相信具有伊斯兰主义背景。根据调查人员最新调查结果，这对夫妇显然还计划实施更多袭击。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18899028/18724796" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18724796_404,00.jpg" alt="USA Präsidentschaftswahl Kanditat der Republikaner Donald Trump" title="共和党下届总统热门侯选人竞争者特朗普"></a>
-<p>共和党下届总统热门侯选人竞争者特朗普</p>
-</div>
-<p>奥巴马总统在讲话中指出，这一事件显示，美国正面对恐怖主义威胁的"新阶段"，恐怖分子已转而使用新的暴力方式。</p>
-<p>
-作为此次血案的教训，奥巴马明确表示，必须严格化公民持有武器法。他指出，在美国，危险人物很容易获得枪械，因此，必须加强对武器销售的管制。他指出，"情报机构难以识别每一个潜在的杀手，但我们应该能够做到，使凶手们难以杀人"。</p>
-<p>
-在野的共和党阵营对奥巴马总统的讲话表示强烈不满。有意竞选下届总统的共和党人特朗普（Donald Trump）指责奥巴马拒绝明说这是一场"以极端伊斯兰恐怖主义者为敌的战争"。这位亿万富翁在奥巴马的演讲结束后推文道："就这些？我们需要一位新总统！"</p>
-<p>
-在奥巴马总统的白宫演讲前，共和党阵营就强调必须展开一场反恐辩论，明确表示，美国必须准备打一场新的"战争"，并要求有"一名战争总统"。他们指责现总统在反恐斗争中表现虚弱，低估了恐怖主义的威胁。</p>
-<p>
-<b>多数美国人支持参与地面战</b></p>
-<p>
-据美国有线电视新闻网ＣＮＮ委托进行的一项最新民意调查结果，多数美国人不满意奥巴马总统迄今在反恐问题上的作为，60％的接受调查者同意对奥巴马在恐怖主义问题上的作法的批评，53％的美国公民赞同向伊拉克和叙利亚派遣地面部队，打击"伊斯兰国"恐怖武装，这还是奥巴马执政6年多来的第一次。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>

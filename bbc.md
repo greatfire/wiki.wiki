@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_usa_penis_transplant" target="bbc-mirror">美国医生将为伤兵实施阴茎移植手术</a>
+</h2>
+<p>为帮助受伤士兵，美国医生将展开第一例阴茎移植手术。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_denmark_liutao" target="bbc-mirror">丹麦判盗窃刘涛珠宝嫌犯监禁13日</a>
+</h2>
+<p>涉嫌酒店盗取中国女演员刘涛珠宝的波兰男子被丹麦判处监禁13天。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_iraq_ramadi_is" target="bbc-mirror">伊拉克政府军夺回IS占拉马迪大部</a>
 </h2>
 <p>伊拉克政府军宣称从伊斯兰国手中夺回五月份失守的中部重镇拉马迪大部城区。</p>
@@ -63,7 +75,7 @@
 </h2>
 <p>相比以往的联合国气候大会，巴黎气候大会的一个特点是民间社会参与度空前之高，来自中国的非政府组织在会场内外发挥着积极作用。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_taiwan_election_property_dispute" target="bbc-mirror">国民党副总统参选人王如玄为买卖军宅道歉</a>
 </h2>
@@ -81,7 +93,7 @@
 </h2>
 <p>厅官称被三亚城管“欺负只剩裤衩”事件发生后，这名城管也别急着喊冤。小城管惹不起大厅官，难道老百姓就能惹起你们这些大城管了吗？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_korea_china_fishingboat" target="bbc-mirror">韩国海军开火示警“逼退”中国渔政船</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>英国出生的香港政坛元老杜叶锡恩病逝, 终年102岁，香港各界人士对她的离世表示哀悼。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_china_japan_economy_diplomacy" target="bbc-mirror">中日筹办中断五年的高层次经济对话</a>
-</h2>
-<p>来自日本的消息称，东京与北京正协调中国副总理汪洋出席明年复办的“日中高层次经济对话”。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_beijing_first_red_alert" target="bbc-mirror">北京雾霾：首发红色预警　私企员工照常上班</a>
-</h2>
-<p>中国首都北京首次启动最高级别的雾霾预警，建议学校停课、弹性上班，但私普遍照常上班，一些雇员对BBC中文网表示无奈。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
