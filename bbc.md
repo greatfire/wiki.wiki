@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_trump_condemned" target="bbc-mirror">特朗普“禁穆斯林入境美国”被各方围攻</a>
+</h2>
+<p>有意代表共和党参选美国总统的特朗普因为先前抨击穆斯林的言论而受到党内和党外人士的强烈谴责。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_us_destroyer_test" target="bbc-mirror">美国最大驱逐舰“朱姆沃尔特”号试航</a>
 </h2>
 <p>美国最大型的驱逐舰“朱姆沃尔特”号首次进行试航。预计该舰明年服役。 驱逐舰外型富有未来感，在雷达探测下看似一艘渔船，犹如“隐形”。</p>
@@ -27,13 +33,13 @@
 </h2>
 <p>《独立报》报道一名中国女大学生不满高校教材将同性恋视为病态，将中国教育部告上法庭。 《泰晤士报》说，吃中餐时，配上音乐，会食欲大增。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151208_ukpressreview_china_anti-gay_bias_chinese_taste_music" target="bbc-mirror">英媒：“秋白打官司”·享受中餐要配乐</a>
 </h2>
 <p>《独立报》报道一名中国女大学生不满高校教材将同性恋视为病态，将中国教育部告上法庭。 《泰晤士报》说，吃中餐时，配上音乐，会食欲大增。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_southafrica_bladerunner" target="bbc-mirror">涉嫌杀害女友的南非“刀锋战士”获保释</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>中共中央纪委公布，黑龙江省人大常委会党组书记、副主任盖如垠涉嫌“严重违纪”，目前正接受组织调查。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_taiwan_zhang_ziyi_ruling" target="bbc-mirror">章子怡控壹周刊诽谤　台湾高院宣判败诉</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_us_taiwan_arms_deal" target="bbc-mirror">共和党麦凯恩：美国对台军售公布在即</a>
 </h2>
 <p>主持美国参议院军事委员会的麦凯恩向BBC中文网表示，“被耽搁已久的”新一轮对台军售宣布在即，他并不担心北京抗议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_us_taiwan_arms_deal" target="bbc-mirror">共和党麦凯恩承认美国对台军售公布在即</a>
-</h2>
-<p>主持美国参议院军事委员会的麦凯恩向BBC中文网证实，“被耽搁已久的”新一轮对台军售宣布在即，他并不担心北京抗议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
