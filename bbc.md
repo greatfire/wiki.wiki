@@ -21,7 +21,7 @@
 </h2>
 <p>主持美国参议院军事委员会的麦凯恩向BBC中文网表示，“被耽搁已久的”新一轮对台军售宣布在即，他并不担心北京抗议。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_trump_muslims_ban" target="bbc-mirror">特朗普：美国应该全面禁止穆斯林入境</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>周六在位于伦敦东部的雷顿斯通地铁站内持刀行凶的穆哈伊丁-迈尔，周一被控蓄意谋杀出庭受审。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_turkey_russia" target="bbc-mirror">火箭弹惊魂 土耳其召见俄罗斯大使抗议</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>在今年过去的11个月里，在德国政府注册申请难民庇护的人数已达964574人。据信，德国的难民申请总人数在今年将超过一百万人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_taiwan_ke_junxiong" target="bbc-mirror">台湾影星柯俊雄因肺癌去世</a>
 </h2>
