@@ -62,7 +62,7 @@
 </h2>
 <p>达赖喇嘛是全球化早期的一个标志性人物，但那个民主自由仿佛胜利在望的时代已成历史，达赖喇嘛也已80高龄；追随者不知道，如果他身故不再转世，600万藏人将会怎样。                Christian Charisius/DPA, via AFP — Getty Images                                在6月的一个湿漉漉的周日，格拉斯顿伯里当代表演艺术节(Glastonbury Festival)上，上10万人突然齐声高唱《生日快乐》。舞台上，第十四世达赖喇嘛丹增嘉措(Tenzin Gyatso)，紧紧握着身旁的派蒂·史密斯(Patti Smith)...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20151207/t07underwear/" target="nyt-mirror">近500美元一条？奢侈品牌瞄准了男士内裤</a>
 </h2>
