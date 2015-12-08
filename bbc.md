@@ -69,7 +69,7 @@
 </h2>
 <p>此次巴黎气候峰会能否达成一个有约束力的足以控制地球在本世纪升温不超过2摄氏度的协议，到现在仍然是一个未知数。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151207_google_hangout_2015_review" target="bbc-mirror">直播讨论：2015年中国政经外交大盘点</a>
 </h2>
