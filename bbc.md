@@ -21,7 +21,7 @@
 </h2>
 <p>赶科研创业大潮，中台新韩年青人早已参与其中，遥遥领先香港了……</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_paris_attack_ringleader_greece" target="bbc-mirror">巴黎袭击“主谋”曾成功逃过追捕</a>
 </h2>
