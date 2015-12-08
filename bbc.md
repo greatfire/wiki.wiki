@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151208_pic_gallery_moscow" target="bbc-mirror">图辑：莫斯科红场和克里姆林宫</a>
+</h2>
+<p>莫斯科红场除了列宁墓，还有大型购物中心？BBC中文网记者子川带您了解今日俄罗斯。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/12/151208_hk_review_tech_wave" target="bbc-mirror">香港年青人 投入科创大潮正当时</a>
 </h2>
 <p>赶科研创业大潮，中台新韩年青人早已参与其中，遥遥领先香港了……</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>在英美资源集团股价下跌10%之际，该公司宣布出售资产和裁员近三分之二的大规模重组计划。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_trump_condemned" target="bbc-mirror">特朗普“禁穆斯林入境美国”被各方围攻</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151208_fooc_south_korea_history_books" target="bbc-mirror">记者来鸿：真实的谎言—历史教科书之争</a>
 </h2>
 <p>掌握历史就掌握未来？历史真很重要，能激发各种热情，但如何诠释、学习目的何在容易引发争议。韩国、日本等地均出现争夺战。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_china_corruption_heilongjiang" target="bbc-mirror">黑龙江“第三虎”盖如垠接受中纪委调查</a>
-</h2>
-<p>中共中央纪委公布，黑龙江省人大常委会党组书记、副主任盖如垠涉嫌“严重违纪”，目前正接受组织调查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
