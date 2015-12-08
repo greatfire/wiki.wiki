@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_taiwan_zhang_ziyi_ruling" target="bbc-mirror">章子怡控壹周刊诽谤　台湾高院宣判败诉</a>
+</h2>
+<p>中国影星章子怡控告台湾《壹周刊》诽谤案二审，台湾高等法院以《壹周刊》已作出道歉为由，驳回章子怡的上诉。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/12/151208_cr_china_yuan_sdr" target="bbc-mirror">点评中国：加入SDR将使人民币国际化更上一层楼</a>
+</h2>
+<p>中国能源安全研究所所长高志凯：“到2035年前后，拿官方汇率来说，我国经济规模有望可以达到美国的两倍。”</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_hongkong_elsie_tu" target="bbc-mirror">香港政坛元老杜叶锡恩病逝　终年102岁</a>
 </h2>
 <p>英国出生的香港政坛元老杜叶锡恩病逝, 终年102岁，香港各界人士对她的离世表示哀悼。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_iv_taiwan_kmt_eric" target="bbc-mirror">台湾大选专访全文实录：国民党主席朱立伦</a>
 </h2>
 <p>国民党主席、总统候选人朱立伦在台北接受了BBC中文网专访。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151207_vid_marry_blue_sky" target="bbc-mirror">视频：北京将首次启动空气重污染红色预警</a>
-</h2>
-<p>北京跨界艺术家孔宁发起一场“嫁给蓝天”系列行为艺术活动，旨在引起社会，政府的反响，大家一起身体力行积极加入空气污染治理防护活动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_beijing_smog_red_alert" target="bbc-mirror">雾霾持续 北京首次启动重污染红色预警</a>
-</h2>
-<p>北京市应急办发布空气重污染红色预警，全市于12月8日7时至12月10日12时将启动预警措施。 这是北京市首次启动空气重污染红色预警。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
