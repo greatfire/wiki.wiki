@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151208_coc_chengguan" target="bbc-mirror">大家谈中国：老百姓能惹得起城管吗？</a>
+</h2>
+<p>厅官称被三亚城管“欺负只剩裤衩”事件发生后，这名城管也别急着喊冤。小城管惹不起大厅官，难道老百姓就能惹起你们这些大城管了吗？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_korea_china_fishingboat" target="bbc-mirror">韩国海军开火示警“逼退”中国渔政船</a>
 </h2>
 <p>来自韩国的消息说，该国海军在该国西部海域向“越过北方界线”的中国渔政船“进行示警射击”。</p>
@@ -38,6 +44,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/12/151208_cr_china_yuan_sdr" target="bbc-mirror">点评中国：加入SDR将使人民币国际化更上一层楼</a>
 </h2>
 <p>中国能源安全研究所所长高志凯：“到2035年前后，拿官方汇率来说，我国经济规模有望可以达到美国的两倍。”</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_us_singapore_defense" target="bbc-mirror">南海争议：美国在新加坡部署P-8侦察机</a>
+</h2>
+<p>美国首度派遣P-8海神空中侦察机到新加坡驻扎，被视为对中国南海领土议题的最新回应。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_vienna_river_money" target="bbc-mirror">多瑙河惊现大量欧元 奥地利小童忙打捞</a>
 </h2>
 <p>奥地利首都维也纳发现多瑙河河面上出现大量500欧元和100欧元现钞，一名男童跳入河中打捞。警方就此事展开调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_views_climate_change" target="bbc-mirror">观点：全球气候变化与文明转型</a>
-</h2>
-<p>此次巴黎气候峰会能否达成一个有约束力的足以控制地球在本世纪升温不超过2摄氏度的协议，到现在仍然是一个未知数。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151207_google_hangout_2015_review" target="bbc-mirror">直播讨论：2015年中国政经外交大盘点</a>
-</h2>
-<p>世界各地的中国专家学者，对2015年中国政治社会、经济金融、军事外交等领域发生的重大事件及其意义、影响进行盘点分析。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
