@@ -46,7 +46,7 @@
 据美国之音报道，周一在华盛顿二战纪念碑前也举行了珍珠港事件74周年纪念仪式。文章强调，如今日本是美国的"坚定盟友"。</p>
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJIB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩海军向中国渔政船鸣枪示警</a>
 </h2>
@@ -73,7 +73,7 @@
 该边界曾于1999年、2002年和2009年发生造成人员死亡的朝韩海军冲突事件。</p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJGc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布拉特：后悔未及早卸任</a>
 </h2>
@@ -263,7 +263,7 @@
 目前尚不清楚正式的庭审日期定在哪一天，尚宝军律师表示在周二的庭前会议之后，没有得到相关的消息。但是按照法律程序，法院方面应该最迟在开庭前三天通知辩方律师。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJ5V?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">加州枪击案嫌犯夫妻曾“事先演练”</a>
 </h2>
