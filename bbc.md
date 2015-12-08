@@ -63,7 +63,7 @@
 </h2>
 <p>奥地利首都维也纳发现多瑙河河面上出现大量500欧元和100欧元现钞，一名男童跳入河中打捞。警方就此事展开调查。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_views_climate_change" target="bbc-mirror">观点：全球气候变化与文明转型</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>以美国为首的多国部队否认对“伊斯兰国”盘踞地点发动的空袭造成叙利亚政府军的死伤。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_iv_taiwan_kmt_eric" target="bbc-mirror">台湾大选专访全文实录：国民党主席朱立伦</a>
 </h2>
