@@ -174,7 +174,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HIWz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国人钟情越野 中国人喜欢电动</a>
 </h2>
@@ -206,7 +206,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HIb4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北约不考虑派地面部队打击IS</a>
 </h2>
