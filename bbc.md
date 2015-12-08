@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_us_taiwan_arms_deal" target="bbc-mirror">共和党麦凯恩：美国对台军售公布在即</a>
+</h2>
+<p>主持美国参议院军事委员会的麦凯恩向BBC中文网表示，“被耽搁已久的”新一轮对台军售宣布在即，他并不担心北京抗议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_trump_muslims_ban" target="bbc-mirror">特朗普：美国应该全面禁止穆斯林入境</a>
 </h2>
 <p>美国共和党总统候选人唐纳德·特朗普呼吁，“暂时但全面”禁止穆斯林进入美国。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>在今年过去的11个月里，在德国政府注册申请难民庇护的人数已达964574人。据信，德国的难民申请总人数在今年将超过一百万人。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_taiwan_ke_junxiong" target="bbc-mirror">台湾影星柯俊雄因肺癌去世</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_turkey_iraq_troops" target="bbc-mirror">土耳其称在伊拉克驻军是“提供协助”</a>
 </h2>
 <p>土耳其外交部说，该国军队之所以会出现在伊拉克境内是因为他们“有责任”协助伊拉克武装力量对抗伊斯兰国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151207_xu_ming_death_reaction" target="bbc-mirror">薄熙来金主徐明“狱中病逝”引各方揣测</a>
-</h2>
-<p>与中共前重庆市委书记薄熙来往来密切的中国前实德集团、实德俱乐部董事长徐明在狱中“因病去世”的消息引发中国网民议论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
