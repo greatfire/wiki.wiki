@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151208_ukpressreview_china_anti-gay_bias_chinese_taste_music" target="bbc-mirror">英媒：“秋白打官司”·享受中餐要配乐</a>
+</h2>
+<p>《独立报》报道一名中国女大学生不满高校教材将同性恋视为病态，将中国教育部告上法庭。 《泰晤士报》说，吃中餐时，配上音乐，会食欲大增。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_southafrica_bladerunner" target="bbc-mirror">涉嫌杀害女友的南非“刀锋战士”获保释</a>
 </h2>
 <p>南非短跑选手，绰号“刀锋战士”的皮斯托瑞斯获得法庭准予在判刑前暂时保释，他涉嫌在2013年杀害他的女友。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151207_trump_muslims_ban" target="bbc-mirror">特朗普：美国应该全面禁止穆斯林入境</a>
 </h2>
 <p>美国共和党总统候选人唐纳德·特朗普呼吁，“暂时但全面”禁止穆斯林进入美国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151207_uk_leytonstone_stabbings" target="bbc-mirror">伦敦地铁站持刀行凶者出庭受审</a>
-</h2>
-<p>周六在位于伦敦东部的雷顿斯通地铁站内持刀行凶的穆哈伊丁-迈尔，周一被控蓄意谋杀出庭受审。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
