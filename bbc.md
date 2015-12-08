@@ -69,7 +69,7 @@
 </h2>
 <p>美国首度派遣P-8海神空中侦察机到新加坡驻扎，被视为对中国南海领土议题的最新回应。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_hongkong_elsie_tu" target="bbc-mirror">香港政坛元老杜叶锡恩病逝　终年102岁</a>
 </h2>
