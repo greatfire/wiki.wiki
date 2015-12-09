@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_un_china_torture" target="bbc-mirror">联合国人权组织呼吁中国停止酷刑虐待囚犯</a>
+</h2>
+<p>联合国一人权观察机构说，中国的警察局和监狱里酷刑虐待在押者的现象普遍，呼吁立即停止这种行为并关闭它所称的“黑牢”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151209_press_review" target="bbc-mirror">英媒：朝鲜美女乐团访华意在修补关系</a>
 </h2>
 <p>《每日电讯报》报道，朝鲜牡丹峰美女素颜乐团将首次进行国际巡回演出，试图修补与北京的关系。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_usa_visa_waiver" target="bbc-mirror">美国众议院投票通过收紧免签政策</a>
 </h2>
 <p>在巴黎连环袭击影响下，美国众议院表决通过收紧免签证政策，不容许近年到访过伊拉克和叙利亚的人士免签入境。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_trump_pentagon_threat" target="bbc-mirror">五角大楼：特朗普讲话威胁国家安全</a>
-</h2>
-<p>五角大楼新闻发言人批评特朗普的禁止穆斯林入境讲话有助伊斯兰国政治宣传。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
