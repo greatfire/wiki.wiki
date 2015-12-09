@@ -21,7 +21,7 @@
 </h2>
 <p>雾霾又来了，北京拉响红色警报。德里能有一拼，冬天也成了雾都。原来的蓝天保卫战为什么没打赢？今后希望有多大？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_beijing_air_pollution" target="bbc-mirror">北京雾霾红色预警进入第二天　明日有望改善</a>
 </h2>
