@@ -129,7 +129,7 @@
 </h2>
 <p>北京启动空气重污染红色预警进入第二天，预期即将抵达京津冀地区的冷空气将让雾霾情况有所改善。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_australia_bitcoin" target="bbc-mirror">澳警方以税务局令搜查比特币疑似发明者住所</a>
 </h2>
