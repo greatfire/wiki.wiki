@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_cluster_taiwan_eric-chu_iv_vid" target="bbc-mirror">视频专辑：专访国民党主席朱立伦</a>
+</h2>
+<p>台湾总统大选前夕，BBC中文总监李文在台北专访国民党主席，总统候选人朱立伦，谈论选举、个人诚信、两岸关系、美台关系、国际关系等问题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_time_merkel_person" target="bbc-mirror">默克尔当选《时代》周刊年度风云人物</a>
 </h2>
 <p>美国《时代》周刊宣布年度风云人物为德国总理默克尔，赞扬她在欧洲主权债、难民和移民、及俄罗斯干预乌克兰等危机期间所展现的领导能力。</p>
@@ -117,7 +123,7 @@
 </h2>
 <p>澳大利亚警方以税务局的搜查令突袭一名男子的住所，一天前他被媒体指是虚拟货币“比特币”（Bitcoin）的发明者。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_explainer_taiwan_military_housing" target="bbc-mirror">台湾大选：为什么王如玄买卖军宅招致批评？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151209_vid_china_smog" target="bbc-mirror">视频：北京人在“红色”雾霾下的日子</a>
 </h2>
 <p>北京仍受严重雾霾影响，“红色预警”仍然生效。BBC中国总编辑凯瑞看看北京居民如何过日子。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_venezuela_election_results" target="bbc-mirror">委内瑞拉选举当局确认反对派大捷</a>
-</h2>
-<p>委内瑞拉选举管理当局公布国会选举最终结果，证实反对派取得三分之二多数，能有效左右政局。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
