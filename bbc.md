@@ -51,7 +51,7 @@
 </h2>
 <p>周三中国互联网主管官员鲁炜坚决为中国严格管理互联网作辩护，他说北京为了网络自由有必要审查那些非法内容。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_cluster_taiwan_eric-chu_iv_vid" target="bbc-mirror">视频专辑：专访国民党主席朱立伦</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>美国《时代》周刊宣布年度风云人物为德国总理默克尔，赞扬她在欧洲主权债、难民和移民、及俄罗斯干预乌克兰等危机期间所展现的领导能力。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_un_china_torture" target="bbc-mirror">联合国人权组织呼吁中国停止酷刑虐待囚犯</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>中国铁路部门近日启动2016年“春运”订票工作，但其网络订票服务的图片验证让无数旅客感到沮丧。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151209_press_review" target="bbc-mirror">英媒：朝鲜美女乐团访华意在修补关系</a>
 </h2>
