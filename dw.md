@@ -35,7 +35,7 @@
 
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HKRa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德防长拒绝向巴基斯坦提供武器</a>
 </h2>
@@ -66,7 +66,7 @@
 据法新社报道，在塔利班武装对坎大哈机场发动的袭击中，至少有37人死亡。据阿富汗国防部周三透露，另外还有35人受伤。有九名袭击者被击毙，一人受伤，另外一人面对阿富汗安全力量仍在负隅顽抗。</p>
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HKRI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众“尾气门”受影响汽车锐减</a>
 </h2>
@@ -114,7 +114,7 @@
 上周，大众一名发言人已表示，可能受影响的汽车数量有所减少。对消费者而言，主要的担心是可能承担额外的税费。据《法兰克福汇报》报道，二氧化碳排放数值的偏差也相当轻微：一些汽车仅差0.1克，还有一些汽车最多达到每公里排放4克二氧化碳。这些偏差在容许的范围之内。</p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJrJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">NSU案主犯声称自己只“在道德上有所亏欠”</a>
 </h2>
