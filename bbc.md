@@ -51,7 +51,7 @@
 </h2>
 <p>上个月的巴黎袭击中在巴塔克兰剧院自爆身亡的第三名袭击者的身份已经被警方查明。他曾在2013年与一组激进穆斯林青年去过叙利亚。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151209_coc_tu_youyou" target="bbc-mirror">大家谈中国：从屠呦呦获奖看中西医之争</a>
 </h2>

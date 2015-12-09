@@ -17,6 +17,47 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HJrJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">NSU案主犯声称自己只“在道德上有所亏欠”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）慕尼黑法院开庭审理"国家社会主义地下党"（NSU）涉及的连环凶杀案中，该案件主要犯罪嫌疑人恰培（Beate Zschäpe）否认自己直接参与了这一系列杀人案。她在慕尼黑高级法院出庭时，代理律师格拉瑟尔（Mathias Grasel）宣读声明时说："我既没有参加（凶杀案）的准备工作又没有参与实施行动。"</p>
+<p>
+恰培称，她是事后才从同党伯恩哈特（Uwe Böhnhardt）和蒙德洛斯（Uwe Mundlos）两人那里得知事情原委，但是她没有足够的勇气去自首。</p>
+<p>
+这差不多是案件审理近250天以来恰培首次提交自己的证词。</p>
+<p>
+恰培说，伯恩哈特和蒙德洛斯在制造了第一起杀人案件--2000年9月在纽伦堡杀害了土耳其花店老板西蒙塞克（Enver Simsek）3个月后，才将此事告诉她。她说，这件事令她大吃一惊。</p>
+<p>
+恰培委托律师格拉瑟尔交待称，2007年，伯恩哈特和蒙德洛斯杀害女警察科瑟维特（Michèle Kiesewetter)是为了抢夺警察的配枪。恰培说，这二人对自己的武器不满意。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18904253/18903456" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18903456_401,00.jpg" alt="Deutschland NSU Prozess Zschäpe mit Verteidiger Grasel" title="恰培和律师格拉瑟尔"></a>
+<p>恰培和律师格拉瑟尔</p>
+</div> 
+<p>
+女警察科瑟维特被害的原因至今都未查清。</p>
+<p>
+恰培同样还否认了自己加入过"国家社会主义地下党"。她声称，"国家社会主义地下党"是蒙德洛斯编造出来的。</p>
+<p>
+在法庭上，恰培在委托代理律师宣读的声明中对"伯恩哈特和蒙德洛斯犯下的罪行"表示"真挚的歉意"。她感觉自己"在道德上有所亏欠"。</p>
+<p>
+<b>悲惨的童年</b></p>
+<p>
+据调查，恰培、伯恩哈特和蒙德洛斯3个极端分子于1998年暗中组建了"国家社会主义地下党"。一直到2011年伯恩哈特和蒙德洛斯死亡之前，这个小组除了抢劫了一家银行，还杀害了9个外国人（希腊人和土耳其人）以及一名德国警察。另外警方怀疑这三人还曾制造作两次炸弹袭击案件以及15次抢劫。恰培作为涉案人之一被检方起诉。</p>
+<p>
+今天在法庭上，恰培的律师宣读的委托声明中称，恰培的童年十分不幸，母亲酗酒。两德统一后母亲失业了。后来她认识了伯恩哈特和蒙德洛斯。与伯恩哈特的相识改变了恰培的交友圈子。她说，伯恩哈特德朋友带有"明显的民族主义观念和意识"，行为举止也都是如此。</p>
+<p>
+恰培在法庭上看起来状态放松，甚至面带微笑。她还允许无数记者在开庭前冲着她拍照。</p>
+<p>
+针对恰培和"国家社会主义地下党"的另外4名涉案帮凶的刑事诉讼被看作是德国历史上最耸人听闻也是规模最大的案件。观察人士猜测，该案件可能会于2016年春天宣判。</p>
+</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HJfW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"占中"被殴涉事人否认袭警和阻差办公</a>
 </h2>
 <p>
@@ -175,7 +216,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJbR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">11月中国CPI同比增长1.5%</a>
 </h2>
@@ -699,77 +740,6 @@ rechts
 近来数月，南中国海紧张程度加剧。美军向争议海域派遣多艘战舰和一架军机，以强调航行自由的国际准则。北京称相关举动为非法。</p>
 <p>
 经由南中国海航路的海事贸易金额每年约为5万亿美元。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HJ2Y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国11月贸易继续下跌 内外需仍然疲软</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国对外贸易在今年11月出现了连续第九个月的持续下降。据德新社援引中国官方媒体报道，海关数据显示，11月份贸易总额与去年同期相比下跌4.5%，降至2.16万亿元人民币。</p>
-<p>
-根据中国海关总署的统计，11月的出口降至1.25万亿元，跌幅为3.7%；进口则降至9100万亿元，跌幅为5.6%。贸易顺差为3431亿元，扩大2%。</p>
-<p>
-今年前11个月的贸易总额比去年同期降低了7.8%，为22万亿元人民币，其中包括出口12.7万亿元，跌幅2.2%；进口为9.4万亿元，跌幅14.4%。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E4%B8%9A%E8%BF%9E%E7%BB%AD%E4%B8%89%E6%9C%88%E6%94%B6%E7%BC%A9/a-18819834" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国制造业连续三月收缩</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据中国统计局公布的消息，中国10月份的制造业采购经理指数（PMI）为49.8%。与9月持平。这是制造业连续第三个月处于收缩状态，令外界担心中国经济放缓幅度超过官方公布的数字。 (01.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%E5%88%9B%E5%85%AD%E5%B9%B4%E6%9D%A5%E6%9C%80%E4%BD%8E%E6%B0%B4%E5%B9%B3/a-18790342" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国第三季度经济增长创六年来最低水平</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国公布的最新统计数据显示，今年第三季度国内生产总值（GDP）同比增长6.9%，是2009年初全球经济衰退以来的最低水准。 (19.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%A4%96%E8%B4%B8%E7%BB%AD%E5%91%88%E5%BC%B1%E5%8A%BF/a-18699549" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国外贸续呈弱势</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>官方公布的最新统计数字显示，中国对外贸易形势严峻程度超预期，上个月，进出口数字均大幅下降。
-(08.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/7%E6%9C%88%E6%95%B0%E6%8D%AE%E8%B5%B0%E4%BD%8E-%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF7%E6%88%96%E9%9A%BE%E4%BF%9D/a-18642537" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">7月数据走低 中国经济增长7%或难保</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>7月，中国工业产出、投资和零售额均走低。北京面临更大压力，采取措施提振经济。 (12.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>澳新银行（ANZ）周二分析认为，进口的持续锐减显示国内需求仍然维持疲弱。</p>
-<p>
-<b>世界市场需求疲软</b></p>
-<p>
-"总体的状况并没有发生什么改变。美国经济状况尚可，但是新兴市场所面对的困难的确很大"，香港大和资本市场（Daiwa Capital Markets）亚洲经济学家赖志文（Kevin Lai） 对路透社表示。</p>
-<p>
-在今年前11个月中，中国与其最大的贸易伙伴--欧盟之间的贸易总额达到3.16万亿元人民币，比去年同期下降7.7%。而与第二大贸易伙伴美国的双边贸易总额则不降反升，达到3.15万亿元，增幅为1.9%。</p>
-<p>
-私营企业的对外贸易额在今年前11个月的总额达到8.11万亿元人民币，比去年同期下降1.8%，在中国贸易总量中所占的比例为36.7%。</p>
-<p>
-在同样的时间段内，国有企业外贸额则暴跌至3.65万亿元，同比跌幅达到12.9%，目前占全国总贸易额的16.5%。</p>
-<p>
-分析人士认为，中国目前正在为完成2015年7%的经济增长目标而进行艰难的挣扎，尽管投资的增长仍然迟缓，出口也在持续下跌。</p>
-<p>
-据猜测，由于这个全球第二大国民经济体的增长不断减弱所引发的担忧日益严重，中国政府可能还会继续推出财政刺激政策，以拉动经济景气。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
