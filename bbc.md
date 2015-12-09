@@ -51,7 +51,7 @@
 </h2>
 <p>中国河南法院以受贿罪一审判处湖北省原副省长郭有明15年有期徒刑，郭有明据报服判不上诉。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_usa_visa_waiver" target="bbc-mirror">美国众议院投票通过收紧免签政策</a>
 </h2>
