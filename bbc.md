@@ -27,7 +27,7 @@
 </h2>
 <p>联合国一人权观察机构说，中国的警察局和监狱里酷刑虐待在押者的现象普遍，呼吁立即停止这种行为并关闭它所称的“黑牢”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151209_press_review" target="bbc-mirror">英媒：朝鲜美女乐团访华意在修补关系</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>上个月的巴黎袭击中在巴塔克兰剧院自爆身亡的第三名袭击者的身份已经被警方查明。他曾在2013年与一组激进穆斯林青年去过叙利亚。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151209_coc_tu_youyou" target="bbc-mirror">大家谈中国：从屠呦呦获奖看中西医之争</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>中国河南法院以受贿罪一审判处湖北省原副省长郭有明15年有期徒刑，郭有明据报服判不上诉。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_usa_visa_waiver" target="bbc-mirror">美国众议院投票通过收紧免签政策</a>
 </h2>
