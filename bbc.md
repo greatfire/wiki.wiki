@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_china_train_ticket_app" target="bbc-mirror">中国铁路订票软件图片验证难倒春运旅客</a>
+</h2>
+<p>中国铁路部门近日启动2016年“春运”订票工作，但其网络订票服务的图片验证让无数旅客感到沮丧。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151209_press_review" target="bbc-mirror">英媒：朝鲜美女乐团访华意在修补关系</a>
 </h2>
 <p>《每日电讯报》报道，朝鲜牡丹峰美女素颜乐团将首次进行国际巡回演出，试图修补与北京的关系。</p>
@@ -46,6 +52,12 @@
 <p>世界银行说，亚洲的人口老龄化速度超过世界任何其他地区，养老金制度改革迫在眉睫。</p>
 <p>
 	<small> ============== 6小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151209_railway_app_12306" target="bbc-mirror">视频：BBC记者实测中国铁路12306图片验证</a>
+</h2>
+<p>中国铁路网络订票服务的图片验证遭到了很多用户的诟病。BBC中文网记者实测有关手机客户端。</p>
+<p>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_taiwan_mainland_students" target="bbc-mirror">大陆律师发公开信促台给予陆生健保</a>
 </h2>
@@ -75,7 +87,7 @@
 </h2>
 <p>今年84岁的中国著名女药学家屠呦呦成为2015年诺贝尔医学奖的得主之一，她也是有史以来获得诺贝尔医学奖的第12位女性。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_china_lawyer_trial" target="bbc-mirror">《环球时报》批评西方妄议浦志强案</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_venezuela_election_results" target="bbc-mirror">委内瑞拉选举当局确认反对派大捷</a>
 </h2>
 <p>委内瑞拉选举管理当局公布国会选举最终结果，证实反对派取得三分之二多数，能有效左右政局。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_china_corruption_hubei" target="bbc-mirror">中国反腐败：湖北原副省长郭有明判囚15年</a>
-</h2>
-<p>中国河南法院以受贿罪一审判处湖北省原副省长郭有明15年有期徒刑，郭有明据报服判不上诉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_usa_visa_waiver" target="bbc-mirror">美国众议院投票通过收紧免签政策</a>
-</h2>
-<p>在巴黎连环袭击影响下，美国众议院表决通过收紧免签证政策，不容许近年到访过伊拉克和叙利亚的人士免签入境。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
