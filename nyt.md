@@ -44,7 +44,7 @@
 </h2>
 <p>新数据显示全球排放量或已近极值，今年有望下降。但专家对未来仍持谨慎态度，认为随着中国经济转好，印度燃煤量大增，全球碳排放可能重新增长。                China Stringer Network/Reuters                本周一，因为室外雾霾太严重，北京的学生在教室里做运动。新的数据显示，工业温室气体排放量有望在2015年出现下降。                                    Carlos Barria/Reuters                    中国甘肃的风电站。中国政府承诺，其排放量将在2030年左右停止增长。    ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151209/c08iht-green-scooter/" target="nyt-mirror">机车界的“特斯拉”？台湾电机车实践能源创新</a>
 </h2>
