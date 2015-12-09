@@ -17,6 +17,54 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HKRI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众“尾气门”受影响汽车锐减</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9F%B4%E6%B2%B9%E9%97%A8%E4%B8%91%E9%97%BB%E8%BF%AB%E4%BD%BF%E5%A4%A7%E4%BC%97%E5%87%8F%E5%B0%91%E6%8A%95%E8%B5%84/a-18863822" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“柴油门”丑闻迫使大众减少投资</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据知情者报料，德国大众汽车公司尾气检测作假丑闻也使一些零部件供应商受到波及。其中的罗伯特·博世（Robert Bosch）公司已经成为美国的调查对象。
+(20.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B0%BE%E6%B0%94%E9%97%A8%E8%AE%A9%E5%A4%A7%E4%BC%97%E5%87%BA%E7%8E%B0%E5%AD%A3%E5%BA%A6%E8%B4%A2%E6%94%BF%E6%8D%9F%E5%A4%B1/a-18812702" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“尾气门”让大众出现季度财政损失</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>大众公司因尾气门出现季度损失，这是15年来的第一次。主要原因是为召回问题汽车而冻结的高达67亿欧元的资金。 (28.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%87%8D%E5%8E%8B%E4%B9%8B%E4%B8%8B-%E6%96%87%E5%BE%B7%E6%81%A9%E5%91%8A%E5%88%AB%E4%BF%9D%E6%97%B6%E6%8D%B7%E9%A2%86%E5%AF%BC%E8%81%8C%E5%8A%A1/a-18789083" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">重压之下 文德恩告别保时捷领导职务</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>伴随着大众“柴油门”丑闻的发酵，前总裁文德恩不得不告别大众王国又一领导岗位：自10月31日起，他将卸任保时捷汽车控股公司董事会主席职务。
+(17.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>（德国之声中文网）据《法兰克福汇报》报道，大众汽车尾气中二氧化碳排放数值的错误影响小于预期。德国机动车辆管理局、交通部及大众公司进行了联合调查，发现相关错误对消费者的影响微乎其微。</p>
+<p>
+此前，大众曾预计二氧化碳排放数值错误将带来20亿欧元的费用。11月3日，大众曾宣布，有80万辆汽车可能受到影响。如今，据《法兰克福汇报》报道，联合调查发现，受影响的汽车仅有36000辆。</p>
+<p>
+上周，大众一名发言人已表示，可能受影响的汽车数量有所减少。对消费者而言，主要的担心是可能承担额外的税费。据《法兰克福汇报》报道，二氧化碳排放数值的偏差也相当轻微：一些汽车仅差0.1克，还有一些汽车最多达到每公里排放4克二氧化碳。这些偏差在容许的范围之内。</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HJrJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">NSU案主犯声称自己只“在道德上有所亏欠”</a>
 </h2>
 <p>
@@ -682,64 +730,6 @@ rechts
 <p>
 按照幸存者描述，此后法鲁克与同事发生争执，并提前离开。之后两人携带自动步枪等武器返回，并向人群开火，造成14人死亡，21人受伤。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HJ4P?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新加坡首次同意部署美国侦察机</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）P8波塞冬侦察机将于2015年12月7日-14日在新加坡部署。新加坡国防部声明称，此举有助于推动地区军事力量的相互合作，为地区人道主义和救灾行动以及海事安全提供及时的支持。</p>
-<p>
-此次部署的P8侦察机数量尚不明确。</p>
-<p>
-与新加坡达成的此项协议将加强美国在南中国海附近地区的空中力量。目前，美国P8侦察机已从菲律宾和日本执行任务。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%8F%AF%E8%83%BD%E4%B8%BA%E5%8D%97%E4%B8%AD%E5%9B%BD%E6%B5%B7%E8%AF%89%E8%AE%BC%E4%BB%98%E5%87%BA%E5%9B%BD%E9%99%85%E4%BB%A3%E4%BB%B7/a-18888835" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国可能为南中国海诉讼付出国际代价？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周二，中国外交部重申，中国不会参与也不会接受海牙常设仲裁法院就菲律宾提出的诉讼作出的任何裁决。但专家认为，这一诉讼将让北京受到更大的外交和法律压力。 (02.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BA%89%E8%AE%AE%E6%9C%AA%E5%AE%9A-%E6%9D%8E%E5%85%8B%E5%BC%BA%E8%AE%BF%E5%A4%A7%E9%A9%AC%E6%8A%9B%E6%A9%84%E6%A6%84%E6%9E%9D/a-18872214" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海争议未定 李克强访大马“抛橄榄枝”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国总理李克强在访问马来西亚期间释放大量经济“利好”讯息，媒体评述认为，除了加强双边经贸关系之外，中国此举也旨在减少因南中国海主权争议而引发的地区紧张关系。 (24.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%BC%BA%E5%8A%BF%E4%B8%AD%E5%9B%BD%E9%81%AD%E9%81%87%E7%BE%8E%E5%9B%BD%E6%88%98%E8%88%B0%E5%A4%96%E4%BA%A4/a-18863127" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：强势中国遭遇美国战舰外交</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德语媒体周四继续关注APEC上的中美。《法兰克福汇报》认为，中国在南海问题上打错了算盘；《新苏黎世报》则写道，APEC主题原是关于自由贸易和一体化，但也越来越多关系着该地区的力量制衡。 (19.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>新加坡国立大学政治学助理教授庄嘉颖（Ja lan Chong）博士认为："从运作上讲，美国侦察机从新加坡执行任务意味着，美国对南中国海南部地区的覆盖能力增强。"</p>
-<p>
-此外，庄嘉颖认为，新加坡多年来的战略一直是让大国共同参与东南亚事务，其中也特别包括美国。他认为，美军在新加坡的立足，也促使美国更积极地参与该地区事务。</p>
-<p>
-此次侦察机部署乃为新加坡国防部长黄永宏与美国国防部长阿什顿周一（12月7日）在华盛顿签署的军事合作协议的部分内容。</p>
-<p>
-相关协议首次涵盖网络防御及生物安全领域。</p>
-<p>
-近来数月，南中国海紧张程度加剧。美军向争议海域派遣多艘战舰和一架军机，以强调航行自由的国际准则。北京称相关举动为非法。</p>
-<p>
-经由南中国海航路的海事贸易金额每年约为5万亿美元。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
