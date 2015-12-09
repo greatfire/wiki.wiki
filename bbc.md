@@ -111,7 +111,7 @@
 </h2>
 <p>委内瑞拉选举管理当局公布国会选举最终结果，证实反对派取得三分之二多数，能有效左右政局。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_china_corruption_hubei" target="bbc-mirror">中国反腐败：湖北原副省长郭有明判囚15年</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>在巴黎连环袭击影响下，美国众议院表决通过收紧免签证政策，不容许近年到访过伊拉克和叙利亚的人士免签入境。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_trump_pentagon_threat" target="bbc-mirror">五角大楼：特朗普讲话威胁国家安全</a>
 </h2>
