@@ -21,11 +21,17 @@
 </h2>
 <p>《每日电讯报》报道，朝鲜牡丹峰美女素颜乐团将首次进行国际巡回演出，试图修补与北京的关系。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_paris_climate_8" target="bbc-mirror">巴黎气候会：基础四国团结一致“向钱看”</a>
 </h2>
 <p>在巴黎气候大会上，中国、印度、巴西和南非“基础四国”的代表发布联合声明，强调团结一致，敦促发达国家兑现每年1000亿美元的资金承诺。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_asia_aging_population" target="bbc-mirror">亚洲人口老龄化速度最快 改革迫在眉睫</a>
+</h2>
+<p>世界银行说，亚洲的人口老龄化速度超过世界任何其他地区，养老金制度改革迫在眉睫。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>台湾国税局表示已收到具名举报，将调查国民党副总统候选人王如玄的军宅买卖是否涉及逃漏税。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151209_fooc_delhi_air_pollution" target="bbc-mirror">记者来鸿：不输北京—说说德里“毒气室”</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>中国河南法院以受贿罪一审判处湖北省原副省长郭有明15年有期徒刑，郭有明据报服判不上诉。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_usa_visa_waiver" target="bbc-mirror">美国众议院投票通过收紧免签政策</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_syria_russia_sub" target="bbc-mirror">俄军尝试潜基巡航导弹打击伊斯兰国</a>
 </h2>
 <p>俄国军方称，首次从部署在地中海的基洛潜艇发射巡航导弹，打击伊斯兰国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151208_pic_gallery_moscow" target="bbc-mirror">图辑：莫斯科红场和克里姆林宫</a>
-</h2>
-<p>莫斯科红场除了列宁墓，还有大型购物中心？BBC中文网记者子川带您了解今日俄罗斯。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
