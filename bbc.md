@@ -33,7 +33,7 @@
 </h2>
 <p>世界银行说，亚洲的人口老龄化速度超过世界任何其他地区，养老金制度改革迫在眉睫。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_taiwan_mainland_students" target="bbc-mirror">大陆律师发公开信促台给予陆生健保</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>马来西亚首都吉隆坡国际机场上，三架波音飞机已经停泊了一年。机场当局在报纸上刊登寻主启事。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/12/151209_focusonchina_terrorism_ethnic_repression" target="bbc-mirror">透视中国：中国在进行反恐还是民族镇压？</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>北京启动空气重污染红色预警进入第二天，预期即将抵达京津冀地区的冷空气将让雾霾情况有所改善。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_australia_bitcoin" target="bbc-mirror">澳警方以税务局令搜查比特币疑似发明者住所</a>
 </h2>
