@@ -33,7 +33,7 @@
 </h2>
 <p>中国媒体周三报道，上海海关发现12万只据称是美国3M公司制造的假口罩。这是今年起上海在打击假冒侵权行为中查获的第30起侵权案。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_us_shootings_couple_radicalised" target="bbc-mirror">美加州枪击案：两名疑犯早有“极端化”倾向</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>联合国一人权观察机构说，中国的警察局和监狱里酷刑虐待在押者的现象普遍，呼吁立即停止这种行为并关闭它所称的“黑牢”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_china_train_ticket_app" target="bbc-mirror">中国铁路订票软件图片验证难倒春运旅客</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>《每日电讯报》报道，朝鲜牡丹峰美女素颜乐团将首次进行国际巡回演出，试图修补与北京的关系。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_paris_climate_8" target="bbc-mirror">巴黎气候会：基础四国团结一致“向钱看”</a>
 </h2>
