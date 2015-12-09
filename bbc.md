@@ -21,7 +21,7 @@
 </h2>
 <p>北京仍受严重雾霾影响，“红色预警”仍然生效。BBC中国总编辑凯瑞看看北京居民如何过日子。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_china_corruption_hubei" target="bbc-mirror">中国反腐败：湖北原副省长郭有明判囚15年</a>
 </h2>
