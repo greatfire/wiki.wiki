@@ -35,7 +35,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HKRa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德防长拒绝向巴基斯坦提供武器</a>
 </h2>
@@ -66,7 +66,7 @@
 据法新社报道，在塔利班武装对坎大哈机场发动的袭击中，至少有37人死亡。据阿富汗国防部周三透露，另外还有35人受伤。有九名袭击者被击毙，一人受伤，另外一人面对阿富汗安全力量仍在负隅顽抗。</p>
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HKRI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众“尾气门”受影响汽车锐减</a>
 </h2>
@@ -193,7 +193,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJgt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸新股市开张</a>
 </h2>

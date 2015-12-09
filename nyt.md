@@ -40,6 +40,24 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/people/20151209/tc09xuzhiyuan/" target="nyt-mirror">许知远：把创业热情转变成社会重建</a>
+</h2>
+<p>正在创作《梁启超传》的许知远看来，梁启超的巨大影响力不仅来源于他的思考与写作，也来自与新技术与商业的结合。启蒙总是依赖组织与技术，这或许可以理解为他创业的初衷。                CFP                许知远                                    CFP                                                            -                    9月出版的英文著作《Paper Tiger：Inside the Real China》收录了许知远自2007年在境外媒体上...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151209/t09iht-reyburn/" target="nyt-mirror">半路杀出个“程咬金”，达芬奇疑作迷雾重重</a>
+</h2>
+<p>加拿大收藏家席尔瓦曼一直说服艺术界，自己手上的贵族女子肖像是达·芬奇的真迹。但近日，因伪造艺术品入狱的英国人格林哈尔称自己才是作者，持续多年的争议进一步升级。                    Pascal Cotte/Lumière Technology                    专家们就这幅命名为《美丽的公主》的画作是否出自列奥纳多之手，有着不同的意见。                    对于买卖和收藏古老艺术品的人们来说，发掘著名大师的未知作品堪称鼓舞人心的梦想，而最有名的大师恐怕莫过于列奥纳多·达·芬奇(Leonardo da Vinci)了。八年来，现居巴黎的加拿...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151207/t09transplant/" target="nyt-mirror">帮助伤残军人，美推出阴茎移植术</a>
+</h2>
+<p>医学期刊上仅报道过两例阴茎移植术：2006年中国的一例失败了，去年南非的一例取得了成功，还当上了父亲。目前，该手术仅面向战争中受伤的男性。变性者不能进行该手术。                Lexey Swall for The New York Times                左起，W·P·安德鲁·李博士、理查德·J·雷代蒂博士和杰拉尔德·布兰达切尔博士本月在巴尔的摩的约翰斯·霍普金斯医院。他们希望在一年内进行美国的第一例阴茎移植手术。                 一年之内，或许是短短几个月之内，一名派驻阿富汗，因炸弹爆炸身受重伤的年轻士兵将接受一项此前从未在美国进行过的手术...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151209/cc09smog-callout/" target="nyt-mirror">雾霾的日子，你是怎么过的？</a>
 </h2>
 <p>雾霾频繁覆盖中国北方。北京启动了红色预警，这还是2013年设立空气质量预警机制以来的第一次。关于雾霾，你有什么想法？欢迎参加我们的问卷调查。                Kevin Frayer/Getty Images                2015年12月8日，重度雾霾笼罩着北京，一名中国女子戴着口罩，另两名女子在拍照。                进入冬季，重度雾霾频繁覆盖中国北方。本周，北京启动了雾霾红色预警，这还是2013年设立空气质量颜色预警机制以来的第一次。关于雾霾，你有什么想法？欢迎告诉我们。下面是我们的问题：- 你怎么看北京启动红色预警？- 雾霾天，你外出戴口罩吗...</p>
@@ -127,24 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/food-wine/20151208/t08stewart/" target="nyt-mirror">Roastery是星巴克的未来？</a>
 </h2>
 <p>星巴克想把Roastery发展成独立的优质品牌，称它是“公司的未来”。在这个被某些评论者称之为咖啡迪士尼乐园的地方，一杯咖啡的售价可能高达10美元。                Sam Hodgson for The New York Times                威廉斯堡北第七街上的星巴克分店副经理安格斯·马克斯韦尔（中）在店里。                27岁的安格斯·马克斯韦尔(Angus Maxwell)在布鲁克林的威廉斯堡工作。他自称“装置艺术和行为艺术家”，是Boom剧团(Boom! Theater Company)的一员。他在西雅图长大，留着胡子，戴着金属镜架...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151208/c08clayman/" target="nyt-mirror">谁是正宗“泥人张”？因政治而分裂的艺匠家族</a>
-</h2>
-<p>民间工艺“泥人张”的品牌1949年以来随着政治环境变化几度沉浮。张氏传人在文革中遭受迫害，80年代以来，又被政府架空，如今成了习近平中国梦的宣传工具。                Sim Chi Yin for The New York Times                这些泥人彩塑采用了中国公认的传统民间艺术风格，出现在了共产党对“中国梦”的宣传活动中。                中国天津——近三年来，与习近平密切相关的宣传行动遍布中国各地的道路、建筑工地、公交车站和火车站。其中最流行一张图是一个胖乎乎的农家女童彩塑，穿着红色外套，下巴搁在弯起的手指上，眼睛向上望。海报和广告牌...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151208/c08dalailama2/" target="nyt-mirror">最后的达赖喇嘛？（二）：肉体与精神的流亡</a>
-</h2>
-<p>流亡中的达赖喇嘛逐渐卸去西藏世俗领袖的角色，转而专注于他的精神与文化使命，超越宗教，接纳世俗，刻意削弱自己的道统权威。他说达赖喇嘛制度已名存实亡。                Raghu Rai/Magnum Photos for The New York Times                                最后的达赖喇嘛？（一）：暮年的偶像 藏人觉得孤立无助是有广泛的历史渊源的。1951年末，当欧洲在亚洲和非洲的很多前殖民地在追求成为民族国家时，中国人民解放军占领了西藏。不久后，毛泽东的巨幅画像出现在了达赖喇嘛在拉萨的宅邸布达拉宫门前。达赖喇嘛历来是藏传佛教格鲁派最有...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151208/c08chinabank3/" target="nyt-mirror">亚投行（三）：挖走美国的盟友</a>
-</h2>
-<p>中国成功的外交活动赢得了英国的支持。这个美国的坚定盟友只是在对外宣布加入亚投行之前24小时知会了美国一声。中国表现的灵活而开放，也始终未放弃美国。                Leon Neal/Agence France-Presse — Getty Images                10月，中国国家主席习近平和英国首相戴维·卡梅伦。英国是中国拉入亚投行的国家之一。                                    Leon Neal/Agence France-Presse — Getty Images                    10月，中国国家...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
