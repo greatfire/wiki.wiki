@@ -28,6 +28,18 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/books/20151208/t08bookfleming/" target="nyt-mirror">那个用黄金打字机创造出007的男人</a>
+</h2>
+<p>不管你是出版业者，还是007的粉丝，《拥有黄金打字机的男人：伊恩·弗莱明关于詹姆斯·邦德的书信集》读来都会让你兴奋。或许，它还是如何成为畅销小说作家的实战手册。                    Patricia Wall/The New York Times                                                            Rex Features via Associated Press                    伊恩·弗莱明。                    伊恩·弗莱明(Ian Fleming)喜欢女人，喜欢开快...</p>
+<p>
+	<small> ============== 9小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151208/t08retro/" target="nyt-mirror">触动世界的“泡泡男孩”</a>
+</h2>
+<p>患有联合免疫缺陷症的“泡泡男孩”维特尔从未触摸过这个世界，但是他短暂的12年的生命给科学界留下了宝贵遗产，医学上的进步让和他一样的病人有了治愈的希望。                The New York Times                大卫·菲利普·维特尔                大卫·菲利普·维特尔(David Phillip Vetter)的墓志铭很恰当地描述了一个事实，“他从未触摸过世界。”他怎么会呢？从他出生后几秒，直到他12岁去世前两周，大卫的整个生活都是在一个又一个塑料泡泡里度过的。触摸世界将在相当短的时间杀死他。即使他在塑料保护膜外的两个星期，也是在医院中徒劳...</p>
+<p>
+	<small> ============== 12小时前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151209/c09dalailama3/" target="nyt-mirror">最后的达赖喇嘛？（三）：两个身份</a>
 </h2>
 <p>达赖喇嘛的一生可以看作是一场漫长而英勇的努力，誓要化解他的两个身份之间的矛盾：一个虔诚的僧侣和一个勉强为之的政客。他的第二个身份很失败。                Raghu Rai/Magnum Photos for The New York Times                                （一）暮年的偶像。（二）肉体与精神的流亡。达赖喇嘛生活在一座守卫森严的院落里，在达兰萨拉(Dharamsala)郊外上城区(McLeod Ganj)的一个小山顶上。外人很少被允许进入他的私人住所，那座两层小楼是他睡觉和冥想的地方。但是外人不难猜测，从那里可以欣赏南部坎格拉山谷...</p>
@@ -46,15 +58,39 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151209/t09lennon/" target="nyt-mirror">约翰·列侬遇刺35周年，小野洋子呼吁禁枪</a>
+</h2>
+<p>约翰·列侬逝世35周年之际，歌迷聚集中央公园歌唱哀悼。小野洋子在Twitter上发布列侬被歌迷枪杀当天戴的血眼镜，呼吁重视美国枪支暴力问题，引发人们热议。                Todd Heisler/The New York Times                美国纽约，中央公园草莓园，约翰·列侬逝世35周年之际，人们悼念这位音乐家。                                                        小野洋子发推文称，1980年12月8日约翰·列侬遇刺身亡后，美国有超过110万人死于枪杀。                      ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151209/t09smog/" target="nyt-mirror">社交网络上的北京“空气末日”众生相</a>
 </h2>
 <p>北京于周二采取紧急措施，以应对首个空气污染“红色预警”，部分市民的生活受到影响。市民和媒体在社交媒体上贴出照片和痛苦的自述，纪录“空气末日”中北京的生活图景。                Kevin Frayer/Getty Images                2015年12月8日，重度雾霾笼罩着北京，一名中国女子戴着口罩，另两名女子在拍照。                                    CCTVNEWS/Twitter                    北京于周二宣布首个空气污染“红色预警”。                               ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151209/cc09israel/" target="nyt-mirror">抹大拉石刻震动圣经考古界（英文）</a>
+</h2>
+<p>以色列出土的抹大拉石成为圣经考古学上的重大发现。专家称这可能颠覆长久以来关于古犹太教会堂在第二圣殿被毁前的宗教地位的认知。（中文网欢迎读者试译本文。）                Yael Yolovich/Israel Antiquities Authority                2009年，抹大拉石在以色列北部出土。                摘要：2009年于以色列出土的抹大拉石成为圣经考古学上的重大发现。学者通过研究石块的图案发现，当时第二圣殿仍未被毁，犹太教会堂已经开始进行带有宗教意味的仪式。而此前的主流学说一直认为，在第二圣殿被毁前，犹太教会堂更多用于集会和学习，...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20151208/t08rome-cover/" target="nyt-mirror">在罗马“云淡风轻地”学做意大利料理</a>
+</h2>
+<p>永远不要低估罗马人们在最基本的乐趣中投入的心思。一道与空心粉一起食用的传统阿马特里西酱，如果光看食谱，不多实践和模仿来制作，“作品”就会像死海的海水一样夸张。                Andrew Scrivani for The New York Times                阿马特里西酱是一种以腌猪肉和番茄为基本原料做成的酱料，其起源一般会追溯到阿马特里切——位于罗马东北部萨宾山中的一座边远小镇。                                    Chris Warde-Jones for The New York Times             ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151209/c09chinabrown/" target="nyt-mirror">凯利·布朗谈习近平：白天做梦的“中国CEO”</a>
 </h2>
 <p>英国前外交官、习近平传记作者布朗将习称为“中国的首席执行官”；形容他在“白天做梦”，试图激发中国人的理想主义以控制民众；“习近平不是中国的新皇帝，中共才是。”                Pool photo by Hoang Dinh Ham                上个月，中国国家主席习近平与越南国会主席阮生雄。                                    Kerry Brown                    凯利·布朗                                                                 ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151209/c09edchappatte/" target="nyt-mirror">发达国家的傲慢与双重标准（漫画）</a>
+</h2>
+<p>气候大会进入部长级谈判，与会国间仍存巨大分歧。发达国家被指在享用了依靠化石燃料取得的发展成果后，以双重标准要求发展中国家。                                                听我的，但别学我。帕特里克·恰帕特(Patrick Chappatte)是《国际纽约时报》的社论漫画家。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
@@ -67,6 +103,12 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151208/c08china/" target="nyt-mirror">北京首次启动雾霾红色预警</a>
 </h2>
 <p>自2013年中国实施空气污染分级预警机制以来，首次启用最高级别预警。上周重霾笼罩北方，公众对政府从未启动红色预警提出质疑。此轮雾霾将持续至周三。                Damir Sagolj/Reuters                艺术家孔宁周一在北京身穿红色塑料喇叭连缀的长裙，呼吁关注雾霾。                北京——中国首都的官员周一晚间首次宣布，笼罩该城的浓重雾霾严重到需要启用红色预警的程度，这是最高级别的预警。也是2013年采用颜色标示的空气污染应急系统后，第一次启用红色预警。全城居民在为又一个“空气末日”(airpocalypse)的来临做准备，“空气末日...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/food-wine/20151208/t08stewart/" target="nyt-mirror">Roastery是星巴克的未来？</a>
+</h2>
+<p>星巴克想把Roastery发展成独立的优质品牌，称它是“公司的未来”。在这个被某些评论者称之为咖啡迪士尼乐园的地方，一杯咖啡的售价可能高达10美元。                Sam Hodgson for The New York Times                威廉斯堡北第七街上的星巴克分店副经理安格斯·马克斯韦尔（中）在店里。                27岁的安格斯·马克斯韦尔(Angus Maxwell)在布鲁克林的威廉斯堡工作。他自称“装置艺术和行为艺术家”，是Boom剧团(Boom! Theater Company)的一员。他在西雅图长大，留着胡子，戴着金属镜架...</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
@@ -103,48 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151208/cc08bluewhale/" target="nyt-mirror">巴黎竖起巨型蓝鲸像呼吁停止捕鲸（英文）</a>
 </h2>
 <p>巴黎气候大会期间，塞纳河边竖立起一座巨大蓝鲸雕塑，以抗议日本长期以“科学研究”为名大肆捕杀鲸鱼，警示世人濒危物种危在旦夕。（中文网欢迎读者试译本文。）                Benoit Tessier/Reuters                曾在1912年于南大西洋被捕获的鲸鱼Bluebelle的金属雕塑正在巴黎展出。                摘要：巴黎气候变化大会期间，在塞纳河左岸竖立起一座实物大小、高110英尺的巨大蓝鲸雕塑，警示着世界各地的与会代表，濒危物种危在旦夕，日本长期以“科学研究”为名大肆捕杀鲸鱼的行为亟待制止。PARIS — A life-size ins...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151208/c08semiconductor/" target="nyt-mirror">台湾芯片制造商将在南京独资建厂</a>
-</h2>
-<p>芯片制造商台积电周一宣布，将在中国大陆开设独资的工厂，而不采用向大陆合作方转让技术的做法。中国芯片市场巨大，但一些海外企业担心专利技术外泄。                Pichi Chuang/Reuters                台积电本周一发表声明，称已经向台湾经济部提交申请，拟在南京投资兴建一家先进芯片制造厂。                虽然台积电(TSMC)在芯片业的很多竞争对手都在中国大陆建立了伙伴关系，但该公司本周一表示，它将采取另外一种做法：不与当地伙伴合作，而是独立修建一家新的制造厂。这样做的目的是既保护自己的技术，同时又靠近充斥着廉价智能手机制造商的中国市场。...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151207/c07dalailama1/" target="nyt-mirror">最后的达赖喇嘛？（一）：暮年的偶像</a>
-</h2>
-<p>达赖喇嘛是全球化早期的一个标志性人物，但那个民主自由仿佛胜利在望的时代已成历史，达赖喇嘛也已80高龄；追随者不知道，如果他身故不再转世，600万藏人将会怎样。                Christian Charisius/DPA, via AFP — Getty Images                                在6月的一个湿漉漉的周日，格拉斯顿伯里当代表演艺术节(Glastonbury Festival)上，上10万人突然齐声高唱《生日快乐》。舞台上，第十四世达赖喇嘛丹增嘉措(Tenzin Gyatso)，紧紧握着身旁的派蒂·史密斯(Patti Smith)...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20151207/t07underwear/" target="nyt-mirror">近500美元一条？奢侈品牌瞄准了男士内裤</a>
-</h2>
-<p>男人几乎没有在内裤上花过时间或税后收入。那是在贾斯汀·比伯之前，是穿低腰裤露出内裤之前，是巧妙打光的半裸自拍照出现于社交媒体之前。现在，男士内裤也能卖出长裤的价格。                Deidre Schoo for The New York Times                模特马修·麦克盖参加帕克&罗嫩高端内裤系列发布活动的模特挑选。                                    Evan Agostini/Invision, via Associated Press                    今年8月，拉斐尔·纳达尔在汤米·希尔费格...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20151207/t07san-francisco-hours/" target="nyt-mirror">36小时感受“新”旧金山</a>
-</h2>
-<p>Airbnb、Uber和Twitter，旧金山不仅是新兴数字经济的大本营和网络虚拟世界的实体总部，这里仍有一些始终没变的元素，而它们足以成为你故地重游的理由。                    Joe Fletcher for The New York Times                    旧金山                                        Joe Fletcher for The New York Times                    多洛雷斯公园(Dolores Park)，最近又增设了几个网球场和6英亩的草坪。        ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20151207/t07well-counting/" target="nyt-mirror">用咀嚼计数减肥，比计算卡路里简单有效</a>
-</h2>
-<p>常言道，逢年过节胖三圈。但一项新研究表明，如果我们在吃喝的时候能注意数数咽下了多少口，或许在接下来的几周体重非但不会增加，甚至还能减轻。此法比卡路里计数简单。                Getty Images                                常言道，逢年过节胖三圈。但一项新研究表明，如果我们在吃喝的时候能注意数数吃了多少口，或许在接下来的几周内体重非但不会增加，甚至还能减轻几磅。不论从科学还是逻辑上讲，要减肥，就得确保一天里的热量摄入低于消耗，人为地造成体内能源短缺。由于无法从当天的膳食中获取充足的燃料，我们的身体就会转而动用体内的储备能源（主要是脂肪）来给...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151207/c07chinabank2/" target="nyt-mirror">亚投行（二）：中国合纵连横，美国拒绝邀请</a>
-</h2>
-<p>成立一个亚洲银行的想法在胡锦涛时期被搁置，却因为契合习近平的大国战略而重新启动。中国展开了积极外交，欢迎美国参与规则的制定，但美国官员反应冷淡。                Pool photo by Kim Kyung-Hoon                美国国务卿约翰·克里起初对习近平有关银行的提议表现出了兴趣。奥巴马政府则不然。                                    Pool photo by Wang Zhao                    今年6月，各国代表在北京出席亚投行的签署仪式。创始成员国共有57个。                ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151205/c05chinabank/" target="nyt-mirror">亚投行（一）：中国重建世界经济秩序的权杖</a>
-</h2>
-<p>英德等美国盟友不顾华盛顿顾虑向中国靠拢。作为输出经济实力的工具，亚投行把矛头指向布雷顿森林体系，试图改变由来已久的规则。奥巴马政府展开防卫战。                Pool photo by Kim Kyung-Hoon                美国国务卿约翰·克里起初对习近平有关银行的提议表现出了兴趣。奥巴马政府则不然。                                    Stephane De Sakutin/Agence France-Presse — Getty Images                    中国国家主席习近平希望扩展北京在全球的...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
