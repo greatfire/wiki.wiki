@@ -39,7 +39,7 @@
 </h2>
 <p>北京仍受严重雾霾影响，“红色预警”仍然生效。BBC中国总编辑凯瑞看看北京居民如何过日子。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_venezuela_election_results" target="bbc-mirror">委内瑞拉选举当局确认反对派大捷</a>
 </h2>
