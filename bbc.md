@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_china_corruption_hubei" target="bbc-mirror">中国反腐败：湖北原副省长郭有明判囚15年</a>
+</h2>
+<p>中国河南法院以受贿罪一审判处湖北省原副省长郭有明15年有期徒刑，郭有明据报服判不上诉。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_usa_visa_waiver" target="bbc-mirror">美国众议院投票通过收紧免签政策</a>
+</h2>
+<p>在巴黎连环袭击影响下，美国众议院表决通过收紧免签证政策，不容许近年到访过伊拉克和叙利亚的人士免签入境。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_trump_pentagon_threat" target="bbc-mirror">五角大楼：特朗普讲话威胁国家安全</a>
 </h2>
 <p>五角大楼新闻发言人批评特朗普的禁止穆斯林入境讲话有助伊斯兰国政治宣传。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_taiwan_election_property_dispute" target="bbc-mirror">国民党副总统参选人王如玄为买卖军宅道歉</a>
 </h2>
 <p>国民党副总统参选人王如玄召开记者会说明军宅买卖纪录，坦承共买卖过12户军宅，“道德上面我让一些人失望了”，将捐出投资全部获利。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_hongkong_research" target="bbc-mirror">专访香港城大校长郭位：香港科研成败在于政策</a>
-</h2>
-<p>香港城市大学校长郭位教授在接受BBC中文网专访时指出，香港科研产业的关键在于政策制定，否则，香港的科研发展依然呆滞。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151208_coc_chengguan" target="bbc-mirror">大家谈中国：老百姓能惹得起城管吗？</a>
-</h2>
-<p>厅官称被三亚城管“欺负只剩裤衩”事件发生后，这名城管也别急着喊冤。小城管惹不起大厅官，难道老百姓就能惹起你们这些大城管了吗？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
