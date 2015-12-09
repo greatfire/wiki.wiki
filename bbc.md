@@ -69,7 +69,7 @@
 </h2>
 <p>世界银行说，亚洲的人口老龄化速度超过世界任何其他地区，养老金制度改革迫在眉睫。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151209_railway_app_12306" target="bbc-mirror">视频：BBC记者实测中国铁路12306图片验证</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>马来西亚首都吉隆坡国际机场上，三架波音飞机已经停泊了一年。机场当局在报纸上刊登寻主启事。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/12/151209_focusonchina_terrorism_ethnic_repression" target="bbc-mirror">透视中国：中国在进行反恐还是民族镇压？</a>
 </h2>
