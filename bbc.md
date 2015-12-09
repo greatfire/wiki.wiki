@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_taiwan_mainland_students" target="bbc-mirror">大陆律师发公开信促台给予陆生健保</a>
+</h2>
+<p>中国大陆维权律师王秋实在12月10日世界人权日之际发表公开信，呼吁台湾政府及立法院给予在台留学的中国大陆留学生的健保资格。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_paris_bataclan_identified" target="bbc-mirror">巴黎警方确认第三名自杀袭击者的身份</a>
 </h2>
 <p>上个月的巴黎袭击中在巴塔克兰剧院自爆身亡的第三名袭击者的身份已经被警方查明。他曾在2013年与一组激进穆斯林青年去过叙利亚。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>委内瑞拉选举管理当局公布国会选举最终结果，证实反对派取得三分之二多数，能有效左右政局。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_china_corruption_hubei" target="bbc-mirror">中国反腐败：湖北原副省长郭有明判囚15年</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_denmark_liutao" target="bbc-mirror">丹麦判盗窃刘涛珠宝嫌犯监禁13日</a>
 </h2>
 <p>涉嫌酒店盗取中国女演员刘涛珠宝的波兰男子被丹麦判处监禁13天。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_iraq_ramadi_is" target="bbc-mirror">伊拉克政府军夺回IS占拉马迪大部</a>
-</h2>
-<p>伊拉克政府军宣称从伊斯兰国手中夺回五月份失守的中部重镇拉马迪大部城区。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
