@@ -27,7 +27,7 @@
 </h2>
 <p>在巴黎连环袭击影响下，美国众议院表决通过收紧免签证政策，不容许近年到访过伊拉克和叙利亚的人士免签入境。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_trump_pentagon_threat" target="bbc-mirror">五角大楼：特朗普讲话威胁国家安全</a>
 </h2>
