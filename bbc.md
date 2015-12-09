@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_australia_bitcoin" target="bbc-mirror">澳警方以税务局令搜查比特币疑似发明者住所</a>
+</h2>
+<p>澳大利亚警方以税务局的搜查令突袭一名男子的住所，一天前他被媒体指是虚拟货币“比特币”（Bitcoin）的发明者。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_explainer_taiwan_military_housing" target="bbc-mirror">台湾大选：为什么王如玄买卖军宅招致批评？</a>
 </h2>
 <p>国民党副总统参选人王如玄周二召开记者会说明购买军宅的细节。为什么王如玄要为她的投资出面道歉？“军宅”是什么类型的房地产？</p>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151208_ukpressreview_china_anti-gay_bias_chinese_taste_music" target="bbc-mirror">英媒；“秋白打官司”·享受中餐要配乐</a>
-</h2>
-<p>《独立报》报道一名中国女大学生不满高校教材将同性恋视为病态，将中国教育部告上法庭。 《泰晤士报》说，吃中餐时，配上音乐，会食欲大增。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151208_ukpressreview_china_anti-gay_bias_chinese_taste_music" target="bbc-mirror">英媒：“秋白打官司”·享受中餐要配乐</a>
 </h2>
 <p>《独立报》报道一名中国女大学生不满高校教材将同性恋视为病态，将中国教育部告上法庭。 《泰晤士报》说，吃中餐时，配上音乐，会食欲大增。</p>
 <p>
