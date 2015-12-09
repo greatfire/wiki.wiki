@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151209/cc09smog-callout/" target="nyt-mirror">雾霾的日子，你是怎么过的？</a>
+</h2>
+<p>雾霾频繁覆盖中国北方。北京启动了红色预警，这还是2013年设立空气质量预警机制以来的第一次。关于雾霾，你有什么想法？欢迎参加我们的问卷调查。                Kevin Frayer/Getty Images                2015年12月8日，重度雾霾笼罩着北京，一名中国女子戴着口罩，另两名女子在拍照。                进入冬季，重度雾霾频繁覆盖中国北方。本周，北京启动了雾霾红色预警，这还是2013年设立空气质量颜色预警机制以来的第一次。关于雾霾，你有什么想法？欢迎告诉我们。下面是我们的问题：- 你怎么看北京启动红色预警？- 雾霾天，你外出戴口罩吗...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151208/t08retro/" target="nyt-mirror">触动世界的“泡泡男孩”</a>
 </h2>
 <p>患有联合免疫缺陷症的“泡泡男孩”维特尔从未触摸过这个世界，但是他短暂的12年的生命给科学界留下了宝贵遗产，医学上的进步让和他一样的病人有了治愈的希望。                The New York Times                大卫·菲利普·维特尔                大卫·菲利普·维特尔(David Phillip Vetter)的墓志铭很恰当地描述了一个事实，“他从未触摸过世界。”他怎么会呢？从他出生后几秒，直到他12岁去世前两周，大卫的整个生活都是在一个又一个塑料泡泡里度过的。触摸世界将在相当短的时间杀死他。即使他在塑料保护膜外的两个星期，也是在医院中徒劳...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151208/c08chinabank3/" target="nyt-mirror">亚投行（三）：挖走美国的盟友</a>
 </h2>
 <p>中国成功的外交活动赢得了英国的支持。这个美国的坚定盟友只是在对外宣布加入亚投行之前24小时知会了美国一声。中国表现的灵活而开放，也始终未放弃美国。                Leon Neal/Agence France-Presse — Getty Images                10月，中国国家主席习近平和英国首相戴维·卡梅伦。英国是中国拉入亚投行的国家之一。                                    Leon Neal/Agence France-Presse — Getty Images                    10月，中国国家...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151208/c08emissions/" target="nyt-mirror">全球碳排放已达峰值，未来趋势取决于中国印度</a>
-</h2>
-<p>新数据显示全球排放量或已近极值，今年有望下降。但专家对未来仍持谨慎态度，认为随着中国经济转好，印度燃煤量大增，全球碳排放可能重新增长。                China Stringer Network/Reuters                本周一，因为室外雾霾太严重，北京的学生在教室里做运动。新的数据显示，工业温室气体排放量有望在2015年出现下降。                                    Carlos Barria/Reuters                    中国甘肃的风电站。中国政府承诺，其排放量将在2030年左右停止增长。    ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
