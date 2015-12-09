@@ -63,7 +63,7 @@
 </h2>
 <p>俄国军方称，首次从部署在地中海的基洛潜艇发射巡航导弹，打击伊斯兰国。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151208_pic_gallery_moscow" target="bbc-mirror">图辑：莫斯科红场和克里姆林宫</a>
 </h2>
