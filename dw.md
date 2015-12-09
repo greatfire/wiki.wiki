@@ -156,7 +156,7 @@
 今年10月，德国的进口环比减少了3.4%，当月贸易顺差将近210亿欧元。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJdR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">湖北省前高官因受贿获刑15年</a>
 </h2>
