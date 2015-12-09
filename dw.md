@@ -17,6 +17,43 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HKmk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：智慧城市还是智慧监控？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）《世界报》本周二（12月8日）发表的一篇文章把目光投向了启用不久的银川市民大厅。作者指出，这座巨大、现代化的市民大厅实施数字化管理，是电子政务的一个典范，其目的是简便市民的生活。</p>
+<p>
+文章接着写到，总部位于深圳的中兴通讯为这个智慧大厅提供了技术平台，文章写道："随着时间的推移，该公司给100余个中国城市配备了所谓的智慧城市技术。许多民众认为，各个政府部门之间可以共享市民信息，这是向前迈进的一大步。不过'智慧'在这里不仅意味着数字网络和智管理能源，也意味着智能监控。"</p>
+<p>
+文章写道，银川市民大厅就可以看出这一点，大楼高层的一间房内，墙壁上挂着大屏幕："工作人员可以从不同的摄像头选择查看某个工作人员或者是访客。这里可以监看到所有窗口。" 中兴通讯副总裁徐明表示，在中国，监控设备一直是这个平台的一个部分。</p>
+<p>
+除了银川之外，秦皇岛的智能城市设备也是由中兴提供的，作者Nina Trentmann 写到："市政府和警方借助摄像头、数据库和指挥中心等设备更好地管理交通、更有效地控制公民。中兴通讯是中国监控市场蓬勃发展而受益的公司之一。市场专家预计，中国将会是亚洲地区视频监控业最重要的市场。"</p>
+<p>
+文章援引英国市场调研公司Memoori首席执行官、安保和监控专家麦克海尔（Jim McHale）表示："因为需求更多，中国监控业要比其他的国家发展的快。其中一个发展快速的领域就是所谓的智慧型平安城市项目，也就是像银川或者秦皇岛这样，实施信息数字化、集中化的管理。这些项目的核心是监督公众。"</p>
+<p>
+题目为"智能城市：中国是这样阴险地监控民众"（Smart City: So perfide überwacht China seine Bürger）的文章指出， 除了中兴提供的智能系统，对传统监控技术、摄像头、面孔识别和监听设备的需求也在增多。作者写到，中国国内的大量需求并不妨碍中国厂商走向海外："中兴不仅向超过百个中国城市卖出了智能城市运营平台，也把产品卖到了尼日利亚、加纳和阿尔及利亚等地。法国的马赛和东南亚国家印度尼西亚也是中兴的客户。"</p>
+<p>
+电动汽车受青睐</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18907814/18414545" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18414545_401,00.jpg" alt="China 2015 Shanghai International Automobile Industry Exhibition" title="中国政府的减税和补贴政策促进了电动汽车的销售"></a>
+<p>中国政府的减税和补贴政策促进了电动汽车的销售</p>
+</div> <p>
+《每日镜报》（Der Tagesspiegel）周二一篇文章指出，中国已经赶超美国，成为世界上最重要的电动汽车市场。标题为"电动汽车：中国赶超美国"（Elektroautos: China überholt USA）的文章指出，根据中国汽车协会的估计，2016年中国汽车市场会与今年的增长一样强劲。作者写到，在中国，电动汽车受到欢迎："新华社报道，中国汽车工业协会表示，中国电动汽车的总销售量估计约在22万到25万辆电动汽车左右，取代美国成为全球电动汽车最大市场，美国卖出的电动汽车总量约为18万辆。"</p>
+<p>
+作者Daniel Mosler指出，政府的减税和补贴政策促进了电动车的销售。除了卖出电动汽车之外，中国自己生产的电动车型也越来越多："2012年中国电动汽车产量约为12万台，2016年的产量目标是50万辆。"</p>
+<p>
+文章还提到了德国汽车生产商，指出，德国汽车制造商在中国电动汽车市场的业绩不佳，电动汽车十大品牌排行榜中，没有德国企业的身影："戴姆勒与中国伙伴推出的腾势电动车仅排在第14位，只卖出了1301辆。华晨宝马的之诺都没有跻进榜单。而最受欢迎的电动汽车是中国本土的比亚迪秦，今年累计销量超过2.8万台。"</p>
+<p>
+[摘编自其它媒体的内容，不代表德国之声的立场与观点]</p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HKRs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港府研纳内地法律入《基本法》推“一地两检”</a>
 </h2>
 <p>
@@ -110,7 +147,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HKRa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德防长拒绝向巴基斯坦提供武器</a>
 </h2>
@@ -652,108 +689,6 @@
 <p>布拉特自1998年任职足联主席，他原本希望能继续任职至2019年。上周美国调查机构起诉16名涉嫌严重贪污的足联官员。布拉特表示，他对于贪污行为毫不知情。"若我知道他们干的勾当，心中一定会起疑，并且要求停止这样的行为。"布拉特说："我感到很不快。我感到不快，因为我被要求对这一切负责。这我可办不到。"</p>
 <p>
 布拉特表示，他对足联伦理委员会的做法相当"失望"。国际足联伦理委员目前已经完成相关调查报告，预定在本月做出判决，布拉特可能面临终身不得参与足球事务的禁令。他指出，"这样的未审先判以及穷追猛打，近乎于旧天主教的异端审判"。"我很失望，有时也感到沮丧，不过却不以为苦。苦涩会带来嫉妒，进而产生仇恨。仇恨是人生最糟糕的伙伴。"</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HJ9k?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本“新干线”挺进印度 东京也搞“高铁外交”？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"日本经济新闻社"（日经社）引述匿名信息来源报道称，日本将承建印度的首条高速铁路，为此东京政府还将向新德里提供80亿美元贷款。</p>
-<p>
-根据该社报道，这条以日本"新干线"技术建造的高铁线路将连接孟买和艾哈迈达巴德（Ahmedabad）。本周六（12月12日）日本首相安倍晋三访问印度期间，两国将就此项目发表联合声明，双方目前正在就相关细节进行磋商。安倍此行还将与印度总理莫迪举行会晤。</p>
-<p>
-
-
-</p>
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%9C%A8%E5%8D%B0%E5%B0%BC%E9%AB%98%E9%93%81%E9%A1%B9%E7%9B%AE%E4%B8%AD%E8%83%9C%E5%87%BA/a-18786867" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国在印尼高铁项目中胜出</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周五来自中国的官员和财团在雅加达签署了在印尼建造高铁的协议，与日本激烈竞争的印尼高铁项目终于尘埃落地，同时也标志着中国高铁走出去的计划取得了突破性的进展。 (16.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%B0%E5%B0%BC%E9%93%81%E8%B7%AF%E7%AB%9E%E6%A0%87-%E6%97%A5%E6%9C%AC%E8%B4%A5%E5%8C%97-%E4%B8%AD%E5%9B%BD%E8%83%9C%E5%87%BA/a-18749961" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">印尼铁路竞标 日本败北 中国胜出</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>印尼本月初突然宣布将原定的万隆-雅加达高铁项目改为性价比更优的中速铁路项目，而主要竞标方依旧是中国与日本。本周二，日本政府透露，日本已经在竞标中败北，而赢家则是中国。印尼官方暂时还没有正式确认这一消息。 (29.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%BC%81%E4%B8%9A%E5%B0%86%E9%A6%96%E6%AC%A1%E5%9C%A8%E7%BE%8E%E5%8F%82%E4%B8%8E%E5%BB%BA%E9%80%A0%E9%AB%98%E9%93%81/a-18723283" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国企业将首次在美参与建造高铁</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>以中国中车为首的一个企业联合体计划在美国参与修建拉斯维加斯和洛杉矶之间的高速铁路。这是中国企业在美国承建的首个高铁项目。 (18.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%BC%81%E4%B8%9A%E5%B0%86%E9%A6%96%E6%AC%A1%E5%9C%A8%E7%BE%8E%E5%8F%82%E4%B8%8E%E5%BB%BA%E9%80%A0%E9%AB%98%E9%93%81/a-18723283" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国企业将首次在美参与建造高铁</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>以中国中车为首的一个企业联合体计划在美国参与修建拉斯维加斯和洛杉矶之间的高速铁路。这是中国企业在美国承建的首个高铁项目。 (18.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E6%B3%B0%E5%8A%A0%E5%BC%BA%E5%85%B3%E7%B3%BB%E5%A4%A7%E7%B1%B3%E6%8D%A2%E9%AB%98%E9%93%81%E5%BC%80%E5%A7%8B%E8%90%BD%E5%AE%9E/a-18894859" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中泰加强关系“大米换高铁”开始落实</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中泰两国政府代表本周四（12月3日）签署谅解备忘录，同意建设连接曼谷与泰国、老挝边境的约900公里的铁路。此外，中泰政府官员还签署了100万吨泰国大米的进口合同。 (04.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BA%89%E8%AE%AE%E6%9C%AA%E5%AE%9A-%E6%9D%8E%E5%85%8B%E5%BC%BA%E8%AE%BF%E5%A4%A7%E9%A9%AC%E6%8A%9B%E6%A9%84%E6%A6%84%E6%9E%9D/a-18872214" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海争议未定 李克强访大马“抛橄榄枝”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国总理李克强在访问马来西亚期间释放大量经济“利好”讯息，媒体评述认为，除了加强双边经贸关系之外，中国此举也旨在减少因南中国海主权争议而引发的地区紧张关系。 (24.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>"高铁竞争" <b>中国暂居优势</b></p>
-<p>
-2014年9月，中国国家主席习近平访问印度期间的议题之一就是投资印度铁路建设。而此后中国政府高层接连在世界各地"推销"中国高铁技术。</p>
-<p>
-今年年初，日本在印尼高铁项目的争夺战中败给中国。</p>
-<p>
-除印尼之外，迄今为止，越南、泰国和老挝也都与中国就铁路工程建设进行洽谈或达成协议。中国政府总理李克强上月访问马来西亚期间还极力推动中国参与建设新加坡高铁和马来西亚南部铁路项目。</p>
-<p>
-在欧洲，中国将与匈牙利和塞尔维亚合作建立连接贝尔格莱德和布达佩斯的匈塞铁路。</p>
-<div class="picBox	
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,1476389_4,00.jpg" alt="Hochgeschwindigkeitszug für Taiwan" title="台湾是日本“新干线”迄今为止唯一海外市场"><p>台湾是日本“新干线”迄今为止唯一海外市场</p>
-</div> 
-<p>
-如果赢得印度高铁项目，这将是日本高铁第二次走出国门。迄今为止，日本"新干线"高铁技术在海外市场的唯一成功之作是2007年开通的台湾高铁。日经社报道称，安倍政权将基础设施出口作为经济成长战略的支柱，力争促进日本企业在全球获得高铁建设订单。</p>
-<p>
-针对日本承建印度高铁的消息，法新社向日本经济产业省和国土交通省的两名官员求证。但两人均不愿确认日经社相关报道的真实性，仅仅表示日本政府正在"全力达成类似协议"。</p>
-<p>
-安倍晋三将在周五（12月11日）抵达印度开始访问行程。日经社报道称，日方将向印度承诺，在今后十年内为这一高铁项目提供总额达1万万亿日元（约合81亿美元）的贷款，超过高铁总造价的一半。</p>
-<p>
-莫迪于2014年5月当选印度总理。在此之前的选战中，将高铁线路和高速列车引入印度是莫迪的主要选战承诺之一。</p>
-<p>
-<b>印度的铁路市场</b></p>
-<p>
-印度拥有庞大的铁路网络，每日列车运营量高达12000辆，运载旅客人数2300万，连接全国各地约8000个车站。但数十年来，印度尽管经济发展迅速，但铁路设施年久失修。与此同时，个人拥有汽车数量猛增，廉价航空公司也大行其道。</p>
-<p>
-莫迪政府去年曾表示，将向外资开放铁路领域。在陆运、海运和空运的夹击之下，印度铁路的货运量日益减少。</p>
-<p>
-去年，一列印度客运火车创下运行时速新纪录，达到每小时160公里，但仅仅相当于日本新干线最高时速的一半左右。而中国高铁的速度下限是每小时200公里，试运行最高时速可达400公里以上。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
