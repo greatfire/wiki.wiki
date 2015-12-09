@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_paris_chengdu_flights" target="bbc-mirror">巴黎成同中国航空联系最多的欧洲都市</a>
+</h2>
+<p>巴黎机场管理当局周二表示，周六连接法国巴黎和中国四川省首府成都的新航线开始运营，巴黎因此成为欧洲同中国空中联系最多的首都。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151209_uk_cameron_migration" target="bbc-mirror">卡梅伦：英国目前的移民水平“难以维持”</a>
+</h2>
+<p>正在推动欧盟进行福利制度改革的英国首相卡梅伦表示，英国目前的移民水平“难以维持”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_shanghai_fake_mask" target="bbc-mirror">上海海关打击假冒侵权查获12万假冒口罩</a>
 </h2>
 <p>中国媒体周三报道，上海海关发现12万只据称是美国3M公司制造的假口罩。这是今年起上海在打击假冒侵权行为中查获的第30起侵权案。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>美国联邦调查局局长说，造成14人死亡的加州圣贝呐迪诺郡枪击案男女疑犯在约会前就已有“极端化”倾向。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_china_unregistered_citizens_hukou" target="bbc-mirror">中国政府宣布将为1300万“黑户”办理户口</a>
 </h2>
@@ -87,13 +99,13 @@
 </h2>
 <p>中国铁路网络订票服务的图片验证遭到了很多用户的诟病。BBC中文网记者实测有关手机客户端。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_taiwan_mainland_students" target="bbc-mirror">大陆律师发公开信促台给予陆生健保</a>
 </h2>
 <p>中国大陆维权律师王秋实在12月10日世界人权日之际发表公开信，呼吁台湾政府及立法院给予在台留学的中国大陆留学生的健保资格。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_kuala_lumpur_jets" target="bbc-mirror">吉隆坡国际机场为三架波音飞机寻找主人</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_china_lawyer_trial" target="bbc-mirror">《环球时报》批评西方妄议浦志强案</a>
 </h2>
 <p>中共《环球时报》在维权律师浦志强煽动民族仇恨案召开审前会议后发文，预先批评西方舆论“攻击中国法治”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_taiwan_military_housing_probe" target="bbc-mirror">王如玄买卖台湾军宅将被调查是否逃漏税</a>
-</h2>
-<p>台湾国税局表示已收到具名举报，将调查国民党副总统候选人王如玄的军宅买卖是否涉及逃漏税。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151209_fooc_delhi_air_pollution" target="bbc-mirror">记者来鸿：不输北京—说说德里“毒气室”</a>
-</h2>
-<p>雾霾又来了，北京拉响红色警报。德里能有一拼，冬天也成了雾都。原来的蓝天保卫战为什么没打赢？今后希望有多大？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
