@@ -33,7 +33,7 @@
 </h2>
 <p>台湾总统大选前夕，BBC中文总监李文在台北专访国民党主席，总统候选人朱立伦，谈论选举、个人诚信、两岸关系、美台关系、国际关系等问题。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_time_merkel_person" target="bbc-mirror">默克尔当选《时代》周刊年度风云人物</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>巴黎枪击案发生后，北京加强镇压本土的暴力攻击，令中国的民族问题再次受到关注，同时也引起中国舆论对国际舆论的所谓双重标准的指责。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_paris_bataclan_identified" target="bbc-mirror">巴黎警方确认第三名自杀袭击者的身份</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>雾霾又来了，北京拉响红色警报。德里能有一拼，冬天也成了雾都。原来的蓝天保卫战为什么没打赢？今后希望有多大？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_beijing_air_pollution" target="bbc-mirror">北京雾霾红色预警进入第二天　明日有望改善</a>
 </h2>
