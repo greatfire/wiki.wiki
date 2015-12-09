@@ -45,7 +45,7 @@
 </h2>
 <p>巴黎枪击案发生后，北京加强镇压本土的暴力攻击，令中国的民族问题再次受到关注，同时也引起中国舆论对国际舆论的所谓双重标准的指责。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_paris_bataclan_identified" target="bbc-mirror">巴黎警方确认第三名自杀袭击者的身份</a>
 </h2>
@@ -56,6 +56,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151209_coc_tu_youyou" target="bbc-mirror">大家谈中国：从屠呦呦获奖看中西医之争</a>
 </h2>
 <p>今年84岁的中国著名女药学家屠呦呦成为2015年诺贝尔医学奖的得主之一，她也是有史以来获得诺贝尔医学奖的第12位女性。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_china_lawyer_trial" target="bbc-mirror">《环球时报》批评西方妄议浦志强案</a>
+</h2>
+<p>中共《环球时报》在维权律师浦志强煽动民族仇恨案召开审前会议后发文，预先批评西方舆论“攻击中国法治”。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>北京仍受严重雾霾影响，“红色预警”仍然生效。BBC中国总编辑凯瑞看看北京居民如何过日子。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_venezuela_election_results" target="bbc-mirror">委内瑞拉选举当局确认反对派大捷</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151208_pic_gallery_moscow" target="bbc-mirror">图辑：莫斯科红场和克里姆林宫</a>
 </h2>
 <p>莫斯科红场除了列宁墓，还有大型购物中心？BBC中文网记者子川带您了解今日俄罗斯。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/12/151208_hk_review_tech_wave" target="bbc-mirror">香港年青人 投入科创大潮正当时</a>
-</h2>
-<p>赶科研创业大潮，中台新韩年青人早已参与其中，遥遥领先香港了……</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
