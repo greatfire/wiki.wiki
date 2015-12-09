@@ -51,7 +51,7 @@
 </h2>
 <p>台湾国税局表示已收到具名举报，将调查国民党副总统候选人王如玄的军宅买卖是否涉及逃漏税。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151209_fooc_delhi_air_pollution" target="bbc-mirror">记者来鸿：不输北京—说说德里“毒气室”</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>中国河南法院以受贿罪一审判处湖北省原副省长郭有明15年有期徒刑，郭有明据报服判不上诉。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_usa_visa_waiver" target="bbc-mirror">美国众议院投票通过收紧免签政策</a>
 </h2>
