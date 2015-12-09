@@ -93,7 +93,7 @@
 </h2>
 <p>世界银行说，亚洲的人口老龄化速度超过世界任何其他地区，养老金制度改革迫在眉睫。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151209_railway_app_12306" target="bbc-mirror">视频：BBC记者实测中国铁路12306图片验证</a>
 </h2>
