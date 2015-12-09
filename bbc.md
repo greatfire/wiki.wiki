@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_china_unregistered_citizens_hukou" target="bbc-mirror">中国政府宣布将为1300万“黑户”办理户口</a>
+</h2>
+<p>中国政府表示，中国将为约1300万没有户口的“黑户”办理户口登记，以便让这些因没有户口而缺乏社会保障、无法升学、缺乏医疗保障的人员获得基本的人权。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_china_internet" target="bbc-mirror">中国网络主管官员为治理和管理互联网辩护</a>
 </h2>
 <p>周三中国互联网主管官员鲁炜坚决为中国严格管理互联网作辩护，他说北京为了网络自由有必要审查那些非法内容。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_cluster_taiwan_eric-chu_iv_vid" target="bbc-mirror">视频专辑：专访国民党主席朱立伦</a>
 </h2>
@@ -33,7 +39,7 @@
 </h2>
 <p>美国《时代》周刊宣布年度风云人物为德国总理默克尔，赞扬她在欧洲主权债、难民和移民、及俄罗斯干预乌克兰等危机期间所展现的领导能力。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_un_china_torture" target="bbc-mirror">联合国人权组织呼吁中国停止酷刑虐待囚犯</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>中国铁路部门近日启动2016年“春运”订票工作，但其网络订票服务的图片验证让无数旅客感到沮丧。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151209_press_review" target="bbc-mirror">英媒：朝鲜美女乐团访华意在修补关系</a>
 </h2>
@@ -69,13 +75,13 @@
 </h2>
 <p>中国铁路网络订票服务的图片验证遭到了很多用户的诟病。BBC中文网记者实测有关手机客户端。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_taiwan_mainland_students" target="bbc-mirror">大陆律师发公开信促台给予陆生健保</a>
 </h2>
 <p>中国大陆维权律师王秋实在12月10日世界人权日之际发表公开信，呼吁台湾政府及立法院给予在台留学的中国大陆留学生的健保资格。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_kuala_lumpur_jets" target="bbc-mirror">吉隆坡国际机场为三架波音飞机寻找主人</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_australia_bitcoin" target="bbc-mirror">澳警方以税务局令搜查比特币疑似发明者住所</a>
 </h2>
 <p>澳大利亚警方以税务局的搜查令突袭一名男子的住所，一天前他被媒体指是虚拟货币“比特币”（Bitcoin）的发明者。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_explainer_taiwan_military_housing" target="bbc-mirror">台湾大选：为什么王如玄买卖军宅招致批评？</a>
-</h2>
-<p>国民党副总统参选人王如玄周二召开记者会说明购买军宅的细节。为什么王如玄要为她的投资出面道歉？“军宅”是什么类型的房地产？</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>

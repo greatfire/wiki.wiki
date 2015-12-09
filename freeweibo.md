@@ -24,7 +24,7 @@
 </h2>
 <p>SPAM 不说话，就看评论[doge]<br><br>RE: 老公打老婆打断7根肋骨，及时送医院被赞有爱心。<br><img src="http://ww2.sinaimg.cn/large/61fdb50fjw1eyt6yo6i1xj20go0m876n.jpg"></p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3918295986044881" target="freeweibo-mirror">SPAM 半夜里送福利？[色]//@LifeTime:还是总…</a>
 </h2>
