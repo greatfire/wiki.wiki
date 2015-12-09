@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151209_vid_china_smog" target="bbc-mirror">视频：北京人在“红色”雾霾下的日子</a>
+</h2>
+<p>北京仍受严重雾霾影响，“红色预警”仍然生效。BBC中国总编辑凯瑞看看北京居民如何过日子。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_china_corruption_hubei" target="bbc-mirror">中国反腐败：湖北原副省长郭有明判囚15年</a>
 </h2>
 <p>中国河南法院以受贿罪一审判处湖北省原副省长郭有明15年有期徒刑，郭有明据报服判不上诉。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_paris_climate_7_ngo" target="bbc-mirror">巴黎气候大会上活跃的非政府组织</a>
 </h2>
 <p>相比以往的联合国气候大会，巴黎气候大会的一个特点是民间社会参与度空前之高，来自中国的非政府组织在会场内外发挥着积极作用。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151208_taiwan_election_property_dispute" target="bbc-mirror">国民党副总统参选人王如玄为买卖军宅道歉</a>
-</h2>
-<p>国民党副总统参选人王如玄召开记者会说明军宅买卖纪录，坦承共买卖过12户军宅，“道德上面我让一些人失望了”，将捐出投资全部获利。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
