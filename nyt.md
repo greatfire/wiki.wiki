@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151209/c09iht-green-cities/" target="nyt-mirror">如何评判你的城市是否环保？</a>
+</h2>
+<p>评估城市能源利用情况的方式多种多样，且带有一定的主观性。专家认为减少能源使用和电的碳强度是减少污染的关键因素。中国广州被认为处于能效最低的城市之列。                Jason Redmond/Reuters                西雅图进入美国人均碳排量最低城市的前十名。                                    Aly song/Reuters                    一名专家表示，上海在生活和工业能耗上严重依赖煤炭，“还有很长的路要走。”                    一些城市的能源利用效率让人钦佩，而另一些城市却挥...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/books/20151208/t08bookfleming/" target="nyt-mirror">那个用黄金打字机创造出007的男人</a>
 </h2>
 <p>不管你是出版业者，还是007的粉丝，《拥有黄金打字机的男人：伊恩·弗莱明关于詹姆斯·邦德的书信集》读来都会让你兴奋。或许，它还是如何成为畅销小说作家的实战手册。                    Patricia Wall/The New York Times                                                            Rex Features via Associated Press                    伊恩·弗莱明。                    伊恩·弗莱明(Ian Fleming)喜欢女人，喜欢开快...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151208/c08china/" target="nyt-mirror">北京首次启动雾霾红色预警</a>
 </h2>
 <p>自2013年中国实施空气污染分级预警机制以来，首次启用最高级别预警。上周重霾笼罩北方，公众对政府从未启动红色预警提出质疑。此轮雾霾将持续至周三。                Damir Sagolj/Reuters                艺术家孔宁周一在北京身穿红色塑料喇叭连缀的长裙，呼吁关注雾霾。                北京——中国首都的官员周一晚间首次宣布，笼罩该城的浓重雾霾严重到需要启用红色预警的程度，这是最高级别的预警。也是2013年采用颜色标示的空气污染应急系统后，第一次启用红色预警。全城居民在为又一个“空气末日”(airpocalypse)的来临做准备，“空气末日...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/food-wine/20151208/t08stewart/" target="nyt-mirror">Roastery是星巴克的未来？</a>
-</h2>
-<p>星巴克想把Roastery发展成独立的优质品牌，称它是“公司的未来”。在这个被某些评论者称之为咖啡迪士尼乐园的地方，一杯咖啡的售价可能高达10美元。                Sam Hodgson for The New York Times                威廉斯堡北第七街上的星巴克分店副经理安格斯·马克斯韦尔（中）在店里。                27岁的安格斯·马克斯韦尔(Angus Maxwell)在布鲁克林的威廉斯堡工作。他自称“装置艺术和行为艺术家”，是Boom剧团(Boom! Theater Company)的一员。他在西雅图长大，留着胡子，戴着金属镜架...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
