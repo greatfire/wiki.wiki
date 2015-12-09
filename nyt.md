@@ -128,7 +128,7 @@
 </h2>
 <p>巴黎遭遇恐怖袭击后迎来首次地方选举，勒庞领导的国民阵线在多个选区领跑。勒庞及其政党坚定地反移民、反穆斯林、要求重新确立欧洲各国边界，袭击事件后声势进一步壮大。                Sylvain Lefevre/Getty Images                周日，法国埃南博蒙的投票结束后，国民阵线领导人马琳·勒庞（中）向支持者问好。                                    Pascal Rossignol/Reuters                    埃南博蒙的国民阵线支持者庆祝该政党在地方选举中的突出表现。              ...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151207/c07chinaconstitution/" target="nyt-mirror">《走出帝制》遭封杀，中国宪政成敏感话题？</a>
 </h2>
