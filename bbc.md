@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_shanghai_fake_mask" target="bbc-mirror">上海海关打击假冒侵权查获12万假冒口罩</a>
+</h2>
+<p>中国媒体周三报道，上海海关发现12万只据称是美国3M公司制造的假口罩。这是今年起上海在打击假冒侵权行为中查获的第30起侵权案。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_us_shootings_couple_radicalised" target="bbc-mirror">美加州枪击案：两名疑犯早有“极端化”倾向</a>
+</h2>
+<p>美国联邦调查局局长说，造成14人死亡的加州圣贝呐迪诺郡枪击案男女疑犯在约会前就已有“极端化”倾向。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_china_unregistered_citizens_hukou" target="bbc-mirror">中国政府宣布将为1300万“黑户”办理户口</a>
 </h2>
 <p>中国政府表示，中国将为约1300万没有户口的“黑户”办理户口登记，以便让这些因没有户口而缺乏社会保障、无法升学、缺乏医疗保障的人员获得基本的人权。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_china_internet" target="bbc-mirror">中国网络主管官员为治理和管理互联网辩护</a>
 </h2>
@@ -93,7 +105,7 @@
 </h2>
 <p>巴黎枪击案发生后，北京加强镇压本土的暴力攻击，令中国的民族问题再次受到关注，同时也引起中国舆论对国际舆论的所谓双重标准的指责。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_paris_bataclan_identified" target="bbc-mirror">巴黎警方确认第三名自杀袭击者的身份</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151209_fooc_delhi_air_pollution" target="bbc-mirror">记者来鸿：不输北京—说说德里“毒气室”</a>
 </h2>
 <p>雾霾又来了，北京拉响红色警报。德里能有一拼，冬天也成了雾都。原来的蓝天保卫战为什么没打赢？今后希望有多大？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_beijing_air_pollution" target="bbc-mirror">北京雾霾红色预警进入第二天　明日有望改善</a>
-</h2>
-<p>北京启动空气重污染红色预警进入第二天，预期即将抵达京津冀地区的冷空气将让雾霾情况有所改善。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_australia_bitcoin" target="bbc-mirror">澳警方以税务局令搜查比特币疑似发明者住所</a>
-</h2>
-<p>澳大利亚警方以税务局的搜查令突袭一名男子的住所，一天前他被媒体指是虚拟货币“比特币”（Bitcoin）的发明者。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
