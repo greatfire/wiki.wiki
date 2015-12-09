@@ -27,7 +27,7 @@
 </h2>
 <p>在巴黎气候大会上，中国、印度、巴西和南非“基础四国”的代表发布联合声明，强调团结一致，敦促发达国家兑现每年1000亿美元的资金承诺。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_taiwan_mainland_students" target="bbc-mirror">大陆律师发公开信促台给予陆生健保</a>
 </h2>
