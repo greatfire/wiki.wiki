@@ -81,7 +81,7 @@
 </h2>
 <p>中共《环球时报》在维权律师浦志强煽动民族仇恨案召开审前会议后发文，预先批评西方舆论“攻击中国法治”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_taiwan_military_housing_probe" target="bbc-mirror">王如玄买卖台湾军宅将被调查是否逃漏税</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>雾霾又来了，北京拉响红色警报。德里能有一拼，冬天也成了雾都。原来的蓝天保卫战为什么没打赢？今后希望有多大？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_beijing_air_pollution" target="bbc-mirror">北京雾霾红色预警进入第二天　明日有望改善</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>北京仍受严重雾霾影响，“红色预警”仍然生效。BBC中国总编辑凯瑞看看北京居民如何过日子。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_venezuela_election_results" target="bbc-mirror">委内瑞拉选举当局确认反对派大捷</a>
 </h2>
