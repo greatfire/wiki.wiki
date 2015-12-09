@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_time_merkel_person" target="bbc-mirror">默克尔当选《时代》周刊年度风云人物</a>
+</h2>
+<p>美国《时代》周刊宣布年度风云人物为德国总理默克尔，赞扬她在欧洲主权债、难民和移民、及俄罗斯干预乌克兰等危机期间所展现的领导能力。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151209_press_review" target="bbc-mirror">英媒：朝鲜美女乐团访华意在修补关系</a>
 </h2>
 <p>《每日电讯报》报道，朝鲜牡丹峰美女素颜乐团将首次进行国际巡回演出，试图修补与北京的关系。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>中国大陆维权律师王秋实在12月10日世界人权日之际发表公开信，呼吁台湾政府及立法院给予在台留学的中国大陆留学生的健保资格。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_kuala_lumpur_jets" target="bbc-mirror">吉隆坡国际机场为三架波音飞机寻找主人</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_trump_pentagon_threat" target="bbc-mirror">五角大楼：特朗普讲话威胁国家安全</a>
 </h2>
 <p>五角大楼新闻发言人批评特朗普的禁止穆斯林入境讲话有助伊斯兰国政治宣传。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_syria_russia_sub" target="bbc-mirror">俄军尝试潜基巡航导弹打击伊斯兰国</a>
-</h2>
-<p>俄国军方称，首次从部署在地中海的基洛潜艇发射巡航导弹，打击伊斯兰国。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

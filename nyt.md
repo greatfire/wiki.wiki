@@ -38,7 +38,7 @@
 </h2>
 <p>不管你是出版业者，还是007的粉丝，《拥有黄金打字机的男人：伊恩·弗莱明关于詹姆斯·邦德的书信集》读来都会让你兴奋。或许，它还是如何成为畅销小说作家的实战手册。                    Patricia Wall/The New York Times                                                            Rex Features via Associated Press                    伊恩·弗莱明。                    伊恩·弗莱明(Ian Fleming)喜欢女人，喜欢开快...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151209/cc09smog-callout/" target="nyt-mirror">雾霾的日子，你是怎么过的？</a>
 </h2>
