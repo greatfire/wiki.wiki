@@ -106,7 +106,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJh1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩国开火示警中国渔政船 中方要求澄清</a>
 </h2>
@@ -136,7 +136,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJfK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国十月份出口降幅超预期</a>
 </h2>
@@ -198,7 +198,7 @@
 今年11月初，中国国家主席习近平表示，中国的年经济增长率应至少保持6.5%，才能实现到2020年国内生产总值和人均收入在2010年基础上翻一番的目标。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJWz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">延展阅读踩踏事件</a>
 </h2>

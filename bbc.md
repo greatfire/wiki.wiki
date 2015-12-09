@@ -27,7 +27,7 @@
 </h2>
 <p>马来西亚首都吉隆坡国际机场上，三架波音飞机已经停泊了一年。机场当局在报纸上刊登寻主启事。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/12/151209_focusonchina_terrorism_ethnic_repression" target="bbc-mirror">透视中国：中国在进行反恐还是民族镇压？</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>北京启动空气重污染红色预警进入第二天，预期即将抵达京津冀地区的冷空气将让雾霾情况有所改善。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_australia_bitcoin" target="bbc-mirror">澳警方以税务局令搜查比特币疑似发明者住所</a>
 </h2>
