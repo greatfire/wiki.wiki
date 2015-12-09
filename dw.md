@@ -76,7 +76,7 @@
 德国总统高克(Joachim Gauck)日前则呼吁国际社会应当为境遇悲惨的叙利亚难民付出更多努力。他在参访约旦邻近叙利亚边境的一座难民营时表示，为教育和培训投下的每一分钱，都是防止恐怖主义扩散的有效手段。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJQX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：一个前富豪的神秘之死</a>
 </h2>
@@ -113,7 +113,7 @@
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJLa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"占中"殴打事件：七警提堂否认控罪</a>
 </h2>
@@ -780,7 +780,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HIb4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北约不考虑派地面部队打击IS</a>
 </h2>
