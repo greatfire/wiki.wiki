@@ -21,7 +21,7 @@
 </h2>
 <p>五角大楼新闻发言人批评特朗普的禁止穆斯林入境讲话有助伊斯兰国政治宣传。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_syria_russia_sub" target="bbc-mirror">俄军尝试潜基巡航导弹打击伊斯兰国</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>赶科研创业大潮，中台新韩年青人早已参与其中，遥遥领先香港了……</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_paris_attack_ringleader_greece" target="bbc-mirror">巴黎袭击“主谋”曾成功逃过追捕</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>有意代表共和党参选美国总统的特朗普因为先前抨击穆斯林的言论而受到党内和党外人士的强烈谴责。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_us_destroyer_test" target="bbc-mirror">美国最大驱逐舰“朱姆沃尔特”号试航</a>
 </h2>
