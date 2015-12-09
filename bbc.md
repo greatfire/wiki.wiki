@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_beijing_air_pollution" target="bbc-mirror">北京雾霾红色预警进入第二天　明日有望改善</a>
+</h2>
+<p>北京启动空气重污染红色预警进入第二天，预期即将抵达京津冀地区的冷空气将让雾霾情况有所改善。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_australia_bitcoin" target="bbc-mirror">澳警方以税务局令搜查比特币疑似发明者住所</a>
 </h2>
 <p>澳大利亚警方以税务局的搜查令突袭一名男子的住所，一天前他被媒体指是虚拟货币“比特币”（Bitcoin）的发明者。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>委内瑞拉选举管理当局公布国会选举最终结果，证实反对派取得三分之二多数，能有效左右政局。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_china_corruption_hubei" target="bbc-mirror">中国反腐败：湖北原副省长郭有明判囚15年</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_us_destroyer_test" target="bbc-mirror">美国最大驱逐舰“朱姆沃尔特”号试航</a>
 </h2>
 <p>美国最大型的驱逐舰“朱姆沃尔特”号首次进行试航。预计该舰明年服役。 驱逐舰外型富有未来感，在雷达探测下看似一艘渔船，犹如“隐形”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151208_ukpressreview_china_anti-gay_bias_chinese_taste_music" target="bbc-mirror">英媒；“秋白打官司”·享受中餐要配乐</a>
-</h2>
-<p>《独立报》报道一名中国女大学生不满高校教材将同性恋视为病态，将中国教育部告上法庭。 《泰晤士报》说，吃中餐时，配上音乐，会食欲大增。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
