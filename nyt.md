@@ -38,7 +38,7 @@
 </h2>
 <p>中国成功的外交活动赢得了英国的支持。这个美国的坚定盟友只是在对外宣布加入亚投行之前24小时知会了美国一声。中国表现的灵活而开放，也始终未放弃美国。                Leon Neal/Agence France-Presse — Getty Images                10月，中国国家主席习近平和英国首相戴维·卡梅伦。英国是中国拉入亚投行的国家之一。                                    Leon Neal/Agence France-Presse — Getty Images                    10月，中国国家...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151208/c08emissions/" target="nyt-mirror">全球碳排放已达峰值，未来趋势取决于中国印度</a>
 </h2>
