@@ -433,7 +433,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJh1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩国开火示警中国渔政船 中方要求澄清</a>
 </h2>
@@ -463,7 +463,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJfK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国十月份出口降幅超预期</a>
 </h2>
