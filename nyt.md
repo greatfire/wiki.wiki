@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151209/c09trumptalk/" target="nyt-mirror">特朗普的说话之道</a>
+</h2>
+<p>如果特朗普当选，美国将迎来一位前所未有的，语言风格黑暗夸张、带有侮辱性的总统。他看到很多问题、很多愚蠢的人，只认为自己至关重要，也只有他能让美国恢复伟大光荣。                Kevin D. Liles for The New York Times                周一，唐纳德·J.·特朗普在佐治亚州梅肯参加活动。                一位总统的语言通常是庄严的、慎重的，有时甚至是严肃的。如果唐纳德·J.·特朗普当选，可能会改变这一切。回顾过去一周他的公开讲话，特朗普先生跟美国过去五位总统的用词选择显著不同。特朗普先生的语言更加黑暗，更加暴力，更带有侮辱...</p>
+<p>
+	<small> ============== 9小时前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/books/20151208/t08bookfleming/" target="nyt-mirror">那个用黄金打字机创造出007的男人</a>
 </h2>
 <p>不管你是出版业者，还是007的粉丝，《拥有黄金打字机的男人：伊恩·弗莱明关于詹姆斯·邦德的书信集》读来都会让你兴奋。或许，它还是如何成为畅销小说作家的实战手册。                    Patricia Wall/The New York Times                                                            Rex Features via Associated Press                    伊恩·弗莱明。                    伊恩·弗莱明(Ian Fleming)喜欢女人，喜欢开快...</p>
@@ -43,6 +49,12 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151209/c09dalailama3/" target="nyt-mirror">最后的达赖喇嘛？（三）：两个身份</a>
 </h2>
 <p>达赖喇嘛的一生可以看作是一场漫长而英勇的努力，誓要化解他的两个身份之间的矛盾：一个虔诚的僧侣和一个勉强为之的政客。他的第二个身份很失败。                Raghu Rai/Magnum Photos for The New York Times                                （一）暮年的偶像。（二）肉体与精神的流亡。达赖喇嘛生活在一座守卫森严的院落里，在达兰萨拉(Dharamsala)郊外上城区(McLeod Ganj)的一个小山顶上。外人很少被允许进入他的私人住所，那座两层小楼是他睡觉和冥想的地方。但是外人不难猜测，从那里可以欣赏南部坎格拉山谷...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151209/c09worldview/" target="nyt-mirror">特朗普反穆斯林言论在中国引起共鸣</a>
+</h2>
+<p>美国共和党总统候选人特朗普扬言要全面禁止穆斯林入境，引来欧洲和穆斯林国家一片骂声。中国人却在社交媒体上为他点赞，认同他安全至上的立场。                Sean Rayford/Getty Images                本周一，唐纳德·J·特朗普前往南卡罗来纳州，在停靠在那里的“约克城号”航母上参加集会并讲话。                伦敦——共和党候选人唐纳德·J·特朗普(Donald J. Trump)呼吁禁止穆斯林进入美国的一天之后，本周二，世界上很多其他地方的人都带着迷惑不解而绝望的神情注视着美国大选：这个国家可以把一个肯尼亚黑人穆斯林的儿子两度选入白...</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
@@ -133,18 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151208/c08emissions/" target="nyt-mirror">全球碳排放已达峰值，未来趋势取决于中国印度</a>
 </h2>
 <p>新数据显示全球排放量或已近极值，今年有望下降。但专家对未来仍持谨慎态度，认为随着中国经济转好，印度燃煤量大增，全球碳排放可能重新增长。                China Stringer Network/Reuters                本周一，因为室外雾霾太严重，北京的学生在教室里做运动。新的数据显示，工业温室气体排放量有望在2015年出现下降。                                    Carlos Barria/Reuters                    中国甘肃的风电站。中国政府承诺，其排放量将在2030年左右停止增长。    ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151209/c08iht-green-scooter/" target="nyt-mirror">机车界的“特斯拉”？台湾电机车实践能源创新</a>
-</h2>
-<p>台湾新创公司Gogoro研发全电力转动系统的电动车，设置电池交换网，以求减少机车废气污染。该公司也在探索进入能源服务的可能性。台北政府积极鼓励民众购买电动机车。                Sean Marc Lee for The New York Times                台湾台北的早高峰。在这里，机车是人们首选的交通工具。                                    Sean Marc Lee for The New York Times                    Gogoro首席执行官陆学森表示，截至11月末，该公司的机车在台北电...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151208/cc08bluewhale/" target="nyt-mirror">巴黎竖起巨型蓝鲸像呼吁停止捕鲸（英文）</a>
-</h2>
-<p>巴黎气候大会期间，塞纳河边竖立起一座巨大蓝鲸雕塑，以抗议日本长期以“科学研究”为名大肆捕杀鲸鱼，警示世人濒危物种危在旦夕。（中文网欢迎读者试译本文。）                Benoit Tessier/Reuters                曾在1912年于南大西洋被捕获的鲸鱼Bluebelle的金属雕塑正在巴黎展出。                摘要：巴黎气候变化大会期间，在塞纳河左岸竖立起一座实物大小、高110英尺的巨大蓝鲸雕塑，警示着世界各地的与会代表，濒危物种危在旦夕，日本长期以“科学研究”为名大肆捕杀鲸鱼的行为亟待制止。PARIS — A life-size ins...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
