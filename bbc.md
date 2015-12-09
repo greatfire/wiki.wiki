@@ -21,7 +21,7 @@
 </h2>
 <p>中国政府表示，中国将为约1300万没有户口的“黑户”办理户口登记，以便让这些因没有户口而缺乏社会保障、无法升学、缺乏医疗保障的人员获得基本的人权。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_china_internet" target="bbc-mirror">中国网络主管官员为治理和管理互联网辩护</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中共《环球时报》在维权律师浦志强煽动民族仇恨案召开审前会议后发文，预先批评西方舆论“攻击中国法治”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_taiwan_military_housing_probe" target="bbc-mirror">王如玄买卖台湾军宅将被调查是否逃漏税</a>
 </h2>
