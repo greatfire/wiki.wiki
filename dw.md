@@ -38,7 +38,7 @@
 今年11月初，中国国家主席习近平表示，中国的年经济增长率应至少保持6.5%，才能实现到2020年国内生产总值和人均收入在2010年基础上翻一番的目标。</p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJWz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">延展阅读踩踏事件</a>
 </h2>
@@ -631,7 +631,7 @@ rechts
 奥斯本还透露，有关欧盟政治改革的协商已经取得进展。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HIqU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：服务于和平的军港</a>
 </h2>
