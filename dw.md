@@ -17,6 +17,81 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HKRs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港府研纳内地法律入《基本法》推“一地两检”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）所谓高铁"一地两检"，意指要在香港境内同时完成两地出入境手续。袁国强上月到北京与与中国相关部门商讨"一地两检"时，已明言容许内地执法人员来港执法是无可避免。他周三在香港立法会会议上进一步表示，会研究内地人员在西九龙总站特定范围执行内地法律，也会研究是否需要将相关内地法律纳入《基本法》附件三。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%A6%99%E6%B8%AF%E9%AB%98%E9%93%81%E4%B8%80%E5%9C%B0%E4%B8%A4%E6%A3%80%E6%88%90%E5%AE%AA%E5%88%B6%E4%BF%9D%E5%8D%AB%E6%88%98/a-18892799" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">香港高铁一地两检成宪制保卫战？ </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>修建广深港高速铁路，让香港与中国铁路系统接轨，本来是好事。不过，工程延误超支逾百亿港元，已触动香港人神经，加上棘手的“一地两检”问题，允许中国公安到香港境内执法，势必再掀一场中港矛盾的政治争执。 (03.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>泛民齐声反对　斥破坏一国两制</b> </p>
+<p>
+袁国强的言论随即引来泛民主派议员强烈批评。公民党的法律界议员郭荣铿引述香港大律师公会2002年的说法，认为内地法律在港实施的做法不恰当。他认为，此举非常危险，严重破坏一国两制，担心日后会有更多香港自治范围以外的内地法律，例如《国家安全法》和内地刑法"寻衅滋事罪"等引入香港。工党的李卓人更称，引入内地法律到香港，较全国人大常委会释法更令人害怕。</p>
+<p>
+袁国强反驳称，根据《基本法》有关引入内地法律入附件三，有相当限制，现阶段不宜太武断指有关方案违反《基本法》或一国两制，引起不必要恐慌。他又指，即使有意见建议采取"车上完成出入境检查"的办法，由于香港到深圳福田只有14分钟车程，能否处理500多名乘客出入境过关手续，要小心探讨其实际操作的可能性。</p>
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="18746509">
+<div class="mediaItem" data-media-id="18746509">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="0"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="http://tv-download.dw.de/Events/mp4/vdt_zh/2015/bchi150928_005_inthkfinal_01f_sd.mp4"><input type="hidden" name="file_duration" value="55"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="“占中运动”后的香港社会"><input type="hidden" name="media_id" value="18746509"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2015/bchi150928_005_inthkfinal_01f.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">	00:55
+</span>
+</div>
+
+</div>
+<div class="teaserContentWrap information">
+<h2>“占中运动”后的香港社会</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div> <p>
+<b>"附件三"限国防外交　香港自治范围外法律</b> </p>
+<p>
+根据香港《基本法》第十八条，列入附件三的全国性法例，只限于国防、外交和其他不属于香港特区自治范围的法律，全国人大常委会要先征询基本法委员会和香港特区政府意见。自香港回归18年多以来，一共三次在《基本法》附件三中增减内地法例，包括国旗法丶国徽法和驻军法等六条全国性法律，但并没有出入境的相关法例。</p>
+<p>
+据港媒报道，基本法委员会委员刘乃强认为"一地两检" 关乎内地法律，可列入《基本法》附件三，因为有关法例已在香港自治范围外。全国人大代表田北辰则认为，既然香港人接受《基本法》在港实施，亦应接受这个做法。</p>
+<p>
+<b>细节繁复需小心处理</b> </p>
+<p>
+香港资深大律师汤家骅接受德国之声访问时表示，曾与律政司司长袁国强就"一地两检" 问题沟通。他认为，若有关法例只限于出入境事务，让内地人员在港办理出入境手续，没有拘捕等刑法权利，可以纳入附件三，但若果涉及刑法，则会违反一国两制原意。</p>
+<p>
+他又指出，法律实际操作亦极为复杂，例如乘客在列车上犯事，但列车仍在香港境内，究竟应该根据香港法律办事，还是如其他国家有关航运做法。如果按照后者，则列车属于中国，便应该根据中国内地法律执法。类似细节都要仔细研究。</p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HKR6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔当选《时代》周刊年度风云人物</a>
 </h2>
 <p>
@@ -679,37 +754,6 @@
 莫迪政府去年曾表示，将向外资开放铁路领域。在陆运、海运和空运的夹击之下，印度铁路的货运量日益减少。</p>
 <p>
 去年，一列印度客运火车创下运行时速新纪录，达到每小时160公里，但仅仅相当于日本新干线最高时速的一半左右。而中国高铁的速度下限是每小时200公里，试运行最高时速可达400公里以上。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HJ7T?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“伊斯兰国”的武器从哪里来？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）大赦国际周二（12月8日）公布的这份报告指出，许多国家多年来大量对伊拉克出口武器，以及该国薄弱的武器管控，是造成"伊斯兰国"拥有庞大武器库的原因。</p>
-
-<p>
-目前"伊斯兰国"使用的武器主要是从伊拉克政府军缴获的"战利品"。报告称，这些武器装备来自20多个国家其中有俄罗斯、中国、美国以及包括德国在内的多个欧盟国家。</p>
-<p>
-大赦国际的武器专家威尔肯（Patrick Wilcken）称，这一现状是"毫无顾忌的武器贸易如何助长大规模暴行的最好例证"。这一交易始于上世纪七十和八十年代对萨达姆政府的武器出口。2003年萨达姆政权被推翻后，对伊拉克的武器供应仍然源源不断。</p>
-<p>
-"伊斯兰国"在多条战线上夺取了多个政府军队和警察基地的武器库。例如该组织2014年攻占伊拉克第二大城市摩苏尔（Mosul）时，缴获了大量武器装备。而不到两周后，其中部分武器出现在500公里以外的叙利亚北部战场。这些武器不仅被用来与政府军作战，还被用来屠杀、压制平民。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18901411/18332689" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18332689_404,00.jpg" alt="Symbolbild IS Soldaten" title="IS的武器来自25个国家"></a>
-<p>IS的武器来自25个国家</p>
-</div> 
-<p>
-威尔肯指出："过去数十年进入伊拉克的数量巨大的武器，得不到有效管理和监控，使得伊斯兰国和其他武装组织轻而易举地获得了武器来源。"</p>
-<p>
-大赦国际的调查显示，"伊斯兰国"的武器装备包括俄式的AK47自动步枪、伊拉克、中国、美国、德国以及比利时制造的步枪。调查依据包括在当地拍摄的录像和照片，专家从中确认了25个国家制造的武器和弹药。</p>
-<p>
-大赦国际呼吁所有国家对伊拉克的武器出口实施严格的限制，具体来说，若不能证明其用途，即适用禁运条例。该组织还呼吁各国对叙利亚政府军和涉及战争罪行的反叛武装实施武器禁运。"向伊拉克和叙利亚肆无忌惮出口武器的严重后果，是对全世界的军火出口商敲响的警钟。"</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
