@@ -63,7 +63,7 @@
 </h2>
 <p>五角大楼新闻发言人批评特朗普的禁止穆斯林入境讲话有助伊斯兰国政治宣传。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_syria_russia_sub" target="bbc-mirror">俄军尝试潜基巡航导弹打击伊斯兰国</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>莫斯科红场除了列宁墓，还有大型购物中心？BBC中文网记者子川带您了解今日俄罗斯。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/12/151208_hk_review_tech_wave" target="bbc-mirror">香港年青人 投入科创大潮正当时</a>
 </h2>
