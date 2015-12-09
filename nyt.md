@@ -110,7 +110,7 @@
 </h2>
 <p>奥巴马在黄金时段发表全国演讲，承认巴黎和加州袭击案加剧了人们的担忧，但强调“必将战胜”恐怖主义。奥巴马的反ISIS政策并没有明显变化。                Pool photo by Saul Loeb                周日，美国总统奥巴马在白宫发表全国讲话，谈到反恐怖主义和对伊斯兰国的打击。                                    Doug Mills/The New York Times                    周日，反对伊斯兰国的穆斯林在白宫附近祈祷。                    华盛顿——继上周加州发生恐怖袭...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151207/c07iht-edkuik/" target="nyt-mirror">在中美之间，东盟国家选择骑墙</a>
 </h2>
