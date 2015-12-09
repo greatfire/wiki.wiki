@@ -27,7 +27,7 @@
 </h2>
 <p>俄国军方称，首次从部署在地中海的基洛潜艇发射巡航导弹，打击伊斯兰国。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151208_pic_gallery_moscow" target="bbc-mirror">图辑：莫斯科红场和克里姆林宫</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>涉嫌酒店盗取中国女演员刘涛珠宝的波兰男子被丹麦判处监禁13天。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_iraq_ramadi_is" target="bbc-mirror">伊拉克政府军夺回IS占拉马迪大部</a>
 </h2>
