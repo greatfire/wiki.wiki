@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/12/151209_focusonchina_terrorism_ethnic_repression" target="bbc-mirror">透视中国：中国在进行反恐还是民族镇压？</a>
+</h2>
+<p>巴黎枪击案发生后，北京加强镇压本土的暴力攻击，令中国的民族问题再次受到关注，同时也引起中国舆论对国际舆论的所谓双重标准的指责。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_paris_bataclan_identified" target="bbc-mirror">巴黎警方确认第三名自杀袭击者的身份</a>
 </h2>
 <p>上个月的巴黎袭击中在巴塔克兰剧院自爆身亡的第三名袭击者的身份已经被警方查明。他曾在2013年与一组激进穆斯林青年去过叙利亚。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>北京仍受严重雾霾影响，“红色预警”仍然生效。BBC中国总编辑凯瑞看看北京居民如何过日子。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_venezuela_election_results" target="bbc-mirror">委内瑞拉选举当局确认反对派大捷</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_paris_attack_ringleader_greece" target="bbc-mirror">巴黎袭击“主谋”曾成功逃过追捕</a>
 </h2>
 <p>被指上月巴黎袭击主谋阿巴伍德曾在今年一月遭希腊追捕，但他成功潜逃并最终作案。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_ana_venezuela_leung" target="bbc-mirror">分析：委内瑞拉变天对中国投资的影响</a>
-</h2>
-<p>委内瑞拉左翼政党失去议会多数；中国在当地数百亿美元的投资会否竹篮打水？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
