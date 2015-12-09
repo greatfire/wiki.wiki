@@ -99,7 +99,7 @@
 </h2>
 <p>国民党副总统参选人王如玄周二召开记者会说明购买军宅的细节。为什么王如玄要为她的投资出面道歉？“军宅”是什么类型的房地产？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151209_vid_china_smog" target="bbc-mirror">视频：北京人在“红色”雾霾下的日子</a>
 </h2>
