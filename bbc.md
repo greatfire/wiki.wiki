@@ -81,7 +81,7 @@
 </h2>
 <p>涉嫌酒店盗取中国女演员刘涛珠宝的波兰男子被丹麦判处监禁13天。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_iraq_ramadi_is" target="bbc-mirror">伊拉克政府军夺回IS占拉马迪大部</a>
 </h2>
