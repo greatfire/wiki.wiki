@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_paris_bataclan_identified" target="bbc-mirror">巴黎警方确认第三名自杀袭击者的身份</a>
+</h2>
+<p>上个月的巴黎袭击中在巴塔克兰剧院自爆身亡的第三名袭击者的身份已经被警方查明。他曾在2013年与一组激进穆斯林青年去过叙利亚。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151209_coc_tu_youyou" target="bbc-mirror">大家谈中国：从屠呦呦获奖看中西医之争</a>
+</h2>
+<p>今年84岁的中国著名女药学家屠呦呦成为2015年诺贝尔医学奖的得主之一，她也是有史以来获得诺贝尔医学奖的第12位女性。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151209_fooc_delhi_air_pollution" target="bbc-mirror">记者来鸿：不输北京—说说德里“毒气室”</a>
 </h2>
 <p>雾霾又来了，北京拉响红色警报。德里能有一拼，冬天也成了雾都。原来的蓝天保卫战为什么没打赢？今后希望有多大？</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>国民党副总统参选人王如玄周二召开记者会说明购买军宅的细节。为什么王如玄要为她的投资出面道歉？“军宅”是什么类型的房地产？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151209_vid_china_smog" target="bbc-mirror">视频：北京人在“红色”雾霾下的日子</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_iraq_ramadi_is" target="bbc-mirror">伊拉克政府军夺回IS占拉马迪大部</a>
 </h2>
 <p>伊拉克政府军宣称从伊斯兰国手中夺回五月份失守的中部重镇拉马迪大部城区。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151208_anglo_american_restructuring" target="bbc-mirror">英美资源集团宣布重组拟裁员8.5万人</a>
-</h2>
-<p>在英美资源集团股价下跌10%之际，该公司宣布出售资产和裁员近三分之二的大规模重组计划。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151208_trump_condemned" target="bbc-mirror">特朗普“禁穆斯林入境美国”被各方围攻</a>
-</h2>
-<p>有意代表共和党参选美国总统的特朗普因为先前抨击穆斯林的言论而受到党内和党外人士的强烈谴责。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
