@@ -21,7 +21,7 @@
 </h2>
 <p>中国政府表示，中国将为约1300万没有户口的“黑户”办理户口登记，以便让这些因没有户口而缺乏社会保障、无法升学、缺乏医疗保障的人员获得基本的人权。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_china_internet" target="bbc-mirror">中国网络主管官员为治理和管理互联网辩护</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>在巴黎气候大会上，中国、印度、巴西和南非“基础四国”的代表发布联合声明，强调团结一致，敦促发达国家兑现每年1000亿美元的资金承诺。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_asia_aging_population" target="bbc-mirror">亚洲人口老龄化速度最快 改革迫在眉睫</a>
 </h2>
