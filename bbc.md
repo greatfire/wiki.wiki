@@ -105,7 +105,7 @@
 </h2>
 <p>澳大利亚警方以税务局的搜查令突袭一名男子的住所，一天前他被媒体指是虚拟货币“比特币”（Bitcoin）的发明者。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_explainer_taiwan_military_housing" target="bbc-mirror">台湾大选：为什么王如玄买卖军宅招致批评？</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>委内瑞拉选举管理当局公布国会选举最终结果，证实反对派取得三分之二多数，能有效左右政局。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_china_corruption_hubei" target="bbc-mirror">中国反腐败：湖北原副省长郭有明判囚15年</a>
 </h2>

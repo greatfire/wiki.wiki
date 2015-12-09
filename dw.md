@@ -127,7 +127,7 @@
 他又指出，法律实际操作亦极为复杂，例如乘客在列车上犯事，但列车仍在香港境内，究竟应该根据香港法律办事，还是如其他国家有关航运做法。如果按照后者，则列车属于中国，便应该根据中国内地法律执法。类似细节都要仔细研究。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HKR6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔当选《时代》周刊年度风云人物</a>
 </h2>
@@ -267,7 +267,7 @@
 针对恰培和"国家社会主义地下党"的另外4名涉案帮凶的刑事诉讼被看作是德国历史上最耸人听闻也是规模最大的案件。观察人士猜测，该案件可能会于2016年春天宣判。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJfW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"占中"被殴涉事人否认袭警和阻差办公</a>
 </h2>
