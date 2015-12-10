@@ -51,7 +51,7 @@
 </h2>
 <p>周三中国互联网主管官员鲁炜坚决为中国严格管理互联网作辩护，他说北京为了网络自由有必要审查那些非法内容。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_cluster_taiwan_eric-chu_iv_vid" target="bbc-mirror">视频专辑：专访国民党主席朱立伦</a>
 </h2>
