@@ -23,9 +23,21 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151210_taiwan_singer_jolin_tsai" target="bbc-mirror">台湾歌手蔡依林“超催泪”励志告白网络热传</a>
+</h2>
+<p>台湾歌手蔡依林在韩国音乐颁奖典礼上的演出引来好评后，网友翻出数年前她在演唱会上的一段告白，五天内吸引61万人观看。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_us_china_liu_xiaobo" target="bbc-mirror">国际人权日　美国再促中国释放刘晓波</a>
 </h2>
 <p>美国国会对华机关在国际人权日之际再次批评中国持续囚禁2010年诺贝尔和平奬得主刘晓波。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151210_iaaf_2021_france_probe" target="bbc-mirror">法国将深入调查2021田径世锦赛主办权决定</a>
+</h2>
+<p>BBC获悉，法国检察部门正在调查国际田联（IAAF）将2021年田径世锦赛主办权授予美国城市尤金的决定。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_taiwan_mainland_students" target="bbc-mirror">大陆律师发公开信促台给予陆生健保</a>
 </h2>
 <p>中国大陆维权律师王秋实在12月10日世界人权日之际发表公开信，呼吁台湾政府及立法院给予在台留学的中国大陆留学生的健保资格。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_kuala_lumpur_jets" target="bbc-mirror">吉隆坡国际机场为三架波音飞机寻找主人</a>
-</h2>
-<p>马来西亚首都吉隆坡国际机场上，三架波音飞机已经停泊了一年。机场当局在报纸上刊登寻主启事。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/12/151209_focusonchina_terrorism_ethnic_repression" target="bbc-mirror">透视中国：中国在进行反恐还是民族镇压？</a>
-</h2>
-<p>巴黎枪击案发生后，北京加强镇压本土的暴力攻击，令中国的民族问题再次受到关注，同时也引起中国舆论对国际舆论的所谓双重标准的指责。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
