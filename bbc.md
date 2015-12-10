@@ -27,7 +27,7 @@
 </h2>
 <p>雅虎今年1月曾宣布出售旗下的互联网业务，其中包括其拥有的阿里巴巴15%的股份。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_japan_shrine_suspect" target="bbc-mirror">爆破靖国神社韩国疑犯访日“自投罗网”</a>
 </h2>
@@ -46,6 +46,12 @@
 <p>中国首都北京结束了持续三天的首个雾霾红色预警，官方发表公开信感谢市民为遏制污染恶化“作出重大贡献”。</p>
 <p>
 	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_malaysia_corruption_najib" target="bbc-mirror">马来西亚总理面对财政丑闻拒不辞职</a>
+</h2>
+<p>马来西亚总理纳吉因被指收受不明来历捐款而备受压力，但他表示自己决不退让。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_us_trump_vs_ali" target="bbc-mirror">反穆斯林言论发酵　美国拳王阿里加入批评特朗普行列</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_un_china_torture" target="bbc-mirror">联合国人权组织呼吁中国停止酷刑虐待囚犯</a>
 </h2>
 <p>联合国一人权观察机构说，中国的警察局和监狱里酷刑虐待在押者的现象普遍，呼吁立即停止这种行为并关闭它所称的“黑牢”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_china_train_ticket_app" target="bbc-mirror">中国铁路订票软件图片验证难倒春运旅客</a>
-</h2>
-<p>中国铁路部门近日启动2016年“春运”订票工作，但其网络订票服务的图片验证让无数旅客感到沮丧。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
