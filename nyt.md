@@ -32,7 +32,7 @@
 </h2>
 <p>经济政策研究所称，2001年至2013年间，沃尔玛从中国进口商品，导致美国超40万个就业岗位流失，大部分属于制造业。但随着中国劳动力成本上涨，情况可能逆转。                Joe Raedle/Getty Images                迈阿密的一家沃尔玛门店。据一家进步派研究机构新发布的报告，沃尔玛在2013年至少从中国进口了490亿美元的商品。                据经济政策研究所(Economic Policy Institute)估计，2001年至2013年期间，美国最大零售商及进口商沃尔玛(Walmart)从中国进口商品，导致国内超过40万个职位...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151210/c10australia/" target="nyt-mirror">澳大利亚警方突袭，或为搜寻比特币发明者</a>
 </h2>
@@ -51,6 +51,12 @@
 <p>官方报告称60年代以来中国各地冰川表面积减少超10%；冰川所在地区洪水、山体滑坡等灾害频发。冰川消融威胁中国及亚洲水源供应，各国或为争夺水资源产生争端。                Adam Dean for The New York Times                2005到2014年间，中国最大的冰川之一梦柯冰川年平均退缩速度是54英尺。1993到2005年间，其退缩速度是一年26英尺。                                    Adam Dean for The New York Times                    甘肃石包城乡，66...</p>
 <p>
 	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151210/t10bookwarrick/" target="nyt-mirror">一本探秘ISIS邪恶起源的新书</a>
+</h2>
+<p>华盛顿邮报记者瓦里克的新书《黑旗》对了解伊斯兰国和其教父扎卡维来说是一个开始。大量美国和约旦的情报人员亲自讲述，是错误消息和不实言论，助长了恐怖主义。                    James Nieves/The New York Times                                                            Department of Defense, via Getty Images                    阿布·穆萨布·扎卡维，伊斯兰国前身组织的创始人。                               ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20151210/t10iht-social/" target="nyt-mirror">社交媒体倒逼奢侈品牌平民化</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/books/20151208/t08bookfleming/" target="nyt-mirror">那个用黄金打字机创造出007的男人</a>
 </h2>
 <p>不管你是出版业者，还是007的粉丝，《拥有黄金打字机的男人：伊恩·弗莱明关于詹姆斯·邦德的书信集》读来都会让你兴奋。或许，它还是如何成为畅销小说作家的实战手册。                    Patricia Wall/The New York Times                                                            Rex Features via Associated Press                    伊恩·弗莱明。                    伊恩·弗莱明(Ian Fleming)喜欢女人，喜欢开快...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/people/20151209/tc09xuzhiyuan/" target="nyt-mirror">许知远：把创业热情转变成社会重建</a>
-</h2>
-<p>正在创作《梁启超传》的许知远看来，梁启超的巨大影响力不仅来源于他的思考与写作，也来自与新技术与商业的结合。启蒙总是依赖组织与技术，这或许可以理解为他创业的初衷。                CFP                许知远                                    CFP                                                            -                    9月出版的英文著作《Paper Tiger：Inside the Real China》收录了许知远自2007年在境外媒体上...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
