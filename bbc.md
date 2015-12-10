@@ -21,7 +21,7 @@
 </h2>
 <p>许多人说他是无情的独裁者，但一些加纳人认为，卡扎菲是救世主，迄今难忘。不管你怎么看，卡扎菲真有一点好像没说错。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_ctm_law" target="bbc-mirror">经历32年 中国当局通过中医药法草案</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>BBC获悉，法国检察部门正在调查国际田联（IAAF）将2021年田径世锦赛主办权授予美国城市尤金的决定。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_australia_terror_arrest" target="bbc-mirror">悉尼警方拘捕涉嫌“策划恐袭”青少年</a>
 </h2>
