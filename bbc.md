@@ -35,11 +35,17 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_china_fosun_guo" target="bbc-mirror">中国媒体：复星集团旗下相关股票或将停牌</a>
+</h2>
+<p>就在中国媒体报道复星集团董事长郭广昌“被调查”后，该集团内部人士对媒体透露，复星旗下的相关股票周五或停牌。</p>
+<p>
+	<small> ============== 7小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_china_fosun_guo" target="bbc-mirror">中国媒体指复星集团董事长郭广昌”失联”</a>
 </h2>
 <p>据中国媒体报道，多次陷入“被调查”传闻的上海复星集团董事长郭广昌“已失联”。财新网表示，目前尚不清楚失联的郭广昌是正接受调查还是协助调查。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151210_happy_birthday_case_resolved" target="bbc-mirror">“祝你生日快乐”版权案达成庭外和解</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>香港大学法律学院前院长陈文敏首次在公开场合谈及副校长风波一事，并指香港学术自由确实受到威胁，而事件令到公众关注学术自由。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151210_ivf_puppies" target="bbc-mirror">全球首批试管小狗诞生 濒危动物有望获救</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>雅虎今年1月曾宣布出售旗下的互联网业务，其中包括其拥有的阿里巴巴15%的股份。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_japan_shrine_suspect" target="bbc-mirror">爆破靖国神社韩国疑犯访日“自投罗网”</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>马来西亚总理纳吉因被指收受不明来历捐款而备受压力，但他表示自己决不退让。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_south_korea_temple_stand_off" target="bbc-mirror">韩国工会领袖藏身首尔名寺多日后被捕</a>
-</h2>
-<p>被韩国当局指控主导11月“暴力示威”的工会领袖韩相均在首尔名寺曹溪寺藏身23天后接受警方逮捕。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
