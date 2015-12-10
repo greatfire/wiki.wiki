@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151210_fooc_messiah_of_africa" target="bbc-mirror">记者来鸿：怀念“非洲大救星”卡扎菲</a>
+</h2>
+<p>许多人说他是无情的独裁者，但一些加纳人认为，卡扎菲是救世主，迄今难忘。不管你怎么看，卡扎菲真有一点好像没说错。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_ctm_law" target="bbc-mirror">经历32年 中国当局通过中医药法草案</a>
 </h2>
 <p>中国国务院常务会议通过《中医药法（草案）》，并将提请全国人大常委会审议。评论认为，此举是中国在中医药立法过程中的关键一步。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_hongkong_johannes_chan_speech" target="bbc-mirror">港大陈文敏首次公开场合评论副校长风波</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_china_internet" target="bbc-mirror">中国网络主管官员为治理和管理互联网辩护</a>
 </h2>
 <p>周三中国互联网主管官员鲁炜坚决为中国严格管理互联网作辩护，他说北京为了网络自由有必要审查那些非法内容。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_cluster_taiwan_eric-chu_iv_vid" target="bbc-mirror">视频专辑：专访国民党主席朱立伦</a>
-</h2>
-<p>台湾总统大选前夕，BBC中文总监李文在台北专访国民党主席，总统候选人朱立伦，谈论选举、个人诚信、两岸关系、美台关系、国际关系等问题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
