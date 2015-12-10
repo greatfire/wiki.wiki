@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_ctm_law" target="bbc-mirror">经历32年 中国当局通过中医药法草案</a>
+</h2>
+<p>中国国务院常务会议通过《中医药法（草案）》，并将提请全国人大常委会审议。评论认为，此举是中国在中医药立法过程中的关键一步。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151210_ivf_puppies" target="bbc-mirror">全球首批试管小狗诞生 濒危动物有望获救</a>
 </h2>
 <p>美国科学家说，经过多年的努力，世界首批由体外授精培育的“试管”小狗出生。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151210_yahoo_alibaba" target="bbc-mirror">雅虎宣布放弃出售阿里巴巴股份计划</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_time_merkel_person" target="bbc-mirror">默克尔当选《时代》周刊年度风云人物</a>
 </h2>
 <p>美国《时代》周刊宣布年度风云人物为德国总理默克尔，赞扬她在欧洲主权债、难民和移民、及俄罗斯干预乌克兰等危机期间所展现的领导能力。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_un_china_torture" target="bbc-mirror">联合国人权组织呼吁中国停止酷刑虐待囚犯</a>
-</h2>
-<p>联合国一人权观察机构说，中国的警察局和监狱里酷刑虐待在押者的现象普遍，呼吁立即停止这种行为并关闭它所称的“黑牢”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
