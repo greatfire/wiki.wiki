@@ -75,7 +75,7 @@
 </h2>
 <p>BBC获悉，法国检察部门正在调查国际田联（IAAF）将2021年田径世锦赛主办权授予美国城市尤金的决定。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_australia_terror_arrest" target="bbc-mirror">悉尼警方拘捕涉嫌“策划恐袭”青少年</a>
 </h2>
