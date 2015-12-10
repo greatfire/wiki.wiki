@@ -51,7 +51,7 @@
 </h2>
 <p>周三中国互联网主管官员鲁炜坚决为中国严格管理互联网作辩护，他说北京为了网络自由有必要审查那些非法内容。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_cluster_taiwan_eric-chu_iv_vid" target="bbc-mirror">视频专辑：专访国民党主席朱立伦</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>美国《时代》周刊宣布年度风云人物为德国总理默克尔，赞扬她在欧洲主权债、难民和移民、及俄罗斯干预乌克兰等危机期间所展现的领导能力。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_un_china_torture" target="bbc-mirror">联合国人权组织呼吁中国停止酷刑虐待囚犯</a>
 </h2>
