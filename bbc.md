@@ -75,7 +75,7 @@
 </h2>
 <p>许多人说他是无情的独裁者，但一些加纳人认为，卡扎菲是救世主，迄今难忘。不管你怎么看，卡扎菲真有一点好像没说错。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_russia_china_high_speed_railway_1" target="bbc-mirror">聚焦“莫斯科—喀山”高铁：支持与反对声同在</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>美国科学家说，经过多年的努力，世界首批由体外授精培育的“试管”小狗出生。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151210_yahoo_alibaba" target="bbc-mirror">雅虎宣布放弃出售阿里巴巴股份计划</a>
 </h2>
