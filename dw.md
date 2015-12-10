@@ -17,6 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HL5q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾未未：人权与言论自由维护艺术的核心含义</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）艾未未在墨尔本的维多利亚国家画廊举办新的展览，人权和政治是重要的主题。他也表示，要反对不公正，必须有人付出代价。</p>
+<p>
+艾未未向澳大利亚广播公司表示，言论自由和人权从来不是免费得到的。他说，必须有人付出代价、作出努力。"是的，我曾承受痛苦，很多人仍在承受痛苦。我的律师仍在狱中，已一年半。还有许多许多人仍在狱中。"</p>
+<p>
+艾未未是中国最知名的当代艺术家。2011年，他因致力于民主和人权及批评北京政府而被拘禁81天。</p>
+<p>
+此后，他受到软禁，并被没收护照，今年7月才重新发还给他，使他能出国旅行。</p>
+<p>
+在问及他的活动和艺术是否在改变中国时，艾未未回答说："我想，如果我能改变自己，就能改变中国。我是中国的一部分，中国是我的一部分。所以，每一天我都在尝试作一些改变。"</p>
+<p>
+他补充说："我尝试活出我的信念。我尝试告诉自己，多关注别人的声音… …以及帮助那些弱势和不能发声的人。"</p>
+<p>
+艾未未表示，他关心人权与言论自由，这也保护着艺术的最核心含义。</p>
+<p>
+安迪·沃霍尔与艾未未联展为世界首次，主旨为探究两名艺术家在理念上的共同兴趣。展品超过300余件，包括沃霍尔鲜为人知、从未展出的作品以及艾未未的新作。</p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HL1x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京解除雾霾“红色预警”</a>
 </h2>
 <p>
@@ -647,64 +670,6 @@ rechts
 <p>
 [摘编自其它媒体的内容，不代表德国之声的立场与观点]</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HJLa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"占中"殴打事件：七警提堂否认控罪</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）去年10月中旬，香港媒体公布警方在驱散占中示威者时，涉嫌殴打公民党成员曾健超的视频 。此后，
-<a href="http://dw.com/zh/%E5%8D%A0%E4%B8%AD%E6%AE%B4%E6%89%93%E4%BA%8B%E4%BB%B6%E6%89%93%E4%BA%BA%E8%80%85%E4%B8%8E%E8%A2%AB%E6%89%93%E8%80%85%E9%83%BD%E6%9C%89%E9%BA%BB%E7%83%A6/a-18784559">涉事的7名香港警察各被控一项有意图而导致他人身体受严重伤害罪</a>
-，其中一名警员被加控一项普通罪，指他当天在警署内接见室殴打曾健超。</p>
-<p>
-7名警员周二（12月8日）下午在区域法院应讯，他们在庭上由代理律师表示不会认罪。法官将案件押后到明年6月1日正式开审，预计审讯20天，期间7名警员继续获准保释。控方律政司将会传召42名证人，包括38名警员、2名市民、1名专家及1名医生。控方同时呈上10多条从网上下载当天不同媒体拍摄的影片作为呈堂证供，包括由无线新闻拍摄的影片。</p>
-<p>
-不过，法官在庭上质疑控方只从网上下载片段，曾否证明片段真确，没有受到干扰。代表律政司的副刑事检控专员梁卓然表示，片段属于开放资讯，比较过不同媒体拍摄的片段，内容类同，可以互相支持真确性。他又指，曾经联络无线电视查询当天负责拍摄片段的摄影师是谁，但无法取得资料。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18902286/17998395" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17998395_404,00.jpg" alt="Hongkong Proteste 15.10.2015 Ken Tsang Kin-chiu" title="去年10月，被殴打后的曾健超在医院接受治疗。"></a>
-<p>去年10月，被殴打后的曾健超在医院接受治疗。</p>
-</div> <p>
-法官质疑检控人员为何不发出传票，要求有关摄影师出庭作供。又强调，案件受到公众高度关注，影片是案中非常重要的证据，控方应该想到在审讯时会面对多大的挑战，认为有必要由专家鉴证真伪，不希望因为处理证据疏忽而达不到公义，影响聆讯公正性。</p>
-<p>
-辩方的律师代表就表明，会坚持质疑影片的真确性，直到得到专家的鉴定。案件会在明年3月作审前复核，法官希望到时候控方可以处理好有关争议。至于事件中另一主角曾健超，被控涉嫌袭警及阻差办公的案件，会在周三（12月9日）进行审前复核，预计需时三天。</p>
-
-<div class="col3">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserL video" data-media-id="17997893">
-<div class="mediaItem" data-media-id="17997893">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2014/bchi141015_004_hktunnel_01v_sd"><input type="hidden" name="file_duration" value="66"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="网络流传的TVB视频片断"><input type="hidden" name="media_id" value="17997893"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2014/bchi141015_004_hktunnel_01v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">	01:06
-</span>
-</div>
-
-</div>
-<div class="teaserContentWrap information">
-<h2>网络流传的TVB视频片断</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div> 
 </p>
 <p>
 	<small> ============== 2天前</small>
