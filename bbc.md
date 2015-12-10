@@ -69,13 +69,13 @@
 </h2>
 <p>台湾对精神病患者的治疗近年有了长足的进步，同时协助他们重投社会。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151210_vid_china_human_right_lawyers" target="bbc-mirror">视频：中国维权律师处境堪忧</a>
 </h2>
 <p>12月10日是国际人权日。中国今年以来大规模抓捕维权律师，引起国际人权事务群体的关注。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151210_fooc_messiah_of_africa" target="bbc-mirror">记者来鸿：怀念“非洲大救星”卡扎菲</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>雅虎今年1月曾宣布出售旗下的互联网业务，其中包括其拥有的阿里巴巴15%的股份。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_japan_shrine_suspect" target="bbc-mirror">爆破靖国神社韩国疑犯访日“自投罗网”</a>
 </h2>
