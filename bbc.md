@@ -27,7 +27,7 @@
 </h2>
 <p>美国2016年金球奖的提名揭晓，同志爱情片《因为爱你》（Carol）获得金球奖戏剧类最佳影片和最佳女主角等5项提名。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151210_press_review" target="bbc-mirror">英媒：肯德鸡计划明年在西藏拉萨开店</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>BBC中文网记者子川在俄罗斯鞑靼斯坦共和国首府喀山探寻各界人士对中国帮助修建高铁的看法。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_ctm_law" target="bbc-mirror">经历32年 中国当局通过中医药法草案</a>
 </h2>
