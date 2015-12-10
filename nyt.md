@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151210/t10unhappy/" target="nyt-mirror">放心吧，爱生气不影响寿命</a>
+</h2>
+<p>研究人员对100万中年女性进行长达10年的跟踪调查，发现不高兴和紧张情绪与寿命无直接关系。传统认为开心带来健康，生气导致生病，这并没有依据。                Getty Images                                                    Tom Jamieson for The New York Times                    周三发表的一篇研究论文的作者之一理查德·皮托爵士称，“这对脾气坏的人来说是好消息。”该研究对英国的100万中年女性进行了长达十年的跟踪调查。                    放心生气吧...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151210/cc10auto/" target="nyt-mirror">新能源汽车，中国汽车产业雾霾里的一点绿光？</a>
 </h2>
 <p>北京的雾霾红色预警对司机来说不是个好消息，但纯电动汽车却不受影响。受政策刺激，中国新能源汽车销量今年大幅上涨。近日的广州车展展出了有史以来最多的新能源汽车。                Courtesy of Li Yifeng                广州车展上的国产新能源汽车知豆D2。据中汽协数据，今年前十个月中国新能源汽车销量同比增长2.9倍。                                    Courtesy of Pan Nan                    12月6日雾霾再次袭击北京。三天后，北京首次启动雾霾红色预警。              ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151208/t08retro/" target="nyt-mirror">触动世界的“泡泡男孩”</a>
 </h2>
 <p>患有联合免疫缺陷症的“泡泡男孩”维特尔从未触摸过这个世界，但是他短暂的12年的生命给科学界留下了宝贵遗产，医学上的进步让和他一样的病人有了治愈的希望。                The New York Times                大卫·菲利普·维特尔                大卫·菲利普·维特尔(David Phillip Vetter)的墓志铭很恰当地描述了一个事实，“他从未触摸过世界。”他怎么会呢？从他出生后几秒，直到他12岁去世前两周，大卫的整个生活都是在一个又一个塑料泡泡里度过的。触摸世界将在相当短的时间杀死他。即使他在塑料保护膜外的两个星期，也是在医院中徒劳...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151209/c09dalailama3/" target="nyt-mirror">最后的达赖喇嘛？（三）：两个身份</a>
-</h2>
-<p>达赖喇嘛的一生可以看作是一场漫长而英勇的努力，誓要化解他的两个身份之间的矛盾：一个虔诚的僧侣和一个勉强为之的政客。他的第二个身份很失败。                Raghu Rai/Magnum Photos for The New York Times                                （一）暮年的偶像。（二）肉体与精神的流亡。达赖喇嘛生活在一座守卫森严的院落里，在达兰萨拉(Dharamsala)郊外上城区(McLeod Ganj)的一个小山顶上。外人很少被允许进入他的私人住所，那座两层小楼是他睡觉和冥想的地方。但是外人不难猜测，从那里可以欣赏南部坎格拉山谷...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
