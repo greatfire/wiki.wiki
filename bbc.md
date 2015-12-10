@@ -123,7 +123,7 @@
 </h2>
 <p>中国首都北京结束了持续三天的首个雾霾红色预警，官方发表公开信感谢市民为遏制污染恶化“作出重大贡献”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_malaysia_corruption_najib" target="bbc-mirror">马来西亚总理面对财政丑闻拒不辞职</a>
 </h2>
