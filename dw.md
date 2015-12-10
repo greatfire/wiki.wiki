@@ -497,7 +497,7 @@ rechts
 但是新政策执行起来仍需要一个地区接一个地区的开展。有些家庭曾抱怨，即便中央高层承诺改革，但是到落实的阶段却看不出任何变化。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HL5q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾未未：人权与言论自由维护艺术的核心含义</a>
 </h2>
