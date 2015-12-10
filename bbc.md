@@ -21,7 +21,7 @@
 </h2>
 <p>如果属实，这标志着朝鲜的核能力取得了显著进展。但伦敦皇家国际问题研究所的亚洲项目专家对此表示怀疑。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151210_golden_globe_nominations" target="bbc-mirror">电影金球奖提名揭晓《卡罗尔》领跑</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>眷村票，一向是国民党最忠贞的铁票部队，前有“换柱风波”、后有“军宅争议”，这次的总统大选，就算是铁票，恐怕也要生绣了！</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151210_vid_mental_health_tw" target="bbc-mirror">视频：台湾治疗精神病患者的演进</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>涉嫌上个月在东京靖国神社厕所安放定时炸弹的韩国人全昶汉周三再次入境日本时被捕。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_taiwan_human_rights_day" target="bbc-mirror">国际人权日　马英九蔡英文脸书评台湾现况</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>马来西亚总理纳吉因被指收受不明来历捐款而备受压力，但他表示自己决不退让。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_south_korea_temple_stand_off" target="bbc-mirror">韩国工会领袖藏身首尔名寺多日后被捕</a>
 </h2>
