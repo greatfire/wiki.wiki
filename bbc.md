@@ -33,7 +33,7 @@
 </h2>
 <p>中国媒体周三报道，上海海关发现12万只据称是美国3M公司制造的假口罩。这是今年起上海在打击假冒侵权行为中查获的第30起侵权案。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_us_shootings_couple_radicalised" target="bbc-mirror">美加州枪击案：两名疑犯早有“极端化”倾向</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>联合国一人权观察机构说，中国的警察局和监狱里酷刑虐待在押者的现象普遍，呼吁立即停止这种行为并关闭它所称的“黑牢”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_china_train_ticket_app" target="bbc-mirror">中国铁路订票软件图片验证难倒春运旅客</a>
 </h2>
