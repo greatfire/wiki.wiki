@@ -21,7 +21,7 @@
 </h2>
 <p>路透社的报道说，这份声明呼吁在叙利亚建立一个 “代表各个派别的多元政权”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_korea_h_bomb" target="bbc-mirror">朝鲜领导人金正恩称朝鲜已有氢弹</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>眷村票，一向是国民党最忠贞的铁票部队，前有“换柱风波”、后有“军宅争议”，这次的总统大选，就算是铁票，恐怕也要生绣了！</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151210_vid_mental_health_tw" target="bbc-mirror">视频：台湾治疗精神病患者的演进</a>
 </h2>
