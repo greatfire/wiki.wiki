@@ -33,7 +33,7 @@
 </h2>
 <p>美国快餐连锁肯德鸡11年前由于商业方面的挑战和达赖喇嘛的反对放弃了在西藏开分店的计划，现在肯德鸡又计划在西藏开分店。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_china_fosun_guo" target="bbc-mirror">中国媒体：复星集团旗下相关股票或将停牌</a>
 </h2>
