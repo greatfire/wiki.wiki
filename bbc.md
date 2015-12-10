@@ -45,7 +45,7 @@
 </h2>
 <p>中国政府表示，中国将为约1300万没有户口的“黑户”办理户口登记，以便让这些因没有户口而缺乏社会保障、无法升学、缺乏医疗保障的人员获得基本的人权。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_china_internet" target="bbc-mirror">中国网络主管官员为治理和管理互联网辩护</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>台湾总统大选前夕，BBC中文总监李文在台北专访国民党主席，总统候选人朱立伦，谈论选举、个人诚信、两岸关系、美台关系、国际关系等问题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_time_merkel_person" target="bbc-mirror">默克尔当选《时代》周刊年度风云人物</a>
 </h2>
