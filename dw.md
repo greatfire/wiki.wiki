@@ -342,7 +342,7 @@ rechts
 针对恰培和"国家社会主义地下党"的另外4名涉案帮凶的刑事诉讼被看作是德国历史上最耸人听闻也是规模最大的案件。观察人士猜测，该案件可能会于2016年春天宣判。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJfW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"占中"被殴涉事人否认袭警和阻差办公</a>
 </h2>
