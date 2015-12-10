@@ -62,7 +62,7 @@
 今年7月，两国曾举行具有里程碑意义的首轮和平谈判。</p>
 </p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HLB7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“太多中国人因和平表达观点而被监禁”</a>
 </h2>
