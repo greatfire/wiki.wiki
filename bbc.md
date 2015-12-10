@@ -33,7 +33,7 @@
 </h2>
 <p>台湾歌手蔡依林在韩国音乐颁奖典礼上的演出引来好评后，网友翻出数年前她在演唱会上的一段告白，五天内吸引61万人观看。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_us_china_liu_xiaobo" target="bbc-mirror">国际人权日　美国再促中国释放刘晓波</a>
 </h2>
