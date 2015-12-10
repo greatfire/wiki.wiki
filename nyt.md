@@ -28,17 +28,23 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151210/c10australia/" target="nyt-mirror">澳大利亚警方突袭，或为搜寻比特币发明者</a>
+</h2>
+<p>悉尼警方以进行税务调查为名搜查了一名创业者的住所。此前有科技媒体报道称该男子或为比特币的发明者“中本聪”。2009年比特币问世以来，发明者身份一直成谜。                Byron Kaye/Reuters                澳大利亚警方搜查了克雷格·斯蒂文·莱特的住所。莱特是一名电脑专家，有报道称他可能是比特币的发明者。澳洲当局说此次行动属于一起税务调查。                澳大利亚悉尼——本周三，澳大利亚当局在悉尼郊区搜查了一名电脑专家和创业者的住所，在那之前的几个小时，有两家新闻媒体称这名男子可能是数字货币“比特币”(Bitcoin)的发明者。澳大利...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151210/c10australia/" target="nyt-mirror">澳大利亚警方突袭，或为搜寻“中本聪”</a>
 </h2>
 <p>悉尼警方以进行税务调查为名搜查了一名创业者的住所。此前有科技媒体报道称该男子或为比特币的发明者“中本聪”。2009年比特币问世以来，发明者身份一直成谜。                Byron Kaye/Reuters                澳大利亚警方搜查了克雷格·斯蒂文·莱特的住所。莱特是一名电脑专家，有报道称他可能是比特币的发明者。澳洲当局说此次行动属于一起税务调查。                澳大利亚悉尼——本周三，澳大利亚当局在悉尼郊区搜查了一名电脑专家和创业者的住所，在那之前的几个小时，有两家新闻媒体称这名男子可能是数字货币“比特币”(Bitcoin)的发明者。澳大利...</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151210/c10glaciers/" target="nyt-mirror">中国冰川持续消融，危及亚洲水源供应</a>
 </h2>
 <p>官方报告称60年代以来中国各地冰川表面积减少超10%；冰川所在地区洪水、山体滑坡等灾害频发。冰川消融威胁中国及亚洲水源供应，各国或为争夺水资源产生争端。                Adam Dean for The New York Times                2005到2014年间，中国最大的冰川之一梦柯冰川年平均退缩速度是54英尺。1993到2005年间，其退缩速度是一年26英尺。                                    Adam Dean for The New York Times                    甘肃石包城乡，66...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151210/cc10auto/" target="nyt-mirror">新能源汽车，中国汽车产业雾霾里的一点绿光？</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151209/cc09israel/" target="nyt-mirror">抹大拉石刻震动圣经考古界（英文）</a>
 </h2>
 <p>以色列出土的抹大拉石成为圣经考古学上的重大发现。专家称这可能颠覆长久以来关于古犹太教会堂在第二圣殿被毁前的宗教地位的认知。（中文网欢迎读者试译本文。）                Yael Yolovich/Israel Antiquities Authority                2009年，抹大拉石在以色列北部出土。                摘要：2009年于以色列出土的抹大拉石成为圣经考古学上的重大发现。学者通过研究石块的图案发现，当时第二圣殿仍未被毁，犹太教会堂已经开始进行带有宗教意味的仪式。而此前的主流学说一直认为，在第二圣殿被毁前，犹太教会堂更多用于集会和学习，...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20151208/t08rome-cover/" target="nyt-mirror">在罗马“云淡风轻地”学做意大利料理</a>
-</h2>
-<p>永远不要低估罗马人们在最基本的乐趣中投入的心思。一道与空心粉一起食用的传统阿马特里西酱，如果光看食谱，不多实践和模仿来制作，“作品”就会像死海的海水一样夸张。                Andrew Scrivani for The New York Times                阿马特里西酱是一种以腌猪肉和番茄为基本原料做成的酱料，其起源一般会追溯到阿马特里切——位于罗马东北部萨宾山中的一座边远小镇。                                    Chris Warde-Jones for The New York Times             ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
