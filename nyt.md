@@ -32,7 +32,7 @@
 </h2>
 <p>经济政策研究所称，2001年至2013年间，沃尔玛从中国进口商品，导致美国超40万个就业岗位流失，大部分属于制造业。但随着中国劳动力成本上涨，情况可能逆转。                Joe Raedle/Getty Images                迈阿密的一家沃尔玛门店。据一家进步派研究机构新发布的报告，沃尔玛在2013年至少从中国进口了490亿美元的商品。                据经济政策研究所(Economic Policy Institute)估计，2001年至2013年期间，美国最大零售商及进口商沃尔玛(Walmart)从中国进口商品，导致国内超过40万个职位...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151210/c10australia/" target="nyt-mirror">澳大利亚警方突袭，或为搜寻比特币发明者</a>
 </h2>
@@ -51,6 +51,12 @@
 <p>官方报告称60年代以来中国各地冰川表面积减少超10%；冰川所在地区洪水、山体滑坡等灾害频发。冰川消融威胁中国及亚洲水源供应，各国或为争夺水资源产生争端。                Adam Dean for The New York Times                2005到2014年间，中国最大的冰川之一梦柯冰川年平均退缩速度是54英尺。1993到2005年间，其退缩速度是一年26英尺。                                    Adam Dean for The New York Times                    甘肃石包城乡，66...</p>
 <p>
 	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151210/c10tp-guriev/" target="nyt-mirror">治理经济，中国不妨学学希腊</a>
+</h2>
+<p>专制国家虽然可以通过举国体制快速从贫穷走进小康，但要更进一步，跻身富裕国家行列，则需要民主制度带来的法治与自由。                Eoin Ryan                                                    Tatiana Tcherkezian                    谢尔盖·古里耶夫                    本文来自“转折点”专题(Turning Points)，其中探讨的是今年的重要时刻或许会对来年意味着什么。 转折点：中国的股市震荡对全球市场造成了影响。作为政治经济学者，我安身立命的东西是研究政治对经...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151210/t10bookwarrick/" target="nyt-mirror">一本探秘ISIS邪恶起源的新书</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151209/c09iht-green-cities/" target="nyt-mirror">如何评判你的城市是否环保？</a>
 </h2>
 <p>评估城市能源利用情况的方式多种多样，且带有一定的主观性。专家认为减少能源使用和电的碳强度是减少污染的关键因素。中国广州被认为处于能效最低的城市之列。                Jason Redmond/Reuters                西雅图进入美国人均碳排量最低城市的前十名。                                    Aly song/Reuters                    一名专家表示，上海在生活和工业能耗上严重依赖煤炭，“还有很长的路要走。”                    一些城市的能源利用效率让人钦佩，而另一些城市却挥...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/books/20151208/t08bookfleming/" target="nyt-mirror">那个用黄金打字机创造出007的男人</a>
-</h2>
-<p>不管你是出版业者，还是007的粉丝，《拥有黄金打字机的男人：伊恩·弗莱明关于詹姆斯·邦德的书信集》读来都会让你兴奋。或许，它还是如何成为畅销小说作家的实战手册。                    Patricia Wall/The New York Times                                                            Rex Features via Associated Press                    伊恩·弗莱明。                    伊恩·弗莱明(Ian Fleming)喜欢女人，喜欢开快...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
