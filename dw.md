@@ -681,7 +681,7 @@ rechts
 </div> 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJFy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国二战老兵出席珍珠港事件74周年纪念</a>
 </h2>
