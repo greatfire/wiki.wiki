@@ -57,7 +57,7 @@
 </h2>
 <p>台湾总统大选前夕，BBC中文总监李文在台北专访国民党主席，总统候选人朱立伦，谈论选举、个人诚信、两岸关系、美台关系、国际关系等问题。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_time_merkel_person" target="bbc-mirror">默克尔当选《时代》周刊年度风云人物</a>
 </h2>
