@@ -77,7 +77,7 @@
 安迪·沃霍尔与艾未未联展为世界首次，主旨为探究两名艺术家在理念上的共同兴趣。展品超过300余件，包括沃霍尔鲜为人知、从未展出的作品以及艾未未的新作。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HL1x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京解除雾霾“红色预警”</a>
 </h2>
