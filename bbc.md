@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_korea_h_bomb" target="bbc-mirror">朝鲜领导人金正恩称朝鲜已有氢弹</a>
+</h2>
+<p>如果属实，这标志着朝鲜的核能力取得了显著进展。但伦敦皇家国际问题研究所的亚洲项目专家对此表示怀疑。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151210_golden_globe_nominations" target="bbc-mirror">电影金球奖提名揭晓《卡罗尔》领跑</a>
 </h2>
 <p>美国2016年金球奖的提名揭晓，同志爱情片《因为爱你》（Carol）获得金球奖戏剧类最佳影片和最佳女主角等5项提名。</p>
@@ -57,13 +63,13 @@
 </h2>
 <p>台湾对精神病患者的治疗近年有了长足的进步，同时协助他们重投社会。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151210_vid_china_human_right_lawyers" target="bbc-mirror">视频：中国维权律师处境堪忧</a>
 </h2>
 <p>12月10日是国际人权日。中国今年以来大规模抓捕维权律师，引起国际人权事务群体的关注。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151210_fooc_messiah_of_africa" target="bbc-mirror">记者来鸿：怀念“非洲大救星”卡扎菲</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>台湾总统马英九和民进党总统候选人蔡英文，在国际人权日这天都在脸书发文纪念，并表达自己对台湾人权现况的看法。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_beijing_ends_red_alert" target="bbc-mirror">北京结束首个雾霾红色预警 蓝天重现</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_us_trump_vs_ali" target="bbc-mirror">反穆斯林言论发酵　美国拳王阿里加入批评特朗普行列</a>
 </h2>
 <p>美国共和党总统参选人特朗普拒绝因其“禁止穆斯林入境美国”言论而退选之际，穆斯林拳王阿里不点名批评其言论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_singapore_south_china_sea" target="bbc-mirror">美军侦察机部署南海　新加坡中国针锋相对</a>
-</h2>
-<p>中共《环球时报》批评美军在新加坡部署侦察机“不利东南亚”，新加坡防长黄永宏则强调美国有必要留在区内。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
