@@ -81,7 +81,7 @@
 </h2>
 <p>许多人说他是无情的独裁者，但一些加纳人认为，卡扎菲是救世主，迄今难忘。不管你怎么看，卡扎菲真有一点好像没说错。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_russia_china_high_speed_railway_1" target="bbc-mirror">聚焦“莫斯科—喀山”高铁：支持与反对声同在</a>
 </h2>
