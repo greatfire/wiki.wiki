@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151210/c10australia/" target="nyt-mirror">澳大利亚警方突袭，或为搜寻“中本聪”</a>
+</h2>
+<p>悉尼警方以进行税务调查为名搜查了一名创业者的住所。此前有科技媒体报道称该男子或为比特币的发明者“中本聪”。2009年比特币问世以来，发明者身份一直成谜。                Byron Kaye/Reuters                澳大利亚警方搜查了克雷格·斯蒂文·莱特的住所。莱特是一名电脑专家，有报道称他可能是比特币的发明者。澳洲当局说此次行动属于一起税务调查。                澳大利亚悉尼——本周三，澳大利亚当局在悉尼郊区搜查了一名电脑专家和创业者的住所，在那之前的几个小时，有两家新闻媒体称这名男子可能是数字货币“比特币”(Bitcoin)的发明者。澳大利...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151210/c10glaciers/" target="nyt-mirror">中国冰川持续消融，危及亚洲水源供应</a>
 </h2>
 <p>官方报告称60年代以来中国各地冰川表面积减少超10%；冰川所在地区洪水、山体滑坡等灾害频发。冰川消融威胁中国及亚洲水源供应，各国或为争夺水资源产生争端。                Adam Dean for The New York Times                2005到2014年间，中国最大的冰川之一梦柯冰川年平均退缩速度是54英尺。1993到2005年间，其退缩速度是一年26英尺。                                    Adam Dean for The New York Times                    甘肃石包城乡，66...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20151208/t08rome-cover/" target="nyt-mirror">在罗马“云淡风轻地”学做意大利料理</a>
 </h2>
 <p>永远不要低估罗马人们在最基本的乐趣中投入的心思。一道与空心粉一起食用的传统阿马特里西酱，如果光看食谱，不多实践和模仿来制作，“作品”就会像死海的海水一样夸张。                Andrew Scrivani for The New York Times                阿马特里西酱是一种以腌猪肉和番茄为基本原料做成的酱料，其起源一般会追溯到阿马特里切——位于罗马东北部萨宾山中的一座边远小镇。                                    Chris Warde-Jones for The New York Times             ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151209/c09chinabrown/" target="nyt-mirror">凯利·布朗谈习近平：白天做梦的“中国CEO”</a>
-</h2>
-<p>英国前外交官、习近平传记作者布朗将习称为“中国的首席执行官”；形容他在“白天做梦”，试图激发中国人的理想主义以控制民众；“习近平不是中国的新皇帝，中共才是。”                Pool photo by Hoang Dinh Ham                上个月，中国国家主席习近平与越南国会主席阮生雄。                                    Kerry Brown                    凯利·布朗                                                                 ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
