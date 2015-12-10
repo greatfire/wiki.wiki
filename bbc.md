@@ -39,7 +39,7 @@
 </h2>
 <p>美国国会对华机关在国际人权日之际再次批评中国持续囚禁2010年诺贝尔和平奬得主刘晓波。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151210_iaaf_2021_france_probe" target="bbc-mirror">法国将深入调查2021田径世锦赛主办权决定</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>分别为15岁和20岁的两名男子被澳大利亚警方反恐部门拘捕，当局指他们涉嫌策划“恐怖主义行动”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_paris_chengdu_flights" target="bbc-mirror">巴黎成同中国航空联系最多的欧洲都市</a>
 </h2>
