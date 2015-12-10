@@ -69,7 +69,7 @@
 </h2>
 <p>联合国一人权观察机构说，中国的警察局和监狱里酷刑虐待在押者的现象普遍，呼吁立即停止这种行为并关闭它所称的“黑牢”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_china_train_ticket_app" target="bbc-mirror">中国铁路订票软件图片验证难倒春运旅客</a>
 </h2>

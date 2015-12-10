@@ -55,7 +55,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HKyB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：红色警报</a>
 </h2>
@@ -222,7 +222,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HKRa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德防长拒绝向巴基斯坦提供武器</a>
 </h2>
@@ -712,7 +712,7 @@ rechts
 据美国之音报道，周一在华盛顿二战纪念碑前也举行了珍珠港事件74周年纪念仪式。文章强调，如今日本是美国的"坚定盟友"。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
