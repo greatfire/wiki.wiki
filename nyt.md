@@ -32,7 +32,7 @@
 </h2>
 <p>经济政策研究所称，2001年至2013年间，沃尔玛从中国进口商品，导致美国超40万个就业岗位流失，大部分属于制造业。但随着中国劳动力成本上涨，情况可能逆转。                Joe Raedle/Getty Images                迈阿密的一家沃尔玛门店。据一家进步派研究机构新发布的报告，沃尔玛在2013年至少从中国进口了490亿美元的商品。                据经济政策研究所(Economic Policy Institute)估计，2001年至2013年期间，美国最大零售商及进口商沃尔玛(Walmart)从中国进口商品，导致国内超过40万个职位...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151210/c10australia/" target="nyt-mirror">澳大利亚警方突袭，或为搜寻比特币发明者</a>
 </h2>
