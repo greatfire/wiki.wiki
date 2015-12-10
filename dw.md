@@ -17,6 +17,45 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HL8P?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：徐明身体不错 已期待出狱</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据中国媒体报道，44岁的徐明12月4日在服刑的武汉监狱中因突发心肌梗塞死亡。徐明是大连实德集团、实德俱乐部的前董事长，在薄熙来案中出庭作证。</p>
+<p>
+腾讯财经周三（12月9日）刊登发自大连的实地采访报道，引述徐明的好友称，今年中秋节时，徐明还告知家人和好友，自己身体很好，偶尔会锻炼，精神状态也很好。即将提前出狱的徐明，除了安抚旧部外，甚至还讨论了春节期间出狱后的系列安排。</p>
+<p>
+该好友称，家属在事发后几个小时才得知徐明死亡的消息，而且一开始并不知晓具体原因。报道引述徐家人的话说，官方通知称，徐明在凌晨上厕所时突发心肌梗塞，倒地而亡，因平时运动过度，心脏承受能力出现了问题。腾讯财经的报道已被多家中外媒体引用、转载。</p>
+<p>
+徐明在2005《福布斯》中国富豪榜上排名第八。2012年3月，有多家媒体报道称，徐明涉嫌经济案件被相关部门控制。但此后有关其被捕、被起诉以及最后被判刑的过程不曾被公开。徐明的刑期也一度不为人知。有报道称明年9月徐明本该服刑期满。腾讯财经则援引实德集团内部消息称今年年底徐就有望提前获释。</p>
+<p>
+2012年在薄熙来因涉嫌贪腐被调查时，徐明和薄熙来的官商联盟关系引起外界关注。中国官方媒体称，2013年薄熙来曾因受贿问题与徐明当庭对质，根据庭审现场的笔录，薄熙来曾否认和徐明的密切关系。薄熙来被指控收受大连实德集团董事长徐明财物折合人民币共计2068.1141万元。</p>
+<p>
+腾讯财经的报道称，徐明的亲友和实德集团高管对他的猝死倍感意外。他死后遗体立即在武汉被火化，骨灰由家人运回大连入葬。</p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HL7s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国1300万“黑户”将得到户籍</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在中国如果没有户口，就意味着无法在银行开户，也无法去民政部门登记结婚。但是有些人因为属于超生人口、孤儿或者无家可归者，就无法登机户口。</p>
+<p>
+中共中央近日召开的全面深化改革领导小组第十九次会议强调，"依法登记户口是法律赋予公民的一项基本权利，是公民参与社会事务、行使各项权利义务的前提"。会议还提出，"整合城镇居民基本医疗保险和新型农村合作医疗两项制度，建立统一的城乡居民基本医疗保险制度"。</p>
+<p>
+在中国，超生的孩子没有户口，常被称作"黑孩子"。没有户口的孩子无法就学，长大以后也无法找到正式的工作。在出行方面也会遇到各种各样的困难。</p>
+<p>
+今年10月，中国官方宣布将停止执行现有的计划生育政府，允许每对夫妻生育两个孩子。官方承诺"完整地解决无户籍人员的户口登记问题"。</p>
+<p>
+一些地方政府已经表示，准备开始为父母没有交纳"超生罚款"的子女提供户口登记。</p>
+<p>
+但是新政策执行起来仍需要一个地区接一个地区的开展。有些家庭曾抱怨，即便中央高层承诺改革，但是到落实的阶段却看不出任何变化。</p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HL5q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾未未：人权与言论自由维护艺术的核心含义</a>
 </h2>
 <p>
@@ -579,96 +618,6 @@ rechts
 	<a href="http://dw.com/p/1HJWz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">延展阅读踩踏事件</a>
 </h2>
 <p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HJV5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">至少6名难民儿童在爱琴海溺水身亡</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)橡皮艇沉没后，土耳其海岸警卫队救起了船上的5名阿富汗难民，并寻获了6具儿童遗体。另有2人尚处失踪状态。不过，目前并不清楚橡皮艇上总共载有多少人。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18902875/18690867" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18690867_404,00.jpg" alt="Flüchtling Kinderleiche Türkei Bodrum Syrien Kos EINSCHRÄNKUNG" title="9月的难民男童遗体照片，在全球引发了巨大反响。"></a>
-<p>9月的难民男童遗体照片，在全球引发了巨大反响。</p>
-</div> <p>
-土耳其安纳托利亚通讯社还报道称，周一晚间，在切什梅海岸还发现了一具被海水冲上岸的女童尸体。据猜测，该名女童年龄5岁左右，来自叙利亚。</p>
-<p>
-这也是今年9月叙利亚难民儿童阿兰·库尔迪(Aylan Kurdi)溺水身亡、遗体被冲刷到土耳其海岸后，发生的又一起难民儿童在爱琴海身亡的事件。根据联合国的数据，2015年，已经有大约65万难民从土耳其坐船前往希腊在爱琴海上的岛屿，从而踏上欧盟的领土。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BA%A2%E8%A1%A3%E7%94%B7%E7%AB%A5%E9%AD%82%E6%96%AD%E5%9C%B0%E4%B8%AD%E6%B5%B7/a-18692115" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">红衣男童魂断地中海</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周四，一张照片在社交媒体上广泛流传：一个小男孩的尸体被海水冲上沙滩。他的家人本想通过蛇头偷渡逃往安全的欧洲，但是却途中丧命。
-(03.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E4%B8%80%E5%BC%A0%E8%AE%A9%E4%BA%BA%E5%8A%A8%E5%AE%B9%E7%9A%84%E7%85%A7%E7%89%87/a-18692143" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：一张让人动容的照片 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>我们展示这个画面，是因为我们感受到了难民的苦难，在紧张的新闻报道工作中，我们在这张图片前停下了脚步。
-(03.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>土耳其扮演关键角色</b></p>
-<p>
-根据一项土耳其与欧盟之间达成的协议，土耳其应当采取措施打击"蛇头"。这些"蛇头"往往让大量难民拥挤在一条破旧的充气橡皮艇内，并且在没有配足救生衣的情况下就让难民仓促上路。欧盟方面将向土耳其提供大约30亿欧元的资金援助，促使后者打击"蛇头"。</p>
-<p>
-德国总统高克(Joachim Gauck)日前则呼吁国际社会应当为境遇悲惨的叙利亚难民付出更多努力。他在参访约旦邻近叙利亚边境的一座难民营时表示，为教育和培训投下的每一分钱，都是防止恐怖主义扩散的有效手段。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HJQX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：一个前富豪的神秘之死</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）《明镜在线》本周一（12月7日）发表的一篇文章关注到一名中国商业大亨的死亡。文章写道："人们并不是在报纸上讣告一栏看到此人去世的信息，而在'腐败'一栏看到他死亡的消息。"</p>
-<p>
-题目为"中国高官薄熙来的密友：前亿万富翁的神秘之死"（Vertrauter von Chinas Top-Kader Bo Xilai: Der mysteriöse Tod des Ex-Milliardärs）的文章接着写道："各大媒体报道，
-<a href="http://dw.com/zh/%E8%96%84%E6%A1%88%E5%AE%A3%E5%88%A4%E4%B8%80%E5%AE%A1%E6%97%A0%E6%9C%9F%E5%BE%92%E5%88%91/a-17105002">商人徐明</a>
-上星期在武汉监狱死亡。终年44岁，不到一年后，他本将刑满释放。死亡原因是：心肌梗塞。他的骨灰已被送至家乡，家人已举行了送葬仪式。"</p>
-<p>
-作者Bernhard Zand写道："这名男子在狱中死亡，火化和安葬都悄然无息，在公众得知他死亡消息之前就已完成。死亡是否有另外的原因，尸体是否曾经解剖，人们对此并不知道。并且，他被判刑的原因和刑度也是未知数。像许多中国案件一样，徐明案留下的是众说纷纭的猜测和一连串的问号。"</p>
-<p>
-来盘克隆肉!</p>
-<p>
-"并不是所有的中国人都对未来可能会吃到
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%8B%9F%E5%BB%BA%E5%85%A8%E7%90%83%E6%9C%80%E5%A4%A7%E5%85%8B%E9%9A%86%E5%B7%A5%E5%8E%82%E5%BC%95%E4%BA%89%E8%AE%AE/a-18875878">克隆肉</a>
-的前景感到高兴。" 《每日镜报》（Der Tagesspiegel）的一篇文章开篇这样写道。作者指出，许多中国人对中国建设全球最大克隆工厂的计划并不买账，在网上表达了不满的情绪，还有网民发出了"请领导先吃"的呼吁。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18902593/17895980" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17895980_404,00.jpg" alt="erstaunte Kuh" title="克隆牛肉或在近年内进入市场"></a>
-<p>克隆牛肉或在近年内进入市场</p>
-</div>
-<p>这家工厂由中国博雅生物技术公司和韩国秀岩生命科学研究院联合打造。文章写道："据悉，秀岩已经克隆了以警犬为主的600只动物，也有名贵犬种。卖出价为10万美元一只。按照计划，中国的克隆工厂自2016年起的年产目标为10万只克隆牛。自2020年的生产目标为每年100万只。新华社报道称，生产克隆肉的目的是要满足市场对肉类的需求。"<br><br><br>
-这个消息引起来各界的关注，有业内人士对此提出了批评，标题为"来份克隆牛，谢谢"（ Einmal geklontes Rind, bitte）的报道写到："科学记者Kenrick Vezina在《麻省理工科技评论》（MIT Technology Review ) 上发表的文章指出，这种做法是浪费资源，花高价克隆百万头牛，仅仅是为了把它们送上餐桌。更有意义的做法应该是，在一群牛中选出10只最优秀的，将它们克隆之后，用传统的繁殖方式将基因传给后代。"<br><br>
-作者还指出，许多消费者也对此持有质疑。在欧洲，许多人反对这种做法。今年9月，欧洲议会出台了一个新的禁令，禁止生产克隆动物，也禁止销售克隆肉类。<br><br>
-文章话锋一转指出，在中国，气氛则与之相反，政府对克隆研究十分支持："许多技术上可以实现的项目往往会被付诸于实践。举个例子，北京没有因为南水北调或者三峡工程会给自然带来巨大影响就踌躇不前。许多医院都向病人提供干细胞治疗，虽然这是不被允许的。中韩两家公司选择的落户地点是经过精心考虑的。"<br><br>
-文章写道，秀岩生命科学研究院的负责人黄禹锡（Hwang Woo Suk）接受媒体访问的时候曾表示，考虑到在人体上使用这项技术，他们决定在中国开厂。作者最后指出，专家们认为，从技术上看，成功克隆人还需要一段时间。<br><br></p>
-<p>
-[摘编自其它媒体的内容，不代表德国之声的立场与观点]</p>
 
 </p>
 <p>
