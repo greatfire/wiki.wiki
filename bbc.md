@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151210_happy_birthday_case_resolved" target="bbc-mirror">“祝你生日快乐”版权案达成庭外和解</a>
+</h2>
+<p>围绕“祝你生日快乐”歌曲版权的法律纠纷已经达成庭外和解。但具体的和解协议并没有被透露。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_paris_climate_9" target="bbc-mirror">巴黎气候大会：雄心万丈和温度骤降</a>
+</h2>
+<p>在巴黎气候大会上，一个包括美欧和一批发展中国家在内的100多个国家组成的“雄心联盟” 突然亮相，誓言要让这次大会达成强有力的协议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_twletter_kmt_military_property" target="bbc-mirror">台湾来鸿：军宅争议是压垮国民党的最后一根稻草？</a>
 </h2>
 <p>眷村票，一向是国民党最忠贞的铁票部队，前有“换柱风波”、后有“军宅争议”，这次的总统大选，就算是铁票，恐怕也要生绣了！</p>
@@ -27,13 +39,13 @@
 </h2>
 <p>台湾对精神病患者的治疗近年有了长足的进步，同时协助他们重投社会。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151210_vid_china_human_right_lawyers" target="bbc-mirror">视频：中国维权律师处境堪忧</a>
 </h2>
 <p>12月10日是国际人权日。中国今年以来大规模抓捕维权律师，引起国际人权事务群体的关注。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151210_fooc_messiah_of_africa" target="bbc-mirror">记者来鸿：怀念“非洲大救星”卡扎菲</a>
 </h2>
@@ -75,7 +87,7 @@
 </h2>
 <p>台湾总统马英九和民进党总统候选人蔡英文，在国际人权日这天都在脸书发文纪念，并表达自己对台湾人权现况的看法。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_beijing_ends_red_alert" target="bbc-mirror">北京结束首个雾霾红色预警 蓝天重现</a>
 </h2>
@@ -111,7 +123,7 @@
 </h2>
 <p>美国国会对华机关在国际人权日之际再次批评中国持续囚禁2010年诺贝尔和平奬得主刘晓波。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151210_iaaf_2021_france_probe" target="bbc-mirror">法国将深入调查2021田径世锦赛主办权决定</a>
 </h2>
@@ -123,19 +135,7 @@
 </h2>
 <p>分别为15岁和20岁的两名男子被澳大利亚警方反恐部门拘捕，当局指他们涉嫌策划“恐怖主义行动”。</p>
 <p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_paris_chengdu_flights" target="bbc-mirror">巴黎成同中国航空联系最多的欧洲都市</a>
-</h2>
-<p>巴黎机场管理当局周二表示，周六连接法国巴黎和中国四川省首府成都的新航线开始运营，巴黎因此成为欧洲同中国空中联系最多的首都。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151209_uk_cameron_migration" target="bbc-mirror">卡梅伦：英国目前的移民水平“难以维持”</a>
-</h2>
-<p>正在推动欧盟进行福利制度改革的英国首相卡梅伦表示，英国目前的移民水平“难以维持”。</p>
-<p>
-	<small> ============== 1天前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
