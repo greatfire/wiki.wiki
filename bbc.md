@@ -21,7 +21,19 @@
 </h2>
 <p>眷村票，一向是国民党最忠贞的铁票部队，前有“换柱风波”、后有“军宅争议”，这次的总统大选，就算是铁票，恐怕也要生绣了！</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151210_vid_mental_health_tw" target="bbc-mirror">视频：台湾治疗精神病患者的演进</a>
+</h2>
+<p>台湾对精神病患者的治疗近年有了长足的进步，同时协助他们重投社会。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151210_vid_china_human_right_lawyers" target="bbc-mirror">视频：中国维权律师处境堪忧</a>
+</h2>
+<p>12月10日是国际人权日。中国今年以来大规模抓捕维权律师，引起国际人权事务群体的关注。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151210_fooc_messiah_of_africa" target="bbc-mirror">记者来鸿：怀念“非洲大救星”卡扎菲</a>
 </h2>
@@ -57,7 +69,7 @@
 </h2>
 <p>涉嫌上个月在东京靖国神社厕所安放定时炸弹的韩国人全昶汉周三再次入境日本时被捕。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_taiwan_human_rights_day" target="bbc-mirror">国际人权日　马英九蔡英文脸书评台湾现况</a>
 </h2>
@@ -75,13 +87,13 @@
 </h2>
 <p>马来西亚总理纳吉因被指收受不明来历捐款而备受压力，但他表示自己决不退让。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_south_korea_temple_stand_off" target="bbc-mirror">韩国工会领袖藏身首尔名寺多日后被捕</a>
 </h2>
 <p>被韩国当局指控主导11月“暴力示威”的工会领袖韩相均在首尔名寺曹溪寺藏身23天后接受警方逮捕。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_us_trump_vs_ali" target="bbc-mirror">反穆斯林言论发酵　美国拳王阿里加入批评特朗普行列</a>
 </h2>
@@ -93,7 +105,7 @@
 </h2>
 <p>台湾歌手蔡依林在韩国音乐颁奖典礼上的演出引来好评后，网友翻出数年前她在演唱会上的一段告白，五天内吸引61万人观看。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_us_china_liu_xiaobo" target="bbc-mirror">国际人权日　美国再促中国释放刘晓波</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151209_uk_cameron_migration" target="bbc-mirror">卡梅伦：英国目前的移民水平“难以维持”</a>
 </h2>
 <p>正在推动欧盟进行福利制度改革的英国首相卡梅伦表示，英国目前的移民水平“难以维持”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_shanghai_fake_mask" target="bbc-mirror">上海海关打击假冒侵权查获12万假冒口罩</a>
-</h2>
-<p>中国媒体周三报道，上海海关发现12万只据称是美国3M公司制造的假口罩。这是今年起上海在打击假冒侵权行为中查获的第30起侵权案。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_us_shootings_couple_radicalised" target="bbc-mirror">美加州枪击案：两名疑犯早有“极端化”倾向</a>
-</h2>
-<p>美国联邦调查局局长说，造成14人死亡的加州圣贝呐迪诺郡枪击案男女疑犯在约会前就已有“极端化”倾向。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
