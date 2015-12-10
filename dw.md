@@ -55,7 +55,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HKyB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：红色警报</a>
 </h2>
@@ -222,7 +222,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HKRa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德防长拒绝向巴基斯坦提供武器</a>
 </h2>
