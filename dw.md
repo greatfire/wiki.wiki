@@ -56,7 +56,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HLXX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：危机之国和付款信用降低</a>
 </h2>
@@ -280,7 +280,7 @@ rechts
 今年以来，德国已经发生了800余起难民营袭击事件--对比2014年增加了四倍有余，特别是纵火数量大幅上升。据德国联邦刑事调查局统计，截至12月初，德国发生了817起针对难民的犯罪事件，其中包括130起暴力犯罪。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HLHg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新德里证实日本承建印度国内首条高铁</a>
 </h2>
@@ -520,7 +520,7 @@ rechts
 安迪·沃霍尔与艾未未联展为世界首次，主旨为探究两名艺术家在理念上的共同兴趣。展品超过300余件，包括沃霍尔鲜为人知、从未展出的作品以及艾未未的新作。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HL1x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京解除雾霾“红色预警”</a>
 </h2>
