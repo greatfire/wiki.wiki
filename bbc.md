@@ -33,7 +33,7 @@
 </h2>
 <p>中国媒体周三报道，上海海关发现12万只据称是美国3M公司制造的假口罩。这是今年起上海在打击假冒侵权行为中查获的第30起侵权案。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_us_shootings_couple_radicalised" target="bbc-mirror">美加州枪击案：两名疑犯早有“极端化”倾向</a>
 </h2>
