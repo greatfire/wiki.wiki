@@ -27,7 +27,7 @@
 </h2>
 <p>巴黎机场管理当局周二表示，周六连接法国巴黎和中国四川省首府成都的新航线开始运营，巴黎因此成为欧洲同中国空中联系最多的首都。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151209_uk_cameron_migration" target="bbc-mirror">卡梅伦：英国目前的移民水平“难以维持”</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美国联邦调查局局长说，造成14人死亡的加州圣贝呐迪诺郡枪击案男女疑犯在约会前就已有“极端化”倾向。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_china_unregistered_citizens_hukou" target="bbc-mirror">中国政府宣布将为1300万“黑户”办理户口</a>
 </h2>
