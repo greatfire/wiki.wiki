@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151210_golden_globe_nominations" target="bbc-mirror">电影金球奖提名揭晓《卡罗尔》领跑</a>
+</h2>
+<p>美国2016年金球奖的提名揭晓，同志爱情片《因为爱你》（Carol）获得金球奖戏剧类最佳影片和最佳女主角等5项提名。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151210_press_review" target="bbc-mirror">英媒：肯德鸡计划明年在西藏拉萨开店</a>
+</h2>
+<p>美国快餐连锁肯德鸡11年前由于商业方面的挑战和达赖喇嘛的反对放弃了在西藏开分店的计划，现在肯德鸡又计划在西藏开分店。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_china_fosun_guo" target="bbc-mirror">中国媒体指复星集团董事长郭广昌”失联”</a>
 </h2>
 <p>据中国媒体报道，多次陷入“被调查”传闻的上海复星集团董事长郭广昌“已失联”。财新网表示，目前尚不清楚失联的郭广昌是正接受调查还是协助调查。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_singapore_south_china_sea" target="bbc-mirror">美军侦察机部署南海　新加坡中国针锋相对</a>
 </h2>
 <p>中共《环球时报》批评美军在新加坡部署侦察机“不利东南亚”，新加坡防长黄永宏则强调美国有必要留在区内。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151210_taiwan_singer_jolin_tsai" target="bbc-mirror">台湾歌手蔡依林“超催泪”励志告白网络热传</a>
-</h2>
-<p>台湾歌手蔡依林在韩国音乐颁奖典礼上的演出引来好评后，网友翻出数年前她在演唱会上的一段告白，五天内吸引61万人观看。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_us_china_liu_xiaobo" target="bbc-mirror">国际人权日　美国再促中国释放刘晓波</a>
-</h2>
-<p>美国国会对华机关在国际人权日之际再次批评中国持续囚禁2010年诺贝尔和平奬得主刘晓波。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
