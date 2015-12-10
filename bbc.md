@@ -87,7 +87,7 @@
 </h2>
 <p>BBC中文网记者子川在俄罗斯鞑靼斯坦共和国首府喀山探寻各界人士对中国帮助修建高铁的看法。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_ctm_law" target="bbc-mirror">经历32年 中国当局通过中医药法草案</a>
 </h2>
