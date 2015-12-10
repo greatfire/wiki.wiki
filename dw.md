@@ -54,7 +54,7 @@
 不过印度政府还没有对如何支付工程费用的问题上做出表态。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HLHj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中媒："中国巴菲特"郭广昌失联</a>
 </h2>
@@ -83,7 +83,7 @@
 复星集团2015年的中期报告显示，该集团2015年上半年归属于母公司股东的利润超过36亿人民币。经营业务除保险和投资以外，还涉及资本管理、健康、钢铁、房地产开发和销售和资源等等。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HLHC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">坎大哈机场遭自杀式袭击 50人死亡</a>
 </h2>
@@ -130,7 +130,7 @@
 今年7月，两国曾举行具有里程碑意义的首轮和平谈判。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HLB7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“太多中国人因和平表达观点而被监禁”</a>
 </h2>
