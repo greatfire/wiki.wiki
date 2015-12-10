@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151210/t10bookwarrick/" target="nyt-mirror">一本探究ISIS邪恶起源的新书</a>
+</h2>
+<p>华盛顿邮报记者瓦里克的新书《黑旗》对了解伊斯兰国和其教父扎卡维来说是一个开始。大量美国和约旦的情报人员亲自讲述，是错误消息和不实言论，助长了恐怖主义。                    James Nieves/The New York Times                                                            Department of Defense, via Getty Images                    阿布·穆萨布·扎卡维，伊斯兰国前身组织的创始人。                               ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151210/c10dalailama4/" target="nyt-mirror">最后的达赖喇嘛？（四）：独立还是自治</a>
 </h2>
 <p>达赖喇嘛和现在的西藏流亡政府都主张走自治而非独立的中间路线。但藏人内部一直有更激进的派别存在。大家都在思考如何面对一个没有达赖喇嘛的未来。（一）暮年的偶像（二）肉体与精神的流亡（三）两个身份尽管仍在寻求他的指引，但想到即将面对一个没有达赖喇嘛的世界，流亡藏人群体还是陷入了一种新的困惑。10年前，为给《纽约时报》做一篇有关不满达赖喇嘛领导的年轻藏人的报道，我曾前往达兰萨拉(Dharamsala)做调查。这些年轻人属于支持西藏独立的传统倡导组织“藏青会”(Tibetan Youth Congress)，该组织有3500名成员。当时，新一代藏族活动人士中最为人知的是诗人丹增尊珠(Tenzin Tsu...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20151210/cc10well-teenagers/" target="nyt-mirror">美国青少年越来越懒，特别是在学校里（英文）</a>
 </h2>
 <p>青少年普遍缺少身体活动，校园生活不活跃或成主因。美国科研人员通过GPRS追踪发现，他们平均每天“动起来”的时间只有23分钟。（中文网欢迎读者试译本文。）                Jake Michaels for The New York Times                新的研究发现，美国青少年比大多数其他年龄段的人运动量少。                摘要：美国青少年普遍缺少运动，不活跃的校园生活或成为其中主因。科研人员通过GPRS定位技术追踪青少年的日常活动发现，他们每天在学校里“动起来”的时间平均只有23分钟。Teenagers can be a notoriousl...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151210/c10yahoo/" target="nyt-mirror">雅虎将一分为二，放弃出售阿里巴巴股份</a>
-</h2>
-<p>新的雅虎将成为两家公司，一家持有阿里15%股份，另一家拥有其他所有业务。市值310亿美元的阿里股份是雅虎最有价值的资产。CEO梅耶尔三年来对雅虎的改革回到原点。                Max Whittaker for The New York Times                玛丽莎·梅耶尔担任雅虎首席执行官之后，该公司已经收购了数十项服务，增加了原创视频和杂志风格的内容。但其核心互联网业务仍未走出困境。                旧金山——雅虎本周三表示，已经放弃了剥离其持有的阿里巴巴股份的计划，但将剥离其他所有资产，包括雅虎日本的股份在内，并将其注入一家新公司。阿里巴...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

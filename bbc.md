@@ -129,7 +129,7 @@
 </h2>
 <p>美国共和党总统参选人特朗普拒绝因其“禁止穆斯林入境美国”言论而退选之际，穆斯林拳王阿里不点名批评其言论。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_singapore_south_china_sea" target="bbc-mirror">美军侦察机部署南海　新加坡中国针锋相对</a>
 </h2>

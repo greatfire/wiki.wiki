@@ -123,7 +123,7 @@
 观察家认为，乌克兰会迎来政府改组。而针对政府的不信任投票虽然理论可行，但即便局面发展到那个地步，亚采纽克还是会继续执政，直到下次一危机爆发。</p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HLRP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">金正恩暗示朝鲜有造氢弹能力</a>
 </h2>
@@ -165,7 +165,7 @@
 桑德施奈德认为，各方都在猜测，朝鲜是否已拥有可运作的运载系统？但没有人知道真正的答案。"对于朝鲜这个国家，很难判断，究竟哪些是言词的威胁，哪些是真正的政策。"</p>
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HLNJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">又一次火烧难民营</a>
 </h2>
