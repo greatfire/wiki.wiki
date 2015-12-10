@@ -78,7 +78,7 @@ rechts
 她同时说，对于中国侵犯人权的指责代表了一种"政治偏见"。"一些人似乎总是选择强调一些个别情况，而故意忽视中国人权的总体状况。"</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HL8P?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：徐明身体不错 已期待出狱</a>
 </h2>
