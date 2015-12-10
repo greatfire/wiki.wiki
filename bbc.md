@@ -69,7 +69,7 @@
 </h2>
 <p>美国共和党总统参选人特朗普拒绝因其“禁止穆斯林入境美国”言论而退选之际，穆斯林拳王阿里不点名批评其言论。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151210_taiwan_singer_jolin_tsai" target="bbc-mirror">台湾歌手蔡依林“超催泪”励志告白网络热传</a>
 </h2>
