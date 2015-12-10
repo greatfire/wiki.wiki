@@ -39,13 +39,13 @@
 </h2>
 <p>台湾对精神病患者的治疗近年有了长足的进步，同时协助他们重投社会。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151210_vid_china_human_right_lawyers" target="bbc-mirror">视频：中国维权律师处境堪忧</a>
 </h2>
 <p>12月10日是国际人权日。中国今年以来大规模抓捕维权律师，引起国际人权事务群体的关注。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151210_fooc_messiah_of_africa" target="bbc-mirror">记者来鸿：怀念“非洲大救星”卡扎菲</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>台湾总统马英九和民进党总统候选人蔡英文，在国际人权日这天都在脸书发文纪念，并表达自己对台湾人权现况的看法。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_beijing_ends_red_alert" target="bbc-mirror">北京结束首个雾霾红色预警 蓝天重现</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>美国国会对华机关在国际人权日之际再次批评中国持续囚禁2010年诺贝尔和平奬得主刘晓波。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151210_iaaf_2021_france_probe" target="bbc-mirror">法国将深入调查2021田径世锦赛主办权决定</a>
 </h2>
