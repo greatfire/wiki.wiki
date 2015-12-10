@@ -21,7 +21,7 @@
 </h2>
 <p>巴黎机场管理当局周二表示，周六连接法国巴黎和中国四川省首府成都的新航线开始运营，巴黎因此成为欧洲同中国空中联系最多的首都。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151209_uk_cameron_migration" target="bbc-mirror">卡梅伦：英国目前的移民水平“难以维持”</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>美国联邦调查局局长说，造成14人死亡的加州圣贝呐迪诺郡枪击案男女疑犯在约会前就已有“极端化”倾向。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_china_unregistered_citizens_hukou" target="bbc-mirror">中国政府宣布将为1300万“黑户”办理户口</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>中国铁路部门近日启动2016年“春运”订票工作，但其网络订票服务的图片验证让无数旅客感到沮丧。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151209_press_review" target="bbc-mirror">英媒：朝鲜美女乐团访华意在修补关系</a>
 </h2>
