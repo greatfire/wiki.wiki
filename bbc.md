@@ -117,7 +117,7 @@
 </h2>
 <p>中共《环球时报》批评美军在新加坡部署侦察机“不利东南亚”，新加坡防长黄永宏则强调美国有必要留在区内。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151210_taiwan_singer_jolin_tsai" target="bbc-mirror">台湾歌手蔡依林“超催泪”励志告白网络热传</a>
 </h2>
