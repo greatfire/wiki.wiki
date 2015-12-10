@@ -56,7 +56,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HLXX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：危机之国和付款信用降低</a>
 </h2>
@@ -280,7 +280,7 @@ rechts
 今年以来，德国已经发生了800余起难民营袭击事件--对比2014年增加了四倍有余，特别是纵火数量大幅上升。据德国联邦刑事调查局统计，截至12月初，德国发生了817起针对难民的犯罪事件，其中包括130起暴力犯罪。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HLHg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新德里证实日本承建印度国内首条高铁</a>
 </h2>
