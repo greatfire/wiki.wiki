@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_beijing_ends_red_alert" target="bbc-mirror">北京结束首个雾霾红色预警 蓝天重现</a>
+</h2>
+<p>中国首都北京结束了持续三天的首个雾霾红色预警，官方发表公开信感谢市民为遏制污染恶化“作出重大贡献”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_us_trump_vs_ali" target="bbc-mirror">反穆斯林言论发酵　美国拳王阿里加入批评特朗普行列</a>
 </h2>
 <p>美国共和党总统参选人特朗普拒绝因其“禁止穆斯林入境美国”言论而退选之际，穆斯林拳王阿里不点名批评其言论。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>BBC获悉，法国检察部门正在调查国际田联（IAAF）将2021年田径世锦赛主办权授予美国城市尤金的决定。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_australia_terror_arrest" target="bbc-mirror">悉尼警方拘捕涉嫌“策划恐袭”青少年</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151209_railway_app_12306" target="bbc-mirror">视频：BBC记者实测中国铁路12306图片验证</a>
 </h2>
 <p>中国铁路网络订票服务的图片验证遭到了很多用户的诟病。BBC中文网记者实测有关手机客户端。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_taiwan_mainland_students" target="bbc-mirror">大陆律师发公开信促台给予陆生健保</a>
-</h2>
-<p>中国大陆维权律师王秋实在12月10日世界人权日之际发表公开信，呼吁台湾政府及立法院给予在台留学的中国大陆留学生的健保资格。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
