@@ -56,7 +56,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HLXX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：危机之国和付款信用降低</a>
 </h2>
@@ -106,7 +106,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HLU3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">基辅面临危机：外部压力大 内部裂痕多</a>
 </h2>
