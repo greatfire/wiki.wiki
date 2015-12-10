@@ -51,13 +51,13 @@
 </h2>
 <p>围绕“祝你生日快乐”歌曲版权的法律纠纷已经达成庭外和解。但具体的和解协议并没有被透露。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_paris_climate_9" target="bbc-mirror">巴黎气候大会：雄心万丈和温度骤降</a>
 </h2>
 <p>在巴黎气候大会上，一个包括美欧和一批发展中国家在内的100多个国家组成的“雄心联盟” 突然亮相，誓言要让这次大会达成强有力的协议。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_twletter_kmt_military_property" target="bbc-mirror">台湾来鸿：军宅争议是压垮国民党的最后一根稻草？</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>中国国务院常务会议通过《中医药法（草案）》，并将提请全国人大常委会审议。评论认为，此举是中国在中医药立法过程中的关键一步。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_hongkong_johannes_chan_speech" target="bbc-mirror">港大陈文敏首次公开场合评论副校长风波</a>
 </h2>
