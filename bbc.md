@@ -117,7 +117,7 @@
 </h2>
 <p>涉嫌上个月在东京靖国神社厕所安放定时炸弹的韩国人全昶汉周三再次入境日本时被捕。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_taiwan_human_rights_day" target="bbc-mirror">国际人权日　马英九蔡英文脸书评台湾现况</a>
 </h2>
