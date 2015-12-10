@@ -64,6 +64,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20151210/cc10well-teenagers/" target="nyt-mirror">美国青少年越来越懒，特别是在学校里（英文）</a>
+</h2>
+<p>青少年普遍缺少身体活动，校园生活不活跃或成主因。美国科研人员通过GPRS追踪发现，他们平均每天“动起来”的时间只有23分钟。（中文网欢迎读者试译本文。）                Jake Michaels for The New York Times                新的研究发现，美国青少年比大多数其他年龄段的人运动量少。                摘要：美国青少年普遍缺少运动，不活跃的校园生活或成为其中主因。科研人员通过GPRS定位技术追踪青少年的日常活动发现，他们每天在学校里“动起来”的时间平均只有23分钟。Teenagers can be a notoriousl...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151210/c10yahoo/" target="nyt-mirror">雅虎将一分为二，放弃出售阿里巴巴股份</a>
 </h2>
 <p>新的雅虎将成为两家公司，一家持有阿里15%股份，另一家拥有其他所有业务。市值310亿美元的阿里股份是雅虎最有价值的资产。CEO梅耶尔三年来对雅虎的改革回到原点。                Max Whittaker for The New York Times                玛丽莎·梅耶尔担任雅虎首席执行官之后，该公司已经收购了数十项服务，增加了原创视频和杂志风格的内容。但其核心互联网业务仍未走出困境。                旧金山——雅虎本周三表示，已经放弃了剥离其持有的阿里巴巴股份的计划，但将剥离其他所有资产，包括雅虎日本的股份在内，并将其注入一家新公司。阿里巴...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151209/c09china/" target="nyt-mirror">雾霾红色警报，北京人措手不及</a>
 </h2>
 <p>北京终于启动了从未启动过的雾霾红色预警，周二开始，工厂停工，学校停课，交通限行。北京人忽然不得不面对谁来照顾孩子的问题。上下班通勤也成难题。                Damir Sagolj/Reuters                中国北京，遭雾霾遮蔽的盘古七星酒店和大屏幕。北京空气重污染“红色预警”仍在持续当中。                                    China Daily, via Reuters                    周二，浓重的雾霾笼罩着杭州西湖。因为工业用煤的燃烧，中国城市的空气质量常常是世界上最差的。           ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151209/t09lennon/" target="nyt-mirror">约翰·列侬遇刺35周年，小野洋子呼吁禁枪</a>
-</h2>
-<p>约翰·列侬逝世35周年之际，歌迷聚集中央公园歌唱哀悼。小野洋子在Twitter上发布列侬被歌迷枪杀当天戴的血眼镜，呼吁重视美国枪支暴力问题，引发人们热议。                Todd Heisler/The New York Times                美国纽约，中央公园草莓园，约翰·列侬逝世35周年之际，人们悼念这位音乐家。                                                        小野洋子发推文称，1980年12月8日约翰·列侬遇刺身亡后，美国有超过110万人死于枪杀。                      ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
