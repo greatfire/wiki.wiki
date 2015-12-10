@@ -253,7 +253,7 @@ rechts
 据法新社报道，在塔利班武装对坎大哈机场发动的袭击中，至少有37人死亡。据阿富汗国防部周三透露，另外还有35人受伤。有九名袭击者被击毙，一人受伤，另外一人面对阿富汗安全力量仍在负隅顽抗。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HKRI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众“尾气门”受影响汽车锐减</a>
 </h2>
