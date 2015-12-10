@@ -41,7 +41,7 @@
 环保部方面称，此次空气重污染过程是"不利气象条件与多种污染源排放共同作用，导致污染物大量积累而形成的"。而污染物来源按贡献依次是："燃煤、机动车、工业源、扬尘和其它"。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HKkY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国遣返难民上万 接收上百万</a>
 </h2>
@@ -116,7 +116,7 @@ rechts
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HKmk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：智慧城市还是智慧监控？</a>
 </h2>
