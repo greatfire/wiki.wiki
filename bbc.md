@@ -33,7 +33,7 @@
 </h2>
 <p>眷村票，一向是国民党最忠贞的铁票部队，前有“换柱风波”、后有“军宅争议”，这次的总统大选，就算是铁票，恐怕也要生绣了！</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151210_vid_mental_health_tw" target="bbc-mirror">视频：台湾治疗精神病患者的演进</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>涉嫌上个月在东京靖国神社厕所安放定时炸弹的韩国人全昶汉周三再次入境日本时被捕。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_taiwan_human_rights_day" target="bbc-mirror">国际人权日　马英九蔡英文脸书评台湾现况</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>马来西亚总理纳吉因被指收受不明来历捐款而备受压力，但他表示自己决不退让。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_south_korea_temple_stand_off" target="bbc-mirror">韩国工会领袖藏身首尔名寺多日后被捕</a>
 </h2>
 <p>被韩国当局指控主导11月“暴力示威”的工会领袖韩相均在首尔名寺曹溪寺藏身23天后接受警方逮捕。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_us_trump_vs_ali" target="bbc-mirror">反穆斯林言论发酵　美国拳王阿里加入批评特朗普行列</a>
 </h2>
@@ -113,11 +113,17 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_singapore_south_china_sea" target="bbc-mirror">美军侦察机部署南海　新加坡中国针锋相对</a>
+</h2>
+<p>中共《环球时报》批评美军在新加坡部署侦察机“不利东南亚”，新加坡防长黄永宏则强调美国有必要留在区内。</p>
+<p>
+	<small> ============== 9小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151210_taiwan_singer_jolin_tsai" target="bbc-mirror">台湾歌手蔡依林“超催泪”励志告白网络热传</a>
 </h2>
 <p>台湾歌手蔡依林在韩国音乐颁奖典礼上的演出引来好评后，网友翻出数年前她在演唱会上的一段告白，五天内吸引61万人观看。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_us_china_liu_xiaobo" target="bbc-mirror">国际人权日　美国再促中国释放刘晓波</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>BBC获悉，法国检察部门正在调查国际田联（IAAF）将2021年田径世锦赛主办权授予美国城市尤金的决定。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_australia_terror_arrest" target="bbc-mirror">悉尼警方拘捕涉嫌“策划恐袭”青少年</a>
-</h2>
-<p>分别为15岁和20岁的两名男子被澳大利亚警方反恐部门拘捕，当局指他们涉嫌策划“恐怖主义行动”。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
