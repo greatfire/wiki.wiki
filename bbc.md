@@ -105,7 +105,7 @@
 </h2>
 <p>美国科学家说，经过多年的努力，世界首批由体外授精培育的“试管”小狗出生。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151210_yahoo_alibaba" target="bbc-mirror">雅虎宣布放弃出售阿里巴巴股份计划</a>
 </h2>
