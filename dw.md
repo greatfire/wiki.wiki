@@ -17,6 +17,156 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HLU3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">基辅面临危机：外部压力大 内部裂痕多</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）越接近12月11日，乌克兰政坛就越是动荡不安。本周五，人们将带着紧张的心情迎来乌克兰总理亚采纽克（Arseni Jazenjuk）的政府报告，他将总结一年的工作成果。从这一天起，议会通过的一年"保护期"将宣告截止。议会将重新有权对政府进行不信任投票。</p>
+<p>
+数周以来，亚采纽克便承受巨大压力。针对他及其执政团队的贪腐指控排山倒海而来，乃至于他所属的政党"人民阵线"已经宣称有人在"搞政治斗争"。事实上，局势确实一场严峻。几乎每天都有政治人物或一些经济寡头出来发言，呼吁实现政权更迭或至少要求亚采纽克辞职。</p>
+<p>
+
+
+</p>
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E4%B9%8C%E5%85%8B%E5%85%B0%E5%B0%86%E8%B5%B0%E6%AC%A7%E6%B4%B2%E8%B7%AF%E7%BA%BF/a-18023035" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：乌克兰将走欧洲路线</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>乌克兰亲欧洲政党将成为新议会的多数党。政坛的新旧面孔都将参与到未来的政治事务中。德国之声评论员Bernd Johann认为，虽然尚未克服旧有体制，但是机会之门已经打开。 (27.10.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%8C%E5%85%8B%E5%85%B0%E8%AE%AE%E4%BC%9A%E9%80%89%E4%B8%BE%E4%BA%B2%E8%A5%BF%E6%96%B9%E9%98%B5%E8%90%A5%E5%A4%A7%E8%83%9C/a-18022249" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">乌克兰议会选举亲西方阵营大胜</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>乌克兰周日（10月26日）首次举行新的议会选举。根据初步计票结果，亲西方的政党在选举中明显获胜。 (27.10.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%8C%E5%85%8B%E5%85%B0%E8%AE%AE%E4%BC%9A%E9%80%89%E4%B8%BE%E4%BA%B2%E8%A5%BF%E6%96%B9%E9%98%B5%E8%90%A5%E5%A4%A7%E8%83%9C/a-18022249" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">乌克兰议会选举亲西方阵营大胜</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>乌克兰周日（10月26日）首次举行新的议会选举。根据初步计票结果，亲西方的政党在选举中明显获胜。 (27.10.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%8C%E5%85%8B%E5%85%B0%E6%80%BB%E7%90%86%E7%9A%84%E6%84%BF%E6%9C%9B%E6%B8%85%E5%8D%95/a-18355640" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">乌克兰总理的愿望清单</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>乌克兰总理周三访德，同时带来了一份长长的愿望单。无论经济上还是对俄问题上，基辅都需要西方的帮助。其愿望能得到满足吗？ (01.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%8C%E5%85%8B%E5%85%B0%E5%9C%A8%E6%94%B9%E9%9D%A9%E5%81%9C%E6%BB%9E%E5%92%8C%E6%88%98%E7%81%AB%E4%B8%8D%E6%96%AD%E4%B9%8B%E9%97%B4/a-18272130" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">乌克兰：在改革停滞和战火不断之间</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在乌克兰独立广场革命爆发一周年纪念日来到之际，该国总统波罗申科同时征战于两条前线。一条是军事上的，一条是经济上的。因为，一些必要的改革措施实施起来并不顺利。 (21.02.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%8C%BD%E6%95%91%E5%92%8C%E5%B9%B3%E7%9A%84%E6%9C%80%E5%90%8E%E5%8A%AA%E5%8A%9B/a-18237380" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">挽救和平的最后努力</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德法联合斡旋行动进入第二天，目前一切视线都集中在俄罗斯的态度上。默克尔和奥朗德周五前往莫斯科与普京会谈。与此同时，慕尼黑安全会议拉开帷幕，首要议题显然是乌克兰危机。 (06.02.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>萨卡什维利的角色</p>
+<p>
+在众多反对声浪中，尤为突出的是萨卡什维利。作为乌克兰南部省份敖德萨的行政长官，并且是前格鲁吉亚总统，萨卡什维利在周日对亚采纽克提出了极为严重的腐败指控。他在敖德萨表示，政府和拥有强大影响力的财阀们每年从乌克兰国库中掏走50亿美元。他提议亚采纽克辞职，但后者迄今对此毫无表示。</p>
+<p>
+萨卡什维利被视为乌克兰总统波罗申科的亲信。今年9月起，萨卡什维利一再指责亚采纽克贪污腐败。而波罗申科本人则没有参与这场"口水战"。与此同时，有人怀疑萨卡什维利自己想入主总理府，而他本人则否认有此打算。</p>
+<p>
+<b>"没有分崩离析"是最大成就</b></p>
+<p>
+2014年2月基辅政权"变天"后，41岁的亚采纽克已经领导了两届政府。在一年前进行的提前大选中，他当时新创立的"人民阵线"出人意料地赢得胜利。一批外国人在新组建政府出任部长职位，这在乌克兰历史上还是首次，他们被视为希望之星。不过，一年之后，该届政府表现平平，迅速的变革和成就并未成为现实。</p>
+<p>
+生活在基辅的德国出版人、乌克兰问题专家施奈德-德特斯（Winfried Schneider-Deters）认为，亚采纽克政府基本能够掌控权力，这是他们的成功之处。新成立的街道警察和行政机构也稍有改善。基辅莫吉拉学院的政治学者哈兰（Olexij Haran）也表达了类似观点："最重要的是，联合政府没有分崩离析。" 做到这一点并不容易，联合执政伙伴内部和总统之间要进行大量的协调工作。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18910499/18900873" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18900873_401,00.jpg" alt="Ukraine Kiew Biden bei Jazenjuk" title="来自华盛顿的支持：拜登（左）会晤亚采纽克"></a>
+<p>来自华盛顿的支持：拜登（左）会晤亚采纽克</p>
+</div>
+<p>在西方国家财政支援之下，亚采纽克政府也避免了国家经济彻底崩溃的局面发生。民众能够及时得到工资和退休金。经济衰退从第一季度的17%减少到第三季度的7%。基辅政府还与外国债权方达成减免20%债务的协议，并且可以推迟偿还剩余债务。只有和俄罗斯没能达成类似协定。基辅政府必须在12月之前向莫斯科偿还30亿美元。亚采纽克表示，乌克兰没钱。莫斯科方面则认为乌克兰正面临国家破产的风险。</p>
+<p>
+<b>执政联盟之间的裂痕</b></p>
+<p>
+乌克兰经济局势令人难以乐观。官方数字显示，年度通胀率约为50%。大部分乌克兰人对于政府感到失望。民调显示，"人民阵线"的民意支持率从22%跌倒了2%。</p>
+<p>
+特别是在乌克兰人深恶痛绝的腐败问题上，亚采纽克政府毫无作为。施奈德-德特斯认为，基辅政府的反腐斗争已经失败："许多人都问道，为何没有一个人因为贪腐而坐牢？"人们普遍认为亚采纽克没有采取足够的改革措施。</p>
+<p>
+几个月来，执政联盟内部的裂痕也日益明显。由于对包含亲俄分离主义分子在内的明斯克协议持反对态度，五党执政联盟之一的右翼民粹主义"极端党"已经在8月底退出政府。此后亲西方的"自助党"也威胁要离开。前总理季莫申科领导的"祖国党"也要求亚采纽克辞职，不过并没有正式退出执政联盟。</p>
+<p>
+<b>来自华盛顿的警告</b></p>
+<p>
+不过，施奈德-德特斯等专家认为，亚采纽克将继续留在总理职位上："将他赶下台将引发严重混乱，大概没有人希望发生这样的事情。"另一个理由是：亚采纽克在西方还有一个强大盟友-美国。华盛顿从一开始就刻意在乌克兰扶持两个权力中心：总统和总理。尽管亚采纽克的表现令人失望，但美国不会改变这一基本策略。"我不认为，美国（对亚采纽克）的支持有所动摇"。</p>
+<p>
+不过这位乌克兰总理已经被"敲打"一番。本周初，美国副总统拜登对基辅进行为期两天的访问。他在乌克兰议会发表演讲时对这个国家的"腐败癌症"提出警告，不过他并没有提到针对亚采纽克的贪腐指控。但是，拜登提到了2004年"橙色革命"的失误之处。时任总统尤先科和总理季莫申科之间的争斗让整个国家陷入瘫痪。</p>
+<p>
+观察家认为，乌克兰会迎来政府改组。而针对政府的不信任投票虽然理论可行，但即便局面发展到那个地步，亚采纽克还是会继续执政，直到下次一危机爆发。</p>
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HLRP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">金正恩暗示朝鲜有造氢弹能力</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据朝鲜官方朝中社周四（12月10日）报道，近日视察一处革命历史遗址时，金正恩提及朝鲜已经"是一个核强国，有能力引爆自主研制的核弹和氢弹，以捍卫主权"。</p>
+<p>
+朝鲜已进行过三次核试验。氢弹的威力比原子弹更大。</p>
+<p>
+过去，朝鲜也曾暗示拥有"更强有力"的武器，但金正恩的此番表态被认为是首次直接提及氢弹。</p>
+<p>
+朝鲜对其核武能力的说法很多难以证实，比如，宣称有能力打击美国本土。多数专家认为至少目前朝鲜不具这一实力。</p>
+<p>
+韩国一名情报官员称，金正恩此番言论只是为了满足朝鲜内政需要的辞令。</p>
+<p>
+这名官员向韩联社表示："我们没有任何关于朝鲜已研发氢弹的信息。我们也不认为朝鲜拥有制造氢弹的技术。"</p>
+<p>
+不过，9月，位于华盛顿的科学与国际安全研究所指出，在朝鲜宁边核设施似在建一个新的"热室"（hot cell）设施。</p>
+<p>
+该智库称，卫星图像显示，这可能是一个同位素分离设施，可生产氚。氚是氢弹的关键元素。</p>
+<p>
+朝鲜最初两次核试验是在2006年和2009年，使用了钚。第三次核试验据信使用了铀作为裂变材料，但未经证实。</p>
+<p>
+华盛顿智库9月曾指出，朝鲜是否有能力制造使用氚的核武器，尚属未知，"但我们认为，朝鲜仍须解决技术问题"，"这可能意味着需要进行更多的地下核试验"。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18910335/18909260" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18909260_401,00.jpg" alt="Nordkorea Kim Jong Un zu Besuch in Phyongchon" title="朝中社12月10日公布的金正恩视察平川革命遗址的照片"></a>
+<p>朝中社12月10日公布的金正恩视察平川革命遗址的照片</p>
+</div> 
+<p>
+中国外交部发言人华春莹周四回答记者的相关提问，称注意到有关报道。"中方一贯主张坚持实现朝鲜半岛无核化、坚持维护半岛和平稳定、坚持通过对话协商解决问题。我们希望有关各方为维护半岛和平稳定和早日重启六方会谈作出建设性努力。"</p>
+<p>
+德国专家桑德施奈德（Eberhard Sandschneider）认为，外界很难评估朝鲜声称拥有氢弹这一说法的真伪。"显然，西方及情报部门并不确定，朝鲜是否拥有相应的技术能力。人们只能猜测，朝鲜独裁者只是宣称拥有事实上没有的东西，以作为威胁的筹码。"</p>
+<p>
+桑德施奈德认为，各方都在猜测，朝鲜是否已拥有可运作的运载系统？但没有人知道真正的答案。"对于朝鲜这个国家，很难判断，究竟哪些是言词的威胁，哪些是真正的政策。"</p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HLNJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">又一次火烧难民营</a>
 </h2>
 <p>
@@ -643,84 +793,6 @@ rechts
 控方届时将传召9名警员作供，包括事发当天截停曾健超的警员。同时还会呈上由警员拍摄的片段，以及一段警方从网上下载由亚洲电视拍摄的片段。但辩方指有关新闻片段具争议性，质疑片段可否呈堂。</p>
 <p>
 本周二（12月8日），涉嫌殴打曾健超的7名香港警员在香港区域法院提堂，他们全部否认控罪，案件将押后到明年6月1日正式开审。其间，控方把网上下载的电视新闻影片作为呈堂证据，也引起争议。法官质疑片段从网络下载，如何能证明片段真实。由于案件受到香港公众高度关注，影片是案中非常重要的证据，因此法官促控方律政司请专家鉴证片段真伪。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HJhS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎音乐厅第三名自杀袭击者身份被确认</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据法国警方透露的消息，这名自杀式袭击者名叫法沃德·穆罕默德·阿加德（Fouad Mohamed Aggad），现年23岁，来自法国东南部城市斯特拉斯堡（Straßburg）。</p>
-<p>
-据媒体引述警方掌握的信息，2013年阿加德和他的兄弟及几个朋友前往叙利亚。2014年初，除阿加德外的一行人返回法国，有7人在入境时被逮捕，并被判刑入狱。阿加德本人则在叙利亚滞留了更长时间。</p>
-<p>
-今年11月13日，三名自杀式袭击者冲进巴黎巴塔克兰音乐厅（Bataclan），用自动步枪向人群扫射，并劫持部分观众为人质。在警方后来强攻音乐厅时，3名自杀袭击者引爆了身上的炸弹。巴塔克兰音乐厅的血腥袭击是11·13巴黎恐怖袭击中最惨烈的一幕，共有90人在音乐厅中丧生。恐怖武装组织"伊斯兰国"后宣称，对巴黎的袭击事件负责。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18903642/18902600" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18902600_401,00.jpg" alt="Paris - Eagles of Death Metal Bataclan" title="Eagles of Death Metal 乐队成员重返巴黎"></a>
-<p>Eagles of Death Metal 乐队成员重返巴黎</p>
-</div> 
-<p>
-本周一（12月7日），袭击当晚在巴塔克兰音乐厅演出的美国摇滚乐队死亡金属之鹰(Eagles of Death Metal)重返巴黎。乐队作为客串嘉宾，在著名的U2乐队的一场演唱会中登台，并纪念在恐怖袭击中遇难的死者。</p>
-
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HJgt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸新股市开张</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）缅甸股市--仰光证券交易所（YSX）定于周三（12月9日）开张。上周一（11月30日），缅甸证券监管机构宣布了这一消息。证券交易所设于妙瓦底银行（Myawaddy Bank）的楼内。建于30年代后期的这栋建筑日前也进行了装修。不过，证券监管机构的一名发言人说，正式开始交易还要等到2016年初。</p>
-<p>
-缅甸政府已经将证券交易所的开张称为重要的一步。该国总统的一名顾问向法新社表示，这为缅甸经济带来巨大的机遇。缅甸记者学校（MJI）负责人迪苏（Thiha Saw）也对此表示欢迎，但他提醒不要抱有过高的期望。"刚开始，人们会对新事物有所保留。"这毕竟是半个多世纪以来缅甸首个现代股市。"与此同时，肯定也会有人对股市的运作方式比较熟悉。一些缅甸企业知道游戏的规则。"</p>
-
-<p>
-<b>现代股票交易市场</b></p>
-<p>
-新成立的证券交易所将取代此前的"缅甸证券交易中心" （MSEC）。后者只有两支股票进行交易。据路透社2011年报道，该中心有8名员工，将股价用笔写在一个白板上。既没有监管机构，也缺乏透明度。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18903607/18898975" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18898975_401,00.jpg" alt="Myanmar Reserve Bank of India in Yangon" title="证券交易所将设立在这栋建筑内（照片摄于1950年代）"></a>
-<p>证券交易所将设立在这栋建筑内（照片摄于1950年代）</p>
-</div> 
-<p>
-新的证券交易所则将使用新的电脑软件，制定现代的标准，成为本国企业融资的现代化交易平台。</p>
-<p>
-新股市也将有一个监管机构和新的规则。比如，上市公司至少要赢利两年，有纳税证明，没有尚未解决的司法纠纷，最低股本为约合35万欧元。不过，有缅甸金融业人士指出，对于公众持股比例缺乏规定，或将为操控股市打开方便之门。但迪苏不认为这会带来很大的问题。</p>
-
-<p>
-<b>尚不明确之处</b></p>
-<p>
-上市公司有哪些，目前尚不明确。缅甸媒体称有五家企业。其中包括第一缅甸投资（FMI）、亚洲绿色发展银行（AGD）和缅甸农业综合股份公司（Myanmar Agribusiness Public Company）。官方尚未证实相关报道。</p>
-<p>
-在证券发行银行方面也还存在疑问。《缅甸时报》报道称，有10家银行获得临时许可。但截至12月初，这些银行大多数仍未拥有必要的软件，也缺乏受过培训的人员和办公条件。</p>
-
-<p>
-<b>制裁或将自动产生</b></p>
-<p>
-不过，即便疑问得到解决，2016年初开始交易，很可能新股市会即刻受到美国的制裁。原因在于：目前有两家日本企业--东京股市的运营商日本交易所集团和大和研究所拥有证券交易所49%的份额，缅甸经济银行（MEB）拥有51%的份额。后者列在美国的制裁清单上，因此，缅甸的新股市将会自动受到制裁。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18903607/18888083" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18888083_404,00.jpg" alt="Myanmar Treffen Aung San Suu Kyi und Thein Sein" title="吴登盛与昂山素季"></a>
-<p>吴登盛与昂山素季</p>
-</div> 
-<p>
-但美国也可能会重新审视其立场。11月初，缅甸反对党在选举中大获全胜后，本周二（12月8日），美国宣布取消第一批贸易限制。迪苏还指出，或将于2016年上台的新政府可能会加大透明度。不过，在政权交接以前，在股市方面不会作出根本性的决定。"目前尚不清楚，新政府中谁将接管股市的职责。在那之前，将以维持现状为主。"</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
