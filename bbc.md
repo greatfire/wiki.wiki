@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_hongkong_johannes_chan_speech" target="bbc-mirror">港大陈文敏首次公开场合评论副校长风波</a>
+</h2>
+<p>香港大学法律学院前院长陈文敏首次在公开场合谈及副校长风波一事，并指香港学术自由确实受到威胁，而事件令到公众关注学术自由。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151210_ivf_puppies" target="bbc-mirror">全球首批试管小狗诞生 濒危动物有望获救</a>
 </h2>
 <p>美国科学家说，经过多年的努力，世界首批由体外授精培育的“试管”小狗出生。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151209_cluster_taiwan_eric-chu_iv_vid" target="bbc-mirror">视频专辑：专访国民党主席朱立伦</a>
 </h2>
 <p>台湾总统大选前夕，BBC中文总监李文在台北专访国民党主席，总统候选人朱立伦，谈论选举、个人诚信、两岸关系、美台关系、国际关系等问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_time_merkel_person" target="bbc-mirror">默克尔当选《时代》周刊年度风云人物</a>
-</h2>
-<p>美国《时代》周刊宣布年度风云人物为德国总理默克尔，赞扬她在欧洲主权债、难民和移民、及俄罗斯干预乌克兰等危机期间所展现的领导能力。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
