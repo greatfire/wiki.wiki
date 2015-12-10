@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151210/c10walmart/" target="nyt-mirror">研究称沃尔玛进口中国商品致美国40万岗位流失</a>
+</h2>
+<p>经济政策研究所称，2001年至2013年间，沃尔玛从中国进口商品，导致美国超40万个就业岗位流失，大部分属于制造业。但随着中国劳动力成本上涨，情况可能逆转。                Joe Raedle/Getty Images                迈阿密的一家沃尔玛门店。据一家进步派研究机构新发布的报告，沃尔玛在2013年至少从中国进口了490亿美元的商品。                据经济政策研究所(Economic Policy Institute)估计，2001年至2013年期间，美国最大零售商及进口商沃尔玛(Walmart)从中国进口商品，导致国内超过40万个职位...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151210/c10australia/" target="nyt-mirror">澳大利亚警方突袭，或为搜寻比特币发明者</a>
 </h2>
 <p>悉尼警方以进行税务调查为名搜查了一名创业者的住所。此前有科技媒体报道称该男子或为比特币的发明者“中本聪”。2009年比特币问世以来，发明者身份一直成谜。                Byron Kaye/Reuters                澳大利亚警方搜查了克雷格·斯蒂文·莱特的住所。莱特是一名电脑专家，有报道称他可能是比特币的发明者。澳洲当局说此次行动属于一起税务调查。                澳大利亚悉尼——本周三，澳大利亚当局在悉尼郊区搜查了一名电脑专家和创业者的住所，在那之前的几个小时，有两家新闻媒体称这名男子可能是数字货币“比特币”(Bitcoin)的发明者。澳大利...</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151210/c10australia/" target="nyt-mirror">澳大利亚警方突袭，或为搜寻“中本聪”</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151209/t09smog/" target="nyt-mirror">社交网络上的北京“空气末日”众生相</a>
 </h2>
 <p>北京于周二采取紧急措施，以应对首个空气污染“红色预警”，部分市民的生活受到影响。市民和媒体在社交媒体上贴出照片和痛苦的自述，纪录“空气末日”中北京的生活图景。                Kevin Frayer/Getty Images                2015年12月8日，重度雾霾笼罩着北京，一名中国女子戴着口罩，另两名女子在拍照。                                    CCTVNEWS/Twitter                    北京于周二宣布首个空气污染“红色预警”。                               ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151209/cc09israel/" target="nyt-mirror">抹大拉石刻震动圣经考古界（英文）</a>
-</h2>
-<p>以色列出土的抹大拉石成为圣经考古学上的重大发现。专家称这可能颠覆长久以来关于古犹太教会堂在第二圣殿被毁前的宗教地位的认知。（中文网欢迎读者试译本文。）                Yael Yolovich/Israel Antiquities Authority                2009年，抹大拉石在以色列北部出土。                摘要：2009年于以色列出土的抹大拉石成为圣经考古学上的重大发现。学者通过研究石块的图案发现，当时第二圣殿仍未被毁，犹太教会堂已经开始进行带有宗教意味的仪式。而此前的主流学说一直认为，在第二圣殿被毁前，犹太教会堂更多用于集会和学习，...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
