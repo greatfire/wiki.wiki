@@ -17,6 +17,30 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HLNJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">又一次火烧难民营</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）这座曾经的体育场大楼、如今的难民营在周三夜间起火，150人出动，救火工作一直延续至周四（12月10日）中午。九名难民得救，一名消防人员受伤。</p>
+<p>
+一周前，黑尔克斯海姆已经发生了一起难民住所的起火事件。目前尚未落网的案犯对计划作为难民住所的大楼纵火，造成严重的财产损失，目前检方正在对此案进行调查。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18910081/18697142" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18697142_404,00.jpg" alt="Deutschland Brand in Flüchtlingsunterkunft Rottenburg am Neckar" title="10月发生在内卡河畔罗滕堡收容所的火灾"></a>
+<p>10月发生在内卡河畔罗滕堡收容所的火灾</p>
+</div> 
+<p>
+鉴于一周来的两起火灾，黑尔克斯海姆及其周边的一些民众想要有所表示，体现其欢迎难民的态度。本周五，这里将举行一个向难民展示团结的集会。</p>
+<p>
+今年以来，德国已经发生了800余起难民营袭击事件--对比2014年增加了四倍有余，特别是纵火数量大幅上升。据德国联邦刑事调查局统计，截至12月初，德国发生了817起针对难民的犯罪事件，其中包括130起暴力犯罪。</p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HLHg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新德里证实日本承建印度国内首条高铁</a>
 </h2>
 <p>
@@ -232,7 +256,7 @@ rechts
 但是新政策执行起来仍需要一个地区接一个地区的开展。有些家庭曾抱怨，即便中央高层承诺改革，但是到落实的阶段却看不出任何变化。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HL5q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾未未：人权与言论自由维护艺术的核心含义</a>
 </h2>
@@ -696,36 +720,6 @@ rechts
 </div> 
 <p>
 但美国也可能会重新审视其立场。11月初，缅甸反对党在选举中大获全胜后，本周二（12月8日），美国宣布取消第一批贸易限制。迪苏还指出，或将于2016年上台的新政府可能会加大透明度。不过，在政权交接以前，在股市方面不会作出根本性的决定。"目前尚不清楚，新政府中谁将接管股市的职责。在那之前，将以维持现状为主。"</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HJh1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩国开火示警中国渔政船 中方要求澄清</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）韩国海军周二对韩联社表示，一艘中国渔政船于12月8日下午越过"北方界线"，韩方向其实施10次示警射击。该海域多年来一直是朝韩之间的一个军事冲突点。韩海军称，这艘渔船起初被误认为来自朝鲜，随后才被确认为中国船只。</p>
-<p>
-中国外交部发言人华春莹周三表示，中方对有关情况表示关切。"中国驻韩国使馆及时与韩方有关部门进行沟通核实，要求韩方澄清。经向有关部门了解，迄未收到中方船只或人员受到影响的报告。"</p>
-<p>
-华春莹指出，中方将继续密切关注事件进展，并继续与韩方保持沟通，要求韩方确保中方人员和船只安全。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18903615/16877815" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16877815_404,00.jpg" alt="Hua Chunying Sprecherin chinesisches Außenministerium" title="中国外交部发言人华春莹
-"></a>
-<p>中国外交部发言人华春莹
-</p>
-</div>
-<p>"北方界线"是朝韩在朝鲜半岛西部海域的海上分界，朝鲜则不承认这条由美国领导的联合国军队在朝鲜战争（1950-53）结束后单方面划定的黄海边界。该边界曾于1999年、2002年和2009年发生造成人员死亡的朝韩海军冲突事件。</p>
-<p>
-此外，韩国海岸警卫队经常将中国渔船驱逐出其西部海域，并曾数次发生暴力冲突。2011年，一名韩国海岸警卫队员被中国渔民持刀刺死，隔年一名中国渔民因与韩国海警对峙被橡皮子弹射击身亡。中国政府已多次表达不满。</p>
-<p>
-2014年，一名中国渔民在韩国海警行动中中弹身亡。韩国海岸警卫队表示，该艘中国渔船在韩国西部海域非法捕鱼，韩方试图扣押渔船。</p>
 
 </p>
 <p>
