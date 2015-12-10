@@ -17,6 +17,32 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HL1x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京解除雾霾“红色预警”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）本周二（12月8日）北京市正式启动空气重污染"红色预警"。这是北京同时也是中国全国城市中第一次在重度雾霾发生之前作出最高级别预警。</p>
+<p>
+红色预警期间中小学、幼儿园、少年宫及校外教育机构停课。城市机动车执行单双号行驶等应急措施。</p>
+<p>
+"红色预警"解除后，周五开始中小学及幼儿园将重新复课。周四中午开始，机动车不再受尾号限行交通管理措施的限制。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18908757/18901379" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18901379_401,00.jpg" alt="Peking Autobahn Autos Stau China Smog Geschäftsviertel " title="网页没出错，这是霾"></a>
+<p>网页没出错，这是霾</p>
+</div> <p>
+据德新社报道，周四官方公布的北京空气PM2.5值为100左右，属于"轻度污染"。美国驻华大使馆的测量值为97。在北京，这类空气质量已经算相当好，但仍然超出世界卫生组织世界建议的每立方米25微克的安全标准近4倍。</p>
+<p>
+中国环保部声称，"采取预警措施之后，北京市污染物平均减排比例是30%左右，若没有采取这些措施，PM2.5浓度将会比现在升高10%左右"。</p>
+<p>
+环保部方面称，此次空气重污染过程是"不利气象条件与多种污染源排放共同作用，导致污染物大量积累而形成的"。而污染物来源按贡献依次是："燃煤、机动车、工业源、扬尘和其它"。</p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HKkY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国遣返难民上万 接收上百万</a>
 </h2>
 <p>
@@ -55,7 +81,7 @@
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HKyB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：红色警报</a>
 </h2>
@@ -679,37 +705,6 @@ rechts
 
 </div>
 </div> 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HJFy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国二战老兵出席珍珠港事件74周年纪念</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据路透社报道，周一，20多名在日军偷袭珍珠港中幸存的美国老兵参加了该事件74周年纪念仪式。在珍珠港举行的该仪式上，佩带夏威夷花环的幸存老兵倾听司号员吹响军乐，参观者也将手放在胸前，以示对珍珠港事件的死难者哀悼。</p>
-<p>
-1941年12月7日，日本空军和海军偷袭了美军在太平洋的珍珠港军事基地，造成2390名美国人丧生，从而将美国卷入了第二次世界大战。时任美国总统罗斯福（Franklin Roosevelt）将这一天称作"耻辱日"。在珍珠港遭袭的第二天，美国就正式对日本宣战。</p>
-<p>
-在珍珠港事件中阵亡的美军士兵中，有将近一半都是亚利桑那号战列舰（USS Arizona）上的海军。在遭到日军轰炸之后，该战舰损毁严重，最终坐沉港内。舰上的1400名海军人员中，有1177人死亡。</p>
-<p>
-美国海军官员表示，大约有20多名当年身在瓦胡岛（Oahu，珍珠港所在岛屿）的幸存美国老兵都出席了周一的纪念仪式。近年来，尚且健在并且能够出席活动的老兵人数持续减少。据悉目前在世的最高龄的美国二战老兵已经110岁。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18901938/18414535" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18414535_404,00.jpg" alt="USA Treffen japanischer Premierminister Shinzo Abe mit Obama" title="亲密盟友的握手：美国总统奥巴马和日本首相安倍晋三"></a>
-<p>亲密盟友的握手：美国总统奥巴马和日本首相安倍晋三</p>
-</div> 
-<p>
-在周一的纪念仪式上，参与者在基洛码头（Kilo Pier）集合，从那里可以看到在沉没的亚利桑那号遗址上建起的纪念碑。</p>
-<p>
-三名珍珠港事件幸存老兵乘坐一艘小船从码头出发前往亚利桑那号纪念碑，为遇难者敬献了花圈。美国军方各界、夏威夷和亚利桑那州政府也分别敬献了花圈。</p>
-<p>
-在美军普雷贝尔号驱逐舰（USS Preble）的汽笛声中，参与者开始为遇难者默哀。随后是F22战斗机的编队低空飞行。</p>
-<p>
-据美国之音报道，周一在华盛顿二战纪念碑前也举行了珍珠港事件74周年纪念仪式。文章强调，如今日本是美国的"坚定盟友"。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>

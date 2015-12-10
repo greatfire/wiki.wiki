@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_us_trump_vs_ali" target="bbc-mirror">反穆斯林言论发酵　美国拳王阿里加入批评特朗普行列</a>
+</h2>
+<p>美国共和党总统参选人特朗普拒绝因其“禁止穆斯林入境美国”言论而退选之际，穆斯林拳王阿里不点名批评其言论。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_us_china_liu_xiaobo" target="bbc-mirror">国际人权日　美国再促中国释放刘晓波</a>
+</h2>
+<p>美国国会对华机关在国际人权日之际再次批评中国持续囚禁2010年诺贝尔和平奬得主刘晓波。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_australia_terror_arrest" target="bbc-mirror">悉尼警方拘捕涉嫌“策划恐袭”青少年</a>
 </h2>
 <p>分别为15岁和20岁的两名男子被澳大利亚警方反恐部门拘捕，当局指他们涉嫌策划“恐怖主义行动”。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/12/151209_focusonchina_terrorism_ethnic_repression" target="bbc-mirror">透视中国：中国在进行反恐还是民族镇压？</a>
 </h2>
 <p>巴黎枪击案发生后，北京加强镇压本土的暴力攻击，令中国的民族问题再次受到关注，同时也引起中国舆论对国际舆论的所谓双重标准的指责。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151209_paris_bataclan_identified" target="bbc-mirror">巴黎警方确认第三名自杀袭击者的身份</a>
-</h2>
-<p>上个月的巴黎袭击中在巴塔克兰剧院自爆身亡的第三名袭击者的身份已经被警方查明。他曾在2013年与一组激进穆斯林青年去过叙利亚。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151209_coc_tu_youyou" target="bbc-mirror">大家谈中国：从屠呦呦获奖看中西医之争</a>
-</h2>
-<p>今年84岁的中国著名女药学家屠呦呦成为2015年诺贝尔医学奖的得主之一，她也是有史以来获得诺贝尔医学奖的第12位女性。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
