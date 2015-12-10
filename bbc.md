@@ -39,7 +39,7 @@
 </h2>
 <p>涉嫌上个月在东京靖国神社厕所安放定时炸弹的韩国人全昶汉周三再次入境日本时被捕。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_taiwan_human_rights_day" target="bbc-mirror">国际人权日　马英九蔡英文脸书评台湾现况</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>马来西亚总理纳吉因被指收受不明来历捐款而备受压力，但他表示自己决不退让。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_us_trump_vs_ali" target="bbc-mirror">反穆斯林言论发酵　美国拳王阿里加入批评特朗普行列</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>台湾歌手蔡依林在韩国音乐颁奖典礼上的演出引来好评后，网友翻出数年前她在演唱会上的一段告白，五天内吸引61万人观看。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_us_china_liu_xiaobo" target="bbc-mirror">国际人权日　美国再促中国释放刘晓波</a>
 </h2>
