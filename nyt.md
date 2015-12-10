@@ -52,6 +52,30 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20151210/t10iht-social/" target="nyt-mirror">社交媒体倒逼奢侈品牌平民化</a>
+</h2>
+<p>奢侈品牌一直营造少数人专享的高端形象，这也是它们营销策略的一部分，为了应对网络世界全民自由参与的局面，许多公司扩大了品牌的网上足迹，展示一种更加平民化的形象。                    -                    博柏利(Burberry)和谷歌合作，使用视频拼接技术，把顾客放入有关假期的视频，之后在YouTube和Twitter上发布不同版本。                    若泽·德卡波(José de Cabo)把大量时间都花在了社交媒体上。然而与多数人为了与亲友保持联系而在Twitter和Facebook上更新状态不同，德卡波和他手下140多人的团队——...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20151210/t10implants/" target="nyt-mirror">人造乳房正经历变革</a>
+</h2>
+<p>为了植入Ideal Implant人造乳房，一些美国女性需要等候5年时间。许多人相信，这种生理盐水假体基础上改进而来的人造乳房是最安全、最自然的，但专家有话说。                Rex C. Curry for The New York Times                整形医生罗伯特·S·黑马斯博士发明了一种叫做“Ideal Implant”的东西，称“不使用硅胶，但能拥有同样的天然感受”。                                    Rex C. Curry for The New York Times                    ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151210/c10torture/" target="nyt-mirror">联合国报告：中国司法继续采用刑讯逼供</a>
+</h2>
+<p>联合国禁止酷刑委员会审议中国司法现状后发布报告，称中国未能落实遏制酷刑的法律保障，并呼吁中国停止用“黑监狱”关押公民，停止迫害律师。日内瓦——联合国专家周三表示，酷刑仍然深深扎根于中国的刑事司法体系，他们呼吁中国停止广泛使用“黑监狱”来开展秘密羁押的做法，并停止因辩护行为而惩罚律师的做法。上月，在日内瓦的一个听证会上，中国声称自己在促进法治方面取得了进展。联合国禁止酷刑委员会(United Nations Committee Against Torture)对这种说法进行严格审查之后，于本周三发布了建议报告。中国上次出席是在2008年，之后它采取了一些行动，包括修订《刑事诉讼法》，禁止使用通过...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151210/t10bookwarrick/" target="nyt-mirror">美国误让三流圣战者成为ISIS邪恶教父？</a>
+</h2>
+<p>华盛顿邮报记者瓦里克的新书《黑旗》对了解伊斯兰国和其教父扎卡维来说是一个不错的开始。大量美国和约旦的情报人员亲自讲述，错误消息和不实言论如何助长了恐怖主义。                    James Nieves/The New York Times                                                            Department of Defense, via Getty Images                    阿布·穆萨布·扎卡维，伊斯兰国前身组织的创始人。                            ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151210/t10unhappy/" target="nyt-mirror">放心吧，爱生气不影响寿命</a>
 </h2>
 <p>研究人员对100万中年女性进行长达10年的跟踪调查，发现不高兴和紧张情绪与寿命无直接关系。传统认为开心带来健康，生气导致生病，这并没有依据。                Getty Images                                                    Tom Jamieson for The New York Times                    周三发表的一篇研究论文的作者之一理查德·皮托爵士称，“这对脾气坏的人来说是好消息。”该研究对英国的100万中年女性进行了长达十年的跟踪调查。                    放心生气吧...</p>
@@ -121,30 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/people/20151209/tc09xuzhiyuan/" target="nyt-mirror">许知远：把创业热情转变成社会重建</a>
 </h2>
 <p>正在创作《梁启超传》的许知远看来，梁启超的巨大影响力不仅来源于他的思考与写作，也来自与新技术与商业的结合。启蒙总是依赖组织与技术，这或许可以理解为他创业的初衷。                CFP                许知远                                    CFP                                                            -                    9月出版的英文著作《Paper Tiger：Inside the Real China》收录了许知远自2007年在境外媒体上...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151209/t09iht-reyburn/" target="nyt-mirror">半路杀出个“程咬金”，达芬奇疑作迷雾重重</a>
-</h2>
-<p>加拿大收藏家席尔瓦曼一直说服艺术界，自己手上的贵族女子肖像是达·芬奇的真迹。但近日，因伪造艺术品入狱的英国人格林哈尔称自己才是作者，持续多年的争议进一步升级。                    Pascal Cotte/Lumière Technology                    专家们就这幅命名为《美丽的公主》的画作是否出自列奥纳多之手，有着不同的意见。                    对于买卖和收藏古老艺术品的人们来说，发掘著名大师的未知作品堪称鼓舞人心的梦想，而最有名的大师恐怕莫过于列奥纳多·达·芬奇(Leonardo da Vinci)了。八年来，现居巴黎的加拿...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151207/t09transplant/" target="nyt-mirror">帮助伤残军人，美推出阴茎移植术</a>
-</h2>
-<p>医学期刊上仅报道过两例阴茎移植术：2006年中国的一例失败了，去年南非的一例取得了成功，还当上了父亲。目前，该手术仅面向战争中受伤的男性。变性者不能进行该手术。                Lexey Swall for The New York Times                左起，W·P·安德鲁·李博士、理查德·J·雷代蒂博士和杰拉尔德·布兰达切尔博士本月在巴尔的摩的约翰斯·霍普金斯医院。他们希望在一年内进行美国的第一例阴茎移植手术。                 一年之内，或许是短短几个月之内，一名派驻阿富汗，因炸弹爆炸身受重伤的年轻士兵将接受一项此前从未在美国进行过的手术...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151209/cc09smog-callout/" target="nyt-mirror">雾霾的日子，你是怎么过的？</a>
-</h2>
-<p>雾霾频繁覆盖中国北方。北京启动了红色预警，这还是2013年设立空气质量预警机制以来的第一次。关于雾霾，你有什么想法？欢迎参加我们的问卷调查。                Kevin Frayer/Getty Images                2015年12月8日，重度雾霾笼罩着北京，一名中国女子戴着口罩，另两名女子在拍照。                进入冬季，重度雾霾频繁覆盖中国北方。本周，北京启动了雾霾红色预警，这还是2013年设立空气质量颜色预警机制以来的第一次。关于雾霾，你有什么想法？欢迎告诉我们。下面是我们的问题：- 你怎么看北京启动红色预警？- 雾霾天，你外出戴口罩吗...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151208/t08retro/" target="nyt-mirror">触动世界的“泡泡男孩”</a>
-</h2>
-<p>患有联合免疫缺陷症的“泡泡男孩”维特尔从未触摸过这个世界，但是他短暂的12年的生命给科学界留下了宝贵遗产，医学上的进步让和他一样的病人有了治愈的希望。                The New York Times                大卫·菲利普·维特尔                大卫·菲利普·维特尔(David Phillip Vetter)的墓志铭很恰当地描述了一个事实，“他从未触摸过世界。”他怎么会呢？从他出生后几秒，直到他12岁去世前两周，大卫的整个生活都是在一个又一个塑料泡泡里度过的。触摸世界将在相当短的时间杀死他。即使他在塑料保护膜外的两个星期，也是在医院中徒劳...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
