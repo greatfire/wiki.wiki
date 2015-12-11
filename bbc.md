@@ -21,7 +21,7 @@
 </h2>
 <p>阿富汗的安全官员说，7名叛乱分子涉及此次袭击。报道说，阿富汗与西班牙的安全部队人员都在场。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_clinton_trump_muslim" target="bbc-mirror">希拉里谈特朗普言论：“危险且不再有趣”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>欧洲足球协会联盟主席主席普拉蒂尼上诉没有能够扭转对他的90天停职禁令。国际足联早些时候对普拉蒂尼实行为期90天的停职处罚。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_china_guo_missing_latest" target="bbc-mirror">复星医药：郭广昌正协助相关司法机关调查</a>
 </h2>
