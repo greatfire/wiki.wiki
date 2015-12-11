@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151211_fooc_swiss_villagers" target="bbc-mirror">记者来鸿：瑞士小村之窘—列宁格勒的爱</a>
+</h2>
+<p>百年前列宁“到此一游”，瑞士小村从此成了苏联人心中的革命发源地。但直到最近，村民强烈反对正式承认那段历史关系。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_north-korea_h-bomb_s-korea_dismiss" target="bbc-mirror">韩国情报部门：朝鲜声称拥有氢弹是“威吓”</a>
 </h2>
 <p>朝鲜最高领袖金正恩在视察访问时发言声称已有能力制造氢弹，但韩国情报人员分析指，未有发现朝鲜有实施氢弹测试的痕迹。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151210_vid_mental_health_tw" target="bbc-mirror">视频：台湾治疗精神病患者的演进</a>
 </h2>
 <p>台湾对精神病患者的治疗近年有了长足的进步，同时协助他们重投社会。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151210_vid_china_human_right_lawyers" target="bbc-mirror">视频：中国维权律师处境堪忧</a>
-</h2>
-<p>12月10日是国际人权日。中国今年以来大规模抓捕维权律师，引起国际人权事务群体的关注。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
