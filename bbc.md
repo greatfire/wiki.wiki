@@ -45,7 +45,7 @@
 </h2>
 <p>曾在苏格兰超级联赛效力的洪都拉斯国脚阿诺德·皮拉塔（Arnold Peralta）在家乡度假时被枪杀身亡。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_profile_guo_guangchang" target="bbc-mirror">新闻人物：“失联”的“中国巴菲特”郭广昌</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>英国的商业团体对政府的这一决定表达遗憾，并说这会影响英国的经济；但反对者却对政府多加注重环境评估表示欢迎。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_syria_conflict_framework_agreement" target="bbc-mirror">叙利亚危机：反对派就和谈框架达成共识</a>
 </h2>
