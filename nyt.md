@@ -122,7 +122,7 @@
 </h2>
 <p>华盛顿邮报记者瓦里克的新书《黑旗》对了解伊斯兰国和其教父扎卡维来说是一个开始。大量美国和约旦的情报人员亲自讲述，是错误消息和不实言论，助长了恐怖主义。                    James Nieves/The New York Times                                                            Department of Defense, via Getty Images                    阿布·穆萨布·扎卡维，伊斯兰国前身组织的创始人。                               ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20151210/t10iht-social/" target="nyt-mirror">社交媒体倒逼奢侈品牌平民化</a>
 </h2>
