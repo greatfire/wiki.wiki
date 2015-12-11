@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151211/c11china/" target="nyt-mirror">红色预警之后，中国官员该做些什么？</a>
+</h2>
+<p>北京本周首次启动空气污染红色预警。虽然政府在环境透明度方面的进步让民众受益，但预警仅是权宜之计。对监管制度进行更广泛的改革才能永久性地解决问题，兑现治霾承诺。                Kevin Frayer/Getty Images                北京政府启动空气污染红色预警之后，口罩和空气净化器销量飙升。                                    Kevin Frayer/Getty Images                    北京郊区的一家燃煤火电厂。工业用煤是中国快速经济发展中的重要组成部分，但也同时造成了空气污染。      ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151211/c11india/" target="nyt-mirror">印度深陷环境危机，坚持先脱贫再治理污染</a>
 </h2>
 <p>印度是最易受到气候变暖冲击的国家之一，近年饱受污染、洪灾等问题困扰。但在气候大会上，印度强调将以脱贫为首要目标，称发达国家应在气候变化解决方案中承担更多义务。                Anindito Mukherjee/Reuters                在印度钦奈的居民称，污水和洪水混杂在一起，而在暴雨导致洪水泛滥后，人们也不敢再待在室内。                                    Serena De Sanctis for The New York Times                    孟买的沙逊码头，科学家在码头附近追踪水温的变化...</p>
@@ -122,7 +128,7 @@
 </h2>
 <p>奢侈品牌一直营造少数人专享的高端形象，这也是它们营销策略的一部分，为了应对网络世界全民自由参与的局面，许多公司扩大了品牌的网上足迹，展示一种更加平民化的形象。                    -                    博柏利(Burberry)和谷歌合作，使用视频拼接技术，把顾客放入有关假期的视频，之后在YouTube和Twitter上发布不同版本。                    若泽·德卡波(José de Cabo)把大量时间都花在了社交媒体上。然而与多数人为了与亲友保持联系而在Twitter和Facebook上更新状态不同，德卡波和他手下140多人的团队——...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20151210/t10implants/" target="nyt-mirror">人造乳房正经历变革</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151210/t10bookwarrick/" target="nyt-mirror">美国误让三流圣战者成为ISIS邪恶教父？</a>
 </h2>
 <p>华盛顿邮报记者瓦里克的新书《黑旗》对了解伊斯兰国和其教父扎卡维来说是一个不错的开始。大量美国和约旦的情报人员亲自讲述，错误消息和不实言论如何助长了恐怖主义。                    James Nieves/The New York Times                                                            Department of Defense, via Getty Images                    阿布·穆萨布·扎卡维，伊斯兰国前身组织的创始人。                            ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151210/t10unhappy/" target="nyt-mirror">放心吧，爱生气不影响寿命</a>
-</h2>
-<p>研究人员对100万中年女性进行长达10年的跟踪调查，发现不高兴和紧张情绪与寿命无直接关系。传统认为开心带来健康，生气导致生病，这并没有依据。                Getty Images                                                    Tom Jamieson for The New York Times                    周三发表的一篇研究论文的作者之一理查德·皮托爵士称，“这对脾气坏的人来说是好消息。”该研究对英国的100万中年女性进行了长达十年的跟踪调查。                    放心生气吧...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
