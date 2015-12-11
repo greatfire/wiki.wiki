@@ -17,6 +17,61 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HLjo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安倍赴新德里会“知己”莫迪</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周五晚些时候抵达新德里后，安倍将先与印度商界领袖会面。周六，他将与莫迪一同前往印度圣城瓦拉纳西以及总理的国会选区。</p>
+<p>
+自莫迪去年上台以来，作为亚洲第二大和第三大经济体的日本和印度鉴于中国的日渐强势而加深了双边关系，并寻求从关系升温中获利。</p>
+<p>
+<b>双边关系颇具潜力</b></p>
+<p>
+在周五前往新德里前，安倍对媒体表示，日本与印度之间的关系有很大潜力。"我想要实现在高铁、安全合作、和平使用核能领域推动未来的日、印关系发展。"</p>
+<p>
+据印方官员称，目前有数个诱人的商业合同供讨论，其中包括一个价值150亿美元、日本为印度修建连接孟买和艾哈迈达巴德的"新干线"高速列车合同。如果成行，这将成为印度的首列高速火车。</p>
+<p>
+莫迪曾发誓要整修印度破旧不堪的铁路以及其他基础设施，这是他旨在振兴经济的雄心勃勃改革计划的一部分。</p>
+<p>
+此外，安倍与莫迪预计还将讨论一份酝酿已久的民用核能协议，该协议将允许日本将其核电站技术卖给印度。</p>
+<p>
+印度至今没有签署国际《不扩散核武器条约》，日本曾一度回避与印度在核能领域进行合作。然而如今分析师表示，鉴于中国在该地区影响力的增加，东京软化了其在日印核能合作方面的立场。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18911476/17893316" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17893316_404,00.jpg" alt="Narendra Modi und Shinzo Abe 01.09.2014 in Tokio"></a>
+
+</div> 
+<p>
+<b>"好似一部国际浪漫剧"</b></p>
+<p>
+自莫迪去年5月出任印度总理以来，他与安倍结成了异常紧密地同盟。两人都是右翼民族主义者，都是在启动改革的大背景下被选上台。而且同为强势领导人的二人，都面临自己国家与该地区主导力量中国有领土纠纷。</p>
+<p>
+东京和新德里对于中国在该地区日渐强势的姿态很警觉，并且迫切希望遏制中国在南海、东海、印度洋的活动。</p>
+<p>
+在作为经济繁荣的古吉拉特邦首席部长时，莫迪曾两次访问日本，都与安倍进行了会晤。在担任总理不久后出访日本时，莫迪同样受到了热烈欢迎，安倍陪同参观了京都古城。</p>
+<p>
+"他们的日程安排就像是一部国际浪漫剧：他们不久前在巴黎会面，在伊斯坦布尔共进晚餐，在吉隆坡吃了午饭，如今又在新德里共度三日"，《印度斯坦时报》本周五这样写道。</p>
+<p>
+<b>在广阔领域开展合作</b></p>
+<p>
+日本内阁官房长官菅义伟表示，这次访问目的是"在包括政治、安全、经济合作和人力交换的广阔领域里加强合作"。</p>
+<p>
+日本内阁本周通过了高速列车项目，据报道，日本也将就该项目向印度提供一万亿日元（折合80亿美元）的低息贷款。</p>
+<p>
+与此同时，在面临社会老龄化、国内市场缩水的问题下， 东京鼓励日本商界更多地入驻印度这样的新兴市场。</p>
+<p>
+据《印度斯坦时报》报道，日本已经同意在瓦拉纳西的污水处理等城市发展项目上投资86亿卢比（折合1.28亿美元）。</p>
+<p>
+与此同时，日本也答应在印度偏远的东北部修建高速公路。在该地区，中国和印度曾经在1962年进行短暂、血腥的边境战争。</p>
+
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HLim?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝韩高级别会晤 冀望改善关系</a>
 </h2>
 <p>
@@ -810,81 +865,6 @@ rechts
 <p>
 [摘编自其它媒体的内容，不代表德国之声的立场与观点]</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HKRs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港府研纳内地法律入《基本法》推“一地两检”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）所谓高铁"一地两检"，意指要在香港境内同时完成两地出入境手续。袁国强上月到北京与与中国相关部门商讨"一地两检"时，已明言容许内地执法人员来港执法是无可避免。他周三在香港立法会会议上进一步表示，会研究内地人员在西九龙总站特定范围执行内地法律，也会研究是否需要将相关内地法律纳入《基本法》附件三。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%A6%99%E6%B8%AF%E9%AB%98%E9%93%81%E4%B8%80%E5%9C%B0%E4%B8%A4%E6%A3%80%E6%88%90%E5%AE%AA%E5%88%B6%E4%BF%9D%E5%8D%AB%E6%88%98/a-18892799" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">香港高铁一地两检成宪制保卫战？ </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>修建广深港高速铁路，让香港与中国铁路系统接轨，本来是好事。不过，工程延误超支逾百亿港元，已触动香港人神经，加上棘手的“一地两检”问题，允许中国公安到香港境内执法，势必再掀一场中港矛盾的政治争执。 (03.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>泛民齐声反对　斥破坏一国两制</b> </p>
-<p>
-袁国强的言论随即引来泛民主派议员强烈批评。公民党的法律界议员郭荣铿引述香港大律师公会2002年的说法，认为内地法律在港实施的做法不恰当。他认为，此举非常危险，严重破坏一国两制，担心日后会有更多香港自治范围以外的内地法律，例如《国家安全法》和内地刑法"寻衅滋事罪"等引入香港。工党的李卓人更称，引入内地法律到香港，较全国人大常委会释法更令人害怕。</p>
-<p>
-袁国强反驳称，根据《基本法》有关引入内地法律入附件三，有相当限制，现阶段不宜太武断指有关方案违反《基本法》或一国两制，引起不必要恐慌。他又指，即使有意见建议采取"车上完成出入境检查"的办法，由于香港到深圳福田只有14分钟车程，能否处理500多名乘客出入境过关手续，要小心探讨其实际操作的可能性。</p>
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="18746509">
-<div class="mediaItem" data-media-id="18746509">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="0"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="http://tv-download.dw.de/Events/mp4/vdt_zh/2015/bchi150928_005_inthkfinal_01f_sd.mp4"><input type="hidden" name="file_duration" value="55"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="“占中运动”后的香港社会"><input type="hidden" name="media_id" value="18746509"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2015/bchi150928_005_inthkfinal_01f.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">	00:55
-</span>
-</div>
-
-</div>
-<div class="teaserContentWrap information">
-<h2>“占中运动”后的香港社会</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div> <p>
-<b>"附件三"限国防外交　香港自治范围外法律</b> </p>
-<p>
-根据香港《基本法》第十八条，列入附件三的全国性法例，只限于国防、外交和其他不属于香港特区自治范围的法律，全国人大常委会要先征询基本法委员会和香港特区政府意见。自香港回归18年多以来，一共三次在《基本法》附件三中增减内地法例，包括国旗法丶国徽法和驻军法等六条全国性法律，但并没有出入境的相关法例。</p>
-<p>
-据港媒报道，基本法委员会委员刘乃强认为"一地两检" 关乎内地法律，可列入《基本法》附件三，因为有关法例已在香港自治范围外。全国人大代表田北辰则认为，既然香港人接受《基本法》在港实施，亦应接受这个做法。</p>
-<p>
-<b>细节繁复需小心处理</b> </p>
-<p>
-香港资深大律师汤家骅接受德国之声访问时表示，曾与律政司司长袁国强就"一地两检" 问题沟通。他认为，若有关法例只限于出入境事务，让内地人员在港办理出入境手续，没有拘捕等刑法权利，可以纳入附件三，但若果涉及刑法，则会违反一国两制原意。</p>
-<p>
-他又指出，法律实际操作亦极为复杂，例如乘客在列车上犯事，但列车仍在香港境内，究竟应该根据香港法律办事，还是如其他国家有关航运做法。如果按照后者，则列车属于中国，便应该根据中国内地法律执法。类似细节都要仔细研究。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
