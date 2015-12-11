@@ -69,13 +69,13 @@
 </h2>
 <p>朝鲜牡丹峰女子乐团首次进行国际巡回演出，抵达北京。已经开始进行彩排。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151211_tech_uk_tv_smart_xmas" target="bbc-mirror">英国人最热衷于新科技方式看电视</a>
 </h2>
 <p>民调显示，在诸多西方工业化国家中，英国人看来最愿意尝试新科技方式看电视。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_china_fudan_poison_case" target="bbc-mirror">复旦投毒案凶手林森浩被执行死刑引网友热议</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>曾在苏格兰超级联赛效力的洪都拉斯国脚阿诺德·皮拉塔（Arnold Peralta）在家乡度假时被枪杀身亡。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p>
 <table>
     <tr>
