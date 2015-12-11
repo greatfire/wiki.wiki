@@ -27,7 +27,7 @@
 </h2>
 <p>英国的商业团体对政府的这一决定表达遗憾，并说这会影响英国的经济；但反对者却对政府多加注重环境评估表示欢迎。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_syria_conflict_framework_agreement" target="bbc-mirror">叙利亚危机：反对派就和谈框架达成共识</a>
 </h2>
