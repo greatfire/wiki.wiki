@@ -99,13 +99,13 @@
 </h2>
 <p>英格兰西部连日来受暴雨袭击，河流泛滥成灾。一波未平一波又起，当地不少小镇接连几次受到水淹。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151211_britain_focus_coastal_erosion" target="bbc-mirror">漫话英伦：退缩的不列颠海岸线</a>
 </h2>
 <p>“我们将在海滩作战，我们将在敌人的登陆点作战…我们决不投降”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151211_ana_rmb_4_year_low" target="bbc-mirror">分析：人民币大跌 “天塌不下来”</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>于周四（10日）“失联”的上海复星集团董事长郭广昌引发了中外媒体关注。中国媒体称其“失联”与前期落马的上海市副市长艾宝俊等人有关；西方媒体称，中国反腐进入金融界，对于中国的大亨们来说，这是非常凶险的一周。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151211_fooc_swiss_villagers" target="bbc-mirror">记者来鸿：瑞士小村之窘—列宁格勒的爱</a>
 </h2>
