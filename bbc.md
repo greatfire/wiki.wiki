@@ -27,7 +27,7 @@
 </h2>
 <p>普京还通报说，俄国军方目前已经开始支持叙利亚自由军（FSA），但叙利亚自由军方面目前尚未予以确认。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151211_obesity_threat_women_health" target="bbc-mirror">肥胖是对英格兰女性“最大健康威胁”</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>原订12月11日结束的联合国巴黎气候大会在连续的彻夜谈判尚未达成最后协议，延期一天结束。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151211_press_review" target="bbc-mirror">英媒：北京雾霾发红色警报是政治问题</a>
 </h2>
 <p>英国最新一期的《经济学人》杂志刊登文章评论中国的空气污染问题，认为北京的污染是政治问题，而不是粉尘问题。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_taiwan_ebc_us_dmg" target="bbc-mirror">美国DMG公司买下台湾东森电视8成股份</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>人民币美元汇率11日跌至四年来最低点。布鲁奈尔大学教授刘芍佳分析人民币大跌的里里外外。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_guoguangchang_missing_case" target="bbc-mirror">郭广昌“失联”引中外关注：反腐进入金融界</a>
 </h2>
