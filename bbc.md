@@ -83,6 +83,12 @@
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_hongkong_scmp_alibaba" target="bbc-mirror">阿里巴巴宣布收购香港《南华早报》</a>
+</h2>
+<p>阿里巴巴集团控股有限公司宣布，集团与南华早报集团达成协议，收购《南华早报》以及南华早报集团旗下的其他媒体资产。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_hongkong_scmp_alibaba" target="bbc-mirror">阿里巴巴宣布收购《南华早报》</a>
 </h2>
 <p>阿里巴巴集团控股有限公司宣布，集团与南华早报集团达成协议，收购《南华早报》以及南华早报集团旗下的其他媒体资产。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151210_london_runway_heathrow_delay" target="bbc-mirror">英国政府推迟建希思罗第三条跑道决定</a>
 </h2>
 <p>英国的商业团体对政府的这一决定表达遗憾，并说这会影响英国的经济；但反对者却对政府多加注重环境评估表示欢迎。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_syria_conflict_framework_agreement" target="bbc-mirror">叙利亚危机：反对派就和谈框架达成共识</a>
-</h2>
-<p>路透社的报道说，这份声明呼吁在叙利亚建立一个 “代表各个派别的多元政权”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
