@@ -104,7 +104,7 @@
 </h2>
 <p>华盛顿邮报记者瓦里克的新书《黑旗》对了解伊斯兰国和其教父扎卡维来说是一个开始。大量美国和约旦的情报人员亲自讲述，是错误消息和不实言论，助长了恐怖主义。                    James Nieves/The New York Times                                                            Department of Defense, via Getty Images                    阿布·穆萨布·扎卡维，伊斯兰国前身组织的创始人。                               ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151210/c10dalailama4/" target="nyt-mirror">最后的达赖喇嘛？（四）：独立还是自治</a>
 </h2>
