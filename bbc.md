@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151211_adele_bbc_music_award" target="bbc-mirror">阿黛尔横扫BBC音乐大奖</a>
+</h2>
+<p>英国流行歌手阿黛尔（Adele）赢得第二届BBC音乐奖多个奖项，其中包括“最佳英国艺人”和“最佳现场演出奖”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_tu_youyou_receives_nobel_prize" target="bbc-mirror">屠呦呦在瑞典首都领取诺贝尔医学奖</a>
 </h2>
 <p>中国首位获得诺贝尔医学奖的科学家屠呦呦周四在瑞典斯德哥尔摩领奖，但由于身体状况欠佳而未在颁奖晚宴中致辞。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151210_ivf_puppies" target="bbc-mirror">全球首批试管小狗诞生 濒危动物有望获救</a>
 </h2>
 <p>美国科学家说，经过多年的努力，世界首批由体外授精培育的“试管”小狗出生。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151210_yahoo_alibaba" target="bbc-mirror">雅虎宣布放弃出售阿里巴巴股份计划</a>
-</h2>
-<p>雅虎今年1月曾宣布出售旗下的互联网业务，其中包括其拥有的阿里巴巴15%的股份。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
