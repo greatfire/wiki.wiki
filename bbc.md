@@ -21,13 +21,13 @@
 </h2>
 <p>阿富汗的安全官员说，7名叛乱分子涉及此次袭击。报道说，阿富汗与西班牙的安全部队人员都在场。</p>
 <p>
-	<small> ============== 3分钟前</small>
+	<small> ============== 8分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_clinton_trump_muslim" target="bbc-mirror">希拉里谈特朗普言论：“危险且不再有趣”</a>
 </h2>
 <p>最新的民调显示，大多数的美国人反对特朗普禁止穆斯林的提议，但仍有25%的民众对此表示欢迎。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_hk_press_scmp_statement" target="bbc-mirror">香港记协：忧虑香港新闻自由空间收窄</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>引起广泛关注 的上海复旦投毒案凶手林森浩被执行死刑。他被执行死刑与此前一审二审死刑判决一样，引起了网民和媒体的热议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_russia_china_high_speed_railway_2" target="bbc-mirror">聚焦“莫斯科—喀山”高铁：俄罗斯专家看法</a>
 </h2>
