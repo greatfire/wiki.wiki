@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_guoguangchang_missing_case" target="bbc-mirror">郭广昌“失联”引中外关注：反腐进入金融界</a>
+</h2>
+<p>于周四（10日）“失联”的上海复星集团董事长郭广昌引发了中外媒体关注。中国媒体称其“失联”与前期落马的上海市副市长艾宝俊等人有关；西方媒体称，中国反腐进入金融界，对于中国的大亨们来说，这是非常凶险的一周。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_north-korea_h-bomb_s-korea_dismiss" target="bbc-mirror">韩国情报部门：朝鲜声称拥有氢弹是“威吓”</a>
+</h2>
+<p>朝鲜最高领袖金正恩在视察访问时发言声称已有能力制造氢弹，但韩国情报人员分析指，未有发现朝鲜有实施氢弹测试的痕迹。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_honduras_footballer_shot" target="bbc-mirror">洪都拉斯足球员皮拉塔被枪杀身亡</a>
 </h2>
 <p>曾在苏格兰超级联赛效力的洪都拉斯国脚阿诺德·皮拉塔（Arnold Peralta）在家乡度假时被枪杀身亡。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151210_vid_china_human_right_lawyers" target="bbc-mirror">视频：中国维权律师处境堪忧</a>
 </h2>
 <p>12月10日是国际人权日。中国今年以来大规模抓捕维权律师，引起国际人权事务群体的关注。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151210_fooc_messiah_of_africa" target="bbc-mirror">记者来鸿：怀念“非洲大救星”卡扎菲</a>
-</h2>
-<p>许多人说他是无情的独裁者，但一些加纳人认为，卡扎菲是救世主，迄今难忘。不管你怎么看，卡扎菲真有一点好像没说错。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_russia_china_high_speed_railway_1" target="bbc-mirror">聚焦“莫斯科—喀山”高铁：支持与反对声同在</a>
-</h2>
-<p>BBC中文网记者子川在俄罗斯鞑靼斯坦共和国首府喀山探寻各界人士对中国帮助修建高铁的看法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
