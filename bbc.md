@@ -21,7 +21,7 @@
 </h2>
 <p>英国流行歌手阿黛尔（Adele）赢得第二届BBC音乐奖多个奖项，其中包括“最佳英国艺人”和“最佳现场演出奖”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_tu_youyou_receives_nobel_prize" target="bbc-mirror">屠呦呦在瑞典首都领取诺贝尔医学奖</a>
 </h2>
