@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151211_lipsky_interview_imf_renminbi" target="bbc-mirror">专访IMF前第一副总裁利普斯基谈人民币入篮</a>
+</h2>
+<p>利普斯基认为，人民币“入篮”不是改革的终点，而是中国一系列严肃改革的一部分，且改革在未来还会持续。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_kabul_attacks_spain" target="bbc-mirror">喀布尔袭击：塔利班攻击使馆区域</a>
 </h2>
 <p>阿富汗的安全官员说，7名叛乱分子涉及此次袭击。报道说，阿富汗与西班牙的安全部队人员都在场。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_clinton_trump_muslim" target="bbc-mirror">希拉里谈特朗普言论：“危险且不再有趣”</a>
 </h2>
@@ -93,13 +99,13 @@
 </h2>
 <p>朝鲜牡丹峰女子乐团首次进行国际巡回演出，抵达北京。已经开始进行彩排。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151211_tech_uk_tv_smart_xmas" target="bbc-mirror">英国人最热衷于新科技方式看电视</a>
 </h2>
 <p>民调显示，在诸多西方工业化国家中，英国人看来最愿意尝试新科技方式看电视。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_china_fudan_poison_case" target="bbc-mirror">复旦投毒案凶手林森浩被执行死刑引网友热议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151211_ana_rmb_4_year_low" target="bbc-mirror">分析：人民币大跌 “天塌不下来”</a>
 </h2>
 <p>人民币美元汇率11日跌至四年来最低点。布鲁奈尔大学教授刘芍佳分析人民币大跌的里里外外。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_guoguangchang_missing_case" target="bbc-mirror">郭广昌“失联”引中外关注：反腐进入金融界</a>
-</h2>
-<p>于周四（10日）“失联”的上海复星集团董事长郭广昌引发了中外媒体关注。中国媒体称其“失联”与前期落马的上海市副市长艾宝俊等人有关；西方媒体称，中国反腐进入金融界，对于中国的大亨们来说，这是非常凶险的一周。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
