@@ -76,7 +76,7 @@ rechts
 <em>[摘编自其它媒体的内容，不代表德国之声的立场与观点]</em></p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HLff?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">复兴集团证实郭广昌被司法机关控制</a>
 </h2>
@@ -268,7 +268,7 @@ rechts
 丹麦铁路部门也对新规则表示抵抗，并且威胁停开跨境列车。理由：工作人员没有护照和签证检查的培训及经验。瑞典计划要求公共汽车、火车和渡轮的工作人员从明年1月4日起，开始护照检查。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HLrz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2015德语年度热词——“难民”</a>
 </h2>
