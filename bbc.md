@@ -27,7 +27,7 @@
 </h2>
 <p>周四（12月10日），上海复星集团董事长郭广昌突然“失联”引发大陆媒体与商界不小的震动。这一方面是因为他是近年来迅速冒起的中国富豪之一，而且也是有“中国巴菲特”之称的著名投资家。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_climate_summit_deal_progress" target="bbc-mirror">巴黎气候大会：缓慢进展中的全球协议草案</a>
 </h2>
