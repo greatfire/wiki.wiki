@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_clinton_trump_muslim" target="bbc-mirror">希拉里谈特朗普言论：“危险且不再有趣”</a>
+</h2>
+<p>最新的民调显示，大多数的美国人反对特朗普禁止穆斯林的提议，但仍有25%的民众对此表示欢迎。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_hk_press_scmp_statement" target="bbc-mirror">香港记协：忧虑香港新闻自由空间收窄</a>
 </h2>
 <p>香港记者协会发表声明，称该组织担忧香港的新闻自由空间“会进一步收窄”。</p>
@@ -117,7 +123,7 @@
 </h2>
 <p>人民币美元汇率11日跌至四年来最低点。布鲁奈尔大学教授刘芍佳分析人民币大跌的里里外外。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_guoguangchang_missing_case" target="bbc-mirror">郭广昌“失联”引中外关注：反腐进入金融界</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151211_fooc_swiss_villagers" target="bbc-mirror">记者来鸿：瑞士小村之窘—列宁格勒的爱</a>
 </h2>
 <p>百年前列宁“到此一游”，瑞士小村从此成了苏联人心中的革命发源地。但直到最近，村民强烈反对正式承认那段历史关系。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_hongkong_scmp_alibaba" target="bbc-mirror">阿里巴巴宣布收购香港《南华早报》</a>
-</h2>
-<p>阿里巴巴集团控股有限公司宣布，集团与南华早报集团达成协议，收购《南华早报》以及南华早报集团旗下的其他媒体资产。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
