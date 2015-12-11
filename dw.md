@@ -164,7 +164,7 @@ rechts
 2002年成立的开城工业区是现今仍存留的最后一个双方共同项目。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HLff?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">有内情？郭广昌"失联"谜团重重</a>
 </h2>
@@ -194,7 +194,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HLc1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎气候大会：艰难的冲刺</a>
 </h2>
