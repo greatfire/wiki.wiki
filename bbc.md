@@ -57,7 +57,7 @@
 </h2>
 <p>巴黎联合国气候大会进行到最后一天，谈判代表仍在彻夜工作，希望在限期到来前达成全球协议。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151211_adele_bbc_music_award" target="bbc-mirror">阿黛尔横扫BBC音乐大奖</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国首位获得诺贝尔医学奖的科学家屠呦呦周四在瑞典斯德哥尔摩领奖，但由于身体状况欠佳而未在颁奖晚宴中致辞。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151210_london_runway_heathrow_delay" target="bbc-mirror">英国政府推迟建希思罗第三条跑道决定</a>
 </h2>
