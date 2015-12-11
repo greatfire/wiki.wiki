@@ -51,7 +51,7 @@
 </h2>
 <p>百年前列宁“到此一游”，瑞士小村从此成了苏联人心中的革命发源地。但直到最近，村民强烈反对正式承认那段历史关系。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_north-korea_h-bomb_s-korea_dismiss" target="bbc-mirror">韩国情报部门：朝鲜声称拥有氢弹是“威吓”</a>
 </h2>
