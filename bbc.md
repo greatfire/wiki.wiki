@@ -39,7 +39,7 @@
 </h2>
 <p>朝鲜最高领袖金正恩在视察访问时发言声称已有能力制造氢弹，但韩国情报人员分析指，未有发现朝鲜有实施氢弹测试的痕迹。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_honduras_footballer_shot" target="bbc-mirror">洪都拉斯足球员皮拉塔被枪杀身亡</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>周四（12月10日），上海复星集团董事长郭广昌突然“失联”引发大陆媒体与商界不小的震动。这一方面是因为他是近年来迅速冒起的中国富豪之一，而且也是有“中国巴菲特”之称的著名投资家。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_climate_summit_deal_progress" target="bbc-mirror">巴黎气候大会：缓慢进展中的全球协议草案</a>
 </h2>
