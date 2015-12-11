@@ -87,7 +87,7 @@
 </h2>
 <p>引起广泛关注 的上海复旦投毒案凶手林森浩被执行死刑。他被执行死刑与此前一审二审死刑判决一样，引起了网民和媒体的热议。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_russia_china_high_speed_railway_2" target="bbc-mirror">聚焦“莫斯科—喀山”高铁：俄罗斯专家看法</a>
 </h2>
