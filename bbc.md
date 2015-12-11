@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_platini_appeal_denied" target="bbc-mirror">欧洲足协主席普拉蒂尼被停职提出申诉被驳回</a>
+</h2>
+<p>欧洲足球协会联盟主席主席普拉蒂尼上诉没有能够扭转对他的90天停职禁令。国际足联早些时候对普拉蒂尼实行为期90天的停职处罚。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_china_guo_missing_latest" target="bbc-mirror">复星医药：郭广昌正协助相关司法机关调查</a>
 </h2>
 <p>复星医药发表公告称，郭广昌先生现正协助相关司法机关调查。复星集团董事会认为这并未对复星集团的财务或经营有任何重大不利影响，复星集团目前运营一切正常。</p>
@@ -130,12 +136,6 @@
 <p>曾在苏格兰超级联赛效力的洪都拉斯国脚阿诺德·皮拉塔（Arnold Peralta）在家乡度假时被枪杀身亡。</p>
 <p>
 	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_profile_guo_guangchang" target="bbc-mirror">新闻人物：“失联”的“中国巴菲特”郭广昌</a>
-</h2>
-<p>周四（12月10日），上海复星集团董事长郭广昌突然“失联”引发大陆媒体与商界不小的震动。这一方面是因为他是近年来迅速冒起的中国富豪之一，而且也是有“中国巴菲特”之称的著名投资家。</p>
-<p>
-	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
