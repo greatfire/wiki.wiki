@@ -27,13 +27,13 @@
 </h2>
 <p>台湾东森国际宣布，向美国DMG集团娱乐执行长丹密茨(Dan Mintz)出售东森电视台21.32%的股份。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_taiwan_ebc_us_dmg" target="bbc-mirror">美国DMG公司已持有台湾东森电视8成股份</a>
 </h2>
 <p>台湾东森国际宣布，向美国DMG集团娱乐执行长丹密茨(Dan Mintz)出售东森电视台21.32%的股份。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151211_vid_moranbong_china" target="bbc-mirror">视频：朝鲜牡丹峰女子乐团北京彩排实况</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>巴黎联合国气候大会进行到最后一天，谈判代表仍在彻夜工作，希望在限期到来前达成全球协议。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151211_adele_bbc_music_award" target="bbc-mirror">阿黛尔横扫BBC音乐大奖</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中国首位获得诺贝尔医学奖的科学家屠呦呦周四在瑞典斯德哥尔摩领奖，但由于身体状况欠佳而未在颁奖晚宴中致辞。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151210_london_runway_heathrow_delay" target="bbc-mirror">英国政府推迟建希思罗第三条跑道决定</a>
 </h2>
