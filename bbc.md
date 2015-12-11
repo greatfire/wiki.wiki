@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151211_press_review" target="bbc-mirror">英媒：北京雾霾发红色警报是政治问题</a>
+</h2>
+<p>英国最新一期的《经济学人》杂志刊登文章评论中国的空气污染问题，认为北京的污染是政治问题，而不是粉尘问题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_taiwan_ebc_us_dmg" target="bbc-mirror">美国DMG公司买下台湾东森电视8成股份</a>
 </h2>
 <p>台湾东森国际宣布，向美国DMG集团娱乐执行长丹密茨(Dan Mintz)出售东森电视台21.32%的股份。</p>
@@ -45,7 +51,13 @@
 </h2>
 <p>BBC中文网记者日前来到“莫斯科—喀山”高铁终点站鞑靼斯坦共和国首府喀山，请当地一些专家谈对高铁项目的看法。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151211_vid_cumbria_flooding_r" target="bbc-mirror">视频：英格兰西北部洪水成灾</a>
+</h2>
+<p>英格兰西部连日来受暴雨袭击，河流泛滥成灾。一波未平一波又起，当地不少小镇接连几次受到水淹。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151211_britain_focus_coastal_erosion" target="bbc-mirror">漫话英伦：退缩的不列颠海岸线</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151210_golden_globe_nominations" target="bbc-mirror">电影金球奖提名揭晓《卡罗尔》领跑</a>
 </h2>
 <p>美国2016年金球奖的提名揭晓，同志爱情片《因为爱你》（Carol）获得金球奖戏剧类最佳影片和最佳女主角等5项提名。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151210_press_review" target="bbc-mirror">英媒：肯德鸡计划明年在西藏拉萨开店</a>
-</h2>
-<p>美国快餐连锁肯德鸡11年前由于商业方面的挑战和达赖喇嘛的反对放弃了在西藏开分店的计划，现在肯德鸡又计划在西藏开分店。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_china_fosun_guo" target="bbc-mirror">中国媒体：复星集团旗下相关股票或将停牌</a>
-</h2>
-<p>就在中国媒体报道复星集团董事长郭广昌“被调查”后，该集团内部人士对媒体透露，复星旗下的相关股票周五或停牌。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
