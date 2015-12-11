@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_tu_youyou_receives_nobel_prize" target="bbc-mirror">屠呦呦在瑞典首都领取诺贝尔医学奖</a>
+</h2>
+<p>中国首位获得诺贝尔医学奖的科学家屠呦呦周四在瑞典斯德哥尔摩领奖，但由于身体状况欠佳而未在颁奖晚宴中致辞。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151210_london_runway_heathrow_delay" target="bbc-mirror">英国政府推迟建希思罗第三条跑道决定</a>
 </h2>
 <p>英国的商业团体对政府的这一决定表达遗憾，并说这会影响英国的经济；但反对者却对政府多加注重环境评估表示欢迎。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151210_yahoo_alibaba" target="bbc-mirror">雅虎宣布放弃出售阿里巴巴股份计划</a>
 </h2>
 <p>雅虎今年1月曾宣布出售旗下的互联网业务，其中包括其拥有的阿里巴巴15%的股份。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_japan_shrine_suspect" target="bbc-mirror">爆破靖国神社韩国疑犯访日“自投罗网”</a>
-</h2>
-<p>涉嫌上个月在东京靖国神社厕所安放定时炸弹的韩国人全昶汉周三再次入境日本时被捕。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
