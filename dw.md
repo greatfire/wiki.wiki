@@ -214,7 +214,7 @@ rechts
 观察家认为，乌克兰会迎来政府改组。而针对政府的不信任投票虽然理论可行，但即便局面发展到那个地步，亚采纽克还是会继续执政，直到下次一危机爆发。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HLRP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">金正恩暗示朝鲜有造氢弹能力</a>
 </h2>
