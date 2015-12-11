@@ -39,7 +39,7 @@
 </h2>
 <p>路透社的报道说，这份声明呼吁在叙利亚建立一个 “代表各个派别的多元政权”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_korea_h_bomb" target="bbc-mirror">朝鲜领导人金正恩称朝鲜已有氢弹</a>
 </h2>
