@@ -21,7 +21,7 @@
 </h2>
 <p>利普斯基认为，人民币“入篮”不是改革的终点，而是中国一系列严肃改革的一部分，且改革在未来还会持续。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_kabul_attacks_spain" target="bbc-mirror">喀布尔袭击：塔利班攻击使馆区域</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>英格兰首席医疗主管戴维斯教授警告说，肥胖是对女性健康以及她们所育养的未来后代最大的威胁。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_platini_appeal_denied" target="bbc-mirror">欧洲足协主席普拉蒂尼被停职提出申诉被驳回</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>台湾东森国际宣布，向美国DMG集团娱乐执行长丹密茨(Dan Mintz)出售东森电视台21.32%的股份。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_taiwan_ebc_us_dmg" target="bbc-mirror">美国DMG公司已持有台湾东森电视8成股份</a>
 </h2>
 <p>台湾东森国际宣布，向美国DMG集团娱乐执行长丹密茨(Dan Mintz)出售东森电视台21.32%的股份。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151211_vid_moranbong_china" target="bbc-mirror">视频：朝鲜牡丹峰女子乐团北京彩排实况</a>
 </h2>
