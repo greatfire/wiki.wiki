@@ -312,7 +312,7 @@ rechts
 去年的热词是"灯光边界"（Lichtgrenze），指的是庆祝柏林墙倒塌25周年之际在柏林墙部分沿线布设的白色气球装置。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HLk8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙反对派共反阿萨德</a>
 </h2>
@@ -361,7 +361,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HLjo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安倍赴新德里会“知己”莫迪</a>
 </h2>

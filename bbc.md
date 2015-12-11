@@ -51,13 +51,13 @@
 </h2>
 <p>复星医药发表公告称，郭广昌先生现正协助相关司法机关调查。复星集团董事会认为这并未对复星集团的财务或经营有任何重大不利影响，复星集团目前运营一切正常。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_china_guo_missing_latest" target="bbc-mirror">复星集团：郭广昌正协助相关司法机关调查</a>
 </h2>
 <p>复星集团发表公告称，郭广昌现正协助相关司法机关调查。复星集团董事会认为这并未对复星集团的财务或经营有任何重大不利影响，复星集团目前运营一切正常。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151211_pic_climate_10" target="bbc-mirror">图辑：巴黎气候大会的最后冲刺延长一天</a>
 </h2>
@@ -111,13 +111,13 @@
 </h2>
 <p>英格兰西部连日来受暴雨袭击，河流泛滥成灾。一波未平一波又起，当地不少小镇接连几次受到水淹。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151211_britain_focus_coastal_erosion" target="bbc-mirror">漫话英伦：退缩的不列颠海岸线</a>
 </h2>
 <p>“我们将在海滩作战，我们将在敌人的登陆点作战…我们决不投降”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151211_ana_rmb_4_year_low" target="bbc-mirror">分析：人民币大跌 “天塌不下来”</a>
 </h2>
