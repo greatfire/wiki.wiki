@@ -57,7 +57,7 @@
 </h2>
 <p>BBC中文网记者日前来到“莫斯科—喀山”高铁终点站鞑靼斯坦共和国首府喀山，请当地一些专家谈对高铁项目的看法。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151211_vid_cumbria_flooding_r" target="bbc-mirror">视频：英格兰西北部洪水成灾</a>
 </h2>
