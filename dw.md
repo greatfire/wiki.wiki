@@ -53,7 +53,7 @@
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HM0v?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访： “中共的统治技巧六四以来从未变过”</a>
 </h2>
@@ -138,7 +138,7 @@
 丹麦铁路部门也对新规则表示抵抗，并且威胁停开跨境列车。理由：工作人员没有护照和签证检查的培训及经验。瑞典计划要求公共汽车、火车和渡轮的工作人员从明年1月4日起，开始护照检查。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HLrz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2015德语年度热词——“难民”</a>
 </h2>
