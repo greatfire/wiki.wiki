@@ -45,7 +45,7 @@
 </h2>
 <p>如果属实，这标志着朝鲜的核能力取得了显著进展。但伦敦皇家国际问题研究所的亚洲项目专家对此表示怀疑。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151210_golden_globe_nominations" target="bbc-mirror">电影金球奖提名揭晓《卡罗尔》领跑</a>
 </h2>
