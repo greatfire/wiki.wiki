@@ -356,7 +356,7 @@ rechts
 2002年成立的开城工业区是现今仍存留的最后一个双方共同项目。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HLff?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">有内情？郭广昌"失联"谜团重重</a>
 </h2>
@@ -386,7 +386,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HLc1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎气候大会：艰难的冲刺</a>
 </h2>
@@ -482,7 +482,7 @@ rechts
 法国Nicolas Hulot基金会的环保人士奥菲朗（Matthieu Orphelin）表示：“在接下来的24个小时里，什么都有可能。”而法国外长法比尤斯说：“这就像是马拉松，最后几米是最艰难的。”</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HLYM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“中国问题多 但人民很可爱”</a>
 </h2>
