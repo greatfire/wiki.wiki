@@ -39,7 +39,7 @@
 </h2>
 <p>英格兰首席医疗主管戴维斯教授警告说，肥胖是对女性健康以及她们所育养的未来后代最大的威胁。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_platini_appeal_denied" target="bbc-mirror">欧洲足协主席普拉蒂尼被停职提出申诉被驳回</a>
 </h2>
