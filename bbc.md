@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151211_tech_uk_tv_smart_xmas" target="bbc-mirror">英国人最热衷于新科技方式看电视</a>
+</h2>
+<p>民调显示，在诸多西方工业化国家中，英国人看来最愿意尝试新科技方式看电视。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_china_fudan_poison_case" target="bbc-mirror">复旦投毒案凶手林森浩被执行死刑引网友热议</a>
 </h2>
 <p>引起广泛关注 的上海复旦投毒案凶手林森浩被执行死刑。他被执行死刑与此前一审二审死刑判决一样，引起了网民和媒体的热议。</p>
@@ -57,23 +63,29 @@
 </h2>
 <p>英格兰西部连日来受暴雨袭击，河流泛滥成灾。一波未平一波又起，当地不少小镇接连几次受到水淹。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151211_britain_focus_coastal_erosion" target="bbc-mirror">漫话英伦：退缩的不列颠海岸线</a>
 </h2>
 <p>“我们将在海滩作战，我们将在敌人的登陆点作战…我们决不投降”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_guoguangchang_missing_case" target="bbc-mirror">郭广昌“失联”引中外关注：反腐进入金融界</a>
 </h2>
 <p>于周四（10日）“失联”的上海复星集团董事长郭广昌引发了中外媒体关注。中国媒体称其“失联”与前期落马的上海市副市长艾宝俊等人有关；西方媒体称，中国反腐进入金融界，对于中国的大亨们来说，这是非常凶险的一周。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151211_fooc_swiss_villagers" target="bbc-mirror">记者来鸿：瑞士小村之窘—列宁格勒的爱</a>
 </h2>
 <p>百年前列宁“到此一游”，瑞士小村从此成了苏联人心中的革命发源地。但直到最近，村民强烈反对正式承认那段历史关系。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_hongkong_scmp_alibaba" target="bbc-mirror">阿里巴巴宣布收购《南华早报》</a>
+</h2>
+<p>阿里巴巴集团控股有限公司宣布，集团与南华早报集团达成协议，收购《南华早报》以及南华早报集团旗下的其他媒体资产。</p>
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_syria_conflict_framework_agreement" target="bbc-mirror">叙利亚危机：反对派就和谈框架达成共识</a>
 </h2>
 <p>路透社的报道说，这份声明呼吁在叙利亚建立一个 “代表各个派别的多元政权”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_korea_h_bomb" target="bbc-mirror">朝鲜领导人金正恩称朝鲜已有氢弹</a>
-</h2>
-<p>如果属实，这标志着朝鲜的核能力取得了显著进展。但伦敦皇家国际问题研究所的亚洲项目专家对此表示怀疑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151210_golden_globe_nominations" target="bbc-mirror">电影金球奖提名揭晓《卡罗尔》领跑</a>
-</h2>
-<p>美国2016年金球奖的提名揭晓，同志爱情片《因为爱你》（Carol）获得金球奖戏剧类最佳影片和最佳女主角等5项提名。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
