@@ -33,7 +33,7 @@
 </h2>
 <p>引起广泛关注 的上海复旦投毒案凶手林森浩被执行死刑。他被执行死刑与此前一审二审死刑判决一样，引起了网民和媒体的热议。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151211_britain_focus_coastal_erosion" target="bbc-mirror">漫话英伦：退缩的不列颠海岸线</a>
 </h2>
