@@ -111,7 +111,7 @@
 法国Nicolas Hulot基金会的环保人士奥菲朗（Matthieu Orphelin）表示：“在接下来的24个小时里，什么都有可能。”而法国外长法比尤斯说：“这就像是马拉松，最后几米是最艰难的。”</p>
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HLYM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“中国问题多 但人民很可爱”</a>
 </h2>
