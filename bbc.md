@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_honduras_footballer_shot" target="bbc-mirror">洪都拉斯足球员皮拉塔被枪杀身亡</a>
+</h2>
+<p>曾在苏格兰超级联赛效力的洪都拉斯国脚阿诺德·皮拉塔（Arnold Peralta）在家乡度假时被枪杀身亡。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_profile_guo_guangchang" target="bbc-mirror">新闻人物：“失联”的“中国巴菲特”郭广昌</a>
 </h2>
 <p>周四（12月10日），上海复星集团董事长郭广昌突然“失联”引发大陆媒体与商界不小的震动。这一方面是因为他是近年来迅速冒起的中国富豪之一，而且也是有“中国巴菲特”之称的著名投资家。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_russia_china_high_speed_railway_1" target="bbc-mirror">聚焦“莫斯科—喀山”高铁：支持与反对声同在</a>
 </h2>
 <p>BBC中文网记者子川在俄罗斯鞑靼斯坦共和国首府喀山探寻各界人士对中国帮助修建高铁的看法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_ctm_law" target="bbc-mirror">经历32年 中国当局通过中医药法草案</a>
-</h2>
-<p>中国国务院常务会议通过《中医药法（草案）》，并将提请全国人大常委会审议。评论认为，此举是中国在中医药立法过程中的关键一步。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
