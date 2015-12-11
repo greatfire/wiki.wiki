@@ -128,19 +128,19 @@
 </h2>
 <p>为了植入Ideal Implant人造乳房，一些美国女性需要等候5年时间。许多人相信，这种生理盐水假体基础上改进而来的人造乳房是最安全、最自然的，但专家有话说。                Rex C. Curry for The New York Times                整形医生罗伯特·S·黑马斯博士发明了一种叫做“Ideal Implant”的东西，称“不使用硅胶，但能拥有同样的天然感受”。                                    Rex C. Curry for The New York Times                    ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151210/c10torture/" target="nyt-mirror">联合国报告：中国司法继续采用刑讯逼供</a>
 </h2>
 <p>联合国禁止酷刑委员会审议中国司法现状后发布报告，称中国未能落实遏制酷刑的法律保障，并呼吁中国停止用“黑监狱”关押公民，停止迫害律师。日内瓦——联合国专家周三表示，酷刑仍然深深扎根于中国的刑事司法体系，他们呼吁中国停止广泛使用“黑监狱”来开展秘密羁押的做法，并停止因辩护行为而惩罚律师的做法。上月，在日内瓦的一个听证会上，中国声称自己在促进法治方面取得了进展。联合国禁止酷刑委员会(United Nations Committee Against Torture)对这种说法进行严格审查之后，于本周三发布了建议报告。中国上次出席是在2008年，之后它采取了一些行动，包括修订《刑事诉讼法》，禁止使用通过...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151210/t10bookwarrick/" target="nyt-mirror">美国误让三流圣战者成为ISIS邪恶教父？</a>
 </h2>
 <p>华盛顿邮报记者瓦里克的新书《黑旗》对了解伊斯兰国和其教父扎卡维来说是一个不错的开始。大量美国和约旦的情报人员亲自讲述，错误消息和不实言论如何助长了恐怖主义。                    James Nieves/The New York Times                                                            Department of Defense, via Getty Images                    阿布·穆萨布·扎卡维，伊斯兰国前身组织的创始人。                            ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151210/t10unhappy/" target="nyt-mirror">放心吧，爱生气不影响寿命</a>
 </h2>
