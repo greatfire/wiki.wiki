@@ -45,13 +45,13 @@
 </h2>
 <p>原订12月11日结束的联合国巴黎气候大会在连续的彻夜谈判尚未达成最后协议，延期一天结束。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151211_press_review" target="bbc-mirror">英媒：北京雾霾发红色警报是政治问题</a>
 </h2>
 <p>英国最新一期的《经济学人》杂志刊登文章评论中国的空气污染问题，认为北京的污染是政治问题，而不是粉尘问题。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_taiwan_ebc_us_dmg" target="bbc-mirror">美国DMG公司买下台湾东森电视8成股份</a>
 </h2>
@@ -117,19 +117,19 @@
 </h2>
 <p>阿里巴巴集团控股有限公司宣布，集团与南华早报集团达成协议，收购《南华早报》以及南华早报集团旗下的其他媒体资产。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_hongkong_scmp_alibaba" target="bbc-mirror">阿里巴巴宣布收购《南华早报》</a>
 </h2>
 <p>阿里巴巴集团控股有限公司宣布，集团与南华早报集团达成协议，收购《南华早报》以及南华早报集团旗下的其他媒体资产。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_north-korea_h-bomb_s-korea_dismiss" target="bbc-mirror">韩国情报部门：朝鲜声称拥有氢弹是“威吓”</a>
 </h2>
 <p>朝鲜最高领袖金正恩在视察访问时发言声称已有能力制造氢弹，但韩国情报人员分析指，未有发现朝鲜有实施氢弹测试的痕迹。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_honduras_footballer_shot" target="bbc-mirror">洪都拉斯足球员皮拉塔被枪杀身亡</a>
 </h2>
