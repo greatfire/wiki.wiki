@@ -81,7 +81,7 @@
 </h2>
 <p>英国最新一期的《经济学人》杂志刊登文章评论中国的空气污染问题，认为北京的污染是政治问题，而不是粉尘问题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_taiwan_ebc_us_dmg" target="bbc-mirror">美国DMG公司买下台湾东森电视8成股份</a>
 </h2>
