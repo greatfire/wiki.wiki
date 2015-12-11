@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_taiwan_ebc_us_dmg" target="bbc-mirror">美国DMG公司已持有台湾东森电视8成股份</a>
+</h2>
+<p>台湾东森国际宣布，向美国DMG集团娱乐执行长丹密茨(Dan Mintz)出售东森电视台21.32%的股份。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151211_vid_moranbong_china" target="bbc-mirror">视频：朝鲜牡丹峰女子乐团北京彩排实况</a>
+</h2>
+<p>朝鲜牡丹峰女子乐团首次进行国际巡回演出，抵达北京。已经开始进行彩排。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_china_fudan_poison_case" target="bbc-mirror">复旦投毒案凶手林森浩被执行死刑引网友热议</a>
+</h2>
+<p>引起广泛关注 的上海复旦投毒案凶手林森浩被执行死刑。他被执行死刑与此前一审二审死刑判决一样，引起了网民和媒体的热议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151211_britain_focus_coastal_erosion" target="bbc-mirror">漫话英伦：退缩的不列颠海岸线</a>
 </h2>
 <p>“我们将在海滩作战，我们将在敌人的登陆点作战…我们决不投降”。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_china_fosun_guo" target="bbc-mirror">郭广昌“失联”后复星旗下股票“短暂停牌”</a>
 </h2>
 <p>就在中国媒体报道复星集团董事长郭广昌“被调查”后，复星系多家上市公司发布公告宣布“短暂停牌”，并等待公司发布内幕消息的公告。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151210_happy_birthday_case_resolved" target="bbc-mirror">“祝你生日快乐”版权案达成庭外和解</a>
-</h2>
-<p>围绕“祝你生日快乐”歌曲版权的法律纠纷已经达成庭外和解。但具体的和解协议并没有被透露。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_paris_climate_9" target="bbc-mirror">巴黎气候大会：雄心万丈和温度骤降</a>
-</h2>
-<p>在巴黎气候大会上，一个包括美欧和一批发展中国家在内的100多个国家组成的“雄心联盟” 突然亮相，誓言要让这次大会达成强有力的协议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_twletter_kmt_military_property" target="bbc-mirror">台湾来鸿：军宅争议是压垮国民党的最后一根稻草？</a>
-</h2>
-<p>眷村票，一向是国民党最忠贞的铁票部队，前有“换柱风波”、后有“军宅争议”，这次的总统大选，就算是铁票，恐怕也要生绣了！</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
