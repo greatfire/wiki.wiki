@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_profile_guo_guangchang" target="bbc-mirror">新闻人物：“失联”的“中国巴菲特”郭广昌</a>
+</h2>
+<p>周四（12月10日），上海复星集团董事长郭广昌突然“失联”引发大陆媒体与商界不小的震动。这一方面是因为他是近年来迅速冒起的中国富豪之一，而且也是有“中国巴菲特”之称的著名投资家。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151211_adele_bbc_music_award" target="bbc-mirror">阿黛尔横扫BBC音乐大奖</a>
 </h2>
 <p>英国流行歌手阿黛尔（Adele）赢得第二届BBC音乐奖多个奖项，其中包括“最佳英国艺人”和“最佳现场演出奖”。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>英国的商业团体对政府的这一决定表达遗憾，并说这会影响英国的经济；但反对者却对政府多加注重环境评估表示欢迎。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_syria_conflict_framework_agreement" target="bbc-mirror">叙利亚危机：反对派就和谈框架达成共识</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_hongkong_johannes_chan_speech" target="bbc-mirror">港大陈文敏首次公开场合评论副校长风波</a>
 </h2>
 <p>香港大学法律学院前院长陈文敏首次在公开场合谈及副校长风波一事，并指香港学术自由确实受到威胁，而事件令到公众关注学术自由。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151210_ivf_puppies" target="bbc-mirror">全球首批试管小狗诞生 濒危动物有望获救</a>
-</h2>
-<p>美国科学家说，经过多年的努力，世界首批由体外授精培育的“试管”小狗出生。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
