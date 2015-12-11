@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_putin_syria_threats" target="bbc-mirror">普京誓言对威胁俄军势力采取“极度严厉”行动</a>
+</h2>
+<p>普京还通报说，俄国军方目前已经开始支持叙利亚自由军（FSA），但叙利亚自由军方面目前尚未予以确认。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151211_obesity_threat_women_health" target="bbc-mirror">肥胖是对英格兰女性“最大健康威胁”</a>
 </h2>
 <p>英格兰首席医疗主管戴维斯教授警告说，肥胖是对女性健康以及她们所育养的未来后代最大的威胁。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>引起广泛关注 的上海复旦投毒案凶手林森浩被执行死刑。他被执行死刑与此前一审二审死刑判决一样，引起了网民和媒体的热议。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_russia_china_high_speed_railway_2" target="bbc-mirror">聚焦“莫斯科—喀山”高铁：俄罗斯专家看法</a>
 </h2>
@@ -100,6 +106,12 @@
 <p>“我们将在海滩作战，我们将在敌人的登陆点作战…我们决不投降”。</p>
 <p>
 	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151211_ana_rmb_4_year_low" target="bbc-mirror">分析：人民币大跌 “天塌不下来”</a>
+</h2>
+<p>人民币美元汇率11日跌至四年来最低点。布鲁奈尔大学教授刘芍佳分析人民币大跌的里里外外。</p>
+<p>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_guoguangchang_missing_case" target="bbc-mirror">郭广昌“失联”引中外关注：反腐进入金融界</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_hongkong_scmp_alibaba" target="bbc-mirror">阿里巴巴宣布收购《南华早报》</a>
 </h2>
 <p>阿里巴巴集团控股有限公司宣布，集团与南华早报集团达成协议，收购《南华早报》以及南华早报集团旗下的其他媒体资产。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_north-korea_h-bomb_s-korea_dismiss" target="bbc-mirror">韩国情报部门：朝鲜声称拥有氢弹是“威吓”</a>
-</h2>
-<p>朝鲜最高领袖金正恩在视察访问时发言声称已有能力制造氢弹，但韩国情报人员分析指，未有发现朝鲜有实施氢弹测试的痕迹。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_honduras_footballer_shot" target="bbc-mirror">洪都拉斯足球员皮拉塔被枪杀身亡</a>
-</h2>
-<p>曾在苏格兰超级联赛效力的洪都拉斯国脚阿诺德·皮拉塔（Arnold Peralta）在家乡度假时被枪杀身亡。</p>
 <p>
 	<small> ============== 9小时前</small>
 </p>
