@@ -17,6 +17,102 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HLc1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎气候大会：艰难的冲刺</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）“我们现在可以开始有决定性的一步了”，看起来疲惫不堪的法国外长法比尤斯（Laurent Fabius）在周四夜里提交第三份气候协议草案前说。他表示，已经取得了一些进展，希望周五（12月11日）确定终稿。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18910993/18911060" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18911060_404,00.jpg" alt="fabius paris klimagipfel außenminister frankreich COP21 le bourget" title="法国外长法比尤斯"></a>
+<p>法国外长法比尤斯</p>
+</div> <p>
+非政府组织“德国观察”（Germanwatch）的巴尔斯（Christoph Bals）也说，目前只剩下几个未解决的问题。“现在关键的是那些已经做出承诺的国家不要开倒车，收回承诺。”</p>
+<p>
+<strong>第三份协议草案</strong></p>
+<p>
+这份新草案有27页，比之前少了2页。草案被缩减至各方可以达成妥协的核心部分。那些仍然需要政治力量澄清的部分被排在了草案最前面，周四晚直接开始新一轮的彻夜谈判。</p>
+<p>
+此次气候大会主席严厉地表示，不想再听到任何笼统的陈述，而只是有妥协性质的建议。“我们的看法是我们想要一个（气候）协议。因此我们必须放弃我们的一些愿望。”</p>
+<p>
+与会各方和观察员们对这份明显削弱了对相对贫穷国家财政援助许诺的草案，持不同意见。发展援助组织乐施会（Oxfam）赞扬了这份草案，环保组织绿色和平则认为其力度不够，内容上有太多留白。“德国观察”也希望在最后一轮谈判中可以再下一城。</p>
+<p>
+<b>对法律效力说"不"</b></p>
+<p>
+一位名为高峰（音）的中国代表团成员本周四（12月10日）向德新社表示，他相信各方能在此次气候峰会上签署一项新的气候保护协议，让全球未来向低碳型经济转型。</p>
+<p>
+欧盟代表团同时也告诉德新社："目前还有许多艰难的工作要完成"。各方争议的焦点包括如何制定更加严格的气候保护措施。只有这样才能够有望实现把全球气温上升的幅度控制在2摄氏度以内，防止气候恶化。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18910993/18899725" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18899725_401,00.jpg" alt="Frankreich Klimagipfel in Paris Protest Eifelturm" title="示威人群在埃佛尔铁塔下发出信息，要求100%使用可再生能源"></a>
+<p>示威人群在埃佛尔铁塔下发出信息，要求100%使用可再生能源</p>
+</div> <p>
+目前，欧盟希望从2018或者2019年开始，每5年重新评估一遍现有的气候保护目标，然后大约于2021年相应的提高标准。高峰表示，中国虽然可以考虑于2025年商议制定新的目标，但不愿意让这一点具有法律效力。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%B0%94%E5%80%99%E4%BF%9D%E6%8A%A4%E6%8C%87%E6%95%B0%E6%8E%92%E5%90%8D%E5%B0%8F%E5%B9%85%E4%B8%8A%E5%8D%87/a-18903012" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国的气候保护指数排名小幅上升</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周二，环保组织“德国观察”以及“气候变化行动网络”在巴黎气候峰会上发布本年度的气候保护指数。中国、美国以及德国的排名都有所改善。排名最靠前的则依次是丹麦、英国以及瑞典。 (08.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%A8%E7%90%83%E7%A2%B3%E6%8E%92%E6%94%BE%E9%87%8F%E7%A8%B3%E4%B8%AD%E6%88%96%E9%99%8D-%E4%B8%AD%E5%9B%BD%E5%8A%9F%E4%B8%8D%E5%8F%AF%E6%B2%A1/a-18900687" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">全球碳排放量稳中或降 中国功不可没</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>就在北京宣布将首次拉响空气污染“红色警报”的当天，一份最新报告也许能让大家松口气：今年全球碳排放量可能停止上升，甚至略有下降。这或许也是正在召开的巴黎峰会能听到的最好消息之一。 (07.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E6%B0%94%E5%80%99%E5%A4%A7%E4%BC%9A%E5%A6%82%E4%BB%8A%E6%88%91%E4%BB%AC%E5%B7%B2%E5%88%AB%E6%97%A0%E9%80%89%E6%8B%A9/a-18897245" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">巴黎气候大会：“如今我们已别无选择”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>195国代表周六达成了一份控制全球变暖的草案文件，这让人们对各国结束几十年争论、在巴黎签署一项历史性协议，再燃希望。 (05.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E7%A9%BA%E6%B0%94%E8%B4%A8%E9%87%8F%E5%A5%BD%E6%AF%8F%E5%B9%B443%E4%B8%87%E4%BA%BA%E6%97%A9%E9%80%9D/a-18894994" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧洲空气质量好？每年43万人早逝！</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据欧盟环境署报道，欧洲的空气质量很糟糕，并且对人体健康构成极大威胁。据称，每年有40多万人因此而过早离世。
+(05.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+法国绿党欧洲议会议员亚铎(Yannick Jadot)指出，如果推延重新评估的期限，就有可能危害到为更好的保护气候所做出的努力。同时，有许多国家完全拒绝有关提议。德新社援引谈判方内部消息报道称，对于欧盟和美国来说，与中国或印度达成协议远比和以沙特阿拉伯为首的拒不合作国家达成协议要容易。后者不愿意让新的气候保护协议威胁到自己的石油和天然气生意。</p>
+<p>
+<b>要看行动</b></p>
+<p>
+联合国秘书长潘基文在大会现场与多个气候保护组织的代表见面。他表示感谢这些组织收集了620万人的签名，要求巴黎峰会达成高标准的气候保护协议。潘基文指出："这个世界的人民要看到行动，他们发出的信息是：现在就是采取行动的时间。"</p>
+<p>
+与巴黎气候峰会之前所定下的目标不同。许多直接受到全球气温变暖影响的国家要求将气温升高的上限定在1.5摄氏度。因为如果气温上升2摄氏度，许多岛屿就将被海水覆盖，或变得不宜居住。</p>
+<p>
+法国Nicolas Hulot基金会的环保人士奥菲朗（Matthieu Orphelin）表示：“在接下来的24个小时里，什么都有可能。”而法国外长法比尤斯说：“这就像是马拉松，最后几米是最艰难的。”</p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HLYM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“中国问题多 但人民很可爱”</a>
 </h2>
 <p>
@@ -782,54 +878,6 @@ rechts
 德国国防部长冯德莱恩是于上周日晚间前往该地区的，她先是对阿富汗北部的德国驻军进行了圣诞节前的慰问拜访，随后在周二与阿富汗政府高层举行了会谈。紧接着她又飞往伊斯兰堡，并且在周三结束访问之前与巴基斯坦总理谢里夫进行了会面。</p>
 <p>
 据法新社报道，在塔利班武装对坎大哈机场发动的袭击中，至少有37人死亡。据阿富汗国防部周三透露，另外还有35人受伤。有九名袭击者被击毙，一人受伤，另外一人面对阿富汗安全力量仍在负隅顽抗。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HKRI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众“尾气门”受影响汽车锐减</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9F%B4%E6%B2%B9%E9%97%A8%E4%B8%91%E9%97%BB%E8%BF%AB%E4%BD%BF%E5%A4%A7%E4%BC%97%E5%87%8F%E5%B0%91%E6%8A%95%E8%B5%84/a-18863822" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“柴油门”丑闻迫使大众减少投资</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据知情者报料，德国大众汽车公司尾气检测作假丑闻也使一些零部件供应商受到波及。其中的罗伯特·博世（Robert Bosch）公司已经成为美国的调查对象。
-(20.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B0%BE%E6%B0%94%E9%97%A8%E8%AE%A9%E5%A4%A7%E4%BC%97%E5%87%BA%E7%8E%B0%E5%AD%A3%E5%BA%A6%E8%B4%A2%E6%94%BF%E6%8D%9F%E5%A4%B1/a-18812702" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“尾气门”让大众出现季度财政损失</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>大众公司因尾气门出现季度损失，这是15年来的第一次。主要原因是为召回问题汽车而冻结的高达67亿欧元的资金。 (28.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%87%8D%E5%8E%8B%E4%B9%8B%E4%B8%8B-%E6%96%87%E5%BE%B7%E6%81%A9%E5%91%8A%E5%88%AB%E4%BF%9D%E6%97%B6%E6%8D%B7%E9%A2%86%E5%AF%BC%E8%81%8C%E5%8A%A1/a-18789083" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">重压之下 文德恩告别保时捷领导职务</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>伴随着大众“柴油门”丑闻的发酵，前总裁文德恩不得不告别大众王国又一领导岗位：自10月31日起，他将卸任保时捷汽车控股公司董事会主席职务。
-(17.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>（德国之声中文网）据《法兰克福汇报》报道，大众汽车尾气中二氧化碳排放数值的错误影响小于预期。德国机动车辆管理局、交通部及大众公司进行了联合调查，发现相关错误对消费者的影响微乎其微。</p>
-<p>
-此前，大众曾预计二氧化碳排放数值错误将带来20亿欧元的费用。11月3日，大众曾宣布，有80万辆汽车可能受到影响。如今，据《法兰克福汇报》报道，联合调查发现，受影响的汽车仅有36000辆。</p>
-<p>
-上周，大众一名发言人已表示，可能受影响的汽车数量有所减少。对消费者而言，主要的担心是可能承担额外的税费。据《法兰克福汇报》报道，二氧化碳排放数值的偏差也相当轻微：一些汽车仅差0.1克，还有一些汽车最多达到每公里排放4克二氧化碳。这些偏差在容许的范围之内。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
