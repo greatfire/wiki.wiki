@@ -33,7 +33,7 @@
 </h2>
 <p>英格兰首席医疗主管戴维斯教授警告说，肥胖是对女性健康以及她们所育养的未来后代最大的威胁。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_platini_appeal_denied" target="bbc-mirror">欧洲足协主席普拉蒂尼被停职提出申诉被驳回</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>百年前列宁“到此一游”，瑞士小村从此成了苏联人心中的革命发源地。但直到最近，村民强烈反对正式承认那段历史关系。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_hongkong_scmp_alibaba" target="bbc-mirror">阿里巴巴宣布收购香港《南华早报》</a>
 </h2>
