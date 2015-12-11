@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_climate_summit_deal_progress" target="bbc-mirror">巴黎气候大会：缓慢进展中的全球协议草案</a>
+</h2>
+<p>巴黎联合国气候大会进行到最后一天，谈判代表仍在彻夜工作，希望在限期到来前达成全球协议。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151211_adele_bbc_music_award" target="bbc-mirror">阿黛尔横扫BBC音乐大奖</a>
 </h2>
 <p>英国流行歌手阿黛尔（Adele）赢得第二届BBC音乐奖多个奖项，其中包括“最佳英国艺人”和“最佳现场演出奖”。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>英国的商业团体对政府的这一决定表达遗憾，并说这会影响英国的经济；但反对者却对政府多加注重环境评估表示欢迎。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151210_syria_conflict_framework_agreement" target="bbc-mirror">叙利亚危机：反对派就和谈框架达成共识</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_ctm_law" target="bbc-mirror">经历32年 中国当局通过中医药法草案</a>
 </h2>
 <p>中国国务院常务会议通过《中医药法（草案）》，并将提请全国人大常委会审议。评论认为，此举是中国在中医药立法过程中的关键一步。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_hongkong_johannes_chan_speech" target="bbc-mirror">港大陈文敏首次公开场合评论副校长风波</a>
-</h2>
-<p>香港大学法律学院前院长陈文敏首次在公开场合谈及副校长风波一事，并指香港学术自由确实受到威胁，而事件令到公众关注学术自由。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
