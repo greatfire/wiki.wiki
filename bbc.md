@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_taiwan_ebc_us_dmg" target="bbc-mirror">美国DMG公司买下台湾东森电视8成股份</a>
+</h2>
+<p>台湾东森国际宣布，向美国DMG集团娱乐执行长丹密茨(Dan Mintz)出售东森电视台21.32%的股份。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_taiwan_ebc_us_dmg" target="bbc-mirror">美国DMG公司已持有台湾东森电视8成股份</a>
 </h2>
 <p>台湾东森国际宣布，向美国DMG集团娱乐执行长丹密茨(Dan Mintz)出售东森电视台21.32%的股份。</p>
@@ -35,17 +41,23 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_russia_china_high_speed_railway_2" target="bbc-mirror">聚焦“莫斯科—喀山”高铁：俄罗斯专家看法</a>
+</h2>
+<p>BBC中文网记者日前来到“莫斯科—喀山”高铁终点站鞑靼斯坦共和国首府喀山，请当地一些专家谈对高铁项目的看法。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151211_britain_focus_coastal_erosion" target="bbc-mirror">漫话英伦：退缩的不列颠海岸线</a>
 </h2>
 <p>“我们将在海滩作战，我们将在敌人的登陆点作战…我们决不投降”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_guoguangchang_missing_case" target="bbc-mirror">郭广昌“失联”引中外关注：反腐进入金融界</a>
 </h2>
 <p>于周四（10日）“失联”的上海复星集团董事长郭广昌引发了中外媒体关注。中国媒体称其“失联”与前期落马的上海市副市长艾宝俊等人有关；西方媒体称，中国反腐进入金融界，对于中国的大亨们来说，这是非常凶险的一周。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151211_fooc_swiss_villagers" target="bbc-mirror">记者来鸿：瑞士小村之窘—列宁格勒的爱</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_china_fosun_guo" target="bbc-mirror">中国媒体：复星集团旗下相关股票或将停牌</a>
 </h2>
 <p>就在中国媒体报道复星集团董事长郭广昌“被调查”后，该集团内部人士对媒体透露，复星旗下的相关股票周五或停牌。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_china_fosun_guo" target="bbc-mirror">中国媒体指复星集团董事长郭广昌”失联”</a>
-</h2>
-<p>据中国媒体报道，多次陷入“被调查”传闻的上海复星集团董事长郭广昌“已失联”。财新网表示，目前尚不清楚失联的郭广昌是正接受调查还是协助调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151210_china_fosun_guo" target="bbc-mirror">郭广昌“失联”后复星旗下股票“短暂停牌”</a>
-</h2>
-<p>就在中国媒体报道复星集团董事长郭广昌“被调查”后，复星系多家上市公司发布公告宣布“短暂停牌”，并等待公司发布内幕消息的公告。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
