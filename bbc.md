@@ -27,7 +27,7 @@
 </h2>
 <p>欧洲足球协会联盟主席主席普拉蒂尼上诉没有能够扭转对他的90天停职禁令。国际足联早些时候对普拉蒂尼实行为期90天的停职处罚。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_china_guo_missing_latest" target="bbc-mirror">复星医药：郭广昌正协助相关司法机关调查</a>
 </h2>
