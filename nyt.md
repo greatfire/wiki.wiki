@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151211/c11india/" target="nyt-mirror">印度深陷环境危机，坚持先脱贫再治理污染</a>
+</h2>
+<p>印度是最易受到气候变暖冲击的国家之一，近年饱受污染、洪灾等问题困扰。但在气候大会上，印度强调将以脱贫为首要目标，称发达国家应在气候变化解决方案中承担更多义务。                Anindito Mukherjee/Reuters                在印度钦奈的居民称，污水和洪水混杂在一起，而在暴雨导致洪水泛滥后，人们也不敢再待在室内。                                    Serena De Sanctis for The New York Times                    孟买的沙逊码头，科学家在码头附近追踪水温的变化...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151211/c11intel/" target="nyt-mirror">美国考虑新建海外军事基地打击ISIS</a>
 </h2>
 <p>美国五角大楼向白宫提交一项新计划，准备在非洲、西南亚及中东地区建立一系列军事基地，用于收集情报，对伊斯兰国的分支实施打击。但一些官员对美国持久驻军表示担忧。                Ayman Oghanna for The New York Times                去年，美国士兵在伊拉克塔吉军事基地。五角大楼已提交新计划，准备在非洲、西南亚及中东地区建立一系列军事基地，以帮助开展针对伊斯兰国的行动。                华盛顿——随着美国情报机构努力应对伊斯兰国(Islamic State)在叙利亚据点之外的不断扩张，五角大楼向白宫提交了一项新计划，准备在非...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151210/t10unhappy/" target="nyt-mirror">放心吧，爱生气不影响寿命</a>
 </h2>
 <p>研究人员对100万中年女性进行长达10年的跟踪调查，发现不高兴和紧张情绪与寿命无直接关系。传统认为开心带来健康，生气导致生病，这并没有依据。                Getty Images                                                    Tom Jamieson for The New York Times                    周三发表的一篇研究论文的作者之一理查德·皮托爵士称，“这对脾气坏的人来说是好消息。”该研究对英国的100万中年女性进行了长达十年的跟踪调查。                    放心生气吧...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151210/cc10auto/" target="nyt-mirror">新能源汽车，中国汽车产业雾霾里的一点绿光？</a>
-</h2>
-<p>北京的雾霾红色预警对司机来说不是个好消息，但纯电动汽车却不受影响。受政策刺激，中国新能源汽车销量今年大幅上涨。近日的广州车展展出了有史以来最多的新能源汽车。                Courtesy of Li Yifeng                广州车展上的国产新能源汽车知豆D2。据中汽协数据，今年前十个月中国新能源汽车销量同比增长2.9倍。                                    Courtesy of Pan Nan                    12月6日雾霾再次袭击北京。三天后，北京首次启动雾霾红色预警。              ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
