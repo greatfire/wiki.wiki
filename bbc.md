@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151212_euro2016_group_draw_preview" target="bbc-mirror">2016年欧洲杯：抽签仪式于周六进行</a>
+</h2>
+<p>2016年欧洲杯决赛圈小组赛抽签仪式将于周六（12月12日）在巴黎举行，首次有24支球队参加的欧洲杯将如何分组？这里为你介绍基本规则。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_paris_cop21" target="bbc-mirror">巴黎气候峰会就协议草案“达成共识”</a>
 </h2>
 <p>主持巴黎气候峰会的法国外交部长洛朗·法比尤斯（Laurent Fabius）的其中一名下属向法新社确认，巴黎气候峰会的草案将会于格林尼治标准时间10时30分向各国部长展示。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_china_fudan_poison_case" target="bbc-mirror">复旦投毒案凶手林森浩被执行死刑引网友热议</a>
 </h2>
 <p>引起广泛关注 的上海复旦投毒案凶手林森浩被执行死刑。他被执行死刑与此前一审二审死刑判决一样，引起了网民和媒体的热议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_russia_china_high_speed_railway_2" target="bbc-mirror">聚焦“莫斯科—喀山”高铁：俄罗斯专家看法</a>
-</h2>
-<p>BBC中文网记者日前来到“莫斯科—喀山”高铁终点站鞑靼斯坦共和国首府喀山，请当地一些专家谈对高铁项目的看法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
