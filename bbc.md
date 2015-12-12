@@ -63,7 +63,7 @@
 </h2>
 <p>主持巴黎气候峰会的法国外交部长洛朗·法比尤斯（Laurent Fabius）的其中一名下属向法新社确认，巴黎气候峰会的草案将会于格林尼治标准时间10时30分向各国部长展示。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_gaddafi_son_freed" target="bbc-mirror">卡扎菲之子汉尼巴尔遭绑架后获得释放</a>
 </h2>
