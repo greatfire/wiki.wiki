@@ -21,7 +21,7 @@
 </h2>
 <p>2016年欧洲杯小组赛抽签仪式周六（12月12日）在巴黎举行，英格兰和威尔士都被抽到B组，将在小组赛阶段对阵。</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151212_korea_show_cancelled" target="bbc-mirror">中国称工作沟通问题致牡丹峰乐团取消演出</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中韩媒体报道称，朝鲜牡丹峰乐团突然取消原定在北京演出，已全团离京返回平壤。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_world_africa_gambia_islamic_republic" target="bbc-mirror">西非甘比亚宣布成立伊斯兰共和国</a>
 </h2>
