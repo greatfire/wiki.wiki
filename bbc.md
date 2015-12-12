@@ -63,7 +63,7 @@
 </h2>
 <p>西非国家甘比亚宣布“告别殖民地时代”，成立伊斯兰共和国。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_cop21_paris_agreed_draft" target="bbc-mirror">巴黎气候大会协议草案正式出笼</a>
 </h2>
