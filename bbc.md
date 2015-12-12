@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_paris_lixing_11" target="bbc-mirror">谢振华：巴黎协议迈出大步遏制气候变化</a>
+</h2>
+<p>中国气候变化事务特别代表解振华对BBC表示，巴黎气候大会协议将会转变各个国家的生活和发展方式。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_paris_climate_deal" target="bbc-mirror">联合国巴黎气候大会达成历史性减排协议</a>
 </h2>
 <p>协议承诺控制温室效应气体排放，确保从工业化之前到2100年的全球平均气温升高不超过2摄氏度，并且朝着不超过1.5摄氏度的目标努力。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>沙特阿拉伯王子阿尔瓦利德称美国共和党总统竞选人特朗普是“美国之耻”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151212_tech_ai_bn_pledge" target="bbc-mirror">科技巨头捐十亿美元研发利他人工智能</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_gaddafi_son_freed" target="bbc-mirror">卡扎菲之子汉尼巴尔遭绑架后获得释放</a>
 </h2>
 <p>安全部门消息指，前利比亚领导人卡扎菲之子汉尼巴尔在黎巴嫩一度被绑架之后获得释放。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151211_lipsky_interview_imf_renminbi" target="bbc-mirror">专访IMF前第一副总裁利普斯基谈人民币入篮</a>
-</h2>
-<p>利普斯基认为，人民币“入篮”不是改革的终点，而是中国一系列严肃改革的一部分，且改革在未来还会持续。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
