@@ -27,7 +27,7 @@
 </h2>
 <p>外界普遍认为，在中朝关系如此敏感的状况下，取消演出计划的原因不应该是简单的“工作层面间沟通衔接”问题。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_saudi_prince_trump" target="bbc-mirror">沙特王子称特朗普是“美国之耻”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>美国哈佛大学最新调查显示，使用非裔黑人名字的AirBnB用户遭受“种族歧视”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_kabul_taliban_attackers_killed" target="bbc-mirror">喀布尔袭击：使馆区塔利班攻击者被击毙</a>
 </h2>
