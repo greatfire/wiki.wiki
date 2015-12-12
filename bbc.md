@@ -75,7 +75,7 @@
 </h2>
 <p>原订12月11日结束的联合国巴黎气候大会在连续的彻夜谈判尚未达成最后协议，延期一天结束。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151211_press_review" target="bbc-mirror">英媒：北京雾霾发红色警报是政治问题</a>
 </h2>
