@@ -21,7 +21,7 @@
 </h2>
 <p>2016年欧洲杯小组赛抽签仪式周六（12月12日）在巴黎举行，英格兰和威尔士都被抽到B组，将在小组赛阶段对阵。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151212_korea_show_cancelled" target="bbc-mirror">中国称工作沟通问题致牡丹峰乐团取消演出</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>一些知名科技巨头和企业承诺捐助十亿美元用于研发“利他”开放式人工智能。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_paris_cop21_2c" target="bbc-mirror">巴黎承诺： 气温升高上限2摄氏度</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>阿富汗官员表示，在喀布尔参与对西班牙大使馆附近一座外宾楼发动袭击的塔利班武装分子已经全部被击毙。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151212_beijing_ziguang_taiwan_" target="bbc-mirror">北京清华紫光收购台湾半导体厂股份引关注</a>
 </h2>
