@@ -39,7 +39,7 @@
 </h2>
 <p>香港记者协会发表声明，称该组织担忧香港的新闻自由空间“会进一步收窄”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_putin_syria_threats" target="bbc-mirror">普京誓言对威胁俄军势力采取“极度严厉”行动</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>欧洲足球协会联盟主席主席普拉蒂尼上诉没有能够扭转对他的90天停职禁令。国际足联早些时候对普拉蒂尼实行为期90天的停职处罚。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_china_guo_missing_latest" target="bbc-mirror">复星医药：郭广昌正协助相关司法机关调查</a>
 </h2>
