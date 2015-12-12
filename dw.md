@@ -17,6 +17,95 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HMRA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎气候峰会最终通过“2度”保护协定 具有法律效力</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）来自全球的195名国家代表在巴黎通过了气候保护协议的最终草案。这份草案旨在防止温室气体排放对全球气候产生威胁。之前外界和与会各国都关注的一个焦点是，这份协议是否具有法律效力。各国部长级代表的最后表决结果表明：此次巴黎峰会所达成的气候保护协议具有法律效力。</p>
+<p>
+<b>2度 和 1.5度</b></p>
+<p>
+这份协议最关键的内容是，所有签署国家同意将地球气温上升的幅度控制在与前工业时代相比最多2摄氏度的范围，许多直接受到全球气温变暖影响的国家要求将气温升高的上限定在1.5摄氏度。因为如果气温上升2摄氏度，许多岛屿就将被海水覆盖，或变得不宜居住。但相关国家的诉求最终未被采纳。气候保护协议的最终目标被定在1.5度到2度之间。</p>
+<p>
+此外，为了帮助发展中国家减少温室气体排放，并有能力面对全球气候变化所带来的后果，发达工业国家承诺从2020年开始每年为此提供1000亿美元的拨款。在2025年之前，还会提高这笔拨款的额度。</p>
+<p>
+最新的气候保护协议规定，签署各国有义务尽快减少温室气体的排放量，但也给予发展中国家更多的时间来实现这一目标。</p>
+<p>
+与会国家达成一致，在本世纪的下半部分实现温室气体排放和自然吸收之间的平衡。也就是说，在考虑到海洋和森林有能力吸收温室气体的情况下，让地球的新温室气体排放总量为零。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18914164/18913483" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18913483_401,00.jpg" alt="Frankreich Cop21 Klimagipfel in Paris - Eiffelturm" title="示威者通过巴黎埃弗尔铁塔上的字幅要求通过条件严格的气候保护协议，因为“别无选择”"></a>
+<p>示威者通过巴黎埃弗尔铁塔上的字幅要求通过条件严格的气候保护协议，因为“别无选择”</p>
+</div> <p>
+另外，协议还规定从2023年开始，以五年一次的频率检查各国是否达到了此次协议规定的气候保护目标。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E6%8F%90%E4%BA%A4%E6%B0%94%E5%80%99%E5%8D%8F%E8%AE%AE%E6%9C%80%E7%BB%88%E8%8D%89%E6%A1%88-%E7%9B%AE%E6%A0%87%E9%99%90%E5%8D%87%E6%B8%A92%E5%BA%A6/a-18913433" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国提交气候协议最终草案 目标限升温2度</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>法国周六上午向各国与会代表提交了巴黎气候峰会的最终草案。各国同意将升温上限定为摄氏2度，并致力于达到1.5度的目标。目前草案正交由与会国家进行表决。
+(12.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E6%B0%94%E5%80%99%E5%A4%A7%E4%BC%9A%E8%89%B0%E9%9A%BE%E7%9A%84%E5%86%B2%E5%88%BA/a-18910993" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">巴黎气候大会：艰难的冲刺</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>巴黎气候大会逐渐接近尾声。针对第三份草案文件，谈判桌前的各方开启了最后一轮谈判，会议时间也被延长至周六。步履维艰的谈判进入了冲刺阶段。 (11.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%B0%94%E5%80%99%E4%BF%9D%E6%8A%A4%E6%8C%87%E6%95%B0%E6%8E%92%E5%90%8D%E5%B0%8F%E5%B9%85%E4%B8%8A%E5%8D%87/a-18903012" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国的气候保护指数排名小幅上升</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周二，环保组织“德国观察”以及“气候变化行动网络”在巴黎气候峰会上发布本年度的气候保护指数。中国、美国以及德国的排名都有所改善。排名最靠前的则依次是丹麦、英国以及瑞典。 (08.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%A8%E7%90%83%E7%A2%B3%E6%8E%92%E6%94%BE%E9%87%8F%E7%A8%B3%E4%B8%AD%E6%88%96%E9%99%8D-%E4%B8%AD%E5%9B%BD%E5%8A%9F%E4%B8%8D%E5%8F%AF%E6%B2%A1/a-18900687" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">全球碳排放量稳中或降 中国功不可没</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>就在北京宣布将首次拉响空气污染“红色警报”的当天，一份最新报告也许能让大家松口气：今年全球碳排放量可能停止上升，甚至略有下降。这或许也是正在召开的巴黎峰会能听到的最好消息之一。 (07.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B0%94%E5%80%99%E5%8F%98%E5%8C%96%E4%B8%8D%E4%BB%85%E6%98%AF%E6%B0%94%E6%B8%A9%E4%B8%8A%E5%8D%87%E8%BF%99%E4%B9%88%E7%AE%80%E5%8D%95/a-18900288" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">气候变化不仅是气温上升这么简单</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>加拿大魁北克地区的因纽特人是美洲原住民之一、爱斯基摩人的分支。这一族群世代生活在冰雪世界，饮食、起居也都受冰雪环境制约。全球变暖的趋势，让因纽特人感到切身的威胁。 (07.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>除了发达工业国家承诺在保护气候方面先走一步，并帮助更加贫穷的国家同时，协议还规定其它国家也必须为此提供帮助。这也顾及了一个重要的现实：那就是新兴国家如今有潜力为气候保护做出更多的贡献。</p>
+<p>
+<strong>中国也满意</strong></p>
+<p>
+潘基文此前与多个可能阻挡草案的国家代表会晤，包括全球三个最大污染国中国、美国和印度，以及南非、委内瑞拉、科威特、新加坡、澳大利亚和巴林。</p>
+<p>
+法新社援引发展中国家团体的一名发言人报道称，印度、中国、沙特和阿拉伯各国都对这份气候协议感到"满意"。他表示："我们觉得它做到了平衡，顾及了我们的利益。"</p>
+<p>
+而这些国家之前都被视为通过此次巴黎气候保护协定的阻力方。发达国家和发展中国家在过去的时间里，一直就谁应该更多的为保护全球气候，抑制地球气温继续上升而承担更多责任存在争议。</p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HMPs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">红色钱潮袭台 参股台湾科技产业</a>
 </h2>
 <p>
@@ -117,7 +206,7 @@
 <em><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HMO9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">央行推新政支持自贸区人民币自由兑换</a>
 </h2>
@@ -152,7 +241,7 @@
 根据观察，周五中午中国央行发布相关消息后，并没有刺激与自贸区概念有关的股票上涨。以天津自贸区相关的概念股为例，包括"天津港"、"天海投资"、"津滨发展"、"天津松江"在内的上市公司股票在周五收市之时均处于跌势。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HMK6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝韩政府间副部级会谈无果而终</a>
 </h2>
@@ -678,55 +767,6 @@ rechts
 评选"年度热词"的关键条件，不是一个词汇的出现频率，而是它的重要性和普遍性。不过，德语学会并不对这些热词作出褒贬的评价或是推荐。</p>
 <p>
 去年的热词是"灯光边界"（Lichtgrenze），指的是庆祝柏林墙倒塌25周年之际在柏林墙部分沿线布设的白色气球装置。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HLk8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙反对派共反阿萨德</a>
-</h2>
-<p>
-
-<p>
-（德国之声中文网）以沙特阿拉伯为东道主的此次会议是国际社会为结束叙利亚内战所达成的一项时间表的组成部分。叙利亚内战已延续4年半，逾25万人丧生。行动压力正不断增加：欧盟国家希望控制来自中东地区的难民潮；叙利亚众邻国担心，会继续被深深拖入冲突。此外，恐怖组织"伊斯兰国"上月在巴黎的血腥袭击再清楚不过地表明，叙利亚导致的恐怖主义和武力已进入了欧洲。</p>
-<p>
-<b>要求阿萨德下野</b></p>
-<p>
-利雅得会议事关重大。全国联盟代表纳沙尔（Samir Naschar）在会议前就警告说，若达不成协议，本已支离破碎的反对派阵营会更加分裂。在关于阿萨德总统应快快下野还是在过渡阶段结束后才辞职的问题上，很可能发生激烈争议。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18911496/18777828" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18777828_404,00.jpg" alt="Syrien Rebellen" title="至2015年12月，叙利亚内战已延续4年半以上"></a>
-<p>至2015年12月，叙利亚内战已延续4年半以上</p>
-</div> 
-<p>
-不过，在会议后期，与会的反对派人士还是达成一项基本原则协议，强调阿萨德及其亲信必须在"过渡期开启"之时就交出权力。</p>
-<p>
-除全国联盟和"自由叙利亚军团"（Ahrar al-Scham）外，伊斯兰组织-"伊斯兰军"（Dschaisch al-Islam），以及其它政治及军事组织的代表也应邀参加了会议。阿萨德政权在自己所控制地区予以容忍的某些反对派代表也前来与会。与会者们一致要求，所有境外武装必须离开叙利亚。这一要求的指向是来自黎巴嫩、伊朗的武装人员和支持当局的俄罗斯空军。此外，与会者们还就组成未来与当局谈判的委员会达成了共识。</p>
-<p>
-<b>沙特角色</b></p>
-<p>
-对沙特王室而言，此次会议亦事关重大。这个极其保守的国家向各种不同的抵抗组织提供了数十亿美元资金，以推翻阿萨德政权，但迄今无果。由于得到来自伊朗和俄罗斯的支持，阿萨德总统及其亲信得以继续掌权，并在军事上保持不胜不败局面。另一方面，只有在至少能实现其部分政治目标的情况下，利雅得政府才有可能强调其作为地区领导力量的要求。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18911496/18850469" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18850469_404,00.jpg" alt="Syrien-Konferenz in Wien " title="利雅得会议在很大程度上与维也纳会议（2015.11）有关"></a>
-<p>利雅得会议在很大程度上与维也纳会议（2015.11）有关</p>
-</div>
-<p>此次反对派利雅得会议与上月的维也纳叙利亚国际会议有关联。维也纳会议上，与会20国就叙利亚问题达成一项时间表。根据这一时间表，反对派和大马士革当局从明年1月起直接谈判。其目标是，实现停火，并在此后组成过渡政府，为自由选举作准备。当然，只有在反政府阵营在目标上取得一致的前提下，相关的谈判才会有意义。2012年在日内瓦召开的首轮谈判便主要由于内争不已的各反对派政党立场不一而告失败。</p>
-<p>
-此次，沙特从一开始就致力于防止再度出现这样的结果。不过，并非所有在战场上扮演角色的反对派组织都参加了此次会议。恐怖主义民兵"伊斯兰国"、基地分支"努斯拉阵线"（Nusra-Front）和其它一些组织都未受到与会邀请，原因是，没有人愿意在公开场合下同它们对话。然而，它们控制着叙利亚的大片地区。</p>
-<p>
-<b>库尔德人另搭炉灶</b></p>
-<p>
-库尔德人也远离此次会议。叙利亚全国委员会不愿在利雅得会议上看到库尔德人，原因是，据称库尔德人不是与当局作战，而是打击其它阿拉伯抵抗力量。库尔德人则倡议在叙利亚东北部的马利基亚（al-Malikiya）召开国际会议，协调对"伊斯兰国"的打击。</p>
-<p>
-至于反对派在此次利雅得会议上达成的妥协是否具有长期性、是否能对尽可能多的反对派组织具备约束力，还很难说。反对派联盟因不同的意识形态或外国势力的不同利益而失败的情况曾一再发生。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
