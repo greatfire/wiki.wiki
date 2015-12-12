@@ -63,13 +63,13 @@
 </h2>
 <p>巴黎气候大会达成协议，与会国承诺全球平均气温升幅将不会超过2摄氏度。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_paris_cop21_2c" target="bbc-mirror">气候协议： 气温升高不超2摄氏度</a>
 </h2>
 <p>巴黎气候大会达成协议，与会国承诺全球平均气温升幅将不会超过2摄氏度。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151212_china_korea_performance_cancelled" target="bbc-mirror">牡丹峰乐团突然离京返朝 表演取消</a>
 </h2>
