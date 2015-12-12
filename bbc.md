@@ -21,7 +21,7 @@
 </h2>
 <p>一些知名科技巨头和企业承诺捐助十亿美元用于研发“利他”开放式人工智能。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_paris_cop21_2c" target="bbc-mirror">巴黎承诺： 气温升高上限2摄氏度</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>沙特阿拉伯周六举行市政选举，让女性可首次投票。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151212_euro2016_group_draw_preview" target="bbc-mirror">2016年欧洲杯：抽签仪式将于周六进行</a>
 </h2>
