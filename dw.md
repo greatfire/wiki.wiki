@@ -17,6 +17,53 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HMI8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">平安证券前总经理涉内幕交易被查</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国商业杂志财新周五独家报道称，原平安证券总经理薛荣年因涉嫌一桩金额巨大的内幕交易案，已于11月20日左右被公安机关在安徽蚌埠采取刑事强制措施。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%8D%E5%85%B4%E9%9B%86%E5%9B%A2%E8%AF%81%E5%AE%9E%E9%83%AD%E5%B9%BF%E6%98%8C%E8%A2%AB%E5%8F%B8%E6%B3%95%E6%9C%BA%E5%85%B3%E6%8E%A7%E5%88%B6/a-18911219" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">复兴集团证实郭广昌被司法机关控制</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>上海复星集团旗下上市公司证实，该集团董事长郭广昌正在协助司法机关调查。之前有关其"失联"的消息传出后，复兴集团旗下多家公司股票于周五"短暂停牌"。参股公司市值损失惨重。 (11.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%AA%92%E4%B8%AD%E5%9B%BD%E5%B7%B4%E8%8F%B2%E7%89%B9%E9%83%AD%E5%B9%BF%E6%98%8C%E5%A4%B1%E8%81%94/a-18909735" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中媒："中国巴菲特"郭广昌失联</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据中国媒体消息，被誉为"中国巴菲特"的上海复星集团董事长郭广昌确已失联，目前尚不清楚是正接受调查还是协助调查。另有消息称，郭广昌在机场被“十几个警察押走”，而且还“戴着手铐”。但也有人对此提出质疑。 (10.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+报道写道，上述内幕交易案涉及巢东股份和海螺水泥两只标的股票。财新引述知情人士透露，初步掌握的涉案金额十分巨大，涉嫌非法获利数以亿计，而针对薛荣年的调查去年就已经展开，有关当局当时已对其实施边控，限制出境。</p>
+<p>
+中国多家媒体介绍称，被称为投行枭雄的薛荣年出身草根，毕业于上海交通大学，过去曾任职于安徽信托投资公司。薛荣年在2000年加盟平安证券，历任投行事业部总经理、公司副总经理等，并于2008年正式任平安证券总经理，主管投行业务。2011年底从平安证券出走的两个月后，薛荣年出任同在深圳的小型券商华林证券董事长。</p>
+<p>
+财新报道引述业内人士写道，薛荣年在投行任职期间，在监管部门和地方政府均累积广泛人脉，曾担任中国证券业协会投行委员会委员、中国证监会第四届上市公司并购重组审核委员会委员等要职。</p>
+<p>
+在薛荣年被捕消息传出的同时，中国正收紧对金融领域官员和商业人士的监管。今年稍早之前，中国股市遭到重挫，蒸发的市值高达数万亿美元，在全球引发关切与担忧。</p>
+<p>
+法新社指出，有关当局的调查行动是大规模反腐运动的一部分。去年四月曾有报道指出，中国当局正调查中国央行前行长戴相龙。其家属被指借投资平安保险公司的股票获得巨额利润。美国《纽约时报》当时还揭露，由中国前总理温家宝家族部分控制的一家公司，也通过购买平安保险股份获得数十亿美元利润。</p>
+<p>
+本周，上海复兴集团董事长郭广昌刚传出失联消息。该集团旗下上市公司证实，郭广昌正协助司法机关调查。</p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HMHU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国制造业回升</a>
 </h2>
 <p>
@@ -757,56 +804,6 @@ rechts
 <p><br><b>希望被更多中国人看到</b><br><br>
 这部90分钟的电影不久后还将在埃森（ Essen）上映。徐天琳承认能在德国影院播放是她的荣幸，但她更希望影片能在中国播放，被中国人尤其是民工群体看到。<br><br>
 谈到三年三次前往中国的拍摄过程，徐天琳介绍，她的摄影师卡里曼（Chris Caliman）为拍摄影片第一次去中国，最后也说在中国几乎没有碰到过不友善的人，这改变了他对中国的刻板印象。"通过和当地人的接触，摄影师了解到一些中国条件和社会结构的限制，他对中国的印象变得鲜活起来。他的这个感触和我碰到的一些其他去中国拍纪录片的德国导演一样，他们都说去了中国之后，明知道这个国家有很多不好的地方，但是却很喜欢那里，尤其是那里的人。"<br><br><br><br><br><br></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HLXX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：危机之国和付款信用降低</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国《时代周报》周四（12月10日）在其经济版发表署名文章“危机之国（<b>Im Reich der Krise</b>）”，分析中国经济放缓的原因。该报作者如此描述其眼中2015年中国：</p>
-<p>
-"经历了几十年几乎不间断的经济增长后，如今不安的情绪遍布全中国各地。房价和股市跌落、财富增长也不如从前迅猛。后果随处可见：工厂陆续关闭、新房无人入住。出现这番景象的原因何在？中国人无从而知。他们猜测各种原因。媒体报道这些问题时受到限制，也无助于寻找问题原因。"</p>
-<p>
-文章以浙江省东阳市为例说明危机前后的变化，文章介绍，该市的主要支柱产业包括建筑和建材业，"经济大好的时候，建筑企业为该市和人民带来了财富。但随着经济开始走下坡，大量投资人的长年积蓄也打了水漂。今年6月，数百名愤怒的投资人在市政府大楼前发起抗议，要求（政府协助）追讨投资款。警察试图驱散人群，发生冲突和逮捕事件。"</p>
-<p>
-<b>举债投资</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18910715/18670121" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18670121_404,00.jpg" alt="China Börsen rutschen weiter ab" title="今夏惨淡的市场前景也在股市中有所反映"></a>
-<p>今夏惨淡的市场前景也在股市中有所反映</p>
-</div>
-<p>《时代周报》的文章追溯到2008年的金融危机，指出世界其他国家对中国商品的购买量减少后，作为对策，中国政府发起大型投资项目，"他们下令在最偏远的地区建造高速公路，拉建高速铁路网，在小城市打造新火车站，大城市新建机场。许多这些项目虽然早已在计划之中，但在抵御世界经济危机的战斗中，资金得以快速流向这些项目。"</p>
-<p>
-文章随后指出，不只是中央，地方政府也兴起各种投资项目。"为了支付这些项目，包括东阳在内的各地房地产开发商和建筑商需要资金。他们的大部分资金来源都依靠从民间储户借贷，因为中国的银行一般不会向私企提供贷款，储户们则通过购买债券获得定息。"</p>
-<p>
-文章最后写道："房产市场的危机不仅让东阳的投资人损失严重。它也影响到其他行业，首先是建材业：钢铁、水泥、玻璃、瓷砖。之后石油、煤炭、可再生能源和消费品行业也会遭殃。今夏惨淡的市场前景也在股市中有所反映，许多公司股价大跌。这和德国中国商会的一份问卷调查结果相吻合。该调查显示，一半的在华德企不得不将今年的目标下调，一名德国建筑企业的经理表示：'大好时代已成为过去'，经历二十年的现代化后，已达到一定程度的饱和。"</p>
-<p>
-<b>"中国人的付款信用降低"</b></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18910715/18684912" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18684912_404,00.jpg" alt="China Symbolbild Einbruch Wirtschaft Export Börse" title="“出口商要仔细审查中国采购商的偿付能力”"></a>
-<p>“出口商要仔细审查中国采购商的偿付能力”</p>
-</div>
-<p>《法兰克福汇报》当天也注意到德国企业等待中国顾客支付账单的时间越来越长，该报发表文章“中国人的付款信用降低（<b>Die Zahlungsmoral der Chinesen sinkt</b>）”。文章指出，</p>
-<p>
-"德国保险业协会（GDV）信贷保险委员会主席朗恩（Thomas Langen）称，德国的第四大贸易伙伴（中国）经济疲软为德国出口业带来风险，尤其是汽车和机器制造行业。保险业协会建议，出口商要仔细审查中国采购商的偿付能力。"</p>
-<p>
-"朗恩如此描述中国目前的情况：'付款信用降低，破产企业增多'。今年登记破产的企业比去年多四分之一。明年预计破产企业数量还会增加五分之一。朗恩抱怨说：'此外，中国法院也基本不会帮助当事者追讨欠款'。朗恩的主职是荷兰安桌（Atradius）信用保险集团的负责人。他建议当事企业首先尝试庭外调解。如果法院介入，最好可以选择香港的法院，因为在那里获得胜诉的可能性较大。"</p>
-<p>
-<em>[摘编自其它媒体的内容，不代表德国之声的立场与观点]</em></p>
-<p>
-<br></p>
 
 </p>
 <p>

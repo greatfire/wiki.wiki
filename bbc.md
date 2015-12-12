@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151212_china_korea_performance_cancelled" target="bbc-mirror">牡丹峰乐团突然离京返朝 表演取消</a>
+</h2>
+<p>中韩媒体报道称，朝鲜牡丹峰乐团突然取消原定在北京演出，已全团离京返回平壤。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_us_airbnb_discrimination" target="bbc-mirror">AirBnB涉种族歧视：黑人租房难</a>
 </h2>
 <p>美国哈佛大学最新调查显示，使用非裔黑人名字的AirBnB用户遭受“种族歧视”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2015/12/151212_world_outlook_donald_trump" target="bbc-mirror">国际纵横：特朗普能成为美国总统？</a>
 </h2>
 <p>尽管不断因“惊人之语”而被共和党人围攻，但参选的房地产巨富特朗普支持率仍遥遥领先。他能当选美国总统吗？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151211_press_review" target="bbc-mirror">英媒：北京雾霾发红色警报是政治问题</a>
-</h2>
-<p>英国最新一期的《经济学人》杂志刊登文章评论中国的空气污染问题，认为北京的污染是政治问题，而不是粉尘问题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
