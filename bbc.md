@@ -27,7 +27,7 @@
 </h2>
 <p>阿富汗的安全官员说，7名叛乱分子涉及此次袭击。报道说，阿富汗与西班牙的安全部队人员都在场。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_clinton_trump_muslim" target="bbc-mirror">希拉里谈特朗普言论：“危险且不再有趣”</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>普京还通报说，俄国军方目前已经开始支持叙利亚自由军（FSA），但叙利亚自由军方面目前尚未予以确认。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151211_obesity_threat_women_health" target="bbc-mirror">肥胖是对英格兰女性“最大健康威胁”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>原订12月11日结束的联合国巴黎气候大会在连续的彻夜谈判尚未达成最后协议，延期一天结束。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151211_press_review" target="bbc-mirror">英媒：北京雾霾发红色警报是政治问题</a>
 </h2>
