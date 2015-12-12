@@ -21,7 +21,19 @@
 </h2>
 <p>中韩媒体报道称，朝鲜牡丹峰乐团突然取消原定在北京演出，已全团离京返回平壤。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_world_africa_gambia_islamic_republic" target="bbc-mirror">西非甘比亚宣布成立伊斯兰共和国</a>
+</h2>
+<p>西非国家甘比亚宣布“告别殖民地时代”，成立伊斯兰共和国。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_cop21_paris_agreed_draft" target="bbc-mirror">巴黎气候大会协议草案正式出笼</a>
+</h2>
+<p>主持巴黎气候峰会的法国外长表示，大会最后版本草案交与各国官方代表。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_us_airbnb_discrimination" target="bbc-mirror">AirBnB涉种族歧视：黑人租房难</a>
 </h2>
@@ -69,7 +81,7 @@
 </h2>
 <p>安全部门消息指，前利比亚领导人卡扎菲之子汉尼巴尔在黎巴嫩一度被绑架之后获得释放。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151211_lipsky_interview_imf_renminbi" target="bbc-mirror">专访IMF前第一副总裁利普斯基谈人民币入篮</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_china_guo_missing_latest" target="bbc-mirror">复星集团：郭广昌正协助相关司法机关调查</a>
 </h2>
 <p>复星集团发表公告称，郭广昌现正协助相关司法机关调查。复星集团董事会认为这并未对复星集团的财务或经营有任何重大不利影响，复星集团目前运营一切正常。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151211_pic_climate_10" target="bbc-mirror">图辑：巴黎气候大会的最后冲刺延长一天</a>
-</h2>
-<p>原订12月11日结束的联合国巴黎气候大会在连续的彻夜谈判尚未达成最后协议，延期一天结束。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2015/12/151212_world_outlook_donald_trump" target="bbc-mirror">国际纵横：特朗普能成为美国总统？</a>
-</h2>
-<p>尽管不断因“惊人之语”而被共和党人围攻，但参选的房地产巨富特朗普支持率仍遥遥领先。他能当选美国总统吗？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
