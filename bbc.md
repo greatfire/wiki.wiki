@@ -69,7 +69,7 @@
 </h2>
 <p>来自北京的清华紫光集团以人民币总计115亿元入股矽品和南茂两家半导体大厂，而紫光集团在近两个月已经在收购台湾半导体产业上花费882亿新台币。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_saudiarabia_election_women" target="bbc-mirror">沙特阿拉伯女性首次投票</a>
 </h2>
