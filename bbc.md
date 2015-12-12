@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_kabul_taliban_attackers_killed" target="bbc-mirror">喀布尔袭击：使馆区塔利班攻击者被击毙</a>
+</h2>
+<p>阿富汗官员表示，在喀布尔参与对西班牙大使馆附近一座外宾楼发动袭击的塔利班武装分子已经全部被击毙。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151212_beijing_ziguang_taiwan_" target="bbc-mirror">北京清华紫光收购台湾半导体厂股份引关注</a>
+</h2>
+<p>来自北京的清华紫光集团以人民币总计115亿元入股矽品和南茂两家半导体大厂，而紫光集团在近两个月已经在收购台湾半导体产业上花费882亿新台币。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_saudiarabia_election_women" target="bbc-mirror">沙特阿拉伯女性首次投票</a>
 </h2>
 <p>沙特阿拉伯周六举行市政选举，让女性可首次投票。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_taiwan_ebc_us_dmg" target="bbc-mirror">美国DMG公司已持有台湾东森电视8成股份</a>
 </h2>
 <p>台湾东森国际宣布，向美国DMG集团娱乐执行长丹密茨(Dan Mintz)出售东森电视台21.32%的股份。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151211_vid_moranbong_china" target="bbc-mirror">视频：朝鲜牡丹峰女子乐团北京彩排实况</a>
-</h2>
-<p>朝鲜牡丹峰女子乐团首次进行国际巡回演出，抵达北京。已经开始进行彩排。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151211_tech_uk_tv_smart_xmas" target="bbc-mirror">英国人最热衷于新科技方式看电视</a>
-</h2>
-<p>民调显示，在诸多西方工业化国家中，英国人看来最愿意尝试新科技方式看电视。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
