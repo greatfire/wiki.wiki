@@ -104,7 +104,7 @@
 而这些国家之前都被视为通过此次巴黎气候保护协定的阻力方。发达国家和发展中国家在过去的时间里，一直就谁应该更多的为保护全球气候，抑制地球气温继续上升而承担更多责任存在争议。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HMRA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎气候峰会最终通过“2度”保护协定 具有法律效力</a>
 </h2>
@@ -193,7 +193,7 @@
 而这些国家之前都被视为通过此次巴黎气候保护协定的阻力方。发达国家和发展中国家在过去的时间里，一直就谁应该更多的为保护全球气候，抑制地球气温继续上升而承担更多责任存在争议。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HMPs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">红色钱潮袭台 参股台湾科技产业</a>
 </h2>
