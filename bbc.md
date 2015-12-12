@@ -57,7 +57,7 @@
 </h2>
 <p>安全部门消息指，前利比亚领导人卡扎菲之子汉尼巴尔在黎巴嫩一度被绑架之后获得释放。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151211_lipsky_interview_imf_renminbi" target="bbc-mirror">专访IMF前第一副总裁利普斯基谈人民币入篮</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>最新的民调显示，大多数的美国人反对特朗普禁止穆斯林的提议，但仍有25%的民众对此表示欢迎。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_hk_press_scmp_statement" target="bbc-mirror">香港记协：忧虑香港新闻自由空间收窄</a>
 </h2>
