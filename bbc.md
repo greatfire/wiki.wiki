@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151212_korea_show_cancelled" target="bbc-mirror">中国称工作沟通问题致牡丹峰乐团取消演出</a>
+</h2>
+<p>外界普遍认为，在中朝关系如此敏感的状况下，取消演出计划的原因不应该是简单的“工作层面间沟通衔接”问题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_saudi_prince_trump" target="bbc-mirror">沙特王子称特朗普是“美国之耻”</a>
+</h2>
+<p>沙特阿拉伯王子阿尔瓦利德称美国共和党总统竞选人特朗普是“美国之耻”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151212_tech_ai_bn_pledge" target="bbc-mirror">科技巨头捐十亿美元研发利他人工智能</a>
 </h2>
 <p>一些知名科技巨头和企业承诺捐助十亿美元用于研发“利他”开放式人工智能。</p>
@@ -57,7 +69,7 @@
 </h2>
 <p>美国哈佛大学最新调查显示，使用非裔黑人名字的AirBnB用户遭受“种族歧视”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_kabul_taliban_attackers_killed" target="bbc-mirror">喀布尔袭击：使馆区塔利班攻击者被击毙</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_hk_press_scmp_statement" target="bbc-mirror">香港记协：忧虑香港新闻自由空间收窄</a>
 </h2>
 <p>香港记者协会发表声明，称该组织担忧香港的新闻自由空间“会进一步收窄”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_putin_syria_threats" target="bbc-mirror">普京誓言对威胁俄军势力采取“极度严厉”行动</a>
-</h2>
-<p>普京还通报说，俄国军方目前已经开始支持叙利亚自由军（FSA），但叙利亚自由军方面目前尚未予以确认。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151211_obesity_threat_women_health" target="bbc-mirror">肥胖是对英格兰女性“最大健康威胁”</a>
-</h2>
-<p>英格兰首席医疗主管戴维斯教授警告说，肥胖是对女性健康以及她们所育养的未来后代最大的威胁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
