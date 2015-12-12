@@ -75,7 +75,7 @@
 </h2>
 <p>阿富汗官员表示，在喀布尔参与对西班牙大使馆附近一座外宾楼发动袭击的塔利班武装分子已经全部被击毙。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151212_beijing_ziguang_taiwan_" target="bbc-mirror">北京清华紫光收购台湾半导体厂股份引关注</a>
 </h2>
