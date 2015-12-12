@@ -33,7 +33,7 @@
 </h2>
 <p>沙特阿拉伯王子阿尔瓦利德称美国共和党总统竞选人特朗普是“美国之耻”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151212_tech_ai_bn_pledge" target="bbc-mirror">科技巨头捐十亿美元研发利他人工智能</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>来自北京的清华紫光集团以人民币总计115亿元入股矽品和南茂两家半导体大厂，而紫光集团在近两个月已经在收购台湾半导体产业上花费882亿新台币。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_saudiarabia_election_women" target="bbc-mirror">沙特阿拉伯女性首次投票</a>
 </h2>
