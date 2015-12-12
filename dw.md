@@ -48,7 +48,7 @@
 <i>[</i><i>摘编自其它媒体的内容，不代表德国之声的立场与观点]</i></p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HM3r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：   习改组解放军意在何为？</a>
 </h2>
@@ -232,7 +232,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJ84?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">外国文凭不吃香 韩国人对海外留学兴趣缺缺</a>
 </h2>
