@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_saudiarabia_election_women" target="bbc-mirror">沙特阿拉伯女性首次投票</a>
+</h2>
+<p>沙特阿拉伯周六举行市政选举，让女性可首次投票。</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_paris_cop21" target="bbc-mirror">巴黎气候峰会就协议草案“达成共识”</a>
 </h2>
 <p>主持巴黎气候峰会的法国外交部长洛朗·法比尤斯（Laurent Fabius）的其中一名下属向法新社确认，巴黎气候峰会的草案将会于格林尼治标准时间10时30分向各国部长展示。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>阿富汗的安全官员说，7名叛乱分子涉及此次袭击。报道说，阿富汗与西班牙的安全部队人员都在场。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_clinton_trump_muslim" target="bbc-mirror">希拉里谈特朗普言论：“危险且不再有趣”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_russia_china_high_speed_railway_2" target="bbc-mirror">聚焦“莫斯科—喀山”高铁：俄罗斯专家看法</a>
 </h2>
 <p>BBC中文网记者日前来到“莫斯科—喀山”高铁终点站鞑靼斯坦共和国首府喀山，请当地一些专家谈对高铁项目的看法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151211_vid_cumbria_flooding_r" target="bbc-mirror">视频：英格兰西北部洪水成灾</a>
-</h2>
-<p>英格兰西部连日来受暴雨袭击，河流泛滥成灾。一波未平一波又起，当地不少小镇接连几次受到水淹。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
