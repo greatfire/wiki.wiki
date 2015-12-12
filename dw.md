@@ -17,6 +17,41 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HMO9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">央行推新政支持自贸区人民币自由兑换</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国央行--中国人民银行本周五（12月11日）同时公布了针对广东、天津、福建三地的"关于金融支持自由贸易试验区建设的指导意见"。支持相关地区的自由贸易区开展跨境人民币双向融资。</p>
+<p>
+中国央行在有关支持广东建设自由贸易试验区的指导意见中表示："在总结和借鉴上海自贸试验区成功经验基础上，充分发挥'试验田'作用，在人民币资本项目可兑换、人民币跨境使用、外汇管理等重要领域和关键环节先行试验"，目的是"建立国际化、市场化、法治化的金融服务体系"，并同时要求地方监管机构"及时总结评估，为全面深化金融改革探索新路径、积累新经验。"</p>
+<p>
+中国央行在指导意见中特别强调应该"坚持粤港澳一体化发展。发挥区位优势，以粤港澳金融合作为重点，扩大金融服务业对港澳等地区开放，积极营造良好的金融服务环境"。但与此同时也要"坚持守住金融风险底线"。</p>
+<p>
+<b>天津自贸区的"福利"</b></p>
+<p>
+在有关金融支持中国（天津）自由贸易试验区建设的指导意见中，中国央行决定实行限额内资本项目可兑换。具体来说，就是允许在自贸试验区内注册的、负面清单外的境内机构，按照每个机构每自然年度跨境收入和跨境支出均不超过目前1000万美元规定限额、自主开展跨境投融资活动。限额内实行自由结售汇。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18913977/17124702" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17124702_401,00.jpg" alt="Shanghai Freihandelszone 25.09.2013" title="中国政府希望让上海自贸区承担榜样作用"></a>
+<p>中国政府希望让上海自贸区承担榜样作用</p>
+</div> <p>
+另外，有关指导意见还支持自贸试验区内企业和金融机构按规定在境外发行人民币债券，募集资金可调回区内使用。同时，自贸试验区内企业的境外母公司可按规定在境内发行人民币债券。另外，自贸试验区内符合条件的企业可以按规定开展人民币境外证券投资和境外衍生品投资业务。</p>
+<p>
+在有关支持福建省建设自由贸易试验区的指导意见中，中国央行也重申了促进扩大人民币跨境使用的决心，表示在风险可控的情况下，将着力推进人民币资本项目可兑换和外汇管理等领域改革创新。并支持自贸试验区内设立跨境人民币投资基金，按注册地管理，开展跨境人民币双向投资业务。中国央行明确指出，建立福建自由贸易试验区的主要目的之一是"深化两岸"的金融合作，试点新台币区域性银行间市场交易。支持厦门地区完善两岸货币现钞调运机制。</p>
+<p>
+<b>市场反应并不积极</b></p>
+<p>
+央行同时公布了对三个自由贸易区的支持性金融政策后，中国社交网络的反应并不积极。名为"21世纪蹴鞠"的新浪微博用户表示："真正意义上的自贸区（核心是金融自由）一个也没有，山寨版却有很多个，胡扯。"名为"大象PhD"的新浪微博用户则更关心有关消息对股市的影响，问道："三大自贸区概念股是否会加入做多行列？"</p>
+<p>
+根据观察，周五中午中国央行发布相关消息后，并没有刺激与自贸区概念有关的股票上涨。以天津自贸区相关的概念股为例，包括"天津港"、"天海投资"、"津滨发展"、"天津松江"在内的上市公司股票在周五收市之时均处于跌势。</p>
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HMK6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝韩政府间副部级会谈无果而终</a>
 </h2>
 <p>
@@ -703,102 +738,6 @@ rechts
 <p>
 现年48岁的郭广昌于1967年出生于浙江东阳。1989年毕业于复旦大学哲学系，后获复旦大学工商管理硕士学位。他在担任复星集团董事长的同时，还广泛涉足政界。任第十一届全国人大代表、第十届全国工商联常委、全国青联常委。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HLc1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎气候大会：艰难的冲刺</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）“我们现在可以开始有决定性的一步了”，看起来疲惫不堪的法国外长法比尤斯（Laurent Fabius）在周四夜里提交第三份气候协议草案前说。他表示，已经取得了一些进展，希望周五（12月11日）确定终稿。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18910993/18911060" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18911060_404,00.jpg" alt="fabius paris klimagipfel außenminister frankreich COP21 le bourget" title="法国外长法比尤斯"></a>
-<p>法国外长法比尤斯</p>
-</div> <p>
-非政府组织“德国观察”（Germanwatch）的巴尔斯（Christoph Bals）也说，目前只剩下几个未解决的问题。“现在关键的是那些已经做出承诺的国家不要开倒车，收回承诺。”</p>
-<p>
-<strong>第三份协议草案</strong></p>
-<p>
-这份新草案有27页，比之前少了2页。草案被缩减至各方可以达成妥协的核心部分。那些仍然需要政治力量澄清的部分被排在了草案最前面，周四晚直接开始新一轮的彻夜谈判。</p>
-<p>
-此次气候大会主席严厉地表示，不想再听到任何笼统的陈述，而只是有妥协性质的建议。“我们的看法是我们想要一个（气候）协议。因此我们必须放弃我们的一些愿望。”</p>
-<p>
-与会各方和观察员们对这份明显削弱了对相对贫穷国家财政援助许诺的草案，持不同意见。发展援助组织乐施会（Oxfam）赞扬了这份草案，环保组织绿色和平则认为其力度不够，内容上有太多留白。“德国观察”也希望在最后一轮谈判中可以再下一城。</p>
-<p>
-<b>对法律效力说"不"</b></p>
-<p>
-一位名为高峰（音）的中国代表团成员本周四（12月10日）向德新社表示，他相信各方能在此次气候峰会上签署一项新的气候保护协议，让全球未来向低碳型经济转型。</p>
-<p>
-欧盟代表团同时也告诉德新社："目前还有许多艰难的工作要完成"。各方争议的焦点包括如何制定更加严格的气候保护措施。只有这样才能够有望实现把全球气温上升的幅度控制在2摄氏度以内，防止气候恶化。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18910993/18899725" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18899725_401,00.jpg" alt="Frankreich Klimagipfel in Paris Protest Eifelturm" title="示威人群在埃佛尔铁塔下发出信息，要求100%使用可再生能源"></a>
-<p>示威人群在埃佛尔铁塔下发出信息，要求100%使用可再生能源</p>
-</div> <p>
-目前，欧盟希望从2018或者2019年开始，每5年重新评估一遍现有的气候保护目标，然后大约于2021年相应的提高标准。高峰表示，中国虽然可以考虑于2025年商议制定新的目标，但不愿意让这一点具有法律效力。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%B0%94%E5%80%99%E4%BF%9D%E6%8A%A4%E6%8C%87%E6%95%B0%E6%8E%92%E5%90%8D%E5%B0%8F%E5%B9%85%E4%B8%8A%E5%8D%87/a-18903012" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国的气候保护指数排名小幅上升</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周二，环保组织“德国观察”以及“气候变化行动网络”在巴黎气候峰会上发布本年度的气候保护指数。中国、美国以及德国的排名都有所改善。排名最靠前的则依次是丹麦、英国以及瑞典。 (08.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%A8%E7%90%83%E7%A2%B3%E6%8E%92%E6%94%BE%E9%87%8F%E7%A8%B3%E4%B8%AD%E6%88%96%E9%99%8D-%E4%B8%AD%E5%9B%BD%E5%8A%9F%E4%B8%8D%E5%8F%AF%E6%B2%A1/a-18900687" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">全球碳排放量稳中或降 中国功不可没</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>就在北京宣布将首次拉响空气污染“红色警报”的当天，一份最新报告也许能让大家松口气：今年全球碳排放量可能停止上升，甚至略有下降。这或许也是正在召开的巴黎峰会能听到的最好消息之一。 (07.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E6%B0%94%E5%80%99%E5%A4%A7%E4%BC%9A%E5%A6%82%E4%BB%8A%E6%88%91%E4%BB%AC%E5%B7%B2%E5%88%AB%E6%97%A0%E9%80%89%E6%8B%A9/a-18897245" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">巴黎气候大会：“如今我们已别无选择”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>195国代表周六达成了一份控制全球变暖的草案文件，这让人们对各国结束几十年争论、在巴黎签署一项历史性协议，再燃希望。 (05.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E7%A9%BA%E6%B0%94%E8%B4%A8%E9%87%8F%E5%A5%BD%E6%AF%8F%E5%B9%B443%E4%B8%87%E4%BA%BA%E6%97%A9%E9%80%9D/a-18894994" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧洲空气质量好？每年43万人早逝！</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据欧盟环境署报道，欧洲的空气质量很糟糕，并且对人体健康构成极大威胁。据称，每年有40多万人因此而过早离世。
-(05.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-法国绿党欧洲议会议员亚铎(Yannick Jadot)指出，如果推延重新评估的期限，就有可能危害到为更好的保护气候所做出的努力。同时，有许多国家完全拒绝有关提议。德新社援引谈判方内部消息报道称，对于欧盟和美国来说，与中国或印度达成协议远比和以沙特阿拉伯为首的拒不合作国家达成协议要容易。后者不愿意让新的气候保护协议威胁到自己的石油和天然气生意。</p>
-<p>
-<b>要看行动</b></p>
-<p>
-联合国秘书长潘基文在大会现场与多个气候保护组织的代表见面。他表示感谢这些组织收集了620万人的签名，要求巴黎峰会达成高标准的气候保护协议。潘基文指出："这个世界的人民要看到行动，他们发出的信息是：现在就是采取行动的时间。"</p>
-<p>
-与巴黎气候峰会之前所定下的目标不同。许多直接受到全球气温变暖影响的国家要求将气温升高的上限定在1.5摄氏度。因为如果气温上升2摄氏度，许多岛屿就将被海水覆盖，或变得不宜居住。</p>
-<p>
-法国Nicolas Hulot基金会的环保人士奥菲朗（Matthieu Orphelin）表示：“在接下来的24个小时里，什么都有可能。”而法国外长法比尤斯说：“这就像是马拉松，最后几米是最艰难的。”</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
