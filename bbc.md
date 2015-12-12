@@ -21,7 +21,7 @@
 </h2>
 <p>2016年欧洲杯小组赛抽签仪式周六（12月12日）在巴黎举行，英格兰和威尔士都被抽到B组，将在小组赛阶段对阵。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151212_korea_show_cancelled" target="bbc-mirror">中国称工作沟通问题致牡丹峰乐团取消演出</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>来自北京的清华紫光集团以人民币总计115亿元入股矽品和南茂两家半导体大厂，而紫光集团在近两个月已经在收购台湾半导体产业上花费882亿新台币。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_saudiarabia_election_women" target="bbc-mirror">沙特阿拉伯女性首次投票</a>
 </h2>
