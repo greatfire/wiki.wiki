@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151212_tech_ai_bn_pledge" target="bbc-mirror">科技巨头捐十亿美元研发利他人工智能</a>
+</h2>
+<p>一些知名科技巨头和企业承诺捐助十亿美元用于研发“利他”开放式人工智能。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_paris_cop21_2c" target="bbc-mirror">巴黎承诺： 气温升高上限2摄氏度</a>
+</h2>
+<p>巴黎气候大会达成协议，与会国承诺全球平均气温升幅将不会超过2摄氏度。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_paris_cop21_2c" target="bbc-mirror">气候协议： 气温升高不超2摄氏度</a>
 </h2>
 <p>巴黎气候大会达成协议，与会国承诺全球平均气温升幅将不会超过2摄氏度。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>西非国家甘比亚宣布“告别殖民地时代”，成立伊斯兰共和国。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_cop21_paris_agreed_draft" target="bbc-mirror">巴黎气候大会协议草案正式出笼</a>
 </h2>
@@ -87,7 +99,7 @@
 </h2>
 <p>安全部门消息指，前利比亚领导人卡扎菲之子汉尼巴尔在黎巴嫩一度被绑架之后获得释放。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151211_lipsky_interview_imf_renminbi" target="bbc-mirror">专访IMF前第一副总裁利普斯基谈人民币入篮</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151211_obesity_threat_women_health" target="bbc-mirror">肥胖是对英格兰女性“最大健康威胁”</a>
 </h2>
 <p>英格兰首席医疗主管戴维斯教授警告说，肥胖是对女性健康以及她们所育养的未来后代最大的威胁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_platini_appeal_denied" target="bbc-mirror">欧洲足协主席普拉蒂尼被停职提出申诉被驳回</a>
-</h2>
-<p>欧洲足球协会联盟主席主席普拉蒂尼上诉没有能够扭转对他的90天停职禁令。国际足联早些时候对普拉蒂尼实行为期90天的停职处罚。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_china_guo_missing_latest" target="bbc-mirror">复星医药：郭广昌正协助相关司法机关调查</a>
-</h2>
-<p>复星医药发表公告称，郭广昌先生现正协助相关司法机关调查。复星集团董事会认为这并未对复星集团的财务或经营有任何重大不利影响，复星集团目前运营一切正常。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
