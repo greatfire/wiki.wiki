@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151212_euro2016_draw" target="bbc-mirror">2016年欧洲杯举行小组赛抽签仪式</a>
+</h2>
+<p>2016年欧洲杯小组赛抽签仪式周六（12月12日）在巴黎举行，英格兰和威尔士都被抽到B组，将在小组赛阶段对阵。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151212_korea_show_cancelled" target="bbc-mirror">中国称工作沟通问题致牡丹峰乐团取消演出</a>
 </h2>
 <p>外界普遍认为，在中朝关系如此敏感的状况下，取消演出计划的原因不应该是简单的“工作层面间沟通衔接”问题。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_clinton_trump_muslim" target="bbc-mirror">希拉里谈特朗普言论：“危险且不再有趣”</a>
 </h2>
 <p>最新的民调显示，大多数的美国人反对特朗普禁止穆斯林的提议，但仍有25%的民众对此表示欢迎。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_hk_press_scmp_statement" target="bbc-mirror">香港记协：忧虑香港新闻自由空间收窄</a>
-</h2>
-<p>香港记者协会发表声明，称该组织担忧香港的新闻自由空间“会进一步收窄”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
