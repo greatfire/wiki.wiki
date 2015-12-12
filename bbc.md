@@ -27,7 +27,7 @@
 </h2>
 <p>美国哈佛大学最新调查显示，使用非裔黑人名字的AirBnB用户遭受“种族歧视”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_kabul_taliban_attackers_killed" target="bbc-mirror">喀布尔袭击：使馆区塔利班攻击者被击毙</a>
 </h2>
