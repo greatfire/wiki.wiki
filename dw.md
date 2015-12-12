@@ -210,7 +210,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HM0v?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访： “中共的统治技巧六四以来从未变过”</a>
 </h2>
