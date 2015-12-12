@@ -63,13 +63,13 @@
 </h2>
 <p>中韩媒体报道称，朝鲜牡丹峰乐团突然取消原定在北京演出，已全团离京返回平壤。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_world_africa_gambia_islamic_republic" target="bbc-mirror">西非甘比亚宣布成立伊斯兰共和国</a>
 </h2>
 <p>西非国家甘比亚宣布“告别殖民地时代”，成立伊斯兰共和国。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_cop21_paris_agreed_draft" target="bbc-mirror">巴黎气候大会协议草案正式出笼</a>
 </h2>
