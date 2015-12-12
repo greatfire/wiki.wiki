@@ -21,7 +21,7 @@
 </h2>
 <p>沙特阿拉伯周六举行市政选举，让女性可首次投票。</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_paris_cop21" target="bbc-mirror">巴黎气候峰会就协议草案“达成共识”</a>
 </h2>
