@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151212_taiwan_food_safety" target="bbc-mirror">台湾千名民众总统府前举行“食安”游行</a>
+</h2>
+<p>活动发起人之一王奕凯，在接受BBC中文网记者采访时表示，本次抗议行动最主要是要向政府表达几项诉求，包括修订食品安全法。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151212_euro2016_draw" target="bbc-mirror">2016年欧洲杯举行小组赛抽签仪式</a>
 </h2>
 <p>2016年欧洲杯小组赛抽签仪式周六（12月12日）在巴黎举行，英格兰和威尔士都被抽到B组，将在小组赛阶段对阵。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>沙特阿拉伯王子阿尔瓦利德称美国共和党总统竞选人特朗普是“美国之耻”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151212_tech_ai_bn_pledge" target="bbc-mirror">科技巨头捐十亿美元研发利他人工智能</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_kabul_attacks_spain" target="bbc-mirror">喀布尔袭击：塔利班攻击使馆区域</a>
 </h2>
 <p>阿富汗的安全官员说，7名叛乱分子涉及此次袭击。报道说，阿富汗与西班牙的安全部队人员都在场。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_clinton_trump_muslim" target="bbc-mirror">希拉里谈特朗普言论：“危险且不再有趣”</a>
-</h2>
-<p>最新的民调显示，大多数的美国人反对特朗普禁止穆斯林的提议，但仍有25%的民众对此表示欢迎。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
