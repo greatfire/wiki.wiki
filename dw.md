@@ -50,7 +50,7 @@
 根据观察，周五中午中国央行发布相关消息后，并没有刺激与自贸区概念有关的股票上涨。以天津自贸区相关的概念股为例，包括"天津港"、"天海投资"、"津滨发展"、"天津松江"在内的上市公司股票在周五收市之时均处于跌势。</p>
 </p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HMK6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝韩政府间副部级会谈无果而终</a>
 </h2>
@@ -148,7 +148,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HMGW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美、古将恢复直接通邮</a>
 </h2>
