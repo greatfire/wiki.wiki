@@ -69,7 +69,7 @@
 </h2>
 <p>主持巴黎气候峰会的法国外长表示，大会最后版本草案交与各国官方代表。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_us_airbnb_discrimination" target="bbc-mirror">AirBnB涉种族歧视：黑人租房难</a>
 </h2>
