@@ -17,6 +17,22 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HMHU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国制造业回升</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据中国国家统计局周六（12月12日）通报，11月份，中国制造业产出超预期，企业生产同比增长6.2%，为5个月来最强增势，在路透社此前所作的一项问卷调查中，分析家们预期的制造业增长率仅为5.6%。与此同时，投资额扩大，零售贸易收入也增长，增幅11.2%，为年初以来最高值。</p>
+<p>
+不过，中国经济在总体上依然受国内外需求不旺拖累，出口已连续5个月萎缩，建筑业也呈现疲弱。</p>
+<p>
+多年强势增长后，2015年，中国经济增长率将是四分之一世纪以来最弱的。政府制定的目标是增长7%，去年是7.3%。经济学家们预期，明年的经济增长率是6.5%。 政府和央行采取了扭转经济趋冷的措施，加大了对基础设施的投资，以刺激景气，其中，仅铁路网扩建投资就相当于4120亿欧元，中国央行为此出台了一揽子降息措施。</p>
+<p>
+中国国家统计局一名发言人日前表示，政府方面对完成今年全年经济增长7%左右的预期目标"充满信心"。他称，从走势看，政策效应陆续显现，经济可望稳中有升，随着政策效力继续发挥，经济增长中的积极因素将进一步累积和发挥。</p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HMGW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美、古将恢复直接通邮</a>
 </h2>
 <p>
@@ -33,7 +49,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJ84?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">外国文凭不吃香 韩国人对海外留学兴趣缺缺</a>
 </h2>
@@ -792,114 +808,6 @@ rechts
 <p>
 <br></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HLU3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">基辅面临危机：外部压力大 内部裂痕多</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）越接近12月11日，乌克兰政坛就越是动荡不安。本周五，人们将带着紧张的心情迎来乌克兰总理亚采纽克（Arseni Jazenjuk）的政府报告，他将总结一年的工作成果。从这一天起，议会通过的一年"保护期"将宣告截止。议会将重新有权对政府进行不信任投票。</p>
-<p>
-数周以来，亚采纽克便承受巨大压力。针对他及其执政团队的贪腐指控排山倒海而来，乃至于他所属的政党"人民阵线"已经宣称有人在"搞政治斗争"。事实上，局势确实一场严峻。几乎每天都有政治人物或一些经济寡头出来发言，呼吁实现政权更迭或至少要求亚采纽克辞职。</p>
-<p>
-
-
-</p>
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E4%B9%8C%E5%85%8B%E5%85%B0%E5%B0%86%E8%B5%B0%E6%AC%A7%E6%B4%B2%E8%B7%AF%E7%BA%BF/a-18023035" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：乌克兰将走欧洲路线</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>乌克兰亲欧洲政党将成为新议会的多数党。政坛的新旧面孔都将参与到未来的政治事务中。德国之声评论员Bernd Johann认为，虽然尚未克服旧有体制，但是机会之门已经打开。 (27.10.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%8C%E5%85%8B%E5%85%B0%E8%AE%AE%E4%BC%9A%E9%80%89%E4%B8%BE%E4%BA%B2%E8%A5%BF%E6%96%B9%E9%98%B5%E8%90%A5%E5%A4%A7%E8%83%9C/a-18022249" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">乌克兰议会选举亲西方阵营大胜</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>乌克兰周日（10月26日）首次举行新的议会选举。根据初步计票结果，亲西方的政党在选举中明显获胜。 (27.10.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%8C%E5%85%8B%E5%85%B0%E8%AE%AE%E4%BC%9A%E9%80%89%E4%B8%BE%E4%BA%B2%E8%A5%BF%E6%96%B9%E9%98%B5%E8%90%A5%E5%A4%A7%E8%83%9C/a-18022249" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">乌克兰议会选举亲西方阵营大胜</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>乌克兰周日（10月26日）首次举行新的议会选举。根据初步计票结果，亲西方的政党在选举中明显获胜。 (27.10.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%8C%E5%85%8B%E5%85%B0%E6%80%BB%E7%90%86%E7%9A%84%E6%84%BF%E6%9C%9B%E6%B8%85%E5%8D%95/a-18355640" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">乌克兰总理的愿望清单</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>乌克兰总理周三访德，同时带来了一份长长的愿望单。无论经济上还是对俄问题上，基辅都需要西方的帮助。其愿望能得到满足吗？ (01.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%8C%E5%85%8B%E5%85%B0%E5%9C%A8%E6%94%B9%E9%9D%A9%E5%81%9C%E6%BB%9E%E5%92%8C%E6%88%98%E7%81%AB%E4%B8%8D%E6%96%AD%E4%B9%8B%E9%97%B4/a-18272130" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">乌克兰：在改革停滞和战火不断之间</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在乌克兰独立广场革命爆发一周年纪念日来到之际，该国总统波罗申科同时征战于两条前线。一条是军事上的，一条是经济上的。因为，一些必要的改革措施实施起来并不顺利。 (21.02.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%8C%BD%E6%95%91%E5%92%8C%E5%B9%B3%E7%9A%84%E6%9C%80%E5%90%8E%E5%8A%AA%E5%8A%9B/a-18237380" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">挽救和平的最后努力</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德法联合斡旋行动进入第二天，目前一切视线都集中在俄罗斯的态度上。默克尔和奥朗德周五前往莫斯科与普京会谈。与此同时，慕尼黑安全会议拉开帷幕，首要议题显然是乌克兰危机。 (06.02.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>萨卡什维利的角色</p>
-<p>
-在众多反对声浪中，尤为突出的是萨卡什维利。作为乌克兰南部省份敖德萨的行政长官，并且是前格鲁吉亚总统，萨卡什维利在周日对亚采纽克提出了极为严重的腐败指控。他在敖德萨表示，政府和拥有强大影响力的财阀们每年从乌克兰国库中掏走50亿美元。他提议亚采纽克辞职，但后者迄今对此毫无表示。</p>
-<p>
-萨卡什维利被视为乌克兰总统波罗申科的亲信。今年9月起，萨卡什维利一再指责亚采纽克贪污腐败。而波罗申科本人则没有参与这场"口水战"。与此同时，有人怀疑萨卡什维利自己想入主总理府，而他本人则否认有此打算。</p>
-<p>
-<b>"没有分崩离析"是最大成就</b></p>
-<p>
-2014年2月基辅政权"变天"后，41岁的亚采纽克已经领导了两届政府。在一年前进行的提前大选中，他当时新创立的"人民阵线"出人意料地赢得胜利。一批外国人在新组建政府出任部长职位，这在乌克兰历史上还是首次，他们被视为希望之星。不过，一年之后，该届政府表现平平，迅速的变革和成就并未成为现实。</p>
-<p>
-生活在基辅的德国出版人、乌克兰问题专家施奈德-德特斯（Winfried Schneider-Deters）认为，亚采纽克政府基本能够掌控权力，这是他们的成功之处。新成立的街道警察和行政机构也稍有改善。基辅莫吉拉学院的政治学者哈兰（Olexij Haran）也表达了类似观点："最重要的是，联合政府没有分崩离析。" 做到这一点并不容易，联合执政伙伴内部和总统之间要进行大量的协调工作。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18910499/18900873" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18900873_401,00.jpg" alt="Ukraine Kiew Biden bei Jazenjuk" title="来自华盛顿的支持：拜登（左）会晤亚采纽克"></a>
-<p>来自华盛顿的支持：拜登（左）会晤亚采纽克</p>
-</div>
-<p>在西方国家财政支援之下，亚采纽克政府也避免了国家经济彻底崩溃的局面发生。民众能够及时得到工资和退休金。经济衰退从第一季度的17%减少到第三季度的7%。基辅政府还与外国债权方达成减免20%债务的协议，并且可以推迟偿还剩余债务。只有和俄罗斯没能达成类似协定。基辅政府必须在12月之前向莫斯科偿还30亿美元。亚采纽克表示，乌克兰没钱。莫斯科方面则认为乌克兰正面临国家破产的风险。</p>
-<p>
-<b>执政联盟之间的裂痕</b></p>
-<p>
-乌克兰经济局势令人难以乐观。官方数字显示，年度通胀率约为50%。大部分乌克兰人对于政府感到失望。民调显示，"人民阵线"的民意支持率从22%跌倒了2%。</p>
-<p>
-特别是在乌克兰人深恶痛绝的腐败问题上，亚采纽克政府毫无作为。施奈德-德特斯认为，基辅政府的反腐斗争已经失败："许多人都问道，为何没有一个人因为贪腐而坐牢？"人们普遍认为亚采纽克没有采取足够的改革措施。</p>
-<p>
-几个月来，执政联盟内部的裂痕也日益明显。由于对包含亲俄分离主义分子在内的明斯克协议持反对态度，五党执政联盟之一的右翼民粹主义"极端党"已经在8月底退出政府。此后亲西方的"自助党"也威胁要离开。前总理季莫申科领导的"祖国党"也要求亚采纽克辞职，不过并没有正式退出执政联盟。</p>
-<p>
-<b>来自华盛顿的警告</b></p>
-<p>
-不过，施奈德-德特斯等专家认为，亚采纽克将继续留在总理职位上："将他赶下台将引发严重混乱，大概没有人希望发生这样的事情。"另一个理由是：亚采纽克在西方还有一个强大盟友-美国。华盛顿从一开始就刻意在乌克兰扶持两个权力中心：总统和总理。尽管亚采纽克的表现令人失望，但美国不会改变这一基本策略。"我不认为，美国（对亚采纽克）的支持有所动摇"。</p>
-<p>
-不过这位乌克兰总理已经被"敲打"一番。本周初，美国副总统拜登对基辅进行为期两天的访问。他在乌克兰议会发表演讲时对这个国家的"腐败癌症"提出警告，不过他并没有提到针对亚采纽克的贪腐指控。但是，拜登提到了2004年"橙色革命"的失误之处。时任总统尤先科和总理季莫申科之间的争斗让整个国家陷入瘫痪。</p>
-<p>
-观察家认为，乌克兰会迎来政府改组。而针对政府的不信任投票虽然理论可行，但即便局面发展到那个地步，亚采纽克还是会继续执政，直到下次一危机爆发。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
