@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_paris_cop21" target="bbc-mirror">巴黎气候峰会就协议草案“达成共识”</a>
+</h2>
+<p>主持巴黎气候峰会的法国外交部长洛朗·法比尤斯（Laurent Fabius）的其中一名下属向法新社确认，巴黎气候峰会的草案将会于格林尼治标准时间10时30分向各国部长展示。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_gaddafi_son_freed" target="bbc-mirror">卡扎菲之子汉尼巴尔遭绑架后获得释放</a>
+</h2>
+<p>安全部门消息指，前利比亚领导人卡扎菲之子汉尼巴尔在黎巴嫩一度被绑架之后获得释放。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151211_lipsky_interview_imf_renminbi" target="bbc-mirror">专访IMF前第一副总裁利普斯基谈人民币入篮</a>
 </h2>
 <p>利普斯基认为，人民币“入篮”不是改革的终点，而是中国一系列严肃改革的一部分，且改革在未来还会持续。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151211_vid_cumbria_flooding_r" target="bbc-mirror">视频：英格兰西北部洪水成灾</a>
 </h2>
 <p>英格兰西部连日来受暴雨袭击，河流泛滥成灾。一波未平一波又起，当地不少小镇接连几次受到水淹。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151211_britain_focus_coastal_erosion" target="bbc-mirror">漫话英伦：退缩的不列颠海岸线</a>
-</h2>
-<p>“我们将在海滩作战，我们将在敌人的登陆点作战…我们决不投降”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151211_ana_rmb_4_year_low" target="bbc-mirror">分析：人民币大跌 “天塌不下来”</a>
-</h2>
-<p>人民币美元汇率11日跌至四年来最低点。布鲁奈尔大学教授刘芍佳分析人民币大跌的里里外外。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
