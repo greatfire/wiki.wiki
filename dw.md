@@ -172,7 +172,7 @@ rechts
 受油价走低和天然气价格下降之累的中石油可能以此得到急需的资金，来清偿自身债务。一位分析人士向路透社表示，“中石油不会有勇气宣布进行这么大规模的出售，这肯定是高层的授意”。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HM4Q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿里巴巴入主《南华早报》 承诺不改编采独立</a>
 </h2>
