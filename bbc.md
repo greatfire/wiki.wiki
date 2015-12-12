@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151212_euro2016_group_draw_preview" target="bbc-mirror">2016年欧洲杯：抽签仪式将于周六进行</a>
+</h2>
+<p>2016年欧洲杯决赛圈小组赛抽签仪式将于周六（12月12日）在巴黎举行，首次有24支球队参加的欧洲杯将如何分组？这里为你介绍基本规则。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151212_euro2016_group_draw_preview" target="bbc-mirror">2016年欧洲杯：抽签仪式于周六进行</a>
 </h2>
 <p>2016年欧洲杯决赛圈小组赛抽签仪式将于周六（12月12日）在巴黎举行，首次有24支球队参加的欧洲杯将如何分组？这里为你介绍基本规则。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>阿富汗的安全官员说，7名叛乱分子涉及此次袭击。报道说，阿富汗与西班牙的安全部队人员都在场。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_clinton_trump_muslim" target="bbc-mirror">希拉里谈特朗普言论：“危险且不再有趣”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151211_tech_uk_tv_smart_xmas" target="bbc-mirror">英国人最热衷于新科技方式看电视</a>
 </h2>
 <p>民调显示，在诸多西方工业化国家中，英国人看来最愿意尝试新科技方式看电视。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_china_fudan_poison_case" target="bbc-mirror">复旦投毒案凶手林森浩被执行死刑引网友热议</a>
-</h2>
-<p>引起广泛关注 的上海复旦投毒案凶手林森浩被执行死刑。他被执行死刑与此前一审二审死刑判决一样，引起了网民和媒体的热议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
