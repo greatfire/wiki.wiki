@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_paris_climate_deal" target="bbc-mirror">联合国巴黎气候大会达成历史性减排协议</a>
+</h2>
+<p>协议承诺控制温室效应气体排放，确保从工业化之前到2100年的全球平均气温升高不超过2摄氏度，并且朝着不超过1.5摄氏度的目标努力。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151212_taiwan_food_safety" target="bbc-mirror">台湾千名民众总统府前举行“食安”游行</a>
 </h2>
 <p>活动发起人之一王奕凯，在接受BBC中文网记者采访时表示，本次抗议行动最主要是要向政府表达几项诉求，包括修订食品安全法。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151211_lipsky_interview_imf_renminbi" target="bbc-mirror">专访IMF前第一副总裁利普斯基谈人民币入篮</a>
 </h2>
 <p>利普斯基认为，人民币“入篮”不是改革的终点，而是中国一系列严肃改革的一部分，且改革在未来还会持续。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_kabul_attacks_spain" target="bbc-mirror">喀布尔袭击：塔利班攻击使馆区域</a>
-</h2>
-<p>阿富汗的安全官员说，7名叛乱分子涉及此次袭击。报道说，阿富汗与西班牙的安全部队人员都在场。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
