@@ -21,7 +21,7 @@
 </h2>
 <p>一些知名科技巨头和企业承诺捐助十亿美元用于研发“利他”开放式人工智能。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_paris_cop21_2c" target="bbc-mirror">巴黎承诺： 气温升高上限2摄氏度</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>2016年欧洲杯决赛圈小组赛抽签仪式将于周六（12月12日）在巴黎举行，首次有24支球队参加的欧洲杯将如何分组？这里为你介绍基本规则。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151212_euro2016_group_draw_preview" target="bbc-mirror">2016年欧洲杯：抽签仪式于周六进行</a>
 </h2>
 <p>2016年欧洲杯决赛圈小组赛抽签仪式将于周六（12月12日）在巴黎举行，首次有24支球队参加的欧洲杯将如何分组？这里为你介绍基本规则。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_paris_cop21" target="bbc-mirror">巴黎气候峰会就协议草案“达成共识”</a>
 </h2>
