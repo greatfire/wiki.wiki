@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_paris_cop21_2c" target="bbc-mirror">气候协议： 气温升高不超2摄氏度</a>
+</h2>
+<p>巴黎气候大会达成协议，与会国承诺全球平均气温升幅将不会超过2摄氏度。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151212_china_korea_performance_cancelled" target="bbc-mirror">牡丹峰乐团突然离京返朝 表演取消</a>
 </h2>
 <p>中韩媒体报道称，朝鲜牡丹峰乐团突然取消原定在北京演出，已全团离京返回平壤。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>西非国家甘比亚宣布“告别殖民地时代”，成立伊斯兰共和国。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_cop21_paris_agreed_draft" target="bbc-mirror">巴黎气候大会协议草案正式出笼</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_china_guo_missing_latest" target="bbc-mirror">复星医药：郭广昌正协助相关司法机关调查</a>
 </h2>
 <p>复星医药发表公告称，郭广昌先生现正协助相关司法机关调查。复星集团董事会认为这并未对复星集团的财务或经营有任何重大不利影响，复星集团目前运营一切正常。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151211_china_guo_missing_latest" target="bbc-mirror">复星集团：郭广昌正协助相关司法机关调查</a>
-</h2>
-<p>复星集团发表公告称，郭广昌现正协助相关司法机关调查。复星集团董事会认为这并未对复星集团的财务或经营有任何重大不利影响，复星集团目前运营一切正常。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
