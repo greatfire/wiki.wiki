@@ -57,7 +57,7 @@
 </h2>
 <p>阿富汗的安全官员说，7名叛乱分子涉及此次袭击。报道说，阿富汗与西班牙的安全部队人员都在场。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151211_clinton_trump_muslim" target="bbc-mirror">希拉里谈特朗普言论：“危险且不再有趣”</a>
 </h2>
