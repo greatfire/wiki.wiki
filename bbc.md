@@ -51,7 +51,7 @@
 </h2>
 <p>沙特阿拉伯王子阿尔瓦利德称美国共和党总统竞选人特朗普是“美国之耻”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151212_tech_ai_bn_pledge" target="bbc-mirror">科技巨头捐十亿美元研发利他人工智能</a>
 </h2>
