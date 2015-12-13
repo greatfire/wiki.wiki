@@ -33,13 +33,13 @@
 </h2>
 <p>协议承诺控制温室效应气体排放，确保从工业化之前到2100年的全球平均气温升高不超过2摄氏度，并且朝着不超过1.5摄氏度的目标努力。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151212_taiwan_food_safety" target="bbc-mirror">台湾千名民众总统府前举行“食安”游行</a>
 </h2>
 <p>活动发起人之一王奕凯，在接受BBC中文网记者采访时表示，本次抗议行动最主要是要向政府表达几项诉求，包括修订食品安全法。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151212_euro2016_draw" target="bbc-mirror">2016年欧洲杯举行小组赛抽签仪式</a>
 </h2>

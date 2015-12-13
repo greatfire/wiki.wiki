@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151207/c13dalailama5/" target="nyt-mirror">最后的达赖喇嘛（五）：名存实亡？</a>
+</h2>
+<p>对达赖喇嘛来说，西藏已不仅是一个地理和政治实体，而是一个崇高理想。实现这个理想不需要主权。他甚至不在乎达赖喇嘛制度是否名存实亡，“既然不需要了，那就废除它。”                Photo illustration by Mauricio Alejo for The New York Times. Stylist: Karla Muso.                                （一）暮年的偶像（二）肉体与精神的流亡（三）两个身份（四）独立还是自治我第一次见丹增曲杰（Tenzin Choegyal，缩写为TC）是在今年2月，当时是在达赖喇嘛的公开演讲现场。他在...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151211/c11db-fosun/" target="nyt-mirror">复星集团董事长郭广昌失踪，疑被警方带走</a>
 </h2>
 <p>财新网援引知情人士的话称，郭广昌或是遭到逮捕，或是被羁押讯问。中国反腐调查矛头指向金融行业，最近几周已有多名高管与外界失去联系。                Eric Piermont/Agence France-Presse — Getty Images                2010年的郭广昌。他是中国最大的民营企业集团之一复星集团的董事长。                香港——周四，中国一家财经新闻杂志报道，一位亿万富翁下落不明，该人在中国最大的民营企业集团之一担任董事长。亿万富豪郭广昌被国内报刊誉为“中国的巴菲特”，财新网援引知情人士的话称，他有可能被警方带走，或者是遭到逮...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20151210/t10iht-social/" target="nyt-mirror">社交媒体倒逼奢侈品牌平民化</a>
 </h2>
 <p>奢侈品牌一直营造少数人专享的高端形象，这也是它们营销策略的一部分，为了应对网络世界全民自由参与的局面，许多公司扩大了品牌的网上足迹，展示一种更加平民化的形象。                    -                    博柏利(Burberry)和谷歌合作，使用视频拼接技术，把顾客放入有关假期的视频，之后在YouTube和Twitter上发布不同版本。                    若泽·德卡波(José de Cabo)把大量时间都花在了社交媒体上。然而与多数人为了与亲友保持联系而在Twitter和Facebook上更新状态不同，德卡波和他手下140多人的团队——...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20151210/t10implants/" target="nyt-mirror">人造乳房正经历变革</a>
-</h2>
-<p>为了植入Ideal Implant人造乳房，一些美国女性需要等候5年时间。许多人相信，这种生理盐水假体基础上改进而来的人造乳房是最安全、最自然的，但专家有话说。                Rex C. Curry for The New York Times                整形医生罗伯特·S·黑马斯博士发明了一种叫做“Ideal Implant”的东西，称“不使用硅胶，但能拥有同样的天然感受”。                                    Rex C. Curry for The New York Times                    ...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
