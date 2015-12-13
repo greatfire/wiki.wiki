@@ -33,7 +33,7 @@
 </h2>
 <p>法国周日（12月13日）开始第二轮地区选举投票，在第一轮选举中获胜的极右翼政党国民阵线希望能在更多地区获胜。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_kunduz" target="bbc-mirror">美空袭阿富汗诊所打死42人高于之前估计</a>
 </h2>
