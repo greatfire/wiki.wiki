@@ -27,7 +27,7 @@
 </h2>
 <p>沙特市政选举中，女性第一次参加投票，结果显示，也有女性候选人首次当选市政府议员。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151213_south_china_sea" target="bbc-mirror">两岸南海宣誓主权 美国呼吁化解紧张</a>
 </h2>
