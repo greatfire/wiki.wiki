@@ -87,7 +87,7 @@
 </h2>
 <p>美国总统奥巴马赞扬联合国气候大会通过的《巴黎协议》是“拯救地球的最好机会”，但并非完美。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_paris_lixing_11" target="bbc-mirror">解振华：巴黎协议迈出大步遏制气候变化</a>
 </h2>
