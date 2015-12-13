@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_kunduz" target="bbc-mirror">美空袭阿富汗诊所打死42人高于之前估计</a>
+</h2>
+<p>无国界医生(MSF)表示美国空袭他们在阿富汗城市昆都士的诊所打死至少42人，远远超出最初报道的死亡数字。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151213_fifa_club_world_cup" target="bbc-mirror">世俱杯：广州恒大补时绝杀墨西哥美洲进四强</a>
+</h2>
+<p>在一场下半场从后逆转的比赛中，广州恒大在最后补时阶段藉着巴西外援保利尼奥（Paulinho）的进球以2比1绝杀墨西哥美洲队，晋身2015年世俱杯四强。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_russia_fire" target="bbc-mirror">俄罗斯一家精神康复诊所大火21人丧生</a>
 </h2>
 <p>大火始于周六（12月12日）深夜，将诊所大楼全部烧毁。现在火灾的原因不明，当局仍在调查。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_background_climate_deal_summary" target="bbc-mirror">新闻焦点：巴黎气候协议总结</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_world_africa_gambia_islamic_republic" target="bbc-mirror">西非甘比亚宣布成立伊斯兰共和国</a>
 </h2>
 <p>西非国家甘比亚宣布“告别殖民地时代”，成立伊斯兰共和国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_cop21_paris_agreed_draft" target="bbc-mirror">巴黎气候大会协议草案正式出笼</a>
-</h2>
-<p>主持巴黎气候峰会的法国外长表示，大会最后版本草案交与各国官方代表。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_us_airbnb_discrimination" target="bbc-mirror">AirBnB涉种族歧视：黑人租房难</a>
-</h2>
-<p>美国哈佛大学最新调查显示，使用非裔黑人名字的AirBnB用户遭受“种族歧视”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
