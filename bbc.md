@@ -69,7 +69,7 @@
 </h2>
 <p>中国第二年举行二战南京大屠杀国定公祭，国家主席习近平并未出席，比首届公祭低调。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151213_vid_paris_climate_moment" target="bbc-mirror">视频：巴黎气候大会通过协议瞬间</a>
 </h2>
