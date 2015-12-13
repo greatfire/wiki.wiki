@@ -32,13 +32,13 @@
 </h2>
 <p>日本更倾向于接受民进党候选人蔡英文当选台湾总统，因为她看重台湾与日美同盟保持战略一致的重要性。但日本也看到，习马会以来国民党的对华融合政策正对候选人造成压力。                Billy H.C. Kwok for The New York Times                民进党候选人蔡英文是正在进行的台湾大选中的领先者。                                                                            倘若你想了解2016年1月台湾大选前夕这一敏感时期日本政府是如何重视、并谨慎管理对华关系，就不妨关注...</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151214/c14yuan/" target="nyt-mirror">人民币汇率将参考一篮子货币，或继续贬值</a>
 </h2>
 <p>在美国经济恢复、美元走强，欧洲、日本等国经济持续疲软的情况下，参考一篮子货币实际上将促使人民币兑美元进一步贬值。此举或影响美联储是否加息的决定。                Rolex Dela Pena/European Pressphoto Agency                人民币进一步贬值的可能性使美联储下周关于是否开始提高短期利率的决定更加复杂化。                                    Adam Dean for The New York Times                    在中国广州买肉。 人民币汇率长久以来都“紧盯”美元。 ...</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151213/c13xp-faraday/" target="nyt-mirror">获乐视高管支持，法拉第电动车斥巨资在美建厂</a>
 </h2>
