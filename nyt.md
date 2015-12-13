@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151213/c13chinaband/" target="nyt-mirror">朝鲜牡丹峰乐团突然取消北京演出返朝</a>
+</h2>
+<p>牡丹峰乐团是金正恩最为喜爱的流行乐团，成员均为年轻苗条的女性，着装性感。乐团原计划将在京举行三场演出，目的是增进两国关系。此事引发外界对中朝关系状态的怀疑。                China Network, via Reuters                周五，成员全部为女性的朝鲜牡丹峰乐团抵达北京。                                    Agence France-Presse — Getty Images                    周六，牡丹峰乐团成员离开位于北京的国家大剧院，之后返回了朝鲜。                   ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151213/c13climate/" target="nyt-mirror">巴黎气候大会达成历史性减排协议</a>
 </h2>
 <p>此前的协议基本未对发展中国家做出减排要求，协议促成的最理想的减排规模不足以控避免升温2度，但温室气体排放增长趋势将得到遏制，并可能最终下降。                Pool photo by Mandel Ngan                周五，法国勒布尔热，美国国务卿克里和联合国秘书长潘基文参加会议。                                    Jacky Naegelen/Reuters                    马绍尔群岛外交部长托尼·德布鲁姆（左）等“雄心联盟”的代表佩戴着风干的椰子树叶制作的徽章。这是马绍尔群岛的象征。       ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151210/c10chinadevel/" target="nyt-mirror">巴黎气候峰会上中国哭穷</a>
 </h2>
 <p>中国可以通过其他形式向欠发达国家提供资金，支持其环保项目，但中国仍然拒绝被列为发达国家，以免执行对发达国家制定的更严格的温室气体排放标准。                Jacky Naegelen/Reuters                周三，巴西环境部长伊莎贝拉·特谢拉与中国代表团团长解振华在法国勒布尔热的气候谈判期间出席新闻发布会。                巴黎——上周，国际货币基金组织(IMF)将人民币升入主要货币的行列，与美元、欧元、日元和英镑平齐，中国随之大肆宣扬它成为了世界经济强国之一。而本周，中国却在哭穷。在巴黎东北郊区勒布尔热正在进行的气候谈判正面临一个关键问题，...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151210/c10tp-guriev/" target="nyt-mirror">治理经济，中国不妨学学希腊</a>
-</h2>
-<p>专制国家虽然可以通过举国体制快速从贫穷走进小康，但要更进一步，跻身富裕国家行列，则需要民主制度带来的法治与自由。                Eoin Ryan                                                    Tatiana Tcherkezian                    谢尔盖·古里耶夫                    本文来自“转折点”专题(Turning Points)，其中探讨的是今年的重要时刻或许会对来年意味着什么。 转折点：中国的股市震荡对全球市场造成了影响。作为政治经济学者，我安身立命的东西是研究政治对经...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>

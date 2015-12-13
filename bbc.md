@@ -21,7 +21,7 @@
 </h2>
 <p>无国界医生(MSF)表示美国空袭他们在阿富汗城市昆都士的诊所打死至少42人，远远超出最初报道的死亡数字。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151213_fifa_club_world_cup" target="bbc-mirror">世俱杯：广州恒大补时绝杀墨西哥美洲进四强</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>美国总统奥巴马赞扬联合国气候大会通过的《巴黎协议》是“拯救地球的最好机会”，但并非完美。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_paris_lixing_11" target="bbc-mirror">解振华：巴黎协议迈出大步遏制气候变化</a>
 </h2>
