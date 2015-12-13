@@ -51,7 +51,7 @@
 </h2>
 <p>大火始于周六（12月12日）深夜，将诊所大楼全部烧毁。现在火灾的原因不明，当局仍在调查。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151213_taiwan_election_tsai_land" target="bbc-mirror">台湾大选：蔡英文对国民党格调问题开炮</a>
 </h2>
