@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151213/c13xp-faraday/" target="nyt-mirror">获乐视高管支持，法拉第电动车斥巨资在美建厂</a>
+</h2>
+<p>这家目标与特斯拉竞争的公司尚未推出任何产品，但获得中国互联网企业乐视创始人贾跃亭的支持。法拉第计划最早在2017年上市一款车，或有利于推动美国电动车行业发展。                David Becker/Associated Press                内华达州州长布赖恩·桑多瓦尔宣布，Faraday Future计划在该州建厂。                得到了一位中国企业家支持的电动车公司法拉第未来(Faraday Future)周四表示，将投资10亿美元，在拉斯维加斯郊区建一座占地900英亩的工厂。该公司打算与特斯拉汽车(Tesla Motors)竞争，但尚...</p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151207/c13dalailama5/" target="nyt-mirror">最后的达赖喇嘛（五）：名存实亡？</a>
 </h2>
 <p>对达赖喇嘛来说，西藏已不仅是一个地理和政治实体，而是一个崇高理想。实现这个理想不需要主权。他甚至不在乎达赖喇嘛制度是否名存实亡，“既然不需要了，那就废除它。”                Photo illustration by Mauricio Alejo for The New York Times. Stylist: Karla Muso.                                （一）暮年的偶像（二）肉体与精神的流亡（三）两个身份（四）独立还是自治我第一次见丹增曲杰（Tenzin Choegyal，缩写为TC）是在今年2月，当时是在达赖喇嘛的公开演讲现场。他在...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151210/t10bookwarrick/" target="nyt-mirror">一本探秘ISIS邪恶起源的新书</a>
 </h2>
 <p>华盛顿邮报记者瓦里克的新书《黑旗》对了解伊斯兰国和其教父扎卡维来说是一个开始。大量美国和约旦的情报人员亲自讲述，是错误消息和不实言论，助长了恐怖主义。                    James Nieves/The New York Times                                                            Department of Defense, via Getty Images                    阿布·穆萨布·扎卡维，伊斯兰国前身组织的创始人。                               ...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20151210/t10iht-social/" target="nyt-mirror">社交媒体倒逼奢侈品牌平民化</a>
-</h2>
-<p>奢侈品牌一直营造少数人专享的高端形象，这也是它们营销策略的一部分，为了应对网络世界全民自由参与的局面，许多公司扩大了品牌的网上足迹，展示一种更加平民化的形象。                    -                    博柏利(Burberry)和谷歌合作，使用视频拼接技术，把顾客放入有关假期的视频，之后在YouTube和Twitter上发布不同版本。                    若泽·德卡波(José de Cabo)把大量时间都花在了社交媒体上。然而与多数人为了与亲友保持联系而在Twitter和Facebook上更新状态不同，德卡波和他手下140多人的团队——...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
