@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151213_vid_paris_climate_moment" target="bbc-mirror">视频：巴黎气候大会通过协议瞬间</a>
+</h2>
+<p>法国外长法比尤斯敲下法槌，宣布第21届联合国气候大会通过《巴黎协议》，全场鼓掌欢呼。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151213_gal_banksy_graffiti_migrants" target="bbc-mirror">图辑：涂鸦艺术家班克西让乔布斯陪伴叙利亚移民</a>
+</h2>
+<p>身分成谜的街头涂鸦艺术家班克西用已故苹果公司总裁乔布斯的涂鸦，妆点法国加莱移民聚集的营地。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_paris_climate_reax" target="bbc-mirror">巴黎气候峰会：奥巴马称协议是“拯救地球的最好机会”</a>
 </h2>
 <p>美国总统奥巴马赞扬联合国气候大会通过的《巴黎协议》是“拯救地球的最好机会”，但并非完美。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_saudiarabia_election_women" target="bbc-mirror">沙特阿拉伯女性首次投票</a>
 </h2>
 <p>沙特阿拉伯周六举行市政选举，让女性可首次投票。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151212_euro2016_group_draw_preview" target="bbc-mirror">2016年欧洲杯：抽签仪式将于周六进行</a>
-</h2>
-<p>2016年欧洲杯决赛圈小组赛抽签仪式将于周六（12月12日）在巴黎举行，首次有24支球队参加的欧洲杯将如何分组？这里为你介绍基本规则。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151212_euro2016_group_draw_preview" target="bbc-mirror">2016年欧洲杯：抽签仪式于周六进行</a>
-</h2>
-<p>2016年欧洲杯决赛圈小组赛抽签仪式将于周六（12月12日）在巴黎举行，首次有24支球队参加的欧洲杯将如何分组？这里为你介绍基本规则。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
