@@ -57,7 +57,7 @@
 </h2>
 <p>在一场下半场从后逆转的比赛中，广州恒大在最后补时阶段藉着巴西外援保利尼奥（Paulinho）的进球以2比1绝杀墨西哥美洲队，晋身2015年世俱杯四强。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_russia_fire" target="bbc-mirror">俄罗斯一家精神康复诊所大火21人丧生</a>
 </h2>
