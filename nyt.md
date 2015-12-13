@@ -32,7 +32,7 @@
 </h2>
 <p>这家目标与特斯拉竞争的公司尚未推出任何产品，但获得中国互联网企业乐视创始人贾跃亭的支持。法拉第计划最早在2017年上市一款车，或有利于推动美国电动车行业发展。                David Becker/Associated Press                内华达州州长布赖恩·桑多瓦尔宣布，Faraday Future计划在该州建厂。                得到了一位中国企业家支持的电动车公司法拉第未来(Faraday Future)周四表示，将投资10亿美元，在拉斯维加斯郊区建一座占地900英亩的工厂。该公司打算与特斯拉汽车(Tesla Motors)竞争，但尚...</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151207/c13dalailama5/" target="nyt-mirror">最后的达赖喇嘛（五）：名存实亡？</a>
 </h2>
