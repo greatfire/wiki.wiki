@@ -39,7 +39,7 @@
 </h2>
 <p>大火始于周六（12月12日）深夜，将诊所大楼全部烧毁。现在火灾的原因不明，当局仍在调查。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_background_climate_deal_summary" target="bbc-mirror">新闻焦点：巴黎气候协议总结</a>
 </h2>
