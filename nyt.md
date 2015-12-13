@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151213/t13singapore/" target="nyt-mirror">新加坡国家美术馆背后的艺术野心</a>
+</h2>
+<p>新加坡自1965年独立之际，便开始收藏东南亚艺术品，随着新加坡国家美术馆的开放，这部分国家收藏终于有了一个永久展示空间。新加坡也希望藉此洗刷“文化沙漠”的声誉。                Mohd Fyrol/Agence France-Presse — Getty Images                新近修缮完毕的新加坡国家美术馆的展览追溯自19世纪中期至今东南亚的文化与艺术变革。                                    Collection of National Gallery Singapore/National Heritage Board ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20151213/t13newfaces/" target="nyt-mirror">时尚广告启用新面孔的玄机</a>
 </h2>
 <p>近年来，时尚品牌在选择代言人时愈发分化，有的偏爱新秀，有的则继续忠于好莱坞明星。新面孔带来风险，但也能够极大地节约成本。在社交媒体的推动下，有时出其不意。                © 2015 Twentieth Century Fox Film Corporation                女演员格蕾丝·达夫在莱昂纳多·迪卡普里奥主演的新片《荒野猎人》中的一幕。                                    Steven Meisel                    Miu Miu的新广告片《主观的现实》选用不出名的女演员斯塔茜·马丁（左）和黑莉·...</p>
@@ -141,12 +147,6 @@
 <p>达赖喇嘛和现在的西藏流亡政府都主张走自治而非独立的中间路线。但藏人内部一直有更激进的派别存在。大家都在思考如何面对一个没有达赖喇嘛的未来。（一）暮年的偶像（二）肉体与精神的流亡（三）两个身份尽管仍在寻求他的指引，但想到即将面对一个没有达赖喇嘛的世界，流亡藏人群体还是陷入了一种新的困惑。10年前，为给《纽约时报》做一篇有关不满达赖喇嘛领导的年轻藏人的报道，我曾前往达兰萨拉(Dharamsala)做调查。这些年轻人属于支持西藏独立的传统倡导组织“藏青会”(Tibetan Youth Congress)，该组织有3500名成员。当时，新一代藏族活动人士中最为人知的是诗人丹增尊珠(Tenzin Tsu...</p>
 <p>
 	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151210/c10glaciers/" target="nyt-mirror">中国冰川持续消融，危及亚洲水源供应</a>
-</h2>
-<p>官方报告称60年代以来中国各地冰川表面积减少超10%；冰川所在地区洪水、山体滑坡等灾害频发。冰川消融威胁中国及亚洲水源供应，各国或为争夺水资源产生争端。                Adam Dean for The New York Times                2005到2014年间，中国最大的冰川之一梦柯冰川年平均退缩速度是54英尺。1993到2005年间，其退缩速度是一年26英尺。                                    Adam Dean for The New York Times                    甘肃石包城乡，66...</p>
-<p>
-	<small> ============== 4天前</small>
 </p>
 <table>
     <tr>
