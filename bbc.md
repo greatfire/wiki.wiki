@@ -51,7 +51,7 @@
 </h2>
 <p>在中国国防部宣布海军前往南海训练的前一天，台湾内政部长陈威仁主持了太平岛码头及灯塔启用典礼。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_russia_turkey" target="bbc-mirror">俄军舰开火警告土耳其渔船以避免相撞</a>
 </h2>
