@@ -143,7 +143,7 @@
 浦志强是中国知名维权律师，曾参与"艾未未税务案"、"谭作人案"等多起颇受公众关注的案件的辩护工作。他也是呼吁中国实行宪政的《零八宪章》签署者。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJrj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国有望取缔极右“国家民主党”</a>
 </h2>
