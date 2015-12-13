@@ -63,13 +63,13 @@
 </h2>
 <p>在巴黎举行的联合国气候大会上，195个国家的代表一致通过一项历史性协议。BBC记者布里格斯为您盘点此次协议的主要内容。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151213_china_japan_nanjing_massacre" target="bbc-mirror">中国第二届南京大屠杀公祭　习近平未出席</a>
 </h2>
 <p>中国第二年举行二战南京大屠杀国定公祭，国家主席习近平并未出席，比首届公祭低调。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151213_vid_paris_climate_moment" target="bbc-mirror">视频：巴黎气候大会通过协议瞬间</a>
 </h2>
