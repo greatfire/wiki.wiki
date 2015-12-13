@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_background_climate_deal_summary" target="bbc-mirror">新闻焦点：巴黎气候协议总结</a>
+</h2>
+<p>在巴黎举行的联合国气候大会上，195个国家的代表一致通过一项历史性协议。BBC记者布里格斯为您盘点此次协议的主要内容。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151213_china_japan_nanjing_massacre" target="bbc-mirror">中国第二届南京大屠杀公祭　习近平未出席</a>
 </h2>
 <p>中国第二年举行二战南京大屠杀国定公祭，国家主席习近平并未出席，比首届公祭低调。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>协议承诺控制温室效应气体排放，确保从工业化之前到2100年的全球平均气温升高不超过2摄氏度，并且朝着不超过1.5摄氏度的目标努力。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151212_taiwan_food_safety" target="bbc-mirror">台湾千名民众总统府前举行“食安”游行</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_kabul_taliban_attackers_killed" target="bbc-mirror">喀布尔袭击：使馆区塔利班攻击者被击毙</a>
 </h2>
 <p>阿富汗官员表示，在喀布尔参与对西班牙大使馆附近一座外宾楼发动袭击的塔利班武装分子已经全部被击毙。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151212_beijing_ziguang_taiwan_" target="bbc-mirror">北京清华紫光收购台湾半导体厂股份引关注</a>
-</h2>
-<p>来自北京的清华紫光集团以人民币总计115亿元入股矽品和南茂两家半导体大厂，而紫光集团在近两个月已经在收购台湾半导体产业上花费882亿新台币。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
