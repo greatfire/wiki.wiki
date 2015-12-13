@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_iowa_caucus" target="bbc-mirror">爱荷华州民调：特朗普支持率不及对手</a>
+</h2>
+<p>一份针对在美国爱荷华州共和党的支持者所做的最新民调显示，德州联邦参议员克鲁兹领先于特朗普。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_france_exit_poll_fn" target="bbc-mirror">法国选举：极右政党国民阵线“被击溃”</a>
 </h2>
 <p>法国地区选举第二轮投票结束，出口民意调查显示，极右翼政党国民阵线支持率跌至第三位，未能赢得任何一个地区。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>沙特市政选举中，女性第一次参加投票，结果显示，也有女性候选人首次当选市政府议员。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151213_south_china_sea" target="bbc-mirror">两岸南海宣誓主权 美国呼吁化解紧张</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_paris_lixing_11" target="bbc-mirror">谢振华：巴黎协议迈出大步遏制气候变化</a>
 </h2>
 <p>中国气候变化事务特别代表解振华对BBC表示，巴黎气候大会协议将会转变各个国家的生活和发展方式。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_paris_climate_deal" target="bbc-mirror">联合国巴黎气候大会达成历史性减排协议</a>
-</h2>
-<p>协议承诺控制温室效应气体排放，确保从工业化之前到2100年的全球平均气温升高不超过2摄氏度，并且朝着不超过1.5摄氏度的目标努力。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
