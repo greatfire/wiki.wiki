@@ -86,7 +86,7 @@
 </h2>
 <p>北京本周首次启动空气污染红色预警。虽然政府在环境透明度方面的进步让民众受益，但预警仅是权宜之计。对监管制度进行更广泛的改革才能永久性地解决问题，兑现治霾承诺。                Kevin Frayer/Getty Images                北京政府启动空气污染红色预警之后，口罩和空气净化器销量飙升。                                    Kevin Frayer/Getty Images                    北京郊区的一家燃煤火电厂。工业用煤是中国快速经济发展中的重要组成部分，但也同时造成了空气污染。      ...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151211/c11india/" target="nyt-mirror">印度深陷环境危机，坚持先脱贫再治理污染</a>
 </h2>
