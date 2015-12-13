@@ -32,7 +32,7 @@
 </h2>
 <p>对达赖喇嘛来说，西藏已不仅是一个地理和政治实体，而是一个崇高理想。实现这个理想不需要主权。他甚至不在乎达赖喇嘛制度是否名存实亡，“既然不需要了，那就废除它。”                Photo illustration by Mauricio Alejo for The New York Times. Stylist: Karla Muso.                                （一）暮年的偶像（二）肉体与精神的流亡（三）两个身份（四）独立还是自治我第一次见丹增曲杰（Tenzin Choegyal，缩写为TC）是在今年2月，当时是在达赖喇嘛的公开演讲现场。他在...</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151211/c11db-fosun/" target="nyt-mirror">复星集团董事长郭广昌失踪，疑被警方带走</a>
 </h2>

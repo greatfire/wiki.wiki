@@ -262,7 +262,7 @@
 <i>[</i><i>摘编自其它媒体的内容，不代表德国之声的立场与观点]</i></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HM3r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：   习改组解放军意在何为？</a>
 </h2>
@@ -295,7 +295,7 @@
 <em><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HMO9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">央行推新政支持自贸区人民币自由兑换</a>
 </h2>
@@ -330,7 +330,7 @@
 根据观察，周五中午中国央行发布相关消息后，并没有刺激与自贸区概念有关的股票上涨。以天津自贸区相关的概念股为例，包括"天津港"、"天海投资"、"津滨发展"、"天津松江"在内的上市公司股票在周五收市之时均处于跌势。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HMK6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝韩政府间副部级会谈无果而终</a>
 </h2>
