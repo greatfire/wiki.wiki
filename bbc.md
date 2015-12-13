@@ -45,7 +45,7 @@
 </h2>
 <p>俄罗斯表示俄罗斯的一艘军舰在爱琴海为避免相撞向土耳其渔船开火发出警告。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_france_election" target="bbc-mirror">法极右政党国民阵线希望在更多选区获胜</a>
 </h2>
