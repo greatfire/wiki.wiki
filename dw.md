@@ -502,7 +502,7 @@
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJBh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿桑奇:失去人身自由已5载</a>
 </h2>
@@ -561,7 +561,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HMC1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民危机：多数德国人认为国内安全受到威胁</a>
 </h2>
