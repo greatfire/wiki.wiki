@@ -21,7 +21,7 @@
 </h2>
 <p>中国政府举办南京大屠杀78年的公祭仪式。与此事件直接或间接相关联的日本、中国与台湾等，都不约而同地采取“低调”的方式关注。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151213_guo_latest" target="bbc-mirror">复星集团：郭广昌协助调查侧重个人方面</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>沙特市政选举中，女性第一次参加投票，结果显示，也有女性候选人首次当选市政府议员。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151213_south_china_sea" target="bbc-mirror">两岸南海宣誓主权 美国呼吁化解紧张</a>
 </h2>
