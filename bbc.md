@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151213_nanjing_china_taiwan_japan" target="bbc-mirror">中日台“低调处理”南京大屠杀纪念日</a>
+</h2>
+<p>中国政府举办南京大屠杀78年的公祭仪式。与此事件直接或间接相关联的日本、中国与台湾等，都不约而同地采取“低调”的方式关注。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151213_nanjing_china_taiwan_japan" target="bbc-mirror">中日台三方对南京大屠杀“低调处理”</a>
 </h2>
 <p>中国政府举办南京大屠杀78年的公祭仪式。与此事件直接或间接相关联的日本、中国与台湾等，都不约而同地采取“低调”的方式关注。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151212_taiwan_food_safety" target="bbc-mirror">台湾千名民众总统府前举行“食安”游行</a>
 </h2>
 <p>活动发起人之一王奕凯，在接受BBC中文网记者采访时表示，本次抗议行动最主要是要向政府表达几项诉求，包括修订食品安全法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151212_euro2016_draw" target="bbc-mirror">2016年欧洲杯举行小组赛抽签仪式</a>
-</h2>
-<p>2016年欧洲杯小组赛抽签仪式周六（12月12日）在巴黎举行，英格兰和威尔士都被抽到B组，将在小组赛阶段对阵。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
