@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_paris_climate_reax" target="bbc-mirror">巴黎气候峰会：奥巴马称协议是“拯救地球的最好机会”</a>
+</h2>
+<p>美国总统奥巴马赞扬联合国气候大会通过的《巴黎协议》是“拯救地球的最好机会”，但并非完美。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_paris_lixing_11" target="bbc-mirror">解振华：巴黎协议迈出大步遏制气候变化</a>
 </h2>
 <p>中国气候变化事务特别代表解振华对BBC表示，巴黎气候大会协议将会转变各个国家的生活和发展方式。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>外界普遍认为，在中朝关系如此敏感的状况下，取消演出计划的原因不应该是简单的“工作层面间沟通衔接”问题。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_saudi_prince_trump" target="bbc-mirror">沙特王子称特朗普是“美国之耻”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151212_euro2016_group_draw_preview" target="bbc-mirror">2016年欧洲杯：抽签仪式于周六进行</a>
 </h2>
 <p>2016年欧洲杯决赛圈小组赛抽签仪式将于周六（12月12日）在巴黎举行，首次有24支球队参加的欧洲杯将如何分组？这里为你介绍基本规则。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_paris_cop21" target="bbc-mirror">巴黎气候峰会就协议草案“达成共识”</a>
-</h2>
-<p>主持巴黎气候峰会的法国外交部长洛朗·法比尤斯（Laurent Fabius）的其中一名下属向法新社确认，巴黎气候峰会的草案将会于格林尼治标准时间10时30分向各国部长展示。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
