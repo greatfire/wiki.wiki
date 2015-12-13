@@ -21,7 +21,7 @@
 </h2>
 <p>法国外长法比尤斯敲下法槌，宣布第21届联合国气候大会通过《巴黎协议》，全场鼓掌欢呼。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151213_gal_banksy_graffiti_migrants" target="bbc-mirror">图辑：涂鸦艺术家班克西让乔布斯陪伴叙利亚移民</a>
 </h2>
