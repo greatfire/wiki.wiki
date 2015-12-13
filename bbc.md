@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_russia_fire" target="bbc-mirror">俄罗斯一家精神康复诊所大火21人丧生</a>
+</h2>
+<p>大火始于周六（12月12日）深夜，将诊所大楼全部烧毁。现在火灾的原因不明，当局仍在调查。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_background_climate_deal_summary" target="bbc-mirror">新闻焦点：巴黎气候协议总结</a>
 </h2>
 <p>在巴黎举行的联合国气候大会上，195个国家的代表一致通过一项历史性协议。BBC记者布里格斯为您盘点此次协议的主要内容。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_us_airbnb_discrimination" target="bbc-mirror">AirBnB涉种族歧视：黑人租房难</a>
 </h2>
 <p>美国哈佛大学最新调查显示，使用非裔黑人名字的AirBnB用户遭受“种族歧视”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_kabul_taliban_attackers_killed" target="bbc-mirror">喀布尔袭击：使馆区塔利班攻击者被击毙</a>
-</h2>
-<p>阿富汗官员表示，在喀布尔参与对西班牙大使馆附近一座外宾楼发动袭击的塔利班武装分子已经全部被击毙。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
