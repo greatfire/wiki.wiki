@@ -57,7 +57,7 @@
 </h2>
 <p>台湾总统选举民调遥遥领先的民进党候选人蔡英文，针对国民党近日指控她炒土地一事开炮，呼吁对手朱立伦应维持国民党格调。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_background_climate_deal_summary" target="bbc-mirror">新闻焦点：巴黎气候协议总结</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>身分成谜的街头涂鸦艺术家班克西用已故苹果公司总裁乔布斯的涂鸦，妆点法国加莱移民聚集的营地。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_paris_climate_reax" target="bbc-mirror">巴黎气候峰会：奥巴马称协议是“拯救地球的最好机会”</a>
 </h2>
