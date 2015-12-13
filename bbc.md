@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_paris_lixing_11" target="bbc-mirror">解振华：巴黎协议迈出大步遏制气候变化</a>
+</h2>
+<p>中国气候变化事务特别代表解振华对BBC表示，巴黎气候大会协议将会转变各个国家的生活和发展方式。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_paris_lixing_11" target="bbc-mirror">谢振华：巴黎协议迈出大步遏制气候变化</a>
 </h2>
 <p>中国气候变化事务特别代表解振华对BBC表示，巴黎气候大会协议将会转变各个国家的生活和发展方式。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>一些知名科技巨头和企业承诺捐助十亿美元用于研发“利他”开放式人工智能。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_paris_cop21_2c" target="bbc-mirror">巴黎承诺： 气温升高上限2摄氏度</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_paris_cop21" target="bbc-mirror">巴黎气候峰会就协议草案“达成共识”</a>
 </h2>
 <p>主持巴黎气候峰会的法国外交部长洛朗·法比尤斯（Laurent Fabius）的其中一名下属向法新社确认，巴黎气候峰会的草案将会于格林尼治标准时间10时30分向各国部长展示。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_gaddafi_son_freed" target="bbc-mirror">卡扎菲之子汉尼巴尔遭绑架后获得释放</a>
-</h2>
-<p>安全部门消息指，前利比亚领导人卡扎菲之子汉尼巴尔在黎巴嫩一度被绑架之后获得释放。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
