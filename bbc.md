@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_france_election" target="bbc-mirror">法极右政党国民阵线希望在更多选区获胜</a>
+</h2>
+<p>法国周日（12月13日）开始第二轮地区选举投票，在第一轮选举中获胜的极右翼政党国民阵线希望能在更多地区获胜。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_kunduz" target="bbc-mirror">美空袭阿富汗诊所打死42人高于之前估计</a>
 </h2>
 <p>无国界医生(MSF)表示美国空袭他们在阿富汗城市昆都士的诊所打死至少42人，远远超出最初报道的死亡数字。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151212_china_korea_performance_cancelled" target="bbc-mirror">牡丹峰乐团突然离京返朝 表演取消</a>
 </h2>
 <p>中韩媒体报道称，朝鲜牡丹峰乐团突然取消原定在北京演出，已全团离京返回平壤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_world_africa_gambia_islamic_republic" target="bbc-mirror">西非甘比亚宣布成立伊斯兰共和国</a>
-</h2>
-<p>西非国家甘比亚宣布“告别殖民地时代”，成立伊斯兰共和国。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
