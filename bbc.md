@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151213_south_china_sea" target="bbc-mirror">两岸南海宣誓主权 美国呼吁化解紧张</a>
+</h2>
+<p>在中国国防部宣布海军前往南海训练的前一天，台湾内政部长陈威仁主持了太平岛码头及灯塔启用典礼。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_russia_turkey" target="bbc-mirror">俄军舰开火警告土耳其渔船以避免相撞</a>
 </h2>
 <p>俄罗斯表示俄罗斯的一艘军舰在爱琴海为避免相撞向土耳其渔船开火发出警告。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151212_tech_ai_bn_pledge" target="bbc-mirror">科技巨头捐十亿美元研发利他人工智能</a>
 </h2>
 <p>一些知名科技巨头和企业承诺捐助十亿美元用于研发“利他”开放式人工智能。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_paris_cop21_2c" target="bbc-mirror">巴黎承诺： 气温升高上限2摄氏度</a>
-</h2>
-<p>巴黎气候大会达成协议，与会国承诺全球平均气温升幅将不会超过2摄氏度。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
