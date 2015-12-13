@@ -69,7 +69,7 @@
 </h2>
 <p>无国界医生(MSF)表示美国空袭他们在阿富汗城市昆都士的诊所打死至少42人，远远超出最初报道的死亡数字。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151213_fifa_club_world_cup" target="bbc-mirror">世俱杯：广州恒大补时绝杀墨西哥美洲进四强</a>
 </h2>
