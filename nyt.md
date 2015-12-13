@@ -86,7 +86,7 @@
 </h2>
 <p>印度是最易受到气候变暖冲击的国家之一，近年饱受污染、洪灾等问题困扰。但在气候大会上，印度强调将以脱贫为首要目标，称发达国家应在气候变化解决方案中承担更多义务。                Anindito Mukherjee/Reuters                在印度钦奈的居民称，污水和洪水混杂在一起，而在暴雨导致洪水泛滥后，人们也不敢再待在室内。                                    Serena De Sanctis for The New York Times                    孟买的沙逊码头，科学家在码头附近追踪水温的变化...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151211/c11intel/" target="nyt-mirror">美国考虑新建海外军事基地打击ISIS</a>
 </h2>
