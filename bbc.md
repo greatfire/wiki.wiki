@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151213_nanjing_china_taiwan_japan" target="bbc-mirror">中日台三方对南京大屠杀“低调处理”</a>
+</h2>
+<p>中国政府举办南京大屠杀78年的公祭仪式。与此事件直接或间接相关联的日本、中国与台湾等，都不约而同地采取“低调”的方式关注。</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151213_guo_latest" target="bbc-mirror">复星集团：郭广昌协助调查侧重个人方面</a>
 </h2>
 <p>在复星集团董事长郭广昌协助调查之后，该集团的总裁和副董事长在记者会上表示，目前是在正常工作状态，并非危机状态。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_saudi_women_councillor" target="bbc-mirror">沙特阿拉伯女性首次当选市政议员</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>大火始于周六（12月12日）深夜，将诊所大楼全部烧毁。现在火灾的原因不明，当局仍在调查。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151213_taiwan_election_tsai_land" target="bbc-mirror">台湾大选：蔡英文对国民党格调问题开炮</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151212_euro2016_draw" target="bbc-mirror">2016年欧洲杯举行小组赛抽签仪式</a>
 </h2>
 <p>2016年欧洲杯小组赛抽签仪式周六（12月12日）在巴黎举行，英格兰和威尔士都被抽到B组，将在小组赛阶段对阵。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151212_korea_show_cancelled" target="bbc-mirror">中国称工作沟通问题致牡丹峰乐团取消演出</a>
-</h2>
-<p>外界普遍认为，在中朝关系如此敏感的状况下，取消演出计划的原因不应该是简单的“工作层面间沟通衔接”问题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
