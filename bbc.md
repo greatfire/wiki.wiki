@@ -21,13 +21,13 @@
 </h2>
 <p>无国界医生(MSF)表示美国空袭他们在阿富汗城市昆都士的诊所打死至少42人，远远超出最初报道的死亡数字。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151213_fifa_club_world_cup" target="bbc-mirror">世俱杯：广州恒大补时绝杀墨西哥美洲进四强</a>
 </h2>
 <p>在一场下半场从后逆转的比赛中，广州恒大在最后补时阶段藉着巴西外援保利尼奥（Paulinho）的进球以2比1绝杀墨西哥美洲队，晋身2015年世俱杯四强。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_russia_fire" target="bbc-mirror">俄罗斯一家精神康复诊所大火21人丧生</a>
 </h2>
