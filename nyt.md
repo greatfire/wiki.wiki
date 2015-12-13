@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20151213/t13newfaces/" target="nyt-mirror">时尚广告启用新面孔的玄机</a>
+</h2>
+<p>近年来，时尚品牌在选择代言人时愈发分化，有的偏爱新秀，有的则继续忠于好莱坞明星。新面孔带来风险，但也能够极大地节约成本。在社交媒体的推动下，有时出其不意。                © 2015 Twentieth Century Fox Film Corporation                女演员格蕾丝·达夫在莱昂纳多·迪卡普里奥主演的新片《荒野猎人》中的一幕。                                    Steven Meisel                    Miu Miu的新广告片《主观的现实》选用不出名的女演员斯塔茜·马丁（左）和黑莉·...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151213/c13chinaband/" target="nyt-mirror">朝鲜牡丹峰乐团突然取消北京演出返朝</a>
 </h2>
 <p>牡丹峰乐团是金正恩最为喜爱的流行乐团，成员均为年轻苗条的女性，着装性感。乐团原计划将在京举行三场演出，目的是增进两国关系。此事引发外界对中朝关系状态的怀疑。                China Network, via Reuters                周五，成员全部为女性的朝鲜牡丹峰乐团抵达北京。                                    Agence France-Presse — Getty Images                    周六，牡丹峰乐团成员离开位于北京的国家大剧院，之后返回了朝鲜。                   ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151210/c10glaciers/" target="nyt-mirror">中国冰川持续消融，危及亚洲水源供应</a>
 </h2>
 <p>官方报告称60年代以来中国各地冰川表面积减少超10%；冰川所在地区洪水、山体滑坡等灾害频发。冰川消融威胁中国及亚洲水源供应，各国或为争夺水资源产生争端。                Adam Dean for The New York Times                2005到2014年间，中国最大的冰川之一梦柯冰川年平均退缩速度是54英尺。1993到2005年间，其退缩速度是一年26英尺。                                    Adam Dean for The New York Times                    甘肃石包城乡，66...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151210/c10chinadevel/" target="nyt-mirror">巴黎气候峰会上中国哭穷</a>
-</h2>
-<p>中国可以通过其他形式向欠发达国家提供资金，支持其环保项目，但中国仍然拒绝被列为发达国家，以免执行对发达国家制定的更严格的温室气体排放标准。                Jacky Naegelen/Reuters                周三，巴西环境部长伊莎贝拉·特谢拉与中国代表团团长解振华在法国勒布尔热的气候谈判期间出席新闻发布会。                巴黎——上周，国际货币基金组织(IMF)将人民币升入主要货币的行列，与美元、欧元、日元和英镑平齐，中国随之大肆宣扬它成为了世界经济强国之一。而本周，中国却在哭穷。在巴黎东北郊区勒布尔热正在进行的气候谈判正面临一个关键问题，...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
