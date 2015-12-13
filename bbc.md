@@ -21,7 +21,7 @@
 </h2>
 <p>一份针对在美国爱荷华州共和党的支持者所做的最新民调显示，德州联邦参议员克鲁兹领先于特朗普。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_france_exit_poll_fn" target="bbc-mirror">法国选举：极右政党国民阵线“被击溃”</a>
 </h2>
@@ -33,13 +33,13 @@
 </h2>
 <p>中国政府举办南京大屠杀78年的公祭仪式。与此事件直接或间接相关联的日本、中国与台湾等，都不约而同地采取“低调”的方式关注。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151213_nanjing_china_taiwan_japan" target="bbc-mirror">中日台三方对南京大屠杀“低调处理”</a>
 </h2>
 <p>中国政府举办南京大屠杀78年的公祭仪式。与此事件直接或间接相关联的日本、中国与台湾等，都不约而同地采取“低调”的方式关注。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151213_guo_latest" target="bbc-mirror">复星集团：郭广昌协助调查侧重个人方面</a>
 </h2>
