@@ -99,7 +99,7 @@
 德迈齐埃和法国内政部长希望未来允许欧盟外部边界管理署接管一个国家的外部边界，即便在该成员国未做出请求的情况下。德迈齐埃承认："这是很重大的干预。"欧盟委员会将于12月15日提出一项有关欧盟外部边界管理局的决议草案。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HMcL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">澳洲企业尚未生产 商标已在中国遭抢注</a>
 </h2>
@@ -143,7 +143,7 @@
 浦志强是中国知名维权律师，曾参与"艾未未税务案"、"谭作人案"等多起颇受公众关注的案件的辩护工作。他也是呼吁中国实行宪政的《零八宪章》签署者。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HJrj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国有望取缔极右“国家民主党”</a>
 </h2>
