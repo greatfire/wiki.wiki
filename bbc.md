@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_russia_turkey" target="bbc-mirror">俄军舰开火警告土耳其渔船以避免相撞</a>
+</h2>
+<p>俄罗斯表示俄罗斯的一艘军舰在爱琴海为避免相撞向土耳其渔船开火发出警告。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_france_election" target="bbc-mirror">法极右政党国民阵线希望在更多选区获胜</a>
 </h2>
 <p>法国周日（12月13日）开始第二轮地区选举投票，在第一轮选举中获胜的极右翼政党国民阵线希望能在更多地区获胜。</p>
@@ -38,6 +44,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_russia_fire" target="bbc-mirror">俄罗斯一家精神康复诊所大火21人丧生</a>
 </h2>
 <p>大火始于周六（12月12日）深夜，将诊所大楼全部烧毁。现在火灾的原因不明，当局仍在调查。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151213_taiwan_election_tsai_land" target="bbc-mirror">台湾大选：蔡英文对国民党格调问题开炮</a>
+</h2>
+<p>台湾总统选举民调遥遥领先的民进党候选人蔡英文，针对国民党近日指控她炒土地一事开炮，呼吁对手朱立伦应维持国民党格调。</p>
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_paris_cop21_2c" target="bbc-mirror">巴黎承诺： 气温升高上限2摄氏度</a>
 </h2>
 <p>巴黎气候大会达成协议，与会国承诺全球平均气温升幅将不会超过2摄氏度。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_paris_cop21_2c" target="bbc-mirror">气候协议： 气温升高不超2摄氏度</a>
-</h2>
-<p>巴黎气候大会达成协议，与会国承诺全球平均气温升幅将不会超过2摄氏度。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151212_china_korea_performance_cancelled" target="bbc-mirror">牡丹峰乐团突然离京返朝 表演取消</a>
-</h2>
-<p>中韩媒体报道称，朝鲜牡丹峰乐团突然取消原定在北京演出，已全团离京返回平壤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
