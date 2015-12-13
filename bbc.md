@@ -57,7 +57,7 @@
 </h2>
 <p>活动发起人之一王奕凯，在接受BBC中文网记者采访时表示，本次抗议行动最主要是要向政府表达几项诉求，包括修订食品安全法。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151212_euro2016_draw" target="bbc-mirror">2016年欧洲杯举行小组赛抽签仪式</a>
 </h2>
