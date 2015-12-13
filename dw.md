@@ -29,7 +29,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HMfJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘： “多么大又是多么小”</a>
 </h2>
@@ -62,7 +62,7 @@
 [摘编自其它媒体，不代表德国之声观点]</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HMcr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德内政部长：遣返难民存在可能性</a>
 </h2>
