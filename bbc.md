@@ -57,7 +57,7 @@
 </h2>
 <p>台湾总统选举民调遥遥领先的民进党候选人蔡英文，针对国民党近日指控她炒土地一事开炮，呼吁对手朱立伦应维持国民党格调。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_background_climate_deal_summary" target="bbc-mirror">新闻焦点：巴黎气候协议总结</a>
 </h2>
