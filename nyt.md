@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151214/c14yuan/" target="nyt-mirror">人民币汇率将参考一篮子货币，或继续贬值</a>
+</h2>
+<p>在美国经济恢复、美元走强，欧洲、日本等国经济持续疲软的情况下，参考一篮子货币实际上将促使人民币兑美元进一步贬值。此举或影响美联储是否加息的决定。                Rolex Dela Pena/European Pressphoto Agency                人民币进一步贬值的可能性使美联储下周关于是否开始提高短期利率的决定更加复杂化。                                    Adam Dean for The New York Times                    在中国广州买肉。 人民币汇率长久以来都“紧盯”美元。 ...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151213/c13xp-faraday/" target="nyt-mirror">获乐视高管支持，法拉第电动车斥巨资在美建厂</a>
 </h2>
 <p>这家目标与特斯拉竞争的公司尚未推出任何产品，但获得中国互联网企业乐视创始人贾跃亭的支持。法拉第计划最早在2017年上市一款车，或有利于推动美国电动车行业发展。                David Becker/Associated Press                内华达州州长布赖恩·桑多瓦尔宣布，Faraday Future计划在该州建厂。                得到了一位中国企业家支持的电动车公司法拉第未来(Faraday Future)周四表示，将投资10亿美元，在拉斯维加斯郊区建一座占地900英亩的工厂。该公司打算与特斯拉汽车(Tesla Motors)竞争，但尚...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151210/t10bookwarrick/" target="nyt-mirror">一本探究ISIS邪恶起源的新书</a>
 </h2>
 <p>华盛顿邮报记者瓦里克的新书《黑旗》对了解伊斯兰国和其教父扎卡维来说是一个开始。大量美国和约旦的情报人员亲自讲述，是错误消息和不实言论，助长了恐怖主义。                    James Nieves/The New York Times                                                            Department of Defense, via Getty Images                    阿布·穆萨布·扎卡维，伊斯兰国前身组织的创始人。                               ...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151210/c10dalailama4/" target="nyt-mirror">最后的达赖喇嘛？（四）：独立还是自治</a>
-</h2>
-<p>达赖喇嘛和现在的西藏流亡政府都主张走自治而非独立的中间路线。但藏人内部一直有更激进的派别存在。大家都在思考如何面对一个没有达赖喇嘛的未来。（一）暮年的偶像（二）肉体与精神的流亡（三）两个身份尽管仍在寻求他的指引，但想到即将面对一个没有达赖喇嘛的世界，流亡藏人群体还是陷入了一种新的困惑。10年前，为给《纽约时报》做一篇有关不满达赖喇嘛领导的年轻藏人的报道，我曾前往达兰萨拉(Dharamsala)做调查。这些年轻人属于支持西藏独立的传统倡导组织“藏青会”(Tibetan Youth Congress)，该组织有3500名成员。当时，新一代藏族活动人士中最为人知的是诗人丹增尊珠(Tenzin Tsu...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
