@@ -51,7 +51,7 @@
 </h2>
 <p>在中国国防部宣布海军前往南海训练的前一天，台湾内政部长陈威仁主持了太平岛码头及灯塔启用典礼。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_russia_turkey" target="bbc-mirror">俄军舰开火警告土耳其渔船以避免相撞</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>无国界医生(MSF)表示美国空袭他们在阿富汗城市昆都士的诊所打死至少42人，远远超出最初报道的死亡数字。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151213_fifa_club_world_cup" target="bbc-mirror">世俱杯：广州恒大补时绝杀墨西哥美洲进四强</a>
 </h2>
