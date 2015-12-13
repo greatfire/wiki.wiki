@@ -75,7 +75,7 @@
 </h2>
 <p>在巴黎举行的联合国气候大会上，195个国家的代表一致通过一项历史性协议。BBC记者布里格斯为您盘点此次协议的主要内容。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151213_china_japan_nanjing_massacre" target="bbc-mirror">中国第二届南京大屠杀公祭　习近平未出席</a>
 </h2>
