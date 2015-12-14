@@ -27,7 +27,7 @@
 </h2>
 <p>曾经被囚禁在古巴关塔那摩美军基地长达14年之久的一名英国公民最近获释回国。他在接受BBC采访时表示目前不准备对英国政府提出诉讼。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_merkel_refugees" target="bbc-mirror">默克尔：移民危机对欧洲是“历史性的考验”</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>著名律师浦志强被控“煽动民族仇恨罪”、“寻衅滋事罪”的法庭审理周一在北京进行，美国一名外交官到场宣读了声明。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151214_coc_official_check" target="bbc-mirror">大家谈中国：别让迎检耽误了基层干部“主业”</a>
 </h2>
 <p>镇村干部进入年底忙于各类迎检考核，几乎把所有精力都用在迎检上，事必检查，不仅让基层干部疲于应付，还耽误了日常服务群众的工作。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_china_medvedev" target="bbc-mirror">俄罗斯总理梅德韦杰夫展开访华行程</a>
 </h2>
