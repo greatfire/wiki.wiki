@@ -27,7 +27,7 @@
 </h2>
 <p>中国北京法院公示，建议对前铁道部长刘志军、中共重庆市委原书记薄熙来之妻薄谷开来，以及前首富黄光裕予以减刑。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151214_taiwan_sodagreen_concert" target="bbc-mirror">台湾乐团苏打绿“音乐会等级”演唱会落幕</a>
 </h2>
