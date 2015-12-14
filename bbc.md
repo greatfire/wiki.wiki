@@ -39,13 +39,13 @@
 </h2>
 <p>中国政府举办南京大屠杀78年的公祭仪式。与此事件直接或间接相关联的日本、中国与台湾等，都不约而同地采取“低调”的方式关注。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151213_nanjing_china_taiwan_japan" target="bbc-mirror">中日台三方对南京大屠杀“低调处理”</a>
 </h2>
 <p>中国政府举办南京大屠杀78年的公祭仪式。与此事件直接或间接相关联的日本、中国与台湾等，都不约而同地采取“低调”的方式关注。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151213_guo_latest" target="bbc-mirror">复星集团：郭广昌协助调查侧重个人方面</a>
 </h2>
