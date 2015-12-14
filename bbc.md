@@ -39,7 +39,7 @@
 </h2>
 <p>中国互联网巨头阿里巴巴宣布收购香港《南华早报》后，南早集团进一步证实对方出价为20.6亿港元。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_iowa_caucus" target="bbc-mirror">爱荷华州民调：特朗普支持率不及对手</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>法国地区选举第二轮投票结束，出口民意调查显示，极右翼政党国民阵线支持率跌至第三位，未能赢得任何一个地区。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151213_nanjing_china_taiwan_japan" target="bbc-mirror">中日台“低调处理”南京大屠杀纪念日</a>
 </h2>
