@@ -21,7 +21,7 @@
 </h2>
 <p>一份针对在美国爱荷华州共和党的支持者所做的最新民调显示，德州联邦参议员克鲁兹领先于特朗普。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151213_sheeran_social_media" target="bbc-mirror">英伦歌星红发艾德隐退社交媒体</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>法国地区选举第二轮投票结束，出口民意调查显示，极右翼政党国民阵线支持率跌至第三位，未能赢得任何一个地区。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151213_nanjing_china_taiwan_japan" target="bbc-mirror">中日台“低调处理”南京大屠杀纪念日</a>
 </h2>
