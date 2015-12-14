@@ -51,7 +51,7 @@
 </h2>
 <p>俄罗斯总理梅德韦杰夫周一（12月14日）开始访华行程，出席上海合作组织政府首脑会议、中俄政府首脑第20次会议等活动。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_paris_attack_school" target="bbc-mirror">巴黎教师被一自称“伊斯兰国”男子刺伤</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>台湾抽签决定2016年总统大选候选人号次，国民党朱立伦组合抽中1号，民进党蔡英文组合为2号，亲民党宋楚瑜组合为3号。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151214_scmp_alibaba" target="bbc-mirror">南华早报：阿里巴巴出价20.6亿港币收购</a>
 </h2>
