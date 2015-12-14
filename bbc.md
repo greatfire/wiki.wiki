@@ -21,7 +21,7 @@
 </h2>
 <p>镇村干部进入年底忙于各类迎检考核，几乎把所有精力都用在迎检上，事必检查，不仅让基层干部疲于应付，还耽误了日常服务群众的工作。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_china_medvedev" target="bbc-mirror">俄罗斯总理梅德韦杰夫展开访华行程</a>
 </h2>
