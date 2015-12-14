@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_china_reduced_sentence" target="bbc-mirror">北京法院建议对刘志军薄谷开来黄光裕减刑</a>
+</h2>
+<p>中国北京法院公示，建议对前铁道部长刘志军、中共重庆市委原书记薄熙来之妻薄谷开来，以及前首富黄光裕予以减刑。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151214_taiwan_sodagreen_concert" target="bbc-mirror">台湾乐团苏打绿“音乐会等级”演唱会落幕</a>
+</h2>
+<p>台湾乐团“苏打绿”搭配德国交响乐团举行的演唱会落幕，演出全程禁止录音录影，但有观众违规，引来歌手抱怨。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_china_lawyer_trial_ends" target="bbc-mirror">中国维权律师浦志强北京受审　择期宣判</a>
 </h2>
 <p>北京法院结束对中国维权律师浦志强的审讯，择期宣判；警察在法院门外驱赶记者、外交官和声援群众。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_russia_fire" target="bbc-mirror">俄罗斯一家精神康复诊所大火21人丧生</a>
 </h2>
 <p>大火始于周六（12月12日）深夜，将诊所大楼全部烧毁。现在火灾的原因不明，当局仍在调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151213_taiwan_election_tsai_land" target="bbc-mirror">台湾大选：蔡英文对国民党格调问题开炮</a>
-</h2>
-<p>台湾总统选举民调遥遥领先的民进党候选人蔡英文，针对国民党近日指控她炒土地一事开炮，呼吁对手朱立伦应维持国民党格调。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_background_climate_deal_summary" target="bbc-mirror">新闻焦点：巴黎气候协议总结</a>
-</h2>
-<p>在巴黎举行的联合国气候大会上，195个国家的代表一致通过一项历史性协议。BBC记者布里格斯为您盘点此次协议的主要内容。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
