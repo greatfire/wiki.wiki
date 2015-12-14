@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_china_lawyer_trial_ends" target="bbc-mirror">中国维权律师浦志强北京受审　择期宣判</a>
+</h2>
+<p>北京法院结束对中国维权律师浦志强的审讯，择期宣判；警察在法院门外驱赶记者、外交官和声援群众。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_china_tycoon_fosun" target="bbc-mirror">郭广昌现身公司年会　复星国际股价下跌</a>
 </h2>
 <p>来自上海的消息称，上周“失联”的复星集团董事长郭广昌现身复星年度工作会议。集团旗下股份在香港复牌后显著波动。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>英国当红歌星红发艾德宣布，将“告别”社交媒体，因为他过去“是通过屏幕、而不是眼睛看世界”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_france_exit_poll_fn" target="bbc-mirror">法国选举：极右政党国民阵线“被击溃”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_background_climate_deal_summary" target="bbc-mirror">新闻焦点：巴黎气候协议总结</a>
 </h2>
 <p>在巴黎举行的联合国气候大会上，195个国家的代表一致通过一项历史性协议。BBC记者布里格斯为您盘点此次协议的主要内容。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151213_china_japan_nanjing_massacre" target="bbc-mirror">中国第二届南京大屠杀公祭　习近平未出席</a>
-</h2>
-<p>中国第二年举行二战南京大屠杀国定公祭，国家主席习近平并未出席，比首届公祭低调。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
