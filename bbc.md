@@ -51,7 +51,7 @@
 </h2>
 <p>沙特市政选举中，女性第一次参加投票，结果显示，也有女性候选人首次当选市政府议员。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151213_south_china_sea" target="bbc-mirror">两岸南海宣誓主权 美国呼吁化解紧张</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>法国周日（12月13日）开始第二轮地区选举投票，在第一轮选举中获胜的极右翼政党国民阵线希望能在更多地区获胜。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_kunduz" target="bbc-mirror">美空袭阿富汗诊所打死42人高于之前估计</a>
 </h2>
