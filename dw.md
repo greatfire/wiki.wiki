@@ -39,7 +39,7 @@
 由于双方之间的争执分歧不断升级，观察人士担心，在欧联赛（Europa League）中莫斯科火车头和费内巴切（伊斯坦布尔）的比赛现场恐会出现骚乱。根据周一欧足协公布的抽签结果，这两支球队将于2016年2月份在十六分之一决赛中遭遇，并进行两个回合的较量。</p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HNA8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿里巴巴购《南早》　员工关注编采自主</a>
 </h2>
@@ -272,7 +272,7 @@ rechts
 虽然联盟党团内的反对者暂时得到安抚，同为大联合政府成员的社民党却对基民盟的"妥协"颇不以为然。该党副主席施威西格（Manuela Schwesig）对媒体表示，她不确定默克尔的路线是否能在联盟党内部得到足够的支持。她认为，联盟党应该结束围绕难民政策的争执。施威西格还不忘拿出默克尔的知名口号"我们能做到"（Wir schaffen das）评论一番："这么说当然很好听，也很正确，但只有与具体行动联系起来，并致力于此才行。"</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HMs9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾总统候选人抽签定号次 几号胜算大？</a>
 </h2>
