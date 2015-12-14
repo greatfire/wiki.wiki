@@ -30,7 +30,7 @@
 </h2>
 <p>拖延不判，不肯放人，絕對是壞消息[弱]<br><br>RE: 世界媒体关心的，不是哈儿大个子，关心的是中国的法制进程！今天美国、欧盟代表都在现场发表声明。<br><img src="http://ww1.sinaimg.cn/large/aa5cad32gw1eyz1w9g323j20sg0ka781.jpg"></p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3919951909750933" target="freeweibo-mirror">//@陈业文新大都:正其谊而不谋其利，明其道而不计其攻。义人…</a>
 </h2>
