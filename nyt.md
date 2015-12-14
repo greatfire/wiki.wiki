@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151214/t14best-movies/" target="nyt-mirror">2015年时报影评人心中的最佳电影</a>
+</h2>
+<p>纽约今年上映900多部电影，许多因缺乏观众而来去匆匆。大制片公司和独立公司都有垃圾制作，但和往常一样，也不乏有价值的作品。时报影评人分享了今年最喜欢的影片。                Clockwise from top left: Aidan Monaghan/Twentieth Century Fox Film; Wilson Webb/The Weinstein Company; Jasin Boland/Warner Bros. Pictures; Jaap Buitendijk/DreamWorks and Twentieth Century Fox Film; Disney/P...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20151214/t14well-online/" target="nyt-mirror">人狗之间的网络速配</a>
 </h2>
 <p>宠物已纳入共享经济。美国出现了一些APP，为爱狗人士创建一个社区，在那些没有狗却渴望狗狗陪伴的人与暂时无人照顾的狗狗们之间牵线搭桥。英国和爱尔兰也出现类似服务。                Elizabeth D. Herman for The New York Times                珍妮弗·乔利(Jennifer Jolly)和她的女儿叶涅瓦·图拉吉安(Jeneva Toolajian)带着8个月大的法国斗牛犬皮克尔斯在她们位于加利福尼亚州奥克兰市的家园附近散步。                                    Elizabeth D. Herma...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20151213/t13newfaces/" target="nyt-mirror">时尚广告启用新面孔的玄机</a>
 </h2>
 <p>近年来，时尚品牌在选择代言人时愈发分化，有的偏爱新秀，有的则继续忠于好莱坞明星。新面孔带来风险，但也能够极大地节约成本。在社交媒体的推动下，有时出其不意。                © 2015 Twentieth Century Fox Film Corporation                女演员格蕾丝·达夫在莱昂纳多·迪卡普里奥主演的新片《荒野猎人》中的一幕。                                    Steven Meisel                    Miu Miu的新广告片《主观的现实》选用不出名的女演员斯塔茜·马丁（左）和黑莉·...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151213/c13chinaband/" target="nyt-mirror">朝鲜牡丹峰乐团突然取消北京演出返朝</a>
-</h2>
-<p>牡丹峰乐团是金正恩最为喜爱的流行乐团，成员均为年轻苗条的女性，着装性感。乐团原计划将在京举行三场演出，目的是增进两国关系。此事引发外界对中朝关系状态的怀疑。                China Network, via Reuters                周五，成员全部为女性的朝鲜牡丹峰乐团抵达北京。                                    Agence France-Presse — Getty Images                    周六，牡丹峰乐团成员离开位于北京的国家大剧院，之后返回了朝鲜。                   ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
