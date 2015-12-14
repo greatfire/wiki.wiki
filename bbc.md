@@ -27,7 +27,7 @@
 </h2>
 <p>台湾抽签决定2016年总统大选候选人号次，国民党朱立伦组合抽中1号，民进党蔡英文组合为2号，亲民党宋楚瑜组合为3号。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151214_scmp_alibaba" target="bbc-mirror">南华早报：阿里巴巴出价20.6亿港币收购</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>沙特市政选举中，女性第一次参加投票，结果显示，也有女性候选人首次当选市政府议员。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151213_south_china_sea" target="bbc-mirror">两岸南海宣誓主权 美国呼吁化解紧张</a>
 </h2>
