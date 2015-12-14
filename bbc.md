@@ -27,7 +27,7 @@
 </h2>
 <p>澳大利亚警方今年5月在墨尔本一次突袭行动中逮捕的一名少年对恐怖主义指控认罪。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_australia_nurofen" target="bbc-mirror">澳洲法院因“误导”裁定布洛芬特定止痛药下架</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>BBC中文网记者子川请俄罗斯铁路公司副总裁以及各界专家谈高铁的经济影响与政治影意义。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_china_reduced_sentence" target="bbc-mirror">北京高院裁定谷开来刘志军减为无期徒刑</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>中国互联网巨头阿里巴巴宣布收购香港《南华早报》后，南早集团进一步证实对方出价为20.6亿港元。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_iowa_caucus" target="bbc-mirror">爱荷华州民调：特朗普支持率不及对手</a>
 </h2>
