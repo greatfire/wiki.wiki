@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151214_uk_cut_migration" target="bbc-mirror">英外相：将为削减移民数量听取不同方案</a>
+</h2>
+<p>英国为限制欧盟移民数量而改革福利制度在欧盟受到反对，英国外交大臣哈蒙德称，英国愿意为达到这一目标，听取各方意见。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_argentine_bus_crash" target="bbc-mirror">阿根廷一辆大客车坠河谷41名警察丧生</a>
 </h2>
 <p>阿根廷西北部萨尔塔省发生一起重大交通事故，一辆满载警察的客车冲出公路桥坠入河谷，造成车上至少41人死亡。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>俄罗斯总理梅德韦杰夫周一（12月14日）开始访华行程，出席上海合作组织政府首脑会议、中俄政府首脑第20次会议等活动。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_paris_attack_school" target="bbc-mirror">巴黎教师被一自称“伊斯兰国”男子刺伤</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_china_reduced_sentence" target="bbc-mirror">北京高院裁定谷开来刘志军减为无期徒刑</a>
 </h2>
 <p>中国北京法院公示，对前铁道部长刘志军、中共重庆市委原书记薄熙来之妻薄谷开来，以及前首富黄光裕予以减刑。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_china_reduced_sentence" target="bbc-mirror">北京法院建议对刘志军薄谷开来黄光裕减刑</a>
-</h2>
-<p>中国北京法院公示，建议对前铁道部长刘志军、中共重庆市委原书记薄熙来之妻薄谷开来，以及前首富黄光裕予以减刑。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
