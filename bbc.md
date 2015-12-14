@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_world_teacher_attack_invented" target="bbc-mirror">巴黎被刺教师承认暴力袭击属自我编造</a>
+</h2>
+<p>法国检方说，此前自称在学校课堂里被一名喊着“伊斯兰国”的男子刺伤的教师承认，这是他自己编造的故事。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151214_aamer" target="bbc-mirror">被囚关塔那摩英国男子“无意起诉政府”</a>
 </h2>
 <p>曾经被囚禁在古巴关塔那摩美军基地长达14年之久的一名英国公民最近获释回国。他在接受BBC采访时表示目前不准备对英国政府提出诉讼。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>德国总理默克尔说目前的移民危机对欧洲是“历史性的考验”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_vietnam_party_plenary" target="bbc-mirror">越共中央全会召开推选政治局委员候选人</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>大地震后，尼泊尔满目疮痍。现在，许多家庭的顶梁柱面临两难选择：走了，谁来重建家园？留下，怎么挣钱养家？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151214_vid_china_lawyer_trial_journalists" target="bbc-mirror">视频：北京警察驱赶采访浦志强案记者</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>台湾乐团“苏打绿”搭配德国交响乐团举行的演唱会落幕，演出全程禁止录音录影，但有观众违规，引来歌手抱怨。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_china_lawyer_trial_ends" target="bbc-mirror">中国维权律师浦志强北京受审　择期宣判</a>
-</h2>
-<p>北京法院结束对中国维权律师浦志强的审讯，择期宣判；警察在法院门外驱赶记者、外交官和声援群众。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
