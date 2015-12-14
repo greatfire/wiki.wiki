@@ -33,7 +33,7 @@
 </h2>
 <p>12月14日越南共产党第11届中央委员会第13次会议在河内开幕，会议的主要议题是选出新的中央委员会委员和政治局委员的候选人。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151214_press_southchinasea" target="bbc-mirror">英媒：西沙油库·民营地震·美女乐团</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>日本首相安倍晋三在刚结束的印度访问中，正式取得了建设印度高速铁道的协议，这是日本在两个月前与中国竞争印尼高铁计划失败后，成功夺取了更重大的印度市场。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_australia_teen_guilty" target="bbc-mirror">澳大利亚17岁少年承认恐怖罪行</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>北京法院开庭审讯中国维权律师浦志强，警察在法院门外驱赶包括BBC采访队在内的境外记者、外交官和声援群众。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_russia_china_high_speed_railway_3" target="bbc-mirror">聚焦“莫斯科—喀山”高铁：经济与政治意义</a>
 </h2>
