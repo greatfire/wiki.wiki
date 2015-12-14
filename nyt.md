@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151214/c14iht-edodgaard/" target="nyt-mirror">南海灰色地带的危险游戏</a>
+</h2>
+<p>中国对南海的主权主张故意使用含糊的措辞，其他国家就无法断定中国打算什么时间、在哪里运用武力，于是加剧了冲突的可能性。                Bratislav Milenkovic                                哥本哈根——今年10月，在中国军方与其他国家举行年度对话的香山论坛上，北京军事科学院的姚云竹少将在发表讲话时问道：军事化意味着什么？美国担忧，中国在南海造岛的行动会加剧国际间的紧张，她的问题是在回应这种担忧。姚云竹提出的问题颇有道理。既然美国是亚洲水域主导的军事力量，为什么单单把中国列出来当做恶人？美国在亚太地区维持着海军存在，并与许多地区国家开...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151214/c14france/" target="nyt-mirror">法国地方选举：极右政党遭遇大逆转全面落败</a>
 </h2>
 <p>执政党和主流右翼政党联合阻击下，首轮投票领跑的国民阵线在次轮惨败。领袖勒庞本人也在其选区意外失利。巴黎恐袭事件后，勒庞和国民阵线的支持率一度剧增。                Loic Venance/Agence France-Presse — Getty Images                周日，社会党支持者等待巴黎大区的选举结果。                                    Yves Herman/Reuters                    国民阵线的领袖马琳·勒庞在周日发表了一个让步的演说。                    巴黎——基...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151213/t13singapore/" target="nyt-mirror">新加坡国家美术馆背后的艺术野心</a>
 </h2>
 <p>新加坡自1965年独立之际，便开始收藏东南亚艺术品，随着新加坡国家美术馆的开放，这部分国家收藏终于有了一个永久展示空间。新加坡也希望藉此洗刷“文化沙漠”的声誉。                Mohd Fyrol/Agence France-Presse — Getty Images                新近修缮完毕的新加坡国家美术馆的展览追溯自19世纪中期至今东南亚的文化与艺术变革。                                    Collection of National Gallery Singapore/National Heritage Board ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20151213/t13newfaces/" target="nyt-mirror">时尚广告启用新面孔的玄机</a>
-</h2>
-<p>近年来，时尚品牌在选择代言人时愈发分化，有的偏爱新秀，有的则继续忠于好莱坞明星。新面孔带来风险，但也能够极大地节约成本。在社交媒体的推动下，有时出其不意。                © 2015 Twentieth Century Fox Film Corporation                女演员格蕾丝·达夫在莱昂纳多·迪卡普里奥主演的新片《荒野猎人》中的一幕。                                    Steven Meisel                    Miu Miu的新广告片《主观的现实》选用不出名的女演员斯塔茜·马丁（左）和黑莉·...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
