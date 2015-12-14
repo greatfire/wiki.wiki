@@ -27,7 +27,7 @@
 </h2>
 <p>阿根廷西北部萨尔塔省发生一起重大交通事故，一辆满载警察的客车冲出公路桥坠入河谷，造成车上至少41人死亡。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_world_teacher_attack_invented" target="bbc-mirror">巴黎被刺教师承认暴力袭击属自我编造</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>澳大利亚一家法院表示，布洛芬（Nurofen）止痛药的英国制造商误导消费者，要求几种特定布洛芬产品下架。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151214_vd_us_diplomat_puzhiqiang" target="bbc-mirror">浦志强案：法庭外美外交官发表声明</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>警方透露，这名教师的喉咙侧面被刺。此案发生在当地时间早晨7点10分（即格林尼治标准时间早晨6点10分），他当时正在Jean-Perrin d'Aubervilliers学校备课。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/12/151214_cr_venezuela_china_investment" target="bbc-mirror">点评中国：中国为什么总要做冤大头？</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>大地震后，尼泊尔满目疮痍。现在，许多家庭的顶梁柱面临两难选择：走了，谁来重建家园？留下，怎么挣钱养家？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151214_vid_china_lawyer_trial_journalists" target="bbc-mirror">视频：北京警察驱赶采访浦志强案记者</a>
 </h2>
