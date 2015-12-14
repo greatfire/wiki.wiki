@@ -63,7 +63,7 @@
 </h2>
 <p>德国总理默克尔说目前的移民危机对欧洲是“历史性的考验”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_vietnam_party_plenary" target="bbc-mirror">越共中央全会召开推选政治局委员候选人</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>澳大利亚一家法院表示，布洛芬（Nurofen）止痛药的英国制造商误导消费者，要求几种特定布洛芬产品下架。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151214_vd_us_diplomat_puzhiqiang" target="bbc-mirror">浦志强案：法庭外美外交官发表声明</a>
 </h2>
