@@ -39,7 +39,7 @@
 </h2>
 <p>阿根廷西北部萨尔塔省发生一起重大交通事故，一辆满载警察的客车冲出公路桥坠入河谷，造成车上至少41人死亡。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_world_teacher_attack_invented" target="bbc-mirror">巴黎被刺教师承认暴力袭击属自我编造</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>澳大利亚一家法院表示，布洛芬（Nurofen）止痛药的英国制造商误导消费者，要求几种特定布洛芬产品下架。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151214_vd_us_diplomat_puzhiqiang" target="bbc-mirror">浦志强案：法庭外美外交官发表声明</a>
 </h2>
