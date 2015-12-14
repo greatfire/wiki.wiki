@@ -69,7 +69,7 @@
 </h2>
 <p>委内瑞拉选举委员会2015年12月7日凌晨宣布，反对党联盟赢得多数席位。目前执政的统一社会党十几年来保持着与中国的良好关系。而反对党联盟上台后，两国之间的关系可能面临重新调整。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151214_fooc_leaving_nepal" target="bbc-mirror">记者来鸿：男人的心痛—出国还是留下？</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>台湾抽签决定2016年总统大选候选人号次，国民党朱立伦组合抽中1号，民进党蔡英文组合为2号，亲民党宋楚瑜组合为3号。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151214_scmp_alibaba" target="bbc-mirror">南华早报：阿里巴巴出价20.6亿港币收购</a>
 </h2>
