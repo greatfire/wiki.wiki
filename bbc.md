@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_china_medvedev" target="bbc-mirror">俄罗斯总理梅德韦杰夫展开访华行程</a>
+</h2>
+<p>俄罗斯总理梅德韦杰夫周一（12月14日）开始访华行程，出席上海合作组织政府首脑会议、中俄政府首脑第20次会议等活动。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_paris_attack_school" target="bbc-mirror">巴黎教师被一自称“伊斯兰国”男子刺伤</a>
 </h2>
 <p>警方透露，这名教师的喉咙侧面被刺。此案发生在当地时间早晨7点10分（即格林尼治标准时间早晨6点10分），他当时正在Jean-Perrin d'Aubervilliers学校备课。</p>
@@ -50,6 +56,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_russia_china_high_speed_railway_3" target="bbc-mirror">聚焦“莫斯科—喀山”高铁：经济与政治意义</a>
 </h2>
 <p>BBC中文网记者子川请俄罗斯铁路公司副总裁以及各界专家谈高铁的经济影响与政治影意义。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_china_reduced_sentence" target="bbc-mirror">北京高院裁定谷开来刘志军减为无期徒刑</a>
+</h2>
+<p>中国北京法院公示，对前铁道部长刘志军、中共重庆市委原书记薄熙来之妻薄谷开来，以及前首富黄光裕予以减刑。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151213_guo_latest" target="bbc-mirror">复星集团：郭广昌协助调查侧重个人方面</a>
 </h2>
 <p>在复星集团董事长郭广昌协助调查之后，该集团的总裁和副董事长在记者会上表示，目前是在正常工作状态，并非危机状态。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_saudi_women_councillor" target="bbc-mirror">沙特阿拉伯女性首次当选市政议员</a>
-</h2>
-<p>沙特市政选举中，女性第一次参加投票，结果显示，也有女性候选人首次当选市政府议员。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151213_south_china_sea" target="bbc-mirror">两岸南海宣誓主权 美国呼吁化解紧张</a>
-</h2>
-<p>在中国国防部宣布海军前往南海训练的前一天，台湾内政部长陈威仁主持了太平岛码头及灯塔启用典礼。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
