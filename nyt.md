@@ -32,7 +32,7 @@
 </h2>
 <p>作为宗教色彩浓厚的保守君主制国家，沙特举行首次允许女性投票和竞选的选举，十多名女性在地方议会赢得席位。尽管职权有限，这仍被视为该国女性参与公共事务的里程碑。                Ahmed Yosri/European Pressphoto Agency                在周六举行的沙特市政选举中，该国女性在利雅得的一处投票站投票。                沙特阿拉伯利雅得——官方周日表示，在沙特阿拉伯举行的第一次允许女性参加投票和竞选公职的选举中，有十多名女性在不同地区的地方议会中赢得席位。这一举动被一些人称赞为这个宗教色彩浓厚的保守君主制国家在允许女性参与公共...</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151214/cc14kato/" target="nyt-mirror">日本所希望看到的台湾情势</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>在美国经济恢复、美元走强，欧洲、日本等国经济持续疲软的情况下，参考一篮子货币实际上将促使人民币兑美元进一步贬值。此举或影响美联储是否加息的决定。                Rolex Dela Pena/European Pressphoto Agency                人民币进一步贬值的可能性使美联储下周关于是否开始提高短期利率的决定更加复杂化。                                    Adam Dean for The New York Times                    在中国广州买肉。 人民币汇率长久以来都“紧盯”美元。 ...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151213/c13xp-faraday/" target="nyt-mirror">获乐视高管支持，法拉第电动车斥巨资在美建厂</a>
 </h2>
