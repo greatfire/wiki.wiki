@@ -51,7 +51,7 @@
 </h2>
 <p>BBC中文网记者子川请俄罗斯铁路公司副总裁以及各界专家谈高铁的经济影响与政治影意义。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_china_reduced_sentence" target="bbc-mirror">北京法院建议对刘志军薄谷开来黄光裕减刑</a>
 </h2>
