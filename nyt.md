@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151215/c15lawyer/" target="nyt-mirror">人权律师浦志强在京受审，中外支持者声援</a>
+</h2>
+<p>北京二中院周一闭门审理了知名人权律师浦志强因言获罪一案。浦志强支持者在法院门外聚集，一些抗议者被警察带走。浦志强曾发表政治言论，并因参与纪念六四活动被捕。                Fred Dufour/Agence France-Presse — Getty Images                周一，人权律师浦志强的支持者在北京二中院附近聚集抗议。                 北京——周一，中国最著名的人权律师之一在法庭受审，罪名与他在一个类似Twitter的服务上发的七个帖子有关。这是共产党压制政治异见人士、对敢于质疑官方政策和行动的维权律师严加控制的最新尝试。现年50岁...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151115/t15groupies/" target="nyt-mirror">历史上那些骨肉皮：从性符号到时尚偶像</a>
 </h2>
 <p>曾几何时，“骨肉皮”被称作是俯首帖耳的放荡女人。而如今，积极展现性魅力已渗入主流文化；她们则摇身一变成为时尚偶像、嬉皮华丽风先驱。这些女人真面貌是怎样的？                Baron Wolman                骨肉皮乐队“G.T.O.”的成员帕米拉·德斯·巴里斯                                                                                                Anna Webber/WireImage                    巴戎·沃尔曼。         ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151207/c13dalailama5/" target="nyt-mirror">最后的达赖喇嘛（五）：名存实亡？</a>
 </h2>
 <p>对达赖喇嘛来说，西藏已不仅是一个地理和政治实体，而是一个崇高理想。实现这个理想不需要主权。他甚至不在乎达赖喇嘛制度是否名存实亡，“既然不需要了，那就废除它。”                Photo illustration by Mauricio Alejo for The New York Times. Stylist: Karla Muso.                                （一）暮年的偶像（二）肉体与精神的流亡（三）两个身份（四）独立还是自治我第一次见丹增曲杰（Tenzin Choegyal，缩写为TC）是在今年2月，当时是在达赖喇嘛的公开演讲现场。他在...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151213/t13singapore/" target="nyt-mirror">新加坡国家美术馆背后的艺术野心</a>
-</h2>
-<p>新加坡自1965年独立之际，便开始收藏东南亚艺术品，随着新加坡国家美术馆的开放，这部分国家收藏终于有了一个永久展示空间。新加坡也希望藉此洗刷“文化沙漠”的声誉。                Mohd Fyrol/Agence France-Presse — Getty Images                新近修缮完毕的新加坡国家美术馆的展览追溯自19世纪中期至今东南亚的文化与艺术变革。                                    Collection of National Gallery Singapore/National Heritage Board ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
