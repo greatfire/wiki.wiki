@@ -98,7 +98,7 @@
 </h2>
 <p>此前的协议基本未对发展中国家做出减排要求，协议促成的最理想的减排规模不足以控避免升温2度，但温室气体排放增长趋势将得到遏制，并可能最终下降。                Pool photo by Mandel Ngan                周五，法国勒布尔热，美国国务卿克里和联合国秘书长潘基文参加会议。                                    Jacky Naegelen/Reuters                    马绍尔群岛外交部长托尼·德布鲁姆（左）等“雄心联盟”的代表佩戴着风干的椰子树叶制作的徽章。这是马绍尔群岛的象征。       ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151211/c11db-fosun/" target="nyt-mirror">复星集团董事长郭广昌失踪，疑被警方带走</a>
 </h2>
