@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151214_coc_official_check" target="bbc-mirror">大家谈中国：别让迎检耽误了基层干部“主业”</a>
+</h2>
+<p>镇村干部进入年底忙于各类迎检考核，几乎把所有精力都用在迎检上，事必检查，不仅让基层干部疲于应付，还耽误了日常服务群众的工作。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_paris_attack_school" target="bbc-mirror">巴黎教师被一自称“伊斯兰国”男子刺伤</a>
 </h2>
 <p>警方透露，这名教师的喉咙侧面被刺。此案发生在当地时间早晨7点10分（即格林尼治标准时间早晨6点10分），他当时正在Jean-Perrin d'Aubervilliers学校备课。</p>
@@ -81,13 +87,13 @@
 </h2>
 <p>中国互联网巨头阿里巴巴宣布收购香港《南华早报》后，南早集团进一步证实对方出价为20.6亿港元。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_iowa_caucus" target="bbc-mirror">爱荷华州民调：特朗普支持率不及对手</a>
 </h2>
 <p>一份针对在美国爱荷华州共和党的支持者所做的最新民调显示，德州联邦参议员克鲁兹领先于特朗普。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151213_sheeran_social_media" target="bbc-mirror">英伦歌星红发艾德隐退社交媒体</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151213_south_china_sea" target="bbc-mirror">两岸南海宣誓主权 美国呼吁化解紧张</a>
 </h2>
 <p>在中国国防部宣布海军前往南海训练的前一天，台湾内政部长陈威仁主持了太平岛码头及灯塔启用典礼。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_russia_turkey" target="bbc-mirror">俄军舰开火警告土耳其渔船以避免相撞</a>
-</h2>
-<p>俄罗斯表示俄罗斯的一艘军舰在爱琴海为避免相撞向土耳其渔船开火发出警告。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
