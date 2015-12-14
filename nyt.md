@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151214/c14heng/" target="nyt-mirror">北京的“毒肺”（漫画）</a>
+</h2>
+<p>浓重雾霾最近几周频繁笼罩北京，空气质量达到“非常不健康”甚至有毒害的水平。北方空气污染大部分来自工业燃煤及机动车尾气排放。                Heng                                12月7日，因有毒空气袭来，北京启动“红色预警”，迫使学校停课，工厂停产。相关文章:纽约时报中文网 国际纵览...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151214/c14bits-xiaomi/" target="nyt-mirror">小米瞄准非洲市场，进一步国际化</a>
 </h2>
 <p>Google前总裁雨果·巴拉2013年加入小米，负责国际业务。他在采访中透露，非洲成为小米国际化的新目标。小米还将继续扩展产品线，谋求手机产品外的国际合作。                Anindito Mukherjee/Reuters                雨果·巴拉(Hugo Barra)以国际业务副总裁的身份加入中国智能手机公司小米。                北京——2013年，中国的智能手机公司小米聘用了在巴西出生，毕业于美国麻省理工学院的Google前任资深总裁雨果·巴拉(Hugo Barra)。巴拉以国际业务副总裁的身份加入小米，被视作这家成立于2010年，正经历...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151211/c11china/" target="nyt-mirror">红色预警之后，中国官员该做些什么？</a>
 </h2>
 <p>北京本周首次启动空气污染红色预警。虽然政府在环境透明度方面的进步让民众受益，但预警仅是权宜之计。对监管制度进行更广泛的改革才能永久性地解决问题，兑现治霾承诺。                Kevin Frayer/Getty Images                北京政府启动空气污染红色预警之后，口罩和空气净化器销量飙升。                                    Kevin Frayer/Getty Images                    北京郊区的一家燃煤火电厂。工业用煤是中国快速经济发展中的重要组成部分，但也同时造成了空气污染。      ...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151211/c11india/" target="nyt-mirror">印度深陷环境危机，坚持先脱贫再治理污染</a>
-</h2>
-<p>印度是最易受到气候变暖冲击的国家之一，近年饱受污染、洪灾等问题困扰。但在气候大会上，印度强调将以脱贫为首要目标，称发达国家应在气候变化解决方案中承担更多义务。                Anindito Mukherjee/Reuters                在印度钦奈的居民称，污水和洪水混杂在一起，而在暴雨导致洪水泛滥后，人们也不敢再待在室内。                                    Serena De Sanctis for The New York Times                    孟买的沙逊码头，科学家在码头附近追踪水温的变化...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
