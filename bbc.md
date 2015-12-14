@@ -75,7 +75,7 @@
 </h2>
 <p>英国当红歌星红发艾德宣布，将“告别”社交媒体，因为他过去“是通过屏幕、而不是眼睛看世界”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_france_exit_poll_fn" target="bbc-mirror">法国选举：极右政党国民阵线“被击溃”</a>
 </h2>

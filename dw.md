@@ -17,6 +17,171 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HMsr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔妥协 基民盟致力“减少”难民</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）经过一番"讨价还价"后，基民盟主席团在周日晚间终于就本次全代会的基调报告达成一致，其中至为关键的措辞是，基民盟决心"通过有效措施明显减少庇护申请者和难民数量"，"目前规模的（难民）涌入如果持续下去，即便德国这样的国家也会不堪重负"。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%86%85%E6%94%BF%E9%83%A8%E9%95%BF%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91%E5%AD%98%E5%9C%A8%E5%8F%AF%E8%83%BD%E6%80%A7/a-18914889" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德内政部长：遣返难民存在可能性</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国内政部长德迈齐埃表示，不排除未来在边境处遣返难民的可能性。下周一，基民盟将举行党代会，难民政策将是中心议题。 (13.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/2015%E5%BE%B7%E8%AF%AD%E5%B9%B4%E5%BA%A6%E7%83%AD%E8%AF%8D%E9%9A%BE%E6%B0%91/a-18911983" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">2015德语年度热词——“难民”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>“难民”（Flüchtlinge）成为德语学会选出的年度热词，因为它代表着今年最为重要的一个话题。评审团从2500个词条中选出了10个最热门的概念。 (11.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E5%BD%93%E9%80%89%E6%97%B6%E4%BB%A3%E5%91%A8%E5%88%8A%E5%B9%B4%E5%BA%A6%E9%A3%8E%E4%BA%91%E4%BA%BA%E7%89%A9/a-18906472" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔当选《时代》周刊年度风云人物</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国总理默克尔被美国《时代》杂志评选为年度风云人物，成为30年来第一个获此头衔的女性。主办刊物认为，她在诸多重大危机处理上的显示出领导风范。
+(09.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E6%89%A7%E6%94%BF%E5%85%9A%E5%B0%86%E5%AF%B9%E9%BB%98%E5%85%8B%E5%B0%94%E7%9A%84%E9%9A%BE%E6%B0%91%E6%94%BF%E7%AD%96%E8%A1%A8%E5%86%B3/a-18898197" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德执政党将对默克尔的难民政策表决</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国总理默克尔计划让她领导的党派基民盟对政府目前的难民政策投票表态。在基民盟本月中召开党代会前，德国政界关于难民问题的争论将继续。 (06.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E5%B0%86%E9%9A%BE%E6%B0%91%E6%8B%92%E4%B9%8B%E9%97%A8%E5%A4%96%E4%B8%8D%E8%83%BD%E8%A7%A3%E5%86%B3%E9%97%AE%E9%A2%98/a-18877520" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0"> 默克尔：将难民拒之门外不能解决问题</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>最近几天，反对党对默克尔难民政策的赞扬声似乎多于她所在的联盟党。尽管如此，默克尔仍然坚持其立场。
+(26.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>这被视为基民盟高层，尤其是默克尔面对党内反对意见所作出的妥协举动。不过，基民盟的姐妹党、执政伙伴基社盟以及部分基民盟成员所要求的"设立全国难民接纳数量上限"并没有写入基调报告中。</p>
+<p>
+目前看来，这一妥协方案基本得到了反对方的接受。此前数周，包括基民盟籍的萨克森-安哈尔特州州长哈瑟罗夫（Reiner Haseloff）、基民盟内部的青年团体都持续不断地对默克尔的难民政策提出批评。而周日晚间"妥协"消息传出后，基民盟青年团已经撤回了要求设立难民上限的申请。基社盟方面也对现有结果表示满意，该党秘书长朔伊尔（Andreas Scheuer）对《帕绍新报》表示："基民盟以此向基民盟迈出了重要而正确的一步"，现在必须将这一政策加以"有效、迅速的实施"。</p>
+<p>
+而默克尔本人在接受德国电视一台访问时尽管依然表示："我们找到了一条符合我初衷的路线。"但她同时坦陈，目前基调报告中的相关表述也顾及到民众的忧虑，并明确提出将显著减少难民接纳数量。默克尔同时强调，文件中没有使用"限制"（begrenzen）一词，而是"减少"（reduzieren）。当被问到，她是否预计在周一召开的党代会上因为"难民政策"受到与会代表的"教训"时，默克尔表示并不这样认为。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18915881/18820153" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18820153_401,00.jpg" alt="Flüchtlinge an der deutsch-österreichischen Grenze" title="抵达德国奥地利边界的难民（资料图片）"></a>
+<p>抵达德国奥地利边界的难民（资料图片）</p>
+</div>
+<p>联邦议院基民盟和基社盟联盟党团主席考德尔（Volker Kauder）对德新社表示，默克尔将因此而在全代会上得到更多支持。一些此前对默克尔的难民政策持批评态度者也在周日表达类似观点。</p>
+<p>
+基民盟秘书长陶贝尔（Peter Tauber）预计，本党的难民政策将在卡尔斯鲁厄大会上得到决大多数代表的支持。他对媒体表示，估计本次大会的基调报告能够以超过四分之三支持率通过。在此前召开的社民党全代会上，该党主席加布里尔仅以74.3%的支持率当选连任。普遍认为，这是社民党员对加布里尔的一记"警告"。当有记者问道，对于基民盟而言，如果以相同支持率通过基调报告是否能够令人满意时，陶贝尔乘机嘲笑了一番执政伙伴社民党："基民盟人不应该向社民党人看齐。那不是我们的飞行高度。"</p>
+<p>
+<b>泽霍费尔紧盯"难民议题"</b></p>
+<p>
+基社盟主席泽霍费尔将在周二前往卡尔斯鲁厄出席基民盟代表大会，并作为嘉宾发表演说。他此前宣布，限制难民数量将会是其演说的"中心，甚至唯一主题"。</p>
+<p>
+泽霍费尔强调，该议题是民众最为关心的话题，同时也将对基民盟和基社盟的政治未来起到极为重要的影响。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18915881/18909630" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18909630_401,00.jpg" alt="CDU Obergrenze für Flüchtlinge" title="泽霍费尔在难民问题上对默克尔一再发难（资料图片）"></a>
+<p>泽霍费尔在难民问题上对默克尔一再发难（资料图片）</p>
+</div>
+<p>基民盟籍的黑森州州长布菲耶（Volker Bouffier）表示，该党主席团所达成的妥协为周一的会议打下"一个非常良好的基础"。他在接受互联网视频采访时表示，基民盟在文件中确定，将竭尽全力在德国和欧洲层面减少难民数量。布菲耶说道："我们知道这并不容易，但是我们决心将其实现"。</p>
+<p>
+虽然联盟党团内的反对者暂时得到安抚，同为大联合政府成员的社民党却对基民盟的"妥协"颇不以为然。该党副主席施威西格（Manuela Schwesig）对媒体表示，她不确定默克尔的路线是否能在联盟党内部得到足够的支持。她认为，联盟党应该结束围绕难民政策的争执。施威西格还不忘拿出默克尔的知名口号"我们能做到"（Wir schaffen das）评论一番："这么说当然很好听，也很正确，但只有与具体行动联系起来，并致力于此才行。"</p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HMs9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾总统候选人抽签定号次 几号胜算大？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）台湾中央选举委员会周一举行第14任总统、副总统候选人姓名号次抽签仪式。周一上午，国民党秘书长李四川、亲民党副主席张昭雄和民进党竞选总部执行总干事林锡耀分别代表政党参选人抽签决定总统大选号次。依照抽签结果，国民党正、副总统参选人朱立伦和王如玄抽中1号，民进党的蔡英文及陈建仁为2号，亲民党宋楚瑜及徐欣莹是3号，三组阵营都对抽到的号次表示满意。</p>
+<p>
+依照往例，台湾政党在抽签决定顺序后会想出与号次相符的竞选口号。民进党竞选团队在抽中2号后，随即发表竞选口号"英仁双全，台湾向前"。国民党参选人朱立伦的竞选口号"One Taiwan"则与号次不谋而合。代表抽签的李四川相当满意地表示："朱立伦第一，台湾第一，我们One Taiwan，台湾就是力量。"亲民党支持者则喊出"勇冠三军宋莹配"、"三号投宋莹，台湾一定赢"等口号。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18915837/18915883" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18915883_401,00.jpg" alt="Taiwan Präsidentschaftswahl Kandidaten Tsai Ing-wen und Chen Chien-jen" title="民进党在确定号次后，公布英仁双全，台湾向前的新口号"></a>
+<p>民进党在确定号次后，公布"英仁双全，台湾向前"的新口号</p>
+</div> <p>
+各参选人的支持者在抽签结果确定后，也纷纷在网上发表支持言论。例如朱立伦的支持者就高喊"团结一致、一马当先"，而蔡英文的脸书上则有支持者指出，"这几年都是二号才会当选"。事实上，回顾过去五届台湾总统直选，2号参选人当选的几率确实占了六成，包括1996年的李登辉和连战，2008年时的马英九与萧万长，以及2012年的马英九与吴敦义，都是抽中2号。两次胜选的台湾前总统陈水扁则分别抽过5号和1号。</p>
+<p>
+台湾媒体则注意到此次抽签结果的巧合，即候选人号次与其参选次数相同。一号朱立伦是首次参选，蔡英文和宋楚瑜则分别角逐总统宝座两次和三次。无论如何，亲民党党副主席张昭雄在抽签仪式后表示："领导人的态度，只有讲空泛的口号，没有愿景是没有用的，是真正能够知道台湾问题之所在。"</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18915837/18915888" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18915888_404,00.jpg" alt="Taiwan Präsidentschaftswahl Kandidat James Soong" title="亲民党主席宋楚瑜是第三次投入台湾总统选举"></a>
+<p>亲民党主席宋楚瑜是第三次投入台湾总统选举</p>
+</div>
+<p>台湾即将在2016年1月16日举行第14任总统、副总统选举。在此之前将分别于12月25日、12月30日和1月8日举行3场总统候选人电视政见发表会，并于1月4日举办副总统候选人电视政见发表会。</p>
+<p>
+根据民意调查机构"台湾指标民调"周一发布的最新调查结果，"英仁配"的支持率依旧领先达46.1%，16.1%受访者支持"朱玄配"，"宋莹配"的支持度则为9.1%，12.4%受访者不投票或投废票，16.3%未明确表态。</p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HMsZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">研究：全球军火销售小幅回落</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）全球100个大军工企业的销售额已连续第四年下降。斯德哥尔摩和平研究所的报告指出，这主要归因于美国和西欧企业的销售量减少。西欧去年出售的武器与前年相比减少7.4%。但德国和瑞士企业是例外，德瑞军工企业去年销售的军火分别增长9.4%和11.2%。</p>
+<p>
+尽管经济不景气，俄罗斯去年的军火销售也强劲上升。被列入100强的11家俄罗斯军工企业去年销售额总计增长48.4%，2013年的增长幅度为20%。</p>
+<p>
+<b>霸主仍是欧美企业</b></p>
+<p>
+虽然整体而言，西方去年销售的军火略有减少，但美国和西欧的军火商仍占有约80%的市场份额。10个最大的军工企业也依然来自美国和西欧。100个全球最大的军火生产商中有38个来自美国，其销售额占100强军工企业总销售额的54.5%。</p>
+<p>
+报告还指出，来自所谓"全球南方派"国家（global south)的军工企业，包括巴西、印度、韩国和土耳其的企业，目前其实只占市场总份额的3.7%，但它们的兴起值得关注。</p>
+<p>
+
+</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18915863/17497058" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17497058_404,00.jpg" alt="Pieter Wezeman" title="斯德哥尔摩和平研究所（SIPRI）专家皮特·魏泽曼（Pieter Wezemann)"></a>
+<p>斯德哥尔摩和平研究所（SIPRI）专家皮特·魏泽曼（Pieter Wezemann)</p>
+</div>
+<p>中国不可小觑</p>
+<p>
+由于缺乏可靠数据，报告没有覆盖中国的军工企业。不过，斯德哥尔摩和平研究所的皮特·魏泽曼（Pieter Wezemann)向德国之声指出，中国其实也是非常重要的军火生产商。按照他的看法，6家中国军工企业可以被列入全球20强军工企业之列，一家中国飞机制造商甚至可以被列入前10强。魏泽曼认为，中国军工业强劲增长的原因有两点，一是中国的军费10年来直线上升，第二点是中国的军火出口大幅增加。</p>
+
+
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HMoP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法院建议薄谷开来、刘志军死缓改无期</a>
 </h2>
 <p>
@@ -656,87 +821,6 @@ rechts
 分析家指出，朝韩关系不太可能快速改善，原因是，双方在一系列问题上继续采取全然不同的立场，其中包括，平壤执意继续开发核武器，日前，朝鲜领导人金正恩甚至暗示，朝鲜研制出氢弹；首尔当局则自2010年起对朝鲜实施广泛经济制裁，以作为对韩国一艘军舰被相信是朝鲜鱼雷击沉事件的惩罚。另一方面，改善与韩国关系则被认为是金正恩的优先议程，他希望在明年5月召开的朝鲜劳动党第七次大会前能以某些外交和经济领域成果示人。</p>
 <p>
 外界普遍猜测，金正恩将利用1980年以来首次召开的这届党代会确立国家大政方针，整顿政治精英，以进一步巩固本人权力。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HMI8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">平安证券前总经理涉内幕交易被查</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国商业杂志财新周五独家报道称，原平安证券总经理薛荣年因涉嫌一桩金额巨大的内幕交易案，已于11月20日左右被公安机关在安徽蚌埠采取刑事强制措施。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%8D%E5%85%B4%E9%9B%86%E5%9B%A2%E8%AF%81%E5%AE%9E%E9%83%AD%E5%B9%BF%E6%98%8C%E8%A2%AB%E5%8F%B8%E6%B3%95%E6%9C%BA%E5%85%B3%E6%8E%A7%E5%88%B6/a-18911219" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">复兴集团证实郭广昌被司法机关控制</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>上海复星集团旗下上市公司证实，该集团董事长郭广昌正在协助司法机关调查。之前有关其"失联"的消息传出后，复兴集团旗下多家公司股票于周五"短暂停牌"。参股公司市值损失惨重。 (11.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%AA%92%E4%B8%AD%E5%9B%BD%E5%B7%B4%E8%8F%B2%E7%89%B9%E9%83%AD%E5%B9%BF%E6%98%8C%E5%A4%B1%E8%81%94/a-18909735" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中媒："中国巴菲特"郭广昌失联</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据中国媒体消息，被誉为"中国巴菲特"的上海复星集团董事长郭广昌确已失联，目前尚不清楚是正接受调查还是协助调查。另有消息称，郭广昌在机场被“十几个警察押走”，而且还“戴着手铐”。但也有人对此提出质疑。 (10.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-报道写道，上述内幕交易案涉及巢东股份和海螺水泥两只标的股票。财新引述知情人士透露，初步掌握的涉案金额十分巨大，涉嫌非法获利数以亿计，而针对薛荣年的调查去年就已经展开，有关当局当时已对其实施边控，限制出境。</p>
-<p>
-中国多家媒体介绍称，被称为投行枭雄的薛荣年出身草根，毕业于上海交通大学，过去曾任职于安徽信托投资公司。薛荣年在2000年加盟平安证券，历任投行事业部总经理、公司副总经理等，并于2008年正式任平安证券总经理，主管投行业务。2011年底从平安证券出走的两个月后，薛荣年出任同在深圳的小型券商华林证券董事长。</p>
-<p>
-财新报道引述业内人士写道，薛荣年在投行任职期间，在监管部门和地方政府均累积广泛人脉，曾担任中国证券业协会投行委员会委员、中国证监会第四届上市公司并购重组审核委员会委员等要职。</p>
-<p>
-在薛荣年被捕消息传出的同时，中国正收紧对金融领域官员和商业人士的监管。今年稍早之前，中国股市遭到重挫，蒸发的市值高达数万亿美元，在全球引发关切与担忧。</p>
-<p>
-法新社指出，有关当局的调查行动是大规模反腐运动的一部分。去年四月曾有报道指出，中国当局正调查中国央行前行长戴相龙。其家属被指借投资平安保险公司的股票获得巨额利润。美国《纽约时报》当时还揭露，由中国前总理温家宝家族部分控制的一家公司，也通过购买平安保险股份获得数十亿美元利润。</p>
-<p>
-本周，上海复兴集团董事长郭广昌刚传出失联消息。该集团旗下上市公司证实，郭广昌正协助司法机关调查。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HMHU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国制造业回升</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据中国国家统计局周六（12月12日）通报，11月份，中国制造业产出超预期，企业生产同比增长6.2%，为5个月来最强增势，在路透社此前所作的一项问卷调查中，分析家们预期的制造业增长率仅为5.6%。与此同时，投资额扩大，零售贸易收入也增长，增幅11.2%，为年初以来最高值。</p>
-<p>
-不过，中国经济在总体上依然受国内外需求不旺拖累，出口已连续5个月萎缩，建筑业也呈现疲弱。</p>
-<p>
-多年强势增长后，2015年，中国经济增长率将是四分之一世纪以来最弱的。政府制定的目标是增长7%，去年是7.3%。经济学家们预期，明年的经济增长率是6.5%。 政府和央行采取了扭转经济趋冷的措施，加大了对基础设施的投资，以刺激景气，其中，仅铁路网扩建投资就相当于4120亿欧元，中国央行为此出台了一揽子降息措施。</p>
-<p>
-中国国家统计局一名发言人日前表示，政府方面对完成今年全年经济增长7%左右的预期目标"充满信心"。他称，从走势看，政策效应陆续显现，经济可望稳中有升，随着政策效力继续发挥，经济增长中的积极因素将进一步累积和发挥。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HMGW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美、古将恢复直接通邮</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国和古巴将恢复两国间信件和包裹的直接邮寄。美国国务院发言人克鲁克（Joseph Crook）对德新社表示，两国谈判代表达成了一项相关协议。此前，古巴外交部通报说，在建立永久通邮机制前，数周内将启动"试通邮"。根据相关协议，两国间每周将安排数次邮政航班。</p>
-<p>
-迄今，美古之间邮政均经由第三国实现。现在达成的协议是两国间关系恢复正常化道路上的又一步骤。今年年初，两国间已恢复直接电话联系。</p>
-<p>
-<b>数十年冰冻期</b></p>
-<p>
-上世纪六十年代，菲德尔·卡斯特罗在古巴发动社会主义革命，美国对该国实施全面经贸制裁，双边关系进入长达数十年的冰冻期。一年前，美国总统奥巴马和古巴领导人劳尔·卡斯特罗启动了这两个冷战敌手的历史性接近。自此以来，美方初步放宽对古巴旅游和贸易的限制，并将该国从恐怖主义国家名单上除名。今年7月，两国正式恢复了双边外交关系，并将是这一关系逐步正常化。</p>
-<p>
-根据美国国务院提供的消息，两国间新近恢复通邮的谈判是在迈阿密州举行的，美方代表是美国邮政国际关系部主任埃默森女士（Lea Emerson），古巴代表团负责人是该国驻美大使罗德里格斯（Cabanas Rodriguez）。</p>
 
 </p>
 <p>
