@@ -42,7 +42,7 @@
 最终，在卡尔斯鲁厄举行的基民盟党代会首日，会议文件"卡尔斯鲁厄宣言"几乎一致通过。约1000名与会代表中投反对票和弃权票的寥寥无几。</p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HN16?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎教师承认编造袭击事件</a>
 </h2>
@@ -56,7 +56,7 @@
 约一周前， 一名男子在英国首都伦敦的地铁内袭击另一名乘客 。警方认为该起事件同样具有恐怖主义背景。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HNB7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体： 霾里雾里的“牡丹峰”</a>
 </h2>
