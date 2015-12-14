@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_merkel_refugees" target="bbc-mirror">默克尔：移民危机对欧洲是“历史性的考验”</a>
+</h2>
+<p>德国总理默克尔说目前的移民危机对欧洲是“历史性的考验”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_vietnam_party_plenary" target="bbc-mirror">越共中央全会召开推选政治局委员候选人</a>
 </h2>
 <p>12月14日越南共产党第11届中央委员会第13次会议在河内开幕，会议的主要议题是选出新的中央委员会委员和政治局委员的候选人。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>大地震后，尼泊尔满目疮痍。现在，许多家庭的顶梁柱面临两难选择：走了，谁来重建家园？留下，怎么挣钱养家？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151214_vid_china_lawyer_trial_journalists" target="bbc-mirror">视频：北京警察驱赶采访浦志强案记者</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>来自上海的消息称，上周“失联”的复星集团董事长郭广昌现身复星年度工作会议。集团旗下股份在香港复牌后显著波动。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_taiwan_election_draw" target="bbc-mirror">台湾大选：候选人号次抽签结果出炉</a>
-</h2>
-<p>台湾抽签决定2016年总统大选候选人号次，国民党朱立伦组合抽中1号，民进党蔡英文组合为2号，亲民党宋楚瑜组合为3号。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
