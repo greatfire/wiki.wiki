@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151214/c14france/" target="nyt-mirror">法国地方选举：极右政党遭遇大逆转全面落败</a>
+</h2>
+<p>执政党和主流右翼政党联合阻击下，首轮投票领跑的国民阵线在次轮惨败。领袖勒庞本人也在其选区意外失利。巴黎恐袭事件后，勒庞和国民阵线的支持率一度剧增。                Loic Venance/Agence France-Presse — Getty Images                周日，社会党支持者等待巴黎大区的选举结果。                                    Yves Herman/Reuters                    国民阵线的领袖马琳·勒庞在周日发表了一个让步的演说。                    巴黎——基...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151214/c14saudi/" target="nyt-mirror">沙特迎来里程碑时刻：女性首次参与选举并胜出</a>
 </h2>
 <p>作为宗教色彩浓厚的保守君主制国家，沙特举行首次允许女性投票和竞选的选举，十多名女性在地方议会赢得席位。尽管职权有限，这仍被视为该国女性参与公共事务的里程碑。                Ahmed Yosri/European Pressphoto Agency                在周六举行的沙特市政选举中，该国女性在利雅得的一处投票站投票。                沙特阿拉伯利雅得——官方周日表示，在沙特阿拉伯举行的第一次允许女性参加投票和竞选公职的选举中，有十多名女性在不同地区的地方议会中赢得席位。这一举动被一些人称赞为这个宗教色彩浓厚的保守君主制国家在允许女性参与公共...</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151214/cc14kato/" target="nyt-mirror">日本所希望看到的台湾情势</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151210/c10walmart/" target="nyt-mirror">研究称沃尔玛进口中国商品致美国40万岗位流失</a>
 </h2>
 <p>经济政策研究所称，2001年至2013年间，沃尔玛从中国进口商品，导致美国超40万个就业岗位流失，大部分属于制造业。但随着中国劳动力成本上涨，情况可能逆转。                Joe Raedle/Getty Images                迈阿密的一家沃尔玛门店。据一家进步派研究机构新发布的报告，沃尔玛在2013年至少从中国进口了490亿美元的商品。                据经济政策研究所(Economic Policy Institute)估计，2001年至2013年期间，美国最大零售商及进口商沃尔玛(Walmart)从中国进口商品，导致国内超过40万个职位...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151210/c10australia/" target="nyt-mirror">澳大利亚警方突袭，或为搜寻比特币发明者</a>
-</h2>
-<p>悉尼警方以进行税务调查为名搜查了一名创业者的住所。此前有科技媒体报道称该男子或为比特币的发明者“中本聪”。2009年比特币问世以来，发明者身份一直成谜。                Byron Kaye/Reuters                澳大利亚警方搜查了克雷格·斯蒂文·莱特的住所。莱特是一名电脑专家，有报道称他可能是比特币的发明者。澳洲当局说此次行动属于一起税务调查。                澳大利亚悉尼——本周三，澳大利亚当局在悉尼郊区搜查了一名电脑专家和创业者的住所，在那之前的几个小时，有两家新闻媒体称这名男子可能是数字货币“比特币”(Bitcoin)的发明者。澳大利...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
