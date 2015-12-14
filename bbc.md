@@ -57,7 +57,7 @@
 </h2>
 <p>曾经被囚禁在古巴关塔那摩美军基地长达14年之久的一名英国公民最近获释回国。他在接受BBC采访时表示目前不准备对英国政府提出诉讼。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_merkel_refugees" target="bbc-mirror">默克尔：移民危机对欧洲是“历史性的考验”</a>
 </h2>
