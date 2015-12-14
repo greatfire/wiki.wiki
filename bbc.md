@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_japan_india_rail" target="bbc-mirror">日本获得印度高铁协议促起国内改良声</a>
+</h2>
+<p>日本首相安倍晋三在刚结束的印度访问中，正式取得了建设印度高速铁道的协议，这是日本在两个月前与中国竞争印尼高铁计划失败后，成功夺取了更重大的印度市场。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_australia_teen_guilty" target="bbc-mirror">澳大利亚17岁少年承认恐怖罪行</a>
 </h2>
 <p>澳大利亚警方今年5月在墨尔本一次突袭行动中逮捕的一名少年对恐怖主义指控认罪。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151213_sheeran_social_media" target="bbc-mirror">英伦歌星红发艾德隐退社交媒体</a>
 </h2>
 <p>英国当红歌星红发艾德宣布，将“告别”社交媒体，因为他过去“是通过屏幕、而不是眼睛看世界”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_france_exit_poll_fn" target="bbc-mirror">法国选举：极右政党国民阵线“被击溃”</a>
-</h2>
-<p>法国地区选举第二轮投票结束，出口民意调查显示，极右翼政党国民阵线支持率跌至第三位，未能赢得任何一个地区。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
