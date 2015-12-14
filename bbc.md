@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151214_vid_china_lawyer_trial_journalists" target="bbc-mirror">视频：北京警察驱赶采访浦志强案记者</a>
+</h2>
+<p>北京法院开庭审讯中国维权律师浦志强，警察在法院门外驱赶包括BBC采访队在内的境外记者、外交官和声援群众。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_china_reduced_sentence" target="bbc-mirror">北京法院建议对刘志军薄谷开来黄光裕减刑</a>
 </h2>
 <p>中国北京法院公示，建议对前铁道部长刘志军、中共重庆市委原书记薄熙来之妻薄谷开来，以及前首富黄光裕予以减刑。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151214_taiwan_sodagreen_concert" target="bbc-mirror">台湾乐团苏打绿“音乐会等级”演唱会落幕</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151213_fifa_club_world_cup" target="bbc-mirror">世俱杯：广州恒大补时绝杀墨西哥美洲进四强</a>
 </h2>
 <p>在一场下半场从后逆转的比赛中，广州恒大在最后补时阶段藉着巴西外援保利尼奥（Paulinho）的进球以2比1绝杀墨西哥美洲队，晋身2015年世俱杯四强。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_russia_fire" target="bbc-mirror">俄罗斯一家精神康复诊所大火21人丧生</a>
-</h2>
-<p>大火始于周六（12月12日）深夜，将诊所大楼全部烧毁。现在火灾的原因不明，当局仍在调查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
