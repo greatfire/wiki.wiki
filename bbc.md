@@ -33,7 +33,7 @@
 </h2>
 <p>中国互联网巨头阿里巴巴宣布收购香港《南华早报》后，南早集团进一步证实对方出价为20.6亿港元。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_iowa_caucus" target="bbc-mirror">爱荷华州民调：特朗普支持率不及对手</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>在复星集团董事长郭广昌协助调查之后，该集团的总裁和副董事长在记者会上表示，目前是在正常工作状态，并非危机状态。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_saudi_women_councillor" target="bbc-mirror">沙特阿拉伯女性首次当选市政议员</a>
 </h2>
