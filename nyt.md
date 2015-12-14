@@ -44,7 +44,7 @@
 </h2>
 <p>作为宗教色彩浓厚的保守君主制国家，沙特举行首次允许女性投票和竞选的选举，十多名女性在地方议会赢得席位。尽管职权有限，这仍被视为该国女性参与公共事务的里程碑。                Ahmed Yosri/European Pressphoto Agency                在周六举行的沙特市政选举中，该国女性在利雅得的一处投票站投票。                沙特阿拉伯利雅得——官方周日表示，在沙特阿拉伯举行的第一次允许女性参加投票和竞选公职的选举中，有十多名女性在不同地区的地方议会中赢得席位。这一举动被一些人称赞为这个宗教色彩浓厚的保守君主制国家在允许女性参与公共...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151214/c14newspaper/" target="nyt-mirror">涉足报业，马云准备讲一个怎样的中国故事</a>
 </h2>
@@ -110,7 +110,7 @@
 </h2>
 <p>新加坡自1965年独立之际，便开始收藏东南亚艺术品，随着新加坡国家美术馆的开放，这部分国家收藏终于有了一个永久展示空间。新加坡也希望藉此洗刷“文化沙漠”的声誉。                Mohd Fyrol/Agence France-Presse — Getty Images                新近修缮完毕的新加坡国家美术馆的展览追溯自19世纪中期至今东南亚的文化与艺术变革。                                    Collection of National Gallery Singapore/National Heritage Board ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20151213/t13newfaces/" target="nyt-mirror">时尚广告启用新面孔的玄机</a>
 </h2>
