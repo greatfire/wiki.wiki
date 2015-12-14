@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_vietnam_party_plenary" target="bbc-mirror">越共中央全会召开推选政治局委员候选人</a>
+</h2>
+<p>12月14日越南共产党第11届中央委员会第13次会议在河内开幕，会议的主要议题是选出新的中央委员会委员和政治局委员的候选人。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151214_champions_eague_draw" target="bbc-mirror">欧冠杯抽签：阿森纳遭遇巴萨</a>
 </h2>
 <p>英超阿森纳足球队将在欧洲冠军联赛八分之一决赛中与卫冕冠军巴萨队对决。</p>
@@ -93,13 +99,13 @@
 </h2>
 <p>中国北京法院公示，对前铁道部长刘志军、中共重庆市委原书记薄熙来之妻薄谷开来，以及前首富黄光裕予以减刑。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_china_reduced_sentence" target="bbc-mirror">北京法院建议对刘志军薄谷开来黄光裕减刑</a>
 </h2>
 <p>中国北京法院公示，建议对前铁道部长刘志军、中共重庆市委原书记薄熙来之妻薄谷开来，以及前首富黄光裕予以减刑。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151214_taiwan_sodagreen_concert" target="bbc-mirror">台湾乐团苏打绿“音乐会等级”演唱会落幕</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151214_scmp_alibaba" target="bbc-mirror">南华早报：阿里巴巴出价20.6亿港币收购</a>
 </h2>
 <p>中国互联网巨头阿里巴巴宣布收购香港《南华早报》后，南早集团进一步证实对方出价为20.6亿港元。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_iowa_caucus" target="bbc-mirror">爱荷华州民调：特朗普支持率不及对手</a>
-</h2>
-<p>一份针对在美国爱荷华州共和党的支持者所做的最新民调显示，德州联邦参议员克鲁兹领先于特朗普。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
