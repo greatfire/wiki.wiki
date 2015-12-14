@@ -330,7 +330,7 @@ rechts
 虽然联盟党团内的反对者暂时得到安抚，同为大联合政府成员的社民党却对基民盟的"妥协"颇不以为然。该党副主席施威西格（Manuela Schwesig）对媒体表示，她不确定默克尔的路线是否能在联盟党内部得到足够的支持。她认为，联盟党应该结束围绕难民政策的争执。施威西格还不忘拿出默克尔的知名口号"我们能做到"（Wir schaffen das）评论一番："这么说当然很好听，也很正确，但只有与具体行动联系起来，并致力于此才行。"</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HMs9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾总统候选人抽签定号次 几号胜算大？</a>
 </h2>
@@ -478,7 +478,7 @@ rechts
 中国司法当局曾以"寻衅滋事罪"将多位维权人士判刑。但中国政府坚称尊重法治国家原则，并指责外界批评是"干涉中国司法主权"。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HMn6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">浦志强案一审庭审结束　“择日宣判”</a>
 </h2>
@@ -507,7 +507,7 @@ rechts
 中国司法当局曾以"寻衅滋事罪"将多位维权人士判刑。但中国政府坚称尊重法治国家原则，并指责外界批评是"干涉中国司法主权"。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HMgc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯战舰向土耳其渔船鸣枪示警</a>
 </h2>
