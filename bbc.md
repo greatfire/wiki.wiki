@@ -27,7 +27,7 @@
 </h2>
 <p>警方透露，这名教师的喉咙侧面被刺。此案发生在当地时间早晨7点10分（即格林尼治标准时间早晨6点10分），他当时正在Jean-Perrin d'Aubervilliers学校备课。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/12/151214_cr_venezuela_china_investment" target="bbc-mirror">点评中国：中国为什么总要做冤大头？</a>
 </h2>
