@@ -38,7 +38,7 @@
 </h2>
 <p>在美国经济恢复、美元走强，欧洲、日本等国经济持续疲软的情况下，参考一篮子货币实际上将促使人民币兑美元进一步贬值。此举或影响美联储是否加息的决定。                Rolex Dela Pena/European Pressphoto Agency                人民币进一步贬值的可能性使美联储下周关于是否开始提高短期利率的决定更加复杂化。                                    Adam Dean for The New York Times                    在中国广州买肉。 人民币汇率长久以来都“紧盯”美元。 ...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151213/c13xp-faraday/" target="nyt-mirror">获乐视高管支持，法拉第电动车斥巨资在美建厂</a>
 </h2>
