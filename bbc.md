@@ -27,7 +27,7 @@
 </h2>
 <p>来自上海的消息称，上周“失联”的复星集团董事长郭广昌现身复星年度工作会议。集团旗下股份在香港复牌后显著波动。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_taiwan_election_draw" target="bbc-mirror">台湾大选：候选人号次抽签结果出炉</a>
 </h2>
