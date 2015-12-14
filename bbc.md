@@ -21,7 +21,7 @@
 </h2>
 <p>澳大利亚一家法院表示，布洛芬（Nurofen）止痛药的英国制造商误导消费者，要求几种特定布洛芬产品下架。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151214_coc_official_check" target="bbc-mirror">大家谈中国：别让迎检耽误了基层干部“主业”</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>警方透露，这名教师的喉咙侧面被刺。此案发生在当地时间早晨7点10分（即格林尼治标准时间早晨6点10分），他当时正在Jean-Perrin d'Aubervilliers学校备课。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/12/151214_cr_venezuela_china_investment" target="bbc-mirror">点评中国：中国为什么总要做冤大头？</a>
 </h2>
