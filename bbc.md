@@ -33,7 +33,7 @@
 </h2>
 <p>台湾抽签决定2016年总统大选候选人号次，国民党朱立伦组合抽中1号，民进党蔡英文组合为2号，亲民党宋楚瑜组合为3号。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151214_scmp_alibaba" target="bbc-mirror">南华早报：阿里巴巴出价20.6亿港币收购</a>
 </h2>
