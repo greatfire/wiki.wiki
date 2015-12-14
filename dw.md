@@ -17,6 +17,20 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HN16?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎教师承认编造袭击事件</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）巴黎近郊奥拜赫维利耶（Aubervilliers）并未发生涉嫌恐怖袭击事件。检方称，这名教师承认编造了袭击事件。45岁的这名教师此前声称，当日（12月14日）早晨在教室受到一名男子持刀袭击并负伤。袭击者据称曾高呼“伊斯兰国”。现在，这名教师正受到讯问，他为何要说谎。<br><br>
+警方此前曾表示，这名教师在颈部等处受伤，但并无生命危险；已对据信逃逸的袭击嫌疑人展开大规模缉捕。<br><br>
+“头条新闻”<br><br>
+周一早些时候，巴黎检方和警方曾宣布，袭击事件发生时，这名教师正在一所幼儿园内进行课前准备。袭击者使用工具刀将其刺伤。当时的官方消息称，周一早晨，这名一身油漆工打扮、脚穿军靴、戴着手套的蒙面袭击者进入位于奥拜赫维利耶的让-佩尔林（Jean-Perrin）幼儿园。此人起初并未持有武器，进入教室后才拿起了一把工具刀。司法圈内传出消息称，反恐检察部门已经接管此案调查工作，侦查罪名为带有恐怖主义动机的谋杀未遂。博比尼（Bobigny）检察院当时曾表示，这名男子在袭击时高呼：“这是'伊斯兰国'，这是一个警告。”<br><br>
+11月13日，巴黎遭到连环恐怖袭击，造成130人死亡。此后迄今一个月来， 法国依然处于紧急状态。民众高度忧虑恐怖袭击会再次发生。<br><br>
+约一周前， 一名男子在英国首都伦敦的地铁内袭击另一名乘客 。警方认为该起事件同样具有恐怖主义背景。</p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HNB7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体： 霾里雾里的“牡丹峰”</a>
 </h2>
 <p>
@@ -696,95 +710,6 @@ rechts
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HMRA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎气候峰会最终通过“2度”保护协定</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）来自全球的195名国家代表在巴黎通过了气候保护协议的最终草案。这份草案旨在防止温室气体排放对全球气候产生威胁。之前外界和与会各国都关注的一个焦点是，这份协议是否具有法律效力。各国部长级代表的最后表决结果表明：此次巴黎峰会所达成的气候保护协议具有法律效力。</p>
-<p>
-<b>2度 和 1.5度</b></p>
-<p>
-这份协议最关键的内容是，所有签署国家同意将地球气温上升的幅度控制在与前工业时代相比最多2摄氏度的范围，许多直接受到全球气温变暖影响的国家要求将气温升高的上限定在1.5摄氏度。因为如果气温上升2摄氏度，许多岛屿就将被海水覆盖，或变得不宜居住。但相关国家的诉求最终未被采纳。气候保护协议的最终目标被定在1.5度到2度之间。</p>
-<p>
-此外，为了帮助发展中国家减少温室气体排放，并有能力面对全球气候变化所带来的后果，发达工业国家承诺从2020年开始每年为此提供1000亿美元的拨款。在2025年之前，还会提高这笔拨款的额度。</p>
-<p>
-最新的气候保护协议规定，签署各国有义务尽快减少温室气体的排放量，但也给予发展中国家更多的时间来实现这一目标。</p>
-<p>
-与会国家达成一致，在本世纪的下半部分实现温室气体排放和自然吸收之间的平衡。也就是说，在考虑到海洋和森林有能力吸收温室气体的情况下，让地球的新温室气体排放总量为零。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18914164/18913483" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18913483_401,00.jpg" alt="Frankreich Cop21 Klimagipfel in Paris - Eiffelturm" title="示威者通过巴黎埃弗尔铁塔上的字幅要求通过条件严格的气候保护协议，因为“别无选择”"></a>
-<p>示威者通过巴黎埃弗尔铁塔上的字幅要求通过条件严格的气候保护协议，因为“别无选择”</p>
-</div> <p>
-另外，协议还规定从2023年开始，以五年一次的频率检查各国是否达到了此次协议规定的气候保护目标。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E6%8F%90%E4%BA%A4%E6%B0%94%E5%80%99%E5%8D%8F%E8%AE%AE%E6%9C%80%E7%BB%88%E8%8D%89%E6%A1%88-%E7%9B%AE%E6%A0%87%E9%99%90%E5%8D%87%E6%B8%A92%E5%BA%A6/a-18913433" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国提交气候协议最终草案 目标限升温2度</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>法国周六上午向各国与会代表提交了巴黎气候峰会的最终草案。各国同意将升温上限定为摄氏2度，并致力于达到1.5度的目标。目前草案正交由与会国家进行表决。
-(12.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E6%B0%94%E5%80%99%E5%A4%A7%E4%BC%9A%E8%89%B0%E9%9A%BE%E7%9A%84%E5%86%B2%E5%88%BA/a-18910993" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">巴黎气候大会：艰难的冲刺</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>巴黎气候大会逐渐接近尾声。针对第三份草案文件，谈判桌前的各方开启了最后一轮谈判，会议时间也被延长至周六。步履维艰的谈判进入了冲刺阶段。 (11.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%B0%94%E5%80%99%E4%BF%9D%E6%8A%A4%E6%8C%87%E6%95%B0%E6%8E%92%E5%90%8D%E5%B0%8F%E5%B9%85%E4%B8%8A%E5%8D%87/a-18903012" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国的气候保护指数排名小幅上升</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周二，环保组织“德国观察”以及“气候变化行动网络”在巴黎气候峰会上发布本年度的气候保护指数。中国、美国以及德国的排名都有所改善。排名最靠前的则依次是丹麦、英国以及瑞典。 (08.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%A8%E7%90%83%E7%A2%B3%E6%8E%92%E6%94%BE%E9%87%8F%E7%A8%B3%E4%B8%AD%E6%88%96%E9%99%8D-%E4%B8%AD%E5%9B%BD%E5%8A%9F%E4%B8%8D%E5%8F%AF%E6%B2%A1/a-18900687" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">全球碳排放量稳中或降 中国功不可没</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>就在北京宣布将首次拉响空气污染“红色警报”的当天，一份最新报告也许能让大家松口气：今年全球碳排放量可能停止上升，甚至略有下降。这或许也是正在召开的巴黎峰会能听到的最好消息之一。 (07.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B0%94%E5%80%99%E5%8F%98%E5%8C%96%E4%B8%8D%E4%BB%85%E6%98%AF%E6%B0%94%E6%B8%A9%E4%B8%8A%E5%8D%87%E8%BF%99%E4%B9%88%E7%AE%80%E5%8D%95/a-18900288" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">气候变化不仅是气温上升这么简单</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>加拿大魁北克地区的因纽特人是美洲原住民之一、爱斯基摩人的分支。这一族群世代生活在冰雪世界，饮食、起居也都受冰雪环境制约。全球变暖的趋势，让因纽特人感到切身的威胁。 (07.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>除了发达工业国家承诺在保护气候方面先走一步，并帮助更加贫穷的国家同时，协议还规定其它国家也必须为此提供帮助。这也顾及了一个重要的现实：那就是新兴国家如今有潜力为气候保护做出更多的贡献。</p>
-<p>
-<strong>中国也满意</strong></p>
-<p>
-潘基文此前与多个可能阻挡草案的国家代表会晤，包括全球三个最大污染国中国、美国和印度，以及南非、委内瑞拉、科威特、新加坡、澳大利亚和巴林。</p>
-<p>
-法新社援引发展中国家团体的一名发言人报道称，印度、中国、沙特和阿拉伯各国都对这份气候协议感到"满意"。他表示："我们觉得它做到了平衡，顾及了我们的利益。"</p>
-<p>
-而这些国家之前都被视为通过此次巴黎气候保护协定的阻力方。发达国家和发展中国家在过去的时间里，一直就谁应该更多的为保护全球气候，抑制地球气温继续上升而承担更多责任存在争议。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HMRA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎气候峰会最终通过“2度”保护协定 具有法律效力</a>
 </h2>
 <p>
 <p>
