@@ -21,7 +21,7 @@
 </h2>
 <p>德国总理默克尔说目前的移民危机对欧洲是“历史性的考验”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_vietnam_party_plenary" target="bbc-mirror">越共中央全会召开推选政治局委员候选人</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>大地震后，尼泊尔满目疮痍。现在，许多家庭的顶梁柱面临两难选择：走了，谁来重建家园？留下，怎么挣钱养家？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151214_vid_china_lawyer_trial_journalists" target="bbc-mirror">视频：北京警察驱赶采访浦志强案记者</a>
 </h2>
