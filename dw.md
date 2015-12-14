@@ -39,7 +39,7 @@
 由于双方之间的争执分歧不断升级，观察人士担心，在欧联赛（Europa League）中莫斯科火车头和费内巴切（伊斯坦布尔）的比赛现场恐会出现骚乱。根据周一欧足协公布的抽签结果，这两支球队将于2016年2月份在十六分之一决赛中遭遇，并进行两个回合的较量。</p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HNA8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿里巴巴购《南早》　员工关注编采自主</a>
 </h2>
@@ -71,7 +71,7 @@
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HN22?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国地区选举：勒庞受挫</a>
 </h2>
@@ -308,7 +308,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HMsZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">研究：全球军火销售小幅回落</a>
 </h2>
