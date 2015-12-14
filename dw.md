@@ -176,7 +176,7 @@ rechts
 。警方认为该起事件同样具有恐怖主义背景。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HMsr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔妥协 基民盟致力“减少”难民</a>
 </h2>
