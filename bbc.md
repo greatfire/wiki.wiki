@@ -21,7 +21,7 @@
 </h2>
 <p>英超阿森纳足球队将在欧洲冠军联赛八分之一决赛中与卫冕冠军巴萨队对决。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_japan_india_rail" target="bbc-mirror">日本获得印度高铁协议促起国内改良声</a>
 </h2>
@@ -105,13 +105,13 @@
 </h2>
 <p>台湾乐团“苏打绿”搭配德国交响乐团举行的演唱会落幕，演出全程禁止录音录影，但有观众违规，引来歌手抱怨。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_china_lawyer_trial_ends" target="bbc-mirror">中国维权律师浦志强北京受审　择期宣判</a>
 </h2>
 <p>北京法院结束对中国维权律师浦志强的审讯，择期宣判；警察在法院门外驱赶记者、外交官和声援群众。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_china_tycoon_fosun" target="bbc-mirror">郭广昌现身公司年会　复星国际股价下跌</a>
 </h2>
