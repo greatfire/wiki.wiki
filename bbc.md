@@ -129,7 +129,7 @@
 </h2>
 <p>BBC中文网记者子川请俄罗斯铁路公司副总裁以及各界专家谈高铁的经济影响与政治影意义。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_china_reduced_sentence" target="bbc-mirror">北京高院裁定谷开来刘志军减为无期徒刑</a>
 </h2>
