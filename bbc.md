@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151214_aamer" target="bbc-mirror">被囚关塔那摩英国男子“无意起诉政府”</a>
+</h2>
+<p>曾经被囚禁在古巴关塔那摩美军基地长达14年之久的一名英国公民最近获释回国。他在接受BBC采访时表示目前不准备对英国政府提出诉讼。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_merkel_refugees" target="bbc-mirror">默克尔：移民危机对欧洲是“历史性的考验”</a>
 </h2>
 <p>德国总理默克尔说目前的移民危机对欧洲是“历史性的考验”。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>委内瑞拉选举委员会2015年12月7日凌晨宣布，反对党联盟赢得多数席位。目前执政的统一社会党十几年来保持着与中国的良好关系。而反对党联盟上台后，两国之间的关系可能面临重新调整。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151214_fooc_leaving_nepal" target="bbc-mirror">记者来鸿：男人的心痛—出国还是留下？</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>北京法院结束对中国维权律师浦志强的审讯，择期宣判；警察在法院门外驱赶记者、外交官和声援群众。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_china_tycoon_fosun" target="bbc-mirror">郭广昌现身公司年会　复星国际股价下跌</a>
-</h2>
-<p>来自上海的消息称，上周“失联”的复星集团董事长郭广昌现身复星年度工作会议。集团旗下股份在香港复牌后显著波动。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
