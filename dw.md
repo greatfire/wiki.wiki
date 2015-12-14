@@ -94,7 +94,7 @@
 中国司法当局曾以"寻衅滋事罪"将多位维权人士判刑。但中国政府坚称尊重法治国家原则，并指责外界批评是"干涉中国司法主权"。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HMn6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">浦志强案一审庭审结束　“择日宣判”</a>
 </h2>
@@ -123,7 +123,7 @@
 中国司法当局曾以"寻衅滋事罪"将多位维权人士判刑。但中国政府坚称尊重法治国家原则，并指责外界批评是"干涉中国司法主权"。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HMgc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯战舰向土耳其渔船鸣枪示警</a>
 </h2>
