@@ -23,9 +23,27 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/12/151214_cr_venezuela_china_investment" target="bbc-mirror">点评中国：中国为什么总要做冤大头？</a>
+</h2>
+<p>委内瑞拉选举委员会2015年12月7日凌晨宣布，反对党联盟赢得多数席位。目前执政的统一社会党十几年来保持着与中国的良好关系。而反对党联盟上台后，两国之间的关系可能面临重新调整。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151214_fooc_leaving_nepal" target="bbc-mirror">记者来鸿：男人的心痛—出国还是留下？</a>
+</h2>
+<p>大地震后，尼泊尔满目疮痍。现在，许多家庭的顶梁柱面临两难选择：走了，谁来重建家园？留下，怎么挣钱养家？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151214_vid_china_lawyer_trial_journalists" target="bbc-mirror">视频：北京警察驱赶采访浦志强案记者</a>
 </h2>
 <p>北京法院开庭审讯中国维权律师浦志强，警察在法院门外驱赶包括BBC采访队在内的境外记者、外交官和声援群众。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_russia_china_high_speed_railway_3" target="bbc-mirror">聚焦“莫斯科—喀山”高铁：经济与政治意义</a>
+</h2>
+<p>BBC中文网记者子川请俄罗斯铁路公司副总裁以及各界专家谈高铁的经济影响与政治影意义。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -57,7 +75,7 @@
 </h2>
 <p>台湾抽签决定2016年总统大选候选人号次，国民党朱立伦组合抽中1号，民进党蔡英文组合为2号，亲民党宋楚瑜组合为3号。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151214_scmp_alibaba" target="bbc-mirror">南华早报：阿里巴巴出价20.6亿港币收购</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_russia_turkey" target="bbc-mirror">俄军舰开火警告土耳其渔船以避免相撞</a>
 </h2>
 <p>俄罗斯表示俄罗斯的一艘军舰在爱琴海为避免相撞向土耳其渔船开火发出警告。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_france_election" target="bbc-mirror">法极右政党国民阵线希望在更多选区获胜</a>
-</h2>
-<p>法国周日（12月13日）开始第二轮地区选举投票，在第一轮选举中获胜的极右翼政党国民阵线希望能在更多地区获胜。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_china_lawyer_trial" target="bbc-mirror">中国维权律师浦志强在北京受审</a>
-</h2>
-<p>中国维权律师浦志强煽动民族仇恨、寻衅滋事案在北京第二中级法院开审。浦志强至今已被拘留超过一年半。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_kunduz" target="bbc-mirror">美空袭阿富汗诊所打死42人高于之前估计</a>
-</h2>
-<p>无国界医生(MSF)表示美国空袭他们在阿富汗城市昆都士的诊所打死至少42人，远远超出最初报道的死亡数字。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
