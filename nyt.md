@@ -46,6 +46,18 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20151214/t14well-online/" target="nyt-mirror">人狗之间的网络速配</a>
+</h2>
+<p>宠物已纳入共享经济。美国出现了一些APP，为爱狗人士创建一个社区，在那些没有狗却渴望狗狗陪伴的人与暂时无人照顾的狗狗们之间牵线搭桥。英国和爱尔兰也出现类似服务。                Elizabeth D. Herman for The New York Times                珍妮弗·乔利(Jennifer Jolly)和她的女儿叶涅瓦·图拉吉安(Jeneva Toolajian)带着8个月大的法国斗牛犬皮克尔斯在她们位于加利福尼亚州奥克兰市的家园附近散步。                                    Elizabeth D. Herma...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151214/t14gyms/" target="nyt-mirror">设计师顺应文化，令裸体社交更安心</a>
+</h2>
+<p>社交距离的缩小让人紧张，与生殖器有关的社交距离缩小可能让人难以承受。所以，人们在社交媒体上越来越开放，却在更衣室里要求更多的私密。健身房设计师为此使出浑身解数。                Ross MacDonald                                健身房设计师已经摒弃用粗糙浴帘隔开的更衣室，代之以性感的玻璃隔间。他们把浴室隔间也做得更私密。以前，舒适的沙发、WiFi和带有内置锁的储物柜是奢侈的可选项，现在这些都是标配。建筑师鲁迪·法比亚诺(Rudy Fabiano)称自己在过去25年里大约设计了500家健身房。他说：“现在所有人都想升级。”但是，健身房依然不...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151214/c14dalailama6/" target="nyt-mirror">最后的达赖喇嘛？（六）：自愿的终结</a>
 </h2>
 <p>达赖喇嘛不避讳正统宗教制度的弊端。他说：“我自愿终结了达赖喇嘛制度，并为此感到自豪。”他仍然渴望回到中国，不以达赖喇嘛的身份，而是作为一名佛教徒。                Christian Charisius/DPA, via AFP — Getty Images                                （一）暮年的偶像（二）肉体与精神的流亡（三）两个身份（四）独立还是自治（五）名存实亡？与丹增曲杰的巴塞尔会面过了几个月后，我去参观他在达兰萨拉的家。那是一栋两层的现代建筑，坐落在半山腰上，环境僻静，步行15分钟便可至达赖喇嘛的宅邸。从那栋小楼可以俯瞰英国人修建的一...</p>
@@ -135,18 +147,6 @@
 <p>牡丹峰乐团是金正恩最为喜爱的流行乐团，成员均为年轻苗条的女性，着装性感。乐团原计划将在京举行三场演出，目的是增进两国关系。此事引发外界对中朝关系状态的怀疑。                China Network, via Reuters                周五，成员全部为女性的朝鲜牡丹峰乐团抵达北京。                                    Agence France-Presse — Getty Images                    周六，牡丹峰乐团成员离开位于北京的国家大剧院，之后返回了朝鲜。                   ...</p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151213/c13climate/" target="nyt-mirror">巴黎气候大会达成历史性减排协议</a>
-</h2>
-<p>此前的协议基本未对发展中国家做出减排要求，协议促成的最理想的减排规模不足以控避免升温2度，但温室气体排放增长趋势将得到遏制，并可能最终下降。                Pool photo by Mandel Ngan                周五，法国勒布尔热，美国国务卿克里和联合国秘书长潘基文参加会议。                                    Jacky Naegelen/Reuters                    马绍尔群岛外交部长托尼·德布鲁姆（左）等“雄心联盟”的代表佩戴着风干的椰子树叶制作的徽章。这是马绍尔群岛的象征。       ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151211/c11db-fosun/" target="nyt-mirror">复星集团董事长郭广昌失踪，疑被警方带走</a>
-</h2>
-<p>财新网援引知情人士的话称，郭广昌或是遭到逮捕，或是被羁押讯问。中国反腐调查矛头指向金融行业，最近几周已有多名高管与外界失去联系。                Eric Piermont/Agence France-Presse — Getty Images                2010年的郭广昌。他是中国最大的民营企业集团之一复星集团的董事长。                香港——周四，中国一家财经新闻杂志报道，一位亿万富翁下落不明，该人在中国最大的民营企业集团之一担任董事长。亿万富豪郭广昌被国内报刊誉为“中国的巴菲特”，财新网援引知情人士的话称，他有可能被警方带走，或者是遭到逮...</p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
