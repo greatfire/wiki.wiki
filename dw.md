@@ -58,7 +58,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HN16?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">疑似IS分子袭击巴黎一幼儿园女教师</a>
 </h2>
@@ -317,7 +317,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HMo9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"中国巴菲特"郭广昌失联后首度现身</a>
 </h2>
