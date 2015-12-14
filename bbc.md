@@ -123,7 +123,7 @@
 </h2>
 <p>中国互联网巨头阿里巴巴宣布收购香港《南华早报》后，南早集团进一步证实对方出价为20.6亿港元。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_iowa_caucus" target="bbc-mirror">爱荷华州民调：特朗普支持率不及对手</a>
 </h2>
