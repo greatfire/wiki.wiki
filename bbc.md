@@ -39,7 +39,7 @@
 </h2>
 <p>大地震后，尼泊尔满目疮痍。现在，许多家庭的顶梁柱面临两难选择：走了，谁来重建家园？留下，怎么挣钱养家？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151214_vid_china_lawyer_trial_journalists" target="bbc-mirror">视频：北京警察驱赶采访浦志强案记者</a>
 </h2>
