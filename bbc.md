@@ -45,7 +45,7 @@
 </h2>
 <p>北京法院开庭审讯中国维权律师浦志强，警察在法院门外驱赶包括BBC采访队在内的境外记者、外交官和声援群众。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_russia_china_high_speed_railway_3" target="bbc-mirror">聚焦“莫斯科—喀山”高铁：经济与政治意义</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>来自上海的消息称，上周“失联”的复星集团董事长郭广昌现身复星年度工作会议。集团旗下股份在香港复牌后显著波动。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_taiwan_election_draw" target="bbc-mirror">台湾大选：候选人号次抽签结果出炉</a>
 </h2>
