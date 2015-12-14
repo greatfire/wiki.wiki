@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151213_sheeran_social_media" target="bbc-mirror">英伦歌星红发艾德隐退社交媒体</a>
+</h2>
+<p>英国当红歌星红发艾德宣布，将“告别”社交媒体，因为他过去“是通过屏幕、而不是眼睛看世界”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_france_exit_poll_fn" target="bbc-mirror">法国选举：极右政党国民阵线“被击溃”</a>
 </h2>
 <p>法国地区选举第二轮投票结束，出口民意调查显示，极右翼政党国民阵线支持率跌至第三位，未能赢得任何一个地区。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>在复星集团董事长郭广昌协助调查之后，该集团的总裁和副董事长在记者会上表示，目前是在正常工作状态，并非危机状态。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151213_saudi_women_councillor" target="bbc-mirror">沙特阿拉伯女性首次当选市政议员</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_paris_lixing_11" target="bbc-mirror">解振华：巴黎协议迈出大步遏制气候变化</a>
-</h2>
-<p>中国气候变化事务特别代表解振华对BBC表示，巴黎气候大会协议将会转变各个国家的生活和发展方式。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151212_paris_lixing_11" target="bbc-mirror">谢振华：巴黎协议迈出大步遏制气候变化</a>
 </h2>
 <p>中国气候变化事务特别代表解振华对BBC表示，巴黎气候大会协议将会转变各个国家的生活和发展方式。</p>
 <p>
