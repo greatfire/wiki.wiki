@@ -38,7 +38,7 @@
 </h2>
 <p>执政党和主流右翼政党联合阻击下，首轮投票领跑的国民阵线在次轮惨败。领袖勒庞本人也在其选区意外失利。巴黎恐袭事件后，勒庞和国民阵线的支持率一度剧增。                Loic Venance/Agence France-Presse — Getty Images                周日，社会党支持者等待巴黎大区的选举结果。                                    Yves Herman/Reuters                    国民阵线的领袖马琳·勒庞在周日发表了一个让步的演说。                    巴黎——基...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151214/c14saudi/" target="nyt-mirror">沙特迎来里程碑时刻：女性首次参与选举并胜出</a>
 </h2>
