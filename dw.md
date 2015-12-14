@@ -17,6 +17,68 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HN16?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">疑似IS分子袭击巴黎一幼儿园女教师</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据巴黎检方和警方透露，事发时该名女教师正在巴黎近郊奥拜赫维利耶（Aubervilliers）的一所幼儿园内进行课前准备。袭击者使用工具刀将其刺伤。女教师包括颈部在内多处受伤，伤势严重但幸未危及生命。据信，袭击者在作案时宣称听命于"伊斯兰国"，目前在逃。法国司法当局正在进行搜捕。</p>
+<p>
+
+
+</p>
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E9%9F%B3%E4%B9%90%E5%8E%85%E7%AC%AC%E4%B8%89%E5%90%8D%E8%87%AA%E6%9D%80%E8%A2%AD%E5%87%BB%E8%80%85%E8%BA%AB%E4%BB%BD%E8%A2%AB%E7%A1%AE%E8%AE%A4/a-18903642" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">巴黎音乐厅第三名自杀袭击者身份被确认</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>法国警方确认了11月13日巴黎恐怖袭击中在巴塔克兰音乐厅制造血案的最后一名自杀式袭击者的身份。
+(09.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E8%A1%80%E8%85%A5%E6%81%90%E8%A2%AD%E4%B8%80%E5%91%A8%E5%90%8E/a-18865757" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">巴黎血腥恐袭一周后</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>一周前的周五，巴黎发生了震惊世界的恐袭，导致至少130人丧生、数百人受伤。有分析人士称，这次袭击将改变巴黎与世界。那么，一周后的这个周五是怎样的？ (20.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BC%A6%E6%95%A6%E5%9C%B0%E9%93%81%E6%8C%81%E5%88%80%E4%BC%A4%E4%BA%BA%E6%A1%88-%E8%AD%A6%E6%96%B9%E7%A7%B0%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB/a-18897750" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伦敦地铁持刀伤人案 警方称恐怖袭击</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>一名男子周六晚在伦敦一个地铁车站持刀行凶，刺伤多人后被警察逮捕。目击者称，凶手曾喊话，他是要报复英国的叙利亚政策。
+(06.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>油漆工打扮 <b>脚踏军靴</b></p>
+<p>
+法国司法圈内消息称，反恐检察部门已经接管此案调查工作，侦查罪名为带有恐怖主义动机的谋杀未遂。11月13日，巴黎遭到连环恐怖袭击，造成130人死亡。此后迄今一个月来，
+<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E8%A1%80%E8%85%A5%E6%81%90%E8%A2%AD%E4%B8%80%E5%91%A8%E5%90%8E/a-18865757">法国依然处于紧急状态</a>
+。民众高度忧虑恐怖袭击会再次发生。</p>
+<p>
+官方消息称，周一早晨，这名一身油漆工打扮、脚穿军靴、戴着手套的蒙面袭击者进入位于奥拜赫维利耶的让-佩尔林（Jean-Perrin）幼儿园。一名警员表示，此人起初并未持有武器，进入教室后才拿起了一把工具刀。</p>
+<p>
+<b>谋杀威胁</b></p>
+<p>
+博比尼（Bobigny）当地检察院表示，这名男子在袭击时高呼："这是'伊斯兰国'，这是一个警告。"警方称，一名当时正在校园内的证人听到袭击者的呼喊。"伊斯兰国"极端分子11月初曾号召针对法国境内的教师发动袭击。理由是，这些教师传播政教分离思想，与"穆斯林家庭公然开战"，因此是"真主的敌人"。</p>
+<p>
+约一周前，
+<a href="http://dw.com/zh/%E4%BC%A6%E6%95%A6%E5%9C%B0%E9%93%81%E6%8C%81%E5%88%80%E4%BC%A4%E4%BA%BA%E6%A1%88-%E8%AD%A6%E6%96%B9%E7%A7%B0%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB/a-18897750">一名男子在英国首都伦敦的地铁内袭击另一名乘客</a>
+。警方认为该起事件同样具有恐怖主义背景。</p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HMsr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔妥协 基民盟致力“减少”难民</a>
 </h2>
 <p>
@@ -111,7 +173,7 @@
 虽然联盟党团内的反对者暂时得到安抚，同为大联合政府成员的社民党却对基民盟的"妥协"颇不以为然。该党副主席施威西格（Manuela Schwesig）对媒体表示，她不确定默克尔的路线是否能在联盟党内部得到足够的支持。她认为，联盟党应该结束围绕难民政策的争执。施威西格还不忘拿出默克尔的知名口号"我们能做到"（Wir schaffen das）评论一番："这么说当然很好听，也很正确，但只有与具体行动联系起来，并致力于此才行。"</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HMs9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾总统候选人抽签定号次 几号胜算大？</a>
 </h2>
@@ -787,41 +849,6 @@ rechts
 央行同时公布了对三个自由贸易区的支持性金融政策后，中国社交网络的反应并不积极。名为"21世纪蹴鞠"的新浪微博用户表示："真正意义上的自贸区（核心是金融自由）一个也没有，山寨版却有很多个，胡扯。"名为"大象PhD"的新浪微博用户则更关心有关消息对股市的影响，问道："三大自贸区概念股是否会加入做多行列？"</p>
 <p>
 根据观察，周五中午中国央行发布相关消息后，并没有刺激与自贸区概念有关的股票上涨。以天津自贸区相关的概念股为例，包括"天津港"、"天海投资"、"津滨发展"、"天津松江"在内的上市公司股票在周五收市之时均处于跌势。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HMK6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝韩政府间副部级会谈无果而终</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在两国交界地区、朝鲜一侧的开城工业园区举行的朝鲜、韩国政府间副部长级会谈周六（12月12日）进入第二天，举行第三轮会议。据韩国媒体报道，会议在举行了40分钟后，于上午11时21分结束。</p>
-<p>
-此次会谈是韩朝今年8月的高级别会谈后的首次副部长级政府间会谈，被认为是两国致力于缓和双边关系所作努力的一个信号。</p>
-<p>
-与周五的首天会议一样，韩国统一部次官黃富起（Hwang Boogi）和朝鲜祖国和平统一委员会书记局副局长田钟秀（Jon Jong Su）作为各自国家的首席代表出席了今天的会议。双方代表就加深两国间合作与交流的可能性交换了意见。</p>
-<p>
-周五的首轮会议持续至夜里，双方就离散家属、金刚山旅游等相关事宜做了磋商，但未能缩小意见分歧。双方决定，延长会谈，举行下一轮会议。韩国代表黄富起强调，还需要一定时间。他称，韩方将作出最大努力，扎实走出每一步。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18913726/18912319" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18912319_404,00.jpg" alt="Nordkorea Südkorea Gespräche in Kaesong " title="双方代表握手寒暄（2015.12.11）"></a>
-<p>双方代表握手寒暄（2015.12.11）</p>
-</div> <p>
-<strong>立场不一</strong></p>
-<p>
-韩国代表在昨天和今天的会议上均希望着重讨论朝鲜战争离散家属重聚问题。但分析家指出，缺少资金的朝鲜方面则更愿意讨论韩国同意重启金刚山旅游项目问题，该项目由韩国资助。2008年发生韩国游客遭朝鲜边防士兵枪击死亡事件后，韩方中止了该项目。</p>
-<p>
-今天的会议结束后，双方代表都将与本国领导层磋商。双方未能就会谈是否继续举行达成一致。</p>
-<p>
-上个月，南北双方达成共识，举行副部长级会谈，使外界对双边关系有可能出现明显进展产生希望。副部级层面会谈的内容通常涉及重要议题。</p>
-<p>
-分析家指出，朝韩关系不太可能快速改善，原因是，双方在一系列问题上继续采取全然不同的立场，其中包括，平壤执意继续开发核武器，日前，朝鲜领导人金正恩甚至暗示，朝鲜研制出氢弹；首尔当局则自2010年起对朝鲜实施广泛经济制裁，以作为对韩国一艘军舰被相信是朝鲜鱼雷击沉事件的惩罚。另一方面，改善与韩国关系则被认为是金正恩的优先议程，他希望在明年5月召开的朝鲜劳动党第七次大会前能以某些外交和经济领域成果示人。</p>
-<p>
-外界普遍猜测，金正恩将利用1980年以来首次召开的这届党代会确立国家大政方针，整顿政治精英，以进一步巩固本人权力。</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
