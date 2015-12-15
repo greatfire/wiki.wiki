@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_hkreview_hkdream_having_property" target="bbc-mirror">香港观察：实现自有住房的“香港梦”</a>
+</h2>
+<p>特区政府从抑制楼价和增加房屋供应量入手改善民生，使港人的“香港梦”初见端倪。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_us_middle_east_china" target="bbc-mirror">布热津斯基：美国不能让中国做中东的旁观者</a>
 </h2>
 <p>美国前国家安全顾问布热津斯基提出，中国可以在中东问题上给予美国帮助，而美国须在与中国抗衡和合作之间做出选择。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>美国三名国防部官员表示今年内或不再派遣军舰到中国南海岛礁12海里内巡航。但同时有匿名官员称将在1月恢复。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_china_bo_reduced_sentence" target="bbc-mirror">北京报章：谷开来刘志军减刑非享特殊待遇</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>四十多名女性指曾被美国著名喜剧明星比尔·考斯比（Bill Cosby）性侵，考斯比反告其中数名女性，指控她们为了金钱利益而蓄意中伤他。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151215_ana_china_football_finance" target="bbc-mirror">分析：中国投资或将左右足球经济格局</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151214_champions_eague_draw" target="bbc-mirror">欧冠杯抽签：阿森纳遭遇巴萨</a>
 </h2>
 <p>英超阿森纳足球队将在欧洲冠军联赛八分之一决赛中与卫冕冠军巴萨队对决。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_japan_india_rail" target="bbc-mirror">日本获得印度高铁协议促起国内改良声</a>
-</h2>
-<p>日本首相安倍晋三在刚结束的印度访问中，正式取得了建设印度高速铁道的协议，这是日本在两个月前与中国竞争印尼高铁计划失败后，成功夺取了更重大的印度市场。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
