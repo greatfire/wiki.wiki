@@ -63,7 +63,7 @@
 </h2>
 <p>美国三名国防部官员表示今年内或不再派遣军舰到中国南海岛礁12海里内巡航。但同时有匿名官员称将在1月恢复。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_china_bo_reduced_sentence" target="bbc-mirror">北京报章：谷开来刘志军减刑非享特殊待遇</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>四十多名女性指曾被美国著名喜剧明星比尔·考斯比（Bill Cosby）性侵，考斯比反告其中数名女性，指控她们为了金钱利益而蓄意中伤他。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151215_ana_china_football_finance" target="bbc-mirror">分析：中国投资或将左右足球经济格局</a>
 </h2>
