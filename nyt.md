@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/obits/20151215/cc15anderson/" target="nyt-mirror">本尼迪特克·安德森逝世（英文）</a>
+</h2>
+<p>安德森可能死于心脏衰竭，享年79岁。他是全球著名的东南亚研究学者，著有《想象的共同体》一书，开创了研究民族主义的新范式。（中文网欢迎读者试译本文。）                Aengus McMahon                2012年，本尼迪克特·安德森在爱尔兰国立大学。                摘要：美国著名东南亚研究学者本尼迪克特·安德森上周日晚上在印尼巴图一间酒店中逝世，享年79岁，死因可能为心脏衰竭。安德森开创了研究民族主义的新范式，他认为国家是通过资本主义、印刷科技等社会结构上的先决条件，所“想象出的共同体”。Benedict Anderson, a schol...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151115/t15groupies/" target="nyt-mirror">历史上那些骨肉皮：从性符号到时尚偶像</a>
 </h2>
 <p>曾几何时，“骨肉皮”被称作是俯首帖耳的放荡女人。而如今，积极展现性魅力已渗入主流文化；她们则摇身一变成为时尚偶像、嬉皮华丽风先驱。这些女人真面貌是怎样的？                Baron Wolman                骨肉皮乐队“G.T.O.”的成员帕米拉·德斯·巴里斯                                                                                                Anna Webber/WireImage                    巴戎·沃尔曼。         ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151214/c14heng/" target="nyt-mirror">北京的“毒肺”（漫画）</a>
 </h2>
 <p>浓重雾霾最近几周频繁笼罩北京，空气质量达到“非常不健康”甚至有毒害的水平。北方空气污染大部分来自工业燃煤及机动车尾气排放。                Heng                                12月7日，因有毒空气袭来，北京启动“红色预警”，迫使学校停课，工厂停产。相关文章:纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151214/c14bits-xiaomi/" target="nyt-mirror">小米瞄准非洲市场，进一步国际化</a>
-</h2>
-<p>Google前总裁雨果·巴拉2013年加入小米，负责国际业务。他在采访中透露，非洲成为小米国际化的新目标。小米还将继续扩展产品线，谋求手机产品外的国际合作。                Anindito Mukherjee/Reuters                雨果·巴拉(Hugo Barra)以国际业务副总裁的身份加入中国智能手机公司小米。                北京——2013年，中国的智能手机公司小米聘用了在巴西出生，毕业于美国麻省理工学院的Google前任资深总裁雨果·巴拉(Hugo Barra)。巴拉以国际业务副总裁的身份加入小米，被视作这家成立于2010年，正经历...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
