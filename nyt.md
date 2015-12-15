@@ -32,7 +32,7 @@
 </h2>
 <p>浦志强被控“煽动民族仇恨”和“寻衅滋事”两项罪名。一份曝光的文件显示，检方的指控援引浦志强七条微博的内容，其中涉及新疆政策、民族暴力和共产党的领导等。                Yongping Xu/European Pressphoto Agency                2012年12月28日，人权律师浦志强在重庆市高级人民法院外接受记者采访。                周一，中国的著名人权律师、50岁的浦志强因“煽动民族仇恨”和“寻衅滋事”两项指控在北京受审。他的支持者表示，这些指控是为了让中国最为知名的一位社会活动人士噤声。一份有代理浦志强案的莫少平律师事务所信头的文...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151214/c14dalailama6/" target="nyt-mirror">最后的达赖喇嘛？（完）：自愿的终结</a>
 </h2>
@@ -44,7 +44,13 @@
 </h2>
 <p>《纽约时报》中文网从大学申请书征文活动的投稿中挑选出了部分出色的文书，希望与读者分享优秀的中国留学生的经验。本文是耶鲁大学二年级的吴凯风提供的文书。                    Courtesy of Wukai Feng                    吴凯风                    纽约时报中文网举办了一项征文活动，邀请申请美国大学课程、并成功拿到Offer的中国读者分享帮助他们拿到入学资格的申请文书。中文网编辑部从投稿中挑选出了部分文稿，希望与读者分享这些优秀的中国留学生的经验。本文是来自吴凯风的投稿，他目前就读于耶鲁大学二年级，尚未决定专业，但倾向于选择建...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151215/c15chinalindesay/" target="nyt-mirror">威廉·林赛：我想让长城文物开口说话</a>
+</h2>
+<p>英国人威廉·林赛在中国生活过30年，出版了五本关于中国长城的书籍。他在新书《虚拟长城展：50件长城文物》中，用珍贵文物向世人展示与长城相关的历史。                Courtesy of William Lindesay                威廉·林赛出版的有关中国长城的新书通过武器、地图、陶瓷制品及其他在历史中发挥作用的文物探索了可以说是中国最著名的地标。                                    Courtesy of William Lindesay                                            ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151215/tc15piyingxi/" target="nyt-mirror">拯救皮影戏，袖珍人探寻自己的乐园</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151214/t14best-movies/" target="nyt-mirror">2015年时报影评人心中的最佳电影</a>
 </h2>
 <p>纽约今年上映900多部电影，许多因缺乏观众而来去匆匆。大制片公司和独立公司都有垃圾制作，但和往常一样，也不乏有价值的作品。时报影评人分享了今年最喜欢的影片。                Clockwise from top left: Aidan Monaghan/Twentieth Century Fox Film; Wilson Webb/The Weinstein Company; Jasin Boland/Warner Bros. Pictures; Jaap Buitendijk/DreamWorks and Twentieth Century Fox Film; Disney/P...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20151214/t14well-online/" target="nyt-mirror">人狗之间的网络速配</a>
-</h2>
-<p>宠物已纳入共享经济。美国出现了一些APP，为爱狗人士创建一个社区，在那些没有狗却渴望狗狗陪伴的人与暂时无人照顾的狗狗们之间牵线搭桥。英国和爱尔兰也出现类似服务。                Elizabeth D. Herman for The New York Times                珍妮弗·乔利(Jennifer Jolly)和她的女儿叶涅瓦·图拉吉安(Jeneva Toolajian)带着8个月大的法国斗牛犬皮克尔斯在她们位于加利福尼亚州奥克兰市的家园附近散步。                                    Elizabeth D. Herma...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
