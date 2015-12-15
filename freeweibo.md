@@ -36,7 +36,7 @@
 </h2>
 <p>SPAM //@自由职业者在浦东:原来如此！<br><br>RE: 逗死了，还带着序号呢，用机器发也不嫌脸疼。不说别的，共产党，你要点逼脸<br><img src="http://ww4.sinaimg.cn/large/9f51e775gw1eyzddr1zwbj20l60iijth.jpg"></p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3920100408741005" target="freeweibo-mirror">绝对不可能，必须保护倒数第一名。</a>
 </h2>
@@ -54,7 +54,7 @@
 </h2>
 <p>SPAM 感觉不太靠谱[挖鼻]//@整合之道刘鸿雁:[挖鼻]<br><br>RE: 今天起即将中断对朝鲜的石油供给。并在中朝边境增派2,000兵力。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3920095522638811" target="freeweibo-mirror">呵呵了~这么多干爹出来。。死磕看来应该重判了。。猪队友啊</a>
 </h2>
