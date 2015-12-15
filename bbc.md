@@ -21,7 +21,7 @@
 </h2>
 <p>美国海军太平洋舰队司令斯威夫特警告说，南中国海争端可能令该地区卷入军备竞赛，因为各国越来越试图以武力而非国际法来解决领土争议。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_taiwan_tsai_property" target="bbc-mirror">民进党公布蔡英文财产反驳“炒地指控”</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>报道说，警方还在法国北部抓捕了两名涉嫌给一月份那次袭击中的一名枪手提供武器的嫌疑人。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151215_vid_spratly" target="bbc-mirror">视频：BBC记者直击中国南海造岛</a>
 </h2>
