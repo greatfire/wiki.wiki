@@ -51,7 +51,7 @@
 </h2>
 <p>欧洲复兴开发银行理事会通过接受中国加入该行的决议。分析人士认为，中国成为股东，有助于中国投资开辟新渠道，也有利于复兴开发银行扩大中亚地区业务。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151214_world_postponed_match" target="bbc-mirror">乘飞机跨万里来看球 抵达后才知比赛推迟</a>
 </h2>
