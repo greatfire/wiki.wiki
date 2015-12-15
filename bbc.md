@@ -33,7 +33,7 @@
 </h2>
 <p>美国三名国防部官员表示今年内或不再派遣军舰到中国南海岛礁12海里内巡航。但同时有匿名官员称将在1月恢复。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_china_bo_reduced_sentence" target="bbc-mirror">北京报章：谷开来刘志军减刑非享特殊待遇</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>一名生活在澳大利亚的英甲球队绍森德联的球迷长途跋涉了一万英里来英格兰看比赛，没成想那场比赛给推迟了。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_us_obama_is" target="bbc-mirror">奥巴马：美国以空前力度打击“伊斯兰国”</a>
 </h2>
