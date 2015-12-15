@@ -27,7 +27,7 @@
 </h2>
 <p>当地官员没有披露威胁的具体性质，但是形容事件涉及背包，要求公众提高警惕。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151215_star_wars_premiere" target="bbc-mirror">《星球大战》：新片洛杉矶首映星光灿烂</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>曾长期被天空卫视垄断的英超足球直播市场继BT后，又半路杀出维珍集团希望分杯羹。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151215_mao_zedong_letter_sotheby" target="bbc-mirror">毛泽东英文信件90万美元在伦敦被拍卖</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>此前，BBC记者独家报道称，澳大利亚军方在争议的南海上空进行“航行自由”飞行。澳大利亚国防部也向BBC证实了这一行动。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_australia_patrol_scs_china_reax" target="bbc-mirror">中国回应澳南海飞行：“不要横生枝节”</a>
 </h2>
 <p>此前，BBC记者独家报道称，澳大利亚军方在争议的南海上空进行“航行自由”飞行。澳大利亚国防部也向BBC证实了这一行动。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151215_coc_kashi_experiece" target="bbc-mirror">大家谈中国：我的喀什亲历</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>BBC记者傅东飞（Rupert Wingfield-Hayes ）重返南沙群岛直击中国填海工程，遭到了中国海军的驱逐和威胁警告。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
