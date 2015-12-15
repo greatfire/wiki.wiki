@@ -41,7 +41,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HNNe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国获准加入欧洲复兴开发银行</a>
 </h2>
@@ -96,7 +96,7 @@
 最终，在卡尔斯鲁厄举行的基民盟党代会首日，会议文件"卡尔斯鲁厄宣言"几乎一致通过。约1000名与会代表中投反对票和弃权票的寥寥无几。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HN16?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎教师承认编造袭击事件</a>
 </h2>
