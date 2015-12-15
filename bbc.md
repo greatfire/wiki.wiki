@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_russia_missile_accident" target="bbc-mirror">俄罗斯试射巡航导弹走偏击中一座居民楼</a>
+</h2>
+<p>俄罗斯试射巡航导弹走偏，其中一部分弹体击中北极地区的一座居民楼，但是目前还没有伤亡报道。</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_us_school_threat" target="bbc-mirror">美国洛杉矶地区因安全威胁关闭所有学校</a>
 </h2>
 <p>当地官员没有披露威胁的具体性质，但是形容事件涉及背包，要求公众提高警惕。</p>
@@ -130,12 +136,6 @@
 <p>马来西亚总理金融、腐败丑闻缠身，为漫画家提供了丰富素材。问题是，拿笔作武器、在“红二代”头上动土，后果可能很严重。</p>
 <p>
 	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_hkreview_hkdream_having_property" target="bbc-mirror">香港观察：实现自有住房的“香港梦”</a>
-</h2>
-<p>特区政府从抑制楼价和增加房屋供应量入手改善民生，使港人的“香港梦”初见端倪。</p>
-<p>
-	<small> ============== 8小时前</small>
 </p>
 <table>
     <tr>
