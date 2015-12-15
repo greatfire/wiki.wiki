@@ -117,7 +117,7 @@
 </h2>
 <p>美国国务卿克里在莫斯科谈判，试图缩小美国同俄罗斯在为结束叙利亚内战政治进程上的分歧。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_special_south_china_sea_islands" target="bbc-mirror">特写：飞近南中国海上的“中国新岛礁”</a>
 </h2>
