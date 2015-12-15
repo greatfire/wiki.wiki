@@ -93,13 +93,13 @@
 </h2>
 <p>美国前国家安全顾问布热津斯基提出，中国可以在中东问题上给予美国帮助，而美国须在与中国抗衡和合作之间做出选择。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_australia_siege_anniversary" target="bbc-mirror">澳大利亚群众悼念悉尼人质事件一周年</a>
 </h2>
 <p>澳洲群众悼念悉尼马丁广场咖啡厅人质事件一周年纪念，该词袭击共造成包括枪手在内的三人死亡。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_taiwan_ase_bid_spil" target="bbc-mirror">台湾日月光拟并购矽品　截断中国紫光收购</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>近日，中国投资者决定收购曼城俱乐部母公司13%的股权，再一次将这个国家对足球的情结放到了聚光灯下。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151214_ebrd_china_membership" target="bbc-mirror">中国正式成为欧洲复兴开发银行股东</a>
 </h2>
