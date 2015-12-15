@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_us_middle_east_china" target="bbc-mirror">布热津斯基：美国不能让中国做中东的旁观者</a>
+</h2>
+<p>美国前国家安全顾问布热津斯基提出，中国可以在中东问题上给予美国帮助，而美国须在与中国抗衡和合作之间做出选择。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_australia_siege_anniversary" target="bbc-mirror">澳大利亚群众悼念悉尼人质事件一周年</a>
 </h2>
 <p>澳洲群众悼念悉尼马丁广场咖啡厅人质事件一周年纪念，该词袭击共造成包括枪手在内的三人死亡。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>欧洲复兴开发银行理事会通过接受中国加入该行的决议。分析人士认为，中国成为股东，有助于中国投资开辟新渠道，也有利于复兴开发银行扩大中亚地区业务。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151214_world_postponed_match" target="bbc-mirror">乘飞机跨万里来看球 抵达后才知比赛推迟</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_japan_india_rail" target="bbc-mirror">日本获得印度高铁协议促起国内改良声</a>
 </h2>
 <p>日本首相安倍晋三在刚结束的印度访问中，正式取得了建设印度高速铁道的协议，这是日本在两个月前与中国竞争印尼高铁计划失败后，成功夺取了更重大的印度市场。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_australia_teen_guilty" target="bbc-mirror">澳大利亚17岁少年承认恐怖罪行</a>
-</h2>
-<p>澳大利亚警方今年5月在墨尔本一次突袭行动中逮捕的一名少年对恐怖主义指控认罪。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
