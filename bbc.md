@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_taiwan_tsai_property" target="bbc-mirror">民进党公布蔡英文财产反驳“炒地指控”</a>
+</h2>
+<p>面对蓝营人士提出新证据指控总统候选人蔡英文涉嫌炒卖土地获得暴利，民进党公布了蔡英文近20年以来12次的财产申报明细作为回应。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151215_uk_peake_iss_docking" target="bbc-mirror">英国首位宇航员皮克抵达国际空间站</a>
 </h2>
 <p>俄罗斯联盟号飞船成功与国际空间站对接。这是英国宇航员皮克首次访问国际空间站。皮克将在国际空间站逗留7个月，进行一系列科学实验。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>报道说，警方还在法国北部抓捕了两名涉嫌给一月份那次袭击中的一名枪手提供武器的嫌疑人。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151215_vid_spratly" target="bbc-mirror">视频：BBC记者直击中国南海造岛</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151215_press" target="bbc-mirror">英媒：中国的经济“已经过了巅峰”？</a>
 </h2>
 <p>中国政府对维权人士的全面打压，中国的“经济奇迹”是否已是明日黄花？这是今天英国报章上有关中国的新闻焦点。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151215_us_fed_rate_anticipation" target="bbc-mirror">分析：全球忐忑等候美联储是否升息</a>
-</h2>
-<p>多方预测美联储年终最后一会将宣布调升基本利率；有分析认为即使决定升息可能不久还要降回零。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
