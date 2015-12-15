@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_us_china_arms_race" target="bbc-mirror">美舰队司令：南海争端或引发地区军备竞赛</a>
+</h2>
+<p>美国海军太平洋舰队司令斯威夫特警告说，南中国海争端可能令该地区卷入军备竞赛，因为各国越来越试图以武力而非国际法来解决领土争议。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_taiwan_tsai_property" target="bbc-mirror">民进党公布蔡英文财产反驳“炒地指控”</a>
 </h2>
 <p>面对蓝营人士提出新证据指控总统候选人蔡英文涉嫌炒卖土地获得暴利，民进党公布了蔡英文近20年以来12次的财产申报明细作为回应。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>当地官员没有披露威胁的具体性质，但是形容事件涉及背包，要求公众提高警惕。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151215_star_wars_premiere" target="bbc-mirror">《星球大战》：新片洛杉矶首映星光灿烂</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>曾长期被天空卫视垄断的英超足球直播市场继BT后，又半路杀出维珍集团希望分杯羹。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151215_mao_zedong_letter_sotheby" target="bbc-mirror">毛泽东英文信件90万美元在伦敦被拍卖</a>
 </h2>
@@ -117,23 +123,17 @@
 </h2>
 <p>此前，BBC记者独家报道称，澳大利亚军方在争议的南海上空进行“航行自由”飞行。澳大利亚国防部也向BBC证实了这一行动。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_australia_patrol_scs_china_reax" target="bbc-mirror">中国回应澳南海飞行：“不要横生枝节”</a>
 </h2>
 <p>此前，BBC记者独家报道称，澳大利亚军方在争议的南海上空进行“航行自由”飞行。澳大利亚国防部也向BBC证实了这一行动。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151215_coc_kashi_experiece" target="bbc-mirror">大家谈中国：我的喀什亲历</a>
 </h2>
 <p>我今年五一节期间来喀什时，一路请朋友陪同。这是二次来喀什，我彻底独立了，大部分时间独自行动，而且常乘坐公交车。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151215_press" target="bbc-mirror">英媒：中国的经济“已经过了巅峰”？</a>
-</h2>
-<p>中国政府对维权人士的全面打压，中国的“经济奇迹”是否已是明日黄花？这是今天英国报章上有关中国的新闻焦点。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
