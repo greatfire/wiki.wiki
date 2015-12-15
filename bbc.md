@@ -39,7 +39,7 @@
 </h2>
 <p>英国为限制欧盟移民数量而改革福利制度在欧盟受到反对，英国外交大臣哈蒙德称，英国愿意为达到这一目标，听取各方意见。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_argentine_bus_crash" target="bbc-mirror">阿根廷一辆大客车坠河谷41名警察丧生</a>
 </h2>
