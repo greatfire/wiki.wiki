@@ -33,7 +33,7 @@
 </h2>
 <p>台湾总统大选举行抽籤，同时也敲定3组候选人，会在2016年的1月中投票前，举办3场辩论会，第一场最快于12月18日登场。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151214_uk_cut_migration" target="bbc-mirror">英外相：将为削减移民数量听取不同方案</a>
 </h2>
