@@ -81,13 +81,13 @@
 </h2>
 <p>此前，BBC记者独家报道称，澳大利亚军方在争议的南海上空进行“航行自由”飞行。澳大利亚国防部也向BBC证实了这一行动。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_australia_patrol_scs_china_reax" target="bbc-mirror">中国回应澳南海飞行：“不要横生枝节”</a>
 </h2>
 <p>此前，BBC记者独家报道称，澳大利亚军方在争议的南海上空进行“航行自由”飞行。澳大利亚国防部也向BBC证实了这一行动。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151215_coc_kashi_experiece" target="bbc-mirror">大家谈中国：我的喀什亲历</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>BBC记者傅东飞（Rupert Wingfield-Hayes ）重返南沙群岛直击中国填海工程，遭到了中国海军的驱逐和威胁警告。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151215_fooc_malausian_pm_razak" target="bbc-mirror">记者来鸿：敢揪老虎尾巴的漫画家</a>
 </h2>
 <p>马来西亚总理金融、腐败丑闻缠身，为漫画家提供了丰富素材。问题是，拿笔作武器、在“红二代”头上动土，后果可能很严重。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_hkreview_hkdream_having_property" target="bbc-mirror">香港观察：实现自有住房的“香港梦”</a>
 </h2>
