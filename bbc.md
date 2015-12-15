@@ -27,7 +27,7 @@
 </h2>
 <p>中共领导人毛泽东在1937年写的信件在伦敦拍卖中以90万美元的价格售出。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151215_vid_peake_iss" target="bbc-mirror">视频：英国首位宇航员皮科前往国际空间站</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>BBC记者傅东飞（Rupert Wingfield-Hayes ）重返南沙群岛直击中国填海工程期间，目击澳大利亚军机向中国海军喊话。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151215_aud_spratly_chinese_navy" target="bbc-mirror">音频：中国海军警告BBC采访队飞机</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>美国前国家安全顾问布热津斯基提出，中国可以在中东问题上给予美国帮助，而美国须在与中国抗衡和合作之间做出选择。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>

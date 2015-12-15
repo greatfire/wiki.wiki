@@ -32,7 +32,7 @@
 </h2>
 <p>浦志强被控“煽动民族仇恨”和“寻衅滋事”两项罪名。一份曝光的文件显示，检方的指控援引浦志强七条微博的内容，其中涉及新疆政策、民族暴力和共产党的领导等。                Yongping Xu/European Pressphoto Agency                2012年12月28日，人权律师浦志强在重庆市高级人民法院外接受记者采访。                周一，中国的著名人权律师、50岁的浦志强因“煽动民族仇恨”和“寻衅滋事”两项指控在北京受审。他的支持者表示，这些指控是为了让中国最为知名的一位社会活动人士噤声。一份有代理浦志强案的莫少平律师事务所信头的文...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151214/c14dalailama6/" target="nyt-mirror">最后的达赖喇嘛？（完）：自愿的终结</a>
 </h2>
@@ -134,7 +134,7 @@
 </h2>
 <p>曾几何时，“骨肉皮”被称作是俯首帖耳的放荡女人。而如今，积极展现性魅力已渗入主流文化；她们则摇身一变成为时尚偶像、嬉皮华丽风先驱。这些女人真面貌是怎样的？                Baron Wolman                骨肉皮乐队“G.T.O.”的成员帕米拉·德斯·巴里斯                                                                                                Anna Webber/WireImage                    巴戎·沃尔曼。         ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151214/c14iht-edodgaard/" target="nyt-mirror">南海灰色地带的危险游戏</a>
 </h2>
