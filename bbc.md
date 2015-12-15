@@ -21,7 +21,7 @@
 </h2>
 <p>中共领导人毛泽东在1937年写的信件在伦敦拍卖中以90万美元的价格售出。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151215_peake_iss" target="bbc-mirror">英国宇航员皮克飞往国际空间站</a>
 </h2>
@@ -105,13 +105,13 @@
 </h2>
 <p>美国前国家安全顾问布热津斯基提出，中国可以在中东问题上给予美国帮助，而美国须在与中国抗衡和合作之间做出选择。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_australia_siege_anniversary" target="bbc-mirror">澳大利亚群众悼念悉尼人质事件一周年</a>
 </h2>
 <p>澳洲群众悼念悉尼马丁广场咖啡厅人质事件一周年纪念，该词袭击共造成包括枪手在内的三人死亡。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_taiwan_ase_bid_spil" target="bbc-mirror">台湾日月光拟并购矽品　截断中国紫光收购</a>
 </h2>
