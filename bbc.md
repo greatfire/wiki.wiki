@@ -81,7 +81,7 @@
 </h2>
 <p>12月12日晚，当法国外交部长法比尤斯宣布经过两周艰苦的谈判，在最后一刻终于达成一项有世界上195个国家同意的全球性气候协议时。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151215_aud_spratly_australian_pilot" target="bbc-mirror">音频：澳大利亚军机飞行员向中国海军喊话</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>BBC记者傅东飞（Rupert Wingfield-Hayes ）重返南沙群岛直击中国填海工程，遭到了中国海军的驱逐和威胁警告。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151215_peake_iss" target="bbc-mirror">英国宇航员皮克飞往国际空间站</a>
 </h2>
