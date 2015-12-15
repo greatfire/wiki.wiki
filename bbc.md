@@ -21,7 +21,7 @@
 </h2>
 <p>报道说，警方还在法国北部抓捕了两名涉嫌给一月份那次袭击中的一名枪手提供武器的嫌疑人。</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_europe_immigration_border" target="bbc-mirror">移民危机：欧盟推出组建新边境部队计划</a>
 </h2>
