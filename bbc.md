@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151215_uk_peake_iss_docking" target="bbc-mirror">英国首位宇航员皮克抵达国际空间站</a>
+</h2>
+<p>俄罗斯联盟号飞船成功与国际空间站对接。这是英国宇航员皮克首次访问国际空间站。皮克将在国际空间站逗留7个月，进行一系列科学实验。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_cpj_china_journalists" target="bbc-mirror">保护记者委员会：中国监禁记者居世界首位</a>
+</h2>
+<p>保护记者委员会发表年度报告指出，按照今年12月1日的记录，全世界有199名记者遭到监禁，其中包括中国记者49名。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_russia_missile_accident" target="bbc-mirror">俄罗斯试射巡航导弹走偏击中一座居民楼</a>
 </h2>
 <p>俄罗斯试射巡航导弹走偏，其中一部分弹体击中北极地区的一座居民楼，但是目前还没有伤亡报道。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_us_school_threat" target="bbc-mirror">美国洛杉矶地区因安全威胁关闭所有学校</a>
 </h2>
@@ -45,7 +57,7 @@
 </h2>
 <p>中共领导人毛泽东在1937年写的信件在伦敦拍卖中以90万美元的价格售出。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151215_vid_peake_iss" target="bbc-mirror">视频：英国首位宇航员皮科前往国际空间站</a>
 </h2>
@@ -63,7 +75,7 @@
 </h2>
 <p>BBC记者傅东飞（Rupert Wingfield-Hayes ）重返南沙群岛直击中国填海工程期间，目击澳大利亚军机向中国海军喊话。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151215_aud_spratly_chinese_navy" target="bbc-mirror">音频：中国海军警告BBC采访队飞机</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151215_us_fed_rate_anticipation" target="bbc-mirror">分析：全球忐忑等候美联储是否升息</a>
 </h2>
 <p>多方预测美联储年终最后一会将宣布调升基本利率；有分析认为即使决定升息可能不久还要降回零。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_russia_america_meet_moscow" target="bbc-mirror">叙利亚危机：美俄莫斯科谈判试图缩小分歧</a>
-</h2>
-<p>美国国务卿克里在莫斯科谈判，试图缩小美国同俄罗斯在为结束叙利亚内战政治进程上的分歧。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_special_south_china_sea_islands" target="bbc-mirror">特写：飞近南中国海上的“中国新岛礁”</a>
-</h2>
-<p>BBC记者傅东飞（Rupert Wingfield-Hayes ）重返南沙群岛直击中国填海工程，遭到了中国海军的驱逐和威胁警告。</p>
 <p>
 	<small> ============== 9小时前</small>
 </p>
