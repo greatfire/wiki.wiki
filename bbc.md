@@ -45,7 +45,7 @@
 </h2>
 <p>近日，中国投资者决定收购曼城俱乐部母公司13%的股权，再一次将这个国家对足球的情结放到了聚光灯下。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151214_ebrd_china_membership" target="bbc-mirror">中国正式成为欧洲复兴开发银行股东</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>一名生活在澳大利亚的英甲球队绍森德联的球迷长途跋涉了一万英里来英格兰看比赛，没成想那场比赛给推迟了。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_us_obama_is" target="bbc-mirror">奥巴马：美国以空前力度打击“伊斯兰国”</a>
 </h2>
 <p>美国总统奥巴马在五角大楼发表讲话表示，美国正在以前所未有的力度对“伊斯兰国”进行打击，希望缓解公众的担忧情绪。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_taiwan_election_debate" target="bbc-mirror">台湾2016年大选电视辩论有望举行</a>
 </h2>
