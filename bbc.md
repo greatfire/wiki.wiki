@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_australia_patrol_scs_china_reax" target="bbc-mirror">中国回应澳南海飞行：“不要横生枝节”</a>
+</h2>
+<p>此前，BBC记者独家报道称，澳大利亚军方在争议的南海上空进行“航行自由”飞行。澳大利亚国防部也向BBC证实了这一行动。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_russia_america_meet_moscow" target="bbc-mirror">叙利亚危机：美俄莫斯科谈判试图缩小分歧</a>
 </h2>
 <p>美国国务卿克里在莫斯科谈判，试图缩小美国同俄罗斯在为结束叙利亚内战政治进程上的分歧。</p>
@@ -39,13 +45,13 @@
 </h2>
 <p>美国前国家安全顾问布热津斯基提出，中国可以在中东问题上给予美国帮助，而美国须在与中国抗衡和合作之间做出选择。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_australia_siege_anniversary" target="bbc-mirror">澳大利亚群众悼念悉尼人质事件一周年</a>
 </h2>
 <p>澳洲群众悼念悉尼马丁广场咖啡厅人质事件一周年纪念，该词袭击共造成包括枪手在内的三人死亡。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_taiwan_ase_bid_spil" target="bbc-mirror">台湾日月光拟并购矽品　截断中国紫光收购</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>近日，中国投资者决定收购曼城俱乐部母公司13%的股权，再一次将这个国家对足球的情结放到了聚光灯下。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151214_ebrd_china_membership" target="bbc-mirror">中国正式成为欧洲复兴开发银行股东</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_merkel_refugees" target="bbc-mirror">默克尔：移民危机对欧洲是“历史性的考验”</a>
 </h2>
 <p>德国总理默克尔说目前的移民危机对欧洲是“历史性的考验”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_vietnam_party_plenary" target="bbc-mirror">越共中央全会召开推选政治局委员候选人</a>
-</h2>
-<p>12月14日越南共产党第11届中央委员会第13次会议在河内开幕，会议的主要议题是选出新的中央委员会委员和政治局委员的候选人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
