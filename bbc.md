@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_paris_attack_arrest_suspect" target="bbc-mirror">巴黎袭击：警方逮捕一名嫌犯</a>
+</h2>
+<p>报道说，警方还在法国北部抓捕了两名涉嫌给一月份那次袭击中的一名枪手提供武器的嫌疑人。</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_europe_immigration_border" target="bbc-mirror">移民危机：欧盟推出组建新边境部队计划</a>
+</h2>
+<p>欧盟推出引起争议的欧盟边界和海岸卫队计划，这是欧盟限制空前移民努力的一部分。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_australia_patrol_scs_china_reax" target="bbc-mirror">中国回应澳南海飞行：“不要横生枝节”</a>
 </h2>
 <p>此前，BBC记者独家报道称，澳大利亚军方在争议的南海上空进行“航行自由”飞行。澳大利亚国防部也向BBC证实了这一行动。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_world_teacher_attack_invented" target="bbc-mirror">巴黎被刺教师承认暴力袭击属自我编造</a>
 </h2>
 <p>法国检方说，此前自称在学校课堂里被一名喊着“伊斯兰国”的男子刺伤的教师承认，这是他自己编造的故事。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151214_aamer" target="bbc-mirror">被囚关塔那摩英国男子“无意起诉政府”</a>
-</h2>
-<p>曾经被囚禁在古巴关塔那摩美军基地长达14年之久的一名英国公民最近获释回国。他在接受BBC采访时表示目前不准备对英国政府提出诉讼。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_merkel_refugees" target="bbc-mirror">默克尔：移民危机对欧洲是“历史性的考验”</a>
-</h2>
-<p>德国总理默克尔说目前的移民危机对欧洲是“历史性的考验”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

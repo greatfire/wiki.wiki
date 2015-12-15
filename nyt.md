@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151215/c15lottery/" target="nyt-mirror">神秘伊拉克人买美国彩票中640万美元</a>
+</h2>
+<p>一张俄勒冈州发行的彩票阴错阳差地落到一个伊拉克人手中，而且为他赢得了640万美元的大奖！美国博彩官员兑付了奖金，但这人是谁，彩票销售途径是否合法，仍有悬疑。                Meg Roussos for The New York Times                俄勒冈州本德市熟食店Pinky's的所有人杰克·佩德罗。通过国际网络服务在这里买到的一张彩票价值640万美元。                西雅图——来自巴格达的这名男子本月突然出现在俄勒冈州塞勒姆市的一座政府办公楼前，手中握着一张据他称价值640万美元的纸。他礼貌地要求对他的名字保密，而后告诉政府官员，他已...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20151215/t15whletter/" target="nyt-mirror">与总统夫妇合影，白宫新年季的例行尴尬事</a>
 </h2>
 <p>每年12月，白宫要举行各种新年活动。在与总统夫妇合影的六秒钟里，有人讲笑话，有人要求采访，有人主动给出建议，有人和总统击掌，但也有嘉宾一言不发，茫然地瞪着总统。                Doug Mills/The New York Times                白宫国宴厅为圣诞假日装饰一新，本月这里将举行20次节日招待会。                                    Carolyn Kaster/Associated Press                    上星期，美国总统贝拉克·奥巴马在两次光明节招待会的第二次招待会上，在白宫东厅欢迎宾...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151214/c14dalailama6/" target="nyt-mirror">最后的达赖喇嘛？（六）：自愿的终结</a>
 </h2>
 <p>达赖喇嘛不避讳正统宗教制度的弊端。他说：“我自愿终结了达赖喇嘛制度，并为此感到自豪。”他仍然渴望回到中国，不以达赖喇嘛的身份，而是作为一名佛教徒。                Christian Charisius/DPA, via AFP — Getty Images                                （一）暮年的偶像（二）肉体与精神的流亡（三）两个身份（四）独立还是自治（五）名存实亡？与丹增曲杰的巴塞尔会面过了几个月后，我去参观他在达兰萨拉的家。那是一栋两层的现代建筑，坐落在半山腰上，环境僻静，步行15分钟便可至达赖喇嘛的宅邸。从那栋小楼可以俯瞰英国人修建的一...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151214/c14deal/" target="nyt-mirror">巴黎协议：一个终结化石燃料的承诺</a>
-</h2>
-<p>巴黎气候峰会达成协议，几乎每个国家都承诺逐渐减少排放，这是里约大会以来，世界首次达成如此普遍的共识。立法与科技突破将是未来兑现承诺的关键。                Rajesh Kumar Singh/Associated Press                本月早些时候，印度勒克瑙的煤炭商贩。印度正在努力帮助该国一半多的人口摆脱贫困，为其中3亿人提供基本电力，印度的人口达到了12.5亿。                                    Martin Bureau/Agence France-Presse — Getty Images             ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
