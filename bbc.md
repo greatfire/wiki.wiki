@@ -39,7 +39,7 @@
 </h2>
 <p>中国媒体发现谷开来、刘志军获得减刑后，北京两大报章强调减刑符合法律规定。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151215_us_bill_cosby_lawsuit" target="bbc-mirror">美国影星考斯比被指性侵　现向数名女性提告</a>
 </h2>
