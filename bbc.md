@@ -27,7 +27,7 @@
 </h2>
 <p>美国国务卿克里在莫斯科谈判，试图缩小美国同俄罗斯在为结束叙利亚内战政治进程上的分歧。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151215_fooc_malausian_pm_razak" target="bbc-mirror">记者来鸿：敢揪老虎尾巴的漫画家</a>
 </h2>
