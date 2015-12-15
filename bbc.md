@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151214_ebrd_china_membership" target="bbc-mirror">中国正式成为欧洲复兴开发银行股东</a>
+</h2>
+<p>欧洲复兴开发银行理事会通过接受中国加入该行的决议。分析人士认为，中国成为股东，有助于中国投资开辟新渠道，也有利于复兴开发银行扩大中亚地区业务。</p>
+<p>
+	<small> ============== 7小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151214_world_postponed_match" target="bbc-mirror">乘飞机跨万里来看球 抵达后才知比赛推迟</a>
 </h2>
 <p>一名生活在澳大利亚的英甲球队绍森德联的球迷长途跋涉了一万英里来英格兰看比赛，没成想那场比赛给推迟了。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/12/151214_cr_venezuela_china_investment" target="bbc-mirror">点评中国：中国为什么总要做冤大头？</a>
 </h2>
 <p>委内瑞拉选举委员会2015年12月7日凌晨宣布，反对党联盟赢得多数席位。目前执政的统一社会党十几年来保持着与中国的良好关系。而反对党联盟上台后，两国之间的关系可能面临重新调整。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151214_fooc_leaving_nepal" target="bbc-mirror">记者来鸿：男人的心痛—出国还是留下？</a>
-</h2>
-<p>大地震后，尼泊尔满目疮痍。现在，许多家庭的顶梁柱面临两难选择：走了，谁来重建家园？留下，怎么挣钱养家？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
