@@ -57,7 +57,7 @@
 </h2>
 <p>曾经被囚禁在古巴关塔那摩美军基地长达14年之久的一名英国公民最近获释回国。他在接受BBC采访时表示目前不准备对英国政府提出诉讼。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_merkel_refugees" target="bbc-mirror">默克尔：移民危机对欧洲是“历史性的考验”</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>日本首相安倍晋三在刚结束的印度访问中，正式取得了建设印度高速铁道的协议，这是日本在两个月前与中国竞争印尼高铁计划失败后，成功夺取了更重大的印度市场。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_australia_teen_guilty" target="bbc-mirror">澳大利亚17岁少年承认恐怖罪行</a>
 </h2>
