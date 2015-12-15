@@ -27,7 +27,7 @@
 </h2>
 <p>俄罗斯联盟号飞船成功与国际空间站对接。这是英国宇航员皮克首次访问国际空间站。皮克将在国际空间站逗留7个月，进行一系列科学实验。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_cpj_china_journalists" target="bbc-mirror">保护记者委员会：中国监禁记者居世界首位</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>俄罗斯试射巡航导弹走偏，其中一部分弹体击中北极地区的一座居民楼，但是目前还没有伤亡报道。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_us_school_threat" target="bbc-mirror">美国洛杉矶地区因安全威胁关闭所有学校</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中共领导人毛泽东在1937年写的信件在伦敦拍卖中以90万美元的价格售出。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151215_vid_peake_iss" target="bbc-mirror">视频：英国首位宇航员皮科前往国际空间站</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>BBC记者傅东飞（Rupert Wingfield-Hayes ）重返南沙群岛直击中国填海工程期间，目击澳大利亚军机向中国海军喊话。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151215_aud_spratly_chinese_navy" target="bbc-mirror">音频：中国海军警告BBC采访队飞机</a>
 </h2>
