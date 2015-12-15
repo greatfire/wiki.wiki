@@ -29,11 +29,17 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_view_paris_climate_deal_election" target="bbc-mirror">观点：法国人迎接挑战——从气候峰会到法国大区选举</a>
+</h2>
+<p>12月12日晚，当法国外交部长法比尤斯宣布经过两周艰苦的谈判，在最后一刻终于达成一项有世界上195个国家同意的全球性气候协议时。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151215_peake_iss" target="bbc-mirror">英国宇航员皮克飞往国际空间站</a>
 </h2>
 <p>英国第一位正式宇航员蒂姆·皮克（Tim Peake）乘坐飞往国际空间站的火箭从哈萨克斯坦起飞。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_paris_attack_arrest_suspect" target="bbc-mirror">巴黎袭击：警方逮捕一名嫌犯</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_south_china_sea_us" target="bbc-mirror">“美国海军明年初拟再巡航南海岛礁”</a>
 </h2>
 <p>美国三名国防部官员表示今年内或不再派遣军舰到中国南海岛礁12海里内巡航。但同时有匿名官员称将在1月恢复。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_china_bo_reduced_sentence" target="bbc-mirror">北京报章：谷开来刘志军减刑非享特殊待遇</a>
-</h2>
-<p>中国媒体发现谷开来、刘志军获得减刑后，北京两大报章强调减刑符合法律规定。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
