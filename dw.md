@@ -17,6 +17,61 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HNSk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">全球54名记者被扣作人质</a>
+</h2>
+<p>
+<p>
+<b>绑架减少，人质记者增加</b></p>
+<p>
+（德国之声中文网）周二（2015.12.15），位于巴黎的"记者无疆界"组织发表年度报告指出，即将过去的一年里，备受关注的仍然是新闻工作者在行使职业期间遭到绑架的现象。虽然今年全球范围内新遭绑架的记者人数同比有所下降，但作为"人质"的记者数量却高于2014年。目前，全球共有54名记者作为人质受到扣押，其中有一名女性。记者无疆界组织认为，记者人质增加的原因同也门暴力冲突加剧有关。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B0%83%E6%9F%A5%E5%85%A8%E7%90%83%E5%AA%92%E4%BD%93%E8%87%AA%E7%94%B1%E7%8A%B6%E5%86%B510%E5%B9%B4%E6%9D%A5%E6%9C%80%E4%B8%A5%E5%B3%BB/a-18417239" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">调查：全球媒体自由状况10年来最严峻</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>“自由之家”组织发布全球新闻自由报告，在199个国家和地区中，中国位列第186位。单独列出的香港位列83位。 (29.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AE%B0%E8%80%85%E6%97%A0%E7%96%86%E7%95%8C%E7%BB%84%E7%BB%87%E5%85%A8%E7%90%83%E6%96%B0%E9%97%BB%E4%BB%8E%E4%B8%9A%E7%8E%AF%E5%A2%83%E8%B6%8A%E5%8F%91%E5%8D%B1%E9%99%A9/a-18133830" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">记者无疆界组织：全球新闻从业环境越发危险</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>记者无疆界组织发表的最新年度报告显示，今年到目前为止，全球范围内已经有119名记者遭到绑架，比2013年增加37%。 (16.12.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%A9%BB%E5%8D%8E%E8%AE%B0%E8%80%85%E7%AD%BE%E8%AF%81%E8%A2%AB%E6%8B%92-%E8%A7%A3%E9%93%83%E8%BF%98%E9%A1%BB%E7%B3%BB%E9%93%83%E4%BA%BA/a-18058920" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">驻华记者签证被拒 “解铃还须系铃人”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>习近平周三在罕见即席回答外国记者提问，针对北京拒绝发给驻华外媒记者签证一事表示，“解铃还须系铃人”，暗指外媒必须自行为此负责。 (12.11.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+过去一年里，共有79名记者遭遇绑架，同比下降34%，这一现象同乌克兰东部局势缓解有关。此外，仍有8名记者"失踪"，目前不知他们是否已被杀害或遭到绑架。而绑架记者最多的地方是叙利亚，共有26人。肆虐于叙利亚和伊拉克的"伊斯兰国"堪称最大的绑架者：18位记者目前处在"伊斯兰国"的魔掌中。"记者无疆界"的报告写道，在一些冲突地区，"人质工业"俨然成为发展趋势。</p>
+<p>
+"记者无疆界"的报告还指出，今年以来在押记者人数为153人，同比下降14%。记者受国家机器打压甚至入狱的现象在中国、埃及、伊朗等地仍然十分严重。"记者无疆界"依照惯例将在年底公布今年度因公殉职的新闻记者人数。 </p>
+<p>
+<b>记者保护委员会：中国在押记者占全球四分之一</b></p>
+<p>
+周二，另一个新闻记者组织即位于纽约的记者保护委员会（Committee to Protect Journalists，CPJ）发表了监禁记者国别排行名单，该组织在同时发表的报告中指出，中国、埃及、伊朗是记者因其职业受到关押最多的国家。按照该报告的内容，截止到今年12月1日，全球监禁记者共199名，其中中国占了四分之一。报告尤其写道，习近平领导下的中共将49名记者投入监狱，而这是记者保护委员会自1990年发表年度调查以来出自中国的最高数据。</p>
+<p>
+报告还单独提到没有写入名单的记者薛赫莱提·吾守尔（Shohret Hoshur）在中国被捕的三兄弟。薛赫莱提·吾守尔供职于位于华盛顿的自由亚洲电台。报告指，监禁这名维族记者三名兄弟的做法是报复行径，旨在让指责政府的批评噤声。</p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HNRn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国军方警告南中国海地区将出现军备竞赛</a>
 </h2>
 <p>
@@ -685,43 +740,6 @@ rechts
 杰安迪说，共产党的控制之术近乎完美，可以让中国社会呈现出让人陶醉的活力，模煳了政府对异见者无所不在的限制。现如今，官方大肆宣传“民主”、“公正”等理念，但它的公民却因倡导自由选举或就工厂污染问题起诉政府而遭到监禁。</p>
 <p>
 [摘编自其它媒体，不代表德国之声观点]</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HMcr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德内政部长：遣返难民存在可能性</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国内政部长德迈齐埃向《星期日世界报》表示，如果未来德国在边境处遣返难民，将是合法行为。不过，德迈齐埃也表示，迄今为止并未做出这样的政治决策。他解释说："如果外部边界不能得到有效保护，申根区内部将无法长期维持免除边境检查的做法。"</p>
-<p>
-德迈齐埃同时强调，欧盟外部边界的维护以及与土耳其就难民危机的谈判仍具有"时间上和内容上的优先地位"。"如果采取其它措施，那就必须直接了当，而不是事先谈来谈去。"这位内政部长暗示若关闭边境或将不予事先公告。</p>
-<p>
-<b>"我们需要长期有效的解决方案"</b></p>
-<p>
-德迈齐埃称，有关在边境处遣返难民的可能性，早在9月就已成为辩论的议题。当时，由于大量新难民从匈牙利和奥地利涌入，德国引入边境检查。这位内政部长认为，遣返难民是最后的办法。他说："我们需要一个长期有实际效果的解决方案，因此，最重要的还是保护好欧盟的外部边界。"</p>
-<p>
-难民政策将是下周初在卡尔斯鲁厄举行的基民盟党代会的中心议题。一份决议文本草案对基民盟主席、总理默克尔的立场予以支持。文中尽管也提及减少难民人数的愿望，但主要的途径是解决难民问题的根源、在欧盟内部进行难民的再分配以及加强欧盟边界保护等。文本中未提及限制接收难民人数。默克尔始终表示，这样的措施将无法落实。基民盟内不少人曾提出采取相关措施的要求。</p>
-<p>
-默克尔向周六出版的《奥古斯堡汇报》表示："我在致力于减少（难民）人数。"但是，"如果相信我们能在德奥边境处解决难民问题，那将是一种幻觉"。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18914889/18819765" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18819765_401,00.jpg" alt="Österreich Grenze Deutschland Wegscheid Grenzschild Flüchtlinge" title="11月初在德奥边境处的难民"></a>
-<p>11月初在德奥边境处的难民</p>
-</div> <p>
-<b>寻找出路</b></p>
-<p>
-对于默克尔拒绝设立难民人数的上限，基民盟内部存在不少争议。为解决争议，基民盟高层周日下午在卡尔斯鲁厄举行会议，为党代会做准备。</p>
-<p>
-德国内政部长德迈齐埃在接受《世界报》采访时，拒绝预测2016年前往德国的难民人数。他说："我无法对此作出预测，也不愿意这样做。我将致力于（让难民人数）明显低于2015年的数字。"今年年底之际，约有100万人进入了德国。</p>
-<p>
-德迈齐埃也为德法提出的建议作出辩护。该建议是，在难民危机中赋予欧盟外部边界管理署（Frontex）更大的干预权。他说："我们在欧盟有明确的约定，欧盟外部边界必须受到保护。这是申根区取消内部边境检查的基础。"他说，如今这一点受到损害。</p>
-<p>
-德迈齐埃和法国内政部长希望未来允许欧盟外部边界管理署接管一个国家的外部边界，即便在该成员国未做出请求的情况下。德迈齐埃承认："这是很重大的干预。"欧盟委员会将于12月15日提出一项有关欧盟外部边界管理局的决议草案。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
