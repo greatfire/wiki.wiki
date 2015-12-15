@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151215_peake_iss" target="bbc-mirror">英国宇航员皮克飞往国际空间站</a>
+</h2>
+<p>英国第一位正式宇航员蒂姆·皮克（Tim Peake）乘坐飞往国际空间站的火箭从哈萨克斯坦起飞。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_paris_attack_arrest_suspect" target="bbc-mirror">巴黎袭击：警方逮捕一名嫌犯</a>
 </h2>
 <p>报道说，警方还在法国北部抓捕了两名涉嫌给一月份那次袭击中的一名枪手提供武器的嫌疑人。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_europe_immigration_border" target="bbc-mirror">移民危机：欧盟推出组建新边境部队计划</a>
 </h2>
@@ -32,6 +38,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_australia_patrol_scs_china_reax" target="bbc-mirror">中国回应澳南海飞行：“不要横生枝节”</a>
 </h2>
 <p>此前，BBC记者独家报道称，澳大利亚军方在争议的南海上空进行“航行自由”飞行。澳大利亚国防部也向BBC证实了这一行动。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151215_press" target="bbc-mirror">英媒：中国的经济“已经过了巅峰”？</a>
+</h2>
+<p>中国政府对维权人士的全面打压，中国的“经济奇迹”是否已是明日黄花？这是今天英国报章上有关中国的新闻焦点。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_taiwan_election_debate" target="bbc-mirror">台湾2016年大选电视辩论有望举行</a>
 </h2>
 <p>台湾总统大选举行抽籤，同时也敲定3组候选人，会在2016年的1月中投票前，举办3场辩论会，第一场最快于12月18日登场。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151214_uk_cut_migration" target="bbc-mirror">英外相：将为削减移民数量听取不同方案</a>
-</h2>
-<p>英国为限制欧盟移民数量而改革福利制度在欧盟受到反对，英国外交大臣哈蒙德称，英国愿意为达到这一目标，听取各方意见。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_argentine_bus_crash" target="bbc-mirror">阿根廷一辆大客车坠河谷41名警察丧生</a>
-</h2>
-<p>阿根廷西北部萨尔塔省发生一起重大交通事故，一辆满载警察的客车冲出公路桥坠入河谷，造成车上至少41人死亡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
