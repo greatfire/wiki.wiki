@@ -21,7 +21,7 @@
 </h2>
 <p>报道说，警方还在法国北部抓捕了两名涉嫌给一月份那次袭击中的一名枪手提供武器的嫌疑人。</p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_europe_immigration_border" target="bbc-mirror">移民危机：欧盟推出组建新边境部队计划</a>
 </h2>
@@ -38,6 +38,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_russia_america_meet_moscow" target="bbc-mirror">叙利亚危机：美俄莫斯科谈判试图缩小分歧</a>
 </h2>
 <p>美国国务卿克里在莫斯科谈判，试图缩小美国同俄罗斯在为结束叙利亚内战政治进程上的分歧。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_special_south_china_sea_islands" target="bbc-mirror">特写：飞近南中国海上的“中国新岛礁”</a>
+</h2>
+<p>BBC记者傅东飞（Rupert Wingfield-Hayes ）重返南沙群岛直击中国填海工程，遭到了中国海军的驱逐和威胁警告。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_argentine_bus_crash" target="bbc-mirror">阿根廷一辆大客车坠河谷41名警察丧生</a>
 </h2>
 <p>阿根廷西北部萨尔塔省发生一起重大交通事故，一辆满载警察的客车冲出公路桥坠入河谷，造成车上至少41人死亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_world_teacher_attack_invented" target="bbc-mirror">巴黎被刺教师承认暴力袭击属自我编造</a>
-</h2>
-<p>法国检方说，此前自称在学校课堂里被一名喊着“伊斯兰国”的男子刺伤的教师承认，这是他自己编造的故事。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
