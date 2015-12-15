@@ -27,7 +27,7 @@
 </h2>
 <p>美国总统奥巴马在五角大楼发表讲话表示，美国正在以前所未有的力度对“伊斯兰国”进行打击，希望缓解公众的担忧情绪。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_taiwan_election_debate" target="bbc-mirror">台湾2016年大选电视辩论有望举行</a>
 </h2>
