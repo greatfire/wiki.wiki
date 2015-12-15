@@ -27,7 +27,7 @@
 </h2>
 <p>一名生活在澳大利亚的英甲球队绍森德联的球迷长途跋涉了一万英里来英格兰看比赛，没成想那场比赛给推迟了。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_us_obama_is" target="bbc-mirror">奥巴马：美国以空前力度打击“伊斯兰国”</a>
 </h2>
