@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20151215/t15whletter/" target="nyt-mirror">与总统夫妇合影，白宫新年季的例行尴尬事</a>
+</h2>
+<p>每年12月，白宫要举行各种新年活动。在与总统夫妇合影的六秒钟里，有人讲笑话，有人要求采访，有人主动给出建议，有人和总统击掌，但也有嘉宾一言不发，茫然地瞪着总统。                Doug Mills/The New York Times                白宫国宴厅为圣诞假日装饰一新，本月这里将举行20次节日招待会。                                    Carolyn Kaster/Associated Press                    上星期，美国总统贝拉克·奥巴马在两次光明节招待会的第二次招待会上，在白宫东厅欢迎宾...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20151215/c15multiracial/" target="nyt-mirror">跨种族家庭的孩子，族裔身份自主选择</a>
 </h2>
 <p>我5岁的儿子身上有一半华人血统，但他却不认为自己是华人。我无法告诉孩子该如何思考种族身份的问题，也不能替他判断哪一个才是正确的选择。                Kip Fulbeck/The Hapa Project                基普·富尔贝克为The Hapa Project拍摄的一系列照片。                直到试着给五岁的儿子解释什么是种族，我才意识到自己对种族的了解原来如此之少。我们的家庭背景似乎也不算太复杂：我是华裔美国人，我丈夫是白人，一个有英格兰、荷兰和爱尔兰血统的美国人；我们有两个孩子。五岁的儿子知道我父母出生在中国，知道我有时会说广东话。他...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151214/c14deal/" target="nyt-mirror">巴黎协议：一个终结化石燃料的承诺</a>
 </h2>
 <p>巴黎气候峰会达成协议，几乎每个国家都承诺逐渐减少排放，这是里约大会以来，世界首次达成如此普遍的共识。立法与科技突破将是未来兑现承诺的关键。                Rajesh Kumar Singh/Associated Press                本月早些时候，印度勒克瑙的煤炭商贩。印度正在努力帮助该国一半多的人口摆脱贫困，为其中3亿人提供基本电力，印度的人口达到了12.5亿。                                    Martin Bureau/Agence France-Presse — Getty Images             ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151214/c14newspaper/" target="nyt-mirror">涉足报业，马云准备讲一个怎样的中国故事</a>
-</h2>
-<p>阿里巴巴投资1亿美元收购香港英文报纸《南华早报》，宣称将改善中国的媒体形象。在本已日趋恶化的香港媒体环境下，这会不会是骆驼背上最后的一根稻草？                Vincent Yu/Associated Press                阿里巴巴集团上周收购了《南华早报》，希望能够通过它来重塑媒体对中国的报道。图为一间有《南华早报》标志的香港报摊。                北京——中国共产党的宣传工作负责人刘奇葆曾对中国互联网巨头阿里巴巴的成功表示赞扬，将它作为那种令人振奋的中国故事，可以用以改善中国腐败和专制的国际名声。“我们也有许多标志性品牌和代表性人物，蕴藏着...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
