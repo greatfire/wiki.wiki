@@ -105,7 +105,7 @@
 </h2>
 <p>多方预测美联储年终最后一会将宣布调升基本利率；有分析认为即使决定升息可能不久还要降回零。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_russia_america_meet_moscow" target="bbc-mirror">叙利亚危机：美俄莫斯科谈判试图缩小分歧</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>特区政府从抑制楼价和增加房屋供应量入手改善民生，使港人的“香港梦”初见端倪。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_us_middle_east_china" target="bbc-mirror">布热津斯基：美国不能让中国做中东的旁观者</a>
 </h2>
