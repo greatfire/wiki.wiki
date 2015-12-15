@@ -72,7 +72,7 @@
 </h2>
 <p>SPAM //@自由职业者在浦东:原来如此！<br><br>RE: 逗死了，还带着序号呢，用机器发也不嫌脸疼。不说别的，共产党，你要点逼脸<br><img src="http://ww4.sinaimg.cn/large/9f51e775gw1eyzddr1zwbj20l60iijth.jpg"></p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3920100408741005" target="freeweibo-mirror">绝对不可能，必须保护倒数第一名。</a>
 </h2>

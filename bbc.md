@@ -21,7 +21,7 @@
 </h2>
 <p>台湾第一大半导体封测厂日月光周一晚间宣布向第二大厂矽品提出40亿美元并购提议。对抗中国紫光上周五向矽品提出的17亿美元收购案。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_south_china_sea_us" target="bbc-mirror">“美国海军明年初拟再巡航南海岛礁”</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>四十多名女性指曾被美国著名喜剧明星比尔·考斯比（Bill Cosby）性侵，考斯比反告其中数名女性，指控她们为了金钱利益而蓄意中伤他。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151215_ana_china_football_finance" target="bbc-mirror">分析：中国投资或将左右足球经济格局</a>
 </h2>
