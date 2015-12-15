@@ -39,7 +39,7 @@
 </h2>
 <p>特区政府从抑制楼价和增加房屋供应量入手改善民生，使港人的“香港梦”初见端倪。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_us_middle_east_china" target="bbc-mirror">布热津斯基：美国不能让中国做中东的旁观者</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国媒体发现谷开来、刘志军获得减刑后，北京两大报章强调减刑符合法律规定。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151215_us_bill_cosby_lawsuit" target="bbc-mirror">美国影星考斯比被指性侵　现向数名女性提告</a>
 </h2>
