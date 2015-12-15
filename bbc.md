@@ -21,7 +21,7 @@
 </h2>
 <p>一名生活在澳大利亚的英甲球队绍森德联的球迷长途跋涉了一万英里来英格兰看比赛，没成想那场比赛给推迟了。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_us_obama_is" target="bbc-mirror">奥巴马：美国以空前力度打击“伊斯兰国”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>法国检方说，此前自称在学校课堂里被一名喊着“伊斯兰国”的男子刺伤的教师承认，这是他自己编造的故事。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151214_aamer" target="bbc-mirror">被囚关塔那摩英国男子“无意起诉政府”</a>
 </h2>

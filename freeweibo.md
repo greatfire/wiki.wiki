@@ -24,7 +24,13 @@
 </h2>
 <p>回复@海明评说:有意为之？ //@海明评说:乌镇，乌有之乡。互联网大会在这边召开，名字耐人寻味。 //@邵明波:祝贺世界互联网大会在中国隆重召开！<br><br>RE: 世界已是互联网的世界，你却还在疯狂地删帖、屏蔽、禁言、销号，还在死抱陈规旧俗，抵御现代政治文明。说什么＂互联互通、共享共治，共建网络空间命运共同体＂，不过二十年，互联的是思维，互通的是观念，共享的是技术，共治的是一切人类文明成果。但是，你还是恐惧，因为制度而恐惧，因为权力而恐惧！<br><img src="http://ww1.sinaimg.cn/large/c57c1a49jw1ez02rq8klnj20fa088jsr.jpg"></p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3920259331009771" target="freeweibo-mirror">发表了博文《牡丹峰乐团与中朝关系的脆弱性》牡丹峰乐团与中朝关…</a>
+</h2>
+<p>发表了博文《牡丹峰乐团与中朝关系的脆弱性》牡丹峰乐团与中朝关系的脆弱性作者：youngboss转帖：ws​朝鲜与中国的关系自从金正恩执政以来就进入捉摸不定的时代。中国的改革开放所取得的经济http://t.cn/R4AYWPx</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3920257342774103" target="freeweibo-mirror">SPAM #温州生活#《瓯江轮渡最后一班》1995年开始营运…</a>
 </h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3920079298812316" target="freeweibo-mirror">【浙江乌镇用枪和坦克迎接第二届世界网络大会的召开】 只有1万…</a>
 </h2>
 <p>【浙江乌镇用枪和坦克迎接第二届世界网络大会的召开】 只有1万人口的乌镇，居然进驻两个师，外加特警等警种一共在乌镇的维稳人员4万多人！军队，坦克都进入了乌镇，这是世界互联网大会？还是准备发动世界大战？<br><img src="http://ww4.sinaimg.cn/large/0061hDb9jw1eyzjzznf1zj30c80gftaf.jpg"></p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3920073616521236" target="freeweibo-mirror">SPAM 乌镇风情，街上最多的是警察，一些女警很漂亮，有制服…</a>
-</h2>
-<p>SPAM 乌镇风情，街上最多的是警察，一些女警很漂亮，有制服大衣遮盖不住的时髦，大概还是警校学生。<br><img src="http://ww1.sinaimg.cn/large/4847721egw1eyzjccsq1bj218g0p0jy2.jpg"></p>
 <p>
 	<small> ============== 1天前</small>
 </p>
