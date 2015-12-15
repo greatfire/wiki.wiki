@@ -63,7 +63,13 @@
 </h2>
 <p>中国政府对维权人士的全面打压，中国的“经济奇迹”是否已是明日黄花？这是今天英国报章上有关中国的新闻焦点。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151215_us_fed_rate_anticipation" target="bbc-mirror">分析：全球忐忑等候美联储是否升息</a>
+</h2>
+<p>多方预测美联储年终最后一会将宣布调升基本利率；有分析认为即使决定升息可能不久还要降回零。</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_russia_america_meet_moscow" target="bbc-mirror">叙利亚危机：美俄莫斯科谈判试图缩小分歧</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151215_ana_china_football_finance" target="bbc-mirror">分析：中国投资或将左右足球经济格局</a>
 </h2>
 <p>近日，中国投资者决定收购曼城俱乐部母公司13%的股权，再一次将这个国家对足球的情结放到了聚光灯下。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151214_ebrd_china_membership" target="bbc-mirror">中国正式成为欧洲复兴开发银行股东</a>
-</h2>
-<p>欧洲复兴开发银行理事会通过接受中国加入该行的决议。分析人士认为，中国成为股东，有助于中国投资开辟新渠道，也有利于复兴开发银行扩大中亚地区业务。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
