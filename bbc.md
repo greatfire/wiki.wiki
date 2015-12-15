@@ -39,7 +39,7 @@
 </h2>
 <p>台湾第一大半导体封测厂日月光周一晚间宣布向第二大厂矽品提出40亿美元并购提议。对抗中国紫光上周五向矽品提出的17亿美元收购案。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_south_china_sea_us" target="bbc-mirror">“美国海军明年初拟再巡航南海岛礁”</a>
 </h2>
