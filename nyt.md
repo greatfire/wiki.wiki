@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151025/t25spielberg/" target="nyt-mirror">斯皮尔伯格谈新片：敌人没有特定面孔</a>
+</h2>
+<p>导演史蒂夫·斯皮尔伯格携新作《间谍之桥》接受时报专访，谈到该片的构思和创作过程，他对好莱坞女性和少数族裔电影人的期待，以及为何觉得自己更适合在70年前工作。                Jaap Buitendijk/DreamWorks Pictures and 20th Century Fox                斯皮尔伯格与汤姆·汉克斯在《间谍之桥》片场。                                    Damon Winter/The New York Times                    史蒂夫·斯皮尔伯格。               ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151215/c15chinalindesay/" target="nyt-mirror">威廉·林赛：我想让长城文物开口说话</a>
 </h2>
 <p>英国人威廉·林赛在中国生活过30年，出版了五本关于中国长城的书籍。他在新书《虚拟长城展：50件长城文物》中，用珍贵文物向世人展示与长城相关的历史。                Courtesy of William Lindesay                威廉·林赛出版的有关中国长城的新书通过武器、地图、陶瓷制品及其他在历史中发挥作用的文物探索了可以说是中国最著名的地标。                                    Courtesy of William Lindesay                                            ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151214/c14saudi/" target="nyt-mirror">沙特迎来里程碑时刻：女性首次参与选举并胜出</a>
 </h2>
 <p>作为宗教色彩浓厚的保守君主制国家，沙特举行首次允许女性投票和竞选的选举，十多名女性在地方议会赢得席位。尽管职权有限，这仍被视为该国女性参与公共事务的里程碑。                Ahmed Yosri/European Pressphoto Agency                在周六举行的沙特市政选举中，该国女性在利雅得的一处投票站投票。                沙特阿拉伯利雅得——官方周日表示，在沙特阿拉伯举行的第一次允许女性参加投票和竞选公职的选举中，有十多名女性在不同地区的地方议会中赢得席位。这一举动被一些人称赞为这个宗教色彩浓厚的保守君主制国家在允许女性参与公共...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151214/t14best-movies/" target="nyt-mirror">2015年时报影评人心中的最佳电影</a>
-</h2>
-<p>纽约今年上映900多部电影，许多因缺乏观众而来去匆匆。大制片公司和独立公司都有垃圾制作，但和往常一样，也不乏有价值的作品。时报影评人分享了今年最喜欢的影片。                Clockwise from top left: Aidan Monaghan/Twentieth Century Fox Film; Wilson Webb/The Weinstein Company; Jasin Boland/Warner Bros. Pictures; Jaap Buitendijk/DreamWorks and Twentieth Century Fox Film; Disney/P...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

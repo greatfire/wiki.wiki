@@ -41,9 +41,21 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_australia_patrol_scs_china_reax" target="bbc-mirror">中国外交部对BBC报道澳南海飞行做出回应</a>
+</h2>
+<p>此前，BBC记者独家报道称，澳大利亚军方在争议的南海上空进行“航行自由”飞行。澳大利亚国防部也向BBC证实了这一行动。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_australia_patrol_scs_china_reax" target="bbc-mirror">中国回应澳南海飞行：“不要横生枝节”</a>
 </h2>
 <p>此前，BBC记者独家报道称，澳大利亚军方在争议的南海上空进行“航行自由”飞行。澳大利亚国防部也向BBC证实了这一行动。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151215_coc_kashi_experiece" target="bbc-mirror">大家谈中国：我的喀什亲历</a>
+</h2>
+<p>我今年五一节期间来喀什时，一路请朋友陪同。这是二次来喀什，我彻底独立了，大部分时间独自行动，而且常乘坐公交车。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -93,7 +105,7 @@
 </h2>
 <p>台湾第一大半导体封测厂日月光周一晚间宣布向第二大厂矽品提出40亿美元并购提议。对抗中国紫光上周五向矽品提出的17亿美元收购案。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_south_china_sea_us" target="bbc-mirror">“美国海军明年初拟再巡航南海岛礁”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151214_ebrd_china_membership" target="bbc-mirror">中国正式成为欧洲复兴开发银行股东</a>
 </h2>
 <p>欧洲复兴开发银行理事会通过接受中国加入该行的决议。分析人士认为，中国成为股东，有助于中国投资开辟新渠道，也有利于复兴开发银行扩大中亚地区业务。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151214_world_postponed_match" target="bbc-mirror">乘飞机跨万里来看球 抵达后才知比赛推迟</a>
-</h2>
-<p>一名生活在澳大利亚的英甲球队绍森德联的球迷长途跋涉了一万英里来英格兰看比赛，没成想那场比赛给推迟了。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_us_obama_is" target="bbc-mirror">奥巴马：美国以空前力度打击“伊斯兰国”</a>
-</h2>
-<p>美国总统奥巴马在五角大楼发表讲话表示，美国正在以前所未有的力度对“伊斯兰国”进行打击，希望缓解公众的担忧情绪。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
