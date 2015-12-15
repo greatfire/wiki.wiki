@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_russia_america_meet_moscow" target="bbc-mirror">叙利亚危机：美俄莫斯科谈判试图缩小分歧</a>
+</h2>
+<p>美国国务卿克里在莫斯科谈判，试图缩小美国同俄罗斯在为结束叙利亚内战政治进程上的分歧。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151215_fooc_malausian_pm_razak" target="bbc-mirror">记者来鸿：敢揪老虎尾巴的漫画家</a>
 </h2>
 <p>马来西亚总理金融、腐败丑闻缠身，为漫画家提供了丰富素材。问题是，拿笔作武器、在“红二代”头上动土，后果可能很严重。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>台湾第一大半导体封测厂日月光周一晚间宣布向第二大厂矽品提出40亿美元并购提议。对抗中国紫光上周五向矽品提出的17亿美元收购案。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_south_china_sea_us" target="bbc-mirror">“美国海军明年初拟再巡航南海岛礁”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_vietnam_party_plenary" target="bbc-mirror">越共中央全会召开推选政治局委员候选人</a>
 </h2>
 <p>12月14日越南共产党第11届中央委员会第13次会议在河内开幕，会议的主要议题是选出新的中央委员会委员和政治局委员的候选人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151214_press_southchinasea" target="bbc-mirror">英媒：西沙油库·民营地震·美女乐团</a>
-</h2>
-<p>英国媒体周一的报道侧重点有所不同，中石化在永兴岛建油库、复星董事长郭广昌协助调查、朝鲜牡丹峰乐团取消演出都有涉及。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
