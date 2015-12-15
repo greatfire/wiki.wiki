@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20151215/t15essaycontest-kaiwu/" target="nyt-mirror">为什么小提琴如此美？</a>
+</h2>
+<p>《纽约时报》中文网从大学申请书征文活动的投稿中挑选出了部分出色的文书，希望与读者分享优秀的中国留学生的经验。本文是耶鲁大学二年级的吴凯风提供的文书。                    Courtesy of Wukai Feng                    吴凯风                    纽约时报中文网举办了一项征文活动，邀请申请美国大学课程、并成功拿到Offer的中国读者分享帮助他们拿到入学资格的申请文书。中文网编辑部从投稿中挑选出了部分文稿，希望与读者分享这些优秀的中国留学生的经验。本文是来自吴凯风的投稿，他目前就读于耶鲁大学二年级，尚未决定专业，但倾向于选择建...</p>
+<p>
+	<small> ============== 0分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151215/c15lawyer/" target="nyt-mirror">人权律师浦志强在京受审，中外支持者声援</a>
 </h2>
 <p>北京二中院周一闭门审理了知名人权律师浦志强因言获罪一案。浦志强支持者在法院门外聚集，一些抗议者被警察带走。浦志强曾发表政治言论，并因参与纪念六四活动被捕。                Fred Dufour/Agence France-Presse — Getty Images                周一，人权律师浦志强的支持者在北京二中院附近聚集抗议。                 北京——周一，中国最著名的人权律师之一在法庭受审，罪名与他在一个类似Twitter的服务上发的七个帖子有关。这是共产党压制政治异见人士、对敢于质疑官方政策和行动的维权律师严加控制的最新尝试。现年50岁...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151213/c13xp-faraday/" target="nyt-mirror">获乐视高管支持，法拉第电动车斥巨资在美建厂</a>
 </h2>
 <p>这家目标与特斯拉竞争的公司尚未推出任何产品，但获得中国互联网企业乐视创始人贾跃亭的支持。法拉第计划最早在2017年上市一款车，或有利于推动美国电动车行业发展。                David Becker/Associated Press                内华达州州长布赖恩·桑多瓦尔宣布，Faraday Future计划在该州建厂。                得到了一位中国企业家支持的电动车公司法拉第未来(Faraday Future)周四表示，将投资10亿美元，在拉斯维加斯郊区建一座占地900英亩的工厂。该公司打算与特斯拉汽车(Tesla Motors)竞争，但尚...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151207/c13dalailama5/" target="nyt-mirror">最后的达赖喇嘛（五）：名存实亡？</a>
-</h2>
-<p>对达赖喇嘛来说，西藏已不仅是一个地理和政治实体，而是一个崇高理想。实现这个理想不需要主权。他甚至不在乎达赖喇嘛制度是否名存实亡，“既然不需要了，那就废除它。”                Photo illustration by Mauricio Alejo for The New York Times. Stylist: Karla Muso.                                （一）暮年的偶像（二）肉体与精神的流亡（三）两个身份（四）独立还是自治我第一次见丹增曲杰（Tenzin Choegyal，缩写为TC）是在今年2月，当时是在达赖喇嘛的公开演讲现场。他在...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>

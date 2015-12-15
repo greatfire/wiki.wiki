@@ -338,7 +338,7 @@
 <p><span>沟通达成的速度也随着网络结构的不同而不同，如果网络上有些人的邻居比另些人多很多，那么</span><span>拥有最多邻居的人将最有能力促成一致</span><span>。研究者称其为</span><span>“</span><span>少数人权力效应</span><span>”</span><span>，因为最终达成的目标很可能取决于这些少数人的偏好。很明显，除了积极的连接，我们还需要足够的监督机制，以及推广批判性思维模式。</span></p>
 <p><span>——</span><span>未完待续</span><span>——</span></p></p>
 <p>
-	<small> ============== 38天前</small>
+	<small> ============== 39天前</small>
 </p><h2>
 	<a href="https://pao-pao.net/article/633" target="paopao-mirror">连接的能力（二）做为信息传递的弱连接</a>
 </h2>
@@ -360,7 +360,7 @@
 <p><span>一切依靠交流来实现。前提是：存在基础动机。不论其是否有通过外显态度得以公示、甚至个体内心是否有明确感知，只要它存在就有机会唤醒。具体技巧详见本网关于</span><span>“<a href="https://iyouport.com/archives/51962" rel="nofollow"><span>态度和说服</span></a>”</span><span>的系列文章。</span><span> </span><span>关系网络是动态的，随着时间的流逝不断变化着形状，强弱连接之间互相转换。如果能在某一具体计划上促成一种相对稳固的、强弱连接最有效交织的模式，将可大幅提高解决问题的效率。详情将在下篇中介绍。</span></p>
 <p><span>——</span><span>未完待续</span><span>——</span></p></p>
 <p>
-	<small> ============== 38天前</small>
+	<small> ============== 39天前</small>
 </p><h2>
 	<a href="https://pao-pao.net/article/632" target="paopao-mirror">公众号依赖和脸书亲中</a>
 </h2>
