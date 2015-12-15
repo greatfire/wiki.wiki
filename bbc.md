@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_taiwan_ase_bid_spil" target="bbc-mirror">台湾日月光拟并购矽品　截断中国紫光收购</a>
+</h2>
+<p>台湾第一大半导体封测厂日月光周一晚间宣布向第二大厂矽品提出40亿美元并购提议。对抗中国紫光上周五向矽品提出的17亿美元收购案。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_south_china_sea_us" target="bbc-mirror">“美国海军明年初拟再巡航南海岛礁”</a>
+</h2>
+<p>美国三名国防部官员表示今年内或不再派遣军舰到中国南海岛礁12海里内巡航。但同时有匿名官员称将在1月恢复。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_china_bo_reduced_sentence" target="bbc-mirror">北京报章：谷开来刘志军减刑非享特殊待遇</a>
 </h2>
 <p>中国媒体发现谷开来、刘志军获得减刑后，北京两大报章强调减刑符合法律规定。</p>
@@ -28,6 +40,12 @@
 <p>四十多名女性指曾被美国著名喜剧明星比尔·考斯比（Bill Cosby）性侵，考斯比反告其中数名女性，指控她们为了金钱利益而蓄意中伤他。</p>
 <p>
 	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151215_ana_china_football_finance" target="bbc-mirror">分析：中国投资或将左右足球经济格局</a>
+</h2>
+<p>近日，中国投资者决定收购曼城俱乐部母公司13%的股权，再一次将这个国家对足球的情结放到了聚光灯下。</p>
+<p>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151214_ebrd_china_membership" target="bbc-mirror">中国正式成为欧洲复兴开发银行股东</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_australia_nurofen" target="bbc-mirror">澳洲法院因“误导”裁定布洛芬特定止痛药下架</a>
 </h2>
 <p>澳大利亚一家法院表示，布洛芬（Nurofen）止痛药的英国制造商误导消费者，要求几种特定布洛芬产品下架。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151214_vd_us_diplomat_puzhiqiang" target="bbc-mirror">浦志强案：法庭外美外交官发表声明</a>
-</h2>
-<p>著名律师浦志强被控“煽动民族仇恨罪”、“寻衅滋事罪”的法庭审理周一在北京进行，美国一名外交官到场宣读了声明。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151214_coc_official_check" target="bbc-mirror">大家谈中国：别让迎检耽误了基层干部“主业”</a>
-</h2>
-<p>镇村干部进入年底忙于各类迎检考核，几乎把所有精力都用在迎检上，事必检查，不仅让基层干部疲于应付，还耽误了日常服务群众的工作。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_china_medvedev" target="bbc-mirror">俄罗斯总理梅德韦杰夫展开访华行程</a>
-</h2>
-<p>俄罗斯总理梅德韦杰夫周一（12月14日）开始访华行程，出席上海合作组织政府首脑会议、中俄政府首脑第20次会议等活动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
