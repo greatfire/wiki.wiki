@@ -33,7 +33,13 @@
 </h2>
 <p>《星球大战：原力觉醒》美国洛杉矶举行首映。首映式上明星云集，影迷疯狂。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151215_sports_football_tv_rights" target="bbc-mirror">英超转播战：维珍力争修改分饼规则</a>
+</h2>
+<p>曾长期被天空卫视垄断的英超足球直播市场继BT后，又半路杀出维珍集团希望分杯羹。</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151215_mao_zedong_letter_sotheby" target="bbc-mirror">毛泽东英文信件90万美元在伦敦被拍卖</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>英国第一位正式宇航员蒂姆·皮克（Tim Peake）乘坐飞往国际空间站的火箭从哈萨克斯坦起飞。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_paris_attack_arrest_suspect" target="bbc-mirror">巴黎袭击：警方逮捕一名嫌犯</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_special_south_china_sea_islands" target="bbc-mirror">特写：飞近南中国海上的“中国新岛礁”</a>
 </h2>
 <p>BBC记者傅东飞（Rupert Wingfield-Hayes ）重返南沙群岛直击中国填海工程，遭到了中国海军的驱逐和威胁警告。</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151215_fooc_malausian_pm_razak" target="bbc-mirror">记者来鸿：敢揪老虎尾巴的漫画家</a>
-</h2>
-<p>马来西亚总理金融、腐败丑闻缠身，为漫画家提供了丰富素材。问题是，拿笔作武器、在“红二代”头上动土，后果可能很严重。</p>
 <p>
 	<small> ============== 8小时前</small>
 </p>
