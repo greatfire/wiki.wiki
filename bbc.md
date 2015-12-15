@@ -45,7 +45,7 @@
 </h2>
 <p>阿根廷西北部萨尔塔省发生一起重大交通事故，一辆满载警察的客车冲出公路桥坠入河谷，造成车上至少41人死亡。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_world_teacher_attack_invented" target="bbc-mirror">巴黎被刺教师承认暴力袭击属自我编造</a>
 </h2>
