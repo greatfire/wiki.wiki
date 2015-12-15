@@ -21,7 +21,7 @@
 </h2>
 <p>俄罗斯试射巡航导弹走偏，其中一部分弹体击中北极地区的一座居民楼，但是目前还没有伤亡报道。</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_us_school_threat" target="bbc-mirror">美国洛杉矶地区因安全威胁关闭所有学校</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>12月12日晚，当法国外交部长法比尤斯宣布经过两周艰苦的谈判，在最后一刻终于达成一项有世界上195个国家同意的全球性气候协议时。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151215_aud_spratly_australian_pilot" target="bbc-mirror">音频：澳大利亚军机飞行员向中国海军喊话</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>BBC记者傅东飞（Rupert Wingfield-Hayes ）重返南沙群岛直击中国填海工程，遭到了中国海军的驱逐和威胁警告。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151215_peake_iss" target="bbc-mirror">英国宇航员皮克飞往国际空间站</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中国政府对维权人士的全面打压，中国的“经济奇迹”是否已是明日黄花？这是今天英国报章上有关中国的新闻焦点。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151215_us_fed_rate_anticipation" target="bbc-mirror">分析：全球忐忑等候美联储是否升息</a>
 </h2>
