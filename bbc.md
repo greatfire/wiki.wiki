@@ -69,7 +69,7 @@
 </h2>
 <p>12月14日越南共产党第11届中央委员会第13次会议在河内开幕，会议的主要议题是选出新的中央委员会委员和政治局委员的候选人。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151214_press_southchinasea" target="bbc-mirror">英媒：西沙油库·民营地震·美女乐团</a>
 </h2>
