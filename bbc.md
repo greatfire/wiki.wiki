@@ -21,7 +21,7 @@
 </h2>
 <p>面对蓝营人士提出新证据指控总统候选人蔡英文涉嫌炒卖土地获得暴利，民进党公布了蔡英文近20年以来12次的财产申报明细作为回应。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151215_uk_peake_iss_docking" target="bbc-mirror">英国首位宇航员皮克抵达国际空间站</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>《星球大战：原力觉醒》美国洛杉矶举行首映。首映式上明星云集，影迷疯狂。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151215_sports_football_tv_rights" target="bbc-mirror">英超转播战：维珍力争修改分饼规则</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>英国第一位正式宇航员蒂姆·皮克（Tim Peake）乘坐飞往国际空间站的火箭从哈萨克斯坦起飞。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_paris_attack_arrest_suspect" target="bbc-mirror">巴黎袭击：警方逮捕一名嫌犯</a>
 </h2>
