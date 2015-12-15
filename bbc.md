@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_us_school_threat" target="bbc-mirror">美国洛杉矶地区因安全威胁关闭所有学校</a>
+</h2>
+<p>当地官员没有披露威胁的具体性质，但是形容事件涉及背包，要求公众提高警惕。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151215_star_wars_premiere" target="bbc-mirror">《星球大战》：新片洛杉矶首映星光灿烂</a>
 </h2>
 <p>《星球大战：原力觉醒》美国洛杉矶举行首映。首映式上明星云集，影迷疯狂。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151215_mao_zedong_letter_sotheby" target="bbc-mirror">毛泽东英文信件90万美元在伦敦被拍卖</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>英国第一位正式宇航员蒂姆·皮克（Tim Peake）乘坐飞往国际空间站的火箭从哈萨克斯坦起飞。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_paris_attack_arrest_suspect" target="bbc-mirror">巴黎袭击：警方逮捕一名嫌犯</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>特区政府从抑制楼价和增加房屋供应量入手改善民生，使港人的“香港梦”初见端倪。</p>
 <p>
 	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_us_middle_east_china" target="bbc-mirror">布热津斯基：美国不能让中国做中东的旁观者</a>
-</h2>
-<p>美国前国家安全顾问布热津斯基提出，中国可以在中东问题上给予美国帮助，而美国须在与中国抗衡和合作之间做出选择。</p>
-<p>
-	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
