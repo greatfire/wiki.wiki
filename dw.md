@@ -30,7 +30,7 @@
 斯文·劳被捕后，他的辩护律师古纳尔（Mutlu Günal）尚未对外发表评论。</p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HNTU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国预计年内公布对台军售计划</a>
 </h2>
@@ -65,7 +65,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HNTV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世界互联网大会在即 乌镇"封了"</a>
 </h2>
@@ -107,7 +107,7 @@
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HNSk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">全球54名记者被扣作人质</a>
 </h2>
@@ -162,7 +162,7 @@
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HNRn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国军方警告南中国海地区将出现军备竞赛</a>
 </h2>

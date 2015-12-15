@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151215/c15krugman/" target="nyt-mirror">巴黎气候协议能否拯救世界？</a>
+</h2>
+<p>削减排放的两大障碍在巴黎都出现了转机：中国承诺减少燃煤消耗，同时，技术革命意味着新能源的推广正变得越来越容易实现。                    Fred R. Conrad/The New York Times                    保罗·克鲁格曼                     巴黎气候协议能拯救人类文明吗？有可能。这样的背书听起来也许不是很坚定，但在气候问题上，我们确实很久没有听到这么好的消息了。这份协议最终也许会和1997年的《京都议定书》一个下场，在当时看起来很不得了，结果完全没有用。然而，这个世界后来发生了很多变化，最终促成了对全球变暖采取行动的意向...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151215/c15thailand/" target="nyt-mirror">泰国男子发帖“讽刺”国王爱犬，面临37年监禁</a>
 </h2>
 <p>当局不愿透露王室宠物犬具体受到了何种侮辱。泰国军方夺权后，亵渎王室罪名的适用范围不断扩大，刑期也越来越长，受到联合国人权官员批评。美国大使也因侮辱国王遭调查。                via Reuters                2002年，国王普密蓬·阿杜德(King Bhumibol Adulyadej)与他的王室宠物狗“通丹”(Tongdaeng)。这只狗是他在一条小巷中救出的。他还写了一本关于通丹的畅销书。                                    Chaiwat Sardyaem/Bangkok Post, via Agence France...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151214/cc14kato/" target="nyt-mirror">日本所希望看到的台湾情势</a>
 </h2>
 <p>日本更倾向于接受民进党候选人蔡英文当选台湾总统，因为她看重台湾与日美同盟保持战略一致的重要性。但日本也看到，习马会以来国民党的对华融合政策正对候选人造成压力。                Billy H.C. Kwok for The New York Times                民进党候选人蔡英文是正在进行的台湾大选中的领先者。                                                                            倘若你想了解2016年1月台湾大选前夕这一敏感时期日本政府是如何重视、并谨慎管理对华关系，就不妨关注...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151214/c14yuan/" target="nyt-mirror">人民币汇率将参考一篮子货币，或继续贬值</a>
-</h2>
-<p>在美国经济恢复、美元走强，欧洲、日本等国经济持续疲软的情况下，参考一篮子货币实际上将促使人民币兑美元进一步贬值。此举或影响美联储是否加息的决定。                Rolex Dela Pena/European Pressphoto Agency                人民币进一步贬值的可能性使美联储下周关于是否开始提高短期利率的决定更加复杂化。                                    Adam Dean for The New York Times                    在中国广州买肉。 人民币汇率长久以来都“紧盯”美元。 ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
