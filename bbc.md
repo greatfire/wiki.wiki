@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_china_bo_reduced_sentence" target="bbc-mirror">北京报章：谷开来刘志军减刑非享特殊待遇</a>
+</h2>
+<p>中国媒体发现谷开来、刘志军获得减刑后，北京两大报章强调减刑符合法律规定。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151215_us_bill_cosby_lawsuit" target="bbc-mirror">美国影星考斯比被指性侵　现向数名女性提告</a>
+</h2>
+<p>四十多名女性指曾被美国著名喜剧明星比尔·考斯比（Bill Cosby）性侵，考斯比反告其中数名女性，指控她们为了金钱利益而蓄意中伤他。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151214_ebrd_china_membership" target="bbc-mirror">中国正式成为欧洲复兴开发银行股东</a>
 </h2>
 <p>欧洲复兴开发银行理事会通过接受中国加入该行的决议。分析人士认为，中国成为股东，有助于中国投资开辟新渠道，也有利于复兴开发银行扩大中亚地区业务。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_china_medvedev" target="bbc-mirror">俄罗斯总理梅德韦杰夫展开访华行程</a>
 </h2>
 <p>俄罗斯总理梅德韦杰夫周一（12月14日）开始访华行程，出席上海合作组织政府首脑会议、中俄政府首脑第20次会议等活动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_paris_attack_school" target="bbc-mirror">巴黎教师被一自称“伊斯兰国”男子刺伤</a>
-</h2>
-<p>警方透露，这名教师的喉咙侧面被刺。此案发生在当地时间早晨7点10分（即格林尼治标准时间早晨6点10分），他当时正在Jean-Perrin d'Aubervilliers学校备课。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/12/151214_cr_venezuela_china_investment" target="bbc-mirror">点评中国：中国为什么总要做冤大头？</a>
-</h2>
-<p>委内瑞拉选举委员会2015年12月7日凌晨宣布，反对党联盟赢得多数席位。目前执政的统一社会党十几年来保持着与中国的良好关系。而反对党联盟上台后，两国之间的关系可能面临重新调整。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
