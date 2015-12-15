@@ -790,7 +790,7 @@
       
       </p>
 <p>
-	<small> ============== 36天前</small>
+	<small> ============== 37天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//yongguandangan/20151106/15228.html" target="rmjd-mirror">宁夏政府副主席白雪山接受调查 </a>
 </h2>

@@ -27,7 +27,7 @@
 </h2>
 <p>保护记者委员会发表年度报告指出，按照今年12月1日的记录，全世界有199名记者遭到监禁，其中包括中国记者49名。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_russia_missile_accident" target="bbc-mirror">俄罗斯试射巡航导弹走偏击中一座居民楼</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>英国首位宇航员蒂姆·皮科前往国际空间站</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_view_paris_climate_deal_election" target="bbc-mirror">观点：法国人迎接挑战——从气候峰会到法国大区选举</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>BBC记者乘坐小飞机从菲律宾出发，穿过中国在南海一些环礁上填海造岛的地区，目击中国造岛的最新情况，并且受到中国军舰的威胁。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_europe_immigration_border" target="bbc-mirror">移民危机：欧盟推出组建新边境部队计划</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>我今年五一节期间来喀什时，一路请朋友陪同。这是二次来喀什，我彻底独立了，大部分时间独自行动，而且常乘坐公交车。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151215_press" target="bbc-mirror">英媒：中国的经济“已经过了巅峰”？</a>
 </h2>
