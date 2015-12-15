@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_australia_siege_anniversary" target="bbc-mirror">澳大利亚群众悼念悉尼人质事件一周年</a>
+</h2>
+<p>澳洲群众悼念悉尼马丁广场咖啡厅人质事件一周年纪念，该词袭击共造成包括枪手在内的三人死亡。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_taiwan_ase_bid_spil" target="bbc-mirror">台湾日月光拟并购矽品　截断中国紫光收购</a>
 </h2>
 <p>台湾第一大半导体封测厂日月光周一晚间宣布向第二大厂矽品提出40亿美元并购提议。对抗中国紫光上周五向矽品提出的17亿美元收购案。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_australia_teen_guilty" target="bbc-mirror">澳大利亚17岁少年承认恐怖罪行</a>
 </h2>
 <p>澳大利亚警方今年5月在墨尔本一次突袭行动中逮捕的一名少年对恐怖主义指控认罪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_australia_nurofen" target="bbc-mirror">澳洲法院因“误导”裁定布洛芬特定止痛药下架</a>
-</h2>
-<p>澳大利亚一家法院表示，布洛芬（Nurofen）止痛药的英国制造商误导消费者，要求几种特定布洛芬产品下架。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
