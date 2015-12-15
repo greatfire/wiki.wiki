@@ -21,11 +21,17 @@
 </h2>
 <p>英国第一位正式宇航员蒂姆·皮克（Tim Peake）乘坐飞往国际空间站的火箭从哈萨克斯坦起飞。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_paris_attack_arrest_suspect" target="bbc-mirror">巴黎袭击：警方逮捕一名嫌犯</a>
 </h2>
 <p>报道说，警方还在法国北部抓捕了两名涉嫌给一月份那次袭击中的一名枪手提供武器的嫌疑人。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151215_vid_spratly" target="bbc-mirror">视频：BBC记者直击中国南海造岛</a>
+</h2>
+<p>BBC记者乘坐小飞机从菲律宾出发，穿过中国在南海一些环礁上填海造岛的地区，目击中国造岛的最新情况，并且受到中国军舰的威胁。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151214_us_obama_is" target="bbc-mirror">奥巴马：美国以空前力度打击“伊斯兰国”</a>
 </h2>
 <p>美国总统奥巴马在五角大楼发表讲话表示，美国正在以前所未有的力度对“伊斯兰国”进行打击，希望缓解公众的担忧情绪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_taiwan_election_debate" target="bbc-mirror">台湾2016年大选电视辩论有望举行</a>
-</h2>
-<p>台湾总统大选举行抽籤，同时也敲定3组候选人，会在2016年的1月中投票前，举办3场辩论会，第一场最快于12月18日登场。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
