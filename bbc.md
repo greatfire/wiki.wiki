@@ -27,7 +27,7 @@
 </h2>
 <p>美国三名国防部官员表示今年内或不再派遣军舰到中国南海岛礁12海里内巡航。但同时有匿名官员称将在1月恢复。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_china_bo_reduced_sentence" target="bbc-mirror">北京报章：谷开来刘志军减刑非享特殊待遇</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>美国总统奥巴马在五角大楼发表讲话表示，美国正在以前所未有的力度对“伊斯兰国”进行打击，希望缓解公众的担忧情绪。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151214_taiwan_election_debate" target="bbc-mirror">台湾2016年大选电视辩论有望举行</a>
 </h2>
