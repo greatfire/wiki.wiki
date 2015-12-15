@@ -158,7 +158,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HNSk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">全球54名记者被扣作人质</a>
 </h2>
