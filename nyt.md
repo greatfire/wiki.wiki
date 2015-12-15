@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151104/c04china/" target="nyt-mirror">美海军上将：将继续在南海巡航</a>
+</h2>
+<p>太平洋舰队司令哈里斯在北京讲话，称美国海军将继续执行自由航行任务，南海不会成为例外。但他也强调将避免军事冲突。白宫则低调应对哈里斯此次出访。                Pool photo by Andy Wong                周二，北京，美国太平洋司令部(U.S. Pacific Command)司令小哈里·B·哈里斯上将（右）与美国驻华大使马克斯·鲍卡斯(Max Baucus)。                北京——美国太平洋司令部司令、海军上将小哈利·B·哈里斯(Adm. Harry B. Harris Jr.)周二在北京表示，美国海军将继续执行类似于上周在中国南...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151025/t25spielberg/" target="nyt-mirror">斯皮尔伯格谈新片：敌人没有特定面孔</a>
 </h2>
 <p>导演史蒂夫·斯皮尔伯格携新作《间谍之桥》接受时报专访，谈到该片的构思和创作过程，他对好莱坞女性和少数族裔电影人的期待，以及为何觉得自己更适合在70年前工作。                Jaap Buitendijk/DreamWorks Pictures and 20th Century Fox                斯皮尔伯格与汤姆·汉克斯在《间谍之桥》片场。                                    Damon Winter/The New York Times                    史蒂夫·斯皮尔伯格。               ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151214/c14france/" target="nyt-mirror">法国地方选举：极右政党遭遇大逆转全面落败</a>
 </h2>
 <p>执政党和主流右翼政党联合阻击下，首轮投票领跑的国民阵线在次轮惨败。领袖勒庞本人也在其选区意外失利。巴黎恐袭事件后，勒庞和国民阵线的支持率一度剧增。                Loic Venance/Agence France-Presse — Getty Images                周日，社会党支持者等待巴黎大区的选举结果。                                    Yves Herman/Reuters                    国民阵线的领袖马琳·勒庞在周日发表了一个让步的演说。                    巴黎——基...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151214/c14saudi/" target="nyt-mirror">沙特迎来里程碑时刻：女性首次参与选举并胜出</a>
-</h2>
-<p>作为宗教色彩浓厚的保守君主制国家，沙特举行首次允许女性投票和竞选的选举，十多名女性在地方议会赢得席位。尽管职权有限，这仍被视为该国女性参与公共事务的里程碑。                Ahmed Yosri/European Pressphoto Agency                在周六举行的沙特市政选举中，该国女性在利雅得的一处投票站投票。                沙特阿拉伯利雅得——官方周日表示，在沙特阿拉伯举行的第一次允许女性参加投票和竞选公职的选举中，有十多名女性在不同地区的地方议会中赢得席位。这一举动被一些人称赞为这个宗教色彩浓厚的保守君主制国家在允许女性参与公共...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

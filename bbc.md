@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151215_mao_zedong_letter_sotheby" target="bbc-mirror">毛泽东英文信件90万美元在伦敦被拍卖</a>
+</h2>
+<p>中共领导人毛泽东在1937年写的信件在伦敦拍卖中以90万美元的价格售出。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151215_peake_iss" target="bbc-mirror">英国宇航员皮克飞往国际空间站</a>
 </h2>
 <p>英国第一位正式宇航员蒂姆·皮克（Tim Peake）乘坐飞往国际空间站的火箭从哈萨克斯坦起飞。</p>
@@ -130,12 +136,6 @@
 <p>四十多名女性指曾被美国著名喜剧明星比尔·考斯比（Bill Cosby）性侵，考斯比反告其中数名女性，指控她们为了金钱利益而蓄意中伤他。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151215_ana_china_football_finance" target="bbc-mirror">分析：中国投资或将左右足球经济格局</a>
-</h2>
-<p>近日，中国投资者决定收购曼城俱乐部母公司13%的股权，再一次将这个国家对足球的情结放到了聚光灯下。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
