@@ -21,7 +21,7 @@
 </h2>
 <p>2000亩土地，承载着多少村民的生计？7年闲置，影响了多少人的生活？这些账并不难算清，但这样的现实却被无视。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_taiwan_china_students_medicine" target="bbc-mirror">特写：陆生健保在台湾引发的争议</a>
 </h2>
