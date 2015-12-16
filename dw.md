@@ -17,6 +17,64 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HO3N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大赦国际指责土耳其遣返难民</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）人权组织"大赦国际"发表报告指出，过去数月来土耳其扣押了数百名难民并将其遣返叙利亚或伊拉克。此外，自今年9月同欧盟谈判难民行动计划以来，土耳其在其西部边境也扣留了数百名难民，并把他们送到1000多公里以外的南部和东部港口。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%86%85%E6%94%BF%E9%83%A8%E9%95%BF%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91%E5%AD%98%E5%9C%A8%E5%8F%AF%E8%83%BD%E6%80%A7/a-18914889" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德内政部长：遣返难民存在可能性</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国内政部长德迈齐埃表示，不排除未来在边境处遣返难民的可能性。下周一，基民盟将举行党代会，难民政策将是中心议题。 (13.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E6%89%A3%E7%95%99%E5%8D%83%E4%BD%99%E9%9A%BE%E6%B0%91/a-18885775" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其扣留千余难民</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>这是一次性行动？或是土耳其开始动真格的？总之，同欧盟签署协定的第二天，土耳其警方在沿海城市艾瓦哲克（Ayvacik）扣留了1300名试图前往希腊的难民。 (30.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E5%9C%9F%E5%B3%B0%E4%BC%9A%E9%98%BB%E6%AD%A2%E9%9A%BE%E6%B0%91%E6%BD%AE%E4%B8%8E%E6%8F%90%E4%BE%9B%E7%8E%B0%E9%87%91%E5%85%8D%E7%AD%BE%E5%BE%85%E9%81%87/a-18883149" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧土峰会：阻止难民潮与提供现金、免签待遇</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周日土耳其总理前往布鲁塞尔同欧盟国家领导人举行峰会并签署一个行动计划。为解决难民潮问题，欧盟将向土耳其提供30亿欧元的紧急援助和对申根国家免签入境，以及重新启动搁置已久的土耳其入盟谈判。 (29.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+大赦国际难民问题专家朱迪特（Wiebke Judith）总结道，土耳其让难民做出抉择：要么接受监禁，前途渺茫；要么回到叙利亚或伊拉克。她说，土耳其此种做法明确违反国际法。</p>
+<p>
+有难民告知大赦国际，关押期间同外界完全失联。</p>
+<p>
+大赦国际的工作人员还发现，扣留中心使用的床以及其他家具，是使用欧盟资金购置的。朱迪特表示，"欧盟资助土耳其建立扣留中心，这一消息令人震惊。"</p>
+<p>
+欧盟驻安卡拉代表也证实，按照土欧协定原本计划修建6处难民收容所，"现在全成了扣留中心"。</p>
+<p>
+土耳其政府对此表示，没有对难民规定居住地点；只有极少数有犯罪行为的难民会被扣留。</p>
+<p>
+目前进入土耳其的难民人数已超过200万。欧盟同土耳其就安置难民制定了一份行动计划。</p>
+<p>
+奥地利总理法伊曼（Werner Faymann）对德国《世界报》表示，如果土耳其同欧盟的边界保护真的奏效，从土耳其进入欧盟的难民明显减少，在这一情况下，欧盟应该以合法途径从土耳其那里接收4万至5万难民。</p>
+<p>
+他表示，这一选项的前提是，土耳其和希腊之间的边防护卫真正奏效。"要保证以下情形不会发生，即逃往欧洲的难民潮还在继续，而同时欧盟又从土耳其那里接收新的难民。"</p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HO2K?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">平壤判处加拿大牧师终身监禁</a>
 </h2>
 <p>
@@ -53,7 +111,7 @@
 这次对林铉洙的判决宣布之前数天，朝韩双方高层旨在改善双边关系的会谈不欢而散。而在一周前，联合国安理会在美国的主张之下对朝鲜的人权局势进行了审议。美国常驻联合国代表鲍尔（Samantha Power）称朝鲜的人权状况之恐怖"在全世界都是前所未有的"。</p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HO2Y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德空中加油机首次为打击IS"加油"</a>
 </h2>
@@ -74,7 +132,7 @@
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HNzm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美俄求同存异，重启叙利亚谈判</a>
 </h2>
@@ -689,64 +747,6 @@ rechts
 周一早些时候，巴黎检方和警方曾宣布，袭击事件发生时，这名教师正在一所幼儿园内进行课前准备。袭击者使用工具刀将其刺伤。当时的官方消息称，周一早晨，这名一身油漆工打扮、脚穿军靴、戴着手套的蒙面袭击者进入位于奥拜赫维利耶的让-佩尔林（Jean-Perrin）幼儿园。此人起初并未持有武器，进入教室后才拿起了一把工具刀。司法圈内传出消息称，反恐检察部门已经接管此案调查工作，侦查罪名为带有恐怖主义动机的谋杀未遂。博比尼（Bobigny）检察院当时曾表示，这名男子在袭击时高呼：“这是'伊斯兰国'，这是一个警告。”<br><br>
 11月13日，巴黎遭到连环恐怖袭击，造成130人死亡。此后迄今一个月来， 法国依然处于紧急状态。民众高度忧虑恐怖袭击会再次发生。<br><br>
 约一周前， 一名男子在英国首都伦敦的地铁内袭击另一名乘客 。警方认为该起事件同样具有恐怖主义背景。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HNB7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体： 霾里雾里的“牡丹峰”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国《法兰克福汇报》周一在政治版上发表文章，关注
-<a href="http://dw.com/zh/%E7%89%A1%E4%B8%B9%E5%B3%B0%E4%B9%90%E5%9B%A2%E7%AA%81%E7%84%B6%E5%8F%96%E6%B6%88%E5%85%AC%E6%BC%94%E7%A6%BB%E4%BA%AC/a-18913627">朝鲜牡丹峰女子乐团</a>
-临时取消在京演出计划一事。这篇题为"和解推迟"（Versöhnung verschoben）的文章在开头写道："阳光早已无法普照中国和其邻国朝鲜之间的关系。北京虽然不太可能从经济上和政治上对平壤的金氏家族釜底抽薪。但是，朝鲜不断用导弹和原子弹发出的挑衅可是中国不愿意看到的。"</p>
-<p>
-<b>金正恩的秘密武器</b></p>
-<p>
-文章接着写道："所以说，修复这两个国家之间曾经的紧密关系就符合朝鲜的利益。其国家领导人金正恩上台四年后仍然没有迈出自己的国家半步，而是启用了他的一个外交上的秘密武器：让牡丹峰女子乐团为中国领导人献艺。本来已经定好了在中国的首都演出，而且这些头戴军衔的女艺术家们都已经抵达北京，但演出却成了泡影。朝鲜方面取消了演出，出乎预料地让这些姑娘回国。不知所措的东道主只好说，自己也不知道平壤为什么做此决定。"</p>
-<p>
-作者随后援引韩联社的消息写到："据说其中的原因是金正恩的夸夸其谈。他上周三在视察一所军工厂时表示，朝鲜不仅仅拥有核武器，还可能正在开发或已经拥有氢弹。韩国政府很快将将此视为政治宣传。但金正日的表态很明显却让中国感到非常不悦。"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18917013/18909270" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18909270_404,00.jpg" alt="Nordkorea Kim Jong Un zu Besuch in Phyongchon" title="金正恩不久前暗示朝鲜拥有氢弹（资料图片）"></a>
-<p>金正恩不久前暗示朝鲜拥有氢弹（资料图片）</p>
-</div>
-<p>按照朝韩社的消息，文章继续写到："所以，北京政府收回了派出一名政治局委员亲临演出现场的承诺，而只派出一名副部长出席。朝韩社报道称，当这一消息公布之后，就发生了和朝鲜打交道的过程中经常会发生的事情。对这一女子乐团的'不恭'被看作是对神一般伟大领袖的不敬。朝鲜方面立即取消了演出计划。韩国方面宣称，朝鲜原本甚至希望让中国国家主席习近平或者总理李克强观摩演出，释放出两国关系如何（再次）良好的信号。"</p>
-<p>
-作者认为："如今，北京和平壤象征性的和解被推迟。这对于朝鲜和它的领导人来说会成问题。整整两年前被金正恩撤职并处死的张成泽原本负责和中国搞好关系。自从张死后，两国关系就深受影响……明年，朝鲜将举行35年来的首次党代会……有乐观的意见认为金正恩届时将推出改革措施。果真如此，就没有必要再为了安抚中国领导人而派出年轻的女艺术家了。到那时，音乐就仅仅只是音乐。"</p>
-<p>
-<b>"看到红色"</b></p>
-<p>
-《新苏黎世报》则在周一的国际版上发表了题为"北京的宣传喉舌看到红色"（<b>Pekings Propagandisten sehen rot</b>）的文章。指出，中国的空气污染指数和政治高度相关，与现实脱节。</p>
-<p>
-文章在引言中写道："很长时间以来，中国政府都非常轻松，它在测量空气质量方面有垄断权。但越来越多的中国人知道，他们无法信任政府的数据。"</p>
-<p>
-作者在文章的开头写到："北京政府上周
-<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E7%BA%A2%E8%89%B2%E8%AD%A6%E6%8A%A5/a-18908523">拉响空气质量红色警报</a>
-的时候，让人着实大吃一惊。因为11月底、12月初的那场雾霾其实比前几天的更加严重。但当时政府没有拉响最高级别的预警警告北京市民注意空气污染的威胁。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18917013/18908393" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18908393_401,00.jpg" alt="China Smog " title="雾霾让钢铁长城也戴上了口罩（摄于2015年12月9日）"></a>
-<p>雾霾让"钢铁长城"也戴上了口罩（摄于2015年12月9日）</p>
-</div> 
-<p>
-作者指出："11月底、12月初的恶劣天气过后，情况一下子就有所转变。学校和幼儿园在红色预警下必须关闭数天。交通和经济生活受到限制。中国政府在这么短时间内的态度转变说明，他们意识到了这个问题：无法再用宣传手段隐盖雾霾。如此之差的空气会危害到共产党的形象。"</p>
-<p>
-文章在结尾写到："到目前为止，政府一直顽固地依赖给民众提供虚假信息的做法。但这样的做法只持续到了上周一，
-<a href="http://dw.com/zh/%E9%9B%BE%E9%9C%BE%E5%86%8D%E5%BA%A6%E6%9D%A5%E8%A2%AD-%E5%8C%97%E4%BA%AC%E9%A6%96%E6%AC%A1%E6%8B%89%E5%93%8D%E7%BA%A2%E8%89%B2%E8%AD%A6%E6%8A%A5/a-18900316">北京拉响了历史上的首次空气质量红色警报。</a>
-就连人民解放军在巡逻的时候都戴上了口罩，对于他们来说，这也是第一次。名为Ian Johnson的记者写道，空气污染对于中国来说也是好事，因为不断增加的压力会让中国在巴黎气候峰会上有所行动。上周一所表现出来的新的开放态度让人有理由希望，中国会有所转变。"</p>
-<p>
-[摘编自其它媒体的内容，不代表德国之声的立场与观点]</p>
-<p>
-任琛（摘编）</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
