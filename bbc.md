@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/12/151216_focusonchina_pariscop21" target="bbc-mirror">透视中国：巴黎协议和全球治理</a>
+</h2>
+<p>联合国气候变化大会经过紧张漫长的谈判终于达成巴黎协议，体现出中国在全球事务治理方面又迈出新的一步。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_internet_conference_traffic_security" target="bbc-mirror">乌镇互联网大会安保让民众措手不及</a>
 </h2>
 <p>第二届世界互联网大会周三（16号）在浙江嘉兴市的乌镇召开，此次大会安保严密，范围覆盖至杭州。通往嘉兴的高速被封路，浙江北部今天大堵车。</p>
@@ -44,6 +50,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151216_vid_elton_ticket_r" target="bbc-mirror">视频：英国歌手埃顿·约翰指炒卖门票可耻</a>
 </h2>
 <p>英国著名乐手埃顿·约翰（Elton John）的《2016英国巡回演唱会》门票被炒高到票面值的五倍，尽管门票还没有卖完。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_us_candidates_is" target="bbc-mirror">美共和党竞选辩论就对付“伊斯兰国”激烈交锋</a>
+</h2>
+<p>美国共和党总统竞选候选人举行了最后一场辩论。在如何对付“伊斯兰国”威胁上，候选人激烈交锋。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_taiwan_tsai_property" target="bbc-mirror">民进党公布蔡英文财产反驳“炒地指控”</a>
 </h2>
 <p>面对蓝营人士提出新证据指控总统候选人蔡英文涉嫌炒卖土地获得暴利，民进党公布了蔡英文近20年以来12次的财产申报明细作为回应。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151215_uk_peake_iss_docking" target="bbc-mirror">英国首位宇航员皮克抵达国际空间站</a>
-</h2>
-<p>俄罗斯联盟号飞船成功与国际空间站对接。这是英国宇航员皮克首次访问国际空间站。皮克将在国际空间站逗留7个月，进行一系列科学实验。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_cpj_china_journalists" target="bbc-mirror">保护记者委员会：中国监禁记者居世界首位</a>
-</h2>
-<p>保护记者委员会发表年度报告指出，按照今年12月1日的记录，全世界有199名记者遭到监禁，其中包括中国记者49名。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
