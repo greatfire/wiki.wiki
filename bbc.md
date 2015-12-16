@@ -39,7 +39,7 @@
 </h2>
 <p>台湾国防部表示，美国政府已就“派里级巡防舰”等10项18.31亿美元的对台军（商）售案，进行知会国会审查程序。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_india_diesel_ban" target="bbc-mirror">印度最高法院发禁令对付德里雾霾污染</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>联合国气候变化大会经过紧张漫长的谈判终于达成巴黎协议，体现出中国在全球事务治理方面又迈出新的一步。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_internet_conference_traffic_security" target="bbc-mirror">乌镇互联网大会安保让民众措手不及</a>
 </h2>
