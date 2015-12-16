@@ -17,6 +17,101 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HNzm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美俄求同存异，重启叙利亚谈判</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国和俄罗斯在重新启动谈判、政治解决叙利亚冲突的问题上取得了很大进展。美国国务卿克里在莫斯科同普京总统以及拉夫罗夫外长会晤后表示，有关叙利亚的国际会议将于本周五在纽约重新开始。这将是一次部长级会议。会议后，联合国安理会还将通过一个包括继续谈判以及"停火"内容的决议。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%8B%E9%87%8C%E8%AE%BF%E8%8E%AB%E6%96%AF%E7%A7%91%E8%B0%88%E5%8F%99%E5%88%A9%E4%BA%9A/a-18919128" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">克里访莫斯科谈叙利亚</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国国务卿克里周二（12月15日）抵达莫斯科，力争在叙利亚问题上缩短和克里姆林宫之间的距离。双方将面临一系列棘手的问题。 (15.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A5%A5%E5%B7%B4%E9%A9%AC%E4%BB%A5%E5%89%8D%E6%89%80%E6%9C%AA%E6%9C%89%E7%9A%84%E5%8A%9B%E5%BA%A6%E6%89%93%E5%87%BB%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD/a-18917798" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥巴马：以前所未有的力度打击"伊斯兰国"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国总统奥巴马认为同"伊斯兰国"的战斗已取得成就，并希望中东盟友发挥更大影响。国务卿克里周二访问莫斯科就叙利亚冲突展开会晤。 (15.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%91%A9%E6%93%A6%E4%B8%8D%E6%96%AD-%E6%99%AE%E4%BA%AC%E5%92%8C%E5%9F%83%E5%B0%94%E5%A4%9A%E5%AE%89%E4%BC%9A%E8%B0%88%E5%8F%96%E6%B6%88/a-18916960" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">摩擦不断 普京和埃尔多安会谈取消</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>俄罗斯军舰在黑海迫使一艘土耳其商船改变航道。原定周二举行的俄土总统会晤取消，双边关系的改善举步维艰。 (14.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+俄罗斯外长拉夫罗夫对媒体证实，莫斯科支持以上会谈。他说，"尽管俄美两国之间存在分歧，但我们向世人显示，如果俄美两国齐心协力，取得进步是可能的。"</p>
+<p>
+在叙利亚问题上，俄美间最大的分歧是现任总统阿萨德今后所扮演的角色。对美国而言，阿萨德必须下台，离开政治舞台；而俄罗斯则认为，阿萨德的去留应由叙利亚人民来决定。克里和拉夫罗夫均承认，阿萨德的去留仍是两国之间最大的分歧，但他们同时指出，这一分歧不能毁掉政治谈判。</p>
+<p>
+克里说， 莫斯科会晤没有聚焦阿萨德扮演的角色，而是叙利亚的政治进程。哪些反对派团体可以参与和平进程，哪些则不能，在这一问题上，俄美的立场有所接近。此外，有关叙利亚政治前途的谈判过程中，"伊斯兰国"以及"基地"组织的分支机构都被排除在外。</p>
+<p>
+克里同普京的会谈持续了3个小时。美国国务院发言人科比（John Kirby）在新闻会上预测表示，在纽约举行的叙利亚会议新一轮会谈将同前两轮维也纳会议一样，注入同样的热情和精力。维也纳会议由17个国家参与。</p>
+<p>
+克里称，他向普京总统表达了华盛顿对俄罗斯空袭目标不局限"伊斯兰国"、同时也包括温和叙利亚反对派的忧虑，"我可以欣慰地表示，他将关注此事。" 克里希望，叙利亚政府同反对派如果能够达成一致，俄罗斯和美国主导的西方及阿拉伯联盟将加大打击圣战分子的力度。</p>
+<p>
+美俄的谈判一度曾陷入危机，背景是沙特阿拉伯在利雅得召集了叙利亚反对派会议，而俄罗斯则表示，谈判代表中也有"恐怖分子"。所有这些叙利亚反对派都坚持认为，政治转型谈判开始时，阿萨德以及政权必须下台。</p>
+<p>
+克里在莫斯科的谈判也包括了乌克兰的内容。乌克兰以及西方对俄罗斯的制裁导致俄美关系陷于紧张。但本次会晤的主旨则在于建立桥梁，达成解决叙利亚问题的基本一致。克里对记者表示，没有寻求孤立俄罗斯的政策，"我们不断表示，如果俄罗斯同美国有着基本的一致立场，且有能力进行合作，世界则会变得更好。"</p>
+<p>
+2011年3月开始的叙利亚内战里，已有25万人丧生，数百人走上逃亡的道路。</p>
+
+</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HNzY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世界互联网大会：诺保护外企权益 求尊重网络主权</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"保障外资企业合法权益不会变"，中国党和国家一把手习近平周三（12月16日）在乌镇世界互联网大会上说。他表示，非常欢迎各国企业在华投资。</p>
+<p>
+作为世界第二大经济体和世界网民最多的国家，中国自2014年开始举办世界互联网大会。尽管中国对于网络进行严格管控，其中包括要求互联网企业进行自我审查，以及要求外国网络企业与中国本土企业合作。然而鉴于中国庞大的网民群体，对于脸书（Facebook）、谷歌等互联网巨头而言，进入中国市场、从中国网民身上获利仍然具有巨大吸引力。</p>
+<p>
+<b>极度配合的外宾</b></p>
+<p>
+据中国官媒报道，有2000多名嘉宾与会，其中包括阿里巴巴的马云、小米的雷军、<span>腾讯的马化腾等多名</span>互联网大佬，以及1000多名外宾——这其中包括俄罗斯总理梅德韦杰夫在内的8位外国领导人。</p>
+<p>
+这位俄罗斯总理在周三开幕式致辞中说，有必要制定互联网领域的普遍性行为准则。"治理互联网的国际规则主要是要尊重国家主权，不干涉别国内政和保证个人的基本权利和自由。"</p>
+<p>
+这与中国国家主席习近平在会上的发言遥相呼应。据中国官媒报道，习近平在会上提出了全球互联网治理的四原则，其中第一条即是"尊重网络主权"。"我们应该尊重各国自主选择网络发展道路、网络管理模式、互联网公共政策和平等参与国际网络空间治理的权利。"</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18920140/18241077" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18241077_404,00.jpg" alt="China Wuzhen Schiff Illumination Neujahrsfest 2015" title="浙江水城乌镇自2014年开始举行年度“世界互联网大会”"></a>
+<p>浙江水城乌镇自2014年开始举行年度“世界互联网大会”</p>
+</div> <p>
+<b>以保护安全之名进行管控？</b></p>
+<p>
+中国严格的网络审查与管控，一直遭到国际人权组织和活动人士们的严厉批评。据美联社报道，人权组织大赦国际（Amnesty International）在互联网大会举行前，向网络技术企业发出紧急呼吁，要求这些企业对于中国可能限制言论自由、侵犯人权的管控网络行为进行反抗。</p>
+<p>
+在发言中，习近平同时提出五点主张，其中特别强调网络安全问题，表示中国反对网络监听和网络攻击。他说，"网络安全是全球性挑战，没有哪个国家能够置身事外、独善其身，维护网络安全是国际社会的共同责任。各国应该共同遏制信息技术滥用，反对网络监听和网络攻击，反对网络空间军备竞赛。"</p>
+<p>
+今年7月，中国公布了《网络安全法》草案，加强北京对网络数据的管控。此前，中国全国人大已经通过新的国家安全法，将国家安全范畴拓展至政治、经济、军事以外的网络和太空领域。</p>
+
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HNzY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世界互联网大会：“保护外企权益 尊重网络主权”</a>
 </h2>
 <p>
@@ -51,7 +146,7 @@
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HNuw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟希望扩大权限 加强外部边界检查</a>
 </h2>
@@ -649,111 +744,6 @@ rechts
 <p>
 除了阿里巴巴入主《南早》，该报下月亦会出现管理层变动。现时副总编辑谭卫儿，下月起将会接替王向伟担任总编辑。谭卫儿是香港资深传媒人，拥有丰富的报纸和电视采访和编辑经验，但被视其立场亲近香港行政长官梁振英。加上谭於2011年，担任亚视新闻部副总裁期间，该电视台曾误报前中共总书记江泽民死讯，谭在事后亦辞职，令员工对谭有所保留。</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HN22?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国地区选举：勒庞受挫</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）12月6日法国地区议会大选首轮投票结果显示，"国民阵线"在13个大区中的6个大区均处于领先地位，传统大党执政社会党和共和党选情告急。为了遏制"国民阵线"的势头，扭转乾坤，社会党甚至在三个"国民阵线"领先的大区让毫无希望获胜的社会党候选人自动退选，以增加共和党候选人胜出的机会。</p>
-<p>
-12月13日的选举参选率达到约59%，超过首轮选举。法国前总统萨科齐领导的保守派阵营在13个大区中的7个大区获胜，成为选举赢家。奥朗德的社会党和左翼联盟获得5个大区的胜利。在地中海岛屿科西嘉，科西嘉民主党赢得选举。"国民阵线"虽然在首轮选举中获得空前的28%的支持率，但在决定性的第二轮选举中则未能取得任何一个大区的领导权，党魁玛琳·勒庞本人也在法国北部的选举中败北。她获得了42.8%的选票，而共和党候选人泽维尔·贝特朗(Xavier Bertrand） 获得了57.2%的选票。在南法的阿尔卑斯-普罗旺斯省，玛琳·勒庞的侄女、26岁的玛丽安•马雷夏尔•勒庞（Marion Maréchal-Le Pen）也败给了共和党的候选人。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18916450/18915455" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18915455_404,00.jpg" alt="Frankreich Zweite Runde der Regionalwahlen 2015 Marine Le Pen" title="玛琳·勒庞法国北部的选举中败北。"></a>
-<p>玛琳·勒庞法国北部的选举中败北。</p>
-</div> 
-<p>
-"国民阵线"获得６６０万张选票</p>
-<p>
-玛琳·勒庞在选举结果公布后仍然斗志昂扬，并向支持者表示："没有什么能够阻挡我们"，该党的崛起"势不可挡"。"国民阵线"在此次选举中总共获得了约６６０万张选票。而在２０１２年的总统大选中，玛丽琳·勒庞获得６４０万张选票，未能进入第二轮选举。</p>
-<p>
-本次地区议会选举后，"国民阵线"在地区议会中的议员人数增加到原来的三倍，成为大多数地区议会中最大的反对党。</p>
-<p>
-庆幸与担忧并存</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18916450/18913136" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18913136_404,00.jpg" alt="Frankreich - Manuel Valls" title="法国总理曼纽尔·瓦尔斯（Manuel Valls）警告极右危险并没有消除。"></a>
-<p>法国总理曼纽尔·瓦尔斯（Manuel Valls）警告极右危险并没有消除。</p>
-</div> 
-<p>
-社会党籍法国总理曼纽尔·瓦尔斯（Manuel Valls）表示，极右危险并没有消除，所有富有责任心的政治家都不能忘记第一轮选举极右翼得势所带来的警告。</p>
-<p>
-德国外长施泰因迈尔对法国地方选举结果表示满意。不过，他也表示，"右翼和极右翼的政党在欧洲势力的增强让我非常担忧。欧洲最不能出现的就是倒退到民族主义的排外状态，因为它不仅会毒化气氛，还会在人们中煽动仇恨和分裂，阻碍欧洲找到解决办法来面对当前迫切的问题。"</p>
-<p>
-地区议会选举是2017年法国总统选举前最后一次全国性选举。11月13日的巴黎恐袭一个月后，法国仍处于紧急状态中，警方和军队为保障选举安全派出了大量人力。</p>
-
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HN16?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">疑似IS分子袭击巴黎一幼儿园女教师</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据巴黎检方和警方透露，事发时该名女教师正在巴黎近郊奥拜赫维利耶（Aubervilliers）的一所幼儿园内进行课前准备。袭击者使用工具刀将其刺伤。女教师包括颈部在内多处受伤，伤势严重但幸未危及生命。据信，袭击者在作案时宣称听命于"伊斯兰国"，目前在逃。法国司法当局正在进行搜捕。</p>
-<p>
-
-
-</p>
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E9%9F%B3%E4%B9%90%E5%8E%85%E7%AC%AC%E4%B8%89%E5%90%8D%E8%87%AA%E6%9D%80%E8%A2%AD%E5%87%BB%E8%80%85%E8%BA%AB%E4%BB%BD%E8%A2%AB%E7%A1%AE%E8%AE%A4/a-18903642" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">巴黎音乐厅第三名自杀袭击者身份被确认</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>法国警方确认了11月13日巴黎恐怖袭击中在巴塔克兰音乐厅制造血案的最后一名自杀式袭击者的身份。
-(09.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E8%A1%80%E8%85%A5%E6%81%90%E8%A2%AD%E4%B8%80%E5%91%A8%E5%90%8E/a-18865757" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">巴黎血腥恐袭一周后</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>一周前的周五，巴黎发生了震惊世界的恐袭，导致至少130人丧生、数百人受伤。有分析人士称，这次袭击将改变巴黎与世界。那么，一周后的这个周五是怎样的？ (20.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BC%A6%E6%95%A6%E5%9C%B0%E9%93%81%E6%8C%81%E5%88%80%E4%BC%A4%E4%BA%BA%E6%A1%88-%E8%AD%A6%E6%96%B9%E7%A7%B0%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB/a-18897750" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伦敦地铁持刀伤人案 警方称恐怖袭击</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>一名男子周六晚在伦敦一个地铁车站持刀行凶，刺伤多人后被警察逮捕。目击者称，凶手曾喊话，他是要报复英国的叙利亚政策。
-(06.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>油漆工打扮 <b>脚踏军靴</b></p>
-<p>
-法国司法圈内消息称，反恐检察部门已经接管此案调查工作，侦查罪名为带有恐怖主义动机的谋杀未遂。11月13日，巴黎遭到连环恐怖袭击，造成130人死亡。此后迄今一个月来，
-<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E8%A1%80%E8%85%A5%E6%81%90%E8%A2%AD%E4%B8%80%E5%91%A8%E5%90%8E/a-18865757">法国依然处于紧急状态</a>
-。民众高度忧虑恐怖袭击会再次发生。</p>
-<p>
-官方消息称，周一早晨，这名一身油漆工打扮、脚穿军靴、戴着手套的蒙面袭击者进入位于奥拜赫维利耶的让-佩尔林（Jean-Perrin）幼儿园。一名警员表示，此人起初并未持有武器，进入教室后才拿起了一把工具刀。</p>
-<p>
-<b>谋杀威胁</b></p>
-<p>
-博比尼（Bobigny）当地检察院表示，这名男子在袭击时高呼："这是'伊斯兰国'，这是一个警告。"警方称，一名当时正在校园内的证人听到袭击者的呼喊。"伊斯兰国"极端分子11月初曾号召针对法国境内的教师发动袭击。理由是，这些教师传播政教分离思想，与"穆斯林家庭公然开战"，因此是"真主的敌人"。</p>
-<p>
-约一周前，
-<a href="http://dw.com/zh/%E4%BC%A6%E6%95%A6%E5%9C%B0%E9%93%81%E6%8C%81%E5%88%80%E4%BC%A4%E4%BA%BA%E6%A1%88-%E8%AD%A6%E6%96%B9%E7%A7%B0%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB/a-18897750">一名男子在英国首都伦敦的地铁内袭击另一名乘客</a>
-。警方认为该起事件同样具有恐怖主义背景。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
