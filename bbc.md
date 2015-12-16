@@ -105,7 +105,7 @@
 </h2>
 <p>美国国务卿克里在莫斯科会见俄罗斯外长拉夫罗夫后，两国公布将于纽约讨论联合国对叙利亚和平进程的解决方案。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_north_korea_canada_pestor" target="bbc-mirror">朝鲜判处加拿大韩裔牧师林贤洙无期劳改</a>
 </h2>
