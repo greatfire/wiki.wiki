@@ -17,6 +17,46 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HOLG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">NSU谋杀案：又一被告打破沉默</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国国家民主党(NPD)高级成员拉夫·沃尔勒本（Ralf Wohlleben）否认为极右翼恐怖组织"国家社会主义地下党"(NSU)制造的连环谋杀置办了武器。沃尔勒本向慕尼黑地方高级法院表示，他没有参与其中，也没有以任何形式得到购置塞斯卡手枪的任务，同时他也没有购置这样的武器所需的资金。在NSU谋杀案中，凶手用塞斯卡手枪杀害了9人。</p>
+<p>
+拉夫·沃尔勒本说，伯恩哈特（Uwe Böhnhardt）虽然对他说，希望能帮其找把手枪，但理由是他宁可自杀也不想进监狱。当时，伯恩哈特已经潜入地下。拉夫·沃尔勒本则对伯恩哈特说，自己不熟悉枪支。沃尔勒在法庭上表示，"我不想替他搞枪"，因为不想对他自杀负有责任。</p>
+<p>
+和NSU案的主要被告恰培（Beate Zschäpe)不同，沃尔勒自己宣读了书面陈述。联邦检察院指控沃尔勒本协助谋杀，为NSU购置了武器。沃尔勒本和恰培一样，2011年以来被待审拘留。</p>
+<p>
+沃尔勒本一开始表示，他之所以选择书面陈述，是因为在长期拘禁后不能集中精力，表达有困难。之后，现年40岁的沃尔勒本详细讲述了他的个人经历和加入国家民主党的经历。</p>
+<p>
+<b>"恰培敏捷风趣"</b></p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18921486/18903497" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18903497_404,00.jpg" alt="Deutschland NSU Prozess Zschäpe " title="主要被告恰培（Beate Zschäpe)12月9日在法庭告上否认指控"></a>
+<p>主要被告恰培（Beate Zschäpe)12月9日在法庭告上否认指控</p>
+</div> 
+<p>
+他说，极右翼在图林根的领袖，同时也是图林根宪法法院线人的蒂诺·布兰德（Tino Brandt）给了他申请加入国家民主党的表格。90年代，他在耶拿认识了恰培、伯恩哈特和蒙德罗斯(Uwe Mundlos)。恰培很健谈，敏捷风趣，给他留下很好的印象。沃尔勒本还说，蒂诺·布兰德在团结各派别，尤其是"图林根家园保卫"极右翼组织中扮演了关键角色。</p>
+<p>
+沃尔勒本说，他不知道他的朋友蒙德罗斯和伯恩哈特有暴力倾向。两人的行为不会让人怀疑他们犯有严重罪行。但沃尔勒承认，在恰培、蒙德罗斯和伯恩哈特潜入地下后与他们有过联系，通过几次电话。后来他在开姆尼茨（Chemnitz）的公寓里首次再见到他们，之后又和他们见过几次面。</p>
+<p>
+<b>不反对外国人，但反对外国人政策</b></p>
+<p>
+沃尔勒本表示，他在90年代中期没有排外倾向，而是反对推动外国人来德的政策。他当时的印象是，法兰克福有些城区根本没有德国人居住了。他不希望耶拿也变成这样。</p>
+<p>
+上周三，主要被告
+<a href="http://dw.com/zh/nsu%E6%A1%88%E4%B8%BB%E7%8A%AF%E5%A3%B0%E7%A7%B0%E8%87%AA%E5%B7%B1%E5%8F%AA%E5%9C%A8%E9%81%93%E5%BE%B7%E4%B8%8A%E6%9C%89%E6%89%80%E4%BA%8F%E6%AC%A0/a-18904253">恰培打破多年沉默</a>
+，让律师宣读了长篇陈述。她否认参加了NSU制造的10次谋杀及两次爆炸中的任何一起，并且把所有罪责都推卸到死去的朋友波恩哈特和蒙德罗斯身上。</p>
+<p>
+乐然／叶宣（德新社、路透社）</p>
+
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HOEK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">强调网络主权 有悖于互联网理念？</a>
 </h2>
 <p>
@@ -229,7 +269,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HNzm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美俄求同存异，重启叙利亚谈判</a>
 </h2>
@@ -324,7 +364,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HNzY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世界互联网大会：“保护外企权益 尊重网络主权”</a>
 </h2>
@@ -360,7 +400,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HNuw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟希望扩大权限 加强外部边界检查</a>
 </h2>
@@ -774,34 +814,6 @@ rechts
 <b>克里前往莫斯科</b></p>
 <p>
 周二，美国国务卿克里就外交解决叙利亚冲突前往莫斯科同俄罗斯举行会谈，计划中普京总统将亲自会晤克里。俄罗斯没有参加美国主导的对"伊斯兰国"的空袭，莫斯科对叙利亚境内的"圣战"分子的空袭完全是另一套独立的作战方针。克里访问俄罗斯之前，莫斯科曾批评指出，西方在叙利亚的空袭没有同俄罗斯进行足够的协调。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HNNe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国获准加入欧洲复兴开发银行</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）国际货币基金组织（IWF）宣布人民币正式成为第五种世界储备货币之后不久，周一（12月14日），欧洲复兴开发银行（EBRD）理事会发声明称，该行已正式接受中国成为其股东。</p>
-<p>
-中国在参与国际组织上再下一城，至此欧洲复兴开发银行共有65个成员，其中还包括欧盟、欧洲投资银行。</p>
-<p>
-欧洲复兴开发银行于1991年成立，其目的是帮助和支持中欧、东欧国家市场经济建设。与此同时，欧洲复兴开发银行向更多，包括蒙古、土耳其在内的国家进行投资。投资和促进贸易发展是该行的主要任务。</p>
-<p>
-欧洲复兴开发银行总裁查卡巴提(Suma Chakrabarti)表示，中国的加入显然将为中国各团体参与EBRD服务地区的永续投资提供更多机会。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18917790/15726924" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,15726924_401,00.jpg" alt="Erdölraffinerie in Kasachstan" title="哈萨克斯坦每年也向中国出口大量天然气"></a>
-<p>哈萨克斯坦每年也向中国出口大量天然气</p>
-</div> <p>
-此前路透社的报道曾指出，中国加入欧洲复兴开发银行最感兴趣的项目可能是该行在哈萨克斯坦的投资项目。欧洲复兴开发银行计划在今后数年内向该国投资10亿欧元，以帮助该国经济摆脱对油气出口的依赖。同时，哈萨克斯坦也是中国"一带一路"规划的重要一环。</p>
-<p>
-与此同时，欧洲复兴开发银行还表示，希望寻求同中国牵头的亚洲基础设施投资银行（亚投行）开展合作。</p>
 
 </p>
 <p>
