@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151216_us_bank_rates_up" target="bbc-mirror">美联储加息0.25厘 终结零利率时代</a>
+</h2>
+<p>美国联邦储备局周三宣布加息0.25厘。专家表示，美联储的升息决定将对全球市场都带来影响，尤其是新兴市场国家。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_us_taiwan_arms_sale" target="bbc-mirror">美国务院：虽向台售武但仍坚守“一中”原则</a>
 </h2>
 <p>美国国务院负责国会和公共事务的发言人麦奇比向BBC中文网证实，美国政府正式通知国会，将向台湾出售价值18.3亿美元的武器。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_nissan_evergrande_sue_guangzhou" target="bbc-mirror">赞助纠纷：东风日产起诉恒大索赔三千万</a>
 </h2>
 <p>中国广州恒大足球俱乐部在亚冠决赛当晚更换球衣胸前广告，其协约赞助商东风日产正式提出起诉，索赔经济损失超过三千万人民币。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_us_los_angeles_schools" target="bbc-mirror">电邮扬言袭击洛杉矶　美国FBI证虚惊一场</a>
-</h2>
-<p>美国联邦调查局指出，针对洛杉矶学校的一次袭击威胁并不“可信”。此前教育部门为此宣布全市停课。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
