@@ -45,7 +45,7 @@
 </h2>
 <p>日前被国民党取消总统参选人资格的台湾立法院副院长洪秀柱表示，台湾杂志称她将与中共领导人习近平会面的报道是有误的。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_us_taiwan_arms_sale" target="bbc-mirror">美国务院：虽向台售武但仍坚守“一中”原则</a>
 </h2>
