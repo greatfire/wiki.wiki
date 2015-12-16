@@ -21,7 +21,7 @@
 </h2>
 <p>欧洲理事会主席图斯克在写给与会各国领袖的邀请函中说，将于星期四开始的峰会将讨论卡梅伦所提建议中的“最具争议的内容”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_us_china_arms_race" target="bbc-mirror">美舰队司令：南海争端或引发地区军备竞赛</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>英国首位宇航员蒂姆·皮科前往国际空间站</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_view_paris_climate_deal_election" target="bbc-mirror">观点：法国人迎接挑战——从气候峰会到法国大区选举</a>
 </h2>
