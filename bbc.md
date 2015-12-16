@@ -93,7 +93,7 @@
 </h2>
 <p>BBC记者傅东飞（Rupert Wingfield-Hayes ）重返南沙群岛直击中国填海工程期间，目击澳大利亚军机向中国海军喊话。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151215_aud_spratly_chinese_navy" target="bbc-mirror">音频：中国海军警告BBC采访队飞机</a>
 </h2>
