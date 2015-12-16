@@ -33,7 +33,7 @@
 </h2>
 <p>面对蓝营人士提出新证据指控总统候选人蔡英文涉嫌炒卖土地获得暴利，民进党公布了蔡英文近20年以来12次的财产申报明细作为回应。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151215_uk_peake_iss_docking" target="bbc-mirror">英国首位宇航员皮克抵达国际空间站</a>
 </h2>
