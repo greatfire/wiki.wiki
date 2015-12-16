@@ -129,7 +129,7 @@
 </h2>
 <p>日本最高裁判所判决日本夫妇姓氏统一的民法规定“符合宪法”，同时判决“女性离婚后半年内禁止再婚”的民法违反宪法。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_nissan_evergrande_sue_guangzhou" target="bbc-mirror">赞助纠纷：东风日产起诉恒大索赔三千万</a>
 </h2>
