@@ -27,7 +27,7 @@
 </h2>
 <p>由于印度首都污染严重，印度最高法院下达临时禁令，禁止在德里销售大型柴油车辆，并且提高对进城卡车的收税。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151216_star_wars_reviews" target="bbc-mirror">《星球大战：原力觉醒》首映大获好评</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>联合国气候变化大会COP21成功达成了巴黎协议，这是有史以来第一份全球性的、有法律约束力的、遏制气候变化的协议。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151216_charles_cabinet_papers" target="bbc-mirror">英国王储查尔斯多年参阅内阁机密文件</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>香港立法会将恢复审议备受争议的《版权条例》修正草案，一些民间团体认为草案打压言论和创作自由，议事堂内新一轮“拉布”蓄势待发。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_syria_us_un1" target="bbc-mirror">美国俄罗斯欲联手促成联合国解决叙利亚冲突</a>
 </h2>
