@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151216_uk_syria_refugees" target="bbc-mirror">英首相：1000名叙利亚难民抵达英国</a>
+</h2>
+<p>英国首相卡梅伦在议会发表讲话说，“我说过英国将履行自己的责任，这一千人的抵达标志着我们的一个良好开端。”</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_us_taiwan" target="bbc-mirror">美宣布10项18.31亿美元对台军售</a>
 </h2>
 <p>台湾国防部表示，美国政府已就“派里级巡防舰”等10项18.31亿美元的对台军（商）售案，进行知会国会审查程序。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>最新数字显示，2015年美国执行死刑处死囚犯人数是25年来最少的。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151216_google_handout_pariscop21" target="bbc-mirror">视频节目预告：你和巴黎气候大会协议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_ana_hongkong_new_copyright_law" target="bbc-mirror">分析：香港版权法修订为何“惹人怕”？</a>
 </h2>
 <p>香港立法会将恢复审议备受争议的《版权条例》修正草案，一些民间团体认为草案打压言论和创作自由，议事堂内新一轮“拉布”蓄势待发。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_syria_us_un1" target="bbc-mirror">美国俄罗斯欲联手促成联合国解决叙利亚冲突</a>
-</h2>
-<p>美国国务卿克里在莫斯科会见俄罗斯外长拉夫罗夫后，两国公布将于纽约讨论联合国对叙利亚和平进程的解决方案。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
