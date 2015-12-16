@@ -73,7 +73,7 @@
 他表示，这一选项的前提是，土耳其和希腊之间的边防护卫真正奏效。"要保证以下情形不会发生，即逃往欧洲的难民潮还在继续，而同时欧盟又从土耳其那里接收新的难民。"</p>
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HO2K?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">平壤判处加拿大牧师终身监禁</a>
 </h2>
@@ -191,7 +191,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HNzY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世界互联网大会：诺保护外企权益 求尊重网络主权</a>
 </h2>
