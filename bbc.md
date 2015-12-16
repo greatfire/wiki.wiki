@@ -75,7 +75,7 @@
 </h2>
 <p>国际足联副主席胡安·安赫尔·纳波特（Juan Angel Napout）的律师表示，被引渡到美国的纳波特周二于纽约受审时，宣称自己并无收受贿赂。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_japan_marriage_constitution" target="bbc-mirror">日本高裁判决部分女性婚姻法合宪与违宪</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>第二届世界互联网大会在浙江乌镇开幕，中国国家主席习近平呼吁构建和平开放的互联网空间，同时主张建立共有的网络治理体系。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151215_uk_eu_summit" target="bbc-mirror">欧盟峰会将讨论英国欧盟关系改革建议</a>
 </h2>
