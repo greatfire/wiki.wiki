@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_taiwan_china_students_medicine" target="bbc-mirror">特写：陆生健保在台湾引发的争议</a>
+</h2>
+<p>中国国台办发言人马晓光周三（16日）批评标榜民主人权的台湾却不让陆生加入健保是自我矛盾的。而这一议题近来在台湾也引发很大的争议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151216_vid_elton_ticket_r" target="bbc-mirror">视频：英国歌手埃顿·约翰指炒卖门票可耻</a>
+</h2>
+<p>英国著名乐手埃顿·约翰（Elton John）的《2016英国巡回演唱会》门票被炒高到票面值的五倍，尽管门票还没有卖完。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_japan_marriage_constitution" target="bbc-mirror">日本高裁判决部分女性婚姻法合宪与违宪</a>
 </h2>
 <p>日本最高裁判所判决日本夫妇姓氏统一的民法规定“符合宪法”，同时判决“女性离婚后半年内禁止再婚”的民法违反宪法。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151215_mao_zedong_letter_sotheby" target="bbc-mirror">毛泽东英文信件90万美元在伦敦被拍卖</a>
 </h2>
 <p>中共领导人毛泽东在1937年写的信件在伦敦拍卖中以90万美元的价格售出。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151215_vid_peake_iss" target="bbc-mirror">视频：英国首位宇航员皮科前往国际空间站</a>
-</h2>
-<p>英国首位宇航员蒂姆·皮科前往国际空间站</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_view_paris_climate_deal_election" target="bbc-mirror">观点：法国人迎接挑战——从气候峰会到法国大区选举</a>
-</h2>
-<p>12月12日晚，当法国外交部长法比尤斯宣布经过两周艰苦的谈判，在最后一刻终于达成一项有世界上195个国家同意的全球性气候协议时。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
