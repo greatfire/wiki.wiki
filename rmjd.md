@@ -594,7 +594,7 @@
       
       </p>
 <p>
-	<small> ============== 23天前</small>
+	<small> ============== 24天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//fanfuqianshao/20151118/15238.html" target="rmjd-mirror">厦门市副市长李栋梁被调查 </a>
 </h2>
