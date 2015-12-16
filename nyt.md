@@ -134,7 +134,7 @@
 </h2>
 <p>导演史蒂夫·斯皮尔伯格携新作《间谍之桥》接受时报专访，谈到该片的构思和创作过程，他对好莱坞女性和少数族裔电影人的期待，以及为何觉得自己更适合在70年前工作。                Jaap Buitendijk/DreamWorks Pictures and 20th Century Fox                斯皮尔伯格与汤姆·汉克斯在《间谍之桥》片场。                                    Damon Winter/The New York Times                    史蒂夫·斯皮尔伯格。               ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151215/c15chinalindesay/" target="nyt-mirror">威廉·林赛：我想让长城文物开口说话</a>
 </h2>
