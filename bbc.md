@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_us_executions" target="bbc-mirror">美国执行死刑创“25年最低”</a>
+</h2>
+<p>最新数字显示，2015年美国执行死刑处死囚犯人数是25年来最少的。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151216_charles_cabinet_papers" target="bbc-mirror">英国王储查尔斯多年参阅内阁机密文件</a>
 </h2>
 <p>政府被迫公布的信息显示，英国王储查尔斯多年来得到政府内阁机密文件副本。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>《卫报》驻北京记者报道说,，就在中国著名的言论自由活动人士因为在社交媒体上发言受审两天后,中国国家主席习近平说中国公民应该有在互联网表达意见的权利。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/12/151216_focusonchina_pariscop21" target="bbc-mirror">透视中国：巴黎协议和全球治理</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>蒂姆飞往太空，英伦掀起航天热。一天24小时连续60天，吃喝拉撒睡甚至锻炼都要躺在床上？科学家这样模拟研究太空生活！</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_fifa_vice_president_juan_angel_napout" target="bbc-mirror">FIFA丑闻：副主席纳波特引渡美国后否认涉案</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_world_internet_conference" target="bbc-mirror">世界互联网大会：习近平吁尊重“网络主权”</a>
 </h2>
 <p>第二届世界互联网大会在浙江乌镇开幕，中国国家主席习近平呼吁构建和平开放的互联网空间，同时主张建立共有的网络治理体系。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151215_uk_eu_summit" target="bbc-mirror">欧盟峰会将讨论英国欧盟关系改革建议</a>
-</h2>
-<p>欧洲理事会主席图斯克在写给与会各国领袖的邀请函中说，将于星期四开始的峰会将讨论卡梅伦所提建议中的“最具争议的内容”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
