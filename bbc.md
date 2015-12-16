@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_us_taiwan" target="bbc-mirror">美宣布10项18.31亿美元对台军售</a>
+</h2>
+<p>台湾国防部表示，美国政府已就“派里级巡防舰”等10项18.31亿美元的对台军（商）售案，进行知会国会审查程序。</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_india_diesel_ban" target="bbc-mirror">印度最高法院发禁令对付德里雾霾污染</a>
 </h2>
 <p>由于印度首都污染严重，印度最高法院下达临时禁令，禁止在德里销售大型柴油车辆，并且提高对进城卡车的收税。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_syria_us_un1" target="bbc-mirror">美国俄罗斯欲联手促成联合国解决叙利亚冲突</a>
 </h2>
 <p>美国国务卿克里在莫斯科会见俄罗斯外长拉夫罗夫后，两国公布将于纽约讨论联合国对叙利亚和平进程的解决方案。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_north_korea_canada_pestor" target="bbc-mirror">朝鲜判处加拿大韩裔牧师林贤洙无期劳改</a>
-</h2>
-<p>来自平壤的消息称，朝鲜最高法院以“颠覆国家阴谋”罪判处60岁的加拿大韩裔牧师林贤洙终身劳教。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
