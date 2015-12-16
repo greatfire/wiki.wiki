@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_north_korea_canada_pestor" target="bbc-mirror">“朝鲜判处加拿大韩裔牧师林贤洙无期劳改”</a>
+</h2>
+<p>消息称，朝鲜最高法院判处加拿大韩裔牧师林贤洙终身劳教。他曾在官方记者会上承认意图颠覆朝鲜。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_world_internet_conference" target="bbc-mirror">世界互联网大会：习近平吁尊重“网络主权”</a>
+</h2>
+<p>第二届世界互联网大会在浙江乌镇开幕，中国国家主席习近平呼吁构建和平开放的互联网空间，同时主张建立共有的网络治理体系。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151215_uk_eu_summit" target="bbc-mirror">欧盟峰会将讨论英国欧盟关系改革建议</a>
 </h2>
 <p>欧洲理事会主席图斯克在写给与会各国领袖的邀请函中说，将于星期四开始的峰会将讨论卡梅伦所提建议中的“最具争议的内容”。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_europe_immigration_border" target="bbc-mirror">移民危机：欧盟推出组建新边境部队计划</a>
 </h2>
 <p>欧盟推出引起争议的欧盟边界和海岸卫队计划，这是欧盟限制空前移民努力的一部分。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_australia_patrol_scs_china_reax" target="bbc-mirror">中国外交部对BBC报道澳南海飞行做出回应</a>
-</h2>
-<p>此前，BBC记者独家报道称，澳大利亚军方在争议的南海上空进行“航行自由”飞行。澳大利亚国防部也向BBC证实了这一行动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_australia_patrol_scs_china_reax" target="bbc-mirror">中国回应澳南海飞行：“不要横生枝节”</a>
-</h2>
-<p>此前，BBC记者独家报道称，澳大利亚军方在争议的南海上空进行“航行自由”飞行。澳大利亚国防部也向BBC证实了这一行动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
