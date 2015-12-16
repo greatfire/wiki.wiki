@@ -53,7 +53,7 @@
 这次对林铉洙的判决宣布之前数天，朝韩双方高层旨在改善双边关系的会谈不欢而散。而在一周前，联合国安理会在美国的主张之下对朝鲜的人权局势进行了审议。美国常驻联合国代表鲍尔（Samantha Power）称朝鲜的人权状况之恐怖"在全世界都是前所未有的"。</p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HO2Y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德空中加油机首次为打击IS"加油"</a>
 </h2>
@@ -74,7 +74,7 @@
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HNzm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美俄求同存异，重启叙利亚谈判</a>
 </h2>
