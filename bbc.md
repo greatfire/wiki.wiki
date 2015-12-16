@@ -51,7 +51,7 @@
 </h2>
 <p>第二届世界互联网大会在浙江乌镇开幕，中国国家主席习近平呼吁构建和平开放的互联网空间，同时主张建立共有的网络治理体系。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151215_uk_eu_summit" target="bbc-mirror">欧盟峰会将讨论英国欧盟关系改革建议</a>
 </h2>

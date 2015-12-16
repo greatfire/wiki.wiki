@@ -73,7 +73,7 @@
 他表示，这一选项的前提是，土耳其和希腊之间的边防护卫真正奏效。"要保证以下情形不会发生，即逃往欧洲的难民潮还在继续，而同时欧盟又从土耳其那里接收新的难民。"</p>
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HO2K?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">平壤判处加拿大牧师终身监禁</a>
 </h2>
@@ -111,7 +111,7 @@
 这次对林铉洙的判决宣布之前数天，朝韩双方高层旨在改善双边关系的会谈不欢而散。而在一周前，联合国安理会在美国的主张之下对朝鲜的人权局势进行了审议。美国常驻联合国代表鲍尔（Samantha Power）称朝鲜的人权状况之恐怖"在全世界都是前所未有的"。</p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HO2Y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德空中加油机首次为打击IS"加油"</a>
 </h2>
@@ -132,7 +132,7 @@
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HNzm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美俄求同存异，重启叙利亚谈判</a>
 </h2>
@@ -227,7 +227,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HNzY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世界互联网大会：“保护外企权益 尊重网络主权”</a>
 </h2>
@@ -263,7 +263,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HNuw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟希望扩大权限 加强外部边界检查</a>
 </h2>
