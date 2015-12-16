@@ -57,13 +57,13 @@
 </h2>
 <p>美国联邦调查局指出，针对洛杉矶学校的一次袭击威胁并不“可信”。此前教育部门为此宣布全市停课。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_ana_hongkong_new_copyright_law" target="bbc-mirror">分析：香港版权法修订为何“惹人怕”？</a>
 </h2>
 <p>香港立法会将恢复审议备受争议的《版权条例》修正草案，一些民间团体认为草案打压言论和创作自由，议事堂内新一轮“拉布”蓄势待发。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_syria_us_un1" target="bbc-mirror">美国俄罗斯欲联手促成联合国解决叙利亚冲突</a>
 </h2>
