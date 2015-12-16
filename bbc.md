@@ -51,7 +51,7 @@
 </h2>
 <p>英国首相卡梅伦在议会发表讲话说，“我说过英国将履行自己的责任，这一千人的抵达标志着我们的一个良好开端。”</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_us_taiwan" target="bbc-mirror">美宣布10项18.31亿美元对台军售</a>
 </h2>
@@ -105,13 +105,13 @@
 </h2>
 <p>第二届世界互联网大会周三（16号）在浙江嘉兴市的乌镇召开，此次大会安保严密，范围覆盖至杭州。通往嘉兴的高速被封路，浙江北部今天大堵车。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151216_coc_land" target="bbc-mirror">大家谈中国：土地闲置7年  为何不见问责</a>
 </h2>
 <p>2000亩土地，承载着多少村民的生计？7年闲置，影响了多少人的生活？这些账并不难算清，但这样的现实却被无视。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_taiwan_china_students_medicine" target="bbc-mirror">特写：陆生健保在台湾引发的争议</a>
 </h2>
