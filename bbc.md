@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_us_tw_arms_list" target="bbc-mirror">新闻资料：美国对台军售都是什么武器？</a>
+</h2>
+<p>美国政府通知美国国会，决定向台湾出售价值18.3亿美元的武器，以“帮助台湾维持足够的防卫能力”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_china_us_taiwan_reac" target="bbc-mirror">中国：将制裁参与美国对台湾军售企业</a>
 </h2>
 <p>美国政府宣布向台湾出售总额约18.3亿美元的武器装备，中国外交部副部长郑泽光召见美国驻华使馆临时代办李凯安，向美方提出严正交涉。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_us_candidates_is" target="bbc-mirror">美共和党竞选辩论就对付“伊斯兰国”激烈交锋</a>
 </h2>
 <p>美国共和党总统竞选候选人举行了最后一场辩论。在如何对付“伊斯兰国”威胁上，候选人激烈交锋。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151216_fooc_space_life" target="bbc-mirror">记者来鸿：我怎么当不了宇航员？</a>
-</h2>
-<p>蒂姆飞往太空，英伦掀起航天热。一天24小时连续60天，吃喝拉撒睡甚至锻炼都要躺在床上？科学家这样模拟研究太空生活！</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
