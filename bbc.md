@@ -27,7 +27,7 @@
 </h2>
 <p>美国海军太平洋舰队司令斯威夫特警告说，南中国海争端可能令该地区卷入军备竞赛，因为各国越来越试图以武力而非国际法来解决领土争议。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_taiwan_tsai_property" target="bbc-mirror">民进党公布蔡英文财产反驳“炒地指控”</a>
 </h2>
