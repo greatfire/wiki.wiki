@@ -80,7 +80,7 @@ rechts
 欧盟目前已与17个国家签署了所谓的重新接纳协议。但欧委会批评，迄今每年下令遣返的50万人中，只有四成落实。为此，欧盟外部边界管理署也将成立所谓的"遣返部门"，以协助欧盟成员国未来遣返被拒绝的难民申请者。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HNuX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际原子能机构正式结束伊朗核武调查</a>
 </h2>
