@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_us_los_angeles_schools" target="bbc-mirror">电邮扬言袭击洛杉矶　美国FBI证虚惊一场</a>
+</h2>
+<p>美国联邦调查局指出，针对洛杉矶学校的一次袭击威胁并不“可信”。此前教育部门为此宣布全市停课。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_ana_hongkong_new_copyright_law" target="bbc-mirror">分析：香港版权法修订为何“惹人怕”？</a>
 </h2>
 <p>香港立法会将恢复审议备受争议的《版权条例》修正草案，一些民间团体认为草案打压言论和创作自由，议事堂内新一轮“拉布”蓄势待发。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151215_aud_spratly_chinese_navy" target="bbc-mirror">音频：中国海军警告BBC采访队飞机</a>
 </h2>
 <p>BBC记者傅东飞（Rupert Wingfield-Hayes ）重返南沙群岛直击中国填海工程，遭到了中国海军的驱逐和威胁警告。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151215_peake_iss" target="bbc-mirror">英国宇航员皮克飞往国际空间站</a>
-</h2>
-<p>英国第一位正式宇航员蒂姆·皮克（Tim Peake）乘坐飞往国际空间站的火箭从哈萨克斯坦起飞。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
