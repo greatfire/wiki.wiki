@@ -51,7 +51,7 @@
 </h2>
 <p>俄罗斯试射巡航导弹走偏，其中一部分弹体击中北极地区的一座居民楼，但是目前还没有伤亡报道。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_us_school_threat" target="bbc-mirror">美国洛杉矶地区因安全威胁关闭所有学校</a>
 </h2>
