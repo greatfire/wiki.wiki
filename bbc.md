@@ -75,7 +75,7 @@
 </h2>
 <p>中共领导人毛泽东在1937年写的信件在伦敦拍卖中以90万美元的价格售出。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151215_vid_peake_iss" target="bbc-mirror">视频：英国首位宇航员皮科前往国际空间站</a>
 </h2>
