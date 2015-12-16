@@ -33,7 +33,7 @@
 </h2>
 <p>美国国务卿克里在莫斯科会见俄罗斯外长拉夫罗夫后，两国公布将于纽约讨论联合国对叙利亚和平进程的解决方案。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_north_korea_canada_pestor" target="bbc-mirror">朝鲜判处加拿大韩裔牧师林贤洙无期劳改</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>美国海军太平洋舰队司令斯威夫特警告说，南中国海争端可能令该地区卷入军备竞赛，因为各国越来越试图以武力而非国际法来解决领土争议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_taiwan_tsai_property" target="bbc-mirror">民进党公布蔡英文财产反驳“炒地指控”</a>
 </h2>
