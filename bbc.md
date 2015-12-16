@@ -21,7 +21,7 @@
 </h2>
 <p>政府被迫公布的信息显示，英国王储查尔斯多年来得到政府内阁机密文件副本。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/12/151216_focusonchina_pariscop21" target="bbc-mirror">透视中国：巴黎协议和全球治理</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>中国广州恒大足球俱乐部在亚冠决赛当晚更换球衣胸前广告，其协约赞助商东风日产正式提出起诉，索赔经济损失超过三千万人民币。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_us_los_angeles_schools" target="bbc-mirror">电邮扬言袭击洛杉矶　美国FBI证虚惊一场</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>来自平壤的消息称，朝鲜最高法院以“颠覆国家阴谋”罪判处60岁的加拿大韩裔牧师林贤洙终身劳教。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_north_korea_canada_pestor" target="bbc-mirror">“朝鲜判处加拿大韩裔牧师林贤洙无期劳改”</a>
 </h2>
 <p>消息称，朝鲜最高法院判处加拿大韩裔牧师林贤洙终身劳教。他曾在官方记者会上承认意图颠覆朝鲜。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_special_south_china_sea_reefs" target="bbc-mirror">南海争议：中国渔民破坏珊瑚礁为哪般？</a>
 </h2>
