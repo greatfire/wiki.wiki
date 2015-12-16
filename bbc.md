@@ -57,7 +57,7 @@
 </h2>
 <p>英国首相卡梅伦在议会发表讲话说，“我说过英国将履行自己的责任，这一千人的抵达标志着我们的一个良好开端。”</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_us_taiwan" target="bbc-mirror">美宣布10项18.31亿美元对台军售</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>《卫报》驻北京记者报道说,，就在中国著名的言论自由活动人士因为在社交媒体上发言受审两天后,中国国家主席习近平说中国公民应该有在互联网表达意见的权利。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/12/151216_focusonchina_pariscop21" target="bbc-mirror">透视中国：巴黎协议和全球治理</a>
 </h2>
