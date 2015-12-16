@@ -39,13 +39,13 @@
 </h2>
 <p>来自平壤的消息称，朝鲜最高法院以“颠覆国家阴谋”罪判处60岁的加拿大韩裔牧师林贤洙终身劳教。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_north_korea_canada_pestor" target="bbc-mirror">“朝鲜判处加拿大韩裔牧师林贤洙无期劳改”</a>
 </h2>
 <p>消息称，朝鲜最高法院判处加拿大韩裔牧师林贤洙终身劳教。他曾在官方记者会上承认意图颠覆朝鲜。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_world_internet_conference" target="bbc-mirror">世界互联网大会：习近平吁尊重“网络主权”</a>
 </h2>
