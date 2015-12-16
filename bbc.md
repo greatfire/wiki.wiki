@@ -39,7 +39,7 @@
 </h2>
 <p>英国首相卡梅伦在议会发表讲话说，“我说过英国将履行自己的责任，这一千人的抵达标志着我们的一个良好开端。”</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_us_taiwan" target="bbc-mirror">美宣布10项18.31亿美元对台军售</a>
 </h2>
@@ -111,13 +111,13 @@
 </h2>
 <p>英国著名乐手埃顿·约翰（Elton John）的《2016英国巡回演唱会》门票被炒高到票面值的五倍，尽管门票还没有卖完。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_us_candidates_is" target="bbc-mirror">美共和党竞选辩论就对付“伊斯兰国”激烈交锋</a>
 </h2>
 <p>美国共和党总统竞选候选人举行了最后一场辩论。在如何对付“伊斯兰国”威胁上，候选人激烈交锋。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151216_fooc_space_life" target="bbc-mirror">记者来鸿：我怎么当不了宇航员？</a>
 </h2>
