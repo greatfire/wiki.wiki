@@ -51,7 +51,7 @@
 </h2>
 <p>《星球大战：原力觉醒》美国洛杉矶举行首映后好评如潮，被称为“全胜”、“经典”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_us_executions" target="bbc-mirror">美国执行死刑创“25年最低”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>政府被迫公布的信息显示，英国王储查尔斯多年来得到政府内阁机密文件副本。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151216_press_review" target="bbc-mirror">英媒：习近平谈网络·浦志强受审判·美国南海警告</a>
 </h2>
