@@ -27,7 +27,7 @@
 </h2>
 <p>《星球大战：原力觉醒》美国洛杉矶举行首映后好评如潮，被称为“全胜”、“经典”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_us_executions" target="bbc-mirror">美国执行死刑创“25年最低”</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>政府被迫公布的信息显示，英国王储查尔斯多年来得到政府内阁机密文件副本。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151216_press_review" target="bbc-mirror">英媒：习近平谈网络·浦志强受审判·美国南海警告</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中国广州恒大足球俱乐部在亚冠决赛当晚更换球衣胸前广告，其协约赞助商东风日产正式提出起诉，索赔经济损失超过三千万人民币。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_us_los_angeles_schools" target="bbc-mirror">电邮扬言袭击洛杉矶　美国FBI证虚惊一场</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>来自平壤的消息称，朝鲜最高法院以“颠覆国家阴谋”罪判处60岁的加拿大韩裔牧师林贤洙终身劳教。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
