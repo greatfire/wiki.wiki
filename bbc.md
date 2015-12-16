@@ -45,13 +45,13 @@
 </h2>
 <p>美国联邦调查局指出，针对洛杉矶学校的一次袭击威胁并不“可信”。此前教育部门为此宣布全市停课。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_ana_hongkong_new_copyright_law" target="bbc-mirror">分析：香港版权法修订为何“惹人怕”？</a>
 </h2>
 <p>香港立法会将恢复审议备受争议的《版权条例》修正草案，一些民间团体认为草案打压言论和创作自由，议事堂内新一轮“拉布”蓄势待发。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_syria_us_un1" target="bbc-mirror">美国俄罗斯欲联手促成联合国解决叙利亚冲突</a>
 </h2>
@@ -70,6 +70,12 @@
 <p>消息称，朝鲜最高法院判处加拿大韩裔牧师林贤洙终身劳教。他曾在官方记者会上承认意图颠覆朝鲜。</p>
 <p>
 	<small> ============== 6小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_special_south_china_sea_reefs" target="bbc-mirror">南海争议：中国渔民破坏珊瑚礁为哪般？</a>
+</h2>
+<p>BBC记者傅东飞（Rupert Wingfield-Hayes）在南海一处由菲律宾控制的岛屿遇上一群破坏珊瑚礁的中国渔民，他们留下了一片狼藉。</p>
+<p>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_world_internet_conference" target="bbc-mirror">世界互联网大会：习近平吁尊重“网络主权”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151215_sports_football_tv_rights" target="bbc-mirror">英超转播战：维珍力争修改分饼规则</a>
 </h2>
 <p>曾长期被天空卫视垄断的英超足球直播市场继BT后，又半路杀出维珍集团希望分杯羹。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151215_mao_zedong_letter_sotheby" target="bbc-mirror">毛泽东英文信件90万美元在伦敦被拍卖</a>
-</h2>
-<p>中共领导人毛泽东在1937年写的信件在伦敦拍卖中以90万美元的价格售出。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
