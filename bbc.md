@@ -105,7 +105,7 @@
 </h2>
 <p>国际足联副主席胡安·安赫尔·纳波特（Juan Angel Napout）的律师表示，被引渡到美国的纳波特周二于纽约受审时，宣称自己并无收受贿赂。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_japan_marriage_constitution" target="bbc-mirror">日本高裁判决部分女性婚姻法合宪与违宪</a>
 </h2>
