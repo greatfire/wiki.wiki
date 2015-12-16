@@ -57,7 +57,7 @@
 </h2>
 <p>《星球大战：原力觉醒》美国洛杉矶举行首映。首映式上明星云集，影迷疯狂。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151215_sports_football_tv_rights" target="bbc-mirror">英超转播战：维珍力争修改分饼规则</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>BBC记者傅东飞（Rupert Wingfield-Hayes ）重返南沙群岛直击中国填海工程，遭到了中国海军的驱逐和威胁警告。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151215_peake_iss" target="bbc-mirror">英国宇航员皮克飞往国际空间站</a>
 </h2>
