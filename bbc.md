@@ -93,7 +93,7 @@
 </h2>
 <p>政府被迫公布的信息显示，英国王储查尔斯多年来得到政府内阁机密文件副本。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151216_press_review" target="bbc-mirror">英媒：习近平谈网络·浦志强受审判·美国南海警告</a>
 </h2>
