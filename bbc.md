@@ -27,13 +27,13 @@
 </h2>
 <p>第二届世界互联网大会在浙江乌镇开幕，中国国家主席习近平呼吁构建和平开放的互联网空间，同时主张建立共有的网络治理体系。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151215_uk_eu_summit" target="bbc-mirror">欧盟峰会将讨论英国欧盟关系改革建议</a>
 </h2>
 <p>欧洲理事会主席图斯克在写给与会各国领袖的邀请函中说，将于星期四开始的峰会将讨论卡梅伦所提建议中的“最具争议的内容”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_us_china_arms_race" target="bbc-mirror">美舰队司令：南海争端或引发地区军备竞赛</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>保护记者委员会发表年度报告指出，按照今年12月1日的记录，全世界有199名记者遭到监禁，其中包括中国记者49名。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_russia_missile_accident" target="bbc-mirror">俄罗斯试射巡航导弹走偏击中一座居民楼</a>
 </h2>
