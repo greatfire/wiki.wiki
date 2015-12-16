@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151216/cc16tortoise/" target="nyt-mirror">已灭绝的平塔岛象龟能否死而复生？（英文）</a>
+</h2>
+<p>“孤独乔治”的死亡宣告平塔岛陆龟已灭绝。但科学家发现它的遗传物质被近亲保留了下来，通过血液检测和人工繁育，该物种有复原的可能性。（中文网欢迎读者试译本文。）                Rodrigo Buendia/Agence France-Presse — Getty Images                孤独乔治，最后一只已知的平塔岛陆龟于2012年死亡。                                    Dr. Joe Flanagan                    两头雄龟伸长脖子显示攻击。                            ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151216/c16chinaair/" target="nyt-mirror">江苏一间餐厅收取“空气净化费”引发争议</a>
 </h2>
 <p>有官员称该餐厅有责任提供整洁的用餐环境，包括空气，官方要求在七日内撤销费用。社交媒体上则有网友为餐厅行为辩护：“一块钱可以吸收一顿饭时间的干净空气，太值了！”                Kevin Frayer/Getty Images                上周一名男子和他的孩子带着口罩抵御北京严重的雾霾。                北京——干净的空气在中国是否已经成了奢侈品，使得餐厅能以此为由向顾客收费？自从新华社在周二报道了江苏某餐厅为干净空气收费的新闻，很多人都有此一问。这间位于张家港的餐厅，在帐单上向每位顾客加收一块钱人民币的“空气净化费”。此事在社交媒体上引发的论战...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151215/c15thailand/" target="nyt-mirror">泰国男子发帖“讽刺”国王爱犬，面临37年监禁</a>
 </h2>
 <p>当局不愿透露王室宠物犬具体受到了何种侮辱。泰国军方夺权后，亵渎王室罪名的适用范围不断扩大，刑期也越来越长，受到联合国人权官员批评。美国大使也因侮辱国王遭调查。                via Reuters                2002年，国王普密蓬·阿杜德(King Bhumibol Adulyadej)与他的王室宠物狗“通丹”(Tongdaeng)。这只狗是他在一条小巷中救出的。他还写了一本关于通丹的畅销书。                                    Chaiwat Sardyaem/Bangkok Post, via Agence France...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20151215/c15global/" target="nyt-mirror">医疗制度变革中的中国和古巴</a>
-</h2>
-<p>两国曾经依靠强制干预公共卫生的政策，在预期寿命、婴儿死亡率、流行病死亡率等方面取得了巨大进步，但随着近期进行的一些重大政策调整，两国医疗卫生风险也在加剧。                Meridith Kohut for The New York Times                2014年12月，古巴卡德纳斯的一名医生在察看病人的肺部扫描图像。                                    China Stringer Network/Reuters                    2012年8月，陕西西安的一位母亲生下了一对双胞胎。         ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

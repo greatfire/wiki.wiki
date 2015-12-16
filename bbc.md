@@ -51,7 +51,7 @@
 </h2>
 <p>俄罗斯联盟号飞船成功与国际空间站对接。这是英国宇航员皮克首次访问国际空间站。皮克将在国际空间站逗留7个月，进行一系列科学实验。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_cpj_china_journalists" target="bbc-mirror">保护记者委员会：中国监禁记者居世界首位</a>
 </h2>
