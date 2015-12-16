@@ -17,6 +17,42 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HNzY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世界互联网大会：“保护外企权益 尊重网络主权”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"保障外资企业合法权益不会变"，中国党和国家一把手习近平周三（12月16日）在乌镇世界互联网大会上说。他表示，非常欢迎各国企业在华投资。</p>
+<p>
+作为世界第二大经济体和世界网民最多的国家，中国自2014年开始举办世界互联网大会。尽管中国对于网络进行严格管控，其中包括要求互联网企业进行自我审查，以及要求外国网络企业与中国本土企业合作。然而鉴于中国庞大的网民群体，对于脸书（Facebook）、谷歌等互联网巨头而言，进入中国市场、从中国网民身上获利仍然具有巨大吸引力。</p>
+<p>
+<b>极度配合的外宾</b></p>
+<p>
+据中国官媒报道，有2000多名嘉宾与会，其中包括阿里巴巴的马云、小米的雷军、<span>腾讯的马化腾等多名</span>互联网大佬，以及1000多名外宾——这其中包括俄罗斯总理梅德韦杰夫在内的8位外国领导人。</p>
+<p>
+这位俄罗斯总理在周三开幕式致辞中说，有必要制定互联网领域的普遍性行为准则。"治理互联网的国际规则主要是要尊重国家主权，不干涉别国内政和保证个人的基本权利和自由。"</p>
+<p>
+这与中国国家主席习近平在会上的发言遥相呼应。据中国官媒报道，习近平在会上提出了全球互联网治理的四原则，其中第一条即是"尊重网络主权"。"我们应该尊重各国自主选择网络发展道路、网络管理模式、互联网公共政策和平等参与国际网络空间治理的权利。"</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18920140/18241077" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18241077_404,00.jpg" alt="China Wuzhen Schiff Illumination Neujahrsfest 2015" title="浙江水城乌镇自2014年开始举行年度“世界互联网大会”"></a>
+<p>浙江水城乌镇自2014年开始举行年度“世界互联网大会”</p>
+</div> <p>
+<b>以保护安全之名进行管控？</b></p>
+<p>
+中国严格的网络审查与管控，一直遭到国际人权组织和活动人士们的严厉批评。据美联社报道，人权组织大赦国际（Amnesty International）在互联网大会举行前，向网络技术企业发出紧急呼吁，要求这些企业对于中国可能限制言论自由、侵犯人权的管控网络行为进行反抗。</p>
+<p>
+在发言中，习近平同时提出五点主张，其中特别强调网络安全问题，表示中国反对网络监听和网络攻击。他说，"网络安全是全球性挑战，没有哪个国家能够置身事外、独善其身，维护网络安全是国际社会的共同责任。各国应该共同遏制信息技术滥用，反对网络监听和网络攻击，反对网络空间军备竞赛。"</p>
+<p>
+今年7月，中国公布了《网络安全法》草案，加强北京对网络数据的管控。此前，中国全国人大已经通过新的国家安全法，将国家安全范畴拓展至政治、经济、军事以外的网络和太空领域。</p>
+
+</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HNuw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟希望扩大权限 加强外部边界检查</a>
 </h2>
 <p>
@@ -718,102 +754,6 @@ rechts
 约一周前，
 <a href="http://dw.com/zh/%E4%BC%A6%E6%95%A6%E5%9C%B0%E9%93%81%E6%8C%81%E5%88%80%E4%BC%A4%E4%BA%BA%E6%A1%88-%E8%AD%A6%E6%96%B9%E7%A7%B0%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB/a-18897750">一名男子在英国首都伦敦的地铁内袭击另一名乘客</a>
 。警方认为该起事件同样具有恐怖主义背景。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HMsr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔妥协 基民盟致力“减少”难民</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）经过一番"讨价还价"后，基民盟主席团在周日晚间终于就本次全代会的基调报告达成一致，其中至为关键的措辞是，基民盟决心"通过有效措施明显减少庇护申请者和难民数量"，"目前规模的（难民）涌入如果持续下去，即便德国这样的国家也会不堪重负"。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%86%85%E6%94%BF%E9%83%A8%E9%95%BF%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91%E5%AD%98%E5%9C%A8%E5%8F%AF%E8%83%BD%E6%80%A7/a-18914889" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德内政部长：遣返难民存在可能性</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国内政部长德迈齐埃表示，不排除未来在边境处遣返难民的可能性。下周一，基民盟将举行党代会，难民政策将是中心议题。 (13.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/2015%E5%BE%B7%E8%AF%AD%E5%B9%B4%E5%BA%A6%E7%83%AD%E8%AF%8D%E9%9A%BE%E6%B0%91/a-18911983" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">2015德语年度热词——“难民”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>“难民”（Flüchtlinge）成为德语学会选出的年度热词，因为它代表着今年最为重要的一个话题。评审团从2500个词条中选出了10个最热门的概念。 (11.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E5%BD%93%E9%80%89%E6%97%B6%E4%BB%A3%E5%91%A8%E5%88%8A%E5%B9%B4%E5%BA%A6%E9%A3%8E%E4%BA%91%E4%BA%BA%E7%89%A9/a-18906472" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔当选《时代》周刊年度风云人物</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国总理默克尔被美国《时代》杂志评选为年度风云人物，成为30年来第一个获此头衔的女性。主办刊物认为，她在诸多重大危机处理上的显示出领导风范。
-(09.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E6%89%A7%E6%94%BF%E5%85%9A%E5%B0%86%E5%AF%B9%E9%BB%98%E5%85%8B%E5%B0%94%E7%9A%84%E9%9A%BE%E6%B0%91%E6%94%BF%E7%AD%96%E8%A1%A8%E5%86%B3/a-18898197" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德执政党将对默克尔的难民政策表决</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国总理默克尔计划让她领导的党派基民盟对政府目前的难民政策投票表态。在基民盟本月中召开党代会前，德国政界关于难民问题的争论将继续。 (06.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E5%B0%86%E9%9A%BE%E6%B0%91%E6%8B%92%E4%B9%8B%E9%97%A8%E5%A4%96%E4%B8%8D%E8%83%BD%E8%A7%A3%E5%86%B3%E9%97%AE%E9%A2%98/a-18877520" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0"> 默克尔：将难民拒之门外不能解决问题</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>最近几天，反对党对默克尔难民政策的赞扬声似乎多于她所在的联盟党。尽管如此，默克尔仍然坚持其立场。
-(26.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>这被视为基民盟高层，尤其是默克尔面对党内反对意见所作出的妥协举动。不过，基民盟的姐妹党、执政伙伴基社盟以及部分基民盟成员所要求的"设立全国难民接纳数量上限"并没有写入基调报告中。</p>
-<p>
-目前看来，这一妥协方案基本得到了反对方的接受。此前数周，包括基民盟籍的萨克森-安哈尔特州州长哈瑟罗夫（Reiner Haseloff）、基民盟内部的青年团体都持续不断地对默克尔的难民政策提出批评。而周日晚间"妥协"消息传出后，基民盟青年团已经撤回了要求设立难民上限的申请。基社盟方面也对现有结果表示满意，该党秘书长朔伊尔（Andreas Scheuer）对《帕绍新报》表示："基民盟以此向基民盟迈出了重要而正确的一步"，现在必须将这一政策加以"有效、迅速的实施"。</p>
-<p>
-而默克尔本人在接受德国电视一台访问时尽管依然表示："我们找到了一条符合我初衷的路线。"但她同时坦陈，目前基调报告中的相关表述也顾及到民众的忧虑，并明确提出将显著减少难民接纳数量。默克尔同时强调，文件中没有使用"限制"（begrenzen）一词，而是"减少"（reduzieren）。当被问到，她是否预计在周一召开的党代会上因为"难民政策"受到与会代表的"教训"时，默克尔表示并不这样认为。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18915881/18820153" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18820153_401,00.jpg" alt="Flüchtlinge an der deutsch-österreichischen Grenze" title="抵达德国奥地利边界的难民（资料图片）"></a>
-<p>抵达德国奥地利边界的难民（资料图片）</p>
-</div>
-<p>联邦议院基民盟和基社盟联盟党团主席考德尔（Volker Kauder）对德新社表示，默克尔将因此而在全代会上得到更多支持。一些此前对默克尔的难民政策持批评态度者也在周日表达类似观点。</p>
-<p>
-基民盟秘书长陶贝尔（Peter Tauber）预计，本党的难民政策将在卡尔斯鲁厄大会上得到决大多数代表的支持。他对媒体表示，估计本次大会的基调报告能够以超过四分之三支持率通过。在此前召开的社民党全代会上，该党主席加布里尔仅以74.3%的支持率当选连任。普遍认为，这是社民党员对加布里尔的一记"警告"。当有记者问道，对于基民盟而言，如果以相同支持率通过基调报告是否能够令人满意时，陶贝尔乘机嘲笑了一番执政伙伴社民党："基民盟人不应该向社民党人看齐。那不是我们的飞行高度。"</p>
-<p>
-<b>泽霍费尔紧盯"难民议题"</b></p>
-<p>
-基社盟主席泽霍费尔将在周二前往卡尔斯鲁厄出席基民盟代表大会，并作为嘉宾发表演说。他此前宣布，限制难民数量将会是其演说的"中心，甚至唯一主题"。</p>
-<p>
-泽霍费尔强调，该议题是民众最为关心的话题，同时也将对基民盟和基社盟的政治未来起到极为重要的影响。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18915881/18909630" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18909630_401,00.jpg" alt="CDU Obergrenze für Flüchtlinge" title="泽霍费尔在难民问题上对默克尔一再发难（资料图片）"></a>
-<p>泽霍费尔在难民问题上对默克尔一再发难（资料图片）</p>
-</div>
-<p>基民盟籍的黑森州州长布菲耶（Volker Bouffier）表示，该党主席团所达成的妥协为周一的会议打下"一个非常良好的基础"。他在接受互联网视频采访时表示，基民盟在文件中确定，将竭尽全力在德国和欧洲层面减少难民数量。布菲耶说道："我们知道这并不容易，但是我们决心将其实现"。</p>
-<p>
-虽然联盟党团内的反对者暂时得到安抚，同为大联合政府成员的社民党却对基民盟的"妥协"颇不以为然。该党副主席施威西格（Manuela Schwesig）对媒体表示，她不确定默克尔的路线是否能在联盟党内部得到足够的支持。她认为，联盟党应该结束围绕难民政策的争执。施威西格还不忘拿出默克尔的知名口号"我们能做到"（Wir schaffen das）评论一番："这么说当然很好听，也很正确，但只有与具体行动联系起来，并致力于此才行。"</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
