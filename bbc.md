@@ -57,7 +57,7 @@
 </h2>
 <p>当地官员没有披露威胁的具体性质，但是形容事件涉及背包，要求公众提高警惕。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151215_star_wars_premiere" target="bbc-mirror">《星球大战》：新片洛杉矶首映星光灿烂</a>
 </h2>
