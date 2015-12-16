@@ -81,7 +81,7 @@
 </h2>
 <p>中国国台办发言人马晓光周三（16日）批评标榜民主人权的台湾却不让陆生加入健保是自我矛盾的。而这一议题近来在台湾也引发很大的争议。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151216_vid_elton_ticket_r" target="bbc-mirror">视频：英国歌手埃顿·约翰指炒卖门票可耻</a>
 </h2>
