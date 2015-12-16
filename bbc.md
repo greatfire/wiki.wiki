@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151215_uk_eu_summit" target="bbc-mirror">欧盟峰会将讨论英国欧盟关系改革建议</a>
+</h2>
+<p>欧洲理事会主席图斯克在写给与会各国领袖的邀请函中说，将于星期四开始的峰会将讨论卡梅伦所提建议中的“最具争议的内容”。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_us_china_arms_race" target="bbc-mirror">美舰队司令：南海争端或引发地区军备竞赛</a>
 </h2>
 <p>美国海军太平洋舰队司令斯威夫特警告说，南中国海争端可能令该地区卷入军备竞赛，因为各国越来越试图以武力而非国际法来解决领土争议。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151215_australia_patrol_scs_china_reax" target="bbc-mirror">中国回应澳南海飞行：“不要横生枝节”</a>
 </h2>
 <p>此前，BBC记者独家报道称，澳大利亚军方在争议的南海上空进行“航行自由”飞行。澳大利亚国防部也向BBC证实了这一行动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151215_coc_kashi_experiece" target="bbc-mirror">大家谈中国：我的喀什亲历</a>
-</h2>
-<p>我今年五一节期间来喀什时，一路请朋友陪同。这是二次来喀什，我彻底独立了，大部分时间独自行动，而且常乘坐公交车。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
