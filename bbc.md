@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151216_bbc_news_translate" target="bbc-mirror">BBC率先推出计算机自动翻译新闻服务</a>
+</h2>
+<p>传媒专家表示，大家对网络翻译服务比较熟悉，但同声传译过去一直发展出缓，而BBC的新尝试将会令公众受益。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151216_us_bank_rates_up" target="bbc-mirror">美联储加息0.25厘 终结零利率时代</a>
 </h2>
 <p>美国联邦储备局周三宣布加息0.25厘。专家表示，美联储的升息决定将对全球市场都带来影响，尤其是新兴市场国家。</p>
@@ -117,7 +123,7 @@
 </h2>
 <p>蒂姆飞往太空，英伦掀起航天热。一天24小时连续60天，吃喝拉撒睡甚至锻炼都要躺在床上？科学家这样模拟研究太空生活！</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_fifa_vice_president_juan_angel_napout" target="bbc-mirror">FIFA丑闻：副主席纳波特引渡美国后否认涉案</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_japan_marriage_constitution" target="bbc-mirror">日本高裁判决部分女性婚姻法合宪与违宪</a>
 </h2>
 <p>日本最高裁判所判决日本夫妇姓氏统一的民法规定“符合宪法”，同时判决“女性离婚后半年内禁止再婚”的民法违反宪法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_nissan_evergrande_sue_guangzhou" target="bbc-mirror">赞助纠纷：东风日产起诉恒大索赔三千万</a>
-</h2>
-<p>中国广州恒大足球俱乐部在亚冠决赛当晚更换球衣胸前广告，其协约赞助商东风日产正式提出起诉，索赔经济损失超过三千万人民币。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
