@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_india_diesel_ban" target="bbc-mirror">印度最高法院发禁令对付德里雾霾污染</a>
+</h2>
+<p>由于印度首都污染严重，印度最高法院下达临时禁令，禁止在德里销售大型柴油车辆，并且提高对进城卡车的收税。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151216_star_wars_reviews" target="bbc-mirror">《星球大战：原力觉醒》首映大获好评</a>
 </h2>
 <p>《星球大战：原力觉醒》美国洛杉矶举行首映后好评如潮，被称为“全胜”、“经典”。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>最新数字显示，2015年美国执行死刑处死囚犯人数是25年来最少的。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151216_google_handout_pariscop21" target="bbc-mirror">视频节目预告：你和巴黎气候大会协议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_north_korea_canada_pestor" target="bbc-mirror">朝鲜判处加拿大韩裔牧师林贤洙无期劳改</a>
 </h2>
 <p>来自平壤的消息称，朝鲜最高法院以“颠覆国家阴谋”罪判处60岁的加拿大韩裔牧师林贤洙终身劳教。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_north_korea_canada_pestor" target="bbc-mirror">“朝鲜判处加拿大韩裔牧师林贤洙无期劳改”</a>
-</h2>
-<p>消息称，朝鲜最高法院判处加拿大韩裔牧师林贤洙终身劳教。他曾在官方记者会上承认意图颠覆朝鲜。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
