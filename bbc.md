@@ -69,7 +69,7 @@
 </h2>
 <p>曾长期被天空卫视垄断的英超足球直播市场继BT后，又半路杀出维珍集团希望分杯羹。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151215_mao_zedong_letter_sotheby" target="bbc-mirror">毛泽东英文信件90万美元在伦敦被拍卖</a>
 </h2>
