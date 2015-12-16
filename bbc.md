@@ -21,7 +21,7 @@
 </h2>
 <p>台湾国防部表示，美国政府已就“派里级巡防舰”等10项18.31亿美元的对台军（商）售案，进行知会国会审查程序。</p>
 <p>
-	<small> ============== 7分钟前</small>
+	<small> ============== 12分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_india_diesel_ban" target="bbc-mirror">印度最高法院发禁令对付德里雾霾污染</a>
 </h2>
