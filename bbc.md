@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_internet_conference_traffic_security" target="bbc-mirror">乌镇互联网大会安保让民众措手不及</a>
+</h2>
+<p>第二届世界互联网大会周三（16号）在浙江嘉兴市的乌镇召开，此次大会安保严密，范围覆盖至杭州。通往嘉兴的高速被封路，浙江北部今天大堵车。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151216_coc_land" target="bbc-mirror">大家谈中国：土地闲置7年  为何不见问责</a>
 </h2>
 <p>2000亩土地，承载着多少村民的生计？7年闲置，影响了多少人的生活？这些账并不难算清，但这样的现实却被无视。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_russia_missile_accident" target="bbc-mirror">俄罗斯试射巡航导弹走偏击中一座居民楼</a>
 </h2>
 <p>俄罗斯试射巡航导弹走偏，其中一部分弹体击中北极地区的一座居民楼，但是目前还没有伤亡报道。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_us_school_threat" target="bbc-mirror">美国洛杉矶地区因安全威胁关闭所有学校</a>
-</h2>
-<p>当地官员没有披露威胁的具体性质，但是形容事件涉及背包，要求公众提高警惕。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
