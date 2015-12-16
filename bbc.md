@@ -33,7 +33,7 @@
 </h2>
 <p>美国联邦储备局周三宣布加息0.25厘。专家表示，美联储的升息决定将对全球市场都带来影响，尤其是新兴市场国家。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_taiwan_china_hong" target="bbc-mirror">洪秀柱否认将在北京与习近平见面</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>最新数字显示，2015年美国执行死刑处死囚犯人数是25年来最少的。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151216_google_handout_pariscop21" target="bbc-mirror">视频节目预告：你和巴黎气候大会协议</a>
 </h2>
