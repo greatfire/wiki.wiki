@@ -27,7 +27,7 @@
 </h2>
 <p>美国国务院负责国会和公共事务的发言人麦奇比向BBC中文网证实，美国政府正式通知国会，将向台湾出售价值18.3亿美元的武器。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151216_uk_syria_refugees" target="bbc-mirror">英首相：1000名叙利亚难民抵达英国</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>日本最高裁判所判决日本夫妇姓氏统一的民法规定“符合宪法”，同时判决“女性离婚后半年内禁止再婚”的民法违反宪法。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_nissan_evergrande_sue_guangzhou" target="bbc-mirror">赞助纠纷：东风日产起诉恒大索赔三千万</a>
 </h2>
