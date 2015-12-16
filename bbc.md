@@ -33,13 +33,13 @@
 </h2>
 <p>来自平壤的消息称，朝鲜最高法院以“颠覆国家阴谋”罪判处60岁的加拿大韩裔牧师林贤洙终身劳教。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_north_korea_canada_pestor" target="bbc-mirror">“朝鲜判处加拿大韩裔牧师林贤洙无期劳改”</a>
 </h2>
 <p>消息称，朝鲜最高法院判处加拿大韩裔牧师林贤洙终身劳教。他曾在官方记者会上承认意图颠覆朝鲜。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_world_internet_conference" target="bbc-mirror">世界互联网大会：习近平吁尊重“网络主权”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>面对蓝营人士提出新证据指控总统候选人蔡英文涉嫌炒卖土地获得暴利，民进党公布了蔡英文近20年以来12次的财产申报明细作为回应。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151215_uk_peake_iss_docking" target="bbc-mirror">英国首位宇航员皮克抵达国际空间站</a>
 </h2>
