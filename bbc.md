@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_china_us_taiwan_reac" target="bbc-mirror">中国：将制裁参与美国对台湾军售企业</a>
+</h2>
+<p>美国政府宣布向台湾出售总额约18.3亿美元的武器装备，中国外交部副部长郑泽光召见美国驻华使馆临时代办李凯安，向美方提出严正交涉。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151216_bbc_news_translate" target="bbc-mirror">BBC率先推出计算机自动翻译新闻服务</a>
 </h2>
 <p>传媒专家表示，大家对网络翻译服务比较熟悉，但同声传译过去一直发展出缓，而BBC的新尝试将会令公众受益。</p>
@@ -27,7 +33,13 @@
 </h2>
 <p>美国联邦储备局周三宣布加息0.25厘。专家表示，美联储的升息决定将对全球市场都带来影响，尤其是新兴市场国家。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_taiwan_china_hong" target="bbc-mirror">洪秀柱否认将在北京与习近平见面</a>
+</h2>
+<p>日前被国民党取消总统参选人资格的台湾立法院副院长洪秀柱表示，台湾杂志称她将与中共领导人习近平会面的报道是有误的。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_us_taiwan_arms_sale" target="bbc-mirror">美国务院：虽向台售武但仍坚守“一中”原则</a>
 </h2>
@@ -63,7 +75,7 @@
 </h2>
 <p>最新数字显示，2015年美国执行死刑处死囚犯人数是25年来最少的。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151216_google_handout_pariscop21" target="bbc-mirror">视频节目预告：你和巴黎气候大会协议</a>
 </h2>
@@ -105,7 +117,7 @@
 </h2>
 <p>中国国台办发言人马晓光周三（16日）批评标榜民主人权的台湾却不让陆生加入健保是自我矛盾的。而这一议题近来在台湾也引发很大的争议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151216_vid_elton_ticket_r" target="bbc-mirror">视频：英国歌手埃顿·约翰指炒卖门票可耻</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151216_fooc_space_life" target="bbc-mirror">记者来鸿：我怎么当不了宇航员？</a>
 </h2>
 <p>蒂姆飞往太空，英伦掀起航天热。一天24小时连续60天，吃喝拉撒睡甚至锻炼都要躺在床上？科学家这样模拟研究太空生活！</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_fifa_vice_president_juan_angel_napout" target="bbc-mirror">FIFA丑闻：副主席纳波特引渡美国后否认涉案</a>
-</h2>
-<p>国际足联副主席胡安·安赫尔·纳波特（Juan Angel Napout）的律师表示，被引渡到美国的纳波特周二于纽约受审时，宣称自己并无收受贿赂。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_japan_marriage_constitution" target="bbc-mirror">日本高裁判决部分女性婚姻法合宪与违宪</a>
-</h2>
-<p>日本最高裁判所判决日本夫妇姓氏统一的民法规定“符合宪法”，同时判决“女性离婚后半年内禁止再婚”的民法违反宪法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
