@@ -65,6 +65,40 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1HOly?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国宣布对台军售计划  北京连夜抗议</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据路透社和美联社报道，美国政府已于12月16日就合计18.3亿美元的对台军售案，进行知会国会审查程序。</p>
+<p>
+军售计划包括两艘派里巡防舰、反坦克导弹、两栖突击车、“毒刺”(Stinger)地对空导弹等。<br>
+美国国务院就此强调，对台军售计划不代表美国长期以来的“一个中国”政策有所改变。<br>
+这是美国4年多来首次对台湾出口如此大规模的武器装备，在过去将近40年中，这是间隔时间最长的一次。</p>
+<p>
+美国共和党重要议员对奥巴马政府批准对台军售案表示欢迎，但同时也提出要求。来自共和党的众议院军事委员会主席麦凯恩麦凯恩（John McCain）16日呼吁建立更加常规化的过程考虑台北的购武需求，以避免因为害怕影响中美关系而造成的延期，这种延期可能会危及台湾的防御能力。</p>
+<p>
+美国外交委员会主席、共和党众议员罗伊斯（Ed Royce）表示：“我们对待向台售武应该无异于我们对待其他紧密安全伙伴。”</p>
+<p>
+<strong>台湾方面反应</strong></p>
+<p>
+台湾中央社报道称，台湾总统府发言人陈以信16日转述，对于美国多年来持续履行台湾关系法及六项保证等安全承诺，提供台湾必要的防卫性武器，总统马英九对此表示肯定与感谢。</p>
+<p>
+报道援引陈以信指出，这次是马总统上任后的第4次，也是奥巴马政府的第3次对台军售。过去7年半来，美国对台军售总额超过201.3亿美元，为近20年来金额最高时期。<br>
+陈以信还表示，马总统任内平均每年军购金额达到25.1亿美元，远超过前总统陈水扁任内每年平均的10.5亿美元，与前总统李登辉任内每年平均的13.5亿美元。</p>
+<p>
+陈以信另外指出，经过7年多来不断努力，（美台）双方在高层互信、政治、经贸及安全等各领域的合作深度及广度均有大幅提升，使双方处在断交36年以来的最佳状态。</p>
+<p>
+陈以信补充说，美国白宫国安会前亚洲事务资深主任麦艾文（Evan Medeiros）15日更在台湾公开表示：“台美关系进一步深化的同时，两岸关系及美国与中国大陆的关系也有许多重大进展”、“这对三方来说都是前所未有的重大历史成就。”</p>
+<p>
+<strong>北京抗议</strong></p>
+<p>
+16日当天据中国媒体报道，中国外交部副部长郑泽光连夜召见美驻华使馆临时代办，向美方提出严正交涉。郑泽光指出，为维护国家利益，中方决定采取必要措施，包括对参与此次美方向台湾出售武器的企业实施制裁。中方敦促美方恪守承诺，撤销售台武器计划，停止美台军事联系。</p>
+<p>
+此前一天，中国外交部发言人洪磊在例行记者会上回应有关军售的问题时表示，中方“坚决反对美方售台武器，这一立场是坚定、明确和一贯的”。洪磊重申，对台军售 “干涉中国内政，损害两岸关系和平发展和中美关系”。中方要求美方“认清售台武器的高度敏感性和严重危害性，恪守承诺，停止对台售武，多做有利于中美关系 大局和两岸关系和平发展的事”。</p>
+</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HOLG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">NSU谋杀案：又一被告打破沉默</a>
 </h2>
 <p>
@@ -200,7 +234,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HO3N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大赦国际指责土耳其遣返难民</a>
 </h2>
@@ -743,61 +777,6 @@ rechts
 美国自由亚洲电台引述该组织亚太办公室主任本杰明曇了姑范?Benjamin Ismail)的话称，中国政府严密监控互联网用户得到的信息，系统性地封锁让中共感到难堪的任何批评和信息透露。</p>
 <p>
 去年11月，乌镇举办了第一届世界互联网大会。大会是由中国国家互联网主办，计划每年举办一次。首届大会上，中方提出"尊重各国网络主权，广泛传播正能量"等倡议。当时不少民众在网上嘲讽拥有最严密防火墙的中国召开互联网大会的举动。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HNSk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">全球54名记者被扣作人质</a>
-</h2>
-<p>
-<p>
-<b>绑架减少，人质记者增加</b></p>
-<p>
-（德国之声中文网）周二（2015.12.15），位于巴黎的"记者无疆界"组织发表年度报告指出，即将过去的一年里，备受关注的仍然是新闻工作者在行使职业期间遭到绑架的现象。虽然今年全球范围内新遭绑架的记者人数同比有所下降，但作为"人质"的记者数量却高于2014年。目前，全球共有54名记者作为人质受到扣押，其中有一名女性。记者无疆界组织认为，记者人质增加的原因同也门暴力冲突加剧有关。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B0%83%E6%9F%A5%E5%85%A8%E7%90%83%E5%AA%92%E4%BD%93%E8%87%AA%E7%94%B1%E7%8A%B6%E5%86%B510%E5%B9%B4%E6%9D%A5%E6%9C%80%E4%B8%A5%E5%B3%BB/a-18417239" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">调查：全球媒体自由状况10年来最严峻</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>“自由之家”组织发布全球新闻自由报告，在199个国家和地区中，中国位列第186位。单独列出的香港位列83位。 (29.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AE%B0%E8%80%85%E6%97%A0%E7%96%86%E7%95%8C%E7%BB%84%E7%BB%87%E5%85%A8%E7%90%83%E6%96%B0%E9%97%BB%E4%BB%8E%E4%B8%9A%E7%8E%AF%E5%A2%83%E8%B6%8A%E5%8F%91%E5%8D%B1%E9%99%A9/a-18133830" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">记者无疆界组织：全球新闻从业环境越发危险</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>记者无疆界组织发表的最新年度报告显示，今年到目前为止，全球范围内已经有119名记者遭到绑架，比2013年增加37%。 (16.12.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%A9%BB%E5%8D%8E%E8%AE%B0%E8%80%85%E7%AD%BE%E8%AF%81%E8%A2%AB%E6%8B%92-%E8%A7%A3%E9%93%83%E8%BF%98%E9%A1%BB%E7%B3%BB%E9%93%83%E4%BA%BA/a-18058920" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">驻华记者签证被拒 “解铃还须系铃人”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>习近平周三在罕见即席回答外国记者提问，针对北京拒绝发给驻华外媒记者签证一事表示，“解铃还须系铃人”，暗指外媒必须自行为此负责。 (12.11.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-过去一年里，共有79名记者遭遇绑架，同比下降34%，这一现象同乌克兰东部局势缓解有关。此外，仍有8名记者"失踪"，目前不知他们是否已被杀害或遭到绑架。而绑架记者最多的地方是叙利亚，共有26人。肆虐于叙利亚和伊拉克的"伊斯兰国"堪称最大的绑架者：18位记者目前处在"伊斯兰国"的魔掌中。"记者无疆界"的报告写道，在一些冲突地区，"人质工业"俨然成为发展趋势。</p>
-<p>
-"记者无疆界"的报告还指出，今年以来在押记者人数为153人，同比下降14%。记者受国家机器打压甚至入狱的现象在中国、埃及、伊朗等地仍然十分严重。"记者无疆界"依照惯例将在年底公布今年度因公殉职的新闻记者人数。 </p>
-<p>
-<b>记者保护委员会：中国在押记者占全球四分之一</b></p>
-<p>
-周二，另一个新闻记者组织即位于纽约的记者保护委员会（Committee to Protect Journalists，CPJ）发表了监禁记者国别排行名单，该组织在同时发表的报告中指出，中国、埃及、伊朗是记者因其职业受到关押最多的国家。按照该报告的内容，截止到今年12月1日，全球监禁记者共199名，其中中国占了四分之一。报告尤其写道，习近平领导下的中共将49名记者投入监狱，而这是记者保护委员会自1990年发表年度调查以来出自中国的最高数据。</p>
-<p>
-报告还单独提到没有写入名单的记者薛赫莱提·吾守尔（Shohret Hoshur）在中国被捕的三兄弟。薛赫莱提·吾守尔供职于位于华盛顿的自由亚洲电台。报告指，监禁这名维族记者三名兄弟的做法是报复行径，旨在让指责政府的批评噤声。</p>
 
 </p>
 <p>
