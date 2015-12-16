@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151216_star_wars_reviews" target="bbc-mirror">《星球大战：原力觉醒》首映大获好评</a>
+</h2>
+<p>《星球大战：原力觉醒》美国洛杉矶举行首映后好评如潮，被称为“全胜”、“经典”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_us_executions" target="bbc-mirror">美国执行死刑创“25年最低”</a>
 </h2>
 <p>最新数字显示，2015年美国执行死刑处死囚犯人数是25年来最少的。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151216_google_handout_pariscop21" target="bbc-mirror">视频节目预告：你和巴黎气候大会协议</a>
+</h2>
+<p>联合国气候变化大会COP21成功达成了巴黎协议，这是有史以来第一份全球性的、有法律约束力的、遏制气候变化的协议。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151216_charles_cabinet_papers" target="bbc-mirror">英国王储查尔斯多年参阅内阁机密文件</a>
 </h2>
@@ -111,7 +123,7 @@
 </h2>
 <p>美国国务卿克里在莫斯科会见俄罗斯外长拉夫罗夫后，两国公布将于纽约讨论联合国对叙利亚和平进程的解决方案。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_north_korea_canada_pestor" target="bbc-mirror">朝鲜判处加拿大韩裔牧师林贤洙无期劳改</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>消息称，朝鲜最高法院判处加拿大韩裔牧师林贤洙终身劳教。他曾在官方记者会上承认意图颠覆朝鲜。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_special_south_china_sea_reefs" target="bbc-mirror">南海争议：中国渔民破坏珊瑚礁为哪般？</a>
-</h2>
-<p>BBC记者傅东飞（Rupert Wingfield-Hayes）在南海一处由菲律宾控制的岛屿遇上一群破坏珊瑚礁的中国渔民，他们留下了一片狼藉。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_world_internet_conference" target="bbc-mirror">世界互联网大会：习近平吁尊重“网络主权”</a>
-</h2>
-<p>第二届世界互联网大会在浙江乌镇开幕，中国国家主席习近平呼吁构建和平开放的互联网空间，同时主张建立共有的网络治理体系。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
