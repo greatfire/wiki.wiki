@@ -87,7 +87,7 @@
 </h2>
 <p>12月12日晚，当法国外交部长法比尤斯宣布经过两周艰苦的谈判，在最后一刻终于达成一项有世界上195个国家同意的全球性气候协议时。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151215_aud_spratly_australian_pilot" target="bbc-mirror">音频：澳大利亚军机飞行员向中国海军喊话</a>
 </h2>
