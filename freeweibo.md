@@ -72,7 +72,7 @@
 </h2>
 <p>雄視天下的環球時報 [good] Vs 不識抬舉的南華早報。[弱]<br><img src="http://ww4.sinaimg.cn/large/006k3GOWjw1ez1gwqc9rcj30hs0vkgqa.jpg"></p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3920676597778531" target="freeweibo-mirror">#世界互联网大会#【习近平提出全球互联网变革四原则】习近平表…</a>
 </h2>
@@ -120,7 +120,7 @@
 </h2>
 <p>SPAM  //@何葆国:我国极富娱乐精神//@侯虹斌: 非死不可和推特、油管、谷歌都上不了的地方，世界的各大网站很多都上不了的地方，还是开“互联网屏蔽大会”比较好//@玉吅: 也是醉了 //@兔子老愚:在一个阉割互联网精神的国度开互联网大会，真有脸。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3920618606944975" target="freeweibo-mirror">老张又胡扯了，自由是有限度的，行驶自由的时候不能损害国家和其…</a>
 </h2>
