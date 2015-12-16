@@ -33,7 +33,7 @@
 </h2>
 <p>传媒专家表示，大家对网络翻译服务比较熟悉，但同声传译过去一直发展出缓，而BBC的新尝试将会令公众受益。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151216_us_bank_rates_up" target="bbc-mirror">美联储加息0.25厘 终结零利率时代</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>《卫报》驻北京记者报道说,，就在中国著名的言论自由活动人士因为在社交媒体上发言受审两天后,中国国家主席习近平说中国公民应该有在互联网表达意见的权利。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/12/151216_focusonchina_pariscop21" target="bbc-mirror">透视中国：巴黎协议和全球治理</a>
 </h2>
