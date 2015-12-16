@@ -111,7 +111,7 @@
 </h2>
 <p>BBC记者乘坐小飞机从菲律宾出发，穿过中国在南海一些环礁上填海造岛的地区，目击中国造岛的最新情况，并且受到中国军舰的威胁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_europe_immigration_border" target="bbc-mirror">移民危机：欧盟推出组建新边境部队计划</a>
 </h2>
