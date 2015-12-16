@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_fifa_vice_president_juan_angel_napout" target="bbc-mirror">FIFA丑闻：副主席纳波特引渡美国后否认涉案</a>
+</h2>
+<p>国际足联副主席胡安·安赫尔·纳波特（Juan Angel Napout）的律师表示，被引渡到美国的纳波特周二于纽约受审时，宣称自己并无收受贿赂。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_japan_marriage_constitution" target="bbc-mirror">日本高裁判决部分女性婚姻法合宪与违宪</a>
 </h2>
 <p>日本最高裁判所判决日本夫妇姓氏统一的民法规定“符合宪法”，同时判决“女性离婚后半年内禁止再婚”的民法违反宪法。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151215_us_school_threat" target="bbc-mirror">美国洛杉矶地区因安全威胁关闭所有学校</a>
 </h2>
 <p>当地官员没有披露威胁的具体性质，但是形容事件涉及背包，要求公众提高警惕。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151215_star_wars_premiere" target="bbc-mirror">《星球大战》：新片洛杉矶首映星光灿烂</a>
-</h2>
-<p>《星球大战：原力觉醒》美国洛杉矶举行首映。首映式上明星云集，影迷疯狂。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
