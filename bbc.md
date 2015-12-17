@@ -57,7 +57,7 @@
 </h2>
 <p>日本《产经新闻》前首尔支局长加藤达也，撰写文章就世越号船难质疑韩国总统朴槿惠，遭控告毁损名誉一案，韩国法院16日一审宣判无罪。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_japan_indonesia_schina-sea" target="bbc-mirror">日本与印尼提升国防合作应对南海问题</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>童话故事结尾都很美好。不管西方怎么说，普京在国内仍然深受爱戴。许多人坚信，他就像童话中的英雄，能让美好结局成为现实。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_taiwan_us_military_sale_reaction" target="bbc-mirror">民进党国民党评美国对台军售：支持防卫自主</a>
 </h2>
