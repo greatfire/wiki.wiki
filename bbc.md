@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151217_cancer_down_to_environment" target="bbc-mirror">研究：癌症不仅是“倒霉”而与环境有关</a>
+</h2>
+<p>一项研究显示，癌症不是因为“运气不好”，而是主要与环境因素有关。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_japan_indonesia_schina-sea" target="bbc-mirror">日本与印尼提升国防合作应对南海问题</a>
 </h2>
 <p>印尼外长蕾特诺和国防部长里亚米扎尔德周四访日，出席两国外交、国防部长二加二磋商，日方出席的是外相岸田文雄和防卫大臣中谷元。</p>
@@ -69,13 +75,13 @@
 </h2>
 <p>刚并购香港媒体的阿里巴巴据传洽购《明报》，《明报》母公司世华媒体股价大涨，但两家企业均否认此事。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151217_fooc_russia_putin" target="bbc-mirror">记者来鸿：普京的冬日童话</a>
 </h2>
 <p>童话故事结尾都很美好。不管西方怎么说，普京在国内仍然深受爱戴。许多人坚信，他就像童话中的英雄，能让美好结局成为现实。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_taiwan_us_military_sale_reaction" target="bbc-mirror">民进党国民党评美国对台军售：支持防卫自主</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>美国对华事务与军事专家对BBC中文网分析说，华盛顿此刻宣布向台湾出售军备是“最不坏”的时机。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_usa_cuba_flights_resume" target="bbc-mirror">美国与古巴重新开通常规民用航线</a>
-</h2>
-<p>重新建交后的美国和古巴达成共识，将重新开启两国之间的常规民用航线。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
