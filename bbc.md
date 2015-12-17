@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_us_rate_china_hongkong_taiwan" target="bbc-mirror">美联储加息　两岸三地股市上涨</a>
+</h2>
+<p>美国联邦储备局宣布加息去除不确定因素，中国大陆、香港和台湾股市承接美股走势上涨。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_china_nuclear_energy" target="bbc-mirror">中国国务院批准广西与江苏新核电项目</a>
 </h2>
 <p>在专家对中国核电“爆发式”、“大跃进式”发展表达担忧之际，国务院常务会议核准一批水电核电项目。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_internet_conference_traffic_security" target="bbc-mirror">乌镇互联网大会安保让民众措手不及</a>
 </h2>
 <p>第二届世界互联网大会周三（16号）在浙江嘉兴市的乌镇召开，此次大会安保严密，范围覆盖至杭州。通往嘉兴的高速被封路，浙江北部今天大堵车。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151216_coc_land" target="bbc-mirror">大家谈中国：土地闲置7年  为何不见问责</a>
-</h2>
-<p>2000亩土地，承载着多少村民的生计？7年闲置，影响了多少人的生活？这些账并不难算清，但这样的现实却被无视。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
