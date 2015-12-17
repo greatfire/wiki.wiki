@@ -75,7 +75,7 @@
 </h2>
 <p>美国对华事务与军事专家对BBC中文网分析说，华盛顿此刻宣布向台湾出售军备是“最不坏”的时机。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_usa_cuba_flights_resume" target="bbc-mirror">美国与古巴重新开通常规民用航线</a>
 </h2>
