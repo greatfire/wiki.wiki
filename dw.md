@@ -17,6 +17,55 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HOts?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">澳大利亚称不终止南海上空巡逻</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）澳大利亚国防部长佩恩（Marise Payne）周四表示，澳大利亚不会屈服于来自中国的压力停止在南中国海上空的监测飞行。南中国海是北京同若干周边国家拥有主权争议的中心地带。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E5%86%9B%E6%9C%BA%E6%9B%BE%E9%A3%9E%E8%B6%8A%E5%8D%97%E4%B8%AD%E5%9B%BD%E6%B5%B7%E4%BA%89%E8%AE%AE%E6%B0%B4%E5%9F%9F/a-18920401" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">澳大利亚军机曾飞越南中国海争议水域</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>澳大利亚一架军机11月底曾在南中海上空争议水域飞行并喊话中国海军，告知其正在“执行航行自由”。BBC公布了有关音频。澳大利亚国防部和中国外交部均对此做出反应。 (16.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%86%9B%E6%96%B9%E8%AD%A6%E5%91%8A%E5%8D%97%E4%B8%AD%E5%9B%BD%E6%B5%B7%E5%9C%B0%E5%8C%BA%E5%B0%86%E5%87%BA%E7%8E%B0%E5%86%9B%E5%A4%87%E7%AB%9E%E8%B5%9B/a-18918047" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国军方警告南中国海地区将出现军备竞赛</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国太平洋舰队司令警告称，南中国海区域国家越发倾向于采用军事行动解决主权纷争，这可能会引发军备竞赛并将影响到整个地区。 (15.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+澳大利亚国防部周二曾说，自11月25日至12月4日，澳国一架军机在南中国海上空进行了正常的巡逻飞行。当时，正值美国太平洋舰队司令发出警告称，南海可能卷入地区性军备竞赛。</p>
+<p>
+中国声称对南海大部分海域享有领土主权。全球五分之一的贸易量即5万亿美元的贸易额每年经过这里前往美国海港。越南、马来西亚、文莱、菲律宾以及台湾都提出对南海区域的部分主权。根据卫星图片显示，北京正在南海岛礁修建人工设施，包括一处3000公里长的飞机跑道。</p>
+<p>
+中国的这类活动加剧了地区紧张。今年10月，美国一艘携带导弹的驱逐舰近距离穿行一处人工岛礁，此举引发北京的强烈反弹。美国国防部官员称，今年年内不会在南海进行类似的航行。</p>
+<p>
+对于澳大利亚的空中巡逻，中国也曾以激烈言辞回击并表示愤怒，不过，澳大利亚防长佩恩则说，堪培拉不打算在北京的警告声中表现退缩并称，澳国的正常巡逻飞行有助于维护该地区的稳定与安全。她对记者表示，"我们一直以来均以建设性的方式在该地区进行航行。"</p>
+<p>
+中国《环球时报》提醒澳大利亚不要在有争议地区附近的上空飞行，并发出警告成，如果在此发生类似事件可能引发中方的军事报复行动。</p>
+<p>
+该报12月16日的一篇社评这样写道："澳大利亚军机最好别经常来南海凑热闹，尤其别贴着中国岛礁测试中国的耐心。"</p>
+<p>
+"中澳是友好国家，应该有友好的样子。千万不要大家都小心翼翼的，但哪一天阴差阳错寸劲一来掉下一架飞机，偏偏是澳大利亚的，那太不应该了。"</p>
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HOly?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美公布对台军售计划</a>
 </h2>
 <p>
@@ -735,48 +784,6 @@ rechts
 美国国会两大党都支持尽快落实对台军售案。参议院外交关系委员会民主党参议员本‧卡丁(Ben Cardin)及参议院军事委员会主席共和党麦凯恩（John McCain）上个月分别致信向奥巴马总统施压。</p>
 <p>
 据报道，除两艘巡防舰外，新的军售计划还包括12辆AAV7两栖车、一架新型AH-64阿帕契直升机以及多种防空导弹和反坦克导弹。但战机不在此次军售之列。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HNTV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世界互联网大会在即 乌镇"封了"</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）乌镇一家客栈的老板对港媒记者表示，由于世界互联网大会的召开，客栈被迫"关门"一周。</p>
-<p>
-多家客栈住满了警卫和安保。镇上的居民说，进出景区别说是普通游客，就连邮寄包裹都被禁止了。</p>
-<p>
-景区内多数商店和旅店是私人生意。他们被当局告知暂停营业，禁令将持续到周五会议结束。</p>
-<p>
-一家咖啡店工作人员告诉港媒记者，"如果没有登记和检查，生活在镇上的居民也禁止进入景区"，"有很多武警和直升机在附近巡逻。"</p>
-<p>
-中国当局为举办国际会议进行全面"封闭"的举动并不是都一遭，尤其是为迎接国家政要的到场。</p>
-<p>
-有乌镇居民对《南华早报》记者表示，乌镇甚至比去年的安保级别还要严格。</p>
-<p>
-国家媒体报道，巴基斯坦总统侯赛因、俄罗斯总理梅德韦杰夫等7国领导人和来自世界120多个国家的2000多名嘉宾将与会。中国国家主席习近平将在大会上发表主旨演讲。</p>
-<p>
-预计，世界互联网几大企业：阿里巴巴、腾迅、百度三大互联网公司的创始人，苹果、亚马逊、谷歌、Facebook、中兴和华为的高层计划参加乌镇的会议。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18918153/18073188" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18073188_401,00.jpg" alt="China World Internet Conference 19.11.2014 Lu Wei" title="2014年11月19日首届世界互联网大会"></a>
-<p>2014年11月19日首届世界互联网大会</p>
-</div> <p>
-<b>寻求谨慎的合作？</b></p>
-<p>
-海外互联网企业和科技公司希望借助大会寻求同中国的合作，但鉴于中国互联网受到当局封锁、审查和限制的情况，均持谨慎态度。</p>
-<p>
-将于12月16日至18日举办的第二届互联网大会的主题是"互联互通，共享共治，共建网络空间命运共同体"。但总部在法国的"记者无疆界"组织认为，中国当局恰恰违背了网络共享的原则。</p>
-<p>
-美国自由亚洲电台引述该组织亚太办公室主任本杰明曇了姑范?Benjamin Ismail)的话称，中国政府严密监控互联网用户得到的信息，系统性地封锁让中共感到难堪的任何批评和信息透露。</p>
-<p>
-去年11月，乌镇举办了第一届世界互联网大会。大会是由中国国家互联网主办，计划每年举办一次。首届大会上，中方提出"尊重各国网络主权，广泛传播正能量"等倡议。当时不少民众在网上嘲讽拥有最严密防火墙的中国召开互联网大会的举动。</p>
 
 </p>
 <p>
