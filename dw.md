@@ -72,7 +72,7 @@ rechts
 澳大利亚堪培拉国防学院研究越南军事的教授塞耶（Carl Thayer）称，越南战略师曾告诉他，如果真发生中越军事冲突，越南将以中国在南海的商业集装箱和油轮为目标。这不会挫败明显占优的中国军事力量，但是"可以给对手带来足够的伤害以及心理上的动摇，让劳合社保险费率一路飙升、外国投资者陷入恐慌"。</p>
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HOz9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">来自土耳其的难民明显减少</a>
 </h2>
@@ -107,7 +107,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HOts?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">澳大利亚称不终止南海上空巡逻</a>
 </h2>
@@ -156,7 +156,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HOly?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美公布对台军售计划</a>
 </h2>
