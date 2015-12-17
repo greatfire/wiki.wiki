@@ -45,7 +45,7 @@
 </h2>
 <p>英国多份主要报章都报道了英国政府对中国政府不客气地批评的消息。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151217_coc_shanghai_air_pollution_fee" target="bbc-mirror">大家谈中国：开征“雾霾费”离对症下药尚远</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>香港意马国际发表公告证实未能联系主席单九良。单九良同时也是昆明泛亚有色金属交易所的主席和总裁。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_us_rate_china_hongkong_taiwan" target="bbc-mirror">美联储加息　两岸三地股市上涨</a>
 </h2>
