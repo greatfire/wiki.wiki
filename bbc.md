@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151217_coc_shanghai_air_pollution_fee" target="bbc-mirror">大家谈中国：开征“雾霾费”离对症下药尚远</a>
+</h2>
+<p>雾霾天来袭，对民众生活产生的影响可谓是方方面面的，雾霾治理工作做得怎么样自然格外受到关注。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_cameron_eu" target="bbc-mirror">欧盟公投：卡梅伦的福利计划面临挑战</a>
 </h2>
 <p>英国首相卡梅伦将试图说服参加峰会的欧盟领导人接受他关于欧盟移民在英国福利限制的计划。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151216_uk_syria_refugees" target="bbc-mirror">英首相：1000名叙利亚难民抵达英国</a>
 </h2>
 <p>英国首相卡梅伦在议会发表讲话说，“我说过英国将履行自己的责任，这一千人的抵达标志着我们的一个良好开端。”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_us_taiwan" target="bbc-mirror">美宣布10项18.31亿美元对台军售</a>
-</h2>
-<p>台湾国防部表示，美国政府已就“派里级巡防舰”等10项18.31亿美元的对台军（商）售案，进行知会国会审查程序。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
