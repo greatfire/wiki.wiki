@@ -27,7 +27,7 @@
 </h2>
 <p>在专家对中国核电“爆发式”、“大跃进式”发展表达担忧之际，国务院常务会议核准一批水电核电项目。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/12/151217_ana_us_taiwan_arms_sales" target="bbc-mirror">美专家谈对台军售：没有好时机　只有最不坏的时机</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>重新建交后的美国和古巴达成共识，将重新开启两国之间的常规民用航线。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_us_tw_arms_list" target="bbc-mirror">新闻资料：美国对台军售都是什么武器？</a>
 </h2>
@@ -69,13 +69,13 @@
 </h2>
 <p>日前被国民党取消总统参选人资格的台湾立法院副院长洪秀柱表示，台湾杂志称她将与中共领导人习近平会面的报道是有误的。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_us_taiwan_arms_sale" target="bbc-mirror">美国务院：虽向台售武但仍坚守“一中”原则</a>
 </h2>
 <p>美国国务院负责国会和公共事务的发言人麦奇比向BBC中文网证实，美国政府正式通知国会，将向台湾出售价值18.3亿美元的武器。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151216_uk_syria_refugees" target="bbc-mirror">英首相：1000名叙利亚难民抵达英国</a>
 </h2>
