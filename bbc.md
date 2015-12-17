@@ -63,7 +63,7 @@
 </h2>
 <p>美国联邦储备局周三宣布加息0.25厘。专家表示，美联储的升息决定将对全球市场都带来影响，尤其是新兴市场国家。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_taiwan_china_hong" target="bbc-mirror">洪秀柱否认将在北京与习近平见面</a>
 </h2>
