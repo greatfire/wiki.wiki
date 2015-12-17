@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/12/151217_twletters_election_manifesto" target="bbc-mirror">台湾来鸿：吵房、吵地、没吵政策的大选</a>
+</h2>
+<p>直到目前为止，台湾2016年总统大选蓝绿候选人互相叫阵的是谁炒了房产、谁炒了那块土地…………</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_france_lagarde_trial" target="bbc-mirror">IMF总裁拉加德涉法“渎职”案被法庭传唤</a>
 </h2>
 <p>法国一家法院传唤国际货币基金组织（IMF）总裁拉加德接受质询，她被指控在一起具争议的富商获赔款案件中“失职”。</p>
@@ -99,13 +105,13 @@
 </h2>
 <p>刚并购香港媒体的阿里巴巴据传洽购《明报》，《明报》母公司世华媒体股价大涨，但两家企业均否认此事。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151217_fooc_russia_putin" target="bbc-mirror">记者来鸿：普京的冬日童话</a>
 </h2>
 <p>童话故事结尾都很美好。不管西方怎么说，普京在国内仍然深受爱戴。许多人坚信，他就像童话中的英雄，能让美好结局成为现实。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_taiwan_us_military_sale_reaction" target="bbc-mirror">民进党国民党评美国对台军售：支持防卫自主</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_us_rate_china_hongkong_taiwan" target="bbc-mirror">美联储加息　两岸三地股市上涨</a>
-</h2>
-<p>美国联邦储备局宣布加息去除不确定因素，中国大陆、香港和台湾股市承接美股走势上涨。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_us_rate_china_hongkong_taiwan" target="bbc-mirror">香港美联储加息　两岸三地股市上涨</a>
 </h2>
 <p>美国联邦储备局宣布加息去除不确定因素，中国大陆、香港和台湾股市承接美股走势上涨。</p>
 <p>
