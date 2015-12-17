@@ -21,7 +21,7 @@
 </h2>
 <p>在美联储宣布近10年来首次加息的第二天，台湾中央银行突然宣布再调降利率0.125%，并从周五（18日）生效。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_fifa_swiss_bank_accounts" target="bbc-mirror">FIFA丑闻：瑞士50个银行账户遭冻结</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>在梅西缺阵的情况下，欧洲三冠王凭借苏亚雷斯的帽子戏法，以3比0击败亚冠冠军广州恒大。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151217_alibaba_ming_pao_false_alarm" target="bbc-mirror">误传阿里巴巴洽购 《明报》母公司股价猛涨</a>
 </h2>
