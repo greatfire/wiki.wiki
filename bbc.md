@@ -33,7 +33,7 @@
 </h2>
 <p>美国对华事务与军事专家对BBC中文网分析说，华盛顿此刻宣布向台湾出售军备是“最不坏”的时机。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_usa_cuba_flights_resume" target="bbc-mirror">美国与古巴重新开通常规民用航线</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>日前被国民党取消总统参选人资格的台湾立法院副院长洪秀柱表示，台湾杂志称她将与中共领导人习近平会面的报道是有误的。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_us_taiwan_arms_sale" target="bbc-mirror">美国务院：虽向台售武但仍坚守“一中”原则</a>
 </h2>
