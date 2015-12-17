@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_japan_indonesia_schina-sea" target="bbc-mirror">日本与印尼提升国防合作应对南海问题</a>
+</h2>
+<p>印尼外长蕾特诺和国防部长里亚米扎尔德周四访日，出席两国外交、国防部长二加二磋商，日方出席的是外相岸田文雄和防卫大臣中谷元。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151217_vid_chinese_internet" target="bbc-mirror">视频：中国的“网络主权“是什么意思？</a>
 </h2>
 <p>中国国家主席习近平在中国举办的世界互联网大会上鼓吹“网络主权”，允许各国政府控制本身国内的互联网。</p>
@@ -130,12 +136,6 @@
 <p>重新建交后的美国和古巴达成共识，将重新开启两国之间的常规民用航线。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_us_tw_arms_list" target="bbc-mirror">新闻资料：美国对台军售都是什么武器？</a>
-</h2>
-<p>美国政府通知美国国会，决定向台湾出售价值18.3亿美元的武器，以“帮助台湾维持足够的防卫能力”。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
