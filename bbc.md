@@ -21,7 +21,7 @@
 </h2>
 <p>英国官员和记者在试图旁听和报道中国知名维权律师浦志强在北京受审时遭到粗暴推搡，英国方面就此罕见地批评了中国当局。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_china_thai_rmb" target="bbc-mirror">中国把泰国纳入境外人民币资本投资计划</a>
 </h2>
