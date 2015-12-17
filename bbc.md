@@ -39,7 +39,7 @@
 </h2>
 <p>中国国家主席习近平在中国举办的世界互联网大会上鼓吹“网络主权”，允许各国政府控制本身国内的互联网。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_putin_scorn_turkey_again" target="bbc-mirror">俄总统普京再批土耳其攻击其战机事件</a>
 </h2>
