@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_us_rate_china_hongkong_taiwan" target="bbc-mirror">香港美联储加息　两岸三地股市上涨</a>
+</h2>
+<p>美国联邦储备局宣布加息去除不确定因素，中国大陆、香港和台湾股市承接美股走势上涨。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_china_nuclear_energy" target="bbc-mirror">中国国务院批准广西与江苏新核电项目</a>
 </h2>
 <p>在专家对中国核电“爆发式”、“大跃进式”发展表达担忧之际，国务院常务会议核准一批水电核电项目。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/12/151216_focusonchina_pariscop21" target="bbc-mirror">透视中国：巴黎协议和全球治理</a>
 </h2>
 <p>联合国气候变化大会经过紧张漫长的谈判终于达成巴黎协议，体现出中国在全球事务治理方面又迈出新的一步。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_internet_conference_traffic_security" target="bbc-mirror">乌镇互联网大会安保让民众措手不及</a>
-</h2>
-<p>第二届世界互联网大会周三（16号）在浙江嘉兴市的乌镇召开，此次大会安保严密，范围覆盖至杭州。通往嘉兴的高速被封路，浙江北部今天大堵车。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
