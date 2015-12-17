@@ -64,7 +64,7 @@
 
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HOly?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美公布对台军售计划</a>
 </h2>
