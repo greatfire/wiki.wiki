@@ -39,13 +39,19 @@
 </h2>
 <p>雾霾天来袭，对民众生活产生的影响可谓是方方面面的，雾霾治理工作做得怎么样自然格外受到关注。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_cameron_eu" target="bbc-mirror">欧盟公投：卡梅伦的福利计划面临挑战</a>
 </h2>
 <p>英国首相卡梅伦将试图说服参加峰会的欧盟领导人接受他关于欧盟移民在英国福利限制的计划。</p>
 <p>
 	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151217_alibaba_ming_pao_false_alarm" target="bbc-mirror">误传阿里巴巴洽购 《明报》母公司股价猛涨</a>
+</h2>
+<p>刚并购香港媒体的阿里巴巴据传洽购《明报》，《明报》母公司世华媒体股价大涨，但两家企业均否认此事。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151217_fooc_russia_putin" target="bbc-mirror">记者来鸿：普京的冬日童话</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>美国宣布对台湾售武，民进、国民两党总统参选人蔡英文、朱立伦皆称这是美国支持台湾防卫自主。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151217_women_football_china_usa" target="bbc-mirror">中国女足友赛终结美国11年主场不败纪录</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151216_bbc_news_translate" target="bbc-mirror">BBC率先推出计算机自动翻译新闻服务</a>
 </h2>
 <p>传媒专家表示，大家对网络翻译服务比较熟悉，但同声传译过去一直发展出缓，而BBC的新尝试将会令公众受益。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151216_us_bank_rates_up" target="bbc-mirror">美联储加息0.25厘 终结零利率时代</a>
-</h2>
-<p>美国联邦储备局周三宣布加息0.25厘。专家表示，美联储的升息决定将对全球市场都带来影响，尤其是新兴市场国家。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
