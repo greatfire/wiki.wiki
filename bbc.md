@@ -21,7 +21,7 @@
 </h2>
 <p>美国宣布对台湾售武，民进、国民两党总统参选人蔡英文、朱立伦皆称这是美国支持台湾防卫自主。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151217_women_football_china_usa" target="bbc-mirror">中国女足友赛终结美国11年主场不败纪录</a>
 </h2>
