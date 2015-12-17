@@ -211,7 +211,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HPIk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿里否认欲收购《明报》</a>
 </h2>
@@ -596,7 +596,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HOts?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">澳大利亚称不终止南海上空巡逻</a>
 </h2>
