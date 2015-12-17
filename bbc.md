@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_taiwan_us_military_sale_reaction" target="bbc-mirror">民进党国民党评美国对台军售：支持防卫自主</a>
+</h2>
+<p>美国宣布对台湾售武，民进、国民两党总统参选人蔡英文、朱立伦皆称这是美国支持台湾防卫自主。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151217_women_football_china_usa" target="bbc-mirror">中国女足友赛终结美国11年主场不败纪录</a>
+</h2>
+<p>在美国女足传奇人物瓦姆巴赫最后一次代表国家队出战的友谊赛中，中国队以1比0小胜主队，结束了美国女足主场连续104场不败的纪录。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_china_fanya_exchange_shan_jiuping" target="bbc-mirror">泛亚有色金属交易所主席单九良“失联”</a>
 </h2>
 <p>香港意马国际发表公告证实未能联系主席单九良。单九良同时也是昆明泛亚有色金属交易所的主席和总裁。</p>
@@ -75,7 +87,7 @@
 </h2>
 <p>美国政府宣布向台湾出售总额约18.3亿美元的武器装备，中国外交部副部长郑泽光召见美国驻华使馆临时代办李凯安，向美方提出严正交涉。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151216_bbc_news_translate" target="bbc-mirror">BBC率先推出计算机自动翻译新闻服务</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151216_star_wars_reviews" target="bbc-mirror">《星球大战：原力觉醒》首映大获好评</a>
 </h2>
 <p>《星球大战：原力觉醒》美国洛杉矶举行首映后好评如潮，被称为“全胜”、“经典”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_us_executions" target="bbc-mirror">美国执行死刑创“25年最低”</a>
-</h2>
-<p>最新数字显示，2015年美国执行死刑处死囚犯人数是25年来最少的。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151216_google_handout_pariscop21" target="bbc-mirror">视频节目预告：你和巴黎气候大会协议</a>
-</h2>
-<p>联合国气候变化大会COP21成功达成了巴黎协议，这是有史以来第一份全球性的、有法律约束力的、遏制气候变化的协议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
