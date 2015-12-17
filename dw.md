@@ -196,7 +196,7 @@ rechts
 ，其主要罪证是浦志强在2012年1月至2014年5月间发表的7条微博 。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HO3l?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">澳大利亚军机曾飞越南中国海争议水域</a>
 </h2>
