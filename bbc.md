@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151217_football_chelsea_mourinho" target="bbc-mirror">切尔西主教练穆里尼奥遭解雇</a>
+</h2>
+<p>虽然切尔西顺利进入欧冠联赛的16强，但作为英超的卫冕冠军队，切尔西目前已经在16轮的联赛中输了9场。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151217_cancer_down_to_environment" target="bbc-mirror">研究：癌症不仅是“倒霉”而与环境有关</a>
 </h2>
 <p>一项研究显示，癌症不是因为“运气不好”，而是主要与环境因素有关。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_jp_journalist_park_geun-hye" target="bbc-mirror">“毁谤朴槿惠”风波 日产经记者获判无罪</a>
 </h2>
@@ -45,13 +51,13 @@
 </h2>
 <p>俄罗斯总统普京在一年一度的新闻大会上再次用非常粗鲁的语言痛批土耳其在上个月打下俄国战机之事。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_putin_scorn_turkey_again" target="bbc-mirror">普京再谈坠机事件：“土耳其跪舔美国”</a>
 </h2>
 <p>俄罗斯总统普京在一年一度的新闻大会上再次用非常粗鲁的语言痛批土耳其在上个月打下俄国战机之事。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151217_press_review" target="bbc-mirror">英媒：英国政府批评中国不当对待英官员及记者</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_us_rate_china_hongkong_taiwan" target="bbc-mirror">香港随美联储加息　两岸三地股市上涨</a>
 </h2>
 <p>美国联邦储备局宣布加息去除不确定因素，中国大陆、香港和台湾股市承接美股走势上涨。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151217_bbc_spoty_tyson_fury" target="bbc-mirror">BBC为拳手福里入选“年度体育人物”候选名单辩护</a>
-</h2>
-<p>出生于英格兰的拳击手泰森·福里因其对女性和同性恋者的评论而受到批评，但BBC总裁表示他的入选没有问题。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>

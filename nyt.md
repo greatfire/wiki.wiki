@@ -134,7 +134,7 @@
 </h2>
 <p>一对美国夫妻10年前为了培养儿子们的责任心买的150只鸡，如今却意外发展成兄弟俩庞大的土鸡蛋生意。禽流感的爆发，让美国人开始更青睐放养的“自由鸡”下的土鸡蛋。                Ruth Fremson/The New York Times                                                    Ruth Fremson/The New York Times                    亚历山大一家在加州克莱桑特市的农场上。                    十年前，一对在北加利福尼亚经营乳品业的夫妻去门诺特(Mennon...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151216/c16border/" target="nyt-mirror">中俄关系升温，边境贸易依旧冷清</a>
 </h2>
