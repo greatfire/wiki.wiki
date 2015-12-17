@@ -27,7 +27,7 @@
 </h2>
 <p>中国人民银行有关负责人说，把RQFII计划扩大到泰国，是两国在金融领域深化合作的重要体现，有利于促进双边贸易和投资的便利化。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/12/151217_twletters_election_manifesto" target="bbc-mirror">台湾来鸿：吵房、吵地、没吵政策的大选</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国国家主席习近平在中国举办的世界互联网大会上鼓吹“网络主权”，允许各国政府控制本身国内的互联网。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_putin_scorn_turkey_again" target="bbc-mirror">俄总统普京再批土耳其攻击其战机事件</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>在美国女足传奇人物瓦姆巴赫最后一次代表国家队出战的友谊赛中，中国队以1比0小胜主队，结束了美国女足主场连续104场不败的纪录。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
