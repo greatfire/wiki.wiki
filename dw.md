@@ -63,7 +63,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HPKF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">总统记者会 普京尽享媒体聚焦</a>
 </h2>
@@ -106,7 +106,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HPJL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国联邦议院通过延长德军驻阿使命议案</a>
 </h2>
