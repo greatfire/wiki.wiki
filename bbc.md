@@ -27,7 +27,7 @@
 </h2>
 <p>美国政府宣布向台湾出售总额约18.3亿美元的武器装备，中国外交部副部长郑泽光召见美国驻华使馆临时代办李凯安，向美方提出严正交涉。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151216_bbc_news_translate" target="bbc-mirror">BBC率先推出计算机自动翻译新闻服务</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>台湾国防部表示，美国政府已就“派里级巡防舰”等10项18.31亿美元的对台军（商）售案，进行知会国会审查程序。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_india_diesel_ban" target="bbc-mirror">印度最高法院发禁令对付德里雾霾污染</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>联合国气候变化大会COP21成功达成了巴黎协议，这是有史以来第一份全球性的、有法律约束力的、遏制气候变化的协议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151216_charles_cabinet_papers" target="bbc-mirror">英国王储查尔斯多年参阅内阁机密文件</a>
 </h2>
