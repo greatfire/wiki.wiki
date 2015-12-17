@@ -17,6 +17,81 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HPIk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿里否认欲收购《明报》</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）《澳洲金融评论》(Australian Financial Review)周四（12月17日）率先报道此传闻，该报引述一名与中国宣传部门有联系的知情人士表示，阿里巴巴早於今年7月已开始洽购《明报》，目前仍在商讨中，阿里巴巴与《明报》高层均向他透露此消息。知情人士又指，此宗交易将较收购《南华早报》更复杂更费时，因此不会是短期内的事。</p>
+<p>
+<b>阿里否认洽购　明报职工协会关注</b></p>
+<p>
+阿里巴巴发言人回应时否认收购《明报》传闻，但被问到过去一年内有否洽购《明报》，发言人则不作评论。消息刺激《明报》母公司世界华文媒体股价外，也引来《明报》员工关注。明报职工协会发表声明极度关注有关报道，向公司查询后得到回覆，指没有跟阿里巴巴洽谈业务。协会指继续跟进事件，协会促请公司管理层确保编采自主。</p>
+<p>
+《明报》于1959年由着名武侠小说大师丶笔名金庸的查良镛，与其中学同学沈宝新创办，是香港传统主流中文报章之一，以公信力见称，不时作出侦查报道。2012年香港行政长官选战期间，《明报》先后揭发候选人唐英年及梁振英，其大宅均有违章建筑物的报道，引起香港社会关注。目前马来西亚拿督丶世界华文媒体董事会主席张晓卿为《明报》老板，张与中方关系密切，与中资企业在内地投资合作。</p>
+<p>
+
+
+</p>
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E7%9A%84%E7%9C%9F%E5%AE%9E%E6%A8%A1%E6%A0%B7%E5%92%8C%E5%8C%97%E4%BA%AC%E7%9A%84%E8%80%B3%E8%AF%AD/a-18921471" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：中国的真实模样和北京的耳语</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国互联网巨头阿里巴巴收购香港《南华早报》以及阿里巴巴集团副董事长蔡崇信的表态引起德语媒体的广泛关注。 (16.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4%E8%B4%AD%E5%8D%97%E6%97%A9%E5%91%98%E5%B7%A5%E5%85%B3%E6%B3%A8%E7%BC%96%E9%87%87%E8%87%AA%E4%B8%BB/a-18916952" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">阿里巴巴购《南早》　员工关注编采自主 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>《南华早报》集团出售予阿里巴巴集团事宜双方已经签署交易协议。集团宣布将从这次交易中获得一次性的14.2亿港元收入，向股东发放特别股息及作为营运资金。但对《南早》员工而言，却更为关注报章日后的编采自主。 (14.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4%E5%85%A5%E4%B8%BB%E5%8D%97%E5%8D%8E%E6%97%A9%E6%8A%A5-%E6%89%BF%E8%AF%BA%E4%B8%8D%E6%94%B9%E7%BC%96%E9%87%87%E7%8B%AC%E7%AB%8B/a-18912754" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">阿里巴巴入主《南华早报》 承诺不改编采独立 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>盛传多时，阿里巴巴集团周五正式宣布与香港南华早报集团达成协议，收购《南华早报》及其集团旗下其他媒体资产，但未有透露收购金额。阿里巴巴集团执行副主席蔡祟信强调，会坚守编采独立，又指会平衡公正报道中国。 (11.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4%E5%92%8C%E6%96%B0%E9%97%BB%E5%A4%A7%E7%9B%97/a-18877992" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：阿里巴巴和新闻大盗</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>《南华早报》收购案引发关注。曾任其专栏作者的时评人长平认为，马云入主对于该报和香港新闻自由来说，是一个明确的坏消息。 (26.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>换头条有迹可寻<b>?</b><b>　六四事件变阿里助港青创业</b></p>
+<p>
+《明报》近两年风波不断，2014年初撤换时任总编辑刘进图，其后刘进图在街头遇袭身中六刀受重伤，引来香港新闻自由受冲击的恐慌。今年元旦日，《明报》正式委任马来西亚籍传媒人钟天祥任总编辑。钟被视为张晓卿心腹，上任一个月，就发生疑似审查事件。《明报》今年2月2日原以《加国密件记录学生目击六四开枪》为头条报道，但钟天祥却推翻编辑部集体决定，改以《阿里巴巴10亿助港青创业》为头条，引来明报职工协会抗议，发起搁笔行动。</p>
+<p>
+<b>学者：收购港媒有信誉港媒　图控知识份子舆论</b></p>
+<p>
+对于接连传出中资企业入主港媒，有学者认为，是北京政府把控制香港舆论手段带进另一个层次。</p>
+<p>
+香港浸会大学新闻系助理教授杜耀明接受德国之声访问时指出，《南华早报》易主前最大股东是马来西亚大亨郭鹤年，《明报》老板同是来自马来西亚的张晓卿，两者向来与中国关系不错，但信任仍然不足。＂《明报》与《南华早报》读者群都是中上阶层的知识份子丶影响力大，如今要找更亲近、更可以信任的人去管理，然后作出新闻调控。＂</p>
+<p>
+他指出，用政治手段去整治港媒始终有极限，因为香港不如中国内地的报馆，直属中宣部、社长或由部长级官员出任，自由市场情况下，惟有利用间接、有经济规律的统战方法，例如控制报章广告收益和采访权限，而利用中国资金收购港媒是其一方法。</p>
+<p>
+香港中文大学新闻与传播学院讲师梁丽娟则认为，北京政府已明了香港"游戏规则"，从经济手段入手控制舆论。"它就是用你的游戏规则，利用资金主义自由市场去做。其他媒体眼见20亿元高价收购《南早》，会令他们觉得无法抗拒，认为有财路。透过中国资本投资，你也不能说有问题，因为基於自由市场方式，这是公平的。"</p>
+<p>
+＂不过，收购传媒的始终是民营资金，不只为服务国家，也得看市场效益。＂梁丽娟向德国之声解释，企业收购有公信力的媒体，就是看准其影响力，如果收购後作出审查而令公信力下降，就失去其影响力，对在商言商的企业家来说，都不愿承担＂负资产＂。</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HP3R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美对台军售 谁喜谁悲？</a>
 </h2>
 <p>
@@ -842,71 +917,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HNuw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟希望扩大权限 加强外部边界检查</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）欧盟必须从地中海及巴尔干地区的难民危机中汲取教训，改善对外部边界的保护--早在9月初，欧委会主席容克在"国情咨文"的原则讲话中就提出了这一要求。如今，容克在斯特拉斯堡提出建议，如何将现有的欧盟外部边界管理署（Frontex）扩大为真正的欧盟边界保护、海岸巡逻力量。</p>
-<p>
-根据建议，欧盟外部边界管理署的在编人员将从现有的500人增加至1000人。此外，该署还将有1500名机动人员，可在三天内派往危机地区。未来在紧急情况下，欧盟希望有权限处理外部边界事务，即便个别成员国不予同意。</p>
-<p>
-<b>150万人非法入境</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18919854/17905820" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17905820_404,00.jpg" alt="Audioslideshow EU-Kommissare in 2014 bis 2019 Frans Timmermans" title="欧委会副主席提摩曼斯"></a>
-<p>欧委会副主席提摩曼斯</p>
-</div> <p>
-欧委会副主席提摩曼斯（Frans Timmermans）在欧盟议会介绍提案时说，今年有150万人非法进入欧盟，即未经避难程序的注册、无签证或居留许可。提摩曼斯认为，不能再继续下去。"这明确显示，我们在外部边界检查上存在错误。非法入境对欧盟各处均有影响。多个成员国恢复了内部边境的检查。"</p>
-<p>
-提摩曼斯认为，这对申根区内部的通行自由构成威胁。"外部边界存在的问题，对整个申根区造成影响。如果我们想保留申根区，就必须共同改善外部边界的管理。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18919854/18910725" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18910725_401,00.jpg" alt="Griechenland Flüchtlinge" title="希腊的难民"></a>
-<p>希腊的难民</p>
-</div> <p>
-<b>紧急情况下无须个别政府同意</b></p>
-<p>
-欧盟负责相关事务的官员表示，这并非意味着成员国将失去边境主权。一名不愿透露姓名的欧盟专家称，欧盟将与成员国共同承担责任。迄今为止，各成员国必须独自负责外部边界的安全、机场和海港的检查。以希腊为例，这些位于欧盟外部边界上的国家受到特别大的移民压力，力不从心，并且多年得不到帮助。</p>
-<p>
-这一情况或将得到改变。如果欧盟委员会与28个成员国讨论后确认，单独成员国无法有效管理外部边界，未来，欧盟希望将有权派遣快速干预部队。在紧急情况下，即便没有成员国的参与，欧盟也希望可以组织入境者的注册事宜。</p>
-<p>
-<b>波兰已表示拒绝</b></p>
-<p>
-涉及到主权，成员国反应敏感。欧委会清楚这一点，在其提案中也写道，只有当所在国至少一名官员"在场"的情况下，欧盟外部边界管理署人员才将获准执行任务。波兰新任外长瓦什赤科夫斯基已拒绝将该主权移交欧盟外部边界管理署。他表示，欧委会的提议"出人意料"、无法实现民主监督。</p>
-<p>
-欧盟议会绿党的内政专家凯勒（Franziska Keller）也对提案表示批评，但她的理由是欧盟会由此关闭大门。"那些允许难民入境的成员国会由此受到惩罚。欧委会试图让所有成员国完全封闭。这违背欧盟法律，从人权角度也完全不可接受。"</p>
-<p>
-<b>欧盟公民也将受到检查</b></p>
-<p>
-根据提案，欧盟公民进出欧盟的程序也将有所变化。迄今为止，检查只针对护照的有效期。今后，将与欧盟数据库及调查机关的通缉名单进行对照。欧委会副主席提摩曼斯还指出："以参与恐怖主义活动为目的出入境的欧盟公民增多，而这只是必须确保对外部边界有效管理的原因之一。"</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18919854/16343450" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16343450_404,00.jpg" alt="easy Pass Automatische Passkontrolle" title="欧盟公民也将受到检查"></a>
-<p>欧盟公民也将受到检查</p>
-</div> <p>
-欧委会认为，这一更严格的检查措施不会导致机场和边境排长队。欧委会希望与中央数据库的对照检查可迅速完成。相关检查措施也适用于免签证入境欧盟的第三国公民。须持签证入境的人员现今已经要经过相关信息系统的审查。</p>
-<p>
-<b>欧盟外部边界管理署将协助遣返</b></p>
-<p>
-此外，欧委会还计划为避难申请被拒绝的人员发布欧盟统一的证件。该"遣返证件"也应当受到作为遣返目标国的第三国的认可。</p>
-<p>
-欧盟目前已与17个国家签署了所谓的重新接纳协议。但欧委会批评，迄今每年下令遣返的50万人中，只有四成落实。为此，欧盟外部边界管理署也将成立所谓的"遣返部门"，以协助欧盟成员国未来遣返被拒绝的难民申请者。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
