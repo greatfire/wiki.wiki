@@ -75,7 +75,7 @@
 </h2>
 <p>《星球大战：原力觉醒》美国洛杉矶举行首映后好评如潮，被称为“全胜”、“经典”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_us_executions" target="bbc-mirror">美国执行死刑创“25年最低”</a>
 </h2>
