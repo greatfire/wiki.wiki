@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_france_lagarde_trial" target="bbc-mirror">IMF总裁拉加德涉法“渎职”案被法庭传唤</a>
+</h2>
+<p>法国一家法院传唤国际货币基金组织（IMF）总裁拉加德接受质询，她被指控在一起具争议的富商获赔款案件中“失职”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151217_football_chelsea_mourinho" target="bbc-mirror">切尔西主教练穆里尼奥遭解雇</a>
 </h2>
 <p>虽然切尔西顺利进入欧冠联赛的16强，但作为英超的卫冕冠军队，切尔西目前已经在16轮的联赛中输了9场。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>印尼外长蕾特诺和国防部长里亚米扎尔德周四访日，出席两国外交、国防部长二加二磋商，日方出席的是外相岸田文雄和防卫大臣中谷元。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151217_vid_chinese_internet" target="bbc-mirror">视频：中国的“网络主权“是什么意思？</a>
 </h2>
@@ -111,31 +117,25 @@
 </h2>
 <p>在美国女足传奇人物瓦姆巴赫最后一次代表国家队出战的友谊赛中，中国队以1比0小胜主队，结束了美国女足主场连续104场不败的纪录。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_china_fanya_exchange_shan_jiuping" target="bbc-mirror">泛亚有色金属交易所主席单九良“失联”</a>
 </h2>
 <p>香港意马国际发表公告证实未能联系主席单九良。单九良同时也是昆明泛亚有色金属交易所的主席和总裁。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_us_rate_china_hongkong_taiwan" target="bbc-mirror">美联储加息　两岸三地股市上涨</a>
 </h2>
 <p>美国联邦储备局宣布加息去除不确定因素，中国大陆、香港和台湾股市承接美股走势上涨。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_us_rate_china_hongkong_taiwan" target="bbc-mirror">香港美联储加息　两岸三地股市上涨</a>
 </h2>
 <p>美国联邦储备局宣布加息去除不确定因素，中国大陆、香港和台湾股市承接美股走势上涨。</p>
 <p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_us_rate_china_hongkong_taiwan" target="bbc-mirror">香港随美联储加息　两岸三地股市上涨</a>
-</h2>
-<p>美国联邦储备局宣布加息去除不确定因素，中国大陆、香港和台湾股市承接美股走势上涨。</p>
-<p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
