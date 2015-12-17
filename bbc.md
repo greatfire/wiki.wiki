@@ -27,7 +27,7 @@
 </h2>
 <p>瑞士10家银行的50个据信同国际足联有关的账户被冻结。瑞士司法部说，美国官员认为涉及腐败行为的资金曾出入于这些账户。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151217_uk_china_reporters" target="bbc-mirror">英国批评中国粗暴对待英外交官和记者</a>
 </h2>
@@ -111,13 +111,13 @@
 </h2>
 <p>欧盟两位最资深的领导人对英国首相卡梅伦所提出的欧盟改革要求表示怀疑。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_cameron_eu" target="bbc-mirror">欧盟公投：卡梅伦的福利计划面临挑战</a>
 </h2>
 <p>英国首相卡梅伦将试图说服参加峰会的欧盟领导人接受他关于欧盟移民在英国福利限制的计划。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151217_fifa_club_world_cup_semi_final" target="bbc-mirror">世俱杯：巴塞罗那三球净胜广州恒大进决赛</a>
 </h2>
