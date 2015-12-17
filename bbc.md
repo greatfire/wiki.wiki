@@ -123,7 +123,7 @@
 </h2>
 <p>童话故事结尾都很美好。不管西方怎么说，普京在国内仍然深受爱戴。许多人坚信，他就像童话中的英雄，能让美好结局成为现实。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_taiwan_us_military_sale_reaction" target="bbc-mirror">民进党国民党评美国对台军售：支持防卫自主</a>
 </h2>
