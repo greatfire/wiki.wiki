@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151217_press_review" target="bbc-mirror">英媒：英国政府批评中国不当对待英官员及记者</a>
+</h2>
+<p>英国多份主要报章都报道了英国政府对中国政府不客气地批评的消息。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151217_coc_shanghai_air_pollution_fee" target="bbc-mirror">大家谈中国：开征“雾霾费”离对症下药尚远</a>
 </h2>
 <p>雾霾天来袭，对民众生活产生的影响可谓是方方面面的，雾霾治理工作做得怎么样自然格外受到关注。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>童话故事结尾都很美好。不管西方怎么说，普京在国内仍然深受爱戴。许多人坚信，他就像童话中的英雄，能让美好结局成为现实。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_taiwan_us_military_sale_reaction" target="bbc-mirror">民进党国民党评美国对台军售：支持防卫自主</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_us_taiwan_arms_sale" target="bbc-mirror">美国务院：虽向台售武但仍坚守“一中”原则</a>
 </h2>
 <p>美国国务院负责国会和公共事务的发言人麦奇比向BBC中文网证实，美国政府正式通知国会，将向台湾出售价值18.3亿美元的武器。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151216_uk_syria_refugees" target="bbc-mirror">英首相：1000名叙利亚难民抵达英国</a>
-</h2>
-<p>英国首相卡梅伦在议会发表讲话说，“我说过英国将履行自己的责任，这一千人的抵达标志着我们的一个良好开端。”</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
