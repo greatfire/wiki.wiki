@@ -39,7 +39,7 @@
 </h2>
 <p>法国一家法院传唤国际货币基金组织（IMF）总裁拉加德接受质询，她被指控在一起具争议的富商获赔款案件中“失职”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151217_football_chelsea_mourinho" target="bbc-mirror">切尔西主教练穆里尼奥遭解雇</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>英国多份主要报章都报道了英国政府对中国政府不客气地批评的消息。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151217_coc_shanghai_air_pollution_fee" target="bbc-mirror">大家谈中国：开征“雾霾费”离对症下药尚远</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>美国宣布对台湾售武，民进、国民两党总统参选人蔡英文、朱立伦皆称这是美国支持台湾防卫自主。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151217_women_football_china_usa" target="bbc-mirror">中国女足友赛终结美国11年主场不败纪录</a>
 </h2>
