@@ -21,7 +21,7 @@
 </h2>
 <p>一项研究显示，癌症不是因为“运气不好”，而是主要与环境因素有关。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_japan_indonesia_schina-sea" target="bbc-mirror">日本与印尼提升国防合作应对南海问题</a>
 </h2>
@@ -39,13 +39,13 @@
 </h2>
 <p>俄罗斯总统普京在一年一度的新闻大会上再次用非常粗鲁的语言痛批土耳其在上个月打下俄国战机之事。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_putin_scorn_turkey_again" target="bbc-mirror">普京再谈坠机事件：“土耳其跪舔美国”</a>
 </h2>
 <p>俄罗斯总统普京在一年一度的新闻大会上再次用非常粗鲁的语言痛批土耳其在上个月打下俄国战机之事。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151217_press_review" target="bbc-mirror">英媒：英国政府批评中国不当对待英官员及记者</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>美国对华事务与军事专家对BBC中文网分析说，华盛顿此刻宣布向台湾出售军备是“最不坏”的时机。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
