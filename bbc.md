@@ -51,7 +51,7 @@
 </h2>
 <p>英国首相卡梅伦将试图说服参加峰会的欧盟领导人接受他关于欧盟移民在英国福利限制的计划。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151217_alibaba_ming_pao_false_alarm" target="bbc-mirror">误传阿里巴巴洽购 《明报》母公司股价猛涨</a>
 </h2>
