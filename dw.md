@@ -17,6 +17,49 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HPQD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">分裂的峰会</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）欧盟峰会开幕之际，德国总理默克尔表明信心："非法移民必须强有力且明显地受到限制。"</p>
+<p>
+各成员国一致认为，必须加强欧盟外部边界的保护，只有这样，欧盟内部的边境开放、申根区的通行自由才有保障。</p>
+<p>
+与土耳其在难民问题上的合作成果不如预期。土耳其希望借难民议题向欧盟要求资金和政治让步。周四公布的一份欧盟报告称，每日从土耳其前往希腊岛屿的难民人数仅"略有回落"。但其原因可能是冬天到来。</p>
+<p>
+少数欧盟成员国自愿从土耳其接收叙利亚难民，以减轻土耳其的负担。这些国家被称为"自愿者俱乐部"，他们希望欧盟28国共同参与该行动，但恐难如愿。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18925637/18814304" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18814304_401,00.jpg" alt="Griechenland Flüchtlingsboot vor Lesbos" title="一份欧盟报告称，每日从土耳其前往希腊岛屿的难民人数仅略有回落"></a>
+<p>一份欧盟报告称，每日从土耳其前往希腊岛屿的难民人数仅"略有回落"</p>
+</div> <p>
+<b>干预主权？</b></p>
+<p>
+欧委会已提议，建立欧盟统一的边境和海岸检查。比如希腊在边检事务上力不从心，只有少数抵达的难民在该国注册，多数人继续向北前进，目标是德国或瑞典。部分成员国指责希腊故意对难民放行。</p>
+<p>
+无论如何，欧盟若成立边境保护力量，可对希腊予以协助。争议点在于，欧委会的设想是，在紧急情况下，即便一个成员国不同意，欧盟仍可采取行动。由于涉及到国家主权，该提议受到不少反对。尚未澄清的地方是：究竟谁来决定何时派遣欧盟边境保护力量？欧委会、欧盟成员国还是两者共同决定？欧盟理事会主席图斯克说，倘若欧委会的提议被驳回，其它的替代措施恐怕同样"令人痛楚"。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18925637/18787487" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18787487_401,00.jpg" alt="Symbolbild Ungarn macht Grenze dicht" title="部分国家恢复边境检查"></a>
+<p>部分国家恢复边境检查</p>
+</div> <p>
+<b>极为"艰难的一年"</b></p>
+<p>
+欧盟议会议长舒尔茨表示，自他1974年参政以来，还"从未有一年像今年一样艰难"。</p>
+<p>
+今年秋天，欧盟内政部长曾约定，对希腊和意大利的16万名难民进行再分配。如今，真正找到接收国的只有区区200人。特别是东欧国家坚决反对。一些接收大批难民的国家希望惩罚不愿接收难民的国家。但欧委会主席容克担心，胁迫更加不利于欧盟的统一。</p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HPKu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：长城3.0和嘴上的自由</a>
 </h2>
 <p>
@@ -240,7 +283,7 @@ rechts
 他指出，在中美台三方间进行的地缘博弈中，真正吃亏的是台湾的军事与国防。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HP3h?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国专家评美联储加息</a>
 </h2>
@@ -321,7 +364,7 @@ HANS-WERNER SINN, PRÄSIDENT IFO-INSTITUT:</p>
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HP35?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：美联储加息 “老大”、“老二”势头已变？</a>
 </h2>
@@ -376,7 +419,7 @@ HANS-WERNER SINN, PRÄSIDENT IFO-INSTITUT:</p>
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HP35?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美联储加息：“老大”、“老二”势头已变？</a>
 </h2>
@@ -431,7 +474,7 @@ HANS-WERNER SINN, PRÄSIDENT IFO-INSTITUT:</p>
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HOzr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">越南打造军事肌肉 对抗强势中国</a>
 </h2>
@@ -885,27 +928,6 @@ rechts
 去年3月，一位年老的澳大利亚传教士苏约翰（John Short）在被监禁13年之后重获自由。</p>
 <p>
 这次对林铉洙的判决宣布之前数天，朝韩双方高层旨在改善双边关系的会谈不欢而散。而在一周前，联合国安理会在美国的主张之下对朝鲜的人权局势进行了审议。美国常驻联合国代表鲍尔（Samantha Power）称朝鲜的人权状况之恐怖"在全世界都是前所未有的"。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HO2Y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德空中加油机首次为打击IS"加油"</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德新社报道称，作为对国际联盟战机打击"伊斯兰国"的支持，联邦国防军派遣的空中加油机帮助盟军战机在空中加油。接受加油的战机来自哪个国家目前尚不清楚。</p>
-<p>
-参与打击叙利亚和伊拉克境内"伊斯兰国"军事行动的，除法国、美国、英国外，还包括阿拉伯盟国的战机。联邦国防军作战指挥部的一名发言人说，联邦国防军派遣的一架A310空中加油机周三夜间在空中执行了共5个小时的加油任务。</p>
-<p>
-11月中旬法国巴黎发生系列恐袭后，联邦议院批准德国派兵参与打击恐怖组织"伊斯兰国"的军事行动。就在一周前，德国空军派遣的首批军机已抵达土耳其军事基地因斯里克（Incirlik）。</p>
-<p>
-明年1月开始，还将有六架德国旋风侦察机前往叙利亚。此外，还有一艘德国的护卫舰协助保护法国从航母"戴高乐"号上发起对"伊斯兰国"的打击。据联邦国防军消息称，德国和法国的两艘舰船目前正共同驶向波斯湾。德国共派遣了约1200名士兵参与打击"伊斯兰国"的军事行动。</p>
-<p>
-<b>联邦国防军的三次派兵</b></p>
-<p>
-这是联邦国防军60年来第三次参与国际作战任务。第一次是在1999年，德国派兵参与了科索沃战争，第二次是2014年末，德国派兵前往阿富汗。联邦政府认为，参与国际军事使命符合联合国宪章和联合国相关的多项决议。但联邦议院的左翼党却有不同看法，并保留向联邦宪法法院提起诉讼的权利。</p>
-
-
 </p>
 <p>
 	<small> ============== 1天前</small>
