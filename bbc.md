@@ -27,7 +27,7 @@
 </h2>
 <p>美国对华事务与军事专家对BBC中文网分析说，华盛顿此刻宣布向台湾出售军备是“最不坏”的时机。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_usa_cuba_flights_resume" target="bbc-mirror">美国与古巴重新开通常规民用航线</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>美国国务院负责国会和公共事务的发言人麦奇比向BBC中文网证实，美国政府正式通知国会，将向台湾出售价值18.3亿美元的武器。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151216_uk_syria_refugees" target="bbc-mirror">英首相：1000名叙利亚难民抵达英国</a>
 </h2>
