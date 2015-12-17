@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_china_fanya_exchange_shan_jiuping" target="bbc-mirror">泛亚有色金属交易所主席单九良“失联”</a>
+</h2>
+<p>香港意马国际发表公告证实未能联系主席单九良。单九良同时也是昆明泛亚有色金属交易所的主席和总裁。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_us_rate_china_hongkong_taiwan" target="bbc-mirror">美联储加息　两岸三地股市上涨</a>
 </h2>
 <p>美国联邦储备局宣布加息去除不确定因素，中国大陆、香港和台湾股市承接美股走势上涨。</p>
@@ -24,6 +30,12 @@
 	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_us_rate_china_hongkong_taiwan" target="bbc-mirror">香港美联储加息　两岸三地股市上涨</a>
+</h2>
+<p>美国联邦储备局宣布加息去除不确定因素，中国大陆、香港和台湾股市承接美股走势上涨。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_us_rate_china_hongkong_taiwan" target="bbc-mirror">香港随美联储加息　两岸三地股市上涨</a>
 </h2>
 <p>美国联邦储备局宣布加息去除不确定因素，中国大陆、香港和台湾股市承接美股走势上涨。</p>
 <p>
@@ -57,7 +69,7 @@
 </h2>
 <p>美国政府通知美国国会，决定向台湾出售价值18.3亿美元的武器，以“帮助台湾维持足够的防卫能力”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_china_us_taiwan_reac" target="bbc-mirror">中国：将制裁参与美国对台湾军售企业</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151216_google_handout_pariscop21" target="bbc-mirror">视频节目预告：你和巴黎气候大会协议</a>
 </h2>
 <p>联合国气候变化大会COP21成功达成了巴黎协议，这是有史以来第一份全球性的、有法律约束力的、遏制气候变化的协议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151216_charles_cabinet_papers" target="bbc-mirror">英国王储查尔斯多年参阅内阁机密文件</a>
-</h2>
-<p>政府被迫公布的信息显示，英国王储查尔斯多年来得到政府内阁机密文件副本。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151216_press_review" target="bbc-mirror">英媒：习近平谈网络·浦志强受审判·美国南海警告</a>
-</h2>
-<p>《卫报》驻北京记者报道说,，就在中国著名的言论自由活动人士因为在社交媒体上发言受审两天后,中国国家主席习近平说中国公民应该有在互联网表达意见的权利。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
