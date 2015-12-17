@@ -106,7 +106,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HPKF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">总统记者会 普京尽享媒体聚焦</a>
 </h2>
@@ -615,7 +615,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HOly?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美公布对台军售计划</a>
 </h2>
