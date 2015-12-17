@@ -17,6 +17,54 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HPKu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：长城3.0和嘴上的自由</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）《南德意志报》周四（12月17日）关注正在中国乌镇召开的世界互联网大会，发表文章"长城3.0（Große Mauer 3.0）"。文章开头开门见山："一场在中国召开的'世界互联网大会'？在一个被自由之家（Freedom House）的'2015年网上自由报告'称作'世界上破坏网络自由最严重'的国家？中国在65个国家中垫底，甚至首次排在叙利亚的后面。但是也许这一切只是一场误会。因为中国国家互联网信息办公室主任鲁炜上周解释说，中国没有网络内容审查，只有网络'管理'。他说：'自由是我们的目标，而秩序是我们的途径'。那么现在关系到世界秩序：中国第二次将来自120个国家的政治和网络精英邀请到诗意水城乌镇，因为它想看到自己的规则在全世界得以贯彻和实施。"</p>
+<p>
+文章继续写道："共产党不谙网络的时代已经成为过去。恰恰相反的是，中共多次宣布，中国想成为'网络大国'。该党如此热爱网络，以至于有能力使中国网民的规模迅速跃居世界之首。""生意是一方面，为宣传和永不知足的监视国家创造的金玉良机是另一方面：紧张了几年后，中国的审查机构已将网络掌控于手。"</p>
+<p>
+<b>舆论的"主战场"</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18925308/18920137" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18920137_404,00.jpg" alt="China World Internet Conference Xi Jinping " title="习近平强在互联网大会上强调“网络主权”"></a>
+<p>习近平强在互联网大会上强调“网络主权”</p>
+</div>
+<p>《南德意志报》的作者注意到："中国党和国家领导人习近平指出，互联网已成为舆论'主战场'。周三，他在乌镇宣传中国'网络主权'的理念：中国封锁网络的规则应成为世界化的标准。"</p>
+<p>
+文章在结尾处写道："从政治角度而言，乌镇正在举行一场独裁统治者的'同学会'：到场的有俄罗斯、巴基斯坦、哈萨克斯坦、吉尔吉斯斯坦的总理。同时西方高科技界的名人可能有无法拒绝邀请的感觉：苹果、微软、领英（ LinkedIn）、（谷歌新成立的控股公司）Alphabet、诺基亚、西门子，他们都在嘉宾名单上。（因为）市场！世界上最强网络审查国使用一道特别的珍品迎接宾客：一个让嘉宾可以在大会举行期间翻墙上网的密码，他们可以凭此打开谷歌、推特、脸书等被禁网站。这是讽刺吗？不是。"</p>
+<p>
+<b>汉学家和公众</b></p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18925308/16298396" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16298396_404,00.jpg" alt="Wolfgang Kubin " title="德国汉学家顾彬17日迎来70大寿"></a>
+<p>德国汉学家顾彬17日迎来70大寿</p>
+</div>
+<p>17日，在知名德国汉学家顾彬（Wolfgang Kubin）迎来70大寿之际，瑞士《新苏黎世报》发表了一篇德国作家布赫（Hans Christoph Buch）采访顾彬的文章"汉学家和公众（Sinologie und Öffentlichkeit）"，谈及中国的文学和社会。</p>
+<p>
+布赫提问道："几年前，您指出中国当代文学欠缺美感、乏味无趣，尤其是小说，这一观点引起轰动。您当时还认为，当代中国放弃了矜持和谦虚等传统美德，助长了痴迷消费主义和盲从物质主义的风气。这种说法现在还适用吗？"</p>
+<p>
+顾彬回答说："不得不说，比之前更适用。问题在于，全世界只将内容丰富的小说视作文学，诗歌、散文和戏剧都不被看作文学，尽管中国的诗人和散文作家都可能对世界文学作出贡献。但是这些作品的读者很少，而且跟中国相比，他们更多是在德国。"</p>
+<p>
+布赫又问："您公开批评中国的弊端，但是经常有人说您不为政治异议人士发声、美化或者弱化真实存在的镇压。"</p>
+<p>
+顾彬答道："那些批评我的记者将中国政府和共产党视作对手，一种差异化的表达出现在德国媒体中的机会渺茫，因此我会到处受到攻击。</p>
+<p>
+但是我在中国大学讲课的内容和在波恩大学并无区别。我说的内容不会受到审查，写的东西总会被审查。我在北京表达我的想法，并没有问题。但是我说的或我写的却不总能被出版。我公开坦言，自己作品的中文版受到审查。我没有因此而被任何一名党书记询问。我在中国教神学的时候，当然会违背中共的理念，我的学生做的测验也极具批判性。但是没有人干预我。口头上、私底下、大学里，我们在中国拥有和德国一样的自由，但是书面出版的形式还没有那么自由。我说：还没有！因为没有国家可以在没有言论自由的情况下不朝堕落的方向发展。"</p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HPKF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">总统记者会 普京尽享媒体聚焦</a>
 </h2>
 <p>
@@ -58,7 +106,7 @@
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HPJL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国联邦议院通过延长德军驻阿使命议案</a>
 </h2>
@@ -857,65 +905,6 @@ rechts
 <p>
 这是联邦国防军60年来第三次参与国际作战任务。第一次是在1999年，德国派兵参与了科索沃战争，第二次是2014年末，德国派兵前往阿富汗。联邦政府认为，参与国际军事使命符合联合国宪章和联合国相关的多项决议。但联邦议院的左翼党却有不同看法，并保留向联邦宪法法院提起诉讼的权利。</p>
 
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HNzm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美俄求同存异，重启叙利亚谈判</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国和俄罗斯在重新启动谈判、政治解决叙利亚冲突的问题上取得了很大进展。美国国务卿克里在莫斯科同普京总统以及拉夫罗夫外长会晤后表示，有关叙利亚的国际会议将于本周五在纽约重新开始。这将是一次部长级会议。会议后，联合国安理会还将通过一个包括继续谈判以及"停火"内容的决议。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%8B%E9%87%8C%E8%AE%BF%E8%8E%AB%E6%96%AF%E7%A7%91%E8%B0%88%E5%8F%99%E5%88%A9%E4%BA%9A/a-18919128" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">克里访莫斯科谈叙利亚</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国国务卿克里周二（12月15日）抵达莫斯科，力争在叙利亚问题上缩短和克里姆林宫之间的距离。双方将面临一系列棘手的问题。 (15.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A5%A5%E5%B7%B4%E9%A9%AC%E4%BB%A5%E5%89%8D%E6%89%80%E6%9C%AA%E6%9C%89%E7%9A%84%E5%8A%9B%E5%BA%A6%E6%89%93%E5%87%BB%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD/a-18917798" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥巴马：以前所未有的力度打击"伊斯兰国"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国总统奥巴马认为同"伊斯兰国"的战斗已取得成就，并希望中东盟友发挥更大影响。国务卿克里周二访问莫斯科就叙利亚冲突展开会晤。 (15.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%91%A9%E6%93%A6%E4%B8%8D%E6%96%AD-%E6%99%AE%E4%BA%AC%E5%92%8C%E5%9F%83%E5%B0%94%E5%A4%9A%E5%AE%89%E4%BC%9A%E8%B0%88%E5%8F%96%E6%B6%88/a-18916960" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">摩擦不断 普京和埃尔多安会谈取消</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>俄罗斯军舰在黑海迫使一艘土耳其商船改变航道。原定周二举行的俄土总统会晤取消，双边关系的改善举步维艰。 (14.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-俄罗斯外长拉夫罗夫对媒体证实，莫斯科支持以上会谈。他说，"尽管俄美两国之间存在分歧，但我们向世人显示，如果俄美两国齐心协力，取得进步是可能的。"</p>
-<p>
-在叙利亚问题上，俄美间最大的分歧是现任总统阿萨德今后所扮演的角色。对美国而言，阿萨德必须下台，离开政治舞台；而俄罗斯则认为，阿萨德的去留应由叙利亚人民来决定。克里和拉夫罗夫均承认，阿萨德的去留仍是两国之间最大的分歧，但他们同时指出，这一分歧不能毁掉政治谈判。</p>
-<p>
-克里说， 莫斯科会晤没有聚焦阿萨德扮演的角色，而是叙利亚的政治进程。哪些反对派团体可以参与和平进程，哪些则不能，在这一问题上，俄美的立场有所接近。此外，有关叙利亚政治前途的谈判过程中，"伊斯兰国"以及"基地"组织的分支机构都被排除在外。</p>
-<p>
-克里同普京的会谈持续了3个小时。美国国务院发言人科比（John Kirby）在新闻会上预测表示，在纽约举行的叙利亚会议新一轮会谈将同前两轮维也纳会议一样，注入同样的热情和精力。维也纳会议由17个国家参与。</p>
-<p>
-克里称，他向普京总统表达了华盛顿对俄罗斯空袭目标不局限"伊斯兰国"、同时也包括温和叙利亚反对派的忧虑，"我可以欣慰地表示，他将关注此事。" 克里希望，叙利亚政府同反对派如果能够达成一致，俄罗斯和美国主导的西方及阿拉伯联盟将加大打击圣战分子的力度。</p>
-<p>
-美俄的谈判一度曾陷入危机，背景是沙特阿拉伯在利雅得召集了叙利亚反对派会议，而俄罗斯则表示，谈判代表中也有"恐怖分子"。所有这些叙利亚反对派都坚持认为，政治转型谈判开始时，阿萨德以及政权必须下台。</p>
-<p>
-克里在莫斯科的谈判也包括了乌克兰的内容。乌克兰以及西方对俄罗斯的制裁导致俄美关系陷于紧张。但本次会晤的主旨则在于建立桥梁，达成解决叙利亚问题的基本一致。克里对记者表示，没有寻求孤立俄罗斯的政策，"我们不断表示，如果俄罗斯同美国有着基本的一致立场，且有能力进行合作，世界则会变得更好。"</p>
-<p>
-2011年3月开始的叙利亚内战里，已有25万人丧生，数百人走上逃亡的道路。</p>
 
 </p>
 <p>
