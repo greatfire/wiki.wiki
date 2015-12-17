@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_china_nuclear_energy" target="bbc-mirror">中国国务院批准广西与江苏新核电项目</a>
+</h2>
+<p>在专家对中国核电“爆发式”、“大跃进式”发展表达担忧之际，国务院常务会议核准一批水电核电项目。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/12/151217_ana_us_taiwan_arms_sales" target="bbc-mirror">美专家谈对台军售：没有好时机　只有最不坏的时机</a>
+</h2>
+<p>美国对华事务与军事专家对BBC中文网分析说，华盛顿此刻宣布向台湾出售军备是“最不坏”的时机。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_usa_cuba_flights_resume" target="bbc-mirror">美国与古巴重新开通常规民用航线</a>
+</h2>
+<p>重新建交后的美国和古巴达成共识，将重新开启两国之间的常规民用航线。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_us_tw_arms_list" target="bbc-mirror">新闻资料：美国对台军售都是什么武器？</a>
 </h2>
 <p>美国政府通知美国国会，决定向台湾出售价值18.3亿美元的武器，以“帮助台湾维持足够的防卫能力”。</p>
@@ -33,7 +51,7 @@
 </h2>
 <p>传媒专家表示，大家对网络翻译服务比较熟悉，但同声传译过去一直发展出缓，而BBC的新尝试将会令公众受益。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151216_us_bank_rates_up" target="bbc-mirror">美联储加息0.25厘 终结零利率时代</a>
 </h2>
@@ -57,7 +75,7 @@
 </h2>
 <p>英国首相卡梅伦在议会发表讲话说，“我说过英国将履行自己的责任，这一千人的抵达标志着我们的一个良好开端。”</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_us_taiwan" target="bbc-mirror">美宣布10项18.31亿美元对台军售</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151216_coc_land" target="bbc-mirror">大家谈中国：土地闲置7年  为何不见问责</a>
 </h2>
 <p>2000亩土地，承载着多少村民的生计？7年闲置，影响了多少人的生活？这些账并不难算清，但这样的现实却被无视。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_taiwan_china_students_medicine" target="bbc-mirror">特写：陆生健保在台湾引发的争议</a>
-</h2>
-<p>中国国台办发言人马晓光周三（16日）批评标榜民主人权的台湾却不让陆生加入健保是自我矛盾的。而这一议题近来在台湾也引发很大的争议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151216_vid_elton_ticket_r" target="bbc-mirror">视频：英国歌手埃顿·约翰指炒卖门票可耻</a>
-</h2>
-<p>英国著名乐手埃顿·约翰（Elton John）的《2016英国巡回演唱会》门票被炒高到票面值的五倍，尽管门票还没有卖完。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151216_us_candidates_is" target="bbc-mirror">美共和党竞选辩论就对付“伊斯兰国”激烈交锋</a>
-</h2>
-<p>美国共和党总统竞选候选人举行了最后一场辩论。在如何对付“伊斯兰国”威胁上，候选人激烈交锋。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
