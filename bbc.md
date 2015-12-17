@@ -81,7 +81,7 @@
 </h2>
 <p>美国政府通知美国国会，决定向台湾出售价值18.3亿美元的武器，以“帮助台湾维持足够的防卫能力”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_china_us_taiwan_reac" target="bbc-mirror">中国：将制裁参与美国对台湾军售企业</a>
 </h2>
