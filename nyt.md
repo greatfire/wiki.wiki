@@ -38,7 +38,7 @@
 </h2>
 <p>在波兰流传一个民间传说，西南部小镇藏着装满珠宝的纳粹装甲列车。两位业余寻宝人曾宣称找到了藏宝地。近日，专家团队对这个所谓的藏宝地进行勘察，认定并没有宝藏。                Czarek Sokolowski/Associated Press                波兰瓦乌布日赫的一条隧道。一个由地质学者和工程师组成的科研团队对这一地区进行了勘察，结果认为传说中的装满掠夺来的黄金、珠宝和武器的纳粹列车并不存在。                波兰瓦乌布日赫——周二，克拉科夫科技大学(Krakow University of Science and Technology)的专...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151217/c17chinalawyer/" target="nyt-mirror">浦志强七条微博测试中国言论自由</a>
 </h2>
