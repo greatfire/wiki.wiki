@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151217_bbc_spoty_tyson_fury" target="bbc-mirror">BBC为拳手福里入选“年度体育人物”候选名单辩护</a>
+</h2>
+<p>出生于英格兰的拳击手泰森·福里因其对女性和同性恋者的评论而受到批评，但BBC总裁表示他的入选没有问题。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_china_nuclear_energy" target="bbc-mirror">中国国务院批准广西与江苏新核电项目</a>
 </h2>
 <p>在专家对中国核电“爆发式”、“大跃进式”发展表达担忧之际，国务院常务会议核准一批水电核电项目。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151216_press_review" target="bbc-mirror">英媒：习近平谈网络·浦志强受审判·美国南海警告</a>
 </h2>
 <p>《卫报》驻北京记者报道说,，就在中国著名的言论自由活动人士因为在社交媒体上发言受审两天后,中国国家主席习近平说中国公民应该有在互联网表达意见的权利。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/12/151216_focusonchina_pariscop21" target="bbc-mirror">透视中国：巴黎协议和全球治理</a>
-</h2>
-<p>联合国气候变化大会经过紧张漫长的谈判终于达成巴黎协议，体现出中国在全球事务治理方面又迈出新的一步。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
