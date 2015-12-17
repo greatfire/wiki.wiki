@@ -99,13 +99,13 @@
 </h2>
 <p>俄罗斯总统普京在一年一度的新闻大会上再次用非常粗鲁的语言痛批土耳其在上个月打下俄国战机之事。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_putin_scorn_turkey_again" target="bbc-mirror">普京再谈坠机事件：“土耳其跪舔美国”</a>
 </h2>
 <p>俄罗斯总统普京在一年一度的新闻大会上再次用非常粗鲁的语言痛批土耳其在上个月打下俄国战机之事。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151217_press_review" target="bbc-mirror">英媒：英国政府批评中国不当对待英官员及记者</a>
 </h2>
