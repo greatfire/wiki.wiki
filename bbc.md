@@ -39,7 +39,7 @@
 </h2>
 <p>英国多份主要报章都报道了英国政府对中国政府不客气地批评的消息。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151217_coc_shanghai_air_pollution_fee" target="bbc-mirror">大家谈中国：开征“雾霾费”离对症下药尚远</a>
 </h2>
