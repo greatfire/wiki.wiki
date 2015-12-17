@@ -69,7 +69,7 @@
 </h2>
 <p>由于印度首都污染严重，印度最高法院下达临时禁令，禁止在德里销售大型柴油车辆，并且提高对进城卡车的收税。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151216_star_wars_reviews" target="bbc-mirror">《星球大战：原力觉醒》首映大获好评</a>
 </h2>
