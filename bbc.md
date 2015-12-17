@@ -57,7 +57,7 @@
 </h2>
 <p>英国首相卡梅伦在议会发表讲话说，“我说过英国将履行自己的责任，这一千人的抵达标志着我们的一个良好开端。”</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_us_taiwan" target="bbc-mirror">美宣布10项18.31亿美元对台军售</a>
 </h2>
