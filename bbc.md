@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_hungary_history_trial" target="bbc-mirror">曾血腥镇压起义 匈前共党高官被减刑</a>
+</h2>
+<p>匈牙利布达佩斯法院对年迈体衰的前共党高官比斯库“战争罪”重审，并宣布对其减刑。 他被控“积极参与”暴力镇压1956年人民起义。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_un_is_finance_curb" target="bbc-mirror">联合国通过决议努力切断IS资金来源</a>
+</h2>
+<p>会议通过的决议敦促世界各国“采取有力的和决定性的措施”，包括防止石油和文物走私的措施，以切断IS的资金来源。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_taiwan_us_rates" target="bbc-mirror">美联储加息后 台湾央行“逆势”降息</a>
 </h2>
 <p>在美联储宣布近10年来首次加息的第二天，台湾中央银行突然宣布再调降利率0.125%，并从周五（18日）生效。</p>
@@ -75,7 +87,7 @@
 </h2>
 <p>印尼外长蕾特诺和国防部长里亚米扎尔德周四访日，出席两国外交、国防部长二加二磋商，日方出席的是外相岸田文雄和防卫大臣中谷元。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151217_vid_chinese_internet" target="bbc-mirror">视频：中国的“网络主权“是什么意思？</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151217_fifa_club_world_cup_semi_final" target="bbc-mirror">世俱杯：巴塞罗那三球净胜广州恒大进决赛</a>
 </h2>
 <p>在梅西缺阵的情况下，欧洲三冠王凭借苏亚雷斯的帽子戏法，以3比0击败亚冠冠军广州恒大。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151217_alibaba_ming_pao_false_alarm" target="bbc-mirror">误传阿里巴巴洽购 《明报》母公司股价猛涨</a>
-</h2>
-<p>刚并购香港媒体的阿里巴巴据传洽购《明报》，《明报》母公司世华媒体股价大涨，但两家企业均否认此事。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151217_fooc_russia_putin" target="bbc-mirror">记者来鸿：普京的冬日童话</a>
-</h2>
-<p>童话故事结尾都很美好。不管西方怎么说，普京在国内仍然深受爱戴。许多人坚信，他就像童话中的英雄，能让美好结局成为现实。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
