@@ -53,6 +53,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151217_fifa_club_world_cup_semi_final" target="bbc-mirror">世俱杯：巴塞罗那三球净胜广州恒大进决赛</a>
+</h2>
+<p>在梅西缺阵的情况下，欧洲三冠王凭借苏亚雷斯的帽子戏法，以3比0击败亚冠冠军广州恒大。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151217_alibaba_ming_pao_false_alarm" target="bbc-mirror">误传阿里巴巴洽购 《明报》母公司股价猛涨</a>
 </h2>
 <p>刚并购香港媒体的阿里巴巴据传洽购《明报》，《明报》母公司世华媒体股价大涨，但两家企业均否认此事。</p>
@@ -111,7 +117,7 @@
 </h2>
 <p>在专家对中国核电“爆发式”、“大跃进式”发展表达担忧之际，国务院常务会议核准一批水电核电项目。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/12/151217_ana_us_taiwan_arms_sales" target="bbc-mirror">美专家谈对台军售：没有好时机　只有最不坏的时机</a>
 </h2>
@@ -123,17 +129,11 @@
 </h2>
 <p>重新建交后的美国和古巴达成共识，将重新开启两国之间的常规民用航线。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_us_tw_arms_list" target="bbc-mirror">新闻资料：美国对台军售都是什么武器？</a>
 </h2>
 <p>美国政府通知美国国会，决定向台湾出售价值18.3亿美元的武器，以“帮助台湾维持足够的防卫能力”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151216_china_us_taiwan_reac" target="bbc-mirror">中国：将制裁参与美国对台湾军售企业</a>
-</h2>
-<p>美国政府宣布向台湾出售总额约18.3亿美元的武器装备，中国外交部副部长郑泽光召见美国驻华使馆临时代办李凯安，向美方提出严正交涉。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
