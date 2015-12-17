@@ -134,7 +134,7 @@
 </h2>
 <p>中国与俄罗斯都迫切希望加深经贸联系，但这种高层意愿并没有变成边境城市的繁荣。关税政策、基础设施、语言文化差异和俄罗斯经济衰退都在打击着两国民间贸易。                Gilles Sabrie for The New York Times                工人们在俄罗斯布拉戈维申斯克的一尊列宁雕像下创作雪雕，为年末的庆祝活动做准备。                                    Gilles Sabrie for The New York Times                    中国女商人李丽华在布拉戈维申斯克的一个商场里。李丽华在...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151216/c16journalists/" target="nyt-mirror">报告显示中国关押记者人数全球最多</a>
 </h2>
