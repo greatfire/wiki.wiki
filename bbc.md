@@ -33,7 +33,7 @@
 </h2>
 <p>传媒专家表示，大家对网络翻译服务比较熟悉，但同声传译过去一直发展出缓，而BBC的新尝试将会令公众受益。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151216_us_bank_rates_up" target="bbc-mirror">美联储加息0.25厘 终结零利率时代</a>
 </h2>
