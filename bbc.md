@@ -21,7 +21,7 @@
 </h2>
 <p>印尼外长蕾特诺和国防部长里亚米扎尔德周四访日，出席两国外交、国防部长二加二磋商，日方出席的是外相岸田文雄和防卫大臣中谷元。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151217_vid_chinese_internet" target="bbc-mirror">视频：中国的“网络主权“是什么意思？</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>在美国女足传奇人物瓦姆巴赫最后一次代表国家队出战的友谊赛中，中国队以1比0小胜主队，结束了美国女足主场连续104场不败的纪录。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_china_fanya_exchange_shan_jiuping" target="bbc-mirror">泛亚有色金属交易所主席单九良“失联”</a>
 </h2>
@@ -99,19 +99,19 @@
 </h2>
 <p>美国联邦储备局宣布加息去除不确定因素，中国大陆、香港和台湾股市承接美股走势上涨。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_us_rate_china_hongkong_taiwan" target="bbc-mirror">香港美联储加息　两岸三地股市上涨</a>
 </h2>
 <p>美国联邦储备局宣布加息去除不确定因素，中国大陆、香港和台湾股市承接美股走势上涨。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_us_rate_china_hongkong_taiwan" target="bbc-mirror">香港随美联储加息　两岸三地股市上涨</a>
 </h2>
 <p>美国联邦储备局宣布加息去除不确定因素，中国大陆、香港和台湾股市承接美股走势上涨。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151217_bbc_spoty_tyson_fury" target="bbc-mirror">BBC为拳手福里入选“年度体育人物”候选名单辩护</a>
 </h2>
