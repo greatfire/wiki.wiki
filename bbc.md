@@ -65,6 +65,12 @@
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_cameron_eu" target="bbc-mirror">欧盟在讨论卡梅伦改革建议前发出警告</a>
+</h2>
+<p>欧盟两位最资深的领导人对英国首相卡梅伦所提出的欧盟改革要求表示怀疑。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_cameron_eu" target="bbc-mirror">欧盟公投：卡梅伦的福利计划面临挑战</a>
 </h2>
 <p>英国首相卡梅伦将试图说服参加峰会的欧盟领导人接受他关于欧盟移民在英国福利限制的计划。</p>
@@ -81,13 +87,13 @@
 </h2>
 <p>刚并购香港媒体的阿里巴巴据传洽购《明报》，《明报》母公司世华媒体股价大涨，但两家企业均否认此事。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151217_fooc_russia_putin" target="bbc-mirror">记者来鸿：普京的冬日童话</a>
 </h2>
 <p>童话故事结尾都很美好。不管西方怎么说，普京在国内仍然深受爱戴。许多人坚信，他就像童话中的英雄，能让美好结局成为现实。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_taiwan_us_military_sale_reaction" target="bbc-mirror">民进党国民党评美国对台军售：支持防卫自主</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>出生于英格兰的拳击手泰森·福里因其对女性和同性恋者的评论而受到批评，但BBC总裁表示他的入选没有问题。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_china_nuclear_energy" target="bbc-mirror">中国国务院批准广西与江苏新核电项目</a>
-</h2>
-<p>在专家对中国核电“爆发式”、“大跃进式”发展表达担忧之际，国务院常务会议核准一批水电核电项目。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
