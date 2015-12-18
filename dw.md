@@ -35,7 +35,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQDQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：台湾军队寻找新出路</a>
 </h2>
@@ -208,7 +208,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HPbh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中央经济工作会议都谈些啥？</a>
 </h2>
