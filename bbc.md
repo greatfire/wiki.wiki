@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151218_chelsea_mourniho_comment" target="bbc-mirror">切尔西技术总监：解雇穆里尼奥不能怪球员</a>
+</h2>
+<p>刚刚解雇主教练的英超俱乐部切尔西技术总监表示，穆里尼奥离开的原因是他和球员之间“显而易见的不和”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151218_uk_immigration_cap" target="bbc-mirror">英议员：移民配额限制起了“反作用”</a>
+</h2>
+<p>英国内政部官员称，英国政府的移民配额限制并未对限制移民起到任何作用。但“却可能给英国的国家医疗保健制度（NHS）系统带来危机。”</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_china_smog_2nd_red_alert" target="bbc-mirror">北京第二次发出空气污染红色预警</a>
 </h2>
 <p>时隔一个多星期后，北京市当局周五（12月18日）再次发出空气污染红色预警，预计此次雾霾可能比上一次严重。</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>英国首相大卫·卡梅伦表示，欧盟峰会的改革谈判已“大有进展”，但重新商讨英国的欧盟成员国身份仍然“非常困难”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_bernadino_gunman_friend_charge" target="bbc-mirror">加州枪击案：枪手朋友因合谋策划被起诉</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151217_vid_chinese_internet" target="bbc-mirror">视频：中国的“网络主权“是什么意思？</a>
 </h2>
 <p>中国国家主席习近平在中国举办的世界互联网大会上鼓吹“网络主权”，允许各国政府控制本身国内的互联网。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_putin_scorn_turkey_again" target="bbc-mirror">俄总统普京再批土耳其攻击其战机事件</a>
-</h2>
-<p>俄罗斯总统普京在一年一度的新闻大会上再次用非常粗鲁的语言痛批土耳其在上个月打下俄国战机之事。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_putin_scorn_turkey_again" target="bbc-mirror">普京再谈坠机事件：“土耳其跪舔美国”</a>
-</h2>
-<p>俄罗斯总统普京在一年一度的新闻大会上再次用非常粗鲁的语言痛批土耳其在上个月打下俄国战机之事。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
