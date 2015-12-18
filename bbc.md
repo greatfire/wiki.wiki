@@ -17,9 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_is_attack" target="bbc-mirror">“伊斯兰国”武装发动的重大攻势遭挫败</a>
+</h2>
+<p>库尔德武装在盟国空中打击支援下打退了“伊斯兰国”武装过去五个月来在伊拉克发动的最大攻势。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_fosun_guo_guangchang_new_york" target="bbc-mirror">复星集团董事长郭广昌现身纽约</a>
 </h2>
 <p>这表明，无论上周郭广昌因何“失联”，这名被称为“中国巴菲特”的民营企业家目前并没有失去出境的自由。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_beijing_shenzhen_fake_markets" target="bbc-mirror">秀水街罗湖城名列美国“恶名市场”名单</a>
+</h2>
+<p>美国贸易代表办公室公布了2015年全球“恶名市场”名单，指控33个实体或网上商店危害美国知识产权与经济，其中中国占了5个。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151218_vid_beijing_smog" target="bbc-mirror">视频：北京又启动雾霾红色预警</a>
+</h2>
+<p>中国官方媒体说，这一波雾霾将比上周的更严重。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_china_thai_rmb" target="bbc-mirror">中国把泰国纳入境外人民币资本投资计划</a>
 </h2>
 <p>中国人民银行有关负责人说，把RQFII计划扩大到泰国，是两国在金融领域深化合作的重要体现，有利于促进双边贸易和投资的便利化。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/12/151217_twletters_election_manifesto" target="bbc-mirror">台湾来鸿：吵房、吵地、没吵政策的大选</a>
-</h2>
-<p>直到目前为止，台湾2016年总统大选蓝绿候选人互相叫阵的是谁炒了房产、谁炒了那块土地…………</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_france_lagarde_trial" target="bbc-mirror">IMF总裁拉加德涉法“渎职”案被法庭传唤</a>
-</h2>
-<p>法国一家法院传唤国际货币基金组织（IMF）总裁拉加德接受质询，她被指控在一起具争议的富商获赔款案件中“失职”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151217_football_chelsea_mourinho" target="bbc-mirror">切尔西主教练穆里尼奥遭解雇</a>
-</h2>
-<p>虽然切尔西顺利进入欧冠联赛的16强，但作为英超的卫冕冠军队，切尔西目前已经在16轮的联赛中输了9场。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
