@@ -20,6 +20,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://freeweibo.com/weibo/3921297304385659" target="freeweibo-mirror">//@Ming_the_Great_大明:愚蠢和谎言之中</a>
+</h2>
+<p>//@Ming_the_Great_大明:愚蠢和谎言之中<br><br>RE: 上海雾霾的根子不在上海，北京雾霾的源头也不在北京，这是小孩子都知道的简浅道理，可上海市政府居然要收上海企业的治霾费，有用吗！北京的市长大人更是发毒誓治理不了提头来见。这些现象其实都反映出公共治理的水平相当落后，官员们看问题想问题的水平很低下。整天让这些人管着，宛如沐浴在愚蠢之中。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3921278752284158" target="freeweibo-mirror">我是懦夫，我转发//@马上的仟毛:中国人权状况的进步，90%…</a>
 </h2>
 <p>我是懦夫，我转发//@马上的仟毛:中国人权状况的进步，90%的功劳来自美欧澳日等文明世界的NGO、议会、政府、媒体对中共施加的压力；9%来自正在牢里或正在通向牢房路上的勇士们和义人们；1%来自我们懦夫的转发。</p>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3920964746132767" target="freeweibo-mirror">//@二子他爹2006:转发微博</a>
 </h2>
 <p>//@二子他爹2006:转发微博<br><br>RE: 抓了之后再找证据，一个罪名不成立，就换一个再找。反正总会找一个罪名给你定罪，证明我抓人的正确性。在此期间，不经审判，长期羁押。我不懂法律，但也知道，这样做，绝对违法法治精神。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3920963403770371" target="freeweibo-mirror">此分析靠谱！</a>
-</h2>
-<p>此分析靠谱！<br><img src="http://ww1.sinaimg.cn/large/c6477a12gw1ez2djd88hhj20hs0fxq58.jpg"></p>
 <p>
 	<small> ============== 1天前</small>
 </p>
