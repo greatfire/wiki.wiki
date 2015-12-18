@@ -21,7 +21,7 @@
 </h2>
 <p>台湾三大政党终于就2016台湾大选电视辩论与有关媒体达成协议。12月26日先举行副总统辩论，12月27日举行首场总统辩论，1月2日再举办第二场总统辩论。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_rwandans_vote" target="bbc-mirror">卢旺达就允许总统卡加梅第三次连任举行公投</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>英国首相大卫·卡梅伦表示，欧盟峰会的改革谈判已“大有进展”，但重新商讨英国的欧盟成员国身份仍然“非常困难”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_bernadino_gunman_friend_charge" target="bbc-mirror">加州枪击案：枪手朋友因合谋策划被起诉</a>
 </h2>
