@@ -21,7 +21,7 @@
 </h2>
 <p>主持会议的美国国务卿克里说，决议向有关各方发出一个明确的信息，现在是结束叙利亚杀戮的时候了。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_us_china_sea_b52" target="bbc-mirror">美称调查B52误入南海中国人造岛礁空域</a>
 </h2>
