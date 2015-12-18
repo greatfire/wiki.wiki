@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_tw_election_tv_dabate_date" target="bbc-mirror">台湾主要政党敲定大选电视辩论日期</a>
+</h2>
+<p>台湾三大政党终于就2016台湾大选电视辩论与有关媒体达成协议。12月26日先举行副总统辩论，12月27日举行首场总统辩论，1月2日再举办第二场总统辩论。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_rwandans_vote" target="bbc-mirror">卢旺达就允许总统卡加梅第三次连任举行公投</a>
 </h2>
 <p>如果卡加梅成功连任，他的总统任期将持续到2034年。预料，绝大多数卢旺达人会投票支持修改宪法。</p>
@@ -57,13 +63,13 @@
 </h2>
 <p>孩子执迷游戏，家长头痛不已。玩物丧志？虚度光阴？在韩国，游戏玩大了，同样可以成为职业选择：通往荣耀和财富的人生之路。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151218_press_1st_chain_us_arms" target="bbc-mirror">英媒：武装离岛锁东海 制裁美企干打雷</a>
 </h2>
 <p>英媒18日中国相关报道主要有：日本武装离岛强化第一岛链；中国欲制裁军售台湾美企……</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_hongkong_stephen_chan_conviction" target="bbc-mirror">香港无线电视前总经理陈志云收受利益罪成</a>
 </h2>
@@ -99,13 +105,13 @@
 </h2>
 <p>中国在浙江乌镇举办第二届世界互联网大会，BBC记者沙磊（John Sudworth）一探中国互联网防火墙背后的现实世界。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_hongkong_copyright_ordinance_filibuster" target="bbc-mirror">香港版权条例：议员“拉布”致草案延后</a>
 </h2>
 <p>在香港引起极大争议的版权条例修订草案，在立法会泛民派议员进行“拉布”之下，审议将会顺延至2016年1月。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151218_uk_eu_talks" target="bbc-mirror">欧盟峰会：卡梅伦称改革谈判“大有进展”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_un_is_finance_curb" target="bbc-mirror">联合国通过决议努力切断IS资金来源</a>
 </h2>
 <p>会议通过的决议敦促世界各国“采取有力的和决定性的措施”，包括防止石油和文物走私的措施，以切断IS的资金来源。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_taiwan_us_rates" target="bbc-mirror">美联储加息后 台湾央行“逆势”降息</a>
-</h2>
-<p>在美联储宣布近10年来首次加息的第二天，台湾中央银行突然宣布再调降利率0.125%，并从周五（18日）生效。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
