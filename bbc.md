@@ -45,7 +45,7 @@
 </h2>
 <p>圣诞节将至，英国王室发布威廉王子一家四口的全家福照片，同时宣布，小王子乔治将明年一月将正式上幼儿园。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_australia_airport_bishop" target="bbc-mirror">机场员工“针对”澳外长安检差点丢饭碗</a>
 </h2>
@@ -105,19 +105,19 @@
 </h2>
 <p>库尔德武装在盟国空中打击支援下打退了“伊斯兰国”武装过去五个月来在伊拉克发动的最大攻势。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_fosun_guo_guangchang_new_york" target="bbc-mirror">复星集团董事长郭广昌现身纽约</a>
 </h2>
 <p>这表明，无论上周郭广昌因何“失联”，这名被称为“中国巴菲特”的民营企业家目前并没有失去出境的自由。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_beijing_shenzhen_fake_markets" target="bbc-mirror">秀水街罗湖城名列美国“恶名市场”名单</a>
 </h2>
 <p>美国贸易代表办公室公布了2015年全球“恶名市场”名单，指控33个实体或网上商店危害美国知识产权与经济，其中中国占了5个。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151218_vid_beijing_smog" target="bbc-mirror">视频：北京又启动雾霾红色预警</a>
 </h2>
