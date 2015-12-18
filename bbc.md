@@ -39,7 +39,7 @@
 </h2>
 <p>美国圣贝纳迪诺郡枪击案其中一名凶手塞义德·法鲁克的朋友，过去曾两次合谋策划对大学发动袭击。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_hungary_history_trial" target="bbc-mirror">曾血腥镇压起义 匈前共党高官被减刑</a>
 </h2>
