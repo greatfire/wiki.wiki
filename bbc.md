@@ -21,7 +21,7 @@
 </h2>
 <p>匈牙利布达佩斯法院对年迈体衰的前共党高官比斯库“战争罪”重审，并宣布对其减刑。 他被控“积极参与”暴力镇压1956年人民起义。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_un_is_finance_curb" target="bbc-mirror">联合国通过决议努力切断IS资金来源</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>法国一家法院传唤国际货币基金组织（IMF）总裁拉加德接受质询，她被指控在一起具争议的富商获赔款案件中“失职”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151217_football_chelsea_mourinho" target="bbc-mirror">切尔西主教练穆里尼奥遭解雇</a>
 </h2>
