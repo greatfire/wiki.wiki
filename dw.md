@@ -222,7 +222,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HPY3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联大通过决议 谴责朝鲜、伊朗侵犯人权</a>
 </h2>
