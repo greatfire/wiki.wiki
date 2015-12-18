@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_china_navy_drill" target="bbc-mirror">中国三舰队在南海举行“对抗演习”</a>
+</h2>
+<p>中国海军三大舰队派出驱护舰、潜艇、预警机、战斗机等多型兵力，在南海数千公里海域展开一场实战化多课目对抗演练。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151218_uk_prince_george_nursery" target="bbc-mirror">威廉王子最新全家福 乔治将上幼儿园</a>
 </h2>
 <p>圣诞节将至，英国王室发布威廉王子一家四口的全家福照片，同时宣布，小王子乔治将明年一月将正式上幼儿园。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151218_britain_focus_mars" target="bbc-mirror">漫话英伦：往火星寄封信要多少钱？</a>
 </h2>
 <p>皇家邮政能推算出往火星寄一封信的花费，童真和好奇心却是无价的。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151218_chelsea_mourniho_comment" target="bbc-mirror">切尔西技术总监：解雇穆里尼奥不能怪球员</a>
-</h2>
-<p>刚刚解雇主教练的英超俱乐部切尔西技术总监表示，穆里尼奥离开的原因是他和球员之间“显而易见的不和”。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
