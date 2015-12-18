@@ -21,7 +21,7 @@
 </h2>
 <p>英国人罗伯特·菲德勒十几年前在稻草堆中兴建了他宏伟的堡垒，法庭勒令他拆掉。他邀请BBC记者进内看看他的违章经营的房子。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_tw_election_tv_dabate_date" target="bbc-mirror">台湾主要政党敲定大选电视辩论日期</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>如果卡加梅成功连任，他的总统任期将持续到2034年。预料，绝大多数卢旺达人会投票支持修改宪法。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151218_coc_china_education_system" target="bbc-mirror">大家谈中国：别让社会雾霾成为心上阴影</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>刚刚解雇主教练的英超俱乐部切尔西技术总监表示，穆里尼奥离开的原因是他和球员之间“显而易见的不和”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151218_uk_immigration_cap" target="bbc-mirror">英议员：移民配额限制起了“反作用”</a>
 </h2>
