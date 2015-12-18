@@ -27,19 +27,19 @@
 </h2>
 <p>库尔德武装在盟国空中打击支援下打退了“伊斯兰国”武装过去五个月来在伊拉克发动的最大攻势。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_fosun_guo_guangchang_new_york" target="bbc-mirror">复星集团董事长郭广昌现身纽约</a>
 </h2>
 <p>这表明，无论上周郭广昌因何“失联”，这名被称为“中国巴菲特”的民营企业家目前并没有失去出境的自由。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_beijing_shenzhen_fake_markets" target="bbc-mirror">秀水街罗湖城名列美国“恶名市场”名单</a>
 </h2>
 <p>美国贸易代表办公室公布了2015年全球“恶名市场”名单，指控33个实体或网上商店危害美国知识产权与经济，其中中国占了5个。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151218_vid_beijing_smog" target="bbc-mirror">视频：北京又启动雾霾红色预警</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>时隔一个多星期后，北京市当局周五（12月18日）再次发出空气污染红色预警，预计此次雾霾可能比上一次严重。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_china_blog_wic" target="bbc-mirror">中国博客：互联网大会的“美好”与寒冷</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>美国圣贝纳迪诺郡枪击案其中一名凶手塞义德·法鲁克的朋友，过去曾两次合谋策划对大学发动袭击。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_hungary_history_trial" target="bbc-mirror">曾血腥镇压起义 匈前共党高官被减刑</a>
 </h2>
