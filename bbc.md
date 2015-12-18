@@ -57,7 +57,7 @@
 </h2>
 <p>会议通过的决议敦促世界各国“采取有力的和决定性的措施”，包括防止石油和文物走私的措施，以切断IS的资金来源。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_taiwan_us_rates" target="bbc-mirror">美联储加息后 台湾央行“逆势”降息</a>
 </h2>
