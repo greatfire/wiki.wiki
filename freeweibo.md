@@ -36,7 +36,7 @@
 </h2>
 <p>SPAM 以为是乌克兰进驻。[汗]<br><br>RE: 乌镇进驻两个师部队，外加公安特警等，四万军警布放。图一、持枪特警守衞出入乌镇公路口。图二、四名巡逻的大妈（以前叫“小脚侦缉队”，现在叫“红袖章巡逻队”）守候在一名写稿的记者后。<br><img src="http://ww4.sinaimg.cn/large/51c21d10gw1ez3rqizi8ej20hs0buwfq.jpg"></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3921400563465878" target="freeweibo-mirror">乌镇进驻两个师部队，外加公安特警等，四万军警布放。图一、持枪…</a>
 </h2>
@@ -60,7 +60,7 @@
 </h2>
 <p>SPAM 立此为证<br><br>RE: 据说谷歌正在疯狂删除这张照片，被删前速看！<br><img src="http://ww4.sinaimg.cn/large/005WsXuHgw1ez2o5cxplfj30c80gdwgk.jpg"></p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3921330946518499" target="freeweibo-mirror">SPAM //@胡杨麟:浦志强去过日本4次，除了一次正好靖国…</a>
 </h2>
