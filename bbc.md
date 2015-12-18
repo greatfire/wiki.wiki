@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_australia_airport_bishop" target="bbc-mirror">机场员工“针对”澳外长安检差点丢饭碗</a>
+</h2>
+<p>对澳大利亚外长毕晓普做拍身检查的工作人员在遭停职后又恢复了职务，但下令进行检查的更高级的一位官员被撤职。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151218_business_tech_alibaba_web_control" target="bbc-mirror">马云：互联网需要更多政府管治</a>
 </h2>
 <p>中国网商巨头阿里巴巴创始人马云在乌镇世界互联网大会闭幕时呼吁各国加强互联网管治。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>随着互联网信息时代的发展，功利在不经意间逐渐成为当今社会主流。但我们社会发展需要更多“精致”的理性思考者，他们敢担当、明事理、有责任感。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_is_attack" target="bbc-mirror">“伊斯兰国”武装发动的重大攻势遭挫败</a>
 </h2>
@@ -123,17 +129,11 @@
 </h2>
 <p>皇家邮政能推算出往火星寄一封信的花费，童真和好奇心却是无价的。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151218_chelsea_mourniho_comment" target="bbc-mirror">切尔西技术总监：解雇穆里尼奥不能怪球员</a>
 </h2>
 <p>刚刚解雇主教练的英超俱乐部切尔西技术总监表示，穆里尼奥离开的原因是他和球员之间“显而易见的不和”。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151218_uk_immigration_cap" target="bbc-mirror">英议员：移民配额限制起了“反作用”</a>
-</h2>
-<p>英国内政部官员称，英国政府的移民配额限制并未对限制移民起到任何作用。但“却可能给英国的国家医疗保健制度（NHS）系统带来危机。”</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
