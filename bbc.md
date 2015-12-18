@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_hongkong_copyright_ordinance_filibuster" target="bbc-mirror">香港版权条例：议员“拉布”致草案延后</a>
+</h2>
+<p>在香港引起极大争议的版权条例修订草案，在立法会泛民派议员进行“拉布”之下，审议将会顺延至2016年1月。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151218_uk_eu_talks" target="bbc-mirror">欧盟峰会：卡梅伦称改革谈判“大有进展”</a>
 </h2>
 <p>英国首相大卫·卡梅伦表示，欧盟峰会的改革谈判已“大有进展”，但重新商讨英国的欧盟成员国身份仍然“非常困难”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151217_coc_shanghai_air_pollution_fee" target="bbc-mirror">大家谈中国：开征“雾霾费”离对症下药尚远</a>
 </h2>
 <p>雾霾天来袭，对民众生活产生的影响可谓是方方面面的，雾霾治理工作做得怎么样自然格外受到关注。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_cameron_eu" target="bbc-mirror">欧盟在讨论卡梅伦改革建议前发出警告</a>
-</h2>
-<p>欧盟两位最资深的领导人对英国首相卡梅伦所提出的欧盟改革要求表示怀疑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
