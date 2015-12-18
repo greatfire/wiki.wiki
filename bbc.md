@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_rwandans_vote" target="bbc-mirror">卢旺达就允许总统卡加梅第三次连任举行公投</a>
+</h2>
+<p>如果卡加梅成功连任，他的总统任期将持续到2034年。预料，绝大多数卢旺达人会投票支持修改宪法。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151218_coc_china_education_system" target="bbc-mirror">大家谈中国：别让社会雾霾成为心上阴影</a>
 </h2>
 <p>随着互联网信息时代的发展，功利在不经意间逐渐成为当今社会主流。但我们社会发展需要更多“精致”的理性思考者，他们敢担当、明事理、有责任感。</p>
@@ -50,6 +56,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151218_fooc_skorea_game_players" target="bbc-mirror">记者来鸿：韩国—玩好游戏挣大钱</a>
 </h2>
 <p>孩子执迷游戏，家长头痛不已。玩物丧志？虚度光阴？在韩国，游戏玩大了，同样可以成为职业选择：通往荣耀和财富的人生之路。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151218_press_1st_chain_us_arms" target="bbc-mirror">英媒：武装离岛锁东海 制裁美企干打雷</a>
+</h2>
+<p>英媒18日中国相关报道主要有：日本武装离岛强化第一岛链；中国欲制裁军售台湾美企……</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_taiwan_us_rates" target="bbc-mirror">美联储加息后 台湾央行“逆势”降息</a>
 </h2>
 <p>在美联储宣布近10年来首次加息的第二天，台湾中央银行突然宣布再调降利率0.125%，并从周五（18日）生效。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_fifa_swiss_bank_accounts" target="bbc-mirror">FIFA丑闻：瑞士50个银行账户遭冻结</a>
-</h2>
-<p>瑞士10家银行的50个据信同国际足联有关的账户被冻结。瑞士司法部说，美国官员认为涉及腐败行为的资金曾出入于这些账户。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151217_uk_china_reporters" target="bbc-mirror">英国批评中国粗暴对待英外交官和记者</a>
-</h2>
-<p>英国官员和记者在试图旁听和报道中国知名维权律师浦志强在北京受审时遭到粗暴推搡，英国方面就此罕见地批评了中国当局。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
