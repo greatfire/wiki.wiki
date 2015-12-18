@@ -27,7 +27,7 @@
 </h2>
 <p>孩子执迷游戏，家长头痛不已。玩物丧志？虚度光阴？在韩国，游戏玩大了，同样可以成为职业选择：通往荣耀和财富的人生之路。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_hongkong_stephen_chan_conviction" target="bbc-mirror">香港无线电视前总经理陈志云收受利益罪成</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>中国在浙江乌镇举办第二届世界互联网大会，BBC记者沙磊（John Sudworth）一探中国互联网防火墙背后的现实世界。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_hongkong_copyright_ordinance_filibuster" target="bbc-mirror">香港版权条例：议员“拉布”致草案延后</a>
 </h2>
 <p>在香港引起极大争议的版权条例修订草案，在立法会泛民派议员进行“拉布”之下，审议将会顺延至2016年1月。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151218_uk_eu_talks" target="bbc-mirror">欧盟峰会：卡梅伦称改革谈判“大有进展”</a>
 </h2>
