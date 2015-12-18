@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HPVL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国表示要改革  各国态度不一样</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在布鲁塞尔召开的
+<a href="http://dw.com/zh/%E5%88%86%E8%A3%82%E7%9A%84%E5%B3%B0%E4%BC%9A/a-18925637">欧盟峰会</a>
+上，除了非法移民问题之外，"Brexit"，即：英国退出欧盟，也是受人关注的一个焦点话题。</p>
+<p>
+英国首相卡梅伦在欧盟峰会上提出了改革英国与欧盟关系的方案，致力于明年2月峰会达成避免英国脱离欧盟的协议。他早前在大选时曾许诺，若胜选，他将安排至迟于2017年底前在英国举行有关是否继续留在欧盟内的全民公投，由公民决定，英国是否应继续保留欧盟成员身份。</p>
+<p>
+在周四与欧盟各国代表共进晚餐后，卡梅伦向媒体表示"有一条明年二月能够达成共识的道路"。</p>
+<p>
+德国总理默克尔对改革方案表达了谨慎的态度，表示有意愿倾听伦敦的担忧，但有一些原则，如英国希望得到改革的欧盟自由流动原则，无法进行更改。她说："我们明确表示，我们愿意作出让步，但这是在我们始终维护欧洲核心原则的基础上，包括维护自由流动和非歧视原则。</p>
+<p>
+法国总统奥朗德的态度更为直接，他表示，英国在欧盟寻求特权的要求"不可接受"，他说："修改创立欧盟时做出的规定，这是不能接受的。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18925955/18925081" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18925081_404,00.jpg" alt="Belgien EU Gipfel in Brüssel - David Cameron" title="2017年底，英国将举行全民公投，决定是否退出欧盟。"></a>
+<p>2017年底，英国将举行全民公投，决定是否退出欧盟。</p>
+</div>
+<p>卡梅伦提出的四年内禁止欧盟因民申领社会福利的要求尤其具有争议。欧盟与英国进行谈判，旨在将英国留在欧盟区。</p>
+<p>
+欧盟议会主席舒尔茨（Martin Schulz）表示，让欧盟公民等待四年才能拿到社保是不可行的，他说："卡梅伦必须与欧盟进行妥协。实际上，我们没有提出这个公投，而是他想就此进行讨论。"</p>
+<p>
+对大多数欧盟国家来说，持续不断的难民危机是当前最重要的话题。与会者在联合声明中发出呼吁，坚持落实在会议十月上作出的决定。奥地利法伊曼（Werner Feymann）批评表示，计划的实施过于缓慢。一个具有约束力的难民分摊机制依然没有建成。</p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HPRY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民儿童照片获Unicef年度摄影奖</a>
 </h2>
 <p>
@@ -862,64 +895,6 @@ rechts
 11月，美国的盟友日本和澳大利亚在悉尼发表共同文件，"强烈反对以恐吓、强制以及行使武力等手段提出领土和领海主张"，并要求停止在南中国海大规模填海造礁、进行建设以及将其用作军事用途。</p>
 
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HO3N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大赦国际指责土耳其遣返难民</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）人权组织"大赦国际"发表报告指出，过去数月来土耳其扣押了数百名难民并将其遣返叙利亚或伊拉克。此外，自今年9月同欧盟谈判难民行动计划以来，土耳其在其西部边境也扣留了数百名难民，并把他们送到1000多公里以外的南部和东部港口。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%86%85%E6%94%BF%E9%83%A8%E9%95%BF%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91%E5%AD%98%E5%9C%A8%E5%8F%AF%E8%83%BD%E6%80%A7/a-18914889" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德内政部长：遣返难民存在可能性</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国内政部长德迈齐埃表示，不排除未来在边境处遣返难民的可能性。下周一，基民盟将举行党代会，难民政策将是中心议题。 (13.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E6%89%A3%E7%95%99%E5%8D%83%E4%BD%99%E9%9A%BE%E6%B0%91/a-18885775" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其扣留千余难民</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>这是一次性行动？或是土耳其开始动真格的？总之，同欧盟签署协定的第二天，土耳其警方在沿海城市艾瓦哲克（Ayvacik）扣留了1300名试图前往希腊的难民。 (30.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E5%9C%9F%E5%B3%B0%E4%BC%9A%E9%98%BB%E6%AD%A2%E9%9A%BE%E6%B0%91%E6%BD%AE%E4%B8%8E%E6%8F%90%E4%BE%9B%E7%8E%B0%E9%87%91%E5%85%8D%E7%AD%BE%E5%BE%85%E9%81%87/a-18883149" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧土峰会：阻止难民潮与提供现金、免签待遇</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周日土耳其总理前往布鲁塞尔同欧盟国家领导人举行峰会并签署一个行动计划。为解决难民潮问题，欧盟将向土耳其提供30亿欧元的紧急援助和对申根国家免签入境，以及重新启动搁置已久的土耳其入盟谈判。 (29.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-大赦国际难民问题专家朱迪特（Wiebke Judith）总结道，土耳其让难民做出抉择：要么接受监禁，前途渺茫；要么回到叙利亚或伊拉克。她说，土耳其此种做法明确违反国际法。</p>
-<p>
-有难民告知大赦国际，关押期间同外界完全失联。</p>
-<p>
-大赦国际的工作人员还发现，扣留中心使用的床以及其他家具，是使用欧盟资金购置的。朱迪特表示，"欧盟资助土耳其建立扣留中心，这一消息令人震惊。"</p>
-<p>
-欧盟驻安卡拉代表也证实，按照土欧协定原本计划修建6处难民收容所，"现在全成了扣留中心"。</p>
-<p>
-土耳其政府对此表示，没有对难民规定居住地点；只有极少数有犯罪行为的难民会被扣留。</p>
-<p>
-目前进入土耳其的难民人数已超过200万。欧盟同土耳其就安置难民制定了一份行动计划。</p>
-<p>
-奥地利总理法伊曼（Werner Faymann）对德国《世界报》表示，如果土耳其同欧盟的边界保护真的奏效，从土耳其进入欧盟的难民明显减少，在这一情况下，欧盟应该以合法途径从土耳其那里接收4万至5万难民。</p>
-<p>
-他表示，这一选项的前提是，土耳其和希腊之间的边防护卫真正奏效。"要保证以下情形不会发生，即逃往欧洲的难民潮还在继续，而同时欧盟又从土耳其那里接收新的难民。"</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
