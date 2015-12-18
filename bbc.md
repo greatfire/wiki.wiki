@@ -69,7 +69,7 @@
 </h2>
 <p>刚刚解雇主教练的英超俱乐部切尔西技术总监表示，穆里尼奥离开的原因是他和球员之间“显而易见的不和”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151218_uk_immigration_cap" target="bbc-mirror">英议员：移民配额限制起了“反作用”</a>
 </h2>
