@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151218_business_tech_alibaba_web_control" target="bbc-mirror">马云：互联网需要更多政府管治</a>
+</h2>
+<p>中国网商巨头阿里巴巴创始人马云在乌镇世界互联网大会闭幕时呼吁各国加强互联网管治。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_apple_pay_china" target="bbc-mirror">苹果公司将在中国推出Apple Pay</a>
 </h2>
 <p>中国银联与美国苹果公司宣布合作，从2016年起在中国大陆推出Apple新的付款方式Apple Pay。</p>
@@ -130,12 +136,6 @@
 <p>时隔一个多星期后，北京市当局周五（12月18日）再次发出空气污染红色预警，预计此次雾霾可能比上一次严重。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_china_blog_wic" target="bbc-mirror">中国博客：互联网大会的“美好”与寒冷</a>
-</h2>
-<p>中国在浙江乌镇举办第二届世界互联网大会，BBC记者沙磊（John Sudworth）一探中国互联网防火墙背后的现实世界。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
