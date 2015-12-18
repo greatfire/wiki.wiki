@@ -39,7 +39,7 @@
 </h2>
 <p>瑞士10家银行的50个据信同国际足联有关的账户被冻结。瑞士司法部说，美国官员认为涉及腐败行为的资金曾出入于这些账户。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151217_uk_china_reporters" target="bbc-mirror">英国批评中国粗暴对待英外交官和记者</a>
 </h2>
