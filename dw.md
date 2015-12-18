@@ -60,7 +60,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQ2S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港版权法"拉布"战　三天会议花12小时点人数</a>
 </h2>
@@ -336,7 +336,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HPRY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民儿童照片获Unicef年度摄影奖</a>
 </h2>
