@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_un_syria_resolution" target="bbc-mirror">联合国安理会通过叙利亚和平进程决议</a>
+</h2>
+<p>主持会议的美国国务卿克里说，决议向有关各方发出一个明确的信息，现在是结束叙利亚杀戮的时候了。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_us_china_sea_b52" target="bbc-mirror">美称调查B52误入南海中国人造岛礁空域</a>
 </h2>
 <p>美国媒体引述五角大楼说，美军一架B-52轰炸机上周在南海错误进入中国人工岛礁2海里范围内，将对此事开展调查。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151218_vid_beijing_smog" target="bbc-mirror">视频：北京市民谈论雾霾红色预警</a>
 </h2>
 <p>中国官方媒体说，这一波雾霾将比上周的更严重。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151218_fooc_skorea_game_players" target="bbc-mirror">记者来鸿：韩国—玩好游戏挣大钱</a>
-</h2>
-<p>孩子执迷游戏，家长头痛不已。玩物丧志？虚度光阴？在韩国，游戏玩大了，同样可以成为职业选择：通往荣耀和财富的人生之路。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
