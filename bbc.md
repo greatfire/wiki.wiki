@@ -33,7 +33,7 @@
 </h2>
 <p>英国媒体报道，中国房地产大亨、中国首富王健林投巨资在伦敦“富人街”买下一处豪宅。据悉，他计划花费5000万英镑进行装修。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_japan_china_defence" target="bbc-mirror">日本强化东海岛链防御 制衡中国海军</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>台湾三大政党终于就2016台湾大选电视辩论与有关媒体达成协议。12月26日先举行副总统辩论，12月27日举行首场总统辩论，1月2日再举办第二场总统辩论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_rwandans_vote" target="bbc-mirror">卢旺达就允许总统卡加梅第三次连任举行公投</a>
 </h2>
