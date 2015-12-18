@@ -81,7 +81,7 @@
 </h2>
 <p>日本《产经新闻》前首尔支局长加藤达也，撰写文章就世越号船难质疑韩国总统朴槿惠，遭控告毁损名誉一案，韩国法院16日一审宣判无罪。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_japan_indonesia_schina-sea" target="bbc-mirror">日本与印尼提升国防合作应对南海问题</a>
 </h2>
