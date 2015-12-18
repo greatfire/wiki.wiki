@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151218_coc_china_education_system" target="bbc-mirror">大家谈中国：别让社会雾霾成为心上阴影</a>
+</h2>
+<p>随着互联网信息时代的发展，功利在不经意间逐渐成为当今社会主流。但我们社会发展需要更多“精致”的理性思考者，他们敢担当、明事理、有责任感。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_is_attack" target="bbc-mirror">“伊斯兰国”武装发动的重大攻势遭挫败</a>
 </h2>
 <p>库尔德武装在盟国空中打击支援下打退了“伊斯兰国”武装过去五个月来在伊拉克发动的最大攻势。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>中国官方媒体说，这一波雾霾将比上周的更严重。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151218_fooc_skorea_game_players" target="bbc-mirror">记者来鸿：韩国—玩好游戏挣大钱</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>英国内政部官员称，英国政府的移民配额限制并未对限制移民起到任何作用。但“却可能给英国的国家医疗保健制度（NHS）系统带来危机。”</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_china_smog_2nd_red_alert" target="bbc-mirror">北京第二次发出空气污染红色预警</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151217_uk_china_reporters" target="bbc-mirror">英国批评中国粗暴对待英外交官和记者</a>
 </h2>
 <p>英国官员和记者在试图旁听和报道中国知名维权律师浦志强在北京受审时遭到粗暴推搡，英国方面就此罕见地批评了中国当局。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_china_thai_rmb" target="bbc-mirror">中国把泰国纳入境外人民币资本投资计划</a>
-</h2>
-<p>中国人民银行有关负责人说，把RQFII计划扩大到泰国，是两国在金融领域深化合作的重要体现，有利于促进双边贸易和投资的便利化。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
