@@ -117,13 +117,13 @@
 </h2>
 <p>中国官方媒体说，这一波雾霾将比上周的更严重。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151218_vid_beijing_smog" target="bbc-mirror">视频：北京市民谈论雾霾红色预警</a>
 </h2>
 <p>中国官方媒体说，这一波雾霾将比上周的更严重。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151218_fooc_skorea_game_players" target="bbc-mirror">记者来鸿：韩国—玩好游戏挣大钱</a>
 </h2>
