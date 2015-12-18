@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151218_uk_eu_talks" target="bbc-mirror">欧盟峰会：卡梅伦称改革谈判“大有进展”</a>
+</h2>
+<p>英国首相大卫·卡梅伦表示，欧盟峰会的改革谈判已“大有进展”，但重新商讨英国的欧盟成员国身份仍然“非常困难”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_bernadino_gunman_friend_charge" target="bbc-mirror">加州枪击案：枪手朋友因合谋策划被起诉</a>
+</h2>
+<p>美国圣贝纳迪诺郡枪击案其中一名凶手塞义德·法鲁克的朋友，过去曾两次合谋策划对大学发动袭击。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_hungary_history_trial" target="bbc-mirror">曾血腥镇压起义 匈前共党高官被减刑</a>
 </h2>
 <p>匈牙利布达佩斯法院对年迈体衰的前共党高官比斯库“战争罪”重审，并宣布对其减刑。 他被控“积极参与”暴力镇压1956年人民起义。</p>
@@ -51,7 +63,7 @@
 </h2>
 <p>中国人民银行有关负责人说，把RQFII计划扩大到泰国，是两国在金融领域深化合作的重要体现，有利于促进双边贸易和投资的便利化。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/12/151217_twletters_election_manifesto" target="bbc-mirror">台湾来鸿：吵房、吵地、没吵政策的大选</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_cameron_eu" target="bbc-mirror">欧盟在讨论卡梅伦改革建议前发出警告</a>
 </h2>
 <p>欧盟两位最资深的领导人对英国首相卡梅伦所提出的欧盟改革要求表示怀疑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_cameron_eu" target="bbc-mirror">欧盟公投：卡梅伦的福利计划面临挑战</a>
-</h2>
-<p>英国首相卡梅伦将试图说服参加峰会的欧盟领导人接受他关于欧盟移民在英国福利限制的计划。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151217_fifa_club_world_cup_semi_final" target="bbc-mirror">世俱杯：巴塞罗那三球净胜广州恒大进决赛</a>
-</h2>
-<p>在梅西缺阵的情况下，欧洲三冠王凭借苏亚雷斯的帽子戏法，以3比0击败亚冠冠军广州恒大。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
