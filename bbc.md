@@ -21,7 +21,7 @@
 </h2>
 <p>这表明，无论上周郭广昌因何“失联”，这名被称为“中国巴菲特”的民营企业家目前并没有失去出境的自由。</p>
 <p>
-	<small> ============== 7分钟前</small>
+	<small> ============== 12分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151218_fooc_skorea_game_players" target="bbc-mirror">记者来鸿：韩国—玩好游戏挣大钱</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>皇家邮政能推算出往火星寄一封信的花费，童真和好奇心却是无价的。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151218_chelsea_mourniho_comment" target="bbc-mirror">切尔西技术总监：解雇穆里尼奥不能怪球员</a>
 </h2>
