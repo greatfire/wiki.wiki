@@ -21,11 +21,17 @@
 </h2>
 <p>这表明，无论上周郭广昌因何“失联”，这名被称为“中国巴菲特”的民营企业家目前并没有失去出境的自由。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151218_fooc_skorea_game_players" target="bbc-mirror">记者来鸿：韩国—玩好游戏挣大钱</a>
 </h2>
 <p>孩子执迷游戏，家长头痛不已。玩物丧志？虚度光阴？在韩国，游戏玩大了，同样可以成为职业选择：通往荣耀和财富的人生之路。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_hongkong_stephen_chan_conviction" target="bbc-mirror">香港无线电视前总经理陈志云收受利益罪成</a>
+</h2>
+<p>香港无线电视业务前总经理陈志云与其前助手丛培昆周五（12月18日）被判串谋使代理人收受利益罪成，两人各判罚款8.4万元及2.8万元。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151217_football_chelsea_mourinho" target="bbc-mirror">切尔西主教练穆里尼奥遭解雇</a>
 </h2>
 <p>虽然切尔西顺利进入欧冠联赛的16强，但作为英超的卫冕冠军队，切尔西目前已经在16轮的联赛中输了9场。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151217_cancer_down_to_environment" target="bbc-mirror">研究：癌症不仅是“倒霉”而与环境有关</a>
-</h2>
-<p>一项研究显示，癌症不是因为“运气不好”，而是主要与环境因素有关。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
