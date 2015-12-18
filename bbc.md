@@ -51,7 +51,7 @@
 </h2>
 <p>中国人民银行有关负责人说，把RQFII计划扩大到泰国，是两国在金融领域深化合作的重要体现，有利于促进双边贸易和投资的便利化。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/12/151217_twletters_election_manifesto" target="bbc-mirror">台湾来鸿：吵房、吵地、没吵政策的大选</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>印尼外长蕾特诺和国防部长里亚米扎尔德周四访日，出席两国外交、国防部长二加二磋商，日方出席的是外相岸田文雄和防卫大臣中谷元。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151217_vid_chinese_internet" target="bbc-mirror">视频：中国的“网络主权“是什么意思？</a>
 </h2>
