@@ -57,7 +57,7 @@
 </h2>
 <p>直到目前为止，台湾2016年总统大选蓝绿候选人互相叫阵的是谁炒了房产、谁炒了那块土地…………</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_france_lagarde_trial" target="bbc-mirror">IMF总裁拉加德涉法“渎职”案被法庭传唤</a>
 </h2>
