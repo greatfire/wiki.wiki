@@ -27,7 +27,7 @@
 </h2>
 <p>日本军方与政府消息人士说，日本正在强化东海岛链，以制衡中国海军，阻止其主导西太平洋。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_china_navy_drill" target="bbc-mirror">中国三舰队在南海举行“对抗演习”</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>中国网商巨头阿里巴巴创始人马云在乌镇世界互联网大会闭幕时呼吁各国加强互联网管治。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_apple_pay_china" target="bbc-mirror">苹果公司将在中国推出Apple Pay</a>
 </h2>
 <p>中国银联与美国苹果公司宣布合作，从2016年起在中国大陆推出Apple新的付款方式Apple Pay。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151218_vid_fldler_castle_r" target="bbc-mirror">视频：走进菲德勒的违章堡垒</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>中国官方媒体说，这一波雾霾将比上周的更严重。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151218_vid_beijing_smog" target="bbc-mirror">视频：北京市民谈论雾霾红色预警</a>
 </h2>
 <p>中国官方媒体说，这一波雾霾将比上周的更严重。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151218_fooc_skorea_game_players" target="bbc-mirror">记者来鸿：韩国—玩好游戏挣大钱</a>
 </h2>
