@@ -51,7 +51,7 @@
 </h2>
 <p>中国人民银行有关负责人说，把RQFII计划扩大到泰国，是两国在金融领域深化合作的重要体现，有利于促进双边贸易和投资的便利化。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/12/151217_twletters_election_manifesto" target="bbc-mirror">台湾来鸿：吵房、吵地、没吵政策的大选</a>
 </h2>
