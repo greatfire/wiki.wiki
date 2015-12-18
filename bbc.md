@@ -21,7 +21,7 @@
 </h2>
 <p>英国人罗伯特·菲德勒十几年前在稻草堆中兴建了他宏伟的堡垒，法庭勒令他拆掉。他邀请BBC记者进内看看他的违章经营的房子。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_tw_election_tv_dabate_date" target="bbc-mirror">台湾主要政党敲定大选电视辩论日期</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>香港无线电视业务前总经理陈志云与其前助手丛培昆周五（12月18日）被判串谋使代理人收受利益罪成，两人各判罚款8.4万元及2.8万元。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151218_britain_focus_mars" target="bbc-mirror">漫话英伦：往火星寄封信要多少钱？</a>
 </h2>
