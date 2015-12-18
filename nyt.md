@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151217/c17salah/" target="nyt-mirror">比利时法律保护公民隐私，恐怖分子乘机脱逃</a>
+</h2>
+<p>比利时法律禁止警察在晚9点至早5点之间强行进入民宅搜查，当局怀疑，制造巴黎袭击案的嫌疑人可能就是利用了这段时间逃脱搜捕的。公民隐私和公共安全孰轻孰重？                Geert Vanden Wijngaert/Associated Press                巴黎袭击事件发生三天之后，布鲁塞尔街道上的警察。                                    Belgian Federal Police, via Associated Press                    萨拉赫·阿卜杜勒萨拉姆的照片，拍摄日期不详。        ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151218/c18chinaletter/" target="nyt-mirror">配备WiFi的高科技公厕成北京一景</a>
 </h2>
 <p>北京房山区新建豪华公共厕所，配备了无线网络、电视、自动提款机和电动汽车充电桩，吸引了不少人慕名参观。有人抱怨如厕环境虽然改观，但等待时间太长了。                Gilles Sabrie for The New York Times                北京房山区推出了一座先进的公共厕所，其中配有无线网络、提款机、手机和电动汽车充电设施，以及个人电视屏幕。                                    Gilles Sabrie for The New York Times                    房山公厕外的标识牌推广其中的一些...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151217/cc17drive/" target="nyt-mirror">加州出台政策限制无人驾驶汽车（英文）</a>
 </h2>
 <p>加州官方拟出台一系列规定限制无人驾驶汽车，措施包括要求配备持证“应急”驾驶员、汽车必须通过第三方安全测试、仅可出租不可出售等。（中文网欢迎读者试译本文。）                Elijah Nouvelage/Reuters                山景城，一个无人驾驶汽车的原型停在谷歌总部。                摘要：加州机动车管理局起草法规，拟对无人驾驶汽车的使用进行限制。法规要求无人驾驶汽车必须配备一名持证的驾驶人员，在必要的时候接管控制汽车；生产厂商必须将其产品提交给第三方机构通过安全测试，并申请为期三年的许可证，仅能够向公众出租而不能出售无人驾驶汽车。由于谷...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/lens/20151217/c17lens-adoptees/" target="nyt-mirror">被美国人收养的中国弃儿，他们过着怎样的生活？</a>
-</h2>
-<p>摄影师韩萌走进了几十个被美国家庭收养的中国儿童的生活。他们很多因为性别歧视或先天疾病而被父母抛弃。如今过着优裕的生活，他们仍会面临身世和文化的困境。                Meng Han                                                    Meng Han                    三月，Lily Xiao Larson（左）和她的同伴在中国舞蹈课堂上玩耍。她的父母为了让她上该课程，将她带到中国文化和社区服务中心。同时他们也在这里学习中文。                                        Me...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
