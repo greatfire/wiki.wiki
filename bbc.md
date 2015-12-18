@@ -33,7 +33,7 @@
 </h2>
 <p>英国首相大卫·卡梅伦表示，欧盟峰会的改革谈判已“大有进展”，但重新商讨英国的欧盟成员国身份仍然“非常困难”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_bernadino_gunman_friend_charge" target="bbc-mirror">加州枪击案：枪手朋友因合谋策划被起诉</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>瑞士10家银行的50个据信同国际足联有关的账户被冻结。瑞士司法部说，美国官员认为涉及腐败行为的资金曾出入于这些账户。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151217_uk_china_reporters" target="bbc-mirror">英国批评中国粗暴对待英外交官和记者</a>
 </h2>
