@@ -75,7 +75,7 @@
 </h2>
 <p>一项研究显示，癌症不是因为“运气不好”，而是主要与环境因素有关。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_jp_journalist_park_geun-hye" target="bbc-mirror">“毁谤朴槿惠”风波 日产经记者获判无罪</a>
 </h2>
