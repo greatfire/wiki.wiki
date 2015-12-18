@@ -39,7 +39,7 @@
 </h2>
 <p>美国圣贝纳迪诺郡枪击案其中一名凶手塞义德·法鲁克的朋友，过去曾两次合谋策划对大学发动袭击。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_hungary_history_trial" target="bbc-mirror">曾血腥镇压起义 匈前共党高官被减刑</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>瑞士10家银行的50个据信同国际足联有关的账户被冻结。瑞士司法部说，美国官员认为涉及腐败行为的资金曾出入于这些账户。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151217_uk_china_reporters" target="bbc-mirror">英国批评中国粗暴对待英外交官和记者</a>
 </h2>
