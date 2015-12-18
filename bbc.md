@@ -21,7 +21,7 @@
 </h2>
 <p>这表明，无论上周郭广昌因何“失联”，这名被称为“中国巴菲特”的民营企业家目前并没有失去出境的自由。</p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/12/151218_fooc_skorea_game_players" target="bbc-mirror">记者来鸿：韩国—玩好游戏挣大钱</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>英国内政部官员称，英国政府的移民配额限制并未对限制移民起到任何作用。但“却可能给英国的国家医疗保健制度（NHS）系统带来危机。”</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_china_smog_2nd_red_alert" target="bbc-mirror">北京第二次发出空气污染红色预警</a>
 </h2>
