@@ -17,6 +17,44 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HQIf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中英专家见证俄打开被击落战机黑匣子</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）法新社记者从现场发来报道称，技术人员周五（12月18日）使用螺丝刀、钻头和真空吸尘器打开了黑匣子。全程现场直播，在场的还有军方人员和数十名记者。</p>
+<p>
+俄罗斯空军表示，调查结果将于下周一公布。</p>
+<p>
+俄罗斯空军副总司令德罗诺夫（Sergei Dronov）表示，按照普京总统的指示，黑匣子只能在外国专家在场的情况下被打开，而调查过程也将对"俄罗斯和国际公众"公开。</p>
+<p>
+11月24日，一架俄罗斯SU-24战斗机在叙利亚边境地带被土耳其空军击落，造成一名飞行员和一名营救人员死亡。</p>
+<p>
+土耳其方面认为俄罗斯战机进入其领空、忽视其多次发出的警告，莫斯科则一直强调，飞机没有越过叙利亚边境，并指安卡拉的行为是一场预谋的挑衅。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18929013/18926174" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18926174_401,00.jpg" alt="Russland Türkei Syrien Black Box vom Su-24M in Moskau geöffnet" title="俄罗斯表示将保证调查过程透明"></a>
+<p>俄罗斯表示将保证调查过程透明</p>
+</div> <p>
+德罗诺夫表示："我们有充分的证据证明，俄罗斯飞机没有侵犯土耳其的领空。"他还说，飞机被击落前在距离土耳其边界5.5公里的叙利亚领空内飞行。</p>
+<p>
+德罗诺夫指出，黑匣子从飞机坠落地点取出后，直至周五公布于众都没有被碰触过。</p>
+<p>
+俄罗斯空军介绍，他们向14个国家发出监督调查的邀请，只有中国和英国接受了邀请。</p>
+<p>
+据法新社报道，当黑匣子被打开时，美国的专家也在现场。</p>
+<p>
+俄罗斯空军称，黑匣子外壳严重受损，包括多处刮痕和凹陷。</p>
+<p>
+普京认为，黑匣子的数据分析将帮助确定被击落飞机的飞行路线和位置，这些也是莫斯科和安卡拉迄今争执不休的内容。但是他也强调，任何黑匣子的调查结果都不会缓解俄罗斯在这件事上的怒火。</p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HQG4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟将对俄制裁延长半年</a>
 </h2>
 <p>
@@ -843,63 +881,6 @@ HANS-WERNER SINN, PRÄSIDENT IFO-INSTITUT:</p>
 <p>
 <strong><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></strong></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HOzr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">越南打造军事肌肉 对抗强势中国</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）河内目前正在积极打造军事肌肉，武装自己。越南高级将领及其亲信对路透社表示，执政党越共的考虑是这样的：如果围绕南中国海的主权纷争加剧，希望能通过加强军事能力对这个强大的北方邻居（中国）起到威慑作用；如果无法实现这一目标，至少可以做到保卫自己。</p>
-<p>
-如今，越南的战略早已不仅是应急计划。重点部门已经进入"高度战备"，这其中就包括守卫北部山区的精锐部队第308师。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18924003/17353460" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17353460_404,00.jpg" alt="Vietnam U-Boot im Hafen von Cam Ranh Bay 03.01.2014" title="越南海军的第一艘基洛级潜艇“河内号”"></a>
-<p>越南海军的第一艘基洛级潜艇“河内号”</p>
-</div> <p>
-此外，越南从俄罗斯方面购置了6艘先进的基洛级潜艇，增强海军的威慑能力。据越方官员称，在最近几个月，其中几艘已经在南中国海的"战略水道"进行巡航。</p>
-<p>
-<b>可能引发冲突的火线</b></p>
-<p>
-中越曾在1979年进行了血腥的边境战，两国间的互不信任由来已久。目前，可能引发冲突升级的一个焦点是南中国海，双方都宣称对斯普拉特利群岛（中国称南沙群岛）和帕拉塞尔群岛（中国称西沙群岛）拥有主权。</p>
-<p>
-"我们不希望和中国发生冲突，我们必须对我们的外交政策怀有信心"，一名越南高层政府官员对路透社说。"但是我们知道，我们必须做最坏的打算。"</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18924003/17617618" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17617618_404,00.jpg" alt="China Vietnam Konflikt im Südchinesischem Meer" title="2014年5月的钻井作业导致中越船只发生激烈冲突"></a>
-<p>2014年5月的钻井作业导致中越船只发生激烈冲突</p>
-</div> <p>
-2014年5月，中国将"海洋石油981"钻井平台移至西沙群岛开始钻井作业，这导致越南方面的强烈反对，双方船只发生了激烈冲突，越南国内还爆发了大规模的反华游行。</p>
-<p>
-一名退休的美国海军军官对路透社表示，"这提醒我们所有人，南中国海如今变得多么危险"。</p>
-<p>
-另外一个可能引发冲突的地方是中国在海南岛的潜艇基地。这里预计将成为核武装潜艇舰队的基地。北京在海南岛周边也部署了喷气式战斗机和不少中国顶级战舰。这支南海舰队靠近越南北部海岸以及越南进入南中国海重要的深水航道。</p>
-<p>
-<b>河内的考量</b></p>
-<p>
-经过军费连续数十年的两位数增长，中国目前拥有规模庞大、装备先进的海陆空军。就越南方面，外国军事特使则表示，由于获得信息有限，很难衡量该国实际军事能力以及该国对于复杂新武器的整合能力。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18924003/17612366" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17612366_404,00.jpg" alt="Paracel Inseln im Südchinesischen Meer China Vietnam" title="中越均对之提出主权要求的帕拉塞尔岛（中国称西沙群岛）"></a>
-<p>中越均对之提出主权要求的帕拉塞尔岛（中国称西沙群岛）</p>
-</div> <p>
-越南军方的战略师们谈到了建立"尽可能小但是可靠的威慑力量"，来提高与中国在军事交涉方面的砝码--无论是针对海上，还是北部边界。</p>
-<p>
-澳大利亚堪培拉国防学院研究越南军事的教授塞耶（Carl Thayer）称，越南战略师曾告诉他，如果真发生中越军事冲突，越南将以中国在南海的商业集装箱和油轮为目标。这不会挫败明显占优的中国军事力量，但是"可以给对手带来足够的伤害以及心理上的动摇，让劳合社保险费率一路飙升、外国投资者陷入恐慌"。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>

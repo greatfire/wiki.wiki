@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_japan_china_defence" target="bbc-mirror">日本强化东海岛链防御 制衡中国海军</a>
+</h2>
+<p>日本军方与政府消息人士说，日本正在强化东海岛链，以制衡中国海军，阻止其主导西太平洋。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_china_navy_drill" target="bbc-mirror">中国三舰队在南海举行“对抗演习”</a>
 </h2>
 <p>中国海军三大舰队派出驱护舰、潜艇、预警机、战斗机等多型兵力，在南海数千公里海域展开一场实战化多课目对抗演练。</p>
@@ -130,12 +136,6 @@
 <p>香港无线电视业务前总经理陈志云与其前助手丛培昆周五（12月18日）被判串谋使代理人收受利益罪成，两人各判罚款8.4万元及2.8万元。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151218_britain_focus_mars" target="bbc-mirror">漫话英伦：往火星寄封信要多少钱？</a>
-</h2>
-<p>皇家邮政能推算出往火星寄一封信的花费，童真和好奇心却是无价的。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
