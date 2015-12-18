@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_china_smog_2nd_red_alert" target="bbc-mirror">北京第二次发出空气污染红色预警</a>
+</h2>
+<p>时隔一个多星期后，北京市当局周五（12月18日）再次发出空气污染红色预警，预计此次雾霾可能比上一次严重。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_china_blog_wic" target="bbc-mirror">中国博客：互联网大会的“美好”与寒冷</a>
 </h2>
 <p>中国在浙江乌镇举办第二届世界互联网大会，BBC记者沙磊（John Sudworth）一探中国互联网防火墙背后的现实世界。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>英国首相大卫·卡梅伦表示，欧盟峰会的改革谈判已“大有进展”，但重新商讨英国的欧盟成员国身份仍然“非常困难”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_bernadino_gunman_friend_charge" target="bbc-mirror">加州枪击案：枪手朋友因合谋策划被起诉</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_putin_scorn_turkey_again" target="bbc-mirror">普京再谈坠机事件：“土耳其跪舔美国”</a>
 </h2>
 <p>俄罗斯总统普京在一年一度的新闻大会上再次用非常粗鲁的语言痛批土耳其在上个月打下俄国战机之事。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151217_press_review" target="bbc-mirror">英媒：英国政府批评中国不当对待英官员及记者</a>
-</h2>
-<p>英国多份主要报章都报道了英国政府对中国政府不客气地批评的消息。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
