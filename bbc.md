@@ -27,7 +27,13 @@
 </h2>
 <p>英国人罗伯特·菲德勒十几年前在稻草堆中兴建了他宏伟的堡垒，法庭勒令他拆掉。他邀请BBC记者进内看看他的违章经营的房子。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_nkorea_moranbong_new_theory" target="bbc-mirror">朝鲜牡丹峰乐团事件新说法：不许“反美”？</a>
+</h2>
+<p>此前，新华社报道牡丹峰乐团离京事件的说法是“工作层面间沟通衔接原因……”。朝鲜官方迄今没有对牡丹峰乐团突然取消在北京演出的事件做出任何解释或评论。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_nkorea_moranbong_new_theory" target="bbc-mirror">牡丹峰事件新说法：不许“反美”？</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>如果卡加梅成功连任，他的总统任期将持续到2034年。预料，绝大多数卢旺达人会投票支持修改宪法。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151218_coc_china_education_system" target="bbc-mirror">大家谈中国：别让社会雾霾成为心上阴影</a>
 </h2>
@@ -72,6 +78,12 @@
 	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151218_vid_beijing_smog" target="bbc-mirror">视频：北京又启动雾霾红色预警</a>
+</h2>
+<p>中国官方媒体说，这一波雾霾将比上周的更严重。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151218_vid_beijing_smog" target="bbc-mirror">视频：北京市民谈论雾霾红色预警</a>
 </h2>
 <p>中国官方媒体说，这一波雾霾将比上周的更严重。</p>
 <p>
@@ -105,7 +117,7 @@
 </h2>
 <p>刚刚解雇主教练的英超俱乐部切尔西技术总监表示，穆里尼奥离开的原因是他和球员之间“显而易见的不和”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151218_uk_immigration_cap" target="bbc-mirror">英议员：移民配额限制起了“反作用”</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>中国在浙江乌镇举办第二届世界互联网大会，BBC记者沙磊（John Sudworth）一探中国互联网防火墙背后的现实世界。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_hongkong_copyright_ordinance_filibuster" target="bbc-mirror">香港版权条例：议员“拉布”致草案延后</a>
-</h2>
-<p>在香港引起极大争议的版权条例修订草案，在立法会泛民派议员进行“拉布”之下，审议将会顺延至2016年1月。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151218_uk_eu_talks" target="bbc-mirror">欧盟峰会：卡梅伦称改革谈判“大有进展”</a>
-</h2>
-<p>英国首相大卫·卡梅伦表示，欧盟峰会的改革谈判已“大有进展”，但重新商讨英国的欧盟成员国身份仍然“非常困难”。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
