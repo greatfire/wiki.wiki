@@ -27,7 +27,7 @@
 </h2>
 <p>美国圣贝纳迪诺郡枪击案其中一名凶手塞义德·法鲁克的朋友，过去曾两次合谋策划对大学发动袭击。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_hungary_history_trial" target="bbc-mirror">曾血腥镇压起义 匈前共党高官被减刑</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>英国官员和记者在试图旁听和报道中国知名维权律师浦志强在北京受审时遭到粗暴推搡，英国方面就此罕见地批评了中国当局。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151217_china_thai_rmb" target="bbc-mirror">中国把泰国纳入境外人民币资本投资计划</a>
 </h2>
