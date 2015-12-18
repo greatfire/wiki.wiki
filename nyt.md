@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151218/c18drone/" target="nyt-mirror">中国制造无人机在伊拉克参与作战</a>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151218/c18drone/" target="nyt-mirror">中国造“彩虹4”无人机在伊拉克首次参与实战</a>
 </h2>
 <p>中国正朝军事设备主要出口国地位迈进。本月，伊拉克士兵用中国制造的“彩虹4”无人机摧毁了一个ISIS据点。价格低廉、对购买者限制宽松为中国无人机打开国际市场。                Liu Dawei/Xinhua, via AFP                2012年，第九届中国国际航空航天博览会上展出的彩虹-4无人机。                香港——在伊拉克作战十年之后，打击各种目标的美制无人驾驶飞机的名号变得耳熟能详：“捕食者”(Predator)、“死神”(Reaper)、“哨兵”(Sentinel)。但在本月，一个新的型号加入竞争：中国制造的“彩虹4”。根据伊拉克武...</p>
 <p>
 	<small> ============== 8分钟前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151218/c18drone/" target="nyt-mirror">中国制造无人机在伊拉克参与作战</a>
+</h2>
+<p>中国正朝军事设备主要出口国地位迈进。本月，伊拉克士兵用中国制造的“彩虹4”无人机摧毁了一个ISIS据点。价格低廉、对购买者限制宽松为中国无人机打开国际市场。                Liu Dawei/Xinhua, via AFP                2012年，第九届中国国际航空航天博览会上展出的彩虹-4无人机。                香港——在伊拉克作战十年之后，打击各种目标的美制无人驾驶飞机的名号变得耳熟能详：“捕食者”(Predator)、“死神”(Reaper)、“哨兵”(Sentinel)。但在本月，一个新的型号加入竞争：中国制造的“彩虹4”。根据伊拉克武...</p>
+<p>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151218/c18putin/" target="nyt-mirror">普京年终讲话，盛赞特朗普痛骂土耳其</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/food-wine/20151217/t17award/" target="nyt-mirror">中国69家餐厅登上法国外交部的全球美食榜</a>
 </h2>
 <p>法国外交部根据一种名为恰科的算法，评选出全球餐厅1000佳。中国有69家餐厅上榜，其中43家在大陆。有人认为这是法方对令人不悦的伦敦世界50佳餐厅榜单的回应。                Damon Winter/The New York Times                托马斯·凯勒在纽约开设的Per Se餐厅在新的法国最佳餐厅排行榜上名列第二。                                     Ed Alcock for The New York Times                    排名最高的法国餐厅是Guy Savoy，名列第四。      ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151217/t17bagger-foreign/" target="nyt-mirror">匈牙利、法国有望领跑奥斯卡最佳外语片角逐</a>
-</h2>
-<p>在81部竞争影片中，讲述犹太大屠杀的《索尔之子》和体现土耳其女性抗争家庭束缚的《野马》成为热门。评审委员会本月将公布九部影片的短名单，《刺客聂隐娘》也在角逐中。                Cohen Media Group                《野马》中的一幕，导演为法国-土耳其人德尼兹·甘兹·埃尔居。这是法国今年送选奥斯卡最佳外语片的影片。                                    Sony Pictures Classics                    格扎·罗里格在匈牙利参选电影《索尔之子》中。                    奥...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
