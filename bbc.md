@@ -21,7 +21,7 @@
 </h2>
 <p>时隔一个多星期后，北京市当局周五（12月18日）再次发出空气污染红色预警，预计此次雾霾可能比上一次严重。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_china_blog_wic" target="bbc-mirror">中国博客：互联网大会的“美好”与寒冷</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美国圣贝纳迪诺郡枪击案其中一名凶手塞义德·法鲁克的朋友，过去曾两次合谋策划对大学发动袭击。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_hungary_history_trial" target="bbc-mirror">曾血腥镇压起义 匈前共党高官被减刑</a>
 </h2>
