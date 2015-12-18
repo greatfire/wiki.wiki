@@ -122,7 +122,7 @@
 </h2>
 <p>法国外交部根据一种名为恰科的算法，评选出全球餐厅1000佳。中国有69家餐厅上榜，其中43家在大陆。有人认为这是法方对令人不悦的伦敦世界50佳餐厅榜单的回应。                Damon Winter/The New York Times                托马斯·凯勒在纽约开设的Per Se餐厅在新的法国最佳餐厅排行榜上名列第二。                                     Ed Alcock for The New York Times                    排名最高的法国餐厅是Guy Savoy，名列第四。      ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151217/t17bagger-foreign/" target="nyt-mirror">匈牙利、法国有望领跑奥斯卡最佳外语片角逐</a>
 </h2>
