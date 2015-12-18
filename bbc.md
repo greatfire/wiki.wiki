@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_china_blog_wic" target="bbc-mirror">中国博客：互联网大会的“美好”与寒冷</a>
+</h2>
+<p>中国在浙江乌镇举办第二届世界互联网大会，BBC记者沙磊（John Sudworth）一探中国互联网防火墙背后的现实世界。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_hongkong_copyright_ordinance_filibuster" target="bbc-mirror">香港版权条例：议员“拉布”致草案延后</a>
 </h2>
 <p>在香港引起极大争议的版权条例修订草案，在立法会泛民派议员进行“拉布”之下，审议将会顺延至2016年1月。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151217_press_review" target="bbc-mirror">英媒：英国政府批评中国不当对待英官员及记者</a>
 </h2>
 <p>英国多份主要报章都报道了英国政府对中国政府不客气地批评的消息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151217_coc_shanghai_air_pollution_fee" target="bbc-mirror">大家谈中国：开征“雾霾费”离对症下药尚远</a>
-</h2>
-<p>雾霾天来袭，对民众生活产生的影响可谓是方方面面的，雾霾治理工作做得怎么样自然格外受到关注。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
