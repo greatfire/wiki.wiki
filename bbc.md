@@ -45,7 +45,7 @@
 </h2>
 <p>匈牙利布达佩斯法院对年迈体衰的前共党高官比斯库“战争罪”重审，并宣布对其减刑。 他被控“积极参与”暴力镇压1956年人民起义。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151217_un_is_finance_curb" target="bbc-mirror">联合国通过决议努力切断IS资金来源</a>
 </h2>
