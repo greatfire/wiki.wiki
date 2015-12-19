@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151219_usa_b-52_china_comment" target="bbc-mirror">中国国防部：美轰炸机入南海空域“严重挑衅”</a>
+</h2>
+<p>中国国防部在周六（12月19日）就美军B-52轰炸机进入中国南海人工岛礁空域作出回应，形容美军的行为是严重的军事挑衅。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151219_syria_united_nations_resolution" target="bbc-mirror">叙利亚战争：联合国安理会一致通过和平计划</a>
 </h2>
 <p>联合国安全理事会（UN Security Council）一致通过有关叙利亚和平进程的决议案，但阿萨德的去向仍有待商讨。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>圣诞节将至，英国王室发布威廉王子一家四口的全家福照片，同时宣布，小王子乔治将明年一月将正式上幼儿园。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_australia_airport_bishop" target="bbc-mirror">机场员工“针对”澳外长安检差点丢饭碗</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_fosun_guo_guangchang_new_york" target="bbc-mirror">复星集团董事长郭广昌现身纽约</a>
 </h2>
 <p>这表明，无论上周郭广昌因何“失联”，这名被称为“中国巴菲特”的民营企业家目前并没有失去出境的自由。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_beijing_shenzhen_fake_markets" target="bbc-mirror">秀水街罗湖城名列美国“恶名市场”名单</a>
-</h2>
-<p>美国贸易代表办公室公布了2015年全球“恶名市场”名单，指控33个实体或网上商店危害美国知识产权与经济，其中中国占了5个。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
