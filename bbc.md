@@ -21,7 +21,7 @@
 </h2>
 <p>中国国防部在周六（12月19日）就美军B-52轰炸机进入中国南海人工岛礁空域作出回应，形容美军的行为是严重的军事挑衅。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151219_syria_united_nations_resolution" target="bbc-mirror">叙利亚战争：联合国安理会一致通过和平计划</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>英国媒体报道，中国房地产大亨、中国首富王健林投巨资在伦敦“富人街”买下一处豪宅。据悉，他计划花费5000万英镑进行装修。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_japan_china_defence" target="bbc-mirror">日本强化东海岛链防御 制衡中国海军</a>
 </h2>
