@@ -62,7 +62,7 @@
 </h2>
 <p>这是北京连续第二周启动最高级别污染应急预案。相关举措将从周六早上开始实施，持续四天。这也将是中国北方地区在过去一个月中，第三次遭遇有害气体的长时间侵袭。                Greg Baker/Agence France-Presse — Getty Images                这周北京的居民。预计这周一次持续长时间的雾霾将再次笼罩北京以及中国北方的其他地方。                                    Carlos Barria/Reuters                    1月在上海外滩，一行中国人和外国人向行人发放口罩，以此来...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151218/c18db-lost/" target="nyt-mirror">美联储上调利率，基建融资错失良机</a>
 </h2>

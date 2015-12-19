@@ -51,7 +51,7 @@
 </h2>
 <p>联合国安全理事会（UN Security Council）一致通过有关叙利亚和平进程的决议案，但阿萨德的去向仍有待商讨。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151219_beijing_smog_2nd_red_alert_issued" target="bbc-mirror">北京雾霾：第二次空气污染红色预警启动</a>
 </h2>
