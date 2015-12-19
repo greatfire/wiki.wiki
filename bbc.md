@@ -27,7 +27,7 @@
 </h2>
 <p>美国媒体引述五角大楼说，美军一架B-52轰炸机上周在南海错误进入中国人工岛礁2海里范围内，将对此事开展调查。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151218_london_property_wangjianlin" target="bbc-mirror">中国富豪王健林8000万英镑伦敦购豪宅</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>对澳大利亚外长毕晓普做拍身检查的工作人员在遭停职后又恢复了职务，但下令进行检查的更高级的一位官员被撤职。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151218_business_tech_alibaba_web_control" target="bbc-mirror">马云：互联网需要更多政府管治</a>
 </h2>
