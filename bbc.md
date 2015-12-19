@@ -21,7 +21,7 @@
 </h2>
 <p>在台湾大选的法定竞选活动在周六（19日）正式展开之际，BBC中文网专访了前美国在台协会（AIT）理事主席、布鲁金斯学会资深研究员卜睿哲。</p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151219_russia_syria_war" target="bbc-mirror">叙利亚战争：俄罗斯有能力提高军事力度</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>近日被二炒鱿鱼“穆帅”穆里尼奥的经纪人称，切尔西前教头身体好、心气高，无需休假，可即日执教。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151219_us_star_wars_white_house" target="bbc-mirror">视频：风暴兵和R2-D2闯入白宫？</a>
 </h2>
