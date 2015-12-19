@@ -25,7 +25,7 @@
 <p>
 这份声明表示，一段时间以来，美方连续派军用舰机赴南海有关海空域炫耀武力、制造紧张局势，还派遣战略轰炸机抵近中国南沙群岛有关岛礁邻近空域，严重危及中方岛礁驻守人员及设施安全，危害地区和平稳定。美方的所作所为是一种严重的军事挑衅行为，促使南海地区局势复杂化，甚至军事化。声明还表示，中国要求美国立即采取必要措施杜绝此类危险行动发生，不要影响破坏两国两军关系。</p></p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HPKo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国是否需要一支反恐特种部队？</a>
 </h2>
@@ -60,7 +60,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQ3B?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《图片报》：德国情报局将在叙利亚重设情报站</a>
 </h2>
