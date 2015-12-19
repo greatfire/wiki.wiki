@@ -86,7 +86,7 @@
 </h2>
 <p>比利时法律禁止警察在晚9点至早5点之间强行进入民宅搜查，当局怀疑，制造巴黎袭击案的嫌疑人可能就是利用了这段时间逃脱搜捕的。公民隐私和公共安全孰轻孰重？                Geert Vanden Wijngaert/Associated Press                巴黎袭击事件发生三天之后，布鲁塞尔街道上的警察。                                    Belgian Federal Police, via Associated Press                    萨拉赫·阿卜杜勒萨拉姆的照片，拍摄日期不详。        ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151218/c18chinaletter/" target="nyt-mirror">配备WiFi的高科技公厕成北京一景</a>
 </h2>
