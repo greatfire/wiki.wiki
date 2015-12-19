@@ -75,7 +75,7 @@
 </h2>
 <p>英国人罗伯特·菲德勒十几年前在稻草堆中兴建了他宏伟的堡垒，法庭勒令他拆掉。他邀请BBC记者进内看看他的违章经营的房子。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_nkorea_moranbong_new_theory" target="bbc-mirror">朝鲜牡丹峰乐团事件新说法：不许“反美”？</a>
 </h2>
