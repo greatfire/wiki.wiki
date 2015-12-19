@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151219_syria_united_nations_resolution" target="bbc-mirror">叙利亚战争：联合国安理会一致通过和平计划</a>
+</h2>
+<p>联合国安全理事会（UN Security Council）一致通过有关叙利亚和平进程的决议案，但阿萨德的去向仍有待商讨。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151219_beijing_smog_2nd_red_alert_issued" target="bbc-mirror">北京雾霾：第二次空气污染红色预警启动</a>
 </h2>
 <p>中国首都在两周内第二次启动空气重污染最高级别的红色预警，严重的雾霾将横跨周末持续四天。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_beijing_shenzhen_fake_markets" target="bbc-mirror">秀水街罗湖城名列美国“恶名市场”名单</a>
 </h2>
 <p>美国贸易代表办公室公布了2015年全球“恶名市场”名单，指控33个实体或网上商店危害美国知识产权与经济，其中中国占了5个。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151218_vid_beijing_smog" target="bbc-mirror">视频：北京又启动雾霾红色预警</a>
-</h2>
-<p>中国官方媒体说，这一波雾霾将比上周的更严重。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
