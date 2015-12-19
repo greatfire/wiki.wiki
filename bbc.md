@@ -51,7 +51,7 @@
 </h2>
 <p>美国媒体引述五角大楼说，美军一架B-52轰炸机上周在南海错误进入中国人工岛礁2海里范围内，将对此事开展调查。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151218_london_property_wangjianlin" target="bbc-mirror">中国富豪王健林8000万英镑伦敦购豪宅</a>
 </h2>
