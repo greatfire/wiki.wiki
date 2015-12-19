@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151219_taiwan_bush_book" target="bbc-mirror">卜睿哲: 北京不应对蔡英文太快作出反应</a>
+</h2>
+<p>在台湾大选的法定竞选活动在周六（19日）正式展开之际，BBC中文网专访了前美国在台协会（AIT）理事主席、布鲁金斯学会资深研究员卜睿哲。</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151219_russia_syria_war" target="bbc-mirror">叙利亚战争：俄罗斯有能力提高军事力度</a>
+</h2>
+<p>俄罗斯总统普京表示，俄罗斯在叙利亚的军事行动“尚未发挥全力”，他警告说俄罗斯已经准备好提高军事介入的力度。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151219_swiss_syria" target="bbc-mirror">瑞士就叙利亚视频调查一穆斯林组织领导</a>
 </h2>
 <p>瑞士当局就在叙利亚制作的一段视频调查瑞士一个主要的穆斯林组织的领导人是否涉嫌恐怖主义活动。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151218_london_property_wangjianlin" target="bbc-mirror">中国富豪王健林8000万英镑伦敦购豪宅</a>
 </h2>
 <p>英国媒体报道，中国房地产大亨、中国首富王健林投巨资在伦敦“富人街”买下一处豪宅。据悉，他计划花费5000万英镑进行装修。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_japan_china_defence" target="bbc-mirror">日本强化东海岛链防御 制衡中国海军</a>
-</h2>
-<p>日本军方与政府消息人士说，日本正在强化东海岛链，以制衡中国海军，阻止其主导西太平洋。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_china_navy_drill" target="bbc-mirror">中国三舰队在南海举行“对抗演习”</a>
-</h2>
-<p>中国海军三大舰队派出驱护舰、潜艇、预警机、战斗机等多型兵力，在南海数千公里海域展开一场实战化多课目对抗演练。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
