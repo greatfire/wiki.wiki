@@ -69,7 +69,7 @@
 </h2>
 <p>中国银联与美国苹果公司宣布合作，从2016年起在中国大陆推出Apple新的付款方式Apple Pay。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151218_vid_fldler_castle_r" target="bbc-mirror">视频：走进菲德勒的违章堡垒</a>
 </h2>
