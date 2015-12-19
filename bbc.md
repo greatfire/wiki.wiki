@@ -39,7 +39,7 @@
 </h2>
 <p>近日被二炒鱿鱼“穆帅”穆里尼奥的经纪人称，切尔西前教头身体好、心气高，无需休假，可即日执教。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151219_us_star_wars_white_house" target="bbc-mirror">视频：风暴兵和R2-D2闯入白宫？</a>
 </h2>
