@@ -140,7 +140,7 @@
 </h2>
 <p>以东北各地为代表，中国煤矿工业日渐衰落。老旧国企开始大规模裁员，劳工陷入严重经济困境，也使得政府与工人间的对立不断加剧，社会动荡隐忧逐渐显现。                Li Qiang for The New York Times                兴山煤矿的两名工人。该矿隶属于黑龙江省鹤岗龙煤集团。9月，作为东北最大的煤炭公司，龙煤宣布计划裁员10万人。                                    Li Qiang for The New York Times                    在同属龙煤集团的富力煤矿，工人在下矿前打开水。  ...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/food-wine/20151217/t17award/" target="nyt-mirror">中国69家餐厅登上法国外交部的全球美食榜</a>
 </h2>
