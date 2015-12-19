@@ -57,7 +57,7 @@
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQSU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中德举行首轮外交与安全战略对话</a>
 </h2>
@@ -158,7 +158,7 @@
 ，从1933年开始作为结婚礼品赠送每对新人一套之后，这本书才逐渐普及。到了1945年，《我的奋斗》共发行了1000万册。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQNX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾大选倒数计时 总统辩论敲定日期</a>
 </h2>
