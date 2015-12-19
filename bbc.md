@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151219_sports_tokyo_2020_olympics" target="bbc-mirror">东京奥运会“耗近百亿英镑超预算6倍”</a>
+</h2>
+<p>据称，2020年东京奥运会预计总开支将达到99.8亿英镑（约1.8万亿日元），是原来预算的6倍多。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151219_uk_science_tim_space_walk" target="bbc-mirror">英国宇航员皮克“将协助太空行走”</a>
+</h2>
+<p>英国宇航员皮克将协助另外两位宇航员跨出国际空间站进行太空行走。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151219_uk_panic_saturday" target="bbc-mirror">圣诞节前最后周六 英国商家提前降价促销</a>
 </h2>
 <p>英国零售研究中心表示，大约有1260万英国人将在圣诞节前最后周末到商店街上采购圣诞节用品和礼品。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>美参院批准IMF改革协议。中国跃升为第三大股东。中印巴俄等新兴市场将有更大发言权。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151219_beijing_smog_2nd_day" target="bbc-mirror">北京红色预警中熬过严重雾霾第二日</a>
 </h2>
@@ -51,13 +63,13 @@
 </h2>
 <p>印度反对党国大党正副党魁甘地母子因非法党产收购案，被控贪腐出庭接受聆讯。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151219_world_india_gandhis_corruption" target="bbc-mirror">印度国大党领导人年因腐败指控出庭</a>
 </h2>
 <p>印度反对党国大党正副党魁甘地母子因非法党产收购案，被控贪腐出庭接受聆讯。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151219_entertainment_star_wars_record" target="bbc-mirror">《星球大战：原力觉醒》首映夜票房创纪录</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151218_uk_prince_george_nursery" target="bbc-mirror">威廉王子最新全家福 乔治将上幼儿园</a>
 </h2>
 <p>圣诞节将至，英国王室发布威廉王子一家四口的全家福照片，同时宣布，小王子乔治将明年一月将正式上幼儿园。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_australia_airport_bishop" target="bbc-mirror">机场员工“针对”澳外长安检差点丢饭碗</a>
-</h2>
-<p>对澳大利亚外长毕晓普做拍身检查的工作人员在遭停职后又恢复了职务，但下令进行检查的更高级的一位官员被撤职。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151219_defaming_a_dog" target="bbc-mirror">国际纵横：讽刺泰王爱犬判监15年</a>
-</h2>
-<p>泰国侮辱王室犯法。此法溯源到19世纪初。当时犯法可能被切耳、剁手脚、斩首……</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
