@@ -21,7 +21,7 @@
 </h2>
 <p>中国首都在两周内第二次启动空气重污染最高级别的红色预警，严重的雾霾将横跨周末持续四天。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_un_syria_resolution" target="bbc-mirror">联合国安理会通过叙利亚和平进程决议</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>美国媒体引述五角大楼说，美军一架B-52轰炸机上周在南海错误进入中国人工岛礁2海里范围内，将对此事开展调查。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151218_london_property_wangjianlin" target="bbc-mirror">中国富豪王健林8000万英镑伦敦购豪宅</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>对澳大利亚外长毕晓普做拍身检查的工作人员在遭停职后又恢复了职务，但下令进行检查的更高级的一位官员被撤职。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151218_business_tech_alibaba_web_control" target="bbc-mirror">马云：互联网需要更多政府管治</a>
 </h2>
