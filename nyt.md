@@ -92,7 +92,7 @@
 </h2>
 <p>北京房山区新建豪华公共厕所，配备了无线网络、电视、自动提款机和电动汽车充电桩，吸引了不少人慕名参观。有人抱怨如厕环境虽然改观，但等待时间太长了。                Gilles Sabrie for The New York Times                北京房山区推出了一座先进的公共厕所，其中配有无线网络、提款机、手机和电动汽车充电设施，以及个人电视屏幕。                                    Gilles Sabrie for The New York Times                    房山公厕外的标识牌推广其中的一些...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151217/c17xinjiang/" target="nyt-mirror">中国官媒称新疆煤矿案嫌疑人承认参加圣战</a>
 </h2>
