@@ -21,7 +21,7 @@
 </h2>
 <p>英国零售研究中心表示，大约有1260万英国人将在圣诞节前最后周末到商店街上采购圣诞节用品和礼品。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151219_imf_us_hurdle_clear" target="bbc-mirror">美参院批准IMF改革 中国发言权增加</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>电影业界指，《星球大战》最新电影在北美开创首映夜票房记录。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151219_football_chelsea_manager_talks" target="bbc-mirror">希丁克与切尔西就主教练职位展开谈判</a>
 </h2>
