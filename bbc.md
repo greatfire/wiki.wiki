@@ -39,7 +39,7 @@
 </h2>
 <p>中国首都在两周内第二次启动空气重污染最高级别的红色预警，严重的雾霾将横跨周末持续四天。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_un_syria_resolution" target="bbc-mirror">联合国安理会通过叙利亚和平进程决议</a>
 </h2>
