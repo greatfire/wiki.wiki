@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151219_beijing_smog_2nd_day" target="bbc-mirror">北京红色预警中熬过严重雾霾第二日</a>
+</h2>
+<p>北京两周内二度启动空气污染红色预警，雾霾预计将持续四至五天。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151219_sports_mourhino_sabbatical" target="bbc-mirror">经纪人：穆帅随时可出山 无需休假</a>
 </h2>
 <p>近日被二炒鱿鱼“穆帅”穆里尼奥的经纪人称，切尔西前教头身体好、心气高，无需休假，可即日执教。</p>
@@ -45,13 +51,13 @@
 </h2>
 <p>BBC体育记者大卫·奥恩斯坦（David Ornstein）报导，前荷兰国家队主教练古斯·希丁克或将担任英超切尔西的临时主教练。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151219_usa_b-52_china_comment" target="bbc-mirror">中国国防部：美轰炸机入南海空域“严重挑衅”</a>
 </h2>
 <p>中国国防部在周六（12月19日）就美军B-52轰炸机进入中国南海人工岛礁空域作出回应，形容美军的行为是严重的军事挑衅。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151219_syria_united_nations_resolution" target="bbc-mirror">叙利亚战争：联合国安理会一致通过和平计划</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151218_vid_fldler_castle_r" target="bbc-mirror">视频：走进菲德勒的违章堡垒</a>
 </h2>
 <p>英国人罗伯特·菲德勒十几年前在稻草堆中兴建了他宏伟的堡垒，法庭勒令他拆掉。他邀请BBC记者进内看看他的违章经营的房子。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_nkorea_moranbong_new_theory" target="bbc-mirror">朝鲜牡丹峰乐团事件新说法：不许“反美”？</a>
-</h2>
-<p>此前，新华社报道牡丹峰乐团离京事件的说法是“工作层面间沟通衔接原因……”。朝鲜官方迄今没有对牡丹峰乐团突然取消在北京演出的事件做出任何解释或评论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
