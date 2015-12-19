@@ -51,7 +51,7 @@
 </h2>
 <p>圣诞节将至，英国王室发布威廉王子一家四口的全家福照片，同时宣布，小王子乔治将明年一月将正式上幼儿园。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_australia_airport_bishop" target="bbc-mirror">机场员工“针对”澳外长安检差点丢饭碗</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>此前，新华社报道牡丹峰乐团离京事件的说法是“工作层面间沟通衔接原因……”。朝鲜官方迄今没有对牡丹峰乐团突然取消在北京演出的事件做出任何解释或评论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_nkorea_moranbong_new_theory" target="bbc-mirror">牡丹峰事件新说法：不许“反美”？</a>
 </h2>
 <p>朝鲜牡丹峰乐团演出前突然离去事件又有新说法：中方不满“反美”言论……</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_tw_election_tv_dabate_date" target="bbc-mirror">台湾主要政党敲定大选电视辩论日期</a>
 </h2>
