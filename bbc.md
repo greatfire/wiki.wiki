@@ -45,7 +45,7 @@
 </h2>
 <p>中国海军三大舰队派出驱护舰、潜艇、预警机、战斗机等多型兵力，在南海数千公里海域展开一场实战化多课目对抗演练。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151218_uk_prince_george_nursery" target="bbc-mirror">威廉王子最新全家福 乔治将上幼儿园</a>
 </h2>
