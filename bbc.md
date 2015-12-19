@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151219_swiss_syria" target="bbc-mirror">瑞士就叙利亚视频调查一穆斯林组织领导</a>
+</h2>
+<p>瑞士当局就在叙利亚制作的一段视频调查瑞士一个主要的穆斯林组织的领导人是否涉嫌恐怖主义活动。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151219_sports_tokyo_2020_olympics" target="bbc-mirror">东京奥运会“耗近百亿英镑超预算6倍”</a>
 </h2>
 <p>据称，2020年东京奥运会预计总开支将达到99.8亿英镑（约1.8万亿日元），是原来预算的6倍多。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>英国零售研究中心表示，大约有1260万英国人将在圣诞节前最后周末到商店街上采购圣诞节用品和礼品。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151219_imf_us_hurdle_clear" target="bbc-mirror">美参院批准IMF改革 中国发言权增加</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_china_navy_drill" target="bbc-mirror">中国三舰队在南海举行“对抗演习”</a>
 </h2>
 <p>中国海军三大舰队派出驱护舰、潜艇、预警机、战斗机等多型兵力，在南海数千公里海域展开一场实战化多课目对抗演练。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151218_uk_prince_george_nursery" target="bbc-mirror">威廉王子最新全家福 乔治将上幼儿园</a>
-</h2>
-<p>圣诞节将至，英国王室发布威廉王子一家四口的全家福照片，同时宣布，小王子乔治将明年一月将正式上幼儿园。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
