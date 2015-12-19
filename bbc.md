@@ -57,7 +57,7 @@
 </h2>
 <p>日本军方与政府消息人士说，日本正在强化东海岛链，以制衡中国海军，阻止其主导西太平洋。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_china_navy_drill" target="bbc-mirror">中国三舰队在南海举行“对抗演习”</a>
 </h2>
