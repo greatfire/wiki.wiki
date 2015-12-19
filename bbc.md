@@ -33,7 +33,7 @@
 </h2>
 <p>瑞士当局就在叙利亚制作的一段视频调查瑞士一个主要的穆斯林组织的领导人是否涉嫌恐怖主义活动。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151219_sports_tokyo_2020_olympics" target="bbc-mirror">东京奥运会“耗近百亿英镑超预算6倍”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>英国零售研究中心表示，大约有1260万英国人将在圣诞节前最后周末到商店街上采购圣诞节用品和礼品。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151219_imf_us_hurdle_clear" target="bbc-mirror">美参院批准IMF改革 中国发言权增加</a>
 </h2>
