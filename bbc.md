@@ -69,7 +69,7 @@
 </h2>
 <p>对澳大利亚外长毕晓普做拍身检查的工作人员在遭停职后又恢复了职务，但下令进行检查的更高级的一位官员被撤职。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151218_business_tech_alibaba_web_control" target="bbc-mirror">马云：互联网需要更多政府管治</a>
 </h2>
