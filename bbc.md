@@ -57,7 +57,7 @@
 </h2>
 <p>中国国防部在周六（12月19日）就美军B-52轰炸机进入中国南海人工岛礁空域作出回应，形容美军的行为是严重的军事挑衅。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151219_syria_united_nations_resolution" target="bbc-mirror">叙利亚战争：联合国安理会一致通过和平计划</a>
 </h2>
