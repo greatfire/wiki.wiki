@@ -39,7 +39,7 @@
 </h2>
 <p>电影业界指，《星球大战》最新电影在北美开创首映夜票房记录。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151219_football_chelsea_manager_talks" target="bbc-mirror">希丁克与切尔西就主教练职位展开谈判</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国首都在两周内第二次启动空气重污染最高级别的红色预警，严重的雾霾将横跨周末持续四天。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_un_syria_resolution" target="bbc-mirror">联合国安理会通过叙利亚和平进程决议</a>
 </h2>
