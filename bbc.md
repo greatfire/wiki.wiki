@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151219_sports_hiddink" target="bbc-mirror">希丁克临时挂帅切尔西接替穆里尼奥</a>
+</h2>
+<p>前荷兰国家队教练古斯·希丁克（Guus Hiddink）被任命为英超切尔西俱乐部本赛季的临时主教练，接替已被解雇的何塞·穆里尼奥（Jose Mourinho）。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151219_russia_syria_war" target="bbc-mirror">叙利亚战争：俄罗斯有能力提高军事力度</a>
 </h2>
 <p>俄罗斯总统普京表示，俄罗斯在叙利亚的军事行动“尚未发挥全力”，他警告说俄罗斯已经准备好提高军事介入的力度。</p>
@@ -39,13 +45,13 @@
 </h2>
 <p>据称，2020年东京奥运会预计总开支将达到99.8亿英镑（约1.8万亿日元），是原来预算的6倍多。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151219_uk_science_tim_space_walk" target="bbc-mirror">英国宇航员皮克“将协助太空行走”</a>
 </h2>
 <p>英国宇航员皮克将协助另外两位宇航员跨出国际空间站进行太空行走。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151219_uk_panic_saturday" target="bbc-mirror">圣诞节前最后周六 英国商家提前降价促销</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>美参院批准IMF改革协议。中国跃升为第三大股东。中印巴俄等新兴市场将有更大发言权。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151219_beijing_smog_2nd_day" target="bbc-mirror">北京红色预警中熬过严重雾霾第二日</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>近日被二炒鱿鱼“穆帅”穆里尼奥的经纪人称，切尔西前教头身体好、心气高，无需休假，可即日执教。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151219_us_star_wars_white_house" target="bbc-mirror">视频：风暴兵和R2-D2闯入白宫？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_us_china_sea_b52" target="bbc-mirror">美称调查B52误入南海中国人造岛礁空域</a>
 </h2>
 <p>美国媒体引述五角大楼说，美军一架B-52轰炸机上周在南海错误进入中国人工岛礁2海里范围内，将对此事开展调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151218_london_property_wangjianlin" target="bbc-mirror">中国富豪王健林8000万英镑伦敦购豪宅</a>
-</h2>
-<p>英国媒体报道，中国房地产大亨、中国首富王健林投巨资在伦敦“富人街”买下一处豪宅。据悉，他计划花费5000万英镑进行装修。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
