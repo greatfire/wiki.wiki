@@ -32,7 +32,7 @@
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQIf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中英专家见证俄打开被击落战机黑匣子</a>
 </h2>
@@ -90,7 +90,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQDQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：台湾军队寻找新出路</a>
 </h2>
