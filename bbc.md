@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151219_sports_mourhino_sabbatical" target="bbc-mirror">经纪人：穆帅随时可出山 无需休假</a>
+</h2>
+<p>近日被二炒鱿鱼“穆帅”穆里尼奥的经纪人称，切尔西前教头身体好、心气高，无需休假，可即日执教。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151219_world_india_gandhis_corruption" target="bbc-mirror">印度国大党领导人因腐败指控出庭</a>
 </h2>
 <p>印度反对党国大党正副党魁甘地母子因非法党产收购案，被控贪腐出庭接受聆讯。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_nkorea_moranbong_new_theory" target="bbc-mirror">朝鲜牡丹峰乐团事件新说法：不许“反美”？</a>
 </h2>
 <p>此前，新华社报道牡丹峰乐团离京事件的说法是“工作层面间沟通衔接原因……”。朝鲜官方迄今没有对牡丹峰乐团突然取消在北京演出的事件做出任何解释或评论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_nkorea_moranbong_new_theory" target="bbc-mirror">牡丹峰事件新说法：不许“反美”？</a>
-</h2>
-<p>朝鲜牡丹峰乐团演出前突然离去事件又有新说法：中方不满“反美”言论……</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
