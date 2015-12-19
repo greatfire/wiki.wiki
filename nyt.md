@@ -68,7 +68,7 @@
 </h2>
 <p>美联储此前长期将利率维持在超低水平，意在提振经济。但经济学家和分析师指出，基础设施建设和企业并没有从低利率中受益，反而浪费了低成本借贷机会。                Robert Stolarik for The New York Times                美国新泽西州，哈肯萨克河上的波特尔大桥建于1910年，亟需新建一座桥来替换。                美联储(Federal Reserve)数年来把利率维持在超低水平。这可能确实帮助美国经济恢复了生机，也对华尔街起到了提振作用，但却并没有解决像波特尔大桥(Portal Bridge)老化这样的问题。这座105年...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151218/c18taiwan/" target="nyt-mirror">美国宣布18.3亿美元对台军售，中国强烈抗议</a>
 </h2>
