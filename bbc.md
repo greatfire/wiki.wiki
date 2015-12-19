@@ -69,7 +69,7 @@
 </h2>
 <p>BBC体育记者大卫·奥恩斯坦（David Ornstein）报导，前荷兰国家队主教练古斯·希丁克或将担任英超切尔西的临时主教练。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151219_usa_b-52_china_comment" target="bbc-mirror">中国国防部：美轰炸机入南海空域“严重挑衅”</a>
 </h2>
