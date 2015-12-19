@@ -45,7 +45,7 @@
 </h2>
 <p>北京两周内二度启动空气污染红色预警，雾霾预计将持续四至五天。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151219_sports_mourhino_sabbatical" target="bbc-mirror">经纪人：穆帅随时可出山 无需休假</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>美国第一家庭周五下午在白宫家庭电影院与金星家庭（有家庭成员在战争中丧生的家庭）一起观看最新电影《星球大战：原力觉醒》。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151219_world_india_gandhis_corruption" target="bbc-mirror">印度国大党领导人因腐败指控出庭</a>
 </h2>
