@@ -46,7 +46,7 @@
 "我所希望的是逐步减少自己的工作量。如果我早晨突然停止所有的工作，那么您很快就会看到我的讣告。音乐是我生命一部分，音乐让我的生命永恒。我并不是为了成功才从事这一行的。"</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQYG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">上万波兰人参加反政府示威活动</a>
 </h2>
@@ -153,7 +153,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQPl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国：全球难民人数创新高</a>
 </h2>
