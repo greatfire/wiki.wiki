@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151219_imf_us_hurdle_clear" target="bbc-mirror">美参院批准IMF改革 中国发言权增加</a>
+</h2>
+<p>美参院批准IMF改革协议。中国跃升为第三大股东。中印巴俄等新兴市场将有更大发言权。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151219_beijing_smog_2nd_day" target="bbc-mirror">北京红色预警中熬过严重雾霾第二日</a>
 </h2>
 <p>北京两周内二度启动空气污染红色预警，雾霾预计将持续四至五天。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_apple_pay_china" target="bbc-mirror">苹果公司将在中国推出Apple Pay</a>
 </h2>
 <p>中国银联与美国苹果公司宣布合作，从2016年起在中国大陆推出Apple新的付款方式Apple Pay。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151218_vid_fldler_castle_r" target="bbc-mirror">视频：走进菲德勒的违章堡垒</a>
-</h2>
-<p>英国人罗伯特·菲德勒十几年前在稻草堆中兴建了他宏伟的堡垒，法庭勒令他拆掉。他邀请BBC记者进内看看他的违章经营的房子。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
