@@ -21,7 +21,7 @@
 </h2>
 <p>在台湾大选的法定竞选活动在周六（19日）正式展开之际，BBC中文网专访了前美国在台协会（AIT）理事主席、布鲁金斯学会资深研究员卜睿哲。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151219_russia_syria_war" target="bbc-mirror">叙利亚战争：俄罗斯有能力提高军事力度</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>北京两周内二度启动空气污染红色预警，雾霾预计将持续四至五天。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151219_sports_mourhino_sabbatical" target="bbc-mirror">经纪人：穆帅随时可出山 无需休假</a>
 </h2>
