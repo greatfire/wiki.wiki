@@ -83,6 +83,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151219_defaming_a_dog" target="bbc-mirror">国际纵横：讽刺泰王爱犬判监15年</a>
+</h2>
+<p>泰国侮辱王室犯法。此法溯源到19世纪初。当时犯法可能被切耳、剁手脚、斩首……</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151218_business_tech_alibaba_web_control" target="bbc-mirror">马云：互联网需要更多政府管治</a>
 </h2>
 <p>中国网商巨头阿里巴巴创始人马云在乌镇世界互联网大会闭幕时呼吁各国加强互联网管治。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151218_coc_china_education_system" target="bbc-mirror">大家谈中国：别让社会雾霾成为心上阴影</a>
 </h2>
 <p>随着互联网信息时代的发展，功利在不经意间逐渐成为当今社会主流。但我们社会发展需要更多“精致”的理性思考者，他们敢担当、明事理、有责任感。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_is_attack" target="bbc-mirror">“伊斯兰国”武装发动的重大攻势遭挫败</a>
-</h2>
-<p>库尔德武装在盟国空中打击支援下打退了“伊斯兰国”武装过去五个月来在伊拉克发动的最大攻势。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
