@@ -17,6 +17,60 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HQNX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾大选倒数计时 总统辩论敲定日期</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）负责选务的中选会18日正式公告第14任正副总统三组候选人名单，包括国民党的朱立伦、王如玄，民进党的蔡英文、陈建仁和代表亲民党的宋楚瑜、徐欣莹。</p>
+<p>
+虽然中选会表示，将举办总统候选人3场、副总统候选人1场，共4场电视政见发表会，各界普遍认为此种形式无法激发火花。</p>
+<p>
+之前一直协调不定的电视辩论时间，终于敲定将于本月26日先举行副总统候选人辩论，总统候选人则在本月27日及1月2日分两场举行。由传统的4家报社、中央通讯社、公共电视，加上民进党坚持的三立电视台，以及2家网路新媒体共同举办。其中两场总统辩论将分别安排媒体与公民提问，参选的国民党、民进党、亲民党皆希望媒体提问秉持公平、公开原则。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18929315/18515054" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18515054_404,00.jpg" alt="Dr. Tsai Ing-wen"></a>
+
+</div> <p>
+<b>三党候选人有备而来</b></p>
+<p>
+目前声势领先的民进党总统候选人蔡英文不擅长辩论，遭对手质疑阻挠辩论，害怕因此带来的选举变数。面对辩论会成局，蔡英文有备而来，近来的选举行程明显减少。她说，虽然电视辩论或政治表演不是她的强项，但她一定会加倍努力，把所有的政策实实在在的向国人报告。</p>
+<p>
+另外，针对国民党近来密集抛售党产，蔡英文也说，国民党是否意图规避选后新民意的检验跟监督，呼吁新国会形成前，政党法与不当党产处分条例也未立法前，国民党必须冻结党产。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18929315/18788633" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18788633_404,00.jpg" alt="Taiwan Wahlen Eric Chu"></a>
+
+</div> <p>
+国民党总统候选人朱立伦则表示，这次辩论最重要是准备政见，要让所有国民做一个选择，比较大家的不同，他是拚经济的候选人，会提出如何让台湾经济走向正循环、自由开放、面对更强的竞争力。</p>
+<p>
+副总统吴敦义也认为朱立伦对政策非常明白，相对于蔡英文的躲躲闪闪、空心，只要抽丝剥茧，就能看出谁的政策能确保两岸和平稳定发展，这是国民党的强项。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18929315/18632736" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18632736_404,00.jpg" alt="Taiwan People First Party - James Soong"></a>
+
+</div> <p>
+此次电视辩论会一波三折，亲民党候选人宋楚瑜胸有成竹，他说，选举辩论是为展现台湾民主价值，国、民两党候选人却相互拖拉，候选人应将未来基本政策方向、作法说明清楚，让选民自由判断，不是含泪委屈投票。</p>
+<p>
+依据选举相关法律，在投票日前10天之内，任何人不得以任何方法形式发表选举民调。日前公布的最新调查，在三组候选人中，46.1%民众支持民进党"英仁配"，16.1%支持国民党"朱玄配"，9.1%支持亲民党"宋莹配"，变化不大。</p>
+<p>
+从趋势来看，这场选举似乎胜负已定，电视辩论也许会带来一些收视率，却未必能提高投票率。</p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HQLB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美轰炸机飞越南海   北京表示很生气</a>
 </h2>
 <p>
@@ -95,7 +149,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQIw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安理会5常任理事国同意新涉叙草案</a>
 </h2>
@@ -684,81 +738,6 @@ rechts
 因安全局势紧张，北约于12月初停止从阿富汗撤军。目前驻扎在阿富汗的12000名外国士兵明年将继续留驻阿富汗。而北约原本计划大规模减少驻阿士兵人数。</p>
 <p>
 一旦德国联邦国防军全面开启叙利亚的军事行动，德国驻外士兵人数将总共超过4300人。德国联邦议院军事委员会主席巴特尔斯（Hans-Peter Bartels）要求联邦议院在做出决定之前首先加强联邦国防军的装备。他在德国电视一台"晨间报道"栏目表示，德国联邦国防军无论在人力还是物力方面，已经"精简的不能再精简"。目前整个联邦国防军的装备不再是百分之百，而是只达到百分之七十。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HPIk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿里否认欲收购《明报》</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）《澳洲金融评论》(Australian Financial Review)周四（12月17日）率先报道此传闻，该报引述一名与中国宣传部门有联系的知情人士表示，阿里巴巴早於今年7月已开始洽购《明报》，目前仍在商讨中，阿里巴巴与《明报》高层均向他透露此消息。知情人士又指，此宗交易将较收购《南华早报》更复杂更费时，因此不会是短期内的事。</p>
-<p>
-<b>阿里否认洽购　明报职工协会关注</b></p>
-<p>
-阿里巴巴发言人回应时否认收购《明报》传闻，但被问到过去一年内有否洽购《明报》，发言人则不作评论。消息刺激《明报》母公司世界华文媒体股价外，也引来《明报》员工关注。明报职工协会发表声明极度关注有关报道，向公司查询后得到回覆，指没有跟阿里巴巴洽谈业务。协会指继续跟进事件，协会促请公司管理层确保编采自主。</p>
-<p>
-《明报》于1959年由着名武侠小说大师丶笔名金庸的查良镛，与其中学同学沈宝新创办，是香港传统主流中文报章之一，以公信力见称，不时作出侦查报道。2012年香港行政长官选战期间，《明报》先后揭发候选人唐英年及梁振英，其大宅均有违章建筑物的报道，引起香港社会关注。目前马来西亚拿督丶世界华文媒体董事会主席张晓卿为《明报》老板，张与中方关系密切，与中资企业在内地投资合作。</p>
-<p>
-
-
-</p>
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E7%9A%84%E7%9C%9F%E5%AE%9E%E6%A8%A1%E6%A0%B7%E5%92%8C%E5%8C%97%E4%BA%AC%E7%9A%84%E8%80%B3%E8%AF%AD/a-18921471" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：中国的真实模样和北京的耳语</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国互联网巨头阿里巴巴收购香港《南华早报》以及阿里巴巴集团副董事长蔡崇信的表态引起德语媒体的广泛关注。 (16.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4%E8%B4%AD%E5%8D%97%E6%97%A9%E5%91%98%E5%B7%A5%E5%85%B3%E6%B3%A8%E7%BC%96%E9%87%87%E8%87%AA%E4%B8%BB/a-18916952" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">阿里巴巴购《南早》　员工关注编采自主 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>《南华早报》集团出售予阿里巴巴集团事宜双方已经签署交易协议。集团宣布将从这次交易中获得一次性的14.2亿港元收入，向股东发放特别股息及作为营运资金。但对《南早》员工而言，却更为关注报章日后的编采自主。 (14.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4%E5%85%A5%E4%B8%BB%E5%8D%97%E5%8D%8E%E6%97%A9%E6%8A%A5-%E6%89%BF%E8%AF%BA%E4%B8%8D%E6%94%B9%E7%BC%96%E9%87%87%E7%8B%AC%E7%AB%8B/a-18912754" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">阿里巴巴入主《南华早报》 承诺不改编采独立 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>盛传多时，阿里巴巴集团周五正式宣布与香港南华早报集团达成协议，收购《南华早报》及其集团旗下其他媒体资产，但未有透露收购金额。阿里巴巴集团执行副主席蔡祟信强调，会坚守编采独立，又指会平衡公正报道中国。 (11.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4%E5%92%8C%E6%96%B0%E9%97%BB%E5%A4%A7%E7%9B%97/a-18877992" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：阿里巴巴和新闻大盗</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>《南华早报》收购案引发关注。曾任其专栏作者的时评人长平认为，马云入主对于该报和香港新闻自由来说，是一个明确的坏消息。 (26.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>换头条有迹可寻<b>?</b><b>　六四事件变阿里助港青创业</b></p>
-<p>
-《明报》近两年风波不断，2014年初撤换时任总编辑刘进图，其后刘进图在街头遇袭身中六刀受重伤，引来香港新闻自由受冲击的恐慌。今年元旦日，《明报》正式委任马来西亚籍传媒人钟天祥任总编辑。钟被视为张晓卿心腹，上任一个月，就发生疑似审查事件。《明报》今年2月2日原以《加国密件记录学生目击六四开枪》为头条报道，但钟天祥却推翻编辑部集体决定，改以《阿里巴巴10亿助港青创业》为头条，引来明报职工协会抗议，发起搁笔行动。</p>
-<p>
-<b>学者：收购港媒有信誉港媒　图控知识份子舆论</b></p>
-<p>
-对于接连传出中资企业入主港媒，有学者认为，是北京政府把控制香港舆论手段带进另一个层次。</p>
-<p>
-香港浸会大学新闻系助理教授杜耀明接受德国之声访问时指出，《南华早报》易主前最大股东是马来西亚大亨郭鹤年，《明报》老板同是来自马来西亚的张晓卿，两者向来与中国关系不错，但信任仍然不足。＂《明报》与《南华早报》读者群都是中上阶层的知识份子丶影响力大，如今要找更亲近、更可以信任的人去管理，然后作出新闻调控。＂</p>
-<p>
-他指出，用政治手段去整治港媒始终有极限，因为香港不如中国内地的报馆，直属中宣部、社长或由部长级官员出任，自由市场情况下，惟有利用间接、有经济规律的统战方法，例如控制报章广告收益和采访权限，而利用中国资金收购港媒是其一方法。</p>
-<p>
-香港中文大学新闻与传播学院讲师梁丽娟则认为，北京政府已明了香港"游戏规则"，从经济手段入手控制舆论。"它就是用你的游戏规则，利用资金主义自由市场去做。其他媒体眼见20亿元高价收购《南早》，会令他们觉得无法抗拒，认为有财路。透过中国资本投资，你也不能说有问题，因为基於自由市场方式，这是公平的。"</p>
-<p>
-＂不过，收购传媒的始终是民营资金，不只为服务国家，也得看市场效益。＂梁丽娟向德国之声解释，企业收购有公信力的媒体，就是看准其影响力，如果收购後作出审查而令公信力下降，就失去其影响力，对在商言商的企业家来说，都不愿承担＂负资产＂。</p>
 
 </p>
 <p>
