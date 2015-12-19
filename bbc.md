@@ -63,7 +63,7 @@
 </h2>
 <p>中国网商巨头阿里巴巴创始人马云在乌镇世界互联网大会闭幕时呼吁各国加强互联网管治。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_apple_pay_china" target="bbc-mirror">苹果公司将在中国推出Apple Pay</a>
 </h2>
