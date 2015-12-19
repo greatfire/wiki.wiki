@@ -128,7 +128,7 @@
 </h2>
 <p>中国在联合国谈判中联合盟友，推动认可对互联网进行国家管控，试图扩大其网络治理方式的国际影响力。习近平在世界互联网大会上演讲，支持“互联网主权”。                Aly Song/Reuters                周三，中国国家主席习近平在中国嘉兴参加第二届世界互联网大会开幕式。                                    Andrew Burton/Getty Images                    联合国本周的一场会议公布的成果文件显示出，中国正更积极地寻求对互联网治理方式施加影响力。                    过...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151217/c17poland/" target="nyt-mirror">寻找纳粹列车宝藏的梦想再度破灭</a>
 </h2>
