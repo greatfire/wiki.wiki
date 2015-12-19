@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151219_world_india_gandhis_corruption" target="bbc-mirror">印度国大党领导人年因腐败指控出庭</a>
+</h2>
+<p>印度反对党国大党正副党魁甘地母子因非法党产收购案，被控贪腐出庭接受聆讯。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151219_entertainment_star_wars_record" target="bbc-mirror">《星球大战：原力觉醒》首映夜票房创纪录</a>
 </h2>
 <p>电影业界指，《星球大战》最新电影在北美开创首映夜票房记录。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_tw_election_tv_dabate_date" target="bbc-mirror">台湾主要政党敲定大选电视辩论日期</a>
 </h2>
 <p>台湾三大政党终于就2016台湾大选电视辩论与有关媒体达成协议。12月26日先举行副总统辩论，12月27日举行首场总统辩论，1月2日再举办第二场总统辩论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_rwandans_vote" target="bbc-mirror">卢旺达就允许总统卡加梅第三次连任举行公投</a>
-</h2>
-<p>如果卡加梅成功连任，他的总统任期将持续到2034年。预料，绝大多数卢旺达人会投票支持修改宪法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
