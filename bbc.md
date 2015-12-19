@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151219_football_chelsea_manager_talks" target="bbc-mirror">希丁克与切尔西就主教练职位展开谈判</a>
+</h2>
+<p>BBC体育记者大卫·奥恩斯坦（David Ornstein）报导，前荷兰国家队主教练古斯·希丁克或将担任英超切尔西的临时主教练。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151219_usa_b-52_china_comment" target="bbc-mirror">中国国防部：美轰炸机入南海空域“严重挑衅”</a>
 </h2>
 <p>中国国防部在周六（12月19日）就美军B-52轰炸机进入中国南海人工岛礁空域作出回应，形容美军的行为是严重的军事挑衅。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_is_attack" target="bbc-mirror">“伊斯兰国”武装发动的重大攻势遭挫败</a>
 </h2>
 <p>库尔德武装在盟国空中打击支援下打退了“伊斯兰国”武装过去五个月来在伊拉克发动的最大攻势。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151218_fosun_guo_guangchang_new_york" target="bbc-mirror">复星集团董事长郭广昌现身纽约</a>
-</h2>
-<p>这表明，无论上周郭广昌因何“失联”，这名被称为“中国巴菲特”的民营企业家目前并没有失去出境的自由。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
