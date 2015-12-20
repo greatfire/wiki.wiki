@@ -47,6 +47,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_china_shenzhen_collapse" target="bbc-mirror">广东深圳山体滑坡逾20幢楼房倒塌</a>
+</h2>
+<p>中国广东当局表示，深圳市光明新区发生山体滑坡，导致区内工业园区20多幢楼房坍塌。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_brazil_dam_collapse_charge" target="bbc-mirror">巴西水坝溃堤矿灾：法官冻结母公司资产</a>
 </h2>
 <p>巴西联邦法院针对上月发生的一起尾矿坝溃堤事故，冻结英澳采矿巨头必和必拓与淡水河谷公司的当地资产。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151219_us_star_wars_white_house" target="bbc-mirror">视频：风暴兵和R2-D2闯入白宫？</a>
 </h2>
 <p>美国第一家庭周五下午在白宫家庭电影院与金星家庭（有家庭成员在战争中丧生的家庭）一起观看最新电影《星球大战：原力觉醒》。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151219_world_india_gandhis_corruption" target="bbc-mirror">印度国大党领导人因腐败指控出庭</a>
-</h2>
-<p>印度反对党国大党正副党魁甘地母子因非法党产收购案，被控贪腐出庭接受聆讯。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
