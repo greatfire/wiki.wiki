@@ -27,7 +27,7 @@
 </h2>
 <p>德里女大学生轮奸案中最年轻的一名案犯20日刑满获释。数十人在德里抗议示威，其中包括轮奸受害者的父母。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_afghan_helmand_plea" target="bbc-mirror">阿富汗官员通过脸书向总统发出求援呼吁</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>2015世俱杯决赛12月20日晚在横滨展开角逐，结果西甲劲旅巴塞罗那3比0击败阿根廷的河床队，第三次获得世俱杯。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_taiping_island_taiwan" target="bbc-mirror">台湾学者登太平岛 论证岛屿与岩礁之分</a>
 </h2>
