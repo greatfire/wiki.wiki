@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_spain_elections" target="bbc-mirror">西班牙大选结果揭晓 执政党严重受挫</a>
+</h2>
+<p>分析人士指出，人民党虽然获得了最多的议席，但是很难组成一个联合政府，因为人民党即便和自己的盟友公民党联合，也无法获得绝对多数。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_syria_idlib_strike" target="bbc-mirror">叙利亚城市受空袭“数十人丧生”</a>
 </h2>
 <p>伊德利卜遭受连串空袭，至少43人被炸死。当地居民相信，俄国战机发起空袭。俄方迄今还未证实是否空袭该地区。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>中国国土资源部微博称，广东地质灾害应急专家组在现场开展应急调查，初步查明深圳光明新区垮塌体为人工堆土，原有山体没有滑动。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_dehli_rapist_release" target="bbc-mirror">抗议声中 德里轮奸案少年犯获释</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_korea_china_fta_taiwan" target="bbc-mirror">中韩澳FTA生效台湾“自由贸易”争论持续</a>
 </h2>
 <p>中国与韩国及澳大利亚的自由贸易协定正式生效，台湾商界担忧这低迷经济持续投下不稳定性。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_china_shenzhen_collapse" target="bbc-mirror">广东深圳山体滑坡楼房倒塌 59人失踪</a>
-</h2>
-<p>深圳市应急办主任杨峰在星期日（12月20日）晚间表示，截至当天23时，深圳山体滑坡事件中失联人员总数已经上升到59名，其中男性36名，女性23名。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
