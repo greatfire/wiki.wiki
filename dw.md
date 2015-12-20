@@ -17,6 +17,52 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HQoC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法航：机上炸弹之说，一场乌龙</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）法航董事长兼首席执行长加热（Frederic Gagey）周日表示，法航一架从毛里求斯飞往巴黎的463号航班上一名乘客发现的可疑物件并非危险物品，而由此发出的警报是"错误的"。该机在肯尼亚第二大城市蒙巴萨（Mombasa）迫降。他说，发现的"物件不会导致爆炸。"</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E6%95%99%E5%B8%88%E6%89%BF%E8%AE%A4%E7%BC%96%E9%80%A0%E8%A2%AD%E5%87%BB%E4%BA%8B%E4%BB%B6/a-18916392" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">巴黎教师承认编造袭击事件</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>对巴黎一名幼儿园教师的持刀袭击事件周一成为头条新闻。然而，检方如今发现，这名教师编造了所谓“伊斯兰国”支持者的这桩袭击事件。 (14.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BC%A6%E6%95%A6%E5%9C%B0%E9%93%81%E6%8C%81%E5%88%80%E4%BC%A4%E4%BA%BA%E6%A1%88-%E8%AD%A6%E6%96%B9%E7%A7%B0%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB/a-18897750" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伦敦地铁持刀伤人案 警方称恐怖袭击</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>一名男子周六晚在伦敦一个地铁车站持刀行凶，刺伤多人后被警察逮捕。目击者称，凶手曾喊话，他是要报复英国的叙利亚政策。
+(06.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+有报道称，物件是一个纸箱，里面有纸张和一个计时器。肯尼亚内政部周日表示，警方至少审讯了与此事有关的4 人，其中两人受嫌将物件置放在机上。一名不愿透露姓名的警官说，物件看上去像是个计时器。他还说，纸箱内没有发现可能引爆的东西，但对计时器还在做进一步分析。</p>
+<p>
+<b>担心恐袭</b></p>
+<p>
+肯尼亚航空监管局在其脸书上修改了一份声明，现在的文字称法航客机迫降的原因是发现了"可疑物件"，而之前的声明则声称安全力量"粉碎了一次炸弹袭击企图"。</p>
+<p>
+这架法航波音777型客机于周日当地时间中午12：37分在蒙巴萨机场迫降。机上共有乘客459人，机组人员14人。事件中无人受伤。事后法航说，正在计划今天晚些时候用另一架飞机将乘客从蒙巴萨接出、飞往巴黎。</p>
+<p>
+自巴黎于今年11月13日遭受导致130人死亡的国际性恐怖袭击以来，人们特别对炸弹产生恐慌。盘踞在叙利亚和伊拉克的所谓"伊斯兰国"声称对巴黎血案负责。自那时至今，法国处在紧急状态中。</p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HQgz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：强硬威胁下的抗争与转折</a>
 </h2>
 <p>
@@ -652,44 +698,6 @@ rechts
 <p>
 各国还希望在尽快在一月达成叙利亚全国停火。然而叙利亚总统阿萨德警告，任何迫使叙利亚政权更迭的行为都将使冲突延长。阿萨德的命运至今仍是各方无法达成一致的症结。阿萨德的主要盟友俄罗斯和伊朗拒绝强迫阿萨德下台，美国和其他国家则支持反对派，希望结束阿萨德政权。另一个有待商议的问题是哪一个反对派组织能参与叙利亚的政治转型，而哪些组织将被归类为恐怖组织。</p>
 
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HQIf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中英专家见证俄打开被击落战机黑匣子</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）法新社记者从现场发来报道称，技术人员周五（12月18日）使用螺丝刀、钻头和真空吸尘器打开了黑匣子。全程现场直播，在场的还有军方人员和数十名记者。</p>
-<p>
-俄罗斯空军表示，调查结果将于下周一公布。</p>
-<p>
-俄罗斯空军副总司令德罗诺夫（Sergei Dronov）表示，按照普京总统的指示，黑匣子只能在外国专家在场的情况下被打开，而调查过程也将对"俄罗斯和国际公众"公开。</p>
-<p>
-11月24日，一架俄罗斯SU-24战斗机在叙利亚边境地带被土耳其空军击落，造成一名飞行员和一名营救人员死亡。</p>
-<p>
-土耳其方面认为俄罗斯战机进入其领空、忽视其多次发出的警告，莫斯科则一直强调，飞机没有越过叙利亚边境，并指安卡拉的行为是一场预谋的挑衅。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18929013/18926174" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18926174_401,00.jpg" alt="Russland Türkei Syrien Black Box vom Su-24M in Moskau geöffnet" title="俄罗斯表示将保证调查过程透明"></a>
-<p>俄罗斯表示将保证调查过程透明</p>
-</div> <p>
-德罗诺夫表示："我们有充分的证据证明，俄罗斯飞机没有侵犯土耳其的领空。"他还说，飞机被击落前在距离土耳其边界5.5公里的叙利亚领空内飞行。</p>
-<p>
-德罗诺夫指出，黑匣子从飞机坠落地点取出后，直至周五公布于众都没有被碰触过。</p>
-<p>
-俄罗斯空军介绍，他们向14个国家发出监督调查的邀请，只有中国和英国接受了邀请。</p>
-<p>
-据法新社报道，当黑匣子被打开时，美国的专家也在现场。</p>
-<p>
-俄罗斯空军称，黑匣子外壳严重受损，包括多处刮痕和凹陷。</p>
-<p>
-普京认为，黑匣子的数据分析将帮助确定被击落飞机的飞行路线和位置，这些也是莫斯科和安卡拉迄今争执不休的内容。但是他也强调，任何黑匣子的调查结果都不会缓解俄罗斯在这件事上的怒火。</p>
 
 </p>
 <p>
