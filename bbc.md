@@ -21,7 +21,7 @@
 </h2>
 <p>中国深圳市光明新区发生山体滑坡，导致区内柳溪工业园区多幢楼房坍塌，</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_air_france_kenya" target="bbc-mirror">炸弹疑云 法航客机紧急降落肯尼亚</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>美国将调查B-52轰炸机“误闯”南中国海岛礁一事之际，中国外长王毅警告“域外国家”勿在南海“煽风点火”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151220_jimmy_hill_death" target="bbc-mirror">英国足球名宿吉米·希尔逝世享年87岁</a>
 </h2>
