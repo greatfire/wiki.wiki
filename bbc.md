@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_air_france_kenya" target="bbc-mirror">炸弹疑云 法航客机紧急降落肯尼亚</a>
+</h2>
+<p>一架载有470多人的法航客机，在飞往巴黎途中紧急降落肯尼亚。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_thai_crash" target="bbc-mirror">泰国旅游大巴翻车 据报车上载有中国游客</a>
+</h2>
+<p>翻车事故造成12人死亡，14人受伤。但是对于乘客的国籍，存在不同的报道。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_korea_annual_idiom" target="bbc-mirror">今年韩国最具代表性成语：“昏庸无道”</a>
 </h2>
 <p>时值年末，韩国《教授新闻》针对全国各大学教授实施提名与问卷调查，选定了“昏庸无道”作为今年最具代表性的成语。</p>
@@ -69,13 +81,13 @@
 </h2>
 <p>BBC电视台足球节目《今日比赛》（Match of the Day）前主持人吉米·希尔（Jimmy Hill）于英国时间周六（12月19日）逝世，他曾致力废除职员球员薪酬上限制度。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151219_taiwan_bush_book" target="bbc-mirror">卜睿哲: 北京不应对蔡英文太快作出反应</a>
 </h2>
 <p>在台湾大选的法定竞选活动在周六（19日）正式展开之际，BBC中文网专访了前美国在台协会（AIT）理事主席、布鲁金斯学会资深研究员卜睿哲。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151219_sports_hiddink" target="bbc-mirror">希丁克临时挂帅切尔西接替穆里尼奥</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151219_beijing_smog_2nd_day" target="bbc-mirror">北京红色预警中熬过严重雾霾第二日</a>
 </h2>
 <p>北京两周内二度启动空气污染红色预警，雾霾预计将持续四至五天。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151219_sports_mourhino_sabbatical" target="bbc-mirror">经纪人：穆帅随时可出山 无需休假</a>
-</h2>
-<p>近日被二炒鱿鱼“穆帅”穆里尼奥的经纪人称，切尔西前教头身体好、心气高，无需休假，可即日执教。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151219_us_star_wars_white_house" target="bbc-mirror">视频：风暴兵和R2-D2闯入白宫？</a>
-</h2>
-<p>美国第一家庭周五下午在白宫家庭电影院与金星家庭（有家庭成员在战争中丧生的家庭）一起观看最新电影《星球大战：原力觉醒》。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
