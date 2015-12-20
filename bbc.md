@@ -33,7 +33,7 @@
 </h2>
 <p>中国与韩国及澳大利亚的自由贸易协定正式生效，台湾商界担忧这低迷经济持续投下不稳定性。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_china_shenzhen_collapse" target="bbc-mirror">广东深圳山体滑坡致楼房倒塌　伤亡情况未明</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>巴西联邦法院针对上月发生的一起尾矿坝溃堤事故，冻结英澳采矿巨头必和必拓与淡水河谷公司的当地资产。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_south_china_sea_us_bombers" target="bbc-mirror">南海争议：中国外长王毅警告勿“煽风点火”</a>
 </h2>
