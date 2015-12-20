@@ -75,7 +75,7 @@
 </h2>
 <p>俄罗斯总统普京表示，俄罗斯在叙利亚的军事行动“尚未发挥全力”，他警告说俄罗斯已经准备好提高军事介入的力度。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151219_swiss_syria" target="bbc-mirror">瑞士就叙利亚视频调查一穆斯林组织领导</a>
 </h2>
