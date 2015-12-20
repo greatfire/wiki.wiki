@@ -51,7 +51,7 @@
 </h2>
 <p>相对于岛屿，岩礁因不能维持人类居住及本身经济生活，在《联合国海洋法公约》的规范下不得拥有专属经济区或大陆架。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_indonesia_ferry" target="bbc-mirror">印尼继续救援失事客轮 39人获救</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中国与韩国及澳大利亚的自由贸易协定正式生效，台湾商界担忧这低迷经济持续投下不稳定性。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_china_shenzhen_collapse" target="bbc-mirror">广东深圳山体滑坡楼房倒塌 59人失踪</a>
 </h2>
