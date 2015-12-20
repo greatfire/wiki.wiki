@@ -69,7 +69,7 @@
 </h2>
 <p>英国宇航员皮克将协助另外两位宇航员跨出国际空间站进行太空行走。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151219_uk_panic_saturday" target="bbc-mirror">圣诞节前最后周六 英国商家提前降价促销</a>
 </h2>
