@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_taiping_island_taiwan" target="bbc-mirror">台湾学者登太平岛 论证岛屿与岩礁之分</a>
+</h2>
+<p>相对于岛屿，岩礁因不能维持人类居住及本身经济生活，在《联合国海洋法公约》的规范下不得拥有专属经济区或大陆架。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_indonesia_ferry" target="bbc-mirror">印尼继续救援失事客轮 39人获救</a>
+</h2>
+<p>周六在印尼苏拉威西岛附近海域遇险的客轮，目前已经证实有三人死亡，大约有80人失联，39人获救。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_air_france_investigate" target="bbc-mirror">法航客机炸弹疑云 肯尼亚逮捕一名乘客</a>
 </h2>
 <p>一架载有470多人的法航客机，在飞往巴黎途中因厕所内发现可疑包裹紧急降落肯尼亚。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>中国深圳市光明新区发生山体滑坡，导致区内柳溪工业园区多幢楼房坍塌，</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_air_france_kenya" target="bbc-mirror">炸弹疑云 法航客机紧急降落肯尼亚</a>
 </h2>
@@ -105,7 +117,7 @@
 </h2>
 <p>美国将调查B-52轰炸机“误闯”南中国海岛礁一事之际，中国外长王毅警告“域外国家”勿在南海“煽风点火”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151220_jimmy_hill_death" target="bbc-mirror">英国足球名宿吉米·希尔逝世享年87岁</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151219_sports_hiddink" target="bbc-mirror">希丁克临时挂帅切尔西接替穆里尼奥</a>
 </h2>
 <p>前荷兰国家队教练古斯·希丁克（Guus Hiddink）被任命为英超切尔西俱乐部本赛季的临时主教练，接替已被解雇的何塞·穆里尼奥（Jose Mourinho）。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151219_russia_syria_war" target="bbc-mirror">叙利亚战争：俄罗斯有能力提高军事力度</a>
-</h2>
-<p>俄罗斯总统普京表示，俄罗斯在叙利亚的军事行动“尚未发挥全力”，他警告说俄罗斯已经准备好提高军事介入的力度。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151219_swiss_syria" target="bbc-mirror">瑞士就叙利亚视频调查一穆斯林组织领导</a>
-</h2>
-<p>瑞士当局就在叙利亚制作的一段视频调查瑞士一个主要的穆斯林组织的领导人是否涉嫌恐怖主义活动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
