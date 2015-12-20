@@ -21,7 +21,7 @@
 </h2>
 <p>中国广东深圳市当局表示，光明新区发生山体滑坡，导致区内工业园区楼房坍塌，目前未知具体受困人数。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_brazil_dam_collapse_charge" target="bbc-mirror">巴西水坝溃堤矿灾：法官冻结母公司资产</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>据称，2020年东京奥运会预计总开支将达到99.8亿英镑（约1.8万亿日元），是原来预算的6倍多。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151219_uk_science_tim_space_walk" target="bbc-mirror">英国宇航员皮克“将协助太空行走”</a>
 </h2>
