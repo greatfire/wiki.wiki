@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151220/t20dutchart/" target="nyt-mirror">24幅荷兰失窃油画在乌克兰露面</a>
+</h2>
+<p>西弗兰里博物馆的这些收藏展现了荷兰黄金时代的风貌，它们于十年前失窃。乌克兰的一个民兵组织今夏主动联系荷方，声称救下了这批作品，但索要的赎金却让博物馆难以接受。                Westfries Museum, via Agence France-Presse — Getty Images                雅克布·瓦本创作的《女儿国》是荷兰霍伦的西弗兰里博物馆于2005年失窃的24幅画作之一。                                    Olaf Kraak/Agence France-Presse — Getty Images      ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151220/c20yushu/" target="nyt-mirror">变味的藏人赛马节：传统竞技场成政府唱赞歌舞台</a>
 </h2>
 <p>青藏高原上一年一度的赛马节正成为中国政府进行武力展示和政治宣传的舞台。官方全面控制传统节日，试图向外界展示传统藏文化的繁荣发展及“开放、自由”的藏区形象。                Gilles Sabrie for The New York TimesGilles Sabrie for The New York Times                在赛马节上的传统藏族舞蹈表演。                中国巴塘草原——女的个个衣着华丽，穿戴着亮丽的丝质裙装、银色腰带、绿松石和珊瑚项链。男的脚蹬靴子，戴着牛仔帽，在场上闲逛。一些游牧民从四川的谷地骑了好几天的摩托车过来。他们来到...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151217/c17fed/" target="nyt-mirror">美联储上调利率，显示经济复苏信心</a>
 </h2>
 <p>美联储周三宣布将提高短期利率。上轮经济危机以来，美联储一直将利率维持在接近零的水平。这次里程碑式的加息是美联储主席耶伦所做的最重要、风险最大的决定。                Stephanie Keith/Reuters                本周二，示威者聚集在纽约联邦储备银行大楼外。一些人批评加息决定，认为美联储追踪的失业数据指标有误导之嫌。                华盛顿——本周三，美联储(Federal Reserve)表示将自金融危机爆发以来首次提高短期利率。就在全球其他很多地区的经济发展步履维艰之际，此举给美国经济的强劲投下了信任票。这个决定符合外界的广泛预期，...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151217/c17internet/" target="nyt-mirror">中国力推“互联网主权”，维护网络管控合理性</a>
-</h2>
-<p>中国在联合国谈判中联合盟友，推动认可对互联网进行国家管控，试图扩大其网络治理方式的国际影响力。习近平在世界互联网大会上演讲，支持“互联网主权”。                Aly Song/Reuters                周三，中国国家主席习近平在中国嘉兴参加第二届世界互联网大会开幕式。                                    Andrew Burton/Getty Images                    联合国本周的一场会议公布的成果文件显示出，中国正更积极地寻求对互联网治理方式施加影响力。                    过...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
