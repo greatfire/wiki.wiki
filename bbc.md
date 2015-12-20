@@ -51,7 +51,7 @@
 </h2>
 <p>一架载有470多人的法航客机，在飞往巴黎途中因厕所内发现可疑包裹紧急降落肯尼亚。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_pic_shenzhenlandslide" target="bbc-mirror">图辑：深圳山体滑坡楼房坍塌</a>
 </h2>
@@ -99,37 +99,37 @@
 </h2>
 <p>中国与韩国及澳大利亚的自由贸易协定正式生效，台湾商界担忧这低迷经济持续投下不稳定性。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_china_shenzhen_collapse" target="bbc-mirror">广东深圳山体滑坡楼房倒塌 59人失踪</a>
 </h2>
 <p>深圳市应急办主任杨峰在星期日（12月20日）晚间表示，截至当天23时，深圳山体滑坡事件中失联人员总数已经上升到59名，其中男性36名，女性23名。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_china_shenzhen_collapse" target="bbc-mirror">广东深圳山体滑坡楼房倒塌 数十人失踪</a>
 </h2>
 <p>中国深圳市光明新区发生山体滑坡，导致区内工业园区20多幢楼房坍踏，官方将失联人数从41人再调整至最初报道的22人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_china_shenzhen_collapse" target="bbc-mirror">广东深圳山体滑坡致楼房倒塌　伤亡情况未明</a>
 </h2>
 <p>中国广东深圳市当局表示，光明新区发生山体滑坡，导致区内工业园区楼房坍塌，目前未知具体受困人数。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_china_shenzhen_collapse" target="bbc-mirror">广东深圳山体滑坡　十多幢楼房倒塌</a>
 </h2>
 <p>中国广东当局表示，深圳市光明新区发生山体滑坡，导致区内工业园区十多幢楼房坍塌，具体受困人数未明。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_china_shenzhen_collapse" target="bbc-mirror">广东深圳山体滑坡逾20幢楼房倒塌</a>
 </h2>
 <p>中国广东当局表示，深圳市光明新区发生山体滑坡，导致区内工业园区20多幢楼房坍塌。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_brazil_dam_collapse_charge" target="bbc-mirror">巴西水坝溃堤矿灾：法官冻结母公司资产</a>
 </h2>
