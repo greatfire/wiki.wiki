@@ -140,7 +140,7 @@
 </h2>
 <p>比利时当局称曾掌握巴黎袭击逃犯藏匿地点，但由于法律禁止警察在夜间搜查私人住宅，该袭击者可能因此得以逃之夭夭。照章办事的决定再次引发安全和公民自由间平衡的讨论。                Geert Vanden Wijngaert/Associated Press                上个月，在巴黎袭击事件发生三天之后，布鲁塞尔街道上的警察。                                    Belgian Federal Police, via Associated Press                    萨拉赫·阿卜杜勒萨拉姆的照片，拍摄日期不详...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151217/c17northkorea/" target="nyt-mirror">朝鲜以反朝罪名判处加拿大籍牧师终身劳教</a>
 </h2>
