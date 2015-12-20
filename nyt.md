@@ -32,7 +32,7 @@
 </h2>
 <p>研究显示，子女抚养方面的阶级差异正在扩大。富裕家庭将子女看成需要精心培育的工程，工薪阶层父母则寄望子女自然成长。不同的养育方式将孩子置于不同的发展道路。                    Adam Higton                                        美国贫富家庭子女的生活差异，看起来比以往任何时候都大。皮尤研究中心(Pew Research Center)的一项新调查发现，富裕家庭完全按日程安排行事，子女跳芭蕾、踢足球、参加课外项目。这些家庭通常是双亲家庭，家长会花大量时间给子女读书，并且担心他们的焦虑程度和紧张的日程安排。调查也发现，贫困家庭的孩子...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151220/c20china/" target="nyt-mirror">美国轰炸机误入南海争议岛屿空域</a>
 </h2>
@@ -104,7 +104,7 @@
 </h2>
 <p>北京房山区新建豪华公共厕所，配备了无线网络、电视、自动提款机和电动汽车充电桩，吸引了不少人慕名参观。有人抱怨如厕环境虽然改观，但等待时间太长了。                Gilles Sabrie for The New York Times                北京房山区推出了一座先进的公共厕所，其中配有无线网络、提款机、手机和电动汽车充电设施，以及个人电视屏幕。                                    Gilles Sabrie for The New York Times                    房山公厕外的标识牌推广其中的一些...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151217/c17xinjiang/" target="nyt-mirror">中国官媒称新疆煤矿案嫌疑人承认参加圣战</a>
 </h2>
