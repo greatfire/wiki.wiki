@@ -27,7 +27,7 @@
 </h2>
 <p>一架载有470多人的法航客机，在飞往巴黎途中因厕所内发现可疑包裹紧急降落肯尼亚。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151220_cwc_final" target="bbc-mirror">世俱杯：巴萨三球完胜击败河床夺冠</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>美国总统民主党候选人辩论大会上，伯尼·桑德斯（Bernie Sanders）为下属窃取竞选数据一事向希拉里·克林顿（Hillary Clinton）致歉。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_korea_china_fta_taiwan" target="bbc-mirror">中韩澳FTA生效台湾“自由贸易”争论持续</a>
 </h2>
