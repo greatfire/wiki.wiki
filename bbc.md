@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_china_shenzhen_collapse" target="bbc-mirror">广东深圳山体滑坡致楼房倒塌　伤亡情况未明</a>
+</h2>
+<p>中国广东深圳市当局表示，光明新区发生山体滑坡，导致区内工业园区楼房坍塌，目前未知具体受困人数。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_brazil_dam_collapse_charge" target="bbc-mirror">巴西水坝溃堤矿灾：法官冻结母公司资产</a>
 </h2>
 <p>巴西联邦法院针对上月发生的一起尾矿坝溃堤事故，冻结英澳采矿巨头必和必拓与淡水河谷公司的当地资产。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151219_usa_b-52_china_comment" target="bbc-mirror">中国国防部：美轰炸机入南海空域“严重挑衅”</a>
 </h2>
 <p>中国国防部在周六（12月19日）就美军B-52轰炸机进入中国南海人工岛礁空域作出回应，形容美军的行为是严重的军事挑衅。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151219_syria_united_nations_resolution" target="bbc-mirror">叙利亚战争：联合国安理会一致通过和平计划</a>
-</h2>
-<p>联合国安全理事会（UN Security Council）一致通过有关叙利亚和平进程的决议案，但阿萨德的去向仍有待商讨。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
