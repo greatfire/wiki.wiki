@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_brazil_dam_collapse_charge" target="bbc-mirror">巴西水坝溃堤矿灾：法官冻结母公司资产</a>
+</h2>
+<p>巴西联邦法院针对上月发生的一起尾矿坝溃堤事故，冻结英澳采矿巨头必和必拓与淡水河谷公司的当地资产。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_south_china_sea_us_bombers" target="bbc-mirror">南海争议：中国外长王毅警告勿“煽风点火”</a>
+</h2>
+<p>美国将调查B-52轰炸机“误闯”南中国海岛礁一事之际，中国外长王毅警告“域外国家”勿在南海“煽风点火”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151220_jimmy_hill_death" target="bbc-mirror">英国足球名宿吉米·希尔逝世享年87岁</a>
+</h2>
+<p>BBC电视台足球节目《今日比赛》（Match of the Day）前主持人吉米·希尔（Jimmy Hill）于英国时间周六（12月19日）逝世，他曾致力废除职员球员薪酬上限制度。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151219_taiwan_bush_book" target="bbc-mirror">卜睿哲: 北京不应对蔡英文太快作出反应</a>
 </h2>
 <p>在台湾大选的法定竞选活动在周六（19日）正式展开之际，BBC中文网专访了前美国在台协会（AIT）理事主席、布鲁金斯学会资深研究员卜睿哲。</p>
@@ -39,7 +57,7 @@
 </h2>
 <p>瑞士当局就在叙利亚制作的一段视频调查瑞士一个主要的穆斯林组织的领导人是否涉嫌恐怖主义活动。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151219_sports_tokyo_2020_olympics" target="bbc-mirror">东京奥运会“耗近百亿英镑超预算6倍”</a>
 </h2>
@@ -57,7 +75,7 @@
 </h2>
 <p>英国零售研究中心表示，大约有1260万英国人将在圣诞节前最后周末到商店街上采购圣诞节用品和礼品。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151219_imf_us_hurdle_clear" target="bbc-mirror">美参院批准IMF改革 中国发言权增加</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151219_syria_united_nations_resolution" target="bbc-mirror">叙利亚战争：联合国安理会一致通过和平计划</a>
 </h2>
 <p>联合国安全理事会（UN Security Council）一致通过有关叙利亚和平进程的决议案，但阿萨德的去向仍有待商讨。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151219_beijing_smog_2nd_red_alert_issued" target="bbc-mirror">北京雾霾：第二次空气污染红色预警启动</a>
-</h2>
-<p>中国首都在两周内第二次启动空气重污染最高级别的红色预警，严重的雾霾将横跨周末持续四天。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_un_syria_resolution" target="bbc-mirror">联合国安理会通过叙利亚和平进程决议</a>
-</h2>
-<p>主持会议的美国国务卿克里说，决议向有关各方发出一个明确的信息，现在是结束叙利亚杀戮的时候了。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151218_us_china_sea_b52" target="bbc-mirror">美称调查B52误入南海中国人造岛礁空域</a>
-</h2>
-<p>美国媒体引述五角大楼说，美军一架B-52轰炸机上周在南海错误进入中国人工岛礁2海里范围内，将对此事开展调查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
