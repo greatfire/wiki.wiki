@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_dehli_rapist_release" target="bbc-mirror">抗议声中 德里轮奸案少年犯获释</a>
+</h2>
+<p>德里女大学生轮奸案中最年轻的一名案犯20日刑满获释。数十人在德里抗议示威，其中包括轮奸受害者的父母。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_afghan_helmand_plea" target="bbc-mirror">阿富汗官员通过脸书向总统发出求援呼吁</a>
 </h2>
 <p>阿富汗赫尔曼德省副省长拉苏尔亚尔警告阿富汗总统加尼，过去两天在赫尔曼德省已经有90名士兵被打死，赫尔曼德省将落入塔利班之手。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>2015世俱杯决赛12月20日晚在横滨展开角逐，结果西甲劲旅巴塞罗那3比0击败阿根廷的河床队，第三次获得世俱杯。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_taiping_island_taiwan" target="bbc-mirror">台湾学者登太平岛 论证岛屿与岩礁之分</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_china_shenzhen_collapse" target="bbc-mirror">广东深圳山体滑坡逾20幢楼房倒塌</a>
 </h2>
 <p>中国广东当局表示，深圳市光明新区发生山体滑坡，导致区内工业园区20多幢楼房坍塌。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_brazil_dam_collapse_charge" target="bbc-mirror">巴西水坝溃堤矿灾：法官冻结母公司资产</a>
-</h2>
-<p>巴西联邦法院针对上月发生的一起尾矿坝溃堤事故，冻结英澳采矿巨头必和必拓与淡水河谷公司的当地资产。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
