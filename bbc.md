@@ -45,7 +45,7 @@
 </h2>
 <p>一架载有470多人的法航客机，在飞往巴黎途中紧急降落肯尼亚。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_thai_crash" target="bbc-mirror">泰国旅游大巴翻车 据报车上载有中国游客</a>
 </h2>
