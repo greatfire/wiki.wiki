@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_afghan_helmand_plea" target="bbc-mirror">阿富汗官员通过脸书向总统发出求援呼吁</a>
+</h2>
+<p>阿富汗赫尔曼德省副省长拉苏尔亚尔警告阿富汗总统加尼，过去两天在赫尔曼德省已经有90名士兵被打死，赫尔曼德省将落入塔利班之手。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_air-france_false_alert" target="bbc-mirror">法航客机紧急降落肯尼亚 虚惊一场</a>
+</h2>
+<p>一架载有470多人的法航客机，在飞往巴黎途中因厕所内发现可疑包裹紧急降落肯尼亚。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151220_cwc_final" target="bbc-mirror">世俱杯：巴萨三球完胜击败河床夺冠</a>
+</h2>
+<p>2015世俱杯决赛12月20日晚在横滨展开角逐，结果西甲劲旅巴塞罗那3比0击败阿根廷的河床队，第三次获得世俱杯。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_taiping_island_taiwan" target="bbc-mirror">台湾学者登太平岛 论证岛屿与岩礁之分</a>
 </h2>
 <p>相对于岛屿，岩礁因不能维持人类居住及本身经济生活，在《联合国海洋法公约》的规范下不得拥有专属经济区或大陆架。</p>
@@ -39,7 +57,7 @@
 </h2>
 <p>中国深圳市光明新区发生山体滑坡，导致区内柳溪工业园区多幢楼房坍塌，</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_air_france_kenya" target="bbc-mirror">炸弹疑云 法航客机紧急降落肯尼亚</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_south_china_sea_us_bombers" target="bbc-mirror">南海争议：中国外长王毅警告勿“煽风点火”</a>
 </h2>
 <p>美国将调查B-52轰炸机“误闯”南中国海岛礁一事之际，中国外长王毅警告“域外国家”勿在南海“煽风点火”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151220_jimmy_hill_death" target="bbc-mirror">英国足球名宿吉米·希尔逝世享年87岁</a>
-</h2>
-<p>BBC电视台足球节目《今日比赛》（Match of the Day）前主持人吉米·希尔（Jimmy Hill）于英国时间周六（12月19日）逝世，他曾致力废除职员球员薪酬上限制度。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151219_taiwan_bush_book" target="bbc-mirror">卜睿哲: 北京不应对蔡英文太快作出反应</a>
-</h2>
-<p>在台湾大选的法定竞选活动在周六（19日）正式展开之际，BBC中文网专访了前美国在台协会（AIT）理事主席、布鲁金斯学会资深研究员卜睿哲。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151219_sports_hiddink" target="bbc-mirror">希丁克临时挂帅切尔西接替穆里尼奥</a>
-</h2>
-<p>前荷兰国家队教练古斯·希丁克（Guus Hiddink）被任命为英超切尔西俱乐部本赛季的临时主教练，接替已被解雇的何塞·穆里尼奥（Jose Mourinho）。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
