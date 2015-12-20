@@ -21,7 +21,7 @@
 </h2>
 <p>相对于岛屿，岩礁因不能维持人类居住及本身经济生活，在《联合国海洋法公约》的规范下不得拥有专属经济区或大陆架。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_indonesia_ferry" target="bbc-mirror">印尼继续救援失事客轮 39人获救</a>
 </h2>
@@ -87,25 +87,25 @@
 </h2>
 <p>中国深圳市光明新区发生山体滑坡，导致区内工业园区20多幢楼房坍踏，官方将失联人数从41人再调整至最初报道的22人。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_china_shenzhen_collapse" target="bbc-mirror">广东深圳山体滑坡致楼房倒塌　伤亡情况未明</a>
 </h2>
 <p>中国广东深圳市当局表示，光明新区发生山体滑坡，导致区内工业园区楼房坍塌，目前未知具体受困人数。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_china_shenzhen_collapse" target="bbc-mirror">广东深圳山体滑坡　十多幢楼房倒塌</a>
 </h2>
 <p>中国广东当局表示，深圳市光明新区发生山体滑坡，导致区内工业园区十多幢楼房坍塌，具体受困人数未明。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_china_shenzhen_collapse" target="bbc-mirror">广东深圳山体滑坡逾20幢楼房倒塌</a>
 </h2>
 <p>中国广东当局表示，深圳市光明新区发生山体滑坡，导致区内工业园区20多幢楼房坍塌。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_brazil_dam_collapse_charge" target="bbc-mirror">巴西水坝溃堤矿灾：法官冻结母公司资产</a>
 </h2>
