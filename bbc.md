@@ -21,7 +21,7 @@
 </h2>
 <p>阿富汗赫尔曼德省副省长拉苏尔亚尔警告阿富汗总统加尼，过去两天在赫尔曼德省已经有90名士兵被打死，赫尔曼德省将落入塔利班之手。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_air-france_false_alert" target="bbc-mirror">法航客机紧急降落肯尼亚 虚惊一场</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>翻车事故造成12人死亡，14人受伤。但是对于乘客的国籍，存在不同的报道。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_miss_world_65th" target="bbc-mirror">争议声中 “世界小姐”总决赛落幕</a>
 </h2>
