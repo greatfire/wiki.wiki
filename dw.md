@@ -35,7 +35,7 @@
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HOFn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸新政当前，中国当地玉石业急速应变</a>
 </h2>
@@ -118,7 +118,7 @@
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HNh9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国企业看中国：从客户到竞争对手</a>
 </h2>
