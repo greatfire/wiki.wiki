@@ -27,13 +27,13 @@
 </h2>
 <p>前荷兰国家队教练古斯·希丁克（Guus Hiddink）被任命为英超切尔西俱乐部本赛季的临时主教练，接替已被解雇的何塞·穆里尼奥（Jose Mourinho）。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151219_russia_syria_war" target="bbc-mirror">叙利亚战争：俄罗斯有能力提高军事力度</a>
 </h2>
 <p>俄罗斯总统普京表示，俄罗斯在叙利亚的军事行动“尚未发挥全力”，他警告说俄罗斯已经准备好提高军事介入的力度。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151219_swiss_syria" target="bbc-mirror">瑞士就叙利亚视频调查一穆斯林组织领导</a>
 </h2>
