@@ -57,7 +57,7 @@
 </h2>
 <p>瑞士当局就在叙利亚制作的一段视频调查瑞士一个主要的穆斯林组织的领导人是否涉嫌恐怖主义活动。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151219_sports_tokyo_2020_olympics" target="bbc-mirror">东京奥运会“耗近百亿英镑超预算6倍”</a>
 </h2>
