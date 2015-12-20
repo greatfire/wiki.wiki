@@ -21,7 +21,7 @@
 </h2>
 <p>中国国土资源部微博称，广东地质灾害应急专家组在现场开展应急调查，初步查明深圳光明新区垮塌体为人工堆土，原有山体没有滑动。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_dehli_rapist_release" target="bbc-mirror">抗议声中 德里轮奸案少年犯获释</a>
 </h2>
