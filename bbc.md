@@ -21,7 +21,7 @@
 </h2>
 <p>英国政府在《道路安全计划》草案中提出，驾车打手机罚款从100提高到150英镑，小车司机从扣3分增加到扣4分。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_china_shenzhen_landslide" target="bbc-mirror">深圳坍塌事件“並非山体滑坡”所致</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>一架载有470多人的法航客机，在飞往巴黎途中紧急降落肯尼亚。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_thai_crash" target="bbc-mirror">泰国旅游大巴翻车 据报车上载有中国游客</a>
 </h2>
