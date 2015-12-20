@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151220/c20china/" target="nyt-mirror">美国轰炸机误入南海争议岛屿空域</a>
+</h2>
+<p>五角大楼称美国一架B-52轰炸机上周误入中国在南海修建的一座争议岛屿的邻近空域。此事引发中国的愤怒回应，称美方作为是“严重的军事挑衅”。华盛顿——五角大楼官员周五表示，美国一架B-52轰炸机上周误入了距离中国在南海修建的一座有争议的人工岛屿两海里以内的区域。此事最先由《华尔街日报》(The Wall Street Journal) 曝光，引发了中国的愤怒。中国声称，斯普拉特利群岛（Spratly Islands，中国称之为南沙群岛——译注）位于中国境内。这一说法遭到了多个邻国和美国的质疑。“中方就一架B-52近期执行训练任务时的飞行路径问题向我们表示了关切，”五角大楼发言人杰夫·戴维斯上尉(J...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151218/c18drone/" target="nyt-mirror">中国造“彩虹4”无人机在伊拉克首次参与实战</a>
 </h2>
 <p>中国正朝军事设备主要出口国地位迈进。本月，伊拉克士兵用中国制造的“彩虹4”无人机摧毁了一个ISIS据点。价格低廉、对购买者限制宽松为中国无人机打开国际市场。                Liu Dawei/Xinhua, via AFP                2012年，第九届中国国际航空航天博览会上展出的彩虹-4无人机。                香港——在伊拉克作战十年之后，打击各种目标的美制无人驾驶飞机的名号变得耳熟能详：“捕食者”(Predator)、“死神”(Reaper)、“哨兵”(Sentinel)。但在本月，一个新的型号加入竞争：中国制造的“彩虹4”。根据伊拉克武...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151217/c17poland/" target="nyt-mirror">寻找纳粹列车宝藏的梦想再度破灭</a>
 </h2>
 <p>在波兰流传一个民间传说，西南部小镇藏着装满珠宝的纳粹装甲列车。两位业余寻宝人曾宣称找到了藏宝地。近日，专家团队对这个所谓的藏宝地进行勘察，认定并没有宝藏。                Czarek Sokolowski/Associated Press                波兰瓦乌布日赫的一条隧道。一个由地质学者和工程师组成的科研团队对这一地区进行了勘察，结果认为传说中的装满掠夺来的黄金、珠宝和武器的纳粹列车并不存在。                波兰瓦乌布日赫——周二，克拉科夫科技大学(Krakow University of Science and Technology)的专...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151217/c17hegang/" target="nyt-mirror">中国煤矿工业衰落，大幅裁员加剧社会动荡隐忧</a>
-</h2>
-<p>以东北各地为代表，中国煤矿工业日渐衰落。老旧国企开始大规模裁员，劳工陷入严重经济困境，也使得政府与工人间的对立不断加剧，社会动荡隐忧逐渐显现。                Li Qiang for The New York Times                兴山煤矿的两名工人。该矿隶属于黑龙江省鹤岗龙煤集团。9月，作为东北最大的煤炭公司，龙煤宣布计划裁员10万人。                                    Li Qiang for The New York Times                    在同属龙煤集团的富力煤矿，工人在下矿前打开水。  ...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
