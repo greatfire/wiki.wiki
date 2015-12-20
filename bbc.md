@@ -29,11 +29,17 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151220_cwc_3-rd_place_final" target="bbc-mirror">世俱杯：广岛三箭逆转击败广州恒大夺季军</a>
+</h2>
+<p>凭着巴西外援道格拉斯梅外二度，日本联赛冠军球队在世俱杯三、四名决赛中反败为胜击败亚冠冠军广州恒大。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_korea_annual_idiom" target="bbc-mirror">今年韩国最具代表性成语：“昏庸无道”</a>
 </h2>
 <p>时值年末，韩国《教授新闻》针对全国各大学教授实施提名与问卷调查，选定了“昏庸无道”作为今年最具代表性的成语。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_usa_democratic_debate" target="bbc-mirror">美民主党辩论：桑德斯就数据泄漏致歉希拉里</a>
 </h2>
@@ -44,6 +50,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_korea_china_fta_taiwan" target="bbc-mirror">中韩澳FTA生效台湾“自由贸易”争论持续</a>
 </h2>
 <p>中国与韩国及澳大利亚的自由贸易协定正式生效，台湾商界担忧这低迷经济持续投下不稳定性。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_china_shenzhen_collapse" target="bbc-mirror">广东深圳山体滑坡楼房倒塌 数十人失踪</a>
+</h2>
+<p>中国深圳市光明新区发生山体滑坡，导致区内工业园区20多幢楼房坍踏，官方将失联人数从41人再调整至最初报道的22人。</p>
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151219_uk_panic_saturday" target="bbc-mirror">圣诞节前最后周六 英国商家提前降价促销</a>
 </h2>
 <p>英国零售研究中心表示，大约有1260万英国人将在圣诞节前最后周末到商店街上采购圣诞节用品和礼品。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151219_imf_us_hurdle_clear" target="bbc-mirror">美参院批准IMF改革 中国发言权增加</a>
-</h2>
-<p>美参院批准IMF改革协议。中国跃升为第三大股东。中印巴俄等新兴市场将有更大发言权。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151219_beijing_smog_2nd_day" target="bbc-mirror">北京红色预警中熬过严重雾霾第二日</a>
-</h2>
-<p>北京两周内二度启动空气污染红色预警，雾霾预计将持续四至五天。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
