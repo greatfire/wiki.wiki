@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_korea_annual_idiom" target="bbc-mirror">今年韩国最具代表性成语：“昏庸无道”</a>
+</h2>
+<p>时值年末，韩国《教授新闻》针对全国各大学教授实施提名与问卷调查，选定了“昏庸无道”作为今年最具代表性的成语。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_korea_china_fta_taiwan" target="bbc-mirror">中韩澳FTA生效台湾“自由贸易”争论持续</a>
+</h2>
+<p>中国与韩国及澳大利亚的自由贸易协定正式生效，台湾商界担忧这低迷经济持续投下不稳定性。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_china_shenzhen_collapse" target="bbc-mirror">广东深圳山体滑坡致楼房倒塌　伤亡情况未明</a>
 </h2>
 <p>中国广东深圳市当局表示，光明新区发生山体滑坡，导致区内工业园区楼房坍塌，目前未知具体受困人数。</p>
@@ -69,7 +81,7 @@
 </h2>
 <p>瑞士当局就在叙利亚制作的一段视频调查瑞士一个主要的穆斯林组织的领导人是否涉嫌恐怖主义活动。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151219_sports_tokyo_2020_olympics" target="bbc-mirror">东京奥运会“耗近百亿英镑超预算6倍”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151219_world_india_gandhis_corruption" target="bbc-mirror">印度国大党领导人年因腐败指控出庭</a>
 </h2>
 <p>印度反对党国大党正副党魁甘地母子因非法党产收购案，被控贪腐出庭接受聆讯。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151219_entertainment_star_wars_record" target="bbc-mirror">《星球大战：原力觉醒》首映夜票房创纪录</a>
-</h2>
-<p>电影业界指，《星球大战》最新电影在北美开创首映夜票房记录。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151219_football_chelsea_manager_talks" target="bbc-mirror">希丁克与切尔西就主教练职位展开谈判</a>
-</h2>
-<p>BBC体育记者大卫·奥恩斯坦（David Ornstein）报导，前荷兰国家队主教练古斯·希丁克或将担任英超切尔西的临时主教练。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
