@@ -51,7 +51,7 @@
 </h2>
 <p>翻车事故造成12人死亡，14人受伤。但是对于乘客的国籍，存在不同的报道。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_miss_world_65th" target="bbc-mirror">争议声中 “世界小姐”总决赛落幕</a>
 </h2>
