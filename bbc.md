@@ -33,7 +33,7 @@
 </h2>
 <p>凭着巴西外援道格拉斯梅外二度，日本联赛冠军球队在世俱杯三、四名决赛中反败为胜击败亚冠冠军广州恒大。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_korea_annual_idiom" target="bbc-mirror">今年韩国最具代表性成语：“昏庸无道”</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>BBC电视台足球节目《今日比赛》（Match of the Day）前主持人吉米·希尔（Jimmy Hill）于英国时间周六（12月19日）逝世，他曾致力废除职员球员薪酬上限制度。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151219_taiwan_bush_book" target="bbc-mirror">卜睿哲: 北京不应对蔡英文太快作出反应</a>
 </h2>
