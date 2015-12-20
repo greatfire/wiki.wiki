@@ -69,7 +69,7 @@
 </h2>
 <p>时值年末，韩国《教授新闻》针对全国各大学教授实施提名与问卷调查，选定了“昏庸无道”作为今年最具代表性的成语。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_usa_democratic_debate" target="bbc-mirror">美民主党辩论：桑德斯就数据泄漏致歉希拉里</a>
 </h2>
