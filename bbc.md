@@ -21,7 +21,7 @@
 </h2>
 <p>伊德利卜遭受连串空袭，至少43人被炸死。当地居民相信，俄国战机发起空袭。俄方迄今还未证实是否空袭该地区。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_uk_driving_mobile" target="bbc-mirror">多扣分多罚款 英国计划严惩驾车用手机</a>
 </h2>
