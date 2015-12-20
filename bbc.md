@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_pic_shenzhenlandslide" target="bbc-mirror">图辑：深圳山体滑坡楼房坍塌</a>
+</h2>
+<p>中国深圳市光明新区发生山体滑坡，导致区内柳溪工业园区多幢楼房坍塌，</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_air_france_kenya" target="bbc-mirror">炸弹疑云 法航客机紧急降落肯尼亚</a>
 </h2>
 <p>一架载有470多人的法航客机，在飞往巴黎途中紧急降落肯尼亚。</p>
@@ -28,6 +34,12 @@
 <p>翻车事故造成12人死亡，14人受伤。但是对于乘客的国籍，存在不同的报道。</p>
 <p>
 	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_miss_world_65th" target="bbc-mirror">争议声中 “世界小姐”总决赛落幕</a>
+</h2>
+<p>世界小姐总决赛周六晚间在中国三亚落幕之前，被中国政府拒绝登机的华裔加拿大小姐林耶凡向BBC谈缺席原因。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151220_cwc_3-rd_place_final" target="bbc-mirror">世俱杯：广岛三箭逆转击败广州恒大夺季军</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151219_sports_tokyo_2020_olympics" target="bbc-mirror">东京奥运会“耗近百亿英镑超预算6倍”</a>
 </h2>
 <p>据称，2020年东京奥运会预计总开支将达到99.8亿英镑（约1.8万亿日元），是原来预算的6倍多。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151219_uk_science_tim_space_walk" target="bbc-mirror">英国宇航员皮克“将协助太空行走”</a>
-</h2>
-<p>英国宇航员皮克将协助另外两位宇航员跨出国际空间站进行太空行走。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151219_uk_panic_saturday" target="bbc-mirror">圣诞节前最后周六 英国商家提前降价促销</a>
-</h2>
-<p>英国零售研究中心表示，大约有1260万英国人将在圣诞节前最后周末到商店街上采购圣诞节用品和礼品。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
