@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151221/c21db-yuan/" target="nyt-mirror">人民币汇率持续下跌，政府调控难挽颓势</a>
+</h2>
+<p>自上月被IMF纳入国际储备货币之列后，人民币汇率持续下跌。由于中国经济疲软，美元上涨，政府调控未见明显效果，市场预计人民币跌势仍将继续。                China Daily/Reuters                中国维吾尔族牧民在一个牲畜交易市场数人民币。                                    Tim Chong/Reuters                    在新加坡美术馆的一个展览上，一名参观者在观赏根据旧版人民币来制作的刺绣作品。                    香港——上月底，中国的人民币被指定为世界上的主要货币之一...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20151220/t20up-parents/" target="nyt-mirror">不平等的童年：美国贫富家庭子女生活差异扩大</a>
 </h2>
 <p>研究显示，子女抚养方面的阶级差异正在扩大。富裕家庭将子女看成需要精心培育的工程，工薪阶层父母则寄望子女自然成长。不同的养育方式将孩子置于不同的发展道路。                    Adam Higton                                        美国贫富家庭子女的生活差异，看起来比以往任何时候都大。皮尤研究中心(Pew Research Center)的一项新调查发现，富裕家庭完全按日程安排行事，子女跳芭蕾、踢足球、参加课外项目。这些家庭通常是双亲家庭，家长会花大量时间给子女读书，并且担心他们的焦虑程度和紧张的日程安排。调查也发现，贫困家庭的孩子...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151217/c17salah/" target="nyt-mirror">比利时法律保护了巴黎袭击头号通缉犯？</a>
 </h2>
 <p>比利时当局称曾掌握巴黎袭击逃犯藏匿地点，但由于法律禁止警察在夜间搜查私人住宅，该袭击者可能因此得以逃之夭夭。照章办事的决定再次引发安全和公民自由间平衡的讨论。                Geert Vanden Wijngaert/Associated Press                上个月，在巴黎袭击事件发生三天之后，布鲁塞尔街道上的警察。                                    Belgian Federal Police, via Associated Press                    萨拉赫·阿卜杜勒萨拉姆的照片，拍摄日期不详...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151217/c17northkorea/" target="nyt-mirror">朝鲜以反朝罪名判处加拿大籍牧师终身劳教</a>
-</h2>
-<p>朝中社称这名在韩国出生的牧师犯有实施“颠覆阴谋”和从事“反朝活动”的罪行。该牧师曾供认密谋推翻金正恩，但“认罪”真实性饱受质疑。朝鲜近年来羁押多名外国传教士。韩国首尔——朝鲜最高法院周三判处一名加拿大籍牧师终身劳教。这是这个与世隔绝的国家最近一次对外来传教士做出惩罚。这些传教士被诋毁为间谍或有颠覆企图的特工。这位名叫林铉洙(Hyeon Soo Lim)的牧师在韩国出生，任职于多伦多韩光长老教会(Light Korean Presbyterian Church)。朝鲜官方通讯社朝中社(Korean Central News Agency)称，他被判犯有实施“颠覆阴谋”和从事“反朝活动”的罪行，如...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
