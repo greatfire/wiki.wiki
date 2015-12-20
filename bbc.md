@@ -27,7 +27,7 @@
 </h2>
 <p>美国将调查B-52轰炸机“误闯”南中国海岛礁一事之际，中国外长王毅警告“域外国家”勿在南海“煽风点火”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151220_jimmy_hill_death" target="bbc-mirror">英国足球名宿吉米·希尔逝世享年87岁</a>
 </h2>
