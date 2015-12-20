@@ -33,7 +33,7 @@
 </h2>
 <p>2015世俱杯决赛12月20日晚在横滨展开角逐，结果西甲劲旅巴塞罗那3比0击败阿根廷的河床队，第三次获得世俱杯。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_taiping_island_taiwan" target="bbc-mirror">台湾学者登太平岛 论证岛屿与岩礁之分</a>
 </h2>
