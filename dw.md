@@ -61,7 +61,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQgz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：强硬威胁下的抗争与转折</a>
 </h2>
@@ -138,7 +138,7 @@
 网友"Miss罗"写道："呵呵。一想就知道。不可能。好端端的山，雨季没滑现在滑。"</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQfm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">深圳惊现山体滑坡  疑违规作业导致</a>
 </h2>
@@ -165,7 +165,7 @@
 网友"Miss罗"写道："呵呵。一想就知道。不可能。好端端的山，雨季没滑现在滑。"</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQex?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">身份证件真假难辨        IS或拥有万本真护照</a>
 </h2>
@@ -550,7 +550,7 @@
 ，从1933年开始作为结婚礼品赠送每对新人一套之后，这本书才逐渐普及。到了1945年，《我的奋斗》共发行了1000万册。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQNX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾大选倒数计时 总统辩论敲定日期</a>
 </h2>
