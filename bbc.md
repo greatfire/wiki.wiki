@@ -75,7 +75,7 @@
 </h2>
 <p>美国总统民主党候选人辩论大会上，伯尼·桑德斯（Bernie Sanders）为下属窃取竞选数据一事向希拉里·克林顿（Hillary Clinton）致歉。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_korea_china_fta_taiwan" target="bbc-mirror">中韩澳FTA生效台湾“自由贸易”争论持续</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>美国将调查B-52轰炸机“误闯”南中国海岛礁一事之际，中国外长王毅警告“域外国家”勿在南海“煽风点火”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151220_jimmy_hill_death" target="bbc-mirror">英国足球名宿吉米·希尔逝世享年87岁</a>
 </h2>

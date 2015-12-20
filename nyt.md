@@ -80,7 +80,7 @@
 </h2>
 <p>《纽约时报》中文网从大学申请书征文活动的投稿中挑选出了部分出色的文书，希望与读者分享优秀学生的经验。本文是韦斯利学院Maya Xia Ludtke提供的文书。                    Courtesy of Maya Xia Ludtke                    Maya Xia Ludtke                    纽约时报中文网举办了一项征文活动，邀请申请美国大学课程、并成功拿到Offer的中国读者分享帮助他们拿到入学资格的申请文书。中文网编辑部从投稿中挑选出了部分文稿，希望与读者分享这些优秀的中国留学生的经验。本文是来自Maya Xia Ludt...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151218/c18chinamine/" target="nyt-mirror">黑龙江鹤岗矿难19名被困矿工被认定死亡</a>
 </h2>
