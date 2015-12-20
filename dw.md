@@ -17,6 +17,89 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HOFn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸新政当前，中国当地玉石业急速应变</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BC%85%E7%94%B8%E5%8C%97%E9%83%A8%E5%8F%91%E7%94%9F%E5%B1%B1%E4%BD%93%E6%BB%91%E5%9D%A1-%E4%BA%BA%E5%91%98%E4%BC%A4%E4%BA%A1%E6%83%A8%E9%87%8D/a-18867577" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">缅甸北部发生山体滑坡 人员伤亡惨重</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周六，缅甸北部克钦邦一处玉石矿场附近发生山体滑坡，造成大量人员伤亡。 (22.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%98%82%E5%B1%B1%E7%B4%A0%E5%AD%A3%E7%89%B9%E5%88%AB%E9%87%8D%E8%A7%86%E4%B8%8E%E4%B8%AD%E5%9B%BD%E7%9A%84%E5%85%B3%E7%B3%BB/a-18858485" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">昂山素季：特别重视与中国的关系</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>缅甸全国民主联盟领导人昂山素季在接受新华社采访时表示，其政党执政后将“特别重视”与中国的关系。随着局势进一步稳定，本周三（11月18日) ,缅甸总统府宣布取消对位于掸邦北部果敢自治区的军事管制。 (18.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%87%8A%E6%94%BE%E4%B8%AD%E5%9B%BD%E4%BC%90%E6%9C%A8%E5%B7%A5%E6%BF%80%E8%B5%B7%E7%BC%85%E7%94%B8%E6%B0%91%E6%84%A4/a-18620288" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">释放中国伐木工激起缅甸民愤</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>对于缅甸政府通过特赦释放了因非法伐木被判重刑的155名中国伐木工，该国报刊和社交媒体表达了愤怒和失望，指责政府在北京的压力下屈服。 (31.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>（德国之声中文网）奈温吞不仅是一名缅甸议会的议员，同时在玉石行业也是一名重量级人物，且同军界关系密切。他说，中国人在玉石领域投资巨大，不仅矿山设备来自中国，他们还控制了生产，兼并当地矿山。"目前，中国正在毁掉市场。中国公司曾试图同我商量组建合资公司，我没有同意，因为他们提出的分成比例太高。"</p>
+<p>
+帕敢镇（Hpakant）一带翡翠资源丰富，这里集中了大约600家玉石开发公司，但生产和经营基本集中在10家公司，其中大部分是由中国人控制的合资企业。记者注意到，缅甸新政权上台前，帕敢镇附近的中资玉石矿加快了生产的步伐。一名缅中合资公司的经理表示，担心数月之后发生政治巨变。但他没有说明，这一担心是否促使他们加速开采玉石。</p>
+<p>
+缅甸本土企业Thukha Yadana矿产公司告诉记者，中国大陆企业今年年初以来加大了生产和经营的力度。该公司一名高管说，"他们经常是同华裔背景的公司成立合资企业。我们公司已向中国公司出售了两家企业。我们急需资金。"</p>
+<p>
+一些缅甸玉石矿工说，没法应对中国老板的资金和影响力。他们可以出资买影响力，投资购置重型机械。大型载重车是矿山生产的缩影，而这些车辆都是中国公司的。中国公司几乎独霸了市场，直接向来自中国的客商提供产品。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18921147/18867119" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18867119_401,00.jpg" alt="Myanmar, Hpakant, Jade, Erdrutsch" title="因过度开采玉石，帕敢镇地区出现滑坡"></a>
+<p>因过度开采玉石，帕敢镇地区出现滑坡</p>
+</div> <p>
+中国企业还同驻扎在当地的军队指挥官进行合作，以确保他们在矿产事宜上的利益。谁都知道，这些公司能量很大，当地政府一般不敢说不。</p>
+<p>
+一名不愿透露姓名的当地官员告诉记者，"军方已开始同中方洽谈公司转让事宜。他们暂不改变企业所有者的名字。没有人敢动这些玉石矿。"记者无法找到军方代表对以上信息以予证实，总统府一名高级官员对此也不予置评。</p>
+<p>
+<b>翡翠走私严重</b></p>
+<p>
+当地人说，每年有大量玉石通过走私渠道非法流入中国。翡翠在中国很受欢迎，被普遍看作能带来幸运、富裕和长寿。</p>
+<p>
+官方数据显示，作为全球最大的玉石市场，今年前9个月里中国从缅甸进口了价值5.4亿美元的翡翠。而非政府组织"全球见证"（Global Witness）估计，缅甸去年翡翠产量估计高达310亿美元。</p>
+<p>
+中国外交部发言人华春莹在一次记者会上曾表示，她没有听说中国公司卷入了翡翠走私案，但她又补充道，中国反对走私之类的非法活动。不过，盛产翡翠的帕敢镇一名当地警员告诉记者，克钦地区的森林里停留着多辆卡车，它们中的一些会在夜间开出，将还未加工的玉石从帕敢镇运出，前往中国边境的方向。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18921147/18888083" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18888083_404,00.jpg" alt="Myanmar Treffen Aung San Suu Kyi und Thein Sein" title="昂山素季同现任总统吴登盛"></a>
+<p>昂山素季同现任总统吴登盛</p>
+</div> <p>
+<b>缅甸新政府会收紧玉石产业</b></p>
+<p>
+还在选战时，缅甸全国民主联邦在昂山素季的领导下宣称，一旦明年政府换届，将对玉石矿投资事宜进行更为严格的审查。该联盟一直倡导廉洁执政的作风并认为，必须对玉石矿业制定规则以及引入竞争机制，并打击走私活动，后者每年为带来亿计的税收损失。不过，怀疑者有理由提问，全国民主同盟是否有能力在偏远、深受叛军骚扰的地区，进行大规模的整顿？</p>
+<p>
+鉴于军方仍然大权在握，且政商关系网非常活跃，对玉石工业实施有效监督的确并非易事。</p>
+<p>
+"由于军方过于强大，政府无法控制该地，"三一玉矿公司经理Eik Yin说，"直到目前，昂山素季还未能有效地影响军方，因此我不相信，全国民主联盟组阁后会改变现状。"</p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HNh9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国企业看中国：从客户到竞争对手</a>
 </h2>
 <p>
@@ -70,7 +153,7 @@
 而在中国市场的份额则始终是一个重要话题。谁要想搭上中国经济国际化的顺风车，那就必须在中国设立分支机构。德国工商总会副总干事特莱尔说："如果想要参与分蛋糕的过程，这一点是非常重要的。"现在中国就已经是德国企业在全球第二大投资地，仅次于美国。目前有5200家德国公司在那里设置了分支机构。他们创造了超过50万个就业岗位，投资总额在480亿欧元左右。</p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQZ8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国指挥大师马祖尔去世</a>
 </h2>
@@ -657,56 +740,6 @@ rechts
 <p>
 <em>纳比尔·阿尔萨巴（Nabil Alsabah）是德国墨卡托中国研究中心（MERICS）信息化中国项目研究员，研究重点为中国网络治理、网络安全。</em></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HPbh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中央经济工作会议都谈些啥？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据中国官方媒体《人民日报》报道，一年一度的中央经济工作会议周五开始举行。该会议由中共中央政治局成员参加，一般都是在年末召开，旨在为下一年的经济政策定调。而经济界、金融界也一向密切关注这一会议上释放出的信号，以捕捉经济政策的发展走向以及随之而来的商机。与往年通常在12月10日前后开始的时间相比，今年的中央经济工作会议大概"迟到"了一个星期左右。</p>
-<p>
-<b>解决产能过剩成为主要任务</b></p>
-<p>
-"人民网"18日发表文章指出，本次中央经济工作会议将释放若干重要信号：对内主要针对平衡供需两端，对供给的改革可能成为新的侧重点，也就是如何建立过生产能的退出机制，让生产资源从低效率领域转移到高效领域。专业人士猜测，具体的措施可能会包括资产重组和破产清算，让一些经济效益差的"僵尸企业"退出市场。但考虑到就业方面的压力，可能还是会以兼并重组为主，破产清算为辅。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18926349/18894926" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18894926_404,00.jpg" alt="China Stahlwerk in Beijing" title="中国工业存在严重的产能过剩问题"></a>
-<p>中国工业存在严重的产能过剩问题</p>
-</div>
-<p>而对外的主要经济信号则是继续推进"一带一路"，促进国际产能合作。这其实也和中国近年来出现的产能过剩密切相关，通过所谓的"一带一路"倡议，中国企业深入中亚等地区帮助其发展基础设施建设，这也是消耗国内过剩产能的一种出路。</p>
-<p>
-在经济增长速度持续放缓的背景下，外界十分关注中国经济结构改革下一步棋如何走。2014年中央经济工作会议前夕总书记习近平提出了一个关键词"新常态"，即不再追求单纯的高速发展，而是转向改变经济增长方式，调整经济结构。"新常态"也随之成为2015年经济领域的热词。今年的中央经济工作会议上是否还会提出新的口号或者关键词还需拭目以待。不过，"人民网"的上述文章已经指出，2016年至少在经济改革方面的两个关键词可能是金融和房地产。</p>
-<p>
-<b>股市不能再玩"心跳"</b></p>
-<p>
-在中共十八届五中全会上指定的"十三五"规划建议中就有"改革并完善适应现代金融市场的金融监管框架"。而2015年中国股市所经历的跌宕起伏不仅对中国光大股民的心理承受能力构成严峻考验，同时也引起了全球金融市场的震荡。这一发展暴露了中国现行金融监管体制存在严重问题，中央财经领导小组办公室副主任杨伟民也曾在11月的新闻发布会上提到，要对现行金融监管体制进行改革，具体改革方案还需要进一步研究制定。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18926349/18670121" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18670121_404,00.jpg" alt="China Börsen rutschen weiter ab" title="2015年的中国股民：心好累！"></a>
-<p>2015年的中国股民：心好累！</p>
-</div> <p>
-房地产是另一个关系民生的重要话题。在过去，这一经济领域曾经为中国经济的飞速发展立下了汗马功劳，但该行业的发展也存在诸多严重问题。对于房地产改革的侧重点，根据专家的猜测，今年应该会提出"去库存"这个关键词。民生证券研究院院长管清友在"金融界网站"上撰文解释道，这个"去库存"指的就是化解房地产库存，"推进以满足新市民为出发点的住房制度改革"。</p>
-<p>
-<b>房地产业如何"去库存"？</b></p>
-<p>
-中国的房地产业存在严重的泡沫，很多地区存在高空房率的问题，也就是一方面有很多低收入群体买不起房，住房无着落；另一方面又有很多中高收入者买房置业仅仅为投资套利，买来的住宅经常闲置。中共领导层计划通过加快农民工的"市民化"，扩大有效需求，同时通过国家补贴等形式来降低老百姓的住房融资成本。所以中国未来的城市化仍然是值得关注的一个焦点。</p>
-<p>
-中央经济工作会议的召开也在社交媒体上引起讨论。网民们对于未来经济政策走向予以关注的同时，也不忘加以调侃和嘲讽。</p>
-<p>
-一位网民写道："中国三十年的发展的根本原因是资本的力量造就的。对这一简单道理，他们花了几十年的时间来认识，是抱着别人家孩子长大的，面对深刻变革，他们依然坚持走权贵和特权资本主义道路，决不放弃任何权贵阶级特权和利益。"</p>
-<p>
-与百姓切身相关的房地产市场是网民最为关注的领域。一位网友感慨道："要不要说官僚都是重利，薄情，寡义？地方要政绩，要GDP，要税收的时候，房地产老板都是坐上宾红人，房地产受政策打压了，官员捞够了，房地产也被地方抛弃了，更可气的是要进局子，进号子了，官员还的拉个地产商当陪榜的，这真是生死弟兄啊。"</p>
-<p>
-还有一位网民将不久前宣布的放开二胎政策与房地产改革联系起来："全面放开二胎是为了去库存么？中国的发展就靠可怜的人口红利么？靠房地产拉动经济出大问题了吧？现代的老百姓可不是那容易忽悠的，一群自私又脑残的管理层提出的祸国殃民的政策。"</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
