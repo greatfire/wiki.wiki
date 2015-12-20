@@ -39,7 +39,7 @@
 </h2>
 <p>中国深圳市光明新区发生山体滑坡，导致区内柳溪工业园区多幢楼房坍塌，</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_air_france_kenya" target="bbc-mirror">炸弹疑云 法航客机紧急降落肯尼亚</a>
 </h2>
