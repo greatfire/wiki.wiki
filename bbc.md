@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_syria_idlib_strike" target="bbc-mirror">叙利亚城市受空袭“数十人丧生”</a>
+</h2>
+<p>伊德利卜遭受连串空袭，至少43人被炸死。当地居民相信，俄国战机发起空袭。俄方迄今还未证实是否空袭该地区。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_uk_driving_mobile" target="bbc-mirror">多扣分多罚款 英国计划严惩驾车用手机</a>
 </h2>
 <p>英国政府在《道路安全计划》草案中提出，驾车使用手机罚款从100提高到150英镑，小车司机从扣3分增加到扣4分。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_china_shenzhen_collapse" target="bbc-mirror">广东深圳山体滑坡楼房倒塌 59人失踪</a>
 </h2>
 <p>深圳市应急办主任杨峰在星期日（12月20日）晚间表示，截至当天23时，深圳山体滑坡事件中失联人员总数已经上升到59名，其中男性36名，女性23名。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_china_shenzhen_collapse" target="bbc-mirror">广东深圳山体滑坡楼房倒塌 数十人失踪</a>
-</h2>
-<p>中国深圳市光明新区发生山体滑坡，导致区内工业园区20多幢楼房坍踏，官方将失联人数从41人再调整至最初报道的22人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
