@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_china_shenzhen_collapse" target="bbc-mirror">广东深圳山体滑坡　十多幢楼房倒塌</a>
+</h2>
+<p>中国广东当局表示，深圳市光明新区发生山体滑坡，导致区内工业园区十多幢楼房坍塌，具体受困人数未明。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_brazil_dam_collapse_charge" target="bbc-mirror">巴西水坝溃堤矿灾：法官冻结母公司资产</a>
 </h2>
 <p>巴西联邦法院针对上月发生的一起尾矿坝溃堤事故，冻结英澳采矿巨头必和必拓与淡水河谷公司的当地资产。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>在台湾大选的法定竞选活动在周六（19日）正式展开之际，BBC中文网专访了前美国在台协会（AIT）理事主席、布鲁金斯学会资深研究员卜睿哲。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151219_sports_hiddink" target="bbc-mirror">希丁克临时挂帅切尔西接替穆里尼奥</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151219_football_chelsea_manager_talks" target="bbc-mirror">希丁克与切尔西就主教练职位展开谈判</a>
 </h2>
 <p>BBC体育记者大卫·奥恩斯坦（David Ornstein）报导，前荷兰国家队主教练古斯·希丁克或将担任英超切尔西的临时主教练。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151219_usa_b-52_china_comment" target="bbc-mirror">中国国防部：美轰炸机入南海空域“严重挑衅”</a>
-</h2>
-<p>中国国防部在周六（12月19日）就美军B-52轰炸机进入中国南海人工岛礁空域作出回应，形容美军的行为是严重的军事挑衅。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
