@@ -21,7 +21,7 @@
 </h2>
 <p>在台湾大选的法定竞选活动在周六（19日）正式展开之际，BBC中文网专访了前美国在台协会（AIT）理事主席、布鲁金斯学会资深研究员卜睿哲。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151219_sports_hiddink" target="bbc-mirror">希丁克临时挂帅切尔西接替穆里尼奥</a>
 </h2>
