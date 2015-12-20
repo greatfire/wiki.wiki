@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_china_shenzhen_landslide" target="bbc-mirror">深圳坍塌事件“並非山体滑坡”所致</a>
+</h2>
+<p>中国国土资源部微博称，广东地质灾害应急专家组在现场开展应急调查，初步查明深圳光明新区垮塌体为人工堆土，原有山体没有滑动。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_dehli_rapist_release" target="bbc-mirror">抗议声中 德里轮奸案少年犯获释</a>
 </h2>
 <p>德里女大学生轮奸案中最年轻的一名案犯20日刑满获释。数十人在德里抗议示威，其中包括轮奸受害者的父母。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>一架载有470多人的法航客机，在飞往巴黎途中因厕所内发现可疑包裹紧急降落肯尼亚。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151220_cwc_final" target="bbc-mirror">世俱杯：巴萨三球完胜击败河床夺冠</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>美国总统民主党候选人辩论大会上，伯尼·桑德斯（Bernie Sanders）为下属窃取竞选数据一事向希拉里·克林顿（Hillary Clinton）致歉。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_korea_china_fta_taiwan" target="bbc-mirror">中韩澳FTA生效台湾“自由贸易”争论持续</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_china_shenzhen_collapse" target="bbc-mirror">广东深圳山体滑坡　十多幢楼房倒塌</a>
 </h2>
 <p>中国广东当局表示，深圳市光明新区发生山体滑坡，导致区内工业园区十多幢楼房坍塌，具体受困人数未明。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_china_shenzhen_collapse" target="bbc-mirror">广东深圳山体滑坡逾20幢楼房倒塌</a>
-</h2>
-<p>中国广东当局表示，深圳市光明新区发生山体滑坡，导致区内工业园区20多幢楼房坍塌。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
