@@ -57,7 +57,7 @@
 </h2>
 <p>阿富汗赫尔曼德省副省长拉苏尔亚尔警告阿富汗总统加尼，过去两天在赫尔曼德省已经有90名士兵被打死，赫尔曼德省将落入塔利班之手。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_air-france_false_alert" target="bbc-mirror">法航客机紧急降落肯尼亚 虚惊一场</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>周六在印尼苏拉威西岛附近海域遇险的客轮，目前已经证实有三人死亡，大约有80人失联，39人获救。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_air_france_investigate" target="bbc-mirror">法航客机炸弹疑云 肯尼亚逮捕一名乘客</a>
 </h2>
