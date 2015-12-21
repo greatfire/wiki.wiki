@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151221/c21china/" target="nyt-mirror">深圳山体滑坡至少27人仍下落不明</a>
+</h2>
+<p>周日发生的山体滑坡在深圳一个工业区至少造成22栋建筑被毁，数百人疏散，至少27人仍下落不明。有报道说，事故是山坡上违规堆放渣土所致。                Agence France-Presse — Getty Images                周日，深圳一个工业园区发生山体滑坡之后开展救援工作。                香港——周日上午，中国南部城市深圳发生山体滑坡，大量泥土涌入一个工业区，当地政府称至少22栋建筑物被毁，数以百计的人逃离该地。在类似Twitter的中国社交媒体网站新浪微博上，深圳光明新区政府在其官方页面称，截止周日晚，至少有27人下落不明，约150...</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151221/c21db-yuan/" target="nyt-mirror">人民币汇率持续下跌，政府调控难挽颓势</a>
 </h2>
 <p>自上月被IMF纳入国际储备货币之列后，人民币汇率持续下跌。由于中国经济疲软，美元上涨，政府调控未见明显效果，市场预计人民币跌势仍将继续。                China Daily/Reuters                中国维吾尔族牧民在一个牲畜交易市场数人民币。                                    Tim Chong/Reuters                    在新加坡美术馆的一个展览上，一名参观者在观赏根据旧版人民币来制作的刺绣作品。                    香港——上月底，中国的人民币被指定为世界上的主要货币之一...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20151217/t17essaycontest-fanyixin/" target="nyt-mirror">对媒体的热爱让我坚持前行</a>
 </h2>
 <p>《纽约时报》中文网从大学申请书征文活动的投稿中挑选出了部分出色的文书，希望与读者分享优秀的中国留学生的经验。本文是西北大学新闻学理学硕士范伊馨提供的文书。                    Courtesy of Fan Yixin                    范伊馨                    纽约时报中文网举办了一项征文活动，邀请申请美国大学课程、并成功拿到Offer的中国读者分享帮助他们拿到入学资格的申请文书。中文网编辑部从投稿中挑选出了部分文稿，希望与读者分享这些优秀的中国留学生的经验。本文是西北大学Medill新闻学理学硕士在读的范伊馨的投稿。她来自山西太原，...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151217/c17salah/" target="nyt-mirror">比利时法律保护了巴黎袭击头号通缉犯？</a>
-</h2>
-<p>比利时当局称曾掌握巴黎袭击逃犯藏匿地点，但由于法律禁止警察在夜间搜查私人住宅，该袭击者可能因此得以逃之夭夭。照章办事的决定再次引发安全和公民自由间平衡的讨论。                Geert Vanden Wijngaert/Associated Press                上个月，在巴黎袭击事件发生三天之后，布鲁塞尔街道上的警察。                                    Belgian Federal Police, via Associated Press                    萨拉赫·阿卜杜勒萨拉姆的照片，拍摄日期不详...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
