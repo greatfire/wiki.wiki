@@ -21,7 +21,7 @@
 </h2>
 <p>分析人士指出，人民党虽然获得了最多的议席，但是很难组成一个联合政府，因为人民党即便和自己的盟友公民党联合，也无法获得绝对多数。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_syria_idlib_strike" target="bbc-mirror">叙利亚城市受空袭“数十人丧生”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>德里女大学生轮奸案中最年轻的一名案犯20日刑满获释。数十人在德里抗议示威，其中包括轮奸受害者的父母。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_afghan_helmand_plea" target="bbc-mirror">阿富汗官员通过脸书向总统发出求援呼吁</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>2015世俱杯决赛12月20日晚在横滨展开角逐，结果西甲劲旅巴塞罗那3比0击败阿根廷的河床队，第三次获得世俱杯。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_taiping_island_taiwan" target="bbc-mirror">台湾学者登太平岛 论证岛屿与岩礁之分</a>
 </h2>
