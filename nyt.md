@@ -32,7 +32,7 @@
 </h2>
 <p>中国媒体称，被水浸透的建筑垃圾已在废弃的采石场堆放了两年。由于缺乏监管，中国加速施工制造的大量建筑垃圾被随意堆放在城市周边，引发各种问题。                China Network/Reuters                星期一，深圳，在山体滑坡现场，坍塌的楼房前坐着的消防官兵。                                    Lam Yik Fei/Getty Images                    一个女人在深圳坍塌的房屋旁祷告。这些坍塌的房屋包括至少三栋工人宿舍。目前仍被掩埋的人数还不得而知。                    ...</p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151221/c21china/" target="nyt-mirror">深圳山体滑坡已造成85人下落不明</a>
 </h2>
