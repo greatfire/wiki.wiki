@@ -21,7 +21,7 @@
 </h2>
 <p>中国外交部长说，中国对塞浦路斯的港口感兴趣，愿意帮助将地中海东部的这个岛国变成一个地区航运枢纽。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151221_taliban_suicide_bombing" target="bbc-mirror">阿富汗塔利班炸弹攻击炸死6名外国士兵</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>发生在广东深圳市的堆土滑坡事故，失踪人数增加至91人。今年大事故频发，人祸已非首次，引发网友热议，要求当局问责。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_china_smog_expands" target="bbc-mirror">中国北部雾霾面积扩大 华东也遭重度污染</a>
 </h2>
