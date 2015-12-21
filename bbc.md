@@ -99,7 +99,7 @@
 </h2>
 <p>广东深圳光明新区堆土垮塌事故搜救工作进入第二天，地质专家称这是中国首次发生同类塌方事故。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_shenzhen_reaction" target="bbc-mirror">深圳堆土滑坡事故“人祸阴影”引发热议</a>
 </h2>
