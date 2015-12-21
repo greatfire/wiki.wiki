@@ -51,13 +51,13 @@
 </h2>
 <p>美国加息对中国经济的影响：首先来说，如果中国跟进美国加息，不但经济增长受压，而且金融方面会出现一系列问题。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151221_miss_universe_2015_mistake" target="bbc-mirror">环球小姐后冠“给错人”引起全球网民热议</a>
 </h2>
 <p>2015环球小姐决赛，主持人错将亚军看成冠军，后冠“给错人”后又被摘下更正，事件在网络上引发热议。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_china_shenzhen_landslide_geologist" target="bbc-mirror">中国地质专家：深圳堆土滑坡事故罕见</a>
 </h2>
@@ -88,6 +88,12 @@
 <p>中国外交部发布外长王毅与美国国务卿克里的通话内容，王毅重申北京对南海争议及台湾军售的严正立场。</p>
 <p>
 	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_china_shenzhen_landslide" target="bbc-mirror">深圳滑坡继续搜救 失踪人数下调为85</a>
+</h2>
+<p>广东深圳光明新区堆土垮塌事故搜救工作进入第二天，中国官方媒体称，失去联络人数为85人。</p>
+<p>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_china_shenzhen_landslide" target="bbc-mirror">广东深圳堆土滑坡事故第二天　失踪人数上升</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_dehli_rapist_release" target="bbc-mirror">抗议声中 德里轮奸案少年犯获释</a>
 </h2>
 <p>德里女大学生轮奸案中最年轻的一名案犯20日刑满获释。数十人在德里抗议示威，其中包括轮奸受害者的父母。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_afghan_helmand_plea" target="bbc-mirror">阿富汗官员通过脸书向总统发出求援呼吁</a>
-</h2>
-<p>阿富汗赫尔曼德省副省长拉苏尔亚尔警告阿富汗总统加尼，过去两天在赫尔曼德省已经有90名士兵被打死，赫尔曼德省将落入塔利班之手。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
