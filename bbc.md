@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_china_shenzhen_landslide_geologist" target="bbc-mirror">中国地质专家：深圳堆土滑坡事故罕见</a>
+</h2>
+<p>广东深圳光明新区堆土垮塌事故搜救工作进入第二天，地质专家称这是中国首次发生同类塌方事故。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_shenzhen_reaction" target="bbc-mirror">深圳堆土滑坡事故“人祸阴影”引发热议</a>
 </h2>
 <p>发生在广东深圳市的堆土滑坡事故，失踪人数增加至91人。今年大事故频发，人祸已非首次，引发网友热议，要求当局问责。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_indonesia_ferry" target="bbc-mirror">印尼继续救援失事客轮 39人获救</a>
 </h2>
 <p>周六在印尼苏拉威西岛附近海域遇险的客轮，目前已经证实有三人死亡，大约有80人失联，39人获救。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_air_france_investigate" target="bbc-mirror">法航客机炸弹疑云 肯尼亚逮捕一名乘客</a>
-</h2>
-<p>一架载有470多人的法航客机，在飞往巴黎途中因厕所内发现可疑包裹紧急降落肯尼亚。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
