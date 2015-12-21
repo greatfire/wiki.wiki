@@ -69,7 +69,7 @@
 </h2>
 <p>对布拉特和普拉蒂尼的处罚决定立即生效，这与布拉特支付给普拉蒂尼的一笔135万英镑的资金有关。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151221_press_review" target="bbc-mirror">英媒：泥石流&quot;人祸“·世界小姐”人权“</a>
 </h2>
