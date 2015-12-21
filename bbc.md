@@ -21,7 +21,7 @@
 </h2>
 <p>菲律宾与中国在南海主权问题关系紧张之际，总统阿基诺在建军节宣布，将大幅度追加军费，提升军队现代化。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_tw_dpp_web_hacker" target="bbc-mirror">台湾民进党网络系统疑再遭中国黑客入侵</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>中国环保部数据显示，华北最新一轮灰霾面积已相当于40个北京市，京津冀及周边地区70个地级及以上城市受影响。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151221_bbc_sports_personality_2015" target="bbc-mirror">英网球名将安迪穆雷当选BBC年度体育人物</a>
 </h2>
