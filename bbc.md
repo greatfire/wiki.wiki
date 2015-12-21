@@ -81,7 +81,7 @@
 </h2>
 <p>北京海淀区人民法院在作出一审判决时指出，《“狼牙山五壮士”的细节分歧》一文伤害了社会公众的民族和历史情感。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151221_fifa_ban" target="bbc-mirror">国际足联：布拉特普拉蒂尼“禁足”8年</a>
 </h2>
