@@ -75,7 +75,7 @@
 </h2>
 <p>相对于岛屿，岩礁因不能维持人类居住及本身经济生活，在《联合国海洋法公约》的规范下不得拥有专属经济区或大陆架。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_indonesia_ferry" target="bbc-mirror">印尼继续救援失事客轮 39人获救</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>一架载有470多人的法航客机，在飞往巴黎途中因厕所内发现可疑包裹紧急降落肯尼亚。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_pic_shenzhenlandslide" target="bbc-mirror">图辑：深圳山体滑坡楼房坍塌</a>
 </h2>
