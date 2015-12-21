@@ -57,7 +57,7 @@
 </h2>
 <p>位于福建沙县的显密吉祥寺有“中国首家免费佛教养老院”之称。出家人如何走进俗世，为中国养老问题献策？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_china_children" target="bbc-mirror">中国有望在元旦开始实施“全面两孩”</a>
 </h2>
