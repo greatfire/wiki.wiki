@@ -45,7 +45,7 @@
 </h2>
 <p>发生在广东深圳市的堆土滑坡事故，失踪人数增加至91人。今年大事故频发，人祸已非首次，引发网友热议，要求当局问责。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_china_smog_expands" target="bbc-mirror">中国北部雾霾面积扩大 华东也遭重度污染</a>
 </h2>
