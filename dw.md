@@ -70,7 +70,7 @@
 北威州是德国遣送难民最多的一州（3854），接下来是巴伐利亚州（3643），巴符州遣送难民同比翻了一倍，而黑森州则提高了3倍。不来梅市遣返难民最少的城市。</p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HRCR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中共中央经济工作会议为2016年划重点</a>
 </h2>
@@ -293,7 +293,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQvz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">深圳滑坡灾害：33栋房屋被埋 91人失联</a>
 </h2>
@@ -326,7 +326,7 @@ rechts
 ，一个村庄被整体掩埋，造成1500多人死亡。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQvz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">深圳滑坡灾害：33栋房屋受损 91人失联</a>
 </h2>
@@ -361,7 +361,7 @@ rechts
 ，一个村庄被整体掩埋，造成1500多人死亡。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQvz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">深圳山体滑坡：33栋房屋被埋 91人失联</a>
 </h2>
@@ -394,7 +394,7 @@ rechts
 ，一个村庄被整体掩埋，造成1500多人死亡。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQvz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">深圳滑坡灾害：33栋房屋受损 85人失联</a>
 </h2>
@@ -429,7 +429,7 @@ rechts
 ，一个村庄被整体掩埋，造成1500多人死亡。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQfm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">深圳周日山体滑坡  91人失联</a>
 </h2>
