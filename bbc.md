@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151221_vid_china_elderly_care" target="bbc-mirror">视频：福建佛寺为养老问题出力</a>
+</h2>
+<p>位于福建沙县的显密吉祥寺有“中国首家免费佛教养老院”之称。出家人如何走进俗世，为中国养老问题献策？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_china_children" target="bbc-mirror">中国有望在元旦开始实施“全面两孩”</a>
 </h2>
 <p>中国人口与计划生育法修正案草案拟于2016年1月1日实施，如无意外，全面两孩将可在元旦开始。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>英国网球好手安迪·穆雷以36万多票获选为英国广播公司 “年度体育人物”，这是他三年来第二度当选。引发争议的拳击手泰森·福里在观众嘘声中领取第四名。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_south_china_sea_us" target="bbc-mirror">中美外长通话　王毅重申南海与台湾军售立场</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_china_shenzhen_landslide" target="bbc-mirror">深圳坍塌事件“並非山体滑坡”所致</a>
 </h2>
 <p>中国国土资源部微博称，广东地质灾害应急专家组在现场开展应急调查，初步查明深圳光明新区垮塌体为人工堆土，原有山体没有滑动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_dehli_rapist_release" target="bbc-mirror">抗议声中 德里轮奸案少年犯获释</a>
-</h2>
-<p>德里女大学生轮奸案中最年轻的一名案犯20日刑满获释。数十人在德里抗议示威，其中包括轮奸受害者的父母。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
