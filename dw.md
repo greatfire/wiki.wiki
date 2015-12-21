@@ -410,7 +410,7 @@ rechts
 网友"Miss罗"写道："呵呵。一想就知道。不可能。好端端的山，雨季没滑现在滑。"</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQuU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">西班牙大选：人民党收获苦涩的胜利</a>
 </h2>
