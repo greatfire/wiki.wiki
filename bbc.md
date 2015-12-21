@@ -21,7 +21,7 @@
 </h2>
 <p>中国外交部发布外长王毅与美国国务卿克里的通话内容，王毅重申北京对南海争议及台湾军售的严正立场。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_china_shenzhen_landslide" target="bbc-mirror">广东深圳堆土滑坡事故第二天　失踪人数上升</a>
 </h2>
