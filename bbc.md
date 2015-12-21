@@ -27,7 +27,7 @@
 </h2>
 <p>广东深圳光明新区堆土垮塌事故搜救工作进入第二天，中国官方媒体称，失踪者数字上升至91人。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_spain_elections" target="bbc-mirror">西班牙大选结果揭晓 执政党严重受挫</a>
 </h2>
@@ -45,13 +45,13 @@
 </h2>
 <p>英国政府在《道路安全计划》草案中提出，驾车使用手机罚款从100提高到150英镑，小车司机从扣3分增加到扣4分。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_uk_driving_mobile" target="bbc-mirror">多扣分多罚款 英国计划严惩驾车打手机</a>
 </h2>
 <p>英国政府在《道路安全计划》草案中提出，驾车打手机罚款从100提高到150英镑，小车司机从扣3分增加到扣4分。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_china_shenzhen_landslide" target="bbc-mirror">深圳坍塌事件“並非山体滑坡”所致</a>
 </h2>
