@@ -21,7 +21,7 @@
 </h2>
 <p>与此同时，在阿富汗南部的赫尔曼德省，塔利班武装在具有重要战略意义的桑金地区发动的攻势取得了进展。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151221_philippines_military" target="bbc-mirror">菲律宾大幅增加军费 推动军队现代化</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>对布拉特和普拉蒂尼的处罚决定立即生效，这与布拉特支付给普拉蒂尼的一笔135万英镑的资金有关。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151221_press_review" target="bbc-mirror">英媒：泥石流&quot;人祸“·世界小姐”人权“</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>英国网球好手安迪·穆雷以36万多票获选为英国广播公司 “年度体育人物”，这是他三年来第二度当选。引发争议的拳击手泰森·福里在观众嘘声中领取第四名。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_south_china_sea_us" target="bbc-mirror">中美外长通话　王毅重申南海与台湾军售立场</a>
 </h2>
