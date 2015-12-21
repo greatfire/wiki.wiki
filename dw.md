@@ -65,7 +65,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HRE0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国将迅速重返逐一审核难民机制</a>
 </h2>
@@ -343,7 +343,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQvz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">深圳滑坡灾害：33栋房屋被埋 91人失联</a>
 </h2>
@@ -376,7 +376,7 @@ rechts
 ，一个村庄被整体掩埋，造成1500多人死亡。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQvz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">深圳滑坡灾害：33栋房屋受损 91人失联</a>
 </h2>
@@ -411,7 +411,7 @@ rechts
 ，一个村庄被整体掩埋，造成1500多人死亡。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQvz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">深圳山体滑坡：33栋房屋被埋 91人失联</a>
 </h2>
@@ -444,7 +444,7 @@ rechts
 ，一个村庄被整体掩埋，造成1500多人死亡。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQvz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">深圳滑坡灾害：33栋房屋受损 85人失联</a>
 </h2>
@@ -479,7 +479,7 @@ rechts
 ，一个村庄被整体掩埋，造成1500多人死亡。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQfm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">深圳周日山体滑坡  91人失联</a>
 </h2>
@@ -536,7 +536,7 @@ rechts
 拉霍伊上台后，为了应对金融危机，采取了大规模的财政紧缩政策以及大幅提高税率。虽然他带领西班牙走出危机，重新恢复经济增长，但是该国仍面临失业率超过20%的问题。这也是选民们用选票惩罚执政党的主要原因之一。人民党在此次大选中大幅失票的另一个原因是保守党派贪腐丑闻缠身。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQoC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法航：机上炸弹之说，一场乌龙</a>
 </h2>
