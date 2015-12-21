@@ -120,7 +120,7 @@ rechts
 北威州是德国遣送难民最多的一州（3854），接下来是巴伐利亚州（3643），巴符州遣送难民同比翻了一倍，而黑森州则提高了3倍。不来梅市遣返难民最少的城市。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HRCR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中共中央经济工作会议为2016年划重点</a>
 </h2>
@@ -515,7 +515,7 @@ rechts
 网友"Miss罗"写道："呵呵。一想就知道。不可能。好端端的山，雨季没滑现在滑。"</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQuU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">西班牙大选：人民党收获苦涩的胜利</a>
 </h2>
