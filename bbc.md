@@ -27,7 +27,7 @@
 </h2>
 <p>分析人士指出，人民党虽然获得了最多的议席，但是很难组成一个联合政府，因为人民党即便和自己的盟友公民党联合，也无法获得绝对多数。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_syria_idlib_strike" target="bbc-mirror">叙利亚城市受空袭“数十人丧生”</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>德里女大学生轮奸案中最年轻的一名案犯20日刑满获释。数十人在德里抗议示威，其中包括轮奸受害者的父母。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_afghan_helmand_plea" target="bbc-mirror">阿富汗官员通过脸书向总统发出求援呼吁</a>
 </h2>
