@@ -87,7 +87,7 @@
 </h2>
 <p>《卫报》、《每日电讯报》和《金融时报》等多份报刊关注周末发生在广东深圳的泥石流。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151221_cr_deal_wirh_us_raise_rate" target="bbc-mirror">点评中国：中国应如何应对美国升息的影响</a>
 </h2>
