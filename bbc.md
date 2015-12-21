@@ -21,7 +21,7 @@
 </h2>
 <p>台湾民主进步党党中央，许多党工的电子邮箱个人资料遭到黑客入侵，意图盗取机密信息，引起台湾各界重视。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151221_vid_china_elderly_care" target="bbc-mirror">视频：福建佛寺为养老问题出力</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>中国外交部发布外长王毅与美国国务卿克里的通话内容，王毅重申北京对南海争议及台湾军售的严正立场。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_china_shenzhen_landslide" target="bbc-mirror">深圳滑坡继续搜救 失踪人数下调为85</a>
 </h2>
