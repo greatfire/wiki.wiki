@@ -241,7 +241,7 @@
       
       </p>
 <p>
-	<small> ============== 14天前</small>
+	<small> ============== 15天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//fazhizhongguo/20151204/15242.html" target="rmjd-mirror">湖南日报报业集团社长覃晓光被查 </a>
 </h2>
@@ -651,7 +651,7 @@
       
       </p>
 <p>
-	<small> ============== 36天前</small>
+	<small> ============== 37天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//yongguandangan/20151111/15233.html" target="rmjd-mirror">北京市委副书记吕锡文被查 </a>
 </h2>
