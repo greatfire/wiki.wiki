@@ -69,13 +69,13 @@
 </h2>
 <p>中国经济工作会议发表公告，指出明年经济五大任务，包括削减工业产能，去库存化，去杠杆化，降低企业成本和改善薄弱环节。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_china_economy_meeting" target="bbc-mirror">中国经济工作会议提出明年五大任务</a>
 </h2>
 <p>中国经济工作会议发表公告，指出明年经济五大任务，包括削减工业产能，去库存化，去杠杆化，降低企业成本和改善薄弱环节。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_beijing_court_guosongmin_case" target="bbc-mirror">北京法院驳回郭松民被控侵犯名誉案</a>
 </h2>
