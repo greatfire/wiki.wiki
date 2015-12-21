@@ -116,7 +116,7 @@
 </h2>
 <p>青藏高原上一年一度的赛马节正成为中国政府进行武力展示和政治宣传的舞台。官方全面控制传统节日，试图向外界展示传统藏文化的繁荣发展及“开放、自由”的藏区形象。                Gilles Sabrie for The New York TimesGilles Sabrie for The New York Times                在赛马节上的传统藏族舞蹈表演。                中国巴塘草原——女的个个衣着华丽，穿戴着亮丽的丝质裙装、银色腰带、绿松石和珊瑚项链。男的脚蹬靴子，戴着牛仔帽，在场上闲逛。一些游牧民从四川的谷地骑了好几天的摩托车过来。他们来到...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151220/c20china/" target="nyt-mirror">美国轰炸机误入南海争议岛屿空域</a>
 </h2>
