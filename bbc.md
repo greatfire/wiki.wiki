@@ -63,7 +63,7 @@
 </h2>
 <p>德里女大学生轮奸案中最年轻的一名案犯20日刑满获释。数十人在德里抗议示威，其中包括轮奸受害者的父母。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_afghan_helmand_plea" target="bbc-mirror">阿富汗官员通过脸书向总统发出求援呼吁</a>
 </h2>
