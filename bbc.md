@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_south_china_sea_us" target="bbc-mirror">中美外长通话　王毅重申南海与台湾军售立场</a>
+</h2>
+<p>中国外交部发布外长王毅与美国国务卿克里的通话内容，王毅重申北京对南海争议及台湾军售的严正立场。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_china_shenzhen_landslide" target="bbc-mirror">广东深圳堆土滑坡事故第二天　失踪人数上升</a>
 </h2>
 <p>广东深圳光明新区堆土垮塌事故搜救工作进入第二天，中国官方媒体称，失踪者数字上升至91人。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_korea_annual_idiom" target="bbc-mirror">今年韩国最具代表性成语：“昏庸无道”</a>
 </h2>
 <p>时值年末，韩国《教授新闻》针对全国各大学教授实施提名与问卷调查，选定了“昏庸无道”作为今年最具代表性的成语。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_usa_democratic_debate" target="bbc-mirror">美民主党辩论：桑德斯就数据泄漏致歉希拉里</a>
-</h2>
-<p>美国总统民主党候选人辩论大会上，伯尼·桑德斯（Bernie Sanders）为下属窃取竞选数据一事向希拉里·克林顿（Hillary Clinton）致歉。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
