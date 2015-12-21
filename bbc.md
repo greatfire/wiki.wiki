@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151221_philippines_military" target="bbc-mirror">菲律宾大幅增加军费 推动军队现代化</a>
+</h2>
+<p>菲律宾与中国在南海主权问题关系紧张之际，总统阿基诺在建军节宣布，将大幅度追加军费，提升军队现代化。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_tw_dpp_web_hacker" target="bbc-mirror">台湾民进党网络系统疑再遭中国黑客入侵</a>
 </h2>
 <p>台湾民主进步党党中央，许多党工的电子邮箱个人资料遭到黑客入侵，意图盗取机密信息，引起台湾各界重视。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_syria_idlib_strike" target="bbc-mirror">叙利亚城市受空袭“数十人丧生”</a>
 </h2>
 <p>伊德利卜遭受连串空袭，至少43人被炸死。当地居民相信，俄国战机发起空袭。俄方迄今还未证实是否空袭该地区。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_uk_driving_mobile" target="bbc-mirror">多扣分多罚款 英国计划严惩驾车用手机</a>
-</h2>
-<p>英国政府在《道路安全计划》草案中提出，驾车使用手机罚款从100提高到150英镑，小车司机从扣3分增加到扣4分。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
