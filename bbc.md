@@ -33,7 +33,7 @@
 </h2>
 <p>与此同时，在阿富汗南部的赫尔曼德省，塔利班武装在具有重要战略意义的桑金地区发动的攻势取得了进展。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151221_philippines_military" target="bbc-mirror">菲律宾大幅增加军费 推动军队现代化</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中国人口与计划生育法修正案草案拟于2016年1月1日实施，如无意外，全面两孩将可在元旦开始。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_china_economy_meeting" target="bbc-mirror">中国经济会议称要努力化解房地产库存</a>
 </h2>
