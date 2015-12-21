@@ -17,6 +17,159 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HRA9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾大选在即 中国疑加强“网络攻势”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国的网络安全公司"火眼"（FireEye）在周一（12月21日）发布报告称，中国黑客集团本月初开始向台湾记者发送以"民进党通讯录更新"等为标题的所谓"钓鱼邮件"，以求获取有关大选的情报资料。"钓鱼邮件"是黑客惯常使用的一种攻击手法。这些邮件往往伪装成由收件者熟悉的对象所发出，如果邮件接收者不慎点击，其所使用的电脑便可能沾染病毒，黑客便可以通过网络窃取信息。</p>
+<p>
+火眼公司负责亚太地区的首席技术负责人波兰德（Bryce Boland）对法新社表示，有鉴于本轮攻击发生的时机、对象以及作为"诱饵"的信息标题，攻击者可能是希望获取有关台湾大选的讯息，尤其是有关民进党的内容。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E9%BB%91%E5%AE%A2%E6%94%BB%E5%87%BB%E9%A6%99%E6%B8%AF%E6%B3%9B%E6%B0%91/a-18886820" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">媒体：中国黑客攻击香港泛民</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>香港区议会选举刚在上月底落幕，选战背后原来还有一场网络攻防战。路透社报道，区议会选举前夕，至少20名民主党成员的电邮遭黑客入侵，专家称黑客IP地址来自中国。 (01.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E6%AC%B2%E5%8F%82%E5%8A%A0%E7%BE%8E%E5%9B%BD%E5%8F%8D%E9%BB%91%E6%BC%94%E4%B9%A0%E6%8A%B5%E5%BE%A1%E4%B8%AD%E5%9B%BD%E7%BD%91%E6%94%BB/a-18349707" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾欲参加美国“反黑”演习抵御中国网攻</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾行政院副院长表示，台湾希望加入美国主导的反黑客演习，以强化与美方的网络安全合作，并且对来自中国大陆的黑客袭击作出防御。 (30.03.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E7%A7%91%E6%8A%80%E9%83%A8%E9%95%BF%E5%8F%B0%E6%B9%BE%E9%A2%91%E9%A2%91%E5%8F%97%E5%88%B0%E5%A4%A7%E9%99%86%E7%BD%91%E5%86%9B%E6%94%BB%E5%87%BB/a-17852992" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾科技部长：台湾频频受到大陆网军攻击</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>法新社援引台湾科技部长周三表示，尽管大陆和台湾之间的关系貌似缓和，不过台湾经常遭到来自大陆的网络攻击。 (13.08.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>该公司的报告中指出，黑客通过渗透台湾新闻机构的方式也可以获取媒体线人以及其他秘密资料，而这些情报则可以被用来作为开展后续黑客行动的参考。</p>
+<p>
+目前台湾总统和立法委员选举选战正进入关键阶段。民意调查结果普遍显示，民进党总统侯选人蔡英文占据较大优势，而执政党国民党可能迎来去年11月底"九合一地方选举"之后的再次溃败。</p>
+<p>
+<b>民进党始终戒备</b></p>
+<p>
+彭博社报道称，民进党国际事务部副主任陈婉宜本人也成为这轮攻击的对象之一。她对媒体表示，曾发现以同事名义发出的电邮风格怪异，于是打电话向对方确认是否曾发送邮件，但对方表示并无此事，因此才合理怀疑可能遭到黑客攻击。她表示，目前已有约50位民进党员成为攻击目标。</p>
+<p>
+陈婉宜还对法新社表示 ，此前也经常收到假冒同事名义发出的可疑电邮，要求点击其中链接或下载一些文档。由于类似攻击行为近来更是频繁出现，民进党要求工作人员在选战期间加倍小心。</p>
+<p>
+一名不愿意透露姓名的民进党网络安全负责人则表示，民进党始终有所戒备，经常让党务工作人员参与网络安全培训。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18932329/18834380" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18834380_404,00.jpg" alt="Taiwan China Treffen Ma Ying-jeou und Xi Jinping in Singapur" title="台湾总统马英九与中国国家主席习近平今年11月初曾举行历史性会面"></a>
+<p>台湾总统马英九与中国国家主席习近平今年11月初曾举行历史性会面</p>
+</div>
+<p>今年3月，民进党官方网站曾陷入瘫痪，被迫关闭至少四天时间。该党人士认为，来自中国的网络攻击也是网站关闭的原因之一。</p>
+<p>
+法新社引述台湾官员报道称，台湾政府网站经常成为中国黑客的袭击目标，而时间往往发生在两岸关系出现问题的时候。</p>
+<p>
+<b>台湾政府：网络攻击日益严重</b></p>
+<p>
+尽管马英九2008年出任台湾总统后，两岸关系有所缓和，但来自中国的网络攻击却依然日益增加。台湾行政院资通安全办公室主任萧秀琴周一证实，台湾受到中国网络侵扰的情况"越来越严重"。</p>
+<p>
+台湾政府部门表示，已经加强相关防护工作，除了2013年网络侵扰事件达400次外，其余年份约为200到300次。而台湾行政院副院长张善政也补充说，台湾资讯安全共分四个级别，其中4级最为严重，达到"倾家荡产的程度"，而3级则是机密资料遭泄漏、核心业务系统或资料遭严重篡改等。今年3级事件仅有3起，为历年来最少；1、2级别的事件则有100多件。</p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HRA5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲在华企业的黄金时代结束了？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"我们不禁自问，我们是否还受欢迎？"中国欧盟商会主席乌特克（Jörg Wuttke）这样问道，他坦诚说，答案很难找到。在他眼里，外国公司在中国的市场准入仍然障碍重重，同中国公司的竞争中，外国企业依然受到不公待遇，这让许多德国及欧洲的投资商望中国而却步。而恰逢经济放缓时期，中国本应更急需外来资本以及高端科技。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A%E7%9C%8B%E4%B8%AD%E5%9B%BD%E4%BB%8E%E5%AE%A2%E6%88%B7%E5%88%B0%E7%AB%9E%E4%BA%89%E5%AF%B9%E6%89%8B/a-18918999" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国企业看中国：从客户到竞争对手</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国出售廉价低端产品，德国提供高科技和高品质——这已经是过去式了。如今，两个国家在世界市场上展开了日益激烈的订单争夺战。谁会是赢家呢？ (20.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E9%83%BD%E8%B0%88%E4%BA%9B%E5%95%A5/a-18926349" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中央经济工作会议都谈些啥？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>旨在为2016年经济政策定调的中共中央经济工作会议召开。产能过剩、金融改革和房地产去库存是舆论最为关注的重点话题。 (18.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E4%B8%9A%E5%9B%9E%E5%8D%87/a-18913564" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国制造业回升</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>迹象显示，中国经济趋稳。上个月，制造业产出超过预期，创下为5个月以来最高增长率。当局称，有信心实现今年全年7%左右的经济增长预期目标。 (12.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+庄严宣布的经济改革应给市场更多的活动空间。但改革本身却举步维艰。乌特克说，"我们看到许多象征性表态，却很少有实质内容。"工业4.0听上去像是一场带来革命的运动，本来它描绘的是通过互联网对全球生产过程进行联网，但中国的某些领导干部却将之理解并滥用成进行现代化建设的高科技转让，是解决所有问题的万能钥匙。一名欧洲外交官摇着头说，"他们不知道这里的核心内容。"</p>
+<p>
+鉴于中国在数据安全领域仍然漏洞百出，许多德国企业不很情愿将总部同在华生产部门进行联网。一名专门从事引入工业4.0的德国公司代表说，"一方面，数据会被窃取，另一方面，遭破坏以及传播错误信息的风险很大。"</p>
+<p>
+在中国竞争能力处于下行的背景下，人们不禁要问，这个全球第二大经济体究竟怎样实现产值链的"大跃进"？明年3月，人大会议期间将公布新的5年计划。一个直线上行、大家挣得盆满钵满的时代一去不复返了。今年中国的经济增长将勉强靠近7%，是25年来的最低水平。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18932325/18931532" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18931532_404,00.jpg" alt="China Goldene Zeiten sind vorbei - Investoren schauen sich um" title="中国欧盟商会会长乌特克"></a>
+<p>中国欧盟商会会长乌特克</p>
+</div> 
+<p>
+风险也在增大。乌特克说，"2009年金融危机爆发以来的贷款浪潮，显示出债务以及坏账不断增加的趋势。对我们而言，真正的挑战是企业的债务。"如果中国客户突然间失掉了支付能力，欧洲公司应该采取怎样的行动？瑞士信贷银行（Credit Suisse）认为，2016年中国业务的最大挑战包括调整债务以及处理重工业的过剩产能。</p>
+<p>
+<b>保持刺激经济的方针</b></p>
+<p>
+正在召开的中共中央经济工作会议上，据一名知情者透露，中国明年将采取旨在提高需求的进一步推动经济发展的行动。对公司将降低税率，政府也将扩大借贷。明年不论在国家财政方面，还是货币政策领域都将保持刺激经济的现行方针。</p>
+<p>
+但刺激经济增长，效果如何，还很难预见。瑞士银行（UBS）预计会出现更多基础设施项目的贷款，但不会有大宗刺激经济计划。货币政策可能放松，"为完成雄心勃勃的经济指标，以及避免转型带来的严重后果，政府面临着在攻克高难度的结构转型与更多刺激之间走钢丝。"</p>
+<p>
+<b>极不健康的做法</b></p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18932325/18529431" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18529431_404,00.jpg" alt="Bank China" title="“银行不会见死不救”"></a>
+<p>“银行不会见死不救”</p>
+</div>
+<p>一些地区已经处在危机当中。因煤炭价格的下跌，山西省今年头３个季度经济萎缩了1.1%。政府、国企以及私人企业都陷于危机而不能自拔。这其实也是全国的写照。国企确信国家银行不会见死不救；地方政府则逃入本已产能过剩的传统行业，私人煤矿主等私人企业家也不愿投资其他领域。他们已习惯将钱借给不景气的公司，以赚取高至25%的利息。而私人企业则可用这笔钱偿还银行的旧账，再借新债。所有这一切，都是极不健康的做法。</p>
+<p>
+由此可见，中国进入了不明朗时期。对明年的经济发展预期官方的说法是6.6%至6.8%，但仍值得怀疑。德国商业银行认为中国明年的经济增长只能达到5.5%，德国机械制造行业早已感受到订单在持续下降：今年1月至9月，德国销往中国的机械产品同比下降了4.7%。在保持了6年之后，中国已被美国取代，不再是德国机械的最大买主。</p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HR1r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国要求美国尊重中方核心利益</a>
 </h2>
 <p>
@@ -255,7 +408,7 @@ rechts
 拉霍伊上台后，为了应对金融危机，采取了大规模的财政紧缩政策以及大幅提高税率。虽然他带领西班牙走出危机，重新恢复经济增长，但是该国仍面临失业率超过20%的问题。这也是选民们用选票惩罚执政党的主要原因之一。人民党在此次大选中大幅失票的另一个原因是保守党派贪腐丑闻缠身。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQoC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法航：机上炸弹之说，一场乌龙</a>
 </h2>
@@ -688,52 +841,6 @@ rechts
 <i>[</i><i>摘编自其它媒体的内容，不代表德国之声的立场与观点</i><i>]</i></p>
 
 </p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HQSU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中德举行首轮外交与安全战略对话</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国外长施泰因迈尔（Frank-Walter Steinmeier）和中国外长王毅周六（12月19日）在柏林举行会面，两人表示，中德希望在寻求政治解决叙利亚冲突的过程中继续密切合作，双方都不会低估尚可解决的问题的难度。</p>
-<p>
-施泰因迈尔在两人会晤后称，现在至少联合国安理会已明确授权。施泰因迈尔和王毅数小时前才参加了在纽约举行的叙利亚会议。会议上，联合国安理会15个成员国一致通过有关叙利亚和平进程的决议案。</p>
-<p>
-王毅认为这是一个平衡的决议，它规定了必须政治解决叙利亚问题、叙利亚人民必须自主决定其未来，其中各方必须发挥建设性作用。他还指出，现在计划已定，但是没有透露更多具体内容。按计划，就此展开的对话将于一月继续进行。届时对话的内同将包括停火和组建过渡政府。</p>
-<p>
-此前联合国有关叙利亚冲突的决议或者仅涉及人道主义问题，或者遭到俄罗斯和中国的否决。</p>
-<p>
-<b>保持并增加对话</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18929622/18929092" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18929092_404,00.jpg" alt="Syrien-Resolution in New York verabschiedet" title="联合国安理会15个成员国一致通过有关叙利亚和平进程的决议案"></a>
-<p>联合国安理会15个成员国一致通过有关叙利亚和平进程的决议案</p>
-</div>
-<p>施泰因迈尔对中国在解决国际冲突中的合作表示称赞。他周六在柏林说，纽约的叙利亚谈判"耗时长，也遇到了艰难时刻"，关于是否通过决议的争论持续了好几个小时。现在他和王毅外长"都对安理会不仅就此展开协商、而且最终达成一致表示欣慰"。</p>
-<p>
-施泰因迈尔还透露，中德两国外长在柏林会面后，双方还将定期在国际法和安全政策以及外贸领域举行对话。有关如人权等话题的对话将继续进行。</p>
-<p>
-中国外交部当天发布的中德外交与安全战略对话联合新闻稿中指出，两国外交部达成十一点的共识，其中包括："将就支持阿富汗，包括推动阿国内和平和解进程加强双边对话"；"两国外长将共同加大支持联合国维和行动，双方愿就非洲事务开展定期磋商"；"两部将就欧亚大陆经济互联互通交换意见，作为欧安组织轮值主席国，德国邀请中国参加2016年欧安组织高级别经济会议"；"中德合作将成为2016年夏季在柏林召开的下届德国驻外使节会议的重要讨论主题，中方对此表示欢迎"。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HQPl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国：全球难民人数创新高</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）路透社报道，联合国难民署发布的报告显示，2015年全球被迫背井离乡的人超过6000万。现在，世界上每122个人中就有1人是逃离家园的难民。2014年，这一数字为5950万。</p>
-<p>
-逃到欧洲的难民数量也创下历史纪录。面对持续不断的难民潮。欧盟各国做出决定，在6个月之内出台一份共同的边界和海岸保护协议。</p>
-<p>
-联合国难民署高级专员古特雷斯（António Guterres）表示："向那些失去所有的人展现出宽容、团结和同情心变得比以往任何时候都重要。"</p>
-<p>
-导致难民人数激增的一个主要原因是叙利亚内战。此外，在其他各地，逃难和驱逐的现象也有所增加。古特雷斯认为，如果叙利亚、也门和利比亚的冲突不能够迅速得到解决，明年难民的人数将继续走高。</p></p>
 <p>
 	<small> ============== 2天前</small>
 </p>
