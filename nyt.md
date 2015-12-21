@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151222/c22china/" target="nyt-mirror">忽视安全风险，监管不力导致深圳滑坡灾难</a>
+</h2>
+<p>中国媒体称，被水浸透的建筑垃圾已在废弃的采石场堆放了两年。由于缺乏监管，中国加速施工制造的大量建筑垃圾被随意堆放在城市周边，引发各种问题。                China Network/Reuters                星期一，深圳，在山体滑坡现场，坍塌的楼房前坐着的消防官兵。                                    Lam Yik Fei/Getty Images                    一个女人在深圳坍塌的房屋旁祷告。这些坍塌的房屋包括至少三栋工人宿舍。目前仍被掩埋的人数还不得而知。                    ...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151221/c21china/" target="nyt-mirror">深圳山体滑坡已造成85人下落不明</a>
 </h2>
 <p>周日发生的山体滑坡在深圳一个工业区至少造成22栋建筑被毁，数百人疏散，目前已造成85人下落不明。有报道说，事故是山坡上违规堆放渣土所致。                Agence France-Presse — Getty Images                周日，深圳一个工业园区发生山体滑坡之后开展救援工作。                更新：根据新华社官方微博消息，深圳山体滑坡事故现场指挥部发布最新消息称，事故目前已造成85人下落不明。香港——周日上午，中国南部城市深圳发生山体滑坡，大量泥土涌入一个工业区，当地政府称至少22栋建筑物被毁，数以百计的人逃离该地。在类似Twitte...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151220/t20dutchart/" target="nyt-mirror">24幅荷兰失窃油画在乌克兰露面</a>
 </h2>
 <p>西弗兰里博物馆的这些收藏展现了荷兰黄金时代的风貌，它们于十年前失窃。乌克兰的一个民兵组织今夏主动联系荷方，声称救下了这批作品，但索要的赎金却让博物馆难以接受。                Westfries Museum, via Agence France-Presse — Getty Images                雅克布·瓦本创作的《女儿国》是荷兰霍伦的西弗兰里博物馆于2005年失窃的24幅画作之一。                                    Olaf Kraak/Agence France-Presse — Getty Images      ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151220/c20yushu/" target="nyt-mirror">变味的藏人赛马节：传统竞技场成政府唱赞歌舞台</a>
-</h2>
-<p>青藏高原上一年一度的赛马节正成为中国政府进行武力展示和政治宣传的舞台。官方全面控制传统节日，试图向外界展示传统藏文化的繁荣发展及“开放、自由”的藏区形象。                Gilles Sabrie for The New York TimesGilles Sabrie for The New York Times                在赛马节上的传统藏族舞蹈表演。                中国巴塘草原——女的个个衣着华丽，穿戴着亮丽的丝质裙装、银色腰带、绿松石和珊瑚项链。男的脚蹬靴子，戴着牛仔帽，在场上闲逛。一些游牧民从四川的谷地骑了好几天的摩托车过来。他们来到...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
