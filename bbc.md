@@ -63,7 +63,7 @@
 </h2>
 <p>阿富汗赫尔曼德省副省长拉苏尔亚尔警告阿富汗总统加尼，过去两天在赫尔曼德省已经有90名士兵被打死，赫尔曼德省将落入塔利班之手。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_air-france_false_alert" target="bbc-mirror">法航客机紧急降落肯尼亚 虚惊一场</a>
 </h2>
