@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151221_taliban_suicide_bombing" target="bbc-mirror">阿富汗塔利班炸弹攻击炸死6名外国士兵</a>
+</h2>
+<p>与此同时，在阿富汗南部的赫尔曼德省，塔利班武装在具有重要战略意义的桑金地区发动的攻势取得了进展。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151221_philippines_military" target="bbc-mirror">菲律宾大幅增加军费 推动军队现代化</a>
 </h2>
 <p>菲律宾与中国在南海主权问题关系紧张之际，总统阿基诺在建军节宣布，将大幅度追加军费，提升军队现代化。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_spain_elections" target="bbc-mirror">西班牙大选结果揭晓 执政党严重受挫</a>
 </h2>
 <p>分析人士指出，人民党虽然获得了最多的议席，但是很难组成一个联合政府，因为人民党即便和自己的盟友公民党联合，也无法获得绝对多数。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_syria_idlib_strike" target="bbc-mirror">叙利亚城市受空袭“数十人丧生”</a>
-</h2>
-<p>伊德利卜遭受连串空袭，至少43人被炸死。当地居民相信，俄国战机发起空袭。俄方迄今还未证实是否空袭该地区。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
