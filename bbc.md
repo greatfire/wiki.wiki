@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_china_shenzhen_landslide" target="bbc-mirror">广东深圳堆土滑坡事故第二天　失踪人数上升</a>
+</h2>
+<p>广东深圳光明新区堆土垮塌事故搜救工作进入第二天，中国官方媒体称，失踪者数字上升至91人。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_spain_elections" target="bbc-mirror">西班牙大选结果揭晓 执政党严重受挫</a>
 </h2>
 <p>分析人士指出，人民党虽然获得了最多的议席，但是很难组成一个联合政府，因为人民党即便和自己的盟友公民党联合，也无法获得绝对多数。</p>
@@ -33,13 +39,13 @@
 </h2>
 <p>英国政府在《道路安全计划》草案中提出，驾车使用手机罚款从100提高到150英镑，小车司机从扣3分增加到扣4分。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_uk_driving_mobile" target="bbc-mirror">多扣分多罚款 英国计划严惩驾车打手机</a>
 </h2>
 <p>英国政府在《道路安全计划》草案中提出，驾车打手机罚款从100提高到150英镑，小车司机从扣3分增加到扣4分。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_china_shenzhen_landslide" target="bbc-mirror">深圳坍塌事件“並非山体滑坡”所致</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>相对于岛屿，岩礁因不能维持人类居住及本身经济生活，在《联合国海洋法公约》的规范下不得拥有专属经济区或大陆架。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_indonesia_ferry" target="bbc-mirror">印尼继续救援失事客轮 39人获救</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_usa_democratic_debate" target="bbc-mirror">美民主党辩论：桑德斯就数据泄漏致歉希拉里</a>
 </h2>
 <p>美国总统民主党候选人辩论大会上，伯尼·桑德斯（Bernie Sanders）为下属窃取竞选数据一事向希拉里·克林顿（Hillary Clinton）致歉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_korea_china_fta_taiwan" target="bbc-mirror">中韩澳FTA生效台湾“自由贸易”争论持续</a>
-</h2>
-<p>中国与韩国及澳大利亚的自由贸易协定正式生效，台湾商界担忧这低迷经济持续投下不稳定性。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
