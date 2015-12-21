@@ -17,6 +17,61 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HRE0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国将迅速重返逐一审核难民机制</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国联邦内政部表示将重新实施由各州内政部提出的对叙利亚难民逐个审核的机制。该部发言人在柏林表示，近期内启动该机制，但他没有说明具体日期。目前筹备工作已经开始。过去一年来，对来自叙利亚的难民申请者实施简化登记手续，他们只需在表格上说明出逃原因。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%BA%AB%E4%BB%BD%E8%AF%81%E4%BB%B6%E7%9C%9F%E5%81%87%E9%9A%BE%E8%BE%A8-is%E6%88%96%E6%8B%A5%E6%9C%89%E4%B8%87%E6%9C%AC%E7%9C%9F%E6%8A%A4%E7%85%A7/a-18930395" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">身份证件真假难辨 IS或拥有万本真护照</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国《周日世界报》报道，"伊斯兰国"(IS)手中或有万本真的空白护照。他们在叙利亚一些城市占领了政府部门，不仅拿走多本空白护照并且也拿走了印制身份证件的设备。在黑市上卖这种"真的伪造护照"也是IS的收入来源之一。 (20.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%A8%E7%90%83%E9%9A%BE%E6%B0%91%E4%BA%BA%E6%95%B0%E5%88%9B%E6%96%B0%E9%AB%98/a-18929453" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">全球难民人数创新高</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>根据联合国最新公布的数据，今年全球各地的难民人数达到了历史最高峰，联合国难民署本周五公布的数字显示，2015年，有超过6000万人因为逃避贫穷或战火背井离乡。 (19.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%A8%E7%90%83%E9%9A%BE%E6%B0%91%E4%BA%BA%E6%95%B0%E5%88%9B%E6%96%B0%E9%AB%98/a-18929453" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">全球难民人数创新高</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>根据联合国最新公布的数据，今年全球各地的难民人数达到了历史最高峰，联合国难民署本周五公布的数字显示，2015年，有超过6000万人因为逃避贫穷或战火背井离乡。 (19.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+德国联邦议院内政委员会主席赫韦林（Ansgar Heveling）对媒体表示，在恐怖组织"伊斯兰国"用假护照做生意的背景下，大联合政府的政治家们就迅速达成以上决议表达了一致。他说，"我们需要在欧洲建立起快速、完整的难民登记系统。如果身份文件不完整，还可以通过与难民申请者面对面的对话发现疑点。"</p>
+<p>
+<b>急需查清假护照号码</b></p>
+<p>
+社民党内政专家利施卡（Burkhard Lischka）表示，如果有关"伊斯兰国"窃取数万本叙利亚护照以及拿到护照印刷机的媒体报道属实，那么德国也面临了严重的安全隐患。他说，欧盟情报与安全系统目前的中心任务是，查清假护照的号码。利施卡也同样要求，入境德国的所有叙利亚人必须逐一查清身份。</p>
+<p>
+《星期日世界报》报道，"伊斯兰国"在叙利亚、伊拉克和利比亚窃取了数万本护照，其中包括空白护照，以及搞到了印制护照的机器。欧盟边境保护局Frontex因此发出了安全受到威胁的警告。</p>
+<p>
+联邦内政部通报，今年各州遣返的难民人数同比增加了近一倍，即截止到今年11月底，已有18363人被遣送回乡；而去年整个一年只有10884人被遣返。不过，两年的难民基数不同，今年截止到上月底，共有42万5千人在德国申请避难，而2014年这个数字只是20万零2千。而各州登记的难民人数已超过100万。</p>
+<p>
+北威州是德国遣送难民最多的一州（3854），接下来是巴伐利亚州（3643），巴符州遣送难民同比翻了一倍，而黑森州则提高了3倍。不来梅市遣返难民最少的城市。</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HRCR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中共中央经济工作会议为2016年划重点</a>
 </h2>
 <p>
@@ -112,7 +167,7 @@
 台湾政府部门表示，已经加强相关防护工作，除了2013年网络侵扰事件达400次外，其余年份约为200到300次。而台湾行政院副院长张善政也补充说，台湾资讯安全共分四个级别，其中4级最为严重，达到"倾家荡产的程度"，而3级则是机密资料遭泄漏、核心业务系统或资料遭严重篡改等。今年3级事件仅有3起，为历年来最少；1、2级别的事件则有100多件。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HRA5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲在华企业的黄金时代结束了？</a>
 </h2>
@@ -191,7 +246,7 @@ rechts
 由此可见，中国进入了不明朗时期。对明年的经济发展预期官方的说法是6.6%至6.8%，但仍值得怀疑。德国商业银行认为中国明年的经济增长只能达到5.5%，德国机械制造行业早已感受到订单在持续下降：今年1月至9月，德国销往中国的机械产品同比下降了4.7%。在保持了6年之后，中国已被美国取代，不再是德国机械的最大买主。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HR1r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国要求美国尊重中方核心利益</a>
 </h2>
@@ -788,39 +843,6 @@ rechts
 现在，马祖尔的工作地点从哈德孙河搬到了塞纳河畔，担任法国国家乐团的指挥。时不时地，他也会想回归到自己的私人生活当中去。但是，现在他的日程还是安排得相当紧凑 - 而马祖尔本人也并不觉得这是件多么坏的事：</p>
 <p>
 "我所希望的是逐步减少自己的工作量。如果我早晨突然停止所有的工作，那么您很快就会看到我的讣告。音乐是我生命一部分，音乐让我的生命永恒。我并不是为了成功才从事这一行的。"</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HQYG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">上万波兰人参加反政府示威活动</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）本周六，约20个波兰城市举行了反政府示威活动。多名政治家、艺术家以及前反共产主义异议人士也加入了抗议行列。</p>
-<p>
-引发示威的导火索是波兰新政府试图在组成人数为15人的宪法法院中，任命5名亲政府人士为法官。在华沙参与主要抗议活动的博主兼活动人士Marcin Skubiszewski表示："执政党打算毁掉宪法法院。情况非常危险。波兰可能从民主走向非自由民主或独裁体制。"</p>
-<p>
-周六在华沙举办的抗议活动还发生了短暂骚动。活动组织方在示威开始的两小时后，不得不因为匿名炸弹攻击而暂停活动。警方最终确定炸弹威胁只是恶作剧。据通讯社报道，约2万人参与了华沙的示威游行，同日在布鲁塞尔、柏林、伦敦和东京也出现小规模的抗议活动。上周六，约5万人也曾在华沙举行反政府示威游行。</p>
-<p>
-波兰政府预定于周一通过新法案，要求判决必须获得最高法院三分之二的通过才能生效。</p>
-<p>
-波兰的保守党派法律与公正党（PiS）已经在总统选举中获胜，也在两院中取得绝对多数，司法系统将是波兰新政府收紧权力的最后一道关卡。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18929980/18929638" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18929638_401,00.jpg" alt="Polen Demonstration Anti-Regierung" title="华沙的反政府示威活动现场"></a>
-<p>华沙的反政府示威活动现场</p>
-</div> 
-<p>
-法律与公正党目前由前总理雅罗斯拉夫·卡钦斯基（Jaroslaw Kaczynski）任党魁。其双胞胎弟弟、已故的烈赫·卡钦斯基（Lech Kaczynski）曾任波兰总统。</p>
-<p>
-卡钦斯基近期曾形容政府批评者为"带着背叛基因的最糟糕波兰人"，甚至形容其为"盖世太保"的后裔。</p>
-<p>
-根据TNS市场研究公司近期在波兰《选举报》（Gazeta Wyborcza）上公布的最新民调结果，法律与公正党的支持度在今年12月初还有42%，如今已下滑至27%。</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
