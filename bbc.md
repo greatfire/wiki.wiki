@@ -93,7 +93,7 @@
 </h2>
 <p>广东深圳光明新区堆土垮塌事故搜救工作进入第二天，中国官方媒体称，失踪者数字上升至91人。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_spain_elections" target="bbc-mirror">西班牙大选结果揭晓 执政党严重受挫</a>
 </h2>
