@@ -17,11 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_shenzhen_reaction" target="bbc-mirror">深圳堆土滑坡事故“人祸阴影”引发热议</a>
+</h2>
+<p>发生在广东深圳市的堆土滑坡事故，失踪人数增加至91人。今年大事故频发，人祸已非首次，引发网友热议，要求当局问责。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_china_smog_expands" target="bbc-mirror">中国北部雾霾面积扩大 华东也遭重度污染</a>
+</h2>
+<p>中国环保部数据显示，华北最新一轮灰霾面积已相当于40个北京市，京津冀及周边地区70个地级及以上城市受影响。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151221_bbc_sports_personality_2015" target="bbc-mirror">英网球名将安迪穆雷当选BBC年度体育人物</a>
+</h2>
+<p>英国网球好手安迪·穆雷以36万多票获选为英国广播公司 “年度体育人物”，这是他三年来第二度当选。引发争议的拳击手泰森·福里在观众嘘声中领取第四名。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_south_china_sea_us" target="bbc-mirror">中美外长通话　王毅重申南海与台湾军售立场</a>
 </h2>
 <p>中国外交部发布外长王毅与美国国务卿克里的通话内容，王毅重申北京对南海争议及台湾军售的严正立场。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_china_shenzhen_landslide" target="bbc-mirror">广东深圳堆土滑坡事故第二天　失踪人数上升</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_thai_crash" target="bbc-mirror">泰国旅游大巴翻车 据报车上载有中国游客</a>
 </h2>
 <p>翻车事故造成12人死亡，14人受伤。但是对于乘客的国籍，存在不同的报道。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151220_miss_world_65th" target="bbc-mirror">争议声中 “世界小姐”总决赛落幕</a>
-</h2>
-<p>世界小姐总决赛周六晚间在中国三亚落幕之前，被中国政府拒绝登机的华裔加拿大小姐林耶凡向BBC谈缺席原因。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151220_cwc_3-rd_place_final" target="bbc-mirror">世俱杯：广岛三箭逆转击败广州恒大夺季军</a>
-</h2>
-<p>凭着巴西外援道格拉斯梅外二度，日本联赛冠军球队在世俱杯三、四名决赛中反败为胜击败亚冠冠军广州恒大。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151220_korea_annual_idiom" target="bbc-mirror">今年韩国最具代表性成语：“昏庸无道”</a>
-</h2>
-<p>时值年末，韩国《教授新闻》针对全国各大学教授实施提名与问卷调查，选定了“昏庸无道”作为今年最具代表性的成语。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
