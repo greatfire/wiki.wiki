@@ -48,7 +48,7 @@
 ，一个村庄被整体掩埋，造成1500多人死亡。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQvz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">深圳山体滑坡：33栋房屋被埋 91人失联</a>
 </h2>
@@ -81,7 +81,7 @@
 ，一个村庄被整体掩埋，造成1500多人死亡。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQfm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">深圳周日山体滑坡  91人失联</a>
 </h2>
