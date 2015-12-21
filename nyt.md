@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20151220/t20yearinfashion/" target="nyt-mirror">2015年全球时尚界的重要时刻</a>
+</h2>
+<p>王大仁、拉夫·西蒙斯等设计师与东家分手。纽约时尚界的两大支柱离开时尚舞台。在头排名人的服饰中，古驰占据主导。时尚界越来越受性别融合和名人效应等概念的影响。                                图片来源（顺时针从左向右）: Chuck Hodes/Fox, via Associated Press; Thibault Camus/Associated Press; Stefania D'Alessandro/Getty Images; Rob Stothard for The New York Times; Valerio Mezzanotti for The New ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151221/c21park/" target="nyt-mirror">韩国教授称慰安妇是日本士兵“战友”遭起诉</a>
 </h2>
 <p>朴裕河在其著作《帝国的慰安妇》中称慰安妇和日军建立了“战友般的关系”，并受到日本帝国公民一般的对待。她因此遭到舆论强烈反对，并被数名前慰安妇本人控告诽谤。                Jean Chung for The New York Times                《帝国的慰安妇》一书的作者朴裕河教授在韩国首尔。                韩国首尔——2013年出版关于韩国慰安妇的著作时，朴裕河(Park Yu-ha)写道，自己“有点担心”公众对这本书的反应。她说，毕竟，这本书挑战了关于战时充当性奴的慰安妇的“常识”。但即使如此，她也没有想到公众的反对会如此强烈。今年2月...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20151218/t18essaycontest-mayaxia/" target="nyt-mirror">生于江苏长在美国，我的身世之谜</a>
 </h2>
 <p>《纽约时报》中文网从大学申请书征文活动的投稿中挑选出了部分出色的文书，希望与读者分享优秀学生的经验。本文是韦斯利学院Maya Xia Ludtke提供的文书。                    Courtesy of Maya Xia Ludtke                    Maya Xia Ludtke                    纽约时报中文网举办了一项征文活动，邀请申请美国大学课程、并成功拿到Offer的中国读者分享帮助他们拿到入学资格的申请文书。中文网编辑部从投稿中挑选出了部分文稿，希望与读者分享这些优秀的中国留学生的经验。本文是来自Maya Xia Ludt...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151218/c18chinamine/" target="nyt-mirror">黑龙江鹤岗矿难19名被困矿工被认定死亡</a>
-</h2>
-<p>黑龙江鹤岗一座煤矿瓦斯爆炸之后，19名矿工被困已超过24小时。官方周四宣布，他们已无生还可能。官方称，井下充斥毒气，温度可达1000摄氏度。北京——中国官方媒体中央电视台周四报道，东北城市鹤岗的一座煤矿发生瓦斯爆炸，引发大火，有19名矿工被困24小时以上，据推测已经死亡。央视表示，这起爆炸发生于周三下午，一开始有52名矿工被困，但有33人被成功救出。事故新闻发言人张钦祥对央视表示，19名还困在矿井中的工人不大可能生还，因为井下一氧化碳浓度过高，“人只要吸一口”，立刻就会致命。周四的时候，爆炸地点依然在燃烧，井内温度“有可能达到1000摄氏度”，他说。龙煤集团经营的好几座大型煤矿分布在黑龙江省鹤...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
