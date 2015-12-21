@@ -51,7 +51,7 @@
 网友"Miss罗"写道："呵呵。一想就知道。不可能。好端端的山，雨季没滑现在滑。"</p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQuU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">西班牙大选：人民党收获苦涩的胜利</a>
 </h2>
@@ -72,7 +72,7 @@
 拉霍伊上台后，为了应对金融危机，采取了大规模的财政紧缩政策以及大幅提高税率。虽然他带领西班牙走出危机，重新恢复经济增长，但是该国仍面临失业率超过20%的问题。这也是选民们用选票惩罚执政党的主要原因之一。人民党在此次大选中大幅失票的另一个原因是保守党派贪腐丑闻缠身。</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQoC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法航：机上炸弹之说，一场乌龙</a>
 </h2>
@@ -464,7 +464,7 @@
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HQSj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：玩具大国的黑暗面</a>
 </h2>
