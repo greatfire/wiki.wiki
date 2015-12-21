@@ -38,7 +38,7 @@
 会议强调，"要按照加快提高户籍人口城镇化率和深化住房制度改革的要求，通过加快农民工市民化，扩大有效需求，消化库存，稳定房地产市场"。</p>
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HRA9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾大选在即 中国疑加强“网络攻势”</a>
 </h2>
