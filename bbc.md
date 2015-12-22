@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151222_china_shenzhen_landslide" target="bbc-mirror">深圳滑坡事件：救援人员发现首具遗体</a>
+</h2>
+<p>广东深圳光明新区堆土垮塌事故搜救工作进入第三天，救援人员发现了第一具遗体。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151221_afghan_taliban_sangin" target="bbc-mirror">阿富汗塔利班接近占领赫尔曼德重镇桑金</a>
 </h2>
 <p>桑金曾经是国际军队在阿富汗的行动中心，是连接赫尔曼德省首府拉什卡尔加和该省北部地区的重要地点。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_shenzhen_reaction" target="bbc-mirror">深圳堆土滑坡事故“人祸阴影”引发热议</a>
 </h2>
 <p>发生在广东深圳市的堆土滑坡事故，失踪人数增加至91人。今年大事故频发，人祸已非首次，引发网友热议，要求当局问责。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_china_smog_expands" target="bbc-mirror">中国北部雾霾面积扩大 华东也遭重度污染</a>
-</h2>
-<p>中国环保部数据显示，华北最新一轮灰霾面积已相当于40个北京市，京津冀及周边地区70个地级及以上城市受影响。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
