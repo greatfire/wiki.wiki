@@ -81,7 +81,7 @@
 </h2>
 <p>这一方案被认为与周边明治神宫外苑绿树环境谐调、屋顶由木头和钢材组合成具日式特色。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151222_ana_china_central_economic_conference" target="bbc-mirror">分析：中国经济结构性改革面临的挑战</a>
 </h2>
