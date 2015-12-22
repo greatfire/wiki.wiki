@@ -33,7 +33,7 @@
 </h2>
 <p>桑金曾经是国际军队在阿富汗的行动中心，是连接赫尔曼德省首府拉什卡尔加和该省北部地区的重要地点。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151221_saudi_dissident_writer" target="bbc-mirror">沙特呼吁政治改革的作家被判4年监禁</a>
 </h2>
