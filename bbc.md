@@ -51,13 +51,13 @@
 </h2>
 <p>中国外交部长说，中国对塞浦路斯的港口感兴趣，愿意帮助将地中海东部的这个岛国变成一个地区航运枢纽。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151221_taliban_suicide_bombing" target="bbc-mirror">阿富汗塔利班炸弹攻击炸死6名外国士兵</a>
 </h2>
 <p>与此同时，在阿富汗南部的赫尔曼德省，塔利班武装在具有重要战略意义的桑金地区发动的攻势取得了进展。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151222_china_rights_lawyer_verdict" target="bbc-mirror">北京法院判处中国维权律师浦志强缓刑</a>
 </h2>

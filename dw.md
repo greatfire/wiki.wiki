@@ -48,7 +48,7 @@
 
 </p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HRQ9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">救援人员称滑坡事故被埋者生还几率不大</a>
 </h2>
@@ -79,7 +79,7 @@
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HRKk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：不受欢迎的佳丽和IMF第三大股东</a>
 </h2>
