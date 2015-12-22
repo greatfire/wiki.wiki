@@ -21,7 +21,7 @@
 </h2>
 <p>广东深圳光明新区堆土垮塌事故搜救工作进入第三天，救援人员发现了第一具遗体。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151221_afghan_taliban_sangin" target="bbc-mirror">阿富汗塔利班接近占领赫尔曼德重镇桑金</a>
 </h2>
