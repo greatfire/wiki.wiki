@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151222_china_shenzhen_landslide_body" target="bbc-mirror">深圳堆填区倾泻：掘出第二具遇难者遗体</a>
+</h2>
+<p>深圳堆填区倾泻事故，救援人员周二晚再发现一具遇难者的遗体，身份有待确认，至今证实两人死亡。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151222_japan_china_ship" target="bbc-mirror">日媒：中国海警船巡钓岛 配备疑似机关炮</a>
+</h2>
+<p>日本海上保安厅发现一艘中国海警船在钓鱼岛周边日本领海外侧毗连区航行，船上配备疑似机关炮的装置。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151222_iraq_ramadi_enter" target="bbc-mirror">伊拉克政府军“进入拉马迪市中心”</a>
 </h2>
 <p>伊拉克政府军宣称从“伊斯兰国”手中夺回5月份失守的中部重镇拉马迪大部城区。</p>
@@ -57,7 +69,7 @@
 </h2>
 <p>英国多份主要报章的网站都报道了北京法院周二判处中国维权律师浦志强 “煽动民族仇恨罪”、“寻衅滋事罪”罪名成立，被判处三年徒刑，缓期执行的消息。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151222_harrypotter_lead_cast" target="bbc-mirror">哈利‧波特舞台剧　“黑赫敏”受关注</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151221_afghan_taliban_sangin" target="bbc-mirror">阿富汗塔利班接近占领赫尔曼德重镇桑金</a>
 </h2>
 <p>桑金曾经是国际军队在阿富汗的行动中心，是连接赫尔曼德省首府拉什卡尔加和该省北部地区的重要地点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151221_saudi_dissident_writer" target="bbc-mirror">沙特呼吁政治改革的作家被判4年监禁</a>
-</h2>
-<p>报道说沙特一名呼吁政治改革的作家被判4年监禁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151221_russia_ukraine_eu" target="bbc-mirror">俄国就乌克兰欧盟自贸协议收紧对乌制裁</a>
-</h2>
-<p>俄罗斯表示，欧盟和乌克兰建立的“深度全面自由贸易区”（DCFTA）有可能把乌克兰变成欧盟向俄罗斯出口廉价商品的后门。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
