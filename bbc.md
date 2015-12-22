@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151222_harrypotter_lead_cast" target="bbc-mirror">哈利‧波特舞台剧　“黑赫敏”受关注</a>
+</h2>
+<p>哈利‧波特舞台剧《哈利‧波特与被诅咒的孩子》公布主要演员名单。创作者J.K 罗琳说，她从未具体写过赫敏是白皮肤。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151222_vid_china_pu_zhiqiang_lawyer" target="bbc-mirror">视频：浦志强代表律师尚宝军谈缓刑判决</a>
 </h2>
 <p>中国维权律师浦志强煽动民族仇恨、寻衅滋事案一审被判缓刑，代表律师尚宝军向BBC记者讲述他的感想。</p>
@@ -63,19 +69,19 @@
 </h2>
 <p>美国旧金山华人黑帮前头目周国祥再次出庭受审，承认过往曾经犯罪。不过，他称自己希望改过自新寻找正当工作，却被执法人员多次骚扰。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151222_china_shenzhen_landslide" target="bbc-mirror">深圳滑坡事件：救援人员发现首具遗体</a>
 </h2>
 <p>广东深圳光明新区堆土垮塌事故搜救工作进入第三天，救援人员发现了第一具遗体。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151222_china_shenzhen_landslide" target="bbc-mirror">深圳滑坡：救援人员发现首具遗体　失联人数下修</a>
 </h2>
 <p>中国深圳光明新区堆土滑坡事件进入第三天，周二清晨寻获第一具遗体，周二下午失联人数下修为76人。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151221_afghan_taliban_sangin" target="bbc-mirror">阿富汗塔利班接近占领赫尔曼德重镇桑金</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151221_philippines_military" target="bbc-mirror">菲律宾大幅增加军费 推动军队现代化</a>
 </h2>
 <p>菲律宾与中国在南海主权问题关系紧张之际，总统阿基诺在建军节宣布，将大幅度追加军费，提升军队现代化。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151223_vid_china_smog_canned_air" target="bbc-mirror">视频：北京雾霾下得吸“进口新鲜空气”？</a>
-</h2>
-<p>中国首都北京再次受到重度雾霾围困，一些北京人想到购买来自加拿大的进口空气吸用。BBC记者接触了一位家庭用户。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

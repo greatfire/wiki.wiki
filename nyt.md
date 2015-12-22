@@ -44,7 +44,13 @@
 </h2>
 <p>深圳从一个小渔村飞速变为中国的现代化大都市，这种爆炸式的增长堪称奇迹，但拥挤、腐败、污染和问责等问题也在积累。周日的山体滑坡可能就是施工渣土违规堆积引发的。                Sim Chi Yin for The New York Times                全球各地销售的消费电子产品，绝大多数都是在中国南部广东省的深圳及其周边地区组装的。                1979年中国实行对外开放政策，将资本主义和外国投资引入中国时，时任中共领导人邓小平选择了从深圳开始试点。深圳位于珠三角地区，靠近香港，当时是一个贫困的村落。如今的深圳——这个名字的大致意思是“深的...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151222/c22obama/" target="nyt-mirror">奥巴马批评特朗普利用工薪阶层焦虑造势</a>
+</h2>
+<p>奥巴马批评特朗普利用工薪阶层的焦虑感来为自己的竞选造势。这是自特朗普建议禁止穆斯林进入美国后，奥巴马对其发起的最尖锐回应。他在采访中还谈及伊斯兰国等话题。                Stephen Crowley/The New York Times                奥巴马在上周五的一个新闻发布会上。在接受NPR采访时，他批评了唐纳德·J·特朗普，并为自己在伊斯兰国问题上的战略做了辩护。                檀香山——美国总统奥巴马在接受本周一播出的电台采访时表示，在共和党总统候选人提名竞争中领先的唐纳德·J·特朗普(Donald J. Trump)利用工薪阶层的不...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151222/c22china/" target="nyt-mirror">忽视安全风险，监管不力导致深圳滑坡灾难</a>
 </h2>
@@ -141,12 +147,6 @@
 <p>王大仁、拉夫·西蒙斯等设计师与东家分手。纽约时尚界的两大支柱离开时尚舞台。在头排名人的服饰中，古驰占据主导。时尚界越来越受性别融合和名人效应等概念的影响。                                图片来源（顺时针从左向右）: Chuck Hodes/Fox, via Associated Press; Thibault Camus/Associated Press; Stefania D'Alessandro/Getty Images; Rob Stothard for The New York Times; Valerio Mezzanotti for The New ...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151221/c21park/" target="nyt-mirror">韩国教授称慰安妇是日本士兵“战友”遭起诉</a>
-</h2>
-<p>朴裕河在其著作《帝国的慰安妇》中称慰安妇和日军建立了“战友般的关系”，并受到日本帝国公民一般的对待。她因此遭到舆论强烈反对，并被数名前慰安妇本人控告诽谤。                Jean Chung for The New York Times                《帝国的慰安妇》一书的作者朴裕河教授在韩国首尔。                韩国首尔——2013年出版关于韩国慰安妇的著作时，朴裕河(Park Yu-ha)写道，自己“有点担心”公众对这本书的反应。她说，毕竟，这本书挑战了关于战时充当性奴的慰安妇的“常识”。但即使如此，她也没有想到公众的反对会如此强烈。今年2月...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
