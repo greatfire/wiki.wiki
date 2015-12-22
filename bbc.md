@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151222_eu_china_pu_rights" target="bbc-mirror">维权律师浦志强获刑 欧盟要求立刻释放</a>
+</h2>
+<p>对于中国维权律师浦志强被判刑，欧盟表示，这项判决违反言论自由与中国的国际人权义务，要求中国当局立即释放浦志强。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151222_europe_migrants_million" target="bbc-mirror">国际移民组织：今年100万难民进入欧洲</a>
+</h2>
+<p>国际移民组织说，周一（21日）是进入欧洲难民人数突破100万大关的日子，共有1,006,000难民抵达欧洲。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151222_apple_uk_bill" target="bbc-mirror">苹果就英国调查权力法律草案提出关注</a>
 </h2>
 <p>英国政府提出草案的目的是大幅度改变监管当局探查国民通讯方式的法律。</p>
@@ -69,7 +81,7 @@
 </h2>
 <p>当北京还处于第二个雾霾红色预警中，一些市民开始尝试买加拿大的新鲜空气，出口这些气罐的加拿大企业正从中获益。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151222_vid_china_pu_zhiqiang_evans_rant" target="bbc-mirror">视频：浦志强判决日北京法院外气氛紧张</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151221_taliban_suicide_bombing" target="bbc-mirror">阿富汗塔利班炸弹攻击炸死6名外国士兵</a>
 </h2>
 <p>与此同时，在阿富汗南部的赫尔曼德省，塔利班武装在具有重要战略意义的桑金地区发动的攻势取得了进展。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151222_china_rights_lawyer_verdict" target="bbc-mirror">中国维权律师浦志强被判缓刑后获释</a>
-</h2>
-<p>因煽动民族仇恨、寻衅滋事罪名，浦志强被判三年监禁，缓刑三年后，已经从被关押了1年7个月的北京第一看守所获释。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151222_china_rights_lawyer_verdict" target="bbc-mirror">中国维权律师浦志强被判缓刑后监视居住</a>
-</h2>
-<p>因煽动民族仇恨、寻衅滋事罪名，浦志强被判三年监禁，缓刑三年后，已经离开被关押了1年7个月的北京第一看守所，在某个指定地点监视居住十天。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
