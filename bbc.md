@@ -39,7 +39,7 @@
 </h2>
 <p>俄罗斯表示，欧盟和乌克兰建立的“深度全面自由贸易区”（DCFTA）有可能把乌克兰变成欧盟向俄罗斯出口廉价商品的后门。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_cyprus_ports_china" target="bbc-mirror">中国外长：中国有意在塞浦路斯运营港口</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中国维权律师浦志强煽动民族仇恨、寻衅滋事案一审宣判，北京第二中级法院判处浦志强三年监禁，缓刑三年。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151221_philippines_military" target="bbc-mirror">菲律宾大幅增加军费 推动军队现代化</a>
 </h2>
