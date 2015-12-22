@@ -33,7 +33,7 @@
 </h2>
 <p>中国外交部长说，中国对塞浦路斯的港口感兴趣，愿意帮助将地中海东部的这个岛国变成一个地区航运枢纽。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151221_taliban_suicide_bombing" target="bbc-mirror">阿富汗塔利班炸弹攻击炸死6名外国士兵</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国人口与计划生育法修正案草案拟于2016年1月1日实施，如无意外，全面两孩将可在元旦开始。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_china_economy_meeting" target="bbc-mirror">中国经济会议称要努力化解房地产库存</a>
 </h2>
