@@ -93,7 +93,7 @@
 </h2>
 <p>港岛东地标皇都戏院建筑特色全港独有，却面临拆卸的危机，引起香港保护战后建筑的回响。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151222_tokyo_olympics" target="bbc-mirror">日本决定2020年东京奥运主赛场设计案</a>
 </h2>
