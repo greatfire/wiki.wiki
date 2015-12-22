@@ -45,13 +45,13 @@
 </h2>
 <p>菲律宾与中国在南海主权问题关系紧张之际，总统阿基诺在建军节宣布，将大幅度追加军费，提升军队现代化。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_tw_dpp_web_hacker" target="bbc-mirror">台湾民进党网络系统疑再遭中国黑客入侵</a>
 </h2>
 <p>台湾民主进步党党中央，许多党工的电子邮箱个人资料遭到黑客入侵，意图盗取机密信息，引起台湾各界重视。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151221_vid_china_elderly_care" target="bbc-mirror">视频：福建佛寺为养老问题出力</a>
 </h2>
