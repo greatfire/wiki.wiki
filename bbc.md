@@ -51,7 +51,7 @@
 </h2>
 <p>中国维权律师浦志强煽动民族仇恨、寻衅滋事案一审宣判，北京第二中级法院判处浦志强三年监禁，缓刑三年。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151221_philippines_military" target="bbc-mirror">菲律宾大幅增加军费 推动军队现代化</a>
 </h2>
