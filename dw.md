@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HRQ9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">深圳滑坡灾难：发现第一具遇难者遗体</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国官方媒体报道称，截至当地时间周二凌晨，滑坡灾难失联人数为81人。此外，当天清晨6时许，事故现场挖出第一具遇难者遗体。</p>
+<p>
+据称，此次事件中的失联人员多为外来务工人员，主要来自湖南、河南、广西、江西、贵州、湖北及粤东西北地区。一位救援人员说，核实人数存在困难，有些还存在全家都失联的状态。</p>
+<p>
+居住在距离事故区两公里处的一位当地居民此前接受德新社采访时表示，如果政府早些采取措施，这场灾难应当可以避免。</p>
+<p>
+多家中国媒体此前报道称，垮塌地点早先是一家采石场，后来被用于堆放渣土和建筑垃圾。有民众称，这次导致滑坡的是近两年来附近施工挖土，在山体上堆积的渣土。当地周日上午下了小雨，渣土就向附近的工业园区冲下。据称，在事故发生之前两年就不断有民众向有关部门反映， 但是未能引起足够重视。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18933321/18931488" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18931488_401,00.jpg" alt="China Erdrutsch Shenzhen Helfer Suche "></a>
+
+</div>
+<p>
+<a href="http://dw.com/zh/%E6%B7%B1%E5%9C%B3%E6%BB%91%E5%9D%A1%E7%81%BE%E5%AE%B333%E6%A0%8B%E6%88%BF%E5%B1%8B%E5%8F%97%E6%8D%9F-85%E4%BA%BA%E5%A4%B1%E8%81%94/a-18931451">泥石淹没位于当地恒泰裕工业园区的数十栋房屋</a>
+，共造成33栋被掩埋或不同程度损坏。</p>
+<p>
+根据德新社报道，数千名救援人员进行着紧张的援救工作，寻找幸存者。到目前为止，他们的进展有限，到当地时间周一晚间，数十人依旧失联。有救援人员认为，被埋在泥土下的人生还几率极小。一位姓秦（音）的女士向法新社表示，她认为被埋者生还希望渺茫。秦女士是事故地区自发救援小组的一员，该小组愿意提供救援帮助，但是当地政府拒绝了他们的请求。</p>
+<p>
+深圳人对事故的发生，尤其对事故的严重程度感到震惊。目前还没有关于事故死者的消息。法新社指出，中国当局做出指示，当地媒体须严格按照官方给出的信息进行报道。事故地点由数名持枪警员看守。</p>
+<p>
+根据新华社周一晚上报道，国土资源部等部门将会对深圳滑坡灾害原因开展调查工作。</p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HRQ9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">救援人员称滑坡事故被埋者生还几率不大</a>
 </h2>
 <p>
@@ -754,89 +787,6 @@ rechts
 从绝对数字来看，超级富豪中女性远远少于男性。2014年，全球1347个超级富豪中，89%都是男性，只有11%是女性。超级富豪人数过去20年里迅速增加。1995年的研究显示，全球有255名超级富豪，其中9%是女性。</p>
 <p>
 瑞银集团（UBS)和普华永道会计师事务所的报告对1995年至2014年间1300多名超级富豪进行了数据分析。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HOFn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸新政当前，中国当地玉石业急速应变</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BC%85%E7%94%B8%E5%8C%97%E9%83%A8%E5%8F%91%E7%94%9F%E5%B1%B1%E4%BD%93%E6%BB%91%E5%9D%A1-%E4%BA%BA%E5%91%98%E4%BC%A4%E4%BA%A1%E6%83%A8%E9%87%8D/a-18867577" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">缅甸北部发生山体滑坡 人员伤亡惨重</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周六，缅甸北部克钦邦一处玉石矿场附近发生山体滑坡，造成大量人员伤亡。 (22.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%98%82%E5%B1%B1%E7%B4%A0%E5%AD%A3%E7%89%B9%E5%88%AB%E9%87%8D%E8%A7%86%E4%B8%8E%E4%B8%AD%E5%9B%BD%E7%9A%84%E5%85%B3%E7%B3%BB/a-18858485" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">昂山素季：特别重视与中国的关系</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>缅甸全国民主联盟领导人昂山素季在接受新华社采访时表示，其政党执政后将“特别重视”与中国的关系。随着局势进一步稳定，本周三（11月18日) ,缅甸总统府宣布取消对位于掸邦北部果敢自治区的军事管制。 (18.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%87%8A%E6%94%BE%E4%B8%AD%E5%9B%BD%E4%BC%90%E6%9C%A8%E5%B7%A5%E6%BF%80%E8%B5%B7%E7%BC%85%E7%94%B8%E6%B0%91%E6%84%A4/a-18620288" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">释放中国伐木工激起缅甸民愤</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>对于缅甸政府通过特赦释放了因非法伐木被判重刑的155名中国伐木工，该国报刊和社交媒体表达了愤怒和失望，指责政府在北京的压力下屈服。 (31.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>（德国之声中文网）奈温吞不仅是一名缅甸议会的议员，同时在玉石行业也是一名重量级人物，且同军界关系密切。他说，中国人在玉石领域投资巨大，不仅矿山设备来自中国，他们还控制了生产，兼并当地矿山。"目前，中国正在毁掉市场。中国公司曾试图同我商量组建合资公司，我没有同意，因为他们提出的分成比例太高。"</p>
-<p>
-帕敢镇（Hpakant）一带翡翠资源丰富，这里集中了大约600家玉石开发公司，但生产和经营基本集中在10家公司，其中大部分是由中国人控制的合资企业。记者注意到，缅甸新政权上台前，帕敢镇附近的中资玉石矿加快了生产的步伐。一名缅中合资公司的经理表示，担心数月之后发生政治巨变。但他没有说明，这一担心是否促使他们加速开采玉石。</p>
-<p>
-缅甸本土企业Thukha Yadana矿产公司告诉记者，中国大陆企业今年年初以来加大了生产和经营的力度。该公司一名高管说，"他们经常是同华裔背景的公司成立合资企业。我们公司已向中国公司出售了两家企业。我们急需资金。"</p>
-<p>
-一些缅甸玉石矿工说，没法应对中国老板的资金和影响力。他们可以出资买影响力，投资购置重型机械。大型载重车是矿山生产的缩影，而这些车辆都是中国公司的。中国公司几乎独霸了市场，直接向来自中国的客商提供产品。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18921147/18867119" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18867119_401,00.jpg" alt="Myanmar, Hpakant, Jade, Erdrutsch" title="因过度开采玉石，帕敢镇地区出现滑坡"></a>
-<p>因过度开采玉石，帕敢镇地区出现滑坡</p>
-</div> <p>
-中国企业还同驻扎在当地的军队指挥官进行合作，以确保他们在矿产事宜上的利益。谁都知道，这些公司能量很大，当地政府一般不敢说不。</p>
-<p>
-一名不愿透露姓名的当地官员告诉记者，"军方已开始同中方洽谈公司转让事宜。他们暂不改变企业所有者的名字。没有人敢动这些玉石矿。"记者无法找到军方代表对以上信息以予证实，总统府一名高级官员对此也不予置评。</p>
-<p>
-<b>翡翠走私严重</b></p>
-<p>
-当地人说，每年有大量玉石通过走私渠道非法流入中国。翡翠在中国很受欢迎，被普遍看作能带来幸运、富裕和长寿。</p>
-<p>
-官方数据显示，作为全球最大的玉石市场，今年前9个月里中国从缅甸进口了价值5.4亿美元的翡翠。而非政府组织"全球见证"（Global Witness）估计，缅甸去年翡翠产量估计高达310亿美元。</p>
-<p>
-中国外交部发言人华春莹在一次记者会上曾表示，她没有听说中国公司卷入了翡翠走私案，但她又补充道，中国反对走私之类的非法活动。不过，盛产翡翠的帕敢镇一名当地警员告诉记者，克钦地区的森林里停留着多辆卡车，它们中的一些会在夜间开出，将还未加工的玉石从帕敢镇运出，前往中国边境的方向。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18921147/18888083" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18888083_404,00.jpg" alt="Myanmar Treffen Aung San Suu Kyi und Thein Sein" title="昂山素季同现任总统吴登盛"></a>
-<p>昂山素季同现任总统吴登盛</p>
-</div> <p>
-<b>缅甸新政府会收紧玉石产业</b></p>
-<p>
-还在选战时，缅甸全国民主联邦在昂山素季的领导下宣称，一旦明年政府换届，将对玉石矿投资事宜进行更为严格的审查。该联盟一直倡导廉洁执政的作风并认为，必须对玉石矿业制定规则以及引入竞争机制，并打击走私活动，后者每年为带来亿计的税收损失。不过，怀疑者有理由提问，全国民主同盟是否有能力在偏远、深受叛军骚扰的地区，进行大规模的整顿？</p>
-<p>
-鉴于军方仍然大权在握，且政商关系网非常活跃，对玉石工业实施有效监督的确并非易事。</p>
-<p>
-"由于军方过于强大，政府无法控制该地，"三一玉矿公司经理Eik Yin说，"直到目前，昂山素季还未能有效地影响军方，因此我不相信，全国民主联盟组阁后会改变现状。"</p>
 
 </p>
 <p>
