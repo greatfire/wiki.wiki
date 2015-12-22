@@ -39,7 +39,7 @@
 </h2>
 <p>与此同时，在阿富汗南部的赫尔曼德省，塔利班武装在具有重要战略意义的桑金地区发动的攻势取得了进展。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151221_philippines_military" target="bbc-mirror">菲律宾大幅增加军费 推动军队现代化</a>
 </h2>
