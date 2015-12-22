@@ -47,6 +47,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151222_china_rights_lawyer_verdict" target="bbc-mirror">北京法院判处中国维权律师浦志强缓刑</a>
+</h2>
+<p>中国维权律师浦志强煽动民族仇恨、寻衅滋事案一审宣判，北京第二中级法院判处浦志强三年监禁，缓刑三年。</p>
+<p>
+	<small> ============== 11小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151221_philippines_military" target="bbc-mirror">菲律宾大幅增加军费 推动军队现代化</a>
 </h2>
 <p>菲律宾与中国在南海主权问题关系紧张之际，总统阿基诺在建军节宣布，将大幅度追加军费，提升军队现代化。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_china_smog_expands" target="bbc-mirror">中国北部雾霾面积扩大 华东也遭重度污染</a>
 </h2>
 <p>中国环保部数据显示，华北最新一轮灰霾面积已相当于40个北京市，京津冀及周边地区70个地级及以上城市受影响。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151221_bbc_sports_personality_2015" target="bbc-mirror">英网球名将安迪穆雷当选BBC年度体育人物</a>
-</h2>
-<p>英国网球好手安迪·穆雷以36万多票获选为英国广播公司 “年度体育人物”，这是他三年来第二度当选。引发争议的拳击手泰森·福里在观众嘘声中领取第四名。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
