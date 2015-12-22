@@ -17,6 +17,69 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HRaz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国称中国反恐法“弊大于利”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）针对中国即将审议通过的《反恐法》草案，美国国务院发言人普莱斯（Gabrielle Price）周二表示，中国计划出台的这份《反恐法》将限制美国在华的贸易和投资。她还对中国今年通过的《国家安全法》以及正在筹划的《境外非政府组织管理法》作出批评。</p>
+<p>
+“我们强烈相信，这份涉及范围广泛、规定措辞含糊的草案，以及今年通过的《国家安全法》和草拟中的境外NGO管理法，在应对恐怖主义威胁上弊大于利。”</p>
+
+<p>
+普莱斯表示：“美方相信，《反恐法》草案将使中国境内的言论、结社、集会和宗教自由受到更多限制。”</p>
+<p>
+据中国国家媒体报道，《反恐法》草案的内容包括对媒体以及互联网社交平台做出进一步限制，不准其报道恐怖行为的细节以防止人们效仿，也不能登出残忍与不人道的画面。比如，有关人质的细节、政府采取的应对措施以及相关人士的细节资料等不得曝光，除非反恐机关命令准许。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%94%BF%E5%BA%9C%E4%BB%BB%E5%91%BD%E5%88%98%E8%B7%83%E8%BF%9B%E4%B8%BA%E5%8F%8D%E6%81%90%E4%B8%93%E5%91%98/a-18931709" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国政府任命刘跃进为反恐专员</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国媒体周一报道，中国政府任命了首位反恐专员。法新社报道称，这是对备受争议的在新疆的反恐斗争的肯定和支持。 (21.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E6%88%90%E7%AB%8B%E6%96%B0%E5%B7%A5%E4%BD%9C%E7%BB%84%E4%B8%BA%E5%8F%8D%E6%81%90%E6%94%B6%E9%9B%86%E6%83%85%E6%8A%A5/a-18899732" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本成立新工作组为反恐收集情报</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在国际恐怖主义威胁日益严重的背景下，日本政府即将启动一个隶属于外务省的工作组，专门负责收集有关恐怖主义的情报。 (07.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%AC%B2%E4%B8%8E%E9%9D%9E%E6%B4%B2%E5%8A%A0%E5%BC%BA%E5%8F%8D%E6%81%90%E5%90%88%E4%BD%9C/a-18877091" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国欲与非洲加强反恐合作</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国计划加强与非洲的反恐合作，中国外长王毅周四公布了这个消息。上个星期马里发生袭击事件，遇害者包括3名中国公民。 (26.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+路透社的报道指出，即便没有《反恐法》，中国国家媒体在报道恐怖主义话题时也已受到严格把关，政府不允许挑战其对恐怖袭击事件的理解和处理手段。目前不清楚的还有，一些对技术企业的要求比如高科技公司须安装"后门通道"或向政府提供加密钥匙的内容是否保留在新草案里，以及新草案同旧草案之间有无区别，区别在哪里。</p>
+<p>
+反恐法最初的草案于2014年公布。这份旧草案要求在中国境内设置服务器和拥有用户信息的公司必须配合执法部门，交出通信信息以及屏蔽与恐怖主义相关的内容。中国称，这是包括美国在内的西方政府的惯常做法，要求科技公司提供加密钥匙，中国在美国运作的公司也受到严密的安全检查。</p>
+<p>
+新华社报道，反恐法新草案已相当成熟，将送人大通过。中国直至目前没有一部完整的《反恐法》。2011年10月召开的人大常委会首次将反恐法提上日程。该法通过前要经过3个审议阶段，一审和二审已经结束，三审也就是最后的审议估计本月底前将结束。</p>
+<p>
+<strong>反恐法箭指新疆？</strong></p>
+<p>
+在反恐领域除立法之外，中国还要建立反恐情报中心以及任命反恐专员。本周二，国家公安部任命禁毒委主任刘跃进为首位中国反恐专员。</p>
+<p>
+中国官方称，暴力和分裂分子带来的危险在增大，尤其在西部新疆地区。过去数年里，新疆地区已有数百人死于暴力，北京认为，暴力根源来自伊斯兰极端主义。但人权组织则对新疆境内是否存在与此联系的暴力集团表示怀疑，并认为，当地暴力产生于维族人对其文化和宗教活动受到限制的愤怒。中国却否认在新疆有侵犯人权的做法。2014年，法院判处中国最著名的维族人权捍卫者、中央民族大学经济学副教授伊力哈木（Ilham Tohti）无期徒刑。</p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HRx5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">先捕后批  中国加强打压工运人士</a>
 </h2>
 <p>
@@ -115,7 +178,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HRo1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国男子因纳粹纹身被判刑</a>
 </h2>
@@ -862,53 +925,6 @@ rechts
 <p>一些地区已经处在危机当中。因煤炭价格的下跌，山西省今年头３个季度经济萎缩了1.1%。政府、国企以及私人企业都陷于危机而不能自拔。这其实也是全国的写照。国企确信国家银行不会见死不救；地方政府则逃入本已产能过剩的传统行业，私人煤矿主等私人企业家也不愿投资其他领域。他们已习惯将钱借给不景气的公司，以赚取高至25%的利息。而私人企业则可用这笔钱偿还银行的旧账，再借新债。所有这一切，都是极不健康的做法。</p>
 <p>
 由此可见，中国进入了不明朗时期。对明年的经济发展预期官方的说法是6.6%至6.8%，但仍值得怀疑。德国商业银行认为中国明年的经济增长只能达到5.5%，德国机械制造行业早已感受到订单在持续下降：今年1月至9月，德国销往中国的机械产品同比下降了4.7%。在保持了6年之后，中国已被美国取代，不再是德国机械的最大买主。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HR1r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国要求美国尊重中方核心利益</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据中国外交部本周一发布的消息，正在塞浦路斯访问的中国外交部长王毅于当地时间12月20日与美国国务卿克里通了电话。王毅表示，"美方在寻求同中方合作时，应尊重中方的核心利益和重大关切"。他还要求美方"停止售台武器"，"停止派舰机到中国南沙岛礁附近海域炫耀武力"。</p>
-<p>
-中国外交部通告中还称，克里赞扬中方对联合国安理会通过政治解决叙利亚问题的决议做出了重要贡献，并感谢中方在伊朗阿拉克反应堆改造问题上发挥的重要作用。克里还表示，"美国愿认真对待中方关切，将坚持一个中国政策，恪守中美三个联合公报。"</p>
-<p>
-<b>挑战中国核心利益？</b></p>
-<p>
-上周，美国政府宣布将向台湾出售总额约18.3亿美元的武器装备。中国方面表示强烈抗议。这将是4年多美国首次
-<a href="http://dw.com/zh/%E7%BE%8E%E5%AF%B9%E5%8F%B0%E5%86%9B%E5%94%AE-%E8%B0%81%E5%96%9C%E8%B0%81%E6%82%B2/a-18924225">对台军售</a>
-，其中包括两艘护卫舰、各型导弹以及两栖突击车。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18931815/18453527" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18453527_404,00.jpg" alt="Kerry trifft Wang in Peking " title="王毅今年5月在北京会晤到访的美国国务卿克里"></a>
-<p>王毅今年5月在北京会晤到访的美国国务卿克里</p>
-</div> 
-<p>
-中方还指责
-<a href="http://dw.com/zh/%E7%BE%8E%E8%BD%B0%E7%82%B8%E6%9C%BA%E9%A3%9E%E8%B6%8A%E5%8D%97%E6%B5%B7-%E5%8C%97%E4%BA%AC%E8%A1%A8%E7%A4%BA%E5%BE%88%E7%94%9F%E6%B0%94/a-18929169">美国B52轰炸机近期飞越南中国海人工岛区域</a>
-。中国国防部12月19日发表声明说，"人工岛上的中国守礁部队对美国的军机活动进行高度戒备，并对美军机予以警告驱离。"声明还称，美方的所作所为是一种严重的军事挑衅行为，中国要求美国杜绝此类危险行动发生，不要影响破坏两国两军关系。</p>
-<p>
-此前一天（12月18日），五角大楼已表示正在调查中国提出的有关一架美军B-52轰炸机从南中国海一处人造岛12海里范围内飞过的抗议。五角大楼称，美国在那一地区定期进行B-52训练任务，但没有飞越任何人造岛屿12海里的计划。美方正在调查中方提出的相关指责。</p>
-<p>
-<b>菲总统誓言打造更强大的海军</b></p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18931815/18863268" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18863268_404,00.jpg" alt="Philippinen APEC Treffen - Shinzo Abe & Benigno Aquino" title="日本首相安倍晋三和菲律宾总统阿基诺11月就签订防卫装备及技术转移协定达成共识。"></a>
-<p>日本首相安倍晋三和菲律宾总统阿基诺11月就签订防卫装备及技术转移协定达成共识。</p>
-</div> 
-<p>
-菲律宾总统阿基诺本周一（12月21日）在该国建军80周年纪念日上表示，在明年任期届满时，他将留下一支更强大的，装备更好的军队，以面对南中国海上的挑战。阿基诺曾承诺至2017年投入839亿比索（折合17.7亿美元）用于加强军队。由于该计划今年才通过，今后几个月里，菲律宾势必将抛出大笔资金军购。阿基诺表示，该国将购买新的战舰、运输舰、远程巡航艇、空中支援飞机等军备。</p>
-<p>
-他还表示，菲律宾政府从2010年来已经支出567.9亿比索，从韩国购买了歼击机，从意大利购买了战斗直升机。此外，美国还将两艘原海防快艇以及一批运输机移交给菲律宾。在讲话中，阿基诺没有特别提到南中国海冲突。</p>
-
-
 </p>
 <p>
 	<small> ============== 1天前</small>
