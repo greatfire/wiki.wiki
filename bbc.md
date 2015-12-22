@@ -21,7 +21,7 @@
 </h2>
 <p>深圳堆填区倾泻事故，救援人员周二晚再发现一具遇难者的遗体，身份有待确认，至今证实两人死亡。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151222_us_china_terror_law" target="bbc-mirror">美国“严重关注”中国将通过反恐法</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>英国多份主要报章的网站都报道了北京法院周二判处中国维权律师浦志强 “煽动民族仇恨罪”、“寻衅滋事罪”罪名成立，被判处三年徒刑，缓期执行的消息。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151222_harrypotter_lead_cast" target="bbc-mirror">哈利‧波特舞台剧　“黑赫敏”受关注</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>中国维权律师浦志强煽动民族仇恨、寻衅滋事案一审被判缓刑，代表律师尚宝军向BBC记者讲述他的感想。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/12/151222_hkreview_state_theatre" target="bbc-mirror">香港观察：从皇都的没落说起</a>
 </h2>
