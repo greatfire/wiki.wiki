@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151222_apple_uk_bill" target="bbc-mirror">苹果就英国调查权力法律草案提出关注</a>
+</h2>
+<p>英国政府提出草案的目的是大幅度改变监管当局探查国民通讯方式的法律。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151222_china_rights_lawyer_reax" target="bbc-mirror">胡佳：浦志强判决 中共避免刘晓波第二</a>
 </h2>
 <p>中国维权人士胡佳接受BBC中文网访问时说，由于国际社会高度关注浦志强，对他的判刑是当局反复计算的结果。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>英国多份主要报章的网站都报道了北京法院周二判处中国维权律师浦志强 “煽动民族仇恨罪”、“寻衅滋事罪”罪名成立，被判处三年徒刑，缓期执行的消息。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151222_harrypotter_lead_cast" target="bbc-mirror">哈利‧波特舞台剧　“黑赫敏”受关注</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151222_china_rights_lawyer_verdict" target="bbc-mirror">中国维权律师浦志强被判缓刑后监视居住</a>
 </h2>
 <p>因煽动民族仇恨、寻衅滋事罪名，浦志强被判三年监禁，缓刑三年后，已经离开被关押了1年7个月的北京第一看守所，在某个指定地点监视居住十天。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151222_china_rights_lawyer_verdict" target="bbc-mirror">北京法院判处中国维权律师浦志强缓刑</a>
-</h2>
-<p>中国维权律师浦志强煽动民族仇恨、寻衅滋事案一审宣判，北京第二中级法院判处浦志强三年监禁，缓刑三年。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
