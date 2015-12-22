@@ -20,6 +20,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://freeweibo.com/weibo/3922766514554300" target="freeweibo-mirror">中国乃至人类社会为暴恐付出的代价真的太大太大，承担成本的人群…</a>
+</h2>
+<p>中国乃至人类社会为暴恐付出的代价真的太大太大，承担成本的人群辛劳工作尚且无法养育二胎，暴恐群体坐吃纳税人创造的财富拼命制造更多的暴恐份子，这种扭曲的局面不可能长久维持//@AC文革余孽侯东渐:安全的成本，没有办法的事情//@凡夫李然:你们啊，没在新疆待过，体会不了，南疆不管维汉被要求拿出手<br><br>RE: 库尔班江说造成安检的原因（暴恐）无法阻止，但可以阻止结果（安检）。手段是拍照录音录像，利用新疆43个民族被安检的怨气，利用自身示范效应鼓励挑刺安检。<br><img src="http://ww2.sinaimg.cn/large/0068ruHajw1ez7nkrqt4fj30k00zkwk7.jpg"></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3922759870569607" target="freeweibo-mirror">SPAM //@路更强1:静候佳音，念念雪莱</a>
 </h2>
 <p>SPAM //@路更强1:静候佳音，念念雪莱<br><br>RE: 今天是今年最黑暗的一天，无论从气象学还是从政治学的含义上。按提前三天通知的正常程序，应选在24号圣诞节前夜，却选了冬至。如果想判无罪，应该选圣诞节前夜，给世人一个圣诞礼物。选冬至，就预示有罪判决，不管是实刑严判还是缓刑放人。<br><img src="http://ww4.sinaimg.cn/large/85834ee6jw1ez82ny0f21j20k00k0dho.jpg"></p>
@@ -48,7 +54,7 @@
 </h2>
 <p>SPAM 原来你是我最想留住的幸运。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3922639628239345" target="freeweibo-mirror">//@崔小平律师://@IB林立人://@江扬大道://@行…</a>
 </h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3922556434232867" target="freeweibo-mirror">再强调，明天要判的不是一个人，是一个庞大的群体！</a>
 </h2>
 <p>再强调，明天要判的不是一个人，是一个庞大的群体！<br><img src="http://ww2.sinaimg.cn/large/006j41gpgw1ez7ghtekitj30hs0vkadq.jpg"></p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3922555515265781" target="freeweibo-mirror">【浦案研究】杨支柱教授、吴鹏彬律师关于浦志强案的评论，写得不…</a>
-</h2>
-<p>【浦案研究】杨支柱教授、吴鹏彬律师关于浦志强案的评论，写得不是一般的好。推荐阅读！<br><img src="http://ww3.sinaimg.cn/large/0064M62ijw1ez7gdxktstj30c81bl13a.jpg"></p>
 <p>
 	<small> ============== 1天前</small>
 </p>
