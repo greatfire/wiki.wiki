@@ -46,6 +46,18 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151222/t22streaming/" target="nyt-mirror">流媒体，突破传统中的“电视剧”</a>
+</h2>
+<p>Netflix、亚马逊等网站以整季形式一次性地推出剧集，观众可以像阅读一样一气呵成，也可以选择性地观看。对于创作者而言，新形式也对叙事提出要求和挑战。                Noma Bar                                                    Murray Close/Netflix                    《超感猎杀》(Netflix)来自《黑客帝国》三部曲主创，有点像《云图》加《英雄》，再加壮观的旅游纪录片。                                        Daniel Daza/Netf...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151222/t22optics/" target="nyt-mirror">导购女郎又成流行文化的焦点</a>
+</h2>
+<p>作为一种经典角色，流行文化中导购小姐的传说一直在流传，现在她们再次出现在这个圣诞季的一系列影片中。与胶片电影时代的导购小姐相比，她们拥有了各种诱惑工具和手段。                Kerry Brown/Fox Searchlight, via Associated Press                西尔莎·罗南在《布鲁克林》中饰演一名导购小姐。                                    Wilson Webb/The Weinstein Company, via Associated Press                    鲁妮·玛拉（...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151222/c22xp-chelsea/" target="nyt-mirror">切尔西·克林顿宣布怀孕，希拉里明年再做外祖母</a>
 </h2>
 <p>切尔西在Twitter上写道：“夏洛特要做姐姐了！”希拉里和丈夫克林顿迅速留言道贺。因其意见为母亲希拉里所信任，35岁的切尔西·克林顿日益成为人们关注的焦点。                    Cindy Ord/Getty Images North America                    切尔西·克林顿与丈夫马克·梅兹文斯基。                                                            切尔西·克林顿发布推文称：“ 明年夏天，夏洛特要做姐姐了！在这个节日里，我非常感激。”                       ...</p>
@@ -135,18 +147,6 @@
 <p>编剧通常被影评人及追捧导演和一线演员的影迷所忽视。但好的电影作品在很大程度上归功于好剧本。这里介绍的是今年在大银幕留下印记的六名编剧，来听听他们怎么谈这个行当。                Monica May                编剧艾伦·索尔金                                    Monica May                                                            Monica May                                                      ...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151221/t21tmag-safari/" target="nyt-mirror">在印度贾瓦伊，人与豹子达成的和解能否延续</a>
-</h2>
-<p>在印度西北部的古老山岗上，当地人和“大猫”和平共处了很多个世纪，这是世界的其他地方不曾有过的情形。当观兽旅行者纷纷前来体验当地独特的环境时，这种和谐还能持续吗？                Richard Mosse                一位来自祥和的拉巴里部落、过着半游牧生活的牧民，扛着一把长柄大镰刀。他会用镰刀砍下一些小树枝，给牲畜当饲料。                                    Richard Mosse                    住在佩尔瓦山上一座湿婆庙里的年长祭司，从他的居所走向山下的村庄。佩尔瓦山是当地的诸多圣山之一，同时也是豹...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151221/c21brooks/" target="nyt-mirror">如何为伴侣挑选完美的礼物？</a>
-</h2>
-<p>尽量送对方他们珍视的东西。但万一搞砸了，那些真正爱你的人也不太会当回事。最重要的是，献出自己的真心，慷慨地分享信仰和情感。                Leon Neal/Agence France-Presse — Getty Images                                                                        阿瑟·C·布鲁克斯                    你现在感到惊慌吗？不确定今年应该送那个特别的人什么礼物吗？不要担心，因为我的社会科学家同行已经为你找到了答案。对于经济学家来说，完美的礼物就是现金。实际上...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
