@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151222_china_labour_arrest" target="bbc-mirror">中国逮捕一批工运人士“禁止请律师”</a>
+</h2>
+<p>中国官媒证实警方逮捕7名工运人士消息。警方以“国家安全”名义拒绝被捕人接触律师。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151222_europe_migrants_million" target="bbc-mirror">国际移民组织：今年100万难民进入欧洲</a>
 </h2>
 <p>国际移民组织说，周一（21日）是进入欧洲难民人数突破100万大关的日子，共有1,006,000难民抵达欧洲。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>中国维权律师浦志强煽动民族仇恨、寻衅滋事案一审被判缓刑，代表律师尚宝军向BBC记者讲述他的感想。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/12/151222_hkreview_state_theatre" target="bbc-mirror">香港观察：从皇都的没落说起</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>中国维权律师浦志强煽动民族仇恨、寻衅滋事案一审宣判，北京第二中级法院外气氛紧张，警察成群。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151222_us_san_francisco_shrimp_boy_trial" target="bbc-mirror">美国旧金山华人黑帮案：周国祥指执法人员多次骚扰</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_cyprus_ports_china" target="bbc-mirror">中国外长：中国有意在塞浦路斯运营港口</a>
 </h2>
 <p>中国外交部长说，中国对塞浦路斯的港口感兴趣，愿意帮助将地中海东部的这个岛国变成一个地区航运枢纽。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151221_taliban_suicide_bombing" target="bbc-mirror">阿富汗塔利班炸弹攻击炸死6名外国士兵</a>
-</h2>
-<p>与此同时，在阿富汗南部的赫尔曼德省，塔利班武装在具有重要战略意义的桑金地区发动的攻势取得了进展。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
