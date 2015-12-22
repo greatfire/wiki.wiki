@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151222_us_china_terror_law" target="bbc-mirror">美国“严重关注”中国将通过反恐法</a>
+</h2>
+<p>美国对中国年前将通过的反恐法表示“严重关注”，指其进一步限制言论、集会和宗教自由。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151222_japan_china_ship" target="bbc-mirror">日媒：中国海警船巡钓岛 配备疑似机关炮</a>
 </h2>
 <p>日本海上保安厅发现一艘中国海警船在钓鱼岛周边日本领海外侧毗连区航行，船上配备疑似机关炮的装置。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>对于中国维权律师浦志强被判刑，欧盟表示，这项判决违反言论自由与中国的国际人权义务，要求中国当局立即释放浦志强。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151222_china_labour_arrest" target="bbc-mirror">中国逮捕一批工运人士“禁止请律师”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151222_china_shenzhen_landslide" target="bbc-mirror">深圳滑坡：救援人员发现首具遗体　失联人数下修</a>
 </h2>
 <p>中国深圳光明新区堆土滑坡事件进入第三天，周二清晨寻获第一具遗体，周二下午失联人数下修为76人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151221_afghan_taliban_sangin" target="bbc-mirror">阿富汗塔利班接近占领赫尔曼德重镇桑金</a>
-</h2>
-<p>桑金曾经是国际军队在阿富汗的行动中心，是连接赫尔曼德省首府拉什卡尔加和该省北部地区的重要地点。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
