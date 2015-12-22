@@ -21,7 +21,7 @@
 </h2>
 <p>对于中国维权律师浦志强被判刑，欧盟表示，这项判决违反言论自由与中国的国际人权义务，要求中国当局立即释放浦志强。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151222_europe_migrants_million" target="bbc-mirror">国际移民组织：今年100万难民进入欧洲</a>
 </h2>
