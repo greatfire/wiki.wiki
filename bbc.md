@@ -63,7 +63,7 @@
 </h2>
 <p>当北京还处于第二个雾霾红色预警中，一些市民开始尝试买加拿大的新鲜空气，出口这些气罐的加拿大企业正从中获益。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151222_vid_china_pu_zhiqiang_evans_rant" target="bbc-mirror">视频：浦志强判决日北京法院外气氛紧张</a>
 </h2>
