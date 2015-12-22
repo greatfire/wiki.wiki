@@ -78,7 +78,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HRx5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">先捕后批  中国加强打压工运人士</a>
 </h2>
@@ -246,7 +246,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HRjo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">肯尼亚大巴遭袭 穆斯林保护基督徒</a>
 </h2>
