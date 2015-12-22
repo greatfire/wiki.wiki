@@ -39,7 +39,7 @@
 </h2>
 <p>中国维权人士胡佳接受BBC中文网访问时说，由于国际社会高度关注浦志强，对他的判刑是当局反复计算的结果。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151222_press_review" target="bbc-mirror">英媒：浦志强判刑 中国国际间好友</a>
 </h2>
