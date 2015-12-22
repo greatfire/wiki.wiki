@@ -17,6 +17,58 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HRjo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">肯尼亚大巴遭袭 穆斯林保护基督徒</a>
+</h2>
+<p>
+<p>
+（德国之声中文王）周一，来自索马里的伊斯兰激进暴力组织"青年党"民兵（Al Shabab）在肯尼亚东北部向一辆大巴开枪。持枪者要求车内乘客按穆斯林和非穆斯林分开，但车内穆斯林拒绝接受这一命令，以此帮助了车内的基督徒没有被辨认出而免遭不幸。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%8D%E5%BE%97%E5%8F%91%E7%94%9F%E8%87%AA%E6%9D%80%E5%BC%8F%E8%A2%AD%E5%87%BB-%E5%8D%9A%E7%A7%91%E5%9C%A3%E5%9C%B0%E7%96%91%E4%B8%BA%E5%B9%95%E5%90%8E%E9%BB%91%E6%89%8B/a-18897259" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">乍得发生自杀式袭击 博科圣地疑为幕后黑手</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>极端势力在非洲也日益猖獗：乍得周六发生自杀式炸弹袭击事件。据猜测博科圣地应该为该袭击负责。该极端组织谋求在尼日利亚建立一个伊斯兰主义政权，并且已经与“伊斯兰国”结成盟友。 (05.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%B4%A2%E9%A9%AC%E9%87%8C%E7%88%86%E7%82%B8%E7%8E%B0%E5%9C%BA%E7%8B%BC%E8%97%89-%E4%B8%AD%E7%BE%8E%E5%BC%BA%E7%83%88%E8%B0%B4%E8%B4%A3/a-18608918" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">索马里爆炸现场狼藉 中美强烈谴责 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>国家媒体周一报道，中国外交部证实，中国驻索马里大使馆一名武警在索马里首都摩加迪沙发生的一起自杀式炸弹袭击中遇难。目击者称，现场"血肉横飞"，一片狼藉。 (27.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+袭击中有两人被打死，6人受伤。这辆大巴从肯尼亚首都内罗毕出发前往曼德拉，该市靠近索马里边境。在这一地区，"基地"组织的东非分支"青年党"民兵活动特别频繁。</p>
+<p>
+据乘客讲述，10名青年党民兵上车前，车上的穆斯林让基督徒换上伊斯兰服装。袭击者在车上要求穆斯林同非穆斯林分开，但遭到穆斯林乘客的拒绝。一名叫Abdi Mohamud Abdi的乘客对路透社说，"持枪民兵威胁说要向我们开枪，但我们还是拒绝了他们的要求，这样我们保护了兄弟姐妹们。最后袭击者只好放弃走开，但临走前威胁说还要回来。"</p>
+<p>
+肯尼亚内政部长尼凯瑟利（Joseph Nkaissery）说，乘客的勇敢行动"发出了重要的信息，即团结一致，我们都是肯尼亚人。"</p>
+<p>
+在之前的数次袭击中，青年党民兵对穆斯林和非穆斯林不加区别，格杀勿论。去年这条路上发生的一次屠杀行动中，28名非穆斯林惨遭杀害。</p>
+<p>
+从那以后，长途大巴由警察护卫开往目的地。但这辆被袭汽车为什么没有警方护卫，目前对此有很多说法，一种是说，警方车辆途中抛锚，另一种说法是大巴为避免检查走了另外一条路。</p>
+<p>
+一名当地警察告诉美联社，一名乘客骗袭击者说，警察的护卫马上就到，因此青年党民兵只好赶紧撤离汽车并让其开走。</p>
+<p>
+周一被打死的一名警察并非在执行任务中丧生，他搭车来到当地，不巧正赶上事件发生。</p>
+<p>
+青年党民兵已对肯尼亚实施过多次打击。他们要求肯尼亚退出非盟在索马里旨在打击伊斯兰民兵的战斗使命。</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HRh9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：中国司法随心所欲</a>
 </h2>
 <p>
@@ -861,27 +913,6 @@ rechts
 凹凸教主写道："人祸难挡。"</p>
 <p>
 网友"Miss罗"写道："呵呵。一想就知道。不可能。好端端的山，雨季没滑现在滑。"</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HQuU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">西班牙大选：人民党收获苦涩的胜利</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）西班牙首相拉霍伊(Mariano Rajoy)领导的保守派政党、执政党人民党（PP）在周日举行的大选中取得350个席位中大约三分之一的议席（123席），远远低于2011年选举中取得的绝对多数议席（186席）。拉霍伊在选举结束后宣布人民党获胜，同时他表示，将努力组建新政府。</p>
-<p>
-人民党的长期对手工人社会党（PSOE）赢得了90个席位，这是该党在1975年以来交出的最差成绩。</p>
-<p>
-从这次大选的结果来看，总共4大党派成为议会中具有分量的党派：人民党、工人社会党以及新兴左翼政党"我们可以党"（Podemos）（69席）以及自由派政党公民党（C´s）（40席）。左翼政党"我们可以党"的党主席伊格雷西亚斯（Pablo Iglesias）已经表示庆祝"一个崭新的西班牙诞生"。</p>
-<p>
-此次大选的投票率达到73.2%，远远高出2011年（68.9%）。</p>
-<p>
-<b>组阁谈判料定艰难</b></p>
-<p>
-外界预测，大选后西班牙组阁的过程将不会容易。人民党领导人拉霍伊表示，对于同哪个党派组成联合政府尚持开放性态度。其余各大党派也没有公开表示联盟的可能性。</p>
-<p>
-拉霍伊上台后，为了应对金融危机，采取了大规模的财政紧缩政策以及大幅提高税率。虽然他带领西班牙走出危机，重新恢复经济增长，但是该国仍面临失业率超过20%的问题。这也是选民们用选票惩罚执政党的主要原因之一。人民党在此次大选中大幅失票的另一个原因是保守党派贪腐丑闻缠身。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
