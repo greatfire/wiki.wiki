@@ -27,7 +27,7 @@
 </h2>
 <p>报道说沙特一名呼吁政治改革的作家被判4年监禁。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151221_russia_ukraine_eu" target="bbc-mirror">俄国就乌克兰欧盟自贸协议收紧对乌制裁</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>菲律宾与中国在南海主权问题关系紧张之际，总统阿基诺在建军节宣布，将大幅度追加军费，提升军队现代化。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_tw_dpp_web_hacker" target="bbc-mirror">台湾民进党网络系统疑再遭中国黑客入侵</a>
 </h2>
