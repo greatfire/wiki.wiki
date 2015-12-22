@@ -69,7 +69,7 @@
 </h2>
 <p>中国维权人士胡佳接受BBC中文网访问时说，由于国际社会高度关注浦志强，对他的判刑是当局反复计算的结果。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151222_press_review" target="bbc-mirror">英媒：浦志强判刑 中国国际间好友</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>哈利‧波特舞台剧《哈利‧波特与被诅咒的孩子》公布主要演员名单。创作者J.K 罗琳说，她从未具体写过赫敏是白皮肤。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151222_vid_china_pu_zhiqiang_lawyer" target="bbc-mirror">视频：浦志强代表律师尚宝军谈缓刑判决</a>
 </h2>
