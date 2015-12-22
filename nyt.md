@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151222/c22xp-chelsea/" target="nyt-mirror">切尔西·克林顿宣布怀孕，希拉里明年再做外祖母</a>
+</h2>
+<p>切尔西在Twitter上写道：“夏洛特要做姐姐了！”希拉里和丈夫克林顿迅速留言道贺。因其意见为母亲希拉里所信任，35岁的切尔西·克林顿日益成为人们关注的焦点。                    Cindy Ord/Getty Images North America                    切尔西·克林顿与丈夫马克·梅兹文斯基。                                                            切尔西·克林顿发布推文称：“ 明年夏天，夏洛特要做姐姐了！在这个节日里，我非常感激。”                       ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151222/c22obama/" target="nyt-mirror">奥巴马批评特朗普利用工薪阶层焦虑造势</a>
 </h2>
 <p>奥巴马批评特朗普利用工薪阶层的焦虑感来为自己的竞选造势。这是自特朗普建议禁止穆斯林进入美国后，奥巴马对其发起的最尖锐回应。他在采访中还谈及伊斯兰国等话题。                Stephen Crowley/The New York Times                奥巴马在上周五的一个新闻发布会上。在接受NPR采访时，他批评了唐纳德·J·特朗普，并为自己在伊斯兰国问题上的战略做了辩护。                檀香山——美国总统奥巴马在接受本周一播出的电台采访时表示，在共和党总统候选人提名竞争中领先的唐纳德·J·特朗普(Donald J. Trump)利用工薪阶层的不...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151221/c21brooks/" target="nyt-mirror">如何为伴侣挑选完美的礼物？</a>
 </h2>
 <p>尽量送对方他们珍视的东西。但万一搞砸了，那些真正爱你的人也不太会当回事。最重要的是，献出自己的真心，慷慨地分享信仰和情感。                Leon Neal/Agence France-Presse — Getty Images                                                                        阿瑟·C·布鲁克斯                    你现在感到惊慌吗？不确定今年应该送那个特别的人什么礼物吗？不要担心，因为我的社会科学家同行已经为你找到了答案。对于经济学家来说，完美的礼物就是现金。实际上...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20151220/t20yearinfashion/" target="nyt-mirror">2015年全球时尚界的重要时刻</a>
-</h2>
-<p>王大仁、拉夫·西蒙斯等设计师与东家分手。纽约时尚界的两大支柱离开时尚舞台。在头排名人的服饰中，古驰占据主导。时尚界越来越受性别融合和名人效应等概念的影响。                                图片来源（顺时针从左向右）: Chuck Hodes/Fox, via Associated Press; Thibault Camus/Associated Press; Stefania D'Alessandro/Getty Images; Rob Stothard for The New York Times; Valerio Mezzanotti for The New ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
