@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151222_china_rights_lawyer_reax" target="bbc-mirror">胡佳：浦志强判决 中共避免刘晓波第二</a>
+</h2>
+<p>中国维权人士胡佳接受BBC中文网访问时说，由于国际社会高度关注浦志强，对他的判刑是当局反复计算的结果。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151222_press_review" target="bbc-mirror">英媒：浦志强判刑 中国国际间好友</a>
 </h2>
 <p>英国多份主要报章的网站都报道了北京法院周二判处中国维权律师浦志强 “煽动民族仇恨罪”、“寻衅滋事罪”罪名成立，被判处三年徒刑，缓期执行的消息。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>中国维权律师浦志强煽动民族仇恨、寻衅滋事案一审被判缓刑，代表律师尚宝军向BBC记者讲述他的感想。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/12/151222_hkreview_state_theatre" target="bbc-mirror">香港观察：从皇都的没落说起</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>中国维权律师浦志强煽动民族仇恨、寻衅滋事案一审宣判，北京第二中级法院外气氛紧张，警察成群。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151222_us_san_francisco_shrimp_boy_trial" target="bbc-mirror">美国旧金山华人黑帮案：周国祥指执法人员多次骚扰</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151222_china_rights_lawyer_verdict" target="bbc-mirror">北京法院判处中国维权律师浦志强缓刑</a>
 </h2>
 <p>中国维权律师浦志强煽动民族仇恨、寻衅滋事案一审宣判，北京第二中级法院判处浦志强三年监禁，缓刑三年。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151221_philippines_military" target="bbc-mirror">菲律宾大幅增加军费 推动军队现代化</a>
-</h2>
-<p>菲律宾与中国在南海主权问题关系紧张之际，总统阿基诺在建军节宣布，将大幅度追加军费，提升军队现代化。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
