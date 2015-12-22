@@ -17,6 +17,62 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HRaz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国首部反恐法草案即将通过</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据中国国家媒体报道，《反恐法》草案的内容包括对媒体以及互联网社交平台做出进一步限制，不准其报道恐怖行为的细节以防止人们效仿，也不能登出残忍与不人道的画面。比如，有关人质的细节、政府采取的应对措施以及相关人士的细节资料等不得曝光，除非反恐机关命令准许。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%94%BF%E5%BA%9C%E4%BB%BB%E5%91%BD%E5%88%98%E8%B7%83%E8%BF%9B%E4%B8%BA%E5%8F%8D%E6%81%90%E4%B8%93%E5%91%98/a-18931709" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国政府任命刘跃进为反恐专员</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国媒体周一报道，中国政府任命了首位反恐专员。法新社报道称，这是对备受争议的在新疆的反恐斗争的肯定和支持。 (21.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E6%88%90%E7%AB%8B%E6%96%B0%E5%B7%A5%E4%BD%9C%E7%BB%84%E4%B8%BA%E5%8F%8D%E6%81%90%E6%94%B6%E9%9B%86%E6%83%85%E6%8A%A5/a-18899732" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本成立新工作组为反恐收集情报</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在国际恐怖主义威胁日益严重的背景下，日本政府即将启动一个隶属于外务省的工作组，专门负责收集有关恐怖主义的情报。 (07.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%AC%B2%E4%B8%8E%E9%9D%9E%E6%B4%B2%E5%8A%A0%E5%BC%BA%E5%8F%8D%E6%81%90%E5%90%88%E4%BD%9C/a-18877091" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国欲与非洲加强反恐合作</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国计划加强与非洲的反恐合作，中国外长王毅周四公布了这个消息。上个星期马里发生袭击事件，遇害者包括3名中国公民。 (26.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+路透社的报道指出，即便没有《反恐法》，中国国家媒体在报道恐怖主义话题时也已受到严格把关，政府不允许挑战其对恐怖袭击事件的理解和处理手段。目前不清楚的还有，一些对技术企业的要求比如高科技公司须安装"后门通道"或向政府提供加密钥匙的内容是否保留在新草案里，以及新草案同旧草案之间有无区别，区别在哪里。</p>
+<p>
+反恐法最初的草案于2014年公布。这份旧草案要求在中国境内设置服务器和拥有用户信息的公司必须配合执法部门，交出通信信息以及屏蔽与恐怖主义相关的内容。中国称，这是包括美国在内的西方政府的惯常做法，要求科技公司提供加密钥匙，中国在美国运作的公司也受到严密的安全检查。</p>
+<p>
+新华社报道，反恐法新草案已相当成熟，将送人大通过。中国直至目前没有一部完整的《反恐法》。2011年10月召开的人大常委会首次将反恐法提上日程。该法通过前要经过3个审议阶段，一审和二审已经结束，三审也就是最后的审议估计本月底前将结束。</p>
+<p>
+<strong>反恐法箭指新疆？</strong></p>
+<p>
+在反恐领域除立法之外，中国还要建立反恐情报中心以及任命反恐专员。本周二，国家公安部任命禁毒委主任刘跃进为首位中国反恐专员。</p>
+<p>
+中国官方称，暴力和分裂分子带来的危险在增大，尤其在西部新疆地区。过去数年里，新疆地区已有数百人死于暴力，北京认为，暴力根源来自伊斯兰极端主义。但人权组织则对新疆境内是否存在与此联系的暴力集团表示怀疑，并认为，当地暴力产生于维族人对其文化和宗教活动受到限制的愤怒。中国却否认在新疆有侵犯人权的做法。2014年，法院判处中国最著名的维族人权捍卫者、中央民族大学经济学副教授伊力哈木（Ilham Tohti）无期徒刑。</p>
+
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HRYG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"伊斯兰国"失去大片"领土"</a>
 </h2>
 <p>
@@ -62,7 +118,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HRUc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京称西方应以英中关系为榜样</a>
 </h2>
@@ -786,33 +842,6 @@ rechts
 
 </div>
 <p>《南方日报》报道，据光明新区安监部门相关负责人称，初步断定，渣土受纳场违规作业是发生山体滑坡的主要原因，受纳泥浆漫溢，冲出山体，冲进靠近山体的恒泰裕工业园。</p>
-<p>
-《新京报》报道，有当地居民接受采访时表示，造成滑坡的原因主要是，楼房建在近两年深圳施工挖地基取出来的渣土堆上。 </p>
-<p>
-网友在互联网上传了深圳山体滑坡事故现场的照片和视频。事故也引起了众多网民的关注。</p>
-<p>
-网友"刘阿蕉"表示："防火防化学危险品现在还要防淤泥！"</p>
-<p>
-网民"热气青年3代"表示："肯定是人祸，事发时没有恶劣天气和地质灾难，唯一原因就是人祸。"</p>
-<p>
-凹凸教主写道："人祸难挡。"</p>
-<p>
-网友"Miss罗"写道："呵呵。一想就知道。不可能。好端端的山，雨季没滑现在滑。"</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HQfm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">深圳惊现山体滑坡  疑违规作业导致</a>
-</h2>
-<p>
-<p>
-德国之声中文网）根据多家通讯社报道，本周日（12月20日），深圳光明新区恒泰裕工业集团后侧发生山体滑坡事故。法新社指出，事故造成22栋楼房倒塌。</p>
-<p>
-《新华社》报道，现已搜救出7人。官方之前给出的失联人数为41人，而后将人数降为22人。消防、特警等近1500人正全面开展搜救工作。现场安全撤离约900人。</p>
-<p>
-深圳市互联网信息办公室称，山体滑坡引发煤气站爆炸，楼房倒塌。</p>
-<p>
-《南方日报》报道，据光明新区安监部门相关负责人称，初步断定，渣土受纳场违规作业是发生山体滑坡的主要原因，受纳泥浆漫溢，冲出山体，冲进靠近山体的恒泰裕工业园。</p>
 <p>
 《新京报》报道，有当地居民接受采访时表示，造成滑坡的原因主要是，楼房建在近两年深圳施工挖地基取出来的渣土堆上。 </p>
 <p>
