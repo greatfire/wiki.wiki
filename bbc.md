@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151221_afghan_taliban_sangin" target="bbc-mirror">阿富汗塔利班接近占领赫尔曼德重镇桑金</a>
+</h2>
+<p>桑金曾经是国际军队在阿富汗的行动中心，是连接赫尔曼德省首府拉什卡尔加和该省北部地区的重要地点。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151221_saudi_dissident_writer" target="bbc-mirror">沙特呼吁政治改革的作家被判4年监禁</a>
 </h2>
 <p>报道说沙特一名呼吁政治改革的作家被判4年监禁。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151221_russia_ukraine_eu" target="bbc-mirror">俄国就乌克兰欧盟自贸协议收紧对乌制裁</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151221_bbc_sports_personality_2015" target="bbc-mirror">英网球名将安迪穆雷当选BBC年度体育人物</a>
 </h2>
 <p>英国网球好手安迪·穆雷以36万多票获选为英国广播公司 “年度体育人物”，这是他三年来第二度当选。引发争议的拳击手泰森·福里在观众嘘声中领取第四名。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151221_south_china_sea_us" target="bbc-mirror">中美外长通话　王毅重申南海与台湾军售立场</a>
-</h2>
-<p>中国外交部发布外长王毅与美国国务卿克里的通话内容，王毅重申北京对南海争议及台湾军售的严正立场。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
