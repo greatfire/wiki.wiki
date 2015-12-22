@@ -32,7 +32,7 @@
 </h2>
 <p>北京市第二中级法院对浦志强判处有期徒刑三年，缓刑三年。这意味着浦志强获得了自由，但他被剥夺了律师执业资格。人权律师浦志强的罪名是煽动民族仇恨罪、寻衅滋事。                Kin Cheung/Associated Press                抗议者在中国政府驻香港联络办公室门外打出人权律师浦志强的照片，要求中国释放浦志强。                                    Andy Wong/Associated Press                    浦志强                    北京——浦志强作为中国最著名的人权律...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151222/c22seals1/" target="nyt-mirror">海豹突击队虐囚丑闻（一）：模糊的红线</a>
 </h2>
