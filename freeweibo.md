@@ -20,6 +20,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://freeweibo.com/weibo/3922717784885207" target="freeweibo-mirror">//@梧桐之城: //@六安自媒体:/@山高路远N: //@…</a>
+</h2>
+<p>//@梧桐之城: //@六安自媒体:/@山高路远N: //@践行者Harry://@陈业文新大都://@见雨听风N://@埃玛Emma 一个文字都敏感的国家会有复兴？一个鼠标都能摇塌的国家会有伟大？一个说话都能判刑的国家会有法律？一个举国都是跪拜的国家会有未来？一个连领导都不敢公开财产的国家还配谈梦想？<br><br>RE: 再强调，明天要判的不是一个人，是一个庞大的群体！<br><img src="http://ww2.sinaimg.cn/large/006j41gpgw1ez7ghtekitj30hs0vkadq.jpg"></p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3922656577695686" target="freeweibo-mirror">SPAM 原来你是我最想留住的幸运。</a>
 </h2>
 <p>SPAM 原来你是我最想留住的幸运。</p>
@@ -78,7 +84,7 @@
 </h2>
 <p>SPAM 本人歐陽譁詺，華新報首席記者，手上20案與劉輝有關，請公開對話！@药都清风 @中青报曹林 @中国青年报 @中国经营报 @南方都市报 @安徽省人民政府发布 @安徽卫视 @安徽发布 @安徽国土 @安徽检察 @亳州发布 @亳州国土 @亳州经济开发区 @记者焦永锋 @财经网 @财新网 @CCTV焦点访谈 @参考消息  @东方早报<br><br>RE: http://t.cn/R44yP20  劉輝這樣要逼死多少亳州群眾？？？@药都清风 @中青报曹林 @中国青年报 @中国经营报 @南方都市报 @安徽省人民政府发布 @安徽卫视 @安徽发布 @安徽国土 @安徽检察 @亳州发布 @亳州国土 @亳州经济开发区 @记者焦永锋 @财经网 @财新网 @CCTV焦点访谈 @参考消息  @东方早报<br><img src="http://ww3.sinaimg.cn/large/97c6dd8egw1ez6y0ah3jbj20hs0jqdh1.jpg"></p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3922584326150707" target="freeweibo-mirror">SPAM 歐陽譁詺在此誠邀劉輝對話！@曹国伟 @曹劼 @陈昌…</a>
 </h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3922541833432521" target="freeweibo-mirror">//@-星i辰-D52:[心]//@大地飞鹰仁波切-:[心]</a>
 </h2>
 <p>//@-星i辰-D52:[心]//@大地飞鹰仁波切-:[心]<br><br>RE: 明天上午十点，在北京市二中法院6号法庭宣判！期待他平安归来！<br><img src="http://ww2.sinaimg.cn/large/006j4sHKjw1ez7edw6z0gj30fa0a73zc.jpg"></p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3922541032613331" target="freeweibo-mirror">【司法奇葩】海淀法院太能耐!竟能认定一篇文章作者及编辑的用心…</a>
-</h2>
-<p>【司法奇葩】海淀法院太能耐!竟能认定一篇文章作者及编辑的用心!竟能认定什么是人民的共同历史记忆,什么是历史虚无主义,什么是公众的民族及历史情感!竟能认定“狗娘养的”这种言论“符合我国社会的主流价值观”!骂人“狗娘养的”,未超过批评的必要限度?！ http://t.cn/R44RvAP</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
