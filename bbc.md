@@ -21,7 +21,7 @@
 </h2>
 <p>英国多份主要报章的网站都报道了北京法院周二判处中国维权律师浦志强 “煽动民族仇恨罪”、“寻衅滋事罪”罪名成立，被判处三年徒刑，缓期执行的消息。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151222_vid_china_pu_zhiqiang_lawyer" target="bbc-mirror">视频：浦志强代表律师尚宝军谈缓刑判决</a>
 </h2>

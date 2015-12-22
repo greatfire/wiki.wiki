@@ -20,6 +20,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://freeweibo.com/weibo/3922911427760229" target="freeweibo-mirror">欲加之罪 何患无辞！ //@徐德军律师:搞不懂。 //@于建…</a>
+</h2>
+<p>欲加之罪 何患无辞！ //@徐德军律师:搞不懂。 //@于建嵘:也许我离开律师这一行太久了，竟然不知道凭这几条微博可以入罪，而且是三年。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3922908059712581" target="freeweibo-mirror">//@守候者说: //@死鬼乔风:→_→//@于建嵘:央视曾…</a>
 </h2>
 <p>//@守候者说: //@死鬼乔风:→_→//@于建嵘:央视曾有个好同志，代表亚洲。<br><br>RE: http://t.cn/R4bIbQO 一切以央视为准！据谣传，原定浦2年缓3年，因网络压力，惹怒龙颜，皇口谕，追加一年，统一报道伏法认罪，三年软禁，随时开刷，以敬效优！北避无齿下流做作，一旦做实掉销律师照，再也不能帮他人维权了，可谓用心险恶！@迟夙生律师 @于建嵘 @富敏荣律师 @袁裕来律师 @甘元春律师<br><img src="http://ww4.sinaimg.cn/large/55147e04gw1ez8chs9jwnj20m80go765.jpg"></p>
@@ -30,7 +36,7 @@
 </h2>
 <p>SPAM //@男海岸: //@高度先生://@文山娃:警車開道。 http://t.cn/R4boRL0 //@文山娃:這輛。 http://t.cn/R4bSiYq //@文山娃: http://t.cn/R4bSJXM //@文山娃:載著浦律的車剛離開看守所。 via 陳寶成<br><br>RE: 已有朋友等在看守所外了。<br><img src="http://ww4.sinaimg.cn/large/65cc9274jw1ez8hpgmifij20qo0zkwh6.jpg"></p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3922904745977503" target="freeweibo-mirror"></a>
 </h2>
@@ -72,7 +78,7 @@
 </h2>
 <p>SPAM 无耻的记载实物，收好了，将来可进博物馆<br><br>RE: 捡到张纸，上边又是“阵地”，又是“参战人员”的，感觉非常可疑，大家鉴别一下。<br><img src="http://ww4.sinaimg.cn/large/4ce32014jw1ez8imcbspzj20c80jmwg0.jpg"></p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3922888832702341" target="freeweibo-mirror">捡到张纸，上边又是“阵地”，又是“参战人员”的，感觉非常可疑…</a>
 </h2>
@@ -133,12 +139,6 @@
 <p>//@陈业文新大都:噢。@新华视点 的说法从何而来？<br><br>RE: 【代表律师：浦志强认错没认罪】中国维权律师浦志强今天将结束被关押的19个月生涯。代表律师莫少平告诉《联合早报》，浦志强是认错了，但没有认罪，不过也不会上诉。莫少平说，“不过不管怎么说，能够不在看守所里继续被羁押，能够出来，也是给人一点欣慰吧。” http://t.cn/R4bxEnd<br><img src="http://ww1.sinaimg.cn/large/6298156bgw1ez8elnznwdj208m0643yw.jpg"></p>
 <p>
 	<small> ============== 4小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3922857291395002" target="freeweibo-mirror">e租宝投资人今日在南京国际金融中心门前维权→_→</a>
-</h2>
-<p>e租宝投资人今日在南京国际金融中心门前维权→_→<br><img src="http://ww1.sinaimg.cn/large/7155c7d5gw1ez8eyx1r40j20g40c3q4x.jpg"></p>
-<p>
-	<small> ============== 5小时前</small>
 </p>
 <table>
     <tr>
