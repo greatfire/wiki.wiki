@@ -42,7 +42,7 @@
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HRlZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">黄之锋：做好进监狱的准备</a>
 </h2>
@@ -286,7 +286,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HRaz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国首部反恐法草案即将通过</a>
 </h2>
