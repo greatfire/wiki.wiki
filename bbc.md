@@ -51,7 +51,7 @@
 </h2>
 <p>英国多份主要报章的网站都报道了北京法院周二判处中国维权律师浦志强 “煽动民族仇恨罪”、“寻衅滋事罪”罪名成立，被判处三年徒刑，缓期执行的消息。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151222_harrypotter_lead_cast" target="bbc-mirror">哈利‧波特舞台剧　“黑赫敏”受关注</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>中国维权律师浦志强煽动民族仇恨、寻衅滋事案一审宣判，北京第二中级法院外气氛紧张，警察成群。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151222_us_san_francisco_shrimp_boy_trial" target="bbc-mirror">美国旧金山华人黑帮案：周国祥指执法人员多次骚扰</a>
 </h2>
