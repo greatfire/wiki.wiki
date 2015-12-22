@@ -56,7 +56,7 @@
 
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HRjo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">肯尼亚大巴遭袭 穆斯林保护基督徒</a>
 </h2>
@@ -392,7 +392,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HRQ9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">深圳滑坡灾难：发现第一具遇难者遗体</a>
 </h2>
