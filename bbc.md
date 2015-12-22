@@ -39,7 +39,7 @@
 </h2>
 <p>报道说沙特一名呼吁政治改革的作家被判4年监禁。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151221_russia_ukraine_eu" target="bbc-mirror">俄国就乌克兰欧盟自贸协议收紧对乌制裁</a>
 </h2>
