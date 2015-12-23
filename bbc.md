@@ -57,7 +57,7 @@
 </h2>
 <p>国际移民组织说，周一（21日）是进入欧洲难民人数突破100万大关的日子，共有1,006,000难民抵达欧洲。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151222_apple_uk_bill" target="bbc-mirror">苹果就英国调查权力法律草案提出关注</a>
 </h2>
