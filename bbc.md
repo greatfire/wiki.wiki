@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151223_press_review" target="bbc-mirror">英媒：南京出现玫红色雾霾</a>
+</h2>
+<p>《卫报》报道，南京受到荧光紫色雾霭笼罩，成为中国微博上第二热门话题。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151223_china_labour_activists" target="bbc-mirror">《人民日报》“起底”被捕广东工运人士曾飞洋</a>
 </h2>
 <p>广东七名基层工运人士证实被拘后，被中共《人民日报》点名有份资助被捕人员的团体批评“未审先判”。</p>
@@ -51,13 +57,13 @@
 </h2>
 <p>澳大利亚南部城市阿德莱德遭遇极端炎热天气，当地的考拉熊也被拍摄到在排水道喝水解渴。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151223_johnny_depp_overpaid" target="bbc-mirror">《福布斯》：约翰尼·德普是2015年“最物非所值”男星</a>
 </h2>
 <p>约翰尼•德普（Johnny Depp）被《福布斯》（Forbes）杂志点名为2015年好莱坞“投资报酬率最低”男明星。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_syria_russia_air_strike" target="bbc-mirror">叙利亚战争：俄军空袭“已杀害200平民”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151222_apple_uk_bill" target="bbc-mirror">苹果就英国调查权力法律草案提出关注</a>
 </h2>
 <p>英国政府提出草案的目的是大幅度改变监管当局探查国民通讯方式的法律。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151222_china_rights_lawyer_reax" target="bbc-mirror">胡佳：浦志强判决 中共避免刘晓波第二</a>
-</h2>
-<p>中国维权人士胡佳接受BBC中文网访问时说，由于国际社会高度关注浦志强，对他的判刑是当局反复计算的结果。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
