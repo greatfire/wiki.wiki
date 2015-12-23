@@ -39,7 +39,7 @@
 </h2>
 <p>深圳滑坡事故救援第四天，找到一名生还者，另外已经发现4具遗体，76人仍然失踪。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_khodorkovsky_warrant" target="bbc-mirror">俄罗斯法院通缉流亡前石油大亨</a>
 </h2>
