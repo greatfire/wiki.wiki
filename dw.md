@@ -78,7 +78,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HRx5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">先捕后批  中国加强打压工运人士</a>
 </h2>
@@ -138,7 +138,7 @@
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HRpH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：来自北京的银行家</a>
 </h2>
@@ -205,7 +205,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HRlZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">黄之锋：做好进监狱的准备</a>
 </h2>
