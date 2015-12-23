@@ -17,6 +17,66 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HSKB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄法院向亨霍多尔科夫斯基下达国际逮捕令</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据俄罗斯官方通讯社塔斯社的消息，该国调查委员会新闻发言人马金（Vladimir Markin）说，霍多尔科夫斯基已经上了国际通缉名单。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B0%A4%E7%A7%91%E6%96%AF%E6%A1%88%E5%AE%A3%E5%88%A4-%E4%BF%84%E7%BD%97%E6%96%AF%E9%9C%80%E8%B5%94%E5%81%BF510%E4%BA%BF%E7%BE%8E%E5%85%83/a-17814216" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">尤科斯案宣判 俄罗斯需赔偿510亿美元</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>海牙常设仲裁法院周一（7月28日）做出判决，俄罗斯必须向前石油巨头尤科斯集团的股东支付约合510亿美元的赔偿金。法院表示，普京总统领导的政府操纵司法迫使该集团破产。 (28.07.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%9C%8D%E5%A4%9A%E5%B0%94%E7%A7%91%E5%A4%AB%E6%96%AF%E5%9F%BA%E6%94%AF%E6%8C%81%E4%B9%8C%E5%85%8B%E5%85%B0%E6%8D%8D%E5%8D%AB%E4%B8%BB%E6%9D%83/a-17705453" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">霍多尔科夫斯基支持乌克兰捍卫主权</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>俄罗斯持不同政见者米哈伊尔·霍多尔科夫斯基在接受德国之声的专访时，警告乌克兰人必须警惕普京的计划并呼吁反对派予以抵制。但他对制裁措施持怀疑态度。
+(13.06.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E5%89%8D%E7%9F%B3%E6%B2%B9%E5%A4%A7%E4%BA%A8%E8%A1%A8%E7%A4%BA%E5%B0%86%E4%B8%BA%E4%BF%84%E7%BD%97%E6%96%AF%E6%94%BF%E6%B2%BB%E7%8A%AF%E8%8E%B7%E5%BE%97%E8%87%AA%E7%94%B1%E5%81%9A%E5%87%BA%E5%8A%AA%E5%8A%9B/a-17343126" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯前石油大亨表示将为俄罗斯政治犯获得自由做出努力</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p> (06.01.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+本月早些时候，俄罗斯检察当局因1998年别图霍夫（Vladimir Petukhov）谋杀案对前尤科斯石油公司总裁霍多尔科夫斯基(Mikhail Khodorkovsky)提出控告。别图霍夫曾任西伯利亚一个城市的市长。霍多尔科夫斯基还受到杀害其他二人的指控。</p>
+<p>
+霍多尔科夫斯基从2003年起因偷漏税、行受贿以及挪用资金被监禁10年，他本人一直拒绝接受这些指控。他以及他的支持者声称，指控内容均是编造的，而他被起诉是因为同普京总统分道扬镳。</p>
+<p>
+周二，霍多尔科夫斯基在推特上对他的指责作出如下评论：</p>
+<p>
+"调查应看谁偷走了尤科斯的股份"，他用俄语写道，"让我出个主意"。接下来他推了一张克里姆林宫的图片。</p>
+<p>
+2013年，普京批准霍多尔科夫斯基出狱，但条件是不再参与国内政治。此后霍多尔科夫斯基一直生活在瑞士。</p>
+<p>
+<b>人权组织被搜查</b></p>
+<p>
+本周一，俄罗斯当局调查了霍多尔科夫斯基创建的"开放俄罗斯"（Open Russia）基金会的办公室。该组织雇员中至少有7人的住宅受到搜查。安全人员说，他们的调查同寻找霍多尔科夫斯基2003年的偷税案有关。</p>
+<p>
+俄罗斯活动人士表示，俄罗斯见证了普京上台后人权事业受到的打压。</p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HSC9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">拉马迪战役是否意味着“伊斯兰国”末日将至？</a>
 </h2>
 <p>
@@ -846,37 +906,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HRQ9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">救援人员称滑坡事故被埋者生还几率不大</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国官方媒体新华社报道称，至周一当地时间晚间，失联人数为85人，少于之前宣布的91人。路透社指出，虽然救援力量增多，然而，根据央视报道，事故发生后，截至周一晚上，只有13人被救出送往医院，其中3人重伤。</p>
-<p>
-一位居住在距离事故区两公里的居民接受德新社采访时表示，如果政府早些采取措施，这场灾难应当可以避免。</p>
-<p>
-多家中国媒体此前报道称，垮塌地点早先是一家采石场，后来被用于堆放渣土和建筑垃圾。有民众称，这次导致滑坡的是近两年来附近施工挖土，在山体上堆积的渣土。当地周日上午下了小雨，渣土就向附近的工业园区冲下。据称，在事故发生之前两年就不断有民众向有关部门反映， 但是未能引起足够重视。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18933321/18931488" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18931488_401,00.jpg" alt="China Erdrutsch Shenzhen Helfer Suche "></a>
-
-</div>
-<p>
-<a href="http://dw.com/zh/%E6%B7%B1%E5%9C%B3%E6%BB%91%E5%9D%A1%E7%81%BE%E5%AE%B333%E6%A0%8B%E6%88%BF%E5%B1%8B%E5%8F%97%E6%8D%9F-85%E4%BA%BA%E5%A4%B1%E8%81%94/a-18931451">泥石淹没位于当地恒泰裕工业园区的数十栋房屋</a>
-，共造成33栋被掩埋或不同程度损坏。</p>
-<p>
-根据德新社报道，数千名救援人员进行着紧张的援救工作，寻找幸存者。到目前为止，他们的进展有限，到当地时间周一晚间，数十人依旧失联。有救援人员认为，被埋在泥土下的人生还几率极小。一位姓秦（音）的女士向法新社表示，她认为已不会再出现幸存者了。秦女士是事故地区自发救援小组的一员，该小组愿意提供救援帮助，但是当地政府拒绝了他们的请求。</p>
-<p>
-深圳人对事故的发生，尤其对事故的严重程度感到震惊。目前还没有关于事故死者的消息。法新社指出，中国当局做出指示，当地媒体须严格按照官方给出的信息进行报道。事故地点被持有枪械的数名警员看守。</p>
-<p>
-根据新华社周一晚上报道，国土资源部等部门将会对深圳滑坡灾害原因开展调查工作。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
