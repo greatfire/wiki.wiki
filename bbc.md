@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151223_china_labour_activists" target="bbc-mirror">《人民日报》“起底”被捕广东工运人士曾飞洋</a>
+</h2>
+<p>广东七名基层工运人士证实被拘后，被中共《人民日报》点名有份资助被捕人员的团体批评“未审先判”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151223_china_smog_continue" target="bbc-mirror">北京解除红色预警后多地污染持续</a>
+</h2>
+<p>北京如期解除空气重污染红色预警，但北京、上海、广州等多个城市仍笼罩在雾霾之下。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151223_guotai_junan_boss" target="bbc-mirror">国泰君安国际总裁阎峰失联一月后现身</a>
 </h2>
 <p>国泰君安国际当天在港交所发布一份由阎峰签署的公告称，阎峰失联期间以个人身份配合内地部门调查。但阎峰本人并非调查对象。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>国际田联主席塞巴斯蒂安·科的第二把手尼克·戴维斯涉嫌故意推迟公布俄罗斯涉禁药运动员名单，决定在调查完成前自行暂停职务。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151223_vid_australia_koala_drinking" target="bbc-mirror">视频：阿德莱德酷暑难耐考拉猛喝地沟水</a>
 </h2>
@@ -45,7 +57,7 @@
 </h2>
 <p>国际特赦组织一份报告引述目击者和社会活动人士指，已有至少200个平民在俄罗斯空袭叙利亚行动中身亡。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_australia_koala_drinking" target="bbc-mirror">澳大利亚考拉熊在排水道喝水抗酷暑</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151222_press_review" target="bbc-mirror">英媒：浦志强判刑 中国国际间好友</a>
 </h2>
 <p>英国多份主要报章的网站都报道了北京法院周二判处中国维权律师浦志强 “煽动民族仇恨罪”、“寻衅滋事罪”罪名成立，被判处三年徒刑，缓期执行的消息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151222_harrypotter_lead_cast" target="bbc-mirror">哈利‧波特舞台剧　“黑赫敏”受关注</a>
-</h2>
-<p>哈利‧波特舞台剧《哈利‧波特与被诅咒的孩子》公布主要演员名单。创作者J.K 罗琳说，她从未具体写过赫敏是白皮肤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151222_vid_china_pu_zhiqiang_lawyer" target="bbc-mirror">视频：浦志强代表律师尚宝军谈缓刑判决</a>
-</h2>
-<p>中国维权律师浦志强煽动民族仇恨、寻衅滋事案一审被判缓刑，代表律师尚宝军向BBC记者讲述他的感想。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
