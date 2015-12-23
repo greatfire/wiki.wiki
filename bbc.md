@@ -21,7 +21,13 @@
 </h2>
 <p>广东七名基层工运人士证实被拘后，被中共《人民日报》点名有份资助被捕人员的团体批评“未审先判”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151223_china_rights_lawyer_reax" target="bbc-mirror">英美关切浦志强缓刑　促中国撤销有罪判决</a>
+</h2>
+<p>中国维权律师浦志强煽动民族仇恨案一审判处三年监禁，缓刑三年，英国与美国对此表达关切。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151223_china_smog_continue" target="bbc-mirror">北京解除红色预警后多地污染持续</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151222_china_rights_lawyer_reax" target="bbc-mirror">胡佳：浦志强判决 中共避免刘晓波第二</a>
 </h2>
 <p>中国维权人士胡佳接受BBC中文网访问时说，由于国际社会高度关注浦志强，对他的判刑是当局反复计算的结果。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151222_press_review" target="bbc-mirror">英媒：浦志强判刑 中国国际间好友</a>
-</h2>
-<p>英国多份主要报章的网站都报道了北京法院周二判处中国维权律师浦志强 “煽动民族仇恨罪”、“寻衅滋事罪”罪名成立，被判处三年徒刑，缓期执行的消息。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
