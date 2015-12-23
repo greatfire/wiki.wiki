@@ -21,7 +21,7 @@
 </h2>
 <p>广东七名基层工运人士证实被拘后，被中共《人民日报》点名有份资助被捕人员的团体批评“未审先判”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151223_china_smog_continue" target="bbc-mirror">北京解除红色预警后多地污染持续</a>
 </h2>
