@@ -17,6 +17,90 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HS2s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">滑坡灾难：首名幸存者获救 涉事企业遭查</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）当地时间周三（12月23日），救援人员在泥石堆积物中找到一名19岁青年男子田泽明。这也是周日深圳光明新区爆发
+<a href="http://dw.com/zh/%E6%B7%B1%E5%9C%B3%E5%91%A8%E6%97%A5%E5%B1%B1%E4%BD%93%E6%BB%91%E5%9D%A1-%E5%A4%9A%E4%BA%BA%E5%A4%B1%E8%81%94/a-18930446">严重滑坡灾难</a>
+之后，首名获救的幸存者。此人的姓名也在此前官方公布的76人失联名单中，籍贯为重庆市巫山县。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B7%B1%E5%9C%B3%E6%BB%91%E5%9D%A1%E4%BA%8B%E6%95%85%E8%AD%A6%E6%96%B9%E5%BC%80%E5%A7%8B%E8%B0%83%E6%9F%A5/a-18934125" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">深圳滑坡事故警方开始调查</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>深圳渣土滑坡严重事故发生两天后，找到幸存者的希望已经非常渺茫。周二早晨，救援人员发现一具遇难者遗体。有报道称，涉事公司一名副总被警方带走。 (22.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B7%B1%E5%9C%B3%E6%BB%91%E5%9D%A1%E7%81%BE%E9%9A%BE%E5%8F%91%E7%8E%B0%E7%AC%AC%E4%B8%80%E5%85%B7%E9%81%87%E9%9A%BE%E8%80%85%E9%81%97%E4%BD%93/a-18933321" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">深圳滑坡灾难：发现第一具遇难者遗体</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>深圳滑坡事故发生两天后，现场挖出第一具遇难者遗体。此前媒体报道称，虽然现场增派了更多救援人员，但工作进展有限，仍有数十人失联，有救援人员表示，被埋在泥土下的人生还几率极低。 (22.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B7%B1%E5%9C%B3%E6%BB%91%E5%9D%A1%E7%81%BE%E5%AE%B333%E6%A0%8B%E6%88%BF%E5%B1%8B%E5%8F%97%E6%8D%9F-85%E4%BA%BA%E5%A4%B1%E8%81%94/a-18931451" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">深圳滑坡灾害：33栋房屋受损 85人失联</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国深圳一工业区周日发生严重滑坡灾害，造成数十栋栋房屋倒塌，85人失联。目前迹象显示，当地的一个渣土和建筑垃圾堆放地点可能是事故发源地。 (21.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B7%B1%E5%9C%B3%E5%91%A8%E6%97%A5%E5%B1%B1%E4%BD%93%E6%BB%91%E5%9D%A1-%E5%A4%9A%E4%BA%BA%E5%A4%B1%E8%81%94/a-18930446" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">深圳周日山体滑坡 多人失联</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>深圳周日发生山体滑波，造成多幢楼房倒塌。截至目前，失联人员总数已经上升到91名。《南方日报》指出，事故原因疑为附近的渣土受纳场违规作业。事件引起网民热议，有人发出"人祸难挡"的评论。
+(21.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>中国媒体报道称，施救人员在找到田泽明时，他腿部受伤，但意识清醒。医护人员向其提供氧气和输液，营救工作同时展开。这名幸存者得救后被立即送往医院救治。据称，目前其各方面状态稳定。</p>
+<p>
+此外，在该名幸存者周边地区还找到一名遇难者遗体。这也是周日灾难发生后，迄今发现的第二名遇难者。</p>
+<p>
+<b>"黄金72小时"</b></p>
+<p>
+一般而言，紧急灾害事件发生后的72小时被视为救援工作的"黄金时段"，一旦超过这个时间，幸存者存活的几率将大为减少。深圳滑坡发生于周日（12月20日）中午时分，目前已过72小时。超过4000名救援人员目前仍在滑坡区域的十多个地点试图寻找幸存者。</p>
+<p>
+滑坡事故发生后，深圳官方首次公布的失联人数为91人，此后逐渐下调，截至发稿时，失联人数为75人，其中50名男子，25名女性。</p>
+<p>
+香港《南华早报》周三报道称，部分失踪人员家属对救援工作在周一晚间之周二凌晨暂停5小时表示不满，他们认为这本是进行搜救的最佳时间。</p>
+<p>
+<b>涉事企业疑点重重</b></p>
+<p>
+另据中国媒体报道，深圳市益相龙投资发展有限公司副总于胜利被警方带走，警方还带走了该公司的一些电脑和文件。另有目击者称，此前有民警在该公司门前值守，进出人员须登记。周日发生滑坡的红坳村余泥渣土受纳场由该公司运营管理。</p>
+<p>
+
+</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18935722/18935680" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18935680_401,00.jpg" alt="China Rettungsaktion nach Erdrutsch in Shenzhen" title="营救工作现场"></a>
+<p>营救工作现场</p>
+</div> 专家分析及当地居民反映均显示，此次深圳滑坡事件并非山体滑坡，而是堆积在山上的建筑垃圾和渣土顺坡滑下。由此事件性质也从自然灾害转变为安全生产责任事故。媒体报道显示，发生事故的余泥渣土受纳场运营权在2013年公开招标。一家物业公司中标后立即以75万元的价格将运营权转交益相龙投资发展有限公司。物业公司人员在接受媒体采访时强调，当初是益相龙有限公司主动告知该公司，他们才知道有这个投标项目。
+<p>
+2014年2月，益相龙公司获得有效期为一年的运营建筑渣土业务资格。但直到今年12月，发生事故的渣土场仍在运营，渣土堆积高达百米，并最终导致滑坡灾难。</p>
+<p>
+事发当地政府网站信息显示，有关机构在今年7月曾对益相龙公司违规操作提出警告，并在今年9月再次提醒该公司运营资质已经过期，不能继续从事渣土倾倒业务。但是，除此之外并未采取实质措施加以干涉或处罚。</p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HRaz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国称中国反恐法“弊大于利”</a>
 </h2>
 <p>
@@ -846,85 +930,6 @@ rechts
 尽管马英九2008年出任台湾总统后，两岸关系有所缓和，但来自中国的网络攻击却依然日益增加。台湾行政院资通安全办公室主任萧秀琴周一证实，台湾受到中国网络侵扰的情况"越来越严重"。</p>
 <p>
 台湾政府部门表示，已经加强相关防护工作，除了2013年网络侵扰事件达400次外，其余年份约为200到300次。而台湾行政院副院长张善政也补充说，台湾资讯安全共分四个级别，其中4级最为严重，达到"倾家荡产的程度"，而3级则是机密资料遭泄漏、核心业务系统或资料遭严重篡改等。今年3级事件仅有3起，为历年来最少；1、2级别的事件则有100多件。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HRA5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲在华企业的黄金时代结束了？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"我们不禁自问，我们是否还受欢迎？"中国欧盟商会主席乌特克（Jörg Wuttke）这样问道，他坦诚说，答案很难找到。在他眼里，外国公司在中国的市场准入仍然障碍重重，同中国公司的竞争中，外国企业依然受到不公待遇，这让许多德国及欧洲的投资商望中国而却步。而恰逢经济放缓时期，中国本应更急需外来资本以及高端科技。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A%E7%9C%8B%E4%B8%AD%E5%9B%BD%E4%BB%8E%E5%AE%A2%E6%88%B7%E5%88%B0%E7%AB%9E%E4%BA%89%E5%AF%B9%E6%89%8B/a-18918999" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国企业看中国：从客户到竞争对手</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国出售廉价低端产品，德国提供高科技和高品质——这已经是过去式了。如今，两个国家在世界市场上展开了日益激烈的订单争夺战。谁会是赢家呢？ (20.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E9%83%BD%E8%B0%88%E4%BA%9B%E5%95%A5/a-18926349" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中央经济工作会议都谈些啥？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>旨在为2016年经济政策定调的中共中央经济工作会议召开。产能过剩、金融改革和房地产去库存是舆论最为关注的重点话题。 (18.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E4%B8%9A%E5%9B%9E%E5%8D%87/a-18913564" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国制造业回升</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>迹象显示，中国经济趋稳。上个月，制造业产出超过预期，创下为5个月以来最高增长率。当局称，有信心实现今年全年7%左右的经济增长预期目标。 (12.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-庄严宣布的经济改革应给市场更多的活动空间。但改革本身却举步维艰。乌特克说，"我们看到许多象征性表态，却很少有实质内容。"工业4.0听上去像是一场带来革命的运动，本来它描绘的是通过互联网对全球生产过程进行联网，但中国的某些领导干部却将之理解并滥用成进行现代化建设的高科技转让，是解决所有问题的万能钥匙。一名欧洲外交官摇着头说，"他们不知道这里的核心内容。"</p>
-<p>
-鉴于中国在数据安全领域仍然漏洞百出，许多德国企业不很情愿将总部同在华生产部门进行联网。一名专门从事引入工业4.0的德国公司代表说，"一方面，数据会被窃取，另一方面，遭破坏以及传播错误信息的风险很大。"</p>
-<p>
-在中国竞争能力处于下行的背景下，人们不禁要问，这个全球第二大经济体究竟怎样实现产值链的"大跃进"？明年3月，人大会议期间将公布新的5年计划。一个直线上行、大家挣得盆满钵满的时代一去不复返了。今年中国的经济增长将勉强靠近7%，是25年来的最低水平。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18932325/18931532" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18931532_404,00.jpg" alt="China Goldene Zeiten sind vorbei - Investoren schauen sich um" title="中国欧盟商会会长乌特克"></a>
-<p>中国欧盟商会会长乌特克</p>
-</div> 
-<p>
-风险也在增大。乌特克说，"2009年金融危机爆发以来的贷款浪潮，显示出债务以及坏账不断增加的趋势。对我们而言，真正的挑战是企业的债务。"如果中国客户突然间失掉了支付能力，欧洲公司应该采取怎样的行动？瑞士信贷银行（Credit Suisse）认为，2016年中国业务的最大挑战包括调整债务以及处理重工业的过剩产能。</p>
-<p>
-<b>保持刺激经济的方针</b></p>
-<p>
-正在召开的中共中央经济工作会议上，据一名知情者透露，中国明年将采取旨在提高需求的进一步推动经济发展的行动。对公司将降低税率，政府也将扩大借贷。明年不论在国家财政方面，还是货币政策领域都将保持刺激经济的现行方针。</p>
-<p>
-但刺激经济增长，效果如何，还很难预见。瑞士银行（UBS）预计会出现更多基础设施项目的贷款，但不会有大宗刺激经济计划。货币政策可能放松，"为完成雄心勃勃的经济指标，以及避免转型带来的严重后果，政府面临着在攻克高难度的结构转型与更多刺激之间走钢丝。"</p>
-<p>
-<b>极不健康的做法</b></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18932325/18529431" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18529431_404,00.jpg" alt="Bank China" title="“银行不会见死不救”"></a>
-<p>“银行不会见死不救”</p>
-</div>
-<p>一些地区已经处在危机当中。因煤炭价格的下跌，山西省今年头３个季度经济萎缩了1.1%。政府、国企以及私人企业都陷于危机而不能自拔。这其实也是全国的写照。国企确信国家银行不会见死不救；地方政府则逃入本已产能过剩的传统行业，私人煤矿主等私人企业家也不愿投资其他领域。他们已习惯将钱借给不景气的公司，以赚取高至25%的利息。而私人企业则可用这笔钱偿还银行的旧账，再借新债。所有这一切，都是极不健康的做法。</p>
-<p>
-由此可见，中国进入了不明朗时期。对明年的经济发展预期官方的说法是6.6%至6.8%，但仍值得怀疑。德国商业银行认为中国明年的经济增长只能达到5.5%，德国机械制造行业早已感受到订单在持续下降：今年1月至9月，德国销往中国的机械产品同比下降了4.7%。在保持了6年之后，中国已被美国取代，不再是德国机械的最大买主。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
