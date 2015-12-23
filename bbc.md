@@ -21,7 +21,7 @@
 </h2>
 <p>针对台湾民进党总统候选人蔡英文提出，在两岸政策上提倡沟通，“不挑衅”也“不会有意外”，国民党总统候选人朱立伦响应说，蔡不承认九二共识，已是最大挑衅。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151223_shenzhen_landslide_rescue" target="bbc-mirror">深圳滑坡救援 应对受损天然气管道</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>北京如期解除空气重污染红色预警，但北京、上海、广州等多个城市仍笼罩在雾霾之下。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151223_guotai_junan_boss" target="bbc-mirror">国泰君安国际总裁阎峰失联一月后现身</a>
 </h2>
