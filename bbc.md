@@ -57,7 +57,7 @@
 </h2>
 <p>美国对中国年前将通过的反恐法表示“严重关注”，指其进一步限制言论、集会和宗教自由。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151222_japan_china_ship" target="bbc-mirror">日媒：中国海警船巡钓岛 配备疑似机关炮</a>
 </h2>
