@@ -45,7 +45,7 @@
 </h2>
 <p>伊拉克政府军宣称从“伊斯兰国”手中夺回5月份失守的中部重镇拉马迪大部城区。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151222_eu_china_pu_rights" target="bbc-mirror">维权律师浦志强获刑 欧盟要求立刻释放</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中国官媒证实警方逮捕7名工运人士消息。警方以“国家安全”名义拒绝被捕人接触律师。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151222_europe_migrants_million" target="bbc-mirror">国际移民组织：今年100万难民进入欧洲</a>
 </h2>
