@@ -51,7 +51,7 @@
 </h2>
 <p>对于中国维权律师浦志强被判刑，欧盟表示，这项判决违反言论自由与中国的国际人权义务，要求中国当局立即释放浦志强。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151222_china_labour_arrest" target="bbc-mirror">中国逮捕一批工运人士“禁止接触律师”</a>
 </h2>
