@@ -57,7 +57,7 @@
 </h2>
 <p>《卫报》报道，南京受到荧光紫色雾霭笼罩，成为中国微博上第二热门话题。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151223_china_labour_activists" target="bbc-mirror">《人民日报》“起底”被捕广东工运人士曾飞洋</a>
 </h2>
