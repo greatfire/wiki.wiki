@@ -27,7 +27,7 @@
 </h2>
 <p>台北地检署宣布国务机要费案调查结果：前总统陈水扁的儿子陈致中、女儿陈幸妤、女婿赵建铭三人罪证不足，检察官为不起诉处分。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/12/151223_press_review" target="bbc-mirror">英媒：南京出现玫红色雾霾</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>澳大利亚南部城市阿德莱德遭遇极端炎热天气，当地的考拉熊也被拍摄到在排水道喝水解渴。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151223_china_shenzhen_landslide" target="bbc-mirror">中国深圳滑坡倾泻：首名幸存者获救</a>
 </h2>
