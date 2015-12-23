@@ -17,6 +17,41 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HS34?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日称争议岛屿附近发现中国武装海巡船</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）日本海上保安厅周三（12月23日）称，在东中国海有争议的岛屿附近发现一艘看似配有四个炮塔的中国海巡船。</p>
+<p>
+中国海巡船时常出现在这些岛屿附近，但日本海上保安厅发言人向路透社表示，这是首次看到该水域出现一艘武装中国海巡船。</p>
+<p>
+日本外务省发言人伊藤恭子（Takako Ito）表示，"我们已经表示强烈抗议，并要求中方立即停止在尖阁诸岛附近的活动。"</p>
+<p>
+中国称尖阁诸岛为钓鱼岛。伊藤恭子还说："日本将继续坚定冷静行事，遵守坚决保卫我们领土、领海和领空的原则。"</p>
+<p>
+日本海上防卫厅称，首次发现这艘中国海巡船是在本周二下午。该船周三上午９点在离尖阁诸岛（钓鱼岛）其中一个岛屿２９公里（１８海里）处航行。</p>
+<p>
+<b>担心擦枪走火</b></p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18935734/17005774" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17005774_404,00.jpg" alt=" Inselstreit zwischen China und Japan" title="2013年5月，中国海监46船和日本渔船在东中国海争议岛屿附近水域"></a>
+<p>2013年5月，中国海监46船和日本渔船在东中国海争议岛屿附近水域</p>
+</div> 
+<p>
+中日关系长期因处于日方控制下的尖阁诸岛（钓鱼岛）争端而陷于困境。双方时常向这些岛屿附近派出巡逻船和战斗机，让人担忧一次擦枪走火就会引起一场冲突。</p>
+<p>
+２０１３年，日本指中国军舰在东中国海上用火控雷达瞄准一艘日本海军舰艇。
+<a href="http://dw.com/zh/%E5%AE%89%E5%80%8D%E6%8A%97%E8%AE%AE%E4%B8%AD%E6%96%B9%E9%9B%B7%E8%BE%BE%E9%94%81%E5%AE%9A%E6%97%A5%E6%9C%AC%E7%9B%AE%E6%A0%87/a-16577974">日方对此表示抗议</a>
+，中方则称这一说法不符合事实。</p>
+
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HS2s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">滑坡灾难：首名幸存者获救 涉事企业遭查</a>
 </h2>
 <p>
@@ -856,80 +891,6 @@ rechts
 中央经济工作会议指出，"明年经济社会发展特别是结构性改革任务十分繁重，战略上要坚持稳中求进、把握好节奏和力度，战术上要抓住关键点，主要是抓好去年产能、去库存、去杠杆、降成本、补短板五大任务。要加大力度化解产能过剩，按照企业主体、政府推动、市场引导、依法处置的办法，研究制定全面配套的政策体系，因地制宜、分类有序处置"。</p>
 <p>
 会议强调，"要按照加快提高户籍人口城镇化率和深化住房制度改革的要求，通过加快农民工市民化，扩大有效需求，消化库存，稳定房地产市场"。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HRA9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾大选在即 中国疑加强“网络攻势”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国的网络安全公司"火眼"（FireEye）在周一（12月21日）发布报告称，中国黑客集团本月初开始向台湾记者发送以"民进党通讯录更新"等为标题的所谓"钓鱼邮件"，以求获取有关大选的情报资料。"钓鱼邮件"是黑客惯常使用的一种攻击手法。这些邮件往往伪装成由收件者熟悉的对象所发出，如果邮件接收者不慎点击，其所使用的电脑便可能沾染病毒，黑客便可以通过网络窃取信息。</p>
-<p>
-火眼公司负责亚太地区的首席技术负责人波兰德（Bryce Boland）对法新社表示，有鉴于本轮攻击发生的时机、对象以及作为"诱饵"的信息标题，攻击者可能是希望获取有关台湾大选的讯息，尤其是有关民进党的内容。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E9%BB%91%E5%AE%A2%E6%94%BB%E5%87%BB%E9%A6%99%E6%B8%AF%E6%B3%9B%E6%B0%91/a-18886820" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">媒体：中国黑客攻击香港泛民</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>香港区议会选举刚在上月底落幕，选战背后原来还有一场网络攻防战。路透社报道，区议会选举前夕，至少20名民主党成员的电邮遭黑客入侵，专家称黑客IP地址来自中国。 (01.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E6%AC%B2%E5%8F%82%E5%8A%A0%E7%BE%8E%E5%9B%BD%E5%8F%8D%E9%BB%91%E6%BC%94%E4%B9%A0%E6%8A%B5%E5%BE%A1%E4%B8%AD%E5%9B%BD%E7%BD%91%E6%94%BB/a-18349707" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾欲参加美国“反黑”演习抵御中国网攻</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾行政院副院长表示，台湾希望加入美国主导的反黑客演习，以强化与美方的网络安全合作，并且对来自中国大陆的黑客袭击作出防御。 (30.03.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E7%A7%91%E6%8A%80%E9%83%A8%E9%95%BF%E5%8F%B0%E6%B9%BE%E9%A2%91%E9%A2%91%E5%8F%97%E5%88%B0%E5%A4%A7%E9%99%86%E7%BD%91%E5%86%9B%E6%94%BB%E5%87%BB/a-17852992" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾科技部长：台湾频频受到大陆网军攻击</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>法新社援引台湾科技部长周三表示，尽管大陆和台湾之间的关系貌似缓和，不过台湾经常遭到来自大陆的网络攻击。 (13.08.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>该公司的报告中指出，黑客通过渗透台湾新闻机构的方式也可以获取媒体线人以及其他秘密资料，而这些情报则可以被用来作为开展后续黑客行动的参考。</p>
-<p>
-目前台湾总统和立法委员选举选战正进入关键阶段。民意调查结果普遍显示，民进党总统侯选人蔡英文占据较大优势，而执政党国民党可能迎来去年11月底"九合一地方选举"之后的再次溃败。</p>
-<p>
-<b>民进党始终戒备</b></p>
-<p>
-彭博社报道称，民进党国际事务部副主任陈婉宜本人也成为这轮攻击的对象之一。她对媒体表示，曾发现以同事名义发出的电邮风格怪异，于是打电话向对方确认是否曾发送邮件，但对方表示并无此事，因此才合理怀疑可能遭到黑客攻击。她表示，目前已有约50位民进党员成为攻击目标。</p>
-<p>
-陈婉宜还对法新社表示 ，此前也经常收到假冒同事名义发出的可疑电邮，要求点击其中链接或下载一些文档。由于类似攻击行为近来更是频繁出现，民进党要求工作人员在选战期间加倍小心。</p>
-<p>
-一名不愿意透露姓名的民进党网络安全负责人则表示，民进党始终有所戒备，经常让党务工作人员参与网络安全培训。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18932329/18834380" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18834380_404,00.jpg" alt="Taiwan China Treffen Ma Ying-jeou und Xi Jinping in Singapur" title="台湾总统马英九与中国国家主席习近平今年11月初曾举行历史性会面"></a>
-<p>台湾总统马英九与中国国家主席习近平今年11月初曾举行历史性会面</p>
-</div>
-<p>今年3月，民进党官方网站曾陷入瘫痪，被迫关闭至少四天时间。该党人士认为，来自中国的网络攻击也是网站关闭的原因之一。</p>
-<p>
-法新社引述台湾官员报道称，台湾政府网站经常成为中国黑客的袭击目标，而时间往往发生在两岸关系出现问题的时候。</p>
-<p>
-<b>台湾政府：网络攻击日益严重</b></p>
-<p>
-尽管马英九2008年出任台湾总统后，两岸关系有所缓和，但来自中国的网络攻击却依然日益增加。台湾行政院资通安全办公室主任萧秀琴周一证实，台湾受到中国网络侵扰的情况"越来越严重"。</p>
-<p>
-台湾政府部门表示，已经加强相关防护工作，除了2013年网络侵扰事件达400次外，其余年份约为200到300次。而台湾行政院副院长张善政也补充说，台湾资讯安全共分四个级别，其中4级最为严重，达到"倾家荡产的程度"，而3级则是机密资料遭泄漏、核心业务系统或资料遭严重篡改等。今年3级事件仅有3起，为历年来最少；1、2级别的事件则有100多件。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
