@@ -21,7 +21,7 @@
 </h2>
 <p>东盟国家领导人接受了美国总统奥巴马的邀请，参加明年初在加利福尼亚的度假地举行的峰会。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_france_beheading_prisoner" target="bbc-mirror">法国斩首袭击：凶手监狱内自杀身亡</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>《卫报》报道，南京受到荧光紫色雾霭笼罩，成为中国微博上第二热门话题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151223_china_labour_activists" target="bbc-mirror">《人民日报》“起底”被捕广东工运人士曾飞洋</a>
 </h2>
