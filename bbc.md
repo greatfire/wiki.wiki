@@ -57,7 +57,7 @@
 </h2>
 <p>国泰君安国际当天在港交所发布一份由阎峰签署的公告称，阎峰失联期间以个人身份配合内地部门调查。但阎峰本人并非调查对象。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151223_iaaf_nick_davies_investigation" target="bbc-mirror">国际田联调查：副秘书长戴维斯暂时离职</a>
 </h2>
