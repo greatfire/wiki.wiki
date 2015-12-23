@@ -146,7 +146,7 @@
 </h2>
 <p>为了照顾晚辈，作者的姥姥放弃了在北京301医院的工作，来到加州湾区；她考上了中医执照学会了开车开起了诊所；虽然吃过亏上过当受过骗，却坚守良心，实现了美国梦。                Photo by Fubing Wang                1986年，姥姥在301医院。                                    Courtesy of Jessica May Lin                    1999年，姥姥在家庭诊所。                                        Courtesy of Jessic...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
