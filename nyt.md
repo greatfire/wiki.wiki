@@ -44,7 +44,25 @@
 </h2>
 <p>律师浦志强不断为权利遭到中国司法机关侵害的公民呼告，希望司法公正被践踏的问题引起人们重视。他处理过的一个案件中，县政府官员肖疑飞称自己被双规时遭到过毒打。                    Andy Wong/Associated Press                    浦志强                    本周二，中国民权律师浦志强被判处三年有期徒刑，缓期执行。浦志强多年来不断奔走呼告，希望人们对中国法院践踏司法公正、时常遭到政治干预的问题引起注意。在2014年5月被拘捕之前，他就处理了这样的一宗案件；一名失势官员称，中共调查人员在拘禁他时没有经过正当程序，还在审讯过程...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151123/t23prostate/" target="nyt-mirror">男性究竟该不该做前列腺癌筛查</a>
+</h2>
+<p>与乳腺癌筛查一样，前列腺癌筛查长期以来也一直饱受争议，支持者们坚称它可以挽救生命，反对者则认为，对前列腺特异性抗原进行常规验血检查的风险远远超过了其效益。                    Jake Giles Netter for The New York Times                    范德堡大学医学中心的泌尿外科主任戴维·F·彭森博士，他在JAMA上就两篇关于前列腺癌的研究撰写了评论文章。                    11月17日发表在《美国医学协会杂志》(Journal of the American Medical Association)上的两项研究...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151223/t23bagger-starwars/" target="nyt-mirror">《星球大战：原力觉醒》搅局奥斯卡？</a>
+</h2>
+<p>《星球大战：原力觉醒》有可能打乱《聚焦》和《卡罗尔》领跑奥斯卡最佳影片的节奏。从以往来看，续集之作不易获奖。阻碍其冲奥的原因可能是拍摄和叙事上缺乏创新。                Film Frame/Disney, via Associated Press                约翰·博耶加在《星球大战：原力觉醒》中。                年末的长假马上就要到了，在新年的颁奖机器疯狂转动之前，我们很欢迎这个喘息的机会。你可能已经听说了，有一部影片可能已在比赛的最后阶段进来搅局。说搅局也许有点不准确，因为《星球大战：原力觉醒》(Stars Wars: The Force ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151223/t23xp-skull/" target="nyt-mirror">好莱坞男星同意把偷来的恐龙化石归还蒙古</a>
+</h2>
+<p>八年前，尼古拉斯·凯奇购买了一具恐龙骨架。后来，有人发现这具骨架是从蒙古的戈壁沙漠偷来的。凯奇是出了名的狂热收藏家，他的兴趣包括不动产、珍稀轿车和漫画书。                    U.S. Attorney's Office for the Southern District of New York                    被窃的勇士特暴龙骨架是于2012年被返现的，一个佛罗里达州藏家被指控走私这具化石。                    八年前，一具勇士特暴龙(Tyrannosaurus bataar)的骨架成了曼哈顿一场自然历史主题豪华拍卖会上的明星拍品。一...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151223/c23lawyer/" target="nyt-mirror">浦志强案显示中国政府扼杀独立司法运动的决心</a>
 </h2>
@@ -129,24 +147,6 @@
 <p>为了照顾晚辈，作者的姥姥放弃了在北京301医院的工作，来到加州湾区；她考上了中医执照学会了开车开起了诊所；虽然吃过亏上过当受过骗，却坚守良心，实现了美国梦。                Photo by Fubing Wang                1986年，姥姥在301医院。                                    Courtesy of Jessica May Lin                    1999年，姥姥在家庭诊所。                                        Courtesy of Jessic...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151222/t22streaming/" target="nyt-mirror">流媒体，突破传统中的“电视剧”</a>
-</h2>
-<p>Netflix、亚马逊等网站以整季形式一次性地推出剧集，观众可以像阅读一样一气呵成，也可以选择性地观看。对于创作者而言，新形式也对叙事提出要求和挑战。                Noma Bar                                                    Murray Close/Netflix                    《超感猎杀》(Netflix)来自《黑客帝国》三部曲主创，有点像《云图》加《英雄》，再加壮观的旅游纪录片。                                        Daniel Daza/Netf...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151222/t22optics/" target="nyt-mirror">导购女郎又成流行文化的焦点</a>
-</h2>
-<p>作为一种经典角色，流行文化中导购小姐的传说一直在流传，现在她们再次出现在这个圣诞季的一系列影片中。与胶片电影时代的导购小姐相比，她们拥有了各种诱惑工具和手段。                Kerry Brown/Fox Searchlight, via Associated Press                西尔莎·罗南在《布鲁克林》中饰演一名导购小姐。                                    Wilson Webb/The Weinstein Company, via Associated Press                    鲁妮·玛拉（...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151222/c22xp-chelsea/" target="nyt-mirror">切尔西·克林顿宣布怀孕，希拉里明年再做外祖母</a>
-</h2>
-<p>切尔西在Twitter上写道：“夏洛特要做姐姐了！”希拉里和丈夫克林顿迅速留言道贺。因其意见为母亲希拉里所信任，35岁的切尔西·克林顿日益成为人们关注的焦点。                    Cindy Ord/Getty Images North America                    切尔西·克林顿与丈夫马克·梅兹文斯基。                                                            切尔西·克林顿发布推文称：“ 明年夏天，夏洛特要做姐姐了！在这个节日里，我非常感激。”                       ...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
