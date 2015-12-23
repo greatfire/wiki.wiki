@@ -87,7 +87,7 @@
 </h2>
 <p>台北地检署宣布国务机要费案调查结果：前总统陈水扁的儿子陈致中、女儿陈幸妤、女婿赵建铭三人罪证不足，检察官为不起诉处分。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/12/151223_china_westen_publicopions" target="bbc-mirror">透视中国：中西舆论有差距而无针锋相对</a>
 </h2>
