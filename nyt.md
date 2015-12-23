@@ -32,7 +32,7 @@
 </h2>
 <p>近几年，越来越多的美国大学和高中开始增加第三方面试考核中国申请人，提供这种服务的创业企业也飞速成长。申请人有了展现自己的新平台，但同时面临新的压力和挑战。                Shiho Fukada for The New York Times                2014年，北京的一场教育展。                                    Courtesy of InitialView                    本月，一位来自北京的高三学生在初鉴的办公室面试。                    如果不是因为一个面试视频，19岁的燕...</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151223/c23chinasmog/" target="nyt-mirror">雾霾是否会导致北京人才流失？</a>
 </h2>
