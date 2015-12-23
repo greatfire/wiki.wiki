@@ -38,7 +38,7 @@
 </h2>
 <p>全球变暖、厄尔尼诺肆虐......干旱洪灾等极端异常天气在世界各地频发。气候变化影响所及，今后圣诞节也许就是这个样子。                                                气候变化影响所及，今后的圣诞节也许就这个样子。相关文章:巴黎气候大会空谈无益巴黎气候大会达成历史性减排协议面对气候变化，你可以做的七件事巴黎气候大会，中文网读者有话说沙特女性平权之路仍漫长（漫画）纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151223/c23chinalawyer/" target="nyt-mirror">浦志强曾代理过的共产党官员双规酷刑案</a>
 </h2>
@@ -134,7 +134,7 @@
 </h2>
 <p>这一年的热点新闻涵盖了恐怖主义、种族问题和科技创新，但也有那些让我们久久难忘的人性故事。高居榜首的文章，读者阅读总时长接近了90万小时。                    Stuart Bradford                                                            Photo illustration by Andrew B. Myers. Prop stylist: Sonia Rentsch.                                                            Ruth Frems...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151222/c22grant/" target="nyt-mirror">求职时必须问的那件事</a>
 </h2>
