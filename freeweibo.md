@@ -20,6 +20,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://freeweibo.com/weibo/3923343486805461" target="freeweibo-mirror">SPAM http://t.cn/R4GCYeM 系统自动分…</a>
+</h2>
+<p>SPAM http://t.cn/R4GCYeM 系统自动分享[拜拜]</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3923317482112861" target="freeweibo-mirror">一个曾经的改革开放的前沿地带，动辄以境外势力、境外组织罪加于…</a>
 </h2>
 <p>一个曾经的改革开放的前沿地带，动辄以境外势力、境外组织罪加于人，怪哉。获境外资助就有罪？NGO本就是境外舶来，何罪之有？他是非法的，请问你们的合法工会在哪里？为工人说过话吗？广州啊！</p>
@@ -30,7 +36,7 @@
 </h2>
 <p>座席伦理：左是主宾关系，右是主从关系。鉴定完毕。[嘻嘻]//@永璞: 转发微博<br><br>RE: 现在这会梁振英正向总理述职，不知道会不会给深港通一个准信。但，去年是这样坐的，两张沙发一茶几并列（如左图）；今年是这样坐的（如右图），这是特首17次述职的首次变化，也是紫光阁首次在会见场合放上了会议桌。<br><img src="http://ww2.sinaimg.cn/large/7c1d7ba8gw1ez9nlw4wobj20qo0s0tcd.jpg"></p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3923255880254277" target="freeweibo-mirror">SPAM 逢凶化吉！ //@Deep张波:在古代，</a>
 </h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3922991195324688" target="freeweibo-mirror">SPAM 回复@Smart豪:不入党就不尽责救援了吗？//@…</a>
 </h2>
 <p>SPAM 回复@Smart豪:不入党就不尽责救援了吗？//@Smart豪:火线入党好比给学生发奖状，能激发无限的精神动力。这短暂的作秀时间可以带来成倍提高的救援效率。公知们只知道喷</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3922990477547755" target="freeweibo-mirror">//@朴抱一:右边。//@弦声雁落:两分钟，你妈逼的誓词能背…</a>
-</h2>
-<p>//@朴抱一:右边。//@弦声雁落:两分钟，你妈逼的誓词能背完吗?再说，应该降旗还是升旗?//@胡杨麟:4个啊，都报道了，这些战士第一时间到场，连续奋战40多小时，救出4人，疏散200余人，火线入党仪式不到两分钟，还是在他们退下来休息的时候，没有排练，一点没耽误救灾，你还想知道什么？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

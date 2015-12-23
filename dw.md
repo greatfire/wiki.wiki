@@ -207,7 +207,7 @@ rechts
 同样重要的是，作为恐怖主义组织，"伊斯兰国"几乎已尽失民心。据"阿拉伯政治研究中心"（Arab Center for Research & Policy Studies）的一份最新研究报告，89％的阿拉伯人拒绝"伊斯兰国"及其意识形态，对其有好感的只占3％。报告指出，这些"伊斯兰国"同情者中的多数来自政治状况恶劣地区。综合考虑所有这些因素，则可以得出这样的结论：拉马迪的解放有望成为"伊斯兰国"逐步走向覆灭的起点。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HS8y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">失联国泰君安证券董事会主席现身</a>
 </h2>
@@ -234,7 +234,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HS8M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大赦国际：俄罗斯在叙投掷集束炸弹</a>
 </h2>
