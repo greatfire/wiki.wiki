@@ -51,7 +51,7 @@
 </h2>
 <p>广东七名基层工运人士证实被拘后，被中共《人民日报》点名有份资助被捕人员的团体批评“未审先判”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151223_china_rights_lawyer_reax" target="bbc-mirror">英美关切浦志强缓刑　促中国撤销有罪判决</a>
 </h2>
