@@ -39,7 +39,7 @@
 </h2>
 <p>国际田联主席塞巴斯蒂安·科的第二把手尼克·戴维斯涉嫌故意推迟公布俄罗斯涉禁药运动员名单，决定在调查完成前自行暂停职务。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151223_vid_australia_koala_drinking" target="bbc-mirror">视频：阿德莱德酷暑难耐考拉猛喝地沟水</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>国际特赦组织一份报告引述目击者和社会活动人士指，已有至少200个平民在俄罗斯空袭叙利亚行动中身亡。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_australia_koala_drinking" target="bbc-mirror">澳大利亚考拉熊在排水道喝水抗酷暑</a>
 </h2>
