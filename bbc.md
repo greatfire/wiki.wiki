@@ -93,7 +93,7 @@
 </h2>
 <p>国际田联主席塞巴斯蒂安·科的第二把手尼克·戴维斯涉嫌故意推迟公布俄罗斯涉禁药运动员名单，决定在调查完成前自行暂停职务。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151223_vid_australia_koala_drinking" target="bbc-mirror">视频：阿德莱德酷暑难耐考拉猛喝地沟水</a>
 </h2>
