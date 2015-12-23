@@ -33,7 +33,7 @@
 </h2>
 <p>国际特赦组织一份报告引述目击者和社会活动人士指，已有至少200个平民在俄罗斯空袭叙利亚行动中身亡。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_australia_koala_drinking" target="bbc-mirror">澳大利亚考拉熊在排水道喝水抗酷暑</a>
 </h2>
