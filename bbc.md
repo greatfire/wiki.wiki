@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151223_uk_immigration_residency" target="bbc-mirror">英国新规： 移民入籍后须及时上交永居卡</a>
+</h2>
+<p>英国内政部官方网站公布移民新规定，移民成功入籍英国后，永居卡必须在5日之内寄回内政部，否则将面临1000英镑罚款。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_russia_oligarch_reaction" target="bbc-mirror">俄前石油大亨称法院通缉令有政治动机</a>
 </h2>
 <p>前石油大亨米凯尔·霍多尔科夫斯基对BBC表示，俄罗斯当局对他发出的国际通缉令意味着，他与当局达成的妥协已经不复存在。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151223_taiwan_china" target="bbc-mirror">蔡英文提两岸政策三原则遭朱立伦反击</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151222_us_china_terror_law" target="bbc-mirror">美国“严重关注”中国将通过反恐法</a>
 </h2>
 <p>美国对中国年前将通过的反恐法表示“严重关注”，指其进一步限制言论、集会和宗教自由。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151222_japan_china_ship" target="bbc-mirror">日媒：中国海警船巡钓岛 配备疑似机关炮</a>
-</h2>
-<p>日本海上保安厅发现一艘中国海警船在钓鱼岛周边日本领海外侧毗连区航行，船上配备疑似机关炮的装置。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
