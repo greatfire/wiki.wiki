@@ -33,7 +33,7 @@
 </h2>
 <p>澳大利亚南部城市阿德莱德遭遇极端炎热天气，当地的考拉熊也被拍摄到在排水道喝水解渴。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151223_china_shenzhen_landslide" target="bbc-mirror">中国深圳滑坡倾泻：首名幸存者获救</a>
 </h2>
