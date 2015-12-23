@@ -51,7 +51,7 @@
 </h2>
 <p>北京如期解除空气重污染红色预警，但北京、上海、广州等多个城市仍笼罩在雾霾之下。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151223_guotai_junan_boss" target="bbc-mirror">国泰君安国际总裁阎峰失联一月后现身</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>中国深圳堆土滑坡事故搜救工作进入第四天，救援人员救出了首名幸存者，证实遇难人数则增至三人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151222_china_shenzhen_landslide_body" target="bbc-mirror">深圳堆填区倾泻：掘出第二具遇难者遗体</a>
 </h2>
