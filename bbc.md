@@ -57,13 +57,13 @@
 </h2>
 <p>中国官媒证实警方逮捕7名工运人士消息。警方以“国家安全”名义拒绝被捕人接触律师。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151222_china_labour_arrest" target="bbc-mirror">中国逮捕一批工运人士“禁止请律师”</a>
 </h2>
 <p>中国官媒证实警方逮捕7名工运人士消息。警方以“国家安全”名义拒绝被捕人接触律师。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151222_europe_migrants_million" target="bbc-mirror">国际移民组织：今年100万难民进入欧洲</a>
 </h2>
