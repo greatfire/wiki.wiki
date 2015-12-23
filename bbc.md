@@ -27,7 +27,7 @@
 </h2>
 <p>深圳堆填区倾泻事故，救援人员周二晚再发现一具遇难者的遗体，身份有待确认，至今证实两人死亡。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151222_us_china_terror_law" target="bbc-mirror">美国“严重关注”中国将通过反恐法</a>
 </h2>
