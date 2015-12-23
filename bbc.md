@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_us_uk_muslim_barred" target="bbc-mirror">穆斯林入境美国遭拒 英议员促首相府调查</a>
+</h2>
+<p>英国一穆斯林家庭打算飞往美国洛杉矶度假，但出发之际，美国却拒绝其入境，英国工党议员要求首相卡梅伦调查此事。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151223_uk_immigration_residency" target="bbc-mirror">英国新规： 移民入籍后须及时上交永居卡</a>
 </h2>
 <p>英国内政部官方网站公布移民新规定，移民成功入籍英国后，永居卡必须在5日之内寄回内政部，否则将面临1000英镑罚款。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>台北地检署宣布国务机要费案调查结果：前总统陈水扁的儿子陈致中、女儿陈幸妤、女婿赵建铭三人罪证不足，检察官为不起诉处分。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/12/151223_china_westen_publicopions" target="bbc-mirror">透视中国：中西舆论有差距而无针锋相对</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151223_china_shenzhen_landslide" target="bbc-mirror">中国深圳滑坡倾泻：首名幸存者获救</a>
 </h2>
 <p>中国深圳堆土滑坡事故搜救工作进入第四天，救援人员救出了首名幸存者，证实遇难人数则增至三人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151222_china_shenzhen_landslide_body" target="bbc-mirror">深圳堆填区倾泻：掘出第二具遇难者遗体</a>
-</h2>
-<p>深圳堆填区倾泻事故，救援人员周二晚再发现一具遇难者的遗体，身份有待确认，至今证实两人死亡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
