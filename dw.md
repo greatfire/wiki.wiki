@@ -17,6 +17,43 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HSZd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国拟修宪取消恐怖分子公民资格</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）法国总理瓦尔斯（Manuel Valls）周三在政府会议后举行新闻发布会表示，法国有必要修改宪法，保护国家不面临从境外归来、受恐怖组织"伊斯兰国"（IS）控制的法国公民的威胁。</p>
+<p>
+法国在巴黎11月13日发生造成130人死亡的连环恐怖袭击后，宣布全国进入"紧急状态"，允许特殊警察部队在无法院搜索令的情况下，执行住家搜索或对可疑者实施软禁。由于法国的紧急状态是以《紧急状态法》作为依据，可能在法院中遭受质疑，因此法国提出宪法修正案，拟将《紧急状态法》纳入宪法中。</p>
+<p>
+法国总理瓦尔斯周三表示，法国正面对前所未有的高度威胁，"我们必须正视这场战争，对抗恐怖主义、圣战者和极端伊斯兰分子的战争"。</p>
+<p>
+法国宪法修正案中还将规定，犯下恐怖主义罪行的双重国籍人士将被褫夺法国国籍。这项具有争议的提案引发了部分人士的反弹。</p>
+<p>
+法国现有法律已经允许政府剥夺在海外出生并且犯下恐怖主义罪行者的法国国籍。而根据瓦尔斯表示，法国政府将能根据新宪法修正案，褫夺在法国出生的恐怖主义犯罪者国籍。但他也强调，这项规定将只适用于拥有双重国籍的公民，因为《国际法》禁止缔约国使国民处于无国籍状态。法国目前约有350万人拥有双重国籍。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18937753/18918621" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18918621_401,00.jpg" alt="Symbolbild Paris Terror Polizei " title="法国在11月发生恐怖袭击后进入“紧急状态”"></a>
+<p>法国在11月发生恐怖袭击后进入“紧急状态”</p>
+</div>
+<p><br><b>反对声浪</b></p>
+<p>
+国际特赦组织对筹划中的宪法修正案感到"深切担忧"，认为这将增加政府"早已广泛有时甚至不成比例"的可用手段。数个公民维权团体已经对警方强制搜索、误认身份以及民众因受到软禁而丢失工作的"警察暴力"作出批评。</p>
+<p>
+国际特赦组织欧洲事务副主席高利克(Gauri van Gulik)表示："政府不能破坏法制，侵犯它所致力保护的言论自由、活动自由和不受歧视自由等人权。"</p>
+<p>
+法新社指出，自巴黎发生连环恐袭后，警方已经发动3000余次突袭，实施360次软禁，目前有51人被关押。</p>
+<p>
+一名环保活动人士此前就警方实施软禁的合法性向法院提出诉讼，但当地法院周二宣判，警方的行为符合《紧急状态法》。</p>
+
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HSX8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">梁振英赴京述职  座位调整引热议</a>
 </h2>
 <p>
@@ -853,62 +890,6 @@ rechts
 深圳渣土滑坡事故发生后，中国国内媒体纷纷报道，但目前许多有关分析滑坡事件原因，揭露问题的网上报道都已无法打开链接。中国网民在微博上对滑坡事件尖锐的评论几乎被大多来自公共帐号的有关消防战士奋战第一线的消息和图片所"淹没"。不过，也有网民在微博中写道："沉船！爆炸！坍塌！威胁老百姓生命安全的不是天灾，是人祸！！"网名小生pRime的网友也写道："2015年1月1日，上海外滩踩踏；2015年6月1日，"东方之星"客船长江翻沉；2015年8月12日，天津港大爆炸；2015年12月20日，深圳山体滑坡。这一年，一件件触目惊心的画面，逐渐消失在公众的视野里，终被遗忘。"</p>
 <p>
 网民funny糖豆儿的网民写道："被深圳山体滑坡刷屏了，报道的又是生命赞歌，付出和努力。不要用这样的画面和字眼掩饰真相，没有真相，没有措施，还会出现类似的事，可怜了这些无辜的生命。"</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HRaz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国首部反恐法草案即将通过</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据中国国家媒体报道，《反恐法》草案的内容包括对媒体以及互联网社交平台做出进一步限制，不准其报道恐怖行为的细节以防止人们效仿，也不能登出残忍与不人道的画面。比如，有关人质的细节、政府采取的应对措施以及相关人士的细节资料等不得曝光，除非反恐机关命令准许。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%94%BF%E5%BA%9C%E4%BB%BB%E5%91%BD%E5%88%98%E8%B7%83%E8%BF%9B%E4%B8%BA%E5%8F%8D%E6%81%90%E4%B8%93%E5%91%98/a-18931709" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国政府任命刘跃进为反恐专员</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国媒体周一报道，中国政府任命了首位反恐专员。法新社报道称，这是对备受争议的在新疆的反恐斗争的肯定和支持。 (21.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E6%88%90%E7%AB%8B%E6%96%B0%E5%B7%A5%E4%BD%9C%E7%BB%84%E4%B8%BA%E5%8F%8D%E6%81%90%E6%94%B6%E9%9B%86%E6%83%85%E6%8A%A5/a-18899732" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本成立新工作组为反恐收集情报</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在国际恐怖主义威胁日益严重的背景下，日本政府即将启动一个隶属于外务省的工作组，专门负责收集有关恐怖主义的情报。 (07.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%AC%B2%E4%B8%8E%E9%9D%9E%E6%B4%B2%E5%8A%A0%E5%BC%BA%E5%8F%8D%E6%81%90%E5%90%88%E4%BD%9C/a-18877091" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国欲与非洲加强反恐合作</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国计划加强与非洲的反恐合作，中国外长王毅周四公布了这个消息。上个星期马里发生袭击事件，遇害者包括3名中国公民。 (26.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-路透社的报道指出，即便没有《反恐法》，中国国家媒体在报道恐怖主义话题时也已受到严格把关，政府不允许挑战其对恐怖袭击事件的理解和处理手段。目前不清楚的还有，一些对技术企业的要求比如高科技公司须安装"后门通道"或向政府提供加密钥匙的内容是否保留在新草案里，以及新草案同旧草案之间有无区别，区别在哪里。</p>
-<p>
-反恐法最初的草案于2014年公布。这份旧草案要求在中国境内设置服务器和拥有用户信息的公司必须配合执法部门，交出通信信息以及屏蔽与恐怖主义相关的内容。中国称，这是包括美国在内的西方政府的惯常做法，要求科技公司提供加密钥匙，中国在美国运作的公司也受到严密的安全检查。</p>
-<p>
-新华社报道，反恐法新草案已相当成熟，将送人大通过。中国直至目前没有一部完整的《反恐法》。2011年10月召开的人大常委会首次将反恐法提上日程。该法通过前要经过3个审议阶段，一审和二审已经结束，三审也就是最后的审议估计本月底前将结束。</p>
-<p>
-<strong>反恐法箭指新疆？</strong></p>
-<p>
-在反恐领域除立法之外，中国还要建立反恐情报中心以及任命反恐专员。本周二，国家公安部任命禁毒委主任刘跃进为首位中国反恐专员。</p>
-<p>
-中国官方称，暴力和分裂分子带来的危险在增大，尤其在西部新疆地区。过去数年里，新疆地区已有数百人死于暴力，北京认为，暴力根源来自伊斯兰极端主义。但人权组织则对新疆境内是否存在与此联系的暴力集团表示怀疑，并认为，当地暴力产生于维族人对其文化和宗教活动受到限制的愤怒。中国却否认在新疆有侵犯人权的做法。2014年，法院判处中国最著名的维族人权捍卫者、中央民族大学经济学副教授伊力哈木（Ilham Tohti）无期徒刑。</p>
 
 </p>
 <p>
