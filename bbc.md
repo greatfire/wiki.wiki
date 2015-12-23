@@ -53,6 +53,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151222_china_labour_arrest" target="bbc-mirror">中国逮捕一批工运人士“禁止接触律师”</a>
+</h2>
+<p>中国官媒证实警方逮捕7名工运人士消息。警方以“国家安全”名义拒绝被捕人接触律师。</p>
+<p>
+	<small> ============== 12小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151222_china_labour_arrest" target="bbc-mirror">中国逮捕一批工运人士“禁止请律师”</a>
 </h2>
 <p>中国官媒证实警方逮捕7名工运人士消息。警方以“国家安全”名义拒绝被捕人接触律师。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151222_us_san_francisco_shrimp_boy_trial" target="bbc-mirror">美国旧金山华人黑帮案：周国祥指执法人员多次骚扰</a>
 </h2>
 <p>美国旧金山华人黑帮前头目周国祥再次出庭受审，承认过往曾经犯罪。不过，他称自己希望改过自新寻找正当工作，却被执法人员多次骚扰。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151222_china_shenzhen_landslide" target="bbc-mirror">深圳滑坡事件：救援人员发现首具遗体</a>
-</h2>
-<p>广东深圳光明新区堆土垮塌事故搜救工作进入第三天，救援人员发现了第一具遗体。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
