@@ -21,13 +21,13 @@
 </h2>
 <p>澳大利亚南部城市阿德莱德遭遇极端炎热天气，当地的考拉熊也被拍摄到在排水道喝水解渴。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151223_johnny_depp_overpaid" target="bbc-mirror">《福布斯》：约翰尼·德普是2015年“最物非所值”男星</a>
 </h2>
 <p>约翰尼•德普（Johnny Depp）被《福布斯》（Forbes）杂志点名为2015年好莱坞“投资报酬率最低”男明星。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_syria_russia_air_strike" target="bbc-mirror">叙利亚战争：俄军空袭“已杀害200平民”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>日本海上保安厅发现一艘中国海警船在钓鱼岛周边日本领海外侧毗连区航行，船上配备疑似机关炮的装置。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151222_iraq_ramadi_enter" target="bbc-mirror">伊拉克政府军“进入拉马迪市中心”</a>
 </h2>
