@@ -69,7 +69,7 @@
 </h2>
 <p>伊拉克政府军宣称从“伊斯兰国”手中夺回5月份失守的中部重镇拉马迪大部城区。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151222_eu_china_pu_rights" target="bbc-mirror">维权律师浦志强获刑 欧盟要求立刻释放</a>
 </h2>
