@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_us_uk_muslim_barred" target="bbc-mirror">美拒绝英穆斯林入境 英议员促首相府调查</a>
+</h2>
+<p>英国一穆斯林家庭打算飞往美国洛杉矶度假，但出发之际，美国却拒绝其入境，英国工党议员要求首相卡梅伦调查此事。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151223_uk_immigration_residency" target="bbc-mirror">英国新规： 移民入籍后须及时上交永居卡</a>
 </h2>
 <p>英国内政部官方网站公布移民新规定，移民成功入籍英国后，永居卡必须在5日之内寄回内政部，否则将面临1000英镑罚款。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151222_china_shenzhen_landslide_body" target="bbc-mirror">深圳堆填区倾泻：掘出第二具遇难者遗体</a>
 </h2>
 <p>深圳堆填区倾泻事故，救援人员周二晚再发现一具遇难者的遗体，身份有待确认，至今证实两人死亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151222_us_china_terror_law" target="bbc-mirror">美国“严重关注”中国将通过反恐法</a>
-</h2>
-<p>美国对中国年前将通过的反恐法表示“严重关注”，指其进一步限制言论、集会和宗教自由。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
