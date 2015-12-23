@@ -21,13 +21,13 @@
 </h2>
 <p>澳大利亚南部城市阿德莱德遭遇极端炎热天气，当地的考拉熊也被拍摄到在排水道喝水解渴。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151223_johnny_depp_overpaid" target="bbc-mirror">《福布斯》：约翰尼·德普是2015年“最物非所值”男星</a>
 </h2>
 <p>约翰尼•德普（Johnny Depp）被《福布斯》（Forbes）杂志点名为2015年好莱坞“投资报酬率最低”男明星。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_syria_russia_air_strike" target="bbc-mirror">叙利亚战争：俄军空袭“已杀害200平民”</a>
 </h2>
