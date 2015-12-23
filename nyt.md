@@ -140,7 +140,7 @@
 </h2>
 <p>切尔西在Twitter上写道：“夏洛特要做姐姐了！”希拉里和丈夫克林顿迅速留言道贺。因其意见为母亲希拉里所信任，35岁的切尔西·克林顿日益成为人们关注的焦点。                    Cindy Ord/Getty Images North America                    切尔西·克林顿与丈夫马克·梅兹文斯基。                                                            切尔西·克林顿发布推文称：“ 明年夏天，夏洛特要做姐姐了！在这个节日里，我非常感激。”                       ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151222/c22obama/" target="nyt-mirror">奥巴马批评特朗普利用工薪阶层焦虑造势</a>
 </h2>
