@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_us_obama_asean" target="bbc-mirror">奥巴马邀请东盟领导人明年在美举行峰会</a>
+</h2>
+<p>东盟国家领导人接受了美国总统奥巴马的邀请，参加明年初在加利福尼亚的度假地举行的峰会。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_france_beheading_prisoner" target="bbc-mirror">法国斩首袭击：凶手监狱内自杀身亡</a>
 </h2>
 <p>今年6月在法国里昂杀死老板并把对方斩首拍照的法国男子萨尔希在被单独囚禁的牢房内上吊自杀身亡。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151223_johnny_depp_overpaid" target="bbc-mirror">《福布斯》：约翰尼·德普是2015年“最物非所值”男星</a>
 </h2>
 <p>约翰尼•德普（Johnny Depp）被《福布斯》（Forbes）杂志点名为2015年好莱坞“投资报酬率最低”男明星。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_syria_russia_air_strike" target="bbc-mirror">叙利亚战争：俄军空袭“已杀害200平民”</a>
-</h2>
-<p>国际特赦组织一份报告引述目击者和社会活动人士指，已有至少200个平民在俄罗斯空袭叙利亚行动中身亡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
