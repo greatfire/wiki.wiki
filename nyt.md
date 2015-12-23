@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151224/c24china/" target="nyt-mirror">深圳滑坡事故背后的农民工之殇</a>
+</h2>
+<p>深圳80%的人口由外来打工者组成，他们也是周日滑坡事故最主要的受害群体。生存压力迫使他们背井离乡，如今却不得不面临死亡、失去亲人和失业的命运。                Jin Liangkuai/Xinhua, via Associated Press                中国深圳，一位幸存者于周三早间在滑坡现场被营救。                                    China Network, via Reuters                    深圳滑坡现场，这名黄衣女子的多位亲人在事故中失踪。                    中国深圳...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20151224/cc24collegeintvu/" target="nyt-mirror">留学美国之路又添一关：第三方面试</a>
 </h2>
 <p>近几年，越来越多的美国大学和高中开始增加第三方面试考核中国申请人，提供这种服务的创业企业也飞速成长。申请人有了展现自己的新平台，但同时面临新的压力和挑战。                Shiho Fukada for The New York Times                2014年，北京的一场教育展。                                    Courtesy of InitialView                    本月，一位来自北京的高三学生在初鉴的办公室面试。                    如果不是因为一个面试视频，19岁的燕...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151222/c22shenzhen/" target="nyt-mirror">深圳奇迹背后的残酷主题</a>
 </h2>
 <p>深圳从一个小渔村飞速变为中国的现代化大都市，这种爆炸式的增长堪称奇迹，但拥挤、腐败、污染和问责等问题也在积累。周日的山体滑坡可能就是施工渣土违规堆积引发的。                Sim Chi Yin for The New York Times                全球各地销售的消费电子产品，绝大多数都是在中国南部广东省的深圳及其周边地区组装的。                1979年中国实行对外开放政策，将资本主义和外国投资引入中国时，时任中共领导人邓小平选择了从深圳开始试点。深圳位于珠三角地区，靠近香港，当时是一个贫困的村落。如今的深圳——这个名字的大致意思是“深的...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151222/t22stories/" target="nyt-mirror">2015年，50篇最耐读的新闻故事</a>
-</h2>
-<p>这一年的热点新闻涵盖了恐怖主义、种族问题和科技创新，但也有那些让我们久久难忘的人性故事。高居榜首的文章，读者阅读总时长接近了90万小时。                    Stuart Bradford                                                            Photo illustration by Andrew B. Myers. Prop stylist: Sonia Rentsch.                                                            Ruth Frems...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
