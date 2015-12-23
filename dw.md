@@ -17,6 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HS8y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">失联国泰君安证券董事会主席现身</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）国泰君安董事会主席阎峰失联时，正值北京针对金融部门掀起反腐运动期间。</p>
+<p>
+该公司在给香港证交所的一份声明中称，阎峰将于周三恢复履行董事长职务。声明中说，阎博士失联期间以个人身份协助内地有关部门进行调查，其本人和公司均不是调查对象。国泰君安曾于上月向香港股票交易所递交声明，称他们无法与阎峰取得联系。</p>
+<p>
+在香港上市的国泰君安是中国最大的证券公司之一，失联的消息传出后股价暴跌。阎峰再次现身使得周三早上公司股票大涨6.9%，股价达到2.79港元。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18936100/18559653" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18559653_404,00.jpg" alt="China Börse in Hangzhou" title="今年六月中国股市全线暴跌"></a>
+<p>今年六月中国股市全线暴跌</p>
+</div> <p>
+阎峰长达一个月的失联期间，正值中国大力整顿金融市场。这也是中国在今年夏季震撼全球的股灾之后，所开展的广泛反腐运动的一部分。自中国国家主席习近平2013年上台以来大力整治官场，而一些专家则将其看作是政治清洗。</p>
+<p>
+今年11月中国国家媒体报道说，中国证监会副主席姚刚因"严重违纪"正在接受调查，而这通常也是一种委婉的表达方式。在股灾出现的压力下，10月份中国反腐部门表示，将扩大对主要金融机构的检查。</p>
+<p>
+经历一年内暴涨150%后，上海股市6月份陷入混乱。尽管当局进行了大规模干预，但是几周内仍然狂跌了40%。</p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HS8M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大赦国际：俄罗斯在叙投掷集束炸弹</a>
 </h2>
 <p>
@@ -40,7 +67,7 @@
 大赦国际表示，为撰写该报告，该组织询问了目击者并且对照片和视频进行了评估。俄罗斯称其在叙利亚打击"伊斯兰国"恐怖组织，但西方指责莫斯科以此作为幌子，有针对性地打击叙利亚总统阿萨德的反对者，以帮助阿萨德维持政权。</p>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HS34?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日称争议岛屿附近发现中国武装海巡船</a>
 </h2>
@@ -838,61 +865,6 @@ rechts
 <p>
 "随着IMF的改革，中国的投票权将从3.8%增加至6%，从而成为继日本和美国之后，IMF的第三个股东。印度的影响力也从2.3%增加至2.6%。而由于欧洲等国在世界经济中的重要性下降，其影响力势必有所减少。德国的份额占比将从5.8%降至5.3%。"<br><br><br></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HRE0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国将迅速重返逐一审核难民机制</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国联邦内政部表示将重新实施由各州内政部提出的对叙利亚难民逐个审核的机制。该部发言人在柏林表示，近期内启动该机制，但他没有说明具体日期。目前筹备工作已经开始。过去一年来，对来自叙利亚的难民申请者实施简化登记手续，他们只需在表格上说明出逃原因。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%BA%AB%E4%BB%BD%E8%AF%81%E4%BB%B6%E7%9C%9F%E5%81%87%E9%9A%BE%E8%BE%A8-is%E6%88%96%E6%8B%A5%E6%9C%89%E4%B8%87%E6%9C%AC%E7%9C%9F%E6%8A%A4%E7%85%A7/a-18930395" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">身份证件真假难辨 IS或拥有万本真护照</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国《周日世界报》报道，"伊斯兰国"(IS)手中或有万本真的空白护照。他们在叙利亚一些城市占领了政府部门，不仅拿走多本空白护照并且也拿走了印制身份证件的设备。在黑市上卖这种"真的伪造护照"也是IS的收入来源之一。 (20.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%A8%E7%90%83%E9%9A%BE%E6%B0%91%E4%BA%BA%E6%95%B0%E5%88%9B%E6%96%B0%E9%AB%98/a-18929453" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">全球难民人数创新高</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>根据联合国最新公布的数据，今年全球各地的难民人数达到了历史最高峰，联合国难民署本周五公布的数字显示，2015年，有超过6000万人因为逃避贫穷或战火背井离乡。 (19.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%A8%E7%90%83%E9%9A%BE%E6%B0%91%E4%BA%BA%E6%95%B0%E5%88%9B%E6%96%B0%E9%AB%98/a-18929453" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">全球难民人数创新高</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>根据联合国最新公布的数据，今年全球各地的难民人数达到了历史最高峰，联合国难民署本周五公布的数字显示，2015年，有超过6000万人因为逃避贫穷或战火背井离乡。 (19.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-德国联邦议院内政委员会主席赫韦林（Ansgar Heveling）对媒体表示，在恐怖组织"伊斯兰国"用假护照做生意的背景下，大联合政府的政治家们就迅速达成以上决议表达了一致。他说，"我们需要在欧洲建立起快速、完整的难民登记系统。如果身份文件不完整，还可以通过与难民申请者面对面的对话发现疑点。"</p>
-<p>
-<b>急需查清假护照号码</b></p>
-<p>
-社民党内政专家利施卡（Burkhard Lischka）表示，如果有关"伊斯兰国"窃取数万本叙利亚护照以及拿到护照印刷机的媒体报道属实，那么德国也面临了严重的安全隐患。他说，欧盟情报与安全系统目前的中心任务是，查清假护照的号码。利施卡也同样要求，入境德国的所有叙利亚人必须逐一查清身份。</p>
-<p>
-《星期日世界报》报道，"伊斯兰国"在叙利亚、伊拉克和利比亚窃取了数万本护照，其中包括空白护照，以及搞到了印制护照的机器。欧盟边境保护局Frontex因此发出了安全受到威胁的警告。</p>
-<p>
-联邦内政部通报，今年各州遣返的难民人数同比增加了近一倍，即截止到今年11月底，已有18363人被遣送回乡；而去年整个一年只有10884人被遣返。不过，两年的难民基数不同，今年截止到上月底，共有42万5千人在德国申请避难，而2014年这个数字只是20万零2千。而各州登记的难民人数已超过100万。</p>
-<p>
-北威州是德国遣送难民最多的一州（3854），接下来是巴伐利亚州（3643），巴符州遣送难民同比翻了一倍，而黑森州则提高了3倍。不来梅市遣返难民最少的城市。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
