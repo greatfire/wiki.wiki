@@ -17,17 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_france_beheading_prisoner" target="bbc-mirror">法国斩首袭击：凶手监狱内自杀身亡</a>
+</h2>
+<p>今年6月在法国里昂杀死老板并把对方斩首拍照的法国男子萨尔希在被单独囚禁的牢房内上吊自杀身亡。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_software_prison_term" target="bbc-mirror">电脑软件出错 美国逾三千囚犯提前获释</a>
+</h2>
+<p>美国华盛顿州州长表示，由于电脑软件出错，在过去13年期间，共计有3200名犯人从州立监狱提前获释。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_us_uk_muslim_barred" target="bbc-mirror">美拒绝英穆斯林入境 英议员促首相府调查</a>
 </h2>
 <p>英国一穆斯林家庭打算飞往美国洛杉矶度假，但出发之际，美国却拒绝其入境，英国工党议员要求首相卡梅伦调查此事。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_us_uk_muslim_barred" target="bbc-mirror">穆斯林入境美国遭拒 英议员促首相府调查</a>
 </h2>
 <p>英国一穆斯林家庭打算飞往美国洛杉矶度假，但出发之际，美国却拒绝其入境，英国工党议员要求首相卡梅伦调查此事。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151223_uk_immigration_residency" target="bbc-mirror">英国新规： 移民入籍后须及时上交永居卡</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_syria_russia_air_strike" target="bbc-mirror">叙利亚战争：俄军空袭“已杀害200平民”</a>
 </h2>
 <p>国际特赦组织一份报告引述目击者和社会活动人士指，已有至少200个平民在俄罗斯空袭叙利亚行动中身亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_australia_koala_drinking" target="bbc-mirror">澳大利亚考拉熊在排水道喝水抗酷暑</a>
-</h2>
-<p>澳大利亚南部城市阿德莱德遭遇极端炎热天气，当地的考拉熊也被拍摄到在排水道喝水解渴。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151223_china_shenzhen_landslide" target="bbc-mirror">中国深圳滑坡倾泻：首名幸存者获救</a>
-</h2>
-<p>中国深圳堆土滑坡事故搜救工作进入第四天，救援人员救出了首名幸存者，证实遇难人数则增至三人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
