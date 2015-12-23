@@ -33,7 +33,7 @@
 </h2>
 <p>美国对中国年前将通过的反恐法表示“严重关注”，指其进一步限制言论、集会和宗教自由。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151222_japan_china_ship" target="bbc-mirror">日媒：中国海警船巡钓岛 配备疑似机关炮</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>对于中国维权律师浦志强被判刑，欧盟表示，这项判决违反言论自由与中国的国际人权义务，要求中国当局立即释放浦志强。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151222_china_labour_arrest" target="bbc-mirror">中国逮捕一批工运人士“禁止请律师”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>国际移民组织说，周一（21日）是进入欧洲难民人数突破100万大关的日子，共有1,006,000难民抵达欧洲。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/12/151222_apple_uk_bill" target="bbc-mirror">苹果就英国调查权力法律草案提出关注</a>
 </h2>
