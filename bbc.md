@@ -21,13 +21,13 @@
 </h2>
 <p>英国一穆斯林家庭打算飞往美国洛杉矶度假，但出发之际，美国却拒绝其入境，英国工党议员要求首相卡梅伦调查此事。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_us_uk_muslim_barred" target="bbc-mirror">穆斯林入境美国遭拒 英议员促首相府调查</a>
 </h2>
 <p>英国一穆斯林家庭打算飞往美国洛杉矶度假，但出发之际，美国却拒绝其入境，英国工党议员要求首相卡梅伦调查此事。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151223_uk_immigration_residency" target="bbc-mirror">英国新规： 移民入籍后须及时上交永居卡</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>广东七名基层工运人士证实被拘后，被中共《人民日报》点名有份资助被捕人员的团体批评“未审先判”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151223_china_rights_lawyer_reax" target="bbc-mirror">英美关切浦志强缓刑　促中国撤销有罪判决</a>
 </h2>
