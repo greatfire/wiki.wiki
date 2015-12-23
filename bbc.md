@@ -21,13 +21,13 @@
 </h2>
 <p>英国一穆斯林家庭打算飞往美国洛杉矶度假，但出发之际，美国却拒绝其入境，英国工党议员要求首相卡梅伦调查此事。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_us_uk_muslim_barred" target="bbc-mirror">穆斯林入境美国遭拒 英议员促首相府调查</a>
 </h2>
 <p>英国一穆斯林家庭打算飞往美国洛杉矶度假，但出发之际，美国却拒绝其入境，英国工党议员要求首相卡梅伦调查此事。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151223_uk_immigration_residency" target="bbc-mirror">英国新规： 移民入籍后须及时上交永居卡</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>中国维权律师浦志强煽动民族仇恨案一审判处三年监禁，缓刑三年，英国与美国对此表达关切。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151223_china_smog_continue" target="bbc-mirror">北京解除红色预警后多地污染持续</a>
 </h2>
