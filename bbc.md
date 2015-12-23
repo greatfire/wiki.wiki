@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_sangin_afghanistan_taliban" target="bbc-mirror">阿富汗形势恶化 塔利班几乎占领桑金</a>
+</h2>
+<p>阿富汗南部传来的报道说，经过多天激战，在赫尔曼德省的桑金地区现在几乎完全被塔利班控制。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_us_obama_asean" target="bbc-mirror">奥巴马邀请东盟领导人明年在美举行峰会</a>
 </h2>
 <p>东盟国家领导人接受了美国总统奥巴马的邀请，参加明年初在加利福尼亚的度假地举行的峰会。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>前石油大亨米凯尔·霍多尔科夫斯基对BBC表示，俄罗斯当局对他发出的国际通缉令意味着，他与当局达成的妥协已经不复存在。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151223_taiwan_china" target="bbc-mirror">蔡英文提两岸政策三原则遭朱立伦反击</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151223_vid_australia_koala_drinking" target="bbc-mirror">视频：阿德莱德酷暑难耐考拉猛喝地沟水</a>
 </h2>
 <p>澳大利亚南部城市阿德莱德遭遇极端炎热天气，当地的考拉熊也被拍摄到在排水道喝水解渴。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151223_johnny_depp_overpaid" target="bbc-mirror">《福布斯》：约翰尼·德普是2015年“最物非所值”男星</a>
-</h2>
-<p>约翰尼•德普（Johnny Depp）被《福布斯》（Forbes）杂志点名为2015年好莱坞“投资报酬率最低”男明星。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
