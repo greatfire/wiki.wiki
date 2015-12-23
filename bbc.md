@@ -21,7 +21,7 @@
 </h2>
 <p>中国深圳堆土滑坡事故搜救工作进入第四天，救援人员救出了首名幸存者，证实遇难人数则增至三人。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151222_china_shenzhen_landslide_body" target="bbc-mirror">深圳堆填区倾泻：掘出第二具遇难者遗体</a>
 </h2>
