@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_gauthier_china_visa" target="bbc-mirror">一法国驻华记者可能被迫离开中国</a>
+</h2>
+<p>一名法国驻中国记者可能被迫步半岛电视台记者因为报道方面的原因，不获续批签证而要离开中国的后尘。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_us_iran_hostage_restitution" target="bbc-mirror">美国将向伊朗大使馆扣留事件美国人质赔偿</a>
+</h2>
+<p>1979年伊朗人质事件的美国人质在可怖遭遇过后36年，将可获得赔偿。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151224_vid_china_security_warning" target="bbc-mirror">视频：圣诞节北京三里屯加强保安</a>
 </h2>
 <p>中国北京警方宣布在圣诞节期间启动黄色等级预警；英美等国大使馆针对三里屯发布安全警示。BBC记者史蒂芬·埃文斯报道。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_china_security_warning" target="bbc-mirror">北京在圣诞期间启动黄色安全预警</a>
 </h2>
 <p>北京警方圣诞节期间启动黄色等级预警；美英驻华使馆称北京三里屯地区可能出现针对西方人士的威胁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_xmas_dinners_world" target="bbc-mirror">节日奉献：全球圣诞大餐汇览</a>
-</h2>
-<p>从欧美火鸡、烤鱼到中南美咸粽子，BBC中文网圣诞夜为您介绍全球各地节日风味菜。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151224_wanke_baoneng_takeover" target="bbc-mirror">中国最大房地产商控制权争夺达成妥协</a>
-</h2>
-<p>中国房地产巨头万科发布声明“欢迎安邦保险成为重要股东”，从上周开始发酵的万科股票被“暴力”增持一事的利益相关方初步形成了妥协格局。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
