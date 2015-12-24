@@ -87,13 +87,13 @@
 </h2>
 <p>俄罗斯总统普京在克里姆林宫设私宴招待来访的印度总理莫迪。莫迪在社交媒体上说他同普京的交谈“富有成效”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151224_uk_cameron_xmas_christian_values" target="bbc-mirror">英国首相圣诞讲话呼吁深思基督教价值观</a>
 </h2>
 <p>英国首相卡梅伦今年圣诞讲话有别以往“政治正确”淡化宗教惯例，高调呼吁民众深思基督教价值观。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_japan_defense" target="bbc-mirror">日本明年防卫预算首次超过5万亿日元</a>
 </h2>
