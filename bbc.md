@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_stephon_marbury_china_green_card" target="bbc-mirror">前NBA球员马布里圣诞节将获中国绿卡</a>
+</h2>
+<p>中国职业篮球联赛征战五年的美国人斯蒂芬·马布里预计将在圣诞节当日获得“外国人永久居留证”，成为CBA史上第一个获中国绿卡的现役外援。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_china_hongkong_politics" target="bbc-mirror">梁振英北上述职靠边坐　座位安排惹争议</a>
 </h2>
 <p>香港行政长官梁振英前往北京向领导人述职，一改以往坐位安排，领导人坐在长桌的主席位置，梁振英靠边坐，在香港政坛跟媒体引起不少反应。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>中国深圳光明新区堆土滑坡事件进入第五天，救援人员之前一晚又探测到生命迹象，但至今只有一人生还。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_china_media_boss_sentenced" target="bbc-mirror">21世纪报系总编沈颢获刑 中国网媒跟通稿</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>阿富汗南部传来的报道说，经过多天激战，在赫尔曼德省的桑金地区现在几乎完全被塔利班控制。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_us_obama_asean" target="bbc-mirror">奥巴马邀请东盟领导人明年在美举行峰会</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151223_chenshuibian_children_not_guilty" target="bbc-mirror">涉及国务机要费案 陈水扁子女获不起诉</a>
 </h2>
 <p>台北地检署宣布国务机要费案调查结果：前总统陈水扁的儿子陈致中、女儿陈幸妤、女婿赵建铭三人罪证不足，检察官为不起诉处分。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/12/151223_china_westen_publicopions" target="bbc-mirror">透视中国：中西舆论有差距而无针锋相对</a>
-</h2>
-<p>能说明中国官方立场与西方舆论差距的莫过于蒲志强案：中国的罪犯成了西方的英雄。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
