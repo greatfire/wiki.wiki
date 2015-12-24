@@ -39,7 +39,7 @@
 </h2>
 <p>北京警方圣诞节期间启动黄色等级预警；美英驻华使馆称北京三里屯地区可能出现针对西方人士的威胁。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_xmas_dinners_world" target="bbc-mirror">节日奉献：全球圣诞大餐汇览</a>
 </h2>
