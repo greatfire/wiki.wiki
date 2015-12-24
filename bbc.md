@@ -33,13 +33,13 @@
 </h2>
 <p>今年6月在法国里昂杀死老板并把对方斩首拍照的法国男子萨尔希在被单独囚禁的牢房内上吊自杀身亡。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_software_prison_term" target="bbc-mirror">电脑软件出错 美国逾三千囚犯提前获释</a>
 </h2>
 <p>美国华盛顿州州长表示，由于电脑软件出错，在过去13年期间，共计有3200名犯人从州立监狱提前获释。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_us_uk_muslim_barred" target="bbc-mirror">美拒绝英穆斯林入境 英议员促首相府调查</a>
 </h2>
