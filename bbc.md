@@ -57,7 +57,7 @@
 </h2>
 <p>美国华盛顿州州长表示，由于电脑软件出错，在过去13年期间，共计有3200名犯人从州立监狱提前获释。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_us_uk_muslim_barred" target="bbc-mirror">美拒绝英穆斯林入境 英议员促首相府调查</a>
 </h2>
