@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_figueredo_fifa" target="bbc-mirror">国际足联前副主席引渡回乌拉圭受审</a>
+</h2>
+<p>国际足联前副主席尤金尼奥·费格雷多抵达家乡乌拉圭。他将受到有关涉嫌大规模腐败的起诉。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_russia_india_nuclear" target="bbc-mirror">俄罗斯将在印度兴建六座核电站</a>
+</h2>
+<p>俄罗斯总统普京宣布俄罗斯将于未来二十年在印度兴建六座核电站。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_japan_syria" target="bbc-mirror">日本记者在叙利亚被劫持并受到死亡威胁</a>
 </h2>
 <p>日本表示正在调查报道所说的日本自由记者在叙利亚被劫持并且受到死亡威胁的消息。</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>比利时警方在日前的一次突击行动中捕获有一名巴黎袭击嫌疑人，追捕行动继续。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151224_england_toddler_999" target="bbc-mirror">英国三岁女孩冷静报警救母获颁英勇奖</a>
 </h2>
@@ -93,7 +105,7 @@
 </h2>
 <p>沙特南部吉赞医院周四凌晨发生大火，造成至少25人死亡，超过100人受伤。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_china_security_warning" target="bbc-mirror">多个外国驻京使馆警告圣诞期间三里屯安全</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>中国职业篮球联赛征战五年的美国人斯蒂芬·马布里预计将在圣诞节当日获得“外国人永久居留证”，成为CBA史上第一个获中国绿卡的现役外援。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_china_hongkong_politics" target="bbc-mirror">梁振英北上述职靠边坐　座位安排惹争议</a>
-</h2>
-<p>香港行政长官梁振英前往北京向领导人述职，一改以往坐位安排，领导人坐在长桌的主席位置，梁振英靠边坐，在香港政坛跟媒体引起不少反应。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_china_shenzhen_landslide" target="bbc-mirror">中国深圳滑坡倾泻第五天：又探得生命迹象</a>
-</h2>
-<p>中国深圳光明新区堆土滑坡事件进入第五天，救援人员之前一晚又探测到生命迹象，但至今只有一人生还。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
