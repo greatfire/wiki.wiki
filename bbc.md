@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_japan_defense" target="bbc-mirror">日本明年防卫预算首次超过5万亿日元</a>
+</h2>
+<p>日本2016年防卫开支同比增加1.5%，约413亿美元规模，用于加强岛屿防卫和引进“鱼鹰”、机动战车等先进军备。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151224_gal_christmas_decorations" target="bbc-mirror">图辑：2015年两岸三地伦敦圣诞装饰</a>
+</h2>
+<p>2015年圣诞节，两岸三地摆设圣诞布置。BBC所在的英国更是充满圣诞气氛。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_saudi_hospital_fire" target="bbc-mirror">沙特南部医院大火 25人丧生</a>
 </h2>
 <p>沙特南部吉赞医院周四凌晨发生大火，造成至少25人死亡，超过100人受伤。</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>中国职业篮球联赛征战五年的美国人斯蒂芬·马布里预计将在圣诞节当日获得“外国人永久居留证”，成为CBA史上第一个获中国绿卡的现役外援。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_china_hongkong_politics" target="bbc-mirror">梁振英北上述职靠边坐　座位安排惹争议</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151223_shenzhen_landslide_rescue" target="bbc-mirror">深圳滑坡救援 应对受损天然气管道</a>
 </h2>
 <p>深圳滑坡事故救援第四天，找到一名生还者，另外已经发现4具遗体，76人仍然失踪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_khodorkovsky_warrant" target="bbc-mirror">俄罗斯法院通缉流亡前石油大亨</a>
-</h2>
-<p>俄罗斯法院下令逮捕前俄罗斯石油大亨米凯尔·霍多尔科夫斯基，并且发出国际通缉令。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151223_chenshuibian_children_not_guilty" target="bbc-mirror">涉及国务机要费案 陈水扁子女获不起诉</a>
-</h2>
-<p>台北地检署宣布国务机要费案调查结果：前总统陈水扁的儿子陈致中、女儿陈幸妤、女婿赵建铭三人罪证不足，检察官为不起诉处分。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
