@@ -27,7 +27,7 @@
 </h2>
 <p>日本2016年防卫开支同比增加1.5%，约413亿美元规模，用于加强岛屿防卫和引进“鱼鹰”、机动战车等先进军备。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/12/151224_viewpoint_china_pu_zhiqiang_politics" target="bbc-mirror">观点：浦志强案判决的政治解读</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国职业篮球联赛征战五年的美国人斯蒂芬·马布里预计将在圣诞节当日获得“外国人永久居留证”，成为CBA史上第一个获中国绿卡的现役外援。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_china_hongkong_politics" target="bbc-mirror">梁振英北上述职靠边坐　座位安排惹争议</a>
 </h2>
