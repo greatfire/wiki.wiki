@@ -17,6 +17,99 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HTMP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">圣诞前夕：美使馆发警报 北京提升安全预警</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周四（12月24日），至少四个国家的驻华使馆不同寻常地发出了安全警告，提醒本国在华公民注意安全。美国使馆在警告中表示，"接到信息称圣诞节当日或前后在北京三里屯地区可能出现针对西方人士的威胁。强烈建议美国公民保持高度警惕。美国使馆已对美国政府人员发布了相同建议。"</p>
+<p>
+位于北京东直门附近的三里屯为驻华使馆人员聚集地，此外也是著名酒吧区。</p>
+<p>
+法国大使馆、英国外交部和澳大利亚外交部均发出类似警告，但都没有作出进一步阐释。</p>
+<p>
+路透社报道称，中国外交部发言人洪磊周四表示，已经了解相关报道，并称中国政府重视在华外国人的安全问题。但中国外交部官方网页公布的12月24日发言人例行记者会文稿中并没有相关内容。</p>
+<p>
+<b>三里屯现持枪警员</b></p>
+<p>
+与此同时，北京公安局通过其微博帐号"平安北京"宣布启动黄色安全预警机制，表示将"全力做好各项安保工作，确保社会面秩序良好"。 其中还特别提到东城、西城和朝阳区的安保措施。其中提到"三里屯派出所对辖区酒吧消防设施及安全通道进行安全检查，对不符合要求的酒吧责令整改。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18940777/18940778" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18940778_401,00.jpg" alt="China Sanlitun Peking Weihnachten Polizei "></a>
+
+</div>
+<p>媒体报道称，三里屯附近街区有武装警员巡逻，甚至有防暴车辆驻守重要路口。</p>
+<p>
+据称，北京警方的预警分为4个等级，分别为红色、橙色、黄色、绿色等级，红色为最高级别，绿色为正常级别。在重要节假日期间，中国警方时常启动黄色安全预警机制。</p>
+<p>
+虽然三里屯酒吧区时有争执斗殴事件发生，但一般而言，北京整体治安情况较好。今年8月曾有一次意外事件发生：一名袭击者在该处持刀砍杀一名法国男子及其中国籍新婚妻子，后者伤重身亡。</p>
+<p>
+除了恐怖袭击、刑事犯罪等问题之外，中国警方在假日期间面临的另一挑战是大规模人群聚集。去年新年夜，上海外滩发生严重踩踏事件，造成36人死亡。警方处置不当被视为酿成悲剧的重要原因之一。</p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HSiS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">深圳垮塌事故4天前，益相龙曾被要求停工</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据路透社周四的一份报道，深圳市益相龙投资发展有限公司，即对深圳垮塌受纳场负有管理责任的公司，曾在事故发生前4天被政府委托的顾问公司要求停工，原因是对安全的忧虑。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B7%B1%E5%9C%B3%E6%BB%91%E5%9D%A1%E4%BA%8B%E6%95%85%E8%AD%A6%E6%96%B9%E5%BC%80%E5%A7%8B%E8%B0%83%E6%9F%A5/a-18934125" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">深圳滑坡事故警方开始调查</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>深圳渣土滑坡严重事故发生两天后，找到幸存者的希望已经非常渺茫。周二早晨，救援人员发现一具遇难者遗体。有报道称，涉事公司一名副总被警方带走。 (22.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B7%B1%E5%9C%B3%E5%91%A8%E6%97%A5%E5%B1%B1%E4%BD%93%E6%BB%91%E5%9D%A1-%E5%A4%9A%E4%BA%BA%E5%A4%B1%E8%81%94/a-18930446" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">深圳周日山体滑坡 多人失联</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>深圳周日发生山体滑波，造成多幢楼房倒塌。截至目前，失联人员总数已经上升到91名。《南方日报》指出，事故原因疑为附近的渣土受纳场违规作业。事件引起网民热议，有人发出"人祸难挡"的评论。
+(21.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%BB%91%E5%9D%A1%E7%81%BE%E9%9A%BE%E9%A6%96%E5%90%8D%E5%B9%B8%E5%AD%98%E8%80%85%E8%8E%B7%E6%95%91-%E6%B6%89%E4%BA%8B%E4%BC%81%E4%B8%9A%E9%81%AD%E6%9F%A5/a-18935722" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">滑坡灾难：首名幸存者获救 涉事企业遭查</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国媒体报道称，在深圳滑坡灾难发生三天之后，救援人员成功营救一名幸存者，找到4名遇难者尸体。与此同时，涉及滑坡事件企业的一名副总被调查人员带走。 (23.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+在周日发生的严重滑坡事故中，截至到目前已有两人被证实死亡，70余人仍在失联。</p>
+<p>
+这一人为事故不禁让人对中国工业安全标准以及监督的可靠性提出质疑。周二，警方搜查了益相龙投资发展有限公司的办公室。</p>
+<p>
+建星项目管理顾问有限公司的副总裁卞玉祥（音）电话告诉路透社，该公司受深圳市委托监督全市的工程项目。建星先是建议益相龙公司停止所有工作，在接下来的数月里又不断要求益相龙停止营业。卞玉祥还说，建星呈报了与政府投资项目有关的建筑垃圾受纳场的5 大问题，并对其质量监督提出质疑；益相龙没有对建筑项目周围的地况坡度等进行测量测试，也没有遵守其他安全标准如戴安全帽。</p>
+<p>
+卞玉祥说，在12月16日举行的一次议会上，建星还在呼吁益相龙必须停止所有运营项目。该次会议有光明新区城市管理办公室的官员等到场。"所有参加会议的人都赞同这项建议。"他还补充说，这样益相龙必须停止工作；而建星本身则不具备勒令益相龙停工的权力。</p>
+<p>
+"我的责任是向光明城市管理办公室呈报我所发现的问题。发号指令的事则由城市管理办公室来做。"</p>
+<p>
+路透社电话联络了益相龙公司、光明新区城市管理办公室等，但都无人接听电话。</p>
+<p>
+据新华社之前的报道，发生事故的淤泥受纳场在被要求停工后仍营业多月，期间的收土费估计高达750万元。</p>
+
+</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HSiS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">深圳垮塌事故4天前，益相龙曾被勒令停工</a>
 </h2>
 <p>
@@ -802,99 +895,6 @@ rechts
 <p>
 据德新社报道，柏林洪堡大学的刑法教授马丁·海格尔（Martin Heger）表示，该诉讼以所谓的简化程序进行无须书面起诉，因此最高刑期只有一年。这样做的意义在于，对于那些事实清楚情节简单，不是那么复杂的案件进行快速判决，以此来减轻司法部门负担。海格尔认为，对于那些不那么严重的犯罪行为，通常快速做出司法反应比按部就班的严格审判更为重要。</p>
 
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HRlZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">黄之锋：做好进监狱的准备</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）19岁的黄之锋是香港雨伞运动年轻的代表人物。去年为时两个多月的雨伞运动旨在争取"真普选"，也让香港部分城区陷入瘫痪。作为学生领袖之一的黄之锋后来受到
-<a href="http://dw.com/zh/%E5%AD%A6%E6%B0%91%E6%80%9D%E6%BD%AE%E9%BB%84%E4%B9%8B%E9%94%8B%E8%A2%AB%E5%8A%A0%E6%8E%A7%E4%B8%A4%E7%BD%AA-%E5%91%A8%E4%BA%94%E4%B8%8A%E5%BA%AD/a-18676885">多重指控</a>
-。</p>
-<p>
-2014年6月，数十人在香港中联办前举行了小型示威，抗议中国国务院公布的《"一国两制"在香港特别行政区的实践白皮书》。黄之锋和另一名学生领袖罗冠聪以及社民运副主席黄浩铭、立法会议员陈伟业在抗议中焚烧了白皮书的大型自制道具。四人被控阻差办公罪，可判处两年徒刑。四人均没有认罪。</p>
-<p>
-本周二，四人的上述案子在裁判法院预审，该案将于明年5月再审。</p>
-<p>
-黄之锋本周二向法新社表示，他估计审理结果是对他判处监禁。"我愿意承担组织运动的责任"，他说。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18934649/17966888" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17966888_404,00.jpg" alt="Hongkong-Proteste" title="黄之锋是香港雨伞运动年轻的代表人物"></a>
-<p>黄之锋是香港雨伞运动年轻的代表人物</p>
-</div> 
-<p>
-黄之锋明年2月还将面临另一桩案子，也就是2014年9月26日香港学生强行进入政府建筑物案。这一行动引发大规模集会，两天后出现了警察用催泪弹驱散学生的一幕。</p>
-<p>
-黄之锋被控煽动及参与非法集会，可判处最高5年监禁。</p>
-<p>
-黄之锋说，他希望让人们看到，香港的活跃人士尽管受到政治迫害，但仍然坚持要为真普选和民主而斗争。但他也补充说，最好是不被判处监禁，因为这会影响他的学业。</p>
-<p>
-<b>判黄之锋入狱可能引起更大反弹</b></p>
-<p>
-香港大学教授、政治分析人士林和立认为，判黄之锋入狱会激起对当局更大的反弹。他说，北京希望对黄之锋加以严惩，对反抗北京价值观、中国价值观的人起到杀鸡儆猴的作用。"但是，如果他被判监禁，将对现政权产生很大的负面影响，因为许多年轻人都认为，黄之锋对他们参与政治起到了激励作用。"</p>
-<p>
-黄之锋面临的另一项指控涉及到旺角的一次抗议。该区是雨伞运动期间抗议活动最激烈的地方。</p>
-<p>
-香港1997年主权回归中国大陆后享有比内地更多的自由，但人们担心，北京对香港干预的加强正在蚕食香港的自由权利。</p>
-
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HRjo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">肯尼亚大巴遭袭 穆斯林保护基督徒</a>
-</h2>
-<p>
-<p>
-（德国之声中文王）周一，来自索马里的伊斯兰激进暴力组织"青年党"民兵（Al Shabab）在肯尼亚东北部向一辆大巴开枪。持枪者要求车内乘客按穆斯林和非穆斯林分开，但车内穆斯林拒绝接受这一命令，以此帮助了车内的基督徒没有被辨认出而免遭不幸。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%8D%E5%BE%97%E5%8F%91%E7%94%9F%E8%87%AA%E6%9D%80%E5%BC%8F%E8%A2%AD%E5%87%BB-%E5%8D%9A%E7%A7%91%E5%9C%A3%E5%9C%B0%E7%96%91%E4%B8%BA%E5%B9%95%E5%90%8E%E9%BB%91%E6%89%8B/a-18897259" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">乍得发生自杀式袭击 博科圣地疑为幕后黑手</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>极端势力在非洲也日益猖獗：乍得周六发生自杀式炸弹袭击事件。据猜测博科圣地应该为该袭击负责。该极端组织谋求在尼日利亚建立一个伊斯兰主义政权，并且已经与“伊斯兰国”结成盟友。 (05.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%B4%A2%E9%A9%AC%E9%87%8C%E7%88%86%E7%82%B8%E7%8E%B0%E5%9C%BA%E7%8B%BC%E8%97%89-%E4%B8%AD%E7%BE%8E%E5%BC%BA%E7%83%88%E8%B0%B4%E8%B4%A3/a-18608918" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">索马里爆炸现场狼藉 中美强烈谴责 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>国家媒体周一报道，中国外交部证实，中国驻索马里大使馆一名武警在索马里首都摩加迪沙发生的一起自杀式炸弹袭击中遇难。目击者称，现场"血肉横飞"，一片狼藉。 (27.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-袭击中有两人被打死，6人受伤。这辆大巴从肯尼亚首都内罗毕出发前往曼德拉，该市靠近索马里边境。在这一地区，"基地"组织的东非分支"青年党"民兵活动特别频繁。</p>
-<p>
-据乘客讲述，10名青年党民兵上车前，车上的穆斯林让基督徒换上伊斯兰服装。袭击者在车上要求穆斯林同非穆斯林分开，但遭到穆斯林乘客的拒绝。一名叫Abdi Mohamud Abdi的乘客对路透社说，"持枪民兵威胁说要向我们开枪，但我们还是拒绝了他们的要求，这样我们保护了兄弟姐妹们。最后袭击者只好放弃走开，但临走前威胁说还要回来。"</p>
-<p>
-肯尼亚内政部长尼凯瑟利（Joseph Nkaissery）说，乘客的勇敢行动"发出了重要的信息，即团结一致，我们都是肯尼亚人。"</p>
-<p>
-在之前的数次袭击中，青年党民兵对穆斯林和非穆斯林不加区别，格杀勿论。去年这条路上发生的一次屠杀行动中，28名非穆斯林惨遭杀害。</p>
-<p>
-从那以后，长途大巴由警察护卫开往目的地。但这辆被袭汽车为什么没有警方护卫，目前对此有很多说法，一种是说，警方车辆途中抛锚，另一种说法是大巴为避免检查走了另外一条路。</p>
-<p>
-一名当地警察告诉美联社，一名乘客骗袭击者说，警察的护卫马上就到，因此青年党民兵只好赶紧撤离汽车并让其开走。</p>
-<p>
-周一被打死的一名警察并非在执行任务中丧生，他搭车来到当地，不巧正赶上事件发生。</p>
-<p>
-青年党民兵已对肯尼亚实施过多次打击。他们要求肯尼亚退出非盟在索马里旨在打击伊斯兰民兵的战斗使命。</p>
 
 </p>
 <p>

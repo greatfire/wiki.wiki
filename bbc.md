@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151224_england_toddler_999" target="bbc-mirror">英国三岁女孩冷静报警救母获颁英勇奖</a>
+</h2>
+<p>英国萨默塞特郡一位3岁女孩看见怀疑母亲滚下楼梯晕倒后冷静召唤急救车，获当局颁奖表扬。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_modi_putin_dinner" target="bbc-mirror">普京宴请印度总理莫迪 谈判侧重防务</a>
 </h2>
 <p>俄罗斯总统普京在克里姆林宫设私宴招待来访的印度总理莫迪。莫迪在社交媒体上说他同普京的交谈“富有成效”。</p>
@@ -28,6 +34,12 @@
 <p>日本2016年防卫开支同比增加1.5%，约413亿美元规模，用于加强岛屿防卫和引进“鱼鹰”、机动战车等先进军备。</p>
 <p>
 	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151224_vid_england_toddler_999" target="bbc-mirror">视频：英国三岁女孩打999救怀孕妈妈</a>
+</h2>
+<p>三岁的爱玛（Emma）看见怀孕的母亲从楼梯上摔下之后，自己拨打了999报警……</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/12/151224_viewpoint_china_pu_zhiqiang_politics" target="bbc-mirror">观点：浦志强案判决的政治解读</a>
 </h2>
@@ -47,11 +59,17 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_china_security_warning" target="bbc-mirror">多个外国驻京使馆警告圣诞期间三里屯安全</a>
+</h2>
+<p>北京警方圣诞节期间启动黄色等级预警；美英等多个国家驻华使馆称北京三里屯地区可能出现针对西方人士的威胁。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_china_security_warning" target="bbc-mirror">北京在圣诞期间启动黄色安全预警</a>
 </h2>
 <p>北京警方圣诞节期间启动黄色等级预警；美英驻华使馆称北京三里屯地区可能出现针对西方人士的威胁。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_xmas_dinners_world" target="bbc-mirror">节日奉献：全球圣诞大餐汇览</a>
 </h2>
@@ -89,6 +107,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_china_media_boss_sentenced" target="bbc-mirror">21世纪报系沈颢获刑 中国媒体报道受限</a>
+</h2>
+<p>上海法院以“敲诈勒索”等罪判处21世纪报系总编沈颢有期徒刑四年。中国媒体人之间在流传当局限制报道的“通知”。</p>
+<p>
+	<small> ============== 10小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_syria_russia_amnesty_charges" target="bbc-mirror">叙利亚战争：俄罗斯否认国际特赦组织指控</a>
 </h2>
 <p>对于国际特赦组织报告指控俄军在叙利亚不加区分地展开空袭，俄罗斯表示“完全是谎言”。</p>
@@ -110,30 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_france_beheading_prisoner" target="bbc-mirror">法国斩首袭击：凶手监狱内自杀身亡</a>
 </h2>
 <p>今年6月在法国里昂杀死老板并把对方斩首拍照的法国男子萨尔希在被单独囚禁的牢房内上吊自杀身亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_software_prison_term" target="bbc-mirror">电脑软件出错 美国逾三千囚犯提前获释</a>
-</h2>
-<p>美国华盛顿州州长表示，由于电脑软件出错，在过去13年期间，共计有3200名犯人从州立监狱提前获释。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_us_uk_muslim_barred" target="bbc-mirror">美拒绝英穆斯林入境 英议员促首相府调查</a>
-</h2>
-<p>英国一穆斯林家庭打算飞往美国洛杉矶度假，但出发之际，美国却拒绝其入境，英国工党议员要求首相卡梅伦调查此事。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_us_uk_muslim_barred" target="bbc-mirror">穆斯林入境美国遭拒 英议员促首相府调查</a>
-</h2>
-<p>英国一穆斯林家庭打算飞往美国洛杉矶度假，但出发之际，美国却拒绝其入境，英国工党议员要求首相卡梅伦调查此事。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151223_uk_immigration_residency" target="bbc-mirror">英国新规： 移民入籍后须及时上交永居卡</a>
-</h2>
-<p>英国内政部官方网站公布移民新规定，移民成功入籍英国后，永居卡必须在5日之内寄回内政部，否则将面临1000英镑罚款。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
