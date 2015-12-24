@@ -21,7 +21,7 @@
 </h2>
 <p>中国深圳光明新区堆土滑坡事件进入第五天，救援人员之前一晚又探测到生命迹象，但至今只有一人生还。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_china_media_boss_sentenced" target="bbc-mirror">21世纪报系总编沈颢获刑 中国网媒跟通稿</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>英国内政部官方网站公布移民新规定，移民成功入籍英国后，永居卡必须在5日之内寄回内政部，否则将面临1000英镑罚款。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_russia_oligarch_reaction" target="bbc-mirror">俄前石油大亨称法院通缉令有政治动机</a>
 </h2>
