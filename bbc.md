@@ -27,7 +27,7 @@
 </h2>
 <p>1979年伊朗人质事件的美国人质在可怖遭遇过后36年，将可获得赔偿。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151224_vid_china_security_warning" target="bbc-mirror">视频：圣诞节北京三里屯加强保安</a>
 </h2>
