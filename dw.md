@@ -17,6 +17,58 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HTOe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟警告波兰不要挖空法治国家</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）波兰议会就整顿宪法法院的决议通过后，欧盟委员会向华沙发出紧急信函。据德国媒体报道，欧委会副主席提摩曼斯（Frans Timmermans）要求波兰外长瓦斯其克夫斯基（Witold Waszczykowski）以及司法部长兹比格涅夫（Zbigniew Ziobro）审核这一对现行法律的修改。这封信呼吁波兰政府，在对法院的独立性以及功能是否受到影响作出评估之前，对该法案暂缓立法程序。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%8A%E4%B8%87%E6%B3%A2%E5%85%B0%E4%BA%BA%E5%8F%82%E5%8A%A0%E5%8F%8D%E6%94%BF%E5%BA%9C%E7%A4%BA%E5%A8%81%E6%B4%BB%E5%8A%A8/a-18929980" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">上万波兰人参加反政府示威活动</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>上万名波兰人周六在全国各地举行反政府示威活动，抗议新右翼政府及其收紧权力的做法。主要的抗议地点华沙稍早前一度因炸弹威胁而暂停。 (19.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%88%86%E6%91%8A%E9%9A%BE%E6%B0%91%E5%86%B3%E5%AE%9A%E4%BB%A4%E6%AC%A7%E7%9B%9F%E6%88%90%E4%B8%BA%E8%A2%AB%E5%91%8A/a-18889277" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">分摊难民决定令欧盟成为被告</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>斯洛伐克总理菲乔周三宣布，斯洛伐克已经向位于卢森堡的欧洲法院递交诉讼状，反对欧盟制定的难民分摊配额。
+(02.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+德国媒体引述该信写道："法治国家是共同的价值体系"，因此及时阻止成员国质疑法治国家的行为，对欧盟委员会而言至关重要。欧委会这样行动，比如是在国家统一、稳定以及宪法法院的正常运作受到阻挠的时候。</p>
+<p>
+该信函还要求波兰政府向欧委会及时汇报下一步行动。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18940916/18937853" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18937853_404,00.jpg" alt="Frans Timmermans Vize Präsident EU-Kommission " title="欧委会副主席提摩曼斯"></a>
+<p>欧委会副主席提摩曼斯</p>
+</div>
+<p>在此之前，轮值理事国卢森堡外长阿森伯恩（Jean Asselborn）要求欧盟机构行动起来，"这里损害的不仅是波兰的基本权利，同时也是欧盟的基本权利。"这名社会党人对路透社表示，"华沙出现的新动向，遗憾地令人想起独裁政府曾经奉行的路线。"他还说，这一框架下，宪法法院以下的各级法院也都会失去独立性，因为"作为监督机构的最高法院事实上被剥夺了权力。"他认为，言论自由也会受到限制。</p>
+<p>
+周二晚，受保守执政党法律正义党主导的波兰议会以明显多数通过了对宪法法院的修订案。该案的内容包括，今后宪法法院的所有决定必须有三分之二的多数才能通过，而现行规定只需简单多数。有关宪法法院独立性的条款也被删除。</p>
+
+</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HTMP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">圣诞前夕：美使馆发警报 北京提升安全预警</a>
 </h2>
 <p>
@@ -299,7 +351,7 @@
 在总统官邸美景宫（Schloss Bellevue）录制的这段讲话中，高克尤其向“正处于打击恐怖主义根源的危险战斗中”的德国联邦国防军士兵们致以问候。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HSZd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国拟修宪取消恐怖分子公民资格</a>
 </h2>
@@ -863,46 +915,6 @@ rechts
 亚投行共有57个创始成员国。亚洲基础设施投资银行候任行长金立群今年9月宣布，在57个意向创始成员国中，有50个国家已经完成国内审批程序并签署协议，还有7个国家将在年底之前完成协议签署。</p>
 <p>
 今年早些时候，虽然美国持反对态度，但是英国、德国、法国和意大利等多个欧洲国家还是陆续加入了中国牵头的亚投行。德国维尔茨堡大学的中国问题专家费多丽教授（Doris Fischer）当时接受德国之声采访时表示，"欧洲国家参与发展类银行的首要目的并不是欧洲作为整体是否能够直接从中获益。不管是世界银行，还是亚洲发展银行、非洲发展银行、泛美发展银行，欧洲人参与了所有这些机构。我估计，这也是（欧洲国家加入亚投行的）动机之一，也就是说通过加入这个新的银行来延续这一传统。"她补充说："另一方面，中国启动亚投行项目旨在支持通往欧洲的"一路一带"，而欧洲自然有一定的兴趣。欧洲人会这样认为，支持这个联结欧洲和中国的项目不是一个坏主意。"</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HRpH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：来自北京的银行家</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国所牵头的亚洲基础设施投资银行（AIIB）正逐步投入运作。德国《南德意志报》周二在经济栏目中指出，有批评者担心，北京会将亚投行的借贷作为外交用途。文章开头写道："反对者和支持者同样都引颈企盼地关注着，亚投行将如何运作。问题在于，这个由中国领导的信贷机构是否能透明可信地执行其任务,如今存在着质疑。"<br><br>
-"北京目前所倡议的天下福祉与一己私利之间只有一线之隔。亚洲毫无疑问需要其他的融资机构。为了优化亚洲的基础设施项目，估计在2020年前需要超过8万亿美元的资金。亚投行可以做出极具价值的贡献，为成员国提供初始资金，并为急需投资的私营部门或公共帐户注资。"</p>
-<p>
-"令人担忧的一点是，亚投行或许将能为中国国企带来利润丰厚合约的项目置于优先地位，或资助特别适合用以确保中国原材料供应的项目。"</p>
-<p>
-作者接着指出，亚投行如今赋予了北京掌控情势的机会。该行自诩为发展中国家的代表，并许诺未来将照顾发展中国家的利益。毕竟北京从自身的经验中知道问题所在，以及如何应对。</p>
-<p>
-"亚投行的设立还源自中国对现有机构新秩序建立迟缓的不满。因为中国和其他发展中国家在全球经济中仍然未获得与其资金贡献相应的地位。"<br><br>
-文章引述上海交通大学上海高级金融学院金融学教授钱军指出，亚投行最大的挑战在于，如何找到最合适的融资模式。部分国家开发程度较低，需要更长的时间偿还债务，因此不能以相同的标准衡量所有借贷方。</p>
-<p>
-作者最后写道："目前尚不清楚，融资的金额是否存在上限。但无论如何，亚投行会根据需求和本身的金融实力决定贷款的数额。此外，与世界银行等机构的常见做法不同，亚投行的借贷将不会附带条件，例如必须将国有产业私有化或实施市场自由化。亚投行的首笔贷款将流向孟加拉国。被指派任亚投行行长的金立群早在11月就前往这个贫困国家，与政府代表进行谈判。"</p>
-<p>
-<strong>马云与互联网</strong></p>
-<p>
-第二届世界互联网大会上周在乌镇举行。《法兰克福汇报》注意到，阿里巴巴集团总裁马云在会上表示，互联网受到严格管理并非坏事。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18934879/18215811" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18215811_404,00.jpg" alt="Jack Ma / Ma Yun Auftritt beim WEF in Davos 23.01.2015" title="马云指出，互联网受到严格管理并非坏事"></a>
-<p>马云指出，互联网受到严格管理并非坏事</p>
-</div>
-<p>文章引述马云在世界互联网大会上称，"我在海外有不少人讲，中国的互联网是不是管得太紧，但是我自己这么认为，不管怎么样，这个国家管出了七亿互联网用户，管出了BAT，管出了无数的创新，还是有很多东西值得我们学习和反思的。就像阿里巴巴一样，以前我特反对管，但是今天出现了假货，欺诈，人家说你管理不严，所以还是需要管理 。"</p>
-<p>
-文章指出："今年年初时，马云还因为阿里巴巴的网购平台淘宝贩卖假货的问题与中国与监管机构针锋相对。该公司甚至在网站上发布公开声明反击。但随后又发生了许多事：中国政府在夏季下令，在大型互联网企业中设立网安警务室，这使观察人士不仅对网络言论自由感到担忧，也认为这是针对越来越有权势的成功私人企业家的一次权力展示。不久后，亚洲首富、香港企业家李嘉诚受到北京官方喉舌机构的攻击，被形容为'不爱国'，有意撤资。自今年秋天，中国经济界出现了一股拘留潮。"</p>
-<p>
-文章最后写道，在马云发表此番谈话前，中国国家主席习近平刚在互联网大会上发言称，严格管理互联网存在必要性，以维持"良好秩序"；中国共产党和政府如何管理互联网，他国无权干涉。</p>
-<p>
-<em>[摘编自其它媒体，不代表德国之声观点]</em></p>
 
 </p>
 <p>
