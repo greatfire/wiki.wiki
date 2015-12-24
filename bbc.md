@@ -33,7 +33,7 @@
 </h2>
 <p>对于国际特赦组织报告指控俄军在叙利亚不加区分地展开空袭，俄罗斯表示“完全是谎言”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_sangin_afghanistan_taliban" target="bbc-mirror">阿富汗形势恶化 塔利班几乎占领桑金</a>
 </h2>
