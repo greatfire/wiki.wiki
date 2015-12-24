@@ -50,7 +50,7 @@
 除了恐怖袭击、刑事犯罪等问题之外，中国警方在假日期间面临的另一挑战是大规模人群聚集。去年新年夜，上海外滩发生严重踩踏事件，造成36人死亡。警方处置不当被视为酿成悲剧的重要原因之一。</p>
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HSiS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">深圳垮塌事故4天前，益相龙曾被要求停工</a>
 </h2>
@@ -264,7 +264,7 @@
 在总统官邸美景宫（Schloss Bellevue）录制的这段讲话中，高克尤其向“正处于打击恐怖主义根源的危险战斗中”的德国联邦国防军士兵们致以问候。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HSZd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国拟修宪取消恐怖分子公民资格</a>
 </h2>
