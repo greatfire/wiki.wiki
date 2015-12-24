@@ -51,7 +51,7 @@
 </h2>
 <p>今年6月在法国里昂杀死老板并把对方斩首拍照的法国男子萨尔希在被单独囚禁的牢房内上吊自杀身亡。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_software_prison_term" target="bbc-mirror">电脑软件出错 美国逾三千囚犯提前获释</a>
 </h2>
