@@ -21,7 +21,7 @@
 </h2>
 <p>英国萨默塞特郡一位3岁女孩看见怀疑母亲滚下楼梯晕倒后冷静召唤急救车，获当局颁奖表扬。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_taiwan_presidential_debate" target="bbc-mirror">台湾总统副手辩论在即候选人密切训练</a>
 </h2>
@@ -35,11 +35,17 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151224_uk_cameron_xmas_christian_values" target="bbc-mirror">英国首相圣诞讲话呼吁深思基督教价值观</a>
+</h2>
+<p>英国首相卡梅伦今年圣诞讲话有别以往“政治正确”淡化宗教惯例，高调呼吁民众深思基督教价值观。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_japan_defense" target="bbc-mirror">日本明年防卫预算首次超过5万亿日元</a>
 </h2>
 <p>日本2016年防卫开支同比增加1.5%，约413亿美元规模，用于加强岛屿防卫和引进“鱼鹰”、机动战车等先进军备。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151224_vid_england_toddler_999" target="bbc-mirror">视频：英国三岁女孩打999救怀孕妈妈</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>中国职业篮球联赛征战五年的美国人斯蒂芬·马布里预计将在圣诞节当日获得“外国人永久居留证”，成为CBA史上第一个获中国绿卡的现役外援。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_china_hongkong_politics" target="bbc-mirror">梁振英北上述职靠边坐　座位安排惹争议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_sangin_afghanistan_taliban" target="bbc-mirror">阿富汗形势恶化 塔利班几乎占领桑金</a>
 </h2>
 <p>阿富汗南部传来的报道说，经过多天激战，在赫尔曼德省的桑金地区现在几乎完全被塔利班控制。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_us_obama_asean" target="bbc-mirror">奥巴马邀请东盟领导人明年在美举行峰会</a>
-</h2>
-<p>东盟国家领导人接受了美国总统奥巴马的邀请，参加明年初在加利福尼亚的度假地举行的峰会。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
