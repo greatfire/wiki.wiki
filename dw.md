@@ -849,7 +849,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HS2s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">滑坡灾难：首名幸存者获救 涉事企业遭查</a>
 </h2>
