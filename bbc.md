@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151224_vid_china_security_warning" target="bbc-mirror">视频：圣诞节北京三里屯加强保安</a>
+</h2>
+<p>中国北京警方宣布在圣诞节期间启动黄色等级预警；英美等国大使馆针对三里屯发布安全警示。BBC记者史蒂芬·埃文斯报道。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_figueredo_fifa" target="bbc-mirror">国际足联前副主席引渡回乌拉圭受审</a>
 </h2>
 <p>国际足联前副主席尤金尼奥·费格雷多抵达家乡乌拉圭。他将受到有关涉嫌大规模腐败的起诉。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>台湾总统大选，唯一一场副总统候选人辩论会将在26日举行，国民党王如玄、民进党陈建仁与民国党徐欣莹三位辩论素人，如何相互出招，各界密切关注。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_modi_putin_dinner" target="bbc-mirror">普京宴请印度总理莫迪 谈判侧重防务</a>
 </h2>
@@ -111,13 +117,13 @@
 </h2>
 <p>北京警方圣诞节期间启动黄色等级预警；美英等多个国家驻华使馆称北京三里屯地区可能出现针对西方人士的威胁。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_china_security_warning" target="bbc-mirror">北京在圣诞期间启动黄色安全预警</a>
 </h2>
 <p>北京警方圣诞节期间启动黄色等级预警；美英驻华使馆称北京三里屯地区可能出现针对西方人士的威胁。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_xmas_dinners_world" target="bbc-mirror">节日奉献：全球圣诞大餐汇览</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中国房地产巨头万科发布声明“欢迎安邦保险成为重要股东”，从上周开始发酵的万科股票被“暴力”增持一事的利益相关方初步形成了妥协格局。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_stephon_marbury_china_green_card" target="bbc-mirror">前NBA球员马布里圣诞节将获中国绿卡</a>
-</h2>
-<p>中国职业篮球联赛征战五年的美国人斯蒂芬·马布里预计将在圣诞节当日获得“外国人永久居留证”，成为CBA史上第一个获中国绿卡的现役外援。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
