@@ -38,7 +38,7 @@
 </h2>
 <p>深圳80%的人口由外来打工者组成，他们也是周日滑坡事故最主要的受害群体。生存压力迫使他们背井离乡，如今却不得不面临死亡、失去亲人和失业的命运。                Jin Liangkuai/Xinhua, via Associated Press                中国深圳，一位幸存者于周三早间在滑坡现场被营救。                                    China Network, via Reuters                    深圳滑坡现场，这名黄衣女子的多位亲人在事故中失踪。                    中国深圳...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20151224/cc24collegeintvu/" target="nyt-mirror">留学美国之路又添一关：第三方面试</a>
 </h2>
