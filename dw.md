@@ -60,7 +60,7 @@
 在缅甸，两名被告被看作是泰国当局的受害者，从而引发民愤。鉴于有传闻称，一些民众将发起针对该判决的抗议活动，泰国驻仰光大使馆加强了安保措施。</p>
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTOe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟警告波兰不要挖空法治国家</a>
 </h2>
