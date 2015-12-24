@@ -27,7 +27,7 @@
 </h2>
 <p>北京警方圣诞节期间启动黄色等级预警；美英驻华使馆称北京三里屯地区可能出现针对西方人士的威胁。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151224_wanke_baoneng_takeover" target="bbc-mirror">中国最大房地产商控制权争夺达成妥协</a>
 </h2>
