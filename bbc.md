@@ -39,7 +39,7 @@
 </h2>
 <p>阿富汗南部传来的报道说，经过多天激战，在赫尔曼德省的桑金地区现在几乎完全被塔利班控制。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_us_obama_asean" target="bbc-mirror">奥巴马邀请东盟领导人明年在美举行峰会</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>英国内政部官方网站公布移民新规定，移民成功入籍英国后，永居卡必须在5日之内寄回内政部，否则将面临1000英镑罚款。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_russia_oligarch_reaction" target="bbc-mirror">俄前石油大亨称法院通缉令有政治动机</a>
 </h2>
