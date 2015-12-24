@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/12/151224_taiwan_letter" target="bbc-mirror">台湾来鸿：气氛冷清的总统选举</a>
+</h2>
+<p>台湾总统选举在三个星期后即将投票，这次的选举的一个特点是气氛冷清，这是台湾从1996年民主化直选总统以来罕见现象。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_us_black_lives_matter" target="bbc-mirror">美国圣诞前发生“黑人命也是命”抗议活动</a>
 </h2>
 <p>美国名为“黑人命也是命（Black Lives Matter）"的维权活动在圣诞节前全年最忙的购物日在明尼苏达州和加利福尼亚州举行示威。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>比利时警方在日前的一次突击行动中捕获有一名巴黎袭击嫌疑人，追捕行动继续。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151224_england_toddler_999" target="bbc-mirror">英国三岁女孩冷静报警救母获颁英勇奖</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>沙特南部吉赞医院周四凌晨发生大火，造成至少25人死亡，超过100人受伤。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_china_security_warning" target="bbc-mirror">多个外国驻京使馆警告圣诞期间三里屯安全</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_china_media_boss_sentenced" target="bbc-mirror">21世纪报系总编沈颢获刑 中国网媒跟通稿</a>
-</h2>
-<p>上海法院以“敲诈勒索”等罪判处21世纪报系总编沈颢有期徒刑四年。中国媒体人之间在流传当局限制报道的“通知”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_china_media_boss_sentenced" target="bbc-mirror">21世纪报系沈颢获刑 中国媒体报道受限</a>
 </h2>
 <p>上海法院以“敲诈勒索”等罪判处21世纪报系总编沈颢有期徒刑四年。中国媒体人之间在流传当局限制报道的“通知”。</p>
 <p>
