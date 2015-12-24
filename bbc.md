@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_us_black_lives_matter" target="bbc-mirror">美国圣诞前发生“黑人命也是命”抗议活动</a>
+</h2>
+<p>美国名为“黑人命也是命（Black Lives Matter）"的维权活动在圣诞节前全年最忙的购物日在明尼苏达州和加利福尼亚州举行示威。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_belgium_paris_arrest" target="bbc-mirror">比利时警方逮捕巴黎袭击案第九个嫌疑人</a>
+</h2>
+<p>比利时警方在日前的一次突击行动中捕获有一名巴黎袭击嫌疑人，追捕行动继续。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151224_england_toddler_999" target="bbc-mirror">英国三岁女孩冷静报警救母获颁英勇奖</a>
 </h2>
 <p>英国萨默塞特郡一位3岁女孩看见怀疑母亲滚下楼梯晕倒后冷静召唤急救车，获当局颁奖表扬。</p>
@@ -105,7 +117,7 @@
 </h2>
 <p>香港行政长官梁振英前往北京向领导人述职，一改以往坐位安排，领导人坐在长桌的主席位置，梁振英靠边坐，在香港政坛跟媒体引起不少反应。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_china_shenzhen_landslide" target="bbc-mirror">中国深圳滑坡倾泻第五天：又探得生命迹象</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>上海法院以“敲诈勒索”等罪判处21世纪报系总编沈颢有期徒刑四年。中国媒体人之间在流传当局限制报道的“通知”。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_syria_russia_amnesty_charges" target="bbc-mirror">叙利亚战争：俄罗斯否认国际特赦组织指控</a>
-</h2>
-<p>对于国际特赦组织报告指控俄军在叙利亚不加区分地展开空袭，俄罗斯表示“完全是谎言”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_sangin_afghanistan_taliban" target="bbc-mirror">阿富汗形势恶化 塔利班几乎占领桑金</a>
-</h2>
-<p>阿富汗南部传来的报道说，经过多天激战，在赫尔曼德省的桑金地区现在几乎完全被塔利班控制。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
