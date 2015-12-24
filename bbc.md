@@ -69,7 +69,7 @@
 </h2>
 <p>沙特南部吉赞医院周四凌晨发生大火，造成至少25人死亡，超过100人受伤。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_china_security_warning" target="bbc-mirror">多个外国驻京使馆警告圣诞期间三里屯安全</a>
 </h2>
