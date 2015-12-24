@@ -33,13 +33,13 @@
 </h2>
 <p>俄罗斯总统普京宣布俄罗斯将于未来二十年在印度兴建六座核电站。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_japan_syria" target="bbc-mirror">日本记者在叙利亚被劫持并受到死亡威胁</a>
 </h2>
 <p>日本表示正在调查报道所说的日本自由记者在叙利亚被劫持并且受到死亡威胁的消息。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/12/151224_taiwan_letter" target="bbc-mirror">台湾来鸿：气氛冷清的总统选举</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>北京警方圣诞节期间启动黄色等级预警；美英等多个国家驻华使馆称北京三里屯地区可能出现针对西方人士的威胁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_china_security_warning" target="bbc-mirror">北京在圣诞期间启动黄色安全预警</a>
 </h2>
 <p>北京警方圣诞节期间启动黄色等级预警；美英驻华使馆称北京三里屯地区可能出现针对西方人士的威胁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_xmas_dinners_world" target="bbc-mirror">节日奉献：全球圣诞大餐汇览</a>
 </h2>
