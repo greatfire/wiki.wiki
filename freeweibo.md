@@ -20,6 +20,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://freeweibo.com/weibo/3923658202600788" target="freeweibo-mirror">//@迟夙生律师: //@黄山王劲松: 我老家是皖北的,记得…</a>
+</h2>
+<p>//@迟夙生律师: //@黄山王劲松: 我老家是皖北的,记得我爷爷曾对我说,60年,村里一天饿死了18口人。 //@茨冈女郎:万里说：“人民公社化后发生的三年困难时期，到处浮肿病，饿死人。据了解，光安徽省的所谓非正常死亡人口就三四百万。冰冻三尺，非一日之寒，过去左了那么多年，几乎把农民的积极性打击</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3923640560969650" target="freeweibo-mirror">[围观]//@东河-猎鹰倚天屠龙: //@普法三十年-://…</a>
 </h2>
 <p>[围观]//@东河-猎鹰倚天屠龙: //@普法三十年-://@不欠嫖资也over: //@巾帼刀客-政经军://@上海老顽童吴德余: //@清华郭于32华:[转发]//@法尚应舍-: [话筒]//@晋华L://@二次入世://@絮语冷: //@划沙堂主:唤醒良知！//@石下顽草11世: //@沙漠渔夫809://@超大齿猛蚁:老贺好样的[good]//@工厂仅1位<br><br>RE: 贺卫方为浦案发文：【致良知】<br><img src="http://ww4.sinaimg.cn/large/005Q0O2yjw1ez9va010l5j30c31mnaiz.jpg"></p>
@@ -48,7 +54,7 @@
 </h2>
 <p>SPAM //@罗长亮575://@-法號文納:[哈哈]//@老沈重回62: 回复@神评-剑客69:你才[嘻嘻]锅锅 //@神评-剑客69:锅锅三字经！<br><br>RE: 分享图片<br><img src="http://ww1.sinaimg.cn/large/006kvPkAgw1ezanv3u3fvj30go0ictbr.jpg"></p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3923566158504973" target="freeweibo-mirror">美国大使馆在美国人基本不玩的中国的社交媒体平台上发布在中国首…</a>
 </h2>
@@ -78,7 +84,7 @@
 </h2>
 <p>【美驻华使馆：圣诞节北京三里屯或有针对西方人威胁】24日，美国大使馆官网发布通知，称“收到信息，在圣诞节期间北京三里屯地区可能发生针对西方人威胁事件,已提醒美国公民保持警戒。” 美驻华使馆工作人员对新浪国际称，今早接收到该安全预警，但“所知道的信息也只有这么多”。http://t.cn/R4GgTo3<br><img src="http://ww1.sinaimg.cn/large/60718250jw1ezan74g9goj20fa0bb0tk.jpg"></p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3923545610439994" target="freeweibo-mirror">【京东金融拟A轮融资50-60亿元，或2017年登陆A股战新…</a>
 </h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3923343486805461" target="freeweibo-mirror">SPAM http://t.cn/R4GCYeM 系统自动分…</a>
 </h2>
 <p>SPAM http://t.cn/R4GCYeM 系统自动分享[拜拜]</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3923317482112861" target="freeweibo-mirror">一个曾经的改革开放的前沿地带，动辄以境外势力、境外组织罪加于…</a>
-</h2>
-<p>一个曾经的改革开放的前沿地带，动辄以境外势力、境外组织罪加于人，怪哉。获境外资助就有罪？NGO本就是境外舶来，何罪之有？他是非法的，请问你们的合法工会在哪里？为工人说过话吗？广州啊！</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
