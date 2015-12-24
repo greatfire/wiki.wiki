@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_taiwan_presidential_debate" target="bbc-mirror">台湾总统副手辩论在即候选人密切训练</a>
+</h2>
+<p>台湾总统大选，唯一一场副总统候选人辩论会将在26日举行，国民党王如玄、民进党陈建仁与民国党徐欣莹三位辩论素人，如何相互出招，各界密切关注。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_modi_putin_dinner" target="bbc-mirror">普京宴请印度总理莫迪 谈判侧重防务</a>
 </h2>
 <p>俄罗斯总统普京在克里姆林宫设私宴招待来访的印度总理莫迪。莫迪在社交媒体上说他同普京的交谈“富有成效”。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>沙特南部吉赞医院周四凌晨发生大火，造成至少25人死亡，超过100人受伤。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_china_security_warning" target="bbc-mirror">多个外国驻京使馆警告圣诞期间三里屯安全</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_us_obama_asean" target="bbc-mirror">奥巴马邀请东盟领导人明年在美举行峰会</a>
 </h2>
 <p>东盟国家领导人接受了美国总统奥巴马的邀请，参加明年初在加利福尼亚的度假地举行的峰会。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_france_beheading_prisoner" target="bbc-mirror">法国斩首袭击：凶手监狱内自杀身亡</a>
-</h2>
-<p>今年6月在法国里昂杀死老板并把对方斩首拍照的法国男子萨尔希在被单独囚禁的牢房内上吊自杀身亡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
