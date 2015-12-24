@@ -60,7 +60,7 @@
 在缅甸，两名被告被看作是泰国当局的受害者，从而引发民愤。鉴于有传闻称，一些民众将发起针对该判决的抗议活动，泰国驻仰光大使馆加强了安保措施。</p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTOe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟警告波兰不要挖空法治国家</a>
 </h2>
@@ -147,7 +147,7 @@
 除了恐怖袭击、刑事犯罪等问题之外，中国警方在假日期间面临的另一挑战是大规模人群聚集。去年新年夜，上海外滩发生严重踩踏事件，造成36人死亡。警方处置不当被视为酿成悲剧的重要原因之一。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTMP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">圣诞前夕：美使馆发警报 北京升安全预警</a>
 </h2>
@@ -182,7 +182,7 @@
 除了恐怖袭击、刑事犯罪等问题之外，中国警方在假日期间面临的另一挑战是大规模人群聚集。去年新年夜，上海外滩发生严重踩踏事件，造成36人死亡。警方处置不当被视为酿成悲剧的重要原因之一。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HSiS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">深圳垮塌事故4天前，益相龙曾被要求停工</a>
 </h2>
@@ -240,7 +240,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HSiS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">深圳垮塌事故4天前，益相龙曾被勒令停工</a>
 </h2>
@@ -298,7 +298,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HSgd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京从中斡旋 叙政府愿与反对派和谈</a>
 </h2>
