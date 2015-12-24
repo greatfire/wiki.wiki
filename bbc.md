@@ -105,7 +105,7 @@
 </h2>
 <p>香港行政长官梁振英前往北京向领导人述职，一改以往坐位安排，领导人坐在长桌的主席位置，梁振英靠边坐，在香港政坛跟媒体引起不少反应。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_china_shenzhen_landslide" target="bbc-mirror">中国深圳滑坡倾泻第五天：又探得生命迹象</a>
 </h2>
