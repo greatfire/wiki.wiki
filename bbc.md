@@ -45,7 +45,7 @@
 </h2>
 <p>东盟国家领导人接受了美国总统奥巴马的邀请，参加明年初在加利福尼亚的度假地举行的峰会。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_france_beheading_prisoner" target="bbc-mirror">法国斩首袭击：凶手监狱内自杀身亡</a>
 </h2>
