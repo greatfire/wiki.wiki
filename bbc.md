@@ -21,7 +21,7 @@
 </h2>
 <p>国际足联前副主席尤金尼奥·费格雷多抵达家乡乌拉圭。他将受到有关涉嫌大规模腐败的起诉。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_russia_india_nuclear" target="bbc-mirror">俄罗斯将在印度兴建六座核电站</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>英国萨默塞特郡一位3岁女孩看见怀疑母亲滚下楼梯晕倒后冷静召唤急救车，获当局颁奖表扬。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_taiwan_presidential_debate" target="bbc-mirror">台湾总统副手辩论在即候选人密切训练</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>日本2016年防卫开支同比增加1.5%，约413亿美元规模，用于加强岛屿防卫和引进“鱼鹰”、机动战车等先进军备。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151224_vid_england_toddler_999" target="bbc-mirror">视频：英国三岁女孩打999救怀孕妈妈</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>中国职业篮球联赛征战五年的美国人斯蒂芬·马布里预计将在圣诞节当日获得“外国人永久居留证”，成为CBA史上第一个获中国绿卡的现役外援。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>

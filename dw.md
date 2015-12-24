@@ -17,6 +17,38 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HTWF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄印年底惯例会晤 加强战略伙伴关系</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）俄印两国领导人的年底会晤几乎已成惯例。周三（12月23日）晚，莫迪与普京在克里姆林宫共进晚餐，开始了对莫斯科的访问。2014年12月，
+<a href="http://dw.com/zh/%E6%99%AE%E4%BA%AC%E8%AE%BF%E5%8D%B0%E6%89%A9%E5%A4%A7%E5%90%88%E4%BD%9C-%E6%8C%91%E8%A1%85%E8%A5%BF%E6%96%B9/a-18123465">普京访问了印度</a>
+。</p>
+<p>
+本周四（12月24日），俄罗斯总统普京在莫斯科同印度总理莫迪会晤时表示，应加强两国之间在政治和经济层面的"战略伙伴关系"。</p>
+<p>
+据克里姆林宫方面公布的消息，两国领导人会晤时缔结了多项协议和商业合同。据报道，印度尤其对俄罗斯的核技术感兴趣。据莫斯科公布的消息，2014年，
+<a href="http://dw.com/zh/%E4%BF%84%E5%8D%B0%E7%AD%BE%E8%AE%A2%E4%BB%B7%E5%80%BC%E6%95%B0%E5%8D%81%E4%BA%BF%E7%BE%8E%E5%85%83%E7%9A%84%E5%86%9B%E7%81%AB%E8%AE%A2%E5%8D%95/a-16477869">俄印双边贸易额达到95亿美元</a>
+（约合87亿欧元）。</p>
+<p>
+对于一架俄罗斯客机在埃及上空遭袭击坠毁以及一架俄罗斯战斗机被土耳其击落事件，印度总理莫迪向普京总统表示了哀悼。他说："这是一个巨大的悲剧。印度人民与俄罗斯一起哀悼。"两起事件相继发生在10月和11月。</p>
+
+<div class="picBox	
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,4990532_4,00.jpg" alt="Symbolbild Kernkraft Indien Russland" title="俄罗斯计划20年内在印度至少建6个核电站"><p>俄罗斯计划20年内在印度至少建6个核电站</p>
+</div> <p>
+<b>20年内在印度建6个核电站</b></p>
+<p>
+俄罗斯总统普京周四表示，俄罗斯计划未来20年内在印度建造至少6个核电站。</p>
+<p>
+在与来访的印度总理莫迪会谈后普京还表示，莫斯科和新德里在共同研发布拉莫斯（Brahmos）导弹以及新型喷气式战斗机和运输机方面成功地进行了合作。</p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HTTQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“进口的圣诞节”</a>
 </h2>
 <p>
@@ -121,7 +153,7 @@ rechts
 在缅甸，两名被告被看作是泰国当局的受害者，从而引发民愤。鉴于有传闻称，一些民众将发起针对该判决的抗议活动，泰国驻仰光大使馆加强了安保措施。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTOe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟警告波兰不要挖空法治国家</a>
 </h2>
@@ -442,7 +474,7 @@ rechts
 在过去五年内，叙利亚内战已经造成约30万人死亡，数百万人流离失所。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HSei?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“我们展示了真实的自我”</a>
 </h2>
@@ -902,69 +934,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HRaz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国称中国反恐法“弊大于利”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）针对中国即将审议通过的《反恐法》草案，美国国务院发言人普莱斯（Gabrielle Price）周二表示，中国计划出台的这份《反恐法》将限制美国在华的贸易和投资。她还对中国今年通过的《国家安全法》以及正在筹划的《境外非政府组织管理法》作出批评。</p>
-<p>
-“我们强烈相信，这份涉及范围广泛、规定措辞含糊的草案，以及今年通过的《国家安全法》和草拟中的境外NGO管理法，在应对恐怖主义威胁上弊大于利。”</p>
-
-<p>
-普莱斯表示：“美方相信，《反恐法》草案将使中国境内的言论、结社、集会和宗教自由受到更多限制。”</p>
-<p>
-据中国国家媒体报道，《反恐法》草案的内容包括对媒体以及互联网社交平台做出进一步限制，不准其报道恐怖行为的细节以防止人们效仿，也不能登出残忍与不人道的画面。比如，有关人质的细节、政府采取的应对措施以及相关人士的细节资料等不得曝光，除非反恐机关命令准许。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%94%BF%E5%BA%9C%E4%BB%BB%E5%91%BD%E5%88%98%E8%B7%83%E8%BF%9B%E4%B8%BA%E5%8F%8D%E6%81%90%E4%B8%93%E5%91%98/a-18931709" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国政府任命刘跃进为反恐专员</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国媒体周一报道，中国政府任命了首位反恐专员。法新社报道称，这是对备受争议的在新疆的反恐斗争的肯定和支持。 (21.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E6%88%90%E7%AB%8B%E6%96%B0%E5%B7%A5%E4%BD%9C%E7%BB%84%E4%B8%BA%E5%8F%8D%E6%81%90%E6%94%B6%E9%9B%86%E6%83%85%E6%8A%A5/a-18899732" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本成立新工作组为反恐收集情报</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在国际恐怖主义威胁日益严重的背景下，日本政府即将启动一个隶属于外务省的工作组，专门负责收集有关恐怖主义的情报。 (07.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%AC%B2%E4%B8%8E%E9%9D%9E%E6%B4%B2%E5%8A%A0%E5%BC%BA%E5%8F%8D%E6%81%90%E5%90%88%E4%BD%9C/a-18877091" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国欲与非洲加强反恐合作</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国计划加强与非洲的反恐合作，中国外长王毅周四公布了这个消息。上个星期马里发生袭击事件，遇害者包括3名中国公民。 (26.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-路透社的报道指出，即便没有《反恐法》，中国国家媒体在报道恐怖主义话题时也已受到严格把关，政府不允许挑战其对恐怖袭击事件的理解和处理手段。目前不清楚的还有，一些对技术企业的要求比如高科技公司须安装"后门通道"或向政府提供加密钥匙的内容是否保留在新草案里，以及新草案同旧草案之间有无区别，区别在哪里。</p>
-<p>
-反恐法最初的草案于2014年公布。这份旧草案要求在中国境内设置服务器和拥有用户信息的公司必须配合执法部门，交出通信信息以及屏蔽与恐怖主义相关的内容。中国称，这是包括美国在内的西方政府的惯常做法，要求科技公司提供加密钥匙，中国在美国运作的公司也受到严密的安全检查。</p>
-<p>
-新华社报道，反恐法新草案已相当成熟，将送人大通过。中国直至目前没有一部完整的《反恐法》。2011年10月召开的人大常委会首次将反恐法提上日程。该法通过前要经过3个审议阶段，一审和二审已经结束，三审也就是最后的审议估计本月底前将结束。</p>
-<p>
-<strong>反恐法箭指新疆？</strong></p>
-<p>
-在反恐领域除立法之外，中国还要建立反恐情报中心以及任命反恐专员。本周二，国家公安部任命禁毒委主任刘跃进为首位中国反恐专员。</p>
-<p>
-中国官方称，暴力和分裂分子带来的危险在增大，尤其在西部新疆地区。过去数年里，新疆地区已有数百人死于暴力，北京认为，暴力根源来自伊斯兰极端主义。但人权组织则对新疆境内是否存在与此联系的暴力集团表示怀疑，并认为，当地暴力产生于维族人对其文化和宗教活动受到限制的愤怒。中国却否认在新疆有侵犯人权的做法。2014年，法院判处中国最著名的维族人权捍卫者、中央民族大学经济学副教授伊力哈木（Ilham Tohti）无期徒刑。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
