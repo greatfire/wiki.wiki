@@ -17,6 +17,89 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HSgd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京从中斡旋 叙政府愿与反对派和谈</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）叙利亚外长瓦立德·穆阿利姆（Walid al-Mualem/图左）在北京与中国外长王毅举行会晤之后表示，大马士革方面愿意参加联合国计划于日内瓦召开的协商会议，但前提条件是不能有任何外国干预。</p>
+<p>
+<br>
+此外，叙利亚政府将在派出本方代表团参与谈判之前还要得到两份名单：一份是反对派与会名单，而另一份是不被允许参加会议的“恐怖组织”清单。</p>
+<p>
+<br></p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%89%E7%90%86%E4%BC%9A%E4%B8%80%E8%87%B4%E9%80%9A%E8%BF%87%E5%8F%99%E5%88%A9%E4%BA%9A%E5%92%8C%E5%B9%B3%E8%AE%A1%E5%88%92/a-18929178" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">联合国安理会一致通过叙利亚和平计划</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周五（12月18日），联合国安理会一致通过有关叙利亚和平进程的时间表。决议表示支持在叙利亚全国实现停火,并且在叙利亚政府和反对派代表开始就政治过渡进程展开谈判后停火开始生效。
+(19.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E4%BF%84%E6%B1%82%E5%90%8C%E5%AD%98%E5%BC%82%E9%87%8D%E5%90%AF%E5%8F%99%E5%88%A9%E4%BA%9A%E8%B0%88%E5%88%A4/a-18920154" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美俄求同存异，重启叙利亚谈判</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在恐怖袭击给西方造成巨大伤亡、空袭"伊斯兰国"成果甚微的背景下，美国国务卿克里周二晚在莫斯科举行谈判后表示，美俄就共同反恐以及在纽约重启叙利亚谈判达成了一致。 (16.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%99%E5%8F%8D%E5%AF%B9%E6%B4%BE%E5%85%B1%E5%8F%8D%E9%98%BF%E8%90%A8%E5%BE%B7/a-18911496" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙反对派共反阿萨德</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>叙利亚反对派阵营新近在利雅得举行的磋商会议上就有关国家未来前途的谈判达成统一战略。不过，并非所有反对派组织都同意这一战略，若干组织甚至未受邀与会。
+(11.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>约旦得到联合国授权拟定禁止与会的“黑名单”，其中包括“伊斯兰国”和与基地组织分支的“叙利亚支持阵线”（Al-Nusra Front）。</p>
+<p>
+<br>
+叙利亚政府将建立一个委员会，以拟定新的宪法和选举法，以便在联合国规定的18个月期限内选举新一届议会。中国向叙利亚政府和反对派发出和谈邀请，以寻求解决冲突的路径。</p>
+<p>
+<br><strong>大马士革首次表态愿意和谈</strong></p>
+<p>
+<br>
+穆阿利姆的此番表态被视为今年10月叙利亚和平进程启动以来，大马士革政府首次表达展开新一轮和谈的意愿。这是第三轮叙利亚和谈，上一轮在2014年年初举行的会谈没有取得任何成果。</p>
+<p>
+<br>
+上周五，联合国安理会一致通过一份由国际叙利亚问题会议拟定的时间表。按照这一计划，叙利亚必须在18个月内组建过渡政府、就停火和议会选举事宜展开谈判。</p>
+<p>
+<br>
+由联合国叙利亚问题特使米斯图拉（Staffan de Mistura）主持的叙利亚和谈将于明年1月底在日内瓦进行。</p>
+<p>
+<br></p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18938187/18887704" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18887704_401,00.jpg" alt="Syrien Homs Syrische Soldaten Patrouille" title="叙利亚内战已持续五年之久"></a>
+<p>叙利亚内战已持续五年之久</p>
+</div>
+<p>联合国安理会的相关决议为叙利亚和平进程创造了国际法基础，但决议中并未提及叙利亚现任总统阿萨德的未来前途。叙利亚反对派力量和美国、沙特等国要求阿萨德下台，但是在何时达成这一目标的问题上，各方意见也不尽相同。而俄罗斯和伊朗则被视为阿萨德的坚强盟友。</p>
+<p>
+<br><strong>中国扮演斡旋角色</strong></p>
+<p>
+<br>
+西方国家希望中国在叙利亚问题上能过扮演更为重要的角色，尤其是凭借北京与莫斯科和德黑兰的友好关系，推动通过政治方式结束叙利亚内战。在王毅与穆阿利姆周四会晤之后，中国政府立即宣布将向叙利亚政府额外提供4000万美元人道主义援助，并推进合作应对该国“紧急的经济问题”。</p>
+<p>
+<br>
+在过去五年内，叙利亚内战已经造成约30万人死亡，数百万人流离失所。</p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HSei?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“我们展示了真实的自我”</a>
 </h2>
 <p>
@@ -30,7 +113,7 @@
 在总统官邸美景宫（Schloss Bellevue）录制的这段讲话中，高克尤其向“正处于打击恐怖主义根源的危险战斗中”的德国联邦国防军士兵们致以问候。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HSZd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国拟修宪取消恐怖分子公民资格</a>
 </h2>
@@ -787,86 +870,6 @@ rechts
 是的，这7条推文是有点不太恭谨，在语言上有时也略显粗俗，但这就非法了？其中一条讥笑了那位在60年时间里从未投过反对票的人大女代表；另一条批评了当局对2011年列车翻车事故的不当处理；还有一条则是在新疆极端分子的一次杀人恐怖袭击行为后写的，它指出，北京的少数民族政策也要对血案的发生负责。这些推文中完全没有任何内容可以被拿来定罪。</p>
 <p>
 上星期，若干来自德国、加拿大和美国的外交官们在法院大楼前公开抗议审判浦志强，是一件好事情。可惜，人们无法知道，这一抗议行动在对浦志强的相对较轻的判决方面起了何种作用。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HRQC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国计划将伊朗纳入“新丝绸之路”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据中国官方媒体"中国日报"（China Daily）报道，在国际社会决定放松对伊朗的经济制裁后，中国铁路当局计划建设一条连接西北地区经中亚至西亚的高速铁路，供乘客运输和货物运输。</p>
-<p>
-报道称，这项3200公里铁路建设计划是由中国铁路总公司（CRC）上月提出。铁路将起始于新疆省首都乌鲁木齐，途经哈萨克斯坦的阿拉木图、吉尔吉斯斯坦的比什凯克、乌兹别克斯坦的塔什干和萨马尔罕，以及土库曼斯坦的阿什哈巴德，最终到达伊朗首都德黑兰。</p>
-<p>
-中国铁路总公司总工程师何华武表示，中亚国家现有铁路网络大部分是从东南部运行至西北部直至莫斯科，东北、西南路线将是一个重要的补充，更至关重要的是，它将使得这些地区宽轨距铁路系统与中国的标准轨距系统相兼容。中亚地区所采用的是1.52米轨距，与中国1.435轨距和世界其他国家的规矩标准不同。</p>
-<p>
-何华武指出，采用共同标准的单一轨道路线将节省火车在边境等待换柜的时间。他还透露，未来集装箱列车和客运列车可以运行在同一条线路上，客运列车的速度为每小时250-300公里，而集装箱列车的速度则为每小时120公里。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18933324/18910484" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18910484_401,00.png" alt="Infografik Geplante Seidenstraßen-Zugverbindung Asien Englisch" title="中亚国家现有铁路网络大部分是从东南部运行至西北部直至莫斯科，东北、西南路线将是一个重要的补充"></a>
-<p>中亚国家现有铁路网络大部分是从东南部运行至西北部直至莫斯科，东北、西南路线将是一个重要的补充</p>
-</div> <p>
-<b>一带一路</b></p>
-<p>
-中国铁路总公司的提案只是中国一系列计划中的一部分。通过投资道路、铁路、机场及管线等基础设施项目，中国有意在欧亚地区扩展经济连通性和政治影响力。</p>
-<p>
-IHS分析公司亚太区首席经济师比斯瓦斯（Rajiv Biswas）指出："在中国致力将低成本生产经济转型之际，对中国而言，在其它国家建设高速铁路充满战略吸引力。"</p>
-<p>
-此类的项目是中国"一带一路"计划中的一部分。所谓的"一带一路"指的是丝绸之路经济带和21世纪海上丝绸之路，旨在推动中国、中亚、西南亚、东南亚以及俄罗斯和欧洲之间的连接。</p>
-<p>
-虽然中国铁路总公司的计划尚未获得北京采纳，但这份计划被提交的时间点，正好是国际社会决定放松对伊朗经济制裁之际。伊朗的经济制裁预计将在2016年被暂停。</p>
-<p>
-比斯瓦斯分析："伊朗是全球最大的新型经济体之一，同时也是中东的经济重心。两国若强化经济和物流联系，将能提升中国对伊朗的地缘影响力。"</p>
-<p>
-"从能源安全的角度来看，伊朗未来将成为中国的石油和天然气的主要长期供应者，在中国未来的能源安全中将扮演要角。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18933324/18363969" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18363969_401,00.jpg" alt="Erdölraffinerie Iran" title="对伊朗的经济制裁预计将于2016年被放松"></a>
-<p>对伊朗的经济制裁预计将于2016年被放松</p>
-</div> <p>
-<b>不仅关乎能源</b></p>
-<p>
-从更近期的角度看，伊朗对华石油出口的收入中，一个为数不小的部分被存放于中国的银行中。"虽然放松了制裁，但这些存款中的一大部分-或许是数百亿美元的金额-将不会被汇回伊朗。相反的，这笔钱将留在中国，支付伊朗在华的采购费用。"宾夕法尼亚州立大学国际事务教授莱弗里特（Flynt Leverett）点出了中国-伊朗关系中的另一个重点。</p>
-<p>
-莱弗里特指出，中国不仅成为伊朗近年来最重要的国际经济伙伴，甚至取代美国，成为德黑兰战略考量中的强大势力。</p>
-<p>
-北京视伊朗为中东的历史古国以及文化大国，两国的关系因此不断深化，包括在军售及战略合作上都有密切联系。</p>
-<p>
-<b>喜忧参半的发展</b></p>
-<p>
-但双边关系最大的挑战应是对核子协议的分歧。北京与德黑兰的政治和安全联系得益于伊朗长期以来与美国的敌对关系，以及伊朗近年来与欧洲的紧张对立。但随着制裁的放松，西方企业或将进入过去中国在伊朗受孤立时期抢得先机的领域。部分人担心，中国的地位可能被动摇。</p>
-<p>
-德国马歇尔基金会亚洲项目研究员斯莫尔（Andrew Small）对德国之声表示："中国渴望在伊朗开放时扩大对该国的投资。但伊朗将会谨慎选择合作伙伴，包括能源领域。在该领域中，技术更为先进的西方能源巨头经常是更讨喜的合作伙伴。"</p>
-<p>
-莱弗里特也抱持相同看法。"放松经济制裁将使伊朗进一步向中国开放，同时为中国带来更多寻求与伊朗做生意的国际竞争对手。"他指出，这正是中国与伊朗未来几年很可能无法发展出"特殊关系"的原因。</p>
-<p>
-<b>重大难关</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18933324/18747427" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18747427_404,00.jpg" alt="USA Xi Jinping und Hassan Rohani in New York" title="中国视伊朗为重要战略伙伴"></a>
-<p>中国视伊朗为重要战略伙伴</p>
-</div>
-<p>建设铁路的提案还有几个重大的难关必须克服。香港智明研究所研究总监许桢指出，北京首先需要展现出对建设铁路的浓厚兴趣。此外，提案中的铁路系统尚未经过商用测试。他表示，与铁道的长度、建设和运营成本相比，未来使用此运输的乘客数量可能低于标准。</p>
-<p>
-此外还存在安全顾虑。许桢指出："单线铁路可轻易成为极端分子或武装分子的目标。目前尚不清楚中国是否拥有足够武装力量和决心，以武力保护铁路安全。"</p>
-<p>
-德国墨卡托中国研究中心(MERICS) 的研究员鲁德华（Moritz Rudolf）也表示质疑。"要实践这个项目非常困难，尤其是它横跨许多不稳定的中亚国家，如吉尔吉斯斯坦和乌兹别克斯坦。此外，中亚国家之间的关系也相当紧张。"</p>
-<p>
-而项目是否能成功，很大程度取决于能获得多少高层人士的支持。莱弗里特表示："如果习近平主席在不久的将来利能亲自前往伊朗，并且将高速铁路作为出访的重点，这个项目很快就能加速运作。没有如此高层级的关注，肯定无法持续太久。"</p>
 
 </p>
 <p>
