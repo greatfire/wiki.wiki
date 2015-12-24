@@ -457,7 +457,7 @@ rechts
 在总统官邸美景宫（Schloss Bellevue）录制的这段讲话中，高克尤其向“正处于打击恐怖主义根源的危险战斗中”的德国联邦国防军士兵们致以问候。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HSZd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国拟修宪取消恐怖分子公民资格</a>
 </h2>
