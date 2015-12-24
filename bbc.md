@@ -39,7 +39,7 @@
 </h2>
 <p>阿富汗南部传来的报道说，经过多天激战，在赫尔曼德省的桑金地区现在几乎完全被塔利班控制。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151223_us_obama_asean" target="bbc-mirror">奥巴马邀请东盟领导人明年在美举行峰会</a>
 </h2>
