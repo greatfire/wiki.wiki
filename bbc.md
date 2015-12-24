@@ -21,7 +21,7 @@
 </h2>
 <p>国际足联前副主席尤金尼奥·费格雷多抵达家乡乌拉圭。他将受到有关涉嫌大规模腐败的起诉。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_russia_india_nuclear" target="bbc-mirror">俄罗斯将在印度兴建六座核电站</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美国名为“黑人命也是命（Black Lives Matter）"的维权活动在圣诞节前全年最忙的购物日在明尼苏达州和加利福尼亚州举行示威。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_belgium_paris_arrest" target="bbc-mirror">比利时警方逮捕巴黎袭击案第九个嫌疑人</a>
 </h2>
@@ -93,13 +93,13 @@
 </h2>
 <p>中国独立时事评论员韩十洲：尽管浦志强案的判决在法理上不公正，在政治上却是一个可接受的权衡。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151224_gal_christmas_decorations" target="bbc-mirror">图辑：2015年两岸三地伦敦圣诞装饰</a>
 </h2>
 <p>2015年圣诞节，两岸三地摆设圣诞布置。BBC所在的英国更是充满圣诞气氛。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_saudi_hospital_fire" target="bbc-mirror">沙特南部医院大火 25人丧生</a>
 </h2>
