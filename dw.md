@@ -17,6 +17,64 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HSiS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">深圳垮塌事故4天前，益相龙曾被勒令停工</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据路透社周四援引政府部门的一份行政命令报道，深圳市益相龙投资发展有限公司，即对深圳垮塌受纳场负有管理责任的公司，曾在事故发生前4天被政府监管部门勒令停工，原因是对安全的忧虑。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B7%B1%E5%9C%B3%E6%BB%91%E5%9D%A1%E4%BA%8B%E6%95%85%E8%AD%A6%E6%96%B9%E5%BC%80%E5%A7%8B%E8%B0%83%E6%9F%A5/a-18934125" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">深圳滑坡事故警方开始调查</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>深圳渣土滑坡严重事故发生两天后，找到幸存者的希望已经非常渺茫。周二早晨，救援人员发现一具遇难者遗体。有报道称，涉事公司一名副总被警方带走。 (22.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B7%B1%E5%9C%B3%E5%91%A8%E6%97%A5%E5%B1%B1%E4%BD%93%E6%BB%91%E5%9D%A1-%E5%A4%9A%E4%BA%BA%E5%A4%B1%E8%81%94/a-18930446" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">深圳周日山体滑坡 多人失联</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>深圳周日发生山体滑波，造成多幢楼房倒塌。截至目前，失联人员总数已经上升到91名。《南方日报》指出，事故原因疑为附近的渣土受纳场违规作业。事件引起网民热议，有人发出"人祸难挡"的评论。
+(21.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%BB%91%E5%9D%A1%E7%81%BE%E9%9A%BE%E9%A6%96%E5%90%8D%E5%B9%B8%E5%AD%98%E8%80%85%E8%8E%B7%E6%95%91-%E6%B6%89%E4%BA%8B%E4%BC%81%E4%B8%9A%E9%81%AD%E6%9F%A5/a-18935722" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">滑坡灾难：首名幸存者获救 涉事企业遭查</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国媒体报道称，在深圳滑坡灾难发生三天之后，救援人员成功营救一名幸存者，找到4名遇难者尸体。与此同时，涉及滑坡事件企业的一名副总被调查人员带走。 (23.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+在周日发生的严重滑坡事故中，截至到目前已有两人被证实死亡，70余人仍在失联。</p>
+<p>
+这一人为事故不禁让人对中国工业安全标准以及监督的可靠性提出质疑。周二，警方搜查了益相龙投资发展有限公司的办公室。</p>
+<p>
+建星项目管理顾问有限公司的副总裁卞玉祥（音）电话告诉路透社，该公司受深圳市委托监督全市的工程项目。建星先是建议益相龙公司停止所有工作，在接下来的数月里又不断要求益相龙停止营业。卞玉祥还说，建星呈报了5个与政府投资项目有关的建筑垃圾受纳程，并对其质量监督提出质疑；益相龙没有对建筑项目周围的地况坡度等进行测量测试，也没有遵守其他安全标准如戴安全帽。</p>
+<p>
+卞玉祥说，在12月16日举行的一次议会上，建星还在呼吁益相龙必须停止所有运营项目。该次会议有光明新区城市管理办公室的官员等到场。"所有参加会议的人都赞同这项建议。"他还补充说，这样益相龙必须停止工作；而建星本身则不具备勒令益相龙停工的权力。</p>
+<p>
+"我的责任是向光明城市管理办公室呈报我所发现的问题。发号指令的事则由城市管理办公室来做。"</p>
+<p>
+路透社电话联络了益相龙公司、光明新区城市管理办公室等，但都无人接听电话。</p>
+<p>
+据新华社之前的报道，发生事故的淤泥受纳场在被要求停工后仍营业多月，期间的收土费估计高达750万元。</p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HSgd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京从中斡旋 叙政府愿与反对派和谈</a>
 </h2>
 <p>
@@ -837,39 +895,6 @@ rechts
 周一被打死的一名警察并非在执行任务中丧生，他搭车来到当地，不巧正赶上事件发生。</p>
 <p>
 青年党民兵已对肯尼亚实施过多次打击。他们要求肯尼亚退出非盟在索马里旨在打击伊斯兰民兵的战斗使命。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HRh9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：中国司法随心所欲</a>
-</h2>
-<p>
-
-<p>
-（德国之声中文网）对浦志强的判决公布后，不少人松了一口气。毕竟，这位著名律师无须再在监狱里服刑了，而他本来完全有可能被判最高８年刑期。不过，也有很多人感到愤怒。因为，如果按照法律，浦志强根本就不应遭拘押。现在，他应被宣布无罪，并因长达19个月的无理关押而得到赔偿。作出他"有罪"、缓刑３年的判决很明显是当局试图在多少保住点面子的情况下了结浦案。因为，该案在公关上成了一场灾难，使中华人民共和国的司法体制显得糟糕透顶，而这又让作为经济重心的中国丑态百出。</p>
-<p>
-<b>律师生涯危险</b></p>
-<p>
-自1990年代起，中国重建并扩充了毛泽东时代被砸烂的司法系统。中国又有了法律、检察官、法官，还有律师。然而，在中国，尤其是在习近平治下的中国，当律师是危险的。自3年前上台以来，习以空前的严酷手段，打击他认为会危及中共统治和他本人的所有人和事：贪官、体制内的政治对手、公民维权人士、自由工会人士，以及律师。2014年5月对浦志强的逮捕不过是一个威吓运动的开场。仅今年夏天，就有200多名律师被捕，约20人迄今仍在狱中。</p>
-<p>
-威吓很可能也是逮捕浦志强的目的。它发出这样的信号：要是像浦这样在国内曾被誉为"中坚"、在国际上有知名度律师也可以被拘捕，那么，无人可以在这个随心所欲的国度里安生。2013年，浦志强尚曾被一家中国杂志评选为促进法治的最有影响力人物。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-18934375/18521084" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18521084_404,00.jpg" alt="von Hein Matthias Kommentarbild App" title="评论作者冯海音"></a>
-<p>评论作者冯海音</p>
-</div> 
-<p>
-<b>威吓运动</b></p>
-<p>
-因为，中共高于法律。如果党认为有必要，法律就会被扭曲、重塑，直到它符合党的要求。通常情况下，中国当局会力图使自己的行为蒙上一层合法性色彩。不过，在浦案上，这一点无法奏效。对他的指控荒唐透顶："寻衅滋事"和 "煽动民族仇恨"。在整整一年半时间里，检方试图拼织起一桩案子；末了，它在历时3年的数千推文中只找到了7条"罪文"。</p>
-<p>
-是的，这7条推文是有点不太恭谨，在语言上有时也略显粗俗，但这就非法了？其中一条讥笑了那位在60年时间里从未投过反对票的人大女代表；另一条批评了当局对2011年列车翻车事故的不当处理；还有一条则是在新疆极端分子的一次杀人恐怖袭击行为后写的，它指出，北京的少数民族政策也要对血案的发生负责。这些推文中完全没有任何内容可以被拿来定罪。</p>
-<p>
-上星期，若干来自德国、加拿大和美国的外交官们在法院大楼前公开抗议审判浦志强，是一件好事情。可惜，人们无法知道，这一抗议行动在对浦志强的相对较轻的判决方面起了何种作用。</p>
 
 </p>
 <p>
