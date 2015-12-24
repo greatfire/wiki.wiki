@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151224/c24china/" target="nyt-mirror">深圳滑坡事故农民工损失惨重</a>
+</h2>
+<p>深圳80%的人口由外来打工者组成，他们也是周日滑坡事故最主要的受害群体。生存压力迫使他们背井离乡，如今却不得不面临死亡、失去亲人和失业的命运。                Jin Liangkuai/Xinhua, via Associated Press                中国深圳，一位幸存者于周三早间在滑坡现场被营救。                                    China Network, via Reuters                    深圳滑坡现场，这名黄衣女子的多位亲人在事故中失踪。                    中国深圳...</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151224/c24china/" target="nyt-mirror">深圳滑坡事故背后的农民工之殇</a>
 </h2>
 <p>深圳80%的人口由外来打工者组成，他们也是周日滑坡事故最主要的受害群体。生存压力迫使他们背井离乡，如今却不得不面临死亡、失去亲人和失业的命运。                Jin Liangkuai/Xinhua, via Associated Press                中国深圳，一位幸存者于周三早间在滑坡现场被营救。                                    China Network, via Reuters                    深圳滑坡现场，这名黄衣女子的多位亲人在事故中失踪。                    中国深圳...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151222/c22myanmar/" target="nyt-mirror">大选获胜后，昂山素季安静过渡欲实现全国和解</a>
 </h2>
 <p>六周前，昂山素季成为缅甸最有权力的人。此后，她一直很少对外发言或露面。权力交接在低调中进行。分析指昂山素季希望实现全国和解，但她也承诺会对现有制度进行整顿。                Lynn Bo Bo/European Pressphoto Agency                这个月，民盟领导人昂山素季在一次清理活动中，在缅甸高穆镇捡垃圾。                缅甸内比都——自缅甸民主领袖昂山素季的政党上个月在选举中大获全胜，她一直很少对外发言和露面。所以当她最近出现在自己的选区，便很快被记者和摄影师包围，他们急于获得一些有关下月新一届议会成员就位以后该党会如何施政的...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151222/c22shenzhen/" target="nyt-mirror">深圳奇迹背后的残酷主题</a>
-</h2>
-<p>深圳从一个小渔村飞速变为中国的现代化大都市，这种爆炸式的增长堪称奇迹，但拥挤、腐败、污染和问责等问题也在积累。周日的山体滑坡可能就是施工渣土违规堆积引发的。                Sim Chi Yin for The New York Times                全球各地销售的消费电子产品，绝大多数都是在中国南部广东省的深圳及其周边地区组装的。                1979年中国实行对外开放政策，将资本主义和外国投资引入中国时，时任中共领导人邓小平选择了从深圳开始试点。深圳位于珠三角地区，靠近香港，当时是一个贫困的村落。如今的深圳——这个名字的大致意思是“深的...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
