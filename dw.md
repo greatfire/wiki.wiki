@@ -240,7 +240,7 @@ rechts
 除了恐怖袭击、刑事犯罪等问题之外，中国警方在假日期间面临的另一挑战是大规模人群聚集。去年新年夜，上海外滩发生严重踩踏事件，造成36人死亡。警方处置不当被视为酿成悲剧的重要原因之一。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTMP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">圣诞前夕：美使馆发警报 北京升安全预警</a>
 </h2>
@@ -275,7 +275,7 @@ rechts
 除了恐怖袭击、刑事犯罪等问题之外，中国警方在假日期间面临的另一挑战是大规模人群聚集。去年新年夜，上海外滩发生严重踩踏事件，造成36人死亡。警方处置不当被视为酿成悲剧的重要原因之一。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HSiS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">深圳垮塌事故4天前，益相龙曾被要求停工</a>
 </h2>
@@ -333,7 +333,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HSiS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">深圳垮塌事故4天前，益相龙曾被勒令停工</a>
 </h2>
@@ -391,7 +391,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HSgd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京从中斡旋 叙政府愿与反对派和谈</a>
 </h2>
