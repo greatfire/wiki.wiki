@@ -57,7 +57,7 @@
 </h2>
 <p>比利时警方在日前的一次突击行动中捕获有一名巴黎袭击嫌疑人，追捕行动继续。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151224_england_toddler_999" target="bbc-mirror">英国三岁女孩冷静报警救母获颁英勇奖</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>沙特南部吉赞医院周四凌晨发生大火，造成至少25人死亡，超过100人受伤。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_china_security_warning" target="bbc-mirror">多个外国驻京使馆警告圣诞期间三里屯安全</a>
 </h2>

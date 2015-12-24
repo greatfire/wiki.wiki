@@ -17,6 +17,40 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HTWz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一名维吾尔人在印尼被捕 或与曼谷袭击案相关联</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）印尼国家警署发言人表示，嫌犯周三（12月23日）在位于雅加达东部的勿加泗（Bekasi）市两处不同地点被逮捕。其中一名是使用假证件的维吾尔人。这正值印尼鉴于恐怖袭击威胁而将安保升级之时，政府在教堂、机场等公共场所部署了15万安保人员。</p>
+<p>
+印尼的主要人口信奉伊斯兰教，基督教徒在该国属于少数群体。此前有印尼官员称，有特别是针对该国基督教徒的确信恐袭威胁。</p>
+<p>
+<b>周三被逮捕的两人</b></p>
+<p>
+被逮捕者中一人名为希达亚图拉（Arif Hidayatullah），是一家私人汽车公司的雇员。他在周三去上班的路上被捕。警方称，他们缴获了一份武装分子名单，名单上的一些身处狱中，另一些则在叙利亚与"伊斯兰国"并肩作战。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18941433/18930438" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18930438_404,00.jpg" alt="Indonesien Polizisten in Jakarta" title="印尼警方"></a>
+<p>印尼警方</p>
+</div> <p>
+警方表示，希达亚图拉承认，受到叙利亚一名目前身处叙利亚的武装分子指使，作为在印尼为"伊斯兰国"招募人员的联系人。另外，警方发现他存有一本制造炸弹的手册。</p>
+<p>
+另一名被逮捕者是名为阿里的维吾尔人，是一名炸弹制造者，在2个月前抵达雅加达。据印尼媒体"Jakarta Globe"周四援引印尼警方报道，此人计划实施自杀式炸弹袭击。</p>
+<p>
+<b>或与曼谷爆炸案有关联</b></p>
+<p>
+报道称，印尼警方表示，阿里与9月的曼谷爆炸案有关联。据消息人士称，阿里是2个月前通过印尼巴淡岛以难民身份入境的，与他同行的还有两名维吾尔人，目前还没有被缉拿归案。在入境印尼前，他们曾在马来西亚和泰国逗留。</p>
+<p>
+上周末，印尼当局在该国爪哇岛西部城市打横（Tasikmalaya）逮捕了9名穆斯林武装嫌犯。当局称，这些人计划对政府官员和什叶派穆斯林群体发动袭击。</p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HTWF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄印年底惯例会晤 加强战略伙伴关系</a>
 </h2>
 <p>
@@ -205,7 +239,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTMP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">圣诞前夕：美使馆发警报 北京提升安全预警</a>
 </h2>
@@ -847,90 +881,6 @@ rechts
 ，中方则称这一说法不符合事实。</p>
 
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HS2s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">滑坡灾难：首名幸存者获救 涉事企业遭查</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）当地时间周三（12月23日），救援人员在泥石堆积物中找到一名19岁青年男子田泽明。这也是周日深圳光明新区爆发
-<a href="http://dw.com/zh/%E6%B7%B1%E5%9C%B3%E5%91%A8%E6%97%A5%E5%B1%B1%E4%BD%93%E6%BB%91%E5%9D%A1-%E5%A4%9A%E4%BA%BA%E5%A4%B1%E8%81%94/a-18930446">严重滑坡灾难</a>
-之后，首名获救的幸存者。此人的姓名也在此前官方公布的76人失联名单中，籍贯为重庆市巫山县。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B7%B1%E5%9C%B3%E6%BB%91%E5%9D%A1%E4%BA%8B%E6%95%85%E8%AD%A6%E6%96%B9%E5%BC%80%E5%A7%8B%E8%B0%83%E6%9F%A5/a-18934125" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">深圳滑坡事故警方开始调查</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>深圳渣土滑坡严重事故发生两天后，找到幸存者的希望已经非常渺茫。周二早晨，救援人员发现一具遇难者遗体。有报道称，涉事公司一名副总被警方带走。 (22.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B7%B1%E5%9C%B3%E6%BB%91%E5%9D%A1%E7%81%BE%E9%9A%BE%E5%8F%91%E7%8E%B0%E7%AC%AC%E4%B8%80%E5%85%B7%E9%81%87%E9%9A%BE%E8%80%85%E9%81%97%E4%BD%93/a-18933321" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">深圳滑坡灾难：发现第一具遇难者遗体</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>深圳滑坡事故发生两天后，现场挖出第一具遇难者遗体。此前媒体报道称，虽然现场增派了更多救援人员，但工作进展有限，仍有数十人失联，有救援人员表示，被埋在泥土下的人生还几率极低。 (22.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B7%B1%E5%9C%B3%E6%BB%91%E5%9D%A1%E7%81%BE%E5%AE%B333%E6%A0%8B%E6%88%BF%E5%B1%8B%E5%8F%97%E6%8D%9F-85%E4%BA%BA%E5%A4%B1%E8%81%94/a-18931451" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">深圳滑坡灾害：33栋房屋受损 85人失联</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国深圳一工业区周日发生严重滑坡灾害，造成数十栋栋房屋倒塌，85人失联。目前迹象显示，当地的一个渣土和建筑垃圾堆放地点可能是事故发源地。 (21.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B7%B1%E5%9C%B3%E5%91%A8%E6%97%A5%E5%B1%B1%E4%BD%93%E6%BB%91%E5%9D%A1-%E5%A4%9A%E4%BA%BA%E5%A4%B1%E8%81%94/a-18930446" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">深圳周日山体滑坡 多人失联</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>深圳周日发生山体滑波，造成多幢楼房倒塌。截至目前，失联人员总数已经上升到91名。《南方日报》指出，事故原因疑为附近的渣土受纳场违规作业。事件引起网民热议，有人发出"人祸难挡"的评论。
-(21.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>中国媒体报道称，施救人员在找到田泽明时，他腿部受伤，但意识清醒。医护人员向其提供氧气和输液，营救工作同时展开。这名幸存者得救后被立即送往医院救治。据称，目前其各方面状态稳定。</p>
-<p>
-此外，在该名幸存者周边地区还找到一名遇难者遗体。这也是周日灾难发生后，迄今发现的第二名遇难者。</p>
-<p>
-<b>"黄金72小时"</b></p>
-<p>
-一般而言，紧急灾害事件发生后的72小时被视为救援工作的"黄金时段"，一旦超过这个时间，幸存者存活的几率将大为减少。深圳滑坡发生于周日（12月20日）中午时分，目前已过72小时。超过4000名救援人员目前仍在滑坡区域的十多个地点试图寻找幸存者。</p>
-<p>
-滑坡事故发生后，深圳官方首次公布的失联人数为91人，此后逐渐下调，截至发稿时，失联人数为75人，其中50名男子，25名女性。</p>
-<p>
-香港《南华早报》周三报道称，部分失踪人员家属对救援工作在周一晚间之周二凌晨暂停5小时表示不满，他们认为这本是进行搜救的最佳时间。</p>
-<p>
-<b>涉事企业疑点重重</b></p>
-<p>
-另据中国媒体报道，深圳市益相龙投资发展有限公司副总于胜利被警方带走，警方还带走了该公司的一些电脑和文件。另有目击者称，此前有民警在该公司门前值守，进出人员须登记。周日发生滑坡的红坳村余泥渣土受纳场由该公司运营管理。</p>
-<p>
-
-</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18935722/18935680" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18935680_401,00.jpg" alt="China Rettungsaktion nach Erdrutsch in Shenzhen" title="营救工作现场"></a>
-<p>营救工作现场</p>
-</div> 专家分析及当地居民反映均显示，此次深圳滑坡事件并非山体滑坡，而是堆积在山上的建筑垃圾和渣土顺坡滑下。由此事件性质也从自然灾害转变为安全生产责任事故。媒体报道显示，发生事故的余泥渣土受纳场运营权在2013年公开招标。一家物业公司中标后立即以75万元的价格将运营权转交益相龙投资发展有限公司。物业公司人员在接受媒体采访时强调，当初是益相龙有限公司主动告知该公司，他们才知道有这个投标项目。
-<p>
-2014年2月，益相龙公司获得有效期为一年的运营建筑渣土业务资格。但直到今年12月，发生事故的渣土场仍在运营，渣土堆积高达百米，并最终导致滑坡灾难。</p>
-<p>
-事发当地政府网站信息显示，有关机构在今年7月曾对益相龙公司违规操作提出警告，并在今年9月再次提醒该公司运营资质已经过期，不能继续从事渣土倾倒业务。但是，除此之外并未采取实质措施加以干涉或处罚。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
