@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_xmas_dinners_world" target="bbc-mirror">节日奉献：全球圣诞大餐汇览</a>
+</h2>
+<p>从欧美火鸡、烤鱼到中南美咸粽子，BBC中文网圣诞夜为您介绍全球各地节日风味菜。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151224_wanke_baoneng_takeover" target="bbc-mirror">中国最大房地产商控制权争夺达成妥协</a>
 </h2>
 <p>中国房地产巨头万科发布声明“欢迎安邦保险成为重要股东”，从上周开始发酵的万科股票被“暴力”增持一事的利益相关方初步形成了妥协格局。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151223_taiwan_china" target="bbc-mirror">蔡英文提两岸政策三原则遭朱立伦反击</a>
 </h2>
 <p>针对台湾民进党总统候选人蔡英文提出，在两岸政策上提倡沟通，“不挑衅”也“不会有意外”，国民党总统候选人朱立伦响应说，蔡不承认九二共识，已是最大挑衅。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151223_shenzhen_landslide_rescue" target="bbc-mirror">深圳滑坡救援 应对受损天然气管道</a>
-</h2>
-<p>深圳滑坡事故救援第四天，找到一名生还者，另外已经发现4具遗体，76人仍然失踪。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
