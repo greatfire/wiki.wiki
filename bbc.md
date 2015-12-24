@@ -21,7 +21,7 @@
 </h2>
 <p>俄罗斯总统普京在克里姆林宫设私宴招待来访的印度总理莫迪。莫迪在社交媒体上说他同普京的交谈“富有成效”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_japan_defense" target="bbc-mirror">日本明年防卫预算首次超过5万亿日元</a>
 </h2>
