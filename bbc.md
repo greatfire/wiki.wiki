@@ -93,19 +93,19 @@
 </h2>
 <p>三岁的爱玛（Emma）看见怀孕的母亲从楼梯上摔下之后，自己拨打了999报警……</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/12/151224_viewpoint_china_pu_zhiqiang_politics" target="bbc-mirror">观点：浦志强案判决的政治解读</a>
 </h2>
 <p>中国独立时事评论员韩十洲：尽管浦志强案的判决在法理上不公正，在政治上却是一个可接受的权衡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151224_gal_christmas_decorations" target="bbc-mirror">图辑：2015年两岸三地伦敦圣诞装饰</a>
 </h2>
 <p>2015年圣诞节，两岸三地摆设圣诞布置。BBC所在的英国更是充满圣诞气氛。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_saudi_hospital_fire" target="bbc-mirror">沙特南部医院大火 25人丧生</a>
 </h2>
