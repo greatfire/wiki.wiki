@@ -60,7 +60,7 @@
 在缅甸，两名被告被看作是泰国当局的受害者，从而引发民愤。鉴于有传闻称，一些民众将发起针对该判决的抗议活动，泰国驻仰光大使馆加强了安保措施。</p>
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTOe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟警告波兰不要挖空法治国家</a>
 </h2>
@@ -381,7 +381,7 @@
 在过去五年内，叙利亚内战已经造成约30万人死亡，数百万人流离失所。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HSei?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“我们展示了真实的自我”</a>
 </h2>
