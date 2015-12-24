@@ -98,7 +98,7 @@
 在过去五年内，叙利亚内战已经造成约30万人死亡，数百万人流离失所。</p>
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HSei?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“我们展示了真实的自我”</a>
 </h2>

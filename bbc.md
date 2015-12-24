@@ -21,7 +21,7 @@
 </h2>
 <p>沙特南部吉赞医院周四凌晨发生大火，造成至少25人死亡，超过100人受伤。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151224_wanke_baoneng_takeover" target="bbc-mirror">中国最大房地产商控制权争夺达成妥协</a>
 </h2>
