@@ -21,7 +21,7 @@
 </h2>
 <p>国际足联前副主席尤金尼奥·费格雷多抵达家乡乌拉圭。他将受到有关涉嫌大规模腐败的起诉。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_russia_india_nuclear" target="bbc-mirror">俄罗斯将在印度兴建六座核电站</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>台湾总统选举在三个星期后即将投票，这次的选举的一个特点是气氛冷清，这是台湾从1996年民主化直选总统以来罕见现象。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_us_black_lives_matter" target="bbc-mirror">美国圣诞前发生“黑人命也是命”抗议活动</a>
 </h2>
