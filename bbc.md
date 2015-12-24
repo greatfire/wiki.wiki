@@ -69,7 +69,7 @@
 </h2>
 <p>台湾总统大选，唯一一场副总统候选人辩论会将在26日举行，国民党王如玄、民进党陈建仁与民国党徐欣莹三位辩论素人，如何相互出招，各界密切关注。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_modi_putin_dinner" target="bbc-mirror">普京宴请印度总理莫迪 谈判侧重防务</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>北京警方圣诞节期间启动黄色等级预警；美英等多个国家驻华使馆称北京三里屯地区可能出现针对西方人士的威胁。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_china_security_warning" target="bbc-mirror">北京在圣诞期间启动黄色安全预警</a>
 </h2>
 <p>北京警方圣诞节期间启动黄色等级预警；美英驻华使馆称北京三里屯地区可能出现针对西方人士的威胁。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_xmas_dinners_world" target="bbc-mirror">节日奉献：全球圣诞大餐汇览</a>
 </h2>
