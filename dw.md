@@ -17,6 +17,37 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HTif?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">尼日利亚一液化石油站发生大火</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据尼日利亚警方公布的消息，位于该国东南部阿南布拉州的这座液化石油气站周四（12月24日）就燃起了大火。当地媒体报道说，运输液化天然气的气罐车由于没有按照规定进行足够的冷却，因此在输气时发生爆炸。</p>
+<p>
+事故发生地点附近的60辆汽车以及附近多幢建筑物都随之起火。有目击者表示，由于火势巨大，救援人员和车辆难以接近出事地点。大火燃烧了数个小时。当地媒体称，大火可能已经造成100人死亡。一些遇难者在事故发生时刚好前往这个液化气站为圣诞节烹制食物购买煤气。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
+<p lang="en" dir="ltr">Gas tanker truck fire kills over 100 people in Nnewi <a href="https://t.co/kheSYt26qu">https://t.co/kheSYt26qu</a> via <a href="https://twitter.com/todayng">@todayng</a> <a href="https://t.co/wq3K1Tt8sQ">pic.twitter.com/wq3K1Tt8sQ</a></p>— Nigeria Newsdesk (@NigeriaNewsdesk) <a href="https://twitter.com/NigeriaNewsdesk/status/680268043453218816">December 25, 2015</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+尼日利亚官方救援组织Nema没有确认死亡人数。这一组织的一名代表说，工作人员仍在事故现场了解情况。此前警方确认已经至少有6人死于这起爆炸。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
+<p lang="en" dir="ltr">Scores killed as explosion rocks Nnewi <a href="https://t.co/yehVXejlvr">https://t.co/yehVXejlvr</a> via <a href="https://twitter.com/DailyPostNGR">@dailypostngr</a> <a href="https://t.co/DrLhqKwtUF">pic.twitter.com/DrLhqKwtUF</a></p>— Nigeria Newsdesk (@NigeriaNewsdesk) <a href="https://twitter.com/NigeriaNewsdesk/status/680085572593909760">December 24, 2015</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+尼日利亚是非洲最大的天然气出产国。输气管道起火在该国并非罕见，一方面是这些管道维护状态不佳，另一方面还有一些犯罪分子偷取液化天然气在黑市上销售。2007年该国就曾发生过天然气管道爆炸事故，造成40人死亡。</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HTeJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新疆一正厅级官员被调查</a>
 </h2>
 <p>
@@ -794,35 +825,6 @@ rechts
 《新苏黎世报》接着指出："虽然浦志强获释，但中国当权者的信息相当明确。谁要是公开批评共产党，就会成为安全部门的目标。这场判决是对言论自由的重击，也是对其他政府批评人士杀一儆百的做法。"</p>
 <p>
 <em>[摘编自其它媒体，不代表德国之声观点]</em></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HSLy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">教宗方济各获2016年度卡尔奖</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）2016年度卡尔奖将授予教宗方济各。卡尔奖委员会和亚琛市周三（12月23日）公布了这一决定。与常规不同，2016年的授奖仪式将不是在亚琛，而是在罗马举行。具体日期待定。</p>
-<p>
-卡尔奖设立于1950年，颁奖对象是为欧洲统一做出特殊贡献的人士和组织。方济各教宗成为该奖的第58名得主。卡尔奖委员会在陈述颁奖理由时指出，数年来，欧盟经历了危机和挫折，"在这个许多欧洲男女公民找寻生活方向的时刻，方济各教宗陛下传播了希望和激励人心的信息" 。卡尔奖委员会称，这位教宗是"良心之音"，警示要把人置于中心地位，提醒欧洲，有责任以其创建之父的理想为基础，实现和平、自由、法治、民主和团结。</p>
-<p>
-<b>卡尔大帝-欧洲统一第一人</b></p>
-<p>
-卡尔奖的全名为"亚琛国际卡尔奖"，每年颁发一次，是欧洲最重要奖项之一。卡尔奖得名于卡尔大帝（公元747／748-814）。卡尔大帝被视为统一欧洲的第一人。八世纪末叶，卡尔大帝选择亚琛为自己的皇宫所在地。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18936906/18936356" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18936356_404,00.jpg" alt="Papst Franziskus "></a>
-
-</div> <p>
-此前，已有一位教宗成为卡尔奖得主。2004年，约翰·保罗二世在罗马荣获"特别"卡尔奖。方济各教宗所获的是传统奖项。</p>
-<p>
-在传统上，卡尔奖颁奖仪式在基督升天节那一天举行。历届卡尔奖获奖者中包括阿登纳（Konrad Adenauer，1954）、西班牙国王卡洛斯一世（Juan Carlos I.，1982）、密特朗和科尔（François Mitterrand und Helmut Kohl，1988）、宗教融合团体泰泽（Taize）创始人舒茨（Frere Roger Schutz，1989）、默克尔（Angela Merkel，2008）</p>
-<p>
-2015年，欧盟议会议长舒尔茨获颁卡尔奖。</p>
 
 </p>
 <p>
