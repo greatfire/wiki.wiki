@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151225_syrian_rebel_leaders_died" target="bbc-mirror">叙利亚主要叛军多名领袖在空袭中死亡</a>
+</h2>
+<p>叙利亚实力最强的叛军组织伊斯兰军的首领和多名领袖在大马士革东部一次空袭中丧生。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_taiwan_presidential_debate" target="bbc-mirror">台湾总统候选人首次电视发表政见</a>
 </h2>
 <p>台湾总统大选的三位候选人周五（12月25日）晚间进行了首次电视政见发表会。朱立伦、蔡英文及宋楚瑜三人分三轮各10分钟的方式发表演说。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>印度总理莫迪出访归国途中出人意料地在巴基斯坦停留访问，将会见东道主总理谢里夫。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151225_china_importtax" target="bbc-mirror">中国调关税遏制海外代购促国内消费</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>从罗马到北京，全球各地的人们以自己的方式纪念圣诞日。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151225_japan_korea_comfort_women" target="bbc-mirror">日韩外长会将寻求解决慰安妇问题</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_sangin_recapture_bldg" target="bbc-mirror">阿富汗称重夺被塔利班占据桑金部分建筑</a>
 </h2>
 <p>阿富汗官员说，阿富汗军方在美军空袭的支援下，已经重夺赫尔曼德省桑金镇的多座政府建筑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_gauthier_china_visa" target="bbc-mirror">一法国驻华记者可能被迫离开中国</a>
-</h2>
-<p>一名法国驻中国记者可能被迫步半岛电视台记者因为报道方面的原因，不获续批签证而要离开中国的后尘。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
