@@ -17,17 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_hongkong_lin_xi_cancellation" target="bbc-mirror">香港著名填词人林夕“被举报”  内地活动取消</a>
+</h2>
+<p>香港著名填词人林夕在微博上“被举报”不爱国，原本于广西大学的活动被逼取消。林夕是被香港亲北京团体“爱港行动”召集人陈净心“举报”的又一香港演艺界人士。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_wan_qingliang_trial" target="bbc-mirror">涉嫌受贿1.1亿元 原广州市委书记万庆良受审</a>
 </h2>
 <p>南宁市检察院在起诉书称，万庆良利用职务之便，为15个公司和个人在企业发展、项目开发、规划调整、职务晋升等事项上提供“帮助”。万庆良是中共十八大后广东首位落马的省部级官员。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151225_uk_queen_christmas_message" target="bbc-mirror">英女王圣诞讲话将谈及“黑暗时刻”的希望</a>
 </h2>
 <p>在每年一度的圣诞节日讲话中，英女王伊丽莎白二世将会提到在“黑暗时刻”当中寻找希望的话题，并且说节日就是一个“心存感激”的时刻。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_sangin_recapture_bldg" target="bbc-mirror">阿富汗称重夺被塔利班占据桑金部分建筑</a>
 </h2>
@@ -39,7 +45,7 @@
 </h2>
 <p>一名法国驻中国记者可能被迫步半岛电视台记者因为报道方面的原因，不获续批签证而要离开中国的后尘。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_us_iran_hostage_restitution" target="bbc-mirror">美国将向伊朗大使馆扣留事件美国人质赔偿</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/12/151224_viewpoint_china_pu_zhiqiang_politics" target="bbc-mirror">观点：浦志强案判决的政治解读</a>
 </h2>
 <p>中国独立时事评论员韩十洲：尽管浦志强案的判决在法理上不公正，在政治上却是一个可接受的权衡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151224_gal_christmas_decorations" target="bbc-mirror">图辑：2015年两岸三地伦敦圣诞装饰</a>
-</h2>
-<p>2015年圣诞节，两岸三地摆设圣诞布置。BBC所在的英国更是充满圣诞气氛。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
