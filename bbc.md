@@ -33,7 +33,7 @@
 </h2>
 <p>阿富汗官员说，阿富汗军方在美军空袭的支援下，已经重夺赫尔曼德省桑金镇的多座政府建筑。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_gauthier_china_visa" target="bbc-mirror">一法国驻华记者可能被迫离开中国</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>1979年伊朗人质事件的美国人质在可怖遭遇过后36年，将可获得赔偿。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151224_vid_china_security_warning" target="bbc-mirror">视频：圣诞节北京三里屯加强保安</a>
 </h2>
