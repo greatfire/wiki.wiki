@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d25am4jn3jtwv.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1zg4pcthrwbwl.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,7 +21,7 @@
                 <td></td>
                 
         
-        <td><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://db4ntzw9weua3.cloudfront.net">https://db4ntzw9weua3.cloudfront.net</a><br/><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/><a href="https://d3nw6kcmyopsns.cloudfront.net">https://d3nw6kcmyopsns.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d1nfzinqpp07se.cloudfront.net">https://d1nfzinqpp07se.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://db4ntzw9weua3.cloudfront.net">https://db4ntzw9weua3.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/12/422839/" target="cdt-mirror">【对比新闻】北京大气污染治理“取得阶段性成效”</a>
@@ -52,6 +52,19 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8F%91%E6%94%B9
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="https://chinadigitaltimes.net/chinese/2015/12/%E3%80%90%E7%9C%9F%E7%90%86%E9%83%A8%E3%80%91-6/" target="cdt-mirror">【真理部】关于计生法修改删除失独补助</a>
+</h2>
+<p><p>全国人大通知：请注意，网上关于计生法修改删除失独补助的报道是错误的，请通知本媒体网站、微信、微博等各平台不要转载，已经发报道的请删除。</p>
+<p>【“真理部”是网民对中国共产党中央委员会宣传部和其下属的各省宣传部，以及国务院新闻办公室，互联网信息办公室，中央文明办，国家新闻出版广电总局，文化部等一系列言论出版审查机构的总称。】</p>
+<p><a href="http://chinadigitaltimes.net/chinese/files/2011/05/zhenlibu.jpg"><img title="zhenlibu" src="http://chinadigitaltimes.net/chinese/files/2011/05/zhenlibu.jpg" alt="" width="550" height="120" srcset="http://chinadigitaltimes.net/chinese/files/2011/05/zhenlibu-300x65.jpg 300w, http://chinadigitaltimes.net/chinese/files/2011/05/zhenlibu.jpg 550w" sizes="(max-width: 550px) 100vw, 550px"></a></p>
+<hr><p><small>© Xiao Qiang for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
+<a href="https://chinadigitaltimes.net/chinese/2015/12/%E3%80%90%E7%9C%9F%E7%90%86%E9%83%A8%E3%80%91-6/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E7%9C%9F%E7%90%86%E9%83%A8%E6%8C%87%E4%BB%A4/?category=18271" rel="tag">真理部指令</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A4%B1%E7%8B%AC/?category=18271" rel="tag">失独</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A4%B1%E7%8B%AC%E5%AE%B6%E5%BA%AD/?category=18271" rel="tag">失独家庭</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/12/%E3%80%90%E5%9B%BE%E8%AF%B4%E5%A4%A9%E6%9C%9D%E3%80%91%E5%A4%96%E5%9B%B4%E5%85%B3%E7%B3%BB%E7%BB%B4%E6%8A%A4%E8%B4%B9%E7%94%A8%E6%98%8E%E7%BB%86/" target="cdt-mirror">【图说天朝】外围关系维护费用明细</a>
 </h2>
@@ -559,32 +572,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E8%B4%BA%E5%8D%AB
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2015/12/%E8%98%8B%E6%9E%9C%E6%97%A5%E5%A0%B1%EF%BD%9C%E8%B3%80%E8%A1%9E%E6%96%B9-%E6%B3%95%E5%BE%8B%E7%95%8C%E7%9A%84%E8%89%AF%E7%9F%A5%E5%92%8C%E5%8B%87%E6%B0%A3%E5%9C%A8%E5%93%AA%E8%A3%8F%EF%BC%9F/" target="cdt-mirror">蘋果日報｜賀衞方：法律界的良知和勇氣在哪裏？</a>
-</h2>
-<p><p>作為浦志強多年好友，更作為中國司法改革長期的推動者，我覺得有義務對本案提出自己的看法。我也在12月10日就這些看法寫信給北京市第二中級法院合議庭法官。</p>
-<p>我看到用於指控浦志強的所有證據，即他所發表的編號共十二條其實只有七則的微博。我相信，不需要法學專業素養，稍具常識的人都會看出來，假如這也可以成為定罪和判刑的依據，豈不是讓人笑掉大牙？</p>
-<p>涉嫌尋釁滋事的前兩條，完全屬於對公職人員或公眾人物的正常批評範疇。對於某發言人的有些嘲弄的言辭沒有越出批評的範圍。申紀蘭是全國人大代表，毛新宇是全國政協委員，浦志強認為他們缺乏履行職責的能力和表現，提出批評，這也完全是在行使憲法所保障的公民權利，包括言論自由和公民對於公職人員提出批評的權利。當然，浦的微博用語尖刻，也許讓受批評的人感到難受。假如他們認為這種言辭給他們的名譽權造成傷害，完全可以依據民法保障名譽權的條款提起民事訴訟。這跟尋釁滋事扯不上任何關係。</p>
-<p>至於第三條，浦志強的微博針對的是2012年出版的一本書，項平的《中國大邏輯：沒有共產黨，為甚麼不行？》，書名之下還標註「一本中國人應該讀的書」。浦志強言辭激烈地批評了作者，說：「你寫出這種破書，簡直就是無恥之尤！要不是吳虹飛進去了，你的祖宗也會受性侵的！你讓我看着就特噁心！哼！」這裏的確有對執政黨態度上的不恭，但主要指向仍然是書的作者。我們都應該承認，歌頌共產黨的書也很可能是爛書或「破書」，作者也未必不是「無恥之尤」。更重要的是，浦志強激憤的言論也僅僅是對一本書作者的嚴厲批評，哪裏說得上是尋釁滋事？</p>
-<p>至於涉及民族關係與民族政策的微博，浦志強對於地方政府在西藏、新疆的某些做法以及昆明火車站的殺戮事件的評論再清楚不過地表明，他一方面旗幟鮮明地譴責恐怖行為，另一方面，他呼籲檢討我們的民族政策和現實做法，呼籲尊重宗教信仰和習俗，反對以「制人」的方式對待少數民族同胞。凡是讀過這幾條微博的人，都能夠感受到作者對於民族裂痕和民族仇恨的憂心忡忡。</p>
-<p>呼籲民族和解變煽動仇恨</p>
-<p>然而，這樣的微博卻被作為煽動民族仇恨的言論，這真是不折不扣的顛倒黑白。《刑法》第249條規定的是煽動民族仇恨、民族歧視，浦志強的言論指向恰恰相反，是期盼民族政策的改善以及民族之間的尊重與和解。作為一個漢族知名律師，他這樣的呼籲只會讓藏族、維吾爾族同胞感受到來自漢族的濃濃親情與善意理解，怎麼會在控方那裏變成了煽動民族仇恨？這裏還有沒有最起碼的邏輯和理性？</p>
-<p>我與浦志強交往近三十年，一直很關注他所代理的一些案件，還多次共同參加一些學術論壇，屬於那種無話不談的朋友。根據我長期的觀察，浦志強是那種最誠摯的愛國者，因為職業的緣故，他對於國家政治法律制度建設有着最深切的關注，當然對於某些弊端也有着更痛切的感受。正是因為這種熾熱的情感，他的言辭才會如此不假修飾，直來直去。</p>
-<p>在一些人看來，他的這種風格太不世故，會給自己招惹麻煩。但他義無反顧，百折不撓。讓我特別感佩的是，此次蒙難，公安、檢察等機構一年半的時間查下來，居然沒有絲毫經濟問題，也沒有其他任何違反職業規則的行為， 只能拿出這區區七條微博作為指控證據 ，這也反襯出他是我們這個時代多麼優秀的一位法律職業者。</p>
-<p>1978年我考入大學學習法律時，我們曾有一本名為《冤假錯案選編》的教學材料，其中收入了一些發生在文化大革命期間的典型冤案，絕大多數屬於因言獲罪、判決邏輯極度荒唐的案例。我們讀書期間，國家發生的一個重大事件就是鄧小平、胡耀邦等中國共產黨的領導人，以巨大的魄力平反各類冤假錯案，為黨和政府贏得了新的合法性基礎，也成為啟動我國法制建設的「開場鑼鼓」。那時，自己作為一個法律學生，真誠地相信今後我們這個國家不會再發生這類文字獄了。但是，後來的情況表明，這種期許顯然是過於樂觀了。</p>
-<p>我當日在給合議庭法官的信中說，面對浦志強案，我們是否能夠創造一個里程碑，一個證明中國法律職業界仍然具有良知、勇氣和起碼專業水準的里程碑？全世界的目光都在聚焦這宗審判，看你們的了！但是，我現在看到的結果是：「合法行為被判非法，毫無法理可言。」</p>
-<p>賀衞方<br>
-北京大學法學院教授</p>
-<p><img src="http://chinadigitaltimes.net/chinese/files/2015/12/b23616438199-150x150.jpg" alt=""></p>
-<p><small>本文由自动聚合程序取自网络，内容和观点不代表数字时代立场</small></p>
-<p>请在<a href="https://getlantern.org/">这里</a>下载最新版Lantern 2.0，翻墙快速易用小巧安全。</p>
-<hr><p><small>© 骨哥 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
-<a href="https://chinadigitaltimes.net/chinese/2015/12/%E8%98%8B%E6%9E%9C%E6%97%A5%E5%A0%B1%EF%BD%9C%E8%B3%80%E8%A1%9E%E6%96%B9-%E6%B3%95%E5%BE%8B%E7%95%8C%E7%9A%84%E8%89%AF%E7%9F%A5%E5%92%8C%E5%8B%87%E6%B0%A3%E5%9C%A8%E5%93%AA%E8%A3%8F%EF%BC%9F/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E8%B4%BA%E5%8D%AB%E6%96%B9/?category=18271" rel="tag">贺卫方</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B5%A6%E5%BF%97%E5%BC%BA/?category=18271" rel="tag">浦志强</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B5%A6%E5%BF%97%E5%BC%BA%E6%A1%88/?category=18271" rel="tag">浦志强案</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
@@ -596,7 +583,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E8%B4%BA%E5%8D%AB
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d22weoaxwadxjh.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://db4ntzw9weua3.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -606,5 +593,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E8%B4%BA%E5%8D%AB
                 <td></td>
                 
         
-        <td><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/><a href="https://db4ntzw9weua3.cloudfront.net">https://db4ntzw9weua3.cloudfront.net</a><br/><a href="https://d1rajlu05raxl4.cloudfront.net">https://d1rajlu05raxl4.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://db4ntzw9weua3.cloudfront.net">https://db4ntzw9weua3.cloudfront.net</a><br/><a href="https://d1rajlu05raxl4.cloudfront.net">https://d1rajlu05raxl4.cloudfront.net</a><br/><a href="https://d3nw6kcmyopsns.cloudfront.net">https://d3nw6kcmyopsns.cloudfront.net</a><br/><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/></td>    </tr>
 </table>

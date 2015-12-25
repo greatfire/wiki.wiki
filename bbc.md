@@ -93,7 +93,7 @@
 </h2>
 <p>中国全国人大常委会就全面开放“二孩”草案展开为期一周讨论，哪些问题仍有待商榷？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_hongkong_lin_xi_cancellation" target="bbc-mirror">香港著名填词人林夕“被举报”  内地活动取消</a>
 </h2>
