@@ -21,7 +21,7 @@
 </h2>
 <p>叙利亚实力最强的叛军组织伊斯兰军的首领和多名领袖在大马士革东部一次空袭中丧生。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_taiwan_presidential_debate" target="bbc-mirror">台湾总统候选人首次电视发表政见</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国通过调整进口关税，拟使海外代购的成本大幅上升，促进国内消费。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151225_world_xmas_marked" target="bbc-mirror">图片报道：全球各地圣诞纪念活动</a>
 </h2>
