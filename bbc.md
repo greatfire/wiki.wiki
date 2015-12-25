@@ -63,7 +63,7 @@
 </h2>
 <p>美国名为“黑人命也是命（Black Lives Matter）"的维权活动在圣诞节前全年最忙的购物日在明尼苏达州和加利福尼亚州举行示威。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_belgium_paris_arrest" target="bbc-mirror">比利时警方逮捕巴黎袭击案第九个嫌疑人</a>
 </h2>
