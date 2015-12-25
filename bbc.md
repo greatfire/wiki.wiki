@@ -75,13 +75,13 @@
 </h2>
 <p>中共中纪委机关报《中国纪检监察报》周五（25号）以《“绰号”见“民心”》为题，发文总结落马贪官和其背后绰号的关系，称“多听听百姓给官员起的绰号，可惩处贪官污吏”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_macau_church_attempted_self_immolation" target="bbc-mirror">澳门男子不满政府施政　圣诞日意图自焚　</a>
 </h2>
 <p>一名澳门男子因不满政府，于圣诞节清晨企图在澳门主教座堂自焚，幸得他人阻止，悲剧未有发生。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151225_japan_professor_book" target="bbc-mirror">日本学者：中共与日军共谋对抗国军</a>
 </h2>
