@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_wan_qingliang_trial" target="bbc-mirror">涉嫌受贿1.1亿元 原广州市委书记万庆良受审</a>
+</h2>
+<p>南宁市检察院在起诉书称，万庆良利用职务之便，为15个公司和个人在企业发展、项目开发、规划调整、职务晋升等事项上提供“帮助”。万庆良是中共十八大后广东首位落马的省部级官员。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151225_uk_queen_christmas_message" target="bbc-mirror">英女王圣诞讲话将谈及“黑暗时刻”的希望</a>
 </h2>
 <p>在每年一度的圣诞节日讲话中，英女王伊丽莎白二世将会提到在“黑暗时刻”当中寻找希望的话题，并且说节日就是一个“心存感激”的时刻。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151224_gal_christmas_decorations" target="bbc-mirror">图辑：2015年两岸三地伦敦圣诞装饰</a>
 </h2>
 <p>2015年圣诞节，两岸三地摆设圣诞布置。BBC所在的英国更是充满圣诞气氛。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_saudi_hospital_fire" target="bbc-mirror">沙特南部医院大火 25人丧生</a>
-</h2>
-<p>沙特南部吉赞医院周四凌晨发生大火，造成至少25人死亡，超过100人受伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
