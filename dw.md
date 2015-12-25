@@ -227,7 +227,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTbd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德外长强调不派地面部队去叙利亚</a>
 </h2>
@@ -262,7 +262,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTaX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">山东平邑石膏矿坍塌 20多人被困井下</a>
 </h2>
@@ -343,7 +343,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTa0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">教宗方济各呼吁“怜悯的心肠”</a>
 </h2>
@@ -374,7 +374,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTWz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一名维吾尔人在印尼被捕 或与曼谷袭击案相关联</a>
 </h2>
