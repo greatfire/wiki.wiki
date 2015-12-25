@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151225_uk_peake_wrong_number" target="bbc-mirror">“这是地球吗？”英国宇航员皮克打错电话道歉</a>
+</h2>
+<p>目前正在国际空间站的英国宇航员皮克在推特发文道歉，他说他从太空中打错电话号码，还问对方“哈啰，这是地球吗？”</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151225_syrian_rebel_leaders_died" target="bbc-mirror">叙利亚主要叛军多名领袖在空袭中死亡</a>
 </h2>
 <p>叙利亚实力最强的叛军组织伊斯兰军的首领和多名领袖在大马士革东部一次空袭中丧生。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151225_uk_queen_christmas_message" target="bbc-mirror">英女王圣诞讲话将谈及“黑暗时刻”的希望</a>
 </h2>
 <p>在每年一度的圣诞节日讲话中，英女王伊丽莎白二世将会提到在“黑暗时刻”当中寻找希望的话题，并且说节日就是一个“心存感激”的时刻。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_sangin_recapture_bldg" target="bbc-mirror">阿富汗称重夺被塔利班占据桑金部分建筑</a>
-</h2>
-<p>阿富汗官员说，阿富汗军方在美军空袭的支援下，已经重夺赫尔曼德省桑金镇的多座政府建筑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
