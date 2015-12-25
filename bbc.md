@@ -39,7 +39,7 @@
 </h2>
 <p>今年11月，日本筑波大学名誉教授远藤誉撰写的《毛泽东 与日军共谋的男人》一书在日本出版。作者论证了毛泽东率领的中共与日本驻上海的特务机关合作打击国民党的史实。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_hongkong_lin_xi_cancellation" target="bbc-mirror">香港著名填词人林夕“被举报”  内地活动取消</a>
 </h2>
