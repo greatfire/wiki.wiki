@@ -164,7 +164,7 @@ rechts
 尼日利亚是非洲最大的天然气出产国。输气管道起火在该国并非罕见，一方面是这些管道维护状态不佳，另一方面还有一些犯罪分子偷取液化天然气在黑市上销售。2007年该国就曾发生过天然气管道爆炸事故，造成40人死亡。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTeJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新疆一正厅级官员被调查</a>
 </h2>
