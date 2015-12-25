@@ -75,7 +75,7 @@
 </h2>
 <p>从罗马到北京，全球各地的人们以自己的方式纪念圣诞日。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151225_japan_korea_comfort_women" target="bbc-mirror">日韩外长会将寻求解决慰安妇问题</a>
 </h2>
