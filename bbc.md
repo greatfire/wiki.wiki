@@ -51,7 +51,7 @@
 </h2>
 <p>一名法国驻中国记者可能被迫步半岛电视台记者因为报道方面的原因，不获续批签证而要离开中国的后尘。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_us_iran_hostage_restitution" target="bbc-mirror">美国将向伊朗大使馆扣留事件美国人质赔偿</a>
 </h2>

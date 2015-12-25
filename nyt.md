@@ -80,7 +80,7 @@
 </h2>
 <p>作为中国经济奇迹的缩影，深圳也出现了高速发展的典型问题：房地产失控式增长，施工图快不求好，渣土乱倾倒。其结果是解决一个问题，制造另一个问题。                Brent Lewin/Bloomberg                中国深圳南山区的住宅楼夜景。                                    ChinaFotoPress, via Getty Images                    中国广东省的深圳经济特区管理线——1984年，“二线”正在建设施工中。                                        ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/sports/20151224/c24chinamarbury/" target="nyt-mirror">篮球明星马布里获得中国绿卡</a>
 </h2>
