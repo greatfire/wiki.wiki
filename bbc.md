@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151225_japan_professor_book" target="bbc-mirror">日本学者：中共曾与日军共谋对抗国军</a>
+</h2>
+<p>今年11月，日本筑波大学名誉教授远藤誉撰写的《毛泽东 与日军共谋的男人》一书在日本出版。作者论证了毛泽东率领的中共与日本驻上海的特务机关合作打击国民党的史实。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_hongkong_lin_xi_cancellation" target="bbc-mirror">香港著名填词人林夕“被举报”  内地活动取消</a>
 </h2>
 <p>香港著名填词人林夕在微博上“被举报”不爱国，原本于广西大学的活动被逼取消。林夕是被香港亲北京团体“爱港行动”召集人陈净心“举报”的又一香港演艺界人士。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>阿富汗官员说，阿富汗军方在美军空袭的支援下，已经重夺赫尔曼德省桑金镇的多座政府建筑。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_gauthier_china_visa" target="bbc-mirror">一法国驻华记者可能被迫离开中国</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151224_vid_england_toddler_999" target="bbc-mirror">视频：英国三岁女孩打999救怀孕妈妈</a>
 </h2>
 <p>三岁的爱玛（Emma）看见怀孕的母亲从楼梯上摔下之后，自己拨打了999报警……</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/12/151224_viewpoint_china_pu_zhiqiang_politics" target="bbc-mirror">观点：浦志强案判决的政治解读</a>
-</h2>
-<p>中国独立时事评论员韩十洲：尽管浦志强案的判决在法理上不公正，在政治上却是一个可接受的权衡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
