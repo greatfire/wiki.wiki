@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_taiwan_presidential_debate" target="bbc-mirror">台湾总统候选人首次电视发表政见</a>
+</h2>
+<p>台湾总统大选的三位候选人周五（12月25日）晚间进行了首次电视政见发表会。朱立伦、蔡英文及宋楚瑜三人分三轮各10分钟的方式发表演说。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151225_pope_christmas" target="bbc-mirror">教皇方济各祝愿世界和平与和解</a>
 </h2>
 <p>罗马天主教教皇方济各发表圣诞文告，提到应对战争、恐怖主义、移民危机等广泛问题。他又祝愿世界和平与和解。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_gauthier_china_visa" target="bbc-mirror">一法国驻华记者可能被迫离开中国</a>
 </h2>
 <p>一名法国驻中国记者可能被迫步半岛电视台记者因为报道方面的原因，不获续批签证而要离开中国的后尘。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_us_iran_hostage_restitution" target="bbc-mirror">美国将向伊朗大使馆扣留事件美国人质赔偿</a>
-</h2>
-<p>1979年伊朗人质事件的美国人质在可怖遭遇过后36年，将可获得赔偿。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
