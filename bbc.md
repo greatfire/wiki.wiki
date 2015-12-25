@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151225_pope_christmas" target="bbc-mirror">教皇方济各祝愿世界和平与和解</a>
+</h2>
+<p>罗马天主教教皇方济各发表圣诞文告，提到应对战争、恐怖主义、移民危机等广泛问题。他又祝愿世界和平与和解。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151225_uk_nhs_number_1" target="bbc-mirror">英国NHS合唱团赢得圣诞节单曲榜冠军</a>
 </h2>
 <p>英国NHS全民健保服务一个地区医院的医护职员合唱团的一首慈善歌曲，击败当红歌星贾斯汀·比伯，赢得了圣诞节单曲榜冠军宝座。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_us_iran_hostage_restitution" target="bbc-mirror">美国将向伊朗大使馆扣留事件美国人质赔偿</a>
 </h2>
 <p>1979年伊朗人质事件的美国人质在可怖遭遇过后36年，将可获得赔偿。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151224_vid_china_security_warning" target="bbc-mirror">视频：圣诞节北京三里屯加强保安</a>
-</h2>
-<p>中国北京警方宣布在圣诞节期间启动黄色等级预警；英美等国大使馆针对三里屯发布安全警示。BBC记者史蒂芬·埃文斯报道。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
