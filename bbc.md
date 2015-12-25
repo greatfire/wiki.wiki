@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151225_japan_korea_comfort_women" target="bbc-mirror">日韩外长会将寻求解决慰安妇问题</a>
+</h2>
+<p>日本外相岸田文雄周五表示，他与韩国外长伊炳世的会谈正在向下周一的方向调整，希望全力把慰安妇问题向达成协议的方向推进。日本政府可能建立一项政府基金来解决两国间长期争议的二战性奴问题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151225_japan_professor_book" target="bbc-mirror">日本学者：中共曾与日军共谋对抗国军</a>
 </h2>
 <p>今年11月，日本筑波大学名誉教授远藤誉撰写的《毛泽东 与日军共谋的男人》一书在日本出版。作者论证了毛泽东率领的中共与日本驻上海的特务机关合作打击国民党的史实。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_japan_defense" target="bbc-mirror">日本明年防卫预算首次超过5万亿日元</a>
 </h2>
 <p>日本2016年防卫开支同比增加1.5%，约413亿美元规模，用于加强岛屿防卫和引进“鱼鹰”、机动战车等先进军备。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151224_vid_england_toddler_999" target="bbc-mirror">视频：英国三岁女孩打999救怀孕妈妈</a>
-</h2>
-<p>三岁的爱玛（Emma）看见怀孕的母亲从楼梯上摔下之后，自己拨打了999报警……</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
