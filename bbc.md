@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_china_shenzhen" target="bbc-mirror">中国深圳滑坡“为生产安全事故”</a>
+</h2>
+<p>中国国土资源部表示，深圳“12·20”滑坡不属于自然地质灾害，是生产安全事故。</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151225_india_pakistan" target="bbc-mirror">印度总理莫迪圣诞日突访巴基斯坦</a>
 </h2>
 <p>印度总理莫迪出访归国途中出人意料地在巴基斯坦停留访问，将会见东道主总理谢里夫。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_japan_syria" target="bbc-mirror">日本记者在叙利亚被劫持并受到死亡威胁</a>
 </h2>
 <p>日本表示正在调查报道所说的日本自由记者在叙利亚被劫持并且受到死亡威胁的消息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/12/151224_taiwan_letter" target="bbc-mirror">台湾来鸿：气氛冷清的总统选举</a>
-</h2>
-<p>台湾总统选举在三个星期后即将投票，这次的选举的一个特点是气氛冷清，这是台湾从1996年民主化直选总统以来罕见现象。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

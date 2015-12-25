@@ -49,7 +49,7 @@
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTe2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本外相将访韩 力争解决慰安妇问题</a>
 </h2>
