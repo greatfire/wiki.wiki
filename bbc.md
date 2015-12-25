@@ -21,7 +21,7 @@
 </h2>
 <p>日本外相岸田文雄周五表示，他与韩国外长伊炳世的会谈正在向下周一的方向调整，希望全力把慰安妇问题向达成协议的方向推进。日本政府可能建立一项政府基金来解决两国间长期争议的二战性奴问题。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_nicknames_corrupted_officials" target="bbc-mirror">新闻背景：“六百帝”万庆良等落马官员的绰号</a>
 </h2>
