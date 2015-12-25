@@ -35,7 +35,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTa0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">教宗方济各呼吁“怜悯的心肠”</a>
 </h2>
