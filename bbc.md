@@ -23,6 +23,18 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_nicknames_corrupted_officials" target="bbc-mirror">新闻背景：“六百帝”万庆良等落马官员的绰号</a>
+</h2>
+<p>中共中纪委机关报《中国纪检监察报》周五（25号）以《“绰号”见“民心”》为题，发文总结落马贪官和其背后绰号的关系，称“多听听百姓给官员起的绰号，可惩处贪官污吏”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_macau_church_attempted_self_immolation" target="bbc-mirror">澳门男子不满政府施政　圣诞日意图自焚　</a>
+</h2>
+<p>一名澳门男子因不满政府，于圣诞节清晨企图在澳门主教座堂自焚，幸得他人阻止，悲剧未有发生。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151225_japan_professor_book" target="bbc-mirror">日本学者：中共曾与日军共谋对抗国军</a>
 </h2>
 <p>今年11月，日本筑波大学名誉教授远藤誉撰写的《毛泽东 与日军共谋的男人》一书在日本出版。作者论证了毛泽东率领的中共与日本驻上海的特务机关合作打击国民党的史实。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_modi_putin_dinner" target="bbc-mirror">普京宴请印度总理莫迪 谈判侧重防务</a>
 </h2>
 <p>俄罗斯总统普京在克里姆林宫设私宴招待来访的印度总理莫迪。莫迪在社交媒体上说他同普京的交谈“富有成效”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151224_uk_cameron_xmas_christian_values" target="bbc-mirror">英国首相圣诞讲话呼吁深思基督教价值观</a>
-</h2>
-<p>英国首相卡梅伦今年圣诞讲话有别以往“政治正确”淡化宗教惯例，高调呼吁民众深思基督教价值观。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_japan_defense" target="bbc-mirror">日本明年防卫预算首次超过5万亿日元</a>
-</h2>
-<p>日本2016年防卫开支同比增加1.5%，约413亿美元规模，用于加强岛屿防卫和引进“鱼鹰”、机动战车等先进军备。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
