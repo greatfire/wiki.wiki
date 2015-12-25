@@ -21,7 +21,7 @@
 </h2>
 <p>香港著名填词人林夕在微博上“被举报”不爱国，原本于广西大学的活动被逼取消。林夕是被香港亲北京团体“爱港行动”召集人陈净心“举报”的又一香港演艺界人士。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_wan_qingliang_trial" target="bbc-mirror">涉嫌受贿1.1亿元 原广州市委书记万庆良受审</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>1979年伊朗人质事件的美国人质在可怖遭遇过后36年，将可获得赔偿。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151224_vid_china_security_warning" target="bbc-mirror">视频：圣诞节北京三里屯加强保安</a>
 </h2>
