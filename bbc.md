@@ -33,7 +33,7 @@
 </h2>
 <p>中国北京警方宣布在圣诞节期间启动黄色等级预警；英美等国大使馆针对三里屯发布安全警示。BBC记者史蒂芬·埃文斯报道。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_figueredo_fifa" target="bbc-mirror">国际足联前副主席引渡回乌拉圭受审</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>英国萨默塞特郡一位3岁女孩看见怀疑母亲滚下楼梯晕倒后冷静召唤急救车，获当局颁奖表扬。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_taiwan_presidential_debate" target="bbc-mirror">台湾总统副手辩论在即候选人密切训练</a>
 </h2>
