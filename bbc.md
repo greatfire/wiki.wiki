@@ -57,7 +57,7 @@
 </h2>
 <p>一名澳门男子因不满政府，于圣诞节清晨企图在澳门主教座堂自焚，幸得他人阻止，悲剧未有发生。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151225_japan_professor_book" target="bbc-mirror">日本学者：中共与日军共谋对抗国军</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>南宁市检察院在起诉书称，万庆良利用职务之便，为15个公司和个人在企业发展、项目开发、规划调整、职务晋升等事项上提供“帮助”。万庆良是中共十八大后广东首位落马的省部级官员。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151225_uk_queen_christmas_message" target="bbc-mirror">英女王圣诞讲话将谈及“黑暗时刻”的希望</a>
 </h2>
