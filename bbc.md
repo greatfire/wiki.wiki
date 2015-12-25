@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151225_india_pakistan" target="bbc-mirror">印度总理莫迪圣诞日突访巴基斯坦</a>
+</h2>
+<p>印度总理莫迪出访归国途中出人意料地在巴基斯坦停留访问，将会见东道主总理谢里夫。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151225_china_importtax" target="bbc-mirror">中国调关税遏制海外代购促国内消费</a>
 </h2>
 <p>中国通过调整进口关税，拟使海外代购的成本大幅上升，促进国内消费。</p>
@@ -27,13 +33,13 @@
 </h2>
 <p>从罗马到北京，全球各地的人们以自己的方式纪念圣诞日。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151225_japan_korea_comfort_women" target="bbc-mirror">日韩外长会将寻求解决慰安妇问题</a>
 </h2>
 <p>日本外相岸田文雄周五表示，他与韩国外长伊炳世的会谈正在向下周一的方向调整，希望全力把慰安妇问题向达成协议的方向推进。日本政府可能建立一项政府基金来解决两国间长期争议的二战性奴问题。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_nicknames_corrupted_officials" target="bbc-mirror">新闻背景：“六百帝”万庆良等落马官员的绰号</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>中国全国人大常委会就全面开放“二孩”草案展开为期一周讨论，哪些问题仍有待商榷？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_hongkong_lin_xi_cancellation" target="bbc-mirror">香港著名填词人林夕“被举报”  内地活动取消</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/12/151224_taiwan_letter" target="bbc-mirror">台湾来鸿：气氛冷清的总统选举</a>
 </h2>
 <p>台湾总统选举在三个星期后即将投票，这次的选举的一个特点是气氛冷清，这是台湾从1996年民主化直选总统以来罕见现象。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_us_black_lives_matter" target="bbc-mirror">美国圣诞前发生“黑人命也是命”抗议活动</a>
-</h2>
-<p>美国名为“黑人命也是命（Black Lives Matter）"的维权活动在圣诞节前全年最忙的购物日在明尼苏达州和加利福尼亚州举行示威。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
