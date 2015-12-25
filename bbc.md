@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151225_uk_nhs_number_1" target="bbc-mirror">英国NHS合唱团赢得圣诞节单曲榜冠军</a>
+</h2>
+<p>英国NHS全民健保服务一个地区医院的医护职员合唱团的一首慈善歌曲，击败当红歌星贾斯汀·比伯，赢得了圣诞节单曲榜冠军宝座。</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151225_uk_queen_christmasmessage" target="bbc-mirror">英女王圣诞致辞：短暂黑暗中寻希望</a>
 </h2>
 <p>英国女王伊丽莎白二世发表年度圣诞节日致辞，谈到在“黑暗时刻”中寻求希望。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>中国通过调整进口关税，拟使海外代购的成本大幅上升，促进国内消费。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151225_world_xmas_marked" target="bbc-mirror">图片报道：全球各地圣诞纪念活动</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151224_vid_china_security_warning" target="bbc-mirror">视频：圣诞节北京三里屯加强保安</a>
 </h2>
 <p>中国北京警方宣布在圣诞节期间启动黄色等级预警；英美等国大使馆针对三里屯发布安全警示。BBC记者史蒂芬·埃文斯报道。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_figueredo_fifa" target="bbc-mirror">国际足联前副主席引渡回乌拉圭受审</a>
-</h2>
-<p>国际足联前副主席尤金尼奥·费格雷多抵达家乡乌拉圭。他将受到有关涉嫌大规模腐败的起诉。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
