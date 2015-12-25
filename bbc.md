@@ -51,7 +51,7 @@
 </h2>
 <p>中国国土资源部表示，深圳“12·20”滑坡不属于自然地质灾害，是生产安全事故。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151225_india_pakistan" target="bbc-mirror">印度总理莫迪圣诞日突访巴基斯坦</a>
 </h2>
