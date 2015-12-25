@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151225_uk_queen_christmasmessage" target="bbc-mirror">英女王圣诞致辞：短暂黑暗中寻希望</a>
+</h2>
+<p>英国女王伊丽莎白二世发表年度圣诞节日致辞，谈到在“黑暗时刻”中寻求希望。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151225_uk_royals_xmas_church" target="bbc-mirror">图片报道：英国王室圣诞日齐赴教堂</a>
+</h2>
+<p>在桑德林汉姆宫度假的英国王室主要成员纷纷冒雨参加当地教堂的圣诞日仪式。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_china_shenzhen" target="bbc-mirror">中国深圳滑坡“为生产安全事故”</a>
 </h2>
 <p>中国国土资源部表示，深圳“12·20”滑坡不属于自然地质灾害，是生产安全事故。</p>
@@ -51,7 +63,7 @@
 </h2>
 <p>中共中纪委机关报《中国纪检监察报》周五（25号）以《“绰号”见“民心”》为题，发文总结落马贪官和其背后绰号的关系，称“多听听百姓给官员起的绰号，可惩处贪官污吏”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_macau_church_attempted_self_immolation" target="bbc-mirror">澳门男子不满政府施政　圣诞日意图自焚　</a>
 </h2>
@@ -87,7 +99,7 @@
 </h2>
 <p>南宁市检察院在起诉书称，万庆良利用职务之便，为15个公司和个人在企业发展、项目开发、规划调整、职务晋升等事项上提供“帮助”。万庆良是中共十八大后广东首位落马的省部级官员。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151225_uk_queen_christmas_message" target="bbc-mirror">英女王圣诞讲话将谈及“黑暗时刻”的希望</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_figueredo_fifa" target="bbc-mirror">国际足联前副主席引渡回乌拉圭受审</a>
 </h2>
 <p>国际足联前副主席尤金尼奥·费格雷多抵达家乡乌拉圭。他将受到有关涉嫌大规模腐败的起诉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_russia_india_nuclear" target="bbc-mirror">俄罗斯将在印度兴建六座核电站</a>
-</h2>
-<p>俄罗斯总统普京宣布俄罗斯将于未来二十年在印度兴建六座核电站。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_japan_syria" target="bbc-mirror">日本记者在叙利亚被劫持并受到死亡威胁</a>
-</h2>
-<p>日本表示正在调查报道所说的日本自由记者在叙利亚被劫持并且受到死亡威胁的消息。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
