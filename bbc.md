@@ -27,7 +27,7 @@
 </h2>
 <p>罗马天主教教皇方济各发表圣诞文告，提到应对战争、恐怖主义、移民危机等广泛问题。他又祝愿世界和平与和解。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151225_uk_nhs_number_1" target="bbc-mirror">英国NHS合唱团赢得圣诞节单曲榜冠军</a>
 </h2>
