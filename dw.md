@@ -17,6 +17,69 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HTeJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新疆一正厅级官员被调查</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据路透社报道，在中国执政的共产党中央纪律检查委员会和中央监察部周五（12月25日）宣布，因涉嫌"严重违纪",已开始对地处西陲的动荡地区新疆的"人民检察院"副检察长史少林实施"组织调查"。"严重违纪"通常意指腐败；"组织调查"则意味着当局开始严厉处置当事人。</p>
+<p>
+中纪委和监察部的通告未提供"组织调查"史少林的细节。路透社亦无法找到当事人出面澄清。</p>
+<p>
+史少林从2013年7月起任现职。此前，他曾供职于古丝绸之路名城-新疆维吾尔族重镇喀什干，并曾任新疆自治区监狱管理局第一政委。</p>
+<p>
+过去数年，新疆这个与中亚多国接壤的资源丰富的边陲地区曾一再发生穆斯林维族人和在中国占人口绝对多数的汉族人之间的暴力冲突。</p>
+<p>
+北京政府指控伊斯兰激进势力煽动骚乱；人权组织和流亡人士则认为，新疆问题的主要根源是北京采取包括军事在内的多种手段，压制当地维族人的宗教及文化。</p>
+<p>
+<b>原广州市委书记万庆良受贿案开庭</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18941887/17746755" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17746755_404,00.jpg" alt="Wan Qingliang" title="万庆良被指严重腐败"></a>
+<p>万庆良被指严重腐败</p>
+</div>
+<p>另据报道，华南大省广东原常委、原广州市委书记万庆良受贿案25日在广西南宁市中级人民法院开庭审理。万庆良被控受贿1亿1125万余元。新华社在报道中称，检方认为，万庆良利用职务之便，为他人谋取利益，非法索取、收受他人财物。中国媒体报道称，万庆良受审当庭痛哭流涕，称对不起党和人民。此外，他还揭发了他人重大犯罪行为。</p>
+<p>
+万庆良案成为北京当局反腐运动的最新大案之一。</p>
+<p>
+中国领导人习近平上台以来主持发动了一场雄心勃勃的旨在消除党内外根深蒂固的腐败现象的政治运动。他警告说，腐败问题已严重到了危及共产党执政合法性的程度。</p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HTe2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本外相将访韩 力争解决慰安妇问题</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据韩国外交部本周五（12月25日）公布的消息，日本外相岸田文雄(Fumio Kishida)下周将访问首尔并于周一与韩国外交部长尹炳世（Yun Byung-Se）会面。</p>
+<p>
+岸田文雄本周五也在东京向记者表示，他愿在会晤中竭尽全力，最终解决有关二战"慰安妇"的争执。</p>
+<p>
+《日本经济新闻》报导称，日本可能提议设立一项政府支持基金以帮助二战"慰安妇"。日本共同社援引一位未透露姓名的日本官员称，日方已经基本草拟好一份决议。现在的重点是是否能和韩方达成协议。他说，其中的一个新建议是将计划中的政府支持的基金规模扩大10倍，为一些受害者提供医疗和社会保障。此外，东京方面正在考虑由安倍晋三向那些昔日的"慰安妇"写信，表达"歉意"。据中国媒体报道，有关基金规模可能将超过1亿日元。</p>
+<p>
+目前，日本方面正要求韩国政府撤走韩国市民团体在日本驻首尔大使馆前安放的"慰安妇"铜像。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18941870/17031996" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17031996_404,00.jpg" alt="Südkoreanerin Lee Ok-Seong"></a>
+
+</div> <p>
+<b>沉重的历史包袱</b></p>
+<p>
+据历史学家估计，二战中有约20万来自朝鲜、中国、印尼、菲律宾和台湾的妇女被迫向日本士兵提供性服务。"慰安妇"的命运迄今给日本与邻国的关系造成沉重负担。韩国呼吁日本政府就"慰安妇"问题正式道歉，并对受害者提供赔偿。日本长期以来则坚持说，这场争执随着1965年与韩国达成两国关系正常化已经解决。</p>
+<p>
+今年11月，日本首相安倍晋三上任后首次与韩国总统朴槿惠举行双边会晤。双方达成了加速谈判，力争尽快解决"慰安妇问题"的共识。</p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HTbd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德外长强调不派地面部队去叙利亚</a>
 </h2>
 <p>
@@ -761,125 +824,6 @@ rechts
 <p>
 2015年，欧盟议会议长舒尔茨获颁卡尔奖。</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HSKB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄法院向亨霍多尔科夫斯基下达国际逮捕令</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据俄罗斯官方通讯社塔斯社的消息，该国调查委员会新闻发言人马金（Vladimir Markin）说，霍多尔科夫斯基已经上了国际通缉名单。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B0%A4%E7%A7%91%E6%96%AF%E6%A1%88%E5%AE%A3%E5%88%A4-%E4%BF%84%E7%BD%97%E6%96%AF%E9%9C%80%E8%B5%94%E5%81%BF510%E4%BA%BF%E7%BE%8E%E5%85%83/a-17814216" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">尤科斯案宣判 俄罗斯需赔偿510亿美元</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>海牙常设仲裁法院周一（7月28日）做出判决，俄罗斯必须向前石油巨头尤科斯集团的股东支付约合510亿美元的赔偿金。法院表示，普京总统领导的政府操纵司法迫使该集团破产。 (28.07.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%9C%8D%E5%A4%9A%E5%B0%94%E7%A7%91%E5%A4%AB%E6%96%AF%E5%9F%BA%E6%94%AF%E6%8C%81%E4%B9%8C%E5%85%8B%E5%85%B0%E6%8D%8D%E5%8D%AB%E4%B8%BB%E6%9D%83/a-17705453" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">霍多尔科夫斯基支持乌克兰捍卫主权</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>俄罗斯持不同政见者米哈伊尔·霍多尔科夫斯基在接受德国之声的专访时，警告乌克兰人必须警惕普京的计划并呼吁反对派予以抵制。但他对制裁措施持怀疑态度。
-(13.06.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E5%89%8D%E7%9F%B3%E6%B2%B9%E5%A4%A7%E4%BA%A8%E8%A1%A8%E7%A4%BA%E5%B0%86%E4%B8%BA%E4%BF%84%E7%BD%97%E6%96%AF%E6%94%BF%E6%B2%BB%E7%8A%AF%E8%8E%B7%E5%BE%97%E8%87%AA%E7%94%B1%E5%81%9A%E5%87%BA%E5%8A%AA%E5%8A%9B/a-17343126" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯前石油大亨表示将为俄罗斯政治犯获得自由做出努力</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p> (06.01.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-本月早些时候，俄罗斯检察当局因1998年别图霍夫（Vladimir Petukhov）谋杀案对前尤科斯石油公司总裁霍多尔科夫斯基(Mikhail Khodorkovsky)提出控告。别图霍夫曾任西伯利亚一个城市的市长。霍多尔科夫斯基还受到杀害其他二人的指控。</p>
-<p>
-霍多尔科夫斯基从2003年起因偷漏税、行受贿以及挪用资金被监禁10年，他本人一直拒绝接受这些指控。他以及他的支持者声称，指控内容均是编造的，而他被起诉是因为同普京总统分道扬镳。</p>
-<p>
-周二，霍多尔科夫斯基在推特上对他的指责作出如下评论：</p>
-<p>
-"调查应看谁偷走了尤科斯的股份"，他用俄语写道，"让我出个主意"。接下来他推了一张克里姆林宫的图片。</p>
-<p>
-2013年，普京批准霍多尔科夫斯基出狱，但条件是不再参与国内政治。此后霍多尔科夫斯基一直生活在瑞士。</p>
-<p>
-<b>人权组织被搜查</b></p>
-<p>
-本周一，俄罗斯当局调查了霍多尔科夫斯基创建的"开放俄罗斯"（Open Russia）基金会的办公室。该组织雇员中至少有7人的住宅受到搜查。安全人员说，他们的调查同寻找霍多尔科夫斯基2003年的偷税案有关。</p>
-<p>
-俄罗斯活动人士表示，俄罗斯见证了普京上台后人权事业受到的打压。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HSC9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">拉马迪战役是否意味着“伊斯兰国”末日将至？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）数星期来，伊拉克政府军就逐步包围了位于首都巴格达以西110公里的拉马迪（Ramadi），本周二（12月22日），先头部队突入市中心。参战部队司令诺曼（Sabah al-Noman）对媒体表示，不出72小时，拉马迪将获得解放，"伊斯兰国"圣战者将被肃清。情报机构估计，据守该市的极端伊斯兰武装分子约有二、三百名。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18936297/18935008" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18935008_404,00.jpg" alt="Irak Soldaten in Nord-Ramadi" title="伊政府军进入拉马迪市北郊（2015.12.21）"></a>
-<p>伊政府军进入拉马迪市北郊（2015.12.21）</p>
-</div>
-<p>如能收复该市，对伊拉克政府军来说将是具极高象征意义的一大成果。因为，拉马迪是"伊斯兰国"安营扎寨已２年的安巴尔省首府。在这位俗称的"逊尼派三角地区"，"伊斯兰国"利用了逊尼派族群同什叶派占主导地位的马利基（Nouri al-Maliki）政府之间的紧张关系。逊尼派感觉自己的权益受到马利基政府的限制，他们的抗议行为受到政府军的严酷打压。由此，很多逊尼派反政府人士转而投向"伊斯兰国"。</p>
-<p>
-<b>民众是关键</b></p>
-<p>
-时过境迁。现在，民众同"伊斯兰国"之间的关系出现了根本变化。主要出于对"伊斯兰国"残暴行为的害怕和不满，该地区的大部落早已同恐怖分子们拉开了距离。研究与信息门户网站HIS的美国中东问题专家菲拉斯（Ali Abi Firas）在接受德国之声的采访时强调，鉴于拉马迪所具有的特殊性，政府军在收复战役中必须注意保护那里的平民。他指出，"伊斯兰国"扣压部分平民，将其作为"人肉盾牌"，因此，政府军以何种方式表现出对平民生命的重视，将对未来什叶派和逊尼派之间的关系产生决定性影响。</p>
-<p>
-虽作出了大量努力，但到目前为止，马利基的后继者-现任总理阿巴迪（Haider al-Abadi）未能使逊尼派感到气顺，同国家和政府媾和。大多数逊尼派依然对自己的政治、社会前途感到忧虑，从而继续构成社会矛盾、教派、种族冲突的土壤，使"伊斯兰国"继续有隙可乘。</p>
-<p>
-<b>"反恐局"出大力</b></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18936297/18884944" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18884944_404,00.jpg" alt="Irak Offensive bei Ramadi" title="如何尽量减少对平民的伤害是收复拉马迪战役面临的一大难题"></a>
-<p>如何尽量减少对平民的伤害是收复拉马迪战役面临的一大难题</p>
-</div>
-<p>很可能是出于这一原因，收复拉马迪战役由"伊拉克反恐局"（Iraqi Counter Terrorism Service）指挥。该局于2003年问世。当年，美军进入伊拉克，推翻萨达姆·侯赛因政权。现在，该局几乎上升为部级单位。围绕反"伊斯兰国"战斗，只要哪里有挫折，尤其是政府军受挫，"反恐局"就会接管重任，在那里现身。</p>
-<p>
-自美国战斗部队从2011年12月撤离后，"伊拉克反恐局"在经费及提供情报能力上一度削弱，但目前已重振旗鼓。根据智库"布鲁金斯学院"的一份研究报告，2014年年初，反恐局已被认为是伊拉克安全部队中最有效率的。</p>
-<p>
-"反恐局"的任务之一是，有效控制在二线参与收复拉马迪战役的什叶派民兵。过去数月，什叶派民兵对战斗力趋弱、军心涣散的政府军提供了帮助，但因其残暴对待逊尼派民众而臭名昭著。</p>
-<p>
-这在很大程度上导致了什叶派对国家和政府继续持不信任态度。因此，在首复拉马迪战役中，主要由逊尼派民兵对伊拉克安全力量提供帮助，美国人则以空袭"伊斯兰国"在拉马迪阵地的方式提供侧翼支持。这一点也可解释，当局何以采取稳步推进战术，不求迅速解决战斗。阿巴迪政府在阿马迪之役中，完全依赖政府军，而不愿动用什叶派民兵，以避免重蹈今年4月收复提克里特（Tikrit）后的族群权益之争覆辙。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18936297/18804700" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18804700_404,00.jpg" alt="Irak Kämpfer mit IS Flagge" title="“伊斯兰国”曾一路掠城攻地，不可一世"></a>
-<p>“伊斯兰国”曾一路掠城攻地，不可一世</p>
-</div>
-<p>"伊斯兰国"若被赶出拉马迪，那么，它本已缩小的"领土"将继续萎缩。据《简氏防卫》新近发表的一份研究报告，2015年，"伊斯兰国"在其连接伊拉克和叙利亚国界的控制地区面积已缩小了14％。</p>
-<p>
-<b>"伊斯兰国"开始走向覆亡？</b></p>
-<p>
-上星期，联合国通过了一项决议，切断"伊斯兰国"的收入源。该圣战者组织资金来源多种多样，原油贸易为其最重要途径，其余分别是古董交易、劫持人质、敲诈、走私。倘能阻断这些收入源，"伊斯兰国"就无法长期支付其战士，也无法确保继续获得武器装备。</p>
-<p>
-同样重要的是，作为恐怖主义组织，"伊斯兰国"几乎已尽失民心。据"阿拉伯政治研究中心"（Arab Center for Research & Policy Studies）的一份最新研究报告，89％的阿拉伯人拒绝"伊斯兰国"及其意识形态，对其有好感的只占3％。报告指出，这些"伊斯兰国"同情者中的多数来自政治状况恶劣地区。综合考虑所有这些因素，则可以得出这样的结论：拉马迪的解放有望成为"伊斯兰国"逐步走向覆灭的起点。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
