@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_sangin_recapture_bldg" target="bbc-mirror">阿富汗称重夺被塔利班占据桑金部分建筑</a>
+</h2>
+<p>阿富汗官员说，阿富汗军方在美军空袭的支援下，已经重夺赫尔曼德省桑金镇的多座政府建筑。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_gauthier_china_visa" target="bbc-mirror">一法国驻华记者可能被迫离开中国</a>
 </h2>
 <p>一名法国驻中国记者可能被迫步半岛电视台记者因为报道方面的原因，不获续批签证而要离开中国的后尘。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_china_security_warning" target="bbc-mirror">多个外国驻京使馆警告圣诞期间三里屯安全</a>
 </h2>
 <p>北京警方圣诞节期间启动黄色等级预警；美英等多个国家驻华使馆称北京三里屯地区可能出现针对西方人士的威胁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151224_china_security_warning" target="bbc-mirror">北京在圣诞期间启动黄色安全预警</a>
-</h2>
-<p>北京警方圣诞节期间启动黄色等级预警；美英驻华使馆称北京三里屯地区可能出现针对西方人士的威胁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
