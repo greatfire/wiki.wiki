@@ -195,7 +195,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTbd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德外长强调不派地面部队去叙利亚</a>
 </h2>
@@ -230,7 +230,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTaX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">山东平邑石膏矿坍塌 20多人被困井下</a>
 </h2>
