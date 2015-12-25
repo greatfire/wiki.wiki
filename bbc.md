@@ -81,13 +81,13 @@
 </h2>
 <p>筑波大学名誉教授远藤誉撰写的《毛泽东 与日军共谋的男人》在日本出版。作者论证了中共与日本驻上海特务机关合作打击国民党的史实。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151225_japan_professor_book" target="bbc-mirror">日本学者：中共曾与日军共谋对抗国军</a>
 </h2>
 <p>今年11月，日本筑波大学名誉教授远藤誉撰写的《毛泽东 与日军共谋的男人》一书在日本出版。作者论证了毛泽东率领的中共与日本驻上海的特务机关合作打击国民党的史实。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_china_2nd_child_policy" target="bbc-mirror">中国“二孩”政策：全国人大草案的争议</a>
 </h2>
