@@ -45,7 +45,7 @@
 </h2>
 <p>国际足联前副主席尤金尼奥·费格雷多抵达家乡乌拉圭。他将受到有关涉嫌大规模腐败的起诉。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151224_russia_india_nuclear" target="bbc-mirror">俄罗斯将在印度兴建六座核电站</a>
 </h2>
