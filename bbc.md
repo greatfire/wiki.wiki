@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_china_polluters_closed" target="bbc-mirror">中国一年来关闭一万七千家污染企业</a>
+</h2>
+<p>中国官方媒体报道，中国政府在2015年关闭了17,000家违反污染规定的公司。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151225_uk_peake_wrong_number" target="bbc-mirror">“这是地球吗？”英国宇航员皮克打错电话道歉</a>
 </h2>
 <p>目前正在国际空间站的英国宇航员皮克在推特发文道歉，他说他从太空中打错电话号码，还问对方“哈啰，这是地球吗？”</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>印度总理莫迪出访归国途中出人意料地在巴基斯坦停留访问，将会见东道主总理谢里夫。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151225_china_importtax" target="bbc-mirror">中国调关税遏制海外代购促国内消费</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_wan_qingliang_trial" target="bbc-mirror">涉嫌受贿1.1亿元 原广州市委书记万庆良受审</a>
 </h2>
 <p>南宁市检察院在起诉书称，万庆良利用职务之便，为15个公司和个人在企业发展、项目开发、规划调整、职务晋升等事项上提供“帮助”。万庆良是中共十八大后广东首位落马的省部级官员。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151225_uk_queen_christmas_message" target="bbc-mirror">英女王圣诞讲话将谈及“黑暗时刻”的希望</a>
-</h2>
-<p>在每年一度的圣诞节日讲话中，英女王伊丽莎白二世将会提到在“黑暗时刻”当中寻找希望的话题，并且说节日就是一个“心存感激”的时刻。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
