@@ -21,7 +21,7 @@
 </h2>
 <p>英国NHS全民健保服务一个地区医院的医护职员合唱团的一首慈善歌曲，击败当红歌星贾斯汀·比伯，赢得了圣诞节单曲榜冠军宝座。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151225_uk_queen_christmasmessage" target="bbc-mirror">英女王圣诞致辞：短暂黑暗中寻希望</a>
 </h2>
