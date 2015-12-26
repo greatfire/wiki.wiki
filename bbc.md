@@ -39,7 +39,7 @@
 </h2>
 <p>台湾总统大选的三位候选人周五（12月25日）晚间进行了首次电视政见发表会。朱立伦、蔡英文及宋楚瑜三人分三轮各10分钟的方式发表演说。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151225_pope_christmas" target="bbc-mirror">教皇方济各祝愿世界和平与和解</a>
 </h2>
