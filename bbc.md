@@ -21,7 +21,7 @@
 </h2>
 <p>联合国叙利亚特使德米斯图拉表示，他希望明年1月25日在日内瓦召集叙利亚政府和反叛各派代表举行和谈。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151226_uk_downpours_flooding" target="bbc-mirror">图片报道：英格兰北部圣诞假期遭逢暴雨洪灾</a>
 </h2>
