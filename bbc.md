@@ -21,7 +21,7 @@
 </h2>
 <p>中国外交部周六说，法国《新观察家》驻京记者高洁（又名郭玉）“为恐怖主义行径张目”“引发公愤”，拒绝延期她的驻华记者证。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151226_china_japanese_business" target="bbc-mirror">日企在华扩大事业意愿创17年新低</a>
 </h2>
