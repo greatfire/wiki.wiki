@@ -21,7 +21,7 @@
 </h2>
 <p>在2015年的最后一个周末，台湾大选副总统候选人的唯一一场电视辩论，带来了另一波选举热潮。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151226_uk_boxing_shoppers" target="bbc-mirror">英国商家节礼日喜迎消费者抢购大潮</a>
 </h2>
