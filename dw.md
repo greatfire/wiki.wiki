@@ -17,6 +17,48 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HU1y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国总统大选——“中国牌”很关键</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据本周民调显示，美国共和党总统竞选人、亿万富翁特朗普（Donald Trump）大幅领先该党其他竞选人；而美国前国务卿希拉里·克林顿（Hillary Clinton）也在民主党竞选人中保持领先地位。彭博社12月23日一篇文章称，如何应对上升中的经济、军事大国中国成为了总统竞选者们的"试金石"。</p>
+<p>
+<b>"亦敌亦友"的中国</b></p>
+<p>
+据美国媒体报道，恐怖主义和国家安全目前是2016年美国总统大选的首要议题。然而彭博社文章称，"中国恐怕是取胜者要面对的最复杂挑战"。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18943354/18779973" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18779973_404,00.jpg" alt="USA Präsidentenwahl TV-Debatte der Kandidaten der Demokraten Hillary Clinton"></a>
+
+</div> <p>
+文章称，作为世界第二大经济体和第二大军费支出国的中国，是美国的头等"Frenemy"（亦敌亦友）。在例如环保减排等问题上，中国是美国的同盟，而在南中国海的自由通航等问题上，两国又是死敌。</p>
+<p>
+"在未来四年里，中国将在多领域坚决伸张自己的权利，并且挑战美国的霸主地位。"文章援引一名选战专家称，"任何参选人都必须或者应该对这些领域有区别地加以对待"。</p>
+<p>
+<b>竞选者们的"试金石"</b></p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18943354/18719030" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18719030_404,00.jpg" alt="Republikaner USA Wahlkampf Donald Trump"></a>
+
+</div> <p>
+文章说，目前选战中没有体现出这种区别：特朗普主要将中国贬为"一个骗子"--这并非一种新形式的攻击，2012年共和党总统候选人罗姆尼也曾使用同样的措辞；希拉里在谈到北京时，听起来几乎同样的强硬。</p>
+<p>
+"中国将成为这些总统竞选人如何在广泛领域里管辖问题的试金石。他们是奉行孤立主义还是干涉主义？他们将外交政策看作是白宫的职责还是国会的职责？他们如何在关心人权和经济间制衡？他们最试图迎合哪个选区--商业、劳工、宗教团体、环保主义者还是国防鹰派？"</p>
+<p>
+文章在最后写道：在距离大选不到一年的时候，中国议题可能被其他更内部的议题所掩盖。但有一点可以确定：一旦新总统上任，这将是最关键的谜题。</p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HTwX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">政见会火花四起 辩论会精彩可期</a>
 </h2>
 <p>
@@ -199,7 +241,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTsx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸玉石矿区再次发生山体滑坡</a>
 </h2>
@@ -707,51 +749,6 @@ rechts
 <p>
 <em>[摘编自其它媒体，不代表德国之声观点]</em></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HTPG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国游客谋杀案被告在泰国被判死刑</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）案件发生在2014年9月中旬，一对年轻的英国游客被发现横尸泰国龟岛海滩上。验尸报告显示，其中23岁的女游客也被强奸。案发后，警方拘捕了两名来自缅甸、在泰国务工的嫌犯。</p>
-<p>
-在案件调查阶段，泰国警方遭遇多方严厉指责，称其办事不力、忽视证据以及对被告用酷刑，导致其屈打成招。据警方消息，两名被告曾认罪，但之后又翻供。</p>
-<p>
-<b>关键的</b><b>DNA</b><b>证据</b></p>
-<p>
-在泰国，法庭上没有陪审团，法官一人作出裁定。周四（12月24日），泰国一家法院裁定这两名泰国男子谋杀、强奸罪名成名。在陈述判决理由时，法官称在被害者身上采集到的DNA样本明显与两名报告的DNA相吻合。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18940954/18153000" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18153000_401,00.jpg" alt="Zwei Arbeiter aus Burma wegen Mordes vor Gericht " title="法庭上的两名被告"></a>
-<p>法庭上的两名被告</p>
-</div> <p>
-被害者中24岁英国男游客的家属从英国赶来参加宣判，并表示对判决结果满意。被害者的哥哥说，相信这是一个公正的判决，认为泰国警方进行了干净、彻底的调查，被告罪名成立的证据非常明显。</p>
-<p>
-<b>审理过程遭多方诟病</b></p>
-<p>
-与此同时，被告方面表示对判决不服，将会上诉。辩方对包括DNA样本可靠性在内的一些调查环节提出质疑，称DNA样本没有经过独立实验室的复查。</p>
-<p>
-此前媒体报道称，一名泰国资深法医表示，在对遇害现场确信为凶器的锄头进行检测后，发现该锄头上所携带的DNA与两名被告的并不吻合。与此同时，很多声音指责泰国当局没有展开独立调查。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18940954/17923518" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17923518_401,00.jpg" alt="Thailand zwei britische Touristen ermordet" title="泰国龟岛案发现场"></a>
-<p>泰国龟岛案发现场</p>
-</div> <p>
-一些维权人士要求泰国司法等部门，对案件进行重新审理。"人权观察"组织亚洲部的副主席罗伯森（Phil Robertson）说，在审讯中用刑的指责没有得到澄清、DNA证据遭到泰国著名法医质疑的情况下，这个死刑判决非常令人不安。"外来务工者权利组织"对于该判决同样持批评态度，该组织的霍尔（Andy Hall）表示，"我们认为，在法庭上出示的证据有漏洞，是以不符合资质的方式采集、评估的"。他说，法院没能确凿地证实被告们有罪。</p>
-<p>
-<b>在缅甸引发民愤</b></p>
-<p>
-在缅甸，两名被告被看作是泰国当局的受害者，从而引发民愤。鉴于有传闻称，一些民众将发起针对该判决的抗议活动，泰国驻仰光大使馆加强了安保措施。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
