@@ -57,7 +57,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTwX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">政见会火花四起 辩论会精彩可期</a>
 </h2>
@@ -108,7 +108,7 @@ rechts
 不过，外界更关注27日及明年1月2日的总统候选人电视辩论会，尤其在政见会火花四射后，辩论会将如何交战，令人期待。根据规定，中选会须举办三场总统及一场副总统政见会，总统候选人分别在30日、1月8日还各有一场，而副总统政见发表会则是在1月4日。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTvD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">澳洲南部旅游胜地发生严重森林大火</a>
 </h2>
@@ -141,7 +141,7 @@ rechts
 今年一年澳大利亚全国总共有7人葬身于森林大火。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTuh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本称中国武装海警船首次驶入日本领海</a>
 </h2>
