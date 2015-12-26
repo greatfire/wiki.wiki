@@ -27,7 +27,7 @@
 </h2>
 <p>目前正在国际空间站的英国宇航员皮克在推特发文道歉，他说他从太空中打错电话号码，还问对方“哈啰，这是地球吗？”</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151225_syrian_rebel_leaders_died" target="bbc-mirror">叙利亚主要叛军多名领袖在空袭中死亡</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>罗马天主教教皇方济各发表圣诞文告，提到应对战争、恐怖主义、移民危机等广泛问题。他又祝愿世界和平与和解。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151225_uk_nhs_number_1" target="bbc-mirror">英国NHS合唱团赢得圣诞节单曲榜冠军</a>
 </h2>
