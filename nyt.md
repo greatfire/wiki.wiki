@@ -44,7 +44,7 @@
 </h2>
 <p>中国旨在与中西亚发展经贸关系的新丝绸之路并不平坦，这条古老商路上的国家如今对中国感情矛盾。由于北约反对，土耳其放弃与中国合建防空系统的计划。                Fatih Akta/Anadolu Agency, via Getty Images                11月24日，一架俄罗斯战机被一架土耳其战机的导弹击中，然后坠毁。                土耳其安卡拉——随着中东和乌克兰紧张局势在近几年升温，土耳其曾着手与人合作建造一个尖端的导弹防御系统。但是在遭到北约盟国的强烈反对后，土耳其几周前突然放弃了这项计划。他们的主要理由是：土耳其的合作伙伴，一家有政府...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151224/c24xp-shenzhen/" target="nyt-mirror">深圳滑坡事故唯一幸存者：被困67小时获救</a>
 </h2>
@@ -80,7 +80,7 @@
 </h2>
 <p>深圳80%的人口由外来打工者组成，他们也是周日滑坡事故最主要的受害群体。生存压力迫使他们背井离乡，如今却不得不面临死亡、失去亲人和失业的命运。                Jin Liangkuai/Xinhua, via Associated Press                中国深圳，一位幸存者于周三早间在滑坡现场被营救。                                    China Network, via Reuters                    深圳滑坡现场，这名黄衣女子的多位亲人在事故中失踪。                    中国深圳...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151224/c24chinaboom/" target="nyt-mirror">深圳事故给中国式繁荣投下一道阴影</a>
 </h2>
