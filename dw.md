@@ -35,7 +35,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HU3J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：基督教的“中国化”</a>
 </h2>
@@ -579,7 +579,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTaX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">山东平邑石膏矿坍塌 20多人被困井下</a>
 </h2>
