@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151226_vid_queen_xmasspeech" target="bbc-mirror">视频：英国女王发表年度圣诞日讲话</a>
+</h2>
+<p>英国女王伊丽莎白二世发表年度圣诞节日致辞，谈到在“黑暗时刻”中寻求希望。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151226_taiwan_tvdebate" target="bbc-mirror">台湾副总统候选人电视辩论登场</a>
 </h2>
 <p>在2015年的最后一个周末，台湾大选副总统候选人的唯一一场电视辩论，带来了另一波选举热潮。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>中国外交部周六说，法国《新观察家》驻京记者高洁（又名郭玉）“为恐怖主义行径张目”“引发公愤”，拒绝延期她的驻华记者证。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151226_china_japanese_business" target="bbc-mirror">日企在华扩大事业意愿创17年新低</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_china_shenzhen" target="bbc-mirror">中国深圳滑坡“为生产安全事故”</a>
 </h2>
 <p>中国国土资源部表示，深圳“12·20”滑坡不属于自然地质灾害，是生产安全事故。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151225_india_pakistan" target="bbc-mirror">印度总理莫迪圣诞日突访巴基斯坦</a>
-</h2>
-<p>印度总理莫迪出访归国途中出人意料地在巴基斯坦停留访问，将会见东道主总理谢里夫。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
