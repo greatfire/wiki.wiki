@@ -68,7 +68,7 @@
 </h2>
 <p>美英等多个驻华使馆周四发布警告称，圣诞节期间在北京三里屯商业区可能发生针对西方人的袭击，提醒在华西方人士“提高警惕”。北京发布黄色安全预警并增加警力戒备。                Ng Han Guan/Associated Press                周四，武警在北京三里屯地区守卫一个商场。美国和其他国家使馆警告在圣诞节期间针对西方人的可能袭击。                                    Bill Bishop/Twitter                    美国驻北京使馆发送的有关圣诞节期间三里屯一带可能有针对西方人的袭击的邮件。   ...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151224/c24china/" target="nyt-mirror">深圳滑坡事故农民工损失惨重</a>
 </h2>
