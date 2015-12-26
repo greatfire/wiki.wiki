@@ -45,13 +45,13 @@
 </h2>
 <p>中国官方媒体报道，中国政府在2015年关闭了17,000家违反污染规定的公司。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151225_uk_peake_wrong_number" target="bbc-mirror">“这是地球吗？”英国宇航员皮克打错电话道歉</a>
 </h2>
 <p>目前正在国际空间站的英国宇航员皮克在推特发文道歉，他说他从太空中打错电话号码，还问对方“哈啰，这是地球吗？”</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151225_syrian_rebel_leaders_died" target="bbc-mirror">叙利亚主要叛军多名领袖在空袭中死亡</a>
 </h2>
