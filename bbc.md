@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151226_australia_bushfire" target="bbc-mirror">澳大利亚圣诞节遇山火数十住宅被毁</a>
+</h2>
+<p>澳大利亚维多利亚州旅游胜地在圣诞节当日发生丛林大火，至少造成53户住宅被毁。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_china_polluters_closed" target="bbc-mirror">中国一年来关闭一万七千家污染企业</a>
 </h2>
 <p>中国官方媒体报道，中国政府在2015年关闭了17,000家违反污染规定的公司。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_hongkong_lin_xi_cancellation" target="bbc-mirror">香港著名填词人林夕“被举报”  内地活动取消</a>
 </h2>
 <p>香港著名填词人林夕在微博上“被举报”不爱国，原本于广西大学的活动被逼取消。林夕是被香港亲北京团体“爱港行动”召集人陈净心“举报”的又一香港演艺界人士。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_wan_qingliang_trial" target="bbc-mirror">涉嫌受贿1.1亿元 原广州市委书记万庆良受审</a>
-</h2>
-<p>南宁市检察院在起诉书称，万庆良利用职务之便，为15个公司和个人在企业发展、项目开发、规划调整、职务晋升等事项上提供“帮助”。万庆良是中共十八大后广东首位落马的省部级官员。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
