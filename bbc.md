@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151226_uk_economy_world_no3" target="bbc-mirror">英国或将超越德法成世界第大四经济体</a>
+</h2>
+<p>有智库分析称，在低税收和移民人口推动下，英国将超越法德成为世界第四大经济体。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151226_uk_boxing_shoppers" target="bbc-mirror">英国商家节礼日喜迎消费者抢购大潮</a>
 </h2>
 <p>圣诞一过，又是每年的消费高峰日——节礼日。英国消费者预计将一天花掉55亿美元。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>土耳其总统埃尔多安成功阻止一名试图自杀的男子。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151226_gal_cn_yip_sport_2015" target="bbc-mirror">图说2015：年度最佳体育图片</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151225_uk_royals_xmas_church" target="bbc-mirror">图片报道：英国王室圣诞日齐赴教堂</a>
 </h2>
 <p>在桑德林汉姆宫度假的英国王室主要成员纷纷冒雨参加当地教堂的圣诞日仪式。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_china_shenzhen" target="bbc-mirror">中国深圳滑坡“为生产安全事故”</a>
-</h2>
-<p>中国国土资源部表示，深圳“12·20”滑坡不属于自然地质灾害，是生产安全事故。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
