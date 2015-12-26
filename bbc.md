@@ -45,7 +45,7 @@
 </h2>
 <p>缅甸北部抵邻中国的克钦邦帕坎玉石场再次发生恶性滑坡事件，数十人或已丧生。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151226_china_french_journalist_expulsion" target="bbc-mirror">中国外交部：法国一记者为恐怖主义张目</a>
 </h2>
