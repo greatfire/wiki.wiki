@@ -660,7 +660,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTa0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">教宗方济各呼吁“怜悯的心肠”</a>
 </h2>
@@ -691,7 +691,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTWz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一名维吾尔人在印尼被捕 或与曼谷袭击案相关联</a>
 </h2>
