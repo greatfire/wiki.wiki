@@ -45,7 +45,7 @@
 </h2>
 <p>缅甸北部抵邻中国的克钦邦帕坎玉石场再次发生恶性滑坡事件，数十人或已丧生。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151226_china_french_journalist_expulsion" target="bbc-mirror">中国外交部：法国一记者为恐怖主义张目</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>土耳其总统埃尔多安成功阻止一名试图自杀的男子。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151226_gal_cn_yip_sport_2015" target="bbc-mirror">图说2015：年度最佳体育图片</a>
 </h2>
