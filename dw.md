@@ -17,6 +17,57 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HTwX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">政见会火花四起 辩论会精彩可期</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）由中选会举办的首场电视政见发表会，原本应该是各自发表政策论述，但三位候选人火药味十足，尤其是朱立伦和蔡英文之间，紧咬对方的论述，抓住机会提问与辩驳，政见发表会意外有了辩论会的味道。</p>
+<p>
+<b>两岸议题是焦点</b></p>
+<p>
+两岸议题是首场总统政见会的焦点，宋楚瑜批评国民党、民进党在立院拥有多数席次，却对服贸协议、两岸协议监督条例迟迟无法处理；蔡英文则重申两岸"维持现状"主张，强调民进党没有否认1992年两岸会谈的历史事实，并认同相互理解、求同存异的精神，这也是两岸交流累积成果的一部分；朱立伦则指出，蔡英文自认担任陆委会主委期间，是两岸关系最好的时间，但事实上，2000年至2008年民进党执政是两岸关系最黑暗的时间。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18943017/18915885" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18915885_401,00.jpg" alt="Taiwan Präsidentschaftswahl Kandidat Eric Chu" title="国民党朱立伦"></a>
+<p>国民党朱立伦</p>
+</div> <p>
+朱立伦讽刺蔡英文不再提两国论、台独党纲，而是从台湾共识到维持现状，是感受到"九二共识"的成就；蔡英文则回应，两国论是国民党总统提出来的，还反问朱立伦，同不同意立法院副院长洪秀柱说的"一中同表"。</p>
+<p>
+<b>宋楚瑜被边缘化</b></p>
+<p>
+首场总统政见发表会结束后，三党候选人仍继续交锋。朱立伦回应媒体时表示，蔡英文给的答案就是"没有答案"。蔡英文提出的经济策略是旧的一套，而她的两岸政策，从过去到现在都是模煳、都是空；蔡英文也反批，朱立伦说自己是国民党的新生代，但他的两岸政策走的就是国民党的旧调子，一再地重弹；而宋楚瑜不认为自己被边缘化，反倒蔡、朱两人都赞成他的想法。他也为台湾人民能自己决定总统，证明台湾是全世界很民主的国家，感到自豪。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18943017/18515054" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18515054_401,00.jpg" alt="Dr. Tsai Ing-wen" title="民进党蔡英文"></a>
+<p>民进党蔡英文</p>
+</div> <p>
+对于三位候选人在政见会的表现，媒体分析，朱立伦论述具体，攻势凌厉；蔡英文利用故事举例，辩论技巧有进步，但两岸议题还是弱点；宋楚瑜则停留"宋省长时代"，对施政方向说明不足。</p>
+<p>
+<b>副总统候选人上场辩论</b></p>
+<p>
+选战进入最后关头，候选人同台论辩确实能吵热气氛。首场总统政见会25日结束后，紧接着26日由副总统候选人上场参加由媒体合办的辩论会，虽然ㄧ般认为副手对大选影响有限，三人仍力求表现。资深媒体人周玉蔻评论，民进党陈建仁念稿过多、国民党王如玄悲调过头、和宋楚瑜搭档的民国党徐欣莹则是置入行销。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18943017/18915888" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18915888_401,00.jpg" alt="Taiwan Präsidentschaftswahl Kandidat James Soong" title="亲民党宋楚瑜"></a>
+<p>亲民党宋楚瑜</p>
+</div> <p>
+不过，外界更关注27日及明年1月2日的总统候选人电视辩论会，尤其在政见会火花四射后，辩论会将如何交战，令人期待。根据规定，中选会须举办三场总统及一场副总统政见会，总统候选人分别在30日、1月8日还各有一场，而副总统政见发表会则是在1月4日。</p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HTvD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">澳洲南部旅游胜地发生严重森林大火</a>
 </h2>
 <p>
@@ -701,58 +752,6 @@ rechts
 <b>在缅甸引发民愤</b></p>
 <p>
 在缅甸，两名被告被看作是泰国当局的受害者，从而引发民愤。鉴于有传闻称，一些民众将发起针对该判决的抗议活动，泰国驻仰光大使馆加强了安保措施。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HTOe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟警告波兰不要挖空法治国家</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）波兰议会就整顿宪法法院的决议通过后，欧盟委员会向华沙发出紧急信函。据德国媒体报道，欧委会副主席提摩曼斯（Frans Timmermans）要求波兰外长瓦斯其克夫斯基（Witold Waszczykowski）以及司法部长兹比格涅夫（Zbigniew Ziobro）审核这一对现行法律的修改。这封信呼吁波兰政府，在对法院的独立性以及功能是否受到影响作出评估之前，对该法案暂缓立法程序。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%8A%E4%B8%87%E6%B3%A2%E5%85%B0%E4%BA%BA%E5%8F%82%E5%8A%A0%E5%8F%8D%E6%94%BF%E5%BA%9C%E7%A4%BA%E5%A8%81%E6%B4%BB%E5%8A%A8/a-18929980" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">上万波兰人参加反政府示威活动</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>上万名波兰人周六在全国各地举行反政府示威活动，抗议新右翼政府及其收紧权力的做法。主要的抗议地点华沙稍早前一度因炸弹威胁而暂停。 (19.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%88%86%E6%91%8A%E9%9A%BE%E6%B0%91%E5%86%B3%E5%AE%9A%E4%BB%A4%E6%AC%A7%E7%9B%9F%E6%88%90%E4%B8%BA%E8%A2%AB%E5%91%8A/a-18889277" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">分摊难民决定令欧盟成为被告</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>斯洛伐克总理菲乔周三宣布，斯洛伐克已经向位于卢森堡的欧洲法院递交诉讼状，反对欧盟制定的难民分摊配额。
-(02.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-德国媒体引述该信写道："法治国家是共同的价值体系"，因此及时阻止成员国质疑法治国家的行为，对欧盟委员会而言至关重要。欧委会这样行动，比如是在国家统一、稳定以及宪法法院的正常运作受到阻挠的时候。</p>
-<p>
-该信函还要求波兰政府向欧委会及时汇报下一步行动。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18940916/18937853" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18937853_404,00.jpg" alt="Frans Timmermans Vize Präsident EU-Kommission " title="欧委会副主席提摩曼斯"></a>
-<p>欧委会副主席提摩曼斯</p>
-</div>
-<p>在此之前，轮值理事国卢森堡外长阿森伯恩（Jean Asselborn）要求欧盟机构行动起来，"这里损害的不仅是波兰的基本权利，同时也是欧盟的基本权利。"这名社会党人对路透社表示，"华沙出现的新动向，遗憾地令人想起独裁政府曾经奉行的路线。"他还说，这一框架下，宪法法院以下的各级法院也都会失去独立性，因为"作为监督机构的最高法院事实上被剥夺了权力。"他认为，言论自由也会受到限制。</p>
-<p>
-周二晚，受保守执政党法律正义党主导的波兰议会以明显多数通过了对宪法法院的修订案。该案的内容包括，今后宪法法院的所有决定必须有三分之二的多数才能通过，而现行规定只需简单多数。有关宪法法院独立性的条款也被删除。</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
