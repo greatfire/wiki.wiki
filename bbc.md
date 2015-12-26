@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151226_un_syria" target="bbc-mirror">联合国特使：叙利亚和谈有望1月25日召开</a>
+</h2>
+<p>联合国叙利亚特使德米斯图拉表示，他希望明年1月25日在日内瓦召集叙利亚政府和反叛各派代表举行和谈。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151226_uk_downpours_flooding" target="bbc-mirror">图片报道：英格兰北部圣诞假期遭逢暴雨洪灾</a>
 </h2>
 <p>英格兰北部的约克郡、兰开夏郡和坎布里亚郡等多个地区在圣诞假期间遭逢暴雨洪灾，受灾区居民被迫撤离家园避难，当局出动军队协助救灾。</p>
@@ -33,13 +39,13 @@
 </h2>
 <p>英国女王伊丽莎白二世发表年度圣诞节日致辞，谈到在“黑暗时刻”中寻求希望。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151226_taiwan_tvdebate" target="bbc-mirror">台湾副总统候选人电视辩论登场</a>
 </h2>
 <p>在2015年的最后一个周末，台湾大选副总统候选人的唯一一场电视辩论，带来了另一波选举热潮。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151226_uk_economy_world_no3" target="bbc-mirror">英国或将超越德法成世界第大四经济体</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151225_uk_nhs_number_1" target="bbc-mirror">英国NHS合唱团赢得圣诞节单曲榜冠军</a>
 </h2>
 <p>英国NHS全民健保服务一个地区医院的医护职员合唱团的一首慈善歌曲，击败当红歌星贾斯汀·比伯，赢得了圣诞节单曲榜冠军宝座。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151225_uk_nhs_number_1" target="bbc-mirror">英国NHS合唱团夺圣诞单曲榜冠军</a>
-</h2>
-<p>英国NHS全民健保服务一个地区医院医护职员合唱团以一首慈善歌曲，击败当红歌星贾斯汀·比伯，赢得圣诞单曲榜冠军。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
