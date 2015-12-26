@@ -66,7 +66,7 @@
 不过，外界更关注27日及明年1月2日的总统候选人电视辩论会，尤其在政见会火花四射后，辩论会将如何交战，令人期待。根据规定，中选会须举办三场总统及一场副总统政见会，总统候选人分别在30日、1月8日还各有一场，而副总统政见发表会则是在1月4日。</p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTvD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">澳洲南部旅游胜地发生严重森林大火</a>
 </h2>
@@ -158,7 +158,7 @@ rechts
 2012年，中国拒绝为半岛电视台在中国唯一的英语记者陈嘉韵（Melissa Chan）延长签证，导致她被迫离开中国，该电视台也不得不关闭其在北京的英语新闻部。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HRPP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国的新版丝绸之路</a>
 </h2>
