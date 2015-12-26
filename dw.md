@@ -17,6 +17,30 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HTsx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸玉石矿区再次发生山体滑坡</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）本周六，克钦邦帕敢地区政府代表在接受法新社采访时说，山体滑坡已经造成数十人始终。他表示，救援人员恐怕没有太多希望找到幸存者。</p>
+<p>
+山崩发生于当地时间25日下午。这一地区是缅甸高达数十亿美元、神秘玉石产业的中心。</p>
+<p>
+今年11月21日，在同样的地区已经发生过一次大规模山体滑坡，当时造成100多人死亡。当时，大雨造成玉石矿场附近一座300多米的废料堆滑坡，导致50多间房屋倒塌。多数遇难者是在当地生活的贫困的民工，他们攀爬到矿场倾倒的废料堆上徒手寻找玉石碎料。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18942795/18867119" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18867119_401,00.jpg" alt="Myanmar, Hpakant, Jade, Erdrutsch" title="今年11月21日，在同样的地区已经发生过一次大规模山体滑坡"></a>
+<p>今年11月21日，在同样的地区已经发生过一次大规模山体滑坡</p>
+</div> <p>
+今年3月也曾经发生过类似悲剧，当时造成至少12人死亡。</p>
+<p>
+缅甸以盛产珍贵玉石闻名。非政府组织"全球见证"（Global Witness ）公布的一份报告指出，2014年缅甸玉石采掘带来290亿欧元的收益。但是只有十分之一的玉石通过正规途径被贩卖，而剩余的绝大部分被走私到中国。</p>
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HTqm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印度总理莫迪的缓和紧张之行</a>
 </h2>
 <p>
@@ -782,89 +806,6 @@ rechts
 <p>
 据新华社之前的报道，发生事故的淤泥受纳场在被要求停工后仍营业多月，期间的收土费估计高达750万元。</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HSgd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京从中斡旋 叙政府愿与反对派和谈</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）叙利亚外长瓦立德·穆阿利姆（Walid al-Mualem/图左）在北京与中国外长王毅举行会晤之后表示，大马士革方面愿意参加联合国计划于日内瓦召开的协商会议，但前提条件是不能有任何外国干预。</p>
-<p>
-<br>
-此外，叙利亚政府将在派出本方代表团参与谈判之前还要得到两份名单：一份是反对派与会名单，而另一份是不被允许参加会议的“恐怖组织”清单。</p>
-<p>
-<br></p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%89%E7%90%86%E4%BC%9A%E4%B8%80%E8%87%B4%E9%80%9A%E8%BF%87%E5%8F%99%E5%88%A9%E4%BA%9A%E5%92%8C%E5%B9%B3%E8%AE%A1%E5%88%92/a-18929178" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">联合国安理会一致通过叙利亚和平计划</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周五（12月18日），联合国安理会一致通过有关叙利亚和平进程的时间表。决议表示支持在叙利亚全国实现停火,并且在叙利亚政府和反对派代表开始就政治过渡进程展开谈判后停火开始生效。
-(19.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E4%BF%84%E6%B1%82%E5%90%8C%E5%AD%98%E5%BC%82%E9%87%8D%E5%90%AF%E5%8F%99%E5%88%A9%E4%BA%9A%E8%B0%88%E5%88%A4/a-18920154" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美俄求同存异，重启叙利亚谈判</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在恐怖袭击给西方造成巨大伤亡、空袭"伊斯兰国"成果甚微的背景下，美国国务卿克里周二晚在莫斯科举行谈判后表示，美俄就共同反恐以及在纽约重启叙利亚谈判达成了一致。 (16.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%99%E5%8F%8D%E5%AF%B9%E6%B4%BE%E5%85%B1%E5%8F%8D%E9%98%BF%E8%90%A8%E5%BE%B7/a-18911496" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙反对派共反阿萨德</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>叙利亚反对派阵营新近在利雅得举行的磋商会议上就有关国家未来前途的谈判达成统一战略。不过，并非所有反对派组织都同意这一战略，若干组织甚至未受邀与会。
-(11.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>约旦得到联合国授权拟定禁止与会的“黑名单”，其中包括“伊斯兰国”和与基地组织分支的“叙利亚支持阵线”（Al-Nusra Front）。</p>
-<p>
-<br>
-叙利亚政府将建立一个委员会，以拟定新的宪法和选举法，以便在联合国规定的18个月期限内选举新一届议会。中国向叙利亚政府和反对派发出和谈邀请，以寻求解决冲突的路径。</p>
-<p>
-<br><strong>大马士革首次表态愿意和谈</strong></p>
-<p>
-<br>
-穆阿利姆的此番表态被视为今年10月叙利亚和平进程启动以来，大马士革政府首次表达展开新一轮和谈的意愿。这是第三轮叙利亚和谈，上一轮在2014年年初举行的会谈没有取得任何成果。</p>
-<p>
-<br>
-上周五，联合国安理会一致通过一份由国际叙利亚问题会议拟定的时间表。按照这一计划，叙利亚必须在18个月内组建过渡政府、就停火和议会选举事宜展开谈判。</p>
-<p>
-<br>
-由联合国叙利亚问题特使米斯图拉（Staffan de Mistura）主持的叙利亚和谈将于明年1月底在日内瓦进行。</p>
-<p>
-<br></p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18938187/18887704" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18887704_401,00.jpg" alt="Syrien Homs Syrische Soldaten Patrouille" title="叙利亚内战已持续五年之久"></a>
-<p>叙利亚内战已持续五年之久</p>
-</div>
-<p>联合国安理会的相关决议为叙利亚和平进程创造了国际法基础，但决议中并未提及叙利亚现任总统阿萨德的未来前途。叙利亚反对派力量和美国、沙特等国要求阿萨德下台，但是在何时达成这一目标的问题上，各方意见也不尽相同。而俄罗斯和伊朗则被视为阿萨德的坚强盟友。</p>
-<p>
-<br><strong>中国扮演斡旋角色</strong></p>
-<p>
-<br>
-西方国家希望中国在叙利亚问题上能过扮演更为重要的角色，尤其是凭借北京与莫斯科和德黑兰的友好关系，推动通过政治方式结束叙利亚内战。在王毅与穆阿利姆周四会晤之后，中国政府立即宣布将向叙利亚政府额外提供4000万美元人道主义援助，并推进合作应对该国“紧急的经济问题”。</p>
-<p>
-<br>
-在过去五年内，叙利亚内战已经造成约30万人死亡，数百万人流离失所。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
