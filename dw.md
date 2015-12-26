@@ -47,7 +47,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTmz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：强势跻身国际舞台的习近平</a>
 </h2>
@@ -598,7 +598,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTMP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">圣诞前夕：美使馆发警报 北京提升安全预警</a>
 </h2>

@@ -63,7 +63,7 @@
 </h2>
 <p>在桑德林汉姆宫度假的英国王室主要成员纷纷冒雨参加当地教堂的圣诞日仪式。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_china_shenzhen" target="bbc-mirror">中国深圳滑坡“为生产安全事故”</a>
 </h2>
