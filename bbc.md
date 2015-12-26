@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151226_china_french_journalist_expulsion" target="bbc-mirror">中国外交部：法国一记者为恐怖主义张目</a>
+</h2>
+<p>中国外交部周六说，法国《新观察家》驻京记者高洁（又名郭玉）“为恐怖主义行径张目”“引发公愤”，拒绝延期她的驻华记者证。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151226_china_japanese_business" target="bbc-mirror">日企在华扩大事业意愿创17年新低</a>
 </h2>
 <p>日本政府机构的调查报告显示，在中国投资的日企在未来一、两年内有意扩大事业的只占38.1%，自1998年以来首次低于四成。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_nicknames_corrupted_officials" target="bbc-mirror">新闻背景：“六百帝”万庆良等落马官员的绰号</a>
 </h2>
 <p>中共中纪委机关报《中国纪检监察报》周五（25号）以《“绰号”见“民心”》为题，发文总结落马贪官和其背后绰号的关系，称“多听听百姓给官员起的绰号，可惩处贪官污吏”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_macau_church_attempted_self_immolation" target="bbc-mirror">澳门男子不满政府施政　圣诞日意图自焚　</a>
-</h2>
-<p>一名澳门男子因不满政府，于圣诞节清晨企图在澳门主教座堂自焚，幸得他人阻止，悲剧未有发生。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

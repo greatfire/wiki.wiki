@@ -66,7 +66,7 @@
 不过，外界更关注27日及明年1月2日的总统候选人电视辩论会，尤其在政见会火花四射后，辩论会将如何交战，令人期待。根据规定，中选会须举办三场总统及一场副总统政见会，总统候选人分别在30日、1月8日还各有一场，而副总统政见发表会则是在1月4日。</p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTvD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">澳洲南部旅游胜地发生严重森林大火</a>
 </h2>
@@ -223,7 +223,7 @@ rechts
 缅甸以盛产珍贵玉石闻名。非政府组织"全球见证"（Global Witness ）公布的一份报告指出，2014年缅甸玉石采掘带来290亿欧元的收益。但是只有十分之一的玉石通过正规途径被贩卖，而剩余的绝大部分被走私到中国。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTqm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印度总理莫迪的缓和紧张之行</a>
 </h2>
