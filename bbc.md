@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151226_burma_landslide" target="bbc-mirror">缅甸克钦玉石场再次发生恶性滑坡</a>
+</h2>
+<p>缅甸北部抵邻中国的克钦邦帕坎玉石场再次发生恶性滑坡事件，数十人或已丧生。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151226_china_french_journalist_expulsion" target="bbc-mirror">中国外交部：法国一记者为恐怖主义张目</a>
 </h2>
 <p>中国外交部周六说，法国《新观察家》驻京记者高洁（又名郭玉）“为恐怖主义行径张目”“引发公愤”，拒绝延期她的驻华记者证。</p>
@@ -89,6 +95,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151225_uk_nhs_number_1" target="bbc-mirror">英国NHS合唱团夺圣诞单曲榜冠军</a>
+</h2>
+<p>英国NHS全民健保服务一个地区医院医护职员合唱团以一首慈善歌曲，击败当红歌星贾斯汀·比伯，赢得圣诞单曲榜冠军。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151225_uk_queen_christmasmessage" target="bbc-mirror">英女王圣诞致辞：短暂黑暗中寻希望</a>
 </h2>
 <p>英国女王伊丽莎白二世发表年度圣诞节日致辞，谈到在“黑暗时刻”中寻求希望。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151225_world_xmas_marked" target="bbc-mirror">图片报道：全球各地圣诞纪念活动</a>
 </h2>
 <p>从罗马到北京，全球各地的人们以自己的方式纪念圣诞日。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151225_japan_korea_comfort_women" target="bbc-mirror">日韩外长会将寻求解决慰安妇问题</a>
-</h2>
-<p>日本外相岸田文雄周五表示，他与韩国外长伊炳世的会谈正在向下周一的方向调整，希望全力把慰安妇问题向达成协议的方向推进。日本政府可能建立一项政府基金来解决两国间长期争议的二战性奴问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_nicknames_corrupted_officials" target="bbc-mirror">新闻背景：“六百帝”万庆良等落马官员的绰号</a>
-</h2>
-<p>中共中纪委机关报《中国纪检监察报》周五（25号）以《“绰号”见“民心”》为题，发文总结落马贪官和其背后绰号的关系，称“多听听百姓给官员起的绰号，可惩处贪官污吏”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
