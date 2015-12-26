@@ -27,7 +27,7 @@
 </h2>
 <p>中国官方媒体报道，中国政府在2015年关闭了17,000家违反污染规定的公司。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151225_uk_peake_wrong_number" target="bbc-mirror">“这是地球吗？”英国宇航员皮克打错电话道歉</a>
 </h2>
