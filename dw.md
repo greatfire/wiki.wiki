@@ -48,7 +48,7 @@
 今年一年澳大利亚全国总共有7人葬身于森林大火。</p>
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTuh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本称中国武装海警船首次驶入日本领海</a>
 </h2>
@@ -148,7 +148,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTsx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸玉石矿区再次发生山体滑坡</a>
 </h2>
