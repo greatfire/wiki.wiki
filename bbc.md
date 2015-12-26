@@ -33,7 +33,7 @@
 </h2>
 <p>日本政府表示，已经就一艘中国海警船和两艘其它船只进入钓鱼台附近海域，向中国政府提出正式抗议。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151226_vid_queen_xmasspeech" target="bbc-mirror">视频：英国女王发表年度圣诞日讲话</a>
 </h2>
