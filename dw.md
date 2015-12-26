@@ -120,7 +120,7 @@
 然而，安倍晋三扩大日本军队权限的举动、北京在地区和全球的军事活动增强令双方之间仍有极大的不信任。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTtV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国外交部证实法国记者未获记者证延期</a>
 </h2>
