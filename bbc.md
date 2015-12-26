@@ -27,7 +27,7 @@
 </h2>
 <p>圣诞一过，又是每年的消费高峰日——节礼日。英国消费者预计将一天花掉55亿美元。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151226_burma_landslide" target="bbc-mirror">缅甸克钦玉石场再次发生恶性滑坡</a>
 </h2>
