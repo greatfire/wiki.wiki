@@ -33,7 +33,7 @@
 </h2>
 <p>2015年即将过去，从布拉特被撒钱到小威廉姆斯横扫大满贯，我们与你一起回顾过去一年在全球体育当中最令人难忘的瞬间和最精彩的摄影作品。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151226_australia_bushfire" target="bbc-mirror">澳大利亚圣诞节遇山火数十住宅被毁</a>
 </h2>
