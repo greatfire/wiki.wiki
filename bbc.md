@@ -21,7 +21,7 @@
 </h2>
 <p>澳大利亚维多利亚州旅游胜地在圣诞节当日发生丛林大火，至少造成53户住宅被毁。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_china_polluters_closed" target="bbc-mirror">中国一年来关闭一万七千家污染企业</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>台湾总统大选的三位候选人周五（12月25日）晚间进行了首次电视政见发表会。朱立伦、蔡英文及宋楚瑜三人分三轮各10分钟的方式发表演说。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151225_pope_christmas" target="bbc-mirror">教皇方济各祝愿世界和平与和解</a>
 </h2>
