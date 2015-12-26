@@ -223,7 +223,7 @@ rechts
 缅甸以盛产珍贵玉石闻名。非政府组织"全球见证"（Global Witness ）公布的一份报告指出，2014年缅甸玉石采掘带来290亿欧元的收益。但是只有十分之一的玉石通过正规途径被贩卖，而剩余的绝大部分被走私到中国。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTqm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印度总理莫迪的缓和紧张之行</a>
 </h2>
