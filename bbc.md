@@ -57,7 +57,7 @@
 </h2>
 <p>英国女王伊丽莎白二世发表年度圣诞节日致辞，谈到在“黑暗时刻”中寻求希望。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151225_uk_royals_xmas_church" target="bbc-mirror">图片报道：英国王室圣诞日齐赴教堂</a>
 </h2>
