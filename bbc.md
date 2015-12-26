@@ -21,13 +21,13 @@
 </h2>
 <p>英国女王伊丽莎白二世发表年度圣诞节日致辞，谈到在“黑暗时刻”中寻求希望。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151226_taiwan_tvdebate" target="bbc-mirror">台湾副总统候选人电视辩论登场</a>
 </h2>
 <p>在2015年的最后一个周末，台湾大选副总统候选人的唯一一场电视辩论，带来了另一波选举热潮。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151226_uk_boxing_shoppers" target="bbc-mirror">英国商家节礼日喜迎消费者抢购大潮</a>
 </h2>
