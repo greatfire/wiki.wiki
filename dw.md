@@ -48,7 +48,7 @@
 今年一年澳大利亚全国总共有7人葬身于森林大火。</p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTuh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本称中国武装海警船首次驶入日本领海</a>
 </h2>
@@ -172,7 +172,7 @@ rechts
 缅甸以盛产珍贵玉石闻名。非政府组织"全球见证"（Global Witness ）公布的一份报告指出，2014年缅甸玉石采掘带来290亿欧元的收益。但是只有十分之一的玉石通过正规途径被贩卖，而剩余的绝大部分被走私到中国。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTqm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印度总理莫迪的缓和紧张之行</a>
 </h2>
