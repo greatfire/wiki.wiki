@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151226_gal_cn_yip_sport_2015" target="bbc-mirror">图说2015：年度最佳体育图片</a>
+</h2>
+<p>2015年即将过去，从布拉特被撒钱到小威廉姆斯横扫大满贯，我们与你一起回顾过去一年在全球体育当中最令人难忘的瞬间和最精彩的摄影作品。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151226_australia_bushfire" target="bbc-mirror">澳大利亚圣诞节遇山火数十住宅被毁</a>
 </h2>
 <p>澳大利亚维多利亚州旅游胜地在圣诞节当日发生丛林大火，至少造成53户住宅被毁。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>中国官方媒体报道，中国政府在2015年关闭了17,000家违反污染规定的公司。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151225_uk_peake_wrong_number" target="bbc-mirror">“这是地球吗？”英国宇航员皮克打错电话道歉</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_china_2nd_child_policy" target="bbc-mirror">中国“二孩”政策：全国人大草案的争议</a>
 </h2>
 <p>中国全国人大常委会就全面开放“二孩”草案展开为期一周讨论，哪些问题仍有待商榷？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_hongkong_lin_xi_cancellation" target="bbc-mirror">香港著名填词人林夕“被举报”  内地活动取消</a>
-</h2>
-<p>香港著名填词人林夕在微博上“被举报”不爱国，原本于广西大学的活动被逼取消。林夕是被香港亲北京团体“爱港行动”召集人陈净心“举报”的又一香港演艺界人士。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
