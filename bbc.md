@@ -39,7 +39,7 @@
 </h2>
 <p>叙利亚实力最强的叛军组织伊斯兰军的首领和多名领袖在大马士革东部一次空袭中丧生。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_taiwan_presidential_debate" target="bbc-mirror">台湾总统候选人首次电视发表政见</a>
 </h2>
