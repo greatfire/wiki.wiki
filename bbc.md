@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151226_china_japanese_business" target="bbc-mirror">政府机构报告：日企在华扩大事业意愿创17年新低</a>
+</h2>
+<p>日本政府机构的调查报告显示，在中国投资的日企在未来一、两年内有意扩大事业的只占38.1%，自1998年以来首次低于四成。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151226_turkey_president_suicide" target="bbc-mirror">土耳其总统说服男子放弃自杀念头</a>
 </h2>
 <p>土耳其总统埃尔多安成功阻止一名试图自杀的男子。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_macau_church_attempted_self_immolation" target="bbc-mirror">澳门男子不满政府施政　圣诞日意图自焚　</a>
 </h2>
 <p>一名澳门男子因不满政府，于圣诞节清晨企图在澳门主教座堂自焚，幸得他人阻止，悲剧未有发生。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151225_japan_professor_book" target="bbc-mirror">日本学者：中共与日军共谋对抗国军</a>
-</h2>
-<p>筑波大学名誉教授远藤誉撰写的《毛泽东 与日军共谋的男人》在日本出版。作者论证了中共与日本驻上海特务机关合作打击国民党的史实。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
