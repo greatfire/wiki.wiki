@@ -20,6 +20,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://freeweibo.com/weibo/3924393485273973" target="freeweibo-mirror">//@想说真话1939://@大手印1: //@枫林秋色20…</a>
+</h2>
+<p>//@想说真话1939://@大手印1: //@枫林秋色2008: //@归来的老枪:今天是湖南腊肉节，不能不转相关的好贴[赞]//@加B菲炮1314Cat: //@公民IvyandJs://@不要问我从哪里来2014: 转发微博<br><br>RE: 陳丹青说过這段話：“這是個弱智民族，必然會有更深重的災難。你看都討論些什麼：文革這麼反人類的暴行，還在爭論正不正確；還在討論民主與專製誰好誰壞；餓死幾千萬人，還在為毛好毛壞爭得面紅耳赤。這些都是常識，象分辯食物與屎一樣容易。同這樣一群腦殘二逼生活在一個時代，真他媽悲哀！”～轉<br><img src="http://ww3.sinaimg.cn/large/006fR8jqgw1ezd10fr3lfj30ik2ls7ez.jpg"></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3924377517083533" target="freeweibo-mirror">//@82年矿泉水1994:文革余孽啊！这些人不觉醒，中国怎…</a>
 </h2>
 <p>//@82年矿泉水1994:文革余孽啊！这些人不觉醒，中国怎么发展！<br><br>RE: 毛粉煽动攻击某报社。<br><img src="http://ww3.sinaimg.cn/large/0068SFEdjw1ezd1g0tvwtj30qo0k4wgd.jpg"></p>
@@ -36,7 +42,7 @@
 </h2>
 <p>SPAM //@云散-月明2013: [偷笑]//@何时会天明16:[哈哈]//@星V辰iD54: [哈哈]<br><br>RE: 毛粉脑残，过来拜拜你毛爷爷！[来]@王宝强<br><img src="http://ww4.sinaimg.cn/large/006jET1rgw1ezd3a6zdpwj30qo3m2qjw.jpg"></p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3924336982943191" target="freeweibo-mirror">「韩国电影《深情触摸》片段」想看全片？so easy#重庆生…</a>
 </h2>
@@ -49,6 +55,12 @@
 <p>毛粉脑残，过来拜拜你毛爷爷！[来]@王宝强<br><img src="http://ww4.sinaimg.cn/large/006jET1rgw1ezd3a6zdpwj30qo3m2qjw.jpg"></p>
 <p>
 	<small> ============== 6小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3924306142493120" target="freeweibo-mirror">毛粉煽动攻击某报社。</a>
+</h2>
+<p>毛粉煽动攻击某报社。<br><img src="http://ww3.sinaimg.cn/large/0068SFEdjw1ezd1g0tvwtj30qo0k4wgd.jpg"></p>
+<p>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3924293542736712" target="freeweibo-mirror">。。。//@喷嚏网铂程: 转发微博</a>
 </h2>
@@ -66,7 +78,7 @@
 </h2>
 <p>这就是昨天媒体报道的普宁新闻被扭曲的事实真相，现在只有香港媒体才敢真实报道！求大家还云落子民一个清白，还云落子民一个绿色家园，关注普宁云落，云落子民需要大家的救助，求好心人转发扩散！<br><img src="http://ww2.sinaimg.cn/large/0067YNEdgw1ezcxw3hsy4j30f00qojvn.jpg"></p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3924271460417374" target="freeweibo-mirror">//@凌虚铺子: 死马夹头这夯货，纯属是自己吃饭，忽悠他人吃…</a>
 </h2>
@@ -125,18 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3924215395206925" target="freeweibo-mirror">SPAM 等了那么多天，深圳滑坡终于被定性为安全事故。 深圳…</a>
 </h2>
 <p>SPAM 等了那么多天，深圳滑坡终于被定性为安全事故。 深圳那山本来就不是自然的山峰，非要说是“山体滑坡”，连安全事故都要朝着自然地质灾害的方向去靠。公信力怎么建立？http://t.cn/R4593Qj<br><img src="http://ww2.sinaimg.cn/large/9ddb72ebjw1ezcr0md0bnj20hs0bywgc.jpg"></p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3924197640358273" target="freeweibo-mirror">为什么？</a>
-</h2>
-<p>为什么？<br><br>RE: 前领导人为何不能出国旅行？是不愿意自费还是禁止？[汗]<br><img src="http://ww1.sinaimg.cn/large/dd816182gw1ezc9tmer8zj20yi0vwaez.jpg"></p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3924082929701704" target="freeweibo-mirror">意淫女性是最下作龌龊的表现，有理说理，无论持什么观点。侮辱女…</a>
-</h2>
-<p>意淫女性是最下作龌龊的表现，有理说理，无论持什么观点。侮辱女性的渣它们可能忘了自己也是女人生的，它们意淫的物件它们妈它们老婆都有。//@麦田守望翁2: 有辱斯文！ //@文山娃:於中華傳統文化，這些位男性學者們繼承得最好的，恐怕就是“金蓮文化”——面對女性比拼把玩色情文字的技巧，視為雅。<br><br>RE: 【上流文人 下流表達 】 老左識途：共青團網絡智庫專家 戴旭：團中央網絡智庫專家 點子正：團中央網絡智庫專家 郭松民：前《國企》雜誌研究部主任 椒江葉Sir：浙江最美警察候選人 老辣陳香：台州市委宣傳部幹部 孤煙暮蟬：惠州公務員 郝連勃勃大王：《百家講壇》主講 蔡小心：紅二代（註：核心）<br><img src="http://ww3.sinaimg.cn/large/65cc9274jw1ezc9stbidfj20hs0vkn09.jpg"></p>
 <p>
 	<small> ============== 1天前</small>
 </p>
