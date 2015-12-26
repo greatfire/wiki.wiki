@@ -27,7 +27,7 @@
 </h2>
 <p>中国官方媒体报道，中国政府在2015年关闭了17,000家违反污染规定的公司。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151225_uk_peake_wrong_number" target="bbc-mirror">“这是地球吗？”英国宇航员皮克打错电话道歉</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>罗马天主教教皇方济各发表圣诞文告，提到应对战争、恐怖主义、移民危机等广泛问题。他又祝愿世界和平与和解。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151225_uk_nhs_number_1" target="bbc-mirror">英国NHS合唱团赢得圣诞节单曲榜冠军</a>
 </h2>
