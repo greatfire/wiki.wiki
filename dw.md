@@ -17,6 +17,85 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HTtV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国外交部证实法国记者未获记者证延期</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周六（12月26日），中国外交部网站上登载"外交部发言人陆慷就法国《新观察家》驻京记者郭玉记者证不再获准延期答记者问"的消息。陆慷在回答这一问题时表示："法国《新观察家》驻京记者郭玉于11月18日发表报道，公然为恐怖主义行径、为残忍杀害无辜平民行径张目，引发了中国民众的公愤。郭未能就她为恐怖主义行径张目的错误言论向中国民众作出严肃道歉，已不适合继续留在中国工作。中国一贯依法保障外国常驻新闻机构和外国记者在华采访报道的合法权益，但决不容忍为恐怖主义张目的自由。"</p>
+<p>
+郭玉（Ursula Gauthier，也被译为高洁）曾在北京大学就读中文专业，从2009年底以来担任法国周刊《新观察家》驻华记者。</p>
+<div class="picBox	
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18942829/18896029" rel="nofollow" style="cursor: pointer;">
+<img width="220" height="293" border="0" src="http://dw.com/image/0,,18896029_404,00.jpg" alt="Ursula Gauthier Reporterin L'obs" title="郭玉（Ursula Gauthier，也被译为高洁）"></a>
+<p>郭玉（Ursula Gauthier，也被译为高洁）</p>
+</div> <p>
+昨天（12月25日）郭玉已经向法新社表示，中国官员告诉她，如果她拒绝就上个月的一片文章做出公开道歉，中国外交部就不会续签其记者证。没有记者证，她将无法延长签证。这就意味着，她最迟必须在今年12月31日离境。</p>
+<p>
+上个月的巴黎恐怖袭击之后，郭玉曾经撰写了一篇题为"（巴黎）恐袭后，中国的团结并非没有其它用意"的分析文章，认为中国对法国表示的团结背后，更多的是算计而不是真正的同情。因为北京希望借机在国际上为其所谓的反恐斗争寻求支持，尽管维吾尔族恐怖分子事实上更多是出于"内政问题动机"，而非受到国际极端伊斯兰网络的鼓动。</p>
+<p>
+11月13日巴黎恐袭后，中国政府首次公布新疆一处煤矿9月中旬发生一场袭击事件。袭击中，几十名矿工被维吾尔激进分子捅死。中国警方之后在一次搜捕行动中打死28名作案嫌疑人。</p>
+<p>
+文章招致北京方面的谴责。中国外交部发言人华春莹在12月初的一次新闻会上点名批评郭玉说，她的文章"对中国的反恐行动进行无端的指责，对中国的民族政策进行诬蔑诋毁和攻击，引起广大中国民众强烈的义愤"。华春莹还说："为什么恐怖主义活动发生在别的国家就叫恐怖主义活动，而发生在中国就成了所谓的民族宗教问题，我们也不能理解。""</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18942829/15940408" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,15940408_404,00.jpg" alt="Journalistin Melissa Chan Al Dschasira " title="陈嘉韵（Melissa Chan）"></a>
+<p>陈嘉韵（Melissa Chan）</p>
+</div> <p>
+中国官方媒体《环球时报》周六发表题为"《新观察家》文章既很偏激，又不专业"的社评。文章中称，"《新观察家》作为媒体机构，本应对供职记者的明显过错进行追究，堵住机构的漏洞，但该杂志总编辑的做法正相反，为给高洁（郭玉）护短完全不顾是非曲直，搅乱事情原本的性质"。文章中写道："现在高洁和《新观察家》不仅不认错，还表现得很蛮横，一副强势姿态。他们指责中国外交当局不及时给高洁延长在华记者工作签证，俨然他们一直正确，而中方则一错再错。他们就差要求中国社会反过来向高洁和《新观察家》道歉了。……以往我们对西方媒体价值观及政治上的自恋感到无奈，但《新观察家》让我们看到业务质量低劣以及为掩饰沉沦靠政治博出位是什么样子。很简单说，《新观察家》是在中国社会给西方媒体群体丢了脸的。</p>
+<p>
+郭玉周五向法新社表示，"如果我写的文章真的如他们谴责的那样，那么我该被送进监狱或者被驱逐。但事实并非如此"。</p>
+<p>
+2012年，中国拒绝为半岛电视台在中国唯一的英语记者陈嘉韵（Melissa Chan）延长签证，导致她被迫离开中国，该电视台也不得不关闭其在北京的英语新闻部。</p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HRPP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国的新版丝绸之路</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国国家主席习近平希望把中国与亚洲、欧洲、中东和非洲紧密地联系在一起。2013年他访问哈萨克斯坦和印尼时首次公开提出了"新丝绸之路"的想法。其实，这是两条路，即"一带一路"。"一带"指的是贯穿中欧的欧亚大陆桥。而"一路"指的是海上贸易之路，中国通过印度洋与非洲和欧洲地中海国家相连。</p>
+<p>
+习近平有一个愿景，即：2049年，中华人民共和国成立一百年时，中国将成为一个全球超级大国。而新丝绸之路就是实现这个愿景的一个部分。</p>
+<p>
+北京政府出资400亿美元成立丝路基金。据悉，2014年成立的
+<a href="http://dw.com/zh/%E5%88%9B%E5%A7%8B%E6%88%90%E5%91%98%E5%9B%BD%E7%AD%BE%E7%BD%B2%E4%BA%9A%E6%8A%95%E8%A1%8C%E5%9F%BA%E6%9C%AC%E5%A4%A7%E6%B3%95/a-18546754">亚投行</a>
+也给"一带一路"注入了上百亿的资金。政治学家艾大伟（David Arase）接受德国之声采访时表示："中国希望利用其多余的外汇储备和产能过剩的工业确保粮食、能源和原材料资源，以此打开投资和出口的新市场，实现其长期的增长。"</p>
+<p>
+中国发改委今年3月公布的战略构想中并没对"一带一路"进行具体的阐述。虽然有公路、铁路、港口等项目重点，但是人们可以感觉到，这个倡议的范围超越了单纯的基础设施。艾大伟也强调了这一点："'一带一路'不仅包括基础设施建设、贸易和投资。而是根据北京的利益兴趣对欧亚地区的一个总体规划。"</p>
+<p>
+对这位南京大学-约翰斯•霍普金斯大学中美文化研究中心的教授来说，这个计划中的经济走廊中，权力分布十分明显。如果在军事上和经济上都占主导地位，中国很容易向参与这个项目的政府和该国的经济施加压力："如果条条大路通向北京，到了2049年，中国将成为一个前所未有的跨越亚欧大陆的帝国。"</p>
+<p>
+尽管如此，来自亚洲、非洲、中东和欧洲的60个国家已经加入了"一带一路"的计划，签署了合作备忘录。欧盟也与中方签署了欧盟-中国互联互通平台的谅解备忘录。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18933275/18932777" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18932777_401,00.png" alt="Infografik Chinas neue Seidenstraße Chinesisch"></a>
+
+</div> <p>
+<strong>质疑的目光</strong></p>
+<p>
+不过，还是有一些国家投来怀疑的目光。11月末在河内召开的关于海上丝绸之路的一次国际研讨会上就可见一斑。这场研讨会是由河内国家大学所属人文与社会科学大学和德国阿登纳基金会共同主办的。一些科学家、与北京存在主权争议的中国邻国代表，尤其是越南和菲律宾的代表对"一带一路"提出质疑。他们指责中国言行不一。认为北京不能一边提出区域一体化，却同时在计划中的丝绸之路上建立显然用于军事目的人工岛。</p>
+<p>
+日本国际问题研究所(JIIA)的高木诚一郎(Seiichiro Takagi)在会议上指出，新丝绸之路的终点站是北京，然而，如果这条路的首要任务关乎经济的话，让人难以理解的一点是，为什么日本和韩国这两个世界上主要的经济体不在这份计划之内呢。</p>
+<p>
+德国中亚问题专家艾思克门特（Beate Eschment）认为，中亚国家更看好"一带一路"："像塔吉克斯坦和吉尔吉斯斯坦这样的国家，因为现有的经济状况，他们会依赖一切可以得到的支持。萨克斯坦对基础设施项目的评价也很积极。"</p>
+<p>
+美国密切地关注"一带一路"的动向。政治学家艾大伟表示："对美国来说，摆在第一位的是，在全球自由秩序的基础上，保障现有的规范和制度不受侵犯。" 美国人对自由贸易的理解与北京奉行的以国家为主导的投资和贸易互动是相悖的。艾大伟认为中美之间存在潜在的冲突。</p>
+<p>
+"一带一路"是两年前才提出来的，而今，该计划中的首批项目已经成型，比如一条从孟加拉湾起贯穿缅甸抵达昆明的管道项目，还有北京至德国杜伊斯堡的铁路线。中国现代化进程的脚步相当迅速，看起来，北京在海外的积极发展也同样雄心勃勃。</p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HTsx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸玉石矿区再次发生山体滑坡</a>
 </h2>
 <p>
@@ -690,122 +769,6 @@ rechts
 虽然三里屯酒吧区时有争执斗殴事件发生，但一般而言，北京整体治安情况较好。今年8月曾有一次意外事件发生：一名袭击者在该处持刀砍杀一名法国男子及其中国籍新婚妻子，后者伤重身亡。</p>
 <p>
 除了恐怖袭击、刑事犯罪等问题之外，中国警方在假日期间面临的另一挑战是大规模人群聚集。去年新年夜，上海外滩发生严重踩踏事件，造成36人死亡。警方处置不当被视为酿成悲剧的重要原因之一。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HSiS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">深圳垮塌事故4天前，益相龙曾被要求停工</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据路透社周四的一份报道，深圳市益相龙投资发展有限公司，即对深圳垮塌受纳场负有管理责任的公司，曾在事故发生前4天被政府委托的顾问公司要求停工，原因是对安全的忧虑。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B7%B1%E5%9C%B3%E6%BB%91%E5%9D%A1%E4%BA%8B%E6%95%85%E8%AD%A6%E6%96%B9%E5%BC%80%E5%A7%8B%E8%B0%83%E6%9F%A5/a-18934125" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">深圳滑坡事故警方开始调查</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>深圳渣土滑坡严重事故发生两天后，找到幸存者的希望已经非常渺茫。周二早晨，救援人员发现一具遇难者遗体。有报道称，涉事公司一名副总被警方带走。 (22.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B7%B1%E5%9C%B3%E5%91%A8%E6%97%A5%E5%B1%B1%E4%BD%93%E6%BB%91%E5%9D%A1-%E5%A4%9A%E4%BA%BA%E5%A4%B1%E8%81%94/a-18930446" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">深圳周日山体滑坡 多人失联</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>深圳周日发生山体滑波，造成多幢楼房倒塌。截至目前，失联人员总数已经上升到91名。《南方日报》指出，事故原因疑为附近的渣土受纳场违规作业。事件引起网民热议，有人发出"人祸难挡"的评论。
-(21.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%BB%91%E5%9D%A1%E7%81%BE%E9%9A%BE%E9%A6%96%E5%90%8D%E5%B9%B8%E5%AD%98%E8%80%85%E8%8E%B7%E6%95%91-%E6%B6%89%E4%BA%8B%E4%BC%81%E4%B8%9A%E9%81%AD%E6%9F%A5/a-18935722" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">滑坡灾难：首名幸存者获救 涉事企业遭查</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国媒体报道称，在深圳滑坡灾难发生三天之后，救援人员成功营救一名幸存者，找到4名遇难者尸体。与此同时，涉及滑坡事件企业的一名副总被调查人员带走。 (23.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-在周日发生的严重滑坡事故中，截至到目前已有两人被证实死亡，70余人仍在失联。</p>
-<p>
-这一人为事故不禁让人对中国工业安全标准以及监督的可靠性提出质疑。周二，警方搜查了益相龙投资发展有限公司的办公室。</p>
-<p>
-建星项目管理顾问有限公司的副总裁卞玉祥（音）电话告诉路透社，该公司受深圳市委托监督全市的工程项目。建星先是建议益相龙公司停止所有工作，在接下来的数月里又不断要求益相龙停止营业。卞玉祥还说，建星呈报了与政府投资项目有关的建筑垃圾受纳场的5 大问题，并对其质量监督提出质疑；益相龙没有对建筑项目周围的地况坡度等进行测量测试，也没有遵守其他安全标准如戴安全帽。</p>
-<p>
-卞玉祥说，在12月16日举行的一次议会上，建星还在呼吁益相龙必须停止所有运营项目。该次会议有光明新区城市管理办公室的官员等到场。"所有参加会议的人都赞同这项建议。"他还补充说，这样益相龙必须停止工作；而建星本身则不具备勒令益相龙停工的权力。</p>
-<p>
-"我的责任是向光明城市管理办公室呈报我所发现的问题。发号指令的事则由城市管理办公室来做。"</p>
-<p>
-路透社电话联络了益相龙公司、光明新区城市管理办公室等，但都无人接听电话。</p>
-<p>
-据新华社之前的报道，发生事故的淤泥受纳场在被要求停工后仍营业多月，期间的收土费估计高达750万元。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HSiS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">深圳垮塌事故4天前，益相龙曾被勒令停工</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据路透社周四援引政府部门的一份行政命令报道，深圳市益相龙投资发展有限公司，即对深圳垮塌受纳场负有管理责任的公司，曾在事故发生前4天被政府监管部门勒令停工，原因是对安全的忧虑。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B7%B1%E5%9C%B3%E6%BB%91%E5%9D%A1%E4%BA%8B%E6%95%85%E8%AD%A6%E6%96%B9%E5%BC%80%E5%A7%8B%E8%B0%83%E6%9F%A5/a-18934125" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">深圳滑坡事故警方开始调查</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>深圳渣土滑坡严重事故发生两天后，找到幸存者的希望已经非常渺茫。周二早晨，救援人员发现一具遇难者遗体。有报道称，涉事公司一名副总被警方带走。 (22.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B7%B1%E5%9C%B3%E5%91%A8%E6%97%A5%E5%B1%B1%E4%BD%93%E6%BB%91%E5%9D%A1-%E5%A4%9A%E4%BA%BA%E5%A4%B1%E8%81%94/a-18930446" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">深圳周日山体滑坡 多人失联</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>深圳周日发生山体滑波，造成多幢楼房倒塌。截至目前，失联人员总数已经上升到91名。《南方日报》指出，事故原因疑为附近的渣土受纳场违规作业。事件引起网民热议，有人发出"人祸难挡"的评论。
-(21.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%BB%91%E5%9D%A1%E7%81%BE%E9%9A%BE%E9%A6%96%E5%90%8D%E5%B9%B8%E5%AD%98%E8%80%85%E8%8E%B7%E6%95%91-%E6%B6%89%E4%BA%8B%E4%BC%81%E4%B8%9A%E9%81%AD%E6%9F%A5/a-18935722" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">滑坡灾难：首名幸存者获救 涉事企业遭查</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国媒体报道称，在深圳滑坡灾难发生三天之后，救援人员成功营救一名幸存者，找到4名遇难者尸体。与此同时，涉及滑坡事件企业的一名副总被调查人员带走。 (23.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-在周日发生的严重滑坡事故中，截至到目前已有两人被证实死亡，70余人仍在失联。</p>
-<p>
-这一人为事故不禁让人对中国工业安全标准以及监督的可靠性提出质疑。周二，警方搜查了益相龙投资发展有限公司的办公室。</p>
-<p>
-建星项目管理顾问有限公司的副总裁卞玉祥（音）电话告诉路透社，该公司受深圳市委托监督全市的工程项目。建星先是建议益相龙公司停止所有工作，在接下来的数月里又不断要求益相龙停止营业。卞玉祥还说，建星呈报了5个与政府投资项目有关的建筑垃圾受纳程，并对其质量监督提出质疑；益相龙没有对建筑项目周围的地况坡度等进行测量测试，也没有遵守其他安全标准如戴安全帽。</p>
-<p>
-卞玉祥说，在12月16日举行的一次议会上，建星还在呼吁益相龙必须停止所有运营项目。该次会议有光明新区城市管理办公室的官员等到场。"所有参加会议的人都赞同这项建议。"他还补充说，这样益相龙必须停止工作；而建星本身则不具备勒令益相龙停工的权力。</p>
-<p>
-"我的责任是向光明城市管理办公室呈报我所发现的问题。发号指令的事则由城市管理办公室来做。"</p>
-<p>
-路透社电话联络了益相龙公司、光明新区城市管理办公室等，但都无人接听电话。</p>
-<p>
-据新华社之前的报道，发生事故的淤泥受纳场在被要求停工后仍营业多月，期间的收土费估计高达750万元。</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
