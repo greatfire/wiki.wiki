@@ -209,7 +209,7 @@ rechts
 然而，安倍晋三扩大日本军队权限的举动、北京在地区和全球的军事活动增强令双方之间仍有极大的不信任。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTtV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国外交部证实法国记者未获记者证延期</a>
 </h2>
@@ -312,7 +312,7 @@ rechts
 缅甸以盛产珍贵玉石闻名。非政府组织"全球见证"（Global Witness ）公布的一份报告指出，2014年缅甸玉石采掘带来290亿欧元的收益。但是只有十分之一的玉石通过正规途径被贩卖，而剩余的绝大部分被走私到中国。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTqm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印度总理莫迪的缓和紧张之行</a>
 </h2>
