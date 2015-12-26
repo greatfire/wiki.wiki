@@ -53,7 +53,7 @@ rechts
 2012年，中国拒绝为半岛电视台在中国唯一的英语记者陈嘉韵（Melissa Chan）延长签证，导致她被迫离开中国，该电视台也不得不关闭其在北京的英语新闻部。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HRPP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国的新版丝绸之路</a>
 </h2>
