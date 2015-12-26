@@ -21,7 +21,7 @@
 </h2>
 <p>澳大利亚维多利亚州旅游胜地在圣诞节当日发生丛林大火，至少造成53户住宅被毁。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_china_polluters_closed" target="bbc-mirror">中国一年来关闭一万七千家污染企业</a>
 </h2>
