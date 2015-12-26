@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151226_uk_downpours_flooding" target="bbc-mirror">图片报道：英格兰北部圣诞假期遭逢暴雨洪灾</a>
+</h2>
+<p>英格兰北部的约克郡、兰开夏郡和坎布里亚郡等多个地区在圣诞假期间遭逢暴雨洪灾，受灾区居民被迫撤离家园避难，当局出动军队协助救灾。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151226_japan_china_protest" target="bbc-mirror">日本就中国海警船进入钓岛海域向中国抗议</a>
+</h2>
+<p>日本政府表示，已经就一艘中国海警船和两艘其它船只进入钓鱼台附近海域，向中国政府提出正式抗议。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151226_vid_queen_xmasspeech" target="bbc-mirror">视频：英国女王发表年度圣诞日讲话</a>
 </h2>
 <p>英国女王伊丽莎白二世发表年度圣诞节日致辞，谈到在“黑暗时刻”中寻求希望。</p>
@@ -57,13 +69,13 @@
 </h2>
 <p>日本政府机构的调查报告显示，在中国投资的日企在未来一、两年内有意扩大事业的只占38.1%，自1998年以来首次低于四成。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151226_china_japanese_business" target="bbc-mirror">政府机构报告：日企在华扩大事业意愿创17年新低</a>
 </h2>
 <p>日本政府机构的调查报告显示，在中国投资的日企在未来一、两年内有意扩大事业的只占38.1%，自1998年以来首次低于四成。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151226_turkey_president_suicide" target="bbc-mirror">土耳其总统说服男子放弃自杀念头</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151225_uk_nhs_number_1" target="bbc-mirror">英国NHS合唱团夺圣诞单曲榜冠军</a>
 </h2>
 <p>英国NHS全民健保服务一个地区医院医护职员合唱团以一首慈善歌曲，击败当红歌星贾斯汀·比伯，赢得圣诞单曲榜冠军。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151225_uk_queen_christmasmessage" target="bbc-mirror">英女王圣诞致辞：短暂黑暗中寻希望</a>
-</h2>
-<p>英国女王伊丽莎白二世发表年度圣诞节日致辞，谈到在“黑暗时刻”中寻求希望。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151225_uk_royals_xmas_church" target="bbc-mirror">图片报道：英国王室圣诞日齐赴教堂</a>
-</h2>
-<p>在桑德林汉姆宫度假的英国王室主要成员纷纷冒雨参加当地教堂的圣诞日仪式。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
