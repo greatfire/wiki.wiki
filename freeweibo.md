@@ -32,6 +32,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="https://freeweibo.com/weibo/3924661010101097" target="freeweibo-mirror">//@石城公民://@陆伟民律师: 这种孳子要着干嘛？任何社…</a>
+</h2>
+<p>//@石城公民://@陆伟民律师: 这种孳子要着干嘛？任何社会里父母子女永远是最亲近的人。 //@青灯冷月-:毛粉挂在嘴边最多的一句话就是：“爹亲娘亲都不如毛主席亲”<br><br>RE: 昨天看到最搞笑的一句话：没有毛主席哪来今天的幸福生活？说这话的不怕几千万饿死的阴魂到你家？不怕几十万逃港的难民敲你头？就说当年工人阶级重镇的上海，每年也只能吃一次鱼鸭，买什么都凭票，居住困难的比比皆是，以至于有的结婚子女和父母蜗居一室，中间用塑料布遮挡一下。<br><img src="http://ww1.sinaimg.cn/large/9154fba0gw1eze060t9qfj20d709fab1.jpg"></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3924660708698820" target="freeweibo-mirror">SPAM [思考]//@侯会微博: ？ //@小岳快长: /…</a>
 </h2>
 <p>SPAM [思考]//@侯会微博: ？ //@小岳快长: //@皇帝未死:杨开慧、李一纯、贺子珍、江青、 吴莉莉、冯风鸣、章含之、丁玲、俞珊、上官云珠 、陈慧敏、李云露、张善兰、孙维世、唐闻生、夏菊丽、言慧珠、谢静宜、姚淑贤、吴旭君、邱桂荣 、刘凤英、王爱梅、白玉莲、杨丽清、俞雅菊、胡敏贞、董若英、岳美缇、<br><br>RE: 【毛执政的27年】刚看了个帖子却不能转，下了其中的图片，并去除其判断性文字，作为史料存下，不会被删吧？<br><img src="http://ww1.sinaimg.cn/large/482ec579gw1ezdinz71w0j20c81ajn2k.jpg"></p>
@@ -48,11 +54,17 @@
 </h2>
 <p>//@陈业文新大都:指望这帮老混蛋，中华何言复兴？ //@彭园v:转发微博<br><br>RE: 微信上看到一图，不能不转，现在老坏人不少，原来是红卫兵老了，是不是这些人再老一些，不能动弹了，中国就有点希望了？<br><img src="http://ww2.sinaimg.cn/large/005XsazYjw1eze1d84orqj30hn0qoju9.jpg"></p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3924655205525321" target="freeweibo-mirror">指望这帮老混蛋，中华何言复兴？ //@彭园v:转发微博</a>
 </h2>
 <p>指望这帮老混蛋，中华何言复兴？ //@彭园v:转发微博<br><br>RE: 微信上看到一图，不能不转，现在老坏人不少，原来是红卫兵老了，是不是这些人再老一些，不能动弹了，中国就有点希望了？<br><img src="http://ww2.sinaimg.cn/large/005XsazYjw1eze1d84orqj30hn0qoju9.jpg"></p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3924648452024408" target="freeweibo-mirror">《老雷》126- 对中国有害 http://t.cn/R4t…</a>
+</h2>
+<p>《老雷》126- 对中国有害 http://t.cn/R4tO8nt .</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -108,7 +120,7 @@
 </h2>
 <p>[弱][弱] //@周李城:深圳山体滑坡属安全事故，不属于自然灾害。#中国微力量#呼吁@中国政府网 对涉及到的有关责任部门领导追责通报！<br><br>RE: 发生了这么大的灾难事故，就道个歉，鞠个躬！ http://t.cn/R45WI5h</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3924591497446154" target="freeweibo-mirror">这也似乎是个现实 //@乐观的梵高:你只要看看身边的人，除了…</a>
 </h2>
@@ -127,18 +139,6 @@
 <p>SPAM 我觉得不能我一个人看，该给你们分享一下[doge]<br><br>RE: 听完，我居然咽了咽口水....哈哈哈哈哈  雾霾杀！http://t.cn/R4qsney</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3924576277035527" target="freeweibo-mirror">听完，我居然咽了咽口水....哈哈哈哈哈  雾霾杀！http…</a>
-</h2>
-<p>听完，我居然咽了咽口水....哈哈哈哈哈  雾霾杀！http://t.cn/R4qsney</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3924563580593793" target="freeweibo-mirror">//@中原雄鹰168:许多监狱都接活， 这个估计是上访户被判…</a>
-</h2>
-<p>//@中原雄鹰168:许多监狱都接活， 这个估计是上访户被判刑！[酷]</p>
-<p>
-	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
