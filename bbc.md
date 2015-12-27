@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_world_missile_chief_sacked" target="bbc-mirror">以色列导弹计划负责人拉马迪被解职</a>
+</h2>
+<p>以色列国防部称，负责以色列导弹防御体系的负责人拉马迪“由于严重违反信息安全”被解职。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_world_taliban_talks" target="bbc-mirror">阿富汗寄希望巴基斯坦重启塔利班谈判</a>
 </h2>
 <p>阿富汗和巴基斯坦周日就下月会见美国和中国政府官员达成一致。尽管当地武装冲突呈上升趋势，但官方希望此举能为重启与塔利班的和谈起到铺垫作用。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>《星球大战之原力觉醒》成为史上最快在全球票房赚到十亿美元的影片。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_tw_hong_hangzhou" target="bbc-mirror">洪秀柱在杭州与台商餐叙为国民党拉票</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151226_un_syria" target="bbc-mirror">联合国特使：叙利亚和谈有望1月25日召开</a>
 </h2>
 <p>联合国叙利亚特使德米斯图拉表示，他希望明年1月25日在日内瓦召集叙利亚政府和反叛各派代表举行和谈。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151226_uk_downpours_flooding" target="bbc-mirror">图片报道：英格兰北部圣诞假期遭逢暴雨洪灾</a>
-</h2>
-<p>英格兰北部的约克郡、兰开夏郡和坎布里亚郡等多个地区在圣诞假期间遭逢暴雨洪灾，受灾区居民被迫撤离家园避难，当局出动军队协助救灾。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
