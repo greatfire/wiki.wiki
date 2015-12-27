@@ -51,7 +51,7 @@
 </h2>
 <p>中国全国人大常委会会议闭幕，官方新华社报道，与会全体常委一致通过了中国首部《反恐怖主义法》。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_china_shenzhen_landslide" target="bbc-mirror">中国最高检调查广东深圳渣土滑坡事故</a>
 </h2>
