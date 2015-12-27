@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_taiwan_debate" target="bbc-mirror">台湾总统候选人辩论 “英伦”交锋成焦点</a>
+</h2>
+<p>台湾总统候选人首场电视辩论会周日（27日）举行，主要反对党民进党的蔡英文与执政国民党的朱立伦多次互相攻击对方，火药味浓。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_changxiaobing" target="bbc-mirror">中纪委证实中国电信董事长常小兵被查</a>
 </h2>
 <p>中国方面的媒体引述业内人士的话说，常小兵案发，事出其中国联通任内。他曾经主事中国联通11年之久。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>中国全国人大常委会会议闭幕，官方新华社报道，与会全体常委一致通过了中国首部《反恐怖主义法》。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_china_shenzhen_landslide" target="bbc-mirror">中国最高检调查广东深圳渣土滑坡事故</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>救援人员继续在山东平邑玉荣石膏矿坍塌现场营救被困井下的十余名矿工。中国媒体称矿井老板坠井毙命。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_taiwan_miaoli_fire" target="bbc-mirror">台湾苗栗纸钱加工厂火灾七死四伤</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151226_china_japanese_business" target="bbc-mirror">日企在华扩大事业意愿创17年新低</a>
-</h2>
-<p>日本政府机构的调查报告显示，在中国投资的日企在未来一、两年内有意扩大事业的只占38.1%，自1998年以来首次低于四成。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151226_china_japanese_business" target="bbc-mirror">政府机构报告：日企在华扩大事业意愿创17年新低</a>
 </h2>
 <p>日本政府机构的调查报告显示，在中国投资的日企在未来一、两年内有意扩大事业的只占38.1%，自1998年以来首次低于四成。</p>
 <p>
