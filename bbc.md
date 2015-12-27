@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_world_taliban_talks" target="bbc-mirror">阿富汗寄希望巴基斯坦重启塔利班谈判</a>
+</h2>
+<p>阿富汗和巴基斯坦周日就下月会见美国和中国政府官员达成一致。尽管当地武装冲突呈上升趋势，但官方希望此举能为重启与塔利班的和谈起到铺垫作用。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_iraq_ramadi" target="bbc-mirror">伊拉克军队声称已夺回拉马迪政府办公楼</a>
 </h2>
 <p>拉马迪位于伊拉克首都巴格达以西90公里，今年5月份被IS占领，被认为是伊拉克军队的一次丢脸的失败。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>2016年台湾总统三党候选人第一场辩论，周日（27日）登场，BBC中文网邀请了台湾的两位专家评论三位候选人的表现。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_china_two_children" target="bbc-mirror">中国通过计生法修正案：提倡生育两个子女</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>中国方面的媒体引述业内人士的话说，常小兵案发，事出其中国联通任内。他曾经主事中国联通11年之久。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_china_anti_terror_law" target="bbc-mirror">中国全国人大通过《反恐怖主义法》</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151226_uk_downpours_flooding" target="bbc-mirror">图片报道：英格兰北部圣诞假期遭逢暴雨洪灾</a>
 </h2>
 <p>英格兰北部的约克郡、兰开夏郡和坎布里亚郡等多个地区在圣诞假期间遭逢暴雨洪灾，受灾区居民被迫撤离家园避难，当局出动军队协助救灾。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151226_japan_china_protest" target="bbc-mirror">日本就中国海警船进入钓岛海域向中国抗议</a>
-</h2>
-<p>日本政府表示，已经就一艘中国海警船和两艘其它船只进入钓鱼台附近海域，向中国政府提出正式抗议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
