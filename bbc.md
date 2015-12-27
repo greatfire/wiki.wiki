@@ -21,7 +21,7 @@
 </h2>
 <p>被国民党取消总统参选人资格的洪秀柱，周日（27日）以国民党总统候选人朱立伦竞选总部顾问团总团长身分，在浙江省杭州市，与台商餐叙拉票。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_us_storm_damage" target="bbc-mirror">美国南部遭极端天气袭击造成29人死亡</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>广东深圳光明新区渣土垮塌事故已过“头七”，中国最高检察院宣布介入调查事故中的渎职等职务犯罪嫌疑。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_taipei_mayor_ko_anniversary" target="bbc-mirror">就任满周年柯文哲与连胜文再度隔空交火</a>
 </h2>
