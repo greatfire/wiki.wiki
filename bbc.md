@@ -21,7 +21,7 @@
 </h2>
 <p>以色列国防部称，负责以色列导弹防御体系的负责人拉马迪“由于严重违反信息安全”被解职。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_world_taliban_talks" target="bbc-mirror">阿富汗寄希望巴基斯坦重启塔利班谈判</a>
 </h2>
