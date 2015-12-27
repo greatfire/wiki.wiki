@@ -27,7 +27,7 @@
 </h2>
 <p>英格兰北部的约克郡、兰开夏郡和坎布里亚郡等多个地区在圣诞假期间遭逢暴雨洪灾，受灾区居民被迫撤离家园避难，当局出动军队协助救灾。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151226_japan_china_protest" target="bbc-mirror">日本就中国海警船进入钓岛海域向中国抗议</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>有智库分析称，在低税收和移民人口推动下，英国将超越法德成为世界第四大经济体。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151226_uk_boxing_shoppers" target="bbc-mirror">英国商家节礼日喜迎消费者抢购大潮</a>
 </h2>
