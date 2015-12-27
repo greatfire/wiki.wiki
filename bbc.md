@@ -45,7 +45,7 @@
 </h2>
 <p>在2015年的最后一个周末，台湾大选副总统候选人的唯一一场电视辩论，带来了另一波选举热潮。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151226_uk_economy_world_no3" target="bbc-mirror">英国或将超越德法成世界第大四经济体</a>
 </h2>
