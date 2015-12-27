@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151227_ent_star_wars_record" target="bbc-mirror">星球大战新片最快速度夺取十亿美元票房</a>
+</h2>
+<p>《星球大战之原力觉醒》成为史上最快在全球票房赚到十亿美元的影片。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_tw_hong_hangzhou" target="bbc-mirror">洪秀柱在杭州与台商餐叙为国民党拉票</a>
 </h2>
 <p>被国民党取消总统参选人资格的洪秀柱，周日（27日）以国民党总统候选人朱立伦竞选总部顾问团总团长身分，在浙江省杭州市，与台商餐叙拉票。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>2016年台湾总统三党候选人第一场辩论，周日（27日）登场，BBC中文网邀请了台湾的两位专家评论三位候选人的表现。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_china_two_children" target="bbc-mirror">中国通过计生法修正案：提倡生育两个子女</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151226_japan_china_protest" target="bbc-mirror">日本就中国海警船进入钓岛海域向中国抗议</a>
 </h2>
 <p>日本政府表示，已经就一艘中国海警船和两艘其它船只进入钓鱼台附近海域，向中国政府提出正式抗议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151226_vid_queen_xmasspeech" target="bbc-mirror">视频：英国女王发表年度圣诞日讲话</a>
-</h2>
-<p>英国女王伊丽莎白二世发表年度圣诞节日致辞，谈到在“黑暗时刻”中寻求希望。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
