@@ -21,7 +21,7 @@
 </h2>
 <p>拉马迪位于伊拉克首都巴格达以西90公里，今年5月份被IS占领，被认为是伊拉克军队的一次丢脸的失败。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_tw_hong_hangzhou" target="bbc-mirror">洪秀柱在杭州与台商餐叙为国民党拉票</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国方面的媒体引述业内人士的话说，常小兵案发，事出其中国联通任内。他曾经主事中国联通11年之久。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_china_anti_terror_law" target="bbc-mirror">中国全国人大通过《反恐怖主义法》</a>
 </h2>
