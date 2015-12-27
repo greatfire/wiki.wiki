@@ -21,7 +21,7 @@
 </h2>
 <p>拉马迪位于伊拉克首都巴格达以西90公里，今年5月份被IS占领，被认为是伊拉克军队的一次丢脸的失败。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_tw_hong_hangzhou" target="bbc-mirror">洪秀柱在杭州与台商餐叙为国民党拉票</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>在得克萨斯达拉斯市东北方邻近的加兰市，有8人死亡，其中5人所驾驶和乘坐的汽车被风吹下高速公路。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151227_uk_flooding" target="bbc-mirror">英国洪灾严重 当局增派救灾人员帮助疏散</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>无党籍台北市长柯文哲就职届满一周年，他与之前的竞选对手 - 国民党的连胜文也时隔一周年再读隔空交锋。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_argentina_activist_reunited_wrong" target="bbc-mirror">阿根廷女活动人士寻孙39年却“认错人”</a>
 </h2>
