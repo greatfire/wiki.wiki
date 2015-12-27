@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_us_storm_damage" target="bbc-mirror">美国南部遭极端天气袭击造成29人死亡</a>
+</h2>
+<p>在得克萨斯达拉斯市东北方邻近的加兰市，有8人死亡，其中5人所驾驶和乘坐的汽车被风吹下高速公路。</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151227_uk_flooding" target="bbc-mirror">英国洪灾严重 当局增派救灾人员帮助疏散</a>
 </h2>
 <p>英格兰北部继续遭受洪灾，很多紧急救灾人员正在努力帮助约克郡的居民进行疏散。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>2016年台湾总统三党候选人第一场辩论，周日（27日）登场，BBC中文网邀请了台湾的两位专家评论三位候选人的表现。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_china_two_children" target="bbc-mirror">中国通过计生法修正案：提倡生育两个子女</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151226_uk_economy_world_no3" target="bbc-mirror">英国或将超越德法成世界第大四经济体</a>
 </h2>
 <p>有智库分析称，在低税收和移民人口推动下，英国将超越法德成为世界第四大经济体。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151226_uk_boxing_shoppers" target="bbc-mirror">英国商家节礼日喜迎消费者抢购大潮</a>
-</h2>
-<p>圣诞一过，又是每年的消费高峰日——节礼日。英国消费者预计将一天花掉55亿美元。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
