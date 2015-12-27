@@ -21,7 +21,7 @@
 </h2>
 <p>拉马迪位于伊拉克首都巴格达以西90公里，今年5月份被IS占领，被认为是伊拉克军队的一次丢脸的失败。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_tw_hong_hangzhou" target="bbc-mirror">洪秀柱在杭州与台商餐叙为国民党拉票</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>广东深圳光明新区渣土垮塌事故已过“头七”，中国最高检察院宣布介入调查事故中的渎职等职务犯罪嫌疑。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_taipei_mayor_ko_anniversary" target="bbc-mirror">就任满周年柯文哲与连胜文再度隔空交火</a>
 </h2>
