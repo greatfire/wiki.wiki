@@ -21,7 +21,7 @@
 </h2>
 <p>被国民党取消总统参选人资格的洪秀柱，周日（27日）以国民党总统候选人朱立伦竞选总部顾问团总团长身分，在浙江省杭州市，与台商餐叙拉票。</p>
 <p>
-	<small> ============== 5分钟前</small>
+	<small> ============== 10分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_us_storm_damage" target="bbc-mirror">美国南部遭极端天气袭击造成29人死亡</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>台湾总统候选人首场电视辩论会周日（27日）举行，主要反对党民进党的蔡英文与执政国民党的朱立伦多次互相攻击对方，火药味浓。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_changxiaobing" target="bbc-mirror">中纪委证实中国电信董事长常小兵被查</a>
 </h2>
