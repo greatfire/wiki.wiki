@@ -21,7 +21,7 @@
 </h2>
 <p>被国民党取消总统参选人资格的洪秀柱，周日（27日）以国民党总统候选人朱立伦竞选总部顾问团总团长身分，在浙江省杭州市，与台商餐叙拉票。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_us_storm_damage" target="bbc-mirror">美国南部遭极端天气袭击造成29人死亡</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>无党籍台北市长柯文哲就职届满一周年，他与之前的竞选对手 - 国民党的连胜文也时隔一周年再读隔空交锋。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_argentina_activist_reunited_wrong" target="bbc-mirror">阿根廷女活动人士寻孙39年却“认错人”</a>
 </h2>
