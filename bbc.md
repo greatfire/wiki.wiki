@@ -21,7 +21,7 @@
 </h2>
 <p>在得克萨斯达拉斯市东北方邻近的加兰市，有8人死亡，其中5人所驾驶和乘坐的汽车被风吹下高速公路。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151227_uk_flooding" target="bbc-mirror">英国洪灾严重 当局增派救灾人员帮助疏散</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>中国人大常委会通过修改计生法决定，不再提倡晚婚晚育，但没有涉及有关“代孕”的条款。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_taiwan_debate" target="bbc-mirror">台湾总统候选人辩论 “英伦”交锋成焦点</a>
 </h2>
