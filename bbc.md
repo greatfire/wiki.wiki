@@ -69,7 +69,7 @@
 </h2>
 <p>随着一股龙卷风在得克萨斯州登陆，美国中南部于圣诞节期间遇上的极端天气已造成至少26人死亡。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_china_mine_collapse" target="bbc-mirror">山东平邑石膏矿坍塌事故搜救持续　矿井老板坠井死亡</a>
 </h2>
