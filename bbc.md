@@ -21,7 +21,7 @@
 </h2>
 <p>以色列国防部称，负责以色列导弹防御体系的负责人拉马迪“由于严重违反信息安全”被解职。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_paris_attacker_buried" target="bbc-mirror">巴黎攻击武装分子阿米穆尔下葬无名坟墓</a>
 </h2>
