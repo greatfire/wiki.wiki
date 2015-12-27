@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_china_shenzhen_landslide" target="bbc-mirror">中国最高检调查广东深圳渣土滑坡事故</a>
+</h2>
+<p>广东深圳光明新区渣土垮塌事故已过“头七”，中国最高检察院宣布介入调查事故中的渎职等职务犯罪嫌疑。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_taipei_mayor_ko_anniversary" target="bbc-mirror">就任满周年柯文哲与连胜文再度隔空交火</a>
 </h2>
 <p>无党籍台北市长柯文哲就职届满一周年，他与之前的竞选对手 - 国民党的连胜文也时隔一周年再读隔空交锋。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>随着一股龙卷风在得克萨斯州登陆，美国中南部于圣诞节期间遇上的极端天气已造成至少26人死亡。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_china_mine_collapse" target="bbc-mirror">山东平邑石膏矿坍塌事故搜救持续　矿井老板坠井死亡</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>联合国叙利亚特使德米斯图拉表示，他希望明年1月25日在日内瓦召集叙利亚政府和反叛各派代表举行和谈。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151226_uk_downpours_flooding" target="bbc-mirror">图片报道：英格兰北部圣诞假期遭逢暴雨洪灾</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151226_china_japanese_business" target="bbc-mirror">政府机构报告：日企在华扩大事业意愿创17年新低</a>
 </h2>
 <p>日本政府机构的调查报告显示，在中国投资的日企在未来一、两年内有意扩大事业的只占38.1%，自1998年以来首次低于四成。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151226_turkey_president_suicide" target="bbc-mirror">土耳其总统说服男子放弃自杀念头</a>
-</h2>
-<p>土耳其总统埃尔多安成功阻止一名试图自杀的男子。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
