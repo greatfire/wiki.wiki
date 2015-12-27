@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_tw_hong_hangzhou" target="bbc-mirror">洪秀柱在杭州与台商餐叙为国民党拉票</a>
+</h2>
+<p>被国民党取消总统参选人资格的洪秀柱，周日（27日）以国民党总统候选人朱立伦竞选总部顾问团总团长身分，在浙江省杭州市，与台商餐叙拉票。</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_us_storm_damage" target="bbc-mirror">美国南部遭极端天气袭击造成29人死亡</a>
 </h2>
 <p>在得克萨斯达拉斯市东北方邻近的加兰市，有8人死亡，其中5人所驾驶和乘坐的汽车被风吹下高速公路。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151226_taiwan_tvdebate" target="bbc-mirror">台湾副总统候选人电视辩论登场</a>
 </h2>
 <p>在2015年的最后一个周末，台湾大选副总统候选人的唯一一场电视辩论，带来了另一波选举热潮。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151226_uk_economy_world_no3" target="bbc-mirror">英国或将超越德法成世界第大四经济体</a>
-</h2>
-<p>有智库分析称，在低税收和移民人口推动下，英国将超越法德成为世界第四大经济体。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
