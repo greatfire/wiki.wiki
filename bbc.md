@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_paris_attacker_buried" target="bbc-mirror">巴黎攻击武装分子阿米穆尔下葬无名坟墓</a>
+</h2>
+<p>萨米·阿米穆尔是对巴塔克兰音乐厅发动攻击的三名武装分子中的一名，圣诞除夕被安葬在巴黎东北部塞纳圣但尼省的一处墓地。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_world_taliban_talks" target="bbc-mirror">阿富汗寄希望巴基斯坦重启塔利班谈判</a>
 </h2>
 <p>阿富汗和巴基斯坦周日就下月会见美国和中国政府官员达成一致。尽管当地武装冲突呈上升趋势，但官方希望此举能为重启与塔利班的和谈起到铺垫作用。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>台湾总统候选人首场电视辩论会周日（27日）举行，主要反对党民进党的蔡英文与执政国民党的朱立伦多次互相攻击对方，火药味浓。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_changxiaobing" target="bbc-mirror">中纪委证实中国电信董事长常小兵被查</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_taiwan_miaoli_fire" target="bbc-mirror">台湾苗栗铁皮屋火灾造成七死四伤</a>
 </h2>
 <p>台湾苗栗县一间铁皮屋于凌晨时分发生大火，造成七死四伤，其中一名女伤者情况危殆。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151226_un_syria" target="bbc-mirror">联合国特使：叙利亚和谈有望1月25日召开</a>
-</h2>
-<p>联合国叙利亚特使德米斯图拉表示，他希望明年1月25日在日内瓦召集叙利亚政府和反叛各派代表举行和谈。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
