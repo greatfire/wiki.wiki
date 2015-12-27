@@ -35,7 +35,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HU3J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：基督教的“中国化”</a>
 </h2>
@@ -544,7 +544,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTbd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德外长强调不派地面部队去叙利亚</a>
 </h2>
