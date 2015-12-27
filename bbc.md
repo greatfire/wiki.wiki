@@ -33,7 +33,7 @@
 </h2>
 <p>拉马迪位于伊拉克首都巴格达以西90公里，今年5月份被IS占领，被认为是伊拉克军队的一次丢脸的失败。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151227_ent_star_wars_record" target="bbc-mirror">星球大战新片最快速度夺取十亿美元票房</a>
 </h2>
