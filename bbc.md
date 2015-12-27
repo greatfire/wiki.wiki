@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151227_uk_flooding" target="bbc-mirror">英国洪灾严重 当局增派救灾人员帮助疏散</a>
+</h2>
+<p>英格兰北部继续遭受洪灾，很多紧急救灾人员正在努力帮助约克郡的居民进行疏散。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_taiwan_debate_interviews" target="bbc-mirror">专家评三位台湾总统候选人首次辩论表现</a>
 </h2>
 <p>2016年台湾总统三党候选人第一场辩论，周日（27日）登场，BBC中文网邀请了台湾的两位专家评论三位候选人的表现。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>无党籍台北市长柯文哲就职届满一周年，他与之前的竞选对手 - 国民党的连胜文也时隔一周年再读隔空交锋。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_argentina_activist_reunited_wrong" target="bbc-mirror">阿根廷女活动人士寻孙39年却“认错人”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151226_uk_boxing_shoppers" target="bbc-mirror">英国商家节礼日喜迎消费者抢购大潮</a>
 </h2>
 <p>圣诞一过，又是每年的消费高峰日——节礼日。英国消费者预计将一天花掉55亿美元。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151226_burma_landslide" target="bbc-mirror">缅甸克钦玉石场再次发生恶性滑坡</a>
-</h2>
-<p>缅甸北部抵邻中国的克钦邦帕坎玉石场再次发生恶性滑坡事件，数十人或已丧生。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
