@@ -57,7 +57,7 @@
 </h2>
 <p>台湾总统候选人首场电视辩论会周日（27日）举行，主要反对党民进党的蔡英文与执政国民党的朱立伦多次互相攻击对方，火药味浓。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_changxiaobing" target="bbc-mirror">中纪委证实中国电信董事长常小兵被查</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国全国人大常委会会议闭幕，官方新华社报道，与会全体常委一致通过了中国首部《反恐怖主义法》。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_china_shenzhen_landslide" target="bbc-mirror">中国最高检调查广东深圳渣土滑坡事故</a>
 </h2>
