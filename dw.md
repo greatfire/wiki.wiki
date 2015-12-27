@@ -61,7 +61,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HUGn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾选举：第一场总统电视辩论会登场</a>
 </h2>
@@ -223,7 +223,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HU6J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利警方：多个欧洲首都面临恐袭威胁</a>
 </h2>
