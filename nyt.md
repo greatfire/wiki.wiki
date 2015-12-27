@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/design/20151227/t27iht-chan07/" target="nyt-mirror">世上最昂贵钻石项链背后的设计师</a>
+</h2>
+<p>香港珠宝设计师陈世英九月发布了世界上最昂贵的钻石项链，估价2亿美元。这位大陆移民曾以做塑料花为生，身为世界顶级亚裔珠宝设计师，他只把作品卖给自己喜欢的客户。                    Billy H.C. Kwok for The New York Times                    “拉格泰姆”胸针以沙弗莱石榴石和黄钻石制成。                                        Billy H.C. Kwok for The New York Times                    陈世英作品“鲜明”，这是一枚用锂碧玺、绿碧玺、红...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151227/t27games/" target="nyt-mirror">电玩行业的数码分水岭随这个圣诞假期而至</a>
 </h2>
 <p>网络带宽的增加和游戏设备存量的扩大，让下载游戏越来越简单。相反，传统游戏零售商陷入困境。除了保留以旧换新、店内咨询等形式的优势，他们进军“新大陆”，谋求变革。                Dolly Faibyshev for The New York Times                在GameStop等商店，游戏光碟的销量出现下跌，但大公司开始通过下载销售游戏。                西雅图——这个圣诞假期可以被视为游戏行业的数码分水岭，以盒装光盘销售游戏的旧方式最终被下载取代。多年前就有人指出，这是电子游戏行业未来的方向。但深刻变革的转折点一直在酝酿当中，直至上个月才真...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151223/c23pollution-responses/" target="nyt-mirror">来自世界各地的时报读者分享雾霾的故事</a>
 </h2>
 <p>饱受污染困扰的不止中国。《纽约时报》向居住在污染严重城市的读者征集应对雾霾的故事，我们收到了100多份来自世界各地读者的回复。以下是从中挑选出的部分内容。                Roberto Schmidt/Agence France-Presse — Getty Images                去年，新德里郊外的雾霾。在世界上污染最严重的一些城市生活，对居民构成了一系列挑战和危险。                                    Lina Farrow                    中国苏州，12月5日。                  ...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151223/c23edchappatte/" target="nyt-mirror">干旱的圣诞节（漫画）</a>
-</h2>
-<p>全球变暖、厄尔尼诺肆虐......干旱洪灾等极端异常天气在世界各地频发。气候变化影响所及，今后圣诞节也许就是这个样子。                                                气候变化影响所及，今后的圣诞节也许就这个样子。相关文章:巴黎气候大会空谈无益巴黎气候大会达成历史性减排协议面对气候变化，你可以做的七件事巴黎气候大会，中文网读者有话说沙特女性平权之路仍漫长（漫画）纽约时报中文网 国际纵览...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
