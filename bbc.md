@@ -27,13 +27,13 @@
 </h2>
 <p>台湾苗栗县一家纸钱加工厂于凌晨时分发生大火，造成七死四伤，其中一名女伤者情况危殆。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_taiwan_miaoli_fire" target="bbc-mirror">台湾苗栗铁皮屋火灾造成七死四伤</a>
 </h2>
 <p>台湾苗栗县一间铁皮屋于凌晨时分发生大火，造成七死四伤，其中一名女伤者情况危殆。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151226_un_syria" target="bbc-mirror">联合国特使：叙利亚和谈有望1月25日召开</a>
 </h2>
