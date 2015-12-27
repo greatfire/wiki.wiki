@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_taiwan_miaoli_fire" target="bbc-mirror">台湾苗栗纸钱加工厂火灾七死四伤</a>
+</h2>
+<p>台湾苗栗县一家纸钱加工厂于凌晨时分发生大火，造成七死四伤，其中一名女伤者情况危殆。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151226_un_syria" target="bbc-mirror">联合国特使：叙利亚和谈有望1月25日召开</a>
 </h2>
 <p>联合国叙利亚特使德米斯图拉表示，他希望明年1月25日在日内瓦召集叙利亚政府和反叛各派代表举行和谈。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>英格兰北部的约克郡、兰开夏郡和坎布里亚郡等多个地区在圣诞假期间遭逢暴雨洪灾，受灾区居民被迫撤离家园避难，当局出动军队协助救灾。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151226_japan_china_protest" target="bbc-mirror">日本就中国海警船进入钓岛海域向中国抗议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151225_pope_christmas" target="bbc-mirror">教皇方济各祝愿世界和平与和解</a>
 </h2>
 <p>罗马天主教教皇方济各发表圣诞文告，提到应对战争、恐怖主义、移民危机等广泛问题。他又祝愿世界和平与和解。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151225_uk_nhs_number_1" target="bbc-mirror">英国NHS合唱团赢得圣诞节单曲榜冠军</a>
-</h2>
-<p>英国NHS全民健保服务一个地区医院的医护职员合唱团的一首慈善歌曲，击败当红歌星贾斯汀·比伯，赢得了圣诞节单曲榜冠军宝座。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
