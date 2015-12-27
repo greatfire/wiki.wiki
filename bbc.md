@@ -27,7 +27,13 @@
 </h2>
 <p>台湾苗栗县一家纸钱加工厂于凌晨时分发生大火，造成七死四伤，其中一名女伤者情况危殆。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_taiwan_miaoli_fire" target="bbc-mirror">台湾苗栗铁皮屋火灾造成七死四伤</a>
+</h2>
+<p>台湾苗栗县一间铁皮屋于凌晨时分发生大火，造成七死四伤，其中一名女伤者情况危殆。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151226_un_syria" target="bbc-mirror">联合国特使：叙利亚和谈有望1月25日召开</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151225_syrian_rebel_leaders_died" target="bbc-mirror">叙利亚主要叛军多名领袖在空袭中死亡</a>
 </h2>
 <p>叙利亚实力最强的叛军组织伊斯兰军的首领和多名领袖在大马士革东部一次空袭中丧生。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_taiwan_presidential_debate" target="bbc-mirror">台湾总统候选人首次电视发表政见</a>
-</h2>
-<p>台湾总统大选的三位候选人周五（12月25日）晚间进行了首次电视政见发表会。朱立伦、蔡英文及宋楚瑜三人分三轮各10分钟的方式发表演说。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
