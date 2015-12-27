@@ -21,7 +21,7 @@
 </h2>
 <p>在得克萨斯达拉斯市东北方邻近的加兰市，有8人死亡，其中5人所驾驶和乘坐的汽车被风吹下高速公路。</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151227_uk_flooding" target="bbc-mirror">英国洪灾严重 当局增派救灾人员帮助疏散</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>广东深圳光明新区渣土垮塌事故已过“头七”，中国最高检察院宣布介入调查事故中的渎职等职务犯罪嫌疑。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_taipei_mayor_ko_anniversary" target="bbc-mirror">就任满周年柯文哲与连胜文再度隔空交火</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>随着一股龙卷风在得克萨斯州登陆，美国中南部于圣诞节期间遇上的极端天气已造成至少26人死亡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_china_mine_collapse" target="bbc-mirror">山东平邑石膏矿坍塌事故搜救持续　矿井老板坠井死亡</a>
 </h2>
