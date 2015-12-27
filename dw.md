@@ -82,7 +82,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HU1y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国总统大选——“中国牌”很关键</a>
 </h2>
@@ -515,7 +515,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HTe2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本外相将访韩 力争解决慰安妇问题</a>
 </h2>
