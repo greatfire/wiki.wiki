@@ -21,7 +21,7 @@
 </h2>
 <p>被国民党取消总统参选人资格的洪秀柱，周日（27日）以国民党总统候选人朱立伦竞选总部顾问团总团长身分，在浙江省杭州市，与台商餐叙拉票。</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_us_storm_damage" target="bbc-mirror">美国南部遭极端天气袭击造成29人死亡</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>英格兰北部继续遭受洪灾，很多紧急救灾人员正在努力帮助约克郡的居民进行疏散。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_taiwan_debate_interviews" target="bbc-mirror">专家评三位台湾总统候选人首次辩论表现</a>
 </h2>
