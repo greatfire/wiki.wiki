@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_argentina_activist_reunited_wrong" target="bbc-mirror">阿根廷女活动人士寻孙39年却“认错人”</a>
+</h2>
+<p>现年92岁的阿根廷人权运动者花费大半生寻找被军政府带走的孙女，结果基因鉴定前来相认者并非亲人。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_us_texas_weather" target="bbc-mirror">美国中南部圣诞节遇极端天气20余人死</a>
+</h2>
+<p>随着一股龙卷风在得克萨斯州登陆，美国中南部于圣诞节期间遇上的极端天气已造成至少26人死亡。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_china_mine_collapse" target="bbc-mirror">山东平邑石膏矿坍塌事故搜救持续　矿井老板坠井死亡</a>
 </h2>
 <p>救援人员继续在山东平邑玉荣石膏矿坍塌现场营救被困井下的十余名矿工。中国媒体称矿井老板坠井毙命。</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>联合国叙利亚特使德米斯图拉表示，他希望明年1月25日在日内瓦召集叙利亚政府和反叛各派代表举行和谈。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151226_uk_downpours_flooding" target="bbc-mirror">图片报道：英格兰北部圣诞假期遭逢暴雨洪灾</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151225_china_polluters_closed" target="bbc-mirror">中国一年来关闭一万七千家污染企业</a>
 </h2>
 <p>中国官方媒体报道，中国政府在2015年关闭了17,000家违反污染规定的公司。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151225_uk_peake_wrong_number" target="bbc-mirror">“这是地球吗？”英国宇航员皮克打错电话道歉</a>
-</h2>
-<p>目前正在国际空间站的英国宇航员皮克在推特发文道歉，他说他从太空中打错电话号码，还问对方“哈啰，这是地球吗？”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151225_syrian_rebel_leaders_died" target="bbc-mirror">叙利亚主要叛军多名领袖在空袭中死亡</a>
-</h2>
-<p>叙利亚实力最强的叛军组织伊斯兰军的首领和多名领袖在大马士革东部一次空袭中丧生。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
