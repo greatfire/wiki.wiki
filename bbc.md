@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_changxiaobing" target="bbc-mirror">中纪委证实中国电信董事长常小兵被查</a>
+</h2>
+<p>中国方面的媒体引述业内人士的话说，常小兵案发，事出其中国联通任内。他曾经主事中国联通11年之久。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_china_anti_terror_law" target="bbc-mirror">中国全国人大通过《反恐怖主义法》</a>
 </h2>
 <p>中国全国人大常委会会议闭幕，官方新华社报道，与会全体常委一致通过了中国首部《反恐怖主义法》。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151226_gal_cn_yip_sport_2015" target="bbc-mirror">图说2015：年度最佳体育图片</a>
 </h2>
 <p>2015年即将过去，从布拉特被撒钱到小威廉姆斯横扫大满贯，我们与你一起回顾过去一年在全球体育当中最令人难忘的瞬间和最精彩的摄影作品。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151226_australia_bushfire" target="bbc-mirror">澳大利亚圣诞节遇山火数十住宅被毁</a>
-</h2>
-<p>澳大利亚维多利亚州旅游胜地在圣诞节当日发生丛林大火，至少造成53户住宅被毁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
