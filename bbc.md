@@ -45,7 +45,7 @@
 </h2>
 <p>现年92岁的阿根廷人权运动者花费大半生寻找被军政府带走的孙女，结果基因鉴定前来相认者并非亲人。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_us_texas_weather" target="bbc-mirror">美国中南部圣诞节遇极端天气20余人死</a>
 </h2>
