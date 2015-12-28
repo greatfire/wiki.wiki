@@ -81,7 +81,7 @@
 </h2>
 <p>177万人报名参加的2016年中国硕士研究生入学考试结束，这是“作弊入刑”后的首次考研，教育部称收到作弊举报。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_world_missile_chief_sacked" target="bbc-mirror">以色列导弹计划负责人拉马迪被解职</a>
 </h2>
