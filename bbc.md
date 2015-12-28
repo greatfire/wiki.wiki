@@ -57,7 +57,7 @@
 </h2>
 <p>日本与韩国就慰安妇议题达成历史性协议。日本将支付10亿日元赔偿金予韩国管理的受害者基金。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_bin_laden_bodyguard_died" target="bbc-mirror">本拉登前保镖巴里被证实死亡</a>
 </h2>
