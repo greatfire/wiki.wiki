@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_japan_south_korea_comfort_women_deal" target="bbc-mirror">日本与韩国就慰安妇赔偿与道歉达成协议</a>
+</h2>
+<p>日本与韩国就慰安妇议题达成历史性协议。日本将支付10亿日元赔偿金予韩国管理的受害者基金。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_psychiatrist_robert_spitzer_died" target="bbc-mirror">推动“ 同性恋除病化”精神病学家斯彼德辞世</a>
 </h2>
 <p>建立现代精神障碍分类，并将同性恋从精神病中除名的美国精神病学家罗伯特·斯彼德以83岁之龄辞世。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_china_anti_terror_law" target="bbc-mirror">中国全国人大通过《反恐怖主义法》</a>
 </h2>
 <p>中国全国人大常委会会议闭幕，官方新华社报道，与会全体常委一致通过了中国首部《反恐怖主义法》。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_china_shenzhen_landslide" target="bbc-mirror">中国最高检调查广东深圳渣土滑坡事故</a>
-</h2>
-<p>广东深圳光明新区渣土垮塌事故已过“头七”，中国最高检察院宣布介入调查事故中的渎职等职务犯罪嫌疑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
