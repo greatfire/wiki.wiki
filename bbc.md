@@ -27,7 +27,7 @@
 </h2>
 <p>日本与韩国就慰安妇议题达成历史性协议。日本将支付10亿日元赔偿金予韩国管理的受害者基金。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_psychiatrist_robert_spitzer_died" target="bbc-mirror">推动“ 同性恋除病化”精神病学家斯彼德辞世</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>177万人报名参加的2016年中国硕士研究生入学考试结束，这是“作弊入刑”后的首次考研，教育部称收到作弊举报。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_world_missile_chief_sacked" target="bbc-mirror">以色列导弹计划负责人拉马迪被解职</a>
 </h2>
