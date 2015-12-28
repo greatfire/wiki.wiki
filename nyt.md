@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151228/c28bollywood/" target="nyt-mirror">谁能撼动印度人免费看视频的习惯？</a>
+</h2>
+<p>Netflix、亚马逊和21世纪福克斯纷纷打进印度市场，致力于向印度人销售网络视频。但印度人就是不习惯为内容付费。网速和在线支付手段的限制也成为瓶颈。                Asmita Parelkar for The New York Times                瑜伽老师阿帕拉吉塔·贾姆瓦尔在拍摄一个教学视频。                                                        从YouTube截取的视频截图。Youtube在印度的在线视频市场占主导地位。                                    ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20151228/t28district/" target="nyt-mirror">美国学校减负，白人支持亚裔反对</a>
 </h2>
 <p>美国中学生学业压力是否太大，影响身心健康？这个问题引发了一场全国大辩论。白人家长往往担心孩子负担太重，不利于全面发展；亚裔家长则支持增加课业难度和竞争性。                Mark Makela for The New York Times                新泽西州西温莎市的格罗夫尔中学本月召开的校董会挤满了人。这个学区正在就学生所承受的压力展开大讨论，而讨论的分歧双方往往分属两个种族阵营。                                    Mark Makela for The New York Times                   ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151225/c25chinadefense/" target="nyt-mirror">中国新丝绸之路的坎坷：地缘政治错综复杂</a>
 </h2>
 <p>中国旨在与中西亚发展经贸关系的新丝绸之路并不平坦，这条古老商路上的国家如今对中国感情矛盾。由于北约反对，土耳其放弃与中国合建防空系统的计划。                Fatih Akta/Anadolu Agency, via Getty Images                11月24日，一架俄罗斯战机被一架土耳其战机的导弹击中，然后坠毁。                土耳其安卡拉——随着中东和乌克兰紧张局势在近几年升温，土耳其曾着手与人合作建造一个尖端的导弹防御系统。但是在遭到北约盟国的强烈反对后，土耳其几周前突然放弃了这项计划。他们的主要理由是：土耳其的合作伙伴，一家有政府...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151224/c24xp-shenzhen/" target="nyt-mirror">深圳滑坡事故唯一幸存者：被困67小时获救</a>
-</h2>
-<p>根据新华社报道，深圳滑坡事故仍然只有一人获救，他被埋废墟下达67小时。在这场舆论认为可以避免的灾难中，目前仅发现四具尸体，76人仍下落不明。                China Daily/Reuters                中国深圳，在滑坡导致几十栋建筑被埋后，一名被困60多个小时的幸存者被用担架抬了出来。                深圳——官方通讯社新华社周三报道称，在中国最新的一起人为灾难中，仍只有一名幸存者被从废墟中拉了出来。在这场滑坡事故中，这名年轻的农民工在大楼坍塌造成的泥土和瓦砾下被困多天。这名幸存者叫田泽明。关于他的年龄，各新闻机构说法不一，有的说19岁，有...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
