@@ -54,7 +54,7 @@
 政治改革：从宪法、法律、社会3个层面改革；比如建立阁揆同意权、总统定期到国会报告、应赋予立委听证调查的准司法权、提倡全民提案、开办全民直播频道。</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HUPs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">怎样在新的一年塑造一个更好的自己？</a>
 </h2>
