@@ -69,7 +69,7 @@
 </h2>
 <p>大约50名菲律宾青年周六登上南海中业岛（菲律宾称为帕加萨岛）宣誓主权，中国表示强烈不满。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_taiwan_china_tsai_ing_wen" target="bbc-mirror">中共《环球时报》：要坚决让蔡英文向“九二共识”靠近</a>
 </h2>
