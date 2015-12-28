@@ -45,7 +45,7 @@
 </h2>
 <p>《星球大战之原力觉醒》成为史上最快在全球票房赚到十亿美元的影片。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_tw_hong_hangzhou" target="bbc-mirror">洪秀柱在杭州与台商餐叙为国民党拉票</a>
 </h2>
