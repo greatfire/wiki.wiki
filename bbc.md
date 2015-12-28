@@ -45,7 +45,7 @@
 </h2>
 <p>被中国以煽动颠覆罪判刑的诺贝尔和平奖得主刘晓波在狱中度过60岁生日，一些活动人士透过社交媒体贺寿。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_ana_china_power_audit" target="bbc-mirror">BBC中国总编辑凯瑞：2015 中国的软硬实力清单</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>日本与韩国就慰安妇议题达成历史性协议。日本将支付10亿日元赔偿金予韩国管理的受害者基金。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_bin_laden_bodyguard_died" target="bbc-mirror">本拉登前保镖巴里被证实死亡</a>
 </h2>
