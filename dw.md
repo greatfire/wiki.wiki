@@ -17,6 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HUiS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">罗马、米兰采取措施抗霾</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）从本周一至本周三，米兰以及附近的帕维亚（Pavia））禁止车辆在上午10点至下午4点之间上路。罗马今明两日则实施单双号交替限行措施。本周一，车牌尾号为双数的车辆限行，周二，车牌尾数为单数的车辆限行。为改善空气质量，罗马这个月已三次采取单双号分别限行的措施。罗马官员表示，污染大的老式汽车已禁止在大部分城区行驶。</p>
+<p>
+为了鼓励人们使用公共交通工具，在限行期间，公共交通降低了车票价格。</p>
+<p>
+南部城市那不勒斯本周也采取了限行措施。只有达到欧洲4号排放标准的车辆才可以上路。</p>
+<p>
+除了车辆限行外，罗马还规定了对家庭取暖的限制措施。</p>
+
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HUet?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">爱看电影的你知道它今天过120岁生日吗？</a>
 </h2>
 <p>
@@ -37,7 +54,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HUdi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊拉克军队将“伊斯兰国”彻底赶出拉马迪</a>
 </h2>
@@ -297,7 +314,7 @@ rechts
 政治改革：从宪法、法律、社会3个层面改革；比如建立阁揆同意权、总统定期到国会报告、应赋予立委听证调查的准司法权、提倡全民提案、开办全民直播频道。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HUPs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">怎样在新的一年塑造一个更好的自己？</a>
 </h2>
@@ -720,57 +737,6 @@ rechts
 <p>
 文章在最后写道：在距离大选不到一年的时候，中国议题可能被其他更内部的议题所掩盖。但有一点可以确定：一旦新总统上任，这将是最关键的谜题。</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HTwX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">政见会火花四起 辩论会精彩可期</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）由中选会举办的首场电视政见发表会，原本应该是各自发表政策论述，但三位候选人火药味十足，尤其是朱立伦和蔡英文之间，紧咬对方的论述，抓住机会提问与辩驳，政见发表会意外有了辩论会的味道。</p>
-<p>
-<b>两岸议题是焦点</b></p>
-<p>
-两岸议题是首场总统政见会的焦点，宋楚瑜批评国民党、民进党在立院拥有多数席次，却对服贸协议、两岸协议监督条例迟迟无法处理；蔡英文则重申两岸"维持现状"主张，强调民进党没有否认1992年两岸会谈的历史事实，并认同相互理解、求同存异的精神，这也是两岸交流累积成果的一部分；朱立伦则指出，蔡英文自认担任陆委会主委期间，是两岸关系最好的时间，但事实上，2000年至2008年民进党执政是两岸关系最黑暗的时间。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18943017/18915885" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18915885_401,00.jpg" alt="Taiwan Präsidentschaftswahl Kandidat Eric Chu" title="国民党朱立伦"></a>
-<p>国民党朱立伦</p>
-</div> <p>
-朱立伦讽刺蔡英文不再提两国论、台独党纲，而是从台湾共识到维持现状，是感受到"九二共识"的成就；蔡英文则回应，两国论是国民党总统提出来的，还反问朱立伦，同不同意立法院副院长洪秀柱说的"一中同表"。</p>
-<p>
-<b>宋楚瑜被边缘化</b></p>
-<p>
-首场总统政见发表会结束后，三党候选人仍继续交锋。朱立伦回应媒体时表示，蔡英文给的答案就是"没有答案"。蔡英文提出的经济策略是旧的一套，而她的两岸政策，从过去到现在都是模煳、都是空；蔡英文也反批，朱立伦说自己是国民党的新生代，但他的两岸政策走的就是国民党的旧调子，一再地重弹；而宋楚瑜不认为自己被边缘化，反倒蔡、朱两人都赞成他的想法。他也为台湾人民能自己决定总统，证明台湾是全世界很民主的国家，感到自豪。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18943017/18515054" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18515054_401,00.jpg" alt="Dr. Tsai Ing-wen" title="民进党蔡英文"></a>
-<p>民进党蔡英文</p>
-</div> <p>
-对于三位候选人在政见会的表现，媒体分析，朱立伦论述具体，攻势凌厉；蔡英文利用故事举例，辩论技巧有进步，但两岸议题还是弱点；宋楚瑜则停留"宋省长时代"，对施政方向说明不足。</p>
-<p>
-<b>副总统候选人上场辩论</b></p>
-<p>
-选战进入最后关头，候选人同台论辩确实能吵热气氛。首场总统政见会25日结束后，紧接着26日由副总统候选人上场参加由媒体合办的辩论会，虽然ㄧ般认为副手对大选影响有限，三人仍力求表现。资深媒体人周玉蔻评论，民进党陈建仁念稿过多、国民党王如玄悲调过头、和宋楚瑜搭档的民国党徐欣莹则是置入行销。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18943017/18915888" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18915888_401,00.jpg" alt="Taiwan Präsidentschaftswahl Kandidat James Soong" title="亲民党宋楚瑜"></a>
-<p>亲民党宋楚瑜</p>
-</div> <p>
-不过，外界更关注27日及明年1月2日的总统候选人电视辩论会，尤其在政见会火花四射后，辩论会将如何交战，令人期待。根据规定，中选会须举办三场总统及一场副总统政见会，总统候选人分别在30日、1月8日还各有一场，而副总统政见发表会则是在1月4日。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
