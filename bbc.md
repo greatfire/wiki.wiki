@@ -69,7 +69,7 @@
 </h2>
 <p>2016年台湾总统三党候选人第一场辩论，周日（27日）登场，BBC中文网邀请了台湾的两位专家评论三位候选人的表现。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_china_two_children" target="bbc-mirror">中国通过计生法修正案：提倡生育两个子女</a>
 </h2>
