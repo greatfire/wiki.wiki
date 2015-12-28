@@ -37,7 +37,7 @@
 
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HUdi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊拉克军队将“伊斯兰国”彻底赶出拉马迪</a>
 </h2>
@@ -54,7 +54,7 @@
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HUW7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">注册制落地 中国股市大跌</a>
 </h2>
