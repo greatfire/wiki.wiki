@@ -51,7 +51,7 @@
 </h2>
 <p>日本外相岸田文雄前往首尔与韩国外长伊炳世商讨解决二战慰安妇问题。岸田称“希望向一个我能勉强做到的程度调整”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_second_child_policy" target="bbc-mirror">中国修订计生法取消“晚婚晚育假”引热议</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国深圳南山警方称，原光明新区城管局原局长徐某某“自杀身亡”。他曾被点名为滑坡事件涉事渣土场的批准者。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_south_china_sea_philippines" target="bbc-mirror">中国“强烈不满”菲律宾青年登上中业岛</a>
 </h2>
