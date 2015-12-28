@@ -32,13 +32,13 @@
 </h2>
 <p>英国宇航员皮克在平安夜给家里打电话时拨错了号码，问“你好，是地球吗？”他随后在Twitter向接到电话的女士道歉。空间站距地面约400公里，可通过无线电通话。                Pool photo by Maxim Shipenkov                12月15日，欧洲航天局宇航员蒂莫西·皮克准备登上前往国际空间站的航天器。                尽管他有一身本事，可还是弄错了号码。前英国陆军航空队(British Army Air Corps)军官蒂莫西·皮克(Timothy Peake)目前是欧洲航天局(European Space Agency)驻国际...</p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151228/c28china/" target="nyt-mirror">中国通过反恐法，批评者担忧政府滥用权力</a>
 </h2>
 <p>该法案草案中对恐怖主义的定义模糊，赋予政府更多的审查权力，并要求外国公司授权访问敏感的商业数据，引发巨大争议，遭到人权组织和奥巴马的公开批评。                Goh Chai Hin/Agence France-Presse — Getty Images                多国驻京领事馆提醒圣诞节前后提防危险后，北京三里屯提高警力，严加戒备。                北京——中国立法机构周日表决通过了《反恐怖主义法》，此前，该法的草案曾在国际社会引起争议，受到包括人权组织、商界会团以及奥巴马总统等国际舆论的批评。批评者说，该法律草案中使用了缺乏考虑地宽泛的恐怖...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151227/c27letter/" target="nyt-mirror">伦敦本土精英与外来巨富争夺高档社区</a>
 </h2>
