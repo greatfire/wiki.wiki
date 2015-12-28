@@ -92,7 +92,7 @@
 </h2>
 <p>香港珠宝设计师陈世英九月发布了世界上最昂贵的钻石项链，估价2亿美元。这位大陆移民曾以做塑料花为生，身为世界顶级亚裔珠宝设计师，他只把作品卖给自己喜欢的客户。                    Billy H.C. Kwok for The New York Times                    “拉格泰姆”胸针以沙弗莱石榴石和黄钻石制成。                                        Billy H.C. Kwok for The New York Times                    陈世英作品“鲜明”，这是一枚用锂碧玺、绿碧玺、红...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151227/t27games/" target="nyt-mirror">电玩行业的数码分水岭随这个圣诞假期而至</a>
 </h2>
