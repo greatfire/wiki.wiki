@@ -17,6 +17,32 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HUND?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">喀布尔机场发生汽车炸弹袭击事件</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）阿富汗首都喀布尔国际机场附近12月28日早晨发生一起自杀式炸弹袭击事件。阿内政部一名发言人在推特上通报说，至少有2名平民死亡，4名平民受伤。当地警方称，首批信息显示，袭击目标是国际驻阿安全部队的一支车队。极端伊斯兰组织</p>
+<p>
+塔利班已宣布对袭击行为负责。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18944671/18944608" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18944608_404,00.jpg" alt="Pakistans Armeechef Raheel Sharif im Gespräch mit dem afghanischen Leiter der Regierungssgeschäfte, Abdullah Abdullah" title="巴基斯坦军方领导人谢里夫与阿富汗政府首席执行官阿卜杜拉会谈（2015.12.27）"></a>
+<p>巴基斯坦军方领导人谢里夫与阿富汗政府首席执行官阿卜杜拉会谈（2015.12.27）</p>
+</div>
+<p>阿富汗安全局势目前极度紧张。圣诞节之前数天，上周一，喀布尔刚发生过一起人肉炸弹袭击事件，导致６名美国士兵丧生。袭击事件发生在巴格拉姆空军基地附近。本月中旬，塔利班武装分子攻击位于南部的阿富汗第二大城市坎大哈机场，经数小时激烈交火，安全力量方得以将其击退。</p>
+<p>
+阿富汗和巴基斯坦当局日前刚宣布，将致力于重新启动与塔利班的和平谈判。富于影响力的巴基斯坦军方领导人谢里夫（Raheel Sharif）昨天在喀布尔同阿富汗总统贾尼（Raheel Sharif）和政府首席执行官阿卜杜拉（Abdullah Abdullah）举行会谈后，双方作了这一宣布。会谈的主要议题是安全问题、和平努力和反恐斗争。根据双方达成的协议，和谈将在美国和中国的特使参与下进行，明年一月举行首轮会谈。</p>
+<p>
+塔利班未就是否参与和谈表态。</p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HUHi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国今年针对难民营的袭击事件是去年4倍以上</a>
 </h2>
 <p>
@@ -720,35 +746,6 @@ rechts
 万庆良案成为北京当局反腐运动的最新大案之一。</p>
 <p>
 中国领导人习近平上台以来主持发动了一场雄心勃勃的旨在消除党内外根深蒂固的腐败现象的政治运动。他警告说，腐败问题已严重到了危及共产党执政合法性的程度。</p>
-
-</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HTe2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本外相将访韩 力争解决慰安妇问题</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据韩国外交部本周五（12月25日）公布的消息，日本外相岸田文雄(Fumio Kishida)下周将访问首尔并于周一与韩国外交部长尹炳世（Yun Byung-Se）会面。</p>
-<p>
-岸田文雄本周五也在东京向记者表示，他愿在会晤中竭尽全力，最终解决有关二战"慰安妇"的争执。</p>
-<p>
-《日本经济新闻》报导称，日本可能提议设立一项政府支持基金以帮助二战"慰安妇"。日本共同社援引一位未透露姓名的日本官员称，日方已经基本草拟好一份决议。现在的重点是是否能和韩方达成协议。他说，其中的一个新建议是将计划中的政府支持的基金规模扩大10倍，为一些受害者提供医疗和社会保障。此外，东京方面正在考虑由安倍晋三向那些昔日的"慰安妇"写信，表达"歉意"。据中国媒体报道，有关基金规模可能将超过1亿日元。</p>
-<p>
-目前，日本方面正要求韩国政府撤走韩国市民团体在日本驻首尔大使馆前安放的"慰安妇"铜像。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18941870/17031996" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17031996_404,00.jpg" alt="Südkoreanerin Lee Ok-Seong"></a>
-
-</div> <p>
-<b>沉重的历史包袱</b></p>
-<p>
-据历史学家估计，二战中有约20万来自朝鲜、中国、印尼、菲律宾和台湾的妇女被迫向日本士兵提供性服务。"慰安妇"的命运迄今给日本与邻国的关系造成沉重负担。韩国呼吁日本政府就"慰安妇"问题正式道歉，并对受害者提供赔偿。日本长期以来则坚持说，这场争执随着1965年与韩国达成两国关系正常化已经解决。</p>
-<p>
-今年11月，日本首相安倍晋三上任后首次与韩国总统朴槿惠举行双边会晤。双方达成了加速谈判，力争尽快解决"慰安妇问题"的共识。</p>
 
 </p>
 <p>
