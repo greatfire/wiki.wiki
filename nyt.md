@@ -80,7 +80,7 @@
 </h2>
 <p>艺术家刘勃麟对模特进行身体彩绘伪装，使他们“消失”在荒凉的背景中。作者称其灵感来自于北京发布的雾霾红色预警，展现人们的恐惧，“通过主动的消失，来表达抗议。”                Courtesy of Liu Bolin                刘勃麟正在创作《冬至》。                                    Courtesy of Liu Bolin                    2010年，刘勃麟让自己在饮料墙前隐身，以此对瓶子所用的材料表达担忧。                                        Court...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151227/c27shenzhen/" target="nyt-mirror">深圳滑坡被认定为人为事故，官员鞠躬道歉</a>
 </h2>
