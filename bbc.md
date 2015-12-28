@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_taiwan_concert_parties" target="bbc-mirror">特写：从“闪灵”演唱会看台湾新政党的冒起</a>
+</h2>
+<p>12月26日，近两万名台湾人聚集在台北“中正纪念堂”，一起替台湾政治及摇滚史上首场“金属造势演唱会”呐喊。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_world_iraq_ramadi_recapture" target="bbc-mirror">伊拉克宣布从IS手中“解放”拉马迪</a>
+</h2>
+<p>伊拉克军方宣布，他们已经“解放”了此前被“伊斯兰国”（IS）夺走的城市拉马迪。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_saudi_deficit" target="bbc-mirror">国际油价下滑导致沙特出现高额财政赤字</a>
 </h2>
 <p>国际油价近年来大幅下滑，从2012年3月的每桶125美元下跌到目前的每桶37.18美元。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_rome_milan_smog" target="bbc-mirror">意大利罗马和米兰因雾霾限制机动车使用</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_paris_attacker_buried" target="bbc-mirror">巴黎攻击武装分子阿米穆尔下葬无名坟墓</a>
 </h2>
 <p>萨米·阿米穆尔是对巴塔克兰音乐厅发动攻击的三名武装分子中的一名，圣诞除夕被安葬在巴黎东北部塞纳圣但尼省的一处墓地。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_world_taliban_talks" target="bbc-mirror">阿富汗寄希望巴基斯坦重启塔利班谈判</a>
-</h2>
-<p>阿富汗和巴基斯坦周日就下月会见美国和中国政府官员达成一致。尽管当地武装冲突呈上升趋势，但官方希望此举能为重启与塔利班的和谈起到铺垫作用。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_iraq_ramadi" target="bbc-mirror">伊拉克军队声称已夺回拉马迪政府办公楼</a>
-</h2>
-<p>拉马迪位于伊拉克首都巴格达以西90公里，今年5月份被IS占领，被认为是伊拉克军队的一次丢脸的失败。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
