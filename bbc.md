@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_taiwan_china_tsai_ing_wen" target="bbc-mirror">中共《环球时报》：要坚决让蔡英文向“九二共识”靠近</a>
+</h2>
+<p>中共《环球时报》对台湾总统候选人电视辩论会发表评论说，中国要坚决让民进党的蔡英文向“九二共识”靠近。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_china_postgraduate_exam_fraud" target="bbc-mirror">中国教育部称将调查考研泄题　网友呼吁严查“供给侧”</a>
+</h2>
+<p>177万人报名参加的2016年中国硕士研究生入学考试结束，这是“作弊入刑”后的首次考研，教育部称收到作弊举报。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_world_missile_chief_sacked" target="bbc-mirror">以色列导弹计划负责人拉马迪被解职</a>
 </h2>
 <p>以色列国防部称，负责以色列导弹防御体系的负责人拉马迪“由于严重违反信息安全”被解职。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>阿富汗和巴基斯坦周日就下月会见美国和中国政府官员达成一致。尽管当地武装冲突呈上升趋势，但官方希望此举能为重启与塔利班的和谈起到铺垫作用。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_iraq_ramadi" target="bbc-mirror">伊拉克军队声称已夺回拉马迪政府办公楼</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_china_mine_collapse" target="bbc-mirror">山东平邑石膏矿坍塌事故搜救持续　矿井老板坠井死亡</a>
 </h2>
 <p>救援人员继续在山东平邑玉荣石膏矿坍塌现场营救被困井下的十余名矿工。中国媒体称矿井老板坠井毙命。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_taiwan_miaoli_fire" target="bbc-mirror">台湾苗栗纸钱加工厂火灾七死四伤</a>
-</h2>
-<p>台湾苗栗县一家纸钱加工厂于凌晨时分发生大火，造成七死四伤，其中一名女伤者情况危殆。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_taiwan_miaoli_fire" target="bbc-mirror">台湾苗栗铁皮屋火灾造成七死四伤</a>
-</h2>
-<p>台湾苗栗县一间铁皮屋于凌晨时分发生大火，造成七死四伤，其中一名女伤者情况危殆。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

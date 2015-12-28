@@ -32,7 +32,7 @@
 </h2>
 <p>英国宇航员皮克在平安夜给家里打电话时拨错了号码，问“你好，是地球吗？”他随后在Twitter向接到电话的女士道歉。空间站距地面约400公里，可通过无线电通话。                Pool photo by Maxim Shipenkov                12月15日，欧洲航天局宇航员蒂莫西·皮克准备登上前往国际空间站的航天器。                尽管他有一身本事，可还是弄错了号码。前英国陆军航空队(British Army Air Corps)军官蒂莫西·皮克(Timothy Peake)目前是欧洲航天局(European Space Agency)驻国际...</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151228/c28china/" target="nyt-mirror">中国通过反恐法，批评者担忧政府滥用权力</a>
 </h2>
