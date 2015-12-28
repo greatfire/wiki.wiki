@@ -17,6 +17,28 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HUet?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">爱看电影的你知道它今天过120岁生日吗？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）1895年12月28日谱写了"活动影像"的序曲：当晚，巴黎卡皮欣大道（Boulevard des Capucine）上的一间咖啡馆里所发生的一切有详细的文字记载，但这一历史性的时刻却没有被照片记录下来。那一天，卢米埃兄弟（Auguste and Louis Lumière）首次在众人面前使用其发明--"电影放映机"，他们如此专注，几乎无暇旁顾。</p>
+<p>
+只有33名观众出席了电影放映活动，主办者对此颇为失望。从活动的宣传海报上不难看出，他们本想制造轰动世界的效应。尽管如此，那个台球室变身电影放映厅的夜晚还是大获成功：观众平生第一次看到活动的影像：这部短片的片名也很简单：《工人离开卢米埃尔工厂》。</p>
+<p>
+<b>发明达人兄弟档</b></p>
+<p>
+卢米埃兄弟在自家的工厂大门前拍摄了这部黑白短片。世界首部影片片长仅有数十秒：工厂大门、工人下班离开工厂、一只在人群中活蹦乱跳的狗。</p>
+<div class="col2"><iframe width="460" height="259" src="http://www.youtube.com/embed/4nj0vEO4Q6s" frameborder="0" allowfullscreen></iframe></div> <p>
+卢米埃兄弟作为富有想象力的发明者在法国内外远近闻名。他们在里昂拥有一家生产摄影感光板的工厂，用工人数超过300人。他们很早就发明了一种全新的电影技术：可以连续放映单个图像的"放映机"。他们最初放映短片时还曾令观众陷入恐慌：一部影片展现了火车进站的画面，部分观众惊吓地躲到了座椅的后面。</p>
+<p>
+卢米埃兄弟也是研发彩色照片制作技术的先驱者。1907年，他们获得奥托克罗姆（autochrome）的专利，这是第一个成功走向商业化应用的彩色拍照技术。他们不太关注拍摄对象，主要关心制作新型彩色照片的技术。但是他们后来失去了升级其发明的兴趣。19世纪90年代末期，他们将自己的器械和专利售予百代公司（Pathé Frères），该公司之后成为电影工业的创始者。</p>
+<p>
+卢米埃兄弟并不是当时唯一会向观众在大幕布上放映影片的人。美国、英国、德国也都有人独立地发明了放映机。但是人们还是将电影的诞生归功于这对法国兄弟：1895年，图片会动的那一刻……</p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HUdi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊拉克军队将“伊斯兰国”彻底赶出拉马迪</a>
 </h2>
 <p>
@@ -32,7 +54,7 @@
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HUW7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">注册制落地 中国股市大跌</a>
 </h2>
@@ -749,39 +771,6 @@ rechts
 <p>亲民党宋楚瑜</p>
 </div> <p>
 不过，外界更关注27日及明年1月2日的总统候选人电视辩论会，尤其在政见会火花四射后，辩论会将如何交战，令人期待。根据规定，中选会须举办三场总统及一场副总统政见会，总统候选人分别在30日、1月8日还各有一场，而副总统政见发表会则是在1月4日。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HTvD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">澳洲南部旅游胜地发生严重森林大火</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）维多利亚州政府发言人安德鲁斯（Daniel Andrews）在接受澳大利亚广播电台ABC采访时说，两个地方的居民因为受火势的影响被迫转移。到目前为止没有人受伤。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18942935/18860586" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18860586_401,00.jpg" alt="Australien Buschbrände 2014"></a>
-
-</div> <p>
-2009年维州也曾发生过严重的森林大火。当时被称为"黑色星期六"的火灾造成173人死亡，数千幢房屋被焚毁。</p>
-<p>
-夜间的降雨稍微减轻了消防员们的工作负担。到目前为止，大火已经覆盖了2200公顷（5437亩）的土地。火势并未得到控制。</p>
-<p>
-澳洲气象部门警告说，新年之际由于气温高，干燥的空气可能会导致火势进一步蔓延。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18942935/18860581" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18860581_401,00.jpg" alt="Australien Buschbrände 2013" title="2009年黑色星期六的火灾造成173人死亡"></a>
-<p>2009年"黑色星期六"的火灾造成173人死亡</p>
-</div> <p>
-150多名消防员及18架灭火飞机投入到大洋路沿途的灭火工作中。大洋路是澳大利亚东南部地区著名的旅游胜地。地方政府已经提醒游客避开发生火灾的区域。</p>
-<p>
-今年一年澳大利亚全国总共有7人葬身于森林大火。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
