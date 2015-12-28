@@ -21,7 +21,7 @@
 </h2>
 <p>米兰在未来三天每天禁止使用汽车和摩托车6个小时，罗马在星期一禁止单牌照号码汽车行驶9个小时，并在星期二对双号汽车做出同样的限制。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_world_north_korea_spy_files" target="bbc-mirror">专家称朝鲜电脑操作系统内置间谍软件</a>
 </h2>
