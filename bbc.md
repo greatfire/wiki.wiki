@@ -51,7 +51,7 @@
 </h2>
 <p>拉马迪位于伊拉克首都巴格达以西90公里，今年5月份被IS占领，被认为是伊拉克军队的一次丢脸的失败。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151227_ent_star_wars_record" target="bbc-mirror">星球大战新片最快速度夺取十亿美元票房</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>被国民党取消总统参选人资格的洪秀柱，周日（27日）以国民党总统候选人朱立伦竞选总部顾问团总团长身分，在浙江省杭州市，与台商餐叙拉票。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_us_storm_damage" target="bbc-mirror">美国南部遭极端天气袭击造成29人死亡</a>
 </h2>
