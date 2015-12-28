@@ -107,7 +107,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HUSR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日韩外长就"慰安妇" 难题达成协议</a>
 </h2>
