@@ -51,7 +51,7 @@
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HUSR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日韩外长就"慰安妇" 难题达成协议</a>
 </h2>
@@ -340,7 +340,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HUND?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">喀布尔机场发生汽车炸弹袭击事件</a>
 </h2>
