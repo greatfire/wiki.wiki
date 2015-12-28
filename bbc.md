@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_psychiatrist_robert_spitzer_died" target="bbc-mirror">推动“ 同性恋除病化”精神病学家斯彼德辞世</a>
+</h2>
+<p>建立现代精神障碍分类，并将同性恋从精神病中除名的美国精神病学家罗伯特·斯彼德以83岁之龄辞世。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_japan_south_korea_comfort_women" target="bbc-mirror">日韩外长开展解决慰安妇问题会谈</a>
 </h2>
 <p>日本外相岸田文雄前往首尔与韩国外长伊炳世商讨解决二战慰安妇问题。岸田称“希望向一个我能勉强做到的程度调整”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_second_child_policy" target="bbc-mirror">中国修订计生法取消“晚婚晚育假”引热议</a>
+</h2>
+<p>中国将在2016年元旦起正式实施新的计划生育法修正案，推行“全面二孩”政策之余，取消晚婚晚育假，引起了公众热议。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_shenzhen_official_suicide" target="bbc-mirror">深圳光明新区原城管局长自杀身亡</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_china_shenzhen_landslide" target="bbc-mirror">中国最高检调查广东深圳渣土滑坡事故</a>
 </h2>
 <p>广东深圳光明新区渣土垮塌事故已过“头七”，中国最高检察院宣布介入调查事故中的渎职等职务犯罪嫌疑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_taipei_mayor_ko_anniversary" target="bbc-mirror">就任满周年柯文哲与连胜文再度隔空交火</a>
-</h2>
-<p>无党籍台北市长柯文哲就职届满一周年，他与之前的竞选对手 - 国民党的连胜文也时隔一周年再读隔空交锋。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_argentina_activist_reunited_wrong" target="bbc-mirror">阿根廷女活动人士寻孙39年却“认错人”</a>
-</h2>
-<p>现年92岁的阿根廷人权运动者花费大半生寻找被军政府带走的孙女，结果基因鉴定前来相认者并非亲人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
