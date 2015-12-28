@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_bin_laden_bodyguard_died" target="bbc-mirror">本拉登前保镖巴里被证实死亡</a>
+</h2>
+<p>也门当地的医疗消息人士向BBC证实，“基地”组织头目本·拉登的前贴身保镖巴里（Nasser al-Bahri）死于一种长期疾病。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_psychiatrist_robert_spitzer_died" target="bbc-mirror">推动“ 同性恋除病化”精神病学家斯彼德辞世</a>
 </h2>
 <p>建立现代精神障碍分类，并将同性恋从精神病中除名的美国精神病学家罗伯特·斯彼德以83岁之龄辞世。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>中国将在2016年元旦起正式实施新的计划生育法修正案，推行“全面二孩”政策之余，取消晚婚晚育假，引起了公众热议。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_shenzhen_official_suicide" target="bbc-mirror">深圳光明新区原城管局长自杀身亡</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>中共《环球时报》对台湾总统候选人电视辩论会发表评论说，中国要坚决让民进党的蔡英文向“九二共识”靠近。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_china_postgraduate_exam_fraud" target="bbc-mirror">中国教育部称将调查考研泄题　网友呼吁严查“供给侧”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_taiwan_debate" target="bbc-mirror">台湾总统候选人辩论 “英伦”交锋成焦点</a>
 </h2>
 <p>台湾总统候选人首场电视辩论会周日（27日）举行，主要反对党民进党的蔡英文与执政国民党的朱立伦多次互相攻击对方，火药味浓。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_changxiaobing" target="bbc-mirror">中纪委证实中国电信董事长常小兵被查</a>
-</h2>
-<p>中国方面的媒体引述业内人士的话说，常小兵案发，事出其中国联通任内。他曾经主事中国联通11年之久。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
