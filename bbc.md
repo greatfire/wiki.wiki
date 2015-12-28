@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_ana_china_power_audit" target="bbc-mirror">BBC中国总编辑凯瑞：2015 中国的软硬实力清单</a>
+</h2>
+<p>中国赢得的“软实力”转瞬即逝。审判浦志强律师的法庭外发生的推搡，浪费着北京好不容易获得的软实力，并让这种实力显得毫无用途。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_japan_south_korea_comfort_women_deal" target="bbc-mirror">日本与韩国就慰安妇赔偿与道歉达成协议</a>
 </h2>
 <p>日本与韩国就慰安妇议题达成历史性协议。日本将支付10亿日元赔偿金予韩国管理的受害者基金。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>萨米·阿米穆尔是对巴塔克兰音乐厅发动攻击的三名武装分子中的一名，圣诞除夕被安葬在巴黎东北部塞纳圣但尼省的一处墓地。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_world_taliban_talks" target="bbc-mirror">阿富汗寄希望巴基斯坦重启塔利班谈判</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_changxiaobing" target="bbc-mirror">中纪委证实中国电信董事长常小兵被查</a>
 </h2>
 <p>中国方面的媒体引述业内人士的话说，常小兵案发，事出其中国联通任内。他曾经主事中国联通11年之久。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_china_anti_terror_law" target="bbc-mirror">中国全国人大通过《反恐怖主义法》</a>
-</h2>
-<p>中国全国人大常委会会议闭幕，官方新华社报道，与会全体常委一致通过了中国首部《反恐怖主义法》。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
