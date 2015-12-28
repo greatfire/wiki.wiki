@@ -27,7 +27,7 @@
 </h2>
 <p>法国二战期间支持纳粹德国的维希傀儡政权警察和政府部门档案周一（12月28日）首次对外开放。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_liu_xiaobo_birthday" target="bbc-mirror">中国异议人士刘晓波狱中度过60岁生日</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>中国赢得的“软实力”转瞬即逝。审判浦志强律师的法庭外发生的推搡，浪费着北京好不容易获得的软实力，并让这种实力显得毫无用途。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_japan_south_korea_comfort_women_deal" target="bbc-mirror">日本与韩国就慰安妇赔偿与道歉达成协议</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>建立现代精神障碍分类，并将同性恋从精神病中除名的美国精神病学家罗伯特·斯彼德以83岁之龄辞世。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_japan_south_korea_comfort_women" target="bbc-mirror">日韩外长开展解决慰安妇问题会谈</a>
 </h2>
