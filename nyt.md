@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151228/c28space/" target="nyt-mirror">太空来电闹乌龙，宇航员拨错号问“是地球吗”</a>
+</h2>
+<p>英国宇航员皮克在平安夜给家里打电话时拨错了号码，问“你好，是地球吗？”他随后在Twitter向接到电话的女士道歉。空间站距地面约400公里，可通过无线电通话。                Pool photo by Maxim Shipenkov                12月15日，欧洲航天局宇航员蒂莫西·皮克准备登上前往国际空间站的航天器。                尽管他有一身本事，可还是弄错了号码。前英国陆军航空队(British Army Air Corps)军官蒂莫西·皮克(Timothy Peake)目前是欧洲航天局(European Space Agency)驻国际...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151228/c28china/" target="nyt-mirror">中国通过反恐法，批评者担忧政府滥用权力</a>
 </h2>
 <p>该法案草案中对恐怖主义的定义模糊，赋予政府更多的审查权力，并要求外国公司授权访问敏感的商业数据，引发巨大争议，遭到人权组织和奥巴马的公开批评。                Goh Chai Hin/Agence France-Presse — Getty Images                多国驻京领事馆提醒圣诞节前后提防危险后，北京三里屯提高警力，严加戒备。                北京——中国立法机构周日表决通过了《反恐怖主义法》，此前，该法的草案曾在国际社会引起争议，受到包括人权组织、商界会团以及奥巴马总统等国际舆论的批评。批评者说，该法律草案中使用了缺乏考虑地宽泛的恐怖...</p>
@@ -141,12 +147,6 @@
 <p>近几年，越来越多的美国大学和高中开始增加第三方面试考核中国申请人，提供这种服务的创业企业也飞速成长。申请人有了展现自己的新平台，但同时面临新的压力和挑战。                Shiho Fukada for The New York Times                2014年，北京的一场教育展。                                    Courtesy of InitialView                    本月，一位来自北京的高三学生在初鉴的办公室面试。                    如果不是因为一个面试视频，19岁的燕...</p>
 <p>
 	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151223/c23chinasmog/" target="nyt-mirror">雾霾是否会导致北京人才流失？</a>
-</h2>
-<p>中国南方城市正在利用北京人对雾霾的忧虑，用明媚的阳光和清新的空气引诱北京人才。“在这里，你永远不用戴口罩，”一家深圳公司的人力资源这样说。                Wang Zhao/Agence France-Presse — Getty Images                本周一的北京。本次开启的空气污染红色预警为期四天，这是第三天。                网上的广告听上去非常吸引人：来阳光明媚的南方吧，忘掉北京的雾霾。尽享悠闲的生活方式，放弃不健康的北京。北京发布了为期四天的有害空气污染红色预警，周二是最后一天。就在北京的民众仍在忍受浓重的雾霾之际，南方的公司正在宣...</p>
-<p>
-	<small> ============== 5天前</small>
 </p>
 <table>
     <tr>
