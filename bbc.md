@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_liu_xiaobo_birthday" target="bbc-mirror">中国异议人士刘晓波狱中度过60岁生日</a>
+</h2>
+<p>被中国以煽动颠覆罪判刑的诺贝尔和平奖得主刘晓波在狱中度过60岁生日，一些活动人士透过社交媒体贺寿。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_ana_china_power_audit" target="bbc-mirror">BBC中国总编辑凯瑞：2015 中国的软硬实力清单</a>
 </h2>
 <p>中国赢得的“软实力”转瞬即逝。审判浦志强律师的法庭外发生的推搡，浪费着北京好不容易获得的软实力，并让这种实力显得毫无用途。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>中国将在2016年元旦起正式实施新的计划生育法修正案，推行“全面二孩”政策之余，取消晚婚晚育假，引起了公众热议。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_shenzhen_official_suicide" target="bbc-mirror">深圳光明新区原城管局长自杀身亡</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>中共《环球时报》对台湾总统候选人电视辩论会发表评论说，中国要坚决让民进党的蔡英文向“九二共识”靠近。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_china_postgraduate_exam_fraud" target="bbc-mirror">中国教育部称将调查考研泄题　网友呼吁严查“供给侧”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_taiwan_debate_interviews" target="bbc-mirror">专家评三位台湾总统候选人首次辩论表现</a>
 </h2>
 <p>2016年台湾总统三党候选人第一场辩论，周日（27日）登场，BBC中文网邀请了台湾的两位专家评论三位候选人的表现。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_china_two_children" target="bbc-mirror">中国通过计生法修正案：提倡生育两个子女</a>
-</h2>
-<p>中国人大常委会通过修改计生法决定，不再提倡晚婚晚育，但没有涉及有关“代孕”的条款。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
