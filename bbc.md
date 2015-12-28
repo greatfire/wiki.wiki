@@ -27,7 +27,7 @@
 </h2>
 <p>建立现代精神障碍分类，并将同性恋从精神病中除名的美国精神病学家罗伯特·斯彼德以83岁之龄辞世。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_japan_south_korea_comfort_women" target="bbc-mirror">日韩外长开展解决慰安妇问题会谈</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>以色列国防部称，负责以色列导弹防御体系的负责人拉马迪“由于严重违反信息安全”被解职。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_paris_attacker_buried" target="bbc-mirror">巴黎攻击武装分子阿米穆尔下葬无名坟墓</a>
 </h2>
