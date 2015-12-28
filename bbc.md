@@ -21,7 +21,7 @@
 </h2>
 <p>日本外相岸田文雄前往首尔与韩国外长伊炳世商讨解决二战慰安妇问题。岸田称“希望向一个我能勉强做到的程度调整”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_shenzhen_official_suicide" target="bbc-mirror">深圳光明新区原城管局长自杀身亡</a>
 </h2>
