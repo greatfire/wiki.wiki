@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_japan_south_korea_comfort_women" target="bbc-mirror">日韩外长开展解决慰安妇问题会谈</a>
+</h2>
+<p>日本外相岸田文雄前往首尔与韩国外长伊炳世商讨解决二战慰安妇问题。岸田称“希望向一个我能勉强做到的程度调整”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_shenzhen_official_suicide" target="bbc-mirror">深圳光明新区原城管局长自杀身亡</a>
+</h2>
+<p>中国深圳南山警方称，原光明新区城管局原局长徐某某“自杀身亡”。他曾被点名为滑坡事件涉事渣土场的批准者。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_taiwan_china_tsai_ing_wen" target="bbc-mirror">中共《环球时报》：要坚决让蔡英文向“九二共识”靠近</a>
 </h2>
 <p>中共《环球时报》对台湾总统候选人电视辩论会发表评论说，中国要坚决让民进党的蔡英文向“九二共识”靠近。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_argentina_activist_reunited_wrong" target="bbc-mirror">阿根廷女活动人士寻孙39年却“认错人”</a>
 </h2>
 <p>现年92岁的阿根廷人权运动者花费大半生寻找被军政府带走的孙女，结果基因鉴定前来相认者并非亲人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_us_texas_weather" target="bbc-mirror">美国中南部圣诞节遇极端天气20余人死</a>
-</h2>
-<p>随着一股龙卷风在得克萨斯州登陆，美国中南部于圣诞节期间遇上的极端天气已造成至少26人死亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_china_mine_collapse" target="bbc-mirror">山东平邑石膏矿坍塌事故搜救持续　矿井老板坠井死亡</a>
-</h2>
-<p>救援人员继续在山东平邑玉荣石膏矿坍塌现场营救被困井下的十余名矿工。中国媒体称矿井老板坠井毙命。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
