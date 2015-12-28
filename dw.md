@@ -17,6 +17,37 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HUPs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">怎样在新的一年塑造一个更好的自己？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）管住嘴、迈开腿、不贪杯、戒掉烟……很多人恐怕每年都会把这样的愿望提一遍，但问题是，即便愿望是美好的，最终却总是没能实现。到底应该怎么办呢？我们的建议是，不妨为自己提一些简单的切实可行的新年新志向。</p>
+<p>
+2016年，完成这10条，你就会变成一个更好的自己。</p>
+<p>
+1，至少种一棵树。如果缺少种树的条件，那么买一盆鲜花摆放在家里也行。</p>
+<p>
+2，对那些友善对待自己的人也保持友善。其实这一点都不难，回顾四周，对自己友善的人也没那么多。</p>
+<p>
+3，至少有一天全天都不碰电脑、不玩手机、不看电视、不使用平板电脑。这一条大概会有相当的难度。</p>
+<p>
+4，花更多的钱来欣赏音乐，哪怕多去K几次歌也算。</p>
+<p>
+5，找一件本来已经打算扔了捐了但还能穿上身的旧衣服，再多穿一次，让这件旧衣服感觉它仍有被利用的价值。</p>
+<p>
+6，多花点钱去购买那些高品质的报纸、杂志和书籍。按照网络技术发展的趋势，说不准哪天就看不到纸质的报纸、杂志和书籍了。</p>
+<p>
+7，至少有一天完全放弃购买使用塑料包装的商品。比如买点心的时候可以自己带个饭盒去买。</p>
+<p>
+8，至少有一天当个素食主义者。其实全素斋的味道相当不错。</p>
+<p>
+9，对自己好点，因为如果前面这8件事都完成了的话，你已经变成一个更好的自己了。</p>
+<p>
+10，再写一份比这份单子更具有"挑战性"的新年新志向，为2017年预备着。</p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HUOS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">深圳光明新区原城管局长坠亡</a>
 </h2>
 <p>
@@ -733,37 +764,6 @@ rechts
 高洁周五向法新社表示，"如果我写的文章真的如他们谴责的那样，那么我该被送进监狱或者被驱逐。但事实并非如此。"高洁1979年至1989年在中国生活了10年。她曾在北大就读中文专业。2009年受聘于法国《新观察家》杂志。</p>
 
 
-</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HTif?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">尼日利亚一液化石油站发生大火</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据尼日利亚警方公布的消息，位于该国东南部阿南布拉州的这座液化石油气站周四（12月24日）就燃起了大火。当地媒体报道说，运输液化天然气的气罐车由于没有按照规定进行足够的冷却，因此在输气时发生爆炸。</p>
-<p>
-事故发生地点附近的60辆汽车以及附近多幢建筑物都随之起火。有目击者表示，由于火势巨大，救援人员和车辆难以接近出事地点。大火燃烧了数个小时。当地媒体称，大火可能已经造成100人死亡。一些遇难者在事故发生时刚好前往这个液化气站为圣诞节烹制食物购买煤气。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
-<p lang="en" dir="ltr">Gas tanker truck fire kills over 100 people in Nnewi <a href="https://t.co/kheSYt26qu">https://t.co/kheSYt26qu</a> via <a href="https://twitter.com/todayng">@todayng</a> <a href="https://t.co/wq3K1Tt8sQ">pic.twitter.com/wq3K1Tt8sQ</a></p>— Nigeria Newsdesk (@NigeriaNewsdesk) <a href="https://twitter.com/NigeriaNewsdesk/status/680268043453218816">December 25, 2015</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-尼日利亚官方救援组织Nema没有确认死亡人数。这一组织的一名代表说，工作人员仍在事故现场了解情况。此前警方确认已经至少有6人死于这起爆炸。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
-<p lang="en" dir="ltr">Scores killed as explosion rocks Nnewi <a href="https://t.co/yehVXejlvr">https://t.co/yehVXejlvr</a> via <a href="https://twitter.com/DailyPostNGR">@dailypostngr</a> <a href="https://t.co/DrLhqKwtUF">pic.twitter.com/DrLhqKwtUF</a></p>— Nigeria Newsdesk (@NigeriaNewsdesk) <a href="https://twitter.com/NigeriaNewsdesk/status/680085572593909760">December 24, 2015</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-尼日利亚是非洲最大的天然气出产国。输气管道起火在该国并非罕见，一方面是这些管道维护状态不佳，另一方面还有一些犯罪分子偷取液化天然气在黑市上销售。2007年该国就曾发生过天然气管道爆炸事故，造成40人死亡。</p>
 </p>
 <p>
 	<small> ============== 3天前</small>
