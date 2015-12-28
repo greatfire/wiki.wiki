@@ -24,7 +24,7 @@
 </h2>
 <p>[弱] //@北方北大营:全家火葬场。//@西征网: 恶意造谣，终身污点，人品恶劣！[弱]//@先生鬼谷子:靠传播谣言中伤他人的杨锦麟，定会不得好死。真相大家自己戳最右→_→「陈云长女陈伟力公开辟谣 父亲从未对毛主席不敬(图)」 http://t.cn/R4cF09Y<br><br>RE: 據說是陳云同志說的：建黨有份，建國有功，治國無能，文革有罪。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3925169938396516" target="freeweibo-mirror">造谣一时爽全家火葬场。//@风中的蒲公英云: 博主你也好歹披…</a>
 </h2>
@@ -90,13 +90,13 @@
 </h2>
 <p>//@驱蚊好睡眠: //@红星微评:杨不但反毛，还理解台独分子。有一次他主持《走进大中华》栏目 采访到了一名皇民，是个老太太，她情绪激动并把皇军说的非常好，杨静静地听她诉说完。然后说，我们要理解老人家<br><br>RE: #一张照片再见2015#扮演偉大領袖毛主席，據說是所有內地影視明星的中國夢，馮小剛就免了吧，但王寶強還有點希望。<br><img src="http://ww1.sinaimg.cn/large/5937c055jw1ezevc5k3gvj20fv0m8q4d.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3925129366619566" target="freeweibo-mirror">二战后的日本比刚见过的新中国惨？哈哈哈哈！原po也就这智商了…</a>
 </h2>
 <p>二战后的日本比刚见过的新中国惨？哈哈哈哈！原po也就这智商了。//@纵横-邪月: 真个p。那帮人对毛的敬畏之心，乃至情感的复杂，从各种会议记载就能看出来。谁敢在那个时候谈什么无能、有罪？最后罪责都得让四人帮去担当。别忘了两个凡是和实践是检验真理的唯一标准是怎么出现的，传谣言前要有脑子。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3925126611247557" target="freeweibo-mirror">SPAM 也許是真的。</a>
 </h2>
@@ -107,6 +107,12 @@
 	<a href="https://freeweibo.com/weibo/3925119015086288" target="freeweibo-mirror">Hvhjfygtyjgj日韩电影，夫妻交友[馋嘴]黄色小视频…</a>
 </h2>
 <p>Hvhjfygtyjgj日韩电影，夫妻交友[馋嘴]黄色小视频秒拍，是精神的文明，做ai视频一直是很好但，115资源种子努力，wws就像拖拉机爬山坡那样轰轰烈烈papa的gif[馋嘴][馋嘴]做ai动态图GIF#性与爱的那些事##papapa姿势#好想被舔[爱你]<br><img src="http://ww4.sinaimg.cn/large/531b9858gw1ezfmssu2euj20f00qojsk.jpg"></p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3925115001727910" target="freeweibo-mirror">據說是陳云同志說的：建黨有份，建國有功，治國無能，文革有罪。</a>
+</h2>
+<p>據說是陳云同志說的：建黨有份，建國有功，治國無能，文革有罪。</p>
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3925051302370711" target="freeweibo-mirror">接下去国民更加聪明，文化程度更高，思想将会慢慢的更多独立话！…</a>
 </h2>
 <p>接下去国民更加聪明，文化程度更高，思想将会慢慢的更多独立话！[哈哈] //@北疆观点://@作家沙光:先公布个人财产更能服众。//@陶景洲:或者先解决食品安全问题…… //@何兵:请他先解决雾霾问题。<br><br>RE: 肺腑之言；权力一天比一天小。。。http://t.cn/R4cPKfQ</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3925049851630912" target="freeweibo-mirror">SPAM 大盘下跌，股票被套，找个小乐子，低调晒傻逼30分钟…</a>
-</h2>
-<p>SPAM 大盘下跌，股票被套，找个小乐子，低调晒傻逼30分钟[嘻嘻]【上证3650之上卖成空仓】踏空了-120点[哈哈]。<br><img src="http://ww3.sinaimg.cn/large/5ef5c0aejw1ezfeuxf78yj20jz02n74j.jpg"></p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
