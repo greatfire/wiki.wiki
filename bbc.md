@@ -21,7 +21,7 @@
 </h2>
 <p>BBC英国广播公司电视二台在1967年7月正式推出彩色电视节目，是欧洲最早的彩电节目。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_taiwan_concert_parties" target="bbc-mirror">特写：从“闪灵”演唱会看台湾新政党的冒起</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>这名29岁的德国男子和另外两名同伙把炸弹绑在一条僻静街道上的一台避孕套贩售机上，然后躲进汽车引爆炸弹。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_vichy_regime_achives" target="bbc-mirror">法国开放二战时期亲纳粹维希政府档案</a>
 </h2>
