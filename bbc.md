@@ -33,7 +33,7 @@
 </h2>
 <p>也门当地的医疗消息人士向BBC证实，“基地”组织头目本·拉登的前贴身保镖巴里（Nasser al-Bahri）死于一种长期疾病。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_psychiatrist_robert_spitzer_died" target="bbc-mirror">推动“ 同性恋除病化”精神病学家斯彼德辞世</a>
 </h2>
