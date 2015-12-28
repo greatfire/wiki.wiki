@@ -57,7 +57,7 @@
 </h2>
 <p>阿富汗和巴基斯坦周日就下月会见美国和中国政府官员达成一致。尽管当地武装冲突呈上升趋势，但官方希望此举能为重启与塔利班的和谈起到铺垫作用。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_iraq_ramadi" target="bbc-mirror">伊拉克军队声称已夺回拉马迪政府办公楼</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>《星球大战之原力觉醒》成为史上最快在全球票房赚到十亿美元的影片。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_tw_hong_hangzhou" target="bbc-mirror">洪秀柱在杭州与台商餐叙为国民党拉票</a>
 </h2>
