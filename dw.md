@@ -17,6 +17,57 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HUOS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">深圳光明新区原城管局长坠亡</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周日（2015.12.27）在深圳市南山区发生的坠楼事件经警方鉴定查明，死者身份为该市光明新区城管局原局长徐远安。警方排出了他杀的可能。深圳南山区公安局通过微博发布了上述消息。该条微博还写道，深圳市发生滑坡事故时，徐远安已调离光明新区城管局长的职位，但该区出事故的红坳受纳场却是他在任期间即2014年批准建立的。这条微博现已删除，官方对以上报道没有予以证实。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B7%B1%E5%9C%B3%E5%9E%AE%E5%A1%8C%E4%BA%8B%E6%95%854%E5%A4%A9%E5%89%8D%E7%9B%8A%E7%9B%B8%E9%BE%99%E6%9B%BE%E8%A2%AB%E8%A6%81%E6%B1%82%E5%81%9C%E5%B7%A5/a-18938300" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">深圳垮塌事故4天前，益相龙曾被要求停工</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>深圳市益相龙公司曾在发生垮塌事故前4天被要求停工。而早在多月前，就有专业咨询公司因为安全隐患而要求益相龙停止营业。 (24.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%BB%91%E5%9D%A1%E7%81%BE%E9%9A%BE%E9%A6%96%E5%90%8D%E5%B9%B8%E5%AD%98%E8%80%85%E8%8E%B7%E6%95%91-%E6%B6%89%E4%BA%8B%E4%BC%81%E4%B8%9A%E9%81%AD%E6%9F%A5/a-18935722" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">滑坡灾难：首名幸存者获救 涉事企业遭查</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国媒体报道称，在深圳滑坡灾难发生三天之后，救援人员成功营救一名幸存者，找到4名遇难者尸体。与此同时，涉及滑坡事件企业的一名副总被调查人员带走。 (23.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B7%B1%E5%9C%B3%E6%BB%91%E5%9D%A1%E4%BA%8B%E6%95%85%E8%AD%A6%E6%96%B9%E5%BC%80%E5%A7%8B%E8%B0%83%E6%9F%A5/a-18934125" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">深圳滑坡事故警方开始调查</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>深圳渣土滑坡严重事故发生两天后，找到幸存者的希望已经非常渺茫。周二早晨，救援人员发现一具遇难者遗体。有报道称，涉事公司一名副总被警方带走。 (22.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+网上可以查到的信息显示，徐远安现年52岁，2009年8月出任深圳市光明新区城管局局长。之前他在光明新区城市建设和管理办公室担任副主任。</p>
+<p>
+自杀事件发生的前两天即12月25日，中国国务院调查组认定，12月20日发生的垮塌事故不属于自然地质灾害，不是山体滑坡，而是生产安全事故。12月26日，深圳市委马兴瑞在全市领导干部会议上说，要无条件地配合调查组开展工作，不准遮遮掩掩，不准弄虚作假。中国最高检察院和广东省检察院组成了调查专案组，调查事故所涉职务犯罪。</p>
+<p>
+新华社报道指，须远安应是垮塌事故调查对象之一。该事故截止到目前已证实7人死亡，75人失联。</p>
+<p>
+刚刚过去的周日，中国山东省发生坍塌事故的平邑石膏矿董事长马丛波跳井死亡。美联社报道指出，虽然对忽视生产安全有着包括监禁在内的重罚措施，但企业为降低成本在管理和监督方面仍然漏洞百出，而这种情况又经常带来造成死亡后果的工伤事故。</p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HUND?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">喀布尔机场发生汽车炸弹袭击事件</a>
 </h2>
 <p>
@@ -713,40 +764,6 @@ rechts
 </div>
 <p>
 尼日利亚是非洲最大的天然气出产国。输气管道起火在该国并非罕见，一方面是这些管道维护状态不佳，另一方面还有一些犯罪分子偷取液化天然气在黑市上销售。2007年该国就曾发生过天然气管道爆炸事故，造成40人死亡。</p>
-</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HTeJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新疆一正厅级官员被调查</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据路透社报道，在中国执政的共产党中央纪律检查委员会和中央监察部周五（12月25日）宣布，因涉嫌"严重违纪",已开始对地处西陲的动荡地区新疆的"人民检察院"副检察长史少林实施"组织调查"。"严重违纪"通常意指腐败；"组织调查"则意味着当局开始严厉处置当事人。</p>
-<p>
-中纪委和监察部的通告未提供"组织调查"史少林的细节。路透社亦无法找到当事人出面澄清。</p>
-<p>
-史少林从2013年7月起任现职。此前，他曾供职于古丝绸之路名城-新疆维吾尔族重镇喀什干，并曾任新疆自治区监狱管理局第一政委。</p>
-<p>
-过去数年，新疆这个与中亚多国接壤的资源丰富的边陲地区曾一再发生穆斯林维族人和在中国占人口绝对多数的汉族人之间的暴力冲突。</p>
-<p>
-北京政府指控伊斯兰激进势力煽动骚乱；人权组织和流亡人士则认为，新疆问题的主要根源是北京采取包括军事在内的多种手段，压制当地维族人的宗教及文化。</p>
-<p>
-<b>原广州市委书记万庆良受贿案开庭</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18941887/17746755" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17746755_404,00.jpg" alt="Wan Qingliang" title="万庆良被指严重腐败"></a>
-<p>万庆良被指严重腐败</p>
-</div>
-<p>另据报道，华南大省广东原常委、原广州市委书记万庆良受贿案25日在广西南宁市中级人民法院开庭审理。万庆良被控受贿1亿1125万余元。新华社在报道中称，检方认为，万庆良利用职务之便，为他人谋取利益，非法索取、收受他人财物。中国媒体报道称，万庆良受审当庭痛哭流涕，称对不起党和人民。此外，他还揭发了他人重大犯罪行为。</p>
-<p>
-万庆良案成为北京当局反腐运动的最新大案之一。</p>
-<p>
-中国领导人习近平上台以来主持发动了一场雄心勃勃的旨在消除党内外根深蒂固的腐败现象的政治运动。他警告说，腐败问题已严重到了危及共产党执政合法性的程度。</p>
-
 </p>
 <p>
 	<small> ============== 3天前</small>
