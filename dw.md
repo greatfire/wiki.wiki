@@ -71,7 +71,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HUW7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">注册制落地 中国股市大跌</a>
 </h2>
@@ -396,7 +396,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HUND?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">喀布尔机场发生汽车炸弹袭击事件</a>
 </h2>
