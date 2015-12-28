@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_german_condom_robbery" target="bbc-mirror">德国男子爆炸抢劫避孕套贩售机被炸身亡</a>
+</h2>
+<p>这名29岁的德国男子和另外两名同伙把炸弹绑在一条僻静街道上的一台避孕套贩售机上，然后躲进汽车引爆炸弹。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_vichy_regime_achives" target="bbc-mirror">法国开放二战时期亲纳粹维希政府档案</a>
 </h2>
 <p>法国二战期间支持纳粹德国的维希傀儡政权警察和政府部门档案周一（12月28日）首次对外开放。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>被中国以煽动颠覆罪判刑的诺贝尔和平奖得主刘晓波在狱中度过60岁生日，一些活动人士透过社交媒体贺寿。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_ana_china_power_audit" target="bbc-mirror">BBC中国总编辑凯瑞：2015 中国的软硬实力清单</a>
 </h2>
@@ -39,7 +45,7 @@
 </h2>
 <p>日本与韩国就慰安妇议题达成历史性协议。日本将支付10亿日元赔偿金予韩国管理的受害者基金。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_bin_laden_bodyguard_died" target="bbc-mirror">本拉登前保镖巴里被证实死亡</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_us_storm_damage" target="bbc-mirror">美国南部遭极端天气袭击造成29人死亡</a>
 </h2>
 <p>在得克萨斯达拉斯市东北方邻近的加兰市，有8人死亡，其中5人所驾驶和乘坐的汽车被风吹下高速公路。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151227_uk_flooding" target="bbc-mirror">英国洪灾严重 当局增派救灾人员帮助疏散</a>
-</h2>
-<p>英格兰北部继续遭受洪灾，很多紧急救灾人员正在努力帮助约克郡的居民进行疏散。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
