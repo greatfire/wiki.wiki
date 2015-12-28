@@ -33,7 +33,7 @@
 </h2>
 <p>这名29岁的德国男子和另外两名同伙把炸弹绑在一条僻静街道上的一台避孕套贩售机上，然后躲进汽车引爆炸弹。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_vichy_regime_achives" target="bbc-mirror">法国开放二战时期亲纳粹维希政府档案</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>建立现代精神障碍分类，并将同性恋从精神病中除名的美国精神病学家罗伯特·斯彼德以83岁之龄辞世。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_japan_south_korea_comfort_women" target="bbc-mirror">日韩外长开展解决慰安妇问题会谈</a>
 </h2>
