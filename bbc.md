@@ -27,7 +27,7 @@
 </h2>
 <p>萨米·阿米穆尔是对巴塔克兰音乐厅发动攻击的三名武装分子中的一名，圣诞除夕被安葬在巴黎东北部塞纳圣但尼省的一处墓地。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_world_taliban_talks" target="bbc-mirror">阿富汗寄希望巴基斯坦重启塔利班谈判</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>在得克萨斯达拉斯市东北方邻近的加兰市，有8人死亡，其中5人所驾驶和乘坐的汽车被风吹下高速公路。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151227_uk_flooding" target="bbc-mirror">英国洪灾严重 当局增派救灾人员帮助疏散</a>
 </h2>
