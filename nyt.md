@@ -34,6 +34,18 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20151228/t28running-in-london/" target="nyt-mirror">在伦敦旅行时，去哪里跑步和健身？</a>
+</h2>
+<p>许多人在旅行期间仍不忘健身，拥有众多公园和景点的伦敦，似乎更应该跑上一段，同时欣赏沿途的风景。如果天气不佳，你还可以去文中提到的地方做瑜伽或者玩动感单车。                David Azia for The New York Times                一名跑步者沿伦敦南岸慢跑，经过国会大厦，远离城市的交通和拥挤的人行道。                许多人在旅行期间仍不忘健身，而在拥有众多公园和景点的伦敦，似乎更应该跑上五英里或十英里，同时欣赏沿途的风景，比如威斯敏斯特宫或圣保罗大教堂。这就是跑步健身的妙处，不是吗？随时随地都可以进行。不过在伦敦，跑步实际上没...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151228/t28iht-reyburn/" target="nyt-mirror">18世纪前绘画大师作品拍卖市场遇冷</a>
+</h2>
+<p>佳士得和苏富比近期的古典名画家作品拍卖会比五年前类似拍卖会的拍出价大幅下降。投资者难以找到期待的名画，鲜少出手，交易商对普通画作的要价令投资者难以接受。                Christie's                弗朗西斯科·丰泰巴索的《井边的丽贝卡和埃利泽》。                                    Sotheby’s                    约翰·康斯特布尔1824年风景画《水闸的1825年缩小版。                    伦敦——在20世纪70年代，英国喜剧演员汤米·库珀(Tommy Cooper)讲过这样一...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151228/c28china/" target="nyt-mirror">中国通过反恐法，批评者担忧政府滥用权力</a>
 </h2>
 <p>该法案草案中对恐怖主义的定义模糊，赋予政府更多的审查权力，并要求外国公司授权访问敏感的商业数据，引发巨大争议，遭到人权组织和奥巴马的公开批评。                Goh Chai Hin/Agence France-Presse — Getty Images                多国驻京领事馆提醒圣诞节前后提防危险后，北京三里屯提高警力，严加戒备。                北京——中国立法机构周日表决通过了《反恐怖主义法》，此前，该法的草案曾在国际社会引起争议，受到包括人权组织、商界会团以及奥巴马总统等国际舆论的批评。批评者说，该法律草案中使用了缺乏考虑地宽泛的恐怖...</p>
@@ -135,18 +147,6 @@
 <p>美英等多个驻华使馆周四发布警告称，圣诞节期间在北京三里屯商业区可能发生针对西方人的袭击，提醒在华西方人士“提高警惕”。北京发布黄色安全预警并增加警力戒备。                Ng Han Guan/Associated Press                周四，武警在北京三里屯地区守卫一个商场。美国和其他国家使馆警告在圣诞节期间针对西方人的可能袭击。                                    Bill Bishop/Twitter                    美国驻北京使馆发送的有关圣诞节期间三里屯一带可能有针对西方人的袭击的邮件。   ...</p>
 <p>
 	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151224/c24china/" target="nyt-mirror">深圳滑坡事故农民工损失惨重</a>
-</h2>
-<p>深圳80%的人口由外来打工者组成，他们也是周日滑坡事故最主要的受害群体。生存压力迫使他们背井离乡，如今却不得不面临死亡、失去亲人和失业的命运。                Jin Liangkuai/Xinhua, via Associated Press                中国深圳，一位幸存者于周三早间在滑坡现场被营救。                                    China Network, via Reuters                    深圳滑坡现场，这名黄衣女子的多位亲人在事故中失踪。                    中国深圳...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151224/c24china/" target="nyt-mirror">深圳滑坡事故背后的农民工之殇</a>
-</h2>
-<p>深圳80%的人口由外来打工者组成，他们也是周日滑坡事故最主要的受害群体。生存压力迫使他们背井离乡，如今却不得不面临死亡、失去亲人和失业的命运。                Jin Liangkuai/Xinhua, via Associated Press                中国深圳，一位幸存者于周三早间在滑坡现场被营救。                                    China Network, via Reuters                    深圳滑坡现场，这名黄衣女子的多位亲人在事故中失踪。                    中国深圳...</p>
-<p>
-	<small> ============== 5天前</small>
 </p>
 <table>
     <tr>
