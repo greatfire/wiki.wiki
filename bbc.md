@@ -59,6 +59,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_south_china_sea_philippines" target="bbc-mirror">中国“强烈不满”菲律宾青年登上中业岛</a>
+</h2>
+<p>大约50名菲律宾青年周六登上南海中业岛（菲律宾称为帕加萨岛）宣誓主权，中国表示强烈不满。</p>
+<p>
+	<small> ============== 8小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_taiwan_china_tsai_ing_wen" target="bbc-mirror">中共《环球时报》：要坚决让蔡英文向“九二共识”靠近</a>
 </h2>
 <p>中共《环球时报》对台湾总统候选人电视辩论会发表评论说，中国要坚决让民进党的蔡英文向“九二共识”靠近。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_china_two_children" target="bbc-mirror">中国通过计生法修正案：提倡生育两个子女</a>
 </h2>
 <p>中国人大常委会通过修改计生法决定，不再提倡晚婚晚育，但没有涉及有关“代孕”的条款。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151227_taiwan_debate" target="bbc-mirror">台湾总统候选人辩论 “英伦”交锋成焦点</a>
-</h2>
-<p>台湾总统候选人首场电视辩论会周日（27日）举行，主要反对党民进党的蔡英文与执政国民党的朱立伦多次互相攻击对方，火药味浓。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
