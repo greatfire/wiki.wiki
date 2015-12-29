@@ -54,13 +54,13 @@
 </h2>
 <p>SPAM  //@记者钱莽墩:话在理 //@四川罗天:嗯，也许是真的～</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3925167518406613" target="freeweibo-mirror">SPAM //@当律师的陈刚: //@记者钱莽墩:话在理 /…</a>
 </h2>
 <p>SPAM //@当律师的陈刚: //@记者钱莽墩:话在理 //@四川罗天:嗯，也许是真的～</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3925167509809776" target="freeweibo-mirror">SPAM //@刘文华律师: //@记者钱莽墩:话在理 //…</a>
 </h2>
