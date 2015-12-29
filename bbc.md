@@ -39,7 +39,7 @@
 </h2>
 <p>拉赫曼在妻子萨娜·汗的资助下，在家中储存了足以制造一枚大型炸弹的化学药品，而且拍摄了自己引爆一个小型爆炸装置的视频。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_china_onebeltoneroad" target="bbc-mirror">中国：一带一路不是地缘政治工具</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>长期在南海保持“中立”的雅加达，为防范可能与中国发生“主权争执”，加强离岛军备。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151229_coc_battery_factory" target="bbc-mirror">大家谈中国：电池企业真的没有污染吗？</a>
 </h2>
