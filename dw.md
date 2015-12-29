@@ -157,7 +157,7 @@ IBM"绿色地平线（Green Horizons）"项目负责人加蒙斯（Brad Gammons�
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HUs1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">在“和平”国家遇害的记者</a>
 </h2>
