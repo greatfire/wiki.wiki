@@ -45,7 +45,7 @@
 </h2>
 <p>国际油价近年来大幅下滑，从2012年3月的每桶125美元下跌到目前的每桶37.18美元。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_rome_milan_smog" target="bbc-mirror">意大利罗马和米兰因雾霾限制机动车使用</a>
 </h2>
