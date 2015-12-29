@@ -83,7 +83,7 @@
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HVfg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币对美元汇率创新低</a>
 </h2>
@@ -386,7 +386,7 @@ IBM"绿色地平线（Green Horizons）"项目负责人加蒙斯（Brad Gammons�
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HUSR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日韩外长就"慰安妇" 难题达成协议</a>
 </h2>

@@ -33,7 +33,7 @@
 </h2>
 <p>欧洲田径联合会主席汉森说，由于对兴奋剂问题的调查，俄罗斯不大可能在明年里约热内卢奥运会之前返回国际田径比赛。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151229_london_attack_plot_trial" target="bbc-mirror">法庭认定一对英国夫妇策划攻击伦敦目标</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>英格兰北部多城近日遭遇洪泛；气象部门预警代号为“法兰克”的风暴将带来更多降雨。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_olmert_sentenced" target="bbc-mirror">以前总理奥尔默特获减刑至18个月</a>
 </h2>
