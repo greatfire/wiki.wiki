@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151229/c29chinafilm/" target="nyt-mirror">电影《悲兮魔兽》穿越内蒙古煤矿的黑雾</a>
+</h2>
+<p>电影人赵亮的新作聚焦内蒙古煤矿产业给环境和健康造成的触目惊心的伤害。电影借用《神曲》的构思，导演在矿工向导的带领下游历地狱般的矿坑，然后回到虚假的天堂。                Courtesy of Zhao Liang                在赵亮的电影《悲兮魔兽》中，字幕使用了从但丁《神曲》中提取的文字。一位矿工扮演一个类似向导维吉尔的角色，背着一面镜子，吸引着观众的注意力。                                    Courtesy of Zhao Liang                    赵亮                     ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151229/c29iht-chinakorea/" target="nyt-mirror">中国足球去韩国挖人：打不赢就买过来</a>
 </h2>
 <p>韩国K联赛是亚洲最成功的足球联赛，韩国球队却面临人才流失的威胁：富有的中国俱乐部出手阔绰，大批王牌球员被挖角至中超。但也有业内人士认为K联赛会因此受益。                Kiyoshi Ota/European Pressphoto Agency                广州恒大队的防守球员金英权（右）本月参加国际足联世俱杯赛。他是2014年韩国世界杯队的首发队员，被认为有望转会到顶级欧洲联赛。                韩国首尔——韩国足球联赛是亚洲最成功的联赛，旗下各俱乐部总共赢得过十个洲际冠军，比其他任何国家多出五个以上。不过他们上回夺魁是2012年的事了，而如今...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151209/c08iht-green-scooter/" target="nyt-mirror">台湾打造机车界的“特斯拉”</a>
 </h2>
 <p>台湾新创公司Gogoro研发全电力转动系统的电动车，设置电池交换网，以求减少机车废气污染。该公司也在探索进入能源服务的可能性。台北政府积极鼓励民众购买电动机车。                Sean Marc Lee for The New York Times                台湾台北的早高峰。在这里，机车是人们首选的交通工具。                                    Sean Marc Lee for The New York Times                    Gogoro首席执行官陆学森表示，截至11月末，该公司的机车在台北电...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151130/c30indo-islam/" target="nyt-mirror">印尼穆斯林对ISIS教义宣战</a>
-</h2>
-<p>一场伊斯兰教内部的意识形态战争正在打响。战斗的一方是伊斯兰国代表的极端主义，另一方则是印度尼西亚的穆斯林群体。他们努力用宽容和普世价值去诠释伊斯兰教。                Nyimas Laula/Reuters                斋月期间，穆斯林在雅加达的一座清真寺祷告。该国拥有世界上最多的穆斯林人口。                                    LibForAll Foundation and the International Institute of Quranic Studies                    印尼伊联的精神领袖...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
