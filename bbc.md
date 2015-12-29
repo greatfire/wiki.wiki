@@ -27,7 +27,7 @@
 </h2>
 <p>日韩两国就双方解决慰安妇问题达成了共识,但此次协议并未包括中方，对此中国大陆网友表“失望”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151229_ana_huaxia_bank_purchanse" target="bbc-mirror">观察：德银转售华夏股份　中国险资收购目标指向银行</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>据信在极端天气席卷美国南部和西部后，在过去五天里已经有至少43人遇难。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_taiwan_concert_parties" target="bbc-mirror">特写：从“闪灵”演唱会看台湾新政党的冒起</a>
 </h2>
 <p>12月26日，近两万名台湾人聚集在台北“中正纪念堂”，一起替台湾政治及摇滚史上首场“金属造势演唱会”呐喊。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_world_iraq_ramadi_recapture" target="bbc-mirror">伊拉克宣布从IS手中“解放”拉马迪</a>
 </h2>
