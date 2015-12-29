@@ -127,7 +127,7 @@
 来自中国的企业损失惨重，主要归咎于2015年下半年该国股市大跌。排名最靠前的是中国工商银行，位居第11。这也是100强中排名最靠前的美国以外的企业。此外，原油企业也纷纷下滑，原油价格低迷是原因所在。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HVMH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国雾霾频发  外国科技巨头忙捞金</a>
 </h2>
@@ -224,7 +224,7 @@ IBM"绿色地平线（Green Horizons）"项目负责人加蒙斯（Brad Gammons�
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HUs6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟驻华商会仍对反恐法感到忧虑</a>
 </h2>
