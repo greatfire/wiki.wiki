@@ -69,7 +69,7 @@
 </h2>
 <p>法国二战期间支持纳粹德国的维希傀儡政权警察和政府部门档案周一（12月28日）首次对外开放。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_liu_xiaobo_birthday" target="bbc-mirror">中国异议人士刘晓波狱中度过60岁生日</a>
 </h2>
