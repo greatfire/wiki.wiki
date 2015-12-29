@@ -87,13 +87,13 @@
 </h2>
 <p>日韩两国就双方解决慰安妇问题达成了共识,但此次协议并未包括中方，对此中国大陆网友表“失望”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151229_comfort_women_china_reaction" target="bbc-mirror">日解决慰安妇问题诚意　中国：拭目以待</a>
 </h2>
 <p>日本与韩国就双方解决慰安妇问题达成共识后，中国外交部称将对日方之诚意“拭目以待”</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151229_ana_huaxia_bank_purchanse" target="bbc-mirror">观察：德银转售华夏股份　中国险资收购目标指向银行</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>播出迈入第四年的中世纪奇幻剧集《权力的游戏》登上“被盗版最多次”排行榜第一名。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151228_scotland_tv_sets" target="bbc-mirror">苏格兰仍有数百户人家只收看黑白电视</a>
 </h2>
