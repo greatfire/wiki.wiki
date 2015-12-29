@@ -294,7 +294,7 @@ IBM"绿色地平线（Green Horizons）"项目负责人加蒙斯（Brad Gammons�
 报告还指出，2015年有54名记者被劫持，其中26人在叙利亚被劫持。此外，153名记者系狱，其中23人在中国，22人在埃及。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HUiS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">罗马、米兰采取措施抗霾</a>
 </h2>
