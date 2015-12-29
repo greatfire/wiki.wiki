@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_olmert_sentenced" target="bbc-mirror">以前总理奥尔默特获减刑至18个月</a>
+</h2>
+<p>以色列前总理奥尔默特受贿罪所判刑期获减至18个月。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151229_hongkong_politics" target="bbc-mirror">香港江湖人士“上海仔”扬言爆料　记者会临时取消</a>
 </h2>
 <p>人称“上海仔”的香港江湖人士郭永鸿召开记者会，扬言要透露2012年特首选举内情，但记者会被突然取消。</p>
@@ -32,6 +38,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_cuba_china_flight" target="bbc-mirror">哈瓦那首航提升中国在拉丁美洲曝光度</a>
 </h2>
 <p>2003年中国宣布将古巴列入首个拉美旅游目的地。2014年中国是古巴成长最快的游客来源国。中国直飞加勒比首条航线的开通后连接加勒比诸岛间，有望带动中国游客潮。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_australia_minister_hk_resign" target="bbc-mirror">澳大利亚两部长涉丑闻同日辞职</a>
+</h2>
+<p>澳大利亚两名部长辞职：一人被指在香港对女下属有“不当行为”，另一人被指泄密。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -75,7 +87,7 @@
 </h2>
 <p>德意志银行等计划向中国财保出售华夏银行257亿元人民币股份，引起资本市场关注中国保险资金动向。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151229_game_of_thrones_pirated" target="bbc-mirror">《权力的游戏》成2015年“被盗版最多次”影视作品</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_world_north_korea_spy_files" target="bbc-mirror">专家称朝鲜电脑操作系统内置间谍软件</a>
 </h2>
 <p>两位德国研究人员在首次深入分析了朝鲜国内计算机操作系统后发现，操作系统中内置的间谍工具能在电脑处于离线状态下，跟踪到电脑处理过的具体文件。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_german_condom_robbery" target="bbc-mirror">德国男子爆炸抢劫避孕套贩售机被炸身亡</a>
-</h2>
-<p>这名29岁的德国男子和另外两名同伙把炸弹绑在一条僻静街道上的一台避孕套贩售机上，然后躲进汽车引爆炸弹。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_vichy_regime_achives" target="bbc-mirror">法国开放二战时期亲纳粹维希政府档案</a>
-</h2>
-<p>法国二战期间支持纳粹德国的维希傀儡政权警察和政府部门档案周一（12月28日）首次对外开放。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
