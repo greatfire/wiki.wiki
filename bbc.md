@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_pakistan_bombing" target="bbc-mirror">巴基斯坦西北部炸弹攻击至少22人死亡</a>
+</h2>
+<p>一个在2014年从巴基斯坦塔利班分离出来的名叫“贾马特阿赫拉尔”的组织声称发动了这次攻击。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/12/151229_hkreview_2015_political_reflection" target="bbc-mirror">香港观察：2015香港政治忧患的反思</a>
 </h2>
 <p>2015 年没有占中运动带来的轰烈，但是，示威、抵抗、不合作进入了不同的小区，也冲击着一个个的议题，令香港呈现连串的震荡，政治前景不容乐观。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>电池企业没有污染，比皮蛋更安全，这是典型的愚弄公众的智商。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151229_uk_north_floods" target="bbc-mirror">英北泽国：“法兰克”将加重灾情</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>比利时警方拘捕了两名据信计划在除夕袭击布鲁塞尔的嫌犯。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_cuba_china_flight" target="bbc-mirror">哈瓦那首航提升中国在拉丁美洲曝光度</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151228_scotland_tv_sets" target="bbc-mirror">苏格兰仍有数百户人家只收看黑白电视</a>
 </h2>
 <p>BBC英国广播公司电视二台在1967年7月正式推出彩色电视节目，是欧洲最早的彩电节目。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_us_storm_death" target="bbc-mirror">美国圣诞极端天气造成数十人遇难</a>
-</h2>
-<p>据信在极端天气席卷美国南部和西部后，在过去五天里已经有至少43人遇难。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
