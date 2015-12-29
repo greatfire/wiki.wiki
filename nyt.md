@@ -56,7 +56,7 @@
 </h2>
 <p>在月球表面发现的这种新型玄武岩富含钛铁矿，月球上的其他岩石中也曾发现过这种矿物质。“嫦娥5号”预定于2017年登月，有望将月球土壤样本和岩石带回地球。                CCTV/Agence France-Presse — Getty Images                嫦娥3号探测着陆器在2013年12月拍摄的“玉兔”号月球车。图片截自CCTV的视频。                《自然通讯》(Nature Communications)的一篇报道称，月球表面上发现了一种新型的玄武岩。这种岩石中富含一种称为钛铁矿的黑色矿物，其中所含的氧化铁钛比例很高，月球上的其他岩石...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151229/c29chinafilm/" target="nyt-mirror">电影《悲兮魔兽》穿越内蒙古煤矿的黑雾</a>
 </h2>
