@@ -44,13 +44,13 @@
 </h2>
 <p>今年瑞典消费付款只有五分之一是现金支付，移动应用和卡片支付成为主流，很多银行已不再接受或分发现金。但批评者也担忧随之而来的电子欺诈犯罪和侵犯隐私的威胁。                Linus Sundahl-Djerf for The New York Times                瑞典流行乐队Abba前成员比约恩·奥瓦尔斯在斯德哥尔摩的一个小亭子旁买报纸和苏打水。无论花费额度多小，他都不会用现金。                                    Linus Sundahl-Djerf for The New York Times             ...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20151228/t28district/" target="nyt-mirror">拒绝亚裔“学霸”？白人家长反击中式虎妈</a>
 </h2>
 <p>美国中学生学业压力是否太大，影响身心健康？这个问题引发了一场全国大辩论。白人家长往往担心孩子负担太重，不利于全面发展；亚裔家长则支持增加课业难度和竞争性。                Mark Makela for The New York Times                新泽西州西温莎市的格罗夫尔中学本月召开的校董会挤满了人。这个学区正在就学生所承受的压力展开大讨论，而讨论的分歧双方往往分属两个种族阵营。                                    Mark Makela for The New York Times                   ...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151229/c29obs-moon/" target="nyt-mirror">“嫦娥三号”在月球发现新型岩石</a>
 </h2>

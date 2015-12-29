@@ -17,11 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/12/151229_hkreview_2015_political_reflection" target="bbc-mirror">香港观察：2015香港政治忧患的反思</a>
+</h2>
+<p>2015 年没有占中运动带来的轰烈，但是，示威、抵抗、不合作进入了不同的小区，也冲击着一个个的议题，令香港呈现连串的震荡，政治前景不容乐观。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_scs_indonesia_china_defence" target="bbc-mirror">印尼加强南海军备 防患与中国争端</a>
+</h2>
+<p>长期在南海保持“中立”的雅加达，为防范可能与中国发生“主权争执”，加强离岛军备。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151229_coc_battery_factory" target="bbc-mirror">大家谈中国：电池企业真的没有污染吗？</a>
+</h2>
+<p>电池企业没有污染，比皮蛋更安全，这是典型的愚弄公众的智商。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151229_uk_north_floods" target="bbc-mirror">英北泽国：“法兰克”将加重灾情</a>
 </h2>
 <p>英格兰北部多城近日遭遇洪泛；气象部门预警代号为“法兰克”的风暴将带来更多降雨。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_olmert_sentenced" target="bbc-mirror">以前总理奥尔默特获减刑至18个月</a>
 </h2>
@@ -51,7 +69,7 @@
 </h2>
 <p>澳大利亚两名部长辞职：一人被指在香港对女下属有“不当行为”，另一人被指泄密。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151229_taiwan_palace_museum_south" target="bbc-mirror">台湾故宫南院展出成龙捐赠“兽首”仿制品引发争议</a>
 </h2>
@@ -69,7 +87,7 @@
 </h2>
 <p>香港交易所文件证实，中国前首富李河君抛售旗下汉能薄膜发电股份，每股均价仅0.18元人民币。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151229_comfort_women_taiwan_reaction" target="bbc-mirror">“日本愿意考虑台湾慰安妇问题”</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_us_storm_death" target="bbc-mirror">美国圣诞极端天气造成数十人遇难</a>
 </h2>
 <p>据信在极端天气席卷美国南部和西部后，在过去五天里已经有至少43人遇难。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_taiwan_concert_parties" target="bbc-mirror">特写：从“闪灵”演唱会看台湾新政党的冒起</a>
-</h2>
-<p>12月26日，近两万名台湾人聚集在台北“中正纪念堂”，一起替台湾政治及摇滚史上首场“金属造势演唱会”呐喊。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_world_iraq_ramadi_recapture" target="bbc-mirror">伊拉克宣布从IS手中“解放”拉马迪</a>
-</h2>
-<p>伊拉克军方宣布，他们已经“解放”了此前被“伊斯兰国”（IS）夺走的城市拉马迪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_saudi_deficit" target="bbc-mirror">国际油价下滑导致沙特出现高额财政赤字</a>
-</h2>
-<p>国际油价近年来大幅下滑，从2012年3月的每桶125美元下跌到目前的每桶37.18美元。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
