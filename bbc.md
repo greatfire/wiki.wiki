@@ -33,7 +33,7 @@
 </h2>
 <p>长期在南海保持“中立”的雅加达，为防范可能与中国发生“主权争执”，加强离岛军备。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151229_coc_battery_factory" target="bbc-mirror">大家谈中国：电池企业真的没有污染吗？</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>2003年中国宣布将古巴列入首个拉美旅游目的地。2014年中国是古巴成长最快的游客来源国。中国直飞加勒比首条航线的开通后连接加勒比诸岛间，有望带动中国游客潮。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_australia_minister_hk_resign" target="bbc-mirror">澳大利亚两部长涉丑闻同日辞职</a>
 </h2>
