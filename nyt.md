@@ -76,6 +76,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151229/c29turkey/" target="nyt-mirror">叙利亚记者在土耳其遭暗杀，曾拍摄反ISIS纪录片</a>
+</h2>
+<p>叙利亚记者纳吉·杰夫在土耳其边境城市遇害，他曾记录过ISIS的暴行，并培训了大量公民记者。他和家人原定于本周一飞往法国，寻求庇护。土耳其当局开始调查该案。                Agence France-Presse — Getty Images                周一，人们悼念在土耳其加济安泰普遇害的记者和电影人纳吉·杰夫。他和家人原计划在这一天飞往法国，寻求庇护。                                    Agence France-Presse — Getty Images                    人们在杰夫的葬礼中举着他的...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151228/c28space/" target="nyt-mirror">太空来电闹乌龙，宇航员拨错号问“是地球吗”</a>
 </h2>
 <p>英国宇航员皮克在平安夜给家里打电话时拨错了号码，问“你好，是地球吗？”他随后在Twitter向接到电话的女士道歉。空间站距地面约400公里，可通过无线电通话。                Pool photo by Maxim Shipenkov                12月15日，欧洲航天局宇航员蒂莫西·皮克准备登上前往国际空间站的航天器。                尽管他有一身本事，可还是弄错了号码。前英国陆军航空队(British Army Air Corps)军官蒂莫西·皮克(Timothy Peake)目前是欧洲航天局(European Space Agency)驻国际...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151228/c28cashless/" target="nyt-mirror">在瑞典，迅速迈向无现金的未来</a>
 </h2>
 <p>今年瑞典消费付款只有五分之一是现金支付，移动应用和卡片支付成为主流，很多银行已不再接受或分发现金。但批评者也担忧随之而来的电子欺诈犯罪和侵犯隐私的威胁。                Linus Sundahl-Djerf for The New York Times                瑞典流行乐队Abba前成员比约恩·奥瓦尔斯在斯德哥尔摩的一个小亭子旁买报纸和苏打水。无论花费额度多小，他都不会用现金。                                    Linus Sundahl-Djerf for The New York Times             ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151228/c28heng/" target="nyt-mirror">中国发展中的“优先顺序”（漫画）</a>
-</h2>
-<p>中国只顾经济增长、不顾安全标准的粗放型发展模式带来一个又一个“经济奇迹”。但与之相伴的，是令人担忧的安全隐患。                Heng                                中国对安全标准的漠视导致了深圳滑坡等致命事故，也为其经济发展的成功模式带来污点。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
