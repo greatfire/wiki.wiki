@@ -45,7 +45,7 @@
 </h2>
 <p>伊拉克军方宣布重夺拉马迪（Ramadi）控制权后，外长贾法里称将把“伊斯兰国”武装驱除出境。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151229_hanergy_share_sales" target="bbc-mirror">前中国首富李河君超低价转让汉能股份</a>
 </h2>
