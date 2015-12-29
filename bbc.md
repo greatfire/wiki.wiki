@@ -51,7 +51,7 @@
 </h2>
 <p>以色列前总理奥尔默特受贿罪所判刑期获减至18个月。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151229_hongkong_politics" target="bbc-mirror">香港江湖人士“上海仔”扬言爆料　记者会临时取消</a>
 </h2>
