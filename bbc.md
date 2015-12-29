@@ -33,7 +33,7 @@
 </h2>
 <p>据信在极端天气席卷美国南部和西部后，在过去五天里已经有至少43人遇难。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_taiwan_concert_parties" target="bbc-mirror">特写：从“闪灵”演唱会看台湾新政党的冒起</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>两位德国研究人员在首次深入分析了朝鲜国内计算机操作系统后发现，操作系统中内置的间谍工具能在电脑处于离线状态下，跟踪到电脑处理过的具体文件。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_german_condom_robbery" target="bbc-mirror">德国男子爆炸抢劫避孕套贩售机被炸身亡</a>
 </h2>
