@@ -76,6 +76,18 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151123/c23hongkong/" target="nyt-mirror">郊野香港，野牛与人和谐共处</a>
+</h2>
+<p>香港除了钢筋水泥的丛林，也有自然野趣的一面。水牛、猴子、蟒蛇等野生动物不时进入人类的生活。动物保护机构帮助调解，但担忧来自大陆偷牛贼的威胁。                Lam Yik Fei for The New York Times                上周，在香港街头的一头牛。香港生活着逾1000头野生牛，此外还有猴子、蟒蛇等其他动物。                                    Lam Yik Fei for The New York Times                    香港西贡的牛只，拍摄于上周。很多牛待在香港的郊野公园深处，但也...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151026/c26lugu/" target="nyt-mirror">泸沽湖女儿国，中国最后的母系社会</a>
+</h2>
+<p>成千上万的游客来云南泸沽湖旅游。母系社会的传统让当地摩梭文化对他们而言颇具吸引力。但随着与外界文明的交流互动，摩梭人也开始考虑结婚。                Adam Dean for The New York Times                一名摩梭男子在泸沽湖畔的洛水村打鱼。                中国泸沽湖——一名身穿白衬衫、黑裤子和红腰带的年轻男子突然沿着木屋侧面爬上去，从二层的花格窗跃入房间。“摩梭男人就是这样爬进女人的‘花房’，”可木（音）对游客解释称。这名得意洋洋的情郎把头伸出花房的窗外，挥舞着帽子。“花房”即为女性的私人卧室。洛水村位于中国西南部的泸沽湖...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151210/c10glaciers/" target="nyt-mirror">中国冰川持续消融，危及水源供应</a>
 </h2>
 <p>官方报告称60年代以来中国各地冰川表面积减少超10%；冰川所在地区洪水、山体滑坡等灾害频发。冰川消融威胁中国及亚洲水源供应，各国或为争夺水资源产生争端。                Adam Dean for The New York Times                2005到2014年间，中国较大的梦柯冰川年平均退缩速度是54英尺。1993到2005年间，其退缩速度是一年26英尺。                                    Adam Dean for The New York Times                    甘肃石包城乡，66岁的赵廷...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151228/c28bollywood/" target="nyt-mirror">谁能撼动印度人免费看视频的习惯？</a>
 </h2>
 <p>Netflix、亚马逊和21世纪福克斯纷纷打进印度市场，致力于向印度人销售网络视频。但印度人就是不习惯为内容付费。网速和在线支付手段的限制也成为瓶颈。                Asmita Parelkar for The New York Times                瑜伽老师阿帕拉吉塔·贾姆瓦尔在拍摄一个教学视频。                                                        从YouTube截取的视频截图。Youtube在印度的在线视频市场占主导地位。                                    ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20151228/t28district/" target="nyt-mirror">美国学校减负，白人支持亚裔反对</a>
-</h2>
-<p>美国中学生学业压力是否太大，影响身心健康？这个问题引发了一场全国大辩论。白人家长往往担心孩子负担太重，不利于全面发展；亚裔家长则支持增加课业难度和竞争性。                Mark Makela for The New York Times                新泽西州西温莎市的格罗夫尔中学本月召开的校董会挤满了人。这个学区正在就学生所承受的压力展开大讨论，而讨论的分歧双方往往分属两个种族阵营。                                    Mark Makela for The New York Times                   ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151228/c28vichy/" target="nyt-mirror">维希渴望摆脱法国傀儡政权的历史烙印</a>
-</h2>
-<p>法国的维希是一座历史名城，同时也在努力成为一个国际大都市。但人们关于维希的记忆，仍然定格在二战法国傀儡政府的时代。维希一直努力改变自己的形象。                Dmitry Kostyukov for The New York Times                法国维希市中心。该城希望强调它过去是国际化都市，欧洲贵族和美国百万富翁曾经纷纷前来这里度假。                                    Dmitry Kostyukov for The New York Times                    维希的一间咖啡厅。法国傀儡政府在二...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
