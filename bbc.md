@@ -39,7 +39,7 @@
 </h2>
 <p>比利时警方拘捕了两名据信计划在除夕袭击布鲁塞尔的嫌犯。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_cuba_china_flight" target="bbc-mirror">哈瓦那首航提升中国在拉丁美洲曝光度</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>播出迈入第四年的中世纪奇幻剧集《权力的游戏》登上“被盗版最多次”排行榜第一名。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151228_scotland_tv_sets" target="bbc-mirror">苏格兰仍有数百户人家只收看黑白电视</a>
 </h2>
