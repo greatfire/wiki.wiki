@@ -76,6 +76,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151229/c29iraq/" target="nyt-mirror">ISIS连续遇挫，伊拉克军队收复重镇拉马迪</a>
+</h2>
+<p>拉马迪是伊拉克西部人口最多的城市，已被伊斯兰国占领7个月。ISIS目前已经丧失了去年夺取的伊拉克领土的40%，伊政府的下一个目标是夺回摩苏尔。                Ahmad Al-Rubaye/Agence France-Presse — Getty Images                周一，伊拉克政府军收复拉马迪后，安巴尔省警察总部外的士兵们。                                    European Pressphoto Agency                    伊拉克军队在拉马迪市中心攻破了由ISIS从5月开始占领的政府大楼。周...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151229/c29turkey/" target="nyt-mirror">叙利亚记者在土耳其遭暗杀，曾拍摄反ISIS纪录片</a>
 </h2>
 <p>叙利亚记者纳吉·杰夫在土耳其边境城市遇害，他曾记录过ISIS的暴行，并培训了大量公民记者。他和家人原定于本周一飞往法国，寻求庇护。土耳其当局开始调查该案。                Agence France-Presse — Getty Images                周一，人们悼念在土耳其加济安泰普遇害的记者和电影人纳吉·杰夫。他和家人原计划在这一天飞往法国，寻求庇护。                                    Agence France-Presse — Getty Images                    人们在杰夫的葬礼中举着他的...</p>
@@ -141,12 +147,6 @@
 <p>面对强大的国家机器的威胁，如果所有人都像庭审期间浦志强的支持者那样，拿出足够的勇气，喊出自己的想法，我们最终会迫使他们改变。                Dadu Shin                                柏林——2011年4月，一群中国便衣警察将我在北京机场绑架，然后把我带到一个秘密地点拘留了81天。虽然在关押期间，大多数审问都集中在我的政治活动上，但被释放之后，政府却捏造说我的公司偷税漏税，要求我交清240万美元的税款和罚金。我问他们为什么这样指控我，一名官员说，“不罚你，你也不会消停。”为了澄清事实，争取公正，我决定上诉。由于案子的敏感性很高，我联系了浦志...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151228/c28cashless/" target="nyt-mirror">在瑞典，迅速迈向无现金的未来</a>
-</h2>
-<p>今年瑞典消费付款只有五分之一是现金支付，移动应用和卡片支付成为主流，很多银行已不再接受或分发现金。但批评者也担忧随之而来的电子欺诈犯罪和侵犯隐私的威胁。                Linus Sundahl-Djerf for The New York Times                瑞典流行乐队Abba前成员比约恩·奥瓦尔斯在斯德哥尔摩的一个小亭子旁买报纸和苏打水。无论花费额度多小，他都不会用现金。                                    Linus Sundahl-Djerf for The New York Times             ...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
