@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_china_onebeltoneroad" target="bbc-mirror">中国：一带一路不是地缘政治工具</a>
+</h2>
+<p>中国外交部发言人针对外媒称“一带一路战略正引发地缘政治紧张”的评论做出反驳。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_pakistan_bombing" target="bbc-mirror">巴基斯坦西北部炸弹攻击至少22人死亡</a>
 </h2>
 <p>一个在2014年从巴基斯坦塔利班分离出来的名叫“贾马特阿赫拉尔”的组织声称发动了这次攻击。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151229_game_of_thrones_pirated" target="bbc-mirror">《权力的游戏》成2015年“被盗版最多次”影视作品</a>
 </h2>
 <p>播出迈入第四年的中世纪奇幻剧集《权力的游戏》登上“被盗版最多次”排行榜第一名。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151228_scotland_tv_sets" target="bbc-mirror">苏格兰仍有数百户人家只收看黑白电视</a>
-</h2>
-<p>BBC英国广播公司电视二台在1967年7月正式推出彩色电视节目，是欧洲最早的彩电节目。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
