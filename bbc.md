@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151229_uk_north_floods" target="bbc-mirror">英北泽国：“法兰克”将加重灾情</a>
+</h2>
+<p>英格兰北部多城近日遭遇洪泛；气象部门预警代号为“法兰克”的风暴将带来更多降雨。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_olmert_sentenced" target="bbc-mirror">以前总理奥尔默特获减刑至18个月</a>
 </h2>
 <p>以色列前总理奥尔默特受贿罪所判刑期获减至18个月。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>2003年中国宣布将古巴列入首个拉美旅游目的地。2014年中国是古巴成长最快的游客来源国。中国直飞加勒比首条航线的开通后连接加勒比诸岛间，有望带动中国游客潮。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_australia_minister_hk_resign" target="bbc-mirror">澳大利亚两部长涉丑闻同日辞职</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_saudi_deficit" target="bbc-mirror">国际油价下滑导致沙特出现高额财政赤字</a>
 </h2>
 <p>国际油价近年来大幅下滑，从2012年3月的每桶125美元下跌到目前的每桶37.18美元。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_rome_milan_smog" target="bbc-mirror">意大利罗马和米兰因雾霾限制机动车使用</a>
-</h2>
-<p>米兰在未来三天每天禁止使用汽车和摩托车6个小时，罗马在星期一禁止单牌照号码汽车行驶9个小时，并在星期二对双号汽车做出同样的限制。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
