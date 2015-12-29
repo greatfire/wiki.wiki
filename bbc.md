@@ -45,7 +45,7 @@
 </h2>
 <p>伊拉克军方宣布，他们已经“解放”了此前被“伊斯兰国”（IS）夺走的城市拉马迪。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_saudi_deficit" target="bbc-mirror">国际油价下滑导致沙特出现高额财政赤字</a>
 </h2>

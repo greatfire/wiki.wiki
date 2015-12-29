@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151228/c28cashless/" target="nyt-mirror">瑞典迈向无现金的未来</a>
+</h2>
+<p>今年瑞典消费付款只有五分之一是现金支付，移动应用和卡片支付成为主流，很多银行已不再接受或分发现金。但批评者也担忧随之而来的电子欺诈犯罪和侵犯隐私的威胁。                Linus Sundahl-Djerf for The New York Times                瑞典流行乐队Abba前成员比约恩·奥瓦尔斯在斯德哥尔摩的一个小亭子旁买报纸和苏打水。无论花费额度多小，他都不会用现金。                                    Linus Sundahl-Djerf for The New York Times             ...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20151228/t28district/" target="nyt-mirror">拒绝亚裔“学霸”？白人家长反击中式虎妈</a>
 </h2>
 <p>美国中学生学业压力是否太大，影响身心健康？这个问题引发了一场全国大辩论。白人家长往往担心孩子负担太重，不利于全面发展；亚裔家长则支持增加课业难度和竞争性。                Mark Makela for The New York Times                新泽西州西温莎市的格罗夫尔中学本月召开的校董会挤满了人。这个学区正在就学生所承受的压力展开大讨论，而讨论的分歧双方往往分属两个种族阵营。                                    Mark Makela for The New York Times                   ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/design/20151227/t27iht-chan07/" target="nyt-mirror">世上最昂贵钻石项链背后的设计师</a>
 </h2>
 <p>香港珠宝设计师陈世英九月发布了世界上最昂贵的钻石项链，估价2亿美元。这位大陆移民曾以做塑料花为生，身为世界顶级亚裔珠宝设计师，他只把作品卖给自己喜欢的客户。                    Billy H.C. Kwok for The New York Times                    “拉格泰姆”胸针以沙弗莱石榴石和黄钻石制成。                                        Billy H.C. Kwok for The New York Times                    陈世英作品“鲜明”，这是一枚用锂碧玺、绿碧玺、红...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20151227/t27games/" target="nyt-mirror">电玩行业的数码分水岭随这个圣诞假期而至</a>
-</h2>
-<p>网络带宽的增加和游戏设备存量的扩大，让下载游戏越来越简单。相反，传统游戏零售商陷入困境。除了保留以旧换新、店内咨询等形式的优势，他们进军“新大陆”，谋求变革。                Dolly Faibyshev for The New York Times                在GameStop等商店，游戏光碟的销量出现下跌，但大公司开始通过下载销售游戏。                西雅图——这个圣诞假期可以被视为游戏行业的数码分水岭，以盒装光盘销售游戏的旧方式最终被下载取代。多年前就有人指出，这是电子游戏行业未来的方向。但深刻变革的转折点一直在酝酿当中，直至上个月才真...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
