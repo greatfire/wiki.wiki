@@ -17,6 +17,31 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HUvd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“沙滩男孩”的亲属到达加拿大</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）埃兰的姑姑缇玛·库尔迪（<span style='font-size: 11.5pt; font-family: "Georgia", "serif"; color: #3e3e3e; line-height: 115%; mso-fareast-font-family: "Times New Roman"; mso-bidi-font-family: "Times New Roman"; mso-ansi-language: DE; mso-fareast-language: ZH-CN; mso-bidi-language: AR-SA'>Tima Kurdi </span>）自1992年起就生活在加拿大，在温哥华机场含着眼泪等候弟弟穆哈麦德、弟媳古桑以及三个孩子的到来。三岁的阿兰和他的母亲以及哥哥在从土耳其穿越地中海逃往希腊的途中不幸溺水身亡。今年九月阿兰的尸体在土耳其的一处沙滩上被发现，随后一张男孩沙滩溺亡的照片迅速传遍世界，并成为难民危机的象征。</p>
+<p>
+那次沉船事故中只有阿兰的父亲阿卜杜拉·库尔迪一个人幸免于难。痛失家人后他先是返回了叙利亚，现在生活在伊拉克北部的埃尔比勒。上周，他向世界发出呼吁，收容叙利亚难民。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18946805/18690867" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18690867_404,00.jpg" alt="Flüchtling Kinderleiche Türkei Bodrum Syrien Kos EINSCHRÄNKUNG"></a>
+
+</div> <p>
+<b>加拿大难民政策广受批评，总理特鲁多"调头"</b></p>
+<p>
+悲剧发生后加拿大当局因拒绝阿兰家的避难申请而饱受批评。但加拿大移民局则坚称没有收到这家人的申请。后来缇玛·库尔迪承认，她只为另外一个弟弟穆哈麦德做了经济担保，由于钱不够没有顾及阿卜杜拉一家。现在，她对加拿大当局特别是总理特鲁多为难民打开大门表示感谢。</p>
+<p>
+从11月初加拿大自由党政府就开始着手调整难民政策，宣布截至年底还会收容1万名叙利亚难民。基于组织环节中的一些问题，这一目标不得不往后推迟。到明年2月底加拿大将会接收25000名叙利亚难民，而他们中的绝大多数都会由当地的居民或者是慈善机构接纳。</p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HUs6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟驻华商会仍对反恐法感到忧虑</a>
 </h2>
 <p>
@@ -701,26 +726,6 @@ rechts
 </p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HU6J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利警方：多个欧洲首都面临恐袭威胁</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）根据奥地利警方称，近日欧洲多国首都有可能受到恐怖袭击。维也纳警方周六公布消息说，一个交好的情报机构向欧洲多个首都发出恐怖袭击警告。</p>
-<p>
-据该情报机构提供的消息，在圣诞节和新年之际，多个欧洲大城市有可能发生
-<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E6%81%90%E6%80%96%E6%B4%BB%E5%8A%A8%E7%8E%B0%E7%8A%B6%E5%92%8C%E5%8A%A8%E6%80%81%E6%8A%A5%E5%91%8A/a-2442547">炸弹爆炸或者开枪射击等袭击事件</a>
-。</p>
-<p>
-该情报机构还列举了多名可能参与袭击的恐怖分子的姓名。对这些人的调查目前还没有得出具体结果。据奥地利警方称，"这是一个比较紧急的预警，所指的危险程度非同一般。 "</p>
-<p>
-德国联邦内政部没有对这一恐怖袭击警告进行具体表态。内政部一名发言人向路透社表示："原则上来说，出于合作方面的考虑我们对具体情况不予表态。"他强调，
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%81%90%E6%80%96%E4%B8%BB%E4%B9%89%E5%A8%81%E8%83%81%E5%8D%87%E7%BA%A7/a-6243206">德国</a>
-始终是圣战恐怖主义袭击的目标。"巴黎恐怖袭击事件发生之后，我们就对所有必要的安全防范措施进行了审核和调整。"</p>
-
-</p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
