@@ -50,13 +50,19 @@
 </h2>
 <p>美国中学生学业压力是否太大，影响身心健康？这个问题引发了一场全国大辩论。白人家长往往担心孩子负担太重，不利于全面发展；亚裔家长则支持增加课业难度和竞争性。                Mark Makela for The New York Times                新泽西州西温莎市的格罗夫尔中学本月召开的校董会挤满了人。这个学区正在就学生所承受的压力展开大讨论，而讨论的分歧双方往往分属两个种族阵营。                                    Mark Makela for The New York Times                   ...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151229/c29obs-moon/" target="nyt-mirror">“嫦娥三号”在月球发现新型岩石</a>
 </h2>
 <p>在月球表面发现的这种新型玄武岩富含钛铁矿，月球上的其他岩石中也曾发现过这种矿物质。“嫦娥5号”预定于2017年登月，有望将月球土壤样本和岩石带回地球。                CCTV/Agence France-Presse — Getty Images                嫦娥3号探测着陆器在2013年12月拍摄的“玉兔”号月球车。图片截自CCTV的视频。                《自然通讯》(Nature Communications)的一篇报道称，月球表面上发现了一种新型的玄武岩。这种岩石中富含一种称为钛铁矿的黑色矿物，其中所含的氧化铁钛比例很高，月球上的其他岩石...</p>
 <p>
 	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20151229/t29cuban-cigars/" target="nyt-mirror">美国一位雪茄爱好者的古巴寻宝之旅</a>
+</h2>
+<p>雪茄爱好者是一群挑剔鬼，但大多数人都会同意：古巴因为其得天独厚的阳光、土壤及湿度，造就了世界上最可口的雪茄。美国一位雪茄爱好者记录了他的古巴寻宝之旅。                Todd Heisler/The New York Times                通往比那尔德里奥省的亚历杭德罗·罗瓦伊纳烟草种植园的道路。                                    Todd Heisler/The New York Times                    79岁的马米诺·冈萨雷斯·戈麦斯(Mamino Gonzalez Gomez)向我们展示他的...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151229/c29chinafilm/" target="nyt-mirror">电影《悲兮魔兽》穿越内蒙古煤矿的黑雾</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151210/c10glaciers/" target="nyt-mirror">中国冰川持续消融，危及水源供应</a>
 </h2>
 <p>官方报告称60年代以来中国各地冰川表面积减少超10%；冰川所在地区洪水、山体滑坡等灾害频发。冰川消融威胁中国及亚洲水源供应，各国或为争夺水资源产生争端。                Adam Dean for The New York Times                2005到2014年间，中国较大的梦柯冰川年平均退缩速度是54英尺。1993到2005年间，其退缩速度是一年26英尺。                                    Adam Dean for The New York Times                    甘肃石包城乡，66岁的赵廷...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151209/c08iht-green-scooter/" target="nyt-mirror">台湾打造机车界的“特斯拉”</a>
-</h2>
-<p>台湾新创公司Gogoro研发全电力转动系统的电动车，设置电池交换网，以求减少机车废气污染。该公司也在探索进入能源服务的可能性。台北政府积极鼓励民众购买电动机车。                Sean Marc Lee for The New York Times                台湾台北的早高峰。在这里，机车是人们首选的交通工具。                                    Sean Marc Lee for The New York Times                    Gogoro首席执行官陆学森表示，截至11月末，该公司的机车在台北电...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
