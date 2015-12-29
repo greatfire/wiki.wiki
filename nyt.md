@@ -44,7 +44,7 @@
 </h2>
 <p>今年瑞典消费付款只有五分之一是现金支付，移动应用和卡片支付成为主流，很多银行已不再接受或分发现金。但批评者也担忧随之而来的电子欺诈犯罪和侵犯隐私的威胁。                Linus Sundahl-Djerf for The New York Times                瑞典流行乐队Abba前成员比约恩·奥瓦尔斯在斯德哥尔摩的一个小亭子旁买报纸和苏打水。无论花费额度多小，他都不会用现金。                                    Linus Sundahl-Djerf for The New York Times             ...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20151228/t28district/" target="nyt-mirror">拒绝亚裔“学霸”？白人家长反击中式虎妈</a>
 </h2>
@@ -75,6 +75,18 @@
 <p>深圳警方周一称已控制12名滑坡事故责任人，包括管理渣土倾倒场的公司的负责人。这起致命事故已被中国政府定性为人祸，一名当地官员跳楼身亡。                Kim Kyung-Hoon/Reuters                在中国深圳一个工业园区发生滑坡事故后，挖掘机在现场进行救援。                北京——警方周一表示，12名与中国南方一处渣土受纳场崩溃有关的人已被拘留，此次事故导致几十人下落不明。警方还表示，该辖区一名官员已跳楼自杀，他所在的部门曾批准这个巨大的渣土场，并负责监督其运营。据深圳市警方在微博平台上发布的一份简短公告，这12名被采取“强制措施”—...</p>
 <p>
 	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151206/c06chinatrade/" target="nyt-mirror">尼日利亚，中国投资援建阴影之下</a>
+</h2>
+<p>除了在当地投资数十亿美元用以支持基础设施建设，中国在尼日利亚还占据了贸易主导地位，大量廉价商品充斥该国市场。但产品质量安全、商业腐败等问题也让中国遭遇阻力。                Tyler Hicks/The New York Times                拉各斯，被称为“唐人街”的一家购物中心。                尼日利亚，中国投资与援建的阴影之下（二）尼日利亚拉各斯——能自己开办一家电脑培训中心，埃梅卡·埃泽卢格(Emeka Ezelugha)感到很高兴。他可以给自己的同胞传授技巧，又能以此谋生。但培训中心刚刚在尼日利亚拉各斯一座简陋的两层混凝土建筑里开业...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20151229/t29luxe-singapore/" target="nyt-mirror">旅游指南：新加坡美食之旅</a>
+</h2>
+<p>新加坡这颗小红点以奢华的酒店及美不胜收的城市夜景闻名于世，但不要忘了她还是一个美食天堂。从道地的街市小吃到殿堂级的饕餮盛宴，新加坡能让所有人都大饱口福。                TIPPLING CLUB                                新加坡这颗小红点以奢华的酒店、众多的购物选择以及美不胜收的城市夜景闻名于世，但不要忘了她还是一个美食天堂。从道地的街市小吃到殿堂级的饕餮盛宴，新加坡能让所有人都大饱口福。Restaurant André大厨André Chiang出生于台湾，在法国学厨艺，并在目前扎根于新加坡。他位于牛车水的30座餐厅氛围亲密宁静，为客人提供...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151123/c23hongkong/" target="nyt-mirror">郊野香港，野牛与人和谐共处</a>
 </h2>
@@ -133,18 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151228/c28space/" target="nyt-mirror">太空来电闹乌龙，宇航员拨错号问“是地球吗”</a>
 </h2>
 <p>英国宇航员皮克在平安夜给家里打电话时拨错了号码，问“你好，是地球吗？”他随后在Twitter向接到电话的女士道歉。空间站距地面约400公里，可通过无线电通话。                Pool photo by Maxim Shipenkov                12月15日，欧洲航天局宇航员蒂莫西·皮克准备登上前往国际空间站的航天器。                尽管他有一身本事，可还是弄错了号码。前英国陆军航空队(British Army Air Corps)军官蒂莫西·皮克(Timothy Peake)目前是欧洲航天局(European Space Agency)驻国际...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151228/c28seals3/" target="nyt-mirror">海豹突击队虐囚丑闻（三）：酷刑拷打</a>
-</h2>
-<p>三名突击队员和当地民兵共同审讯被怀疑实施炸弹袭击的普仕图人。目击者描述，他们踢打囚犯，向他们扔石头，并实施水刑。其中一名囚犯受伤过重，被释放后死亡。                Andrea Bruce for The New York Times                阿富汗人阿萨杜拉（左）在2012年5月被海军海豹突击队及阿富汗民兵审问。图右为阿卜杜勒·阿齐兹，他的兄弟在经历审问后死亡。这是两人在2014年8月在喀布尔的照片。                （一）模糊的红线（二）美国兵进村了2012年5月，阿富汗一个检查站发生爆炸后腾起团团浓烟。当地民兵立刻跳上摩托车前往调查，并...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151228/c28bollywood/" target="nyt-mirror">谁能撼动印度人免费看视频的习惯？</a>
-</h2>
-<p>Netflix、亚马逊和21世纪福克斯纷纷打进印度市场，致力于向印度人销售网络视频。但印度人就是不习惯为内容付费。网速和在线支付手段的限制也成为瓶颈。                Asmita Parelkar for The New York Times                瑜伽老师阿帕拉吉塔·贾姆瓦尔在拍摄一个教学视频。                                                        从YouTube截取的视频截图。Youtube在印度的在线视频市场占主导地位。                                    ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

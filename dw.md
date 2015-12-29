@@ -60,7 +60,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HUs1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">在“和平”国家遇害的记者</a>
 </h2>
