@@ -17,6 +17,51 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HUs6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟驻华商会仍对反恐法感到忧虑</a>
+</h2>
+<p>
+<p>
+（德国之声中文版）中国人大常委会周日表决通过了备受争议的《反恐法》。该法其中规定科技公司有义务协助执法部门破解信息，但草案中要求安装安全"后门通道"的内容被删除。草案里原先还明文要求在中国境内设置服务器和拥有用户数据的科技公司必须与当局合作，最终的版本中也删除了这一条。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E9%80%9A%E8%BF%87%E5%8F%8D%E6%81%90%E6%B3%95-%E5%85%A8%E9%9D%A2%E5%8A%A0%E5%BC%BA%E7%AE%A1%E6%8E%A7/a-18943866" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国通过反恐法 全面加强管控</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国周日通过了该国首部反恐法。之前的草案因为包含可能收紧对媒体的控制、威胁外国企业知识产权的条款，曾引起外界严厉批评。 (27.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E7%A7%B0%E4%B8%AD%E5%9B%BD%E5%8F%8D%E6%81%90%E6%B3%95%E5%BC%8A%E5%A4%A7%E4%BA%8E%E5%88%A9/a-18933993" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国称中国反恐法“弊大于利”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国人大常委会正在三审《反恐法》草案，估计本周日结束并予以通过。路透社发文对媒体和社交媒体进一步受限以及对科技公司的特别要求表示忧虑。 (22.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+该声明写道："欧盟商会对最终版本删除要求破解信息以及将服务器和用户数据留在中国境内的内容给予认可。"</p>
+<p>
+但更关键的在于该法的实施。该声明继续写道，"对市场准入、知识产权以及对监督、报告与屏蔽恐怖主义等义务条款仍然存在忧虑。"</p>
+<p>
+中国政府曾表示，在华公司没有担心反恐法，知识产权将得到遵守；许多西方国家早已拥有类似的反恐法。</p>
+<p>
+中国政府官员还曾表示，中国正面临暴力分离主义日益增大的威胁，尤其是在西北部的新疆地区，过去数年里，已有数百人在暴力中丧生。</p>
+<p>
+西方国家曾对中国新出台反恐法表示高度关切，不仅因为它可能威胁到言论自由等一系列人权问题，而且还由于互联网安全问题。美国总统奥巴马曾说，在同中国国家主席习近平的会晤中曾直接谈及了以上忧虑。</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HUs1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">在“和平”国家遇害的记者</a>
 </h2>
 <p>
@@ -40,7 +85,7 @@
 报告还指出，2015年有54名记者被劫持，其中26人在叙利亚被劫持。此外，153名记者系狱，其中23人在中国，22人在埃及。</p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HUiS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">罗马、米兰采取措施抗霾</a>
 </h2>
@@ -672,53 +717,6 @@ rechts
 德国联邦内政部没有对这一恐怖袭击警告进行具体表态。内政部一名发言人向路透社表示："原则上来说，出于合作方面的考虑我们对具体情况不予表态。"他强调，
 <a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%81%90%E6%80%96%E4%B8%BB%E4%B9%89%E5%A8%81%E8%83%81%E5%8D%87%E7%BA%A7/a-6243206">德国</a>
 始终是圣战恐怖主义袭击的目标。"巴黎恐怖袭击事件发生之后，我们就对所有必要的安全防范措施进行了审核和调整。"</p>
-
-</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HU3J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：基督教的“中国化”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）《法兰克福汇报》在谈到中国基督教的情况时写道，"在一个规模不大的基督教区，当局以'树木匮乏'为由，拆除了所有教堂顶上的木制十字架。基督徒们所有的请求、抗议和反对的呼声都无济于事。今年，当局拆除了浙江省超过1200个基督教堂的十字架。在惊讶得目瞪口呆的信徒们面前，
-<a href="http://dw.com/zh/%E6%B8%A9%E5%B7%9E%E7%9A%84%E5%8D%81%E5%AD%97%E6%9E%B6%E4%B9%8B%E6%88%98/a-18141254">教堂顶部的十字架被强拆</a>
-。基督徒们担心，发生在温州市地区的拆除十字架行动，有可能是中国当局未来在全国范围内对待基督教的一个先兆。"</p>
-<p>
-"中共领导人还打算在年底前召开一次讨论'宗教工作'的全国性会议。上次召开召开类似会议还是在10年前。据官方媒体报道，中共中央将在会议上为中国的宗教政策制定新的方针。主管宗教事务的中共中央政治局委员俞正声拜访了在中国正式登记的5个宗教-道教、佛教、伊斯兰教、天主教和基督新教的领导人，向他们通报了新的政策。"</p>
-<div class="picBox	
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,14998309_4,00.jpg" alt="China Untergrund Shouwang Kirche Chor" title="中国将对基督教会进行更严格的控制"><p>中国将对基督教会进行更严格的控制</p>
-</div> <p>
-<b>对基督教的攻击</b></p>
-<p>
-文章写道，根据迄今所获悉的消息，新的规定将对各宗教社区进行比以往更加严密的控制。同时进一步强调中国共产党领导人习近平所要求的宗教'中国化'。今年年初，习近平在一次讲话中强调，所有宗教社区必须坚持社会主义政策，阻止外国势力
-<a href="http://dw.com/zh/%E5%AE%97%E6%95%99%E5%BF%85%E9%A1%BB%E6%91%86%E8%84%B1%E5%A4%96%E5%9B%BD%E5%BD%B1%E5%93%8D/a-18464363">通过宗教途径对中国施加影响和渗透</a>
-。</p>
-<p>
-这里首先指的是基督教，因为基督教被认为尤其容易受到西方国家的"干涉"。"而且，宗教中国化的提法也并不新鲜。中国共产党在70年代就已经采取措施，将中国的教会与世界其他地方的教会隔离。例如天主教脱离教皇的管辖，对基督教制定了自治、自养和自传的三自原则。"</p>
-<p>
-<b>受贿1700万美元的贪官</b></p>
-<p>
-周六，"明镜在线"刊登了一篇题为"受贿1700万美元的中国高官认罪"的文章。文章说："中国南部广州市前市委书记万庆良受到贪污指控，他在法庭上痛哭流涕，当庭认罪。在2000年至2014年期间，万庆良总共
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%8F%88%E4%B8%80%E7%9C%81%E7%BA%A7%E5%AE%98%E5%91%98%E5%8F%97%E7%BB%84%E7%BB%87%E8%B0%83%E6%9F%A5/a-18870629">贪污受贿</a>
-超过1.1亿元人民币，约合1700万美元。"</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18943437/18941951" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18941951_404,00.jpg" alt="Wan Qingliang CPC Guangdong Provincial Committee" title="前广州市委书记万庆良贪污受贿1700万美元"></a>
-<p>前广州市委书记万庆良贪污受贿1700万美元</p>
-</div>
-<p>文章的作者说："自2000年以来，万庆良在经济蓬勃发展的广州市担任过各种职务。其间接受了15家企业和个人的贿赂款。在他落马之前，51岁的万庆良担任中共广州市委书记，权力大于市长。"</p>
-<p>
-"2014年，这位高官成为中国国家主席习近平所领导的反贪腐运动锁定的目标。此前，习近平曾发出警告，中国普遍的腐败现象已经威胁到共产党的权力基础。自反贪腐运动开展以来，不断有高层腐败官员被逮捕、判刑。"</p>
-<p>
-<i>[</i><i>摘编自其它媒体，不代表德国之声观点</i><i>]</i></p>
 
 </p>
 <p>
