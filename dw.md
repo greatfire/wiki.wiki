@@ -60,7 +60,7 @@
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HUs1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">在“和平”国家遇害的记者</a>
 </h2>
@@ -85,7 +85,7 @@
 报告还指出，2015年有54名记者被劫持，其中26人在叙利亚被劫持。此外，153名记者系狱，其中23人在中国，22人在埃及。</p>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HUiS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">罗马、米兰采取措施抗霾</a>
 </h2>
