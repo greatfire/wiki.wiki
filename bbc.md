@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151229_london_attack_plot_trial" target="bbc-mirror">法庭认定一对英国夫妇策划攻击伦敦目标</a>
+</h2>
+<p>拉赫曼在妻子萨娜·汗的资助下，在家中储存了足以制造一枚大型炸弹的化学药品，而且拍摄了自己引爆一个小型爆炸装置的视频。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_china_onebeltoneroad" target="bbc-mirror">中国：一带一路不是地缘政治工具</a>
 </h2>
 <p>中国外交部发言人针对外媒称“一带一路战略正引发地缘政治紧张”的评论做出反驳。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151229_ana_huaxia_bank_purchanse" target="bbc-mirror">观察：德银转售华夏股份　中国险资收购目标指向银行</a>
 </h2>
 <p>德意志银行等计划向中国财保出售华夏银行257亿元人民币股份，引起资本市场关注中国保险资金动向。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151229_game_of_thrones_pirated" target="bbc-mirror">《权力的游戏》成2015年“被盗版最多次”影视作品</a>
-</h2>
-<p>播出迈入第四年的中世纪奇幻剧集《权力的游戏》登上“被盗版最多次”排行榜第一名。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
