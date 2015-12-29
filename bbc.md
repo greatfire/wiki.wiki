@@ -45,7 +45,7 @@
 </h2>
 <p>日韩两国就双方解决慰安妇问题达成了共识,但此次协议并未包括中方，对此中国大陆网友表“失望”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151229_ana_huaxia_bank_purchanse" target="bbc-mirror">观察：德银转售华夏股份　中国险资收购目标指向银行</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>BBC英国广播公司电视二台在1967年7月正式推出彩色电视节目，是欧洲最早的彩电节目。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_us_storm_death" target="bbc-mirror">美国圣诞极端天气造成数十人遇难</a>
 </h2>
