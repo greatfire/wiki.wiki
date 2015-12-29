@@ -83,7 +83,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HVfg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币对美元汇率创新低</a>
 </h2>
@@ -554,7 +554,7 @@ rechts
 菲律宾将南海争议提交国际仲裁，北京却拒绝参加仲裁程序。除了中菲两国，文莱、马来西亚、台湾和越南都对南中国海提出有重叠的主权要求。除了是主要的海上运输航线外，南中国海据信还蕴藏着丰富的矿物和海洋资源。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HUQZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾选举：“英伦宋”和他们的政见</a>
 </h2>
