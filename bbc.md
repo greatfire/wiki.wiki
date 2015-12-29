@@ -45,7 +45,7 @@
 </h2>
 <p>英格兰北部多城近日遭遇洪泛；气象部门预警代号为“法兰克”的风暴将带来更多降雨。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_olmert_sentenced" target="bbc-mirror">以前总理奥尔默特获减刑至18个月</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>澳大利亚两名部长辞职：一人被指在香港对女下属有“不当行为”，另一人被指泄密。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151229_taiwan_palace_museum_south" target="bbc-mirror">台湾故宫南院展出成龙捐赠“兽首”仿制品引发争议</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>香港交易所文件证实，中国前首富李河君抛售旗下汉能薄膜发电股份，每股均价仅0.18元人民币。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151229_comfort_women_taiwan_reaction" target="bbc-mirror">“日本愿意考虑台湾慰安妇问题”</a>
 </h2>
