@@ -33,13 +33,13 @@
 </h2>
 <p>播出迈入第四年的中世纪奇幻剧集《权力的游戏》登上“被盗版最多次”排行榜第一名。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151228_scotland_tv_sets" target="bbc-mirror">苏格兰仍有数百户人家只收看黑白电视</a>
 </h2>
 <p>BBC英国广播公司电视二台在1967年7月正式推出彩色电视节目，是欧洲最早的彩电节目。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_us_storm_death" target="bbc-mirror">美国圣诞极端天气造成数十人遇难</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>12月26日，近两万名台湾人聚集在台北“中正纪念堂”，一起替台湾政治及摇滚史上首场“金属造势演唱会”呐喊。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_world_iraq_ramadi_recapture" target="bbc-mirror">伊拉克宣布从IS手中“解放”拉马迪</a>
 </h2>
@@ -69,13 +69,13 @@
 </h2>
 <p>米兰在未来三天每天禁止使用汽车和摩托车6个小时，罗马在星期一禁止单牌照号码汽车行驶9个小时，并在星期二对双号汽车做出同样的限制。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_world_north_korea_spy_files" target="bbc-mirror">专家称朝鲜电脑操作系统内置间谍软件</a>
 </h2>
 <p>两位德国研究人员在首次深入分析了朝鲜国内计算机操作系统后发现，操作系统中内置的间谍工具能在电脑处于离线状态下，跟踪到电脑处理过的具体文件。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_german_condom_robbery" target="bbc-mirror">德国男子爆炸抢劫避孕套贩售机被炸身亡</a>
 </h2>
