@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151229_china_politcalbureau" target="bbc-mirror">政治局连开两天会 习近平要求向中央看齐</a>
+</h2>
+<p>中共中央政治局连续两天召开“专题民主生活会”，习近平要求中央政治局委员”不能有地位上、权力上的优越感“。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_us_is_strike" target="bbc-mirror">美国称针对性空袭炸死10名IS指挥官</a>
+</h2>
+<p>美国军方发言人沃伦上校说，美国领导的联军在伊拉克和叙利亚发动有针对目标的空袭行动，炸死10名“伊斯兰国”（IS）指挥官。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151229_russia_doping_olympics" target="bbc-mirror">欧洲田联主席称俄国选手将错过巴西奥运</a>
 </h2>
 <p>欧洲田径联合会主席汉森说，由于对兴奋剂问题的调查，俄罗斯不大可能在明年里约热内卢奥运会之前返回国际田径比赛。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_ana_comfort_women_japan" target="bbc-mirror">综述：日本为解决慰安妇问题的台前幕后</a>
 </h2>
 <p>日韩达成解决慰安妇问题协议后，安倍晋三首相提出尽快推进改善两国关系。日本舆论认为韩国是这次协议的主要推手。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151229_comfort_women_china_reaction" target="bbc-mirror">日韩慰安妇问题协议让中国网民“失望”</a>
-</h2>
-<p>日韩两国就双方解决慰安妇问题达成了共识,但此次协议并未包括中方，对此中国大陆网友表“失望”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151229_comfort_women_china_reaction" target="bbc-mirror">日解决慰安妇问题诚意　中国：拭目以待</a>
-</h2>
-<p>日本与韩国就双方解决慰安妇问题达成共识后，中国外交部称将对日方之诚意“拭目以待”</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
