@@ -76,6 +76,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151130/c30indo-islam/" target="nyt-mirror">印尼穆斯林对ISIS教义宣战</a>
+</h2>
+<p>一场伊斯兰教内部的意识形态战争正在打响。战斗的一方是伊斯兰国代表的极端主义，另一方则是印度尼西亚的穆斯林群体。他们努力用宽容和普世价值去诠释伊斯兰教。                Nyimas Laula/Reuters                斋月期间，穆斯林在雅加达的一座清真寺祷告。该国拥有世界上最多的穆斯林人口。                                    LibForAll Foundation and the International Institute of Quranic Studies                    印尼伊联的精神领袖...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151229/c29iht-chinakorea/" target="nyt-mirror">富有的中国足球俱乐部在韩国抢购人才</a>
 </h2>
 <p>韩国K联赛是亚洲最成功的足球联赛，韩国球队却面临人才流失的威胁：富有的中国足球俱乐部出手阔绰，大量王牌球员被挖角至中超。但也有业内人士认为K联赛会因此受益。                Kiyoshi Ota/European Pressphoto Agency                广州恒大队的防守球员金英权（右）本月参加国际足联世俱杯赛。他是2014年韩国世界杯队的首发队员，被认为有望转会到顶级欧洲联赛。                韩国首尔——韩国足球联赛是亚洲最成功的联赛，旗下各俱乐部总共赢得过十个洲际冠军，比其他任何国家多出五个以上。不过他们上回夺魁是2012年的事了，而...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20151228/t28running-in-london/" target="nyt-mirror">在伦敦旅行时，去哪里跑步和健身？</a>
 </h2>
 <p>许多人在旅行期间仍不忘健身，拥有众多公园和景点的伦敦，似乎更应该跑上一段，同时欣赏沿途的风景。如果天气不佳，你还可以去文中提到的地方做瑜伽或者玩动感单车。                David Azia for The New York Times                一名跑步者沿伦敦南岸慢跑，经过国会大厦，远离城市的交通和拥挤的人行道。                许多人在旅行期间仍不忘健身，而在拥有众多公园和景点的伦敦，似乎更应该跑上五英里或十英里，同时欣赏沿途的风景，比如威斯敏斯特宫或圣保罗大教堂。这就是跑步健身的妙处，不是吗？随时随地都可以进行。不过在伦敦，跑步实际上没...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151228/t28iht-reyburn/" target="nyt-mirror">18世纪前绘画大师作品拍卖市场遇冷</a>
-</h2>
-<p>佳士得和苏富比近期的古典名画家作品拍卖会比五年前类似拍卖会的拍出价大幅下降。投资者难以找到期待的名画，鲜少出手，交易商对普通画作的要价令投资者难以接受。                Christie's                弗朗西斯科·丰泰巴索的《井边的丽贝卡和埃利泽》。                                    Sotheby’s                    约翰·康斯特布尔1824年风景画《水闸的1825年缩小版。                    伦敦——在20世纪70年代，英国喜剧演员汤米·库珀(Tommy Cooper)讲过这样一...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
