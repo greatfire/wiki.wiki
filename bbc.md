@@ -45,7 +45,7 @@
 </h2>
 <p>2003年中国宣布将古巴列入首个拉美旅游目的地。2014年中国是古巴成长最快的游客来源国。中国直飞加勒比首条航线的开通后连接加勒比诸岛间，有望带动中国游客潮。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_australia_minister_hk_resign" target="bbc-mirror">澳大利亚两部长涉丑闻同日辞职</a>
 </h2>
