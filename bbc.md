@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_us_storm_death" target="bbc-mirror">美国圣诞极端天气造成数十人遇难</a>
+</h2>
+<p>据信在极端天气席卷美国南部和西部后，在过去五天里已经有至少43人遇难。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_taiwan_concert_parties" target="bbc-mirror">特写：从“闪灵”演唱会看台湾新政党的冒起</a>
 </h2>
 <p>12月26日，近两万名台湾人聚集在台北“中正纪念堂”，一起替台湾政治及摇滚史上首场“金属造势演唱会”呐喊。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>这名29岁的德国男子和另外两名同伙把炸弹绑在一条僻静街道上的一台避孕套贩售机上，然后躲进汽车引爆炸弹。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_vichy_regime_achives" target="bbc-mirror">法国开放二战时期亲纳粹维希政府档案</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_china_postgraduate_exam_fraud" target="bbc-mirror">中国教育部称将调查考研泄题　网友呼吁严查“供给侧”</a>
 </h2>
 <p>177万人报名参加的2016年中国硕士研究生入学考试结束，这是“作弊入刑”后的首次考研，教育部称收到作弊举报。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151227_world_missile_chief_sacked" target="bbc-mirror">以色列导弹计划负责人拉马迪被解职</a>
-</h2>
-<p>以色列国防部称，负责以色列导弹防御体系的负责人拉马迪“由于严重违反信息安全”被解职。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
