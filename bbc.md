@@ -57,7 +57,7 @@
 </h2>
 <p>人称“上海仔”的香港江湖人士郭永鸿召开记者会，扬言要透露2012年特首选举内情，但记者会被突然取消。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_belgium_arrest" target="bbc-mirror">比利时拘捕两名谋划新年袭击的嫌犯</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>台湾国立故宫博物院南院开幕，香港影星成龙到场介绍他捐赠的“十二生肖兽首”仿制品，掀起舆论争议。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_iraq_drive_is" target="bbc-mirror">伊拉克外长称将把“伊斯兰国”驱除出境</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>香港交易所文件证实，中国前首富李河君抛售旗下汉能薄膜发电股份，每股均价仅0.18元人民币。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151229_comfort_women_taiwan_reaction" target="bbc-mirror">“日本愿意考虑台湾慰安妇问题”</a>
 </h2>
