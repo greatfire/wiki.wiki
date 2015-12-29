@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20151229/cc29zimmer/" target="nyt-mirror">生物钟如何影响我们的思想和情感？（英文）</a>
+</h2>
+<p>心理学家通过认知测试发现，人在不同时段擅长做的事情不尽相同。抑郁症、情感障碍等心理疾病也与睡眠和活动周期相关。（中文网欢迎读者试译本文。）                Tim Robinson                                摘要：生物钟就像人体内部的闹钟，早上将我们唤醒，夜晚催我们入眠。不仅如此，生物钟甚至还影响着我们的思想和感情。心理学家通过认知测试发现，人在不同时段擅长做的事情不尽相同。抑郁症、情感障碍等心理疾病也与睡眠和活动周期相关：病患多在夜间失眠，或在白天感到昏昏沉沉。Throughout the day, a clock ticks inside ...</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151228/c28cashless/" target="nyt-mirror">瑞典迈向无现金的未来</a>
 </h2>
 <p>今年瑞典消费付款只有五分之一是现金支付，移动应用和卡片支付成为主流，很多银行已不再接受或分发现金。但批评者也担忧随之而来的电子欺诈犯罪和侵犯隐私的威胁。                Linus Sundahl-Djerf for The New York Times                瑞典流行乐队Abba前成员比约恩·奥瓦尔斯在斯德哥尔摩的一个小亭子旁买报纸和苏打水。无论花费额度多小，他都不会用现金。                                    Linus Sundahl-Djerf for The New York Times             ...</p>
@@ -38,7 +44,7 @@
 </h2>
 <p>美国中学生学业压力是否太大，影响身心健康？这个问题引发了一场全国大辩论。白人家长往往担心孩子负担太重，不利于全面发展；亚裔家长则支持增加课业难度和竞争性。                Mark Makela for The New York Times                新泽西州西温莎市的格罗夫尔中学本月召开的校董会挤满了人。这个学区正在就学生所承受的压力展开大讨论，而讨论的分歧双方往往分属两个种族阵营。                                    Mark Makela for The New York Times                   ...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151229/c29obs-moon/" target="nyt-mirror">“嫦娥三号”在月球发现新型岩石</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151227/c27letter/" target="nyt-mirror">伦敦本土精英与外来巨富争夺高档社区</a>
 </h2>
 <p>报告显示，伦敦是全球巨富最青睐的地方。这些外来超级富豪在高端地段置业，打造豪宅，重塑当地社区的特色， 让原本存在的精英阶层“流离失所”，引发地盘之争。                Sovfoto/UIG, via Getty Images                位于海格特的威坦赫斯特局部视图。它拥有25间卧室，号称是伦敦第二大的宅邸，仅次于白金汉宫。                伦敦——节日的彩灯沿着主干道垂挂着。商贩在出售一品红、白果槲寄生和圣诞树，正好用来装扮出一个妥帖的英式圣诞节。这里看起来，一点也不像是阻击超级巨富侵占领地的战争前线。然而，在伦敦市中心以北五英里的高档社区海...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/design/20151227/t27iht-chan07/" target="nyt-mirror">世上最昂贵钻石项链背后的设计师</a>
-</h2>
-<p>香港珠宝设计师陈世英九月发布了世界上最昂贵的钻石项链，估价2亿美元。这位大陆移民曾以做塑料花为生，身为世界顶级亚裔珠宝设计师，他只把作品卖给自己喜欢的客户。                    Billy H.C. Kwok for The New York Times                    “拉格泰姆”胸针以沙弗莱石榴石和黄钻石制成。                                        Billy H.C. Kwok for The New York Times                    陈世英作品“鲜明”，这是一枚用锂碧玺、绿碧玺、红...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
