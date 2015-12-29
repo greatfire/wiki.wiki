@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151230/c30ebola/" target="nyt-mirror">世卫组织宣布几内亚埃博拉疫情结束</a>
+</h2>
+<p>世界卫生组织周二宣布，埃博拉病毒的传播在几内亚已经停止，国家进入三个月的观察期。至此，疫情在西非三国几内亚、利比里亚和塞拉利昂都告结束。                Samuel Aranda for The New York Times                11月，在几内亚塔纳，一名世卫组织的工作人员正在为一位接触过埃博拉感染者的男人测量体温。                世界卫生组织于周二上午宣布，自从几内亚在2014年3月发现埃博拉疫情以来，该国首次结束了埃博拉病毒的传播。三个埃博拉疫情严重的西非国家— —几内亚、利比里亚和塞拉利昂— —目前的记录都表明它们已经终止了最初的...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151229/c29korea/" target="nyt-mirror">日韩就慰安妇问题达成协议：日本道歉赔偿</a>
 </h2>
 <p>日本将赔偿约830万美元，首相安倍晋三向韩国总统朴槿惠道歉。韩国承诺不再就慰安妇问题批评日本，但部分幸存的前慰安妇和反对派人士表示这些举措不够充分。                Jeon Heon-Kyun/European Pressphoto Agency                周一，日本外相岸田文雄（左）和韩国外长尹炳世在新闻发布会现场。                                    Yonhap, via Associated Press                    本周一，日韩外长在韩国光州举行会议，一些韩国女性在等待会议结果。这些女性称自...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151123/c23hongkong/" target="nyt-mirror">郊野香港，野牛与人和谐共处</a>
 </h2>
 <p>香港除了钢筋水泥的丛林，也有自然野趣的一面。水牛、猴子、蟒蛇等野生动物不时进入人类的生活。动物保护机构帮助调解，但担忧来自大陆偷牛贼的威胁。                Lam Yik Fei for The New York Times                上周，在香港街头的一头牛。香港生活着逾1000头野生牛，此外还有猴子、蟒蛇等其他动物。                                    Lam Yik Fei for The New York Times                    香港西贡的牛只，拍摄于上周。很多牛待在香港的郊野公园深处，但也...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151026/c26lugu/" target="nyt-mirror">泸沽湖女儿国，中国最后的母系社会</a>
-</h2>
-<p>成千上万的游客来云南泸沽湖旅游。母系社会的传统让当地摩梭文化对他们而言颇具吸引力。但随着与外界文明的交流互动，摩梭人也开始考虑结婚。                Adam Dean for The New York Times                一名摩梭男子在泸沽湖畔的洛水村打鱼。                中国泸沽湖——一名身穿白衬衫、黑裤子和红腰带的年轻男子突然沿着木屋侧面爬上去，从二层的花格窗跃入房间。“摩梭男人就是这样爬进女人的‘花房’，”可木（音）对游客解释称。这名得意洋洋的情郎把头伸出花房的窗外，挥舞着帽子。“花房”即为女性的私人卧室。洛水村位于中国西南部的泸沽湖...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
