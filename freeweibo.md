@@ -38,6 +38,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="https://freeweibo.com/weibo/3925382648374340" target="freeweibo-mirror">90后男生如此暴打老人，良心被狗吃了吗？看到这个视频，很心疼…</a>
+</h2>
+<p>90后男生如此暴打老人，良心被狗吃了吗？看到这个视频，很心疼，希望当地部门尽快处理，依法严惩！[怒][怒]http://t.cn/R4VMXEI @任志强@刘春@李晨</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3925263501326150" target="freeweibo-mirror">//@王小山://@李军林导演: 一个时代的正义，站在100…</a>
 </h2>
 <p>//@王小山://@李军林导演: 一个时代的正义，站在100年后来看，他是一个留名青史的人。</p>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3925129366619566" target="freeweibo-mirror">二战后的日本比刚见过的新中国惨？哈哈哈哈！原po也就这智商了…</a>
 </h2>
 <p>二战后的日本比刚见过的新中国惨？哈哈哈哈！原po也就这智商了。//@纵横-邪月: 真个p。那帮人对毛的敬畏之心，乃至情感的复杂，从各种会议记载就能看出来。谁敢在那个时候谈什么无能、有罪？最后罪责都得让四人帮去担当。别忘了两个凡是和实践是检验真理的唯一标准是怎么出现的，传谣言前要有脑子。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3925126611247557" target="freeweibo-mirror">SPAM 也許是真的。</a>
-</h2>
-<p>SPAM 也許是真的。<br><img src="http://ww1.sinaimg.cn/large/5937c055jw1ezfno5lofej20xc18g44u.jpg"></p>
 <p>
 	<small> ============== 1天前</small>
 </p>

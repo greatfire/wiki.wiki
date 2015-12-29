@@ -33,7 +33,7 @@
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HUvd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“沙滩男孩”的亲属到达加拿大</a>
 </h2>
@@ -103,7 +103,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HUs1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">在“和平”国家遇害的记者</a>
 </h2>

@@ -51,7 +51,7 @@
 </h2>
 <p>香港交易所文件证实，中国前首富李河君抛售旗下汉能薄膜发电股份，每股均价仅0.18元人民币。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151229_comfort_women_taiwan_reaction" target="bbc-mirror">“日本愿意考虑台湾慰安妇问题”</a>
 </h2>
