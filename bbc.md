@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_cuba_china_flight" target="bbc-mirror">哈瓦那首航提升中国在拉丁美洲曝光度</a>
+</h2>
+<p>2003年中国宣布将古巴列入首个拉美旅游目的地。2014年中国是古巴成长最快的游客来源国。中国直飞加勒比首条航线的开通后连接加勒比诸岛间，有望带动中国游客潮。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151229_taiwan_palace_museum_south" target="bbc-mirror">台湾故宫南院展出成龙捐赠“兽首”仿制品引发争议</a>
 </h2>
 <p>台湾国立故宫博物院南院开幕，香港影星成龙到场介绍他捐赠的“十二生肖兽首”仿制品，掀起舆论争议。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>播出迈入第四年的中世纪奇幻剧集《权力的游戏》登上“被盗版最多次”排行榜第一名。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151228_scotland_tv_sets" target="bbc-mirror">苏格兰仍有数百户人家只收看黑白电视</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_liu_xiaobo_birthday" target="bbc-mirror">中国异议人士刘晓波狱中度过60岁生日</a>
 </h2>
 <p>被中国以煽动颠覆罪判刑的诺贝尔和平奖得主刘晓波在狱中度过60岁生日，一些活动人士透过社交媒体贺寿。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_ana_china_power_audit" target="bbc-mirror">BBC中国总编辑凯瑞：2015 中国的软硬实力清单</a>
-</h2>
-<p>中国赢得的“软实力”转瞬即逝。审判浦志强律师的法庭外发生的推搡，浪费着北京好不容易获得的软实力，并让这种实力显得毫无用途。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
