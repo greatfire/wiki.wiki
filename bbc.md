@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151229_hongkong_politics" target="bbc-mirror">香港江湖人士“上海仔”扬言爆料　记者会临时取消</a>
+</h2>
+<p>人称“上海仔”的香港江湖人士郭永鸿召开记者会，扬言要透露2012年特首选举内情，但记者会被突然取消。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151229_taiwan_palace_museum_south" target="bbc-mirror">台湾故宫南院展出成龙捐赠“兽首”仿制品引发争议</a>
+</h2>
+<p>台湾国立故宫博物院南院开幕，香港影星成龙到场介绍他捐赠的“十二生肖兽首”仿制品，掀起舆论争议。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_iraq_drive_is" target="bbc-mirror">伊拉克外长称将把“伊斯兰国”驱除出境</a>
 </h2>
 <p>伊拉克军方宣布重夺拉马迪（Ramadi）控制权后，外长贾法里称将把“伊斯兰国”武装驱除出境。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_ana_china_power_audit" target="bbc-mirror">BBC中国总编辑凯瑞：2015 中国的软硬实力清单</a>
 </h2>
 <p>中国赢得的“软实力”转瞬即逝。审判浦志强律师的法庭外发生的推搡，浪费着北京好不容易获得的软实力，并让这种实力显得毫无用途。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_japan_south_korea_comfort_women_deal" target="bbc-mirror">日本与韩国就慰安妇赔偿与道歉达成协议</a>
-</h2>
-<p>日本与韩国就慰安妇议题达成历史性协议。日本将支付10亿日元赔偿金予韩国管理的受害者基金。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_bin_laden_bodyguard_died" target="bbc-mirror">本拉登前保镖巴里被证实死亡</a>
-</h2>
-<p>也门当地的医疗消息人士向BBC证实，“基地”组织头目本·拉登的前贴身保镖巴里（Nasser al-Bahri）死于一种长期疾病。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
