@@ -81,7 +81,7 @@
 </h2>
 <p>伊拉克军方宣布重夺拉马迪（Ramadi）控制权后，外长贾法里称将把“伊斯兰国”武装驱除出境。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151229_hanergy_share_sales" target="bbc-mirror">前中国首富李河君超低价转让汉能股份</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>日韩达成解决慰安妇问题协议后，安倍晋三首相提出尽快推进改善两国关系。日本舆论认为韩国是这次协议的主要推手。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151229_comfort_women_china_reaction" target="bbc-mirror">日韩慰安妇问题协议让中国网民“失望”</a>
 </h2>
