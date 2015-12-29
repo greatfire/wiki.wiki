@@ -81,7 +81,7 @@
 </h2>
 <p>日韩达成解决慰安妇问题协议后，安倍晋三首相提出尽快推进改善两国关系。日本舆论认为韩国是这次协议的主要推手。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151229_comfort_women_china_reaction" target="bbc-mirror">日韩慰安妇问题协议让中国网民“失望”</a>
 </h2>
