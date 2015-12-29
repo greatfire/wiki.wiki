@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151229/t29boxoffice/" target="nyt-mirror">续集撑起好莱坞票房掘金重任</a>
+</h2>
+<p>随着今年最后一个电影档期的到来，美国国内全年票房有望刷新历史记录。其中，《星球大战》和《侏罗纪公园》的续集功不可没，但35年来，华纳兄弟首次没有影片进入15强。                Walt Disney Studios Motion Pictures                《星球大战：原力崛起》中的一幕，这部影片自12月中上映以来，在美国赢得了约5.45亿美元票房。                                    Universal Pictures/Amblin Entert, via Universal Pictures, via Associat...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151228/c28cashless/" target="nyt-mirror">瑞典迈向无现金的未来</a>
 </h2>
 <p>今年瑞典消费付款只有五分之一是现金支付，移动应用和卡片支付成为主流，很多银行已不再接受或分发现金。但批评者也担忧随之而来的电子欺诈犯罪和侵犯隐私的威胁。                Linus Sundahl-Djerf for The New York Times                瑞典流行乐队Abba前成员比约恩·奥瓦尔斯在斯德哥尔摩的一个小亭子旁买报纸和苏打水。无论花费额度多小，他都不会用现金。                                    Linus Sundahl-Djerf for The New York Times             ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151026/c26lugu/" target="nyt-mirror">泸沽湖女儿国，中国最后的母系社会</a>
 </h2>
 <p>成千上万的游客来云南泸沽湖旅游。母系社会的传统让当地摩梭文化对他们而言颇具吸引力。但随着与外界文明的交流互动，摩梭人也开始考虑结婚。                Adam Dean for The New York Times                一名摩梭男子在泸沽湖畔的洛水村打鱼。                中国泸沽湖——一名身穿白衬衫、黑裤子和红腰带的年轻男子突然沿着木屋侧面爬上去，从二层的花格窗跃入房间。“摩梭男人就是这样爬进女人的‘花房’，”可木（音）对游客解释称。这名得意洋洋的情郎把头伸出花房的窗外，挥舞着帽子。“花房”即为女性的私人卧室。洛水村位于中国西南部的泸沽湖...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151210/c10glaciers/" target="nyt-mirror">中国冰川持续消融，危及水源供应</a>
-</h2>
-<p>官方报告称60年代以来中国各地冰川表面积减少超10%；冰川所在地区洪水、山体滑坡等灾害频发。冰川消融威胁中国及亚洲水源供应，各国或为争夺水资源产生争端。                Adam Dean for The New York Times                2005到2014年间，中国较大的梦柯冰川年平均退缩速度是54英尺。1993到2005年间，其退缩速度是一年26英尺。                                    Adam Dean for The New York Times                    甘肃石包城乡，66岁的赵廷...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
