@@ -76,6 +76,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151210/c10glaciers/" target="nyt-mirror">中国冰川持续消融，危及水源供应</a>
+</h2>
+<p>官方报告称60年代以来中国各地冰川表面积减少超10%；冰川所在地区洪水、山体滑坡等灾害频发。冰川消融威胁中国及亚洲水源供应，各国或为争夺水资源产生争端。                Adam Dean for The New York Times                2005到2014年间，中国较大的梦柯冰川年平均退缩速度是54英尺。1993到2005年间，其退缩速度是一年26英尺。                                    Adam Dean for The New York Times                    甘肃石包城乡，66岁的赵廷...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151209/c08iht-green-scooter/" target="nyt-mirror">台湾打造机车界的“特斯拉”</a>
 </h2>
 <p>台湾新创公司Gogoro研发全电力转动系统的电动车，设置电池交换网，以求减少机车废气污染。该公司也在探索进入能源服务的可能性。台北政府积极鼓励民众购买电动机车。                Sean Marc Lee for The New York Times                台湾台北的早高峰。在这里，机车是人们首选的交通工具。                                    Sean Marc Lee for The New York Times                    Gogoro首席执行官陆学森表示，截至11月末，该公司的机车在台北电...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151228/c28vichy/" target="nyt-mirror">维希渴望摆脱法国傀儡政权的历史烙印</a>
 </h2>
 <p>法国的维希是一座历史名城，同时也在努力成为一个国际大都市。但人们关于维希的记忆，仍然定格在二战法国傀儡政府的时代。维希一直努力改变自己的形象。                Dmitry Kostyukov for The New York Times                法国维希市中心。该城希望强调它过去是国际化都市，欧洲贵族和美国百万富翁曾经纷纷前来这里度假。                                    Dmitry Kostyukov for The New York Times                    维希的一间咖啡厅。法国傀儡政府在二...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151228/c28undercover/" target="nyt-mirror">青年希拉里暗访美国种族隔离学校</a>
-</h2>
-<p>1972年夏天，还是名法律系学生的希拉里暗访阿拉巴马州私立学校，核实这些学校是否仍然实行种族隔离。那段经历让她目睹种族歧视的现实，也初步认识到社会变革的阻力。                Alex Brandon/Associated Press                2013年，克林顿和埃德尔曼参加儿童保护基金会的活动。克林顿经常提起她为该组织工作的经历。                阿拉巴马州多森——1972年夏季潮湿的一天，希拉里·罗德姆(Hillary Rodham)隐去真实身份，走进了这座小镇新开的私立学院。混凝土砖草草砌成的几间教室，矗立在一片农田里。她努力不让自己平缓...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
