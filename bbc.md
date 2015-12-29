@@ -33,7 +33,7 @@
 </h2>
 <p>2015 年没有占中运动带来的轰烈，但是，示威、抵抗、不合作进入了不同的小区，也冲击着一个个的议题，令香港呈现连串的震荡，政治前景不容乐观。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_scs_indonesia_china_defence" target="bbc-mirror">印尼加强南海军备 防患与中国争端</a>
 </h2>
