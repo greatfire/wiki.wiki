@@ -93,7 +93,7 @@
 </h2>
 <p>日韩达成解决慰安妇问题协议后，台湾外长林永乐称日本“完全了解”且“愿意考虑”解决台湾慰安妇问题。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_ana_comfort_women_japan" target="bbc-mirror">综述：日本为解决慰安妇问题的台前幕后</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>德意志银行等计划向中国财保出售华夏银行257亿元人民币股份，引起资本市场关注中国保险资金动向。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/12/151229_game_of_thrones_pirated" target="bbc-mirror">《权力的游戏》成2015年“被盗版最多次”影视作品</a>
 </h2>
