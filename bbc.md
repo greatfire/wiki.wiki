@@ -39,7 +39,7 @@
 </h2>
 <p>长期在南海保持“中立”的雅加达，为防范可能与中国发生“主权争执”，加强离岛军备。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151229_coc_battery_factory" target="bbc-mirror">大家谈中国：电池企业真的没有污染吗？</a>
 </h2>
