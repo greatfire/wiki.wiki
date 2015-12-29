@@ -21,7 +21,7 @@
 </h2>
 <p>中共中央政治局连续两天召开“专题民主生活会”，习近平要求中央政治局委员”不能有地位上、权力上的优越感“。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_us_is_strike" target="bbc-mirror">美国称针对性空袭炸死10名IS指挥官</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>2015 年没有占中运动带来的轰烈，但是，示威、抵抗、不合作进入了不同的小区，也冲击着一个个的议题，令香港呈现连串的震荡，政治前景不容乐观。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_scs_indonesia_china_defence" target="bbc-mirror">印尼加强南海军备 防患与中国争端</a>
 </h2>
