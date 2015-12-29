@@ -57,7 +57,7 @@
 </h2>
 <p>英格兰北部多城近日遭遇洪泛；气象部门预警代号为“法兰克”的风暴将带来更多降雨。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_olmert_sentenced" target="bbc-mirror">以前总理奥尔默特获减刑至18个月</a>
 </h2>
