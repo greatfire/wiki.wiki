@@ -69,7 +69,7 @@
 </h2>
 <p>日韩达成解决慰安妇问题协议后，台湾外长林永乐称日本“完全了解”且“愿意考虑”解决台湾慰安妇问题。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_ana_comfort_women_japan" target="bbc-mirror">综述：日本为解决慰安妇问题的台前幕后</a>
 </h2>
@@ -80,6 +80,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151229_comfort_women_china_reaction" target="bbc-mirror">日韩慰安妇问题协议让中国网民“失望”</a>
 </h2>
 <p>日韩两国就双方解决慰安妇问题达成了共识,但此次协议并未包括中方，对此中国大陆网友表“失望”。</p>
+<p>
+	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151229_comfort_women_china_reaction" target="bbc-mirror">日解决慰安妇问题诚意　中国：拭目以待</a>
+</h2>
+<p>日本与韩国就双方解决慰安妇问题达成共识后，中国外交部称将对日方之诚意“拭目以待”</p>
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_rome_milan_smog" target="bbc-mirror">意大利罗马和米兰因雾霾限制机动车使用</a>
 </h2>
 <p>米兰在未来三天每天禁止使用汽车和摩托车6个小时，罗马在星期一禁止单牌照号码汽车行驶9个小时，并在星期二对双号汽车做出同样的限制。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_world_north_korea_spy_files" target="bbc-mirror">专家称朝鲜电脑操作系统内置间谍软件</a>
-</h2>
-<p>两位德国研究人员在首次深入分析了朝鲜国内计算机操作系统后发现，操作系统中内置的间谍工具能在电脑处于离线状态下，跟踪到电脑处理过的具体文件。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
