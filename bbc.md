@@ -63,7 +63,7 @@
 </h2>
 <p>人称“上海仔”的香港江湖人士郭永鸿召开记者会，扬言要透露2012年特首选举内情，但记者会被突然取消。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_belgium_arrest" target="bbc-mirror">比利时拘捕两名谋划新年袭击的嫌犯</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>澳大利亚两名部长辞职：一人被指在香港对女下属有“不当行为”，另一人被指泄密。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151229_taiwan_palace_museum_south" target="bbc-mirror">台湾故宫南院展出成龙捐赠“兽首”仿制品引发争议</a>
 </h2>
