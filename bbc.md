@@ -21,7 +21,7 @@
 </h2>
 <p>日韩两国就双方解决慰安妇问题达成了共识,但此次协议并未包括中方，对此中国大陆网友表“失望”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151229_ana_huaxia_bank_purchanse" target="bbc-mirror">观察：德银转售华夏股份　中国险资收购目标指向银行</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>据信在极端天气席卷美国南部和西部后，在过去五天里已经有至少43人遇难。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_taiwan_concert_parties" target="bbc-mirror">特写：从“闪灵”演唱会看台湾新政党的冒起</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>米兰在未来三天每天禁止使用汽车和摩托车6个小时，罗马在星期一禁止单牌照号码汽车行驶9个小时，并在星期二对双号汽车做出同样的限制。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_world_north_korea_spy_files" target="bbc-mirror">专家称朝鲜电脑操作系统内置间谍软件</a>
 </h2>
