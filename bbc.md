@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_belgium_arrest" target="bbc-mirror">比利时拘捕两名谋划新年袭击的嫌犯</a>
+</h2>
+<p>比利时警方拘捕了两名据信计划在除夕袭击布鲁塞尔的嫌犯。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_cuba_china_flight" target="bbc-mirror">哈瓦那首航提升中国在拉丁美洲曝光度</a>
 </h2>
 <p>2003年中国宣布将古巴列入首个拉美旅游目的地。2014年中国是古巴成长最快的游客来源国。中国直飞加勒比首条航线的开通后连接加勒比诸岛间，有望带动中国游客潮。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>日韩两国就双方解决慰安妇问题达成了共识,但此次协议并未包括中方，对此中国大陆网友表“失望”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151229_ana_huaxia_bank_purchanse" target="bbc-mirror">观察：德银转售华夏股份　中国险资收购目标指向银行</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_vichy_regime_achives" target="bbc-mirror">法国开放二战时期亲纳粹维希政府档案</a>
 </h2>
 <p>法国二战期间支持纳粹德国的维希傀儡政权警察和政府部门档案周一（12月28日）首次对外开放。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_liu_xiaobo_birthday" target="bbc-mirror">中国异议人士刘晓波狱中度过60岁生日</a>
-</h2>
-<p>被中国以煽动颠覆罪判刑的诺贝尔和平奖得主刘晓波在狱中度过60岁生日，一些活动人士透过社交媒体贺寿。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
