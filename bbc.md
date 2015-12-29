@@ -21,7 +21,7 @@
 </h2>
 <p>中共中央政治局连续两天召开“专题民主生活会”，习近平要求中央政治局委员”不能有地位上、权力上的优越感“。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_us_is_strike" target="bbc-mirror">美国称针对性空袭炸死10名IS指挥官</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>英格兰北部多城近日遭遇洪泛；气象部门预警代号为“法兰克”的风暴将带来更多降雨。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_olmert_sentenced" target="bbc-mirror">以前总理奥尔默特获减刑至18个月</a>
 </h2>
