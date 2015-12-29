@@ -32,7 +32,7 @@
 </h2>
 <p>日本将赔偿约830万美元，首相安倍晋三向韩国总统朴槿惠道歉。韩国承诺不再就慰安妇问题批评日本，但部分幸存的前慰安妇和反对派人士表示这些举措不够充分。                Jeon Heon-Kyun/European Pressphoto Agency                周一，日本外相岸田文雄（左）和韩国外长尹炳世在新闻发布会现场。                                    Yonhap, via Associated Press                    本周一，日韩外长在韩国光州举行会议，一些韩国女性在等待会议结果。这些女性称自...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20151229/cc29zimmer/" target="nyt-mirror">生物钟如何影响我们的思想和情感？（英文）</a>
 </h2>
