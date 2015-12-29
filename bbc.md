@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_iraq_drive_is" target="bbc-mirror">伊拉克外长称将把“伊斯兰国”驱除出境</a>
+</h2>
+<p>伊拉克军方宣布重夺拉马迪（Ramadi）控制权后，外长贾法里称将把“伊斯兰国”武装驱除出境。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151229_hanergy_share_sales" target="bbc-mirror">前中国首富李河君超低价转让汉能股份</a>
+</h2>
+<p>香港交易所文件证实，中国前首富李河君抛售旗下汉能薄膜发电股份，每股均价仅0.18元人民币。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151229_comfort_women_taiwan_reaction" target="bbc-mirror">“日本愿意考虑台湾慰安妇问题”</a>
+</h2>
+<p>日韩达成解决慰安妇问题协议后，台湾外长林永乐称日本“完全了解”且“愿意考虑”解决台湾慰安妇问题。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_ana_comfort_women_japan" target="bbc-mirror">综述：日本为解决慰安妇问题的台前幕后</a>
 </h2>
 <p>日韩达成解决慰安妇问题协议后，安倍晋三首相提出尽快推进改善两国关系。日本舆论认为韩国是这次协议的主要推手。</p>
@@ -39,19 +57,19 @@
 </h2>
 <p>播出迈入第四年的中世纪奇幻剧集《权力的游戏》登上“被盗版最多次”排行榜第一名。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151228_scotland_tv_sets" target="bbc-mirror">苏格兰仍有数百户人家只收看黑白电视</a>
 </h2>
 <p>BBC英国广播公司电视二台在1967年7月正式推出彩色电视节目，是欧洲最早的彩电节目。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_us_storm_death" target="bbc-mirror">美国圣诞极端天气造成数十人遇难</a>
 </h2>
 <p>据信在极端天气席卷美国南部和西部后，在过去五天里已经有至少43人遇难。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_taiwan_concert_parties" target="bbc-mirror">特写：从“闪灵”演唱会看台湾新政党的冒起</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_bin_laden_bodyguard_died" target="bbc-mirror">本拉登前保镖巴里被证实死亡</a>
 </h2>
 <p>也门当地的医疗消息人士向BBC证实，“基地”组织头目本·拉登的前贴身保镖巴里（Nasser al-Bahri）死于一种长期疾病。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_psychiatrist_robert_spitzer_died" target="bbc-mirror">推动“ 同性恋除病化”精神病学家斯彼德辞世</a>
-</h2>
-<p>建立现代精神障碍分类，并将同性恋从精神病中除名的美国精神病学家罗伯特·斯彼德以83岁之龄辞世。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151228_japan_south_korea_comfort_women" target="bbc-mirror">日韩外长开展解决慰安妇问题会谈</a>
-</h2>
-<p>日本外相岸田文雄前往首尔与韩国外长伊炳世商讨解决二战慰安妇问题。岸田称“希望向一个我能勉强做到的程度调整”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151228_second_child_policy" target="bbc-mirror">中国修订计生法取消“晚婚晚育假”引热议</a>
-</h2>
-<p>中国将在2016年元旦起正式实施新的计划生育法修正案，推行“全面二孩”政策之余，取消晚婚晚育假，引起了公众热议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
