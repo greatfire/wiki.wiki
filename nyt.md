@@ -32,7 +32,7 @@
 </h2>
 <p>日本将赔偿约830万美元，首相安倍晋三向韩国总统朴槿惠道歉。韩国承诺不再就慰安妇问题批评日本，但部分幸存的前慰安妇和反对派人士表示这些举措不够充分。                Jeon Heon-Kyun/European Pressphoto Agency                周一，日本外相岸田文雄（左）和韩国外长尹炳世在新闻发布会现场。                                    Yonhap, via Associated Press                    本周一，日韩外长在韩国光州举行会议，一些韩国女性在等待会议结果。这些女性称自...</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20151229/cc29zimmer/" target="nyt-mirror">生物钟如何影响我们的思想和情感？（英文）</a>
 </h2>
@@ -56,7 +56,7 @@
 </h2>
 <p>在月球表面发现的这种新型玄武岩富含钛铁矿，月球上的其他岩石中也曾发现过这种矿物质。“嫦娥5号”预定于2017年登月，有望将月球土壤样本和岩石带回地球。                CCTV/Agence France-Presse — Getty Images                嫦娥3号探测着陆器在2013年12月拍摄的“玉兔”号月球车。图片截自CCTV的视频。                《自然通讯》(Nature Communications)的一篇报道称，月球表面上发现了一种新型的玄武岩。这种岩石中富含一种称为钛铁矿的黑色矿物，其中所含的氧化铁钛比例很高，月球上的其他岩石...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151229/cc29qinhui/" target="nyt-mirror">秦晖新作的封杀与走不出的秦制</a>
 </h2>
