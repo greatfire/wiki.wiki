@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151231/c31billtrump/" target="nyt-mirror">昔日盟友一朝翻脸，特朗普抨击克林顿夫妇</a>
+</h2>
+<p>当比尔·克林顿身陷性丑闻的时候，特朗普曾挺身而出大力声援。近期，随着与希拉里的选战日趋激烈，特朗普开始重提比尔当年的劣迹，借此攻击对手。                Maring Photography, via Contour by Getty Images                唐纳德和梅兰娜·特朗普在2005年他们的婚礼上与希拉里和比尔·克林顿在一起。                                    Rick Odell/Getty Images                    2008年，威彻斯特特朗普国家高尔夫俱乐部。左起：唐纳德·J·特朗普，迈...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151230/c30db-deutsche/" target="nyt-mirror">外资银行持续撤资：德银出售华夏银行股份</a>
 </h2>
 <p>德银将价值38亿美元的股份转让给中国财险，总收益接近其投资金额的三倍。此前高盛、美银美林等已纷纷从中国银行业撤资。分析称在中国大陆持有少数股权用处不大。德意志银行(Deutsche Bank)也加入了同行的队伍，将其在中国的投资套现。该银行要把在华夏银行持有的19.9%的股份——价值38亿美元——出售给中国人民财产保险股份有限公司(PICC Property and Casualty)。就像高盛(Goldman Sachs)、美银美林(Bank of America Merrill Lynch)等竞争对手之前的情况一样，德意志银行将获得可观回报。此举也相当于承认了，在中国大陆持有少数股权用处不...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151229/c29korea/" target="nyt-mirror">日韩就慰安妇问题达成协议：日本道歉赔偿</a>
 </h2>
 <p>日本将赔偿约830万美元，首相安倍晋三向韩国总统朴槿惠道歉。韩国承诺不再就慰安妇问题批评日本，但部分幸存的前慰安妇和反对派人士表示这些举措不够充分。                Jeon Heon-Kyun/European Pressphoto Agency                周一，日本外相岸田文雄（左）和韩国外长尹炳世在新闻发布会现场。                                    Yonhap, via Associated Press                    本周一，日韩外长在韩国光州举行会议，一些韩国女性在等待会议结果。这些女性称自...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20151229/cc29zimmer/" target="nyt-mirror">生物钟如何影响我们的思想和情感？（英文）</a>
-</h2>
-<p>心理学家通过认知测试发现，人在不同时段擅长做的事情不尽相同。抑郁症、情感障碍等心理疾病也与睡眠和活动周期相关。（中文网欢迎读者试译本文。）                Tim Robinson                                摘要：生物钟就像人体内部的闹钟，早上将我们唤醒，夜晚催我们入眠。不仅如此，生物钟甚至还影响着我们的思想和感情。心理学家通过认知测试发现，人在不同时段擅长做的事情不尽相同。抑郁症、情感障碍等心理疾病也与睡眠和活动周期相关：病患多在夜间失眠，或在白天感到昏昏沉沉。Throughout the day, a clock ticks inside ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
