@@ -51,7 +51,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HW9a?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国皇家莎士比亚剧团将首次访华</a>
 </h2>
@@ -106,7 +106,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWAL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">调查称“东方之星”因罕见强风暴雨翻沉</a>
 </h2>
@@ -517,7 +517,7 @@
 在即将于1月举行的总统选举中，目前民调显示，国民党将铩羽而归。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HVhe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“把希望放在年轻人身上”</a>
 </h2>
