@@ -17,6 +17,97 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HVrb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐袭阴影：在柏林跨年还安全吗？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）今年德国跨年活动的安检将格外严格，尤其是即将举办盛大跨年派对的首都柏林。近几年来，每到12月31日，勃兰登堡门和胜利纪念柱之间的街道上会涌入成千上万的游客和民众，一同庆祝新一年的到来。不过今年想要到现场感受新年气氛的民众，可得做好面对严格安全规范的准备，无论是双肩包、手提包、行李箱、折叠椅、玻璃瓶、爆竹、扩音器和激光笔，都在被禁止携带的清单中。</p>
+<p>
+在新年夜当日，这个所谓的"狂欢区"会被封锁，警方将在各个出入口进行严格安检。届时将有900名警察和600名安保人员执勤，过去的大型跨年派对从未有过数量如此庞大的安全人员。</p>
+<p>
+但至少柏林将如期举行跨年盛宴。莫斯科的红场今年将不向民众开放。法新社引述当地安全力量称，所有试图进入红场的民众都会被警方请离。官方给出的理由是，红场将在跨年夜举办演奏会，由俄罗斯第一频道负责转播，只有受邀的客人方能进场。不过部分莫斯科人认为这只是借口。</p>
+
+<p>
+<b>各国安全力量严阵以待</b></p>
+<p>
+值得注意的是，比利时警方周二表示，两名计划在除夕夜发动恐袭的嫌疑人已被逮捕。自11月的巴黎恐怖袭击发生以来，比利时安全部门一直处于高度戒备状态。当地安全力量近日实施多次搜索和逮捕行动。两名被捕的嫌疑恐怖分子被指控计划在布鲁塞尔发动恐怖袭击，时间很可能在跨年夜。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18950399/18946781" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18946781_401,00.jpg" alt="Aufbau der Festmeile am Brandenburger Tor" title="自巴黎发生恐怖袭击事件以来，德国的安全措施普遍比以往更为严格"></a>
+<p>自巴黎发生恐怖袭击事件以来，德国的安全措施普遍比以往更为严格</p>
+</div> 
+<p>
+奥地利媒体则在圣诞节第二日便报道，多个欧洲大城市传出恐袭警告，信息是来自与奥地利友好的情报机构。据该情报机构提供的消息，可能发动袭击的恐怖分子已经动身前往欧洲。维也纳警方表示，在圣诞节和新年之间，人潮聚集的地点可能发生爆炸物攻击，或是开枪射击等袭击事件，这项预警的危险程度非同一般，欧洲各国的警察机构已经加强保安措施。但奥地利警方不认为有必要取消任何活动。</p>
+<p>
+<b>德国加强安全措施</b></p>
+<p>
+目前看来，柏林的严格保安措施与维也纳的示警并无直接关联，因为柏林警方早在12月22日便发布了相关安全措施。</p>
+<p>
+自巴黎发生恐怖袭击事件以来，德国的安全措施普遍比以往更为严格。例如警方在许多车站持自动步枪巡逻。联邦内政部不愿对维也纳发出的警告直接置评，只表示德国与奥地利伙伴维持密切联系并交换信息。一名发言人对德国之声表示："我们对当地安全措施的细节不予置评。"这名发言人还指出，德国与其他欧洲国家一样，都面临国际恐怖主义的威胁，因此必须严阵以对，德国安全当局将继续听取各种预警，依照当前情况调整安保措施。</p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HW9a?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国皇家莎士比亚剧团将首次访华</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国观众不久后将会欣赏到英国皇家莎士比亚剧团的多部莎翁著名剧作。皇家莎士比亚剧团是英国最著名艺术机构之一，而计划于2016年2月至3月的在华巡回演出也将迎来戏剧家莎士比亚逝世400周年的纪念。</p>
+<p>
+中国观众对莎翁戏剧并不陌生，在大学与中学里，莎士比亚戏剧以各种形式出现在课程内容里。在本次访问北京、上海和香港期间，该剧团将上演艺术指导多兰（Gregory Doran）导演的作品，其中包括《亨利四世》的第1、2、4集。以上三部作品在中国相对陌生，中国观众更熟悉如《罗密欧与朱丽叶》等浪漫戏剧。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E7%9B%9B%E8%B5%9E%E4%B8%AD%E8%8B%B1%E5%85%89%E6%98%8E%E6%9C%AA%E6%9D%A5/a-18794209" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平盛赞中英"光明未来"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家主席习近平周二盛赞与英国紧密关系的"光明未来"。盛大的欢迎仪式后，习近平在英国议会发表演说。此次访问预期将签署超过460亿美元的协议。 (20.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%8B%89%E5%B0%94%E5%A4%AB%E8%B4%B9%E5%9B%A0%E6%96%AF%E8%A2%AB%E8%8E%8E%E7%BF%81%E7%81%B5%E9%AD%82%E9%99%84%E4%BD%93/a-14844680" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">拉尔夫·费因斯被莎翁“灵魂附体”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>柏林电影节向来关注文艺类和批判类的作品，成本高昂、明星扎堆的好莱坞类型大片往往不是这里的主角，今年也不例外。不过有一部同样星光熠熠的电影，也同样引起了人们的高度兴趣。
+(16.02.2011)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+莎士比亚早在19世纪末期便由传教士介绍到中国，但一直到20世纪早期其著作才出现了中译本，最开始时是以查尔斯和玛丽·兰姆（ Charles and Mary Lamb）编写的《莎士比亚戏剧集》的儿童读物形式同中国读者见面。上世纪30、40年代，中国学者、翻译家朱生豪将几乎所有莎士比亚的戏剧翻译成了汉语。但在后来的文革期间，莎翁作品被打入冷宫。</p>
+<p>
+<b>让不同的文化相互靠近</b></p>
+<p>
+多兰导演在皇家莎士比亚剧团的网页上发布声明认为，相互讲述故事可以让两国文化彼此接近。他还指出两国戏剧传统中的相似之处。他说，"中国丰富的戏剧遗产也有着莎士比亚作品的史诗般规模、复杂的内涵以及普世性。中国在其国家教育大纲中要求年轻人学习莎士比亚戏剧。"该网页还透露，2014年英中双边投资会议召开期间，也宣布了皇家莎士比亚剧团计划访华的事宜，但具体行程目前刚刚公布。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18951514/17582548" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17582548_401,00.jpg" alt="William Shakespeare - China" title="莎士比亚的哈姆雷特在香港上演（2014）"></a>
+<p>莎士比亚的哈姆雷特在香港上演（2014）</p>
+</div> <p>
+英国皇家莎士比亚剧团位于沙翁的出生地埃文河畔斯特拉特福（Stratford-on-Avon），该团将中国之行当成一次同中国在文化艺术和教育领域进行广泛交流的机会。本次行程当中，中方还将介绍莎士比亚中译本的最新成就，双方将探讨中国古典戏曲翻译成英文的可能性。</p>
+<p>
+2014年中国国家主席习近平访问英国期间，双方签署了超过300亿英镑的贸易协定，而莎士比亚剧团访华的消息也是那时公布的。不过，习近平对英国的访问并非没有争议。一些人权活动家谴责伦敦政府只热衷于来自中国的大笔投资，而对中国糟糕的人权记录视若无睹。</p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HWAL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">调查称“东方之星”因罕见强风暴雨翻沉</a>
 </h2>
 <p>
@@ -78,7 +169,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HW23?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">推特发布新规加强网络管理</a>
 </h2>
@@ -706,45 +797,6 @@ IBM"绿色地平线（Green Horizons）"项目负责人加蒙斯（Brad Gammons�
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HUiS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">罗马、米兰采取措施抗霾</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）从本周一至本周三，米兰以及附近的帕维亚（Pavia））禁止车辆在上午10点至下午4点之间上路。罗马今明两日则实施单双号交替限行措施。本周一，车牌尾号为双数的车辆限行，周二，车牌尾数为单数的车辆限行。为改善空气质量，罗马这个月已三次采取单双号分别限行的措施。罗马官员表示，污染大的老式汽车已禁止在大部分城区行驶。</p>
-<p>
-为了鼓励人们使用公共交通工具，在限行期间，公共交通降低了车票价格。</p>
-<p>
-南部城市那不勒斯本周也采取了限行措施。只有达到欧洲4号排放标准的车辆才可以上路。</p>
-<p>
-除了车辆限行外，罗马还规定了对家庭取暖的限制措施。</p>
-
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HUet?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">爱看电影的你知道它今天过120岁生日吗？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）1895年12月28日谱写了"活动影像"的序曲：当晚，巴黎卡皮欣大道（Boulevard des Capucine）上的一间咖啡馆里所发生的一切有详细的文字记载，但这一历史性的时刻却没有被照片记录下来。那一天，卢米埃兄弟（Auguste and Louis Lumière）首次在众人面前使用其发明--"电影放映机"，他们如此专注，几乎无暇旁顾。</p>
-<p>
-只有33名观众出席了电影放映活动，主办者对此颇为失望。从活动的宣传海报上不难看出，他们本想制造轰动世界的效应。尽管如此，那个台球室变身电影放映厅的夜晚还是大获成功：观众平生第一次看到活动的影像：这部短片的片名也很简单：《工人离开卢米埃尔工厂》。</p>
-<p>
-<b>发明达人兄弟档</b></p>
-<p>
-卢米埃兄弟在自家的工厂大门前拍摄了这部黑白短片。世界首部影片片长仅有数十秒：工厂大门、工人下班离开工厂、一只在人群中活蹦乱跳的狗。</p>
-<div class="col2"><iframe width="460" height="259" src="http://www.youtube.com/embed/4nj0vEO4Q6s" frameborder="0" allowfullscreen></iframe></div> <p>
-卢米埃兄弟作为富有想象力的发明者在法国内外远近闻名。他们在里昂拥有一家生产摄影感光板的工厂，用工人数超过300人。他们很早就发明了一种全新的电影技术：可以连续放映单个图像的"放映机"。他们最初放映短片时还曾令观众陷入恐慌：一部影片展现了火车进站的画面，部分观众惊吓地躲到了座椅的后面。</p>
-<p>
-卢米埃兄弟也是研发彩色照片制作技术的先驱者。1907年，他们获得奥托克罗姆（autochrome）的专利，这是第一个成功走向商业化应用的彩色拍照技术。他们不太关注拍摄对象，主要关心制作新型彩色照片的技术。但是他们后来失去了升级其发明的兴趣。19世纪90年代末期，他们将自己的器械和专利售予百代公司（Pathé Frères），该公司之后成为电影工业的创始者。</p>
-<p>
-卢米埃兄弟并不是当时唯一会向观众在大幕布上放映影片的人。美国、英国、德国也都有人独立地发明了放映机。但是人们还是将电影的诞生归功于这对法国兄弟：1895年，图片会动的那一刻……</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>

@@ -21,7 +21,7 @@
 </h2>
 <p>中国外交部发言人回应被驱逐的法国记者郭玉指受到死亡威胁的指称时说，她的第一反应应该是报警，而不是向媒体宣扬。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_china_ship_report" target="bbc-mirror">中国官方公布“东方之星”客轮翻沉调查报告</a>
 </h2>
