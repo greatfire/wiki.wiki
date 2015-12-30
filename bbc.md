@@ -35,11 +35,17 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_china_zhou_enlai_secret_book" target="bbc-mirror">香港新书：中国开国元勋周恩来“是同志”</a>
+</h2>
+<p>作家蔡咏梅所著《周恩来的秘密情感世界》于周三（12月30日）在香港出版，书中指出中国开国元勋、前总理周恩来“是同志”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_el_nino_crisis" target="bbc-mirror">厄尔尼诺现象“可能造成人道危机”</a>
 </h2>
 <p>援助组织说，有纪录以来最强劲的厄尔尼诺气候循环很可能在2016年令数以百万人受到饥饿和疾病的威胁。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/12/151230_viewpoint_yearend_europe_elections" target="bbc-mirror">观点：变动中的民主——盘点2015年的欧洲大选</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>深圳福田高铁站成为中国以至于亚洲最大的地下火车站。这让已延误两年的香港高铁工程再次受到注视。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_taiwan_election_new_party" target="bbc-mirror">特写：台湾最老小党“新党”靠新生代力搏重生</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>中国救援人员在山东平邑玉荣石膏矿坍塌事故发生五天后，在矿井内发现八名幸存者。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_taiwan_china_hotline" target="bbc-mirror">两岸热线启用　张志军夏立言互祝新年快乐</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>美军称在针对“伊斯兰国”武装的空袭行动中炸死了10名指挥官，当中有人与上月发生的巴黎袭击有关。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151230_china_petro_price_suspended" target="bbc-mirror">国际油价持续暴跌　中国停止下调零售价格</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_china_onebeltoneroad" target="bbc-mirror">中国：一带一路不是地缘政治工具</a>
 </h2>
 <p>中国外交部发言人针对外媒称“一带一路战略正引发地缘政治紧张”的评论做出反驳。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_pakistan_bombing" target="bbc-mirror">巴基斯坦西北部炸弹攻击至少22人死亡</a>
-</h2>
-<p>一个在2014年从巴基斯坦塔利班分离出来的名叫“贾马特阿赫拉尔”的组织声称发动了这次攻击。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
