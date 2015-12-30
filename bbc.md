@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151230_coc_china_officers_showing_their_wage" target="bbc-mirror">大家谈中国：贪官为何要“晒工资、哭吼穷”</a>
+</h2>
+<p>近日有媒体总结出在过去那些晒过工资，也在公众场合里哭过穷的官员的特性，现如今一个接一个的给落马了。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_gauthier_cfm" target="bbc-mirror">中国外交部：“法国记者受死亡威胁应报警”</a>
 </h2>
 <p>中国外交部发言人回应被驱逐的法国记者郭玉指受到死亡威胁的指称时说，她的第一反应应该是报警，而不是向媒体宣扬。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151229_london_attack_plot_trial" target="bbc-mirror">法庭认定一对英国夫妇策划攻击伦敦目标</a>
 </h2>
 <p>拉赫曼在妻子萨娜·汗的资助下，在家中储存了足以制造一枚大型炸弹的化学药品，而且拍摄了自己引爆一个小型爆炸装置的视频。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_china_onebeltoneroad" target="bbc-mirror">中国：一带一路不是地缘政治工具</a>
-</h2>
-<p>中国外交部发言人针对外媒称“一带一路战略正引发地缘政治紧张”的评论做出反驳。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

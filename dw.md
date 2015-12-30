@@ -51,7 +51,7 @@
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HW9a?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国皇家莎士比亚剧团将首次访华</a>
 </h2>
@@ -453,7 +453,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HVwJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两岸设立“热线” 夏张互祝新年</a>
 </h2>
