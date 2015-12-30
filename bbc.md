@@ -39,7 +39,7 @@
 </h2>
 <p>台湾2016年大选有多个新兴小政党角逐立委议席，而创党22年的新党也希望通过新生代重振雄风。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_china_mine_collapse" target="bbc-mirror">山东平邑石膏矿坍塌现场发现生还者</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>朝鲜负责对韩工作的劳动党中央统战部长金养建撞车身亡，终年73岁。朝鲜将为其举行国葬。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_us_storms_missouri" target="bbc-mirror">美国密苏里洪水致密西西比部分河段封闭</a>
 </h2>

@@ -38,7 +38,13 @@
 </h2>
 <p>2015年充斥着恐怖袭击、移民危机、数以千计的死亡、夸夸其谈或好战的“政治明星”。这也让即将到来的新年充满了不确定，令人担忧。                                                送旧岁，迎新年。帕特里克·恰帕特(Patrick Chappatte)是《国际纽约时报》的社论漫画家。 相关文章:纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151230/c30putin/" target="nyt-mirror">克里姆林宫的新年礼物：普京语录</a>
+</h2>
+<p>俄罗斯人现在有了普京语录。这本400页的书辑录了普京过去12年间的讲话与采访片断。克里姆林宫把它作为礼物送给俄罗斯官员。此书的中英文版也在计划中。                Pool photo by Maxim Shipenkov                弗拉基米尔·V.·普京总统上周在克里姆林宫。在过去12年中，他最睿智的言论被编纂成了一本400页的书，书名低调地称为《改变世界的话》。                莫斯科——克里姆林宫在这个假日时节向一些经过精心挑选的俄罗斯官员送上了一份特别的礼物。这份礼物是一些语录。但并不是随便哪个人的语录，而是汇集了弗拉基米尔·V·普京(V...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20150503/c08kirp/" target="nyt-mirror">别放弃那些问题青少年们</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151228/c28cashless/" target="nyt-mirror">瑞典迈向无现金的未来</a>
 </h2>
 <p>今年瑞典消费付款只有五分之一是现金支付，移动应用和卡片支付成为主流，很多银行已不再接受或分发现金。但批评者也担忧随之而来的电子欺诈犯罪和侵犯隐私的威胁。                Linus Sundahl-Djerf for The New York Times                瑞典流行乐队Abba前成员比约恩·奥瓦尔斯在斯德哥尔摩的一个小亭子旁买报纸和苏打水。无论花费额度多小，他都不会用现金。                                    Linus Sundahl-Djerf for The New York Times             ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20151228/t28district/" target="nyt-mirror">拒绝亚裔“学霸”？白人家长反击中式虎妈</a>
-</h2>
-<p>美国中学生学业压力是否太大，影响身心健康？这个问题引发了一场全国大辩论。白人家长往往担心孩子负担太重，不利于全面发展；亚裔家长则支持增加课业难度和竞争性。                Mark Makela for The New York Times                新泽西州西温莎市的格罗夫尔中学本月召开的校董会挤满了人。这个学区正在就学生所承受的压力展开大讨论，而讨论的分歧双方往往分属两个种族阵营。                                    Mark Makela for The New York Times                   ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
