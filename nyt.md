@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151230/c30putin/" target="nyt-mirror">克林姆林宫的新年礼物：普京语录</a>
+</h2>
+<p>俄罗斯人现在有了普京语录。这本400页的书辑录了普京过去12年间的讲话与采访片断。克里姆林宫把它作为礼物送给俄罗斯官员。此书的中英文版也在计划中。                Pool photo by Maxim Shipenkov                弗拉基米尔·V.·普京总统上周在克里姆林宫。在过去12年中，他最睿智的言论被编纂成了一本400页的书，书名低调地称为《改变世界的话》。                莫斯科——克里姆林宫在这个假日时节向一些经过精心挑选的俄罗斯官员送上了一份特别的礼物。这份礼物是一些语录。但并不是随便哪个人的语录，而是汇集了弗拉基米尔·V·普京(V...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150619/c19sinosphere-rare-direct-appeal-to-xi-jinping-appears-then-disap/" target="nyt-mirror">习近平考察途中女子喊冤视频曝光</a>
 </h2>
 <p>一段网络视频拍到习近平在贵州遵义考察，一女子冲向车队疑为喊冤，但被夹道欢迎者制服的过程，但这段视频被迅速地从微博上删去。                Andy Wong/Associated Press                习近平                官方的新闻媒体播放了国家主席习近平本周考察西南部省份贵州期间，受到群众热情欢迎的场面。新闻中的习近平以通常的形象出现，带领着与自己穿着相同的随从们，不时地与群众握手，还向他们挥手致意。微博平台上来自似乎是旁观者的照片和视频也没有偏离这个脚本。然而，一位旁观者捕捉到了一段极不寻常场景的视频：一名女子朝国家主席的车队跑来，她为了...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151229/c29obs-moon/" target="nyt-mirror">“嫦娥三号”在月球发现新型岩石</a>
 </h2>
 <p>在月球表面发现的这种新型玄武岩富含钛铁矿，月球上的其他岩石中也曾发现过这种矿物质。“嫦娥5号”预定于2017年登月，有望将月球土壤样本和岩石带回地球。                CCTV/Agence France-Presse — Getty Images                嫦娥3号探测着陆器在2013年12月拍摄的“玉兔”号月球车。图片截自CCTV的视频。                《自然通讯》(Nature Communications)的一篇报道称，月球表面上发现了一种新型的玄武岩。这种岩石中富含一种称为钛铁矿的黑色矿物，其中所含的氧化铁钛比例很高，月球上的其他岩石...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20151229/t29cuban-cigars/" target="nyt-mirror">美国一位雪茄爱好者的古巴寻宝之旅</a>
-</h2>
-<p>雪茄爱好者是一群挑剔鬼，但大多数人都会同意：古巴因为其得天独厚的阳光、土壤及湿度，造就了世界上最可口的雪茄。美国一位雪茄爱好者记录了他的古巴寻宝之旅。                Todd Heisler/The New York Times                通往比那尔德里奥省的亚历杭德罗·罗瓦伊纳烟草种植园的道路。                                    Todd Heisler/The New York Times                    79岁的马米诺·冈萨雷斯·戈麦斯(Mamino Gonzalez Gomez)向我们展示他的...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

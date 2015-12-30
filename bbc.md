@@ -63,7 +63,7 @@
 </h2>
 <p>国际石油价格持续下跌，但中国发改委再次未按机制调整成品油价格。预计新调价机制出台前将暂缓调整。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_north_korea_death" target="bbc-mirror">朝鲜对韩工作大员　劳动党统战部长金养建车祸身亡</a>
 </h2>
