@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_belgium_alert" target="bbc-mirror">因恐袭警报布鲁塞尔取消新年烟花庆祝</a>
+</h2>
+<p>比利时首都布鲁塞尔因为收到可能发生恐怖袭击的警报，取消新年烟花庆祝活动。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151230_aud_yangtze_relative" target="bbc-mirror">音频：长江沉船遇难者家人谈事件报告</a>
 </h2>
 <p>中国官方于周三（12月30日）公布了6月长江沉船事件的报告，但遇难者家属之一的李女士却表示不接受报告的内容。</p>
@@ -69,13 +75,13 @@
 </h2>
 <p>作家蔡咏梅所著《周恩来的秘密情感世界》于周三（12月30日）在香港出版，书中指出中国开国元勋、前总理周恩来“是同志”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_el_nino_crisis" target="bbc-mirror">厄尔尼诺现象“可能造成人道危机”</a>
 </h2>
 <p>援助组织说，有纪录以来最强劲的厄尔尼诺气候循环很可能在2016年令数以百万人受到饥饿和疾病的威胁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/12/151230_viewpoint_yearend_europe_elections" target="bbc-mirror">观点：变动中的民主——盘点2015年的欧洲大选</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151230_china_petro_price_suspended" target="bbc-mirror">国际油价持续暴跌　中国停止下调零售价格</a>
 </h2>
 <p>国际石油价格持续下跌，但中国发改委再次未按机制调整成品油价格。预计新调价机制出台前将暂缓调整。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_north_korea_death" target="bbc-mirror">朝鲜对韩工作大员　劳动党统战部长金养建车祸身亡</a>
-</h2>
-<p>朝鲜负责对韩工作的劳动党中央统战部长金养建撞车身亡，终年73岁。朝鲜将为其举行国葬。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
