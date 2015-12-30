@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://db4ntzw9weua3.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d23aogqa1gwht.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,9 +21,58 @@
                 <td></td>
                 
         
-        <td><a href="https://db4ntzw9weua3.cloudfront.net">https://db4ntzw9weua3.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d23aogqa1gwht.cloudfront.net">https://d23aogqa1gwht.cloudfront.net</a><br/><a href="https://d2tnzki5qovk8o.cloudfront.net">https://d2tnzki5qovk8o.cloudfront.net</a><br/><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2015/12/423172/" target="cdt-mirror">文山娃：中國文人的“金蓮”情結——微博名士口業小錄</a>
+</h2>
+<p><p>於中華傳統，有些個男性學者們繼承得最好的，恐怕就是“金蓮文化”——把對著女性比拼把玩色情文字的技巧，視為雅。</p>
+<p>【上流文人 下流表達 】</p>
+<p>老左識途：共青團網絡智庫專家 歐美同學會會員 微博社區專家委員<br><a href="http://chinadigitaltimes.net/chinese/files/2015/12/562D0BBC-AACC-45D6-A91F-17111FA4FD1D.jpg" rel="attachment wp-att-423181"><img src="http://chinadigitaltimes.net/chinese/files/2015/12/562D0BBC-AACC-45D6-A91F-17111FA4FD1D.jpg" alt="562D0BBC-AACC-45D6-A91F-17111FA4FD1D" width="440" height="781" srcset="http://chinadigitaltimes.net/chinese/files/2015/12/562D0BBC-AACC-45D6-A91F-17111FA4FD1D-169x300.jpg 169w, http://chinadigitaltimes.net/chinese/files/2015/12/562D0BBC-AACC-45D6-A91F-17111FA4FD1D.jpg 440w" sizes="(max-width: 440px) 100vw, 440px"></a></p>
+<p>戴旭：團中央網絡智庫專家 微博社區專家委員<br><a href="http://chinadigitaltimes.net/chinese/files/2015/12/92EB135F-E754-492F-9890-A1AB22A780DD.jpg" rel="attachment wp-att-423179"><img src="http://chinadigitaltimes.net/chinese/files/2015/12/92EB135F-E754-492F-9890-A1AB22A780DD.jpg" alt="92EB135F-E754-492F-9890-A1AB22A780DD" width="440" height="781" srcset="http://chinadigitaltimes.net/chinese/files/2015/12/92EB135F-E754-492F-9890-A1AB22A780DD-169x300.jpg 169w, http://chinadigitaltimes.net/chinese/files/2015/12/92EB135F-E754-492F-9890-A1AB22A780DD.jpg 440w" sizes="(max-width: 440px) 100vw, 440px"></a></p>
+<p>點子正：團中央網絡智庫專家 前新華社記者 瀋陽城市學院兼職教授<br><a href="http://chinadigitaltimes.net/chinese/files/2015/12/8F6AE7FA-AE1F-4AE5-8691-83402E2D6BAE.jpg" rel="attachment wp-att-423176"><img src="http://chinadigitaltimes.net/chinese/files/2015/12/8F6AE7FA-AE1F-4AE5-8691-83402E2D6BAE.jpg" alt="8F6AE7FA-AE1F-4AE5-8691-83402E2D6BAE" width="440" height="781" srcset="http://chinadigitaltimes.net/chinese/files/2015/12/8F6AE7FA-AE1F-4AE5-8691-83402E2D6BAE-169x300.jpg 169w, http://chinadigitaltimes.net/chinese/files/2015/12/8F6AE7FA-AE1F-4AE5-8691-83402E2D6BAE.jpg 440w" sizes="(max-width: 440px) 100vw, 440px"></a></p>
+<p>郭松民：前 空軍飛行員 《國企》雜誌研究部主任<br><a href="http://chinadigitaltimes.net/chinese/files/2015/12/ADDE9A76-F092-453A-95D0-F23573E452E6.jpg" rel="attachment wp-att-423184"><img src="http://chinadigitaltimes.net/chinese/files/2015/12/ADDE9A76-F092-453A-95D0-F23573E452E6.jpg" alt="ADDE9A76-F092-453A-95D0-F23573E452E6" width="440" height="781" srcset="http://chinadigitaltimes.net/chinese/files/2015/12/ADDE9A76-F092-453A-95D0-F23573E452E6-169x300.jpg 169w, http://chinadigitaltimes.net/chinese/files/2015/12/ADDE9A76-F092-453A-95D0-F23573E452E6.jpg 440w" sizes="(max-width: 440px) 100vw, 440px"></a></p>
+<p>椒江葉Sir：台州市公安局椒江分局民警 新浪微博社區專家委員 浙江最美警察候選人<br><a href="http://chinadigitaltimes.net/chinese/files/2015/12/466973AD-180D-438A-BC0D-F18626402F28.jpg" rel="attachment wp-att-423182"><img src="http://chinadigitaltimes.net/chinese/files/2015/12/466973AD-180D-438A-BC0D-F18626402F28.jpg" alt="466973AD-180D-438A-BC0D-F18626402F28" width="440" height="781" srcset="http://chinadigitaltimes.net/chinese/files/2015/12/466973AD-180D-438A-BC0D-F18626402F28-169x300.jpg 169w, http://chinadigitaltimes.net/chinese/files/2015/12/466973AD-180D-438A-BC0D-F18626402F28.jpg 440w" sizes="(max-width: 440px) 100vw, 440px"></a></p>
+<p>老辣陳香：台州市委宣傳部幹部<br><a href="http://chinadigitaltimes.net/chinese/files/2015/12/40F63163-813B-40FA-AF62-59F06045CB4D.jpg" rel="attachment wp-att-423178"><img src="http://chinadigitaltimes.net/chinese/files/2015/12/40F63163-813B-40FA-AF62-59F06045CB4D.jpg" alt="40F63163-813B-40FA-AF62-59F06045CB4D" width="440" height="781" srcset="http://chinadigitaltimes.net/chinese/files/2015/12/40F63163-813B-40FA-AF62-59F06045CB4D-169x300.jpg 169w, http://chinadigitaltimes.net/chinese/files/2015/12/40F63163-813B-40FA-AF62-59F06045CB4D.jpg 440w" sizes="(max-width: 440px) 100vw, 440px"></a></p>
+<p>孤煙暮蟬：惠州公務員<br><a href="http://chinadigitaltimes.net/chinese/files/2015/12/115D9E55-2D72-4621-B52F-8833A8B6EBE4.jpg" rel="attachment wp-att-423180"><img src="http://chinadigitaltimes.net/chinese/files/2015/12/115D9E55-2D72-4621-B52F-8833A8B6EBE4.jpg" alt="115D9E55-2D72-4621-B52F-8833A8B6EBE4" width="440" height="781" srcset="http://chinadigitaltimes.net/chinese/files/2015/12/115D9E55-2D72-4621-B52F-8833A8B6EBE4-169x300.jpg 169w, http://chinadigitaltimes.net/chinese/files/2015/12/115D9E55-2D72-4621-B52F-8833A8B6EBE4.jpg 440w" sizes="(max-width: 440px) 100vw, 440px"></a><br><a href="http://chinadigitaltimes.net/chinese/files/2015/12/0B35A052-5B15-43CB-BE51-9505A979A9DC.jpg" rel="attachment wp-att-423173"><img src="http://chinadigitaltimes.net/chinese/files/2015/12/0B35A052-5B15-43CB-BE51-9505A979A9DC.jpg" alt="0B35A052-5B15-43CB-BE51-9505A979A9DC" width="440" height="1116" srcset="http://chinadigitaltimes.net/chinese/files/2015/12/0B35A052-5B15-43CB-BE51-9505A979A9DC-404x1024.jpg 404w, http://chinadigitaltimes.net/chinese/files/2015/12/0B35A052-5B15-43CB-BE51-9505A979A9DC.jpg 440w" sizes="(max-width: 440px) 100vw, 440px"></a></p>
+<p>郝連勃勃大王：國家一級作家 央視《百家講壇》主講<br><a href="http://chinadigitaltimes.net/chinese/files/2015/12/B1C449FC-74B6-42C4-97D1-0C2AC30B208E.jpg" rel="attachment wp-att-423185"><img src="http://chinadigitaltimes.net/chinese/files/2015/12/B1C449FC-74B6-42C4-97D1-0C2AC30B208E.jpg" alt="B1C449FC-74B6-42C4-97D1-0C2AC30B208E" width="440" height="782"></a></p>
+<p>胡楊麟：民間武裝運動導師<br><a href="http://chinadigitaltimes.net/chinese/files/2015/12/8BCFE88C-A7C1-48B6-AFC5-C453CA0F6BA5.jpg" rel="attachment wp-att-423175"><img src="http://chinadigitaltimes.net/chinese/files/2015/12/8BCFE88C-A7C1-48B6-AFC5-C453CA0F6BA5.jpg" alt="8BCFE88C-A7C1-48B6-AFC5-C453CA0F6BA5" width="440" height=""></a><br><a href="http://chinadigitaltimes.net/chinese/files/2015/12/1AB7DEF2-C0C8-49DD-B364-A37E43C01AEA.jpg" rel="attachment wp-att-423174"><img src="http://chinadigitaltimes.net/chinese/files/2015/12/1AB7DEF2-C0C8-49DD-B364-A37E43C01AEA.jpg" alt="1AB7DEF2-C0C8-49DD-B364-A37E43C01AEA" width="440" height="781" srcset="http://chinadigitaltimes.net/chinese/files/2015/12/1AB7DEF2-C0C8-49DD-B364-A37E43C01AEA-169x300.jpg 169w, http://chinadigitaltimes.net/chinese/files/2015/12/1AB7DEF2-C0C8-49DD-B364-A37E43C01AEA.jpg 440w" sizes="(max-width: 440px) 100vw, 440px"></a></p>
+<p>紀許光：前山東平度政府參事 美國華埠 『移民報』主編<br><a href="http://chinadigitaltimes.net/chinese/files/2015/12/A18F6539-76B7-495B-B9F8-0937F0963267.jpg" rel="attachment wp-att-423183"><img src="http://chinadigitaltimes.net/chinese/files/2015/12/A18F6539-76B7-495B-B9F8-0937F0963267.jpg" alt="A18F6539-76B7-495B-B9F8-0937F0963267" width="440" height="781" srcset="http://chinadigitaltimes.net/chinese/files/2015/12/A18F6539-76B7-495B-B9F8-0937F0963267-169x300.jpg 169w, http://chinadigitaltimes.net/chinese/files/2015/12/A18F6539-76B7-495B-B9F8-0937F0963267-577x1024.jpg 577w, http://chinadigitaltimes.net/chinese/files/2015/12/A18F6539-76B7-495B-B9F8-0937F0963267.jpg 640w" sizes="(max-width: 440px) 100vw, 440px"></a></p>
+<p>蔡小心：微博社區專家委員會成員 著名紅二代（註：核心）<br><a href="http://chinadigitaltimes.net/chinese/files/2015/12/31A4B08E-CA7E-4D33-B87F-E98CAA48DA4C.jpg" rel="attachment wp-att-423177"><img src="http://chinadigitaltimes.net/chinese/files/2015/12/31A4B08E-CA7E-4D33-B87F-E98CAA48DA4C.jpg" alt="31A4B08E-CA7E-4D33-B87F-E98CAA48DA4C" width="440" height="781" srcset="http://chinadigitaltimes.net/chinese/files/2015/12/31A4B08E-CA7E-4D33-B87F-E98CAA48DA4C-169x300.jpg 169w, http://chinadigitaltimes.net/chinese/files/2015/12/31A4B08E-CA7E-4D33-B87F-E98CAA48DA4C.jpg 440w" sizes="(max-width: 440px) 100vw, 440px"></a></p>
+<p>上述公共知識份子，多有共青團智庫背景，亦多為新浪倚重并延請為微博社區專家委員。</p>
+<p>由此可見，團宣頗看中思想開放、語言犀利的人才。7月間，文登侯聚森等五人因打架被公安处理，一群古惑仔揮霍青春而已，結果變成今年比較重要的愛國示威遊行。最大的看点是舉國團宣的表現，紛紛表態力挺文登侯：一個有黃色語言天賦的紅色小孩。</p>
+<p>微博名士嘯聚，捫虱座談風月。</p>
+<p>坊間有詩贊這一時之盛：</p>
+<p>俱往矣！數下流人物，還看今朝。</p>
+<hr><p><small>© Sandra Fu for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
+<a href="https://chinadigitaltimes.net/chinese/2015/12/423172/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E7%A5%9E%E5%A5%87%E7%9A%84%E5%9B%BD%E5%BA%A6/?category=18271" rel="tag">神奇的国度</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A5%89%E6%97%A8%E7%88%B1%E5%9B%BD/?category=18271" rel="tag">奉旨爱国</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%88%86%E8%AE%BA%E5%BC%95%E5%AF%BC/?category=18271" rel="tag">舆论引导</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%AD%A3%E8%83%BD%E9%87%8F/?category=18271" rel="tag">正能量</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%82%B9%E5%AD%90%E6%AD%A3/?category=18271" rel="tag">点子正</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%88%B4%E6%97%AD/?category=18271" rel="tag">戴旭</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%AB%98%E7%BA%A7%E4%BA%94%E6%AF%9B/?category=18271" rel="tag">高级五毛</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%8A%B1%E5%8D%83%E8%8A%B3/?category=18271" rel="tag">花千芳</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%83%A1%E6%9D%A8%E9%BA%9F/?category=18271" rel="tag">胡杨麟</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%BE%A1%E7%94%A8%E4%BA%94%E6%AF%9B/?category=18271" rel="tag">御用五毛</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD%E5%A5%BD%E7%BD%91%E6%B0%91/?category=18271" rel="tag">中国好网民</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="https://chinadigitaltimes.net/chinese/2015/12/%E6%9D%8E%E5%B0%8F%E4%B9%96%EF%BC%9A%E5%BE%A1%E7%94%A8%E9%94%AE%E7%9B%98/" target="cdt-mirror">Blog图党｜李小乖：御用键盘</a>
+</h2>
+<p><p>中国共产党中央委员会总书记，中共中央军事委员会主席，中华人民共和国主席，中华人民共和国中央军事委员会主席（没错偶就是为了凑字数…)习近平近日亲自发微博，却被无聊网民嘲笑一指禅甚至怀疑他可能不会打字，这事小乖觉得实在遗憾，这完全是有关部门没安排好哎。领导亲自作秀这种事要么就来真的，像人家影帝就真哭，实在不行就干脆仪式化，连一些晚会的启动仪式都会做一个像征性的按钮让领导们亲自按一下，虽然看起来有点傻，但没人觉得有问题，因为大家都知道是个仪式嘛。 现在倒好，弄得不伦不类，真不真假不假的，我大天朝大内没人呀哼哼。</p>
+<p>好吧，字数凑得差不多了，小乖最后友情提供个方案：做一个主席御用键盘，产品设计如图所示。</p>
+<p><a href="http://chinadigitaltimes.net/chinese/files/2015/12/%E5%BE%A1%E7%94%A8%E9%94%AE%E7%9B%98.jpg" rel="attachment wp-att-423193"><img src="http://chinadigitaltimes.net/chinese/files/2015/12/%E5%BE%A1%E7%94%A8%E9%94%AE%E7%9B%98.jpg" alt="李小乖_御用键盘" width="560" height="420" srcset="http://chinadigitaltimes.net/chinese/files/2015/12/御用键盘-300x225.jpg 300w, http://chinadigitaltimes.net/chinese/files/2015/12/御用键盘.jpg 640w" sizes="(max-width: 560px) 100vw, 560px"></a></p>
+<p>整个产品只有一个按纽，简洁到极致，是继抽水马桶后人类第二大伟大的产品。</p>
+<p>功能就是一键发微博，傻瓜都会用，这人性化操作连苹果手提电话公司的乔总经理看到都要服。</p>
+<p>这键盘平时就让丽媛同志装包里拎着，去到哪里主席都可以随时来一发，嗯，就是来一个“发”微博的动作，凌厉，霸气，比随身带一核按纽还帅哦。</p>
+<p><a href="http://chinadigitaltimes.net/chinese/files/2015/12/%E6%9D%8E%E5%B0%8F%E4%B9%962.png" rel="attachment wp-att-423196"><img src="http://chinadigitaltimes.net/chinese/files/2015/12/%E6%9D%8E%E5%B0%8F%E4%B9%962.png" alt="李小乖2" width="146" height="147"></a></p>
+<p>李小乖 網絡漫畫工作者,<br>
+漫畫博客【blog圖黨】™ 的永遠唯一作者，網易新聞『老衲局長小李』系列漫畫的作者。<br>
+微信ID：Blogtdorg<br><a href="http://chinadigitaltimes.net/chinese/files/2015/06/%E6%9D%8E%E5%B0%8F%E4%B9%96.jpg" rel="attachment wp-att-394840"><img src="http://chinadigitaltimes.net/chinese/files/2015/06/%E6%9D%8E%E5%B0%8F%E4%B9%96.jpg" alt="李小乖" width="275" height="275" srcset="http://chinadigitaltimes.net/chinese/files/2015/06/李小乖-150x150.jpg 150w, http://chinadigitaltimes.net/chinese/files/2015/06/李小乖-300x300.jpg 300w, http://chinadigitaltimes.net/chinese/files/2015/06/李小乖-70x70.jpg 70w, http://chinadigitaltimes.net/chinese/files/2015/06/李小乖-50x50.jpg 50w, http://chinadigitaltimes.net/chinese/files/2015/06/李小乖.jpg 430w" sizes="(max-width: 275px) 100vw, 275px"></a><br>
+长按二维码关注【blog图党】™</p>
+<hr><p><small>© Sandra Fu for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
+<a href="https://chinadigitaltimes.net/chinese/2015/12/%E6%9D%8E%E5%B0%8F%E4%B9%96%EF%BC%9A%E5%BE%A1%E7%94%A8%E9%94%AE%E7%9B%98/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BD%91%E7%BB%9C%E5%AE%A1%E6%9F%A5/?category=18271" rel="tag">网络审查</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E8%BF%91%E5%B9%B3/?category=18271" rel="tag">习近平</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BC%9F%E5%85%89%E6%AD%A3/?category=18271" rel="tag">伟光正</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E7%A6%81%E8%AF%84/?category=18271" rel="tag">习禁评</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/12/%E7%BA%BD%E7%BA%A6%E6%97%B6%E6%8A%A5-%E8%89%BE%E6%9C%AA%E6%9C%AA%EF%BC%9A%E6%B5%A6%E5%BF%97%E5%BC%BA%E6%A1%88%E5%B8%A6%E7%BB%99%E6%88%91%E4%BB%AC%E7%9A%84%E5%B8%8C%E6%9C%9B%E4%B8%8E%E5%8B%87/" target="cdt-mirror">纽约时报 | 艾未未：浦志强案带给我们的希望与勇气</a>
 </h2>
 <p><p><img src="http://chinadigitaltimes.net/chinese/files/2015/12/22weiweiart-articleLarge.jpg" alt="浦志强案" width="600" height="360" srcset="http://chinadigitaltimes.net/chinese/files/2015/12/22weiweiart-articleLarge-300x180.jpg 300w, http://chinadigitaltimes.net/chinese/files/2015/12/22weiweiart-articleLarge-80x48.jpg 80w, http://chinadigitaltimes.net/chinese/files/2015/12/22weiweiart-articleLarge.jpg 600w" sizes="(max-width: 600px) 100vw, 600px"></p>
@@ -630,57 +679,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E9%A6%99%E6%B8%AF
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2015/12/%E3%80%90%E4%B9%A0%E6%80%BB%E6%97%A5%E8%AE%B0%E3%80%91-%E4%B9%A0%E6%80%BB%E4%B8%8E%E5%88%98%E6%BA%90%E8%B0%88%E6%AF%9B%E5%88%98/" target="cdt-mirror">【习总日记】 习总与刘源谈毛刘</a>
-</h2>
-<p><p><img src="http://chinadigitaltimes.net/chinese/files/2015/10/24_avatar_big.jpg" alt="习总日记" width="232" height="174">（2015，12，26 ）</p>
-<p>今天是毛主席122周年冥诞。找来刘源一起吃饭，谈论毛主席和刘源的父亲刘少奇。</p>
-<p>习：刘源，你是怎么理解历史悲剧？</p>
-<p>刘：对家母的回答，当时我也想不通。我问家母，难道党就不能问毛主席的罪吗？母亲回答说，儿子，你父亲贵为国家主席，位列党内第二把手，毛主席的接班人，所以党内党外才如此关注他的悲剧。你想想，若你父亲只是一个地方干部，甚至是一个普通党员，谁会关心他的生死。你也知道，光死于文革之手的各级干部数以万计，死于文革的普通党员和人民群众更是千万计。所以我只能说，这是历史悲剧，不能怪罪于毛主席一人。</p>
-<p>习：我父亲平反后，也是有类似的看法。这本账无法算。因为无论怎么算，算到最后一定会落到每一个共产党员头上，尤其是如你父亲和我父亲，这些追随毛主席闹革命的无产阶级革命家头上。</p>
-<p>刘：有人说刘源啊，共产党对你而言有杀父之仇，你怎么还无耻地继续与共产党为伍。杀父之仇难道你忘记了吗？</p>
-<p>习：是啊，自新中国成立后政治运动一波接一波，历次运动都是由党发动杀人无数。若追究起来，党的高级领导干部包括我们的父亲，或多或少都背负血债。所以，也只能用历史悲剧来解释。</p>
-<p>刘：你父亲受迫害早，血债也少。我父亲跟毛主席跟得紧，地位高，血债也多。</p>
-<p>习：都是革命党，闹革命就是杀人。只可惜建国之后，还如此疯狂地搞运动杀人，就有点说不过去了。</p>
-<p>刘：都是老毛，什么无产阶级专政下继续革命理论。继续革命，就意味着继续杀人。</p>
-<p>习：你看现在，我们最多抓几个关几个，他们意见大得不得了。似乎我才是独裁者，反而毛主席是大救星。每逢12月26日，天安门纪念堂，湖南韶山，崇拜者络绎不绝啊。扪心自问，单论杀人，我们比毛主席可差远了，连一根小手指头也不及。</p>
-<p>刘：人民群众根本不识好歹，都是欺软怕硬的主。毛主席若是从纪念堂出来，我看他们跪都来不及，哪里还敢死磕。毛主席向来不死几万人是不会罢休的。</p>
-<p>习：刘源啊，老实说，我们第二代，顶多也就小打小闹拍个苍蝇打个虎，搞大的，实在没那么高威信。没有威信，谁会听你的？政治上，只能坚持马列毛邓三科；经济上，也只好顺着邓江胡的路子走，坚持改革开放。原本想借反贪腐提升一些个人威望，你看，搞不下去了。那帮孙子无法来硬的，就给你来软的，消极怠工，出工不出力，人到心不在，硬是把经济砸下去。我这边一点辙都没有。</p>
-<p>刘：历朝历代，吏治最难。你看大明朝到最后，就连皇亲国戚都只顾自己二亩三分地，置国家危难于不顾。</p>
-<p>习：我看咱们这儿也差不离了。</p>
-<p>刘：唉，别提了，过一天是一天吧。</p>
-<p>习：你倒好，说得轻巧。我这个十年有期徒刑才过去三年，还有七年要熬。</p>
-<p>（一阵风带来远方似有似无的笑声，哈哈哈–。）</p>
-<p>习：谁在笑？</p>
-<p>刘：听声音似乎是熙来。</p>
-<p>（習總很忙，沒時間寫日記，已經成為共識。本人受黨教育多年，決挺身而出，替習總寫《習總日記》，以效自乾五之勞。作者：何岸泉）</p>
-<hr><p><small>© 贵党真乱 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
-<a href="https://chinadigitaltimes.net/chinese/2015/12/%E3%80%90%E4%B9%A0%E6%80%BB%E6%97%A5%E8%AE%B0%E3%80%91-%E4%B9%A0%E6%80%BB%E4%B8%8E%E5%88%98%E6%BA%90%E8%B0%88%E6%AF%9B%E5%88%98/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%88%98%E6%BA%90/?category=18271" rel="tag">刘源</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E6%80%BB%E6%97%A5%E8%AE%B0/?category=18271" rel="tag">习总日记</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2015/12/%E4%B8%9C%E6%96%B9%E6%97%A5%E6%8A%A5%EF%BD%9C%E8%80%81%E5%BE%90%EF%BC%9A%E4%B8%89%E4%B8%AA%E9%87%8D%E8%A6%81%E4%BC%9A%E8%AE%AE%E9%87%8A%E6%94%BE%E5%87%BA%E4%BA%86%E5%93%AA%E4%BA%9B%E7%A7%AF%E6%9E%81/" target="cdt-mirror">东方日报｜老徐：三个重要会议释放出了哪些积极信号？</a>
-</h2>
-<p><p>一到年底，作为政治中心的北京，各种会议扎堆儿。中国仍然是个依靠各种会议推进各项工作的社会。如果这个时候，你没有整天扎在会上，说明你的官还不够大。</p>
-<p>料日后农民工有望在城市落户、农民土地有望变现，及特大城市有望中央直辖。</p>
-<p>最近几天，在北京雾霾肆虐的日子里，中央连续召开了三个重要的会议：中央经济工作会议、中央城市工作会议和中央农村工作会议。在中国，只要是冠名「中央」名义的会议，那一定就是最顶级的，出台的会议文件将成为今后的大政方针政策。这三个会议里，经济工作会议无疑是党内级别最高的经济类别会议，各路要员齐聚。城市工作会议是时隔 37 年之后再次召开，意义不可谓不重大，但是规格比经济工作会议低一些，是套在经济工作会议里开的。规格最低的是农村工作会议，汪洋副总理出席讲话，习近平、李克强都没有出席，而只是做了「重要批示」。</p>
-<p>那么，这三个重要的会议，都释放出了哪些积极信号呢？</p>
-<p>1 、农民工有望在城市落户。中央经济工作会议提出 2016 年的五项重要任务中，房地产去库存是其中之一。「加快农民工市民化，允许非户籍人口在就业地落户」，则是房地产去库存的重要措施。目前全国大约有 2.7 亿农民工，他们已经在城市生活工作多年，但是现有的户籍制度使他们难以真正融入城市，属于被边缘化的城市人。如果他们之中有 10% 的人在城市购房，房地产去库存迎刃而解；</p>
-<p>2 、农民土地有望变现。农民工在城市买不起房，除了户籍制度、收入低、缺少金融、公积金支持等原因外，家乡农村的土地无法变现，也是重要的制约因素。守着「金饭碗」要饭吃。这次中央农村工作会议提出，明年土改主攻的三个方向：以农村土地征收、集体经营性建设用地入市、宅基地制度改革为代表的「三块地」改革试点将全面深入；以土地确权登记颁证工作为代表的农村土地承包经营制度改革将迎来系列部署：耕地保护和补偿制度将迎来顶层设计。如果在土地制度上能够有所突破，不仅仅给农村，也会给整个城镇化进程带来飞跃。</p>
-<p>3 、特大城市有望中央直辖。在城镇化率不断提升的当下，各种城市病爆发，但城市的管理方法却并没有与时俱进。比如在解决住房、道路拥堵、外来人口入户及相关公共服务、环境污染、地下基础设施建设、城市间互联互通等问题方面，各地多是简单地采取设置行政管制措施的办法，而不是积极应对。这次时隔 37 年重开城市工作会议，强调城市建设要「五大统筹」，尊重城市发展规律是做好城市工作的前提和基础。这其中释放出的一个信号就是，不排除今后将有更多大城市脱离开省里的领导，归中央直辖。</p>
-<p>目前，中国经济正面临关键的转型期，传统产业大都步履艰难，新兴产业尚在发育成熟。这三个重要会议的召开，将对 2016 年中国的经济、社会方方面面产生巨大的影响。不过有时候政府会议越多，经济运行往往越难。不管你是增什么、降什么，最终都要在老百姓身上有所体现。老百姓最想降和最想增的，其实很简单：一降物价，二增收入。如果做不到这一点，任何改革都是失败的。</p>
-<p><small>本文由自动聚合程序取自网络，内容和观点不代表数字时代立场</small></p>
-<p>请在<a href="https://getlantern.org/">这里</a>下载最新版Lantern 2.0，翻墙快速易用小巧安全。</p>
-<hr><p><small>© 偏听则明 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
-<a href="https://chinadigitaltimes.net/chinese/2015/12/%E4%B8%9C%E6%96%B9%E6%97%A5%E6%8A%A5%EF%BD%9C%E8%80%81%E5%BE%90%EF%BC%9A%E4%B8%89%E4%B8%AA%E9%87%8D%E8%A6%81%E4%BC%9A%E8%AE%AE%E9%87%8A%E6%94%BE%E5%87%BA%E4%BA%86%E5%93%AA%E4%BA%9B%E7%A7%AF%E6%9E%81/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%86%9C%E6%B0%91%E5%B7%A5/?category=18271" rel="tag">农民工</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E/?category=18271" rel="tag">中国经济</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
@@ -692,7 +690,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%86%9C%E6%B0%91
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d3otyfhltvb2vq.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d22weoaxwadxjh.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -702,5 +700,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%86%9C%E6%B0%91
                 <td></td>
                 
         
-        <td><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/><a href="https://d23aogqa1gwht.cloudfront.net">https://d23aogqa1gwht.cloudfront.net</a><br/><a href="https://d2tnzki5qovk8o.cloudfront.net">https://d2tnzki5qovk8o.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://db4ntzw9weua3.cloudfront.net">https://db4ntzw9weua3.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/><a href="https://db4ntzw9weua3.cloudfront.net">https://db4ntzw9weua3.cloudfront.net</a><br/><a href="https://d23aogqa1gwht.cloudfront.net">https://d23aogqa1gwht.cloudfront.net</a><br/></td>    </tr>
 </table>
