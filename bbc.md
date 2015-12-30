@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_el_nino_crisis" target="bbc-mirror">厄尔尼诺现象“可能造成人道危机”</a>
+</h2>
+<p>援助组织说，有纪录以来最强劲的厄尔尼诺气候循环很可能在2016年令数以百万人受到饥饿和疾病的威胁。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_china_high_speed_railway" target="bbc-mirror">亚洲最大地下火车站通车　香港高铁争议犹存</a>
 </h2>
 <p>深圳福田高铁站成为中国以至于亚洲最大的地下火车站。这让已延误两年的香港高铁工程再次受到注视。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>朝鲜负责对韩工作的劳动党中央统战部长金养建撞车身亡，终年73岁。朝鲜将为其举行国葬。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_us_storms_missouri" target="bbc-mirror">美国密苏里洪水致密西西比部分河段封闭</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151229_hongkong_politics" target="bbc-mirror">香港江湖人士“上海仔”扬言爆料　记者会临时取消</a>
 </h2>
 <p>人称“上海仔”的香港江湖人士郭永鸿召开记者会，扬言要透露2012年特首选举内情，但记者会被突然取消。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_belgium_arrest" target="bbc-mirror">比利时拘捕两名谋划新年袭击的嫌犯</a>
-</h2>
-<p>比利时警方拘捕了两名据信计划在除夕袭击布鲁塞尔的嫌犯。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

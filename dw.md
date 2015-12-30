@@ -44,7 +44,7 @@
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HW2O?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慰安妇协议 中韩均有不满</a>
 </h2>
@@ -89,7 +89,7 @@
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HW1t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜统一宣传部部长因车祸死亡</a>
 </h2>
