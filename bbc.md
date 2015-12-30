@@ -57,13 +57,13 @@
 </h2>
 <p>2015年欧洲一系列重要选举激烈空前，从不同的方面给我们透露出一些有关欧洲政治的现状、演变趋势的重要信息……</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/12/151230_china_next_year_challenges" target="bbc-mirror">透视中国：国外更加活跃 国内改革仍险</a>
 </h2>
 <p>中国在过去一年的表现如何？未来一年，中国国内的改革又将有哪些挑战？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_china_high_speed_railway" target="bbc-mirror">亚洲最大地下火车站通车　香港高铁争议犹存</a>
 </h2>
