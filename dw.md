@@ -17,6 +17,57 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HVwM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">最后一个创始成员国 菲律宾将加入亚投行</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）菲律宾政府周三（2015.12.30）表示，该国总统阿基诺已向财政部签发了指令，授权其签署《亚洲基础设施投资银行协定》。签署该协议的期限截止到本周四。菲律宾财政部长普里斯马（Cesar Purisima）表示，亚投行是一个面对投资需要的机构，它将有助于填补许多国家的资金空白。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%96%B0%E7%89%88%E4%B8%9D%E7%BB%B8%E4%B9%8B%E8%B7%AF/a-18933275" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国的新版丝绸之路</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>"新丝绸之路"是中国外交政策的一个重要组成部分，它承载着北京的中国梦。然而，中国的这个战略构想却在国际上招致了许多质疑的目光。 (26.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%AF%B4%E8%AF%9D%E7%AE%97%E8%AF%9D-%E6%88%90%E4%BA%9A%E6%8A%95%E8%A1%8C%E7%AC%AC%E5%9B%9B%E5%A4%A7%E8%82%A1%E4%B8%9C/a-18934969" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国“说话算话” 成亚投行第四大股东</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据德国官方消息，德国已向中国外交部交存关于《亚洲基础设施投资银行协定》的批准书，以此兑现其对亚投行工作提供迅速有效支持的承诺。 (22.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%87%91%E7%AB%8B%E7%BE%A420%E5%A4%9A%E5%9B%BD%E5%9C%A8%E4%BA%9A%E6%8A%95%E8%A1%8C%E7%AD%89%E5%BE%85%E5%90%8D%E5%8D%95%E4%B8%8A/a-18724999" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">金立群：20多国在亚投行等待名单上</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>候任的亚投行行长金立群透露，超过20个国家在等待加入亚投行。他还暗示美日，亚投行大门对他们始终敞开，只要考虑清楚了，“打个电话就行”。 (19.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+菲律宾将成为亚投行57个创始成员国中的最后一个。今年12月25日，《亚洲基础设施投资银行协定》达到生效条件，亚投行由此正式成立。按照该协定的条款，菲律宾必须在今后5年内向该行提供1.96亿美元的基金。总部设于北京的亚洲基础建设投资银行共有运作资金总额1000亿美元。</p>
+<p>
+菲律宾财长普里斯马还表示，作为亚投行创立成员之一的菲律宾，希望在基础建设方面得到技术支持，扩展相关的工业领域并提高就业以及其他贸易机会。</p>
+<p>
+目前，菲律宾同中国在南海的主权争议依旧激烈。北京称享有南海绝大部分领海主权。2013年菲律宾将南海案呈交位于海牙的常设国际仲裁法院。今年10月底，该法院做出裁决称有权审理此案。而中国则表示拒绝参加该案的听审，坚称南海案不属于国际仲裁法院管辖的范围。</p>
+<p>
+除中国和菲律宾外，对南海声称享有部分主权的国家和地区还有文莱、马来西亚、台湾、越南。据信该海域海底矿产和渔业资源均非常丰富，也是重要的国际海上通道，全球石油运输的三分之一必须经过这里。</p>
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HVwJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两岸设立“热线” 夏张互祝新年</a>
 </h2>
 <p>
@@ -79,7 +130,7 @@
 在即将于1月举行的总统选举中，目前民调显示，国民党将铩羽而归。</p>
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HVhe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“把希望放在年轻人身上”</a>
 </h2>
@@ -655,37 +706,6 @@ rechts
 经济政策：宋楚瑜则喊出"2030超越韩国"的口号，并推出"台湾试点、布局亚洲、行销世界"的策略，除了要促成两岸经贸谈判程序正常化之外，还要加强连结台湾与印度等东南亚国家的经贸关系。</p>
 <p>
 政治改革：从宪法、法律、社会3个层面改革；比如建立阁揆同意权、总统定期到国会报告、应赋予立委听证调查的准司法权、提倡全民提案、开办全民直播频道。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HUPs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">怎样在新的一年塑造一个更好的自己？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）管住嘴、迈开腿、不贪杯、戒掉烟……很多人恐怕每年都会把这样的愿望提一遍，但问题是，即便愿望是美好的，最终却总是没能实现。到底应该怎么办呢？我们的建议是，不妨为自己提一些简单的切实可行的新年新志向。</p>
-<p>
-2016年，完成这10条，你就会变成一个更好的自己。</p>
-<p>
-1，至少种一棵树。如果缺少种树的条件，那么买一盆鲜花摆放在家里也行。</p>
-<p>
-2，对那些友善对待自己的人也保持友善。其实这一点都不难，回顾四周，对自己友善的人也没那么多。</p>
-<p>
-3，至少有一天全天都不碰电脑、不玩手机、不看电视、不使用平板电脑。这一条大概会有相当的难度。</p>
-<p>
-4，花更多的钱来欣赏音乐，哪怕多去K几次歌也算。</p>
-<p>
-5，找一件本来已经打算扔了捐了但还能穿上身的旧衣服，再多穿一次，让这件旧衣服感觉它仍有被利用的价值。</p>
-<p>
-6，多花点钱去购买那些高品质的报纸、杂志和书籍。按照网络技术发展的趋势，说不准哪天就看不到纸质的报纸、杂志和书籍了。</p>
-<p>
-7，至少有一天完全放弃购买使用塑料包装的商品。比如买点心的时候可以自己带个饭盒去买。</p>
-<p>
-8，至少有一天当个素食主义者。其实全素斋的味道相当不错。</p>
-<p>
-9，对自己好点，因为如果前面这8件事都完成了的话，你已经变成一个更好的自己了。</p>
-<p>
-10，再写一份比这份单子更具有"挑战性"的新年新志向，为2017年预备着。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
