@@ -21,13 +21,13 @@
 </h2>
 <p>深圳福田高铁站成为中国以至于亚洲最大的地下火车站。这让已延误两年的香港高铁工程再次受到注视。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_china_mine_collapse" target="bbc-mirror">山东平邑石膏矿坍塌现场发现生还者</a>
 </h2>
 <p>中国救援人员在山东平邑玉荣石膏矿坍塌事故发生五天后，在矿井内发现八名幸存者。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_taiwan_china_hotline" target="bbc-mirror">两岸热线启用　张志军夏立言互祝新年快乐</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>美军称在针对“伊斯兰国”武装的空袭行动中炸死了10名指挥官，当中有人与上月发生的巴黎袭击有关。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151230_china_petro_price_suspended" target="bbc-mirror">国际油价持续暴跌　中国停止下调零售价格</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中共中央政治局连续两天召开“专题民主生活会”，习近平要求中央政治局委员”不能有地位上、权力上的优越感“。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_us_is_strike" target="bbc-mirror">美国称针对性空袭炸死10名IS指挥官</a>
 </h2>
