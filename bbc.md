@@ -39,7 +39,7 @@
 </h2>
 <p>一对阴谋在伦敦发动恐怖袭击的英国夫妇星期三（12月30日）受到重判，分别将被监禁至少27年和25年。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151230_coc_china_officers_showing_their_wage" target="bbc-mirror">大家谈中国：贪官为何要“晒工资、哭吼穷”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中国外交部发言人回应被驱逐的法国记者郭玉指受到死亡威胁的指称时说，她的第一反应应该是报警，而不是向媒体宣扬。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_china_ship_report" target="bbc-mirror">中国官方公布“东方之星”客轮翻沉调查报告</a>
 </h2>
