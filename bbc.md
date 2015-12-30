@@ -33,7 +33,7 @@
 </h2>
 <p>苏格兰遭受的影响最为严重，与英格兰邻近的邓弗里斯（Dumfries）、霍伊克（Hawick）和皮布尔斯（Peebles）的数百户人家被迫疏散。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151230_uk_sentence" target="bbc-mirror">阴谋恐袭伦敦的一对英国夫妇被重判入狱</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>这份报告认定，该起事件是由突发罕见的强对流天气——飑线伴有下击暴流——带来的强风暴雨袭击导致的特别重大灾难性事件，并建议处分43名涉事官员。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_china_ship_report" target="bbc-mirror">中国公布长江沉船调查报告 43人受处</a>
 </h2>
 <p>这份报告认定，该起事件是由突发罕见的强对流天气——飑线伴有下击暴流——带来的强风暴雨袭击导致的特别重大灾难性事件，并建议处分43名涉事人员。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_china_zhou_enlai_secret_book" target="bbc-mirror">香港新书：中国开国元勋周恩来“是同志”</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>2015年欧洲一系列重要选举激烈空前，从不同的方面给我们透露出一些有关欧洲政治的现状、演变趋势的重要信息……</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/12/151230_china_next_year_challenges" target="bbc-mirror">透视中国：国外更加活跃 国内改革仍险</a>
 </h2>
 <p>中国在过去一年的表现如何？未来一年，中国国内的改革又将有哪些挑战？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_china_high_speed_railway" target="bbc-mirror">亚洲最大地下火车站通车　香港高铁争议犹存</a>
 </h2>
