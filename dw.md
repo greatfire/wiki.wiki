@@ -151,7 +151,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HW2O?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慰安妇议题 台湾总统参选人促日道歉赔偿</a>
 </h2>
@@ -224,7 +224,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWDN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：习近平会将中国带向何方？</a>
 </h2>
@@ -648,7 +648,7 @@
 。 克里姆林宫对此反应谨慎。一名发言人仅表示，他并未掌握相关信息，无法证实大赦国际的说法是否属实。圣诞节前不久，俄罗斯国防部曾表示将对相关报道展开调查。俄罗斯自称，俄军空袭行动旨在支持叙利亚总统阿萨德，打击伊斯兰"圣战者"。美国领导的国际联盟则批评莫斯科政府，为了稳固阿萨德政权而轰炸与西方结盟的温和派叛军。俄罗斯驳斥了这一说法。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HVwM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">最后一个创始成员国 菲律宾将加入亚投行</a>
 </h2>
