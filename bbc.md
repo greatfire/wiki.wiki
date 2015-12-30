@@ -57,7 +57,7 @@
 </h2>
 <p>作家蔡咏梅所著《周恩来的秘密情感世界》于周三（12月30日）在香港出版，书中指出中国开国元勋、前总理周恩来“是同志”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_el_nino_crisis" target="bbc-mirror">厄尔尼诺现象“可能造成人道危机”</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>中国救援人员在山东平邑玉荣石膏矿坍塌事故发生五天后，在矿井内发现八名幸存者。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_taiwan_china_hotline" target="bbc-mirror">两岸热线启用　张志军夏立言互祝新年快乐</a>
 </h2>
