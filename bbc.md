@@ -51,7 +51,7 @@
 </h2>
 <p>美国海岸防卫队表示，密西西比河的水位上升已经造成“安全隐患状况”，圣路易斯段暂时禁止船只通行。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151229_china_politcalbureau" target="bbc-mirror">政治局连开两天会 习近平要求向中央看齐</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>美国军方发言人沃伦上校说，美国领导的联军在伊拉克和叙利亚发动有针对目标的空袭行动，炸死10名“伊斯兰国”（IS）指挥官。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151229_russia_doping_olympics" target="bbc-mirror">欧洲田联主席称俄国选手将错过巴西奥运</a>
 </h2>
