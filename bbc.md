@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_us_iran" target="bbc-mirror">伊朗在美国军舰附近“挑衅性”试射火箭</a>
+</h2>
+<p>美国军方说，伊朗海军上周六在霍尔木兹海峡的美国军舰和其他商业船只附近试射火箭是“高度挑衅性”行动。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151230_uk_storms" target="bbc-mirror">大西洋风暴袭击英国 许多地区遭遇洪灾</a>
 </h2>
 <p>苏格兰遭受的影响最为严重，与英格兰邻近的邓弗里斯（Dumfries）、霍伊克（Hawick）和皮布尔斯（Peebles）的数百户人家被迫疏散。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>近日有媒体总结出在过去那些晒过工资，也在公众场合里哭过穷的官员的特性，现如今一个接一个的给落马了。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_gauthier_cfm" target="bbc-mirror">中国外交部：“法国记者受死亡威胁应报警”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_north_korea_death" target="bbc-mirror">朝鲜对韩工作大员　劳动党统战部长金养建车祸身亡</a>
 </h2>
 <p>朝鲜负责对韩工作的劳动党中央统战部长金养建撞车身亡，终年73岁。朝鲜将为其举行国葬。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_us_storms_missouri" target="bbc-mirror">美国密苏里洪水致密西西比部分河段封闭</a>
-</h2>
-<p>美国海岸防卫队表示，密西西比河的水位上升已经造成“安全隐患状况”，圣路易斯段暂时禁止船只通行。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
