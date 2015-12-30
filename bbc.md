@@ -27,13 +27,13 @@
 </h2>
 <p>这份报告认定，该起事件是由突发罕见的强对流天气——飑线伴有下击暴流——带来的强风暴雨袭击导致的特别重大灾难性事件，并建议处分43名涉事官员。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_china_ship_report" target="bbc-mirror">中国公布长江沉船调查报告 43人受处</a>
 </h2>
 <p>这份报告认定，该起事件是由突发罕见的强对流天气——飑线伴有下击暴流——带来的强风暴雨袭击导致的特别重大灾难性事件，并建议处分43名涉事人员。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_el_nino_crisis" target="bbc-mirror">厄尔尼诺现象“可能造成人道危机”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>台湾2016年大选有多个新兴小政党角逐立委议席，而创党22年的新党也希望通过新生代重振雄风。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_china_mine_collapse" target="bbc-mirror">山东平邑石膏矿坍塌现场发现生还者</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>朝鲜负责对韩工作的劳动党中央统战部长金养建撞车身亡，终年73岁。朝鲜将为其举行国葬。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_us_storms_missouri" target="bbc-mirror">美国密苏里洪水致密西西比部分河段封闭</a>
 </h2>
