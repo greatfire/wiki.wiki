@@ -51,7 +51,7 @@
 
 </p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HW9a?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国皇家莎士比亚剧团将首次访华</a>
 </h2>
@@ -106,7 +106,7 @@
 
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWAL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">调查称“东方之星”因罕见强风暴雨翻沉</a>
 </h2>
@@ -318,7 +318,7 @@
 崔龙海的失宠是朝鲜高层清洗行动的最新事件。外国观察家认为，金正恩的清洗行动旨在加强其对政权的控制。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HW0e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平要求政治局委员管好亲属和下属</a>
 </h2>
@@ -402,7 +402,7 @@
 。 克里姆林宫对此反应谨慎。一名发言人仅表示，他并未掌握相关信息，无法证实大赦国际的说法是否属实。圣诞节前不久，俄罗斯国防部曾表示将对相关报道展开调查。俄罗斯自称，俄军空袭行动旨在支持叙利亚总统阿萨德，打击伊斯兰"圣战者"。美国领导的国际联盟则批评莫斯科政府，为了稳固阿萨德政权而轰炸与西方结盟的温和派叛军。俄罗斯驳斥了这一说法。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HVwM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">最后一个创始成员国 菲律宾将加入亚投行</a>
 </h2>
