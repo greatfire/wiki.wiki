@@ -17,6 +17,81 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HW1t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜统一宣传部部长因车祸死亡</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）金养建生前担任朝鲜劳动党党中央统一宣传部部长等要职。美联社报道指出，朝鲜官方媒体很少报道国家干部死于交通事故，即便报道也语焉不详。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%89%A1%E4%B8%B9%E5%B3%B0%E5%8F%96%E6%B6%88%E7%8C%AE%E8%89%BA-%E6%98%AF%E5%9B%A0%E5%AF%BC%E5%BC%B9%E7%94%BB%E9%9D%A2%E5%BD%93%E5%B8%83%E6%99%AF/a-18926242" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">牡丹峰取消献艺 是因导弹画面当布景？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>朝鲜牡丹峰乐团赴华演出，却在开演前几小时“罢演”、匆匆乘机返回的消息引发外界各种猜测。韩国三大报纸之一的《朝鲜日报》周五又报道了一个新的版本。 (18.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9C%9D%E9%9F%A9%E6%94%BF%E5%BA%9C%E9%97%B4%E5%89%AF%E9%83%A8%E7%BA%A7%E4%BC%9A%E8%B0%88%E6%97%A0%E6%9E%9C%E8%80%8C%E7%BB%88/a-18913726" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝韩政府间副部级会谈无果而终</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>韩国和朝鲜政府间副部长级会谈周六进入第二天；举行约40分钟后，第三轮会议即告结束，未有明显结果。双方未就是否继续会谈达成协议。 (12.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%80%E7%A2%9F%E5%AD%90%E6%B3%A1%E8%8F%9C%E5%BC%95%E5%8F%91%E7%9A%84%E6%88%98%E4%BA%89/a-18873324" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">一碟子泡菜引发的战争</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>两年前，韩国曾成功申报其泡菜成为世界非物质文化遗产。不甘示弱的朝鲜现在也要扳回一局，平壤的“红泡菜”也即将被列入这一名录。 (25.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+朝鲜的公路质量很糟。不过，此前有关国家干部死于交通事故的报道，还是会引发境外媒体将权斗作为死因的猜测，包括政府染指其中。</p>
+<p>
+然而，所有的猜测都无法得到独立方的证实，因为在这个独裁并秘密统治的国度里，统治高层中究竟发生了什么，外界根本无法弄清。此次金养建神秘死亡同样引起猜测，尤其是在韩国的媒体，只是没有基本证据，而韩国官员也拒绝对此评论。</p>
+<p>
+金养建死前没有迹象显示他卷入了权力纷争。相反，他是最经常陪同金正恩视察军队和工厂的高层干部之一，而这一点表明，他属于金正恩的亲信。</p>
+<p>
+朝中社周三发出的电讯写道，"金养建同志是忠于金日成同志和金正日同志的革命战士，金正恩同志最亲密的战友、坚强的革命同志"，"为实现朝鲜劳动党的祖国自主统一政策忘我奋斗。"</p>
+<p>
+<b>金养建死后，韩朝关系将继续紧张</b></p>
+<p>
+韩国方面的分析家认为，随着金养建的去世，原已紧张的韩朝关系将持续下去。韩中社的电讯没有提到由谁来接替金养建负责南北两方的关系问题。本月早些时候，朝韩两国的高层会谈未能达成任何协议，不欢而散。韩国私立世宗研究所分析师郑成长(Cheong Seong-chang）告诉法新社，他担心金养建去世后，韩朝对话将会停顿很长一段时间。</p>
+<p>
+今年8月，金养建出席了两国在边界地带召开的有关解决雷区问题的马拉松会谈。此前两名韩国士兵触雷受伤。紧接着，南北两国重新启动了自2014年上半年冻结的家庭团聚项目；然而改善两国关系的谈判却在本月无果而终。</p>
+<p>
+韩国统一部的消息，该部部长官洪容代表政府周三向平壤发去唁电。</p>
+<p>
+在韩国前总统金大中的推动下，韩朝两国于2000年举行了首次首脑峰会，金大中同金正日直接会面。一般认为，金养建在2007年举行的第二次韩朝峰会中扮演了关键角色。他曾于2009年出访韩国吊唁逝世的金大中总统。然而，两国业已签署的、旨在相互接近的协议中，大部分不是被迫中断就是根本没有执行过。</p>
+<p>
+朝鲜半岛上的两个国家在上世纪五十年代初期交战之后只签订了停火协议而不是和平协定，因此理论上它们仍旧处于战争状态。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18951037/18872092" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18872092_404,00.jpg" alt="Choe Ryong Hae Nordkorea " title="崔龙海（2014.11.20）"></a>
+<p>崔龙海（2014.11.20）</p>
+</div> <p>
+<b>崔龙海将出席葬礼？要官复原职吗？</b></p>
+<p>
+此外，出席金养建葬礼的嘉宾名单上包括崔龙海，金正恩的另一名昔日宠臣。韩国情报机构上月称，崔龙海被下放农村接受再教育。韩国媒体认为，崔龙海得以出席葬礼可能是他即将回归权力的迹象。不过，韩国国家情报局的报告也未必准确，他们的消息来源和跟踪给出的信息并不一致。韩国情报局周三表示，将继续核查有关崔龙海的细节。</p>
+<p>
+崔龙海的失宠是朝鲜高层清洗行动的最新事件。外国观察家认为，金正恩的清洗行动旨在加强其对政权的控制。</p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HW0e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平要求政治局委员管好亲属和下属</a>
 </h2>
 <p>
@@ -665,63 +740,6 @@ rechts
 <p>
 对新兴国家发展前景的忧虑、难民危机以及最近发生的恐怖袭击，取代了原有的忧虑如希腊和乌克兰。换言之，德国经济保持稳健势头，但国外的危机源却在交错并相互替代。许特尔赞同这样的观点，"总体而言，人们倾向于说，油轮在前进，它很稳健，保持着方向，速度也还行。它对周围海域发生的事情，都会得到信息并采取有效的应对措施。"</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HUQz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016年：欧洲将会怎样？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）2015年，超过100万难民涌入德国；叙利亚和伊拉克战火蔓延；许多非洲国家，和平遥遥无期，民众被迫逃亡。<b>难民政策</b>在新的一年里也将成为欧洲的主导性议题，同时也是最大挑战。欧盟成员国如何分配难民？如何让他们融入欧洲社会？而在欧盟自身深陷内部危机，法国、波兰和匈牙利等国右翼民粹势力日益膨胀的情况下，又该如何让一切有效运行？欧盟面临的问题着实不少。2016年将分别担任欧盟轮值主席国半年的荷兰和斯洛伐克将帮忙尝试寻找答案。</p>
-<p>
-<b>希腊经济状况</b>在2016年也仍然将是一个重要话题。欧元国家在2015年向希腊提供了第三笔援助，不过也提出了相应的前提条件。有鉴于齐普拉斯总理所领导的政府已经推行多项改革措施，出资方对于2016年抱持谨慎乐观的态度。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18944905/18912953" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18912953_404,00.jpg" alt="Russland Forum der demokratischen Koalition in Moskau Alexei Nawalny" title="博客作家纳瓦尔尼对普京发起挑战"></a>
-<p>博客作家纳瓦尔尼对普京发起挑战</p>
-</div>
-<p><b>俄罗斯杜马选举和北约峰会</b></p>
-<p>
-2016年9月，人们的目光将聚焦于<b>俄罗斯议会选举</b>。多个反对派团体希望联合对抗普京，争取杜马席位，其中也包括博客作家纳瓦尔尼（Alexej Nawalny）所领导的"进步党"。乌克兰人也会仔细审视邻国的这场选举，因为吞并克里米亚半岛以及顿巴斯战事所引发的危机即便在2016年也不会得到彻底解决。</p>
-<p>
-<b>北约</b>也将继续介入乌克兰问题。7月8日至9日，北大西洋公约组织将在波兰首都华沙召开峰会。首要议题是，协调统一联盟内部的不同利益诉求。比如峰会东道主波兰等北约东欧成员都希望对俄罗斯采取更为严厉的威吓和防卫政策。美国则关系如何维持北约内部团结。而类似土耳其等国家则希望北约不要把全部精力都放在东方。如果考虑到土耳其邻国叙利亚和伊拉克的局势，便可以理解安卡拉政府的担忧并不是没有道理。</p>
-<p>
-<b>波兰成为焦点</b></p>
-<p>
-说完令人沉重的政治话题后，不妨也看看2016年欧洲还有什么轻松愉快的事情令人期待，波兰在其中独占两项欧洲。弗罗茨瓦夫（Wroclaw/德语称布雷斯劳Breslau）是2016年<b>欧洲文化首都</b>。奥德河畔的这座城市将以诸多创新之举迎接各方宾客，其中包括新建的国家音乐中心。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18944905/18941656" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18941656_404,00.jpg" alt="Vatikan Heiligabend Papst Franziskus" title="教宗方济各宣布2016年为“慈悲圣年”"></a>
-<p>教宗方济各宣布2016年为“慈悲圣年”</p>
-</div>
-<p>而对于许多年轻基督教徒而言，在7月的最后一周前往弗罗茨瓦夫还能同时经历欧洲2016年的另一项重大事件：<b>第31届基督教世界青年日</b>。举办地点就在距离弗罗茨瓦夫约200公里的克拉科夫（Krakau）。今年这一活动的主题是"慈悲"，这也是教宗方济各将2016年作为"特殊圣年"的主旨。方济各将前往前教宗保罗二世的工作场所参观，许多波兰人对此充满期待。世界青年日正式是在这位目前已被封圣的波兰籍教宗的倡导下所举办。</p>
-<p>
-<b>欧洲歌唱大赛和火星计划</b></p>
-<p>
-欧洲2016年也有文化大戏上演，比如<b>欧洲歌唱大赛（Eurovision Song Contest）</b>。由于瑞典女歌手泽尔德多夫（Måns Zelderlof）在上届比赛中夺冠，因此2016年的赛事将在瑞典首都斯德哥尔摩举办。组织者称，这届赛事参与国家将达到创纪录的43个。因为政治危机而退出2015年赛事的乌克兰将重新回归。2015年因为庆祝赛事60周年而持"外卡"直接进入决赛的奥地利也将再次加入，不过这次他们必须从半决赛开始"自力更生"。是否能跻身5月14日的决赛，全看选手届时发挥。</p>
-<p>
-3月14日，全球各地将遥望星空，计划已久的俄罗斯-欧洲<b>火星探测计划"Exo-Mars"</b>将正式启动。代号"Trace Gas Orbiter"（TGO）的火星探测器将将在哈萨克斯坦的拜科努尔（Baikonur）航天基地升空，任务是探寻火星大气中的微量气体。TGO只是"Exo-Mars"使命的第一部分，2018年还将向火星发出一辆探测车。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18944905/18849559" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18849559_401,00.jpg" alt="Frankreich Terror in Paris Stade de France" title="2016年欧锦赛决赛地：法兰西大球场"></a>
-<p>2016年欧锦赛决赛地：法兰西大球场</p>
-</div>
-<p><b>足球欧锦赛 安全最重要</b></p>
-<p>
-最后不得不提一句的是，足球爱好者们2016年最关心的莫过于在法国举行的<b>欧洲足球锦标赛</b>。6月10日比赛正式开始，历时四周。总共24支球队角逐桂冠，参赛队创下历史纪录。2015年11月13日巴黎遭遇连环恐怖袭击之后，欧锦赛的<b>安保问题</b>尤为引人关注。决赛将在位于巴黎市郊圣丹尼斯的法兰西大球场举行，而这里也是"11·13恐怖袭击事件"的目标之一。作为东道主，法国政府既要保障安全，又不能影响赛事进行。而从体育竞技角度而言，本届欧锦赛将会扣人心弦，世界冠军德国队和主场作战的法国队被视为夺冠热门。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
