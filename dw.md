@@ -40,7 +40,7 @@
 德国是美国在世界上的主要盟友，奥巴马本人与默克尔也比较亲密。这位美国总统的第二个总统任期将在2016年结束，因此此行被看作是一个善意姿态。</p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HVrb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐袭阴影：柏林加强警戒 布鲁塞尔取消跨年烟火</a>
 </h2>
@@ -151,7 +151,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWDN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：习近平会将中国带向何方？</a>
 </h2>
