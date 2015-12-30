@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151230/c30antarctica/" target="nyt-mirror">南极洲丰富资源引发全球竞争</a>
+</h2>
+<p>世界本该把南极视作科学考察的保护区，但这片大陆丰富的淡水、生物和矿产资源却让各国垂涎。俄、美、印度、中国等一众国家都盯着南极，其中中国的活跃度增长最快。                Daniel Berehulak for The New York Times                                在一个满布冰川、有峡湾与海象的岛屿上，俄罗斯用远从西伯利亚运来的木材，在一座小山上建造了南极洲第一座东正教堂，山下就是该国的科研基地。在离此地一小时摩托雪橇车程的地方，中国工人对长城站进行了翻建，该国计划在南极设立五个科学考察站，长城站是其中的关键。站内设有室内羽球场和保护...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151230/c30putin/" target="nyt-mirror">克里姆林宫的新年礼物：普京语录</a>
 </h2>
 <p>俄罗斯人现在有了普京语录。这本400页的书辑录了普京过去12年间的讲话与采访片断。克里姆林宫把它作为礼物送给俄罗斯官员。此书的中英文版也在计划中。                Pool photo by Maxim Shipenkov                弗拉基米尔·V.·普京总统上周在克里姆林宫。在过去12年中，他最睿智的言论被编纂成了一本400页的书，书名低调地称为《改变世界的话》。                莫斯科——克里姆林宫在这个假日时节向一些经过精心挑选的俄罗斯官员送上了一份特别的礼物。这份礼物是一些语录。但并不是随便哪个人的语录，而是汇集了弗拉基米尔·V·普京(V...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151229/t29boxoffice/" target="nyt-mirror">续集撑起好莱坞票房掘金重任</a>
 </h2>
 <p>随着今年最后一个电影档期的到来，美国国内全年票房有望刷新历史记录。其中，《星球大战》和《侏罗纪公园》的续集功不可没，但35年来，华纳兄弟首次没有影片进入15强。                Walt Disney Studios Motion Pictures                《星球大战：原力崛起》中的一幕，这部影片自12月中上映以来，在美国赢得了约5.45亿美元票房。                                    Universal Pictures/Amblin Entert, via Universal Pictures, via Associat...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151228/c28cashless/" target="nyt-mirror">瑞典迈向无现金的未来</a>
-</h2>
-<p>今年瑞典消费付款只有五分之一是现金支付，移动应用和卡片支付成为主流，很多银行已不再接受或分发现金。但批评者也担忧随之而来的电子欺诈犯罪和侵犯隐私的威胁。                Linus Sundahl-Djerf for The New York Times                瑞典流行乐队Abba前成员比约恩·奥瓦尔斯在斯德哥尔摩的一个小亭子旁买报纸和苏打水。无论花费额度多小，他都不会用现金。                                    Linus Sundahl-Djerf for The New York Times             ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
