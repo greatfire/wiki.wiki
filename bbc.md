@@ -69,7 +69,7 @@
 </h2>
 <p>电池企业没有污染，比皮蛋更安全，这是典型的愚弄公众的智商。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151229_uk_north_floods" target="bbc-mirror">英北泽国：“法兰克”将加重灾情</a>
 </h2>
