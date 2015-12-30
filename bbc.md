@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151230_uk_storms" target="bbc-mirror">大西洋风暴袭击英国 许多地区遭遇洪灾</a>
+</h2>
+<p>苏格兰遭受的影响最为严重，与英格兰邻近的邓弗里斯（Dumfries）、霍伊克（Hawick）和皮布尔斯（Peebles）的数百户人家被迫疏散。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151230_uk_sentence" target="bbc-mirror">阴谋恐袭伦敦的一对英国夫妇被重判入狱</a>
+</h2>
+<p>一对阴谋在伦敦发动恐怖袭击的英国夫妇星期三（12月30日）受到重判，分别将被监禁至少27年和25年。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151230_coc_china_officers_showing_their_wage" target="bbc-mirror">大家谈中国：贪官为何要“晒工资、哭吼穷”</a>
 </h2>
 <p>近日有媒体总结出在过去那些晒过工资，也在公众场合里哭过穷的官员的特性，现如今一个接一个的给落马了。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>作家蔡咏梅所著《周恩来的秘密情感世界》于周三（12月30日）在香港出版，书中指出中国开国元勋、前总理周恩来“是同志”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_el_nino_crisis" target="bbc-mirror">厄尔尼诺现象“可能造成人道危机”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151229_china_politcalbureau" target="bbc-mirror">政治局连开两天会 习近平要求向中央看齐</a>
 </h2>
 <p>中共中央政治局连续两天召开“专题民主生活会”，习近平要求中央政治局委员”不能有地位上、权力上的优越感“。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_us_is_strike" target="bbc-mirror">美国称针对性空袭炸死10名IS指挥官</a>
-</h2>
-<p>美国军方发言人沃伦上校说，美国领导的联军在伊拉克和叙利亚发动有针对目标的空袭行动，炸死10名“伊斯兰国”（IS）指挥官。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151229_russia_doping_olympics" target="bbc-mirror">欧洲田联主席称俄国选手将错过巴西奥运</a>
-</h2>
-<p>欧洲田径联合会主席汉森说，由于对兴奋剂问题的调查，俄罗斯不大可能在明年里约热内卢奥运会之前返回国际田径比赛。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
