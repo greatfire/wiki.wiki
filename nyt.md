@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20150503/c08kirp/" target="nyt-mirror">别放弃那些问题青少年们</a>
+</h2>
+<p>对问题青少年的干预一度只支持未雨绸缪，而贬低在成型阶段对他们进行重塑的投资。通过追踪重塑问题青少年的实习项目，研究人员得到了反驳这一观点的有利数据。                Mark Makela for The New York Times                大学毕业生人数增加，将会带来最低工资水平的上涨，但在减少贫富差距方面却效果甚微。图为普林斯顿大学校园。                社会科学领域的专家通常认为，在问题青少年上进行投资收效甚微。就像芝加哥大学(University of Chicago)的经济学家詹姆斯·J·赫克曼(James J. Heckman)于...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151230/c30putin/" target="nyt-mirror">克林姆林宫的新年礼物：普京语录</a>
 </h2>
 <p>俄罗斯人现在有了普京语录。这本400页的书辑录了普京过去12年间的讲话与采访片断。克里姆林宫把它作为礼物送给俄罗斯官员。此书的中英文版也在计划中。                Pool photo by Maxim Shipenkov                弗拉基米尔·V.·普京总统上周在克里姆林宫。在过去12年中，他最睿智的言论被编纂成了一本400页的书，书名低调地称为《改变世界的话》。                莫斯科——克里姆林宫在这个假日时节向一些经过精心挑选的俄罗斯官员送上了一份特别的礼物。这份礼物是一些语录。但并不是随便哪个人的语录，而是汇集了弗拉基米尔·V·普京(V...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20151228/t28district/" target="nyt-mirror">拒绝亚裔“学霸”？白人家长反击中式虎妈</a>
 </h2>
 <p>美国中学生学业压力是否太大，影响身心健康？这个问题引发了一场全国大辩论。白人家长往往担心孩子负担太重，不利于全面发展；亚裔家长则支持增加课业难度和竞争性。                Mark Makela for The New York Times                新泽西州西温莎市的格罗夫尔中学本月召开的校董会挤满了人。这个学区正在就学生所承受的压力展开大讨论，而讨论的分歧双方往往分属两个种族阵营。                                    Mark Makela for The New York Times                   ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151229/c29obs-moon/" target="nyt-mirror">“嫦娥三号”在月球发现新型岩石</a>
-</h2>
-<p>在月球表面发现的这种新型玄武岩富含钛铁矿，月球上的其他岩石中也曾发现过这种矿物质。“嫦娥5号”预定于2017年登月，有望将月球土壤样本和岩石带回地球。                CCTV/Agence France-Presse — Getty Images                嫦娥3号探测着陆器在2013年12月拍摄的“玉兔”号月球车。图片截自CCTV的视频。                《自然通讯》(Nature Communications)的一篇报道称，月球表面上发现了一种新型的玄武岩。这种岩石中富含一种称为钛铁矿的黑色矿物，其中所含的氧化铁钛比例很高，月球上的其他岩石...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
