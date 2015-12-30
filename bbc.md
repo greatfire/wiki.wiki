@@ -51,7 +51,7 @@
 </h2>
 <p>一个在2014年从巴基斯坦塔利班分离出来的名叫“贾马特阿赫拉尔”的组织声称发动了这次攻击。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/12/151229_hkreview_2015_political_reflection" target="bbc-mirror">香港观察：2015香港政治忧患的反思</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>长期在南海保持“中立”的雅加达，为防范可能与中国发生“主权争执”，加强离岛军备。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151229_coc_battery_factory" target="bbc-mirror">大家谈中国：电池企业真的没有污染吗？</a>
 </h2>
