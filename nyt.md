@@ -32,7 +32,7 @@
 </h2>
 <p>德银将价值38亿美元的股份转让给中国财险，总收益接近其投资金额的三倍。此前高盛、美银美林等已纷纷从中国银行业撤资。分析称在中国大陆持有少数股权用处不大。德意志银行(Deutsche Bank)也加入了同行的队伍，将其在中国的投资套现。该银行要把在华夏银行持有的19.9%的股份——价值38亿美元——出售给中国人民财产保险股份有限公司(PICC Property and Casualty)。就像高盛(Goldman Sachs)、美银美林(Bank of America Merrill Lynch)等竞争对手之前的情况一样，德意志银行将获得可观回报。此举也相当于承认了，在中国大陆持有少数股权用处不...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151230/30edchappatte/" target="nyt-mirror">难以展望的新年（漫画）</a>
 </h2>
@@ -140,7 +140,7 @@
 </h2>
 <p>日本将赔偿约830万美元，首相安倍晋三向韩国总统朴槿惠道歉。韩国承诺不再就慰安妇问题批评日本，但部分幸存的前慰安妇和反对派人士表示这些举措不够充分。                Jeon Heon-Kyun/European Pressphoto Agency                周一，日本外相岸田文雄（左）和韩国外长尹炳世在新闻发布会现场。                                    Yonhap, via Associated Press                    本周一，日韩外长在韩国光州举行会议，一些韩国女性在等待会议结果。这些女性称自...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20151229/cc29zimmer/" target="nyt-mirror">生物钟如何影响我们的思想和情感？（英文）</a>
 </h2>
