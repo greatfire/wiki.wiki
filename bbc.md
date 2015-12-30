@@ -81,13 +81,13 @@
 </h2>
 <p>2015年欧洲一系列重要选举激烈空前，从不同的方面给我们透露出一些有关欧洲政治的现状、演变趋势的重要信息……</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/12/151230_china_next_year_challenges" target="bbc-mirror">透视中国：国外更加活跃 国内改革仍险</a>
 </h2>
 <p>中国在过去一年的表现如何？未来一年，中国国内的改革又将有哪些挑战？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_china_high_speed_railway" target="bbc-mirror">亚洲最大地下火车站通车　香港高铁争议犹存</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>台湾外交部表示，已经与日本政府就慰安妇议题进行协商，获得积极响应，而这项议题也于30日政见发表会时再度拿出来讨论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_taiwan_election_new_party" target="bbc-mirror">特写：台湾最老小党“新党”靠新生代力搏重生</a>
 </h2>
 <p>台湾2016年大选有多个新兴小政党角逐立委议席，而创党22年的新党也希望通过新生代重振雄风。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_china_mine_collapse" target="bbc-mirror">山东平邑石膏矿坍塌现场发现生还者</a>
 </h2>
