@@ -390,7 +390,7 @@
 在即将于1月举行的总统选举中，目前民调显示，国民党将铩羽而归。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HVhe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“把希望放在年轻人身上”</a>
 </h2>
