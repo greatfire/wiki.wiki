@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_china_mine_collapse" target="bbc-mirror">山东平邑石膏矿坍塌现场发现生还者</a>
+</h2>
+<p>中国救援人员在山东平邑玉荣石膏矿坍塌事故发生五天后，在矿井内发现八名幸存者。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_taiwan_china_hotline" target="bbc-mirror">两岸热线启用　张志军夏立言互祝新年快乐</a>
 </h2>
 <p>北京与台北宣布两岸热线电话开通，中国国台办主任张志军与台湾陆委会主委夏立言互祝新年快乐。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_cuba_china_flight" target="bbc-mirror">哈瓦那首航提升中国在拉丁美洲曝光度</a>
 </h2>
 <p>2003年中国宣布将古巴列入首个拉美旅游目的地。2014年中国是古巴成长最快的游客来源国。中国直飞加勒比首条航线的开通后连接加勒比诸岛间，有望带动中国游客潮。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_australia_minister_hk_resign" target="bbc-mirror">澳大利亚两部长涉丑闻同日辞职</a>
-</h2>
-<p>澳大利亚两名部长辞职：一人被指在香港对女下属有“不当行为”，另一人被指泄密。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
