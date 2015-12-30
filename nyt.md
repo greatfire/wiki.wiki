@@ -32,7 +32,7 @@
 </h2>
 <p>当比尔·克林顿身陷性丑闻的时候，特朗普曾挺身而出大力声援。近期，随着与希拉里的选战日趋激烈，特朗普开始重提比尔当年的劣迹，借此攻击对手。                Maring Photography, via Contour by Getty Images                唐纳德和梅兰娜·特朗普在2005年他们的婚礼上与希拉里和比尔·克林顿在一起。                                    Rick Odell/Getty Images                    2008年，威彻斯特特朗普国家高尔夫俱乐部。左起：唐纳德·J·特朗普，迈...</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151230/c30db-deutsche/" target="nyt-mirror">外资银行持续撤资：德银出售华夏银行股份</a>
 </h2>
