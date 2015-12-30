@@ -63,7 +63,7 @@
 </h2>
 <p>北京与台北宣布两岸热线电话开通，中国国台办主任张志军与台湾陆委会主委夏立言互祝新年快乐。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_us_is_airstrikes" target="bbc-mirror">巴黎袭击：IS指挥官“在美国联军空袭中被炸死”</a>
 </h2>
