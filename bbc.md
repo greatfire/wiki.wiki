@@ -33,7 +33,7 @@
 </h2>
 <p>国际石油价格持续下跌，但中国发改委再次未按机制调整成品油价格。预计新调价机制出台前将暂缓调整。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_north_korea_death" target="bbc-mirror">朝鲜对韩工作大员　劳动党统战部长金养建车祸身亡</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>拉赫曼在妻子萨娜·汗的资助下，在家中储存了足以制造一枚大型炸弹的化学药品，而且拍摄了自己引爆一个小型爆炸装置的视频。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_china_onebeltoneroad" target="bbc-mirror">中国：一带一路不是地缘政治工具</a>
 </h2>
