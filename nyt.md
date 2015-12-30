@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151230/c30db-deutsche/" target="nyt-mirror">外资银行持续撤资：德银出售华夏银行股份</a>
+</h2>
+<p>德银将价值38亿美元的股份转让给中国财险，总收益接近其投资金额的三倍。此前高盛、美银美林等已纷纷从中国银行业撤资。分析称在中国大陆持有少数股权用处不大。德意志银行(Deutsche Bank)也加入了同行的队伍，将其在中国的投资套现。该银行要把在华夏银行持有的19.9%的股份——价值38亿美元——出售给中国人民财产保险股份有限公司(PICC Property and Casualty)。就像高盛(Goldman Sachs)、美银美林(Bank of America Merrill Lynch)等竞争对手之前的情况一样，德意志银行将获得可观回报。此举也相当于承认了，在中国大陆持有少数股权用处不...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151230/30edchappatte/" target="nyt-mirror">难以展望的新年（漫画）</a>
 </h2>
 <p>2015年充斥着恐怖袭击、移民危机、数以千计的死亡、夸夸其谈或好战的“政治明星”。这也让即将到来的新年充满了不确定，令人担忧。                                                送旧岁，迎新年。帕特里克·恰帕特(Patrick Chappatte)是《国际纽约时报》的社论漫画家。 相关文章:纽约时报中文网 国际纵览...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151206/c06chinatrade/" target="nyt-mirror">尼日利亚，中国投资援建阴影之下</a>
 </h2>
 <p>除了在当地投资数十亿美元用以支持基础设施建设，中国在尼日利亚还占据了贸易主导地位，大量廉价商品充斥该国市场。但产品质量安全、商业腐败等问题也让中国遭遇阻力。                Tyler Hicks/The New York Times                拉各斯，被称为“唐人街”的一家购物中心。                尼日利亚，中国投资与援建的阴影之下（二）尼日利亚拉各斯——能自己开办一家电脑培训中心，埃梅卡·埃泽卢格(Emeka Ezelugha)感到很高兴。他可以给自己的同胞传授技巧，又能以此谋生。但培训中心刚刚在尼日利亚拉各斯一座简陋的两层混凝土建筑里开业...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20151229/t29luxe-singapore/" target="nyt-mirror">旅游指南：新加坡美食之旅</a>
-</h2>
-<p>新加坡这颗小红点以奢华的酒店及美不胜收的城市夜景闻名于世，但不要忘了她还是一个美食天堂。从道地的街市小吃到殿堂级的饕餮盛宴，新加坡能让所有人都大饱口福。                TIPPLING CLUB                                新加坡这颗小红点以奢华的酒店、众多的购物选择以及美不胜收的城市夜景闻名于世，但不要忘了她还是一个美食天堂。从道地的街市小吃到殿堂级的饕餮盛宴，新加坡能让所有人都大饱口福。Restaurant André大厨André Chiang出生于台湾，在法国学厨艺，并在目前扎根于新加坡。他位于牛车水的30座餐厅氛围亲密宁静，为客人提供...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
