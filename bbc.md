@@ -39,7 +39,7 @@
 </h2>
 <p>苏格兰遭受的影响最为严重，与英格兰邻近的邓弗里斯（Dumfries）、霍伊克（Hawick）和皮布尔斯（Peebles）的数百户人家被迫疏散。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151230_uk_sentence" target="bbc-mirror">阴谋恐袭伦敦的一对英国夫妇被重判入狱</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>这份报告认定，该起事件是由突发罕见的强对流天气——飑线伴有下击暴流——带来的强风暴雨袭击导致的特别重大灾难性事件，并建议处分43名涉事官员。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_china_ship_report" target="bbc-mirror">中国公布长江沉船调查报告 43人受处</a>
 </h2>
 <p>这份报告认定，该起事件是由突发罕见的强对流天气——飑线伴有下击暴流——带来的强风暴雨袭击导致的特别重大灾难性事件，并建议处分43名涉事人员。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_china_zhou_enlai_secret_book" target="bbc-mirror">香港新书：中国开国元勋周恩来“是同志”</a>
 </h2>
