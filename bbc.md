@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151230_aud_yangtze_relative" target="bbc-mirror">音频：长江沉船遇难者家人谈事件报告</a>
+</h2>
+<p>中国官方于周三（12月30日）公布了6月长江沉船事件的报告，但遇难者家属之一的李女士却表示不接受报告的内容。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151230_uk_storms" target="bbc-mirror">大西洋风暴袭击英国 许多地区遭遇洪灾</a>
 </h2>
 <p>苏格兰遭受的影响最为严重，与英格兰邻近的邓弗里斯（Dumfries）、霍伊克（Hawick）和皮布尔斯（Peebles）的数百户人家被迫疏散。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151230_uk_sentence" target="bbc-mirror">阴谋恐袭伦敦的一对英国夫妇被重判入狱</a>
 </h2>
@@ -45,13 +51,13 @@
 </h2>
 <p>这份报告认定，该起事件是由突发罕见的强对流天气——飑线伴有下击暴流——带来的强风暴雨袭击导致的特别重大灾难性事件，并建议处分43名涉事官员。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_china_ship_report" target="bbc-mirror">中国公布长江沉船调查报告 43人受处</a>
 </h2>
 <p>这份报告认定，该起事件是由突发罕见的强对流天气——飑线伴有下击暴流——带来的强风暴雨袭击导致的特别重大灾难性事件，并建议处分43名涉事人员。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_china_zhou_enlai_secret_book" target="bbc-mirror">香港新书：中国开国元勋周恩来“是同志”</a>
 </h2>
@@ -87,13 +93,13 @@
 </h2>
 <p>台湾外交部表示，已经与日本政府就慰安妇议题进行协商，获得积极响应，而这项议题也于30日政见发表会时再度拿出来讨论。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_taiwan_election_new_party" target="bbc-mirror">特写：台湾最老小党“新党”靠新生代力搏重生</a>
 </h2>
 <p>台湾2016年大选有多个新兴小政党角逐立委议席，而创党22年的新党也希望通过新生代重振雄风。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_china_mine_collapse" target="bbc-mirror">山东平邑石膏矿坍塌现场发现生还者</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_us_storms_missouri" target="bbc-mirror">美国密苏里洪水致密西西比部分河段封闭</a>
 </h2>
 <p>美国海岸防卫队表示，密西西比河的水位上升已经造成“安全隐患状况”，圣路易斯段暂时禁止船只通行。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151229_china_politcalbureau" target="bbc-mirror">政治局连开两天会 习近平要求向中央看齐</a>
-</h2>
-<p>中共中央政治局连续两天召开“专题民主生活会”，习近平要求中央政治局委员”不能有地位上、权力上的优越感“。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

@@ -17,6 +17,31 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HWLO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马明年4月访德示好</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）白宫周三（12月30日）宣布，美国总统奥巴马将于2016年4月底访问德国，与德国总理默克尔举行会谈，并将参加汉诺威工业博览会。</p>
+<p>
+白宫表示，该博览会是德国一件大事，每年吸引约20万人参加。</p>
+<p>
+"这将是首次在任总统参加（该博览会），将为展示美国的创新能力和创造力提供一个特别的机会，突显美国作为主要投资目的国的地位"，白宫在声明中说。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18952246/18503076" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18503076_401,00.jpg" alt="G7 Gipfel Schloss Elmau Merkel Obama" title="今年在德国埃尔毛宫举行的七国集团峰会上的奥巴马与默克尔"></a>
+<p>今年在德国埃尔毛宫举行的七国集团峰会上的奥巴马与默克尔</p>
+</div> <p>
+此行中，奥巴马也将讨论，如何进一步推进美欧在跨大西洋贸易与投资伙伴协议（TTIP）上的对话。</p>
+<p>
+德国是美国在世界上的主要盟友，奥巴马本人与默克尔也比较亲密。这位美国总统的第二个总统任期将在2016年结束，因此此行被看作是一个善意姿态。</p>
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HVrb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐袭阴影：柏林加强警戒 布鲁塞尔取消跨年烟火</a>
 </h2>
 <p>
@@ -53,7 +78,7 @@
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HW2O?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慰安妇议题 台湾总统参选人促日道歉赔偿</a>
 </h2>
@@ -254,7 +279,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWAL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">调查称“东方之星”因罕见强风暴雨翻沉</a>
 </h2>
@@ -346,7 +371,7 @@
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HW2O?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慰安妇协议 中韩均有不满</a>
 </h2>
@@ -391,7 +416,7 @@
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HW1t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜统一宣传部部长因车祸死亡</a>
 </h2>
@@ -828,24 +853,6 @@ IBM"绿色地平线（Green Horizons）"项目负责人加蒙斯（Brad Gammons�
 "的网站和相关的手机应用，用户可看到未来48小时的空气质量状况。而中国网球公开赛则通过其微信公众号发布IBM有关北京各公园空气污染的48小时预报。</p>
 <p>
 然而，微软和IBM的空气质量预报应用目前仍有不足之处。微软最新的iPhone应用缺乏广告中的预测功能，公司承认出现一处技术问题。最近"红色预警"期间，北京的学校停课，但中国网球公开赛和IBM的预报系统却建议民众"轻度运动"。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HUx8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时可能挫败一起恐袭阴谋</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）比利时有关当局通报说，逮捕了两名涉嫌恐怖分子。</p>
-<p>
-比利时检察院周二（12月29日）称，这两名嫌疑人士计划在今年最后一天在布鲁塞尔实施恐怖袭击。检察院通报说，安全机构分别于上周日和本周一在不同地点逮捕了这两名涉嫌极端分子，安全人员并分别在布鲁塞尔和一个毗邻地区以及在列日（Liege）实施了住宅搜索。</p>
-<p>
-调查人员称，在搜索行动中起出了极端分子民兵组织"伊斯兰国"的军服和宣传材料，但未发现武器或炸药。</p>
-<p>
-数星期来，比利时当局一直处于高度戒备状态。上月巴黎恐袭事件发生后，调查人员发现有多条线索指向比利时。作案者中至少有两人住在布鲁塞尔的莫伦贝克区（Molenbeek）。该市区被认为是社会冲突多发地和伊斯兰分子重镇。不过，安全机构强调，此次搜查并不直接涉及巴黎恐袭案。</p>
-<p>
-"11.13"恐袭事件导致130人丧生。"伊斯兰国"宣称对事件负责。</p>
 
 </p>
 <p>
