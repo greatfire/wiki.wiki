@@ -51,13 +51,13 @@
 </h2>
 <p>2015年欧洲一系列重要选举激烈空前，从不同的方面给我们透露出一些有关欧洲政治的现状、演变趋势的重要信息……</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/12/151230_china_next_year_challenges" target="bbc-mirror">透视中国：国外更加活跃 国内改革仍险</a>
 </h2>
 <p>中国在过去一年的表现如何？未来一年，中国国内的改革又将有哪些挑战？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_china_high_speed_railway" target="bbc-mirror">亚洲最大地下火车站通车　香港高铁争议犹存</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>朝鲜负责对韩工作的劳动党中央统战部长金养建撞车身亡，终年73岁。朝鲜将为其举行国葬。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_us_storms_missouri" target="bbc-mirror">美国密苏里洪水致密西西比部分河段封闭</a>
 </h2>
