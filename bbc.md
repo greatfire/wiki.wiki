@@ -27,7 +27,7 @@
 </h2>
 <p>美国军方发言人沃伦上校说，美国领导的联军在伊拉克和叙利亚发动有针对目标的空袭行动，炸死10名“伊斯兰国”（IS）指挥官。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151229_russia_doping_olympics" target="bbc-mirror">欧洲田联主席称俄国选手将错过巴西奥运</a>
 </h2>
