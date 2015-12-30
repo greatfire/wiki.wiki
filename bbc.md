@@ -33,7 +33,7 @@
 </h2>
 <p>北京与台北宣布两岸热线电话开通，中国国台办主任张志军与台湾陆委会主委夏立言互祝新年快乐。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_us_is_airstrikes" target="bbc-mirror">巴黎袭击：IS指挥官“在美国联军空袭中被炸死”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>美国军方发言人沃伦上校说，美国领导的联军在伊拉克和叙利亚发动有针对目标的空袭行动，炸死10名“伊斯兰国”（IS）指挥官。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151229_russia_doping_olympics" target="bbc-mirror">欧洲田联主席称俄国选手将错过巴西奥运</a>
 </h2>
