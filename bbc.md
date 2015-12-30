@@ -45,7 +45,7 @@
 </h2>
 <p>中国外交部发言人针对外媒称“一带一路战略正引发地缘政治紧张”的评论做出反驳。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_pakistan_bombing" target="bbc-mirror">巴基斯坦西北部炸弹攻击至少22人死亡</a>
 </h2>
