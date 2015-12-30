@@ -81,7 +81,7 @@
 </h2>
 <p>北京与台北宣布两岸热线电话开通，中国国台办主任张志军与台湾陆委会主委夏立言互祝新年快乐。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_us_is_airstrikes" target="bbc-mirror">巴黎袭击：IS指挥官“在美国联军空袭中被炸死”</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>美国海岸防卫队表示，密西西比河的水位上升已经造成“安全隐患状况”，圣路易斯段暂时禁止船只通行。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151229_china_politcalbureau" target="bbc-mirror">政治局连开两天会 习近平要求向中央看齐</a>
 </h2>
