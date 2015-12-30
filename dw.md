@@ -66,7 +66,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HVwJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两岸设立“热线” 夏张互祝新年</a>
 </h2>
