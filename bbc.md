@@ -57,17 +57,23 @@
 </h2>
 <p>2015年欧洲一系列重要选举激烈空前，从不同的方面给我们透露出一些有关欧洲政治的现状、演变趋势的重要信息……</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/12/151230_china_next_year_challenges" target="bbc-mirror">透视中国：国外更加活跃 国内改革仍险</a>
 </h2>
 <p>中国在过去一年的表现如何？未来一年，中国国内的改革又将有哪些挑战？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_china_high_speed_railway" target="bbc-mirror">亚洲最大地下火车站通车　香港高铁争议犹存</a>
 </h2>
 <p>深圳福田高铁站成为中国以至于亚洲最大的地下火车站。这让已延误两年的香港高铁工程再次受到注视。</p>
+<p>
+	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_comfort_women_taiwan" target="bbc-mirror">台湾大选二次政见会慰安妇议题成焦点</a>
+</h2>
+<p>台湾外交部表示，已经与日本政府就慰安妇议题进行协商，获得积极响应，而这项议题也于30日政见发表会时再度拿出来讨论。</p>
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/12/151229_russia_doping_olympics" target="bbc-mirror">欧洲田联主席称俄国选手将错过巴西奥运</a>
 </h2>
 <p>欧洲田径联合会主席汉森说，由于对兴奋剂问题的调查，俄罗斯不大可能在明年里约热内卢奥运会之前返回国际田径比赛。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151229_london_attack_plot_trial" target="bbc-mirror">法庭认定一对英国夫妇策划攻击伦敦目标</a>
-</h2>
-<p>拉赫曼在妻子萨娜·汗的资助下，在家中储存了足以制造一枚大型炸弹的化学药品，而且拍摄了自己引爆一个小型爆炸装置的视频。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
