@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150619/c19sinosphere-rare-direct-appeal-to-xi-jinping-appears-then-disap/" target="nyt-mirror">习近平考察途中女子喊冤视频曝光</a>
+</h2>
+<p>一段网络视频拍到习近平在贵州遵义考察，一女子冲向车队疑为喊冤，但被夹道欢迎者制服的过程，但这段视频被迅速地从微博上删去。                Andy Wong/Associated Press                习近平                官方的新闻媒体播放了国家主席习近平本周考察西南部省份贵州期间，受到群众热情欢迎的场面。新闻中的习近平以通常的形象出现，带领着与自己穿着相同的随从们，不时地与群众握手，还向他们挥手致意。微博平台上来自似乎是旁观者的照片和视频也没有偏离这个脚本。然而，一位旁观者捕捉到了一段极不寻常场景的视频：一名女子朝国家主席的车队跑来，她为了...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150302/c02documentary/" target="nyt-mirror">《穹顶之下》的舆论大爆炸</a>
 </h2>
 <p>原央视记者柴静关于雾霾的纪录片《穹顶之下》引爆了中国公众讨论，数千万人观看了这部影片，包括环保部长在内的很多人都为其叫好，另一些则提出了质疑。                Kevin Frayer/Getty Images                去年11月，中央电视台大楼附近，一名北京居民佩戴口罩来抵御严重的空气污染。                [视频：柴静表示，由于担心污染对女儿健康的威胁，她制作了纪录片《穹顶之下》。点击此处，在YouTube上观看视频。]上周末，数千万中国民众观看了一则104分钟长的视频。他们被其中的内容深深吸引，同时也充满了愤怒。在视频一开始，一名身穿白衫...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20151229/t29cuban-cigars/" target="nyt-mirror">美国一位雪茄爱好者的古巴寻宝之旅</a>
 </h2>
 <p>雪茄爱好者是一群挑剔鬼，但大多数人都会同意：古巴因为其得天独厚的阳光、土壤及湿度，造就了世界上最可口的雪茄。美国一位雪茄爱好者记录了他的古巴寻宝之旅。                Todd Heisler/The New York Times                通往比那尔德里奥省的亚历杭德罗·罗瓦伊纳烟草种植园的道路。                                    Todd Heisler/The New York Times                    79岁的马米诺·冈萨雷斯·戈麦斯(Mamino Gonzalez Gomez)向我们展示他的...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151229/c29chinafilm/" target="nyt-mirror">电影《悲兮魔兽》穿越内蒙古煤矿的黑雾</a>
-</h2>
-<p>电影人赵亮的新作聚焦内蒙古煤矿产业给环境和健康造成的触目惊心的伤害。电影借用《神曲》的构思，导演在矿工向导的带领下游历地狱般的矿坑，然后回到虚假的天堂。                Courtesy of Zhao Liang                在赵亮的电影《悲兮魔兽》中，字幕使用了从但丁《神曲》中提取的文字。一位矿工扮演一个类似向导维吉尔的角色，背着一面镜子，吸引着观众的注意力。                                    Courtesy of Zhao Liang                    赵亮                     ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
