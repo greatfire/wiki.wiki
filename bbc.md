@@ -51,7 +51,7 @@
 </h2>
 <p>援助组织说，有纪录以来最强劲的厄尔尼诺气候循环很可能在2016年令数以百万人受到饥饿和疾病的威胁。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/12/151230_viewpoint_yearend_europe_elections" target="bbc-mirror">观点：变动中的民主——盘点2015年的欧洲大选</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>深圳福田高铁站成为中国以至于亚洲最大的地下火车站。这让已延误两年的香港高铁工程再次受到注视。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_taiwan_election_new_party" target="bbc-mirror">特写：台湾最老小党“新党”靠新生代力搏重生</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>中国救援人员在山东平邑玉荣石膏矿坍塌事故发生五天后，在矿井内发现八名幸存者。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_taiwan_china_hotline" target="bbc-mirror">两岸热线启用　张志军夏立言互祝新年快乐</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>美军称在针对“伊斯兰国”武装的空袭行动中炸死了10名指挥官，当中有人与上月发生的巴黎袭击有关。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151230_china_petro_price_suspended" target="bbc-mirror">国际油价持续暴跌　中国停止下调零售价格</a>
 </h2>
