@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151230/30edchappatte/" target="nyt-mirror">难以展望的新年（漫画）</a>
+</h2>
+<p>2015年充斥着恐怖袭击、移民危机、数以千计的死亡、夸夸其谈或好战的“政治明星”。这也让即将到来的新年充满了不确定，令人担忧。                                                送旧岁，迎新年。帕特里克·恰帕特(Patrick Chappatte)是《国际纽约时报》的社论漫画家。 相关文章:纽约时报中文网 国际纵览...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151230/c30ebola/" target="nyt-mirror">世卫组织宣布几内亚埃博拉疫情结束</a>
 </h2>
 <p>世界卫生组织周二宣布，埃博拉病毒的传播在几内亚已经停止，国家进入三个月的观察期。至此，疫情在西非三国几内亚、利比里亚和塞拉利昂都告结束。                Samuel Aranda for The New York Times                11月，在几内亚塔纳，一名世卫组织的工作人员正在为一位接触过埃博拉感染者的男人测量体温。                世界卫生组织于周二上午宣布，自从几内亚在2014年3月发现埃博拉疫情以来，该国首次结束了埃博拉病毒的传播。三个埃博拉疫情严重的西非国家— —几内亚、利比里亚和塞拉利昂— —目前的记录都表明它们已经终止了最初的...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20151229/t29luxe-singapore/" target="nyt-mirror">旅游指南：新加坡美食之旅</a>
 </h2>
 <p>新加坡这颗小红点以奢华的酒店及美不胜收的城市夜景闻名于世，但不要忘了她还是一个美食天堂。从道地的街市小吃到殿堂级的饕餮盛宴，新加坡能让所有人都大饱口福。                TIPPLING CLUB                                新加坡这颗小红点以奢华的酒店、众多的购物选择以及美不胜收的城市夜景闻名于世，但不要忘了她还是一个美食天堂。从道地的街市小吃到殿堂级的饕餮盛宴，新加坡能让所有人都大饱口福。Restaurant André大厨André Chiang出生于台湾，在法国学厨艺，并在目前扎根于新加坡。他位于牛车水的30座餐厅氛围亲密宁静，为客人提供...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151123/c23hongkong/" target="nyt-mirror">郊野香港，野牛与人和谐共处</a>
-</h2>
-<p>香港除了钢筋水泥的丛林，也有自然野趣的一面。水牛、猴子、蟒蛇等野生动物不时进入人类的生活。动物保护机构帮助调解，但担忧来自大陆偷牛贼的威胁。                Lam Yik Fei for The New York Times                上周，在香港街头的一头牛。香港生活着逾1000头野生牛，此外还有猴子、蟒蛇等其他动物。                                    Lam Yik Fei for The New York Times                    香港西贡的牛只，拍摄于上周。很多牛待在香港的郊野公园深处，但也...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
