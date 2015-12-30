@@ -57,7 +57,7 @@
 </h2>
 <p>一个在2014年从巴基斯坦塔利班分离出来的名叫“贾马特阿赫拉尔”的组织声称发动了这次攻击。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/12/151229_hkreview_2015_political_reflection" target="bbc-mirror">香港观察：2015香港政治忧患的反思</a>
 </h2>
