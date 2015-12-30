@@ -151,7 +151,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HW2O?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慰安妇议题 台湾总统参选人促日道歉赔偿</a>
 </h2>
@@ -224,7 +224,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWDN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：习近平会将中国带向何方？</a>
 </h2>
@@ -564,7 +564,7 @@
 崔龙海的失宠是朝鲜高层清洗行动的最新事件。外国观察家认为，金正恩的清洗行动旨在加强其对政权的控制。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HW0e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平要求政治局委员管好亲属和下属</a>
 </h2>
