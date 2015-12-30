@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_north_korea_death" target="bbc-mirror">朝鲜对韩工作大员　劳动党统战部长金养建车祸身亡</a>
+</h2>
+<p>朝鲜负责对韩工作的劳动党中央统战部长金养建撞车身亡，终年73岁。朝鲜将为其举行国葬。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151229_china_politcalbureau" target="bbc-mirror">政治局连开两天会 习近平要求向中央看齐</a>
 </h2>
 <p>中共中央政治局连续两天召开“专题民主生活会”，习近平要求中央政治局委员”不能有地位上、权力上的优越感“。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>一个在2014年从巴基斯坦塔利班分离出来的名叫“贾马特阿赫拉尔”的组织声称发动了这次攻击。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/12/151229_hkreview_2015_political_reflection" target="bbc-mirror">香港观察：2015香港政治忧患的反思</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151229_comfort_women_taiwan_reaction" target="bbc-mirror">“日本愿意考虑台湾慰安妇问题”</a>
 </h2>
 <p>日韩达成解决慰安妇问题协议后，台湾外长林永乐称日本“完全了解”且“愿意考虑”解决台湾慰安妇问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_ana_comfort_women_japan" target="bbc-mirror">综述：日本为解决慰安妇问题的台前幕后</a>
-</h2>
-<p>日韩达成解决慰安妇问题协议后，安倍晋三首相提出尽快推进改善两国关系。日本舆论认为韩国是这次协议的主要推手。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
