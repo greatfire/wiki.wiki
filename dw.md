@@ -17,6 +17,70 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HVwJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两岸设立“热线” 夏张互祝新年</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）今年11月，台湾总统马英九与中国国家主席习近平在新加坡举行历史性的会面。二人同意设立高级别官员之间的热线电话。</p>
+<p>
+自马英九2008年上任以来，两岸关系重新靠近，但这也引发台湾对大陆影响力日盛的担忧。</p>
+<p>
+周三（12月30日）早晨，台湾陆委会主委夏立言与大陆国台办主任张志军透过热线电话通话。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E9%80%89%E4%B8%BE%E7%AC%AC%E4%B8%80%E5%9C%BA%E6%80%BB%E7%BB%9F%E7%94%B5%E8%A7%86%E8%BE%A9%E8%AE%BA%E4%BC%9A%E7%99%BB%E5%9C%BA/a-18944273" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾选举：第一场总统电视辩论会登场</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾首场总统候选人电视辩论会终于登场。朱立伦、蔡英文和宋楚瑜亲上火线，为自己的政策辩论。专家解析交锋重点。 (27.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E9%80%89%E4%B8%BE%E8%8B%B1%E4%BC%A6%E5%AE%8B%E5%92%8C%E4%BB%96%E4%BB%AC%E7%9A%84%E6%94%BF%E8%A7%81/a-18944879" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾选举：“英伦宋”和他们的政见</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾选举进入短兵相接的阶段，三党候选人纷纷提出政策，使出浑身解数造势、拜票、争取支持。以下是三位候选人的背景和重要政见。 (28.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E6%9C%80%E5%90%8E%E4%B8%80%E5%88%BB%E7%9A%84%E6%8F%A1%E6%89%8B%E5%92%8C%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%8F%AA%E8%B5%A2%E4%B8%8D%E8%BE%93/a-18837223" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：最后一刻的握手和习近平只赢不输</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周六的“习马会”上演后，周一的德语媒体纷纷发表评论文章，解读这一历史性的会晤及其释放的信号。 (09.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B8%AF%E5%AA%92%E7%9C%8B%E4%B9%A0%E9%A9%AC%E4%BC%9A%E7%94%B1%E6%AD%A4%E5%8F%8A%E5%BD%BC-%E8%A4%92%E8%B4%AC%E4%B8%8D%E4%B8%80/a-18837280" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">港媒看习马会：由此及彼 褒贬不一</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家主席习近平与台湾总统马英九上周六在新加坡举行历史性会晤。习马会为两岸关系带来什么影响，香港媒体对此褒贬不一，不过却普遍认为此事对中港关系有一定启示。 (09.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>台湾陆委会宣布，两岸事务首长热线开通。陆委会新闻稿中称，夏立言在通话时表示，这条热线为两岸领导人会面获致的重要具体成果，他期盼热线开通后，两岸之间对重大紧急议题的沟通能更加顺畅。此外，夏立言也呼吁双方未来应继续努力，加紧推动两岸重要议题尽早获致共识，对外展现成果。</p>
+<p>
+大陆国台办发言人马晓光表示，双方在通话中肯定近段时间落实两岸领导人会面达成的重要共识，成果显现；希望未来两部门继续维护和推动两岸关系和平发展。张志军主任与夏立言主委还互致了新年问候。</p>
+<p>
+台湾中央社报道，马英九11月7日在新加坡和习近平会面时提出，今后应在行政院大陆委员会和大陆国台办首长之间设立热线，以处理紧急与重要问题。习近平当时正面回应，表示可立即处理。</p>
+<p>
+过去数年来台海紧张关系缓解的同时，台湾舆论近来对与北京的靠近颇为忧虑。批评者认为，两岸的贸易协定制定过程存在"黑箱操作"的弊病，并且不利于改善普通民众的生活。</p>
+<p>
+在即将于1月举行的总统选举中，目前民调显示，国民党将铩羽而归。</p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HVhe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“把希望放在年轻人身上”</a>
 </h2>
 <p>
@@ -622,57 +686,6 @@ rechts
 9，对自己好点，因为如果前面这8件事都完成了的话，你已经变成一个更好的自己了。</p>
 <p>
 10，再写一份比这份单子更具有"挑战性"的新年新志向，为2017年预备着。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HUOS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">深圳光明新区原城管局长坠亡</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周日（2015.12.27）在深圳市南山区发生的坠楼事件经警方鉴定查明，死者身份为该市光明新区城管局原局长徐远安。警方排出了他杀的可能。深圳南山区公安局通过微博发布了上述消息。该条微博还写道，深圳市发生滑坡事故时，徐远安已调离光明新区城管局长的职位，但该区出事故的红坳受纳场却是他在任期间即2014年批准建立的。这条微博现已删除，官方对以上报道没有予以证实。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B7%B1%E5%9C%B3%E5%9E%AE%E5%A1%8C%E4%BA%8B%E6%95%854%E5%A4%A9%E5%89%8D%E7%9B%8A%E7%9B%B8%E9%BE%99%E6%9B%BE%E8%A2%AB%E8%A6%81%E6%B1%82%E5%81%9C%E5%B7%A5/a-18938300" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">深圳垮塌事故4天前，益相龙曾被要求停工</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>深圳市益相龙公司曾在发生垮塌事故前4天被要求停工。而早在多月前，就有专业咨询公司因为安全隐患而要求益相龙停止营业。 (24.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%BB%91%E5%9D%A1%E7%81%BE%E9%9A%BE%E9%A6%96%E5%90%8D%E5%B9%B8%E5%AD%98%E8%80%85%E8%8E%B7%E6%95%91-%E6%B6%89%E4%BA%8B%E4%BC%81%E4%B8%9A%E9%81%AD%E6%9F%A5/a-18935722" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">滑坡灾难：首名幸存者获救 涉事企业遭查</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国媒体报道称，在深圳滑坡灾难发生三天之后，救援人员成功营救一名幸存者，找到4名遇难者尸体。与此同时，涉及滑坡事件企业的一名副总被调查人员带走。 (23.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B7%B1%E5%9C%B3%E6%BB%91%E5%9D%A1%E4%BA%8B%E6%95%85%E8%AD%A6%E6%96%B9%E5%BC%80%E5%A7%8B%E8%B0%83%E6%9F%A5/a-18934125" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">深圳滑坡事故警方开始调查</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>深圳渣土滑坡严重事故发生两天后，找到幸存者的希望已经非常渺茫。周二早晨，救援人员发现一具遇难者遗体。有报道称，涉事公司一名副总被警方带走。 (22.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-网上可以查到的信息显示，徐远安现年52岁，2009年8月出任深圳市光明新区城管局局长。之前他在光明新区城市建设和管理办公室担任副主任。</p>
-<p>
-自杀事件发生的前两天即12月25日，中国国务院调查组认定，12月20日发生的垮塌事故不属于自然地质灾害，不是山体滑坡，而是生产安全事故。12月26日，深圳市委马兴瑞在全市领导干部会议上说，要无条件地配合调查组开展工作，不准遮遮掩掩，不准弄虚作假。中国最高检察院和广东省检察院组成了调查专案组，调查事故所涉职务犯罪。</p>
-<p>
-新华社报道指，须远安应是垮塌事故调查对象之一。该事故截止到目前已证实7人死亡，75人失联。</p>
-<p>
-刚刚过去的周日，中国山东省发生坍塌事故的平邑石膏矿董事长马丛波跳井死亡。美联社报道指出，虽然对忽视生产安全有着包括监禁在内的重罚措施，但企业为降低成本在管理和监督方面仍然漏洞百出，而这种情况又经常带来造成死亡后果的工伤事故。</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
