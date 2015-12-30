@@ -21,7 +21,7 @@
 </h2>
 <p>中国救援人员在山东平邑玉荣石膏矿坍塌事故发生五天后，在矿井内发现八名幸存者。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_taiwan_china_hotline" target="bbc-mirror">两岸热线启用　张志军夏立言互祝新年快乐</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>美军称在针对“伊斯兰国”武装的空袭行动中炸死了10名指挥官，当中有人与上月发生的巴黎袭击有关。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151230_china_petro_price_suspended" target="bbc-mirror">国际油价持续暴跌　中国停止下调零售价格</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中共中央政治局连续两天召开“专题民主生活会”，习近平要求中央政治局委员”不能有地位上、权力上的优越感“。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_us_is_strike" target="bbc-mirror">美国称针对性空袭炸死10名IS指挥官</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>欧洲田径联合会主席汉森说，由于对兴奋剂问题的调查，俄罗斯不大可能在明年里约热内卢奥运会之前返回国际田径比赛。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151229_london_attack_plot_trial" target="bbc-mirror">法庭认定一对英国夫妇策划攻击伦敦目标</a>
 </h2>
