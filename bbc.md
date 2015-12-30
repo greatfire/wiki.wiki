@@ -39,7 +39,7 @@
 </h2>
 <p>拉赫曼在妻子萨娜·汗的资助下，在家中储存了足以制造一枚大型炸弹的化学药品，而且拍摄了自己引爆一个小型爆炸装置的视频。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_china_onebeltoneroad" target="bbc-mirror">中国：一带一路不是地缘政治工具</a>
 </h2>
