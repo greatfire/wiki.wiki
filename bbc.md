@@ -39,7 +39,7 @@
 </h2>
 <p>朝鲜负责对韩工作的劳动党中央统战部长金养建撞车身亡，终年73岁。朝鲜将为其举行国葬。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_us_storms_missouri" target="bbc-mirror">美国密苏里洪水致密西西比部分河段封闭</a>
 </h2>
