@@ -21,7 +21,7 @@
 </h2>
 <p>朝鲜负责对韩工作的劳动党中央统战部长金养建撞车身亡，终年73岁。朝鲜将为其举行国葬。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151229_china_politcalbureau" target="bbc-mirror">政治局连开两天会 习近平要求向中央看齐</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中国外交部发言人针对外媒称“一带一路战略正引发地缘政治紧张”的评论做出反驳。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_pakistan_bombing" target="bbc-mirror">巴基斯坦西北部炸弹攻击至少22人死亡</a>
 </h2>
