@@ -27,7 +27,7 @@
 </h2>
 <p>中国在过去一年的表现如何？未来一年，中国国内的改革又将有哪些挑战？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_china_high_speed_railway" target="bbc-mirror">亚洲最大地下火车站通车　香港高铁争议犹存</a>
 </h2>
