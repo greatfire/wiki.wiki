@@ -17,9 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_taiwan_china_hotline" target="bbc-mirror">两岸热线启用　张志军夏立言互祝新年快乐</a>
+</h2>
+<p>北京与台北宣布两岸热线电话开通，中国国台办主任张志军与台湾陆委会主委夏立言互祝新年快乐。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_us_is_airstrikes" target="bbc-mirror">巴黎袭击：IS指挥官“在美国联军空袭中被炸死”</a>
+</h2>
+<p>美军称在针对“伊斯兰国”武装的空袭行动中炸死了10名指挥官，当中有人与上月发生的巴黎袭击有关。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151230_china_petro_price_suspended" target="bbc-mirror">国际油价持续暴跌　中国停止下调零售价格</a>
+</h2>
+<p>国际石油价格持续下跌，但中国发改委再次未按机制调整成品油价格。预计新调价机制出台前将暂缓调整。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_north_korea_death" target="bbc-mirror">朝鲜对韩工作大员　劳动党统战部长金养建车祸身亡</a>
 </h2>
 <p>朝鲜负责对韩工作的劳动党中央统战部长金养建撞车身亡，终年73岁。朝鲜将为其举行国葬。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_us_storms_missouri" target="bbc-mirror">美国密苏里洪水致密西西比部分河段封闭</a>
+</h2>
+<p>美国海岸防卫队表示，密西西比河的水位上升已经造成“安全隐患状况”，圣路易斯段暂时禁止船只通行。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -110,30 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_australia_minister_hk_resign" target="bbc-mirror">澳大利亚两部长涉丑闻同日辞职</a>
 </h2>
 <p>澳大利亚两名部长辞职：一人被指在香港对女下属有“不当行为”，另一人被指泄密。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151229_taiwan_palace_museum_south" target="bbc-mirror">台湾故宫南院展出成龙捐赠“兽首”仿制品引发争议</a>
-</h2>
-<p>台湾国立故宫博物院南院开幕，香港影星成龙到场介绍他捐赠的“十二生肖兽首”仿制品，掀起舆论争议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_iraq_drive_is" target="bbc-mirror">伊拉克外长称将把“伊斯兰国”驱除出境</a>
-</h2>
-<p>伊拉克军方宣布重夺拉马迪（Ramadi）控制权后，外长贾法里称将把“伊斯兰国”武装驱除出境。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/12/151229_hanergy_share_sales" target="bbc-mirror">前中国首富李河君超低价转让汉能股份</a>
-</h2>
-<p>香港交易所文件证实，中国前首富李河君抛售旗下汉能薄膜发电股份，每股均价仅0.18元人民币。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151229_comfort_women_taiwan_reaction" target="bbc-mirror">“日本愿意考虑台湾慰安妇问题”</a>
-</h2>
-<p>日韩达成解决慰安妇问题协议后，台湾外长林永乐称日本“完全了解”且“愿意考虑”解决台湾慰安妇问题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
