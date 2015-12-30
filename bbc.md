@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_china_high_speed_railway" target="bbc-mirror">亚洲最大地下火车站通车　香港高铁争议犹存</a>
+</h2>
+<p>深圳福田高铁站成为中国以至于亚洲最大的地下火车站。这让已延误两年的香港高铁工程再次受到注视。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_china_mine_collapse" target="bbc-mirror">山东平邑石膏矿坍塌现场发现生还者</a>
 </h2>
 <p>中国救援人员在山东平邑玉荣石膏矿坍塌事故发生五天后，在矿井内发现八名幸存者。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>朝鲜负责对韩工作的劳动党中央统战部长金养建撞车身亡，终年73岁。朝鲜将为其举行国葬。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_us_storms_missouri" target="bbc-mirror">美国密苏里洪水致密西西比部分河段封闭</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_belgium_arrest" target="bbc-mirror">比利时拘捕两名谋划新年袭击的嫌犯</a>
 </h2>
 <p>比利时警方拘捕了两名据信计划在除夕袭击布鲁塞尔的嫌犯。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151229_cuba_china_flight" target="bbc-mirror">哈瓦那首航提升中国在拉丁美洲曝光度</a>
-</h2>
-<p>2003年中国宣布将古巴列入首个拉美旅游目的地。2014年中国是古巴成长最快的游客来源国。中国直飞加勒比首条航线的开通后连接加勒比诸岛间，有望带动中国游客潮。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
