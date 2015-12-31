@@ -39,13 +39,13 @@
 </h2>
 <p>中国官方于周三（12月30日）公布了6月长江沉船事件的报告，但遇难者家属之一的李女士却表示不接受报告的内容。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_us_iran" target="bbc-mirror">伊朗在美国军舰附近“挑衅性”试射火箭</a>
 </h2>
 <p>美国军方说，伊朗海军上周六在霍尔木兹海峡的美国军舰和其他商业船只附近试射火箭是“高度挑衅性”行动。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151230_uk_storms" target="bbc-mirror">大西洋风暴袭击英国 许多地区遭遇洪灾</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>一对阴谋在伦敦发动恐怖袭击的英国夫妇星期三（12月30日）受到重判，分别将被监禁至少27年和25年。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151230_coc_china_officers_showing_their_wage" target="bbc-mirror">大家谈中国：贪官为何要“晒工资、哭吼穷”</a>
 </h2>
