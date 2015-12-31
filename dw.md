@@ -17,6 +17,50 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HWdu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：华盛顿计划对德黑兰实施新制裁</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国有线电视新闻网(CNN）和《华盛顿邮报》周四（12月31日）援引白宫官员报道说，美国政府正准备实施新制裁，对象是分别在伊朗、香港和阿联酋的十几个企业和个人，惩罚其涉嫌向伊朗开发导弹计划提供帮助。</p>
+<p>
+新制裁措施一旦实施，将给今年7月份国际社会与伊朗达成的关于该国核计划的协议带来严峻考验。伊朗领导层有可能视这一步骤是对协议的破坏，而华盛顿则坚称拥有保留与导弹计划、资助恐怖主义以及侵犯人权行为有关制裁的权利。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18953394/18785138" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18785138_404,00.jpg" alt="Bildergalerie Iran KW 42" title="伊朗试射中程弹道导弹“ Emad”"></a>
+<p>伊朗试射中程弹道导弹“ Emad”</p>
+</div>
+<p>今年10月，伊朗成功试射了一种新型中程导弹，美国指责此举是对联合国安理会相关决议的违反。以色列称，感觉自已的生存受到伊朗导弹计划的威胁，并多次间接威胁要对伊朗相关设施实施空袭。</p>
+<p>
+经多年谈判，今年7月，由联合国安理会5个常任理事国以及德国构成的5加1集团与伊朗达成关于大幅限制其核计划的共识，并签署相关协议。该协议旨在消除国际社会对伊朗可能拥有核弹的忧虑。作为交换，国际社会将取消对德黑兰的经济制裁。根据时间表，国际社会至迟应在2016年2月走出这一步。而如果美国对伊采取新制裁，局面将再度复杂化。</p>
+<p>
+<b>伊朗强硬表态</b></p>
+<p>
+德黑兰当局已对媒体的相关报道作出反应，否认其"革命卫队"上周六向在波斯湾一艘美国航母附近发射火箭，并谴责美国计划因其弹道导弹计划而实施新制裁。</p>
+<p>
+伊朗总统鲁哈尼周四指令该国国防部长扩展本国导弹计划。据伊朗国家通讯社报道，鲁哈尼总统在致国防部长德格罕（Hossein Dehghan）的一封信函中表示，"鉴于美国政府仍明确坚持其霸道政策和非法干预立场……，武装力量需要迅速并有效增进其导弹能力"。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18953394/18586337" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18586337_404,00.jpg" alt="USA Obama zu Einigung Iran Nuklearprogramm" title="美国总统奥巴马宣布与伊朗达成核问题协议（2015.7.15）"></a>
+<p>美国总统奥巴马宣布与伊朗达成核问题协议（2015.7.15）</p>
+</div> 
+<p>
+美国全国广播公司新闻台援引军方人士报道说，伊朗革命卫队曾进行实弹训练，"杜鲁门"号航母在驶入海湾是，一枚火箭落在距其仅1500码的水域。</p>
+<p>
+一名美军指挥官在华盛顿表示，伊朗方面的这一行为具有"高度挑衅性、不安全性和非专业性"。</p>
+<p>
+伊朗革命卫队网站报道说，革命卫队发言人谢里夫（Ramezan　Sharif）表示，海军卫队上星期没有在美国人所称的时段内在霍尔木兹海峡发射过火箭、导弹。他称，在目前情况下，美方散布不实消息是一种心理战手段。</p>
+
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HWbA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“来吧，2016！”</a>
 </h2>
 <p>
@@ -842,81 +886,6 @@ rechts
 <p>
 中国民间对日索赔联合会会长童增对法新社表示，日韩就慰安妇问题签订协议对中国是"一大震惊"，他说，日本至今未对中国和菲律宾的慰安妇受害者提出道歉或赔偿。作为日本侵略战争"最大的受害者"，中国应该坚持要求日本尽快做出道歉，否则"对历史和地区和平"都将是不利的。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HW1t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜统一宣传部部长因车祸死亡</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）金养建生前担任朝鲜劳动党党中央统一宣传部部长等要职。美联社报道指出，朝鲜官方媒体很少报道国家干部死于交通事故，即便报道也语焉不详。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%89%A1%E4%B8%B9%E5%B3%B0%E5%8F%96%E6%B6%88%E7%8C%AE%E8%89%BA-%E6%98%AF%E5%9B%A0%E5%AF%BC%E5%BC%B9%E7%94%BB%E9%9D%A2%E5%BD%93%E5%B8%83%E6%99%AF/a-18926242" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">牡丹峰取消献艺 是因导弹画面当布景？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>朝鲜牡丹峰乐团赴华演出，却在开演前几小时“罢演”、匆匆乘机返回的消息引发外界各种猜测。韩国三大报纸之一的《朝鲜日报》周五又报道了一个新的版本。 (18.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%9D%E9%9F%A9%E6%94%BF%E5%BA%9C%E9%97%B4%E5%89%AF%E9%83%A8%E7%BA%A7%E4%BC%9A%E8%B0%88%E6%97%A0%E6%9E%9C%E8%80%8C%E7%BB%88/a-18913726" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝韩政府间副部级会谈无果而终</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>韩国和朝鲜政府间副部长级会谈周六进入第二天；举行约40分钟后，第三轮会议即告结束，未有明显结果。双方未就是否继续会谈达成协议。 (12.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%80%E7%A2%9F%E5%AD%90%E6%B3%A1%E8%8F%9C%E5%BC%95%E5%8F%91%E7%9A%84%E6%88%98%E4%BA%89/a-18873324" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">一碟子泡菜引发的战争</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>两年前，韩国曾成功申报其泡菜成为世界非物质文化遗产。不甘示弱的朝鲜现在也要扳回一局，平壤的“红泡菜”也即将被列入这一名录。 (25.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-朝鲜的公路质量很糟。不过，此前有关国家干部死于交通事故的报道，还是会引发境外媒体将权斗作为死因的猜测，包括政府染指其中。</p>
-<p>
-然而，所有的猜测都无法得到独立方的证实，因为在这个独裁并秘密统治的国度里，统治高层中究竟发生了什么，外界根本无法弄清。此次金养建神秘死亡同样引起猜测，尤其是在韩国的媒体，只是没有基本证据，而韩国官员也拒绝对此评论。</p>
-<p>
-金养建死前没有迹象显示他卷入了权力纷争。相反，他是最经常陪同金正恩视察军队和工厂的高层干部之一，而这一点表明，他属于金正恩的亲信。</p>
-<p>
-朝中社周三发出的电讯写道，"金养建同志是忠于金日成同志和金正日同志的革命战士，金正恩同志最亲密的战友、坚强的革命同志"，"为实现朝鲜劳动党的祖国自主统一政策忘我奋斗。"</p>
-<p>
-<b>金养建死后，韩朝关系将继续紧张</b></p>
-<p>
-韩国方面的分析家认为，随着金养建的去世，原已紧张的韩朝关系将持续下去。韩中社的电讯没有提到由谁来接替金养建负责南北两方的关系问题。本月早些时候，朝韩两国的高层会谈未能达成任何协议，不欢而散。韩国私立世宗研究所分析师郑成长(Cheong Seong-chang）告诉法新社，他担心金养建去世后，韩朝对话将会停顿很长一段时间。</p>
-<p>
-今年8月，金养建出席了两国在边界地带召开的有关解决雷区问题的马拉松会谈。此前两名韩国士兵触雷受伤。紧接着，南北两国重新启动了自2014年上半年冻结的家庭团聚项目；然而改善两国关系的谈判却在本月无果而终。</p>
-<p>
-韩国统一部的消息，该部部长官洪容代表政府周三向平壤发去唁电。</p>
-<p>
-在韩国前总统金大中的推动下，韩朝两国于2000年举行了首次首脑峰会，金大中同金正日直接会面。一般认为，金养建在2007年举行的第二次韩朝峰会中扮演了关键角色。他曾于2009年出访韩国吊唁逝世的金大中总统。然而，两国业已签署的、旨在相互接近的协议中，大部分不是被迫中断就是根本没有执行过。</p>
-<p>
-朝鲜半岛上的两个国家在上世纪五十年代初期交战之后只签订了停火协议而不是和平协定，因此理论上它们仍旧处于战争状态。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18951037/18872092" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18872092_404,00.jpg" alt="Choe Ryong Hae Nordkorea " title="崔龙海（2014.11.20）"></a>
-<p>崔龙海（2014.11.20）</p>
-</div> <p>
-<b>崔龙海将出席葬礼？要官复原职吗？</b></p>
-<p>
-此外，出席金养建葬礼的嘉宾名单上包括崔龙海，金正恩的另一名昔日宠臣。韩国情报机构上月称，崔龙海被下放农村接受再教育。韩国媒体认为，崔龙海得以出席葬礼可能是他即将回归权力的迹象。不过，韩国国家情报局的报告也未必准确，他们的消息来源和跟踪给出的信息并不一致。韩国情报局周三表示，将继续核查有关崔龙海的细节。</p>
-<p>
-崔龙海的失宠是朝鲜高层清洗行动的最新事件。外国观察家认为，金正恩的清洗行动旨在加强其对政权的控制。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>

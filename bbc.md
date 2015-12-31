@@ -99,7 +99,7 @@
 </h2>
 <p>朝鲜劳动党为两天前逝世的统一战线部部长金养建举行国葬，最高领导人金正恩到场吊唁。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_china_mine_collapse" target="bbc-mirror">山东平邑矿难：救援队称幸存者只有四人</a>
 </h2>
