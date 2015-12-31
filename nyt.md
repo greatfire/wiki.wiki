@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20151231/c31up-health/" target="nyt-mirror">健康饮食，就是这么简单</a>
+</h2>
+<p>除了一些常识性的饮食规则，和在乎的人一起吃饭，也会让你更健康。这增加了你亲自下厨的机会，也让你放慢进食速度。另外，不必害怕油和盐。                Edwin J. Torres for The New York Times                2014年9月，位于纽约联合广场的果蔬市场。健康饮食的核心应该是没有经过太多加工的食物——比如新鲜的西红柿。                在过去几个月里，我多次在文章中提到，营养建议很少得到科学支持。我的看法是，很多人对你们说的事情可能并不准确。对此，很多人问我有什么营养建议。不幸的是，给出不建议的东西，要比给出建议容易的多。...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151231/t31artsbeat-carrie/" target="nyt-mirror">多年以后的“莱娅公主”：别问我是否老得优雅</a>
 </h2>
 <p>时隔30余年，59岁的女演员凯丽·费雪再次扮演《星球大战》里的公主莱娅·奥加纳。她回击影迷关于自己外貌的批评，说青春和美貌并不是成就。                Walt Disney Studios Motion Pictures                凯丽·费雪和哈里森·福特在《星球大战：原力觉醒》中。                女演员凯丽·费雪(Carrie Fisher)对网上批评自己外形的恶意言论予以反击。在《星球大战：原力觉醒》(Star Wars: The Force Awakens)中，费雪再次扮演了星际变革者莱娅·奥加纳(Leia Organa)，不过这个角色...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151230/t30xp-bigbang/" target="nyt-mirror">《生活大爆炸》中经典歌曲被指剽窃</a>
 </h2>
 <p>一位新罕布什尔诗人的女儿称这部喜剧多次在剧中使用母亲一首关于“软猫咪”的诗句，但从未获得她的授权。诗作于1937年发表在一本题为《托儿所歌曲》的书中。                    Monty Brinton/CBS                    谢尔顿（吉姆·帕森斯饰）生病后要求潘妮（凯莉·库柯饰）用歌声抚慰他。                    一位新罕布什尔诗人的女儿说，《生活大爆炸》(The Big Bang Theory)中的一首摇篮曲，剽窃了诗人的一首关于“软猫咪”的诗歌。如今这首歌已是该剧的重要元素。一桩针对华纳兄弟(Warner Brothers)、CBS及...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151230/c30zhou/" target="nyt-mirror">香港记者出书指周恩来或曾是同性恋</a>
-</h2>
-<p>该书从周恩来的日记、他与妻子书信往来中的蛛丝马迹推测他的性取向，并未提供任何确凿证据。作者称这可以解释他生活中的几个谜团，包括他与毛泽东之间小心翼翼的关系。                Sovfoto/UIG, via Getty Images                1973年的周恩来。他是中华人民共和国第一任总理。一本新书对周恩来的生活提供了一个激进的新解释：他可能是一个同性恋者。                                    Agence France-Presse — Getty Images                    周恩来与妻子邓颖超的照...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
