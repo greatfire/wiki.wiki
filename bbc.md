@@ -23,9 +23,21 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_north_korea_state_funeral" target="bbc-mirror">朝鲜为金养建举行国葬  金正恩到场吊唁</a>
+</h2>
+<p>朝鲜劳动党为两天前逝世的统一战线部部长金养建举行国葬，最高领导人金正恩到场吊唁。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_china_mine_collapse" target="bbc-mirror">山东平邑矿难：救援队称幸存者只有四人</a>
 </h2>
 <p>中国山东平邑石膏矿坍塌事故进入第六天，救援人员称之前发现的幸存者实际只联系上四人。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_china_compensation_law" target="bbc-mirror">中国“两高”释法刑事赔偿 念斌案索赔被驳回</a>
+</h2>
+<p>中国最高法院与最高检察院就刑事赔偿问题出台司法解释，明确对冤假错案等的赔偿与举证责任。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -45,7 +57,7 @@
 </h2>
 <p>美国著名喜剧明星考斯比接连遭受性侵犯指控后，首次被起诉 在2004年犯下一起“加重强暴猥亵罪”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_germany_refugee_firework" target="bbc-mirror">德国城市禁止新年在难民驻地附近放烟花</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_el_nino_crisis" target="bbc-mirror">厄尔尼诺现象“可能造成人道危机”</a>
 </h2>
 <p>援助组织说，有纪录以来最强劲的厄尔尼诺气候循环很可能在2016年令数以百万人受到饥饿和疾病的威胁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/12/151230_viewpoint_yearend_europe_elections" target="bbc-mirror">观点：变动中的民主——盘点2015年的欧洲大选</a>
-</h2>
-<p>2015年欧洲一系列重要选举激烈空前，从不同的方面给我们透露出一些有关欧洲政治的现状、演变趋势的重要信息……</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/12/151230_china_next_year_challenges" target="bbc-mirror">透视中国：国外更加活跃 国内改革仍险</a>
-</h2>
-<p>中国在过去一年的表现如何？未来一年，中国国内的改革又将有哪些挑战？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
