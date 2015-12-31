@@ -33,7 +33,7 @@
 </h2>
 <p>2015对世界局势是充满动荡的一年。特别欧美各国垄罩恐怖攻击阴影。而亚洲台日韩三国，则是用汉字或成语表达心声。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_li_xiaomei_graft_case" target="bbc-mirror">中国开始调查“周永康情人”李晓梅</a>
 </h2>
