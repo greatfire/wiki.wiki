@@ -17,6 +17,119 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HWVM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2015年度回顾：欧洲的恐怖阴云</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）2015年的开端和末尾何其相似，人们不得不想到巴黎的两次恐怖袭击。枪声响彻巴黎市中心。一月遭袭击的目标是漫画杂志《查理周刊》的编辑部和一家犹太人超市，有17人丧生。11月13日，伊斯兰主义极端分子又在市中心和法兰西体育场制造血案，130人死亡。</p>
+<p>
+法国和整个欧洲一片震惊。一月份，法国总统奥朗德称对查理周刊的袭击是"令人发指的野蛮行径"，到了11月，则视法国同在叙利亚、伊拉克和北非都有据点的"伊斯兰国"处于战争状态。袭击后第二天，奥朗德说："昨天在巴黎和法兰西体育场发生的一切，是战争行为。""一个处于战争中的国家必须作出相应的决定。这一战争行为是由一支伊斯兰主义恐怖武装实施的，针对的是法国和法国在全世界捍卫的价值，针对每一个自由的国家。"</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18952864/18879319" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18879319_401,00.jpg" alt="Frankreich Trauer für die Opfer der Anschläge Trauergäste Francois Hollande " title="奥朗德向“伊斯兰国”宣战"></a>
+<p>奥朗德向“伊斯兰国”宣战</p>
+</div> <p>
+<b>加强对</b><b>IS</b><b>的打击</b></p>
+<p>
+欧洲各国，以及巴黎恐怖袭击后不久在土耳其举行的20国集团峰会上，政治家们承诺保持团结、提供支持。由于今年内土耳其和俄罗斯也成为伊斯兰极端分子袭击的目标，一个此前难以想象的共同打击"伊斯兰国"的同盟在年底成型。</p>
+<p>
+与此同时，叙利亚内战的血腥程度不减。尽管出现了通过谈判政治解决冲突的最初尝试，但在共同打击"伊斯兰国"之外，美国、俄罗斯、沙特、法国和土耳其在这一地区有着完全国不同的目的。</p>
+<p>
+<b>德国参与反恐战争</b></p>
+<p>
+这一分歧在一架俄罗斯战斗机被土耳其击落后更加凸显。俄、土在分别进行针对利亚境内目标的军事行动时相互掣肘，两国关系降至冰点，但矛盾形势的进一步激化得以被制止。</p>
+<p>
+对德国以及英国、丹麦等其他欧洲国家来说，现在是以实际行动显示团结的时候。上述国家为打击"伊斯兰国"的军事行动提供了空军支持。德国总理默克尔承诺向法国提供一切可能的帮助，"我们将尽一切努力，协助追捕凶手，共同打击恐怖分子。"</p>
+<p>
+德国联邦议院以快速程序通过决议，向叙利亚派出狂风侦察机、一架空中加油飞机和一艘军舰。而安全机构早已提出警告，德国也是恐怖分子的目标之一，新年到来之际更是如此。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18952864/18843602" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18843602_401,00.jpg" alt="Je suis Charlie Stifte Banner Kerzen Papier La Rochelle Frankreich " title="“我是查理”成为言论自由的象征"></a>
+<p>“我是查理”成为言论自由的象征</p>
+</div> <p>
+<b>深入骨髓</b></p>
+<p>
+"我是查理"（Je suis Charlie），这一象征捍卫言论自由的口号在法国和许多国家随处可见，人们以此表达不畏恐怖的勇气。然而，伊朗外交部长继续对发表讽刺伊斯兰教漫画的做法提出指责。上百万民众自发走上巴黎街头，支持言论自由由，而与此同时一个政界要人参与的游行却出于安全考虑在警力护卫下在巴黎一条偏僻的小路举行，不免让头面人物显得尴尬。</p>
+<p>
+11月的恐怖袭击发生后，政府禁止了大型集会，担心这样会太危险。人们只好在巴黎共和国广场上摆放许多旧鞋子，现在的口号是"我是巴黎"。法国人更加充满激情地高唱马赛曲，这本来就是一曲斗志昂扬的战歌。在巴黎恐怖袭击发生4周后，右翼民粹主义的国民阵线在法国地方选举中得票大幅增加。</p>
+<p>
+<b>欧洲各地的恐怖袭击</b></p>
+<p>
+除了巴黎的恐怖袭击，法国今年还发生了多起小型的袭击事件。今年4月，一名持枪者试图袭击一座教堂，一名女性中弹身亡。6月，里昂附近一座天然气工厂险遭未遂袭击，一人被"伊斯兰国"追随者斩首。8月，一名极端分子在一列"大力士"高铁上试图行凶，被乘客制伏。11月18日，一名犹太人在街头被持刀者刺伤。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18952864/18266203" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18266203_401,00.jpg" alt="Trauer um getötete Juden in Dänemark" title="丹麦为遇袭犹太人举行悼念"></a>
+<p>丹麦为遇袭犹太人举行悼念</p>
+</div> <p>
+2月份，丹麦一处文化中心及一座犹太教堂遭袭击，造成两人死亡。丹麦犹太教会长老梅歇尔（Jair Melchior）对袭击深感震惊，他对德国之声说："我们犹太人是丹麦社会的一部份，而且是百分之百融入的一部份。如果有人在教堂们前放一支花表示哀悼，那不是向犹太人表示同情，而是因为一个丹麦人被杀死了。"</p>
+<p>
+在柏林和伦敦也发生了带有恐怖主义背景的袭击事件。而更为严重的恐怖袭击则是针对土耳其和俄罗斯的。土耳其城市苏鲁克（Suruc）和首都安卡拉分别在7月和10月遭爆炸袭击，共造成一百多人丧生；10月份俄罗斯一架客机在埃及西奈半岛坠毁，机上两百多人全部遇难。这都被认为是伊斯兰极端分子所为。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18952864/18854827" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18854827_401,00.jpg" alt="Ägypten Untersuchung nach Absturz russischer Passagiermaschine" title="西奈半岛坠毁的俄罗斯客机"></a>
+<p>西奈半岛坠毁的俄罗斯客机</p>
+</div> <p>
+<b>欧盟拟加强安全警戒</b></p>
+<p>
+根据里斯本条约第42条，欧盟承诺向法国提供军事支持。这种情况此前还没有发生过。欧盟国家内政部长同意加强各国警察和情报部门的合作，对旅行者和资金交易进行更严格的监控。但相关程序在官僚机构的启动进展缓慢，在年底和年初，人们听到的承诺和要求还是同样的。最后落实到具体可实施的法律，可能要经过数月，甚至数年。</p>
+<p>
+欧盟开放的内部边境受到双重压力。一方面是数月来不断涌入的难民，另一方面是持有欧盟国家护照的恐怖分子显然可以来去无阻，其中一些人混入难民中，以便从叙利亚潜回法国。德国内政部长德迈齐埃（Thomas de Maizière）要求各更有效地监管欧盟外部边界，他说："数千名其他国家的所谓圣战者在叙利亚为'伊斯兰国'作战，在那里策划对欧洲国家的恐怖袭击。因此我们必须知道哪些人入境欧洲，以便作出应对。"欧盟计划今后存储、分析民航乘客的旅行信息。此外鉴于希腊、保加利亚和意大利等国在本国边境上已无力招架，欧盟计划建立共同的边境保护。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18952864/18952827" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18952827_401,00.jpg" alt="Belgien Brüssel Terroralarm" title="新年前的布鲁塞尔戒备森严"></a>
+<p>新年前的布鲁塞尔戒备森严</p>
+</div> <p>
+<b>恐怖分子的大本营-比利时</b></p>
+<p>
+法国北部的邻国比利时也有些焦头烂额。有关巴黎恐怖袭击案的几乎所有线索都指向这个中欧小国。布鲁塞尔的莫伦贝克区（Molenbeek）是伊斯兰主义分子聚集的中心，巴黎恐怖袭击很可能是在这里策划和准备的。</p>
+<p>
+比利时警方1月在韦尔维耶（Verviers）、11月在布鲁塞尔逮捕了几名袭击从犯并起获了一些武器，但一名主犯仍在逃。在布鲁塞尔实施最高警戒的数天时间了，学校停课，地铁停运，商店关门。但此后生活逐渐恢复正常，各党派继续就谁应该对穆斯林移民青少年难以融入当地社会争吵不休。包括德国《明镜》周刊在内的一些媒体认为，比利时在安全领域是一个"失败的国家"。2015年末，比利时街头仍有军人在巡逻，但这能够吓阻极端分子，保护民众的安全吗？</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HWW7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：2015年，可怕的一年</a>
+</h2>
+<p>
+<p>（德国之声中文网）2015年是一个可怕的年份，一个令人压抑的年份，充满危机、战争和灾难。旧秩序被摧毁，恐怖主义者在巴黎、贝鲁特和巴马科耀武扬威。全球政治和社会秩序都在经历巨大转变。这是新纪元的到来吗？一个新的历史时代正在降临？</p>
+<p>1989年，美国历史学家弗朗西斯·福山（Francis Fukuyama）宣称"历史终结"。他当时信心满满地认为，共产阵营的分崩离析宣告西方自由民主体制的最终胜利。四分之一世纪之后，我们只能说：这是一个错误的判断。事实恰恰相反：全球政治陷入一片混乱。世界始终处于震荡之中，而震中则是中东。</p>
+<p><b>"伊斯兰国"的崛起改变了整个地区</b></p>
+<p>一条似乎颠簸不破的真理是：只要不解决巴勒斯坦冲突，中东就永无宁日。现在可以确定的是，巴勒斯坦人的未来命运问题必须得到解决。但是，在2015年，巴以冲突却完全退出了舞台的中心。"伊斯兰国"的迅速崛起、其毫无底限的残暴行径以及在叙利亚和伊拉克的统治，还有他们以伊斯兰原教旨主义为依归重建哈里发神权国家的意愿，让中东地区天翻地覆。一战之后建立并延续迄今的中东秩序在百年之后荡然无存。库尔德人重新开始他们的建国梦想。叙利亚人和伊拉克人则不得不为担心，国家有朝一日会遭灭顶之灾，或变得面目全非。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-18952911/18376509" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18376509_404,00.jpg" alt="Kudascheff Alexander Kommentarbild App"></a>
+
+</div>
+<p>恐怖主义从中东蔓延各地。从孟加拉国到马里，伊斯兰极端主义让世界各地都鸡犬不宁。从亚洲直到非洲，全球各地都成为危机地带。从"基地"到"博科圣地"，从"叙利亚支持阵线"到"索马里青年党"，各种极端组织层出不穷。而伊斯兰极端主义的爆炸性威力也扩散到欧洲。巴黎两次遭到恐怖袭击，而这也让欧洲大陆失去了自我安全感。尽管尤其是德国、瑞典和奥地利等国接受了大批难民，欧洲还是逐渐关上了大门。各国管制边境，争执不休。右翼民粹主义政党和团体的兴起即让人无法忽视，又令人惶恐不安。而人们还未就此找到政治或社会层面的应对之道。</p>
+<p>除此之外，一场战争在欧洲的眼皮底下爆发-乌克兰。无论如何，人们终于让冲突暂时停止，而这也要感谢德法之间的合作。不过，这也是人们唯一值得庆幸的事情。欧洲在外交方面的软肋在这场冲突中尽显无遗：缺乏行动力，信心不足。默克尔在难民政策上高呼"我们能做到"，但在欧盟层面人们却无法如此充满信心，取而代之的是惊惧怀疑。对于一个希望在世界政治政治中扮演角色的欧洲而言，这实在是不太够格。</p>
+<p><b>俄罗斯重回世界舞台</b></p>
+<p>2015年还让人们认识到两点：尽管倍受制裁，俄罗斯依然重返世界舞台。普京运用权术重新稳定局势，而奥巴马领导的美国则主动退缩。在美国正在进行的选战中便可看出这一点，而任期还剩一年的奥巴马心里也打着如意小算盘：他甚深知，美国无法像从前那样试图解决世界所有问题，也不再愿意这样做。</p>
+<p>2015年并非一个划时代的年份。但显而易见的是，全球各地的危机彼此交错，而寻找全球性解决方案日益困难。其结果是：政界越来越倾向于民族主义，而联合国则只是一个舞台，人们上台只是为了演戏，而不是寻找答案。正因如此，2015年是一个令人压抑和可怕的年份，而2016年也丝毫不见改善的希望。</p>
+<p><b><i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></b></p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HWUo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">遭中国政府驱逐的法国女记者周四夜间离京</a>
 </h2>
 <p>
@@ -809,121 +922,6 @@ rechts
 人权组织大赦国际和人权观察以及叙利亚人权活动人士不久之前曾指责称，俄罗斯军方在叙利亚展开的空袭行动已经
 <a href="http://dw.com/zh/%E5%A4%A7%E8%B5%A6%E5%9B%BD%E9%99%85%E4%BF%84%E7%BD%97%E6%96%AF%E5%9C%A8%E5%8F%99%E6%8A%95%E6%8E%B7%E9%9B%86%E6%9D%9F%E7%82%B8%E5%BC%B9/a-18936062">造成大量平民伤亡</a>
 。 克里姆林宫对此反应谨慎。一名发言人仅表示，他并未掌握相关信息，无法证实大赦国际的说法是否属实。圣诞节前不久，俄罗斯国防部曾表示将对相关报道展开调查。俄罗斯自称，俄军空袭行动旨在支持叙利亚总统阿萨德，打击伊斯兰"圣战者"。美国领导的国际联盟则批评莫斯科政府，为了稳固阿萨德政权而轰炸与西方结盟的温和派叛军。俄罗斯驳斥了这一说法。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HVwM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">最后一个创始成员国 菲律宾将加入亚投行</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）菲律宾政府周三（2015.12.30）表示，该国总统阿基诺已向财政部签发了指令，授权其签署《亚洲基础设施投资银行协定》。签署该协议的期限截止到本周四。菲律宾财政部长普里斯马（Cesar Purisima）表示，亚投行是一个面对投资需要的机构，它将有助于填补许多国家的资金空白。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%96%B0%E7%89%88%E4%B8%9D%E7%BB%B8%E4%B9%8B%E8%B7%AF/a-18933275" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国的新版丝绸之路</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>"新丝绸之路"是中国外交政策的一个重要组成部分，它承载着北京的中国梦。然而，中国的这个战略构想却在国际上招致了许多质疑的目光。 (26.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%AF%B4%E8%AF%9D%E7%AE%97%E8%AF%9D-%E6%88%90%E4%BA%9A%E6%8A%95%E8%A1%8C%E7%AC%AC%E5%9B%9B%E5%A4%A7%E8%82%A1%E4%B8%9C/a-18934969" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国“说话算话” 成亚投行第四大股东</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据德国官方消息，德国已向中国外交部交存关于《亚洲基础设施投资银行协定》的批准书，以此兑现其对亚投行工作提供迅速有效支持的承诺。 (22.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%87%91%E7%AB%8B%E7%BE%A420%E5%A4%9A%E5%9B%BD%E5%9C%A8%E4%BA%9A%E6%8A%95%E8%A1%8C%E7%AD%89%E5%BE%85%E5%90%8D%E5%8D%95%E4%B8%8A/a-18724999" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">金立群：20多国在亚投行等待名单上</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>候任的亚投行行长金立群透露，超过20个国家在等待加入亚投行。他还暗示美日，亚投行大门对他们始终敞开，只要考虑清楚了，“打个电话就行”。 (19.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-菲律宾将成为亚投行57个创始成员国中的最后一个。今年12月25日，《亚洲基础设施投资银行协定》达到生效条件，亚投行由此正式成立。按照该协定的条款，菲律宾必须在今后5年内向该行提供1.96亿美元的基金。总部设于北京的亚洲基础建设投资银行共有运作资金总额1000亿美元。</p>
-<p>
-菲律宾财长普里斯马还表示，作为亚投行创立成员之一的菲律宾，希望在基础建设方面得到技术支持，扩展相关的工业领域并提高就业以及其他贸易机会。</p>
-<p>
-目前，菲律宾同中国在南海的主权争议依旧激烈。北京称享有南海绝大部分领海主权。2013年菲律宾将南海案呈交位于海牙的常设国际仲裁法院。今年10月底，该法院做出裁决称有权审理此案。而中国则表示拒绝参加该案的听审，坚称南海案不属于国际仲裁法院管辖的范围。</p>
-<p>
-除中国和菲律宾外，对南海声称享有部分主权的国家和地区还有文莱、马来西亚、台湾、越南。据信该海域海底矿产和渔业资源均非常丰富，也是重要的国际海上通道，全球石油运输的三分之一必须经过这里。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HVwJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两岸设立“热线” 夏张互祝新年</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）今年11月，台湾总统马英九与中国国家主席习近平在新加坡举行历史性的会面。二人同意设立高级别官员之间的热线电话。</p>
-<p>
-自马英九2008年上任以来，两岸关系重新靠近，但这也引发台湾对大陆影响力日盛的担忧。</p>
-<p>
-周三（12月30日）早晨，台湾陆委会主委夏立言与大陆国台办主任张志军透过热线电话通话。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E9%80%89%E4%B8%BE%E7%AC%AC%E4%B8%80%E5%9C%BA%E6%80%BB%E7%BB%9F%E7%94%B5%E8%A7%86%E8%BE%A9%E8%AE%BA%E4%BC%9A%E7%99%BB%E5%9C%BA/a-18944273" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾选举：第一场总统电视辩论会登场</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾首场总统候选人电视辩论会终于登场。朱立伦、蔡英文和宋楚瑜亲上火线，为自己的政策辩论。专家解析交锋重点。 (27.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E9%80%89%E4%B8%BE%E8%8B%B1%E4%BC%A6%E5%AE%8B%E5%92%8C%E4%BB%96%E4%BB%AC%E7%9A%84%E6%94%BF%E8%A7%81/a-18944879" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾选举：“英伦宋”和他们的政见</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾选举进入短兵相接的阶段，三党候选人纷纷提出政策，使出浑身解数造势、拜票、争取支持。以下是三位候选人的背景和重要政见。 (28.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E6%9C%80%E5%90%8E%E4%B8%80%E5%88%BB%E7%9A%84%E6%8F%A1%E6%89%8B%E5%92%8C%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%8F%AA%E8%B5%A2%E4%B8%8D%E8%BE%93/a-18837223" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：最后一刻的握手和习近平只赢不输</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周六的“习马会”上演后，周一的德语媒体纷纷发表评论文章，解读这一历史性的会晤及其释放的信号。 (09.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B8%AF%E5%AA%92%E7%9C%8B%E4%B9%A0%E9%A9%AC%E4%BC%9A%E7%94%B1%E6%AD%A4%E5%8F%8A%E5%BD%BC-%E8%A4%92%E8%B4%AC%E4%B8%8D%E4%B8%80/a-18837280" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">港媒看习马会：由此及彼 褒贬不一</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国家主席习近平与台湾总统马英九上周六在新加坡举行历史性会晤。习马会为两岸关系带来什么影响，香港媒体对此褒贬不一，不过却普遍认为此事对中港关系有一定启示。 (09.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>台湾陆委会宣布，两岸事务首长热线开通。陆委会新闻稿中称，夏立言在通话时表示，这条热线为两岸领导人会面获致的重要具体成果，他期盼热线开通后，两岸之间对重大紧急议题的沟通能更加顺畅。此外，夏立言也呼吁双方未来应继续努力，加紧推动两岸重要议题尽早获致共识，对外展现成果。</p>
-<p>
-大陆国台办发言人马晓光表示，双方在通话中肯定近段时间落实两岸领导人会面达成的重要共识，成果显现；希望未来两部门继续维护和推动两岸关系和平发展。张志军主任与夏立言主委还互致了新年问候。</p>
-<p>
-台湾中央社报道，马英九11月7日在新加坡和习近平会面时提出，今后应在行政院大陆委员会和大陆国台办首长之间设立热线，以处理紧急与重要问题。习近平当时正面回应，表示可立即处理。</p>
-<p>
-过去数年来台海紧张关系缓解的同时，台湾舆论近来对与北京的靠近颇为忧虑。批评者认为，两岸的贸易协定制定过程存在"黑箱操作"的弊病，并且不利于改善普通民众的生活。</p>
-<p>
-在即将于1月举行的总统选举中，目前民调显示，国民党将铩羽而归。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
