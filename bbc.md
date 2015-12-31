@@ -63,7 +63,7 @@
 </h2>
 <p>《纽约时报》报道说，美国自由亚洲电台的新疆记者肖克来提·吾守两名被中国关押的兄弟已经获释，但是另一名兄弟仍然在押。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_taiwan_comfort_women" target="bbc-mirror">台湾妇团：慰安妇问题政府应该要更积极</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>据中国媒体报道，与“周永康关系密切”的李晓梅已经受到调查。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_south_korea_japan_comfort_women" target="bbc-mirror">慰安妇谈判协议引发韩舆论不满声浪</a>
 </h2>
