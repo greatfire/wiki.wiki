@@ -21,19 +21,19 @@
 </h2>
 <p>在2015年10月铜锣湾书店的4名工作人员失踪之后，李先生曾向BBC记者介绍有关情况，但是他当时由于害怕而拒绝透露自己的姓名。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_dubai_fire" target="bbc-mirror">迪拜一座300米高层酒店除夕夜发生火灾</a>
 </h2>
 <p>这座建筑名叫“阿德里斯”（Address），高300米，距离全世界最高的建筑“哈里发塔”不远。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_dubai_fire" target="bbc-mirror">迪拜一高层酒店除夕夜大火 16人轻伤</a>
 </h2>
 <p>这座建筑名叫“阿德里斯”（Address），高300米，距离全世界最高的建筑“哈里发塔”不远。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_newyear_alert" target="bbc-mirror">新年来临多国加强戒备 比利时逮捕3人</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中国国防部证实已经开始建造第二艘航空母舰的设计和建造工作。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_twletter_tv_debate" target="bbc-mirror">台湾来鸿：电视辩论能否翻转大选选情？</a>
 </h2>
