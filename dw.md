@@ -78,7 +78,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HW2O?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慰安妇协议 台湾总统参选人促日道歉赔偿</a>
 </h2>
@@ -415,7 +415,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HW23?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">推特发布新规加强网络管理</a>
 </h2>
