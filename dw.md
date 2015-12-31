@@ -54,7 +54,7 @@
 不过，被视为德国足球国家队球迷的默克尔提到了即将在法国举行的欧锦赛，"我们的足球世界冠军也希望成为欧洲冠军"。</p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWLO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马明年4月访德示好</a>
 </h2>
