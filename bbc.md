@@ -21,7 +21,7 @@
 </h2>
 <p>新年来临之际多国首都加强警戒。比利时的检察官说，警方就“阴谋策划恐怖袭击布鲁塞尔新年庆祝案”逮捕3人。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_taiwan_longyingtai" target="bbc-mirror">台湾著名作家龙应台将“登陆”北京开讲</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>朝鲜劳动党为两天前逝世的统一战线部部长金养建举行国葬，最高领导人金正恩到场吊唁。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_china_mine_collapse" target="bbc-mirror">山东平邑矿难：救援队称幸存者只有四人</a>
 </h2>
