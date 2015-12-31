@@ -17,6 +17,38 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HWbq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布鲁塞尔新年夜：有逮捕 没焰火</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在比利时首都布鲁塞尔，警方在周四新年夜（12月31日）逮捕了6名有策划恐怖袭击嫌疑的人。比利时检查机关表示，这是在经过大搜捕行动后进行的逮捕。该6人是否被继续关押还是被释放，预计今天就将做出决定。</p>
+<p>
+在布鲁塞尔市区和周边的圣彼得斯－莱乌（Sint-Pieters-Leeuw），警方进行了数次搜查行动。在数天前，当局已经发现了新年夜可能的袭击计划，并逮捕了2人。检方称，两人将被继续拘留一个月。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18953266/18952826" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18952826_404,00.jpg" alt="Belgien Brüssel Terroralarm"></a>
+
+</div> <p>
+据媒体报道，这两名嫌犯来自布鲁塞尔安德莱赫特区，都是"神风车手"（Kamikaze Riders）摩托车俱乐部的成员--该团体的一些人具有明显反犹主义倾向。</p>
+<p>
+<b>取消新年焰火活动</b></p>
+<p>
+由于担忧恐怖袭击，比利时当局周三（12月30日）晚宣布，取消今年布鲁塞尔的跨年焰火和其他公共场所的新年庆祝活动。</p>
+<p>
+按照原计划，仅仅在布鲁塞尔市中心Platz de Brouckère的焰火活动预计就将有5万人到场。布鲁塞尔市长马耶尔（Yvan Mayeur)表示，大量人群很难确保安全，"最好不要冒险"。</p>
+<p>
+比利时首相米歇尔（Charles Michel）对布鲁塞尔市长的决定表示支持，称其作出了艰难但是正确的决定。</p>
+<p>
+在11月13日的巴黎恐怖袭击案后，很多线索指向布鲁塞尔，至少两名巴黎恐袭案袭击者曾在该市的莫伦贝克区居住--这里被看作是该市的问题地带和伊斯兰分子重镇。</p>
+
+</p>
+<p>
+	<small> ============== 3分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HWVM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2015年度回顾：欧洲的恐怖阴云</a>
 </h2>
 <p>
@@ -872,56 +904,6 @@ rechts
 据新华网报道，此次政治局会议强调，"周永康、薄熙来、徐才厚、郭伯雄、令计划等人的所作所为说明：一个党员的党性，不是随着党龄增长和职务提升而自然提高的"，"党严肃查处他们，是对党、对国家、对人民负责，也是对历史负责"。</p>
 <p>
 习近平还要求政治局工作人员"脱离一切低级趣味，时时处处以榜样力量感召干部群众"。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HVzY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国：俄罗斯空袭打死数百名叙利亚平民</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国国务院副发言人马克·托纳（Mark Toner）当地时间周二（12月29日）在华盛顿表示，俄罗斯在叙利亚发动的空袭行动造成"成千数百名平民死亡"。仅在今年10月和11月上半月就有超过13万叙利亚人被迫流亡，其中许多人是因为遭到俄罗斯空袭的威胁。此外，托纳还透露美国国务卿克里已经通过电话向俄罗斯外长拉夫罗夫表达对此事件发展的忧虑。</p>
-<p>
-<strong></strong></p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%99%E5%88%A9%E4%BA%9A%E5%8F%9B%E5%86%9B%E9%A2%86%E8%A2%96%E5%9C%A8%E7%A9%BA%E8%A2%AD%E4%B8%AD%E4%B8%A7%E7%94%9F/a-18942686" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙利亚叛军领袖在空袭中丧生</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>叙利亚强大反叛武装“伊斯兰军”的领袖阿罗什在周五的一场空袭中丧生。目前尚不清楚，是俄罗斯还是阿萨德政权发动的空袭。 (25.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%A7%E8%B5%A6%E5%9B%BD%E9%99%85%E4%BF%84%E7%BD%97%E6%96%AF%E5%9C%A8%E5%8F%99%E6%8A%95%E6%8E%B7%E9%9B%86%E6%9D%9F%E7%82%B8%E5%BC%B9/a-18936062" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大赦国际：俄罗斯在叙投掷集束炸弹</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>人权组织大赦国际指责俄罗斯在叙利亚杀害大量平民，并称这是战争罪行，必须立即受到调查。 (23.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E5%A4%B1%E5%8E%BB%E5%A4%A7%E7%89%87%E9%A2%86%E5%9C%9F/a-18933824" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">"伊斯兰国"失去大片"领土"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>西方军事研究人员确信，2015年，恐怖主义组织“伊斯兰国”虽通过在西方国家的袭击行动而获取宣传上的好处，但在军事领域，圣战者们连受挫折，共失去约14%“领土”。
-(22.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>克林姆林宫反应谨慎</p>
-<p>
-人权组织大赦国际和人权观察以及叙利亚人权活动人士不久之前曾指责称，俄罗斯军方在叙利亚展开的空袭行动已经
-<a href="http://dw.com/zh/%E5%A4%A7%E8%B5%A6%E5%9B%BD%E9%99%85%E4%BF%84%E7%BD%97%E6%96%AF%E5%9C%A8%E5%8F%99%E6%8A%95%E6%8E%B7%E9%9B%86%E6%9D%9F%E7%82%B8%E5%BC%B9/a-18936062">造成大量平民伤亡</a>
-。 克里姆林宫对此反应谨慎。一名发言人仅表示，他并未掌握相关信息，无法证实大赦国际的说法是否属实。圣诞节前不久，俄罗斯国防部曾表示将对相关报道展开调查。俄罗斯自称，俄军空袭行动旨在支持叙利亚总统阿萨德，打击伊斯兰"圣战者"。美国领导的国际联盟则批评莫斯科政府，为了稳固阿萨德政权而轰炸与西方结盟的温和派叛军。俄罗斯驳斥了这一说法。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
