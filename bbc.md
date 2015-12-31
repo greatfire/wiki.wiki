@@ -21,7 +21,7 @@
 </h2>
 <p>为什么“国家网络主权”成为引起纷争的那个苹果？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_china_second_carrier" target="bbc-mirror">中国证实正建造第二艘航空母舰</a>
 </h2>
