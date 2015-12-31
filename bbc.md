@@ -39,7 +39,7 @@
 </h2>
 <p>台湾媒体人周玉蔻指控总统马英九收受顶新集团2亿台币政治献金案判决出炉，周玉蔻获不起诉，而马将会再上诉。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_rfa_hoshur_brothers-freed" target="bbc-mirror">中国释放自由亚洲电台新疆记者的两兄弟</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>2015对世界局势是充满动荡的一年。特别欧美各国垄罩恐怖攻击阴影。而亚洲台日韩三国，则是用汉字或成语表达心声。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_li_xiaomei_graft_case" target="bbc-mirror">中国开始调查“周永康情人”李晓梅</a>
 </h2>
