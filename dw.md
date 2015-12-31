@@ -102,7 +102,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWW7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：2015年，可怕的一年</a>
 </h2>
@@ -128,7 +128,7 @@
 <p><b><i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></b></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWUo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">遭中国政府驱逐的法国女记者周四夜间离京</a>
 </h2>
@@ -215,7 +215,7 @@ rechts
 香港大学校长马斐森教授及管理层回应李国章获任称："我们高兴得悉政府已公布校务委员会主席。我们期望与李国章教授紧密合作，为推进大学的最佳利益作出建树。"</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HRHB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国经济2015：股市跌宕与全球布局</a>
 </h2>
