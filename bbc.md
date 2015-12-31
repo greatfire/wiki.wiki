@@ -29,11 +29,17 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_dubai_fire" target="bbc-mirror">迪拜一高层酒店除夕夜大火 16人轻伤</a>
+</h2>
+<p>这座建筑名叫“阿德里斯”（Address），高300米，距离全世界最高的建筑“哈里发塔”不远。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_newyear_alert" target="bbc-mirror">新年来临多国加强戒备 比利时逮捕3人</a>
 </h2>
 <p>新年来临之际多国首都加强警戒。比利时的检察官说，警方就“阴谋策划恐怖袭击布鲁塞尔新年庆祝案”逮捕3人。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_taiwan_longyingtai" target="bbc-mirror">台湾著名作家龙应台将“登陆”北京开讲</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_china_compensation_law" target="bbc-mirror">中国“两高”释法刑事赔偿 念斌案索赔被驳回</a>
 </h2>
 <p>中国最高法院与最高检察院就刑事赔偿问题出台司法解释，明确对冤假错案等的赔偿与举证责任。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_norway_china_oil_rig" target="bbc-mirror">挪威巨浪冲击中海油服钻油平台致一人死亡</a>
-</h2>
-<p>中国海洋石油子公司租予挪威的一座钻油平台在北海遭受大浪冲击，造成一名工人死亡，平台上人员疏散。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
