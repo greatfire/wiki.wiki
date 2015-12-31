@@ -247,7 +247,7 @@ rechts
 法国《世界报》刊登了一篇法国媒体界众多新闻人签名的公开信，表示中国官方驱逐郭玉的做法"完全不合理"，并呼吁法国政府应该对此进行强烈的抗议。公开信中还批评巴黎政府一心同中国改善经济关系，任由中国政府驱逐郭玉，"这种不作为是不负责任的表现"。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWSN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港府任命李国章为港大校委主席</a>
 </h2>
@@ -370,7 +370,7 @@ rechts
 不过，被视为德国足球国家队球迷的默克尔提到了即将在法国举行的欧锦赛，"我们的足球世界冠军也希望成为欧洲冠军"。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWLO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马明年4月访德示好</a>
 </h2>
