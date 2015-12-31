@@ -57,7 +57,7 @@
 </h2>
 <p>韩日两国政府针对争执已久的慰安妇问题达成协议，却引发韩国内部的不满声浪。对此，朴槿惠总统于31日发表文告，希望国民对协议结果抱持正面想法看待。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_web_attack_bbc_websites" target="bbc-mirror">网络攻击致BBC网站瘫痪数小时</a>
 </h2>
