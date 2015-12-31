@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_germany_refugee_firework" target="bbc-mirror">德国城市禁止新年在难民驻地附近放烟花</a>
+</h2>
+<p>心理学家说，烟花爆炸的声音可能会令逃离战乱的人们陷入极度紧张。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_hk_uni_li" target="bbc-mirror">香港政府任命李国章出任港大校委会主席</a>
 </h2>
 <p>对李国章的任命充满争议，反对者批评香港行政长官梁振英用人唯亲，并且希望通过李国章把政治斗争带进港大。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_taiwan_china_hotline" target="bbc-mirror">两岸热线启用　张志军夏立言互祝新年快乐</a>
 </h2>
 <p>北京与台北宣布两岸热线电话开通，中国国台办主任张志军与台湾陆委会主委夏立言互祝新年快乐。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_us_is_airstrikes" target="bbc-mirror">巴黎袭击：IS指挥官“在美国联军空袭中被炸死”</a>
-</h2>
-<p>美军称在针对“伊斯兰国”武装的空袭行动中炸死了10名指挥官，当中有人与上月发生的巴黎袭击有关。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
