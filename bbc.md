@@ -33,13 +33,13 @@
 </h2>
 <p>这座建筑名叫“阿德里斯”（Address），高300米，距离全世界最高的建筑“哈里发塔”不远。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_dubai_fire" target="bbc-mirror">迪拜一高层酒店除夕夜大火 16人轻伤</a>
 </h2>
 <p>这座建筑名叫“阿德里斯”（Address），高300米，距离全世界最高的建筑“哈里发塔”不远。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_newyear_alert" target="bbc-mirror">新年来临多国加强戒备 比利时逮捕3人</a>
 </h2>
