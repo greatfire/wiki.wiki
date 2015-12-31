@@ -55,7 +55,7 @@
 法国《世界报》刊登了一篇法国媒体界众多新闻人签名的公开信，表示中国官方驱逐郭玉的做法"完全不合理"，并呼吁法国政府应该对此进行强烈的抗议。公开信中还批评巴黎政府一心同中国改善经济关系，任由中国政府驱逐郭玉，"这种不作为是不负责任的表现"。</p>
 </p>
 <p>
-	<small> ============== 7分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWSN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港府任命李国章为港大校委主席</a>
 </h2>
@@ -139,7 +139,7 @@ rechts
 <p>
 中国全球金融战略的另一个部署，是在北京正式成立了亚洲基础设施和投资银行（AIIB）。亚投行的成立，是对世界银行、亚洲开发银行等西方信贷机构的挑战。德国、英国等美国的盟国不顾美国的坚决反对，也纷纷加入了亚投行。</p></p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWOo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔新年致辞：要团结 不要分裂</a>
 </h2>
