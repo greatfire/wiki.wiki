@@ -21,7 +21,7 @@
 </h2>
 <p>中国国防部证实已经开始建造第二艘航空母舰的设计和建造工作。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_north_korea_state_funeral" target="bbc-mirror">朝鲜为金养建举行国葬  金正恩到场吊唁</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>中国海洋石油子公司租予挪威的一座钻油平台在北海遭受大浪冲击，造成一名工人死亡，平台上人员疏散。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_china_corruption_environment" target="bbc-mirror">中国环保部原副部长张力军被双开</a>
 </h2>
