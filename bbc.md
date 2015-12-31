@@ -21,7 +21,7 @@
 </h2>
 <p>中共中纪委宣布开除中国环境保护部原副部长张力军党籍、公职，最高检察院随即宣布立案侦查其受贿嫌疑。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_bill_cosby_sexual_assults" target="bbc-mirror">美国谐星考斯比首次因性侵指控出庭</a>
 </h2>
