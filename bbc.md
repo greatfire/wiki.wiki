@@ -21,7 +21,7 @@
 </h2>
 <p>据中国媒体报道，与“周永康关系密切”的李晓梅已经受到调查。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_web_attack_bbc_websites" target="bbc-mirror">网络攻击致BBC网站瘫痪数小时</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>为什么“国家网络主权”成为引起纷争的那个苹果？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_china_second_carrier" target="bbc-mirror">中国证实正建造第二艘航空母舰</a>
 </h2>
