@@ -51,7 +51,7 @@
 </h2>
 <p>总统大选第一场电视辩论结束，民调结果显示虽未翻转选情，但三党候选人在台上激烈交锋，台下仍余波荡漾，周末第二场电视辩论登场，又会对选情产生什么样的影响？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_north_korea_state_funeral" target="bbc-mirror">朝鲜为金养建举行国葬  金正恩到场吊唁</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国最高法院与最高检察院就刑事赔偿问题出台司法解释，明确对冤假错案等的赔偿与举证责任。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_norway_china_oil_rig" target="bbc-mirror">挪威巨浪冲击中海油服钻油平台致一人死亡</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>中共中纪委宣布开除中国环境保护部原副部长张力军党籍、公职，最高检察院随即宣布立案侦查其受贿嫌疑。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_bill_cosby_sexual_assults" target="bbc-mirror">美国谐星考斯比首次因性侵指控出庭</a>
 </h2>
