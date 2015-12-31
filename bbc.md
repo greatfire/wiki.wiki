@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_taiwan_comfort_women" target="bbc-mirror">台湾妇团：慰安妇问题政府应该要更积极</a>
+</h2>
+<p>长期为台湾籍所谓“慰安妇”争取权利的妇女救援基金会向BBC中文网表示，台湾官方在“慰安妇”问题上，应该可以更积极地要求日本。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_taiwan_japan_korea_chinese_idiom" target="bbc-mirror">台日韩年度汉字成语展望2016安定未来</a>
+</h2>
+<p>2015对世界局势是充满动荡的一年。特别欧美各国垄罩恐怖攻击阴影。而亚洲台日韩三国，则是用汉字或成语表达心声。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_li_xiaomei_graft_case" target="bbc-mirror">中国开始调查“周永康情人”李晓梅</a>
 </h2>
 <p>据中国媒体报道，与“周永康关系密切”的李晓梅已经受到调查。</p>
@@ -63,7 +75,7 @@
 </h2>
 <p>朝鲜劳动党为两天前逝世的统一战线部部长金养建举行国葬，最高领导人金正恩到场吊唁。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_china_mine_collapse" target="bbc-mirror">山东平邑矿难：救援队称幸存者只有四人</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_us_iran" target="bbc-mirror">伊朗在美国军舰附近“挑衅性”试射火箭</a>
 </h2>
 <p>美国军方说，伊朗海军上周六在霍尔木兹海峡的美国军舰和其他商业船只附近试射火箭是“高度挑衅性”行动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151230_uk_storms" target="bbc-mirror">大西洋风暴袭击英国 许多地区遭遇洪灾</a>
-</h2>
-<p>苏格兰遭受的影响最为严重，与英格兰邻近的邓弗里斯（Dumfries）、霍伊克（Hawick）和皮布尔斯（Peebles）的数百户人家被迫疏散。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151230_uk_sentence" target="bbc-mirror">阴谋恐袭伦敦的一对英国夫妇被重判入狱</a>
-</h2>
-<p>一对阴谋在伦敦发动恐怖袭击的英国夫妇星期三（12月30日）受到重判，分别将被监禁至少27年和25年。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
