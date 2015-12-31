@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_south_korea_japan_comfort_women" target="bbc-mirror">慰安妇谈判协议引发韩舆论不满声浪</a>
+</h2>
+<p>韩日两国政府针对争执已久的慰安妇问题达成协议，却引发韩国内部的不满声浪。对此，朴槿惠总统于31日发表文告，希望国民对协议结果抱持正面想法看待。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_web_attack_bbc_websites" target="bbc-mirror">网络攻击致BBC网站瘫痪数小时</a>
 </h2>
 <p>这一攻击不仅让BBC主要的英语网站受到冲击，也影响了包括BBC中文网和网络播放器iPlayer广播和视频等网站。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>中国国防部证实已经开始建造第二艘航空母舰的设计和建造工作。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_twletter_tv_debate" target="bbc-mirror">台湾来鸿：电视辩论能否翻转大选选情？</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>中国海洋石油子公司租予挪威的一座钻油平台在北海遭受大浪冲击，造成一名工人死亡，平台上人员疏散。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_china_corruption_environment" target="bbc-mirror">中国环保部原副部长张力军被双开</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151230_uk_sentence" target="bbc-mirror">阴谋恐袭伦敦的一对英国夫妇被重判入狱</a>
 </h2>
 <p>一对阴谋在伦敦发动恐怖袭击的英国夫妇星期三（12月30日）受到重判，分别将被监禁至少27年和25年。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151299_anti_terror_law_analysis" target="bbc-mirror">分析：中国新《反恐怖主义法》能起效吗？</a>
-</h2>
-<p>一如外国的反恐法，中国的《反恐法》能否应对中国面对的问题实在是疑问？它能在干扰活跃的恐怖主义网络之外，还防止未来的问题出现吗？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
