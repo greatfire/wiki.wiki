@@ -39,7 +39,7 @@
 </h2>
 <p>对李国章的任命充满争议，反对者批评香港行政长官梁振英用人唯亲，并且希望通过李国章把政治斗争带进港大。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_belgium_alert" target="bbc-mirror">因恐袭警报布鲁塞尔取消新年烟花庆祝</a>
 </h2>
