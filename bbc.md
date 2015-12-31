@@ -21,7 +21,7 @@
 </h2>
 <p>在2015年10月铜锣湾书店的4名工作人员失踪之后，李先生曾向BBC记者介绍有关情况，但是他当时由于害怕而拒绝透露自己的姓名。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_dubai_fire" target="bbc-mirror">迪拜一座300米高层酒店除夕夜发生火灾</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>曾经出任过台湾文化部长的著名作家龙应台1月6日将在北京主持演讲，演讲的主题是《倾听一个人的记忆》。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_china_shenzhen_landslide_arrest" target="bbc-mirror">中国深圳滑坡事故11责任人被批捕</a>
 </h2>
