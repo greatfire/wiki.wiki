@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_rfa_hoshur_brothers-freed" target="bbc-mirror">中国释放自由亚洲电台新疆记者的两兄弟</a>
+</h2>
+<p>《纽约时报》报道说，美国自由亚洲电台的新疆记者肖克来提·吾守两名被中国关押的兄弟已经获释，但是另一名兄弟仍然在押。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_taiwan_comfort_women" target="bbc-mirror">台湾妇团：慰安妇问题政府应该要更积极</a>
 </h2>
 <p>长期为台湾籍所谓“慰安妇”争取权利的妇女救援基金会向BBC中文网表示，台湾官方在“慰安妇”问题上，应该可以更积极地要求日本。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>韩日两国政府针对争执已久的慰安妇问题达成协议，却引发韩国内部的不满声浪。对此，朴槿惠总统于31日发表文告，希望国民对协议结果抱持正面想法看待。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_web_attack_bbc_websites" target="bbc-mirror">网络攻击致BBC网站瘫痪数小时</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151230_aud_yangtze_relative" target="bbc-mirror">音频：长江沉船遇难者家人谈事件报告</a>
 </h2>
 <p>中国官方于周三（12月30日）公布了6月长江沉船事件的报告，但遇难者家属之一的李女士却表示不接受报告的内容。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_us_iran" target="bbc-mirror">伊朗在美国军舰附近“挑衅性”试射火箭</a>
-</h2>
-<p>美国军方说，伊朗海军上周六在霍尔木兹海峡的美国军舰和其他商业船只附近试射火箭是“高度挑衅性”行动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
