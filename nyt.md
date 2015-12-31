@@ -44,7 +44,7 @@
 </h2>
 <p>当比尔·克林顿身陷性丑闻的时候，特朗普曾挺身而出大力声援。近期，随着与希拉里的选战日趋激烈，特朗普开始重提比尔当年的劣迹，借此攻击对手。                Maring Photography, via Contour by Getty Images                唐纳德和梅兰娜·特朗普在2005年他们的婚礼上与希拉里和比尔·克林顿在一起。                                    Rick Odell/Getty Images                    2008年，威彻斯特特朗普国家高尔夫俱乐部。左起：唐纳德·J·特朗普，迈...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151231/t31artsbeat-carrie/" target="nyt-mirror">多年以后的“莱娅公主”：别问我是否老得优雅</a>
 </h2>
