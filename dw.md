@@ -151,7 +151,7 @@
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HW2O?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慰安妇议题 台湾总统参选人促日道歉赔偿</a>
 </h2>
@@ -224,7 +224,7 @@
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWDN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：习近平会将中国带向何方？</a>
 </h2>
@@ -831,7 +831,7 @@
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HVfg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币对美元汇率创新低</a>
 </h2>
