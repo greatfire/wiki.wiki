@@ -62,7 +62,7 @@ rechts
 香港大学校长马斐森教授及管理层回应李国章获任称："我们高兴得悉政府已公布校务委员会主席。我们期望与李国章教授紧密合作，为推进大学的最佳利益作出建树。"</p>
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HRHB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国经济2015：股市跌宕与全球布局</a>
 </h2>
