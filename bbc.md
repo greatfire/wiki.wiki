@@ -63,7 +63,7 @@
 </h2>
 <p>近日有媒体总结出在过去那些晒过工资，也在公众场合里哭过穷的官员的特性，现如今一个接一个的给落马了。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_gauthier_cfm" target="bbc-mirror">中国外交部：“法国记者受死亡威胁应报警”</a>
 </h2>
