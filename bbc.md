@@ -111,7 +111,7 @@
 </h2>
 <p>中国海洋石油子公司租予挪威的一座钻油平台在北海遭受大浪冲击，造成一名工人死亡，平台上人员疏散。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_china_corruption_environment" target="bbc-mirror">中国环保部原副部长张力军被双开</a>
 </h2>
