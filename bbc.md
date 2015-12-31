@@ -21,7 +21,7 @@
 </h2>
 <p>在2015年10月铜锣湾书店的4名工作人员失踪之后，李先生曾向BBC记者介绍有关情况，但是他当时由于害怕而拒绝透露自己的姓名。</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_dubai_fire" target="bbc-mirror">迪拜一座300米高层酒店除夕夜发生火灾</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>新年来临之际多国首都加强警戒。比利时的检察官说，警方就“阴谋策划恐怖袭击布鲁塞尔新年庆祝案”逮捕3人。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_taiwan_longyingtai" target="bbc-mirror">台湾著名作家龙应台将“登陆”北京开讲</a>
 </h2>
