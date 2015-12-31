@@ -33,7 +33,7 @@
 </h2>
 <p>比利时首都布鲁塞尔因为收到可能发生恐怖袭击的警报，取消新年烟花庆祝活动。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151230_aud_yangtze_relative" target="bbc-mirror">音频：长江沉船遇难者家人谈事件报告</a>
 </h2>
