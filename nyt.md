@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151231/t31artsbeat-carrie/" target="nyt-mirror">多年以后的“莱娅公主”：别问我是否老得优雅</a>
+</h2>
+<p>时隔30余年，59岁的女演员凯丽·费雪再次扮演《星球大战》里的公主莱娅·奥加纳。她回击影迷关于自己外貌的批评，说青春和美貌并不是成就。                Walt Disney Studios Motion Pictures                凯丽·费雪和哈里森·福特在《星球大战：原力觉醒》中。                女演员凯丽·费雪(Carrie Fisher)对网上批评自己外形的恶意言论予以反击。在《星球大战：原力觉醒》(Star Wars: The Force Awakens)中，费雪再次扮演了星际变革者莱娅·奥加纳(Leia Organa)，不过这个角色...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151231/c31letter/" target="nyt-mirror">中国在彷徨等待中度过2015年</a>
 </h2>
 <p>对中国人来说，这是迷茫与等待的一年：商人等待，不知经济何时回暖；官员等待，不知下一个落马的会是谁；普通居民等待，等待浓重的雾霾来了又去。未来路在何方？                Feng Li/Getty Images                上周，在北京天安门广场，一名卫兵戴上口罩，抵御严重的污染。                                    Pool photo by Hoang Dinh Ham                    中国国家主席习近平的议程大刀阔斧而又自相矛盾，想通过重建共产党和儒家传统、增进中央集权来推动中国走向未来。       ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151230/c30zhou/" target="nyt-mirror">香港记者出书指周恩来或曾是同性恋</a>
 </h2>
 <p>该书从周恩来的日记、他与妻子书信往来中的蛛丝马迹推测他的性取向，并未提供任何确凿证据。作者称这可以解释他生活中的几个谜团，包括他与毛泽东之间小心翼翼的关系。                Sovfoto/UIG, via Getty Images                1973年的周恩来。他是中华人民共和国第一任总理。一本新书对周恩来的生活提供了一个激进的新解释：他可能是一个同性恋者。                                    Agence France-Presse — Getty Images                    周恩来与妻子邓颖超的照...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151230/c30korea/" target="nyt-mirror">日韩慰安妇协议遭两国舆论批评</a>
-</h2>
-<p>韩国慰安妇幸存者拒绝接受非战争赔款形式提供的资金，部分民众则不满赔偿金额；朴槿惠的政治对手攻击她“叛国”。安倍也受到极右翼选民的批评，但也可能收获温和派支持。                Eugene Hoshiko/Associated Press                周二，人们在日本首相安倍晋三位于东京的官邸外举行抗议活动，反对日本和韩国为解决朝鲜半岛“慰安妇”问题而签署的协议。                东京——周二，韩国和日本领导人遭到民族主义者的大量批评，后者对一项具有里程碑性质的协议感到恼火，该协议旨在解决有关朝鲜半岛女性在二战之前和期间被迫在日本军妓所做性奴的争端...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
