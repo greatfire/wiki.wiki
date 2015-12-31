@@ -352,7 +352,7 @@
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWAL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">调查称“东方之星”因罕见强风暴雨翻沉</a>
 </h2>
