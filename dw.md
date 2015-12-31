@@ -52,7 +52,7 @@
 <p>
 中国全球金融战略的另一个部署，是在北京正式成立了亚洲基础设施和投资银行（AIIB）。亚投行的成立，是对世界银行、亚洲开发银行等西方信贷机构的挑战。德国、英国等美国的盟国不顾美国的坚决反对，也纷纷加入了亚投行。</p></p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWOo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔新年致辞：要团结 不要分裂</a>
 </h2>
