@@ -32,7 +32,7 @@
 </h2>
 <p>2015年充斥着恐怖袭击、移民危机、数以千计的死亡、夸夸其谈或好战的“政治明星”。这也让即将到来的新年充满了不确定，令人担忧。                                                送旧岁，迎新年。帕特里克·恰帕特(Patrick Chappatte)是《国际纽约时报》的社论漫画家。 相关文章:纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151231/c31ferry/" target="nyt-mirror">中国认定长江沉船“元凶”是恶劣天气</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>当比尔·克林顿身陷性丑闻的时候，特朗普曾挺身而出大力声援。近期，随着与希拉里的选战日趋激烈，特朗普开始重提比尔当年的劣迹，借此攻击对手。                Maring Photography, via Contour by Getty Images                唐纳德和梅兰娜·特朗普在2005年他们的婚礼上与希拉里和比尔·克林顿在一起。                                    Rick Odell/Getty Images                    2008年，威彻斯特特朗普国家高尔夫俱乐部。左起：唐纳德·J·特朗普，迈...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151230/c30db-deutsche/" target="nyt-mirror">外资银行持续撤资：德银出售华夏银行股份</a>
 </h2>
