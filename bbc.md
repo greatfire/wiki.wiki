@@ -45,7 +45,7 @@
 </h2>
 <p>苏格兰遭受的影响最为严重，与英格兰邻近的邓弗里斯（Dumfries）、霍伊克（Hawick）和皮布尔斯（Peebles）的数百户人家被迫疏散。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151230_uk_sentence" target="bbc-mirror">阴谋恐袭伦敦的一对英国夫妇被重判入狱</a>
 </h2>
