@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_china_corruption_environment" target="bbc-mirror">中国环保部原副部长张力军被双开</a>
+</h2>
+<p>中共中纪委宣布开除中国环境保护部原副部长张力军党籍、公职，最高检察院随即宣布立案侦查其受贿嫌疑。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_bill_cosby_sexual_assults" target="bbc-mirror">美国谐星考斯比首次因性侵指控出庭</a>
+</h2>
+<p>美国著名喜剧明星考斯比接连遭受性侵犯指控后，首次被起诉 在2004年犯下一起“加重强暴猥亵罪”。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_germany_refugee_firework" target="bbc-mirror">德国城市禁止新年在难民驻地附近放烟花</a>
 </h2>
 <p>心理学家说，烟花爆炸的声音可能会令逃离战乱的人们陷入极度紧张。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_taiwan_election_new_party" target="bbc-mirror">特写：台湾最老小党“新党”靠新生代力搏重生</a>
 </h2>
 <p>台湾2016年大选有多个新兴小政党角逐立委议席，而创党22年的新党也希望通过新生代重振雄风。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_china_mine_collapse" target="bbc-mirror">山东平邑石膏矿坍塌现场发现生还者</a>
-</h2>
-<p>中国救援人员在山东平邑玉荣石膏矿坍塌事故发生五天后，在矿井内发现八名幸存者。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_taiwan_china_hotline" target="bbc-mirror">两岸热线启用　张志军夏立言互祝新年快乐</a>
-</h2>
-<p>北京与台北宣布两岸热线电话开通，中国国台办主任张志军与台湾陆委会主委夏立言互祝新年快乐。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
