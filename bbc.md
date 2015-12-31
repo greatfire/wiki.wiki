@@ -39,7 +39,7 @@
 </h2>
 <p>新年来临之际多国首都加强警戒。比利时的检察官说，警方就“阴谋策划恐怖袭击布鲁塞尔新年庆祝案”逮捕3人。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_taiwan_longyingtai" target="bbc-mirror">台湾著名作家龙应台将“登陆”北京开讲</a>
 </h2>
