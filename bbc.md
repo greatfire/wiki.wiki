@@ -93,13 +93,13 @@
 </h2>
 <p>这一攻击不仅让BBC主要的英语网站受到冲击，也影响了包括BBC中文网和网络播放器iPlayer广播和视频等网站。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_web_attack_bbc_websites" target="bbc-mirror">网络攻击至BBC网站瘫痪数小时</a>
 </h2>
 <p>这一攻击不仅让BBC主要的英语网站受到冲击，也影响了包括BBC中文网和网络播放器iPlayer广播和视频等网站。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/12/151231_cr_country_network" target="bbc-mirror">点评中国：“国家网络主权”和权力的任性</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>总统大选第一场电视辩论结束，民调结果显示虽未翻转选情，但三党候选人在台上激烈交锋，台下仍余波荡漾，周末第二场电视辩论登场，又会对选情产生什么样的影响？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_north_korea_state_funeral" target="bbc-mirror">朝鲜为金养建举行国葬  金正恩到场吊唁</a>
 </h2>
