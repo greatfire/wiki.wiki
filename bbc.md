@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_hk_bookstore_disappearance" target="bbc-mirror">香港铜锣湾书店第五名工作人员失踪</a>
+</h2>
+<p>在2015年10月铜锣湾书店的4名工作人员失踪之后，李先生曾向BBC记者介绍有关情况，但是他当时由于害怕而拒绝透露自己的姓名。</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_dubai_fire" target="bbc-mirror">迪拜一座300米高层酒店除夕夜发生火灾</a>
+</h2>
+<p>这座建筑名叫“阿德里斯”（Address），高300米，距离全世界最高的建筑“哈里发塔”不远。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_newyear_alert" target="bbc-mirror">新年来临多国加强戒备 比利时逮捕3人</a>
 </h2>
 <p>新年来临之际多国首都加强警戒。比利时的检察官说，警方就“阴谋策划恐怖袭击布鲁塞尔新年庆祝案”逮捕3人。</p>
@@ -105,7 +117,7 @@
 </h2>
 <p>朝鲜劳动党为两天前逝世的统一战线部部长金养建举行国葬，最高领导人金正恩到场吊唁。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_china_mine_collapse" target="bbc-mirror">山东平邑矿难：救援队称幸存者只有四人</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_norway_china_oil_rig" target="bbc-mirror">挪威巨浪冲击中海油服钻油平台致一人死亡</a>
 </h2>
 <p>中国海洋石油子公司租予挪威的一座钻油平台在北海遭受大浪冲击，造成一名工人死亡，平台上人员疏散。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_china_corruption_environment" target="bbc-mirror">中国环保部原副部长张力军被双开</a>
-</h2>
-<p>中共中纪委宣布开除中国环境保护部原副部长张力军党籍、公职，最高检察院随即宣布立案侦查其受贿嫌疑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_bill_cosby_sexual_assults" target="bbc-mirror">美国谐星考斯比首次因性侵指控出庭</a>
-</h2>
-<p>美国著名喜剧明星考斯比接连遭受性侵犯指控后，首次被起诉 在2004年犯下一起“加重强暴猥亵罪”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
