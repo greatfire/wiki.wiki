@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151231_picturegallery_newyear2016" target="bbc-mirror">2016年新年：世界各地开始分别庆祝</a>
+</h2>
+<p>世界各地分别开始以不同的方式庆祝2016年的新年到来。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_hk_bookstore_disappearance" target="bbc-mirror">香港铜锣湾书店第五名工作人员失踪</a>
 </h2>
 <p>在2015年10月铜锣湾书店的4名工作人员失踪之后，李先生曾向BBC记者介绍有关情况，但是他当时由于害怕而拒绝透露自己的姓名。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_china_mine_collapse" target="bbc-mirror">山东平邑矿难：救援队称幸存者只有四人</a>
 </h2>
 <p>中国山东平邑石膏矿坍塌事故进入第六天，救援人员称之前发现的幸存者实际只联系上四人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_china_compensation_law" target="bbc-mirror">中国“两高”释法刑事赔偿 念斌案索赔被驳回</a>
-</h2>
-<p>中国最高法院与最高检察院就刑事赔偿问题出台司法解释，明确对冤假错案等的赔偿与举证责任。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
