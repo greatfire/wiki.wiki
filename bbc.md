@@ -33,13 +33,13 @@
 </h2>
 <p>中国官方于周三（12月30日）公布了6月长江沉船事件的报告，但遇难者家属之一的李女士却表示不接受报告的内容。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_us_iran" target="bbc-mirror">伊朗在美国军舰附近“挑衅性”试射火箭</a>
 </h2>
 <p>美国军方说，伊朗海军上周六在霍尔木兹海峡的美国军舰和其他商业船只附近试射火箭是“高度挑衅性”行动。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151230_uk_storms" target="bbc-mirror">大西洋风暴袭击英国 许多地区遭遇洪灾</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国外交部发言人回应被驱逐的法国记者郭玉指受到死亡威胁的指称时说，她的第一反应应该是报警，而不是向媒体宣扬。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_china_ship_report" target="bbc-mirror">中国官方公布“东方之星”客轮翻沉调查报告</a>
 </h2>
