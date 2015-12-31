@@ -69,13 +69,13 @@
 </h2>
 <p>这一攻击不仅让BBC主要的英语网站受到冲击，也影响了包括BBC中文网和网络播放器iPlayer广播和视频等网站。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_web_attack_bbc_websites" target="bbc-mirror">网络攻击至BBC网站瘫痪数小时</a>
 </h2>
 <p>这一攻击不仅让BBC主要的英语网站受到冲击，也影响了包括BBC中文网和网络播放器iPlayer广播和视频等网站。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/12/151231_cr_country_network" target="bbc-mirror">点评中国：“国家网络主权”和权力的任性</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中国最高法院与最高检察院就刑事赔偿问题出台司法解释，明确对冤假错案等的赔偿与举证责任。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_norway_china_oil_rig" target="bbc-mirror">挪威巨浪冲击中海油服钻油平台致一人死亡</a>
 </h2>
