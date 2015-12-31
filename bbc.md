@@ -105,7 +105,7 @@
 </h2>
 <p>中国山东平邑石膏矿坍塌事故进入第六天，救援人员称之前发现的幸存者实际只联系上四人。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_china_compensation_law" target="bbc-mirror">中国“两高”释法刑事赔偿 念斌案索赔被驳回</a>
 </h2>
