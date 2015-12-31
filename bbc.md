@@ -27,7 +27,7 @@
 </h2>
 <p>美国著名喜剧明星考斯比接连遭受性侵犯指控后，首次被起诉 在2004年犯下一起“加重强暴猥亵罪”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151230_germany_refugee_firework" target="bbc-mirror">德国城市禁止新年在难民驻地附近放烟花</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>苏格兰遭受的影响最为严重，与英格兰邻近的邓弗里斯（Dumfries）、霍伊克（Hawick）和皮布尔斯（Peebles）的数百户人家被迫疏散。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/12/151230_uk_sentence" target="bbc-mirror">阴谋恐袭伦敦的一对英国夫妇被重判入狱</a>
 </h2>
