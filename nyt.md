@@ -32,7 +32,7 @@
 </h2>
 <p>2015年充斥着恐怖袭击、移民危机、数以千计的死亡、夸夸其谈或好战的“政治明星”。这也让即将到来的新年充满了不确定，令人担忧。                                                送旧岁，迎新年。帕特里克·恰帕特(Patrick Chappatte)是《国际纽约时报》的社论漫画家。 相关文章:纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151231/c31ferry/" target="nyt-mirror">中国认定长江沉船“元凶”是恶劣天气</a>
 </h2>
@@ -116,7 +116,7 @@
 </h2>
 <p>对问题青少年的干预一度只支持未雨绸缪，而贬低在成型阶段对他们进行重塑的投资。通过追踪重塑问题青少年的实习项目，研究人员得到了反驳这一观点的有利数据。                Mark Makela for The New York Times                大学毕业生人数增加，将会带来最低工资水平的上涨，但在减少贫富差距方面却效果甚微。图为普林斯顿大学校园。                社会科学领域的专家通常认为，在问题青少年上进行投资收效甚微。就像芝加哥大学(University of Chicago)的经济学家詹姆斯·J·赫克曼(James J. Heckman)于...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151230/c30putin/" target="nyt-mirror">克林姆林宫的新年礼物：普京语录</a>
 </h2>
