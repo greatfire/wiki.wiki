@@ -107,6 +107,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151299_anti_terror_law_analysis" target="bbc-mirror">分析：中国新《反恐怖主义法》能起效吗？</a>
+</h2>
+<p>一如外国的反恐法，中国的《反恐法》能否应对中国面对的问题实在是疑问？它能在干扰活跃的恐怖主义网络之外，还防止未来的问题出现吗？</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/12/151230_coc_china_officers_showing_their_wage" target="bbc-mirror">大家谈中国：贪官为何要“晒工资、哭吼穷”</a>
 </h2>
 <p>近日有媒体总结出在过去那些晒过工资，也在公众场合里哭过穷的官员的特性，现如今一个接一个的给落马了。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_china_ship_report" target="bbc-mirror">中国公布长江沉船调查报告 43人受处</a>
 </h2>
 <p>这份报告认定，该起事件是由突发罕见的强对流天气——飑线伴有下击暴流——带来的强风暴雨袭击导致的特别重大灾难性事件，并建议处分43名涉事人员。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151230_china_zhou_enlai_secret_book" target="bbc-mirror">香港新书：中国开国元勋周恩来“是同志”</a>
-</h2>
-<p>作家蔡咏梅所著《周恩来的秘密情感世界》于周三（12月30日）在香港出版，书中指出中国开国元勋、前总理周恩来“是同志”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
