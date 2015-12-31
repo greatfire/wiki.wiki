@@ -54,7 +54,7 @@
 不过，被视为德国足球国家队球迷的默克尔提到了即将在法国举行的欧锦赛，"我们的足球世界冠军也希望成为欧洲冠军"。</p>
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWLO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马明年4月访德示好</a>
 </h2>
@@ -79,7 +79,7 @@
 德国是美国在世界上的主要盟友，奥巴马本人与默克尔也比较亲密。这位美国总统的第二个总统任期将在2016年结束，因此此行被看作是一个善意姿态。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HVrb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐袭阴影：柏林加强警戒 布鲁塞尔取消跨年烟火</a>
 </h2>
