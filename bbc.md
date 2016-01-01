@@ -39,19 +39,19 @@
 </h2>
 <p>坎特伯雷大主教（Archbishop of Canterbury）将会在新年日致辞中呼吁人们用“爱的殷勤”征服“仇恨和极端”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160101_china_guofeixiong_wife_letter" target="bbc-mirror">郭飞雄妻子公开信呼吁重申郭案</a>
 </h2>
 <p>郭飞雄妻子张青元旦日向中国国家领导人发表公开信，指控郭飞雄一案违反法律程序，要求彻查该案法官刑官行为并无罪释放郭飞雄。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160101_china_guofeixiong_wife_letter" target="bbc-mirror">郭飞雄妻子公开信呼吁重审郭案</a>
 </h2>
 <p>郭飞雄妻子张青元旦日向中国国家领导人发表公开信，指控郭飞雄一案违反法律程序，要求彻查该案法官刑官行为并无罪释放郭飞雄。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_uk_party_leaders_new_year_message" target="bbc-mirror">英国三大政党领袖新年致辞针锋相对</a>
 </h2>
