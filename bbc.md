@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160101_china_pmi_dec" target="bbc-mirror">中国12月官方制造业PMI微升</a>
+</h2>
+<p>12月中国制造业PMI为49.7%，比上月提高0.1个百分点，但仍位于临界点以下。非制造业PMI指数为54.4%，比上月上升0.8个百分点，为2015年以来的最高点。</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160101_china_guofeixiong_wife_letter" target="bbc-mirror">郭飞雄妻子公开信呼吁重申郭案</a>
 </h2>
 <p>郭飞雄妻子张青元旦日向中国国家领导人发表公开信，指控郭飞雄一案违反法律程序，要求彻查该案法官刑官行为并无罪释放郭飞雄。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>世界各地分别开始以不同的方式庆祝2016年的新年到来。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_hk_bookstore_disappearance" target="bbc-mirror">香港铜锣湾书店第五名工作人员失踪</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_li_xiaomei_graft_case" target="bbc-mirror">中国开始调查“周永康情人”李晓梅</a>
 </h2>
 <p>据中国媒体报道，与“周永康关系密切”的李晓梅已经受到调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_south_korea_japan_comfort_women" target="bbc-mirror">慰安妇谈判协议引发韩舆论不满声浪</a>
-</h2>
-<p>韩日两国政府针对争执已久的慰安妇问题达成协议，却引发韩国内部的不满声浪。对此，朴槿惠总统于31日发表文告，希望国民对协议结果抱持正面想法看待。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
