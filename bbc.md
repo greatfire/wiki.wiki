@@ -27,7 +27,7 @@
 </h2>
 <p>阿富汗官员说，一名自杀式袭击者袭击了在首都喀布尔外国人常去的一家法国餐厅。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160101_tw_ma_ying-jeou_new_year_speech" target="bbc-mirror">马英九任内最后一次元旦公告强调两岸政绩</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>以色列警方说，今天发生在特拉维夫市中心一间酒吧内的枪击案已经造成了至少2人死亡，5人受伤。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_india_delhi_pollution" target="bbc-mirror">应对污染 印度德里今起“单双号”限行</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>坎特伯雷大主教（Archbishop of Canterbury）将会在新年日致辞中呼吁人们用“爱的殷勤”征服“仇恨和极端”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160101_china_guofeixiong_wife_letter" target="bbc-mirror">郭飞雄妻子公开信呼吁重申郭案</a>
 </h2>
