@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_dubai_hotel_fire" target="bbc-mirror">迪拜大火：官方正在调查起火原因</a>
+</h2>
+<p>阿联酋迪拜的官方正在调查12月31日晚间发生在63层豪华酒店的大火究竟是因何而起。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160101_xinjiang_zhangchunxian_religion" target="bbc-mirror">张春贤：新疆“宗教极端氛围明显淡化”</a>
+</h2>
+<p>中共负责新疆事务的张春贤说，新疆去年的极端气氛已经大幅度淡化；社会持续保持稳定。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160101_china_pmi_dec" target="bbc-mirror">中国12月官方制造业PMI微升</a>
 </h2>
 <p>12月中国制造业PMI为49.7%，比上月提高0.1个百分点，但仍位于临界点以下。非制造业PMI指数为54.4%，比上月上升0.8个百分点，为2015年以来的最高点。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_rfa_hoshur_brothers-freed" target="bbc-mirror">中国释放自由亚洲电台新疆记者的两兄弟</a>
 </h2>
 <p>《纽约时报》报道说，美国自由亚洲电台的新疆记者肖克来提·吾守两名被中国关押的兄弟已经获释，但是另一名兄弟仍然在押。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_taiwan_comfort_women" target="bbc-mirror">台湾妇团：慰安妇问题政府应该要更积极</a>
-</h2>
-<p>长期为台湾籍所谓“慰安妇”争取权利的妇女救援基金会向BBC中文网表示，台湾官方在“慰安妇”问题上，应该可以更积极地要求日本。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_taiwan_japan_korea_chinese_idiom" target="bbc-mirror">台日韩年度汉字成语展望2016安定未来</a>
-</h2>
-<p>2015对世界局势是充满动荡的一年。特别欧美各国垄罩恐怖攻击阴影。而亚洲台日韩三国，则是用汉字或成语表达心声。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
