@@ -39,7 +39,7 @@
 </h2>
 <p>马英九在题为“八年兴革，台湾升格”的新年致辞中谈及两岸关系，称他对两岸关系改善“俯仰无愧，建立了和平大桥，跨越海峡鸿沟”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_israel_tel-aviv_shooting" target="bbc-mirror">以色列警方称已有2人死于特拉维夫枪击案</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>香港多个团体元旦日发起游行，抗议多项“大白象”基建工程、争取全民退休保障及要求行政长官梁振英下台。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_dubai_hotel_fire" target="bbc-mirror">迪拜大火：官方正在调查起火原因</a>
 </h2>
