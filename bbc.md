@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160101_tw_ma_ying-jeou_new_year_speech" target="bbc-mirror">马英九任内最后一次元旦公告强调两岸政绩</a>
+</h2>
+<p>马英九在题为“八年兴革，台湾升格”的新年致辞中谈及两岸关系，称他对两岸关系改善“俯仰无愧，建立了和平大桥，跨越海峡鸿沟”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_israel_tel-aviv_shooting" target="bbc-mirror">以色列警方称已有2人死于特拉维夫枪击案</a>
 </h2>
 <p>以色列警方说，今天发生在特拉维夫市中心一间酒吧内的枪击案已经造成了至少2人死亡，5人受伤。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>现任首相卡梅伦称，对英国来讲，2016年将是一个“颠覆时刻”（game-changer）。工党新领袖科尔宾则表示将挑战现任政府的紧缩政策。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160101_gal_new_year_2016_celebration" target="bbc-mirror">图辑：世界各地以烟火与灯光迎接2016</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_hk_bookstore_disappearance" target="bbc-mirror">香港铜锣湾书店第五名工作人员失踪</a>
 </h2>
 <p>在2015年10月铜锣湾书店的4名工作人员失踪之后，李先生曾向BBC记者介绍有关情况，但是他当时由于害怕而拒绝透露自己的姓名。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_dubai_fire" target="bbc-mirror">迪拜一座300米高层酒店除夕夜发生火灾</a>
-</h2>
-<p>这座建筑名叫“阿德里斯”（Address），高300米，距离全世界最高的建筑“哈里发塔”不远。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
