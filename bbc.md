@@ -57,7 +57,7 @@
 </h2>
 <p>应对污染，印度今起在首都德里试行私家车单双号行驶制度。这一试验将持续两周，于周一至周六早8点至晚8点间实行。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160101_china_missile_force" target="bbc-mirror">新闻焦点：新成立解放军火箭军背景有多厚</a>
 </h2>
