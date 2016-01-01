@@ -21,7 +21,7 @@
 </h2>
 <p>卢旺达于去年12月18日就一项宪法修正案允许他寻求第三次连任总统举行公民投票。分析人士说，如果卡加梅成功连任，他的总统任期将持续到2034年。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160101_hongkong_protest" target="bbc-mirror">香港元旦游行要求梁振英下台 人数不及预期</a>
 </h2>
@@ -33,13 +33,13 @@
 </h2>
 <p>阿联酋迪拜的官方正在调查12月31日晚间发生在63层豪华酒店的大火究竟是因何而起。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160101_xinjiang_zhangchunxian_religion" target="bbc-mirror">张春贤：新疆“宗教极端氛围明显淡化”</a>
 </h2>
 <p>中共负责新疆事务的张春贤说，新疆去年的极端气氛已经大幅度淡化；社会持续保持稳定。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160101_china_pmi_dec" target="bbc-mirror">中国12月官方制造业PMI微升</a>
 </h2>
