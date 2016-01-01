@@ -57,13 +57,13 @@
 </h2>
 <p>德国巴伐利亚内政部长称，收到相关信息表明伊斯兰国（IS）的自杀炸弹袭击的威胁，可能指向慕尼黑的主车站或巴盛车站，警方在两座主要火车站采取了疏散措施。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_munich_terror_threat" target="bbc-mirror">德国慕尼黑遭遇恐袭威胁 部分火车站关闭</a>
 </h2>
 <p>慕尼黑官方的Facebook帐号称，收到了较为确切的信息表明有人在新年夜策划袭击，但官方声明没有给出更多细节。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151231_picturegallery_newyear2016" target="bbc-mirror">2016年新年：世界各地开始分别庆祝</a>
 </h2>
