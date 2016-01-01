@@ -17,6 +17,78 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HWzz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：紧急封锁慕尼黑火车站的背后</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）根据《南德意志报》（SZ）、西德意志电台（WDR）和北德意志电台（NDR）的联合调查，安全机构此前曾经评估认为针对慕尼黑的恐怖袭击不太可能发生。上述媒体报道称，在圣诞节前夕就已经有情报明确指向了慕尼黑火车总站和巴盛站（Pasing），并且有迹象显示袭击策划者已经掌握了炸药。但是当时并不清楚嫌疑人的姓名以及他们计划实施袭击的时间。</p>
+<p>
+<b>特别行动小组</b></p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%81%90%E6%80%96%E4%B8%BB%E4%B9%89%E7%9A%84%E4%B8%A5%E9%87%8D%E5%A8%81%E8%83%81%E4%BB%8D%E7%84%B6%E5%AD%98%E5%9C%A8/a-18953615" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“恐怖主义的严重威胁仍然存在”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在由于恐袭警报而跨年夜紧急封锁慕尼黑两座火车站之后，警方的调查工作没有明显进展。目前慕尼黑已经恢复到跨年夜之前的安全警戒状态，但德国内政部长强调安全局势仍然严峻。 (01.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B8%83%E9%B2%81%E5%A1%9E%E5%B0%94%E6%96%B0%E5%B9%B4%E5%A4%9C%E6%9C%89%E9%80%AE%E6%8D%95-%E6%B2%A1%E7%84%B0%E7%81%AB/a-18953266" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">布鲁塞尔新年夜：有逮捕 没焰火</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>布鲁塞尔继续受恐袭阴影的笼罩，周四又有6名恐袭嫌犯被逮捕。此前因为考虑到新年夜的安全问题，这个比利时首都宣布取消跨年焰火活动。 (31.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%8D%B7%E8%B6%B3%E7%90%83%E5%8F%8B%E8%B0%8A%E8%B5%9B%E5%9B%A0%E5%AE%89%E5%85%A8%E5%8E%9F%E5%9B%A0%E4%B8%B4%E6%97%B6%E5%8F%96%E6%B6%88/a-18856678" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德荷足球友谊赛因安全原因临时取消</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>巴黎恐怖袭击发生4天后，出于安全考虑，定于本周二晚间举行的德国与荷兰国家足球队的友谊比赛在开赛前一个半小时被临时取消。 (17.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/2015%E5%B9%B4%E5%BA%A6%E5%9B%9E%E9%A1%BE%E6%AC%A7%E6%B4%B2%E7%9A%84%E6%81%90%E6%80%96%E9%98%B4%E4%BA%91/a-18952864" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">2015年度回顾：欧洲的恐怖阴云</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>20015年欧洲经历了多次严重的恐怖袭击，数百人无辜丧生，其中有法国人、土耳其人和俄罗斯人。这一系列事件的后果是，各国结成同盟，向“伊斯兰国”宣战。 (31.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>尽管如此，安全机构还是成立了一个代号"1月"的特别行动小组，负责相关调查工作。德国联邦刑侦局、慕尼黑检察院和巴伐利亚内政部据悉都参与了这一行动。联邦总检察长也得到了相关的汇报。</p>
+<p>
+虽然调查工作是有迹可寻的，但是却难以最终得出结论。因为从当时的情况来看，袭击发生的可能性似乎很小。而且那些情报中所提到的袭击者，据说是藏匿在慕尼黑内城的一家宾馆里，但是警方也并未搜寻到他们的踪影。</p>
+<p>
+<b>形势发生突变</b></p>
+<p>
+据上述几家媒体联合调查，安全人员对危险的评估在几天之内发生了急剧变化。据知情人士透露，从圣诞节开始，越来越多的迹象显示袭击发生可能性很大。因为联邦情报局对身在伊拉克的一名情报提供者亲自进行了求证。而且法国情报机构据说也提供了情报称，恐怖分子可能准备对慕尼黑两座火车站发起袭击。</p>
+<p>
+而最终促使安全部门下决定采取行动的，是12月31日晚19点40分得到的一份新情报：5到7名来自伊拉克和叙利亚的袭击者--他们当中一部分人的姓名都已经明确列出--已经身在慕尼黑，并且计划在火车站实施自杀式袭击。据称他们是受圣战组织"伊斯兰国"的指使。鉴于在当天夜里，人们会举行跨年迎新的庆祝活动，慕尼黑警方当即决定，发出公共安全警报。警方当晚就在慕尼黑总站和巴盛火车站都实行了紧急疏散。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18954763/18954745" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18954745_401,00.jpg" alt="München Bayern Bahnhof Terrorwarnung Polizei Reisende" title="慕尼黑火车站：真能恢复风平浪静吗？"></a>
+<p>慕尼黑火车站：真能恢复风平浪静吗？</p>
+</div> <p>
+目前慕尼黑各火车站的运营已经基本恢复正常。慕尼黑警察局长安德列（Hubertus Andrä）表示，目前他对这座巴伐利亚州首府危险局势的评估又回到了发出安全警报之前的水平。尽管如此，警方还是比平时增派了大约100人的警力进行安全巡逻。在跨年夜里，慕尼黑警察局紧急额外调遣了550名的警力。</p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HWzz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体:跨年夜紧急封锁慕尼黑火车站的背后</a>
 </h2>
 <p>
@@ -87,7 +159,7 @@
 目前慕尼黑各火车站的运营已经基本恢复正常。慕尼黑警察局长安德列（Hubertus Andrä）表示，目前他对这座巴伐利亚州首府危险局势的评估又回到了发出安全警报之前的水平。尽管如此，警方还是比平时增派了大约100人的警力进行安全巡逻。在跨年夜里，慕尼黑警察局紧急额外调遣了550名的警力。</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWz7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">喀布尔著名餐馆元旦遭塔利班袭击</a>
 </h2>
@@ -793,43 +865,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HRHB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国经济2015：股市跌宕与全球布局</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）股市振荡和外贸额下跌是以习近平为首的中国领导层执政不力的迹象吗？因此就要对中国计划进行的经济转型能否成功提出疑问吗？问题的答案并非明确的是或否，但中国经济观察家们在一点上的意见是一致的，那就是六月初以来，中国政府对股市崩溃做出的匆忙反应，显示出中国与市场经济还相隔甚远——虽然中共在2013年十八届三中全会的决议中表示，市场力量未来将在经济发展中发挥决定性作用。</p>
-<p>
-今年夏季，过热的沪深两市遭受重挫，金融资产贬值3.5万亿美元。尽管如此，鉴于中国证券市场在中国整体经济中的意义相对来说比较小，很多分析师并不把股市振荡视为大问题。</p>
-<p>
-<strong>股票大跌引发恐慌反应</strong></p>
-<p>
-他们认为，中国政府近乎慌乱的反应才是大问题。当局采取降息、支持性购买、禁止新的公司挂牌上市以及逮捕证劵交易商等措施，试图阻止股市清仓抛售。从六月中到七月初，清仓抛售导致了股指近30%的下跌。尽管在临时救市措施的补救下，股市情况一度稳定，但7月7日和8日，沪市和深市又再次下跌7%和5%。此后数月，中国摇摆不定的股市依然让全球的交易商和投资商揪心不已。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18932765/18357004" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18357004_404,00.jpg" alt="China Aktienmarkt Aktien Aktienboom Kursrally " title="今年夏天股市大幅下跌"></a>
-<p>今年夏天股市大幅下跌</p>
-</div> <p>
-如果真像大多数专家所言，股市波动并不能对中国经济的整体运行造成决定性影响，而救市效果多少有些勉强，中国政府为何还要努力充当“救市主”呢？英国《经济学人》杂志认为这是出于政治原因：“官方媒体认为，只要成千上百万的平民百姓热衷于股市，就是对习李经济路线的一种认可。现在股市崩盘，就更有必要来重建国家领导的声望。”</p>
-<p>
-<strong>对经济增长的忧虑是空穴来风吗？</strong></p>
-<p>
-也就是说，它涉及到一党制在中国的合法性问题。这一合法性更多地是建立在经济增长而非股票上涨的基础上。虽然近两年来，有关中国的报道反复提到中国的经济增长不再是两位数的百分点，而是百分之七的“新常态”，但2015年，中国的对外贸易额也持续回落，第三季度的经济增长率仅达6.9%，这是自2007、2008年的全球金融危机以来，中国经济增长最低的数字，从而再次引发了人们对中国经济“硬着陆”的担忧。</p>
-<p>
-不过中国领导抚慰民心，提出在未来五年，只要每年增长6.5%，就能达到2020年实现全面小康，实现国内生产总值和人均收入双双翻倍的预期目标。至于北京能不能实现上述增长目标，同时也实现业已宣布的经济转型目标——即减少出口、减少设备和房地产投资，代之以拉动消费、发展服务业、减少二氧化碳排放——将依然是中国人以及国际上的中国观察家继续关注的问题。柏林的德国墨卡托中国研究中心（MERICS）指出，“数月以来，中国进口降幅明显超过出口降幅，导致贸易顺差继续增大。无论如何，中期来看，中国恐怕难以达到进出口贸易的平衡，而进出口贸易是否平衡更能反映出经济增长是否以消费为导向。”</p>
-<p>
-<strong>成功的全球金融战略</strong></p>
-<p>
-无论对外贸易额和经济增长率如何，在即将结束的2015年，中国在技术领域和国际合作领域取得了累累硕果，其中包括正式推出中国制造的首架喷气式中程客机C919。据《法兰克福汇报》估计，C919是“空客和波音公司第一次面临不得掉以轻心的竞争对手”。</p>
-<p>
-另一个提升中国国际声望的事件，是国际货币基金组织正式将人民币纳入国际储备货币，人民币成为继美元、英镑、日元和欧元之后的第五种国际储备货币。据MERICS分析，“人民币成为国际货币基金组织认可的国际储备货币，具有很大的象征意义，因为此举意味着国际货币基金组织赋予人民币以国际金融政策方面的最高地位，认可中国属于国际货币体系中的主导力量之一。”这一成果可能会给中国的改革者们带来很好的契机，继续改造国内金融体系，进而为中国经济结构的转型做好重要准备。</p>
-<p>
-中国全球金融战略的另一个部署，是在北京正式成立了亚洲基础设施和投资银行（AIIB）。亚投行的成立，是对世界银行、亚洲开发银行等西方信贷机构的挑战。德国、英国等美国的盟国不顾美国的坚决反对，也纷纷加入了亚投行。</p></p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
