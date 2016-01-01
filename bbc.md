@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_iraq_is_ramadi" target="bbc-mirror">“伊斯兰国”反攻伊拉克拉马迪军事基地</a>
+</h2>
+<p>所谓的“伊斯兰国”的武装在政府军占领拉马迪几天后，向该市附近的伊拉克军事基地发动反攻。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160101_queen_engagements" target="bbc-mirror">英国女王去年全年参加341次公务活动</a>
 </h2>
 <p>2015年对于女王的丈夫爱丁堡公爵来说也是繁忙的一年，尽管他已94岁，但仍在过去一年参加了250次公务活动。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160101_gal_new_year_2016_celebration" target="bbc-mirror">图辑：世界各地以烟花与灯光迎接2016</a>
 </h2>
 <p>世界各地陆续迎来2016年的到来，伦敦、柏林、莫斯科等多座著名城市以烟花汇演迎接新年到来，另一些城市也以类似方式庆祝。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_munich_terror_threat" target="bbc-mirror">德国警方为疏散火车站人群决定辩护</a>
-</h2>
-<p>德国官员说，他们在新年夜疏散两个大型火车站人群的决定是正确的，因为他们确实获得了“伊斯兰国”（IS）可能袭击的情报。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
