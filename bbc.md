@@ -87,7 +87,7 @@
 </h2>
 <p>据中国媒体报道，与“周永康关系密切”的李晓梅已经受到调查。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_south_korea_japan_comfort_women" target="bbc-mirror">慰安妇谈判协议引发韩舆论不满声浪</a>
 </h2>
