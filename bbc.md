@@ -21,7 +21,7 @@
 </h2>
 <p>慕尼黑官方的Facebook帐号称，收到了较为确切的信息表明有人在新年夜策划袭击，但官方声明没有给出更多细节。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151231_picturegallery_newyear2016" target="bbc-mirror">2016年新年：世界各地开始分别庆祝</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>在2015年10月铜锣湾书店的4名工作人员失踪之后，李先生曾向BBC记者介绍有关情况，但是他当时由于害怕而拒绝透露自己的姓名。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_dubai_fire" target="bbc-mirror">迪拜一座300米高层酒店除夕夜发生火灾</a>
 </h2>
