@@ -27,7 +27,7 @@
 </h2>
 <p>以色列警方说，今天发生在特拉维夫市中心一间酒吧内的枪击案已经造成了至少2人死亡，5人受伤。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_india_delhi_pollution" target="bbc-mirror">应对污染 印度德里今起“单双号”限行</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>郭飞雄妻子张青元旦日向中国国家领导人发表公开信，指控郭飞雄一案违反法律程序，要求彻查该案法官刑官行为并无罪释放郭飞雄。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160101_china_guofeixiong_wife_letter" target="bbc-mirror">郭飞雄妻子公开信呼吁重审郭案</a>
 </h2>
 <p>郭飞雄妻子张青元旦日向中国国家领导人发表公开信，指控郭飞雄一案违反法律程序，要求彻查该案法官刑官行为并无罪释放郭飞雄。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_uk_party_leaders_new_year_message" target="bbc-mirror">英国三大政党领袖新年致辞针锋相对</a>
 </h2>
