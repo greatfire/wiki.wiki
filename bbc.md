@@ -87,7 +87,7 @@
 </h2>
 <p>坎特伯雷大主教（Archbishop of Canterbury）将会在新年日致辞中呼吁人们用“爱的殷勤”征服“仇恨和极端”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160101_china_guofeixiong_wife_letter" target="bbc-mirror">郭飞雄妻子公开信呼吁重申郭案</a>
 </h2>

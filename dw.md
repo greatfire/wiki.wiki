@@ -55,7 +55,7 @@ rechts
 此外，塔利班一直在阿富汗南部重要省份赫尔曼德省的多个地区同阿富汗安全部队和国际特种部队展开争夺战。虽然有些战斗已经持续6个月，仍然没有击退反叛武装的攻击。</p>
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWvm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国不惜重金购买德国高科技</a>
 </h2>
