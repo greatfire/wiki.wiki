@@ -33,7 +33,7 @@
 </h2>
 <p>12月中国制造业PMI为49.7%，比上月提高0.1个百分点，但仍位于临界点以下。非制造业PMI指数为54.4%，比上月上升0.8个百分点，为2015年以来的最高点。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160101_uk_archbishop_new_year_message" target="bbc-mirror">坎特伯雷大主教新年致辞将聚焦难民问题</a>
 </h2>
@@ -68,6 +68,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160101_gal_new_year_2016_celebration" target="bbc-mirror">图辑：世界各地以烟花与灯光迎接2016</a>
 </h2>
 <p>世界各地陆续迎来2016年的到来，伦敦、柏林、莫斯科等多座著名城市以烟花汇演迎接新年到来，另一些城市也以类似方式庆祝。</p>
+<p>
+	<small> ============== 8小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_munich_terror_threat" target="bbc-mirror">德国警方为疏散火车站人群决定辩护</a>
+</h2>
+<p>德国官员说，他们在新年夜疏散两个大型火车站人群的决定是正确的，因为他们确实获得了“伊斯兰国”（IS）可能袭击的情报。</p>
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_taiwan_mayingjiu" target="bbc-mirror">台总统马英九控告媒体人毁谤获不起诉</a>
 </h2>
 <p>台湾媒体人周玉蔻指控总统马英九收受顶新集团2亿台币政治献金案判决出炉，周玉蔻获不起诉，而马将会再上诉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_rfa_hoshur_brothers-freed" target="bbc-mirror">中国释放自由亚洲电台新疆记者的两兄弟</a>
-</h2>
-<p>《纽约时报》报道说，美国自由亚洲电台的新疆记者肖克来提·吾守两名被中国关押的兄弟已经获释，但是另一名兄弟仍然在押。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
