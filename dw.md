@@ -87,7 +87,7 @@
 目前慕尼黑各火车站的运营已经基本恢复正常。慕尼黑警察局长安德列（Hubertus Andrä）表示，目前他对这座巴伐利亚州首府危险局势的评估又回到了发出安全警报之前的水平。尽管如此，警方还是比平时增派了大约100人的警力进行安全巡逻。在跨年夜里，慕尼黑警察局紧急额外调遣了550名的警力。</p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWzz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体:跨年夜紧急封锁慕尼黑火车站的背后</a>
 </h2>
@@ -330,7 +330,7 @@ rechts
 现场报道的法新社记者估计约有1000人参与今年元旦游行，但游行组织者在活动结束后表示，参与人数达到4000人。"元旦游行大联盟"发言人韩连山称，对参与人数超出预期感到满意，并同时表示，不论这次参与人数多少，今后将继续举办元旦游行，让市民表达诉求和不满。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWmn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">12月中国官方经济指数“双回升”</a>
 </h2>
@@ -363,7 +363,7 @@ rechts
 今年1月19日，中国国家统计局将公布去年第4季度以及2015年年度经济增长统计数据。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWlE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2015年叙利亚内战死亡人数超过55000</a>
 </h2>

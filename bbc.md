@@ -27,7 +27,7 @@
 </h2>
 <p>参加活动的许多表演队来自美国，美国和其他一些国家的电视台对活动做了现场直播。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_afghanistan_kabul_attack" target="bbc-mirror">喀布尔一家法式餐厅受自杀汽车炸弹攻击</a>
 </h2>
