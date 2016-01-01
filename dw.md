@@ -33,7 +33,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWqE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">遭中国官方驱逐的法国女记者抵达巴黎</a>
 </h2>
@@ -181,7 +181,7 @@
 上周，得到美国支持的库尔德与阿拉伯武装力量在叙利亚北部从"伊斯兰国"手中重新夺回了一处具有战略意义的大坝。而在叙利亚北部同"基地"分支的战斗中，库尔德人也发挥重要作用。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWkw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">金正恩2016新年贺词强调经济建设</a>
 </h2>
