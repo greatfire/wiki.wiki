@@ -87,7 +87,7 @@
 目前慕尼黑各火车站的运营已经基本恢复正常。慕尼黑警察局长安德列（Hubertus Andrä）表示，目前他对这座巴伐利亚州首府危险局势的评估又回到了发出安全警报之前的水平。尽管如此，警方还是比平时增派了大约100人的警力进行安全巡逻。在跨年夜里，慕尼黑警察局紧急额外调遣了550名的警力。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWzz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体:跨年夜紧急封锁慕尼黑火车站的背后</a>
 </h2>
@@ -274,7 +274,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWqE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">遭中国官方驱逐的法国女记者抵达巴黎</a>
 </h2>
