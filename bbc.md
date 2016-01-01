@@ -63,7 +63,7 @@
 </h2>
 <p>曾经出任过台湾文化部长的著名作家龙应台1月6日将在北京主持演讲，演讲的主题是《倾听一个人的记忆》。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_china_shenzhen_landslide_arrest" target="bbc-mirror">中国深圳滑坡事故11责任人被批捕</a>
 </h2>
