@@ -51,7 +51,7 @@
 </h2>
 <p>应对污染，印度今起在首都德里试行私家车单双号行驶制度。这一试验将持续两周，于周一至周六早8点至晚8点间实行。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160101_china_missile_force" target="bbc-mirror">新闻焦点：新成立解放军火箭军背景有多厚</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>12月中国制造业PMI为49.7%，比上月提高0.1个百分点，但仍位于临界点以下。非制造业PMI指数为54.4%，比上月上升0.8个百分点，为2015年以来的最高点。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160101_uk_archbishop_new_year_message" target="bbc-mirror">坎特伯雷大主教新年致辞将聚焦难民问题</a>
 </h2>
