@@ -151,7 +151,7 @@ rechts
 她同时还表示，她还会继续撰写有关中国的文章。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWmZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港元旦游行 千人上街</a>
 </h2>
@@ -333,7 +333,7 @@ rechts
 据路透社上周报道，深圳市益相龙投资发展有限公司，即对深圳垮塌受纳场负有管理责任的公司，曾在事故发生前4天被政府委托的顾问公司要求停工，原因是对安全的忧虑。而早在多月前，就有专业咨询公司因为安全隐患而要求益相龙停止营业。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWhT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“恐怖主义的严重威胁仍然存在”</a>
 </h2>
