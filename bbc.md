@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160101_china_guofeixiong_wife_letter" target="bbc-mirror">郭飞雄妻子公开信呼吁重审郭案</a>
+</h2>
+<p>郭飞雄妻子张青元旦日向中国国家领导人发表公开信，指控郭飞雄一案违反法律程序，要求彻查该案法官刑官行为并无罪释放郭飞雄。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_uk_party_leaders_new_year_message" target="bbc-mirror">英国三大政党领袖新年致辞针锋相对</a>
 </h2>
 <p>现任首相卡梅伦称，对英国来讲，2016年将是一个“颠覆时刻”（game-changer）。工党新领袖科尔宾则表示将挑战现任政府的紧缩政策。</p>
@@ -32,6 +38,18 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160101_gal_new_year_2016_celebration" target="bbc-mirror">图辑：世界各地以烟火与灯光迎接2016</a>
 </h2>
 <p>世界各地陆续迎来2016年的到来，伦敦、柏林、莫斯科等多座著名城市以烟花汇演迎接新年到来，另一些城市也以类似方式庆祝。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160101_gal_new_year_2016_celebration" target="bbc-mirror">图辑：世界各地以烟花与灯光迎接2016</a>
+</h2>
+<p>世界各地陆续迎来2016年的到来，伦敦、柏林、莫斯科等多座著名城市以烟花汇演迎接新年到来，另一些城市也以类似方式庆祝。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_munich_terror_threat" target="bbc-mirror">德国慕尼黑因IS袭击威胁疏散火车站人群</a>
+</h2>
+<p>德国巴伐利亚内政部长称，收到相关信息表明伊斯兰国（IS）的自杀炸弹袭击的威胁，可能指向慕尼黑的主车站或巴盛车站，警方在两座主要火车站采取了疏散措施。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -45,7 +63,7 @@
 </h2>
 <p>世界各地分别开始以不同的方式庆祝2016年的新年到来。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_hk_bookstore_disappearance" target="bbc-mirror">香港铜锣湾书店第五名工作人员失踪</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_south_korea_japan_comfort_women" target="bbc-mirror">慰安妇谈判协议引发韩舆论不满声浪</a>
 </h2>
 <p>韩日两国政府针对争执已久的慰安妇问题达成协议，却引发韩国内部的不满声浪。对此，朴槿惠总统于31日发表文告，希望国民对协议结果抱持正面想法看待。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_web_attack_bbc_websites" target="bbc-mirror">网络攻击致BBC网站瘫痪数小时</a>
-</h2>
-<p>这一攻击不仅让BBC主要的英语网站受到冲击，也影响了包括BBC中文网和网络播放器iPlayer广播和视频等网站。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_web_attack_bbc_websites" target="bbc-mirror">网络攻击至BBC网站瘫痪数小时</a>
-</h2>
-<p>这一攻击不仅让BBC主要的英语网站受到冲击，也影响了包括BBC中文网和网络播放器iPlayer广播和视频等网站。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160101_vid_china_one_child_policy_ends" target="bbc-mirror">二孩政策是否有效？</a>
-</h2>
-<p>从今天（1月1日）起，中国夫妇将获允许育有两个孩子，结束了中国执行了将近40年的一孩政策。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
