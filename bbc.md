@@ -33,13 +33,13 @@
 </h2>
 <p>这座建筑名叫“阿德里斯”（Address），高300米，距离全世界最高的建筑“哈里发塔”不远。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_dubai_fire" target="bbc-mirror">迪拜一高层酒店除夕夜大火 16人轻伤</a>
 </h2>
 <p>这座建筑名叫“阿德里斯”（Address），高300米，距离全世界最高的建筑“哈里发塔”不远。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_newyear_alert" target="bbc-mirror">新年来临多国加强戒备 比利时逮捕3人</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>在中国深圳滑坡事发近两周后，深圳的一家检察院以涉嫌重大责任事故罪，批准逮捕11名相关涉事人员，并要求公安机关尽快抓捕其他在逃嫌犯。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_taiwan_mayingjiu" target="bbc-mirror">台总统马英九控告媒体人毁谤获不起诉</a>
 </h2>
