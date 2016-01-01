@@ -21,7 +21,7 @@
 </h2>
 <p>12月中国制造业PMI为49.7%，比上月提高0.1个百分点，但仍位于临界点以下。非制造业PMI指数为54.4%，比上月上升0.8个百分点，为2015年以来的最高点。</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160101_china_guofeixiong_wife_letter" target="bbc-mirror">郭飞雄妻子公开信呼吁重申郭案</a>
 </h2>
