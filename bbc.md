@@ -33,13 +33,13 @@
 </h2>
 <p>这座建筑名叫“阿德里斯”（Address），高300米，距离全世界最高的建筑“哈里发塔”不远。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_dubai_fire" target="bbc-mirror">迪拜一高层酒店除夕夜大火 16人轻伤</a>
 </h2>
 <p>这座建筑名叫“阿德里斯”（Address），高300米，距离全世界最高的建筑“哈里发塔”不远。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_newyear_alert" target="bbc-mirror">新年来临多国加强戒备 比利时逮捕3人</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>长期为台湾籍所谓“慰安妇”争取权利的妇女救援基金会向BBC中文网表示，台湾官方在“慰安妇”问题上，应该可以更积极地要求日本。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_taiwan_japan_korea_chinese_idiom" target="bbc-mirror">台日韩年度汉字成语展望2016安定未来</a>
 </h2>
