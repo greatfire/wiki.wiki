@@ -21,7 +21,7 @@
 </h2>
 <p>12月中国制造业PMI为49.7%，比上月提高0.1个百分点，但仍位于临界点以下。非制造业PMI指数为54.4%，比上月上升0.8个百分点，为2015年以来的最高点。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160101_uk_archbishop_new_year_message" target="bbc-mirror">坎特伯雷大主教新年致辞将聚焦难民问题</a>
 </h2>
