@@ -267,7 +267,7 @@ rechts
 ，但会谈本身并未取得实质性成果。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWk8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">深圳滑坡事故11名责任人被批捕</a>
 </h2>
