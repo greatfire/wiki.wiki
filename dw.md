@@ -17,6 +17,78 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HWzz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体:跨年夜紧急封锁慕尼黑火车站的背后</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）根据《南德意志报》（SZ）、西德意志电台（WDR）和北德意志电台（NDR）的联合调查，安全机构此前曾经评估认为针对慕尼黑的恐怖袭击不太可能发生。上述媒体报道称，在圣诞节前夕就已经有情报明确指向了慕尼黑火车总站和巴盛站（Pasing），并且有迹象显示袭击策划者已经掌握了炸药。但是当时并不清楚嫌疑人的姓名以及他们计划实施袭击的时间。</p>
+<p>
+<b>特别行动小组</b></p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%81%90%E6%80%96%E4%B8%BB%E4%B9%89%E7%9A%84%E4%B8%A5%E9%87%8D%E5%A8%81%E8%83%81%E4%BB%8D%E7%84%B6%E5%AD%98%E5%9C%A8/a-18953615" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“恐怖主义的严重威胁仍然存在”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在由于恐袭警报而跨年夜紧急封锁慕尼黑两座火车站之后，警方的调查工作没有明显进展。目前慕尼黑已经恢复到跨年夜之前的安全警戒状态，但德国内政部长强调安全局势仍然严峻。 (01.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B8%83%E9%B2%81%E5%A1%9E%E5%B0%94%E6%96%B0%E5%B9%B4%E5%A4%9C%E6%9C%89%E9%80%AE%E6%8D%95-%E6%B2%A1%E7%84%B0%E7%81%AB/a-18953266" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">布鲁塞尔新年夜：有逮捕 没焰火</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>布鲁塞尔继续受恐袭阴影的笼罩，周四又有6名恐袭嫌犯被逮捕。此前因为考虑到新年夜的安全问题，这个比利时首都宣布取消跨年焰火活动。 (31.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%8D%B7%E8%B6%B3%E7%90%83%E5%8F%8B%E8%B0%8A%E8%B5%9B%E5%9B%A0%E5%AE%89%E5%85%A8%E5%8E%9F%E5%9B%A0%E4%B8%B4%E6%97%B6%E5%8F%96%E6%B6%88/a-18856678" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德荷足球友谊赛因安全原因临时取消</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>巴黎恐怖袭击发生4天后，出于安全考虑，定于本周二晚间举行的德国与荷兰国家足球队的友谊比赛在开赛前一个半小时被临时取消。 (17.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/2015%E5%B9%B4%E5%BA%A6%E5%9B%9E%E9%A1%BE%E6%AC%A7%E6%B4%B2%E7%9A%84%E6%81%90%E6%80%96%E9%98%B4%E4%BA%91/a-18952864" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">2015年度回顾：欧洲的恐怖阴云</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>20015年欧洲经历了多次严重的恐怖袭击，数百人无辜丧生，其中有法国人、土耳其人和俄罗斯人。这一系列事件的后果是，各国结成同盟，向“伊斯兰国”宣战。 (31.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>尽管如此，安全机构还是成立了一个代号"1月"的特别行动小组，负责相关调查工作。德国联邦刑侦局、慕尼黑检察院和巴伐利亚内政部据悉都参与了这一行动。联邦总检察长也得到了相关的汇报。</p>
+<p>
+虽然调查工作是有迹可寻的，但是却难以最终得出结论。因为从当时的情况来看，袭击发生的可能性似乎很小。而且那些情报中所提到的袭击者，据说是藏匿在慕尼黑内城的一家宾馆里，但是警方也并未搜寻到他们的踪影。</p>
+<p>
+<b>形势发生突变</b></p>
+<p>
+据上述几家媒体联合调查，安全人员对危险的评估在几天之内发生了急剧变化。据知情人士透露，从圣诞节开始，越来越多的迹象显示袭击发生可能性很大。因为联邦情报局对身在伊拉克的一名情报提供者亲自进行了求证。而且法国情报机构据说也提供了情报称，恐怖分子可能准备对慕尼黑两座火车站发起袭击。</p>
+<p>
+而最终促使安全部门下决定采取行动的，是12月31日晚19点40分得到的一份新情报：5到7名来自伊拉克和叙利亚的袭击者--他们当中一部分人的姓名都已经明确列出--已经身在慕尼黑，并且计划在火车站实施自杀式袭击。据称他们是受圣战组织"伊斯兰国"的指使。鉴于在当天夜里，人们会举行跨年迎新的庆祝活动，慕尼黑警方当即决定，发出公共安全警报。警方当晚就在慕尼黑总站和巴盛火车站都实行了紧急疏散。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18954763/18954745" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18954745_401,00.jpg" alt="München Bayern Bahnhof Terrorwarnung Polizei Reisende" title="慕尼黑火车站：真能恢复风平浪静吗？"></a>
+<p>慕尼黑火车站：真能恢复风平浪静吗？</p>
+</div> <p>
+目前慕尼黑各火车站的运营已经基本恢复正常。慕尼黑警察局长安德列（Hubertus Andrä）表示，目前他对这座巴伐利亚州首府危险局势的评估又回到了发出安全警报之前的水平。尽管如此，警方还是比平时增派了大约100人的警力进行安全巡逻。在跨年夜里，慕尼黑警察局紧急额外调遣了550名的警力。</p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HWz7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">喀布尔著名餐馆元旦遭塔利班袭击</a>
 </h2>
 <p>
@@ -756,45 +828,6 @@ rechts
 另一个提升中国国际声望的事件，是国际货币基金组织正式将人民币纳入国际储备货币，人民币成为继美元、英镑、日元和欧元之后的第五种国际储备货币。据MERICS分析，“人民币成为国际货币基金组织认可的国际储备货币，具有很大的象征意义，因为此举意味着国际货币基金组织赋予人民币以国际金融政策方面的最高地位，认可中国属于国际货币体系中的主导力量之一。”这一成果可能会给中国的改革者们带来很好的契机，继续改造国内金融体系，进而为中国经济结构的转型做好重要准备。</p>
 <p>
 中国全球金融战略的另一个部署，是在北京正式成立了亚洲基础设施和投资银行（AIIB）。亚投行的成立，是对世界银行、亚洲开发银行等西方信贷机构的挑战。德国、英国等美国的盟国不顾美国的坚决反对，也纷纷加入了亚投行。</p></p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HWOo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔新年致辞：要团结 不要分裂</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）2016年，对德国来说最关键的也还是一点：团结。德国总理默克尔在新年致辞中谈到难民危机，说："关键是，我们不要分裂。不要有世代、社会阶层、新旧公民之间的鸿沟。"如果加以正确的处理，大量难民涌入及其融合将成为明天的机遇，"因为我们有公民的积极参与以及全面的政治措施" 。</p>
-<p>
-默克尔呼吁，人们不应当追随那些"以心中的冰冷、甚至仇恨将德国人的身份单单归于自己、把他人排除在外"的人。默克尔未点名提到Pegida运动。</p>
-<p>
-德国人应当自信、自由、同情他人、向世界开放。融合事务必须吸取过去的教训。"我们的价值、传统、法治观念、语言、法律和规则对所有想在这里生活的人"都有效。成功处理移民事务会给一个国家带来经济和社会利益。默克尔明确表示，预计大部分在德难民都将留下来，而不是返乡。与此同时，她在新年致辞也表示，正在努力改善欧盟外部边境安全，将非法移民潮转化为合法，并应对难民潮的成因，以此长期、持续地明显减少难民人数。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18952458/18951860" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18951860_401,00.jpg" alt="Deutschland Flüchtlinge" title="难民抵达科隆机场"></a>
-<p>难民抵达科隆机场</p>
-</div> <p>
-<b>默克尔不动摇："我们能做到"</b> </p>
-<p>
-新年致辞主要围绕难民危机。默克尔向志愿者和专业援助人员的"大量感人的随时帮助"致谢。毫无疑问，如此多的人涌入，还会在时间、力量和金钱上"对我们有所要求"。结尾时，总理再次重申："我们能做到，因为德国是个强大的国家。"</p>
-<p>
-此外，总理也对联邦国防军士兵致以衷心感谢，他们在打击恐怖主义"伊斯兰国"的斗争中"以身体和生命"捍卫"我们的价值、安全和自由"。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18952458/18910461" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18910461_401,00.jpg" alt="Deutschland Syrien-Einsatz Tornado Aufklärungsflugzeug Landung in Incirlik" title="德国狂风战斗机参与打击“伊斯兰国”使命"></a>
-<p>德国狂风战斗机参与打击“伊斯兰国”使命</p>
-</div> <p>
-默克尔上次新年致辞中提到的数字革命、气候保护挑战，这次没有提到。欧元区危机也未出现在致辞中。</p>
-<p>
-不过，被视为德国足球国家队球迷的默克尔提到了即将在法国举行的欧锦赛，"我们的足球世界冠军也希望成为欧洲冠军"。</p>
-</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
