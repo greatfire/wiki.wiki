@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160101_uk_archbishop_new_year_message" target="bbc-mirror">坎特伯雷大主教新年致辞将聚焦难民问题</a>
+</h2>
+<p>坎特伯雷大主教（Archbishop of Canterbury）将会在新年日致辞中呼吁人们用“爱的殷勤”征服“仇恨和极端”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160101_china_guofeixiong_wife_letter" target="bbc-mirror">郭飞雄妻子公开信呼吁重申郭案</a>
 </h2>
 <p>郭飞雄妻子张青元旦日向中国国家领导人发表公开信，指控郭飞雄一案违反法律程序，要求彻查该案法官刑官行为并无罪释放郭飞雄。</p>
@@ -45,13 +51,13 @@
 </h2>
 <p>世界各地陆续迎来2016年的到来，伦敦、柏林、莫斯科等多座著名城市以烟花汇演迎接新年到来，另一些城市也以类似方式庆祝。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160101_gal_new_year_2016_celebration" target="bbc-mirror">图辑：世界各地以烟花与灯光迎接2016</a>
 </h2>
 <p>世界各地陆续迎来2016年的到来，伦敦、柏林、莫斯科等多座著名城市以烟花汇演迎接新年到来，另一些城市也以类似方式庆祝。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_munich_terror_threat" target="bbc-mirror">德国慕尼黑因IS袭击威胁疏散火车站人群</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_taiwan_japan_korea_chinese_idiom" target="bbc-mirror">台日韩年度汉字成语展望2016安定未来</a>
 </h2>
 <p>2015对世界局势是充满动荡的一年。特别欧美各国垄罩恐怖攻击阴影。而亚洲台日韩三国，则是用汉字或成语表达心声。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_li_xiaomei_graft_case" target="bbc-mirror">中国开始调查“周永康情人”李晓梅</a>
-</h2>
-<p>据中国媒体报道，与“周永康关系密切”的李晓梅已经受到调查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
