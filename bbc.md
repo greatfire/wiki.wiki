@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_israel_tel-aviv_shooting" target="bbc-mirror">以色列警方称已有2人死于特拉维夫枪击案</a>
+</h2>
+<p>以色列警方说，今天发生在特拉维夫市中心一间酒吧内的枪击案已经造成了至少2人死亡，5人受伤。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_india_delhi_pollution" target="bbc-mirror">应对污染 印度德里今起“单双号”限行</a>
 </h2>
 <p>应对污染，印度今起在首都德里试行私家车单双号行驶制度。这一试验将持续两周，于周一至周六早8点至晚8点间实行。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160101_china_missile_force" target="bbc-mirror">新闻焦点：新成立解放军火箭军背景有多厚</a>
+</h2>
+<p>中国解放军在2015年除夕正式推进中共中央军委主席习近平的军改，正式成立陆军领导机构、火箭军、战略支援部队。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -93,19 +105,19 @@
 </h2>
 <p>德国官员说，他们在新年夜疏散两个大型火车站人群的决定是正确的，因为他们确实获得了“伊斯兰国”（IS）可能袭击的情报。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_munich_terror_threat" target="bbc-mirror">德国慕尼黑因IS袭击威胁疏散火车站人群</a>
 </h2>
 <p>德国巴伐利亚内政部长称，收到相关信息表明伊斯兰国（IS）的自杀炸弹袭击的威胁，可能指向慕尼黑的主车站或巴盛车站，警方在两座主要火车站采取了疏散措施。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_munich_terror_threat" target="bbc-mirror">德国慕尼黑遭遇恐袭威胁 部分火车站关闭</a>
 </h2>
 <p>慕尼黑官方的Facebook帐号称，收到了较为确切的信息表明有人在新年夜策划袭击，但官方声明没有给出更多细节。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151231_picturegallery_newyear2016" target="bbc-mirror">2016年新年：世界各地开始分别庆祝</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_dubai_fire" target="bbc-mirror">迪拜一座300米高层酒店除夕夜发生火灾</a>
 </h2>
 <p>这座建筑名叫“阿德里斯”（Address），高300米，距离全世界最高的建筑“哈里发塔”不远。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_dubai_fire" target="bbc-mirror">迪拜一高层酒店除夕夜大火 16人轻伤</a>
-</h2>
-<p>这座建筑名叫“阿德里斯”（Address），高300米，距离全世界最高的建筑“哈里发塔”不远。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_newyear_alert" target="bbc-mirror">新年来临多国加强戒备 比利时逮捕3人</a>
-</h2>
-<p>新年来临之际多国首都加强警戒。比利时的检察官说，警方就“阴谋策划恐怖袭击布鲁塞尔新年庆祝案”逮捕3人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
