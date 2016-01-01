@@ -63,7 +63,7 @@
 </h2>
 <p>台湾媒体人周玉蔻指控总统马英九收受顶新集团2亿台币政治献金案判决出炉，周玉蔻获不起诉，而马将会再上诉。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_rfa_hoshur_brothers-freed" target="bbc-mirror">中国释放自由亚洲电台新疆记者的两兄弟</a>
 </h2>
