@@ -87,7 +87,7 @@
 目前慕尼黑各火车站的运营已经基本恢复正常。慕尼黑警察局长安德列（Hubertus Andrä）表示，目前他对这座巴伐利亚州首府危险局势的评估又回到了发出安全警报之前的水平。尽管如此，警方还是比平时增派了大约100人的警力进行安全巡逻。在跨年夜里，慕尼黑警察局紧急额外调遣了550名的警力。</p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWz7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">喀布尔著名餐馆元旦遭塔利班袭击</a>
 </h2>
@@ -379,7 +379,7 @@ rechts
 ，但会谈本身并未取得实质性成果。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWk8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">深圳滑坡事故11名责任人被批捕</a>
 </h2>
@@ -405,7 +405,7 @@ rechts
 据路透社上周报道，深圳市益相龙投资发展有限公司，即对深圳垮塌受纳场负有管理责任的公司，曾在事故发生前4天被政府委托的顾问公司要求停工，原因是对安全的忧虑。而早在多月前，就有专业咨询公司因为安全隐患而要求益相龙停止营业。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWhT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“恐怖主义的严重威胁仍然存在”</a>
 </h2>
