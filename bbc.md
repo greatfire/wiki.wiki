@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_rwanda_election" target="bbc-mirror">卢旺达总统卡加梅将寻求第三次连任</a>
+</h2>
+<p>卢旺达于去年12月18日就一项宪法修正案允许他寻求第三次连任总统举行公民投票。分析人士说，如果卡加梅成功连任，他的总统任期将持续到2034年。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160101_hongkong_protest" target="bbc-mirror">香港元旦游行要求梁振英下台 人数不及预期</a>
+</h2>
+<p>香港多个团体元旦日发起游行，抗议多项“大白象”基建工程、争取全民退休保障及要求行政长官梁振英下台。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_dubai_hotel_fire" target="bbc-mirror">迪拜大火：官方正在调查起火原因</a>
 </h2>
 <p>阿联酋迪拜的官方正在调查12月31日晚间发生在63层豪华酒店的大火究竟是因何而起。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_taiwan_longyingtai" target="bbc-mirror">台湾著名作家龙应台将“登陆”北京开讲</a>
 </h2>
 <p>曾经出任过台湾文化部长的著名作家龙应台1月6日将在北京主持演讲，演讲的主题是《倾听一个人的记忆》。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_china_shenzhen_landslide_arrest" target="bbc-mirror">中国深圳滑坡事故11责任人被批捕</a>
-</h2>
-<p>在中国深圳滑坡事发近两周后，深圳的一家检察院以涉嫌重大责任事故罪，批准逮捕11名相关涉事人员，并要求公安机关尽快抓捕其他在逃嫌犯。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_taiwan_mayingjiu" target="bbc-mirror">台总统马英九控告媒体人毁谤获不起诉</a>
-</h2>
-<p>台湾媒体人周玉蔻指控总统马英九收受顶新集团2亿台币政治献金案判决出炉，周玉蔻获不起诉，而马将会再上诉。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
