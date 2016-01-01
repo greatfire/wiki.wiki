@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_afghanistan_kabul_attack" target="bbc-mirror">喀布尔一家法式餐厅受自杀汽车炸弹攻击</a>
+</h2>
+<p>阿富汗官员说，一名自杀式袭击者袭击了在首都喀布尔外国人常去的一家法国餐厅。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160101_tw_ma_ying-jeou_new_year_speech" target="bbc-mirror">马英九任内最后一次元旦公告强调两岸政绩</a>
 </h2>
 <p>马英九在题为“八年兴革，台湾升格”的新年致辞中谈及两岸关系，称他对两岸关系改善“俯仰无愧，建立了和平大桥，跨越海峡鸿沟”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151231_picturegallery_newyear2016" target="bbc-mirror">2016年新年：世界各地开始分别庆祝</a>
 </h2>
 <p>世界各地分别开始以不同的方式庆祝2016年的新年到来。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_hk_bookstore_disappearance" target="bbc-mirror">香港铜锣湾书店第五名工作人员失踪</a>
-</h2>
-<p>在2015年10月铜锣湾书店的4名工作人员失踪之后，李先生曾向BBC记者介绍有关情况，但是他当时由于害怕而拒绝透露自己的姓名。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
