@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_uk_party_leaders_new_year_message" target="bbc-mirror">英国三大政党领袖新年致辞针锋相对</a>
+</h2>
+<p>现任首相卡梅伦称，对英国来讲，2016年将是一个“颠覆时刻”（game-changer）。工党新领袖科尔宾则表示将挑战现任政府的紧缩政策。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_munich_terror_threat" target="bbc-mirror">德国慕尼黑遭遇恐袭威胁 部分火车站关闭</a>
 </h2>
 <p>慕尼黑官方的Facebook帐号称，收到了较为确切的信息表明有人在新年夜策划袭击，但官方声明没有给出更多细节。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>曾经出任过台湾文化部长的著名作家龙应台1月6日将在北京主持演讲，演讲的主题是《倾听一个人的记忆》。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_china_shenzhen_landslide_arrest" target="bbc-mirror">中国深圳滑坡事故11责任人被批捕</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_twletter_tv_debate" target="bbc-mirror">台湾来鸿：电视辩论能否翻转大选选情？</a>
 </h2>
 <p>总统大选第一场电视辩论结束，民调结果显示虽未翻转选情，但三党候选人在台上激烈交锋，台下仍余波荡漾，周末第二场电视辩论登场，又会对选情产生什么样的影响？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/12/151231_north_korea_state_funeral" target="bbc-mirror">朝鲜为金养建举行国葬  金正恩到场吊唁</a>
-</h2>
-<p>朝鲜劳动党为两天前逝世的统一战线部部长金养建举行国葬，最高领导人金正恩到场吊唁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
