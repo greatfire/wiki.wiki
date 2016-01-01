@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160101_gal_new_year_2016_celebration" target="bbc-mirror">图辑：世界各地以烟火与灯光迎接2016</a>
+</h2>
+<p>世界各地陆续迎来2016年的到来，伦敦、柏林、莫斯科等多座著名城市以烟花汇演迎接新年到来，另一些城市也以类似方式庆祝。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_munich_terror_threat" target="bbc-mirror">德国慕尼黑遭遇恐袭威胁 部分火车站关闭</a>
 </h2>
 <p>慕尼黑官方的Facebook帐号称，收到了较为确切的信息表明有人在新年夜策划袭击，但官方声明没有给出更多细节。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_china_second_carrier" target="bbc-mirror">中国证实正建造第二艘航空母舰</a>
 </h2>
 <p>中国国防部证实已经开始建造第二艘航空母舰的设计和建造工作。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_twletter_tv_debate" target="bbc-mirror">台湾来鸿：电视辩论能否翻转大选选情？</a>
-</h2>
-<p>总统大选第一场电视辩论结束，民调结果显示虽未翻转选情，但三党候选人在台上激烈交锋，台下仍余波荡漾，周末第二场电视辩论登场，又会对选情产生什么样的影响？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
