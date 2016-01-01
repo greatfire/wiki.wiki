@@ -365,7 +365,7 @@ rechts
 慕尼黑警察局长安德列（Hubertus Andrä）表示，与周四到周五夜间相比，目前的情况已有所缓和。慕尼黑警方此次共派出550人执勤。</div>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWhT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑接获恐袭警告 跨年夜封锁两大车站</a>
 </h2>
@@ -397,7 +397,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWdu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：华盛顿计划对德黑兰实施新制裁</a>
 </h2>
