@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HWmn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">12月中国官方经济指数“双回升”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国国家统计局周五（1月1日）公布的2015年12月中国制造业采购经理指数（PMI）为49.7%，虽然较11月高出0.1个百分点，但这已经是该指数连续5个月低于50%。</p>
+<p>
+采购经理指数（PMI）涵盖了企业采购、生产、流通等各个环节。PMI通常以50%作为经济强弱的分界点。PMI高于50%时，反映制造业经济扩张；低于50%，则反映制造业经济收缩。</p>
+<p>
+中国国家统计局公布的数据显示，从分类指数看，在构成制造业PMI的5个分类指数中，生产指数、新订单指数和供应商配送时间指数高于临界点，从业人员指数和原材料库存指数低于临界点。新订单指数为50.2%，比上月上升0.4个百分点，重回临界点上方，表明制造业市场需求回升。</p>
+<p>
+中国制造业在内需市场和对外出口两方面都明显感觉到需求减少，而且连续数年来该行业不得不持续面对景气减弱的局面。</p>
+<p>
+出口订单量连续15个月呈现萎缩。不过从指数来看，12月新出口订单为47.5%，高出11月一个百分点。</p>
+<p>
+尽管如此，经济学家们认为现在并无迹象显示，中国经济会像国际投资者所担心的进一步恶化。</p>
+<p>
+12月底结束的中国中央经济工作会议提出，明年的主要任务"去产能、去库存、去杠杆、降成本、补短板"；积极的财政政策要加大力度，阶段性提高财政赤字率；稳健的货币政策要灵活适度，为结构性改革营造适宜的货币金融环境。</p>
+<p>
+中国央行估测，2015年中国经济的增幅约实现6.9%。即便如此，这也是25年来中国经济增速最慢的一年。2014年，中国经济GDP增长为7.3%。中国央行在一份报告中指出，2016年的经济增速可能会降至6.8%。</p>
+<p>
+不过一些观察人士认为，中国官方公布的经济增长数据中包含大量水分，实际增长水平远低于官方数据。</p>
+<p>
+中国国家统计局周五同时也公布了去年12月中国非制造业商务活动指数。去年12月该指数为54.4%，比上月增长0.8个百分点，连续两个月上升，为2015年以来的最高点。这一数据也减缓了人们对2015年中国经济可能出现硬着陆的担忧。</p>
+<p>
+路透社报道称，"虽然经济整体面临下行压力，但正处于结构转型调整期的中国经济亦不乏亮点：服务业总体走势稳中有进，消费需求持续释放、消费品制造业稳定增长，高技术和电子通信设备制造业保持扩张势头、产业升级持续推进，这些都为经济实现中长期增长奠定基础"。</p>
+<p>
+1月4日财新/Markit中国服务业PMI将得到公布。这一非官方的经济统计数值更偏向于统计中小型私营企业的经济状况。</p>
+<p>
+今年1月19日，中国国家统计局将公布去年第4季度以及2015年年度经济增长统计数据。</p>
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HWlE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2015年叙利亚内战死亡人数超过55000</a>
 </h2>
 <p>
@@ -839,61 +872,6 @@ rechts
 目前看来，柏林的严格保安措施与维也纳的示警并无直接关联，因为柏林警方早在12月22日便发布了相关安全措施。</p>
 <p>
 自巴黎发生恐怖袭击事件以来，德国的安全措施普遍比以往更为严格。例如警方在许多车站持自动步枪巡逻。联邦内政部不愿对维也纳发出的警告直接置评，只表示德国与奥地利伙伴维持密切联系并交换信息。一名发言人对德国之声表示："我们对当地安全措施的细节不予置评。"这名发言人还指出，德国与其他欧洲国家一样，都面临国际恐怖主义的威胁，因此必须严阵以对，德国安全当局将继续听取各种预警，依照当前情况调整安保措施。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HW9a?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国皇家莎士比亚剧团将首次访华</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国观众不久后将会欣赏到英国皇家莎士比亚剧团的多部莎翁著名剧作。皇家莎士比亚剧团是英国最著名艺术机构之一，而计划于2016年2月至3月的在华巡回演出也将迎来戏剧家莎士比亚逝世400周年的纪念。</p>
-<p>
-中国观众对莎翁戏剧并不陌生，在大学与中学里，莎士比亚戏剧以各种形式出现在课程内容里。在本次访问北京、上海和香港期间，该剧团将上演艺术指导多兰（Gregory Doran）导演的作品，其中包括《亨利四世》的第1、2、4集。以上三部作品在中国相对陌生，中国观众更熟悉如《罗密欧与朱丽叶》等浪漫戏剧。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E7%9B%9B%E8%B5%9E%E4%B8%AD%E8%8B%B1%E5%85%89%E6%98%8E%E6%9C%AA%E6%9D%A5/a-18794209" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平盛赞中英"光明未来"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国家主席习近平周二盛赞与英国紧密关系的"光明未来"。盛大的欢迎仪式后，习近平在英国议会发表演说。此次访问预期将签署超过460亿美元的协议。 (20.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%8B%89%E5%B0%94%E5%A4%AB%E8%B4%B9%E5%9B%A0%E6%96%AF%E8%A2%AB%E8%8E%8E%E7%BF%81%E7%81%B5%E9%AD%82%E9%99%84%E4%BD%93/a-14844680" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">拉尔夫·费因斯被莎翁“灵魂附体”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>柏林电影节向来关注文艺类和批判类的作品，成本高昂、明星扎堆的好莱坞类型大片往往不是这里的主角，今年也不例外。不过有一部同样星光熠熠的电影，也同样引起了人们的高度兴趣。
-(16.02.2011)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-莎士比亚早在19世纪末期便由传教士介绍到中国，但一直到20世纪早期其著作才出现了中译本，最开始时是以查尔斯和玛丽·兰姆（ Charles and Mary Lamb）编写的《莎士比亚戏剧集》的儿童读物形式同中国读者见面。上世纪30、40年代，中国学者、翻译家朱生豪将几乎所有莎士比亚的戏剧翻译成了汉语。但在后来的文革期间，莎翁作品被打入冷宫。</p>
-<p>
-<b>让不同的文化相互靠近</b></p>
-<p>
-多兰导演在皇家莎士比亚剧团的网页上发布声明认为，相互讲述故事可以让两国文化彼此接近。他还指出两国戏剧传统中的相似之处。他说，"中国丰富的戏剧遗产也有着莎士比亚作品的史诗般规模、复杂的内涵以及普世性。中国在其国家教育大纲中要求年轻人学习莎士比亚戏剧。"该网页还透露，2014年英中双边投资会议召开期间，也宣布了皇家莎士比亚剧团计划访华的事宜，但具体行程目前刚刚公布。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18951514/17582548" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17582548_401,00.jpg" alt="William Shakespeare - China" title="莎士比亚的哈姆雷特在香港上演（2014）"></a>
-<p>莎士比亚的哈姆雷特在香港上演（2014）</p>
-</div> <p>
-英国皇家莎士比亚剧团位于沙翁的出生地埃文河畔斯特拉特福（Stratford-on-Avon），该团将中国之行当成一次同中国在文化艺术和教育领域进行广泛交流的机会。本次行程当中，中方还将介绍莎士比亚中译本的最新成就，双方将探讨中国古典戏曲翻译成英文的可能性。</p>
-<p>
-2014年中国国家主席习近平访问英国期间，双方签署了超过300亿英镑的贸易协定，而莎士比亚剧团访华的消息也是那时公布的。不过，习近平对英国的访问并非没有争议。一些人权活动家谴责伦敦政府只热衷于来自中国的大笔投资，而对中国糟糕的人权记录视若无睹。</p>
 
 </p>
 <p>
