@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160101_queen_engagements" target="bbc-mirror">英国女王去年全年参加341次公务活动</a>
+</h2>
+<p>2015年对于女王的丈夫爱丁堡公爵来说也是繁忙的一年，尽管他已94岁，但仍在过去一年参加了250次公务活动。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_germany_meinkampf" target="bbc-mirror">希特勒《我的奋斗》德文版版权到期失效</a>
 </h2>
 <p>阿道夫·希特勒的纳粹宣言《我的奋斗》德文版版权周五（1月1日）到期失效，该书将在二战70年后首次获准发行。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_munich_terror_threat" target="bbc-mirror">德国警方为疏散火车站人群决定辩护</a>
 </h2>
 <p>德国官员说，他们在新年夜疏散两个大型火车站人群的决定是正确的，因为他们确实获得了“伊斯兰国”（IS）可能袭击的情报。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_munich_terror_threat" target="bbc-mirror">德国慕尼黑因IS袭击威胁疏散火车站人群</a>
-</h2>
-<p>德国巴伐利亚内政部长称，收到相关信息表明伊斯兰国（IS）的自杀炸弹袭击的威胁，可能指向慕尼黑的主车站或巴盛车站，警方在两座主要火车站采取了疏散措施。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
