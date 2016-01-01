@@ -21,7 +21,7 @@
 </h2>
 <p>现任首相卡梅伦称，对英国来讲，2016年将是一个“颠覆时刻”（game-changer）。工党新领袖科尔宾则表示将挑战现任政府的紧缩政策。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_munich_terror_threat" target="bbc-mirror">德国慕尼黑遭遇恐袭威胁 部分火车站关闭</a>
 </h2>
