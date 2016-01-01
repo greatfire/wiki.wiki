@@ -17,6 +17,65 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HWlE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2015年叙利亚内战死亡人数超过55000</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据"叙利亚人权观察"周四（12月31日）发布的消息，去年一年里，叙利亚内战造成超过55000人死亡，其中近21000人为平民。该组织称，平民当中还包括2574名儿童。该组织从叙利亚国内人权活动分子那里获取信息。死亡总数里也包括所谓"伊斯兰国 "的恐怖武装民兵以及"基地"组织的分支"叙利亚胜利阵线"（al-Nusra Front）的成员。支持政府一方的死亡人数17686也在其中，包括8800名政府军士兵和超过7000名的支持政府的武装民兵，以及378名来自黎巴嫩的真主党民兵。此外，该统计数字中还包括1214名为阿萨德政府而战死的外籍人士，他们来自伊拉克、伊朗、阿富汗。该组织还说，另外274人的死者身份无法查明。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E4%BF%84%E7%BD%97%E6%96%AF%E7%A9%BA%E8%A2%AD%E6%89%93%E6%AD%BB%E6%95%B0%E7%99%BE%E5%90%8D%E5%8F%99%E5%88%A9%E4%BA%9A%E5%B9%B3%E6%B0%91/a-18950892" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国：俄罗斯空袭打死数百名叙利亚平民</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>继国际人权组织之后，美国政府也出面指责俄罗斯对叙利亚发动的空袭行动伤及大量平民。美国务卿克里与俄外长已经就此通过电话。 (30.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%99%E5%88%A9%E4%BA%9A%E5%8F%8D%E5%8F%9B%E6%AD%A6%E8%A3%85%E5%81%9C%E6%AD%A2%E6%92%A4%E7%A6%BB%E5%A4%A7%E9%A9%AC%E5%A3%AB%E9%9D%A9/a-18943606" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙利亚反叛武装停止撤离大马士革</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>叙利亚政府与叛军通过谈判达成停火协议，允许叛军撤离被其占领的首都大马士革的多个地区。但是一场导致叛军领袖死亡的空袭，使协议的落实受到威胁。
+(26.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%99%E5%88%A9%E4%BA%9A%E5%8F%9B%E5%86%9B%E9%A2%86%E8%A2%96%E5%9C%A8%E7%A9%BA%E8%A2%AD%E4%B8%AD%E4%B8%A7%E7%94%9F/a-18942686" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙利亚叛军领袖在空袭中丧生</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>叙利亚强大反叛武装“伊斯兰军”的领袖阿罗什在周五的一场空袭中丧生。目前尚不清楚，是俄罗斯还是阿萨德政权发动的空袭。 (25.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B8%AD%E5%9B%BD%E5%9C%A8%E5%8F%99%E5%88%A9%E4%BA%9A%E6%89%AE%E6%BC%94%E6%80%8E%E6%A0%B7%E8%A7%92%E8%89%B2/a-18940647" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：中国在叙利亚扮演怎样角色？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>持续五年的叙利亚内战如何解决？中国在其中又扮演怎样的角色？德国之声专访中国社科院中东问题专家殷罡。 (24.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+叙利亚危机爆发于2011年3月，最开始时，人们举行了和平的反政府示威游行。但不久后，反政府示威演变成全面内战，联合国估计，叙利亚内战迄今为止已造成25万人丧生。</p>
+<p>
+目前，该国大片领土处在"伊斯兰国"的控制之下。本周四，"伊斯兰国"声称为一个造成18人死亡的袭击事件负责。"叙利亚人权观察"说，这一袭击发生在由库尔德人控制的叙利亚领土上，该地靠近土耳其边境。"伊斯兰国"在一个由其支持者在网上发布的声明中称，他们的武装人员将炸弹裹在腰间，在叙利亚哈塞克省（ al-Hassakeh）的卡米什利市（Qamishli）接连完成了多个旨在袭击基督教民兵人群的行动。他们自称，袭击炸死近30人，100人受伤。但"叙利亚人权观察"则表示，两次在餐馆发生的爆炸造成至少18人死亡，30人受伤，爆炸地点在卡米什利市主要是基督徒居住的瓦斯塔区（al-Wasta）。</p>
+<p>
+哈塞克省的大部分居民是库尔德人。近来数月里，该省已多次成为"伊斯兰国"袭击的目标。就在12月12日，该省的塔勒·塔梅尔市（Tal Tamer）接连受到3次袭击，至少26人死亡。</p>
+<p>
+上周，得到美国支持的库尔德与阿拉伯武装力量在叙利亚北部从"伊斯兰国"手中重新夺回了一处具有战略意义的大坝。而在叙利亚北部同"基地"分支的战斗中，库尔德人也发挥重要作用。</p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HWkw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">金正恩2016新年贺词强调经济建设</a>
 </h2>
 <p>
@@ -835,42 +894,6 @@ rechts
 英国皇家莎士比亚剧团位于沙翁的出生地埃文河畔斯特拉特福（Stratford-on-Avon），该团将中国之行当成一次同中国在文化艺术和教育领域进行广泛交流的机会。本次行程当中，中方还将介绍莎士比亚中译本的最新成就，双方将探讨中国古典戏曲翻译成英文的可能性。</p>
 <p>
 2014年中国国家主席习近平访问英国期间，双方签署了超过300亿英镑的贸易协定，而莎士比亚剧团访华的消息也是那时公布的。不过，习近平对英国的访问并非没有争议。一些人权活动家谴责伦敦政府只热衷于来自中国的大笔投资，而对中国糟糕的人权记录视若无睹。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HWAL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">调查称“东方之星”因罕见强风暴雨翻沉</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）2015年6月1日发生在长江大马洲水道的"东方之星"客轮翻沉事件共造成442人死亡，仅12人生还。当时"东方之星"客轮正举办由南京前往重庆的10日游行程，船上载有许多年长游客。</p>
-<p>
-中国官方媒体新华社周三报道称，中国国务院近日批复了"东方之星"号客轮翻沉事件调查报告，认定该艘客轮翻沉是"一起由突发罕见的强对流天气-飑线伴有下击暴流-带来的强风暴雨袭击导致的特别重大灾难性事件"。</p>
-<p>
-这项结论与官方初步调查结果相同。此前的调查指出，"东方之星"是因为强风而翻沉，但乘客家属质疑船公司为何冒着恶劣天候继续航行。</p>
-<p>
-新华社引述调查结果指出，"东方之星"号客轮的抗风压倾覆能力虽然符合规范要求，但不足以抵抗所遭遇的极端恶劣天气。</p>
-
-<p>
-调查组还查出重庆东方轮船公司、重庆市有关管理部门及地方党委政府、交通运输部长江航务管理局和长江海事局及下属海事机构在日常管理和监督检查中存在问题。调查报告建议对在日常管理和监督检查中存在问题负有责任的43名有关人员给与党纪、政纪处分，包括企业7人，行业管理部门、地方党委政府及有关部门36人，其中，副省级干部1人，厅局级干部8人，县处级干部14人。重庆市政府将按照有关规定对重庆东方轮船公司进行停业整顿。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18951561/18493536" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18493536_401,00.jpg" alt="China Schiffsuntergang auf dem Jangtse-Fluss" title="东方之星客轮翻沉事件共造成442人死亡，仅12人生还"></a>
-<p>"东方之星"客轮翻沉事件共造成442人死亡，仅12人生还</p>
-</div> 
-<p>
-企业的7名相关人员包括船长张顺文以及在事件中死亡的当班大副刘先禄。调查指出，两人对恶劣天气及其风险认知不足，在紧急状态下应对不利，鉴于刘先禄在事件中死亡，建议免于处理，而对船长张顺文则建议给予吊销船长适任证书、解除劳动合同处分，并交由司法机关进一步调查张顺文是否涉嫌犯罪。</p>
-<p>
-张顺文在获救上岸后已经遭到逮捕，调查人员随后对其冒风航行而不停锚的决定展开调查。此前海运部门有记录曝光，"东方之星"在两年前曾经违反安全条例被调查。</p>
-<p>
-由于"东方之星"被指曾擅自对船只结构进行变更，一名死者家属因此对船只改造后的安全性提出质疑。"如果你归咎于气候不佳，为何另外两艘同时航行的船只没有出事？"该名死者家属质问："我们不是专家，但这份专家提出的报告是否就是事实？"</p>
-<p>
-她以2014年跨年夜上海外滩的踩踏事件、天津化工厂爆炸案以及近期的深圳滑坡事故为例称："如果不面对事实，不承认其中存在管理问题，此类事件将不断重演。"</p>
 
 </p>
 <p>
