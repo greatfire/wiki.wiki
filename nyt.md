@@ -86,7 +86,7 @@
 </h2>
 <p>对中国人来说，这是迷茫与等待的一年：商人等待，不知经济何时回暖；官员等待，不知下一个落马的会是谁；普通居民等待，等待浓重的雾霾来了又去。未来路在何方？                Feng Li/Getty Images                上周，在北京天安门广场，一名卫兵戴上口罩，抵御严重的污染。                                    Pool photo by Hoang Dinh Ham                    中国国家主席习近平的议程大刀阔斧而又自相矛盾，想通过重建共产党和儒家传统、增进中央集权来推动中国走向未来。       ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151230/c30db-deutsche/" target="nyt-mirror">外资银行持续撤资：德银出售华夏银行股份</a>
 </h2>
