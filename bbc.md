@@ -51,7 +51,7 @@
 </h2>
 <p>曾经出任过台湾文化部长的著名作家龙应台1月6日将在北京主持演讲，演讲的主题是《倾听一个人的记忆》。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_china_shenzhen_landslide_arrest" target="bbc-mirror">中国深圳滑坡事故11责任人被批捕</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>台湾媒体人周玉蔻指控总统马英九收受顶新集团2亿台币政治献金案判决出炉，周玉蔻获不起诉，而马将会再上诉。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/12/151231_rfa_hoshur_brothers-freed" target="bbc-mirror">中国释放自由亚洲电台新疆记者的两兄弟</a>
 </h2>
