@@ -39,7 +39,7 @@
 </h2>
 <p>慕尼黑官方的Facebook帐号称，收到了较为确切的信息表明有人在新年夜策划袭击，但官方声明没有给出更多细节。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/12/151231_picturegallery_newyear2016" target="bbc-mirror">2016年新年：世界各地开始分别庆祝</a>
 </h2>
@@ -131,9 +131,9 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/12/151231_cr_country_network" target="bbc-mirror">点评中国：“国家网络主权”和权力的任性</a>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160101_vid_china_one_child_policy_ends" target="bbc-mirror">二孩政策是否有效？</a>
 </h2>
-<p>为什么“国家网络主权”成为引起纷争的那个苹果？</p>
+<p>从今天（1月1日）起，中国夫妇将获允许育有两个孩子，结束了中国执行了将近40年的一孩政策。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
