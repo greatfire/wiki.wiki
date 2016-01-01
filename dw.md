@@ -17,6 +17,46 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HWz7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">喀布尔著名餐馆元旦遭塔利班袭击</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）阿富汗内政部一位发言人周五（1月1日）晚上公布消息说，阿富汗首都喀布尔一家经常有外国人和国内精英人士光顾的餐馆受到
+<a href="http://dw.com/zh/%E5%96%80%E5%B8%83%E5%B0%94%E6%9C%BA%E5%9C%BA%E5%8F%91%E7%94%9F%E6%B1%BD%E8%BD%A6%E7%82%B8%E5%BC%B9%E8%A2%AD%E5%87%BB%E4%BA%8B%E4%BB%B6/a-18944671">塔利班袭击</a>
+，至少造成1人死亡，11人受伤。阿富汗警方高级官员穆罕默德·贾瓦德（ Mohammad Dschawed）说，他们已经逮捕了一名身穿炸弹背心，携带卡拉什尼科夫步枪以及子弹和手榴弹的袭击者。除他之外是否还有更多袭击者，目前尚不清楚。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18954709/18912801" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18912801_404,00.jpg" alt="Afghanistan Explosion in Kabul " title="阿富汗塔利班最近制造一系列爆炸袭击案"></a>
+<p>阿富汗塔利班最近制造一系列爆炸袭击案</p>
+</div>
+<p>贾瓦德说，警方对餐馆所在的大楼进行了搜查。位于喀布尔泰马尼（Taimani）城区的"花园"（Le Jardin）餐馆老板是总统府的礼仪总管。该餐馆的门都是钢铁结构，并设有多道安全门，被认为是安全防御最严和允许外国人光顾的为数不多的餐馆之一。2年前的2014年1月，附近的一个同样颇受外国人欢迎的名为"小酒馆"（La Taverna）的餐馆受到塔利班袭击，导致20人丧生。</p>
+<p>
+阿富汗塔利班承认制造了此次袭击事件，并在推特发布短消息说，他们袭击了一家有"外国入侵者"的餐馆。该餐馆设在一家规模不大，有许多外国人下榻的旅馆内。塔利班的一位发言人公布消息称，他们中有许多人被打死。塔利班常常高报死亡数字。</p>
+<p>
+据事发地区的居民称，在当地时间17点左右听到巨大爆炸声。旁边一条街道建筑的玻璃被震碎。据阿富汗托罗（Tolo TV）电视台报道，邻近建筑被损坏，受伤者被送往医院抢救。</p>
+<p>
+喀布尔泰马尼区是外国非政府组织、媒体和公司员工聚居的一个城区。该地带有多家餐馆，是一个深受欢迎的区域。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18954709/18913413" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18913413_404,00.jpg" alt="Afghanistan Kabul Taliban-Angriff auf Botschaftsviertel - Sicherheitskräfte" title="西班牙驻喀布尔大使馆受到塔利班袭击"></a>
+<p>西班牙驻喀布尔大使馆受到塔利班袭击</p>
+</div> <p>
+在过去的几周时间里，阿富汗已经发生一系列爆炸袭击事件。12月9日，11名塔利班武装分子袭击了该国第二大机场坎大哈机场的军用机场区域，导致
+<a href="http://dw.com/zh/%E5%9D%8E%E5%A4%A7%E5%93%88%E6%9C%BA%E5%9C%BA%E9%81%AD%E8%87%AA%E6%9D%80%E5%BC%8F%E8%A2%AD%E5%87%BB-50%E4%BA%BA%E6%AD%BB%E4%BA%A1/a-18909702">50名阿富汗士兵和平民百姓丧生</a>
+。3天之后，又有4名塔利班武装分子袭击了西班牙驻喀布尔大使馆，造成4名阿富汗人和2名西班牙士兵遇难。就在几天前，位于喀布尔机场附近的美国训练营地发生汽车炸弹袭击，造成1人死亡，超过30名平民百姓受伤，其中包括20名儿童。</p>
+<p>
+此外，塔利班一直在阿富汗南部重要省份赫尔曼德省的多个地区同阿富汗安全部队和国际特种部队展开争夺战。虽然有些战斗已经持续6个月，仍然没有击退反叛武装的攻击。</p>
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HWvm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国不惜重金购买德国高科技</a>
 </h2>
 <p>
@@ -90,7 +130,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWqE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">遭中国官方驱逐的法国女记者抵达巴黎</a>
 </h2>
@@ -238,7 +278,7 @@ rechts
 上周，得到美国支持的库尔德与阿拉伯武装力量在叙利亚北部从"伊斯兰国"手中重新夺回了一处具有战略意义的大坝。而在叙利亚北部同"基地"分支的战斗中，库尔德人也发挥重要作用。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWkw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">金正恩2016新年贺词强调经济建设</a>
 </h2>
@@ -757,31 +797,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HWLO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马明年4月访德示好</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）白宫周三（12月30日）宣布，美国总统奥巴马将于2016年4月底访问德国，与德国总理默克尔举行会谈，并将参加汉诺威工业博览会。</p>
-<p>
-白宫表示，该博览会是德国一件大事，每年吸引约20万人参加。</p>
-<p>
-"这将是首次在任总统参加（该博览会），将为展示美国的创新能力和创造力提供一个特别的机会，突显美国作为主要投资目的国的地位"，白宫在声明中说。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18952246/18503076" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18503076_401,00.jpg" alt="G7 Gipfel Schloss Elmau Merkel Obama" title="今年在德国埃尔毛宫举行的七国集团峰会上的奥巴马与默克尔"></a>
-<p>今年在德国埃尔毛宫举行的七国集团峰会上的奥巴马与默克尔</p>
-</div> <p>
-此行中，奥巴马也将讨论，如何进一步推进美欧在跨大西洋贸易与投资伙伴协议（TTIP）上的对话。</p>
-<p>
-德国是美国在世界上的主要盟友，奥巴马本人与默克尔也比较亲密。这位美国总统的第二个总统任期将在2016年结束，因此此行被看作是一个善意姿态。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
