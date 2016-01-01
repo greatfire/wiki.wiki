@@ -21,7 +21,7 @@
 </h2>
 <p>12月中国制造业PMI为49.7%，比上月提高0.1个百分点，但仍位于临界点以下。非制造业PMI指数为54.4%，比上月上升0.8个百分点，为2015年以来的最高点。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160101_china_guofeixiong_wife_letter" target="bbc-mirror">郭飞雄妻子公开信呼吁重申郭案</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>现任首相卡梅伦称，对英国来讲，2016年将是一个“颠覆时刻”（game-changer）。工党新领袖科尔宾则表示将挑战现任政府的紧缩政策。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160101_gal_new_year_2016_celebration" target="bbc-mirror">图辑：世界各地以烟火与灯光迎接2016</a>
 </h2>
