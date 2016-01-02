@@ -68,7 +68,7 @@
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HW97?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民站纪实：逃亡的终点 新生的序幕</a>
 </h2>
@@ -154,7 +154,7 @@ Tanja她说，起初接收回来的衣物，只有三大包，如今御寒衣物
 话未说毕，帐篷内的志愿者叫着Zabihullah的名字，意味他是时候要离开中转站，转到其他难民营生活。看着他们步上旅游大巴，再慢慢驶离中转站，志愿者这天的工作已经完成。不过，即使受到热情温暖的欢迎，下一步要待在难民营多久丶最终能否留在德国，他们未来会面对什么遭遇还是未知之数。对一众难民来说，抵达德国只是另一端漫长过程的序幕。</p>
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWzz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：紧急封锁慕尼黑火车站的背后</a>
 </h2>
@@ -298,7 +298,7 @@ Tanja她说，起初接收回来的衣物，只有三大包，如今御寒衣物
 目前慕尼黑各火车站的运营已经基本恢复正常。慕尼黑警察局长安德列（Hubertus Andrä）表示，目前他对这座巴伐利亚州首府危险局势的评估又回到了发出安全警报之前的水平。尽管如此，警方还是比平时增派了大约100人的警力进行安全巡逻。在跨年夜里，慕尼黑警察局紧急额外调遣了550名的警力。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWz7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">喀布尔著名餐馆元旦遭塔利班袭击</a>
 </h2>
