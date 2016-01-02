@@ -27,7 +27,7 @@
 </h2>
 <p>2015年对于女王的丈夫爱丁堡公爵来说也是繁忙的一年，尽管他已94岁，但仍在过去一年参加了250次公务活动。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_germany_meinkampf" target="bbc-mirror">希特勒《我的奋斗》德文版版权到期失效</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>参加活动的许多表演队来自美国，美国和其他一些国家的电视台对活动做了现场直播。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_afghanistan_kabul_attack" target="bbc-mirror">喀布尔一家法式餐厅受自杀汽车炸弹攻击</a>
 </h2>
