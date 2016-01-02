@@ -21,7 +21,7 @@
 </h2>
 <p>尽管公众抱怨服务差、拥挤、不准时，英国铁路、地铁票新年仍然平均涨价1.1%。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160102_taiwan_tvdebate_polls" target="bbc-mirror">观察：电视辩论对台湾总统选情的影响</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>台湾总统大选候选人的第二场电视辩论会于2016年1月2日举行，三位候选人均利用这一机会就台湾内政议题向选民介绍各自的施政纲领。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160102_taiwan_2nd_presidential_debate" target="bbc-mirror">观察：台湾总统候选人再辩论 内政成焦点</a>
 </h2>
