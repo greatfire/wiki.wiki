@@ -51,7 +51,7 @@
 </h2>
 <p>马英九在题为“八年兴革，台湾升格”的新年致辞中谈及两岸关系，称他对两岸关系改善“俯仰无愧，建立了和平大桥，跨越海峡鸿沟”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_israel_tel-aviv_shooting" target="bbc-mirror">以色列警方称已有2人死于特拉维夫枪击案</a>
 </h2>
