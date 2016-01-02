@@ -45,7 +45,7 @@
 </h2>
 <p>据调查士兵虐囚的组织负责人指，曾出征伊拉克的部分英军老兵可能会被控以战争罪。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_gunmen_attack_india_air_force_base" target="bbc-mirror">印度空军基地遭遇枪手袭击</a>
 </h2>
