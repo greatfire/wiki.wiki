@@ -21,7 +21,7 @@
 </h2>
 <p>法国一名地方检控官说，元旦在法国南部一个清真寺外驾车撞击站岗的士兵的男子和恐怖组织并没有关系。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_saudi_executions" target="bbc-mirror">沙特阿拉伯处死反政府什叶派教士</a>
 </h2>
