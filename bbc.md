@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_gunmen_attack_india_air_force_base" target="bbc-mirror">印度空军基地遭遇枪手袭击</a>
+</h2>
+<p>印度旁遮普邦城市帕坦科特的空军基地在清晨前受到枪手袭击，两名枪手在枪战中身亡。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_usa_obama_gun_control" target="bbc-mirror">美国总统奥巴马将以行政手段实施枪械管制</a>
 </h2>
 <p>美国总统奥巴马表示，由于国会未能采取行动，他将单方面以行政手段应对枪械暴力问题。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_uk_party_leaders_new_year_message" target="bbc-mirror">英国三大政党领袖新年致辞针锋相对</a>
 </h2>
 <p>现任首相卡梅伦称，对英国来讲，2016年将是一个“颠覆时刻”（game-changer）。工党新领袖科尔宾则表示将挑战现任政府的紧缩政策。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160101_gal_new_year_2016_celebration" target="bbc-mirror">图辑：世界各地以烟火与灯光迎接2016</a>
-</h2>
-<p>世界各地陆续迎来2016年的到来，伦敦、柏林、莫斯科等多座著名城市以烟花汇演迎接新年到来，另一些城市也以类似方式庆祝。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
