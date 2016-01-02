@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160102_taiwan_tv_debate" target="bbc-mirror">台湾总统候选人辩论各自阐述政纲为主</a>
+</h2>
+<p>台湾总统大选候选人的第二场电视辩论会于2016年1月2日举行，三位候选人均利用这一机会就台湾内政议题向选民介绍各自的施政纲领。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160102_taiwan_2nd_presidential_debate" target="bbc-mirror">观察：台湾总统候选人再辩论 内政成焦点</a>
 </h2>
 <p>在台湾2016总统候选人最后一次电视辩论当中，基本工资、美国猪肉进口、贿选以及改革成为三位候选人的争论焦点。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160101_xinjiang_zhangchunxian_religion" target="bbc-mirror">张春贤：新疆“宗教极端氛围明显淡化”</a>
 </h2>
 <p>中共负责新疆事务的张春贤说，新疆去年的极端气氛已经大幅度淡化；社会持续保持稳定。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160101_china_pmi_dec" target="bbc-mirror">中国12月官方制造业PMI微升</a>
-</h2>
-<p>12月中国制造业PMI为49.7%，比上月提高0.1个百分点，但仍位于临界点以下。非制造业PMI指数为54.4%，比上月上升0.8个百分点，为2015年以来的最高点。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
