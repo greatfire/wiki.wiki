@@ -21,13 +21,13 @@
 </h2>
 <p>印度旁遮普邦城市帕坦科特的空军基地在清晨前受到枪手袭击，两名枪手在枪战中身亡。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_gunmen_attack_india_air_force_base" target="bbc-mirror">印度空军基地遭遇枪手袭击 至少六人死</a>
 </h2>
 <p>印度旁遮普邦城市帕坦科特的空军基地在清晨前受到枪手袭击，至少有六人身亡。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_usa_obama_gun_control" target="bbc-mirror">美国总统奥巴马将以行政手段实施枪械管制</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>所谓的“伊斯兰国”的武装在政府军占领拉马迪几天后，向该市附近的伊拉克军事基地发动反攻。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160101_queen_engagements" target="bbc-mirror">英国女王去年全年参加341次公务活动</a>
 </h2>
