@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160102_hongkong_bookstore_disappearance_government_response" target="bbc-mirror">香港书店股东失踪：政务司司长称警方已在调查</a>
+</h2>
+<p>香港铜锣湾书店第五名工作人员李波周三（12月30日）于香港境内失踪，政务司司长林郑月娥回应事件。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160102_uk_iraq_veterans_prosecution" target="bbc-mirror">对伊战争历史控诉：部分英国老兵“或面临检控”</a>
 </h2>
 <p>据调查士兵虐囚的组织负责人指，曾出征伊拉克的部分英军老兵可能会被控以战争罪。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160101_uk_archbishop_new_year_message" target="bbc-mirror">坎特伯雷大主教新年致辞将聚焦难民问题</a>
 </h2>
 <p>坎特伯雷大主教（Archbishop of Canterbury）将会在新年日致辞中呼吁人们用“爱的殷勤”征服“仇恨和极端”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160101_china_guofeixiong_wife_letter" target="bbc-mirror">郭飞雄妻子公开信呼吁重申郭案</a>
-</h2>
-<p>郭飞雄妻子张青元旦日向中国国家领导人发表公开信，指控郭飞雄一案违反法律程序，要求彻查该案法官刑官行为并无罪释放郭飞雄。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
