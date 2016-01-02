@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_iran_saudi_protest" target="bbc-mirror">中东各地爆发反沙特处死什叶派教士抗议</a>
+</h2>
+<p>沙特政府宣布处死知名什叶派教士尼姆尔，引发中东什叶派地区大规模抗议浪潮。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160102_uk_rail_fare_increase" target="bbc-mirror">英国车票新年涨价 公众怨声载道</a>
 </h2>
 <p>尽管公众抱怨服务差、拥挤、不准时，英国铁路、地铁票新年仍然平均涨价1.1%。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160102_taiwan_tvdebate_polls" target="bbc-mirror">观察：电视辩论对台湾总统选情的影响</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>台湾总统大选候选人的第二场电视辩论会于2016年1月2日举行，三位候选人均利用这一机会就台湾内政议题向选民介绍各自的施政纲领。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160102_taiwan_2nd_presidential_debate" target="bbc-mirror">观察：台湾总统候选人再辩论 内政成焦点</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_afghanistan_kabul_attack" target="bbc-mirror">喀布尔一家法式餐厅受自杀汽车炸弹攻击</a>
 </h2>
 <p>阿富汗官员说，一名自杀式袭击者袭击了在首都喀布尔外国人常去的一家法国餐厅。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160101_tw_ma_ying-jeou_new_year_speech" target="bbc-mirror">马英九任内最后一次元旦公告强调两岸政绩</a>
-</h2>
-<p>马英九在题为“八年兴革，台湾升格”的新年致辞中谈及两岸关系，称他对两岸关系改善“俯仰无愧，建立了和平大桥，跨越海峡鸿沟”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
