@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160102_taiwan_tvdebate_polls" target="bbc-mirror">观察：电视辩论对台湾总统选情的影响</a>
+</h2>
+<p>台湾总统候选人电视政见发表会及辩论会已经落幕，台湾大选也进入最后两周冲刺期，究竟电视辩论会是否能左右台湾人民的选择？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_france_attack" target="bbc-mirror">法国清真寺外撞士兵者“非恐怖组织成员”</a>
 </h2>
 <p>法国一名地方检控官说，元旦在法国南部一个清真寺外驾车撞击站岗的士兵的男子和恐怖组织并没有关系。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>伦敦公共交通电子票卡“牡蛎卡”（Oyster cartd）周六（1月2日）出现技术故障，旅客得以免费乘车。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160102_uk_bbc_website_attack" target="bbc-mirror">“反伊斯兰国组织”宣称攻击BBC网站</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_india_delhi_pollution" target="bbc-mirror">应对污染 印度德里今起“单双号”限行</a>
 </h2>
 <p>应对污染，印度今起在首都德里试行私家车单双号行驶制度。这一试验将持续两周，于周一至周六早8点至晚8点间实行。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160101_china_missile_force" target="bbc-mirror">新闻焦点：新成立解放军火箭军背景有多厚</a>
-</h2>
-<p>中国解放军在2015年除夕正式推进中共中央军委主席习近平的军改，正式成立陆军领导机构、火箭军、战略支援部队。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
