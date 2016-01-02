@@ -39,7 +39,7 @@
 </h2>
 <p>阿道夫·希特勒的纳粹宣言《我的奋斗》德文版版权周五（1月1日）到期失效，该书将在二战70年后首次获准发行。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160101_london_new_year_parade" target="bbc-mirror">伦敦举行第30个一年一度庆祝新年游行</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>阿富汗官员说，一名自杀式袭击者袭击了在首都喀布尔外国人常去的一家法国餐厅。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160101_tw_ma_ying-jeou_new_year_speech" target="bbc-mirror">马英九任内最后一次元旦公告强调两岸政绩</a>
 </h2>
