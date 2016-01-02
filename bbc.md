@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160102_uk_iraq_veterans_prosecution" target="bbc-mirror">对伊战争历史控诉：部分英国老兵“或面临检控”</a>
+</h2>
+<p>据调查士兵虐囚的组织负责人指，曾出征伊拉克的部分英军老兵可能会被控以战争罪。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_gunmen_attack_india_air_force_base" target="bbc-mirror">印度空军基地遭遇枪手袭击</a>
 </h2>
 <p>印度旁遮普邦城市帕坦科特的空军基地在清晨前受到枪手袭击，两名枪手在枪战中身亡。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>美国总统奥巴马表示，由于国会未能采取行动，他将单方面以行政手段应对枪械暴力问题。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_iraq_is_ramadi" target="bbc-mirror">“伊斯兰国”反攻伊拉克拉马迪军事基地</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160101_china_guofeixiong_wife_letter" target="bbc-mirror">郭飞雄妻子公开信呼吁重申郭案</a>
-</h2>
-<p>郭飞雄妻子张青元旦日向中国国家领导人发表公开信，指控郭飞雄一案违反法律程序，要求彻查该案法官刑官行为并无罪释放郭飞雄。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160101_china_guofeixiong_wife_letter" target="bbc-mirror">郭飞雄妻子公开信呼吁重审郭案</a>
 </h2>
 <p>郭飞雄妻子张青元旦日向中国国家领导人发表公开信，指控郭飞雄一案违反法律程序，要求彻查该案法官刑官行为并无罪释放郭飞雄。</p>
 <p>
