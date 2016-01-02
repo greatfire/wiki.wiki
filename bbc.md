@@ -27,7 +27,7 @@
 </h2>
 <p>据调查士兵虐囚的组织负责人指，曾出征伊拉克的部分英军老兵可能会被控以战争罪。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_gunmen_attack_india_air_force_base" target="bbc-mirror">印度空军基地遭遇枪手袭击</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美国总统奥巴马表示，由于国会未能采取行动，他将单方面以行政手段应对枪械暴力问题。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_iraq_is_ramadi" target="bbc-mirror">“伊斯兰国”反攻伊拉克拉马迪军事基地</a>
 </h2>
