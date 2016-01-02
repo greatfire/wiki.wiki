@@ -63,7 +63,7 @@
 </h2>
 <p>应对污染，印度今起在首都德里试行私家车单双号行驶制度。这一试验将持续两周，于周一至周六早8点至晚8点间实行。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160101_china_missile_force" target="bbc-mirror">新闻焦点：新成立解放军火箭军背景有多厚</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>香港多个团体元旦日发起游行，抗议多项“大白象”基建工程、争取全民退休保障及要求行政长官梁振英下台。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_dubai_hotel_fire" target="bbc-mirror">迪拜大火：官方正在调查起火原因</a>
 </h2>
