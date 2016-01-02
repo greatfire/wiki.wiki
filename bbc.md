@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160102_taiwan_2nd_presidential_debate" target="bbc-mirror">观察：台湾总统候选人再辩论 内政成焦点</a>
+</h2>
+<p>在台湾2016总统候选人最后一次电视辩论当中，基本工资、美国猪肉进口、贿选以及改革成为三位候选人的争论焦点。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160102_hongkong_bookstore_disappearance_government_response" target="bbc-mirror">香港书店股东失踪：政务司司长称警方已在调查</a>
 </h2>
 <p>香港铜锣湾书店第五名工作人员李波周三（12月30日）于香港境内失踪，政务司司长林郑月娥回应事件。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160101_china_pmi_dec" target="bbc-mirror">中国12月官方制造业PMI微升</a>
 </h2>
 <p>12月中国制造业PMI为49.7%，比上月提高0.1个百分点，但仍位于临界点以下。非制造业PMI指数为54.4%，比上月上升0.8个百分点，为2015年以来的最高点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160101_uk_archbishop_new_year_message" target="bbc-mirror">坎特伯雷大主教新年致辞将聚焦难民问题</a>
-</h2>
-<p>坎特伯雷大主教（Archbishop of Canterbury）将会在新年日致辞中呼吁人们用“爱的殷勤”征服“仇恨和极端”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
