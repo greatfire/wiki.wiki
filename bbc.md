@@ -21,13 +21,13 @@
 </h2>
 <p>台湾总统候选人电视政见发表会及辩论会已经落幕，台湾大选也进入最后两周冲刺期，究竟电视辩论会是否能左右台湾人民的选择？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_france_attack" target="bbc-mirror">法国清真寺外撞士兵者“非恐怖组织成员”</a>
 </h2>
 <p>法国一名地方检控官说，元旦在法国南部一个清真寺外驾车撞击站岗的士兵的男子和恐怖组织并没有关系。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_saudi_executions" target="bbc-mirror">沙特阿拉伯处死反政府什叶派教士</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>香港铜锣湾书店第五名工作人员李波周三（12月30日）于香港境内失踪，政务司司长林郑月娥回应事件。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160102_uk_iraq_veterans_prosecution" target="bbc-mirror">对伊战争历史控诉：部分英国老兵“或面临检控”</a>
 </h2>
