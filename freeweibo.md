@@ -48,7 +48,7 @@
 </h2>
 <p>SPAM 哈哈哈哈哈哈<br><br>RE: 这个笑话我根本没有看懂！<br><img src="http://ww2.sinaimg.cn/large/006cxPuGgw1ezl74vfxdxj30u01hcjvs.jpg"></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3926879256297697" target="freeweibo-mirror">SPAM 哈哈，博大精深。 //@胥柏波:卧槽。。 //@丹…</a>
 </h2>
@@ -96,7 +96,7 @@
 </h2>
 <p>看实录，法庭连举证举在庭上都做不到。 //@陈有西:李庄案是检验最高法院、重庆市委有没有回到实事求是路线上来的一个标志。一切宣传口号都没有用。六年现实，乱象丛生。//@h88888888888888888：值得反思的是．．至今不能洗冤，当时配合薄王制造一系列冤案的那些人也无一公开悔过。说明权力依然至上。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3926736708522833" target="freeweibo-mirror">龙应台在《大江大海1949》写道：1945年日本兵败退出东北…</a>
 </h2>
