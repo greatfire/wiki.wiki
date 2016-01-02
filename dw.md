@@ -295,7 +295,7 @@ rechts
 她同时还表示，她还会继续撰写有关中国的文章。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWmZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港元旦游行 千人上街</a>
 </h2>
