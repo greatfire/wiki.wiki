@@ -21,7 +21,7 @@
 </h2>
 <p>沙特阿拉伯内政部表示，已经将47名死刑犯处死，其中包括知名什叶派教士尼姆尔。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160102_uk_oyster_card_glitch" target="bbc-mirror">伦敦“牡蛎卡”技术故障 旅客免费乘车</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>在台湾2016总统候选人最后一次电视辩论当中，基本工资、美国猪肉进口、贿选以及改革成为三位候选人的争论焦点。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160102_hongkong_bookstore_disappearance_government_response" target="bbc-mirror">香港书店股东失踪：政务司司长称警方已在调查</a>
 </h2>
