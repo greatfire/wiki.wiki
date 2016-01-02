@@ -46,7 +46,7 @@
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HX6l?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国军队改革纲领出炉 设立新机构</a>
 </h2>
@@ -354,7 +354,7 @@ Tanja她说，起初接收回来的衣物，只有三大包，如今御寒衣物
 话未说毕，帐篷内的志愿者叫着Zabihullah的名字，意味他是时候要离开中转站，转到其他难民营生活。看着他们步上旅游大巴，再慢慢驶离中转站，志愿者这天的工作已经完成。不过，即使受到热情温暖的欢迎，下一步要待在难民营多久丶最终能否留在德国，他们未来会面对什么遭遇还是未知之数。对一众难民来说，抵达德国只是另一端漫长过程的序幕。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWzz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：紧急封锁慕尼黑火车站的背后</a>
 </h2>
