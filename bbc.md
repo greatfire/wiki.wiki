@@ -51,7 +51,7 @@
 </h2>
 <p>阿道夫·希特勒的纳粹宣言《我的奋斗》德文版版权周五（1月1日）到期失效，该书将在二战70年后首次获准发行。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160101_london_new_year_parade" target="bbc-mirror">伦敦举行第30个一年一度庆祝新年游行</a>
 </h2>
