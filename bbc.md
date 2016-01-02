@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160102_uk_rail_fare_increase" target="bbc-mirror">英国车票新年涨价 公众怨声载道</a>
+</h2>
+<p>尽管公众抱怨服务差、拥挤、不准时，英国铁路、地铁票新年仍然平均涨价1.1%。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160102_taiwan_tvdebate_polls" target="bbc-mirror">观察：电视辩论对台湾总统选情的影响</a>
 </h2>
 <p>台湾总统候选人电视政见发表会及辩论会已经落幕，台湾大选也进入最后两周冲刺期，究竟电视辩论会是否能左右台湾人民的选择？</p>
@@ -28,6 +34,12 @@
 <p>法国一名地方检控官说，元旦在法国南部一个清真寺外驾车撞击站岗的士兵的男子和恐怖组织并没有关系。</p>
 <p>
 	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160102_uk_mobile_security" target="bbc-mirror">英情报首长：手机用户应多关注身边情况</a>
+</h2>
+<p>欧洲面临恐怖袭击威胁，英国前任情报首长对手机用户继续在公众场合闷头玩手机深感不安。</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_saudi_executions" target="bbc-mirror">沙特阿拉伯处死反政府什叶派教士</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160101_tw_ma_ying-jeou_new_year_speech" target="bbc-mirror">马英九任内最后一次元旦公告强调两岸政绩</a>
 </h2>
 <p>马英九在题为“八年兴革，台湾升格”的新年致辞中谈及两岸关系，称他对两岸关系改善“俯仰无愧，建立了和平大桥，跨越海峡鸿沟”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_israel_tel-aviv_shooting" target="bbc-mirror">以色列警方称已有2人死于特拉维夫枪击案</a>
-</h2>
-<p>以色列警方说，今天发生在特拉维夫市中心一间酒吧内的枪击案已经造成了至少2人死亡，5人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_india_delhi_pollution" target="bbc-mirror">应对污染 印度德里今起“单双号”限行</a>
-</h2>
-<p>应对污染，印度今起在首都德里试行私家车单双号行驶制度。这一试验将持续两周，于周一至周六早8点至晚8点间实行。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
