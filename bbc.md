@@ -51,7 +51,7 @@
 </h2>
 <p>台湾总统大选候选人的第二场电视辩论会于2016年1月2日举行，三位候选人均利用这一机会就台湾内政议题向选民介绍各自的施政纲领。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160102_taiwan_2nd_presidential_debate" target="bbc-mirror">观察：台湾总统候选人再辩论 内政成焦点</a>
 </h2>
