@@ -21,7 +21,7 @@
 </h2>
 <p>沙特阿拉伯内政部表示，已经将47名死刑犯处死，其中包括知名什叶派教士尼姆尔。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160102_uk_oyster_card_glitch" target="bbc-mirror">伦敦“牡蛎卡”技术故障 旅客免费乘车</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>在台湾2016总统候选人最后一次电视辩论当中，基本工资、美国猪肉进口、贿选以及改革成为三位候选人的争论焦点。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160102_hongkong_bookstore_disappearance_government_response" target="bbc-mirror">香港书店股东失踪：政务司司长称警方已在调查</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>印度旁遮普邦城市帕坦科特的空军基地在清晨前受到枪手袭击，两名枪手在枪战中身亡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_gunmen_attack_india_air_force_base" target="bbc-mirror">印度空军基地遭遇枪手袭击 至少六人死</a>
 </h2>
 <p>印度旁遮普邦城市帕坦科特的空军基地在清晨前受到枪手袭击，至少有六人身亡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_usa_obama_gun_control" target="bbc-mirror">美国总统奥巴马将以行政手段实施枪械管制</a>
 </h2>
