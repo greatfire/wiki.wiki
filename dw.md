@@ -151,7 +151,7 @@ rechts
 极端保守的沙特王室在该国执行严格的伊斯兰沙利亚法。其执行死刑人数之高经常受到国际人权组织的批评。即使是作为重要盟友的美国也对此颇有微词，但是鉴于沙特是重要的产油大国，所以一直回避对其实施制裁。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HX4R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欲在希腊建难民纪念碑 艾未未寻赞助商</a>
 </h2>
