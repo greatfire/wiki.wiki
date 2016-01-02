@@ -21,7 +21,7 @@
 </h2>
 <p>沙特政府宣布处死知名什叶派教士尼姆尔，引发中东什叶派地区大规模抗议浪潮。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160102_uk_rail_fare_increase" target="bbc-mirror">英国车票新年涨价 公众怨声载道</a>
 </h2>
