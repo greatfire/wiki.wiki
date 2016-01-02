@@ -311,7 +311,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HX4R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">预在希腊建难民纪念碑 艾未未寻赞助商</a>
 </h2>
@@ -351,7 +351,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HX3T?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马英九元旦文告 朝野隔空交火</a>
 </h2>
