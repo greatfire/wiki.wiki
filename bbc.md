@@ -21,7 +21,7 @@
 </h2>
 <p>所谓的“伊斯兰国”的武装在政府军占领拉马迪几天后，向该市附近的伊拉克军事基地发动反攻。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160101_queen_engagements" target="bbc-mirror">英国女王去年全年参加341次公务活动</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国解放军在2015年除夕正式推进中共中央军委主席习近平的军改，正式成立陆军领导机构、火箭军、战略支援部队。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_rwanda_election" target="bbc-mirror">卢旺达总统卡加梅将寻求第三次连任</a>
 </h2>
