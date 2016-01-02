@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_france_attack" target="bbc-mirror">法国清真寺外撞士兵者“非恐怖组织成员”</a>
+</h2>
+<p>法国一名地方检控官说，元旦在法国南部一个清真寺外驾车撞击站岗的士兵的男子和恐怖组织并没有关系。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_saudi_executions" target="bbc-mirror">沙特阿拉伯处死反政府什叶派教士</a>
 </h2>
 <p>沙特阿拉伯内政部表示，已经将47名死刑犯处死，其中包括知名什叶派教士尼姆尔。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160101_china_missile_force" target="bbc-mirror">新闻焦点：新成立解放军火箭军背景有多厚</a>
 </h2>
 <p>中国解放军在2015年除夕正式推进中共中央军委主席习近平的军改，正式成立陆军领导机构、火箭军、战略支援部队。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_rwanda_election" target="bbc-mirror">卢旺达总统卡加梅将寻求第三次连任</a>
-</h2>
-<p>卢旺达于去年12月18日就一项宪法修正案允许他寻求第三次连任总统举行公民投票。分析人士说，如果卡加梅成功连任，他的总统任期将持续到2034年。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
