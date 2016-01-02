@@ -155,7 +155,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HX92?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：与时间赛跑的奥巴马</a>
 </h2>
@@ -212,6 +212,37 @@ rechts
 </p>
 <p>
 	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HX58?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国对沙特处死什叶派神职人员表示深切关注</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国外交部一位官员周六对沙特处死什叶派神职人员尼姆尔表示深切关注。这位外交部官员重申，死刑是一种不人道的惩罚方式。柏林外交部的这位未透露姓名的官员还强调，对尼姆尔的死刑执行令德国对该地区不断加剧的紧张局势和分裂状况更加担忧。</p>
+<p>
+关于执行死刑的具体信息目前尚未公开，但是沙特官方媒体SPA 和国家电视台都一致报道，一共有47人在周六这一天内被行刑。据悉，这些死刑犯的罪名都是恐怖主义以及煽动暴力。</p>
+<p>
+沙特内政部已经证实，被执行死刑者中包括该国知名的什叶派神职人员尼姆尔（Sheikh Nimr al-Nimr）。2011年，他曾是该国东部什叶派反政府示威活动的领袖人物。他被指控不顺从王室统治。伊朗曾经向沙特警告不要对尼姆尔执行死刑，但是毫无成效。</p>
+<p>
+据利雅得方面公布的消息，其他被执行死刑的大多数是与2003年到2006年之间"基地组织"实施的恐怖袭击有关。</p>
+<p>
+据法新社报道，什叶派占多数的伊朗与逊尼派统治的沙特在争夺中东地区的领导权，德黑兰长期以来一直批评沙特对什叶派的打压和歧视。不过据沙特方面称，在这次被执行死刑的人当中也有多人来自逊尼派，他们都是因为参加恐怖组织和实施犯罪阴谋而被处死。除了一名埃及人和一名乍得人之外，所有这次被处死的都是沙特公民。</p>
+<p>
+<b>糟糕的人权纪录</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18955082/18950147" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18950147_404,00.jpg" alt="Saudi-Arabien König Salman bin Abdulaziz Al Saud" title="1年前登上王位的萨勒曼国王"></a>
+<p>1年前登上王位的萨勒曼国王</p>
+</div>
+<p>根据人权活动人士的统计，沙特阿拉伯2015年执行的死刑人数达到20年来的最高水平。人权组织大赦国际（AI）表示，从1月到11月，至少有151人在沙特被执行死刑。这一人数激增与国王萨勒曼的继位掌权时间相吻合。在去年1月底阿卜杜勒国王去世之后，萨勒曼继承王位。大赦国际批评沙特将死刑用作打压什叶派少数派的政治工具。</p>
+<p>
+极端保守的沙特王室在该国执行严格的伊斯兰沙利亚法。其执行死刑人数之高经常受到国际人权组织的批评。即使是作为重要盟友的美国也对此颇有微词，但是鉴于沙特是重要的产油大国，所以一直回避对其实施制裁。</p>
+</p>
+<p>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HX58?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">沙特宣布处死47人 罪名恐怖主义</a>
 </h2>
@@ -280,7 +311,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HX4R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">预在希腊建难民纪念碑 艾未未寻赞助商</a>
 </h2>
@@ -320,7 +351,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HX3T?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马英九元旦文告 朝野隔空交火</a>
 </h2>
@@ -840,65 +871,6 @@ rechts
 1月4日财新/Markit中国服务业PMI将得到公布。这一非官方的经济统计数值更偏向于统计中小型私营企业的经济状况。</p>
 <p>
 今年1月19日，中国国家统计局将公布去年第4季度以及2015年年度经济增长统计数据。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HWlE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2015年叙利亚内战死亡人数超过55000</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据"叙利亚人权观察"周四（12月31日）发布的消息，去年一年里，叙利亚内战造成超过55000人死亡，其中近21000人为平民。该组织称，平民当中还包括2574名儿童。该组织从叙利亚国内人权活动分子那里获取信息。死亡总数里也包括所谓"伊斯兰国 "的恐怖武装民兵以及"基地"组织的分支"叙利亚胜利阵线"（al-Nusra Front）的成员。支持政府一方的死亡人数17686也在其中，包括8800名政府军士兵和超过7000名的支持政府的武装民兵，以及378名来自黎巴嫩的真主党民兵。此外，该统计数字中还包括1214名为阿萨德政府而战死的外籍人士，他们来自伊拉克、伊朗、阿富汗。该组织还说，另外274人的死者身份无法查明。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E4%BF%84%E7%BD%97%E6%96%AF%E7%A9%BA%E8%A2%AD%E6%89%93%E6%AD%BB%E6%95%B0%E7%99%BE%E5%90%8D%E5%8F%99%E5%88%A9%E4%BA%9A%E5%B9%B3%E6%B0%91/a-18950892" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国：俄罗斯空袭打死数百名叙利亚平民</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>继国际人权组织之后，美国政府也出面指责俄罗斯对叙利亚发动的空袭行动伤及大量平民。美国务卿克里与俄外长已经就此通过电话。 (30.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%99%E5%88%A9%E4%BA%9A%E5%8F%8D%E5%8F%9B%E6%AD%A6%E8%A3%85%E5%81%9C%E6%AD%A2%E6%92%A4%E7%A6%BB%E5%A4%A7%E9%A9%AC%E5%A3%AB%E9%9D%A9/a-18943606" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙利亚反叛武装停止撤离大马士革</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>叙利亚政府与叛军通过谈判达成停火协议，允许叛军撤离被其占领的首都大马士革的多个地区。但是一场导致叛军领袖死亡的空袭，使协议的落实受到威胁。
-(26.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%99%E5%88%A9%E4%BA%9A%E5%8F%9B%E5%86%9B%E9%A2%86%E8%A2%96%E5%9C%A8%E7%A9%BA%E8%A2%AD%E4%B8%AD%E4%B8%A7%E7%94%9F/a-18942686" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙利亚叛军领袖在空袭中丧生</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>叙利亚强大反叛武装“伊斯兰军”的领袖阿罗什在周五的一场空袭中丧生。目前尚不清楚，是俄罗斯还是阿萨德政权发动的空袭。 (25.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B8%AD%E5%9B%BD%E5%9C%A8%E5%8F%99%E5%88%A9%E4%BA%9A%E6%89%AE%E6%BC%94%E6%80%8E%E6%A0%B7%E8%A7%92%E8%89%B2/a-18940647" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：中国在叙利亚扮演怎样角色？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>持续五年的叙利亚内战如何解决？中国在其中又扮演怎样的角色？德国之声专访中国社科院中东问题专家殷罡。 (24.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-叙利亚危机爆发于2011年3月，最开始时，人们举行了和平的反政府示威游行。但不久后，反政府示威演变成全面内战，联合国估计，叙利亚内战迄今为止已造成25万人丧生。</p>
-<p>
-目前，该国大片领土处在"伊斯兰国"的控制之下。本周四，"伊斯兰国"声称为一个造成18人死亡的袭击事件负责。"叙利亚人权观察"说，这一袭击发生在由库尔德人控制的叙利亚领土上，该地靠近土耳其边境。"伊斯兰国"在一个由其支持者在网上发布的声明中称，他们的武装人员将炸弹裹在腰间，在叙利亚哈塞克省（ al-Hassakeh）的卡米什利市（Qamishli）接连完成了多个旨在袭击基督教民兵人群的行动。他们自称，袭击炸死近30人，100人受伤。但"叙利亚人权观察"则表示，两次在餐馆发生的爆炸造成至少18人死亡，30人受伤，爆炸地点在卡米什利市主要是基督徒居住的瓦斯塔区（al-Wasta）。</p>
-<p>
-哈塞克省的大部分居民是库尔德人。近来数月里，该省已多次成为"伊斯兰国"袭击的目标。就在12月12日，该省的塔勒·塔梅尔市（Tal Tamer）接连受到3次袭击，至少26人死亡。</p>
-<p>
-上周，得到美国支持的库尔德与阿拉伯武装力量在叙利亚北部从"伊斯兰国"手中重新夺回了一处具有战略意义的大坝。而在叙利亚北部同"基地"分支的战斗中，库尔德人也发挥重要作用。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
