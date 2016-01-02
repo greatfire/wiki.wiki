@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_saudi_executions" target="bbc-mirror">沙特阿拉伯处死反政府什叶派教士</a>
+</h2>
+<p>沙特阿拉伯内政部表示，已经将47名死刑犯处死，其中包括知名什叶派教士尼姆尔。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160102_uk_oyster_card_glitch" target="bbc-mirror">伦敦“牡蛎卡”技术故障 旅客免费乘车</a>
+</h2>
+<p>伦敦公共交通电子票卡“牡蛎卡”（Oyster cartd）周六（1月2日）出现技术故障，旅客得以免费乘车。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160102_uk_bbc_website_attack" target="bbc-mirror">“反伊斯兰国组织”宣称攻击BBC网站</a>
 </h2>
 <p>一个自称打击所谓伊斯兰国（IS）有关的网络活动的组织宣称，本周四（12月31日）BBC网站遭到的攻击是他们的行动。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>台湾总统大选候选人的第二场电视辩论会于2016年1月2日举行，三位候选人均利用这一机会就台湾内政议题向选民介绍各自的施政纲领。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160102_taiwan_2nd_presidential_debate" target="bbc-mirror">观察：台湾总统候选人再辩论 内政成焦点</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_rwanda_election" target="bbc-mirror">卢旺达总统卡加梅将寻求第三次连任</a>
 </h2>
 <p>卢旺达于去年12月18日就一项宪法修正案允许他寻求第三次连任总统举行公民投票。分析人士说，如果卡加梅成功连任，他的总统任期将持续到2034年。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160101_hongkong_protest" target="bbc-mirror">香港元旦游行要求梁振英下台 人数不及预期</a>
-</h2>
-<p>香港多个团体元旦日发起游行，抗议多项“大白象”基建工程、争取全民退休保障及要求行政长官梁振英下台。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_dubai_hotel_fire" target="bbc-mirror">迪拜大火：官方正在调查起火原因</a>
-</h2>
-<p>阿联酋迪拜的官方正在调查12月31日晚间发生在63层豪华酒店的大火究竟是因何而起。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
