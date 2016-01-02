@@ -51,7 +51,7 @@
 </h2>
 <p>所谓的“伊斯兰国”的武装在政府军占领拉马迪几天后，向该市附近的伊拉克军事基地发动反攻。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160101_queen_engagements" target="bbc-mirror">英国女王去年全年参加341次公务活动</a>
 </h2>
