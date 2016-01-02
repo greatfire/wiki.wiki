@@ -63,7 +63,7 @@
 </h2>
 <p>一个自称打击所谓伊斯兰国（IS）有关的网络活动的组织宣称，本周四（12月31日）BBC网站遭到的攻击是他们的行动。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160102_taiwan_tv_debate" target="bbc-mirror">台湾总统候选人辩论各自阐述政纲为主</a>
 </h2>
