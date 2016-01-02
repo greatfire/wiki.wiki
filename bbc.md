@@ -21,7 +21,7 @@
 </h2>
 <p>一个自称打击所谓伊斯兰国（IS）有关的网络活动的组织宣称，本周四（12月31日）BBC网站遭到的攻击是他们的行动。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160102_taiwan_tv_debate" target="bbc-mirror">台湾总统候选人辩论各自阐述政纲为主</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>香港铜锣湾书店第五名工作人员李波周三（12月30日）于香港境内失踪，政务司司长林郑月娥回应事件。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160102_uk_iraq_veterans_prosecution" target="bbc-mirror">对伊战争历史控诉：部分英国老兵“或面临检控”</a>
 </h2>
