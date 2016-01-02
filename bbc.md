@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160102_uk_bbc_website_attack" target="bbc-mirror">“反伊斯兰国组织”宣称攻击BBC网站</a>
+</h2>
+<p>一个自称打击所谓伊斯兰国（IS）有关的网络活动的组织宣称，本周四（12月31日）BBC网站遭到的攻击是他们的行动。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160102_taiwan_tv_debate" target="bbc-mirror">台湾总统候选人辩论各自阐述政纲为主</a>
 </h2>
 <p>台湾总统大选候选人的第二场电视辩论会于2016年1月2日举行，三位候选人均利用这一机会就台湾内政议题向选民介绍各自的施政纲领。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_dubai_hotel_fire" target="bbc-mirror">迪拜大火：官方正在调查起火原因</a>
 </h2>
 <p>阿联酋迪拜的官方正在调查12月31日晚间发生在63层豪华酒店的大火究竟是因何而起。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160101_xinjiang_zhangchunxian_religion" target="bbc-mirror">张春贤：新疆“宗教极端氛围明显淡化”</a>
-</h2>
-<p>中共负责新疆事务的张春贤说，新疆去年的极端气氛已经大幅度淡化；社会持续保持稳定。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
