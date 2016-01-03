@@ -75,7 +75,7 @@
 </h2>
 <p>中国在越南提出抗议后证实曾在南海永暑礁新建机场进行校验试飞，美国呼吁各方切勿采取单边行动。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_trump_shabaab_recruitment" target="bbc-mirror">特朗普成为东非基地组织宣传片主角</a>
 </h2>
