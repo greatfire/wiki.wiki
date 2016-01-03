@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160103_is_killing_spy_uk" target="bbc-mirror">IS自称“杀死五名为英国做密探的人”</a>
+</h2>
+<p>自称“伊斯兰国”（IS）的武装组织发布视频显示，他们杀死五名男子。IS指控这些人为英国做密探。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160103_vid_hongkong_bookstore_disappearance" target="bbc-mirror">视频：香港政党游行声援铜锣湾书店</a>
+</h2>
+<p>香港“禁书馆”铜锣湾书店五名股东、店员接连失踪，泛民主派政团到中国政府联络办抗议。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160103_hongkong_university_protest" target="bbc-mirror">香港团体抗议李国章出任港大校委会主席</a>
 </h2>
 <p>香港大学校友关注组等20个团体，周日发起捍卫院校自主游行，反对李国章出任港大校委会主席。</p>
@@ -33,13 +45,13 @@
 </h2>
 <p>香港民运团体称，铜锣湾书店五名股东职员失踪一事，可能涉及一本尚待出版有关中国国家主席习近平的书籍。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160103_backgrounder_taiwan_president_election" target="bbc-mirror">观察：总统选举与台湾认同之争</a>
 </h2>
 <p>台湾将在1月16日举行总统及国会选举。BBC 驻台记者萧蔼君讲解为何此次总统选举可能是历来最重要的一次。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160103_china_rights_lawyer" target="bbc-mirror">监视居住期限将届　中国维权律师浦志强确认不上诉</a>
 </h2>
@@ -51,7 +63,7 @@
 </h2>
 <p>台湾总统府发言人陈以信批评蔡英文在第二场总统候选人电视辩论会中提到的两岸关系政策是“倒退一万步”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160103_saudi_executions_reaction" target="bbc-mirror">美国警告沙特阿拉伯：处决什叶派教士“或将激化矛盾”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_saudi_executions" target="bbc-mirror">沙特阿拉伯处死反政府什叶派教士</a>
 </h2>
 <p>沙特阿拉伯内政部表示，已经将47名死刑犯处死，其中包括知名什叶派教士尼姆尔。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160102_uk_oyster_card_glitch" target="bbc-mirror">伦敦“牡蛎卡”技术故障 旅客免费乘车</a>
-</h2>
-<p>伦敦公共交通电子票卡“牡蛎卡”（Oyster cartd）周六（1月2日）出现技术故障，旅客得以免费乘车。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160102_uk_bbc_website_attack" target="bbc-mirror">“反伊斯兰国组织”宣称攻击BBC网站</a>
-</h2>
-<p>一个自称打击所谓伊斯兰国（IS）有关的网络活动的组织宣称，本周四（12月31日）BBC网站遭到的攻击是他们的行动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
