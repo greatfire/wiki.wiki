@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/01/160103_sherlock_new_year_special" target="bbc-mirror">《神探夏洛克》新年特别篇创电视史收视记录</a>
+</h2>
+<p>BBC电视一台剧集《神探夏洛克》新年特别篇吸引超过800万名观众收看，创下电视史上年节期间最高收视率。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/01/160103_dakar_rally_accident_china" target="bbc-mirror">达喀尔拉力赛：中国女车手郭美玲冲出赛道致十多人伤</a>
+</h2>
+<p>在阿根廷布宜诺艾利斯进行的达喀尔拉力赛上，中国女车手郭美玲在排位赛发生意外冲出赛道撞向人群，至少10人受伤，包括一名孕妇。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_trump_shabaab_recruitment" target="bbc-mirror">特朗普成为东非基地组织宣传片主角</a>
 </h2>
 <p>索马里伊斯兰极端组织“青年党”在宣传片中把美国总统竞选人特朗普反穆斯林讲话作为主角。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160101_queen_engagements" target="bbc-mirror">英国女王去年全年参加341次公务活动</a>
 </h2>
 <p>2015年对于女王的丈夫爱丁堡公爵来说也是繁忙的一年，尽管他已94岁，但仍在过去一年参加了250次公务活动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_germany_meinkampf" target="bbc-mirror">希特勒《我的奋斗》德文版版权到期失效</a>
-</h2>
-<p>阿道夫·希特勒的纳粹宣言《我的奋斗》德文版版权周五（1月1日）到期失效，该书将在二战70年后首次获准发行。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160101_london_new_year_parade" target="bbc-mirror">伦敦举行第30个一年一度庆祝新年游行</a>
-</h2>
-<p>参加活动的许多表演队来自美国，美国和其他一些国家的电视台对活动做了现场直播。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
