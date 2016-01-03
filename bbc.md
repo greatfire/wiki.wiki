@@ -51,7 +51,7 @@
 </h2>
 <p>沙特阿拉伯内政部表示，已经将47名死刑犯处死，其中包括知名什叶派教士尼姆尔。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160102_uk_oyster_card_glitch" target="bbc-mirror">伦敦“牡蛎卡”技术故障 旅客免费乘车</a>
 </h2>
