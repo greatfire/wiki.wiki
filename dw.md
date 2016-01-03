@@ -17,6 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HXPz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">师生民众抗议李国章任港大校委会主席</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据法新社报道，在一位亲北京的官员担任香港大学校委会主席之后，香港周日举行了大规模抗议活动。示威者担心，这一人事任命是对香港教育体系的政治干预。</p>
+<p>
+这一游行示威活动的参加者有港大的教职员工、学生和校友，他们抗议的对象是上个月被任命为香港大学校委会主席的李国章。</p>
+<p>
+这一任命决定引起了对香港学术自由受到威胁的广泛担忧，尤其是在学生在1年多前的"占中运动"中扮演主力军角色的背景之下。</p>
+<p>
+周日示威活动的组织者称有3000人参加，但警方估计抗议人群的人数应该在800左右。据香港"明报"在线版报道，游行队伍行进至香港礼宾府，将黑丝带绑在礼宾府外的栅栏上。部分游行人士手举标语"不要港大敌人李国章"、"大学不要党委书记"。"党委书记"四个字刻意使用简体字，这是讽刺此前李国章反对陈文敏出任港大副校长、形容陈文敏是泛民政党想要效仿大陆高校，安插在港大的"党委书记"。</p>
+<p>
+一位毕业于港大的加拿大人对明报表示，人人都知道李国章是个横行霸道的人。</p>
+<p>
+李国章是香港行政会议成员，该机构是协助特区行政长官决策的机构。此前他还曾担任香港教育局局长，外界普遍将其视为特首梁振英的亲信。1月1日，他作为香港大学校委会主席为期三年的任期正式开始。</p>
+<p>
+在此前的"占中运动"中扮演重要角色的港大学者戴耀廷在示威活动上讲话指出，这一任命不仅仅涉及到港大，也不仅仅涉及到大学，这是一个涉及到香港整体政局的事件。"政府根本不愿意倾听民意"，他指责道。</p>
+<p>
+在李国章被任命为港大校委会主席前，该机构曾经拒绝任命自由派法学学者陈文敏担任该校副校长，引发了教职工和学生的抗议。</p>
+<p>
+在港大校友11月发起的一次无法律效力的投票中，98%的人反对他出任校委会主席。</p>
+<p>
+但是香港政府周日对这一任命作出了辩护。"这一决定是基于对个人综合素质的考量，包括能力、专业、履历、人品和服务大众的意愿"，一位特区政府发言人在声明中指出。</p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HXMh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲青年团队结束反华抗议登岛之行</a>
 </h2>
 <p>
@@ -802,78 +829,6 @@ Tanja她说，起初接收回来的衣物，只有三大包，如今御寒衣物
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWzz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：紧急封锁慕尼黑火车站的背后</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）根据《南德意志报》（SZ）、西德意志电台（WDR）和北德意志电台（NDR）的联合调查，安全机构此前曾经评估认为针对慕尼黑的恐怖袭击不太可能发生。上述媒体报道称，在圣诞节前夕就已经有情报明确指向了慕尼黑火车总站和巴盛站（Pasing），并且有迹象显示袭击策划者已经掌握了炸药。但是当时并不清楚嫌疑人的姓名以及他们计划实施袭击的时间。</p>
-<p>
-<b>特别行动小组</b></p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%81%90%E6%80%96%E4%B8%BB%E4%B9%89%E7%9A%84%E4%B8%A5%E9%87%8D%E5%A8%81%E8%83%81%E4%BB%8D%E7%84%B6%E5%AD%98%E5%9C%A8/a-18953615" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“恐怖主义的严重威胁仍然存在”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在由于恐袭警报而跨年夜紧急封锁慕尼黑两座火车站之后，警方的调查工作没有明显进展。目前慕尼黑已经恢复到跨年夜之前的安全警戒状态，但德国内政部长强调安全局势仍然严峻。 (01.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B8%83%E9%B2%81%E5%A1%9E%E5%B0%94%E6%96%B0%E5%B9%B4%E5%A4%9C%E6%9C%89%E9%80%AE%E6%8D%95-%E6%B2%A1%E7%84%B0%E7%81%AB/a-18953266" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">布鲁塞尔新年夜：有逮捕 没焰火</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>布鲁塞尔继续受恐袭阴影的笼罩，周四又有6名恐袭嫌犯被逮捕。此前因为考虑到新年夜的安全问题，这个比利时首都宣布取消跨年焰火活动。 (31.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%8D%B7%E8%B6%B3%E7%90%83%E5%8F%8B%E8%B0%8A%E8%B5%9B%E5%9B%A0%E5%AE%89%E5%85%A8%E5%8E%9F%E5%9B%A0%E4%B8%B4%E6%97%B6%E5%8F%96%E6%B6%88/a-18856678" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德荷足球友谊赛因安全原因临时取消</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>巴黎恐怖袭击发生4天后，出于安全考虑，定于本周二晚间举行的德国与荷兰国家足球队的友谊比赛在开赛前一个半小时被临时取消。 (17.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/2015%E5%B9%B4%E5%BA%A6%E5%9B%9E%E9%A1%BE%E6%AC%A7%E6%B4%B2%E7%9A%84%E6%81%90%E6%80%96%E9%98%B4%E4%BA%91/a-18952864" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">2015年度回顾：欧洲的恐怖阴云</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>20015年欧洲经历了多次严重的恐怖袭击，数百人无辜丧生，其中有法国人、土耳其人和俄罗斯人。这一系列事件的后果是，各国结成同盟，向“伊斯兰国”宣战。 (31.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>尽管如此，安全机构还是成立了一个代号"1月"的特别行动小组，负责相关调查工作。德国联邦刑侦局、慕尼黑检察院和巴伐利亚内政部据悉都参与了这一行动。联邦总检察长也得到了相关的汇报。</p>
-<p>
-虽然调查工作是有迹可寻的，但是却难以最终得出结论。因为从当时的情况来看，袭击发生的可能性似乎很小。而且那些情报中所提到的袭击者，据说是藏匿在慕尼黑内城的一家宾馆里，但是警方也并未搜寻到他们的踪影。</p>
-<p>
-<b>形势发生突变</b></p>
-<p>
-据上述几家媒体联合调查，安全人员对危险的评估在几天之内发生了急剧变化。据知情人士透露，从圣诞节开始，越来越多的迹象显示袭击发生可能性很大。因为联邦情报局对身在伊拉克的一名情报提供者亲自进行了求证。而且法国情报机构据说也提供了情报称，恐怖分子可能准备对慕尼黑两座火车站发起袭击。</p>
-<p>
-而最终促使安全部门下决定采取行动的，是12月31日晚19点40分得到的一份新情报：5到7名来自伊拉克和叙利亚的袭击者--他们当中一部分人的姓名都已经明确列出--已经身在慕尼黑，并且计划在火车站实施自杀式袭击。据称他们是受圣战组织"伊斯兰国"的指使。鉴于在当天夜里，人们会举行跨年迎新的庆祝活动，慕尼黑警方当即决定，发出公共安全警报。警方当晚就在慕尼黑总站和巴盛火车站都实行了紧急疏散。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18954763/18954745" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18954745_401,00.jpg" alt="München Bayern Bahnhof Terrorwarnung Polizei Reisende" title="慕尼黑火车站：真能恢复风平浪静吗？"></a>
-<p>慕尼黑火车站：真能恢复风平浪静吗？</p>
-</div> <p>
-目前慕尼黑各火车站的运营已经基本恢复正常。慕尼黑警察局长安德列（Hubertus Andrä）表示，目前他对这座巴伐利亚州首府危险局势的评估又回到了发出安全警报之前的水平。尽管如此，警方还是比平时增派了大约100人的警力进行安全巡逻。在跨年夜里，慕尼黑警察局紧急额外调遣了550名的警力。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HWzz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体:跨年夜紧急封锁慕尼黑火车站的背后</a>
 </h2>
 <p>
 <p>
