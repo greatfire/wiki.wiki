@@ -27,7 +27,7 @@
 </h2>
 <p>台湾总统府发言人陈以信批评蔡英文在第二场总统候选人电视辩论会中提到的两岸关系政策是“倒退一万步”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160103_saudi_executions_reaction" target="bbc-mirror">美国警告沙特阿拉伯：处决什叶派教士“或将激化矛盾”</a>
 </h2>
