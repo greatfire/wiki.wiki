@@ -27,7 +27,7 @@
 </h2>
 <p>在阿根廷布宜诺艾利斯进行的达喀尔拉力赛上，中国女车手郭美玲在排位赛发生意外冲出赛道撞向人群，至少10人受伤，包括一名孕妇。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_trump_shabaab_recruitment" target="bbc-mirror">特朗普成为东非基地组织宣传片主角</a>
 </h2>
