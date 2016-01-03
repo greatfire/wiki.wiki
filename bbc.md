@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_trump_shabaab_recruitment" target="bbc-mirror">特朗普成为东非基地组织宣传片主角</a>
+</h2>
+<p>索马里伊斯兰极端组织“青年党”在宣传片中把美国总统竞选人特朗普反穆斯林讲话作为主角。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_iran_saudi_protest" target="bbc-mirror">中东各地爆发反沙特处死什叶派教士抗议</a>
 </h2>
 <p>沙特政府宣布处死知名什叶派教士尼姆尔，引发中东什叶派地区大规模抗议浪潮。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160101_london_new_year_parade" target="bbc-mirror">伦敦举行第30个一年一度庆祝新年游行</a>
 </h2>
 <p>参加活动的许多表演队来自美国，美国和其他一些国家的电视台对活动做了现场直播。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_afghanistan_kabul_attack" target="bbc-mirror">喀布尔一家法式餐厅受自杀汽车炸弹攻击</a>
-</h2>
-<p>阿富汗官员说，一名自杀式袭击者袭击了在首都喀布尔外国人常去的一家法国餐厅。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
