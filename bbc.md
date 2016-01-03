@@ -63,7 +63,7 @@
 </h2>
 <p>因煽动民族仇恨罪被判缓刑的中国维权律师浦志强接受监视居住期满在即，其代表律师再三确认他不上诉。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160103_taiwan_president_election_critic" target="bbc-mirror">台湾总统府：蔡英文两岸政策“倒退一万步”</a>
 </h2>
