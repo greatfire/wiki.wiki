@@ -53,7 +53,7 @@ rechts
 2014年，中国住房销售减少7.8%。同年，中国GDP增速放缓至7.3%，为1990年以来最低。</p>
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWC6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国消费者移情国货</a>
 </h2>
@@ -105,7 +105,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXFC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">越南抗议中国飞机降落永暑礁</a>
 </h2>
