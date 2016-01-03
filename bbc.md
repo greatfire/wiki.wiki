@@ -21,7 +21,7 @@
 </h2>
 <p>先前有报道引述不具名中国官员的话称，在台湾2016年1月16日投票之前，中国方面将大幅度缩减陆客赴台的人数。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160103_backgrounder_taiwan_president_election" target="bbc-mirror">观察：总统选举与台湾认同之争</a>
 </h2>
