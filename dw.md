@@ -60,7 +60,7 @@ rechts
 2014年10月，尼姆尔被一个特别法庭以煽动民众罪、不顺从王室统治罪和武器占有罪判处死刑。2015年底，沙特最高法院审核确认了这一判决。</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HW9G?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">农民工消化库存房？梦难圆</a>
 </h2>
