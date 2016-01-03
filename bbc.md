@@ -17,15 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160103_china_rights_lawyer" target="bbc-mirror">监视居住期限将届　中国维权律师浦志强确认不上诉</a>
+</h2>
+<p>因煽动民族仇恨罪被判缓刑的中国维权律师浦志强接受监视居住期满在即，其代表律师再三确认他不上诉。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160103_taiwan_president_election_critic" target="bbc-mirror">台湾总统府：蔡英文两岸政策“倒退一万步”</a>
+</h2>
+<p>台湾总统府发言人陈以信批评蔡英文在第二场总统候选人电视辩论会中提到的两岸关系政策是“倒退一万步”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/01/160103_sherlock_new_year_special" target="bbc-mirror">《神探夏洛克》新年特别篇创电视史收视记录</a>
 </h2>
 <p>BBC电视一台剧集《神探夏洛克》新年特别篇吸引超过800万名观众收看，创下电视史上年节期间最高收视率。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/01/160103_dakar_rally_accident_china" target="bbc-mirror">达喀尔拉力赛：中国女车手郭美玲冲出赛道致十多人伤</a>
 </h2>
 <p>在阿根廷布宜诺艾利斯进行的达喀尔拉力赛上，中国女车手郭美玲在排位赛发生意外冲出赛道撞向人群，至少10人受伤，包括一名孕妇。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160103_south_china_sea_airport" target="bbc-mirror">南海争议：中国验收永暑礁机场　越南抗议美吁克制</a>
+</h2>
+<p>中国在越南提出抗议后证实曾在南海永暑礁新建机场进行校验试飞，美国呼吁各方切勿采取单边行动。</p>
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_gunmen_attack_india_air_force_base" target="bbc-mirror">印度空军基地遭遇枪手袭击 至少六人死</a>
 </h2>
 <p>印度旁遮普邦城市帕坦科特的空军基地在清晨前受到枪手袭击，至少有六人身亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_usa_obama_gun_control" target="bbc-mirror">美国总统奥巴马将以行政手段实施枪械管制</a>
-</h2>
-<p>美国总统奥巴马表示，由于国会未能采取行动，他将单方面以行政手段应对枪械暴力问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160101_iraq_is_ramadi" target="bbc-mirror">“伊斯兰国”反攻伊拉克拉马迪军事基地</a>
-</h2>
-<p>所谓的“伊斯兰国”的武装在政府军占领拉马迪几天后，向该市附近的伊拉克军事基地发动反攻。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160101_queen_engagements" target="bbc-mirror">英国女王去年全年参加341次公务活动</a>
-</h2>
-<p>2015年对于女王的丈夫爱丁堡公爵来说也是繁忙的一年，尽管他已94岁，但仍在过去一年参加了250次公务活动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
