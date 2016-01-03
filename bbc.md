@@ -51,7 +51,7 @@
 </h2>
 <p>欧洲面临恐怖袭击威胁，英国前任情报首长对手机用户继续在公众场合闷头玩手机深感不安。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_saudi_executions" target="bbc-mirror">沙特阿拉伯处死反政府什叶派教士</a>
 </h2>
