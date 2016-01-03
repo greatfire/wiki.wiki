@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160103_hongkong_university_protest" target="bbc-mirror">香港团体抗议李国章出任港大校委会主席</a>
+</h2>
+<p>香港大学校友关注组等20个团体，周日发起捍卫院校自主游行，反对李国章出任港大校委会主席。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160103_taiwan_election_china_tourists" target="bbc-mirror">台湾大选：选前陆客明显减少但港客增加</a>
 </h2>
 <p>先前有报道引述不具名中国官员的话称，在台湾2016年1月16日投票之前，中国方面将大幅度缩减陆客赴台的人数。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>中国在越南提出抗议后证实曾在南海永暑礁新建机场进行校验试飞，美国呼吁各方切勿采取单边行动。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_trump_shabaab_recruitment" target="bbc-mirror">特朗普成为东非基地组织宣传片主角</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160102_uk_bbc_website_attack" target="bbc-mirror">“反伊斯兰国组织”宣称攻击BBC网站</a>
 </h2>
 <p>一个自称打击所谓伊斯兰国（IS）有关的网络活动的组织宣称，本周四（12月31日）BBC网站遭到的攻击是他们的行动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160102_taiwan_tv_debate" target="bbc-mirror">台湾总统候选人辩论各自阐述政纲为主</a>
-</h2>
-<p>台湾总统大选候选人的第二场电视辩论会于2016年1月2日举行，三位候选人均利用这一机会就台湾内政议题向选民介绍各自的施政纲领。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
