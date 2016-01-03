@@ -92,7 +92,7 @@
 </h2>
 <p>时隔30余年，59岁的女演员凯丽·费雪再次扮演《星球大战》里的公主莱娅·奥加纳。她回击影迷关于自己外貌的批评，说青春和美貌并不是成就。                Walt Disney Studios Motion Pictures                凯丽·费雪和哈里森·福特在《星球大战：原力觉醒》中。                女演员凯丽·费雪(Carrie Fisher)对网上批评自己外形的恶意言论予以反击。在《星球大战：原力觉醒》(Star Wars: The Force Awakens)中，费雪再次扮演了星际变革者莱娅·奥加纳(Leia Organa)，不过这个角色...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151231/c31letter/" target="nyt-mirror">中国在彷徨等待中度过2015年</a>
 </h2>
