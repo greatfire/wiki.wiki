@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160103_saudi_executions_reaction" target="bbc-mirror">沙特处决什叶派教士　伊朗誓言“神圣报复”</a>
+</h2>
+<p>沙特阿拉伯当局处决尼姆尔等知名什叶派教士，伊朗最高精神领袖哈梅内伊警告将予以“神圣报复”。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/01/160103_sherlock_new_year_special" target="bbc-mirror">《神探夏洛克》新年特别篇创电视史收视记录</a>
 </h2>
 <p>BBC电视一台剧集《神探夏洛克》新年特别篇吸引超过800万名观众收看，创下电视史上年节期间最高收视率。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160102_uk_iraq_veterans_prosecution" target="bbc-mirror">对伊战争历史控诉：部分英国老兵“或面临检控”</a>
 </h2>
 <p>据调查士兵虐囚的组织负责人指，曾出征伊拉克的部分英军老兵可能会被控以战争罪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_gunmen_attack_india_air_force_base" target="bbc-mirror">印度空军基地遭遇枪手袭击</a>
-</h2>
-<p>印度旁遮普邦城市帕坦科特的空军基地在清晨前受到枪手袭击，两名枪手在枪战中身亡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
