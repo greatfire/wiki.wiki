@@ -42,7 +42,7 @@
 但是香港政府周日对这一任命作出了辩护。"这一决定是基于对个人综合素质的考量，包括能力、专业、履历、人品和服务大众的意愿"，一位特区政府发言人在声明中指出。</p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXMh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲青年团队结束反华抗议登岛之行</a>
 </h2>
@@ -194,7 +194,7 @@ rechts
 2014年10月，尼姆尔被一个特别法庭以煽动民众罪、不顺从王室统治罪和武器占有罪判处死刑。2015年底，沙特最高法院审核确认了这一判决。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HW9G?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">农民工消化库存房？梦难圆</a>
 </h2>
