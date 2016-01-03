@@ -45,7 +45,7 @@
 </h2>
 <p>尽管公众抱怨服务差、拥挤、不准时，英国铁路、地铁票新年仍然平均涨价1.1%。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160102_taiwan_tvdebate_polls" target="bbc-mirror">观察：电视辩论对台湾总统选情的影响</a>
 </h2>
