@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160103_india_air_base_attack" target="bbc-mirror">印度空军基地遇袭 战斗延续到第二天</a>
+</h2>
+<p>印度空军靠近巴基斯坦边界的空军基地被武装分子袭击，印度军队同武装分子的对抗持续到了第二天晚上。</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160103_is_killing_spy_uk" target="bbc-mirror">IS自称“杀死五名为英国做密探的人”</a>
 </h2>
 <p>自称“伊斯兰国”（IS）的武装组织发布视频显示，他们杀死五名男子。IS指控这些人为英国做密探。</p>
@@ -45,13 +51,13 @@
 </h2>
 <p>香港民运团体称，铜锣湾书店五名股东职员失踪一事，可能涉及一本尚待出版有关中国国家主席习近平的书籍。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160103_backgrounder_taiwan_president_election" target="bbc-mirror">观察：总统选举与台湾认同之争</a>
 </h2>
 <p>台湾将在1月16日举行总统及国会选举。BBC 驻台记者萧蔼君讲解为何此次总统选举可能是历来最重要的一次。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160103_china_rights_lawyer" target="bbc-mirror">监视居住期限将届　中国维权律师浦志强确认不上诉</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>台湾总统府发言人陈以信批评蔡英文在第二场总统候选人电视辩论会中提到的两岸关系政策是“倒退一万步”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160103_saudi_executions_reaction" target="bbc-mirror">美国警告沙特阿拉伯：处决什叶派教士“或将激化矛盾”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160102_uk_mobile_security" target="bbc-mirror">英情报首长：手机用户应多关注身边情况</a>
 </h2>
 <p>欧洲面临恐怖袭击威胁，英国前任情报首长对手机用户继续在公众场合闷头玩手机深感不安。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_saudi_executions" target="bbc-mirror">沙特阿拉伯处死反政府什叶派教士</a>
-</h2>
-<p>沙特阿拉伯内政部表示，已经将47名死刑犯处死，其中包括知名什叶派教士尼姆尔。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
