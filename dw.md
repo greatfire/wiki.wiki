@@ -155,7 +155,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HX92?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：与时间赛跑的奥巴马</a>
 </h2>
@@ -784,7 +784,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HWqE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">遭中国官方驱逐的法国女记者抵达巴黎</a>
 </h2>
