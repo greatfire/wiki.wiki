@@ -75,7 +75,7 @@
 </h2>
 <p>在阿根廷布宜诺艾利斯进行的达喀尔拉力赛上，中国女车手郭美玲在排位赛发生意外冲出赛道撞向人群，至少10人受伤，包括一名孕妇。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160103_south_china_sea_airport" target="bbc-mirror">南海争议：中国验收永暑礁机场　越南抗议美吁克制</a>
 </h2>
