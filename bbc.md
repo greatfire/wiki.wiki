@@ -21,7 +21,7 @@
 </h2>
 <p>欧盟高级官员威胁，要对波兰政府推出新媒体法采取法律行动。新法授予波兰政府委派公营广播机构负责人的权力，引起争议。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160103_india_air_base_attack" target="bbc-mirror">印度空军基地遇袭 战斗延续到第二天</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>香港“禁书馆”铜锣湾书店五名股东、店员接连失踪，泛民主派政团到中国政府联络办抗议。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160103_hongkong_university_protest" target="bbc-mirror">香港团体抗议李国章出任港大校委会主席</a>
 </h2>
