@@ -17,6 +17,113 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HXMh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲青年团队结束反华抗议登岛之行</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据法新社报道，近50名菲律宾年轻人周日结束了"登岛"行动返回巴拉望岛。此前，他们在存在领土主权争议的南中国海海域岛屿上举行了为期一个星期的抗议活动。</p>
+<p>
+据悉这一团队由47人组成，成员年龄大多在15岁到20岁之间。他们12月26日抵达目前由菲律宾实际控制的派格阿萨岛（Pag-asa，中国称中业岛），以抗议中国对争议海域的主权要求。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8F%B2%E5%B9%B4%E8%BD%BB%E4%BA%BA%E7%99%BB%E6%9C%89%E4%BA%89%E8%AE%AE%E5%B2%9B%E5%B1%BF-%E6%8A%97%E8%AE%AE%E4%B8%AD%E5%9B%BD%E4%BE%B5%E5%85%A5/a-18944882" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">菲年轻人登有争议岛屿 抗议“中国侵入”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>为抗议中国对南中国海的主权声索，47名菲律宾人登上一座有争议的岛屿。菲军方表示，他们密切监视了此次行动，以在有必要时提供帮助。中国对登岛行为表示强烈不满。 (28.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81%E6%A1%88%E7%BB%93%E6%9D%9F%E5%90%AC%E8%AF%81-2016%E5%B9%B4%E5%81%9A%E5%87%BA%E8%A3%81%E5%86%B3/a-18886681" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海仲裁案结束听证 2016年做出裁决</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>海牙国际法院在周一结束了南海仲裁案为期5天的听证，开始进入审议程序。海牙官员称，菲律宾方面在庭上对中方的主张进行了抨击。 (01.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%A4%96%E4%BA%A4%E9%83%A8%E4%B8%8D%E6%8E%A5%E5%8F%97%E8%B6%8A%E6%96%B9%E7%9A%84%E6%97%A0%E7%90%86%E6%8C%87%E8%B4%A3/a-18955706" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国外交部：“不接受越方的无理指责”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周六，一架飞机降落在北京在南中国海有争议岛屿修建的飞机跑道上。越南正式提出抗议，指控中国侵犯其主权， 违反两国间签署的信任协定。中国外交部表示不予接受。
+(02.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E8%BD%B0%E7%82%B8%E6%9C%BA%E9%A3%9E%E8%B6%8A%E5%8D%97%E6%B5%B7-%E5%8C%97%E4%BA%AC%E8%A1%A8%E7%A4%BA%E5%BE%88%E7%94%9F%E6%B0%94/a-18929169" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美轰炸机飞越南海 北京表示很生气</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国B-52轰炸机上周飞越南中国海中国人工岛，中国国防部周六称，这是美国的"严重挑衅行为"。北京已向华盛顿提出抗议。美联社报道指出，轰炸机的飞行路线可能偏离了原计划的航向。 (19.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>该团队由一名前海军船长带领，他们将此行称作一次"爱国主义旅行"。按照计划，他们在上述岛屿露营三天，以象征性地表达对中国的抗议。</p>
+<p>
+负责协调工作的团队成员巴尼格（Joy Ban-eg）证实，他们已经回到了菲律宾西南部的巴拉望岛。中国对南中国海海域的大多数地区提出领土要求，但是菲律宾、文莱、马来西亚、越南和台湾也提出存在重叠的主权要求。</p>
+<p>
+中国外交部发言人陆慷在12月28日的例行记者会上就这些抗议者登岛一事回应："我们对菲律宾方面有关言行表示强烈不满。中国对包括中业岛在内的南沙群岛拥有无可争辩的主权。我们再次敦促菲律宾方面从其非法侵占的中国岛礁上撤出一切人员和设施，不要做不利于本地区和平稳定、不利于中菲两国关系的事情。"</p>
+<p>
+这个47人青年团队的抗议之旅结束的时间，正值越南抗议中国飞机降落永暑礁（Fiery Cross Reef）之际。中国在永暑礁修建完工的机场进行了一次飞机试飞，越南称此举侵犯其主权。而中国外交部发言人华春莹则回应称相关活动"完全是中方主权范围内的事情"，表示不接受越方的"无理指责"。</p>
+<p>
+菲律宾外交部也已经表示，将会就中方此举发表抗议声明。</p>
+<p>
+此前马尼拉政府曾经称赞这个青年抗议团队"爱国"，但是也敦促他们取消这一行程。这些青年人因此指责政府在面对中国时表现得不够强硬。</p>
+<p>
+尽管菲律宾的军事实力是东南亚地区最弱的，但该国近年来已经多次对中国在南中国海域的主权要求提出挑战。菲政府还在海牙国际仲裁法庭就主权纠纷提起了诉讼，尽管中方始终拒绝接受相关的仲裁。</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HXMf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：书店老板何处迎新年？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）包括股东与主管共五人，两个半月内先后失联失踪。香港《明报》发表社评说，由于这家书店主打"内地禁书"，使人联想五人的遭遇是否涉及政治打压。"警方、入境处和特区政府不单要向失联失踪者的家人、也有必要向全港市民交代发生了什么事，使港人知道《基本法》第28条'香港居民的人身自由不受侵犯'的规定，是否获得信守和特区政府会否捍卫"。</p>
+<p>
+社评认为，从铜锣湾书店业务的性质、警方处理的不正常，反映案件的"政治气味"呼之欲出。事实上，有人无缘无故失联失踪，一段时间后其家人开始查询，然后失踪者致电报平安，同时明示或暗示家人低调其事，勿张扬扩大化等操作，在内地经常听闻。"发生在铜锣湾书店的事，与内地执法机构的做法相似，这是触动港人最敏感的神经"，"使人惊觉免于恐惧的自由不再是那么理所当然了"。</p>
+<p>
+<b>本土意识无法阻挡</b></p>
+<p>
+时评家李怡在香港《苹果日报》发表文章《本土意识大趋势下迎来新的一年》说，习近平在接见梁振英时，说香港一国两制出现了"新情况"，所指就是香港人要求命运自主的情况。"中共收紧对香港的高度自治，由'对党的绝对忠诚'的人实行强硬路线，以压制香港的本土思潮，是来年对港政策的主流；而本土思潮遍及香港，并在立法会选举中成为最主要的政治诉求，则是港人抗衡大陆化的社会政治主流"。</p>
+<p>
+李怡说，政治实力悬殊的问题，不能只着眼于当前的立法会现状，更需要看社会的现状和趋势。论势。"毕竟民主派选民人数多于建制，而梁振英的劣政也没有道理让支持政府的建制可以在立会选举得胜"。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18956169/18920838" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18920838_401,00.jpg" alt="China World Internet Conference" title="究竟是互联网改变中国，还是互联网被中国改变？"></a>
+<p>究竟是互联网改变中国，还是互联网被中国改变？</p>
+</div> <p>
+<b>互联网被中国改变</b></p>
+<p>
+香港《端传媒》评论组发表"两岸三地年度观察"，其中《新媒体变局背后》一文指出，对许多威权国家，互联网如同潘多拉盒子；一旦打开，当权者就得面对前所未有的无序与挑战。中国或许是个例外。北京投入极大资源开展新媒体攻略──包括收编旧媒体平台、打压微博大V、革新党媒、创造新的互联网意见领袖等，逐渐将互联网规训为执政党可以掌控的舆论平台。这些措施立竿见影。原本高高在上、不接地气，充满空洞单调的政治宣传的党媒，在互联网上改以直白浅显的风格，赢得前所未有的庞大年轻受众，巩固其在时政新闻的绝对领导地位，也为中共领导人塑造出更立体的形象。</p>
+<p>
+文章说，在官方体系之外，普通中国网民感知到的互联网世界，是一个与外部世界壁垒森严、舆论空间日趋片面、公共讨论萎缩，娱乐信息当道的独立王国。当网络创业潮热烈涌现时，公共媒体却逐一走向末路。"这也提醒人们反思：互联网必然意味开放，还是可能成为保守之地？究竟是互联网改变中国，还是互联网被中国改变"？</p>
+<p>
+<b>"地动山摇"恐吓出来的"和平"？</b></p>
+<p>
+有"两岸学界人士"倡议，推荐习近平、马英九为2016年诺贝尔和平奖候选人。台湾《自由时报》发表社论《诺贝尔可不是孔子》认为，如果习近平想得诺贝尔和平奖，除了会见马英九，还应该见见藏人宗教领袖达赖喇嘛和世界维吾尔代表大会主席热比娅。马英九签署了两项国际人权公约，却仰承习近平鼻息，不让达赖喇嘛、热比娅入境台湾。马政府还打算遣返中国政治难民，如此这般，还被推荐角逐诺贝尔和平奖。"这应该算是另类羞辱，还是光宗耀祖"？</p>
+<p>
+社论说，中国对台湾文攻武吓与日俱增，不仅危及台湾安全更危及区域和平，这是中国霸权扩张的一环。"马习两人，里应外合，终极目标是消灭中华民国、并吞台湾。对他们而言，'两岸关系和平发展'便是指向'和平统一'，也就是，'统一'（被并吞）才有'和平'，否则便是'地动山摇'"。</p>
+<p>
+[摘编自其它媒体，不代表德国之声观点]</p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HXKs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">矛盾激化 沙特伊朗唇枪舌战</a>
 </h2>
 <p>
@@ -834,103 +941,6 @@ Tanja她说，起初接收回来的衣物，只有三大包，如今御寒衣物
 <p>慕尼黑火车站：真能恢复风平浪静吗？</p>
 </div> <p>
 目前慕尼黑各火车站的运营已经基本恢复正常。慕尼黑警察局长安德列（Hubertus Andrä）表示，目前他对这座巴伐利亚州首府危险局势的评估又回到了发出安全警报之前的水平。尽管如此，警方还是比平时增派了大约100人的警力进行安全巡逻。在跨年夜里，慕尼黑警察局紧急额外调遣了550名的警力。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HWz7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">喀布尔著名餐馆元旦遭塔利班袭击</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）阿富汗内政部一位发言人周五（1月1日）晚上公布消息说，阿富汗首都喀布尔一家经常有外国人和国内精英人士光顾的餐馆受到
-<a href="http://dw.com/zh/%E5%96%80%E5%B8%83%E5%B0%94%E6%9C%BA%E5%9C%BA%E5%8F%91%E7%94%9F%E6%B1%BD%E8%BD%A6%E7%82%B8%E5%BC%B9%E8%A2%AD%E5%87%BB%E4%BA%8B%E4%BB%B6/a-18944671">塔利班袭击</a>
-，至少造成1人死亡，11人受伤。阿富汗警方高级官员穆罕默德·贾瓦德（ Mohammad Dschawed）说，他们已经逮捕了一名身穿炸弹背心，携带卡拉什尼科夫步枪以及子弹和手榴弹的袭击者。除他之外是否还有更多袭击者，目前尚不清楚。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18954709/18912801" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18912801_404,00.jpg" alt="Afghanistan Explosion in Kabul " title="阿富汗塔利班最近制造一系列爆炸袭击案"></a>
-<p>阿富汗塔利班最近制造一系列爆炸袭击案</p>
-</div>
-<p>贾瓦德说，警方对餐馆所在的大楼进行了搜查。位于喀布尔泰马尼（Taimani）城区的"花园"（Le Jardin）餐馆老板是总统府的礼仪总管。该餐馆的门都是钢铁结构，并设有多道安全门，被认为是安全防御最严和允许外国人光顾的为数不多的餐馆之一。2年前的2014年1月，附近的一个同样颇受外国人欢迎的名为"小酒馆"（La Taverna）的餐馆受到塔利班袭击，导致20人丧生。</p>
-<p>
-阿富汗塔利班承认制造了此次袭击事件，并在推特发布短消息说，他们袭击了一家有"外国入侵者"的餐馆。该餐馆设在一家规模不大，有许多外国人下榻的旅馆内。塔利班的一位发言人公布消息称，他们中有许多人被打死。塔利班常常高报死亡数字。</p>
-<p>
-据事发地区的居民称，在当地时间17点左右听到巨大爆炸声。旁边一条街道建筑的玻璃被震碎。据阿富汗托罗（Tolo TV）电视台报道，邻近建筑被损坏，受伤者被送往医院抢救。</p>
-<p>
-喀布尔泰马尼区是外国非政府组织、媒体和公司员工聚居的一个城区。该地带有多家餐馆，是一个深受欢迎的区域。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18954709/18913413" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18913413_404,00.jpg" alt="Afghanistan Kabul Taliban-Angriff auf Botschaftsviertel - Sicherheitskräfte" title="西班牙驻喀布尔大使馆受到塔利班袭击"></a>
-<p>西班牙驻喀布尔大使馆受到塔利班袭击</p>
-</div> <p>
-在过去的几周时间里，阿富汗已经发生一系列爆炸袭击事件。12月9日，11名塔利班武装分子袭击了该国第二大机场坎大哈机场的军用机场区域，导致
-<a href="http://dw.com/zh/%E5%9D%8E%E5%A4%A7%E5%93%88%E6%9C%BA%E5%9C%BA%E9%81%AD%E8%87%AA%E6%9D%80%E5%BC%8F%E8%A2%AD%E5%87%BB-50%E4%BA%BA%E6%AD%BB%E4%BA%A1/a-18909702">50名阿富汗士兵和平民百姓丧生</a>
-。3天之后，又有4名塔利班武装分子袭击了西班牙驻喀布尔大使馆，造成4名阿富汗人和2名西班牙士兵遇难。就在几天前，位于喀布尔机场附近的美国训练营地发生汽车炸弹袭击，造成1人死亡，超过30名平民百姓受伤，其中包括20名儿童。</p>
-<p>
-此外，塔利班一直在阿富汗南部重要省份赫尔曼德省的多个地区同阿富汗安全部队和国际特种部队展开争夺战。虽然有些战斗已经持续6个月，仍然没有击退反叛武装的攻击。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HWvm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国不惜重金购买德国高科技</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）《世界报》的文章说，"德国制造"的标签在中国非常受器重：上层社会人士驾驶着大众或者奥迪等品牌的德国汽车，在家庭主妇们的眼中，德国双人牌刀具或者WMF牌锅具则成为显示厨房装备水平的高档产品。如今的中国，早已不再是仅仅消费者对来自德国的产品感兴趣的年代，而是越来越多的中国投资者开始收购德国公司。</p>
-<p>
-<b>收购德国公司创纪录</b></p>
-<p>
-2015年，中国投资商对德国企业的收购热潮史无前例，总共进行了36次收购。而此前的2014年，中国公司对德国企业进行了30次类似的收购。"</p>
-<p>
-"中国投资商并购德国公司也是因为对打入德国和更大的
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E8%BF%88%E8%BF%9B%E6%AC%A7%E6%B4%B2%E7%9A%84%E5%A4%A7%E9%97%A8/a-18436207">欧洲市场</a>
-感兴趣-至少他们除了对并购德国企业的兴趣增加之外，同时也对德国企业的高科技、生产技术和稳定的市场销售渠道越来越感兴趣。"</p>
-<div class="picBox	
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,3713343_4,00.jpg" alt="Sondermaschinenbau Calvörde GmbH" title="中国投资商尤其对收购德国机械制造公司感兴趣"><p>中国投资商尤其对收购德国机械制造公司感兴趣</p>
-</div> <p>
-《世界报》的文章认为："正如中国能够负担得起并且喜欢购买昂贵进口产品的消费者人数不断增加一样，愿意前往德国进行投资的中国投资者圈子也在不断扩大。最先敢于向欧洲迈出这一步的主要是国有企业和一些与政府关系密切的工业巨头，如今，则有越来越多的中国中小企业前来德国进行公司并购，以获取德国公司的生产技术和销售渠道。"</p>
-<p>
-文章说："为此，中国投资商甚至
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%BC%81%E4%B8%9A%E5%9C%A8%E5%BE%B7%E5%B9%B6%E8%B4%AD%E9%87%91%E9%92%B1%E6%8D%A2%E7%9F%A5%E8%AF%86/a-17409993">愿意出高价</a>
-。2015年，成功的中国投资商为竞购有吸引力的德国公司经常比其竞争对手多出价20%或者30%。"</p>
-<p>
-文章说，2015年中国投资商成功缔结的36笔收购德国公司的交易中，仅机械制造行业的公司就有15家。</p>
-<p>
-<b>书店员工连续失踪</b></p>
-<p>
-元旦当天，德国《法兰克福汇报》关注了香港一家出售中国禁书的书店有5名员工"人间蒸发"事件。该报的文章不禁提出疑问，难道他们成为中国当局的眼中钉？</p>
-<p>
-《法兰克福汇报》援引英国广播公司的报道说，"香港一家对中国政府持批评态度的书店的5名员工消失的无影无踪。与其相熟的人士认为，他们因其工作而被逮捕。"</p>
-<p>
-文章说，"周三（12月30日）晚上，铜锣湾书店的一名工作人员没有回家。此前，他已经有4位同事于10月分别在中国大都市深圳以及在香港和泰国失踪，其中包括经营铜锣湾书店的出版社老板。"</p>
-<p>
-<b>喜欢购买禁书的大陆客</b></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18954502/16105053" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16105053_404,00.jpg" alt="Hongkong Buchmesse 2012" title="大陆游客喜欢在香港购买“禁书”"></a>
-<p>大陆游客喜欢在香港购买“禁书”</p>
-</div>
-<p>文章说，"位于香港一个繁华购物区的铜锣湾书店规模不大。一本本刊载有关中国政坛小道消息和批评性文学的书籍陈列在书架上。其中一些书籍是自己的出版社出版的。这些
-<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E4%B8%8D%E8%A7%81%E7%A6%81%E4%B9%A6%E7%9A%84%E9%A6%99%E6%B8%AF/a-18475765">在大陆被禁的书籍</a>
-尤其受到大陆游客的欢迎。"</p>
-<p>
-"在香港特别行政管理区，言论和新闻自由显然比在中国大陆受到较好的保护。但是近年来，在拥有700万人口的香港，公民权受到北京政府越来越大的压力。"《法兰克福汇报》援引英国广播公司的报道说，"人权组织大赦国际认为，铜锣湾书店员工失踪的消息具有可信度。该事件尤其令人感到不安，并且对香港言论自由程度的下降产生严重影响。"</p>
-<p>
-<i>[</i><i>摘编自其它媒体，不代表德国之声观点</i><i>]</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
