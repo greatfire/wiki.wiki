@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160103_saudi_executions_reaction" target="bbc-mirror">美国警告沙特阿拉伯：处决什叶派教士“或将激化矛盾”</a>
+</h2>
+<p>沙特阿拉伯当局处决尼姆尔等知名什叶派教士，美国警告可能会令中东地区的宗教矛盾进一步激化。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/01/160103_sherlock_new_year_special" target="bbc-mirror">《神探夏洛克》新年特别篇创电视史收视记录</a>
 </h2>
 <p>BBC电视一台剧集《神探夏洛克》新年特别篇吸引超过800万名观众收看，创下电视史上年节期间最高收视率。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>在阿根廷布宜诺艾利斯进行的达喀尔拉力赛上，中国女车手郭美玲在排位赛发生意外冲出赛道撞向人群，至少10人受伤，包括一名孕妇。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160103_south_china_sea_airport" target="bbc-mirror">南海争议：中国验收永暑礁机场　越南抗议美吁克制</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_gunmen_attack_india_air_force_base" target="bbc-mirror">印度空军基地遭遇枪手袭击</a>
 </h2>
 <p>印度旁遮普邦城市帕坦科特的空军基地在清晨前受到枪手袭击，两名枪手在枪战中身亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_gunmen_attack_india_air_force_base" target="bbc-mirror">印度空军基地遭遇枪手袭击 至少六人死</a>
-</h2>
-<p>印度旁遮普邦城市帕坦科特的空军基地在清晨前受到枪手袭击，至少有六人身亡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
