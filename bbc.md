@@ -33,13 +33,13 @@
 </h2>
 <p>香港民运团体称，铜锣湾书店五名股东职员失踪一事，可能涉及一本尚待出版有关中国国家主席习近平的书籍。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160103_backgrounder_taiwan_president_election" target="bbc-mirror">观察：总统选举与台湾认同之争</a>
 </h2>
 <p>台湾将在1月16日举行总统及国会选举。BBC 驻台记者萧蔼君讲解为何此次总统选举可能是历来最重要的一次。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160103_china_rights_lawyer" target="bbc-mirror">监视居住期限将届　中国维权律师浦志强确认不上诉</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>台湾总统府发言人陈以信批评蔡英文在第二场总统候选人电视辩论会中提到的两岸关系政策是“倒退一万步”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160103_saudi_executions_reaction" target="bbc-mirror">美国警告沙特阿拉伯：处决什叶派教士“或将激化矛盾”</a>
 </h2>
