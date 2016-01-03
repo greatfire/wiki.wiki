@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160103_eu_poland_media_law" target="bbc-mirror">欧盟准备对波兰新媒体法采取行动</a>
+</h2>
+<p>欧盟高级官员威胁，要对波兰政府推出新媒体法采取法律行动。新法授予波兰政府委派公营广播机构负责人的权力，引起争议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160103_india_air_base_attack" target="bbc-mirror">印度空军基地遇袭 战斗延续到第二天</a>
 </h2>
 <p>印度空军靠近巴基斯坦边界的空军基地被武装分子袭击，印度军队同武装分子的对抗持续到了第二天晚上。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_france_attack" target="bbc-mirror">法国清真寺外撞士兵者“非恐怖组织成员”</a>
 </h2>
 <p>法国一名地方检控官说，元旦在法国南部一个清真寺外驾车撞击站岗的士兵的男子和恐怖组织并没有关系。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160102_uk_mobile_security" target="bbc-mirror">英情报首长：手机用户应多关注身边情况</a>
-</h2>
-<p>欧洲面临恐怖袭击威胁，英国前任情报首长对手机用户继续在公众场合闷头玩手机深感不安。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
