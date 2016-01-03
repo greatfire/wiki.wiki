@@ -69,13 +69,13 @@
 </h2>
 <p>沙特阿拉伯当局处决尼姆尔等知名什叶派教士，美国警告可能会令中东地区的宗教矛盾进一步激化。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160103_saudi_executions_reaction" target="bbc-mirror">沙特处决什叶派教士　伊朗誓言“神圣报复”</a>
 </h2>
 <p>沙特阿拉伯当局处决尼姆尔等知名什叶派教士，伊朗最高精神领袖哈梅内伊警告将予以“神圣报复”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/01/160103_sherlock_new_year_special" target="bbc-mirror">《神探夏洛克》新年特别篇创电视史收视记录</a>
 </h2>
