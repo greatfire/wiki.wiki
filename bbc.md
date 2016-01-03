@@ -21,7 +21,7 @@
 </h2>
 <p>索马里伊斯兰极端组织“青年党”在宣传片中把美国总统竞选人特朗普反穆斯林讲话作为主角。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_iran_saudi_protest" target="bbc-mirror">中东各地爆发反沙特处死什叶派教士抗议</a>
 </h2>
