@@ -42,7 +42,7 @@
 但是香港政府周日对这一任命作出了辩护。"这一决定是基于对个人综合素质的考量，包括能力、专业、履历、人品和服务大众的意愿"，一位特区政府发言人在声明中指出。</p>
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXMh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲青年团队结束反华抗议登岛之行</a>
 </h2>
@@ -109,7 +109,7 @@
 尽管菲律宾的军事实力是东南亚地区最弱的，但该国近年来已经多次对中国在南中国海域的主权要求提出挑战。菲政府还在海牙国际仲裁法庭就主权纠纷提起了诉讼，尽管中方始终拒绝接受相关的仲裁。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXMf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：书店老板何处迎新年？</a>
 </h2>
@@ -149,7 +149,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXKs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">矛盾激化 沙特伊朗唇枪舌战</a>
 </h2>
