@@ -51,7 +51,7 @@
 </h2>
 <p>台湾总统候选人电视政见发表会及辩论会已经落幕，台湾大选也进入最后两周冲刺期，究竟电视辩论会是否能左右台湾人民的选择？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_france_attack" target="bbc-mirror">法国清真寺外撞士兵者“非恐怖组织成员”</a>
 </h2>
