@@ -60,7 +60,7 @@
 [摘编自其它媒体，不代表德国之声观点]</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXld?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">沙特伊朗相争 石油价格上涨</a>
 </h2>
@@ -152,7 +152,7 @@ BMO资本市场公司（BMO Capital markets）的油气资产分析师由此认�
 继沙特之后，巴林也宣布与伊朗断绝外交关系，并责令伊朗外交人员在48小时内离境。阿联酋召见伊朗特使，宣布降低对伊朗的外交级别。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXl4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：北京禁言到境外？</a>
 </h2>
@@ -586,7 +586,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXWW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印度东北部发生强烈地震</a>
 </h2>
