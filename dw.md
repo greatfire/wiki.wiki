@@ -630,7 +630,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXPz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">师生民众抗议李国章任港大校委会主席</a>
 </h2>
