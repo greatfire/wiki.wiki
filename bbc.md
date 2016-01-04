@@ -75,7 +75,7 @@
 </h2>
 <p>2015，现实让人们从“嗨”中清醒。展望2016，中国龙脚步仍将放慢，印度象挺身不乏磕绊；日本大同小异；澳洲运数已尽？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_taiwan_macau_cat_torture" target="bbc-mirror">台大澳门侨生虐猫致死引起台民众公愤</a>
 </h2>
@@ -93,13 +93,13 @@
 </h2>
 <p>中国与四邻国对南海主权声索之挑战，虽然自二战结束以来陆续发生，但最严重的冲突，是在冷战结束后因受到“外援”才开始尖锐化。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_views_south_china_sea" target="bbc-mirror">观点：南海争议中的中国与国际法</a>
 </h2>
 <p>中国与四邻国对南海主权声索之挑战，虽然自二战结束以来陆续发生，但最严重的冲突，是在冷战结束后因受到“外援”才开始尖锐化。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_saudi_iran_row" target="bbc-mirror">沙特勒令伊朗外交人员48小时内离境</a>
 </h2>
