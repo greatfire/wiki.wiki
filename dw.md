@@ -62,7 +62,7 @@ rechts
 周一，德国政府发言人赛伯特（Steffen Seibert）在柏林表示，即使波兰存在反民主化的发展趋势，这也应该由欧盟委员会来进行审议。</p>
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXsn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“中国传播恐慌气氛”</a>
 </h2>
@@ -688,7 +688,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXUW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">沙特与伊朗断交</a>
 </h2>
