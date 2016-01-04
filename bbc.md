@@ -21,13 +21,13 @@
 </h2>
 <p>来自印度尼西亚的消息称，由中国承建的印尼第一座高铁将于本月21日正式开始动工，并预计在2018年竣工。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160104_iv_regina_ip" target="bbc-mirror">港新民党主席叶刘淑仪评铜锣湾书店案：“这个事情有很多疑点”</a>
 </h2>
 <p>香港亲民党主席、特区政府行政会议成员、立法会议员、前香港保安局局长叶刘淑仪接受了BBC中文网记者叶靖斯的采访。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_hk_bookstore_uk" target="bbc-mirror">英国对港书店工作人员失踪报道“深表关切”</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>在台湾，发起联署抗议香港铜锣湾书局人员“被失踪”事件的一个民间组织向BBC中文网表示，台湾政府和民间应该关心此一事件。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_china_stock_plunge" target="bbc-mirror">中国股市新年首盘重挫　带动亚股下跌</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>墨西哥莫雷洛斯州州长拉米雷斯在新市长就职不足24小时被枪杀后，接管15座城镇的警察控制权。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_hongkong_bookstore_row" target="bbc-mirror">梁振英评铜锣湾书店案：香港以外执法人员不可执法</a>
 </h2>
