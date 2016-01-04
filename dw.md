@@ -17,6 +17,178 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HXXE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">学者：难民同低收入群体将发生分配冲突</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）设址慕尼黑的德国经济研究所（Ifo）所长辛恩（Hans-Werner Sinn）在周一（1月4日）一期的《每日镜报》上表示，一旦移民可以自由入境，社会福利国家就一定会受到严重影响，国内最贫者亦将首当其冲。</p>
+<p>
+这位著名经济学家认为，最重要的是如何使难民融入就业市场。他同时强调，在这方面，不能过高估计难民们的质量。他指出，目前在土耳其收容营生活的叙利亚难民中，有一半人不具备德国就业市场上所需的最低标准的计算能力。</p>
+<p>
+<b>拒绝举新债为融入大业融资</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18956824/18895330" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18895330_404,00.jpg" alt="Deutschland Deutschkurs für Flüchtlinge in Bonn" title="难民融入是德国面临的最大难题之一"></a>
+<p>难民融入是德国面临的最大难题之一</p>
+</div>
+<p>辛恩表示，移民和德国人中较贫困群体之间会发生与社会福利措施有关的竞争。他指出，根据Ifo经济研究所的计算结果，德国今年一年就需为难民融入花费210亿欧元。他警告政府，不应通过举新债来为融入事业融资。他强调，必须充分动用现有的预算，而现在，德国国家财政尚有盈余，2016年亦有望实现收支平衡，因此，不举新债是可能的。</p>
+<p>
+他建议，为能支付难民问题带来的费用，必须在其它方面实施紧缩政策，减少开支。他承认，"这是一个困难的政治决定"。</p>
+<p>
+<b>松动最低工资规定</b></p>
+<p>
+有人建议，不对难民实行最低工资制，以便使他们容易找到工作。辛恩对此表示拒绝。 他指出，若仅让难民成为例外，那他们就会成为本国就业人员的竞争者，经由更低薪资，抢走饭碗。</p>
+<p>
+辛恩呼吁全面改革最低工资制，对包括本国人和难民在内的所有新就业者都实行例外。根据他的看法，总体上，应在就业初期数年，不适用最低工资制。</p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HXXm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">IS向英国发出威胁 "终有一天会侵入你们的土地"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"伊斯兰国" （ IS ）昨日（1月3日）在互联网上发布了一段视频，画面可以看到五名男子对他们在拉卡（Raqqa）进行摄影和照相进行"忏悔"。视频中可以看到IS媒体部门的标志。</p>
+<p>
+5名男子逐一表示，他们将在拉卡拍摄的视频或者照片发到土耳其。拍摄的内容包括市民的生活和圣战者的活动。</p>
+<p>
+这些男子说阿拉伯语，他们被称之为"敌人"。之后的画面可以看到，他们身穿橙色的囚服在沙漠中跪成一排，被蒙面枪手打死。到目前为止，这段视频的真实性尚未得到核实。</p>
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="18875184">
+<div class="mediaItem" data-media-id="18875184">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2015/bchi151125_002_is_01v_sd"><input type="hidden" name="file_duration" value="75"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="一分钟告诉你，IS钱从何来"><input type="hidden" name="media_id" value="18875184"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="/image/0,,18883120_302,00.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">	01:15
+</span>
+</div>
+
+</div>
+
+<div class="teaserContentWrap share" style="display:none;">
+<div class="buttons">
+<span class="button right closeShare"></span>
+</div>
+<div class="shareInfo">
+<h4>分享</h4>
+<h2>看图说话：一分钟告诉你，IS钱从何来</h2>
+<p>
+<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/1681/18875184">发送</a>
+<span dir="ltr">
+<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1HCIS%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5', '18875184', '18', 'facebook')">Facebook</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5+http%3A%2F%2Fdw.com%2Fp%2F1HCIS%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5', '18875184', '18', 'twitter')">推特</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0is%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5%2Fav-18875184%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5', '18875184', '18', 'google')">Google+</a>
+</span>
+
+<span dir="ltr" class="share_whatsapp" style="display: none;">
+<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0is%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5%2Fav-18875184%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5', '18875184', '18', 'whatsapp')">Whatsapp</a>
+</span>
+
+<script type="text/javascript">
+$(document).ready(function(){
+if (typeof MobileEsp != undefined) {
+if (MobileEsp.DetectIphoneOrIpod() || MobileEsp.DetectAndroid()) {
+$('.share_whatsapp').show();
+}
+}
+});
+</script><span dir="ltr" class="share_tumblr">
+<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0is%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5%2Fav-18875184%3Fmaca%3Dzh-Tumblr-sharing&name=%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5', '18875184', '18', 'tumblr')">Tumblr</a>
+</span>
+
+
+
+<span dir="ltr" class="share_qzone">
+<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0is%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5%2Fav-18875184%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5', '18875184', '18', 'qzone')">Qzone</a>
+</span>
+
+
+
+<span dir="ltr" class="share_weibo">
+<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0is%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5%2Fav-18875184%3Fmaca%3Dzh-Weibo-sharing&title=%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5', '18875184', '18', 'weibo')">Weibo</a>
+</span>
+
+
+
+<span dir="ltr" class="share_renren">
+<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0is%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5%2Fav-18875184%3Fmaca%3Dzh-Renren-sharing&title=%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5', '18875184', '18', 'renren')">Renren</a>
+</span>
+
+
+
+<span dir="ltr" class="share_douban">
+<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0is%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5%2Fav-18875184%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5', '18875184', '18', 'douban')">Douban</a>
+</span>
+
+
+
+<span dir="ltr" class="share_kaixin">
+<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0is%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5%2Fav-18875184%3Fmaca%3Dzh-Kaixin-sharing&title=%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5', '18875184', '18', 'kaixin')">Kaixin</a>
+</span>
+
+
+
+<span dir="ltr" class="share_digg">
+<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0is%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5%2Fav-18875184%3Fmaca%3Dzh-Digg-sharing&title=%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5', '18875184', '18', 'digg')">Digg</a>
+</span>
+
+
+
+<span dir="ltr" class="share_newsvine">
+<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0is%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5%2Fav-18875184%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5', '18875184', '18', 'newsvine')">Newsvine</a>
+</span>
+
+
+</p>
+<p><strong>固定链接</strong> http://dw.com/p/1HCIS</p>
+</div>
+</div>
+<div class="teaserContentWrap information">
+<h2>一分钟告诉你，IS钱从何来 </h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div>
+<p>在这5名男子被枪决之前，一个说英语的蒙面男子对英国首相卡梅伦向IS发出挑战进行了讽刺，他还将这些男子称为"间谍"。这名蒙面男子还威胁表示，IS将向英国发起攻击："我们会将圣战继续下去，终有一天会入侵你们的国家，在那里实行伊斯兰教法。"</p>
+<p>
+英国参与打击IS的空袭行动。上周日，英国外交部表示已看过视频并将对内容进行调查和评估。</p>
+<p>
+有专家指出，IS往往会在战场上遇挫时发表宣传视频。</p>
+<p>
+大约10天前（12月27日），联盟军曾宣布重新赢得了对伊拉克
+<a href="http://dw.com/zh/%E6%8B%89%E9%A9%AC%E8%BF%AA%E6%88%98%E5%BD%B9%E6%98%AF%E5%90%A6%E6%84%8F%E5%91%B3%E7%9D%80%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E6%9C%AB%E6%97%A5%E5%B0%86%E8%87%B3/a-18936297">拉马迪</a>
+（Ramadi）的控制权。自去年5月起拉马迪被IS占据。</p>
+<p>
+12月26日，在叙利亚北部，由库尔德人和阿拉伯士兵联盟攻占了自2014年落入"伊斯兰国"之手的迪什林水坝（Tishreen Dam）。</p>
+
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HXWW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印度东北部发生强烈地震</a>
 </h2>
 <p>
@@ -104,7 +276,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXPz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">师生民众抗议李国章任港大校委会主席</a>
 </h2>
@@ -699,81 +871,6 @@ rechts
 <p>
 去年，100多万难民涌入欧洲，他们中的许多来自叙利亚、伊拉克和阿富汗。2015年，约700名难民在从土耳其到希腊途中溺水丧生，其中大部分是儿童。</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HX4R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">预在希腊建难民纪念碑 艾未未寻赞助商</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国雕塑家、人权活动家艾未未计划在希腊莱斯博斯岛（ Insel Lesbos ）建造一座突显难民困境的纪念碑。艾未未周五（1月1日）在雅典对德新社记者表示，"作为一个人和一个艺术家，我在岛上所看到的一切，令我触动极大。"</p>
-<p>
-此前，艾未未到访该岛，并对岛上难民境况有了自己的了解。莱斯博斯岛每天仍迎接上千名难民。艾未未说，"我们经历了这一历史性事件，身为艺术家我也要投入其中。"</p>
-<p>
-关于建造一座什么样的纪念碑这位艺术家没有透露更多具体设想。他说，"事情并不简单，一切还在筹划中。"艾未未和他的工作人员在岛上建立一个工作室。同时，他的一些学生也参与纪念碑的设计项目中。估计今年年底前将完成纪念碑的建造。艾未未补充说，"我期待有赞助商的加盟。"</p>
-<p>
-他在雅典举行的新闻发布会上接着说道，"这里难民潮引发的人道主义危机的程度是我上岛之前，无法想象的。"莱斯博斯岛的居民，志愿者和当局都倾尽全力帮助难民。艾未未说，"难民必须获得救助。"他认为这个世界还没有真正理解到，为希腊和欧盟国家的难民提供帮助是多么重要。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
-<p lang="en" dir="ltr">Last week <a href="https://twitter.com/aiww">@aiww</a> was Instagramming from the Uffizi; now, refugees & volunteers on Lesbos <a href="https://t.co/gBYSlvu8OJ">https://t.co/gBYSlvu8OJ</a> <a href="https://t.co/dBA5xrZS6g">pic.twitter.com/dBA5xrZS6g</a></p>— Robert Mackey (@RobertMackey) <a href="https://twitter.com/RobertMackey/status/682294875602182146">December 30, 2015</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-莱斯博斯岛市长贾里诺（Spyros Galinos）此前一天曾表示，纪念碑将向全世界传递难民需要救助和援助的信息。据官方数据显示，2015年有超过85万移民和难民通过爱琴海到达欧洲寻求庇护。至少500人溺水身亡。数十人失踪。</p>
-<p>
-艾未未本周稍早上岛后，在推特上发表了照片和一小段他拍摄的视频。其中一张照片上显示，58岁的艾未未在海边高举一件儿童救生衣。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18955039/18719818" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18719818_401,00.jpg" alt="Großbritannien Demo für Flüchtlinge in London Ai Weiwei und Anish Kapoor" title="艾未未和英国艺术家安尼施·卡普尔9月17日在伦敦的难民声援活动上"></a>
-<p>艾未未和英国艺术家安尼施·卡普尔9月17日在伦敦的难民声援活动上</p>
-</div> <p>
-去年9月，艾未未在一次伦敦之行时表示，他对德国在接待难民问题上表现出的"文明程度"感到"非常自豪"。艾未未的儿子目前生活在德国。他在伦敦与其他艺术家参加了一个声援难民的活动。</p>
-<p>
-去年，100多万难民涌入欧洲，他们中的许多来自叙利亚、伊拉克和阿富汗。2015年，约700名难民在从土耳其到希腊途中溺水丧生，其中大部分是儿童。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HX3T?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马英九元旦文告 朝野隔空交火</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）<b>维持现状是台湾共识</b></p>
-<p>
-2016年第一天，马总统在元旦祝词中强调，两岸和平的现状是一步步累积，绝不是天上掉下来，任何一位中华民国总统都应该要用心珍惜，他也呼吁未来政府的两岸政策，能延续当前务实、有效的方向。</p>
-<p>
-马英九指出，活路外交并不是消极的不作为，而是停止与大陆在国际社会无谓的挖角战，维持现状可说是台湾共识，而九二共识、一中各表，则是两岸交流的基础，也就是两岸共识。台湾一旦走回"烽火外交"的老路，历史将会重演，可能再次陷入前任政府邦交国频频断交、国际组织不得其门而入的困境。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18954979/18833680" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18833680_401,00.jpg" alt="Taiwan Singapur Treffen Ma Ying-jeou und Xi Jinping" title="去年11月备受瞩目的“习马会”"></a>
-<p>去年11月备受瞩目的“习马会”</p>
-</div> <p>
-<b>蔡英文批评马总统离人民很遥远</b></p>
-<p>
-马总统的元旦文告内容，从两岸关係到外交，还有经济、废核等议题，都是冲着民进党总统候选人蔡英文而来。蔡英文在选举造势活动中勐烈回击，烽火外交是国民党所贴的标籤，她是希望外交能採取一个积极的态度，让台湾的空间可以扩张。</p>
-<p>
-蔡英文批评，马总统说台湾是稳中求进、渐入佳境，这让全国人民都觉得，马总统真的离人民很遥远，她提醒自己，绝对不要做一个"数字总统"。蔡英文说，再过15天，终于可以用选票教训这个政府。</p>
-<p>
-蔡英文全力反击，民进党中央也发表声明，马总统刻意批评并扭曲在野党的努力，饰词狡辩也不能掩饰执政无能，反而将元旦文告拿来刻意攻讦在野党，意在对下一个政府说三道四，实非民主国家常态，马总统显然已经失格。</p>
-<p>
-<b>学者分析马总统民调低迷原因</b></p>
-<p>
-对于民进党的砲火，总统府方面也措辞强硬。总统府发言人陈以信说，民进党竟以不当言语对现任总统进行人身攻击，民进党蔡英文主席应该立即公开道歉，而且蔡英文明明还没当选，民进党岂可以''下任政府''自居，还有没有把人民手中的选票放在眼裡？</p>
-<p>
-马总统对两岸和平、国际关係两大政绩沾沾自喜，但文化大学教授杨泰顺投书媒体指出，民众若不是觉得理所当然，便是认为与自己生活关係不大，民众在评价政府好坏时，对外关系成就所佔的比重总是最轻的，这可能是马总统民调不佳的原因。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
