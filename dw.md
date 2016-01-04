@@ -17,6 +17,59 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HXld?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">沙特伊朗相争 石油价格上涨</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周一早盘美国西得克萨斯中间基原油(West Texas Intermediate/WTI)的2月期货价格上涨2%，达到每桶37.81美元。北海布伦特原油的2月期货价格也上涨2.44%，达到每桶38.19美元。<br>
+新加坡IG Marktes的市场战略分析员贝尔纳德·奥（Bernard Aw）表示，沙特阿拉伯周日决定驱逐伊朗外交官及关闭伊朗驻利雅得使馆的决定导致本轮石油价格上涨。<br>
+“新年伊始，石油价格出现回升，这是亚洲市场对于中东地缘政治紧张态势可能影响石油供给所作出的反应，” 贝尔纳德·奥他对法新社如此表示。<br>
+在利雅得政府决定驱逐伊朗外交官之前一天，伊朗示威者冲击沙特驻德黑兰大使馆，以抗议沙特政府处决什叶派教长尼姆尔。伊朗最高宗教领袖哈梅内伊警告沙特很快将为此付出代价。由于担心本已动荡不安的中东地区局势进一步激化，美国已经迫切呼吁该地区各国领导人尽力缓解紧张气氛。<br></p>
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="18957389">
+<div class="mediaItem" data-media-id="18957389">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2016/bchi160104_001_protestesaudi_01f_sd"><input type="hidden" name="file_duration" value="147"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="沙特大规模处决反对派 引发伊朗激烈抗议"><input type="hidden" name="media_id" value="18957389"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2016/bchi160104_001_protestesaudi_01f.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">	02:27
+</span>
+</div>
+
+</div>
+<div class="teaserContentWrap information">
+<h2>沙特大规模处决反对派 引发伊朗激烈抗议</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div>
+<p>不过，尽管石油价格出现反弹，分析家依然认为全球石油供过于求的基本面没有改变，长期内石油价格依然将受到这一因素的影响。<br>
+“除非我们能观察到这两个国家以及其他石油生产国的产显著减少，否则供过于求的问题将依然存在，这意味着石油价格将在长期内依然面临压力。”<br>
+安永咨询公司（EY）的石油问题专家古普塔（Sanjeev Gupta）则对法新社表嫂，“持续的负面消息会导致价格上涨，但目前的供给过剩局面将会遏制任何价格猛增的可能。”<br>
+沙特阿拉伯是石油输出国组织“欧佩克”（OPEC）成员中最大的石油生产国。去年12月，尽管石油价格持续下跌，但该国拒绝减产。另一个“欧佩克”重要成员国伊朗则刚刚从西方因为该国核计划而施加的制裁措施中稍稍解脱，目前正加紧开采石油。<br><strong>石油业前景惨淡</strong><br>
+目前原油价格处于11年最低点，世界最大的石油和天然气生产商正面临数十年来最为漫长的投资收缩期。2016年，各大油气厂商已经宣布将减少开支、出售资产、裁员以及拖迟建设项目。<br>
+根据奥斯陆Rystad Energy咨询公司的数字，2016年全球石油和天然气投资将陷入六年以来的最低谷，总额为5220亿美元，比2015年的5950亿美元大幅减少22%。<br>
+“这将是1986年石油价格滑坡之后，我们首次迎来连续两年投资萎缩的情况，” Rystad Energy公司油气市场副总裁图恩豪根（Bjoernar Tonhaugen）对路透社表示。<br>
+在2010年至2015年原油价格经历快速上涨，每桶价格超过100美元，而现在各家企业预计将集中精力于利润率最高的一些经营活动中。<br>
+BMO资本市场公司（BMO Capital markets）的油气资产分析师由此认为，在可预见的未来一段时间内，石油生产和开采将不会出现实质性的增长。</p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HXUW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林政府呼吁沙特与伊朗之间举行对话</a>
 </h2>
 <p>
@@ -241,7 +294,7 @@ Pegida运动在多数联邦州都不在宪法保卫局的监视范围内。在�
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXZU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">梁振英：基本法不允许跨境执法</a>
 </h2>
@@ -514,7 +567,7 @@ $('.share_whatsapp').show();
 缅甸和不丹两国境内也有明显震感。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXUY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新年首日交易，中国股市大跌</a>
 </h2>
@@ -856,38 +909,6 @@ rechts
 <a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%8F%AF%E8%83%BD%E4%B8%BA%E5%8D%97%E4%B8%AD%E5%9B%BD%E6%B5%B7%E8%AF%89%E8%AE%BC%E4%BB%98%E5%87%BA%E5%9B%BD%E9%99%85%E4%BB%A3%E4%BB%B7/a-18888835">非法建造的机场</a>
 进行了一次试飞，这是斯普拉特利群岛（中国称南沙群岛，越南称之为长沙群岛）的一部分。黎海平在一份声明中表示，中国此举严重侵犯了越南对斯普拉特利群岛的主权，违背了两国高层领导人签署的《指导解决中国和越南海上问题基本原则协议》。<br><br>
 越南向中国驻越南大使馆递交了抗议照会，要求中国不要重复这样的行动。</p>
-<p>
-中国和越南两个共产党领导的国家都强调对南中国海拥有主权。2014年，北京政府在接近越南的主权争议海域建造石油钻井平台，在越南引发反华暴力冲突。<br><br>
-去年年底，中国在
-<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E8%AE%A1%E5%88%92%E5%9C%A8%E4%BA%89%E8%AE%AE%E5%B2%9B%E7%A4%81%E9%99%84%E8%BF%91%E9%83%A8%E7%BD%B2%E5%86%9B%E9%98%9F/a-18887379">永暑礁修建的机场竣工</a>
-。安全专家说，大多数中国军用飞机可以在此降落。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18955706/18953155" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18953155_401,00.jpg" alt="China Inseln Süd China Meer " title="南中国海有争议岛屿"></a>
-<p>南中国海有争议岛屿</p>
-</div> <p>
-去年11月中国国家主席习近平访问了河内，当时正值越南人领导人5年一次换届的不确定时期，传统上与北京关系亲近的越南越来越受到美国等西方国家的注意。在习近平访问越南期间，双方商定共同维护海上稳定，建立信任关系。</p>
-<p>
-南中国海蕴藏着丰富的石油和天然气，每年途径南海航道的国际贸易额价值高达5 万亿美元。中国声称对几乎所有的南中国海海域拥有主权，并在中国所控制的岛屿上修建军事设施。<br><br>
-除了越南和中国，文莱、马来西亚、菲律宾和台湾也对该海域有领土要求。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HXFC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国外交部：“不接受越方的无理指责”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）越南外交部发言人黎海平说，中国在南中国海永暑礁（Fiery Cross Reef）
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%8F%AF%E8%83%BD%E4%B8%BA%E5%8D%97%E4%B8%AD%E5%9B%BD%E6%B5%B7%E8%AF%89%E8%AE%BC%E4%BB%98%E5%87%BA%E5%9B%BD%E9%99%85%E4%BB%A3%E4%BB%B7/a-18888835">非法建造的机场</a>
-进行了一次试飞，这是斯普拉特利群岛（中国称南沙群岛，越南称之为长沙群岛）的一部分。黎海平在一份声明中表示，中国此举严重侵犯了越南对斯普拉特利群岛的主权，违背了两国高层领导人签署的《指导解决中国和越南海上问题基本原则协议》。<br><br>
-越南向中国驻越南大使馆递交了抗议照会，要求中国不要重复这样的行动。</p>
-<p>
-周六晚些时候，中国外交部发言人华春莹回应称：“中国南沙群岛永暑礁新建机场已竣工。中国政府征用民航飞机对该机场进行校验试飞，旨在测试该机场设施是否符合民用航空标准。有关活动完全是中方主权范围内的事情。中国对南沙群岛及其附近海域拥有无可争辩的主权。中方不接受越方的无理指责。当前中越关系总体保持发展势头。希望越方同中方相向而行，以实际行动推动中越双边关系持续健康稳定发展。”</p>
 <p>
 中国和越南两个共产党领导的国家都强调对南中国海拥有主权。2014年，北京政府在接近越南的主权争议海域建造石油钻井平台，在越南引发反华暴力冲突。<br><br>
 去年年底，中国在
