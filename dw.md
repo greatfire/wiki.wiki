@@ -60,7 +60,7 @@
 早在去年9月，大众集团就已经承认在柴油汽车上安装操纵尾气排放数据软件的行为。但是到目前为止，该公司仍未予美国环保部门就召回汽车以卸载操纵程序的事宜达成共识。除了大众品牌之外，同属该集团旗下的奥迪和保时捷也受到丑闻的影响。据悉，有将近60万辆柴油车都被安装了这种叫做"Defeat Device"的非法软件，以在接受尾气排放检测的时候提供伪造数据。一位大众汽车公司的发言人周一晚在总部沃尔夫斯堡表示："我们目前还不了解诉讼文书的具体细节内容，将会首先对此进行评估。"但是他也表示，大众方面始终和相关机构保持着沟通。</p>
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXvQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2015德国接待难民破百万</a>
 </h2>
@@ -92,7 +92,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXum?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">波兰媒体法改革引争议 欧盟本月开会审议</a>
 </h2>
@@ -139,7 +139,7 @@ rechts
 周一，德国政府发言人赛伯特（Steffen Seibert）在柏林表示，即使波兰存在反民主化的发展趋势，这也应该由欧盟委员会来进行审议。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXsn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“中国传播恐慌气氛”</a>
 </h2>
