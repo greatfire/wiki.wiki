@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_us_saudi_iran_crisis" target="bbc-mirror">美国国务卿克里敦促沙特及伊朗保持克制</a>
+</h2>
+<p>沙特阿拉伯与伊朗的紧张关系进一步升级，沙特宣布与伊朗断绝外交关系，以报复伊朗民众冲击沙特驻德克兰大使馆。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_world_analysis_iran_saudi_crisis" target="bbc-mirror">分析：伊朗沙特危机处于“最危险”时期</a>
 </h2>
 <p>随着形势恶化，伊朗和沙特两国就争夺该地区政治和宗教话语权的斗争，将从海湾地区影响到中东每一个主要冲突的地区。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>来自印度尼西亚的消息称，由中国承建的印尼第一座高铁将于本月21日正式开始动工，并预计在2018年竣工。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160104_iv_regina_ip" target="bbc-mirror">港新民党主席叶刘淑仪评铜锣湾书店案：“这个事情有很多疑点”</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>周一（1月4日），英国外交部发言人对BBC中文网表示，英国外交部已经关注到香港铜锣湾书店工作人员失踪的媒体报道，英国对此“深表关切”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_isis_video_british" target="bbc-mirror">英安全机构研究IS视频以试图确认行刑者</a>
 </h2>
@@ -75,25 +81,25 @@
 </h2>
 <p>国立台湾大学一名澳门侨生将校内一只知名的流浪猫虐待致死，引起公愤，也引发民众动物保护政策的关注。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_china_stock" target="bbc-mirror">中国股市下跌 你需要知道的四件事</a>
 </h2>
 <p>为什么今天中国股市下跌7%，并停止交易？这表明人们对中国市场的信心，以及更重要的经济持什么态度呢？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_views_south_china_sea" target="bbc-mirror">熊玠：南海争议中的中国与国际法</a>
 </h2>
 <p>中国与四邻国对南海主权声索之挑战，虽然自二战结束以来陆续发生，但最严重的冲突，是在冷战结束后因受到“外援”才开始尖锐化。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_views_south_china_sea" target="bbc-mirror">观点：南海争议中的中国与国际法</a>
 </h2>
 <p>中国与四邻国对南海主权声索之挑战，虽然自二战结束以来陆续发生，但最严重的冲突，是在冷战结束后因受到“外援”才开始尖锐化。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_saudi_iran_row" target="bbc-mirror">沙特勒令伊朗外交人员48小时内离境</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_mexico_mayor_shooting" target="bbc-mirror">墨西哥市长上任仅一日即遭枪杀　州长接管警察权</a>
 </h2>
 <p>墨西哥莫雷洛斯州州长拉米雷斯在新市长就职不足24小时被枪杀后，接管15座城镇的警察控制权。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_hongkong_bookstore_row" target="bbc-mirror">梁振英评铜锣湾书店案：香港以外执法人员不可执法</a>
-</h2>
-<p>香港行政长官梁振英称高度重视铜锣湾书店职工失踪事件，并称只有香港执法人员才有权在香港执法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
