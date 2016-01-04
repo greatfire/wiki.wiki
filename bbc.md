@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_china_indonesia_rail" target="bbc-mirror">中国承建印尼高铁项目将于本月开工</a>
+</h2>
+<p>来自印度尼西亚的消息称，由中国承建的印尼第一座高铁将于本月21日正式开始动工，并预计在2018年竣工。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160104_iv_regina_ip" target="bbc-mirror">港新民党主席叶刘淑仪评铜锣湾书店案：“这个事情有很多疑点”</a>
 </h2>
 <p>香港亲民党主席、特区政府行政会议成员、立法会议员、前香港保安局局长叶刘淑仪接受了BBC中文网记者叶靖斯的采访。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_hk_bookstore_uk" target="bbc-mirror">英国对港书店工作人员失踪报道“深表关切”</a>
 </h2>
@@ -33,7 +39,7 @@
 </h2>
 <p>英国安全情报机构正在研究“伊斯兰国”发布的视频，试图确认视频中操英国口音的男子和男孩的身份。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160104_fooc_asia_2016" target="bbc-mirror">记者来鸿：亚洲经济—谁家欢喜谁家忧</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>香港行政长官梁振英称高度重视铜锣湾书店职工失踪事件，并称只有香港执法人员才有权在香港执法。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_beijing_smog_new_year" target="bbc-mirror">冷空气南下　笼罩北京元旦假期雾霾消散</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160103_china_property_migrant" target="bbc-mirror">中国希望农民工城市购房缓解经济压力</a>
 </h2>
 <p>中国希望农民工在小城市购买住房以缓解房地产业的压力，中国经济增长的15%来自房地产业。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160103_saudi_iran_ties" target="bbc-mirror">沙特宣布与伊朗断绝外交关系</a>
-</h2>
-<p>沙特宣布与伊朗断绝外交关系。此前，沙特处决著名什叶派教士，在什叶派穆斯林占主导的地区老对手伊朗引发抗议浪潮。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
