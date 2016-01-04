@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_india_quake" target="bbc-mirror">印度缅甸边境6.8级地震中国西藏广泛有感</a>
+</h2>
+<p>印度与缅甸接壤的曼尼普尔邦发生里氏6.8级地震，中国西藏自治区有强烈震感，目前暂无伤亡报告。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160103_china_property_migrant" target="bbc-mirror">中国希望农民工城市购房缓解经济压力</a>
 </h2>
 <p>中国希望农民工在小城市购买住房以缓解房地产业的压力，中国经济增长的15%来自房地产业。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_iran_saudi_protest" target="bbc-mirror">中东各地爆发反沙特处死什叶派教士抗议</a>
 </h2>
 <p>沙特政府宣布处死知名什叶派教士尼姆尔，引发中东什叶派地区大规模抗议浪潮。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160102_uk_rail_fare_increase" target="bbc-mirror">英国车票新年涨价 公众怨声载道</a>
-</h2>
-<p>尽管公众抱怨服务差、拥挤、不准时，英国铁路、地铁票新年仍然平均涨价1.1%。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
