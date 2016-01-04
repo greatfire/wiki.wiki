@@ -291,7 +291,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXWW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印度东北部发生强烈地震</a>
 </h2>
