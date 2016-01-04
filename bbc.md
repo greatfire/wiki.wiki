@@ -33,7 +33,7 @@
 </h2>
 <p>中国天气预报称节后北方冷空气已推进至北京，雾霾南散。此前北京元旦假期笼罩在重度空气污染之中。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_india_quake" target="bbc-mirror">印度缅甸边境6.8级地震中国西藏广泛有感</a>
 </h2>
