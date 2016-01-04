@@ -33,13 +33,13 @@
 </h2>
 <p>沙特宣布与伊朗断绝外交关系。此前，沙特处决著名什叶派教士，在什叶派穆斯林占主导的地区老对手伊朗引发抗议浪潮。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160103_eu_poland_media_law" target="bbc-mirror">欧盟准备对波兰新媒体法采取行动</a>
 </h2>
 <p>欧盟高级官员威胁，要对波兰政府推出新媒体法采取法律行动。新法授予波兰政府委派公营广播机构负责人的权力，引起争议。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160103_india_air_base_attack" target="bbc-mirror">印度空军基地遇袭 战斗延续到第二天</a>
 </h2>
