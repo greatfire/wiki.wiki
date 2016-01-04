@@ -62,7 +62,7 @@ rechts
 周一，德国政府发言人赛伯特（Steffen Seibert）在柏林表示，即使波兰存在反民主化的发展趋势，这也应该由欧盟委员会来进行审议。</p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXsn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“中国传播恐慌气氛”</a>
 </h2>
@@ -160,7 +160,7 @@ rechts
 BMO资本市场公司（BMO Capital markets）的油气资产分析师由此认为，在可预见的未来一段时间内，石油生产和开采将不会出现实质性的增长。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXUW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林政府呼吁沙特与伊朗之间举行对话</a>
 </h2>
@@ -722,7 +722,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXPz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">师生民众抗议李国章任港大校委会主席</a>
 </h2>
