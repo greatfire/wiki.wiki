@@ -42,7 +42,7 @@
 但是香港政府周日对这一任命作出了辩护。"这一决定是基于对个人综合素质的考量，包括能力、专业、履历、人品和服务大众的意愿"，一位特区政府发言人在声明中指出。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXMh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲青年团队结束反华抗议登岛之行</a>
 </h2>
