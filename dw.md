@@ -54,7 +54,7 @@
 继沙特之后，巴林也宣布与伊朗断绝外交关系，并责令伊朗外交人员在48小时内离境。阿联酋召见伊朗特使，宣布降低对伊朗的外交级别。</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXl4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：北京禁言到境外？</a>
 </h2>
@@ -91,7 +91,7 @@
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXhX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞典在瑞-丹出入境口岸恢复边检</a>
 </h2>
@@ -316,7 +316,7 @@ link:18838137的示威游行。</p>
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXXE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">学者：难民同低收入群体将发生分配冲突</a>
 </h2>
@@ -543,7 +543,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXUW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">沙特与伊朗断交</a>
 </h2>
