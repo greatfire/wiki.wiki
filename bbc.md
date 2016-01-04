@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_isis_video_british" target="bbc-mirror">英安全机构研究IS视频以试图确认行刑者</a>
+</h2>
+<p>英国安全情报机构正在研究“伊斯兰国”发布的视频，试图确认视频中操英国口音的男子和男孩的身份。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160104_fooc_asia_2016" target="bbc-mirror">记者来鸿：亚洲经济—谁家欢喜谁家忧</a>
+</h2>
+<p>2015，现实让人们从“嗨”中清醒。展望2016，中国龙脚步仍将放慢，印度象挺身不乏磕绊；日本大同小异；澳洲运数已尽？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_china_stock" target="bbc-mirror">中国股市下跌 你需要知道的四件事</a>
 </h2>
 <p>为什么今天中国股市下跌7%，并停止交易？这表明人们对中国市场的信心，以及更重要的经济持什么态度呢？</p>
@@ -51,7 +63,7 @@
 </h2>
 <p>2016年首个股市交易日，做为A股指标的沪深300指数跌幅达7%，二度触发熔断机制，全日暂停交易提前收盘。港股、台股也重挫逾百点。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_south_china_sea_japan" target="bbc-mirror">南海争端：日本批评中国在永暑礁机场试飞</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160103_vid_hongkong_bookstore_disappearance" target="bbc-mirror">视频：香港政党游行声援铜锣湾书店</a>
 </h2>
 <p>香港“禁书馆”铜锣湾书店五名股东、店员接连失踪，泛民主派政团到中国政府联络办抗议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160103_hongkong_university_protest" target="bbc-mirror">香港团体抗议李国章出任港大校委会主席</a>
-</h2>
-<p>香港大学校友关注组等20个团体，周日发起捍卫院校自主游行，反对李国章出任港大校委会主席。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160103_taiwan_election_china_tourists" target="bbc-mirror">台湾大选：选前陆客明显减少但港客增加</a>
-</h2>
-<p>先前有报道引述不具名中国官员的话称，在台湾2016年1月16日投票之前，中国方面将大幅度缩减陆客赴台的人数。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
