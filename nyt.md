@@ -134,7 +134,7 @@
 </h2>
 <p>20世纪的大部分时间里，华尔街23号都是J·P·摩根的总部。一位曾在香港轰动一时的英国艺术家，将在这里举办一个耗资300万美元的展览。这是他命中注定要做的事。                Todd Heisler/The New York Times                西蒙·伯奇在华尔街23号，这里将举办七层楼高的艺术展，名为“14号工厂”。                                    Richard Perry/The New York Times                    华尔街23号外观（左），它就在纽约证券交易所对面。        ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160103/03chinalaw/" target="nyt-mirror">困境中的中国司法改革：无法真正独立</a>
 </h2>
