@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_viewpoint_china_system_future" target="bbc-mirror">观点：只有中国制度才有未来</a>
+</h2>
+<p>在当今世界所有的世俗文明中，只有中国的制度模式在开放度、自由度和治理能力之间找到了平衡，有前行创造辉煌的可能。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_japan_russia_islands" target="bbc-mirror">日本首相呼吁同俄罗斯谈判缔结和平条约</a>
 </h2>
 <p>日本首相安倍呼吁同俄罗斯总统普京谈判，让日本和俄罗斯两国能够就和平条约展开谈判。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>香港亲民党主席、特区政府行政会议成员、立法会议员、前香港保安局局长叶刘淑仪接受了BBC中文网记者叶靖斯的采访。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_hk_bookstore_uk" target="bbc-mirror">英国对港书店工作人员失踪报道“深表关切”</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>在台湾，发起联署抗议香港铜锣湾书局人员“被失踪”事件的一个民间组织向BBC中文网表示，台湾政府和民间应该关心此一事件。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_china_stock_plunge" target="bbc-mirror">中国股市新年首盘重挫　带动亚股下跌</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_beijing_smog_new_year" target="bbc-mirror">冷空气南下　笼罩北京元旦假期雾霾消散</a>
 </h2>
 <p>中国天气预报称节后北方冷空气已推进至北京，雾霾南散。此前北京元旦假期笼罩在重度空气污染之中。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_india_quake" target="bbc-mirror">印度缅甸边境6.8级地震中国西藏广泛有感</a>
-</h2>
-<p>印度与缅甸接壤的曼尼普尔邦发生里氏6.8级地震，中国西藏自治区有强烈震感，目前暂无伤亡报告。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
