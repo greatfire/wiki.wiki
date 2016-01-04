@@ -17,6 +17,51 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HXvh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国司法部状告大众违反清洁空气法</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国司法部针对大众汽车的尾气数据操纵丑闻提起了金额数以十亿计的民事诉讼案。据该机构周一在华盛顿宣布，指控大众公司违反了《清洁空气法》（Clean Air Act）。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%BD%AF%E4%BB%B6%E6%9B%B4%E6%96%B0%E4%B9%9F%E6%B2%A1%E7%94%A8-%E5%A4%A7%E4%BC%97%E8%B5%94%E5%81%BF%E5%B0%86%E5%9B%A0%E5%9B%BD%E8%80%8C%E5%BC%82/a-18837601" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">软件更新也没用？ 大众赔偿将“因国而异”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国汽车监管机构称，单纯的软件更新无法解决50多万辆受“尾气门”影响的大众柴油车的问题。大众还公司表示，将对各个市场采取不同的赔偿措施。 (09.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%8E%AF%E4%BF%9D%E7%BB%84%E7%BB%87%E5%B0%B1%E5%A4%A7%E6%B0%94%E6%B1%A1%E6%9F%93%E8%B4%A3%E4%BB%BB%E7%8A%B6%E5%91%8A%E5%A4%A7%E4%BC%97/a-18918134" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国环保组织就大气污染责任状告大众</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>因为尾气排放丑闻而焦头烂额的大众汽车公司在中国也惹上了官司：中国绿发会日前对大众汽车（中国）销售有限公司发起的诉讼已经获得法院的立案批准。 (15.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E5%B0%BE%E6%B0%94%E9%97%A8%E5%A5%A5%E8%BF%AA%E6%89%BF%E8%AE%A4%E5%AE%89%E8%A3%85%E8%BF%9D%E7%A6%81%E8%BD%AF%E4%BB%B6/a-18873326" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众“尾气门”：奥迪承认安装违禁软件</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>“尾气门”让大众汽车一刻也不得安宁。旗下的高端轿车生产商奥迪如今也承认，从2009年开始就在汽车上安装了违反美国法律的软件。尽管如此：大众汽车在欧洲已经迈开了走出危机的第一步。 (24.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>一位发言人表示，大众可能会面临高达数十亿美元的罚款。这一诉讼是在密歇根州法院提起的，随后又移交到了加利福尼亚州法院，在那里，对于大众车主集体诉讼案的准备工作也在同时进行。美国司法部表示，由于这是一桩民事诉讼，所以不会对大众追究刑事责任。</p>
+<p>
+早在去年9月，大众集团就已经承认在柴油汽车上安装操纵尾气排放数据软件的行为。但是到目前为止，该公司仍未予美国环保部门就召回汽车以卸载操纵程序的事宜达成共识。除了大众品牌之外，同属该集团旗下的奥迪和保时捷也受到丑闻的影响。据悉，有将近60万辆柴油车都被安装了这种叫做"Defeat Device"的非法软件，以在接受尾气排放检测的时候提供伪造数据。一位大众汽车公司的发言人周一晚在总部沃尔夫斯堡表示："我们目前还不了解诉讼文书的具体细节内容，将会首先对此进行评估。"但是他也表示，大众方面始终和相关机构保持着沟通。</p>
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HXvQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2015德国接待难民破百万</a>
 </h2>
 <p>
@@ -47,7 +92,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXum?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">波兰媒体法改革引争议 欧盟本月开会审议</a>
 </h2>
@@ -192,7 +237,7 @@ rechts
 BMO资本市场公司（BMO Capital markets）的油气资产分析师由此认为，在可预见的未来一段时间内，石油生产和开采将不会出现实质性的增长。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXUW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林政府呼吁沙特与伊朗之间举行对话</a>
 </h2>
@@ -886,51 +931,6 @@ $('.share_whatsapp').show();
 <p>
 [摘编自其它媒体，不代表德国之声观点]</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HXKs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">矛盾激化 沙特伊朗唇枪舌战</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周六深夜，愤怒的人群对沙特阿拉伯驻德黑兰大使馆进行了攻击。据伊朗Isna通讯社报道，示威者向使馆大楼投掷燃烧物，并且一度冲进了使馆区域内，随后又被警方驱赶出去。在什叶派占多数的伊朗，抗议主要针对的是沙特阿拉伯处死知名什叶派神职人员尼姆尔（Nimr Baker al-Nimr）和其他46人的事件。</p>
-<p>
-<b>伊朗和沙特：火药味越来越浓</b></p>
-<p>
-伊朗精神领袖哈梅内伊（Ayatollah Ali Chamenei）也出面警告沙特王室将面对"真主的报复"。"这名殉难的烈士因为不公正而流的鲜血将会迅速引发后果，真主之手将会对沙特政权领导者实施报复"，哈梅内伊在德黑兰对神职人员表示。"这位学者既没有鼓动人们采取武装斗争，也没有策划什么阴谋，他唯一所做的，就是公开发表批评性言论"。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18956058/18593384" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18593384_404,00.jpg" alt="Iran Ayatollah Ali Khamenei" title="伊朗精神领袖哈梅内伊（资料照片）"></a>
-<p>伊朗精神领袖哈梅内伊（资料照片）</p>
-</div>
-<p>与此同时，哈梅内伊也指责西方政府在这一事件上袖手旁观。那些"自称是自由、民主和人权卫士的人"现在反倒沉默了，这位伊朗精神领袖反问道："既然他们是支持民主和自由的，那么他们为什么要支持这个政府？"</p>
-<p>
-而在哈梅内伊的官方网页上，还发表了将沙特阿拉伯和"伊斯兰国"（IS）相提并论的内容。网页上展示了一张沙特负责行刑的刽子手照片，与之并排的是被称为"圣战者约翰"（Dschihadi John）的极端武装分子。照片下面的说明文字是："有什么区别吗？"这个"圣战者约翰"经常出现在"伊斯兰国"斩首视频中，人们认为他就是杀死多名西方人质的刽子手，此人据猜测可能已经死亡。</p>
-<p>
-沙特和伊朗两国之间的关系持续紧张。沙特官方媒体SPA通讯社援引利雅得一名外交发言人指责伊朗"无耻地"支持"恐怖主义"，威胁地区稳定。该声明还称，伊朗是"世界上最没有资格指责别的国家支持恐怖主义的政权"，因为德黑兰"自己就支持恐怖主义，并且因此而受到联合国和许多国家的谴责"。</p>
-<p>
-此前，沙特内政部就已经将德黑兰在此事上的立场称作"咄咄逼人"，利雅得外交部召见了伊朗驻沙特大使。</p>
-<p>
-<b>更多骚乱恐难避免</b></p>
-<p>
-伊朗外交部威胁称，沙特阿拉伯将会为其处死尼姆尔的行为付出"高昂的代价"。德黑兰一名发言人表示，"沙特政府一方面支持带有恐怖主义思想的极端主义势力，同时利用言辞上的打压和死刑作为工具来对付国内的政治对手"。"巴斯基"民兵的学生组织已经发出了周日继续在沙特驻德黑兰大使馆门前抗议示威的动员。据悉，在邻国伊拉克和巴林也发生了反对沙特的抗议活动。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18956058/18954983" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18954983_404,00.jpg" alt="Saudi-Arabien Protest gegen Hinrichtung Nimr al-Nimr" title="沙特1月2日宣布尼姆尔已经被处死"></a>
-<p>沙特1月2日宣布尼姆尔已经被处死</p>
-</div>
-<p>此次被执行死刑的56岁的尼姆尔是利雅得逊尼派王室政权坚定的反对者。在2011年"阿拉伯之春"期间的抗议浪潮中，他曾经支持沙特东部省的卡提夫（Qatif）和哈萨（Al-Hassa）两个地区独立。沙特一共有大约200万什叶派穆斯林，其中的大多数都聚居在上述两个地区。2012年7月，尼姆尔被捕就已经引起了什叶派的强烈抗议，在示威活动过程中，还有两名尼姆尔的支持者被打死。</p>
-<p>
-2014年10月，尼姆尔被一个特别法庭以煽动民众罪、不顺从王室统治罪和武器占有罪判处死刑。2015年底，沙特最高法院审核确认了这一判决。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
