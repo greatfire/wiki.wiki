@@ -39,7 +39,7 @@
 </h2>
 <p>印度与缅甸接壤的曼尼普尔邦发生里氏6.8级地震，中国西藏自治区有强烈震感，目前暂无伤亡报告。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160103_china_property_migrant" target="bbc-mirror">中国希望农民工城市购房缓解经济压力</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>欧盟高级官员威胁，要对波兰政府推出新媒体法采取法律行动。新法授予波兰政府委派公营广播机构负责人的权力，引起争议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160103_india_air_base_attack" target="bbc-mirror">印度空军基地遇袭 战斗延续到第二天</a>
 </h2>
