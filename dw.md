@@ -401,7 +401,7 @@ link:18838137的示威游行。</p>
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXXm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">IS向英国发出威胁 "终有一天会侵入你们的土地"</a>
 </h2>
