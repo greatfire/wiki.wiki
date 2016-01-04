@@ -21,13 +21,13 @@
 </h2>
 <p>印度与缅甸接壤的曼尼普尔邦发生里氏6.8级地震，中国西藏自治区有强烈震感，目前暂无伤亡报告。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160103_china_property_migrant" target="bbc-mirror">中国希望农民工城市购房缓解经济压力</a>
 </h2>
 <p>中国希望农民工在小城市购买住房以缓解房地产业的压力，中国经济增长的15%来自房地产业。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160103_saudi_iran_ties" target="bbc-mirror">沙特宣布与伊朗断绝外交关系</a>
 </h2>
