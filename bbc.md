@@ -21,7 +21,7 @@
 </h2>
 <p>日本外相岸田文雄称，日本对中国在南海永暑礁新建机场进行校验试飞“有深刻忧虑”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_mexico_mayor_shooting" target="bbc-mirror">墨西哥市长上任仅一日即遭枪杀　州长接管警察权</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>中国天气预报称节后北方冷空气已推进至北京，雾霾南散。此前北京元旦假期笼罩在重度空气污染之中。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_india_quake" target="bbc-mirror">印度缅甸边境6.8级地震中国西藏广泛有感</a>
 </h2>
