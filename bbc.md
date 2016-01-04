@@ -63,7 +63,7 @@
 </h2>
 <p>2015，现实让人们从“嗨”中清醒。展望2016，中国龙脚步仍将放慢，印度象挺身不乏磕绊；日本大同小异；澳洲运数已尽？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_taiwan_macau_cat_torture" target="bbc-mirror">台大澳门侨生虐猫致死引起台民众公愤</a>
 </h2>
