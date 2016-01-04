@@ -57,7 +57,7 @@
 </h2>
 <p>香港大学校友关注组等20个团体，周日发起捍卫院校自主游行，反对李国章出任港大校委会主席。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160103_taiwan_election_china_tourists" target="bbc-mirror">台湾大选：选前陆客明显减少但港客增加</a>
 </h2>
