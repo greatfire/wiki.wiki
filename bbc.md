@@ -69,7 +69,7 @@
 </h2>
 <p>周一（1月4日），英国外交部发言人对BBC中文网表示，英国外交部已经关注到香港铜锣湾书店工作人员失踪的媒体报道，英国对此“深表关切”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_isis_video_british" target="bbc-mirror">英安全机构研究IS视频以试图确认行刑者</a>
 </h2>
