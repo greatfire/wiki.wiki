@@ -45,7 +45,7 @@
 </h2>
 <p>沙特阿拉伯是在周日（3日）晚上勒令伊朗外交人员要在48小时内离境的。与此同时，沙特也召回了其在伊朗的外交人员。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_cr_china_2016" target="bbc-mirror">点评中国：2016年中国的三大难题</a>
 </h2>
