@@ -51,7 +51,7 @@
 </h2>
 <p>自称“伊斯兰国”（IS）的武装组织发布视频显示，他们杀死五名男子。IS指控这些人为英国做密探。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160103_vid_hongkong_bookstore_disappearance" target="bbc-mirror">视频：香港政党游行声援铜锣湾书店</a>
 </h2>
