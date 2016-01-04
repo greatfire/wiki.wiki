@@ -33,7 +33,7 @@
 </h2>
 <p>《泰晤士报》报道说，中国公布了军事强国计划，要建立新的强有力的模范军队，谋求超过美国成为世界第一的军事力量。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_china_indonesia_rail" target="bbc-mirror">中国承建印尼高铁项目将于本月开工</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>2016年首个股市交易日，做为A股指标的沪深300指数跌幅达7%，二度触发熔断机制，全日暂停交易提前收盘。港股、台股也重挫逾百点。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_south_china_sea_japan" target="bbc-mirror">南海争端：日本批评中国在永暑礁机场试飞</a>
 </h2>
