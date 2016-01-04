@@ -119,7 +119,7 @@ link:18838137的示威游行。</p>
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXXE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">学者：难民同低收入群体将发生分配冲突</a>
 </h2>
@@ -346,7 +346,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXUW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">沙特与伊朗断交</a>
 </h2>
