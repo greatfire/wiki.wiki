@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_saudi_iran_row" target="bbc-mirror">沙特勒令伊朗外交人员48小时内离境</a>
+</h2>
+<p>沙特阿拉伯是在周日（3日）晚上勒令伊朗外交人员要在48小时内离境的。与此同时，沙特也召回了其在伊朗的外交人员。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_taiwan_hk_bookstore" target="bbc-mirror">台湾团体呼吁官方对香港铜锣湾书局事件表态</a>
+</h2>
+<p>在台湾，发起联署抗议香港铜锣湾书局人员“被失踪”事件的一个民间组织向BBC中文网表示，台湾政府和民间应该关心此一事件。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_china_stock_plunge" target="bbc-mirror">中国股市新年首盘重挫　带动亚股下跌</a>
 </h2>
 <p>2016年首个股市交易日，做为A股指标的沪深300指数跌幅达7%，二度触发熔断机制，全日暂停交易提前收盘。港股、台股也重挫逾百点。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160103_china_rights_lawyer" target="bbc-mirror">监视居住期限将届　中国维权律师浦志强确认不上诉</a>
 </h2>
 <p>因煽动民族仇恨罪被判缓刑的中国维权律师浦志强接受监视居住期满在即，其代表律师再三确认他不上诉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160103_taiwan_president_election_critic" target="bbc-mirror">台湾总统府：蔡英文两岸政策“倒退一万步”</a>
-</h2>
-<p>台湾总统府发言人陈以信批评蔡英文在第二场总统候选人电视辩论会中提到的两岸关系政策是“倒退一万步”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160103_saudi_executions_reaction" target="bbc-mirror">美国警告沙特阿拉伯：处决什叶派教士“或将激化矛盾”</a>
-</h2>
-<p>沙特阿拉伯当局处决尼姆尔等知名什叶派教士，美国警告可能会令中东地区的宗教矛盾进一步激化。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
