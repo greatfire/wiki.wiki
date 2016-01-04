@@ -63,13 +63,13 @@
 </h2>
 <p>印度与缅甸接壤的曼尼普尔邦发生里氏6.8级地震，中国西藏自治区有强烈震感，目前暂无伤亡报告。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_india_quake" target="bbc-mirror">印度缅甸边境6.7级地震中国西藏广泛有感</a>
 </h2>
 <p>印度与缅甸接壤的曼尼普尔邦发生里氏6.7级地震，至少九人死亡。中国西藏自治区有强烈震感。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160103_china_property_migrant" target="bbc-mirror">中国希望农民工城市购房缓解经济压力</a>
 </h2>

@@ -17,6 +17,42 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HXYb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被处决神职人员尼姆尔出生地发生枪击案</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据沙特官方SPA 通讯社报道，沙特警方周日晚在沙特东部的阿瓦米娅（Awamiya ）村受到"恐怖袭击"，一位平民被打死，另有一名8岁儿童受伤。警方有无伤亡目前不详。</p>
+<p>
+据沙特官方通讯社报道，警方已经对枪击事件展开调查。安全力量正在全力搜捕"恐怖"行动的责任者。受伤儿童被送入医院救治，没有生命危险。</p>
+<p>
+上周六，
+<a href="http://dw.com/zh/%E6%B2%99%E7%89%B9%E4%BB%8A%E5%B9%B4%E9%81%AD%E5%A4%84%E5%86%B3%E4%BA%BA%E6%95%B0%E8%BE%BE20%E5%B9%B4%E4%B9%8B%E6%9C%80/a-18838137">沙特阿拉伯处死</a>
+现年56岁的什叶派神职人员尼姆尔（Nimr Baker al-Nimr）和其他46名恐怖嫌疑犯，在该地区引发严重紧张局势，西方世界也大加指责，同时引发争夺地区霸权的两个中东大国沙特和伊朗之间的外交风波：利雅得政府宣布
+<a href="http://dw.com/zh/%E6%B2%99%E7%89%B9%E4%B8%8E%E4%BC%8A%E6%9C%97%E6%96%AD%E4%BA%A4/a-18956656">断绝同伊朗的外交关系</a>
+。 </p>
+<p>
+<b>抗议利雅得政府</b></p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18956909/18955922" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18955922_401,00.jpg" alt="Saudi Arabien Botschaft Iran Protest " title="伊朗人抗议沙特处决尼姆尔"></a>
+<p>伊朗人抗议沙特处决尼姆尔</p>
+</div>
+<p>上周六沙特阿拉伯对数十人的处决，在多个中东国家引发抗议活动。尤其是在以什叶派占主导地位的伊朗发生了大规模抗议活动。在伊朗首都德黑兰，数百人在沙特阿拉伯大使馆前举行示威，纵火焚烧使馆建筑。周日，又有1500人上街举行
+<a href="http://dw.com/zh/%E7%9F%9B%E7%9B%BE%E6%BF%80%E5%8C%96-%E6%B2%99%E7%89%B9%E4%BC%8A%E6%9C%97%E5%94%87%E6%9E%AA%E8%88%8C%E6%88%98/a-18956058">抗议利雅得政府</a>
+link:18838137的示威游行。</p>
+<p>
+<b>地区霸权争夺战</b></p>
+<p>
+自1979年伊朗爆发伊斯兰革命以来，利雅得与德黑兰之间的关系日趋紧张。利雅得指责德黑兰一再干涉阿拉伯内政。叙利亚和也门冲突表明，两国的地区利益完全不同。与利雅得政府完全相反，德黑兰政府力挺叙利亚当权者阿萨德（ Baschar al-Assad ）和受到阿拉伯军事联盟打击的也门什叶派胡塞武装。</p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HXXE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">学者：难民同低收入群体将发生分配冲突</a>
 </h2>
 <p>
@@ -213,7 +249,7 @@ $('.share_whatsapp').show();
 缅甸和不丹两国境内也有明显震感。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXUY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新年首日交易，中国股市大跌</a>
 </h2>
@@ -831,46 +867,6 @@ rechts
 <p>根据人权活动人士的统计，沙特阿拉伯2015年执行的死刑人数达到20年来的最高水平。人权组织大赦国际（AI）表示，从1月到11月，至少有151人在沙特被执行死刑。这一人数激增与国王萨勒曼的继位掌权时间相吻合。在去年1月底阿卜杜勒国王去世之后，萨勒曼继承王位。大赦国际批评沙特将死刑用作打压什叶派少数派的政治工具。</p>
 <p>
 极端保守的沙特王室在该国执行严格的伊斯兰沙利亚法。其执行死刑人数之高经常受到国际人权组织的批评。即使是作为重要盟友的美国也对此颇有微词，但是鉴于沙特是重要的产油大国，所以一直回避对其实施制裁。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HX4R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欲在希腊建难民纪念碑 艾未未寻赞助商</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国雕塑家、人权活动家艾未未计划在希腊莱斯博斯岛（ Insel Lesbos ）建造一座突显难民困境的纪念碑。艾未未周五（1月1日）在雅典对德新社记者表示，"作为一个人和一个艺术家，我在岛上所看到的一切，令我触动极大。"</p>
-<p>
-此前，艾未未到访该岛，并对岛上难民境况有了自己的了解。莱斯博斯岛每天仍迎接上千名难民。艾未未说，"我们经历了这一历史性事件，身为艺术家我也要投入其中。"</p>
-<p>
-关于建造一座什么样的纪念碑这位艺术家没有透露更多具体设想。他说，"事情并不简单，一切还在筹划中。"艾未未和他的工作人员在岛上建立一个工作室。同时，他的一些学生也参与纪念碑的设计项目中。估计今年年底前将完成纪念碑的建造。艾未未补充说，"我期待有赞助商的加盟。"</p>
-<p>
-他在雅典举行的新闻发布会上接着说道，"这里难民潮引发的人道主义危机的程度是我上岛之前，无法想象的。"莱斯博斯岛的居民，志愿者和当局都倾尽全力帮助难民。艾未未说，"难民必须获得救助。"他认为这个世界还没有真正理解到，为希腊和欧盟国家的难民提供帮助是多么重要。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
-<p lang="en" dir="ltr">Last week <a href="https://twitter.com/aiww">@aiww</a> was Instagramming from the Uffizi; now, refugees & volunteers on Lesbos <a href="https://t.co/gBYSlvu8OJ">https://t.co/gBYSlvu8OJ</a> <a href="https://t.co/dBA5xrZS6g">pic.twitter.com/dBA5xrZS6g</a></p>— Robert Mackey (@RobertMackey) <a href="https://twitter.com/RobertMackey/status/682294875602182146">December 30, 2015</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-莱斯博斯岛市长贾里诺（Spyros Galinos）此前一天曾表示，纪念碑将向全世界传递难民需要救助和援助的信息。据官方数据显示，2015年有超过85万移民和难民通过爱琴海到达欧洲寻求庇护。至少500人溺水身亡。数十人失踪。</p>
-<p>
-艾未未本周稍早上岛后，在推特上发表了照片和一小段他拍摄的视频。其中一张照片上显示，58岁的艾未未在海边高举一件儿童救生衣。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18955039/18719818" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18719818_401,00.jpg" alt="Großbritannien Demo für Flüchtlinge in London Ai Weiwei und Anish Kapoor" title="艾未未和英国艺术家安尼施·卡普尔9月17日在伦敦的难民声援活动上"></a>
-<p>艾未未和英国艺术家安尼施·卡普尔9月17日在伦敦的难民声援活动上</p>
-</div> <p>
-去年9月，艾未未在一次伦敦之行时表示，他对德国在接待难民问题上表现出的"文明程度"感到"非常自豪"。艾未未的儿子目前生活在德国。他在伦敦与其他艺术家参加了一个声援难民的活动。</p>
-<p>
-去年，100多万难民涌入欧洲，他们中的许多来自叙利亚、伊拉克和阿富汗。2015年，约700名难民在从土耳其到希腊途中溺水丧生，其中大部分是儿童。</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
