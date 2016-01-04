@@ -144,7 +144,7 @@ BMO资本市场公司（BMO Capital markets）的油气资产分析师由此认�
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXhX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞典在瑞-丹出入境口岸恢复边检</a>
 </h2>
@@ -369,7 +369,7 @@ link:18838137的示威游行。</p>
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXXE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">学者：难民同低收入群体将发生分配冲突</a>
 </h2>
@@ -596,7 +596,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXUW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">沙特与伊朗断交</a>
 </h2>
