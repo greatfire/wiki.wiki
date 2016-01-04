@@ -21,7 +21,7 @@
 </h2>
 <p>墨西哥莫雷洛斯州州长拉米雷斯在新市长就职不足24小时被枪杀后，接管15座城镇的警察控制权。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_hongkong_bookstore_row" target="bbc-mirror">梁振英评铜锣湾书店案：香港以外执法人员不可执法</a>
 </h2>
