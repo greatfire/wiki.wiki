@@ -39,7 +39,7 @@
 </h2>
 <p>《泰晤士报》报道说，中国公布了军事强国计划，要建立新的强有力的模范军队，谋求超过美国成为世界第一的军事力量。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_china_indonesia_rail" target="bbc-mirror">中国承建印尼高铁项目将于本月开工</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>这是一个没有重大事件发生的时刻；这是一个人人感到重大事件即将爆发的时刻。这就是2016年到来之际弥漫在中国社会雾霾般的那种欲隐还显的政治氛围。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_taiwan_hk_bookstore" target="bbc-mirror">台湾团体呼吁官方对香港铜锣湾书局事件表态</a>
 </h2>
