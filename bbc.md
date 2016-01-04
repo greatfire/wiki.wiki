@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160104_iv_regina_ip" target="bbc-mirror">港新民党主席叶刘淑仪评铜锣湾书店案：“这个事情有很多疑点”</a>
+</h2>
+<p>香港亲民党主席、特区政府行政会议成员、立法会议员、前香港保安局局长叶刘淑仪接受了BBC中文网记者叶靖斯的采访。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_hk_bookstore_uk" target="bbc-mirror">英国对港书店工作人员失踪报道“深表关切”</a>
+</h2>
+<p>周一（1月4日），英国外交部发言人对BBC中文网表示，英国外交部已经关注到香港铜锣湾书店工作人员失踪的媒体报道，英国对此“深表关切”。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_isis_video_british" target="bbc-mirror">英安全机构研究IS视频以试图确认行刑者</a>
 </h2>
 <p>英国安全情报机构正在研究“伊斯兰国”发布的视频，试图确认视频中操英国口音的男子和男孩的身份。</p>
@@ -26,6 +38,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160104_fooc_asia_2016" target="bbc-mirror">记者来鸿：亚洲经济—谁家欢喜谁家忧</a>
 </h2>
 <p>2015，现实让人们从“嗨”中清醒。展望2016，中国龙脚步仍将放慢，印度象挺身不乏磕绊；日本大同小异；澳洲运数已尽？</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_taiwan_macau_cat_torture" target="bbc-mirror">台大澳门侨生虐猫致死引起台民众公愤</a>
+</h2>
+<p>国立台湾大学一名澳门侨生将校内一只知名的流浪猫虐待致死，引起公愤，也引发民众动物保护政策的关注。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -41,11 +59,17 @@
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_views_south_china_sea" target="bbc-mirror">观点：南海争议中的中国与国际法</a>
+</h2>
+<p>中国与四邻国对南海主权声索之挑战，虽然自二战结束以来陆续发生，但最严重的冲突，是在冷战结束后因受到“外援”才开始尖锐化。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_saudi_iran_row" target="bbc-mirror">沙特勒令伊朗外交人员48小时内离境</a>
 </h2>
 <p>沙特阿拉伯是在周日（3日）晚上勒令伊朗外交人员要在48小时内离境的。与此同时，沙特也召回了其在伊朗的外交人员。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_cr_china_2016" target="bbc-mirror">点评中国：2016年中国的三大难题</a>
 </h2>
@@ -110,30 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160103_saudi_iran_ties" target="bbc-mirror">沙特宣布与伊朗断绝外交关系</a>
 </h2>
 <p>沙特宣布与伊朗断绝外交关系。此前，沙特处决著名什叶派教士，在什叶派穆斯林占主导的地区老对手伊朗引发抗议浪潮。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160103_eu_poland_media_law" target="bbc-mirror">欧盟准备对波兰新媒体法采取行动</a>
-</h2>
-<p>欧盟高级官员威胁，要对波兰政府推出新媒体法采取法律行动。新法授予波兰政府委派公营广播机构负责人的权力，引起争议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160103_india_air_base_attack" target="bbc-mirror">印度空军基地遇袭 战斗延续到第二天</a>
-</h2>
-<p>印度空军靠近巴基斯坦边界的空军基地被武装分子袭击，印度军队同武装分子的对抗持续到了第二天晚上。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160103_is_killing_spy_uk" target="bbc-mirror">IS自称“杀死五名为英国做密探的人”</a>
-</h2>
-<p>自称“伊斯兰国”（IS）的武装组织发布视频显示，他们杀死五名男子。IS指控这些人为英国做密探。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160103_vid_hongkong_bookstore_disappearance" target="bbc-mirror">视频：香港政党游行声援铜锣湾书店</a>
-</h2>
-<p>香港“禁书馆”铜锣湾书店五名股东、店员接连失踪，泛民主派政团到中国政府联络办抗议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
