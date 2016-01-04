@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160104/t04bidoun/" target="nyt-mirror">在中东最有影响力的一本艺文杂志</a>
+</h2>
+<p>《Bidoun》杂志在中东的艺文界影响极大。它为阿拉伯女权主义者提供言论平台，记录埃及的解放广场抗议，甚至探讨《星球大战》对萨达姆·侯赛因的儿子乌代的影响。                Bidoun                艺文杂志《Bidoun》的一些封面。                                    Bidoun                    《Bidoun》2011年春季某期的横贯两版的照片页。                    从2004年中东艺术文化杂志《Bidoun》创刊时起，它向我们展现了一个独特而色彩缤纷的复杂地区。它给重要的阿拉伯...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160103/03chinalaw/" target="nyt-mirror">中国司法改革：前进还是倒退？</a>
 </h2>
 <p>尽管司法领域的改革措施取得了一定成就，但过去一年打压人权律师的做法仍被很多人视为一种倒退。司法改革的重点在于提高效率，而不是允许司法真正独立。                Sim Chi Yin for The New York Times                胡敏辞掉了法官的工作，现在是一名职业律师，兼卖茅台酒。司法改革者面临的一项挑战在于法官职业化，他们中有很多其实只是肩负行政助理职责的法学院毕业生，薪资也比较低。                                    Sim Chi Yin for The New York Times             ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160103/t03birch/" target="nyt-mirror">在华尔街23号展现充满暴力的想像</a>
 </h2>
 <p>20世纪的大部分时间里，华尔街23号都是J·P·摩根的总部。一位曾在香港轰动一时的英国艺术家，将在这里举办一个耗资300万美元的展览。这是他命中注定要做的事。                Todd Heisler/The New York Times                西蒙·伯奇在华尔街23号，这里将举办七层楼高的艺术展，名为“14号工厂”。                                    Richard Perry/The New York Times                    华尔街23号外观（左），它就在纽约证券交易所对面。        ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160103/03chinalaw/" target="nyt-mirror">困境中的中国司法改革：无法真正独立</a>
-</h2>
-<p>尽管司法领域的改革措施取得了一定成就，但过去一年打压人权律师的做法仍被很多人视为一种倒退。司法改革的重点在于提高效率，而不是允许司法真正独立。                Sim Chi Yin for The New York Times                胡民（音）辞掉了法官的工作，现在是一名职业律师，兼卖茅台酒。司法改革者面临的一项挑战在于法官职业化，他们中有很多其实只是肩负行政助理职责的法学院毕业生，薪资也比较低。                                    Sim Chi Yin for The New York Times          ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
