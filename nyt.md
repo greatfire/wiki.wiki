@@ -122,13 +122,13 @@
 </h2>
 <p>香港M+美术馆与西九文化区不仅饱受延期困扰，高层员工纷纷离去，更让人担心的是，M+可能无法保持策展的独立性，以及与政治的距离，这都是打造世界级艺术馆必不可少的。                    Herzog & de Meuron and WKCDA                    M+当代艺术馆外部图，计划在香港于2019开幕。                    香港——在用来兴建大型本地新艺术中心的海滨，维多利亚湾另一侧的景色令人惊叹，那高楼林立的都市丛林构成了这座城市著名的天际线。 海湾另一头的远景与此处迥异。大部分是荒凉的土地。这里是一小片建设区。有一些临时建筑。一块牌...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160103/cc03peru/" target="nyt-mirror">解密古印加人的“奇普”谜团（英文）</a>
 </h2>
 <p>秘鲁考古学家在储存农产品的仓库内发现了古印加人结绳计数的工具“奇普”，研究人员有望通过比对，首次解读出奇普的非数学含义。（中文网欢迎读者试译本文。）                William Neuman/The New York Times                一位考古人员在她位于利马的家里，煞费心力地清洁与整理“奇普”。                                    William Neuman/The New York Times                    在被清洁和整理之前的“奇普”。                    摘要：在秘鲁...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160103/c03china/" target="nyt-mirror">中国建造第二艘航母，战力与辽宁舰相当</a>
 </h2>
