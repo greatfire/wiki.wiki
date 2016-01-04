@@ -17,6 +17,40 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HXUW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">沙特与伊朗断交</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）逊尼派占大多数的沙特阿拉伯处死一名知名什叶派神职人员和其他被控犯有恐怖罪行的46人之后，
+<a href="http://dw.com/zh/%E7%9F%9B%E7%9B%BE%E6%BF%80%E5%8C%96-%E6%B2%99%E7%89%B9%E4%BC%8A%E6%9C%97%E5%94%87%E6%9E%AA%E8%88%8C%E6%88%98/a-18956058">中东严重的分裂状况</a>
+更加突出。随着冲突的升级，沙特阿拉伯宣布断绝同伊朗的外交关系。据阿拉伯媒体报道，沙特外交大臣朱拜尔（ Adel al-Dschubair ）宣布了这一消息。据称沙特大使馆人员已经撤离德黑兰。</p>
+<p>
+<b>沙特处决引发抗议</b></p>
+<p>
+上周六，沙特阿拉伯对包括具有影响力的
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%AF%B9%E6%B2%99%E7%89%B9%E5%A4%84%E6%AD%BB%E4%BB%80%E5%8F%B6%E6%B4%BE%E7%A5%9E%E8%81%8C%E4%BA%BA%E5%91%98%E8%A1%A8%E7%A4%BA%E6%B7%B1%E5%88%87%E5%85%B3%E6%B3%A8/a-18955082">反对派神职人员尼姆尔</a>
+（ Nimr al-Nimr）在内的47人执行了死刑。此举使沙特与伊朗之间的紧张关系严重升级。以什叶派占主导地位的伊朗对此表示愤慨，长期以来两国一直争夺地区霸权。伊朗最高领袖哈梅内伊（ Ajatollah Ali Chamenei）威胁说，沙特将受到"真主的报复。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18956656/18955943" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18955943_401,00.jpg" alt="Saudi Arabien Botschaft Iran Protest "></a>
+
+</div>
+<p>周日凌晨，伊朗示威者冲击了沙特驻德黑兰大使馆，纵火焚烧使馆建筑。沙特外交大臣朱拜尔 （Adel al-Dschubair ）指责德黑兰保护基地恐怖组织头目和走私武器。他说， 沙特阿拉伯已经要求伊朗外交官48小时内离开沙特阿拉伯。朱拜尔强调，"我们拒绝与一个支持恐怖主义，在伊斯兰世界制造混乱和教派紧张关系的国家有关联。"</p>
+<p>
+美国政府提醒双方
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%81%94%E9%82%A6%E6%83%85%E6%8A%A5%E5%B1%80%E8%AD%A6%E5%91%8A%E6%85%8E%E9%98%B2%E5%86%B2%E5%8A%A8%E7%9A%84%E6%B2%99%E7%89%B9/a-18888954">保持克制</a>
+。美国国务院发表声明说，尤其是现在，外交接触和直接对话"极其重要。"</p>
+<p>
+周末，美国、欧盟和联合国都对这一最新局势发展表示了担忧。</p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HXPz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">师生民众抗议李国章任港大校委会主席</a>
 </h2>
 <p>
@@ -824,78 +858,6 @@ Tanja她说，起初接收回来的衣物，只有三大包，如今御寒衣物
 24岁的Zabihullah是当天少数能操流利英语的阿富汗难民之一。他忆述，从阿富汗经伊拉克转到土耳其，每天起码花上8小时徒步攀山涉水，然后再转从水路到希腊，再经过马其顿、塞尔维亚、斯洛文尼亚等国家，花上20天时间才抵达德国。纵使疲惫不堪，但来到这"幸福国度"，接过志愿者提供的全新衣物鞋屐，也难掩开心兴奋之情，期待新生活。</p>
 <p>
 话未说毕，帐篷内的志愿者叫着Zabihullah的名字，意味他是时候要离开中转站，转到其他难民营生活。看着他们步上旅游大巴，再慢慢驶离中转站，志愿者这天的工作已经完成。不过，即使受到热情温暖的欢迎，下一步要待在难民营多久丶最终能否留在德国，他们未来会面对什么遭遇还是未知之数。对一众难民来说，抵达德国只是另一端漫长过程的序幕。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HWzz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：紧急封锁慕尼黑火车站的背后</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）根据《南德意志报》（SZ）、西德意志电台（WDR）和北德意志电台（NDR）的联合调查，安全机构此前曾经评估认为针对慕尼黑的恐怖袭击不太可能发生。上述媒体报道称，在圣诞节前夕就已经有情报明确指向了慕尼黑火车总站和巴盛站（Pasing），并且有迹象显示袭击策划者已经掌握了炸药。但是当时并不清楚嫌疑人的姓名以及他们计划实施袭击的时间。</p>
-<p>
-<b>特别行动小组</b></p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%81%90%E6%80%96%E4%B8%BB%E4%B9%89%E7%9A%84%E4%B8%A5%E9%87%8D%E5%A8%81%E8%83%81%E4%BB%8D%E7%84%B6%E5%AD%98%E5%9C%A8/a-18953615" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“恐怖主义的严重威胁仍然存在”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在由于恐袭警报而跨年夜紧急封锁慕尼黑两座火车站之后，警方的调查工作没有明显进展。目前慕尼黑已经恢复到跨年夜之前的安全警戒状态，但德国内政部长强调安全局势仍然严峻。 (01.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B8%83%E9%B2%81%E5%A1%9E%E5%B0%94%E6%96%B0%E5%B9%B4%E5%A4%9C%E6%9C%89%E9%80%AE%E6%8D%95-%E6%B2%A1%E7%84%B0%E7%81%AB/a-18953266" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">布鲁塞尔新年夜：有逮捕 没焰火</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>布鲁塞尔继续受恐袭阴影的笼罩，周四又有6名恐袭嫌犯被逮捕。此前因为考虑到新年夜的安全问题，这个比利时首都宣布取消跨年焰火活动。 (31.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%8D%B7%E8%B6%B3%E7%90%83%E5%8F%8B%E8%B0%8A%E8%B5%9B%E5%9B%A0%E5%AE%89%E5%85%A8%E5%8E%9F%E5%9B%A0%E4%B8%B4%E6%97%B6%E5%8F%96%E6%B6%88/a-18856678" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德荷足球友谊赛因安全原因临时取消</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>巴黎恐怖袭击发生4天后，出于安全考虑，定于本周二晚间举行的德国与荷兰国家足球队的友谊比赛在开赛前一个半小时被临时取消。 (17.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/2015%E5%B9%B4%E5%BA%A6%E5%9B%9E%E9%A1%BE%E6%AC%A7%E6%B4%B2%E7%9A%84%E6%81%90%E6%80%96%E9%98%B4%E4%BA%91/a-18952864" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">2015年度回顾：欧洲的恐怖阴云</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>20015年欧洲经历了多次严重的恐怖袭击，数百人无辜丧生，其中有法国人、土耳其人和俄罗斯人。这一系列事件的后果是，各国结成同盟，向“伊斯兰国”宣战。 (31.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>尽管如此，安全机构还是成立了一个代号"1月"的特别行动小组，负责相关调查工作。德国联邦刑侦局、慕尼黑检察院和巴伐利亚内政部据悉都参与了这一行动。联邦总检察长也得到了相关的汇报。</p>
-<p>
-虽然调查工作是有迹可寻的，但是却难以最终得出结论。因为从当时的情况来看，袭击发生的可能性似乎很小。而且那些情报中所提到的袭击者，据说是藏匿在慕尼黑内城的一家宾馆里，但是警方也并未搜寻到他们的踪影。</p>
-<p>
-<b>形势发生突变</b></p>
-<p>
-据上述几家媒体联合调查，安全人员对危险的评估在几天之内发生了急剧变化。据知情人士透露，从圣诞节开始，越来越多的迹象显示袭击发生可能性很大。因为联邦情报局对身在伊拉克的一名情报提供者亲自进行了求证。而且法国情报机构据说也提供了情报称，恐怖分子可能准备对慕尼黑两座火车站发起袭击。</p>
-<p>
-而最终促使安全部门下决定采取行动的，是12月31日晚19点40分得到的一份新情报：5到7名来自伊拉克和叙利亚的袭击者--他们当中一部分人的姓名都已经明确列出--已经身在慕尼黑，并且计划在火车站实施自杀式袭击。据称他们是受圣战组织"伊斯兰国"的指使。鉴于在当天夜里，人们会举行跨年迎新的庆祝活动，慕尼黑警方当即决定，发出公共安全警报。警方当晚就在慕尼黑总站和巴盛火车站都实行了紧急疏散。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18954763/18954745" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18954745_401,00.jpg" alt="München Bayern Bahnhof Terrorwarnung Polizei Reisende" title="慕尼黑火车站：真能恢复风平浪静吗？"></a>
-<p>慕尼黑火车站：真能恢复风平浪静吗？</p>
-</div> <p>
-目前慕尼黑各火车站的运营已经基本恢复正常。慕尼黑警察局长安德列（Hubertus Andrä）表示，目前他对这座巴伐利亚州首府危险局势的评估又回到了发出安全警报之前的水平。尽管如此，警方还是比平时增派了大约100人的警力进行安全巡逻。在跨年夜里，慕尼黑警察局紧急额外调遣了550名的警力。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>

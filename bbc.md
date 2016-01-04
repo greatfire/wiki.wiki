@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_south_china_sea_japan" target="bbc-mirror">南海争端：日本批评中国在永暑礁机场试飞</a>
+</h2>
+<p>日本外相岸田文雄称，日本对中国在南海永暑礁新建机场进行校验试飞“有深刻忧虑”。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_mexico_mayor_shooting" target="bbc-mirror">墨西哥市长上任仅一日即遭枪杀　州长接管警察权</a>
 </h2>
 <p>墨西哥莫雷洛斯州州长拉米雷斯在新市长就职不足24小时被枪杀后，接管15座城镇的警察控制权。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/01/160103_sherlock_new_year_special" target="bbc-mirror">《神探夏洛克》新年特别篇创电视史收视记录</a>
 </h2>
 <p>BBC电视一台剧集《神探夏洛克》新年特别篇吸引超过800万名观众收看，创下电视史上年节期间最高收视率。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/01/160103_dakar_rally_accident_china" target="bbc-mirror">达喀尔拉力赛：中国女车手郭美玲冲出赛道致十多人伤</a>
-</h2>
-<p>在阿根廷布宜诺艾利斯进行的达喀尔拉力赛上，中国女车手郭美玲在排位赛发生意外冲出赛道撞向人群，至少10人受伤，包括一名孕妇。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
