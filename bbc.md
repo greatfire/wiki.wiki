@@ -45,7 +45,7 @@
 </h2>
 <p>印度空军靠近巴基斯坦边界的空军基地被武装分子袭击，印度军队同武装分子的对抗持续到了第二天晚上。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160103_is_killing_spy_uk" target="bbc-mirror">IS自称“杀死五名为英国做密探的人”</a>
 </h2>
