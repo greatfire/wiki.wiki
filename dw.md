@@ -17,6 +17,38 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HXvQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2015德国接待难民破百万</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德累斯顿《萨克森报（Sächsische Zeitung）》援引记录申请庇护者初始分配信息的"Easy"系统的数据显示，2015年共有109万1894名难民在德国登记申请避难。仅12月，德国就接收了12.732万到德国寻求庇护的难民。11月仍有20.6万难民。</p>
+<p>
+"Easy"系统记录了德国各州申请难民庇护的初始分配信息。但这一数字无法显示，究竟有多少人进入德国，那些没有登记或多次登记的难民并没有计算在内，因此这一数字也并不完全准确。</p>
+<p>
+<b>没有得到来自柏林的确认</b></p>
+<p>
+德国内政部未对《萨克森报》报道中提到的数据给予置评。不过，该部一位发言人表示，将在周内提交一份2015年抵达德国难民的"全面数据"。通过与奥地利接壤边境涌入德国的难民潮情况"依然活跃"。内政部这位发言人还表示，通常每天当地要接待1500至3000名申请庇护的难民。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18958324/18956142" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18956142_401,00.jpg" alt="Flüchtlinge Österreich Grenze Schnee Winter " title="1月3日奥地利边境的难民在雪中等待"></a>
+<p>1月3日奥地利边境的难民在雪中等待</p>
+</div> <p>
+<b>默克尔反对设定接待难民上限</b></p>
+<p>
+德国政府发言人赛伯特（ Steffen Seibert ）明确表示，德国总理默克尔仍然反对巴伐利亚州长、基社盟主席泽霍费尔(Horst Seehofer)要求的为德国接纳难民设定每年最多20万的上限。</p>
+<p>
+赛伯特接着说，难民危机是全欧洲的问题。这一问题能够而且必须通过欧洲各国共同来解决：各国间的团结、难民的分配、安置、解决难民潮引发的原因，以及有效对欧盟边界加强控制--这些方面都要考虑。</p>
+<p>
+对于默克尔反对设定难民上限的观点，德国图钦格（ Tutzing）政治教育学院院长乌苏拉·明希（ Ursula Münch）在一次接受德国之声采访时表示，"德国《基本法》第16a条的规定已阐明，禁止对避难权的上限作规定。"</p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HXum?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">波兰媒体法改革引争议 欧盟本月开会审议</a>
 </h2>
 <p>
@@ -425,7 +457,7 @@ Pegida运动在多数联邦州都不在宪法保卫局的监视范围内。在�
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXYb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被处决神职人员尼姆尔出生地发生枪击案</a>
 </h2>
@@ -899,44 +931,6 @@ rechts
 <p>此次被执行死刑的56岁的尼姆尔是利雅得逊尼派王室政权坚定的反对者。在2011年"阿拉伯之春"期间的抗议浪潮中，他曾经支持沙特东部省的卡提夫（Qatif）和哈萨（Al-Hassa）两个地区独立。沙特一共有大约200万什叶派穆斯林，其中的大多数都聚居在上述两个地区。2012年7月，尼姆尔被捕就已经引起了什叶派的强烈抗议，在示威活动过程中，还有两名尼姆尔的支持者被打死。</p>
 <p>
 2014年10月，尼姆尔被一个特别法庭以煽动民众罪、不顺从王室统治罪和武器占有罪判处死刑。2015年底，沙特最高法院审核确认了这一判决。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HW9G?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">农民工消化库存房？梦难圆</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）他每个月只赚不到6000元人民币，可这座城市的公寓售价甚至超过600万元人民币。即便如此，中国政府仍寄望于刘俊（音译）这样的人给房地产业带来复兴。<br><br>
-这位水电工新近加入了中国2500余万名农民工的行列。数十年来，正是他们这样的劳动力使中国经济改头换面。<br><br>
-然而，他们和他们的子女却长期没有平等就学、就医、住房和户籍的权利。这也导致整整一代“留守儿童”的产生。<br><br>
-如今，有关部门似乎在试图一举解决两个问题——改革户籍制，鼓励农民工在城市买房。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18951494/16559723" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16559723_404,00.jpg" alt="China Armut zwei Schwestern in Peking" title="农民工及其子女长期没有平等就学、就医、住房和户籍的权利"></a>
-<p>农民工及其子女长期没有平等就学、就医、住房和户籍的权利</p>
-</div>
-<p><br><br><strong>目前仅一成农民工在城市购房</strong><br><br>
-世界银行估计，只有一成农民工在打工城市购买了住房。<br><br>
-北京的新房均价每平米35925元。来自河南兰考的刘俊恐怕要攒数十年的钱才能圆买房的梦。<br><br>
-中国媒体报道，11月国务院会议强调，加快户籍改革带动住房消费。这是官方首次明确公开地将户籍改革与房地产销售挂钩。<br><br>
-不过，并不是所有人都想把农村户口换成城市户口，因为农村户口有土地使用权。<br><br>
-中国100个主要城市11月的新房均价每平米10899元。不过，城市越小，就业机会也相对越少。最吸引农民工的仍是房价高不可攀的大城市。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18951494/18071021" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18071021_404,00.jpg" alt="Negative Preisentwicklung auf dem Wohnungsmarkt in China 18.11.2014 Peking" title="不少城市住房市场供过于求"></a>
-<p>不少城市住房市场供过于求</p>
-</div>
-<p><br><br>
-城市化和房地产开发成为近二三十年中国经济增长的重要引擎。亚洲发展银行在北京的经济师许霓妮（Niny Khor）认为，住房投资市场每增加10%，将给GDP带来1%的增长。<br><br>
-中国房地产繁荣的同时，却也出现多个空空如也的“鬼城”。不少城市供过于求。地产开发商也背负巨额的贷款债务。<br><br>
-2014年，中国住房销售减少7.8%。同年，中国GDP增速放缓至7.3%，为1990年以来最低。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
