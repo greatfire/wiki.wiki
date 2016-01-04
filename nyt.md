@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160104/c04chinadebate/" target="nyt-mirror">中国网友如何“围观”美国总统竞选辩论？</a>
+</h2>
+<p>一个字幕组志愿为美国大选辩论视频制作中文字幕，数百万中国网友得以观看这项“疯狂赛事”。特朗普和克林顿是最受关注的候选人；网友们对批评中国的声音多不以为然。                Ruth Fremson/The New York Times                共和党总统候选人12月15日在拉斯维加斯进行辩论。中国志愿翻译团体“果酱字幕组”发布了竞选辩论带有中文字幕的视频。                                    Courtesy of Zhou Qianyu                    北京的高中生周千钰于2014年创立了果酱字幕组。...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160104/c04chinahomeless/" target="nyt-mirror">以麦当劳为“家”的中国流浪汉</a>
 </h2>
 <p>麦当劳在中国推出更多24小时门店后，难寻收容机构的流浪者纷纷云集。在这个温暖干燥的夜宿地，“麦难民”们吃着客人吃剩的汉堡，睡着带软垫的餐位，寻求最后的尊严。                Lam Yik Fei for The New York Times                今年10月，一名女性在香港的一家麦当劳餐厅睡觉。在东亚，24小时营业的麦当劳餐厅成为这些落魄之人的避难所，提供了一个温暖且不潮湿的休息场所。                                    Lam Yik Fei for The New York Times                ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151230/30edchappatte/" target="nyt-mirror">吉凶难测的2016（漫画）</a>
 </h2>
 <p>2015年充斥着恐怖袭击、移民危机、数以千计的死亡、夸夸其谈或好战的“政治明星”。这也让即将到来的新年充满了不确定，令人担忧。                                                送旧岁，迎新年。帕特里克·恰帕特(Patrick Chappatte)是《国际纽约时报》的社论漫画家。 相关文章:纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151231/c31ferry/" target="nyt-mirror">中国认定长江沉船“元凶”是恶劣天气</a>
-</h2>
-<p>关于6月的长江游轮侧翻事故，中国政府周三公布调查结果，调查认为事件主要原因是极端天气，但船长和一些官员作出错误决定、管理松懈，也有责任。                China Network, via Reuters                今年6月，“东方之星”游轮在湖北省监利县附近翻沉之后，救援人员在开展打捞工作。船上数百名乘客几乎全部遇难，只有12人生还。                北京——周三公布的政府调查报告称，今年在中国中部发生的游轮翻沉事件是由极端天气引发的。船上数百名乘客几乎全部遇难，只有12人生还。这起灾难于6月1日发生在长江江面上。调查也认定，该船船长以及几十...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
