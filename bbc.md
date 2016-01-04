@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/01/160104_football_zidane_replace_rafa" target="bbc-mirror">齐达内取代贝尼特斯成皇马主教练</a>
+</h2>
+<p>执教仅7个月的贝尼特斯被皇马褫夺了帅印，执教皇马B队的足坛宿将齐达内将升任皇马主帅。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_us_saudi_iran_crisis" target="bbc-mirror">美国国务卿克里敦促沙特及伊朗保持克制</a>
 </h2>
 <p>沙特阿拉伯与伊朗的紧张关系进一步升级，沙特宣布与伊朗断绝外交关系，以报复伊朗民众冲击沙特驻德克兰大使馆。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_south_china_sea_japan" target="bbc-mirror">南海争端：日本批评中国在永暑礁机场试飞</a>
 </h2>
 <p>日本外相岸田文雄称，日本对中国在南海永暑礁新建机场进行校验试飞“有深刻忧虑”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_mexico_mayor_shooting" target="bbc-mirror">墨西哥市长上任仅一日即遭枪杀　州长接管警察权</a>
-</h2>
-<p>墨西哥莫雷洛斯州州长拉米雷斯在新市长就职不足24小时被枪杀后，接管15座城镇的警察控制权。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
