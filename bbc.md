@@ -51,13 +51,13 @@
 </h2>
 <p>印度与缅甸接壤的曼尼普尔邦发生里氏6.8级地震，中国西藏自治区有强烈震感，目前暂无伤亡报告。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_india_quake" target="bbc-mirror">印度缅甸边境6.7级地震中国西藏广泛有感</a>
 </h2>
 <p>印度与缅甸接壤的曼尼普尔邦发生里氏6.7级地震，至少九人死亡。中国西藏自治区有强烈震感。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160103_china_property_migrant" target="bbc-mirror">中国希望农民工城市购房缓解经济压力</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>沙特宣布与伊朗断绝外交关系。此前，沙特处决著名什叶派教士，在什叶派穆斯林占主导的地区老对手伊朗引发抗议浪潮。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160103_eu_poland_media_law" target="bbc-mirror">欧盟准备对波兰新媒体法采取行动</a>
 </h2>
