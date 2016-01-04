@@ -27,7 +27,7 @@
 </h2>
 <p>中国希望农民工在小城市购买住房以缓解房地产业的压力，中国经济增长的15%来自房地产业。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160103_saudi_iran_ties" target="bbc-mirror">沙特宣布与伊朗断绝外交关系</a>
 </h2>
