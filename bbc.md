@@ -45,7 +45,7 @@
 </h2>
 <p>日本首相安倍呼吁同俄罗斯总统普京谈判，让日本和俄罗斯两国能够就和平条约展开谈判。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160104_press_china_military" target="bbc-mirror">英媒：中国军改谋求军力超美成世界第一</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>英国安全情报机构正在研究“伊斯兰国”发布的视频，试图确认视频中操英国口音的男子和男孩的身份。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160104_fooc_asia_2016" target="bbc-mirror">记者来鸿：亚洲经济—谁家欢喜谁家忧</a>
 </h2>
