@@ -39,7 +39,7 @@
 </h2>
 <p>香港行政长官梁振英称高度重视铜锣湾书店职工失踪事件，并称只有香港执法人员才有权在香港执法。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_beijing_smog_new_year" target="bbc-mirror">冷空气南下　笼罩北京元旦假期雾霾消散</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>沙特宣布与伊朗断绝外交关系。此前，沙特处决著名什叶派教士，在什叶派穆斯林占主导的地区老对手伊朗引发抗议浪潮。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160103_eu_poland_media_law" target="bbc-mirror">欧盟准备对波兰新媒体法采取行动</a>
 </h2>
