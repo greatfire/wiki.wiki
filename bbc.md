@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_mexico_mayor_shooting" target="bbc-mirror">墨西哥市长上任仅一日即遭枪杀　州长接管警察权</a>
+</h2>
+<p>墨西哥莫雷洛斯州州长拉米雷斯在新市长就职不足24小时被枪杀后，接管15座城镇的警察控制权。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_hongkong_bookstore_row" target="bbc-mirror">梁振英评铜锣湾书店案：香港以外执法人员不可执法</a>
+</h2>
+<p>香港行政长官梁振英称高度重视铜锣湾书店职工失踪事件，并称只有香港执法人员才有权在香港执法。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_beijing_smog_new_year" target="bbc-mirror">冷空气南下　笼罩北京元旦假期雾霾消散</a>
+</h2>
+<p>中国天气预报称节后北方冷空气已推进至北京，雾霾南散。此前北京元旦假期笼罩在重度空气污染之中。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_india_quake" target="bbc-mirror">印度缅甸边境6.8级地震中国西藏广泛有感</a>
 </h2>
 <p>印度与缅甸接壤的曼尼普尔邦发生里氏6.8级地震，中国西藏自治区有强烈震感，目前暂无伤亡报告。</p>
@@ -45,7 +63,7 @@
 </h2>
 <p>印度空军靠近巴基斯坦边界的空军基地被武装分子袭击，印度军队同武装分子的对抗持续到了第二天晚上。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160103_is_killing_spy_uk" target="bbc-mirror">IS自称“杀死五名为英国做密探的人”</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/01/160103_dakar_rally_accident_china" target="bbc-mirror">达喀尔拉力赛：中国女车手郭美玲冲出赛道致十多人伤</a>
 </h2>
 <p>在阿根廷布宜诺艾利斯进行的达喀尔拉力赛上，中国女车手郭美玲在排位赛发生意外冲出赛道撞向人群，至少10人受伤，包括一名孕妇。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160103_south_china_sea_airport" target="bbc-mirror">南海争议：中国验收永暑礁机场　越南抗议美吁克制</a>
-</h2>
-<p>中国在越南提出抗议后证实曾在南海永暑礁新建机场进行校验试飞，美国呼吁各方切勿采取单边行动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_trump_shabaab_recruitment" target="bbc-mirror">特朗普成为东非基地组织宣传片主角</a>
-</h2>
-<p>索马里伊斯兰极端组织“青年党”在宣传片中把美国总统竞选人特朗普反穆斯林讲话作为主角。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160102_iran_saudi_protest" target="bbc-mirror">中东各地爆发反沙特处死什叶派教士抗议</a>
-</h2>
-<p>沙特政府宣布处死知名什叶派教士尼姆尔，引发中东什叶派地区大规模抗议浪潮。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
