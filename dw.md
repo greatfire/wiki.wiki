@@ -736,7 +736,7 @@ $('.share_whatsapp').show();
 缅甸和不丹两国境内也有明显震感。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXUY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新年首日交易，中国股市大跌</a>
 </h2>
