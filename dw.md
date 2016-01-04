@@ -54,7 +54,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXYb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被处决神职人员尼姆尔出生地发生枪击案</a>
 </h2>
@@ -122,7 +122,7 @@ link:18838137的示威游行。</p>
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXXm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">IS向英国发出威胁 "终有一天会侵入你们的土地"</a>
 </h2>
