@@ -54,7 +54,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXYb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被处决神职人员尼姆尔出生地发生枪击案</a>
 </h2>
@@ -262,7 +262,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXWW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印度东北部发生强烈地震</a>
 </h2>
