@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160103/03chinalaw/" target="nyt-mirror">中国司法改革：前进还是倒退？</a>
+</h2>
+<p>尽管司法领域的改革措施取得了一定成就，但过去一年打压人权律师的做法仍被很多人视为一种倒退。司法改革的重点在于提高效率，而不是允许司法真正独立。                Sim Chi Yin for The New York Times                胡敏辞掉了法官的工作，现在是一名职业律师，兼卖茅台酒。司法改革者面临的一项挑战在于法官职业化，他们中有很多其实只是肩负行政助理职责的法学院毕业生，薪资也比较低。                                    Sim Chi Yin for The New York Times             ...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160104/c04saudi/" target="nyt-mirror">沙特与伊朗断绝外交关系</a>
 </h2>
 <p>继沙特处决什叶派神职人员，引发该国驻伊朗大使馆遭到冲击之后，沙特宣布与伊朗断交。美国等国家一直希望两国合作，控制地区紧张局势，两国却彻底反目。巴格达——周日，沙特阿拉伯宣布与伊朗断绝外交关系，并要求伊朗外交人员在48小时内离开沙特。此举加剧了令中东地区陷入冲突的战略和宗派斗争。沙特外交大臣阿德勒·朱拜尔(Adel al-Jubeir)在新闻发布会上宣布了这个令人意外的举动。在此之前，伊朗领导层严厉指责沙特处死直言不讳的什叶派神职人员谢赫尼米尔·尼米尔(Sheikh Nimr al-Nimr)，沙特驻德黑兰大使馆也遭到了对此不满的抗议者的冲击。美国和其他国家一直希望，沙特和伊朗之间的合作即使很有...</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160104/c04xinjiang/" target="nyt-mirror">高压下的新疆：恐惧和愤怒在沸腾</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151231/t31artsbeat-carrie/" target="nyt-mirror">多年以后的“莱娅公主”：别问我是否老得优雅</a>
 </h2>
 <p>时隔30余年，59岁的女演员凯丽·费雪再次扮演《星球大战》里的公主莱娅·奥加纳。她回击影迷关于自己外貌的批评，说青春和美貌并不是成就。                Walt Disney Studios Motion Pictures                凯丽·费雪和哈里森·福特在《星球大战：原力觉醒》中。                女演员凯丽·费雪(Carrie Fisher)对网上批评自己外形的恶意言论予以反击。在《星球大战：原力觉醒》(Star Wars: The Force Awakens)中，费雪再次扮演了星际变革者莱娅·奥加纳(Leia Organa)，不过这个角色...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151231/c31letter/" target="nyt-mirror">中国在彷徨等待中度过2015年</a>
-</h2>
-<p>对中国人来说，这是迷茫与等待的一年：商人等待，不知经济何时回暖；官员等待，不知下一个落马的会是谁；普通居民等待，等待浓重的雾霾来了又去。未来路在何方？                Feng Li/Getty Images                上周，在北京天安门广场，一名卫兵戴上口罩，抵御严重的污染。                                    Pool photo by Hoang Dinh Ham                    中国国家主席习近平的议程大刀阔斧而又自相矛盾，想通过重建共产党和儒家传统、增进中央集权来推动中国走向未来。       ...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
