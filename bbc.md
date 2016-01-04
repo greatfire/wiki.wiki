@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_china_stock" target="bbc-mirror">中国股市下跌 你需要知道的四件事</a>
+</h2>
+<p>为什么今天中国股市下跌7%，并停止交易？这表明人们对中国市场的信心，以及更重要的经济持什么态度呢？</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_views_south_china_sea" target="bbc-mirror">熊玠：南海争议中的中国与国际法</a>
 </h2>
 <p>中国与四邻国对南海主权声索之挑战，虽然自二战结束以来陆续发生，但最严重的冲突，是在冷战结束后因受到“外援”才开始尖锐化。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>香港行政长官梁振英称高度重视铜锣湾书店职工失踪事件，并称只有香港执法人员才有权在香港执法。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_beijing_smog_new_year" target="bbc-mirror">冷空气南下　笼罩北京元旦假期雾霾消散</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160103_taiwan_election_china_tourists" target="bbc-mirror">台湾大选：选前陆客明显减少但港客增加</a>
 </h2>
 <p>先前有报道引述不具名中国官员的话称，在台湾2016年1月16日投票之前，中国方面将大幅度缩减陆客赴台的人数。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160103_hongkong_bookstore_disappearance" target="bbc-mirror">香港支联会：铜锣湾书店人员失踪案疑涉习近平题材作品</a>
-</h2>
-<p>香港民运团体称，铜锣湾书店五名股东职员失踪一事，可能涉及一本尚待出版有关中国国家主席习近平的书籍。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
