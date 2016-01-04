@@ -75,7 +75,7 @@
 </h2>
 <p>英国安全情报机构正在研究“伊斯兰国”发布的视频，试图确认视频中操英国口音的男子和男孩的身份。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160104_fooc_asia_2016" target="bbc-mirror">记者来鸿：亚洲经济—谁家欢喜谁家忧</a>
 </h2>
