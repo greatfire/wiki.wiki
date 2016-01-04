@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160104_press_china_military" target="bbc-mirror">英媒：中国军改谋求军力超美成世界第一</a>
+</h2>
+<p>《泰晤士报》报道说，中国公布了军事强国计划，要建立新的强有力的模范军队，谋求超过美国成为世界第一的军事力量。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_china_indonesia_rail" target="bbc-mirror">中国承建印尼高铁项目将于本月开工</a>
 </h2>
 <p>来自印度尼西亚的消息称，由中国承建的印尼第一座高铁将于本月21日正式开始动工，并预计在2018年竣工。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>英国安全情报机构正在研究“伊斯兰国”发布的视频，试图确认视频中操英国口音的男子和男孩的身份。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160104_fooc_asia_2016" target="bbc-mirror">记者来鸿：亚洲经济—谁家欢喜谁家忧</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>香港行政长官梁振英称高度重视铜锣湾书店职工失踪事件，并称只有香港执法人员才有权在香港执法。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_beijing_smog_new_year" target="bbc-mirror">冷空气南下　笼罩北京元旦假期雾霾消散</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_india_quake" target="bbc-mirror">印度缅甸边境6.7级地震中国西藏广泛有感</a>
 </h2>
 <p>印度与缅甸接壤的曼尼普尔邦发生里氏6.7级地震，至少九人死亡。中国西藏自治区有强烈震感。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160103_china_property_migrant" target="bbc-mirror">中国希望农民工城市购房缓解经济压力</a>
-</h2>
-<p>中国希望农民工在小城市购买住房以缓解房地产业的压力，中国经济增长的15%来自房地产业。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
