@@ -17,6 +17,16 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HY8m?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京南海试飞  美国隔空喊话</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国国务院发言人科比（John Kirby）再次向中方发出呼吁，要求其停止在有主权争议的南中国海地区填海造地。他周一表示："在一个具有争议地区的新机场开启航班运营会增加地区紧张局势，威胁到地区稳定。" 他还说，各声索国应聚焦在针对争议地区可接受的行为达成协议。"我们已经就此重申多次，并且会坚持这个立场。"</p>
+<p>
+年初，中国在具有主权争议的永暑礁（Fiery Cross Reef）的新建机场进行了试飞。这种举动招致了邻国的批评。越南表示，这侵犯了河内的主权。美国的盟国菲律宾周一也表示，正在考虑向中方提出正式的抗议。</p></p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HY7u?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">喀布尔发生系列爆炸袭击事件</a>
 </h2>
 <p>
@@ -767,146 +777,6 @@ link:18838137的示威游行。</p>
 有人建议，不对难民实行最低工资制，以便使他们容易找到工作。辛恩对此表示拒绝。 他指出，若仅让难民成为例外，那他们就会成为本国就业人员的竞争者，经由更低薪资，抢走饭碗。</p>
 <p>
 辛恩呼吁全面改革最低工资制，对包括本国人和难民在内的所有新就业者都实行例外。根据他的看法，总体上，应在就业初期数年，不适用最低工资制。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HXXm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">IS向英国发出威胁 "终有一天会侵入你们的土地"</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"伊斯兰国" （ IS ）昨日（1月3日）在互联网上发布了一段视频，画面可以看到五名男子对他们在拉卡（Raqqa）进行摄影和照相进行"忏悔"。视频中可以看到IS媒体部门的标志。</p>
-<p>
-5名男子逐一表示，他们将在拉卡拍摄的视频或者照片发到土耳其。拍摄的内容包括市民的生活和圣战者的活动。</p>
-<p>
-这些男子说阿拉伯语，他们被称之为"敌人"。之后的画面可以看到，他们身穿橙色的囚服在沙漠中跪成一排，被蒙面枪手打死。到目前为止，这段视频的真实性尚未得到核实。</p>
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="18875184">
-<div class="mediaItem" data-media-id="18875184">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2015/bchi151125_002_is_01v_sd"><input type="hidden" name="file_duration" value="75"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="一分钟告诉你，IS钱从何来"><input type="hidden" name="media_id" value="18875184"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="/image/0,,18883120_302,00.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">	01:15
-</span>
-</div>
-
-</div>
-
-<div class="teaserContentWrap share" style="display:none;">
-<div class="buttons">
-<span class="button right closeShare"></span>
-</div>
-<div class="shareInfo">
-<h4>分享</h4>
-<h2>看图说话：一分钟告诉你，IS钱从何来</h2>
-<p>
-<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/1681/18875184">发送</a>
-<span dir="ltr">
-<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1HCIS%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5', '18875184', '18', 'facebook')">Facebook</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5+http%3A%2F%2Fdw.com%2Fp%2F1HCIS%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5', '18875184', '18', 'twitter')">推特</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0is%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5%2Fav-18875184%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5', '18875184', '18', 'google')">Google+</a>
-</span>
-
-<span dir="ltr" class="share_whatsapp" style="display: none;">
-<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0is%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5%2Fav-18875184%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5', '18875184', '18', 'whatsapp')">Whatsapp</a>
-</span>
-
-<script type="text/javascript">
-$(document).ready(function(){
-if (typeof MobileEsp != undefined) {
-if (MobileEsp.DetectIphoneOrIpod() || MobileEsp.DetectAndroid()) {
-$('.share_whatsapp').show();
-}
-}
-});
-</script><span dir="ltr" class="share_tumblr">
-<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0is%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5%2Fav-18875184%3Fmaca%3Dzh-Tumblr-sharing&name=%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5', '18875184', '18', 'tumblr')">Tumblr</a>
-</span>
-
-
-
-<span dir="ltr" class="share_qzone">
-<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0is%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5%2Fav-18875184%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5', '18875184', '18', 'qzone')">Qzone</a>
-</span>
-
-
-
-<span dir="ltr" class="share_weibo">
-<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0is%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5%2Fav-18875184%3Fmaca%3Dzh-Weibo-sharing&title=%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5', '18875184', '18', 'weibo')">Weibo</a>
-</span>
-
-
-
-<span dir="ltr" class="share_renren">
-<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0is%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5%2Fav-18875184%3Fmaca%3Dzh-Renren-sharing&title=%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5', '18875184', '18', 'renren')">Renren</a>
-</span>
-
-
-
-<span dir="ltr" class="share_douban">
-<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0is%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5%2Fav-18875184%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5', '18875184', '18', 'douban')">Douban</a>
-</span>
-
-
-
-<span dir="ltr" class="share_kaixin">
-<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0is%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5%2Fav-18875184%3Fmaca%3Dzh-Kaixin-sharing&title=%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5', '18875184', '18', 'kaixin')">Kaixin</a>
-</span>
-
-
-
-<span dir="ltr" class="share_digg">
-<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0is%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5%2Fav-18875184%3Fmaca%3Dzh-Digg-sharing&title=%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5', '18875184', '18', 'digg')">Digg</a>
-</span>
-
-
-
-<span dir="ltr" class="share_newsvine">
-<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0is%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5%2Fav-18875184%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%80%E5%88%86%E9%92%9F%E5%91%8A%E8%AF%89%E4%BD%A0%EF%BC%8CIS%E9%92%B1%E4%BB%8E%E4%BD%95%E6%9D%A5', '18875184', '18', 'newsvine')">Newsvine</a>
-</span>
-
-
-</p>
-<p><strong>固定链接</strong> http://dw.com/p/1HCIS</p>
-</div>
-</div>
-<div class="teaserContentWrap information">
-<h2>一分钟告诉你，IS钱从何来 </h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div>
-<p>在这5名男子被枪决之前，一个说英语的蒙面男子对英国首相卡梅伦向IS发出挑战进行了讽刺，他还将这些男子称为"间谍"。这名蒙面男子还威胁表示，IS将向英国发起攻击："我们会将圣战继续下去，终有一天会入侵你们的国家，在那里实行伊斯兰教法。"</p>
-<p>
-英国参与打击IS的空袭行动。上周日，英国外交部表示已看过视频并将对内容进行调查和评估。</p>
-<p>
-有专家指出，IS往往会在战场上遇挫时发表宣传视频。</p>
-<p>
-大约10天前（12月27日），联盟军曾宣布重新赢得了对伊拉克
-<a href="http://dw.com/zh/%E6%8B%89%E9%A9%AC%E8%BF%AA%E6%88%98%E5%BD%B9%E6%98%AF%E5%90%A6%E6%84%8F%E5%91%B3%E7%9D%80%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E6%9C%AB%E6%97%A5%E5%B0%86%E8%87%B3/a-18936297">拉马迪</a>
-（Ramadi）的控制权。自去年5月起拉马迪被IS占据。</p>
-<p>
-12月26日，在叙利亚北部，由库尔德人和阿拉伯士兵联盟攻占了自2014年落入"伊斯兰国"之手的迪什林水坝（Tishreen Dam）。</p>
 
 </p>
 <p>

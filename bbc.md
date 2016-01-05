@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_cologne_harrassment" target="bbc-mirror">科隆除夕夜大规模性侵案震惊德国</a>
+</h2>
+<p>德国科隆市长紧急召集警官会晤，商讨应对除夕夜80名妇女举报受性侵和抢劫事件。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_hongkong_bookstore_row_british" target="bbc-mirror">铜锣湾书店案：李波确认为英国公民</a>
 </h2>
 <p>BBC了解到，香港铜锣湾书店第五名失踪人员李波为一名英国公民。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>宁夏银川一公交车周二早上起火，造成17人死，32人伤；警方称已逮捕一名纵火嫌疑人。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/01/160105_hkreview_shenzhen-hk_speed_train" target="bbc-mirror">香港观察：从“一地两检”到“两地一检”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_yinchuan_bus_fire" target="bbc-mirror">银川公交车起火至少17人死亡疑犯被警方抓获</a>
 </h2>
 <p>星期二（1月5日）早上7时许，宁夏银川市贺兰县境内一辆公交车行驶期间突然起火，目前事故已造成17人死亡，32人受伤。 宁夏警方已将有重大作案嫌疑的一名疑犯抓获。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_yinchuan_bus_fire" target="bbc-mirror">银川公交车起火14人死亡一疑犯信息曝光</a>
-</h2>
-<p>星期二（1月5日）早上7时许，宁夏银川市贺兰县境内一辆公交车行驶期间突然起火，目前事故已造成14人死亡，32人受伤。 宁夏警方发出协查通告，正在查缉有重大作案嫌疑的一名疑犯。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
