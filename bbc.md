@@ -21,7 +21,7 @@
 </h2>
 <p>尽管面临美国国会的反对，美国总统奥巴马即将在星期二（1月5日）出台枪械管制新规，要求对更多枪支买家实施背景调查。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_taiwan_election_polls" target="bbc-mirror">台湾大选：选前最后民调结果纷纷出炉</a>
 </h2>
@@ -33,19 +33,19 @@
 </h2>
 <p>香港铜锣湾书店第五名失踪职工李波据称发亲笔传真报平安，中共《环球时报》称这让“谣言不攻自破”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_stock_global_influence" target="bbc-mirror">中国股市：新年重挫引全球大跌　第二日逐渐复苏</a>
 </h2>
 <p>中国股市在今年首个交易日即下跌至触发熔断机制，全球股市连动下跌。美国三大股指周一收盘跌幅均超过1%。周二中国股市低开逆转反弹。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_stock_global_influence" target="bbc-mirror">中国股市：新年重挫引全球大跌　第二日逐渐回稳</a>
 </h2>
 <p>中国股市在今年首个交易日即下跌至触发熔断机制，全球股市连动下跌。美国三大股指周一收盘跌幅均超过1%。周二中国股市低开逆转反弹。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_japan_taiwan_comfort_women" target="bbc-mirror">日本内阁无意仿韩援助台湾前慰安妇</a>
 </h2>
