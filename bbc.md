@@ -117,13 +117,13 @@
 </h2>
 <p>中国国家主席习近平赴重庆进行2016年第一次国内考察，对长江上游航运中心建设、铁路公路水路联运情况、高科技产业等等进行了解。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160105_coc_china_future" target="bbc-mirror">大家谈中国：中国该走向何方？</a>
 </h2>
 <p>当人类开始想象地球火星大战时，乌克兰与叙利亚的硝烟又再次将我们带回新冷战的现实。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_us_obama_gun_law" target="bbc-mirror">奥巴马将出台控枪新规：售枪者需有执照许可</a>
 </h2>
