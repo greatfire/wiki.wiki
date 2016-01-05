@@ -33,7 +33,7 @@
 </h2>
 <p>BBC了解到，香港铜锣湾书店第五名失踪人员李波为一名英国公民。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160105_vid_snow_injury_turkey" target="bbc-mirror">视频：土耳其寺顶积雪“活埋”路人</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中共中纪委宣布开除北京市委原副书记吕锡文党籍和公职，并批她“妄议中央”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_xi_visit_chongqing" target="bbc-mirror">中国国家主席习近平新年开工首日赴重庆考察</a>
 </h2>
