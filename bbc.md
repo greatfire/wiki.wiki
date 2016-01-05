@@ -57,7 +57,7 @@
 </h2>
 <p>在当今世界所有的世俗文明中，只有中国的制度模式在开放度、自由度和治理能力之间找到了平衡，有前行创造辉煌的可能。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_japan_russia_islands" target="bbc-mirror">日本首相呼吁同俄罗斯谈判缔结和平条约</a>
 </h2>
