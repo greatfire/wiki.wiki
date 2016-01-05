@@ -51,7 +51,7 @@
 </h2>
 <p>日本首相安倍呼吁同俄罗斯总统普京谈判，让日本和俄罗斯两国能够就和平条约展开谈判。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160104_press_china_military" target="bbc-mirror">英媒：中国军改谋求军力超美成世界第一</a>
 </h2>
