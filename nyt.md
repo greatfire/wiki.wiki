@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160105/c05number/" target="nyt-mirror">日本获113号元素命名权，打破欧美科研垄断</a>
+</h2>
+<p>经过12年努力，日本理化研究所的科学家合成了113号化学元素，并获得为其命名的权利；可能被选中的拉丁名为"Japannuim"。元素周期表最下面一行将被填满。                Kyodo News, via Associated Press                日本理化学研究所的森田浩介带领的团队，有最充分的理由宣称是自己发现了周期表上的第113号元素。                自19世纪以来，欧洲和美国的发现垄断了对周期表中元素的命名。这一点在钫、锗、钪、钋、铕、锎、锫、镅等元素的拉丁名上颇为明显。但现在，亚洲的研究人员将首次在化学领域最基本的目录上增加一个条目...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160105/c05oregon/" target="nyt-mirror">美国俄勒冈州抗议者武装占领联邦大楼</a>
 </h2>
 <p>反政府抗议者希望通过占领引发全国性运动，迫使联邦政府放开对西部土地的控制。华盛顿的官员淡化局势，称司法部和其他机构采取观望态度，等待抗议者自动撤离。                Amanda Peacher/Oregon Public Broadcasting                周日，抗议者守卫着马卢尔国家野生动物保护区入口。                                    Jason Bean/Las Vegas Review-Journal, via Associated Press                    2014年，政府在与内华达州牧场...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/food-wine/20160104/t04tmag-chefs-t/" target="nyt-mirror">农场到餐桌，再回到农场</a>
 </h2>
 <p>纽约的四位主厨把他们布鲁克林风格的“农场到餐桌”餐厅搬到了距离纽约两小时左右车程的乡间，用餐桌来搭配农场。除了本地新鲜食材，这些餐厅周围还有艺术气息浓厚的社区。                    Amy Lombard                    从左至右顺时针方向：马萨诸塞州大巴灵顿的草原鲸鱼餐厅；这家餐厅里的猪排配蘑菇、卷心菜和鸡蛋面疙瘩；餐厅内部。                                        Amy Lombard                    从左至右顺时针方向：纽约蒂沃利村Corner餐厅的主人德文·吉尔罗伊，在自家餐厅附近采蘑...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160104/c04xinjiang/" target="nyt-mirror">高压下的新疆：恐惧和愤怒在沸腾</a>
-</h2>
-<p>中国政府采取前所未有的高压措施，意欲重塑1000万维吾尔人的行为和信仰。宗教活动被限制、无法自由流动、不能学习民族语言，被围困的维吾尔人陷入恐惧和愤怒。                Adam Dean for The New York Times                在新疆喀什葛尔举行的一个传统婚礼。                中国喀什——家庭因一批又一批的拘留而支离破碎。清真寺被禁止用广播唤拜。对劳动力流动性的限制已给当地农业造成严重损害。为防止对公共安全的可能威胁，用一系列比以往更令人讨厌的方法监视公民通信。最近在中国遥远的西部新疆地区的一次10天旅行揭示了一个充满愤怒和恐...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
