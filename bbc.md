@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_zimbabwe_china_wildlife" target="bbc-mirror">津巴布韦决定向中国出口更多野生动物</a>
+</h2>
+<p>津巴布韦环境部长穆欣古里说，“目前出现旱灾，大象很快就会死去，还不如卖了，尤其是卖给能很好照顾它们的人。”</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160105_uk_trump_ban_debate" target="bbc-mirror">英议会将就是否禁止特朗普入境举行辩论</a>
 </h2>
 <p>争取获得共和党提名的美国总统候选人特朗普提出禁止穆斯林进入美国，随后有大约56.8万名英国人参加了要求禁止他进入英国的联署活动。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>德国科隆市长紧急召集警官会晤，商讨应对除夕夜80名妇女举报受性侵和抢劫事件。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160105_press_review" target="bbc-mirror">英媒：习近平书架透露的秘密</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_corruption_beijing" target="bbc-mirror">北京市委原副书记 “妄议中央”被双开</a>
 </h2>
 <p>中共中纪委宣布开除北京市委原副书记吕锡文党籍和公职，并批她“妄议中央”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_xi_visit_chongqing" target="bbc-mirror">中国国家主席习近平新年开工首日赴重庆考察</a>
-</h2>
-<p>中国国家主席习近平赴重庆进行2016年第一次国内考察，对长江上游航运中心建设、铁路公路水路联运情况、高科技产业等等进行了解。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
