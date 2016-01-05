@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_xi_visit_chongqing" target="bbc-mirror">中国国家主席习近平新年开工首日赴重庆考察</a>
+</h2>
+<p>中国国家主席习近平赴重庆进行2016年第一次国内考察，对长江上游航运中心建设、铁路公路水路联运情况、高科技产业等等进行了解。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160105_coc_china_future" target="bbc-mirror">大家谈中国：中国该走向何方？</a>
+</h2>
+<p>当人类开始想象地球火星大战时，乌克兰与叙利亚的硝烟又再次将我们带回新冷战的现实。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_us_obama_gun_law" target="bbc-mirror">奥巴马将出台控枪新规：售枪者需有执照许可</a>
 </h2>
 <p>尽管面临美国国会的反对，美国总统奥巴马即将在星期二（1月5日）出台枪械管制新规，要求对更多枪支买家实施背景调查。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>距离2016台湾总统与立法委员选举投票日还剩下10天，也就是按规定发布选举民调的最后一天，多家民间团体纷纷发布了所谓的“封关民调”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：中国警告外国勿干预</a>
 </h2>
@@ -83,6 +95,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_yinchuan_bus_fire" target="bbc-mirror">银川公交车起火17人死亡　疑犯被警方抓获</a>
+</h2>
+<p>星期二（1月5日）早上7时许，宁夏银川市贺兰县境内一辆公交车行驶期间突然起火，目前事故已造成17人死亡，32人受伤。 宁夏警方已将有重大作案嫌疑的一名疑犯抓获。</p>
+<p>
+	<small> ============== 8小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_us_china_sea" target="bbc-mirror">麦凯恩批评奥巴马未再派舰巡航南海岛礁</a>
 </h2>
 <p>美国参议院军事委员会主席麦凯恩批评总统奥巴马，推迟派巡逻舰艇去南海、在中国填海造地的水域12海里范围“自由航行”的计划。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_japan_russia_islands" target="bbc-mirror">日本首相呼吁同俄罗斯谈判缔结和平条约</a>
 </h2>
 <p>日本首相安倍呼吁同俄罗斯总统普京谈判，让日本和俄罗斯两国能够就和平条约展开谈判。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160104_press_china_military" target="bbc-mirror">英媒：中国军改谋求军力超美成世界第一</a>
-</h2>
-<p>《泰晤士报》报道说，中国公布了军事强国计划，要建立新的强有力的模范军队，谋求超过美国成为世界第一的军事力量。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_china_indonesia_rail" target="bbc-mirror">中国承建印尼高铁项目将于本月开工</a>
-</h2>
-<p>来自印度尼西亚的消息称，由中国承建的印尼第一座高铁将于本月21日正式开始动工，并预计在2018年竣工。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160104_iv_regina_ip" target="bbc-mirror">港新民党主席叶刘淑仪评铜锣湾书店案：“这个事情有很多疑点”</a>
-</h2>
-<p>香港亲民党主席、特区政府行政会议成员、立法会议员、前香港保安局局长叶刘淑仪接受了BBC中文网记者叶靖斯的采访。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
