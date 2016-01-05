@@ -21,7 +21,7 @@
 </h2>
 <p>伊朗和沙特因为什叶派穆斯林教士被处决而引发的紧张事态继续扩大，科威特宣布召回在伊朗首都德黑兰的大使。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160105_isis_video_british_man" target="bbc-mirror">IS视频疑犯确认为英国人希德哈尔塔·达尔</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>台湾中央选举委员会公告了立法院在十天后与总统选举同时进行的换届改选候选人名单，包括参选人数及政党都创下单一选区两票制实施后的新高。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_cologne_harrassment" target="bbc-mirror">科隆除夕夜大规模性侵案震惊德国</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>香港高铁拟实行“一地两检”，最终“两地一检”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_corruption_beijing" target="bbc-mirror">北京市委原副书记 “妄议中央”被双开</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>尽管面临美国国会的反对，美国总统奥巴马即将在星期二（1月5日）出台枪械管制新规，要求对更多枪支买家实施背景调查。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_taiwan_election_polls" target="bbc-mirror">台湾大选：选前最后民调结果纷纷出炉</a>
 </h2>
