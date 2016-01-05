@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_iran_saudi_row_kuweit" target="bbc-mirror">伊朗-沙特危机：科威特召回德黑兰大使</a>
+</h2>
+<p>伊朗和沙特因为什叶派穆斯林教士被处决而引发的紧张事态继续扩大，科威特宣布召回在伊朗首都德黑兰的大使。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_tw_legislative-yuan_electiong" target="bbc-mirror">台湾立法院改选 参选政党数创新高</a>
+</h2>
+<p>台湾中央选举委员会公告了立法院在十天后与总统选举同时进行的换届改选候选人名单，包括参选人数及政党都创下单一选区两票制实施后的新高。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_cologne_harrassment" target="bbc-mirror">科隆除夕夜大规模性侵案震惊德国</a>
 </h2>
 <p>德国科隆市长紧急召集警官会晤，商讨应对除夕夜80名妇女举报受性侵和抢劫事件。</p>
@@ -87,7 +99,7 @@
 </h2>
 <p>当人类开始想象地球火星大战时，乌克兰与叙利亚的硝烟又再次将我们带回新冷战的现实。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_us_obama_gun_law" target="bbc-mirror">奥巴马将出台控枪新规：售枪者需有执照许可</a>
 </h2>
@@ -99,7 +111,7 @@
 </h2>
 <p>距离2016台湾总统与立法委员选举投票日还剩下10天，也就是按规定发布选举民调的最后一天，多家民间团体纷纷发布了所谓的“封关民调”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：中国警告外国勿干预</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_stock_global_influence" target="bbc-mirror">中国股市：新年重挫引全球大跌　第二日逐渐复苏</a>
 </h2>
 <p>中国股市在今年首个交易日即下跌至触发熔断机制，全球股市连动下跌。美国三大股指周一收盘跌幅均超过1%。周二中国股市低开逆转反弹。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_stock_global_influence" target="bbc-mirror">中国股市：新年重挫引全球大跌　第二日逐渐回稳</a>
-</h2>
-<p>中国股市在今年首个交易日即下跌至触发熔断机制，全球股市连动下跌。美国三大股指周一收盘跌幅均超过1%。周二中国股市低开逆转反弹。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_japan_taiwan_comfort_women" target="bbc-mirror">日本内阁无意仿韩援助台湾前慰安妇</a>
-</h2>
-<p>日本时事通信社周二（1月5日）引述政府高官的话说，到现时为止，“没有预定”与台湾讨论支援前台湾慰安妇的问题。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
