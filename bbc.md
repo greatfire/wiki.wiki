@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_taiwan_election_polls" target="bbc-mirror">台湾大选：选前最后民调结果纷纷出炉</a>
+</h2>
+<p>距离2016台湾总统与立法委员选举投票日还剩下10天，也就是按规定发布选举民调的最后一天，多家民间团体纷纷发布了所谓的“封关民调”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：环时称亲笔传真让谣言不攻自破</a>
 </h2>
 <p>香港铜锣湾书店第五名失踪职工李波据称发亲笔传真报平安，中共《环球时报》称这让“谣言不攻自破”。</p>
@@ -29,11 +35,17 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_stock_global_influence" target="bbc-mirror">中国股市：新年重挫引全球大跌　第二日逐渐回稳</a>
+</h2>
+<p>中国股市在今年首个交易日即下跌至触发熔断机制，全球股市连动下跌。美国三大股指周一收盘跌幅均超过1%。周二中国股市低开逆转反弹。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_japan_taiwan_comfort_women" target="bbc-mirror">日本内阁无意仿韩援助台湾前慰安妇</a>
 </h2>
 <p>日本时事通信社周二（1月5日）引述政府高官的话说，到现时为止，“没有预定”与台湾讨论支援前台湾慰安妇的问题。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_yinchuan_bus_fire" target="bbc-mirror">银川公交车起火至少17人死亡一疑犯信息曝光</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160104_fooc_asia_2016" target="bbc-mirror">记者来鸿：亚洲经济—谁家欢喜谁家忧</a>
 </h2>
 <p>2015，现实让人们从“嗨”中清醒。展望2016，中国龙脚步仍将放慢，印度象挺身不乏磕绊；日本大同小异；澳洲运数已尽？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_taiwan_macau_cat_torture" target="bbc-mirror">台大澳门侨生虐猫致死引起台民众公愤</a>
-</h2>
-<p>国立台湾大学一名澳门侨生将校内一只知名的流浪猫虐待致死，引起公愤，也引发民众动物保护政策的关注。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_china_stock" target="bbc-mirror">中国股市下跌 你需要知道的四件事</a>
-</h2>
-<p>为什么今天中国股市下跌7%，并停止交易？这表明人们对中国市场的信心，以及更重要的经济持什么态度呢？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
