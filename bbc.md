@@ -21,7 +21,7 @@
 </h2>
 <p>美国参议院军事委员会主席麦凯恩批评总统奥巴马，推迟派巡逻舰艇去南海、在中国填海造地的水域12海里范围“自由航行”的计划。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/01/160104_football_zidane_replace_rafa" target="bbc-mirror">齐达内取代贝尼特斯成皇马主教练</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>沙特阿拉伯与伊朗的紧张关系进一步升级，沙特宣布与伊朗断绝外交关系，以报复伊朗民众冲击沙特驻德克兰大使馆。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_world_analysis_iran_saudi_crisis" target="bbc-mirror">分析：伊朗沙特危机处于“最危险”时期</a>
 </h2>
