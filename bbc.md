@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：中国警告外国勿干预</a>
+</h2>
+<p>中国外交部回应英国关切铜锣湾书店职工失踪案称，香港事务全属中国内政，外国无权干涉。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：环时称亲笔传真让谣言不攻自破</a>
 </h2>
 <p>香港铜锣湾书店第五名失踪职工李波据称发亲笔传真报平安，中共《环球时报》称这让“谣言不攻自破”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_hk_bookstore_uk" target="bbc-mirror">英国对港书店工作人员失踪报道“深表关切”</a>
 </h2>
 <p>周一（1月4日），英国外交部发言人对BBC中文网表示，英国外交部已经关注到香港铜锣湾书店工作人员失踪的媒体报道，英国对此“深表关切”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_isis_video_british" target="bbc-mirror">英安全机构研究IS视频以试图确认行刑者</a>
-</h2>
-<p>英国安全情报机构正在研究“伊斯兰国”发布的视频，试图确认视频中操英国口音的男子和男孩的身份。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
