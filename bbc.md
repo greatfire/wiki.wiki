@@ -33,7 +33,7 @@
 </h2>
 <p>在最新发布的“伊斯兰国”的视频中的主要嫌疑人被认为是英国人希德哈尔塔·达尔（Siddhartha Dhar）</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160105_uk_eu_cameron_free_vote" target="bbc-mirror">脱欧公投：卡梅伦让内阁成员“自由抉择”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>监视录像拍下土耳其某清真寺顶积雪滑落砸伤两名过路行人的惊悚一刻。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160105_fooc_europe_migrant_crisis" target="bbc-mirror">记者来鸿：欧洲难民挑战将更加严峻</a>
 </h2>
