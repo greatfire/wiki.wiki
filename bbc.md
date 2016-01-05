@@ -39,7 +39,7 @@
 </h2>
 <p>美国海军作战部部长理查森发表一份战略文件，形容俄罗斯和中国的尖端武器正在增加，而其中许多武器瞄准了美国的弱点。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_obama_us_gun_law" target="bbc-mirror">奥巴马称不能再找借口漠视枪械管制问题</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>英国媒体周二纷纷报道中国最高领导人习近平新年致辞时办公室内书架上的新书……</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_hongkong_bookstore_row_british" target="bbc-mirror">铜锣湾书店案：李波确认为英国公民</a>
 </h2>
