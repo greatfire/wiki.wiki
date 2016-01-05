@@ -51,7 +51,7 @@
 </h2>
 <p>随着形势恶化，伊朗和沙特两国就争夺该地区政治和宗教话语权的斗争，将从海湾地区影响到中东每一个主要冲突的地区。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_viewpoint_china_system_future" target="bbc-mirror">观点：只有中国制度才有未来</a>
 </h2>
