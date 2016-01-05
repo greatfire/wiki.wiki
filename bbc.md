@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_us_obama_gun_law" target="bbc-mirror">奥巴马将出台控枪新规：售枪者需有执照许可</a>
+</h2>
+<p>尽管面临美国国会的反对，美国总统奥巴马即将在星期二（1月5日）出台枪械管制新规，要求对更多枪支买家实施背景调查。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_taiwan_election_polls" target="bbc-mirror">台湾大选：选前最后民调结果纷纷出炉</a>
 </h2>
 <p>距离2016台湾总统与立法委员选举投票日还剩下10天，也就是按规定发布选举民调的最后一天，多家民间团体纷纷发布了所谓的“封关民调”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_isis_video_british" target="bbc-mirror">英安全机构研究IS视频以试图确认行刑者</a>
 </h2>
 <p>英国安全情报机构正在研究“伊斯兰国”发布的视频，试图确认视频中操英国口音的男子和男孩的身份。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160104_fooc_asia_2016" target="bbc-mirror">记者来鸿：亚洲经济—谁家欢喜谁家忧</a>
-</h2>
-<p>2015，现实让人们从“嗨”中清醒。展望2016，中国龙脚步仍将放慢，印度象挺身不乏磕绊；日本大同小异；澳洲运数已尽？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
