@@ -140,7 +140,7 @@
 </h2>
 <p>尽管司法领域的改革措施取得了一定成就，但过去一年打压人权律师的做法仍被很多人视为一种倒退。司法改革的重点在于提高效率，而不是允许司法真正独立。                Sim Chi Yin for The New York Times                胡敏辞掉了法官的工作，现在是一名职业律师，兼卖茅台酒。司法改革者面临的一项挑战在于法官职业化，他们中有很多其实只是肩负行政助理职责的法学院毕业生，薪资也比较低。                                    Sim Chi Yin for The New York Times             ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160104/c04saudi/" target="nyt-mirror">沙特与伊朗断绝外交关系</a>
 </h2>
