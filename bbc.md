@@ -51,7 +51,7 @@
 </h2>
 <p>英国媒体周二纷纷报道中国最高领导人习近平新年致辞时办公室内书架上的新书……</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_hongkong_bookstore_row_british" target="bbc-mirror">铜锣湾书店案：李波确认为英国公民</a>
 </h2>
@@ -129,13 +129,13 @@
 </h2>
 <p>中国外交部回应英国关切铜锣湾书店职工失踪案称，香港事务全属中国内政，外国无权干涉。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：环时称亲笔传真让谣言不攻自破</a>
 </h2>
 <p>香港铜锣湾书店第五名失踪职工李波据称发亲笔传真报平安，中共《环球时报》称这让“谣言不攻自破”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
