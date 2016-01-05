@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160105_vid_bionic_eye" target="bbc-mirror">视频：英国医生为盲人成功植入仿生眼</a>
+</h2>
+<p>英国医生为盲人成功植入仿生眼,使病人重见光明。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_iran_saudi_row_kuweit" target="bbc-mirror">伊朗-沙特危机：科威特召回德黑兰大使</a>
 </h2>
 <p>伊朗和沙特因为什叶派穆斯林教士被处决而引发的紧张事态继续扩大，科威特宣布召回在伊朗首都德黑兰的大使。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>BBC获悉，首相卡梅伦将允许内阁成员在决定英国是否留在欧盟的公投中自选支持阵营。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_tw_legislative-yuan_electiong" target="bbc-mirror">台湾立法院改选 参选政党数创新高</a>
 </h2>
@@ -75,13 +81,13 @@
 </h2>
 <p>2015年空前难民潮席卷欧洲。天寒地冻、风高浪险，暂给欧洲一个喘息机会。但亲访南欧大门的记者深感好景不会长久。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_syria_china_opposition_visit" target="bbc-mirror">叙利亚反对派领袖访华 王毅会见</a>
 </h2>
 <p>叙利亚重要反对派领导人访华；中国继续加力发挥调停作用。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_yichuan_bus-fire_suspect_arrested" target="bbc-mirror">银川公交车起火17死　一疑犯被捕</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：中国警告外国勿干预</a>
 </h2>
 <p>中国外交部回应英国关切铜锣湾书店职工失踪案称，香港事务全属中国内政，外国无权干涉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：环时称亲笔传真让谣言不攻自破</a>
-</h2>
-<p>香港铜锣湾书店第五名失踪职工李波据称发亲笔传真报平安，中共《环球时报》称这让“谣言不攻自破”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
