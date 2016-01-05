@@ -27,7 +27,7 @@
 </h2>
 <p>距离2016台湾总统与立法委员选举投票日还剩下10天，也就是按规定发布选举民调的最后一天，多家民间团体纷纷发布了所谓的“封关民调”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：环时称亲笔传真让谣言不攻自破</a>
 </h2>
