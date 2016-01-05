@@ -165,7 +165,7 @@ rechts
 <p>
 该调查显示，比起上月末的民调，蔡英文的支持率上升了一个百分点。相比之下，朱立伦的支持率略有下降。</p></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HY34?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆跨年夜庆祝现场大量女性遭到性骚扰</a>
 </h2>
