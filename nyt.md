@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160106/c06db-legendary/" target="nyt-mirror">王健林进军好莱坞，万达拟收购美国传奇影业</a>
+</h2>
+<p>制作过《环太平洋》等大片的传奇影业估价约为40亿美元，万达或购其过半股权。与中共高层关系密切的王健林将涉足美国娱乐产业的核心，并与阿里巴巴等对手展开竞争。                Kerry Hayes/Warner Bros. Pictures, via Associated Press                《环太平洋》是传奇影业的热门影片之一，2013年在中国收获了1.12亿美元票房。                洛杉矶——中国综合性大企业大连万达集团已买下了运营多银幕影院的AMC电影公司，如今，万达正准备购买好莱坞一家制作大片风格电影的制片公司的多数股权，这将让万达在美...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160105/c05markets/" target="nyt-mirror">中国股市开局不利，首次触发“熔断”</a>
 </h2>
 <p>中国股市开年大跌，第一天便触发了新设立的熔断机制。但其后股价继续狂跌。昨日亚洲和欧洲市场普遍下挫。伊朗沙特交恶的消息也给股市雪上加霜。                European Pressphoto Agency                周一北京，在一个股票经纪公司的投资者。上证指数周一下跌6.9%。                香港——中国投资者原本希望能在新一年摆脱去年的市场动荡，但在2016年的第一个交易日，整个亚洲和欧洲的股票市场都出现暴跌，再度引发旧有的担忧。中国制造业数据不够强劲，加上对人民币贬值的担忧，促使中国股票在周一大幅走低，在熔断机制生效的第一天就给这个新市场...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160104/t04bidoun/" target="nyt-mirror">在中东最有影响力的一本艺文杂志</a>
 </h2>
 <p>《Bidoun》杂志在中东的艺文界影响极大。它为阿拉伯女权主义者提供言论平台，记录埃及的解放广场抗议，甚至探讨《星球大战》对萨达姆·侯赛因的儿子乌代的影响。                Bidoun                艺文杂志《Bidoun》的一些封面。                                    Bidoun                    《Bidoun》2011年春季某期的横贯两版的照片页。                    从2004年中东艺术文化杂志《Bidoun》创刊时起，它向我们展现了一个独特而色彩缤纷的复杂地区。它给重要的阿拉伯...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160103/03chinalaw/" target="nyt-mirror">中国司法改革：前进还是倒退？</a>
-</h2>
-<p>尽管司法领域的改革措施取得了一定成就，但过去一年打压人权律师的做法仍被很多人视为一种倒退。司法改革的重点在于提高效率，而不是允许司法真正独立。                Sim Chi Yin for The New York Times                胡敏辞掉了法官的工作，现在是一名职业律师，兼卖茅台酒。司法改革者面临的一项挑战在于法官职业化，他们中有很多其实只是肩负行政助理职责的法学院毕业生，薪资也比较低。                                    Sim Chi Yin for The New York Times             ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
