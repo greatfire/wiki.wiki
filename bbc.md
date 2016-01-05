@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_hongkong_bookstore_row_british" target="bbc-mirror">香港铜锣湾书店案：中英展开外交交锋</a>
+</h2>
+<p>正在访华的英国外相哈蒙德证实香港铜锣湾书店失踪者李波持英国护照，中国外长王毅反驳称他是中国公民。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160105_vid_snow_injury_turkey" target="bbc-mirror">视频：土耳其寺顶积雪“活埋”路人</a>
 </h2>
 <p>监视录像拍下土耳其某清真寺顶积雪滑落砸伤两名过路行人的惊悚一刻。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>当人类开始想象地球火星大战时，乌克兰与叙利亚的硝烟又再次将我们带回新冷战的现实。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_us_obama_gun_law" target="bbc-mirror">奥巴马将出台控枪新规：售枪者需有执照许可</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>距离2016台湾总统与立法委员选举投票日还剩下10天，也就是按规定发布选举民调的最后一天，多家民间团体纷纷发布了所谓的“封关民调”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：中国警告外国勿干预</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>日本时事通信社周二（1月5日）引述政府高官的话说，到现时为止，“没有预定”与台湾讨论支援前台湾慰安妇的问题。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_yinchuan_bus_fire" target="bbc-mirror">银川公交车起火至少17人死亡一疑犯信息曝光</a>
-</h2>
-<p>星期二（1月5日）早上7时许，宁夏银川市贺兰县境内一辆公交车行驶期间突然起火，目前事故已造成17人死亡，32人受伤。 宁夏警方发出协查通告，正在查缉有重大作案嫌疑的一名疑犯。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
