@@ -53,6 +53,12 @@
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_stock_global_influence" target="bbc-mirror">中股新年重挫震荡全球　二日渐回稳</a>
+</h2>
+<p>中国股市今年首个交易日暴跌触发熔断机制，引发全球股市下跌。周二中股低开逆转反弹。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_stock_global_influence" target="bbc-mirror">中国股市：新年重挫引全球大跌　第二日逐渐复苏</a>
 </h2>
 <p>中国股市在今年首个交易日即下跌至触发熔断机制，全球股市连动下跌。美国三大股指周一收盘跌幅均超过1%。周二中国股市低开逆转反弹。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_viewpoint_china_system_future" target="bbc-mirror">观点：只有中国制度才有未来</a>
 </h2>
 <p>在当今世界所有的世俗文明中，只有中国的制度模式在开放度、自由度和治理能力之间找到了平衡，有前行创造辉煌的可能。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_japan_russia_islands" target="bbc-mirror">日本首相呼吁同俄罗斯谈判缔结和平条约</a>
-</h2>
-<p>日本首相安倍呼吁同俄罗斯总统普京谈判，让日本和俄罗斯两国能够就和平条约展开谈判。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
