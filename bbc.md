@@ -105,7 +105,7 @@
 </h2>
 <p>香港高铁拟实行“一地两检”，最终“两地一检”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_corruption_beijing" target="bbc-mirror">北京市委原副书记 “妄议中央”被双开</a>
 </h2>
