@@ -57,31 +57,31 @@
 </h2>
 <p>中国外交部回应英国关切铜锣湾书店职工失踪案称，香港事务全属中国内政，外国无权干涉。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：环时称亲笔传真让谣言不攻自破</a>
 </h2>
 <p>香港铜锣湾书店第五名失踪职工李波据称发亲笔传真报平安，中共《环球时报》称这让“谣言不攻自破”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_stock_global_influence" target="bbc-mirror">中股新年重挫震荡全球　二日渐回稳</a>
 </h2>
 <p>中国股市今年首个交易日暴跌触发熔断机制，引发全球股市下跌。周二中股低开逆转反弹。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_stock_global_influence" target="bbc-mirror">中国股市：新年重挫引全球大跌　第二日逐渐复苏</a>
 </h2>
 <p>中国股市在今年首个交易日即下跌至触发熔断机制，全球股市连动下跌。美国三大股指周一收盘跌幅均超过1%。周二中国股市低开逆转反弹。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_stock_global_influence" target="bbc-mirror">中国股市：新年重挫引全球大跌　第二日逐渐回稳</a>
 </h2>
 <p>中国股市在今年首个交易日即下跌至触发熔断机制，全球股市连动下跌。美国三大股指周一收盘跌幅均超过1%。周二中国股市低开逆转反弹。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_japan_taiwan_comfort_women" target="bbc-mirror">日本内阁无意仿韩援助台湾前慰安妇</a>
 </h2>
