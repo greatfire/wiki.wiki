@@ -21,7 +21,7 @@
 </h2>
 <p>美国总统奥巴马宣布以行政措施加强管制枪械后，再发表评论，呼吁国会以常理来处理枪械安全问题，保障民众生命安全，不能再拖延。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160105_vid_bionic_eye" target="bbc-mirror">视频：英国医生为盲人成功植入仿生眼</a>
 </h2>
