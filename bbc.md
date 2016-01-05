@@ -27,7 +27,7 @@
 </h2>
 <p>执教仅7个月的贝尼特斯被皇马褫夺了帅印，执教皇马B队的足坛宿将齐达内将升任皇马主帅。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_us_saudi_iran_crisis" target="bbc-mirror">美国国务卿克里敦促沙特及伊朗保持克制</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>《泰晤士报》报道说，中国公布了军事强国计划，要建立新的强有力的模范军队，谋求超过美国成为世界第一的军事力量。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_china_indonesia_rail" target="bbc-mirror">中国承建印尼高铁项目将于本月开工</a>
 </h2>
