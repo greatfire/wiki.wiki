@@ -45,7 +45,7 @@
 </h2>
 <p>BBC获悉，首相卡梅伦将允许内阁成员在决定英国是否留在欧盟的公投中自选支持阵营。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_tw_legislative-yuan_electiong" target="bbc-mirror">台湾立法院改选 参选政党数创新高</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>2015年空前难民潮席卷欧洲。天寒地冻、风高浪险，暂给欧洲一个喘息机会。但亲访南欧大门的记者深感好景不会长久。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_syria_china_opposition_visit" target="bbc-mirror">叙利亚反对派领袖访华 王毅会见</a>
 </h2>
 <p>叙利亚重要反对派领导人访华；中国继续加力发挥调停作用。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_yichuan_bus-fire_suspect_arrested" target="bbc-mirror">银川公交车起火17死　一疑犯被捕</a>
 </h2>

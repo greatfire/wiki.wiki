@@ -81,7 +81,7 @@
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HYKx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其岸边再现难民儿童尸体</a>
 </h2>
@@ -260,7 +260,7 @@ rechts
 <p>
 年初，中国在具有主权争议的永暑礁（Fiery Cross Reef）的新建机场进行了试飞。这种举动招致了邻国的批评。越南表示，这侵犯了河内的主权。美国的盟国菲律宾周一也表示，正在考虑向中方提出正式的抗议。</p></p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HY7u?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">喀布尔发生系列爆炸袭击事件</a>
 </h2>
