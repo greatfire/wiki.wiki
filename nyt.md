@@ -128,7 +128,7 @@
 </h2>
 <p>麦当劳在中国推出更多24小时门店后，难寻收容机构的流浪者纷纷云集。在这个温暖干燥的夜宿地，“麦难民”们吃着客人吃剩的汉堡，睡着带软垫的餐位，寻求最后的尊严。                Lam Yik Fei for The New York Times                今年10月，一名女性在香港的一家麦当劳餐厅睡觉。在东亚，24小时营业的麦当劳餐厅成为这些落魄之人的避难所，提供了一个温暖且不潮湿的休息场所。                                    Lam Yik Fei for The New York Times                ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160104/c04heng/" target="nyt-mirror">日本怎么只向韩国慰安妇道歉（漫画）</a>
 </h2>

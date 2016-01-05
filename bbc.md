@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160105_uk_eu_cameron_free_vote" target="bbc-mirror">脱欧公投：卡梅伦让内阁成员“自由抉择”</a>
+</h2>
+<p>BBC获悉，首相卡梅伦将允许内阁成员在决定英国是否留在欧盟的公投中自选支持阵营。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_tw_legislative-yuan_electiong" target="bbc-mirror">台湾立法院改选 参选政党数创新高</a>
 </h2>
 <p>台湾中央选举委员会公告了立法院在十天后与总统选举同时进行的换届改选候选人名单，包括参选人数及政党都创下单一选区两票制实施后的新高。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>英国媒体周二纷纷报道中国最高领导人习近平新年致辞时办公室内书架上的新书……</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_hongkong_bookstore_row_british" target="bbc-mirror">铜锣湾书店案：李波确认为英国公民</a>
 </h2>
@@ -123,19 +129,13 @@
 </h2>
 <p>中国外交部回应英国关切铜锣湾书店职工失踪案称，香港事务全属中国内政，外国无权干涉。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：环时称亲笔传真让谣言不攻自破</a>
 </h2>
 <p>香港铜锣湾书店第五名失踪职工李波据称发亲笔传真报平安，中共《环球时报》称这让“谣言不攻自破”。</p>
 <p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_stock_global_influence" target="bbc-mirror">中股新年重挫震荡全球　二日渐回稳</a>
-</h2>
-<p>中国股市今年首个交易日暴跌触发熔断机制，引发全球股市下跌。周二中股低开逆转反弹。</p>
-<p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
