@@ -92,7 +92,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXum?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">波兰媒体法改革引争议 欧盟本月开会审议</a>
 </h2>
@@ -826,7 +826,7 @@ $('.share_whatsapp').show();
 但是香港政府周日对这一任命作出了辩护。"这一决定是基于对个人综合素质的考量，包括能力、专业、履历、人品和服务大众的意愿"，一位特区政府发言人在声明中指出。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXMh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲青年团队结束反华抗议登岛之行</a>
 </h2>
