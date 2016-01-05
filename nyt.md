@@ -140,7 +140,7 @@
 </h2>
 <p>《Bidoun》杂志在中东的艺文界影响极大。它为阿拉伯女权主义者提供言论平台，记录埃及的解放广场抗议，甚至探讨《星球大战》对萨达姆·侯赛因的儿子乌代的影响。                Bidoun                艺文杂志《Bidoun》的一些封面。                                    Bidoun                    《Bidoun》2011年春季某期的横贯两版的照片页。                    从2004年中东艺术文化杂志《Bidoun》创刊时起，它向我们展现了一个独特而色彩缤纷的复杂地区。它给重要的阿拉伯...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160103/03chinalaw/" target="nyt-mirror">中国司法改革：前进还是倒退？</a>
 </h2>
