@@ -27,7 +27,7 @@
 </h2>
 <p>英国医生为盲人成功植入仿生眼,使病人重见光明。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_iran_saudi_row_kuweit" target="bbc-mirror">伊朗-沙特危机：科威特召回德黑兰大使</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>中国国家主席习近平赴重庆进行2016年第一次国内考察，对长江上游航运中心建设、铁路公路水路联运情况、高科技产业等等进行了解。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160105_coc_china_future" target="bbc-mirror">大家谈中国：中国该走向何方？</a>
 </h2>
