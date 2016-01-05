@@ -25,7 +25,7 @@
 <p>
 年初，中国在具有主权争议的永暑礁（Fiery Cross Reef）的新建机场进行了试飞。这种举动招致了邻国的批评。越南表示，这侵犯了河内的主权。美国的盟国菲律宾周一也表示，正在考虑向中方提出正式的抗议。</p></p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HY7u?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">喀布尔发生系列爆炸袭击事件</a>
 </h2>
@@ -112,7 +112,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HY5W?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港书商“亲笔传真”见报 疑云未散</a>
 </h2>
