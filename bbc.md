@@ -21,7 +21,7 @@
 </h2>
 <p>尽管面临美国国会的反对，美国总统奥巴马即将在星期二（1月5日）出台枪械管制新规，要求对更多枪支买家实施背景调查。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_taiwan_election_polls" target="bbc-mirror">台湾大选：选前最后民调结果纷纷出炉</a>
 </h2>
