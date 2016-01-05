@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160105_vid_snow_injury_turkey" target="bbc-mirror">视频：土耳其寺顶积雪“活埋”路人</a>
+</h2>
+<p>监视录像拍下土耳其某清真寺顶积雪滑落砸伤两名过路行人的惊悚一刻。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160105_fooc_europe_migrant_crisis" target="bbc-mirror">记者来鸿：欧洲难民挑战将更加严峻</a>
 </h2>
 <p>2015年空前难民潮席卷欧洲。天寒地冻、风高浪险，暂给欧洲一个喘息机会。但亲访南欧大门的记者深感好景不会长久。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>中国国家主席习近平赴重庆进行2016年第一次国内考察，对长江上游航运中心建设、铁路公路水路联运情况、高科技产业等等进行了解。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160105_coc_china_future" target="bbc-mirror">大家谈中国：中国该走向何方？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_yinchuan_bus_fire" target="bbc-mirror">宁夏银川公交车火灾至少14人死亡</a>
 </h2>
 <p>据中国央视报道，星期二（1月5日）早上7时许，宁夏银川市贺兰县境内一辆公交车行驶期间突然发生火灾，目前事故已造成14人死亡，32人受伤。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_yinchuan_bus_fire" target="bbc-mirror">银川公交车起火17人死亡　疑犯被警方抓获</a>
-</h2>
-<p>星期二（1月5日）早上7时许，宁夏银川市贺兰县境内一辆公交车行驶期间突然起火，目前事故已造成17人死亡，32人受伤。 宁夏警方已将有重大作案嫌疑的一名疑犯抓获。</p>
 <p>
 	<small> ============== 9小时前</small>
 </p>
