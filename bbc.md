@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_germany_harrassment_reactions" target="bbc-mirror">科隆大规模性侵案 默克尔称要彻底调查</a>
+</h2>
+<p>德国科隆火车站除夕夜发生大规模性侵事件，约90名妇女向警方举报。总理默克尔对事件表示愤怒，要求将罪犯绳之以法。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_us_navy_china_russia" target="bbc-mirror">美国海军高级将领呼吁发展军力应对中俄</a>
 </h2>
 <p>美国海军作战部部长理查森发表一份战略文件，形容俄罗斯和中国的尖端武器正在增加，而其中许多武器瞄准了美国的弱点。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>英国媒体周二纷纷报道中国最高领导人习近平新年致辞时办公室内书架上的新书……</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_hongkong_bookstore_row_british" target="bbc-mirror">铜锣湾书店案：李波确认为英国公民</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>宁夏银川一公交车周二早上起火，造成17人死，32人伤；警方称已逮捕一名纵火嫌疑人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/01/160105_hkreview_shenzhen-hk_speed_train" target="bbc-mirror">香港观察：从“一地两检”到“两地一检”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160105_coc_china_future" target="bbc-mirror">大家谈中国：中国该走向何方？</a>
 </h2>
 <p>当人类开始想象地球火星大战时，乌克兰与叙利亚的硝烟又再次将我们带回新冷战的现实。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_us_obama_gun_law" target="bbc-mirror">奥巴马将出台控枪新规：售枪者需有执照许可</a>
-</h2>
-<p>尽管面临美国国会的反对，美国总统奥巴马即将在星期二（1月5日）出台枪械管制新规，要求对更多枪支买家实施背景调查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
