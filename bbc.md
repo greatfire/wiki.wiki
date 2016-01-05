@@ -69,7 +69,7 @@
 </h2>
 <p>德国科隆市长紧急召集警官会晤，商讨应对除夕夜80名妇女举报受性侵和抢劫事件。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160105_press_review" target="bbc-mirror">英媒：习近平书架透露的秘密</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>2015年空前难民潮席卷欧洲。天寒地冻、风高浪险，暂给欧洲一个喘息机会。但亲访南欧大门的记者深感好景不会长久。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_syria_china_opposition_visit" target="bbc-mirror">叙利亚反对派领袖访华 王毅会见</a>
 </h2>
 <p>叙利亚重要反对派领导人访华；中国继续加力发挥调停作用。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_yichuan_bus-fire_suspect_arrested" target="bbc-mirror">银川公交车起火17死　一疑犯被捕</a>
 </h2>
