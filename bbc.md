@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：环时称亲笔传真让谣言不攻自破</a>
+</h2>
+<p>香港铜锣湾书店第五名失踪职工李波据称发亲笔传真报平安，中共《环球时报》称这让“谣言不攻自破”。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_japan_taiwan_comfort_women" target="bbc-mirror">日本内阁无意仿韩援助台湾前慰安妇</a>
 </h2>
 <p>日本时事通信社周二（1月5日）引述政府高官的话说，到现时为止，“没有预定”与台湾讨论支援前台湾慰安妇的问题。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_views_south_china_sea" target="bbc-mirror">观点：南海争议中的中国与国际法</a>
 </h2>
 <p>中国与四邻国对南海主权声索之挑战，虽然自二战结束以来陆续发生，但最严重的冲突，是在冷战结束后因受到“外援”才开始尖锐化。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_saudi_iran_row" target="bbc-mirror">沙特勒令伊朗外交人员48小时内离境</a>
-</h2>
-<p>沙特阿拉伯是在周日（3日）晚上勒令伊朗外交人员要在48小时内离境的。与此同时，沙特也召回了其在伊朗的外交人员。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
