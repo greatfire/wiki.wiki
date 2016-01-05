@@ -45,7 +45,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HYyY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马：军火商院外集团不能绑架美国</a>
 </h2>
@@ -94,7 +94,7 @@ rechts
 <strong>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</strong></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HY34?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔：以法治国家手段作出强硬回答</a>
 </h2>
@@ -506,7 +506,7 @@ rechts
 与此同时普里克尔特也提醒外界，不要将所有来到德国的难民一概看作潜在的犯罪分子。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXzR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京市委原副书记吕锡文被“双开”</a>
 </h2>
