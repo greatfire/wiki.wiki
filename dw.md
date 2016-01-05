@@ -17,6 +17,30 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HYKx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其岸边再现难民儿童尸体</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）当地指挥及控制中心的一名警员透露，海岸警卫队在爱琴海海滨小镇迪克利（Dikili）的海滩发现10具难民尸体，另外11具尸体在艾瓦利克（Ayvalik） 海岸找到。多安通讯社（Dogan）曾报道，有8名难民获救。</p>
+<p>
+据当地海岸警卫队消息称，船上载有22名难民，在前往希腊小岛莱斯博斯岛（ Insel Lesbos）途中遇难。警卫队一名发言人报告，目前当局已派出三艘救援船只和一架直升机搜救幸存者。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18959907/18712024" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18712024_401,00.jpg" alt="Symbolbild Flüchtlinge vor Griechenland ertrunken" title="危险的“旅程”"></a>
+<p>危险的“旅程”</p>
+</div> <p>
+<b>土耳其为难民提供援助</b></p>
+<p>
+据土耳其提供的数据显示，仅来自叙利亚的难民，土耳其目前已接收了220万。去年，数十万难民又从土耳其离开，冒生命危险穿越危险海域前往希腊。土耳其设立了25个难民营。然而，大多数叙利亚难民仍生活在那里的难民接待中心外。土耳其艰难的生活条件是大量难民选择前往欧洲国家申请避难的主要原因。</p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HYKa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">查理周刊袭击近周年 奥朗德为纪念牌揭幕</a>
 </h2>
 <p>
@@ -49,7 +73,7 @@
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HYJC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：强硬派要冲突不要对话</a>
 </h2>
@@ -337,7 +361,7 @@ rechts
 与此同时普里克尔特也提醒外界，不要将所有来到德国的难民一概看作潜在的犯罪分子。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXzR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京市委原副书记吕锡文被“双开”</a>
 </h2>
@@ -370,7 +394,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXvh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国司法部状告大众违反清洁空气法</a>
 </h2>
@@ -787,35 +811,6 @@ Pegida运动在多数联邦州都不在宪法保卫局的监视范围内。在�
 当然也有越来越多的德国人加入到反对仇外情绪的抗议游行的队伍中。民族极端主义问题研究学者冯克认为，如果德国的难民政策更加清晰，能够将难民们都安置好，那么德国国内的仇外情绪也会随之减少。而这一点也正是默克尔总理希望做得到的。</p>
 <p>
 但是2015年告诉我们，德国国内新右翼势力虽然不代表人民，但是他们却是民众中的一部分，而且他们的人数在增加。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HXbU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">袭击事件频发  阿富汗局势堪忧</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）本周一，喀布尔国际机场附近发生自杀袭击事件。法新社指出，这凸显了阿富汗安全局势的恶化。德新社报道，一名自杀式袭击者在喀布尔机场附近点燃了炸药。警方表示事件没有造成平民伤亡。警方发言人Basir Mudschahid透露，袭击者驾驶汽车开向机场军事区域的路上受到了警方的盘查并被列为可疑对象。之后，此名男子点爆了身上的炸药背心。</p>
-<p>
-路透社指出，这已经是喀布尔几周内发生的第四起袭击事件。上周末，有塔利班武装分子攻击了一家外国人和阿富汗政客常去的饭店。一名儿童和看守者被杀。之前，一人在喀布尔机场美国军营附近发生的汽车炸弹袭击丧生，该事件还造成超过30个平民受伤。12月中旬，4名塔利班武装分子袭击了西班牙大使馆。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18957088/18954939" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18954939_401,00.jpg" alt="Afghanistan Anschlag auf Restaurant in Kabul" title="元旦刚过，喀布尔一家餐馆遭到袭击"></a>
-<p>元旦刚过，喀布尔一家餐馆遭到袭击</p>
-</div> <p>
-印度驻阿富汗领事馆遭袭</p>
-<p>
-在喀布尔国际机场附近发生自杀式袭击事件的前一天，印度驻阿富汗领事馆遭到袭击。一名印度外交官接受法新社电话采访时表示，上周日（1月3日），有武装分子试图闯入阿富汗北部城市马扎里沙里夫（Masar-i-Scharif）的印度领使馆，与安全力量发生了冲突。人们可以听到爆炸和交火的声音。</p>
-<p>
-所有工作人员已经被转移到安全地区。据悉，袭击者藏匿在领事馆附近的建筑物内。阿富汗警方一名发言人本周一表示，警察已封锁附近地区。在领事馆附近的行动还没有结束。因为袭击发生在住宅区，安全力量将会谨慎行事，避免误伤平民。</p>
-<p>
-马扎里沙里夫是阿富汗巴尔赫省（Balch）的省会，该省份相对来说比较平静。马扎里沙里夫也有德国士兵驻守，他们在那里给阿富安士兵提供培训。目前还没有人声称对印度领事馆袭击负责。</p>
-<p>
-在这之前，上周六（1月2日），印度境内近巴基斯坦边界的一个空军基地遭到袭击。双方进行了长达数小时的交火，7名士兵和6名袭击者死亡。巴基斯坦伊斯兰恐怖组织"穆罕默德军"(Jaish-e-Mohammed)声称对袭击负责。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
