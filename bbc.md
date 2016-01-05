@@ -39,7 +39,7 @@
 </h2>
 <p>当人类开始想象地球火星大战时，乌克兰与叙利亚的硝烟又再次将我们带回新冷战的现实。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_us_obama_gun_law" target="bbc-mirror">奥巴马将出台控枪新规：售枪者需有执照许可</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>距离2016台湾总统与立法委员选举投票日还剩下10天，也就是按规定发布选举民调的最后一天，多家民间团体纷纷发布了所谓的“封关民调”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：中国警告外国勿干预</a>
 </h2>
