@@ -17,6 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HY34?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆跨年夜庆祝现场大量女性遭到性骚扰</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）去年12月31日，科隆火车站周围聚集了大约1000名醉醺醺的青年男子。据科隆警察局局长阿尔博斯（Wolfgang Albers）的描述，这些男子"从相貌上看大约来自阿拉伯国家或者北非地区"。所有证人也都证实了这一描述。</p>
+<p>
+这些男子分拨向周围的女性靠拢，威胁她们并洗劫她们的财物。警方公布的消息称，这些男子还对周围的女性进行性骚扰，当天晚上有一名女性被强奸。直至本周一（1月4日）警方已经接到90宗报案，其中也包括手机、钱包失窃案。据推测，还有一些受害人没有报案。</p>
+<p>
+<b>巡逻的警察毫无察觉</b></p>
+<p>
+事发当天夜间在科隆火车站巡逻的警察表示，只是燃放烟花爆竹的时候有人将点燃的烟花爆竹扔向人群，警方迅速驱散了人群，但是他们开始时并没有注意到同时还发生了大规模的性骚扰案件。</p>
+<p>
+科隆警察局局长阿尔博斯表示，从科隆跨年夜发生的大规模针对女性展开的袭击案件来看，犯罪行为已经大大超出了以往的规模。他说："在城市中心地区竟然能发生如此规模的犯罪行为，让人无法容忍。"</p>
+<p>
+科隆新当选的市长雷克尔（Henriette Reker）在接受地方报纸采访时说，跨年夜发生的案件"令人发指"。她说："来到科隆的游客不应该心里担忧自己会遭到洗劫。我们决不能容忍把这里变成法律真空。"</p>
+<p>
+北威州内政部长野格尔（Ralf Jäger）说："我们决不能接受这些北非男性组织起来采用最为卑鄙下流的手段对手无寸铁的女性实施性侵犯。"</p>
+<p>
+<b>不能一概而论</b></p>
+<p>
+北威州警察工会主席普里克尔特（Arnold Plickert）表示，有必要将这些案件的背景调查清楚，将凶手绳之以法。他说："如果女性遭到性骚扰，那么这是对她们基本权益的大肆侵犯。这是不可接受的。所以即便调查的结果让政界感到不舒服，那么也不能有任何隐瞒。"</p>
+<p>
+与此同时普里克尔特也提醒外界，不要将所有来到德国的难民一概看作潜在的犯罪分子。</p>
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HXzR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京市委原副书记吕锡文被“双开”</a>
 </h2>
 <p>
@@ -857,73 +884,6 @@ $('.share_whatsapp').show();
 在港大校友11月发起的一次无法律效力的投票中，98%的人反对他出任校委会主席。</p>
 <p>
 但是香港政府周日对这一任命作出了辩护。"这一决定是基于对个人综合素质的考量，包括能力、专业、履历、人品和服务大众的意愿"，一位特区政府发言人在声明中指出。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HXMh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲青年团队结束反华抗议登岛之行</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据法新社报道，近50名菲律宾年轻人周日结束了"登岛"行动返回巴拉望岛。此前，他们在存在领土主权争议的南中国海海域岛屿上举行了为期一个星期的抗议活动。</p>
-<p>
-据悉这一团队由47人组成，成员年龄大多在15岁到20岁之间。他们12月26日抵达目前由菲律宾实际控制的派格阿萨岛（Pag-asa，中国称中业岛），以抗议中国对争议海域的主权要求。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%8F%B2%E5%B9%B4%E8%BD%BB%E4%BA%BA%E7%99%BB%E6%9C%89%E4%BA%89%E8%AE%AE%E5%B2%9B%E5%B1%BF-%E6%8A%97%E8%AE%AE%E4%B8%AD%E5%9B%BD%E4%BE%B5%E5%85%A5/a-18944882" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">菲年轻人登有争议岛屿 抗议“中国侵入”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>为抗议中国对南中国海的主权声索，47名菲律宾人登上一座有争议的岛屿。菲军方表示，他们密切监视了此次行动，以在有必要时提供帮助。中国对登岛行为表示强烈不满。 (28.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81%E6%A1%88%E7%BB%93%E6%9D%9F%E5%90%AC%E8%AF%81-2016%E5%B9%B4%E5%81%9A%E5%87%BA%E8%A3%81%E5%86%B3/a-18886681" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海仲裁案结束听证 2016年做出裁决</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>海牙国际法院在周一结束了南海仲裁案为期5天的听证，开始进入审议程序。海牙官员称，菲律宾方面在庭上对中方的主张进行了抨击。 (01.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%A4%96%E4%BA%A4%E9%83%A8%E4%B8%8D%E6%8E%A5%E5%8F%97%E8%B6%8A%E6%96%B9%E7%9A%84%E6%97%A0%E7%90%86%E6%8C%87%E8%B4%A3/a-18955706" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国外交部：“不接受越方的无理指责”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周六，一架飞机降落在北京在南中国海有争议岛屿修建的飞机跑道上。越南正式提出抗议，指控中国侵犯其主权， 违反两国间签署的信任协定。中国外交部表示不予接受。
-(02.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E8%BD%B0%E7%82%B8%E6%9C%BA%E9%A3%9E%E8%B6%8A%E5%8D%97%E6%B5%B7-%E5%8C%97%E4%BA%AC%E8%A1%A8%E7%A4%BA%E5%BE%88%E7%94%9F%E6%B0%94/a-18929169" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美轰炸机飞越南海 北京表示很生气</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国B-52轰炸机上周飞越南中国海中国人工岛，中国国防部周六称，这是美国的"严重挑衅行为"。北京已向华盛顿提出抗议。美联社报道指出，轰炸机的飞行路线可能偏离了原计划的航向。 (19.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>该团队由一名前海军船长带领，他们将此行称作一次"爱国主义旅行"。按照计划，他们在上述岛屿露营三天，以象征性地表达对中国的抗议。</p>
-<p>
-负责协调工作的团队成员巴尼格（Joy Ban-eg）证实，他们已经回到了菲律宾西南部的巴拉望岛。中国对南中国海海域的大多数地区提出领土要求，但是菲律宾、文莱、马来西亚、越南和台湾也提出存在重叠的主权要求。</p>
-<p>
-中国外交部发言人陆慷在12月28日的例行记者会上就这些抗议者登岛一事回应："我们对菲律宾方面有关言行表示强烈不满。中国对包括中业岛在内的南沙群岛拥有无可争辩的主权。我们再次敦促菲律宾方面从其非法侵占的中国岛礁上撤出一切人员和设施，不要做不利于本地区和平稳定、不利于中菲两国关系的事情。"</p>
-<p>
-这个47人青年团队的抗议之旅结束的时间，正值越南抗议中国飞机降落永暑礁（Fiery Cross Reef）之际。中国在永暑礁修建完工的机场进行了一次飞机试飞，越南称此举侵犯其主权。而中国外交部发言人华春莹则回应称相关活动"完全是中方主权范围内的事情"，表示不接受越方的"无理指责"。</p>
-<p>
-菲律宾外交部也已经表示，将会就中方此举发表抗议声明。</p>
-<p>
-此前马尼拉政府曾经称赞这个青年抗议团队"爱国"，但是也敦促他们取消这一行程。这些青年人因此指责政府在面对中国时表现得不够强硬。</p>
-<p>
-尽管菲律宾的军事实力是东南亚地区最弱的，但该国近年来已经多次对中国在南中国海域的主权要求提出挑战。菲政府还在海牙国际仲裁法庭就主权纠纷提起了诉讼，尽管中方始终拒绝接受相关的仲裁。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
