@@ -45,7 +45,7 @@
 </h2>
 <p>监视录像拍下土耳其某清真寺顶积雪滑落砸伤两名过路行人的惊悚一刻。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160105_fooc_europe_migrant_crisis" target="bbc-mirror">记者来鸿：欧洲难民挑战将更加严峻</a>
 </h2>
