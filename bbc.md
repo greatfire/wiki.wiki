@@ -51,7 +51,7 @@
 </h2>
 <p>中共中纪委宣布开除北京市委原副书记吕锡文党籍和公职，并批她“妄议中央”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_xi_visit_chongqing" target="bbc-mirror">中国国家主席习近平新年开工首日赴重庆考察</a>
 </h2>
