@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160105_isis_video_british_man" target="bbc-mirror">IS视频疑犯确认为英国人希德哈尔塔·达尔</a>
+</h2>
+<p>在最新发布的“伊斯兰国”的视频中的主要嫌疑人被认为是英国人希德哈尔塔·达尔（Siddhartha Dhar）</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_tw_legislative-yuan_electiong" target="bbc-mirror">台湾立法院改选 参选政党数创新高</a>
 </h2>
 <p>台湾中央选举委员会公告了立法院在十天后与总统选举同时进行的换届改选候选人名单，包括参选人数及政党都创下单一选区两票制实施后的新高。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_stock_global_influence" target="bbc-mirror">中股新年重挫震荡全球　二日渐回稳</a>
 </h2>
 <p>中国股市今年首个交易日暴跌触发熔断机制，引发全球股市下跌。周二中股低开逆转反弹。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_stock_global_influence" target="bbc-mirror">中国股市：新年重挫引全球大跌　第二日逐渐复苏</a>
-</h2>
-<p>中国股市在今年首个交易日即下跌至触发熔断机制，全球股市连动下跌。美国三大股指周一收盘跌幅均超过1%。周二中国股市低开逆转反弹。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
