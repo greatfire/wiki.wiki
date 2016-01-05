@@ -99,7 +99,7 @@
 </h2>
 <p>宁夏银川一公交车周二早上起火，造成17人死，32人伤；警方称已逮捕一名纵火嫌疑人。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/01/160105_hkreview_shenzhen-hk_speed_train" target="bbc-mirror">香港观察：从“一地两检”到“两地一检”</a>
 </h2>
