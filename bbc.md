@@ -65,6 +65,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_yinchuan_bus_fire" target="bbc-mirror">银川公交车起火至少17人死亡疑犯被警方抓获</a>
+</h2>
+<p>星期二（1月5日）早上7时许，宁夏银川市贺兰县境内一辆公交车行驶期间突然起火，目前事故已造成17人死亡，32人受伤。 宁夏警方已将有重大作案嫌疑的一名疑犯抓获。</p>
+<p>
+	<small> ============== 7小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_yinchuan_bus_fire" target="bbc-mirror">银川公交车起火14人死亡一疑犯信息曝光</a>
 </h2>
 <p>星期二（1月5日）早上7时许，宁夏银川市贺兰县境内一辆公交车行驶期间突然起火，目前事故已造成14人死亡，32人受伤。 宁夏警方发出协查通告，正在查缉有重大作案嫌疑的一名疑犯。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>执教仅7个月的贝尼特斯被皇马褫夺了帅印，执教皇马B队的足坛宿将齐达内将升任皇马主帅。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_us_saudi_iran_crisis" target="bbc-mirror">美国国务卿克里敦促沙特及伊朗保持克制</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160104_iv_regina_ip" target="bbc-mirror">港新民党主席叶刘淑仪评铜锣湾书店案：“这个事情有很多疑点”</a>
 </h2>
 <p>香港亲民党主席、特区政府行政会议成员、立法会议员、前香港保安局局长叶刘淑仪接受了BBC中文网记者叶靖斯的采访。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_hk_bookstore_uk" target="bbc-mirror">英国对港书店工作人员失踪报道“深表关切”</a>
-</h2>
-<p>周一（1月4日），英国外交部发言人对BBC中文网表示，英国外交部已经关注到香港铜锣湾书店工作人员失踪的媒体报道，英国对此“深表关切”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

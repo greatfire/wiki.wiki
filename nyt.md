@@ -50,7 +50,13 @@
 </h2>
 <p>去年十月起，以售卖政治禁书闻名的铜锣湾书店已有5名出版商失踪，他们被怀疑遭大陆警方“跨省”关押。事件引发对香港出版自由及司法独立的进一步担忧。                Anthony Wallace/Agence France-Presse — Getty Images                寻找桂明海（左）和姚文田的启事。桂明海是和巨流传媒失踪的五人之一。姚文田是香港的出版人，据他的朋友和家人称，他因准备出版一本政治敏感的书而遭到关押。                香港——五名男子最近的失踪令很多住在这个半自治城市的人震惊，这五人都与出版对中国最高领导人具有挑衅性的书籍有关，...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160105/c05markets/" target="nyt-mirror">中国股市开局不利，首次触发熔断机制</a>
+</h2>
+<p>中国股市开年大跌，第一天便触发了新设立的熔断机制。但其后股价继续狂跌。昨日亚洲和欧洲市场普遍下挫。伊朗沙特交恶的消息也给股市雪上加霜。                European Pressphoto Agency                周一北京，在一个股票经纪公司的投资者。上证指数周一下跌6.9%。                中国投资者原本希望能在新一年摆脱去年的市场动荡，但在2016年的第一个交易日，整个亚洲和欧洲的股票市场都出现暴跌，再度引发旧有的担忧。中国制造业数据不够强劲，加上对人民币贬值的担忧，促使中国股票在周一大幅走低，在熔断机制生效的第一天就给这个新市场带来考验...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160105/c05chinazhao/" target="nyt-mirror">“赵家人”：中共权贵阶层的新称号</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160104/c04chinadebate/" target="nyt-mirror">中国网友如何“围观”美国总统竞选辩论？</a>
 </h2>
 <p>一个字幕组志愿为美国大选辩论视频制作中文字幕，数百万中国网友得以观看这项“疯狂赛事”。特朗普和克林顿是最受关注的候选人；网友们对批评中国的声音多不以为然。                Ruth Fremson/The New York Times                共和党总统候选人12月15日在拉斯维加斯进行辩论。中国志愿翻译团体“果酱字幕组”发布了竞选辩论带有中文字幕的视频。                                    Courtesy of Zhou Qianyu                    北京的高中生周千钰于2014年创立了果酱字幕组。...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160104/c04chinahomeless/" target="nyt-mirror">以麦当劳为“家”的中国流浪汉</a>
-</h2>
-<p>麦当劳在中国推出更多24小时门店后，难寻收容机构的流浪者纷纷云集。在这个温暖干燥的夜宿地，“麦难民”们吃着客人吃剩的汉堡，睡着带软垫的餐位，寻求最后的尊严。                Lam Yik Fei for The New York Times                今年10月，一名女性在香港的一家麦当劳餐厅睡觉。在东亚，24小时营业的麦当劳餐厅成为这些落魄之人的避难所，提供了一个温暖且不潮湿的休息场所。                                    Lam Yik Fei for The New York Times                ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
