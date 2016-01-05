@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_us_china_sea" target="bbc-mirror">麦凯恩批评奥巴马未再派舰巡航南海岛礁</a>
+</h2>
+<p>美国参议院军事委员会主席麦凯恩批评总统奥巴马，推迟派巡逻舰艇去南海、在中国填海造地的水域12海里范围“自由航行”的计划。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/01/160104_football_zidane_replace_rafa" target="bbc-mirror">齐达内取代贝尼特斯成皇马主教练</a>
 </h2>
 <p>执教仅7个月的贝尼特斯被皇马褫夺了帅印，执教皇马B队的足坛宿将齐达内将升任皇马主帅。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>随着形势恶化，伊朗和沙特两国就争夺该地区政治和宗教话语权的斗争，将从海湾地区影响到中东每一个主要冲突的地区。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_viewpoint_china_system_future" target="bbc-mirror">观点：只有中国制度才有未来</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_china_stock_plunge" target="bbc-mirror">中国股市新年首盘重挫　带动亚股下跌</a>
 </h2>
 <p>2016年首个股市交易日，做为A股指标的沪深300指数跌幅达7%，二度触发熔断机制，全日暂停交易提前收盘。港股、台股也重挫逾百点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_south_china_sea_japan" target="bbc-mirror">南海争端：日本批评中国在永暑礁机场试飞</a>
-</h2>
-<p>日本外相岸田文雄称，日本对中国在南海永暑礁新建机场进行校验试飞“有深刻忧虑”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
