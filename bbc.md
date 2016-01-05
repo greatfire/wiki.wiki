@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_yinchuan_bus_fire" target="bbc-mirror">宁夏银川公交车火灾至少14人死亡</a>
+</h2>
+<p>据中国央视报道，星期二（1月5日）早上7时许，宁夏银川市贺兰县境内一辆公交车行驶期间突然发生火灾，目前事故已造成14人死亡，32人受伤。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_us_china_sea" target="bbc-mirror">麦凯恩批评奥巴马未再派舰巡航南海岛礁</a>
 </h2>
 <p>美国参议院军事委员会主席麦凯恩批评总统奥巴马，推迟派巡逻舰艇去南海、在中国填海造地的水域12海里范围“自由航行”的计划。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_taiwan_hk_bookstore" target="bbc-mirror">台湾团体呼吁官方对香港铜锣湾书局事件表态</a>
 </h2>
 <p>在台湾，发起联署抗议香港铜锣湾书局人员“被失踪”事件的一个民间组织向BBC中文网表示，台湾政府和民间应该关心此一事件。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_china_stock_plunge" target="bbc-mirror">中国股市新年首盘重挫　带动亚股下跌</a>
-</h2>
-<p>2016年首个股市交易日，做为A股指标的沪深300指数跌幅达7%，二度触发熔断机制，全日暂停交易提前收盘。港股、台股也重挫逾百点。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
