@@ -46,6 +46,18 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160105/t05gates/" target="nyt-mirror">比尔·盖茨如何选出他的年度最佳书籍清单</a>
+</h2>
+<p>比尔·盖茨每年大约读50本书，并在自己的博客写书评，因而成了出版界一股新力量。在这篇专访中，他谈到自己对阅读的爱好，如何选择书籍，以及巴菲特推荐他读了什么书。                    Scott Olson/Getty Images                    比尔·盖茨每年要读大约50本书。                    微软公司的联合创始人比尔·盖茨(Bill Gates)因为在自己的博客Gates Notes上发表书评，成了出版届一股新力量。盖茨先生说自己每年大约读50本书，他在这里谈了自己对阅读的爱好，如何选择书籍，沃伦·巴菲特(Warren Buffe...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160105/t05buenos-aires-hours/" target="nyt-mirror">36小时玩转布宜诺斯艾利斯</a>
+</h2>
+<p>不管政治局势如何堪比肥皂剧，通胀如何夸张，阿根廷的首都布宜诺斯艾利斯永远不会丧失自己的魅力。市内不断涌现的新餐厅和新艺术空间，就是它拥有的无尽创造力的最佳证明。                Horacio Paone for The New York Times                布宜诺斯艾利斯拉丁美洲艺术博物馆(Malba Museum)内的雕像，费德里科·佩拉尔塔·拉莫斯(Federico Peralta Ramos)的《我们这些局外人》(We, the Outsiders)。                                    Horacio Paone ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/sports/20160105/c05soccer/" target="nyt-mirror">只当老板不出钱？中国富商购荷甲球队惹争议</a>
 </h2>
 <p>中国商人王辉2014年买下ADO海牙俱乐部，承诺将球队打造成一支劲旅。但数月后他开始拖延注资并与俱乐部失联，在当地引发争议。王辉本人将紧张事态归咎于文化差异。                VI Images, via Getty Images                2月，荷兰ADO海牙俱乐部老板王辉与球队一起训练。俱乐部断断续续地收到王辉的资金。                                    VI Images, via Getty Images                    4月，王辉在ADO海牙队主场观看比赛。他将自己与球迷的紧张关系部分归咎于文化...</p>
@@ -135,18 +147,6 @@
 <p>继沙特处决什叶派神职人员，引发该国驻伊朗大使馆遭到冲击之后，沙特宣布与伊朗断交。美国等国家一直希望两国合作，控制地区紧张局势，两国却彻底反目。巴格达——周日，沙特阿拉伯宣布与伊朗断绝外交关系，并要求伊朗外交人员在48小时内离开沙特。此举加剧了令中东地区陷入冲突的战略和宗派斗争。沙特外交大臣阿德勒·朱拜尔(Adel al-Jubeir)在新闻发布会上宣布了这个令人意外的举动。在此之前，伊朗领导层严厉指责沙特处死直言不讳的什叶派神职人员谢赫尼米尔·尼米尔(Sheikh Nimr al-Nimr)，沙特驻德黑兰大使馆也遭到了对此不满的抗议者的冲击。美国和其他国家一直希望，沙特和伊朗之间的合作即使很有...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160104/c04zhang/" target="nyt-mirror">怀旧与超现实，动画艺术家张小涛的现代中国</a>
-</h2>
-<p>张小涛成长于文革时代，经历过残酷的高考。他的动画作品追忆了时代的狂热和黯淡，同时探索了中国匆忙的现代化之路，展示追求财富与成功的压力如何冲击着人们的内心。                Sim Chi Yin for The New York Times                “残酷的高考和我父亲那一代的狂热信仰有多相似？”                                    Sim Chi Yin for The New York Times                    中国艺术家张小涛在自己位于北京的工作室里。他原先是个画家，现在专注于数字动画影片制作。...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160104/t04twell-liver/" target="nyt-mirror">脂肪肝真的可以逆转吗？</a>
-</h2>
-<p>脂肪肝如果不能得到控制，就会导致肝脏衰竭。长久以来，临床医生一直建议脂肪肝患者减肥，他们猜测这会对病情大有帮助。但直到最近才开始有研究证实减肥的效果有多强大。                Getty Images                                问：减肥可以逆转脂肪肝吗？答：简单的回答是：“是的”。在美国，每五名成年人中就有一人患有非酒精性脂肪肝，这种疾病与肥胖的流行密切相关。目前尚没有治疗的药物，因此大多数临床医师建议患者注重改变生活方式，譬如通过节食和锻炼来减轻体重，以改善预后。脂肪肝如果不能得到控制，就会导致肝脏衰竭。美国肝病研究学会(American A...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
