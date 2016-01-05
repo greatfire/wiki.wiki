@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160105_fooc_europe_migrant_crisis" target="bbc-mirror">记者来鸿：欧洲难民挑战将更加严峻</a>
+</h2>
+<p>2015年空前难民潮席卷欧洲。天寒地冻、风高浪险，暂给欧洲一个喘息机会。但亲访南欧大门的记者深感好景不会长久。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_syria_china_opposition_visit" target="bbc-mirror">叙利亚反对派领袖访华 王毅会见</a>
 </h2>
 <p>叙利亚重要反对派领导人访华；中国继续加力发挥调停作用。</p>
@@ -27,11 +33,17 @@
 </h2>
 <p>宁夏银川一公交车周二早上起火，造成17人死，32人伤；警方称已逮捕一名纵火嫌疑人。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/01/160105_hkreview_shenzhen-hk_speed_train" target="bbc-mirror">香港观察：从“一地两检”到“两地一检”</a>
 </h2>
 <p>香港高铁拟实行“一地两检”，最终“两地一检”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_corruption_beijing" target="bbc-mirror">北京市委原副书记 “妄议中央”被双开</a>
+</h2>
+<p>中共中纪委宣布开除北京市委原副书记吕锡文党籍和公职，并批她“妄议中央”。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -124,18 +136,6 @@
 <p>星期二（1月5日）早上7时许，宁夏银川市贺兰县境内一辆公交车行驶期间突然起火，目前事故已造成17人死亡，32人受伤。 宁夏警方已将有重大作案嫌疑的一名疑犯抓获。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_us_china_sea" target="bbc-mirror">麦凯恩批评奥巴马未再派舰巡航南海岛礁</a>
-</h2>
-<p>美国参议院军事委员会主席麦凯恩批评总统奥巴马，推迟派巡逻舰艇去南海、在中国填海造地的水域12海里范围“自由航行”的计划。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/01/160104_football_zidane_replace_rafa" target="bbc-mirror">齐达内取代贝尼特斯成皇马主教练</a>
-</h2>
-<p>执教仅7个月的贝尼特斯被皇马褫夺了帅印，执教皇马B队的足坛宿将齐达内将升任皇马主帅。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
