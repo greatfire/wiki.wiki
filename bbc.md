@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_japan_taiwan_comfort_women" target="bbc-mirror">日本内阁无意仿韩援助台湾前慰安妇</a>
+</h2>
+<p>日本时事通信社周二（1月5日）引述政府高官的话说，到现时为止，“没有预定”与台湾讨论支援前台湾慰安妇的问题。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_yinchuan_bus_fire" target="bbc-mirror">银川公交车起火14人死亡一疑犯信息曝光</a>
 </h2>
 <p>星期二（1月5日）早上7时许，宁夏银川市贺兰县境内一辆公交车行驶期间突然起火，目前事故已造成14人死亡，32人受伤。 宁夏警方发出协查通告，正在查缉有重大作案嫌疑的一名疑犯。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>执教仅7个月的贝尼特斯被皇马褫夺了帅印，执教皇马B队的足坛宿将齐达内将升任皇马主帅。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_us_saudi_iran_crisis" target="bbc-mirror">美国国务卿克里敦促沙特及伊朗保持克制</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_saudi_iran_row" target="bbc-mirror">沙特勒令伊朗外交人员48小时内离境</a>
 </h2>
 <p>沙特阿拉伯是在周日（3日）晚上勒令伊朗外交人员要在48小时内离境的。与此同时，沙特也召回了其在伊朗的外交人员。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_cr_china_2016" target="bbc-mirror">点评中国：2016年中国的三大难题</a>
-</h2>
-<p>这是一个没有重大事件发生的时刻；这是一个人人感到重大事件即将爆发的时刻。这就是2016年到来之际弥漫在中国社会雾霾般的那种欲隐还显的政治氛围。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
