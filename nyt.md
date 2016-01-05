@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160105/c05markets/" target="nyt-mirror">中国股市开局不利，首次触发“熔断”</a>
+</h2>
+<p>中国股市开年大跌，第一天便触发了新设立的熔断机制。但其后股价继续狂跌。昨日亚洲和欧洲市场普遍下挫。伊朗沙特交恶的消息也给股市雪上加霜。                European Pressphoto Agency                周一北京，在一个股票经纪公司的投资者。上证指数周一下跌6.9%。                香港——中国投资者原本希望能在新一年摆脱去年的市场动荡，但在2016年的第一个交易日，整个亚洲和欧洲的股票市场都出现暴跌，再度引发旧有的担忧。中国制造业数据不够强劲，加上对人民币贬值的担忧，促使中国股票在周一大幅走低，在熔断机制生效的第一天就给这个新市场...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160105/c05volkswagen/" target="nyt-mirror">美国起诉大众尾气作弊，罚款或超190亿美元</a>
 </h2>
 <p>因在柴油车上安装舞弊软件，欺骗尾气检查，大众汽车公司被美国司法部告上法庭。本次诉讼没有对任何高管个人开刀。司法部说这是针对大众的法律行动的第一步。                Ingo Wagner/Agence France-Presse — Getty Images                大众位于德国埃姆登的工厂里，即将装运的新车。周一，美国司法部就排放作弊丑闻对该公司提起了民事诉讼。                华盛顿——司法部周一向联邦法院起诉德国汽车生产商大众汽车(Volkswagen)，称其在近60万套柴油发动机系统中安装了非法装置，破坏尾气排放控制系统，导致有害的空气...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160104/cc04lincoln/" target="nyt-mirror">谁偷了林肯的手？（英文）</a>
 </h2>
 <p>伊利诺伊州一座博物馆陈列的林肯手部雕塑不翼而飞。将近一个月过去了，没有目击者也没有嫌疑人，警方几乎没有任何线索。（中文网欢迎读者试译本文。）                Joshua Lott for The New York Times                坎卡基县博物馆陈列的亚伯拉罕·林肯的雕塑，出自乔治·格雷·巴纳德之手。至少从12月11日起，一件林肯手部的石膏雕塑不翼而飞。                                    Kankakee County Museum                    林肯手部雕塑，曾在该博物馆专门展览巴纳德作品的一...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160104/c04grace/" target="nyt-mirror">欲知2016年运势，请看纽约人出版的中国黄历</a>
-</h2>
-<p>两个住在曼哈顿上西区的纽约客每年都出版一本袖珍版的中国黄历。根据他们的预测，2016年可能流年不利：会出现干旱极端天气现象，北美会出问题，中国会爆发疾病。                Hilary Swift for The New York Times                李正欣和丈夫司马勤在曼哈顿的美国华人博物馆。                                    Hilary Swift for The New York Times                    英文版的《珍黄历》与大本的中文黄历内容相似。                    李...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
