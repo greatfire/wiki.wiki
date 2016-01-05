@@ -184,7 +184,7 @@ rechts
 [摘编自其它媒体，不代表德国之声观点]</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXld?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">沙特伊朗相争 石油价格上涨</a>
 </h2>
@@ -370,7 +370,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXjN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国中间派在向右转</a>
 </h2>
@@ -434,7 +434,7 @@ Pegida运动在多数联邦州都不在宪法保卫局的监视范围内。在�
 但是2015年告诉我们，德国国内新右翼势力虽然不代表人民，但是他们却是民众中的一部分，而且他们的人数在增加。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HXbU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">袭击事件频发  阿富汗局势堪忧</a>
 </h2>
