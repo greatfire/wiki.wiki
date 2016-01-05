@@ -27,7 +27,7 @@
 </h2>
 <p>英国医生为盲人成功植入仿生眼,使病人重见光明。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_iran_saudi_row_kuweit" target="bbc-mirror">伊朗-沙特危机：科威特召回德黑兰大使</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>当人类开始想象地球火星大战时，乌克兰与叙利亚的硝烟又再次将我们带回新冷战的现实。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_us_obama_gun_law" target="bbc-mirror">奥巴马将出台控枪新规：售枪者需有执照许可</a>
 </h2>
