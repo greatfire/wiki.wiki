@@ -39,7 +39,7 @@
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HYKa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">查理周刊袭击近周年 奥朗德为纪念牌揭幕</a>
 </h2>
@@ -73,7 +73,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HYJC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：强硬派要冲突不要对话</a>
 </h2>
