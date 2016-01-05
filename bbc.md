@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_syria_china_opposition_visit" target="bbc-mirror">叙利亚反对派领袖访华 王毅会见</a>
+</h2>
+<p>叙利亚重要反对派领导人访华；中国继续加力发挥调停作用。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/01/160105_hkreview_shenzhen-hk_speed_train" target="bbc-mirror">香港观察：从“一地两检”到“两地一检”</a>
+</h2>
+<p>香港高铁拟实行“一地两检”，最终“两地一检”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_xi_visit_chongqing" target="bbc-mirror">中国国家主席习近平新年开工首日赴重庆考察</a>
 </h2>
 <p>中国国家主席习近平赴重庆进行2016年第一次国内考察，对长江上游航运中心建设、铁路公路水路联运情况、高科技产业等等进行了解。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160105_coc_china_future" target="bbc-mirror">大家谈中国：中国该走向何方？</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_us_saudi_iran_crisis" target="bbc-mirror">美国国务卿克里敦促沙特及伊朗保持克制</a>
 </h2>
 <p>沙特阿拉伯与伊朗的紧张关系进一步升级，沙特宣布与伊朗断绝外交关系，以报复伊朗民众冲击沙特驻德克兰大使馆。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_world_analysis_iran_saudi_crisis" target="bbc-mirror">分析：伊朗沙特危机处于“最危险”时期</a>
-</h2>
-<p>随着形势恶化，伊朗和沙特两国就争夺该地区政治和宗教话语权的斗争，将从海湾地区影响到中东每一个主要冲突的地区。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_viewpoint_china_system_future" target="bbc-mirror">观点：只有中国制度才有未来</a>
-</h2>
-<p>在当今世界所有的世俗文明中，只有中国的制度模式在开放度、自由度和治理能力之间找到了平衡，有前行创造辉煌的可能。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
