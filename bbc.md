@@ -21,7 +21,7 @@
 </h2>
 <p>津巴布韦环境部长穆欣古里说，“目前出现旱灾，大象很快就会死去，还不如卖了，尤其是卖给能很好照顾它们的人。”</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160105_uk_trump_ban_debate" target="bbc-mirror">英议会将就是否禁止特朗普入境举行辩论</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>英国医生为盲人成功植入仿生眼,使病人重见光明。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_iran_saudi_row_kuweit" target="bbc-mirror">伊朗-沙特危机：科威特召回德黑兰大使</a>
 </h2>
