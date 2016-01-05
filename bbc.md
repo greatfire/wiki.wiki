@@ -21,7 +21,7 @@
 </h2>
 <p>津巴布韦环境部长穆欣古里说，“目前出现旱灾，大象很快就会死去，还不如卖了，尤其是卖给能很好照顾它们的人。”</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160105_uk_trump_ban_debate" target="bbc-mirror">英议会将就是否禁止特朗普入境举行辩论</a>
 </h2>
@@ -93,13 +93,13 @@
 </h2>
 <p>BBC了解到，香港铜锣湾书店第五名失踪人员李波为一名英国公民。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_hongkong_bookstore_row_british" target="bbc-mirror">香港铜锣湾书店案：中英展开外交交锋</a>
 </h2>
 <p>正在访华的英国外相哈蒙德证实香港铜锣湾书店失踪者李波持英国护照，中国外长王毅反驳称他是中国公民。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160105_vid_snow_injury_turkey" target="bbc-mirror">视频：土耳其寺顶积雪“活埋”路人</a>
 </h2>

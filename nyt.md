@@ -28,17 +28,23 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160105/c05oregon/" target="nyt-mirror">美国反政府武装抗议者占领联邦大楼</a>
+</h2>
+<p>反政府抗议者希望通过占领引发全国性运动，迫使联邦政府放开对西部土地的控制。华盛顿的官员淡化局势，称司法部和其他机构采取观望态度，等待抗议者自动撤离。                Amanda Peacher/Oregon Public Broadcasting                周日，抗议者守卫着马卢尔国家野生动物保护区入口。                                    Jason Bean/Las Vegas Review-Journal, via Associated Press                    2014年，政府在与内华达州牧场...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160106/cc06kato/" target="nyt-mirror">日韩达成慰安妇协议对中国意味着什么？</a>
 </h2>
 <p>日本与韩国各自出于战略务实的考虑，就慰安妇问题达成协议。这个历史突破是在美国的介入与持续施压下实现的，也可以放在美日韩同盟的背景下解读。中国对此做何感想？                Eugene Hoshiko/Associated Press                12月29日，人们在日本首相安倍晋三位于东京的官邸外举行抗议活动，反对日本和韩国为解决朝鲜半岛“慰安妇”问题而签署的协议。                自从2014年4月起建立局长级（相等于中国的司长级）谈判机制以来，日韩两国政府经过12轮局长会议和8次外长会谈的艰难谈判，上周，日韩外长在首尔的会谈中共同宣布日韩两国...</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160106/c06db-legendary/" target="nyt-mirror">王健林进军好莱坞，万达拟收购美国传奇影业</a>
 </h2>
 <p>制作过《环太平洋》等大片的传奇影业估价约为40亿美元，万达或购其过半股权。与中共高层关系密切的王健林将涉足美国娱乐产业的核心，并与阿里巴巴等对手展开竞争。                Kerry Hayes/Warner Bros. Pictures, via Associated Press                《环太平洋》是传奇影业的热门影片之一，2013年在中国收获了1.12亿美元票房。                洛杉矶——中国综合性大企业大连万达集团已买下了运营多银幕影院的AMC电影公司，如今，万达正准备购买好莱坞一家制作大片风格电影的制片公司的多数股权，这将让万达在美...</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160105/c05markets/" target="nyt-mirror">中国股市开局不利，首次触发“熔断”</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160104/c04chinahomeless/" target="nyt-mirror">以麦当劳为“家”的中国流浪者</a>
 </h2>
 <p>麦当劳在中国推出更多24小时门店后，难寻收容机构的流浪者纷纷云集。在这个温暖干燥的夜宿地，“麦难民”们吃着客人吃剩的汉堡，睡着带软垫的餐位，寻求最后的尊严。                Lam Yik Fei for The New York Times                今年10月，一名女性在香港的一家麦当劳餐厅睡觉。在东亚，24小时营业的麦当劳餐厅成为这些落魄之人的避难所，提供了一个温暖且不潮湿的休息场所。                                    Lam Yik Fei for The New York Times                ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160104/c04heng/" target="nyt-mirror">日本怎么只向韩国慰安妇道歉（漫画）</a>
-</h2>
-<p>日本首相安倍晋三就慰安妇问题向韩国道歉并赔款，这或许消除了两国关系中一个重大障碍。但慰安妇问题也是日中关系的一个大累赘。                                                日本首相安倍晋三就慰安妇问题向韩国道歉并赔款。相关文章:日韩就慰安妇问题达成协议：日本道歉赔偿日韩慰安妇协议遭两国舆论批评韩国教授称慰安妇是日本士兵“战友”遭起诉纽约时报中文网 国际纵览...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
