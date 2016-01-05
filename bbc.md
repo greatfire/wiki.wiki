@@ -27,7 +27,7 @@
 </h2>
 <p>沙特阿拉伯与伊朗的紧张关系进一步升级，沙特宣布与伊朗断绝外交关系，以报复伊朗民众冲击沙特驻德克兰大使馆。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160104_world_analysis_iran_saudi_crisis" target="bbc-mirror">分析：伊朗沙特危机处于“最危险”时期</a>
 </h2>
