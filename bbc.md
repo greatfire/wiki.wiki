@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_yinchuan_bus_fire" target="bbc-mirror">银川公交车起火14人死亡一疑犯信息曝光</a>
+</h2>
+<p>星期二（1月5日）早上7时许，宁夏银川市贺兰县境内一辆公交车行驶期间突然起火，目前事故已造成14人死亡，32人受伤。 宁夏警方发出协查通告，正在查缉有重大作案嫌疑的一名疑犯。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_china_yinchuan_bus_fire" target="bbc-mirror">宁夏银川公交车火灾至少14人死亡</a>
 </h2>
 <p>据中国央视报道，星期二（1月5日）早上7时许，宁夏银川市贺兰县境内一辆公交车行驶期间突然发生火灾，目前事故已造成14人死亡，32人受伤。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_cr_china_2016" target="bbc-mirror">点评中国：2016年中国的三大难题</a>
 </h2>
 <p>这是一个没有重大事件发生的时刻；这是一个人人感到重大事件即将爆发的时刻。这就是2016年到来之际弥漫在中国社会雾霾般的那种欲隐还显的政治氛围。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160104_taiwan_hk_bookstore" target="bbc-mirror">台湾团体呼吁官方对香港铜锣湾书局事件表态</a>
-</h2>
-<p>在台湾，发起联署抗议香港铜锣湾书局人员“被失踪”事件的一个民间组织向BBC中文网表示，台湾政府和民间应该关心此一事件。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
