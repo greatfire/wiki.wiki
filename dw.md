@@ -65,7 +65,7 @@
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HZ27?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国可能延长大股东减持禁令</a>
 </h2>
@@ -88,7 +88,7 @@
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HYyX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">FIFA道德委员会建议对瓦尔克“禁足”9年</a>
 </h2>
@@ -118,7 +118,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HYyY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马：军火商院外集团不能绑架美国</a>
 </h2>
@@ -167,7 +167,7 @@ rechts
 <strong>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</strong></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HY34?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔：以法治国家手段作出强硬回答</a>
 </h2>
