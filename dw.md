@@ -179,7 +179,7 @@
 科隆地方政府正在试图安慰当地的居民们。今后将调派更多的警察参与日常巡逻警备。城市也考虑安装更多的监控摄像头。市长雷克尔（Henriette Reker）和科隆警察局长（Wolfgang Albers）一同介绍安全新措施的时候，可以看得出来他们二人也仍未从震惊的情绪中缓过来。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HZ64?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">生二胎更简便   "准生证"被取消</a>
 </h2>
