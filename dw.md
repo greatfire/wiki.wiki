@@ -118,6 +118,71 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1HZIH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">警方确认四名参与科隆跨年夜袭击案嫌犯</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）科隆跨年夜的大规模袭击、性骚扰案震惊了世界，目前德国警方确认了4名嫌犯。曾经有2名来自北非的小偷在跨年夜当晚被捕获，但后来在查明后又被释放。</p>
+<p>
+另外还有两名嫌犯也自周日起，一直处在被拘留中。他们周日（1月3日）早上在科隆火车总站被捕。这两人此前曾与3名同伙对旅客行窃。</p>
+<p>
+警方称，“目前有证据显示，这些被指控者在偷盗前曾对多名女性进行纠缠”。警方表示，在逮捕时，被骚扰的女性没有留下姓名而直接离开了。目前警方呼吁这些女性，为这些事件作证。</p>
+<p>
+<strong>可能是有预谋的团体事件</strong></p>
+<p>
+这期间，警方对科隆案件和发生在汉堡的类似事件进行了调查，德国司法部长在电视上称，“这一切像是协调好的”。 他说：“如果这不是有组织的犯罪，那当然好。但我希望能够查清楚，这些事件背后是否有人在组织操纵。”</p>
+<p>
+此间，汉堡警方已经接到53起跨年夜性骚扰案件的报警。科隆警方接到的报警数量超过100起，其中四分之三均为性骚扰案件。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18963585/18963351" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18963351_401,00.jpg" alt="Deutschland Silvesternacht vor dem Hauptbahnhof in Köln"></a>
+
+</div> <p>
+警方表示，很多报案女性称自己被乱摸。目击证人和受害者对施害者的描述均为看起来多数来自北非地区或者阿拉伯国家。警方表示，这类案件举证困难，主要是当时场面极其混乱。<br><br><strong>“一臂之遥”成为热词"</strong></p>
+<p>
+科隆市长雷克尔（Henriette Reker）在事情发生后为女性自我保护提出了几条建议。其中一条建议为在大型活动举行时，女性应该同陌生人保持一臂之远的距离。</p>
+<p>
+很多人在以Twitter为代表的社交媒体上对雷克尔提出批评。关键词#einearmlaenge（一臂之遥）一时间成为Twitter上的热词。有人讽刺说，面对携带凶器的犯罪分子，一臂之遥有用吗？还有人戏谑地写道："我的胳膊短，会不会很吃亏？"</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18963585/18959779" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18959779_404,00.jpg" alt="Deutschland PK Köln sexuelle Übergriffe in der Silvesternacht in Köln" title="科隆市长雷克尔（左）"></a>
+<p>科隆市长雷克尔（左）</p>
+</div> <p>
+雷克尔解释说，一些媒体断章取义，误解了她的意思。她说，地方政府当然率先考虑的是如何加强对街道和城市安全的改善。</p>
+<p>
+<strong>可能修改相关驱逐规定</strong></p>
+<p>
+德国内政部长德迈齐埃（Thomas de Maizière）表示，德国将会简化遣返实施犯罪行为的难民申请者的步骤。</p>
+<p>
+他说："实施严重犯罪的人，无论处于什么境遇，都有可能被德国驱逐。"但是他表示，联合国难民地位公约对于驱逐难民做出过极其严格的规定。按照德国目前的规定，难民申请者犯罪后，如果被判处的刑期达到3年，那么他的难民申请会受到影响。德迈齐埃表示，内阁会对修改这一规定做出讨论。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18963585/18963368" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18963368_404,00.jpg" alt="Deutschland Silvesternacht vor dem Hauptbahnhof in Köln"></a>
+
+</div> <p>
+<strong>科隆警方被批“无能”</strong></p>
+<p>
+内政部长德迈齐埃还对科隆警方进行了批评，称其在新年夜未能保护民众不受性骚扰，在袭击发生时只是消极地等待。<br><br>
+警方则表示，在1000多名男子在科隆总火车站前的广场上扔鞭炮、放烟花时，警方曾试图清场。而他们在开始时对于性骚扰和抢劫并不知情。<br><br>
+科隆市警长阿伯斯（Wolfgang Albers）在WDR5的广播上称，不会在批评声中辞职。他说，“这里需要我，特别是现在”。他同时承认，在即将到来的狂欢节（2月4日-10日）期间，科隆市的安全状况面临挑战。“我们将会进行好的部署，那里也需要我”。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HZIH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">三名涉嫌参与性骚扰案件的男子落入警方视线</a>
 </h2>
 <p>
@@ -262,7 +327,7 @@ rechts
 <em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HZ2R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜称氢弹试验成功  各国“炸开了锅”</a>
 </h2>
@@ -749,40 +814,6 @@ rechts
 <b>土耳其为难民提供援助</b></p>
 <p>
 据土耳其提供的数据显示，仅来自叙利亚的难民，土耳其目前已接收了220万。去年，数十万难民又从土耳其离开，冒生命危险穿越危险海域前往希腊。土耳其设立了25个难民营。然而，大多数叙利亚难民仍生活在那里的难民接待中心外。土耳其艰难的生活条件是大量难民选择前往欧洲国家申请避难的主要原因。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HYKa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">查理周刊袭击近周年 奥朗德为纪念牌揭幕</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在《查理周刊》（Charlie Hebdo）编辑部和一座犹太人超市遭遇袭击事件接近一周年之际，法国对遇难者进行了哀悼。总统奥朗德周二出席了悼念袭击遇难者的纪念牌匾揭幕仪式。其中一块牌匾就位于查理周刊编辑部的旧址。2015年1月7日和9日，伊斯兰极端分子发动的袭击先后共造成了17人死亡。</p>
-<p>
-据法新社报道，在位于巴黎十一区的查理周刊原编辑部所在地，奥朗德和巴黎市市长伊达尔戈（Anne Hidalgo）一道为纪念牌揭幕。他们在纪念牌前敬献花圈，并且为死难者默哀。法国多位部长级官员以及遇难者的家属也参加了这个简短的仪式。</p>
-<p>
-纪念牌上刻有"为纪念2015年1月7日在针对查理周刊编辑部的反言论自由的恐怖袭击中的遇难者"字样。下面还列有遇难者的姓名，其中包括查理周刊的五名知名漫画家。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18959884/18958896" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18958896_401,00.jpg" alt="Frankreich Charlie Hebdo Anschläge Gedenktafel in Paris" title="悼念遇难者的纪念牌"></a>
-<p>悼念遇难者的纪念牌</p>
-</div> <p>
-为了报复查理周刊之前刊发的讽刺伊斯兰教先知穆罕默德的漫画，在近一年前，伊斯兰武装分子谢里夫（Chérif Kouachi）和赛义德（Said Kouachi）兄弟俩持武器袭击了编辑部，打死了12人。在死者中还包括一名警员，他在追击这两名袭击者的途中被对方开枪打死。在他因公殉职的这条街道上，也挂起了一块纪念牌匾，奥朗德和伊达尔戈也为其进行了揭幕、献花和默哀仪式。</p>
-<p>
-类似的悼念仪式随后在巴黎东部的犹太人超市"Hyper Cacher"举行。在查理周刊袭击事件发生后两天，与上述极端分子兄弟相识的另一名伊斯兰主义者库里巴利（Amédy Coulibaly）对这家商店发动了袭击，并且在劫持人质的过程中杀死了四人。最后这名袭击者被特警击毙，几乎是在同一时间，谢里夫和赛义德兄弟也在巴黎北郊的一座印刷厂在与警方的交火中被击毙。</p>
-<p>
-本周内，巴黎还将举行一系列悼念袭击遇难者的活动。周四，奥朗德将在对安全力量进行新年祝贺时提到相关袭击事件。周六，巴黎南部的蒙鲁日（Montrouge）还将举行另一块纪念牌的揭幕仪式，这是为了悼念该区的一位女警员让-菲利普（Clarissa Jean-Philippe），在查理周刊遇袭的第二天，她被库里巴利开枪打死。</p>
-<p>
-周日，奥朗德还将参加在巴黎共和国广场举行的悼念仪式，届时人们还将对去年11月13日巴黎连环恐怖袭击事件的130名受害者进行哀悼。在新栽种的一棵被称作"纪念之树"的橡树上，也要挂上一块纪念牌。</p>
-<p>
-《查理周刊》特别纪念版将于周三出版发行，其中刊登了去年1月被杀害的几名漫画家生前的作品。</p>
-<p>
-<b>使用我们的</b><b>App</b><b>，阅读文章更方便！给</b><b>yingyong@dingyue.info</b><b>发送一封空白电子邮件就能得到软件和相关信息！</b></p>
 
 </p>
 <p>
