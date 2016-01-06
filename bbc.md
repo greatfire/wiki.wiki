@@ -27,7 +27,7 @@
 </h2>
 <p>台湾大选在即，对于首次投票的年轻人来说，他们关心的是什么，又会做出什么选择呢？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_taiwan_election_diehard" target="bbc-mirror">台湾大选：国民党“死忠部队”的心声</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>朝鲜官方周三宣布，已经成功进行了氢弹试验，但一些国家和专家都对此提出了质疑。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160106_press_review" target="bbc-mirror">英媒：中国在朝鲜核试问题上显得无力</a>
 </h2>
