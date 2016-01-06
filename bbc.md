@@ -27,7 +27,7 @@
 </h2>
 <p>台湾著名作家龙应台在北京主持了题为《倾听一个人的记忆》的演讲，吸引到了大约200人参加。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160106_uk_china_visa" target="bbc-mirror">中英两国互为对方国民颁发2年多次签证</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>周三（6日），英国各大报章的网站均以朝鲜宣称成功进行了一次氢弹试验作为头条新闻。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_korea_hydrogen_china" target="bbc-mirror">新闻背景：对于拥核 中朝曾有相似立场？</a>
 </h2>
