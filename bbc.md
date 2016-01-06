@@ -45,7 +45,7 @@
 </h2>
 <p>虽然2016年1月16日选举的总体大环境对目前执政的国民党可以说是非常不利，但是国民党候选人的支持者也有话要说。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160106_coc_mistress" target="bbc-mirror">大家谈中国：“车载小三”是精神暴力</a>
 </h2>
@@ -117,19 +117,19 @@
 </h2>
 <p>朝鲜称周三早上进行氢弹试爆成功，哄动国际，亦在中国社交媒体上引起不少讨论，意见纷纭。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_north_korea_bomb_reaction" target="bbc-mirror">朝鲜宣称氢弹试验“成功”引发国际反应</a>
 </h2>
 <p>朝鲜宣布成功进行氢弹试验，引发国际社会反对。美国、日本、韩国等多国予以谴责。联合国安理会举行闭门会议，商讨如何应对朝鲜核试验。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_north_korea_bomb_reaction" target="bbc-mirror">朝鲜宣称氢弹试验“成功”　国际社会接连回应</a>
 </h2>
 <p>平壤时间1月6日10:00（格林尼治标凖时间01:30；北京时间09:30），朝鲜最高领导人金正恩亲自下达命令，“成功的”进行了一次氢弹试验，邻国及欧美纷纷对此回应。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_nkorea_h-bomb_japan_reax" target="bbc-mirror">朝鲜核试验：日本强烈谴责　警戒核辐射污染</a>
 </h2>
