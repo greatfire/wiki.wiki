@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160108_hangout_hongkong_two_systems" target="bbc-mirror">视频讨论预告：香港“一国两制”何去何从？</a>
+</h2>
+<p>2016年伊始，BBC中文网邀请香港的专家学者在谷歌环聊（Google Hangout）开讲，讨论香港“一国两制”的未来。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_yuan_dollar_rate" target="bbc-mirror">离岸人民币兑美元汇率跌破6.7创5年新低</a>
 </h2>
 <p>自步入2016年以来，在岸人民币兑美元汇率中间价已经连续3个交易日都出现下跌。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>朝鲜当局6日中午透过中央电视台宣称，成功完成氢弹试爆。韩国总统朴槿惠紧急主持国家安保会议研议对策，外交部并批判朝方违反安理会决议，并预告将联合国际社会采取制裁措施。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_china_nkorea_test_social_media" target="bbc-mirror">朝鲜声称氢弹试爆成功  中国网民反应不一</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_zimbabwe_china_wildlife" target="bbc-mirror">津巴布韦决定向中国出口更多野生动物</a>
 </h2>
 <p>津巴布韦环境部长穆欣古里说，“目前出现旱灾，大象很快就会死去，还不如卖了，尤其是卖给能很好照顾它们的人。”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160105_uk_trump_ban_debate" target="bbc-mirror">英议会将就是否禁止特朗普入境举行辩论</a>
-</h2>
-<p>争取获得共和党提名的美国总统候选人特朗普提出禁止穆斯林进入美国，随后有大约56.8万名英国人参加了要求禁止他进入英国的联署活动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
