@@ -75,7 +75,7 @@
 
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HZCB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊朗自爆地下导弹设施</a>
 </h2>
@@ -138,7 +138,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HZ7U?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">跨年夜过后的科隆</a>
 </h2>

@@ -99,7 +99,7 @@
 </h2>
 <p>朝鲜周三核试明显是氢弹，与之前试验的钚弹（plutonium）相比，破坏力更强。氢弹重量较轻，力量更强。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_china_two_child_new_policy" target="bbc-mirror">中国取消“准生证”审批制　放宽二孩登记政策</a>
 </h2>
