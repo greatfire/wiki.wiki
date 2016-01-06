@@ -33,7 +33,7 @@
 </h2>
 <p>朝鲜官方周三宣布，已经成功进行了氢弹试验，但一些国家和专家都对此提出了质疑。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160106_press_review" target="bbc-mirror">英媒：中国在朝鲜核试问题上显得无力</a>
 </h2>
