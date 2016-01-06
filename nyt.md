@@ -32,7 +32,7 @@
 </h2>
 <p>朝鲜东北部今晨发生地震，震级在4.9至5.2级之间。韩国官方称地震不像自然原因所致，震中位于朝鲜丰溪里地下核试验场附近。                    USGS                    美国地质调查局2016年1月5日发布的图示中，标出了地震位置。震级初步判定为5.1级。                    首尔——韩国官员周三表示，他们正在检查朝鲜主要核试验场地附近传出的微震，是不是由核爆炸引发的。中国、欧洲、美国的地震台均表示发生了震荡，报告震级在4.9级至5.2不等。位于首尔的韩国气象厅(Korea Meteorological Administration)报告...</p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160106/c06chinasoft/" target="nyt-mirror">微软在中国面临新一轮反垄断调查</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>反政府抗议者希望通过占领引发全国性运动，迫使联邦政府放开对西部土地的控制。华盛顿的官员淡化局势，称司法部和其他机构采取观望态度，等待抗议者自动撤离。                Amanda Peacher/Oregon Public Broadcasting                周日，抗议者守卫着马卢尔国家野生动物保护区入口。                                    Jason Bean/Las Vegas Review-Journal, via Associated Press                    2014年，政府在与内华达州牧场...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160106/cc06kato/" target="nyt-mirror">日韩达成慰安妇协议对中国意味着什么？</a>
 </h2>
