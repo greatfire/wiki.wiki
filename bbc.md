@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_live_north_korea_quake_nuclear" target="bbc-mirror">滚动播报：朝鲜进行第四次核试验</a>
+</h2>
+<p>朝鲜发生里氏5.1级极浅层地震，平壤其后证实这是一次氢弹试验。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_nkorea_quake" target="bbc-mirror">朝鲜发生强烈地震　朝官方证实进行核试验</a>
+</h2>
+<p>平壤时间正午（格林尼治标准时间03:30；北京时间11:30），朝鲜中央电视台证实，该国当天早上进行了一次“成功的”氢弹试验。此前美国地质调查局、韩国气象厅和中国地震台网分别测得朝鲜发生了一次强烈地震。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_nkorea_quake" target="bbc-mirror">朝鲜发生强烈地震　震源深度为0公里</a>
 </h2>
 <p>美国地质调查局、韩国气象厅和中国地震台网分别测得朝鲜发生了一次强烈地震，震源深度为0公里，且有可能是人为。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160105_fooc_europe_migrant_crisis" target="bbc-mirror">记者来鸿：欧洲难民挑战将更加严峻</a>
 </h2>
 <p>2015年空前难民潮席卷欧洲。天寒地冻、风高浪险，暂给欧洲一个喘息机会。但亲访南欧大门的记者深感好景不会长久。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_syria_china_opposition_visit" target="bbc-mirror">叙利亚反对派领袖访华 王毅会见</a>
-</h2>
-<p>叙利亚重要反对派领导人访华；中国继续加力发挥调停作用。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_yichuan_bus-fire_suspect_arrested" target="bbc-mirror">银川公交车起火17死　一疑犯被捕</a>
-</h2>
-<p>宁夏银川一公交车周二早上起火，造成17人死，32人伤；警方称已逮捕一名纵火嫌疑人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
