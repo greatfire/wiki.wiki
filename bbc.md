@@ -69,7 +69,7 @@
 </h2>
 <p>周三（6日），英国各大报章的网站均以朝鲜宣称成功进行了一次氢弹试验作为头条新闻。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_korea_hydrogen_china" target="bbc-mirror">新闻背景：对于拥核 中朝曾有相似立场？</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>中国外交部在北京时间下午3点召开发布会对此作出回应。中国外交部发言人华春莹表示，北京事前并不知道朝鲜要进行氢弹测试，中方坚决反对朝方行动，并将与国际社会一道，推进朝鲜半岛无核化。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160106_fooc_predictions_africa_2016" target="bbc-mirror">记者来鸿：吐槽非洲—窘闻怪事连连看</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>朝鲜称周三早上进行氢弹试爆成功，哄动国际，亦在中国社交媒体上引起不少讨论，意见纷纭。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_north_korea_bomb_reaction" target="bbc-mirror">朝鲜宣称氢弹试验“成功”引发国际反应</a>
 </h2>
