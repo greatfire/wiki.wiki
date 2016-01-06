@@ -105,7 +105,7 @@
 </h2>
 <p>周二中国宣布生育两孩以内不需审批，由家庭自主安排，将以采登记制的“生育服务证”取代审批制的“准生证”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_live_north_korea_quake_nuclear" target="bbc-mirror">滚动播报：朝鲜进行第四次核试验</a>
 </h2>
