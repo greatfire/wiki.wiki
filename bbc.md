@@ -81,7 +81,7 @@
 </h2>
 <p>虽然2016年1月16日选举的总体大环境对目前执政的国民党可以说是非常不利，但是国民党候选人的支持者也有话要说。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160106_coc_mistress" target="bbc-mirror">大家谈中国：“车载小三”是精神暴力</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>朝鲜官方周三宣布，已经成功进行了氢弹试验，但一些国家和专家都对此提出了质疑。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160106_press_review" target="bbc-mirror">英媒：中国在朝鲜核试问题上显得无力</a>
 </h2>
 <p>周三（6日），英国各大报章的网站均以朝鲜宣称成功进行了一次氢弹试验作为头条新闻。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_korea_hydrogen_china" target="bbc-mirror">新闻背景：对于拥核 中朝曾有相似立场？</a>
 </h2>
