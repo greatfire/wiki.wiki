@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_nkorea_quake" target="bbc-mirror">朝鲜发生强烈地震　韩国称核试可能性大</a>
+</h2>
+<p>美国地质调查局、韩国气象厅和中国地震台网分别测得朝鲜发生了一次强烈地震，中国方面称“震源深度为0公里”，韩国气象厅基本断定朝鲜地震系人造。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_zimbabwe_china_wildlife" target="bbc-mirror">津巴布韦决定向中国出口更多野生动物</a>
 </h2>
 <p>津巴布韦环境部长穆欣古里说，“目前出现旱灾，大象很快就会死去，还不如卖了，尤其是卖给能很好照顾它们的人。”</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_yichuan_bus-fire_suspect_arrested" target="bbc-mirror">银川公交车起火17死　一疑犯被捕</a>
 </h2>
 <p>宁夏银川一公交车周二早上起火，造成17人死，32人伤；警方称已逮捕一名纵火嫌疑人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/01/160105_hkreview_shenzhen-hk_speed_train" target="bbc-mirror">香港观察：从“一地两检”到“两地一检”</a>
-</h2>
-<p>香港高铁拟实行“一地两检”，最终“两地一检”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
