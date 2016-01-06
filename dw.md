@@ -52,7 +52,7 @@
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HZIT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：谁是朝鲜核爆受害者？</a>
 </h2>
@@ -98,7 +98,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HZIg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《查理周刊》遇袭一年：亲人已逝 伤痕永存</a>
 </h2>
@@ -106,7 +106,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HZII?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国称“伊斯兰国”失去大片控制范围</a>
 </h2>
@@ -127,7 +127,7 @@ rechts
 <strong>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</strong></p>
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HZIC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：北京须让平壤的如意算盘落空</a>
 </h2>

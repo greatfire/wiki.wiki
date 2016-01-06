@@ -39,7 +39,7 @@
 </h2>
 <p>周三（6日），英国各大报章的网站均以朝鲜宣称成功进行了一次氢弹试验作为头条新闻。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_korea_hydrogen_china" target="bbc-mirror">新闻背景：对于拥核 中朝曾有相似立场？</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国外交部在北京时间下午3点召开发布会对此作出回应。中国外交部发言人华春莹表示，北京事前并不知道朝鲜要进行氢弹测试，中方坚决反对朝方行动，并将与国际社会一道，推进朝鲜半岛无核化。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160106_fooc_predictions_africa_2016" target="bbc-mirror">记者来鸿：吐槽非洲—窘闻怪事连连看</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>平壤时间1月6日10:00（格林尼治标凖时间01:30；北京时间09:30），朝鲜最高领导人金正恩亲自下达命令，“成功的”进行了一次氢弹试验，邻国及欧美纷纷对此回应。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_nkorea_h-bomb_japan_reax" target="bbc-mirror">朝鲜核试验：日本强烈谴责　警戒核辐射污染</a>
 </h2>
