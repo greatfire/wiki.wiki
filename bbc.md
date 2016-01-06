@@ -63,7 +63,7 @@
 </h2>
 <p>朝鲜在领导人金正恩生日前夕宣告氢弹试爆成功，中国在同一天表态指责朝鲜核试验。这同50年前中国首次核试爆后的表态形成巨大反差。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160108_hangout_hongkong_two_systems" target="bbc-mirror">视频讨论预告：香港“一国两制”何去何从？</a>
 </h2>
@@ -107,6 +107,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_north_korea_bomb_reaction" target="bbc-mirror">朝鲜宣称氢弹试验“成功”引发国际反应</a>
+</h2>
+<p>朝鲜宣布成功进行氢弹试验，引发国际社会反对。美国、日本、韩国等多国予以谴责。联合国安理会举行闭门会议，商讨如何应对朝鲜核试验。</p>
+<p>
+	<small> ============== 10小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_north_korea_bomb_reaction" target="bbc-mirror">朝鲜宣称氢弹试验“成功”　国际社会接连回应</a>
 </h2>
 <p>平壤时间1月6日10:00（格林尼治标凖时间01:30；北京时间09:30），朝鲜最高领导人金正恩亲自下达命令，“成功的”进行了一次氢弹试验，邻国及欧美纷纷对此回应。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_china_two_child_new_policy" target="bbc-mirror">中国取消“准生证”审批制　放宽二孩登记政策</a>
 </h2>
 <p>周二中国宣布生育两孩以内不需审批，由家庭自主安排，将以采登记制的“生育服务证”取代审批制的“准生证”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_live_north_korea_quake_nuclear" target="bbc-mirror">“朝鲜民众纷涌至广场收看政府播报”</a>
-</h2>
-<p>朝鲜发生里氏5.1级极浅层地震，平壤其后证实这是一次氢弹试验。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
