@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_north_korea_bomb_question" target="bbc-mirror">国际社会质疑朝鲜氢弹试验成功</a>
+</h2>
+<p>朝鲜官方周三宣布，已经成功进行了氢弹试验，但一些国家和专家都对此提出了质疑。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160106_press_review" target="bbc-mirror">英媒：中国在朝鲜核试问题上显得无力</a>
 </h2>
 <p>周三（6日），英国各大报章的网站均以朝鲜宣称成功进行了一次氢弹试验作为头条新闻。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>朝鲜周三（1月6日）中午宣布成功实施了氢弹核试验后，日本首相官邸下午向BBC中文网记者发送了《内阁总理大臣声明》，日本对朝鲜核试表示“强烈抗议、绝不容忍”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_ana_nkorea_h-bomb" target="bbc-mirror">BBC记者分析：朝鲜氢弹试验破坏力更强</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160105_uk_trump_ban_debate" target="bbc-mirror">英议会将就是否禁止特朗普入境举行辩论</a>
 </h2>
 <p>争取获得共和党提名的美国总统候选人特朗普提出禁止穆斯林进入美国，随后有大约56.8万名英国人参加了要求禁止他进入英国的联署活动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_germany_harrassment_reactions" target="bbc-mirror">科隆大规模性侵案 默克尔称要彻底调查</a>
-</h2>
-<p>德国科隆火车站除夕夜发生大规模性侵事件，约90名妇女向警方举报。总理默克尔对事件表示愤怒，要求将罪犯绳之以法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
