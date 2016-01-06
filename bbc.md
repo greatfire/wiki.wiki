@@ -27,7 +27,7 @@
 </h2>
 <p>争取获得共和党提名的美国总统候选人特朗普提出禁止穆斯林进入美国，随后有大约56.8万名英国人参加了要求禁止他进入英国的联署活动。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_germany_harrassment_reactions" target="bbc-mirror">科隆大规模性侵案 默克尔称要彻底调查</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>BBC获悉，首相卡梅伦将允许内阁成员在决定英国是否留在欧盟的公投中自选支持阵营。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_tw_legislative-yuan_electiong" target="bbc-mirror">台湾立法院改选 参选政党数创新高</a>
 </h2>
