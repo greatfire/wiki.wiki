@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_nkorea_h-bomb_japan_reax" target="bbc-mirror">朝鲜核试验：日本强烈谴责　警戒核辐射污染</a>
+</h2>
+<p>朝鲜周三（1月6日）中午宣布成功实施了氢弹核试验后，日本首相官邸下午向BBC中文网记者发送了《内阁总理大臣声明》，日本对朝鲜核试表示“强烈抗议、绝不容忍”。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_ana_nkorea_h-bomb" target="bbc-mirror">BBC记者分析：朝鲜氢弹试验破坏力更强</a>
 </h2>
 <p>朝鲜周三核试明显是氢弹，与之前试验的钚弹（plutonium）相比，破坏力更强。氢弹重量较轻，力量更强。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_hongkong_bookstore_row_british" target="bbc-mirror">铜锣湾书店案：李波确认为英国公民</a>
 </h2>
 <p>BBC了解到，香港铜锣湾书店第五名失踪人员李波为一名英国公民。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_hongkong_bookstore_row_british" target="bbc-mirror">香港铜锣湾书店案：中英展开外交交锋</a>
-</h2>
-<p>正在访华的英国外相哈蒙德证实香港铜锣湾书店失踪者李波持英国护照，中国外长王毅反驳称他是中国公民。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
