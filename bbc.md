@@ -81,13 +81,13 @@
 </h2>
 <p>近年来，每当社会上出现“小三”事件，人们总习惯把矛头指向“小三”，其实，“小三”固然可恨，男方包养“小三”的行为更可恨。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_cologne_police" target="bbc-mirror">科隆性侵：德国内政部长批评警察不作为</a>
 </h2>
 <p>德国内政部长托马斯•德迈齐埃在科隆新年除夕女性受到群体性侵问题上强烈批评德国警察处理不当。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_north_korea_bomb_question" target="bbc-mirror">国际社会质疑朝鲜氢弹试验成功</a>
 </h2>
