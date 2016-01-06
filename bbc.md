@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160106_corbyn_labour_reshuffle" target="bbc-mirror">英工党影子内阁改组 3名议员辞职抗议</a>
+</h2>
+<p>英国工党3名议员辞去前座议员的职位，以抗议工党领袖杰里米·科尔宾改组影子内阁。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_taiwan_election_diehard" target="bbc-mirror">台湾大选：国民党“死忠部队”的心声</a>
 </h2>
 <p>虽然2016年1月16日选举的总体大环境对目前执政的国民党可以说是非常不利，但是国民党候选人的支持者也有话要说。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>雾霾问题上升为中国政府、民众、媒体等多方面关注的一个焦点。治理雾霾减少排放成为中国保持可持续性经济增长的迫切需求。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_north_korea_h-bomb_china_reax" target="bbc-mirror">朝鲜核试：中国称事前不知情并“坚决反对”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_ana_nkorea_h-bomb" target="bbc-mirror">BBC记者分析：朝鲜氢弹试验破坏力更强</a>
 </h2>
 <p>朝鲜周三核试明显是氢弹，与之前试验的钚弹（plutonium）相比，破坏力更强。氢弹重量较轻，力量更强。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_china_two_child_new_policy" target="bbc-mirror">中国取消“准生证”审批制　放宽二孩登记政策</a>
-</h2>
-<p>周二中国宣布生育两孩以内不需审批，由家庭自主安排，将以采登记制的“生育服务证”取代审批制的“准生证”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
