@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160106/c06delhi/" target="nyt-mirror">德里限行应对空气污染，印度精英阶层不买账</a>
+</h2>
+<p>为应对不断恶化的空气污染，德里开始实行私家车单双号限行。但该政策的可执行性遭质疑，习惯了随时有司机待命的精英阶级更是竭力反对。环境专家称实际效果也可能有限。                Tsering Topgyal/Associated Press                周一上午，德里笼罩在雾霾中。为了抗击污染，德里在进行为期两周的车辆限行尝试，周一进入到第四天。                                    Tsering Topgyal/Associated Press                    新德里一处拥挤的地铁站。为了抗击污染，德里在进...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160106/c06korea2/" target="nyt-mirror">朝鲜宣布成功引爆首颗氢弹</a>
 </h2>
 <p>朝鲜东北部沿海地区今晨发生5.1级地震，震中在丰溪里地下核试验场附近。随后朝鲜宣布成功引爆首颗氢弹。朝鲜九年进行四次核试爆，半岛局势或升级。                Lee Jin-Man/Associated Press                周三，一个屏幕显示在朝鲜核试验场附近发生了地震活动。朝鲜宣布该国引爆了第一颗氢弹。                                    Kyodo News, via Associated Press                    周三，日本国防部长中谷元（图中）在朝鲜核试验场附近发生地震活动的报告公布后，前往日...</p>
@@ -141,12 +147,6 @@
 <p>继沙特之后，巴林、苏丹驱逐伊朗外交人员，宣布与其断交；阿联酋召回驻德黑兰大使，并降低对伊外交级别。三国均由伊斯兰逊尼派主导，中东地区的教派及地缘冲突恶化。                Atta Kenare/Agence France-Presse — Getty Images                在沙特阿拉伯与伊朗切段一切外交往来之后，周一德黑兰聚集了向沙特阿拉伯示威者的人群。                                    Al-Ikhbaryia TV, via Agence France-Presse — Getty Images           ...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160105/c05markets/" target="nyt-mirror">中国股市开局不利，首次触发熔断机制</a>
-</h2>
-<p>中国股市开年大跌，第一天便触发了新设立的熔断机制。但其后股价继续狂跌。昨日亚洲和欧洲市场普遍下挫。伊朗沙特交恶的消息也给股市雪上加霜。                European Pressphoto Agency                周一北京，在一个股票经纪公司的投资者。上证指数周一下跌6.9%。                中国投资者原本希望能在新一年摆脱去年的市场动荡，但在2016年的第一个交易日，整个亚洲和欧洲的股票市场都出现暴跌，再度引发旧有的担忧。中国制造业数据不够强劲，加上对人民币贬值的担忧，促使中国股票在周一大幅走低，在熔断机制生效的第一天就给这个新市场带来考验...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
