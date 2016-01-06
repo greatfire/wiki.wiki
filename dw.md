@@ -17,6 +17,47 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HZ7U?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">跨年夜过后的科隆</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）距离科隆跨年夜发生大规模性骚扰案件已经过去了几天的时间，科隆火车站看起来早已恢复了往日的模样：赶火车的人们脚下步履匆匆，游客站在科隆大教堂前面摆着各种各样的造型拍照……但是在这一切祥和的表象背后却隐藏着一颗颗惊魂未定的心。</p>
+<p>
+一个在火车站附近快餐店工作的小伙子说："谁能想到会发生这种事？"他说，当然大家想到跨年夜总会出点什么乱子，不过，这样的事还是让人预料不到。他说，他看到距离自己的摊点大约10米左右的位置，几名女性被几个男人上下乱摸。"那几个男人看起来极其粗暴，很具有攻击性。他们把那几名女性的短裙扯了下来，然后用手在她们的两腿之间乱摸。这种场景我还从来没见过，太令人震惊了。"这名店员回想起当时的情景说。</p>
+<p>
+火车站内一家小卖部里，一名女售货员正在整理货架。"这是新年之后我的第一天工作日。幸好跨年夜那天我不上班。"她说。每逢节庆日或者大型活动举办期间，很多人都来这里买东西。客人中也不乏醉酒的游客。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18962916/18962453" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18962453_401,00.jpg" alt="Köln Hauptbahnhof Vorplatz" title="警方表示将加强巡逻"></a>
+<p>警方表示将加强巡逻</p>
+</div> <p>
+说到跨年夜科隆火车站发生的事，这名27岁的女售员显得极其惊恐。她说她心里很害怕，所以周末和狂欢节的时候绝不上夜班。</p>
+<p>
+跨年夜当晚，科隆火车站前聚集了大约1000名年龄在18至35岁之间的青年男子。有目击证人表示，这些男子看起来来自"北非地区"。不过到目前为止，警方还未能确认这些人的身份。</p>
+<p>
+警方表示，这些青年男子大多处于醉酒状态，他们肆无忌惮地向人群投掷点燃的爆竹。1月1日凌晨1点左右，警方接到报警，有人在科隆火车站附近遭到性侵扰。在此之前报案的内容大多与财物失窃相关。当晚，警方总共接到3通有关性骚扰的报警电话。</p>
+<p>
+在如此知名的景点，又偏偏是跨年夜，情况怎么会失控到如此地步？警方为什么没能控制住局面？无论是受害者还是旁人，现在都提出这些问题。人们的心中混杂在愤怒和惊恐的情绪。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18962916/18962346" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18962346_401,00.jpg" alt="Deutschland Köln Proteste nach sexuellen Übergriffen" title="事件曝光后很多女性走上街头表示抗议"></a>
+<p>事件曝光后很多女性走上街头表示抗议</p>
+</div> <p>
+在火车站门前开珠宝店的奥茨土克（Ibrahim Öztürk）说，整桩事件体现出警方的无能。他说自己并不担心可能会出现更多的偷盗案件，但是他很担心女性店员的安全。因为很多女性店员乘坐电车上下班，她们害怕一个人在这片地区走动。</p>
+<p>
+一名50岁的妇女说："希望通过查看手机视频尽快将这些嫌疑人抓获归案。"她说她也很担心这样的事会发生在自己身上。但是她也指出，希望人们不要随随便便地把所有的难民都怀疑成犯罪分子。</p>
+<p>
+科隆地方政府正在试图安慰当地的居民们。今后将调派更多的警察参与日常巡逻警备。城市也考虑安装更多的监控摄像头。市长雷克尔（Henriette Reker）和科隆警察局长（Wolfgang Albers）一同介绍安全新措施的时候，可以看得出来他们二人也仍未从震惊的情绪中缓过来。</p>
+</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HZ64?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">生二胎更简便   "准生证"被取消</a>
 </h2>
 <p>
@@ -697,51 +738,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HXvh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国司法部状告大众违反清洁空气法</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国司法部针对大众汽车的尾气数据操纵丑闻提起了金额数以十亿计的民事诉讼案。据该机构周一在华盛顿宣布，指控大众公司违反了《清洁空气法》（Clean Air Act）。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%BD%AF%E4%BB%B6%E6%9B%B4%E6%96%B0%E4%B9%9F%E6%B2%A1%E7%94%A8-%E5%A4%A7%E4%BC%97%E8%B5%94%E5%81%BF%E5%B0%86%E5%9B%A0%E5%9B%BD%E8%80%8C%E5%BC%82/a-18837601" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">软件更新也没用？ 大众赔偿将“因国而异”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国汽车监管机构称，单纯的软件更新无法解决50多万辆受“尾气门”影响的大众柴油车的问题。大众还公司表示，将对各个市场采取不同的赔偿措施。 (09.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%8E%AF%E4%BF%9D%E7%BB%84%E7%BB%87%E5%B0%B1%E5%A4%A7%E6%B0%94%E6%B1%A1%E6%9F%93%E8%B4%A3%E4%BB%BB%E7%8A%B6%E5%91%8A%E5%A4%A7%E4%BC%97/a-18918134" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国环保组织就大气污染责任状告大众</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>因为尾气排放丑闻而焦头烂额的大众汽车公司在中国也惹上了官司：中国绿发会日前对大众汽车（中国）销售有限公司发起的诉讼已经获得法院的立案批准。 (15.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E5%B0%BE%E6%B0%94%E9%97%A8%E5%A5%A5%E8%BF%AA%E6%89%BF%E8%AE%A4%E5%AE%89%E8%A3%85%E8%BF%9D%E7%A6%81%E8%BD%AF%E4%BB%B6/a-18873326" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众“尾气门”：奥迪承认安装违禁软件</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>“尾气门”让大众汽车一刻也不得安宁。旗下的高端轿车生产商奥迪如今也承认，从2009年开始就在汽车上安装了违反美国法律的软件。尽管如此：大众汽车在欧洲已经迈开了走出危机的第一步。 (24.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>一位发言人表示，大众可能会面临高达数十亿美元的罚款。这一诉讼是在密歇根州法院提起的，随后又移交到了加利福尼亚州法院，在那里，对于大众车主集体诉讼案的准备工作也在同时进行。美国司法部表示，由于这是一桩民事诉讼，所以不会对大众追究刑事责任。</p>
-<p>
-早在去年9月，大众集团就已经承认在柴油汽车上安装操纵尾气排放数据软件的行为。但是到目前为止，该公司仍未予美国环保部门就召回汽车以卸载操纵程序的事宜达成共识。除了大众品牌之外，同属该集团旗下的奥迪和保时捷也受到丑闻的影响。据悉，有将近60万辆柴油车都被安装了这种叫做"Defeat Device"的非法软件，以在接受尾气排放检测的时候提供伪造数据。一位大众汽车公司的发言人周一晚在总部沃尔夫斯堡表示："我们目前还不了解诉讼文书的具体细节内容，将会首先对此进行评估。"但是他也表示，大众方面始终和相关机构保持着沟通。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
