@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_ana_nkorea_h-bomb" target="bbc-mirror">BBC记者分析：朝鲜氢弹试验破坏力更强</a>
+</h2>
+<p>朝鲜周三核试明显是氢弹，与之前试验的钚弹（plutonium）相比，破坏力更强。氢弹重量较轻，力量更强。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_china_two_child_new_policy" target="bbc-mirror">中国取消“准生证”审批制　放宽二孩登记政策</a>
+</h2>
+<p>周二中国宣布生育两孩以内不需审批，由家庭自主安排，将以采登记制的“生育服务证”取代审批制的“准生证”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_live_north_korea_quake_nuclear" target="bbc-mirror">滚动播报：朝鲜进行第四次核试验</a>
 </h2>
 <p>朝鲜发生里氏5.1级极浅层地震，平壤其后证实这是一次氢弹试验。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_hongkong_bookstore_row_british" target="bbc-mirror">香港铜锣湾书店案：中英展开外交交锋</a>
 </h2>
 <p>正在访华的英国外相哈蒙德证实香港铜锣湾书店失踪者李波持英国护照，中国外长王毅反驳称他是中国公民。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160105_vid_snow_injury_turkey" target="bbc-mirror">视频：土耳其寺顶积雪“活埋”路人</a>
-</h2>
-<p>监视录像拍下土耳其某清真寺顶积雪滑落砸伤两名过路行人的惊悚一刻。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160105_fooc_europe_migrant_crisis" target="bbc-mirror">记者来鸿：欧洲难民挑战将更加严峻</a>
-</h2>
-<p>2015年空前难民潮席卷欧洲。天寒地冻、风高浪险，暂给欧洲一个喘息机会。但亲访南欧大门的记者深感好景不会长久。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
