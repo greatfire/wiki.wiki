@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160106/c06abeles/" target="nyt-mirror">“望子成龙”让我们的孩子病了吗？</a>
+</h2>
+<p>人们对教育的期望已经失控。对成功的追求不仅没有促使孩子茁壮成长，反而损害了他们的健康，破坏了他们的潜力。现代教育让他们患病了。                Lale Westvind                                圣路易斯大学医学院(St. Louis University School of Medicine)儿科医生和教授斯图尔特·斯莱文(Stuart Slavin)，对压力的影响有所研究。在发现他的医学院学生中，焦虑和抑郁占有惊人比率之后，斯莱文博士和他的同事们重新制定了课程大纲：对入门课程实施及格、不及格的分级，每隔一周放半天假，并建立学习小组以加强学...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160106/c06koreacoast/" target="nyt-mirror">韩国农村的核电之痛：是救世主，还是丧钟？</a>
 </h2>
 <p>偏远农村盈德郡日益衰微，为争取政府补贴增加收入，民众曾将核电站视为唯一的希望。但核电站事故和丑闻令怀疑和焦虑逐渐蔓延，村民们陷入争论：核电站会终结一切吗？                Jean Chung for The New York Times                韩国盈德郡的海滨餐馆。盈德郡的人口从1974年的11.3万减少至3.8万，而且还会进一步减少。近些年来，该地区的死亡人数达到出生人数的四倍。                                    Jean Chung for The New York Times                   ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160105/t05buenos-aires-hours/" target="nyt-mirror">36小时玩转布宜诺斯艾利斯</a>
 </h2>
 <p>不管政治局势如何堪比肥皂剧，通胀如何夸张，阿根廷的首都布宜诺斯艾利斯永远不会丧失自己的魅力。市内不断涌现的新餐厅和新艺术空间，就是它拥有的无尽创造力的最佳证明。                Horacio Paone for The New York Times                布宜诺斯艾利斯拉丁美洲艺术博物馆(Malba Museum)内的雕像，费德里科·佩拉尔塔·拉莫斯(Federico Peralta Ramos)的《我们这些局外人》(We, the Outsiders)。                                    Horacio Paone ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/sports/20160105/c05soccer/" target="nyt-mirror">只当老板不出钱？中国富商购荷甲球队惹争议</a>
-</h2>
-<p>中国商人王辉2014年买下ADO海牙俱乐部，承诺将球队打造成一支劲旅。但数月后他开始拖延注资并与俱乐部失联，在当地引发争议。王辉本人将紧张事态归咎于文化差异。                VI Images, via Getty Images                2月，荷兰ADO海牙俱乐部老板王辉与球队一起训练。俱乐部断断续续地收到王辉的资金。                                    VI Images, via Getty Images                    4月，王辉在ADO海牙队主场观看比赛。他将自己与球迷的紧张关系部分归咎于文化...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
