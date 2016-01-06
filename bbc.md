@@ -57,7 +57,7 @@
 </h2>
 <p>伊朗和沙特因为什叶派穆斯林教士被处决而引发的紧张事态继续扩大，科威特宣布召回在伊朗首都德黑兰的大使。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160105_isis_video_british_man" target="bbc-mirror">IS视频疑犯确认为英国人希德哈尔塔·达尔</a>
 </h2>
