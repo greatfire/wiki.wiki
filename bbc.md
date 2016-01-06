@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160106_uk_china_visa" target="bbc-mirror">中英两国互为对方国民颁发2年多次签证</a>
+</h2>
+<p>英国政府星期五（19日）说，可以允许中国游客和商务旅行者用单一手续一并申请英国和欧洲国家的签证。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_un_nkorea_nuclear_test" target="bbc-mirror">朝鲜核试：安理会强烈谴责 将进一步施制裁</a>
 </h2>
 <p>朝鲜宣布成功进行氢弹试验，联合国安理会举行紧急会议，会后发表声明，表示同意对朝鲜采取进一步的制裁措施。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>曾经是台湾“太阳花学运“领导人物之一的黄国昌，投身新北市立委选举，面对着从未有过的挑战。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160106_video_taiwan_firstime_voters" target="bbc-mirror">视频：台湾大选“首投族”的心声</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_china_nkorea_test_social_media" target="bbc-mirror">朝鲜声称氢弹试爆成功  中国网民反应不一</a>
 </h2>
 <p>朝鲜称周三早上进行氢弹试爆成功，哄动国际，亦在中国社交媒体上引起不少讨论，意见纷纭。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_north_korea_bomb_reaction" target="bbc-mirror">朝鲜宣称氢弹试验“成功”引发国际反应</a>
-</h2>
-<p>朝鲜宣布成功进行氢弹试验，引发国际社会反对。美国、日本、韩国等多国予以谴责。联合国安理会举行闭门会议，商讨如何应对朝鲜核试验。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
