@@ -51,7 +51,7 @@
 </h2>
 <p>自步入2016年以来，在岸人民币兑美元汇率中间价已经连续3个交易日都出现下跌。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/01/160106_china_fog_economy" target="bbc-mirror">透视中国：雾霾问题折射经济增长转型迫切性</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>2016，政坛多奇葩，体坛有风云。反恐能见效吗？大象会灭绝吗？中国因素看点何在？真要喝杯茶嚼点烟，才能平平心定定神。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_nkorea_h-bomb_skorea_reax" target="bbc-mirror">朝鲜“无预警试爆” 韩方扬言提出制裁</a>
 </h2>
@@ -107,6 +107,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_live_north_korea_quake_nuclear" target="bbc-mirror">滚动播报：“朝鲜民众纷涌至广场收看政府播报”</a>
+</h2>
+<p>朝鲜发生里氏5.1级极浅层地震，平壤其后证实这是一次氢弹试验。</p>
+<p>
+	<small> ============== 11小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_live_north_korea_quake_nuclear" target="bbc-mirror">滚动播报：朝鲜进行第四次核试验</a>
 </h2>
 <p>朝鲜发生里氏5.1级极浅层地震，平壤其后证实这是一次氢弹试验。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_nkorea_quake" target="bbc-mirror">朝鲜发生强烈地震　韩国称核试可能性大</a>
 </h2>
 <p>美国地质调查局、韩国气象厅和中国地震台网分别测得朝鲜发生了一次强烈地震，中国方面称“震源深度为0公里”，韩国气象厅基本断定朝鲜地震系人造。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_nkorea_quake" target="bbc-mirror">朝鲜宣称第一颗氢弹试验“成功”</a>
-</h2>
-<p>平壤时间正午（格林尼治标准时间03:30；北京时间11:30），朝鲜中央电视台证实，该国当天早上进行了一次“成功的”氢弹试验。朝鲜央视报道指出，最终的试爆命令是由朝鲜最高领导人金正恩亲自下达。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

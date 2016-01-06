@@ -138,7 +138,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HZ7U?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">跨年夜过后的科隆</a>
 </h2>
@@ -210,7 +210,7 @@
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HZ5x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《查理周刊》遭袭一周年特刊封面引争议</a>
 </h2>
@@ -255,7 +255,7 @@
 《查理周刊》约20名编辑人员如今在一个秘密地点工作。他们表示，经历大规模的声援后，现在再度感到形单影只。其财政总监波托说："我们感到极度的孤独：没有人做我们所做的事情，捍卫共和价值和政教分离直到最后。没有人加入这一战斗，因为很危险，可能会死去。"</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HZ4V?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">乌干达：时尚潮流与中产阶级</a>
 </h2>
