@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160106_press_review" target="bbc-mirror">英媒：中国在朝鲜核试问题上显得无力</a>
+</h2>
+<p>周三（6日），英国各大报章的网站均以朝鲜宣称成功进行了一次氢弹试验作为头条新闻。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_korea_hydrogen_china" target="bbc-mirror">新闻背景：对于拥核 中朝曾有相似立场？</a>
+</h2>
+<p>朝鲜在领导人金正恩生日前夕宣告氢弹试爆成功，中国在同一天表态指责朝鲜核试验。这同50年前中国首次核试爆后的表态形成巨大反差。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_yuan_dollar_rate" target="bbc-mirror">离岸人民币兑美元汇率跌破6.7创5年新低</a>
 </h2>
 <p>自步入2016年以来，在岸人民币兑美元汇率中间价已经连续3个交易日都出现下跌。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_germany_harrassment_reactions" target="bbc-mirror">科隆大规模性侵案 默克尔称要彻底调查</a>
 </h2>
 <p>德国科隆火车站除夕夜发生大规模性侵事件，约90名妇女向警方举报。总理默克尔对事件表示愤怒，要求将罪犯绳之以法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_us_navy_china_russia" target="bbc-mirror">美国海军高级将领呼吁发展军力应对中俄</a>
-</h2>
-<p>美国海军作战部部长理查森发表一份战略文件，形容俄罗斯和中国的尖端武器正在增加，而其中许多武器瞄准了美国的弱点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_obama_us_gun_law" target="bbc-mirror">奥巴马称不能再找借口漠视枪械管制问题</a>
-</h2>
-<p>美国总统奥巴马宣布以行政措施加强管制枪械后，再发表评论，呼吁国会以常理来处理枪械安全问题，保障民众生命安全，不能再拖延。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
