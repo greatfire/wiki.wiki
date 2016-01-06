@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160106/c06chinasoft/" target="nyt-mirror">微软在中国面临新一轮反垄断调查</a>
+</h2>
+<p>微软在中国的麻烦始于2014年停止更新XP系统之时。同年7月，微软被中国反垄断官员调查。本周二，工商总局宣称微软存在“重大问题”。                Ng Han Guan/Associated Press                2014年，微软在北京的办公室。工商总局对该公司启动新调查的决定，是2014年西方大型科技公司遭受反垄断调查的延伸。                香港——本周二，中国一家监管部门表示，它将开启新的针对微软(Microsoft)的反垄断调查，内容涉及早期调查中政府获取的电子数据。中国是世界上最大的科技和消费市场之一。尽管微软近来采取了一些行动，想改...</p>
+<p>
+	<small> ============== 2分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160105/c05oregon/" target="nyt-mirror">美国反政府武装抗议者占领联邦大楼</a>
 </h2>
 <p>反政府抗议者希望通过占领引发全国性运动，迫使联邦政府放开对西部土地的控制。华盛顿的官员淡化局势，称司法部和其他机构采取观望态度，等待抗议者自动撤离。                Amanda Peacher/Oregon Public Broadcasting                周日，抗议者守卫着马卢尔国家野生动物保护区入口。                                    Jason Bean/Las Vegas Review-Journal, via Associated Press                    2014年，政府在与内华达州牧场...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160104/c04northkorea/" target="nyt-mirror">金正恩新年讲话提及朝韩和解</a>
 </h2>
 <p>在韩国，相当多的人以怀疑的目光看待金正恩的表态。在去年的演说中，他也曾说愿与朴槿惠会面，但两国关系随后趋于紧张，一度濒临武装冲突边缘。                Ahn Young-Joon/Associated Press                韩国首尔的一档新节目，显示了朝鲜领导人金正恩的周五的新年讲话。                韩国首尔——周五，朝鲜领导人金正恩(Kim Jong-un)在发表新年讲话时表示，愿意与韩国就朝韩和解展开对话，同时亦警告称，该国将继续开发“各种各样”的军事力量。每年，外界都会仔细分析金正恩的电视讲话，希望藉此理解神秘的朝鲜政府的意图，而今年的...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160104/c04chinahomeless/" target="nyt-mirror">以麦当劳为“家”的中国流浪者</a>
-</h2>
-<p>麦当劳在中国推出更多24小时门店后，难寻收容机构的流浪者纷纷云集。在这个温暖干燥的夜宿地，“麦难民”们吃着客人吃剩的汉堡，睡着带软垫的餐位，寻求最后的尊严。                Lam Yik Fei for The New York Times                今年10月，一名女性在香港的一家麦当劳餐厅睡觉。在东亚，24小时营业的麦当劳餐厅成为这些落魄之人的避难所，提供了一个温暖且不潮湿的休息场所。                                    Lam Yik Fei for The New York Times                ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
