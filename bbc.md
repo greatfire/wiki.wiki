@@ -21,7 +21,7 @@
 </h2>
 <p>德国内政部长托马斯•德迈齐埃在科隆新年除夕女性受到群体性侵问题上强烈批评德国警察处理不当。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_north_korea_bomb_question" target="bbc-mirror">国际社会质疑朝鲜氢弹试验成功</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>自步入2016年以来，在岸人民币兑美元汇率中间价已经连续3个交易日都出现下跌。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/01/160106_china_fog_economy" target="bbc-mirror">透视中国：雾霾问题折射经济增长转型迫切性</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>2016，政坛多奇葩，体坛有风云。反恐能见效吗？大象会灭绝吗？中国因素看点何在？真要喝杯茶嚼点烟，才能平平心定定神。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_nkorea_h-bomb_skorea_reax" target="bbc-mirror">朝鲜“无预警试爆” 韩方扬言提出制裁</a>
 </h2>
