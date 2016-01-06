@@ -21,7 +21,7 @@
 </h2>
 <p>英国政府星期五（19日）说，可以允许中国游客和商务旅行者用单一手续一并申请英国和欧洲国家的签证。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_un_nkorea_nuclear_test" target="bbc-mirror">朝鲜核试：安理会强烈谴责 将进一步施制裁</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>2016，政坛多奇葩，体坛有风云。反恐能见效吗？大象会灭绝吗？中国因素看点何在？真要喝杯茶嚼点烟，才能平平心定定神。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_nkorea_h-bomb_skorea_reax" target="bbc-mirror">朝鲜“无预警试爆” 韩方扬言提出制裁</a>
 </h2>
