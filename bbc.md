@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_nkorea_h-bomb_skorea_reax" target="bbc-mirror">朝鲜“无预警试爆” 韩方扬言提出制裁</a>
+</h2>
+<p>朝鲜当局6日中午透过中央电视台宣称，成功完成氢弹试爆。韩国总统朴槿惠紧急主持国家安保会议研议对策，外交部并批判朝方违反安理会决议，并预告将联合国际社会采取制裁措施。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_north_korea_bomb_reaction" target="bbc-mirror">朝鲜宣称氢弹试验“成功”　国际社会接连回应</a>
 </h2>
 <p>平壤时间1月6日10:00（格林尼治标凖时间01:30；北京时间09:30），朝鲜最高领导人金正恩亲自下达命令，“成功的”进行了一次氢弹试验，邻国及欧美纷纷对此回应。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>朝鲜周三（1月6日）中午宣布成功实施了氢弹核试验后，日本首相官邸下午向BBC中文网记者发送了《内阁总理大臣声明》，日本对朝鲜核试表示“强烈抗议、绝不容忍”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_ana_nkorea_h-bomb" target="bbc-mirror">BBC记者分析：朝鲜氢弹试验破坏力更强</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>津巴布韦环境部长穆欣古里说，“目前出现旱灾，大象很快就会死去，还不如卖了，尤其是卖给能很好照顾它们的人。”</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160105_uk_trump_ban_debate" target="bbc-mirror">英议会将就是否禁止特朗普入境举行辩论</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_tw_legislative-yuan_electiong" target="bbc-mirror">台湾立法院改选 参选政党数创新高</a>
 </h2>
 <p>台湾中央选举委员会公告了立法院在十天后与总统选举同时进行的换届改选候选人名单，包括参选人数及政党都创下单一选区两票制实施后的新高。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_cologne_harrassment" target="bbc-mirror">科隆除夕夜大规模性侵案震惊德国</a>
-</h2>
-<p>德国科隆市长紧急召集警官会晤，商讨应对除夕夜80名妇女举报受性侵和抢劫事件。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
