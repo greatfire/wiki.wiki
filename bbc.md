@@ -63,7 +63,7 @@
 </h2>
 <p>朝鲜在领导人金正恩生日前夕宣告氢弹试爆成功，中国在同一天表态指责朝鲜核试验。这同50年前中国首次核试爆后的表态形成巨大反差。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160108_hangout_hongkong_two_systems" target="bbc-mirror">视频讨论预告：香港“一国两制”何去何从？</a>
 </h2>
