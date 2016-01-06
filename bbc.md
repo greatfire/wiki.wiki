@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160106_fooc_predictions_africa_2016" target="bbc-mirror">记者来鸿：吐槽非洲—窘闻怪事连连看</a>
+</h2>
+<p>2016，政坛多奇葩，体坛有风云。反恐能见效吗？大象会灭绝吗？中国因素看点何在？真要喝杯茶嚼点烟，才能平平心定定神。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_nkorea_h-bomb_skorea_reax" target="bbc-mirror">朝鲜“无预警试爆” 韩方扬言提出制裁</a>
 </h2>
 <p>朝鲜当局6日中午透过中央电视台宣称，成功完成氢弹试爆。韩国总统朴槿惠紧急主持国家安保会议研议对策，外交部并批判朝方违反安理会决议，并预告将联合国际社会采取制裁措施。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_china_nkorea_test_social_media" target="bbc-mirror">朝鲜声称氢弹试爆成功  中国网民反应不一</a>
+</h2>
+<p>朝鲜称周三早上进行氢弹试爆成功，哄动国际，亦在中国社交媒体上引起不少讨论，意见纷纭。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_north_korea_bomb_reaction" target="bbc-mirror">朝鲜宣称氢弹试验“成功”　国际社会接连回应</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160105_isis_video_british_man" target="bbc-mirror">IS视频疑犯确认为英国人希德哈尔塔·达尔</a>
 </h2>
 <p>在最新发布的“伊斯兰国”的视频中的主要嫌疑人被认为是英国人希德哈尔塔·达尔（Siddhartha Dhar）</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160105_uk_eu_cameron_free_vote" target="bbc-mirror">脱欧公投：卡梅伦让内阁成员“自由抉择”</a>
-</h2>
-<p>BBC获悉，首相卡梅伦将允许内阁成员在决定英国是否留在欧盟的公投中自选支持阵营。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_tw_legislative-yuan_electiong" target="bbc-mirror">台湾立法院改选 参选政党数创新高</a>
-</h2>
-<p>台湾中央选举委员会公告了立法院在十天后与总统选举同时进行的换届改选候选人名单，包括参选人数及政党都创下单一选区两票制实施后的新高。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
