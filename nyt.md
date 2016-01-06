@@ -140,7 +140,7 @@
 </h2>
 <p>反政府抗议者希望通过占领引发全国性运动，迫使联邦政府放开对西部土地的控制。华盛顿的官员淡化局势，称司法部和其他机构采取观望态度，等待抗议者自动撤离。                Amanda Peacher/Oregon Public Broadcasting                周日，抗议者守卫着马卢尔国家野生动物保护区入口。                                    Jason Bean/Las Vegas Review-Journal, via Associated Press                    2014年，政府在与内华达州牧场...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160105/c05saudi/" target="nyt-mirror">巴林苏丹与伊朗断交，阿联酋降低对伊外交级别</a>
 </h2>
