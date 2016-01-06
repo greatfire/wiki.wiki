@@ -36,7 +36,7 @@
 </h2>
 <p>【陆客游台爱买“禁书” 书商：4年半需求至少增五倍】台湾诚品书店的一名王姓工作人员表示：“与中国政治人物，包括习近平、毛泽东、赵紫阳等，有关的书籍，是最受大陆游客欢迎的。”该工作人员表示，大陆游客常常要找的书包括毛泽东情史、赵紫阳的秘密日记、中国十大权势家族等。http://t.cn/R4a3Wzy<br><img src="http://ww4.sinaimg.cn/large/9dcb59c7jw1ezph0z0isrj20c81idaiz.jpg"></p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3928208389048498" target="freeweibo-mirror">和跳楼事件一样，极左思维，要国家为一切风险兜底。//@南迦巴…</a>
 </h2>
@@ -66,7 +66,7 @@
 </h2>
 <p>#新浪独家#【从自焚到焚人：银川公交纵火嫌犯马永平的最后一个月】马永平上过大学，到日本研修过，为了30万的工程款，一个月内先以威胁自焚讨债被拘10天，在2015年的最后一天留下绝笔信拎着两个包离家，5天后，在公交车上点燃了两桶汽油，带走了17条无辜生命。http://t.cn/R4aYRlK （新浪新闻出品）<br><img src="http://ww3.sinaimg.cn/large/60718250jw1ezp55qm8jrj206e0b40st.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3928063358252614" target="freeweibo-mirror">立即枪毙！[怒][怒] //@剑气如虹客:转发微博</a>
 </h2>
