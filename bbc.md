@@ -21,7 +21,7 @@
 </h2>
 <p>雾霾问题上升为中国政府、民众、媒体等多方面关注的一个焦点。治理雾霾减少排放成为中国保持可持续性经济增长的迫切需求。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160106_fooc_predictions_africa_2016" target="bbc-mirror">记者来鸿：吐槽非洲—窘闻怪事连连看</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>平壤时间1月6日10:00（格林尼治标凖时间01:30；北京时间09:30），朝鲜最高领导人金正恩亲自下达命令，“成功的”进行了一次氢弹试验，邻国及欧美纷纷对此回应。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_nkorea_h-bomb_japan_reax" target="bbc-mirror">朝鲜核试验：日本强烈谴责　警戒核辐射污染</a>
 </h2>
