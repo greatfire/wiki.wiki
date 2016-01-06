@@ -21,7 +21,7 @@
 </h2>
 <p>朝鲜周三（1月6日）中午宣布成功实施了氢弹核试验后，日本首相官邸下午向BBC中文网记者发送了《内阁总理大臣声明》，日本对朝鲜核试表示“强烈抗议、绝不容忍”。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_ana_nkorea_h-bomb" target="bbc-mirror">BBC记者分析：朝鲜氢弹试验破坏力更强</a>
 </h2>
@@ -45,19 +45,19 @@
 </h2>
 <p>平壤时间正午（格林尼治标准时间03:30；北京时间11:30），朝鲜中央电视台证实，该国当天早上进行了一次“成功的”氢弹试验。此前美国地质调查局、韩国气象厅和中国地震台网分别测得朝鲜发生了一次强烈地震。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_nkorea_quake" target="bbc-mirror">朝鲜发生强烈地震　震源深度为0公里</a>
 </h2>
 <p>美国地质调查局、韩国气象厅和中国地震台网分别测得朝鲜发生了一次强烈地震，震源深度为0公里，且有可能是人为。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_nkorea_quake" target="bbc-mirror">朝鲜发生强烈地震　韩国称核试可能性大</a>
 </h2>
 <p>美国地质调查局、韩国气象厅和中国地震台网分别测得朝鲜发生了一次强烈地震，中国方面称“震源深度为0公里”，韩国气象厅基本断定朝鲜地震系人造。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_zimbabwe_china_wildlife" target="bbc-mirror">津巴布韦决定向中国出口更多野生动物</a>
 </h2>
