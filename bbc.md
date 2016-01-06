@@ -81,7 +81,7 @@
 </h2>
 <p>朝鲜称周三早上进行氢弹试爆成功，哄动国际，亦在中国社交媒体上引起不少讨论，意见纷纭。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_north_korea_bomb_reaction" target="bbc-mirror">朝鲜宣称氢弹试验“成功”　国际社会接连回应</a>
 </h2>
