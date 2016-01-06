@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_un_nkorea_nuclear_test" target="bbc-mirror">朝鲜核试：安理会强烈谴责 将进一步制裁</a>
+</h2>
+<p>朝鲜宣布成功进行氢弹试验，联合国安理会举行紧急会议，会后发表声明，一致同意对朝鲜采取进一步的制裁措施。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_background_h_bomb" target="bbc-mirror">新闻背景：氢弹和原子弹有什么不同</a>
 </h2>
 <p>朝鲜宣布自己成功试爆了一枚小型化氢弹。如果这一消息属实，这将意味着朝鲜首次进行了这种核武器的实验。</p>
@@ -57,13 +63,13 @@
 </h2>
 <p>近年来，每当社会上出现“小三”事件，人们总习惯把矛头指向“小三”，其实，“小三”固然可恨，男方包养“小三”的行为更可恨。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_cologne_police" target="bbc-mirror">科隆性侵：德国内政部长批评警察不作为</a>
 </h2>
 <p>德国内政部长托马斯•德迈齐埃在科隆新年除夕女性受到群体性侵问题上强烈批评德国警察处理不当。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_north_korea_bomb_question" target="bbc-mirror">国际社会质疑朝鲜氢弹试验成功</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>2016年伊始，BBC中文网邀请香港的专家学者在谷歌环聊（Google Hangout）开讲，讨论香港“一国两制”的未来。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_yuan_dollar_rate" target="bbc-mirror">离岸人民币兑美元汇率跌破6.7创5年新低</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_north_korea_bomb_reaction" target="bbc-mirror">朝鲜宣称氢弹试验“成功”引发国际反应</a>
 </h2>
 <p>朝鲜宣布成功进行氢弹试验，引发国际社会反对。美国、日本、韩国等多国予以谴责。联合国安理会举行闭门会议，商讨如何应对朝鲜核试验。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_north_korea_bomb_reaction" target="bbc-mirror">朝鲜宣称氢弹试验“成功”　国际社会接连回应</a>
-</h2>
-<p>平壤时间1月6日10:00（格林尼治标凖时间01:30；北京时间09:30），朝鲜最高领导人金正恩亲自下达命令，“成功的”进行了一次氢弹试验，邻国及欧美纷纷对此回应。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
