@@ -45,7 +45,7 @@
 </h2>
 <p>美国海军作战部部长理查森发表一份战略文件，形容俄罗斯和中国的尖端武器正在增加，而其中许多武器瞄准了美国的弱点。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_obama_us_gun_law" target="bbc-mirror">奥巴马称不能再找借口漠视枪械管制问题</a>
 </h2>
