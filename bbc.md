@@ -21,7 +21,7 @@
 </h2>
 <p>美国地质调查局、韩国气象厅和中国地震台网分别测得朝鲜发生了一次强烈地震，震源深度为0公里，且有可能是人为。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160105_zimbabwe_china_wildlife" target="bbc-mirror">津巴布韦决定向中国出口更多野生动物</a>
 </h2>
