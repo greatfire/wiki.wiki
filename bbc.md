@@ -33,7 +33,7 @@
 </h2>
 <p>朝鲜官方周三宣布，已经成功进行了氢弹试验，但一些国家和专家都对此提出了质疑。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160106_press_review" target="bbc-mirror">英媒：中国在朝鲜核试问题上显得无力</a>
 </h2>
@@ -117,19 +117,19 @@
 </h2>
 <p>朝鲜发生里氏5.1级极浅层地震，平壤其后证实这是一次氢弹试验。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_live_north_korea_quake_nuclear" target="bbc-mirror">滚动播报：“朝鲜民众纷涌至广场收看政府播报”</a>
 </h2>
 <p>朝鲜发生里氏5.1级极浅层地震，平壤其后证实这是一次氢弹试验。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_live_north_korea_quake_nuclear" target="bbc-mirror">滚动播报：朝鲜进行第四次核试验</a>
 </h2>
 <p>朝鲜发生里氏5.1级极浅层地震，平壤其后证实这是一次氢弹试验。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_nkorea_quake" target="bbc-mirror">朝鲜发生强烈地震　朝官方证实进行核试验</a>
 </h2>
