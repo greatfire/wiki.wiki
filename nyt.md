@@ -140,7 +140,7 @@
 </h2>
 <p>酷爱读书的比尔·盖茨喜欢在博客上分享自己的书评。受到他好评的新书，销量会马上节节攀升。随着电视读书节目越来越少，各出版社开始想方设法把自家新书放上盖茨的书桌。                Michael Witte                                                                        盖茨在自己的博客上评论过埃文·托马斯的《身为尼克松》。                                                            比尔·盖茨，摄于2014年5月。在他的博客Gates Notes上...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160105/c05db-globalmarkets/" target="nyt-mirror">中国股市新年“开门黑”，引发全球大跌</a>
 </h2>
