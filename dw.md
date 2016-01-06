@@ -17,6 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HZ27?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国可能延长大股东减持禁令</a>
+</h2>
+<p>
+
+<p>
+（德国之声中文网）据中国官方媒体报道，中国有关当局将延长俗称的"减持禁令"，以扶持尚不稳定的股票市场。《上海证券报》周三（1月6日）报道说，证监会考虑，延长实施原定本周五到期的关于禁止上市企业大股东减持股份政策，直至当局公布新规定。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18962583/18670121" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18670121_404,00.jpg" alt="China Börsen rutschen weiter ab" title="延长“减持禁令”意在防止再度出现股市崩盘"></a>
+<p>延长“减持禁令”意在防止再度出现股市崩盘</p>
+</div>
+<p>有人预测，"减持禁令"一旦取消，将有相当于1760亿欧元的股票在市场上抛售，从而引发股市震荡。这一观点成为导致本周一今年首个交易日中国股市惨跌的原因之一。证监会昨天在股市开盘前紧急声明，将考虑制定新规定，保障实现大股东有序减持。沪深股市昨天应声趋稳，主要指数沪深300终盘走高近0.3%，并带动亚洲及世界其它地区股市上扬。</p>
+<p>
+据路透社报道，这一趋稳态势周三继续。沪深300上涨1.5%，沪指升1.8%。</p>
+
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HYyX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">FIFA道德委员会建议对瓦尔克“禁足”9年</a>
 </h2>
 <p>
@@ -759,45 +782,6 @@ rechts
 “这将是1986年石油价格滑坡之后，我们首次迎来连续两年投资萎缩的情况，” Rystad Energy公司油气市场副总裁图恩豪根（Bjoernar Tonhaugen）对路透社表示。<br>
 在2010年至2015年原油价格经历快速上涨，每桶价格超过100美元，而现在各家企业预计将集中精力于利润率最高的一些经营活动中。<br>
 BMO资本市场公司（BMO Capital markets）的油气资产分析师由此认为，在可预见的未来一段时间内，石油生产和开采将不会出现实质性的增长。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HXUW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林政府呼吁沙特与伊朗之间举行对话</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）逊尼派占大多数的沙特阿拉伯处死一名知名什叶派神职人员和其他被控犯有恐怖罪行的46人之后，
-<a href="http://dw.com/zh/%E7%9F%9B%E7%9B%BE%E6%BF%80%E5%8C%96-%E6%B2%99%E7%89%B9%E4%BC%8A%E6%9C%97%E5%94%87%E6%9E%AA%E8%88%8C%E6%88%98/a-18956058">中东严重的分裂状况</a>
-更加突出。随着冲突的升级，沙特阿拉伯宣布断绝同伊朗的外交关系。据阿拉伯媒体报道，沙特外交大臣朱拜尔（ Adel al-Dschubair ）宣布了这一消息。据称沙特大使馆人员已经撤离德黑兰。</p>
-<p>
-德国联邦政府发言人赛博特（Steffen Seibert）表示，在目前的情况下，“外交的大门必须敞开”。他说，沙特与伊朗之间的双边关系对于解决叙利亚问题、也门战乱以及维护该地区稳定都起着根本性作用。</p>
-<p>
-另外德国政府方面表示，目前尚无理由停止对沙特出口武器。</p>
-<p>
-<b>沙特处决引发抗议</b></p>
-<p>
-上周六，沙特阿拉伯对包括具有影响力的
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%AF%B9%E6%B2%99%E7%89%B9%E5%A4%84%E6%AD%BB%E4%BB%80%E5%8F%B6%E6%B4%BE%E7%A5%9E%E8%81%8C%E4%BA%BA%E5%91%98%E8%A1%A8%E7%A4%BA%E6%B7%B1%E5%88%87%E5%85%B3%E6%B3%A8/a-18955082">反对派神职人员尼姆尔</a>
-（ Nimr al-Nimr）在内的47人执行了死刑。此举使沙特与伊朗之间的紧张关系严重升级。以什叶派占主导地位的伊朗对此表示愤慨，长期以来两国一直争夺地区霸权。伊朗最高领袖哈梅内伊（ Ajatollah Ali Chamenei）威胁说，沙特将受到"真主的报复。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18956656/18955943" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18955943_401,00.jpg" alt="Saudi Arabien Botschaft Iran Protest " title="伊朗人在沙特驻德黑兰大使馆前举行抗议活动"></a>
-<p>伊朗人在沙特驻德黑兰大使馆前举行抗议活动</p>
-</div>
-<p>周日凌晨，伊朗示威者冲击了沙特驻德黑兰大使馆，纵火焚烧使馆建筑。沙特外交大臣朱拜尔 （Adel al-Dschubair ）指责德黑兰保护基地恐怖组织头目和走私武器。他说， 沙特阿拉伯已经要求伊朗外交官48小时内离开沙特阿拉伯。朱拜尔强调，"我们拒绝与一个支持恐怖主义，在伊斯兰世界制造混乱和教派紧张关系的国家有关联。"</p>
-<p>
-美国政府提醒双方
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%81%94%E9%82%A6%E6%83%85%E6%8A%A5%E5%B1%80%E8%AD%A6%E5%91%8A%E6%85%8E%E9%98%B2%E5%86%B2%E5%8A%A8%E7%9A%84%E6%B2%99%E7%89%B9/a-18888954">保持克制</a>
-。美国国务院发表声明说，尤其是现在，外交接触和直接对话"极其重要。"</p>
-<p>
-周末，美国、欧盟和联合国都对这一最新局势发展表示了担忧。</p>
-<p>
-继沙特之后，巴林也宣布与伊朗断绝外交关系，并责令伊朗外交人员在48小时内离境。阿联酋召见伊朗特使，宣布降低对伊朗的外交级别。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
