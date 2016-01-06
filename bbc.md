@@ -27,7 +27,7 @@
 </h2>
 <p>平壤时间1月6日10:00（格林尼治标凖时间01:30；北京时间09:30），朝鲜最高领导人金正恩亲自下达命令，“成功的”进行了一次氢弹试验，邻国及欧美纷纷对此回应。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_nkorea_h-bomb_japan_reax" target="bbc-mirror">朝鲜核试验：日本强烈谴责　警戒核辐射污染</a>
 </h2>
