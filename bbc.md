@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_migrants_life_jacket" target="bbc-mirror">土耳其警方查获逾千供移民使用伪劣救生衣</a>
+</h2>
+<p>BBC在伊斯坦布尔的记者说，一件正规的救生衣大约价值100英镑，但是许多移民花10英镑就可以买到一件不符合安全标准的伪劣产品。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_taiwan_china_longyingtai" target="bbc-mirror">台湾著名作家龙应台在北京与读者互动</a>
 </h2>
 <p>台湾著名作家龙应台在北京主持了题为《倾听一个人的记忆》的演讲，吸引到了大约200人参加。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160106_fooc_predictions_africa_2016" target="bbc-mirror">记者来鸿：吐槽非洲—窘闻怪事连连看</a>
 </h2>
 <p>2016，政坛多奇葩，体坛有风云。反恐能见效吗？大象会灭绝吗？中国因素看点何在？真要喝杯茶嚼点烟，才能平平心定定神。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_nkorea_h-bomb_skorea_reax" target="bbc-mirror">朝鲜“无预警试爆” 韩方扬言提出制裁</a>
-</h2>
-<p>朝鲜当局6日中午透过中央电视台宣称，成功完成氢弹试爆。韩国总统朴槿惠紧急主持国家安保会议研议对策，外交部并批判朝方违反安理会决议，并预告将联合国际社会采取制裁措施。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
