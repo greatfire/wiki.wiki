@@ -69,7 +69,7 @@
 </h2>
 <p>台湾大选在即，对于首次投票的年轻人来说，他们关心的是什么，又会做出什么选择呢？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160106_corbyn_labour_reshuffle" target="bbc-mirror">英工党影子内阁改组 3名议员辞职抗议</a>
 </h2>
