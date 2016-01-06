@@ -57,7 +57,7 @@
 </h2>
 <p>德国科隆火车站除夕夜发生大规模性侵事件，约90名妇女向警方举报。总理默克尔对事件表示愤怒，要求将罪犯绳之以法。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_us_navy_china_russia" target="bbc-mirror">美国海军高级将领呼吁发展军力应对中俄</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>美国总统奥巴马宣布以行政措施加强管制枪械后，再发表评论，呼吁国会以常理来处理枪械安全问题，保障民众生命安全，不能再拖延。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160105_vid_bionic_eye" target="bbc-mirror">视频：英国医生为盲人成功植入仿生眼</a>
 </h2>
