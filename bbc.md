@@ -51,7 +51,7 @@
 </h2>
 <p>曾经是台湾“太阳花学运“领导人物之一的黄国昌，投身新北市立委选举，面对着从未有过的挑战。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160106_video_taiwan_firstime_voters" target="bbc-mirror">视频：台湾大选“首投族”的心声</a>
 </h2>
