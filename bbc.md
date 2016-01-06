@@ -21,7 +21,7 @@
 </h2>
 <p>平壤时间1月6日10:00（格林尼治标凖时间01:30；北京时间09:30），朝鲜最高领导人金正恩亲自下达命令，“成功的”进行了一次氢弹试验，邻国及欧美纷纷对此回应。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_nkorea_h-bomb_japan_reax" target="bbc-mirror">朝鲜核试验：日本强烈谴责　警戒核辐射污染</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>朝鲜发生里氏5.1级极浅层地震，平壤其后证实这是一次氢弹试验。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_nkorea_quake" target="bbc-mirror">朝鲜发生强烈地震　朝官方证实进行核试验</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>美国海军作战部部长理查森发表一份战略文件，形容俄罗斯和中国的尖端武器正在增加，而其中许多武器瞄准了美国的弱点。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_obama_us_gun_law" target="bbc-mirror">奥巴马称不能再找借口漠视枪械管制问题</a>
 </h2>
