@@ -63,7 +63,7 @@
 </h2>
 <p>虽然2016年1月16日选举的总体大环境对目前执政的国民党可以说是非常不利，但是国民党候选人的支持者也有话要说。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160106_coc_mistress" target="bbc-mirror">大家谈中国：“车载小三”是精神暴力</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>中国外交部在北京时间下午3点召开发布会对此作出回应。中国外交部发言人华春莹表示，北京事前并不知道朝鲜要进行氢弹测试，中方坚决反对朝方行动，并将与国际社会一道，推进朝鲜半岛无核化。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160106_fooc_predictions_africa_2016" target="bbc-mirror">记者来鸿：吐槽非洲—窘闻怪事连连看</a>
 </h2>
