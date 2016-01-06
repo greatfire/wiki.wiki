@@ -21,7 +21,7 @@
 </h2>
 <p>朝鲜当局6日中午透过中央电视台宣称，成功完成氢弹试爆。韩国总统朴槿惠紧急主持国家安保会议研议对策，外交部并批判朝方违反安理会决议，并预告将联合国际社会采取制裁措施。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_north_korea_bomb_reaction" target="bbc-mirror">朝鲜宣称氢弹试验“成功”　国际社会接连回应</a>
 </h2>
