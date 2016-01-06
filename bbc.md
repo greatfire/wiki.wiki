@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_us_saudi_relations" target="bbc-mirror">美前驻沙特大使：美国对沙特持续丧失影响力</a>
+</h2>
+<p>美国前驻沙特大使傅立民接受BBC中文网采访时说，这次美国没有在沙特和伊朗之间发生冲突时选边站，美国在这件事上更像中国了。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_migrants_life_jacket" target="bbc-mirror">土耳其警方查获逾千供移民使用伪劣救生衣</a>
 </h2>
 <p>BBC在伊斯坦布尔的记者说，一件正规的救生衣大约价值100英镑，但是许多移民花10英镑就可以买到一件不符合安全标准的伪劣产品。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_north_korea_h-bomb_china_reax" target="bbc-mirror">朝鲜核试：中国称事前不知情并“坚决反对”</a>
 </h2>
 <p>中国外交部在北京时间下午3点召开发布会对此作出回应。中国外交部发言人华春莹表示，北京事前并不知道朝鲜要进行氢弹测试，中方坚决反对朝方行动，并将与国际社会一道，推进朝鲜半岛无核化。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160106_fooc_predictions_africa_2016" target="bbc-mirror">记者来鸿：吐槽非洲—窘闻怪事连连看</a>
-</h2>
-<p>2016，政坛多奇葩，体坛有风云。反恐能见效吗？大象会灭绝吗？中国因素看点何在？真要喝杯茶嚼点烟，才能平平心定定神。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
