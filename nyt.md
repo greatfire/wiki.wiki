@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160106/tc06starwar/" target="nyt-mirror">《原力觉醒》：中国星战迷的新希望？</a>
+</h2>
+<p>《星球大战:原力觉醒》即将在中国大陆公映。在八九十年代才发展起来的中国星战迷依然小众。他们常用的词汇有“原力”、“绝地”，他们爱穿冲锋队铠甲玩cosplay。                Courtesy of 501st Legion Chinese Garrison                12月27日《原力觉醒》中国首映式上的星战迷。                                    Courtesy of Chen Tao                    星球大战中文网站长陈弢和一位冲锋队队员走在一起。                         ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160105/c05oregon/" target="nyt-mirror">美国反政府武装抗议者占领联邦大楼</a>
 </h2>
 <p>反政府抗议者希望通过占领引发全国性运动，迫使联邦政府放开对西部土地的控制。华盛顿的官员淡化局势，称司法部和其他机构采取观望态度，等待抗议者自动撤离。                Amanda Peacher/Oregon Public Broadcasting                周日，抗议者守卫着马卢尔国家野生动物保护区入口。                                    Jason Bean/Las Vegas Review-Journal, via Associated Press                    2014年，政府在与内华达州牧场...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160105/c05number/" target="nyt-mirror">日本获113号元素命名权，打破欧美科研垄断</a>
 </h2>
 <p>经过12年努力，日本理化研究所的科学家合成了113号化学元素，并获得为其命名的权利；可能被选中的拉丁名为"Japannuim"。元素周期表最下面一行将被填满。                Kyodo News, via Associated Press                日本理化学研究所的森田浩介带领的团队，有最充分的理由宣称是自己发现了周期表上的第113号元素。                自19世纪以来，欧洲和美国的发现垄断了对周期表中元素的命名。这一点在钫、锗、钪、钋、铕、锎、锫、镅等元素的拉丁名上颇为明显。但现在，亚洲的研究人员将首次在化学领域最基本的目录上增加一个条目...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160105/c05oregon/" target="nyt-mirror">美国俄勒冈州抗议者武装占领联邦大楼</a>
-</h2>
-<p>反政府抗议者希望通过占领引发全国性运动，迫使联邦政府放开对西部土地的控制。华盛顿的官员淡化局势，称司法部和其他机构采取观望态度，等待抗议者自动撤离。                Amanda Peacher/Oregon Public Broadcasting                周日，抗议者守卫着马卢尔国家野生动物保护区入口。                                    Jason Bean/Las Vegas Review-Journal, via Associated Press                    2014年，政府在与内华达州牧场...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
