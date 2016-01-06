@@ -45,7 +45,7 @@
 </h2>
 <p>朝鲜在领导人金正恩生日前夕宣告氢弹试爆成功，中国在同一天表态指责朝鲜核试验。这同50年前中国首次核试爆后的表态形成巨大反差。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160108_hangout_hongkong_two_systems" target="bbc-mirror">视频讨论预告：香港“一国两制”何去何从？</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>周二中国宣布生育两孩以内不需审批，由家庭自主安排，将以采登记制的“生育服务证”取代审批制的“准生证”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_live_north_korea_quake_nuclear" target="bbc-mirror">“朝鲜民众纷涌至广场收看政府播报”</a>
 </h2>
