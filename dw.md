@@ -160,7 +160,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HYKx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其岸边再现难民儿童尸体</a>
 </h2>
@@ -800,7 +800,7 @@ BMO资本市场公司（BMO Capital markets）的油气资产分析师由此认�
 继沙特之后，巴林也宣布与伊朗断绝外交关系，并责令伊朗外交人员在48小时内离境。阿联酋召见伊朗特使，宣布降低对伊朗的外交级别。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
