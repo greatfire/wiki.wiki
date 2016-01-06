@@ -27,7 +27,7 @@
 </h2>
 <p>英国政府星期五（19日）说，可以允许中国游客和商务旅行者用单一手续一并申请英国和欧洲国家的签证。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_un_nkorea_nuclear_test" target="bbc-mirror">朝鲜核试：安理会强烈谴责 将进一步施制裁</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>自步入2016年以来，在岸人民币兑美元汇率中间价已经连续3个交易日都出现下跌。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/01/160106_china_fog_economy" target="bbc-mirror">透视中国：雾霾问题折射经济增长转型迫切性</a>
 </h2>
