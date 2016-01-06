@@ -36,7 +36,7 @@
 <strong>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</strong></p>
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HZIC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：北京须让平壤的如意算盘落空</a>
 </h2>
@@ -70,7 +70,7 @@
 <em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HZ2R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜称氢弹试验成功  各国“炸开了锅”</a>
 </h2>
@@ -193,7 +193,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HZ7U?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">跨年夜过后的科隆</a>
 </h2>
@@ -265,7 +265,7 @@
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HZ5x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《查理周刊》遭袭一周年特刊封面引争议</a>
 </h2>
@@ -310,7 +310,7 @@
 《查理周刊》约20名编辑人员如今在一个秘密地点工作。他们表示，经历大规模的声援后，现在再度感到形单影只。其财政总监波托说："我们感到极度的孤独：没有人做我们所做的事情，捍卫共和价值和政教分离直到最后。没有人加入这一战斗，因为很危险，可能会死去。"</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HZ4V?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">乌干达：时尚潮流与中产阶级</a>
 </h2>
