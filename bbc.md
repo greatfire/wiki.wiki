@@ -21,7 +21,7 @@
 </h2>
 <p>美国前驻沙特大使傅立民接受BBC中文网采访时说，这次美国没有在沙特和伊朗之间发生冲突时选边站，美国在这件事上更像中国了。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_migrants_life_jacket" target="bbc-mirror">土耳其警方查获逾千供移民使用伪劣救生衣</a>
 </h2>
@@ -87,19 +87,19 @@
 </h2>
 <p>近年来，每当社会上出现“小三”事件，人们总习惯把矛头指向“小三”，其实，“小三”固然可恨，男方包养“小三”的行为更可恨。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_cologne_police" target="bbc-mirror">科隆性侵：德国内政部长批评警察不作为</a>
 </h2>
 <p>德国内政部长托马斯•德迈齐埃在科隆新年除夕女性受到群体性侵问题上强烈批评德国警察处理不当。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_north_korea_bomb_question" target="bbc-mirror">国际社会质疑朝鲜氢弹试验成功</a>
 </h2>
 <p>朝鲜官方周三宣布，已经成功进行了氢弹试验，但一些国家和专家都对此提出了质疑。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160106_press_review" target="bbc-mirror">英媒：中国在朝鲜核试问题上显得无力</a>
 </h2>
