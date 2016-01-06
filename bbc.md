@@ -99,7 +99,7 @@
 </h2>
 <p>朝鲜周三核试明显是氢弹，与之前试验的钚弹（plutonium）相比，破坏力更强。氢弹重量较轻，力量更强。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_china_two_child_new_policy" target="bbc-mirror">中国取消“准生证”审批制　放宽二孩登记政策</a>
 </h2>
@@ -117,25 +117,25 @@
 </h2>
 <p>平壤时间正午（格林尼治标准时间03:30；北京时间11:30），朝鲜中央电视台证实，该国当天早上进行了一次“成功的”氢弹试验。此前美国地质调查局、韩国气象厅和中国地震台网分别测得朝鲜发生了一次强烈地震。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_nkorea_quake" target="bbc-mirror">朝鲜发生强烈地震　震源深度为0公里</a>
 </h2>
 <p>美国地质调查局、韩国气象厅和中国地震台网分别测得朝鲜发生了一次强烈地震，震源深度为0公里，且有可能是人为。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_nkorea_quake" target="bbc-mirror">朝鲜发生强烈地震　韩国称核试可能性大</a>
 </h2>
 <p>美国地质调查局、韩国气象厅和中国地震台网分别测得朝鲜发生了一次强烈地震，中国方面称“震源深度为0公里”，韩国气象厅基本断定朝鲜地震系人造。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_nkorea_quake" target="bbc-mirror">朝鲜宣称第一颗氢弹试验“成功”</a>
 </h2>
 <p>平壤时间正午（格林尼治标准时间03:30；北京时间11:30），朝鲜中央电视台证实，该国当天早上进行了一次“成功的”氢弹试验。朝鲜央视报道指出，最终的试爆命令是由朝鲜最高领导人金正恩亲自下达。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
