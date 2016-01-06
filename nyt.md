@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160106/t06stress/" target="nyt-mirror">监测压力大小的可穿戴设备靠谱吗？</a>
+</h2>
+<p>一些新设备号称可以像健身跟踪设备监测步伐和运动那样监测压力的体征，比如皮肤排汗、呼吸模式和心率的变化等等，帮助人们了解自己的压力水平。但它们真的可靠吗？                Charlie Mahoney for The New York Times                麻省理工学院媒体实验室的教授罗莎琳德·皮卡德博士说，大多数自称可以追踪或减少压力的应用程序和设备都缺乏科学严谨性。                研究早已证明压力对人有害，但很多人都对自己身受的压力一无所觉。近期上市的一些新设备号称可以像健身跟踪设备监测步伐和运动那样监测压力的体征。这些小玩意可以追踪人在受...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160106/c06abeles/" target="nyt-mirror">“望子成龙”让我们的孩子病了吗？</a>
 </h2>
 <p>人们对教育的期望已经失控。对成功的追求不仅没有促使孩子茁壮成长，反而损害了他们的健康，破坏了他们的潜力。现代教育让他们患病了。                Lale Westvind                                圣路易斯大学医学院(St. Louis University School of Medicine)儿科医生和教授斯图尔特·斯莱文(Stuart Slavin)，对压力的影响有所研究。在发现他的医学院学生中，焦虑和抑郁占有惊人比率之后，斯莱文博士和他的同事们重新制定了课程大纲：对入门课程实施及格、不及格的分级，每隔一周放半天假，并建立学习小组以加强学...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160105/t05gates/" target="nyt-mirror">比尔·盖茨如何选出他的年度最佳书籍清单</a>
 </h2>
 <p>比尔·盖茨每年大约读50本书，并在自己的博客写书评，因而成了出版界一股新力量。在这篇专访中，他谈到自己对阅读的爱好，如何选择书籍，以及巴菲特推荐他读了什么书。                    Scott Olson/Getty Images                    比尔·盖茨每年要读大约50本书。                    微软公司的联合创始人比尔·盖茨(Bill Gates)因为在自己的博客Gates Notes上发表书评，成了出版届一股新力量。盖茨先生说自己每年大约读50本书，他在这里谈了自己对阅读的爱好，如何选择书籍，沃伦·巴菲特(Warren Buffe...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160105/t05buenos-aires-hours/" target="nyt-mirror">36小时玩转布宜诺斯艾利斯</a>
-</h2>
-<p>不管政治局势如何堪比肥皂剧，通胀如何夸张，阿根廷的首都布宜诺斯艾利斯永远不会丧失自己的魅力。市内不断涌现的新餐厅和新艺术空间，就是它拥有的无尽创造力的最佳证明。                Horacio Paone for The New York Times                布宜诺斯艾利斯拉丁美洲艺术博物馆(Malba Museum)内的雕像，费德里科·佩拉尔塔·拉莫斯(Federico Peralta Ramos)的《我们这些局外人》(We, the Outsiders)。                                    Horacio Paone ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
