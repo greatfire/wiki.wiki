@@ -21,7 +21,7 @@
 </h2>
 <p>朝鲜宣布成功进行氢弹试验，联合国安理会举行紧急会议，会后发表声明，表示同意对朝鲜采取进一步的制裁措施。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_background_h_bomb" target="bbc-mirror">新闻背景：氢弹和原子弹有什么不同</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>曾经是台湾“太阳花学运“领导人物之一的黄国昌，投身新北市立委选举，面对着从未有过的挑战。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160106_video_taiwan_firstime_voters" target="bbc-mirror">视频：台湾大选“首投族”的心声</a>
 </h2>
