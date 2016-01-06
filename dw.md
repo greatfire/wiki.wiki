@@ -17,6 +17,56 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HZ2R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜称氢弹试验成功  各国快速反应</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据朝鲜媒体周三（1月6日）报道，该国于当天上午首次成功进行了一次氢弹试验。平壤表示，朝鲜由此升级成为拥有氢弹的核大国。这是朝鲜进行的第四次核试验。</p>
+<p>
+朝鲜还称核试是主权国家进行安全防卫的自卫权力，如果外部敌对势力不侵入朝鲜，朝鲜不会使用核武器，在任何情况下都不会转让自己的核技术。</p>
+<p>
+据联合国官员透露，联合国安理会将就此召开紧急会议。</p>
+<p>
+<b>新华社：半岛生乱，对谁都没有好处</b></p>
+<p>
+新华社对此发布国际时评称《快评：朝鲜氢弹试验与无核化目标背道而驰》。文章指出："半岛生乱，对谁都没有好处。任何扰乱东北亚和平稳定大局的想法和做法都是不可取的，也是不明智的。"</p>
+<p>
+文章还称，对于朝鲜氢弹试验，各方应保持克制，避免矛盾激化；朝鲜半岛无核化符合有关各方根本利益，有利于维护本地区乃至世界和平稳定，有关各方应摒弃对抗思维，尽早回到对话解决争端的轨道上来。</p>
+<p>
+<b>日韩分别召开紧急会议</b></p>
+<p>
+朝鲜方面的消息公布不久，韩国和日本分别召开了紧急国家安全会议。</p>
+<p>
+韩国总统朴槿惠在韩国国家安全委员会(NSC) 紧急会议上将朝鲜的氢弹试验称作"巨大挑衅"。她说："这一试验是对我们国家和我们未来的巨大挑衅，……同时也是对国际安全和稳定的强大挑战。" 朴槿惠呼吁对平壤采取更加严厉的制裁。</p>
+<p>
+日本首相安倍晋三表示，朝鲜的举动明显违反联合国安理会决议，是对国际社会反对核扩散做出努力的巨大挑战。安倍强调，朝鲜核试验严重威胁日本安全，日本绝不会容忍朝鲜的核试验。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18962603/18962509" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18962509_401,00.jpg" alt="Nordkorea Atomtestgelände Punggye-ri " title="朝鲜丰溪里核设施附近周三发生地震"></a>
+<p>朝鲜丰溪里核设施附近周三发生地震</p>
+</div> <p>
+<b>美英法表态</b></p>
+<p>
+美国白宫称尚不能确认朝鲜实施了氢弹试验，但美国将继续密切关注朝鲜的局势。白宫国家安全委员会发言人普莱斯（Ned Price）表示："我们谴责这种违反联合国安理会决议的行为。他呼吁朝鲜遵守其国际义务和承诺，并称美国将继续捍卫美国在该地区盟友的利益，将针对朝鲜任何的挑衅予以适当的回应。</p>
+<p>
+正在访华的英国外交大臣哈蒙德（Philip Hammond）在社交媒体推特上发布声明称："如果朝鲜氢弹试验的报导属实，这严重违反联合国安理会决议，我对这样的挑衅行为毫无保留地予以谴责。"</p>
+<p>
+法国总统奥朗德办公室在一份声明中对朝鲜报道的氢弹试验表示谴责，并呼吁国际社会对此采取强烈的回应。声明指出，无法接受这一严重违反联合国安理会决议的行为。</p>
+<p>
+<b>中朝边境的市民被疏散</b></p>
+<p>
+央视新闻的官方认证微博帐号称，周三上午，位于中朝边界的延吉、珲春、长白县等地均有明显震感。延吉市民反映，当时桌椅摇晃持续几秒，有单位对室内人员进行了疏散。一高中操场地面出现裂纹，学生全部疏散，考试中断。</p>
+<p>
+当地时间上午9时30分01秒，中国地震台网监测到朝鲜发生一次震级为4.9级、震源深度0公里的地震。并注明"疑爆"。发震地点位于北纬41.30°、东经129.10°。这个地方是朝鲜咸镜北道吉州郡丰溪里（Punggye-ri）核试验场所在地。朝鲜于2006年、2009年和2013年在丰溪里先后进行了三次核试验。</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HZ27?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国可能延长大股东减持禁令</a>
 </h2>
 <p>
@@ -38,7 +88,7 @@
 
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HYyX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">FIFA道德委员会建议对瓦尔克“禁足”9年</a>
 </h2>
@@ -729,59 +779,6 @@ rechts
 文章作者最后指出，"和过去一样，中国人偏爱选择在一些重大节假日结婚...例如，'五一'或'十一'，或者根据阴历选择黄道吉日...而在一些酒店2016年的所谓'大日子'已早早预订一空。"</p>
 <p>
 [摘编自其它媒体，不代表德国之声观点]</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HXld?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">沙特伊朗相争 石油价格上涨</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周一早盘美国西得克萨斯中间基原油(West Texas Intermediate/WTI)的2月期货价格上涨2%，达到每桶37.81美元。北海布伦特原油的2月期货价格也上涨2.44%，达到每桶38.19美元。<br>
-新加坡IG Marktes的市场战略分析员贝尔纳德·奥（Bernard Aw）表示，沙特阿拉伯周日决定驱逐伊朗外交官及关闭伊朗驻利雅得使馆的决定导致本轮石油价格上涨。<br>
-“新年伊始，石油价格出现回升，这是亚洲市场对于中东地缘政治紧张态势可能影响石油供给所作出的反应，” 贝尔纳德·奥他对法新社如此表示。<br>
-在利雅得政府决定驱逐伊朗外交官之前一天，伊朗示威者冲击沙特驻德黑兰大使馆，以抗议沙特政府处决什叶派教长尼姆尔。伊朗最高宗教领袖哈梅内伊警告沙特很快将为此付出代价。由于担心本已动荡不安的中东地区局势进一步激化，美国已经迫切呼吁该地区各国领导人尽力缓解紧张气氛。<br></p>
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="18957389">
-<div class="mediaItem" data-media-id="18957389">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2016/bchi160104_001_protestesaudi_01f_sd"><input type="hidden" name="file_duration" value="147"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="沙特大规模处决反对派 引发伊朗激烈抗议"><input type="hidden" name="media_id" value="18957389"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2016/bchi160104_001_protestesaudi_01f.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">	02:27
-</span>
-</div>
-
-</div>
-<div class="teaserContentWrap information">
-<h2>沙特大规模处决反对派 引发伊朗激烈抗议</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div>
-<p>不过，尽管石油价格出现反弹，分析家依然认为全球石油供过于求的基本面没有改变，长期内石油价格依然将受到这一因素的影响。<br>
-“除非我们能观察到这两个国家以及其他石油生产国的产显著减少，否则供过于求的问题将依然存在，这意味着石油价格将在长期内依然面临压力。”<br>
-安永咨询公司（EY）的石油问题专家古普塔（Sanjeev Gupta）则对法新社表嫂，“持续的负面消息会导致价格上涨，但目前的供给过剩局面将会遏制任何价格猛增的可能。”<br>
-沙特阿拉伯是石油输出国组织“欧佩克”（OPEC）成员中最大的石油生产国。去年12月，尽管石油价格持续下跌，但该国拒绝减产。另一个“欧佩克”重要成员国伊朗则刚刚从西方因为该国核计划而施加的制裁措施中稍稍解脱，目前正加紧开采石油。<br><strong>石油业前景惨淡</strong><br>
-目前原油价格处于11年最低点，世界最大的石油和天然气生产商正面临数十年来最为漫长的投资收缩期。2016年，各大油气厂商已经宣布将减少开支、出售资产、裁员以及拖迟建设项目。<br>
-根据奥斯陆Rystad Energy咨询公司的数字，2016年全球石油和天然气投资将陷入六年以来的最低谷，总额为5220亿美元，比2015年的5950亿美元大幅减少22%。<br>
-“这将是1986年石油价格滑坡之后，我们首次迎来连续两年投资萎缩的情况，” Rystad Energy公司油气市场副总裁图恩豪根（Bjoernar Tonhaugen）对路透社表示。<br>
-在2010年至2015年原油价格经历快速上涨，每桶价格超过100美元，而现在各家企业预计将集中精力于利润率最高的一些经营活动中。<br>
-BMO资本市场公司（BMO Capital markets）的油气资产分析师由此认为，在可预见的未来一段时间内，石油生产和开采将不会出现实质性的增长。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
