@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_taiwan_china_longyingtai" target="bbc-mirror">台湾著名作家龙应台在北京与读者互动</a>
+</h2>
+<p>台湾著名作家龙应台在北京主持了题为《倾听一个人的记忆》的演讲，吸引到了大约200人参加。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160106_uk_china_visa" target="bbc-mirror">中英两国互为对方国民颁发2年多次签证</a>
 </h2>
 <p>英国政府星期五（19日）说，可以允许中国游客和商务旅行者用单一手续一并申请英国和欧洲国家的签证。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>周三（6日），英国各大报章的网站均以朝鲜宣称成功进行了一次氢弹试验作为头条新闻。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_korea_hydrogen_china" target="bbc-mirror">新闻背景：对于拥核 中朝曾有相似立场？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_nkorea_h-bomb_skorea_reax" target="bbc-mirror">朝鲜“无预警试爆” 韩方扬言提出制裁</a>
 </h2>
 <p>朝鲜当局6日中午透过中央电视台宣称，成功完成氢弹试爆。韩国总统朴槿惠紧急主持国家安保会议研议对策，外交部并批判朝方违反安理会决议，并预告将联合国际社会采取制裁措施。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_china_nkorea_test_social_media" target="bbc-mirror">朝鲜声称氢弹试爆成功  中国网民反应不一</a>
-</h2>
-<p>朝鲜称周三早上进行氢弹试爆成功，哄动国际，亦在中国社交媒体上引起不少讨论，意见纷纭。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
