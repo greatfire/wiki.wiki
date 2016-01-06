@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160106_coc_mistress" target="bbc-mirror">大家谈中国：“车载小三”是精神暴力</a>
+</h2>
+<p>近年来，每当社会上出现“小三”事件，人们总习惯把矛头指向“小三”，其实，“小三”固然可恨，男方包养“小三”的行为更可恨。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_cologne_police" target="bbc-mirror">科隆性侵：德国内政部长批评警察不作为</a>
 </h2>
 <p>德国内政部长托马斯•德迈齐埃在科隆新年除夕女性受到群体性侵问题上强烈批评德国警察处理不当。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>朝鲜周三（1月6日）中午宣布成功实施了氢弹核试验后，日本首相官邸下午向BBC中文网记者发送了《内阁总理大臣声明》，日本对朝鲜核试表示“强烈抗议、绝不容忍”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_ana_nkorea_h-bomb" target="bbc-mirror">BBC记者分析：朝鲜氢弹试验破坏力更强</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_nkorea_quake" target="bbc-mirror">朝鲜发生强烈地震　朝官方证实进行核试验</a>
 </h2>
 <p>平壤时间正午（格林尼治标准时间03:30；北京时间11:30），朝鲜中央电视台证实，该国当天早上进行了一次“成功的”氢弹试验。此前美国地质调查局、韩国气象厅和中国地震台网分别测得朝鲜发生了一次强烈地震。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_nkorea_quake" target="bbc-mirror">朝鲜发生强烈地震　震源深度为0公里</a>
-</h2>
-<p>美国地质调查局、韩国气象厅和中国地震台网分别测得朝鲜发生了一次强烈地震，震源深度为0公里，且有可能是人为。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
