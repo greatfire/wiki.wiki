@@ -21,7 +21,7 @@
 </h2>
 <p>雾霾问题上升为中国政府、民众、媒体等多方面关注的一个焦点。治理雾霾减少排放成为中国保持可持续性经济增长的迫切需求。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160106_fooc_predictions_africa_2016" target="bbc-mirror">记者来鸿：吐槽非洲—窘闻怪事连连看</a>
 </h2>
