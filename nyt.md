@@ -128,13 +128,13 @@
 </h2>
 <p>比尔·盖茨每年大约读50本书，并在自己的博客写书评，因而成了出版界一股新力量。在这篇专访中，他谈到自己对阅读的爱好，如何选择书籍，以及巴菲特推荐他读了什么书。                    Scott Olson/Getty Images                    比尔·盖茨每年要读大约50本书。                    微软公司的联合创始人比尔·盖茨(Bill Gates)因为在自己的博客Gates Notes上发表书评，成了出版届一股新力量。盖茨先生说自己每年大约读50本书，他在这里谈了自己对阅读的爱好，如何选择书籍，沃伦·巴菲特(Warren Buffe...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160105/t05buenos-aires-hours/" target="nyt-mirror">36小时玩转布宜诺斯艾利斯</a>
 </h2>
 <p>不管政治局势如何堪比肥皂剧，通胀如何夸张，阿根廷的首都布宜诺斯艾利斯永远不会丧失自己的魅力。市内不断涌现的新餐厅和新艺术空间，就是它拥有的无尽创造力的最佳证明。                Horacio Paone for The New York Times                布宜诺斯艾利斯拉丁美洲艺术博物馆(Malba Museum)内的雕像，费德里科·佩拉尔塔·拉莫斯(Federico Peralta Ramos)的《我们这些局外人》(We, the Outsiders)。                                    Horacio Paone ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/sports/20160105/c05soccer/" target="nyt-mirror">只当老板不出钱？中国富商购荷甲球队惹争议</a>
 </h2>
