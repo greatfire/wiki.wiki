@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_taiwan_students_protest_huang" target="bbc-mirror">特写：参选立委的台湾学运人物——黄国昌</a>
+</h2>
+<p>曾经是台湾“太阳花学运“领导人物之一的黄国昌，投身新北市立委选举，面对着从未有过的挑战。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160106_video_taiwan_firstime_voters" target="bbc-mirror">视频：台湾大选“首投族”的心声</a>
+</h2>
+<p>台湾大选在即，对于首次投票的年轻人来说，他们关心的是什么，又会做出什么选择呢？</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_taiwan_election_diehard" target="bbc-mirror">台湾大选：国民党“死忠部队”的心声</a>
 </h2>
 <p>虽然2016年1月16日选举的总体大环境对目前执政的国民党可以说是非常不利，但是国民党候选人的支持者也有话要说。</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>朝鲜官方周三宣布，已经成功进行了氢弹试验，但一些国家和专家都对此提出了质疑。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160106_press_review" target="bbc-mirror">英媒：中国在朝鲜核试问题上显得无力</a>
 </h2>
@@ -120,18 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_live_north_korea_quake_nuclear" target="bbc-mirror">“朝鲜民众纷涌至广场收看政府播报”</a>
-</h2>
-<p>朝鲜发生里氏5.1级极浅层地震，平壤其后证实这是一次氢弹试验。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_live_north_korea_quake_nuclear" target="bbc-mirror">滚动播报：“朝鲜民众纷涌至广场收看政府播报”</a>
-</h2>
-<p>朝鲜发生里氏5.1级极浅层地震，平壤其后证实这是一次氢弹试验。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_live_north_korea_quake_nuclear" target="bbc-mirror">滚动播报：朝鲜进行第四次核试验</a>
 </h2>
 <p>朝鲜发生里氏5.1级极浅层地震，平壤其后证实这是一次氢弹试验。</p>
 <p>
