@@ -75,7 +75,7 @@
 </h2>
 <p>德国科隆火车站除夕夜发生大规模性侵事件，约90名妇女向警方举报。总理默克尔对事件表示愤怒，要求将罪犯绳之以法。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160105_us_navy_china_russia" target="bbc-mirror">美国海军高级将领呼吁发展军力应对中俄</a>
 </h2>

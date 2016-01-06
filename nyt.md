@@ -50,13 +50,19 @@
 </h2>
 <p>日本与韩国各自出于战略务实的考虑，就慰安妇问题达成协议。这个历史突破是在美国的介入与持续施压下实现的，也可以放在美日韩同盟的背景下解读。中国对此做何感想？                Eugene Hoshiko/Associated Press                12月29日，人们在日本首相安倍晋三位于东京的官邸外举行抗议活动，反对日本和韩国为解决朝鲜半岛“慰安妇”问题而签署的协议。                自从2014年4月起建立局长级（相等于中国的司长级）谈判机制以来，日韩两国政府经过12轮局长会议和8次外长会谈的艰难谈判，上周，日韩外长在首尔的会谈中共同宣布日韩两国...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160106/c06db-legendary/" target="nyt-mirror">王健林进军好莱坞，万达拟收购美国传奇影业</a>
 </h2>
 <p>制作过《环太平洋》等大片的传奇影业估价约为40亿美元，万达或购其过半股权。与中共高层关系密切的王健林将涉足美国娱乐产业的核心，并与阿里巴巴等对手展开竞争。                Kerry Hayes/Warner Bros. Pictures, via Associated Press                《环太平洋》是传奇影业的热门影片之一，2013年在中国收获了1.12亿美元票房。                洛杉矶——中国综合性大企业大连万达集团已买下了运营多银幕影院的AMC电影公司，如今，万达正准备购买好莱坞一家制作大片风格电影的制片公司的多数股权，这将让万达在美...</p>
 <p>
 	<small> ============== 9小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160106/cc06bits-longer-tweets/" target="nyt-mirror">Twitter尝试突破140字（英文）</a>
+</h2>
+<p>Twitter固守它那著名的140字发帖长度限制几乎10年了。如今，它终于开始考虑突破。备选方案可能允许发1万字长文。（中文网欢迎读者试译本文。）                Richard Drew/Associated Press                推特首席执行官杰克·多西向员工表明，就重新设计产品而言，没有任何固有的特征是神圣不可改变的。                摘要：Twitter固守它那著名的140字发文长度限制几乎10年了。现在它终于开始考虑突破。据两名熟悉该公司业务的人士称，Twitter正在试验取消140字的字符限制，或将限制增至1万或者5000字符。For...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160106/c06death/" target="nyt-mirror">全球死刑判决增加，中国最多</a>
 </h2>
@@ -137,12 +143,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160105/c05chinazhao/" target="nyt-mirror">“赵家人”：中共权贵阶层的新称号</a>
-</h2>
-<p>《阿Q正传》里的”赵家人”如今成了流行语。在言论被严密审查的中国，人们开始用这个词暗指中共权贵。在红二代基本垄断政经资源的社会，天下归根到底是“赵家人”的。                Kim Kyung-Hoon/Reuters                鲁迅是中国20世纪初最受人尊敬的作家之一。出自他笔下的一个说法，最近在网络评论中被用来指代中国有钱有势的阶层。                                    EYEPRESS NEWS, via Agence France-Presse                    鲁迅画像。鲁迅对革命爆发前中国社会秩...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160105/c05chinazhao/" target="nyt-mirror">“赵家人”：中共权贵阶层有了新称号</a>
 </h2>
 <p>《阿Q正传》里的”赵家人”如今成了流行语。在言论被严密审查的中国，人们开始用这个词暗指中共权贵。在红二代基本垄断政经资源的社会，天下归根到底是“赵家人”的。                Kim Kyung-Hoon/Reuters                鲁迅是中国20世纪初最受人尊敬的作家之一。出自他笔下的一个说法，最近在网络评论中被用来指代中国有钱有势的阶层。                                    EYEPRESS NEWS, via Agence France-Presse                    鲁迅画像。鲁迅对革命爆发前中国社会秩...</p>
 <p>
