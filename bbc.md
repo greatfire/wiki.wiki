@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_biden_president_running" target="bbc-mirror">美国副总统拜登懊悔自己没参加总统竞选</a>
+</h2>
+<p>美国副总统拜登说，他对自己没有参加2016年总统竞选而感到懊悔，但他同时表示这对他和他的家庭是一个正确的决定。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_us_navy_china_sea" target="bbc-mirror">南海争议发酵 美共和党议员吁加强海军</a>
+</h2>
+<p>美国共和党重量级议员表示，南海紧张局势凸显美国保持强大海军的必要性，以起到威慑作用。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160107_uk_hungary_migrants" target="bbc-mirror">匈总理称匈牙利人在英国就业不应受歧视</a>
 </h2>
 <p>匈牙利总理欧尔班在布达佩斯对到访的英国首相卡梅伦说，匈牙利人有权在欧盟内部的任何地方就业，在英国工作的匈牙利人不是寄生虫。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>德国科隆发生大批女性遭性侵事件后，当地的一位母亲跟BBC谈到了她的所思所想。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160107_uk_china_new_visa" target="bbc-mirror">英对华推出两年多次往返签证 如何解读？</a>
 </h2>
@@ -39,13 +51,13 @@
 </h2>
 <p>周四中国深证成指与沪指双双低开，开盘15分钟内，沪深300跌至5%，触发熔断机制。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160107_china_stocks_circuit_breaker" target="bbc-mirror">上交所：1月8日起暂停实施指数熔断机制</a>
 </h2>
 <p>与此同时有消息说，深交所和中金所也决定于1月8日起暂停实施指数熔断。不过上述消息未能得到官方证实。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_korea_broadcasting" target="bbc-mirror">朝鲜宣布核试爆后 韩国要恢复宣传广播</a>
 </h2>
@@ -99,7 +111,7 @@
 </h2>
 <p>德国高级官员说，科隆妇女遇到大规模性侵事件后德国警察要检讨他们的应付策略，警察必须要确保类似事件不能重演。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160107_coc_nkorea_hbomb_and_china" target="bbc-mirror">大家谈中国：朝鲜核爆对中国影响并不止吉林地震</a>
 </h2>
@@ -117,23 +129,11 @@
 </h2>
 <p>台湾和美国隔了个太平洋，但是美国的猪却有可能影响这次的台湾大选和立法委员选举的结果。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160107_china_province_annual_sessions" target="bbc-mirror">中国省级地方两会进入开幕期</a>
 </h2>
 <p>中国省级地方两会进入开幕期，“十三五计划”的地方发展计划、地方如何制定国内生产总值（GDP）、“全面二孩”的地方配套政策都是今年度地方两会的重点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160107_china_land_test_flights_reax" target="bbc-mirror">中国征用民航机完成永暑礁机场试飞引发关注</a>
-</h2>
-<p>中国政府周三征用民航机完成南海永暑礁新建机场试飞，继上周六首次试飞致越南、菲律宾等国抗议后，再次引起关注。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_viewpoint_nkorea_bomb_china_relations" target="bbc-mirror">观点：朝鲜核爆给中国制造外交新难题</a>
-</h2>
-<p>朝鲜氢弹试爆发生和朝鲜官方宣言后，作为朝鲜的条约盟国及朝核六方会谈的东道主，中国外交部几小时后举行了记者会，仔细观察本次记者会中方宣示的政策立场，与前三次有微妙差别。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
