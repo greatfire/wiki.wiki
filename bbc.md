@@ -27,7 +27,7 @@
 </h2>
 <p>中国省级地方两会进入开幕期，“十三五计划”的地方发展计划、地方如何制定国内生产总值（GDP）、“全面二孩”的地方配套政策都是今年度地方两会的重点。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160107_china_land_test_flights_reax" target="bbc-mirror">中国征用民航机完成永暑礁机场试飞引发关注</a>
 </h2>

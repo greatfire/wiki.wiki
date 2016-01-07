@@ -70,6 +70,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160107/c07hebdo/" target="nyt-mirror">《查理周报》发特刊纪念遇袭一周年</a>
+</h2>
+<p>特刊刊登了袭击中遇害的插画家的作品，封面是一个神的大胡子形象，挂着突击步枪，穿着有血迹的长袍，标题是“一年后：刺客仍然在逃”。共有17人在去年的袭击中遇难。                Charles Platiau/Reuters                一年前，巴黎东部一家犹太洁食超市遇袭。周三，民众向当时的受害者表达缅怀之情。                                    Benoit Tessier/Reuters                    法国总统弗朗索瓦·奥朗德（中）周二在巴黎与遇害警察艾哈迈德·迈拉贝特的家人会面。一年前，迈拉贝特在《查...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20150611/tc11poledancer/" target="nyt-mirror">倒挂钢管看中国：一名华裔留学生的另类教育</a>
 </h2>
 <p>钢管舞于我，代表了性感表达的艺术和女性力量，但我很清楚大多数看钢管舞的观众不这样想。我决定上舞台倒挂钢管，因为来中国做交换生就是要尝试在美国做不了的东西。                 Courtesy of 林嘉燕                 作者在“小野猫”钢管舞学校的排练室中练习新技巧。                                    Courtesy of 林嘉燕                     2014年4月，作者首次在伯克利大学工作室内进行表演，现场有乐队伴奏，作者的朋友和其他舞者在一旁观看。                           ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160106/c06korea2/" target="nyt-mirror">朝鲜氢弹试验深化半岛核危机，中美面临挑战</a>
 </h2>
 <p>朝鲜东北部沿海地区今晨发生5.1级地震，随后朝鲜宣布成功引爆氢弹，半岛局势或升级。伊核协议后美国再度面临核挑战，中国遏制金正恩的努力也遭遇失败。                Lee Jin-Man/Associated Press                周三，一个屏幕显示在朝鲜核试验场附近发生了地震活动。朝鲜宣布该国引爆了第一颗氢弹。                                    Kyodo News, via Associated Press                    周三，日本国防部长中谷元（图中）在朝鲜核试验场附近发生地震活动的报告公布后，前...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160106/tc06starwar/" target="nyt-mirror">《原力觉醒》：中国星战迷的新希望？</a>
-</h2>
-<p>《星球大战:原力觉醒》即将在中国大陆公映。在八九十年代才发展起来的中国星战迷依然小众。他们常用的词汇有“原力”、“绝地”，他们爱穿冲锋队铠甲玩cosplay。                Courtesy of 501st Legion Chinese Garrison                12月27日《原力觉醒》中国首映式上的星战迷。                                    Courtesy of Chen Tao                    星球大战中文网站长陈弢和一位冲锋队队员走在一起。                         ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
