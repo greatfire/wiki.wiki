@@ -56,7 +56,13 @@
 </h2>
 <p>德里尝试私家车单双号限行，措施进入第四天，中心城区车辆稀少，猴子漫步。印度富人阶层很不适应，抱怨生活方式被强行改变。限行对空气质量的影响也待观察。                Tsering Topgyal/Associated Press                周一上午，德里笼罩在雾霾中。为了抗击污染，德里在进行为期两周的车辆限行尝试，周一进入到第四天。                                    Tsering Topgyal/Associated Press                    新德里一处拥挤的地铁站。为了抗击污染，德里在进行为期两周...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/real-estate/20160107/t07okura/" target="nyt-mirror">无人不爱的东京大仓酒店，如何说再见？</a>
+</h2>
+<p>大仓酒店融合了日本传统元素和西方现代派风格，被很多人视为东京战后最伟大的建筑财富。拆除重建引发了许多外国人，尤其是设计师的抗议，人们担忧东京正在失去多层次性。                Jeremie Souteyrat for The New York Times                东京大仓酒店陈旧的主楼已经被拆除。新的主楼将于2019年启用。                                    Top, Jeremie Souteyrat for The New York Times; bottom, Taniguchi and Associates   ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160107/t07tmag-sign-t/" target="nyt-mirror">旅行中追求“真实”，有意义吗？</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160106/c06chinasoft/" target="nyt-mirror">微软在中国面临新一轮反垄断调查</a>
 </h2>
 <p>微软在中国的麻烦始于2014年停止更新XP系统之时。同年7月，微软被中国反垄断官员调查。本周二，工商总局宣称微软存在“重大问题”。                Ng Han Guan/Associated Press                2014年，微软在北京的办公室。工商总局对该公司启动新调查的决定，是2014年西方大型科技公司遭受反垄断调查的延伸。                香港——本周二，中国一家监管部门表示，它将开启新的针对微软(Microsoft)的反垄断调查，内容涉及早期调查中政府获取的电子数据。中国是世界上最大的科技和消费市场之一。尽管微软近来采取了一些行动，想改...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160106/t06stress/" target="nyt-mirror">监测压力大小的可穿戴设备靠谱吗？</a>
-</h2>
-<p>一些新设备号称可以像健身跟踪设备监测步伐和运动那样监测压力的体征，比如皮肤排汗、呼吸模式和心率的变化等等，帮助人们了解自己的压力水平。但它们真的可靠吗？                Charlie Mahoney for The New York Times                麻省理工学院媒体实验室的教授罗莎琳德·皮卡德博士说，大多数自称可以追踪或减少压力的应用程序和设备都缺乏科学严谨性。                研究早已证明压力对人有害，但很多人都对自己身受的压力一无所觉。近期上市的一些新设备号称可以像健身跟踪设备监测步伐和运动那样监测压力的体征。这些小玩意可以追踪人在受...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
