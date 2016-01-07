@@ -123,7 +123,7 @@
 </h2>
 <p>朝鲜在1月6日实施核爆试验，并宣称成功试爆氢弹。韩国社会尚属平静，民众生活未受影响，但媒体纷纷大篇幅报导，7日早上出刊的各大报，纷纷以核试验作为评论重点。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160107_china_stock_market_closed" target="bbc-mirror">中国股市暴跌　本周第二度触发熔断提早收市</a>
 </h2>
