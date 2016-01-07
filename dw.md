@@ -36,7 +36,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HZts?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维和人员性侵少女 联合国管不住自己的兵</a>
 </h2>
@@ -479,7 +479,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HZXW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国股市再暴跌 证监会暂停熔断机制</a>
 </h2>
@@ -521,7 +521,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HZKG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：李波的失踪和北京的长手臂</a>
 </h2>
