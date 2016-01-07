@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_iran_saudi_yemen" target="bbc-mirror">德黑兰：沙特“蓄意”空袭伊朗驻也门使馆</a>
+</h2>
+<p>伊朗国家媒体引述外交部发言人称，驻也门大使馆内的数名工作人员在空袭中受伤。不过当地居民称伊朗大使馆并无损坏。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160107_osborne_china_challenge" target="bbc-mirror">英国财相：中国放缓挑战2016全球经济</a>
 </h2>
 <p>英国财政大臣奥斯本认为，中国经济放缓、中东紧张局势和大宗商品价格低迷将影响2016年的全球经济。他说，2016年英国经济“任务严峻”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_taiwan_china_longyingtai" target="bbc-mirror">台湾著名作家龙应台在北京与读者互动</a>
 </h2>
 <p>台湾著名作家龙应台在北京主持了题为《倾听一个人的记忆》的演讲，吸引到了大约200人参加。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160106_uk_china_visa" target="bbc-mirror">中英两国互为对方国民颁发2年多次签证</a>
-</h2>
-<p>英国政府星期五（19日）说，可以允许中国游客和商务旅行者用单一手续一并申请英国和欧洲国家的签证。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
