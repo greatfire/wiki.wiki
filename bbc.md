@@ -81,7 +81,7 @@
 </h2>
 <p>虽然2016年1月16日选举的总体大环境对目前执政的国民党可以说是非常不利，但是国民党候选人的支持者也有话要说。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160106_coc_mistress" target="bbc-mirror">大家谈中国：“车载小三”是精神暴力</a>
 </h2>
