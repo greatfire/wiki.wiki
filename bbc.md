@@ -21,7 +21,7 @@
 </h2>
 <p>中国股市本周第二度暴跌，做为指标的沪深300指数周四开盘一小时内二度触发熔断机制，跌幅超过7%，依相关规定，两市暂停交易直至收盘。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_nkorea_h-bomb_us" target="bbc-mirror">美专家指朝核爆势将导致美日韩加强军事合作</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>美国前驻沙特大使傅立民接受BBC中文网采访时说，这次美国没有在沙特和伊朗之间发生冲突时选边站，美国在这件事上更像中国了。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_migrants_life_jacket" target="bbc-mirror">土耳其警方查获逾千供移民使用伪劣救生衣</a>
 </h2>
