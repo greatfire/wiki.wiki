@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160107/c07iht-edchappatte/" target="nyt-mirror">两派穆斯林，我们支持谁（漫画）</a>
+</h2>
+<p>全球区域安全形势复杂、宗教派别冲突加剧。在不断变幻的地缘政治版图中，谁是敌？谁是友？这个老问题总是没有一个完美答案。                Patrick Chappatte                                “我们支持什叶派还是支持逊尼派？”相关文章:印尼穆斯林对ISIS教义宣战特朗普反穆斯林言论在中国引起共鸣纽约时报中文网 国际纵览...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160106/c06delhi/" target="nyt-mirror">印度汽车尾号限行，街道清静了空气没见好</a>
 </h2>
 <p>德里尝试私家车单双号限行，措施进入第四天，中心城区车辆稀少，猴子漫步。印度富人阶层很不适应，抱怨生活方式被强行改变。限行对空气质量的影响也待观察。                Tsering Topgyal/Associated Press                周一上午，德里笼罩在雾霾中。为了抗击污染，德里在进行为期两周的车辆限行尝试，周一进入到第四天。                                    Tsering Topgyal/Associated Press                    新德里一处拥挤的地铁站。为了抗击污染，德里在进行为期两周...</p>
@@ -141,12 +147,6 @@
 <p>2014年至少有2466人被判处死刑，比2013年增加28%。 美国、伊拉克、沙特、伊朗都是死刑大国，中国执行死刑最多。目前仅有28个国家保留死刑。                Arash Khamooshi/Agence France-Presse — Getty Images                2014年，在死刑大国伊朗，该男子的生命在最后关头被赦免。国际特赦组织的资料显示，伊朗当年至少处死了289人。                                    Pat Sullivan/Associated Press                    200...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160105/c05markets/" target="nyt-mirror">中国股市开局不利，首次触发“熔断”</a>
-</h2>
-<p>中国股市开年大跌，第一天便触发了新设立的熔断机制。但其后股价继续狂跌。昨日亚洲和欧洲市场普遍下挫。伊朗沙特交恶的消息也给股市雪上加霜。                European Pressphoto Agency                周一北京，在一个股票经纪公司的投资者。上证指数周一下跌6.9%。                香港——中国投资者原本希望能在新一年摆脱去年的市场动荡，但在2016年的第一个交易日，整个亚洲和欧洲的股票市场都出现暴跌，再度引发旧有的担忧。中国制造业数据不够强劲，加上对人民币贬值的担忧，促使中国股票在周一大幅走低，在熔断机制生效的第一天就给这个新市场...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>

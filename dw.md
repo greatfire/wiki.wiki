@@ -264,7 +264,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HZIg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《查理周刊》遇袭一年：亲人已逝 伤痕永存</a>
 </h2>
@@ -272,7 +272,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HZII?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国称“伊斯兰国”失去大片控制范围</a>
 </h2>
