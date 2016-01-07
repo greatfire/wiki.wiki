@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160107_china_stocks_circuit_breaker" target="bbc-mirror">中国股市1月8日起暂停实施指数熔断机制</a>
+</h2>
+<p>周四中国深证成指与沪指双双低开，开盘15分钟内，沪深300跌至5%，触发熔断机制。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160107_china_stocks_circuit_breaker" target="bbc-mirror">上交所：1月8日起暂停实施指数熔断机制</a>
 </h2>
 <p>与此同时有消息说，深交所和中金所也决定于1月8日起暂停实施指数熔断。不过上述消息未能得到官方证实。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_california_emergency_methane_leak" target="bbc-mirror">洛杉矶天然气外泄 加州宣布进入紧急状态</a>
 </h2>
 <p>因为天然气持续从洛杉矶郊区的一个地下储气井外泄，美国加州州长杰瑞·布朗宣布洛杉矶进入紧急状态。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_nkorea_h-bomb_us" target="bbc-mirror">美专家指朝核爆势将导致美日韩加强军事合作</a>
-</h2>
-<p>朝鲜宣布成功进行氢弹试爆，但美国政府及学者普遍对朝鲜的说法表示质疑。美国智库专家周三（1月6日）对BBC中文网表示，作为回应，美国将加强与日本、韩国在东亚地区的军事防御合作。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
