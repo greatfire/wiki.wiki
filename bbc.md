@@ -21,7 +21,7 @@
 </h2>
 <p>与此同时有消息说，深交所和中金所也决定于1月8日起暂停实施指数熔断。不过上述消息未能得到官方证实。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_korea_broadcasting" target="bbc-mirror">朝鲜宣布核试爆后 韩国要恢复宣传广播</a>
 </h2>
