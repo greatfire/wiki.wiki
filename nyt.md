@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160107/t07tmag-sign-t/" target="nyt-mirror">旅行中追求“真实”，有意义吗？</a>
+</h2>
+<p>度假旅行，尤其是奢华旅行的核心实质在于，向游客献上非典型的体验。旅行企业渴望向我们展示非同寻常的、回家后再也看不到的景象，实际上那与当地人的日常生活也无限遥远。                Susan Meiselas/Magnum Photos                新几内亚的西巴布亚省，印尼游客站在达尼部落成员前合影。该部落保留了很多石器时代的装束和习俗，会向有幸观赏他们的游客收费。                                    Alison Wright/National Geographic/Getty Images                  ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160106/c06delhi/" target="nyt-mirror">印度汽车限行应对雾霾，精英阶层抱怨</a>
 </h2>
 <p>为应对不断恶化的空气污染，德里开始实行私家车单双号限行。但该政策的可执行性遭质疑，习惯了随时有司机待命的精英阶级更是竭力反对。环境专家称实际效果也可能有限。                Tsering Topgyal/Associated Press                周一上午，德里笼罩在雾霾中。为了抗击污染，德里在进行为期两周的车辆限行尝试，周一进入到第四天。                                    Tsering Topgyal/Associated Press                    新德里一处拥挤的地铁站。为了抗击污染，德里在进...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160106/t06stress/" target="nyt-mirror">监测压力大小的可穿戴设备靠谱吗？</a>
 </h2>
 <p>一些新设备号称可以像健身跟踪设备监测步伐和运动那样监测压力的体征，比如皮肤排汗、呼吸模式和心率的变化等等，帮助人们了解自己的压力水平。但它们真的可靠吗？                Charlie Mahoney for The New York Times                麻省理工学院媒体实验室的教授罗莎琳德·皮卡德博士说，大多数自称可以追踪或减少压力的应用程序和设备都缺乏科学严谨性。                研究早已证明压力对人有害，但很多人都对自己身受的压力一无所觉。近期上市的一些新设备号称可以像健身跟踪设备监测步伐和运动那样监测压力的体征。这些小玩意可以追踪人在受...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160106/c06abeles/" target="nyt-mirror">“望子成龙”让我们的孩子病了吗？</a>
-</h2>
-<p>人们对教育的期望已经失控。对成功的追求不仅没有促使孩子茁壮成长，反而损害了他们的健康，破坏了他们的潜力。现代教育让他们患病了。                Lale Westvind                                圣路易斯大学医学院(St. Louis University School of Medicine)儿科医生和教授斯图尔特·斯莱文(Stuart Slavin)，对压力的影响有所研究。在发现他的医学院学生中，焦虑和抑郁占有惊人比率之后，斯莱文博士和他的同事们重新制定了课程大纲：对入门课程实施及格、不及格的分级，每隔一周放半天假，并建立学习小组以加强学...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
