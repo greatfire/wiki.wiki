@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_cologne_sex_assault_incident_gch_letter" target="bbc-mirror">“这儿像战场”—— 来自科隆的一封信</a>
+</h2>
+<p>德国科隆发生大批女性遭性侵事件后，当地的一位母亲跟BBC谈到了她的所思所想。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160107_uk_china_new_visa" target="bbc-mirror">英对华推出两年多次往返签证 如何解读？</a>
 </h2>
 <p>英国将从本月11日起正式实施对华2年多次入境访问签证，签证费用为85英镑，与现行的6个月访客签证费用一致。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160107_china_stocks_circuit_breaker" target="bbc-mirror">中国股市1月8日起暂停实施指数熔断机制</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>朝鲜在1月6日实施核爆试验，并宣称成功试爆氢弹。韩国社会尚属平静，民众生活未受影响，但媒体纷纷大篇幅报导，7日早上出刊的各大报，纷纷以核试验作为评论重点。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160107_china_stock_market_closed" target="bbc-mirror">中国股市暴跌　本周第二度触发熔断提早收市</a>
-</h2>
-<p>中国股市本周第二度暴跌，做为指标的沪深300指数周四开盘一小时内二度触发熔断机制，跌幅超过7%，依相关规定，两市暂停交易直至收盘。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
