@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_us_nkorea_china_kerry" target="bbc-mirror">克里：中国对朝鲜的做法已经失败</a>
+</h2>
+<p>美国国务卿克里表示，中国对朝鲜采取的做法已经失败，现在与朝鲜打交道，不能再“一切照旧”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_biden_president_running" target="bbc-mirror">美国副总统拜登懊悔自己没参加总统竞选</a>
 </h2>
 <p>美国副总统拜登说，他对自己没有参加2016年总统竞选而感到懊悔，但他同时表示这对他和他的家庭是一个正确的决定。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>德国科隆发生大批女性遭性侵事件后，当地的一位母亲跟BBC谈到了她的所思所想。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160107_uk_china_new_visa" target="bbc-mirror">英对华推出两年多次往返签证 如何解读？</a>
 </h2>
@@ -51,13 +57,13 @@
 </h2>
 <p>周四中国深证成指与沪指双双低开，开盘15分钟内，沪深300跌至5%，触发熔断机制。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160107_china_stocks_circuit_breaker" target="bbc-mirror">上交所：1月8日起暂停实施指数熔断机制</a>
 </h2>
 <p>与此同时有消息说，深交所和中金所也决定于1月8日起暂停实施指数熔断。不过上述消息未能得到官方证实。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_korea_broadcasting" target="bbc-mirror">朝鲜宣布核试爆后 韩国要恢复宣传广播</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>德国高级官员说，科隆妇女遇到大规模性侵事件后德国警察要检讨他们的应付策略，警察必须要确保类似事件不能重演。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160107_coc_nkorea_hbomb_and_china" target="bbc-mirror">大家谈中国：朝鲜核爆对中国影响并不止吉林地震</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/01/160107_twletters_tw_election_us_pork" target="bbc-mirror">台湾来鸿：2016大选的美国猪肉大战</a>
 </h2>
 <p>台湾和美国隔了个太平洋，但是美国的猪却有可能影响这次的台湾大选和立法委员选举的结果。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160107_china_province_annual_sessions" target="bbc-mirror">中国省级地方两会进入开幕期</a>
-</h2>
-<p>中国省级地方两会进入开幕期，“十三五计划”的地方发展计划、地方如何制定国内生产总值（GDP）、“全面二孩”的地方配套政策都是今年度地方两会的重点。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
