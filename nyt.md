@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160107/c07db-markets/" target="nyt-mirror">中国股市再次熔断，A股收盘</a>
+</h2>
+<p>中国央行周四将人民币汇率下调至2011年以来的最低点，引发股市狂跌，触发熔断机制，导致停市。各股跌幅超过7%。这是本周第二天熔断机制被触发。香港——周四上午，中国央行将人民币汇率下调至近六年来最低点，股价随即大跌。到上午10点，中国股市停盘。交易开始后，股价开始跳水，触发了熔断机制。这是本周第二天熔断机制被触发。熔断机制在股市跌幅达到5%的时候迫使交易中止15分钟。周一也发生了这种情况。交易恢复后，跌势继续，跌幅达7%，迫使当天交易停止。沪深300蓝筹股指数收盘报跌7.2%。上证综指跌7.3%。深圳股市跌8.3%。中国人民银行周四上午将人民币汇率下调至6.5646元兑1美元，2011年初以来最...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160107/c07db-newworld/" target="nyt-mirror">香港地产家族再欲收购内地子公司</a>
 </h2>
 <p>新世界发展有限公司提出以28亿美元的价格收购其子公司新世界中国地产的所有股票，从而将其私有化。消息一出，子公司股票上扬，母公司股价下挫。                Bobby Yip/Reuters                香港亿万富翁郑裕彤的家族掌控着地产企业新世界发展集团。                香港——香港地产企业新世界发展有限公司周三表示，计划通过一项价值约28亿美元的交易，将其从事地产开发的子公司新世界中国地产有限公司私有化。新世界发展集团由香港亿万富翁郑裕彤(Cheng Yu-tung)的家族掌控，该家族同时还掌管着世界上最大的珠宝连锁店之一周大福。新世界发展集团...</p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160107/c07db-markets/" target="nyt-mirror">中国股市再次熔断，交易暂停</a>
 </h2>
@@ -56,7 +62,7 @@
 </h2>
 <p>为应对不断恶化的空气污染，德里开始实行私家车单双号限行。但该政策的可执行性遭质疑，习惯了随时有司机待命的精英阶级更是竭力反对。环境专家称实际效果也可能有限。                Tsering Topgyal/Associated Press                周一上午，德里笼罩在雾霾中。为了抗击污染，德里在进行为期两周的车辆限行尝试，周一进入到第四天。                                    Tsering Topgyal/Associated Press                    新德里一处拥挤的地铁站。为了抗击污染，德里在进...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160107/c07china/" target="nyt-mirror">朝鲜氢弹试验令中国陷入两难</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160106/c06delhi/" target="nyt-mirror">德里限行应对空气污染，印度精英阶层不买账</a>
 </h2>
 <p>为应对不断恶化的空气污染，德里开始实行私家车单双号限行。但该政策的可执行性遭质疑，习惯了随时有司机待命的精英阶级更是竭力反对。环境专家称实际效果也可能有限。                Tsering Topgyal/Associated Press                周一上午，德里笼罩在雾霾中。为了抗击污染，德里在进行为期两周的车辆限行尝试，周一进入到第四天。                                    Tsering Topgyal/Associated Press                    新德里一处拥挤的地铁站。为了抗击污染，德里在进...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160106/c06korea2/" target="nyt-mirror">朝鲜宣布成功引爆首颗氢弹</a>
-</h2>
-<p>朝鲜东北部沿海地区今晨发生5.1级地震，震中在丰溪里地下核试验场附近。随后朝鲜宣布成功引爆首颗氢弹。朝鲜九年进行四次核试爆，半岛局势或升级。                Lee Jin-Man/Associated Press                周三，一个屏幕显示在朝鲜核试验场附近发生了地震活动。朝鲜宣布该国引爆了第一颗氢弹。                                    Kyodo News, via Associated Press                    周三，日本国防部长中谷元（图中）在朝鲜核试验场附近发生地震活动的报告公布后，前往日...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
