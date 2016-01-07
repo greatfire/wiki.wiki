@@ -57,7 +57,7 @@
 </h2>
 <p>BBC在伊斯坦布尔的记者说，一件正规的救生衣大约价值100英镑，但是许多移民花10英镑就可以买到一件不符合安全标准的伪劣产品。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_taiwan_china_longyingtai" target="bbc-mirror">台湾著名作家龙应台在北京与读者互动</a>
 </h2>
