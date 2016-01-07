@@ -69,7 +69,7 @@
 </h2>
 <p>台湾大选在即，对于首次投票的年轻人来说，他们关心的是什么，又会做出什么选择呢？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160106_corbyn_labour_reshuffle" target="bbc-mirror">英工党影子内阁改组 3名议员辞职抗议</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>近年来，每当社会上出现“小三”事件，人们总习惯把矛头指向“小三”，其实，“小三”固然可恨，男方包养“小三”的行为更可恨。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_cologne_police" target="bbc-mirror">科隆性侵：德国内政部长批评警察不作为</a>
 </h2>
