@@ -70,6 +70,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160107/c07assess/" target="nyt-mirror">朝鲜核试考验美国：该拿平壤怎么办？</a>
+</h2>
+<p>奥巴马执政期间集中精力解决伊朗核武问题，取得了成果。但与此同时，朝鲜却没有停止开发核武器的步伐。奥巴马的战略耐心客观上成了对平壤的放纵。                Don Emmert/Agence France-Presse — Getty Images                联合国安理会去年12月就朝鲜人权问题召开会议。                                    David Guttenfelder/Associated Press                    2012年，一名朝鲜士兵在东仓里发射基地的远程火箭旁。             ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160107/cc07bits-facebooks/" target="nyt-mirror">Facebook虚拟现实体验值多少钱？（英文）</a>
 </h2>
 <p>Facebook的Oculus Rift虚拟现实眼镜公布了定价。虽然价格不菲，但Oculus掌门人还是相信，优质视觉体验有着广阔的市场。（中文网欢迎读者试译本文。）                Tim P. Whitby/Getty Images for Westfield                去年三月，伦敦。在推广活动现场尝试Oculus推出的虚拟现实头盔的人们。                摘要：如临其境虚拟现实体验价值几何？Facebook旗下的Oculus给出了答案。周三，该公司开启预购系统，它的Oculus Rift虚拟现实眼镜套装预售价格为599美元。使用这款设备还需...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160106/cc06kato/" target="nyt-mirror">日韩达成慰安妇协议对中国意味着什么？</a>
 </h2>
 <p>日本与韩国各自出于战略务实的考虑，就慰安妇问题达成协议。这个历史突破是在美国的介入与持续施压下实现的，也可以放在美日韩同盟的背景下解读。中国对此做何感想？                Eugene Hoshiko/Associated Press                12月29日，人们在日本首相安倍晋三位于东京的官邸外举行抗议活动，反对日本和韩国为解决朝鲜半岛“慰安妇”问题而签署的协议。                自从2014年4月起建立局长级（相等于中国的司长级）谈判机制以来，日韩两国政府经过12轮局长会议和8次外长会谈的艰难谈判，上周，日韩外长在首尔的会谈中共同宣布日韩两国...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160106/c06db-legendary/" target="nyt-mirror">王健林进军好莱坞，万达拟收购美国传奇影业</a>
-</h2>
-<p>制作过《环太平洋》等大片的传奇影业估价约为40亿美元，万达或购其过半股权。与中共高层关系密切的王健林将涉足美国娱乐产业的核心，并与阿里巴巴等对手展开竞争。                Kerry Hayes/Warner Bros. Pictures, via Associated Press                《环太平洋》是传奇影业的热门影片之一，2013年在中国收获了1.12亿美元票房。                洛杉矶——中国综合性大企业大连万达集团已买下了运营多银幕影院的AMC电影公司，如今，万达正准备购买好莱坞一家制作大片风格电影的制片公司的多数股权，这将让万达在美...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
