@@ -51,13 +51,13 @@
 </h2>
 <p>针对平壤宣称成功地试爆了氢弹的消息，韩国成将要恢复对朝鲜进行宣传广播。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160107_china_nkorea_reax" target="bbc-mirror">中国回应外界批评对朝鲜政策：“不敢苟同”</a>
 </h2>
 <p>中国外交部发言人说，那些指责中国做得不够的人应该扪心自问，他们做了多少建设性的努力。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_iran_saudi_yemen" target="bbc-mirror">德黑兰：沙特“蓄意”空袭伊朗驻也门使馆</a>
 </h2>
