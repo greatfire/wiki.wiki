@@ -52,6 +52,18 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20151104/t04hbo/" target="nyt-mirror">囧司徒与HBO合作时事短片</a>
+</h2>
+<p>《日间秀》主持人乔恩·斯图尔特在告别该节目三个月后，与HBO签约，推出时事短片。自称被每天在电视上露面22分钟弄到崩溃的囧司徒称，双方甚至还将合作电影。                Charles Sykes/Invision, via Charles Sykes, via Invision, via Associated Press                今年2月，乔恩·斯图尔特在灯塔剧院。他与HBO的合作将包括数字短片。                周二（11月3日），付费有线频道HBO宣布，《日间秀》(The Daily Show)主持人乔恩·斯图尔特(Jon Stewart...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151206/t06danish-girl/" target="nyt-mirror">从《丹麦女孩》看性开放的丹麦</a>
+</h2>
+<p>《丹麦女孩》讲述世界最早的跨性人和妻子的故事，英国演员“小雀斑”男扮女装，大飙演技。在不断涌现同性恋、变性、情色题材电影的丹麦，这是最新的性别身份探索之作。                Focus Features                左起：艾丽西亚·维坎德与埃迪·雷德梅尼在《丹麦女孩》中。                                    Gerda Wegener                    格尔达·魏格纳绘制的《夏日》，图中艾娜·魏格纳站在画架后面，莉莉·埃尔伯裸露身体。                    将于11月27日星期五上映的《丹麦女...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20151104/t04hbo/" target="nyt-mirror">囧司徒有了新动作，与HBO合作时事短片</a>
 </h2>
 <p>《日间秀》主持人乔恩·斯图尔特在告别该节目三个月后，与HBO签约，推出时事短片。自称被每天在电视上露面22分钟弄到崩溃的囧司徒称，双方甚至还将合作电影。                Charles Sykes/Invision, via Charles Sykes, via Invision, via Associated Press                今年2月，乔恩·斯图尔特在灯塔剧院。他与HBO的合作将包括数字短片。                周二（11月3日），付费有线频道HBO宣布，《日间秀》(The Daily Show)主持人乔恩·斯图尔特(Jon Stewart...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160107/cc07bits-facebooks/" target="nyt-mirror">Facebook虚拟现实体验值多少钱？（英文）</a>
 </h2>
 <p>Facebook的Oculus Rift虚拟现实眼镜公布了定价。虽然价格不菲，但Oculus掌门人还是相信，优质视觉体验有着广阔的市场。（中文网欢迎读者试译本文。）                Tim P. Whitby/Getty Images for Westfield                去年三月，伦敦。在推广活动现场尝试Oculus推出的虚拟现实头盔的人们。                摘要：如临其境虚拟现实体验价值几何？Facebook旗下的Oculus给出了答案。周三，该公司开启预购系统，它的Oculus Rift虚拟现实眼镜套装预售价格为599美元。使用这款设备还需...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160107/c07db-markets/" target="nyt-mirror">人民币继续贬值，股市暴跌再次熔断</a>
-</h2>
-<p>中国央行周四将人民币汇率下调至2011年以来的最低点，引发股市狂跌，触发熔断机制，导致停市。各股跌幅超过7%。这是本周第二天熔断机制被触发。                via Reuters                周四，中国股市开盘开始不到半小时，新的熔断机制再次开启。                香港——周四，关于人民币汇率和中国经济状况的担心促使股市再次大跌，导致中国股市交易本周第二度提前终止。新年伊始开局不利，对中国的担忧，在全球各地都撼动了投资者的信心，并且在市场上制造了波动。一个重要的忧虑是中国经济正在放缓，而这会抑制全球增长。周一发布的一则中国制造业数据并不乐观，股价...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160106/c06korea/" target="nyt-mirror">朝鲜地震疑是核试验</a>
-</h2>
-<p>朝鲜东北部今晨发生地震，震级在4.9至5.2级之间。韩国官方称地震不像自然原因所致，震中位于朝鲜丰溪里地下核试验场附近。                    USGS                    美国地质调查局2016年1月5日发布的图示中，标出了地震位置。震级初步判定为5.1级。                    首尔——韩国官员周三表示，他们正在检查朝鲜主要核试验场地附近传出的微震，是不是由核爆炸引发的。中国、欧洲、美国的地震台均表示发生了震荡，报告震级在4.9级至5.2不等。位于首尔的韩国气象厅(Korea Meteorological Administration)报告...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
