@@ -33,7 +33,7 @@
 </h2>
 <p>英国将从本月11日起正式实施对华2年多次入境访问签证，签证费用为85英镑，与现行的6个月访客签证费用一致。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160107_china_stocks_circuit_breaker" target="bbc-mirror">中国股市1月8日起暂停实施指数熔断机制</a>
 </h2>
