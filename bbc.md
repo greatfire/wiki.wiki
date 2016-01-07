@@ -21,7 +21,7 @@
 </h2>
 <p>德国科隆发生大批女性遭性侵事件后，当地的一位母亲跟BBC谈到了她的所思所想。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160107_uk_china_new_visa" target="bbc-mirror">英对华推出两年多次往返签证 如何解读？</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>并不是说朝鲜拥核是针对中国的，而是朝鲜的核威胁影响到了中美日韩的关系，击碎了中国和平稳定大局的想法和做法。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160107_fooc_us_trouble_year" target="bbc-mirror">记者来鸿：美国—步入担惊受怕的一年？</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>中国省级地方两会进入开幕期，“十三五计划”的地方发展计划、地方如何制定国内生产总值（GDP）、“全面二孩”的地方配套政策都是今年度地方两会的重点。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160107_china_land_test_flights_reax" target="bbc-mirror">中国征用民航机完成永暑礁机场试飞引发关注</a>
 </h2>
