@@ -56,7 +56,7 @@
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HZiS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国拿朝鲜没辙了？</a>
 </h2>
