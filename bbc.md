@@ -27,7 +27,7 @@
 </h2>
 <p>美国前驻沙特大使傅立民接受BBC中文网采访时说，这次美国没有在沙特和伊朗之间发生冲突时选边站，美国在这件事上更像中国了。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_migrants_life_jacket" target="bbc-mirror">土耳其警方查获逾千供移民使用伪劣救生衣</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>台湾大选在即，对于首次投票的年轻人来说，他们关心的是什么，又会做出什么选择呢？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160106_corbyn_labour_reshuffle" target="bbc-mirror">英工党影子内阁改组 3名议员辞职抗议</a>
 </h2>
