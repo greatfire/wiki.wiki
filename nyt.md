@@ -32,13 +32,13 @@
 </h2>
 <p>德里尝试私家车单双号限行，措施进入第四天，中心城区车辆稀少，猴子漫步。印度富人阶层很不适应，抱怨生活方式被强行改变。限行对空气质量的影响也待观察。                Tsering Topgyal/Associated Press                周一上午，德里笼罩在雾霾中。为了抗击污染，德里在进行为期两周的车辆限行尝试，周一进入到第四天。                                    Tsering Topgyal/Associated Press                    新德里一处拥挤的地铁站。为了抗击污染，德里在进行为期两周...</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160106/c06delhi/" target="nyt-mirror">印度汽车限行应对雾霾，精英阶层抱怨</a>
 </h2>
 <p>为应对不断恶化的空气污染，德里开始实行私家车单双号限行。但该政策的可执行性遭质疑，习惯了随时有司机待命的精英阶级更是竭力反对。环境专家称实际效果也可能有限。                Tsering Topgyal/Associated Press                周一上午，德里笼罩在雾霾中。为了抗击污染，德里在进行为期两周的车辆限行尝试，周一进入到第四天。                                    Tsering Topgyal/Associated Press                    新德里一处拥挤的地铁站。为了抗击污染，德里在进...</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160107/c07china/" target="nyt-mirror">朝鲜氢弹试验令中国陷入两难</a>
 </h2>
