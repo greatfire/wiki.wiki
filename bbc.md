@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_nkorea_h-bomb_us" target="bbc-mirror">美专家指朝核爆势将导致美日韩加强军事合作</a>
+</h2>
+<p>朝鲜宣布成功进行氢弹试爆，但美国政府及学者普遍对朝鲜的说法表示质疑。美国智库专家周三（1月6日）对BBC中文网表示，作为回应，美国将加强与日本、韩国在东亚地区的军事防御合作。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_us_saudi_relations" target="bbc-mirror">美前驻沙特大使：美国对沙特持续丧失影响力</a>
 </h2>
 <p>美国前驻沙特大使傅立民接受BBC中文网采访时说，这次美国没有在沙特和伊朗之间发生冲突时选边站，美国在这件事上更像中国了。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/01/160106_china_fog_economy" target="bbc-mirror">透视中国：雾霾问题折射经济增长转型迫切性</a>
 </h2>
 <p>雾霾问题上升为中国政府、民众、媒体等多方面关注的一个焦点。治理雾霾减少排放成为中国保持可持续性经济增长的迫切需求。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_north_korea_h-bomb_china_reax" target="bbc-mirror">朝鲜核试：中国称事前不知情并“坚决反对”</a>
-</h2>
-<p>中国外交部在北京时间下午3点召开发布会对此作出回应。中国外交部发言人华春莹表示，北京事前并不知道朝鲜要进行氢弹测试，中方坚决反对朝方行动，并将与国际社会一道，推进朝鲜半岛无核化。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
