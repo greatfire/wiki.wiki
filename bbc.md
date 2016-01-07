@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_cologne_attacks" target="bbc-mirror">报告称科隆性侵规模巨大 警察无法应对</a>
+</h2>
+<p>德国警方的一份内部报告说，新年除夕夜在科隆火车站附近，妇女们被迫在喝醉酒和富有进攻性的男性人群的攻击中奔逃。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_us_nkorea_china_kerry" target="bbc-mirror">克里：中国对朝鲜的做法已经失败</a>
 </h2>
 <p>美国国务卿克里表示，中国对朝鲜采取的做法已经失败，现在与朝鲜打交道，不能再“一切照旧”。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>伊朗国家媒体引述外交部发言人称，驻也门大使馆内的数名工作人员在空袭中受伤。不过当地居民称伊朗大使馆并无损坏。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160107_osborne_china_challenge" target="bbc-mirror">英国财相：中国放缓挑战2016全球经济</a>
 </h2>
@@ -93,19 +99,19 @@
 </h2>
 <p>在法国讽刺杂志《查理周刊》遇袭一周年周四的纪念日到来之前，巴黎人纷纷在《查理周刊》从前的办公室前献花和点蜡烛。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_charlie_hebdo" target="bbc-mirror">《查理周刊》袭击周年 巴黎警方击毙一男子</a>
 </h2>
 <p>巴黎警方也紧急召入防爆专家，因为这名男子身上还有金属线。事件发生前几分钟，总统奥朗德刚就巴黎去年的袭击发表讲话。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160107_vid_lung_yingtai" target="bbc-mirror">龙应台主题演讲：“倾听一个人的记忆”</a>
 </h2>
 <p>时隔六年，龙应台再一次来到北京，并于六日下午举行了“倾听一个人的记忆”主题演讲。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160107_press_review" target="bbc-mirror">英媒：&quot;顽童&quot;金正恩根本不在乎“习大大”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160107_fooc_us_trouble_year" target="bbc-mirror">记者来鸿：美国—步入担惊受怕的一年？</a>
 </h2>
 <p>大选年，表述希望还是倾诉不安？美国梦不再鲜活的今天，2016年的总统竞选恐怕也很难找到那种国家新生、阳光普照的感觉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/01/160107_twletters_tw_election_us_pork" target="bbc-mirror">台湾来鸿：2016大选的美国猪肉大战</a>
-</h2>
-<p>台湾和美国隔了个太平洋，但是美国的猪却有可能影响这次的台湾大选和立法委员选举的结果。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
