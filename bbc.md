@@ -63,13 +63,13 @@
 </h2>
 <p>朝鲜在1月6日实施核爆试验，并宣称成功试爆氢弹。韩国社会尚属平静，民众生活未受影响，但媒体纷纷大篇幅报导，7日早上出刊的各大报，纷纷以核试验作为评论重点。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160107_china_stock_market_closed" target="bbc-mirror">中国股市暴跌　本周第二度触发熔断提早收市</a>
 </h2>
 <p>中国股市本周第二度暴跌，做为指标的沪深300指数周四开盘一小时内二度触发熔断机制，跌幅超过7%，依相关规定，两市暂停交易直至收盘。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_california_emergency_methane_leak" target="bbc-mirror">洛杉矶天然气外泄 加州宣布进入紧急状态</a>
 </h2>
