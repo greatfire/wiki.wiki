@@ -111,7 +111,7 @@
 </h2>
 <p>时隔六年，龙应台再一次来到北京，并于六日下午举行了“倾听一个人的记忆”主题演讲。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160107_press_review" target="bbc-mirror">英媒：&quot;顽童&quot;金正恩根本不在乎“习大大”</a>
 </h2>
