@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160106/c06delhi/" target="nyt-mirror">印度汽车限行应对雾霾，精英阶层抱怨</a>
+</h2>
+<p>为应对不断恶化的空气污染，德里开始实行私家车单双号限行。但该政策的可执行性遭质疑，习惯了随时有司机待命的精英阶级更是竭力反对。环境专家称实际效果也可能有限。                Tsering Topgyal/Associated Press                周一上午，德里笼罩在雾霾中。为了抗击污染，德里在进行为期两周的车辆限行尝试，周一进入到第四天。                                    Tsering Topgyal/Associated Press                    新德里一处拥挤的地铁站。为了抗击污染，德里在进...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160107/c07china/" target="nyt-mirror">朝鲜氢弹试验令中国陷入两难</a>
 </h2>
 <p>中方罕见地提出严厉反对，中朝关系或进一步恶化。朝鲜此举可能导致美国及盟友加强军事力量，阻碍中国寻求地区主导地位；但对朝实行经济制裁亦无益于中共。                Korean Central News Agency, via Reuters                去年十月，平壤，朝鲜领导人金正恩（左）和中国共产党的高层官员刘云山在纪念朝鲜执政党劳动党成立70周年的活动上。                北京——几个月来，中国领导人一直在努力改善与朝鲜的关系，朝鲜是中国在东边的忠诚盟友，但其常常变幻莫测。中国派了一名高级官员参加朝鲜的阅兵式，拒绝他国对朝鲜施加强硬经济制裁以...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160106/c06korea/" target="nyt-mirror">朝鲜地震疑是核试验</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160105/c05volkswagen/" target="nyt-mirror">美国起诉大众尾气作弊，罚款或超190亿美元</a>
 </h2>
 <p>因在柴油车上安装舞弊软件，欺骗尾气检查，大众汽车公司被美国司法部告上法庭。本次诉讼没有对任何高管个人开刀。司法部说这是针对大众的法律行动的第一步。                Ingo Wagner/Agence France-Presse — Getty Images                大众位于德国埃姆登的工厂里，即将装运的新车。周一，美国司法部就排放作弊丑闻对该公司提起了民事诉讼。                华盛顿——司法部周一向联邦法院起诉德国汽车生产商大众汽车(Volkswagen)，称其在近60万套柴油发动机系统中安装了非法装置，破坏尾气排放控制系统，导致有害的空气...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160105/t05billgates/" target="nyt-mirror">想要新书大卖？让比尔·盖茨点个赞</a>
-</h2>
-<p>酷爱读书的比尔·盖茨喜欢在博客上分享自己的书评。受到他好评的新书，销量会马上节节攀升。随着电视读书节目越来越少，各出版社开始想方设法把自家新书放上盖茨的书桌。                Michael Witte                                                                        盖茨在自己的博客上评论过埃文·托马斯的《身为尼克松》。                                                            比尔·盖茨，摄于2014年5月。在他的博客Gates Notes上...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
