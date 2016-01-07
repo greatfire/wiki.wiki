@@ -21,7 +21,7 @@
 </h2>
 <p>针对平壤宣称成功地试爆了氢弹的消息，韩国成将要恢复对朝鲜进行宣传广播。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_iran_saudi_yemen" target="bbc-mirror">德黑兰：沙特“蓄意”空袭伊朗驻也门使馆</a>
 </h2>
