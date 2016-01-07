@@ -17,6 +17,82 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HZdb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚小城被围 饥饿民众生命堪忧</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）小城马达亚（Madaya）位于叙利亚首都大马士革西北部约25公里处，靠近叙利亚与黎巴嫩边境。数月以来，叙政府军和黎巴嫩真主党武装围困该市，而当地市民成为最大受害者。外界很难得到有关城内情况的第三方确认信息，但通过当地传出的零星消息，人们担心那里可能发生大规模人道主义灾难。</p>
+<p>
+一名来自马达亚的医生对德新社表示，当地民众已经开始吃草度日。此外，人们几天前开始屠宰猫狗充饥。此外，儿童得不到牛奶。"今天一名十岁儿童死于营养不良。"当地媒体也报道了那里惨不忍睹的饥馑状况。</p>
+<p>
+半岛电视台网站报道称，仅在去年12月马达亚市便有31人饿死。一名当地社会工作者对英国《卫报》表示，人们正在犹如"慢镜头动作"那样逐渐死去。</p>
+<p>
+据叙利亚人权观察站表示，忠于阿萨德总统的部队以及与其结盟的黎巴嫩真主党武装已经对马达亚围攻超过170天，并持续轰炸当地。目前控制该市的是反叛力量"自由叙利亚军"（FSA）。大约4万人被围困在这座城市里，其中一半是平民。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/2015%E5%B9%B4%E5%8F%99%E5%88%A9%E4%BA%9A%E5%86%85%E6%88%98%E6%AD%BB%E4%BA%A1%E4%BA%BA%E6%95%B0%E8%B6%85%E8%BF%8755000/a-18953848" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0"> 2015年叙利亚内战死亡人数超过55000</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>5年来叙利亚内战造成的死亡人数超过了25万，仅去年一年，就有55000人丧生，其中21000人是平民，包括2500名儿童。 (01.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E4%BF%84%E7%BD%97%E6%96%AF%E7%A9%BA%E8%A2%AD%E6%89%93%E6%AD%BB%E6%95%B0%E7%99%BE%E5%90%8D%E5%8F%99%E5%88%A9%E4%BA%9A%E5%B9%B3%E6%B0%91/a-18950892" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国：俄罗斯空袭打死数百名叙利亚平民</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>继国际人权组织之后，美国政府也出面指责俄罗斯对叙利亚发动的空袭行动伤及大量平民。美国务卿克里与俄外长已经就此通过电话。 (30.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%99%E5%88%A9%E4%BA%9A%E5%8F%9B%E5%86%9B%E9%A2%86%E8%A2%96%E5%9C%A8%E7%A9%BA%E8%A2%AD%E4%B8%AD%E4%B8%A7%E7%94%9F/a-18942686" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙利亚叛军领袖在空袭中丧生</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>叙利亚强大反叛武装“伊斯兰军”的领袖阿罗什在周五的一场空袭中丧生。目前尚不清楚，是俄罗斯还是阿萨德政权发动的空袭。 (25.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B8%AD%E5%9B%BD%E5%9C%A8%E5%8F%99%E5%88%A9%E4%BA%9A%E6%89%AE%E6%BC%94%E6%80%8E%E6%A0%B7%E8%A7%92%E8%89%B2/a-18940647" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：中国在叙利亚扮演怎样角色？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>持续五年的叙利亚内战如何解决？中国在其中又扮演怎样的角色？德国之声专访中国社科院中东问题专家殷罡。 (24.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%89%E7%90%86%E4%BC%9A%E4%B8%80%E8%87%B4%E9%80%9A%E8%BF%87%E5%8F%99%E5%88%A9%E4%BA%9A%E5%92%8C%E5%B9%B3%E8%AE%A1%E5%88%92/a-18929178" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">联合国安理会一致通过叙利亚和平计划</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周五（12月18日），联合国安理会一致通过有关叙利亚和平进程的时间表。决议表示支持在叙利亚全国实现停火,并且在叙利亚政府和反对派代表开始就政治过渡进程展开谈判后停火开始生效。
+(19.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p><b>食品</b><b>黑市</b><b>价格飙升</b></p>
+<p>
+总部位于土耳其伊斯坦布尔的叙利亚反对派联盟"叙利亚全国联盟"警告称，马达亚可能发生人道主义灾难。必须立即行动，拯救平民生命。一些据称是当地人饿死或因为饥饿而奄奄一息的图片目前在社会网络上流传，但外界暂时还无法确认这些照片的真实性。</p>
+<p>
+叙利亚反对派网站Smart News报道称，马达亚遭围困以来，人道主义援助已经无法进入该市。据称，红十字会及其伙伴红新月会上次讲食品和药物送达马达亚还是去年十月份的事情。红十字会驻大马士革发言人称，马达亚目前气温极低，当地缺乏电力和燃料。民众甚至不得不烧房门和塑料取暖。目击者说，当地黑市上一公斤婴儿奶粉售价约300美元。一公斤面粉或大米的价格也远远超过100美元。</p>
+<p>
+<b>平民成为双方"人质"</b></p>
+<p>
+民众被困、陷入饥馑，这样的场景并非仅仅发生在马达亚。叙利亚政府和反对派都将饥馑作为武器。在叙利亚西北部伊德利卜省，反对阿萨德政权的武装力量围困福阿（Fua）和克福拉贾（Kefraja），这两个地区居民中政府支持者居多，被困者达到数千人。</p>
+
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HZax?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港立法会议员称李波等人在内地因嫖娼被捕</a>
 </h2>
 <p>
@@ -739,36 +815,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HYyX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">FIFA道德委员会建议对瓦尔克“禁足”9年</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）国际足联道德委员会调查小组呼吁对国际足联秘书长瓦尔克（Jerome Valcke）实施"禁足"9年的处罚，这意味着瓦尔克在未来9年禁止从事与足球有关的一切活动。</p>
-<p>
-与此同时，去年对瓦尔克实施的45天"禁足令"于1月5日到期后，其"禁足令"被再次延长45天。直到德国人汉斯-约阿希姆·埃克特(Hans-Joachim Eckert)领导的国际足联道德委员会调查小组作出最终决定。除了9年"禁足"，调查小组还建议对瓦尔克处以10万瑞郎的处罚。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18962361/18484205" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18484205_401,00.jpg" alt="Zürich FIFA Kongress Blatter und Valcke" title="资料图片：2015年5月瓦尔克（右）同国际足联副主席普拉蒂尼"></a>
-<p>资料图片：2015年5月瓦尔克（右）同国际足联副主席普拉蒂尼</p>
-</div> <p>
-<b>受到怀疑</b></p>
-<p>
-瓦尔克被指控多次违反国际足联道德条例。2015年9月17日，瓦尔克被国际足联停职。10月8日，国际足联道德委员会对其进行"禁足"90天的处罚。此前传出瓦尔克涉嫌贪腐的声音，指瓦尔克曾寻求从2010到2022世界杯门票的销售中获利。</p>
-<p>
-美国司法部怀疑瓦尔克收受南非1000万美元，用以帮助南非获得2010年世界杯主办权。当时，世界杯款项中的1000万美元被转到中北美洲足协（CONCACAF）及加勒比地区足协（CFU）的账户。</p>
-<p>
-去年底，前国际足联主席布拉特（Joseph Blatter）被国际足联处以8年的"禁足令"。此外，国际足联道德委员会也对国际足联副主席普拉蒂尼作出"禁足令"的处罚决定，直到2023年普拉蒂尼都被禁止参加与足球有关的任何活动。</p>
-<p>
-<b>使用我们的</b><b>App</b><b>，阅读文章更方便！给</b><b>yingyong@dingyue.info</b><b>发送一封空白电子邮件就能得到软件和相关信息！</b></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
