@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_viewpoint_nkorea_bomb_china_relations" target="bbc-mirror">观点：朝鲜核爆给中国制造外交新难题</a>
+</h2>
+<p>朝鲜氢弹试爆发生和朝鲜官方宣言后，作为朝鲜的条约盟国及朝核六方会谈的东道主，中国外交部几小时后举行了记者会，仔细观察本次记者会中方宣示的政策立场，与前三次有微妙差别。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_nkorea_bomb_skorea_press" target="bbc-mirror">韩媒：金正恩“比核弹还危险与不可测”</a>
 </h2>
 <p>朝鲜在1月6日实施核爆试验，并宣称成功试爆氢弹。韩国社会尚属平静，民众生活未受影响，但媒体纷纷大篇幅报导，7日早上出刊的各大报，纷纷以核试验作为评论重点。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160106_press_review" target="bbc-mirror">英媒：中国在朝鲜核试问题上显得无力</a>
 </h2>
 <p>周三（6日），英国各大报章的网站均以朝鲜宣称成功进行了一次氢弹试验作为头条新闻。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_korea_hydrogen_china" target="bbc-mirror">新闻背景：对于拥核 中朝曾有相似立场？</a>
-</h2>
-<p>朝鲜在领导人金正恩生日前夕宣告氢弹试爆成功，中国在同一天表态指责朝鲜核试验。这同50年前中国首次核试爆后的表态形成巨大反差。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
