@@ -111,7 +111,7 @@
 </h2>
 <p>大选年，表述希望还是倾诉不安？美国梦不再鲜活的今天，2016年的总统竞选恐怕也很难找到那种国家新生、阳光普照的感觉。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/01/160107_twletters_tw_election_us_pork" target="bbc-mirror">台湾来鸿：2016大选的美国猪肉大战</a>
 </h2>
