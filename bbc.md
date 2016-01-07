@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_charlie_hebdo" target="bbc-mirror">法国讽刺杂志遇袭周年巴黎民众献花纪念</a>
+</h2>
+<p>在法国讽刺杂志《查理周刊》遇袭一周年周四的纪念日到来之前，巴黎人纷纷在《查理周刊》从前的办公室前献花和点蜡烛。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160107_vid_lung_yingtai" target="bbc-mirror">龙应台主题演讲：“倾听一个人的记忆”</a>
 </h2>
 <p>时隔六年，龙应台再一次来到北京，并于六日下午举行了“倾听一个人的记忆”主题演讲。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_un_nkorea_nuclear_test" target="bbc-mirror">朝鲜核试：安理会强烈谴责 将进一步制裁</a>
 </h2>
 <p>朝鲜宣布成功进行氢弹试验，联合国安理会举行紧急会议，会后发表声明，一致同意对朝鲜采取进一步的制裁措施。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_background_h_bomb" target="bbc-mirror">新闻背景：氢弹和原子弹有什么不同</a>
-</h2>
-<p>朝鲜宣布自己成功试爆了一枚小型化氢弹。如果这一消息属实，这将意味着朝鲜首次进行了这种核武器的实验。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
