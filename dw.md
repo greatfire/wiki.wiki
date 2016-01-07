@@ -29,7 +29,7 @@
 
 </p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HZXW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国股市再暴跌 二度触发熔断</a>
 </h2>

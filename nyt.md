@@ -56,7 +56,7 @@
 </h2>
 <p>德里尝试私家车单双号限行，措施进入第四天，中心城区车辆稀少，猴子漫步。印度富人阶层很不适应，抱怨生活方式被强行改变。限行对空气质量的影响也待观察。                Tsering Topgyal/Associated Press                周一上午，德里笼罩在雾霾中。为了抗击污染，德里在进行为期两周的车辆限行尝试，周一进入到第四天。                                    Tsering Topgyal/Associated Press                    新德里一处拥挤的地铁站。为了抗击污染，德里在进行为期两周...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160106/c06delhi/" target="nyt-mirror">印度汽车限行应对雾霾，精英阶层抱怨</a>
 </h2>
@@ -69,6 +69,12 @@
 <p>中方罕见地提出严厉反对，中朝关系或进一步恶化。朝鲜此举可能导致美国及盟友加强军事力量，阻碍中国寻求地区主导地位；但对朝实行经济制裁亦无益于中共。                Korean Central News Agency, via Reuters                去年十月，平壤，朝鲜领导人金正恩（左）和中国共产党的高层官员刘云山在纪念朝鲜执政党劳动党成立70周年的活动上。                北京——几个月来，中国领导人一直在努力改善与朝鲜的关系，朝鲜是中国在东边的忠诚盟友，但其常常变幻莫测。中国派了一名高级官员参加朝鲜的阅兵式，拒绝他国对朝鲜施加强硬经济制裁以...</p>
 <p>
 	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20150611/tc11poledancer/" target="nyt-mirror">倒挂钢管看中国：一名华裔留学生的另类教育</a>
+</h2>
+<p>钢管舞于我，代表了性感表达的艺术和女性力量，但我很清楚大多数看钢管舞的观众不这样想。我决定上舞台倒挂钢管，因为来中国做交换生就是要尝试在美国做不了的东西。                 Courtesy of 林嘉燕                 作者在“小野猫”钢管舞学校的排练室中练习新技巧。                                    Courtesy of 林嘉燕                     2014年4月，作者首次在伯克利大学工作室内进行表演，现场有乐队伴奏，作者的朋友和其他舞者在一旁观看。                           ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160107/c07northkoreaqa/" target="nyt-mirror">关于朝鲜核试验，你需要知道的15个问题</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160106/tc06starwar/" target="nyt-mirror">《原力觉醒》：中国星战迷的新希望？</a>
 </h2>
 <p>《星球大战:原力觉醒》即将在中国大陆公映。在八九十年代才发展起来的中国星战迷依然小众。他们常用的词汇有“原力”、“绝地”，他们爱穿冲锋队铠甲玩cosplay。                Courtesy of 501st Legion Chinese Garrison                12月27日《原力觉醒》中国首映式上的星战迷。                                    Courtesy of Chen Tao                    星球大战中文网站长陈弢和一位冲锋队队员走在一起。                         ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160105/c05oregon/" target="nyt-mirror">美国反政府武装抗议者占领联邦大楼</a>
-</h2>
-<p>反政府抗议者希望通过占领引发全国性运动，迫使联邦政府放开对西部土地的控制。华盛顿的官员淡化局势，称司法部和其他机构采取观望态度，等待抗议者自动撤离。                Amanda Peacher/Oregon Public Broadcasting                周日，抗议者守卫着马卢尔国家野生动物保护区入口。                                    Jason Bean/Las Vegas Review-Journal, via Associated Press                    2014年，政府在与内华达州牧场...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
