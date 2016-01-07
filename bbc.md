@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/01/160107_twletters_tw_election_us_pork" target="bbc-mirror">台湾来鸿：2016大选的美国猪肉大战</a>
+</h2>
+<p>台湾和美国隔了个太平洋，但是美国的猪却有可能影响这次的台湾大选和立法委员选举的结果。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160107_china_province_annual_sessions" target="bbc-mirror">中国省级地方两会进入开幕期</a>
 </h2>
 <p>中国省级地方两会进入开幕期，“十三五计划”的地方发展计划、地方如何制定国内生产总值（GDP）、“全面二孩”的地方配套政策都是今年度地方两会的重点。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160106_coc_mistress" target="bbc-mirror">大家谈中国：“车载小三”是精神暴力</a>
 </h2>
 <p>近年来，每当社会上出现“小三”事件，人们总习惯把矛头指向“小三”，其实，“小三”固然可恨，男方包养“小三”的行为更可恨。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_cologne_police" target="bbc-mirror">科隆性侵：德国内政部长批评警察不作为</a>
-</h2>
-<p>德国内政部长托马斯•德迈齐埃在科隆新年除夕女性受到群体性侵问题上强烈批评德国警察处理不当。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
