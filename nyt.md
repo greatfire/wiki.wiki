@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160107/c07db-markets/" target="nyt-mirror">中国股市再次熔断，交易暂停</a>
+</h2>
+<p>中国央行周四将人民币汇率下调至2011年以来的最低点，引发股市狂跌，触发熔断机制，导致停市。各股跌幅超过7%。这是本周第二天熔断机制被触发。香港——周四上午，中国央行将人民币汇率下调至近六年来最低点，股价随即大跌。到上午10点，中国股市停盘。交易开始后，股价开始跳水，本周第二次触发了熔断机制。熔断机制在股市跌幅达到5%的时候迫使交易中止15分钟。周一也发生了这种情况。交易恢复后，跌势继续，跌幅达7%，迫使当天交易停止。沪深300蓝筹股指数收盘报跌7.2%。上证综指跌7.3%。深圳股市跌8.3%。中国人民银行周四上午将人民币汇率下调至6.5646元兑1美元，2011年初以来最低。周一股市大跌由制...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160107/c07iht-edchappatte/" target="nyt-mirror">两派穆斯林，我们支持谁（漫画）</a>
 </h2>
 <p>全球区域安全形势复杂、宗教派别冲突加剧。在不断变幻的地缘政治版图中，谁是敌？谁是友？这个老问题总是没有一个完美答案。                Patrick Chappatte                                “我们支持什叶派还是支持逊尼派？”相关文章:印尼穆斯林对ISIS教义宣战特朗普反穆斯林言论在中国引起共鸣纽约时报中文网 国际纵览...</p>
@@ -44,7 +50,7 @@
 </h2>
 <p>为应对不断恶化的空气污染，德里开始实行私家车单双号限行。但该政策的可执行性遭质疑，习惯了随时有司机待命的精英阶级更是竭力反对。环境专家称实际效果也可能有限。                Tsering Topgyal/Associated Press                周一上午，德里笼罩在雾霾中。为了抗击污染，德里在进行为期两周的车辆限行尝试，周一进入到第四天。                                    Tsering Topgyal/Associated Press                    新德里一处拥挤的地铁站。为了抗击污染，德里在进...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160107/c07china/" target="nyt-mirror">朝鲜氢弹试验令中国陷入两难</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160106/cc06bits-longer-tweets/" target="nyt-mirror">Twitter尝试突破140字（英文）</a>
 </h2>
 <p>Twitter固守它那著名的140字发帖长度限制几乎10年了。如今，它终于开始考虑突破。备选方案可能允许发1万字长文。（中文网欢迎读者试译本文。）                Richard Drew/Associated Press                推特首席执行官杰克·多西向员工表明，就重新设计产品而言，没有任何固有的特征是神圣不可改变的。                摘要：Twitter固守它那著名的140字发文长度限制几乎10年了。现在它终于开始考虑突破。据两名熟悉该公司业务的人士称，Twitter正在试验取消140字的字符限制，或将限制增至1万或者5000字符。For...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160106/c06death/" target="nyt-mirror">全球死刑判决增加，中国最多</a>
-</h2>
-<p>2014年至少有2466人被判处死刑，比2013年增加28%。 美国、伊拉克、沙特、伊朗都是死刑大国，中国执行死刑最多。目前仅有28个国家保留死刑。                Arash Khamooshi/Agence France-Presse — Getty Images                2014年，在死刑大国伊朗，该男子的生命在最后关头被赦免。国际特赦组织的资料显示，伊朗当年至少处死了289人。                                    Pat Sullivan/Associated Press                    200...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
