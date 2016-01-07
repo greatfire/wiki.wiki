@@ -39,7 +39,7 @@
 </h2>
 <p>台湾和美国隔了个太平洋，但是美国的猪却有可能影响这次的台湾大选和立法委员选举的结果。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160107_china_province_annual_sessions" target="bbc-mirror">中国省级地方两会进入开幕期</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中国政府周三征用民航机完成南海永暑礁新建机场试飞，继上周六首次试飞致越南、菲律宾等国抗议后，再次引起关注。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_viewpoint_nkorea_bomb_china_relations" target="bbc-mirror">观点：朝鲜核爆给中国制造外交新难题</a>
 </h2>
