@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160107_uk_china_new_visa" target="bbc-mirror">英对华推出两年多次往返签证 如何解读？</a>
+</h2>
+<p>英国将从本月11日起正式实施对华2年多次入境访问签证，签证费用为85英镑，与现行的6个月访客签证费用一致。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160107_china_stocks_circuit_breaker" target="bbc-mirror">中国股市1月8日起暂停实施指数熔断机制</a>
 </h2>
 <p>周四中国深证成指与沪指双双低开，开盘15分钟内，沪深300跌至5%，触发熔断机制。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>伊朗国家媒体引述外交部发言人称，驻也门大使馆内的数名工作人员在空袭中受伤。不过当地居民称伊朗大使馆并无损坏。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160107_osborne_china_challenge" target="bbc-mirror">英国财相：中国放缓挑战2016全球经济</a>
 </h2>
@@ -57,19 +63,19 @@
 </h2>
 <p>在法国讽刺杂志《查理周刊》遇袭一周年周四的纪念日到来之前，巴黎人纷纷在《查理周刊》从前的办公室前献花和点蜡烛。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_charlie_hebdo" target="bbc-mirror">《查理周刊》袭击周年 巴黎警方击毙一男子</a>
 </h2>
 <p>巴黎警方也紧急召入防爆专家，因为这名男子身上还有金属线。事件发生前几分钟，总统奥朗德刚就巴黎去年的袭击发表讲话。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160107_vid_lung_yingtai" target="bbc-mirror">龙应台主题演讲：“倾听一个人的记忆”</a>
 </h2>
 <p>时隔六年，龙应台再一次来到北京，并于六日下午举行了“倾听一个人的记忆”主题演讲。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160107_press_review" target="bbc-mirror">英媒：&quot;顽童&quot;金正恩根本不在乎“习大大”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160107_china_stock_market_closed" target="bbc-mirror">中国股市暴跌　本周第二度触发熔断提早收市</a>
 </h2>
 <p>中国股市本周第二度暴跌，做为指标的沪深300指数周四开盘一小时内二度触发熔断机制，跌幅超过7%，依相关规定，两市暂停交易直至收盘。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_california_emergency_methane_leak" target="bbc-mirror">洛杉矶天然气外泄 加州宣布进入紧急状态</a>
-</h2>
-<p>因为天然气持续从洛杉矶郊区的一个地下储气井外泄，美国加州州长杰瑞·布朗宣布洛杉矶进入紧急状态。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
