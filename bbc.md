@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160107_china_stock_market_closed" target="bbc-mirror">中国股市暴跌　本周第二度触发熔断提早收市</a>
+</h2>
+<p>中国股市本周第二度暴跌，做为指标的沪深300指数周四开盘一小时内二度触发熔断机制，跌幅超过7%，依相关规定，两市暂停交易直至收盘。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_nkorea_h-bomb_us" target="bbc-mirror">美专家指朝核爆势将导致美日韩加强军事合作</a>
 </h2>
 <p>朝鲜宣布成功进行氢弹试爆，但美国政府及学者普遍对朝鲜的说法表示质疑。美国智库专家周三（1月6日）对BBC中文网表示，作为回应，美国将加强与日本、韩国在东亚地区的军事防御合作。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>BBC在伊斯坦布尔的记者说，一件正规的救生衣大约价值100英镑，但是许多移民花10英镑就可以买到一件不符合安全标准的伪劣产品。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_taiwan_china_longyingtai" target="bbc-mirror">台湾著名作家龙应台在北京与读者互动</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>曾经是台湾“太阳花学运“领导人物之一的黄国昌，投身新北市立委选举，面对着从未有过的挑战。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160106_video_taiwan_firstime_voters" target="bbc-mirror">视频：台湾大选“首投族”的心声</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_yuan_dollar_rate" target="bbc-mirror">离岸人民币兑美元汇率跌破6.7创5年新低</a>
 </h2>
 <p>自步入2016年以来，在岸人民币兑美元汇率中间价已经连续3个交易日都出现下跌。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/01/160106_china_fog_economy" target="bbc-mirror">透视中国：雾霾问题折射经济增长转型迫切性</a>
-</h2>
-<p>雾霾问题上升为中国政府、民众、媒体等多方面关注的一个焦点。治理雾霾减少排放成为中国保持可持续性经济增长的迫切需求。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
