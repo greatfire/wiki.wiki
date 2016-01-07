@@ -105,7 +105,7 @@
 </h2>
 <p>周四（1月7日）的英国各大报章都发表社评，关注朝鲜本次宣布“成功”试验氢弹后的中国反应。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_cologne_sex_attacks" target="bbc-mirror">德国科隆大规模性侵 官员敦促警察反思</a>
 </h2>
