@@ -57,7 +57,7 @@
 </h2>
 <p>朝鲜氢弹试爆发生和朝鲜官方宣言后，作为朝鲜的条约盟国及朝核六方会谈的东道主，中国外交部几小时后举行了记者会，仔细观察本次记者会中方宣示的政策立场，与前三次有微妙差别。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_nkorea_bomb_skorea_press" target="bbc-mirror">韩媒：金正恩“比核弹还危险与不可测”</a>
 </h2>
