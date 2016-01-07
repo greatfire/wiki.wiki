@@ -75,13 +75,13 @@
 </h2>
 <p>朝鲜宣布成功进行氢弹试验，联合国安理会举行紧急会议，会后发表声明，表示同意对朝鲜采取进一步的制裁措施。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_un_nkorea_nuclear_test" target="bbc-mirror">朝鲜核试：安理会强烈谴责 将进一步制裁</a>
 </h2>
 <p>朝鲜宣布成功进行氢弹试验，联合国安理会举行紧急会议，会后发表声明，一致同意对朝鲜采取进一步的制裁措施。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_background_h_bomb" target="bbc-mirror">新闻背景：氢弹和原子弹有什么不同</a>
 </h2>
