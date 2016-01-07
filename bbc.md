@@ -51,7 +51,7 @@
 </h2>
 <p>德国高级官员说，科隆妇女遇到大规模性侵事件后德国警察要检讨他们的应付策略，警察必须要确保类似事件不能重演。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160107_coc_nkorea_hbomb_and_china" target="bbc-mirror">大家谈中国：朝鲜核爆对中国影响并不止吉林地震</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>朝鲜宣布成功进行氢弹试爆，但美国政府及学者普遍对朝鲜的说法表示质疑。美国智库专家周三（1月6日）对BBC中文网表示，作为回应，美国将加强与日本、韩国在东亚地区的军事防御合作。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_us_saudi_relations" target="bbc-mirror">美前驻沙特大使：美国对沙特持续丧失影响力</a>
 </h2>
