@@ -75,7 +75,7 @@
 </h2>
 <p>英国工党3名议员辞去前座议员的职位，以抗议工党领袖杰里米·科尔宾改组影子内阁。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_taiwan_election_diehard" target="bbc-mirror">台湾大选：国民党“死忠部队”的心声</a>
 </h2>
