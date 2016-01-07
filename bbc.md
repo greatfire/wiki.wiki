@@ -69,7 +69,7 @@
 </h2>
 <p>大选年，表述希望还是倾诉不安？美国梦不再鲜活的今天，2016年的总统竞选恐怕也很难找到那种国家新生、阳光普照的感觉。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/01/160107_twletters_tw_election_us_pork" target="bbc-mirror">台湾来鸿：2016大选的美国猪肉大战</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>因为天然气持续从洛杉矶郊区的一个地下储气井外泄，美国加州州长杰瑞·布朗宣布洛杉矶进入紧急状态。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_nkorea_h-bomb_us" target="bbc-mirror">美专家指朝核爆势将导致美日韩加强军事合作</a>
 </h2>
