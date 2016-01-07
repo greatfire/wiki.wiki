@@ -105,7 +105,7 @@
 </h2>
 <p>并不是说朝鲜拥核是针对中国的，而是朝鲜的核威胁影响到了中美日韩的关系，击碎了中国和平稳定大局的想法和做法。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160107_fooc_us_trouble_year" target="bbc-mirror">记者来鸿：美国—步入担惊受怕的一年？</a>
 </h2>
