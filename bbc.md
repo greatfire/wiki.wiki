@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_korea_broadcasting" target="bbc-mirror">朝鲜宣布核试爆后 韩国要恢复宣传广播</a>
+</h2>
+<p>针对平壤宣称成功地试爆了氢弹的消息，韩国成将要恢复对朝鲜进行宣传广播。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_iran_saudi_yemen" target="bbc-mirror">德黑兰：沙特“蓄意”空袭伊朗驻也门使馆</a>
 </h2>
 <p>伊朗国家媒体引述外交部发言人称，驻也门大使馆内的数名工作人员在空袭中受伤。不过当地居民称伊朗大使馆并无损坏。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>英国财政大臣奥斯本认为，中国经济放缓、中东紧张局势和大宗商品价格低迷将影响2016年的全球经济。他说，2016年英国经济“任务严峻”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_charlie_hebdo" target="bbc-mirror">法国讽刺杂志遇袭周年巴黎民众献花纪念</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>朝鲜氢弹试爆发生和朝鲜官方宣言后，作为朝鲜的条约盟国及朝核六方会谈的东道主，中国外交部几小时后举行了记者会，仔细观察本次记者会中方宣示的政策立场，与前三次有微妙差别。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_nkorea_bomb_skorea_press" target="bbc-mirror">韩媒：金正恩“比核弹还危险与不可测”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_migrants_life_jacket" target="bbc-mirror">土耳其警方查获逾千供移民使用伪劣救生衣</a>
 </h2>
 <p>BBC在伊斯坦布尔的记者说，一件正规的救生衣大约价值100英镑，但是许多移民花10英镑就可以买到一件不符合安全标准的伪劣产品。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_taiwan_china_longyingtai" target="bbc-mirror">台湾著名作家龙应台在北京与读者互动</a>
-</h2>
-<p>台湾著名作家龙应台在北京主持了题为《倾听一个人的记忆》的演讲，吸引到了大约200人参加。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
