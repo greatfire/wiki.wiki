@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_nkorea_bomb_skorea_press" target="bbc-mirror">韩媒：金正恩“比核弹还危险与不可测”</a>
+</h2>
+<p>朝鲜在1月6日实施核爆试验，并宣称成功试爆氢弹。韩国社会尚属平静，民众生活未受影响，但媒体纷纷大篇幅报导，7日早上出刊的各大报，纷纷以核试验作为评论重点。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160107_china_stock_market_closed" target="bbc-mirror">中国股市暴跌　本周第二度触发熔断提早收市</a>
 </h2>
 <p>中国股市本周第二度暴跌，做为指标的沪深300指数周四开盘一小时内二度触发熔断机制，跌幅超过7%，依相关规定，两市暂停交易直至收盘。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>BBC在伊斯坦布尔的记者说，一件正规的救生衣大约价值100英镑，但是许多移民花10英镑就可以买到一件不符合安全标准的伪劣产品。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_taiwan_china_longyingtai" target="bbc-mirror">台湾著名作家龙应台在北京与读者互动</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_korea_hydrogen_china" target="bbc-mirror">新闻背景：对于拥核 中朝曾有相似立场？</a>
 </h2>
 <p>朝鲜在领导人金正恩生日前夕宣告氢弹试爆成功，中国在同一天表态指责朝鲜核试验。这同50年前中国首次核试爆后的表态形成巨大反差。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160108_hangout_hongkong_two_systems" target="bbc-mirror">视频讨论预告：香港“一国两制”何去何从？</a>
-</h2>
-<p>2016年伊始，BBC中文网邀请香港的专家学者在谷歌环聊（Google Hangout）开讲，讨论香港“一国两制”的未来。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
