@@ -57,7 +57,7 @@
 </h2>
 <p>因为天然气持续从洛杉矶郊区的一个地下储气井外泄，美国加州州长杰瑞·布朗宣布洛杉矶进入紧急状态。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_nkorea_h-bomb_us" target="bbc-mirror">美专家指朝核爆势将导致美日韩加强军事合作</a>
 </h2>
