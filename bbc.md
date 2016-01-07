@@ -33,7 +33,7 @@
 </h2>
 <p>因为天然气持续从洛杉矶郊区的一个地下储气井外泄，美国加州州长杰瑞·布朗宣布洛杉矶进入紧急状态。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_nkorea_h-bomb_us" target="bbc-mirror">美专家指朝核爆势将导致美日韩加强军事合作</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>朝鲜宣布自己成功试爆了一枚小型化氢弹。如果这一消息属实，这将意味着朝鲜首次进行了这种核武器的实验。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_taiwan_students_protest_huang" target="bbc-mirror">特写：参选立委的台湾学运人物——黄国昌</a>
 </h2>
