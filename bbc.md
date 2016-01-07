@@ -75,7 +75,7 @@
 </h2>
 <p>周四（1月7日）的英国各大报章都发表社评，关注朝鲜本次宣布“成功”试验氢弹后的中国反应。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_cologne_sex_attacks" target="bbc-mirror">德国科隆大规模性侵 官员敦促警察反思</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>台湾和美国隔了个太平洋，但是美国的猪却有可能影响这次的台湾大选和立法委员选举的结果。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160107_china_province_annual_sessions" target="bbc-mirror">中国省级地方两会进入开幕期</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中国政府周三征用民航机完成南海永暑礁新建机场试飞，继上周六首次试飞致越南、菲律宾等国抗议后，再次引起关注。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_viewpoint_nkorea_bomb_china_relations" target="bbc-mirror">观点：朝鲜核爆给中国制造外交新难题</a>
 </h2>
