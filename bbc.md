@@ -63,7 +63,7 @@
 </h2>
 <p>伊朗国家媒体引述外交部发言人称，驻也门大使馆内的数名工作人员在空袭中受伤。不过当地居民称伊朗大使馆并无损坏。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160107_osborne_china_challenge" target="bbc-mirror">英国财相：中国放缓挑战2016全球经济</a>
 </h2>
@@ -75,19 +75,19 @@
 </h2>
 <p>在法国讽刺杂志《查理周刊》遇袭一周年周四的纪念日到来之前，巴黎人纷纷在《查理周刊》从前的办公室前献花和点蜡烛。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_charlie_hebdo" target="bbc-mirror">《查理周刊》袭击周年 巴黎警方击毙一男子</a>
 </h2>
 <p>巴黎警方也紧急召入防爆专家，因为这名男子身上还有金属线。事件发生前几分钟，总统奥朗德刚就巴黎去年的袭击发表讲话。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160107_vid_lung_yingtai" target="bbc-mirror">龙应台主题演讲：“倾听一个人的记忆”</a>
 </h2>
 <p>时隔六年，龙应台再一次来到北京，并于六日下午举行了“倾听一个人的记忆”主题演讲。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160107_press_review" target="bbc-mirror">英媒：&quot;顽童&quot;金正恩根本不在乎“习大大”</a>
 </h2>
