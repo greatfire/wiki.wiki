@@ -57,7 +57,7 @@
 </h2>
 <p>德国高级官员说，科隆妇女遇到大规模性侵事件后德国警察要检讨他们的应付策略，警察必须要确保类似事件不能重演。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160107_coc_nkorea_hbomb_and_china" target="bbc-mirror">大家谈中国：朝鲜核爆对中国影响并不止吉林地震</a>
 </h2>
