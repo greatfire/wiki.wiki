@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160107_china_province_annual_sessions" target="bbc-mirror">中国省级地方两会进入开幕期</a>
+</h2>
+<p>中国省级地方两会进入开幕期，“十三五计划”的地方发展计划、地方如何制定国内生产总值（GDP）、“全面二孩”的地方配套政策都是今年度地方两会的重点。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160107_china_land_test_flights_reax" target="bbc-mirror">中国征用民航机完成永暑礁机场试飞引发关注</a>
+</h2>
+<p>中国政府周三征用民航机完成南海永暑礁新建机场试飞，继上周六首次试飞致越南、菲律宾等国抗议后，再次引起关注。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_viewpoint_nkorea_bomb_china_relations" target="bbc-mirror">观点：朝鲜核爆给中国制造外交新难题</a>
 </h2>
 <p>朝鲜氢弹试爆发生和朝鲜官方宣言后，作为朝鲜的条约盟国及朝核六方会谈的东道主，中国外交部几小时后举行了记者会，仔细观察本次记者会中方宣示的政策立场，与前三次有微妙差别。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_cologne_police" target="bbc-mirror">科隆性侵：德国内政部长批评警察不作为</a>
 </h2>
 <p>德国内政部长托马斯•德迈齐埃在科隆新年除夕女性受到群体性侵问题上强烈批评德国警察处理不当。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_north_korea_bomb_question" target="bbc-mirror">国际社会质疑朝鲜氢弹试验成功</a>
-</h2>
-<p>朝鲜官方周三宣布，已经成功进行了氢弹试验，但一些国家和专家都对此提出了质疑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160106_press_review" target="bbc-mirror">英媒：中国在朝鲜核试问题上显得无力</a>
-</h2>
-<p>周三（6日），英国各大报章的网站均以朝鲜宣称成功进行了一次氢弹试验作为头条新闻。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
