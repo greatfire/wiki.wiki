@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160107_vid_lung_yingtai" target="bbc-mirror">龙应台主题演讲：“倾听一个人的记忆”</a>
+</h2>
+<p>时隔六年，龙应台再一次来到北京，并于六日下午举行了“倾听一个人的记忆”主题演讲。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160107_press_review" target="bbc-mirror">英媒：&quot;顽童&quot;金正恩根本不在乎“习大大”</a>
+</h2>
+<p>周四（1月7日）的英国各大报章都发表社评，关注朝鲜本次宣布“成功”试验氢弹后的中国反应。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_cologne_sex_attacks" target="bbc-mirror">德国科隆大规模性侵 官员敦促警察反思</a>
 </h2>
 <p>德国高级官员说，科隆妇女遇到大规模性侵事件后德国警察要检讨他们的应付策略，警察必须要确保类似事件不能重演。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160107_coc_nkorea_hbomb_and_china" target="bbc-mirror">大家谈中国：朝鲜核爆对中国影响并不止吉林地震</a>
 </h2>
@@ -81,7 +93,7 @@
 </h2>
 <p>朝鲜宣布成功进行氢弹试爆，但美国政府及学者普遍对朝鲜的说法表示质疑。美国智库专家周三（1月6日）对BBC中文网表示，作为回应，美国将加强与日本、韩国在东亚地区的军事防御合作。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_us_saudi_relations" target="bbc-mirror">美前驻沙特大使：美国对沙特持续丧失影响力</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_background_h_bomb" target="bbc-mirror">新闻背景：氢弹和原子弹有什么不同</a>
 </h2>
 <p>朝鲜宣布自己成功试爆了一枚小型化氢弹。如果这一消息属实，这将意味着朝鲜首次进行了这种核武器的实验。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160106_taiwan_students_protest_huang" target="bbc-mirror">特写：参选立委的台湾学运人物——黄国昌</a>
-</h2>
-<p>曾经是台湾“太阳花学运“领导人物之一的黄国昌，投身新北市立委选举，面对着从未有过的挑战。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160106_video_taiwan_firstime_voters" target="bbc-mirror">视频：台湾大选“首投族”的心声</a>
-</h2>
-<p>台湾大选在即，对于首次投票的年轻人来说，他们关心的是什么，又会做出什么选择呢？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
