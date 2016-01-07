@@ -64,6 +64,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160107/t07appraisal/" target="nyt-mirror">富人们的“超级高楼”改变纽约天际线</a>
+</h2>
+<p>科技进步和富人置产的需求，让纽约的天际线经历着巨大变化。城市规划中疯狂崛起的“超级高楼”，使交通拥堵，城市景观受到影响。超级高楼将会带来一个怎样的纽约？                Ángel Franco/The New York Times                玛丽·罗，市政艺术社团执行副主席。她身后是中央公园的绵羊草坪，以及充满新建高楼的城市天际线，她本人反对这些新建的高楼。                                    Ángel Franco/The New York Times                    432公园大道大厦高达1396...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160107/c07manta/" target="nyt-mirror">含毒物的膨鱼鳃成了“万灵药”，危及物种生存</a>
 </h2>
 <p>膨鱼鳃被商贩包装成包治百病的万灵药，在中药市场上走红，导致膨鱼被过度捕捞，濒临灭绝。但它从未被认定为中药，也没有证据支持其药用价值，重金属和致癌物还严重超标。                Adam Dean for The New York Times                中国广州，几家售卖中药材的店铺，其中的商品就有膨鱼鳃。全球蝠鲼数量剧减，意味着膨鱼鳃可能会很快从这些市场上消失。                                    Adam Dean for The New York Times                    广州一家专卖中药材的商铺中...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160106/c06abeles/" target="nyt-mirror">“望子成龙”让我们的孩子病了吗？</a>
 </h2>
 <p>人们对教育的期望已经失控。对成功的追求不仅没有促使孩子茁壮成长，反而损害了他们的健康，破坏了他们的潜力。现代教育让他们患病了。                Lale Westvind                                圣路易斯大学医学院(St. Louis University School of Medicine)儿科医生和教授斯图尔特·斯莱文(Stuart Slavin)，对压力的影响有所研究。在发现他的医学院学生中，焦虑和抑郁占有惊人比率之后，斯莱文博士和他的同事们重新制定了课程大纲：对入门课程实施及格、不及格的分级，每隔一周放半天假，并建立学习小组以加强学...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160106/c06koreacoast/" target="nyt-mirror">韩国农村的核电之痛：是救世主，还是丧钟？</a>
-</h2>
-<p>偏远农村盈德郡日益衰微，为争取政府补贴增加收入，民众曾将核电站视为唯一的希望。但核电站事故和丑闻令怀疑和焦虑逐渐蔓延，村民们陷入争论：核电站会终结一切吗？                Jean Chung for The New York Times                韩国盈德郡的海滨餐馆。盈德郡的人口从1974年的11.3万减少至3.8万，而且还会进一步减少。近些年来，该地区的死亡人数达到出生人数的四倍。                                    Jean Chung for The New York Times                   ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
