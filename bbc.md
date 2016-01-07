@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160107_china_stocks_circuit_breaker" target="bbc-mirror">上交所：1月8日起暂停实施指数熔断机制</a>
+</h2>
+<p>与此同时有消息说，深交所和中金所也决定于1月8日起暂停实施指数熔断。不过上述消息未能得到官方证实。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_korea_broadcasting" target="bbc-mirror">朝鲜宣布核试爆后 韩国要恢复宣传广播</a>
 </h2>
 <p>针对平壤宣称成功地试爆了氢弹的消息，韩国成将要恢复对朝鲜进行宣传广播。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160107_china_nkorea_reax" target="bbc-mirror">中国回应外界批评对朝鲜政策：“不敢苟同”</a>
+</h2>
+<p>中国外交部发言人说，那些指责中国做得不够的人应该扪心自问，他们做了多少建设性的努力。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -111,7 +123,7 @@
 </h2>
 <p>中国股市本周第二度暴跌，做为指标的沪深300指数周四开盘一小时内二度触发熔断机制，跌幅超过7%，依相关规定，两市暂停交易直至收盘。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_california_emergency_methane_leak" target="bbc-mirror">洛杉矶天然气外泄 加州宣布进入紧急状态</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_nkorea_h-bomb_us" target="bbc-mirror">美专家指朝核爆势将导致美日韩加强军事合作</a>
 </h2>
 <p>朝鲜宣布成功进行氢弹试爆，但美国政府及学者普遍对朝鲜的说法表示质疑。美国智库专家周三（1月6日）对BBC中文网表示，作为回应，美国将加强与日本、韩国在东亚地区的军事防御合作。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_us_saudi_relations" target="bbc-mirror">美前驻沙特大使：美国对沙特持续丧失影响力</a>
-</h2>
-<p>美国前驻沙特大使傅立民接受BBC中文网采访时说，这次美国没有在沙特和伊朗之间发生冲突时选边站，美国在这件事上更像中国了。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_migrants_life_jacket" target="bbc-mirror">土耳其警方查获逾千供移民使用伪劣救生衣</a>
-</h2>
-<p>BBC在伊斯坦布尔的记者说，一件正规的救生衣大约价值100英镑，但是许多移民花10英镑就可以买到一件不符合安全标准的伪劣产品。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
