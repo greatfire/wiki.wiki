@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160107_osborne_china_challenge" target="bbc-mirror">英国财相：中国放缓挑战2016全球经济</a>
+</h2>
+<p>英国财政大臣奥斯本认为，中国经济放缓、中东紧张局势和大宗商品价格低迷将影响2016年的全球经济。他说，2016年英国经济“任务严峻”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_charlie_hebdo" target="bbc-mirror">法国讽刺杂志遇袭周年巴黎民众献花纪念</a>
 </h2>
 <p>在法国讽刺杂志《查理周刊》遇袭一周年周四的纪念日到来之前，巴黎人纷纷在《查理周刊》从前的办公室前献花和点蜡烛。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_charlie_hebdo" target="bbc-mirror">《查理周刊》袭击周年 巴黎警方击毙一男子</a>
+</h2>
+<p>巴黎警方也紧急召入防爆专家，因为这名男子身上还有金属线。事件发生前几分钟，总统奥朗德刚就巴黎去年的袭击发表讲话。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -33,7 +45,7 @@
 </h2>
 <p>周四（1月7日）的英国各大报章都发表社评，关注朝鲜本次宣布“成功”试验氢弹后的中国反应。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_cologne_sex_attacks" target="bbc-mirror">德国科隆大规模性侵 官员敦促警察反思</a>
 </h2>
@@ -57,7 +69,7 @@
 </h2>
 <p>台湾和美国隔了个太平洋，但是美国的猪却有可能影响这次的台湾大选和立法委员选举的结果。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160107_china_province_annual_sessions" target="bbc-mirror">中国省级地方两会进入开幕期</a>
 </h2>
@@ -69,7 +81,7 @@
 </h2>
 <p>中国政府周三征用民航机完成南海永暑礁新建机场试飞，继上周六首次试飞致越南、菲律宾等国抗议后，再次引起关注。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_viewpoint_nkorea_bomb_china_relations" target="bbc-mirror">观点：朝鲜核爆给中国制造外交新难题</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160106_uk_china_visa" target="bbc-mirror">中英两国互为对方国民颁发2年多次签证</a>
 </h2>
 <p>英国政府星期五（19日）说，可以允许中国游客和商务旅行者用单一手续一并申请英国和欧洲国家的签证。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_un_nkorea_nuclear_test" target="bbc-mirror">朝鲜核试：安理会强烈谴责 将进一步施制裁</a>
-</h2>
-<p>朝鲜宣布成功进行氢弹试验，联合国安理会举行紧急会议，会后发表声明，表示同意对朝鲜采取进一步的制裁措施。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160106_un_nkorea_nuclear_test" target="bbc-mirror">朝鲜核试：安理会强烈谴责 将进一步制裁</a>
-</h2>
-<p>朝鲜宣布成功进行氢弹试验，联合国安理会举行紧急会议，会后发表声明，一致同意对朝鲜采取进一步的制裁措施。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
