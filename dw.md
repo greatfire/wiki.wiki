@@ -255,7 +255,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HZeu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆警魂夜：警方确认十余名嫌疑人</a>
 </h2>
@@ -294,7 +294,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HZhe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“不应有‘国家队’的存在”</a>
 </h2>
@@ -564,7 +564,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HZXW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国股市再暴跌 证监会暂停熔断机制</a>
 </h2>
@@ -606,7 +606,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HZKG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：李波的失踪和北京的长手臂</a>
 </h2>
