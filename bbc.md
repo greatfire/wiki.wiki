@@ -57,7 +57,7 @@
 </h2>
 <p>中国证监会取消“熔断机制”后的首个交易日，中国股市指数回升。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_western_australia_bushfire" target="bbc-mirror">澳大利亚西部山火摧毁当地近百房屋</a>
 </h2>
