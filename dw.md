@@ -121,7 +121,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HZts?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维和人员性侵少女 联合国管不住自己的兵</a>
 </h2>
