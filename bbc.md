@@ -57,7 +57,7 @@
 </h2>
 <p>德国科隆发生大批女性遭性侵事件后，当地的一位母亲跟BBC谈到了她的所思所想。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160107_uk_china_new_visa" target="bbc-mirror">英对华推出两年多次往返签证 如何解读？</a>
 </h2>
