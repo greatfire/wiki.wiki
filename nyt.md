@@ -64,6 +64,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160108/c08netflix/" target="nyt-mirror">Netflix扩张全球电视网，中国不在服务区</a>
+</h2>
+<p>Netflix本周宣布已在全球190个国家推出流媒体电视服务，用户可观看原创剧集及持牌电视节目。该公司海外业务扩张加速，但其业务目前尚未能覆盖中国。                Robyn Beck/Agence France-Presse — Getty Images                Netflix的首席执行官里德·哈斯廷斯在拉斯维加斯举行的国际消费类电子产品展上发表主题演讲称：“此时此刻，你正在见证一个全球性电视网络的诞生”。                周三，Netflix几乎在全世界所有国家正式启动了其流媒体电视服务，该公司以此意外之举加速进程，为求在2016年年底前...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160107/c07db-markets/" target="nyt-mirror">人民币继续贬值，股市暴跌再熔断</a>
 </h2>
 <p>中国央行周四将人民币汇率下调至2011年以来的最低点，引发股市狂跌，触发熔断机制，导致停市。各股跌幅超过7%。这是本周第二天熔断机制被触发。                Rolex Dela Pena/European Pressphoto Agency                北京，在股市停盘后，在证券经纪公司的一名投资人。                                    via Reuters                    周四，中国股市开盘开始不到半小时，新的熔断机制再次开启。                    香港——周四，关于人民币汇率和中国...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/real-estate/20160107/t07okura/" target="nyt-mirror">无人不爱的东京大仓酒店，如何说再见？</a>
 </h2>
 <p>大仓酒店融合了日本传统元素和西方现代派风格，被很多人视为东京战后最伟大的建筑财富。拆除重建引发了许多外国人，尤其是设计师的抗议，人们担忧东京正在失去多层次性。                Jeremie Souteyrat for The New York Times                东京大仓酒店陈旧的主楼已经被拆除。新的主楼将于2019年启用。                                    Top, Jeremie Souteyrat for The New York Times; bottom, Taniguchi and Associates   ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160107/t07tmag-sign-t/" target="nyt-mirror">旅行中追求“真实”，有意义吗？</a>
-</h2>
-<p>度假旅行，尤其是奢华旅行的核心实质在于，向游客献上非典型的体验。旅行企业渴望向我们展示非同寻常的、回家后再也看不到的景象，实际上那与当地人的日常生活也无限遥远。                Susan Meiselas/Magnum Photos                新几内亚的西巴布亚省，印尼游客站在达尼部落成员前合影。该部落保留了很多石器时代的装束和习俗，会向有幸观赏他们的游客收费。                                    Alison Wright/National Geographic/Getty Images                  ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
