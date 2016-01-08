@@ -50,13 +50,19 @@
 </h2>
 <p>对中国投资人来说，2016年有一个凄凉的开局。开年前四个交易日中，大盘暴跌，两度触发熔断。你有何感想？又有怎样的股市经历？欢迎告诉中文网。                Rolex Dela Pena/European Pressphoto Agency                北京，在股市停盘后，在证券经纪公司的一名投资人。                对于中国投资人来说，2016年有一个凄凉的开局。新年第一个交易日，股市暴跌，首次触发了新设立的熔断机制。仅隔两天，受人民币贬值的影响，大盘再次跳水，A股两次熔断，直至停盘，全天交易仅15分钟，史无前例。周四晚，证监会连夜宣布熔断机制暂...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160108/c08first-draft-donald/" target="nyt-mirror">特朗普主张向中国征收高关税</a>
 </h2>
 <p>共和党总统竞选人特朗普公开阐述他的对华贸易政策。他说应该对中国商品征收45%的关税，反制中国的贸易政策。中国今年可能成为美国最大贸易伙伴。                Ian Thomas Jansen-Lonnquist for The New York Times                本周二，唐纳德·J·特朗普的支持者参加在新罕布什尔州克莱蒙特的史蒂文斯高中举行的竞选集会。                唐纳德·J·特朗普(Donald J. Trump)表示，他希望对从中国进口的商品征收45%的关税。在与《纽约时报》编委会成员进行内容广泛的交流时，他提出了这一主张。对于一些武...</p>
 <p>
 	<small> ============== 9小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160108/c08db-impact/" target="nyt-mirror">中国经济震荡会冲击全球市场吗？</a>
+</h2>
+<p>这在很大程度上取决于中国如何管理人民币汇率。汇率的不确定性可能加剧全球金融市场的风险，也可能对其他国家的实体经济带来重创。但目前的市场风暴也许并没有那么可怕。                Agence France-Presse — Getty Images                本周四，上海的一块屏幕显示了股市走势。                                                                            七年前，美国经济的崩溃给世界其他地方带来了灾难。在那之后，这种害群之马的角色又转由欧洲扮演，那里的主权债务危机常常在全...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160108/c08hongkong/" target="nyt-mirror">“禁书”书商失踪事件令香港人人自危</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160106/c06delhi/" target="nyt-mirror">印度汽车尾号限行，街道清静了空气没见好</a>
 </h2>
 <p>德里尝试私家车单双号限行，措施进入第四天，中心城区车辆稀少，猴子漫步。印度富人阶层很不适应，抱怨生活方式被强行改变。限行对空气质量的影响也待观察。                Tsering Topgyal/Associated Press                周一上午，德里笼罩在雾霾中。为了抗击污染，德里在进行为期两周的车辆限行尝试，周一进入到第四天。                                    Tsering Topgyal/Associated Press                    新德里一处拥挤的地铁站。为了抗击污染，德里在进行为期两周...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/real-estate/20160107/t07okura/" target="nyt-mirror">无人不爱的东京大仓酒店，如何说再见？</a>
-</h2>
-<p>大仓酒店融合了日本传统元素和西方现代派风格，被很多人视为东京战后最伟大的建筑财富。拆除重建引发了许多外国人，尤其是设计师的抗议，人们担忧东京正在失去多层次性。                Jeremie Souteyrat for The New York Times                东京大仓酒店陈旧的主楼已经被拆除。新的主楼将于2019年启用。                                    Top, Jeremie Souteyrat for The New York Times; bottom, Taniguchi and Associates   ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
