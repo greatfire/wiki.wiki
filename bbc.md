@@ -21,13 +21,13 @@
 </h2>
 <p>1月8日据传是朝鲜领导人金正恩的生日。朝鲜本周宣布试爆氢弹成功，让人们把目光再次聚焦在他身上。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160108_video_who_is_kim_jungun" target="bbc-mirror">视频： 谁是金正恩？</a>
 </h2>
 <p>1月8日据传是朝鲜领导人金正恩的生日。朝鲜本周宣布试爆氢弹成功，让人们把目光再次聚焦在他身上。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_us_missle_wrongly_shipped" target="bbc-mirror">导弹错运至古巴 美国担忧哈瓦那拆解</a>
 </h2>
