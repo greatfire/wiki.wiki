@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_china_maritime_us_diplomacy" target="bbc-mirror">五角大楼：中国永暑礁试飞“提升紧张情势”</a>
+</h2>
+<p>美国五角大楼警告说，中国飞机近日在南海争议岛礁——永暑礁新建机场试飞的举动将提升区域紧张情势，并带来不稳定因素。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_cologne_attacks" target="bbc-mirror">报告称科隆性侵规模巨大 警察无法应对</a>
 </h2>
 <p>德国警方的一份内部报告说，新年除夕夜在科隆火车站附近，妇女们被迫在喝醉酒和富有进攻性的男性人群的攻击中奔逃。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_us_nkorea_china_kerry" target="bbc-mirror">克里：中国对朝鲜的做法已经失败</a>
 </h2>
@@ -63,13 +69,13 @@
 </h2>
 <p>周四中国深证成指与沪指双双低开，开盘15分钟内，沪深300跌至5%，触发熔断机制。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160107_china_stocks_circuit_breaker" target="bbc-mirror">上交所：1月8日起暂停实施指数熔断机制</a>
 </h2>
 <p>与此同时有消息说，深交所和中金所也决定于1月8日起暂停实施指数熔断。不过上述消息未能得到官方证实。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_korea_broadcasting" target="bbc-mirror">朝鲜宣布核试爆后 韩国要恢复宣传广播</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160107_coc_nkorea_hbomb_and_china" target="bbc-mirror">大家谈中国：朝鲜核爆对中国影响并不止吉林地震</a>
 </h2>
 <p>并不是说朝鲜拥核是针对中国的，而是朝鲜的核威胁影响到了中美日韩的关系，击碎了中国和平稳定大局的想法和做法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160107_fooc_us_trouble_year" target="bbc-mirror">记者来鸿：美国—步入担惊受怕的一年？</a>
-</h2>
-<p>大选年，表述希望还是倾诉不安？美国梦不再鲜活的今天，2016年的总统竞选恐怕也很难找到那种国家新生、阳光普照的感觉。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
