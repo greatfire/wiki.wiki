@@ -33,7 +33,7 @@
 </h2>
 <p>美国五角大楼警告说，中国飞机近日在南海争议岛礁——永暑礁新建机场试飞的举动将提升区域紧张情势，并带来不稳定因素。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_cologne_attacks" target="bbc-mirror">报告称科隆性侵规模巨大 警察无法应对</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>美国共和党重量级议员表示，南海紧张局势凸显美国保持强大海军的必要性，以起到威慑作用。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160107_uk_hungary_migrants" target="bbc-mirror">匈总理称匈牙利人在英国就业不应受歧视</a>
 </h2>
