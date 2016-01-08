@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_egypt_hotel_attack" target="bbc-mirror">埃及红海酒店遭袭击 3名外国游客受伤</a>
+</h2>
+<p>埃及红海度假胜地胡尔加达一家酒店遭到两名持刀男子袭击，造成3名外国游客受伤。一名凶嫌被保安部队击毙。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_us_police_gunman" target="bbc-mirror">费城枪击案：同情IS男子开枪攻击警察</a>
 </h2>
 <p>美国警方说，一名自称同情“伊斯兰国”（IS）极端组织的男子周五（8日）在费城向一名警察连续开枪射击，造成重伤。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>美国共和党总统竞选领跑者特朗普称，一旦当选将对中国出口美国的产品课征高额关税。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_is_execution_mother" target="bbc-mirror">“伊斯兰国”一武装分子当众处死生母</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160108_business_vegas_hoverboard" target="bbc-mirror">中国“仿造产品”维加斯展览被查封</a>
 </h2>
 <p>一家中国公司在维加斯消费者电子产品展览会的展台因侵权仿造指控被美联邦法警查封。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160108_china_stock_black_humour" target="bbc-mirror">中国暂停股市熔断机制后的“黑色幽默”</a>
-</h2>
-<p>中国股市新年遭遇股灾，四天内两度提前收市。各路股民和写手纷纷投入到对“熔断机制”的口诛笔伐当中。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
