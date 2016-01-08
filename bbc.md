@@ -39,7 +39,7 @@
 </h2>
 <p>中国河南正在建造的一尊近37米高的巨型毛泽东金色雕像，总造价近300万元，据称拆除的理由是建造塑像没有得到当局批准。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_cologne_police_chief_removed" target="bbc-mirror">性侵事件发酵 科隆警察局长被“临时退休”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>德国开始出版希特勒的《我的奋斗》,引发不同凡响。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_korea_broadcast" target="bbc-mirror">平壤集会庆祝核试 朝韩均重启宣传广播</a>
 </h2>
