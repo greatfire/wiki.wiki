@@ -21,13 +21,13 @@
 </h2>
 <p>1月8日据传是朝鲜领导人金正恩的生日。朝鲜本周宣布试爆氢弹成功，让人们把目光再次聚焦在他身上。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160108_video_who_is_kim_jungun" target="bbc-mirror">视频： 谁是金正恩？</a>
 </h2>
 <p>1月8日据传是朝鲜领导人金正恩的生日。朝鲜本周宣布试爆氢弹成功，让人们把目光再次聚焦在他身上。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_us_missle_wrongly_shipped" target="bbc-mirror">导弹错运至古巴 美国担忧哈瓦那拆解</a>
 </h2>
@@ -45,13 +45,13 @@
 </h2>
 <p>中国被迫暂停“熔断机制”、中国股市动荡影响全球市场信心，是今天英国报章关注焦点。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160108_press" target="bbc-mirror">英媒：“熔断”被断 “中国恐慌”殃及全球市场</a>
 </h2>
 <p>中国被迫暂停“熔断机制”、中国股市动荡影响全球市场信心，是今天英国报章关注焦点。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160108_business_vegas_hoverboard" target="bbc-mirror">中国“仿造产品”拉斯维加斯展览被查封</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>中国证监会取消“熔断机制”后的首个交易日，中国股市指数回升。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_western_australia_bushfire" target="bbc-mirror">澳大利亚西部山火摧毁当地近百房屋</a>
 </h2>
