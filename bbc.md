@@ -45,7 +45,7 @@
 </h2>
 <p>美国国务卿克里表示，中国对朝鲜采取的做法已经失败，现在与朝鲜打交道，不能再“一切照旧”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_biden_president_running" target="bbc-mirror">美国副总统拜登懊悔自己没参加总统竞选</a>
 </h2>
