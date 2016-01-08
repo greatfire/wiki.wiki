@@ -33,13 +33,13 @@
 </h2>
 <p>美国警方说，一名自称同情“伊斯兰国”（IS）极端组织的男子周五（8日）在费城向一名警察连续开枪射击，造成重伤。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160108_video_explainer_circuit_breaker" target="bbc-mirror">视频：什么是股市指数熔断机制？</a>
 </h2>
 <p>中国大陆股市四天内两次触及熔断，导致提前收市。到底什么是熔断？又是怎么运作的呢？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160108_mao_statue" target="bbc-mirror">河南农村巨大金色毛泽东塑像被当局拆除</a>
 </h2>
