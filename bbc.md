@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160108_video_explainer_circuit_breaker" target="bbc-mirror">视频：什么是股市指数熔断机制？</a>
+</h2>
+<p>中国大陆股市四天内两次触及熔断，导致提前收市。到底什么是熔断？又是怎么运作的呢？</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_cologne_police_chief_removed" target="bbc-mirror">性侵事件发酵 科隆警察局长被“临时退休”</a>
 </h2>
 <p>科隆火车站跨年夜发生大规模性侵事件后，德国北威州内政部部长宣布科隆警察局局长”临时退休“，以便“恢复公众对警方的信任”。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>美国共和党总统竞选领跑者特朗普称，一旦当选将对中国出口美国的产品课征高额关税。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_is_execution_mother" target="bbc-mirror">“伊斯兰国”一武装分子当众处死生母</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>刚过“凤爪女”， 又现“瓜子男”。要杜绝地铁里不文明的行为，需要从意识上进行彻底的转变、从娃娃抓起。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160108_hongkong_bookstore_eu_reax" target="bbc-mirror">香港铜锣湾书店五人失踪 欧盟指：“极度令人忧虑”</a>
-</h2>
-<p>欧盟周四指香港铜锣湾书店五名股东职员失踪事件“极度令人忧虑”，呼吁各方展开调查。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
