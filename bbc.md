@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160108_mao_statue" target="bbc-mirror">河南农村巨大金色毛泽东塑像被当局拆除</a>
+</h2>
+<p>中国河南正在建造的一尊近37米高的巨型毛泽东金色雕像，总造价近300万元，据称拆除的理由是建造塑像没有得到当局批准。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_cologne_police_chief_removed" target="bbc-mirror">性侵事件发酵 科隆警察局长被“临时退休”</a>
 </h2>
 <p>科隆火车站跨年夜发生大规模性侵事件后，德国北威州内政部部长宣布科隆警察局局长”临时退休“，以便“恢复公众对警方的信任”。</p>
@@ -93,13 +99,13 @@
 </h2>
 <p>中国被迫暂停“熔断机制”、中国股市动荡影响全球市场信心，是今天英国报章关注焦点。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160108_press" target="bbc-mirror">英媒：“熔断”被断 “中国恐慌”殃及全球市场</a>
 </h2>
 <p>中国被迫暂停“熔断机制”、中国股市动荡影响全球市场信心，是今天英国报章关注焦点。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160108_business_vegas_hoverboard" target="bbc-mirror">中国“仿造产品”拉斯维加斯展览被查封</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>一个谎言制造的“丑闻”，彰显了一个令人尴尬的事实：公共场合母乳喂奶依然是个事儿。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160108_coc_tube_manner" target="bbc-mirror">大家谈中国：出行文明，谁来守护？</a>
-</h2>
-<p>刚过“凤爪女”， 又现“瓜子男”。要杜绝地铁里不文明的行为，需要从意识上进行彻底的转变、从娃娃抓起。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
