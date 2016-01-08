@@ -45,19 +45,19 @@
 </h2>
 <p>美国副总统拜登说，他对自己没有参加2016年总统竞选而感到懊悔，但他同时表示这对他和他的家庭是一个正确的决定。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_us_navy_china_sea" target="bbc-mirror">南海争议发酵 美共和党议员吁加强海军</a>
 </h2>
 <p>美国共和党重量级议员表示，南海紧张局势凸显美国保持强大海军的必要性，以起到威慑作用。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160107_uk_hungary_migrants" target="bbc-mirror">匈总理称匈牙利人在英国就业不应受歧视</a>
 </h2>
 <p>匈牙利总理欧尔班在布达佩斯对到访的英国首相卡梅伦说，匈牙利人有权在欧盟内部的任何地方就业，在英国工作的匈牙利人不是寄生虫。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_cologne_sex_assault_incident_gch_letter" target="bbc-mirror">“这儿像战场”—— 来自科隆的一封信</a>
 </h2>
