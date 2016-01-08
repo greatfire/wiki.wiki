@@ -64,6 +64,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160107/c07db-markets/" target="nyt-mirror">人民币继续贬值，股市暴跌再熔断</a>
+</h2>
+<p>中国央行周四将人民币汇率下调至2011年以来的最低点，引发股市狂跌，触发熔断机制，导致停市。各股跌幅超过7%。这是本周第二天熔断机制被触发。                Rolex Dela Pena/European Pressphoto Agency                北京，在股市停盘后，在证券经纪公司的一名投资人。                                    via Reuters                    周四，中国股市开盘开始不到半小时，新的熔断机制再次开启。                    香港——周四，关于人民币汇率和中国...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160108/c08db-chinaviews/" target="nyt-mirror">人民币贬值吓坏市场，失控前兆还是幕后设计？</a>
 </h2>
 <p>人民币突然显著贬值，引发抛售，中国再次让世界紧张。这也许是中国决策者有意而为，但也可能说明经济政策的失败。无论怎样，投资者已在做最坏的预期。不到半年的时间，就第二次出现了中国的市场动荡令全世界紧张的景象。就像去年8月一样，这次的触发点也是人民币突然显著贬值，继而连累中国股市大跌。尽管抛售的原因还不清楚，但是在其他国家看来，这不是什么好兆头。在不到四天里的时间里，人民币对美元的汇率就下跌了1.5%，只比去年夏天发生的让全球投资者出乎意料的一次性贬值幅度略低。最近出现的这次贬值引发中国股市抛售潮，两次触发了熔断机制。在这一机制下，中国股市会在沪深300指数下跌超过7%时停止交易。周四早晨，股市在开...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160107/t07tmag-sign-t/" target="nyt-mirror">旅行中追求“真实”，有意义吗？</a>
 </h2>
 <p>度假旅行，尤其是奢华旅行的核心实质在于，向游客献上非典型的体验。旅行企业渴望向我们展示非同寻常的、回家后再也看不到的景象，实际上那与当地人的日常生活也无限遥远。                Susan Meiselas/Magnum Photos                新几内亚的西巴布亚省，印尼游客站在达尼部落成员前合影。该部落保留了很多石器时代的装束和习俗，会向有幸观赏他们的游客收费。                                    Alison Wright/National Geographic/Getty Images                  ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160106/c06delhi/" target="nyt-mirror">印度汽车限行应对雾霾，精英阶层抱怨</a>
-</h2>
-<p>为应对不断恶化的空气污染，德里开始实行私家车单双号限行。但该政策的可执行性遭质疑，习惯了随时有司机待命的精英阶级更是竭力反对。环境专家称实际效果也可能有限。                Tsering Topgyal/Associated Press                周一上午，德里笼罩在雾霾中。为了抗击污染，德里在进行为期两周的车辆限行尝试，周一进入到第四天。                                    Tsering Topgyal/Associated Press                    新德里一处拥挤的地铁站。为了抗击污染，德里在进...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
