@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160108_video_who_is_kim_jungun" target="bbc-mirror">视频： 谁是金正恩？</a>
+</h2>
+<p>1月8日据传是朝鲜领导人金正恩的生日。朝鲜本周宣布试爆氢弹成功，让人们把目光再次聚焦在他身上。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_world_belgium_paris_site" target="bbc-mirror">比利时称发现巴黎袭击案策划据点</a>
 </h2>
 <p>比利时联邦检查署表示，证据显示年前突击搜查的一处布鲁塞尔公寓是巴黎袭击的策划据点。</p>
@@ -24,6 +30,12 @@
 	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160108_press" target="bbc-mirror">“熔断”被断 “中国恐慌”殃及全球市场</a>
+</h2>
+<p>中国被迫暂停“熔断机制”、中国股市动荡影响全球市场信心，是今天英国报章关注焦点。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160108_press" target="bbc-mirror">英媒：“熔断”被断 “中国恐慌”殃及全球市场</a>
 </h2>
 <p>中国被迫暂停“熔断机制”、中国股市动荡影响全球市场信心，是今天英国报章关注焦点。</p>
 <p>
@@ -63,7 +75,7 @@
 </h2>
 <p>刚过“凤爪女”， 又现“瓜子男”。要杜绝地铁里不文明的行为，需要从意识上进行彻底的转变、从娃娃抓起。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160108_hongkong_bookstore_eu_reax" target="bbc-mirror">香港铜锣湾书店五人失踪 欧盟指：“极度令人忧虑”</a>
 </h2>
@@ -87,7 +99,7 @@
 </h2>
 <p>澳大利亚西部发生大规模山火，大火已将当地95栋房屋烧毁。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_china_maritime_us_diplomacy" target="bbc-mirror">五角大楼：中国永暑礁试飞“提升紧张情势”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160107_uk_hungary_migrants" target="bbc-mirror">匈总理称匈牙利人在英国就业不应受歧视</a>
 </h2>
 <p>匈牙利总理欧尔班在布达佩斯对到访的英国首相卡梅伦说，匈牙利人有权在欧盟内部的任何地方就业，在英国工作的匈牙利人不是寄生虫。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_cologne_sex_assault_incident_gch_letter" target="bbc-mirror">“这儿像战场”—— 来自科隆的一封信</a>
-</h2>
-<p>德国科隆发生大批女性遭性侵事件后，当地的一位母亲跟BBC谈到了她的所思所想。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160107_uk_china_new_visa" target="bbc-mirror">英对华推出两年多次往返签证 如何解读？</a>
-</h2>
-<p>英国将从本月11日起正式实施对华2年多次入境访问签证，签证费用为85英镑，与现行的6个月访客签证费用一致。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
