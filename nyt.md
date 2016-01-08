@@ -32,13 +32,13 @@
 </h2>
 <p>共和党总统竞选人特朗普公开阐述他的对华贸易政策。他说应该对中国商品征收45%的关税，反制中国的贸易政策。中国今年可能成为美国最大贸易伙伴。                Ian Thomas Jansen-Lonnquist for The New York Times                本周二，唐纳德·J·特朗普的支持者参加在新罕布什尔州克莱蒙特的史蒂文斯高中举行的竞选集会。                唐纳德·J·特朗普(Donald J. Trump)表示，他希望对从中国进口的商品征收45%的关税。在与《纽约时报》编委会成员进行内容广泛的交流时，他提出了这一主张。对于一些武...</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160108/c08hongkong/" target="nyt-mirror">“禁书”书商失踪事件令香港人人自危</a>
 </h2>
 <p>台媒曝光失踪书商李波的“亲笔信”，称其自行返回大陆配合调查，但真实性遭到质疑。香港民众对大陆越过法律界限强化全面控制的担忧不断加剧。此事也引发中英间微妙对抗。                Anthony Wallace/Agence France-Presse — Getty Images                本周，抗议者手持五名失踪出版商的照片。                香港——一位专门出版有关中国领导人的八卦书籍的香港编辑消失了。他的妻子向警方作了有人失踪的报案。但在接到一份传真后，突然撤案，传真显然是在她丈夫的笔体，称他自愿前往中国内地，协助一项调查。香港边境官员却没有...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160107/c07db-markets/" target="nyt-mirror">中国股市再次熔断，A股收盘</a>
 </h2>
