@@ -17,6 +17,25 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HaOo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆警察局局长“临时退休”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据德新社报道，科隆火车站跨年夜发生大规模性骚扰事件后，受到外界大量批评指责的科隆警察局局长阿尔博斯（Wolfgang Albers）将"临时退休"。德新社与科隆地方报纸《科隆新闻报》（Kölner Stadt-Anzeiger）是周五由政界获得此消息。阿尔博斯主要被指责未在事发后及时告知大众实情，并且隐瞒嫌疑人的身份背景。</p>
+<p>
+去年跨年夜科隆和汉堡等城市分别发生大规模性骚扰案件。据最新的报道，跨年夜当晚执勤的科隆警察曾检查过至少100人的身份证，这些人都是因为在火车站附近做出不当的举止而被警察拦住调查。目前已经有71人被确认身份，11人被拘留。当夜有32桩案件被立案，另外还有4人被逮捕。</p>
+<p>
+科隆警方的出警记录显示，"这些男子多数是刚刚抵达德国不久的难民申请者"，他们持有的证件是带有照片的难民申请复印件。</p>
+<p>
+一些当晚参加巡逻执勤的警察在接受《世界报》采访时说："当晚最多的犯罪就是性侵害。或者从那些人（犯罪嫌疑人）的角度来说，就是想获得一些性欲享受。一群男子把一位女性受害者围在中间，然后对她进行性骚扰。"</p>
+<p>
+目前警方已经接到170多起有关科隆跨年夜各类刑事案件的报案，其中四分之三的案件涉及的是性骚扰。警方通过对被抢劫的手机进行定位发现，一些手机出现在德国境内的难民营。</p>
+<p>
+使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a> 发送一封空白电子邮件就能得到软件和相关信息！</p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HaOo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆警察局局长将“临时退休”</a>
 </h2>
 <p>
@@ -34,7 +53,7 @@
 使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a> 发送一封空白电子邮件就能得到软件和相关信息！</p>
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HaK0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：为什么我们不再惧怕《我的奋斗》</a>
 </h2>
@@ -258,7 +277,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HaAC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">郭广昌之后 又一名重量级浙商“失联”</a>
 </h2>
@@ -750,82 +769,6 @@ rechts
 <b>驻德领馆：中国人也要提高警惕</b></p>
 <p>
 在报道新年夜治安大滑坡的事件时，德国发行量最大的《图片报》曾顺带报道一位中国学生在科隆转车时被抢劫的遭遇。有在德华人在社交媒体上称，近来针对中国人的失窃事件频发。中国驻法兰克福领事馆也在网页上张贴提示，提醒中国公民提高警惕。通知称在圣诞和新年期间，"领区内涉我公民和团组盗抢案件频发，仅12月21日，就有9名中国公民分别在火车站、列车上、商业街、酒店和圣诞市场上被盗，护照和财物尽失。"中国总领馆再次提醒中国公民注意人身财物安全，在公共场所尤其要提高警惕。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HZdb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚小城被围 饥饿民众生命堪忧</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）小城马达亚（Madaya）位于叙利亚首都大马士革西北部约25公里处，靠近叙利亚与黎巴嫩边境。数月以来，叙政府军和黎巴嫩真主党武装围困该市，而当地市民成为最大受害者。外界很难得到有关城内情况的第三方确认信息，但通过当地传出的零星消息，人们担心那里可能发生大规模人道主义灾难。</p>
-<p>
-一名来自马达亚的医生对德新社表示，当地民众已经开始吃草度日。此外，人们几天前开始屠宰猫狗充饥。此外，儿童得不到牛奶。"今天一名十岁儿童死于营养不良。"当地媒体也报道了那里惨不忍睹的饥馑状况。</p>
-<p>
-半岛电视台网站报道称，仅在去年12月马达亚市便有31人饿死。一名当地社会工作者对英国《卫报》表示，人们正在犹如"慢镜头动作"那样逐渐死去。</p>
-<p>
-据叙利亚人权观察站表示，忠于阿萨德总统的部队以及与其结盟的黎巴嫩真主党武装已经对马达亚围攻超过170天，并持续轰炸当地。目前控制该市的是反叛力量"自由叙利亚军"（FSA）。大约4万人被围困在这座城市里，其中一半是平民。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/2015%E5%B9%B4%E5%8F%99%E5%88%A9%E4%BA%9A%E5%86%85%E6%88%98%E6%AD%BB%E4%BA%A1%E4%BA%BA%E6%95%B0%E8%B6%85%E8%BF%8755000/a-18953848" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0"> 2015年叙利亚内战死亡人数超过55000</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>5年来叙利亚内战造成的死亡人数超过了25万，仅去年一年，就有55000人丧生，其中21000人是平民，包括2500名儿童。 (01.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E4%BF%84%E7%BD%97%E6%96%AF%E7%A9%BA%E8%A2%AD%E6%89%93%E6%AD%BB%E6%95%B0%E7%99%BE%E5%90%8D%E5%8F%99%E5%88%A9%E4%BA%9A%E5%B9%B3%E6%B0%91/a-18950892" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国：俄罗斯空袭打死数百名叙利亚平民</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>继国际人权组织之后，美国政府也出面指责俄罗斯对叙利亚发动的空袭行动伤及大量平民。美国务卿克里与俄外长已经就此通过电话。 (30.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%99%E5%88%A9%E4%BA%9A%E5%8F%9B%E5%86%9B%E9%A2%86%E8%A2%96%E5%9C%A8%E7%A9%BA%E8%A2%AD%E4%B8%AD%E4%B8%A7%E7%94%9F/a-18942686" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙利亚叛军领袖在空袭中丧生</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>叙利亚强大反叛武装“伊斯兰军”的领袖阿罗什在周五的一场空袭中丧生。目前尚不清楚，是俄罗斯还是阿萨德政权发动的空袭。 (25.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B8%AD%E5%9B%BD%E5%9C%A8%E5%8F%99%E5%88%A9%E4%BA%9A%E6%89%AE%E6%BC%94%E6%80%8E%E6%A0%B7%E8%A7%92%E8%89%B2/a-18940647" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：中国在叙利亚扮演怎样角色？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>持续五年的叙利亚内战如何解决？中国在其中又扮演怎样的角色？德国之声专访中国社科院中东问题专家殷罡。 (24.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%89%E7%90%86%E4%BC%9A%E4%B8%80%E8%87%B4%E9%80%9A%E8%BF%87%E5%8F%99%E5%88%A9%E4%BA%9A%E5%92%8C%E5%B9%B3%E8%AE%A1%E5%88%92/a-18929178" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">联合国安理会一致通过叙利亚和平计划</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周五（12月18日），联合国安理会一致通过有关叙利亚和平进程的时间表。决议表示支持在叙利亚全国实现停火,并且在叙利亚政府和反对派代表开始就政治过渡进程展开谈判后停火开始生效。
-(19.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p><b>食品</b><b>黑市</b><b>价格飙升</b></p>
-<p>
-总部位于土耳其伊斯坦布尔的叙利亚反对派联盟"叙利亚全国联盟"警告称，马达亚可能发生人道主义灾难。必须立即行动，拯救平民生命。一些据称是当地人饿死或因为饥饿而奄奄一息的图片目前在社会网络上流传，但外界暂时还无法确认这些照片的真实性。</p>
-<p>
-叙利亚反对派网站Smart News报道称，马达亚遭围困以来，人道主义援助已经无法进入该市。据称，红十字会及其伙伴红新月会上次讲食品和药物送达马达亚还是去年十月份的事情。红十字会驻大马士革发言人称，马达亚目前气温极低，当地缺乏电力和燃料。民众甚至不得不烧房门和塑料取暖。目击者说，当地黑市上一公斤婴儿奶粉售价约300美元。一公斤面粉或大米的价格也远远超过100美元。</p>
-<p>
-<b>平民成为双方"人质"</b></p>
-<p>
-民众被困、陷入饥馑，这样的场景并非仅仅发生在马达亚。叙利亚政府和反对派都将饥馑作为武器。在叙利亚西北部伊德利卜省，反对阿萨德政权的武装力量围困福阿（Fua）和克福拉贾（Kefraja），这两个地区居民中政府支持者居多，被困者达到数千人。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
