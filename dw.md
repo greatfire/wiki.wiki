@@ -34,7 +34,7 @@
 使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a> 发送一封空白电子邮件就能得到软件和相关信息！</p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HaK0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：为什么我们不再惧怕《我的奋斗》</a>
 </h2>
@@ -212,7 +212,7 @@ rechts
 梅因哈特建议消费者最好去购买CS催泪性毒气，这种毒气一般不会造成致死性伤害。另外纽扣式报警器和强光手电也是他推荐的防身产品。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HaC9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国南海试飞：一波未平一波又起</a>
 </h2>
