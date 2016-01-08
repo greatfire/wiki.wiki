@@ -51,7 +51,7 @@
 </h2>
 <p>美国副总统拜登说，他对自己没有参加2016年总统竞选而感到懊悔，但他同时表示这对他和他的家庭是一个正确的决定。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_us_navy_china_sea" target="bbc-mirror">南海争议发酵 美共和党议员吁加强海军</a>
 </h2>
