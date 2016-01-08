@@ -29,6 +29,18 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_cologne_attack_merkel" target="bbc-mirror">默克尔：科隆性侵犯罪者应被驱逐出境</a>
+</h2>
+<p>德国总理默克尔警告，德国必须考虑驱逐科隆性侵案中的外国罪犯。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_trump_china_tarrif" target="bbc-mirror">特朗普称若当选将对中国课征高额关税</a>
+</h2>
+<p>美国共和党总统竞选领跑者特朗普称，一旦当选将对中国出口美国的产品课征高额关税。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_is_execution_mother" target="bbc-mirror">“伊斯兰国”一武装分子当众处死生母</a>
 </h2>
 <p>在叙利亚拉卡市的一名“伊斯兰国”武装分子以“叛教”为罪名当众处死了自己的母亲。</p>
@@ -69,13 +81,13 @@
 </h2>
 <p>中国被迫暂停“熔断机制”、中国股市动荡影响全球市场信心，是今天英国报章关注焦点。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160108_press" target="bbc-mirror">英媒：“熔断”被断 “中国恐慌”殃及全球市场</a>
 </h2>
 <p>中国被迫暂停“熔断机制”、中国股市动荡影响全球市场信心，是今天英国报章关注焦点。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160108_business_vegas_hoverboard" target="bbc-mirror">中国“仿造产品”拉斯维加斯展览被查封</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>在经过英国威尔士保守党党内选拨后，何易成为保守党在威尔士西南威尔士（South West Wales）地区的威尔士国民议会议员候选人，这是首位华人参选威尔士国民议会议员。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160108_china_stock" target="bbc-mirror">“熔断机制”取消后　中国股市上升</a>
-</h2>
-<p>中国证监会取消“熔断机制”后的首个交易日，中国股市指数回升。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_western_australia_bushfire" target="bbc-mirror">澳大利亚西部山火摧毁当地近百房屋</a>
-</h2>
-<p>澳大利亚西部发生大规模山火，大火已将当地95栋房屋烧毁。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
