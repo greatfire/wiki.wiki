@@ -21,7 +21,7 @@
 </h2>
 <p>比利时联邦检查署表示，证据显示年前突击搜查的一处布鲁塞尔公寓是巴黎袭击的策划据点。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160108_business_vegas_hoverboard" target="bbc-mirror">中国“仿造产品”拉斯维加斯展览被查封</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>一个谎言制造的“丑闻”，彰显了一个令人尴尬的事实：公共场合母乳喂奶依然是个事儿。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160108_coc_tube_manner" target="bbc-mirror">大家谈中国：出行文明，谁来守护？</a>
 </h2>
