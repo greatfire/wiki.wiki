@@ -123,7 +123,7 @@
 </h2>
 <p>在经过英国威尔士保守党党内选拨后，何易成为保守党在威尔士西南威尔士（South West Wales）地区的威尔士国民议会议员候选人，这是首位华人参选威尔士国民议会议员。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160108_china_stock" target="bbc-mirror">“熔断机制”取消后　中国股市上升</a>
 </h2>
