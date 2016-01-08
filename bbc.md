@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_us_police_gunman" target="bbc-mirror">费城枪击案：同情IS男子开枪攻击警察</a>
+</h2>
+<p>美国警方说，一名自称同情“伊斯兰国”（IS）极端组织的男子周五（8日）在费城向一名警察连续开枪射击，造成重伤。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160108_video_explainer_circuit_breaker" target="bbc-mirror">视频：什么是股市指数熔断机制？</a>
 </h2>
 <p>中国大陆股市四天内两次触及熔断，导致提前收市。到底什么是熔断？又是怎么运作的呢？</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160108_fooc_france_car" target="bbc-mirror">记者来鸿：法国—无驾照照样驾车？</a>
 </h2>
 <p>酒驾丢了驾照？考不过车本？未成年？想上路通通没关系！看来在法国开车要想安全的话，最好还是躲开这些袖珍车。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160108_britain_focus_breastfeeding" target="bbc-mirror">漫话英伦：“喂奶门”背后的喂奶问题</a>
-</h2>
-<p>一个谎言制造的“丑闻”，彰显了一个令人尴尬的事实：公共场合母乳喂奶依然是个事儿。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
