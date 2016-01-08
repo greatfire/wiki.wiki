@@ -57,7 +57,7 @@
 </h2>
 <p>刚过“凤爪女”， 又现“瓜子男”。要杜绝地铁里不文明的行为，需要从意识上进行彻底的转变、从娃娃抓起。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160108_hongkong_bookstore_eu_reax" target="bbc-mirror">香港铜锣湾书店五人失踪 欧盟指：“极度令人忧虑”</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>澳大利亚西部发生大规模山火，大火已将当地95栋房屋烧毁。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_china_maritime_us_diplomacy" target="bbc-mirror">五角大楼：中国永暑礁试飞“提升紧张情势”</a>
 </h2>
