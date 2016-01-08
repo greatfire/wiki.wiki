@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_egypt_hotel_attack" target="bbc-mirror">埃及红海酒店遭袭击 2名外国游客受伤</a>
+</h2>
+<p>埃及红海度假胜地胡尔加达一家酒店遭到两名枪手袭击，造成至少两名外国游客受伤。一名枪手被保安部队击毙。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_us_police_gunman" target="bbc-mirror">费城枪击案：同情IS男子开枪攻击警察</a>
 </h2>
 <p>美国警方说，一名自称同情“伊斯兰国”（IS）极端组织的男子周五（8日）在费城向一名警察连续开枪射击，造成重伤。</p>
@@ -105,13 +111,13 @@
 </h2>
 <p>中国被迫暂停“熔断机制”、中国股市动荡影响全球市场信心，是今天英国报章关注焦点。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160108_press" target="bbc-mirror">英媒：“熔断”被断 “中国恐慌”殃及全球市场</a>
 </h2>
 <p>中国被迫暂停“熔断机制”、中国股市动荡影响全球市场信心，是今天英国报章关注焦点。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160108_business_vegas_hoverboard" target="bbc-mirror">中国“仿造产品”拉斯维加斯展览被查封</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160108_china_stock_black_humour" target="bbc-mirror">中国暂停股市熔断机制后的“黑色幽默”</a>
 </h2>
 <p>中国股市新年遭遇股灾，四天内两度提前收市。各路股民和写手纷纷投入到对“熔断机制”的口诛笔伐当中。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160108_fooc_france_car" target="bbc-mirror">记者来鸿：法国—无驾照照样驾车？</a>
-</h2>
-<p>酒驾丢了驾照？考不过车本？未成年？想上路通通没关系！看来在法国开车要想安全的话，最好还是躲开这些袖珍车。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
