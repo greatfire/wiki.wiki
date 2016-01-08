@@ -33,7 +33,7 @@
 </h2>
 <p>德国警方的一份内部报告说，新年除夕夜在科隆火车站附近，妇女们被迫在喝醉酒和富有进攻性的男性人群的攻击中奔逃。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_us_nkorea_china_kerry" target="bbc-mirror">克里：中国对朝鲜的做法已经失败</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>德国科隆发生大批女性遭性侵事件后，当地的一位母亲跟BBC谈到了她的所思所想。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160107_uk_china_new_visa" target="bbc-mirror">英对华推出两年多次往返签证 如何解读？</a>
 </h2>
