@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_cologne_police_chief_removed" target="bbc-mirror">性侵事件发酵 科隆警察局长被“临时退休”</a>
+</h2>
+<p>科隆火车站跨年夜发生大规模性侵事件后，德国北威州内政部部长宣布科隆警察局局长”临时退休“，以便“恢复公众对警方的信任”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160108_vid_mein_kampf" target="bbc-mirror">视频：德国开始出版希特勒的《我的奋斗》</a>
 </h2>
 <p>德国开始出版希特勒的《我的奋斗》,引发不同凡响。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_korea_broadcast" target="bbc-mirror">平壤集会庆祝核试 朝韩均重启宣传广播</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160108_hongkong_bookstore_eu_reax" target="bbc-mirror">香港铜锣湾书店五人失踪 欧盟指：“极度令人忧虑”</a>
 </h2>
 <p>欧盟周四指香港铜锣湾书店五名股东职员失踪事件“极度令人忧虑”，呼吁各方展开调查。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_uk_wales_conservatives_chinese_candidate" target="bbc-mirror">何易成为参选威尔士国民议会首名华人</a>
-</h2>
-<p>在经过英国威尔士保守党党内选拨后，何易成为保守党在威尔士西南威尔士（South West Wales）地区的威尔士国民议会议员候选人，这是首位华人参选威尔士国民议会议员。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>

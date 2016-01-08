@@ -20,6 +20,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://freeweibo.com/weibo/3929157945371009" target="freeweibo-mirror">http://t.cn/R4KgKYy 搜了一下CNN的报道…</a>
+</h2>
+<p>http://t.cn/R4KgKYy 搜了一下CNN的报道，这位大穆夫提在2009年的时候还保守一些，说一个10岁到12岁的女童可以出嫁，“那些认为（新娘）太年轻的看法是错的，对她（新娘）不公平”。他是在拒绝宣布一桩47岁男人娶8岁女童的婚姻无效时说这番话的<br><br>RE: http://t.cn/R4Kdzc7 沙特的大穆夫提（教法解说官）Sheikh Abdulaziz否决了沙特司法部提议的15岁最低婚龄限制，裁定女性无论多年幼都可嫁给男人，甚至在摇篮里（in the cradle）也可以。沙特有8岁女童在新婚之夜被奸死，还有10岁女童嫁给80岁丈夫。<br><img src="http://ww3.sinaimg.cn/large/a68d6077jw1ezshp7tsz5j20go0e2gn0.jpg"></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3929140921511804" target="freeweibo-mirror">//@高军:警方应该有人出来担责 //@刘世坚:两次报警，都…</a>
 </h2>
 <p>//@高军:警方应该有人出来担责 //@刘世坚:两次报警，都未能引起重视，需要追责。 //@真金无畏:本来可以避免悲剧发生？？[蜡烛]//@glareyl://@悠悠又见南山://@游园惊易:土鳖只有死了人才是大事才会重视，否则就是跪舔绿大爷和洋大人，为人民服务就是笑话<br><br>RE: 宁夏上上下下的傻逼们，都在忙着舔驴叫屁眼、推动阿拉伯语成为官方语言吧？你们辛苦了。<br><img src="http://ww1.sinaimg.cn/large/7a8bd141jw1ezsagcqlrtj20mu1447e5.jpg"></p>
@@ -78,7 +84,7 @@
 </h2>
 <p>//@路见不平的家001://@爷们正义记者: //@陈家碧归来://@崔小平律师: //@昆山律师叶怀静://@江南万山:→_→ //@陈有西:如照片属实，强烈谴责暴行。舒向新不管有无犯罪，羁押期限每个嫌疑人都不得违法虐待折磨。上级公安机关和当地检察机关应该立即启动刑事调查，追究施暴警察。<br><br>RE: @William 昨晚去舒向新律师家，舒律师夫人去蔡瑛律师处未回，舒律师的女儿在家。···于新永、张继伟也相继过来看望舒律师家人。我们等舒律师夫人（刘秀芹）回来后了解了舒律师在看守所的情况。看守所对舒向新的验伤报告如下：眼部、头部多处外伤，有脑积水、脑萎缩、脑梗塞症状。——曝光邪恶转起来！<br><img src="http://ww4.sinaimg.cn/large/8832d4d7gw1ezrvgtov46j20ci0m8jrw.jpg"></p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3929031130528139" target="freeweibo-mirror">[话筒]//@谭人玮://@王祖哲: //@陈有西:如照片属…</a>
 </h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3928811487553033" target="freeweibo-mirror">//@和讯网股票:关注。//@曹山石: 今日国务院紧急会议上…</a>
 </h2>
 <p>//@和讯网股票:关注。//@曹山石: 今日国务院紧急会议上本人提出辞职，目前已不主持工作。周末宣布。<br><br>RE: 经典重温：肖钢自称数学差最初无意学金融，这辈子只做对这一件事情——选对了老婆。<br><img src="http://ww4.sinaimg.cn/large/7c1d7ba8gw1ezqqsctn2bj20i40580th.jpg"></p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3928811332275464" target="freeweibo-mirror">//@人在股市十八年: //@官小睿:[衰] //@曹山石:…</a>
-</h2>
-<p>//@人在股市十八年: //@官小睿:[衰] //@曹山石:今日国务院紧急会议上本人提出辞职，目前已不主持工作。周末宣布。<br><br>RE: 经典重温：肖钢自称数学差最初无意学金融，这辈子只做对这一件事情——选对了老婆。<br><img src="http://ww4.sinaimg.cn/large/7c1d7ba8gw1ezqqsctn2bj20i40580th.jpg"></p>
 <p>
 	<small> ============== 1天前</small>
 </p>
