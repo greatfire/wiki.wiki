@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160108_video_who_is_kim_jungun" target="bbc-mirror">视频： 庆生日来了 但谁是金正恩？</a>
+</h2>
+<p>1月8日据传是朝鲜领导人金正恩的生日。朝鲜本周宣布试爆氢弹成功，让人们把目光再次聚焦在他身上。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160108_video_who_is_kim_jungun" target="bbc-mirror">视频： 谁是金正恩？</a>
 </h2>
 <p>1月8日据传是朝鲜领导人金正恩的生日。朝鲜本周宣布试爆氢弹成功，让人们把目光再次聚焦在他身上。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_us_missle_wrongly_shipped" target="bbc-mirror">导弹错运至古巴 美国担忧哈瓦那拆解</a>
+</h2>
+<p>美国官员担忧，古巴可能会借机拆解这枚导弹，并将当中的关键军事技术外泄给中国、俄罗斯和朝鲜等国家。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_world_belgium_paris_site" target="bbc-mirror">比利时称发现巴黎袭击案策划据点</a>
 </h2>
@@ -105,7 +117,7 @@
 </h2>
 <p>美国五角大楼警告说，中国飞机近日在南海争议岛礁——永暑礁新建机场试飞的举动将提升区域紧张情势，并带来不稳定因素。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_cologne_attacks" target="bbc-mirror">报告称科隆性侵规模巨大 警察无法应对</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_biden_president_running" target="bbc-mirror">美国副总统拜登懊悔自己没参加总统竞选</a>
 </h2>
 <p>美国副总统拜登说，他对自己没有参加2016年总统竞选而感到懊悔，但他同时表示这对他和他的家庭是一个正确的决定。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_us_navy_china_sea" target="bbc-mirror">南海争议发酵 美共和党议员吁加强海军</a>
-</h2>
-<p>美国共和党重量级议员表示，南海紧张局势凸显美国保持强大海军的必要性，以起到威慑作用。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160107_uk_hungary_migrants" target="bbc-mirror">匈总理称匈牙利人在英国就业不应受歧视</a>
-</h2>
-<p>匈牙利总理欧尔班在布达佩斯对到访的英国首相卡梅伦说，匈牙利人有权在欧盟内部的任何地方就业，在英国工作的匈牙利人不是寄生虫。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
