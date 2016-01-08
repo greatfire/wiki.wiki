@@ -33,7 +33,7 @@
 </h2>
 <p>中国证监会取消“熔断机制”后的首个交易日，中国股市指数回升。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_western_australia_bushfire" target="bbc-mirror">澳大利亚西部山火摧毁当地近百房屋</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>德国警方的一份内部报告说，新年除夕夜在科隆火车站附近，妇女们被迫在喝醉酒和富有进攻性的男性人群的攻击中奔逃。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_us_nkorea_china_kerry" target="bbc-mirror">克里：中国对朝鲜的做法已经失败</a>
 </h2>
