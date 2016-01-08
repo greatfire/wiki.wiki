@@ -17,21 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_is_execution_mother" target="bbc-mirror">“伊斯兰国”一武装分子当众处死生母</a>
+</h2>
+<p>在叙利亚拉卡市的一名“伊斯兰国”武装分子以“叛教”为罪名当众处死了自己的母亲。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160108_video_who_is_kim_jungun" target="bbc-mirror">视频： 庆生日来了 但谁是金正恩？</a>
 </h2>
 <p>1月8日据传是朝鲜领导人金正恩的生日。朝鲜本周宣布试爆氢弹成功，让人们把目光再次聚焦在他身上。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160108_video_who_is_kim_jungun" target="bbc-mirror">视频： 谁是金正恩？</a>
 </h2>
 <p>1月8日据传是朝鲜领导人金正恩的生日。朝鲜本周宣布试爆氢弹成功，让人们把目光再次聚焦在他身上。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_us_missle_wrongly_shipped" target="bbc-mirror">导弹错运至古巴 美国担忧哈瓦那拆解</a>
 </h2>
 <p>美国官员担忧，古巴可能会借机拆解这枚导弹，并将当中的关键军事技术外泄给中国、俄罗斯和朝鲜等国家。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160108_china_fraud_extradition_laos" target="bbc-mirror">300跨国诈骗嫌犯从老挝押至中国福建</a>
+</h2>
+<p>官方去年年底对三大诈骗据点展开联合拘捕行动，最终逮捕470名嫌犯，并查获大量作案用手机、电脑和汽车等犯罪工具。另外170名嫌疑人则留由云南西双版纳公安机关查处。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_cologne_attacks" target="bbc-mirror">报告称科隆性侵规模巨大 警察无法应对</a>
 </h2>
 <p>德国警方的一份内部报告说，新年除夕夜在科隆火车站附近，妇女们被迫在喝醉酒和富有进攻性的男性人群的攻击中奔逃。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_us_nkorea_china_kerry" target="bbc-mirror">克里：中国对朝鲜的做法已经失败</a>
-</h2>
-<p>美国国务卿克里表示，中国对朝鲜采取的做法已经失败，现在与朝鲜打交道，不能再“一切照旧”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_biden_president_running" target="bbc-mirror">美国副总统拜登懊悔自己没参加总统竞选</a>
-</h2>
-<p>美国副总统拜登说，他对自己没有参加2016年总统竞选而感到懊悔，但他同时表示这对他和他的家庭是一个正确的决定。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
