@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160108/cc08stocks-callout/" target="nyt-mirror">讲讲你在中国股市的沉浮遭遇</a>
+</h2>
+<p>对中国投资人来说，2016年有一个凄凉的开局。开年前四个交易日中，大盘暴跌，两度触发熔断。你有何感想？又有怎样的股市经历？欢迎告诉中文网。                Rolex Dela Pena/European Pressphoto Agency                北京，在股市停盘后，在证券经纪公司的一名投资人。                对于中国投资人来说，2016年有一个凄凉的开局。新年第一个交易日，股市暴跌，首次触发了新设立的熔断机制。仅隔两天，受人民币贬值的影响，大盘再次跳水，A股两次熔断，直至停盘，全天交易仅15分钟，史无前例。周四晚，证监会连夜宣布熔断机制暂...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160108/c08first-draft-donald/" target="nyt-mirror">特朗普主张向中国征收高关税</a>
 </h2>
 <p>共和党总统竞选人特朗普公开阐述他的对华贸易政策。他说应该对中国商品征收45%的关税，反制中国的贸易政策。中国今年可能成为美国最大贸易伙伴。                Ian Thomas Jansen-Lonnquist for The New York Times                本周二，唐纳德·J·特朗普的支持者参加在新罕布什尔州克莱蒙特的史蒂文斯高中举行的竞选集会。                唐纳德·J·特朗普(Donald J. Trump)表示，他希望对从中国进口的商品征收45%的关税。在与《纽约时报》编委会成员进行内容广泛的交流时，他提出了这一主张。对于一些武...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160107/c07hebdo/" target="nyt-mirror">《查理周报》发特刊纪念遇袭一周年</a>
 </h2>
 <p>特刊刊登了袭击中遇害的插画家的作品，封面是一个神的大胡子形象，挂着突击步枪，穿着有血迹的长袍，标题是“一年后：刺客仍然在逃”。共有17人在去年的袭击中遇难。                Charles Platiau/Reuters                一年前，巴黎东部一家犹太洁食超市遇袭。周三，民众向当时的受害者表达缅怀之情。                                    Benoit Tessier/Reuters                    法国总统弗朗索瓦·奥朗德（中）周二在巴黎与遇害警察艾哈迈德·迈拉贝特的家人会面。一年前，迈拉贝特在《查...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20150611/tc11poledancer/" target="nyt-mirror">倒挂钢管看中国：一名华裔留学生的另类教育</a>
-</h2>
-<p>钢管舞于我，代表了性感表达的艺术和女性力量，但我很清楚大多数看钢管舞的观众不这样想。我决定上舞台倒挂钢管，因为来中国做交换生就是要尝试在美国做不了的东西。                 Courtesy of 林嘉燕                 作者在“小野猫”钢管舞学校的排练室中练习新技巧。                                    Courtesy of 林嘉燕                     2014年4月，作者首次在伯克利大学工作室内进行表演，现场有乐队伴奏，作者的朋友和其他舞者在一旁观看。                           ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
