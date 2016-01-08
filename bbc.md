@@ -21,7 +21,7 @@
 </h2>
 <p>澳大利亚西部发生大规模山火，大火已将当地95栋房屋烧毁。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_china_maritime_us_diplomacy" target="bbc-mirror">五角大楼：中国永暑礁试飞“提升紧张情势”</a>
 </h2>
