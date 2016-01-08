@@ -63,7 +63,7 @@
 </h2>
 <p>美国共和党总统竞选领跑者特朗普称，一旦当选将对中国出口美国的产品课征高额关税。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_is_execution_mother" target="bbc-mirror">“伊斯兰国”一武装分子当众处死生母</a>
 </h2>
