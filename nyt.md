@@ -56,7 +56,7 @@
 </h2>
 <p>共和党总统竞选人特朗普公开阐述他的对华贸易政策。他说应该对中国商品征收45%的关税，反制中国的贸易政策。中国今年可能成为美国最大贸易伙伴。                Ian Thomas Jansen-Lonnquist for The New York Times                本周二，唐纳德·J·特朗普的支持者参加在新罕布什尔州克莱蒙特的史蒂文斯高中举行的竞选集会。                唐纳德·J·特朗普(Donald J. Trump)表示，他希望对从中国进口的商品征收45%的关税。在与《纽约时报》编委会成员进行内容广泛的交流时，他提出了这一主张。对于一些武...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160108/c08hongkong/" target="nyt-mirror">“禁书”书商失踪事件令香港人人自危</a>
 </h2>
