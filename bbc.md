@@ -21,7 +21,7 @@
 </h2>
 <p>中国大陆股市四天内两次触及熔断，导致提前收市。到底什么是熔断？又是怎么运作的呢？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160108_mao_statue" target="bbc-mirror">河南农村巨大金色毛泽东塑像被当局拆除</a>
 </h2>
