@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160108_hongkong_bookstore_eu_reax" target="bbc-mirror">香港铜锣湾书店五人失踪 欧盟指：“极度令人忧虑”</a>
+</h2>
+<p>欧盟周四指香港铜锣湾书店五名股东职员失踪事件“极度令人忧虑”，呼吁各方展开调查。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_uk_wales_conservatives_chinese_candidate" target="bbc-mirror">何易成为参选威尔士国民议会首名华人</a>
+</h2>
+<p>在经过英国威尔士保守党党内选拨后，何易成为保守党在威尔士西南威尔士（South West Wales）地区的威尔士国民议会议员候选人，这是首位华人参选威尔士国民议会议员。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160108_china_stock" target="bbc-mirror">“熔断机制”取消后　中国股市上升</a>
 </h2>
 <p>中国证监会取消“熔断机制”后的首个交易日，中国股市指数回升。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>澳大利亚西部发生大规模山火，大火已将当地95栋房屋烧毁。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_china_maritime_us_diplomacy" target="bbc-mirror">五角大楼：中国永暑礁试飞“提升紧张情势”</a>
 </h2>
@@ -45,7 +57,7 @@
 </h2>
 <p>美国国务卿克里表示，中国对朝鲜采取的做法已经失败，现在与朝鲜打交道，不能再“一切照旧”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_biden_president_running" target="bbc-mirror">美国副总统拜登懊悔自己没参加总统竞选</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_charlie_hebdo" target="bbc-mirror">《查理周刊》袭击周年 巴黎警方击毙一男子</a>
 </h2>
 <p>巴黎警方也紧急召入防爆专家，因为这名男子身上还有金属线。事件发生前几分钟，总统奥朗德刚就巴黎去年的袭击发表讲话。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160107_vid_lung_yingtai" target="bbc-mirror">龙应台主题演讲：“倾听一个人的记忆”</a>
-</h2>
-<p>时隔六年，龙应台再一次来到北京，并于六日下午举行了“倾听一个人的记忆”主题演讲。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160107_press_review" target="bbc-mirror">英媒：&quot;顽童&quot;金正恩根本不在乎“习大大”</a>
-</h2>
-<p>周四（1月7日）的英国各大报章都发表社评，关注朝鲜本次宣布“成功”试验氢弹后的中国反应。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
