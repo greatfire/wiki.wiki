@@ -45,7 +45,7 @@
 </h2>
 <p>匈牙利总理欧尔班在布达佩斯对到访的英国首相卡梅伦说，匈牙利人有权在欧盟内部的任何地方就业，在英国工作的匈牙利人不是寄生虫。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_cologne_sex_assault_incident_gch_letter" target="bbc-mirror">“这儿像战场”—— 来自科隆的一封信</a>
 </h2>
