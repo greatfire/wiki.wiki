@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160108_vid_mein_kampf" target="bbc-mirror">视频：德国开始出版希特勒的《我的奋斗》</a>
+</h2>
+<p>德国开始出版希特勒的《我的奋斗》,引发不同凡响。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_korea_broadcast" target="bbc-mirror">平壤集会庆祝核试 朝韩均重启宣传广播</a>
 </h2>
 <p>朝鲜当局8日于各地举行群众集会，庆祝核试“成功”；与此同时，朝韩当天均同时重启宣传广播。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_western_australia_bushfire" target="bbc-mirror">澳大利亚西部山火摧毁当地近百房屋</a>
 </h2>
 <p>澳大利亚西部发生大规模山火，大火已将当地95栋房屋烧毁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_china_maritime_us_diplomacy" target="bbc-mirror">五角大楼：中国永暑礁试飞“提升紧张情势”</a>
-</h2>
-<p>美国五角大楼警告说，中国飞机近日在南海争议岛礁——永暑礁新建机场试飞的举动将提升区域紧张情势，并带来不稳定因素。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
