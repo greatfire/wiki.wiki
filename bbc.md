@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_world_belgium_paris_site" target="bbc-mirror">比利时称发现巴黎袭击案策划据点</a>
+</h2>
+<p>比利时联邦检查署表示，证据显示年前突击搜查的一处布鲁塞尔公寓是巴黎袭击的策划据点。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160108_business_vegas_hoverboard" target="bbc-mirror">中国“仿造产品”拉斯维加斯展览被查封</a>
 </h2>
 <p>一家中国公司在维加斯消费者电子产品展览会的展台因侵权仿造指控被美联邦法警查封。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>在经过英国威尔士保守党党内选拨后，何易成为保守党在威尔士西南威尔士（South West Wales）地区的威尔士国民议会议员候选人，这是首位华人参选威尔士国民议会议员。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160108_china_stock" target="bbc-mirror">“熔断机制”取消后　中国股市上升</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160107_china_stocks_circuit_breaker" target="bbc-mirror">中国股市1月8日起暂停实施指数熔断机制</a>
 </h2>
 <p>周四中国深证成指与沪指双双低开，开盘15分钟内，沪深300跌至5%，触发熔断机制。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160107_china_stocks_circuit_breaker" target="bbc-mirror">上交所：1月8日起暂停实施指数熔断机制</a>
-</h2>
-<p>与此同时有消息说，深交所和中金所也决定于1月8日起暂停实施指数熔断。不过上述消息未能得到官方证实。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
