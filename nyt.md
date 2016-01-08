@@ -32,13 +32,13 @@
 </h2>
 <p>对中国投资人来说，2016年有一个凄凉的开局。开年前四个交易日中，大盘暴跌，两度触发熔断。你有何感想？又有怎样的股市经历？欢迎告诉中文网。                Rolex Dela Pena/European Pressphoto Agency                北京，在股市停盘后，在证券经纪公司的一名投资人。                对于中国投资人来说，2016年有一个凄凉的开局。新年第一个交易日，股市暴跌，首次触发了新设立的熔断机制。仅隔两天，受人民币贬值的影响，大盘再次跳水，A股两次熔断，直至停盘，全天交易仅15分钟，史无前例。周四晚，证监会连夜宣布熔断机制暂...</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160108/c08first-draft-donald/" target="nyt-mirror">特朗普主张向中国征收高关税</a>
 </h2>
 <p>共和党总统竞选人特朗普公开阐述他的对华贸易政策。他说应该对中国商品征收45%的关税，反制中国的贸易政策。中国今年可能成为美国最大贸易伙伴。                Ian Thomas Jansen-Lonnquist for The New York Times                本周二，唐纳德·J·特朗普的支持者参加在新罕布什尔州克莱蒙特的史蒂文斯高中举行的竞选集会。                唐纳德·J·特朗普(Donald J. Trump)表示，他希望对从中国进口的商品征收45%的关税。在与《纽约时报》编委会成员进行内容广泛的交流时，他提出了这一主张。对于一些武...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160108/c08hongkong/" target="nyt-mirror">“禁书”书商失踪事件令香港人人自危</a>
 </h2>
