@@ -17,23 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_korea_broadcast" target="bbc-mirror">平壤集会庆祝核试 朝韩均重启宣传广播</a>
+</h2>
+<p>朝鲜当局8日于各地举行群众集会，庆祝核试“成功”；与此同时，朝韩当天均同时重启宣传广播。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_is_execution_mother" target="bbc-mirror">“伊斯兰国”一武装分子当众处死生母</a>
 </h2>
 <p>在叙利亚拉卡市的一名“伊斯兰国”武装分子以“叛教”为罪名当众处死了自己的母亲。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160108_video_who_is_kim_jungun" target="bbc-mirror">视频： 庆生日来了 但谁是金正恩？</a>
 </h2>
 <p>1月8日据传是朝鲜领导人金正恩的生日。朝鲜本周宣布试爆氢弹成功，让人们把目光再次聚焦在他身上。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160108_video_who_is_kim_jungun" target="bbc-mirror">视频： 谁是金正恩？</a>
 </h2>
 <p>1月8日据传是朝鲜领导人金正恩的生日。朝鲜本周宣布试爆氢弹成功，让人们把目光再次聚焦在他身上。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_us_missle_wrongly_shipped" target="bbc-mirror">导弹错运至古巴 美国担忧哈瓦那拆解</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_china_maritime_us_diplomacy" target="bbc-mirror">五角大楼：中国永暑礁试飞“提升紧张情势”</a>
 </h2>
 <p>美国五角大楼警告说，中国飞机近日在南海争议岛礁——永暑礁新建机场试飞的举动将提升区域紧张情势，并带来不稳定因素。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160107_cologne_attacks" target="bbc-mirror">报告称科隆性侵规模巨大 警察无法应对</a>
-</h2>
-<p>德国警方的一份内部报告说，新年除夕夜在科隆火车站附近，妇女们被迫在喝醉酒和富有进攻性的男性人群的攻击中奔逃。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
