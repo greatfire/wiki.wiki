@@ -27,7 +27,7 @@
 </h2>
 <p>朝鲜当局8日于各地举行群众集会，庆祝核试“成功”；与此同时，朝韩当天均同时重启宣传广播。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_is_execution_mother" target="bbc-mirror">“伊斯兰国”一武装分子当众处死生母</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>官方去年年底对三大诈骗据点展开联合拘捕行动，最终逮捕470名嫌犯，并查获大量作案用手机、电脑和汽车等犯罪工具。另外170名嫌疑人则留由云南西双版纳公安机关查处。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_world_belgium_paris_site" target="bbc-mirror">比利时称发现巴黎袭击案策划据点</a>
 </h2>
