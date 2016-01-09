@@ -54,7 +54,7 @@
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hado?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墨西哥“矮子”毒枭落网 曾两度越狱</a>
 </h2>
@@ -491,7 +491,7 @@ rechts
 其中"庐洞"导弹已经正式投入使用并出口，"舞水端"可能已经部署，"大浦洞1"仍在试验阶段，但也可能已经投入使用，而射程最远的"大浦洞2"则仍在研发阶段，此前朝鲜曾数次"试射卫星"，但外界强烈质疑其真实目的是测试"大浦洞2"的性能。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HaXl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃及红海度假胜地发生枪击案</a>
 </h2>
