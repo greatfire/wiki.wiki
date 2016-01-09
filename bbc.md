@@ -17,17 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160109_viewpoint_china_communist_party" target="bbc-mirror">观点：中共政权能够中国化么？</a>
+</h2>
+<p>著名新儒家学者、清华大学陈来教授给中共中央政治局讲课的消息，最先我是在自媒体上看到的，但打开大陆主要网站首页，却没有看到在显著页面上得到报道。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160109_us_hongkong_booksellers" target="bbc-mirror">香港书店五人失踪：美国称对事件感到“不安”</a>
+</h2>
+<p>美国国务院发言人表示，出版销售抨击中国领导人书籍的香港铜锣湾书店五名股东职员失踪事件“令人不安”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_egypt_hotel_attack" target="bbc-mirror">埃及红海酒店遭袭击 2名外国游客受伤</a>
 </h2>
 <p>埃及红海度假胜地胡尔加达一家酒店遭到两名枪手袭击，造成至少两名外国游客受伤。一名枪手被保安部队击毙。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_egypt_hotel_attack" target="bbc-mirror">埃及红海酒店遭袭击 3名外国游客受伤</a>
 </h2>
 <p>埃及红海度假胜地胡尔加达一家酒店遭到两名持刀男子袭击，造成3名外国游客受伤。一名凶嫌被保安部队击毙。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_us_police_gunman" target="bbc-mirror">费城枪击案：同情IS男子开枪攻击警察</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160108_press" target="bbc-mirror">英媒：“熔断”被断 “中国恐慌”殃及全球市场</a>
 </h2>
 <p>中国被迫暂停“熔断机制”、中国股市动荡影响全球市场信心，是今天英国报章关注焦点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160108_business_vegas_hoverboard" target="bbc-mirror">中国“仿造产品”拉斯维加斯展览被查封</a>
-</h2>
-<p>一家中国公司在维加斯消费者电子产品展览会的展台因侵权仿造指控被美联邦法警查封。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160108_business_vegas_hoverboard" target="bbc-mirror">中国“仿造产品”维加斯展览被查封</a>
-</h2>
-<p>一家中国公司在维加斯消费者电子产品展览会的展台因侵权仿造指控被美联邦法警查封。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
