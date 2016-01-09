@@ -66,7 +66,7 @@ rechts
 在越狱事件之后，数十人被逮捕，尽管当局没有透露古兹曼究竟贿赂了监狱里的什么人员，以及他的随从是如何精确地知道应该将地道挖到什么位置的。</p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HadJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016年中国经济前景惹人忧</a>
 </h2>
@@ -109,7 +109,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Haca?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"国会多数党组阁" 国民党的救命战术?</a>
 </h2>
