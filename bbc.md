@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_france_mosques_open_invitation" target="bbc-mirror">法国清真寺“周末开放日”促进对话了解</a>
+</h2>
+<p>法国各地数百座清真寺本周末对外开放，邀请非穆斯林入内参观，鼓励对话，促进人们对法国的伊斯兰教的了解。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160109_taiwan_kmt_campaign" target="bbc-mirror">观察：国民党抓紧选前造势最后机会</a>
 </h2>
 <p>1月9日星期六，BBC记者来到台大校门，见证中国国民党的“超级星期六”。这或许是民调普遍落后的国民党，最后能壮大声势的机会。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>俄国西部别尔哥罗德市医院闭路电视的一段大夫一拳打死病人的视频在网络爆红……</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_us_obama_dogs" target="bbc-mirror">美国破获“预谋绑架总统爱犬案”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160108_video_explainer_circuit_breaker" target="bbc-mirror">视频：什么是股市指数熔断机制？</a>
 </h2>
 <p>中国大陆股市四天内两次触及熔断，导致提前收市。到底什么是熔断？又是怎么运作的呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160108_mao_statue" target="bbc-mirror">河南农村巨大金色毛泽东塑像被当局拆除</a>
-</h2>
-<p>中国河南正在建造的一尊近37米高的巨型毛泽东金色雕像，总造价近300万元，据称拆除的理由是建造塑像没有得到当局批准。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
