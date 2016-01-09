@@ -62,7 +62,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HalK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆警方驱散Pegida示威者</a>
 </h2>
@@ -342,7 +342,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Haca?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"国会多数党组阁" 国民党的救命战术?</a>
 </h2>
