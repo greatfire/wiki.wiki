@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160109_taiwan_election_parties" target="bbc-mirror">台湾大选：政治版图的重分配大战</a>
+</h2>
+<p>再过一个星期即将投票改选的台湾立法院，面临着一场政治版图的重分配大战，而参与战局的共有十八个政党。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160109_china_economy_cpi" target="bbc-mirror">食品价格带动 中国12月CPI上升1.6%</a>
 </h2>
 <p>中国去年12月全国居民消费价格指数（CPI）比去年同期上涨1.6%。</p>
@@ -52,6 +58,12 @@
 <p>美国国务院发言人表示，出版销售抨击中国领导人书籍的香港铜锣湾书店五名股东职员失踪事件“令人不安”。</p>
 <p>
 	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/01/160109_world_outlook_nkorea_china" target="bbc-mirror">国际纵横：朝鲜试爆氢弹后的中朝关系</a>
+</h2>
+<p>对中国来说，朝鲜这个“盟友”可是个真正和持久无法摆脱，也不知如何应对才好的负担。</p>
+<p>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_egypt_hotel_attack" target="bbc-mirror">埃及红海酒店遭袭击 2名外国游客受伤</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160108_video_who_is_kim_jungun" target="bbc-mirror">视频： 庆生日来了 但谁是金正恩？</a>
 </h2>
 <p>1月8日据传是朝鲜领导人金正恩的生日。朝鲜本周宣布试爆氢弹成功，让人们把目光再次聚焦在他身上。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160108_video_who_is_kim_jungun" target="bbc-mirror">视频： 谁是金正恩？</a>
-</h2>
-<p>1月8日据传是朝鲜领导人金正恩的生日。朝鲜本周宣布试爆氢弹成功，让人们把目光再次聚焦在他身上。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_us_missle_wrongly_shipped" target="bbc-mirror">导弹错运至古巴 美国担忧哈瓦那拆解</a>
-</h2>
-<p>美国官员担忧，古巴可能会借机拆解这枚导弹，并将当中的关键军事技术外泄给中国、俄罗斯和朝鲜等国家。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
