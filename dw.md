@@ -17,6 +17,31 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HalK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆警方驱散Pegida示威者</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）极右翼组织及其反对者周六分别在科隆举行示威活动。科隆当局部署了约1700名警力维持秩序。周六午后，由于示威活动发生骚乱，科隆警方强制解散了极右翼人士和Pegida（"爱国欧洲人反对西方伊斯兰化"）的示威活动。</p>
+<p>
+科隆警方原先要求示威民众回到科隆火车站旁的广场，部分示威者高呼"默克尔必须滚"。这群示威者稍早前是由广场出发，游行至科隆市里。在示威者持续丢掷酒瓶和鞭炮后，防暴警察向Pegida运动支持者发射了高压水柱将其驱散。至少两人在冲突中受伤，多人被警方逮捕。目击者表示，一些伤者的脸部挂彩。</p>
+<p>
+据科隆警方表示，此次有近1700名右翼示威者举行游行。示威活动的气氛越来越激烈。发起这场活动的是北威州的Pegida团体。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18969230/18968948" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18968948_401,00.jpg" alt="Deutschland Köln Demonstrationen Pegida Gegendemonstranten " title="上千人周六在科隆举行反Pegida和平示威"></a>
+<p>上千人周六在科隆举行反Pegida和平示威</p>
+</div> 
+<p>
+与此同时，超过1300人周六在科隆举行和平示威，抗议种族和性别歧视。此次示威活动的背景是跨年夜科隆火车站发生的大规模性骚扰事件。</p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hahm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">越南继续抗议  中国继续不理</a>
 </h2>
 <p>
@@ -78,7 +103,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hafs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德央行行长：中国股市动荡不会危及欧洲</a>
 </h2>
@@ -768,25 +793,6 @@ rechts
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HaOo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆警察局局长“临时退休”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据德新社报道，科隆火车站跨年夜发生大规模性骚扰事件后，受到外界大量批评指责的科隆警察局局长阿尔博斯（Wolfgang Albers）将"临时退休"。德新社与科隆地方报纸《科隆新闻报》（Kölner Stadt-Anzeiger）是周五由政界获得此消息。阿尔博斯主要被指责未在事发后及时告知大众实情，并且隐瞒嫌疑人的身份背景。</p>
-<p>
-去年跨年夜科隆和汉堡等城市分别发生大规模性骚扰案件。据最新的报道，跨年夜当晚执勤的科隆警察曾检查过至少100人的身份证，这些人都是因为在火车站附近做出不当的举止而被警察拦住调查。目前已经有71人被确认身份，11人被拘留。当夜有32桩案件被立案，另外还有4人被逮捕。</p>
-<p>
-科隆警方的出警记录显示，"这些男子多数是刚刚抵达德国不久的难民申请者"，他们持有的证件是带有照片的难民申请复印件。</p>
-<p>
-一些当晚参加巡逻执勤的警察在接受《世界报》采访时说："当晚最多的犯罪就是性侵害。或者从那些人（犯罪嫌疑人）的角度来说，就是想获得一些性欲享受。一群男子把一位女性受害者围在中间，然后对她进行性骚扰。"</p>
-<p>
-目前警方已经接到170多起有关科隆跨年夜各类刑事案件的报案，其中四分之三的案件涉及的是性骚扰。警方通过对被抢劫的手机进行定位发现，一些手机出现在德国境内的难民营。</p>
-<p>
-使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a> 发送一封空白电子邮件就能得到软件和相关信息！</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HaOo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆警察局局长将“临时退休”</a>
 </h2>
 <p>
 <p>
