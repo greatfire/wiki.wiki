@@ -27,7 +27,7 @@
 </h2>
 <p>墨西哥大毒枭、绰号“小矮子”的古兹曼在越狱半年后再次被当局抓获。墨西哥总统涅托说，将古斯曼逮捕归案是“法治的胜利”</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160109_taiwan_election_campaign" target="bbc-mirror">台湾大选“超级星期六”：各政党积极造势</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>美国警方说，一名自称同情“伊斯兰国”（IS）极端组织的男子周五（8日）在费城向一名警察连续开枪射击，造成重伤。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160108_video_explainer_circuit_breaker" target="bbc-mirror">视频：什么是股市指数熔断机制？</a>
 </h2>

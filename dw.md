@@ -17,6 +17,222 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HZww?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：2016年最受欢迎的旅行目的地</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）苏珊娜·埃克斯（Susanne Eckes）是德国私人智库"未来研究所"的研究员，也是《2015旅游业报告》的作者。</p>
+<p>
+<b>德国之声："孤独星球"将博茨瓦纳评为</b><b>2016</b><b>年最佳旅游胜地。您看好哪些目的地？</b></p>
+<p>
+埃克斯：我认为南美正在逐渐受到青睐。此外，城市旅行仍受欢迎，比如哥本哈根。还有冰岛。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18966106/18918740" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18918740_404,00.jpg" alt="Susanne Eckes " title="苏珊娜·埃克斯（Susanne Eckes）"></a>
+<p>苏珊娜·埃克斯（Susanne Eckes）</p>
+</div> <p>
+<b>为什么是冰岛？</b></p>
+<p>
+冰岛在经历严重火山喷发和经济危机后，重获生机。近年来，游客人数翻了三番。2014年突破100万人次。过去游客人数是很少的。如今成为新兴的旅游胜地。</p>
+<p>
+在冰岛有约1600家在Airbnb上提供的住宿，这甚至超过了booking.com上的旅店数量--800家。</p>
+<p>
+<b>如今多数人度假前会从社交媒体、博客和评分网站上了解旅游目的地的信息。不过，最后还是有不少人从旅行社定位。</b><b>2030</b><b>年的游客会怎样订旅程？</b></p>
+<p>
+我想，旅行社到时候不会消失。旅行社也包括线上、线下两种形式。未来，爱好旅行的老年人也会更多使用平板电脑和智能手机，不单是年轻人。德国民众有四成在网上订过旅程。我觉得，这一比例还会继续增加。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18966106/16555225" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,16555225_401,00.jpg" alt="Bildergalerie Top Reiseziele 2013" title="冰岛蓝湖"></a>
+<p>冰岛蓝湖</p>
+</div> <p>
+<b>您还发现有哪些新的现象？</b></p>
+<p>
+过去只有富有的老年旅行者会带上儿孙乘坐油轮旅行。如今，现在这一人群扩大并且成为一种趋势。今天的大家庭往往住在不同的城市，也不常有机会见面。在美国，这种"跨代旅行"的人次就不断增加。未来，这也会成为我们这里的流行趋势。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18966106/18475184" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18475184_401,00.jpg" alt="Karibik Kreuzfahrtschiffe Virgin Islands" title="乘游轮前往加勒比海很受青睐"></a>
+<p>乘游轮前往加勒比海很受青睐</p>
+</div> <p>
+<b>欧洲仍是全世界最受欢迎的旅游目的地，不过趋势是下降的。世界旅游业组织（</b><b>UNWTO</b><b>）的统计显示，</b><b>1980</b><b>年全世界</b><b>64%</b><b>的游客前往欧洲，</b><b>2013</b><b>年仅有</b><b>52%</b><b>。未来谁会领先？</b></p>
+<p>
+很明显，亚洲将是赢家。一方面，欧洲人发现了亚洲的旅行魅力。另一方面，很多亚洲人也在该地区旅游。世界旅游业组织预测，2030年前往亚太地区旅游的比例将占三分之一，前往欧洲旅游的比例将仅占41%。中国仍将是旅游业蓬勃发展的地区，中产阶级的扩大是重要的原因。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18966106/18265182" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18265182_401,00.jpg" alt="Österreich Goldenes Quartier Luxus-Shoppingmeile in Wien" title="在欧洲的中国游客"></a>
+<p>在欧洲的中国游客</p>
+</div> <p>
+<b>气候变化也带来挑战，一些岛屿将被海水淹没。世界旅游业组织将</b><b>2017</b><b>年定为可持续发展旅游年。如何实现可持续旅游？</b></p>
+<p>
+有些游客会志愿协助当地人保护环境。不过，我们向往在未经破坏的自然环境中旅行，但旅行往往还是会给自然带来破坏。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18966106/18887176" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18887176_401,00.jpg" alt="Dänemark, Knud Rasmussen Gletscher" title="格陵兰岛"></a>
+<p>格陵兰岛</p>
+</div> <p>
+<b>您认为未来最疯狂的旅行趋势是什么？</b></p>
+<p>
+无人机的使用。自拍杆的臂长有时不够。可以边骑山地车边用无人机拍摄。可以度假时用无人机拍摄视频，随后剪辑成小电影。这将成为旅游业未来的一部分。</p>
+<p>
+<strong><em style='font-size: 17px; font-family: "MS Song", "MS Hei"; color: rgb(62,62,62); line-height: 25px'>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></strong></p>
+</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HaKv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国的年轻人每月挣多少？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）根据德国工会联合会（DGB）最新公布的2014年的调查数字，德国35岁以下的就业人员中，只有四分之一拥有长期全职合同，并且月收入超过2500欧元。</p>
+<p>
+相关调查显示，在德国所有35岁以下的青年就业者当中， 有16.2%持有有期限的就业合同。这比35岁以上的就业群体多出两倍。后者持有定期就业合同的比例为大约5%。</p>
+<p>
+德国35岁以下就业者的平均月收入为2131欧元。30岁以下就业者的平均月收入为1855欧元。与此相对的是，35岁以上就业者的平均月工资为2717欧元。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18967593/17357580" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17357580_401,00.jpg" alt="Deutschland Azubi BMW" title="德国许多年轻人对工作条件不满意"></a>
+<p>德国许多年轻人对工作条件不满意</p>
+</div> <p>
+<b>大多数德国年轻人对工资不满意</b></p>
+<p>
+德国工会联合会的调查结果显示，52%的35岁以下就业者认为自己的薪酬和在工作岗位上的贡献不符。尤其不满的是来自酒店服务业的从业者（70.7%）以及卫生行业的工作人员（61.8%）。只有8%的青年受访者对自己的工资表示满意。</p>
+<p>
+德国工会联合会青年工作秘书长哈根米勒（Florian Haggenmiller）向法新社表示："理想和现实的差距很大。年青人拿到的经常是有限期的工作合同，需要从事非同寻常的工作，时常需要加班--经常加班的比例超过60%。"这与年轻人的期望形成鲜明对比。哈根米勒指出："年轻人对其雇主的首要期望就是工作岗位的稳定性。"</p>
+<p>
+<b>德国的学徒工挣多少？</b></p>
+<p>
+上述公布的统计数字范围囊括德国所有35岁以下的从业者。但从德国职业培训研究所（BIBB）公布的数字来看，德国在职学徒工的工资已经连续四年实现增长。尤其是在过去的几年中，从传统上来说收入低下行业的学徒工工资有所上涨，包括面包师、餐饮业服务人员等等。</p>
+<p>
+学徒工（Auszubildender）是德国双轨教育体制下的产物。这些不准备进入高等学府学习的年轻人在接受职业教育后，可以以学徒工的身份在企业谋职。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18967593/17638094" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17638094_401,00.jpg" alt="Junge Kosmetikerinnen und Frisöre verwandeln Seniorenheim in Beauty-Salon" title="德国挣钱最少的学徒工来自美发行业"></a>
+<p>德国挣钱最少的学徒工来自美发行业</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%BA%BA%E5%AF%B9%E8%87%AA%E5%B7%B1%E7%9A%84%E6%94%B6%E5%85%A5%E6%BB%A1%E6%84%8F%E5%90%97/a-18903573" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国人对自己的收入满意吗？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德文有句话，类似中文的“谈钱伤感情”。德国电视二台冒着“伤感情”的危险，和不少德国人开诚布公地谈了谈钱。 (09.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%93%AA%E9%87%8C%E7%9A%84%E5%BE%B7%E5%9B%BD%E4%BA%BA%E6%9C%80%E5%B9%B8%E7%A6%8F/a-18877254" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">哪里的德国人最幸福？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>“你幸福吗？”德国邮政的一项调查显示，在2015年德国人更幸福了！东、西部德国人在幸福感上的差距更小，而幸福感最强的要数北德人。 (29.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%8D%8A%E9%80%94%E8%80%8C%E5%BA%9F%E9%9D%9E%E5%B0%91%E6%95%B0/a-18873739" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国大学生半途而废非少数</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>经合组织（OECD)的一项统计显示，德国早期幼儿教育普及率高；高等教育水平高，但学生毕业率低。 (25.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BB%86%E7%9C%8B%E6%99%AE%E9%80%9A%E5%BE%B7%E5%9B%BD%E7%94%B7%E4%BA%BA%E5%B9%B3%E5%B9%B3%E5%87%A1%E5%87%A1%E6%89%8D%E6%98%AF%E7%9C%9F/a-18862556" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">细看普通德国男人——平平凡凡才是真</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>他税前月薪3508欧，最爱吃猪排，一天喝两杯啤酒，每三天有一次性生活。在11月19日国际男人节到来之际，我们来探究一下一名普通德国男人的方方面面。 (19.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>据德国《明镜周刊》报道，2006年德国的学徒工市场还是供大于求。但情况从2012年开始发生了根本性的转变。由于学徒工的工资待遇不高，工作强度不小，许多年轻人对此不感兴趣。所以从2012年开始，德国就出现了数千个学徒工职位无人问津的局面。从那时起，学徒工工资就一路攀升。</p>
+<p>
+根据德国职业培训研究所最新公布的数字，如今德国西部学徒工的平均税前月工资为832欧元，东德的这一数字为769欧元。与去年相比分别上涨了3.7%和4.3%。德国目前良好的经济现状让学徒工们能够获益，但大幅下降的辍学人数也是学徒工供不应求的原因之一。</p>
+<p>
+在德国所有的学徒工中，工资待遇最好的是造船业。此外机械制造和建筑行业的学徒工每月税前收入也可以超过1000欧元。位于中间地带的是屋顶建筑工、建筑清洁工和园艺工。他们的平均税前工资为700至800欧元。</p>
+<p>
+与此相对照的是，德国收入较低的学徒工是美发师（494欧元）、花店工作人员（587欧元）和面包师（600）欧元。其中鞋匠和加油站工作人员的收入最低，只有大约500欧元。而最"惨"的是东德地区美发行业的学徒工。他们的月税前工资只有大约269欧元。这在德国无法维持最低的生活标准。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HZF3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">消费电子展CES展示新潮流</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）大众、通用、特斯拉（Tesla）、福特-人们会以为，CES消费电子展是国际汽车展。其实不然。不过，汽车如今的确成了全球最重要消费电子产品国际专业博览会的中心重点。2016年CES于1月6日至9日在美国著名赌城拉斯维加斯举行。</p>
+<p>
+同往年一样，生产商们先通过泛泛的说法让人猜测，他们会在本届展会上展示何种创新产品和概念。今年，尤其是电子车居于展会关注中心。一般认为，通用将在展会上揭开其较小的和更廉价的电动车Chevy Bolt的面纱。而大众公司将展示其曾引起轰动的新款电动大巴。此外，由一个中国亿万富翁资助的特斯拉的挑战者-法拉第未来（Faraday Future）将首次展示其计划明年投入市场的概念车。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18963385/18957339" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18957339_404,00.jpg" alt="USA Samsung Kühlschrank auf der CES in Las Vegas" title="韩国三星推出配有大屏幕的新型电冰箱"></a>
+<p>韩国三星推出配有大屏幕的新型电冰箱</p>
+</div> <p>
+专业杂志《c't》软件和媒体部主任佐塔（Volker Zota）在接受德国之声采访时表示，通过电动车和自动驾驶，人们对机动车又有了全然不同的要求。他表示，"机动车不再仅仅是人们灌上汽油然后开动的机器，而是越来越高科技化，10年来，机动车日益成为行驶的电脑"。</p>
+<p>
+根据最近的传闻，互联网巨擘谷歌和汽车制造商福特计划在本届CES上宣布结成研发自行机动车伙伴关系。</p>
+<p>
+潮流</p>
+<p>
+本届CES上，互联网步入生活所有领域的趋势也继续显示出来。拉斯维加斯展会上人们能看到，成百上千的装置和设备能够联网以及与互联网相连。在这里，娱乐电子生产商们也力求不掉队。例如，三星就计划利用CES,将电视机家居互联置于展会中心。这家韩国康采恩宣布，它的所有绝对高清度新型电视机也可以用作在线家居的调度中心。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18963385/18957370" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18957370_404,00.jpg" alt="USA Oled Display" title="采用OLED屏幕技术的电视 机"></a>
+<p>采用OLED屏幕技术的电视 机</p>
+</div>
+<p>专业杂志《c't》软件和媒体部主任佐塔指出，未来，这样的电视机会告诉咖啡机，"我马上就看完电影了，你可以热水了"。所有生产商们都会用上成为数据保护者们眼中钉的"云服务"。他指出，迫切需要解决的问题是，既能使居家联网成为可能，同时又不让生产商或其他人经由因特网窃取个人隐私。</p>
+<p>
+更平、更清晰、更虚拟</p>
+<p>
+数年来，人们可直接带在身上的微型电脑-俗称的Wearables（智能佩戴设备）在每届CES上都引起人们强烈兴趣和关注。智能健身追踪器、苹果手表等都是其中的代表。今年，三星将展出来自它的创新实验室的一种智能健身腕带，它会统计步数、测量坐的时候用去的时间。</p>
+<p>
+经典的娱乐电子业也不愿在CES上落后于他人。业内专家希望，能让消费者进入虚幻世界的虚拟眼镜终于可以走出研发阶段，今年就能做市场测试。此外，很多人期待着出现配备有机发光二级体（OLED）银屏的笔记本电脑和电视机。通过这一技术，屏幕可以更薄、更省电、图像更清晰、对比度更大。韩国电视机行业巨擘LG已预告将生产一种对比度更高、色彩更丰富的电视机，该电视机将采用迄今主要在摄影领域为人熟悉的高动态光照渲染技术（HDR）。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HZn3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">氢弹？原子弹？朝鲜到底在搞啥？</a>
 </h2>
 <p>
@@ -628,110 +844,6 @@ rechts
 采访对象简介：郑继永是复旦大学朝鲜韩国研究中心主任，主要研究方向为朝鲜半岛的政治与外交、东亚国际关系、韩国政党政治、朝鲜权力结构。</p>
 <p>
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。。</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HZyf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《星战7》：上映20天刷新北美票房纪录</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在美国和加拿大，《星球大战7》刷新了《阿凡达》2009年创下的北美票房纪录，发行该片的迪士尼公司在周三（1月6日）宣布。迪士尼没有公布目前的具体票房，而《阿凡达》2009年在北美的票房是7.605亿美元。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18966213/18920100" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18920100_401,00.jpg" alt="Filmstill Star Wars The Force Awakens" title="《星战7》的电影画面"></a>
-<p>《星战7》的电影画面</p>
-</div> <p>
-取得如此票房成绩，很大程度上是全世界"星战"粉丝的功劳。这部《星球大战：原力觉醒》的故事情节设定在《星战6：绝地归来》中恩多战役后31年，其中启用了数名前6部《星战》的原班人马：哈里森·福特（Harrison Ford）饰演"汉·索罗"，凯丽·费雪（Carrie Fisher）饰演"莱娅公主"，马克·哈米尔（Mark Hamill）饰演"天行者卢克"。该影片自12月18日起，在德国上映。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18966213/18920101" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18920101_401,00.jpg" alt="Filmstill Star Wars The Force Awakens"></a>
-
-</div> <p>
-<b>即将来自中国市场的强大助推力</b></p>
-<p>
-在世界范围内，最卖座的仍然是《阿凡达》（27.9亿美元）和《泰坦尼克号》（21.9亿美元）这两部由卡梅隆（James Cameron）执导的影片。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18966213/18920103" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18920103_401,00.jpg" alt="Filmstill Star Wars The Force Awakens"></a>
-
-</div> <p>
-据迪士尼公布的数据，目前《星球大战7》在全球的票房为15.6亿，似乎距离前面两部大片还有一定距离。然而本周六（1月9日），《星战7》将在人口大国、拥有大量"星战"粉丝的中国上映。专家分析称，这将为《星战7》成为史上最叫座影片，助一臂之力。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HZwB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">去年12月中国外汇储备降幅创历史纪录</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据中国央行公布的最新数据，2015年12月末中国外汇储备为3.33万亿美元，较11月末的3.44万亿美元减少1079.22亿美元，月度减少额度刷新历史记录。年度减少5126.56亿美元，下降13.34%。</p>
-<p>
-尽管中国仍是全球最大的外汇储备国，但中国的外汇储备值却达到3年来的最低点。</p>
-<p>
-路透社报道称，分析人士指出，12月中国外储下降可能与资本外流规模加大有关。而且外汇储备未来继续下降的概率较大。</p>
-<p>
-报道中称，12月外储下降与人民币贬值行情方向一致，"且强势美元亦可能令非美元外储资产缩水，未来外汇储备下降仍是大概率事件"。</p>
-<p>
-《金融时报》报道称，中国外汇储备在2014年6月达到近4万亿美元的峰值，此后就不断下降。"随着中国央行出售美元储备以抑制人民币走弱，中国外汇储备几乎每个月都有所下降，迄今的累积降幅为16.6%。上月美联储(Fed)加息也加剧了中国的资本外流"。</p>
-<p>
-《金融时报》指出，外储大降显示出"中国央行正在与市场抗争、以力挺人民币，而不是如有些人猜测的那样操纵人民币贬值"。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HZts?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维和人员性侵少女 联合国管不住自己的兵</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）联合国中非共和国维和使命的首要任务之一是保护当地平民，尤其是在武装冲突中身受其害的妇女和儿童。但事实又一次事与愿违：4名未成年少女遭到联合国维和士兵的性侵。这些士兵来自哪些国家，尚未公开。</p>
-<p>
-<b>由来已久</b></p>
-<p>
-去年4月首次有公开报道称，在2013年到2014年间，维和部队的法国士兵以食品为交换条件，强迫多名9到15岁的男孩和女孩与他们发生性关系。这些孩童生活在一个联合国难民营里，以躲避敌对武装之间的血腥内战。</p>
-<p>
-有关报道在国际上引起舆论哗然。但过后并没有更多下文。一份上个月公布的独立专家撰写的报告批评联合国没有对有关事件作出态度明确的反应。性侵事件后，涉事维和部队的负责人被撤职，4名法国蓝盔士兵受到起诉。尽管如此，尽管2003年以来联合国对维和行动中的性侵行为采取零容忍的政策，维和人员对驻地平民的性侵事件仍时有发生。</p>
-<p>
-长期关注这一话题的美国非政府组织"无艾滋世界"（Aids Free World）的多纳文（Paula Donovan）指出："如果有人提出性侵指责，有关机构也是相互推诿，谁都不愿负责。他们所想到的只是保住联合国的声誉，而不是还受害者一个公正。"</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18965916/17470578" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17470578_401,00.jpg" alt="Zentralafrikanische Republik Unruhen 26.02.2014" title="中非共和国战乱让平民流离失所"></a>
-<p>中非共和国战乱让平民流离失所</p>
-</div> <p>
-<b> 逍遥法外</b></p>
-<p>
-对蓝盔士兵在中非共和国的性侵事件，联合国的官方说法是，已经就此展开调查。驻中非维和使命的负责人Parfait Onanga-Anyanga在一份声明中称，他完全支持联合国秘书长对性侵现象"零容忍"的政策。</p>
-<p>
-大赦国际的考克伯恩（Stephen Cockburn）则指出，最紧迫的任务应该是确保作案人受到应有的刑事处罚。他说，不仅是联合国，派遣士兵的国家也必须有切实行动。因为追究刑事责任是各个国家的职责。然而这次4名法国士兵被起诉，却是一个例外。考克伯恩说："我们经常看到的却是，被控性侵的士兵被调回本国，但他们没有受到制裁。"</p>
-<p>
-因此，联合国妇女署要求成立一个国际特别法庭处理维和士兵和其他联合国人员的性侵犯罪案件。中非共和国高等检察长Ghislain Gresenguet也表达了不满："人在哪个国家，就应该遵守哪个国家的法律。"他对德国之声表示："这里的儿童遭强奸，中非共和国的司法机构却完全没有得到信息。我们同联合国有过司法合作的协议，却是从广播里第一次听到这些案件！"</p>
-<p>
-<b>问题并非仅限于中非</b></p>
-<p>
-联合国驻中非的维和部队共有12000名士兵，来自近50个国家。大赦国际的考克伯恩要求，联合国在派遣部队前应对士兵进行审核，考察其专业素质和背景。"此外每支联合国部队都应有专门人员监督性侵事件，一有案件发生要进行调查和报告。"</p>
-<p>
-这一问题不仅涉及中非共和国。早在20年前在柬埔寨和前南斯拉夫就有过类似案例。维和人员利用当地妇女儿童的艰难处境，用食品、衣服和药品作为"交换"，胁迫对方就范。目前共有10万名蓝盔士兵在全球范围执行维和任务。根据联合国去年的一份内部报告，从2008道2013年，共有480起性侵案件的指控，多数针对联合国驻利比里亚、海地、南苏丹和民主刚果的维和部队成员。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
