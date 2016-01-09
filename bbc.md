@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_us_powerball_900m" target="bbc-mirror">美国强力球彩票史上最高头奖9亿美元</a>
+</h2>
+<p>美国强力球（Powerball）彩票周六（1月9日）将开出金额高达9亿美元的头奖，创下强力球彩票史上最高金额头奖。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160109_uk_lottery" target="bbc-mirror">英国彩票头奖近6千万镑或被瓜分</a>
 </h2>
 <p>英国国家彩票本周六（1月9日）头奖高达近6千万英镑，如果无人中头奖，将被第二等奖获得者均分。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>俄国西部别尔哥罗德市医院闭路电视的一段大夫一拳打死病人的视频在网络爆红……</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_us_obama_dogs" target="bbc-mirror">美国破获“预谋绑架总统爱犬案”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/01/160109_world_outlook_nkorea_china" target="bbc-mirror">国际纵横：朝鲜试爆氢弹后的中朝关系</a>
 </h2>
 <p>对中国来说，朝鲜这个“盟友”可是个真正和持久无法摆脱，也不知如何应对才好的负担。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_egypt_hotel_attack" target="bbc-mirror">埃及红海酒店遭袭击 2名外国游客受伤</a>
-</h2>
-<p>埃及红海度假胜地胡尔加达一家酒店遭到两名枪手袭击，造成至少两名外国游客受伤。一名枪手被保安部队击毙。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
