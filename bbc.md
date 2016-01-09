@@ -57,7 +57,7 @@
 </h2>
 <p>除向中国正式抗议外，越南还向联合国投诉中国“威胁地区飞行安全”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_world_russia_doctor_punch" target="bbc-mirror">俄国热爆视频：大夫一拳打死病人</a>
 </h2>
