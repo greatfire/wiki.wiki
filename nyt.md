@@ -80,7 +80,7 @@
 </h2>
 <p>中国央行周四将人民币汇率下调至2011年以来的最低点，引发股市狂跌，触发熔断机制，导致停市。各股跌幅超过7%。这是本周第二天熔断机制被触发。                Rolex Dela Pena/European Pressphoto Agency                北京，在股市停盘后，在证券经纪公司的一名投资人。                                    via Reuters                    周四，中国股市开盘开始不到半小时，新的熔断机制再次开启。                    香港——周四，关于人民币汇率和中国...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160108/c08db-chinaviews/" target="nyt-mirror">人民币贬值吓坏市场，失控前兆还是幕后设计？</a>
 </h2>
