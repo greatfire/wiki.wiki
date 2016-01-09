@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160109_uk_lottery" target="bbc-mirror">英国彩票最高金额头奖号码周六揭晓</a>
+</h2>
+<p>英国国家彩票本周六（1月9日）高达近6千万英镑头奖的号码揭晓，如果没有人中头奖，奖金将由二奖得主均分。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_germany_cologne" target="bbc-mirror">德国科隆发生反移民示威抗议和冲突</a>
 </h2>
 <p>德国科隆发生反移民集会示威抗议，抗议者与警方发生冲突，警方使用高压水龙驱散了反移民的抗议示威者。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>除向中国正式抗议外，越南还向联合国投诉中国“威胁地区飞行安全”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_world_russia_doctor_punch" target="bbc-mirror">俄国热爆视频：大夫一拳打死病人</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_egypt_hotel_attack" target="bbc-mirror">埃及红海酒店遭袭击 2名外国游客受伤</a>
 </h2>
 <p>埃及红海度假胜地胡尔加达一家酒店遭到两名枪手袭击，造成至少两名外国游客受伤。一名枪手被保安部队击毙。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_egypt_hotel_attack" target="bbc-mirror">埃及红海酒店遭袭击 3名外国游客受伤</a>
-</h2>
-<p>埃及红海度假胜地胡尔加达一家酒店遭到两名持刀男子袭击，造成3名外国游客受伤。一名凶嫌被保安部队击毙。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
