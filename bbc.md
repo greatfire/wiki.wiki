@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_cologne_merkel_tougher_laws" target="bbc-mirror">科隆事件：默克尔考虑简化遣返政策</a>
+</h2>
+<p>德国科隆新年夜发生大批女性受到性攻击事件之后，总理默克尔表示考虑修改移民政策。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160109_taiwan_election_parties" target="bbc-mirror">台湾大选：政治版图的重分配大战</a>
 </h2>
 <p>再过一个星期即将投票改选的台湾立法院，面临着一场政治版图的重分配大战，而参与战局的共有十八个政党。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>中国去年12月全国居民消费价格指数（CPI）比去年同期上涨1.6%。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_mexico_guzman_recaptured" target="bbc-mirror">墨西哥大毒枭“小矮子”越狱半年后再度落网</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>著名新儒家学者、清华大学陈来教授给中共中央政治局讲课的消息，最先我是在自媒体上看到的，但打开大陆主要网站首页，却没有看到在显著页面上得到报道。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/01/160109_viewpoint_hongkong_booksellers_china" target="bbc-mirror">观点：香港失踪案背后的政治</a>
 </h2>
@@ -58,6 +64,12 @@
 <p>美国国务院发言人表示，出版销售抨击中国领导人书籍的香港铜锣湾书店五名股东职员失踪事件“令人不安”。</p>
 <p>
 	<small> ============== 8小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/01/160109_world_outlook_nkorea_china" target="bbc-mirror">国际纵横：氢弹试爆后的中朝关系</a>
+</h2>
+<p>对中国来说，朝鲜这个“盟友”可是个真正和持久无法摆脱，也不知如何应对才好的负担。</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/01/160109_world_outlook_nkorea_china" target="bbc-mirror">国际纵横：朝鲜试爆氢弹后的中朝关系</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_trump_china_tarrif" target="bbc-mirror">特朗普称若当选将对中国课征高额关税</a>
 </h2>
 <p>美国共和党总统竞选领跑者特朗普称，一旦当选将对中国出口美国的产品课征高额关税。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_is_execution_mother" target="bbc-mirror">“伊斯兰国”一武装分子当众处死生母</a>
-</h2>
-<p>在叙利亚拉卡市的一名“伊斯兰国”武装分子以“叛教”为罪名当众处死了自己的母亲。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160108_video_who_is_kim_jungun" target="bbc-mirror">视频： 庆生日来了 但谁是金正恩？</a>
-</h2>
-<p>1月8日据传是朝鲜领导人金正恩的生日。朝鲜本周宣布试爆氢弹成功，让人们把目光再次聚焦在他身上。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
