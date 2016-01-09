@@ -51,7 +51,7 @@
 </h2>
 <p>再过一个星期即将投票改选的台湾立法院，面临着一场政治版图的重分配大战，而参与战局的共有十八个政党。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160109_china_economy_cpi" target="bbc-mirror">食品价格带动 中国12月CPI上升1.6%</a>
 </h2>
