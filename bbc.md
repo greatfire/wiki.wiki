@@ -27,7 +27,7 @@
 </h2>
 <p>俄国西部别尔哥罗德市医院闭路电视的一段大夫一拳打死病人的视频在网络爆红……</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_us_obama_dogs" target="bbc-mirror">美国破获“预谋绑架总统爱犬案”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>台湾大选之前的“超级星期六”，各大政党都举行拉票活动，而三位总统候选人也在台湾各地催谷选票。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160109_viewpoint_china_communist_party" target="bbc-mirror">观点：中共政权能够中国化么？</a>
 </h2>
