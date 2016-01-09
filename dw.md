@@ -95,7 +95,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HaUV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印尼称与中国合作 防维吾尔人成“圣战”分子</a>
 </h2>
