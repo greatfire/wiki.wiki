@@ -134,13 +134,13 @@
 </h2>
 <p>《日间秀》主持人乔恩·斯图尔特在告别该节目三个月后，与HBO签约，推出时事短片。自称被每天在电视上露面22分钟弄到崩溃的囧司徒称，双方甚至还将合作电影。                Charles Sykes/Invision, via Charles Sykes, via Invision, via Associated Press                今年2月，乔恩·斯图尔特在灯塔剧院。他与HBO的合作将包括数字短片。                周二（11月3日），付费有线频道HBO宣布，《日间秀》(The Daily Show)主持人乔恩·斯图尔特(Jon Stewart...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160107/t07masks/" target="nyt-mirror">2015，执迷于身份认同的一年</a>
 </h2>
 <p>我们正经历一场文化身份认同大迁徙。性别角色正在合并，种族正在蜕变。过去大概6年时间里，尤其是2015年，我们看到我们就是一群跨性别、多性-兼性-全性恋者。                                1月 | 韩裔美国人赵牡丹在金球奖上打扮成朝鲜官员的模样。她没有越过任何肤色界线，却被指种族主义。                几周前，我坐在电影院里，脸上泛起笑容。《实习生》(The Intern)里的安妮·海瑟薇(Anne Hathaway)穿着客用浴袍坐在酒店床上，正喝着茶，吃一罐贵得离谱的坚果，显得六神无主。如果跟在家带孩子的无私甜心丈夫离婚会有什么后果？还能找到这么一...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160106/c06delhi/" target="nyt-mirror">印度汽车尾号限行，街道清静了空气没见好</a>
 </h2>
