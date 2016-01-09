@@ -51,7 +51,7 @@
 </h2>
 <p>科隆火车站跨年夜发生大规模性侵事件后，德国北威州内政部部长宣布科隆警察局局长”临时退休“，以便“恢复公众对警方的信任”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160108_vid_mein_kampf" target="bbc-mirror">视频：德国开始出版希特勒的《我的奋斗》</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>官方去年年底对三大诈骗据点展开联合拘捕行动，最终逮捕470名嫌犯，并查获大量作案用手机、电脑和汽车等犯罪工具。另外170名嫌疑人则留由云南西双版纳公安机关查处。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_world_belgium_paris_site" target="bbc-mirror">比利时称发现巴黎袭击案策划据点</a>
 </h2>
