@@ -39,7 +39,7 @@
 </h2>
 <p>除向中国正式抗议外，越南还向联合国投诉中国“威胁地区飞行安全”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_world_russia_doctor_punch" target="bbc-mirror">俄国热爆视频：大夫一拳打死病人</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>德国科隆年夜发生大批女性遭遇性攻击事件后，总理默克尔提议修改难民遣返法规。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_cologne_merkel_tougher_laws" target="bbc-mirror">科隆事件：默克尔考虑简化遣返政策</a>
 </h2>
 <p>德国科隆新年夜发生大批女性受到性攻击事件之后，总理默克尔表示考虑修改移民政策。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160109_taiwan_election_parties" target="bbc-mirror">台湾大选：政治版图的重分配大战</a>
 </h2>
