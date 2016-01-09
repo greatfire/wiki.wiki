@@ -27,7 +27,7 @@
 </h2>
 <p>德国科隆新年夜发生大批女性受到性攻击事件之后，总理默克尔表示考虑修改移民政策。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160109_taiwan_election_parties" target="bbc-mirror">台湾大选：政治版图的重分配大战</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>中国去年12月全国居民消费价格指数（CPI）比去年同期上涨1.6%。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_mexico_guzman_recaptured" target="bbc-mirror">墨西哥大毒枭“小矮子”越狱半年后再度落网</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>著名新儒家学者、清华大学陈来教授给中共中央政治局讲课的消息，最先我是在自媒体上看到的，但打开大陆主要网站首页，却没有看到在显著页面上得到报道。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/01/160109_viewpoint_hongkong_booksellers_china" target="bbc-mirror">观点：香港失踪案背后的政治</a>
 </h2>
