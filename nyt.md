@@ -122,13 +122,13 @@
 </h2>
 <p>《日间秀》主持人乔恩·斯图尔特在告别该节目三个月后，与HBO签约，推出时事短片。自称被每天在电视上露面22分钟弄到崩溃的囧司徒称，双方甚至还将合作电影。                Charles Sykes/Invision, via Charles Sykes, via Invision, via Associated Press                今年2月，乔恩·斯图尔特在灯塔剧院。他与HBO的合作将包括数字短片。                周二（11月3日），付费有线频道HBO宣布，《日间秀》(The Daily Show)主持人乔恩·斯图尔特(Jon Stewart...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151206/t06danish-girl/" target="nyt-mirror">从《丹麦女孩》看性开放的丹麦</a>
 </h2>
 <p>《丹麦女孩》讲述世界最早的跨性人和妻子的故事，英国演员“小雀斑”男扮女装，大飙演技。在不断涌现同性恋、变性、情色题材电影的丹麦，这是最新的性别身份探索之作。                Focus Features                左起：艾丽西亚·维坎德与埃迪·雷德梅尼在《丹麦女孩》中。                                    Gerda Wegener                    格尔达·魏格纳绘制的《夏日》，图中艾娜·魏格纳站在画架后面，莉莉·埃尔伯裸露身体。                    将于11月27日星期五上映的《丹麦女...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20151104/t04hbo/" target="nyt-mirror">囧司徒有了新动作，与HBO合作时事短片</a>
 </h2>

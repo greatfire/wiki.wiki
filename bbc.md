@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_world_russia_doctor_punch" target="bbc-mirror">俄国热爆视频：大夫一拳打死病人</a>
+</h2>
+<p>俄国西部别尔哥罗德市医院闭路电视的一段大夫一拳打死病人的视频在网络爆红……</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_us_obama_dogs" target="bbc-mirror">美国破获“预谋绑架总统爱犬案”</a>
 </h2>
 <p>美国警察称，破获一起预谋绑架奥巴马总统爱犬的案件，并已经逮捕嫌疑人。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160108_vid_mein_kampf" target="bbc-mirror">视频：德国开始出版希特勒的《我的奋斗》</a>
 </h2>
 <p>德国开始出版希特勒的《我的奋斗》,引发不同凡响。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_korea_broadcast" target="bbc-mirror">平壤集会庆祝核试 朝韩均重启宣传广播</a>
-</h2>
-<p>朝鲜当局8日于各地举行群众集会，庆祝核试“成功”；与此同时，朝韩当天均同时重启宣传广播。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
