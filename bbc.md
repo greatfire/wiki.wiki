@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_germany_cologne" target="bbc-mirror">德国科隆发生反移民示威抗议和冲突</a>
+</h2>
+<p>德国科隆发生反移民集会示威抗议，抗议者与警方发生冲突，警方使用高压水龙驱散了反移民的抗议示威者。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_france_mosques_open_invitation" target="bbc-mirror">法国清真寺“周末开放日”促进对话了解</a>
 </h2>
 <p>法国各地数百座清真寺本周末对外开放，邀请非穆斯林入内参观，鼓励对话，促进人们对法国的伊斯兰教的了解。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>再过一个星期即将投票改选的台湾立法院，面临着一场政治版图的重分配大战，而参与战局的共有十八个政党。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160109_china_economy_cpi" target="bbc-mirror">食品价格带动 中国12月CPI上升1.6%</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_us_police_gunman" target="bbc-mirror">费城枪击案：同情IS男子开枪攻击警察</a>
 </h2>
 <p>美国警方说，一名自称同情“伊斯兰国”（IS）极端组织的男子周五（8日）在费城向一名警察连续开枪射击，造成重伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160108_video_explainer_circuit_breaker" target="bbc-mirror">视频：什么是股市指数熔断机制？</a>
-</h2>
-<p>中国大陆股市四天内两次触及熔断，导致提前收市。到底什么是熔断？又是怎么运作的呢？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
