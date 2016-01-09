@@ -27,7 +27,7 @@
 </h2>
 <p>美国警察称，破获一起预谋绑架奥巴马总统爱犬的案件，并已经逮捕嫌疑人。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_cologne_merkel_tougher_laws" target="bbc-mirror">科隆事件：默克尔提议简化遣返政策</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>美国国务院发言人表示，出版销售抨击中国领导人书籍的香港铜锣湾书店五名股东职员失踪事件“令人不安”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/01/160109_world_outlook_nkorea_china" target="bbc-mirror">国际纵横：氢弹试爆后的中朝关系</a>
 </h2>
