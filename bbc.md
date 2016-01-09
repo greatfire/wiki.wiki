@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_cologne_merkel_tougher_laws" target="bbc-mirror">科隆事件：默克尔提议简化遣返政策</a>
+</h2>
+<p>德国科隆年夜发生大批女性遭遇性攻击事件后，总理默克尔提议修改难民遣返法规。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_cologne_merkel_tougher_laws" target="bbc-mirror">科隆事件：默克尔考虑简化遣返政策</a>
 </h2>
 <p>德国科隆新年夜发生大批女性受到性攻击事件之后，总理默克尔表示考虑修改移民政策。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_korea_broadcast" target="bbc-mirror">平壤集会庆祝核试 朝韩均重启宣传广播</a>
 </h2>
 <p>朝鲜当局8日于各地举行群众集会，庆祝核试“成功”；与此同时，朝韩当天均同时重启宣传广播。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_cologne_attack_merkel" target="bbc-mirror">默克尔：科隆性侵犯罪者应被驱逐出境</a>
-</h2>
-<p>德国总理默克尔警告，德国必须考虑驱逐科隆性侵案中的外国罪犯。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
