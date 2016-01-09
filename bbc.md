@@ -27,7 +27,7 @@
 </h2>
 <p>除向中国正式抗议外，越南还向联合国投诉中国“威胁地区飞行安全”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_world_russia_doctor_punch" target="bbc-mirror">俄国热爆视频：大夫一拳打死病人</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国去年12月全国居民消费价格指数（CPI）比去年同期上涨1.6%。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_mexico_guzman_recaptured" target="bbc-mirror">墨西哥大毒枭“小矮子”越狱半年后再度落网</a>
 </h2>
