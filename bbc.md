@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_us_obama_dogs" target="bbc-mirror">美国破获“预谋绑架总统爱犬案”</a>
+</h2>
+<p>美国警察称，破获一起预谋绑架奥巴马总统爱犬的案件，并已经逮捕嫌疑人。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_cologne_merkel_tougher_laws" target="bbc-mirror">科隆事件：默克尔考虑简化遣返政策</a>
 </h2>
 <p>德国科隆新年夜发生大批女性受到性攻击事件之后，总理默克尔表示考虑修改移民政策。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_cologne_attack_merkel" target="bbc-mirror">默克尔：科隆性侵犯罪者应被驱逐出境</a>
 </h2>
 <p>德国总理默克尔警告，德国必须考虑驱逐科隆性侵案中的外国罪犯。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_trump_china_tarrif" target="bbc-mirror">特朗普称若当选将对中国课征高额关税</a>
-</h2>
-<p>美国共和党总统竞选领跑者特朗普称，一旦当选将对中国出口美国的产品课征高额关税。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
