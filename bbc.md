@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_scs_vietnam_un_china_flight" target="bbc-mirror">越南向联合国抗议中国“威胁”飞行安全</a>
+</h2>
+<p>除向中国正式抗议外，越南还向联合国投诉中国“威胁地区飞行安全”。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_world_russia_doctor_punch" target="bbc-mirror">俄国热爆视频：大夫一拳打死病人</a>
 </h2>
 <p>俄国西部别尔哥罗德市医院闭路电视的一段大夫一拳打死病人的视频在网络爆红……</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>著名新儒家学者、清华大学陈来教授给中共中央政治局讲课的消息，最先我是在自媒体上看到的，但打开大陆主要网站首页，却没有看到在显著页面上得到报道。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/01/160109_viewpoint_hongkong_booksellers_china" target="bbc-mirror">观点：香港失踪案背后的政治</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_cologne_police_chief_removed" target="bbc-mirror">性侵事件发酵 科隆警察局长被“临时退休”</a>
 </h2>
 <p>科隆火车站跨年夜发生大规模性侵事件后，德国北威州内政部部长宣布科隆警察局局长”临时退休“，以便“恢复公众对警方的信任”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160108_vid_mein_kampf" target="bbc-mirror">视频：德国开始出版希特勒的《我的奋斗》</a>
-</h2>
-<p>德国开始出版希特勒的《我的奋斗》,引发不同凡响。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
