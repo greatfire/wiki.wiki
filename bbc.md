@@ -21,7 +21,7 @@
 </h2>
 <p>美国强力球（Powerball）彩票周六（1月9日）将开出金额高达9亿美元的头奖，创下强力球彩票史上最高金额头奖。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160109_uk_lottery" target="bbc-mirror">英国彩票头奖近6千万镑或被瓜分</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>法国各地数百座清真寺本周末对外开放，邀请非穆斯林入内参观，鼓励对话，促进人们对法国的伊斯兰教的了解。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160109_taiwan_kmt_campaign" target="bbc-mirror">观察：国民党抓紧选前造势最后机会</a>
 </h2>
