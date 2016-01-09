@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_mexico_guzman_recaptured" target="bbc-mirror">墨西哥大毒枭“小矮子”越狱半年后再度落网</a>
+</h2>
+<p>墨西哥大毒枭、绰号“小矮子”的古兹曼在越狱半年后再次被当局抓获。墨西哥总统涅托说，将古斯曼逮捕归案是“法治的胜利”</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160109_taiwan_election_campaign" target="bbc-mirror">台湾大选“超级星期六”：各政党积极造势</a>
 </h2>
 <p>台湾大选之前的“超级星期六”，各大政党都举行拉票活动，而三位总统候选人也在台湾各地催谷选票。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>美国国务院发言人表示，出版销售抨击中国领导人书籍的香港铜锣湾书店五名股东职员失踪事件“令人不安”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_egypt_hotel_attack" target="bbc-mirror">埃及红海酒店遭袭击 2名外国游客受伤</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160108_china_fraud_extradition_laos" target="bbc-mirror">300跨国诈骗嫌犯从老挝押至中国福建</a>
 </h2>
 <p>官方去年年底对三大诈骗据点展开联合拘捕行动，最终逮捕470名嫌犯，并查获大量作案用手机、电脑和汽车等犯罪工具。另外170名嫌疑人则留由云南西双版纳公安机关查处。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_world_belgium_paris_site" target="bbc-mirror">比利时称发现巴黎袭击案策划据点</a>
-</h2>
-<p>比利时联邦检查署表示，证据显示年前突击搜查的一处布鲁塞尔公寓是巴黎袭击的策划据点。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
