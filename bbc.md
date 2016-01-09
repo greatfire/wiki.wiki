@@ -27,7 +27,7 @@
 </h2>
 <p>墨西哥大毒枭、绰号“小矮子”的古兹曼在越狱半年后再次被当局抓获。墨西哥总统涅托说，将古斯曼逮捕归案是“法治的胜利”</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160109_taiwan_election_campaign" target="bbc-mirror">台湾大选“超级星期六”：各政党积极造势</a>
 </h2>
