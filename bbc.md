@@ -27,7 +27,7 @@
 </h2>
 <p>著名新儒家学者、清华大学陈来教授给中共中央政治局讲课的消息，最先我是在自媒体上看到的，但打开大陆主要网站首页，却没有看到在显著页面上得到报道。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/01/160109_viewpoint_hongkong_booksellers_china" target="bbc-mirror">观点：香港失踪案背后的政治</a>
 </h2>
