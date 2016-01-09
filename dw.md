@@ -625,7 +625,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HZwB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">去年12月中国外汇储备降幅创历史纪录</a>
 </h2>
