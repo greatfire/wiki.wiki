@@ -63,7 +63,7 @@
 </h2>
 <p>朝鲜当局8日于各地举行群众集会，庆祝核试“成功”；与此同时，朝韩当天均同时重启宣传广播。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_cologne_attack_merkel" target="bbc-mirror">默克尔：科隆性侵犯罪者应被驱逐出境</a>
 </h2>
