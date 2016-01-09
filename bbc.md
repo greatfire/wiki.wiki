@@ -39,7 +39,7 @@
 </h2>
 <p>台湾大选之前的“超级星期六”，各大政党都举行拉票活动，而三位总统候选人也在台湾各地催谷选票。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160109_viewpoint_china_communist_party" target="bbc-mirror">观点：中共政权能够中国化么？</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>对中国来说，朝鲜这个“盟友”可是个真正和持久无法摆脱，也不知如何应对才好的负担。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_egypt_hotel_attack" target="bbc-mirror">埃及红海酒店遭袭击 2名外国游客受伤</a>
 </h2>
