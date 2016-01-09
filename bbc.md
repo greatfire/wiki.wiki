@@ -69,7 +69,7 @@
 </h2>
 <p>德国总理默克尔警告，德国必须考虑驱逐科隆性侵案中的外国罪犯。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_trump_china_tarrif" target="bbc-mirror">特朗普称若当选将对中国课征高额关税</a>
 </h2>
@@ -81,19 +81,19 @@
 </h2>
 <p>在叙利亚拉卡市的一名“伊斯兰国”武装分子以“叛教”为罪名当众处死了自己的母亲。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160108_video_who_is_kim_jungun" target="bbc-mirror">视频： 庆生日来了 但谁是金正恩？</a>
 </h2>
 <p>1月8日据传是朝鲜领导人金正恩的生日。朝鲜本周宣布试爆氢弹成功，让人们把目光再次聚焦在他身上。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160108_video_who_is_kim_jungun" target="bbc-mirror">视频： 谁是金正恩？</a>
 </h2>
 <p>1月8日据传是朝鲜领导人金正恩的生日。朝鲜本周宣布试爆氢弹成功，让人们把目光再次聚焦在他身上。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_us_missle_wrongly_shipped" target="bbc-mirror">导弹错运至古巴 美国担忧哈瓦那拆解</a>
 </h2>
