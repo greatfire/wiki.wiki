@@ -74,7 +74,7 @@
 </h2>
 <p>Netflix本周宣布已在全球190个国家推出流媒体电视服务，用户可观看原创剧集及持牌电视节目。该公司海外业务扩张加速，但其业务目前尚未能覆盖中国。                Robyn Beck/Agence France-Presse — Getty Images                Netflix的首席执行官里德·哈斯廷斯在拉斯维加斯举行的国际消费类电子产品展上发表主题演讲称：“此时此刻，你正在见证一个全球性电视网络的诞生”。                周三，Netflix几乎在全世界所有国家正式启动了其流媒体电视服务，该公司以此意外之举加速进程，为求在2016年年底前...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160107/c07db-markets/" target="nyt-mirror">人民币继续贬值，股市暴跌再熔断</a>
 </h2>
