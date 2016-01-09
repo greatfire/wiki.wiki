@@ -57,7 +57,7 @@
 </h2>
 <p>德国开始出版希特勒的《我的奋斗》,引发不同凡响。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_korea_broadcast" target="bbc-mirror">平壤集会庆祝核试 朝韩均重启宣传广播</a>
 </h2>
