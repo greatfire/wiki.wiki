@@ -367,7 +367,7 @@ rechts
 <strong><em style='font-size: 17px; font-family: "MS Song", "MS Hei"; color: rgb(62,62,62); line-height: 25px'>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></strong></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HaKv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国的年轻人每月挣多少？</a>
 </h2>

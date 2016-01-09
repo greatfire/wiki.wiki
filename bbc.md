@@ -45,7 +45,7 @@
 </h2>
 <p>再过一个星期即将投票改选的台湾立法院，面临着一场政治版图的重分配大战，而参与战局的共有十八个政党。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160109_china_economy_cpi" target="bbc-mirror">食品价格带动 中国12月CPI上升1.6%</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>美国国务院发言人表示，出版销售抨击中国领导人书籍的香港铜锣湾书店五名股东职员失踪事件“令人不安”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/01/160109_world_outlook_nkorea_china" target="bbc-mirror">国际纵横：氢弹试爆后的中朝关系</a>
 </h2>
