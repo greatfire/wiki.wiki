@@ -69,7 +69,7 @@
 </h2>
 <p>德国总理默克尔警告，德国必须考虑驱逐科隆性侵案中的外国罪犯。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_trump_china_tarrif" target="bbc-mirror">特朗普称若当选将对中国课征高额关税</a>
 </h2>
