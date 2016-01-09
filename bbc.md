@@ -33,7 +33,7 @@
 </h2>
 <p>台湾大选之前的“超级星期六”，各大政党都举行拉票活动，而三位总统候选人也在台湾各地催谷选票。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160109_viewpoint_china_communist_party" target="bbc-mirror">观点：中共政权能够中国化么？</a>
 </h2>
