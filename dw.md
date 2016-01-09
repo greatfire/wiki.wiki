@@ -62,7 +62,7 @@
 其中"庐洞"导弹已经正式投入使用并出口，"舞水端"可能已经部署，"大浦洞1"仍在试验阶段，但也可能已经投入使用，而射程最远的"大浦洞2"则仍在研发阶段，此前朝鲜曾数次"试射卫星"，但外界强烈质疑其真实目的是测试"大浦洞2"的性能。</p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HaXl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃及红海度假胜地发生枪击案</a>
 </h2>
@@ -79,7 +79,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i> <i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HaWX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">赫尔辛基：跨年夜也出现多起性骚扰事件</a>
 </h2>

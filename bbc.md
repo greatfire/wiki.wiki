@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160109_china_economy_cpi" target="bbc-mirror">食品价格带动 中国12月CPI上升1.6%</a>
+</h2>
+<p>中国去年12月全国居民消费价格指数（CPI）比去年同期上涨1.6%。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_mexico_guzman_recaptured" target="bbc-mirror">墨西哥大毒枭“小矮子”越狱半年后再度落网</a>
 </h2>
 <p>墨西哥大毒枭、绰号“小矮子”的古兹曼在越狱半年后再次被当局抓获。墨西哥总统涅托说，将古斯曼逮捕归案是“法治的胜利”</p>
@@ -51,13 +57,13 @@
 </h2>
 <p>埃及红海度假胜地胡尔加达一家酒店遭到两名枪手袭击，造成至少两名外国游客受伤。一名枪手被保安部队击毙。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_egypt_hotel_attack" target="bbc-mirror">埃及红海酒店遭袭击 3名外国游客受伤</a>
 </h2>
 <p>埃及红海度假胜地胡尔加达一家酒店遭到两名持刀男子袭击，造成3名外国游客受伤。一名凶嫌被保安部队击毙。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_us_police_gunman" target="bbc-mirror">费城枪击案：同情IS男子开枪攻击警察</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160108_us_missle_wrongly_shipped" target="bbc-mirror">导弹错运至古巴 美国担忧哈瓦那拆解</a>
 </h2>
 <p>美国官员担忧，古巴可能会借机拆解这枚导弹，并将当中的关键军事技术外泄给中国、俄罗斯和朝鲜等国家。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160108_china_fraud_extradition_laos" target="bbc-mirror">300跨国诈骗嫌犯从老挝押至中国福建</a>
-</h2>
-<p>官方去年年底对三大诈骗据点展开联合拘捕行动，最终逮捕470名嫌犯，并查获大量作案用手机、电脑和汽车等犯罪工具。另外170名嫌疑人则留由云南西双版纳公安机关查处。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
