@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160109_taiwan_election_campaign" target="bbc-mirror">台湾大选“超级星期六”：各政党积极造势</a>
+</h2>
+<p>台湾大选之前的“超级星期六”，各大政党都举行拉票活动，而三位总统候选人也在台湾各地催谷选票。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160109_viewpoint_china_communist_party" target="bbc-mirror">观点：中共政权能够中国化么？</a>
 </h2>
 <p>著名新儒家学者、清华大学陈来教授给中共中央政治局讲课的消息，最先我是在自媒体上看到的，但打开大陆主要网站首页，却没有看到在显著页面上得到报道。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>科隆火车站跨年夜发生大规模性侵事件后，德国北威州内政部部长宣布科隆警察局局长”临时退休“，以便“恢复公众对警方的信任”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160108_vid_mein_kampf" target="bbc-mirror">视频：德国开始出版希特勒的《我的奋斗》</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160108_press" target="bbc-mirror">“熔断”被断 “中国恐慌”殃及全球市场</a>
-</h2>
-<p>中国被迫暂停“熔断机制”、中国股市动荡影响全球市场信心，是今天英国报章关注焦点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160108_press" target="bbc-mirror">英媒：“熔断”被断 “中国恐慌”殃及全球市场</a>
 </h2>
 <p>中国被迫暂停“熔断机制”、中国股市动荡影响全球市场信心，是今天英国报章关注焦点。</p>
 <p>
