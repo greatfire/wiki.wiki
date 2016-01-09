@@ -21,7 +21,7 @@
 </h2>
 <p>英国国家彩票本周六（1月9日）头奖高达近6千万英镑，如果无人中头奖，将被第二等奖获得者均分。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_germany_cologne" target="bbc-mirror">德国科隆发生反移民示威抗议和冲突</a>
 </h2>
