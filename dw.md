@@ -62,7 +62,7 @@
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HalK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆警方驱散Pegida示威者</a>
 </h2>
@@ -150,7 +150,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hafs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德央行行长：中国股市动荡不会危及欧洲</a>
 </h2>
