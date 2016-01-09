@@ -121,7 +121,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hahy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾选前“黄金周” 各党参选人积极拜票</a>
 </h2>
@@ -173,7 +173,7 @@
 尽管如此，德国央行行长蒂勒并认为当前的景象与2008年全球经济与金融危机爆发之前有类似之处。他对《奥斯纳布吕克新报》记者表示："我认为这样的比较是没有意义的。"</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HafD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国拟扩大强奸罪定义</a>
 </h2>
@@ -502,7 +502,7 @@ rechts
 <strong><em style='font-size: 17px; font-family: "MS Song", "MS Hei"; color: rgb(62,62,62); line-height: 25px'>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></strong></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HaKv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国的年轻人每月挣多少？</a>
 </h2>
