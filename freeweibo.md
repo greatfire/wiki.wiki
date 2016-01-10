@@ -48,7 +48,7 @@
 </h2>
 <p>SPAM 啊！我是来拉低中奖率的！求中[爱你][爱你]</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3929696959666034" target="freeweibo-mirror">【夸张】从报道内容中看，基本上都是春风拂面，回避尖锐问题，诸…</a>
 </h2>
@@ -60,7 +60,7 @@
 </h2>
 <p>SPAM //@aoliduo---: [赞]<br><br>RE: 在国家信访局附近，和很多访民在一起，他们都上网，也关心别人的维权，有的还和我在一个微信群<br><img src="http://ww3.sinaimg.cn/large/006lnxmkgw1ezu84cupdmj30zk0qoail.jpg"></p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3929693025348496" target="freeweibo-mirror">在国家信访局附近，和很多访民在一起，他们都上网，也关心别人的…</a>
 </h2>
