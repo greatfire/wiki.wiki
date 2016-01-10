@@ -39,7 +39,7 @@
 </h2>
 <p>台北市长柯文哲，在台湾大选前“超级星期六”骑自行车从北到南，意外掀起台湾极大话题。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_mass_cologne_attack" target="bbc-mirror">德国司法部长：科隆性侵事件“有预谋”</a>
 </h2>

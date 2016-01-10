@@ -92,7 +92,7 @@
 [摘编自其它媒体，不代表德国之声观点]</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Havp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港周日游行 抗议书店人员失踪</a>
 </h2>
@@ -143,7 +143,7 @@
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HatU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎袭击案犯曾住德国难民营</a>
 </h2>
@@ -205,7 +205,7 @@
 德国"明镜在线"报道称，此案犯曾在德国北威州的住所中和一面"伊斯兰国"的旗帜合影。北威州政府曾将此人定义为嫌犯。2015年12月，他无声无息的消失在德国的雷克林豪森市。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hams?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“那是警方完全无法预见的局势”</a>
 </h2>
