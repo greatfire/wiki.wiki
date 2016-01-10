@@ -33,7 +33,7 @@
 </h2>
 <p>卡梅伦在接受BBC访谈时说，在英国是否应该继续留在欧盟问题上，脱欧不是“正确的选择”，但若英国公投决定脱欧，自己也不会辞去首相职务。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_paris_anniversary_protests" target="bbc-mirror">巴黎举行查理周刊恐怖攻击周年纪念活动</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>台湾总统三党的候选人，在1月10日都不约而同造访台湾古都“台南”进行扫街拜票，三人都有不同“体悟”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_guzman_penn_meeting" target="bbc-mirror">美国影星潘曾采访越狱墨西哥毒枭古兹曼</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>郑州大学第四附属医院被强拆，一些诊疗设备损毁，太平间被推平，多具病人遗体被埋。参与强拆的钩车司机被警方控制，拆迁办副主任被免职。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_japan_tibet" target="bbc-mirror">西藏流亡政府总理访日呼吁中国政府对话</a>
 </h2>
