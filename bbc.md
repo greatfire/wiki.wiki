@@ -21,13 +21,13 @@
 </h2>
 <p>“无国界医生”组织MSF说，他们在也门北部的一家医院被导弹击中，至少四人丧生，十人受伤。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160110_kindle_tumour_sample" target="bbc-mirror">快递出错 肿瘤标本送上门</a>
 </h2>
 <p>英国布里斯托的波顿先生订的是电子阅读器Kindle，可收到的却是肿瘤标本。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_arab_league_saudi_iran" target="bbc-mirror">阿盟外长支持沙特直面伊朗“挑衅”</a>
 </h2>
