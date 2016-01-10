@@ -21,7 +21,7 @@
 </h2>
 <p>香港铜锣湾书店李波失踪11天后，亲北京报章声称取得他向妻子报平安的独家视频。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_us_powerball_900m" target="bbc-mirror">美国强力球彩票史上最高头奖9亿美元</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>德国科隆发生反移民集会示威抗议，抗议者与警方发生冲突，警方使用高压水龙驱散了反移民的抗议示威者。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_france_mosques_open_invitation" target="bbc-mirror">法国清真寺“周末开放日”促进对话了解</a>
 </h2>
