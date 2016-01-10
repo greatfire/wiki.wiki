@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_yemen_msf_missile" target="bbc-mirror">也门“无国界医生”医院遭导弹击中</a>
+</h2>
+<p>“无国界医生”组织MSF说，他们在也门北部的一家医院被导弹击中，至少四人丧生，十人受伤。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160110_kindle_tumour_sample" target="bbc-mirror">快递出错 肿瘤标本送上门</a>
+</h2>
+<p>英国布里斯托的波顿先生订的是电子阅读器Kindle，可收到的却是肿瘤标本。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_arab_league_saudi_iran" target="bbc-mirror">阿盟外长支持沙特直面伊朗“挑衅”</a>
 </h2>
 <p>阿拉伯联盟外长召开紧急会议后发表声明谴责伊朗，表示支持沙特应对伊朗所谓的“敌意行动和挑衅”。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_germany_cologne" target="bbc-mirror">德国科隆发生反移民示威抗议和冲突</a>
 </h2>
 <p>德国科隆发生反移民集会示威抗议，抗议者与警方发生冲突，警方使用高压水龙驱散了反移民的抗议示威者。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_france_mosques_open_invitation" target="bbc-mirror">法国清真寺“周末开放日”促进对话了解</a>
-</h2>
-<p>法国各地数百座清真寺本周末对外开放，邀请非穆斯林入内参观，鼓励对话，促进人们对法国的伊斯兰教的了解。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160109_taiwan_kmt_campaign" target="bbc-mirror">观察：国民党抓紧选前造势最后机会</a>
-</h2>
-<p>1月9日星期六，BBC记者来到台大校门，见证中国国民党的“超级星期六”。这或许是民调普遍落后的国民党，最后能壮大声势的机会。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
