@@ -45,7 +45,7 @@
 </h2>
 <p>法国各地数百座清真寺本周末对外开放，邀请非穆斯林入内参观，鼓励对话，促进人们对法国的伊斯兰教的了解。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160109_taiwan_kmt_campaign" target="bbc-mirror">观察：国民党抓紧选前造势最后机会</a>
 </h2>
