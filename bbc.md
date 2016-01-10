@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160110_zhengzhouhospital" target="bbc-mirror">郑州一医院被强拆 拆迁办副主任遭免职</a>
+</h2>
+<p>郑州大学第四附属医院被强拆，一些诊疗设备损毁，太平间被推平，多具病人遗体被埋。参与强拆的钩车司机被警方控制，拆迁办副主任被免职。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_japan_tibet" target="bbc-mirror">西藏流亡政府总理访日呼吁中国政府对话</a>
 </h2>
 <p>西藏流亡政府总理洛桑桑盖在访问日本期间向中国喊话，促请北京透过对话解决藏人自焚问题。</p>
@@ -29,11 +35,17 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160110_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：游行日再现李波“报平安”视频</a>
+</h2>
+<p>香港铜锣湾书店李波据称录制视频向妻子报平安，并对民主派为其游行抗议表示“困惑不解”。</p>
+<p>
+	<small> ============== 8小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160110_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：游行前夕再现报平安视频</a>
 </h2>
 <p>香港铜锣湾书店李波失踪11天后，亲北京报章声称取得他向妻子报平安的独家视频。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_us_powerball_900m" target="bbc-mirror">美国强力球彩票史上最高头奖9亿美元</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160109_taiwan_election_campaign" target="bbc-mirror">台湾大选“超级星期六”：各政党积极造势</a>
 </h2>
 <p>台湾大选之前的“超级星期六”，各大政党都举行拉票活动，而三位总统候选人也在台湾各地催谷选票。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160109_viewpoint_china_communist_party" target="bbc-mirror">观点：中共政权能够中国化么？</a>
-</h2>
-<p>著名新儒家学者、清华大学陈来教授给中共中央政治局讲课的消息，最先我是在自媒体上看到的，但打开大陆主要网站首页，却没有看到在显著页面上得到报道。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/01/160109_viewpoint_hongkong_booksellers_china" target="bbc-mirror">观点：香港失踪案背后的政治</a>
-</h2>
-<p>香港铜锣湾书店股东李波失踪。2016年1月1日，李波妻子报案，香港警方以“失踪人口”立案调查。3日，书店收到李波神秘传真称“我因急需处理有关问题，不能让外界知道，已采取了自己的方式返回了内地，配合有关方面调查，可能需要一段时间。”李波妻子向警方申请撤销案件，但是根据相关规定，销案需要本人现身才能获准。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
