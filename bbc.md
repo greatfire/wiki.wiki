@@ -69,7 +69,7 @@
 </h2>
 <p>一株纪念橡树在位于巴黎市中心的共和国广场揭幕，法国总统奥朗德在那里献上了花圈，公众默哀一分钟。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160110_taiwan_tainan" target="bbc-mirror">台总统大选超级星期天三大党聚焦古都台南</a>
 </h2>
