@@ -51,7 +51,7 @@
 </h2>
 <p>德国科隆发生反移民集会示威抗议，抗议者与警方发生冲突，警方使用高压水龙驱散了反移民的抗议示威者。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_france_mosques_open_invitation" target="bbc-mirror">法国清真寺“周末开放日”促进对话了解</a>
 </h2>
