@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_north_korea_nuclear" target="bbc-mirror">朝鲜核试验后金正恩首度露面　美国派轰炸机示警</a>
+</h2>
+<p>朝鲜最高领导人金正恩在第四次核试验后到军部庆祝，美军调派B-52轰炸机到韩国布防，以示警告。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160110_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：游行前夕再现报平安视频</a>
 </h2>
 <p>香港铜锣湾书店李波失踪11天后，亲北京报章声称取得他向妻子报平安的独家视频。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160109_us_hongkong_booksellers" target="bbc-mirror">香港书店五人失踪：美国称对事件感到“不安”</a>
 </h2>
 <p>美国国务院发言人表示，出版销售抨击中国领导人书籍的香港铜锣湾书店五名股东职员失踪事件“令人不安”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/01/160109_world_outlook_nkorea_china" target="bbc-mirror">国际纵横：氢弹试爆后的中朝关系</a>
-</h2>
-<p>对中国来说，朝鲜这个“盟友”可是个真正和持久无法摆脱，也不知如何应对才好的负担。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
