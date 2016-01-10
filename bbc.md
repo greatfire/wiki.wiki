@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_japan_tibet" target="bbc-mirror">西藏流亡政府总理访日呼吁中国政府对话</a>
+</h2>
+<p>西藏流亡政府总理洛桑桑盖在访问日本期间向中国喊话，促请北京透过对话解决藏人自焚问题。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_north_korea_nuclear" target="bbc-mirror">朝鲜核试验后金正恩首度露面　美国派轰炸机示警</a>
 </h2>
 <p>朝鲜最高领导人金正恩在第四次核试验后到军部庆祝，美军调派B-52轰炸机到韩国布防，以示警告。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/01/160109_viewpoint_hongkong_booksellers_china" target="bbc-mirror">观点：香港失踪案背后的政治</a>
 </h2>
 <p>香港铜锣湾书店股东李波失踪。2016年1月1日，李波妻子报案，香港警方以“失踪人口”立案调查。3日，书店收到李波神秘传真称“我因急需处理有关问题，不能让外界知道，已采取了自己的方式返回了内地，配合有关方面调查，可能需要一段时间。”李波妻子向警方申请撤销案件，但是根据相关规定，销案需要本人现身才能获准。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160109_us_hongkong_booksellers" target="bbc-mirror">香港书店五人失踪：美国称对事件感到“不安”</a>
-</h2>
-<p>美国国务院发言人表示，出版销售抨击中国领导人书籍的香港铜锣湾书店五名股东职员失踪事件“令人不安”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
