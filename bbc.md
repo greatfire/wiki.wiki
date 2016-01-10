@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160110_taiwan_ke" target="bbc-mirror">台湾大选：柯文哲北高行掀“返乡投票”论</a>
+</h2>
+<p>台北市长柯文哲，在台湾大选前“超级星期六”骑自行车从北到南，意外掀起台湾极大话题。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_mass_cologne_attack" target="bbc-mirror">德国司法部长：科隆性侵事件“有预谋”</a>
+</h2>
+<p>德国联邦司法部长马斯（Heiko Maas）说，他相信，跨年夜科隆发生的针对女性的袭击事件是有预谋有组织的。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_us_powerball_draw" target="bbc-mirror">美国9亿美元强力球彩票开奖无人中奖</a>
 </h2>
 <p>由于没有人中奖，奖金将被积攒到星期三的抽奖活动，预料头奖金额将达13亿美元。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_scs_vietnam_un_china_flight" target="bbc-mirror">越南向联合国抗议中国“威胁”飞行安全</a>
 </h2>
 <p>除向中国正式抗议外，越南还向联合国投诉中国“威胁地区飞行安全”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_world_russia_doctor_punch" target="bbc-mirror">俄国热爆视频：大夫一拳打死病人</a>
-</h2>
-<p>俄国西部别尔哥罗德市医院闭路电视的一段大夫一拳打死病人的视频在网络爆红……</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_us_obama_dogs" target="bbc-mirror">美国破获“预谋绑架总统爱犬案”</a>
-</h2>
-<p>美国警察称，破获一起预谋绑架奥巴马总统爱犬的案件，并已经逮捕嫌疑人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
