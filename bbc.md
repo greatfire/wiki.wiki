@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160110_cameron_eu" target="bbc-mirror">卡梅伦：欧盟达成改革协议有望</a>
+</h2>
+<p>卡梅伦在接受BBC访谈时说，在英国是否应该继续留在欧盟问题上，脱欧不是“正确的选择”，但若英国公投决定脱欧，自己也不会辞去首相职务。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_paris_anniversary_protests" target="bbc-mirror">巴黎举行查理周刊恐怖攻击周年纪念活动</a>
+</h2>
+<p>一株纪念橡树在位于巴黎市中心的共和国广场揭幕，法国总统奥朗德在那里献上了花圈，公众默哀一分钟。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160110_taiwan_tainan" target="bbc-mirror">台总统大选超级星期天三大党聚焦古都台南</a>
 </h2>
 <p>台湾总统三党的候选人，在1月10日都不约而同造访台湾古都“台南”进行扫街拜票，三人都有不同“体悟”。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_cologne_merkel_tougher_laws" target="bbc-mirror">科隆事件：默克尔考虑简化遣返政策</a>
 </h2>
 <p>德国科隆新年夜发生大批女性受到性攻击事件之后，总理默克尔表示考虑修改移民政策。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160109_taiwan_election_parties" target="bbc-mirror">台湾大选：政治版图的重分配大战</a>
-</h2>
-<p>再过一个星期即将投票改选的台湾立法院，面临着一场政治版图的重分配大战，而参与战局的共有十八个政党。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160109_china_economy_cpi" target="bbc-mirror">食品价格带动 中国12月CPI上升1.6%</a>
-</h2>
-<p>中国去年12月全国居民消费价格指数（CPI）比去年同期上涨1.6%。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
