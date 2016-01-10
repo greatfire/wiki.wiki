@@ -51,7 +51,7 @@
 </h2>
 <p>西恩·潘对古兹曼的采访去年10月在墨西哥丛林深处进行，古兹曼在采访中拒绝承认自己应当为人们吸毒负责。他说，没有消费，就没有买卖。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160110_zhengzhouhospital" target="bbc-mirror">郑州一医院被强拆 拆迁办副主任遭免职</a>
 </h2>
