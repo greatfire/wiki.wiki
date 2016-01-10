@@ -55,7 +55,7 @@
 [摘编自其它媒体，不代表德国之声观点]</p>
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Havp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港周日游行 抗议书店人员失踪</a>
 </h2>
@@ -106,7 +106,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HatU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎袭击案犯曾住德国难民营</a>
 </h2>
@@ -282,7 +282,7 @@
 另一方面，成千上万的什叶派穆斯林认为其信仰受到威胁，因此报名成为战争志愿者。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hafs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国央行高层：中国股市动荡不会危及欧洲</a>
 </h2>
