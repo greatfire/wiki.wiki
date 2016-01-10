@@ -21,7 +21,7 @@
 </h2>
 <p>由于没有人中奖，奖金将被积攒到星期三的抽奖活动，预料头奖金额将达13亿美元。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160110_taiwan_elections_partues" target="bbc-mirror">特写：第三势力政党多元化的造势活动</a>
 </h2>
