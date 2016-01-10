@@ -21,7 +21,7 @@
 </h2>
 <p>“无国界医生”组织MSF说，他们在也门北部的一家医院被导弹击中，至少四人丧生，十人受伤。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160110_kindle_tumour_sample" target="bbc-mirror">快递出错 肿瘤标本送上门</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>阿拉伯联盟外长召开紧急会议后发表声明谴责伊朗，表示支持沙特应对伊朗所谓的“敌意行动和挑衅”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160110_taiwan_ke" target="bbc-mirror">台湾大选：柯文哲北高行掀“返乡投票”论</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>这个超级周末，台联、时代力量与绿社盟三个小党各自举办了造势活动，风格悬殊。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160110_cameron_eu" target="bbc-mirror">卡梅伦：欧盟达成改革协议有望</a>
 </h2>
