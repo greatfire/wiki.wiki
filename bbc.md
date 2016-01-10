@@ -21,7 +21,7 @@
 </h2>
 <p>西藏流亡政府总理洛桑桑盖在访问日本期间向中国喊话，促请北京透过对话解决藏人自焚问题。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_north_korea_nuclear" target="bbc-mirror">朝鲜核试验后金正恩首度露面　美国派轰炸机示警</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>美国强力球（Powerball）彩票周六（1月9日）将开出金额高达9亿美元的头奖，创下强力球彩票史上最高金额头奖。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160109_uk_lottery" target="bbc-mirror">英国彩票头奖近6千万镑或被瓜分</a>
 </h2>
