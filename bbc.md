@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_cologne_attacks" target="bbc-mirror">科隆警方：跨年夜罪案数超出500宗</a>
+</h2>
+<p>德国警方公布这一数字之前，联邦司法部长说，他相信，跨年夜科隆发生的针对女性的袭击事件是有预谋有组织的。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_yemen_msf_missile" target="bbc-mirror">也门“无国界医生”医院遭导弹击中</a>
 </h2>
 <p>“无国界医生”组织MSF说，他们在也门北部的一家医院被导弹击中，至少四人丧生，十人受伤。</p>
@@ -45,13 +51,13 @@
 </h2>
 <p>德国联邦司法部长马斯（Heiko Maas）说，他相信，跨年夜科隆发生的针对女性的袭击事件是有预谋有组织的。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_us_powerball_draw" target="bbc-mirror">美国9亿美元强力球彩票开奖无人中奖</a>
 </h2>
 <p>由于没有人中奖，奖金将被积攒到星期三的抽奖活动，预料头奖金额将达13亿美元。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160110_taiwan_elections_partues" target="bbc-mirror">特写：第三势力政党多元化的造势活动</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160109_uk_lottery" target="bbc-mirror">英国彩票最高金额头奖号码周六揭晓</a>
 </h2>
 <p>英国国家彩票本周六（1月9日）高达近6千万英镑头奖的号码揭晓，如果没有人中头奖，奖金将由二奖得主均分。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_germany_cologne" target="bbc-mirror">德国科隆发生反移民示威抗议和冲突</a>
-</h2>
-<p>德国科隆发生反移民集会示威抗议，抗议者与警方发生冲突，警方使用高压水龙驱散了反移民的抗议示威者。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
