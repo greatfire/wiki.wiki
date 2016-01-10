@@ -51,7 +51,7 @@
 </h2>
 <p>美国强力球（Powerball）彩票周六（1月9日）将开出金额高达9亿美元的头奖，创下强力球彩票史上最高金额头奖。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160109_uk_lottery" target="bbc-mirror">英国彩票头奖近6千万镑或被瓜分</a>
 </h2>
