@@ -196,7 +196,7 @@
 尽管如此，蒂勒认为当前的景象与2008年全球经济与金融危机爆发之前有类似之处。他对《奥斯纳布吕克新报》记者表示："我认为这样的比较是没有意义的。"</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hafs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德央行行长：中国股市动荡不会危及欧洲</a>
 </h2>
@@ -219,7 +219,7 @@
 尽管如此，德国央行行长蒂勒并认为当前的景象与2008年全球经济与金融危机爆发之前有类似之处。他对《奥斯纳布吕克新报》记者表示："我认为这样的比较是没有意义的。"</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HafD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国拟扩大强奸罪定义</a>
 </h2>
