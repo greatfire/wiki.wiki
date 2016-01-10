@@ -17,6 +17,68 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HatU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎袭击案犯曾住德国难民营</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国北威州刑侦局发布消息称，袭击巴黎警察局的案犯曾住在德国雷克林豪森（Recklinghausen）市的一座难民收容所。该局透露，德国警方已经搜查了案犯的住所。之前德国警方得到了法国警方提供的线索。据目前掌握的信息，没有迹象表明可能发生其它袭击。</p>
+<p>
+袭击者于上周四（1月7日）手拿砍刀，高呼 "Allahu Akbar"（真主伟大）冲进了巴黎市区内的一家警察局。这个位于巴黎18区的警局所处地段移民比例很高。当时执勤的警察将此人当场击毙。调查人员从他的身上找到了他归属于恐怖组织"伊斯兰国"的线索。在他的手机里，警方发现了一张德国的SIM电话卡。监察机关正在就企图谋杀和进行恐怖袭击展开调查。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18969736/18965808" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18965808_401,00.png" alt="Karte Innenstadt Paris Polizei erschießt Mann vor Polizeirevier DEU" title="受袭的警察局距离巴黎圣心大教堂不远"></a>
+<p>受袭的警察局距离巴黎圣心大教堂不远</p>
+</div> <p>
+起初预计袭击者可能身穿炸弹衣。法国内政部随后宣称，袭击者身上的"炸弹衣"是"假货"。当时此人在外衣下面穿的东西带着一根露在外边的铁丝。但警方表示，没有在他的身上找到炸药。</p>
+<p>
+<strong>多国国籍</strong></p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9F%A5%E7%90%86%E9%81%87%E8%A2%AD%E4%B8%80%E5%91%A8%E5%B9%B4-%E6%B3%95%E5%9B%BD%E8%AD%A6%E6%96%B9%E5%B0%84%E6%9D%80%E7%96%91%E4%BC%BC%E6%81%90%E8%A2%AD%E8%80%85/a-18965556" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">《查理》遇袭一周年 法国警方射杀疑似恐袭者</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>法国警方周四在一处警局门口开枪击毙一名男子。该国警方消息称，该人手持刀具，身上绑着疑似爆炸腰带。检察官透露，警方在男子身上找到印有IS旗帜的纸张。 (07.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/2015%E5%B9%B4%E5%BA%A6%E5%9B%9E%E9%A1%BE%E6%AC%A7%E6%B4%B2%E7%9A%84%E6%81%90%E6%80%96%E9%98%B4%E4%BA%91/a-18952864" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">2015年度回顾：欧洲的恐怖阴云</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>20015年欧洲经历了多次严重的恐怖袭击，数百人无辜丧生，其中有法国人、土耳其人和俄罗斯人。这一系列事件的后果是，各国结成同盟，向“伊斯兰国”宣战。 (31.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA2015%E5%B9%B4%E5%8F%AF%E6%80%95%E7%9A%84%E4%B8%80%E5%B9%B4/a-18952911" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：2015年，可怕的一年</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>过去一年的媒体头条往往都是不是什么令人高兴的好消息。德国之声主编Alexander Kudascheff认为，虽然不能说是进入了一个新的历史性时代，但世界确实是陷入了一片混沌之中。 (31.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>德国《周日世界报》援引德国安全部门的消息报道称，巴黎的这位袭警者曾在德国生活，使用过四个化名。用萨利希（Walid Salihi）这个名字申请了难民庇护。2015年9月，他在雷克林豪森市一处难民收容所的墙上画下了"伊斯兰国"的标志。该报报道称，案犯在德国曾上报过各种国际，包括叙利亚籍、摩洛哥籍和格鲁吉亚籍。此外，德国警方早已多次注意到此人。</p>
+<p>
+据法国监察机关掌握的消息，此人在法国被检查身份的时候声称自己是摩洛哥人。但在他身上发现的一封书信中，此人使用了另外一个名字，并声称自己是突尼斯人。法国媒体报道称，生活在他周围的人也以为他是突尼斯人。目前官方还没有正式确认此人的真实身份。</p>
+<p>
+德国"明镜在线"报道称，此案犯曾在德国北威州的住所中和一面"伊斯兰国"的旗帜合影。北威州政府曾将此人定义为嫌犯。2015年12月，他无声无息的消失在德国的雷克林豪森市。</p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hams?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“那是警方完全无法预见的局势”</a>
 </h2>
 <p>
@@ -796,53 +858,6 @@ rechts
 经典的娱乐电子业也不愿在CES上落后于他人。业内专家希望，能让消费者进入虚幻世界的虚拟眼镜终于可以走出研发阶段，今年就能做市场测试。此外，很多人期待着出现配备有机发光二级体（OLED）银屏的笔记本电脑和电视机。通过这一技术，屏幕可以更薄、更省电、图像更清晰、对比度更大。韩国电视机行业巨擘LG已预告将生产一种对比度更高、色彩更丰富的电视机，该电视机将采用迄今主要在摄影领域为人熟悉的高动态光照渲染技术（HDR）。</p>
 <p>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HZn3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">氢弹？原子弹？朝鲜到底在搞啥？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）</p>
-<p>
-<b>朝鲜"1·6核爆"中使用的究竟是不是氢弹？</b></p>
-<p>
-不知道。迄今为止，朝鲜官方一直声称"成功试验氢弹"，但外界对此普遍表示质疑，不少专家认为，朝鲜还没有制造氢弹的技术能力，这次试验的只是一颗原子弹。理由之一是，本次核试验所引发的地震强度与2013年朝鲜试验原子弹时相差无几。但事实真相如何，恐怕只有平壤政府自己心里清楚。</p>
-<p>
-<b>原子弹和氢弹的区别究竟是什么？</b></p>
-<p>
-简单而言，原子弹的爆炸原理是核裂变，也就是一个大的原子分裂成两个或更多的小原子，在此过程中释放能量。而氢弹的原理是核聚变，两个或更多原子聚成一个大原子，这一过程中也会释放能量。核聚变释放的能量是核裂变的3到4倍，因此氢弹的破坏力比原子弹更大，但是从技术角度而言，氢弹的制造难度更高。而原子弹虽然制造相对容易，但其基本原料浓缩铀却较难获得。</p>
-<p>
-另外值得一提的是，氢弹的爆炸需要一枚"迷你原子弹"作为"引信"以触发聚变反应，因此氢弹爆炸后也会留下一些原子弹爆炸的"痕迹"。</p>
-<p>
-<b>朝鲜本次核试验引发的地震强度究竟有多大？</b></p>
-<p>
-各方提供数据并不完全一致。德国波茨坦地球科学研究中心给出的数据是里氏5.3级，德国联邦地球科学和自然资源研究所（BGR）与美国地质调查局（USGS）的测量数字是5.1级。</p>
-<p>
-无论如何，这次核爆的强度与此前朝鲜几次核试验相差并不大。2013年朝鲜核试验引发地震强度为5.1，2009年的强度为4.9到5.0。而核武大国此前核试验所引发地震的强度均高达6.9至7.0级。</p>
-<p>
-
-</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18965493/16654829" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16654829_404,00.jpg" alt="Nordkorea - Rakete" title="朝鲜大浦洞级远程导弹（资料图片）"></a>
-<p>朝鲜大浦洞级远程导弹（资料图片）</p>
-</div>
-<p>除了地震强度之外，还有什么因素可以判断是否是氢弹？</p>
-<p>
-原子弹爆炸的核裂变过程中会释放一些放射性物质，而这些物质最晚在几周之后就可以在较远地方检测到，比如日本的观测站。但氢弹的爆炸是核聚变过程，期间并不会释放在远距离可以检测的化学物质。</p>
-<p>
-在氢弹试验当地有可能检测到一些稀有气体或中微子。但是，除非平壤当局允许国际观察员近期之内前往核试验基地进行检测，否则外界无法确认"1·6核试验"究竟是原子弹还是氢弹。</p>
-<p>
-<b>朝鲜核武器运载能力究竟有多强？</b></p>
-<p>
-一个国家的核威慑力除了受制于其核武器数量和威力之外，还取决于该国的核武器发射运载能力。一般而言，能够搭载核弹头的导弹技术是一个较为关键的指标。《南华早报》综合各研究机构数据报道称，朝鲜目前拥有5种导弹，其中4个型号可能有搭载核弹头能力：分别是射程1000公里的"庐洞"、射程为4000公里的"舞水端"、射程约为2200公里的"大浦洞1"和射程为5000到6000公里的"大浦洞2"。</p>
-<p>
-其中"庐洞"导弹已经正式投入使用并出口，"舞水端"可能已经部署，"大浦洞1"仍在试验阶段，但也可能已经投入使用，而射程最远的"大浦洞2"则仍在研发阶段，此前朝鲜曾数次"试射卫星"，但外界强烈质疑其真实目的是测试"大浦洞2"的性能。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
