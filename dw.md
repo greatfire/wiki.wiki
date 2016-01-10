@@ -63,7 +63,7 @@
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HaNB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">我们身上的尼安德特人基因</a>
 </h2>
@@ -88,7 +88,7 @@
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HYHx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">逊尼派和什叶派穆斯林的历史纷争</a>
 </h2>
