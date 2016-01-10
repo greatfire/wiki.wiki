@@ -27,7 +27,7 @@
 </h2>
 <p>西恩·潘对古兹曼的采访去年10月在墨西哥丛林深处进行，古兹曼在采访中拒绝承认自己应当为人们吸毒负责。他说，没有消费，就没有买卖。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160110_zhengzhouhospital" target="bbc-mirror">郑州一医院被强拆 拆迁办副主任遭免职</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>香港铜锣湾书店李波据称录制视频向妻子报平安，并对民主派为其游行抗议表示“困惑不解”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160110_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：游行前夕再现报平安视频</a>
 </h2>
 <p>香港铜锣湾书店李波失踪11天后，亲北京报章声称取得他向妻子报平安的独家视频。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_us_powerball_900m" target="bbc-mirror">美国强力球彩票史上最高头奖9亿美元</a>
 </h2>
