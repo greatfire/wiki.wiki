@@ -17,23 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160110_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：游行前夕再现报平安视频</a>
+</h2>
+<p>香港铜锣湾书店李波失踪11天后，亲北京报章声称取得他向妻子报平安的独家视频。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_us_powerball_900m" target="bbc-mirror">美国强力球彩票史上最高头奖9亿美元</a>
 </h2>
 <p>美国强力球（Powerball）彩票周六（1月9日）将开出金额高达9亿美元的头奖，创下强力球彩票史上最高金额头奖。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160109_uk_lottery" target="bbc-mirror">英国彩票头奖近6千万镑或被瓜分</a>
 </h2>
 <p>英国国家彩票本周六（1月9日）头奖高达近6千万英镑，如果无人中头奖，将被第二等奖获得者均分。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160109_uk_lottery" target="bbc-mirror">英国彩票最高金额头奖号码周六揭晓</a>
 </h2>
 <p>英国国家彩票本周六（1月9日）高达近6千万英镑头奖的号码揭晓，如果没有人中头奖，奖金将由二奖得主均分。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_germany_cologne" target="bbc-mirror">德国科隆发生反移民示威抗议和冲突</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/01/160109_world_outlook_nkorea_china" target="bbc-mirror">国际纵横：氢弹试爆后的中朝关系</a>
-</h2>
-<p>对中国来说，朝鲜这个“盟友”可是个真正和持久无法摆脱，也不知如何应对才好的负担。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/01/160109_world_outlook_nkorea_china" target="bbc-mirror">国际纵横：朝鲜试爆氢弹后的中朝关系</a>
 </h2>
 <p>对中国来说，朝鲜这个“盟友”可是个真正和持久无法摆脱，也不知如何应对才好的负担。</p>
 <p>
