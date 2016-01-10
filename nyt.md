@@ -32,7 +32,7 @@
 </h2>
 <p>为减少空气污染，披萨诞生地圣维塔利亚诺发布了一项法令，禁止披萨店等使用没有配备过滤装置的炉子，引发轩然大波。市民很恼火：“我们竟然被拿来和中国相比。”                Gianni Cipriano for The New York Times                周一，位于意大利圣维塔利亚诺的小马餐厅的Gennaro Marano正在准备披萨。为了减少大气污染，市长安东尼奥·法尔科内发布了一项法令，禁止使用没有配备过滤装置的燃烧木材的炉子。                                    Gianni Cipriano for The New Y...</p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160108/c08diplo/" target="nyt-mirror">美国告诉中国：对朝鲜来点儿硬的</a>
 </h2>
