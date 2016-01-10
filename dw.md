@@ -92,7 +92,7 @@
 [摘编自其它媒体，不代表德国之声观点]</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Havp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港周日游行 抗议书店人员失踪</a>
 </h2>
@@ -143,7 +143,7 @@
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HatU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎袭击案犯曾住德国难民营</a>
 </h2>
