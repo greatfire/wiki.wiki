@@ -33,19 +33,19 @@
 </h2>
 <p>美国强力球（Powerball）彩票周六（1月9日）将开出金额高达9亿美元的头奖，创下强力球彩票史上最高金额头奖。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160109_uk_lottery" target="bbc-mirror">英国彩票头奖近6千万镑或被瓜分</a>
 </h2>
 <p>英国国家彩票本周六（1月9日）头奖高达近6千万英镑，如果无人中头奖，将被第二等奖获得者均分。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160109_uk_lottery" target="bbc-mirror">英国彩票最高金额头奖号码周六揭晓</a>
 </h2>
 <p>英国国家彩票本周六（1月9日）高达近6千万英镑头奖的号码揭晓，如果没有人中头奖，奖金将由二奖得主均分。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_germany_cologne" target="bbc-mirror">德国科隆发生反移民示威抗议和冲突</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>1月9日星期六，BBC记者来到台大校门，见证中国国民党的“超级星期六”。这或许是民调普遍落后的国民党，最后能壮大声势的机会。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_scs_vietnam_un_china_flight" target="bbc-mirror">越南向联合国抗议中国“威胁”飞行安全</a>
 </h2>
