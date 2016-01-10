@@ -51,7 +51,7 @@
 </h2>
 <p>1月9日星期六，BBC记者来到台大校门，见证中国国民党的“超级星期六”。这或许是民调普遍落后的国民党，最后能壮大声势的机会。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_scs_vietnam_un_china_flight" target="bbc-mirror">越南向联合国抗议中国“威胁”飞行安全</a>
 </h2>
