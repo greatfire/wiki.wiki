@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160110/cc10mexico/" target="nyt-mirror">筹拍电影泄行踪，墨西哥毒枭第三度落网（英文）</a>
+</h2>
+<p>古兹曼去年夏天从监狱内挖地道越狱，警方开始了漫长的追捕。官方称他正筹拍一部自传电影，与演员和制片人联络暴露了他的行踪。（中文网欢迎读者试翻译本文。）                Eduardo Verdugo/Associated Press                周五，被抓获的古兹曼在登上遣送的直升机前。                                    Agence France-Presse — Getty Images                    周五，一家墨西哥网站发布的古兹曼的照片。                              ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160110/c10china/" target="nyt-mirror">中国驳斥对朝政策失败论：美国责任不可推卸</a>
 </h2>
 <p>针对美国有关中国对朝政策的批评，中方作出反驳，表示解决朝核问题是所有国家的责任，暗指美国长期孤立朝鲜的政策导致形式恶化。中国官媒坚持中朝关系不应是敌对关系。                Chinatopoix, via Associated Press                周四，一名朝鲜士兵在中朝边境站岗。                北京——美国批评中国对朝鲜政策失败，中国在周五反驳称，朝鲜拥有核武器很大程度上应归咎于美国，而不是中国。在朝鲜宣称开展氢弹试验的几天之后，一名中国官员表示，说服朝鲜政府放弃核项目是所有国家的责任，不仅仅是中国。这一严厉谴责加剧了两个世界主导力量的紧...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151206/t06danish-girl/" target="nyt-mirror">从《丹麦女孩》看性开放的丹麦</a>
 </h2>
 <p>《丹麦女孩》讲述世界最早的跨性人和妻子的故事，英国演员“小雀斑”男扮女装，大飙演技。在不断涌现同性恋、变性、情色题材电影的丹麦，这是最新的性别身份探索之作。                Focus Features                左起：艾丽西亚·维坎德与埃迪·雷德梅尼在《丹麦女孩》中。                                    Gerda Wegener                    格尔达·魏格纳绘制的《夏日》，图中艾娜·魏格纳站在画架后面，莉莉·埃尔伯裸露身体。                    将于11月27日星期五上映的《丹麦女...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20151104/t04hbo/" target="nyt-mirror">囧司徒有了新动作，与HBO合作时事短片</a>
-</h2>
-<p>《日间秀》主持人乔恩·斯图尔特在告别该节目三个月后，与HBO签约，推出时事短片。自称被每天在电视上露面22分钟弄到崩溃的囧司徒称，双方甚至还将合作电影。                Charles Sykes/Invision, via Charles Sykes, via Invision, via Associated Press                今年2月，乔恩·斯图尔特在灯塔剧院。他与HBO的合作将包括数字短片。                周二（11月3日），付费有线频道HBO宣布，《日间秀》(The Daily Show)主持人乔恩·斯图尔特(Jon Stewart...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
