@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160110_taiwan_tainan" target="bbc-mirror">台总统大选超级星期天三大党聚焦古都台南</a>
+</h2>
+<p>台湾总统三党的候选人，在1月10日都不约而同造访台湾古都“台南”进行扫街拜票，三人都有不同“体悟”。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_guzman_penn_meeting" target="bbc-mirror">美国影星潘曾采访越狱墨西哥毒枭古兹曼</a>
 </h2>
 <p>西恩·潘对古兹曼的采访去年10月在墨西哥丛林深处进行，古兹曼在采访中拒绝承认自己应当为人们吸毒负责。他说，没有消费，就没有买卖。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160109_china_economy_cpi" target="bbc-mirror">食品价格带动 中国12月CPI上升1.6%</a>
 </h2>
 <p>中国去年12月全国居民消费价格指数（CPI）比去年同期上涨1.6%。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_mexico_guzman_recaptured" target="bbc-mirror">墨西哥大毒枭“小矮子”越狱半年后再度落网</a>
-</h2>
-<p>墨西哥大毒枭、绰号“小矮子”的古兹曼在越狱半年后再次被当局抓获。墨西哥总统涅托说，将古斯曼逮捕归案是“法治的胜利”</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
