@@ -39,7 +39,7 @@
 </h2>
 <p>这个超级周末，台联、时代力量与绿社盟三个小党各自举办了造势活动，风格悬殊。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160110_cameron_eu" target="bbc-mirror">卡梅伦：欧盟达成改革协议有望</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>西藏流亡政府总理洛桑桑盖在访问日本期间向中国喊话，促请北京透过对话解决藏人自焚问题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_north_korea_nuclear" target="bbc-mirror">朝鲜核试验后金正恩首度露面　美国派轰炸机示警</a>
 </h2>
