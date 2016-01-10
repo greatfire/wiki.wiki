@@ -45,7 +45,7 @@
 </h2>
 <p>朝鲜最高领导人金正恩在第四次核试验后到军部庆祝，美军调派B-52轰炸机到韩国布防，以示警告。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160110_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：游行日再现李波“报平安”视频</a>
 </h2>
