@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_arab_league_saudi_iran" target="bbc-mirror">阿盟外长支持沙特直面伊朗“挑衅”</a>
+</h2>
+<p>阿拉伯联盟外长召开紧急会议后发表声明谴责伊朗，表示支持沙特应对伊朗所谓的“敌意行动和挑衅”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160110_taiwan_ke" target="bbc-mirror">台湾大选：柯文哲北高行掀“返乡投票”论</a>
 </h2>
 <p>台北市长柯文哲，在台湾大选前“超级星期六”骑自行车从北到南，意外掀起台湾极大话题。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160109_taiwan_kmt_campaign" target="bbc-mirror">观察：国民党抓紧选前造势最后机会</a>
 </h2>
 <p>1月9日星期六，BBC记者来到台大校门，见证中国国民党的“超级星期六”。这或许是民调普遍落后的国民党，最后能壮大声势的机会。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_scs_vietnam_un_china_flight" target="bbc-mirror">越南向联合国抗议中国“威胁”飞行安全</a>
-</h2>
-<p>除向中国正式抗议外，越南还向联合国投诉中国“威胁地区飞行安全”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
