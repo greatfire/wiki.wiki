@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160110/c10chinaecon/" target="nyt-mirror">“掌门人”习近平难掌大局，中国经济走向脱轨</a>
+</h2>
+<p>习近平每一次试图掌控经济，都会被全球阻力和盲目决策所削弱。官方引导人民币贬值和熔断机制顾此失彼，造成巨大市场混乱。最近的溃败说明习近平应对乏术。                Ng Han Guan/Associated Press                北京一家证券公司停止交易后，投资者聚集在已经停止显示股价的屏幕附近。                香港——上个月，中国国家主席习近平召集一群高层官员讨论经济问题，这在当时被作为一个胜利的时刻进行广泛报道。去年夏季股市大跌及随后人民币贬值引发的混乱当时已经逐渐消失。在相对平静的气氛里，他似乎在开启一个经济管理的新时代，承诺高层进行政策...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160110/cc10mexico/" target="nyt-mirror">筹拍电影泄行踪，墨西哥毒枭第三度落网（英文）</a>
 </h2>
 <p>古兹曼去年夏天从监狱内挖地道越狱，警方开始了漫长的追捕。官方称他正筹拍一部自传电影，与演员和制片人联络暴露了他的行踪。（中文网欢迎读者试翻译本文。）                Eduardo Verdugo/Associated Press                周五，被抓获的古兹曼在登上遣送的直升机前。                                    Agence France-Presse — Getty Images                    周五，一家墨西哥网站发布的古兹曼的照片。                              ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20151104/t04hbo/" target="nyt-mirror">囧司徒与HBO合作时事短片</a>
 </h2>
 <p>《日间秀》主持人乔恩·斯图尔特在告别该节目三个月后，与HBO签约，推出时事短片。自称被每天在电视上露面22分钟弄到崩溃的囧司徒称，双方甚至还将合作电影。                Charles Sykes/Invision, via Charles Sykes, via Invision, via Associated Press                今年2月，乔恩·斯图尔特在灯塔剧院。他与HBO的合作将包括数字短片。                周二（11月3日），付费有线频道HBO宣布，《日间秀》(The Daily Show)主持人乔恩·斯图尔特(Jon Stewart...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151206/t06danish-girl/" target="nyt-mirror">从《丹麦女孩》看性开放的丹麦</a>
-</h2>
-<p>《丹麦女孩》讲述世界最早的跨性人和妻子的故事，英国演员“小雀斑”男扮女装，大飙演技。在不断涌现同性恋、变性、情色题材电影的丹麦，这是最新的性别身份探索之作。                Focus Features                左起：艾丽西亚·维坎德与埃迪·雷德梅尼在《丹麦女孩》中。                                    Gerda Wegener                    格尔达·魏格纳绘制的《夏日》，图中艾娜·魏格纳站在画架后面，莉莉·埃尔伯裸露身体。                    将于11月27日星期五上映的《丹麦女...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
