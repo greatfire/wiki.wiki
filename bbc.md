@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_us_powerball_draw" target="bbc-mirror">美国9亿美元强力球彩票开奖无人中奖</a>
+</h2>
+<p>由于没有人中奖，奖金将被积攒到星期三的抽奖活动，预料头奖金额将达13亿美元。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160110_taiwan_elections_partues" target="bbc-mirror">特写：第三势力政党多元化的造势活动</a>
+</h2>
+<p>这个超级周末，台联、时代力量与绿社盟三个小党各自举办了造势活动，风格悬殊。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160110_cameron_eu" target="bbc-mirror">卡梅伦：欧盟达成改革协议有望</a>
 </h2>
 <p>卡梅伦在接受BBC访谈时说，在英国是否应该继续留在欧盟问题上，脱欧不是“正确的选择”，但若英国公投决定脱欧，自己也不会辞去首相职务。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_us_obama_dogs" target="bbc-mirror">美国破获“预谋绑架总统爱犬案”</a>
 </h2>
 <p>美国警察称，破获一起预谋绑架奥巴马总统爱犬的案件，并已经逮捕嫌疑人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_cologne_merkel_tougher_laws" target="bbc-mirror">科隆事件：默克尔提议简化遣返政策</a>
-</h2>
-<p>德国科隆年夜发生大批女性遭遇性攻击事件后，总理默克尔提议修改难民遣返法规。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_cologne_merkel_tougher_laws" target="bbc-mirror">科隆事件：默克尔考虑简化遣返政策</a>
-</h2>
-<p>德国科隆新年夜发生大批女性受到性攻击事件之后，总理默克尔表示考虑修改移民政策。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
