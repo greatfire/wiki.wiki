@@ -51,7 +51,7 @@
 </h2>
 <p>由于没有人中奖，奖金将被积攒到星期三的抽奖活动，预料头奖金额将达13亿美元。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160110_taiwan_elections_partues" target="bbc-mirror">特写：第三势力政党多元化的造势活动</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>郑州大学第四附属医院被强拆，一些诊疗设备损毁，太平间被推平，多具病人遗体被埋。参与强拆的钩车司机被警方控制，拆迁办副主任被免职。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_japan_tibet" target="bbc-mirror">西藏流亡政府总理访日呼吁中国政府对话</a>
 </h2>
