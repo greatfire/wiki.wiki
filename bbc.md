@@ -51,7 +51,7 @@
 </h2>
 <p>西藏流亡政府总理洛桑桑盖在访问日本期间向中国喊话，促请北京透过对话解决藏人自焚问题。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_north_korea_nuclear" target="bbc-mirror">朝鲜核试验后金正恩首度露面　美国派轰炸机示警</a>
 </h2>
