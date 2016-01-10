@@ -17,6 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Havp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港周日游行 抗议书店人员失踪</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）香港《苹果日报》周日报道，香港支联会发起的游行得到数千人的响应。支联会表示，游行队伍由金钟政府总部行至中联办，促北京政府交待5人下落。各媒体报道的参与者人数不等，《东森新闻》表示约有2000人参加了游行，《明报》报道称约有6000人参与了游行。该媒体援引支联会副主席蔡耀昌提出质疑，认为书店老板李波是在不情愿的情况下拍摄了短片，在游行前夕发布更是欲盖弥彰。</p>
+<p>
+铜锣湾书店股东
+<a href="http://dw.com/zh/%E9%A6%99%E6%B8%AF%E7%BD%91%E7%BB%9C%E5%AA%92%E4%BD%93%E7%88%86%E6%96%99%E7%A7%B0%E6%9D%8E%E6%B3%A2%E5%A4%B1%E8%B8%AA%E5%89%8D%E6%9B%BE%E8%A2%AB%E4%BA%BA%E6%89%BE/a-18964743">李波</a>
+和多名员工失踪。根据路透社报道，今年65岁的李波拥有英国国籍，他于去年12月下旬失踪。李波的另外4名同事也自去年年末不知去向。不过本周初李波的妻子已向警方要求撤回失踪报案。台湾中央社驻港记者报道，李波向铜锣湾书店员工发去一份传真报平安。根据《新城电台》周日报道，据悉，李波的妻子还收到一段视频及一封有李波签名的自白书，其中呼吁不要在周日游行。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18969881/18958731" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18958731_404,00.jpg" alt="China Buchhandlung"></a>
+
+</div>
+<p>有香港媒体报道，游行时，有人用红色胶纸封口，寓意遭到绑架。根据中央社消息，游行之前，支联会发表声明，对铜锣湾书店老板及员工等5人在两个月内离奇失踪表示极为关注和震惊，并要求大陆尽快释放这几人。声明称，李波疑似被大陆执法人员非法带走，此举破坏了一国两制和相关法律。"对于这种赤裸裸政治绑架表示强烈谴责及抗议。"</p>
+<p>
+香港政府周日回应失踪案时表示港府十分重视案件，已经向内地相关机关寻求协助。《明报》援引一名政府发言人表示，在未完全掌握事实之前不宜作揣测。他也再次强调了香港特首梁振英之前的表态，表示香港以外的执法人员无权在港执法。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hau2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国回应朝鲜核试验  派战机飞越韩国</a>
 </h2>
 <p>
@@ -746,98 +773,6 @@ rechts
 无人机的使用。自拍杆的臂长有时不够。可以边骑山地车边用无人机拍摄。可以度假时用无人机拍摄视频，随后剪辑成小电影。这将成为旅游业未来的一部分。</p>
 <p>
 <strong><em style='font-size: 17px; font-family: "MS Song", "MS Hei"; color: rgb(62,62,62); line-height: 25px'>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></strong></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HaKv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国的年轻人每月挣多少？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）根据德国工会联合会（DGB）最新公布的2014年的调查数字，德国35岁以下的就业人员中，只有四分之一拥有长期全职合同，并且月收入超过2500欧元。</p>
-<p>
-相关调查显示，在德国所有35岁以下的青年就业者当中， 有16.2%持有有期限的就业合同。这比35岁以上的就业群体多出两倍。后者持有定期就业合同的比例为大约5%。</p>
-<p>
-德国35岁以下就业者的平均月收入为2131欧元。30岁以下就业者的平均月收入为1855欧元。与此相对的是，35岁以上就业者的平均月工资为2717欧元。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18967593/17357580" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17357580_401,00.jpg" alt="Deutschland Azubi BMW" title="德国许多年轻人对工作条件不满意"></a>
-<p>德国许多年轻人对工作条件不满意</p>
-</div> <p>
-<b>大多数德国年轻人对工资不满意</b></p>
-<p>
-德国工会联合会的调查结果显示，52%的35岁以下就业者认为自己的薪酬和在工作岗位上的贡献不符。尤其不满的是来自酒店服务业的从业者（70.7%）以及卫生行业的工作人员（61.8%）。只有8%的青年受访者对自己的工资表示满意。</p>
-<p>
-德国工会联合会青年工作秘书长哈根米勒（Florian Haggenmiller）向法新社表示："理想和现实的差距很大。年青人拿到的经常是有限期的工作合同，需要从事非同寻常的工作，时常需要加班--经常加班的比例超过60%。"这与年轻人的期望形成鲜明对比。哈根米勒指出："年轻人对其雇主的首要期望就是工作岗位的稳定性。"</p>
-<p>
-<b>德国的学徒工挣多少？</b></p>
-<p>
-上述公布的统计数字范围囊括德国所有35岁以下的从业者。但从德国职业培训研究所（BIBB）公布的数字来看，德国在职学徒工的工资已经连续四年实现增长。尤其是在过去的几年中，从传统上来说收入低下行业的学徒工工资有所上涨，包括面包师、餐饮业服务人员等等。</p>
-<p>
-学徒工（Auszubildender）是德国双轨教育体制下的产物。这些不准备进入高等学府学习的年轻人在接受职业教育后，可以以学徒工的身份在企业谋职。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18967593/17638094" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17638094_401,00.jpg" alt="Junge Kosmetikerinnen und Frisöre verwandeln Seniorenheim in Beauty-Salon" title="德国挣钱最少的学徒工来自美发行业"></a>
-<p>德国挣钱最少的学徒工来自美发行业</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%BA%BA%E5%AF%B9%E8%87%AA%E5%B7%B1%E7%9A%84%E6%94%B6%E5%85%A5%E6%BB%A1%E6%84%8F%E5%90%97/a-18903573" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国人对自己的收入满意吗？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德文有句话，类似中文的“谈钱伤感情”。德国电视二台冒着“伤感情”的危险，和不少德国人开诚布公地谈了谈钱。 (09.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%93%AA%E9%87%8C%E7%9A%84%E5%BE%B7%E5%9B%BD%E4%BA%BA%E6%9C%80%E5%B9%B8%E7%A6%8F/a-18877254" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">哪里的德国人最幸福？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>“你幸福吗？”德国邮政的一项调查显示，在2015年德国人更幸福了！东、西部德国人在幸福感上的差距更小，而幸福感最强的要数北德人。 (29.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%8D%8A%E9%80%94%E8%80%8C%E5%BA%9F%E9%9D%9E%E5%B0%91%E6%95%B0/a-18873739" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国大学生半途而废非少数</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>经合组织（OECD)的一项统计显示，德国早期幼儿教育普及率高；高等教育水平高，但学生毕业率低。 (25.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BB%86%E7%9C%8B%E6%99%AE%E9%80%9A%E5%BE%B7%E5%9B%BD%E7%94%B7%E4%BA%BA%E5%B9%B3%E5%B9%B3%E5%87%A1%E5%87%A1%E6%89%8D%E6%98%AF%E7%9C%9F/a-18862556" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">细看普通德国男人——平平凡凡才是真</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>他税前月薪3508欧，最爱吃猪排，一天喝两杯啤酒，每三天有一次性生活。在11月19日国际男人节到来之际，我们来探究一下一名普通德国男人的方方面面。 (19.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>据德国《明镜周刊》报道，2006年德国的学徒工市场还是供大于求。但情况从2012年开始发生了根本性的转变。由于学徒工的工资待遇不高，工作强度不小，许多年轻人对此不感兴趣。所以从2012年开始，德国就出现了数千个学徒工职位无人问津的局面。从那时起，学徒工工资就一路攀升。</p>
-<p>
-根据德国职业培训研究所最新公布的数字，如今德国西部学徒工的平均税前月工资为832欧元，东德的这一数字为769欧元。与去年相比分别上涨了3.7%和4.3%。德国目前良好的经济现状让学徒工们能够获益，但大幅下降的辍学人数也是学徒工供不应求的原因之一。</p>
-<p>
-在德国所有的学徒工中，工资待遇最好的是造船业。此外机械制造和建筑行业的学徒工每月税前收入也可以超过1000欧元。位于中间地带的是屋顶建筑工、建筑清洁工和园艺工。他们的平均税前工资为700至800欧元。</p>
-<p>
-与此相对照的是，德国收入较低的学徒工是美发师（494欧元）、花店工作人员（587欧元）和面包师（600）欧元。其中鞋匠和加油站工作人员的收入最低，只有大约500欧元。而最"惨"的是东德地区美发行业的学徒工。他们的月税前工资只有大约269欧元。这在德国无法维持最低的生活标准。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
