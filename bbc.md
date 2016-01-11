@@ -99,7 +99,7 @@
 </h2>
 <p>西班牙公主克里斯蒂娜(Princess Cristina)是西班牙第一位受到审判的王室成员。若罪名成立，现年50岁的克里斯蒂娜公主将面临8年监禁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160111_coc_tv_politics_show" target="bbc-mirror">大家谈中国：电视问政作秀？不如政府服务公开</a>
 </h2>

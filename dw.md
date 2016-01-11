@@ -281,7 +281,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HbMW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">重启塔利班和谈 中国或成关键因素</a>
 </h2>
@@ -476,7 +476,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HbFQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">第73届金球奖揭晓 群星闪耀</a>
 </h2>
