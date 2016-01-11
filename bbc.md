@@ -87,7 +87,7 @@
 </h2>
 <p>一些地方为了加强政府、公众的理解互动，纷纷采用电视问政、网络问政等新手段，颇受欢迎。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160111_fooc_delhi_cars_control" target="bbc-mirror">记者来鸿：德里限号—堵车见好雾霾更重？</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>新年伊始，在德国各大城市发生的跨年夜性侵案，震惊了全德国。其中，德国警察局、政府和民众，对难民问题的态度颇值得深究。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_madaya_un_aid" target="bbc-mirror">联合国援助车队将前往叙被困城市马达亚</a>
 </h2>
