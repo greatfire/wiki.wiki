@@ -51,7 +51,7 @@
 </h2>
 <p>德国联邦司法部长马斯（Heiko Maas）说，他相信，跨年夜科隆发生的针对女性的袭击事件是有预谋有组织的。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_us_powerball_draw" target="bbc-mirror">美国9亿美元强力球彩票开奖无人中奖</a>
 </h2>
