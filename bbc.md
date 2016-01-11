@@ -21,7 +21,7 @@
 </h2>
 <p>中国大陆、香港及台湾股市承接上周市况继续动荡。与此同时，人民币兑美元新年以来贬值幅度已达1.6%。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_us_republican_trump_china" target="bbc-mirror">美国大选：特朗普大征中国关税立场软化</a>
 </h2>
