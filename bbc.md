@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_koreas_sanctions" target="bbc-mirror">回应朝鲜核试　韩国限制开城工业区出入人数</a>
+</h2>
+<p>韩国限制进出开城韩朝工业园区的人员数目作为对朝鲜核试验的回应，消息称中国也正在考虑制裁措施。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160111_stock_market_greater_china" target="bbc-mirror">中国股市延续暴跌　人民币继续走低</a>
 </h2>
 <p>中国大陆、香港及台湾股市承接上周动荡市况。上证指数收盘下跌超过5%；人民币兑美元新年以来贬值幅度已达1.6%。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160110_taiwan_tainan" target="bbc-mirror">台总统大选超级星期天三大党聚焦古都台南</a>
 </h2>
 <p>台湾总统三党的候选人，在1月10日都不约而同造访台湾古都“台南”进行扫街拜票，三人都有不同“体悟”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_guzman_penn_meeting" target="bbc-mirror">美国影星潘曾采访越狱墨西哥毒枭古兹曼</a>
-</h2>
-<p>西恩·潘对古兹曼的采访去年10月在墨西哥丛林深处进行，古兹曼在采访中拒绝承认自己应当为人们吸毒负责。他说，没有消费，就没有买卖。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
