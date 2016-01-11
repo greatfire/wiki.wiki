@@ -105,7 +105,7 @@
 </h2>
 <p>一些地方为了加强政府、公众的理解互动，纷纷采用电视问政、网络问政等新手段，颇受欢迎。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160111_fooc_delhi_cars_control" target="bbc-mirror">记者来鸿：德里限号—堵车见好雾霾更重？</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>墨西哥当局已经正式启动了对大毒枭、绰号为“小矮子”的华金·古兹曼·洛埃拉（Joaquin Guzman Loera）引渡至美国的程序。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_views_cologne_attack" target="bbc-mirror">观点：科隆性侵案或成德国舆论转折点</a>
 </h2>
