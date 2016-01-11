@@ -39,7 +39,7 @@
 </h2>
 <p>据家属宣布，英国传奇摇滚歌手大卫·鲍伊（David Bowie）不敌癌症病逝，享年69岁。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/01/160111_star_wars_china_record" target="bbc-mirror">《星战7》打破中国首映周末票房纪录</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>台湾将在1月16日举行大选，BBC中文网在台北现场直播开票结果，并邀请嘉宾点评。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_koreas_sanctions" target="bbc-mirror">回应朝鲜核试　韩国限制开城工业区出入人数</a>
 </h2>
