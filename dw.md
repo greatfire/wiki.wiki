@@ -41,7 +41,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hbbx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北威州内政部长批评科隆警方严重失职</a>
 </h2>
@@ -515,7 +515,7 @@ rechts
 下面让我们通过图集，来看看重要奖项花落谁家。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HbFN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中化集团巨资收购德国特种机械制造商</a>
 </h2>
@@ -610,7 +610,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HbC1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">给予中国市场经济地位？欧盟展开辩论</a>
 </h2>
