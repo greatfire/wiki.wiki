@@ -21,7 +21,7 @@
 </h2>
 <p>据家属宣布，英国传奇摇滚歌手大卫·鲍伊（David Bowie）不敌癌症病逝，享年69岁。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/01/160111_star_wars_china_record" target="bbc-mirror">《星战7》打破中国首映周末票房纪录</a>
 </h2>
@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160111_stock_market_greater_china" target="bbc-mirror">中国股市延续暴跌　人民币继续走低</a>
+</h2>
+<p>中国大陆、香港及台湾股市承接上周动荡市况。上证指数收盘下跌超过5%；人民币兑美元新年以来贬值幅度已达1.6%。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160111_stock_market_greater_china" target="bbc-mirror">中港台股市延续颓势　人民币继续走低</a>
 </h2>
 <p>中国大陆、香港及台湾股市承接上周市况继续动荡。与此同时，人民币兑美元新年以来贬值幅度已达1.6%。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>德国警方公布这一数字之前，联邦司法部长说，他相信，跨年夜科隆发生的针对女性的袭击事件是有预谋有组织的。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_yemen_msf_missile" target="bbc-mirror">也门“无国界医生”医院遭导弹击中</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_guzman_penn_meeting" target="bbc-mirror">美国影星潘曾采访越狱墨西哥毒枭古兹曼</a>
 </h2>
 <p>西恩·潘对古兹曼的采访去年10月在墨西哥丛林深处进行，古兹曼在采访中拒绝承认自己应当为人们吸毒负责。他说，没有消费，就没有买卖。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160110_zhengzhouhospital" target="bbc-mirror">郑州一医院被强拆 拆迁办副主任遭免职</a>
-</h2>
-<p>郑州大学第四附属医院被强拆，一些诊疗设备损毁，太平间被推平，多具病人遗体被埋。参与强拆的钩车司机被警方控制，拆迁办副主任被免职。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
