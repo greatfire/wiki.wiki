@@ -23,6 +23,18 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160111_coc_tv_politics_show" target="bbc-mirror">大家谈中国：电视问政作秀？不如政府服务公开</a>
+</h2>
+<p>一些地方为了加强政府、公众的理解互动，纷纷采用电视问政、网络问政等新手段，颇受欢迎。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160111_fooc_delhi_cars_control" target="bbc-mirror">记者来鸿：德里限号—堵车见好雾霾更重？</a>
+</h2>
+<p>雾霾大户德里实施单双号限行两周。记者注意到，路上清静了，但喘气还是难。看来，治霾没有魔术棒，当局尚需动些真格的。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_extradition_mexico_guzman" target="bbc-mirror">墨西哥启动大毒枭“小矮子”引渡程序</a>
 </h2>
 <p>墨西哥当局已经正式启动了对大毒枭、绰号为“小矮子”的华金·古兹曼·洛埃拉（Joaquin Guzman Loera）引渡至美国的程序。</p>
@@ -39,9 +51,15 @@
 </h2>
 <p>联合国的援助车队将前往被困的小城马达亚。叙利亚政府对该市实施包围，据报一些人已经被饿死。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_views_hk_bookstore" target="bbc-mirror">观点：起初他们…后来他们抓了所有的书商</a>
+</h2>
+<p>香港铜锣湾书店李波据称录制视频向妻子报平安，并对民主派为其游行抗议表示“困惑不解”。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_views_hk_bookstore" target="bbc-mirror">来论：起初他们…后来他们抓了所有的书商</a>
 </h2>
 <p>香港铜锣湾书店李波据称录制视频向妻子报平安，并对民主派为其游行抗议表示“困惑不解”。</p>
 <p>
@@ -57,7 +75,7 @@
 </h2>
 <p>中国国家卫计委称，在二孩政策实施前违法生育二胎而尚未缴纳罚款的家庭，由地方政府决定如何处理。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160111_david_bowie_dies" target="bbc-mirror">英国传奇摇滚歌手大卫·鲍伊逝世享年69岁</a>
 </h2>
@@ -75,7 +93,7 @@
 </h2>
 <p>台湾将在1月16日举行大选，BBC中文网在选后邀请两岸三地青年讨论选后形势与未来展望。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_live_forum_taiwan_election_night" target="bbc-mirror">网友互动：你对台湾大选有何看法？</a>
 </h2>
@@ -87,7 +105,7 @@
 </h2>
 <p>韩国限制进出开城韩朝工业园区的人员数目作为对朝鲜核试验的回应，消息称中国也正在考虑制裁措施。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160111_stock_market_greater_china" target="bbc-mirror">中国股市延续暴跌　人民币继续走低</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_yemen_msf_missile" target="bbc-mirror">也门“无国界医生”医院遭导弹击中</a>
 </h2>
 <p>“无国界医生”组织MSF说，他们在也门北部的一家医院被导弹击中，至少四人丧生，十人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160110_kindle_tumour_sample" target="bbc-mirror">快递出错 肿瘤标本送上门</a>
-</h2>
-<p>英国布里斯托的波顿先生订的是电子阅读器Kindle，可收到的却是肿瘤标本。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_arab_league_saudi_iran" target="bbc-mirror">阿盟外长支持沙特直面伊朗“挑衅”</a>
-</h2>
-<p>阿拉伯联盟外长召开紧急会议后发表声明谴责伊朗，表示支持沙特应对伊朗所谓的“敌意行动和挑衅”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160110_taiwan_ke" target="bbc-mirror">台湾大选：柯文哲北高行掀“返乡投票”论</a>
-</h2>
-<p>台北市长柯文哲，在台湾大选前“超级星期六”骑自行车从北到南，意外掀起台湾极大话题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
