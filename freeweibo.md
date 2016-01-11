@@ -72,7 +72,7 @@
 </h2>
 <p>SPAM [圍觀][圍觀][圍觀] //@大藏布:找谁呢？<br><br>RE: 分享图片： 謝謝勇敢站出來加入尋人隊伍的每一個香港人！<br><img src="http://ww2.sinaimg.cn/large/006m0MhGgw1ezuqovn1wkj30qo0hs413.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3929863985244748" target="freeweibo-mirror">SPAM 男友力max，我陷入循环出不来了！//@为了部落的…</a>
 </h2>
