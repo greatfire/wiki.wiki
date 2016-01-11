@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160111_vid_taiwan_election_economy" target="bbc-mirror">视频：台湾大选背后的经济议题</a>
+</h2>
+<p>台湾总统与立法委员大选临近，BBC驻台北记者萧蔼君探讨两岸经贸议题对这次选举的影响。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160111_press_review" target="bbc-mirror">英媒：香港抗议书商失踪 维权律师妻子寻夫</a>
 </h2>
 <p>英国报纸关注周末香港数千人为五名失踪的书商和书店职员举行的示威游行，以及中国维权律师李和平的下落，还有机器人小伙伴。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>新年伊始，在德国各大城市发生的跨年夜性侵案，震惊了全德国。其中，德国警察局、政府和民众，对难民问题的态度颇值得深究。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_madaya_un_aid" target="bbc-mirror">联合国援助车队将前往叙被困城市马达亚</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_live_forum_taiwan_election_youth" target="bbc-mirror">网友互动：台湾大选两岸三地青年论坛</a>
 </h2>
 <p>台湾将在1月16日举行大选，BBC中文网在选后邀请两岸三地青年讨论选后形势与未来展望。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_live_forum_taiwan_election_night" target="bbc-mirror">网友互动：你对台湾大选有何看法？</a>
-</h2>
-<p>台湾将在1月16日举行大选，BBC中文网在台北现场直播开票结果，并邀请嘉宾点评。</p>
 <p>
 	<small> ============== 9小时前</small>
 </p>
