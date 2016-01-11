@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_views_hk_bookstore" target="bbc-mirror">观点：起初他们…后来他们抓了所有的书商</a>
+</h2>
+<p>香港铜锣湾书店李波据称录制视频向妻子报平安，并对民主派为其游行抗议表示“困惑不解”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_cr_china_media" target="bbc-mirror">点评中国：政治和道德冲突的中国媒体</a>
 </h2>
 <p>虽然中国还做不到法治，但法制肯定是有了，几乎在所有的领域都制定了相关的法律。唯独在最活跃、影响最广泛的媒体，却一直没有媒体法或新闻法，被人戏称中国的媒体一直在裸奔。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_china_second_child" target="bbc-mirror">中国卫计委：社会抚养费欠款由地方政府处理</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160110_taiwan_elections_partues" target="bbc-mirror">特写：台湾选举　第三势力政党多元化的造势活动</a>
 </h2>
 <p>这个超级周末，台联、时代力量与绿社盟三个小党各自举办了造势活动，风格悬殊。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160110_cameron_eu" target="bbc-mirror">卡梅伦：欧盟达成改革协议有望</a>
-</h2>
-<p>卡梅伦在接受BBC访谈时说，在英国是否应该继续留在欧盟问题上，脱欧不是“正确的选择”，但若英国公投决定脱欧，自己也不会辞去首相职务。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

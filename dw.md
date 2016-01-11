@@ -57,7 +57,7 @@
 普京同默克尔第一次举行会晤时，普京心爱的拉普拉多宠物狗也在场。这条狗生性顽皮，见到默克尔之后上前嗅来嗅去。事情过后有人怀疑，普京故意带着狗参加这场会晤，目的就是想吓倒默克尔。</p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HbCa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众美国表歉意   新年新车新篇章？</a>
 </h2>
@@ -201,7 +201,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hb87?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">跨年夜后"更严格的法规、更多警察"</a>
 </h2>
