@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HbR4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">波兰与德国 "邻居加朋友"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）波兰外长瓦什奇科夫斯基(Witold Waszczykowski)与德国驻波兰大使尼克尔（Rolf Nikel）周一在华沙举行了会晤，双方为消除两国之间的不和谐音做出努力，会后瓦什奇科夫斯基表示"我们走在正确的路上"。</p>
+<p>
+瓦什奇科夫斯基称，波兰和德国并没有出现紧张关系。他补充说："德国政治人物来波兰是最好的办法，这样他们就可以亲身看到波兰的民主情况并不像他们想的那样不好。"</p>
+<p>
+因为"德国政界人物发表的反波兰言论" ，华沙政府召见尼克尔大使。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18971818/18969971" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18969971_404,00.jpg" alt="Rolf Wilhelm Nikel - deutscher Botschafter in Polen" title="尼克尔表示德国与波兰的关系是要爱护的珍宝"></a>
+<p>尼克尔表示德国与波兰的关系是要爱护的珍宝</p>
+</div>
+<p>尼克尔认为两人的谈话具有"建设性"，他称，两国的关系"是要爱护的珍宝，使它能够发光下去"。 </p>
+<p>
+德国政府也强调了与波兰保持良好关系的重要性。德国政府发言人赛伯特（ Steffen Seibert ）本周一表示："德国和波兰是邻居、伙伴也是朋友--双方的关系还从未有过像如今这般紧密。……这种关系正是我们要保持、继续的，在可能的情况下我们也愿意加深和双方关系。"</p>
+<p>
+欧盟议会主席舒尔茨（Martin Schulz）的表态引起了波兰执政党法律与公正党（PiS）的不满。接受《周日法兰克福汇报》（Frankfurter Allgemeinen Sonntagszeitung）采访时，舒尔茨称波兰实施了"普京式的有控制的民主。"他向波兰政府发出谴责，认为波兰的政党利益高于国家利益。</p>
+<p>
+引起舒尔茨发出这些谴责的背景是波兰对宪法法院的改革和
+<a href="http://dw.com/zh/%E6%B3%A2%E5%85%B0%E5%AA%92%E4%BD%93%E6%B3%95%E6%94%B9%E9%9D%A9%E5%BC%95%E4%BA%89%E8%AE%AE-%E6%AC%A7%E7%9B%9F%E6%9C%AC%E6%9C%88%E5%BC%80%E4%BC%9A%E5%AE%A1%E8%AE%AE/a-18958284">新的媒体法</a>
+，两项法案在波兰本国也招致了争议，欧盟委员会将在本周三（1月13日）对此进行审议讨论。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HbMW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">重启塔利班和谈 中国或成关键因素</a>
 </h2>
 <p>
@@ -27,7 +60,7 @@
 <p>
 根据中国官媒新华社报道，北京此次派出中国外交部阿富汗问题特使邓锡军参加会谈。有巴基斯坦高层官员表示，中国参与本次会议至关重要，巴方寄予很高的期待。</p></p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HbOL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际媒体看科隆事件</a>
 </h2>
@@ -172,7 +205,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HbF2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">跨年夜"闹心" 科隆女性还好吗？</a>
 </h2>
@@ -938,31 +971,6 @@ $('.share_whatsapp').show();
 雷廷豪斯：周五（1月8日），几名前几天因为在科隆偷窃被抓的案犯接受了审理，这几个人在新年夜也在那里（火车站的作案现场）。他们被判处一周的青少年拘留处分，在审理后就昂首阔步地离开了。作为警察，我们并不想批评法院，但是我们希望，（法院）充分利用量刑范围，也更多地利用拘留惩罚。</p>
 <p>
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HaNB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">我们身上的尼安德特人基因</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）尼安德特人4万年前在欧洲灭绝。大约在这之前的1万年，现代人类开始从非洲往外迁移，并且与尼安德特人混血，而这一代孩子的体质也变得比他们更强。法国巴斯德研究所和德国马普研究所的两份独立研究表明，现代人类的免疫基因有一部分是遗传自尼安德特人，因而过敏症也可有能是源自石器时代。</p>
-<p>
-不过，马普所的研究人员克尔索（Janet Kelso）强调说，通过与尼安德特人混血使现代人从中获得了某些优势，尤其是对环境的适应能力方面。当现代人迁移到欧洲以及西亚地区时，尼安德特人已经在那里生活了20万年，很好地适应了当地的气候、食物资源以及病原体。在混血的过程当中，现代人从尼安德特人那里获得了这三个适应优势。</p>
-<div class="picBox	
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,5389552_4,00.jpg" alt="Neandertaler-Forschung - Erbgut wird dechiffriert" title="研究人员对尼安德特人进行基因对比分析"><p>研究人员对尼安德特人进行基因对比分析</p>
-</div> <p>
-他们的这一研究成果发表在了《美国人类遗传学杂志》上。马普所研究人员丹纳曼（Michael Dannemann）介绍说，平均每个现代欧洲人的身上有2%的尼安德特人基因，而在某些地区这一免疫基因的遗传比率明显更高。研究人员对"千人基因组计划"的数据进行了分析，完整破解了2500个来自欧洲、亚洲、非洲以及美洲的基因。法国巴斯德研究所的研究人员穆尔西（Lluis Quintana-Murci）表示，跨物种基因交换对人类免疫系统的形成至关重要。</p>
-<p>
-问题是，尼安德特人对现代人的发展有多大影响，对此研究人员还在进一步的探寻之中。譬如，美国科学家发现，在现代人类的进化过程当中，尼安德特人基因让他们更好地适应了非洲地区以外的寒冷环境。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-源润/李鱼 （法新社 德新社）</p>
 
 </p>
 <p>
