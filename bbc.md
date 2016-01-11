@@ -45,7 +45,7 @@
 </h2>
 <p>中国军方宣布，四总部改组为15职能部门，其中总参谋部改组为军委联合参谋部最受关注。官媒称此举是中国强军之路迈出的关键一步。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_michelin_curse" target="bbc-mirror">特写：香港米其林餐厅的“诅咒”</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>这次台湾总统与立法委员选举，目前执政的国民党选情极为不看好，但是在高雄的左营楠梓选区，国民党征召了曾被马英九政府说成是“共谍”的张显耀。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_extradition_mexico_guzman" target="bbc-mirror">墨西哥启动大毒枭“小矮子”引渡程序</a>
 </h2>
