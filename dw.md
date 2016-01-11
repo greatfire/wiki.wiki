@@ -53,7 +53,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HbFQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">第73届金球奖揭晓 群星闪耀</a>
 </h2>
@@ -546,7 +546,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hayg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国司法部长：科隆跨年夜性侵事件必有预谋</a>
 </h2>
