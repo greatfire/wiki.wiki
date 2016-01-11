@@ -48,7 +48,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HbMW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">重启塔利班和谈 中国或成关键因素</a>
 </h2>
@@ -736,7 +736,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hayg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国司法部长：科隆跨年夜性侵事件必有预谋</a>
 </h2>
