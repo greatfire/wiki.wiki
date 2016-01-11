@@ -48,7 +48,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HbMW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">重启塔利班和谈 中国或成关键因素</a>
 </h2>
@@ -60,7 +60,7 @@
 <p>
 根据中国官媒新华社报道，北京此次派出中国外交部阿富汗问题特使邓锡军参加会谈。有巴基斯坦高层官员表示，中国参与本次会议至关重要，巴方寄予很高的期待。</p></p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HbOL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际媒体看科隆事件</a>
 </h2>
@@ -282,7 +282,7 @@ rechts
 下面让我们通过图集，来看看重要奖项花落谁家。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HbFN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中化集团巨资收购德国特种机械制造商</a>
 </h2>
@@ -436,7 +436,7 @@ rechts
 普京同默克尔第一次举行会晤时，普京心爱的拉普拉多宠物狗也在场。这条狗生性顽皮，见到默克尔之后上前嗅来嗅去。事情过后有人怀疑，普京故意带着狗参加这场会晤，目的就是想吓倒默克尔。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HbCa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众美国表歉意   新年新车新篇章？</a>
 </h2>
