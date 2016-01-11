@@ -21,7 +21,7 @@
 </h2>
 <p>新年伊始，在德国各大城市发生的跨年夜性侵案，震惊了全德国。其中，德国警察局、政府和民众，对难民问题的态度颇值得深究。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_madaya_un_aid" target="bbc-mirror">联合国援助车队将前往叙被困城市马达亚</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>中国大陆、香港及台湾股市承接上周动荡市况。上证指数收盘下跌超过5%；人民币兑美元新年以来贬值幅度已达1.6%。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160111_stock_market_greater_china" target="bbc-mirror">中港台股市延续颓势　人民币继续走低</a>
 </h2>
 <p>中国大陆、香港及台湾股市承接上周市况继续动荡。与此同时，人民币兑美元新年以来贬值幅度已达1.6%。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_us_republican_trump_china" target="bbc-mirror">美国大选：特朗普大征中国关税立场软化</a>
 </h2>
