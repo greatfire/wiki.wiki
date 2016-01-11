@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_china_family_planning" target="bbc-mirror">中国9000万对夫妇可生二孩 半数年过40</a>
+</h2>
+<p>中国官员表示，根据计算，全国符合全面二孩政策的夫妇约有9000万对，高龄孕妇潜在人数多，发生并发症的风险随之增加。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_safrica_pistorius_appeal" target="bbc-mirror">南非“刀锋战士”不服谋杀判决上诉</a>
+</h2>
+<p>前南非运动员“刀锋战士”皮斯托瑞斯正寻求上诉，以推翻此前法院对他杀害女友史蒂恩卡姆帕做出的谋杀罪判决。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_ana_germany_cologne_attacks" target="bbc-mirror">分析：科隆大规模性侵案震动德国和欧洲</a>
 </h2>
 <p>德国科隆发生大规模性侵事件，震动了德国和欧洲。此事不仅将深刻影响德国社会，也同时给德国难民政策带来严峻挑战。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>来自阿富汗、巴基斯坦、中国和美国的高级官员正在举行会谈，试图为阿富汗与塔利班间的和平建立一个路线图。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160111_vid_taiwan_election_economy" target="bbc-mirror">视频：台湾大选背后的经济议题</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_madaya_un_aid" target="bbc-mirror">联合国援助车队已经抵达叙被困城市马达亚</a>
 </h2>
 <p>联合国的援助车队已经抵达被困的小城马达亚。叙利亚政府对该市实施包围，据报一些人已经被饿死。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_views_hk_bookstore" target="bbc-mirror">观点：起初他们…后来他们抓了所有的书商</a>
-</h2>
-<p>香港铜锣湾书店李波据称录制视频向妻子报平安，并对民主派为其游行抗议表示“困惑不解”。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_views_hk_bookstore" target="bbc-mirror">来论：起初他们…后来他们抓了所有的书商</a>
-</h2>
-<p>香港铜锣湾书店李波据称录制视频向妻子报平安，并对民主派为其游行抗议表示“困惑不解”。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
