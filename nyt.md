@@ -64,6 +64,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160111/c11mao/" target="nyt-mirror">河南农村巨型金色毛泽东雕像被火速拆除</a>
+</h2>
+<p>雕像高36米，造价近300万元，出资方是一名狂热崇拜毛的商人兼官员。被曝光后备受谴责，批评者称在贫穷农村建造这种雕像是铺张浪费。拆除队伍仅用1天时间将其拆除。                Agence France-Presse — Getty Images                周一，中国通许县一座36米高的毛泽东塑像接近竣工。村民说，拆除行动是周四开始的。                                    The New York Times                    周四，在塑像所在地，一台起重机和一辆卡车在工作。到周五，就只剩残骸了。     ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160110/t10journo-films/" target="nyt-mirror">当新闻真相遇上电影虚构</a>
 </h2>
 <p>去年，两部关于新闻工作的好莱坞电影上映。《真相》中的记者尽管犯下了严重的新闻错误，但仍然被影片冠上了英雄光环；《聚焦》中的惊心动魄的情节也大多只是虚构。                Lisa Tomasetti/Sony Pictures Classics, via Associated Press                凯特·布兰切特和罗伯特·雷德福德在《真相》中。                                    Associated Press                    达斯汀·霍夫曼（左）和罗伯特·雷德福德在《总统班底》中。          ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160108/c08first-draft-donald/" target="nyt-mirror">特朗普主张向中国征收高关税</a>
 </h2>
 <p>共和党总统竞选人特朗普公开阐述他的对华贸易政策。他说应该对中国商品征收45%的关税，反制中国的贸易政策。中国今年可能成为美国最大贸易伙伴。                Ian Thomas Jansen-Lonnquist for The New York Times                本周二，唐纳德·J·特朗普的支持者参加在新罕布什尔州克莱蒙特的史蒂文斯高中举行的竞选集会。                唐纳德·J·特朗普(Donald J. Trump)表示，他希望对从中国进口的商品征收45%的关税。在与《纽约时报》编委会成员进行内容广泛的交流时，他提出了这一主张。对于一些武...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160108/c08db-impact/" target="nyt-mirror">中国经济震荡会冲击全球市场吗？</a>
-</h2>
-<p>这在很大程度上取决于中国如何管理人民币汇率。汇率的不确定性可能加剧全球金融市场的风险，也可能对其他国家的实体经济带来重创。但目前的市场风暴也许并没有那么可怕。                Agence France-Presse — Getty Images                本周四，上海的一块屏幕显示了股市走势。                                                                            七年前，美国经济的崩溃给世界其他地方带来了灾难。在那之后，这种害群之马的角色又转由欧洲扮演，那里的主权债务危机常常在全...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
