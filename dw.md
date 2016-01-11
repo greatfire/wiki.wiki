@@ -17,6 +17,32 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hbcq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国务院拟成立金融监管协调部门</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）路透社援引一位接近北京领导层的消息人士称，国务院已成立了一个工作组，准备将国务院负责财政金融的部门升级为办公室。工作组由国务院常务副秘书长肖捷任组长。肖捷曾任财政部副部长，税务总局局长。</p>
+<p>
+去年中国股市大跌后，引来各界对各个金融监管部门之间缺乏协调的批评。当时有消息称有关部门在考虑将银行、保险和证券业务的监管机构整合成一个大的"超级委员会"。</p>
+<p>
+今年元月中国股市再度下跌，中国的金融监管体制亟需重建市场信心，规避金融风险。"中国领导人对股市危机十分不悦"，这位消息人士透露："不过监管机构的重组可能要经过数年才能最后完成。"因此北京考虑先在国务院的支持下成立过渡性的监管机构。路透社记者就此向国务院官员求证，暂未得到回复。</p>
+<p>
+此前彭博报道称，中国国务院办公厅新设立了秘书局，以协调金融和经济监管机构工作。知情人士还透露称，中国农业银行副行长李振江或将离职，担任新秘书局副局长，并主持工作。</p>
+<p>
+赋予国务院更多监管权限，能够让北京在现有监管机构的整合完成之前，赢得更多时间。整合重组势必涉及到裁撤岗位、现有机构间的权力分割等敏感问题。</p>
+<p>
+与此同时，中国央行也在试图在金融市场监管上获得更大发言权。消息人士指出，这也给计划中的监管体制改革带来更多不确定性。</p>
+<p>
+中国人民银行上月宣布，今年起将在金融领域实行"宏观审慎评估体系"，以更有效地防范系统性风险，发挥逆周期调节作用，并适应资产多元化的趋势。</p>
+<p>
+上周四（1月7日），中国央行出人意料地大幅下调人民币兑美元中间价，人民币汇率创五个月以来最大单日跌幅，亚太乃至全球股市由此遭遇震荡。同一天，中国股市再度大跌超过7%，一周内第二度引发熔断机制。证监会当天晚间叫停熔断机制。</p>
+<p>
+一位为全国人大充当顾问的著名经济学家对路透社表示："改革何时启动很难预测。但央行和三家监管机构必须加强相互间的沟通和协调。"</p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hbbx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北威州内政部长批评科隆警方严重失职</a>
 </h2>
 <p>
@@ -835,142 +861,6 @@ $('.share_whatsapp').show();
 德国警方公布，科隆性侵事件涉案者包括约1000名阿拉伯或北非青年，然而现在只有几十名嫌犯被逮捕。另据报道，在32名嫌犯之中许多人提交了在德国的避难申请。截至目前警方共收到516起案件投诉。</p>
 <p>
 周一（1月11日）德国大联盟政府将在柏林对修订一项更为严格的外国移民及难民法进行讨论。同时，北威州议会内政委员会也在加紧处理11天前科隆发生的大规模性骚扰事件。上周五，北威州内政部长要求科隆警察局局长阿尔博斯"临时退休"。阿尔博斯因科隆跨年夜性骚扰事件的处理方式饱受批评。</p>
-<p>
-<em><span style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</span></em></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hb7c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国股市跌势难刹</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）本周一，沪深指数双双低开，沪指跌幅1.71% ，深指跌幅2.13%。根据《华尔街日报》报道，周一午后，沪指加速下跌，跌幅扩大至3.6%，深成指跌逾4%，创业板跌5%。值得注意的是，香港恒生指数周一跌幅扩大至2.5%，自2013年6月以来首次跌破20000点大关。</p>
-<p>
-德新社指出，中国股市震荡也给其他国家的股市带来影响，亚洲股市开局均呈跌势。《华尔街日报》指出，除香港恒指两年半以来首次跌破2万店点，韩国首尔综合指数开盘即跌1.07%，后有小幅回调，台湾股市跌1.9%。</p>
-<p>
-亚洲股市新年第二周普遍开盘下挫，《联合早报》援引澳大利亚投资公司Perpetual的研究部主管谢伍德（Matthew Sherwood）表示，市场担忧中国的金融稳定，也对中国的经济展望感到担心。</p>
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="18557708">
-<div class="mediaItem" data-media-id="18557708">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2015/bchi150702_001_china_01v_sd"><input type="hidden" name="file_duration" value="100"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="股市好赚钱 股市有风险"><input type="hidden" name="media_id" value="18557708"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2015/bchi150702_001_china_01v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">	01:40
-</span>
-</div>
-
-</div>
-
-<div class="teaserContentWrap share" style="display:none;">
-<div class="buttons">
-<span class="button right closeShare"></span>
-</div>
-<div class="shareInfo">
-<h4>分享</h4>
-<h2>股市好赚钱 股市有风险</h2>
-<p>
-<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/1682/18557708">发送</a>
-<span dir="ltr">
-<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1Frhs%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1%20%20%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9', '18557708', '18', 'facebook')">Facebook</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1++%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9+http%3A%2F%2Fdw.com%2Fp%2F1Frhs%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1%20%20%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9', '18557708', '18', 'twitter')">推特</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1-%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9%2Fav-18557708%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1%20%20%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9', '18557708', '18', 'google')">Google+</a>
-</span>
-
-<span dir="ltr" class="share_whatsapp" style="display: none;">
-<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1%20%20%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1-%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9%2Fav-18557708%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1%20%20%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9', '18557708', '18', 'whatsapp')">Whatsapp</a>
-</span>
-
-<script type="text/javascript">
-$(document).ready(function(){
-if (typeof MobileEsp != undefined) {
-if (MobileEsp.DetectIphoneOrIpod() || MobileEsp.DetectAndroid()) {
-$('.share_whatsapp').show();
-}
-}
-});
-</script><span dir="ltr" class="share_tumblr">
-<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1-%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9%2Fav-18557708%3Fmaca%3Dzh-Tumblr-sharing&name=%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1++%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1%20%20%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9', '18557708', '18', 'tumblr')">Tumblr</a>
-</span>
-
-
-
-<span dir="ltr" class="share_qzone">
-<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1-%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9%2Fav-18557708%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1%20%20%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9', '18557708', '18', 'qzone')">Qzone</a>
-</span>
-
-
-
-<span dir="ltr" class="share_weibo">
-<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1-%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9%2Fav-18557708%3Fmaca%3Dzh-Weibo-sharing&title=%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1++%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1%20%20%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9', '18557708', '18', 'weibo')">Weibo</a>
-</span>
-
-
-
-<span dir="ltr" class="share_renren">
-<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1-%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9%2Fav-18557708%3Fmaca%3Dzh-Renren-sharing&title=%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1++%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1%20%20%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9', '18557708', '18', 'renren')">Renren</a>
-</span>
-
-
-
-<span dir="ltr" class="share_douban">
-<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1-%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9%2Fav-18557708%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1++%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1%20%20%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9', '18557708', '18', 'douban')">Douban</a>
-</span>
-
-
-
-<span dir="ltr" class="share_kaixin">
-<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1-%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9%2Fav-18557708%3Fmaca%3Dzh-Kaixin-sharing&title=%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1++%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1%20%20%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9', '18557708', '18', 'kaixin')">Kaixin</a>
-</span>
-
-
-
-<span dir="ltr" class="share_digg">
-<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1-%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9%2Fav-18557708%3Fmaca%3Dzh-Digg-sharing&title=%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1++%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1%20%20%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9', '18557708', '18', 'digg')">Digg</a>
-</span>
-
-
-
-<span dir="ltr" class="share_newsvine">
-<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1-%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9%2Fav-18557708%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1++%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1%20%20%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9', '18557708', '18', 'newsvine')">Newsvine</a>
-</span>
-
-
-</p>
-<p><strong>固定链接</strong> http://dw.com/p/1Frhs</p>
-</div>
-</div>
-<div class="teaserContentWrap information">
-<h2>股市好赚钱 股市有风险</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div>
-<p>中国股市2016年首周的表现跌宕起伏。今年首日交易中国股市就下挫7%以上， 触发根据最新交易规则设置的熔断机制，四天中两天触发熔断机制而休市。中国证监会上周四（1月7日）紧急宣布，自8日起
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%82%A1%E5%B8%82%E5%86%8D%E6%9A%B4%E8%B7%8C-%E8%AF%81%E7%9B%91%E4%BC%9A%E6%9A%82%E5%81%9C%E7%86%94%E6%96%AD%E6%9C%BA%E5%88%B6/a-18964530">暂停熔断机制</a>
-。1月8日中国股指逐步回稳，其他亚洲股指也有所反弹。不过本周一股市再次暴跌。</p>
-<p>
-德国经济研究所（DIW）所长弗拉茨舍尔（Marcel Fratzscher）接受德新社采访时表示，中国股市地震埋下不确定性，是一剂经济"毒药"。</p>
 <p>
 <em><span style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</span></em></p>
 

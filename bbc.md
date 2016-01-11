@@ -81,7 +81,7 @@
 </h2>
 <p>德国负责调查科隆性侵的官员说，那些犯罪嫌疑人“几乎全部是”有移民背景的，主要是北非或是阿拉伯人。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_taiwan_campaign_embarrassment" target="bbc-mirror">台总统大选蓝绿两党拜票都碰“尴尬”局面</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>西班牙公主克里斯蒂娜(Princess Cristina)是西班牙第一位受到审判的王室成员。若罪名成立，现年50岁的克里斯蒂娜公主将面临8年监禁。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160111_coc_tv_politics_show" target="bbc-mirror">大家谈中国：电视问政作秀？不如政府服务公开</a>
 </h2>
