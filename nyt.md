@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160111/t11list/" target="nyt-mirror">2016年金球奖揭晓：《荒野猎人》大获全胜</a>
+</h2>
+<p>《荒野猎人》囊括剧情类最佳影片、导演、男演员三项重要奖项，成为最大赢家；布丽·拉尔森爆冷封后。电视奖项方面，乔·哈姆和塔拉吉·P·汉森分获剧情类视帝视后。                Monica Almeida/The New York Times                詹妮弗·劳伦斯、艾米·亚当斯、凯特·温丝莱特                以下是第73届金球奖电影类和电视类获奖名单。电影类：最佳影片（剧情类）：《荒野猎人》最佳影片（音乐/喜剧类）：《火星救援》最佳女主角（剧情类）：布丽·拉尔森《房间》最佳男主角（剧情类）：莱昂纳多·迪卡普里奥 《荒野猎人》最佳女主角（音乐/喜...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160111/c11iht-edchappatte/" target="nyt-mirror">除了朝鲜“氢弹”，中国股市也爆了（漫画）</a>
 </h2>
 <p>在朝鲜声称成功进行氢弹爆炸试验后，中国股市大幅下跌，两起事件带来全球金融市场大幅波动。金正恩是故意捣乱，还是不小心“走火”了？                                                “我们引爆了一枚氢弹！”“……还有中国股市。”相关文章:纽约时报中文网 国际纵览...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160108/c08netflix/" target="nyt-mirror">Netflix扩张全球电视网，中国不在服务区</a>
 </h2>
 <p>Netflix本周宣布已在全球190个国家推出流媒体电视服务，用户可观看原创剧集及持牌电视节目。该公司海外业务扩张加速，但其业务目前尚未能覆盖中国。                Robyn Beck/Agence France-Presse — Getty Images                Netflix的首席执行官里德·哈斯廷斯在拉斯维加斯举行的国际消费类电子产品展上发表主题演讲称：“此时此刻，你正在见证一个全球性电视网络的诞生”。                周三，Netflix几乎在全世界所有国家正式启动了其流媒体电视服务，该公司以此意外之举加速进程，为求在2016年年底前...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160107/c07db-markets/" target="nyt-mirror">人民币继续贬值，股市暴跌再熔断</a>
-</h2>
-<p>中国央行周四将人民币汇率下调至2011年以来的最低点，引发股市狂跌，触发熔断机制，导致停市。各股跌幅超过7%。这是本周第二天熔断机制被触发。                Rolex Dela Pena/European Pressphoto Agency                北京，在股市停盘后，在证券经纪公司的一名投资人。                                    via Reuters                    周四，中国股市开盘开始不到半小时，新的熔断机制再次开启。                    香港——周四，关于人民币汇率和中国...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
