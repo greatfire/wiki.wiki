@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160111/c11db-currencies/" target="nyt-mirror">人民币贬值潜在连锁反应令人担忧</a>
+</h2>
+<p>受人民币贬值的冲击，韩国、新加坡、台湾等经济体可能通过降低汇率刺激出口，而这可能会加剧全球贸易的波动。最后一道防线可能是中东地区的挂钩货币。                Edgar Su/Reuters                新加坡的一个集装箱码头。亚洲的货币战争，可能会使业界本就存在的对全球经济在今明两年发展形势的担忧进一步加剧。                                    Ng Han Guan/Associated Press                    北京一个展示新一百元人民币钞票新安全特性的一个装置。中国将人民币进一步贬值，使投资者担忧...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160111/t11bowieonsocial/" target="nyt-mirror">中国摇滚明星哀悼鲍伊之死</a>
 </h2>
 <p>作为文化偶像，鲍伊深深影响了一代中国音乐人。90年代摇滚旗手郑钧、民谣教父高晓松等人纷纷在微博上向离去的偶像致哀。左小祖咒写道，“上帝可能又想听摇滚了。”                David W Cerny/Reuters                                                                        郑钧微博截图                                                            高晓松微博截图                    大卫·鲍伊的去世在中国社交媒体上引发了摇滚...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160110/t10journo-films/" target="nyt-mirror">当新闻真相遇上电影虚构</a>
 </h2>
 <p>去年，两部关于新闻工作的好莱坞电影上映。《真相》中的记者尽管犯下了严重的新闻错误，但仍然被影片冠上了英雄光环；《聚焦》中的惊心动魄的情节也大多只是虚构。                Lisa Tomasetti/Sony Pictures Classics, via Associated Press                凯特·布兰切特和罗伯特·雷德福德在《真相》中。                                    Associated Press                    达斯汀·霍夫曼（左）和罗伯特·雷德福德在《总统班底》中。          ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160110/c10pizza/" target="nyt-mirror">空气太糟糕，意大利小城“限披萨”</a>
-</h2>
-<p>为减少空气污染，披萨诞生地圣维塔利亚诺发布了一项法令，禁止披萨店等使用没有配备过滤装置的炉子，引发轩然大波。市民很恼火：“我们竟然被拿来和中国相比。”                Gianni Cipriano for The New York Times                周一，位于意大利圣维塔利亚诺的小马餐厅的Gennaro Marano正在准备披萨。为了减少大气污染，市长安东尼奥·法尔科内发布了一项法令，禁止使用没有配备过滤装置的燃烧木材的炉子。                                    Gianni Cipriano for The New Y...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
