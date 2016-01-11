@@ -21,7 +21,7 @@
 </h2>
 <p>西班牙公主克里斯蒂娜(Princess Cristina)是西班牙第一位受到审判的王室成员。若罪名成立，现年50岁的克里斯蒂娜公主将面临8年监禁。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160111_coc_tv_politics_show" target="bbc-mirror">大家谈中国：电视问政作秀？不如政府服务公开</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>虽然中国还做不到法治，但法制肯定是有了，几乎在所有的领域都制定了相关的法律。唯独在最活跃、影响最广泛的媒体，却一直没有媒体法或新闻法，被人戏称中国的媒体一直在裸奔。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_china_second_child" target="bbc-mirror">中国卫计委：社会抚养费欠款由地方政府处理</a>
 </h2>
