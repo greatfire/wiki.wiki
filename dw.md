@@ -177,7 +177,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HbR4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">波兰与德国 "邻居加朋友"</a>
 </h2>
@@ -477,7 +477,7 @@ rechts
 <span lang="ZH"><em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></span></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HbFN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">史上最大宗！中化巨资收购德国机械制造商</a>
 </h2>
@@ -510,7 +510,7 @@ rechts
 <span lang="ZH"><em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></span></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HbEk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国专家：中国股灾是世界经济的毒药</a>
 </h2>
