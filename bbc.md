@@ -33,7 +33,7 @@
 </h2>
 <p>德国警方公布这一数字之前，联邦司法部长说，他相信，跨年夜科隆发生的针对女性的袭击事件是有预谋有组织的。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_yemen_msf_missile" target="bbc-mirror">也门“无国界医生”医院遭导弹击中</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>阿拉伯联盟外长召开紧急会议后发表声明谴责伊朗，表示支持沙特应对伊朗所谓的“敌意行动和挑衅”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160110_taiwan_ke" target="bbc-mirror">台湾大选：柯文哲北高行掀“返乡投票”论</a>
 </h2>
