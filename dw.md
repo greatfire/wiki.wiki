@@ -17,6 +17,41 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HbSQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：要是这样搞，我们办不到！</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国难民政策上的罪过清单越来越长。去年夏天，收容难民初始阶段，尚因"做好事"的激昂道德感而具某种高尚性，如今，柏林政界已然被惊慌失措感所笼罩。包括绿党和左翼党在内，所有联邦议院政党异口同声，要求体现出"法治国家的全部强硬"，要求递解出境、制定更严格法律。其实，由于在三权分立的国度，法官不会听凭于政界的指挥，因此，所有这些要求中能真正落实的，实在会是少而又少。而此前若无正式判决，递解出境云云，不过空话一句。</p>
+<p>
+联邦政府放弃了对德国边界的控制-这一基本问题依旧存在。每天，依然继续有数千人入境，且不受登记，没有人问他们，到底来自何方。</p>
+<p>
+<b>我们不知来者底细</b></p>
+<p>
+更有甚者，在去年进入德国的100多万人群中或许也会混入某些恐怖分子？-对这一问题，联邦政府显然完全置若罔闻。政府还因媒体和现有政界精英团体中占多数的善意的多元文化鼓吹者而感觉自己得到了支持。然而，巴黎前不久发生的"伊斯兰国"阿拉伯支持者袭击未遂事件就暴露出了那个危险的罩门：我们不知道，我们中间到底有谁。这个伊斯兰行凶者一度在北威州的一个难民营内登记过，曾因犯罪而蹲过德国监狱，先后使用过7个身份。而我们对此全然无知。</p>
+<p>
+即使是最后一个多元文化的浪漫主义者现在也该清楚了：来自北非-阿拉伯世界的男性青年的大量涌入危及了德国的国内和平。这并不是因为他们在总体上有从事恐怖主义或刑事犯罪的嫌疑，而是因为，他们大大扩展了老一代移民中融合失败的那个群体的规模。可惜，负负得正，这只有在数学中才会实现。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-18971902/18376591" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18376591_404,00.jpg" alt="Wagener Volker Kommentarbild App" title="本文作者Volker Wagener"></a>
+<p>本文作者Volker Wagener</p>
+</div>
+<p>我们正处在政治上情绪激荡的气候转变中。共和国内的感情状态正在倾覆，而且速度极快。受骗上当的感觉毒化着街头巷尾、市政厅、柏林政界内本已激烈的基本情绪。不仅是在科隆，在别的地方，真相也被扭曲、被掩盖-始终遵循这一准则：千万别让不止是在科隆发生的这一大规模刑事犯罪和性侵行为与联邦政府的难民政策挂上钩。很清楚，担心被贴上"仇外"标签的情绪要大于对国家失控的忧虑。行为模式始终就是：不可以是那个样子的，就不可能是那个样子！</p>
+<p>
+<b>"世界秩序冠军"不堪重负</b></p>
+<p>
+顺便说说，科隆跨年夜骚乱事件还印证了另一个事实：我们这个"世界秩序冠军"恰在组织方面大大丢了一回丑：数十万避难申请无人受理、边界控制荡然无存、登记造册直如天方夜谭。与此相对照的则是，存在着大量滥施善心、自欺欺人和一切都会好转的幼稚期待。</p>
+<p>
+有一点早已清楚：必须采取行动了。穆勒部长已预告，中期会有800万至1000万难民涌入。这个人该知道真相，他是联邦政府发展援助部长，他注意到了，在非洲和亚洲，无数人群正整装待发。政治上，目前难以想象在欧盟层面会有解决难民危机的方案。眼下大行其道的是门户紧闭原则。不管是波兰、英国、法国还是匈牙利，谁都不会对我们伸出援手。我们只能靠自己。而拿出诚实态度，这是起步要素。我们已经不堪重负，要是不刹车，阻止更多人涌入，负担还会增大。我们必须作出抉择：挽救开放边界的"申根协定"，还是拯救德国的这个以个人为对象的全球独一无二的庇护申请制度。二者无法兼得。</p>
+<p>
+<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HbQg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《星战7》中国首映开门红 海报被“吐槽”</a>
 </h2>
 <p>
@@ -57,7 +92,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HbR4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">波兰与德国 "邻居加朋友"</a>
 </h2>
@@ -904,68 +939,6 @@ $('.share_whatsapp').show();
 <p>
 香港《南华早报》周日相关文章指出，目前平壤的国家媒体还没有对美国此举做出反应。2013年朝鲜核试验后，美国也曾派出战机飞越朝鲜半岛上空，当时朝鲜对此没有做出任何公开回应。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HatU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎袭击案犯曾住德国难民营</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国北威州刑侦局发布消息称，袭击巴黎警察局的案犯曾住在德国雷克林豪森（Recklinghausen）市的一座难民收容所。该局透露，德国警方已经搜查了案犯的住所。之前德国警方得到了法国警方提供的线索。据目前掌握的信息，没有迹象表明可能发生其它袭击。</p>
-<p>
-袭击者于上周四（1月7日）手拿砍刀，高呼 "Allahu Akbar"（真主伟大）冲进了巴黎市区内的一家警察局。这个位于巴黎18区的警局所处地段移民比例很高。当时执勤的警察将此人当场击毙。调查人员从他的身上找到了他归属于恐怖组织"伊斯兰国"的线索。在他的手机里，警方发现了一张德国的SIM电话卡。监察机关正在就企图谋杀和进行恐怖袭击展开调查。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18969736/18965808" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18965808_401,00.png" alt="Karte Innenstadt Paris Polizei erschießt Mann vor Polizeirevier DEU" title="受袭的警察局距离巴黎圣心大教堂不远"></a>
-<p>受袭的警察局距离巴黎圣心大教堂不远</p>
-</div> <p>
-起初预计袭击者可能身穿炸弹衣。法国内政部随后宣称，袭击者身上的"炸弹衣"是"假货"。当时此人在外衣下面穿的东西带着一根露在外边的铁丝。但警方表示，没有在他的身上找到炸药。</p>
-<p>
-<strong>多国国籍</strong></p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9F%A5%E7%90%86%E9%81%87%E8%A2%AD%E4%B8%80%E5%91%A8%E5%B9%B4-%E6%B3%95%E5%9B%BD%E8%AD%A6%E6%96%B9%E5%B0%84%E6%9D%80%E7%96%91%E4%BC%BC%E6%81%90%E8%A2%AD%E8%80%85/a-18965556" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">《查理》遇袭一周年 法国警方射杀疑似恐袭者</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>法国警方周四在一处警局门口开枪击毙一名男子。该国警方消息称，该人手持刀具，身上绑着疑似爆炸腰带。检察官透露，警方在男子身上找到印有IS旗帜的纸张。 (07.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/2015%E5%B9%B4%E5%BA%A6%E5%9B%9E%E9%A1%BE%E6%AC%A7%E6%B4%B2%E7%9A%84%E6%81%90%E6%80%96%E9%98%B4%E4%BA%91/a-18952864" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">2015年度回顾：欧洲的恐怖阴云</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>20015年欧洲经历了多次严重的恐怖袭击，数百人无辜丧生，其中有法国人、土耳其人和俄罗斯人。这一系列事件的后果是，各国结成同盟，向“伊斯兰国”宣战。 (31.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA2015%E5%B9%B4%E5%8F%AF%E6%80%95%E7%9A%84%E4%B8%80%E5%B9%B4/a-18952911" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：2015年，可怕的一年</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>过去一年的媒体头条往往都是不是什么令人高兴的好消息。德国之声主编Alexander Kudascheff认为，虽然不能说是进入了一个新的历史性时代，但世界确实是陷入了一片混沌之中。 (31.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>德国《周日世界报》援引德国安全部门的消息报道称，巴黎的这位袭警者曾在德国生活，使用过四个化名。用萨利希（Walid Salihi）这个名字申请了难民庇护。2015年9月，他在雷克林豪森市一处难民收容所的墙上画下了"伊斯兰国"的标志。该报报道称，案犯在德国曾上报过各种国际，包括叙利亚籍、摩洛哥籍和格鲁吉亚籍。此外，德国警方早已多次注意到此人。</p>
-<p>
-据法国监察机关掌握的消息，此人在法国被检查身份的时候声称自己是摩洛哥人。但在他身上发现的一封书信中，此人使用了另外一个名字，并声称自己是突尼斯人。法国媒体报道称，生活在他周围的人也以为他是突尼斯人。目前官方还没有正式确认此人的真实身份。</p>
-<p>
-德国"明镜在线"报道称，此案犯曾在德国北威州的住所中和一面"伊斯兰国"的旗帜合影。北威州政府曾将此人定义为嫌犯。2015年12月，他无声无息的消失在德国的雷克林豪森市。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
