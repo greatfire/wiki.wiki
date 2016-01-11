@@ -21,7 +21,7 @@
 </h2>
 <p>台湾总统与立法委员大选临近，BBC驻台北记者萧蔼君探讨两岸经贸议题对这次选举的影响。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160111_press_review" target="bbc-mirror">英媒：香港抗议书商失踪 维权律师妻子寻夫</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>台湾大选国民党候选人朱立伦11日前往台中拜票，而同时民进党也释出新的选举广告，两边力求拉票，但也碰到些许尴尬。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_spain_princess_trial" target="bbc-mirror">西班牙公主克里斯蒂娜涉嫌欺诈案受审</a>
 </h2>
