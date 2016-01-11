@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160111/c11chile/" target="nyt-mirror">在南极洲安一个家：冰雪严寒中的智利小镇</a>
+</h2>
+<p>星之镇是智利1984年在南极洲建立的定居点，小镇有学校、银行以及其他应有的设施。这里的居民忍受极寒与孤寂，但也很享受夜晚纯净的星空和全世界最安全的社区。                Daniel Berehulak for The New York Times                智利空军家庭生活在小院里，而研究人员则住在智利南极研究所开设的简陋小屋内，睡在和航空母舰上那种双层床一样的床铺上。                                    Daniel Berehulak for The New York Times                    家...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20160111/t11golden-globes-red-carpet/" target="nyt-mirror">2016年金球奖红毯秀：星光闪耀</a>
 </h2>
 <p>第73届金球奖在美国当地时间周日于洛杉矶比佛利山庄希尔顿酒店拉开帷幕。明星各自盛装出席，在红毯上展现风姿。时报图集捕捉了最新的现场盛况，和读者一起分享。                Monica Almeida/The New York Times                詹妮弗·劳伦斯、艾米·亚当斯、凯特·温丝莱特                2016年第一场盛大颁奖礼如约而至，众星云集金球奖红毯。相关文章:纽约时报中文网 国际纵览...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160111/c11mao/" target="nyt-mirror">河南农村巨型金色毛泽东雕像被火速拆除</a>
 </h2>
 <p>雕像高36米，造价近300万元，出资方是一名狂热崇拜毛的商人兼官员。被曝光后备受谴责，批评者称在贫穷农村建造这种雕像是铺张浪费。拆除队伍仅用1天时间将其拆除。                Agence France-Presse — Getty Images                周一，中国通许县一座36米高的毛泽东塑像接近竣工。村民说，拆除行动是周四开始的。                                    The New York Times                    周四，在塑像所在地，一台起重机和一辆卡车在工作。到周五，就只剩残骸了。     ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160110/t10journo-films/" target="nyt-mirror">当新闻真相遇上电影虚构</a>
-</h2>
-<p>去年，两部关于新闻工作的好莱坞电影上映。《真相》中的记者尽管犯下了严重的新闻错误，但仍然被影片冠上了英雄光环；《聚焦》中的惊心动魄的情节也大多只是虚构。                Lisa Tomasetti/Sony Pictures Classics, via Associated Press                凯特·布兰切特和罗伯特·雷德福德在《真相》中。                                    Associated Press                    达斯汀·霍夫曼（左）和罗伯特·雷德福德在《总统班底》中。          ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
