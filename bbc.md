@@ -57,13 +57,13 @@
 </h2>
 <p>香港铜锣湾书店李波据称录制视频向妻子报平安，并对民主派为其游行抗议表示“困惑不解”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_views_hk_bookstore" target="bbc-mirror">来论：起初他们…后来他们抓了所有的书商</a>
 </h2>
 <p>香港铜锣湾书店李波据称录制视频向妻子报平安，并对民主派为其游行抗议表示“困惑不解”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_cr_china_media" target="bbc-mirror">点评中国：政治和道德冲突的中国媒体</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>《星战7》刷新中国票房纪录之际，迪士尼公司称，它已超越《阿凡达》成为史上第三的卖座电影。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_live_forum_taiwan_election_youth" target="bbc-mirror">网友互动：台湾大选两岸三地青年论坛</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>正在竞逐美国共和党总统参选提名的富商特朗普声言要对中国产品开征45%关税后改口说，他会给中国机会。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_cologne_attacks" target="bbc-mirror">科隆警方：跨年夜罪案数超出500宗</a>
 </h2>
