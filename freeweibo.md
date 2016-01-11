@@ -78,7 +78,7 @@
 </h2>
 <p>SPAM 今天，90后美女考拉，被逮捕，罪名颠覆国家政权，羁押于天津一看。<br><img src="http://ww4.sinaimg.cn/large/6d5213afjw1ezvsr2fb9nj20qk0qk77c.jpg"></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3930181661911430" target="freeweibo-mirror">SPAM 签名戒有点酷，是不是明星都要学会签名，我去练练，等…</a>
 </h2>
