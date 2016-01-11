@@ -660,7 +660,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HbDn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">普京称西方的制裁相当愚蠢</a>
 </h2>
