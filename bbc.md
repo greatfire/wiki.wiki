@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_afghanistan_peacetalks" target="bbc-mirror">中国等四国参与的阿富汗和平谈判开始</a>
+</h2>
+<p>来自阿富汗、巴基斯坦、中国和美国的高级官员正在举行会谈，试图为阿富汗与塔利班间的和平建立一个路线图。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160111_vid_taiwan_election_economy" target="bbc-mirror">视频：台湾大选背后的经济议题</a>
 </h2>
 <p>台湾总统与立法委员大选临近，BBC驻台北记者萧蔼君探讨两岸经贸议题对这次选举的影响。</p>
@@ -130,12 +136,6 @@
 <p>《星战7》刷新中国票房纪录之际，迪士尼公司称，它已超越《阿凡达》成为史上第三的卖座电影。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_live_forum_taiwan_election_youth" target="bbc-mirror">网友互动：台湾大选两岸三地青年论坛</a>
-</h2>
-<p>台湾将在1月16日举行大选，BBC中文网在选后邀请两岸三地青年讨论选后形势与未来展望。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
