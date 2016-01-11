@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_us_republican_trump_china" target="bbc-mirror">美国大选：特朗普大征中国关税立场软化</a>
+</h2>
+<p>正在竞逐美国共和党总统参选提名的富商特朗普声言要对中国产品开征45%关税后改口说，他会给中国机会。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_cologne_attacks" target="bbc-mirror">科隆警方：跨年夜罪案数超出500宗</a>
 </h2>
 <p>德国警方公布这一数字之前，联邦司法部长说，他相信，跨年夜科隆发生的针对女性的袭击事件是有预谋有组织的。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>德国联邦司法部长马斯（Heiko Maas）说，他相信，跨年夜科隆发生的针对女性的袭击事件是有预谋有组织的。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_us_powerball_draw" target="bbc-mirror">美国9亿美元强力球彩票开奖无人中奖</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_us_powerball_900m" target="bbc-mirror">美国强力球彩票史上最高头奖9亿美元</a>
 </h2>
 <p>美国强力球（Powerball）彩票周六（1月9日）将开出金额高达9亿美元的头奖，创下强力球彩票史上最高金额头奖。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160109_uk_lottery" target="bbc-mirror">英国彩票头奖近6千万镑或被瓜分</a>
-</h2>
-<p>英国国家彩票本周六（1月9日）头奖高达近6千万英镑，如果无人中头奖，将被第二等奖获得者均分。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
