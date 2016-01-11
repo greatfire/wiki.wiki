@@ -69,7 +69,7 @@
 </h2>
 <p>“无国界医生”组织MSF说，他们在也门北部的一家医院被导弹击中，至少四人丧生，十人受伤。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160110_kindle_tumour_sample" target="bbc-mirror">快递出错 肿瘤标本送上门</a>
 </h2>
