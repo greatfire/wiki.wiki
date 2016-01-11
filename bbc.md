@@ -23,11 +23,17 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160111_vid_china_plastic_surgery" target="bbc-mirror">视频：整容手术在中国蔚然成风</a>
+</h2>
+<p>BBC记者走访北京一家私营整形美容诊所，了解这个正在中国崛起的产业链。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_cologne_attackers_of_migrant_origin" target="bbc-mirror">德国警方说科隆性侵者有“移民背景”</a>
 </h2>
 <p>德国负责调查科隆性侵的官员说，那些犯罪嫌疑人“几乎全部是”有移民背景的，主要是北非或是阿拉伯人。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_taiwan_campaign_embarrassment" target="bbc-mirror">台总统大选蓝绿两党拜票都碰“尴尬”局面</a>
 </h2>
@@ -39,7 +45,7 @@
 </h2>
 <p>西班牙公主克里斯蒂娜(Princess Cristina)是西班牙第一位受到审判的王室成员。若罪名成立，现年50岁的克里斯蒂娜公主将面临8年监禁。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160111_coc_tv_politics_show" target="bbc-mirror">大家谈中国：电视问政作秀？不如政府服务公开</a>
 </h2>
@@ -77,6 +83,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_madaya_un_aid" target="bbc-mirror">联合国援助车队已经抵达叙被困城市马达亚</a>
+</h2>
+<p>联合国的援助车队已经抵达被困的小城马达亚。叙利亚政府对该市实施包围，据报一些人已经被饿死。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_views_hk_bookstore" target="bbc-mirror">观点：起初他们…后来他们抓了所有的书商</a>
 </h2>
 <p>香港铜锣湾书店李波据称录制视频向妻子报平安，并对民主派为其游行抗议表示“困惑不解”。</p>
@@ -93,7 +105,7 @@
 </h2>
 <p>虽然中国还做不到法治，但法制肯定是有了，几乎在所有的领域都制定了相关的法律。唯独在最活跃、影响最广泛的媒体，却一直没有媒体法或新闻法，被人戏称中国的媒体一直在裸奔。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_china_second_child" target="bbc-mirror">中国卫计委：社会抚养费欠款由地方政府处理</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>台湾将在1月16日举行大选，BBC中文网在台北现场直播开票结果，并邀请嘉宾点评。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_koreas_sanctions" target="bbc-mirror">回应朝鲜核试　韩国限制开城工业区出入人数</a>
-</h2>
-<p>韩国限制进出开城韩朝工业园区的人员数目作为对朝鲜核试验的回应，消息称中国也正在考虑制裁措施。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160111_stock_market_greater_china" target="bbc-mirror">中国股市延续暴跌　人民币继续走低</a>
-</h2>
-<p>中国大陆、香港及台湾股市承接上周动荡市况。上证指数收盘下跌超过5%；人民币兑美元新年以来贬值幅度已达1.6%。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
