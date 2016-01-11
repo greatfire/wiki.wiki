@@ -51,13 +51,13 @@
 </h2>
 <p>德国联邦司法部长马斯（Heiko Maas）说，他相信，跨年夜科隆发生的针对女性的袭击事件是有预谋有组织的。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_us_powerball_draw" target="bbc-mirror">美国9亿美元强力球彩票开奖无人中奖</a>
 </h2>
 <p>由于没有人中奖，奖金将被积攒到星期三的抽奖活动，预料头奖金额将达13亿美元。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160110_taiwan_elections_partues" target="bbc-mirror">特写：第三势力政党多元化的造势活动</a>
 </h2>
