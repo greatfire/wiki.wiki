@@ -27,7 +27,7 @@
 </h2>
 <p>《星战7》刷新中国票房纪录之际，迪士尼公司称，它已超越《阿凡达》成为史上第三的卖座电影。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_live_forum_taiwan_election_youth" target="bbc-mirror">网友互动：台湾大选两岸三地青年论坛</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>正在竞逐美国共和党总统参选提名的富商特朗普声言要对中国产品开征45%关税后改口说，他会给中国机会。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_cologne_attacks" target="bbc-mirror">科隆警方：跨年夜罪案数超出500宗</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>英国布里斯托的波顿先生订的是电子阅读器Kindle，可收到的却是肿瘤标本。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_arab_league_saudi_iran" target="bbc-mirror">阿盟外长支持沙特直面伊朗“挑衅”</a>
 </h2>
