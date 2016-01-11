@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160111_press_review" target="bbc-mirror">英媒：香港抗议书商失踪 维权律师妻子寻夫</a>
+</h2>
+<p>英国报纸关注周末香港数千人为五名失踪的书商和书店职员举行的示威游行，以及中国维权律师李和平的下落，还有机器人小伙伴。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_cologne_attackers_of_migrant_origin" target="bbc-mirror">德国警方说科隆性侵者有“移民背景”</a>
 </h2>
 <p>德国负责调查科隆性侵的官员说，那些犯罪嫌疑人“几乎全部是”有移民背景的，主要是北非或是阿拉伯人。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_taiwan_campaign_embarrassment" target="bbc-mirror">台总统大选蓝绿两党拜票都碰“尴尬”局面</a>
+</h2>
+<p>台湾大选国民党候选人朱立伦11日前往台中拜票，而同时民进党也释出新的选举广告，两边力求拉票，但也碰到些许尴尬。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_spain_princess_trial" target="bbc-mirror">西班牙公主克里斯蒂娜涉嫌欺诈案受审</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160111_stock_market_greater_china" target="bbc-mirror">中国股市延续暴跌　人民币继续走低</a>
 </h2>
 <p>中国大陆、香港及台湾股市承接上周动荡市况。上证指数收盘下跌超过5%；人民币兑美元新年以来贬值幅度已达1.6%。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160111_stock_market_greater_china" target="bbc-mirror">中港台股市延续颓势　人民币继续走低</a>
-</h2>
-<p>中国大陆、香港及台湾股市承接上周市况继续动荡。与此同时，人民币兑美元新年以来贬值幅度已达1.6%。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_us_republican_trump_china" target="bbc-mirror">美国大选：特朗普大征中国关税立场软化</a>
-</h2>
-<p>正在竞逐美国共和党总统参选提名的富商特朗普声言要对中国产品开征45%关税后改口说，他会给中国机会。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
