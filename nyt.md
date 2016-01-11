@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160112/c12manchu/" target="nyt-mirror">锡伯族：最后的满语继承者</a>
+</h2>
+<p>200多年前，锡伯族人奉满清王朝之命远赴新疆。如今，大约3万锡伯族后裔艰难地延续着一个濒临消亡的语言。本族的老人担心，能破译满文的锡伯人会越来越少。                Adam Dean for The New York Times                10月，锡伯族农民在察布查尔县附近的棉田里。                                    Adam Dean for The New York Times                    十月，在察布查尔县小学上学的孩子们。在此上学的汉族、哈萨克族、锡伯族和维吾尔族孩子们需要学习锡伯族语言。...</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160111/c11korea/" target="nyt-mirror">美国派B-52轰炸机飞越韩国，威慑朝鲜</a>
 </h2>
 <p>作为对朝鲜核试验的回应，美军从关岛基地派出一架可进行核打击的B-52轰炸机飞抵韩国，与韩军方共同训练后返回。美方称这展现了其对盟友及本土防卫的承诺。                Ahnn Young-Joon/Associated Press                周日，美国空军一架B-52轰炸机飞越韩国乌山空军基地。                韩国首尔——在朝鲜进行第四次核试验之后，周日，美国派遣一架可进行核打击的B-52远程轰炸机在韩国上空飞过，以此炫示武力。韩美两国军方都宣布，这架轰炸机周日从美国的关岛空军基地起飞，抵达位于韩国首都首尔以南的乌山空军基地(Osan Air ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/obits/20160111/cc11bowie/" target="nyt-mirror">英国传奇音乐巨星大卫·鲍伊去世</a>
 </h2>
 <p>英国传奇音乐巨星大卫·鲍伊(David Bowie)于北京时间2016年1月11日去世，时年69岁。他于本月发行了新专辑《Blackstar》。                Leonhard Foeger/Reuters                                英国传奇音乐巨星大卫·鲍伊(David Bowie)于北京时间2016年1月11日去世，时年69岁。他于本月发行了新专辑《Blackstar》。相关文章:纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160111/c11mao/" target="nyt-mirror">河南农村巨型金色毛泽东雕像被火速拆除</a>
-</h2>
-<p>雕像高36米，造价近300万元，出资方是一名狂热崇拜毛的商人兼官员。被曝光后备受谴责，批评者称在贫穷农村建造这种雕像是铺张浪费。拆除队伍仅用1天时间将其拆除。                Agence France-Presse — Getty Images                周一，中国通许县一座36米高的毛泽东塑像接近竣工。村民说，拆除行动是周四开始的。                                    The New York Times                    周四，在塑像所在地，一台起重机和一辆卡车在工作。到周五，就只剩残骸了。     ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
