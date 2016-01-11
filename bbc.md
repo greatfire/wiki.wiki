@@ -51,7 +51,7 @@
 </h2>
 <p>一些地方为了加强政府、公众的理解互动，纷纷采用电视问政、网络问政等新手段，颇受欢迎。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160111_fooc_delhi_cars_control" target="bbc-mirror">记者来鸿：德里限号—堵车见好雾霾更重？</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>联合国的援助车队将前往被困的小城马达亚。叙利亚政府对该市实施包围，据报一些人已经被饿死。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_madaya_un_aid" target="bbc-mirror">联合国援助车队已经抵达叙被困城市马达亚</a>
 </h2>
 <p>联合国的援助车队已经抵达被困的小城马达亚。叙利亚政府对该市实施包围，据报一些人已经被饿死。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_views_hk_bookstore" target="bbc-mirror">观点：起初他们…后来他们抓了所有的书商</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中国国家卫计委称，在二孩政策实施前违法生育二胎而尚未缴纳罚款的家庭，由地方政府决定如何处理。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160111_david_bowie_dies" target="bbc-mirror">英国传奇摇滚歌手大卫·鲍伊逝世享年69岁</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>台湾将在1月16日举行大选，BBC中文网在选后邀请两岸三地青年讨论选后形势与未来展望。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_live_forum_taiwan_election_night" target="bbc-mirror">网友互动：你对台湾大选有何看法？</a>
 </h2>
