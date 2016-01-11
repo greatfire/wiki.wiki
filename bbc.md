@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_views_cologne_attack" target="bbc-mirror">观点：科隆性侵案或成德国舆论转折点</a>
+</h2>
+<p>新年伊始，在德国各大城市发生的跨年夜性侵案，震惊了全德国。其中，德国警察局、政府和民众，对难民问题的态度颇值得深究。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_views_hk_bookstore" target="bbc-mirror">观点：起初他们…后来他们抓了所有的书商</a>
 </h2>
 <p>香港铜锣湾书店李波据称录制视频向妻子报平安，并对民主派为其游行抗议表示“困惑不解”。</p>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160110_taiwan_elections_partues" target="bbc-mirror">特写：第三势力政党多元化的造势活动</a>
-</h2>
-<p>这个超级周末，台联、时代力量与绿社盟三个小党各自举办了造势活动，风格悬殊。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160110_taiwan_elections_partues" target="bbc-mirror">特写：台湾选举　第三势力政党多元化的造势活动</a>
 </h2>
 <p>这个超级周末，台联、时代力量与绿社盟三个小党各自举办了造势活动，风格悬殊。</p>
 <p>
