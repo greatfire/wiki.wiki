@@ -44,7 +44,7 @@
 </h2>
 <p>《荒野猎人》囊括剧情类最佳影片、导演、男演员三项重要奖项，成为最大赢家；布丽·拉尔森爆冷封后。电视奖项方面，乔·哈姆和塔拉吉·P·汉森分获剧情类视帝视后。                Monica Almeida/The New York Times                詹妮弗·劳伦斯、艾米·亚当斯、凯特·温丝莱特                以下是第73届金球奖电影类和电视类获奖名单。电影类：最佳影片（剧情类）：《荒野猎人》最佳影片（音乐/喜剧类）：《火星救援》最佳女主角（剧情类）：布丽·拉尔森《房间》最佳男主角（剧情类）：莱昂纳多·迪卡普里奥 《荒野猎人》最佳女主角（音乐/喜...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160111/c11iht-edchappatte/" target="nyt-mirror">除了朝鲜“氢弹”，中国股市也爆了（漫画）</a>
 </h2>
@@ -57,6 +57,12 @@
 <p>第73届金球奖在美国当地时间周日于洛杉矶比佛利山庄希尔顿酒店拉开帷幕。明星各自盛装出席，在红毯上展现风姿。时报图集捕捉了最新的现场盛况，和读者一起分享。                Monica Almeida/The New York Times                詹妮弗·劳伦斯、艾米·亚当斯、凯特·温丝莱特                2016年第一场盛大颁奖礼如约而至，众星云集金球奖红毯。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
 	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160111/t11bowieonsocial/" target="nyt-mirror">中国摇滚明星哀悼鲍伊之死</a>
+</h2>
+<p>作为文化偶像，鲍伊深深影响了一代中国音乐人。90年代摇滚旗手郑钧、民谣教父高晓松等人纷纷在微博上向离去的偶像致哀。左小祖咒写道，“上帝可能又想听摇滚了。”                David W Cerny/Reuters                                                                        郑钧微博截图                                                            高晓松微博截图                    大卫·鲍伊的去世在中国社交媒体上引发了摇滚...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160111/c11krugman/" target="nyt-mirror">中国困境会引发全球危机吗？</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160110/c10pizza/" target="nyt-mirror">空气太糟糕，意大利小城“限披萨”</a>
 </h2>
 <p>为减少空气污染，披萨诞生地圣维塔利亚诺发布了一项法令，禁止披萨店等使用没有配备过滤装置的炉子，引发轩然大波。市民很恼火：“我们竟然被拿来和中国相比。”                Gianni Cipriano for The New York Times                周一，位于意大利圣维塔利亚诺的小马餐厅的Gennaro Marano正在准备披萨。为了减少大气污染，市长安东尼奥·法尔科内发布了一项法令，禁止使用没有配备过滤装置的燃烧木材的炉子。                                    Gianni Cipriano for The New Y...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151217/t17bagger-foreign/" target="nyt-mirror">奥斯卡最佳外语片看好匈法？</a>
-</h2>
-<p>81部竞争影片中，讲述犹太大屠杀的《索尔之子》和体现土耳其女性抗争家庭束缚的《野马》成为热门。评审委员会本月将公布短名单，《刺客聂隐娘》也在角逐中。                Cohen Media Group                《野马》中的一幕，导演为法国-土耳其人德尼兹·甘兹·埃尔居。这是法国今年送选奥斯卡最佳外语片的影片。                                    Sony Pictures Classics                    格扎·罗里格在匈牙利参选电影《索尔之子》中。                    奥斯卡最佳外语...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
