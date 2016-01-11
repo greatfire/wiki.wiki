@@ -122,7 +122,7 @@
 </h2>
 <p>古兹曼去年夏天从监狱内挖地道越狱，警方开始了漫长的追捕。官方称他正筹拍一部自传电影，与演员和制片人联络暴露了他的行踪。（中文网欢迎读者试翻译本文。）                Eduardo Verdugo/Associated Press                周五，被抓获的古兹曼在登上遣送的直升机前。                                    Agence France-Presse — Getty Images                    周五，一家墨西哥网站发布的古兹曼的照片。                              ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160110/c10china/" target="nyt-mirror">中国驳斥对朝政策失败论：美国责任不可推卸</a>
 </h2>
