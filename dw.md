@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HbFN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中化集团巨资收购德国特种机械制造商</a>
+</h2>
+<p>
+<p>
+<span lang="ZH">（德国之声中文网）中国最大国有化工康采恩—中化集团出资9.25亿欧元收购总部位于慕尼黑的德国特种机械制造商克劳斯玛菲（KraussMaffei）。克劳斯玛菲的所有者—加拿大投资基金Onex宣布了这一消息。</span></p>
+<p>
+<span lang="ZH">中化集团今天也作了相关宣布。</span></p>
+<p>
+<span lang="ZH">2011年，Onex出资5.68亿欧元收购了克劳斯玛菲这一橡塑化机巨头。当时，中化集团也已表现出兴趣。以克劳斯玛菲的经营盈利计算，9.25亿欧元的购资相当于该公司上市竞争对手的市值，并是中国国有企业迄今在德国的最昂贵收购行动。</span></p>
+<p>
+<span lang="ZH">中化集团表示，被收购后，克劳斯玛菲总部以及负责欧洲运营和管理的部门，尤其是生产、技术、专利和研发机构，仍然设在慕尼黑，此外，将创造新的就业机会。鉴于此，雇员代表和德国金属业工会对所有权转移表示欢迎。</span></p>
+<p>
+<span lang="ZH"><strong>橡塑化机“劳斯莱斯”</strong></span></p>
+<p>
+<span lang="ZH">克劳斯玛菲目前有雇员4500人，其中2800个就业位子在德国。2014年，该企业经营额约为11亿欧元，去年营业额有可能增长10%。据Onex提供的数字，克劳斯玛菲去年盈利约为1.4亿。</span></p>
+<p>
+<span lang="ZH">克劳斯玛菲的历史颇不寻常。1839年，该公司以 “希尔绍铁工厂”（Eisenwerk Hirschau）命名问世，制造铁路机车；上世纪30年代，该企业曾是坦克制造商。</span></p>
+<p>
+<span lang="ZH">如今，该公司中的军火部分已并入军火企业克劳斯玛菲韦格曼（KMW）。1989年起，该企业隶属曼内斯曼（Mannesmann）；曼内斯曼分解后，又转而属于西门子；2002年，投资商KKR入股，以后又将克劳斯玛菲出售给了竞争对手麦迪逊（Madison）。</span></p>
+<p>
+<span lang="ZH">中国商务部两天前便已引述路透社网站发出了有关中化集团收购克劳斯玛菲的消息。并称，潜在买家希望在中国春节前与克劳斯玛菲的所有者—加拿大Onex达成协议，但该交易仍有可能失败，或有可能出现吸引Onex的其他竞争对手出价，Onex拒绝置评。</span></p>
+<p>
+<span lang="ZH">随着Onex今天作出相关宣布，中企收购克劳斯玛菲已成事实。</span></p>
+<p>
+<span lang="ZH">中化集团今天在宣布相关消息时指出，这是迄今中国在德国的最大投资，同时指出，相关交易有待反垄断审查后交割。</span></p>
+<p>
+<span lang="ZH">中化在介绍克劳斯玛菲的历史和特点时强调，该企业属于全球领先的塑料和橡胶加工机械设备制造商，能满足全球不同客户的定制化需要，是行业中的“劳斯莱斯”。</span></p>
+<p>
+<span lang="ZH"><em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></span></p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HbEk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国专家：中国股灾是世界经济的毒药</a>
 </h2>
 <p>
@@ -44,7 +77,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HbC1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">给予中国市场经济地位？欧盟展开辩论</a>
 </h2>
@@ -94,7 +127,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HbDn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">普京称西方的制裁相当愚蠢</a>
 </h2>
@@ -896,29 +929,6 @@ $('.share_whatsapp').show();
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a> </i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hafs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国央行：中国股市动荡不会危及欧洲</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国央行理事蒂勒（Carl-Ludwig Thiele）认为，中国股市近日的动荡局面不会给欧元区金融系统带来严重的影响。"但是如果中国整体经济出现严重崩盘，那么其影响力还是不容低估的，尤其是对于欧洲以出口为导向的经济体，比如德国"，蒂勒在接受周六一期的《奥斯纳布吕克新报》（NOZ）采访时指出。</p>
-<p>
-蒂勒认为，在经过提高自有资本率、降低资产负债总规模的改革之后，欧元区金融机构已经比2008年金融危机之前更加稳固了。"通过这些预防措施，银行在面对危机的时候已经不再像过去那么脆弱了"，他说。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18968892/18956937" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18956937_401,00.jpg" alt="China Börsencrash Shanghai" title="沪深两市在新年第一周交易中多次跌停"></a>
-<p>沪深两市在新年第一周交易中多次跌停</p>
-</div> <p>
-中国经济增长率目前降到了25年来的最低点。人民币币值一路走低，股市也在面临巨大压力：仅仅在新年开市的第一个星期内，中国各主要证券交易所的股指都跌破10个百分点，并且四次引发"熔断机制"。</p>
-<p>
-尽管如此，蒂勒认为当前的景象与2008年全球经济与金融危机爆发之前有类似之处。他对《奥斯纳布吕克新报》记者表示："我认为这样的比较是没有意义的。"</p>
 </p>
 <p>
 	<small> ============== 2天前</small>

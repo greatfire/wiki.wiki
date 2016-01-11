@@ -62,7 +62,7 @@
 </h2>
 <p>高速增长的经济曾让中国对金属、燃料等保持着巨大的需求，拉美、非洲一些国家为此大举开矿。几年后，相关项目得以运行，但中国告诉世界，一切都变了。                Dhiraj Singh/Bloomberg                尽管出现煤炭过剩，印度继续向煤矿投资。                                    Rodrigo Garrido/Reuters                    智利一家铜矿精炼厂的工人。尽管中国经济放缓，商品的价格出现下降，智利仍然在增加矿业产出。                    智利正在扩建该国北部沙漠下面...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160111/c11db-chinamarkets/" target="nyt-mirror">中国股市继续下挫，沪深两市大跌</a>
 </h2>
