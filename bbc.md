@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_michelin_curse" target="bbc-mirror">特写：香港米其林餐厅的“诅咒”</a>
+</h2>
+<p>在香港这个寸土寸金的地方，一旦获得了米其林的认可，房东就开始上调租金，甚至成倍的往上翻，让一些餐厅主人苦不堪言。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_afghanistan_peacetalks" target="bbc-mirror">中国等四国参与的阿富汗和平谈判开始</a>
 </h2>
 <p>来自阿富汗、巴基斯坦、中国和美国的高级官员正在举行会谈，试图为阿富汗与塔利班间的和平建立一个路线图。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>墨西哥当局已经正式启动了对大毒枭、绰号为“小矮子”的华金·古兹曼·洛埃拉（Joaquin Guzman Loera）引渡至美国的程序。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_views_cologne_attack" target="bbc-mirror">观点：科隆性侵案或成德国舆论转折点</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160111_david_bowie_dies" target="bbc-mirror">英国传奇摇滚歌手大卫·鲍伊逝世享年69岁</a>
 </h2>
 <p>据家属宣布，英国传奇摇滚歌手大卫·鲍伊（David Bowie）不敌癌症病逝，享年69岁。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/01/160111_star_wars_china_record" target="bbc-mirror">《星战7》打破中国首映周末票房纪录</a>
-</h2>
-<p>《星战7》刷新中国票房纪录之际，迪士尼公司称，它已超越《阿凡达》成为史上第三的卖座电影。</p>
 <p>
 	<small> ============== 9小时前</small>
 </p>

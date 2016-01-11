@@ -52,7 +52,7 @@
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HbSQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：要是这样搞，我们办不到！</a>
 </h2>
@@ -396,7 +396,7 @@ rechts
 下面让我们通过图集，来看看重要奖项花落谁家。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HbFN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中化集团巨资收购德国特种机械制造商</a>
 </h2>
@@ -583,7 +583,7 @@ rechts
 普京同默克尔第一次举行会晤时，普京心爱的拉普拉多宠物狗也在场。这条狗生性顽皮，见到默克尔之后上前嗅来嗅去。事情过后有人怀疑，普京故意带着狗参加这场会晤，目的就是想吓倒默克尔。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HbCa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众美国表歉意   新年新车新篇章？</a>
 </h2>
