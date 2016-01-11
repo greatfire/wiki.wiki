@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160111_stock_market_greater_china" target="bbc-mirror">中港台股市延续颓势　人民币继续走低</a>
+</h2>
+<p>中国大陆、香港及台湾股市承接上周市况继续动荡。与此同时，人民币兑美元新年以来贬值幅度已达1.6%。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_us_republican_trump_china" target="bbc-mirror">美国大选：特朗普大征中国关税立场软化</a>
 </h2>
 <p>正在竞逐美国共和党总统参选提名的富商特朗普声言要对中国产品开征45%关税后改口说，他会给中国机会。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160110_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：游行前夕再现报平安视频</a>
 </h2>
 <p>香港铜锣湾书店李波失踪11天后，亲北京报章声称取得他向妻子报平安的独家视频。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160109_us_powerball_900m" target="bbc-mirror">美国强力球彩票史上最高头奖9亿美元</a>
-</h2>
-<p>美国强力球（Powerball）彩票周六（1月9日）将开出金额高达9亿美元的头奖，创下强力球彩票史上最高金额头奖。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
