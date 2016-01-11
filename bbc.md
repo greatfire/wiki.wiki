@@ -69,7 +69,7 @@
 </h2>
 <p>卡梅伦在接受BBC访谈时说，在英国是否应该继续留在欧盟问题上，脱欧不是“正确的选择”，但若英国公投决定脱欧，自己也不会辞去首相职务。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_paris_anniversary_protests" target="bbc-mirror">巴黎举行查理周刊恐怖攻击周年纪念活动</a>
 </h2>
