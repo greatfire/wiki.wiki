@@ -57,7 +57,7 @@
 </h2>
 <p>由于没有人中奖，奖金将被积攒到星期三的抽奖活动，预料头奖金额将达13亿美元。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160110_taiwan_elections_partues" target="bbc-mirror">特写：第三势力政党多元化的造势活动</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>台湾总统三党的候选人，在1月10日都不约而同造访台湾古都“台南”进行扫街拜票，三人都有不同“体悟”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_guzman_penn_meeting" target="bbc-mirror">美国影星潘曾采访越狱墨西哥毒枭古兹曼</a>
 </h2>
