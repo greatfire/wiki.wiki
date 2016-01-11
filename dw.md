@@ -17,6 +17,192 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HbDn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">普京称西方的制裁相当愚蠢</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）俄罗斯总统普京在索契接受德国《图片报》采访时表示，他认为欧盟和美国对俄罗斯展开制裁的背后基于一种地缘政治考量。他说："西方实施的制裁不是要帮助乌克兰，而是要在地缘政治上打压俄罗斯。"</p>
+<p>
+普京强调说，西方国家对俄罗斯展开的制裁十分愚蠢，伤害的是双方的利益。一方面，俄罗斯在国际金融市场上很难获得国际资金，但从整体来看，这一切却是"一场荒唐的闹剧"。</p>
+<p>
+<b>原油价格下跌造成的损失</b></p>
+<p>
+另外国际能源价格下跌给俄罗斯经济带来更大的损害。普京说："我们在石油和天然气出口方面损失惨重，但是在其它方面我们可以获得部分补偿。"</p>
+<p>
+普京补充说，目前俄罗斯经济形势正在"一步步地"稳定下来。虽然去年俄罗斯国内生产总值减少了3.8%，工业生产总值减少了3.3%，国内通货膨胀率达到12.7%，"但是对外贸易的数据却是积极的，"普京强调说，"几年来我们首次实现更多高附加值商品的出口。黄金储备也达到3000亿美元。"</p>
+<p>
+<b>乌克兰危机引发的制裁</b></p>
+<p>
+欧盟和美国认为莫斯科政府向乌克兰东部叛军提供武器，支持他们对抗基辅，因此俄罗斯方面应该受到制裁。去年12月，欧盟方面表示延长对俄罗斯的经济制裁措施。</p>
+<p>
+普京在采访中表示，他不会参加2月举行的慕尼黑安全会议。同时他也再次重复了他曾在2007年慕尼黑安全会议上对北约提出过的指责：北约东扩违背了与俄罗斯的约定。普京说："北约和美国想完成他们对（前）苏联的彻底胜利。"波兰和前东欧集团其它国家想加入北约的理由在普京看来都不成立，他认为北约不应该接纳这些国家。</p>
+<p>
+普京还呼吁在打击恐怖主义的问题上，全世界应该加强合作。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18970995/18970502" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18970502_401,00.jpg" alt="Russland Treffen Merkel und Putin mit Hund"></a>
+
+</div> <p>
+<b>针对德国媒体的指责</b></p>
+<p>
+普京还在采访中对德国媒体提出批评，不过他表示，尽管如此德国人和俄罗斯人之间的相互好感并没有受到损害。他说，即使西方国家同俄罗斯不是在所有问题上都观点一致，那么也不应该有谁寻找借口把俄罗斯看成敌人。</p>
+<p>
+<b>带狗参加领导人会晤的普京</b></p>
+<p>
+普京称自己和德国总理默克尔之间的关系"既专业又公开"。他对于与默克尔举行第一次会晤时出现的一些不愉快的事表示遗憾。2007年普京同默克尔第一次举行会晤的时候带着自己心爱的宠物狗。"我本来想让她高兴，"普京说，"但我不知道默克尔害怕狗。后来我知道她不喜欢狗之后，我当然道了歉。"</p>
+<p>
+普京同默克尔第一次举行会晤时，普京心爱的拉普拉多宠物狗也在场。这条狗生性顽皮，见到默克尔之后上前嗅来嗅去。事情过后有人怀疑，普京故意带着狗参加这场会晤，目的就是想吓倒默克尔。</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HbCa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众美国表歉意   新年新车新篇章？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）大众集团曝出操纵尾气数据丑闻后，该集团董事会主席兼首席执行官穆勒 （Matthias Müller)首次正式访问美国，并对该公司操纵数据的行为表示歉意。</p>
+<p>
+底特律车展前夕，穆勒在当地时间本周日晚间（1月10日）接受了媒体的采访，他说："我们知道，我们让客户、相关政府部门以及广大的美国民众深感失望。……我为大众犯下的错误道歉。"他还做出承诺，这家汽车业巨头会担负起纠正错误的责任。</p>
+<p>
+在新闻发布会上，穆勒同时宣布了一项投资计划，表示大众计划投资9亿美元在美国生产新的中型运动汽车SUV。他指出，这笔投资到大众查塔诺加厂（Chattanooga）的资金将创造约2000个就业岗位。</p>
+<p>
+穆勒还强调，对大众来说，美国"现在并且将来继续会是一个主要市场。"他还说，新SUV汽车将在今年年末投入生产。</p>
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="18841145">
+<div class="mediaItem" data-media-id="18841145">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2015/bchi151110_001_vw_01v_sd"><input type="hidden" name="file_duration" value="179"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="丑闻缠身的大众公司"><input type="hidden" name="media_id" value="18841145"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2015/bchi151110_001_vw_01v.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">	02:59
+</span>
+</div>
+
+</div>
+
+<div class="teaserContentWrap share" style="display:none;">
+<div class="buttons">
+<span class="button right closeShare"></span>
+</div>
+<div class="shareInfo">
+<h4>分享</h4>
+<h2>丑闻缠身的大众公司</h2>
+<p>
+<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/1682/18841145">发送</a>
+<span dir="ltr">
+<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1H3RR%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8', '18841145', '18', 'facebook')">Facebook</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8+http%3A%2F%2Fdw.com%2Fp%2F1H3RR%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8', '18841145', '18', 'twitter')">推特</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8%2Fav-18841145%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8', '18841145', '18', 'google')">Google+</a>
+</span>
+
+<span dir="ltr" class="share_whatsapp" style="display: none;">
+<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8%2Fav-18841145%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8', '18841145', '18', 'whatsapp')">Whatsapp</a>
+</span>
+
+<script type="text/javascript">
+$(document).ready(function(){
+if (typeof MobileEsp != undefined) {
+if (MobileEsp.DetectIphoneOrIpod() || MobileEsp.DetectAndroid()) {
+$('.share_whatsapp').show();
+}
+}
+});
+</script><span dir="ltr" class="share_tumblr">
+<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8%2Fav-18841145%3Fmaca%3Dzh-Tumblr-sharing&name=%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8', '18841145', '18', 'tumblr')">Tumblr</a>
+</span>
+
+
+
+<span dir="ltr" class="share_qzone">
+<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8%2Fav-18841145%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8', '18841145', '18', 'qzone')">Qzone</a>
+</span>
+
+
+
+<span dir="ltr" class="share_weibo">
+<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8%2Fav-18841145%3Fmaca%3Dzh-Weibo-sharing&title=%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8', '18841145', '18', 'weibo')">Weibo</a>
+</span>
+
+
+
+<span dir="ltr" class="share_renren">
+<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8%2Fav-18841145%3Fmaca%3Dzh-Renren-sharing&title=%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8', '18841145', '18', 'renren')">Renren</a>
+</span>
+
+
+
+<span dir="ltr" class="share_douban">
+<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8%2Fav-18841145%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8', '18841145', '18', 'douban')">Douban</a>
+</span>
+
+
+
+<span dir="ltr" class="share_kaixin">
+<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8%2Fav-18841145%3Fmaca%3Dzh-Kaixin-sharing&title=%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8', '18841145', '18', 'kaixin')">Kaixin</a>
+</span>
+
+
+
+<span dir="ltr" class="share_digg">
+<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8%2Fav-18841145%3Fmaca%3Dzh-Digg-sharing&title=%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8', '18841145', '18', 'digg')">Digg</a>
+</span>
+
+
+
+<span dir="ltr" class="share_newsvine">
+<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8%2Fav-18841145%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8', '18841145', '18', 'newsvine')">Newsvine</a>
+</span>
+
+
+</p>
+<p><strong>固定链接</strong> http://dw.com/p/1H3RR</p>
+</div>
+</div>
+<div class="teaserContentWrap information">
+<h2>丑闻缠身的大众公司</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div>
+<p>大众已经承认在全球销售的约1100万辆柴油汽车上
+<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E5%B0%BE%E6%B0%94%E9%97%A8%E5%A5%A5%E8%BF%AA%E6%89%BF%E8%AE%A4%E5%AE%89%E8%A3%85%E8%BF%9D%E7%A6%81%E8%BD%AF%E4%BB%B6/a-18873326">安装了造假软件</a>
+，以在尾气排放的环境污染监测中蒙混过关。涉及的品牌包括大众、奥迪、西雅特（Seat）以及斯柯达（Skoda）。</p>
+<p>
+这款被称为"减效装置" （defeat device）的软件可以识别一辆汽车是否正处于尾气排放测试的状态，如果是测试状态，汽车会完全启动尾气过滤装置。而在正常行驶的过程中，相关车辆的尾气污染物排放量则远远高于测试时的排放量。</p>
+<p>
+丑闻给大众的公信力带来重创，全球多个国家已对大众
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%8F%B8%E6%B3%95%E9%83%A8%E7%8A%B6%E5%91%8A%E5%A4%A7%E4%BC%97%E8%BF%9D%E5%8F%8D%E6%B8%85%E6%B4%81%E7%A9%BA%E6%B0%94%E6%B3%95/a-18958341">展开了相关调查</a>
+。</p>
+<p>
+大众没有透露穆勒在美国的日程安排，但美国环境保护局称，穆勒将在本周三（1月13日）与美国环境保护局局长迈克卡锡（Gina McCarthy）见面。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hb87?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">跨年夜后"更严格的法规、更多警察"</a>
 </h2>
 <p>
@@ -713,96 +899,6 @@ $('.share_whatsapp').show();
 <p>
 据官网介绍，15种语言中包括德语、英语、中文、阿拉伯语。</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HaeK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：官方谎言</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）社会危害已经被最大化了。因为一个政府的立身之本就是民众的信任。如果民众失去了这种信任，整个执政体系就会慢慢瓦解。这会导致怎样的后果，我们从社交媒体上四处滋生的以偏概全，针对外国人、难民和穆斯林的仇视性言论中就可略见一斑。</p>
-<p>
-科隆警察局局长，也就是需要为这一德国第四大城市治安状况负责的人几天以来在系统性地说谎。他不仅欺骗了公众，也欺骗了应该完全和他相互信任的科隆市市长。这是一起非常罕见的丑闻。因此，科隆市市长周五公开表示对其不信任的做法也就合情合理。</p>
-<p>
-<b>每天都有新丑闻</b></p>
-<p>
-从本周一开始，每天都有新的，关于跨年夜事件的细节曝光，让人倍感震惊。本周二，警察局局长和科隆市市长举行新闻发布会，当时的说法是：很可惜，他们完全不知道肇事者的信息和背景。当天晚上也没有逮捕任何人。潜在的受害者们应该向警方报案。当时的这位科隆市警察局局长声称，警方在当天晚上的表现出色，部署充足的完成了任务。</p>
-<p>
-就是警方的这种表态在社交媒体上引来了骂声一片--甚至包括德国联邦内政部长本人。实际情况是，在跨年夜执勤的公职人员完全招架无力，有人向媒体提供了当天晚上的出警记录报告以及一系列细节信息。</p>
-<p>
-我们看到：当时大约有100人被警方盘查，甚至扣押。其中大部分人出示了叙利亚护照或难民身份证明。其中只有很少一部分人在德国居住的时间超过三个月。做出上述表态的是参与有关行动的德国公职人员。</p>
-<p>
-而正是这一点，科隆市市长在听取了警察局长的意见后还矢口否认，她说：没有迹象表明涉案人员有难民背景。但所有能够进入警方中央信息系统的人那时就知道：这是在撒谎！</p>
-<p>
-<b>好的反义词是好心办坏事</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-18968796/18376369" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18376369_404,00.jpg" alt="Steiner Felix Kommentarbild App" title="德国之声的评论员Felix Steiner"></a>
-<p>德国之声的评论员Felix Steiner</p>
-</div>
-<p>但是，为什么一个有法学背景、事业平步青云的社会民主派领导人会如此公开的撒谎呢？因为不应该的事情就不能够存在吗？因为他害怕那些带着仇恨，严厉拒绝去年夏天无限制接受难民的批评者们能够更加有所说辞？因为他不想让那些绝大多数遵纪守法的移民和难民们背黑锅？</p>
-<p>
-这些想法固然高尚。但好的反义词是好心办坏事。说谎永远不是一种解决方案，因为谎言一旦被揭穿，所带来的危害会更大。德国不需要谎言，而是需要诚恳的讨论这个国家所面对的挑战究竟有多大。因为无论如何，这些挑战都会让德国社会承受一种规模前所未有的压力测试--就算跨年夜的那一幕没有发生也是一样。</p>
-<p>
-比如说，诚恳面对的第一步就是意识到如今有许多生活在德国的年轻男性，他们的文化背景告诉他们，一个在晚上外出，或者跳舞，或者饮酒，或者散发，身穿紧身服饰的女人是妓女。要想让这些男人们融入当今德国社会，光靠德语课或递上一本阿拉伯语版的德国基本法是远远不够的。</p>
-<p>
-<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hado?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墨西哥“矮子”毒枭落网 曾两度越狱</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据路透社报道，墨西哥军方和警方周五重新抓获了全球头号毒枭华金·古兹曼（Joaquin Guzman），将其送往之前在押的监狱。六个月前，古兹曼曾经一度越狱，使得墨西哥政府备受指责，"压力山大"。</p>
-<p>
-古兹曼是墨西哥势力庞大的贩毒集团"锡那罗亚"（Sinaloa Cartel）的头目。在被警方抓获时，他身穿一件肮脏的马甲，试图从地下隧道和下水道逃走。古兹曼落网的地点在其出生地墨西哥西北部锡那罗亚州的城市洛斯莫奇斯（Los Mochis）。</p>
-<p>
-<b>墨西哥总统舒了一口气</b></p>
-<p>
-"任务完成：我们抓到他了"，墨西哥总统捏托在推特（Twitter）上发文写道，"我想告知所有墨西哥人，古兹曼已经被逮捕。"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18968764/18968610" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18968610_404,00.jpg" alt="Mexiko Festnahme Drogenboss Joaquin Guzman Loera - El Chapo " title="古兹曼被送上押解其返回监狱的军用直升机"></a>
-<p>古兹曼被送上押解其返回监狱的军用直升机</p>
-</div>
-<p>对于涅托来说，这名曾两度越狱的大毒枭最终落网是他目前急需的一场胜利。因为在他的总统任期本就被腐败和人权问题丑闻所困扰，而古兹曼去年7月从最高安全级别的阿尔蒂普拉诺监狱（Altiplano）越狱逃跑也令其政府蒙羞。</p>
-<p>
-现在古兹曼面临可能要被引渡到美国并在那里接受审判的命运。尽管包括竞选美国共和党总统候选人资格的卢比奥呼吁华盛顿立即提出引渡要求，但是这一过程可能仍然会耗费数月的时间。</p>
-<p>
-<b>传奇毒枭，全球头号通缉犯</b></p>
-<p>
-作为曾经登上福布斯亿万富翁排行榜的人物，古兹曼不仅领导自己的贩毒集团向美国走私可卡因、海洛因、大麻和安非他命等毒品，而且他与其它墨西哥贩毒团伙之间的地盘争夺战也造成了众多伤亡。</p>
-<p>
-周五清晨，墨西哥海军陆战队和警方联合行动，对其藏身的房屋进行了突袭，古兹曼的随从当中，有五人在交火中被击毙，还有六人被捕。这名大毒枭试图从下水道逃走，但在交火之后被抓获。警方随后将其押解至墨西哥城，随后通过一架海军直升机将其送回先前关押的阿尔蒂普拉诺监狱。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18968764/18802201" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18802201_404,00.jpg" alt="Helloween Masken des Chefs des Sinaloa-Kartells Joaquin Guzman " title="去年万圣节，墨西哥市面上还出售了“古兹曼面具”"></a>
-<p>去年万圣节，墨西哥市面上还出售了“古兹曼面具”</p>
-</div>
-<p>因身高仅一米五几而有"小矮子"绰号的古兹曼被认为现年58岁。他第一次越狱是在2001年通过贿赂监狱看守，在越狱之后他继续逍遥法外，主导墨西哥的贩毒业务。而且在此期间，墨西哥的暴力事件猛增。</p>
-<p>
-<b>比美剧还悬疑的越狱行动</b></p>
-<p>
-2014年，古兹曼被总统涅托领导的政府抓获，但是在去年7月他再次成功越狱。据悉，在逃跑的当晚，古兹曼在盥洗室中洗澡，长时间没有出来。狱警进入检查时才发现他已经逃之夭夭。而后来当局证实，古兹曼是通过牢房地下一条1英里长的隧道逃跑的。据称地道里面有电灯照明，还有轨道和摩托车，从监狱的盥洗室直接通往狱外。</p>
-<p>
-这一越狱事件令涅托政府十分难堪，因为此前这位墨西哥总统曾经拒绝了美国提出的引渡要求，并且曾信誓旦旦地说如果让其逃脱将是"不可饶恕的"。</p>
-<p>
-在越狱事件之后，数十人被逮捕，尽管当局没有透露古兹曼究竟贿赂了监狱里的什么人员，以及他的随从是如何精确地知道应该将地道挖到什么位置的。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
