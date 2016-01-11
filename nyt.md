@@ -32,13 +32,13 @@
 </h2>
 <p>第73届金球奖在美国当地时间周日于洛杉矶比佛利山庄希尔顿酒店拉开帷幕。明星各自盛装出席，在红毯上展现风姿。时报图集捕捉了最新的现场盛况，和读者一起分享。                Monica Almeida/The New York Times                詹妮弗·劳伦斯、艾米·亚当斯、凯特·温丝莱特                2016年第一场盛大颁奖礼如约而至，众星云集金球奖红毯。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160111/c11commodities/" target="nyt-mirror">中国大宗商品需求锐减刺痛全球</a>
 </h2>
 <p>高速增长的经济曾让中国对金属、燃料等保持着巨大的需求，拉美、非洲一些国家为此大举开矿。几年后，相关项目得以运行，但中国告诉世界，一切都变了。                Dhiraj Singh/Bloomberg                尽管出现煤炭过剩，印度继续向煤矿投资。                                    Rodrigo Garrido/Reuters                    智利一家铜矿精炼厂的工人。尽管中国经济放缓，商品的价格出现下降，智利仍然在增加矿业产出。                    智利正在扩建该国北部沙漠下面...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160110/t10journo-films/" target="nyt-mirror">当新闻真相遇上电影虚构</a>
 </h2>
