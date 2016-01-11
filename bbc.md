@@ -99,13 +99,13 @@
 </h2>
 <p>联合国的援助车队将前往被困的小城马达亚。叙利亚政府对该市实施包围，据报一些人已经被饿死。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_madaya_un_aid" target="bbc-mirror">联合国援助车队已经抵达叙被困城市马达亚</a>
 </h2>
 <p>联合国的援助车队已经抵达被困的小城马达亚。叙利亚政府对该市实施包围，据报一些人已经被饿死。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_views_hk_bookstore" target="bbc-mirror">观点：起初他们…后来他们抓了所有的书商</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>中国国家卫计委称，在二孩政策实施前违法生育二胎而尚未缴纳罚款的家庭，由地方政府决定如何处理。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160111_david_bowie_dies" target="bbc-mirror">英国传奇摇滚歌手大卫·鲍伊逝世享年69岁</a>
 </h2>
