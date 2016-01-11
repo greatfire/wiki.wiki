@@ -96,13 +96,13 @@
 </h2>
 <p>//@一颗流星1999://@天蝎心语:@BTV特别关注 @BTV都市晚高峰 @BTV生活 //@西钓鱼台w: 转发微博<br><br>RE: “台独之光”周子瑜已经兵临城下，到达首都北京了！台独媒体正打我脸，狂贺空降中国成功！@北京电视台 原先你们可能不知道，但你们可以沿用央视处理王喜的方法：知道，不会请；请了，不会用；用了，不会录；录了，不会播。安徽卫视已经知道了，跟我联系过了，为了我们“强国玻璃心”，老衲跟你拼了。<br><img src="http://ww3.sinaimg.cn/large/945fe7c9jw1ezu8gur66sj20dj0du43o.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3929855332285896" target="freeweibo-mirror">分享图片： 謝謝勇敢站出來加入尋人隊伍的每一個香港人！</a>
 </h2>
 <p>分享图片： 謝謝勇敢站出來加入尋人隊伍的每一個香港人！<br><img src="http://ww2.sinaimg.cn/large/006m0MhGgw1ezuqovn1wkj30qo0hs413.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3929843102435387" target="freeweibo-mirror">//@不沉默的大多数:很多网站得通宵加班自净，有些老板该做噩…</a>
 </h2>
