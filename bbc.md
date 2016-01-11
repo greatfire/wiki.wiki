@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_philippines_us_sea" target="bbc-mirror">菲律宾要求美国继续派舰机到南海巡航</a>
+</h2>
+<p>菲律宾官员表示，菲美两国外长和国防部长将在华盛顿讨论中国在南海完成人工岛礁工程所引起新的安全担忧。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_china_military_reform" target="bbc-mirror">中国军队改革 四总部改组为15职能部门</a>
 </h2>
 <p>中国军方宣布，四总部改组为15职能部门，其中总参谋部改组为军委联合参谋部最受关注。官媒称此举是中国强军之路迈出的关键一步。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>BBC记者走访北京一家私营整形美容诊所，了解这个正在中国崛起的产业链。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_cologne_attackers_of_migrant_origin" target="bbc-mirror">德国警方说科隆性侵者有“移民背景”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_cr_china_media" target="bbc-mirror">点评中国：政治和道德冲突的中国媒体</a>
 </h2>
 <p>虽然中国还做不到法治，但法制肯定是有了，几乎在所有的领域都制定了相关的法律。唯独在最活跃、影响最广泛的媒体，却一直没有媒体法或新闻法，被人戏称中国的媒体一直在裸奔。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_china_second_child" target="bbc-mirror">中国卫计委：社会抚养费欠款由地方政府处理</a>
-</h2>
-<p>中国国家卫计委称，在二孩政策实施前违法生育二胎而尚未缴纳罚款的家庭，由地方政府决定如何处理。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
