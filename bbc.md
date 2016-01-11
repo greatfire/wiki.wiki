@@ -27,7 +27,7 @@
 </h2>
 <p>菲律宾官员表示，菲美两国外长和国防部长将在华盛顿讨论中国在南海完成人工岛礁工程所引起新的安全担忧。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_china_military_reform" target="bbc-mirror">中国军队改革 四总部改组为15职能部门</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>联合国的援助车队将前往被困的小城马达亚。叙利亚政府对该市实施包围，据报一些人已经被饿死。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_madaya_un_aid" target="bbc-mirror">联合国援助车队已经抵达叙被困城市马达亚</a>
 </h2>
 <p>联合国的援助车队已经抵达被困的小城马达亚。叙利亚政府对该市实施包围，据报一些人已经被饿死。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_views_hk_bookstore" target="bbc-mirror">观点：起初他们…后来他们抓了所有的书商</a>
 </h2>
