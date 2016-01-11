@@ -129,7 +129,7 @@
 </h2>
 <p>据家属宣布，英国传奇摇滚歌手大卫·鲍伊（David Bowie）不敌癌症病逝，享年69岁。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/01/160111_star_wars_china_record" target="bbc-mirror">《星战7》打破中国首映周末票房纪录</a>
 </h2>
