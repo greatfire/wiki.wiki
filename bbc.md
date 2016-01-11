@@ -65,6 +65,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160110_taiwan_elections_partues" target="bbc-mirror">特写：台湾选举　第三势力政党多元化的造势活动</a>
+</h2>
+<p>这个超级周末，台联、时代力量与绿社盟三个小党各自举办了造势活动，风格悬殊。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160110_cameron_eu" target="bbc-mirror">卡梅伦：欧盟达成改革协议有望</a>
 </h2>
 <p>卡梅伦在接受BBC访谈时说，在英国是否应该继续留在欧盟问题上，脱欧不是“正确的选择”，但若英国公投决定脱欧，自己也不会辞去首相职务。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160109_uk_lottery" target="bbc-mirror">英国彩票头奖近6千万镑或被瓜分</a>
 </h2>
 <p>英国国家彩票本周六（1月9日）头奖高达近6千万英镑，如果无人中头奖，将被第二等奖获得者均分。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160109_uk_lottery" target="bbc-mirror">英国彩票最高金额头奖号码周六揭晓</a>
-</h2>
-<p>英国国家彩票本周六（1月9日）高达近6千万英镑头奖的号码揭晓，如果没有人中头奖，奖金将由二奖得主均分。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
