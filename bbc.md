@@ -27,7 +27,7 @@
 </h2>
 <p>台湾将在1月16日举行大选，BBC中文网在选后邀请两岸三地青年讨论选后形势与未来展望。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_live_forum_taiwan_election_night" target="bbc-mirror">网友互动：你对台湾大选有何看法？</a>
 </h2>
