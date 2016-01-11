@@ -48,7 +48,7 @@
 <span lang="ZH"><em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></span></p>
 </p>
 <p>
-	<small> ============== 7分钟前</small>
+	<small> ============== 12分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HbEk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国专家：中国股灾是世界经济的毒药</a>
 </h2>
@@ -77,7 +77,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HbC1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">给予中国市场经济地位？欧盟展开辩论</a>
 </h2>
@@ -333,7 +333,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hb7c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国股市跌势难刹</a>
 </h2>
