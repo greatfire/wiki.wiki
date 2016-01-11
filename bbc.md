@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_cologne_attackers_of_migrant_origin" target="bbc-mirror">德国警方说科隆性侵者有“移民背景”</a>
+</h2>
+<p>德国负责调查科隆性侵的官员说，那些犯罪嫌疑人“几乎全部是”有移民背景的，主要是北非或是阿拉伯人。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_spain_princess_trial" target="bbc-mirror">西班牙公主克里斯蒂娜涉嫌欺诈案受审</a>
 </h2>
 <p>西班牙公主克里斯蒂娜(Princess Cristina)是西班牙第一位受到审判的王室成员。若罪名成立，现年50岁的克里斯蒂娜公主将面临8年监禁。</p>
@@ -33,7 +39,13 @@
 </h2>
 <p>雾霾大户德里实施单双号限行两周。记者注意到，路上清静了，但喘气还是难。看来，治霾没有魔术棒，当局尚需动些真格的。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160111_vid_taiwan_election_espionage_row" target="bbc-mirror">视频：被说成是“共谍”的台湾立委候选人</a>
+</h2>
+<p>这次台湾总统与立法委员选举，目前执政的国民党选情极为不看好，但是在高雄的左营楠梓选区，国民党征召了曾被马英九政府说成是“共谍”的张显耀。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_extradition_mexico_guzman" target="bbc-mirror">墨西哥启动大毒枭“小矮子”引渡程序</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>正在竞逐美国共和党总统参选提名的富商特朗普声言要对中国产品开征45%关税后改口说，他会给中国机会。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_cologne_attacks" target="bbc-mirror">科隆警方：跨年夜罪案数超出500宗</a>
-</h2>
-<p>德国警方公布这一数字之前，联邦司法部长说，他相信，跨年夜科隆发生的针对女性的袭击事件是有预谋有组织的。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_yemen_msf_missile" target="bbc-mirror">也门“无国界医生”医院遭导弹击中</a>
-</h2>
-<p>“无国界医生”组织MSF说，他们在也门北部的一家医院被导弹击中，至少四人丧生，十人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
