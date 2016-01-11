@@ -17,6 +17,45 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HbFQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">第73届金球奖揭晓 群星闪耀</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"犀利哥"瑞奇·热维斯（Ricky Gervais）回来了！在阔别金球奖颁奖礼三年后，这名以辛辣、嘲讽见长的英国人再次担任该盛事的支持人。他一如既往的刻薄笑话成为了当晚的一大亮点。</p>
+<p>
+如此重量级颁奖典礼，当然少不了耀眼的明星们。女星们在红毯争奇斗艳，男星们除了展示优雅外形外也频频秀段子、表现幽默感。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18971096/18970424" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18970424_401,00.jpg" alt="USA 73. Golden Globes Schauspielerin Maura Tierny in Beverly Hills" title="女星们华丽两相"></a>
+<p>女星们华丽两相</p>
+</div> <p>
+当晚最大的亮点莫过于Lady GaGa，她凭借在《美国恐怖故事：旅馆》中的表演，获得"迷你剧/电视电影"类别的最佳女主角。如今不再靠外形博出位的Lady Gaga用实力向世界证明了：姐不仅能唱歌！</p>
+<p>
+社交媒体上，在#金球奖有趣瞬间 的标签下，很多人贴出获奖的Lady Gaga走过莱昂纳多·迪卡普里奥身旁，莱昂纳多用手臂挡住这位新晋影后、然后夸张挑眉的动态图。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
+<p lang="en" dir="ltr">When the end of the weekend sneaks up behind you <a href="https://t.co/lWnCryxQi9">https://t.co/lWnCryxQi9</a></p>— BuzzFeed (@BuzzFeed) <a href="https://twitter.com/BuzzFeed/status/686380185029980161">January 11, 2016</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+话说"小李子"莱昂纳多虽然总与奥斯卡小金人无缘，但是在金球奖上表现不错，再次凭借《荒野猎人》摘得剧情类最佳男主角，第三次问鼎金球影帝。</p>
+<p>
+比较失意的则是之前被普遍看好、获得5项提名的同性恋题材影片《因为爱你》（Carol，又译《卡罗尔》）。作为之前入围奖项最多的电影，这部影片在颁奖礼上颗粒无收。</p>
+<p>
+此外，之前呼声很高的黑色幽默犯罪剧《冰雪暴》以及电影《大空头》也空手而归。</p>
+<p>
+下面让我们通过图集，来看看重要奖项花落谁家。</p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HbFN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中化集团巨资收购德国特种机械制造商</a>
 </h2>
 <p>
@@ -48,7 +87,7 @@
 <span lang="ZH"><em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></span></p>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HbEk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国专家：中国股灾是世界经济的毒药</a>
 </h2>
@@ -899,35 +938,6 @@ $('.share_whatsapp').show();
 中国官媒《环球时报》7日发表社论《让永暑礁机场成为和平南海的明珠》指出，域内国家之间看不到有发生严重冲突的迹象，现在南海和平与稳定的最大破坏力来自域外<i>，</i>首先是美国<i>，</i>其次是日本。两天后，该报针对各方反应发表文章《美菲越污蔑中国永暑礁试飞 专家：别心存妄想》，分别将美国国务院和五角大楼的表态称作"指手画脚"和"插嘴"。</p>
 <p>
 另外，中国人民解放军新闻门户网站“中国军网”周六发布系列照片"空姐登上永暑礁 娇美礁更美"，有网友感叹"祖国威武"，也有人感慨"国家南海的棋招越下越好了！"香港《苹果日报》就此评论称："照片中，空姐在礁岛上不停取景、摆出靚靚姿势自拍，似是以另类方式宣示主权。"</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hahy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾选前“黄金周” 各党参选人积极拜票</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）距离台湾总统大选只剩下七天，各党参选人把握最后一周举行造势活动。国民党周六午后在台北以"为台湾的安定而走"为主题举行大游行，台湾总统马英九伉俪、国民党正副总统参选人朱立伦和王如玄，以及其他包括洪秀柱、王金平、吴敦义等国民党高层都出席了游行活动，现场气氛热烈。游行队伍分成三队，分别由不同地点出发，最后前往自由广场集会。据台湾媒体引述台北市警察局报道，游行约有近6.8万人参加。</p>
-<p>
-马英九和朱立伦在致词时再将矛头指向民进党总统参选人蔡英文。台湾媒体"新头壳"报道称，马英九批评蔡英文"距离人民太远"，更要求"不要搞烽火外交"，应继续推动两岸和平。马英九还谈及自己八年任内的免签政绩，强调目前给与台湾免签福利的国家是原先的三倍。他并称赞朱立伦在担任立法委员、桃园县长、行政院副院长时的表现，呼吁民众"把朱立伦送进总统府"。而朱立伦则再次批评蔡英文欲开放美国猪肉进口，指民进党总统候选人在美猪问题上前后立场不一，呼吁不能让民进党当选。</p>
-<p>
-据台湾中央社报道，朱立伦在游行结束后转往台中参加民歌之夜活动，周日则将前往民进党的大本营台南扫街拜票，晚间再回到桃园参加造势晚会。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18969022/18969043" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18969043_401,00.jpg" alt="Tsai Ing-wen Taiwan Kampagne Wahlen " title="民进党主席蔡英文展开由南至北七天六夜的车队扫街活动"></a>
-<p>民进党主席蔡英文展开由南至北七天六夜的车队扫街活动</p>
-</div> 
-<p>
-另一方面，民进党主席蔡英文周六上午从故乡、台湾南部屏东枫港出发，由南至北展开七天六夜的车队扫街活动，誓言让屏东枫港"变成总统的故乡"。蔡英文未来几日每晚将在不同县市举办造势晚会，选举前一日将在总统府前的凯达格兰大道举办活动，象征"前进总统府"。中央社指出，此次国民党和民进党皆将北部视为关键选区。总体而言，各党参选人周六都从最有把握获得选票的地区展开选举造势活动。</p>
-<p>
-亲民党总统参选人宋楚瑜周六则从三峡出发，随后前往桃园举办造势大会，之后还将在台中、高雄、金门等地拜票。台湾"风传媒"指出，桃园的中坜平镇龙冈是以军人眷属为主的"深蓝票仓"，宋楚瑜希望制造出"弃朱保宋"的弃保效应。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a> </i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
