@@ -21,7 +21,7 @@
 </h2>
 <p>德国警方公布这一数字之前，联邦司法部长说，他相信，跨年夜科隆发生的针对女性的袭击事件是有预谋有组织的。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_yemen_msf_missile" target="bbc-mirror">也门“无国界医生”医院遭导弹击中</a>
 </h2>
