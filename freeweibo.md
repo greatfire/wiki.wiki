@@ -48,7 +48,7 @@
 </h2>
 <p>我拥护一个中国原则 //@龙猫吃了:@周子逾 你怎么看？ //@无敌饼干姐: 华为棒棒哒。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3930102187957279" target="freeweibo-mirror">从种种迹象来看，镰刀斧头帮抢劫民众的力度将进一步加大，尔等屁…</a>
 </h2>
@@ -72,7 +72,7 @@
 </h2>
 <p>SPAM [吃惊] //@这个冬季特别冷:谣言<br><br>RE: 谣言！<br><img src="http://ww2.sinaimg.cn/large/006lmu7Tgw1ezufkri73uj30c90l3wfd.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3929965949194465" target="freeweibo-mirror">某些人嘲讽我们，说我们不怕打仗，却怕南朝鲜的广播。请问有什么…</a>
 </h2>
