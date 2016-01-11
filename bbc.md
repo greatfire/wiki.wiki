@@ -27,13 +27,13 @@
 </h2>
 <p>中国官员表示，根据计算，全国符合全面二孩政策的夫妇约有9000万对，高龄孕妇潜在人数多，发生并发症的风险随之增加。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_safrica_pistorius_appeal" target="bbc-mirror">南非“刀锋战士”不服谋杀判决上诉</a>
 </h2>
 <p>前南非运动员“刀锋战士”皮斯托瑞斯正寻求上诉，以推翻此前法院对他杀害女友史蒂恩卡姆帕做出的谋杀罪判决。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_ana_germany_cologne_attacks" target="bbc-mirror">分析：科隆大规模性侵案震动德国和欧洲</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>英国报纸关注周末香港数千人为五名失踪的书商和书店职员举行的示威游行，以及中国维权律师李和平的下落，还有机器人小伙伴。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160111_vid_china_plastic_surgery" target="bbc-mirror">视频：整容手术在中国蔚然成风</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>这次台湾总统与立法委员选举，目前执政的国民党选情极为不看好，但是在高雄的左营楠梓选区，国民党征召了曾被马英九政府说成是“共谍”的张显耀。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_extradition_mexico_guzman" target="bbc-mirror">墨西哥启动大毒枭“小矮子”引渡程序</a>
 </h2>
