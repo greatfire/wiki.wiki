@@ -32,7 +32,7 @@
 </h2>
 <p>在朝鲜声称成功进行氢弹爆炸试验后，中国股市大幅下跌，两起事件带来全球金融市场大幅波动。金正恩是故意捣乱，还是不小心“走火”了？                                                “我们引爆了一枚氢弹！”“……还有中国股市。”相关文章:纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20160111/t11golden-globes-red-carpet/" target="nyt-mirror">2016年金球奖红毯秀：星光闪耀</a>
 </h2>
