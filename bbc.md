@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160111_david_bowie_dies" target="bbc-mirror">英国传奇摇滚歌手大卫·鲍伊逝世享年69岁</a>
+</h2>
+<p>据家属宣布，英国传奇摇滚歌手大卫·鲍伊（David Bowie）不敌癌症病逝，享年69岁。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/01/160111_star_wars_china_record" target="bbc-mirror">《星战7》打破中国首映周末票房纪录</a>
 </h2>
 <p>《星战7》刷新中国票房纪录之际，迪士尼公司称，它已超越《阿凡达》成为史上第三的卖座电影。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160110_zhengzhouhospital" target="bbc-mirror">郑州一医院被强拆 拆迁办副主任遭免职</a>
 </h2>
 <p>郑州大学第四附属医院被强拆，一些诊疗设备损毁，太平间被推平，多具病人遗体被埋。参与强拆的钩车司机被警方控制，拆迁办副主任被免职。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160110_japan_tibet" target="bbc-mirror">西藏流亡政府总理访日呼吁中国政府对话</a>
-</h2>
-<p>西藏流亡政府总理洛桑桑盖在访问日本期间向中国喊话，促请北京透过对话解决藏人自焚问题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
