@@ -17,6 +17,142 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hb7c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国股市跌势难刹</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）本周一，沪深指数双双低开，沪指跌幅1.71% ，深指跌幅2.13%。根据《华尔街日报》报道，周一午后，沪指加速下跌，跌幅扩大至3.6%，深成指跌逾4%，创业板跌5%。值得注意的是，香港恒生指数周一跌幅扩大至2.5%，自2013年6月以来首次跌破20000点大关。</p>
+<p>
+德新社指出，中国股市震荡也给其他国家的股市带来影响，亚洲股市开局均呈跌势。《华尔街日报》指出，除香港恒指两年半以来首次跌破2万店点，韩国首尔综合指数开盘即跌1.07%，后有小幅回调，台湾股市跌1.9%。</p>
+<p>
+亚洲股市新年第二周普遍开盘下挫，《联合早报》援引澳大利亚投资公司Perpetual的研究部主管谢伍德（Matthew Sherwood）表示，市场担忧中国的金融稳定，也对中国的经济展望感到担心。</p>
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="18557708">
+<div class="mediaItem" data-media-id="18557708">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2015/bchi150702_001_china_01v_sd"><input type="hidden" name="file_duration" value="100"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="股市好赚钱 股市有风险"><input type="hidden" name="media_id" value="18557708"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2015/bchi150702_001_china_01v.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">	01:40
+</span>
+</div>
+
+</div>
+
+<div class="teaserContentWrap share" style="display:none;">
+<div class="buttons">
+<span class="button right closeShare"></span>
+</div>
+<div class="shareInfo">
+<h4>分享</h4>
+<h2>股市好赚钱 股市有风险</h2>
+<p>
+<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/1682/18557708">发送</a>
+<span dir="ltr">
+<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1Frhs%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1%20%20%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9', '18557708', '18', 'facebook')">Facebook</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1++%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9+http%3A%2F%2Fdw.com%2Fp%2F1Frhs%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1%20%20%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9', '18557708', '18', 'twitter')">推特</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1-%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9%2Fav-18557708%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1%20%20%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9', '18557708', '18', 'google')">Google+</a>
+</span>
+
+<span dir="ltr" class="share_whatsapp" style="display: none;">
+<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1%20%20%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1-%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9%2Fav-18557708%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1%20%20%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9', '18557708', '18', 'whatsapp')">Whatsapp</a>
+</span>
+
+<script type="text/javascript">
+$(document).ready(function(){
+if (typeof MobileEsp != undefined) {
+if (MobileEsp.DetectIphoneOrIpod() || MobileEsp.DetectAndroid()) {
+$('.share_whatsapp').show();
+}
+}
+});
+</script><span dir="ltr" class="share_tumblr">
+<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1-%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9%2Fav-18557708%3Fmaca%3Dzh-Tumblr-sharing&name=%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1++%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1%20%20%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9', '18557708', '18', 'tumblr')">Tumblr</a>
+</span>
+
+
+
+<span dir="ltr" class="share_qzone">
+<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1-%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9%2Fav-18557708%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1%20%20%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9', '18557708', '18', 'qzone')">Qzone</a>
+</span>
+
+
+
+<span dir="ltr" class="share_weibo">
+<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1-%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9%2Fav-18557708%3Fmaca%3Dzh-Weibo-sharing&title=%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1++%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1%20%20%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9', '18557708', '18', 'weibo')">Weibo</a>
+</span>
+
+
+
+<span dir="ltr" class="share_renren">
+<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1-%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9%2Fav-18557708%3Fmaca%3Dzh-Renren-sharing&title=%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1++%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1%20%20%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9', '18557708', '18', 'renren')">Renren</a>
+</span>
+
+
+
+<span dir="ltr" class="share_douban">
+<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1-%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9%2Fav-18557708%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1++%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1%20%20%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9', '18557708', '18', 'douban')">Douban</a>
+</span>
+
+
+
+<span dir="ltr" class="share_kaixin">
+<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1-%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9%2Fav-18557708%3Fmaca%3Dzh-Kaixin-sharing&title=%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1++%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1%20%20%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9', '18557708', '18', 'kaixin')">Kaixin</a>
+</span>
+
+
+
+<span dir="ltr" class="share_digg">
+<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1-%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9%2Fav-18557708%3Fmaca%3Dzh-Digg-sharing&title=%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1++%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1%20%20%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9', '18557708', '18', 'digg')">Digg</a>
+</span>
+
+
+
+<span dir="ltr" class="share_newsvine">
+<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1-%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9%2Fav-18557708%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1++%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E8%82%A1%E5%B8%82%E5%A5%BD%E8%B5%9A%E9%92%B1%20%20%E8%82%A1%E5%B8%82%E6%9C%89%E9%A3%8E%E9%99%A9', '18557708', '18', 'newsvine')">Newsvine</a>
+</span>
+
+
+</p>
+<p><strong>固定链接</strong> http://dw.com/p/1Frhs</p>
+</div>
+</div>
+<div class="teaserContentWrap information">
+<h2>股市好赚钱 股市有风险</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div>
+<p>中国股市2016年首周的表现跌宕起伏。今年首日交易中国股市就下挫7%以上， 触发根据最新交易规则设置的熔断机制，四天中两天触发熔断机制而休市。中国证监会上周四（1月7日）紧急宣布，自8日起
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%82%A1%E5%B8%82%E5%86%8D%E6%9A%B4%E8%B7%8C-%E8%AF%81%E7%9B%91%E4%BC%9A%E6%9A%82%E5%81%9C%E7%86%94%E6%96%AD%E6%9C%BA%E5%88%B6/a-18964530">暂停熔断机制</a>
+。1月8日中国股指逐步回稳，其他亚洲股指也有所反弹。不过本周一股市再次暴跌。</p>
+<p>
+德国经济研究所（DIW）所长弗拉茨舍尔（Marcel Fratzscher）接受德新社采访时表示，中国股市地震埋下不确定性，是一剂经济"毒药"。</p>
+<p>
+<em><span style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</span></em></p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hayg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国司法部长：科隆跨年夜性侵事件必有预谋</a>
 </h2>
 <p>
@@ -690,55 +826,6 @@ rechts
 路透社写道，通缩趋于顽固的风险对中国而言是场恶梦。中国渴望避免陷入价格下跌导致经济活力下降的困境。通缩循环会造成消费者购买力下降，企业投资动力减少，因为普遍认为价格将继续下降。一旦陷入这种循坏，就极难摆脱。中国的决策者一直担忧心会重蹈日本的覆辙，因为后者一直在试图摆脱这种恶性循环。</p>
 <p>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Haca?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"国会多数党组阁" 国民党的救命战术?</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）台湾总统及立委大选下周六投票，马英九总统将于5月20日与新总统交接，但选后依照惯例，行政院长将率内阁总辞，而代表新民意的新国会2月1日却已成立。目前在野的民进党选情看好，媒体报导，为避免选后长达4个多月的看守期间，国民党高层透露，马英九总统有意在选后由国会最大党组阁。</p>
-<p>
-2000年民进党陈水扁当选总统，台湾首次政党轮替，2008年国民党马英九胜选，二度政党轮替，但当时都在3月改选，距离5月20日交接日不算太长。自2012年起，为简化选务，总统及立委改选合并举行，由于马英九连任，所以也并未出现类似今年的4个多月看守期。</p>
-<p>
-<b>三党候选人各自表态</b></p>
-<p>
-1月8日总统候选人最后一场电视政见会上，三党候选人就此表态。民进党蔡英文表示，国民党操作这个议题，绝对不是为了国家长治久安，将来马总统和阁揆的权责不清，只会让政府运作双头马车。她也指出，如果当选总统，会邀请各政党一起会商，共同维持选后4个月的稳定，民进党也会以最快速度，在立法院制定《卸任总统交接条例》。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18968688/18915885" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18915885_404,00.jpg" alt="Taiwan Präsidentschaftswahl Kandidat Eric Chu" title="国民党候选人朱立伦：国际政经局势非常悲观，台湾不容许有4个月空窗期"></a>
-<p>国民党候选人朱立伦：国际政经局势非常悲观，台湾不容许有4个月空窗期</p>
-</div>
-<p>国民党朱立伦强调，国际政经局势非常悲观，台湾不容许有4个月空窗期，多数党组阁是台湾未来的宪政惯例，如果国民党能够胜选，一定负起这个责任。对于蔡英文说这是选举操作，可能是蔡英文不愿意承担，既然如此，就请大家把票投给国民党，不要让台湾空转。</p>
-<p>
-亲民党宋楚瑜则说，当时决定把总统的选举提前，有这么长的空窗期，就是国民党、民进党相互算计，没有真正为国家长远宪政立下好的基础。若他当选，愿意跟马总统共商国是，筹组"过渡内阁"，并修改相关宪法与法律规定，自动缩短任期，使得2020年下任总统可以在3月就任，做为长远的宪政改革。</p>
-<p>
-<b>总统府低调回应</b></p>
-<p>
-未来新国会组成可能有三种情况，包括民进党席次过半、国民党席次过半及无任一政党席次过半，牵动内阁改组有四种可能，包括马总统与民进党协商新任阁揆人选、马总统与国会多数联盟协商新任阁揆人选、马总统径自任命阁揆、以及行政院长毛治国续任看守至马总统卸任。总统府发言人陈以信低调表示，一切会循宪政程序处理，目前选举结果未定，对于其他假设性问题，府方无任何评论。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18968688/18955730" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18955730_404,00.jpg" alt="Taiwan Präsidentschaftswahlen Tsai Ing-wen" title="民进党候选人蔡英文：如果当选总统，会邀请各政党一起会商，共同维持选后4个月的稳定"></a>
-<p>民进党候选人蔡英文：如果当选总统，会邀请各政党一起会商，共同维持选后4个月的稳定</p>
-</div>
-<p>多数党组阁议题，曾在多次大选前被提出，背后难免有其政治算计。2000年国民党总统败选后，来年立委选举前，就曾提选后由国会多数党或多数政党联盟组阁，但不被当时陈水扁总统接受。2007年，马英九通过国民党全代会提名参选总统后，也曾宣示，将遵守宪法双首长制精神，由多数党组阁，若民进党拿下国会多数，将任命民进党人担任行政院长，发挥"蓝绿共治"精神，不过，这些年国民党在国会始终拥有绝对优势。</p>
-<p>
-<b>选民不理解</b> <b>传播效果有限</b></p>
-<p>
-此次国民党在投票日前一周抛出了多数党组阁的议题，被视为是催促深蓝选民回流支持国民党的策略。学者认为，此举主打恐惧要求，确实可带出部分深蓝选票，但另一方面也显示国民党立委选情真的告急。不过，选民对多数党组阁议题并非那么理解，传播效果恐怕有限。</p>
-<p>
-民进党大老前立委林浊水分析，马英九的盘算是大选后由民进党组阁，但两岸、外交仍由马总统自己主持，这样一来民进党会变成接也不是，不接也不是。但林浊水说，在宪政上是合理的，因为行政院要向立法院负责，要得到立法院的信任。既然民进党当年同意提前2个月选总统，蔡英文如果当选，早一点接会比较好。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
