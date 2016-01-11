@@ -51,7 +51,7 @@
 </h2>
 <p>BBC记者走访北京一家私营整形美容诊所，了解这个正在中国崛起的产业链。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_cologne_attackers_of_migrant_origin" target="bbc-mirror">德国警方说科隆性侵者有“移民背景”</a>
 </h2>
