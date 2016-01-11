@@ -33,7 +33,7 @@
 </h2>
 <p>台湾将在1月16日举行大选，BBC中文网在选后邀请两岸三地青年讨论选后形势与未来展望。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_live_forum_taiwan_election_night" target="bbc-mirror">网友互动：你对台湾大选有何看法？</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>韩国限制进出开城韩朝工业园区的人员数目作为对朝鲜核试验的回应，消息称中国也正在考虑制裁措施。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160111_stock_market_greater_china" target="bbc-mirror">中国股市延续暴跌　人民币继续走低</a>
 </h2>
