@@ -39,7 +39,7 @@
 </h2>
 <p>台湾大选国民党候选人朱立伦11日前往台中拜票，而同时民进党也释出新的选举广告，两边力求拉票，但也碰到些许尴尬。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_spain_princess_trial" target="bbc-mirror">西班牙公主克里斯蒂娜涉嫌欺诈案受审</a>
 </h2>
