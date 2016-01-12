@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160112_video_beijing_residents_taiwan_elections" target="bbc-mirror">视频：北京市民怎么看台湾大选？</a>
+</h2>
+<p>台湾总统和议会选举周六举行。北京市民又是如何看这次选举的呢？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160112_vid_small_plane" target="bbc-mirror">视频：美国一架小飞机突降在高速公路上</a>
 </h2>
 <p>美国一架小飞机突降在高速公路上,造成交通堵塞。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>自动驾驶汽车未来是否能成常态？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_china_sweden_detention" target="bbc-mirror">中国逮捕一名瑞典法律援助非政府组织义工</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>铜锣湾书店案掀港人续领BN(O)热潮，虽改变不了事情发展，但却反映港人的离心和对政府已不再信任。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160112_applecar" target="bbc-mirror">特斯拉：苹果研发自动汽车已是公开的秘密</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_taiwan_election_james_soong_cross-strait_relations" target="bbc-mirror">宋楚瑜召开选前国际记者会 主谈两岸关系</a>
 </h2>
 <p>台湾亲民党总统候选人宋楚瑜于周二（1月12号）早上召开国际记者会，国际媒体主要关注两岸关系。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160112_china_gaming_firm_buy_gay_dating_app" target="bbc-mirror">中国游戏开发商收购全球最大同性恋社交平台</a>
-</h2>
-<p>目前尚不清楚昆仑万维是否会将Grindr的同性恋交友业务带入中国市场。昆仑万维只是表示“投资布局社交平台领域将进一步完善公司全球互联网市场战略布局”。</p>
 <p>
 	<small> ============== 9小时前</small>
 </p>
