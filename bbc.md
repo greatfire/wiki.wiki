@@ -39,7 +39,7 @@
 </h2>
 <p>德国科隆发生大规模性侵事件，震动了德国和欧洲。此事不仅将深刻影响德国社会，也同时给德国难民政策带来严峻挑战。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_philippines_us_sea" target="bbc-mirror">菲律宾要求美国继续派舰机到南海巡航</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>在香港这个寸土寸金的地方，一旦获得了米其林的认可，房东就开始上调租金，甚至成倍的往上翻，让一些餐厅主人苦不堪言。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_afghanistan_peacetalks" target="bbc-mirror">中国等四国参与的阿富汗和平谈判开始</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>台湾总统与立法委员大选临近，BBC驻台北记者萧蔼君探讨两岸经贸议题对这次选举的影响。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160111_press_review" target="bbc-mirror">英媒：香港抗议书商失踪 维权律师妻子寻夫</a>
 </h2>
