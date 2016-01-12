@@ -17,6 +17,35 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HboG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">数千德国人用社交媒体组织民间巡逻</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）就跨年夜科隆数百名女性遭性骚扰事件的过程和原因，科隆所属的北威州议会举行特别会议。会议上，警方与州内政部长野格尔相互指责。与此同时，部分民众使用社交媒体组织民间巡逻队。</p>
+<p>
+在Facebook上创建的群体"人人为我，我为人人，杜塞尔多夫提高警惕"（Einer für alle, alle für einen. Düsseldorf passt auf）声称与警方有联系，并自称是"独立于任何政治方向和宗教。不容许任何形式的种族主义和极端主义。主旨是发出和平信号，即民众可以共同和平解决危机形势"。</p>
+<p>
+据报道，这个只向成员公开的网络群体有约13000名成员。</p>
+<p>
+类似以Facebook为平台发起的民间群体还出现在西南城市斯图加特以及科隆市自身。不过，科隆市的民间群体称，并不组织巡逻，而是仅仅鼓励民众更加谨慎。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
+<p lang="de" dir="ltr">Meistgelesen am Montagmorgen: „Bürgerwehr“ zog durch die Altstadt <a href="https://t.co/kyUHZSmc5O">https://t.co/kyUHZSmc5O</a> <a href="https://t.co/HdBY8FwlyI">pic.twitter.com/HdBY8FwlyI</a></p>— WZ Düsseldorf (@wzduesseldorf) <a href="https://twitter.com/wzduesseldorf/status/686462607985868801">January 11, 2016</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+不过，北威州的反法西斯团体指责"杜塞尔多夫提高警惕"的社交平台，称其中含有极右翼、反移民的内容，并与极右翼足球流氓以及杜塞尔多夫的反伊斯兰化运动Dügida有关联。</p>
+<p>
+一种可能性是，极右翼分子利用民众的和平倡议推动其极端主义主张。</p>
+<p>
+据《法兰克福汇报》报道，杜塞尔多夫警方对该平民倡议并不鼓励。一名警方发言人表示，执法的权力唯独掌握在国家手中。任何民间巡逻活动都是违法行为，必须受到追究。</p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HboA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蒙面流氓在莱比锡闹事</a>
 </h2>
 <p>
@@ -135,7 +164,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hbku?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲律宾最高法院裁定菲美军事协议合宪</a>
 </h2>
@@ -695,44 +724,6 @@ rechts
 德国司法部长马斯（Heiko Maas）周一在柏林表示，不要将外国人一概而论。他说，现在在网上或者在街头呼吁组织追打难民的那些人，看起来似乎一直在等待科隆跨年夜那样的事发生一样。</p>
 <p>
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HbF2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">跨年夜"闹心" 科隆女性还好吗？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）当人们走出科隆主火车站，映入眼帘的便是大教堂前的层层台阶，一个摄制组正在那里拍摄，但它并不是唯一一个。仅火车站广场前就有约3个摄制组。与此同时，广场前还有多辆警察巴士。看起来，现在科隆市的这一"常态"与跨年夜前却有所不同。</p>
-<p>
-然而，越多安保人员的存在并不一定带来安全感。一位女性在被记者问及，您对警方和政界有何期待时，得到的回答是："什么都没有，反正他们也做不了什么。"今年，这位女士的狂欢节计划是离开这个让她缺乏安全感的城市--科隆，前往布鲁塞尔。</p>
-<p>
-穿过科隆大教堂前的阶梯通往市中心的路上，许多市民将鲜花摆放在性骚扰受害者纪念牌前。不少人停下来在此拍照。</p>
-<p>
-<b>不只是担忧和恐惧</b></p>
-<p>
-科隆城里弥漫的决不是一种情绪。一位骑自行车的年轻女性环保人士表示，这一事件产生了一个错误印象。实际上性骚扰者中也有德国男性.她估计，到最后一场难民议题的辩论将以一个草率的答案结束。</p>
-<p>
-然而辩论并不只在公众场合，在德国的家庭中也有。一位母亲则表示，她感到十分担忧。对她来说重要的是，和女儿讨论狂欢节到底穿什么衣服。 这位母亲知道，虽然类似这样的突发事件不是每天发生，但焦虑感仍在。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18971072/18959371" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18959371_401,00.jpg" alt="Köln Hauptbahnhof Vorplatz Dom" title="科隆火车站前：此常态非彼常态"></a>
-<p>科隆火车站前：此常态非彼常态</p>
-</div> <p>
-人们注意到：女性感到更容易受到伤害，即使是三人同行。在这种情况下，科隆接下来将举办的大型活动是不是该停办。对科隆人来说，将要举行的狂欢节"玫瑰星期一"花车大游行就像十月啤酒节对慕尼黑人的意义。跨年夜事件发生后，科隆女市长雷克（Henriette Reker）提出在大型活动中，女性应该同陌生人保持一臂之远距离的建议。而针对这样大规模的群体活动，这一建议的帮助却不大。</p>
-<p>
-此外，女性的着装不能过短，对此女性的警惕程度也越来越大。但在所有提高警惕的建议中，也能听到人们不想受到"限制"的声音。实际上，科隆的狂欢节从未绝对安全过，早在过去几年，随着参加者的人数越来越多，狂欢节的气氛也发生了变化。</p>
-<p>
-<b>讨论的只有一个话题</b></p>
-<p>
-在科隆，人们从一旁经过的路人、在烤肉店和商店里能听到各种讨论。他们围绕的话题是：外国人、移民和移民融合，以及为什么媒体对跨年夜事件报道的这么迟。眼下，科隆人正忙于关心跨年夜的性骚扰事件。当然，接下来狂欢节活动的安全问题也是人们所关心的。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
