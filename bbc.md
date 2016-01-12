@@ -27,7 +27,7 @@
 </h2>
 <p>以美国为首的盟军空袭击毁了“伊斯兰国”通常使用的位于伊拉克城市摩苏尔的一家银行建筑。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_china_sri_lanka_port" target="bbc-mirror">斯里兰卡将恢复中资建设港口城计划</a>
 </h2>
