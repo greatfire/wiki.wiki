@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160112_fooc_cologne_attacks" target="bbc-mirror">记者来鸿：科隆性侵案后德国人惊魂未定</a>
+</h2>
+<p>跨年夜，辞旧迎新的美好时光，却成了许多科隆女性不堪回首的噩梦。大规模性侵案依然令德国人和新移民惊悸不安。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_taiwan_election_james_soong_cross-strait_relations" target="bbc-mirror">宋楚瑜：若当选总统将继续与中国对话</a>
 </h2>
 <p>台亲民党总统候选人宋楚瑜说，如果蔡英文在当选后两岸政策仍然晦暗不清，不清楚解释的话，“就是神仙也救不了她。”</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>一月的巴黎，天气阴冷潮湿。气象局刚刚发布了新一轮的暴风雨预警。自11月经历的一系列恐怖袭击后，法国宣布进入三个月的紧急国家状态。在人群聚集场所持枪巡视的军警随处可见。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/01/160111_sports_messi" target="bbc-mirror">梅西第五次夺取国际足联“金球奖”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160111_press_review" target="bbc-mirror">英媒：香港抗议书商失踪 维权律师妻子寻夫</a>
 </h2>
 <p>英国报纸关注周末香港数千人为五名失踪的书商和书店职员举行的示威游行，以及中国维权律师李和平的下落，还有机器人小伙伴。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160111_vid_china_plastic_surgery" target="bbc-mirror">视频：整容手术在中国蔚然成风</a>
-</h2>
-<p>BBC记者走访北京一家私营整形美容诊所，了解这个正在中国崛起的产业链。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
