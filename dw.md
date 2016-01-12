@@ -134,7 +134,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HbT5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：中国企业将加强在海外投资</a>
 </h2>
@@ -293,7 +293,7 @@ rechts
 <p>
 根据中国官媒新华社报道，北京此次派出中国外交部阿富汗问题特使邓锡军参加会谈。有巴基斯坦高层官员表示，中国参与本次会议至关重要，巴方寄予很高的期待。</p></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HbOL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际媒体看科隆事件</a>
 </h2>
