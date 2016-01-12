@@ -57,7 +57,7 @@
 </h2>
 <p>巴萨球员梅西在“金球奖”的角逐中超过C罗和内尔马，第五次摘取了这项表彰世界最佳球员的桂冠。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_sweden_attackers_migrants" target="bbc-mirror">瑞典警方将彻查音乐节性侵案“被掩盖”</a>
 </h2>
