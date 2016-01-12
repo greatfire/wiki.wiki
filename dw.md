@@ -28,7 +28,7 @@
 土耳其政府和安全机构将召开紧急安全会议。</p>
 </p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HbmX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">普京继续力挺阿萨德</a>
 </h2>
