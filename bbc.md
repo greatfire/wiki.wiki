@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/01/160112_views_france_charlie-hebdo" target="bbc-mirror">来稿：哀思的巴黎，战斗的法国</a>
+</h2>
+<p>一月的巴黎，天气阴冷潮湿。气象局刚刚发布了新一轮的暴风雨预警。自11月经历的一系列恐怖袭击后，法国宣布进入三个月的紧急国家状态。在人群聚集场所持枪巡视的军警随处可见。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/01/160111_sports_messi" target="bbc-mirror">梅西第五次夺取国际足联“金球奖”</a>
 </h2>
 <p>巴萨球员梅西在“金球奖”的角逐中超过C罗和内尔马，第五次摘取了这项表彰世界最佳球员的桂冠。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_sweden_attackers_migrants" target="bbc-mirror">瑞典警方将彻查音乐节性侵案“被掩盖”</a>
+</h2>
+<p>瑞典首都斯德哥尔摩警方将对音乐节期间移民青年参与的大量性侵案件被掩盖展开内部调查。</p>
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_extradition_mexico_guzman" target="bbc-mirror">墨西哥启动大毒枭“小矮子”引渡程序</a>
 </h2>
 <p>墨西哥当局已经正式启动了对大毒枭、绰号为“小矮子”的华金·古兹曼·洛埃拉（Joaquin Guzman Loera）引渡至美国的程序。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_views_cologne_attack" target="bbc-mirror">观点：科隆性侵案或成德国舆论转折点</a>
-</h2>
-<p>新年伊始，在德国各大城市发生的跨年夜性侵案，震惊了全德国。其中，德国警察局、政府和民众，对难民问题的态度颇值得深究。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_madaya_un_aid" target="bbc-mirror">联合国援助车队将前往叙被困城市马达亚</a>
-</h2>
-<p>联合国的援助车队将前往被困的小城马达亚。叙利亚政府对该市实施包围，据报一些人已经被饿死。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
