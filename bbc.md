@@ -21,7 +21,7 @@
 </h2>
 <p>美国电动汽车制造商特斯拉(Tesla)的拥有者伊隆•马斯克表示，苹果公司在研发具有竞争性的电动汽车已经是“公开的秘密”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160112_coc_china_corruption_setence" target="bbc-mirror">大家谈中国：贪官的15 年刑期换来唏嘘而已</a>
 </h2>
