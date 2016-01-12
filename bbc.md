@@ -33,13 +33,13 @@
 </h2>
 <p>据日本媒体报道，日本海上保安厅实行新的应对方法，应对配备机关炮的中国海警船驶入尖阁诸岛（中国称钓鱼岛）12海里范围内巡航。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160112_video_beijing_residents_taiwan_elections" target="bbc-mirror">视频：北京市民怎么看台湾大选？</a>
 </h2>
 <p>台湾总统和议会选举周六举行。北京市民又是如何看这次选举的呢？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160112_vid_small_plane" target="bbc-mirror">视频：美国一架小飞机突降在高速公路上</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>自动驾驶汽车未来是否能成常态？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_china_sweden_detention" target="bbc-mirror">中国逮捕一名瑞典法律援助非政府组织义工</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>铜锣湾书店案掀港人续领BN(O)热潮，虽改变不了事情发展，但却反映港人的离心和对政府已不再信任。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160112_applecar" target="bbc-mirror">特斯拉：苹果研发自动汽车已是公开的秘密</a>
 </h2>
