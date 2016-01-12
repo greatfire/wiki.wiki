@@ -21,7 +21,7 @@
 </h2>
 <p>一月的巴黎，天气阴冷潮湿。气象局刚刚发布了新一轮的暴风雨预警。自11月经历的一系列恐怖袭击后，法国宣布进入三个月的紧急国家状态。在人群聚集场所持枪巡视的军警随处可见。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/01/160111_sports_messi" target="bbc-mirror">梅西第五次夺取国际足联“金球奖”</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>菲律宾官员表示，菲美两国外长和国防部长将在华盛顿讨论中国在南海完成人工岛礁工程所引起新的安全担忧。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_china_military_reform" target="bbc-mirror">中国军队改革 四总部改组为15职能部门</a>
 </h2>
