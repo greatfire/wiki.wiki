@@ -92,13 +92,19 @@
 </h2>
 <p>在新浪微博上人气颇高的德国人雷克发视频说毛泽东是“中国的希特勒”，激怒中国人。中国媒体展开口诛笔伐，有专家说，雷克虽然在德国，但依然触犯了中国法律。                Sim Chi Yin for The New York Times                沈阳的毛泽东像。克里斯托夫·雷克在YouTube上的视频中将毛泽东比成希特勒一事，引发了可能会按照中国的法律惩罚他的警告。                北京——德国作家、网络“段子手”克里斯托夫·雷克(Christoph Rehage)去年7月在微博上开玩笑说，共产党标兵雷锋和女将花木兰可以生个很棒的宝宝，一些人做出...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160112/c12manchu/" target="nyt-mirror">锡伯族：最后的满语继承者</a>
 </h2>
 <p>200多年前，锡伯族人奉满清王朝之命远赴新疆。如今，大约3万锡伯族后裔艰难地延续着一个濒临消亡的语言。本族的老人担心，能破译满文的锡伯人会越来越少。                Adam Dean for The New York Times                10月，锡伯族农民在察布查尔县附近的棉田里。                                    Adam Dean for The New York Times                    十月，在察布查尔县小学上学的孩子们。在此上学的汉族、哈萨克族、锡伯族和维吾尔族孩子们需要学习锡伯族语言。...</p>
 <p>
 	<small> ============== 8小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160112/c12rollingstone/" target="nyt-mirror">西恩·潘专访毒枭引发争议：该让古兹曼审核吗</a>
+</h2>
+<p>刊登在《滚石》杂志的专访造成轰动，人们质疑该杂志和西恩·潘与通缉要犯的往来，杂志则坚称遵循了保护信源的原则。允许古兹曼在发表前审核稿件的做法更是受到批评。                Rolling Stone                为证实采访的真实性，演员西恩·潘（左）与毒枭乔奎因·古兹曼·洛埃拉合影。                数月前，《滚石》杂志(Rolling Stone)的创办人扬·温纳(Jann Wenner)接到了演员西恩·潘(Sean Penn)打来的一通电话。 温纳在周日的访谈中表示，潘当时是想和他讨论一件要事，但又不想在电话上讲得太直白，所以他们就拐弯抹角地谈...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160111/c11chinarehage/" target="nyt-mirror">德国“自干五”拿希特勒比毛泽东激怒中国</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160111/c11chile/" target="nyt-mirror">在南极洲安一个家：冰雪严寒中的智利小镇</a>
 </h2>
 <p>星之镇是智利1984年在南极洲建立的定居点，小镇有学校、银行以及其他应有的设施。这里的居民忍受极寒与孤寂，但也很享受夜晚纯净的星空和全世界最安全的社区。                Daniel Berehulak for The New York Times                智利空军家庭生活在小院里，而研究人员则住在智利南极研究所开设的简陋小屋内，睡在和航空母舰上那种双层床一样的床铺上。                                    Daniel Berehulak for The New York Times                    家...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20160111/t11golden-globes-red-carpet/" target="nyt-mirror">2016年金球奖红毯秀：星光闪耀</a>
-</h2>
-<p>第73届金球奖在美国当地时间周日于洛杉矶比佛利山庄希尔顿酒店拉开帷幕。明星各自盛装出席，在红毯上展现风姿。时报图集捕捉了最新的现场盛况，和读者一起分享。                Monica Almeida/The New York Times                詹妮弗·劳伦斯、艾米·亚当斯、凯特·温丝莱特                2016年第一场盛大颁奖礼如约而至，众星云集金球奖红毯。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
