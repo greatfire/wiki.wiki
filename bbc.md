@@ -51,7 +51,7 @@
 </h2>
 <p>中国军方宣布，四总部改组为15职能部门，其中总参谋部改组为军委联合参谋部最受关注。官媒称此举是中国强军之路迈出的关键一步。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_michelin_curse" target="bbc-mirror">特写：香港米其林餐厅的“诅咒”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>英国报纸关注周末香港数千人为五名失踪的书商和书店职员举行的示威游行，以及中国维权律师李和平的下落，还有机器人小伙伴。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160111_vid_china_plastic_surgery" target="bbc-mirror">视频：整容手术在中国蔚然成风</a>
 </h2>
