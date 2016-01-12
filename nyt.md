@@ -94,6 +94,18 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20140228/t28fellowes/" target="nyt-mirror">《唐顿庄园》柔和中的惊心动魄</a>
+</h2>
+<p>《唐顿庄园》第四季剧情在平静中掀起波澜，让观众的反应也随之波动。编剧朱利安·费罗斯在采访中称，其剧本配方是让浪漫柔和的叙事交织在一起，然后时不时蹦出件大事。                Nick Briggs/Carnival Film & Television for Masterpiece                在《唐顿庄园》的拍摄现场，朱利安·费罗斯（站立者）与米歇尔·道克瑞在一起。                                    Nick Briggs/Carnival Film & Television for Masterpiece         ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20150306/t06downton/" target="nyt-mirror">编剧谈《唐顿庄园》角色的未来</a>
+</h2>
+<p>《唐顿庄园》的编剧朱利安·费罗斯谈到自己是如何决定剧中人物的感情线索，以及对大结局的思考。另外也谈到了对新剧《镀金时代》的想法。如果担心剧透，请勿点击此文。                Austin Hargrave                朱利安·费罗斯是《唐顿庄园》人物命运转折背后的推动者，他谈起这部剧集第五季最终集，以及这部剧的将来。                                    Nick Briggs/Carnival Film & Television for Masterpiece                    “我想生活中总有那种特别不幸的...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160112/t12xp-monkey/" target="nyt-mirror">联邦法官裁定，猴子不拥有自拍照版权</a>
 </h2>
 <p>印尼丛林中一只绰号“火影忍者”的猴子，用摄影师留下的相机拍摄了一张自拍照。善待动物组织起诉摄影师，要求法官允许该组织代表火影忍者将照片的收益用于保护印尼的猴子。                    David Slater/Court exhibit provided by PETA, via Associated Press                    印度尼西亚苏拉威岛的一只猕猴用英国摄影师大卫·斯莱特放置的相机拍的自拍照。                    本周（1月3日至9日），美国一位联邦法官称，因大笑自拍在网上走红的一只印尼猴子不拥有照片的版权。善待动物组织(Eth...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160112/c12oil/" target="nyt-mirror">受中国经济恶化影响，国际油价创12年来新低</a>
 </h2>
 <p>由于大宗商品价格下跌，石油价格大幅下行，原油期货逼近每桶30美元。中国经济放缓引发全球市场下挫，分析称油价将继续走低，可能达到每桶20美元。周一，大宗商品价格的持续下跌致使原油期货降至新低。分析人士预测，这种下降趋势还远远没有结束。石油价格跌至12年来的最低水平，西德克萨斯中质原油(West Texas Intermediate)期货报收每桶31.41美元，下挫了5.3%。原油期货去年下跌30%，今年到目前为止每天都在下降。主要国际基准布伦特原油(Brent Crude)下滑6.5%，报收每桶31.36美元。去年，全球经济放缓，中国、印度和巴西等新兴市场的需求减少，大宗商品价格随之广泛受到重新...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/people/20160112/t12xp-murdoch/" target="nyt-mirror">84岁的默多克又订婚了，将迎娶前名模</a>
-</h2>
-<p>订婚声明刊登于《泰晤士报》。这将是默多克的第四段婚姻；2013年，他与华裔妻子邓文迪离婚。59岁的杰瑞·霍尔是摇滚明星米克·贾格的前妻。两人在十月公开恋情。                Mario Anzuoni/Reuters                上周日，杰瑞·霍尔与鲁伯特·默多克在第七十三届金球奖颁奖典礼现场。                新闻集团执行主席鲁伯特·默多克，与曾为模特的杰瑞·霍尔在上周末订婚，并于周二在默多克名下的报纸上宣布了他们即将结婚的消息。订婚声明发表于《泰晤士报》的“出生、婚姻和死亡”版面。据默多克的发言人称，他们上周末在洛杉矶订婚。二人还一起出席了第七...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160112/cc12db-legendary/" target="nyt-mirror">万达斥资35亿美元收购美国传奇影业</a>
-</h2>
-<p>传奇影业是好莱坞最大的电影制作公司之一，曾制作过《环太平洋》等卖座电影。万达将借此打造完整的电影制作和院线产业链。传奇也有望突破配额限制，在中国获得更多机会。                Rolex Dela Pena/European Pressphoto Agency                周二，万达集团董事长王健林（中）和传奇影业首席执行官托马斯·塔尔（右）在北京宣布交易。                周二，拥有强大政治背景的中国娱乐公司大连万达集团宣布，以35亿美元的价格收购传奇影业，后者是好莱坞最大的电影视作公司之一。这笔并购是近年来中国企业在美国最大的并购交易之一。传奇...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
