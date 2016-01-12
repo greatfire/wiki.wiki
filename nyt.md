@@ -88,6 +88,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160112/c12db-scholar/" target="nyt-mirror">清华苏世民奖学金公布首批入选者名单</a>
+</h2>
+<p>黑石集团董事长苏世民建立的清华奖学金项目将于今年8月迎来第一批入选者。苏世民说这个项目带点美国特色，但学生也有机会接触中国权力集团中的人物。纽约市有一座苏世民公共图书馆，耶鲁大学(Yale)有一座筹建中的苏世民文化中心，现在，在北京的清华大学校园里又有一座苏世民书院；今年8月，这座屋顶有佛塔风格的砖砌建筑将迎来第一批苏世民学者。周一，这个项目公布了第一批111名苏世民学者名单。苏世民(Stephen A. Schwarzman)是私募股权投资巨头黑石集团(Blackstone Group)董事长暨联合创始人，他说自己创建这个项目是为了找出“你认为最可能成为未来世界领导者的人”。这批苏世民学者是...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160112/c12publiceditor/" target="nyt-mirror">走近《纽约时报》的公众编辑</a>
 </h2>
 <p>玛格丽特·沙利文是《纽约时报》的第五任公众编辑。她会定期回应读者的疑问，就新闻报道和涉及的新闻操守问题撰文，更新博客。这个职位独立于时报的报道和编辑结构之外。                                        玛格丽特·沙利文                    玛格丽特·沙利文(Margaret Sullivan)是《纽约时报》任命的第五位公众编辑。她会定期更新博客“公众编辑日志”(Public Editor’s Journal)，在周日评论(Sunday Review)板块中每月刊出两期专栏文章，就时报及其新闻报道撰文。公众编辑办公室还负责回应读者的提问和评论...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160112/c12manchu/" target="nyt-mirror">锡伯族：最后的满语继承者</a>
 </h2>
 <p>200多年前，锡伯族人奉满清王朝之命远赴新疆。如今，大约3万锡伯族后裔艰难地延续着一个濒临消亡的语言。本族的老人担心，能破译满文的锡伯人会越来越少。                Adam Dean for The New York Times                10月，锡伯族农民在察布查尔县附近的棉田里。                                    Adam Dean for The New York Times                    十月，在察布查尔县小学上学的孩子们。在此上学的汉族、哈萨克族、锡伯族和维吾尔族孩子们需要学习锡伯族语言。...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160112/t12fellowes/" target="nyt-mirror">唐顿庄园作者用手机应用发行新作</a>
-</h2>
-<p>《唐顿庄园》将迎来最后一季。此后，其编剧费罗斯计划利用手机应用，以多媒体的方式分10周发行连载小说《贝尔格莱维亚》，以此来检测“预定阅读”能否成为未来新趋势。                Jesse Dittmar for The New York Times                朱利安·费罗斯，《唐顿庄园》主创。                朱利安·费罗斯(Julian Fellowes)未曾涉足的文学领域已经不多了。费罗斯是英国热门的通俗历史剧《唐顿庄园》(Downton Abbey)的编剧，他写过电视剧本、舞台剧本、小说和一本童书。他还为《摇滚校园》(School of R...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

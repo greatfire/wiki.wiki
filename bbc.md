@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_myanmar_peace_talk" target="bbc-mirror">缅甸政府与少数民族武装组织开始和谈</a>
+</h2>
+<p>数百名来自缅甸军方、议会和少数民族武装团体的代表正在首都内比都举行和平谈判。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160112_vid_self_driving_car" target="bbc-mirror">视频：自动驾驶汽车未来是否能成常态？</a>
 </h2>
 <p>自动驾驶汽车未来是否能成常态？</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_china_sweden_detention" target="bbc-mirror">中国逮捕一名瑞典法律援助非政府组织义工</a>
+</h2>
+<p>瑞典大使馆证实，为“人权卫士紧急救援协会”工作的一瑞典男子在北京被逮捕。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_oil_price" target="bbc-mirror">供给大于需求 国际油价继续下跌</a>
 </h2>
@@ -45,13 +57,13 @@
 </h2>
 <p>美国电动汽车制造商特斯拉(Tesla)的拥有者伊隆•马斯克表示，苹果公司在研发具有竞争性的电动汽车已经是“公开的秘密”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/01/160112_entertainment_murdoch_hall_engagement" target="bbc-mirror">媒体大亨默多克与美国名模霍尔宣布订婚</a>
 </h2>
 <p>84岁媒体大亨默多克与59岁名模霍尔订婚；默氏将第四次娶亲，霍尔则是头回出嫁。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160112_press_review" target="bbc-mirror">英媒：卡梅伦说所有孩子都应该有“虎妈”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/01/160112_views_france_charlie-hebdo" target="bbc-mirror">来稿：哀思的巴黎，战斗的法国</a>
 </h2>
 <p>一月的巴黎，天气阴冷潮湿。气象局刚刚发布了新一轮的暴风雨预警。自11月经历的一系列恐怖袭击后，法国宣布进入三个月的紧急国家状态。在人群聚集场所持枪巡视的军警随处可见。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/01/160111_sports_messi" target="bbc-mirror">梅西第五次夺取国际足联“金球奖”</a>
-</h2>
-<p>巴萨球员梅西在“金球奖”的角逐中超过C罗和内尔马，第五次摘取了这项表彰世界最佳球员的桂冠。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_sweden_attackers_migrants" target="bbc-mirror">瑞典警方将彻查音乐节性侵案“被掩盖”</a>
-</h2>
-<p>瑞典首都斯德哥尔摩警方将对音乐节期间移民青年参与的大量性侵案件被掩盖展开内部调查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
