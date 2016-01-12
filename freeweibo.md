@@ -60,7 +60,7 @@
 </h2>
 <p>没睡的可以加V 信：lsxzs9 这里有大陆不让播的新闻和消息！</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3930238088009362" target="freeweibo-mirror">SPAM 动辄失踪，这是什么世道？[吃惊]</a>
 </h2>
@@ -73,6 +73,12 @@
 <p>SPAM 国家很脆弱，颠覆不费劲？是这个意思吗？//@易天:这姑娘是王母转世女娲再生！ //@吉四六:这么小一个姑娘。也能危害得了国家？这国也太脆弱了。<br><br>RE: 失踪数月的考拉被逮捕，涉嫌颠覆国家政权罪，不知这样花季的少女实施了哪些危害国家政权的行为<br><img src="http://ww4.sinaimg.cn/large/6edbc162gw1ezvt5verhyj20qk0qk0zk.jpg"></p>
 <p>
 	<small> ============== 9小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3930227551521445" target="freeweibo-mirror">卧槽。。要看的快点看 http://t.cn/R4Ne5Eh…</a>
+</h2>
+<p>卧槽。。要看的快点看 http://t.cn/R4Ne5Eh .</p>
+<p>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3930222749794101" target="freeweibo-mirror">//@这个冬季特别冷:如此弱女子居然能够颠覆一个政权，这政权…</a>
 </h2>
@@ -96,7 +102,7 @@
 </h2>
 <p>失踪数月的考拉被逮捕，涉嫌颠覆国家政权罪，不知这样花季的少女实施了哪些危害国家政权的行为<br><img src="http://ww4.sinaimg.cn/large/6edbc162gw1ezvt5verhyj20qk0qk0zk.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3930186301302913" target="freeweibo-mirror">SPAM 今天，90后美女考拉，被逮捕，罪名颠覆国家政权，羁…</a>
 </h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3930137462182237" target="freeweibo-mirror">【澎湃新闻】因为吹捧黄市长受到批评，韩督正在整顿沪上媒体，大…</a>
 </h2>
 <p>【澎湃新闻】因为吹捧黄市长受到批评，韩督正在整顿沪上媒体，大概是因为中央发了雷霆之怒了吧？<br><img src="http://ww3.sinaimg.cn/large/006dfZ8kgw1ezvn1ee4pyj30qo19x452.jpg"></p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3930135146967639" target="freeweibo-mirror">不要让你们做，不是不让他做！就像你们要守法，他不用一样！</a>
-</h2>
-<p>不要让你们做，不是不让他做！就像你们要守法，他不用一样！<br><br>RE: 前段时间刚刚批评完所谓“舆论审判”，中青网之流就自己开启了舆论审判的模式，说什么“快播被告人及辩护人已丢掉羞耻心”，话说这么不要脸还真是挺少见的。作为媒体当然需要自己的判断与态度，这么表态本身没啥不对，但立了“不要舆论审判”的牌坊之后再这么说，基本类似穿情趣内衣炫耀守宫砂了。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
