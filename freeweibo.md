@@ -66,7 +66,7 @@
 </h2>
 <p>//@吴顾问1970: //@远离55://@tk_1954115: 和赵家人讲理是不可能的。 //@世俗的苦行僧: //@决不做奴隶6: //@权贵治国c: //@青白湾湾: 转发微博</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3930251035764838" target="freeweibo-mirror">//@周泽律师:网上好多人在说赵家如何如何，其实考拉也是赵家…</a>
 </h2>
@@ -90,13 +90,13 @@
 </h2>
 <p>网上好多人在说赵家如何如何，其实考拉也是赵家人，本名赵威。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3930246010654430" target="freeweibo-mirror">//@灰太郎的星期天:赵家人很恐慌</a>
 </h2>
 <p>//@灰太郎的星期天:赵家人很恐慌</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3930242961515791" target="freeweibo-mirror">没睡的可以加V 信：lsxzs9 这里有大陆不让播的新闻和消…</a>
 </h2>
