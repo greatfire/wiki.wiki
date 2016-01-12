@@ -21,7 +21,7 @@
 </h2>
 <p>美联社引述美国国防部发言人库克的话说，失去联系时，这两艘船正在科威特与巴林之间的水域航行。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_taiwan_elections_aboriginal" target="bbc-mirror">台湾大选：“原住民”的声音</a>
 </h2>
