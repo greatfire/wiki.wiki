@@ -21,11 +21,17 @@
 </h2>
 <p>美国一架小飞机突降在高速公路上,造成交通堵塞。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_isbank_us_airstrike" target="bbc-mirror">盟军击毁IS银行 “数百万美元被销毁”</a>
 </h2>
 <p>以美国为首的盟军空袭击毁了“伊斯兰国”通常使用的位于伊拉克城市摩苏尔的一家银行建筑。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_germany_migrant_tighten_law" target="bbc-mirror">德国宣布修改刑法 简化移民遣返程序</a>
+</h2>
+<p>德国司法部长马斯宣布修改刑法的计划。修改后的新刑法将简化驱逐和遣返外来犯罪人士和犯罪难民申请人的程序。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -117,25 +123,19 @@
 </h2>
 <p>台亲民党总统候选人宋楚瑜说，如果蔡英文在当选后两岸政策仍然晦暗不清，不清楚解释的话，“就是神仙也救不了她。”</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_taiwan_election_james_soong_cross-strait_relations" target="bbc-mirror">宋楚瑜召开选前国际记者会 主谈两岸关系</a>
 </h2>
 <p>台湾亲民党总统候选人宋楚瑜于周二（1月12号）早上召开国际记者会，国际媒体主要关注两岸关系。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160112_china_gaming_firm_buy_gay_dating_app" target="bbc-mirror">中国游戏开发商收购全球最大同性恋社交平台</a>
 </h2>
 <p>目前尚不清楚昆仑万维是否会将Grindr的同性恋交友业务带入中国市场。昆仑万维只是表示“投资布局社交平台领域将进一步完善公司全球互联网市场战略布局”。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_china_rights_lawyers" target="bbc-mirror">中国维权律师抓捕：锋锐事务所多人涉“颠覆”被捕</a>
-</h2>
-<p>中国维权律师证实，北京锋锐律所周世锋、王全璋、李姝云、赵威被以“颠覆国家政权罪”批捕。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
