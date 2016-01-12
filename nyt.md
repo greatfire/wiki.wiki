@@ -88,6 +88,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160112/c12publiceditor/" target="nyt-mirror">走近《纽约时报》的公众编辑</a>
+</h2>
+<p>玛格丽特·沙利文是《纽约时报》的第五任公众编辑。她会定期回应读者的疑问，就新闻报道和涉及的新闻操守问题撰文，更新博客。这个职位独立于时报的报道和编辑结构之外。                                        玛格丽特·沙利文                    玛格丽特·沙利文(Margaret Sullivan)是《纽约时报》任命的第五位公众编辑。她会定期更新博客“公众编辑日志”(Public Editor’s Journal)，在周日评论(Sunday Review)板块中每月刊出两期专栏文章，就时报及其新闻报道撰文。公众编辑办公室还负责回应读者的提问和评论...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160111/c11chinarehage/" target="nyt-mirror">德国“网红”拿希特勒比毛泽东激怒中国</a>
 </h2>
 <p>在新浪微博上人气颇高的德国人雷克发视频说毛泽东是“中国的希特勒”，激怒中国人。中国媒体展开口诛笔伐，有专家说，雷克虽然在德国，但依然触犯了中国法律。                Sim Chi Yin for The New York Times                沈阳的毛泽东像。克里斯托夫·雷克在YouTube上的视频中将毛泽东比成希特勒一事，引发了可能会按照中国的法律惩罚他的警告。                北京——德国作家、网络“段子手”克里斯托夫·雷克(Christoph Rehage)去年7月在微博上开玩笑说，共产党标兵雷锋和女将花木兰可以生个很棒的宝宝，一些人做出...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160112/t12fellowes/" target="nyt-mirror">唐顿庄园作者用手机应用发行新作</a>
 </h2>
 <p>《唐顿庄园》将迎来最后一季。此后，其编剧费罗斯计划利用手机应用，以多媒体的方式分10周发行连载小说《贝尔格莱维亚》，以此来检测“预定阅读”能否成为未来新趋势。                Jesse Dittmar for The New York Times                朱利安·费罗斯，《唐顿庄园》主创。                朱利安·费罗斯(Julian Fellowes)未曾涉足的文学领域已经不多了。费罗斯是英国热门的通俗历史剧《唐顿庄园》(Downton Abbey)的编剧，他写过电视剧本、舞台剧本、小说和一本童书。他还为《摇滚校园》(School of R...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160112/cc12stocks-responses/" target="nyt-mirror">读者讲述中国股市的故事</a>
-</h2>
-<p>中国股市2016年“开门黑”，交易首周，A股蒸发约8万亿元，备受争议的熔断机制四天中两度触发，被证监会草草叫停。中文网读者在这里分享了他们的投资经历和感受。                Ng Han Guan/Associated Press                北京一家证券公司停止交易后，投资者聚集在已经停止显示股价的屏幕附近。                对于中国投资人来说，2016年有一个凄凉的开局。新年第一个交易日，股市暴跌，首次触发了新设立的熔断机制。仅隔两天，受人民币贬值的影响，大盘再次跳水，A股两次熔断，直至停盘，全天交易仅15分钟，史无前例。1月7日晚，证监会连夜...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
