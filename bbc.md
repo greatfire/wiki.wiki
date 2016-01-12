@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160112_china_wanda_us_lengendary" target="bbc-mirror">万达斥资35亿美元并购美国传奇娱乐</a>
+</h2>
+<p>万达集团宣布以35亿美元并购曾经出品《侏罗纪世界》的美国好莱坞电影制作公司“传奇娱乐”多数股权。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_china_corruption_lidongsheng_sentence" target="bbc-mirror">中国公安部原副部长李东生一审获刑15年</a>
 </h2>
 <p>“央视新闻”报道称，天津市第二中级人民法院当天对原中国公安部副部长李东生受贿案作出一审判决。李东生被判有期徒刑15年，没收个人财产100万元。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>一月的巴黎，天气阴冷潮湿。气象局刚刚发布了新一轮的暴风雨预警。自11月经历的一系列恐怖袭击后，法国宣布进入三个月的紧急国家状态。在人群聚集场所持枪巡视的军警随处可见。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/01/160111_sports_messi" target="bbc-mirror">梅西第五次夺取国际足联“金球奖”</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>菲律宾官员表示，菲美两国外长和国防部长将在华盛顿讨论中国在南海完成人工岛礁工程所引起新的安全担忧。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_china_military_reform" target="bbc-mirror">中国军队改革 四总部改组为15职能部门</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160111_fooc_delhi_cars_control" target="bbc-mirror">记者来鸿：德里限号—堵车见好雾霾更重？</a>
 </h2>
 <p>雾霾大户德里实施单双号限行两周。记者注意到，路上清静了，但喘气还是难。看来，治霾没有魔术棒，当局尚需动些真格的。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160111_vid_taiwan_election_espionage_row" target="bbc-mirror">视频：被说成是“共谍”的台湾立委候选人</a>
-</h2>
-<p>这次台湾总统与立法委员选举，目前执政的国民党选情极为不看好，但是在高雄的左营楠梓选区，国民党征召了曾被马英九政府说成是“共谍”的张显耀。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

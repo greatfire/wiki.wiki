@@ -32,55 +32,55 @@
 </h2>
 <p>全世界关注巴西世界杯，但一群“准国家”的足球队也没闲着，从库尔德斯坦、直布罗陀到南奥塞梯，他们在瑞典碰头，举办“独立足球联盟世界杯”。不被承认照样乐在其中。                Manfredi Pantanella & Lavinia Parlamenti                                                    Manfredi Pantanella & Lavinia Parlamenti                    在厄斯特松德，充满团队自豪感的库尔德球员。                                 ...</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/lens/20140729/c29lens-china/" target="nyt-mirror">华裔女记者放弃优渥生活拍摄中国</a>
 </h2>
 <p>沈绮颖放弃了新加坡《海峡时报》待遇优厚的工作，毅然做一名选择用镜头记录中国社会的摄影师。寻根广东的沈绮颖知道，她曾在此为革命献身的祖父一定会支持她的决定。                Sim Chi Yin/VII                                                    Sim Chi Yin/VII                    曼德勒山上的僧侣。僧侣在这个佛教国家很受尊崇，在2007年他们曾领导大规模抗议活动，最终导致政府镇压，大批缅甸活动人士流亡到泰国。                                        ...</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/lens/20141104/c04lens-widows/" target="nyt-mirror">叙利亚“自由战士”的遗孀</a>
 </h2>
 <p>叙利亚自由军战士在抗击阿萨德的炮火中牺牲，他们的妻小逃往约旦寻求庇护。她们的丈夫没有被当作英雄；陪伴她们的是贫穷与当地人的嫌弃，以及不可测的未来。                Tanya Habjouqa                                                    Tanya Habjouqa                    一对姐妹在“烈士遗孀”楼的客厅里摆姿势拍照。她们年纪还小，可以上学，而且还可以外出。等她们再大一些，很可能每天就要在公寓里待着，还有可能被迫早婚。                                      ...</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150316/c16trash-lens/" target="nyt-mirror">回收场一瞥：北京的碎片在此重生</a>
 </h2>
 <p>摄影师沈琦颖拍摄了一组京郊垃圾回收场照片。外来务工者在这里靠废品回收挣扎求存。等待重生的废品也记述着北京人生活的变化。                Sim Chi Yin for The New York Times                                当《纽约时报》请驻北京摄影师沈琦颖(Sim Chi Yin)拍摄一个关于“开始”的故事时，她开始考虑从这座城市的郊区入手——她过去一年一直在市郊采风，作为她的一个持续进行的关于中国城市化的作品的一部分。这周，我们正在庆祝《纽约时报》开通首个Instagram账号@nytimes，首批内容为七位世界各地的摄影师拍摄的以...</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/lens/20150421/c21lens-pulitzer/" target="nyt-mirror">记录埃博拉，普利策获奖作品背后的故事</a>
 </h2>
 <p>周一，自由摄影师贝雷胡拉克为《纽约时报》拍摄的西非埃博拉疫情的作品赢得了今年普利策奖的专题摄影奖。该项目拍摄历时四个月，展现了疫情肆虐之下的人性故事。                Daniel Berehulak for The New York Times                                                    Ruth Fremson/The New York Times                    《纽约时报》员工祝贺丹尼尔·贝拉胡拉克（中）获得普利策专题摄影奖。时报获得了三项普利策奖。                    周一...</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20150611/t11lens-northkorea/" target="nyt-mirror">为世界打开一扇观察朝鲜的窗口</a>
 </h2>
 <p>摄影师古登菲尔德从他在朝鲜所住的酒店窗口，向世界直播这个神秘国度的点滴真实场景。很多人借此看到了一个难以置信的朝鲜，看到朝鲜人坐公交车上班都令他们吃惊。                Photograph Courtesy of David Guttenfelder                古登菲尔德在朝鲜报道。                                    David Guttenfelder for The New York Times                    平壤街头的交警。                    作为为数不多的深入朝鲜境内游历...</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150625/c25lens-miner/" target="nyt-mirror">一个中国矽肺患者的真爱故事</a>
 </h2>
 <p>摄影师沈绮颖的镜头，记录了何全贵在金矿打工患上矽肺病之后的痛苦与绝望，但也记录了何全贵夫妻二人10年来相濡以沫的爱情，和他终于决心活下去的勇气。                Sim Chi Yin/VII                                                    Sim Chi Yin/VII                    何全贵是尘肺病晚期患者，曾在非法小金矿当过多年矿工。四个月前，他的双肺接受了手术。图为何全贵和妻子米世秀在自己家中。                                        Sim Chi Yin/...</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20150924/t24lens-identity/" target="nyt-mirror">用镜头寻找身份认同的新加坡摄影师</a>
 </h2>
 <p>一份收录新锐新加坡摄影师作品的独立杂志，为我们提供了观察这个国家的内在视角。摄影师们用镜头寻找家族之“根”、记录新加坡的社会变迁、探索自身和国家的身份认同。                Sim Chi Yin/Vii                                                    Sim Chi Yin/Vii                    暮色时分，摄影师沈绮颖的亲戚陆莲珍（音译）拿着大堆衣服去洗。家族中的年轻成员大都离开祖屋，在附近建立自己更加现代化，更加舒适的新家，或者搬迁到最近的城市，梅州。                        ...</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150730/c30lens-mental/" target="nyt-mirror">摄影师镜头中的中国精神病患者家庭</a>
 </h2>
 <p>中国摄影师刘禹扬因记录中国精神病患者家庭的生活，获得了伊恩·派瑞摄影奖学金。他希望通过自己的作品，甚至考虑发起中国版冰桶挑战，来引发社会对精神病患者的关注。                Yuyang Liu                                                    Yuyang Liu                    中国茂名，5岁的小灵想要去拉她的妈妈刘同英（音）。                                        Yuyang Liu                    中国肇庆，苏家贵（音）在采一些野生草药...</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160112/c12db-chemchina/" target="nyt-mirror">中国化工9.25亿欧元购德企，创对德投资纪录</a>
 </h2>
