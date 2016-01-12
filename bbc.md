@@ -123,7 +123,7 @@
 </h2>
 <p>万达集团宣布以35亿美元并购曾经出品《侏罗纪世界》的美国好莱坞电影制作公司“传奇娱乐”多数股权。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_china_corruption_lidongsheng_sentence" target="bbc-mirror">中国公安部原副部长李东生一审获刑15年</a>
 </h2>
