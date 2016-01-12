@@ -57,7 +57,7 @@
 </h2>
 <p>前南非运动员“刀锋战士”皮斯托瑞斯正寻求上诉，以推翻此前法院对他杀害女友史蒂恩卡姆帕做出的谋杀罪判决。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_ana_germany_cologne_attacks" target="bbc-mirror">分析：科隆大规模性侵案震动德国和欧洲</a>
 </h2>
