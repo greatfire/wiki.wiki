@@ -100,6 +100,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160111/c11chinarehage/" target="nyt-mirror">德国“自干五”拿希特勒比毛泽东激怒中国</a>
+</h2>
+<p>在新浪微博上人气颇高的德国人雷克发视频说毛泽东是“中国的希特勒”，激怒中国人。中国媒体展开口诛笔伐，有专家说，雷克虽然在德国，但依然触犯了中国法律。                Sim Chi Yin for The New York Times                沈阳的毛泽东像。克里斯托夫·雷克在YouTube上的视频中将毛泽东比成希特勒一事，引发了可能会按照中国的法律惩罚他的警告。                北京——德国作家、网络“段子手”克里斯托夫·雷克(Christoph Rehage)去年7月在微博上开玩笑说，共产党标兵雷锋和女将花木兰可以生个很棒的宝宝，一些人做出...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160112/c12db-bowiebonds/" target="nyt-mirror">大卫·鲍伊如何改变了华尔街</a>
 </h2>
 <p>90年代末，他把大量录音和版权打包为5500万美元的抵押，卖给美国保险公司。“鲍伊债券”是基于知识产权的资产担保证券交易的先驱之一，众多名人随后纷纷效仿。                Heiko Junge/European Pressphoto Agency                                大卫·鲍伊(David Bowie)以擅于重塑自我著称。但他对华尔街亦有所启迪。华尔街为了赚钱花样百出，广告牌租金收入、手机塔租赁费、文学或电影资料库藏都成为他们的工具。1997年，鲍伊把他现成的近300项录音和版权打包为一个5500万美元的抵押，卖给美国保诚保险公司(Pr...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20160111/t11golden-globes-red-carpet/" target="nyt-mirror">2016年金球奖红毯秀：星光闪耀</a>
 </h2>
 <p>第73届金球奖在美国当地时间周日于洛杉矶比佛利山庄希尔顿酒店拉开帷幕。明星各自盛装出席，在红毯上展现风姿。时报图集捕捉了最新的现场盛况，和读者一起分享。                Monica Almeida/The New York Times                詹妮弗·劳伦斯、艾米·亚当斯、凯特·温丝莱特                2016年第一场盛大颁奖礼如约而至，众星云集金球奖红毯。相关文章:纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160111/c11db-currencies/" target="nyt-mirror">人民币贬值潜在连锁反应令人担忧</a>
-</h2>
-<p>受人民币贬值的冲击，韩国、新加坡、台湾等经济体可能通过降低汇率刺激出口，而这可能会加剧全球贸易的波动。最后一道防线可能是中东地区的挂钩货币。                Edgar Su/Reuters                新加坡的一个集装箱码头。亚洲的货币战争，可能会使业界本就存在的对全球经济在今明两年发展形势的担忧进一步加剧。                                    Ng Han Guan/Associated Press                    北京一个展示新一百元人民币钞票新安全特性的一个装置。中国将人民币进一步贬值，使投资者担忧...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
