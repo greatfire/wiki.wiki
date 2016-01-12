@@ -33,7 +33,7 @@
 </h2>
 <p>爆炸发生后，救护车紧急赶往现场，警察已经将这一地区封锁。 一些报道说，这起事件可能是自杀式爆炸而起。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_germany_austria_migrants_sent_back" target="bbc-mirror">德国加大将移民送回奥地利的力度</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>目前尚不清楚昆仑万维是否会将Grindr的同性恋交友业务带入中国市场。昆仑万维只是表示“投资布局社交平台领域将进一步完善公司全球互联网市场战略布局”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_china_rights_lawyers" target="bbc-mirror">中国维权律师抓捕：锋锐事务所多人涉“颠覆”被捕</a>
 </h2>
