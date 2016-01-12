@@ -23,6 +23,18 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/01/160112_entertainment_murdoch_hall_engagement" target="bbc-mirror">媒体大亨默多克与美国名模霍尔宣布订婚</a>
+</h2>
+<p>84岁媒体大亨默多克与59岁名模霍尔订婚；默氏将第四次娶亲，霍尔则是头回出嫁。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160112_press_review" target="bbc-mirror">英媒：卡梅伦说所有孩子都应该有“虎妈”</a>
+</h2>
+<p>英国媒体周二（1月12日）关注中国动荡的金融市场、中日东海主权纠纷以及“虎妈”的必要性。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160112_coc_china_corruption_setence" target="bbc-mirror">大家谈中国：贪官的15 年刑期换来唏嘘而已</a>
 </h2>
 <p>贪官终究是没有好下场的，这只是就那些已经东窗事发之人来说。对于还游走在法律边缘的领导干部应吸取前车之鉴不要后车之覆。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_philippines_us_sea" target="bbc-mirror">菲律宾要求美国继续派舰机到南海巡航</a>
 </h2>
 <p>菲律宾官员表示，菲美两国外长和国防部长将在华盛顿讨论中国在南海完成人工岛礁工程所引起新的安全担忧。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_china_military_reform" target="bbc-mirror">中国军队改革 四总部改组为15职能部门</a>
-</h2>
-<p>中国军方宣布，四总部改组为15职能部门，其中总参谋部改组为军委联合参谋部最受关注。官媒称此举是中国强军之路迈出的关键一步。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_michelin_curse" target="bbc-mirror">特写：香港米其林餐厅的“诅咒”</a>
-</h2>
-<p>在香港这个寸土寸金的地方，一旦获得了米其林的认可，房东就开始上调租金，甚至成倍的往上翻，让一些餐厅主人苦不堪言。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
