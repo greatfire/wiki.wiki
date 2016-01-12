@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_germany_austria_migrants_sent_back" target="bbc-mirror">德国加大将移民送回奥地利的力度</a>
+</h2>
+<p>奥地利警方说：“每天从德国被送回的移民人数从12月份的60人左右，上升至200人。”</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160112_fooc_cologne_attacks" target="bbc-mirror">记者来鸿：科隆性侵案后德国人惊魂未定</a>
 </h2>
 <p>跨年夜，辞旧迎新的美好时光，却成了许多科隆女性不堪回首的噩梦。大规模性侵案依然令德国人和新移民惊悸不安。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160111_vid_taiwan_election_economy" target="bbc-mirror">视频：台湾大选背后的经济议题</a>
 </h2>
 <p>台湾总统与立法委员大选临近，BBC驻台北记者萧蔼君探讨两岸经贸议题对这次选举的影响。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160111_press_review" target="bbc-mirror">英媒：香港抗议书商失踪 维权律师妻子寻夫</a>
-</h2>
-<p>英国报纸关注周末香港数千人为五名失踪的书商和书店职员举行的示威游行，以及中国维权律师李和平的下落，还有机器人小伙伴。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
