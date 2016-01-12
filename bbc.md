@@ -75,7 +75,7 @@
 </h2>
 <p>来自阿富汗、巴基斯坦、中国和美国的高级官员正在举行会谈，试图为阿富汗与塔利班间的和平建立一个路线图。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160111_vid_taiwan_election_economy" target="bbc-mirror">视频：台湾大选背后的经济议题</a>
 </h2>

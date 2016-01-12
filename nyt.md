@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160112/c12db-chemchina/" target="nyt-mirror">中国化工9.25亿欧元购德企，创对德投资纪录</a>
+</h2>
+<p>被收购的克劳斯玛菲集团是德国塑料和橡胶加工机械制造商，隶属于加拿大Onex公司。作为中国最大的化工企业之一，中化自去年收购倍耐力26%股权后，开启收购狂潮。                    Eric Piermont/Agence France-Presse — Getty Images                    2010年，中化董事长任建新                    香港——中国化工集团公司周一宣布，将出资约10亿美元，收购德国塑料和橡胶加工机械制造商克劳斯玛菲集团(KraussMaffei Group)。中国化工集团公司是一家国有企业，简称中化。该公司与国新国...</p>
+<p>
+	<small> ============== 3分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160111/c11chinarehage/" target="nyt-mirror">德国“网红”拿希特勒比毛泽东激怒中国</a>
 </h2>
 <p>在新浪微博上人气颇高的德国人雷克发视频说毛泽东是“中国的希特勒”，激怒中国人。中国媒体展开口诛笔伐，有专家说，雷克虽然在德国，但依然触犯了中国法律。                Sim Chi Yin for The New York Times                沈阳的毛泽东像。克里斯托夫·雷克在YouTube上的视频中将毛泽东比成希特勒一事，引发了可能会按照中国的法律惩罚他的警告。                北京——德国作家、网络“段子手”克里斯托夫·雷克(Christoph Rehage)去年7月在微博上开玩笑说，共产党标兵雷锋和女将花木兰可以生个很棒的宝宝，一些人做出...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160111/c11rollingstone/" target="nyt-mirror">丛林中的贩毒史：墨西哥毒枭落网前访谈曝光</a>
 </h2>
 <p>去年夏天成功越狱后，古兹曼准备拍一部自传电影。他还在丛林中接受《滚石》杂志的专访。访谈文字披露了他的越狱细节。古兹曼说，除了贩毒，他别无选择。                Rolling Stone                为证实采访的真实性，演员西恩·潘（左）与毒枭乔奎因·古兹曼·洛埃拉合影。                                    Mario Guzman/European Pressphoto Agency                    毒枭乔奎因·古兹曼·洛埃拉逃离墨西哥一所监狱时使用的地道入口。                      ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160111/c11chinatech/" target="nyt-mirror">中国筹建2000亿元基金，旨在扶植中小电子企业</a>
-</h2>
-<p>资金将由工信部管理的行业组织和平安银行建立，旨在扶植面临资金断流的传统中小电子企业，同时缓解产能过剩。在市场波动之际，此举被认为意在刺激科技行业。                Gregor Fischer/European Pressphoto Agency                华为首席执行官余承东在介绍新款智能手机。尽管受到关注的是大型的设备和互联网公司，但中国也有大量较小的市场主体。                香港——中国一家科技监管机构周五表示，将与一家银行合作设立一个2000亿元人民币的基金，以支持该国庞大的电子器件供应链。成立新基金突显出了中国增强科技实力的雄心，也标...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
