@@ -63,13 +63,13 @@
 </h2>
 <p>德国科隆发生大规模性侵事件，震动了德国和欧洲。此事不仅将深刻影响德国社会，也同时给德国难民政策带来严峻挑战。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_philippines_us_sea" target="bbc-mirror">菲律宾要求美国继续派舰机到南海巡航</a>
 </h2>
 <p>菲律宾官员表示，菲美两国外长和国防部长将在华盛顿讨论中国在南海完成人工岛礁工程所引起新的安全担忧。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_china_military_reform" target="bbc-mirror">中国军队改革 四总部改组为15职能部门</a>
 </h2>
