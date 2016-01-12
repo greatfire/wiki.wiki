@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_japan_china_island" target="bbc-mirror">日本将派军舰驱赶钓鱼岛巡航中方船只</a>
+</h2>
+<p>据日本媒体报道，日本海上保安厅实行新的应对方法，应对配备机关炮的中国海警船驶入尖阁诸岛（中国称钓鱼岛）12海里范围内巡航。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160112_video_beijing_residents_taiwan_elections" target="bbc-mirror">视频：北京市民怎么看台湾大选？</a>
 </h2>
 <p>台湾总统和议会选举周六举行。北京市民又是如何看这次选举的呢？</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_taiwan_election_james_soong_cross-strait_relations" target="bbc-mirror">宋楚瑜：若当选总统将继续与中国对话</a>
 </h2>
 <p>台亲民党总统候选人宋楚瑜说，如果蔡英文在当选后两岸政策仍然晦暗不清，不清楚解释的话，“就是神仙也救不了她。”</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_taiwan_election_james_soong_cross-strait_relations" target="bbc-mirror">宋楚瑜召开选前国际记者会 主谈两岸关系</a>
-</h2>
-<p>台湾亲民党总统候选人宋楚瑜于周二（1月12号）早上召开国际记者会，国际媒体主要关注两岸关系。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
