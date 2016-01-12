@@ -38,7 +38,7 @@
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hc6p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊斯坦布尔恐袭 至少8名德国人丧命</a>
 </h2>
@@ -196,7 +196,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hbzv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北威州长：遣送部分犯罪难民可能性很小</a>
 </h2>
@@ -670,7 +670,7 @@ rechts
 土耳其政府和安全机构将召开紧急安全会议。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HbmX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">普京继续力挺阿萨德</a>
 </h2>

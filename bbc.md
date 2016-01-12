@@ -27,7 +27,7 @@
 </h2>
 <p>菲律宾最高法院裁定，菲美“加强国防合作协议”符合宪法，这意味着协议的法律障碍已经排除，即日起即可生效。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_japan_china_island" target="bbc-mirror">日本将派军舰驱赶钓鱼岛巡航中方船只</a>
 </h2>
@@ -131,9 +131,9 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_germany_austria_migrants_sent_back" target="bbc-mirror">德国加大将移民送回奥地利的力度</a>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_explosion_turkey" target="bbc-mirror">土耳其：伊斯坦布尔遭自杀炸弹10死15伤</a>
 </h2>
-<p>奥地利警方说：“每天从德国被送回的移民人数从12月份的60人左右，上升至200人。”</p>
+<p>土耳其伊斯坦布尔市遭自杀式爆炸袭击，造成10人死亡，15人受伤，大多数为德国游客。德国总理默克尔表示，恐怖分子是全人类的敌人。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
