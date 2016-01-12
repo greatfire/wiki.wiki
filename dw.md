@@ -17,6 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HcC5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">NGO成员在华被捕 瑞典人被控“危害国家安全”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据法新社援引总部在美国的人权组织"人权卫士紧急救援协会"（Chinese Urgent Action Working Group）周二（1月12日）发布的消息，为该组织工作的瑞典人彼得·贝肯利奇（Peter Beckenridg）1月4日在北京机场被拘捕。他受到"危害国家安全"的指控。</p>
+<p>
+另据路透社报道，一名知情人士周二证实了这一消息。根据"人权卫士紧急救援协会"网页介绍，该组织由律师、学者和政治界专业人士组成，与活动人士一同为"危难中的人权卫士"提供帮助。</p>
+<p>
+据BBC中文网报道，该组织此前曾经向联合国呈交了一份人权报告，具体例举了中国当局"恫吓、监视、软禁、人身攻击、绑架和任意拘留"的事例，贝克里奇被报告列为在华联络人之一。</p>
+<p>
+瑞典外交部证实，现年35岁的贝肯里奇在中国被逮捕。瑞典驻北京使馆一名官员称，该机构正在同中国有关部门联络，希望能会见贝肯里奇，但没有透露更多细节。</p>
+<p>
+去年以来，中国当局加强了对维权律师的打压。有分析人士指出，致力于推进司法改革的非政府组织也成为整肃的目标。此外中国正在制定《境外非政府组织管理法》，规定所有境外组织都将直接受到安全部门的管控。</p>
+<p>
+据路透社报道，过去几年中国已经拘捕了多名外籍人士，其中有人被指控试图获取被认为是敏感的信息。去年，两名日本人被指控涉嫌间谍行为被捕，2014年一对加拿大夫妇在中朝边界因涉嫌"窃取国家机密"被拘捕。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hc6p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊斯坦布尔恐袭 至少8名德国人丧命</a>
 </h2>
 <p>
@@ -140,7 +163,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hc1n?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：无需惧怕中国</a>
 </h2>
@@ -203,7 +226,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HbyZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">王健林再出手 万达买下好莱坞“传奇”</a>
 </h2>
@@ -686,7 +709,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hbku?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲律宾最高法院裁定菲美军事协议合宪</a>
 </h2>
@@ -794,35 +817,6 @@ rechts
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hbh0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">至少7名维权律师被中国当局正式逮捕</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据北京峰锐律师事务所律师刘晓原在社交媒体上公布的消息，该律师事务所创办人周世峰、24岁的实习律师李殊云已被正式逮捕，罪名是涉嫌"颠覆国家政权"。该罪最高可判无期徒刑。</p>
-<p>
-锋锐律师事务所王全章的姊妹在网上透露，王全章也被以涉嫌"颠覆国家政权"正式逮捕。此外，律师助理赵威、律师谢阳、谢燕益、隋牧青等4人被以涉嫌"煽动颠覆国家主权罪"正式逮捕。该罪最高可判15年监禁。赵威的母亲向法新社表示，她感到非常难过。</p>
-<p>
-据刘晓原律师等人透露，周世锋、李姝云、赵威现被羁押在天津市第一看守所。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18972806/15746566" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,15746566_404,00.jpg" alt="Liu Xiaoyuan" title="京峰锐律师事务所律师刘晓原"></a>
-<p>京峰锐律师事务所律师刘晓原</p>
-</div> 
-<p>
-<strong>维权律师受到史无前例的打压</strong></p>
-<p>
-北京锋锐律师事务所主任周世峰生于1964年，是知名维权律师，曾荣获"北京优秀律师称号"，代理过三鹿毒奶粉案，老作家铁流被控"非法经营罪"案、德国《时代周报》驻京记者助理张淼被控"寻衅滋事罪"案及北京维权公民叶洪霞被控"寻衅滋事罪"案等。2015年，他曾公开表示欲出资800万人民币建立"中国律师维权基金"，向全国各地受迫害律师家属提供资助。</p>
-<p>
-2015年七月九号凌晨开始，中国政府在各地抓捕、约谈、控制了200多名维权律师和公民社会活动人士。北京锋锐律师事务所首当其冲，被官媒新华社称为"重大犯罪团伙"。中国媒体在报道中还称被拘律师为了自我炒作而散布谣言、在庭外组织抗议活动等。大抓捕事件引起国际社会强烈关注。华盛顿方面、德国政府人权专员等都对中国当局予以谴责。来自香港、台湾和世界各地的100多个民间团体曾联合发起行动，呼吁各界持续关注"709"大抓捕事件的受害者。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
