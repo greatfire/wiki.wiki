@@ -42,11 +42,17 @@
 </h2>
 <p>//@张鸣:一下子出了这么多颠覆国家的人，听起来真的吓一跳。<br><br>RE: 转自劉曉原：今天，锋锐所主任周世锋亲属收到逮捕通知书，周世锋因涉嫌颠覆国家政权罪，1月8日被天津市公安局逮捕，羁押在天津市第一看守所。<br><img src="http://ww4.sinaimg.cn/large/489ab6b0jw1ezwhx0hxjfj20g40933z2.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3930405273510143" target="freeweibo-mirror">转自劉曉原：今天，锋锐所主任周世锋亲属收到逮捕通知书，周世锋…</a>
 </h2>
 <p>转自劉曉原：今天，锋锐所主任周世锋亲属收到逮捕通知书，周世锋因涉嫌颠覆国家政权罪，1月8日被天津市公安局逮捕，羁押在天津市第一看守所。<br><img src="http://ww4.sinaimg.cn/large/489ab6b0jw1ezwhx0hxjfj20g40933z2.jpg"></p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3930399891711120" target="freeweibo-mirror">不是共和吗？干嘛非要你死我活！</a>
+</h2>
+<p>不是共和吗？干嘛非要你死我活！</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3930246010654430" target="freeweibo-mirror">//@灰太郎的星期天:赵家人很恐慌</a>
 </h2>
 <p>//@灰太郎的星期天:赵家人很恐慌</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3930242961515791" target="freeweibo-mirror">没睡的可以加V 信：lsxzs9 这里有大陆不让播的新闻和消…</a>
-</h2>
-<p>没睡的可以加V 信：lsxzs9 这里有大陆不让播的新闻和消息！</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
