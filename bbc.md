@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_china_rights_lawyers" target="bbc-mirror">中国维权律师抓捕：锋锐事务所多人涉“颠覆”被捕</a>
+</h2>
+<p>中国维权律师证实，北京锋锐律所周世锋、王全璋、李姝云、赵威被以“颠覆国家政权罪”批捕。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160112_china_wanda_us_lengendary" target="bbc-mirror">万达斥资35亿美元并购美国传奇娱乐</a>
 </h2>
 <p>万达集团宣布以35亿美元并购曾经出品《侏罗纪世界》的美国好莱坞电影制作公司“传奇娱乐”多数股权。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>“央视新闻”报道称，天津市第二中级人民法院当天对原中国公安部副部长李东生受贿案作出一审判决。李东生被判有期徒刑15年，没收个人财产100万元。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/01/160112_views_france_charlie-hebdo" target="bbc-mirror">来稿：哀思的巴黎，战斗的法国</a>
 </h2>
@@ -45,13 +51,13 @@
 </h2>
 <p>瑞典首都斯德哥尔摩警方将对音乐节期间移民青年参与的大量性侵案件被掩盖展开内部调查。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_china_family_planning" target="bbc-mirror">中国9000万对夫妇可生二孩 半数年过40</a>
 </h2>
 <p>中国官员表示，根据计算，全国符合全面二孩政策的夫妇约有9000万对，高龄孕妇潜在人数多，发生并发症的风险随之增加。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_safrica_pistorius_appeal" target="bbc-mirror">南非“刀锋战士”不服谋杀判决上诉</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160111_coc_tv_politics_show" target="bbc-mirror">大家谈中国：电视问政作秀？不如政府服务公开</a>
 </h2>
 <p>一些地方为了加强政府、公众的理解互动，纷纷采用电视问政、网络问政等新手段，颇受欢迎。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160111_fooc_delhi_cars_control" target="bbc-mirror">记者来鸿：德里限号—堵车见好雾霾更重？</a>
-</h2>
-<p>雾霾大户德里实施单双号限行两周。记者注意到，路上清静了，但喘气还是难。看来，治霾没有魔术棒，当局尚需动些真格的。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
