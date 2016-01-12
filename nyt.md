@@ -68,19 +68,19 @@
 </h2>
 <p>摄影师沈绮颖的镜头，记录了何全贵在金矿打工患上矽肺病之后的痛苦与绝望，但也记录了何全贵夫妻二人10年来相濡以沫的爱情，和他终于决心活下去的勇气。                Sim Chi Yin/VII                                                    Sim Chi Yin/VII                    何全贵是尘肺病晚期患者，曾在非法小金矿当过多年矿工。四个月前，他的双肺接受了手术。图为何全贵和妻子米世秀在自己家中。                                        Sim Chi Yin/...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20150924/t24lens-identity/" target="nyt-mirror">用镜头寻找身份认同的新加坡摄影师</a>
 </h2>
 <p>一份收录新锐新加坡摄影师作品的独立杂志，为我们提供了观察这个国家的内在视角。摄影师们用镜头寻找家族之“根”、记录新加坡的社会变迁、探索自身和国家的身份认同。                Sim Chi Yin/Vii                                                    Sim Chi Yin/Vii                    暮色时分，摄影师沈绮颖的亲戚陆莲珍（音译）拿着大堆衣服去洗。家族中的年轻成员大都离开祖屋，在附近建立自己更加现代化，更加舒适的新家，或者搬迁到最近的城市，梅州。                        ...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150730/c30lens-mental/" target="nyt-mirror">摄影师镜头中的中国精神病患者家庭</a>
 </h2>
 <p>中国摄影师刘禹扬因记录中国精神病患者家庭的生活，获得了伊恩·派瑞摄影奖学金。他希望通过自己的作品，甚至考虑发起中国版冰桶挑战，来引发社会对精神病患者的关注。                Yuyang Liu                                                    Yuyang Liu                    中国茂名，5岁的小灵想要去拉她的妈妈刘同英（音）。                                        Yuyang Liu                    中国肇庆，苏家贵（音）在采一些野生草药...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160112/c12db-chemchina/" target="nyt-mirror">中国化工9.25亿欧元购德企，创对德投资纪录</a>
 </h2>
@@ -98,7 +98,13 @@
 </h2>
 <p>200多年前，锡伯族人奉满清王朝之命远赴新疆。如今，大约3万锡伯族后裔艰难地延续着一个濒临消亡的语言。本族的老人担心，能破译满文的锡伯人会越来越少。                Adam Dean for The New York Times                10月，锡伯族农民在察布查尔县附近的棉田里。                                    Adam Dean for The New York Times                    十月，在察布查尔县小学上学的孩子们。在此上学的汉族、哈萨克族、锡伯族和维吾尔族孩子们需要学习锡伯族语言。...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160112/cc12stocks-responses/" target="nyt-mirror">读者讲述中国股市的故事</a>
+</h2>
+<p>中国股市2016年“开门黑”，交易首周，A股蒸发约8万亿元，备受争议的熔断机制四天中两度触发，被证监会草草叫停。中文网读者在这里分享了他们的投资经历和感受。                Ng Han Guan/Associated Press                北京一家证券公司停止交易后，投资者聚集在已经停止显示股价的屏幕附近。                对于中国投资人来说，2016年有一个凄凉的开局。新年第一个交易日，股市暴跌，首次触发了新设立的熔断机制。仅隔两天，受人民币贬值的影响，大盘再次跳水，A股两次熔断，直至停盘，全天交易仅15分钟，史无前例。1月7日晚，证监会连夜...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160112/c12korea/" target="nyt-mirror">朝鲜宣称关押一名美国公民，指其从事间谍活动</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160112/c12db-bowiebonds/" target="nyt-mirror">大卫·鲍伊如何改变了华尔街</a>
 </h2>
 <p>90年代末，他把大量录音和版权打包为5500万美元的抵押，卖给美国保险公司。“鲍伊债券”是基于知识产权的资产担保证券交易的先驱之一，众多名人随后纷纷效仿。                Heiko Junge/European Pressphoto Agency                                大卫·鲍伊(David Bowie)以擅于重塑自我著称。但他对华尔街亦有所启迪。华尔街为了赚钱花样百出，广告牌租金收入、手机塔租赁费、文学或电影资料库藏都成为他们的工具。1997年，鲍伊把他现成的近300项录音和版权打包为一个5500万美元的抵押，卖给美国保诚保险公司(Pr...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160111/c11korea/" target="nyt-mirror">美国派B-52轰炸机飞越韩国，威慑朝鲜</a>
-</h2>
-<p>作为对朝鲜核试验的回应，美军从关岛基地派出一架可进行核打击的B-52轰炸机飞抵韩国，与韩军方共同训练后返回。美方称这展现了其对盟友及本土防卫的承诺。                Ahnn Young-Joon/Associated Press                周日，美国空军一架B-52轰炸机飞越韩国乌山空军基地。                韩国首尔——在朝鲜进行第四次核试验之后，周日，美国派遣一架可进行核打击的B-52远程轰炸机在韩国上空飞过，以此炫示武力。韩美两国军方都宣布，这架轰炸机周日从美国的关岛空军基地起飞，抵达位于韩国首都首尔以南的乌山空军基地(Osan Air ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
