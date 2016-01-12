@@ -57,7 +57,7 @@
 </h2>
 <p>中国官员表示，根据计算，全国符合全面二孩政策的夫妇约有9000万对，高龄孕妇潜在人数多，发生并发症的风险随之增加。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_safrica_pistorius_appeal" target="bbc-mirror">南非“刀锋战士”不服谋杀判决上诉</a>
 </h2>
