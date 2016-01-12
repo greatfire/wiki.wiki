@@ -21,13 +21,13 @@
 </h2>
 <p>“央视新闻”报道称，天津市第二中级人民法院当天对原中国公安部副部长李东生受贿案作出一审判决。李东生被判有期徒刑15年，没收个人财产100万元。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/01/160112_views_france_charlie-hebdo" target="bbc-mirror">来稿：哀思的巴黎，战斗的法国</a>
 </h2>
 <p>一月的巴黎，天气阴冷潮湿。气象局刚刚发布了新一轮的暴风雨预警。自11月经历的一系列恐怖袭击后，法国宣布进入三个月的紧急国家状态。在人群聚集场所持枪巡视的军警随处可见。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/01/160111_sports_messi" target="bbc-mirror">梅西第五次夺取国际足联“金球奖”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>菲律宾官员表示，菲美两国外长和国防部长将在华盛顿讨论中国在南海完成人工岛礁工程所引起新的安全担忧。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_china_military_reform" target="bbc-mirror">中国军队改革 四总部改组为15职能部门</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>在香港这个寸土寸金的地方，一旦获得了米其林的认可，房东就开始上调租金，甚至成倍的往上翻，让一些餐厅主人苦不堪言。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_afghanistan_peacetalks" target="bbc-mirror">中国等四国参与的阿富汗和平谈判开始</a>
 </h2>
