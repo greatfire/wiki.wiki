@@ -21,7 +21,7 @@
 </h2>
 <p>美国一架小飞机突降在高速公路上,造成交通堵塞。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_isbank_us_airstrike" target="bbc-mirror">盟军击毁IS银行 “数百万美元被销毁”</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>台亲民党总统候选人宋楚瑜说，如果蔡英文在当选后两岸政策仍然晦暗不清，不清楚解释的话，“就是神仙也救不了她。”</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_taiwan_election_james_soong_cross-strait_relations" target="bbc-mirror">宋楚瑜召开选前国际记者会 主谈两岸关系</a>
 </h2>
 <p>台湾亲民党总统候选人宋楚瑜于周二（1月12号）早上召开国际记者会，国际媒体主要关注两岸关系。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160112_china_gaming_firm_buy_gay_dating_app" target="bbc-mirror">中国游戏开发商收购全球最大同性恋社交平台</a>
 </h2>
