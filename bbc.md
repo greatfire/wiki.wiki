@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_hkreview_hk_bno" target="bbc-mirror">香港观察：移不了民，就续领BN(O)吧</a>
+</h2>
+<p>铜锣湾书店案掀港人续领BN(O)热潮，虽改变不了事情发展，但却反映港人的离心和对政府已不再信任。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160112_applecar" target="bbc-mirror">特斯拉：苹果研发自动汽车已是公开的秘密</a>
 </h2>
 <p>美国电动汽车制造商特斯拉(Tesla)的拥有者伊隆•马斯克表示，苹果公司在研发具有竞争性的电动汽车已经是“公开的秘密”。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>“央视新闻”报道称，天津市第二中级人民法院当天对原中国公安部副部长李东生受贿案作出一审判决。李东生被判有期徒刑15年，没收个人财产100万元。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/01/160112_views_france_charlie-hebdo" target="bbc-mirror">来稿：哀思的巴黎，战斗的法国</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_ana_germany_cologne_attacks" target="bbc-mirror">分析：科隆大规模性侵案震动德国和欧洲</a>
 </h2>
 <p>德国科隆发生大规模性侵事件，震动了德国和欧洲。此事不仅将深刻影响德国社会，也同时给德国难民政策带来严峻挑战。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_philippines_us_sea" target="bbc-mirror">菲律宾要求美国继续派舰机到南海巡航</a>
-</h2>
-<p>菲律宾官员表示，菲美两国外长和国防部长将在华盛顿讨论中国在南海完成人工岛礁工程所引起新的安全担忧。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
