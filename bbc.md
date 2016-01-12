@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160112_vid_self_driving_car" target="bbc-mirror">视频：自动驾驶汽车未来是否能成常态？</a>
+</h2>
+<p>自动驾驶汽车未来是否能成常态？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_oil_price" target="bbc-mirror">供给大于需求 国际油价继续下跌</a>
 </h2>
 <p>国际市场原油价格继续下跌，原因包括供大于求、美元强势以及全球需求疲软。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>跨年夜，辞旧迎新的美好时光，却成了许多科隆女性不堪回首的噩梦。大规模性侵案依然令德国人和新移民惊悸不安。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_taiwan_election_james_soong_cross-strait_relations" target="bbc-mirror">宋楚瑜：若当选总统将继续与中国对话</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>中国维权律师证实，北京锋锐律所周世锋、王全璋、李姝云、赵威被以“颠覆国家政权罪”批捕。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160112_china_wanda_us_lengendary" target="bbc-mirror">万达斥资35亿美元并购美国传奇娱乐</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_sweden_attackers_migrants" target="bbc-mirror">瑞典警方将彻查音乐节性侵案“被掩盖”</a>
 </h2>
 <p>瑞典首都斯德哥尔摩警方将对音乐节期间移民青年参与的大量性侵案件被掩盖展开内部调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_china_family_planning" target="bbc-mirror">中国9000万对夫妇可生二孩 半数年过40</a>
-</h2>
-<p>中国官员表示，根据计算，全国符合全面二孩政策的夫妇约有9000万对，高龄孕妇潜在人数多，发生并发症的风险随之增加。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
