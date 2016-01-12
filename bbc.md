@@ -75,7 +75,7 @@
 </h2>
 <p>奥地利警方说：“每天从德国被送回的移民人数从12月份的60人左右，上升至200人。”</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160112_fooc_cologne_attacks" target="bbc-mirror">记者来鸿：科隆性侵案后德国人惊魂未定</a>
 </h2>
