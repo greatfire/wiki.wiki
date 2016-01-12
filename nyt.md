@@ -32,13 +32,13 @@
 </h2>
 <p>在新浪微博上人气颇高的德国人雷克发视频说毛泽东是“中国的希特勒”，激怒中国人。中国媒体展开口诛笔伐，有专家说，雷克虽然在德国，但依然触犯了中国法律。                Sim Chi Yin for The New York Times                沈阳的毛泽东像。克里斯托夫·雷克在YouTube上的视频中将毛泽东比成希特勒一事，引发了可能会按照中国的法律惩罚他的警告。                北京——德国作家、网络“段子手”克里斯托夫·雷克(Christoph Rehage)去年7月在微博上开玩笑说，共产党标兵雷锋和女将花木兰可以生个很棒的宝宝，一些人做出...</p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160112/c12manchu/" target="nyt-mirror">锡伯族：最后的满语继承者</a>
 </h2>
 <p>200多年前，锡伯族人奉满清王朝之命远赴新疆。如今，大约3万锡伯族后裔艰难地延续着一个濒临消亡的语言。本族的老人担心，能破译满文的锡伯人会越来越少。                Adam Dean for The New York Times                10月，锡伯族农民在察布查尔县附近的棉田里。                                    Adam Dean for The New York Times                    十月，在察布查尔县小学上学的孩子们。在此上学的汉族、哈萨克族、锡伯族和维吾尔族孩子们需要学习锡伯族语言。...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160111/c11korea/" target="nyt-mirror">美国派B-52轰炸机飞越韩国，威慑朝鲜</a>
 </h2>
