@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160112_china_gaming_firm_buy_gay_dating_app" target="bbc-mirror">中国游戏开发商收购全球最大同性恋社交平台</a>
+</h2>
+<p>目前尚不清楚昆仑万维是否会将Grindr的同性恋交友业务带入中国市场。昆仑万维只是表示“投资布局社交平台领域将进一步完善公司全球互联网市场战略布局”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_china_rights_lawyers" target="bbc-mirror">中国维权律师抓捕：锋锐事务所多人涉“颠覆”被捕</a>
 </h2>
 <p>中国维权律师证实，北京锋锐律所周世锋、王全璋、李姝云、赵威被以“颠覆国家政权罪”批捕。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>万达集团宣布以35亿美元并购曾经出品《侏罗纪世界》的美国好莱坞电影制作公司“传奇娱乐”多数股权。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_china_corruption_lidongsheng_sentence" target="bbc-mirror">中国公安部原副部长李东生一审获刑15年</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_spain_princess_trial" target="bbc-mirror">西班牙公主克里斯蒂娜涉嫌欺诈案受审</a>
 </h2>
 <p>西班牙公主克里斯蒂娜(Princess Cristina)是西班牙第一位受到审判的王室成员。若罪名成立，现年50岁的克里斯蒂娜公主将面临8年监禁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160111_coc_tv_politics_show" target="bbc-mirror">大家谈中国：电视问政作秀？不如政府服务公开</a>
-</h2>
-<p>一些地方为了加强政府、公众的理解互动，纷纷采用电视问政、网络问政等新手段，颇受欢迎。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
