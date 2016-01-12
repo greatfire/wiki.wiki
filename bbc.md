@@ -45,7 +45,7 @@
 </h2>
 <p>跨年夜，辞旧迎新的美好时光，却成了许多科隆女性不堪回首的噩梦。大规模性侵案依然令德国人和新移民惊悸不安。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_taiwan_election_james_soong_cross-strait_relations" target="bbc-mirror">宋楚瑜：若当选总统将继续与中国对话</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国维权律师证实，北京锋锐律所周世锋、王全璋、李姝云、赵威被以“颠覆国家政权罪”批捕。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160112_china_wanda_us_lengendary" target="bbc-mirror">万达斥资35亿美元并购美国传奇娱乐</a>
 </h2>
