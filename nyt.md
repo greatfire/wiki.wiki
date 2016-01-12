@@ -74,13 +74,13 @@
 </h2>
 <p>一份收录新锐新加坡摄影师作品的独立杂志，为我们提供了观察这个国家的内在视角。摄影师们用镜头寻找家族之“根”、记录新加坡的社会变迁、探索自身和国家的身份认同。                Sim Chi Yin/Vii                                                    Sim Chi Yin/Vii                    暮色时分，摄影师沈绮颖的亲戚陆莲珍（音译）拿着大堆衣服去洗。家族中的年轻成员大都离开祖屋，在附近建立自己更加现代化，更加舒适的新家，或者搬迁到最近的城市，梅州。                        ...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150730/c30lens-mental/" target="nyt-mirror">摄影师镜头中的中国精神病患者家庭</a>
 </h2>
 <p>中国摄影师刘禹扬因记录中国精神病患者家庭的生活，获得了伊恩·派瑞摄影奖学金。他希望通过自己的作品，甚至考虑发起中国版冰桶挑战，来引发社会对精神病患者的关注。                Yuyang Liu                                                    Yuyang Liu                    中国茂名，5岁的小灵想要去拉她的妈妈刘同英（音）。                                        Yuyang Liu                    中国肇庆，苏家贵（音）在采一些野生草药...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160112/c12db-chemchina/" target="nyt-mirror">中国化工9.25亿欧元购德企，创对德投资纪录</a>
 </h2>
