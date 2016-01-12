@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160112_vid_small_plane" target="bbc-mirror">视频：美国一架小飞机突降在高速公路上</a>
+</h2>
+<p>美国一架小飞机突降在高速公路上,造成交通堵塞。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_isbank_us_airstrike" target="bbc-mirror">盟军击毁IS银行 “数百万美元被销毁”</a>
+</h2>
+<p>以美国为首的盟军空袭击毁了“伊斯兰国”通常使用的位于伊拉克城市摩苏尔的一家银行建筑。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_china_sri_lanka_port" target="bbc-mirror">斯里兰卡将恢复中资建设港口城计划</a>
 </h2>
 <p>斯里兰卡前政府与中国达成的科伦坡港口城建设项目，在修改部分条款后将恢复进行。</p>
@@ -63,13 +75,13 @@
 </h2>
 <p>美国电动汽车制造商特斯拉(Tesla)的拥有者伊隆•马斯克表示，苹果公司在研发具有竞争性的电动汽车已经是“公开的秘密”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/01/160112_entertainment_murdoch_hall_engagement" target="bbc-mirror">媒体大亨默多克与美国名模霍尔宣布订婚</a>
 </h2>
 <p>84岁媒体大亨默多克与59岁名模霍尔订婚；默氏将第四次娶亲，霍尔则是头回出嫁。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160112_press_review" target="bbc-mirror">英媒：卡梅伦说所有孩子都应该有“虎妈”</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>中国维权律师证实，北京锋锐律所周世锋、王全璋、李姝云、赵威被以“颠覆国家政权罪”批捕。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160112_china_wanda_us_lengendary" target="bbc-mirror">万达斥资35亿美元并购美国传奇娱乐</a>
-</h2>
-<p>万达集团宣布以35亿美元并购曾经出品《侏罗纪世界》的美国好莱坞电影制作公司“传奇娱乐”多数股权。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_china_corruption_lidongsheng_sentence" target="bbc-mirror">中国公安部原副部长李东生一审获刑15年</a>
-</h2>
-<p>“央视新闻”报道称，天津市第二中级人民法院当天对原中国公安部副部长李东生受贿案作出一审判决。李东生被判有期徒刑15年，没收个人财产100万元。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>

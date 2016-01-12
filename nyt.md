@@ -86,7 +86,7 @@
 </h2>
 <p>被收购的克劳斯玛菲集团是德国塑料和橡胶加工机械制造商，隶属于加拿大Onex公司。作为中国最大的化工企业之一，中化自去年收购倍耐力26%股权后，开启收购狂潮。                    Eric Piermont/Agence France-Presse — Getty Images                    2010年，中化董事长任建新                    香港——中国化工集团公司周一宣布，将出资约10亿美元，收购德国塑料和橡胶加工机械制造商克劳斯玛菲集团(KraussMaffei Group)。中国化工集团公司是一家国有企业，简称中化。该公司与国新国...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20160112/t12from-japan-with-style/" target="nyt-mirror">当西方时尚界向东方寻求灵感时，他们去日本</a>
 </h2>
