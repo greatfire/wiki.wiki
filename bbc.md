@@ -27,7 +27,7 @@
 </h2>
 <p>巴萨球员梅西在“金球奖”的角逐中超过C罗和内尔马，第五次摘取了这项表彰世界最佳球员的桂冠。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_sweden_attackers_migrants" target="bbc-mirror">瑞典警方将彻查音乐节性侵案“被掩盖”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>来自阿富汗、巴基斯坦、中国和美国的高级官员正在举行会谈，试图为阿富汗与塔利班间的和平建立一个路线图。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160111_vid_taiwan_election_economy" target="bbc-mirror">视频：台湾大选背后的经济议题</a>
 </h2>
