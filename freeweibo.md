@@ -90,7 +90,7 @@
 </h2>
 <p>学叙利亚温和反对派，那依法处理不是依法治国吗？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3930253988897824" target="freeweibo-mirror">//@吴顾问1970: //@远离55://@tk_1954…</a>
 </h2>
