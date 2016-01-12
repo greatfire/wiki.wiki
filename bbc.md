@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_taiwan_election_james_soong_cross-strait_relations" target="bbc-mirror">宋楚瑜召开选前国际记者会 主谈两岸关系</a>
+</h2>
+<p>台湾亲民党总统候选人宋楚瑜于周二（1月12号）早上召开国际记者会，国际媒体主要关注两岸关系。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160112_china_gaming_firm_buy_gay_dating_app" target="bbc-mirror">中国游戏开发商收购全球最大同性恋社交平台</a>
 </h2>
 <p>目前尚不清楚昆仑万维是否会将Grindr的同性恋交友业务带入中国市场。昆仑万维只是表示“投资布局社交平台领域将进一步完善公司全球互联网市场战略布局”。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>“央视新闻”报道称，天津市第二中级人民法院当天对原中国公安部副部长李东生受贿案作出一审判决。李东生被判有期徒刑15年，没收个人财产100万元。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/01/160112_views_france_charlie-hebdo" target="bbc-mirror">来稿：哀思的巴黎，战斗的法国</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>瑞典首都斯德哥尔摩警方将对音乐节期间移民青年参与的大量性侵案件被掩盖展开内部调查。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_china_family_planning" target="bbc-mirror">中国9000万对夫妇可生二孩 半数年过40</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_taiwan_campaign_embarrassment" target="bbc-mirror">台总统大选蓝绿两党拜票都碰“尴尬”局面</a>
 </h2>
 <p>台湾大选国民党候选人朱立伦11日前往台中拜票，而同时民进党也释出新的选举广告，两边力求拉票，但也碰到些许尴尬。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_spain_princess_trial" target="bbc-mirror">西班牙公主克里斯蒂娜涉嫌欺诈案受审</a>
-</h2>
-<p>西班牙公主克里斯蒂娜(Princess Cristina)是西班牙第一位受到审判的王室成员。若罪名成立，现年50岁的克里斯蒂娜公主将面临8年监禁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
