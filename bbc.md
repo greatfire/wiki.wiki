@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_china_sri_lanka_port" target="bbc-mirror">斯里兰卡将恢复中资建设港口城计划</a>
+</h2>
+<p>斯里兰卡前政府与中国达成的科伦坡港口城建设项目，在修改部分条款后将恢复进行。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_myanmar_peace_talk" target="bbc-mirror">缅甸政府与少数民族武装组织开始和谈</a>
 </h2>
 <p>数百名来自缅甸军方、议会和少数民族武装团体的代表正在首都内比都举行和平谈判。</p>
@@ -33,19 +39,19 @@
 </h2>
 <p>瑞典大使馆证实，为“人权卫士紧急救援协会”工作的一瑞典男子在北京被逮捕。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_oil_price" target="bbc-mirror">供给大于需求 国际油价继续下跌</a>
 </h2>
 <p>国际市场原油价格继续下跌，原因包括供大于求、美元强势以及全球需求疲软。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_mexico_penn_legality" target="bbc-mirror">采访墨西哥毒枭 西恩·潘违法吗？</a>
 </h2>
 <p>墨西哥当局已经正式启动了对大毒枭、绰号为“小矮子”的华金·古兹曼·洛埃拉（Joaquin Guzman Loera）引渡至美国的程序。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_hkreview_hk_bno" target="bbc-mirror">香港观察：移不了民，就续领BN(O)吧</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>英国媒体周二（1月12日）关注中国动荡的金融市场、中日东海主权纠纷以及“虎妈”的必要性。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160112_coc_china_corruption_setence" target="bbc-mirror">大家谈中国：贪官的15 年刑期换来唏嘘而已</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>爆炸发生后，救护车紧急赶往现场，警察已经将这一地区封锁。 一些报道说，这起事件可能是自杀式爆炸而起。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_germany_austria_migrants_sent_back" target="bbc-mirror">德国加大将移民送回奥地利的力度</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>目前尚不清楚昆仑万维是否会将Grindr的同性恋交友业务带入中国市场。昆仑万维只是表示“投资布局社交平台领域将进一步完善公司全球互联网市场战略布局”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_china_rights_lawyers" target="bbc-mirror">中国维权律师抓捕：锋锐事务所多人涉“颠覆”被捕</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_china_corruption_lidongsheng_sentence" target="bbc-mirror">中国公安部原副部长李东生一审获刑15年</a>
 </h2>
 <p>“央视新闻”报道称，天津市第二中级人民法院当天对原中国公安部副部长李东生受贿案作出一审判决。李东生被判有期徒刑15年，没收个人财产100万元。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/01/160112_views_france_charlie-hebdo" target="bbc-mirror">来稿：哀思的巴黎，战斗的法国</a>
-</h2>
-<p>一月的巴黎，天气阴冷潮湿。气象局刚刚发布了新一轮的暴风雨预警。自11月经历的一系列恐怖袭击后，法国宣布进入三个月的紧急国家状态。在人群聚集场所持枪巡视的军警随处可见。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

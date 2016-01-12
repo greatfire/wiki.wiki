@@ -54,7 +54,7 @@
 万达在收购传奇影业后，在电影的制作上将拥有更多的话语权和国际参与度，但是否能在短期之内取得收益还有待进一步观察。</p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hbw6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：一落千丈的德波关系</a>
 </h2>
@@ -446,7 +446,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hbms?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊斯坦布尔市中心发生爆炸 数十人伤亡</a>
 </h2>

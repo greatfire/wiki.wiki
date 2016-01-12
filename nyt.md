@@ -88,6 +88,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20160112/t12from-japan-with-style/" target="nyt-mirror">当西方时尚界向东方寻求灵感时，他们去日本</a>
+</h2>
+<p>日本的高品质男装元素吸引了各大男装品牌寻求合作。英国设计结合日本手工艺制作的复古眼镜；托马斯·梅尔与日本配饰公司推出的腰包。东西时尚的融合带来了男装的全新体验。                                        Mr Porter和Beams的限量版胶囊系列。                                                            Archibald Optics的墨镜。                                                            Saturdays和Porter...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160112/c12db-scholar/" target="nyt-mirror">清华苏世民奖学金公布首批入选者名单</a>
 </h2>
 <p>黑石集团董事长苏世民建立的清华奖学金项目将于今年8月迎来第一批入选者。苏世民说这个项目带点美国特色，但学生也有机会接触中国权力集团中的人物。纽约市有一座苏世民公共图书馆，耶鲁大学(Yale)有一座筹建中的苏世民文化中心，现在，在北京的清华大学校园里又有一座苏世民书院；今年8月，这座屋顶有佛塔风格的砖砌建筑将迎来第一批苏世民学者。周一，这个项目公布了第一批111名苏世民学者名单。苏世民(Stephen A. Schwarzman)是私募股权投资巨头黑石集团(Blackstone Group)董事长暨联合创始人，他说自己创建这个项目是为了找出“你认为最可能成为未来世界领导者的人”。这批苏世民学者是...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160112/c12up-markets/" target="nyt-mirror">全球经济动荡不安，美国能否独善其身</a>
 </h2>
 <p>中国经济放缓，欧盟面临挑战，中东局势动荡......在全球不景气的背景下，美国经济却运转正常，稳步回升。但美国抵御外部冲击的能力究竟有多强？                Yoshikazu Tsuno/Agence France-Presse — Getty Images                周四，东京。行人的影子映在显示东京证券交易所行情的屏幕上。                中国股市下跌如此之快，以至于中国监管机构一再关闭股市。朝鲜开展核试验，引爆了一颗核弹。中东地区两个最强的国家沙特阿拉伯和伊朗，正在怒目对视。在欧盟，极端的政治立场正在增强，移民正在涌入，英国可能会退出欧盟...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160112/c12manchu/" target="nyt-mirror">锡伯族：最后的满语继承者</a>
-</h2>
-<p>200多年前，锡伯族人奉满清王朝之命远赴新疆。如今，大约3万锡伯族后裔艰难地延续着一个濒临消亡的语言。本族的老人担心，能破译满文的锡伯人会越来越少。                Adam Dean for The New York Times                10月，锡伯族农民在察布查尔县附近的棉田里。                                    Adam Dean for The New York Times                    十月，在察布查尔县小学上学的孩子们。在此上学的汉族、哈萨克族、锡伯族和维吾尔族孩子们需要学习锡伯族语言。...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
