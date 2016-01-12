@@ -21,7 +21,7 @@
 </h2>
 <p>巴萨球员梅西在“金球奖”的角逐中超过C罗和内尔马，第五次摘取了这项表彰世界最佳球员的桂冠。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_china_family_planning" target="bbc-mirror">中国9000万对夫妇可生二孩 半数年过40</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>来自阿富汗、巴基斯坦、中国和美国的高级官员正在举行会谈，试图为阿富汗与塔利班间的和平建立一个路线图。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160111_vid_taiwan_election_economy" target="bbc-mirror">视频：台湾大选背后的经济议题</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>BBC记者走访北京一家私营整形美容诊所，了解这个正在中国崛起的产业链。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160111_cologne_attackers_of_migrant_origin" target="bbc-mirror">德国警方说科隆性侵者有“移民背景”</a>
 </h2>
