@@ -56,7 +56,7 @@
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hc1n?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：无需惧怕中国</a>
 </h2>
@@ -676,7 +676,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hbgz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新年第一审公安部原副部长李东生获刑</a>
 </h2>
@@ -712,7 +712,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hbh0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">至少7名维权律师被中国当局正式逮捕</a>
 </h2>
