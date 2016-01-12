@@ -63,7 +63,7 @@
 </h2>
 <p>中国军方宣布，四总部改组为15职能部门，其中总参谋部改组为军委联合参谋部最受关注。官媒称此举是中国强军之路迈出的关键一步。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_michelin_curse" target="bbc-mirror">特写：香港米其林餐厅的“诅咒”</a>
 </h2>
