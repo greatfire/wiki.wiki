@@ -54,7 +54,7 @@
 </h2>
 <p>SPAM 只能说这个相信自己的刀斧快过武警子弹的暴恐分子是看动作片看多了。<br><br>RE: 卧槽。。要看的快点看 http://t.cn/R4Ne5Eh .</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3930343973591615" target="freeweibo-mirror">学叙利亚温和反对派，那依法处理不是依法治国吗？</a>
 </h2>
@@ -128,15 +128,15 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
-	<a href="https://freeweibo.com/weibo/3930204475020374" target="freeweibo-mirror">SPAM 错，乐事不是可乐么！(ღ˘⌣˘ღ)</a>
+	<a href="https://freeweibo.com/weibo/3930222304505974" target="freeweibo-mirror">失踪数月的考拉被宣布逮捕，涉嫌颠覆国家政权罪。见过这个漂亮的…</a>
 </h2>
-<p>SPAM 错，乐事不是可乐么！(ღ˘⌣˘ღ)</p>
+<p>失踪数月的考拉被宣布逮捕，涉嫌颠覆国家政权罪。见过这个漂亮的小女孩，她是一位律师朋友的助理，关心公益。没想到啊，没想到，这样样一个阳光美少女，竟然有这么大的野心！这是办案机关在给年轻人指明发展方向吗？<br><img src="http://ww1.sinaimg.cn/large/4bdb1fa0jw1ezvwujzapmj20hs0nqt9t.jpg"></p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
-	<a href="https://freeweibo.com/weibo/3930192550757565" target="freeweibo-mirror">//@远离55: 看来公诉人的乌丫嘴为独裁者敲响了丧钟//@…</a>
+	<a href="https://freeweibo.com/weibo/3930204475020374" target="freeweibo-mirror">SPAM 错，乐事不是可乐么！(ღ˘⌣˘ღ)</a>
 </h2>
-<p>//@远离55: 看来公诉人的乌丫嘴为独裁者敲响了丧钟//@治国的国: //@闵玉平:丧钟为谁而鸣？//@上海老顽童吴德余:2016年流行句式：明知…，为什么…？<br><br>RE: 从快播案公诉人的嘴里诞生出惊世名言：明知那么多问题，为什么不转型？尼玛，一语点破了目前中国面临着最大的问题。@上海老顽童吴德余 @暮雪烟寒 [笑cry]<br><img src="http://ww2.sinaimg.cn/large/006kyBEqgw1ezvpl9g6wcj30c80dqq49.jpg"></p>
+<p>SPAM 错，乐事不是可乐么！(ღ˘⌣˘ღ)</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

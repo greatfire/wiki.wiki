@@ -28,6 +28,24 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150625/c25lens-miner/" target="nyt-mirror">一个中国矽肺患者的真爱故事</a>
+</h2>
+<p>摄影师沈绮颖的镜头，记录了何全贵在金矿打工患上矽肺病之后的痛苦与绝望，但也记录了何全贵夫妻二人10年来相濡以沫的爱情，和他终于决心活下去的勇气。                Sim Chi Yin/VII                                                    Sim Chi Yin/VII                    何全贵是尘肺病晚期患者，曾在非法小金矿当过多年矿工。四个月前，他的双肺接受了手术。图为何全贵和妻子米世秀在自己家中。                                        Sim Chi Yin/...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20150924/t24lens-identity/" target="nyt-mirror">用镜头寻找身份认同的新加坡摄影师</a>
+</h2>
+<p>一份收录新锐新加坡摄影师作品的独立杂志，为我们提供了观察这个国家的内在视角。摄影师们用镜头寻找家族之“根”、记录新加坡的社会变迁、探索自身和国家的身份认同。                Sim Chi Yin/Vii                                                    Sim Chi Yin/Vii                    暮色时分，摄影师沈绮颖的亲戚陆莲珍（音译）拿着大堆衣服去洗。家族中的年轻成员大都离开祖屋，在附近建立自己更加现代化，更加舒适的新家，或者搬迁到最近的城市，梅州。                        ...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150730/c30lens-mental/" target="nyt-mirror">摄影师镜头中的中国精神病患者家庭</a>
+</h2>
+<p>中国摄影师刘禹扬因记录中国精神病患者家庭的生活，获得了伊恩·派瑞摄影奖学金。他希望通过自己的作品，甚至考虑发起中国版冰桶挑战，来引发社会对精神病患者的关注。                Yuyang Liu                                                    Yuyang Liu                    中国茂名，5岁的小灵想要去拉她的妈妈刘同英（音）。                                        Yuyang Liu                    中国肇庆，苏家贵（音）在采一些野生草药...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160112/c12db-chemchina/" target="nyt-mirror">中国化工9.25亿欧元购德企，创对德投资纪录</a>
 </h2>
 <p>被收购的克劳斯玛菲集团是德国塑料和橡胶加工机械制造商，隶属于加拿大Onex公司。作为中国最大的化工企业之一，中化自去年收购倍耐力26%股权后，开启收购狂潮。                    Eric Piermont/Agence France-Presse — Getty Images                    2010年，中化董事长任建新                    香港——中国化工集团公司周一宣布，将出资约10亿美元，收购德国塑料和橡胶加工机械制造商克劳斯玛菲集团(KraussMaffei Group)。中国化工集团公司是一家国有企业，简称中化。该公司与国新国...</p>
@@ -127,24 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20160111/t11row/" target="nyt-mirror">时尚品牌盯上同志交友APP</a>
 </h2>
 <p>长达一个月的男装秀开始了。男同交友应用Grindr今年首次加入混战，在线直播英国某时尚品牌走秀。设计师为什么会看上一个面向那些想脱掉衣服而非穿上衣服的人的平台？                Tom Jamieson for The New York Times                去年6月， J.­W. Anderson在伦敦男装周上的时装秀。                                                        J.W Anderson1月10日的时装秀由同志应用程序Grindr在线直播。                    本周，长达一...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160111/c11rollingstone/" target="nyt-mirror">丛林中的贩毒史：西恩·潘采访墨西哥毒枭</a>
-</h2>
-<p>去年夏天成功越狱后，古兹曼准备拍一部自传电影。他还在丛林中接受《滚石》杂志的专访。访谈文字披露了他的越狱细节。古兹曼说，除了贩毒，他别无选择。                Rolling Stone                为证实采访的真实性，演员西恩·潘（左）与毒枭乔奎因·古兹曼·洛埃拉合影。                                    Mario Guzman/European Pressphoto Agency                    毒枭乔奎因·古兹曼·洛埃拉逃离墨西哥一所监狱时使用的地道入口。                      ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160111/t11carpetbagger/" target="nyt-mirror">奥斯卡偏爱有关娱乐业的纪录片？</a>
-</h2>
-<p>人们一直有这样一个印象，觉得奥斯卡更偏爱有关娱乐业的影片。所以今年大热、描绘英国已故歌星艾米·怀恩豪斯的《艾米》，是否比印尼题材的《沉默之像》更有戏呢？                Magnolia Pictures                基恩·西斯科尔（左）与罗杰·艾伯特在纪录片《人生如戏》中，该片由史蒂夫·詹姆斯执导，未能获得去年的奥斯卡奖提名。                                    A24                    艾米·怀恩豪斯是纪录片《艾米》的主人公，该片由阿斯弗·卡帕迪尔执导，被视为获奖热门。                  ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160111/c11rollingstone/" target="nyt-mirror">丛林中的贩毒史：墨西哥毒枭落网前访谈曝光</a>
-</h2>
-<p>去年夏天成功越狱后，古兹曼准备拍一部自传电影。他还在丛林中接受《滚石》杂志的专访。访谈文字披露了他的越狱细节。古兹曼说，除了贩毒，他别无选择。                Rolling Stone                为证实采访的真实性，演员西恩·潘（左）与毒枭乔奎因·古兹曼·洛埃拉合影。                                    Mario Guzman/European Pressphoto Agency                    毒枭乔奎因·古兹曼·洛埃拉逃离墨西哥一所监狱时使用的地道入口。                      ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
