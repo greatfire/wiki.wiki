@@ -17,6 +17,74 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HboA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蒙面流氓在莱比锡闹事</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周一晚，两百多名右翼蒙面肇事者手持"莱比锡保持浅肤色"等标语在莱比锡科奈维茨城区（Connewitz）游行。他们还焚烧数辆汽车，燃放爆竹、砸碎许多商店橱窗。一枚爆竹在一所公寓引发了火灾。</p>
+<p>
+警方称对211名嫌疑人进行了身份登记。这些人在警方都记录在案，要么属于右翼势力，要么是警方熟知的市井流氓。警方还称已认定57起刑事犯罪，包括触犯集会法、枪支弹药管理法以及毒品法等。5名警察在行动中负伤。此外，左翼势力袭击并严重损坏了警方用来运送右翼流氓的大巴。</p>
+<p>
+<b>反伊斯兰运动支持者和反对者分别动员3400人游行</b></p>
+<p>
+与此同时，反伊斯兰运动支持者和反对者在莱比锡市中心举行和平示威。为避免左右翼势力之间发生冲突，警方动用了约2000名警力。</p>
+<p>
+据观察人士估计，莱比锡反伊斯兰运动（Legida）在德累斯顿反伊斯兰运动（Pegida）的支持下动员了多达3400人走上街头。Legida是Pegida的一个分支，但因大量流氓势力的加入而更加极端。一开始示威者仅有数百人。</p>
+<p>
+与此同时，也有将近3400人在周一参加了反制右翼排外的示威活动。来自政界、工会、经济界、文化界和各协会的人士建起广泛联盟。在尼古拉教堂的传统和平弥撒后，他们手持蜡烛，沿环老城的街道举行了游行。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18973250/18972522" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18972522_404,00.jpg" alt="Deutschland, Gegendemonstration zu Legida" title="反伊斯兰运动的反对者在环莱比锡市中心的道路上组成光链"></a>
+<p>反伊斯兰运动的反对者在环莱比锡市中心的道路上组成光链</p>
+</div> <p>
+<b>萨克森在宽容方面需补课</b></p>
+<p>
+莱比锡市长、社民党人士布克哈德·荣格（Burkhard Jung)在游行结束前的集会上表示，萨克森存在仇外问题，在开放和宽容方面需要补课。他同时对任何形式的暴力活动予以谴责，称这在民主社会中是错误的手段。容格还告诫人们警惕有人利用科隆除夕夜妇女被袭击的事件。他说，正如不能把德国人等同于反伊斯兰运动一样，也不能将难民和科隆的犯罪分子等同起来。</p>
+<p>
+莱比锡右翼示威活动中出现暴力事件并不罕见。12月中，莱比锡右翼极端分子在一次集会中和左翼暴力分子发生冲突。许多警察在维持秩序过程中受伤。</p>
+<p>
+乐然／石涛（德新社、法新社）</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Hbms?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">官方：伊斯坦布尔爆炸或涉及“恐怖活动”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）土耳其政府一名代表称，此次爆炸被怀疑可能和“恐怖主义行为”有关。周二（1月12日），法新社引述一名不愿透露姓名的官方代表的话称，“我们怀疑这起爆炸事件有恐怖主义背景。”<br><br>
+爆炸发生在苏丹艾哈迈德广场(Sultanahmet)。该广场周边包括圣索非亚大教堂、蓝色清真寺等伊斯坦布尔重要旅游景点。伊斯坦布尔是土耳其人口最多的城市。<br><br>
+土耳其Haberturk电视台报道，这可能是一起自杀式炸弹袭击，目前爆炸原因尚不清楚。<br><br>
+爆炸现已造成10人死亡，15人受伤。目击者曾报道，这是一起自杀式爆炸袭击。土耳其多安通讯社引述1名目击者称，事发时现场听到一声巨响，死伤者中有外国游客。<br><br>
+土耳其政府和安全机构将召开紧急安全会议。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18973170/18973134" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18973134_401,00.jpg" alt="Türkei Explosion in Istanbul" title="警察已赶到爆炸现场"></a>
+<p>警察已赶到爆炸现场</p>
+</div> 
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18973170/18973136" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18973136_401,00.jpg" alt="Türkei Explosion in Istanbul"></a>
+
+</div> <p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hbms?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊斯坦布尔市中心发生爆炸 数十人伤亡</a>
 </h2>
 <p>
@@ -665,78 +733,6 @@ rechts
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HbFQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">第73届金球奖揭晓 群星闪耀</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"犀利哥"瑞奇·热维斯（Ricky Gervais）回来了！在阔别金球奖颁奖礼三年后，这名以辛辣、嘲讽见长的英国人再次担任该盛事的支持人。他一如既往的刻薄笑话成为了当晚的一大亮点。</p>
-<p>
-如此重量级颁奖典礼，当然少不了耀眼的明星们。女星们在红毯争奇斗艳，男星们除了展示优雅外形外也频频秀段子、表现幽默感。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18971096/18970424" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18970424_401,00.jpg" alt="USA 73. Golden Globes Schauspielerin Maura Tierny in Beverly Hills" title="女星们华丽两相"></a>
-<p>女星们华丽两相</p>
-</div> <p>
-当晚最大的亮点莫过于Lady GaGa，她凭借在《美国恐怖故事：旅馆》中的表演，获得"迷你剧/电视电影"类别的最佳女主角。如今不再靠外形博出位的Lady Gaga用实力向世界证明了：姐不仅能唱歌！</p>
-<p>
-社交媒体上，在#金球奖有趣瞬间 的标签下，很多人贴出获奖的Lady Gaga走过莱昂纳多·迪卡普里奥身旁，莱昂纳多用手臂挡住这位新晋影后、然后夸张挑眉的动态图。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
-<p lang="en" dir="ltr">When the end of the weekend sneaks up behind you <a href="https://t.co/lWnCryxQi9">https://t.co/lWnCryxQi9</a></p>— BuzzFeed (@BuzzFeed) <a href="https://twitter.com/BuzzFeed/status/686380185029980161">January 11, 2016</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-话说"小李子"莱昂纳多虽然总与奥斯卡小金人无缘，但是在金球奖上表现不错，再次凭借《荒野猎人》摘得剧情类最佳男主角，第三次问鼎金球影帝。</p>
-<p>
-比较失意的则是之前被普遍看好、获得5项提名的同性恋题材影片《因为爱你》（Carol，又译《卡罗尔》）。作为之前入围奖项最多的电影，这部影片在颁奖礼上颗粒无收。</p>
-<p>
-此外，之前呼声很高的黑色幽默犯罪剧《冰雪暴》以及电影《大空头》也空手而归。</p>
-<p>
-下面让我们通过图集，来看看重要奖项花落谁家。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HbFN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中化集团巨资收购德国特种机械制造商</a>
-</h2>
-<p>
-<p>
-<span lang="ZH">（德国之声中文网）中国最大国有化工康采恩—中化集团出资9.25亿欧元收购总部位于慕尼黑的德国特种机械制造商克劳斯玛菲（KraussMaffei）。克劳斯玛菲的所有者—加拿大投资基金Onex宣布了这一消息。</span></p>
-<p>
-<span lang="ZH">中化集团今天也作了相关宣布。</span></p>
-<p>
-<span lang="ZH">2011年，Onex出资5.68亿欧元收购了克劳斯玛菲这一橡塑化机巨头。当时，中化集团也已表现出兴趣。以克劳斯玛菲的经营盈利计算，9.25亿欧元的购资相当于该公司上市竞争对手的市值，并是中国国有企业迄今在德国的最昂贵收购行动。</span></p>
-<p>
-<span lang="ZH">中化集团表示，被收购后，克劳斯玛菲总部以及负责欧洲运营和管理的部门，尤其是生产、技术、专利和研发机构，仍然设在慕尼黑，此外，将创造新的就业机会。鉴于此，雇员代表和德国金属业工会对所有权转移表示欢迎。</span></p>
-<p>
-<span lang="ZH"><strong>橡塑化机“劳斯莱斯”</strong></span></p>
-<p>
-<span lang="ZH">克劳斯玛菲目前有雇员4500人，其中2800个就业位子在德国。2014年，该企业经营额约为11亿欧元，去年营业额有可能增长10%。据Onex提供的数字，克劳斯玛菲去年盈利约为1.4亿。</span></p>
-<p>
-<span lang="ZH">克劳斯玛菲的历史颇不寻常。1839年，该公司以 “希尔绍铁工厂”（Eisenwerk Hirschau）命名问世，制造铁路机车；上世纪30年代，该企业曾是坦克制造商。</span></p>
-<p>
-<span lang="ZH">如今，该公司中的军火部分已并入军火企业克劳斯玛菲韦格曼（KMW）。1989年起，该企业隶属曼内斯曼（Mannesmann）；曼内斯曼分解后，又转而属于西门子；2002年，投资商KKR入股，以后又将克劳斯玛菲出售给了竞争对手麦迪逊（Madison）。</span></p>
-<p>
-<span lang="ZH">中国商务部两天前便已引述路透社网站发出了有关中化集团收购克劳斯玛菲的消息。并称，潜在买家希望在中国春节前与克劳斯玛菲的所有者—加拿大Onex达成协议，但该交易仍有可能失败，或有可能出现吸引Onex的其他竞争对手出价，Onex拒绝置评。</span></p>
-<p>
-<span lang="ZH">随着Onex今天作出相关宣布，中企收购克劳斯玛菲已成事实。</span></p>
-<p>
-<span lang="ZH">中化集团今天在宣布相关消息时指出，这是迄今中国在德国的最大投资，同时指出，相关交易有待反垄断审查后交割。</span></p>
-<p>
-<span lang="ZH">中化在介绍克劳斯玛菲的历史和特点时强调，该企业属于全球领先的塑料和橡胶加工机械设备制造商，能满足全球不同客户的定制化需要，是行业中的“劳斯莱斯”。</span></p>
-<p>
-<span lang="ZH"><em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></span></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
