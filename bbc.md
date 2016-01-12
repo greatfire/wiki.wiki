@@ -33,7 +33,7 @@
 </h2>
 <p>一月的巴黎，天气阴冷潮湿。气象局刚刚发布了新一轮的暴风雨预警。自11月经历的一系列恐怖袭击后，法国宣布进入三个月的紧急国家状态。在人群聚集场所持枪巡视的军警随处可见。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/01/160111_sports_messi" target="bbc-mirror">梅西第五次夺取国际足联“金球奖”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>德国科隆发生大规模性侵事件，震动了德国和欧洲。此事不仅将深刻影响德国社会，也同时给德国难民政策带来严峻挑战。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160111_philippines_us_sea" target="bbc-mirror">菲律宾要求美国继续派舰机到南海巡航</a>
 </h2>
