@@ -57,7 +57,7 @@
 </h2>
 <p>数百名来自缅甸军方、议会和少数民族武装团体的代表正在首都内比都举行和平谈判。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160112_vid_self_driving_car" target="bbc-mirror">视频：自动驾驶汽车未来是否能成常态？</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>贪官终究是没有好下场的，这只是就那些已经东窗事发之人来说。对于还游走在法律边缘的领导干部应吸取前车之鉴不要后车之覆。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_explosion_turkey" target="bbc-mirror">伊斯坦布尔蓝色清真寺附近爆炸至少十死</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>奥地利警方说：“每天从德国被送回的移民人数从12月份的60人左右，上升至200人。”</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160112_fooc_cologne_attacks" target="bbc-mirror">记者来鸿：科隆性侵案后德国人惊魂未定</a>
 </h2>
