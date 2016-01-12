@@ -123,7 +123,7 @@
 </h2>
 <p>跨年夜，辞旧迎新的美好时光，却成了许多科隆女性不堪回首的噩梦。大规模性侵案依然令德国人和新移民惊悸不安。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_taiwan_election_james_soong_cross-strait_relations" target="bbc-mirror">宋楚瑜：若当选总统将继续与中国对话</a>
 </h2>
