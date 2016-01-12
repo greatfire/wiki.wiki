@@ -38,7 +38,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hc6p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊斯坦布尔恐袭 至少8名德国人丧命</a>
 </h2>
@@ -196,7 +196,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hbzv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北威州长：遣送部分犯罪难民可能性很小</a>
 </h2>
@@ -589,7 +589,7 @@ rechts
 据《法兰克福汇报》报道，杜塞尔多夫警方对该平民倡议并不鼓励。一名警方发言人表示，执法的权力唯独掌握在国家手中。任何民间巡逻活动都是违法行为，必须受到追究。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HboA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蒙面流氓在莱比锡闹事</a>
 </h2>

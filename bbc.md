@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_us_iran_navy" target="bbc-mirror">伊朗在海湾扣留两艘美国船只和10名船员</a>
+</h2>
+<p>美国国防部发言人库克说，美国海军的两艘船只同指挥部失去联系时正在从科威特驶往巴林的途中。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_us_iran_navy" target="bbc-mirror">伊朗在海湾水域扣留两艘美国海军船只</a>
 </h2>
 <p>美联社引述美国国防部发言人库克的话说，失去联系时，这两艘船正在科威特与巴林之间的水域航行。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>菲律宾最高法院裁定，菲美“加强国防合作协议”符合宪法，这意味着协议的法律障碍已经排除，即日起即可生效。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_japan_china_island" target="bbc-mirror">日本将派军舰驱赶钓鱼岛巡航中方船只</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/01/160112_entertainment_murdoch_hall_engagement" target="bbc-mirror">媒体大亨默多克与美国名模霍尔宣布订婚</a>
 </h2>
 <p>84岁媒体大亨默多克与59岁名模霍尔订婚；默氏将第四次娶亲，霍尔则是头回出嫁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160112_press_review" target="bbc-mirror">英媒：卡梅伦说所有孩子都应该有“虎妈”</a>
-</h2>
-<p>英国媒体周二（1月12日）关注中国动荡的金融市场、中日东海主权纠纷以及“虎妈”的必要性。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
