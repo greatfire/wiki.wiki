@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160111/c11chinarehage/" target="nyt-mirror">德国“网红”拿希特勒比毛泽东激怒中国</a>
+</h2>
+<p>在新浪微博上人气颇高的德国人雷克发视频说毛泽东是“中国的希特勒”，激怒中国人。中国媒体展开口诛笔伐，有专家说，雷克虽然在德国，但依然触犯了中国法律。                Sim Chi Yin for The New York Times                沈阳的毛泽东像。克里斯托夫·雷克在YouTube上的视频中将毛泽东比成希特勒一事，引发了可能会按照中国的法律惩罚他的警告。                北京——德国作家、网络“段子手”克里斯托夫·雷克(Christoph Rehage)去年7月在微博上开玩笑说，共产党标兵雷锋和女将花木兰可以生个很棒的宝宝，一些人做出...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160112/c12manchu/" target="nyt-mirror">锡伯族：最后的满语继承者</a>
 </h2>
 <p>200多年前，锡伯族人奉满清王朝之命远赴新疆。如今，大约3万锡伯族后裔艰难地延续着一个濒临消亡的语言。本族的老人担心，能破译满文的锡伯人会越来越少。                Adam Dean for The New York Times                10月，锡伯族农民在察布查尔县附近的棉田里。                                    Adam Dean for The New York Times                    十月，在察布查尔县小学上学的孩子们。在此上学的汉族、哈萨克族、锡伯族和维吾尔族孩子们需要学习锡伯族语言。...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160111/c11chinatech/" target="nyt-mirror">中国筹建2000亿元基金，旨在扶植中小电子企业</a>
 </h2>
 <p>资金将由工信部管理的行业组织和平安银行建立，旨在扶植面临资金断流的传统中小电子企业，同时缓解产能过剩。在市场波动之际，此举被认为意在刺激科技行业。                Gregor Fischer/European Pressphoto Agency                华为首席执行官余承东在介绍新款智能手机。尽管受到关注的是大型的设备和互联网公司，但中国也有大量较小的市场主体。                香港——中国一家科技监管机构周五表示，将与一家银行合作设立一个2000亿元人民币的基金，以支持该国庞大的电子器件供应链。成立新基金突显出了中国增强科技实力的雄心，也标...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/obits/20160111/cc11bowie/" target="nyt-mirror">英国传奇音乐巨星大卫·鲍伊去世</a>
-</h2>
-<p>英国传奇音乐巨星大卫·鲍伊(David Bowie)于北京时间2016年1月11日去世，时年69岁。他于本月发行了新专辑《Blackstar》。                Leonhard Foeger/Reuters                                英国传奇音乐巨星大卫·鲍伊(David Bowie)于北京时间2016年1月11日去世，时年69岁。他于本月发行了新专辑《Blackstar》。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
