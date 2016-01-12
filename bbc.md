@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_us_iran_navy" target="bbc-mirror">伊朗在海湾水域扣留两艘美国海军船只</a>
+</h2>
+<p>美联社引述美国国防部发言人库克的话说，失去联系时，这两艘船正在科威特与巴林之间的水域航行。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_taiwan_elections_aboriginal" target="bbc-mirror">台湾大选：“原住民”的声音</a>
+</h2>
+<p>台湾原住民团体周二从东台湾北上，至三位总统参选人党部要求台湾未来的总统签署承诺书，尊重部落的土地权与自治权。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_ivory_price_drop" target="bbc-mirror">专家声称打击象牙交易促使象牙价格下降</a>
 </h2>
 <p>“濒危野生动植物种国际贸易公约”负责人，国际间打击非法象牙交易的行动正在促使象牙价格下降，这为最终结束象牙交易提供了希望。</p>
@@ -57,7 +69,7 @@
 </h2>
 <p>德国司法部长马斯宣布修改刑法的计划。修改后的新刑法将简化驱逐和遣返外来犯罪人士和犯罪难民申请人的程序。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_china_sri_lanka_port" target="bbc-mirror">斯里兰卡将恢复中资建设港口城计划</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>贪官终究是没有好下场的，这只是就那些已经东窗事发之人来说。对于还游走在法律边缘的领导干部应吸取前车之鉴不要后车之覆。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_explosion_turkey" target="bbc-mirror">伊斯坦布尔蓝色清真寺附近爆炸至少十死</a>
-</h2>
-<p>爆炸发生后，救护车紧急赶往现场，警察已经将这一地区封锁。 一些报道说，这起事件可能是自杀式爆炸而起。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_explosion_turkey" target="bbc-mirror">土耳其：伊斯坦布尔遭自杀炸弹10死15伤</a>
-</h2>
-<p>土耳其伊斯坦布尔市遭自杀式爆炸袭击，造成10人死亡，15人受伤，大多数为德国游客。德国总理默克尔表示，恐怖分子是全人类的敌人。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
