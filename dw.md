@@ -17,6 +17,42 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hbgz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新年第一审 公安部原副部长李东生获刑</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）国家媒体新华社对李东生的庭审内容进行了报道。文章称，1996年至2013年间，李东生曾担任中央电视台副台长、中央政法委员会委员、公安部党委委员、副书记、公安部副部长等职务，并利用职务之便获利。</p>
+<p>
+新华社文章援引主审检查官的话称，2008至2013年，李东生直接索取或通过亲属非法收受财物约2198万元。</p>
+<p>
+文章还称，2013年12月底，中纪委曾宣布，李东生因涉嫌严重违纪违法已被免职。</p>
+<p>
+此外，李东生还是中央防范和处理邪教问题领导小组的核心成员。据中央纪委监察部网站介绍，2014年6月，李东生因涉嫌严中违纪问题，被开除党籍，移送司法机关。</p>
+<p>
+李东生是2016年习近平反腐运动中最新被打下的中共高官。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18972805/17060547" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17060547_401,00.jpg" alt="Zhou Yongkang chinesischer Spitzenpolitiker ARCHIVBILD 14.03.2012" title="周永康于2015年6月被判刑"></a>
+<p>周永康于2015年6月被判刑</p>
+</div> <p>
+<b>周永康的心腹？</b></p>
+<p>
+尽管庭审报道中没有提及李东生与周永康的关联，但2013年底李东生落马时的一些相关报道中，李东生被指与前中共政治局常委、政法委书记周永康关系密切。</p>
+<p>
+香港《明报》曾报道，坊间传言周永康的妻子贾晓烨是由李东生介绍给周的。周永康于2007年十七大后任中央政法委书记，此后一直提携和重用李东生，在进入公安部之前，李东生并无政法工作经历。</p>
+<p>
+去年6月，周永康同样在天津受审，并被判处无期徒刑，剥夺政治权利终身。时隔半年多，李东生于周二（1月12日）被一审判处15年有期徒刑，当庭表示服从判决，不上诉。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hbh0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">至少7名维权律师被中国当局正式逮捕</a>
 </h2>
 <p>
@@ -44,7 +80,7 @@
 <em>使用我们的App，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hbcq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国务院拟成立金融监管协调部门</a>
 </h2>
@@ -729,150 +765,6 @@ rechts
 普京称自己和德国总理默克尔之间的关系"既专业又公开"。他对于与默克尔举行第一次会晤时出现的一些不愉快的事表示遗憾。2007年普京同默克尔第一次举行会晤的时候带着自己心爱的宠物狗。"我本来想让她高兴，"普京说，"但我不知道默克尔害怕狗。后来我知道她不喜欢狗之后，我当然道了歉。"</p>
 <p>
 普京同默克尔第一次举行会晤时，普京心爱的拉普拉多宠物狗也在场。这条狗生性顽皮，见到默克尔之后上前嗅来嗅去。事情过后有人怀疑，普京故意带着狗参加这场会晤，目的就是想吓倒默克尔。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HbCa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众美国表歉意   新年新车新篇章？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）大众集团曝出操纵尾气数据丑闻后，该集团董事会主席兼首席执行官穆勒 （Matthias Müller)首次正式访问美国，并对该公司操纵数据的行为表示歉意。</p>
-<p>
-底特律车展前夕，穆勒在当地时间本周日晚间（1月10日）接受了媒体的采访，他说："我们知道，我们让客户、相关政府部门以及广大的美国民众深感失望。……我为大众犯下的错误道歉。"他还做出承诺，这家汽车业巨头会担负起纠正错误的责任。</p>
-<p>
-在新闻发布会上，穆勒同时宣布了一项投资计划，表示大众计划投资9亿美元在美国生产新的中型运动汽车SUV。他指出，这笔投资到大众查塔诺加厂（Chattanooga）的资金将创造约2000个就业岗位。</p>
-<p>
-穆勒还强调，对大众来说，美国"现在并且将来继续会是一个主要市场。"他还说，新SUV汽车将在今年年末投入生产。</p>
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="18841145">
-<div class="mediaItem" data-media-id="18841145">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2015/bchi151110_001_vw_01v_sd"><input type="hidden" name="file_duration" value="179"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="丑闻缠身的大众公司"><input type="hidden" name="media_id" value="18841145"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2015/bchi151110_001_vw_01v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">	02:59
-</span>
-</div>
-
-</div>
-
-<div class="teaserContentWrap share" style="display:none;">
-<div class="buttons">
-<span class="button right closeShare"></span>
-</div>
-<div class="shareInfo">
-<h4>分享</h4>
-<h2>丑闻缠身的大众公司</h2>
-<p>
-<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/1682/18841145">发送</a>
-<span dir="ltr">
-<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1H3RR%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8', '18841145', '18', 'facebook')">Facebook</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8+http%3A%2F%2Fdw.com%2Fp%2F1H3RR%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8', '18841145', '18', 'twitter')">推特</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8%2Fav-18841145%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8', '18841145', '18', 'google')">Google+</a>
-</span>
-
-<span dir="ltr" class="share_whatsapp" style="display: none;">
-<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8%2Fav-18841145%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8', '18841145', '18', 'whatsapp')">Whatsapp</a>
-</span>
-
-<script type="text/javascript">
-$(document).ready(function(){
-if (typeof MobileEsp != undefined) {
-if (MobileEsp.DetectIphoneOrIpod() || MobileEsp.DetectAndroid()) {
-$('.share_whatsapp').show();
-}
-}
-});
-</script><span dir="ltr" class="share_tumblr">
-<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8%2Fav-18841145%3Fmaca%3Dzh-Tumblr-sharing&name=%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8', '18841145', '18', 'tumblr')">Tumblr</a>
-</span>
-
-
-
-<span dir="ltr" class="share_qzone">
-<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8%2Fav-18841145%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8', '18841145', '18', 'qzone')">Qzone</a>
-</span>
-
-
-
-<span dir="ltr" class="share_weibo">
-<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8%2Fav-18841145%3Fmaca%3Dzh-Weibo-sharing&title=%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8', '18841145', '18', 'weibo')">Weibo</a>
-</span>
-
-
-
-<span dir="ltr" class="share_renren">
-<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8%2Fav-18841145%3Fmaca%3Dzh-Renren-sharing&title=%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8', '18841145', '18', 'renren')">Renren</a>
-</span>
-
-
-
-<span dir="ltr" class="share_douban">
-<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8%2Fav-18841145%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8', '18841145', '18', 'douban')">Douban</a>
-</span>
-
-
-
-<span dir="ltr" class="share_kaixin">
-<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8%2Fav-18841145%3Fmaca%3Dzh-Kaixin-sharing&title=%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8', '18841145', '18', 'kaixin')">Kaixin</a>
-</span>
-
-
-
-<span dir="ltr" class="share_digg">
-<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8%2Fav-18841145%3Fmaca%3Dzh-Digg-sharing&title=%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8', '18841145', '18', 'digg')">Digg</a>
-</span>
-
-
-
-<span dir="ltr" class="share_newsvine">
-<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8%2Fav-18841145%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB%E7%9A%84%E5%A4%A7%E4%BC%97%E5%85%AC%E5%8F%B8', '18841145', '18', 'newsvine')">Newsvine</a>
-</span>
-
-
-</p>
-<p><strong>固定链接</strong> http://dw.com/p/1H3RR</p>
-</div>
-</div>
-<div class="teaserContentWrap information">
-<h2>丑闻缠身的大众公司</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div>
-<p>大众已经承认在全球销售的约1100万辆柴油汽车上
-<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E5%B0%BE%E6%B0%94%E9%97%A8%E5%A5%A5%E8%BF%AA%E6%89%BF%E8%AE%A4%E5%AE%89%E8%A3%85%E8%BF%9D%E7%A6%81%E8%BD%AF%E4%BB%B6/a-18873326">安装了造假软件</a>
-，以在尾气排放的环境污染监测中蒙混过关。涉及的品牌包括大众、奥迪、西雅特（Seat）以及斯柯达（Skoda）。</p>
-<p>
-这款被称为"减效装置" （defeat device）的软件可以识别一辆汽车是否正处于尾气排放测试的状态，如果是测试状态，汽车会完全启动尾气过滤装置。而在正常行驶的过程中，相关车辆的尾气污染物排放量则远远高于测试时的排放量。</p>
-<p>
-丑闻给大众的公信力带来重创，全球多个国家已对大众
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%8F%B8%E6%B3%95%E9%83%A8%E7%8A%B6%E5%91%8A%E5%A4%A7%E4%BC%97%E8%BF%9D%E5%8F%8D%E6%B8%85%E6%B4%81%E7%A9%BA%E6%B0%94%E6%B3%95/a-18958341">展开了相关调查</a>
-。</p>
-<p>
-大众没有透露穆勒在美国的日程安排，但美国环境保护局称，穆勒将在本周三（1月13日）与美国环境保护局局长迈克卡锡（Gina McCarthy）见面。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
