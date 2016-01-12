@@ -39,7 +39,7 @@
 </h2>
 <p>台湾原住民团体周二从东台湾北上，至三位总统参选人党部要求台湾未来的总统签署承诺书，尊重部落的土地权与自治权。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_ivory_price_drop" target="bbc-mirror">专家声称打击象牙交易促使象牙价格下降</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>铜锣湾书店案掀港人续领BN(O)热潮，虽改变不了事情发展，但却反映港人的离心和对政府已不再信任。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160112_applecar" target="bbc-mirror">特斯拉：苹果研发自动汽车已是公开的秘密</a>
 </h2>
