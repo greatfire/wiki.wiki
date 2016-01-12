@@ -519,7 +519,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hbms?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">官方：伊斯坦布尔爆炸或涉及“恐怖活动”</a>
 </h2>
@@ -741,7 +741,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hbcq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国务院拟成立金融监管协调部门</a>
 </h2>
