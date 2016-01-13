@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_pop_cities" target="bbc-mirror">BBC数据揭秘：流行歌曲也有“姐妹城市”？</a>
+</h2>
+<p>你知道吗？天后碧昂斯在苏丹也是个众人皆知的偶像；来自巴西的词曲作者阿曼兰提（Rodrigo Amarante）在乌兹别克斯坦也有人追随。而当英国创作歌手李欧赛耶（Leo Sayer）在秘鲁也是位公众人物。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_leung_chun_ying_policy" target="bbc-mirror">香港特首梁振英施政报告：“一带一路”成重点</a>
 </h2>
 <p>香港行政长官梁振英周三上午发表施政报告，提及“一带一路”达四十多次。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>韩国总统朴瑾惠表示，对朝鲜核试验必须采取更加严厉的制裁，而中国的支持至关重要。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2016/01/160113_china_watch" target="bbc-mirror">透视中国：毛泽东雕像的兴衰与红色遗产</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_obama_state_of_the_union" target="bbc-mirror">奥巴马发表任内最后一份国情咨文：“聚焦未来”</a>
 </h2>
 <p>美国总统奥巴马星期二（1月12日）晚间发表任内最后一份国情咨文时表达了他对美国未来的乐观愿景，并呼吁美国人不要对未来有所恐惧。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_hongkong_policy_address" target="bbc-mirror">梁振英发布施政报告　2017年特首选举前哨</a>
-</h2>
-<p>香港行政长官梁振英周三上午将发表任内最后一份涵盖全年的施政报告，外界亦视这一份施政报告为梁振英争取连任的政纲。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
