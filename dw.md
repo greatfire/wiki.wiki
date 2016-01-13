@@ -17,6 +17,102 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HcTi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“艾未未风波”后，乐高修改销售政策</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在因拒绝中国艺术家艾未未的订单而遭受批评之后，著名玩具制造商乐高（Lego）决定今后不再询问大笔订单买主的订购用途。乐高集团周二宣布，从今年1月1日起，该公司面对大笔订单不再询问“用途”，这样可以避免“误会”。<br><br>
+去年，在拒绝了艾未未的订单之后，乐高公司遭到强烈批评。该公司当时解释，作出这一决定的原因是，这位中国艺术家订购乐高积木是要“用于政治作品”。艾未未在得到这一回复之后表示十分惊愕。之后他得到了很多粉丝捐赠的乐高积木，用于制作“安迪·沃霍尔/艾未未”展览中的一件艺术作品。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18975826/18819789" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18819789_401,00.jpg" alt="London Ai Weiwei Lego Sammelaktion Auto Tim Marlow" title="英国皇家艺术学院艺术总监Tim Marlow也为艾未未捐赠乐高积木"></a>
+<p>英国皇家艺术学院艺术总监Tim Marlow也为艾未未捐赠乐高积木</p>
+</div>
+<p><br><br>
+据美联社报道，在被问到乐高公司新的销售政策是否是对艾未未事件的回应时，该玩具生产商的发言人在一封电子邮件中回复道，已经有人提出乐高是否支持人权和言论自由的问题，而他们的回答是：“我们一直在这么做，未来也会继续下去——因为这就是乐高的核心精神所在……我们希望新的规定能够更明确地表达我们的立场。”<br><br></p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%90%E9%AB%98%E4%B8%8D%E6%84%BF%E6%8F%90%E4%BE%9B%E7%A7%AF%E6%9C%A8-%E8%89%BE%E6%9C%AA%E6%9C%AA%E8%87%AA%E6%9C%89%E5%8A%9E%E6%B3%95/a-18804897" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">乐高不愿提供积木 艾未未自有办法</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>乐高公司拒绝向中国艺术家艾未未提供大量积木进行艺术创作后，艾未未决定创建新项目维护言论自由，并将在多个城市设立捐赠乐高积木收集点。另外，中国官媒对乐高的决定予以肯定。 (26.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%89%BE%E6%9C%AA%E6%9C%AA%E4%BD%9C%E5%93%81%E7%99%BB%E9%99%86%E6%81%B6%E9%AD%94%E5%B2%9B/a-17958558" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">艾未未作品登陆“恶魔岛”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>位于旧金山的阿尔卡特拉斯（Alcatraz）原本是一座关押着危险罪犯的监狱，它也被称作是恶魔岛。现在这座岛屿已经成为了一个观光景点。从9月份起，这里将举办艾未未作品展。
+(26.09.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%89%BA%E6%9C%AF%E5%83%8F%E5%81%9A%E7%88%B1%E5%BE%88%E9%9A%BE%E5%AE%9A%E4%B9%89/a-18820837" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“艺术像做爱，很难定义”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>为了争取艾未未来该校授课，柏林艺术大学努力了好几年。上周日（11月1日），艾未未在这里举行了第一场公开课。台上，这位著名中国艺术家时而陷入沉默，时而语出惊人。 (02.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p><strong>艾未未：乐高是一种人人皆可使用的语言</strong><br><br>
+艾未未在社交网站推特（Twitter）上转发了相关的消息，并称之为“明智之举”。“乐高是一种语言，人人都可以欣赏它，根据自己的意愿去使用它，而这就是言论自由的精神所在”，这位目前身在德国的中国艺术家在接受美联社电话采访时说。<br><br>
+艾未未还透露，去年12月份已经在墨尔本开幕的上述展览使用了一家中国公司出产的类似玩具积木。他说：“它们看起来差不多，但是价格却比乐高要低很多。”<br><br>
+其实在2014年的另一次有关政治犯和政治流亡主体的艺术展览中，艾未未就曾使用过真品乐高积木，那个时候乐高公司并未对他提出任何异议。<br><br>
+近年来，中国市场成为乐高公司销售业绩增长的主要动力来源。去年，该公司在上海开设了分支机构，此前这家丹麦玩具公司已经在中国拥有生产基地。<br></p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HcTH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际足联宣布解雇秘书长瓦尔克</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）国际足联本周三宣布已于上周六解除了瓦尔克（Jerome Valcke)的秘书长职务，双方的雇佣关系也立即终止。先前，瓦尔克已被国际足联
+<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E8%B6%B3%E8%81%94%E7%A7%98%E4%B9%A6%E9%95%BF%E8%BA%AB%E9%99%B7%E8%85%90%E8%B4%A5%E4%B8%91%E9%97%BB/a-18722574">暂停秘书长工作</a>
+。迄今担任国际足联副秘书长的马库斯·拉特纳（Markus Kattner) 将继续主管事务。</p>
+<p>
+上周四，由德国人汉斯-约阿希姆·埃克特(Hans-Joachim Eckert)领导的国际足联道德委员会调查小组正式对瓦尔克展开调查。该调查小组建议对瓦尔克处以10万瑞郎罚款及
+<a href="http://dw.com/zh/fifa%E9%81%93%E5%BE%B7%E5%A7%94%E5%91%98%E4%BC%9A%E5%BB%BA%E8%AE%AE%E5%AF%B9%E7%93%A6%E5%B0%94%E5%85%8B%E7%A6%81%E8%B6%B39%E5%B9%B4/a-18962361">"禁足"9年</a>
+，即未来9年里禁止其从事与足球有关的一切活动。瓦尔克被指在2014年巴西世界杯上通过黑市门票交易中饱私囊。</p>
+<p>
+瓦尔克曾是法国canal+电视台的记者，2003年加入国际足联后担任市场与电视总监，自2007年起担任国际足联秘书长。去年9月，瓦尔克被国际足联暂停职务。10月8日，国际足联道德委员会对其予以"禁足"45天的处罚，之后又将"禁足令"再次延长45天。</p>
+<p>
+<b>"布拉特显然在一条船上"</b></p>
+<p>
+瓦尔克曾是现今被"禁足"8年的国际足联主席、瑞士人布拉特的左右手。据悉，在瓦尔克一案中，国际足联也针对布拉特展开了调查。《星期日世界报》援引一位匿名国际足协官员称："在这件事中，布拉特显然在一条船上。他本应制止瓦尔克。"国际足联道德委员会的调查人员认为，布拉特也通过世界杯决赛阶段的门票出售中饱私囊，此外，有证人称，在正式宣布主办国前的谈判阶段，布拉特就说过，2020年世界杯主办权非卡塔尔莫属。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18975799/18975113" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18975113_404,00.jpg" alt="Guatemala Brayan Jimenez Ex-Verbandspräsident Guatemalas festgenommen" title="危地马拉足协前主席吉梅内兹（Bryan Jimenez）1月12日被逮捕"></a>
+<p>危地马拉足协前主席吉梅内兹（Bryan Jimenez）1月12日被逮捕</p>
+</div> <p>
+<b>危地马拉足协前主席被捕</b></p>
+<p>
+另据危地马拉总检察院公布的消息，数周来一直在逃的危地马拉足协前主席吉梅内兹（Bryan Jimenez）在危地马拉市一所公寓里被逮捕，并交给刑事法官询问。美国当局指控吉梅内兹和其他十几名中南美足球官员涉嫌腐败。危地马拉对吉梅内兹下达了逮捕令，美国则申请将其引渡。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HcSv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">去岁德国财政现巨额盈余</a>
 </h2>
 <p>
@@ -313,7 +409,7 @@ rechts
 </div>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HcJt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆警察局新闻处处长宣布辞职</a>
 </h2>
@@ -792,73 +888,6 @@ rechts
 北威州州长克拉夫特（Hannelore Kraft）认为目前将受到判决的犯罪分子遣送回国的可能性很小。她在一场电视脱口秀中说："这些人多数来自阿尔及利亚和摩洛哥。即便他们犯罪被判了刑，理论上我们可以把他们遣送回国，但是他们的国家根本就不想接收。在这个问题上我们还需要做出修改。"</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HbyZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">王健林再出手 万达买下好莱坞“传奇”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国地产及娱乐巨头大连万达集团在京宣布，以不超过35亿美元现金（约230亿元人民币）收购美国传奇影业公司。该并购成为史上中国企业海外最大规模的文化并购交易。中国首富、万达集团董事长王健林期望通过此举，为万达打造完整的电影制作和院线产业链，以拓展其在国际电影市场的竞争力和影响力。</p>
-<p>
-据《纽约时报》消息，传奇影业最早创建于2000年，是美国独立的电影制作公司，其业务包括电影、电视、数字媒体以及动漫等。该公司曾制作过《蝙蝠侠》系列、《超人：钢铁之躯》、《宿醉》、《侏罗纪世界》等卖座大片。该公司即将上映的影片包括《哥斯拉》的续集，以及根据流行视频游戏改编的《魔兽争霸》。</p>
-<p>
-<b>万达集团的电影雄心</b></p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18973895/18972785" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18972785_404,00.jpg" alt="China Wang Jianlin Wanda Group übernimmt US-Firma Legendary Entertainment" title="万达集团董事长王健林：谁更早与中国合作，谁就能更早受益。
-"></a>
-<p>万达集团董事长王健林：谁更早与中国合作，谁就能更早受益。
-</p>
-</div> 
-<p>
-由王健林领军的万达集团起步于房地产业，他一手创建的万达商业帝国涵盖巨型商业地产开发项目、五星级酒店、度假村、连锁百货、影视制作，以及亚洲最大的电影院线。集团总资产达到345亿美元，年收入165亿美元。近年来，万达集团志在进一步扩张它的文化产业版图。早在2012年，万达集团已斥资31亿美元收购美国第二大院线运营商AMC的100%股权；2015年，万达集团旗下的上市公司万达院线又以22.46亿元全资收购澳洲第二大院线公司Hoyts。</p>
-<p>
-据中国电影信息网站"时光网"报道，凭借前面两次收购，万达已成为全球规模最大的院线运营商，截至到2015年第三季度，万达院线在国内拥有207家影院、1849块银幕，在全球拥有近600家影院、7000多块银幕，形成了强大的规模效应。现在万达已将目光投向位于产业链条上游的影视制作，以期进一步扩大海外市场的发展。</p>
-<p>
-<b>文化输出还是土豪炫富？</b></p>
-<p>
-收购传奇影业是万达在美国娱乐行业的第二次大手笔。有网民称之为"土豪戏码再次上演"，专业人士又是如何认为的呢？万达在官方声明里表示，此次收购将帮助传奇影业在中国电影市场上获得更多市场机会。之前好莱坞公司长期以来受困于中国严格的审查制度和进口片配额限制的局面也会就此改变。万达董事长王健林在北京的记者会上表示，万达收购传奇影业股权，既有知识产权方面的原因，也是看中该公司的电影。他认为，世界电影市场的发展前途就在中国。电影界人士谁更早认识到这点，谁更早与中国合作，谁就能更早受益。</p>
-<p>
-《纽约时报》引述业界专家分析称，这笔交易对万达和传奇双方都有利可图。传奇影业的制作通常以大预算、特技效果赚取眼球的电影为方向，而这招对中国观众来说，正是投之所好。万达能为传奇影业制作的影片带来更多资金和观众，而这些片子也更易进入中国严格控制的市场。该报认为，万达对美国影业的并购行为具有政治上的意义，有着退役军官背景的王健林与中国政府关系密切，他正在帮助中国政府在全球娱乐产业中实现深化中国影响力的目标。</p>
-<p>
-<b>好莱坞：外来的和尚难念经？</b></p>
-<p>
-近年来，好莱坞不乏电影业巨头并购的个案。日本索尼公司曾先后收购了位列好莱坞八大电影公司的哥伦比亚和米高梅公司。索尼的哥伦比亚公司收购并非一路坦途。哥伦比亚被收购时积有14亿美元债务，公司里的精英人才流失，创作生产力极差。到1994年，债务高达27亿美元。经过历时漫长的内部大整顿，"索尼-哥伦比亚"在经营多年之后才得以力挽其颓势。而米高梅公司的收购对于索尼更是一场噩梦。米高梅多年来惨淡经营，已于2010年宣布破产。</p>
-<p>
-万达在收购传奇影业后，在电影的制作上将拥有更多的话语权和国际参与度，但是否能在短期之内取得收益还有待进一步观察。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hbw6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：一落千丈的德波关系</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）这一切不符合逻辑：今年7月，波兰和德国将共同庆祝25载友好睦邻关系，因为25年前，民主转型后的波兰与统一后的德国签订了友好条约。这是一个跨时代的事件，可以和1963年永久结束德法敌对的《爱丽舍条约》相媲美。而现在，在庆祝之年里，在波兰民族保守主义政党"法律和正义党"（PiS)当政仅两个月之后，德国与波兰的关系就一落千丈。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-18973742/18376317" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18376317_404,00.jpg" alt="Dudek Bartosz Kommentarbild App" title="本文作者、德国之声波兰语组主任Bartosz Dudek"></a>
-<p>本文作者、德国之声波兰语组主任Bartosz Dudek</p>
-</div>
-<p>如果谁把责任仅仅归咎于雅罗斯瓦夫·卡钦斯基（Jaroslaw Kaczynski） 的政党一方，未免太简单化了。德国政治家或德国籍欧盟政治家就波兰令人担忧的发展趋势提出的批评虽然从本质上讲有据可依，但在许多情况下，这些言论都只是源于无知。对一个上个世纪在德国的"监管"下数百万国民成为受害者的国家，使用"置于监护之下"、采取"惩戒措施"这样教训、甚至军事口吻的表达会引发最坏的联想，而影响范围决不仅限于本就有敌视德国倾向的"法律和正义党"选民。因此，柏林或者布鲁塞尔的德国政治家应该就事论事，仔细掂量自己的用词用语，或者宁可让其他欧盟国家的政治家率先提出批评意见。如果对自豪的波兰人民有所了解，应该知道来自德国政治家之口的威胁只会起到完全相反的作用，甚至让情况变得更糟。</p>
-<p>
-影响波及欧盟</p>
-<p>
-（双方）失言或者被视为失言所付出的代价相当巨大。这会带来很大的风险。德波关系的意义超出了普通的邻国关系。它是欧盟的一大支柱，也是一株需要很多耐心和理解才能成长的柔弱的小苗。没有相互信任和设身处地理解对方，这株小苗就不能健康成长。</p>
-<p>
-如果德波之间的危机让欧盟业已存在的问题扩大，那将是不合逻辑而且可悲的。预防并阻止双方关系一落千丈是政界，也是两国公民社会的任务。只有这样，具有跨时代意义的德波友好条约25周年庆祝才能在友好，而不是在隔膜冰冷的气氛中进行。</p>
-<p>
-<i><strong>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong></i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
