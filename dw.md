@@ -17,6 +17,114 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HcXd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟下半年决定是否给予中国市场经济地位</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）欧盟28个成员国专员周三（1月13日）首次就是否应给予中国市场经济地位举行磋商，未来数月将继续就此展开讨论。欧委会副主席提默曼（Frans Timmermans）表示，预计将于下半年作出决定。欧委会主席容克（Jean-Claude Juncker）指出，必须全方位审视该议题，因对国际贸易和欧洲经济有重要的影响。</p>
+<p>
+2001年中国加入世贸组织。当时，世贸组织裁定，中国国内价格并非由供求关系、而是国家决定。因此，欧盟可对中国进口产品征收惩罚性关税，以保护本国市场、防止倾销。世贸组织的这一规定有效期为15年，至2016年12月11日截止。在欧洲，如果要改变中国的市场地位，必须由欧盟议会、欧盟理事会代表各成员国予以同意。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BB%99%E4%BA%88%E4%B8%AD%E5%9B%BD%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E%E5%9C%B0%E4%BD%8D%E6%AC%A7%E7%9B%9F%E5%B1%95%E5%BC%80%E8%BE%A9%E8%AE%BA/a-18970885" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">给予中国市场经济地位？欧盟展开辩论</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧盟将就今年12月是否给予中国市场经济地位开启辩论。欧盟的难题是：一方面要防止中国采取贸易报复行动，另一方面还要保护重要工业不受倾销产品的损害。 (11.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%BC%BA%E5%8A%BF%E8%B7%BB%E8%BA%AB%E5%9B%BD%E9%99%85%E8%88%9E%E5%8F%B0%E7%9A%84%E4%B9%A0%E8%BF%91%E5%B9%B3/a-18942425" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：强势跻身国际舞台的习近平</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国新闻电视台N24周五（12月25日）认为，中国在解决叙利亚冲突中发挥的作用表明中国正在不声不响地跻身于国际政治舞台。中国所取得的外交胜利令观察员们刮目相看。瑞士德语报纸《每日导报》对中国足球运动予以了关注。
+(25.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E4%B8%80%E5%B9%B4%E5%8E%BB%E4%B8%80%E6%AC%A1%E4%B8%AD%E5%9B%BD%E5%BE%88%E5%A5%BD/a-18817297" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔：一年去一次中国很好</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国总理默克尔在结束中国行之前表示，德国原则上支持中国获得“市场经济地位”，同时两国政府领导人指出，有意在2016年前就停止通过电脑进行的工业间谍活动达成协议。
+(30.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E7%9A%84%E5%B8%82%E5%9C%BA%E4%B8%8E%E7%9C%9F%E7%9B%B8/a-18679840" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：中国的市场与真相</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国的经济形势以及即将举行的抗战胜利阅兵式是本期德语媒体关注的话题。
+(28.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>2015年3月，欧盟曾对中国的不锈钢冷轧钢板征收反倾销关税。此前，双方曾就太阳能电池板等产品发生贸易争端。</p>
+<p>
+北京在国内经济增速放缓的压力下，也在推动实现市场经济地位。</p>
+<p>
+欧盟外交人士则担心，若拒绝给予中国市场经济地位，或对欧中关系带来冲击波。</p>
+<p>
+欧盟制造业坚决要求维持现状。这一立场也受到美国支持。</p>
+<p>
+位于布鲁塞尔的工业游说组织Aegis发言人内什克（Milan Nitzschke）表示，给予中国市场经济地位将对欧盟工业带来巨大的消极影响。</p>
+<p>
+欧盟面临困境的钢铁工业CEO周二（1月12日）与欧盟能源专员卡涅特（Miguel Arias Canete）会面，并直接表明立场。卡涅特也参与周三的讨论。</p>
+<p>
+位于华盛顿的经济政策研究所（EPI）预计，如果给予中国市场经济地位，欧盟产出可能将减少约2%的GDP，并损失数百万就业岗位。</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HcYk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：在资本主义中摸索的中国</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）《时代在线》周三在一篇题为"市场经济：中国在资本主义中摸索"（Marktwirtschaft : China tastet sich in den Kapitalismus ）的文章中指出，由于政策反复以及不良的沟通，中国迄今无法成功阻止景气衰退，而中国经济的跌宕起伏也波及了德国企业。</p>
+<p>
+"中国经济正经历严重放缓，而且波及了德国。去年中国官方公布的经济增速'仅有'7%，创下25年来的新低。两位数增长的时代已成往事。但人们必须注意，与几年前相比，中国经济又有所成长。即使增长率降低，其总合依旧意味着绝对的大幅增长。至于中国官方公布的统计有多可信，那又是另一个问题。"</p>
+<p>
+"中国的景气衰退，部分是北京政府有意而为之。共产党希望减少对出口的依赖，将经济转向以内需为导向。世界出口大国德国因此受到影响，尤其是汽车行业和机械制造业。"</p>
+<p>
+文章接着指出，中国股市在新年开局后，沪深股市大幅低开，两度触发熔断机制。德国股市也出现下跌，全球油价随之下滑。"为何全球投资者的反应如此惊慌？答案很简单：在过去几年里，全球经济增长的大约一半来自中国。当地的经济学者形容中国是全球火车头。长时间以来，中国与美国竞争着'全球最大经济体'的头衔，究竟谁先谁后，没有人能说得清楚。"</p>
+<p>
+文章指出，多月来，北京政府几乎是以笨拙的手法应对其股市的动荡不安。股市继续大幅波动，许多股票被过度炒作。监管机构出台了各种严厉措施，但多数未见成效。"政策的反复以及沟通不良：中国政府同时犯下了多项决定性的失误，安联首席顾问、太平洋投资管理公司前高管埃利安(Mohamed A. El-Erian)如此说道。"</p>
+<p>
+"北京越出手干预，投资者就越发不安。德国墨卡托中国研究中心（MERICS）的何珊卓(Sandra Heep)指出：'如今形成了一个印象，即中国政府无法再控制住局面。'她表示，中国冲动地尝试实施紧急措施，是源自于北京政府难以解决的自相矛盾：一方面中国政府希望能继续控制经济，另一方面又渴望能从自由市场力量的有效竞争中获益-也因此才开放金融市场。何珊卓指出：'只有共产党交出权力，才能成功解决这样的矛盾状况。'"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18976138/18971020" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18971020_401,00.jpg" alt="Pakistan Friedensgespräche Afghanistan - Taliban in Islamabad" title="阿富汗、中国、美国和巴基斯坦1月11日就阿富汗问题举行四方会谈"></a>
+<p>阿富汗、中国、美国和巴基斯坦1月11日就阿富汗问题举行四方会谈</p>
+</div>
+<p><b>和平使者</b></p>
+<p>
+阿富汗、中国、美国和巴基斯坦周一就终结阿富汗问题举行四方会谈，会议的主要目的是重启和平进程，与塔利班展开和谈。《柏林报》在题为"中美担任和平使者"（China und USA als Friedensstifter)的文章中指出，美国与中国罕见地共同扮演起"和平使者"角色。这两大势力在东亚正进行军事和外交对抗，但在阿富汗问题上，美国和中国又需要彼此的协助。</p>
+<p>
+"华盛顿需要中国的斡旋，以说服巴基斯坦军事高层参与阿富汗会谈。中国则担心战争地区的极端伊斯兰主义，可能对穆斯林人口居多的新疆自治区带来影响。"</p>
+<p>
+"关键的还有中国向巴基斯坦承诺的多达460亿美元的经济走廊协议。北京对这条通往西方的新丝绸之路抱以极高的经济期望。阿富汗政府顾问塔曼·阿希（Tamam Asey）在宣布中国愿与地缘政治竞争者美国共同在兴都库什担任和平使者时表示：'历史中不乏案例显示，崛起的势力因为邻国的局势动荡而没落。' "</p>
+<p>
+[摘编自其它媒体，不代表德国之声观点]</p>
+
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HcTi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“艾未未风波”后，乐高修改销售政策</a>
 </h2>
 <p>
@@ -409,7 +517,7 @@ rechts
 </div>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HcJt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆警察局新闻处处长宣布辞职</a>
 </h2>
@@ -825,69 +933,6 @@ rechts
 伊斯坦布尔发生爆炸后，德国外交部发出旅游警告。土耳其是德国人喜爱的旅游目的地之一。在外交部发表的一份声明中称，"德国游客应避免前往当地大型集会等人流密集的公共场所和旅游景点。"</p>
 <p>
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hc1n?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：无需惧怕中国</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国化工集团本周一宣布收购德国特种机械制造商克劳斯玛菲（KraussMaffei）。这场中国企业在德最大的一次收购活动引起了德语媒体关注。瑞士《新苏黎世报》在经济栏目中写道，"中国投资商的德国采购清单上主要是中型机械制造商"，而主要制造橡胶和塑胶生产、加工机械设备的克劳斯玛菲正符合中国的"捕食模式"。</p>
-<p>
-"中国很清楚，自己在机械制造的技术上还落后5至10年。因此，中国投资者主要锁定的是专业技术。与西方买家相较，对他们而言，利润率或许还不是最优先的考量。不过人们不用担心整个设施会立刻被转移至中国。中国买家清楚知道，技术知识是与员工捆绑在一起的，最好还是努力留住人才。他们经常让德国企业继续自由发展，着眼的是长远的未来。"</p>
-<p>
-作者认为，中化集团的问题在于，它是一家国有企业。"国有集团理所当然会实践共产党的经济策略。他们能获得补贴贷款，而私人投资者则处于劣势，这在企业收购活动中形成不公平竞争。与此同时，若禁止此类收购行为，又会大幅限制欧洲业主的权益，甚至可能引发贸易战。"</p>
-<p>
-文章最后写道："要求（中国）国有企业展现更多透明度，几乎不可能有所成效。与此同时，在对外国直接投资的公开程度上，即便是与其他新兴工业化国家相比，中国都是非常有限的。中国在欧洲几乎能畅行无阻地投资，但却对外国企业设下高准入门槛。这样不对等的情况正是欧洲必须致力排除的。在中国锁定大收购目标-例如先正达（Syngenta）-的同时，缺乏互惠和公平的状况或将激起工业国家的反制行动。"</p>
-<p>
-<span lang="EN-GB"></span></p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18974095/18971356" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18971356_401,00.jpg" alt="Deutschland KraussMaffei" title="总部设于慕尼黑的克劳斯玛菲主要制造橡胶和塑胶生产、加工机械设备"></a>
-<p>总部设于慕尼黑的克劳斯玛菲主要制造橡胶和塑胶生产、加工机械设备</p>
-</div>
-<p></p>
-<p>
-针对中化集团收购位于慕尼黑的企业克劳斯玛菲，《南德意志报》一篇题为"不用惧怕中国"（Keine Angst vor China)的署名文章中指出，"对伪爱国者而言，这样的消息如同一份中国正拆解德国工业的证据"，人们认为中化集团将转移德国的厂房至生产成本较低的中国，但此一担心毫无根据。</p>
-<p>
-"中国投资者的加入是一种褒扬。为了满足不断成长的中产阶级的需求，他们开始收购一些中国无法提供的：品质和高科技。生产厂房可以被迁移，但却无法带走那些拥有多年专业知识和技术的人力。中国的许多投资者都知道这一点。而这个新所有者为德国开启了进入一个庞大市场的大门。"</p>
-<p>
-[摘编自其它媒体，不代表德国之声观点]</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hbzv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北威州长：遣送部分犯罪难民可能性很小</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国联邦刑警局局长慕尼希（Holger Münch）在接受柏林-勃兰登堡广播电台采访时说，有组织犯罪往往是通过一些有科层结构的犯罪团伙组织实施的犯罪行为，但是"（在科隆跨年夜的问题上）我们没有看到有组织犯罪的痕迹"。不过有一点是非常清楚的，这些嫌疑人之间存在过交流和联系。</p>
-<p>
-慕尼希还说，提议在跨年夜当晚在科隆以及德国多个城市对女性实施性侵害的发起人来自不同地区，"通常来说他们都是在社交网络平台上相互联络"。</p>
-<p>
-<b>国外已有先例</b></p>
-<p>
-慕尼希说，现在必须调查清楚这些人是如何相互联系相互约定的，这样才能防止未来再发生类似的案件。他补充说，这样的案件往往发生在人流密集的场合，以前在瑞典、奥地利和瑞士也出现过类似的案例。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18973979/17256468" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17256468_401,00.jpg" alt="Große Koalition CDU und SPD einigen sich 27. Nov. 2013 Kraft " title="北威州州长克拉夫特"></a>
-<p>北威州州长克拉夫特</p>
-</div> <p>
-<b>550多起报案</b></p>
-<p>
-目前科隆当地警方已经接到553起报案。其中大约45%的案件与性骚扰有关。警方已经列出23个人名，有证据证明这些人实施过犯罪行为。负责各地火车站内治安的联邦警察对32名嫌疑人进行立案调查，这其中多数是难民申请者。</p>
-<p>
-北威州州长克拉夫特（Hannelore Kraft）认为目前将受到判决的犯罪分子遣送回国的可能性很小。她在一场电视脱口秀中说："这些人多数来自阿尔及利亚和摩洛哥。即便他们犯罪被判了刑，理论上我们可以把他们遣送回国，但是他们的国家根本就不想接收。在这个问题上我们还需要做出修改。"</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>

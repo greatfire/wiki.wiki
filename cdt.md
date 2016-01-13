@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1zg4pcthrwbwl.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d2tnzki5qovk8o.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,9 +21,51 @@
                 <td></td>
                 
         
-        <td><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d2tnzki5qovk8o.cloudfront.net">https://d2tnzki5qovk8o.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/><a href="https://d3l3lkinz3f56t.cloudfront.net">https://d3l3lkinz3f56t.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d2tnzki5qovk8o.cloudfront.net">https://d2tnzki5qovk8o.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/><a href="https://d3l3lkinz3f56t.cloudfront.net">https://d3l3lkinz3f56t.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/01/%E3%80%90%E9%BA%BB%E8%BE%A3%E6%80%BB%E5%B1%80%E3%80%91%E5%85%A8%E7%90%83%E9%A6%96%E5%B1%8A%E8%9B%A4%E4%B8%9D%E5%A4%A7%E4%BC%9A%E6%88%90%E9%83%BD%E4%B8%BE%E8%A1%8C/" target="cdt-mirror">【麻辣总局】全球首届蛤丝大会成都举行</a>
+</h2>
+<p><p><strong>相关背景：</strong></p>
+<blockquote><p>2000年10月，一名香港女记者因为连续追问“中央钦定特首”的敏感问题而使得江泽民大怒。这名成为那段“江泽民怒斥香港记者”知名视频的主角之一的香港记者就是张宝华。张宝华在新浪微博注册账号并认证之后不久，“蛤丝现象”的兴起使得她的微博意料之外地成为了“蛤丝聚集地”，她发的任何一条微博下面几乎都有大量蛤丝的膜拜、调侃，她从起初的不知所谓，到坦然接受，最后甚至主动和微博上的蛤丝们用“膜蛤语录”互动，以及组织线下网友见面会。</p>
+<p>2015年，江选研讨会作者黄薄码的文章<a href="http://chinadigitaltimes.net/chinese/2015/03/%E9%A6%99%E6%B8%AF%E8%AE%B0%E8%80%85%E5%88%B0%E5%BA%95%E8%B7%91%E7%9A%84%E6%9C%89%E5%A4%9A%E5%BF%AB%EF%BC%9F/" target="_blank">《香港记者到底跑的有多快？》</a>向其读者详细介绍了“向长者提问的女记者”张宝华，也使得她在那次采访十余年后，进入了大陆蛤丝们的视野。</p>
+<p>相关阅读：</p>
+<p><a title="纽约时报 | “膜蛤文化”盛行中国网络 或为影射习近平" href="http://chinadigitaltimes.net/chinese/2015/10/%E7%BA%BD%E7%BA%A6%E6%97%B6%E6%8A%A5-%E8%86%9C%E8%9B%A4%E6%96%87%E5%8C%96%E7%9B%9B%E8%A1%8C%E4%B8%AD%E5%9B%BD%E7%BD%91%E7%BB%9C-%E6%88%96%E4%B8%BA%E5%BD%B1%E5%B0%84%E4%B9%A0/">纽约时报 | “膜蛤文化”盛行中国网络 或为影射习近平</a></p>
+<p><a title="林中来信｜“膜蛤”的模因与迷思" href="http://chinadigitaltimes.net/chinese/2016/01/424823/">林中来信｜“膜蛤”的模因与迷思</a></p>
+<p><a title="黄薄码：我们来谈谈「江选研讨会」这个号" href="http://chinadigitaltimes.net/chinese/2015/11/%E9%BB%84%E8%96%84%E7%A0%81%EF%BC%9A%E6%88%91%E4%BB%AC%E6%9D%A5%E8%B0%88%E8%B0%88%E3%80%8C%E6%B1%9F%E9%80%89%E7%A0%94%E8%AE%A8%E4%BC%9A%E3%80%8D%E8%BF%99%E4%B8%AA%E5%8F%B7/">黄薄码：我们来谈谈「江选研讨会」这个号</a></p>
+<p><a title="江选研讨会 | 长者的毕业季" href="http://chinadigitaltimes.net/chinese/2015/11/%E6%B1%9F%E9%80%89%E7%A0%94%E8%AE%A8%E4%BC%9A-%E9%95%BF%E8%80%85%E7%9A%84%E6%AF%95%E4%B8%9A%E5%AD%A3/">江选研讨会 | 长者的毕业季</a></p></blockquote>
+<p>1月13日，香港媒体人张宝华因个人事务途径成都，提前在新浪微博召集网友聚会，而后见面会现场意外聚集几十名“蛤丝”，规模庞大，成为蛤丝们戏谑的“全球首届蛤丝大会”。</p>
+<p><img src="http://chinadigitaltimes.net/chinese/files/2016/01/%E8%9B%A4%E4%B8%9D%E8%A7%81%E9%9D%A2%E4%BC%9A.jpg" alt="蛤丝见面会" width="450" height="331"></p>
+<p><img src="http://chinadigitaltimes.net/chinese/files/2016/01/%E8%9B%A4%E4%B8%9D.png" alt="蛤丝" width="450" height="544" srcset="http://chinadigitaltimes.net/chinese/files/2016/01/蛤丝-248x300.png 248w, http://chinadigitaltimes.net/chinese/files/2016/01/蛤丝.png 601w" sizes="(max-width: 450px) 100vw, 450px"></p>
+<p>现场图片</p>
+<div><img src="http://chinadigitaltimes.net/chinese/files/2016/01/%E8%9B%A4%E4%B8%9D%E8%A7%81%E9%9D%A2%E4%BC%9A.png" alt="蛤丝见面会" width="600" height="448" srcset="http://chinadigitaltimes.net/chinese/files/2016/01/蛤丝见面会-300x224.png 300w, http://chinadigitaltimes.net/chinese/files/2016/01/蛤丝见面会.png 639w" sizes="(max-width: 600px) 100vw, 600px"><p>现场有蛤丝拿出《基本法》要求签名</p></div>
+<p><img src="http://chinadigitaltimes.net/chinese/files/2016/01/%E8%9B%A4%E4%B8%9D%E8%A7%81%E9%9D%A2%E4%BC%9A2.png" alt="蛤丝见面会2" width="600" height="338" srcset="http://chinadigitaltimes.net/chinese/files/2016/01/蛤丝见面会2-300x169.png 300w, http://chinadigitaltimes.net/chinese/files/2016/01/蛤丝见面会2.png 640w" sizes="(max-width: 600px) 100vw, 600px"></p>
+<p><img src="http://chinadigitaltimes.net/chinese/files/2016/01/%E8%9B%A4%E4%B8%9D%E8%A7%81%E9%9D%A2%E4%BC%9A3.png" alt="蛤丝见面会3" width="600" height="448" srcset="http://chinadigitaltimes.net/chinese/files/2016/01/蛤丝见面会3-300x224.png 300w, http://chinadigitaltimes.net/chinese/files/2016/01/蛤丝见面会3.png 639w" sizes="(max-width: 600px) 100vw, 600px"></p>
+<p><img src="http://chinadigitaltimes.net/chinese/files/2016/01/%E8%9B%A4%E4%B8%9D%E8%A7%81%E9%9D%A2%E4%BC%9A5.png" alt="蛤丝见面会5" width="450" height="600" srcset="http://chinadigitaltimes.net/chinese/files/2016/01/蛤丝见面会5-225x300.png 225w, http://chinadigitaltimes.net/chinese/files/2016/01/蛤丝见面会5.png 637w" sizes="(max-width: 450px) 100vw, 450px"></p>
+<p>张宝华（15年前，一个长者怒斥的香港女记者，现在已经是寰亚传媒集团高级副总裁）：</p>
+<p>我很喜欢微博的朋友，他们年纪都很小，大概都是80后、90后，他们来到我的微博都是因为15年前的那件事情。我没想到这件事情，在15年后还很能引起很多朋友的关注。</p>
+<p>我对这种情况很惊讶，没想到现在还能火。每天还有很多人通过微博私信我，过来问我一些问题。有的问念书念不好怎么办，有的问追女孩子追不到怎么办，形形色色的问题都有。</p>
+<p>所以你一定要问我觉得烦不烦的话，坦白告诉你我不觉得烦。</p>
+<p>我觉得他们挺可爱的，我很喜欢微博的朋友。他们每个人都很不一样，有些像你一样喊我“张老师”，还有一些喊我“宝华姐”。叫我“宝华姐”的人比较多，其实从小身边的朋友都喊我“宝姐姐”，我的感觉很好。他们有的在读大学，有的刚毕业，所以我肯定是他们的大姐姐，大他们很多岁。我对他们一点也不觉得烦。</p>
+<p>宝华姐来到成都和蛤丝见面，现场蛤意盎然，蛤友们神魂颠倒，坐卧难安，大家都很excited！</p>
+<p>来源： 蛤友谭缘一线消息 1980青年学社</p>
+<p>其他网友详细<a href="http://mp.weixin.qq.com/s?__biz=MzIxODEwMjA2MQ%3D%3D&from=groupmessage&idx=1&isappinstalled=0&mid=401658759&scene=1&sn=df8d9c6684722a19c1f5401915f52618&srcid=0113Tvvzepnh7kLp9RDy6GKM" target="_blank">现场记录</a>     来源： 一个赛艇</p>
+<p><strong>以下来自现场网友 @deidei 的记录：<br></strong></p>
+<p>非常有意思的一次见面会，膜蛤膜到线下也是醉了，成都此站可谓第一届蛤丝大会，有种既轻松又正式的感觉，毕竟还有人专门带来了基本法，甚至还有人从昆明专程飞机赶来。因为张宝华本人的高亲和力，与网友积极的互动，使得蛤丝这个偏小众的亚文化群体有了一次难得的线下聚集契机（毕竟不可能由蛤蛤组织）。</p>
+<p>也许是和上班时间冲突，张宝华现场调查的时候，可以看到绝大多数在场者都是90后的大学生，男生占据九成以上的比例，现场粗略观察仅有3、4名女生。</p>
+<p>张宝华在谈话中并没有聊到太多的政治议题，而是以“长者身份”向在座各位年轻人提出人生建议：在适合的年龄段多拍拖、注意锻炼强健的体魄（例如自己坚持长跑）、要耐得住人生的各种艰难挑战。</p>
+<p>有媒体人士向张宝华提问：觉得自己工作特别没有成就感，整日被束缚手脚，该如何对待？张宝华回答说改变环境很艰难，可以尝试先不被改变和对环境有限改变，她以自己马拉松竞赛体验为例，也许现在身处一个体力瓶颈期，自觉无法继续，但一心要跑完全程就必须坚持。</p>
+<p>有网友问16年前面对长者的心态是什么？张宝华回答说当时年轻，自己只是想尽到自己的责任，但是自己从来没有想过过去这么多年了，还会有那么多人记得她。又有网友追问现在做记者还有没有勇气提问最高领导人，张宝华坦言这个不是勇气的问题，而是责任的问题，很多时候你需要这么做。</p>
+<p>还有现场网友询问张宝华，“蛤丝现象”得到了海内外时政中文群体的关注，成为一种不那么容易解释的现象级的政治文化现象，不同人对此的解读差异甚大，不知道张个人怎么看待？怎么解读？被迫圈入这种“膜蛤现象”的张有没有觉得困扰？张宝华并没有回答第一个问题，只是表示自己没有收到膜蛤的困扰，反而觉得自己能在陌生的城市召集到这么多的朋友而感到高兴。</p>
+<p>一点自己的观察：蛤丝聚会从源头上讲应该算是有政治属性的圈子聚会，但是由于它独特的幽默属性，使得这样形态的线下聚会可以很大的消解敏感风险，但反过来也会消解它时政讨论的空间和严肃氛围，当然这一方面也和张宝华个人的主持和答问风格有关，总之这一次的聚会更多的像是一个轻松友好的粉丝见面会。蛤丝群体的复杂化也在这次聚会中得到体现，和很多媒体所结论的蛤丝约等于政治反对派、不满现实人士、热心时政人群不完全相同，从关注和讨论的内容可以看到，相当多的现场蛤丝其实并不政治感冒，他们更多的只是觉得“膜蛤”有趣而已，好玩且很酷，一个亚文化群体的不同个体中可能有一些东西是相似的，但也存在有一些东西是截然不同的。</p>
+<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2016. |
+<a href="https://chinadigitaltimes.net/chinese/2016/01/%E3%80%90%E9%BA%BB%E8%BE%A3%E6%80%BB%E5%B1%80%E3%80%91%E5%85%A8%E7%90%83%E9%A6%96%E5%B1%8A%E8%9B%A4%E4%B8%9D%E5%A4%A7%E4%BC%9A%E6%88%90%E9%83%BD%E4%B8%BE%E8%A1%8C/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%85%B1/?category=18271" rel="tag">中共</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E8%BF%91%E5%B9%B3/?category=18271" rel="tag">习近平</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%A8%E7%90%83%E9%A6%96%E5%B1%8A%E8%9B%A4%E4%B8%9D%E5%A4%A7%E4%BC%9A/?category=18271" rel="tag">全球首届蛤丝大会</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%BC%A0%E5%AE%9D%E5%8D%8E/?category=18271" rel="tag">张宝华</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%90%9E%E7%AC%91/?category=18271" rel="tag">搞笑</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%94%BF%E6%B2%BB%E5%AE%B6/?category=18271" rel="tag">政治家</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B1%9F%E6%B3%BD%E6%B0%91/?category=18271" rel="tag">江泽民</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B1%9F%E9%80%89%E7%A0%94%E8%AE%A8%E4%BC%9A/?category=18271" rel="tag">江选研讨会</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%9B%A4%E4%B8%9D/?category=18271" rel="tag">蛤丝</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%9B%A4%E8%9B%A4/?category=18271" rel="tag">蛤蛤</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%AE%BD%E5%88%BA/?category=18271" rel="tag">讽刺</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%A6%99%E6%B8%AF/?category=18271" rel="tag">香港</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%BB%84%E8%96%84%E7%A0%81/?category=18271" rel="tag">黄薄码</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2016/01/%E8%87%AA%E7%94%B1%E4%BA%9A%E6%B4%B2%EF%BD%9C90%E5%90%8E-%E4%B8%AD%E5%9B%BD%E6%9C%80%E5%B9%B4%E8%BD%BB%E6%94%BF%E6%B2%BB%E7%8A%AF%E8%80%83%E6%8B%89%E6%B6%89%E9%A2%A0/" target="cdt-mirror">自由亚洲｜“90后” 中国最年轻政治犯考拉涉“颠覆”被捕</a>
 </h2>
 <p><p><a href="http://chinadigitaltimes.net/chinese/files/2016/01/CYebYE4UsAMp-Fp.jpg" rel="attachment wp-att-425182"><img src="http://chinadigitaltimes.net/chinese/files/2016/01/CYebYE4UsAMp-Fp.jpg" alt="CYebYE4UsAMp-Fp" width="450" height="" srcset="http://chinadigitaltimes.net/chinese/files/2016/01/CYebYE4UsAMp-Fp-233x300.jpg 233w, http://chinadigitaltimes.net/chinese/files/2016/01/CYebYE4UsAMp-Fp.jpg 599w" sizes="(max-width: 599px) 100vw, 599px"></a><br><em>（考拉；图片来自Twitter）</em></p>
@@ -692,7 +734,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%AE%A3
 Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E7%99%BE%E5%BA%A6/?category=18271" rel="tag">百度</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%99%BE%E5%BA%A6%E8%B4%B4%E5%90%A7/?category=18271" rel="tag">百度贴吧</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%AB%9E%E4%BB%B7%E6%8E%92%E5%90%8D/?category=18271" rel="tag">竞价排名</a><br>
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2016/01/424823/" target="cdt-mirror">林中来信｜“膜蛤”的模因与迷思</a>
 </h2>
@@ -889,30 +931,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E8%BF%91
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/01/bbc%EF%BD%9C%E4%B8%AD%E6%B8%AF%E5%8F%B0%E8%82%A1%E5%B8%82%E5%BB%B6%E7%BB%AD%E9%A2%93%E5%8A%BF-%E4%BA%BA%E6%B0%91%E5%B8%81%E7%BB%A7%E7%BB%AD%E8%B5%B0%E4%BD%8E/" target="cdt-mirror">BBC｜中港台股市延续颓势 人民币继续走低</a>
-</h2>
-<p><p>2016年第二周伊始，中国大陆，香港及台湾股市继续动荡，早盘维系了上周颓势。</p>
-<p>中国大陆上证指数周一开盘跌1.7%，早盘最高跌幅一度超过3%，跌破3100点大关。深证成指早盘下跌3.06%。香港恒生指数开盘大跌2.2%，截至中午下跌540点报19913点，跌破20000点大关；台湾股市早上开盘后跌幅也扩大至2%。</p>
-<p>中国上证指数在开年第一周下跌10%。上周五的小幅回升并未解除外界对中国经济的担忧。2015年中国经济增幅可能创25年来的新低。</p>
-<p>中国国家统计局周末发布数据称，2015年中国CPI（居民消费价格指数）同比上涨1.4%，创2010年以来新低。与此相关的还有持续走低的制造业指数。对世界第二大经济体走向紧缩的担忧被视为周一股市继续走低的一个重要原因。</p>
-<p>亚洲市况也大致相同。澳大利亚悉尼标准普尔ASX200指数承接石油价格走低而下跌2%；首尔韩国综指（KOSPI）跌0.7%。</p>
-<p>日本股市因为国定假日休盘。</p>
-<p>唱空人民币？</p>
-<p>新年伊始的股市动荡和人民币加入国际货币基金组织SDR后出现较快贬值的趋势一致。近期市场分析指向了人民币贬值和中国资本外流以及宏观经济的关系。</p>
-<p>在汇改背景下，人民币兑美元2015年累计贬值4.7%，新年以来贬值幅度更是高达1.6%。一些机构预测人民币会在今年出现5%左右甚至以上的跌幅。据中国媒体报道，一些地方上周出现了普通民众兑入美元的热潮。</p>
-<p>周一早上，离岸人民币对美元汇率早盘一度下跌，随后逐步回升，涨幅达到0.26%，出现较大幅度震荡。</p>
-<p>中国前外管局官员管涛周一在一篇刊登于《经济日报》的访谈中反驳了“唱空人民币”的观点。他表示人民币汇率仍然相对稳定，中国国际收支依然稳定。一些中国资本外流属于正常现象，不应该被视为资本战争。</p>
-<p>“中国投资者不应受到外国机构‘唱空人民币’言论的惊吓。”他说。</p>
-<p><small>本文由自动聚合程序取自网络，内容和观点不代表数字时代立场</small></p>
-<p>请在<a href="https://getlantern.org/">这里</a>下载最新版Lantern 2.0，翻墙快速易用小巧安全。</p>
-<hr><p><small>© 这个事不好说太细 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2016. |
-<a href="https://chinadigitaltimes.net/chinese/2016/01/bbc%EF%BD%9C%E4%B8%AD%E6%B8%AF%E5%8F%B0%E8%82%A1%E5%B8%82%E5%BB%B6%E7%BB%AD%E9%A2%93%E5%8A%BF-%E4%BA%BA%E6%B0%91%E5%B8%81%E7%BB%A7%E7%BB%AD%E8%B5%B0%E4%BD%8E/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BA%BA%E6%B0%91%E5%B8%81/?category=18271" rel="tag">人民币</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%82%A1%E5%B8%82/?category=18271" rel="tag">股市</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
@@ -924,7 +942,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BA%BA%E6%B0%91
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1zg4pcthrwbwl.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d22weoaxwadxjh.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -934,5 +952,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BA%BA%E6%B0%91
                 <td></td>
                 
         
-        <td><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://dgyqr055mfays.cloudfront.net">https://dgyqr055mfays.cloudfront.net</a><br/><a href="https://d3l3lkinz3f56t.cloudfront.net">https://d3l3lkinz3f56t.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d2tnzki5qovk8o.cloudfront.net">https://d2tnzki5qovk8o.cloudfront.net</a><br/><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/></td>    </tr>
 </table>
