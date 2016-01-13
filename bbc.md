@@ -63,7 +63,7 @@
 </h2>
 <p>你知道吗？天后碧昂斯在苏丹也是个众人皆知的偶像；来自巴西的词曲作者阿曼兰提（Rodrigo Amarante）在乌兹别克斯坦也有人追随。而当英国创作歌手李欧赛耶（Leo Sayer）在秘鲁也是位公众人物。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_leung_chun_ying_policy" target="bbc-mirror">香港特首梁振英施政报告：“一带一路”成重点</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>侦探魔幻？浪漫爱情？不对，日本人好像更爱看商业小说！有评论家认为，小说揭露商界内幕、工薪族忧患，比新闻更敢说真话。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_koreas_china" target="bbc-mirror">韩国总统敦促中国严厉制裁朝鲜</a>
 </h2>
