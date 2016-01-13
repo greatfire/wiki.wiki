@@ -27,7 +27,7 @@
 </h2>
 <p>台湾社会里的新移民，在选举中上看有百万票的影响力，但他们的身影，却很难在这次选举中被看见。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_backgrounder_us_iran" target="bbc-mirror">新闻背景：错综复杂的美伊矛盾</a>
 </h2>
