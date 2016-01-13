@@ -111,7 +111,7 @@
 </h2>
 <p>最近河南农村建金色的毛泽东巨型雕像被拆除引起媒体关注，中国民间的毛泽东热形成对比的是官方的矜持，但如今的毛泽东热可能已经没有了过去的理想主义色彩。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_sweden_activist_girlfriend_disappear" target="bbc-mirror">瑞典维权义工在中国被捕  女友失踪</a>
 </h2>
