@@ -57,7 +57,7 @@
 </h2>
 <p>侦探魔幻？浪漫爱情？不对，日本人好像更爱看商业小说！有评论家认为，小说揭露商界内幕、工薪族忧患，比新闻更敢说真话。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_koreas_china" target="bbc-mirror">韩国总统敦促中国严厉制裁朝鲜</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>这名义工服务的机构称，被捕的瑞典公民患有致命疾病需要得到日常治疗。他的中国女友目前也已失踪。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_taiwan_election_campaigns_social-media" target="bbc-mirror">台湾大选：社交媒体上的选举文宣战</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>美国总统奥巴马星期二1月12日）晚间发表任内最后一份国情咨文时呼吁美国人不要对未来有所恐惧。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_obama_state_of_the_union" target="bbc-mirror">奥巴马发表任内最后一份国情咨文：“聚焦未来”</a>
 </h2>
 <p>美国总统奥巴马星期二（1月12日）晚间发表任内最后一份国情咨文时表达了他对美国未来的乐观愿景，并呼吁美国人不要对未来有所恐惧。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_hongkong_policy_address" target="bbc-mirror">梁振英发布施政报告　2017年特首选举前哨</a>
 </h2>
