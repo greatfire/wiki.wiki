@@ -99,7 +99,7 @@
 </h2>
 <p>“濒危野生动植物种国际贸易公约”负责人，国际间打击非法象牙交易的行动正在促使象牙价格下降，这为最终结束象牙交易提供了希望。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_us_philippine_military" target="bbc-mirror">菲律宾最高法院裁定菲美军事协议合宪</a>
 </h2>
