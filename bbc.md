@@ -93,7 +93,7 @@
 </h2>
 <p>斯里兰卡前政府与中国达成的科伦坡港口城建设项目，在修改部分条款后将恢复进行。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_myanmar_peace_talk" target="bbc-mirror">缅甸政府与少数民族武装组织开始和谈</a>
 </h2>
