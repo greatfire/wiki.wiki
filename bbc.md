@@ -87,7 +87,7 @@
 </h2>
 <p>德国司法部长马斯宣布修改刑法的计划。修改后的新刑法将简化驱逐和遣返外来犯罪人士和犯罪难民申请人的程序。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_china_sri_lanka_port" target="bbc-mirror">斯里兰卡将恢复中资建设港口城计划</a>
 </h2>
