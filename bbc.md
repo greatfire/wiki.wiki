@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_obama_state_of_the_union" target="bbc-mirror">奥巴马发表任内最后一份国情咨文：“聚焦未来”</a>
+</h2>
+<p>美国总统奥巴马星期二（1月12日）晚间发表任内最后一份国情咨文时表达了他对美国未来的乐观愿景，并呼吁美国人不要对未来有所恐惧。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_hongkong_policy_address" target="bbc-mirror">梁振英发布施政报告　2017年特首选举前哨</a>
 </h2>
 <p>香港行政长官梁振英周三上午将发表任内最后一份涵盖全年的施政报告，外界亦视这一份施政报告为梁振英争取连任的政纲。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>据日本媒体报道，日本海上保安厅实行新的应对方法，应对配备机关炮的中国海警船驶入尖阁诸岛（中国称钓鱼岛）12海里范围内巡航。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160112_video_beijing_residents_taiwan_elections" target="bbc-mirror">视频：北京市民怎么看台湾大选？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160112_vid_self_driving_car" target="bbc-mirror">视频：自动驾驶汽车未来是否能成常态？</a>
 </h2>
 <p>自动驾驶汽车未来是否能成常态？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_china_sweden_detention" target="bbc-mirror">中国逮捕一名瑞典法律援助非政府组织义工</a>
-</h2>
-<p>瑞典大使馆证实，为“人权卫士紧急救援协会”工作的一瑞典男子在北京被逮捕。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
