@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_us_obama_state_of_the_union" target="bbc-mirror">奥巴马即将发表任内最后一份国情咨文</a>
+</h2>
+<p>美国总统奥巴马星期二（1月12日）晚间将发表任内最后一份国情咨文，并表达他对美国未来的乐观愿景。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_us_iran_navy" target="bbc-mirror">伊朗在海湾扣留两艘美国船只和10名船员</a>
 </h2>
 <p>美国国防部发言人库克说，美国海军的两艘船只同指挥部失去联系时正在从科威特驶往巴林的途中。</p>
@@ -51,19 +57,19 @@
 </h2>
 <p>菲律宾最高法院裁定，菲美“加强国防合作协议”符合宪法，这意味着协议的法律障碍已经排除，即日起即可生效。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_japan_china_island" target="bbc-mirror">日本将派军舰驱赶钓鱼岛巡航中方船只</a>
 </h2>
 <p>据日本媒体报道，日本海上保安厅实行新的应对方法，应对配备机关炮的中国海警船驶入尖阁诸岛（中国称钓鱼岛）12海里范围内巡航。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160112_video_beijing_residents_taiwan_elections" target="bbc-mirror">视频：北京市民怎么看台湾大选？</a>
 </h2>
 <p>台湾总统和议会选举周六举行。北京市民又是如何看这次选举的呢？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160112_vid_small_plane" target="bbc-mirror">视频：美国一架小飞机突降在高速公路上</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>自动驾驶汽车未来是否能成常态？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_china_sweden_detention" target="bbc-mirror">中国逮捕一名瑞典法律援助非政府组织义工</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160112_applecar" target="bbc-mirror">特斯拉：苹果研发自动汽车已是公开的秘密</a>
 </h2>
 <p>美国电动汽车制造商特斯拉(Tesla)的拥有者伊隆•马斯克表示，苹果公司在研发具有竞争性的电动汽车已经是“公开的秘密”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/01/160112_entertainment_murdoch_hall_engagement" target="bbc-mirror">媒体大亨默多克与美国名模霍尔宣布订婚</a>
-</h2>
-<p>84岁媒体大亨默多克与59岁名模霍尔订婚；默氏将第四次娶亲，霍尔则是头回出嫁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
