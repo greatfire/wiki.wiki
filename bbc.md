@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_china_taiwan_military" target="bbc-mirror">中国军方前高官：解放台湾时机正在成熟</a>
+</h2>
+<p>台湾大选在即，中国南京军区原副司令员王洪光撰文警告：蔡英文及其“台独”势力，不要心存侥幸，大陆不会咽下“台独”的苦果，不会与“台独”沟通。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_pop_cities" target="bbc-mirror">BBC数据揭秘：流行歌曲也有“姐妹城市”？</a>
 </h2>
 <p>你知道吗？天后碧昂斯在苏丹也是个众人皆知的偶像；来自巴西的词曲作者阿曼兰提（Rodrigo Amarante）在乌兹别克斯坦也有人追随。而当英国创作歌手李欧赛耶（Leo Sayer）在秘鲁也是位公众人物。</p>
@@ -99,7 +105,7 @@
 </h2>
 <p>台湾总统与立法委员选举临近，中国媒体与网络社交平台无论是数量还是角度都有所局限。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_china_us_south-china_sea" target="bbc-mirror">美智库专家：南海仲裁会给中国造成真正挑战</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_obama_state_of_the_union" target="bbc-mirror">奥巴马发表国情咨文：促美国人勿恐惧未来</a>
 </h2>
 <p>美国总统奥巴马星期二1月12日）晚间发表任内最后一份国情咨文时呼吁美国人不要对未来有所恐惧。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_obama_state_of_the_union" target="bbc-mirror">奥巴马发表任内最后一份国情咨文：“聚焦未来”</a>
-</h2>
-<p>美国总统奥巴马星期二（1月12日）晚间发表任内最后一份国情咨文时表达了他对美国未来的乐观愿景，并呼吁美国人不要对未来有所恐惧。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
