@@ -45,7 +45,7 @@
 </h2>
 <p>伊朗释放被扣留的10名美军及2艘巡逻艇，美国国务卿克里表示，此事解决“证明外交在维护美国安全方面发挥的关键作用”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_china_eu_market_economy" target="bbc-mirror">欧盟今年决定是否给予中国市场经济地位</a>
 </h2>
