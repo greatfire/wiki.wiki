@@ -69,7 +69,7 @@
 </h2>
 <p>台湾原住民团体周二从东台湾北上，至三位总统参选人党部要求台湾未来的总统签署承诺书，尊重部落的土地权与自治权。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_ivory_price_drop" target="bbc-mirror">专家声称打击象牙交易促使象牙价格下降</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>台湾总统和议会选举周六举行。北京市民又是如何看这次选举的呢？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160112_vid_small_plane" target="bbc-mirror">视频：美国一架小飞机突降在高速公路上</a>
 </h2>
