@@ -27,7 +27,7 @@
 </h2>
 <p>欧盟将在今年下半年就中国的“市场经济地位”做出决定，这个问题对国际贸易和欧盟经济非常重要，必须从所有重要角度加以考虑。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_russia_budget" target="bbc-mirror">俄总理：石油价格下滑迫使俄调整预算</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>最近河南农村建金色的毛泽东巨型雕像被拆除引起媒体关注，中国民间的毛泽东热形成对比的是官方的矜持，但如今的毛泽东热可能已经没有了过去的理想主义色彩。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_sweden_activist_girlfriend_disappear" target="bbc-mirror">瑞典维权义工在中国被捕  女友失踪</a>
 </h2>
