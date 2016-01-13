@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_obama_state_of_the_union" target="bbc-mirror">奥巴马发表国情咨文：促美国人勿恐惧未来</a>
+</h2>
+<p>美国总统奥巴马星期二1月12日）晚间发表任内最后一份国情咨文时呼吁美国人不要对未来有所恐惧。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_hongkong_policy_address" target="bbc-mirror">梁振英发布施政报告　2017年特首选举前哨</a>
+</h2>
+<p>香港行政长官梁振英周三上午将发表任内最后一份涵盖全年的施政报告，外界亦视这一份施政报告为梁振英争取连任的政纲。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160113_china_trade" target="bbc-mirror">中国12月人民币出口总值升2.3%</a>
 </h2>
 <p>中国发布2015年进出口总统计，其中12月份人民币计价出口总值同比升2.3%，进口总值则跌4%。</p>
@@ -27,13 +39,13 @@
 </h2>
 <p>美国总统奥巴马星期二（1月12日）晚间将发表任内最后一份国情咨文，并表达他对美国未来的乐观愿景。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_us_obama_state_of_the_union" target="bbc-mirror">美国总统奥巴马发表任内最后一份国情咨文</a>
 </h2>
 <p>美国总统奥巴马星期二（1月12日）晚间发表任内最后一份国情咨文，并表达他对美国未来的乐观愿景。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_us_iran_navy" target="bbc-mirror">伊朗在海湾扣留两艘美国船只和10名船员</a>
 </h2>
@@ -51,7 +63,7 @@
 </h2>
 <p>英国卫生大臣亨特呼吁英格兰地区数以万计参与罢工的初级医生返回医院上班，并表示举行24小时罢工“完全没有必要”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_taiwan_elections_aboriginal" target="bbc-mirror">台湾大选：“原住民”的声音</a>
 </h2>
@@ -63,7 +75,7 @@
 </h2>
 <p>“濒危野生动植物种国际贸易公约”负责人，国际间打击非法象牙交易的行动正在促使象牙价格下降，这为最终结束象牙交易提供了希望。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_us_philippine_military" target="bbc-mirror">菲律宾最高法院裁定菲美军事协议合宪</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_china_sweden_detention" target="bbc-mirror">中国逮捕一名瑞典法律援助非政府组织义工</a>
 </h2>
 <p>瑞典大使馆证实，为“人权卫士紧急救援协会”工作的一瑞典男子在北京被逮捕。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_oil_price" target="bbc-mirror">供给大于需求 国际油价继续下跌</a>
-</h2>
-<p>国际市场原油价格继续下跌，原因包括供大于求、美元强势以及全球需求疲软。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_mexico_penn_legality" target="bbc-mirror">采访墨西哥毒枭 西恩·潘违法吗？</a>
-</h2>
-<p>墨西哥当局已经正式启动了对大毒枭、绰号为“小矮子”的华金·古兹曼·洛埃拉（Joaquin Guzman Loera）引渡至美国的程序。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
