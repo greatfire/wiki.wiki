@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160113_press_review" target="bbc-mirror">英媒：中国爱情旅馆显示了性爱观念转变</a>
+</h2>
+<p>《卫报》报道说，中国爱情旅馆显示了中国对性爱观念的转变。报道说，商人从性态度转变中看到了商机，向客户提供钟点客房。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_taiwan_election_immirgration" target="bbc-mirror">沉默的百万票：台湾大选中的移民政策</a>
 </h2>
 <p>台湾社会里的新移民，在选举中上看有百万票的影响力，但他们的身影，却很难在这次选举中被看见。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>美国与伊朗两国矛盾最早可以追溯到1953年，在美、英情报机构策划下，伊朗民选的摩萨台首相在政变中被推翻。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160113_sperm_donor_800_claim" target="bbc-mirror">英一名捐精者称自己是800儿童的生父</a>
 </h2>
@@ -123,17 +129,11 @@
 </h2>
 <p>香港行政长官梁振英周三上午将发表任内最后一份涵盖全年的施政报告，外界亦视这一份施政报告为梁振英争取连任的政纲。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160113_china_trade" target="bbc-mirror">中国2015年12月进出口值跌幅优于预期</a>
 </h2>
 <p>中国公布2015年12月份美元计价出口总值同比跌1.4%，进口总值跌7.6%，跌幅优于市场预期。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160113_china_trade" target="bbc-mirror">中国12月人民币出口总值升2.3%</a>
-</h2>
-<p>中国发布2015年进出口总统计，其中12月份人民币计价出口总值同比升2.3%，进口总值则跌4%。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
