@@ -134,13 +134,13 @@
 </h2>
 <p>全世界关注巴西世界杯，但一群“准国家”的足球队也没闲着，从库尔德斯坦、直布罗陀到南奥塞梯，他们在瑞典碰头，举办“独立足球联盟世界杯”。不被承认照样乐在其中。                Manfredi Pantanella & Lavinia Parlamenti                                                    Manfredi Pantanella & Lavinia Parlamenti                    在厄斯特松德，充满团队自豪感的库尔德球员。                                 ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/lens/20140729/c29lens-china/" target="nyt-mirror">华裔女记者放弃优渥生活拍摄中国</a>
 </h2>
 <p>沈绮颖放弃了新加坡《海峡时报》待遇优厚的工作，毅然做一名选择用镜头记录中国社会的摄影师。寻根广东的沈绮颖知道，她曾在此为革命献身的祖父一定会支持她的决定。                Sim Chi Yin/VII                                                    Sim Chi Yin/VII                    曼德勒山上的僧侣。僧侣在这个佛教国家很受尊崇，在2007年他们曾领导大规模抗议活动，最终导致政府镇压，大批缅甸活动人士流亡到泰国。                                        ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/lens/20141104/c04lens-widows/" target="nyt-mirror">叙利亚“自由战士”的遗孀</a>
 </h2>
