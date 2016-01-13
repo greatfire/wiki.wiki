@@ -63,7 +63,7 @@
 </h2>
 <p>台湾大选还剩下3天就要投票，各政党及候选人在社交媒体上各出奇谋，针对特定的族群与目标来争夺选票。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_ana_taiwan_election_china_media" target="bbc-mirror">台湾大选：“矜持”的中国媒体与社交平台</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>哥斯达黎加总统路易斯·索利斯表示，政府亟需资金因应财政赤字，但中国提供10亿美元贷款的时机仍未成熟。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_china_internet_new_regulation" target="bbc-mirror">中国互联网新规：网络新闻采编需设总编辑</a>
 </h2>
 <p>负责执行许可制度管理的各级网信办将要求互联网新闻信息服务提供者设立总编辑，总编辑对互联网新闻信息内容负总责。且此类机构“主要负责人、总编辑是中国公民”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_obama_state_of_the_union" target="bbc-mirror">奥巴马发表国情咨文：促美国人勿恐惧未来</a>
 </h2>
