@@ -33,7 +33,7 @@
 </h2>
 <p>英国卫生大臣亨特呼吁英格兰地区数以万计参与罢工的初级医生返回医院上班，并表示举行24小时罢工“完全没有必要”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_taiwan_elections_aboriginal" target="bbc-mirror">台湾大选：“原住民”的声音</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>“濒危野生动植物种国际贸易公约”负责人，国际间打击非法象牙交易的行动正在促使象牙价格下降，这为最终结束象牙交易提供了希望。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_us_philippine_military" target="bbc-mirror">菲律宾最高法院裁定菲美军事协议合宪</a>
 </h2>
@@ -105,19 +105,19 @@
 </h2>
 <p>瑞典大使馆证实，为“人权卫士紧急救援协会”工作的一瑞典男子在北京被逮捕。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_oil_price" target="bbc-mirror">供给大于需求 国际油价继续下跌</a>
 </h2>
 <p>国际市场原油价格继续下跌，原因包括供大于求、美元强势以及全球需求疲软。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_mexico_penn_legality" target="bbc-mirror">采访墨西哥毒枭 西恩·潘违法吗？</a>
 </h2>
 <p>墨西哥当局已经正式启动了对大毒枭、绰号为“小矮子”的华金·古兹曼·洛埃拉（Joaquin Guzman Loera）引渡至美国的程序。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_hkreview_hk_bno" target="bbc-mirror">香港观察：移不了民，就续领BN(O)吧</a>
 </h2>
