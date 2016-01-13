@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_philippines_china_sea" target="bbc-mirror">中国在南海试飞后菲律宾未立即提抗议</a>
+</h2>
+<p>中国在南海岛礁实施校验试飞，越南当天便提出了抗议。菲律宾则在6天后才提出抗议，而且一直没有对外公布。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_us_iran_navy" target="bbc-mirror">伊朗释放10名美军水兵 美国表示感谢</a>
 </h2>
 <p>伊朗释放被扣留的10名美军及2艘巡逻艇，美国国务卿克里表示，此事解决“证明外交在维护美国安全方面发挥的关键作用”。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>丹麦议会将辩论是否要没收避难者财产这项具有争议的移民草案。该建议受到联合国难民署和其他人权团体的谴责。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_china_taiwan_military" target="bbc-mirror">中国军方前高官：解放台湾时机正在成熟</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>《卫报》报道说，中国爱情旅馆显示了中国对性爱观念的转变。报道说，商人从性态度转变中看到了商机，向客户提供钟点客房。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_taiwan_election_immirgration" target="bbc-mirror">沉默的百万票：台湾大选中的移民政策</a>
 </h2>
@@ -81,13 +87,13 @@
 </h2>
 <p>英国一位男子称自己的精子现在大约已经孕育了800个孩子。 他说自己的孩子遍天下，从欧洲的西班牙到亚洲的台湾。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160113_sperm_donor_800_claim" target="bbc-mirror">英一名捐精者称自己“是800儿童的生父”</a>
 </h2>
 <p>英国一位男子称自己的精子现在大约已经孕育了800个孩子。 他说自己的孩子遍天下，从欧洲的西班牙到亚洲的台湾。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_us_iran_navy_released" target="bbc-mirror">伊朗宣布释放两艘美国船只和10名船员</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_ana_taiwan_election_china_media" target="bbc-mirror">台湾大选：“矜持”的中国媒体与社交平台</a>
 </h2>
 <p>台湾总统与立法委员选举临近，中国媒体与网络社交平台无论是数量还是角度都有所局限。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_china_us_south-china_sea" target="bbc-mirror">美智库专家：南海仲裁会给中国造成真正挑战</a>
-</h2>
-<p>美国智库国际战略研究中心（CSIS）资深顾问葛来仪（Bonnie Glaser）周二（1月12日）对BBC中文网表示，菲律宾与中国之间的南海仲裁案，会在今年给中国造成真正的麻烦。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
