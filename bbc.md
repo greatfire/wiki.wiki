@@ -21,7 +21,7 @@
 </h2>
 <p>韩国总统朴瑾惠表示，对朝鲜核试验必须采取更加严厉的制裁，而中国的支持至关重要。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2016/01/160113_china_watch" target="bbc-mirror">透视中国：毛泽东雕像的兴衰与红色遗产</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>美国总统奥巴马星期二（1月12日）晚间将发表任内最后一份国情咨文，并表达他对美国未来的乐观愿景。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_us_obama_state_of_the_union" target="bbc-mirror">美国总统奥巴马发表任内最后一份国情咨文</a>
 </h2>
 <p>美国总统奥巴马星期二（1月12日）晚间发表任内最后一份国情咨文，并表达他对美国未来的乐观愿景。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_us_iran_navy" target="bbc-mirror">伊朗在海湾扣留两艘美国船只和10名船员</a>
 </h2>
