@@ -50,7 +50,7 @@
 </h2>
 <p>中国官方发起大规模逮捕律师的活动。图片显示了已失踪的四位著名律师，他们曾代理著名案件。有些人因遭遇不公才转型关注人权。                                        周世锋                                        Philippe Lopez/Agence France-Presse — Getty Images                    王宇                                                            李和平                       ...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160113/c13ships/" target="nyt-mirror">伊朗扣留两艘美军军舰及多名船员</a>
 </h2>
@@ -63,6 +63,12 @@
 <p>虽然未经授权携带宠物坐地铁可能会被罚款，但小至约克夏，大如松狮，越来越多的狗狗出现在纽约地铁。喜欢宠物的乘客报以微笑和问候，但也有人觉得因为被骚扰而恼火。                Nicole Bengiveno/The New York Times                上个月，凡妮莎·基施勒带着宠物狗米莉，在曼哈顿西四街站。基施勒让米莉走进地铁站，之后把它装进了大袋子里。                                    Nicole Bengiveno/The New York Times                    11月，遛狗者阿马鲁·奥佐...</p>
 <p>
 	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160113/c13china/" target="nyt-mirror">中国正式批捕四名维权律师</a>
+</h2>
+<p>周世锋、王全璋等人在去年7月当局针对维权律师的大规模行动中被带走，在押半年后被正式批捕。颠覆国家政权罪最高可处无期徒刑，案件严重性超过预期。                Fred Dufour/Agence France-Presse — Getty Images                上周，王全璋律师的妻子李文足和二人的幼子。锋锐律师事务所的一名同事表示，王全璋上周被正式批捕。                香港——被警方拘押六个月之后，四名中国维权律师在过去一周里以涉嫌颠覆国家政权的罪名被正式批捕。这个消息来自维权团体以及这四名律师的一位同事。锋锐律师事务所的刘晓原律师通过电话接...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/lens/20140708/c09lens-worldcup/" target="nyt-mirror">不被承认的国家，不被承认的世界杯</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160112/c12publiceditor/" target="nyt-mirror">走近《纽约时报》的公众编辑</a>
 </h2>
 <p>玛格丽特·沙利文是《纽约时报》的第五任公众编辑。她会定期回应读者的疑问，就新闻报道和涉及的新闻操守问题撰文，更新博客。这个职位独立于时报的报道和编辑结构之外。                                        玛格丽特·沙利文                    玛格丽特·沙利文(Margaret Sullivan)是《纽约时报》任命的第五位公众编辑。她会定期更新博客“公众编辑日志”(Public Editor’s Journal)，在周日评论(Sunday Review)板块中每月刊出两期专栏文章，就时报及其新闻报道撰文。公众编辑办公室还负责回应读者的提问和评论...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160111/c11chinarehage/" target="nyt-mirror">德国“网红”拿希特勒比毛泽东激怒中国</a>
-</h2>
-<p>在新浪微博上人气颇高的德国人雷克发视频说毛泽东是“中国的希特勒”，激怒中国人。中国媒体展开口诛笔伐，有专家说，雷克虽然在德国，但依然触犯了中国法律。                Sim Chi Yin for The New York Times                沈阳的毛泽东像。克里斯托夫·雷克在YouTube上的视频中将毛泽东比成希特勒一事，引发了可能会按照中国的法律惩罚他的警告。                北京——德国作家、网络“段子手”克里斯托夫·雷克(Christoph Rehage)去年7月在微博上开玩笑说，共产党标兵雷锋和女将花木兰可以生个很棒的宝宝，一些人做出...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
