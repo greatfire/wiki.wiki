@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_us_obama_state_of_the_union" target="bbc-mirror">美国总统奥巴马发表任内最后一份国情咨文</a>
+</h2>
+<p>美国总统奥巴马星期二（1月12日）晚间发表任内最后一份国情咨文，并表达他对美国未来的乐观愿景。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_us_iran_navy" target="bbc-mirror">伊朗在海湾扣留两艘美国船只和10名船员</a>
 </h2>
 <p>美国国防部发言人库克说，美国海军的两艘船只同指挥部失去联系时正在从科威特驶往巴林的途中。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>美国一架小飞机突降在高速公路上,造成交通堵塞。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_isbank_us_airstrike" target="bbc-mirror">盟军击毁IS银行 “数百万美元被销毁”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_hkreview_hk_bno" target="bbc-mirror">香港观察：移不了民，就续领BN(O)吧</a>
 </h2>
 <p>铜锣湾书店案掀港人续领BN(O)热潮，虽改变不了事情发展，但却反映港人的离心和对政府已不再信任。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160112_applecar" target="bbc-mirror">特斯拉：苹果研发自动汽车已是公开的秘密</a>
-</h2>
-<p>美国电动汽车制造商特斯拉(Tesla)的拥有者伊隆•马斯克表示，苹果公司在研发具有竞争性的电动汽车已经是“公开的秘密”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
