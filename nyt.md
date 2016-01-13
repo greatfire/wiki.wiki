@@ -38,7 +38,7 @@
 </h2>
 <p>中国经济放缓，欧盟面临挑战，中东局势动荡......在全球不景气的背景下，美国经济却运转正常，稳步回升。但美国抵御外部冲击的能力究竟有多强？                Yoshikazu Tsuno/Agence France-Presse — Getty Images                周四，东京。行人的影子映在显示东京证券交易所行情的屏幕上。                中国股市下跌如此之快，以至于中国监管机构一再关闭股市。朝鲜开展核试验，引爆了一颗核弹。中东地区两个最强的国家沙特阿拉伯和伊朗，正在怒目对视。在欧盟，极端的政治立场正在增强，移民正在涌入，英国可能会退出欧盟...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160113/cc13beiling/" target="nyt-mirror">贝岭：寒蝉效应中的香港政治书热</a>
 </h2>
@@ -63,6 +63,12 @@
 <p>虽然未经授权携带宠物坐地铁可能会被罚款，但小至约克夏，大如松狮，越来越多的狗狗出现在纽约地铁。喜欢宠物的乘客报以微笑和问候，但也有人觉得因为被骚扰而恼火。                Nicole Bengiveno/The New York Times                上个月，凡妮莎·基施勒带着宠物狗米莉，在曼哈顿西四街站。基施勒让米莉走进地铁站，之后把它装进了大袋子里。                                    Nicole Bengiveno/The New York Times                    11月，遛狗者阿马鲁·奥佐...</p>
 <p>
 	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160113/c13poll/" target="nyt-mirror">民主党遭遇代沟，希拉里民调优势缩水</a>
+</h2>
+<p>《纽约时报》/CBS新闻频道的最新民调显示，希拉里在民主党全国初选中领先对手桑德斯的优势下降了13个百分点。45岁以下的初选选民中，约有三分之二支持桑德斯。                Eric Thayer for The New York Times                《纽约时报》/CBS新闻频道的民调显示，民主党初选选民认为希拉里·克林顿将最终赢得党内提名。                                    Max Whittaker for The New York Times                    《纽约时报》/CBS新闻频道的民调显...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160113/c13sotu/" target="nyt-mirror">奥巴马最后的国情咨文：美国不要害怕！</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/lens/20150421/c21lens-pulitzer/" target="nyt-mirror">记录埃博拉，普利策获奖作品背后的故事</a>
 </h2>
 <p>周一，自由摄影师贝雷胡拉克为《纽约时报》拍摄的西非埃博拉疫情的作品赢得了今年普利策奖的专题摄影奖。该项目拍摄历时四个月，展现了疫情肆虐之下的人性故事。                Daniel Berehulak for The New York Times                                                    Ruth Fremson/The New York Times                    《纽约时报》员工祝贺丹尼尔·贝拉胡拉克（中）获得普利策专题摄影奖。时报获得了三项普利策奖。                    周一...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20150611/t11lens-northkorea/" target="nyt-mirror">为世界打开一扇观察朝鲜的窗口</a>
-</h2>
-<p>摄影师古登菲尔德从他在朝鲜所住的酒店窗口，向世界直播这个神秘国度的点滴真实场景。很多人借此看到了一个难以置信的朝鲜，看到朝鲜人坐公交车上班都令他们吃惊。                Photograph Courtesy of David Guttenfelder                古登菲尔德在朝鲜报道。                                    David Guttenfelder for The New York Times                    平壤街头的交警。                    作为为数不多的深入朝鲜境内游历...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
