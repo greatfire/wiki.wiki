@@ -64,6 +64,12 @@
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160113/c13china/" target="nyt-mirror">中国批捕维权人士，人权律师被控颠覆国家政权</a>
+</h2>
+<p>周世锋、王全璋等人在去年7月当局针对维权律师的大规模行动中被带走，在押半年后被正式批捕。颠覆国家政权罪最高可处无期徒刑，案件严重性超过预期。                Fred Dufour/Agence France-Presse — Getty Images                上周，王全璋律师的妻子李文足和二人的幼子。锋锐律师事务所的一名同事表示，王全璋上周被正式批捕。                香港——被警方拘押六个月之后，四名中国维权法律工作者在过去一周里以涉嫌颠覆国家政权的罪名被正式批捕。这个消息来自他们的一位同事及维权团体。锋锐律师事务所的刘晓原律师通过电话接受...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160113/c13china/" target="nyt-mirror">中国正式批捕多名维权法律工作者</a>
 </h2>
 <p>周世锋、王全璋等人在去年7月当局针对维权律师的大规模行动中被带走，在押半年后被正式批捕。颠覆国家政权罪最高可处无期徒刑，案件严重性超过预期。                Fred Dufour/Agence France-Presse — Getty Images                上周，王全璋律师的妻子李文足和二人的幼子。锋锐律师事务所的一名同事表示，王全璋上周被正式批捕。                香港——被警方拘押六个月之后，四名中国维权律师在过去一周里以涉嫌颠覆国家政权的罪名被正式批捕。这个消息来自维权团体以及这四名律师的一位同事。锋锐律师事务所的刘晓原律师通过电话接...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160112/c12db-chemchina/" target="nyt-mirror">中国化工9.25亿欧元购德企，创对德投资纪录</a>
 </h2>
 <p>被收购的克劳斯玛菲集团是德国塑料和橡胶加工机械制造商，隶属于加拿大Onex公司。作为中国最大的化工企业之一，中化自去年收购倍耐力26%股权后，开启收购狂潮。                    Eric Piermont/Agence France-Presse — Getty Images                    2010年，中化董事长任建新                    香港——中国化工集团公司周一宣布，将出资约10亿美元，收购德国塑料和橡胶加工机械制造商克劳斯玛菲集团(KraussMaffei Group)。中国化工集团公司是一家国有企业，简称中化。该公司与国新国...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20160112/t12from-japan-with-style/" target="nyt-mirror">当西方时尚界向东方寻求灵感时，他们去日本</a>
-</h2>
-<p>日本的高品质男装元素吸引了各大男装品牌寻求合作。英国设计结合日本手工艺制作的复古眼镜；托马斯·梅尔与日本配饰公司推出的腰包。东西时尚的融合带来了男装的全新体验。                                        Mr Porter和Beams的限量版胶囊系列。                                                            Archibald Optics的墨镜。                                                            Saturdays和Porter...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
