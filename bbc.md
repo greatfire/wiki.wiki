@@ -27,7 +27,7 @@
 </h2>
 <p>台湾社会里的新移民，在选举中上看有百万票的影响力，但他们的身影，却很难在这次选举中被看见。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_backgrounder_us_iran" target="bbc-mirror">新闻背景：错综复杂的美伊矛盾</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>美国智库国际战略研究中心（CSIS）资深顾问葛来仪（Bonnie Glaser）周二（1月12日）对BBC中文网表示，菲律宾与中国之间的南海仲裁案，会在今年给中国造成真正的麻烦。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160113_lego_change_purchase_policy" target="bbc-mirror">“艾未未事件”后  乐高宣布改变供货政策</a>
 </h2>
