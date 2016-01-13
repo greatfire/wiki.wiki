@@ -32,7 +32,7 @@
 </h2>
 <p>一本追踪美国富豪家族历史的新书揭露，工业巨头科氏的创始人、科赫兄弟的父亲曾在纳粹德国建立炼油厂，项目受到希特勒本人的批准。（中文网欢迎读者试译本文。）                Paul Vernon/Associated Press; Bo Rader/The Wichita Eagle, via Associated Press                大卫·H·科赫（左）和查尔斯·G·科赫                摘要：《纽约客》撰稿人简·梅耶尔(Jane Mayer)的新书《暗钱》(Dark Money)追踪了现代保守运动的兴起，即少数富有捐款者通过活动和资金，干预政治...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160112/c12up-markets/" target="nyt-mirror">全球经济动荡不安，美国能否自保</a>
 </h2>
