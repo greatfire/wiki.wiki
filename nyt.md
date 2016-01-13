@@ -64,6 +64,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160113/c13sotu/" target="nyt-mirror">奥巴马最后的国情咨文：美国不要害怕！</a>
+</h2>
+<p>这可能是奥巴马最后一次面对全国的重要讲话了。在总结自己的政绩之余，奥巴马呼吁国民不要被仍然存在的困难吓倒，并不点名地对共和党总统候选人发出抨击。                Stephen Crowley/The New York Times                奥巴马总统发表其任内最后一次国情咨文演说。                                    Stephen Crowley/The New York Times                    第一夫人米歇尔·奥巴马身边留出了一个空位，代表的是枪支暴力的受害者。                 ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20161113/t13well-how-period/" target="nyt-mirror">美国正流行哪些“大姨妈”跟踪APP?</a>
 </h2>
 <p>经期一度被认为是难以启齿的字眼，经期跟踪APP帮助人们转变了对月经的态度。它们可利用输入的数据计算出准确的月经周期，在经期延迟时向年轻女孩发出警报 ……                Getty Images                                我的女儿18岁，她很清楚自己经期的准确时间。从6月开始，她每个月都将自己的月经周期输入一款叫做Clue的流行经期跟踪app（应用程序），并将其设定为提前两天向她推送提醒消息。“这简直太棒了，”她说，“之前我就没刻意去计算过经期，以后也用不着再操这份心啦。”她会这么说只是因为她像很多年轻女子一样，实在是太忙了，正如她的原话说的，...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20150611/t11lens-northkorea/" target="nyt-mirror">为世界打开一扇观察朝鲜的窗口</a>
 </h2>
 <p>摄影师古登菲尔德从他在朝鲜所住的酒店窗口，向世界直播这个神秘国度的点滴真实场景。很多人借此看到了一个难以置信的朝鲜，看到朝鲜人坐公交车上班都令他们吃惊。                Photograph Courtesy of David Guttenfelder                古登菲尔德在朝鲜报道。                                    David Guttenfelder for The New York Times                    平壤街头的交警。                    作为为数不多的深入朝鲜境内游历...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150625/c25lens-miner/" target="nyt-mirror">一个中国矽肺患者的真爱故事</a>
-</h2>
-<p>摄影师沈绮颖的镜头，记录了何全贵在金矿打工患上矽肺病之后的痛苦与绝望，但也记录了何全贵夫妻二人10年来相濡以沫的爱情，和他终于决心活下去的勇气。                Sim Chi Yin/VII                                                    Sim Chi Yin/VII                    何全贵是尘肺病晚期患者，曾在非法小金矿当过多年矿工。四个月前，他的双肺接受了手术。图为何全贵和妻子米世秀在自己家中。                                        Sim Chi Yin/...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
