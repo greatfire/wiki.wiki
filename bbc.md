@@ -81,7 +81,7 @@
 </h2>
 <p>以美国为首的盟军空袭击毁了“伊斯兰国”通常使用的位于伊拉克城市摩苏尔的一家银行建筑。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_germany_migrant_tighten_law" target="bbc-mirror">德国宣布修改刑法 简化移民遣返程序</a>
 </h2>
