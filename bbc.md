@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_china_africa_trade" target="bbc-mirror">中国经济放缓 非洲对华出口跌近40%</a>
+</h2>
+<p>中国海关的一位发言人在报告去年的贸易数字时对记者们说，去年非洲对中国出口额为670亿美元，比2014年下跌近40%。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_eu_uk_referendum" target="bbc-mirror">英脱欧公投前 欧盟禁经济专家讨论预案</a>
 </h2>
 <p>欧盟官员说，欧盟委员会高层下达内部指示，禁止欧盟委员会经济专家讨论如果英国退出欧盟将会产生什么影响这个问题。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_sweden_activist_girlfriend_disappear" target="bbc-mirror">瑞典维权义工在中国被捕  女友失踪</a>
 </h2>
 <p>这名义工服务的机构称，被捕的瑞典公民患有致命疾病需要得到日常治疗。他的中国女友目前也已失踪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_taiwan_election_campaigns_social-media" target="bbc-mirror">台湾大选：社交媒体上的选举文宣战</a>
-</h2>
-<p>台湾大选还剩下3天就要投票，各政党及候选人在社交媒体上各出奇谋，针对特定的族群与目标来争夺选票。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
