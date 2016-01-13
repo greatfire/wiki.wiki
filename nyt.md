@@ -62,7 +62,7 @@
 </h2>
 <p>虽然未经授权携带宠物坐地铁可能会被罚款，但小至约克夏，大如松狮，越来越多的狗狗出现在纽约地铁。喜欢宠物的乘客报以微笑和问候，但也有人觉得因为被骚扰而恼火。                Nicole Bengiveno/The New York Times                上个月，凡妮莎·基施勒带着宠物狗米莉，在曼哈顿西四街站。基施勒让米莉走进地铁站，之后把它装进了大袋子里。                                    Nicole Bengiveno/The New York Times                    11月，遛狗者阿马鲁·奥佐...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160113/c13sotu/" target="nyt-mirror">奥巴马最后的国情咨文：美国不要害怕！</a>
 </h2>

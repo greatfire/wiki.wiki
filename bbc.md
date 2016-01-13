@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_backgrounder_us_iran" target="bbc-mirror">新闻背景：错综复杂的美伊矛盾</a>
+</h2>
+<p>美国与伊朗两国矛盾最早可以追溯到1953年，在美、英情报机构策划下，伊朗民选的摩萨台首相在政变中被推翻。</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_us_iran_navy_released" target="bbc-mirror">伊朗宣布释放两艘美国船只和10名船员</a>
+</h2>
+<p>尽管美国与伊朗就核问题达成协议，但两国关系仍然紧张。去年12月，伊朗海军曾在霍尔木兹海峡美国战舰和其它商船正在航行的海域附近试射火箭。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160113_fooc_japan_curious_passion" target="bbc-mirror">记者来鸿：日本一怪—商业小说风头劲</a>
+</h2>
+<p>侦探魔幻？浪漫爱情？不对，日本人好像更爱看商业小说！有评论家认为，小说揭露商界内幕、工薪族忧患，比新闻更敢说真话。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_koreas_china" target="bbc-mirror">韩国总统敦促中国严厉制裁朝鲜</a>
 </h2>
 <p>韩国总统朴瑾惠表示，对朝鲜核试验必须采取更加严厉的制裁，而中国的支持至关重要。</p>
@@ -51,7 +69,7 @@
 </h2>
 <p>丹麦玩具公司乐高（Lego）周二宣布改变了自己的批量采购政策，不再询问顾客购买其积木产品的用途。 此次政策反转发生在中国艺术家艾未未指责乐高公司进行政治审查之后。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_costa_rica_china_business" target="bbc-mirror">哥斯达黎加寻求中国10亿美元贷款机会渺茫</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_us_iran_navy" target="bbc-mirror">伊朗在海湾水域扣留两艘美国海军船只</a>
 </h2>
 <p>美联社引述美国国防部发言人库克的话说，失去联系时，这两艘船正在科威特与巴林之间的水域航行。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160112_britain_doctors_strike" target="bbc-mirror">英国卫生大臣呼吁罢工医生返回工作岗位</a>
-</h2>
-<p>英国卫生大臣亨特呼吁英格兰地区数以万计参与罢工的初级医生返回医院上班，并表示举行24小时罢工“完全没有必要”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_taiwan_elections_aboriginal" target="bbc-mirror">台湾大选：“原住民”的声音</a>
-</h2>
-<p>台湾原住民团体周二从东台湾北上，至三位总统参选人党部要求台湾未来的总统签署承诺书，尊重部落的土地权与自治权。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_ivory_price_drop" target="bbc-mirror">专家声称打击象牙交易促使象牙价格下降</a>
-</h2>
-<p>“濒危野生动植物种国际贸易公约”负责人，国际间打击非法象牙交易的行动正在促使象牙价格下降，这为最终结束象牙交易提供了希望。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
