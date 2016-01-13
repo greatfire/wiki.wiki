@@ -21,7 +21,7 @@
 </h2>
 <p>美国与伊朗两国矛盾最早可以追溯到1953年，在美、英情报机构策划下，伊朗民选的摩萨台首相在政变中被推翻。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_us_iran_navy_released" target="bbc-mirror">伊朗宣布释放两艘美国船只和10名船员</a>
 </h2>
@@ -56,6 +56,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_taiwan_election_campaigns_social-media" target="bbc-mirror">台湾大选：社交媒体上的选举文宣战</a>
 </h2>
 <p>台湾大选还剩下3天就要投票，各政党及候选人在社交媒体上各出奇谋，针对特定的族群与目标来争夺选票。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_ana_taiwan_election_china_media" target="bbc-mirror">台湾大选：“矜持”的中国媒体与社交平台</a>
+</h2>
+<p>台湾总统与立法委员选举临近，中国媒体与网络社交平台无论是数量还是角度都有所局限。</p>
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>香港行政长官梁振英周三上午将发表任内最后一份涵盖全年的施政报告，外界亦视这一份施政报告为梁振英争取连任的政纲。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160113_china_trade" target="bbc-mirror">中国2015年12月进出口值跌幅优于预期</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_us_iran_navy" target="bbc-mirror">伊朗在海湾扣留两艘美国船只和10名船员</a>
 </h2>
 <p>美国国防部发言人库克说，美国海军的两艘船只同指挥部失去联系时正在从科威特驶往巴林的途中。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_us_iran_navy" target="bbc-mirror">伊朗在海湾水域扣留两艘美国海军船只</a>
-</h2>
-<p>美联社引述美国国防部发言人库克的话说，失去联系时，这两艘船正在科威特与巴林之间的水域航行。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
