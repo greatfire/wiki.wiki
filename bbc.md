@@ -21,13 +21,13 @@
 </h2>
 <p>菲律宾计划向美国提供8个军事基地，用于兴建设施存放军备和补给物资。 此外，美军还有意使用吕宋岛的民用码头和机场，</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_china_africa_trade" target="bbc-mirror">中国经济放缓 非洲对华出口跌近40%</a>
 </h2>
 <p>中国海关的一位发言人在报告去年的贸易数字时对记者们说，去年非洲对中国出口额为670亿美元，比2014年下跌近40%。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_eu_uk_referendum" target="bbc-mirror">英脱欧公投前 欧盟禁经济专家讨论预案</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>台湾大选在即，中国南京军区原副司令员王洪光撰文警告：蔡英文及其“台独”势力，不要心存侥幸，大陆不会咽下“台独”的苦果，不会与“台独”沟通。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_pop_cities" target="bbc-mirror">BBC数据揭秘：流行歌曲也有“姐妹城市”？</a>
 </h2>
