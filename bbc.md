@@ -69,7 +69,7 @@
 </h2>
 <p>台湾总统与立法委员选举临近，中国媒体与网络社交平台无论是数量还是角度都有所局限。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_china_us_south-china_sea" target="bbc-mirror">美智库专家：南海仲裁会给中国造成真正挑战</a>
 </h2>
