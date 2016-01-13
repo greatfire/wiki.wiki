@@ -17,6 +17,80 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HcJl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊朗扣押两艘美海军舰船 要求道歉</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）伊朗革命卫队一名发言人表示，德黑兰政府希望美国就侵犯伊朗领海主权作出道歉。被逮捕的十名美海军士兵正在接受讯问。此前，伊朗当局透露，被扣押的两艘美国军舰上的人员目前都很安全，他们状态良好。</p>
+<p>
+在这一突发事件之后，美国努力寻求尽快解决。"我们已经与伊朗方面取得了联系"，白宫发言人普萨基（Jennifer Psaki）透露。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BC%8A%E6%9C%97%E8%87%AA%E7%88%86%E5%9C%B0%E4%B8%8B%E5%AF%BC%E5%BC%B9%E8%AE%BE%E6%96%BD/a-18963207" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伊朗自爆地下导弹设施 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>正值伊朗与沙特阿拉伯关系交恶之时，德黑兰方面曝光了一个地下导弹基地的画面。就在几个月之前，德黑兰曾试射了一枚弹道导弹，引起了美国不满。 (06.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BC%8A%E6%9C%97%E5%9C%A8%E7%BE%8E%E5%9B%BD%E8%88%AA%E6%AF%8D%E9%99%84%E8%BF%91%E8%AF%95%E5%B0%84%E7%81%AB%E7%AE%AD%E5%BC%B9/a-18951262" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伊朗在美国航母附近试射火箭弹</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>华盛顿和德黑兰之间再起风波：美国军方称，伊朗在包括美国“杜鲁门”号航母在内的3艘西方战舰附近进行了一次火箭弹试射。
+(30.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B2%99%E7%89%B9%E4%BC%8A%E6%9C%97%E7%9B%B8%E4%BA%89-%E7%9F%B3%E6%B2%B9%E4%BB%B7%E6%A0%BC%E4%B8%8A%E6%B6%A8/a-18957717" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">沙特伊朗相争 石油价格上涨</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>因为一名什叶派神职人员被处死，利雅得和德黑兰之间爆发外交冲突，并导致石油价格出现反弹。但专家认为，有鉴于全球供过于求的现状，石油价格仍将维持在低位。 (04.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AA%92%E4%BD%93%E5%8D%8E%E7%9B%9B%E9%A1%BF%E8%AE%A1%E5%88%92%E5%AF%B9%E5%BE%B7%E9%BB%91%E5%85%B0%E5%AE%9E%E6%96%BD%E6%96%B0%E5%88%B6%E8%A3%81/a-18953394" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">媒体：华盛顿计划对德黑兰实施新制裁</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据美国有线电视新闻网CNN等媒体报道，与伊朗达成历史性核协议以来，美国首次准备对这个伊斯兰共和国实施新制裁。对此消息，德黑兰做出强硬回应。 (31.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>据白宫方面称，两艘小型美国海军军舰在从科威特驶往巴林的途中失联。</p>
+<p>
+美国政府圈内人士透露的消息称，国务卿克里已经给伊朗外长扎里夫（Mohammed Dschawad Sarif）打过电话，对方向他许诺，相关船只"将很快被允许继续航行"。</p>
+<p>
+<b>马达失灵惹的祸？</b></p>
+<p>
+对于这两艘军舰是否真的进入的伊朗领海海域，美方的回答是："看起来的确如此。"</p>
+<p>
+一位美国军方发言人说，这两艘小型巡逻艇中的一艘显然出现过马达故障。伊朗革命卫队证实，这两艘巡逻艇被带到了附近的法尔斯岛（Farsi）。</p>
+<p>
+这座小岛位于波斯湾当中，与伊朗和沙特本土距离相当。由于这座小岛的存在，伊朗的领海范围可以深入到波斯湾的纵深处，而那里是世界最重要的航行通道之一。</p>
+<p>
+<b>何时被放行仍难预料</b></p>
+<p>
+美国政府一名高级官员表示，目前还没有迹象显示伊朗对这两艘舰船及其人员采取了什么敌对性的行动。但是美国国家安全副顾问罗德斯（Ben Rhodes）表示，目前还不清楚这些海军士兵何时才能继续航行。</p>
+<p>
+不过据伊朗革命卫队海军指挥官法达维（Ali Fadawi）周三表示，给美军士兵放行应该不会需要太长时间："该事件目前正在外交层面进行交涉，我们现在正等待相关决定的做出。"</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HbMS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾选举：首投族年轻世代初尝政治</a>
 </h2>
 <p>
@@ -839,45 +913,6 @@ rechts
 土耳其Haberturk电视台报道，这可能是一起自杀式炸弹袭击，目前爆炸原因尚不清楚。<br><br><br>
 爆炸现已造成10人死亡，15人受伤。目击者曾报道，这是一起自杀式爆炸袭击。土耳其多安通讯社引述1名目击者称，事发时现场听到一声巨响，死伤者中有外国游客。<br><br>
 土耳其政府和安全机构将召开紧急安全会议。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HbmX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">普京继续力挺阿萨德</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在普京看来，叙利亚总统阿萨德仍然是叙利亚合法的统治者。
-<a href="http://dw.com/zh/%E6%99%AE%E4%BA%AC%E7%A7%B0%E8%A5%BF%E6%96%B9%E7%9A%84%E5%88%B6%E8%A3%81%E7%9B%B8%E5%BD%93%E6%84%9A%E8%A0%A2/a-18970995">这位俄罗斯总统在接受德国《图片报》采访时</a>
-说，"阿萨德不是在和自己的民众作战，而是与那些反政府的武装分子"。他表示，如果有平民因此而受伤，那不是阿萨德的过失。</p>
-<p>
-与此同时，普京也称，他对于阿萨德的支持与理解不代表叙利亚应一切保持现状。"如果要促进该国稳定，必须进行宪法改革，然后优先举行总统选举"，他说。</p>
-<p>
-在谈到其支持阿萨德的原因时，普京称是出于地区稳定考虑。"我们不希望叙利亚沦为伊拉克、利比亚一样的下场。"</p>
-<p>
-<b>不排除向阿萨德提供政治避难</b></p>
-<p>
-此外，普京也不排除在俄罗斯向阿萨德提供政治避难，但他说，目前谈论这个问题为时过早。"对此时机还不成熟。不过，阿萨德的情况肯定比当年向斯诺登提供避难要容易"，这位俄罗斯总统说。前美国国家安全局雇员斯诺登因爆出"棱镜门"，自2014年7月开始在俄罗斯政治避难。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18973149/18784944" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18784944_401,00.jpg" alt="Russische Luftschläge in Syrien" title="自2015年9月开始，俄罗斯空军在叙开始军事行动"></a>
-<p>自2015年9月开始，俄罗斯空军在叙开始军事行动</p>
-</div> <p>
-在采访中谈到叙利亚危机时，普京称，外界对俄罗斯空袭也打击叙利亚温和反对派的指责是谎言。"在俄罗斯军队还没开始行动时，此类说法所谓的视频证据就出现了"，他表示可以证明这一点，"哪怕我们的批评者们不愿意承认"。</p>
-<p>
-<b>俄罗斯打击"伊斯兰国"</b></p>
-<p>
-自去年9月底开始，俄罗斯空军在叙开始军事行动，支持叙利亚政府军。普京表示，空袭是针对恐怖武装组织"伊斯兰国"及其联盟团体。而叙利亚公民社会活跃人士和美国对于普京的说法表示质疑。</p>
-<p>
-采访中，普京在谈及叙利亚内战造成的大量平民伤亡时承认，阿萨德在危机中犯了很多错误。与此同时，他将责任归咎于那些向叙利亚输送武器、资金和武装分子而引发冲突的外国势力。</p>
-<p>
-事实上，莫斯科数十年来向叙利亚政府提供军火，而俄罗斯也是阿萨德在国际舞台上最紧密的盟友。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>

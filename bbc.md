@@ -21,7 +21,7 @@
 </h2>
 <p>这名义工服务的机构称，被捕的瑞典公民患有致命疾病需要得到日常治疗。他的中国女友目前也已失踪。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_taiwan_election_campaigns_social-media" target="bbc-mirror">台湾大选：社交媒体上的选举文宣战</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>美国总统奥巴马星期二1月12日）晚间发表任内最后一份国情咨文时呼吁美国人不要对未来有所恐惧。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_obama_state_of_the_union" target="bbc-mirror">奥巴马发表任内最后一份国情咨文：“聚焦未来”</a>
 </h2>
 <p>美国总统奥巴马星期二（1月12日）晚间发表任内最后一份国情咨文时表达了他对美国未来的乐观愿景，并呼吁美国人不要对未来有所恐惧。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_hongkong_policy_address" target="bbc-mirror">梁振英发布施政报告　2017年特首选举前哨</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>中国公布2015年12月份美元计价出口总值同比跌1.4%，进口总值跌7.6%，跌幅优于市场预期。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160113_china_trade" target="bbc-mirror">中国12月人民币出口总值升2.3%</a>
 </h2>
 <p>中国发布2015年进出口总统计，其中12月份人民币计价出口总值同比升2.3%，进口总值则跌4%。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_us_obama_state_of_the_union" target="bbc-mirror">奥巴马即将发表任内最后一份国情咨文</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>美国国防部发言人库克说，美国海军的两艘船只同指挥部失去联系时正在从科威特驶往巴林的途中。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_us_iran_navy" target="bbc-mirror">伊朗在海湾水域扣留两艘美国海军船只</a>
 </h2>
 <p>美联社引述美国国防部发言人库克的话说，失去联系时，这两艘船正在科威特与巴林之间的水域航行。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160112_britain_doctors_strike" target="bbc-mirror">英国卫生大臣呼吁罢工医生返回工作岗位</a>
 </h2>
