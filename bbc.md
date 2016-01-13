@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_sweden_activist_girlfriend_disappear" target="bbc-mirror">瑞典维权义工在中国被捕  女友失踪</a>
+</h2>
+<p>这名义工服务的机构称，被捕的瑞典公民患有致命疾病需要得到日常治疗。他的中国女友目前也已失踪。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_taiwan_election_campaigns_social-media" target="bbc-mirror">台湾大选：社交媒体上的选举文宣战</a>
 </h2>
 <p>台湾大选还剩下3天就要投票，各政党及候选人在社交媒体上各出奇谋，针对特定的族群与目标来争夺选票。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>香港行政长官梁振英周三上午将发表任内最后一份涵盖全年的施政报告，外界亦视这一份施政报告为梁振英争取连任的政纲。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160113_china_trade" target="bbc-mirror">中国2015年12月进出口值跌幅优于预期</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_japan_china_island" target="bbc-mirror">日本将派军舰驱赶钓鱼岛巡航中方船只</a>
 </h2>
 <p>据日本媒体报道，日本海上保安厅实行新的应对方法，应对配备机关炮的中国海警船驶入尖阁诸岛（中国称钓鱼岛）12海里范围内巡航。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160112_video_beijing_residents_taiwan_elections" target="bbc-mirror">视频：北京市民怎么看台湾大选？</a>
-</h2>
-<p>台湾总统和议会选举周六举行。北京市民又是如何看这次选举的呢？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
