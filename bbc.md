@@ -111,7 +111,7 @@
 </h2>
 <p>英国卫生大臣亨特呼吁英格兰地区数以万计参与罢工的初级医生返回医院上班，并表示举行24小时罢工“完全没有必要”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_taiwan_elections_aboriginal" target="bbc-mirror">台湾大选：“原住民”的声音</a>
 </h2>
