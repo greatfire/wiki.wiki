@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160114/c14korea/" target="nyt-mirror">韩国要求北京积极约束朝鲜</a>
+</h2>
+<p>韩国总统朴槿惠呼吁中国采取措施约束平壤核计划。批评者说她与中国建立的友好关系未见实效。朝鲜核试验之后，朴槿惠寻求与习近平通电话而不可得。                Pool photo by Jeon Heon-Kyun                韩国总统朴槿惠在周三的一次电视演讲中称，“中国多次公开发表声明称不会容忍朝鲜的核武器。”                韩国首尔——朝鲜进行第四次核试验一周后，韩国总统朴槿惠周三呼吁中国在约束平壤方面多做点工作，而韩国国内对朴槿惠的批评之声越来越大，有人认为她与北京建立更牢固关系的政策未见成效。“中国已多次公开表示，不会容忍朝鲜发展核武器，”...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160113/cc13koch/" target="nyt-mirror">新书揭露美国工业巨头或曾支持纳粹（英文）</a>
 </h2>
 <p>一本追踪美国富豪家族历史的新书揭露，工业巨头科氏的创始人、科赫兄弟的父亲曾在纳粹德国建立炼油厂，项目受到希特勒本人的批准。（中文网欢迎读者试译本文。）                Paul Vernon/Associated Press; Bo Rader/The Wichita Eagle, via Associated Press                大卫·H·科赫（左）和查尔斯·G·科赫                摘要：《纽约客》撰稿人简·梅耶尔(Jane Mayer)的新书《暗钱》(Dark Money)追踪了现代保守运动的兴起，即少数富有捐款者通过活动和资金，干预政治...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/lens/20140729/c29lens-china/" target="nyt-mirror">华裔女记者放弃优渥生活拍摄中国</a>
 </h2>
 <p>沈绮颖放弃了新加坡《海峡时报》待遇优厚的工作，毅然做一名选择用镜头记录中国社会的摄影师。寻根广东的沈绮颖知道，她曾在此为革命献身的祖父一定会支持她的决定。                Sim Chi Yin/VII                                                    Sim Chi Yin/VII                    曼德勒山上的僧侣。僧侣在这个佛教国家很受尊崇，在2007年他们曾领导大规模抗议活动，最终导致政府镇压，大批缅甸活动人士流亡到泰国。                                        ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/lens/20141104/c04lens-widows/" target="nyt-mirror">叙利亚“自由战士”的遗孀</a>
-</h2>
-<p>叙利亚自由军战士在抗击阿萨德的炮火中牺牲，他们的妻小逃往约旦寻求庇护。她们的丈夫没有被当作英雄；陪伴她们的是贫穷与当地人的嫌弃，以及不可测的未来。                Tanya Habjouqa                                                    Tanya Habjouqa                    一对姐妹在“烈士遗孀”楼的客厅里摆姿势拍照。她们年纪还小，可以上学，而且还可以外出。等她们再大一些，很可能每天就要在公寓里待着，还有可能被迫早婚。                                      ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
