@@ -81,7 +81,7 @@
 </h2>
 <p>美国一架小飞机突降在高速公路上,造成交通堵塞。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_isbank_us_airstrike" target="bbc-mirror">盟军击毁IS银行 “数百万美元被销毁”</a>
 </h2>

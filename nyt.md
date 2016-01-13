@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160113/t13dogs/" target="nyt-mirror">纽约地铁的另类乘客：你愿意与狗狗同车吗</a>
+</h2>
+<p>虽然未经授权携带宠物坐地铁可能会被罚款，但小至约克夏，大如松狮，越来越多的狗狗出现在纽约地铁。喜欢宠物的乘客报以微笑和问候，但也有人觉得因为被骚扰而恼火。                Nicole Bengiveno/The New York Times                上个月，凡妮莎·基施勒带着宠物狗米莉，在曼哈顿西四街站。基施勒让米莉走进地铁站，之后把它装进了大袋子里。                                    Nicole Bengiveno/The New York Times                    11月，遛狗者阿马鲁·奥佐...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/lens/20140708/c09lens-worldcup/" target="nyt-mirror">不被承认的国家，不被承认的世界杯</a>
 </h2>
 <p>全世界关注巴西世界杯，但一群“准国家”的足球队也没闲着，从库尔德斯坦、直布罗陀到南奥塞梯，他们在瑞典碰头，举办“独立足球联盟世界杯”。不被承认照样乐在其中。                Manfredi Pantanella & Lavinia Parlamenti                                                    Manfredi Pantanella & Lavinia Parlamenti                    在厄斯特松德，充满团队自豪感的库尔德球员。                                 ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160112/t12xp-monkey/" target="nyt-mirror">联邦法官裁定，猴子不拥有自拍照版权</a>
 </h2>
 <p>印尼丛林中一只绰号“火影忍者”的猴子，用摄影师留下的相机拍摄了一张自拍照。善待动物组织起诉摄影师，要求法官允许该组织代表火影忍者将照片的收益用于保护印尼的猴子。                    David Slater/Court exhibit provided by PETA, via Associated Press                    印度尼西亚苏拉威岛的一只猕猴用英国摄影师大卫·斯莱特放置的相机拍的自拍照。                    本周（1月3日至9日），美国一位联邦法官称，因大笑自拍在网上走红的一只印尼猴子不拥有照片的版权。善待动物组织(Eth...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160112/c12up-markets/" target="nyt-mirror">全球经济动荡不安，美国能否独善其身</a>
-</h2>
-<p>中国经济放缓，欧盟面临挑战，中东局势动荡......在全球不景气的背景下，美国经济却运转正常，稳步回升。但美国抵御外部冲击的能力究竟有多强？                Yoshikazu Tsuno/Agence France-Presse — Getty Images                周四，东京。行人的影子映在显示东京证券交易所行情的屏幕上。                中国股市下跌如此之快，以至于中国监管机构一再关闭股市。朝鲜开展核试验，引爆了一颗核弹。中东地区两个最强的国家沙特阿拉伯和伊朗，正在怒目对视。在欧盟，极端的政治立场正在增强，移民正在涌入，英国可能会退出欧盟...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
