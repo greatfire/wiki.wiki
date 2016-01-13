@@ -62,7 +62,13 @@
 </h2>
 <p>虽然未经授权携带宠物坐地铁可能会被罚款，但小至约克夏，大如松狮，越来越多的狗狗出现在纽约地铁。喜欢宠物的乘客报以微笑和问候，但也有人觉得因为被骚扰而恼火。                Nicole Bengiveno/The New York Times                上个月，凡妮莎·基施勒带着宠物狗米莉，在曼哈顿西四街站。基施勒让米莉走进地铁站，之后把它装进了大袋子里。                                    Nicole Bengiveno/The New York Times                    11月，遛狗者阿马鲁·奥佐...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160113/t13tandun/" target="nyt-mirror">朋克摇滚与古典音乐，在人民大会堂克制地相遇</a>
+</h2>
+<p>这是一场流行与古典混搭的音乐会，朋克与摇滚乐打破中国“不成文的规定”，登上了人民大会堂的舞台。因为场地的特殊性，组织方选择了“没那么吵”的作品。                Tan Dun Studio                在人民大会堂，大屏幕显示谭盾正在指挥中国国家交响乐团奏乐。                                    Li Qiang for The New York Times                    音乐会的前一天，凭借《卧虎藏龙》配乐获得奥斯卡最佳原创音乐奖的谭盾在彩排期间进行休息。                    北京—...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160113/c13poll/" target="nyt-mirror">民主党遭遇代沟，希拉里民调优势缩水</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150316/c16trash-lens/" target="nyt-mirror">回收场一瞥：北京的碎片在此重生</a>
 </h2>
 <p>摄影师沈琦颖拍摄了一组京郊垃圾回收场照片。外来务工者在这里靠废品回收挣扎求存。等待重生的废品也记述着北京人生活的变化。                Sim Chi Yin for The New York Times                                当《纽约时报》请驻北京摄影师沈琦颖(Sim Chi Yin)拍摄一个关于“开始”的故事时，她开始考虑从这座城市的郊区入手——她过去一年一直在市郊采风，作为她的一个持续进行的关于中国城市化的作品的一部分。这周，我们正在庆祝《纽约时报》开通首个Instagram账号@nytimes，首批内容为七位世界各地的摄影师拍摄的以...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/lens/20150421/c21lens-pulitzer/" target="nyt-mirror">记录埃博拉，普利策获奖作品背后的故事</a>
-</h2>
-<p>周一，自由摄影师贝雷胡拉克为《纽约时报》拍摄的西非埃博拉疫情的作品赢得了今年普利策奖的专题摄影奖。该项目拍摄历时四个月，展现了疫情肆虐之下的人性故事。                Daniel Berehulak for The New York Times                                                    Ruth Fremson/The New York Times                    《纽约时报》员工祝贺丹尼尔·贝拉胡拉克（中）获得普利策专题摄影奖。时报获得了三项普利策奖。                    周一...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
