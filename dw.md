@@ -17,6 +17,73 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HcJl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两艘被伊朗扣押的美军舰船已获释</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据法新社报道，在扣押两艘美军巡逻艇之后，伊朗革命卫队已经释放了两艘船只上的十名海军士兵。根据德黑兰方面周三发布的声明，调查结果显示，相关船只进入伊朗领海属“无心之失”。</p>
+<p>
+伊朗国家电视台援引该声明报道：“已经确认美国海军士兵并非故意进入伊朗领海。在他们做出道歉之后，我们已经送他们进入波斯湾的国际海域。”</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BC%8A%E6%9C%97%E8%87%AA%E7%88%86%E5%9C%B0%E4%B8%8B%E5%AF%BC%E5%BC%B9%E8%AE%BE%E6%96%BD/a-18963207" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伊朗自爆地下导弹设施 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>正值伊朗与沙特阿拉伯关系交恶之时，德黑兰方面曝光了一个地下导弹基地的画面。就在几个月之前，德黑兰曾试射了一枚弹道导弹，引起了美国不满。 (06.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BC%8A%E6%9C%97%E5%9C%A8%E7%BE%8E%E5%9B%BD%E8%88%AA%E6%AF%8D%E9%99%84%E8%BF%91%E8%AF%95%E5%B0%84%E7%81%AB%E7%AE%AD%E5%BC%B9/a-18951262" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伊朗在美国航母附近试射火箭弹</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>华盛顿和德黑兰之间再起风波：美国军方称，伊朗在包括美国“杜鲁门”号航母在内的3艘西方战舰附近进行了一次火箭弹试射。
+(30.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B2%99%E7%89%B9%E4%BC%8A%E6%9C%97%E7%9B%B8%E4%BA%89-%E7%9F%B3%E6%B2%B9%E4%BB%B7%E6%A0%BC%E4%B8%8A%E6%B6%A8/a-18957717" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">沙特伊朗相争 石油价格上涨</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>因为一名什叶派神职人员被处死，利雅得和德黑兰之间爆发外交冲突，并导致石油价格出现反弹。但专家认为，有鉴于全球供过于求的现状，石油价格仍将维持在低位。 (04.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AA%92%E4%BD%93%E5%8D%8E%E7%9B%9B%E9%A1%BF%E8%AE%A1%E5%88%92%E5%AF%B9%E5%BE%B7%E9%BB%91%E5%85%B0%E5%AE%9E%E6%96%BD%E6%96%B0%E5%88%B6%E8%A3%81/a-18953394" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">媒体：华盛顿计划对德黑兰实施新制裁</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据美国有线电视新闻网CNN等媒体报道，与伊朗达成历史性核协议以来，美国首次准备对这个伊斯兰共和国实施新制裁。对此消息，德黑兰做出强硬回应。 (31.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>随后该电视台还公布了这些被扣押士兵的照片，他们当中有九名男性和一名女性。在此之前，伊朗革命卫队海军指挥官法达维（Ali Fadawi）刚刚表示，给美军士兵放行应该不会需要太长时间：“该事件目前正在外交层面进行交涉，我们现在正等待相关决定的做出。”</p>
+<p>
+法达维指出，伊朗已经做出结论，“这次事件并非出于敌对或者间谍意图”，相关船只进入伊朗主权领海是因为“导航系统失灵”。</p>
+<p>
+据白宫方面称，两艘小型美国海军军舰周二在从科威特驶往巴林的途中失联。伊朗革命卫队证实扣押了两艘美军船只，并表示希望美国就侵犯伊朗领海主权作出道歉。伊朗当局还透露，被扣押的两艘美国军舰上的人员接受了询问，状态良好。</p>
+<p>
+<strong>机械失灵惹的祸</strong></p>
+<p>
+对于这两艘军舰是否真的进入的伊朗领海海域，美方的回答是："看起来的确如此。"<br>
+一位美国军方发言人说，这两艘小型巡逻艇中的一艘显然出现过机械故障。伊朗革命卫队证实，这两艘巡逻艇被带到了附近的法尔斯岛（Farsi）。</p>
+<p>
+这座小岛位于波斯湾当中，与伊朗和沙特本土距离相当。由于这座小岛的存在，伊朗的领海范围可以深入到波斯湾的纵深处，而那里是世界最重要的航行通道之一。<br><em> <br>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HcND?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊斯坦布尔恐袭：数十名嫌犯被捕 “IS”撇清责任</a>
 </h2>
 <p>
@@ -866,48 +933,6 @@ rechts
 土耳其政府和安全机构将召开紧急安全会议。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HbuR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国企业控股全球最大同志交友“神器”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）Grindr的创始人西姆克海（Joel Simkhai）在博客上写道，昆仑万维接手该公司多数股权，同时链入《纽约时报》的相关报道：昆仑万维斥资1.55亿美元购入Grindr60%股份。</p>
-<p>
-未来，昆仑将任命该公司董事会5名成员中的3名，这其中就包括昆仑万维的创始人周亚辉，他将担任Grindr董事会主席。</p>
-<p>
-<b>Grindr</b><b>：曾经的市场先锋</b></p>
-<p>
-Grindr成立于2009年，是一个供"男同志"使用的社交、交友应用程序(APP) ，在很多国家都提供服务。用户可以通过移动客户端的APP察看其他用户的照片，然后有选择地发送信息。该APP利用GPS技术，可以侦测附近是否有适合约会的对象。</p>
-<p>
-在该应用程序刚刚问世时，其在技术领域属于市场先锋。如今，Tinder等其他约会APP也使用类似技术，该市场领域的竞争越来越激烈。</p>
-
-<div class="picBox	
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18973639/17130771" rel="nofollow" style="cursor: pointer;">
-<img width="220" height="293" border="0" src="http://dw.com/image/0,,17130771_404,00.jpg" alt="IPhone App Grindr" title="iPhone上的Grindr应用程序"></a>
-<p>iPhone上的Grindr应用程序</p>
-</div> <p>
-据Grindr的创始人西姆克海周一（1月11日）介绍，此次昆仑万维的投资是Grindr的首次外部入股，这笔投资将用于促进应用程序的改善、促进企业发展。不过，西姆克海同时保证，Grindr在原则上将会保持原貌。</p>
-<p>
-<b>面临本土"同志"约会软件的竞争</b></p>
-<p>
-据Grindr报道，全世界196个国家的超过200万用户每天使用该应用程序。不过，其使用量最活跃的十大区域不包括中国。中国拥有本土"同志"交友应用，例如Blued（淡蓝网）和Zank（赞客）。其中Blued声称，拥有1700万中国大陆用户以及500万海外用户。</p>
-<p>
-如今，控股Grindr的昆仑万维是否考虑在中国大力发展业务，目前尚不可知。对于此前主要活跃于网络游戏的昆仑万维而言，此举意味着进军一个新的商业领域。</p>
-<p>
-<b>处于灰色地带的同性恋话题</b></p>
-<p>
-在中国，同性恋话题在很长时间里都是禁忌话题。1997年前，同性恋一直属于犯罪行为。直到2001年，中国心理家学会才正式将同性恋从精神疾病名单中划掉。</p>
-<p>
-如今，中国城市公众对同性恋话题的宽容度逐渐增加，北京等大城市出现了同性恋聚会的酒吧。然而，社会对待同性恋的歧视仍然普遍存在，"出柜"仍然需要极大勇气。</p>
-<p>
-在其公司博客上， Grindr创始人西姆克海将昆仑万维的入股称为，"为我们更多地将男同性恋者与他们周围的世界联系起来这一愿景投了一张大大的信任票 "。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
