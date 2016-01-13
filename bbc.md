@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_taiwan_election_campaigns_social-media" target="bbc-mirror">台湾大选：社交媒体上的选举文宣战</a>
+</h2>
+<p>台湾大选还剩下3天就要投票，各政党及候选人在社交媒体上各出奇谋，针对特定的族群与目标来争夺选票。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_china_us_south-china_sea" target="bbc-mirror">美智库专家：南海仲裁会给中国造成真正挑战</a>
+</h2>
+<p>美国智库国际战略研究中心（CSIS）资深顾问葛来仪（Bonnie Glaser）周二（1月12日）对BBC中文网表示，菲律宾与中国之间的南海仲裁案，会在今年给中国造成真正的麻烦。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160113_lego_change_purchase_policy" target="bbc-mirror">“艾未未事件”后  乐高宣布改变供货政策</a>
 </h2>
 <p>丹麦玩具公司乐高（Lego）周二宣布改变了自己的批量采购政策，不再询问顾客购买其积木产品的用途。 此次政策反转发生在中国艺术家艾未未指责乐高公司进行政治审查之后。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160112_video_beijing_residents_taiwan_elections" target="bbc-mirror">视频：北京市民怎么看台湾大选？</a>
 </h2>
 <p>台湾总统和议会选举周六举行。北京市民又是如何看这次选举的呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160112_vid_small_plane" target="bbc-mirror">视频：美国一架小飞机突降在高速公路上</a>
-</h2>
-<p>美国一架小飞机突降在高速公路上,造成交通堵塞。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_isbank_us_airstrike" target="bbc-mirror">盟军击毁IS银行 “数百万美元被销毁”</a>
-</h2>
-<p>以美国为首的盟军空袭击毁了“伊斯兰国”通常使用的位于伊拉克城市摩苏尔的一家银行建筑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
