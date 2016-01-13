@@ -111,7 +111,7 @@
 </h2>
 <p>丹麦玩具公司乐高（Lego）周二宣布改变了自己的批量采购政策，不再询问顾客购买其积木产品的用途。 此次政策反转发生在中国艺术家艾未未指责乐高公司进行政治审查之后。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_costa_rica_china_business" target="bbc-mirror">哥斯达黎加寻求中国10亿美元贷款机会渺茫</a>
 </h2>
