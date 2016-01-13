@@ -87,7 +87,7 @@
 </h2>
 <p>最近河南农村建金色的毛泽东巨型雕像被拆除引起媒体关注，中国民间的毛泽东热形成对比的是官方的矜持，但如今的毛泽东热可能已经没有了过去的理想主义色彩。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_sweden_activist_girlfriend_disappear" target="bbc-mirror">瑞典维权义工在中国被捕  女友失踪</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>美国智库国际战略研究中心（CSIS）资深顾问葛来仪（Bonnie Glaser）周二（1月12日）对BBC中文网表示，菲律宾与中国之间的南海仲裁案，会在今年给中国造成真正的麻烦。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160113_lego_change_purchase_policy" target="bbc-mirror">“艾未未事件”后  乐高宣布改变供货政策</a>
 </h2>
