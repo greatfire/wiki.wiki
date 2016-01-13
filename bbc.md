@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_migrant_crisis_denmark" target="bbc-mirror">丹麦议会辩论没收难民财产议案引发争议</a>
+</h2>
+<p>丹麦议会将辩论是否要没收避难者财产这项具有争议的移民草案。该建议受到联合国难民署和其他人权团体的谴责。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_china_taiwan_military" target="bbc-mirror">中国军方前高官：解放台湾时机正在成熟</a>
 </h2>
 <p>台湾大选在即，中国南京军区原副司令员王洪光撰文警告：蔡英文及其“台独”势力，不要心存侥幸，大陆不会咽下“台独”的苦果，不会与“台独”沟通。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_china_internet_new_regulation" target="bbc-mirror">中国互联网新规：网络新闻采编需设总编辑</a>
 </h2>
 <p>负责执行许可制度管理的各级网信办将要求互联网新闻信息服务提供者设立总编辑，总编辑对互联网新闻信息内容负总责。且此类机构“主要负责人、总编辑是中国公民”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_obama_state_of_the_union" target="bbc-mirror">奥巴马发表国情咨文：促美国人勿恐惧未来</a>
-</h2>
-<p>美国总统奥巴马星期二1月12日）晚间发表任内最后一份国情咨文时呼吁美国人不要对未来有所恐惧。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
