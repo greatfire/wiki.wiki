@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_philippines_us_military_bases" target="bbc-mirror">加强防务合作 菲拟向美提供8个军事基地</a>
+</h2>
+<p>菲律宾计划向美国提供8个军事基地，用于兴建设施存放军备和补给物资。 此外，美军还有意使用吕宋岛的民用码头和机场，</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_china_africa_trade" target="bbc-mirror">中国经济放缓 非洲对华出口跌近40%</a>
 </h2>
 <p>中国海关的一位发言人在报告去年的贸易数字时对记者们说，去年非洲对中国出口额为670亿美元，比2014年下跌近40%。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>香港行政长官梁振英周三上午发表施政报告，提及“一带一路”达四十多次。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160113_press_review" target="bbc-mirror">英媒：中国爱情旅馆显示了性爱观念转变</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2016/01/160113_china_watch" target="bbc-mirror">透视中国：毛泽东雕像的兴衰与红色遗产</a>
 </h2>
 <p>最近河南农村建金色的毛泽东巨型雕像被拆除引起媒体关注，中国民间的毛泽东热形成对比的是官方的矜持，但如今的毛泽东热可能已经没有了过去的理想主义色彩。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_sweden_activist_girlfriend_disappear" target="bbc-mirror">瑞典维权义工在中国被捕  女友失踪</a>
-</h2>
-<p>这名义工服务的机构称，被捕的瑞典公民患有致命疾病需要得到日常治疗。他的中国女友目前也已失踪。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
