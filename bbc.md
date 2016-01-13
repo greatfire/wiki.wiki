@@ -45,7 +45,7 @@
 </h2>
 <p>台湾原住民团体周二从东台湾北上，至三位总统参选人党部要求台湾未来的总统签署承诺书，尊重部落的土地权与自治权。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_ivory_price_drop" target="bbc-mirror">专家声称打击象牙交易促使象牙价格下降</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>自动驾驶汽车未来是否能成常态？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_china_sweden_detention" target="bbc-mirror">中国逮捕一名瑞典法律援助非政府组织义工</a>
 </h2>
