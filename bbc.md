@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160113_sperm_donor_800_claim" target="bbc-mirror">英一名捐精者称自己是800儿童的生父</a>
+</h2>
+<p>英国一位男子称自己的精子现在大约已经孕育了800个孩子。 他说自己的孩子遍天下，从欧洲的西班牙到亚洲的台湾。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_us_iran_navy_released" target="bbc-mirror">伊朗宣布释放两艘美国船只和10名船员</a>
 </h2>
 <p>尽管美国与伊朗就核问题达成协议，但两国关系仍然紧张。去年12月，伊朗海军曾在霍尔木兹海峡美国战舰和其它商船正在航行的海域附近试射火箭。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>侦探魔幻？浪漫爱情？不对，日本人好像更爱看商业小说！有评论家认为，小说揭露商界内幕、工薪族忧患，比新闻更敢说真话。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_koreas_china" target="bbc-mirror">韩国总统敦促中国严厉制裁朝鲜</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>这名义工服务的机构称，被捕的瑞典公民患有致命疾病需要得到日常治疗。他的中国女友目前也已失踪。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_taiwan_election_campaigns_social-media" target="bbc-mirror">台湾大选：社交媒体上的选举文宣战</a>
 </h2>
@@ -93,13 +99,13 @@
 </h2>
 <p>美国总统奥巴马星期二1月12日）晚间发表任内最后一份国情咨文时呼吁美国人不要对未来有所恐惧。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_obama_state_of_the_union" target="bbc-mirror">奥巴马发表任内最后一份国情咨文：“聚焦未来”</a>
 </h2>
 <p>美国总统奥巴马星期二（1月12日）晚间发表任内最后一份国情咨文时表达了他对美国未来的乐观愿景，并呼吁美国人不要对未来有所恐惧。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_hongkong_policy_address" target="bbc-mirror">梁振英发布施政报告　2017年特首选举前哨</a>
 </h2>
@@ -111,13 +117,13 @@
 </h2>
 <p>中国公布2015年12月份美元计价出口总值同比跌1.4%，进口总值跌7.6%，跌幅优于市场预期。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160113_china_trade" target="bbc-mirror">中国12月人民币出口总值升2.3%</a>
 </h2>
 <p>中国发布2015年进出口总统计，其中12月份人民币计价出口总值同比升2.3%，进口总值则跌4%。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_us_obama_state_of_the_union" target="bbc-mirror">奥巴马即将发表任内最后一份国情咨文</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_us_obama_state_of_the_union" target="bbc-mirror">美国总统奥巴马发表任内最后一份国情咨文</a>
 </h2>
 <p>美国总统奥巴马星期二（1月12日）晚间发表任内最后一份国情咨文，并表达他对美国未来的乐观愿景。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_us_iran_navy" target="bbc-mirror">伊朗在海湾扣留两艘美国船只和10名船员</a>
-</h2>
-<p>美国国防部发言人库克说，美国海军的两艘船只同指挥部失去联系时正在从科威特驶往巴林的途中。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
