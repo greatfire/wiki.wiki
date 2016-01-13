@@ -27,7 +27,7 @@
 </h2>
 <p>香港行政长官梁振英周三上午发表施政报告，提及“一带一路”达四十多次。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160113_press_review" target="bbc-mirror">英媒：中国爱情旅馆显示了性爱观念转变</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>侦探魔幻？浪漫爱情？不对，日本人好像更爱看商业小说！有评论家认为，小说揭露商界内幕、工薪族忧患，比新闻更敢说真话。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_koreas_china" target="bbc-mirror">韩国总统敦促中国严厉制裁朝鲜</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>这名义工服务的机构称，被捕的瑞典公民患有致命疾病需要得到日常治疗。他的中国女友目前也已失踪。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_taiwan_election_campaigns_social-media" target="bbc-mirror">台湾大选：社交媒体上的选举文宣战</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>哥斯达黎加总统路易斯·索利斯表示，政府亟需资金因应财政赤字，但中国提供10亿美元贷款的时机仍未成熟。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_china_internet_new_regulation" target="bbc-mirror">中国互联网新规：网络新闻采编需设总编辑</a>
 </h2>
 <p>负责执行许可制度管理的各级网信办将要求互联网新闻信息服务提供者设立总编辑，总编辑对互联网新闻信息内容负总责。且此类机构“主要负责人、总编辑是中国公民”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_obama_state_of_the_union" target="bbc-mirror">奥巴马发表国情咨文：促美国人勿恐惧未来</a>
 </h2>
