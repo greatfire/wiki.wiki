@@ -27,13 +27,13 @@
 </h2>
 <p>美国国防部发言人库克说，美国海军的两艘船只同指挥部失去联系时正在从科威特驶往巴林的途中。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_us_iran_navy" target="bbc-mirror">伊朗在海湾水域扣留两艘美国海军船只</a>
 </h2>
 <p>美联社引述美国国防部发言人库克的话说，失去联系时，这两艘船正在科威特与巴林之间的水域航行。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160112_britain_doctors_strike" target="bbc-mirror">英国卫生大臣呼吁罢工医生返回工作岗位</a>
 </h2>
