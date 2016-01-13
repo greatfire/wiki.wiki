@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160113/cc13beiling/" target="nyt-mirror">贝岭：寒蝉效应中的香港政治书热</a>
+</h2>
+<p>五位在香港专门出版中国领导人政治内幕书籍的书商近日陆续“被失踪”，与其中数人关系密切的诗人贝岭接受中文网专访，谈到自己对此事展开的调查和他们出书的初衷。                Anthony Wallace/Agence France-Presse — Getty Images                抗议者手持五名失踪出版商的照片，包括李波的头像（右二）。                                    Courtesy of Beiling                    阿海在泰国帕堤雅居住的公寓提供的录像显示，曾有四个神秘访客进入这座大厦。  ...</p>
+<p>
+	<small> ============== 1分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150723/c23lawyers-interactive/" target="nyt-mirror">名单：中国失踪的著名人权律师</a>
 </h2>
 <p>中国官方发起大规模逮捕律师的活动。图片显示了已失踪的四位著名律师，他们曾代理著名案件。有些人因遭遇不公才转型关注人权。                                        周世锋                                        Philippe Lopez/Agence France-Presse — Getty Images                    王宇                                                            李和平                       ...</p>
 <p>
-	<small> ============== 3分钟前</small>
+	<small> ============== 8分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160113/c13ships/" target="nyt-mirror">伊朗扣留两艘美军军舰及多名船员</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160112/c12sullivan/" target="nyt-mirror">让毒枭预审稿件？时报编辑怎么看</a>
 </h2>
 <p>《滚石》独家采访墨西哥大毒枭古兹曼，并允许他在发表前审阅稿件。《纽约时报》的两位编辑说，他们不赞同给予采访对象预审权。媒体界正在热烈讨论西恩·潘(Sean Penn)为《滚石》杂志(Rolling Stone)采访墨西哥大毒枭、绰号“矮子”(El Chapo)的乔奎因·古兹曼·洛埃拉(Joaquín Guzmán Loera)一事，以及由此引发的新闻伦理问题，所以我并不奇怪，自己在周末期间会在Twitter上收到如下问题。自称是作家、编辑、思想家和沉思者的乔希·温伯格(Josh Weinberger)问道： 《纽约时报》到底会不会同意接受这样的条款？我很有把握地回答他：“简单讲，不会。”毕竟，...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20140228/t28fellowes/" target="nyt-mirror">《唐顿庄园》柔和中的惊心动魄</a>
-</h2>
-<p>《唐顿庄园》第四季剧情在平静中掀起波澜，让观众的反应也随之波动。编剧朱利安·费罗斯在采访中称，其剧本配方是让浪漫柔和的叙事交织在一起，然后时不时蹦出件大事。                Nick Briggs/Carnival Film & Television for Masterpiece                在《唐顿庄园》的拍摄现场，朱利安·费罗斯（站立者）与米歇尔·道克瑞在一起。                                    Nick Briggs/Carnival Film & Television for Masterpiece         ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
