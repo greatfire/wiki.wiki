@@ -21,7 +21,13 @@
 </h2>
 <p>哥斯达黎加总统路易斯·索利斯表示，政府亟需资金因应财政赤字，但中国提供10亿美元贷款的时机仍未成熟。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_china_internet_new_regulation" target="bbc-mirror">中国互联网新规：网络新闻采编需设总编辑</a>
+</h2>
+<p>负责执行许可制度管理的各级网信办将要求互联网新闻信息服务提供者设立总编辑，总编辑对互联网新闻信息内容负总责。且此类机构“主要负责人、总编辑是中国公民”。</p>
+<p>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_obama_state_of_the_union" target="bbc-mirror">奥巴马发表国情咨文：促美国人勿恐惧未来</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_germany_migrant_tighten_law" target="bbc-mirror">德国宣布修改刑法 简化移民遣返程序</a>
 </h2>
 <p>德国司法部长马斯宣布修改刑法的计划。修改后的新刑法将简化驱逐和遣返外来犯罪人士和犯罪难民申请人的程序。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_china_sri_lanka_port" target="bbc-mirror">斯里兰卡将恢复中资建设港口城计划</a>
-</h2>
-<p>斯里兰卡前政府与中国达成的科伦坡港口城建设项目，在修改部分条款后将恢复进行。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
