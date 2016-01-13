@@ -21,7 +21,7 @@
 </h2>
 <p>美国与伊朗两国矛盾最早可以追溯到1953年，在美、英情报机构策划下，伊朗民选的摩萨台首相在政变中被推翻。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_us_iran_navy_released" target="bbc-mirror">伊朗宣布释放两艘美国船只和10名船员</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>韩国总统朴瑾惠表示，对朝鲜核试验必须采取更加严厉的制裁，而中国的支持至关重要。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2016/01/160113_china_watch" target="bbc-mirror">透视中国：毛泽东雕像的兴衰与红色遗产</a>
 </h2>
