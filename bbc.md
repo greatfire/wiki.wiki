@@ -69,13 +69,13 @@
 </h2>
 <p>据日本媒体报道，日本海上保安厅实行新的应对方法，应对配备机关炮的中国海警船驶入尖阁诸岛（中国称钓鱼岛）12海里范围内巡航。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160112_video_beijing_residents_taiwan_elections" target="bbc-mirror">视频：北京市民怎么看台湾大选？</a>
 </h2>
 <p>台湾总统和议会选举周六举行。北京市民又是如何看这次选举的呢？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160112_vid_small_plane" target="bbc-mirror">视频：美国一架小飞机突降在高速公路上</a>
 </h2>
