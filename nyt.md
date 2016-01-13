@@ -44,7 +44,7 @@
 </h2>
 <p>五位在香港专门出版中国领导人政治内幕书籍的书商近日陆续“被失踪”，与其中数人关系密切的诗人贝岭接受中文网专访，谈到自己对此事展开的调查和他们出书的初衷。                Anthony Wallace/Agence France-Presse — Getty Images                抗议者手持五名失踪出版商的照片，包括李波的头像（右二）。                                    Courtesy of Beiling                    阿海在泰国帕堤雅居住的公寓提供的录像显示，曾有四个神秘访客进入这座大厦。  ...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150723/c23lawyers-interactive/" target="nyt-mirror">名单：中国失踪的著名人权律师</a>
 </h2>
@@ -63,6 +63,18 @@
 <p>虽然未经授权携带宠物坐地铁可能会被罚款，但小至约克夏，大如松狮，越来越多的狗狗出现在纽约地铁。喜欢宠物的乘客报以微笑和问候，但也有人觉得因为被骚扰而恼火。                Nicole Bengiveno/The New York Times                上个月，凡妮莎·基施勒带着宠物狗米莉，在曼哈顿西四街站。基施勒让米莉走进地铁站，之后把它装进了大袋子里。                                    Nicole Bengiveno/The New York Times                    11月，遛狗者阿马鲁·奥佐...</p>
 <p>
 	<small> ============== 6小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20161113/t13well-how-period/" target="nyt-mirror">美国正流行哪些“大姨妈”跟踪APP?</a>
+</h2>
+<p>经期一度被认为是难以启齿的字眼，经期跟踪APP帮助人们转变了对月经的态度。它们可利用输入的数据计算出准确的月经周期，在经期延迟时向年轻女孩发出警报 ……                Getty Images                                我的女儿18岁，她很清楚自己经期的准确时间。从6月开始，她每个月都将自己的月经周期输入一款叫做Clue的流行经期跟踪app（应用程序），并将其设定为提前两天向她推送提醒消息。“这简直太棒了，”她说，“之前我就没刻意去计算过经期，以后也用不着再操这份心啦。”她会这么说只是因为她像很多年轻女子一样，实在是太忙了，正如她的原话说的，...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160113/c13lincoln/" target="nyt-mirror">无惧经济寒冬，福特瞄准中国市场力推豪车</a>
+</h2>
+<p>面对中国股市动荡和汽车销售整体放缓，福特高管表示将不畏阻力，在中国推进豪华轿车林肯大陆的销售，重振林肯品牌在豪车市场的地位。目前中国消费者对其认知度有限。                Scott Olson/Getty Images                周二，福特首席执行官马克·菲尔茨在底特律车展上与2017款大陆轿车的合影。他表示，林肯轿车将找到自己的市场。                底特律——去年4月，福特汽车公司(Ford Motor)高调宣布，将重新推出林肯大陆(Lincoln Continental)豪华轿车，瞄准不断扩张的中国市场。但现在，就在福特准备将大陆轿车投放...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160113/c13beijing/" target="nyt-mirror">消息称中国逮捕一名瑞典人权活动人士</a>
 </h2>
@@ -133,18 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150625/c25lens-miner/" target="nyt-mirror">一个中国矽肺患者的真爱故事</a>
 </h2>
 <p>摄影师沈绮颖的镜头，记录了何全贵在金矿打工患上矽肺病之后的痛苦与绝望，但也记录了何全贵夫妻二人10年来相濡以沫的爱情，和他终于决心活下去的勇气。                Sim Chi Yin/VII                                                    Sim Chi Yin/VII                    何全贵是尘肺病晚期患者，曾在非法小金矿当过多年矿工。四个月前，他的双肺接受了手术。图为何全贵和妻子米世秀在自己家中。                                        Sim Chi Yin/...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20150924/t24lens-identity/" target="nyt-mirror">用镜头寻找身份认同的新加坡摄影师</a>
-</h2>
-<p>一份收录新锐新加坡摄影师作品的独立杂志，为我们提供了观察这个国家的内在视角。摄影师们用镜头寻找家族之“根”、记录新加坡的社会变迁、探索自身和国家的身份认同。                Sim Chi Yin/Vii                                                    Sim Chi Yin/Vii                    暮色时分，摄影师沈绮颖的亲戚陆莲珍（音译）拿着大堆衣服去洗。家族中的年轻成员大都离开祖屋，在附近建立自己更加现代化，更加舒适的新家，或者搬迁到最近的城市，梅州。                        ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150730/c30lens-mental/" target="nyt-mirror">摄影师镜头中的中国精神病患者家庭</a>
-</h2>
-<p>中国摄影师刘禹扬因记录中国精神病患者家庭的生活，获得了伊恩·派瑞摄影奖学金。他希望通过自己的作品，甚至考虑发起中国版冰桶挑战，来引发社会对精神病患者的关注。                Yuyang Liu                                                    Yuyang Liu                    中国茂名，5岁的小灵想要去拉她的妈妈刘同英（音）。                                        Yuyang Liu                    中国肇庆，苏家贵（音）在采一些野生草药...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
