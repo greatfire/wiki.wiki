@@ -32,13 +32,13 @@
 </h2>
 <p>一本追踪美国富豪家族历史的新书揭露，工业巨头科氏的创始人、科赫兄弟的父亲曾在纳粹德国建立炼油厂，项目受到希特勒本人的批准。（中文网欢迎读者试译本文。）                Paul Vernon/Associated Press; Bo Rader/The Wichita Eagle, via Associated Press                大卫·H·科赫（左）和查尔斯·G·科赫                摘要：《纽约客》撰稿人简·梅耶尔(Jane Mayer)的新书《暗钱》(Dark Money)追踪了现代保守运动的兴起，即少数富有捐款者通过活动和资金，干预政治...</p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160112/c12up-markets/" target="nyt-mirror">全球经济动荡不安，美国能否自保</a>
 </h2>
 <p>中国经济放缓，欧盟面临挑战，中东局势动荡......在全球不景气的背景下，美国经济却运转正常，稳步回升。但美国抵御外部冲击的能力究竟有多强？                Yoshikazu Tsuno/Agence France-Presse — Getty Images                周四，东京。行人的影子映在显示东京证券交易所行情的屏幕上。                中国股市下跌如此之快，以至于中国监管机构一再关闭股市。朝鲜开展核试验，引爆了一颗核弹。中东地区两个最强的国家沙特阿拉伯和伊朗，正在怒目对视。在欧盟，极端的政治立场正在增强，移民正在涌入，英国可能会退出欧盟...</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160113/cc13beiling/" target="nyt-mirror">贝岭：寒蝉效应中的香港政治书热</a>
 </h2>

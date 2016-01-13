@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160113_china_trade" target="bbc-mirror">中国2015年12月进出口值跌幅优于预期</a>
+</h2>
+<p>中国公布2015年12月份美元计价出口总值同比跌1.4%，进口总值跌7.6%，跌幅优于市场预期。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160113_china_trade" target="bbc-mirror">中国12月人民币出口总值升2.3%</a>
 </h2>
 <p>中国发布2015年进出口总统计，其中12月份人民币计价出口总值同比升2.3%，进口总值则跌4%。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_myanmar_peace_talk" target="bbc-mirror">缅甸政府与少数民族武装组织开始和谈</a>
 </h2>
 <p>数百名来自缅甸军方、议会和少数民族武装团体的代表正在首都内比都举行和平谈判。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160112_vid_self_driving_car" target="bbc-mirror">视频：自动驾驶汽车未来是否能成常态？</a>
-</h2>
-<p>自动驾驶汽车未来是否能成常态？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
