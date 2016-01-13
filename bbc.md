@@ -105,7 +105,7 @@
 </h2>
 <p>菲律宾最高法院裁定，菲美“加强国防合作协议”符合宪法，这意味着协议的法律障碍已经排除，即日起即可生效。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_japan_china_island" target="bbc-mirror">日本将派军舰驱赶钓鱼岛巡航中方船只</a>
 </h2>
