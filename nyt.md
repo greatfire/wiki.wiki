@@ -28,17 +28,23 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160113/cc13koch/" target="nyt-mirror">新书揭露美国工业巨头或曾支持纳粹（英文）</a>
+</h2>
+<p>一本追踪美国富豪家族历史的新书揭露，工业巨头科氏的创始人、科赫兄弟的父亲曾在纳粹德国建立炼油厂，项目受到希特勒本人的批准。（中文网欢迎读者试译本文。）                Paul Vernon/Associated Press; Bo Rader/The Wichita Eagle, via Associated Press                大卫·H·科赫（左）和查尔斯·G·科赫                摘要：《纽约客》撰稿人简·梅耶尔(Jane Mayer)的新书《暗钱》(Dark Money)追踪了现代保守运动的兴起，即少数富有捐款者通过活动和资金，干预政治...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160112/c12up-markets/" target="nyt-mirror">全球经济动荡不安，美国能否自保</a>
 </h2>
 <p>中国经济放缓，欧盟面临挑战，中东局势动荡......在全球不景气的背景下，美国经济却运转正常，稳步回升。但美国抵御外部冲击的能力究竟有多强？                Yoshikazu Tsuno/Agence France-Presse — Getty Images                周四，东京。行人的影子映在显示东京证券交易所行情的屏幕上。                中国股市下跌如此之快，以至于中国监管机构一再关闭股市。朝鲜开展核试验，引爆了一颗核弹。中东地区两个最强的国家沙特阿拉伯和伊朗，正在怒目对视。在欧盟，极端的政治立场正在增强，移民正在涌入，英国可能会退出欧盟...</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160113/cc13beiling/" target="nyt-mirror">贝岭：寒蝉效应中的香港政治书热</a>
 </h2>
 <p>五位在香港专门出版中国领导人政治内幕书籍的书商近日陆续“被失踪”，与其中数人关系密切的诗人贝岭接受中文网专访，谈到自己对此事展开的调查和他们出书的初衷。                Anthony Wallace/Agence France-Presse — Getty Images                抗议者手持五名失踪出版商的照片，包括李波的头像（右二）。                                    Courtesy of Beiling                    阿海在泰国帕堤雅居住的公寓提供的录像显示，曾有四个神秘访客进入这座大厦。  ...</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150723/c23lawyers-interactive/" target="nyt-mirror">名单：中国失踪的著名人权律师</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160111/c11chinarehage/" target="nyt-mirror">德国“网红”拿希特勒比毛泽东激怒中国</a>
 </h2>
 <p>在新浪微博上人气颇高的德国人雷克发视频说毛泽东是“中国的希特勒”，激怒中国人。中国媒体展开口诛笔伐，有专家说，雷克虽然在德国，但依然触犯了中国法律。                Sim Chi Yin for The New York Times                沈阳的毛泽东像。克里斯托夫·雷克在YouTube上的视频中将毛泽东比成希特勒一事，引发了可能会按照中国的法律惩罚他的警告。                北京——德国作家、网络“段子手”克里斯托夫·雷克(Christoph Rehage)去年7月在微博上开玩笑说，共产党标兵雷锋和女将花木兰可以生个很棒的宝宝，一些人做出...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160112/c12wit/" target="nyt-mirror">朝鲜人不是疯子</a>
-</h2>
-<p>朝鲜人为什么能在国际制裁下稳步推进他们的核计划？因为他们有打持久战的准备，而美国却没有认认真真地制定长期对策。                Jon Chol Jin/Associated Press                上周，平壤的朝鲜军事人员。                华盛顿——作为一个过去25年的大部分时间中在美国政府、智库及学术机构里试图阻止朝鲜核项目的人，我发现该国上周进行的核试验及之后发生的事情都还是那令人沮丧的老一套。它让我想起了《卡萨布兰卡》(Casablanca)中雷诺上尉(Captain Renault)在查封里克(Rick)的咖啡馆前说的一句台词：“我非常...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
