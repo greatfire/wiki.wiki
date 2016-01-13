@@ -87,13 +87,13 @@
 </h2>
 <p>美国总统奥巴马星期二（1月12日）晚间将发表任内最后一份国情咨文，并表达他对美国未来的乐观愿景。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_us_obama_state_of_the_union" target="bbc-mirror">美国总统奥巴马发表任内最后一份国情咨文</a>
 </h2>
 <p>美国总统奥巴马星期二（1月12日）晚间发表任内最后一份国情咨文，并表达他对美国未来的乐观愿景。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_us_iran_navy" target="bbc-mirror">伊朗在海湾扣留两艘美国船只和10名船员</a>
 </h2>
