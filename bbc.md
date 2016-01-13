@@ -27,7 +27,7 @@
 </h2>
 <p>你知道吗？天后碧昂斯在苏丹也是个众人皆知的偶像；来自巴西的词曲作者阿曼兰提（Rodrigo Amarante）在乌兹别克斯坦也有人追随。而当英国创作歌手李欧赛耶（Leo Sayer）在秘鲁也是位公众人物。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_leung_chun_ying_policy" target="bbc-mirror">香港特首梁振英施政报告：“一带一路”成重点</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>台湾大选还剩下3天就要投票，各政党及候选人在社交媒体上各出奇谋，针对特定的族群与目标来争夺选票。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_ana_taiwan_election_china_media" target="bbc-mirror">台湾大选：“矜持”的中国媒体与社交平台</a>
 </h2>
