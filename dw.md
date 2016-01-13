@@ -265,7 +265,7 @@ rechts
 万达在收购传奇影业后，在电影的制作上将拥有更多的话语权和国际参与度，但是否能在短期之内取得收益还有待进一步观察。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hbw6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：一落千丈的德波关系</a>
 </h2>
