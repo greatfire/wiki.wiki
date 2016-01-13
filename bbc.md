@@ -99,7 +99,7 @@
 </h2>
 <p>数百名来自缅甸军方、议会和少数民族武装团体的代表正在首都内比都举行和平谈判。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160112_vid_self_driving_car" target="bbc-mirror">视频：自动驾驶汽车未来是否能成常态？</a>
 </h2>
