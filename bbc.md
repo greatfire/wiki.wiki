@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_costa_rica_china_business" target="bbc-mirror">哥斯达黎加寻求中国10亿美元贷款机会渺茫</a>
+</h2>
+<p>哥斯达黎加总统路易斯·索利斯表示，政府亟需资金因应财政赤字，但中国提供10亿美元贷款的时机仍未成熟。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_obama_state_of_the_union" target="bbc-mirror">奥巴马发表国情咨文：促美国人勿恐惧未来</a>
 </h2>
 <p>美国总统奥巴马星期二1月12日）晚间发表任内最后一份国情咨文时呼吁美国人不要对未来有所恐惧。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>台湾原住民团体周二从东台湾北上，至三位总统参选人党部要求台湾未来的总统签署承诺书，尊重部落的土地权与自治权。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_ivory_price_drop" target="bbc-mirror">专家声称打击象牙交易促使象牙价格下降</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>据日本媒体报道，日本海上保安厅实行新的应对方法，应对配备机关炮的中国海警船驶入尖阁诸岛（中国称钓鱼岛）12海里范围内巡航。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160112_video_beijing_residents_taiwan_elections" target="bbc-mirror">视频：北京市民怎么看台湾大选？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_china_sri_lanka_port" target="bbc-mirror">斯里兰卡将恢复中资建设港口城计划</a>
 </h2>
 <p>斯里兰卡前政府与中国达成的科伦坡港口城建设项目，在修改部分条款后将恢复进行。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_myanmar_peace_talk" target="bbc-mirror">缅甸政府与少数民族武装组织开始和谈</a>
-</h2>
-<p>数百名来自缅甸军方、议会和少数民族武装团体的代表正在首都内比都举行和平谈判。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
