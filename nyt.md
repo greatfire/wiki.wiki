@@ -38,7 +38,7 @@
 </h2>
 <p>中国经济放缓，欧盟面临挑战，中东局势动荡......在全球不景气的背景下，美国经济却运转正常，稳步回升。但美国抵御外部冲击的能力究竟有多强？                Yoshikazu Tsuno/Agence France-Presse — Getty Images                周四，东京。行人的影子映在显示东京证券交易所行情的屏幕上。                中国股市下跌如此之快，以至于中国监管机构一再关闭股市。朝鲜开展核试验，引爆了一颗核弹。中东地区两个最强的国家沙特阿拉伯和伊朗，正在怒目对视。在欧盟，极端的政治立场正在增强，移民正在涌入，英国可能会退出欧盟...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160113/cc13beiling/" target="nyt-mirror">贝岭：寒蝉效应中的香港政治书热</a>
 </h2>
@@ -62,7 +62,7 @@
 </h2>
 <p>虽然未经授权携带宠物坐地铁可能会被罚款，但小至约克夏，大如松狮，越来越多的狗狗出现在纽约地铁。喜欢宠物的乘客报以微笑和问候，但也有人觉得因为被骚扰而恼火。                Nicole Bengiveno/The New York Times                上个月，凡妮莎·基施勒带着宠物狗米莉，在曼哈顿西四街站。基施勒让米莉走进地铁站，之后把它装进了大袋子里。                                    Nicole Bengiveno/The New York Times                    11月，遛狗者阿马鲁·奥佐...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160113/c13korea/" target="nyt-mirror">美国专家怀疑朝鲜伪造导弹试验视频</a>
 </h2>
