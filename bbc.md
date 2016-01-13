@@ -69,7 +69,7 @@
 </h2>
 <p>尽管美国与伊朗就核问题达成协议，但两国关系仍然紧张。去年12月，伊朗海军曾在霍尔木兹海峡美国战舰和其它商船正在航行的海域附近试射火箭。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160113_fooc_japan_curious_passion" target="bbc-mirror">记者来鸿：日本一怪—商业小说风头劲</a>
 </h2>
