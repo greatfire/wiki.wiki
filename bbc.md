@@ -21,7 +21,7 @@
 </h2>
 <p>丹麦议会将辩论是否要没收避难者财产这项具有争议的移民草案。该建议受到联合国难民署和其他人权团体的谴责。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_china_taiwan_military" target="bbc-mirror">中国军方前高官：解放台湾时机正在成熟</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>《卫报》报道说，中国爱情旅馆显示了中国对性爱观念的转变。报道说，商人从性态度转变中看到了商机，向客户提供钟点客房。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_taiwan_election_immirgration" target="bbc-mirror">沉默的百万票：台湾大选中的移民政策</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>英国一位男子称自己的精子现在大约已经孕育了800个孩子。 他说自己的孩子遍天下，从欧洲的西班牙到亚洲的台湾。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160113_sperm_donor_800_claim" target="bbc-mirror">英一名捐精者称自己“是800儿童的生父”</a>
 </h2>
 <p>英国一位男子称自己的精子现在大约已经孕育了800个孩子。 他说自己的孩子遍天下，从欧洲的西班牙到亚洲的台湾。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_us_iran_navy_released" target="bbc-mirror">伊朗宣布释放两艘美国船只和10名船员</a>
 </h2>
