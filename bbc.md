@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_china_eu_market_economy" target="bbc-mirror">欧盟今年决定是否给予中国市场经济地位</a>
+</h2>
+<p>欧盟将在今年下半年就中国的“市场经济地位”做出决定，这个问题对国际贸易和欧盟经济非常重要，必须从所有重要角度加以考虑。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_russia_budget" target="bbc-mirror">俄总理：石油价格下滑迫使俄调整预算</a>
 </h2>
 <p>俄罗斯总理梅德韦杰夫说，石油价格下滑可能迫使政府修改2016年度预算。 他说，俄罗斯必须准备好应对“最坏的情况”。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>香港行政长官梁振英周三上午发表施政报告，提及“一带一路”达四十多次。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160113_press_review" target="bbc-mirror">英媒：中国爱情旅馆显示了性爱观念转变</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>侦探魔幻？浪漫爱情？不对，日本人好像更爱看商业小说！有评论家认为，小说揭露商界内幕、工薪族忧患，比新闻更敢说真话。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_koreas_china" target="bbc-mirror">韩国总统敦促中国严厉制裁朝鲜</a>
 </h2>
@@ -111,13 +117,13 @@
 </h2>
 <p>这名义工服务的机构称，被捕的瑞典公民患有致命疾病需要得到日常治疗。他的中国女友目前也已失踪。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_taiwan_election_campaigns_social-media" target="bbc-mirror">台湾大选：社交媒体上的选举文宣战</a>
 </h2>
 <p>台湾大选还剩下3天就要投票，各政党及候选人在社交媒体上各出奇谋，针对特定的族群与目标来争夺选票。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_ana_taiwan_election_china_media" target="bbc-mirror">台湾大选：“矜持”的中国媒体与社交平台</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_china_us_south-china_sea" target="bbc-mirror">美智库专家：南海仲裁会给中国造成真正挑战</a>
 </h2>
 <p>美国智库国际战略研究中心（CSIS）资深顾问葛来仪（Bonnie Glaser）周二（1月12日）对BBC中文网表示，菲律宾与中国之间的南海仲裁案，会在今年给中国造成真正的麻烦。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160113_lego_change_purchase_policy" target="bbc-mirror">“艾未未事件”后  乐高宣布改变供货政策</a>
-</h2>
-<p>丹麦玩具公司乐高（Lego）周二宣布改变了自己的批量采购政策，不再询问顾客购买其积木产品的用途。 此次政策反转发生在中国艺术家艾未未指责乐高公司进行政治审查之后。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
