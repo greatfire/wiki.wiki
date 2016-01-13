@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160113/c13ships/" target="nyt-mirror">伊朗扣留两艘美军军舰及多名船员</a>
+</h2>
+<p>美军两艘军舰在波斯湾海域被伊朗当局扣押，伊朗媒体指美军“窥探”其水域。美国称经过交涉伊朗已同意尽快释放船员。近期双方在波斯湾已发生数起事件。                Zane Ecklun/Agence France-Presse — Getty Images                一艘与周二伊朗在波斯湾扣押的船只相同类型的舰艇。船员预计将很快被送回。                华盛顿——本周二，美国海军两艘小型舰艇与指挥官失去了联系之后，船员被伊朗当局接走，五角大楼官员说，伊朗已同意尽快交还船员。一位官员说，在其中一艘船出现机械问题之后，两船似乎漂入了伊朗领海。国防部官员说...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160113/t13dogs/" target="nyt-mirror">纽约地铁的另类乘客：你愿意与狗狗同车吗</a>
 </h2>
 <p>虽然未经授权携带宠物坐地铁可能会被罚款，但小至约克夏，大如松狮，越来越多的狗狗出现在纽约地铁。喜欢宠物的乘客报以微笑和问候，但也有人觉得因为被骚扰而恼火。                Nicole Bengiveno/The New York Times                上个月，凡妮莎·基施勒带着宠物狗米莉，在曼哈顿西四街站。基施勒让米莉走进地铁站，之后把它装进了大袋子里。                                    Nicole Bengiveno/The New York Times                    11月，遛狗者阿马鲁·奥佐...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20150306/t06downton/" target="nyt-mirror">编剧谈《唐顿庄园》角色的未来</a>
 </h2>
 <p>《唐顿庄园》的编剧朱利安·费罗斯谈到自己是如何决定剧中人物的感情线索，以及对大结局的思考。另外也谈到了对新剧《镀金时代》的想法。如果担心剧透，请勿点击此文。                Austin Hargrave                朱利安·费罗斯是《唐顿庄园》人物命运转折背后的推动者，他谈起这部剧集第五季最终集，以及这部剧的将来。                                    Nick Briggs/Carnival Film & Television for Masterpiece                    “我想生活中总有那种特别不幸的...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160112/t12xp-monkey/" target="nyt-mirror">联邦法官裁定，猴子不拥有自拍照版权</a>
-</h2>
-<p>印尼丛林中一只绰号“火影忍者”的猴子，用摄影师留下的相机拍摄了一张自拍照。善待动物组织起诉摄影师，要求法官允许该组织代表火影忍者将照片的收益用于保护印尼的猴子。                    David Slater/Court exhibit provided by PETA, via Associated Press                    印度尼西亚苏拉威岛的一只猕猴用英国摄影师大卫·斯莱特放置的相机拍的自拍照。                    本周（1月3日至9日），美国一位联邦法官称，因大笑自拍在网上走红的一只印尼猴子不拥有照片的版权。善待动物组织(Eth...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
