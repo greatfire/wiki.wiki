@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2016/01/160113_china_watch" target="bbc-mirror">透视中国：毛泽东雕像的兴衰与红色遗产</a>
+</h2>
+<p>最近河南农村建金色的毛泽东巨型雕像被拆除引起媒体关注，中国民间的毛泽东热形成对比的是官方的矜持，但如今的毛泽东热可能已经没有了过去的理想主义色彩。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_sweden_activist_girlfriend_disappear" target="bbc-mirror">瑞典维权义工在中国被捕  女友失踪</a>
 </h2>
 <p>这名义工服务的机构称，被捕的瑞典公民患有致命疾病需要得到日常治疗。他的中国女友目前也已失踪。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_taiwan_election_campaigns_social-media" target="bbc-mirror">台湾大选：社交媒体上的选举文宣战</a>
 </h2>
@@ -57,13 +63,13 @@
 </h2>
 <p>美国总统奥巴马星期二1月12日）晚间发表任内最后一份国情咨文时呼吁美国人不要对未来有所恐惧。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_obama_state_of_the_union" target="bbc-mirror">奥巴马发表任内最后一份国情咨文：“聚焦未来”</a>
 </h2>
 <p>美国总统奥巴马星期二（1月12日）晚间发表任内最后一份国情咨文时表达了他对美国未来的乐观愿景，并呼吁美国人不要对未来有所恐惧。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_hongkong_policy_address" target="bbc-mirror">梁振英发布施政报告　2017年特首选举前哨</a>
 </h2>
@@ -75,13 +81,13 @@
 </h2>
 <p>中国公布2015年12月份美元计价出口总值同比跌1.4%，进口总值跌7.6%，跌幅优于市场预期。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160113_china_trade" target="bbc-mirror">中国12月人民币出口总值升2.3%</a>
 </h2>
 <p>中国发布2015年进出口总统计，其中12月份人民币计价出口总值同比升2.3%，进口总值则跌4%。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_us_obama_state_of_the_union" target="bbc-mirror">奥巴马即将发表任内最后一份国情咨文</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160112_us_philippine_military" target="bbc-mirror">菲律宾最高法院裁定菲美军事协议合宪</a>
 </h2>
 <p>菲律宾最高法院裁定，菲美“加强国防合作协议”符合宪法，这意味着协议的法律障碍已经排除，即日起即可生效。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160112_japan_china_island" target="bbc-mirror">日本将派军舰驱赶钓鱼岛巡航中方船只</a>
-</h2>
-<p>据日本媒体报道，日本海上保安厅实行新的应对方法，应对配备机关炮的中国海警船驶入尖阁诸岛（中国称钓鱼岛）12海里范围内巡航。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
