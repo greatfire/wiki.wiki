@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_china_house_hold_register_reform" target="bbc-mirror">中国允许8类“黑户”无条件上户  与计生脱钩</a>
+</h2>
+<p>根据新政，中国公民上户不再需要提供计划生育相关证明文件，只需提供《医学出生证明》和亲子鉴定证明等身份证明性的文件。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_us_china_cancer_boy_wish" target="bbc-mirror">美患癌小男孩愿望在中国成名　打动无数网民</a>
 </h2>
 <p>一名患有癌症的美国小男孩告诉父亲希望在中国成名后，成千上万的中国网民把声援照片上传到网路上，令小男孩梦想成真。</p>
@@ -59,6 +65,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_jakarta_blasts_explosions" target="bbc-mirror">雅加达警察长：“伊斯兰国”策划了此次袭击</a>
+</h2>
+<p>与此同时，一个与“伊斯兰国”有联系的组织也宣称对此次事件负责。已经有五名袭击者在今天与警方的事件中丧生，两名平民死亡。</p>
+<p>
+	<small> ============== 7小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_jakarta_blasts_explosions" target="bbc-mirror">印尼首都雅加达市中心发生数次爆炸</a>
 </h2>
 <p>印尼首都雅加达市中心购物商场外发生数次爆炸，至少两人死亡。据报道爆炸后还传出交火声。</p>
@@ -81,7 +93,7 @@
 </h2>
 <p>美国前国防部长哈格尔周二（1月12日）在华盛顿表示，在解决叙利亚乱局时，美国不应该被“阿萨德必须下台”的想法绑住手脚。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_china_xinjiang_anti-extremism_statute" target="bbc-mirror">新疆将起草“反宗教极端主义”法规</a>
 </h2>
@@ -93,7 +105,7 @@
 </h2>
 <p>宏观经济数据显示中国经济不容乐观。中国海关总署周三发布数据称，2015年中国进出口总值同比下降7%，为2009年以来的首次负增长。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_taiwan_election_us_taipei_china" target="bbc-mirror">白宫官员呼吁避免两岸局势因台湾大选升级</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_philippines_china_sea" target="bbc-mirror">中国在南海试飞后菲律宾未立即提抗议</a>
 </h2>
 <p>中国在南海岛礁实施校验试飞，越南当天便提出了抗议。菲律宾则在6天后才提出抗议，而且一直没有对外公布。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_us_iran_navy" target="bbc-mirror">伊朗释放10名美军水兵 美国表示感谢</a>
-</h2>
-<p>伊朗释放被扣留的10名美军及2艘巡逻艇，美国国务卿克里表示，此事解决“证明外交在维护美国安全方面发挥的关键作用”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_china_eu_market_economy" target="bbc-mirror">欧盟今年决定是否给予中国市场经济地位</a>
-</h2>
-<p>欧盟将在今年下半年就中国的“市场经济地位”做出决定，这个问题对国际贸易和欧盟经济非常重要，必须从所有重要角度加以考虑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
