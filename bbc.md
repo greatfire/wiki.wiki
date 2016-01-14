@@ -99,7 +99,7 @@
 </h2>
 <p>新中国的创始人毛泽东主席还是肯德基的创始人桑德斯上校？现在在中国，谁的面孔你想躲也躲不开？共产党最崇敬谁呢？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_china_house_hold_register_reform" target="bbc-mirror">中国允许8类“黑户”无条件上户  与计生脱钩</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>在国际足联（FIFA）公布的文件中，香港足总因“球迷嘘国歌”而被处以1万瑞士法郎罚款，这是香港足总在2018年世界杯预选赛中第二次被罚。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_taiwan_election_artists_politics" target="bbc-mirror">台湾大选：演艺圈的站台唱歌和投入政坛</a>
 </h2>
