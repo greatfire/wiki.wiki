@@ -21,7 +21,7 @@
 </h2>
 <p>曾因在《哈里波特》中出演“斯内普”教授而走红大中华地区的英国演员艾伦·里克曼（Alan Rickman）周四去世，终年69岁。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_us_lottery" target="bbc-mirror">美国强力球彩票大奖至少三人中奖</a>
 </h2>

@@ -32,13 +32,19 @@
 </h2>
 <p>当地媒体称已有数人身亡，预计死亡人数将继续上升。印尼首都雅加达市中心发生一系列枪击及爆炸事件，当地媒体称目前已有数人遇难。相关文章:纽约时报中文网 国际纵览</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160114/c14chinaletter/" target="nyt-mirror">金色毛泽东像拆不掉的大饥荒记忆</a>
 </h2>
 <p>对贫穷的小村朱氏岗来说，关于毛泽东的记忆远超过雕像。在大跃进引发的饥荒中，“数不清”的人饿死了。但由于长期政治洗脑和“忆苦思甜”，许多民众仍将毛视为‘神“。                Didi Kirsten Tatlow                在河南省小双沟村，杨奶奶在家里的神龛上方保留着一幅毛泽东像，上面写着“富贵吉祥”。                                    Reuters                    村民表示，为了修建上周被拆除的毛泽东塑像，一些企业家花了近300万。                                 ...</p>
 <p>
 	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160114/tc14oscars/" target="nyt-mirror">第88届奥斯卡奖提名</a>
+</h2>
+<p>《归来者》获得包括最佳影片在内的12项提名，《疯狂的麦克斯4》以10项提名紧随其后。《火星人》获七项提名。本届奥斯卡最佳演员提名仍由白人演员包揽。                Twentieth Century Fox                《归来者》领跑第88届奥斯卡提名。                第88届奥斯卡(Academy Awards)提名周四在洛杉矶公布。莱奥纳多·迪卡普里奥主演、刚刚斩获金球奖最佳剧情片的《归来者》获得包括最佳影片在内的12项提名，《疯狂的麦克斯4》以10项提名紧随其后。《火星人》获七项提名。本届奥斯卡最佳演员提名仍由白人演员包揽，这是连续第二年非...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160114/c14llc/" target="nyt-mirror">反洗钱，美国买豪宅将禁止匿名</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150723/c23lawyers-interactive/" target="nyt-mirror">名单：中国失踪的著名人权律师</a>
 </h2>
 <p>中国官方发起大规模逮捕律师的活动。图片显示了已失踪的四位著名律师，他们曾代理著名案件。有些人因遭遇不公才转型关注人权。                                        周世锋                                        Philippe Lopez/Agence France-Presse — Getty Images                    王宇                                                            李和平                       ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160113/c13ships/" target="nyt-mirror">伊朗扣留两艘美军军舰及多名船员</a>
-</h2>
-<p>美军两艘军舰在波斯湾海域被伊朗当局扣押，伊朗媒体指美军“窥探”其水域。美国称经过交涉伊朗已同意尽快释放船员。近期双方在波斯湾已发生数起事件。                Zane Ecklun/Agence France-Presse — Getty Images                一艘与周二伊朗在波斯湾扣押的船只相同类型的舰艇。船员预计将很快被送回。                华盛顿——本周二，美国海军两艘小型舰艇与指挥官失去了联系之后，船员被伊朗当局接走，五角大楼官员说，伊朗已同意尽快交还船员。一位官员说，在其中一艘船出现机械问题之后，两船似乎漂入了伊朗领海。国防部官员说...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
