@@ -17,6 +17,44 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hdwd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国仍是IS恐袭目标之一</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国内政部一份内部文件称，"伊斯兰国"极端分子在德国制造类似巴黎恐怖袭击的可能性随时都存在。"我们在恐怖分子的瞄准范围内"，内政部一名发言人对法新社表示。此前德国发行量最大的《图片报》披露了这份内部文件的部分内容。例如"德国是以'圣战 '为动机的暴力活动的预定和切实的目标"。内政部发言人对此表示："这并不是一个全新的认识。"</p>
+<p>
+<b>"具有象征性"的"软性目标"</b></p>
+<p>
+去年12月初，德国联邦刑侦局就曾向德国经济界人士发出一封信函。信中称德国是极端"圣战"组织"伊斯兰国"的既定目标之一。政府代表以及"具有象征性"的和"软性"的目标都有可能成为袭击的对象。"大型体育活动以及其他在封闭空间或露天举行的公众活动"也在可能受到袭击之列。</p>
+<p>
+联邦刑侦局在信中警告，在未来应对"多次出击、甚至先后数天内在不同时间、由多个行动单位实施、针对不同类别目标的恐怖袭击"做好心理准备。除了动用枪械和非常规爆炸及燃烧装置，恐怖分子还可能实施自杀式袭击。</p>
+<p>
+根据联邦刑侦局的分析，实施恐怖袭击的可能是从叙利亚和伊拉克返回的"圣战"分子。据德国内政部称，安全部门掌握的情况显示，有780人从德国前往叙利亚和伊拉克参加"伊斯兰国"及其他恐怖组织的战斗或以其他方式支持上述组织，这些人中有三分之一又回到了德国。</p>
+<p>
+德国极端伊斯兰"危险分子"的人数之高显然是前所未有的。德国联邦刑侦局(BKA)的一名发言人向德新社介绍，安全部门现已将446名有极端伊斯兰主义背景的人列为"危险分子"。也就是说，警察和情报机构倾向于认为，这些人可能会从事恐怖活动。</p>
+<p>
+"<b>IS</b><b>已向我们宣战"</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18981463/18521422" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18521422_404,00.jpg" alt="Potsdamer Sicherheitskonferenz zur Cybersicherheit Hans-Georg Maaßen" title="联邦宪法保护局局长马森(Hans-Georg Maaßen)"></a>
+<p>联邦宪法保护局局长马森(Hans-Georg Maaßen)</p>
+</div>
+<p>联邦宪法保护局局长马森(Hans-Georg Maaßen)认为，鉴于在德可能发生恐怖袭击的迹象层出不穷，必须改变"风险管理"方式。他对德国柏林-勃兰登堡广播电台（RBB）说，目前尚不清楚，慕尼黑除夕夜的恐袭警告是否是误报。马森警告说："'伊斯兰国'已向我们，向德国和西方宣战，他们要进行恐怖袭击。"</p>
+<p>
+<b>不会总是立刻取消球赛</b></p>
+<p>
+马森补充说，情报机构无法每一次都快速精确地判断现实的危险，有时候在不确定的情况下，也要采取安全措施。他继续指出："我们以后不能只说要么'开灯'要么'关灯' ，我们需要一个灵活的调光器。"他举例说，举办足球比赛，（收到恐袭消息），不能总是立刻宣布取消，而是要加强安全措施。马森接着介绍，其他国家也学会了应对措施，"这样一来，即使面临高度恐袭危险 ，足球比赛之类的公众活动依旧可以在受到保护的框架下进行。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HdvU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">告诉总理办不到 德国县长出奇招</a>
 </h2>
 <p>
@@ -231,7 +269,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hcnt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印尼首都惨遭连环爆炸袭击</a>
 </h2>
@@ -666,7 +704,7 @@ A：新总统将在5月20日就职；新国会则将在2月1日组成。</p>
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hcos?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“百名红通”第15号嫌犯从英国回国自首</a>
 </h2>
@@ -874,68 +912,6 @@ rechts
 [摘编自其它媒体，不代表德国之声观点]</p>
 
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HcTi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“艾未未风波”后，乐高修改销售政策</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在因拒绝中国艺术家艾未未的订单而遭受批评之后，著名玩具制造商乐高（Lego）决定今后不再询问大笔订单买主的订购用途。乐高集团周二宣布，从今年1月1日起，该公司面对大笔订单不再询问“用途”，这样可以避免“误会”。<br><br>
-去年，在拒绝了艾未未的订单之后，乐高公司遭到强烈批评。该公司当时解释，作出这一决定的原因是，这位中国艺术家订购乐高积木是要“用于政治作品”。艾未未在得到这一回复之后表示十分惊愕。之后他得到了很多粉丝捐赠的乐高积木，用于制作“安迪·沃霍尔/艾未未”展览中的一件艺术作品。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18975826/18819789" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18819789_401,00.jpg" alt="London Ai Weiwei Lego Sammelaktion Auto Tim Marlow" title="英国皇家艺术学院艺术总监Tim Marlow也为艾未未捐赠乐高积木"></a>
-<p>英国皇家艺术学院艺术总监Tim Marlow也为艾未未捐赠乐高积木</p>
-</div>
-<p><br><br>
-据美联社报道，在被问到乐高公司新的销售政策是否是对艾未未事件的回应时，该玩具生产商的发言人在一封电子邮件中回复道，已经有人提出乐高是否支持人权和言论自由的问题，而他们的回答是：“我们一直在这么做，未来也会继续下去——因为这就是乐高的核心精神所在……我们希望新的规定能够更明确地表达我们的立场。”<br><br></p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%90%E9%AB%98%E4%B8%8D%E6%84%BF%E6%8F%90%E4%BE%9B%E7%A7%AF%E6%9C%A8-%E8%89%BE%E6%9C%AA%E6%9C%AA%E8%87%AA%E6%9C%89%E5%8A%9E%E6%B3%95/a-18804897" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">乐高不愿提供积木 艾未未自有办法</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>乐高公司拒绝向中国艺术家艾未未提供大量积木进行艺术创作后，艾未未决定创建新项目维护言论自由，并将在多个城市设立捐赠乐高积木收集点。另外，中国官媒对乐高的决定予以肯定。 (26.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%89%BE%E6%9C%AA%E6%9C%AA%E4%BD%9C%E5%93%81%E7%99%BB%E9%99%86%E6%81%B6%E9%AD%94%E5%B2%9B/a-17958558" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">艾未未作品登陆“恶魔岛”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>位于旧金山的阿尔卡特拉斯（Alcatraz）原本是一座关押着危险罪犯的监狱，它也被称作是恶魔岛。现在这座岛屿已经成为了一个观光景点。从9月份起，这里将举办艾未未作品展。
-(26.09.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%89%BA%E6%9C%AF%E5%83%8F%E5%81%9A%E7%88%B1%E5%BE%88%E9%9A%BE%E5%AE%9A%E4%B9%89/a-18820837" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“艺术像做爱，很难定义”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>为了争取艾未未来该校授课，柏林艺术大学努力了好几年。上周日（11月1日），艾未未在这里举行了第一场公开课。台上，这位著名中国艺术家时而陷入沉默，时而语出惊人。 (02.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p><strong>艾未未：乐高是一种人人皆可使用的语言</strong><br><br>
-艾未未在社交网站推特（Twitter）上转发了相关的消息，并称之为“明智之举”。“乐高是一种语言，人人都可以欣赏它，根据自己的意愿去使用它，而这就是言论自由的精神所在”，这位目前身在德国的中国艺术家在接受美联社电话采访时说。<br><br>
-艾未未还透露，去年12月份已经在墨尔本开幕的上述展览使用了一家中国公司出产的类似玩具积木。他说：“它们看起来差不多，但是价格却比乐高要低很多。”<br><br>
-其实在2014年的另一次有关政治犯和政治流亡主体的艺术展览中，艾未未就曾使用过真品乐高积木，那个时候乐高公司并未对他提出任何异议。<br><br>
-近年来，中国市场成为乐高公司销售业绩增长的主要动力来源。去年，该公司在上海开设了分支机构，此前这家丹麦玩具公司已经在中国拥有生产基地。<br></p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
