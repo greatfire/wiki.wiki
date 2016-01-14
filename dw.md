@@ -164,7 +164,7 @@ rechts
 位于华盛顿的经济政策研究所（EPI）预计，如果给予中国市场经济地位，欧盟产出可能将减少约2%的GDP，并损失数百万就业岗位。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HcYk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：在资本主义中摸索的中国</a>
 </h2>
@@ -203,7 +203,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HcTi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“艾未未风波”后，乐高修改销售政策</a>
 </h2>
