@@ -75,7 +75,7 @@
 </h2>
 <p>印尼首都雅加达多处地点发生爆炸和枪击，雅加达警长表示，是IS“伊斯兰国”组织发动是此袭击。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_2016tw_election_zheng-qiu" target="bbc-mirror">台湾大选：爆料“两天王”选举前最后一搏</a>
 </h2>
