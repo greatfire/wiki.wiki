@@ -81,13 +81,13 @@
 </h2>
 <p>欧盟官员说，欧盟委员会高层下达内部指示，禁止欧盟委员会经济专家讨论如果英国退出欧盟将会产生什么影响这个问题。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_philippines_china_sea" target="bbc-mirror">中国在南海试飞后菲律宾未立即提抗议</a>
 </h2>
 <p>中国在南海岛礁实施校验试飞，越南当天便提出了抗议。菲律宾则在6天后才提出抗议，而且一直没有对外公布。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_us_iran_navy" target="bbc-mirror">伊朗释放10名美军水兵 美国表示感谢</a>
 </h2>
