@@ -21,7 +21,7 @@
 </h2>
 <p>此次台湾大选选民约1881万左右，其中“首投族”则约有129万人，比上届多了近10万人，可说是足以左右结果的关键族群。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160114_alan_rickman_dies" target="bbc-mirror">哈里波特“斯内普”教授去世 终年69岁</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>印尼首都雅加达多处地点发生爆炸和枪击，雅加达警长表示，是IS“伊斯兰国”组织发动是此袭击。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_2016tw_election_zheng-qiu" target="bbc-mirror">台湾大选：爆料“两天王”选举前最后一搏</a>
 </h2>
