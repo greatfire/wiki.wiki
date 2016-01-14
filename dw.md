@@ -17,6 +17,70 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hd0H?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“阿拉伯之春”今何在？</a>
+</h2>
+<p>
+<p>
+<b>德国之声：2011年初，抗议浪潮席卷阿拉伯世界大片地区。突尼斯、埃及、巴林、利比亚、也门和叙利亚都掀起革命浪潮。如今，幻灭代替了街道和广场上民众以及许多观察家头脑中的狂热。有哪个国家革命取得成功，现今的情况好于5年前吗？</b></p>
+<p>
+穆瑞尔·阿瑟布格（Muriel Asseburg）: 突尼斯是取得进步最大的国家。但我并不认为可以说革命取得成功。即便在突尼斯，革命者也根本没有实现自己的要求，尤其那些关系到社会经济的问题，迄今根本没有触及：公平分配、中央与偏远地区关系、腐败和裙带关系-这些领域都没有取得实质性的进步。</p>
+<p>
+但是，突尼斯是在革命及转型进程后，至少在纸面上拥有一个比以往更民主的政治秩序的国家，人民有了更多参与权。</p>
+<p>
+<b>德国之声：在其它国家情况更不容乐观：利比亚、也门硝烟四起，叙利亚战火纷飞，埃及陷入军事独裁。西方支持革命是太天真了吗？</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-18977845/18975342" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18975342_404,00.jpg" alt="Dr. Muriel Asseburg" title="穆瑞尔·阿瑟布格博士（Muriel Asseburg）"></a>
+<p>穆瑞尔·阿瑟布格博士（Muriel Asseburg）</p>
+</div>
+<p>穆瑞尔·阿瑟布格：西方对抗议活动以及转型进程的支持并不天真。但期待这一进程能够很快走向民主、法治和稳定的想法却很天真。支持抗议者反对僵化体制、专制统治、反对种族和宗教歧视的要求是正确的。问题在于是否提供了足够的支持？西方是不是该有其它侧重点，是不是该全力支持这一运动并促进之后的进程？</p>
+<p>
+<b>德国之声：在哪些地方出了问题？</b></p>
+<p>
+穆瑞尔·阿瑟布格：比如，欧洲向该地区发出的信号不够明确。欧盟及其成员国虽然表示支持民主和法治，但同时却愿意和旧势力及未经改革的安全机构合作，目的在于阻止非法移民、打击恐怖主义以及促进外贸。</p>
+<p>
+<b>德国之声：这些阿拉伯国家各不相同，但能否有导致革命失败的共同点？</b></p>
+<p>
+穆瑞尔·阿瑟布格：各种差别之外有一个共同点，即存在一个不愿人民更多参与政治的宗教势力。这些势力在各国和只关心维护权力或重新掌权的团体结成联盟，而不是推进民主转型。</p>
+<p>
+<b>德国之声：具体而言，沙特可以算作这样的势力吗？</b></p>
+<p>
+穆瑞尔·阿瑟布格：是的。保守的海湾国家-首先是沙特-对那些国家中反对革命、不愿出现民主过渡的势力给予支持。但也不是一概而论。在叙利亚，他们支持的就是反对现政权的反叛力量。</p>
+<p>
+<b>德国之声：这关系到地缘政治，他们想把被视为伊朗盟友的阿萨德赶下台。</b></p>
+<p>
+穆瑞尔·阿瑟布格：是的。对沙特来说，遏制伊朗以及阻止巴林等友好政权崩溃或者埃及组建民主政府一样重要，尤其是他们在埃及还有一个意识形态上的主要竞争对手-穆斯林兄弟会试图从革命中获益。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-18977845/16941134" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16941134_404,00.jpg" alt="Militär Gewalt Ägypten" title="军方一直是埃及政权最重要的支柱，也主宰着埃及政权"></a>
+<p>军方一直是埃及政权最重要的支柱，也主宰着埃及政权</p>
+</div> <p>
+<b>德国之声：我想进一步谈谈埃及，因为该国是该地区人口最多的国家，西方对开罗解放广场的抗议也表现出特别的支持。埃及的问题出在哪儿？谁绑架了革命？</b></p>
+<p>
+穆瑞尔·阿瑟布格：很长时间里，西方媒体和政治讨论中都说是"伊斯兰极端主义者绑架了革命"。我认为这样的判断是错误的。埃及政权从未崩溃，倒台的只有最高领导层-穆巴拉克和跟随者以及他的政党。但该政权最重要的支柱却保留下来，那就是军队。军队领导终结穆巴拉克政权，以为可以换一副面孔-穆斯林兄弟会。当觉察到事情不像他们所想那样时，他们又把穆斯林兄弟会干掉了。</p>
+<p>
+<b>德国之声：可以笼统地说"反民主联盟"获胜了吗？</b></p>
+<p>
+穆瑞尔·阿瑟布格：是的。在埃及首先是军队，但这一结构在行政体系、国内安全、司法体系中也存在。</p>
+<p>
+<b>德国之声：对许多人来说，情况现在越来越糟，而5年前促使他们走上街头的问题依然存在。人们今天通过怎样的途径来表达不满？ </b></p>
+<p>
+穆瑞尔·阿瑟布格：目前我们看到三种情况：一是通过暴力而不是政治途径表达反对声音。该地区国家中大片地区因此非常动荡。这不仅是指那些处于内战中的国家，还包括埃及。那里的暴力不仅限于西奈半岛，而且也发生在内陆地区。其它地区也存在动荡和暴力的风险，比如沙特。第二种情况是越来越多的年轻人倒向"圣战者组织"。第三个表现是该地区许多年轻人离开自己的国家，到欧洲或其它地区寻找出路。</p>
+<p>
+穆瑞尔·阿瑟布格博士是柏林科学与政治基金会中东问题专家。去年12月出版的《阿拉伯之春的苦果》是她参与撰写的最新著作。</p>
+<p>
+<b><i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></b></p>
+</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hcwn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：必须遵重波兰</a>
 </h2>
 <p>
@@ -286,7 +350,7 @@ A：新总统将在5月20日就职；新国会则将在2月1日组成。</p>
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hcg2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">知名维权律师王宇被批捕</a>
 </h2>
@@ -891,80 +955,6 @@ rechts
 昨天德国内政部长德迈齐埃（Thomas de Maizière）和司法部长马斯（Justizminister Maas）在加快遣返犯罪被判刑的外国人的问题上达成一致。另外，德国也考虑扩大强奸罪的定义。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HcJl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊朗扣押两艘美海军舰船 要求道歉</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）伊朗革命卫队一名发言人表示，德黑兰政府希望美国就侵犯伊朗领海主权作出道歉。被逮捕的十名美海军士兵正在接受讯问。此前，伊朗当局透露，被扣押的两艘美国军舰上的人员目前都很安全，他们状态良好。</p>
-<p>
-在这一突发事件之后，美国努力寻求尽快解决。"我们已经与伊朗方面取得了联系"，白宫发言人普萨基（Jennifer Psaki）透露。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BC%8A%E6%9C%97%E8%87%AA%E7%88%86%E5%9C%B0%E4%B8%8B%E5%AF%BC%E5%BC%B9%E8%AE%BE%E6%96%BD/a-18963207" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伊朗自爆地下导弹设施 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>正值伊朗与沙特阿拉伯关系交恶之时，德黑兰方面曝光了一个地下导弹基地的画面。就在几个月之前，德黑兰曾试射了一枚弹道导弹，引起了美国不满。 (06.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BC%8A%E6%9C%97%E5%9C%A8%E7%BE%8E%E5%9B%BD%E8%88%AA%E6%AF%8D%E9%99%84%E8%BF%91%E8%AF%95%E5%B0%84%E7%81%AB%E7%AE%AD%E5%BC%B9/a-18951262" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伊朗在美国航母附近试射火箭弹</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>华盛顿和德黑兰之间再起风波：美国军方称，伊朗在包括美国“杜鲁门”号航母在内的3艘西方战舰附近进行了一次火箭弹试射。
-(30.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B2%99%E7%89%B9%E4%BC%8A%E6%9C%97%E7%9B%B8%E4%BA%89-%E7%9F%B3%E6%B2%B9%E4%BB%B7%E6%A0%BC%E4%B8%8A%E6%B6%A8/a-18957717" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">沙特伊朗相争 石油价格上涨</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>因为一名什叶派神职人员被处死，利雅得和德黑兰之间爆发外交冲突，并导致石油价格出现反弹。但专家认为，有鉴于全球供过于求的现状，石油价格仍将维持在低位。 (04.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AA%92%E4%BD%93%E5%8D%8E%E7%9B%9B%E9%A1%BF%E8%AE%A1%E5%88%92%E5%AF%B9%E5%BE%B7%E9%BB%91%E5%85%B0%E5%AE%9E%E6%96%BD%E6%96%B0%E5%88%B6%E8%A3%81/a-18953394" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">媒体：华盛顿计划对德黑兰实施新制裁</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据美国有线电视新闻网CNN等媒体报道，与伊朗达成历史性核协议以来，美国首次准备对这个伊斯兰共和国实施新制裁。对此消息，德黑兰做出强硬回应。 (31.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>据白宫方面称，两艘小型美国海军军舰在从科威特驶往巴林的途中失联。</p>
-<p>
-美国政府圈内人士透露的消息称，国务卿克里已经给伊朗外长扎里夫（Mohammed Dschawad Sarif）打过电话，对方向他许诺，相关船只"将很快被允许继续航行"。</p>
-<p>
-<b>马达失灵惹的祸？</b></p>
-<p>
-对于这两艘军舰是否真的进入的伊朗领海海域，美方的回答是："看起来的确如此。"</p>
-<p>
-一位美国军方发言人说，这两艘小型巡逻艇中的一艘显然出现过马达故障。伊朗革命卫队证实，这两艘巡逻艇被带到了附近的法尔斯岛（Farsi）。</p>
-<p>
-这座小岛位于波斯湾当中，与伊朗和沙特本土距离相当。由于这座小岛的存在，伊朗的领海范围可以深入到波斯湾的纵深处，而那里是世界最重要的航行通道之一。</p>
-<p>
-<b>何时被放行仍难预料</b></p>
-<p>
-美国政府一名高级官员表示，目前还没有迹象显示伊朗对这两艘舰船及其人员采取了什么敌对性的行动。但是美国国家安全副顾问罗德斯（Ben Rhodes）表示，目前还不清楚这些海军士兵何时才能继续航行。</p>
-<p>
-不过据伊朗革命卫队海军指挥官法达维（Ali Fadawi）周三表示，给美军士兵放行应该不会需要太长时间："该事件目前正在外交层面进行交涉，我们现在正等待相关决定的做出。"</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
