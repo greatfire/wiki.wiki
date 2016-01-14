@@ -45,7 +45,7 @@
 </h2>
 <p>报告显示，中国目前贫富差距日趋严重。近30年来，中国居民收入基尼系数从80年代初的0.3左右上升到现在的 0.45以上。大大超出0.4的警戒线。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160114_fooc_famous_faces_in_china" target="bbc-mirror">记者来鸿：中国象征—毛泽东还是肯德基？</a>
 </h2>
