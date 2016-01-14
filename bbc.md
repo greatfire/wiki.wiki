@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160114_china_stock_market" target="bbc-mirror">中国股市继续震荡下行 国际油价跌至新低</a>
+</h2>
+<p>宏观经济数据显示中国经济不容乐观。中国海关总署周三发布数据称，2015年中国进出口总值同比下降7%，为2009年以来的首次负增长。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_taiwan_election_us_taipei_china" target="bbc-mirror">白宫官员呼吁避免两岸局势因台湾大选升级</a>
 </h2>
 <p>美国白宫副国家安全顾问罗兹呼吁中国大陆和台湾避免因台湾的总统选举而让两岸紧张关系升级。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_philippines_us_military_bases" target="bbc-mirror">加强防务合作 菲拟向美提供8个军事基地</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160113_fooc_japan_curious_passion" target="bbc-mirror">记者来鸿：日本一怪—商业小说风头劲</a>
 </h2>
 <p>侦探魔幻？浪漫爱情？不对，日本人好像更爱看商业小说！有评论家认为，小说揭露商界内幕、工薪族忧患，比新闻更敢说真话。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_koreas_china" target="bbc-mirror">韩国总统敦促中国严厉制裁朝鲜</a>
-</h2>
-<p>韩国总统朴瑾惠表示，对朝鲜核试验必须采取更加严厉的制裁，而中国的支持至关重要。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
