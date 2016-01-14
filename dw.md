@@ -191,7 +191,7 @@ rechts
 安卡拉政府与库尔德工人党数十年的冲突于去年夏天再度激化，和平进程陷入停滞。军方在该国东南部库尔德人区域实施强力打击。库尔德工人党在欧美均被视为恐怖组织，其目标是为库尔德人自治而战。据估计，有超过4万余人在冲突中丧生。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hdh8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国民间“联防队”广泛兴起</a>
 </h2>
@@ -417,7 +417,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hcwn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：必须尊重波兰</a>
 </h2>
@@ -449,7 +449,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hcue?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">达沃斯收回邀请 朝鲜怒了</a>
 </h2>
