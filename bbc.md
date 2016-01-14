@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_taiwan_election_us_taipei_china" target="bbc-mirror">白宫官员呼吁避免两岸局势因台湾大选升级</a>
+</h2>
+<p>美国白宫副国家安全顾问罗兹呼吁中国大陆和台湾避免因台湾的总统选举而让两岸紧张关系升级。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_philippines_us_military_bases" target="bbc-mirror">加强防务合作 菲拟向美提供8个军事基地</a>
 </h2>
 <p>菲律宾计划向美国提供8个军事基地，用于兴建设施存放军备和补给物资。 此外，美军还有意使用吕宋岛的民用码头和机场，</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_koreas_china" target="bbc-mirror">韩国总统敦促中国严厉制裁朝鲜</a>
 </h2>
 <p>韩国总统朴瑾惠表示，对朝鲜核试验必须采取更加严厉的制裁，而中国的支持至关重要。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2016/01/160113_china_watch" target="bbc-mirror">透视中国：毛泽东雕像的兴衰与红色遗产</a>
-</h2>
-<p>最近河南农村建金色的毛泽东巨型雕像被拆除引起媒体关注，中国民间的毛泽东热形成对比的是官方的矜持，但如今的毛泽东热可能已经没有了过去的理想主义色彩。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
