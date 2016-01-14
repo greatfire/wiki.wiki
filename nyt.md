@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160114/c14jazeera/" target="nyt-mirror">水土不服，半岛电视台将关闭美国频道</a>
+</h2>
+<p>这家中东媒体在美国的分支2013年开播时豪言，要做深刻报道，抛弃美国电视的不良风气，但收视率一直不佳。CEO日前称，其运营模式已无法应对美国传媒市场的经济挑战。                Suzanne DeChillo/The New York Times                在以5亿美元收购戈尔创立的Current有线电视台后，半岛电视台美国频道于2013年8月正式开播。                2013年，半岛电视台美国频道(Al Jazeera America) 在万众期待中开播，当时承诺以冷静严肃的态度播报美国新闻。如今，这一频道却将于今年4月底停播。该决议是在本...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160114/c14db-passin/" target="nyt-mirror">朝鲜：一个对冲基金经理眼中的未来财富之地</a>
 </h2>
 <p>火鸟管理投资公司对冲基金经理詹姆斯·帕辛认为，朝鲜拥有可以生产10亿桶原油的石油储量，如果这一储量确凿，他将把700万美元投在朝鲜帮助释放该国的石油价值。                Tom White for The New York Times                Firebird Management投资公司对冲基金经理詹姆斯·帕辛在新加坡的滨海湾金融中心。                他在索马里贫瘠的土地上寻找石油，助推蒙古股票市场一路飘红。他对远在太平洋上的、世界上面积最小的共和国提起诉讼，要求相当于整个国家价值一大块的赔偿。现在，他正下注于朝鲜。火鸟管理投资公司(Fi...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160113/t13dogs/" target="nyt-mirror">纽约地铁的另类乘客：你愿意与狗狗同车吗</a>
 </h2>
 <p>虽然未经授权携带宠物坐地铁可能会被罚款，但小至约克夏，大如松狮，越来越多的狗狗出现在纽约地铁。喜欢宠物的乘客报以微笑和问候，但也有人觉得因为被骚扰而恼火。                Nicole Bengiveno/The New York Times                上个月，凡妮莎·基施勒带着宠物狗米莉，在曼哈顿西四街站。基施勒让米莉走进地铁站，之后把它装进了大袋子里。                                    Nicole Bengiveno/The New York Times                    11月，遛狗者阿马鲁·奥佐...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160113/c13korea/" target="nyt-mirror">美国专家怀疑朝鲜伪造导弹试验视频</a>
-</h2>
-<p>朝鲜官方电视台公布了一段金正恩观看导弹飞出海面的视频，称该试验发生在去年12月。美国导弹专家随后分析称，从画面和拍摄视频的商业卫星来看，视频应为拼接而成。                Kctv/Agence France-Presse — Getty Images                朝鲜官方电视台KRT周五播放的视频显示，该家领导人金正恩观看了一次导弹试验。专家称视频很可能为伪造。                韩国首尔——一家总部位于美国的研究机构在于周二发布的一份分析报告中表示，朝鲜公布的一段看似成功发射一枚潜射弹道导弹的影像片段，很有可能是假的，目的是夸大该国在导弹研发方面...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
