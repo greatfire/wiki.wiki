@@ -69,7 +69,7 @@
 </h2>
 <p>英国保守党内阁大臣、下议院领袖克里斯·葛瑞林撰文称，英国如果继续以现有条件保持欧盟成员资格，将有灾难性后果。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160114_vd_moscow_snow" target="bbc-mirror">&quot;冷战&quot; ：看看莫斯科是如何应对暴风雪的</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>印尼首都雅加达多处地点发生爆炸和枪击，雅加达警长表示，是IS“伊斯兰国”组织发动是此袭击。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_2016tw_election_zheng-qiu" target="bbc-mirror">台湾大选：爆料“两天王”选举前最后一搏</a>
 </h2>
