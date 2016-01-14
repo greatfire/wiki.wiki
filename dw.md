@@ -17,6 +17,79 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hcue?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">达沃斯收回邀请 朝鲜怒了</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据路透社报道，朝鲜对于世界经济论坛收回对其与会的邀请表示不满，认为这"极为不公平"。在朝鲜近期实施核试验之后，世界经济论坛组织方拒绝让平壤参加1月下旬在瑞士达沃斯举行的会议。</p>
+<p>
+朝鲜通过其驻联合国日内瓦办事处代表向世界经济论坛的组织方发去一封信函，表示平壤曾希望能够有机会在这次会议上展示该国的经济发展状况，促进经济合作。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%BE%BE%E6%B2%83%E6%96%AF%E5%B3%B0%E4%BC%9A%E8%81%9A%E7%84%A6%E7%AC%AC%E5%9B%9B%E6%AC%A1%E5%B7%A5%E4%B8%9A%E9%9D%A9%E5%91%BD/a-18976150" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">达沃斯峰会聚焦"第四次工业革命"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在数以千计的安全力量保护下，世界论坛会议第46届年会定于2016年1月20日至23日在瑞士冬季度假胜地达沃斯召开。因再度进行核试验，朝鲜被拒绝与会。
+(13.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B0%A2%E5%BC%B9%E5%8E%9F%E5%AD%90%E5%BC%B9%E6%9C%9D%E9%B2%9C%E5%88%B0%E5%BA%95%E5%9C%A8%E6%90%9E%E5%95%A5/a-18965493" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">氢弹？原子弹？朝鲜到底在搞啥？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>朝鲜官方宣称1月6日成功试爆氢弹，但外界对此高度质疑。为何氢弹爆炸难以判断？它和原子弹的区别何在？ (09.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E7%A7%B0%E6%B0%A2%E5%BC%B9%E8%AF%95%E9%AA%8C%E6%88%90%E5%8A%9F-%E5%90%84%E5%9B%BD%E7%82%B8%E5%BC%80%E4%BA%86%E9%94%85/a-18962603" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜称氢弹试验成功 各国“炸开了锅”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p> 朝鲜6日宣布首次成功进行氢弹试验后，中国表示未被提前告知，将传唤朝鲜大使。虽然消息尚未被各方证实，日、韩、德、美、英、法、俄，以及欧盟和北约皆作出回应。 (06.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%8B%BF%E6%9C%9D%E9%B2%9C%E6%B2%A1%E8%BE%99%E4%BA%86/a-18965208" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国拿朝鲜没辙了？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>朝鲜主要的外交保护国—中国对平壤宣布的氢弹试验一如既往地表示“坚决反对”。专家认为，面对这个固执任性的邻国，磨破嘴皮的中国不但左右为难，而且束手无策。 (07.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>朝鲜中央通讯社（KCNA）报道称："该信函强调，世界经济论坛将要为其针对朝鲜民主主义人民共和国采取的不友善行动所造成的后果负责。"</p>
+<p>
+上周三，朝鲜自称试爆了一枚氢弹，尽管美国以及不少军事专家都怀疑平壤的武器装备技术是否真的达到了这样的水平。这是朝鲜第四次举行核试验，引发了邻国和美国的强烈谴责。</p>
+<p>
+周三，世界经济论坛表示，收回对朝鲜代表团参加达沃斯年会的邀请。</p>
+<p>
+原本这将成为18年来朝鲜第一次出席这一由来自世界各地的政界、商界和娱乐界精英出席的会议。</p>
+<p>
+朝鲜在上述信函中指出，是论坛组织方"多次"请求朝鲜代表团在达沃斯年会上展示该国近年来取得的经济进步，发展友好关系，平壤方面才接受这一邀请的。</p>
+<p>
+"论坛方的行为让（我们）想起某些坚持对共和国采取极端敌对政策的分子，这样的做法是极为不公平的"，信函还写道。</p>
+<p>
+世界经济论坛执行董事勒斯勒尔（Philipp Roesler）对路透社记者表示："我们认为，在核试验发生后，（朝鲜）已不可能进行符合世界经济论坛精神的国际对话。"</p>
+<p>
+朝鲜方面原计划任命外长李洙墉为代表团团长参加世界经济论坛。李曾经作为朝鲜驻联合国日内瓦公使在瑞士工作了二十年之久。</p>
+<p>
+周三，韩国对朝鲜发出警告，美国及其盟友正在制定更多的制裁措施，以达到让朝鲜感受"彻骨疼痛"的效果，同时呼吁中国发挥作用，对处于国际孤立之中的朝鲜施加影响力。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HcuJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新疆年内起草反对极端宗教势力法规</a>
 </h2>
 <p>
@@ -41,7 +114,7 @@
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hcrq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾选举：总统/国会选举ABC</a>
 </h2>
@@ -949,33 +1022,6 @@ rechts
 王业立表示，首投族人数不算多，可能无法撼动总统大选基本盘，但是在选情激烈的立委选区，将扮演关键角色。王业立称，"今年的投票率预估会比过去低，如果这群首投族的投票率能够提高，在许多五五波选区，对许多候选人仍会造成关键性影响。"</p>
 <p>
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HcGI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国去年12月对外贸易数据超预期</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）研究公司凯投宏观（Capital Economics)高级亚洲经济师丹尼尔·马丁（Daniel Martin)就中国海关总署发布的数据表示，"贸易数据证明了我们的观点，也就是尽管中国金融市场发生动荡，中国经济最近几个月并未出现恶化。"</p>
-<p>
-路透社在报道中写道，中国海关总署数据显示，中国12月出口同比下滑1.4%，远远低于路透社先前调查得出的下滑8%的预期数据，也优于11月6.8%的降幅。</p>
-<p>
-分析家指出，在海外需求疲软的背景下，中国的出口数据也远远好于台湾和韩国。</p>
-<p>
-中国12月的进口额同比下滑7.6%，连续第14个月下跌，但也好于下滑11.5%的预期以及11月8.7%的跌幅。分析认为，这可能是因工厂在全球能源资源价格持续下降的背景下储备原油、铁矿等生产资料。据统计，中国的原油进口12月创下新纪录，铜矿进口也达到历史第二高。</p>
-<p>
-据海关总署的数据，中国去年12月贸易顺差为60.09万亿美元，超过经济学家53万亿美元的预期以及去年11月的54.1万亿美元。</p>
-<p>
-凯投宏观高级经济师丹尼尔·马丁认为，这样的贸易顺差让中国可以顶住资本外流的局面。</p>
-<p>
-<b>外需低迷,国内经济面临较大下行压力</b></p>
-<p>
-最近数月里，中国下调了人民币汇率，以增强出口竞争力。中国海关总署新闻发言人黄颂平在本周三（1月13日）国新办的新闻发布会上宣布，2015年中国国货物贸易进出口总值24.59万亿元人民币，比2014年下降7%。其中，出口14.14万亿元，下降1.8%；进口10.45万亿元，下降13.2%；贸易顺差3.69万亿元，扩大56.7%。他表示，出口下滑主要原因是外需低迷。进口下跌首先是因为国际市场原油价格。此外，随着中国经济发展进入新常态，国内经济面临较大的下行压力，一些大宗商品进口量的增速也有所放缓。</p>
-<p>
-黄颂平同时表示，尽管中国的出口值出现了下降，但仍明显好于全球主要经济体。欧盟、美国、东盟是中国前三大贸易伙伴，但2015年，中国与欧盟、日本双边贸易分别下降7.2%和9.9%；外商投资企业、国有企业进出口分别下降6.5%和12.1%；加工贸易进出口下降10.6%。</p>
-
-
 </p>
 <p>
 	<small> ============== 1天前</small>
