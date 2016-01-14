@@ -69,7 +69,7 @@
 </h2>
 <p>美国前国防部长哈格尔周二（1月12日）在华盛顿表示，在解决叙利亚乱局时，美国不应该被“阿萨德必须下台”的想法绑住手脚。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_china_xinjiang_anti-extremism_statute" target="bbc-mirror">新疆将起草“反宗教极端主义”法规</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>宏观经济数据显示中国经济不容乐观。中国海关总署周三发布数据称，2015年中国进出口总值同比下降7%，为2009年以来的首次负增长。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_taiwan_election_us_taipei_china" target="bbc-mirror">白宫官员呼吁避免两岸局势因台湾大选升级</a>
 </h2>
