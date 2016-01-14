@@ -21,7 +21,7 @@
 </h2>
 <p>台湾总统及立法院改选即将举行投票，执政的国民党被广泛预期将会双双落败，在台湾舆论上呈现一片该党将兵败如山倒的气氛。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_japan_comfort_women" target="bbc-mirror">日本议员撤回称慰安妇是“妓女”发言</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>刚刚闭幕的中国共产党第十八届中央纪律检查委员会第六次全体会议，发表公报称查处周、令消除政治隐患并强调继续反腐。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/01/160114_is_south_east_asia" target="bbc-mirror">新闻观察：东南亚面临的IS 威胁</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>台湾两政治人物邱毅与蔡正元，在台湾大选前再“爆料”指控民进党总统参选人蔡英文收受4.5亿台币政治献金，遭民进党提告。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160114_press_review" target="bbc-mirror">英媒：中国当局批捕著名维权律师</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>在国际足联（FIFA）公布的文件中，香港足总因“球迷嘘国歌”而被处以1万瑞士法郎罚款，这是香港足总在2018年世界杯预选赛中第二次被罚。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_taiwan_election_artists_politics" target="bbc-mirror">台湾大选：演艺圈的站台唱歌和投入政坛</a>
 </h2>

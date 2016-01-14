@@ -522,7 +522,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HcuJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新疆年内起草反对极端宗教势力法规</a>
 </h2>
@@ -688,7 +688,7 @@ A：新总统将在5月20日就职；新国会则将在2月1日组成。</p>
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hcg2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">知名维权律师王宇被批捕</a>
 </h2>
