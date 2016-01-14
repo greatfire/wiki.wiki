@@ -39,7 +39,7 @@
 </h2>
 <p>中国半年前被拘押的数名维权律师被正式批捕和控罪，成为周四（1月14日）英国多家媒体关注的焦点。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_china_cfps_report" target="bbc-mirror">“中国贫富差距扩大1%家庭占1/3财产”</a>
 </h2>
@@ -87,25 +87,25 @@
 </h2>
 <p>印尼首都雅加达市中心购物商场外发生连环爆炸，至少六人死亡。警方与枪手目前仍在交火。有报道说，雅加达街头还发生了新的爆炸。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_jakarta_blasts_explosions" target="bbc-mirror">雅加达警察长：“伊斯兰国”策划了此次袭击</a>
 </h2>
 <p>与此同时，一个与“伊斯兰国”有联系的组织也宣称对此次事件负责。已经有五名袭击者在今天与警方的事件中丧生，两名平民死亡。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_jakarta_blasts_explosions" target="bbc-mirror">印尼首都雅加达市中心发生数次爆炸</a>
 </h2>
 <p>印尼首都雅加达市中心购物商场外发生数次爆炸，至少两人死亡。据报道爆炸后还传出交火声。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_jakarta_blasts_explosions" target="bbc-mirror">印尼首都雅加达市中心发生连环爆炸</a>
 </h2>
 <p>印尼首都雅加达市中心购物商场外发生连环爆炸，据报至少三人死亡。爆炸后还传出交火声。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_turkey_police_hq_bomb_blast" target="bbc-mirror">土耳其警察总部“遭汽车炸弹袭击”</a>
 </h2>
