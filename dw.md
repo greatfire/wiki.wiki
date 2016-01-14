@@ -17,6 +17,38 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HdvU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">告诉总理办不到 德国县长出奇招</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周四（1月14日）上午10点左右，载有31名叙利亚难民的大巴从巴伐利亚的兰茨胡特县（Landshut）出发。据县长德雷尔（Peter Dreier）介绍，难民都是自愿上车的。德雷尔说，他想借此"表明，迄今为止的难民政策无法也不应该继续下去"。兰茨胡特的叙利亚难民目前住在难民收容所里，即使他们获准避难，可能也无法找到正常的居所。</p>
+<p>
+<b>"我们办不到"</b></p>
+<p>
+这名右翼保守派自由选民党（Freien Wähler）的政治家早在去年10月28日就已告诉默克尔"我们办不到"。据德国《世界报》报道，他当时在和总理的电话通话中表示，德国要接受的一百万名难民中，兰茨胡特县分到了1800名。他愿意接受这些人，但是他将把该份额之外的所有难民用大巴拉到柏林的总理府。</p>
+<p>
+德雷尔介绍，总理回答他说："如果您把大巴开到我这来，那我其实应该把他们送回希腊，但是他们又会从那里去您那儿。"另外，德雷尔称，默克尔请他在付诸行动前告知总理府。德雷尔的发言人告诉德国之声，就此德雷尔和两名默克尔的幕僚进行过谈话。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18981392/18981371" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18981371_401,00.jpg" alt="Bus mit Flüchtlingen aus Landshut kommt vor dem Kanzleramt in Berlin an" title="大巴抵达总理府前"></a>
+<p>大巴抵达总理府前</p>
+</div> <p>
+<b>难民"想去柏林"</b></p>
+<p>
+巴伐利亚州社会福利部部长穆勒（Emilie Müller）试图与这件事划清界限，她强调："德雷尔先生的行为属于个人行为，和其县长身份无关。"同时，穆勒说，获得认证的难民可以在德国境内自由行动，但她认为这一规定是错误的。</p>
+<p>
+据说被送往柏林的部分难民在那里有朋友，希望离开巴伐利亚、前往柏林。然而，柏林市在给难民登记、提供住所和生活必需品方面问题如山，饱受诟病，这在德国是众所周知的。这些难民是否听说过这些问题不得而知。德雷尔的发言人向德国之声表示，如果难民愿意，大巴也可以把他们送回兰茨胡特。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hdoy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国经济2015稳增 消费功不可没</a>
 </h2>
 <p>
@@ -199,7 +231,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hcnt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印尼首都惨遭连环爆炸袭击</a>
 </h2>
@@ -634,7 +666,7 @@ A：新总统将在5月20日就职；新国会则将在2月1日组成。</p>
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hcos?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“百名红通”第15号嫌犯从英国回国自首</a>
 </h2>
@@ -904,40 +936,6 @@ rechts
 近年来，中国市场成为乐高公司销售业绩增长的主要动力来源。去年，该公司在上海开设了分支机构，此前这家丹麦玩具公司已经在中国拥有生产基地。<br></p>
 <p>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HcTH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际足联宣布解雇秘书长瓦尔克</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）国际足联本周三宣布已于上周六解除了瓦尔克（Jerome Valcke)的秘书长职务，双方的雇佣关系也立即终止。先前，瓦尔克已被国际足联
-<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E8%B6%B3%E8%81%94%E7%A7%98%E4%B9%A6%E9%95%BF%E8%BA%AB%E9%99%B7%E8%85%90%E8%B4%A5%E4%B8%91%E9%97%BB/a-18722574">暂停秘书长工作</a>
-。迄今担任国际足联副秘书长的马库斯·拉特纳（Markus Kattner) 将继续主管事务。</p>
-<p>
-上周四，由德国人汉斯-约阿希姆·埃克特(Hans-Joachim Eckert)领导的国际足联道德委员会调查小组正式对瓦尔克展开调查。该调查小组建议对瓦尔克处以10万瑞郎罚款及
-<a href="http://dw.com/zh/fifa%E9%81%93%E5%BE%B7%E5%A7%94%E5%91%98%E4%BC%9A%E5%BB%BA%E8%AE%AE%E5%AF%B9%E7%93%A6%E5%B0%94%E5%85%8B%E7%A6%81%E8%B6%B39%E5%B9%B4/a-18962361">"禁足"9年</a>
-，即未来9年里禁止其从事与足球有关的一切活动。瓦尔克被指在2014年巴西世界杯上通过黑市门票交易中饱私囊。</p>
-<p>
-瓦尔克曾是法国canal+电视台的记者，2003年加入国际足联后担任市场与电视总监，自2007年起担任国际足联秘书长。去年9月，瓦尔克被国际足联暂停职务。10月8日，国际足联道德委员会对其予以"禁足"45天的处罚，之后又将"禁足令"再次延长45天。</p>
-<p>
-<b>"布拉特显然在一条船上"</b></p>
-<p>
-瓦尔克曾是现今被"禁足"8年的国际足联主席、瑞士人布拉特的左右手。据悉，在瓦尔克一案中，国际足联也针对布拉特展开了调查。《星期日世界报》援引一位匿名国际足协官员称："在这件事中，布拉特显然在一条船上。他本应制止瓦尔克。"国际足联道德委员会的调查人员认为，布拉特也通过世界杯决赛阶段的门票出售中饱私囊，此外，有证人称，在正式宣布主办国前的谈判阶段，布拉特就说过，2020年世界杯主办权非卡塔尔莫属。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18975799/18975113" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18975113_404,00.jpg" alt="Guatemala Brayan Jimenez Ex-Verbandspräsident Guatemalas festgenommen" title="危地马拉足协前主席吉梅内兹（Bryan Jimenez）1月12日被逮捕"></a>
-<p>危地马拉足协前主席吉梅内兹（Bryan Jimenez）1月12日被逮捕</p>
-</div> <p>
-<b>危地马拉足协前主席被捕</b></p>
-<p>
-另据危地马拉总检察院公布的消息，数周来一直在逃的危地马拉足协前主席吉梅内兹（Bryan Jimenez）在危地马拉市一所公寓里被逮捕，并交给刑事法官询问。美国当局指控吉梅内兹和其他十几名中南美足球官员涉嫌腐败。危地马拉对吉梅内兹下达了逮捕令，美国则申请将其引渡。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
