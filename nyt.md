@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160114/t14fridayfile/" target="nyt-mirror">20年前，《傲慢与偏见》在美成为一个现象</a>
+</h2>
+<p>20年前的这个月，科林·费斯饰演达西先生的BBC版《傲慢与偏见》登陆美国，结果该戏成为了一个现象，引发录音带脱销。《纽约时报》对这部迷你剧的评价几乎高于小说。                The New York Times                                                    The New York Times                                        《唐顿庄园》(Downton Abbey)最后一季第一集最大的惊喜完全与唐顿庄园无关，而是——天哪，那是威克姆(Wickham)！威克姆，你个老流氓，真的...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160114/c14chinaletter/" target="nyt-mirror">金色毛泽东像拆不掉的大饥荒记忆</a>
 </h2>
 <p>对贫穷的小村朱氏岗来说，关于毛泽东的记忆远超过雕像。在大跃进引发的饥荒中，“数不清”的人饿死了。但由于长期政治洗脑和“忆苦思甜”，许多民众仍将毛视为‘神“。                Didi Kirsten Tatlow                在河南省小双沟村，杨奶奶在家里的神龛上方保留着一幅毛泽东像，上面写着“富贵吉祥”。                                    Reuters                    村民表示，为了修建上周被拆除的毛泽东塑像，一些企业家花了近300万。                                 ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160113/cc13beiling/" target="nyt-mirror">贝岭：寒蝉效应中的香港政治书热</a>
 </h2>
 <p>五位在香港专门出版中国领导人政治内幕书籍的书商近日陆续“被失踪”，与其中数人关系密切的诗人贝岭接受中文网专访，谈到自己对此事展开的调查和他们出书的初衷。                Anthony Wallace/Agence France-Presse — Getty Images                抗议者手持五名失踪出版商的照片，包括李波的头像（右二）。                                    Courtesy of Beiling                    阿海在泰国帕堤雅居住的公寓提供的录像显示，曾有四个神秘访客进入这座大厦。  ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150723/c23lawyers-interactive/" target="nyt-mirror">名单：中国失踪的著名人权律师</a>
-</h2>
-<p>中国官方发起大规模逮捕律师的活动。图片显示了已失踪的四位著名律师，他们曾代理著名案件。有些人因遭遇不公才转型关注人权。                                        周世锋                                        Philippe Lopez/Agence France-Presse — Getty Images                    王宇                                                            李和平                       ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
