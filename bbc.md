@@ -69,7 +69,7 @@
 </h2>
 <p>台湾大选在即，中国南京军区原副司令员王洪光撰文警告：蔡英文及其“台独”势力，不要心存侥幸，大陆不会咽下“台独”的苦果，不会与“台独”沟通。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_pop_cities" target="bbc-mirror">BBC数据揭秘：流行歌曲也有“姐妹城市”？</a>
 </h2>
