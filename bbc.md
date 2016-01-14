@@ -21,13 +21,13 @@
 </h2>
 <p>中国著名艺术家艾未未说，乐高公司不再向订购大量积木的客人询问使用目的，是“言论自由的胜利”。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_jakarta_blasts_explosions" target="bbc-mirror">印尼首都雅加达市中心发生数次爆炸</a>
 </h2>
 <p>印尼首都雅加达市中心购物商场外发生数次爆炸，至少两人死亡。据报道爆炸后还传出交火声。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_turkey_police_hq_bomb_blast" target="bbc-mirror">土耳其警察总部“遭汽车炸弹袭击”</a>
 </h2>
