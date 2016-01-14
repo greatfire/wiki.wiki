@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_2016twelection_shoutouzu" target="bbc-mirror">关键的百分之六：台湾大选中的首投族</a>
+</h2>
+<p>此次台湾大选选民约1881万左右，其中“首投族”则约有129万人，比上届多了近10万人，可说是足以左右结果的关键族群。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160114_alan_rickman_dies" target="bbc-mirror">哈里波特“斯内普”教授去世 终年69岁</a>
 </h2>
 <p>曾因在《哈里波特》中出演“斯内普”教授而走红大中华地区的英国演员艾伦·里克曼（Alan Rickman）周四去世，终年69岁。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>印尼首都雅加达多处地点发生爆炸和枪击，雅加达警长表示，是IS“伊斯兰国”组织发动是此袭击。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_2016tw_election_zheng-qiu" target="bbc-mirror">台湾大选：爆料“两天王”选举前最后一搏</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_jakarta_blasts_explosions" target="bbc-mirror">印尼首都雅加达连环爆炸造成多人伤亡</a>
 </h2>
 <p>印尼首都雅加达市中心购物商场外发生连环爆炸，至少六人死亡。警方与枪手目前仍在交火。有报道说，雅加达街头还发生了新的爆炸。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_jakarta_blasts_explosions" target="bbc-mirror">雅加达警察长：“伊斯兰国”策划了此次袭击</a>
-</h2>
-<p>与此同时，一个与“伊斯兰国”有联系的组织也宣称对此次事件负责。已经有五名袭击者在今天与警方的事件中丧生，两名平民死亡。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
