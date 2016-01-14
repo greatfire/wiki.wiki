@@ -45,13 +45,13 @@
 </h2>
 <p>美国前国防部长哈格尔周二（1月12日）在华盛顿表示，在解决叙利亚乱局时，美国不应该被“阿萨德必须下台”的想法绑住手脚。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160114_china_stock_market" target="bbc-mirror">中国股市继续震荡下行 国际油价跌至新低</a>
 </h2>
 <p>宏观经济数据显示中国经济不容乐观。中国海关总署周三发布数据称，2015年中国进出口总值同比下降7%，为2009年以来的首次负增长。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_taiwan_election_us_taipei_china" target="bbc-mirror">白宫官员呼吁避免两岸局势因台湾大选升级</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>中国在南海岛礁实施校验试飞，越南当天便提出了抗议。菲律宾则在6天后才提出抗议，而且一直没有对外公布。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_us_iran_navy" target="bbc-mirror">伊朗释放10名美军水兵 美国表示感谢</a>
 </h2>
