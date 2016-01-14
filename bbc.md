@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_chen_yijuan" target="bbc-mirror">中国“百名红通”疑犯陈袆娟投案自首</a>
+</h2>
+<p>陈祎娟是2015年中国展开“天网”行动，曝光“百名红通人员”后，湖南省追回的第一人，也是中国第20个归案“百名红通人员”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160114_vid_jakarta_attacks_scene" target="bbc-mirror">BBC视频：雅加达连环爆炸现场</a>
 </h2>
 <p>印尼首都雅加达多处地点发生爆炸和枪击，雅加达警长表示，是IS“伊斯兰国”组织发动是此袭击。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160114_press_review" target="bbc-mirror">英媒：中国当局批捕著名维权律师</a>
+</h2>
+<p>中国半年前被拘押的数名维权律师被正式批捕和控罪，成为周四（1月14日）英国多家媒体关注的焦点。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_china_cfps_report" target="bbc-mirror">“中国贫富差距扩大1%家庭占1/3财产”</a>
 </h2>
@@ -63,7 +75,7 @@
 </h2>
 <p>中国著名艺术家艾未未说，乐高公司不再向订购大量积木的客人询问使用目的，是“言论自由的胜利”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_jakarta_blasts_explosions" target="bbc-mirror">印尼首都雅加达连环爆炸造成多人伤亡</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_philippines_us_military_bases" target="bbc-mirror">加强防务合作 菲拟向美提供8个军事基地</a>
 </h2>
 <p>菲律宾计划向美国提供8个军事基地，用于兴建设施存放军备和补给物资。 此外，美军还有意使用吕宋岛的民用码头和机场，</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_china_africa_trade" target="bbc-mirror">中国经济放缓 非洲对华出口跌近40%</a>
-</h2>
-<p>中国海关的一位发言人在报告去年的贸易数字时对记者们说，去年非洲对中国出口额为670亿美元，比2014年下跌近40%。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_eu_uk_referendum" target="bbc-mirror">英脱欧公投前 欧盟禁经济专家讨论预案</a>
-</h2>
-<p>欧盟官员说，欧盟委员会高层下达内部指示，禁止欧盟委员会经济专家讨论如果英国退出欧盟将会产生什么影响这个问题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
