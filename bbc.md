@@ -93,13 +93,13 @@
 </h2>
 <p>菲律宾计划向美国提供8个军事基地，用于兴建设施存放军备和补给物资。 此外，美军还有意使用吕宋岛的民用码头和机场，</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_china_africa_trade" target="bbc-mirror">中国经济放缓 非洲对华出口跌近40%</a>
 </h2>
 <p>中国海关的一位发言人在报告去年的贸易数字时对记者们说，去年非洲对中国出口额为670亿美元，比2014年下跌近40%。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_eu_uk_referendum" target="bbc-mirror">英脱欧公投前 欧盟禁经济专家讨论预案</a>
 </h2>
