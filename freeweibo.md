@@ -24,7 +24,7 @@
 </h2>
 <p>SPAM 完全看不懂[doge]<br><br>RE: 深夜福利到来了，静静的看完睡觉哦~~记得静音哦~！http://t.cn/R4Nng0z</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3930973286443270" target="freeweibo-mirror">//@民间治堵人陈哲宏: //@黄文革延边://@迟夙生律师…</a>
 </h2>
@@ -78,7 +78,7 @@
 </h2>
 <p>SPAM 好吧，手机打开试了一下，验了一下居然序列号是真的，但我总觉得现在造假技术。。。不管了，给我爹用了。。。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3930937718475044" target="freeweibo-mirror">有款待区伯？不会吧！//@霸气的北京小妞20126: 我敢断…</a>
 </h2>
