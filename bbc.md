@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_jakarta_blasts_explosions" target="bbc-mirror">印尼首都雅加达市中心发生数次爆炸</a>
+</h2>
+<p>印尼首都雅加达市中心购物商场外发生数次爆炸，至少两人死亡。据报道爆炸后还传出交火声。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_turkey_police_hq_bomb_blast" target="bbc-mirror">土耳其警察总部“遭汽车炸弹袭击”</a>
+</h2>
+<p>土耳其当地媒体说，土耳其东南部一个地区警察总部遭汽车炸弹袭击，造成至少5人死亡，36人受伤。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_us_chuck-hagel_syria" target="bbc-mirror">美前防长哈格尔：美国被自己的叙利亚政策绑住手脚</a>
 </h2>
 <p>美国前国防部长哈格尔周二（1月12日）在华盛顿表示，在解决叙利亚乱局时，美国不应该被“阿萨德必须下台”的想法绑住手脚。</p>
@@ -63,7 +75,7 @@
 </h2>
 <p>伊朗释放被扣留的10名美军及2艘巡逻艇，美国国务卿克里表示，此事解决“证明外交在维护美国安全方面发挥的关键作用”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_china_eu_market_economy" target="bbc-mirror">欧盟今年决定是否给予中国市场经济地位</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160113_sperm_donor_800_claim" target="bbc-mirror">英一名捐精者称自己是800儿童的生父</a>
 </h2>
 <p>英国一位男子称自己的精子现在大约已经孕育了800个孩子。 他说自己的孩子遍天下，从欧洲的西班牙到亚洲的台湾。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160113_sperm_donor_800_claim" target="bbc-mirror">英一名捐精者称自己“是800儿童的生父”</a>
-</h2>
-<p>英国一位男子称自己的精子现在大约已经孕育了800个孩子。 他说自己的孩子遍天下，从欧洲的西班牙到亚洲的台湾。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_us_iran_navy_released" target="bbc-mirror">伊朗宣布释放两艘美国船只和10名船员</a>
-</h2>
-<p>尽管美国与伊朗就核问题达成协议，但两国关系仍然紧张。去年12月，伊朗海军曾在霍尔木兹海峡美国战舰和其它商船正在航行的海域附近试射火箭。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
