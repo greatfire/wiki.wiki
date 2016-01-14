@@ -17,23 +17,35 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_taiwan_election_artists_politics" target="bbc-mirror">台湾大选：演艺圈的站台唱歌和投入政坛</a>
+</h2>
+<p>这次台湾2016年总统和立法委员选举，不少的艺人和电影圈的知名人物成为竞选者，更多的艺人则是为候选人站台、造势。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_china_aiweiwei_lego_response" target="bbc-mirror">艾未未：乐高决定是“言论自由的胜利”</a>
 </h2>
 <p>中国著名艺术家艾未未说，乐高公司不再向订购大量积木的客人询问使用目的，是“言论自由的胜利”。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_jakarta_blasts_explosions" target="bbc-mirror">印尼首都雅加达连环爆炸造成多人伤亡</a>
+</h2>
+<p>印尼首都雅加达市中心购物商场外发生连环爆炸，至少六人死亡。警方与枪手目前仍在交火。有报道说，雅加达街头还发生了新的爆炸。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_jakarta_blasts_explosions" target="bbc-mirror">印尼首都雅加达市中心发生数次爆炸</a>
 </h2>
 <p>印尼首都雅加达市中心购物商场外发生数次爆炸，至少两人死亡。据报道爆炸后还传出交火声。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_jakarta_blasts_explosions" target="bbc-mirror">印尼首都雅加达市中心发生连环爆炸</a>
 </h2>
 <p>印尼首都雅加达市中心购物商场外发生连环爆炸，据报至少三人死亡。爆炸后还传出交火声。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_turkey_police_hq_bomb_blast" target="bbc-mirror">土耳其警察总部“遭汽车炸弹袭击”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_pop_cities" target="bbc-mirror">BBC数据揭秘：流行歌曲也有“姐妹城市”？</a>
 </h2>
 <p>你知道吗？天后碧昂斯在苏丹也是个众人皆知的偶像；来自巴西的词曲作者阿曼兰提（Rodrigo Amarante）在乌兹别克斯坦也有人追随。而当英国创作歌手李欧赛耶（Leo Sayer）在秘鲁也是位公众人物。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_leung_chun_ying_policy" target="bbc-mirror">香港特首梁振英施政报告：“一带一路”成重点</a>
-</h2>
-<p>香港行政长官梁振英周三上午发表施政报告，提及“一带一路”达四十多次。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160113_press_review" target="bbc-mirror">英媒：中国爱情旅馆显示了性爱观念转变</a>
-</h2>
-<p>《卫报》报道说，中国爱情旅馆显示了中国对性爱观念的转变。报道说，商人从性态度转变中看到了商机，向客户提供钟点客房。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
