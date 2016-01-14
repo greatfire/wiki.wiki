@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_china_cfps_report" target="bbc-mirror">“中国贫富差距扩大1%家庭占1/3财产”</a>
+</h2>
+<p>报告显示，中国目前贫富差距日趋严重。近30年来，中国居民收入基尼系数从80年代初的0.3左右上升到现在的 0.45以上。大大超出0.4的警戒线。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_us_china_cancer_boy_wish" target="bbc-mirror">美患癌小男孩愿望在中国成名　打动无数网民</a>
 </h2>
 <p>一名患有癌症的美国小男孩告诉父亲希望在中国成名后，成千上万的中国网民把声援照片上传到网路上，令小男孩梦想成真。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>土耳其当地媒体说，土耳其东南部一个地区警察总部遭汽车炸弹袭击，造成至少5人死亡，36人受伤。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_us_chuck-hagel_syria" target="bbc-mirror">美前防长哈格尔：美国被自己的叙利亚政策绑住手脚</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_russia_budget" target="bbc-mirror">俄总理：石油价格下滑迫使俄调整预算</a>
 </h2>
 <p>俄罗斯总理梅德韦杰夫说，石油价格下滑可能迫使政府修改2016年度预算。 他说，俄罗斯必须准备好应对“最坏的情况”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_migrant_crisis_denmark" target="bbc-mirror">丹麦议会辩论没收难民财产议案引发争议</a>
-</h2>
-<p>丹麦议会将辩论是否要没收避难者财产这项具有争议的移民草案。该建议受到联合国难民署和其他人权团体的谴责。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
