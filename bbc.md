@@ -33,7 +33,7 @@
 </h2>
 <p>日本自民党议员樱田义孝撤回在该党会议上称慰安妇是“作为一种职业的妓女”的发言，并向造成困扰的相关人士由衷道歉。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_2016twelection_shoutouzu" target="bbc-mirror">关键的百分之六：台湾大选中的首投族</a>
 </h2>
