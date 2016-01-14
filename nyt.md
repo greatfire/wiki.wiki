@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160114/cc14jakarta/" target="nyt-mirror">印尼首都雅加达发生连环枪击爆炸</a>
+</h2>
+<p>当地媒体称已有数人身亡，预计死亡人数将继续上升。印尼首都雅加达市中心发生一系列枪击及爆炸事件，当地媒体称目前已有数人遇难。相关文章:纽约时报中文网 国际纵览</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160114/c14chinaletter/" target="nyt-mirror">金色毛泽东像拆不掉的大饥荒记忆</a>
 </h2>
 <p>对贫穷的小村朱氏岗来说，关于毛泽东的记忆远超过雕像。在大跃进引发的饥荒中，“数不清”的人饿死了。但由于长期政治洗脑和“忆苦思甜”，许多民众仍将毛视为‘神“。                Didi Kirsten Tatlow                在河南省小双沟村，杨奶奶在家里的神龛上方保留着一幅毛泽东像，上面写着“富贵吉祥”。                                    Reuters                    村民表示，为了修建上周被拆除的毛泽东塑像，一些企业家花了近300万。                                 ...</p>
@@ -141,12 +147,6 @@
 <p>周世锋、王全璋等人在去年7月当局针对维权律师的大规模行动中被带走，在押半年后被正式批捕。颠覆国家政权罪最高可处无期徒刑，案件严重性超过预期。                Fred Dufour/Agence France-Presse — Getty Images                上周，王全璋律师的妻子李文足和二人的幼子。锋锐律师事务所的一名同事表示，王全璋上周被正式批捕。                香港——被警方拘押六个月之后，四名中国维权律师在过去一周里以涉嫌颠覆国家政权的罪名被正式批捕。这个消息来自维权团体以及这四名律师的一位同事。锋锐律师事务所的刘晓原律师通过电话接...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/lens/20140708/c09lens-worldcup/" target="nyt-mirror">不被承认的国家，不被承认的世界杯</a>
-</h2>
-<p>全世界关注巴西世界杯，但一群“准国家”的足球队也没闲着，从库尔德斯坦、直布罗陀到南奥塞梯，他们在瑞典碰头，举办“独立足球联盟世界杯”。不被承认照样乐在其中。                Manfredi Pantanella & Lavinia Parlamenti                                                    Manfredi Pantanella & Lavinia Parlamenti                    在厄斯特松德，充满团队自豪感的库尔德球员。                                 ...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
