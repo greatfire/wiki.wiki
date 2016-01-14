@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_philippines_us_navy" target="bbc-mirror">菲律宾建议与美国一起在南海水域巡逻</a>
+</h2>
+<p>菲律宾国防部披露，菲律宾提出希望能与美国海军一起在有争议的南中国海巡逻。美国海军部长雷·麦伯斯拒绝对此发表评论。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/01/160114_tw_letter_election_kmt" target="bbc-mirror">台湾来鸿：国民党兵败如山倒？</a>
 </h2>
 <p>台湾总统及立法院改选即将举行投票，执政的国民党被广泛预期将会双双落败，在台湾舆论上呈现一片该党将兵败如山倒的气氛。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>台湾总统与立法院大选举行在即，在相距不远的香港，年青人都有什么看法？BBC中文网记者走访青年集中地。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_chen_yijuan" target="bbc-mirror">中国“百名红通”疑犯陈袆娟投案自首</a>
 </h2>
@@ -129,13 +135,7 @@
 </h2>
 <p>根据新政，中国公民上户不再需要提供计划生育相关证明文件，只需提供《医学出生证明》和亲子鉴定证明等身份证明性的文件。</p>
 <p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_us_china_cancer_boy_wish" target="bbc-mirror">美患癌小男孩愿望在中国成名　打动无数网民</a>
-</h2>
-<p>一名患有癌症的美国小男孩告诉父亲希望在中国成名后，成千上万的中国网民把声援照片上传到网路上，令小男孩梦想成真。</p>
-<p>
-	<small> ============== 1天前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
