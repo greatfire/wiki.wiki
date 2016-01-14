@@ -21,7 +21,7 @@
 </h2>
 <p>宏观经济数据显示中国经济不容乐观。中国海关总署周三发布数据称，2015年中国进出口总值同比下降7%，为2009年以来的首次负增长。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_taiwan_election_us_taipei_china" target="bbc-mirror">白宫官员呼吁避免两岸局势因台湾大选升级</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>俄罗斯总理梅德韦杰夫说，石油价格下滑可能迫使政府修改2016年度预算。 他说，俄罗斯必须准备好应对“最坏的情况”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_migrant_crisis_denmark" target="bbc-mirror">丹麦议会辩论没收难民财产议案引发争议</a>
 </h2>
