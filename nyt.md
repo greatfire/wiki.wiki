@@ -32,7 +32,7 @@
 </h2>
 <p>当地媒体称已有数人身亡，预计死亡人数将继续上升。印尼首都雅加达市中心发生一系列枪击及爆炸事件，当地媒体称目前已有数人遇难。相关文章:纽约时报中文网 国际纵览</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160114/c14chinaletter/" target="nyt-mirror">金色毛泽东像拆不掉的大饥荒记忆</a>
 </h2>
@@ -44,7 +44,13 @@
 </h2>
 <p>韩国总统朴槿惠呼吁中国采取措施约束平壤核计划。批评者说她与中国建立的友好关系未见实效。朝鲜核试验之后，朴槿惠寻求与习近平通电话而不可得。                Pool photo by Jeon Heon-Kyun                韩国总统朴槿惠在周三的一次电视演讲中称，“中国多次公开发表声明称不会容忍朝鲜的核武器。”                韩国首尔——朝鲜进行第四次核试验一周后，韩国总统朴槿惠周三呼吁中国在约束平壤方面多做点工作，而韩国国内对朴槿惠的批评之声越来越大，有人认为她与北京建立更牢固关系的政策未见成效。“中国已多次公开表示，不会容忍朝鲜发展核武器，”...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160114/c14ships/" target="nyt-mirror">“擅闯”事件大事化小，美国伊朗走出冷冻期？</a>
+</h2>
+<p>伊朗周三释放了10名据称擅闯伊水域的美国兵，事件前后不到24小时。事后两国都说，这是双方关系得到了发展的迹象。美伊核协议签署后，两国敌对态势缓和。                Sepahnews, via Associated Press                美国海军的船只停靠在伊朗一个未公开的地方。这张未标注日期的照片也是革命卫队周三公布的。                伊朗德黑兰——伊朗周三释放了10名美国海军士兵。他们的获释距离在波斯湾被扣留不到24小时。两国均称这一迹象表明，自去年夏天签署核协议以来，两国关系得到了发展。美国国务卿约翰·克里(John Kerry)感谢伊朗...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160114/c14volvo/" target="nyt-mirror">沃尔沃在中国新东家手上华丽转身</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160113/c13poll/" target="nyt-mirror">民主党遭遇代沟，希拉里民调优势缩水</a>
 </h2>
 <p>《纽约时报》/CBS新闻频道的最新民调显示，希拉里在民主党全国初选中领先对手桑德斯的优势下降了13个百分点。45岁以下的初选选民中，约有三分之二支持桑德斯。                Eric Thayer for The New York Times                《纽约时报》/CBS新闻频道的民调显示，民主党初选选民认为希拉里·克林顿将最终赢得党内提名。                                    Max Whittaker for The New York Times                    《纽约时报》/CBS新闻频道的民调显...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160113/c13sotu/" target="nyt-mirror">奥巴马最后的国情咨文：美国不要害怕！</a>
-</h2>
-<p>这可能是奥巴马最后一次面对全国的重要讲话了。在总结自己的政绩之余，奥巴马呼吁国民不要被仍然存在的困难吓倒，并不点名地对共和党总统候选人发出抨击。                Stephen Crowley/The New York Times                奥巴马总统发表其任内最后一次国情咨文演说。                                    Stephen Crowley/The New York Times                    第一夫人米歇尔·奥巴马身边留出了一个空位，代表的是枪支暴力的受害者。                 ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

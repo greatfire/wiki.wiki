@@ -87,7 +87,7 @@
 </h2>
 <p>美国白宫副国家安全顾问罗兹呼吁中国大陆和台湾避免因台湾的总统选举而让两岸紧张关系升级。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_philippines_us_military_bases" target="bbc-mirror">加强防务合作 菲拟向美提供8个军事基地</a>
 </h2>
