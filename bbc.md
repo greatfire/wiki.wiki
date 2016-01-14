@@ -57,7 +57,7 @@
 </h2>
 <p>英国保守党内阁大臣、下议院领袖克里斯·葛瑞林撰文称，英国如果继续以现有条件保持欧盟成员资格，将有灾难性后果。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160114_vd_moscow_snow" target="bbc-mirror">&quot;冷战&quot; ：看看莫斯科是如何应对暴风雪的</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>BBC中文网主编李文与专家分析台湾大选结果，敬请留意1月16日台北时间晚上七时（格林尼治标准时间1100）在这里的直播。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160114_fooc_famous_faces_in_china" target="bbc-mirror">记者来鸿：中国象征—毛泽东还是肯德基？</a>
 </h2>
