@@ -51,7 +51,7 @@
 </h2>
 <p>中国媒体引述新疆维吾尔自治区立法机关官员表示，将在2016年起草第一份针对宗教极端主义的法规。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160114_china_stock_market" target="bbc-mirror">中国股市继续震荡下行 国际油价跌至新低</a>
 </h2>
