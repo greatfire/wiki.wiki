@@ -63,7 +63,7 @@
 </h2>
 <p>美国白宫副国家安全顾问罗兹呼吁中国大陆和台湾避免因台湾的总统选举而让两岸紧张关系升级。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_philippines_us_military_bases" target="bbc-mirror">加强防务合作 菲拟向美提供8个军事基地</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>伊朗释放被扣留的10名美军及2艘巡逻艇，美国国务卿克里表示，此事解决“证明外交在维护美国安全方面发挥的关键作用”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_china_eu_market_economy" target="bbc-mirror">欧盟今年决定是否给予中国市场经济地位</a>
 </h2>
