@@ -75,7 +75,7 @@
 </h2>
 <p>中国著名艺术家艾未未说，乐高公司不再向订购大量积木的客人询问使用目的，是“言论自由的胜利”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_jakarta_blasts_explosions" target="bbc-mirror">印尼首都雅加达连环爆炸造成多人伤亡</a>
 </h2>
