@@ -63,7 +63,7 @@
 </h2>
 <p>美国彩票官员表示，至少有三人赢得美国强力球彩票，此次奖金高达16亿美元。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160114_eu_uk_disastrous" target="bbc-mirror">英保守党重臣：留在欧盟犹如“灭顶之灾”</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>报告显示，中国目前贫富差距日趋严重。近30年来，中国居民收入基尼系数从80年代初的0.3左右上升到现在的 0.45以上。大大超出0.4的警戒线。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160114_vid_taiwan_panel1_promo" target="bbc-mirror">预告：台湾大选开票直播</a>
 </h2>
