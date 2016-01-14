@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160114_vid_jakarta_attacks_scene" target="bbc-mirror">BBC视频：雅加达连环爆炸现场</a>
+</h2>
+<p>印尼首都雅加达多处地点发生爆炸和枪击，雅加达警长表示，是IS“伊斯兰国”组织发动是此袭击。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_china_cfps_report" target="bbc-mirror">“中国贫富差距扩大1%家庭占1/3财产”</a>
 </h2>
 <p>报告显示，中国目前贫富差距日趋严重。近30年来，中国居民收入基尼系数从80年代初的0.3左右上升到现在的 0.45以上。大大超出0.4的警戒线。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>根据新政，中国公民上户不再需要提供计划生育相关证明文件，只需提供《医学出生证明》和亲子鉴定证明等身份证明性的文件。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_us_china_cancer_boy_wish" target="bbc-mirror">美患癌小男孩愿望在中国成名　打动无数网民</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_eu_uk_referendum" target="bbc-mirror">英脱欧公投前 欧盟禁经济专家讨论预案</a>
 </h2>
 <p>欧盟官员说，欧盟委员会高层下达内部指示，禁止欧盟委员会经济专家讨论如果英国退出欧盟将会产生什么影响这个问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_philippines_china_sea" target="bbc-mirror">中国在南海试飞后菲律宾未立即提抗议</a>
-</h2>
-<p>中国在南海岛礁实施校验试飞，越南当天便提出了抗议。菲律宾则在6天后才提出抗议，而且一直没有对外公布。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
