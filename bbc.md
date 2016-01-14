@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_china_politics_zhou_ling" target="bbc-mirror">“查处周永康令计划消除了党内重大政治隐患”</a>
+</h2>
+<p>刚刚闭幕的中国共产党第十八届中央纪律检查委员会第六次全体会议，发表公报称查处周、令消除政治隐患并强调继续反腐。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160114_vid_taiwan_election_hongkong_vox" target="bbc-mirror">视频：香港青年看台湾总统大选</a>
 </h2>
 <p>台湾总统与立法院大选举行在即，在相距不远的香港，年青人都有什么看法？BBC中文网记者走访青年集中地。</p>
@@ -130,12 +136,6 @@
 <p>中国媒体引述新疆维吾尔自治区立法机关官员表示，将在2016年起草第一份针对宗教极端主义的法规。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160114_china_stock_market" target="bbc-mirror">中国股市继续震荡下行 国际油价跌至新低</a>
-</h2>
-<p>宏观经济数据显示中国经济不容乐观。中国海关总署周三发布数据称，2015年中国进出口总值同比下降7%，为2009年以来的首次负增长。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
