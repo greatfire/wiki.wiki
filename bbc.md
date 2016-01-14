@@ -57,7 +57,7 @@
 </h2>
 <p>俄罗斯总理梅德韦杰夫说，石油价格下滑可能迫使政府修改2016年度预算。 他说，俄罗斯必须准备好应对“最坏的情况”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_migrant_crisis_denmark" target="bbc-mirror">丹麦议会辩论没收难民财产议案引发争议</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>《卫报》报道说，中国爱情旅馆显示了中国对性爱观念的转变。报道说，商人从性态度转变中看到了商机，向客户提供钟点客房。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_taiwan_election_immirgration" target="bbc-mirror">沉默的百万票：台湾大选中的移民政策</a>
 </h2>
