@@ -57,7 +57,7 @@
 </h2>
 <p>俄罗斯总理梅德韦杰夫说，石油价格下滑可能迫使政府修改2016年度预算。 他说，俄罗斯必须准备好应对“最坏的情况”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_migrant_crisis_denmark" target="bbc-mirror">丹麦议会辩论没收难民财产议案引发争议</a>
 </h2>
@@ -105,13 +105,13 @@
 </h2>
 <p>英国一位男子称自己的精子现在大约已经孕育了800个孩子。 他说自己的孩子遍天下，从欧洲的西班牙到亚洲的台湾。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160113_sperm_donor_800_claim" target="bbc-mirror">英一名捐精者称自己“是800儿童的生父”</a>
 </h2>
 <p>英国一位男子称自己的精子现在大约已经孕育了800个孩子。 他说自己的孩子遍天下，从欧洲的西班牙到亚洲的台湾。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_us_iran_navy_released" target="bbc-mirror">伊朗宣布释放两艘美国船只和10名船员</a>
 </h2>
