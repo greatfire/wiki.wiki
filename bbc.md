@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160114_alan_rickman_dies" target="bbc-mirror">哈里波特“斯内普”教授去世 终年69岁</a>
+</h2>
+<p>曾因在《哈里波特》中出演“斯内普”教授而走红大中华地区的英国演员艾伦·里克曼（Alan Rickman）周四去世，终年69岁。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_china_politics_zhou_ling" target="bbc-mirror">“查处周永康令计划消除了党内重大政治隐患”</a>
 </h2>
 <p>刚刚闭幕的中国共产党第十八届中央纪律检查委员会第六次全体会议，发表公报称查处周、令消除政治隐患并强调继续反腐。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/01/160114_is_south_east_asia" target="bbc-mirror">新闻观察：东南亚面临的IS 威胁</a>
+</h2>
+<p>2015年，印尼、马来西亚和新加坡都警告国民要预防由圣战组织发起的攻击。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160114_vid_taiwan_election_hongkong_vox" target="bbc-mirror">视频：香港青年看台湾总统大选</a>
 </h2>
@@ -51,7 +63,7 @@
 </h2>
 <p>中国半年前被拘押的数名维权律师被正式批捕和控罪，成为周四（1月14日）英国多家媒体关注的焦点。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_china_cfps_report" target="bbc-mirror">“中国贫富差距扩大1%家庭占1/3财产”</a>
 </h2>
@@ -99,43 +111,31 @@
 </h2>
 <p>印尼首都雅加达市中心购物商场外发生连环爆炸，至少六人死亡。警方与枪手目前仍在交火。有报道说，雅加达街头还发生了新的爆炸。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_jakarta_blasts_explosions" target="bbc-mirror">雅加达警察长：“伊斯兰国”策划了此次袭击</a>
 </h2>
 <p>与此同时，一个与“伊斯兰国”有联系的组织也宣称对此次事件负责。已经有五名袭击者在今天与警方的事件中丧生，两名平民死亡。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_jakarta_blasts_explosions" target="bbc-mirror">印尼首都雅加达市中心发生数次爆炸</a>
 </h2>
 <p>印尼首都雅加达市中心购物商场外发生数次爆炸，至少两人死亡。据报道爆炸后还传出交火声。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_jakarta_blasts_explosions" target="bbc-mirror">印尼首都雅加达市中心发生连环爆炸</a>
 </h2>
 <p>印尼首都雅加达市中心购物商场外发生连环爆炸，据报至少三人死亡。爆炸后还传出交火声。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_turkey_police_hq_bomb_blast" target="bbc-mirror">土耳其警察总部“遭汽车炸弹袭击”</a>
 </h2>
 <p>土耳其当地媒体说，土耳其东南部一个地区警察总部遭汽车炸弹袭击，造成至少5人死亡，36人受伤。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_us_chuck-hagel_syria" target="bbc-mirror">美前防长哈格尔：美国被自己的叙利亚政策绑住手脚</a>
-</h2>
-<p>美国前国防部长哈格尔周二（1月12日）在华盛顿表示，在解决叙利亚乱局时，美国不应该被“阿萨德必须下台”的想法绑住手脚。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_china_xinjiang_anti-extremism_statute" target="bbc-mirror">新疆将起草“反宗教极端主义”法规</a>
-</h2>
-<p>中国媒体引述新疆维吾尔自治区立法机关官员表示，将在2016年起草第一份针对宗教极端主义的法规。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
