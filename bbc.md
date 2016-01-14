@@ -111,7 +111,7 @@
 </h2>
 <p>台湾两政治人物邱毅与蔡正元，在台湾大选前再“爆料”指控民进党总统参选人蔡英文收受4.5亿台币政治献金，遭民进党提告。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160114_press_review" target="bbc-mirror">英媒：中国当局批捕著名维权律师</a>
 </h2>
