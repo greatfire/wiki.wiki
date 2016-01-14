@@ -57,7 +57,7 @@
 </h2>
 <p>美国彩票官员表示，至少有三人赢得美国强力球彩票，此次奖金高达16亿美元。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160114_eu_uk_disastrous" target="bbc-mirror">英保守党重臣：留在欧盟犹如“灭顶之灾”</a>
 </h2>
