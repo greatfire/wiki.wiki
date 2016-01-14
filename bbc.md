@@ -63,7 +63,7 @@
 </h2>
 <p>丹麦议会将辩论是否要没收避难者财产这项具有争议的移民草案。该建议受到联合国难民署和其他人权团体的谴责。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_china_taiwan_military" target="bbc-mirror">中国军方前高官：解放台湾时机正在成熟</a>
 </h2>
