@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160114_france_renault_raids" target="bbc-mirror">雷诺工厂遭搜查“未发现排放作假软件”</a>
+</h2>
+<p>法国环境部长罗雅尔表示，雷诺汽车柴油发动机被查出超过废气排放限制，但未发现这些车辆装有在检测时作假的软件。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_philippines_us_navy" target="bbc-mirror">菲律宾建议与美国一起在南海水域巡逻</a>
 </h2>
 <p>菲律宾国防部披露，菲律宾提出希望能与美国海军一起在有争议的南中国海巡逻。美国海军部长雷·麦伯斯拒绝对此发表评论。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>陈祎娟是2015年中国展开“天网”行动，曝光“百名红通人员”后，湖南省追回的第一人，也是中国第20个归案“百名红通人员”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160114_vid_jakarta_attacks_scene" target="bbc-mirror">BBC视频：雅加达连环爆炸现场</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160114_fooc_famous_faces_in_china" target="bbc-mirror">记者来鸿：中国象征—毛泽东还是肯德基？</a>
 </h2>
 <p>新中国的创始人毛泽东主席还是肯德基的创始人桑德斯上校？现在在中国，谁的面孔你想躲也躲不开？共产党最崇敬谁呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_china_house_hold_register_reform" target="bbc-mirror">中国允许8类“黑户”无条件上户  与计生脱钩</a>
-</h2>
-<p>根据新政，中国公民上户不再需要提供计划生育相关证明文件，只需提供《医学出生证明》和亲子鉴定证明等身份证明性的文件。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
