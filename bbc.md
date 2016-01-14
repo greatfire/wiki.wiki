@@ -33,7 +33,7 @@
 </h2>
 <p>台湾总统及立法院改选即将举行投票，执政的国民党被广泛预期将会双双落败，在台湾舆论上呈现一片该党将兵败如山倒的气氛。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_oscars_nomination" target="bbc-mirror">影片《神鬼猎人》获12项奥斯卡奖提名</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>刚刚闭幕的中国共产党第十八届中央纪律检查委员会第六次全体会议，发表公报称查处周、令消除政治隐患并强调继续反腐。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/01/160114_is_south_east_asia" target="bbc-mirror">新闻观察：东南亚面临的IS 威胁</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>台湾两政治人物邱毅与蔡正元，在台湾大选前再“爆料”指控民进党总统参选人蔡英文收受4.5亿台币政治献金，遭民进党提告。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160114_press_review" target="bbc-mirror">英媒：中国当局批捕著名维权律师</a>
 </h2>
