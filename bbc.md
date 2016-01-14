@@ -21,7 +21,25 @@
 </h2>
 <p>曾因在《哈里波特》中出演“斯内普”教授而走红大中华地区的英国演员艾伦·里克曼（Alan Rickman）周四去世，终年69岁。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_us_lottery" target="bbc-mirror">美国强力球彩票大奖至少三人中奖</a>
+</h2>
+<p>美国彩票官员表示，至少有三人赢得美国强力球彩票，此次奖金高达16亿美元。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160114_eu_uk_disastrous" target="bbc-mirror">英保守党重臣：留在欧盟犹如“灭顶之灾”</a>
+</h2>
+<p>英国保守党内阁大臣、下议院领袖克里斯·葛瑞林撰文称，英国如果继续以现有条件保持欧盟成员资格，将有灾难性后果。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160114_vd_moscow_snow" target="bbc-mirror">&quot;冷战&quot; ：看看莫斯科是如何应对暴风雪的</a>
+</h2>
+<p>本周俄罗斯中部，包括莫斯科，经历了暴风雪，一天内的降雪相当于一般一月间半个月的降雪。BBC在莫斯科的记者Steve Rosenberg在严寒中见证了当局如何应对大雪。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_china_politics_zhou_ling" target="bbc-mirror">“查处周永康令计划消除了党内重大政治隐患”</a>
 </h2>
@@ -105,7 +123,7 @@
 </h2>
 <p>中国著名艺术家艾未未说，乐高公司不再向订购大量积木的客人询问使用目的，是“言论自由的胜利”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_jakarta_blasts_explosions" target="bbc-mirror">印尼首都雅加达连环爆炸造成多人伤亡</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_jakarta_blasts_explosions" target="bbc-mirror">雅加达警察长：“伊斯兰国”策划了此次袭击</a>
 </h2>
 <p>与此同时，一个与“伊斯兰国”有联系的组织也宣称对此次事件负责。已经有五名袭击者在今天与警方的事件中丧生，两名平民死亡。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_jakarta_blasts_explosions" target="bbc-mirror">印尼首都雅加达市中心发生数次爆炸</a>
-</h2>
-<p>印尼首都雅加达市中心购物商场外发生数次爆炸，至少两人死亡。据报道爆炸后还传出交火声。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_jakarta_blasts_explosions" target="bbc-mirror">印尼首都雅加达市中心发生连环爆炸</a>
-</h2>
-<p>印尼首都雅加达市中心购物商场外发生连环爆炸，据报至少三人死亡。爆炸后还传出交火声。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_turkey_police_hq_bomb_blast" target="bbc-mirror">土耳其警察总部“遭汽车炸弹袭击”</a>
-</h2>
-<p>土耳其当地媒体说，土耳其东南部一个地区警察总部遭汽车炸弹袭击，造成至少5人死亡，36人受伤。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
