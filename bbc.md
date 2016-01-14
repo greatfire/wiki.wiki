@@ -51,7 +51,7 @@
 </h2>
 <p>此次台湾大选选民约1881万左右，其中“首投族”则约有129万人，比上届多了近10万人，可说是足以左右结果的关键族群。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160114_alan_rickman_dies" target="bbc-mirror">哈里波特“斯内普”教授去世 终年69岁</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>本周俄罗斯中部，包括莫斯科，经历了暴风雪，一天内的降雪相当于一般一月间半个月的降雪。BBC在莫斯科的记者Steve Rosenberg在严寒中见证了当局如何应对大雪。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_china_politics_zhou_ling" target="bbc-mirror">“查处周永康令计划消除了党内重大政治隐患”</a>
 </h2>
