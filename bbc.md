@@ -63,7 +63,7 @@
 </h2>
 <p>本周俄罗斯中部，包括莫斯科，经历了暴风雪，一天内的降雪相当于一般一月间半个月的降雪。BBC在莫斯科的记者Steve Rosenberg在严寒中见证了当局如何应对大雪。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_china_politics_zhou_ling" target="bbc-mirror">“查处周永康令计划消除了党内重大政治隐患”</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>报告显示，中国目前贫富差距日趋严重。近30年来，中国居民收入基尼系数从80年代初的0.3左右上升到现在的 0.45以上。大大超出0.4的警戒线。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160114_vid_taiwan_panel1_promo" target="bbc-mirror">预告：台湾大选开票直播</a>
 </h2>
