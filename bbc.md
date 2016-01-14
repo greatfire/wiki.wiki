@@ -21,13 +21,13 @@
 </h2>
 <p>一名患有癌症的美国小男孩告诉父亲希望在中国成名后，成千上万的中国网民把声援照片上传到网路上，令小男孩梦想成真。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_hkfa_fifa_fine" target="bbc-mirror">国际足联再次就“不当行为”处罚香港足总</a>
 </h2>
 <p>在国际足联（FIFA）公布的文件中，香港足总因“球迷嘘国歌”而被处以1万瑞士法郎罚款，这是香港足总在2018年世界杯预选赛中第二次被罚。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_taiwan_election_artists_politics" target="bbc-mirror">台湾大选：演艺圈的站台唱歌和投入政坛</a>
 </h2>
