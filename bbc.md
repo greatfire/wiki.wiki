@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_hkfa_fifa_fine" target="bbc-mirror">国际足联再次就“不当行为”处罚香港足总</a>
+</h2>
+<p>在国际足联（FIFA）公布的文件中，香港足总因“球迷嘘国歌”而被处以1万瑞士法郎罚款，这是香港足总在2018年世界杯预选赛中第二次被罚。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_taiwan_election_artists_politics" target="bbc-mirror">台湾大选：演艺圈的站台唱歌和投入政坛</a>
 </h2>
 <p>这次台湾2016年总统和立法委员选举，不少的艺人和电影圈的知名人物成为竞选者，更多的艺人则是为候选人站台、造势。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>土耳其当地媒体说，土耳其东南部一个地区警察总部遭汽车炸弹袭击，造成至少5人死亡，36人受伤。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_us_chuck-hagel_syria" target="bbc-mirror">美前防长哈格尔：美国被自己的叙利亚政策绑住手脚</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_china_taiwan_military" target="bbc-mirror">中国军方前高官：解放台湾时机正在成熟</a>
 </h2>
 <p>台湾大选在即，中国南京军区原副司令员王洪光撰文警告：蔡英文及其“台独”势力，不要心存侥幸，大陆不会咽下“台独”的苦果，不会与“台独”沟通。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_pop_cities" target="bbc-mirror">BBC数据揭秘：流行歌曲也有“姐妹城市”？</a>
-</h2>
-<p>你知道吗？天后碧昂斯在苏丹也是个众人皆知的偶像；来自巴西的词曲作者阿曼兰提（Rodrigo Amarante）在乌兹别克斯坦也有人追随。而当英国创作歌手李欧赛耶（Leo Sayer）在秘鲁也是位公众人物。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
