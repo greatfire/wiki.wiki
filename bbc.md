@@ -21,7 +21,7 @@
 </h2>
 <p>这次台湾2016年总统和立法委员选举，不少的艺人和电影圈的知名人物成为竞选者，更多的艺人则是为候选人站台、造势。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_china_aiweiwei_lego_response" target="bbc-mirror">艾未未：乐高决定是“言论自由的胜利”</a>
 </h2>
