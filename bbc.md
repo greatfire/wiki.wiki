@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/01/160114_tw_letter_election_kmt" target="bbc-mirror">台湾来鸿：国民党兵败如山倒？</a>
+</h2>
+<p>台湾总统及立法院改选即将举行投票，执政的国民党被广泛预期将会双双落败，在台湾舆论上呈现一片该党将兵败如山倒的气氛。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_japan_comfort_women" target="bbc-mirror">日本议员撤回称慰安妇是“妓女”发言</a>
 </h2>
 <p>日本自民党议员樱田义孝撤回在该党会议上称慰安妇是“作为一种职业的妓女”的发言，并向造成困扰的相关人士由衷道歉。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_2016twelection_shoutouzu" target="bbc-mirror">关键的百分之六：台湾大选中的首投族</a>
 </h2>
@@ -129,13 +135,7 @@
 </h2>
 <p>这次台湾2016年总统和立法委员选举，不少的艺人和电影圈的知名人物成为竞选者，更多的艺人则是为候选人站台、造势。</p>
 <p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_china_aiweiwei_lego_response" target="bbc-mirror">艾未未：乐高决定是“言论自由的胜利”</a>
-</h2>
-<p>中国著名艺术家艾未未说，乐高公司不再向订购大量积木的客人询问使用目的，是“言论自由的胜利”。</p>
-<p>
-	<small> ============== 1天前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
