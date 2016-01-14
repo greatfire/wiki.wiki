@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_us_chuck-hagel_syria" target="bbc-mirror">美前防长哈格尔：美国被自己的叙利亚政策绑住手脚</a>
+</h2>
+<p>美国前国防部长哈格尔周二（1月12日）在华盛顿表示，在解决叙利亚乱局时，美国不应该被“阿萨德必须下台”的想法绑住手脚。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160114_china_stock_market" target="bbc-mirror">中国股市继续震荡下行 国际油价跌至新低</a>
 </h2>
 <p>宏观经济数据显示中国经济不容乐观。中国海关总署周三发布数据称，2015年中国进出口总值同比下降7%，为2009年以来的首次负增长。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_us_iran_navy_released" target="bbc-mirror">伊朗宣布释放两艘美国船只和10名船员</a>
 </h2>
 <p>尽管美国与伊朗就核问题达成协议，但两国关系仍然紧张。去年12月，伊朗海军曾在霍尔木兹海峡美国战舰和其它商船正在航行的海域附近试射火箭。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160113_fooc_japan_curious_passion" target="bbc-mirror">记者来鸿：日本一怪—商业小说风头劲</a>
-</h2>
-<p>侦探魔幻？浪漫爱情？不对，日本人好像更爱看商业小说！有评论家认为，小说揭露商界内幕、工薪族忧患，比新闻更敢说真话。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
