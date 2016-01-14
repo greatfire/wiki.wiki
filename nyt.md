@@ -32,13 +32,13 @@
 </h2>
 <p>当地媒体称已有数人身亡，预计死亡人数将继续上升。印尼首都雅加达市中心发生一系列枪击及爆炸事件，当地媒体称目前已有数人遇难。相关文章:纽约时报中文网 国际纵览</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160114/c14chinaletter/" target="nyt-mirror">金色毛泽东像拆不掉的大饥荒记忆</a>
 </h2>
 <p>对贫穷的小村朱氏岗来说，关于毛泽东的记忆远超过雕像。在大跃进引发的饥荒中，“数不清”的人饿死了。但由于长期政治洗脑和“忆苦思甜”，许多民众仍将毛视为‘神“。                Didi Kirsten Tatlow                在河南省小双沟村，杨奶奶在家里的神龛上方保留着一幅毛泽东像，上面写着“富贵吉祥”。                                    Reuters                    村民表示，为了修建上周被拆除的毛泽东塑像，一些企业家花了近300万。                                 ...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160114/c14korea/" target="nyt-mirror">韩国要求北京积极约束朝鲜</a>
 </h2>
