@@ -87,7 +87,7 @@
 </h2>
 <p>台湾总统与立法院大选举行在即，在相距不远的香港，年青人都有什么看法？BBC中文网记者走访青年集中地。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_chen_yijuan" target="bbc-mirror">中国“百名红通”疑犯陈袆娟投案自首</a>
 </h2>

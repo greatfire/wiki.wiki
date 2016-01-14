@@ -53,7 +53,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HdvU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">告诉总理办不到 德国县长出奇招</a>
 </h2>
@@ -586,7 +586,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hcrq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾选举：总统/国会选举ABC</a>
 </h2>
