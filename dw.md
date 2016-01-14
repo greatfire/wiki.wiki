@@ -17,6 +17,38 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hcwn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：必须遵重波兰</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）本周三（1月13日）欧盟
+<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E5%AF%B9%E6%B3%A2%E5%85%B0%E5%90%AF%E5%8A%A8%E6%B3%95%E6%B2%BB%E5%9B%BD%E5%AE%B6%E8%B0%83%E6%9F%A5/a-18976520">对波兰启动的调查</a>
+程序分为多个阶段。初期阶段主要是交换信息，之后由欧盟委员会提出建议，对调查结果进行审核，最糟糕的结局是当事国被剥夺在欧盟参议院的表决权。</p>
+<p>
+然而，这必须由其它欧盟成员国领导人一致做出决定。只有天真的人才有可能相信，这一措施可以促使
+<a href="http://dw.com/zh/%E6%B3%A2%E5%85%B0%E5%AA%92%E4%BD%93%E6%B3%95%E6%94%B9%E9%9D%A9%E5%BC%95%E4%BA%89%E8%AE%AE-%E6%AC%A7%E7%9B%9F%E6%9C%AC%E6%9C%88%E5%BC%80%E4%BC%9A%E5%AE%A1%E8%AE%AE/a-18958284">华沙新保守党政府改变其方针</a>
+。特别是匈牙利总理欧尔班（Viktor Orbàn）已经向波兰人承诺将做其后盾。这是一个纯粹的象征性措施，可以说是一只纸老虎的吼声。因为这一措施肯定不会有效，但是在某些情况下可能会有些用处。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-18977629/18376317" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18376317_404,00.jpg" alt="Dudek Bartosz Kommentarbild App" title="本文作者杜德克（Bartosz Dudek）"></a>
+<p>本文作者杜德克（Bartosz Dudek）</p>
+</div>
+<p>然而，如果欧盟委员会不是仅仅采取威胁手段，而是同波兰开展对话只会有利无害。事情的解决在很大程度上取决于正确的语气。波兰人的情感必须受到尊重。所有波兰民众，不管他们是不是卡钦斯基兄弟的追随者，都不会容忍来自外国的威胁和指手画脚。特别是在布鲁塞尔的德国政治家必须认识到，批评波兰和批评以色列相类似，必须把握好分寸。对话-而不是过多的批评，才是正确的途径。</p>
+<p>
+因此，对华沙新保守党政府的改革必须进行谨慎和公正的审核。如果欧盟委员会提建议的话，也一定要同波兰政府协商后再公布。虽然同当时的卡钦斯基政府就里斯本条约举行的谈判就已经证明，
+<a href="http://dw.com/zh/%E8%AE%A9%E4%BA%BA%E5%A4%B4%E7%96%BC%E7%9A%84%E6%B3%A2%E5%85%B0%E4%BB%A5%E5%8F%8A%E8%BF%99%E7%A7%8D%E5%A4%B4%E7%96%BC%E7%9A%84%E8%83%8C%E5%90%8E/a-2618464">波兰人决心软磨硬泡</a>
+，以便为自己争取最有利的条款，但是仍然有争取与其达成妥协的可能。不过这对双方来说都是一项艰巨的任务-需要相互尊重和保持耐心。</p>
+<p>
+<b><i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></b></p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hcue?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">达沃斯收回邀请 朝鲜怒了</a>
 </h2>
 <p>
@@ -232,7 +264,7 @@ A：新总统将在5月20日就职；新国会则将在2月1日组成。</p>
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hcos?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“百名红通”第15号嫌犯从英国回国自首</a>
 </h2>
@@ -933,95 +965,6 @@ rechts
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HbMS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾选举：首投族年轻世代初尝政治</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）根据台湾中央选举委员会的统计，2016年大选中，年满20岁、初次投票的"首投族"人数高达129万，占总投票人数的6.8%（本次的总投票人数约为1878万），被视为足以左右选情的关键族群。德国之声记者走访多位年轻人，谈他们对选举的看法。</p>
-<p>
-<b>就学、就业、安家、下修投票年龄</b></p>
-<p>
-21岁的郑琇尹（女），来自台湾中部，辅仁大学中文系 4年级学生，虽是第一次有权投票，但已明确知道她的一票要投给谁。她关注的议题包括：学生就业、高失业率、低工资、无法学以致用、房价高、食品安全、环保以及实现社会公平正义等问题。因为关心时政，所以曾经参加2014年的太阳花运动。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18971532/18962822" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18962822_404,00.jpg" alt="Wang Pinqing" title="郑琇尹"></a>
-<p>郑琇尹</p>
-</div> <p>
-21岁的王品晴（男）来自南台湾屏东，目前就读于中正大学政治系4年级。在去年年底的"九合一选举"中，他已经投下人生的第一张重要选票。虽然并非名副其实的"首投族"，却是第一次在台湾总统大选中有投票权。身为学生的他首先关心的就是学校中发生的问题：比如校园安全、校园民主化不足、来自弱势家庭的学生在升学时遭遇比较不公平的对待等等。他同时也关注毕业后可能碰到的问题：如学用落差大、工资过低、创业不易等。王品晴认为国民党政府在过去的7、8年内，没有实际有效的解决这些问题，所以将希望寄托于民进党。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18971532/18962824" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18962824_404,00.jpg" alt="Zheng xiuyin " title="王品晴"></a>
-<p>王品晴</p>
-</div> <p>
-20岁的宋运川（男），台北人，目前就读于台北教育大学音乐系一年级，属于首投族，曾参与"太阳花"和"反课纲"的活动。他除了关注一般民生议题，还希望能将投票年龄下修到18岁，扩大年青人的参政权。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18971532/18962826" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18962826_404,00.jpg" alt="Song yunchuan " title=" 宋运川"></a>
-<p> 宋运川</p>
-</div> <p>
-<b>太阳花运动</b> <b>改变的契机</b></p>
-<p>
-27岁的黄守达（男）来自台中，台湾大学法律研究所毕业，目前担任民进党轻年发展部副主任。他认为年轻人最在乎的是就业问题，他指出，目前台湾产业陷入瓶颈，连带使得很多年轻人找不到理想的工作，专长技能不合；特别是工资过低，使得年轻人普遍感到焦虑和不满。而且台湾没有提供轻年人友善的创业环境，致使年轻人在创业过程，遭遇重重阻扰。此外，房价过高，年轻人买不起房子，甚至付不起房租，无法累积储蓄作为创业之用。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18971532/18962831" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18962831_404,00.jpg" alt="Huang Shouda" title="黄守达"></a>
-<p>黄守达</p>
-</div> <p>
-黄守达称，台湾的年轻人普遍对现况感到不满，觉得沮丧、受压抑。但去年发生的两个事件，让年轻一代看到改变的契机。黄守达说："2014年的太阳花学运，让年轻人体会到，他们的关心、他们的发声是可以改变其他人的想法和做法；无党籍的柯文哲在蓝营的大票仓台北市大获全胜，更鼓舞年轻人勇敢说出他们的想法"。他认为，年轻人基本上对国民党已经失去耐心和信心，</p>
-<p>
-<b>扩大国际参与</b></p>
-<p>
-新台湾国策智库副执行长林廷辉在接受德国之声采访时称，美国在台协会前处长马启思（ Christopher J. Marut）不久前在台湾清华大学演讲时，有台湾学生当着他的面要求美国更改其 "一个中国政策"，因为在"一个中国政策"下，台湾的国际参与空间严重受限。台湾年轻人自出生后就面临台湾在国际空间受打压的窘境，所以林廷辉对"太阳花运动"的出现不感到惊讶，他指出，台湾年青人也需要其他的出口。</p>
-<p>
-林廷辉称，北京其实已意识到这个问题的严重性，只是还没有提出更妥切的方案来解决问题；如果这个问题不解决，两岸关系会持续恶化，台湾人对大陆的嫌弃恶感会增加，反中的情绪将继续累积升高。</p>
-<p>
-<b>不是"绵羊"也不是"草莓"</b> </p>
-<p>
-黄守达并不同意目前网络上热烈讨论，有关"台湾年轻人像羊，中国年轻人像狼"的说法。 他称，台湾年轻人也非常有冲劲、有创意、有理想，也肯吃苦耐劳，这种说法太"以偏概全"。大陆地方大，各地的年轻人想法各异，不见得每一个中国青年都有像狼一样的表现。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18971532/18962844" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18962844_404,00.jpg" alt="Li Yunping" title="李筠平"></a>
-<p>李筠平</p>
-</div>
-<p>25岁的李筠平（女）来自新北市，台湾大学新闻系毕业，作为女性她同时也关注未来生小孩之后，可能遇到养不起小孩或小孩托养等问题。工资低、工时长，也都是问题。李筠平举例说，有朋友在新竹工业园区工作，每天几乎工作12小时，但是工资仍然很低，可能只有3万台币出头，付出和报酬完全不成比例。她不排除到大陆工作，身边也至少有9到10个朋友正在大陆工作，看到他们的成长，李筠平也为他们感到高兴。李筠平不知道这些朋友在大陆的工资，但知道，这些人多半想通过大陆走到国际，登上世界舞台。</p>
-<p>
-李筠平不认同台湾年青人是"草莓族"，她觉得是大环境不理想的结果，他们缺乏的是机会。一般的年轻人还是很有主见、很积极、很努力地在不友善的环境下摸索前进，所谓"草莓族"是社会的偏见和误解。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18971532/18962847" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18962847_404,00.jpg" alt="Prof. Yeh-Lih Wang" title="王业立"></a>
-<p>王业立</p>
-</div>
-<p><b>学者："首投族"将影响立委选举结果</b></p>
-<p>
-台湾大学政治系教授王业立对德国之声表示，自从反服贸抗争之后，年轻人政治参与度提高，甚至有不少年轻人投入基层选举、当选里长，年轻人的高投票率对2014年底的九合一选举结果产生重大影响。</p>
-<p>
-王业立表示，首投族人数不算多，可能无法撼动总统大选基本盘，但是在选情激烈的立委选区，将扮演关键角色。王业立称，"今年的投票率预估会比过去低，如果这群首投族的投票率能够提高，在许多五五波选区，对许多候选人仍会造成关键性影响。"</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
