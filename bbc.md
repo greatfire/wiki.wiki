@@ -27,13 +27,13 @@
 </h2>
 <p>印尼首都雅加达市中心购物商场外发生数次爆炸，至少两人死亡。据报道爆炸后还传出交火声。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_jakarta_blasts_explosions" target="bbc-mirror">印尼首都雅加达市中心发生连环爆炸</a>
 </h2>
 <p>印尼首都雅加达市中心购物商场外发生连环爆炸，据报至少三人死亡。爆炸后还传出交火声。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_turkey_police_hq_bomb_blast" target="bbc-mirror">土耳其警察总部“遭汽车炸弹袭击”</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>欧盟将在今年下半年就中国的“市场经济地位”做出决定，这个问题对国际贸易和欧盟经济非常重要，必须从所有重要角度加以考虑。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_russia_budget" target="bbc-mirror">俄总理：石油价格下滑迫使俄调整预算</a>
 </h2>
