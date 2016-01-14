@@ -47,6 +47,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_china_xinjiang_anti-extremism_statute" target="bbc-mirror">新疆将起草“反宗教极端主义”法规</a>
+</h2>
+<p>中国媒体引述新疆维吾尔自治区立法机关官员表示，将在2016年起草第一份针对宗教极端主义的法规。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160114_china_stock_market" target="bbc-mirror">中国股市继续震荡下行 国际油价跌至新低</a>
 </h2>
 <p>宏观经济数据显示中国经济不容乐观。中国海关总署周三发布数据称，2015年中国进出口总值同比下降7%，为2009年以来的首次负增长。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>欧盟将在今年下半年就中国的“市场经济地位”做出决定，这个问题对国际贸易和欧盟经济非常重要，必须从所有重要角度加以考虑。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_russia_budget" target="bbc-mirror">俄总理：石油价格下滑迫使俄调整预算</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160113_press_review" target="bbc-mirror">英媒：中国爱情旅馆显示了性爱观念转变</a>
 </h2>
 <p>《卫报》报道说，中国爱情旅馆显示了中国对性爱观念的转变。报道说，商人从性态度转变中看到了商机，向客户提供钟点客房。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_taiwan_election_immirgration" target="bbc-mirror">沉默的百万票：台湾大选中的移民政策</a>
-</h2>
-<p>台湾社会里的新移民，在选举中上看有百万票的影响力，但他们的身影，却很难在这次选举中被看见。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
