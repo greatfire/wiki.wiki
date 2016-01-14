@@ -57,7 +57,7 @@
 </h2>
 <p>根据新政，中国公民上户不再需要提供计划生育相关证明文件，只需提供《医学出生证明》和亲子鉴定证明等身份证明性的文件。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_us_china_cancer_boy_wish" target="bbc-mirror">美患癌小男孩愿望在中国成名　打动无数网民</a>
 </h2>
