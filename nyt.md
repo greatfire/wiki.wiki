@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160114/c14llc/" target="nyt-mirror">反洗钱，美国买豪宅将禁止匿名</a>
+</h2>
+<p>《纽约时报》关于空壳公司在美国购买高端地产的报道引发了当局对非法资金流入楼市的关注。美国政府将采取新措施。在曼哈顿，300万美元以上的交易需上报买主身份。                Edward Caruso for The New York Times                《纽约时报》对时代华纳中心共管公寓进行调查后发现，过去十年里一些隐藏身份的业主，受到过政府的调查。                由于担心非法资金流入豪宅市场，美国财政部(Treasury Department)在周三表示，该机构将开始确认并追踪高端房产的秘密买家。这项举措将先从美国两个主要的全球财富聚集地开...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160114/c14jazeera/" target="nyt-mirror">水土不服，半岛电视台将关闭美国频道</a>
 </h2>
 <p>这家中东媒体在美国的分支2013年开播时豪言，要做深刻报道，抛弃美国电视的不良风气，但收视率一直不佳。CEO日前称，其运营模式已无法应对美国传媒市场的经济挑战。                Suzanne DeChillo/The New York Times                在以5亿美元收购戈尔创立的Current有线电视台后，半岛电视台美国频道于2013年8月正式开播。                2013年，半岛电视台美国频道(Al Jazeera America) 在万众期待中开播，当时承诺以冷静严肃的态度播报美国新闻。如今，这一频道却将于今年4月底停播。该决议是在本...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160113/c13ships/" target="nyt-mirror">伊朗扣留两艘美军军舰及多名船员</a>
 </h2>
 <p>美军两艘军舰在波斯湾海域被伊朗当局扣押，伊朗媒体指美军“窥探”其水域。美国称经过交涉伊朗已同意尽快释放船员。近期双方在波斯湾已发生数起事件。                Zane Ecklun/Agence France-Presse — Getty Images                一艘与周二伊朗在波斯湾扣押的船只相同类型的舰艇。船员预计将很快被送回。                华盛顿——本周二，美国海军两艘小型舰艇与指挥官失去了联系之后，船员被伊朗当局接走，五角大楼官员说，伊朗已同意尽快交还船员。一位官员说，在其中一艘船出现机械问题之后，两船似乎漂入了伊朗领海。国防部官员说...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160113/t13dogs/" target="nyt-mirror">纽约地铁的另类乘客：你愿意与狗狗同车吗</a>
-</h2>
-<p>虽然未经授权携带宠物坐地铁可能会被罚款，但小至约克夏，大如松狮，越来越多的狗狗出现在纽约地铁。喜欢宠物的乘客报以微笑和问候，但也有人觉得因为被骚扰而恼火。                Nicole Bengiveno/The New York Times                上个月，凡妮莎·基施勒带着宠物狗米莉，在曼哈顿西四街站。基施勒让米莉走进地铁站，之后把它装进了大袋子里。                                    Nicole Bengiveno/The New York Times                    11月，遛狗者阿马鲁·奥佐...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
