@@ -123,7 +123,7 @@
 </h2>
 <p>新中国的创始人毛泽东主席还是肯德基的创始人桑德斯上校？现在在中国，谁的面孔你想躲也躲不开？共产党最崇敬谁呢？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_china_house_hold_register_reform" target="bbc-mirror">中国允许8类“黑户”无条件上户  与计生脱钩</a>
 </h2>
