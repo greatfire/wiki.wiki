@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_china_aiweiwei_lego_response" target="bbc-mirror">艾未未：乐高决定是“言论自由的胜利”</a>
+</h2>
+<p>中国著名艺术家艾未未说，乐高公司不再向订购大量积木的客人询问使用目的，是“言论自由的胜利”。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_jakarta_blasts_explosions" target="bbc-mirror">印尼首都雅加达市中心发生数次爆炸</a>
 </h2>
 <p>印尼首都雅加达市中心购物商场外发生数次爆炸，至少两人死亡。据报道爆炸后还传出交火声。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_turkey_police_hq_bomb_blast" target="bbc-mirror">土耳其警察总部“遭汽车炸弹袭击”</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>欧盟官员说，欧盟委员会高层下达内部指示，禁止欧盟委员会经济专家讨论如果英国退出欧盟将会产生什么影响这个问题。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160113_philippines_china_sea" target="bbc-mirror">中国在南海试飞后菲律宾未立即提抗议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160113_backgrounder_us_iran" target="bbc-mirror">新闻背景：错综复杂的美伊矛盾</a>
 </h2>
 <p>美国与伊朗两国矛盾最早可以追溯到1953年，在美、英情报机构策划下，伊朗民选的摩萨台首相在政变中被推翻。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160113_sperm_donor_800_claim" target="bbc-mirror">英一名捐精者称自己是800儿童的生父</a>
-</h2>
-<p>英国一位男子称自己的精子现在大约已经孕育了800个孩子。 他说自己的孩子遍天下，从欧洲的西班牙到亚洲的台湾。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
