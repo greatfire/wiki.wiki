@@ -17,6 +17,54 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hcnt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印尼首都惨遭连环爆炸袭击</a>
+</h2>
+<p>
+<div>
+（德国之声中文网）恐怖组织“伊斯兰国”（IS）已经宣称为此次袭击事件负责。隶属极端武装分子的宣传机构通过互联网声称，“伊斯兰国”的武装分子向外国公民和安全力量发动了袭击。到目前为止，这一消息尚未能得到独立方的证实。印尼警方的一位发言人解释说，此次袭击的方式和11月份巴黎恐爆袭击基本相同，当时有130人在袭击中丧生。警方自称，在和袭击者举行了数个小时的交火后，基本控制了首都雅加达的安全局势。印尼的安全事务部长卢胡特(Luhut Binsar Panjaitan)向记者表示，目前共有7人在其中丧生，包括5名极端分子。其他的平民中包括一名外籍人士。</div>
+<div>
+此外据德国外交部的消息，袭击的伤者中包括一名德国人。外交部建议游客目前应该避免进入雅加达市中心地区。据称警方目前已经逮捕了4名嫌犯。</div>
+<div>
+1月14日当地时间上午十点半。印尼首都雅加达市中心地区发生多起爆炸。一位亲眼目睹了案发过程的银行保安人员声称，他一共看见了五名袭击者。其中三人走进了星巴克咖啡厅，并引爆随身携带的炸弹。另外两人手持手榴弹，冲进了购物中心的一处警察岗哨。双方交火后，袭击者仓皇而逃。</div>
+<div>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18977077/18977001" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18977001_401,00.jpg" alt="Indonesien Bombenanschläge in Jakarta" title="雅加达安全力量在多处与袭击者交火"></a>
+<p>雅加达安全力量在多处与袭击者交火</p>
+</div>
+</div>
+<div>
+6颗炸弹 14名袭击者</div>
+<div>
+警方发出警告称，还有炸弹可能爆炸。多名狙击手已经部署就位。当地媒体报道称，有多人在袭击事件中受伤。据目前掌握的消息，共有6颗炸弹在雅加达爆炸。名为"Metro TV"的当地电视媒体报道称，一共有14名武装分子参与了此次袭击活动。</div>
+<div>
+爆炸案事发地点附近的购物中心里有一处规模很大的旅游纪念品销售部。对面是联合国办公地点所在地。联合国已经要求自己的工作人员不得离开办公室。此外，购物中心的附近有多个国际型酒店。距离德国驻当地大使馆也只有大约有一公里的路程。</div>
+<div>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18977077/18977002" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18977002_401,00.jpg" alt="Indonesien Bombenanschläge in Jakarta" title="印尼首都雅加达的安全力量"></a>
+<p>印尼首都雅加达的安全力量</p>
+</div>
+</div>
+<div>
+"圣战"武装力量"伊斯兰国"（IS）不久前曾发出威胁称，已经把印尼这个世界上从数量上来说拥有最多穆斯林信徒的国家视为袭击目标。印尼政府随后提高了安保级别。总统维多多在电视讲话中表示，面对这种恐怖主义，印尼不会听之任之。</div>
+<div>
+在2000至2009年期间，印尼已经经历了多次严重的炸弹袭击事件。仅在2002年度假胜地巴厘岛的自杀式袭击事件中，就有202人丧生。从那以后，印尼政府加大了打击极端分子的力度。</div>
+<div>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em>
+</div>
+</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HcvY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：“嗨，山巅的姑娘”</a>
 </h2>
 <p>
@@ -121,7 +169,7 @@ rechts
 <b><i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></b></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hcwn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：必须遵重波兰</a>
 </h2>
@@ -893,48 +941,6 @@ rechts
 联合国紧急救助协调员奥布莱恩（Stephen O'Brien）表示，为了帮助叙利亚2250万难民，需要投入77.3亿美元资金。他说："叙利亚人民从未像现在这样需要我们的帮助！"内战导致1350万人在叙利亚境内逃亡，另有470万叙利亚人逃到邻国或者欧洲。由于叙利亚邻国难民收容营的状况不断恶化，许多难民选择继续逃往欧洲。</p>
 <p>
 <br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HcJn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">陆客访台亲历民主选举</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）大陆将台湾选举视为敏感政治议题，尤其担心海峡对岸的民主选举会让大陆民众思考为什么北京不允许这样的自由选举。</p>
-<p>
-去年10月，国台办发言人已表示，鉴于台湾处于"特殊敏感的时期，社会气氛高度政治化"，"从以往的情况看，这些情况对大陆游客赴台旅游的意愿都会有不同程度的影响"。但他并未表示北京是否劝阻民众赴台旅游。</p>
-<p>
-而得以抵达台湾旅行的游客对民主选举十分好奇。一位30岁的北京男性对路透社表示："我很希望看看选举，因为我们那边没有。机会难得。"他期待参加投票前一晚热闹的选战集会。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18975211/18969041" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18969041_401,00.jpg" alt="Eric Chu Taiwan Kampagne Taipei " title="国民党候选人朱立伦"></a>
-<p>国民党候选人朱立伦</p>
-</div> <p>
-本周六，台湾将举行总统选举，外界普遍预计国民党将败于民进党。民进党主席蔡英文或将成为台湾、乃至华语世界首位女总统。</p>
-<p>
-一位大陆游客王先生表示自己是中共党员。在八天的旅行中，看到大街上的选举海报和宣传卡车之后，他说，台湾的言论自由令他印象深刻。"在中国，民主只是口头上的。在台湾，是实践中的。我很嫉妒。"</p>
-<p>
-有18个政党和530名候选人竞选立法院的113个议席。多个新闻频道直播选战盛况。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18975211/18969043" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18969043_401,00.jpg" alt="Tsai Ing-wen Taiwan Kampagne Wahlen " title="民进党候选人蔡英文"></a>
-<p>民进党候选人蔡英文</p>
-</div> <p>
-一位21岁的杨姓大陆游客说："看一位女性领导人当选很酷。她的风格很清新。"</p>
-<p>
-但也有大陆游客不以为然。来自江苏的一位中年男子说："台湾是中国的一部分。他们只应该支持共产党。"他指着选举海报和车队说："这纯属浪费金钱。"</p>
-<p>
-一位大陆游客韩女士看着孙中山像前的卫士换岗仪式说："中国太专制，台湾太自由。要是两边能平衡一下就好了。"</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
