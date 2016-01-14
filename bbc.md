@@ -23,11 +23,17 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_oscars_nomination" target="bbc-mirror">影片《神鬼猎人》获12项奥斯卡奖提名</a>
+</h2>
+<p>电影《神鬼猎人》成为今年获得最多奥斯卡奖提名的影片。紧随其后的是影片《疯狂的麦克斯：狂暴之路》获10项提名。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_japan_comfort_women" target="bbc-mirror">日本议员撤回称慰安妇是“妓女”发言</a>
 </h2>
 <p>日本自民党议员樱田义孝撤回在该党会议上称慰安妇是“作为一种职业的妓女”的发言，并向造成困扰的相关人士由衷道歉。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_2016twelection_shoutouzu" target="bbc-mirror">关键的百分之六：台湾大选中的首投族</a>
 </h2>
@@ -107,6 +113,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160114_vid_taiwan_panel1_promo" target="bbc-mirror">预告：台湾大选开票直播</a>
+</h2>
+<p>BBC中文网主编李文与专家分析台湾大选结果，敬请留意1月16日台北时间晚上七时（格林尼治标准时间1100）在这里的直播。</p>
+<p>
+	<small> ============== 10小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160114_fooc_famous_faces_in_china" target="bbc-mirror">记者来鸿：中国象征—毛泽东还是肯德基？</a>
 </h2>
 <p>新中国的创始人毛泽东主席还是肯德基的创始人桑德斯上校？现在在中国，谁的面孔你想躲也躲不开？共产党最崇敬谁呢？</p>
@@ -124,18 +136,6 @@
 <p>一名患有癌症的美国小男孩告诉父亲希望在中国成名后，成千上万的中国网民把声援照片上传到网路上，令小男孩梦想成真。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_hkfa_fifa_fine" target="bbc-mirror">国际足联再次就“不当行为”处罚香港足总</a>
-</h2>
-<p>在国际足联（FIFA）公布的文件中，香港足总因“球迷嘘国歌”而被处以1万瑞士法郎罚款，这是香港足总在2018年世界杯预选赛中第二次被罚。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_taiwan_election_artists_politics" target="bbc-mirror">台湾大选：演艺圈的站台唱歌和投入政坛</a>
-</h2>
-<p>这次台湾2016年总统和立法委员选举，不少的艺人和电影圈的知名人物成为竞选者，更多的艺人则是为候选人站台、造势。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
