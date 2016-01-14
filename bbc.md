@@ -69,7 +69,7 @@
 </h2>
 <p>陈祎娟是2015年中国展开“天网”行动，曝光“百名红通人员”后，湖南省追回的第一人，也是中国第20个归案“百名红通人员”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160114_vid_jakarta_attacks_scene" target="bbc-mirror">BBC视频：雅加达连环爆炸现场</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>一名患有癌症的美国小男孩告诉父亲希望在中国成名后，成千上万的中国网民把声援照片上传到网路上，令小男孩梦想成真。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_hkfa_fifa_fine" target="bbc-mirror">国际足联再次就“不当行为”处罚香港足总</a>
 </h2>
