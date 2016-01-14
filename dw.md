@@ -17,6 +17,90 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hdiv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">令白宫头疼的台湾选举</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在总统任期的最后一年中，奥巴马显然还有很多棘手议题需要面对，但是他最不想看到的，也许就是台海两岸关系可能出现的危机。</p>
+<p>
+路透社评论称，在台北和北京之间的关系连续数年升温并得到华盛顿的欢迎之后，台湾可能面临又一次政权更迭，倾向于台湾独立的民进党候选人蔡英文在周六将要举行的选举中看起来已经是胜券在握。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18980613/18955733" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18955733_404,00.jpg" alt="Taiwan Präsidentschaftswahlen Tsai Ing-wen" title="蔡英文的支持者"></a>
+<p>蔡英文的支持者</p>
+</div>
+<p>尽管蔡英文已经表示，即使当选也不会对中国大陆采取挑衅政策，但是华盛顿仍然对于两岸关系发生恶化的风险感到担忧，尤其是在当下，美国正试图平息中国日益增长的军事实力和在亚洲地区主权纷争中越来越咄咄逼人的姿态所引发的紧张局势。</p>
+<p>
+周三，奥巴马的国家安全副顾问罗德斯（Ben Rhodes）呼吁台湾和中国大陆避免局势进一步紧张化。美方表示，在台湾选举的问题上不会选边站，无论哪一方获胜，都希望台海问题能够得到和平的解决。</p>
+<p>
+"我们希望看到的是冷静与对话"，罗德斯补充道，华盛顿将会一如既往地支持双方之间的对话。他还说："一旦选举结果和选后局势明朗化之后，我们将会进行认真的考虑，选择一条最好的途径来促进对话。"</p>
+<p>
+在此之前，美国海军作战部长理查森上将（John Richardson）也表示，民进党赢得选举可能会导致两岸关系更为紧张。</p>
+<p>
+尽管蔡英文所领导的民进党传统上一直是支持台湾正式独立，并且坚信台湾的前途只有台湾民众可以决定，但是在近期涉及到对中国关系的讨论中，她的表态已经明显谨慎了许多。</p>
+<p>
+蔡英文在2012年台湾大选之前访美的时候还不是这样。当时奥巴马政府就感到十分担忧，因为一位美国高官明确表达了对于她是否有意愿和能力与中国维持稳定关系的怀疑。</p>
+<p>
+<b>"可靠的伙伴"</b></p>
+<p>
+2015年6月，蔡英文对美国再次进行了为期12天的访问，花费了很大的努力去打消华盛顿对她的疑虑，并且强调自己支持"维持现状"的立场，称自己将是美国在执行"以和平为目的的积极外交议事日程"的道路上一个"可靠的伙伴"。</p>
+<p>
+美国虽然支持"一个中国"立场，与台湾并无外交关系，但是却在《对台湾关系法》（Taiwan Relations Act）中明确规定，必须保证台湾具备在冲突情况下的自卫能力。在去年9月与中国国家主席习近平会晤的时候，奥巴马重申了这一立场。</p>
+<p>
+上周五，蔡英文表示，民进党主张实行"积极外交"政策，将会寻求与其它国家加强合作。但是她强调，台湾的外交不会依赖于北京方面的善意，否则就会失去其"自主性"。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18980613/18894057" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18894057_404,00.jpg" alt="USA Präsident Barack Obama zur Schießerei in San Bernardino" title="奥巴马面对的棘手问题已经足够多"></a>
+<p>奥巴马面对的棘手问题已经足够多</p>
+</div>
+<p>华盛顿智库"新美国安全中心"（Center for a New American Security）的克罗宁（Patrick Cronin）表示，民进党可能赢得选举的前景已经使得台湾问题重新被列入美国"重大外交议题"之中，而奥巴马如今已经被从中东到乌克兰再到朝鲜等各种地区危机搞得焦头烂额。</p>
+<p>
+克罗宁表示，民进党可能将出任国家安全顾问的吴钊燮将在下周访问华盛顿，届时如果蔡英文已经赢得了选举，那么这将是民进党在外交上首先交出的一份作业。他预计吴将会采取谨慎的态度，同时中国大陆方面应该也会对民进党政府暂时采取观望态度。</p>
+<p>
+另一智库战略与国际研究中心（Center for Strategic and International Studies）的格拉瑟（Bonnie Glaser）表示，华盛顿将会在为台海两岸双方寻求共识方面发挥重要作用，就像在民进党本世纪初第一次执政期间那样。</p>
+<p>
+但是她认为在美国大选年的背景之下，奥巴马政府如若对蔡英文表现出强硬的态度，恐怕会承受来自对华强硬派的巨大压力。虽然她并不认为民进党胜选将会在台湾引发"热战"，这也绝对不会是一次简单的权力交接，想要让一切维持在过去八年里的状态也是不可能的。</p>
+<p>
+<b>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</b></p>
+</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HdjF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其再遭袭  库尔德区警部被炸毁</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据亲政府的《沙巴日报》（Daily Sabah）报道，袭击者首先在齐纳尔（Cinar）市警察总部门前引爆一枚汽车炸弹，随后向安全力量开火。</p>
+<p>
+媒体报道称，警部旁边的警察及其家人的住宅楼也受到袭击。爆炸导致五层楼高的警部大楼严重损毁。《沙巴日报》报道称，袭击事件发生后，该地区获得警察和军队增援。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18980633/18977243" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18977243_401,00.jpg" alt="Türkei Autobombenanschlag auf eine Polizeiwache in Diyarbakir" title="袭击事件发生后，警察在巡逻"></a>
+<p>袭击事件发生后，警察在巡逻</p>
+</div> <p>
+<b>土耳其政府指责库尔德工人党为此负责</b></p>
+<p>
+土耳其总理达武特奥卢谴责袭击事件，并表示土耳其将坚持打击任何形式的恐怖主义。他也证实迪亚巴克尔省政府提供的数字，袭击事件造成6人死亡，39人受伤。据未经证实的媒体报道，遇难者除警察外，还有女性及儿童。</p>
+<p>
+土耳其官方指责被禁止的库尔德工人党实施了此次袭击事件。迄今为止，尚无团体宣称对此负责。</p>
+<p>
+安卡拉政府与库尔德工人党数十年的冲突于去年夏天再度激化，和平进程陷入停滞。军方在该国东南部库尔德人区域实施强力打击。库尔德工人党在欧美均被视为恐怖组织，其目标是为库尔德人自治而战。据估计，有超过4万余人在冲突中丧生。</p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hdh8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国民间“联防队”广泛兴起</a>
 </h2>
 <p>
@@ -241,7 +325,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hcwn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：必须尊重波兰</a>
 </h2>
@@ -273,7 +357,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hcue?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">达沃斯收回邀请 朝鲜怒了</a>
 </h2>
@@ -850,116 +934,6 @@ rechts
 据路透社报道，过去几年中国已经拘捕了多名外籍人士，其中有人被指控试图获取被认为是敏感的信息。去年，两名日本人被指控涉嫌间谍行为被捕，2014年一对加拿大夫妇在中朝边界因涉嫌"窃取国家机密"被拘捕。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HcJl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两艘被伊朗扣押的美军舰船已获释</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据法新社报道，在扣押两艘美军巡逻艇之后，伊朗革命卫队已经释放了两艘船只上的十名海军士兵。根据德黑兰方面周三发布的声明，调查结果显示，相关船只进入伊朗领海属“无心之失”。</p>
-<p>
-伊朗国家电视台援引该声明报道：“已经确认美国海军士兵并非故意进入伊朗领海。在他们做出道歉之后，我们已经送他们进入波斯湾的国际海域。”</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BC%8A%E6%9C%97%E8%87%AA%E7%88%86%E5%9C%B0%E4%B8%8B%E5%AF%BC%E5%BC%B9%E8%AE%BE%E6%96%BD/a-18963207" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伊朗自爆地下导弹设施 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>正值伊朗与沙特阿拉伯关系交恶之时，德黑兰方面曝光了一个地下导弹基地的画面。就在几个月之前，德黑兰曾试射了一枚弹道导弹，引起了美国不满。 (06.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BC%8A%E6%9C%97%E5%9C%A8%E7%BE%8E%E5%9B%BD%E8%88%AA%E6%AF%8D%E9%99%84%E8%BF%91%E8%AF%95%E5%B0%84%E7%81%AB%E7%AE%AD%E5%BC%B9/a-18951262" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伊朗在美国航母附近试射火箭弹</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>华盛顿和德黑兰之间再起风波：美国军方称，伊朗在包括美国“杜鲁门”号航母在内的3艘西方战舰附近进行了一次火箭弹试射。
-(30.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B2%99%E7%89%B9%E4%BC%8A%E6%9C%97%E7%9B%B8%E4%BA%89-%E7%9F%B3%E6%B2%B9%E4%BB%B7%E6%A0%BC%E4%B8%8A%E6%B6%A8/a-18957717" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">沙特伊朗相争 石油价格上涨</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>因为一名什叶派神职人员被处死，利雅得和德黑兰之间爆发外交冲突，并导致石油价格出现反弹。但专家认为，有鉴于全球供过于求的现状，石油价格仍将维持在低位。 (04.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AA%92%E4%BD%93%E5%8D%8E%E7%9B%9B%E9%A1%BF%E8%AE%A1%E5%88%92%E5%AF%B9%E5%BE%B7%E9%BB%91%E5%85%B0%E5%AE%9E%E6%96%BD%E6%96%B0%E5%88%B6%E8%A3%81/a-18953394" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">媒体：华盛顿计划对德黑兰实施新制裁</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据美国有线电视新闻网CNN等媒体报道，与伊朗达成历史性核协议以来，美国首次准备对这个伊斯兰共和国实施新制裁。对此消息，德黑兰做出强硬回应。 (31.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>随后该电视台还公布了这些被扣押士兵的照片，他们当中有九名男性和一名女性。在此之前，伊朗革命卫队海军指挥官法达维（Ali Fadawi）刚刚表示，给美军士兵放行应该不会需要太长时间：“该事件目前正在外交层面进行交涉，我们现在正等待相关决定的做出。”</p>
-<p>
-法达维指出，伊朗已经做出结论，“这次事件并非出于敌对或者间谍意图”，相关船只进入伊朗主权领海是因为“导航系统失灵”。</p>
-<p>
-据白宫方面称，两艘小型美国海军军舰周二在从科威特驶往巴林的途中失联。伊朗革命卫队证实扣押了两艘美军船只，并表示希望美国就侵犯伊朗领海主权作出道歉。伊朗当局还透露，被扣押的两艘美国军舰上的人员接受了询问，状态良好。</p>
-<p>
-<strong>机械失灵惹的祸</strong></p>
-<p>
-对于这两艘军舰是否真的进入的伊朗领海海域，美方的回答是："看起来的确如此。"<br>
-一位美国军方发言人说，这两艘小型巡逻艇中的一艘显然出现过机械故障。伊朗革命卫队证实，这两艘巡逻艇被带到了附近的法尔斯岛（Farsi）。</p>
-<p>
-这座小岛位于波斯湾当中，与伊朗和沙特本土距离相当。由于这座小岛的存在，伊朗的领海范围可以深入到波斯湾的纵深处，而那里是世界最重要的航行通道之一。<br><em> <br>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HcND?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊斯坦布尔恐袭：数十名嫌犯被捕 “IS”撇清责任</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）土耳其官媒阿纳多卢通讯社报道称，反恐小组周三（1月13日）在海滨城市安塔利亚和伊兹密尔地区进行了突袭行动。报道称，三名嫌犯与冲突地区的"伊斯兰国"武装分子有联络，并向其提供了物流支持。警方在搜查时也缴获了文件和CD等物证。</p>
-<p>
-莫斯科曾表示，有数千名俄罗斯人离境、前往叙利亚加入"伊斯兰国"。</p>
-<p>
-<b>更多嫌犯被捕</b></p>
-<p>
-土耳其官媒周三报道称，安保力量在全国上下共逮捕了68名嫌犯。在安卡拉，当局拘留了16人，据称这些人计划对这座土耳其首都发动袭击。在靠近叙利亚的土耳其城市尚勒乌尔法，也有21人因为被指计划袭击而被关押。</p>
-<p>
-
-<a href="http://dw.com/zh/%E4%BC%8A%E6%96%AF%E5%9D%A6%E5%B8%83%E5%B0%94%E6%81%90%E8%A2%AD-%E8%87%B3%E5%B0%918%E5%90%8D%E5%BE%B7%E5%9B%BD%E4%BA%BA%E4%B8%A7%E5%91%BD/a-18974407">周二，伊斯坦布尔发生了恐怖袭击</a>
-。一名自杀式炸弹袭击者在每日有大量游客造访的苏丹艾哈迈德(Sultanahmet)广场引爆炸弹。该广场周边有圣索非亚大教堂、蓝色清真寺等伊斯坦布尔重要旅游景点。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18975423/18975401" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18975401_404,00.jpg" alt="Türkei De Maiziere und Efkan Ala PK zum gestrigen Anschlag in Istanbul" title="德国内政部长德迈齐埃周三赶到土耳其，对情况进行评估处理"></a>
-<p>德国内政部长德迈齐埃周三赶到土耳其，对情况进行评估处理</p>
-</div> <p>
-袭击造成10人丧生，其中8人是德国游客。另外数人受伤。德国内政部长德迈齐埃（Thomas de Maiziere ）周三赶到土耳其，对情况进行评估处理。</p>
-<p>
-这位德国内政部长在伊斯坦布尔发表声明称，根据目前的调查情况来看，没有迹象显示这次袭击是“专门针对德国人”而发动的。</p>
-<p>
-<b>曾对袭击风险提出警告</b></p>
-<p>
-土耳其《自由报》周三报道称，该国情报部门在过去几周曾经提醒安保力量，可能有针对外国游客的袭击。</p>
-<p>
-在去年，土耳其曾经发生两次由"伊斯兰国"发动的大规模袭击：一次发生在靠近叙利亚边境的苏鲁奇，另一次发生在首都安卡拉的集会上。这两次袭击造成近100人丧生。</p>
-<p>
-截至目前，没有任何一方表示对周二伊斯坦布尔的袭击案负责。不久前在伊拉克、叙利亚、埃及、利比亚、沙特和科威特发动袭击的"伊斯兰国"发明声明，称并非自己所为。</p>
-<p>
-在去年被批评没有尽力遏制恐怖分子后，安卡拉开始加大打击"伊斯兰国"的力度，对其据点进行空袭。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
