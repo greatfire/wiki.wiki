@@ -81,7 +81,7 @@
 </h2>
 <p>《卫报》报道，据中共控制的报纸报道称，在北京被拘禁的瑞典的人权活动人士帮助“激进政治活动分子”“在中国挑事”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_china_change4" target="bbc-mirror">中国开始实施嫦娥四号探月任务</a>
 </h2>
