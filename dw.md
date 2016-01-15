@@ -17,6 +17,221 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hdhh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：不能没有塔利班</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）对于阿富汗的和平进程，中国的立场是：通过调停寻求稳定，而不是打破力量平衡。虽然中国在阿富汗也有实实在在的利益，但是北京政府首先致力于阻止其东部邻国的伊斯兰恐怖主义蔓延到中国。北京政府认为，新疆地区恐怖分子最近制造的一系列袭击事件是在东部的阿富汗策划的。北京政府迫切需要一个稳定的阿富汗，以实现其雄心勃勃的新丝绸之路计划。</p>
+<p>
+然而，
+<a href="http://dw.com/zh/%E9%98%BF%E5%AF%8C%E6%B1%97%E7%9B%BC%E4%B8%AD%E5%9B%BD%E5%8D%8F%E5%8A%A9%E6%96%A1%E6%97%8B%E4%B8%8E%E5%A1%94%E5%88%A9%E7%8F%AD%E5%92%8C%E8%B0%88/a-18271716">中国作为调停人</a>
+比美国更适合。美国曾试图打破阿富汗冲突中的力量平衡，但以失败告终。就像华盛顿不得不认识到，解决叙利亚问题不能没有俄罗斯一样，现在美国政府也必须承认，解决阿富汗问题不能没有中国。</p>
+<p>
+<b>共同的目标</b></p>
+<p>
+本周初，中国阿富汗事务特使邓锡军在伊斯兰堡会晤了阿富汗外长卡尔扎伊（Hekmat Karzai）、巴基斯坦外交秘书乔杜里（Aizaz Chaudhry）和美国阿富汗-巴基斯坦特使奥尔森（Richard Olson）。毕竟，现在所有四个国家都有一个共同的目标：
+<a href="http://dw.com/zh/%E5%8D%A1%E5%B0%94%E6%89%8E%E4%BC%8A%E5%A1%94%E5%88%A9%E7%8F%AD%E4%B9%9F%E5%90%8C%E6%94%BF%E5%BA%9C%E8%B0%88%E5%88%A4/a-15744765">让塔利班坐到谈判桌旁</a>
+，以便能够与阿富汗政府进行直接对话。</p>
+<p>
+美国为此付出最大的克制力-2001年它为消灭塔利班而进兵阿富汗。北京政府虽然也认为塔利班是一个麻烦的对话伙伴，但是从没有中断过与塔利班的接触。2014年年底北约结束在阿富汗的军事使命以来，局势变得日益复杂起来：自从被美国以1000万美元赏金缉拿的塔利班头目奥马尔（Mullah Mohammed Omar）被打死之后，激进塔利班的暴力活动不断增加。现在，塔利班比也以往任何时候都更加分裂。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101356/c-18980537/18561289" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18561289_404,00.jpg" alt="Frank Sieren *PROVISORISCH*" title="德国之声专栏作家弗兰克·泽林（Frank Sieren）"></a>
+<p>德国之声专栏作家弗兰克·泽林（Frank Sieren）</p>
+</div>
+<p>阿富汗和美国政府指责东道主巴基斯坦为塔利班提供财政和物质援助以及藏匿地点。据说塔利班首领的总部就设在巴基斯坦。巴基斯坦政府外交政策顾问阿齐兹（Sataj Aziz）在谈判开始时为巴基斯坦辩护说，巴基斯坦对
+<a href="http://dw.com/zh/%E9%98%BF%E5%AF%8C%E6%B1%97%E5%AE%9E%E7%8E%B0%E5%92%8C%E5%B9%B3%E5%8F%AA%E8%83%BD%E6%B1%82%E5%8A%A9%E5%A1%94%E5%88%A9%E7%8F%AD/a-16897061">塔利班的影响力</a>
+被高估。</p>
+<p>
+<b>所有希望寄托于中国</b></p>
+<p>
+因此，人们对中国在谈判中的作用给予更多的希望。因为中国不仅打算帮助阿富汗，而且也帮助巴基斯坦扩建其基础设施。中国将通过为巴基斯坦修建新公路，建造发电厂和工业园打造一条中巴经济走廊。中国计划为此投资460亿美元。</p>
+<p>
+然而，只要该地区没有足够的稳定，资金就不会流入该地区。北京首先要问的是，巴基斯坦是否对局势的稳定具有足够的影响力以及是否对阿富汗的稳定感兴趣。迄今北京所取得的最重要的成就是：来自海湾国家卡塔尔的2名塔利班代表最近表示，愿意在伊斯兰堡同中国和巴基斯坦代表会晤。尽管还没有促使塔利班坐到谈判桌旁，但这已经是重要的一步。</p>
+<p>
+不过，还是有一个令人鼓舞的信号：巴基斯坦、阿富汗、中国和美国计划在1月18日再次共同磋商。</p>
+<p>
+<b>德国之声专栏作者泽林在北京生活了20多年。</b></p>
+<p>
+<b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1He2r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国质疑默克尔难民政策声音渐高</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）为了向德国总理默克尔的难民政策表示抗议，巴伐利亚的兰茨胡特县（Landshut）县长德雷尔（Peter Dreier）本周四（1月14日）让载有31名叙利亚难民的大巴直接开至柏林总理府门前。德雷尔说，他想借此表明，"迄今为止的难民政策无法也不应该继续下去"。兰茨胡特的叙利亚难民目前住在难民收容所里，即使他们获准避难，可能也无法找到正常的居所。</p>
+<p>
+这些难民本周四在兰茨胡特县的安排下在柏林度过一晚。而周五晨间的消息则显示，这些难民有可能于当天就返回兰茨胡特县。德新社报道了相关消息。之前，柏林市长穆勒（Michael Müller）曾发出批评称，兰茨胡特县县长德雷尔的做法是"不团结的表现"。他向德新社表示，县政府想要把责任推给柏林。"我希望联邦政府能够清楚地向巴伐利亚州政府表明立场。"</p>
+<p>
+作为一名右翼保守派自由选民党（Freien Wähler）政治家，德雷尔早在去年10月28日就已告诉默克尔"我们办不到"。据德国《世界报》报道，他当时在和总理的电话通话中表示，德国要接受的一百万名难民中，兰茨胡特县分到了1800名。他愿意接受这些人，但是他将把该份额之外的所有难民用大巴拉到柏林的总理府。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18981849/18981371" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18981371_401,00.jpg" alt="Bus mit Flüchtlingen aus Landshut kommt vor dem Kanzleramt in Berlin an" title="来自兰茨胡特县的大巴将难民运至德国总理府门前"></a>
+<p>来自兰茨胡特县的大巴将难民运至德国总理府门前</p>
+</div> <p>
+<b>拒绝前往收容所</b></p>
+<p>
+德雷尔介绍，总理回答他说："如果您把大巴开到我这来，那我其实应该把他们送回希腊，但是他们又会从那里去您那儿。"德雷尔按照柏林的要求事先通知了即将用大巴将难民运抵柏林总理府的计划。但据柏林社会部长查亚(Mario Czaja)的发言人透露，兰茨胡特县政府和抵达柏林的难民都拒绝前往紧急收容所。所以，他们将这些难民暂时安置在柏林北部的一处旅馆中。但许多难民没有随身携带护照。而且看来他们原本以为政府会提供更好的住宿条件。</p>
+<p>
+德雷尔向德国《世界报》表示："总理府原本答应我会提供符合人尊严的住所"，但事实情况却并非如此。他将自行支付难民们在柏林旅馆的住宿费用。《柏林日报》报道称，这些难民本周五将乘坐同一辆大巴返回兰茨胡特县。</p>
+<p>
+这些难民都是来自叙利亚的男子。他们的避难申请已经获得批准。他们虽然现在暂时可以住在难民收容所里，但其实必须自行寻找住所。兰茨胡特县将此次柏林之行称作"绝望后的举动"，因为该地区已经没有空闲的住所提供给这些难民。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18981849/18943763" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18943763_401,00.jpg" alt="Österreich Deutschland Grenze Nähe Bayern Passau Polizei Flüchtlinge Migranten Asylbewerber" title="在德奥边境等待进入德国的难民（摄于 2015年10月28日）"></a>
+<p>在德奥边境等待进入德国的难民（摄于 2015年10月28日）</p>
+</div> <p>
+<b>2015年：110万难民进入德国</b></p>
+<p>
+另据德国《图片报》周五报道，进入2016年以来，在政府部门新登记注册的难民数量已经达到51395人。该报的数据来源为德国联邦移民和难民局。在过去的一年中，有大约110万难民进入德国。但实际递交难民申请的人数只有大约48万人。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%91%8A%E8%AF%89%E6%80%BB%E7%90%86%E5%8A%9E%E4%B8%8D%E5%88%B0-%E5%BE%B7%E5%9B%BD%E5%8E%BF%E9%95%BF%E5%87%BA%E5%A5%87%E6%8B%9B/a-18981392" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">告诉总理办不到 德国县长出奇招</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>为抗议德国总理默克尔的难民政策，巴伐利亚的一名县长别出心裁：他用大巴将一车的叙利亚难民拉到总理府前。 (14.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%B0%91%E9%97%B4%E8%81%94%E9%98%B2%E9%98%9F%E5%B9%BF%E6%B3%9B%E5%85%B4%E8%B5%B7/a-18980502" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国民间“联防队”广泛兴起</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>科隆跨年夜大规模性骚扰案件发生后，德国民间联防互保组织一时间如雨后春笋般地兴起。不过这些团体也存在着被极端右翼势力渗透的危险。 (14.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E5%A8%81%E5%B7%9E%E9%95%BF%E9%81%A3%E9%80%81%E9%83%A8%E5%88%86%E7%8A%AF%E7%BD%AA%E9%9A%BE%E6%B0%91%E5%8F%AF%E8%83%BD%E6%80%A7%E5%BE%88%E5%B0%8F/a-18973979" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北威州长：遣送部分犯罪难民可能性很小</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国联邦刑警局公布的消息称，科隆跨年夜大规模刑事案件犯罪嫌疑人之间曾相互联络，但这些案件不属于有组织犯罪。 (12.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/2015%E5%BE%B7%E5%9B%BD%E6%8E%A5%E5%BE%85%E9%9A%BE%E6%B0%91%E7%A0%B4%E7%99%BE%E4%B8%87/a-18958324" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">2015德国接待难民破百万</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据德国一家纸媒透露，2015年有近110万难民到达德国。德国总理默克尔重申其反对设定接受难民数量的上限。 (04.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/2016%E5%B9%B4%E5%BE%B7%E5%9B%BD%E5%A6%82%E4%BD%95%E5%BA%94%E5%AF%B9%E9%9A%BE%E6%B0%91%E5%8D%B1%E6%9C%BA/a-18954752" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">2016年德国如何应对难民危机？ </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>2015年有1百万难民抵达德国。这些难民现在面临着尽快融入德国社会的问题，而各联邦州在财政方面也是不堪重负。联邦政府制定了一些相关措施。
+(02.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>同时，德国国内针对默克尔难民政策的批评声音也愈加高涨。兰茨胡特县的难民还没有踏上返回的旅程，隶属社民党的下萨克森州州长威尔（Stephan Weil)就呼吁称，默克尔必须改变现有的政策。在接受德国《世界报》采访时，威尔表示虽然支持默克尔去年9月打开边境接受难民的决定，但这也只是一种"暂时的解决方案"。他表示："德国总理今年必须有所改变。"打开边境的做法"灾难性的长期赋予了德国一种特殊的角色"，其他国家"在谈起'德国的邀请时'都是带着一种刻薄的恶意"，德国联邦政府必须结束这种局面。</p>
+<p>
+如今大胆批评默克尔的不仅是在位的政府官员。德国前总理施罗德也再次向其继任的难民政策提出批评。他向德国《明镜在线》表示："德国收留、照顾和令难民融入社会的能力有限。其它的一切都是幻想。"他把默克尔不设上限收留难民的决定称为"错误"。"人们不得不意识到，国界好像不再有任何实际意义。这非常危险，也不正确。"施罗德之前于2015年11月就曾向默克尔提出批评，他在奥地利能源公司OMV演讲时表示，默克尔"有心，但没办法。"</p>
+<p>
+不仅是在政界，德国民众对默克尔难民政策的怀疑态度也有所增加。根据德广联最新一次针对500人的问卷调查，怀疑德国是否能解决当前难民危机的民众数量有所增加，从2015年10月的49%上升至当前的51%。与此相对的是，有44%的受访民众仍然对默克尔的难民政策表示支持。与2015年10月的48%相比有所下降。</p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1He2o?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾选举：原住民？新住民？都是选民!</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）台湾近年来娶、嫁不到本国配偶的人日益增多，导致越来越多人和来自自中国或东南亚人士通婚。这些因婚姻关系来到台湾、居住在台湾，甚至后来取得台湾身份的新移民便是俗称的"新住民"。根据台湾移民署统计，新住民人数已达50万9千人， 其中34万人来自中国大陆，9万人来自越南、2万人来自印尼，约23万人拥有投票权。这些跨国家庭所影响的选票总数达百万，而且，后续的影响力迅速攀升，因为这些新移民至少已有20万"新台湾之子"。各总统后选人无不积极争取新移民的支持，也各自推出新移民政策。</p>
+<p>
+<b>三党新住民政策</b></p>
+<p>
+有关新移民政策，民进党候选人蔡英文提出让未取得身分证的新住民可享有社福资源、认可新住民母国学历及推动新住民的母语教学。</p>
+<p>
+国民党候选人朱立伦表示，会继续缩短来自大陆的配偶取得身分证的时间，由现行的6年改为和其他族群的外国配偶一样的4年。国民党甚至推出来自柬埔寨的新移民林丽嬋成為这次国会选举不分区名单中的第四名，以表示对新住民的重视。</p>
+<p>
+
+</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18981846/18981829" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18981829_404,00.jpg" alt="Taiwan Wahl 2016 Hong Manzhi" title="来自越南的洪满枝在台湾已经生活了18年"></a>
+<p>来自越南的洪满枝在台湾已经生活了18年</p>
+</div> 亲民党的宋楚瑜则提出3点新住民政策草案：应把新住民看做一家人、成立中央的专责机制与地方配合及提供新住民法律保障，使他们不受到家庭、社会或者是政府的暴力。
+<p>
+<b>东南亚配偶</b></p>
+<p>
+39岁的洪满枝，20岁时在越南嫁给台湾老公，18年前来到台湾至今。这次总统、国会选举，她表示会去投票。她认为，国、民两大政党对新住民都不够友善，希望新政府会真心诚意对待新住民。</p>
+<p>
+洪满枝认为，一般台湾的老百姓对新住民往往有负面的刻板印象，认为她们和先生年纪相差很多，没有真的感情，纯粹为了经济利益才嫁来台湾。指称她们多半来自落后的国家，因此歧视她们，或因为他们的中文有口音，而讥笑他们笨。洪满枝认为除了这些偏见外，在台湾的生活大致很舒适愉快。</p>
+<p>
+洪满枝称，她感受到过去八年一般的老百姓赚钱赚得很辛苦，物价高，食品安全又常常出问题，使得大家不知道要买什么东西吃，生活很受影响。这次选举，她希望透过她手中的一票，选出一个可以做得更好的新政府。她表示不希望和中国大陆统一，因为想保有台湾的民主、自由和人权。她担心如果台湾和大陆统一，像她一样的新住民会变得更无法发声，甚至遭到迫害。</p>
+<p>
+
+</p>
+<div class="picBox	
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18981846/18981836" rel="nofollow" style="cursor: pointer;">
+<img width="220" height="293" border="0" src="http://dw.com/image/0,,18981836_404,00.jpg" alt="Taiwan Wahl 2016 Wang Haixiu " title="王海秀：希望台湾不独不统"></a>
+<p>王海秀：希望台湾不独不统</p>
+</div>
+<p>大陆新娘</p>
+<p>
+王海秀，39岁，来自大陆江西省，来台已经15年，育有2子，从事保姆的工作，已拥有台湾的身份证和投票权。她承认她过去大部分的选举都投"蓝"，因为"国民党的大陆政策比起绿营的大陆政策更为友善"，所以这次也将投"蓝"。但是，她既不支持台湾独立，也不支持两岸统一，因为她一方面不希望两岸发生纷争，另一方面也不希望台湾沦为香港第二。王海秀称，维持现状便是最理想的状态。她对国民党不是特别满意，比如马英九在位8年，一直无法将大陆配偶等待身份证的时间由原先的8年，缩短成和东南亚的外配一样的4年。但另一方面，王海秀认为，等待时间至少已经缩短2年，也算是有进展。</p>
+<p>
+台大政治系教授王业立对德国之声说，新住民的人数慢慢增加中，影响力渐增。虽然他们暂时不大可能在单一选区的立法委员选举中脱颖而出，但2年或6年之后，应该会有新住民出来参选乡镇市民代表或县议员，然后从基层的民意代表甚至基层的行政首长慢慢走进国会，前途不可限量。</p>
+<p>
+<b>三党原住民政策</b></p>
+<p>
+台湾目前有16个政府承认的原住民族群，根据官方数据约有50万人口。蔡英文承诺，若选上总统将首次以国家元首身分向原住民族道歉、落实原住民族自治等，她同时提出建立原乡长照体系、发展部落产业、复兴族语教育等三项政策要推动。</p>
+<p>
+朱立伦则表示原住民是台湾最重要资产，必须保留原住民的传统、文化，并将全力支持保存原住民的原乡文化以及语言的传承，也将推动原住民青年人回到花莲、台东等原乡做志工、服务。</p>
+<p>
+宋楚瑜则表示一些基础建设对部落的帮助非常大，现在不做，未来会更贵。</p>
+<p>
+
+</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18981846/18981824" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18981824_404,00.jpg" alt="Taiwan Wahl 2016 Ma Mushui" title="马木水对蓝绿两党的原住民政策都不满意"></a>
+<p>马木水对蓝绿两党的原住民政策都不满意</p>
+</div>
+<p>左批绿右批蓝</p>
+<p>
+62岁的布农族Daliman Magogo（汉名为马木水）表示，1月16日一定会去投票，也已经决定要选谁。他既非国民党也非民进党党员，也不满意到两大党现有的原住民政策。</p>
+<p>
+马水木称，国、民两党政府做的都不够，很多的政策都只是在玩"文字游戏"。2000年、2004年总统大选前，民进党总统候选人陈水扁都称，要和原住民达成"新伙伴关系"，也就是"国中之国"的关系，但选后便不了了之。马木水认为，陈水扁政府说的很多，做的很少。同样的，国民党政府也做的不够。两党的原住民政策都不合格，往往选前说一套，选后作一套。如今，他冀望于新兴的小党及所谓的第三势力来维护他们的权益。他希望新政府可以听到原住民的声音，改善原住民的经济、文化、教育、居住等问题。原住民人口号称50万，但实际人口可能更少，已经比新住民的人数少，马水木因此有严重的危机感，他担心原住民的文化、语言很快就会消失。</p>
+</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hdwd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国仍是IS恐袭目标之一</a>
 </h2>
 <p>
@@ -759,158 +974,6 @@ A：新总统将在5月20日就职；新国会则将在2月1日组成。</p>
 2015年七月九号凌晨开始，中国政府在各地抓捕、约谈、控制了200多名维权律师和公民社会活动人士。北京锋锐律师事务所首当其冲，被官媒新华社称为"重大犯罪团伙"。中国媒体在报道中还称被拘律师为了自我炒作而散布谣言、在庭外组织抗议活动等。大抓捕事件引起国际社会强烈关注。华盛顿方面、德国政府人权专员等都对中国当局予以谴责。来自香港、台湾和世界各地的100多个民间团体曾联合发起行动，呼吁各界持续关注"709"大抓捕事件的受害者。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a> </i>发送一封空白电子邮件就能得到软件和相关信息！</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HcYw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">达沃斯峰会聚焦"第四次工业革命"</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）40多位国家元首、政府首脑以及来自100多个国家的2500多名高层政治、经济界高管和学者将在本年度达沃斯世界经济论坛上寻求应对恐怖威胁、难民危机和其他全球问题的途径。论坛创始人、主席施瓦布（Klaus Schwab）周三（1月13日）在位于日内瓦附近科洛尼（Cologny）的论坛总部表示，本届年会的主题是处于第四次工业革命时代的这个世界所面对的多种挑战。</p>
-<p>
-时隔18年后，希望重新与会的朝鲜因上周进行核试验而遭拒绝。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18976150/18190077" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18190077_404,00.jpg" alt="Schweiz Weltwirtschaftsforum in Davos 2015 Klaus Schwab" title="达沃斯峰会主席施瓦布"></a>
-<p>达沃斯峰会主席施瓦布</p>
-</div> <p>
-联邦总统高克将作为德国的最高代表与会，并在会议首天发表演讲。德国政府代表团中将包括副总理加布里尔（社民党籍）和联邦财长朔伊布勒（基民盟籍），以及其他内阁成员。达沃斯冬季会议的"常客"默克尔总理去年秋季已谢绝了本年度与会邀请。</p>
-<p>
-美国副总统拜登也将与会。其他政府首脑中还有卡梅伦（英国）、瓦尔斯（法国）、达武特奥卢（土耳其）、齐普拉斯（希腊）、马尔齐（阿根廷）、特鲁多（加拿大）和内塔尼亚胡（以色列）。</p>
-<p>
-俄罗斯和中国总理此次均不与会。</p>
-<p>
-去年，中国总理李克强曾在达沃斯冬季年会上发表开幕式特别致辞。陪同他与会的还有中国央行行长周小川、商务部部长高虎城、著名民营企业家马云和任正非等。李克强在去年的讲话中强调，中国经济进入"新常态"，目标是"行稳致远"。他承认，中国经济继续面临强大下行压力。但针对国际间对作为世界经济引擎的中国经济的忧虑，他保证，中国不会出现区域性、系统性金融风险，中国经济不会硬着陆。</p>
-<p>
-施瓦布今天在接受德新社采访时指出，由世界经济论坛组织的在白雪皑皑的阿尔卑斯山麓举行的年度会议也为国际精英们提供了机会，在部分私下举行的非正式交谈中，探讨解决冲突的可能性。施瓦布现年77岁。1971年，他创办了达沃斯论坛机制。他透露，在本届年会期间将举行有关叙利亚战争的"私人会谈"。叙利亚战争被认为是第二次世界大战以来欧洲面临的最大难民危机的主要原因。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18976150/18207414" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18207414_404,00.jpg" alt="Davos WEF Keqiang 21.01.2015" title="中国总理李克强出席达沃斯2015冬季年会"></a>
-<p>中国总理李克强出席达沃斯2015冬季年会</p>
-</div>
-<p>施瓦布表示，人们希望相互敌对的沙特阿拉伯和伊朗的高阶人士会参加这样的会谈。联合国叙利亚、利比亚事务特使也将出现在达沃斯会议上。也门内战亦将在峰会期间成为一项内部讨论议题。</p>
-<p>
-<b>收回对平壤邀请</b></p>
-<p>
-达沃斯论坛主席团成员、前德国经济部长勒斯勒尔指出，收回对朝鲜请柬的原因是该国上周又进行了核试验。去年秋季，世界经济论坛向平壤发出了参加2016达沃斯冬季峰会的邀请。这是1998年以来的第一次。勒斯勒尔解释说，当时发出邀请是因为平壤释放了愿意进行对话的信号。接到邀请后，朝鲜宣布将派出以外相李洙墉为首的高级别代表团与会。勒斯勒尔指出，上周的核试验违反了世界经济论坛"改善世界状况"这一宗旨。因此，除收回邀请外，别无选择。勒斯勒尔在世界经济论坛扮演的角色相当于"外交部长"，负责国际交往。</p>
-<p>
-鉴于新近发生的一系列恐袭事件，为保障达沃斯峰会安全，瑞士派遣了数千军警，并采取特别安全措施。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HcXd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟下半年决定是否给予中国市场经济地位</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）欧盟28个成员国专员周三（1月13日）首次就是否应给予中国市场经济地位举行磋商，未来数月将继续就此展开讨论。欧委会副主席提默曼（Frans Timmermans）表示，预计将于下半年作出决定。欧委会主席容克（Jean-Claude Juncker）指出，必须全方位审视该议题，因对国际贸易和欧洲经济有重要的影响。</p>
-<p>
-2001年中国加入世贸组织。当时，世贸组织裁定，中国国内价格并非由供求关系、而是国家决定。因此，欧盟可对中国进口产品征收惩罚性关税，以保护本国市场、防止倾销。世贸组织的这一规定有效期为15年，至2016年12月11日截止。在欧洲，如果要改变中国的市场地位，必须由欧盟议会、欧盟理事会代表各成员国予以同意。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BB%99%E4%BA%88%E4%B8%AD%E5%9B%BD%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E%E5%9C%B0%E4%BD%8D%E6%AC%A7%E7%9B%9F%E5%B1%95%E5%BC%80%E8%BE%A9%E8%AE%BA/a-18970885" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">给予中国市场经济地位？欧盟展开辩论</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧盟将就今年12月是否给予中国市场经济地位开启辩论。欧盟的难题是：一方面要防止中国采取贸易报复行动，另一方面还要保护重要工业不受倾销产品的损害。 (11.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%BC%BA%E5%8A%BF%E8%B7%BB%E8%BA%AB%E5%9B%BD%E9%99%85%E8%88%9E%E5%8F%B0%E7%9A%84%E4%B9%A0%E8%BF%91%E5%B9%B3/a-18942425" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：强势跻身国际舞台的习近平</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国新闻电视台N24周五（12月25日）认为，中国在解决叙利亚冲突中发挥的作用表明中国正在不声不响地跻身于国际政治舞台。中国所取得的外交胜利令观察员们刮目相看。瑞士德语报纸《每日导报》对中国足球运动予以了关注。
-(25.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E4%B8%80%E5%B9%B4%E5%8E%BB%E4%B8%80%E6%AC%A1%E4%B8%AD%E5%9B%BD%E5%BE%88%E5%A5%BD/a-18817297" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔：一年去一次中国很好</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国总理默克尔在结束中国行之前表示，德国原则上支持中国获得“市场经济地位”，同时两国政府领导人指出，有意在2016年前就停止通过电脑进行的工业间谍活动达成协议。
-(30.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E7%9A%84%E5%B8%82%E5%9C%BA%E4%B8%8E%E7%9C%9F%E7%9B%B8/a-18679840" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：中国的市场与真相</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国的经济形势以及即将举行的抗战胜利阅兵式是本期德语媒体关注的话题。
-(28.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>2015年3月，欧盟曾对中国的不锈钢冷轧钢板征收反倾销关税。此前，双方曾就太阳能电池板等产品发生贸易争端。</p>
-<p>
-北京在国内经济增速放缓的压力下，也在推动实现市场经济地位。</p>
-<p>
-欧盟外交人士则担心，若拒绝给予中国市场经济地位，或对欧中关系带来冲击波。</p>
-<p>
-欧盟制造业坚决要求维持现状。这一立场也受到美国支持。</p>
-<p>
-位于布鲁塞尔的工业游说组织Aegis发言人内什克（Milan Nitzschke）表示，给予中国市场经济地位将对欧盟工业带来巨大的消极影响。</p>
-<p>
-欧盟面临困境的钢铁工业CEO周二（1月12日）与欧盟能源专员卡涅特（Miguel Arias Canete）会面，并直接表明立场。卡涅特也参与周三的讨论。</p>
-<p>
-位于华盛顿的经济政策研究所（EPI）预计，如果给予中国市场经济地位，欧盟产出可能将减少约2%的GDP，并损失数百万就业岗位。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HcYk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：在资本主义中摸索的中国</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）《时代在线》周三在一篇题为"市场经济：中国在资本主义中摸索"（Marktwirtschaft : China tastet sich in den Kapitalismus ）的文章中指出，由于政策反复以及不良的沟通，中国迄今无法成功阻止景气衰退，而中国经济的跌宕起伏也波及了德国企业。</p>
-<p>
-"中国经济正经历严重放缓，而且波及了德国。去年中国官方公布的经济增速'仅有'7%，创下25年来的新低。两位数增长的时代已成往事。但人们必须注意，与几年前相比，中国经济又有所成长。即使增长率降低，其总合依旧意味着绝对的大幅增长。至于中国官方公布的统计有多可信，那又是另一个问题。"</p>
-<p>
-"中国的景气衰退，部分是北京政府有意而为之。共产党希望减少对出口的依赖，将经济转向以内需为导向。世界出口大国德国因此受到影响，尤其是汽车行业和机械制造业。"</p>
-<p>
-文章接着指出，中国股市在新年开局后，沪深股市大幅低开，两度触发熔断机制。德国股市也出现下跌，全球油价随之下滑。"为何全球投资者的反应如此惊慌？答案很简单：在过去几年里，全球经济增长的大约一半来自中国。当地的经济学者形容中国是全球火车头。长时间以来，中国与美国竞争着'全球最大经济体'的头衔，究竟谁先谁后，没有人能说得清楚。"</p>
-<p>
-文章指出，多月来，北京政府几乎是以笨拙的手法应对其股市的动荡不安。股市继续大幅波动，许多股票被过度炒作。监管机构出台了各种严厉措施，但多数未见成效。"政策的反复以及沟通不良：中国政府同时犯下了多项决定性的失误，安联首席顾问、太平洋投资管理公司前高管埃利安(Mohamed A. El-Erian)如此说道。"</p>
-<p>
-"北京越出手干预，投资者就越发不安。德国墨卡托中国研究中心（MERICS）的何珊卓(Sandra Heep)指出：'如今形成了一个印象，即中国政府无法再控制住局面。'她表示，中国冲动地尝试实施紧急措施，是源自于北京政府难以解决的自相矛盾：一方面中国政府希望能继续控制经济，另一方面又渴望能从自由市场力量的有效竞争中获益-也因此才开放金融市场。何珊卓指出：'只有共产党交出权力，才能成功解决这样的矛盾状况。'"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18976138/18971020" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18971020_401,00.jpg" alt="Pakistan Friedensgespräche Afghanistan - Taliban in Islamabad" title="阿富汗、中国、美国和巴基斯坦1月11日就阿富汗问题举行四方会谈"></a>
-<p>阿富汗、中国、美国和巴基斯坦1月11日就阿富汗问题举行四方会谈</p>
-</div>
-<p><b>和平使者</b></p>
-<p>
-阿富汗、中国、美国和巴基斯坦周一就终结阿富汗问题举行四方会谈，会议的主要目的是重启和平进程，与塔利班展开和谈。《柏林报》在题为"中美担任和平使者"（China und USA als Friedensstifter)的文章中指出，美国与中国罕见地共同扮演起"和平使者"角色。这两大势力在东亚正进行军事和外交对抗，但在阿富汗问题上，美国和中国又需要彼此的协助。</p>
-<p>
-"华盛顿需要中国的斡旋，以说服巴基斯坦军事高层参与阿富汗会谈。中国则担心战争地区的极端伊斯兰主义，可能对穆斯林人口居多的新疆自治区带来影响。"</p>
-<p>
-"关键的还有中国向巴基斯坦承诺的多达460亿美元的经济走廊协议。北京对这条通往西方的新丝绸之路抱以极高的经济期望。阿富汗政府顾问塔曼·阿希（Tamam Asey）在宣布中国愿与地缘政治竞争者美国共同在兴都库什担任和平使者时表示：'历史中不乏案例显示，崛起的势力因为邻国的局势动荡而没落。' "</p>
-<p>
-[摘编自其它媒体，不代表德国之声观点]</p>
-
 
 </p>
 <p>
