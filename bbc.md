@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_sichuan_mayor_weihong_investigation" target="bbc-mirror">中纪委：四川省长涉嫌违纪正“反省思过” 仍称同志</a>
+</h2>
+<p>从公众视野消失已近一个月，引发各种猜测，中纪委通报确认他涉嫌严重违纪，正在反省思过。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_jakarta_attacks_hunting_terror_cells" target="bbc-mirror">印尼警方“搜寻与炸弹攻击者有关恐怖窝点”</a>
+</h2>
+<p>印尼雅加达警察长表示，印尼正搜寻据信与雅加达爆炸袭击者有关的“恐怖窝点”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160115_science_supernova" target="bbc-mirror">天文学家发现比整个银河更亮的超新星</a>
 </h2>
 <p>天文学家自去年六月发现这个超新星，不过现时还是持续释放大量能量。在高峰时，这个超新星爆炸比起一般超新星强200倍，亮度比我们的太阳强5700亿倍。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/01/160114_is_south_east_asia" target="bbc-mirror">新闻观察：东南亚面临的IS 威胁</a>
 </h2>
 <p>2015年，印尼、马来西亚和新加坡都警告国民要预防由圣战组织发起的攻击。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160114_vid_taiwan_election_hongkong_vox" target="bbc-mirror">视频：香港青年看台湾总统大选</a>
-</h2>
-<p>台湾总统与立法院大选举行在即，在相距不远的香港，年青人都有什么看法？BBC中文网记者走访青年集中地。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_chen_yijuan" target="bbc-mirror">中国“百名红通”疑犯陈袆娟投案自首</a>
-</h2>
-<p>陈祎娟是2015年中国展开“天网”行动，曝光“百名红通人员”后，湖南省追回的第一人，也是中国第20个归案“百名红通人员”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
