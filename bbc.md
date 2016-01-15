@@ -21,7 +21,7 @@
 </h2>
 <p>《卫报》报道，据中共控制的报纸报道称，在北京被拘禁的瑞典的人权活动人士帮助“激进政治活动分子”“在中国挑事”。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_china_change4" target="bbc-mirror">中国开始实施嫦娥四号探月任务</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>从公众视野消失已近一个月，引发各种猜测，中纪委通报确认他涉嫌严重违纪，正在反省思过。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_jakarta_attacks_hunting_terror_cells" target="bbc-mirror">印尼警方“搜寻与炸弹攻击者有关恐怖窝点”</a>
 </h2>
