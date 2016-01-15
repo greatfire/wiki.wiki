@@ -63,7 +63,7 @@
 </h2>
 <p>马来西亚，哥打巴鲁是有名的“伊斯兰城”。但是，记者听一名华裔佛教徒说，这里各宗教、各种族相处其实非常融洽。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_us_trump_cruz_canada" target="bbc-mirror">美国大选：特朗普轰对手加拿大出生“有问题”</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>印尼雅加达警察长表示，印尼正搜寻据信与雅加达爆炸袭击者有关的“恐怖窝点”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160115_science_supernova" target="bbc-mirror">天文学家发现比整个银河更亮的超新星</a>
 </h2>
