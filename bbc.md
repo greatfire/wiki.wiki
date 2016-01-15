@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_vietnam" target="bbc-mirror">越南总理阮晋勇可能在新政府中失去位置</a>
+</h2>
+<p>越南共产党准备挑选新班子，越南总理可能要离职，但是他似乎把几个亲信安排到了关键的领导岗位上。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_world_france_meidcal_trial" target="bbc-mirror">法国止痛新药实验出事　致一人脑死亡</a>
+</h2>
+<p>法国一私营医药实验室在新药人体实验时发生恶性事故，一名志愿患者服药后脑死亡，另有五名药试者被送入医院急救。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_thailand_yingluck" target="bbc-mirror">泰国对前总理英拉渎职案展开庭审</a>
 </h2>
 <p>反对派指责英拉利用此计划中饱私囊；英拉否认参与此计划，还表示该计划的目的是帮助农民。如果被判有罪，英拉面临最长10年有期徒刑。</p>
@@ -124,18 +136,6 @@
 <p>天文学家自去年六月发现这个超新星，不过现时还是持续释放大量能量。在高峰时，这个超新星爆炸比起一般超新星强200倍，亮度比我们的太阳强5700亿倍。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_china_military_marines_desert_drill" target="bbc-mirror">中国海军陆战队首次新疆冬训  穿越5900公里</a>
-</h2>
-<p>在中国首次允许向海外派遣反恐部队后数天，中国海军陆战队开始在西部省区新疆训练。该区域距离最近的海域距离超过2000公里。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_taiwan_election_chiayi_pig_farmers" target="bbc-mirror">台湾大选：养猪户称“瘦肉精美猪不是问题重点”</a>
-</h2>
-<p>“开放含有瘦肉精的美国猪肉进口”在两次台湾总统候选人辩论会上都成为攻防重点。但养猪业者们表示，“瘦肉精美猪才不是问题重点”。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
