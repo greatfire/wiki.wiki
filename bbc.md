@@ -21,13 +21,13 @@
 </h2>
 <p>中国政府周五首次承认就令完成一案正在处理中，并与美国政府沟通。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160115_vid_taiwan_election_pig_farmers" target="bbc-mirror">视频：台湾大选中的猪肉课题</a>
 </h2>
 <p>在即将举行的总统选举中，是否开放美国瘦肉精猪肉”再次成为了话题，面对美国猪肉价格的冲击，业者们希望得到政府的支持。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_sichuan_mayor_weihong_investigation" target="bbc-mirror">中纪委：四川省长涉嫌违纪正“反省思过” 仍称同志</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>法国环境部长罗雅尔表示，雷诺汽车柴油发动机被查出超过废气排放限制，但未发现这些车辆装有在检测时作假的软件。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_philippines_us_navy" target="bbc-mirror">菲律宾建议与美国一起在南海水域巡逻</a>
 </h2>
