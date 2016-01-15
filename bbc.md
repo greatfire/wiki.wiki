@@ -27,7 +27,7 @@
 </h2>
 <p>法国一私营医药实验室在新药人体实验时发生恶性事故，一名志愿患者服药后脑死亡，另有五名药试者被送入医院急救。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_thailand_yingluck" target="bbc-mirror">泰国对前总理英拉渎职案展开庭审</a>
 </h2>
