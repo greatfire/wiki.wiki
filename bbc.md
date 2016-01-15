@@ -21,7 +21,7 @@
 </h2>
 <p>天文学家自去年六月发现这个超新星，不过现时还是持续释放大量能量。在高峰时，这个超新星爆炸比起一般超新星强200倍，亮度比我们的太阳强5700亿倍。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_china_military_marines_desert_drill" target="bbc-mirror">中国海军陆战队首次新疆冬训  穿越5900公里</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>法国环境部长罗雅尔表示，雷诺汽车柴油发动机被查出超过废气排放限制，但未发现这些车辆装有在检测时作假的软件。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_philippines_us_navy" target="bbc-mirror">菲律宾建议与美国一起在南海水域巡逻</a>
 </h2>
