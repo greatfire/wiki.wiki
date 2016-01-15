@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160115_uk_tim_space_walk" target="bbc-mirror">皮克成为首位代表英国行走太空的宇航员</a>
+</h2>
+<p>不过，皮克并不是第一位在太空行走的英国人。1995年，另一位名为福勒（Michael Foale）的英国人在太空行走。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160115_uk_tim_space_walk" target="bbc-mirror">英国宇航员皮克将展开太空行走</a>
 </h2>
 <p>不过，皮克并不是第一位在太空行走的英国人。1995年，另一位名为福勒（Michael Foale）的英国人在太空行走。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160115_press_review" target="bbc-mirror">英媒：瑞典活动人士被拘　“巴宝莉”再受青睐</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>天文学家自去年六月发现这个超新星，不过现时还是持续释放大量能量。在高峰时，这个超新星爆炸比起一般超新星强200倍，亮度比我们的太阳强5700亿倍。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_china_military_marines_desert_drill" target="bbc-mirror">中国海军陆战队首次新疆冬训  穿越5900公里</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_un_bribe_heidi_hong_piao_plead" target="bbc-mirror">涉联合国官员贿赂案中国女商人认罪</a>
 </h2>
 <p>前联合国大会主席约翰·阿什腐败案有最新进展，已归化为美国公民的涉案中国女商人朴虹在美国一所法院承认参与了贿赂。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_taiwan_election_armitage_us_china_relations" target="bbc-mirror">美前副国务卿阿米蒂奇：台湾不再是中美关系的地雷</a>
-</h2>
-<p>美国前副国务卿阿米蒂奇周四（1月14日）在华盛顿对BBC中文网表示，他不再认为台湾是中美关系之间的阻碍。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
