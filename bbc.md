@@ -69,7 +69,7 @@
 </h2>
 <p>英国保守党内阁大臣、下议院领袖克里斯·葛瑞林撰文称，英国如果继续以现有条件保持欧盟成员资格，将有灾难性后果。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160114_vd_moscow_snow" target="bbc-mirror">&quot;冷战&quot; ：看看莫斯科是如何应对暴风雪的</a>
 </h2>
