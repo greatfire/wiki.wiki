@@ -21,7 +21,7 @@
 </h2>
 <p>美国前副国务卿阿米蒂奇周四（1月14日）在华盛顿对BBC中文网表示，他不再认为台湾是中美关系之间的阻碍。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160114_france_renault_raids" target="bbc-mirror">雷诺工厂遭搜查“未发现排放作假软件”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>曾因在《哈里波特》中出演“斯内普”教授而走红大中华地区的英国演员艾伦·里克曼（Alan Rickman）周四去世，终年69岁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_us_lottery" target="bbc-mirror">美国强力球彩票大奖至少三人中奖</a>
 </h2>
