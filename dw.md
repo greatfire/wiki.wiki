@@ -101,7 +101,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HeKT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利将遣返更多难民</a>
 </h2>
@@ -424,7 +424,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1He9Z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">男性难民泳池内性骚扰 被下“逐客令”</a>
 </h2>
@@ -630,7 +630,7 @@ rechts
 不仅是在政界，德国民众对默克尔难民政策的怀疑态度也有所增加。根据德广联最新一次针对500人的问卷调查，怀疑德国是否能解决当前难民危机的民众数量有所增加，从2015年10月的49%上升至当前的51%。与此相对的是，有44%的受访民众仍然对默克尔的难民政策表示支持。与2015年10月的48%相比有所下降。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1He2o?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾选举：原住民？新住民？都是选民!</a>
 </h2>
