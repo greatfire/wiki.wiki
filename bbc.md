@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_sierra_leone_ebola_new_case" target="bbc-mirror">塞拉利昂再次出现埃博拉病例</a>
+</h2>
+<p>塞拉利昂官员证实，该国出现一起埃博拉死亡病例。去年11月7日，塞拉利昂曾宣布完全“清除”。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_thailand_yingluck" target="bbc-mirror">泰国对前总理英拉渎职案展开庭审</a>
 </h2>
 <p>反对派指责英拉利用此计划中饱私囊；英拉否认参与此计划，还表示该计划的目的是帮助农民。如果被判有罪，英拉面临最长10年有期徒刑。</p>
@@ -71,6 +77,12 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_election_day" target="bbc-mirror">台湾大选投票在即 　蔡英文有望打破历史</a>
+</h2>
+<p>台湾将于周六（16日）举行大选， 此次选举的关注焦点之一是民进党总统候选人蔡英文能否击败执政国民党总统候选人朱立伦，成为台湾有史以来第一位女总统。</p>
+<p>
+	<small> ============== 7小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160115_vid_lumiere_festival" target="bbc-mirror">视频：灯节点亮伦敦古建筑</a>
 </h2>
 <p>伦敦市中心举行当地有史以来最大规模的灯节，为历史悠久的建筑带来新的色彩。</p>
@@ -105,37 +117,25 @@
 </h2>
 <p>中央纪委监察部的官员证实四川省长魏宏涉嫌违纪正在“反省思过” 。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_china_corruption_ling-wancheng" target="bbc-mirror">中国首次承认就令完成案处理与美国沟通</a>
 </h2>
 <p>中国政府周五首次承认就令完成一案正在处理中，并与美国政府沟通。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160115_vid_taiwan_election_pig_farmers" target="bbc-mirror">视频：台湾大选中的猪肉课题</a>
 </h2>
 <p>在即将举行的总统选举中，是否开放美国瘦肉精猪肉”再次成为了话题，面对美国猪肉价格的冲击，业者们希望得到政府的支持。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_sichuan_mayor_weihong_investigation" target="bbc-mirror">中纪委：四川省长涉嫌违纪正“反省思过” 仍称同志</a>
 </h2>
 <p>从公众视野消失已近一个月，引发各种猜测，中纪委通报确认他涉嫌严重违纪，正在反省思过。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_jakarta_attacks_hunting_terror_cells" target="bbc-mirror">印尼警方“搜寻与炸弹攻击者有关恐怖窝点”</a>
-</h2>
-<p>印尼雅加达警察长表示，印尼正搜寻据信与雅加达爆炸袭击者有关的“恐怖窝点”。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160115_science_supernova" target="bbc-mirror">天文学家发现比整个银河更亮的超新星</a>
-</h2>
-<p>天文学家自去年六月发现这个超新星，不过现时还是持续释放大量能量。在高峰时，这个超新星爆炸比起一般超新星强200倍，亮度比我们的太阳强5700亿倍。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
