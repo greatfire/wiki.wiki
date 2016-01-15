@@ -51,7 +51,7 @@
 </h2>
 <p>在即将举行的总统选举中，是否开放美国瘦肉精猪肉”再次成为了话题，面对美国猪肉价格的冲击，业者们希望得到政府的支持。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_sichuan_mayor_weihong_investigation" target="bbc-mirror">中纪委：四川省长涉嫌违纪正“反省思过” 仍称同志</a>
 </h2>
