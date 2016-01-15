@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_china_change4" target="bbc-mirror">中国开始实施嫦娥四号探月任务</a>
+</h2>
+<p>中新社引述中国探月工程副总指挥刘继忠表示，嫦娥四号任务将首次实现人类探测器在月球背面的软着陆。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160115_vid_lumiere_festival" target="bbc-mirror">视频：灯节点亮伦敦古建筑</a>
 </h2>
 <p>伦敦市中心举行当地有史以来最大规模的灯节，为历史悠久的建筑带来新的色彩。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>马来西亚，哥打巴鲁是有名的“伊斯兰城”。但是，记者听一名华裔佛教徒说，这里各宗教、各种族相处其实非常融洽。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_us_trump_cruz_canada" target="bbc-mirror">美国大选：特朗普轰对手加拿大出生“有问题”</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>印尼雅加达警察长表示，印尼正搜寻据信与雅加达爆炸袭击者有关的“恐怖窝点”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160115_science_supernova" target="bbc-mirror">天文学家发现比整个银河更亮的超新星</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/01/160114_tw_letter_election_kmt" target="bbc-mirror">台湾来鸿：国民党兵败如山倒？</a>
 </h2>
 <p>台湾总统及立法院改选即将举行投票，执政的国民党被广泛预期将会双双落败，在台湾舆论上呈现一片该党将兵败如山倒的气氛。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_oscars_nomination" target="bbc-mirror">影片《神鬼猎人》获12项奥斯卡奖提名</a>
-</h2>
-<p>电影《神鬼猎人》成为今年获得最多奥斯卡奖提名的影片。紧随其后的是影片《疯狂的麦克斯：狂暴之路》获10项提名。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
