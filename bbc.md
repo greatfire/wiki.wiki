@@ -33,7 +33,7 @@
 </h2>
 <p>台湾总统及立法院改选即将举行投票，执政的国民党被广泛预期将会双双落败，在台湾舆论上呈现一片该党将兵败如山倒的气氛。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_oscars_nomination" target="bbc-mirror">影片《神鬼猎人》获12项奥斯卡奖提名</a>
 </h2>
