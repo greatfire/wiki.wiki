@@ -63,7 +63,7 @@
 </h2>
 <p>反对派指责英拉利用此计划中饱私囊；英拉否认参与此计划，还表示该计划的目的是帮助农民。如果被判有罪，英拉面临最长10年有期徒刑。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_north_korea_china" target="bbc-mirror">“中国将支持对朝鲜展开新一轮制裁”</a>
 </h2>
