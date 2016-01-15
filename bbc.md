@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160115_vid_lumiere_festival" target="bbc-mirror">视频：灯节点亮伦敦古建筑</a>
+</h2>
+<p>伦敦市中心举行当地有史以来最大规模的灯节，为历史悠久的建筑带来新的色彩。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160115_britain_focus_royal_mail_500" target="bbc-mirror">漫话英伦：皇家邮政500年</a>
 </h2>
 <p>1516年，英王亨利八世给Brian Tuke封爵，任命他为Master of the Posts，“邮件总管”。</p>
@@ -39,7 +45,13 @@
 </h2>
 <p>美国共和党总统候选人竞争白热化，领跑的特朗普炮轰对手生在加拿大，资格“有问题” 。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160115_coc_officials_investigation" target="bbc-mirror">大家谈中国：要让省长反思得付出多大代价？</a>
+</h2>
+<p>中央纪委监察部的官员证实四川省长魏宏涉嫌违纪正在“反省思过” 。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_china_corruption_ling-wancheng" target="bbc-mirror">中国首次承认就令完成案处理与美国沟通</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_oscars_nomination" target="bbc-mirror">影片《神鬼猎人》获12项奥斯卡奖提名</a>
 </h2>
 <p>电影《神鬼猎人》成为今年获得最多奥斯卡奖提名的影片。紧随其后的是影片《疯狂的麦克斯：狂暴之路》获10项提名。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_japan_comfort_women" target="bbc-mirror">日本议员撤回称慰安妇是“妓女”发言</a>
-</h2>
-<p>日本自民党议员樱田义孝撤回在该党会议上称慰安妇是“作为一种职业的妓女”的发言，并向造成困扰的相关人士由衷道歉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_2016twelection_shoutouzu" target="bbc-mirror">关键的百分之六：台湾大选中的首投族</a>
-</h2>
-<p>此次台湾大选选民约1881万左右，其中“首投族”则约有129万人，比上届多了近10万人，可说是足以左右结果的关键族群。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
