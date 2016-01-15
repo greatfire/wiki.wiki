@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_swiss_refugee_assets" target="bbc-mirror">瑞士要求难民上缴贵重资产 称反应选民意愿</a>
+</h2>
+<p>瑞士政府要求庇护申请者把自己超过1000美元的资产上缴，以支付他们在瑞士居留期间的各项费用。瑞士官员对这个政策进行了辩护。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_china_hk_bookseller" target="bbc-mirror">香港中联办官员：十分关注李波事件</a>
 </h2>
 <p>清华大学法学院院长王振民接任香港中联办法律部部长，他回应对于铜锣湾书店店员失踪案表示，中联办非常关注事件。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_vietnam" target="bbc-mirror">越南总理阮晋勇可能在新政府中失去位置</a>
 </h2>
@@ -99,13 +105,13 @@
 </h2>
 <p>1516年，英王亨利八世给Brian Tuke封爵，任命他为Master of the Posts，“邮件总管”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160115_video_china_media_taiwan_election" target="bbc-mirror">视频：大陆媒体怎么报道台湾大选?</a>
 </h2>
 <p>台湾大选投票即将开始，在海峡对岸的大陆，媒体又是如何关注和报道这次选举的呢？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160115_fooc_malaysia_religion" target="bbc-mirror">记者来鸿：大马华裔眼中的宗教和谐</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中国政府周五首次承认就令完成一案正在处理中，并与美国政府沟通。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160115_vid_taiwan_election_pig_farmers" target="bbc-mirror">视频：台湾大选中的猪肉课题</a>
-</h2>
-<p>在即将举行的总统选举中，是否开放美国瘦肉精猪肉”再次成为了话题，面对美国猪肉价格的冲击，业者们希望得到政府的支持。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
