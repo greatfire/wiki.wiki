@@ -122,7 +122,7 @@
 </h2>
 <p>这家中东媒体在美国的分支2013年开播时豪言，要做深刻报道，抛弃美国电视的不良风气，但收视率一直不佳。CEO日前称，其运营模式已无法应对美国传媒市场的经济挑战。                Suzanne DeChillo/The New York Times                在以5亿美元收购戈尔创立的Current有线电视台后，半岛电视台美国频道于2013年8月正式开播。                2013年，半岛电视台美国频道(Al Jazeera America) 在万众期待中开播，当时承诺以冷静严肃的态度播报美国新闻。如今，这一频道却将于今年4月底停播。该决议是在本...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160114/c14db-passin/" target="nyt-mirror">朝鲜：一个对冲基金经理眼中的未来财富之地</a>
 </h2>
