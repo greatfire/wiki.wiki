@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_taiwan_election_armitage_us_china_relations" target="bbc-mirror">美前副国务卿阿米蒂奇：台湾不再是中美关系的地雷</a>
+</h2>
+<p>美国前副国务卿阿米蒂奇周四（1月14日）在华盛顿对BBC中文网表示，他不再认为台湾是中美关系之间的阻碍。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160114_france_renault_raids" target="bbc-mirror">雷诺工厂遭搜查“未发现排放作假软件”</a>
 </h2>
 <p>法国环境部长罗雅尔表示，雷诺汽车柴油发动机被查出超过废气排放限制，但未发现这些车辆装有在检测时作假的软件。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_philippines_us_navy" target="bbc-mirror">菲律宾建议与美国一起在南海水域巡逻</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>日本自民党议员樱田义孝撤回在该党会议上称慰安妇是“作为一种职业的妓女”的发言，并向造成困扰的相关人士由衷道歉。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_2016twelection_shoutouzu" target="bbc-mirror">关键的百分之六：台湾大选中的首投族</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160114_vid_taiwan_panel1_promo" target="bbc-mirror">预告：台湾大选开票直播</a>
 </h2>
 <p>BBC中文网主编李文与专家分析台湾大选结果，敬请留意1月16日台北时间晚上七时（格林尼治标准时间1100）在这里的直播。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160114_fooc_famous_faces_in_china" target="bbc-mirror">记者来鸿：中国象征—毛泽东还是肯德基？</a>
-</h2>
-<p>新中国的创始人毛泽东主席还是肯德基的创始人桑德斯上校？现在在中国，谁的面孔你想躲也躲不开？共产党最崇敬谁呢？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
