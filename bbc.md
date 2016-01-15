@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160115_science_supernova" target="bbc-mirror">天文学家发现比整个银河更亮的超新星</a>
+</h2>
+<p>天文学家自去年六月发现这个超新星，不过现时还是持续释放大量能量。在高峰时，这个超新星爆炸比起一般超新星强200倍，亮度比我们的太阳强5700亿倍。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_china_military_marines_desert_drill" target="bbc-mirror">中国海军陆战队首次新疆冬训  穿越5900公里</a>
 </h2>
 <p>在中国首次允许向海外派遣反恐部队后数天，中国海军陆战队开始在西部省区新疆训练。该区域距离最近的海域距离超过2000公里。</p>
@@ -26,6 +32,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_taiwan_election_chiayi_pig_farmers" target="bbc-mirror">台湾大选：养猪户称“瘦肉精美猪不是问题重点”</a>
 </h2>
 <p>“开放含有瘦肉精的美国猪肉进口”在两次台湾总统候选人辩论会上都成为攻防重点。但养猪业者们表示，“瘦肉精美猪才不是问题重点”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_un_bribe_heidi_hong_piao_plead" target="bbc-mirror">涉联合国官员贿赂案中国女商人认罪</a>
+</h2>
+<p>前联合国大会主席约翰·阿什腐败案有最新进展，已归化为美国公民的涉案中国女商人朴虹在美国一所法院承认参与了贿赂。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -39,7 +51,7 @@
 </h2>
 <p>法国环境部长罗雅尔表示，雷诺汽车柴油发动机被查出超过废气排放限制，但未发现这些车辆装有在检测时作假的软件。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_philippines_us_navy" target="bbc-mirror">菲律宾建议与美国一起在南海水域巡逻</a>
 </h2>
@@ -63,7 +75,7 @@
 </h2>
 <p>日本自民党议员樱田义孝撤回在该党会议上称慰安妇是“作为一种职业的妓女”的发言，并向造成困扰的相关人士由衷道歉。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_2016twelection_shoutouzu" target="bbc-mirror">关键的百分之六：台湾大选中的首投族</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160114_vid_jakarta_attacks_scene" target="bbc-mirror">BBC视频：雅加达连环爆炸现场</a>
 </h2>
 <p>印尼首都雅加达多处地点发生爆炸和枪击，雅加达警长表示，是IS“伊斯兰国”组织发动是此袭击。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_2016tw_election_zheng-qiu" target="bbc-mirror">台湾大选：爆料“两天王”选举前最后一搏</a>
-</h2>
-<p>台湾两政治人物邱毅与蔡正元，在台湾大选前再“爆料”指控民进党总统参选人蔡英文收受4.5亿台币政治献金，遭民进党提告。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160114_press_review" target="bbc-mirror">英媒：中国当局批捕著名维权律师</a>
-</h2>
-<p>中国半年前被拘押的数名维权律师被正式批捕和控罪，成为周四（1月14日）英国多家媒体关注的焦点。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
