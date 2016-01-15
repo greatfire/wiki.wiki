@@ -21,7 +21,7 @@
 </h2>
 <p>中新社引述中国探月工程副总指挥刘继忠表示，嫦娥四号任务将首次实现人类探测器在月球背面的软着陆。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160115_vid_lumiere_festival" target="bbc-mirror">视频：灯节点亮伦敦古建筑</a>
 </h2>
