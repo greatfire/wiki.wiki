@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160115_china_us_haier_ge" target="bbc-mirror">中资收购潮:海尔54亿收购通用家电业务</a>
+</h2>
+<p>中国电器制造商青岛海尔宣布，斥资54亿美元收购美国通用电气公司GE的家电业务资产，此为中国企业在美国规模第三大的收购案。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_china_sansha_investment" target="bbc-mirror">海南三沙永兴机场 拟开通民航业务</a>
 </h2>
 <p>中国最南端的地级市海南省三沙市今年将开通永兴机场民航业务。此外，该市将引进大企业注册登记，突破融资机制，促进对外开放。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>瑞士政府要求庇护申请者把自己超过1000美元的资产上缴，以支付他们在瑞士居留期间的各项费用。瑞士官员对这个政策进行了辩护。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_china_hk_bookseller" target="bbc-mirror">香港中联办官员：十分关注李波事件</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>BBC记者暗访土耳其境内的拘留营；有被拘押难民指称土耳其强迫遣返叙利亚人。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_election_day" target="bbc-mirror">台湾大选投票在即 　蔡英文有望打破历史</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160115_video_china_media_taiwan_election" target="bbc-mirror">视频：大陆媒体怎么报道台湾大选?</a>
 </h2>
 <p>台湾大选投票即将开始，在海峡对岸的大陆，媒体又是如何关注和报道这次选举的呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160115_fooc_malaysia_religion" target="bbc-mirror">记者来鸿：大马华裔眼中的宗教和谐</a>
-</h2>
-<p>马来西亚，哥打巴鲁是有名的“伊斯兰城”。但是，记者听一名华裔佛教徒说，这里各宗教、各种族相处其实非常融洽。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
