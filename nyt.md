@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160115/c15grindr/" target="nyt-mirror">美国同志社交应用Grindr找到中国伙伴</a>
+</h2>
+<p>主做游戏开发的北京昆仑成了Grindr的大股东。这笔交易让这家中国公司有机会扩展到核心业务之外的领域和海外市场。Grindr宣称有200万每日活跃用户。                Grindr                Grindr是一款针对男同性恋者的约会和社交应用，每天有200万活跃用户。Grindr试过取悦其他群体，但这些努力大多虎头蛇尾。                受男同性恋欢迎的约会和社交应用Grindr给自己找到了一段姻缘。该公司周一宣布，已将大部分股份出售给中国游戏公司北京昆仑万维科技股份有限公司。作为创业公司，Grindr已成立六年，此次交易对其估值为1.55亿美元...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160114/cc14well-taichi/" target="nyt-mirror">厌烦去健身房？试试打太极（英文）</a>
 </h2>
 <p>动作缓慢、需配合深呼吸的太极，对老年人、身体虚弱者及“对健身房感到厌烦的人”颇有吸引力。研究证明打太极有助于减少心血管疾病风险。（中文网欢迎读者试译本文。）                Jodi Hilton for The New York Times                玛丽·彼得森在家附近的Nahant海滩练习太极。                摘要：太极是一项动作缓慢、需要配合以深呼吸的非传统类型运动，对老年人、身体虚弱的人以及“对健身房感到厌烦的人”来说，打太极是一项有吸引力的运动。虽然研究数据有限，但太极打的确有助于减少心血管疾病风险，能够降低总胆固醇和甘油三酯的水平...</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160115/c15indonesia/" target="nyt-mirror">雅加达恐袭之后，东南亚担心ISIS扩张</a>
 </h2>
@@ -44,7 +50,7 @@
 </h2>
 <p>《纽约时报》关于空壳公司在美国购买高端地产的报道引发了当局对非法资金流入楼市的关注。美国政府将采取新措施。在曼哈顿，300万美元以上的交易需上报买主身份。                Edward Caruso for The New York Times                《纽约时报》对时代华纳中心共管公寓进行调查后发现，过去十年里一些隐藏身份的业主，受到过政府的调查。                由于担心非法资金流入豪宅市场，美国财政部(Treasury Department)在周三表示，该机构将开始确认并追踪高端房产的秘密买家。这项举措将先从美国两个主要的全球财富聚集地开...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160115/c15krastev/" target="nyt-mirror">普京为什么喜欢特朗普</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160114/cc14well-taichi/" target="nyt-mirror">厌烦了去健身房？试试打太极（英文）</a>
 </h2>
 <p>动作缓慢、需配合深呼吸的太极，对老年人、身体虚弱者及“对健身房感到厌烦的人”颇有吸引力。研究证明打太极有助于减少心血管疾病风险。（中文网欢迎读者试译本文。）                Jodi Hilton for The New York Times                玛丽·彼得森在家附近的Nahant海滩练习太极。                摘要：太极是一项动作缓慢、需要配合以深呼吸的非传统类型运动，对老年人、身体虚弱的人以及“对健身房感到厌烦的人”来说，打太极是一项有吸引力的运动。虽然研究数据有限，但太极打的确有助于减少心血管疾病风险，能够降低总胆固醇和甘油三酯的水平...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160114/c14taiwanpreview/" target="nyt-mirror">台湾大选前瞻：蔡英文和她的对手们</a>
-</h2>
-<p>民进党候选人蔡英文有望在周六的选举中成为首位女总统。国民党可能首次失去立法院控制权。“六四”学生领袖吾尔开希、蒋介石曾孙蒋万安、“白狼”张安乐等都将参选立委。                Pool photo by Chuck Chen                在上月的首次电视辩论前，三位台湾总统候选人亮相，从左至右：宋楚瑜、朱立伦、蔡英文。                                    Pichi Chuang/Reuters                    朱立伦                                        Pichi...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
