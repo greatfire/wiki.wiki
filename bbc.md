@@ -87,7 +87,7 @@
 </h2>
 <p>2015年，印尼、马来西亚和新加坡都警告国民要预防由圣战组织发起的攻击。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160114_vid_taiwan_election_hongkong_vox" target="bbc-mirror">视频：香港青年看台湾总统大选</a>
 </h2>
