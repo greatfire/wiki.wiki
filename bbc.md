@@ -21,7 +21,7 @@
 </h2>
 <p>越南共产党准备挑选新班子，越南总理可能要离职，但是他似乎把几个亲信安排到了关键的领导岗位上。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_world_france_meidcal_trial" target="bbc-mirror">法国止痛新药实验出事　致一人脑死亡</a>
 </h2>
