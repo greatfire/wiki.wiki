@@ -51,7 +51,7 @@
 <i>[</i><i>摘编自其它媒体，不代表德国之声观点</i><i>]</i></p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HeKf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟准备取消对伊朗制裁</a>
 </h2>
@@ -80,7 +80,7 @@
 <b>使用我们的</b><b>App</b><b>，阅读文章更方便！给</b><b>yingyong@dingyue.info</b><b>发送一封空白电子邮件就能得到软件和相关信息！</b></p>
 </p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HeG4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰国前总理英拉出庭</a>
 </h2>
@@ -295,7 +295,7 @@
 此外，同样位于北威州的莱茵贝尔格（Rheinberg）市政府于日前宣布，将取消今年的狂欢节游行活动。该市的一名官方代表承认，狂欢节游行队伍经过一座难民收容所附近是取消游行活动的原因之一。因为这次游行活动的主办方无法在短时间内拿出成熟的安保计划。但游行队伍经过难民收容所附近不是让该市作出取消决定的唯一理由。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1He5v?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">遣返非法难民到底有多难</a>
 </h2>
