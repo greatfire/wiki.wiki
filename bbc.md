@@ -111,7 +111,7 @@
 </h2>
 <p>台湾将于周六（16日）举行大选， 此次选举的关注焦点之一是民进党总统候选人蔡英文能否击败执政国民党总统候选人朱立伦，成为台湾有史以来第一位女总统。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160115_vid_lumiere_festival" target="bbc-mirror">视频：灯节点亮伦敦古建筑</a>
 </h2>
