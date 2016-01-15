@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160115/t15oscarnoms/" target="nyt-mirror">奥斯卡小金人究竟是黑是白？</a>
+</h2>
+<p>1月14日，奥斯卡提名名单揭晓，表演奖项提名再一次全部落入白人之手。虽然主办方请来黑人主持，但有人质疑，美国电影艺术与科学学院选择品味的种族本质依旧单一。                Jasin Boland/Warner Bros. Pictures, via Associated Press                汤姆·哈迪在电影《疯狂的麦克斯4》中饰演麦克斯·洛克坦斯基。                洛杉矶――星期四，奥斯卡奖投票者们把大量荣誉授予了《荒野猎人》(The Revenant)和《疯狂的麦克斯4：狂暴之路》(Mad Max: Fury Road)，包括最佳影片提名...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160115/cc15well-food/" target="nyt-mirror">美食当前，单身女孩更能抗拒诱惑？（英文）</a>
 </h2>
 <p>一项研究发现，单身者更容易保持身材苗条，因为吃饭总是从简。但另一项研究却发现，两个人生活，饮食结构往往更健康。（中文网欢迎读者试译本文。）                Sasha Maslov for The New York Times                                摘要：一项研究发现，单身的人更容易身材苗条，因为吃饭总是从简，一杯酸奶就算是晚餐。但另有研究说，两个人一起生活，饮食结构往往更丰富，摄取水果蔬菜也更多。On a recent morning, my run took me past our local bagel shop, just earl...</p>
@@ -141,12 +147,6 @@
 <p>关于好莱坞性别平等的最新报告称，去年票房最高的250部美国影片中有9%出自女导演之手，比2014年有所提高。而至少有一位女导演的影片往往会雇佣更多女性幕后人员。                Richard Cartwright/Universal Pictures                伊丽莎白·班克斯（左）和海莉·斯坦菲尔德在《完美音调2》的片场。                关于好莱坞性别平等的最新调查发现，去年票房最高的250部美国影片中有9%出自女导演之手。这听起来也许没什么了不起的，但是与2014年时仅占7%相比有所提高。2015年的比例与1998年的差不多。今年是圣迭戈...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160113/t13well-how-period/" target="nyt-mirror">美国正流行哪些“大姨妈”跟踪APP?</a>
-</h2>
-<p>经期一度被认为是难以启齿的字眼，经期跟踪APP帮助人们转变了对月经的态度。它们可利用输入的数据计算出准确的月经周期，在经期延迟时向年轻女孩发出警报 ……                Getty Images                                我的女儿18岁，她很清楚自己经期的准确时间。从6月开始，她每个月都将自己的月经周期输入一款叫做Clue的流行经期跟踪app（应用程序），并将其设定为提前两天向她推送提醒消息。“这简直太棒了，”她说，“之前我就没刻意去计算过经期，以后也用不着再操这份心啦。”她会这么说只是因为她像很多年轻女子一样，实在是太忙了，正如她的原话说的，...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
