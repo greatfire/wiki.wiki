@@ -45,7 +45,7 @@
 </h2>
 <p>中国政府周五首次承认就令完成一案正在处理中，并与美国政府沟通。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160115_vid_taiwan_election_pig_farmers" target="bbc-mirror">视频：台湾大选中的猪肉课题</a>
 </h2>
