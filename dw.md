@@ -17,6 +17,125 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HeEs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">路透社：习近平扮演中东“协调员”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）路透社报道习近平即将出访沙特、伊朗等国的消息时评价称，虽然中国也依赖于中东地区的石油供应，但是涉及到中东地区的外交问题时，中国更倾向于让包括美国、英国、法国和俄罗斯在内的另外4个联合国安理会常任理事国参与解决。</p>
+<p>
+不过从叙利亚冲突演变的过程来看，中国似乎正在改变自己的外交策略，寻求更多的参与。最近中国甚至同时邀请叙利亚外交部长以及叙利亚国内反对派的外长进京举行谈话。</p>
+<p>
+本周五，中国外交部发言人陆慷称，应沙特阿拉伯王国国王萨勒曼、埃及阿拉伯共和国总统塞西、伊朗伊斯兰共和国总统鲁哈尼邀请，中国国家主席习近平将于1月19日至23日对上述三国进行国事访问。</p>
+<p>
+2009年胡锦涛作为中国国家主席出访过沙特阿拉伯之后，中国最高国家领导人没有再出访过这个国家。中国国家领导人对伊朗的最后一次出访则时间更为久远。2002年江泽民作为国家主席最后一次访问伊朗。</p>
+<p>
+今年年初，沙特阿拉伯处死了什叶派知名神职人员尼姆尔（Nimr Baker al-Nimr）和其他46人。逊尼派为主的沙特和什叶派为主的伊朗之间矛盾冲突一再升级。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18982594/18955856" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18955856_401,00.jpg" alt="Iran Saudische Botschaft in Teheran gestürmt" title="1月初，示威者冲击了沙特驻德黑兰使馆"></a>
+<p>1月初，示威者冲击了沙特驻德黑兰使馆</p>
+</div> <p>
+伊朗国内的抗议者冲击了沙特驻德黑兰大使馆和位于马什哈德的领事馆。之后沙特宣布与伊朗断交，并中止与伊朗之间的全部商贸联系，同时还禁止伊朗朝觐者前往麦加朝觐。</p>
+<p>
+上周，中国派出特使前往沙特和伊朗，呼吁两国保持冷静，消除分歧。</p>
+<p>
+中国现代国际关系研究院副院长李绍先说，北京政府必须参与中东事务，但是他强调中国扮演的角色同世界其它超级大国不同。</p>
+<p>
+他说："中东问题是检验超级大国的试金石。如果一个国家在那里谋求霸权，那中东便可能成为其葬身之所。"他补充说，中国并没有在中东地区谋求霸权的打算。</p>
+<p>
+中东地区对中国而言也意味着很多的风险。中国国内已经存在因宗教和政治问题而起的矛盾冲突，影响着国内部分地区的稳定。</p>
+<p>
+中国同时也担心新疆维吾尔族当中出现宗教极端化的现象。最近几年新疆地区暴力案件频发，北京政府指责这些暴力案件的背后隐藏着境外极端伊斯兰组织的影子。</p>
+<p>
+本周，中国方面表示要深化同阿拉伯世界在防卫和反恐之间的合作关系，今后双方将加强信息情报交换以及反恐训练合作。</p>
+<p>
+中国官方称，一些维吾尔人前往叙利亚和伊拉克加入"伊斯兰国"恐怖组织。</p>
+<p>
+去年11月，"伊斯兰国"宣称杀死了一名在中东地区被绑架的中国公民。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HeF4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">海尔54亿收购通用电气家电业务</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据美联社报道，作为全球最大的家电生产商，中国海尔集团将收购通用电气（General Electric Co.）的家电业务以扩大其在美国和全球市场的占有率，交易价格为54亿美元。</p>
+<p>
+这一收购决定在周五正式宣布，目前海尔正在试图转型成为一个高端品牌。而通用电气正在将重心从传统业务领域（包括家电）转向尖端技术领域，比如医疗设备和清洁能源。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%8E%8B%E5%81%A5%E6%9E%97%E5%86%8D%E5%87%BA%E6%89%8B-%E4%B8%87%E8%BE%BE%E4%B9%B0%E4%B8%8B%E5%A5%BD%E8%8E%B1%E5%9D%9E%E4%BC%A0%E5%A5%87/a-18973895" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">王健林再出手 万达买下好莱坞“传奇”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>万达集团以35亿美元的价格收购美国传奇影业公司，这是迄今中国企业在海外最大的一桩文化并购交易。董事长王健林表示，并购使万达影视控股公司成为全球收入最大的电影企业。 (12.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%B2%E4%B8%8A%E6%9C%80%E5%A4%A7%E5%AE%97%E4%B8%AD%E5%8C%96%E5%B7%A8%E8%B5%84%E6%94%B6%E8%B4%AD%E5%BE%B7%E5%9B%BD%E6%9C%BA%E6%A2%B0%E5%88%B6%E9%80%A0%E5%95%86/a-18971093" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">史上最大宗！中化巨资收购德国机械制造商</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国著名特种机械制造商克劳斯玛菲被中国国有企业—中国化工集团收购。这将是中企迄今在德国的最大投资行为。
+(11.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%90%BD%E5%85%A5%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%89%8B%E4%B8%AD%E7%9A%84%E5%BE%B7%E5%9B%BD%E5%85%AC%E5%8F%B8/a-18355516" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">落入中国人手中的德国公司</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国公司对德国企业的收购热潮依然不减。被收购的企业境况如何？中方的影响力有多大？ (01.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>两家公司还就建立战略性伙伴关系达成了协议，未来将在网络、医疗和先进制造技术领域展开合作。双方表示，这一收购交易仍有待通过相关国家的反垄断审批。</p>
+<p>
+这已经是本周之内宣布的第三宗交易金额超过10亿美元的中国企业海外并购案。周二，万达集团宣布以35亿美元的价格收购好莱坞传奇影业（Legendary Entertainment）的决定。而就在前一天，国有的中国化工集团收购了德国特种机械制造商克劳斯玛菲（KraussMaffei），交易价格约合10亿美元。</p>
+<p>
+中国企业正处在海外并购热潮之中，它们寻找的目标是可以帮助其提高在国内竞争实力以及扩展全球市场份额的技术和品牌。</p>
+<p>
+总部位于青岛的海尔集团在全球设有21个工业园区，其主打产品包括冰箱、洗衣机等其它家用电器。2014年，该集团总营业额达到326亿美元。</p>
+<p>
+海尔方面表示，这次的收购交易将由青岛海尔股份有限公司出面完成。海尔集团在该上市公司中持有41%的股份。</p>
+<p>
+通用家电总部位于美国肯塔基州的路易维尔，2014年公布的总营业额为59亿美元。该集团拥有1万2千名雇员，其中96%在美国境内。</p>
+<p>
+收购交易双方表示，在并购完成之后，通用电气的家电产品将获得更多进入中国消费市场的机会。交易内容还包括通用电气在墨西哥家电公司Mabe所持有的48.4%股份。这两家公司已经以合资方式运营长达28年时间。</p>
+<p>
+"这是双方战略合作的新起点，相信双方的全面战略合作必将为两家公司的利益攸关方带来更高的价值"，海尔集团董事长张瑞敏表示。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18982606/17594149" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17594149_404,00.jpg" alt="General Electrics CEO Jeffrey Immelt" title="通用电气总裁伊梅尔特"></a>
+<p>通用电气总裁伊梅尔特</p>
+</div>
+<p>"海尔目前已经明确聚焦于在美国市场的发展，在这里建立生产基地，并且进一步加大投资"，通用电气CEO伊梅尔特（Jeff Immelt）在一份联合声明中表示，"此外，我们认为双方的合作有利于通用电气的品牌在中国扩大知名度。"</p>
+<p>
+通用电气此前曾经宣布要将其家电业务以33亿美元出售给瑞典的伊莱克斯（Electrolux）。但是在去年12月，这一收购案又被叫停，原因是美国反垄断机构对此提出异议。</p>
+<p>
+<b>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</b></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HeBi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：宪法专家要求改变难民政策</a>
 </h2>
 <p>
@@ -809,105 +928,6 @@ rechts
 ，以便为自己争取最有利的条款，但是仍然有争取与其达成妥协的可能。不过这对双方来说都是一项艰巨的任务-需要相互尊重和保持耐心。</p>
 <p>
 <b><i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></b></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hcue?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">达沃斯收回邀请 朝鲜怒了</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据路透社报道，朝鲜对于世界经济论坛收回对其与会的邀请表示不满，认为这"极为不公平"。在朝鲜近期实施核试验之后，世界经济论坛组织方拒绝让平壤参加1月下旬在瑞士达沃斯举行的会议。</p>
-<p>
-朝鲜通过其驻联合国日内瓦办事处代表向世界经济论坛的组织方发去一封信函，表示平壤曾希望能够有机会在这次会议上展示该国的经济发展状况，促进经济合作。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%BE%BE%E6%B2%83%E6%96%AF%E5%B3%B0%E4%BC%9A%E8%81%9A%E7%84%A6%E7%AC%AC%E5%9B%9B%E6%AC%A1%E5%B7%A5%E4%B8%9A%E9%9D%A9%E5%91%BD/a-18976150" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">达沃斯峰会聚焦"第四次工业革命"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在数以千计的安全力量保护下，世界论坛会议第46届年会定于2016年1月20日至23日在瑞士冬季度假胜地达沃斯召开。因再度进行核试验，朝鲜被拒绝与会。
-(13.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B0%A2%E5%BC%B9%E5%8E%9F%E5%AD%90%E5%BC%B9%E6%9C%9D%E9%B2%9C%E5%88%B0%E5%BA%95%E5%9C%A8%E6%90%9E%E5%95%A5/a-18965493" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">氢弹？原子弹？朝鲜到底在搞啥？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>朝鲜官方宣称1月6日成功试爆氢弹，但外界对此高度质疑。为何氢弹爆炸难以判断？它和原子弹的区别何在？ (09.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E7%A7%B0%E6%B0%A2%E5%BC%B9%E8%AF%95%E9%AA%8C%E6%88%90%E5%8A%9F-%E5%90%84%E5%9B%BD%E7%82%B8%E5%BC%80%E4%BA%86%E9%94%85/a-18962603" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜称氢弹试验成功 各国“炸开了锅”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p> 朝鲜6日宣布首次成功进行氢弹试验后，中国表示未被提前告知，将传唤朝鲜大使。虽然消息尚未被各方证实，日、韩、德、美、英、法、俄，以及欧盟和北约皆作出回应。 (06.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%8B%BF%E6%9C%9D%E9%B2%9C%E6%B2%A1%E8%BE%99%E4%BA%86/a-18965208" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国拿朝鲜没辙了？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>朝鲜主要的外交保护国—中国对平壤宣布的氢弹试验一如既往地表示“坚决反对”。专家认为，面对这个固执任性的邻国，磨破嘴皮的中国不但左右为难，而且束手无策。 (07.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>朝鲜中央通讯社（KCNA）报道称："该信函强调，世界经济论坛将要为其针对朝鲜民主主义人民共和国采取的不友善行动所造成的后果负责。"</p>
-<p>
-上周三，朝鲜自称试爆了一枚氢弹，尽管美国以及不少军事专家都怀疑平壤的武器装备技术是否真的达到了这样的水平。这是朝鲜第四次举行核试验，引发了邻国和美国的强烈谴责。</p>
-<p>
-周三，世界经济论坛表示，收回对朝鲜代表团参加达沃斯年会的邀请。</p>
-<p>
-原本这将成为18年来朝鲜第一次出席这一由来自世界各地的政界、商界和娱乐界精英出席的会议。</p>
-<p>
-朝鲜在上述信函中指出，是论坛组织方"多次"请求朝鲜代表团在达沃斯年会上展示该国近年来取得的经济进步，发展友好关系，平壤方面才接受这一邀请的。</p>
-<p>
-"论坛方的行为让（我们）想起某些坚持对共和国采取极端敌对政策的分子，这样的做法是极为不公平的"，信函还写道。</p>
-<p>
-世界经济论坛执行董事勒斯勒尔（Philipp Roesler）对路透社记者表示："我们认为，在核试验发生后，（朝鲜）已不可能进行符合世界经济论坛精神的国际对话。"</p>
-<p>
-朝鲜方面原计划任命外长李洙墉为代表团团长参加世界经济论坛。李曾经作为朝鲜驻联合国日内瓦公使在瑞士工作了二十年之久。</p>
-<p>
-周三，韩国对朝鲜发出警告，美国及其盟友正在制定更多的制裁措施，以达到让朝鲜感受"彻骨疼痛"的效果，同时呼吁中国发挥作用，对处于国际孤立之中的朝鲜施加影响力。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HcuJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新疆年内起草反对极端宗教势力法规</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据《中国日报》报道，今年新疆地区还将起草《反恐法》地方性执行指导文件。去年12月，中国全国人大常委会表决通过中国首部《反恐法》。该法律自2016年1月1日起施行。</p>
-<p>
-《中国日报》的报道中引述新疆自治区人大常委会主任乃依木·亚森在新疆人大的年度全体会议上的讲话时说："在反恐以及消灭宗教极端势力的问题上起草地方规范是今年立法工作的重点，这将为新疆打击恐怖主义和宗教极端势力提供稳固的法律支持。"</p>
-<p>
-最近几年，新疆地区成为中国国内暴力事件的多发地。几年来各类袭击案造成的死亡人数已经达到数百人。</p>
-<p>
-据自由亚洲电台报道，去年9月18日凌晨，新疆阿克苏地区拜城县发生严重暴力袭击事件，导致50人死亡，其中包括5名警察，另有50人受伤。该起恐袭事件发生在拜城县铁热克镇附近的一座煤矿。据称，数名维族人持刀袭击了该煤矿宿舍。袭击者还驾驶运煤车冲撞警车。事后当局封锁该区域，大批警察在直升机的协助下，搜捕涉案的维族人。</p>
-<p>
-北京方面认为新疆地区频发的恐怖袭击成因主要来自于境外极端伊斯兰组织的影响。但人权组织则对新疆境内是否存在与此联系的暴力集团表示怀疑，并认为，当地暴力产生于维族人对其文化和宗教活动受到限制的愤怒。中国否认在新疆有侵犯人权的做法。2014年，法院判处中国最著名的维族人权捍卫者、中央民族大学经济学副教授伊力哈木·吐赫提（Ilham Tohti）无期徒刑。</p>
-<p>
-今年年初，《新疆日报》报道新疆维吾尔族自治区党委书记张春贤在政协新年茶话会上的谈话内容时说，张春贤表示，去年新疆地区极端主义气氛已经显著减少，新疆地区实现社会的广泛稳定。</p>
-<p>
-去年1月，新疆维吾尔自治区第十二届人民代表大会常务委员会批准通过《乌鲁木齐市公共场所禁止穿戴蒙面罩袍的规定》，该规定自2月1日起施行。根据该规定，"乌鲁木齐市公共场所禁止穿戴蒙面罩袍，在公共场所穿戴其他宣扬宗教极端思想的服饰、佩戴或者使用徽章、器物、纪念品和标识、标志的，也都被禁止"。</p>
-<p>
-2014年，新疆多个政府机关曾在网站上发布通知，禁止公务员及在校师生在伊斯兰斋月期间封斋。当年年底，经新疆十二届人大常委会第十一次会议修订通过的《新疆维吾尔自治区宗教事务条例》中还规定，"不得利用仪容、服饰、标志、标识等，渲染宗教狂热，传递宗教极端思想"。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
