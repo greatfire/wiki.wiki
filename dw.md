@@ -48,7 +48,7 @@
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HeKT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利将遣返更多难民</a>
 </h2>
@@ -371,7 +371,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1He9Z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">男性难民泳池内性骚扰 被下“逐客令”</a>
 </h2>
