@@ -45,7 +45,7 @@
 </h2>
 <p>瑞士政府要求庇护申请者把自己超过1000美元的资产上缴，以支付他们在瑞士居留期间的各项费用。瑞士官员对这个政策进行了辩护。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_china_hk_bookseller" target="bbc-mirror">香港中联办官员：十分关注李波事件</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>《卫报》报道，据中共控制的报纸报道称，在北京被拘禁的瑞典的人权活动人士帮助“激进政治活动分子”“在中国挑事”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_china_change4" target="bbc-mirror">中国开始实施嫦娥四号探月任务</a>
 </h2>
