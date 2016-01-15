@@ -63,7 +63,7 @@
 </h2>
 <p>塞拉利昂官员证实，该国出现一起埃博拉死亡病例。去年11月7日，塞拉利昂曾宣布完全“清除”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_thailand_yingluck" target="bbc-mirror">泰国对前总理英拉渎职案展开庭审</a>
 </h2>
