@@ -21,7 +21,7 @@
 </h2>
 <p>2015年复活节周末发生的哈顿花园保险库劫案轰动英国，至今有7名窃贼落网罪成，至今还有1名嫌犯在逃。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_taiwan_finalnight" target="bbc-mirror">台湾大选：最后一夜三大党决战大台北</a>
 </h2>
