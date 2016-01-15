@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160115_vid_hatton_garden_heist_comic" target="bbc-mirror">视频：漫画描述伦敦保险库劫案</a>
+</h2>
+<p>2015年复活节周末发生的哈顿花园保险库劫案轰动英国，至今有7名窃贼落网罪成，至今还有1名嫌犯在逃。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_taiwan_finalnight" target="bbc-mirror">台湾大选：最后一夜三大党决战大台北</a>
 </h2>
 <p>台湾总统大选，三大党在15日时都选择在大台北地区举办最后一场替造势晚会，并都将2016总统大选气势带到最高峰。</p>
@@ -130,12 +136,6 @@
 <p>美国共和党总统候选人竞争白热化，领跑的特朗普炮轰对手生在加拿大，资格“有问题” 。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160115_coc_officials_investigation" target="bbc-mirror">大家谈中国：要让省长反思得付出多大代价？</a>
-</h2>
-<p>中央纪委监察部的官员证实四川省长魏宏涉嫌违纪正在“反省思过” 。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
