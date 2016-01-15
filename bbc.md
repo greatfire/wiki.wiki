@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_china_hk_bookseller" target="bbc-mirror">香港中联办官员：十分关注李波事件</a>
+</h2>
+<p>清华大学法学院院长王振民接任香港中联办法律部部长，他回应对于铜锣湾书店店员失踪案表示，中联办非常关注事件。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_vietnam" target="bbc-mirror">越南总理阮晋勇可能在新政府中失去位置</a>
 </h2>
 <p>越南共产党准备挑选新班子，越南总理可能要离职，但是他似乎把几个亲信安排到了关键的领导岗位上。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>反对派指责英拉利用此计划中饱私囊；英拉否认参与此计划，还表示该计划的目的是帮助农民。如果被判有罪，英拉面临最长10年有期徒刑。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_north_korea_china" target="bbc-mirror">“中国将支持对朝鲜展开新一轮制裁”</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>马来西亚，哥打巴鲁是有名的“伊斯兰城”。但是，记者听一名华裔佛教徒说，这里各宗教、各种族相处其实非常融洽。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_us_trump_cruz_canada" target="bbc-mirror">美国大选：特朗普轰对手加拿大出生“有问题”</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>在即将举行的总统选举中，是否开放美国瘦肉精猪肉”再次成为了话题，面对美国猪肉价格的冲击，业者们希望得到政府的支持。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_sichuan_mayor_weihong_investigation" target="bbc-mirror">中纪委：四川省长涉嫌违纪正“反省思过” 仍称同志</a>
-</h2>
-<p>从公众视野消失已近一个月，引发各种猜测，中纪委通报确认他涉嫌严重违纪，正在反省思过。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
