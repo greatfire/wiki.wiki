@@ -27,7 +27,7 @@
 </h2>
 <p>印尼雅加达警察长表示，印尼正搜寻据信与雅加达爆炸袭击者有关的“恐怖窝点”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160115_science_supernova" target="bbc-mirror">天文学家发现比整个银河更亮的超新星</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>菲律宾国防部披露，菲律宾提出希望能与美国海军一起在有争议的南中国海巡逻。美国海军部长雷·麦伯斯拒绝对此发表评论。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/01/160114_tw_letter_election_kmt" target="bbc-mirror">台湾来鸿：国民党兵败如山倒？</a>
 </h2>
