@@ -57,7 +57,7 @@
 </h2>
 <p>此次台湾大选选民约1881万左右，其中“首投族”则约有129万人，比上届多了近10万人，可说是足以左右结果的关键族群。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160114_alan_rickman_dies" target="bbc-mirror">哈里波特“斯内普”教授去世 终年69岁</a>
 </h2>
