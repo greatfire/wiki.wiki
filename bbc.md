@@ -33,7 +33,7 @@
 </h2>
 <p>瑞士政府要求庇护申请者把自己超过1000美元的资产上缴，以支付他们在瑞士居留期间的各项费用。瑞士官员对这个政策进行了辩护。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_china_hk_bookseller" target="bbc-mirror">香港中联办官员：十分关注李波事件</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>BBC记者暗访土耳其境内的拘留营；有被拘押难民指称土耳其强迫遣返叙利亚人。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_election_day" target="bbc-mirror">台湾大选投票在即 　蔡英文有望打破历史</a>
 </h2>
