@@ -81,7 +81,7 @@
 </h2>
 <p>刚刚闭幕的中国共产党第十八届中央纪律检查委员会第六次全体会议，发表公报称查处周、令消除政治隐患并强调继续反腐。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/01/160114_is_south_east_asia" target="bbc-mirror">新闻观察：东南亚面临的IS 威胁</a>
 </h2>
