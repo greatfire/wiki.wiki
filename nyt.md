@@ -98,7 +98,7 @@
 </h2>
 <p>当地媒体称已有数人身亡，预计死亡人数将继续上升。印尼首都雅加达市中心发生一系列枪击及爆炸事件，当地媒体称目前已有数人遇难。相关文章:纽约时报中文网 国际纵览</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160114/t14fridayfile/" target="nyt-mirror">20年前，《傲慢与偏见》在美成为一个现象</a>
 </h2>
