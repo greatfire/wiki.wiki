@@ -75,7 +75,7 @@
 </h2>
 <p>BBC记者暗访土耳其境内的拘留营；有被拘押难民指称土耳其强迫遣返叙利亚人。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_election_day" target="bbc-mirror">台湾大选投票在即 　蔡英文有望打破历史</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>美国共和党总统候选人竞争白热化，领跑的特朗普炮轰对手生在加拿大，资格“有问题” 。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160115_coc_officials_investigation" target="bbc-mirror">大家谈中国：要让省长反思得付出多大代价？</a>
 </h2>
