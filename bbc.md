@@ -27,7 +27,7 @@
 </h2>
 <p>美国前副国务卿阿米蒂奇周四（1月14日）在华盛顿对BBC中文网表示，他不再认为台湾是中美关系之间的阻碍。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160114_france_renault_raids" target="bbc-mirror">雷诺工厂遭搜查“未发现排放作假软件”</a>
 </h2>
