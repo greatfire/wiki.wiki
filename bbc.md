@@ -129,7 +129,7 @@
 </h2>
 <p>在中国首次允许向海外派遣反恐部队后数天，中国海军陆战队开始在西部省区新疆训练。该区域距离最近的海域距离超过2000公里。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_taiwan_election_chiayi_pig_farmers" target="bbc-mirror">台湾大选：养猪户称“瘦肉精美猪不是问题重点”</a>
 </h2>
