@@ -244,7 +244,7 @@
 在难民潮仍在源源不断涌入的压力之下（即使在寒冬之中，每天进入德国的难民仍然多达3千人），这样的担忧正在减弱。再加上更多的国家（科索沃、阿尔巴尼亚、黑山）被列入安全的来源国名单，这些国家的难民递交的避难申请如今可以予以拒绝。此外，关于摩洛哥和阿尔及利亚的安全级别问题也正在审议之中。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hdhh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：不能没有塔利班</a>
 </h2>
@@ -289,7 +289,7 @@
 <b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1He2r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国质疑默克尔难民政策声音渐高</a>
 </h2>

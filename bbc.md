@@ -27,7 +27,7 @@
 </h2>
 <p>分析人士说，中国是朝鲜的盟友和主要经济来源，中方对朝鲜实施制裁或给该国经济带来严重后果。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160115_uk_tim_space_walk" target="bbc-mirror">皮克成为首位代表英国行走太空的宇航员</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中新社引述中国探月工程副总指挥刘继忠表示，嫦娥四号任务将首次实现人类探测器在月球背面的软着陆。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_turkey_syria_illegals" target="bbc-mirror">BBC调查：土耳其被指“强迫遣返”叙利亚难民</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>伦敦市中心举行当地有史以来最大规模的灯节，为历史悠久的建筑带来新的色彩。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160115_britain_focus_royal_mail_500" target="bbc-mirror">漫话英伦：皇家邮政500年</a>
 </h2>
