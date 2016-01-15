@@ -32,7 +32,7 @@
 </h2>
 <p>主做游戏开发的北京昆仑成了Grindr的大股东。这笔交易让这家中国公司有机会扩展到核心业务之外的领域和海外市场。Grindr宣称有200万每日活跃用户。                Grindr                Grindr是一款针对男同性恋者的约会和社交应用，每天有200万活跃用户。Grindr试过取悦其他群体，但这些努力大多虎头蛇尾。                受男同性恋欢迎的约会和社交应用Grindr给自己找到了一段姻缘。该公司周一宣布，已将大部分股份出售给中国游戏公司北京昆仑万维科技股份有限公司。作为创业公司，Grindr已成立六年，此次交易对其估值为1.55亿美元...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160114/cc14well-taichi/" target="nyt-mirror">厌烦去健身房？试试打太极（英文）</a>
 </h2>
@@ -140,7 +140,7 @@
 </h2>
 <p>买下沃尔沃之后，吉利把管理工作交给瑞典高管，并提供大笔研发资金，一座投资5亿美元的沃尔沃汽车厂也在北美动工。在美国车市重现繁荣之际，沃尔沃又回来了。                Fabrizio Costantini for The New York Times                沃尔沃在底特律车展上推出S90轿车。其运动型多功能车XC90还获得了2015年度最佳新款卡车大奖。                美国汽车行业创下销售记录，为那些规模最大的汽车生产商带来大笔收入。它们将资金投入研发新车型，并在本周举行的一年一度的北美国际车展(North American Interna...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160114/t14filmstudy/" target="nyt-mirror">好莱坞卖座电影背后的女电影人</a>
 </h2>
