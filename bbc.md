@@ -39,7 +39,7 @@
 </h2>
 <p>菲律宾国防部披露，菲律宾提出希望能与美国海军一起在有争议的南中国海巡逻。美国海军部长雷·麦伯斯拒绝对此发表评论。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/01/160114_tw_letter_election_kmt" target="bbc-mirror">台湾来鸿：国民党兵败如山倒？</a>
 </h2>
