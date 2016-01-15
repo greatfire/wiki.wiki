@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_un_bribe_heidi_hong_piao_plead" target="bbc-mirror">涉联合国官员贿赂案华裔女商人认罪</a>
+</h2>
+<p>前联合国大会主席约翰·阿什腐败案有最新进展，已归化为美国公民的涉案华裔女商人朴虹在美国一所法院承认参与了贿赂。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_un_bribe_heidi_hong_piao_plead" target="bbc-mirror">涉联合国官员贿赂案中国女商人认罪</a>
 </h2>
 <p>前联合国大会主席约翰·阿什腐败案有最新进展，已归化为美国公民的涉案中国女商人朴虹在美国一所法院承认参与了贿赂。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_chen_yijuan" target="bbc-mirror">中国“百名红通”疑犯陈袆娟投案自首</a>
 </h2>
 <p>陈祎娟是2015年中国展开“天网”行动，曝光“百名红通人员”后，湖南省追回的第一人，也是中国第20个归案“百名红通人员”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160114_vid_jakarta_attacks_scene" target="bbc-mirror">BBC视频：雅加达连环爆炸现场</a>
-</h2>
-<p>印尼首都雅加达多处地点发生爆炸和枪击，雅加达警长表示，是IS“伊斯兰国”组织发动是此袭击。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
