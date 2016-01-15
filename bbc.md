@@ -51,13 +51,13 @@
 </h2>
 <p>不过，皮克并不是第一位在太空行走的英国人。1995年，另一位名为福勒（Michael Foale）的英国人在太空行走。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160115_uk_tim_space_walk" target="bbc-mirror">英国宇航员皮克将展开太空行走</a>
 </h2>
 <p>不过，皮克并不是第一位在太空行走的英国人。1995年，另一位名为福勒（Michael Foale）的英国人在太空行走。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160115_press_review" target="bbc-mirror">英媒：瑞典活动人士被拘　“巴宝莉”再受青睐</a>
 </h2>
