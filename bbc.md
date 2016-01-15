@@ -81,7 +81,7 @@
 </h2>
 <p>分析人士说，中国是朝鲜的盟友和主要经济来源，中方对朝鲜实施制裁或给该国经济带来严重后果。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160115_uk_tim_space_walk" target="bbc-mirror">皮克成为首位代表英国行走太空的宇航员</a>
 </h2>
