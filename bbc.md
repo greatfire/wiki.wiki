@@ -63,7 +63,7 @@
 </h2>
 <p>反对派指责英拉利用此计划中饱私囊；英拉否认参与此计划，还表示该计划的目的是帮助农民。如果被判有罪，英拉面临最长10年有期徒刑。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_north_korea_china" target="bbc-mirror">“中国将支持对朝鲜展开新一轮制裁”</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>马来西亚，哥打巴鲁是有名的“伊斯兰城”。但是，记者听一名华裔佛教徒说，这里各宗教、各种族相处其实非常融洽。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_us_trump_cruz_canada" target="bbc-mirror">美国大选：特朗普轰对手加拿大出生“有问题”</a>
 </h2>
