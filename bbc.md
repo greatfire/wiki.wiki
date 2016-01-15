@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160115_video_china_media_taiwan_election" target="bbc-mirror">视频：大陆媒体怎么报道台湾大选?</a>
+</h2>
+<p>台湾大选投票即将开始，在海峡对岸的大陆，媒体又是如何关注和报道这次选举的呢？</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_china_corruption_ling-wancheng" target="bbc-mirror">中国首次承认就令完成案处理与美国沟通</a>
 </h2>
 <p>中国政府周五首次承认就令完成一案正在处理中，并与美国政府沟通。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>印尼雅加达警察长表示，印尼正搜寻据信与雅加达爆炸袭击者有关的“恐怖窝点”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160115_science_supernova" target="bbc-mirror">天文学家发现比整个银河更亮的超新星</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160114_eu_uk_disastrous" target="bbc-mirror">英保守党重臣：留在欧盟犹如“灭顶之灾”</a>
 </h2>
 <p>英国保守党内阁大臣、下议院领袖克里斯·葛瑞林撰文称，英国如果继续以现有条件保持欧盟成员资格，将有灾难性后果。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160114_vd_moscow_snow" target="bbc-mirror">&quot;冷战&quot; ：看看莫斯科是如何应对暴风雪的</a>
-</h2>
-<p>本周俄罗斯中部，包括莫斯科，经历了暴风雪，一天内的降雪相当于一般一月间半个月的降雪。BBC在莫斯科的记者Steve Rosenberg在严寒中见证了当局如何应对大雪。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
