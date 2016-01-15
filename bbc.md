@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_taiwan_finalnight" target="bbc-mirror">台湾大选：最后一夜三大党决战大台北</a>
+</h2>
+<p>台湾总统大选，三大党在15日时都选择在大台北地区举办最后一场替造势晚会，并都将2016总统大选气势带到最高峰。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_swiss_refugee_assets" target="bbc-mirror">瑞士要求难民上缴贵重资产 称反应选民意愿</a>
 </h2>
 <p>瑞士政府要求庇护申请者把自己超过1000美元的资产上缴，以支付他们在瑞士居留期间的各项费用。瑞士官员对这个政策进行了辩护。</p>
@@ -33,13 +39,13 @@
 </h2>
 <p>越南共产党准备挑选新班子，越南总理可能要离职，但是他似乎把几个亲信安排到了关键的领导岗位上。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_world_france_meidcal_trial" target="bbc-mirror">法国止痛新药实验出事　致一人脑死亡</a>
 </h2>
 <p>法国一私营医药实验室在新药人体实验时发生恶性事故，一名志愿患者服药后脑死亡，另有五名药试者被送入医院急救。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_sierra_leone_ebola_new_case" target="bbc-mirror">塞拉利昂再次出现埃博拉病例</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160115_coc_officials_investigation" target="bbc-mirror">大家谈中国：要让省长反思得付出多大代价？</a>
 </h2>
 <p>中央纪委监察部的官员证实四川省长魏宏涉嫌违纪正在“反省思过” 。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_china_corruption_ling-wancheng" target="bbc-mirror">中国首次承认就令完成案处理与美国沟通</a>
-</h2>
-<p>中国政府周五首次承认就令完成一案正在处理中，并与美国政府沟通。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
