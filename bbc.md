@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_taiwan_election_chiayi_pig_farmers" target="bbc-mirror">台湾大选：养猪户称“瘦肉精美猪不是问题重点”</a>
+</h2>
+<p>“开放含有瘦肉精的美国猪肉进口”在两次台湾总统候选人辩论会上都成为攻防重点。但养猪业者们表示，“瘦肉精美猪才不是问题重点”。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_taiwan_election_armitage_us_china_relations" target="bbc-mirror">美前副国务卿阿米蒂奇：台湾不再是中美关系的地雷</a>
 </h2>
 <p>美国前副国务卿阿米蒂奇周四（1月14日）在华盛顿对BBC中文网表示，他不再认为台湾是中美关系之间的阻碍。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>电影《神鬼猎人》成为今年获得最多奥斯卡奖提名的影片。紧随其后的是影片《疯狂的麦克斯：狂暴之路》获10项提名。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_japan_comfort_women" target="bbc-mirror">日本议员撤回称慰安妇是“妓女”发言</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_china_cfps_report" target="bbc-mirror">“中国贫富差距扩大1%家庭占1/3财产”</a>
 </h2>
 <p>报告显示，中国目前贫富差距日趋严重。近30年来，中国居民收入基尼系数从80年代初的0.3左右上升到现在的 0.45以上。大大超出0.4的警戒线。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160114_vid_taiwan_panel1_promo" target="bbc-mirror">预告：台湾大选开票直播</a>
-</h2>
-<p>BBC中文网主编李文与专家分析台湾大选结果，敬请留意1月16日台北时间晚上七时（格林尼治标准时间1100）在这里的直播。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
