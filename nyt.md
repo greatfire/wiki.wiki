@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160115/c15taiwantech/" target="nyt-mirror">互联网大潮中，老龄化的台湾科技业亟待转型</a>
+</h2>
+<p>HTC、华硕等曾经表现突出的台湾科技公司在互联网大潮中遭遇重创。科技领域的疲软导致台湾整体经济下滑，大选在即，呼吁创新、提振科技业成为各政党之间罕见的共识。                Billy H.C. Kwok for The New York Times                之初创投创始人林之晨在他位于台北的办公室内。                                    Billy H.C. Kwok for The New York Times                    从表面看，台湾少见的创业加速器之一之初创投与其美国同类公司没什么差别，但...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160115/t15oscarnoms/" target="nyt-mirror">奥斯卡小金人究竟是黑是白？</a>
 </h2>
 <p>1月14日，奥斯卡提名名单揭晓，表演奖项提名再一次全部落入白人之手。虽然主办方请来黑人主持，但有人质疑，美国电影艺术与科学学院选择品味的种族本质依旧单一。                Jasin Boland/Warner Bros. Pictures, via Associated Press                汤姆·哈迪在电影《疯狂的麦克斯4》中饰演麦克斯·洛克坦斯基。                洛杉矶――星期四，奥斯卡奖投票者们把大量荣誉授予了《荒野猎人》(The Revenant)和《疯狂的麦克斯4：狂暴之路》(Mad Max: Fury Road)，包括最佳影片提名...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160114/c14volvo/" target="nyt-mirror">沃尔沃在中国新东家手上华丽转身</a>
 </h2>
 <p>买下沃尔沃之后，吉利把管理工作交给瑞典高管，并提供大笔研发资金，一座投资5亿美元的沃尔沃汽车厂也在北美动工。在美国车市重现繁荣之际，沃尔沃又回来了。                Fabrizio Costantini for The New York Times                沃尔沃在底特律车展上推出S90轿车。其运动型多功能车XC90还获得了2015年度最佳新款卡车大奖。                美国汽车行业创下销售记录，为那些规模最大的汽车生产商带来大笔收入。它们将资金投入研发新车型，并在本周举行的一年一度的北美国际车展(North American Interna...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160114/t14filmstudy/" target="nyt-mirror">好莱坞卖座电影背后的女电影人</a>
-</h2>
-<p>关于好莱坞性别平等的最新报告称，去年票房最高的250部美国影片中有9%出自女导演之手，比2014年有所提高。而至少有一位女导演的影片往往会雇佣更多女性幕后人员。                Richard Cartwright/Universal Pictures                伊丽莎白·班克斯（左）和海莉·斯坦菲尔德在《完美音调2》的片场。                关于好莱坞性别平等的最新调查发现，去年票房最高的250部美国影片中有9%出自女导演之手。这听起来也许没什么了不起的，但是与2014年时仅占7%相比有所提高。2015年的比例与1998年的差不多。今年是圣迭戈...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
