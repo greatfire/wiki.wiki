@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_china_corruption_ling-wancheng" target="bbc-mirror">中国首次承认就令完成案处理与美国沟通</a>
+</h2>
+<p>中国政府周五首次承认就令完成一案正在处理中，并与美国政府沟通。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160115_vid_taiwan_election_pig_farmers" target="bbc-mirror">视频：台湾大选中的猪肉课题</a>
 </h2>
 <p>在即将举行的总统选举中，是否开放美国瘦肉精猪肉”再次成为了话题，面对美国猪肉价格的冲击，业者们希望得到政府的支持。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160114_vd_moscow_snow" target="bbc-mirror">&quot;冷战&quot; ：看看莫斯科是如何应对暴风雪的</a>
 </h2>
 <p>本周俄罗斯中部，包括莫斯科，经历了暴风雪，一天内的降雪相当于一般一月间半个月的降雪。BBC在莫斯科的记者Steve Rosenberg在严寒中见证了当局如何应对大雪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_china_politics_zhou_ling" target="bbc-mirror">“查处周永康令计划消除了党内重大政治隐患”</a>
-</h2>
-<p>刚刚闭幕的中国共产党第十八届中央纪律检查委员会第六次全体会议，发表公报称查处周、令消除政治隐患并强调继续反腐。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
