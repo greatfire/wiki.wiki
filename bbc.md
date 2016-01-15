@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_north_korea_china" target="bbc-mirror">“中国将支持对朝鲜展开新一轮制裁”</a>
+</h2>
+<p>分析人士说，中国是朝鲜的盟友和主要经济来源，中方对朝鲜实施制裁或给该国经济带来严重后果。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160115_uk_tim_space_walk" target="bbc-mirror">皮克成为首位代表英国行走太空的宇航员</a>
 </h2>
 <p>不过，皮克并不是第一位在太空行走的英国人。1995年，另一位名为福勒（Michael Foale）的英国人在太空行走。</p>
@@ -129,13 +135,7 @@
 </h2>
 <p>前联合国大会主席约翰·阿什腐败案有最新进展，已归化为美国公民的涉案华裔女商人朴虹在美国一所法院承认参与了贿赂。</p>
 <p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_un_bribe_heidi_hong_piao_plead" target="bbc-mirror">涉联合国官员贿赂案中国女商人认罪</a>
-</h2>
-<p>前联合国大会主席约翰·阿什腐败案有最新进展，已归化为美国公民的涉案中国女商人朴虹在美国一所法院承认参与了贿赂。</p>
-<p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
