@@ -27,13 +27,13 @@
 </h2>
 <p>在中国首次允许向海外派遣反恐部队后数天，中国海军陆战队开始在西部省区新疆训练。该区域距离最近的海域距离超过2000公里。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_taiwan_election_chiayi_pig_farmers" target="bbc-mirror">台湾大选：养猪户称“瘦肉精美猪不是问题重点”</a>
 </h2>
 <p>“开放含有瘦肉精的美国猪肉进口”在两次台湾总统候选人辩论会上都成为攻防重点。但养猪业者们表示，“瘦肉精美猪才不是问题重点”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_un_bribe_heidi_hong_piao_plead" target="bbc-mirror">涉联合国官员贿赂案华裔女商人认罪</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>台湾总统及立法院改选即将举行投票，执政的国民党被广泛预期将会双双落败，在台湾舆论上呈现一片该党将兵败如山倒的气氛。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160114_oscars_nomination" target="bbc-mirror">影片《神鬼猎人》获12项奥斯卡奖提名</a>
 </h2>
