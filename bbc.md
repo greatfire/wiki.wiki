@@ -69,13 +69,13 @@
 </h2>
 <p>1516年，英王亨利八世给Brian Tuke封爵，任命他为Master of the Posts，“邮件总管”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160115_video_china_media_taiwan_election" target="bbc-mirror">视频：大陆媒体怎么报道台湾大选?</a>
 </h2>
 <p>台湾大选投票即将开始，在海峡对岸的大陆，媒体又是如何关注和报道这次选举的呢？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160115_fooc_malaysia_religion" target="bbc-mirror">记者来鸿：大马华裔眼中的宗教和谐</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>“开放含有瘦肉精的美国猪肉进口”在两次台湾总统候选人辩论会上都成为攻防重点。但养猪业者们表示，“瘦肉精美猪才不是问题重点”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
