@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160115_press_review" target="bbc-mirror">英媒：瑞典活动人士被拘　“巴宝莉”再受青睐</a>
+</h2>
+<p>《卫报》报道，据中共控制的报纸报道称，在北京被拘禁的瑞典的人权活动人士帮助“激进政治活动分子”“在中国挑事”。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_china_change4" target="bbc-mirror">中国开始实施嫦娥四号探月任务</a>
 </h2>
 <p>中新社引述中国探月工程副总指挥刘继忠表示，嫦娥四号任务将首次实现人类探测器在月球背面的软着陆。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160115_vid_lumiere_festival" target="bbc-mirror">视频：灯节点亮伦敦古建筑</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>天文学家自去年六月发现这个超新星，不过现时还是持续释放大量能量。在高峰时，这个超新星爆炸比起一般超新星强200倍，亮度比我们的太阳强5700亿倍。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_china_military_marines_desert_drill" target="bbc-mirror">中国海军陆战队首次新疆冬训  穿越5900公里</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160114_philippines_us_navy" target="bbc-mirror">菲律宾建议与美国一起在南海水域巡逻</a>
 </h2>
 <p>菲律宾国防部披露，菲律宾提出希望能与美国海军一起在有争议的南中国海巡逻。美国海军部长雷·麦伯斯拒绝对此发表评论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/01/160114_tw_letter_election_kmt" target="bbc-mirror">台湾来鸿：国民党兵败如山倒？</a>
-</h2>
-<p>台湾总统及立法院改选即将举行投票，执政的国民党被广泛预期将会双双落败，在台湾舆论上呈现一片该党将兵败如山倒的气氛。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
