@@ -59,7 +59,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HeF4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">海尔54亿收购通用电气家电业务</a>
 </h2>
@@ -134,7 +134,7 @@
 <b>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</b></p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HeBi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：宪法专家要求改变难民政策</a>
 </h2>
@@ -203,7 +203,7 @@
 此外，同样位于北威州的莱茵贝尔格（Rheinberg）市政府于日前宣布，将取消今年的狂欢节游行活动。该市的一名官方代表承认，狂欢节游行队伍经过一座难民收容所附近是取消游行活动的原因之一。因为这次游行活动的主办方无法在短时间内拿出成熟的安保计划。但游行队伍经过难民收容所附近不是让该市作出取消决定的唯一理由。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1He5v?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">遣返非法难民到底有多难</a>
 </h2>
