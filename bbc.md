@@ -57,7 +57,7 @@
 </h2>
 <p>布基纳法索酒店袭击案已发现23名遇难者来自18个国家；中媒称有两名中国人获救。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160116_vid_tsai_victory_speech" target="bbc-mirror">视频：蔡英文胜选演讲节录</a>
 </h2>
