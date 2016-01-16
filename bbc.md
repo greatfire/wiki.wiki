@@ -27,7 +27,7 @@
 </h2>
 <p>中东北非男子性侵事件继续发酵，德国小城波恩海姆决定公共泳池禁止难民男子进入。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_chou_tzu_yu_reax" target="bbc-mirror">周子瑜事件：中国国台办与台陆委会分别回应</a>
 </h2>
