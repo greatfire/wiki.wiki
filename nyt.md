@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160116/cc16taiwan/" target="nyt-mirror">台湾首位女总统诞生</a>
+</h2>
+<p>在台湾历史性的选举中，民进党领导人蔡英文击败国民党候选人朱立伦，当选台湾新一任总统。她成为台湾历史上第一位女性领导人。朱立伦发表讲话承认败选。                Damir Sagolj/Reuters                周六，被广泛认为将成为台湾第一位女总统的蔡英文，抵达投票站投出自己的选票。                                    Wally Santana/Associated Press                    周五，台湾民进党总统候选人蔡英文                    周六在台湾历史性的选举中，民进党领导...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160116/cc16taiwan/" target="nyt-mirror">台湾历史性投票，蔡英文大幅领先</a>
 </h2>
 <p>数百万台湾选民周六涌向投票站，选举下一任台湾领导人。民进党候选人蔡英文被很多人预测会当选。国民党谋求拉近与大陆关系的政策让很多选民不满。                Damir Sagolj/Reuters                周六，被广泛认为将成为台湾第一位女总统的蔡英文，抵达投票站投出自己的选票。                                    Wally Santana/Associated Press                    周五，台湾民进党总统候选人蔡英文                    数百万台湾选民周六涌向投票站，选举下一任台...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160114/c14db-passin/" target="nyt-mirror">朝鲜：一个对冲基金经理眼中的未来财富之地</a>
 </h2>
 <p>火鸟管理投资公司对冲基金经理詹姆斯·帕辛认为，朝鲜拥有可以生产10亿桶原油的石油储量，如果这一储量确凿，他将把700万美元投在朝鲜帮助释放该国的石油价值。                Tom White for The New York Times                Firebird Management投资公司对冲基金经理詹姆斯·帕辛在新加坡的滨海湾金融中心。                他在索马里贫瘠的土地上寻找石油，助推蒙古股票市场一路飘红。他对远在太平洋上的、世界上面积最小的共和国提起诉讼，要求相当于整个国家价值一大块的赔偿。现在，他正下注于朝鲜。火鸟管理投资公司(Fi...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160114/c14seoul/" target="nyt-mirror">韩国女教授因“诽谤”慰安妇被判赔偿</a>
-</h2>
-<p>在其关于慰安妇的著作中，朴裕河称某些女性为卖春者，与日本兵建立了“战友般的关系”，受到部分历史学家和前慰安妇的抨击。也有知识界人士称法律干涉侵犯学术自由。                Jean Chung for The New York Times                首尔世宗大学日本文学教授朴裕河。韩国一所法院裁决她向九名女性分别支付1000万韩元的赔偿金。这些女性提起诉讼，称朴裕河在一本书中诽谤了她们。                韩国首尔——韩国一所法院本周三裁决，一名大学教授应向九名女性分别支付1000万韩元（约合人民币5.4万元）的赔偿金。这些女性诉称该教授在一本关于...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
