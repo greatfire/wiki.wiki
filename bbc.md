@@ -45,7 +45,7 @@
 </h2>
 <p>中国财政部部长楼继伟当选首届理事会主席，金立群当选首任行长。中国国家主席习近平出席了当天的开业仪式并发表致辞。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_taiwan_election_press" target="bbc-mirror">台湾大选：四大报章均强调选民的决定</a>
 </h2>
