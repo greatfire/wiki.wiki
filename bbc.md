@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_burkina_faso_update" target="bbc-mirror">布基纳法索宣告酒店袭击事件结束</a>
+</h2>
+<p>非洲布基纳法索政府说，首都一酒店遭枪手袭击围困事件已结束，但附近另一酒店仍有交火。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_germany_pool_ban" target="bbc-mirror">德国城市公共泳池禁止男性难民入内</a>
+</h2>
+<p>中东北非男子性侵事件继续发酵，德国小城波恩海姆决定公共泳池禁止难民男子进入。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_chou_tzu_yu_reax" target="bbc-mirror">周子瑜事件：中国国台办与台陆委会分别回应</a>
 </h2>
 <p>周子瑜事件越演越烈，中国国台办及台湾陆委会分别就事件作出回应。</p>
@@ -63,7 +75,7 @@
 </h2>
 <p>在法国新药试验恶性事故中，在5名急救者中3人可能有永久性的脑损伤，值得关注的是，对此药物没有解药。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160115_china_us_haier_ge" target="bbc-mirror">中资收购潮:海尔54亿收购通用家电业务</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_thailand_yingluck" target="bbc-mirror">泰国对前总理英拉渎职案展开庭审</a>
 </h2>
 <p>反对派指责英拉利用此计划中饱私囊；英拉否认参与此计划，还表示该计划的目的是帮助农民。如果被判有罪，英拉面临最长10年有期徒刑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_north_korea_china" target="bbc-mirror">“中国将支持对朝鲜展开新一轮制裁”</a>
-</h2>
-<p>分析人士说，中国是朝鲜的盟友和主要经济来源，中方对朝鲜实施制裁或给该国经济带来严重后果。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160115_uk_tim_space_walk" target="bbc-mirror">皮克成为首位代表英国行走太空的宇航员</a>
-</h2>
-<p>不过，皮克并不是第一位在太空行走的英国人。1995年，另一位名为福勒（Michael Foale）的英国人在太空行走。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
