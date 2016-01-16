@@ -46,7 +46,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HeXZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布基纳法索酒店遭受血腥恐怖袭击</a>
 </h2>
@@ -116,7 +116,7 @@
 <em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HeSz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国出现严重试药事故  1人脑死</a>
 </h2>
