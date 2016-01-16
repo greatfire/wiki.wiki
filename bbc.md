@@ -33,7 +33,7 @@
 </h2>
 <p>今天台湾四大报章的头版头条都是围绕台湾大选为主题，而且均不约而同地在标题上强调了选民将用选票“决定”新总统、新国会及台湾未来这一点。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_burkina_faso_attack" target="bbc-mirror">布基纳法索一酒店发生袭击“至少20人死”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>在法国新药试验恶性事故中，在5名急救者中3人可能有永久性的脑损伤，值得关注的是，对此药物没有解药。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160115_china_us_haier_ge" target="bbc-mirror">中资收购潮:海尔54亿收购通用家电业务</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>台湾总统大选，三大党在15日时都选择在大台北地区举办最后一场替造势晚会，并都将2016总统大选气势带到最高峰。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_swiss_refugee_assets" target="bbc-mirror">瑞士要求难民上缴贵重资产 称反应选民意愿</a>
 </h2>
