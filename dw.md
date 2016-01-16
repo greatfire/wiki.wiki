@@ -353,7 +353,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><br><br></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HeZM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布基纳法索酒店遇袭导致27人丧生</a>
 </h2>
@@ -385,7 +385,7 @@
 。该国是非洲最大的产棉国，并拥有丰富的金矿。然而，这个与马里、加纳和科特迪瓦比邻的内陆国家是世界上最贫穷的国家之一。<br><br><br><i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><br><br></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HeZM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布基纳法索遇袭酒店100多名人质获救</a>
 </h2>
@@ -404,7 +404,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><br><br></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HeXs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾大选投票结束</a>
 </h2>
