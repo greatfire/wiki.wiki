@@ -27,7 +27,7 @@
 </h2>
 <p>今天台湾四大报章的头版头条都是围绕台湾大选为主题，而且均不约而同地在标题上强调了选民将用选票“决定”新总统、新国会及台湾未来这一点。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_burkina_faso_attack" target="bbc-mirror">布基纳法索一酒店发生袭击“至少20人死”</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>在法国新药试验恶性事故中，在5名急救者中3人可能有永久性的脑损伤，值得关注的是，对此药物没有解药。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160115_china_us_haier_ge" target="bbc-mirror">中资收购潮:海尔54亿收购通用家电业务</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>清华大学法学院院长王振民接任香港中联办法律部部长，他回应对于铜锣湾书店店员失踪案表示，中联办非常关注事件。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_vietnam" target="bbc-mirror">越南总理阮晋勇可能在新政府中失去位置</a>
 </h2>
