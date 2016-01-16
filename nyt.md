@@ -92,7 +92,7 @@
 </h2>
 <p>新年夜欧洲多个城市传出外国人性侵、抢劫年轻女性的报道，右翼反移民情绪弥漫欧洲。倡导接纳外国难民的政治领袖面临压力，但他们却不能直面公众的恐惧，给出答案。                Jens Schlueter/Getty Images                周一，德国莱比锡，大约2000名支持极右运动的民众在街头向德国总理安格拉·默克尔表示抗议，此前科隆在新年前夜发生了针对女性的袭击事件。                                    Jens Schlueter/Getty Images                    周一，德国极右翼组织莱吉达(L...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160114/cc14jakarta/" target="nyt-mirror">印尼首都雅加达发生连环枪击爆炸</a>
 </h2>
