@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_chou_tzu_yu_reax" target="bbc-mirror">周子瑜事件：中国国台办与台陆委会分别回应</a>
+</h2>
+<p>周子瑜事件越演越烈，中国国台办及台湾陆委会分别就事件作出回应。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_chou_tzu_yu" target="bbc-mirror">周子瑜事件持续发酵 两岸三地反应强烈</a>
 </h2>
 <p>台湾艺人周子瑜就挥动青天白日满地红旗一事拍摄道歉视频，事件持续发酵，总统马英九亦回应事件，指周子瑜不必要道歉。</p>
@@ -34,6 +40,12 @@
 <p>今天台湾四大报章的头版头条都是围绕台湾大选为主题，而且均不约而同地在标题上强调了选民将用选票“决定”新总统、新国会及台湾未来这一点。</p>
 <p>
 	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_election_voting" target="bbc-mirror">台湾大选投票结束  民进党对决国民党</a>
+</h2>
+<p>台湾于周六（16日）举行大选，选出第14任台湾总统和副总统及第9届立法院113位立法委员。投票站在周六下午4时关闭，投票结束。</p>
+<p>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_burkina_faso_attack" target="bbc-mirror">布基纳法索一酒店发生袭击“至少20人死”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160115_uk_tim_space_walk" target="bbc-mirror">皮克成为首位代表英国行走太空的宇航员</a>
 </h2>
 <p>不过，皮克并不是第一位在太空行走的英国人。1995年，另一位名为福勒（Michael Foale）的英国人在太空行走。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160115_uk_tim_space_walk" target="bbc-mirror">英国宇航员皮克将展开太空行走</a>
-</h2>
-<p>不过，皮克并不是第一位在太空行走的英国人。1995年，另一位名为福勒（Michael Foale）的英国人在太空行走。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160115_press_review" target="bbc-mirror">英媒：瑞典活动人士被拘　“巴宝莉”再受青睐</a>
-</h2>
-<p>《卫报》报道，据中共控制的报纸报道称，在北京被拘禁的瑞典的人权活动人士帮助“激进政治活动分子”“在中国挑事”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
