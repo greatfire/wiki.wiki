@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_election_2016_dpp_intro" target="bbc-mirror">台湾民主政治4.0版与新执政党介绍</a>
+</h2>
+<p>台湾作为“华人民主政治的试验场”，政情变化广受关注；但相对于有百年历史的国民党，更年轻的民进党，对于散布全球的华人来说，确是较为陌生。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160116_vid_tw_elex_panel1" target="bbc-mirror">论坛视频：台湾大选开票分析讨论会</a>
+</h2>
+<p>重温1月16日晚台湾大选开票期间，BBC中文主编李文与嘉宾分析选举结果的讨论会。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160116_video_who_is_tsai_ing_wen" target="bbc-mirror">视频：台湾第一位女总统蔡英文是谁？</a>
+</h2>
+<p>59岁的蔡英文赢得2016台湾大选胜利，不仅成为首位女总统，也率领民进党夺得国会多数席位。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_burkina_faso_nationalities" target="bbc-mirror">西非酒店袭击 18国23人罹难</a>
 </h2>
 <p>布基纳法索酒店袭击案已发现23名遇难者来自18个国家；中媒称有两名中国人获救。</p>
@@ -45,7 +63,7 @@
 </h2>
 <p>伊朗外交部长扎里夫表示，国际间针对伊朗的制裁将在周六（1月16日）终止。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_burkina_faso_update" target="bbc-mirror">布基纳法索宣告酒店袭击事件结束</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_china_sansha_investment" target="bbc-mirror">海南三沙永兴机场 拟开通民航业务</a>
 </h2>
 <p>中国最南端的地级市海南省三沙市今年将开通永兴机场民航业务。此外，该市将引进大企业注册登记，突破融资机制，促进对外开放。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160115_vid_hatton_garden_heist_comic" target="bbc-mirror">视频：漫画描述伦敦保险库劫案</a>
-</h2>
-<p>2015年复活节周末发生的哈顿花园保险库劫案轰动英国，至今有7名窃贼落网罪成，至今还有1名嫌犯在逃。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_taiwan_finalnight" target="bbc-mirror">台湾大选：最后一夜三大党决战大台北</a>
-</h2>
-<p>台湾总统大选，三大党在15日时都选择在大台北地区举办最后一场替造势晚会，并都将2016总统大选气势带到最高峰。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_swiss_refugee_assets" target="bbc-mirror">瑞士要求难民上缴贵重资产 称反应选民意愿</a>
-</h2>
-<p>瑞士政府要求庇护申请者把自己超过1000美元的资产上缴，以支付他们在瑞士居留期间的各项费用。瑞士官员对这个政策进行了辩护。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
