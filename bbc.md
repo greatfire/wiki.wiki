@@ -45,7 +45,7 @@
 </h2>
 <p>非洲布基纳法索政府说，首都一酒店遭枪手袭击围困事件已结束，但附近另一酒店仍有交火。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_germany_pool_ban" target="bbc-mirror">德国城市公共泳池禁止男性难民入内</a>
 </h2>
