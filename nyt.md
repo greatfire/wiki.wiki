@@ -122,7 +122,7 @@
 </h2>
 <p>20年前的这个月，科林·费斯饰演达西先生的BBC版《傲慢与偏见》登陆美国，结果该戏成为了一个现象，引发录音带脱销。《纽约时报》对这部迷你剧的评价几乎高于小说。                The New York Times                                                    The New York Times                                        《唐顿庄园》(Downton Abbey)最后一季第一集最大的惊喜完全与唐顿庄园无关，而是——天哪，那是威克姆(Wickham)！威克姆，你个老流氓，真的...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160114/c14chinaletter/" target="nyt-mirror">金色毛泽东像拆不掉的大饥荒记忆</a>
 </h2>
