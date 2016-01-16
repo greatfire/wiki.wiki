@@ -39,7 +39,7 @@
 </h2>
 <p>周子瑜事件越演越烈，中国国台办及台湾陆委会分别就事件作出回应。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_chou_tzu_yu" target="bbc-mirror">周子瑜事件持续发酵 两岸三地反应强烈</a>
 </h2>
