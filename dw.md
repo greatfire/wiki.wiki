@@ -59,7 +59,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HeXs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">跟踪报道：台湾大选投票结束  蔡英文暂时领跑</a>
 </h2>
@@ -174,7 +174,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HeXs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">跟踪报道：台湾大选投票结束</a>
 </h2>
@@ -205,7 +205,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HeXs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">跟踪报道：台湾大选投票结束  蔡英文暂时领先</a>
 </h2>
@@ -236,7 +236,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HeXs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾大选投票结束  候选人就周子瑜事件表态</a>
 </h2>
