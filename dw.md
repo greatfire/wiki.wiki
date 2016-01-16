@@ -148,7 +148,7 @@
 <em> [摘编自其它媒体，不代表德国之声观点]</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hec5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蔡英文赢得大选</a>
 </h2>
@@ -178,7 +178,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HeeY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蔡英文写历史  台湾第一位女总统</a>
 </h2>
@@ -217,7 +217,7 @@
 </div>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hec5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">跟踪报道：蔡英文赢得大选</a>
 </h2>
