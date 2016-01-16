@@ -63,7 +63,7 @@
 </h2>
 <p>台湾总统大选，三大党在15日时都选择在大台北地区举办最后一场替造势晚会，并都将2016总统大选气势带到最高峰。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_swiss_refugee_assets" target="bbc-mirror">瑞士要求难民上缴贵重资产 称反应选民意愿</a>
 </h2>
