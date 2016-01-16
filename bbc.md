@@ -27,7 +27,7 @@
 </h2>
 <p>中国电器制造商青岛海尔宣布，斥资54亿美元收购美国通用电气公司GE的家电业务资产，此为中国企业在美国规模第三大的收购案。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_china_sansha_investment" target="bbc-mirror">海南三沙永兴机场 拟开通民航业务</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>塞拉利昂官员证实，该国出现一起埃博拉死亡病例。去年11月7日，塞拉利昂曾宣布完全“清除”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_thailand_yingluck" target="bbc-mirror">泰国对前总理英拉渎职案展开庭审</a>
 </h2>
