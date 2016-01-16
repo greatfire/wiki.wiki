@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_tsai_elected" target="bbc-mirror">毫无悬念！蔡英文成为台湾史上首任女总统</a>
+</h2>
+<p>台湾大选结果出炉，民进党总统参选人蔡英文，以6894744万票，大赢对手朱立伦3813365万及宋楚瑜1576861万票，成为台湾史上首位女总统。</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_iran_us_prisoners" target="bbc-mirror">伊朗释放4名被关押的美国人</a>
+</h2>
+<p>预计国际制裁即将解除之际，伊朗释放了《华盛顿邮报》记者杰森∙雷萨安和另外3名其关押的美国人。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_election_2016_dpp_intro" target="bbc-mirror">台湾民主政治4.0版与新执政党介绍</a>
 </h2>
 <p>台湾作为“华人民主政治的试验场”，政情变化广受关注；但相对于有百年历史的国民党，更年轻的民进党，对于散布全球的华人来说，确是较为陌生。</p>
@@ -75,7 +87,7 @@
 </h2>
 <p>中东北非男子性侵事件继续发酵，德国小城波恩海姆决定公共泳池禁止难民男子进入。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_chou_tzu_yu_reax" target="bbc-mirror">周子瑜事件：中国国台办与台陆委会分别回应</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_france_clinical_trial" target="bbc-mirror">法国药物试验事故：90人用药1人脑死亡</a>
 </h2>
 <p>在法国新药试验恶性事故中，在5名急救者中3人可能有永久性的脑损伤，值得关注的是，对此药物没有解药。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160115_china_us_haier_ge" target="bbc-mirror">中资收购潮:海尔54亿收购通用家电业务</a>
-</h2>
-<p>中国电器制造商青岛海尔宣布，斥资54亿美元收购美国通用电气公司GE的家电业务资产，此为中国企业在美国规模第三大的收购案。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_china_sansha_investment" target="bbc-mirror">海南三沙永兴机场 拟开通民航业务</a>
-</h2>
-<p>中国最南端的地级市海南省三沙市今年将开通永兴机场民航业务。此外，该市将引进大企业注册登记，突破融资机制，促进对外开放。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
