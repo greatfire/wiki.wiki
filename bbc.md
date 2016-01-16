@@ -45,7 +45,7 @@
 </h2>
 <p>台湾总统当选人蔡英文以沙哑的声音发表胜选演讲，她谈及两岸关系和周子瑜事件。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/01/160116_taiwan_election_2016_fun_facts" target="bbc-mirror">观察：蔡英文演讲中英文出入露玄机</a>
 </h2>
