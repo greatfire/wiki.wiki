@@ -80,7 +80,7 @@
 </h2>
 <p>1月14日，奥斯卡提名名单揭晓，表演奖项提名再一次全部落入白人之手。虽然主办方请来黑人主持，但有人质疑，美国电影艺术与科学学院选择品味的种族本质依旧单一。                Jasin Boland/Warner Bros. Pictures, via Associated Press                汤姆·哈迪在电影《疯狂的麦克斯4》中饰演麦克斯·洛克坦斯基。                洛杉矶――星期四，奥斯卡奖投票者们把大量荣誉授予了《荒野猎人》(The Revenant)和《疯狂的麦克斯4：狂暴之路》(Mad Max: Fury Road)，包括最佳影片提名...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160115/cc15well-food/" target="nyt-mirror">美食当前，单身女孩更能抗拒诱惑？（英文）</a>
 </h2>
