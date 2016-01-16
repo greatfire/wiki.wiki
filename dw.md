@@ -203,7 +203,7 @@ rechts
 <i>[</i><i>摘编自其它媒体，不代表德国之声观点</i><i>]</i></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HeKf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟准备取消对伊朗制裁</a>
 </h2>
@@ -259,7 +259,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><em><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></em><em>发送一封空白电子邮件就能得到软件和相关信息</em><em>！</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HeEs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">路透社：习近平扮演中东“协调员”</a>
 </h2>
