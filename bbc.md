@@ -69,7 +69,7 @@
 </h2>
 <p>台湾艺人周子瑜就挥动青天白日满地红旗一事拍摄道歉视频，事件持续发酵，总统马英九亦回应事件，指周子瑜不必要道歉。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_aiib_start_operation" target="bbc-mirror">亚投行正式开业  公布理事会主席和首任行长</a>
 </h2>
