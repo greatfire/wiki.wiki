@@ -17,6 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HeoA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊朗释放五名美国人</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）国际原子能机构（IAEA）预计很快将宣布：伊朗已根据去年的核协议实现其缩减核计划的承诺，以交换
+<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E5%87%86%E5%A4%87%E5%8F%96%E6%B6%88%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%88%B6%E8%A3%81/a-18982953">欧盟</a>
+、美国及联合国解除部分制裁。</p>
+<p>
+路透社16日援引美国官员报道称，伊朗当天释放了五名美国人，其中包括《华盛顿邮报》记者雷萨安（Jason Rezaian）、前海军官员海克马蒂（Amir Hekmati）、牧师阿比迪尼（Saeed Abedini）和商人霍斯拉维（Nosratollah Khosrawi）。作为交换，美国释放七名被指违反制裁规定的伊朗人。其中六名拥有美伊双重国籍。美国官员将此举称作人道主义姿态。</p>
+<p>
+美联社援引美国官员写道，第五个周六被释放的美国人是一个名叫特累维特尼克（Matthew Trevithnick）学生，和两国此次互换囚犯的协议无关，他已在回家的路上。前四名被释放的美国人将飞往瑞士，之后将被转送至美军在德国兰兹图（Landstuhl）的基地接受治疗。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18984782/18984766" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18984766_401,00.jpg" alt="Iran Austausch Gefangene Amir Hekmati" title="前海军官员海克马蒂（Amir Hekmati）"></a>
+<p>前海军官员海克马蒂（Amir Hekmati）</p>
+</div> <p>
+雷萨安曾是《华盛顿邮报》驻德黑兰的记者站站长，于2014年被捕关押在伊朗的伊文（Evin）监狱，被伊朗当局控告间谍等罪名。伊朗此前宣布雷萨安被判处监禁，但未说明刑期。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HemM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾大选 中国官媒集体……</a>
 </h2>
 <p>
@@ -241,7 +268,7 @@
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hec5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">跟踪报道：朱立伦宣布辞去党主席职位</a>
 </h2>
@@ -699,42 +726,6 @@ rechts
 被认为有可能成为基社盟主席泽霍费尔（ Horst Seehofer ）接班人的瑟德尔认为，在难民问题上国家应该拿出解决方案。他说，默克尔所致力的欧洲解决方案几乎遥遥无期。现在时间越来越紧迫，所有德国人都在期待着情况有所改变的信号。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HeLI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：台湾或迎来新模样</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）
-<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E9%80%89%E4%B8%BE%E6%80%BB%E7%BB%9F-%E5%9B%BD%E4%BC%9A%E9%80%89%E4%B8%BEabc/a-18977322">台湾周六迎来大选</a>
-。《法兰克福汇报》（Frankfurter Allgemeine Zeitung）一篇文章写道："按照大多数民调结果，蔡英文将会击败执政的国民党候选人朱立伦，最终赢得选举。"</p>
-<p>
-作者接着写道，大选之时，台湾经济正面临挑战："中国的金融风暴以及经济放缓都给台湾经济增长的前景蒙上阴影。台湾向中国以及其他新兴大国的出口急速下跌。2300万台湾民众去年拼尽全力，实质经济增长率才达到1%。经济学家预测今年台湾的经济增长约为2%。但随着国际股市动荡，这个预期可能会落空。"</p>
-<p>
-作者Patrick Welter写道，2008年中国和台湾签署的旅游协议让中国游客赴台湾旅游的数量从每年30万人跃至每年逾400万人。与赴日本旅游相仿，中国游客们也豪气地在台湾撒钱购物。同时，中国和台湾每周客运直飞航班现今有890班，这极大地方便了经贸往来。欧洲台湾商会负责人何飞逸（Freddie Höglund）表示，马英九接近中国政策的最重要经济优势在于传递一个稳定的信号："之前有许多企业都提出疑问，担心在台湾投资会给中国方面的生意带来负面影响，现在没有人问这样的问题了。"</p>
-<p>
-这篇标题为"台湾大选之前的不确定"（Große Unsicherheit vor der Wahl in Taiwan）的文章接着指出，如果蔡英文获胜，这种担忧可能会重新出现："国民党和民进党的关键区别体现在与中国的关系上。对国民党和其总统候选人朱立伦来说，与中国扩大经济关系是一个成功贸易政策的核心。而蔡英文却把重点放在努力加入以美国主导的跨太平洋伙伴关系协定(TPP)。"作者援引她的一名林姓顾问表示："与中国的贸易中，台湾会陷入低工资竞争的漩涡。与之相反，加入TPP的前提条是，要达到其要求的环境和劳工标准。TPP让台湾有机会加入全新的经济圈子。"<br></p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18982992/18955732" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18955732_401,00.jpg" alt="Taiwan Präsidentschaftswahlen Tsai Ing-wen" title="蔡英文或成为台湾第一位女总统"></a>
-<p>蔡英文或成为台湾第一位女总统</p>
-</div>
-<p><strong>台湾政坛周六变天？</strong></p>
-<p>
-《南德意志报》（Süddeutsche Zeitung）本周四发表的一篇文章称，台湾周六将变成另外一番模样，在野党民进党总统候选人蔡英文在民调中的支持率远远领先于竞争对手，甚至一些观察人士已经用"史上最无聊大选"来形容周六的选举。</p>
-<p>
-标题为"台湾岛周六变模样"（Die Insel Taiwan wird am Samstagabend eine andere sein）的文章接着写道，事实上，这将是一个具有历史性意义的周末，蔡英文或成为台湾历史上第一位女总统："如果国民党首次在议会中失去多数席位，那么对反对党来说，这将是个完美的胜利。台湾中研院社会所社会学家吴介民表示，（如果是这个结果），台湾将首次迎来真正的权利更迭。"</p>
-<p>
-吴介民向《南德意志报》记者介绍，之前，民进党人士陈水扁虽然在2000年至2008年期间执政，但是这段时间里国民党仍然占据议会多数席位，"他们能够否决陈水扁提出的任何动议"。</p>
-<p>
-国民党副总统候选人王如玄自我作出批评表示，认为国民党醒悟的太晚了。《南德意志报》作者Kai Strittmatter指出，国民党内部已经有人为"废墟重建"做好准备。</p>
-<p>
-<i>[</i><i>摘编自其它媒体，不代表德国之声观点</i><i>]</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
