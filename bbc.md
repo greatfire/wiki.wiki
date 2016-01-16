@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_2016twelection_monitoring" target="bbc-mirror">特写：公民监票组织 发挥选票价值</a>
+</h2>
+<p>2014台湾九合一选举出现了首个民间自主组成的监票组织，传递“不只投票，也要监票”概念。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_burkina_faso_update" target="bbc-mirror">布基纳法索宣告酒店袭击事件结束</a>
 </h2>
 <p>非洲布基纳法索政府说，首都一酒店遭枪手袭击围困事件已结束，但附近另一酒店仍有交火。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_germany_pool_ban" target="bbc-mirror">德国城市公共泳池禁止男性难民入内</a>
 </h2>
@@ -63,13 +69,13 @@
 </h2>
 <p>非洲国家布基纳法索首都瓦加杜古一家供西方人居住的酒店遭受枪手袭击，有人质被挟持，且据报已有至少20人遇害。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_burkina_faso_attack" target="bbc-mirror">布基纳法索酒店袭击：数十人质获救</a>
 </h2>
 <p>在非洲国家布基纳法索首都瓦加杜古发生的酒店袭击，据报有至少20人遇害，目前已有大约30人获救， 解救行动仍在继续。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_france_clinical_trial" target="bbc-mirror">法国药物试验事故：90人用药1人脑死亡</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_sierra_leone_ebola_new_case" target="bbc-mirror">塞拉利昂再次出现埃博拉病例</a>
 </h2>
 <p>塞拉利昂官员证实，该国出现一起埃博拉死亡病例。去年11月7日，塞拉利昂曾宣布完全“清除”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_thailand_yingluck" target="bbc-mirror">泰国对前总理英拉渎职案展开庭审</a>
-</h2>
-<p>反对派指责英拉利用此计划中饱私囊；英拉否认参与此计划，还表示该计划的目的是帮助农民。如果被判有罪，英拉面临最长10年有期徒刑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
