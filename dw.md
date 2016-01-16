@@ -17,6 +17,98 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HemM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾大选 中国官媒集体……</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）台湾2016年总统大选结束，民进党总统候选人蔡英文在选举中胜出，将接替现任国民党总统马英九，成为台湾历史上首位女总统。大选过后，首个就此公开表态的中国政府机构为中共中央台办、国务院台办。同时，包括"新华网"在内的多家官方媒体就台湾大选集体"失声"，在大选结果公布后的数小时内，没有任何反应。</p>
+<p>
+国务院台办负责人北京时间16日晚间表示：已经"注意到台湾地区选举结果"。近８年来，两岸双方在坚持"九二共识"、反对"台独"的政治基础上，与两岸同胞携手开辟两岸关系和平发展道路，建构两岸交流合作制度框架，增进两岸同胞福祉，保持了台海和平稳定。这一良好局面得来不易，需要倍加珍惜。</p>
+<p>
+国台办负责人强调，中国对台湾的大政方针是一贯的、明确的，不因台湾地区的选举结果而改变。中国将继续坚持"九二共识"，坚决反对任何形式的"台独"分裂活动。在维护国家主权和领土完整的重大原则问题上，"意志坚如磐石，态度始终如一。"中国政府愿意与所有认同两岸同属一个中国的政党和团体加强接触交流，与两岸同胞一道，维护两岸共同政治基础，维护两岸关系和平发展和台海和平稳定。在选举结果公布前，国台办曾表明了"不介入台湾选举"的态度，称只关注两岸关系。</p>
+<p>
+<b>中国官媒的反应</b></p>
+<p>
+台湾选举过后，作为中国最重要的新闻通讯社，新华社在其官方网站上没有发表任何有关台湾大选结果的报道或评论。隶属于人民日报社的"人民网"则援引新华社的消息用一句话报道了台湾大选的结果，称"台湾地区领导人选举16日结束，得票第二的国民党候选人朱立伦于晚间７时许承认败选，这意味着得票第一的民进党候选人蔡英文当选台湾新领导人。"</p>
+<p>
+隶属中新社的"中国新闻网"在题为"习近平：亚投行成立说明一个道理 有志者事竟成"以及"李克强：续推金融监管改革 防范系统性风险"之后的第三条头版新闻中，用援引人民日报的一句话报道了台湾大选的结果。报道的整体内容是："台湾地区领导人选举投票16日下午4时结束。当晚开票，结果显示，民进党候选人蔡英文、陈建仁获胜。"</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18984670/18983698" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18983698_404,00.jpg" alt="Taiwan Wahl" title="中国更愿意从历史角度看待台湾问题"></a>
+<p>中国更愿意从历史角度看待台湾问题</p>
+</div>
+<p>随后，"人民网"刊登了一篇署名为"远猷"的评论，题为"理性看待台湾'二合一'选举"。其中指出：国民党执政近8年，经济欲振乏力、民生乏善可陈。一些公共政策出台因不周延而朝令夕改，一些必要的改革又因为顾忌太多而首鼠两端。而且国民党"内斗内行、外斗外行"，内部争议不断，外部缺乏奥援，"让广大支持者为之心寒"。而民进党则"见缝插针，党同伐异，纠集各种势力，不断炮制议题，成功地给国民党执政当局贴上'无能'、'贪腐'的标签。"</p>
+<p>
+评论作者认为，此次民进党胜选的原因之一是选举规律起了作用。因为"国民党在台上已快8年，一些台湾民众已经'审美疲劳'，认为该'换人做看看'。如今"岛内青少年对国家、民族、文化认同错乱，以至于在很多年轻人的认知里，台湾是台湾，中国是中国，两岸没有关系。"而2008年以来，马英九执政当局试图"拨乱反正"，但因岛内"台独"分裂势力蓄意阻挠而原地踏步。同时"大陆崛起，台湾走衰，两岸综合实力此消彼长，让一些台湾民众产生了失落感、焦虑感和危机感……面对日益强大的大陆，少数台湾民众生怕失去政治、经济的自主权，更惧怕两岸统一。"</p>
+<p>
+<b>"共青团中央"的含沙射影</b></p>
+<p>
+官方媒体鲜有在第一时间就台湾大选结果发表评论的同时，中国各大官方机构和民众则通过社交媒体，表达了自身对台湾大选结果的态度。新浪微博上署名为"共青团中央"的大V用户发表了一张台湾岛形状的中药药材"当归"的照片，并表态称："当归是最常用的中药之一，具有补血和血，调经止痛，润燥滑肠、抗癌、抗老防老、免疫之功效。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18984670/18984731" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18984731_401,00.jpg" alt="Screenshot Weibo.com" title="新浪微博上署名为共青团中央的大V用户发表了一张台湾岛形状的中药药材当归的照片"></a>
+<p>新浪微博上署名为"共青团中央"的大V用户发表了一张台湾岛形状的中药药材"当归"的照片</p>
+</div> <p>
+有民众看清了共青团中央有关台湾"应当回归"暗喻，表示"那就吃了它！"。也有人表示："台湾是统一问题，一个官微（官方微博）扯到回归上来，等于授人以柄。"另外，"拿中药隐喻等于给自己埋雷。已经有人提到党参和太子参了。再有人跟你提三七、独活、生地、白求、将军、首乌、恶实、狼毒、黄连、雷丸、樟脑、半夏、王不留行，咋整？"</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%8F%B0%E6%B9%BE%E4%B9%9F%E5%87%BA%E4%BA%86%E4%B8%AA%E9%BB%98%E5%85%8B%E5%B0%94/a-18984480" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：台湾也出了个默克尔</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德语媒体周六将目光投向台湾大选，在聚焦新当选的首位女总统的同时，也不忘观察北京方面的反应。 (16.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%94%A1%E8%8B%B1%E6%96%87%E5%8F%91%E8%A1%A8%E8%83%9C%E9%80%89%E6%BC%94%E8%AF%B4%E5%9B%A2%E7%BB%93-%E5%A3%AE%E5%A4%A7-%E4%B8%80%E8%87%B4%E5%AF%B9%E5%A4%96/a-18984297" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">蔡英文发表胜选演说：团结 壮大 一致对外</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾2016年总统大选结束，民进党总统候选人蔡英文在选举中胜出，将接替现任国民党总统马英九，成为台湾历史上首位女总统。胜选后，蔡英文就两岸关系，台湾改革和领土争端等议题发表了演说。 (16.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%94%A1%E8%8B%B1%E6%96%87%E5%85%B6%E4%BA%BA/a-18984158" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">蔡英文其人</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>蔡英文以超过600万的高票当选台湾新总统、同时也是第一位女总统。德国之声为您简介蔡英文的出生、性格、经历以及即将面临的挑战。 (16.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E5%B9%B4%E8%BD%BB%E4%BA%BA%E5%A6%82%E4%BD%95%E7%9C%8B%E5%A4%A7%E9%80%89/a-18983323" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾年轻人如何看大选？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周六台湾举行总统大选。各政党阵营候选人已进入最后冲刺阶段。与台湾老一辈人不同，当代台湾年轻人希望与大陆的“交集”越来越少。本台记者Philipp Bilsky发自台北的报道。 (15.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>署名"陈铮同志"的新浪大V用户则评论称："今天大陆媒体集体失声，都是亚投行的新闻，没什么关注台湾'大选'的，毕竟在中国，省政府换届也不是什么大事"。用户"哆啦A梦小毛毛"表示："团中央能这样表态实属不易，广电国台办中宣反应过于迟钝和谨慎了！"用户"TK昆昆"则评论称："什么时候我们也能大选了，当归的药效才能真正体现。"</p>
+<p>
+持类似的观点在中国的社交媒体中不是少数。一位上海电影人表示："先不谈政治，我只想说：犯我中华者，虽远必诛！乱我中华者，虽女必诛！如果我是习近平，哪怕把国号改回'中华民国'，都要以毕生之馀力让两岸一统！华人民主的新纪元绝非在台湾的独立，而是通过'台独'倒逼与加速中共政府的民主政治进程。"</p>
+<p>
+在有网民抱怨新浪微博不断删贴审查的情况下，在此平台上无法看到太多支持台湾大选或蔡英文胜选的评论。台湾大选结果公布后，新浪微博实时热搜排行榜的前三名是："妹子睡前洗头没吹干"、"王思聪"和"嫂子家有钱不给买房"。</p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HejI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：台湾也出了个默克尔</a>
 </h2>
 <p>
@@ -169,7 +261,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HeXs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">跟踪报道：台湾大选投票结束  蔡英文暂时领跑</a>
 </h2>
@@ -316,7 +408,7 @@
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HeXs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">跟踪报道：台湾大选投票结束</a>
 </h2>
@@ -347,7 +439,7 @@
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HeXs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">跟踪报道：台湾大选投票结束  蔡英文暂时领先</a>
 </h2>
@@ -378,7 +470,7 @@
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HeXs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾大选投票结束  候选人就周子瑜事件表态</a>
 </h2>
@@ -643,35 +735,6 @@ rechts
 国民党副总统候选人王如玄自我作出批评表示，认为国民党醒悟的太晚了。《南德意志报》作者Kai Strittmatter指出，国民党内部已经有人为"废墟重建"做好准备。</p>
 <p>
 <i>[</i><i>摘编自其它媒体，不代表德国之声观点</i><i>]</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HeKf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟准备取消对伊朗制裁</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据德新社报道，欧盟已经为取消针对伊朗的制裁做好了最后的准备工作。据外交官透露，一份相关的决议文件周五已经起草完成。只要有关去年7月14日伊朗核协议的实施决定一经宣布，这一决议就会通过欧盟官方公告的方式发表生效。</p>
-<p>
-据猜测，这一消息还将在本周末举行的一个仪式上得以正式宣布。不过截至记者发稿时，具体时间尚未确定。</p>
-<p>
-欧盟针对伊朗的制裁是在围绕伊朗核计划的争议过程中制定实施的。其中包括对伊朗石油和天然气的进口禁令。在过去几年中，这一禁令给伊朗经济带来了严重损失。</p>
-<p>
-据外交官透露，作为取消制裁措施的准备工作之一，起草完毕的决议文件已经得到了28个欧盟成员国中27个国家的签署，目前已经递交给荷兰。因为现在荷兰是欧盟理事会轮值主席国，一旦关于伊朗核问题协议的实施亮起绿灯，荷兰应该作为主席国出面完成取消制裁的最后程序。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18982953/18583320" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18583320_401,00.jpg" alt="Atomgespräche in Wien abgeschlossen" title="2015年7月14日，伊朗核谈判在维也纳结束，“六方”与伊朗的代表合影留念"></a>
-<p>2015年7月14日，伊朗核谈判在维也纳结束，“六方”与伊朗的代表合影留念</p>
-</div> <p>
-根据去年7月14日伊朗核谈判各方达成的协议，伊朗必须对其核计划进行明显的限制，这些限制将封锁德黑兰制造核武器的道路。</p>
-<p>
-就在数天前，两艘美国海军巡逻艇被伊朗方面扣押，德黑兰称他们闯入了伊朗领海。不过，这两艘军舰以及船上人员很快就毫发无伤地被送了出去。美联社分析认为，伊朗在这一突发事件上表现得如此通融，正是为了避免在核协议实施前夕与美国再起摩擦。因为德黑兰正式履行核协议，是包括美国在内的西方国家取消对其经济制裁的前提条件。据猜测，伊朗政府可能很快就会宣布正式开始履行协议。</p>
-<p>
-<b>使用我们的</b><b>App</b><b>，阅读文章更方便！给</b><b>yingyong@dingyue.info</b><b>发送一封空白电子邮件就能得到软件和相关信息！</b></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
