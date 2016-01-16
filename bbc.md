@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_taiwan_election_press" target="bbc-mirror">台湾大选：四大报章均强调选民的决定</a>
+</h2>
+<p>今天台湾四大报章的头版头条都是围绕台湾大选为主题，而且均不约而同地在标题上强调了选民将用选票“决定”新总统、新国会及台湾未来这一点。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_burkina_faso_attack" target="bbc-mirror">布基纳法索一酒店发生袭击“至少20人死”</a>
+</h2>
+<p>非洲国家布基纳法索首都瓦加杜古一家供西方人居住的酒店遭受枪手袭击，有人质被挟持，且据报已有至少20人遇害。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_france_clinical_trial" target="bbc-mirror">法国药物试验事故：90人用药1人脑死亡</a>
 </h2>
 <p>在法国新药试验恶性事故中，在5名急救者中3人可能有永久性的脑损伤，值得关注的是，对此药物没有解药。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_election_day" target="bbc-mirror">台湾大选投票在即 　蔡英文有望打破历史</a>
 </h2>
 <p>台湾将于周六（16日）举行大选， 此次选举的关注焦点之一是民进党总统候选人蔡英文能否击败执政国民党总统候选人朱立伦，成为台湾有史以来第一位女总统。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_election_day" target="bbc-mirror">台湾大选投票开始  民进党对决国民党</a>
-</h2>
-<p>台湾将于周六（16日）举行大选， 此次选举的关注焦点之一是民进党总统候选人蔡英文能否击败执政国民党总统候选人朱立伦，成为台湾有史以来第一位女总统。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160115_vid_lumiere_festival" target="bbc-mirror">视频：灯节点亮伦敦古建筑</a>
-</h2>
-<p>伦敦市中心举行当地有史以来最大规模的灯节，为历史悠久的建筑带来新的色彩。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
