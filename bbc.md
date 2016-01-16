@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_chou_tzu_yu" target="bbc-mirror">周子瑜事件持续发酵 两岸三地反应强烈</a>
+</h2>
+<p>台湾艺人周子瑜就挥动青天白日满地红旗一事拍摄道歉视频，事件持续发酵，总统马英九亦回应事件，指周子瑜不必要道歉。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_aiib_start_operation" target="bbc-mirror">亚投行正式开业  公布理事会主席和首任行长</a>
 </h2>
 <p>中国财政部部长楼继伟当选首届理事会主席，金立群当选首任行长。中国国家主席习近平出席了当天的开业仪式并发表致辞。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_taiwan_election_press" target="bbc-mirror">台湾大选：四大报章均强调选民的决定</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_china_change4" target="bbc-mirror">中国开始实施嫦娥四号探月任务</a>
 </h2>
 <p>中新社引述中国探月工程副总指挥刘继忠表示，嫦娥四号任务将首次实现人类探测器在月球背面的软着陆。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_turkey_syria_illegals" target="bbc-mirror">BBC调查：土耳其被指“强迫遣返”叙利亚难民</a>
-</h2>
-<p>BBC记者暗访土耳其境内的拘留营；有被拘押难民指称土耳其强迫遣返叙利亚人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
