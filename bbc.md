@@ -27,7 +27,7 @@
 </h2>
 <p>台湾大选结果出炉，民进党总统参选人蔡英文，以6894744万票，大赢对手朱立伦3813365万及宋楚瑜1576861万票，成为台湾史上首位女总统。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_iran_us_prisoners" target="bbc-mirror">伊朗释放4名被关押的美国人</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>伊朗外交部长扎里夫表示，国际间针对伊朗的制裁将在周六（1月16日）终止。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_burkina_faso_update" target="bbc-mirror">布基纳法索宣告酒店袭击事件结束</a>
 </h2>
