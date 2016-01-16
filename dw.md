@@ -17,6 +17,75 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hec5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蔡英文赢得大选</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）根据德新社、路透社等新闻通讯社的报道，蔡英文支持率大幅领先竞争对手，赢得周六的台湾选举。</p>
+<p>
+德新社报道，根据估计，将近1400万台湾选民参与投票。此次大选将选出总统与副总统以及新一届国会。</p>
+<p>
+根据现场电视转播，朱立伦宣布竞选总统失败，辞去党主席一职。他在竞选总部说："对不起大家，朱立伦让大家失望了。我们失败了。"</p>
+<div>
+<p>
+台湾《苹果日报》发布了朱立伦讲话全文，他表示即刻辞去国民党主席职务，但不会放弃对国民党的信心。他还向蔡英文表示祝贺：“我深切的祝福蔡主席与民进党，能在胜选之后，带领中华民国，带领台湾，走向更幸福，更美好的未来。”</p>
+<p>
+他还表示：“失去中央执政，再失去国会多数，这是国民党史无前例的巨变。”</p>
+<p>
+根据目前的开票结果，
+<a href="http://dw.com/zh/%E8%B7%9F%E8%B8%AA%E6%8A%A5%E9%81%93%E5%8F%B0%E6%B9%BE%E5%A4%A7%E9%80%89%E6%8A%95%E7%A5%A8%E7%BB%93%E6%9D%9F-%E8%94%A1%E8%8B%B1%E6%96%87%E6%9A%82%E6%97%B6%E9%A2%86%E8%B7%91/a-18983772">蔡英文</a>
+得票已经超过600万，大幅高出位居第二的朱立伦。中选会还没有公布最终的选举结果。</p>
+</div>
+<p>
+位于台北蔡英文竞选总部前聚集着上千支持者。他们不断发出欢呼声。</p>
+<p>
+在点票期间，国民党发言人杨伟中宣布辞职。他在脸书上写道他已请辞国民党发言人等职务"明天过后，我们继续为自由平等幸福的台湾而努力。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HeeY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蔡英文写历史  台湾第一位女总统</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）一如大选前的预料，在野的民进党蔡英文确定胜选，成为台湾第一位女总统。她随即召开国际记者会，向世界宣告民主价值已渗入台湾社会，而这也是台湾两千三百万人的坚持。台湾人用选票写下历史，完成总统直选以来第三次政党轮替，第一次国会政党轮替。蔡英文说，这是台湾人民向全世界展现民主价值的一刻，也感谢两位可敬的对手，并感谢全体选民，让民进党能够再起，未来将会把台湾带向新时代、承诺会成为倾听民意且透明的政府。</p>
+<p>
+蔡英文强调，这是改革的第一里路，她将兑现承诺，获得人们信赖。并且重申，新政府执政之后将以现行宪政体制以及两岸协商交流成果，致力确保海峡两岸现状。她并说，两岸都有责任尽最大努力，确保没有挑衅也没有意外，任何打压都会破坏两岸关系稳定。她提到近日韩国偶像团体中的台湾艺人周子瑜拿国旗却被迫道歉事件，表示这提醒她将团结国人，一致对外。</p>
+<p>
+蔡英文原为学者，前总统李登辉执政时，借重其谈判专才，延揽出任国安会咨询委员等公职，民进党执政后，陆续担任陆委会主委、立委、行政院副院长等重要职务。民进党2008年立委、总统选举双双惨败，交出执政权，党龄尚浅的蔡英文在许多大老劝进下，接下棒子，尽管角逐2010年新北市长选举、2012年总统选举均落败，但她2014年重新担任党主席后，持续蓄积能量，领军在九合一选举大胜，将民进党一步一步带向执政之路。</p>
+<p>
+<strong>朱立伦承认败选请辞党魁</strong></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18984186/18984094" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18984094_404,00.jpg" alt="Taiwan Wahl Eric Chu" title="朱立伦周六宣布辞去国民党主席一职"></a>
+<p>朱立伦周六宣布辞去国民党主席一职</p>
+</div>
+<p>执政的国民党因临时换掉总统候选人洪秀柱、不分区立委提名反弹和副总统候选人王如玄的投资军宅争议等因素，总统、立委选情始终低迷。从一开票国民党总统候选人朱立伦就落后蔡英文，随着差距不断扩大，竞选总部群众气氛凝重，朱立伦发表谈话，承认败选，请辞党魁，也祝贺民进党和蔡英文的胜利。朱立伦说，未来四年，国民党要从谷底扎根，浴火重生。国民党输掉选举，不会输掉对台湾的爱，会继续改革求变，争取四年后重新再起的力量。国民党未来也会在国会做忠诚的反对党，做好的监督者。</p>
+<p>
+<strong>投票率低</strong><strong>国民党输给自己</strong></p>
+<p>
+值得注意的是，本届总统选举选民人数约有1878万人，比上届多80万左右。民进党原本以2008年马英九获得史上总统选举最高得票765万票为目标，但蔡英文此次得票率有57%，得票数却不到700万，国民党朱立伦得票率31%，第四度参与总统大选的亲民党宋楚瑜得票率12%。</p>
+<p>
+2012年总统选举投票率为74％，2008年则是76％，本次投票率只有66％，是1996年台湾总统直选以来最低的一次。专家指出，国民党是输给自己，过去的支持者选择在这场选举中缺席，以沉默表达不满。</p>
+<p>
+<strong>民进党国会绝对优势</strong></p>
+<p>
+本次113席立委改选，除了73席区域立委及6席原住民立委，还有34席的不分区立委席次，共有18个政党、高达179位候选人登记角逐。不分区名单是各政党的形象广告牌，尤其蓝绿两大政党之外的第三势力小党，重心几乎都放在不分区立委，全力抢攻政党票。结果只有民进党、国民党、时代力量、亲民党跨越5%得票率的门坎，得以分配不分区立委席次。总席次民进党68席，占国会绝对优势。</p>
+<div>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</div>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hec5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">跟踪报道：蔡英文赢得大选</a>
 </h2>
 <p>
@@ -589,125 +658,6 @@ rechts
 英拉被剥夺权力后，被禁止参政坛五年。在不获允许的情况下，也不能出国。如果判决成立，可能意味着她政治生涯的结束。她可能被判多年监禁。判决结果预计将在今年底公布。</p>
 <p>
 <em>使用我们的</em><em>App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><em><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></em><em>发送一封空白电子邮件就能得到软件和相关信息</em><em>！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HeEs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">路透社：习近平扮演中东“协调员”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）路透社报道习近平即将出访沙特、伊朗等国的消息时评价称，虽然中国也依赖于中东地区的石油供应，但是涉及到中东地区的外交问题时，中国更倾向于让包括美国、英国、法国和俄罗斯在内的另外4个联合国安理会常任理事国参与解决。</p>
-<p>
-不过从叙利亚冲突演变的过程来看，中国似乎正在改变自己的外交策略，寻求更多的参与。最近中国甚至同时邀请叙利亚外交部长以及叙利亚国内反对派的外长进京举行谈话。</p>
-<p>
-本周五，中国外交部发言人陆慷称，应沙特阿拉伯王国国王萨勒曼、埃及阿拉伯共和国总统塞西、伊朗伊斯兰共和国总统鲁哈尼邀请，中国国家主席习近平将于1月19日至23日对上述三国进行国事访问。</p>
-<p>
-2009年胡锦涛作为中国国家主席出访过沙特阿拉伯之后，中国最高国家领导人没有再出访过这个国家。中国国家领导人对伊朗的最后一次出访则时间更为久远。2002年江泽民作为国家主席最后一次访问伊朗。</p>
-<p>
-今年年初，沙特阿拉伯处死了什叶派知名神职人员尼姆尔（Nimr Baker al-Nimr）和其他46人。逊尼派为主的沙特和什叶派为主的伊朗之间矛盾冲突一再升级。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18982594/18955856" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18955856_401,00.jpg" alt="Iran Saudische Botschaft in Teheran gestürmt" title="1月初，示威者冲击了沙特驻德黑兰使馆"></a>
-<p>1月初，示威者冲击了沙特驻德黑兰使馆</p>
-</div> <p>
-伊朗国内的抗议者冲击了沙特驻德黑兰大使馆和位于马什哈德的领事馆。之后沙特宣布与伊朗断交，并中止与伊朗之间的全部商贸联系，同时还禁止伊朗朝觐者前往麦加朝觐。</p>
-<p>
-上周，中国派出特使前往沙特和伊朗，呼吁两国保持冷静，消除分歧。</p>
-<p>
-中国现代国际关系研究院副院长李绍先说，北京政府必须参与中东事务，但是他强调中国扮演的角色同世界其它超级大国不同。</p>
-<p>
-他说："中东问题是检验超级大国的试金石。如果一个国家在那里谋求霸权，那中东便可能成为其葬身之所。"他补充说，中国并没有在中东地区谋求霸权的打算。</p>
-<p>
-中东地区对中国而言也意味着很多的风险。中国国内已经存在因宗教和政治问题而起的矛盾冲突，影响着国内部分地区的稳定。</p>
-<p>
-中国同时也担心新疆维吾尔族当中出现宗教极端化的现象。最近几年新疆地区暴力案件频发，北京政府指责这些暴力案件的背后隐藏着境外极端伊斯兰组织的影子。</p>
-<p>
-本周，中国方面表示要深化同阿拉伯世界在防卫和反恐之间的合作关系，今后双方将加强信息情报交换以及反恐训练合作。</p>
-<p>
-中国官方称，一些维吾尔人前往叙利亚和伊拉克加入"伊斯兰国"恐怖组织。</p>
-<p>
-去年11月，"伊斯兰国"宣称杀死了一名在中东地区被绑架的中国公民。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HeF4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">海尔54亿收购通用电气家电业务</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据美联社报道，作为全球最大的家电生产商，中国海尔集团将收购通用电气（General Electric Co.）的家电业务以扩大其在美国和全球市场的占有率，交易价格为54亿美元。</p>
-<p>
-这一收购决定在周五正式宣布，目前海尔正在试图转型成为一个高端品牌。而通用电气正在将重心从传统业务领域（包括家电）转向尖端技术领域，比如医疗设备和清洁能源。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%8E%8B%E5%81%A5%E6%9E%97%E5%86%8D%E5%87%BA%E6%89%8B-%E4%B8%87%E8%BE%BE%E4%B9%B0%E4%B8%8B%E5%A5%BD%E8%8E%B1%E5%9D%9E%E4%BC%A0%E5%A5%87/a-18973895" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">王健林再出手 万达买下好莱坞“传奇”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>万达集团以35亿美元的价格收购美国传奇影业公司，这是迄今中国企业在海外最大的一桩文化并购交易。董事长王健林表示，并购使万达影视控股公司成为全球收入最大的电影企业。 (12.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%B2%E4%B8%8A%E6%9C%80%E5%A4%A7%E5%AE%97%E4%B8%AD%E5%8C%96%E5%B7%A8%E8%B5%84%E6%94%B6%E8%B4%AD%E5%BE%B7%E5%9B%BD%E6%9C%BA%E6%A2%B0%E5%88%B6%E9%80%A0%E5%95%86/a-18971093" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">史上最大宗！中化巨资收购德国机械制造商</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国著名特种机械制造商克劳斯玛菲被中国国有企业—中国化工集团收购。这将是中企迄今在德国的最大投资行为。
-(11.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%90%BD%E5%85%A5%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%89%8B%E4%B8%AD%E7%9A%84%E5%BE%B7%E5%9B%BD%E5%85%AC%E5%8F%B8/a-18355516" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">落入中国人手中的德国公司</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国公司对德国企业的收购热潮依然不减。被收购的企业境况如何？中方的影响力有多大？ (01.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>两家公司还就建立战略性伙伴关系达成了协议，未来将在网络、医疗和先进制造技术领域展开合作。双方表示，这一收购交易仍有待通过相关国家的反垄断审批。</p>
-<p>
-这已经是本周之内宣布的第三宗交易金额超过10亿美元的中国企业海外并购案。周二，万达集团宣布以35亿美元的价格收购好莱坞传奇影业（Legendary Entertainment）的决定。而就在前一天，国有的中国化工集团收购了德国特种机械制造商克劳斯玛菲（KraussMaffei），交易价格约合10亿美元。</p>
-<p>
-中国企业正处在海外并购热潮之中，它们寻找的目标是可以帮助其提高在国内竞争实力以及扩展全球市场份额的技术和品牌。</p>
-<p>
-总部位于青岛的海尔集团在全球设有21个工业园区，其主打产品包括冰箱、洗衣机等其它家用电器。2014年，该集团总营业额达到326亿美元。</p>
-<p>
-海尔方面表示，这次的收购交易将由青岛海尔股份有限公司出面完成。海尔集团在该上市公司中持有41%的股份。</p>
-<p>
-通用家电总部位于美国肯塔基州的路易维尔，2014年公布的总营业额为59亿美元。该集团拥有1万2千名雇员，其中96%在美国境内。</p>
-<p>
-收购交易双方表示，在并购完成之后，通用电气的家电产品将获得更多进入中国消费市场的机会。交易内容还包括通用电气在墨西哥家电公司Mabe所持有的48.4%股份。这两家公司已经以合资方式运营长达28年时间。</p>
-<p>
-"这是双方战略合作的新起点，相信双方的全面战略合作必将为两家公司的利益攸关方带来更高的价值"，海尔集团董事长张瑞敏表示。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18982606/17594149" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17594149_404,00.jpg" alt="General Electrics CEO Jeffrey Immelt" title="通用电气总裁伊梅尔特"></a>
-<p>通用电气总裁伊梅尔特</p>
-</div>
-<p>"海尔目前已经明确聚焦于在美国市场的发展，在这里建立生产基地，并且进一步加大投资"，通用电气CEO伊梅尔特（Jeff Immelt）在一份联合声明中表示，"此外，我们认为双方的合作有利于通用电气的品牌在中国扩大知名度。"</p>
-<p>
-通用电气此前曾经宣布要将其家电业务以33亿美元出售给瑞典的伊莱克斯（Electrolux）。但是在去年12月，这一收购案又被叫停，原因是美国反垄断机构对此提出异议。</p>
-<p>
-<b>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</b></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
