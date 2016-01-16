@@ -27,7 +27,7 @@
 </h2>
 <p>2014台湾九合一选举出现了首个民间自主组成的监票组织，传递“不只投票，也要监票”概念。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_burkina_faso_update" target="bbc-mirror">布基纳法索宣告酒店袭击事件结束</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>今天台湾四大报章的头版头条都是围绕台湾大选为主题，而且均不约而同地在标题上强调了选民将用选票“决定”新总统、新国会及台湾未来这一点。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_election_voting" target="bbc-mirror">台湾大选投票结束  民进党对决国民党</a>
 </h2>
