@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_aiib_start_operation" target="bbc-mirror">亚投行正式开业  公布理事会主席和首任行长</a>
+</h2>
+<p>中国财政部部长楼继伟当选首届理事会主席，金立群当选首任行长。中国国家主席习近平出席了当天的开业仪式并发表致辞。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_taiwan_election_press" target="bbc-mirror">台湾大选：四大报章均强调选民的决定</a>
 </h2>
 <p>今天台湾四大报章的头版头条都是围绕台湾大选为主题，而且均不约而同地在标题上强调了选民将用选票“决定”新总统、新国会及台湾未来这一点。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_turkey_syria_illegals" target="bbc-mirror">BBC调查：土耳其被指“强迫遣返”叙利亚难民</a>
 </h2>
 <p>BBC记者暗访土耳其境内的拘留营；有被拘押难民指称土耳其强迫遣返叙利亚人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_election_day" target="bbc-mirror">台湾大选投票在即 　蔡英文有望打破历史</a>
-</h2>
-<p>台湾将于周六（16日）举行大选， 此次选举的关注焦点之一是民进党总统候选人蔡英文能否击败执政国民党总统候选人朱立伦，成为台湾有史以来第一位女总统。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
