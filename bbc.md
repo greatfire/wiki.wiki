@@ -63,7 +63,7 @@
 </h2>
 <p>今天台湾四大报章的头版头条都是围绕台湾大选为主题，而且均不约而同地在标题上强调了选民将用选票“决定”新总统、新国会及台湾未来这一点。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_election_voting" target="bbc-mirror">台湾大选投票结束  民进党对决国民党</a>
 </h2>
