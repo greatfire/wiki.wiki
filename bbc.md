@@ -21,7 +21,7 @@
 </h2>
 <p>蔡英文胜选演讲提及要与“国际盟友”加强合作，并没有点名是哪些国家，现场即时翻译念出的英文稿却具体点名要和“特别是美国和日本”加强合作关系。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_tsai_elected" target="bbc-mirror">毫无悬念！蔡英文成为台湾史上首任女总统</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>台湾总统当选人蔡英文以沙哑的声音发表胜选演讲，她谈及两岸关系和周子瑜事件。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/01/160116_taiwan_election_2016_fun_facts" target="bbc-mirror">观察：蔡英文演讲中英文出入露玄机</a>
 </h2>
