@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/01/160116_taiwan_election_2016_fun_facts" target="bbc-mirror">观察：蔡英文演讲中英文出入露玄机</a>
+</h2>
+<p>记者对比台湾当选总统蔡英文国际记者会上演讲中英文稿发现一些小出入，或许透露一些新信号。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_2016twelection_monitoring" target="bbc-mirror">特写：公民监票组织 发挥选票价值</a>
 </h2>
 <p>2014台湾九合一选举出现了首个民间自主组成的监票组织，传递“不只投票，也要监票”概念。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>中东北非男子性侵事件继续发酵，德国小城波恩海姆决定公共泳池禁止难民男子进入。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_chou_tzu_yu_reax" target="bbc-mirror">周子瑜事件：中国国台办与台陆委会分别回应</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_world_france_meidcal_trial" target="bbc-mirror">法国止痛新药实验出事　致一人脑死亡</a>
 </h2>
 <p>法国一私营医药实验室在新药人体实验时发生恶性事故，一名志愿患者服药后脑死亡，另有五名药试者被送入医院急救。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_sierra_leone_ebola_new_case" target="bbc-mirror">塞拉利昂再次出现埃博拉病例</a>
-</h2>
-<p>塞拉利昂官员证实，该国出现一起埃博拉死亡病例。去年11月7日，塞拉利昂曾宣布完全“清除”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
