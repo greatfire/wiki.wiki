@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160116_vid_tsai_speech_difference" target="bbc-mirror">视频：蔡英文演讲中英文异同</a>
+</h2>
+<p>蔡英文胜选演讲提及要与“国际盟友”加强合作，并没有点名是哪些国家，现场即时翻译念出的英文稿却具体点名要和“特别是美国和日本”加强合作关系。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_tsai_elected" target="bbc-mirror">毫无悬念！蔡英文成为台湾史上首任女总统</a>
 </h2>
 <p>台湾大选结果出炉，民进党总统参选人蔡英文，以6894744万票，大赢对手朱立伦3813365万及宋楚瑜1576861万票，成为台湾史上首位女总统。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>台湾作为“华人民主政治的试验场”，政情变化广受关注；但相对于有百年历史的国民党，更年轻的民进党，对于散布全球的华人来说，确是较为陌生。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160116_vid_tw_elex_panel1" target="bbc-mirror">论坛视频：台湾大选开票分析讨论会</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_burkina_faso_attack" target="bbc-mirror">布基纳法索酒店袭击：数十人质获救</a>
 </h2>
 <p>在非洲国家布基纳法索首都瓦加杜古发生的酒店袭击，据报有至少20人遇害，目前已有大约30人获救， 解救行动仍在继续。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_france_clinical_trial" target="bbc-mirror">法国药物试验事故：90人用药1人脑死亡</a>
-</h2>
-<p>在法国新药试验恶性事故中，在5名急救者中3人可能有永久性的脑损伤，值得关注的是，对此药物没有解药。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

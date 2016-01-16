@@ -107,7 +107,7 @@
 在有网民抱怨新浪微博不断删贴审查的情况下，在此平台上无法看到太多支持台湾大选或蔡英文胜选的评论。台湾大选结果公布后，新浪微博实时热搜排行榜的前三名是："妹子睡前洗头没吹干"、"王思聪"和"嫂子家有钱不给买房"。</p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HejI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：台湾也出了个默克尔</a>
 </h2>
@@ -292,7 +292,7 @@
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HeZM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布基纳法索酒店遇袭 救援行动仍未结束</a>
 </h2>
@@ -549,7 +549,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HeLL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾选举: 不同世代 不同选择</a>
 </h2>
