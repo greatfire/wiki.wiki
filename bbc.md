@@ -21,7 +21,7 @@
 </h2>
 <p>非洲布基纳法索政府说，首都一酒店遭枪手袭击围困事件已结束，但附近另一酒店仍有交火。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_germany_pool_ban" target="bbc-mirror">德国城市公共泳池禁止男性难民入内</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>非洲国家布基纳法索首都瓦加杜古一家供西方人居住的酒店遭受枪手袭击，有人质被挟持，且据报已有至少20人遇害。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_burkina_faso_attack" target="bbc-mirror">布基纳法索酒店袭击：数十人质获救</a>
 </h2>
 <p>在非洲国家布基纳法索首都瓦加杜古发生的酒店袭击，据报有至少20人遇害，目前已有大约30人获救， 解救行动仍在继续。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_france_clinical_trial" target="bbc-mirror">法国药物试验事故：90人用药1人脑死亡</a>
 </h2>

@@ -17,6 +17,30 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hec5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">跟踪报道：蔡英文赢得大选</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）根据德新社、路透社等新闻通讯社的报道，蔡英文支持率大幅领先对手，赢得周六的台湾选举。</p>
+<p>
+德新社报道，根据估计，将近1400万台湾选民参与投票。此次大选将选出总统与副总统以及新一届国会。</p>
+<p>
+根据现场电视转播，朱立伦在竞选总部说："对不起大家，朱立伦让大家失望了。我们失败了。"</p>
+<p>
+根据目前的开票结果，
+<a href="http://dw.com/zh/%E8%B7%9F%E8%B8%AA%E6%8A%A5%E9%81%93%E5%8F%B0%E6%B9%BE%E5%A4%A7%E9%80%89%E6%8A%95%E7%A5%A8%E7%BB%93%E6%9D%9F-%E8%94%A1%E8%8B%B1%E6%96%87%E6%9A%82%E6%97%B6%E9%A2%86%E8%B7%91/a-18983772">蔡英文</a>
+得票已经超过600万，大幅高出位居第二的朱立伦。</p>
+<p>
+在位于台北蔡英文竞选总部前聚集着上千支持者。他们不断发出欢呼声。</p>
+<p>
+在点票期间，国民党发言人杨伟中宣布辞职。他在脸书上写道他已请辞国民党发言人等职务"明天过后，我们继续为自由平等幸福的台湾而努力。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hec5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">跟踪报道：朱立伦宣布辞去党主席职位</a>
 </h2>
 <p>
@@ -35,7 +59,7 @@
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HeXs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">跟踪报道：台湾大选投票结束  蔡英文暂时领跑</a>
 </h2>
@@ -291,7 +315,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HeLL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾选举: 不同世代 不同选择</a>
 </h2>
@@ -698,29 +722,6 @@ rechts
 <p>
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1He9Z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">男性难民泳池内性骚扰 被下“逐客令”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）博尔恩海姆市（Bornheim）位于波恩附近，该市的社会工作负责人施纳普卡（Markus Schnapka）周五向德新社表示，政府作出如此决定的原因是有越来越多当地游泳池的使用者和工作人员反映受到来自附近难民收容所男性难民的性骚扰。作为给难民发放的福利"大礼包"项目之一，博尔恩海姆市为难民提供使用该市公共游泳设施的入场券。</p>
-<p>
-施纳普卡同时表明，这些男性难民的行为并不构成刑事犯罪。他同时表示，男性难民群体了解他们为何被禁止入内。施纳普卡称："只要我们知道，我们所发出的信息被意识到了，就会取消这一禁令。"施纳普卡的表态证实了多家媒体之前的报道。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18982265/18742173" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18742173_401,00.jpg" alt="Reportage über afrikanische Flüchtlinge in Deutschland - Bornheim" title="德国之声之前曾采访过博尔恩海姆市难民收容所的难民"></a>
-<p>德国之声之前曾采访过博尔恩海姆市难民收容所的难民</p>
-</div> <p>
-<b>取消狂欢节游行</b></p>
-<p>
-此外，同样位于北威州的莱茵贝尔格（Rheinberg）市政府于日前宣布，将取消今年的狂欢节游行活动。该市的一名官方代表承认，狂欢节游行队伍经过一座难民收容所附近是取消游行活动的原因之一。因为这次游行活动的主办方无法在短时间内拿出成熟的安保计划。但游行队伍经过难民收容所附近不是让该市作出取消决定的唯一理由。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
