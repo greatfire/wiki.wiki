@@ -33,13 +33,19 @@
 </h2>
 <p>记者对比台湾当选总统蔡英文国际记者会上演讲中英文稿发现一些小出入，或许透露一些新信号。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_2016twelection_monitoring" target="bbc-mirror">特写：公民监票组织 发挥选票价值</a>
 </h2>
 <p>2014台湾九合一选举出现了首个民间自主组成的监票组织，传递“不只投票，也要监票”概念。</p>
 <p>
 	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_iran_talks" target="bbc-mirror">美国欧盟伊朗会晤 “制裁将终止”</a>
+</h2>
+<p>伊朗外交部长扎里夫表示，国际间针对伊朗的制裁将在周六（1月16日）终止。</p>
+<p>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_burkina_faso_update" target="bbc-mirror">布基纳法索宣告酒店袭击事件结束</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_swiss_refugee_assets" target="bbc-mirror">瑞士要求难民上缴贵重资产 称反应选民意愿</a>
 </h2>
 <p>瑞士政府要求庇护申请者把自己超过1000美元的资产上缴，以支付他们在瑞士居留期间的各项费用。瑞士官员对这个政策进行了辩护。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_china_hk_bookseller" target="bbc-mirror">香港中联办官员：十分关注李波事件</a>
-</h2>
-<p>清华大学法学院院长王振民接任香港中联办法律部部长，他回应对于铜锣湾书店店员失踪案表示，中联办非常关注事件。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
