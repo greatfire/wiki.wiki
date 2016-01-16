@@ -39,7 +39,7 @@
 </h2>
 <p>台湾作为“华人民主政治的试验场”，政情变化广受关注；但相对于有百年历史的国民党，更年轻的民进党，对于散布全球的华人来说，确是较为陌生。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160116_vid_tw_elex_panel1" target="bbc-mirror">论坛视频：台湾大选开票分析讨论会</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>非洲布基纳法索政府说，首都一酒店遭枪手袭击围困事件已结束，但附近另一酒店仍有交火。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_germany_pool_ban" target="bbc-mirror">德国城市公共泳池禁止男性难民入内</a>
 </h2>
