@@ -21,7 +21,7 @@
 </h2>
 <p>今天台湾四大报章的头版头条都是围绕台湾大选为主题，而且均不约而同地在标题上强调了选民将用选票“决定”新总统、新国会及台湾未来这一点。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_burkina_faso_attack" target="bbc-mirror">布基纳法索一酒店发生袭击“至少20人死”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>瑞士政府要求庇护申请者把自己超过1000美元的资产上缴，以支付他们在瑞士居留期间的各项费用。瑞士官员对这个政策进行了辩护。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_china_hk_bookseller" target="bbc-mirror">香港中联办官员：十分关注李波事件</a>
 </h2>
