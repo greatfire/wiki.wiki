@@ -69,7 +69,7 @@
 </h2>
 <p>记者对比台湾当选总统蔡英文国际记者会上演讲中英文稿发现一些小出入，或许透露一些新信号。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_2016twelection_monitoring" target="bbc-mirror">特写：公民监票组织 发挥选票价值</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>伊朗外交部长扎里夫表示，国际间针对伊朗的制裁将在周六（1月16日）终止。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_burkina_faso_update" target="bbc-mirror">布基纳法索宣告酒店袭击事件结束</a>
 </h2>
