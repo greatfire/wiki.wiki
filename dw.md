@@ -17,6 +17,37 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HeXs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">跟踪报道：台湾大选投票结束  蔡英文暂时领跑</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）台湾大选当地时间本周六早上开始投票。根据多家媒体报道，台湾现任总统马英九以及三名总统候选人都已投票。《明报》指出，4年前台湾大选投票率为74%，外界估计本次选举热度可能略有下降，投票率会在70%左右。本次选举将会选出台湾下届总统以及新一届国会。</p>
+<p>
+德新社消息，超过1.5万个投票站对台湾1870万选民开放。投票现在已经结束，预料初步结果于当天晚间20点公布。</p>
+<p>
+因为蔡英文在民调中的支持率一直大幅度领先竞争对手，这位总统候选人可能成为台湾第一名女总统。《联合早报》周六报道称，这位民进党人士当地时间早上到投票站投票。她之后接受媒体采访时就
+<a href="http://dw.com/zh/%E5%91%A8%E5%AD%90%E7%91%9C%E8%A2%AB%E6%8C%87%E5%8F%B0%E7%8B%AC%E9%81%AD%E5%B0%81%E6%9D%80-%E5%8F%B0%E6%B9%BE%E4%B8%A4%E5%85%9A%E8%A1%A8%E5%A3%B0%E6%8F%B4/a-18982545">周子瑜事件</a>
+做出表态，认为周子瑜拿国旗遭打压事件"伤害台湾人民的感情"，此刻台湾人民更需要团结。被问到投票心情时，蔡英文说对选举结果有信心也有期待。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18983772/18983691" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18983691_401,00.jpg" alt="Taiwan Wahl - Tsai Ing-wen " title="投票当天蔡英文接受媒体采访"></a>
+<p>投票当天蔡英文接受媒体采访</p>
+</div> <p>
+另外两名总统候选人朱立伦和宋楚瑜也在投票后也接受了媒体采访，他们都就周子瑜事件做出回应，朱立伦对周子瑜所在的韩国经理人公司发出谴责。宋楚瑜称，如果他执政，不会容许这样的事情发生。</p>
+<p>
+台湾《苹果日报》报道，台湾总统马英九投票后也对周子瑜事件发表看法，他认为，周子瑜沒有必要道歉 ，她没有错误却被迫道歉，这件事情是不能接受的。</p>
+<p>
+这次大选也受到国际社会的关注，《自由时报》援引台湾外交部统计，日本和美国分别派出162人和55人的媒体大团赴台报道。《新城电台》周六报道称，美国国务卿克里以及美国副国务卿布林肯（Antony Blinken）会在台湾大选后分别访问北京。根据美国国务院公布的行程，布林肯会与国台办主任张志军会面。</p>
+<p>
+<b><i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></b></p>
+
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HeZM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布基纳法索酒店遇袭 救援行动仍未结束</a>
 </h2>
 <p>
@@ -45,6 +76,25 @@
 去年11月底，布基纳法索举行了50多年来的首次自由选举。反对派政治家和前总理马克·克里斯蒂安卡波里（ Marc Christian Kaboré）赢得选举
 <a href="http://dw.com/zh/%E5%B8%83%E5%9F%BA%E7%BA%B3%E6%B3%95%E7%B4%A2%E6%80%BB%E7%BB%9F%E8%BE%9E%E8%81%8C-%E5%86%9B%E6%96%B9%E9%A2%86%E5%AF%BC%E4%BA%BA%E4%B8%8A%E5%8F%B0/a-18031760">当选为新总统</a>
 。该国是非洲最大的产棉国，并拥有丰富的金矿。然而，这个与马里、加纳和科特迪瓦比邻的内陆国家是世界上最贫穷的国家之一。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><br><br></p>
+</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HeZM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布基纳法索遇袭酒店100多名人质获救</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据报道，当地时间15日晚，非洲国家布基纳法索(Burkina Faso)首都瓦加杜古，数名持械的蒙面男子袭击一家多为西方游客及联合国职员入住的名为“Splendid”的豪华酒店。<br><br>
+据德新社报道，安全部队成功解救了126名人质。布基纳法索警方证实，“Splendid”酒店劫持人质事件已经结束。<br><br>
+据报道，在此次袭击事件中，有来自18个国家的23人被打死。3名袭击者被击毙，其中包括2名女性。布基纳法索通讯部长丹吉努（Remis Dandjinou）在推特上发表短消息称，在酒店附近一家咖啡馆的平台上发现了10具尸体。这是极端伊斯兰分子在布基纳法索首都制造的首次袭击事件。<br><br>
+“基地组织”非洲分支“伊斯兰马格里布基地组织”(AQIM)和非洲“圣战”组织“穆拉比通”（Al-Mourabitoun）已经宣称对事件负责。“伊斯兰马格里布基地组织”(AQIM)在互联网上宣称，此次袭击是对“法国和无信仰的西方进行的报复”。<br><br>
+邻国马里的恐怖袭击<br><br>
+这次袭击让人想起了在布基纳法索邻国马里发生的类似攻击。刚刚在两个月前，马里首都巴马科一家多为外国人居住的酒店遭到恐怖袭击，大约20人被打死。袭击布基纳法索酒店的2个极端伊斯兰组织也对巴马科的袭击事件负有责任。<br><br>
+近年来，马里一再发生极端伊斯兰分子袭击有外国人居住的酒店事件。在布基纳法索的邻国马里，也驻扎着德国联邦国防军士兵。<br><br>
+在此之前，布基纳法索本身一直幸免于激进伊斯兰分子的袭击。此间该国军方公布消息说，在与马里接壤的边境地区发生袭击事件，造成2人丧生。大约20名武装分子袭击了警察。<br><br>
+去年11月底，布基纳法索举行了50多年来的首次自由选举。反对派政治家和前总理马克·克里斯蒂安卡波里（ Marc Christian Kaboré）赢得选举当选为新总统。该国是非洲最大的产棉国，并拥有丰富的金矿。然而，这个与马里、加纳和科特迪瓦比邻的内陆国家是世界上最贫穷的国家之一。<br><br><br></p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><br><br></p>
 </p>
@@ -692,148 +742,6 @@ rechts
 这是一项谁也不乐意做的差事。从德国各州的遣返程序执行情况来看，心理障碍是一个不容忽视的现实。而在超过九成的情况下，遣返工作都是由各联邦州负责执行的。根据实际经验来看，主管机构很少会采取非常强硬的措施去执行遣返程序。因为地方政府官员常常害怕比如像带着幼童的一家六口被遣送到机场这样的事件会被媒体炒作，造成不良影响。</p>
 <p>
 在难民潮仍在源源不断涌入的压力之下（即使在寒冬之中，每天进入德国的难民仍然多达3千人），这样的担忧正在减弱。再加上更多的国家（科索沃、阿尔巴尼亚、黑山）被列入安全的来源国名单，这些国家的难民递交的避难申请如今可以予以拒绝。此外，关于摩洛哥和阿尔及利亚的安全级别问题也正在审议之中。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hdhh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：不能没有塔利班</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）对于阿富汗的和平进程，中国的立场是：通过调停寻求稳定，而不是打破力量平衡。虽然中国在阿富汗也有实实在在的利益，但是北京政府首先致力于阻止其东部邻国的伊斯兰恐怖主义蔓延到中国。北京政府认为，新疆地区恐怖分子最近制造的一系列袭击事件是在东部的阿富汗策划的。北京政府迫切需要一个稳定的阿富汗，以实现其雄心勃勃的新丝绸之路计划。</p>
-<p>
-然而，
-<a href="http://dw.com/zh/%E9%98%BF%E5%AF%8C%E6%B1%97%E7%9B%BC%E4%B8%AD%E5%9B%BD%E5%8D%8F%E5%8A%A9%E6%96%A1%E6%97%8B%E4%B8%8E%E5%A1%94%E5%88%A9%E7%8F%AD%E5%92%8C%E8%B0%88/a-18271716">中国作为调停人</a>
-比美国更适合。美国曾试图打破阿富汗冲突中的力量平衡，但以失败告终。就像华盛顿不得不认识到，解决叙利亚问题不能没有俄罗斯一样，现在美国政府也必须承认，解决阿富汗问题不能没有中国。</p>
-<p>
-<b>共同的目标</b></p>
-<p>
-本周初，中国阿富汗事务特使邓锡军在伊斯兰堡会晤了阿富汗外长卡尔扎伊（Hekmat Karzai）、巴基斯坦外交秘书乔杜里（Aizaz Chaudhry）和美国阿富汗-巴基斯坦特使奥尔森（Richard Olson）。毕竟，现在所有四个国家都有一个共同的目标：
-<a href="http://dw.com/zh/%E5%8D%A1%E5%B0%94%E6%89%8E%E4%BC%8A%E5%A1%94%E5%88%A9%E7%8F%AD%E4%B9%9F%E5%90%8C%E6%94%BF%E5%BA%9C%E8%B0%88%E5%88%A4/a-15744765">让塔利班坐到谈判桌旁</a>
-，以便能够与阿富汗政府进行直接对话。</p>
-<p>
-美国为此付出最大的克制力-2001年它为消灭塔利班而进兵阿富汗。北京政府虽然也认为塔利班是一个麻烦的对话伙伴，但是从没有中断过与塔利班的接触。2014年年底北约结束在阿富汗的军事使命以来，局势变得日益复杂起来：自从被美国以1000万美元赏金缉拿的塔利班头目奥马尔（Mullah Mohammed Omar）被打死之后，激进塔利班的暴力活动不断增加。现在，塔利班比也以往任何时候都更加分裂。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101356/c-18980537/18561289" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18561289_404,00.jpg" alt="Frank Sieren *PROVISORISCH*" title="德国之声专栏作家弗兰克·泽林（Frank Sieren）"></a>
-<p>德国之声专栏作家弗兰克·泽林（Frank Sieren）</p>
-</div>
-<p>阿富汗和美国政府指责东道主巴基斯坦为塔利班提供财政和物质援助以及藏匿地点。据说塔利班首领的总部就设在巴基斯坦。巴基斯坦政府外交政策顾问阿齐兹（Sataj Aziz）在谈判开始时为巴基斯坦辩护说，巴基斯坦对
-<a href="http://dw.com/zh/%E9%98%BF%E5%AF%8C%E6%B1%97%E5%AE%9E%E7%8E%B0%E5%92%8C%E5%B9%B3%E5%8F%AA%E8%83%BD%E6%B1%82%E5%8A%A9%E5%A1%94%E5%88%A9%E7%8F%AD/a-16897061">塔利班的影响力</a>
-被高估。</p>
-<p>
-<b>所有希望寄托于中国</b></p>
-<p>
-因此，人们对中国在谈判中的作用给予更多的希望。因为中国不仅打算帮助阿富汗，而且也帮助巴基斯坦扩建其基础设施。中国将通过为巴基斯坦修建新公路，建造发电厂和工业园打造一条中巴经济走廊。中国计划为此投资460亿美元。</p>
-<p>
-然而，只要该地区没有足够的稳定，资金就不会流入该地区。北京首先要问的是，巴基斯坦是否对局势的稳定具有足够的影响力以及是否对阿富汗的稳定感兴趣。迄今北京所取得的最重要的成就是：来自海湾国家卡塔尔的2名塔利班代表最近表示，愿意在伊斯兰堡同中国和巴基斯坦代表会晤。尽管还没有促使塔利班坐到谈判桌旁，但这已经是重要的一步。</p>
-<p>
-不过，还是有一个令人鼓舞的信号：巴基斯坦、阿富汗、中国和美国计划在1月18日再次共同磋商。</p>
-<p>
-<b>德国之声专栏作者泽林在北京生活了20多年。</b></p>
-<p>
-<b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1He2r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国质疑默克尔难民政策声音渐高</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）为了向德国总理默克尔的难民政策表示抗议，巴伐利亚的兰茨胡特县（Landshut）县长德雷尔（Peter Dreier）本周四（1月14日）让载有31名叙利亚难民的大巴直接开至柏林总理府门前。德雷尔说，他想借此表明，"迄今为止的难民政策无法也不应该继续下去"。兰茨胡特的叙利亚难民目前住在难民收容所里，即使他们获准避难，可能也无法找到正常的居所。</p>
-<p>
-这些难民本周四在兰茨胡特县的安排下在柏林度过一晚。而周五晨间的消息则显示，这些难民有可能于当天就返回兰茨胡特县。德新社报道了相关消息。之前，柏林市长穆勒（Michael Müller）曾发出批评称，兰茨胡特县县长德雷尔的做法是"不团结的表现"。他向德新社表示，县政府想要把责任推给柏林。"我希望联邦政府能够清楚地向巴伐利亚州政府表明立场。"</p>
-<p>
-作为一名右翼保守派自由选民党（Freien Wähler）政治家，德雷尔早在去年10月28日就已告诉默克尔"我们办不到"。据德国《世界报》报道，他当时在和总理的电话通话中表示，德国要接受的一百万名难民中，兰茨胡特县分到了1800名。他愿意接受这些人，但是他将把该份额之外的所有难民用大巴拉到柏林的总理府。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18981849/18981371" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18981371_401,00.jpg" alt="Bus mit Flüchtlingen aus Landshut kommt vor dem Kanzleramt in Berlin an" title="来自兰茨胡特县的大巴将难民运至德国总理府门前"></a>
-<p>来自兰茨胡特县的大巴将难民运至德国总理府门前</p>
-</div> <p>
-<b>拒绝前往收容所</b></p>
-<p>
-德雷尔介绍，总理回答他说："如果您把大巴开到我这来，那我其实应该把他们送回希腊，但是他们又会从那里去您那儿。"德雷尔按照柏林的要求事先通知了即将用大巴将难民运抵柏林总理府的计划。但据柏林社会部长查亚(Mario Czaja)的发言人透露，兰茨胡特县政府和抵达柏林的难民都拒绝前往紧急收容所。所以，他们将这些难民暂时安置在柏林北部的一处旅馆中。但许多难民没有随身携带护照。而且看来他们原本以为政府会提供更好的住宿条件。</p>
-<p>
-德雷尔向德国《世界报》表示："总理府原本答应我会提供符合人尊严的住所"，但事实情况却并非如此。他将自行支付难民们在柏林旅馆的住宿费用。《柏林日报》报道称，这些难民本周五将乘坐同一辆大巴返回兰茨胡特县。</p>
-<p>
-这些难民都是来自叙利亚的男子。他们的避难申请已经获得批准。他们虽然现在暂时可以住在难民收容所里，但其实必须自行寻找住所。兰茨胡特县将此次柏林之行称作"绝望后的举动"，因为该地区已经没有空闲的住所提供给这些难民。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18981849/18943763" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18943763_401,00.jpg" alt="Österreich Deutschland Grenze Nähe Bayern Passau Polizei Flüchtlinge Migranten Asylbewerber" title="在德奥边境等待进入德国的难民（摄于 2015年10月28日）"></a>
-<p>在德奥边境等待进入德国的难民（摄于 2015年10月28日）</p>
-</div> <p>
-<b>2015年：110万难民进入德国</b></p>
-<p>
-另据德国《图片报》周五报道，进入2016年以来，在政府部门新登记注册的难民数量已经达到51395人。该报的数据来源为德国联邦移民和难民局。在过去的一年中，有大约110万难民进入德国。但实际递交难民申请的人数只有大约48万人。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%91%8A%E8%AF%89%E6%80%BB%E7%90%86%E5%8A%9E%E4%B8%8D%E5%88%B0-%E5%BE%B7%E5%9B%BD%E5%8E%BF%E9%95%BF%E5%87%BA%E5%A5%87%E6%8B%9B/a-18981392" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">告诉总理办不到 德国县长出奇招</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>为抗议德国总理默克尔的难民政策，巴伐利亚的一名县长别出心裁：他用大巴将一车的叙利亚难民拉到总理府前。 (14.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%B0%91%E9%97%B4%E8%81%94%E9%98%B2%E9%98%9F%E5%B9%BF%E6%B3%9B%E5%85%B4%E8%B5%B7/a-18980502" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国民间“联防队”广泛兴起</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>科隆跨年夜大规模性骚扰案件发生后，德国民间联防互保组织一时间如雨后春笋般地兴起。不过这些团体也存在着被极端右翼势力渗透的危险。 (14.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E5%A8%81%E5%B7%9E%E9%95%BF%E9%81%A3%E9%80%81%E9%83%A8%E5%88%86%E7%8A%AF%E7%BD%AA%E9%9A%BE%E6%B0%91%E5%8F%AF%E8%83%BD%E6%80%A7%E5%BE%88%E5%B0%8F/a-18973979" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北威州长：遣送部分犯罪难民可能性很小</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国联邦刑警局公布的消息称，科隆跨年夜大规模刑事案件犯罪嫌疑人之间曾相互联络，但这些案件不属于有组织犯罪。 (12.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/2015%E5%BE%B7%E5%9B%BD%E6%8E%A5%E5%BE%85%E9%9A%BE%E6%B0%91%E7%A0%B4%E7%99%BE%E4%B8%87/a-18958324" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">2015德国接待难民破百万</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据德国一家纸媒透露，2015年有近110万难民到达德国。德国总理默克尔重申其反对设定接受难民数量的上限。 (04.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/2016%E5%B9%B4%E5%BE%B7%E5%9B%BD%E5%A6%82%E4%BD%95%E5%BA%94%E5%AF%B9%E9%9A%BE%E6%B0%91%E5%8D%B1%E6%9C%BA/a-18954752" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">2016年德国如何应对难民危机？ </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>2015年有1百万难民抵达德国。这些难民现在面临着尽快融入德国社会的问题，而各联邦州在财政方面也是不堪重负。联邦政府制定了一些相关措施。
-(02.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>同时，德国国内针对默克尔难民政策的批评声音也愈加高涨。兰茨胡特县的难民还没有踏上返回的旅程，隶属社民党的下萨克森州州长威尔（Stephan Weil)就呼吁称，默克尔必须改变现有的政策。在接受德国《世界报》采访时，威尔表示虽然支持默克尔去年9月打开边境接受难民的决定，但这也只是一种"暂时的解决方案"。他表示："德国总理今年必须有所改变。"打开边境的做法"灾难性的长期赋予了德国一种特殊的角色"，其他国家"在谈起'德国的邀请时'都是带着一种刻薄的恶意"，德国联邦政府必须结束这种局面。</p>
-<p>
-如今大胆批评默克尔的不仅是在位的政府官员。德国前总理施罗德也再次向其继任的难民政策提出批评。他向德国《明镜在线》表示："德国收留、照顾和令难民融入社会的能力有限。其它的一切都是幻想。"他把默克尔不设上限收留难民的决定称为"错误"。"人们不得不意识到，国界好像不再有任何实际意义。这非常危险，也不正确。"施罗德之前于2015年11月就曾向默克尔提出批评，他在奥地利能源公司OMV演讲时表示，默克尔"有心，但没办法。"</p>
-<p>
-不仅是在政界，德国民众对默克尔难民政策的怀疑态度也有所增加。根据德广联最新一次针对500人的问卷调查，怀疑德国是否能解决当前难民危机的民众数量有所增加，从2015年10月的49%上升至当前的51%。与此相对的是，有44%的受访民众仍然对默克尔的难民政策表示支持。与2015年10月的48%相比有所下降。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
