@@ -27,7 +27,7 @@
 </h2>
 <p>非洲国家布基纳法索首都瓦加杜古一家供西方人居住的酒店遭受枪手袭击，有人质被挟持，且据报已有至少20人遇害。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_france_clinical_trial" target="bbc-mirror">法国药物试验事故：90人用药1人脑死亡</a>
 </h2>
