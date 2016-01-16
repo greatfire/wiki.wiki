@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_burkina_faso_attack" target="bbc-mirror">布基纳法索酒店袭击：数十人质获救</a>
+</h2>
+<p>在非洲国家布基纳法索首都瓦加杜古发生的酒店袭击，据报有至少20人遇害，目前已有大约30人获救， 解救行动仍在继续。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_france_clinical_trial" target="bbc-mirror">法国药物试验事故：90人用药1人脑死亡</a>
 </h2>
 <p>在法国新药试验恶性事故中，在5名急救者中3人可能有永久性的脑损伤，值得关注的是，对此药物没有解药。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>台湾总统大选，三大党在15日时都选择在大台北地区举办最后一场替造势晚会，并都将2016总统大选气势带到最高峰。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_swiss_refugee_assets" target="bbc-mirror">瑞士要求难民上缴贵重资产 称反应选民意愿</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160115_press_review" target="bbc-mirror">英媒：瑞典活动人士被拘　“巴宝莉”再受青睐</a>
 </h2>
 <p>《卫报》报道，据中共控制的报纸报道称，在北京被拘禁的瑞典的人权活动人士帮助“激进政治活动分子”“在中国挑事”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_china_change4" target="bbc-mirror">中国开始实施嫦娥四号探月任务</a>
-</h2>
-<p>中新社引述中国探月工程副总指挥刘继忠表示，嫦娥四号任务将首次实现人类探测器在月球背面的软着陆。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
