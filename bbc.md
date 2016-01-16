@@ -45,7 +45,7 @@
 </h2>
 <p>台湾于周六（16日）举行大选，选出第14任台湾总统和副总统及第9届立法院113位立法委员。投票站在周六下午4时关闭，投票结束。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_burkina_faso_attack" target="bbc-mirror">布基纳法索一酒店发生袭击“至少20人死”</a>
 </h2>
