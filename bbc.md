@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_france_clinical_trial" target="bbc-mirror">法国药物试验事故：90人用药1人脑死亡</a>
+</h2>
+<p>在法国新药试验恶性事故中，在5名急救者中3人可能有永久性的脑损伤，值得关注的是，对此药物没有解药。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160115_china_us_haier_ge" target="bbc-mirror">中资收购潮:海尔54亿收购通用家电业务</a>
 </h2>
 <p>中国电器制造商青岛海尔宣布，斥资54亿美元收购美国通用电气公司GE的家电业务资产，此为中国企业在美国规模第三大的收购案。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>塞拉利昂官员证实，该国出现一起埃博拉死亡病例。去年11月7日，塞拉利昂曾宣布完全“清除”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_thailand_yingluck" target="bbc-mirror">泰国对前总理英拉渎职案展开庭审</a>
 </h2>
@@ -119,21 +125,15 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_election_day" target="bbc-mirror">台湾大选投票开始  民进党对决国民党</a>
+</h2>
+<p>台湾将于周六（16日）举行大选， 此次选举的关注焦点之一是民进党总统候选人蔡英文能否击败执政国民党总统候选人朱立伦，成为台湾有史以来第一位女总统。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160115_vid_lumiere_festival" target="bbc-mirror">视频：灯节点亮伦敦古建筑</a>
 </h2>
 <p>伦敦市中心举行当地有史以来最大规模的灯节，为历史悠久的建筑带来新的色彩。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160115_britain_focus_royal_mail_500" target="bbc-mirror">漫话英伦：皇家邮政500年</a>
-</h2>
-<p>1516年，英王亨利八世给Brian Tuke封爵，任命他为Master of the Posts，“邮件总管”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160115_video_china_media_taiwan_election" target="bbc-mirror">视频：大陆媒体怎么报道台湾大选?</a>
-</h2>
-<p>台湾大选投票即将开始，在海峡对岸的大陆，媒体又是如何关注和报道这次选举的呢？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
