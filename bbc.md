@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_burkina_faso_nationalities" target="bbc-mirror">西非酒店袭击 18国23人罹难</a>
+</h2>
+<p>布基纳法索酒店袭击案已发现23名遇难者来自18个国家；中媒称有两名中国人获救。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160116_vid_tsai_victory_speech" target="bbc-mirror">视频：蔡英文胜选演讲节录</a>
+</h2>
+<p>台湾总统当选人蔡英文以沙哑的声音发表胜选演讲，她谈及两岸关系和周子瑜事件。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/01/160116_taiwan_election_2016_fun_facts" target="bbc-mirror">观察：蔡英文演讲中英文出入露玄机</a>
 </h2>
 <p>记者对比台湾当选总统蔡英文国际记者会上演讲中英文稿发现一些小出入，或许透露一些新信号。</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>中东北非男子性侵事件继续发酵，德国小城波恩海姆决定公共泳池禁止难民男子进入。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_chou_tzu_yu_reax" target="bbc-mirror">周子瑜事件：中国国台办与台陆委会分别回应</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_china_hk_bookseller" target="bbc-mirror">香港中联办官员：十分关注李波事件</a>
 </h2>
 <p>清华大学法学院院长王振民接任香港中联办法律部部长，他回应对于铜锣湾书店店员失踪案表示，中联办非常关注事件。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_vietnam" target="bbc-mirror">越南总理阮晋勇可能在新政府中失去位置</a>
-</h2>
-<p>越南共产党准备挑选新班子，越南总理可能要离职，但是他似乎把几个亲信安排到了关键的领导岗位上。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160115_world_france_meidcal_trial" target="bbc-mirror">法国止痛新药实验出事　致一人脑死亡</a>
-</h2>
-<p>法国一私营医药实验室在新药人体实验时发生恶性事故，一名志愿患者服药后脑死亡，另有五名药试者被送入医院急救。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
