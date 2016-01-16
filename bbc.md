@@ -27,7 +27,7 @@
 </h2>
 <p>重温1月16日晚台湾大选开票期间，BBC中文主编李文与嘉宾分析选举结果的讨论会。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160116_video_who_is_tsai_ing_wen" target="bbc-mirror">视频：台湾第一位女总统蔡英文是谁？</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>2014台湾九合一选举出现了首个民间自主组成的监票组织，传递“不只投票，也要监票”概念。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_iran_talks" target="bbc-mirror">美国欧盟伊朗会晤 “制裁将终止”</a>
 </h2>
