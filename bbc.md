@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_france_braindead" target="bbc-mirror">法国药试验：脑死亡患者去世</a>
+</h2>
+<p>法国当地媒体报道说，在该国一家私营实验室临床实验事故中脑死亡的患者已经去世。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_hongkong_bookstore_gui" target="bbc-mirror">中国官媒称香港失踪书店老板“回国自首”</a>
+</h2>
+<p>中国新华社和中央电视台周日（1月17日）都报道称，外界关注的香港铜锣湾书店老板桂敏海为一起车祸“回国自首”，并“涉嫌其他犯罪”。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_tw_elections_discussion" target="bbc-mirror">BBC中文网台北举办青年论坛引发热烈讨论</a>
+</h2>
+<p>BBC中文网17日与文化大学及风传媒合作，举办两岸青年论坛，现场有总监李文、4位嘉宾与40多名来自两岸三地的学生与会。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_syria_is_attack" target="bbc-mirror">IS攻击叙利亚代尔祖尔 绑架数百平民</a>
 </h2>
 <p>据“叙利亚人权观察”估计，IS目前控制着代尔祖尔60%的地区，但仍有大约20万人生活在遭到围困的政府控制区。</p>
@@ -33,7 +51,7 @@
 </h2>
 <p>网友来论：该道歉的不是16岁的周子瑜，而是让新千年成长起来的周子瑜这一代——身份错乱的两岸政治人物。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_who_air_pollution" target="bbc-mirror">世卫表示城市空气污染严重威胁公众健康</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_tsai_elected" target="bbc-mirror">毫无悬念！蔡英文成为台湾史上首任女总统</a>
 </h2>
 <p>台湾大选结果出炉，民进党总统参选人蔡英文，以6894744万票，大赢对手朱立伦3813365万及宋楚瑜1576861万票，成为台湾史上首位女总统。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_iran_us_prisoners" target="bbc-mirror">伊朗释放4名被关押的美国人</a>
-</h2>
-<p>预计国际制裁即将解除之际，伊朗释放了《华盛顿邮报》记者杰森∙雷萨安和另外3名其关押的美国人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_election_2016_dpp_intro" target="bbc-mirror">台湾民主政治4.0版与新执政党介绍</a>
-</h2>
-<p>台湾作为“华人民主政治的试验场”，政情变化广受关注；但相对于有百年历史的国民党，更年轻的民进党，对于散布全球的华人来说，确是较为陌生。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160116_vid_tw_elex_panel1" target="bbc-mirror">论坛视频：台湾大选开票分析讨论会二之一</a>
-</h2>
-<p>重温1月16日晚台湾大选开票期间，BBC中文主编李文与嘉宾分析选举结果的讨论会。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
