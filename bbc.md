@@ -39,7 +39,7 @@
 </h2>
 <p>台湾大选结果出炉，民进党总统参选人蔡英文，以6894744万票，大赢对手朱立伦3813365万及宋楚瑜1576861万票，成为台湾史上首位女总统。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_iran_us_prisoners" target="bbc-mirror">伊朗释放4名被关押的美国人</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>记者对比台湾当选总统蔡英文国际记者会上演讲中英文稿发现一些小出入，或许透露一些新信号。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_2016twelection_monitoring" target="bbc-mirror">特写：公民监票组织 发挥选票价值</a>
 </h2>
