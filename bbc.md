@@ -45,7 +45,7 @@
 </h2>
 <p>中国新华社和中央电视台周日（1月17日）都报道称，外界关注的香港铜锣湾书店老板桂敏海为一起车祸“回国自首”，并“涉嫌其他犯罪”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_tw_elections_discussion" target="bbc-mirror">BBC中文网台北举办青年论坛引发热烈讨论</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>网友来论：该道歉的不是16岁的周子瑜，而是让新千年成长起来的周子瑜这一代——身份错乱的两岸政治人物。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_who_air_pollution" target="bbc-mirror">世卫表示城市空气污染严重威胁公众健康</a>
 </h2>
