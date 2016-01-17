@@ -51,7 +51,7 @@
 </h2>
 <p>BBC中文网17日与文化大学及风传媒合作，举办两岸青年论坛，现场有总监李文、4位嘉宾与40多名来自两岸三地的学生与会。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_syria_is_attack" target="bbc-mirror">IS攻击叙利亚代尔祖尔 绑架数百平民</a>
 </h2>
