@@ -122,7 +122,7 @@
 </h2>
 <p>HTC、华硕等曾经表现突出的台湾科技公司在互联网大潮中遭遇重创。科技领域的疲软导致台湾整体经济下滑，大选在即，呼吁创新、提振科技业成为各政党之间罕见的共识。                Billy H.C. Kwok for The New York Times                之初创投创始人林之晨在他位于台北的办公室内。                                    Billy H.C. Kwok for The New York Times                    从表面看，台湾少见的创业加速器之一之初创投与其美国同类公司没什么差别，但...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160115/t15oscarnoms/" target="nyt-mirror">奥斯卡小金人究竟是黑是白？</a>
 </h2>
