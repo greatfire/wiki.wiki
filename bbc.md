@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_taiwan_election_press" target="bbc-mirror">台媒：蔡英文创造历史民进党完全执政</a>
+</h2>
+<p>台湾各大报章一如所料地在头版大篇幅报道蔡英文当选总统，以及民进党取得国会压倒性多数的消息。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160116_uk_london_lumiere" target="bbc-mirror">伦敦灯光节点亮夜空吸引游客</a>
 </h2>
 <p>伦敦灯光节（Lumiere London）热闹登场，市中心多个地区夜空中呈现精彩夺目的灯光秀，吸引许多游客观赏。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_taiwan_election_press" target="bbc-mirror">台湾大选：四大报章均强调选民的决定</a>
 </h2>
 <p>今天台湾四大报章的头版头条都是围绕台湾大选为主题，而且均不约而同地在标题上强调了选民将用选票“决定”新总统、新国会及台湾未来这一点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_election_voting" target="bbc-mirror">台湾大选投票结束  民进党对决国民党</a>
-</h2>
-<p>台湾于周六（16日）举行大选，选出第14任台湾总统和副总统及第9届立法院113位立法委员。投票站在周六下午4时关闭，投票结束。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
