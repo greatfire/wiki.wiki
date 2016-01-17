@@ -57,7 +57,7 @@
 </h2>
 <p>据“叙利亚人权观察”估计，IS目前控制着代尔祖尔60%的地区，但仍有大约20万人生活在遭到围困的政府控制区。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_taiwan_election_review" target="bbc-mirror">台湾大选：香港“雨伞运动”领袖与中国学生观选团</a>
 </h2>
