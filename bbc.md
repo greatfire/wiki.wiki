@@ -39,7 +39,7 @@
 </h2>
 <p>在对德黑兰的经济制裁解除几个小时后，伊朗总统鲁哈尼表示，伊朗与世界的联系“揭开了新篇章”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160117_vid_tw_elex_panel1_pt2" target="bbc-mirror">视频：台湾大选开票分析讨论会二之二</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>伦敦灯光节（Lumiere London）热闹登场，市中心多个地区夜空中呈现精彩夺目的灯光秀，吸引许多游客观赏。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_iaea_iran" target="bbc-mirror">伊朗核协议：国际解除对伊朗制裁</a>
 </h2>
