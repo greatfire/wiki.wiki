@@ -17,6 +17,42 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_gulf_stock_market" target="bbc-mirror">伊朗解除制裁 海湾产油国股市大跌</a>
+</h2>
+<p>伊朗制裁解除后宣布将增加每天的产油量，海湾多个产油国股价周日（1月17日）大幅度下跌。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160117_vid_taiwan_election_beijing_after_vote" target="bbc-mirror">视频：北京市民回应蔡英文当选台湾总统</a>
+</h2>
+<p>主张台湾独立的民进党主席蔡英文当选台湾历来首位女总统，BBC驻北京采访队了解中国民众的看法。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160117_vid_taiwan_election_women" target="bbc-mirror">视频：蔡英文当选　台湾姊妹有话说</a>
+</h2>
+<p>民进党主席蔡英文当选台湾历来首位女总统，BBC中文网记者了解台北女性对此有何看法。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_iran_nuclear" target="bbc-mirror">伊朗核协议：制裁解除为德黑兰揭开“新篇章”</a>
+</h2>
+<p>在对德黑兰的经济制裁解除几个小时后，伊朗总统鲁哈尼表示，伊朗与世界的联系“揭开了新篇章”。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160117_vid_tw_elex_panel1_pt2" target="bbc-mirror">视频：台湾大选开票分析讨论会二之二</a>
+</h2>
+<p>重温1月16日晚台湾大选开票期间，BBC中文主编李文与嘉宾分析选举结果的讨论会。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_special_taiwan_election_sidelines" target="bbc-mirror">观察：不平凡的一天——台湾选民的故事</a>
+</h2>
+<p>台湾总统与立法院大选落幕，在政党及候选人的欢呼声或道谢声中，其实藏着许多选民真实而生动的小故事。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_taiwan_election_press_hongkong" target="bbc-mirror">港媒乘蔡英文胜出台湾大选看香港遭遇</a>
 </h2>
 <p>香港与澳门各大报章重点报道民进党蔡英文赢得台湾大选的消息，其中亲民主派报章借机检视香港自身状况。</p>
@@ -98,42 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160116_vid_tsai_victory_speech" target="bbc-mirror">视频：蔡英文胜选演讲节录</a>
 </h2>
 <p>台湾总统当选人蔡英文以沙哑的声音发表胜选演讲，她谈及两岸关系和周子瑜事件。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/01/160116_taiwan_election_2016_fun_facts" target="bbc-mirror">观察：蔡英文演讲中英文出入露玄机</a>
-</h2>
-<p>记者对比台湾当选总统蔡英文国际记者会上演讲中英文稿发现一些小出入，或许透露一些新信号。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_2016twelection_monitoring" target="bbc-mirror">特写：公民监票组织 发挥选票价值</a>
-</h2>
-<p>2014台湾九合一选举出现了首个民间自主组成的监票组织，传递“不只投票，也要监票”概念。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_iran_talks" target="bbc-mirror">美国欧盟伊朗会晤 “制裁将终止”</a>
-</h2>
-<p>伊朗外交部长扎里夫表示，国际间针对伊朗的制裁将在周六（1月16日）终止。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_burkina_faso_update" target="bbc-mirror">布基纳法索宣告酒店袭击事件结束</a>
-</h2>
-<p>非洲布基纳法索政府说，首都一酒店遭枪手袭击围困事件已结束，但附近另一酒店仍有交火。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_germany_pool_ban" target="bbc-mirror">德国城市公共泳池禁止男性难民入内</a>
-</h2>
-<p>中东北非男子性侵事件继续发酵，德国小城波恩海姆决定公共泳池禁止难民男子进入。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_chou_tzu_yu_reax" target="bbc-mirror">周子瑜事件：中国国台办与台陆委会分别回应</a>
-</h2>
-<p>周子瑜事件越演越烈，中国国台办及台湾陆委会分别就事件作出回应。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
