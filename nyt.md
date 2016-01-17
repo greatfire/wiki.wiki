@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160117/c17iran/" target="nyt-mirror">伊朗履行核协议，欧美解除对伊制裁</a>
+</h2>
+<p>伊朗拆除了大量核设施，完成了执行核协议的全部步骤，符合西方解除制裁的条件。包括《华盛顿邮报》记者在内的4名美国人获释。美伊对立关系或走向终结。                Christian Bruna/European Pressphoto Agency                从左开始依次为在维也纳参加会议的伊朗外长穆罕默德·贾瓦德·扎里夫、国际原子能机构总干事天野之弥、欧盟对外事务及安全政策高级代表费德丽卡·莫盖里尼。                                    Joe Klamar/Agence France-Presse — Getty Images...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160116/cc16taiwan/" target="nyt-mirror">蔡英文赢得选举，台湾首位女总统诞生</a>
 </h2>
 <p>在台湾历史性的选举中，民进党领导人蔡英文击败国民党候选人朱立伦，当选台湾新一任总统。她成为台湾历史上第一位女性领导人。朱立伦发表讲话承认败选。                Damir Sagolj/Reuters                周六，被广泛认为将成为台湾第一位女总统的蔡英文，抵达投票站投出自己的选票。                                    Wally Santana/Associated Press                    周五，台湾民进党总统候选人蔡英文                    周六在台湾历史性的选举中，民进党领导...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160114/t14fridayfile/" target="nyt-mirror">20年前，《傲慢与偏见》在美成为一个现象</a>
 </h2>
 <p>20年前的这个月，科林·费斯饰演达西先生的BBC版《傲慢与偏见》登陆美国，结果该戏成为了一个现象，引发录音带脱销。《纽约时报》对这部迷你剧的评价几乎高于小说。                The New York Times                                                    The New York Times                                        《唐顿庄园》(Downton Abbey)最后一季第一集最大的惊喜完全与唐顿庄园无关，而是——天哪，那是威克姆(Wickham)！威克姆，你个老流氓，真的...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160114/c14chinaletter/" target="nyt-mirror">金色毛泽东像拆不掉的大饥荒记忆</a>
-</h2>
-<p>对贫穷的小村朱氏岗来说，关于毛泽东的记忆远超过雕像。在大跃进引发的饥荒中，“数不清”的人饿死了。但由于长期政治洗脑和“忆苦思甜”，许多民众仍将毛视为‘神“。                Didi Kirsten Tatlow                在河南省小双沟村，杨奶奶在家里的神龛上方保留着一幅毛泽东像，上面写着“富贵吉祥”。                                    Reuters                    村民表示，为了修建上周被拆除的毛泽东塑像，一些企业家花了近300万。                                 ...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
