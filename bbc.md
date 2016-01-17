@@ -45,7 +45,7 @@
 </h2>
 <p>民进党主席蔡英文当选台湾历来首位女总统，BBC中文网记者了解台北女性对此有何看法。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_iran_nuclear" target="bbc-mirror">伊朗核协议：制裁解除为德黑兰揭开“新篇章”</a>
 </h2>
