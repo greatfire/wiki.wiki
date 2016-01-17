@@ -128,7 +128,7 @@
 </h2>
 <p>一项研究发现，单身者更容易保持身材苗条，因为吃饭总是从简。但另一项研究却发现，两个人生活，饮食结构往往更健康。（中文网欢迎读者试译本文。）                Sasha Maslov for The New York Times                                摘要：一项研究发现，单身的人更容易身材苗条，因为吃饭总是从简，一杯酸奶就算是晚餐。但另有研究说，两个人一起生活，饮食结构往往更丰富，摄取水果蔬菜也更多。On a recent morning, my run took me past our local bagel shop, just earl...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160115/c15migrants/" target="nyt-mirror">科隆性侵案给欧洲反移民情绪火上浇油</a>
 </h2>
