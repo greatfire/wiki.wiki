@@ -120,7 +120,7 @@
 </h2>
 <p>蔡英文的演讲 http://t.cn/R4jY17V .</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3932014937569820" target="freeweibo-mirror">当个省长上个毛新闻联播啊，地方台放放就好啦 //@周小平同志…</a>
 </h2>
