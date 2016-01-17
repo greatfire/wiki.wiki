@@ -51,7 +51,7 @@
 </h2>
 <p>周日（1月17日）香港“雨伞运动”学生领袖黄之锋等人在台北发表观选心得。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/01/160117_viewpoint_taiwan_chou_tzu_yu" target="bbc-mirror">读者来稿：该道歉的不是周子瑜</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>在对德黑兰的经济制裁解除几个小时后，伊朗总统鲁哈尼表示，伊朗与世界的联系“揭开了新篇章”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160117_vid_tw_elex_panel1_pt2" target="bbc-mirror">视频：台湾大选开票分析讨论会二之二</a>
 </h2>
