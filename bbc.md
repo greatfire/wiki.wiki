@@ -21,7 +21,7 @@
 </h2>
 <p>网友来论：该道歉的不是16岁的周子瑜，而是让新千年成长起来的周子瑜这一代——身份错乱的两岸政治人物。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_who_air_pollution" target="bbc-mirror">世卫表示城市空气污染严重威胁公众健康</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>香港与澳门各大报章重点报道民进党蔡英文赢得台湾大选的消息，其中亲民主派报章借机检视香港自身状况。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_taiwan_election_press_china" target="bbc-mirror">台湾大选：中国大陆媒体有限度报导</a>
 </h2>
