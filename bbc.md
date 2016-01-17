@@ -39,7 +39,7 @@
 </h2>
 <p>蔡英文胜选演讲提及要与“国际盟友”加强合作，并没有点名是哪些国家，现场即时翻译念出的英文稿却具体点名要和“特别是美国和日本”加强合作关系。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_tsai_elected" target="bbc-mirror">毫无悬念！蔡英文成为台湾史上首任女总统</a>
 </h2>
