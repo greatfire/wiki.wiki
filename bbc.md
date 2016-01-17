@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160117_pic_uk_snow" target="bbc-mirror">图片报道：英国喜迎瑞雪</a>
+</h2>
+<p>英格兰部分地区降下瑞雪，银装素裹。恰逢周末，不少家长带着孩子到公园堆雪人、打雪仗。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_iran_us_sanction_missile" target="bbc-mirror">美国因伊朗弹道导弹项目对其实施新制裁</a>
 </h2>
 <p>美国宣布，将针对伊朗弹道导弹项目对伊朗相关企业及个人实施制裁。美国说，伊朗试射导弹可以承载核弹头违反联合国禁令。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>民进党主席蔡英文当选台湾历来首位女总统，BBC中文网记者了解台北女性对此有何看法。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_iran_nuclear" target="bbc-mirror">伊朗核协议：制裁解除为德黑兰揭开“新篇章”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160116_uk_london_lumiere" target="bbc-mirror">伦敦灯光节点亮夜空吸引游客</a>
 </h2>
 <p>伦敦灯光节（Lumiere London）热闹登场，市中心多个地区夜空中呈现精彩夺目的灯光秀，吸引许多游客观赏。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_iaea_iran" target="bbc-mirror">伊朗核协议：国际解除对伊朗制裁</a>
-</h2>
-<p>对伊朗的国际制裁已经解除，此前国际原子能机构确认，伊朗已经完成了所需的步骤开始执行核协议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
