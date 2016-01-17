@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_who_air_pollution" target="bbc-mirror">世卫表示城市空气污染严重威胁公众健康</a>
+</h2>
+<p>世界卫生组织公共卫生负责人内拉在这个组织即将发表一份有关空气污染危害的报告前夕表示，世界城市空气污染目前已经达到了有毒的水平。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_gulf_stock_market" target="bbc-mirror">伊朗解除制裁 海湾产油国股市大跌</a>
 </h2>
 <p>伊朗制裁解除后宣布将增加每天的产油量，海湾多个产油国股价周日（1月17日）大幅度下跌。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>香港与澳门各大报章重点报道民进党蔡英文赢得台湾大选的消息，其中亲民主派报章借机检视香港自身状况。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_taiwan_election_press_china" target="bbc-mirror">台湾大选：中国大陆媒体有限度报导</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_burkina_faso_nationalities" target="bbc-mirror">西非酒店袭击 18国23人罹难</a>
 </h2>
 <p>布基纳法索酒店袭击案已发现23名遇难者来自18个国家；中媒称有两名中国人获救。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160116_vid_tsai_victory_speech" target="bbc-mirror">视频：蔡英文胜选演讲节录</a>
-</h2>
-<p>台湾总统当选人蔡英文以沙哑的声音发表胜选演讲，她谈及两岸关系和周子瑜事件。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

@@ -74,7 +74,7 @@
 </h2>
 <p>在台湾历史性的选举中，民进党领导人蔡英文击败国民党候选人朱立伦，当选台湾新一任总统。她成为台湾历史上第一位女性领导人。朱立伦发表讲话承认败选。                Damir Sagolj/Reuters                周六，被广泛认为将成为台湾第一位女总统的蔡英文，抵达投票站投出自己的选票。                                    Wally Santana/Associated Press                    周五，台湾民进党总统候选人蔡英文                    周六在台湾历史性的选举中，民进党领导...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160116/cc16taiwan/" target="nyt-mirror">台湾历史性投票，蔡英文大幅领先</a>
 </h2>
