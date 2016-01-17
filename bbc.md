@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160116_uk_london_lumiere" target="bbc-mirror">伦敦灯光节点亮夜空吸引游客</a>
+</h2>
+<p>伦敦灯光节（Lumiere London）热闹登场，市中心多个地区夜空中呈现精彩夺目的灯光秀，吸引许多游客观赏。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_iaea_iran" target="bbc-mirror">伊朗核协议：国际解除对伊朗制裁</a>
+</h2>
+<p>对伊朗的国际制裁已经解除，此前国际原子能机构确认，伊朗已经完成了所需的步骤开始执行核协议。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160116_vid_tsai_speech_difference" target="bbc-mirror">视频：蔡英文演讲中英文异同</a>
 </h2>
 <p>蔡英文胜选演讲提及要与“国际盟友”加强合作，并没有点名是哪些国家，现场即时翻译念出的英文稿却具体点名要和“特别是美国和日本”加强合作关系。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_election_voting" target="bbc-mirror">台湾大选投票结束  民进党对决国民党</a>
 </h2>
 <p>台湾于周六（16日）举行大选，选出第14任台湾总统和副总统及第9届立法院113位立法委员。投票站在周六下午4时关闭，投票结束。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_burkina_faso_attack" target="bbc-mirror">布基纳法索一酒店发生袭击“至少20人死”</a>
-</h2>
-<p>非洲国家布基纳法索首都瓦加杜古一家供西方人居住的酒店遭受枪手袭击，有人质被挟持，且据报已有至少20人遇害。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_burkina_faso_attack" target="bbc-mirror">布基纳法索酒店袭击：数十人质获救</a>
-</h2>
-<p>在非洲国家布基纳法索首都瓦加杜古发生的酒店袭击，据报有至少20人遇害，目前已有大约30人获救， 解救行动仍在继续。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
