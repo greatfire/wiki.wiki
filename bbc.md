@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_taiwan_election_press_hongkong" target="bbc-mirror">港媒乘蔡英文胜出台湾大选看香港遭遇</a>
+</h2>
+<p>香港与澳门各大报章重点报道民进党蔡英文赢得台湾大选的消息，其中亲民主派报章借机检视香港自身状况。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_taiwan_election_press" target="bbc-mirror">台媒：蔡英文创造历史民进党完全执政</a>
 </h2>
 <p>台湾各大报章一如所料地在头版大篇幅报道蔡英文当选总统，以及民进党取得国会压倒性多数的消息。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160116_uk_london_lumiere" target="bbc-mirror">伦敦灯光节点亮夜空吸引游客</a>
 </h2>
@@ -33,7 +39,7 @@
 </h2>
 <p>对伊朗的国际制裁已经解除，此前国际原子能机构确认，伊朗已经完成了所需的步骤开始执行核协议。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160116_vid_tsai_speech_difference" target="bbc-mirror">视频：蔡英文演讲中英文异同</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_aiib_start_operation" target="bbc-mirror">亚投行正式开业  公布理事会主席和首任行长</a>
 </h2>
 <p>中国财政部部长楼继伟当选首届理事会主席，金立群当选首任行长。中国国家主席习近平出席了当天的开业仪式并发表致辞。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160115_taiwan_election_press" target="bbc-mirror">台湾大选：四大报章均强调选民的决定</a>
-</h2>
-<p>今天台湾四大报章的头版头条都是围绕台湾大选为主题，而且均不约而同地在标题上强调了选民将用选票“决定”新总统、新国会及台湾未来这一点。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
