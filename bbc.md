@@ -21,7 +21,7 @@
 </h2>
 <p>台湾各大报章一如所料地在头版大篇幅报道蔡英文当选总统，以及民进党取得国会压倒性多数的消息。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160116_uk_london_lumiere" target="bbc-mirror">伦敦灯光节点亮夜空吸引游客</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>对伊朗的国际制裁已经解除，此前国际原子能机构确认，伊朗已经完成了所需的步骤开始执行核协议。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160116_vid_tsai_speech_difference" target="bbc-mirror">视频：蔡英文演讲中英文异同</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>预计国际制裁即将解除之际，伊朗释放了《华盛顿邮报》记者杰森∙雷萨安和另外3名其关押的美国人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_election_2016_dpp_intro" target="bbc-mirror">台湾民主政治4.0版与新执政党介绍</a>
 </h2>
