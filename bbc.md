@@ -27,7 +27,7 @@
 </h2>
 <p>对伊朗的国际制裁已经解除，此前国际原子能机构确认，伊朗已经完成了所需的步骤开始执行核协议。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160116_vid_tsai_speech_difference" target="bbc-mirror">视频：蔡英文演讲中英文异同</a>
 </h2>
