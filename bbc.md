@@ -63,7 +63,7 @@
 </h2>
 <p>台湾总统与立法院大选落幕，在政党及候选人的欢呼声或道谢声中，其实藏着许多选民真实而生动的小故事。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_taiwan_election_press_hongkong" target="bbc-mirror">港媒乘蔡英文胜出台湾大选看香港遭遇</a>
 </h2>
