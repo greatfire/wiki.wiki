@@ -32,7 +32,7 @@
 </h2>
 <p>蔡英文在选举中获胜，成为台湾历史上第一位女总统。在胜选讲话中，她提到与大陆维持和平现状，但也强调，台湾的"国家认同和国际空间必须得到尊重"。                Wally Santana/Associated Press                周六，民进党总统候选人蔡英文成为台湾历史上第一位女性领导人。                                    Damir Sagolj/Reuters                    蔡英文于周六抵达投票站投出自己的选票。                    台湾台北—— 蔡英文周六当选台湾总统，成为赢得...</p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160116/cc16taiwan/" target="nyt-mirror">蔡英文赢得选举，台湾首位女总统诞生</a>
 </h2>
