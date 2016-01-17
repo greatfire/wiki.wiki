@@ -63,7 +63,7 @@
 </h2>
 <p>重温1月16日晚台湾大选开票期间，BBC中文主编李文与嘉宾分析选举结果的讨论会。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160116_video_who_is_tsai_ing_wen" target="bbc-mirror">视频：台湾第一位女总统蔡英文是谁？</a>
 </h2>
