@@ -57,7 +57,7 @@
 </h2>
 <p>民进党主席蔡英文当选台湾历来首位女总统，BBC中文网记者了解台北女性对此有何看法。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_iran_nuclear" target="bbc-mirror">伊朗核协议：制裁解除为德黑兰揭开“新篇章”</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>台湾大选结束前后，中国大陆主流媒体在报导相关消息时均显得谨慎而有限制，一份官方背景报纸则在“总统”二字上加了引号。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_taiwan_election_press" target="bbc-mirror">台媒：蔡英文创造历史民进党完全执政</a>
 </h2>
