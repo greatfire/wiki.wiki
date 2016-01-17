@@ -63,7 +63,7 @@
 </h2>
 <p>周日（1月17日）香港“雨伞运动”学生领袖黄之锋等人在台北发表观选心得。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/01/160117_viewpoint_taiwan_chou_tzu_yu" target="bbc-mirror">读者来稿：该道歉的不是周子瑜</a>
 </h2>
