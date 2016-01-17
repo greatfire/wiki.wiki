@@ -51,7 +51,7 @@
 </h2>
 <p>BBC中文网17日与文化大学及风传媒合作，举办两岸青年论坛，现场有总监李文、4位嘉宾与40多名来自两岸三地的学生与会。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_syria_is_attack" target="bbc-mirror">IS攻击叙利亚代尔祖尔 绑架数百平民</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>主张台湾独立的民进党主席蔡英文当选台湾历来首位女总统，BBC驻北京采访队了解中国民众的看法。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160117_vid_taiwan_election_women" target="bbc-mirror">视频：蔡英文当选　台湾姊妹有话说</a>
 </h2>
