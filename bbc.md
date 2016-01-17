@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/01/160117_viewpoint_taiwan_chou_tzu_yu" target="bbc-mirror">读者来稿：该道歉的不是周子瑜</a>
+</h2>
+<p>网友来论：该道歉的不是16岁的周子瑜，而是让新千年成长起来的周子瑜这一代——身份错乱的两岸政治人物。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_who_air_pollution" target="bbc-mirror">世卫表示城市空气污染严重威胁公众健康</a>
 </h2>
 <p>世界卫生组织公共卫生负责人内拉在这个组织即将发表一份有关空气污染危害的报告前夕表示，世界城市空气污染目前已经达到了有毒的水平。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160116_video_who_is_tsai_ing_wen" target="bbc-mirror">视频：台湾第一位女总统蔡英文是谁？</a>
 </h2>
 <p>59岁的蔡英文赢得2016台湾大选胜利，不仅成为首位女总统，也率领民进党夺得国会多数席位。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_burkina_faso_nationalities" target="bbc-mirror">西非酒店袭击 18国23人罹难</a>
-</h2>
-<p>布基纳法索酒店袭击案已发现23名遇难者来自18个国家；中媒称有两名中国人获救。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

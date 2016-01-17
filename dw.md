@@ -61,7 +61,7 @@
 [本文摘编自其它媒体，不代表德国之声观点]</p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HevI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：年轻女艺人、国旗和“中国”问题</a>
 </h2>
