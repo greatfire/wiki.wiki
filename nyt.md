@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160117/t17hungry/" target="nyt-mirror">哈佛专家说你错了，胖并非吃太多</a>
+</h2>
+<p>为什么减肥意志与新陈代谢的斗争中，我们注定会是失败者？哈佛大学公共卫生学院的肥胖症专家和营养学教授路德维希博士出版新书，教你识别哪些食物是“脂肪细胞的肥料”。                                        戴维·路德维希                                                                                谈到减肥，戴维·路德维希(David Ludwig)经常会打这么一个比方：人体可不是个烤箱哟。如果是烤箱的话，那我们不管吃何种食物都无关紧要，而且计算热量卡路里数会是最有效的减肥方法。路德...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/design/20160117/t17pritzker/" target="nyt-mirror">智利建筑师获今年普利兹克奖</a>
 </h2>
 <p>并非“明星建筑师”的智利人阿拉维纳赢得了今年建筑界的最高奖普利兹克奖。他为药企诺华在上海设计的办公楼正在建设中。人口仅1800万的智利，产生了许多优秀建筑师。                Nina Vidic                智利天主教大学内的UC创新中心。                                    ELEMENTAL                    亚历杭德罗·阿拉维纳。                    今年的普利兹克奖(Pritzker)由一位智利建筑师获得，他的职业生涯致力于建造低成本社会福利房，以及自然灾害后的城市重建。这位建筑师...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160115/t15oscarnoms/" target="nyt-mirror">奥斯卡小金人究竟是黑是白？</a>
 </h2>
 <p>1月14日，奥斯卡提名名单揭晓，表演奖项提名再一次全部落入白人之手。虽然主办方请来黑人主持，但有人质疑，美国电影艺术与科学学院选择品味的种族本质依旧单一。                Jasin Boland/Warner Bros. Pictures, via Associated Press                汤姆·哈迪在电影《疯狂的麦克斯4》中饰演麦克斯·洛克坦斯基。                洛杉矶――星期四，奥斯卡奖投票者们把大量荣誉授予了《荒野猎人》(The Revenant)和《疯狂的麦克斯4：狂暴之路》(Mad Max: Fury Road)，包括最佳影片提名...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160115/cc15well-food/" target="nyt-mirror">美食当前，单身女孩更能抗拒诱惑？（英文）</a>
-</h2>
-<p>一项研究发现，单身者更容易保持身材苗条，因为吃饭总是从简。但另一项研究却发现，两个人生活，饮食结构往往更健康。（中文网欢迎读者试译本文。）                Sasha Maslov for The New York Times                                摘要：一项研究发现，单身的人更容易身材苗条，因为吃饭总是从简，一杯酸奶就算是晚餐。但另有研究说，两个人一起生活，饮食结构往往更丰富，摄取水果蔬菜也更多。On a recent morning, my run took me past our local bagel shop, just earl...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
