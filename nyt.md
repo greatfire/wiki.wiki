@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160117/c17taiwan/" target="nyt-mirror">蔡英文当选台湾总统，称将维持两岸和平现状</a>
+</h2>
+<p>蔡英文在选举中获胜，成为台湾历史上第一位女总统。在胜选讲话中，她提到与大陆维持和平现状，但也强调，台湾的"国家认同和国际空间必须得到尊重"。                Wally Santana/Associated Press                周六，民进党总统候选人蔡英文成为台湾历史上第一位女性领导人。                                    Damir Sagolj/Reuters                    蔡英文于周六抵达投票站投出自己的选票。                    台湾台北—— 蔡英文周六当选台湾总统，成为赢得...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160117/c17iran/" target="nyt-mirror">伊朗履行核协议，欧美解除对伊制裁</a>
 </h2>
 <p>伊朗拆除了大量核设施，完成了执行核协议的全部步骤，符合西方解除制裁的条件。包括《华盛顿邮报》记者在内的4名美国人获释。美伊对立关系或走向终结。                Christian Bruna/European Pressphoto Agency                从左开始依次为在维也纳参加会议的伊朗外长穆罕默德·贾瓦德·扎里夫、国际原子能机构总干事天野之弥、欧盟对外事务及安全政策高级代表费德丽卡·莫盖里尼。                                    Joe Klamar/Agence France-Presse — Getty Images...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160114/cc14jakarta/" target="nyt-mirror">印尼首都雅加达发生连环枪击爆炸</a>
 </h2>
 <p>当地媒体称已有数人身亡，预计死亡人数将继续上升。印尼首都雅加达市中心发生一系列枪击及爆炸事件，当地媒体称目前已有数人遇难。相关文章:纽约时报中文网 国际纵览</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160114/t14fridayfile/" target="nyt-mirror">20年前，《傲慢与偏见》在美成为一个现象</a>
-</h2>
-<p>20年前的这个月，科林·费斯饰演达西先生的BBC版《傲慢与偏见》登陆美国，结果该戏成为了一个现象，引发录音带脱销。《纽约时报》对这部迷你剧的评价几乎高于小说。                The New York Times                                                    The New York Times                                        《唐顿庄园》(Downton Abbey)最后一季第一集最大的惊喜完全与唐顿庄园无关，而是——天哪，那是威克姆(Wickham)！威克姆，你个老流氓，真的...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>

@@ -21,7 +21,7 @@
 </h2>
 <p>香港与澳门各大报章重点报道民进党蔡英文赢得台湾大选的消息，其中亲民主派报章借机检视香港自身状况。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_taiwan_election_press_china" target="bbc-mirror">台湾大选：中国大陆媒体有限度报导</a>
 </h2>
