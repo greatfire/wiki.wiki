@@ -21,13 +21,13 @@
 </h2>
 <p>罗马天主教皇方济各在梵蒂冈的圣彼得广场向数千名移民做特别弥撒，并称这些移民肩负着“历史、文化和重要的价值观”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160117_pic_uk_snow" target="bbc-mirror">图片报道：英国喜迎瑞雪</a>
 </h2>
 <p>英格兰部分地区降下瑞雪，银装素裹。恰逢周末，不少家长带着孩子到公园堆雪人、打雪仗。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_iran_us_sanction_missile" target="bbc-mirror">美国因伊朗弹道导弹项目对其实施新制裁</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>伊朗制裁解除后宣布将增加每天的产油量，海湾多个产油国股价周日（1月17日）大幅度下跌。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160117_vid_taiwan_election_beijing_after_vote" target="bbc-mirror">视频：北京市民回应蔡英文当选台湾总统</a>
 </h2>
