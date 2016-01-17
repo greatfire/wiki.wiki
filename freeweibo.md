@@ -20,6 +20,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://freeweibo.com/weibo/3932152498097429" target="freeweibo-mirror">SPAM //@Vfghjhdsdhjkjdseyuuh:/…</a>
+</h2>
+<p>SPAM //@Vfghjhdsdhjkjdseyuuh://@猫胡子003://@50年矛苔://@-蓝色-心情: //@湖景龍魂66://@竞选执政彰显人类文明进步正能量://@人类价值观不分东西方:为什么我们没有选票？<br><br>RE: 为什么一定要选票？！有选票，你才是大爷，没选票，你连孙子都不是！[思考][思考][思考]<br><img src="http://ww4.sinaimg.cn/large/006eWteqgw1f014p6t1g1j30k00zkteo.jpg"></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3932067392024593" target="freeweibo-mirror">想喝酒从来都能找到理由。国民党现在后悔了，早知道当初抗战完就…</a>
 </h2>
 <p>想喝酒从来都能找到理由。国民党现在后悔了，早知道当初抗战完就坚决要投票选举，就算选输了，可没改旗易帜，过几年还可能翻盘，也不用内战死那么多人最后被赶出家门。</p>
@@ -36,7 +42,7 @@
 </h2>
 <p>民主是无敌的，每4年胜利一次，并且在乌克兰伊拉克阿富汗利比亚一次又一次获得胜利，还在菲律宾海地利比里亚等国家保持了100多年的胜利。<br><br>RE: SPAM 小時候，我們嘲笑gcd的大會，永遠是成功的大會。現在，我們讚美台灣的選舉，永遠是民主的勝利。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3932049183935949" target="freeweibo-mirror">SPAM [怒]//@水门冤案尼克松: [围观]//@拍砖不…</a>
 </h2>
@@ -54,7 +60,7 @@
 </h2>
 <p>台湾“民主”各种撕逼，经济停滞、百姓收入20年不涨，可人家戒严38年期间成亚洲小龙，有底子挥霍。若尚未完全解决温饱的大陆也这么撕，会不会分裂内战崩溃？建国时基本国情最可比的印度，搞西式民主比台湾早的多，中国公知为何死死不提？http://t.cn/R4jY4i4<br><br>RE: 【民主的胜利】蔡英文说：全体台湾人民 好！我说过要把所有人的泪水变笑脸，我们实现了。感谢两位竞争对手，胜利永远是台湾的民主制度<br><img src="http://ww2.sinaimg.cn/large/48866320jw1f01nrgfn4yj20go0jjdi6.jpg"></p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3932035716735657" target="freeweibo-mirror">//@北马南山://@谷凯:图片上的话真好。</a>
 </h2>
@@ -84,7 +90,7 @@
 </h2>
 <p>为毛不看中央4？CCTV4每天那个一条新闻播N遍和谈话节目反复强调的风格跟台湾媒体非常相似。//@-玄衣朱裳-: 最右好有道理⋯⋯ //@神田优姬要当实力东吹:央4欢迎你哈哈哈哈哈   //@圣小绿座:你太把自己当回事儿了…我们省委有变动就在省级电视台说一声。一般省委被抓了才会报道下。<br><br>RE: 我在看大陸的新聞聯播，說真的，我有些擔心了。對於本次台灣大選，大陸官方集體失聲。今天的新聞聯播主要內容是亞投行，習總印度旅遊年賀詞，習總賀白俄羅斯衛星發射成功，巴東扶貧扶得好，某國人質126人獲救。官方媒體對台灣隻字未提。各種秀國力，秀繁榮，秀外交。對台灣大選冷漠得要命。想幹什麼。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3932023457050548" target="freeweibo-mirror">【民主的胜利】蔡英文说：全体台湾人民 好！我说过要把所有人的…</a>
 </h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3931963519627701" target="freeweibo-mirror">不停為"邪教妖孽"開绿灯的香港政府所為何？今天又要為"牠们"…</a>
 </h2>
 <p>不停為"邪教妖孽"開绿灯的香港政府所為何？今天又要為"牠们"封路阻碍交通及行人行驶道路权利！沉默善良的市民已都忍無可忍地步了！ http://t.cn/R2Wizqe<br><img src="http://ww2.sinaimg.cn/large/ddfaee8fjw1f01gvhm8goj20qo0k0440.jpg"></p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3931963448236284" target="freeweibo-mirror">SPAM 必勝！</a>
-</h2>
-<p>SPAM 必勝！<br><br>RE: 蔡英文冲过三百万。<br><img src="http://ww3.sinaimg.cn/large/63909ae7jw1f01gqhrro2j20ez0qodih.jpg"></p>
 <p>
 	<small> ============== 1天前</small>
 </p>
