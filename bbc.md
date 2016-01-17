@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_pope" target="bbc-mirror">教皇做弥撒呼吁移民不要放弃希望</a>
+</h2>
+<p>罗马天主教皇方济各在梵蒂冈的圣彼得广场向数千名移民做特别弥撒，并称这些移民肩负着“历史、文化和重要的价值观”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_iran_us_sanction_missile" target="bbc-mirror">美国因伊朗弹道导弹项目对其实施新制裁</a>
 </h2>
 <p>美国宣布，将针对伊朗弹道导弹项目对伊朗相关企业及个人实施制裁。美国说，伊朗试射导弹可以承载核弹头违反联合国禁令。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>周日（1月17日）香港“雨伞运动”学生领袖黄之锋等人在台北发表观选心得。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/01/160117_viewpoint_taiwan_chou_tzu_yu" target="bbc-mirror">读者来稿：该道歉的不是周子瑜</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_iaea_iran" target="bbc-mirror">伊朗核协议：国际解除对伊朗制裁</a>
 </h2>
 <p>对伊朗的国际制裁已经解除，此前国际原子能机构确认，伊朗已经完成了所需的步骤开始执行核协议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160116_vid_tsai_speech_difference" target="bbc-mirror">视频：蔡英文演讲中英文异同</a>
-</h2>
-<p>蔡英文胜选演讲提及要与“国际盟友”加强合作，并没有点名是哪些国家，现场即时翻译念出的英文稿却具体点名要和“特别是美国和日本”加强合作关系。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
