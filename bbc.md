@@ -81,7 +81,7 @@
 </h2>
 <p>记者对比台湾当选总统蔡英文国际记者会上演讲中英文稿发现一些小出入，或许透露一些新信号。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_2016twelection_monitoring" target="bbc-mirror">特写：公民监票组织 发挥选票价值</a>
 </h2>
