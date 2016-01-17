@@ -68,7 +68,7 @@
 </h2>
 <p>数百万台湾选民周六涌向投票站，选举下一任台湾领导人。民进党候选人蔡英文被很多人预测会当选。国民党谋求拉近与大陆关系的政策让很多选民不满。                Damir Sagolj/Reuters                周六，被广泛认为将成为台湾第一位女总统的蔡英文，抵达投票站投出自己的选票。                                    Wally Santana/Associated Press                    周五，台湾民进党总统候选人蔡英文                    数百万台湾选民周六涌向投票站，选举下一任台...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160115/c15grindr/" target="nyt-mirror">美国同志社交应用Grindr找到中国伙伴</a>
 </h2>
@@ -122,7 +122,7 @@
 </h2>
 <p>1月14日，奥斯卡提名名单揭晓，表演奖项提名再一次全部落入白人之手。虽然主办方请来黑人主持，但有人质疑，美国电影艺术与科学学院选择品味的种族本质依旧单一。                Jasin Boland/Warner Bros. Pictures, via Associated Press                汤姆·哈迪在电影《疯狂的麦克斯4》中饰演麦克斯·洛克坦斯基。                洛杉矶――星期四，奥斯卡奖投票者们把大量荣誉授予了《荒野猎人》(The Revenant)和《疯狂的麦克斯4：狂暴之路》(Mad Max: Fury Road)，包括最佳影片提名...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160115/cc15well-food/" target="nyt-mirror">美食当前，单身女孩更能抗拒诱惑？（英文）</a>
 </h2>

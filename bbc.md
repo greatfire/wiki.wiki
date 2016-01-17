@@ -27,7 +27,7 @@
 </h2>
 <p>台湾大选结束前后，中国大陆主流媒体在报导相关消息时均显得谨慎而有限制，一份官方背景报纸则在“总统”二字上加了引号。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_taiwan_election_press" target="bbc-mirror">台媒：蔡英文创造历史民进党完全执政</a>
 </h2>
