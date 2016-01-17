@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160117/c17taiwan/" target="nyt-mirror">蔡英文当选台湾总统，称致力于两岸和平现状</a>
+</h2>
+<p>蔡英文在选举中获胜，成为台湾历史上第一位女总统。在胜选讲话中，她提到与大陆维持和平现状，但也强调，台湾的"国家认同和国际空间必须得到尊重"。                Wally Santana/Associated Press                周六，民进党总统候选人蔡英文成为台湾历史上第一位女性领导人。                                    Damir Sagolj/Reuters                    蔡英文于周六抵达投票站投出自己的选票。                    台湾台北—— 蔡英文周六当选台湾总统，成为赢得...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160116/cc16taiwan/" target="nyt-mirror">蔡英文赢得选举，台湾首位女总统诞生</a>
 </h2>
 <p>在台湾历史性的选举中，民进党领导人蔡英文击败国民党候选人朱立伦，当选台湾新一任总统。她成为台湾历史上第一位女性领导人。朱立伦发表讲话承认败选。                Damir Sagolj/Reuters                周六，被广泛认为将成为台湾第一位女总统的蔡英文，抵达投票站投出自己的选票。                                    Wally Santana/Associated Press                    周五，台湾民进党总统候选人蔡英文                    周六在台湾历史性的选举中，民进党领导...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160114/c14llc/" target="nyt-mirror">反洗钱，美国买豪宅将禁止匿名</a>
 </h2>
 <p>《纽约时报》关于空壳公司在美国购买高端地产的报道引发了当局对非法资金流入楼市的关注。美国政府将采取新措施。在曼哈顿，300万美元以上的交易需上报买主身份。                Edward Caruso for The New York Times                《纽约时报》对时代华纳中心共管公寓进行调查后发现，过去十年里一些隐藏身份的业主，受到过政府的调查。                由于担心非法资金流入豪宅市场，美国财政部(Treasury Department)在周三表示，该机构将开始确认并追踪高端房产的秘密买家。这项举措将先从美国两个主要的全球财富聚集地开...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160114/c14jazeera/" target="nyt-mirror">水土不服，半岛电视台将关闭美国频道</a>
-</h2>
-<p>这家中东媒体在美国的分支2013年开播时豪言，要做深刻报道，抛弃美国电视的不良风气，但收视率一直不佳。CEO日前称，其运营模式已无法应对美国传媒市场的经济挑战。                Suzanne DeChillo/The New York Times                在以5亿美元收购戈尔创立的Current有线电视台后，半岛电视台美国频道于2013年8月正式开播。                2013年，半岛电视台美国频道(Al Jazeera America) 在万众期待中开播，当时承诺以冷静严肃的态度播报美国新闻。如今，这一频道却将于今年4月底停播。该决议是在本...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
