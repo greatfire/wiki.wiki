@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_syria_is_attack" target="bbc-mirror">IS攻击叙利亚代尔祖尔 绑架数百平民</a>
+</h2>
+<p>据“叙利亚人权观察”估计，IS目前控制着代尔祖尔60%的地区，但仍有大约20万人生活在遭到围困的政府控制区。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_taiwan_election_review" target="bbc-mirror">台湾大选：香港“雨伞运动”领袖与中国学生观选团</a>
+</h2>
+<p>周日（1月17日）香港“雨伞运动”学生领袖黄之锋等人在台北发表观选心得。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/01/160117_viewpoint_taiwan_chou_tzu_yu" target="bbc-mirror">读者来稿：该道歉的不是周子瑜</a>
 </h2>
 <p>网友来论：该道歉的不是16岁的周子瑜，而是让新千年成长起来的周子瑜这一代——身份错乱的两岸政治人物。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>民进党主席蔡英文当选台湾历来首位女总统，BBC中文网记者了解台北女性对此有何看法。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_iran_nuclear" target="bbc-mirror">伊朗核协议：制裁解除为德黑兰揭开“新篇章”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160116_vid_tw_elex_panel1" target="bbc-mirror">论坛视频：台湾大选开票分析讨论会二之一</a>
 </h2>
 <p>重温1月16日晚台湾大选开票期间，BBC中文主编李文与嘉宾分析选举结果的讨论会。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160116_vid_tw_elex_panel1" target="bbc-mirror">论坛视频：台湾大选开票分析讨论会</a>
-</h2>
-<p>重温1月16日晚台湾大选开票期间，BBC中文主编李文与嘉宾分析选举结果的讨论会。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160116_video_who_is_tsai_ing_wen" target="bbc-mirror">视频：台湾第一位女总统蔡英文是谁？</a>
-</h2>
-<p>59岁的蔡英文赢得2016台湾大选胜利，不仅成为首位女总统，也率领民进党夺得国会多数席位。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
