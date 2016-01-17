@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_taiwan_election_press_china" target="bbc-mirror">台湾大选：中国大陆媒体有限度报导</a>
+</h2>
+<p>台湾大选结束前后，中国大陆主流媒体在报导相关消息时均显得谨慎而有限制，一份官方背景报纸则在“总统”二字上加了引号。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_taiwan_election_press" target="bbc-mirror">台媒：蔡英文创造历史民进党完全执政</a>
 </h2>
 <p>台湾各大报章一如所料地在头版大篇幅报道蔡英文当选总统，以及民进党取得国会压倒性多数的消息。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_chou_tzu_yu" target="bbc-mirror">周子瑜事件持续发酵 两岸三地反应强烈</a>
 </h2>
 <p>台湾艺人周子瑜就挥动青天白日满地红旗一事拍摄道歉视频，事件持续发酵，总统马英九亦回应事件，指周子瑜不必要道歉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_aiib_start_operation" target="bbc-mirror">亚投行正式开业  公布理事会主席和首任行长</a>
-</h2>
-<p>中国财政部部长楼继伟当选首届理事会主席，金立群当选首任行长。中国国家主席习近平出席了当天的开业仪式并发表致辞。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
