@@ -57,7 +57,7 @@
 </h2>
 <p>台湾总统与立法院大选落幕，在政党及候选人的欢呼声或道谢声中，其实藏着许多选民真实而生动的小故事。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_taiwan_election_press_hongkong" target="bbc-mirror">港媒乘蔡英文胜出台湾大选看香港遭遇</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>伦敦灯光节（Lumiere London）热闹登场，市中心多个地区夜空中呈现精彩夺目的灯光秀，吸引许多游客观赏。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_iaea_iran" target="bbc-mirror">伊朗核协议：国际解除对伊朗制裁</a>
 </h2>
