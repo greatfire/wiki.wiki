@@ -33,7 +33,7 @@
 </h2>
 <p>台湾各大报章一如所料地在头版大篇幅报道蔡英文当选总统，以及民进党取得国会压倒性多数的消息。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160116_uk_london_lumiere" target="bbc-mirror">伦敦灯光节点亮夜空吸引游客</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>对伊朗的国际制裁已经解除，此前国际原子能机构确认，伊朗已经完成了所需的步骤开始执行核协议。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160116_vid_tsai_speech_difference" target="bbc-mirror">视频：蔡英文演讲中英文异同</a>
 </h2>
