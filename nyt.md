@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/design/20160117/t17pritzker/" target="nyt-mirror">智利建筑师获今年普利兹克奖</a>
+</h2>
+<p>并非“明星建筑师”的智利人阿拉维纳赢得了今年建筑界的最高奖普利兹克奖。他为药企诺华在上海设计的办公楼正在建设中。人口仅1800万的智利，产生了许多优秀建筑师。                Nina Vidic                智利天主教大学内的UC创新中心。                                    ELEMENTAL                    亚历杭德罗·阿拉维纳。                    今年的普利兹克奖(Pritzker)由一位智利建筑师获得，他的职业生涯致力于建造低成本社会福利房，以及自然灾害后的城市重建。这位建筑师...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160117/c17taiwan/" target="nyt-mirror">蔡英文当选台湾总统，称致力于两岸和平现状</a>
 </h2>
 <p>蔡英文在选举中获胜，成为台湾历史上第一位女总统。在胜选讲话中，她提到与大陆维持和平现状，但也强调，台湾的"国家认同和国际空间必须得到尊重"。                Wally Santana/Associated Press                周六，民进党总统候选人蔡英文成为台湾历史上第一位女性领导人。                                    Damir Sagolj/Reuters                    蔡英文于周六抵达投票站投出自己的选票。                    台湾台北—— 蔡英文周六当选台湾总统，成为赢得...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160115/cc15well-food/" target="nyt-mirror">美食当前，单身女孩更能抗拒诱惑？（英文）</a>
 </h2>
 <p>一项研究发现，单身者更容易保持身材苗条，因为吃饭总是从简。但另一项研究却发现，两个人生活，饮食结构往往更健康。（中文网欢迎读者试译本文。）                Sasha Maslov for The New York Times                                摘要：一项研究发现，单身的人更容易身材苗条，因为吃饭总是从简，一杯酸奶就算是晚餐。但另有研究说，两个人一起生活，饮食结构往往更丰富，摄取水果蔬菜也更多。On a recent morning, my run took me past our local bagel shop, just earl...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160115/c15migrants/" target="nyt-mirror">科隆性侵案给欧洲反移民情绪火上浇油</a>
-</h2>
-<p>新年夜欧洲多个城市传出外国人性侵、抢劫年轻女性的报道，右翼反移民情绪弥漫欧洲。倡导接纳外国难民的政治领袖面临压力，但他们却不能直面公众的恐惧，给出答案。                Jens Schlueter/Getty Images                周一，德国莱比锡，大约2000名支持极右运动的民众在街头向德国总理安格拉·默克尔表示抗议，此前科隆在新年前夜发生了针对女性的袭击事件。                                    Jens Schlueter/Getty Images                    周一，德国极右翼组织莱吉达(L...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
