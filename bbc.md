@@ -69,7 +69,7 @@
 </h2>
 <p>伊朗制裁解除后宣布将增加每天的产油量，海湾多个产油国股价周日（1月17日）大幅度下跌。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160117_vid_taiwan_election_beijing_after_vote" target="bbc-mirror">视频：北京市民回应蔡英文当选台湾总统</a>
 </h2>
