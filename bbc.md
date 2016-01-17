@@ -39,7 +39,7 @@
 </h2>
 <p>主张台湾独立的民进党主席蔡英文当选台湾历来首位女总统，BBC驻北京采访队了解中国民众的看法。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160117_vid_taiwan_election_women" target="bbc-mirror">视频：蔡英文当选　台湾姊妹有话说</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>台湾各大报章一如所料地在头版大篇幅报道蔡英文当选总统，以及民进党取得国会压倒性多数的消息。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160116_uk_london_lumiere" target="bbc-mirror">伦敦灯光节点亮夜空吸引游客</a>
 </h2>
