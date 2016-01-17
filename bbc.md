@@ -21,7 +21,7 @@
 </h2>
 <p>台湾各大报章一如所料地在头版大篇幅报道蔡英文当选总统，以及民进党取得国会压倒性多数的消息。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160116_uk_london_lumiere" target="bbc-mirror">伦敦灯光节点亮夜空吸引游客</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>对伊朗的国际制裁已经解除，此前国际原子能机构确认，伊朗已经完成了所需的步骤开始执行核协议。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160116_vid_tsai_speech_difference" target="bbc-mirror">视频：蔡英文演讲中英文异同</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>59岁的蔡英文赢得2016台湾大选胜利，不仅成为首位女总统，也率领民进党夺得国会多数席位。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160116_burkina_faso_nationalities" target="bbc-mirror">西非酒店袭击 18国23人罹难</a>
 </h2>
