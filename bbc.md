@@ -51,7 +51,7 @@
 </h2>
 <p>预计国际制裁即将解除之际，伊朗释放了《华盛顿邮报》记者杰森∙雷萨安和另外3名其关押的美国人。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_election_2016_dpp_intro" target="bbc-mirror">台湾民主政治4.0版与新执政党介绍</a>
 </h2>
