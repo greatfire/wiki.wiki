@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160117/c17taiwansinger/" target="nyt-mirror">台湾艺人周子瑜为国旗事件道歉，岛内强烈反弹</a>
+</h2>
+<p>由于在节目中挥舞台湾国旗，周子瑜引起中国网民大规模声讨，最终公开道歉，称认同一个中国。事件在两岸持续发酵，岛内舆论称中国打压令民众失望，甚至强化独立意识。                Philippe Lopez/Agence France-Presse — Getty Images                                北京——本周，一名十几岁的歌手在中国及其家乡台湾登上新闻头条，但不是以她希望的方式——通过讨人喜欢的韩流音乐吸引粉丝。旗帜事件引发争议后，这名叫做周子瑜的歌手神情阴郁、战战兢兢地进行了道歉，在台湾于周六选出一名具有独立倾向的总统之际，恰好陷入了中国与...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160117/c17taiwan/" target="nyt-mirror">蔡英文当选台湾总统，称将维持两岸和平现状</a>
 </h2>
 <p>蔡英文在选举中获胜，成为台湾历史上第一位女总统。在胜选讲话中，她提到与大陆维持和平现状，但也强调，台湾的"国家认同和国际空间必须得到尊重"。                Wally Santana/Associated Press                周六，民进党总统候选人蔡英文成为台湾历史上第一位女性领导人。                                    Damir Sagolj/Reuters                    蔡英文于周六抵达投票站投出自己的选票。                    台湾台北—— 蔡英文周六当选台湾总统，成为赢得...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160115/c15migrants/" target="nyt-mirror">科隆性侵案给欧洲反移民情绪火上浇油</a>
 </h2>
 <p>新年夜欧洲多个城市传出外国人性侵、抢劫年轻女性的报道，右翼反移民情绪弥漫欧洲。倡导接纳外国难民的政治领袖面临压力，但他们却不能直面公众的恐惧，给出答案。                Jens Schlueter/Getty Images                周一，德国莱比锡，大约2000名支持极右运动的民众在街头向德国总理安格拉·默克尔表示抗议，此前科隆在新年前夜发生了针对女性的袭击事件。                                    Jens Schlueter/Getty Images                    周一，德国极右翼组织莱吉达(L...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160114/cc14jakarta/" target="nyt-mirror">印尼首都雅加达发生连环枪击爆炸</a>
-</h2>
-<p>当地媒体称已有数人身亡，预计死亡人数将继续上升。印尼首都雅加达市中心发生一系列枪击及爆炸事件，当地媒体称目前已有数人遇难。相关文章:纽约时报中文网 国际纵览</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
