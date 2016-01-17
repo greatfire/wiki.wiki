@@ -27,7 +27,7 @@
 </h2>
 <p>法国当地媒体报道说，在该国一家私营实验室临床实验事故中脑死亡的患者已经去世。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_hongkong_bookstore_gui" target="bbc-mirror">中国官媒称香港失踪书店老板“回国自首”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>世界卫生组织公共卫生负责人内拉在这个组织即将发表一份有关空气污染危害的报告前夕表示，世界城市空气污染目前已经达到了有毒的水平。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_gulf_stock_market" target="bbc-mirror">伊朗解除制裁 海湾产油国股市大跌</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>重温1月16日晚台湾大选开票期间，BBC中文主编李文与嘉宾分析选举结果的讨论会。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_special_taiwan_election_sidelines" target="bbc-mirror">观察：不平凡的一天——台湾选民的故事</a>
 </h2>
