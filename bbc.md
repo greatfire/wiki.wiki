@@ -71,6 +71,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160116_vid_tw_elex_panel1" target="bbc-mirror">论坛视频：台湾大选开票分析讨论会二之一</a>
+</h2>
+<p>重温1月16日晚台湾大选开票期间，BBC中文主编李文与嘉宾分析选举结果的讨论会。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160116_vid_tw_elex_panel1" target="bbc-mirror">论坛视频：台湾大选开票分析讨论会</a>
 </h2>
 <p>重温1月16日晚台湾大选开票期间，BBC中文主编李文与嘉宾分析选举结果的讨论会。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_chou_tzu_yu_reax" target="bbc-mirror">周子瑜事件：中国国台办与台陆委会分别回应</a>
 </h2>
 <p>周子瑜事件越演越烈，中国国台办及台湾陆委会分别就事件作出回应。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_chou_tzu_yu" target="bbc-mirror">周子瑜事件持续发酵 两岸三地反应强烈</a>
-</h2>
-<p>台湾艺人周子瑜就挥动青天白日满地红旗一事拍摄道歉视频，事件持续发酵，总统马英九亦回应事件，指周子瑜不必要道歉。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
