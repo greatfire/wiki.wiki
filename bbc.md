@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_iran_us_sanction_missile" target="bbc-mirror">美国因伊朗弹道导弹项目对其实施新制裁</a>
+</h2>
+<p>美国宣布，将针对伊朗弹道导弹项目对伊朗相关企业及个人实施制裁。美国说，伊朗试射导弹可以承载核弹头违反联合国禁令。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_france_braindead" target="bbc-mirror">法国药试验：脑死亡患者去世</a>
 </h2>
 <p>法国当地媒体报道说，在该国一家私营实验室临床实验事故中脑死亡的患者已经去世。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>民进党主席蔡英文当选台湾历来首位女总统，BBC中文网记者了解台北女性对此有何看法。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_iran_nuclear" target="bbc-mirror">伊朗核协议：制裁解除为德黑兰揭开“新篇章”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160116_vid_tsai_speech_difference" target="bbc-mirror">视频：蔡英文演讲中英文异同</a>
 </h2>
 <p>蔡英文胜选演讲提及要与“国际盟友”加强合作，并没有点名是哪些国家，现场即时翻译念出的英文稿却具体点名要和“特别是美国和日本”加强合作关系。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160116_taiwan_tsai_elected" target="bbc-mirror">毫无悬念！蔡英文成为台湾史上首任女总统</a>
-</h2>
-<p>台湾大选结果出炉，民进党总统参选人蔡英文，以6894744万票，大赢对手朱立伦3813365万及宋楚瑜1576861万票，成为台湾史上首位女总统。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
