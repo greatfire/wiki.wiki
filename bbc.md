@@ -39,7 +39,7 @@
 </h2>
 <p>美国就伊朗试射弹道导弹宣布对其实施新制裁之后，德黑兰表示谴责，并声表示美国新制裁“没有法律和道义上的合法性”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160118_aiib_governance_projects" target="bbc-mirror">金立群履新 承诺亚投行“创新最佳国际准则”</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>对伊朗的制裁堪称世界上最复杂的制裁，现在这个制裁开始逐步被解除。但是解除制裁对伊朗意味着什么？对世界意味着什么？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_us_democratic_debate" target="bbc-mirror">美国民主党辩论：希拉里桑德斯激辩控枪与医改</a>
 </h2>
