@@ -21,7 +21,7 @@
 </h2>
 <p>德国副总理加布里尔说，德国愿意向阿尔及利亚和摩洛哥提供发展援助，但是这两个国家的政府需要接回没有理由在德国避难的自己的国民。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_tw_maozhiguo_cabinet_resign" target="bbc-mirror">台大选：毛内阁总辞  蔡尚未同意多数党组阁</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>美国总统选举民主党候选人希拉里·克林顿与伯尼·桑德斯在电视辩论会上就枪支控制和医疗问题展开激烈交锋。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160118_coc_ana_tw-2016_election" target="bbc-mirror">大家谈中国：从拉美看台湾2016大选</a>
 </h2>
@@ -123,13 +123,13 @@
 </h2>
 <p>中国官煤播发香港铜锣湾书店负责人桂明海的“认罪”报道后，瑞典外交部称将继续寻求中方澄清。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：瑞典寻求中国澄清桂民海下落</a>
 </h2>
 <p>中国官媒播发香港铜锣湾书店负责人桂民海的“认罪”报道后，瑞典外交部称将继续寻求中方澄清。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_taiwan_tsai_china_press" target="bbc-mirror">中国官方媒体：“民进党当家将知柴米贵”</a>
 </h2>
