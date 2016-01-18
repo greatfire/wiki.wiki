@@ -49,7 +49,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HffQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿富汗称次轮和平四方会谈取得“一定进展”</a>
 </h2>
@@ -442,7 +442,7 @@ rechts
 <p>
 《联合早报》周一相关文章指出，这62人当中，近一半人来自美国，17人来自欧洲，其他人来自中国、巴西、墨西哥、日本和沙特阿拉伯。</p></p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HfGf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：中东有风险，但是可控</a>
 </h2>
@@ -580,7 +580,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hf9e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《环球时报》喊话蔡英文：看你怎么选</a>
 </h2>
