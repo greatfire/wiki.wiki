@@ -358,7 +358,7 @@ rechts
 还有一名候选人的身份尚不得而知。路透社记者试图联系肖钢、项俊波和黄奇帆都未成功。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HfRO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">解除制裁隔一日 美国对伊朗实施新制裁</a>
 </h2>
@@ -580,7 +580,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hf9e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《环球时报》喊话蔡英文：看你怎么选</a>
 </h2>

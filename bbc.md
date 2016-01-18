@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_world_hollande_emergency" target="bbc-mirror">奥朗德宣布法国进入经济紧急状态</a>
+</h2>
+<p>法国总统奥朗德希望通过一项20亿欧元的就业促进计划将法国带出“经济紧急状态”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_world_morocco_arrest" target="bbc-mirror">巴黎袭击嫌疑人摩洛哥被抓</a>
 </h2>
 <p>摩洛哥官方表示，他们抓捕的一名摩洛哥裔的比利时人与发动巴西袭击事件的伊斯兰枪手和自杀爆炸者之间有直接联系。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_libo_hk" target="bbc-mirror">港警方发声明接到“李波在内地”的信函</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>卡梅伦说，为英国穆斯林妇女学英语准备的两千万英镑资金将帮助解决社会隔离，并帮助她们抵御极端主义的诱惑。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_skorea_press_taiwan" target="bbc-mirror">韩媒：周子瑜道歉风波冲击台海两岸关系</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>今日上线的第一批数据包含870位中国境内的活佛信息。但批评者指责官方的真正意图在于控制达赖喇嘛去世后下一任转世活佛选择。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_philippines_south_sea" target="bbc-mirror">菲律宾将在南海中业岛建立飞行跟踪系统</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_us_democratic_debate" target="bbc-mirror">美国民主党辩论：希拉里桑德斯激辩控枪与医改</a>
 </h2>
 <p>美国总统选举民主党候选人希拉里·克林顿与伯尼·桑德斯在电视辩论会上就枪支控制和医疗问题展开激烈交锋。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160118_coc_ana_tw-2016_election" target="bbc-mirror">大家谈中国：从拉美看台湾2016大选</a>
-</h2>
-<p>2016年1月16日台湾民进党主席蔡英文赢得大选。综观近年来台湾民主发展的趋势，似乎更像拉丁美洲的“民主伙伴”。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
