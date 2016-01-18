@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_us_democratic_debate" target="bbc-mirror">美国民主党辩论：希拉里桑德斯激辩控枪与医改</a>
+</h2>
+<p>美国总统选举民主党候选人希拉里·克林顿与伯尼·桑德斯在电视辩论会上就枪支控制和医疗问题展开激烈交锋。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160118_coc_ana_tw-2016_election" target="bbc-mirror">大家谈中国：从拉美看台湾2016大选</a>
 </h2>
 <p>2016年1月16日台湾民进党主席蔡英文赢得大选。综观近年来台湾民主发展的趋势，似乎更像拉丁美洲的“民主伙伴”。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>台湾太阳花学运领袖之一的陈为廷，周一凌晨在Facebook上宣布，要退出所属的政党“时代力量”，拟服兵役后出国深造。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_taiwan_election_us" target="bbc-mirror">美国“特使”伯恩斯赴台会晤蔡英文</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_syria_is_attack" target="bbc-mirror">IS攻击叙利亚代尔祖尔 绑架数百平民</a>
 </h2>
 <p>据“叙利亚人权观察”估计，IS目前控制着代尔祖尔60%的地区，但仍有大约20万人生活在遭到围困的政府控制区。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_taiwan_election_review" target="bbc-mirror">台湾大选：香港“雨伞运动”领袖与中国学生观选团</a>
-</h2>
-<p>周日（1月17日）香港“雨伞运动”学生领袖黄之锋等人在台北发表观选心得。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
