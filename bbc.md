@@ -63,7 +63,7 @@
 </h2>
 <p>韩国TWICE台籍成员周子瑜，因在电视节目中挥舞青天白日旗，遭中方抵制后，公开承认自己是“中国人”的道歉影片，在台韩两地引起争议。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160118_press_review" target="bbc-mirror">英媒：台湾人选择的是蔡英文 不是独立</a>
 </h2>
