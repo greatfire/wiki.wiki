@@ -17,6 +17,62 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HfPB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾大选后，美台互动频繁</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周六（1月16日）举行的台湾选举中，民进党主席蔡英文未出意料当选总统，该党在立法院选举中也大获全胜。之后中国大陆媒体发表文章，要求台湾放弃独立幻想 。路透社的报道称，新局面的出现有可能造成新一轮不稳定，海峡对岸的大陆认为台湾是中国的领土。中国从未排除动用武力收回台湾的可能，尤其是在台湾宣布独立的情况下。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E7%BE%8E%E5%AF%B9%E5%8F%B0%E6%B9%BE%E5%A4%A7%E9%80%89%E5%8F%8D%E5%BA%94%E7%A7%AF%E6%9E%81/a-18984775" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德美对台湾大选反应积极</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾大选结束后，美国和德国政府分别作出反应。在强调坚持一个中国政策的同时，对台湾的民主体制加以肯定，并强调了维护台海和平稳定的重要性。 (16.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BB%A4%E7%99%BD%E5%AE%AB%E5%A4%B4%E7%96%BC%E7%9A%84%E5%8F%B0%E6%B9%BE%E9%80%89%E4%B8%BE/a-18980613" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">令白宫头疼的台湾选举</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>面对台湾大选，华盛顿虽然表态不选边站，但是对于民进党上台后可能出现的台海紧张局势，白宫还是充满担忧。何况在这任期的最后一年，奥巴马要操心的事真不少。 (14.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%AF%B9%E5%8F%B0%E5%86%9B%E5%94%AE-%E8%B0%81%E5%96%9C%E8%B0%81%E6%82%B2/a-18924225" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美对台军售 谁喜谁悲？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>时隔4年，美国政府再次宣布对台军售。北京方面立刻做出强烈反应。但台湾军事问题专家指出，在中美台三方间进行的地缘博弈中，真正吃亏的是台湾的军事与国防。 (17.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+路透社的报道还称，台湾大选一结束，民进党就派高层同美国沟通的事实，凸显了台北高度重视对美关系。美国不仅是台湾的最重要盟友，同时也是其最大军火供应商。蔡英文当选台湾总统后，美国白宫发言人亦立即向其表示祝贺。</p>
+<p>
+出访美国的吴钊燮目前担任民进党秘书长，是该党安全问题专家。他将于1月19日在华盛顿战略与国际研究中心（CSIS）发表主题演说，讨论台湾大选过后的政治与经济局势。民进党称吴钊燮的美国之行是一次例行出访活动，没有公布进一步的访问细节。</p>
+<p>
+美国前副国务卿伯恩斯（Bill Burns）与美国在台协会主席薄瑞光(Raymond Burghardt)周一会晤了民进党高层。因美台之间没有外交关系、相互不设使馆，美国在台协会扮演了某种使馆的角色。</p>
+<p>
+美国在台协会发布声明称，伯恩斯同薄瑞光都表示支持台湾的继续繁荣与发展，同时阐明了"海峡两岸和平和稳定的长久利益"。</p>
+<p>
+民进党的声明写道，蔡英文告诉以上两位外交官，她会担负起维护地区和平与稳定的责任。她还说，她的政府将会致力于维系同美国"紧密与友好"的关系。</p>
+<p>
+新的立法院将于今年2月开始工作。蔡英文周一接受台湾一家杂志的采访时说，立法领域的一个重点将会是讨论"两岸协议监督条例草案"。2014年台湾以学生为主的"太阳花运动"使两岸之间的"服贸协议"搁浅，之后台湾行政院就服贸协议推出旨在设立监督机制的法律草案。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HfNl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">财富报告：62名富豪拥有半个世界</a>
 </h2>
 <p>
@@ -137,7 +193,7 @@ rechts
 <b>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</b></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HfDc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">清华大学教学网站遭自称"IS"黑客入侵</a>
 </h2>
@@ -746,30 +802,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </div>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hec5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">跟踪报道：蔡英文赢得大选</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）根据德新社、路透社等新闻通讯社的报道，蔡英文支持率大幅领先对手，赢得周六的台湾选举。</p>
-<p>
-德新社报道，根据估计，将近1400万台湾选民参与投票。此次大选将选出总统与副总统以及新一届国会。</p>
-<p>
-根据现场电视转播，朱立伦在竞选总部说："对不起大家，朱立伦让大家失望了。我们失败了。"</p>
-<p>
-根据目前的开票结果，
-<a href="http://dw.com/zh/%E8%B7%9F%E8%B8%AA%E6%8A%A5%E9%81%93%E5%8F%B0%E6%B9%BE%E5%A4%A7%E9%80%89%E6%8A%95%E7%A5%A8%E7%BB%93%E6%9D%9F-%E8%94%A1%E8%8B%B1%E6%96%87%E6%9A%82%E6%97%B6%E9%A2%86%E8%B7%91/a-18983772">蔡英文</a>
-得票已经超过600万，大幅高出位居第二的朱立伦。</p>
-<p>
-在位于台北蔡英文竞选总部前聚集着上千支持者。他们不断发出欢呼声。</p>
-<p>
-在点票期间，国民党发言人杨伟中宣布辞职。他在脸书上写道他已请辞国民党发言人等职务"明天过后，我们继续为自由平等幸福的台湾而努力。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
