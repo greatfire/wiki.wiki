@@ -39,7 +39,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hf9c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">梁振英：内地媒体助港府了解李波案</a>
 </h2>
@@ -69,7 +69,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hf3E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">亚投行正式开业 拟年内批准首批贷款</a>
 </h2>
