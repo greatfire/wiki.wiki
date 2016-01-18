@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160118/c18shenzhen/" target="nyt-mirror">深圳滑坡再曝监管漏洞：安全预警屡遭无视</a>
+</h2>
+<p>负责监察工程的公司曾多次警告，渣土场存在各种风险，相关部门也曾承诺采取措施处理隐患，却不了了之。调查还显示项目的很多做法涉及文件篡改和身份作假。                China Stringer Network/Reuters                12月21日，消防员在中国深圳被摧毁建筑的废墟中搜寻幸存者。                                    China Stringer Network/Reuters                    上个月，在中国深圳开展搜救任务期间，救援人员在倒塌建筑的废墟中睡觉休息。              ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160118/c18heng/" target="nyt-mirror">联合国的谴责吓不着平壤（漫画）</a>
 </h2>
 <p>1月初，朝鲜再次进行核试验，并对外宣称成功引爆了氢弹。事后，联合国很快对朝鲜发出了新的谴责。平壤发展核武器的计划仍在继续。                Heng                                朝鲜1月初进行的核试验立即招致了联合国安理会的又一次谴责。相关文章:纽约时报中文网 国际纵览...</p>
@@ -141,12 +147,6 @@
 <p>伊朗拆除了大量核设施，完成了执行核协议的全部步骤，符合西方解除制裁的条件。包括《华盛顿邮报》记者在内的4名美国人获释。美伊对立关系或走向终结。                Christian Bruna/European Pressphoto Agency                从左开始依次为在维也纳参加会议的伊朗外长穆罕默德·贾瓦德·扎里夫、国际原子能机构总干事天野之弥、欧盟对外事务及安全政策高级代表费德丽卡·莫盖里尼。                                    Joe Klamar/Agence France-Presse — Getty Images...</p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160116/cc16taiwan/" target="nyt-mirror">蔡英文赢得选举，台湾首位女总统诞生</a>
-</h2>
-<p>在台湾历史性的选举中，民进党领导人蔡英文击败国民党候选人朱立伦，当选台湾新一任总统。她成为台湾历史上第一位女性领导人。朱立伦发表讲话承认败选。                Damir Sagolj/Reuters                周六，被广泛认为将成为台湾第一位女总统的蔡英文，抵达投票站投出自己的选票。                                    Wally Santana/Associated Press                    周五，台湾民进党总统候选人蔡英文                    周六在台湾历史性的选举中，民进党领导...</p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
