@@ -27,7 +27,7 @@
 </h2>
 <p>1月16日，台湾完成了一次奇异的国家认同的公民投票，得票结论非常悬殊，台湾国认同大获全胜。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160118_vd_iran_explainer" target="bbc-mirror">60秒视频：对伊朗解除制裁意味着什么？</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>美国前副国务卿比尔·伯恩斯到台北台湾总统当选人蔡英文会面，他被认为是奥巴马政府派遣送的特使。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_tennis_australian_open_ads" target="bbc-mirror">澳大利亚网球公开赛首日现博彩广告被批</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>中共人民日报社旗下媒体分析蔡英文当选后所面对的政经难题，并指中国应巩固“内部凝聚力”以处理对台工作。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_ana_taiwan_election_latin_america" target="bbc-mirror">分析：台湾“变天”牵动两岸拉丁美洲外交态势</a>
 </h2>
