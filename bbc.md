@@ -21,7 +21,7 @@
 </h2>
 <p>中国官煤播发香港铜锣湾书店负责人桂明海的“认罪”报道后，瑞典外交部称将继续寻求中方澄清。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_taiwan_tsai_china_press" target="bbc-mirror">中国官方媒体：“民进党当家将知柴米贵”</a>
 </h2>
