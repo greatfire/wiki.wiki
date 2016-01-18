@@ -21,13 +21,13 @@
 </h2>
 <p>中共人民日报社旗下媒体分析蔡英文当选后所面对的政经难题，并指中国应巩固“内部凝聚力”以处理对台工作。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_ana_taiwan_election_latin_america" target="bbc-mirror">分析：台湾“变天”牵动两岸拉丁美洲外交态势</a>
 </h2>
 <p>拉丁美洲是台湾拥有邦交国最多的地区，蔡英文当选是否能扩大台湾的国际存在？而北京又是否会开门迎进众多拉美新朋友，缩小台湾新政府的国际空间？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/01/160117_tennis_match_fixing" target="bbc-mirror">世界网坛多项赛事存在打假球现象</a>
 </h2>
