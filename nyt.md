@@ -32,7 +32,7 @@
 </h2>
 <p>奥巴马政府取消对伊朗的原有制裁之后，宣布了新的有限制裁措施。措施针对与伊导弹试验有关的个人和公司。此前不久，伊朗刚刚释放了被扣押的美国士兵和记者。                Abedin Taherkenareh/European Pressphoto Agency                国际社会解除针对伊朗的制裁后，伊朗议员在周日议会开会期间亲吻伊朗外交部长穆罕默德·贾瓦德·扎里夫。                                    Denis Balibouse/Reuters                    周日，载有三名被伊朗释放的美国囚徒的瑞士飞...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160118/c18heng/" target="nyt-mirror">联合国的谴责吓不着平壤（漫画）</a>
 </h2>
