@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160118_vd_ice_chess" target="bbc-mirror">视频：看着浑身发冷！牛人泡冰桶下象棋</a>
+</h2>
+<p>仅穿游泳裤在齐腰深的冰块中坚持一个小时，被冻得瑟瑟发抖的同时坚持下象棋，这名男子就是绰号“黄山北极熊”的崔德益。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_germany_africa_refugee" target="bbc-mirror">德要求北非国家接回移民 否则停止援助</a>
 </h2>
 <p>德国副总理加布里尔说，德国愿意向阿尔及利亚和摩洛哥提供发展援助，但是这两个国家的政府需要接回没有理由在德国避难的自己的国民。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>英媒观察北京对台湾大选结果的反应：一面警告蔡英文不要搞台独，一面对蔡的大选全胜表现出不屑一顾。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160118_fooc_kitesurfing_haven" target="bbc-mirror">记者来鸿：新革命—领袖故居成冲浪天堂</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中国官媒播发香港铜锣湾书店负责人桂民海的“认罪”报道后，瑞典外交部称将继续寻求中方澄清。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_taiwan_tsai_china_press" target="bbc-mirror">中国官方媒体：“民进党当家将知柴米贵”</a>
-</h2>
-<p>中共人民日报社旗下媒体分析蔡英文当选后所面对的政经难题，并指中国应巩固“内部凝聚力”以处理对台工作。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
