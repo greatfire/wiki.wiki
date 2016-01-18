@@ -69,7 +69,7 @@
 </h2>
 <p>“伊斯兰国”（IS）武装分子在代尔祖尔发动攻击行动后，关于IS是否在那里大肆杀戮、绑架平民传出不同报道。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_pope" target="bbc-mirror">教皇做弥撒呼吁移民不要放弃希望</a>
 </h2>
