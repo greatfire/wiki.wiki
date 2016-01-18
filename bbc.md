@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_world_afghanistan_talks" target="bbc-mirror">巴中美首轮会晤呼吁塔利班重返和谈</a>
+</h2>
+<p>阿富汗、巴基斯坦、中国和美国的谈判代表周一在喀布尔举行首轮会谈，希望能为由美国支持的阿富汗政府军和目前不断发动攻势的塔利班之间停火找到谈判契合点。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_taiwan_chu" target="bbc-mirror">朱立伦请辞党主席　接位人选仍未知</a>
 </h2>
 <p>国民党总统候选人朱立伦于1月16日晚间发表落选感言时，宣布请辞国民党主席一职。国民党于今日（1月18日）下午举行临时中常会进行讨论。</p>
@@ -129,13 +135,7 @@
 </h2>
 <p>英媒观察北京对台湾大选结果的反应：一面警告蔡英文不要搞台独，一面对蔡的大选全胜表现出不屑一顾。</p>
 <p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160118_press_review" target="bbc-mirror">英媒：台湾人选择的是蔡英文 不是独立</a>
-</h2>
-<p>英媒观察北京对台湾大选结果的反应：一面警告蔡英文不要搞台独，一面对蔡的大选全胜表现出不屑一顾。</p>
-<p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
