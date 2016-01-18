@@ -38,7 +38,7 @@
 </h2>
 <p>1月初，朝鲜再次进行核试验，并对外宣称成功引爆了氢弹。事后，联合国很快对朝鲜发出了新的谴责。平壤发展核武器的计划仍在继续。                Heng                                朝鲜1月初进行的核试验立即招致了联合国安理会的又一次谴责。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160118/c18china/" target="nyt-mirror">中国首次承认令计划之弟现居美国</a>
 </h2>
@@ -116,7 +116,7 @@
 </h2>
 <p>蔡英文在选举中获胜，成为台湾历史上第一位女总统。在胜选讲话中，她提到与大陆维持和平现状，但也强调，台湾的"国家认同和国际空间必须得到尊重"。                Wally Santana/Associated Press                周六，民进党总统候选人蔡英文成为台湾历史上第一位女性领导人。                                    Damir Sagolj/Reuters                    蔡英文于周六抵达投票站投出自己的选票。                    台湾台北—— 蔡英文周六当选台湾总统，成为赢得...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160117/c17iran/" target="nyt-mirror">伊朗履行核协议，欧美解除对伊制裁</a>
 </h2>
@@ -140,7 +140,7 @@
 </h2>
 <p>数百万台湾选民周六涌向投票站，选举下一任台湾领导人。民进党候选人蔡英文被很多人预测会当选。国民党谋求拉近与大陆关系的政策让很多选民不满。                Damir Sagolj/Reuters                周六，被广泛认为将成为台湾第一位女总统的蔡英文，抵达投票站投出自己的选票。                                    Wally Santana/Associated Press                    周五，台湾民进党总统候选人蔡英文                    数百万台湾选民周六涌向投票站，选举下一任台...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160115/c15grindr/" target="nyt-mirror">美国同志社交应用Grindr找到中国伙伴</a>
 </h2>
