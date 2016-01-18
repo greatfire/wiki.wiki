@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_libo_hk" target="bbc-mirror">港警方发声明接到“李波在内地”的信函</a>
+</h2>
+<p>铜锣湾书店人员失踪事件继续发酵，香港警方发表中英文声明，称收到广东省公安厅发来的关于一名失踪人员李波的信函。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_world_afghanistan_talks" target="bbc-mirror">巴中美首轮会晤呼吁塔利班重返和谈</a>
 </h2>
 <p>阿富汗、巴基斯坦、中国和美国的谈判代表周一在喀布尔举行首轮会谈，希望能为由美国支持的阿富汗政府军和目前不断发动攻势的塔利班之间停火找到谈判契合点。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_taiwan_chu" target="bbc-mirror">朱立伦请辞党主席　接位人选仍未知</a>
 </h2>
@@ -33,7 +39,7 @@
 </h2>
 <p>这份报告的作者指责借用关系让富人更富的说客，以及使用避税天堂逃税的富人；但批评者说这份报告的数据“充满误导”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160118_vd_ice_chess" target="bbc-mirror">视频：看着浑身发冷！牛人泡冰桶下象棋</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_skorea_zhouziyu_crisis" target="bbc-mirror">周子瑜道歉风波：韩团体将诉诸国家人权委员会</a>
 </h2>
 <p>韩国TWICE台籍成员周子瑜，因在电视节目中挥舞青天白日旗，遭中方抵制后，公开承认自己是“中国人”的道歉影片，在台韩两地引起争议。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160118_press_review" target="bbc-mirror">英媒：中国警告台湾人选择的是蔡 不是独立</a>
-</h2>
-<p>英媒观察北京对台湾大选结果的反应：一面警告蔡英文不要搞台独，一面对蔡的大选全胜表现出不屑一顾。</p>
 <p>
 	<small> ============== 9小时前</small>
 </p>
