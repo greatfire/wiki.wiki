@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_taiwan_tsai_china_press" target="bbc-mirror">中国官方媒体：“民进党当家将知柴米贵”</a>
+</h2>
+<p>中共人民日报社旗下媒体分析蔡英文当选后所面对的政经难题，并指中国应巩固“内部凝聚力”以处理对台工作。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_ana_taiwan_election_latin_america" target="bbc-mirror">分析：台湾“变天”牵动两岸拉丁美洲外交态势</a>
 </h2>
 <p>拉丁美洲是台湾拥有邦交国最多的地区，蔡英文当选是否能扩大台湾的国际存在？而北京又是否会开门迎进众多拉美新朋友，缩小台湾新政府的国际空间？</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_special_taiwan_election_sidelines" target="bbc-mirror">观察：不平凡的一天——台湾选民的故事</a>
 </h2>
 <p>台湾总统与立法院大选落幕，在政党及候选人的欢呼声或道谢声中，其实藏着许多选民真实而生动的小故事。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_taiwan_election_press_hongkong" target="bbc-mirror">港媒乘蔡英文胜出台湾大选看香港遭遇</a>
-</h2>
-<p>香港与澳门各大报章重点报道民进党蔡英文赢得台湾大选的消息，其中亲民主派报章借机检视香港自身状况。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
