@@ -21,7 +21,7 @@
 </h2>
 <p>铜锣湾书店人员失踪事件继续发酵，香港警方发表中英文声明，称收到广东省公安厅发来的关于一名失踪人员李波的信函。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_world_afghanistan_talks" target="bbc-mirror">巴中美首轮会晤呼吁塔利班重返和谈</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>随着就业市场的改善，英国一流公司正在“争抢”优秀的大学毕业生。预计，2016年投资银行给毕业生的起薪会达到47000英镑。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_tw_maozhiguo_cabinet_resign" target="bbc-mirror">台大选：毛内阁总辞  蔡尚未同意多数党组阁</a>
 </h2>
