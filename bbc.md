@@ -27,7 +27,7 @@
 </h2>
 <p>美国前副国务卿比尔·伯恩斯到台北台湾总统当选人蔡英文会面，他被认为是奥巴马政府派遣送的特使。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_tennis_australian_open_ads" target="bbc-mirror">澳大利亚网球公开赛首日现博彩广告被批</a>
 </h2>
