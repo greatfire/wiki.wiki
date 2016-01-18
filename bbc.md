@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_china_living_buddha" target="bbc-mirror">中国推活佛查询系统“辨活佛真假”</a>
+</h2>
+<p>今日上线的第一批数据包含870位中国境内的活佛信息。但批评者指责官方的真正意图在于控制达赖喇嘛去世后下一任转世活佛选择。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_philippines_south_sea" target="bbc-mirror">菲律宾将在南海中业岛建立飞行跟踪系统</a>
 </h2>
 <p>菲律宾民用航空局副局长乔亚说，在这一地区没有雷达的情况下，这个以卫星为基础的系统将帮助跟踪民航飞机的飞行，保障安全。</p>
@@ -105,7 +111,7 @@
 </h2>
 <p>在最新的网球比赛假球指控之后，澳大利亚公开赛与博彩公司威廉希尔合作的赞助广告在开赛首日备受批评。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：瑞典寻求中国澄清桂明海下落</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_ana_taiwan_election_latin_america" target="bbc-mirror">分析：台湾“变天”牵动两岸拉丁美洲外交态势</a>
 </h2>
 <p>拉丁美洲是台湾拥有邦交国最多的地区，蔡英文当选是否能扩大台湾的国际存在？而北京又是否会开门迎进众多拉美新朋友，缩小台湾新政府的国际空间？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/01/160117_tennis_match_fixing" target="bbc-mirror">世界网坛多项赛事存在打假球现象</a>
-</h2>
-<p>BBC和BuzzFeed新闻了解到，有证据显示世界网坛的多项大赛中存在打假球现象，其中包括温布尔登网球公开赛。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
