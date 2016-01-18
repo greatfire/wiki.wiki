@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_taiwan_chu" target="bbc-mirror">朱立伦请辞党主席　接位人选仍未知</a>
+</h2>
+<p>国民党总统候选人朱立伦于1月16日晚间发表落选感言时，宣布请辞国民党主席一职。国民党于今日（1月18日）下午举行临时中常会进行讨论。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_oxfam_wealth_gap" target="bbc-mirror">乐施会：全球最富1%人口财富抵其余99%</a>
 </h2>
 <p>这份报告的作者指责借用关系让富人更富的说客，以及使用避税天堂逃税的富人；但批评者说这份报告的数据“充满误导”。</p>
@@ -130,12 +136,6 @@
 <p>格瓦拉疗养、度蜜月的故地现在要被打造成度假、水上运动的天堂。“革命领袖”泉下有知，看到今日古巴的变化又会作何感想？</p>
 <p>
 	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_taiwan_election_chen_wei_ting" target="bbc-mirror">台湾学运领袖陈为廷称将退出所属政党</a>
-</h2>
-<p>台湾太阳花学运领袖之一的陈为廷，周一凌晨在Facebook上宣布，要退出所属的政党“时代力量”，拟服兵役后出国深造。</p>
-<p>
-	<small> ============== 8小时前</small>
 </p>
 <table>
     <tr>
