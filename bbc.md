@@ -23,11 +23,17 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_cr_tw-election_92-consensus" target="bbc-mirror">点评中国：台湾大选-九二共识引起的反弹</a>
+</h2>
+<p>1月16日，台湾完成了一次奇异的国家认同的公民投票，得票结论非常悬殊，台湾国认同大获全胜。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160118_vd_iran_explainer" target="bbc-mirror">60秒视频：对伊朗解除制裁意味着什么？</a>
 </h2>
 <p>对伊朗的制裁堪称世界上最复杂的制裁，现在这个制裁开始逐步被解除。但是解除制裁对伊朗意味着什么？对世界意味着什么？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_us_democratic_debate" target="bbc-mirror">美国民主党辩论：希拉里桑德斯激辩控枪与医改</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_france_braindead" target="bbc-mirror">法国药试验：脑死亡患者去世</a>
 </h2>
 <p>法国当地媒体报道说，在该国一家私营实验室临床实验事故中脑死亡的患者已经去世。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_hongkong_bookstore_gui" target="bbc-mirror">中国官媒称香港失踪书店老板“回国自首”</a>
-</h2>
-<p>中国新华社和中央电视台周日（1月17日）都报道称，外界关注的香港铜锣湾书店老板桂敏海为一起车祸“回国自首”，并“涉嫌其他犯罪”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
