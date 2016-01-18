@@ -33,7 +33,7 @@
 </h2>
 <p>仅穿游泳裤在齐腰深的冰块中坚持一个小时，被冻得瑟瑟发抖的同时坚持下象棋，这名男子就是绰号“黄山北极熊”的崔德益。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160118_cameron_muslim" target="bbc-mirror">英首相促穆斯林女性学英语抵抗极端主义</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>韩国TWICE台籍成员周子瑜，因在电视节目中挥舞青天白日旗，遭中方抵制后，公开承认自己是“中国人”的道歉影片，在台韩两地引起争议。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160118_press_review" target="bbc-mirror">英媒：中国警告台湾人选择的是蔡 不是独立</a>
 </h2>
