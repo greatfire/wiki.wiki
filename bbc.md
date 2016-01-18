@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_xiaogang" target="bbc-mirror">路透报道肖钢请辞 中国证监会否认</a>
+</h2>
+<p>中国证监会发表声明称，路透社发布的肖钢请辞的消息与事实不符。证监会已与路透社联系，要求其更正。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_world_hollande_emergency" target="bbc-mirror">奥朗德宣布法国进入经济紧急状态</a>
 </h2>
 <p>法国总统奥朗德希望通过一项20亿欧元的就业促进计划将法国带出“经济紧急状态”。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>随着就业市场的改善，英国一流公司正在“争抢”优秀的大学毕业生。预计，2016年投资银行给毕业生的起薪会达到47000英镑。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_tw_maozhiguo_cabinet_resign" target="bbc-mirror">台大选：毛内阁总辞  蔡尚未同意多数党组阁</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>对伊朗的制裁堪称世界上最复杂的制裁，现在这个制裁开始逐步被解除。但是解除制裁对伊朗意味着什么？对世界意味着什么？</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_us_democratic_debate" target="bbc-mirror">美国民主党辩论：希拉里桑德斯激辩控枪与医改</a>
-</h2>
-<p>美国总统选举民主党候选人希拉里·克林顿与伯尼·桑德斯在电视辩论会上就枪支控制和医疗问题展开激烈交锋。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
