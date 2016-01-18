@@ -17,9 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_taiwan_election_us" target="bbc-mirror">美国“特使”伯恩斯赴台会晤蔡英文</a>
+</h2>
+<p>美国前副国务卿比尔·伯恩斯到台北台湾总统当选人蔡英文会面，他被认为是奥巴马政府派遣送的特使。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_tennis_australian_open_ads" target="bbc-mirror">澳大利亚网球公开赛首日现博彩广告被批</a>
+</h2>
+<p>在最新的网球比赛假球指控之后，澳大利亚公开赛与博彩公司威廉希尔合作的赞助广告在开赛首日备受批评。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：瑞典寻求中国澄清桂明海下落</a>
 </h2>
 <p>中国官煤播发香港铜锣湾书店负责人桂明海的“认罪”报道后，瑞典外交部称将继续寻求中方澄清。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：瑞典寻求中国澄清桂民海下落</a>
+</h2>
+<p>中国官媒播发香港铜锣湾书店负责人桂民海的“认罪”报道后，瑞典外交部称将继续寻求中方澄清。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -39,7 +57,7 @@
 </h2>
 <p>BBC和BuzzFeed新闻了解到，有证据显示世界网坛的多项大赛中存在打假球现象，其中包括温布尔登网球公开赛。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_syria_is_killing_conflict" target="bbc-mirror">IS在叙利亚“杀戮绑架”各方说辞不一</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160117_vid_taiwan_election_beijing_after_vote" target="bbc-mirror">视频：北京市民回应蔡英文当选台湾总统</a>
 </h2>
 <p>主张台湾独立的民进党主席蔡英文当选台湾历来首位女总统，BBC驻北京采访队了解中国民众的看法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160117_vid_taiwan_election_women" target="bbc-mirror">视频：蔡英文当选　台湾姊妹有话说</a>
-</h2>
-<p>民进党主席蔡英文当选台湾历来首位女总统，BBC中文网记者了解台北女性对此有何看法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_iran_nuclear" target="bbc-mirror">伊朗核协议：制裁解除为德黑兰揭开“新篇章”</a>
-</h2>
-<p>在对德黑兰的经济制裁解除几个小时后，伊朗总统鲁哈尼表示，伊朗与世界的联系“揭开了新篇章”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160117_vid_tw_elex_panel1_pt2" target="bbc-mirror">视频：台湾大选开票分析讨论会二之二</a>
-</h2>
-<p>重温1月16日晚台湾大选开票期间，BBC中文主编李文与嘉宾分析选举结果的讨论会。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
