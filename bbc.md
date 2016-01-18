@@ -33,7 +33,7 @@
 </h2>
 <p>美国宣布，将针对伊朗弹道导弹项目对伊朗相关企业及个人实施制裁。美国说，伊朗试射导弹可以承载核弹头违反联合国禁令。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_france_braindead" target="bbc-mirror">法国药试验：脑死亡患者去世</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>中国新华社和中央电视台周日（1月17日）都报道称，外界关注的香港铜锣湾书店老板桂敏海为一起车祸“回国自首”，并“涉嫌其他犯罪”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_tw_elections_discussion" target="bbc-mirror">BBC中文网台北举办青年论坛引发热烈讨论</a>
 </h2>
