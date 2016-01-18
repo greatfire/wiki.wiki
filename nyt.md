@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160118/c18iran/" target="nyt-mirror">美国针对伊朗导弹试验实施新制裁</a>
+</h2>
+<p>奥巴马政府取消对伊朗的原有制裁之后，宣布了新的有限制裁措施。措施针对与伊导弹试验有关的个人和公司。此前不久，伊朗刚刚释放了被扣押的美国士兵和记者。                Abedin Taherkenareh/European Pressphoto Agency                国际社会解除针对伊朗的制裁后，伊朗议员在周日议会开会期间亲吻伊朗外交部长穆罕默德·贾瓦德·扎里夫。                                    Denis Balibouse/Reuters                    周日，载有三名被伊朗释放的美国囚徒的瑞士飞...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160118/c18heng/" target="nyt-mirror">联合国的谴责吓不着平壤（漫画）</a>
 </h2>
 <p>1月初，朝鲜再次进行核试验，并对外宣称成功引爆了氢弹。事后，联合国很快对朝鲜发出了新的谴责。平壤发展核武器的计划仍在继续。                Heng                                朝鲜1月初进行的核试验立即招致了联合国安理会的又一次谴责。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160118/c18china/" target="nyt-mirror">中国首次承认令计划之弟现居美国</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160115/c15taiwan/" target="nyt-mirror">人才外流严重，台湾选民重新审视两岸经贸关系</a>
 </h2>
 <p>国民党执政八年，两岸贸易往来不断增强，大批人才奔赴海外工作，成为台湾经济困境的一个象征。民众越来越担心，台湾对中国经济的过分依赖将导致危险。                Philippe Lopez/Agence France-Presse — Getty Images                台湾反对党候选人蔡英文的支持者在周三于台中举行的一个集会活动上。台湾大选投票将于周六举行，蔡英文在民调中依然遥遥领先。                台湾台北——过去十年的大部分时间里，李训华(Jason Lee)都在台湾擅长的一个领域里打拼。他与三位朋友一起成立了一家动画工作室，大量制作电视节...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160114/c14llc/" target="nyt-mirror">反洗钱，在美国买豪宅也要“实名制”？</a>
-</h2>
-<p>《纽约时报》关于空壳公司在美国购买高端地产的报道引发了当局对非法资金流入楼市的关注。美国政府将采取新措施。在曼哈顿，300万美元以上的交易需上报买主身份。                Edward Caruso for The New York Times                《纽约时报》对时代华纳中心共管公寓进行调查后发现，过去十年里一些隐藏身份的业主，受到过政府的调查。                由于担心非法资金流入豪宅市场，美国财政部(Treasury Department)在周三表示，该机构将开始确认并追踪高端房产的秘密买家。这项举措将先从美国两个主要的全球财富聚集地开...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
