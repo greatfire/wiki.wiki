@@ -32,7 +32,7 @@
 </h2>
 <p>奥巴马政府取消对伊朗的原有制裁之后，宣布了新的有限制裁措施。措施针对与伊导弹试验有关的个人和公司。此前不久，伊朗刚刚释放了被扣押的美国士兵和记者。                Abedin Taherkenareh/European Pressphoto Agency                国际社会解除针对伊朗的制裁后，伊朗议员在周日议会开会期间亲吻伊朗外交部长穆罕默德·贾瓦德·扎里夫。                                    Denis Balibouse/Reuters                    周日，载有三名被伊朗释放的美国囚徒的瑞士飞...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160118/c18heng/" target="nyt-mirror">联合国的谴责吓不着平壤（漫画）</a>
 </h2>
@@ -122,7 +122,7 @@
 </h2>
 <p>由于在节目中挥舞台湾国旗，周子瑜引起中国网民大规模声讨，最终公开道歉，称认同一个中国。事件在两岸持续发酵，岛内舆论称中国打压令民众失望，甚至强化独立意识。                Philippe Lopez/Agence France-Presse — Getty Images                                北京——本周，一名十几岁的歌手在中国及其家乡台湾登上新闻头条，但不是以她希望的方式——通过讨人喜欢的韩流音乐吸引粉丝。旗帜事件引发争议后，这名叫做周子瑜的歌手神情阴郁、战战兢兢地进行了道歉，在台湾于周六选出一名具有独立倾向的总统之际，恰好陷入了中国与...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160117/c17taiwan/" target="nyt-mirror">蔡英文当选台湾总统，称将维持两岸和平现状</a>
 </h2>
