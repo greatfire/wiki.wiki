@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：瑞典寻求中国澄清桂明海下落</a>
+</h2>
+<p>中国官煤播发香港铜锣湾书店负责人桂明海的“认罪”报道后，瑞典外交部称将继续寻求中方澄清。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_taiwan_tsai_china_press" target="bbc-mirror">中国官方媒体：“民进党当家将知柴米贵”</a>
 </h2>
 <p>中共人民日报社旗下媒体分析蔡英文当选后所面对的政经难题，并指中国应巩固“内部凝聚力”以处理对台工作。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>拉丁美洲是台湾拥有邦交国最多的地区，蔡英文当选是否能扩大台湾的国际存在？而北京又是否会开门迎进众多拉美新朋友，缩小台湾新政府的国际空间？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/01/160117_tennis_match_fixing" target="bbc-mirror">世界网坛多项赛事存在打假球现象</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160117_vid_tw_elex_panel1_pt2" target="bbc-mirror">视频：台湾大选开票分析讨论会二之二</a>
 </h2>
 <p>重温1月16日晚台湾大选开票期间，BBC中文主编李文与嘉宾分析选举结果的讨论会。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_special_taiwan_election_sidelines" target="bbc-mirror">观察：不平凡的一天——台湾选民的故事</a>
-</h2>
-<p>台湾总统与立法院大选落幕，在政党及候选人的欢呼声或道谢声中，其实藏着许多选民真实而生动的小故事。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
