@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160118/cc18up-powerball/" target="nyt-mirror">给强力球赢家的忠告（英文）</a>
+</h2>
+<p>对于中奖者来说，一次性拿完奖金还是选择年金收入方式获得奖金是一个充满趣味性的选择。我们建议您在抉择时考虑税负、投资机会及人类本性。（中文网欢迎读者试译本文。）                Seth Wenig/Associated Press                因您选择的获奖方式不同，您将得到15亿美元或是9.3亿美元。                摘要：假设读者您是美国强力球彩票15亿美元巨奖得主，那么恭喜您，您现在需要作出一些重要的选择。其中最重要的就是选择是一次性兑付巨奖，还是分成三十年以上获得每年支付的年金。但在选择之前，我们建议您考虑税负、投资机会及人类本性。So l...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160118/c18db-chinabeer/" target="nyt-mirror">进口高端啤酒在华走红，啤酒巨头瞄准新商机</a>
 </h2>
 <p>随着中产阶级规模扩大，年轻富裕的中国人开始青睐品质更高的进口精酿啤酒。啤酒厂商从低迷的欧美市场转向中国，押注高端产品，以品牌起源和生活方式为卖点吸引顾客。                Sim Chi Yin for The New York Times                京A啤酒酿造作坊将美国风格的啤酒与本地风味结合起来，提供工人淡色啤酒和空气大爆表双IPA啤酒。                                    Sim Chi Yin for The New York Times                    京A啤酒酿造作坊的一个周五之夜。中国消费...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160116/cc16taiwan/" target="nyt-mirror">台湾历史性投票，蔡英文大幅领先</a>
 </h2>
 <p>数百万台湾选民周六涌向投票站，选举下一任台湾领导人。民进党候选人蔡英文被很多人预测会当选。国民党谋求拉近与大陆关系的政策让很多选民不满。                Damir Sagolj/Reuters                周六，被广泛认为将成为台湾第一位女总统的蔡英文，抵达投票站投出自己的选票。                                    Wally Santana/Associated Press                    周五，台湾民进党总统候选人蔡英文                    数百万台湾选民周六涌向投票站，选举下一任台...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160115/c15grindr/" target="nyt-mirror">美国同志社交应用Grindr找到中国伙伴</a>
-</h2>
-<p>主做游戏开发的北京昆仑成了Grindr的大股东。这笔交易让这家中国公司有机会扩展到核心业务之外的领域和海外市场。Grindr宣称有200万每日活跃用户。                Grindr                Grindr是一款针对男同性恋者的约会和社交应用，每天有200万活跃用户。Grindr试过取悦其他群体，但这些努力大多虎头蛇尾。                受男同性恋欢迎的约会和社交应用Grindr给自己找到了一段姻缘。该公司周一宣布，已将大部分股份出售给中国游戏公司北京昆仑万维科技股份有限公司。作为创业公司，Grindr已成立六年，此次交易对其估值为1.55亿美元...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
