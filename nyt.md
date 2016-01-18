@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/people/20160118/t18bowie/" target="nyt-mirror">隐身的纽约客，大卫·鲍伊</a>
+</h2>
+<p>人们常常会忘记，69岁的大卫·鲍伊一直是个纽约客。几乎没有人在街头见过他。为什么一个大牌明星能够大摇大摆地穿行入市而依然避人眼目？为什么没有人能认出他来？                    Masayoshi Sukita, via Morrison Hotel Gallery                    1989年的大卫·鲍伊。他在纽约市居住了20余年。                                        Art Zelin/Getty Images                    大卫·鲍伊在纽约上东城卡莱尔饭店外，时间大约是1980年。   ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160118/c18shenzhen/" target="nyt-mirror">深圳滑坡再曝监管漏洞：安全预警屡遭无视</a>
 </h2>
 <p>负责监察工程的公司曾多次警告，渣土场存在各种风险，相关部门也曾承诺采取措施处理隐患，却不了了之。调查还显示项目的很多做法涉及文件篡改和身份作假。                China Stringer Network/Reuters                12月21日，消防员在中国深圳被摧毁建筑的废墟中搜寻幸存者。                                    China Stringer Network/Reuters                    上个月，在中国深圳开展搜救任务期间，救援人员在倒塌建筑的废墟中睡觉休息。              ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160117/c17taiwan/" target="nyt-mirror">蔡英文当选台湾总统，称将维持两岸和平现状</a>
 </h2>
 <p>蔡英文在选举中获胜，成为台湾历史上第一位女总统。在胜选讲话中，她提到与大陆维持和平现状，但也强调，台湾的"国家认同和国际空间必须得到尊重"。                Wally Santana/Associated Press                周六，民进党总统候选人蔡英文成为台湾历史上第一位女性领导人。                                    Damir Sagolj/Reuters                    蔡英文于周六抵达投票站投出自己的选票。                    台湾台北—— 蔡英文周六当选台湾总统，成为赢得...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160117/c17iran/" target="nyt-mirror">伊朗履行核协议，欧美解除对伊制裁</a>
-</h2>
-<p>伊朗拆除了大量核设施，完成了执行核协议的全部步骤，符合西方解除制裁的条件。包括《华盛顿邮报》记者在内的4名美国人获释。美伊对立关系或走向终结。                Christian Bruna/European Pressphoto Agency                从左开始依次为在维也纳参加会议的伊朗外长穆罕默德·贾瓦德·扎里夫、国际原子能机构总干事天野之弥、欧盟对外事务及安全政策高级代表费德丽卡·莫盖里尼。                                    Joe Klamar/Agence France-Presse — Getty Images...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
