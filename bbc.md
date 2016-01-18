@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_oxfam_wealth_gap" target="bbc-mirror">乐施会：全球最富1%人口财富抵其余99%</a>
+</h2>
+<p>这份报告的作者指责借用关系让富人更富的说客，以及使用避税天堂逃税的富人；但批评者说这份报告的数据“充满误导”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160118_vd_ice_chess" target="bbc-mirror">视频：看着浑身发冷！牛人泡冰桶下象棋</a>
 </h2>
 <p>仅穿游泳裤在齐腰深的冰块中坚持一个小时，被冻得瑟瑟发抖的同时坚持下象棋，这名男子就是绰号“黄山北极熊”的崔德益。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_taiwan_election_chen_wei_ting" target="bbc-mirror">台湾学运领袖陈为廷称将退出所属政党</a>
 </h2>
 <p>台湾太阳花学运领袖之一的陈为廷，周一凌晨在Facebook上宣布，要退出所属的政党“时代力量”，拟服兵役后出国深造。</p>
-<p>
-	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_taiwan_election_us" target="bbc-mirror">美国“特使”伯恩斯赴台会晤蔡英文</a>
-</h2>
-<p>美国前副国务卿比尔·伯恩斯到台北台湾总统当选人蔡英文会面，他被认为是奥巴马政府派遣送的特使。</p>
 <p>
 	<small> ============== 7小时前</small>
 </p>

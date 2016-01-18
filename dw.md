@@ -69,7 +69,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HfW0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：桂民海案，毒树结出正义果？</a>
 </h2>
@@ -231,7 +231,7 @@
 <p>
 《联合早报》周一相关文章指出，这62人当中，近一半人来自美国，17人来自欧洲，其他人来自中国、巴西、墨西哥、日本和沙特阿拉伯。</p></p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HfGf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：中东有风险，但是可控</a>
 </h2>
@@ -369,7 +369,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hf9e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《环球时报》喊话蔡英文：看你怎么选</a>
 </h2>
