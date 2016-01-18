@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_iran_us_reactions" target="bbc-mirror">导弹风波：伊朗谴责美对其实施新制裁</a>
+</h2>
+<p>美国就伊朗试射弹道导弹宣布对其实施新制裁之后，德黑兰表示谴责，并声表示美国新制裁“没有法律和道义上的合法性”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160118_aiib_governance_projects" target="bbc-mirror">金立群履新 承诺亚投行“创新最佳国际准则”</a>
 </h2>
 <p>亚投行于1月16日正式开业，金立群任首任行长。截至去年4月15日，亚投行的意向创始成员国已经达到57个。</p>
@@ -53,11 +59,17 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160118_press_review" target="bbc-mirror">英媒：台湾人选择的是蔡英文 不是独立</a>
+</h2>
+<p>英媒观察北京对台湾大选结果的反应：一面警告蔡英文不要搞台独，一面对蔡的大选全胜表现出不屑一顾。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160118_fooc_kitesurfing_haven" target="bbc-mirror">记者来鸿：新革命—领袖故居成冲浪天堂</a>
 </h2>
 <p>格瓦拉疗养、度蜜月的故地现在要被打造成度假、水上运动的天堂。“革命领袖”泉下有知，看到今日古巴的变化又会作何感想？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_taiwan_election_chen_wei_ting" target="bbc-mirror">台湾学运领袖陈为廷称将退出所属政党</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160117_pic_uk_snow" target="bbc-mirror">图片报道：英国喜迎瑞雪</a>
 </h2>
 <p>英格兰部分地区降下瑞雪，银装素裹。恰逢周末，不少家长带着孩子到公园堆雪人、打雪仗。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_iran_us_sanction_missile" target="bbc-mirror">美国因伊朗弹道导弹项目对其实施新制裁</a>
-</h2>
-<p>美国宣布，将针对伊朗弹道导弹项目对伊朗相关企业及个人实施制裁。美国说，伊朗试射导弹可以承载核弹头违反联合国禁令。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_france_braindead" target="bbc-mirror">法国药试验：脑死亡患者去世</a>
-</h2>
-<p>法国当地媒体报道说，在该国一家私营实验室临床实验事故中脑死亡的患者已经去世。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
