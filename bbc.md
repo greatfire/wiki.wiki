@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_ana_taiwan_election_latin_america" target="bbc-mirror">分析：台湾“变天”牵动两岸拉丁美洲外交态势</a>
+</h2>
+<p>拉丁美洲是台湾拥有邦交国最多的地区，蔡英文当选是否能扩大台湾的国际存在？而北京又是否会开门迎进众多拉美新朋友，缩小台湾新政府的国际空间？</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/01/160117_tennis_match_fixing" target="bbc-mirror">世界网坛多项赛事存在打假球现象</a>
 </h2>
 <p>BBC和BuzzFeed新闻了解到，有证据显示世界网坛的多项大赛中存在打假球现象，其中包括温布尔登网球公开赛。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_taiwan_election_press_hongkong" target="bbc-mirror">港媒乘蔡英文胜出台湾大选看香港遭遇</a>
 </h2>
 <p>香港与澳门各大报章重点报道民进党蔡英文赢得台湾大选的消息，其中亲民主派报章借机检视香港自身状况。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_taiwan_election_press_china" target="bbc-mirror">台湾大选：中国大陆媒体有限度报导</a>
-</h2>
-<p>台湾大选结束前后，中国大陆主流媒体在报导相关消息时均显得谨慎而有限制，一份官方背景报纸则在“总统”二字上加了引号。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
