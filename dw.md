@@ -153,7 +153,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hf9e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《环球时报》喊话蔡英文：看你怎么选</a>
 </h2>

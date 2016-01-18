@@ -51,7 +51,7 @@
 </h2>
 <p>美国前副国务卿比尔·伯恩斯到台北台湾总统当选人蔡英文会面，他被认为是奥巴马政府派遣送的特使。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_tennis_australian_open_ads" target="bbc-mirror">澳大利亚网球公开赛首日现博彩广告被批</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>中共人民日报社旗下媒体分析蔡英文当选后所面对的政经难题，并指中国应巩固“内部凝聚力”以处理对台工作。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_ana_taiwan_election_latin_america" target="bbc-mirror">分析：台湾“变天”牵动两岸拉丁美洲外交态势</a>
 </h2>
