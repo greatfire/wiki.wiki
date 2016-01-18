@@ -39,7 +39,7 @@
 </h2>
 <p>法国当地媒体报道说，在该国一家私营实验室临床实验事故中脑死亡的患者已经去世。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_hongkong_bookstore_gui" target="bbc-mirror">中国官媒称香港失踪书店老板“回国自首”</a>
 </h2>
