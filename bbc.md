@@ -33,7 +33,7 @@
 </h2>
 <p>美国宣布，将针对伊朗弹道导弹项目对伊朗相关企业及个人实施制裁。美国说，伊朗试射导弹可以承载核弹头违反联合国禁令。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_france_braindead" target="bbc-mirror">法国药试验：脑死亡患者去世</a>
 </h2>
