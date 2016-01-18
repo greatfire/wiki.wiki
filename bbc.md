@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160118_vid_tw_election_hk" target="bbc-mirror">视频：香港大学观选团台湾选举“心得分享”</a>
+</h2>
+<p>香港大学学生组“观选团”来台湾体验总统选举，离台前在机场分享她们的“观选心得”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_iran_us_reactions" target="bbc-mirror">导弹风波：伊朗谴责美对其实施新制裁</a>
 </h2>
 <p>美国就伊朗试射弹道导弹宣布对其实施新制裁之后，德黑兰表示谴责，并声表示美国新制裁“没有法律和道义上的合法性”。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>英媒观察北京对台湾大选结果的反应：一面警告蔡英文不要搞台独，一面对蔡的大选全胜表现出不屑一顾。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160118_fooc_kitesurfing_haven" target="bbc-mirror">记者来鸿：新革命—领袖故居成冲浪天堂</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_syria_is_killing_conflict" target="bbc-mirror">IS在叙利亚“杀戮绑架”各方说辞不一</a>
 </h2>
 <p>“伊斯兰国”（IS）武装分子在代尔祖尔发动攻击行动后，关于IS是否在那里大肆杀戮、绑架平民传出不同报道。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_pope" target="bbc-mirror">教皇做弥撒呼吁移民不要放弃希望</a>
-</h2>
-<p>罗马天主教皇方济各在梵蒂冈的圣彼得广场向数千名移民做特别弥撒，并称这些移民肩负着“历史、文化和重要的价值观”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
