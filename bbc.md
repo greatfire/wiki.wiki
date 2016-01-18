@@ -63,7 +63,7 @@
 </h2>
 <p>仅穿游泳裤在齐腰深的冰块中坚持一个小时，被冻得瑟瑟发抖的同时坚持下象棋，这名男子就是绰号“黄山北极熊”的崔德益。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160118_cameron_muslim" target="bbc-mirror">英首相促穆斯林女性学英语抵抗极端主义</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>1月16日，台湾完成了一次奇异的国家认同的公民投票，得票结论非常悬殊，台湾国认同大获全胜。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160118_vd_iran_explainer" target="bbc-mirror">60秒视频：对伊朗解除制裁意味着什么？</a>
 </h2>
