@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160118_coc_ana_tw-2016_election" target="bbc-mirror">大家谈中国：从拉美看台湾2016大选</a>
+</h2>
+<p>2016年1月16日台湾民进党主席蔡英文赢得大选。综观近年来台湾民主发展的趋势，似乎更像拉丁美洲的“民主伙伴”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_skorea_zhouziyu_crisis" target="bbc-mirror">周子瑜道歉风波：韩团体将诉诸国家人权委员会</a>
+</h2>
+<p>韩国TWICE台籍成员周子瑜，因在电视节目中挥舞青天白日旗，遭中方抵制后，公开承认自己是“中国人”的道歉影片，在台韩两地引起争议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160118_fooc_kitesurfing_haven" target="bbc-mirror">记者来鸿：新革命—领袖故居成冲浪天堂</a>
 </h2>
 <p>格瓦拉疗养、度蜜月的故地现在要被打造成度假、水上运动的天堂。“革命领袖”泉下有知，看到今日古巴的变化又会作何感想？</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_taiwan_election_review" target="bbc-mirror">台湾大选：香港“雨伞运动”领袖与中国学生观选团</a>
 </h2>
 <p>周日（1月17日）香港“雨伞运动”学生领袖黄之锋等人在台北发表观选心得。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/01/160117_viewpoint_taiwan_chou_tzu_yu" target="bbc-mirror">读者来稿：该道歉的不是周子瑜</a>
-</h2>
-<p>网友来论：该道歉的不是16岁的周子瑜，而是让新千年成长起来的周子瑜这一代——身份错乱的两岸政治人物。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_who_air_pollution" target="bbc-mirror">世卫表示城市空气污染严重威胁公众健康</a>
-</h2>
-<p>世界卫生组织公共卫生负责人内拉在这个组织即将发表一份有关空气污染危害的报告前夕表示，世界城市空气污染目前已经达到了有毒的水平。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

@@ -17,6 +17,69 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HfGf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：中东有风险，但是可控</a>
+</h2>
+<p>
+<p>
+<b>德国之声：叙利亚冲突爆发后，我们看到中国在该地区越发积极起来。中国国家主席习近平周二出访沙特、伊朗和埃及。这是否意味着中国外交策略的转变，变得更为积极地参与中东事务？</b></p>
+<p>
+李国富：中国事实上一直在积极参与中东事务，尤其在新领导上台后，中国一直采取积极进取的中东政策。这并不是从叙利亚冲突才开始，比如，中国积极推动了有关伊朗核问题的谈判。但可以肯定的是，习近平主席对中东3国的访问，一定会推动和拉近中国同中东地区、特别是阿拉伯国家的关系，会将双方的合作关系推上一个新的历史高度。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B7%AF%E9%80%8F%E7%A4%BE%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%89%AE%E6%BC%94%E4%B8%AD%E4%B8%9C%E5%8D%8F%E8%B0%83%E5%91%98/a-18982594" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">路透社：习近平扮演中东“协调员”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家主席习近平下周将不同寻常地出访沙特阿拉伯和伊朗。外界认为，北京方面有可能在目前沙特和伊朗之间的矛盾冲突中扮演“真诚的协调员”的角色。 (15.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B2%99%E7%89%B9%E8%A6%81%E4%BC%8A%E6%9C%97%E5%B0%91%E7%AE%A1%E9%97%B2%E4%BA%8B-%E5%BE%B7%E5%9B%BD%E5%86%9B%E5%94%AE%E5%BC%95%E4%BA%89%E8%AE%AE/a-18958941" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">沙特要伊朗“少管闲事” 德国军售引争议</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>沙特驻联合国大使表示，伊朗必须停止“干涉”别国内政，利雅得政府才会恢复与德黑兰的外交关系。与此同时，德国舆论有关是否应该重新考虑与沙特关系的讨论也再次热烈起来。 (05.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B2%99%E7%89%B9%E4%BC%8A%E6%9C%97%E7%9B%B8%E4%BA%89-%E7%9F%B3%E6%B2%B9%E4%BB%B7%E6%A0%BC%E4%B8%8A%E6%B6%A8/a-18957717" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">沙特伊朗相争 石油价格上涨</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>因为一名什叶派神职人员被处死，利雅得和德黑兰之间爆发外交冲突，并导致石油价格出现反弹。但专家认为，有鉴于全球供过于求的现状，石油价格仍将维持在低位。 (04.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b><b>德国之声：</b>中国在中东地区有哪些重大利益？</b></p>
+<p>
+李国富：为实现中国梦，实现中华民族的复兴，中国需要平和稳定的周边和国际环境。中东地区非常重要，中东地区的不稳定将会影响世界和平，波及到中国。中国在中东地区的利益非常广泛，包括安全、能源以及发展等许多方面。</p>
+<p>
+<b><b>德国之声：</b>包括美国在内的其他强国也在中东地区发挥着重要影响。与它们相比，比如美国，中国的表现有所不同吗？</b></p>
+<p>
+李国富：中国奉行和平共处5项原则。中国不会干涉其他国家内政，并倡导两国间的关系建立在联合国宪章和国际法准则基础上。这一点同美国的外交政策有着很大区别。还有一个区别是，中国同其他国家发展关系建立在互利共赢的基础上。最后一点，中国参加中东事务，不会将自己的意愿强加给对方，而是本着共同协商以期找到解决途径的原则。最终要看问题的解决是否符合当地国家人民的根本长远利益。</p>
+<p>
+<b><b>德国之声：</b>中国担心西北部新疆等地区出现宗教极端化现象。而习近平即将访问的中东</b><b>3</b><b>国都是穆斯林国家，那么这次访问会在这个问题上会产生怎样的影响？</b></p>
+<p>
+李国富：毫无疑问，中国在中东有其安全利益的考虑。全世界都在进行反恐、反对极端势力。这一背景下，中国同中东地区国家的合作也包括打击极端势力以及加强反恐的合作。这一合作会巩固中国周边环境的稳定，这一点得到实现的话，中国的安全形势也会得到改善。</p>
+<p>
+<b><b>德国之声：</b>中东地区战火不断。中国与该地区的合作会有怎样的风险？</b></p>
+<p>
+李国富：习近平出访中东3国也会推动"一带一路"计划，将自身的发展同当地对接。我们认为，共赢发展有利于当地国家和人民，应该得到当地人民的支持。当然，对中国在当地的公司而言，存在着一些风险，但在如今的世界上，找不到一个完全没有风险的地区。风险当然会有，但如果加强防范，风险应该在可控范围内。</p>
+<p>
+<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
+
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HfE5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">基社盟给默克尔下“最后通牒”</a>
 </h2>
 <p>
@@ -714,37 +777,6 @@ rechts
 在点票期间，国民党发言人杨伟中宣布辞职。他在脸书上写道他已请辞国民党发言人等职务"明天过后，我们继续为自由平等幸福的台湾而努力。"</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HeXs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">跟踪报道：台湾大选投票结束  蔡英文暂时领跑</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）台湾大选当地时间本周六早上开始投票。根据多家媒体报道，台湾现任总统马英九以及三名总统候选人都已投票。《明报》指出，4年前台湾大选投票率为74%，外界估计本次选举热度可能略有下降，投票率会在70%左右。本次选举将会选出台湾下届总统以及新一届国会。</p>
-<p>
-德新社消息，超过1.5万个投票站对台湾1870万选民开放。投票现在已经结束，预料初步结果于当天晚间20点公布。</p>
-<p>
-因为蔡英文在民调中的支持率一直大幅度领先竞争对手，这位总统候选人可能成为台湾第一名女总统。《联合早报》周六报道称，这位民进党人士当地时间早上到投票站投票。她之后接受媒体采访时就
-<a href="http://dw.com/zh/%E5%91%A8%E5%AD%90%E7%91%9C%E8%A2%AB%E6%8C%87%E5%8F%B0%E7%8B%AC%E9%81%AD%E5%B0%81%E6%9D%80-%E5%8F%B0%E6%B9%BE%E4%B8%A4%E5%85%9A%E8%A1%A8%E5%A3%B0%E6%8F%B4/a-18982545">周子瑜事件</a>
-做出表态，认为周子瑜拿国旗遭打压事件"伤害台湾人民的感情"，此刻台湾人民更需要团结。被问到投票心情时，蔡英文说对选举结果有信心也有期待。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18983772/18983691" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18983691_401,00.jpg" alt="Taiwan Wahl - Tsai Ing-wen " title="投票当天蔡英文接受媒体采访"></a>
-<p>投票当天蔡英文接受媒体采访</p>
-</div> <p>
-另外两名总统候选人朱立伦和宋楚瑜也在投票后也接受了媒体采访，他们都就周子瑜事件做出回应，朱立伦对周子瑜所在的韩国经理人公司发出谴责。宋楚瑜称，如果他执政，不会容许这样的事情发生。</p>
-<p>
-台湾《苹果日报》报道，台湾总统马英九投票后也对周子瑜事件发表看法，他认为，周子瑜沒有必要道歉 ，她没有错误却被迫道歉，这件事情是不能接受的。</p>
-<p>
-这次大选也受到国际社会的关注，《自由时报》援引台湾外交部统计，日本和美国分别派出162人和55人的媒体大团赴台报道。《新城电台》周六报道称，美国国务卿克里以及美国副国务卿布林肯（Antony Blinken）会在台湾大选后分别访问北京。根据美国国务院公布的行程，布林肯会与国台办主任张志军会面。</p>
-<p>
-<b><i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></b></p>
 
 </p>
 <p>
