@@ -32,13 +32,13 @@
 </h2>
 <p>1月初，朝鲜再次进行核试验，并对外宣称成功引爆了氢弹。事后，联合国很快对朝鲜发出了新的谴责。平壤发展核武器的计划仍在继续。                Heng                                朝鲜1月初进行的核试验立即招致了联合国安理会的又一次谴责。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160118/c18china/" target="nyt-mirror">中国首次承认令计划之弟现居美国</a>
 </h2>
 <p>中国官方在周五记者会上首次公开承认，令计划的弟弟令完成现在住在美国。据悉令完成获取了中共核心机密，如申请美国庇护，将成为破坏性极大的叛逃者。                Max Whittaker for The New York Times                2013年，令完成和妻子在加利福尼亚州卢米斯从一位职业篮球运动员手中购买了一处7800平方英尺的住宅。                                    Lintao Zhang/Getty Images                    令完成的兄长令计划曾是中国高官。              ...</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160117/c18tsai/" target="nyt-mirror">蔡英文的双重挑战：经济复苏和两岸关系</a>
 </h2>
