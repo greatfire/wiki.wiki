@@ -21,7 +21,7 @@
 </h2>
 <p>仅穿游泳裤在齐腰深的冰块中坚持一个小时，被冻得瑟瑟发抖的同时坚持下象棋，这名男子就是绰号“黄山北极熊”的崔德益。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_germany_africa_refugee" target="bbc-mirror">德要求北非国家接回移民 否则停止援助</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>行政院长毛治国于18日进行内阁总辞，并请假等待交接，希望能由新的多数党组阁。但蔡英文的回应是？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_china_living_buddha" target="bbc-mirror">中国推活佛查询系统“辨活佛真假”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>亚投行于1月16日正式开业，金立群任首任行长。截至去年4月15日，亚投行的意向创始成员国已经达到57个。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_cr_tw-election_92-consensus" target="bbc-mirror">点评中国：台湾大选-九二共识引起的反弹</a>
 </h2>
