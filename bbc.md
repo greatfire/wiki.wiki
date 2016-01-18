@@ -99,7 +99,7 @@
 </h2>
 <p>1月16日，台湾完成了一次奇异的国家认同的公民投票，得票结论非常悬殊，台湾国认同大获全胜。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160118_vd_iran_explainer" target="bbc-mirror">60秒视频：对伊朗解除制裁意味着什么？</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>2016年1月16日台湾民进党主席蔡英文赢得大选。综观近年来台湾民主发展的趋势，似乎更像拉丁美洲的“民主伙伴”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_skorea_zhouziyu_crisis" target="bbc-mirror">周子瑜道歉风波：韩团体将诉诸国家人权委员会</a>
 </h2>
