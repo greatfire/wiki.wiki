@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160118_fooc_kitesurfing_haven" target="bbc-mirror">记者来鸿：新革命—领袖故居成冲浪天堂</a>
+</h2>
+<p>格瓦拉疗养、度蜜月的故地现在要被打造成度假、水上运动的天堂。“革命领袖”泉下有知，看到今日古巴的变化又会作何感想？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_taiwan_election_chen_wei_ting" target="bbc-mirror">台湾学运领袖陈为廷称将退出所属政党</a>
 </h2>
 <p>台湾太阳花学运领袖之一的陈为廷，周一凌晨在Facebook上宣布，要退出所属的政党“时代力量”，拟服兵役后出国深造。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_taiwan_election_us" target="bbc-mirror">美国“特使”伯恩斯赴台会晤蔡英文</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_who_air_pollution" target="bbc-mirror">世卫表示城市空气污染严重威胁公众健康</a>
 </h2>
 <p>世界卫生组织公共卫生负责人内拉在这个组织即将发表一份有关空气污染危害的报告前夕表示，世界城市空气污染目前已经达到了有毒的水平。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_gulf_stock_market" target="bbc-mirror">伊朗解除制裁 海湾产油国股市大跌</a>
-</h2>
-<p>伊朗制裁解除后宣布将增加每天的产油量，海湾多个产油国股价周日（1月17日）大幅度下跌。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
