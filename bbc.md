@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_world_morocco_arrest" target="bbc-mirror">巴黎袭击嫌疑人摩洛哥被抓</a>
+</h2>
+<p>摩洛哥官方表示，他们抓捕的一名摩洛哥裔的比利时人与发动巴西袭击事件的伊斯兰枪手和自杀爆炸者之间有直接联系。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_libo_hk" target="bbc-mirror">港警方发声明接到“李波在内地”的信函</a>
 </h2>
 <p>铜锣湾书店人员失踪事件继续发酵，香港警方发表中英文声明，称收到广东省公安厅发来的关于一名失踪人员李波的信函。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160118_coc_ana_tw-2016_election" target="bbc-mirror">大家谈中国：从拉美看台湾2016大选</a>
 </h2>
 <p>2016年1月16日台湾民进党主席蔡英文赢得大选。综观近年来台湾民主发展的趋势，似乎更像拉丁美洲的“民主伙伴”。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_skorea_zhouziyu_crisis" target="bbc-mirror">周子瑜道歉风波：韩团体将诉诸国家人权委员会</a>
-</h2>
-<p>韩国TWICE台籍成员周子瑜，因在电视节目中挥舞青天白日旗，遭中方抵制后，公开承认自己是“中国人”的道歉影片，在台韩两地引起争议。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
