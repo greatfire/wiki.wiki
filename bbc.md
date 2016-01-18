@@ -39,7 +39,7 @@
 </h2>
 <p>在最新的网球比赛假球指控之后，澳大利亚公开赛与博彩公司威廉希尔合作的赞助广告在开赛首日备受批评。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：瑞典寻求中国澄清桂明海下落</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>“伊斯兰国”（IS）武装分子在代尔祖尔发动攻击行动后，关于IS是否在那里大肆杀戮、绑架平民传出不同报道。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_pope" target="bbc-mirror">教皇做弥撒呼吁移民不要放弃希望</a>
 </h2>
