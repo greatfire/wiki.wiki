@@ -44,7 +44,7 @@
 </h2>
 <p>中国官方在周五记者会上首次公开承认，令计划的弟弟令完成现在住在美国。据悉令完成获取了中共核心机密，如申请美国庇护，将成为破坏性极大的叛逃者。                Max Whittaker for The New York Times                2013年，令完成和妻子在加利福尼亚州卢米斯从一位职业篮球运动员手中购买了一处7800平方英尺的住宅。                                    Lintao Zhang/Getty Images                    令完成的兄长令计划曾是中国高官。              ...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160118/c18chinank/" target="nyt-mirror">核试验挑战双边关系，中国仍不愿真正遏制朝鲜</a>
 </h2>
@@ -122,7 +122,7 @@
 </h2>
 <p>蔡英文在选举中获胜，成为台湾历史上第一位女总统。在胜选讲话中，她提到与大陆维持和平现状，但也强调，台湾的"国家认同和国际空间必须得到尊重"。                Wally Santana/Associated Press                周六，民进党总统候选人蔡英文成为台湾历史上第一位女性领导人。                                    Damir Sagolj/Reuters                    蔡英文于周六抵达投票站投出自己的选票。                    台湾台北—— 蔡英文周六当选台湾总统，成为赢得...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160117/c17taiwansinger/" target="nyt-mirror">台湾艺人周子瑜为国旗事件道歉，岛内强烈反弹</a>
 </h2>
