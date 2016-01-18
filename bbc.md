@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_taiwan_election_chen_wei_ting" target="bbc-mirror">台湾学运领袖陈为廷称将退出所属政党</a>
+</h2>
+<p>台湾太阳花学运领袖之一的陈为廷，周一凌晨在Facebook上宣布，要退出所属的政党“时代力量”，拟服兵役后出国深造。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_taiwan_election_us" target="bbc-mirror">美国“特使”伯恩斯赴台会晤蔡英文</a>
 </h2>
 <p>美国前副国务卿比尔·伯恩斯到台北台湾总统当选人蔡英文会面，他被认为是奥巴马政府派遣送的特使。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_gulf_stock_market" target="bbc-mirror">伊朗解除制裁 海湾产油国股市大跌</a>
 </h2>
 <p>伊朗制裁解除后宣布将增加每天的产油量，海湾多个产油国股价周日（1月17日）大幅度下跌。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160117_vid_taiwan_election_beijing_after_vote" target="bbc-mirror">视频：北京市民回应蔡英文当选台湾总统</a>
-</h2>
-<p>主张台湾独立的民进党主席蔡英文当选台湾历来首位女总统，BBC驻北京采访队了解中国民众的看法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
