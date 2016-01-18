@@ -21,7 +21,7 @@
 </h2>
 <p>BBC和BuzzFeed新闻了解到，有证据显示世界网坛的多项大赛中存在打假球现象，其中包括温布尔登网球公开赛。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_syria_is_killing_conflict" target="bbc-mirror">IS在叙利亚“杀戮绑架”各方说辞不一</a>
 </h2>
