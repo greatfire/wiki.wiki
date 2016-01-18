@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_philippines_south_sea" target="bbc-mirror">菲律宾将在南海中业岛建立飞行跟踪系统</a>
+</h2>
+<p>菲律宾民用航空局副局长乔亚说，在这一地区没有雷达的情况下，这个以卫星为基础的系统将帮助跟踪民航飞机的飞行，保障安全。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_iran_us_reactions" target="bbc-mirror">导弹风波：伊朗谴责美对其实施新制裁</a>
 </h2>
 <p>美国就伊朗试射弹道导弹宣布对其实施新制裁之后，德黑兰表示谴责，并声表示美国新制裁“没有法律和道义上的合法性”。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>英媒观察北京对台湾大选结果的反应：一面警告蔡英文不要搞台独，一面对蔡的大选全胜表现出不屑一顾。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160118_fooc_kitesurfing_haven" target="bbc-mirror">记者来鸿：新革命—领袖故居成冲浪天堂</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_pope" target="bbc-mirror">教皇做弥撒呼吁移民不要放弃希望</a>
 </h2>
 <p>罗马天主教皇方济各在梵蒂冈的圣彼得广场向数千名移民做特别弥撒，并称这些移民肩负着“历史、文化和重要的价值观”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160117_pic_uk_snow" target="bbc-mirror">图片报道：英国喜迎瑞雪</a>
-</h2>
-<p>英格兰部分地区降下瑞雪，银装素裹。恰逢周末，不少家长带着孩子到公园堆雪人、打雪仗。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
