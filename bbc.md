@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_germany_africa_refugee" target="bbc-mirror">德要求北非国家接回移民 否则停止援助</a>
+</h2>
+<p>德国副总理加布里尔说，德国愿意向阿尔及利亚和摩洛哥提供发展援助，但是这两个国家的政府需要接回没有理由在德国避难的自己的国民。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_tw_maozhiguo_cabinet_resign" target="bbc-mirror">台大选：毛内阁总辞  蔡尚未同意多数党组阁</a>
 </h2>
 <p>行政院长毛治国于18日进行内阁总辞，并请假等待交接，希望能由新的多数党组阁。但蔡英文的回应是？</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>格瓦拉疗养、度蜜月的故地现在要被打造成度假、水上运动的天堂。“革命领袖”泉下有知，看到今日古巴的变化又会作何感想？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_taiwan_election_chen_wei_ting" target="bbc-mirror">台湾学运领袖陈为廷称将退出所属政党</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中共人民日报社旗下媒体分析蔡英文当选后所面对的政经难题，并指中国应巩固“内部凝聚力”以处理对台工作。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_ana_taiwan_election_latin_america" target="bbc-mirror">分析：台湾“变天”牵动两岸拉丁美洲外交态势</a>
-</h2>
-<p>拉丁美洲是台湾拥有邦交国最多的地区，蔡英文当选是否能扩大台湾的国际存在？而北京又是否会开门迎进众多拉美新朋友，缩小台湾新政府的国际空间？</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
