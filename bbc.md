@@ -51,7 +51,7 @@
 </h2>
 <p>国民党总统候选人朱立伦于1月16日晚间发表落选感言时，宣布请辞国民党主席一职。国民党于今日（1月18日）下午举行临时中常会进行讨论。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_oxfam_wealth_gap" target="bbc-mirror">乐施会：全球最富1%人口财富抵其余99%</a>
 </h2>
@@ -105,13 +105,13 @@
 </h2>
 <p>菲律宾民用航空局副局长乔亚说，在这一地区没有雷达的情况下，这个以卫星为基础的系统将帮助跟踪民航飞机的飞行，保障安全。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160118_vid_tw_election_hk" target="bbc-mirror">视频：香港大学观选团台湾选举“心得分享”</a>
 </h2>
 <p>香港大学学生组“观选团”来台湾体验总统选举，离台前在机场分享她们的“观选心得”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_iran_us_reactions" target="bbc-mirror">导弹风波：伊朗谴责美对其实施新制裁</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>亚投行于1月16日正式开业，金立群任首任行长。截至去年4月15日，亚投行的意向创始成员国已经达到57个。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_cr_tw-election_92-consensus" target="bbc-mirror">点评中国：台湾大选-九二共识引起的反弹</a>
 </h2>
