@@ -17,17 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/01/160117_tennis_match_fixing" target="bbc-mirror">世界网坛多项赛事存在打假球现象</a>
+</h2>
+<p>BBC和BuzzFeed新闻了解到，有证据显示世界网坛的多项大赛中存在打假球现象，其中包括温布尔登网球公开赛。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_syria_is_killing_conflict" target="bbc-mirror">IS在叙利亚“杀戮绑架”各方说辞不一</a>
+</h2>
+<p>“伊斯兰国”（IS）武装分子在代尔祖尔发动攻击行动后，关于IS是否在那里大肆杀戮、绑架平民传出不同报道。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_pope" target="bbc-mirror">教皇做弥撒呼吁移民不要放弃希望</a>
 </h2>
 <p>罗马天主教皇方济各在梵蒂冈的圣彼得广场向数千名移民做特别弥撒，并称这些移民肩负着“历史、文化和重要的价值观”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160117_pic_uk_snow" target="bbc-mirror">图片报道：英国喜迎瑞雪</a>
 </h2>
 <p>英格兰部分地区降下瑞雪，银装素裹。恰逢周末，不少家长带着孩子到公园堆雪人、打雪仗。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160117_iran_us_sanction_missile" target="bbc-mirror">美国因伊朗弹道导弹项目对其实施新制裁</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_taiwan_election_press_china" target="bbc-mirror">台湾大选：中国大陆媒体有限度报导</a>
 </h2>
 <p>台湾大选结束前后，中国大陆主流媒体在报导相关消息时均显得谨慎而有限制，一份官方背景报纸则在“总统”二字上加了引号。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160117_taiwan_election_press" target="bbc-mirror">台媒：蔡英文创造历史民进党完全执政</a>
-</h2>
-<p>台湾各大报章一如所料地在头版大篇幅报道蔡英文当选总统，以及民进党取得国会压倒性多数的消息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160116_uk_london_lumiere" target="bbc-mirror">伦敦灯光节点亮夜空吸引游客</a>
-</h2>
-<p>伦敦灯光节（Lumiere London）热闹登场，市中心多个地区夜空中呈现精彩夺目的灯光秀，吸引许多游客观赏。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
