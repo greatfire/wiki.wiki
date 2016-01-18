@@ -51,7 +51,7 @@
 </h2>
 <p>仅穿游泳裤在齐腰深的冰块中坚持一个小时，被冻得瑟瑟发抖的同时坚持下象棋，这名男子就是绰号“黄山北极熊”的崔德益。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160118_cameron_muslim" target="bbc-mirror">英首相促穆斯林女性学英语抵抗极端主义</a>
 </h2>
