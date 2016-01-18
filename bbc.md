@@ -27,7 +27,7 @@
 </h2>
 <p>美国就伊朗试射弹道导弹宣布对其实施新制裁之后，德黑兰表示谴责，并声表示美国新制裁“没有法律和道义上的合法性”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160118_aiib_governance_projects" target="bbc-mirror">金立群履新 承诺亚投行“创新最佳国际准则”</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>在最新的网球比赛假球指控之后，澳大利亚公开赛与博彩公司威廉希尔合作的赞助广告在开赛首日备受批评。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：瑞典寻求中国澄清桂明海下落</a>
 </h2>
