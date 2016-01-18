@@ -110,7 +110,7 @@
 </h2>
 <p>伊朗拆除了大量核设施，完成了执行核协议的全部步骤，符合西方解除制裁的条件。包括《华盛顿邮报》记者在内的4名美国人获释。美伊对立关系或走向终结。                Christian Bruna/European Pressphoto Agency                从左开始依次为在维也纳参加会议的伊朗外长穆罕默德·贾瓦德·扎里夫、国际原子能机构总干事天野之弥、欧盟对外事务及安全政策高级代表费德丽卡·莫盖里尼。                                    Joe Klamar/Agence France-Presse — Getty Images...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160116/cc16taiwan/" target="nyt-mirror">蔡英文赢得选举，台湾首位女总统诞生</a>
 </h2>
