@@ -17,6 +17,101 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HfW8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际法学人士发表公开信呼吁释放在押律师</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）来自美国、欧洲、澳洲等地的20位知名律师及法学家周一（1月18日）在英国《卫报》发表一封公开信，呼吁中国国家主席习近平释放十几名律师以及法律工作者。这封主要由西方国家法学工作者签署的信函，表达了对中国同行自去年7月在押并无法获得法律支持的担忧。公开信写道，他们担心，在没有司法代理的情况下，中国在押律师以及司法工作者遭遇酷刑以及其他非人道待遇的风险会很高。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E5%97%A8%E5%B1%B1%E5%B7%85%E7%9A%84%E5%A7%91%E5%A8%98/a-18977552" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：“嗨，山巅的姑娘”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>年轻女性赵威以政治罪名被捕备受瞩目。时评人长平认为，中共打压人权律师，并不存在误会。 (14.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%9F%A5%E5%90%8D%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E7%8E%8B%E5%AE%87%E8%A2%AB%E6%89%B9%E6%8D%95/a-18976590" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">知名维权律师王宇被批捕</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国知名维权女律师王宇周三被当局以“涉嫌颠覆国家政权”罪名批捕。至今为止，律师“大抓捕”事件中的多数重要涉案人士已被正式逮捕。 (13.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%87%B3%E5%B0%917%E5%90%8D%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E8%A2%AB%E4%B8%AD%E5%9B%BD%E5%BD%93%E5%B1%80%E6%AD%A3%E5%BC%8F%E9%80%AE%E6%8D%95/a-18972806" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">至少7名维权律师被中国当局正式逮捕</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据被捕人家属本周二向外界透露，中国当局近日正式逮捕了6个月前被秘密抓捕的至少7名律师或实习律师。去年7月，大批律师或法律事务工作人员被带走。迄今仍有10多人受到不同形式的羁押和控制。 (12.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+中国政府因"涉嫌颠覆国家罪"逮捕了6名人权律师和司法工作者，以及因"涉嫌煽动颠覆国家罪"批捕了另外3人。还有一名律师助手因"协助毁证"也被逮捕。位于香港的中国维权律师关注组告诉美联社，另外还有多名律师处于失踪状态。</p>
+<p>
+美联社写道，这些律师使用中国自己的法律向官员追究责任，并保护老百姓的权益。但北京却认为，他们使用不恰当的手段企图批坏中国的司法制度。</p>
+<p>
+自去年7月以来，已有相继超过300名律师、司法工作者、律师事务所的员工以及活动分子被逮捕并遭到审问。他们当中的大部分虽已释放，但包括为"女权五女"进行辩护的王宇律师在内，仍有12人仍被监禁。</p>
+<p>
+据悉，这些律师代理了中国最富争议的案子，其中包括控告当地政府的访民，他们也为法轮功学员辩护以及代理政治异议人士的案子。中国国家媒体写道，这些律师串通活动分子，使用社交媒体向地方法院施压，中国公安部称他们为"重大犯罪团伙"。</p>
+<p>
+中国律师去年7月被抓的事件曾引发国际社会的强烈关注。周一在《卫报》发表的公开信显示国际社会对该事件继续关注并发声。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HfW0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：桂民海案，毒树结出正义果？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）去年10月在泰国失踪的瑞典籍出版商桂民海，突然现身中国央视（CCTV），声泪俱下地供述自己13年前酒后驾车致人死亡，在缓刑期间潜逃出中国，长期经受良心折磨，终于决定自愿回到中国自首。</p>
+<p>
+桂民海是香港出版机构巨流传媒（经营知名的铜锣湾书店）的老板，该机构出版了众多关于中共高层领导人腐败内幕的书籍。这些书籍大多被禁止在中国内地传播，因此被称为"香港禁书"。长期以来，这被认为是"一国两制 "保障下的香港出版自由。但是，随着中共对香港控制的加强，北京似乎要剥夺这种自由。从去年10月到12月，桂民海和巨流传媒其他4位股东及职员相继失踪。据传，原因是该机构计划出版的一本新书涉及习近平的婚外情。</p>
+<p>
+包括中共官方传媒在内的各路消息，已经确认这些人被关押在中国大陆。亲北京的香港立法会议员吴亮星曾经在立法委员会会议上称，有可靠消息透露这五个人一起偷渡到大陆从事非法性交易被抓。事后证明，这是该议员刻意利用公权力平台造谣，但是故事编得太烂。要把分别在不同时间、不同地点失踪的五个人编进同一个污名故事，并不容易。于是，"集体嫖娼"说被弃用，继失踪者之一李波写信给家人匪夷所思地声称"用自己的方式"偷渡回大陆配合警方调查之后，又出现桂民海"回国自首"这个离奇的故事。</p>
+<p>
+离奇故事的妙处在于，它将舆论的焦点转移到其真实性探究上。出版人桂民海和央视报道中13年前醉驾撞人的桂敏海是同一个人吗？为什么名字和年龄（相差7岁）都不一致呢？既然畏罪潜逃并一直经受良心折磨，为什么要出版书籍来折磨中共领导人呢？如果幡然醒悟决定回中国自首赎罪，为什么没有在泰国留下出境记录呢？难道想再犯一下泰国法律，给自己增添一项罪名？既然3个月前就已经自首，为什么在国际舆论千呼万唤的情况下，中国警方不仅三缄其口，而且连正常的法律告知文件也不给家属一份呢？</p>
+<p>
+毫无疑问，这些质疑都是理所当然的，而且颇有价值。但是，在这一系列案件中，我对这些故事的真伪不感兴趣。即便它们都是真的，也无法开脱中共政权非法绑架、非法关押和非法审讯人质的罪责。</p>
+<p>
+<b>"毒树之果"不足为证</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-18987500/17665334" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17665334_404,00.jpg" alt="Chinesischer Journalist Chang Ping" title="本文作者长平"></a>
+<p>本文作者长平</p>
+</div>
+<p>最荒唐的是，中国央视在报道此案时，竟然加上"独家专访"字样。众所周知，媒体标榜"独家专访"，是指在言论自由、舆论开放的环境中，媒体以自身的公信力或者记者的采访能力，获得的独家采访和发表机会。这是媒体的骄傲。央视的"独家专访"，是以公权力禁止其他媒体采访之后的舆论垄断。新闻的公信力必须放在言论自由的环境中进行竞争，像央视这种"独家专访"，则是与警方配合，经过反复录制和剪接（所以在看似连续的一段讲述中，桂民海的内衣领口换了颜色），对当事人进行污名报道。无论内容是什么，逻辑是否严密，人们都有权利选择不相信。作为同行，我必须要提醒央视这些编辑记者，这不是新闻报道，也无关专业能力，而是一种恶行。</p>
+<p>
+警方接到刑事案件，无论当事人的意愿如何，都应该按照法律程序通知家人。如果是外国人，还应该及时告知其所在国使领馆。然而，央视报道中，桂民海声明"我不希望任何个人和机构，包括瑞典方面介入或者干涉我回国的事情"。他还说， "我虽然有瑞典国籍，但是我真切地感到我还是一个中国人，我的根还是在中国"。中国号称法治国家，难道警方以为这样就可以免去法律程序？甚至可以更改国籍和相关国际法规定？一个中国公民声称"我真切地感到我是一个美国人"，中国警方就可以把他当美国人对待吗？一个凶杀案的犯罪嫌疑人说他希望立即去死，警方就可以不通知家人、不经过审判就地正法吗？</p>
+<p>
+有人说，一个人犯了罪就应该受到惩罚，舆论垄断的消息也是消息，少谈什么程序正义。这种把结果正义和程序正义分离的说法，是对程序正义的错误理解。程序正义不是在知道结果的情况下走过场，而是探究和确认结果的途径。否则，那就是"毒树之果"，在法律上不足为证。一个人超出常规自证其罪，更需要确认他没有受到刑讯逼供或者其他威胁；既然可以让他接受采访，那么警方对所有媒体都应该一视同仁。没有法律程序的抓捕和审讯，无论施行者是警方还是黑帮，都是非法绑架行为。而且，代表公权力的警方执法犯法，其恶尤甚。逼迫当事人接受采访"悔罪"，那是恶上加恶。在讨论当事人交代的情节真实与否之前，应当先谴责并惩罚这种公权力的作恶。即便此桂民海就是彼桂敏海，应该为13年前的醉驾及潜逃承担法律责任，它也不能抵消中共当局这3个月来非法绑架和非法拘押的罪行。而且，非法绑架和非法关押者没有审判当事人的资格。</p>
+<p>
+香港特首梁振英回应央视关于桂民海的报道说，内地传媒的相关报道，"可以帮助警方及港府了解案件"。这完全是一种误导。他应该做的是谴责任何形式的非法绑架和垄断报道，而且质疑这种情况下释放出来的消息的真实性，而不是正面确认这种绑架和报道的正当性和有效性。</p>
+
+<p>
+<i>长平是中国资深媒体人、时事评论作家，现居德国。</i></p>
+<p>
+<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
+
+</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HfTR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">主席肖钢辞职？证监会出面辟谣</a>
 </h2>
 <p>
@@ -653,139 +748,6 @@ rechts
 雷萨安曾是《华盛顿邮报》驻德黑兰的记者站站长，于2014年被捕关押在伊朗的伊文（Evin）监狱，被伊朗当局控告间谍等罪名。伊朗此前宣布雷萨安被判处监禁，但未说明刑期。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HemM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾大选 中国官媒集体……</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）台湾2016年总统大选结束，民进党总统候选人蔡英文在选举中胜出，将接替现任国民党总统马英九，成为台湾历史上首位女总统。大选过后，首个就此公开表态的中国政府机构为中共中央台办、国务院台办。同时，包括"新华网"在内的多家官方媒体就台湾大选集体"失声"，在大选结果公布后的数小时内，没有任何反应。</p>
-<p>
-国务院台办负责人北京时间16日晚间表示：已经"注意到台湾地区选举结果"。近８年来，两岸双方在坚持"九二共识"、反对"台独"的政治基础上，与两岸同胞携手开辟两岸关系和平发展道路，建构两岸交流合作制度框架，增进两岸同胞福祉，保持了台海和平稳定。这一良好局面得来不易，需要倍加珍惜。</p>
-<p>
-国台办负责人强调，中国对台湾的大政方针是一贯的、明确的，不因台湾地区的选举结果而改变。中国将继续坚持"九二共识"，坚决反对任何形式的"台独"分裂活动。在维护国家主权和领土完整的重大原则问题上，"意志坚如磐石，态度始终如一。"中国政府愿意与所有认同两岸同属一个中国的政党和团体加强接触交流，与两岸同胞一道，维护两岸共同政治基础，维护两岸关系和平发展和台海和平稳定。在选举结果公布前，国台办曾表明了"不介入台湾选举"的态度，称只关注两岸关系。</p>
-<p>
-<b>中国官媒的反应</b></p>
-<p>
-台湾选举过后，作为中国最重要的新闻通讯社，新华社在其官方网站上没有发表任何有关台湾大选结果的报道或评论。隶属于人民日报社的"人民网"则援引新华社的消息用一句话报道了台湾大选的结果，称"台湾地区领导人选举16日结束，得票第二的国民党候选人朱立伦于晚间７时许承认败选，这意味着得票第一的民进党候选人蔡英文当选台湾新领导人。"</p>
-<p>
-隶属中新社的"中国新闻网"在题为"习近平：亚投行成立说明一个道理 有志者事竟成"以及"李克强：续推金融监管改革 防范系统性风险"之后的第三条头版新闻中，用援引人民日报的一句话报道了台湾大选的结果。报道的整体内容是："台湾地区领导人选举投票16日下午4时结束。当晚开票，结果显示，民进党候选人蔡英文、陈建仁获胜。"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18984670/18983698" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18983698_404,00.jpg" alt="Taiwan Wahl" title="中国更愿意从历史角度看待台湾问题"></a>
-<p>中国更愿意从历史角度看待台湾问题</p>
-</div>
-<p>随后，"人民网"刊登了一篇署名为"远猷"的评论，题为"理性看待台湾'二合一'选举"。其中指出：国民党执政近8年，经济欲振乏力、民生乏善可陈。一些公共政策出台因不周延而朝令夕改，一些必要的改革又因为顾忌太多而首鼠两端。而且国民党"内斗内行、外斗外行"，内部争议不断，外部缺乏奥援，"让广大支持者为之心寒"。而民进党则"见缝插针，党同伐异，纠集各种势力，不断炮制议题，成功地给国民党执政当局贴上'无能'、'贪腐'的标签。"</p>
-<p>
-评论作者认为，此次民进党胜选的原因之一是选举规律起了作用。因为"国民党在台上已快8年，一些台湾民众已经'审美疲劳'，认为该'换人做看看'。如今"岛内青少年对国家、民族、文化认同错乱，以至于在很多年轻人的认知里，台湾是台湾，中国是中国，两岸没有关系。"而2008年以来，马英九执政当局试图"拨乱反正"，但因岛内"台独"分裂势力蓄意阻挠而原地踏步。同时"大陆崛起，台湾走衰，两岸综合实力此消彼长，让一些台湾民众产生了失落感、焦虑感和危机感……面对日益强大的大陆，少数台湾民众生怕失去政治、经济的自主权，更惧怕两岸统一。"</p>
-<p>
-<b>"共青团中央"的含沙射影</b></p>
-<p>
-官方媒体鲜有在第一时间就台湾大选结果发表评论的同时，中国各大官方机构和民众则通过社交媒体，表达了自身对台湾大选结果的态度。新浪微博上署名为"共青团中央"的大V用户发表了一张台湾岛形状的中药药材"当归"的照片，并表态称："当归是最常用的中药之一，具有补血和血，调经止痛，润燥滑肠、抗癌、抗老防老、免疫之功效。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18984670/18984731" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18984731_401,00.jpg" alt="Screenshot Weibo.com" title="新浪微博上署名为共青团中央的大V用户发表了一张台湾岛形状的中药药材当归的照片"></a>
-<p>新浪微博上署名为"共青团中央"的大V用户发表了一张台湾岛形状的中药药材"当归"的照片</p>
-</div> <p>
-有民众看清了共青团中央有关台湾"应当回归"暗喻，表示"那就吃了它！"。也有人表示："台湾是统一问题，一个官微（官方微博）扯到回归上来，等于授人以柄。"另外，"拿中药隐喻等于给自己埋雷。已经有人提到党参和太子参了。再有人跟你提三七、独活、生地、白求、将军、首乌、恶实、狼毒、黄连、雷丸、樟脑、半夏、王不留行，咋整？"</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%8F%B0%E6%B9%BE%E4%B9%9F%E5%87%BA%E4%BA%86%E4%B8%AA%E9%BB%98%E5%85%8B%E5%B0%94/a-18984480" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：台湾也出了个默克尔</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德语媒体周六将目光投向台湾大选，在聚焦新当选的首位女总统的同时，也不忘观察北京方面的反应。 (16.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%94%A1%E8%8B%B1%E6%96%87%E5%8F%91%E8%A1%A8%E8%83%9C%E9%80%89%E6%BC%94%E8%AF%B4%E5%9B%A2%E7%BB%93-%E5%A3%AE%E5%A4%A7-%E4%B8%80%E8%87%B4%E5%AF%B9%E5%A4%96/a-18984297" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">蔡英文发表胜选演说：团结 壮大 一致对外</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾2016年总统大选结束，民进党总统候选人蔡英文在选举中胜出，将接替现任国民党总统马英九，成为台湾历史上首位女总统。胜选后，蔡英文就两岸关系，台湾改革和领土争端等议题发表了演说。 (16.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%94%A1%E8%8B%B1%E6%96%87%E5%85%B6%E4%BA%BA/a-18984158" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">蔡英文其人</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>蔡英文以超过600万的高票当选台湾新总统、同时也是第一位女总统。德国之声为您简介蔡英文的出生、性格、经历以及即将面临的挑战。 (16.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E5%B9%B4%E8%BD%BB%E4%BA%BA%E5%A6%82%E4%BD%95%E7%9C%8B%E5%A4%A7%E9%80%89/a-18983323" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾年轻人如何看大选？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周六台湾举行总统大选。各政党阵营候选人已进入最后冲刺阶段。与台湾老一辈人不同，当代台湾年轻人希望与大陆的“交集”越来越少。本台记者Philipp Bilsky发自台北的报道。 (15.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>署名"陈铮同志"的新浪大V用户则评论称："今天大陆媒体集体失声，都是亚投行的新闻，没什么关注台湾'大选'的，毕竟在中国，省政府换届也不是什么大事"。用户"哆啦A梦小毛毛"表示："团中央能这样表态实属不易，广电国台办中宣反应过于迟钝和谨慎了！"用户"TK昆昆"则评论称："什么时候我们也能大选了，当归的药效才能真正体现。"</p>
-<p>
-持类似的观点在中国的社交媒体中不是少数。一位上海电影人表示："先不谈政治，我只想说：犯我中华者，虽远必诛！乱我中华者，虽女必诛！如果我是习近平，哪怕把国号改回'中华民国'，都要以毕生之馀力让两岸一统！华人民主的新纪元绝非在台湾的独立，而是通过'台独'倒逼与加速中共政府的民主政治进程。"</p>
-<p>
-在有网民抱怨新浪微博不断删贴审查的情况下，在此平台上无法看到太多支持台湾大选或蔡英文胜选的评论。台湾大选结果公布后，新浪微博实时热搜排行榜的前三名是："妹子睡前洗头没吹干"、"王思聪"和"嫂子家有钱不给买房"。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HejI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：台湾也出了个默克尔</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）《南德意志报》网页版16日发表署名文章"台湾现在也出了个默克尔（Taiwan hat jetzt auch eine Merkel）"，文章开头写道："台湾举行了选举并书写了历史。台湾产生了首位女总统。59岁的民进党主席、法学博士蔡英文将执政台湾。她主张疏远中国的政策。五月份就职时，她将成为首位女总统，以及华语世界里权力最大的女性。</p>
-<p>
-文章继续指出："北京方面没有立即作出反应。中国在心怀不信地观察蔡英文及其政党，因为民进党发端于台湾独立运动。蔡英文被视作温和派，她多次说明不想挑衅北京。但是，中国和新总统领导下的台湾之间并不排除紧张关系。"</p>
-<p>
-<b>年轻选民扮演重要角色</b></p>
-<p>
-《南德意志报》的作者观察到，蔡英文的部分支持者因其低调稳重的作风将其称作"台湾的默克尔"，文章继续写道："蔡英文不是亚洲首位女性领导人，但她是首个完全通过自身力量获得权力的女性，没有依靠有权势的父亲或丈夫。"</p>
-<p>
-"观察人士认为，年轻选民在周六的选举中扮演了重要角色，值得注意的是，作为回应，各党派纷纷列出许多来自公民运动和非政府组织的（立委）候选人。在太阳花运动中崛起的新兴政党时代力量也得以一跃进入立法院。" 文章结尾处特别提到时代力量创始党员、台湾知名重金属摇滚乐团闪灵主唱林昶佐取代国民党立委林郁方，拿下立法院席位。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18984480/18984070" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18984070_401,00.jpg" alt="Taiwan Wahl Jubel Anhänger Wahlsieg Tsai Ing-wen" title="“年轻选民在周六的选举中扮演了重要角色”"></a>
-<p>“年轻选民在周六的选举中扮演了重要角色”</p>
-</div> <p>
-<b> "</b><b>民主的奖励</b><b>"</b></p>
-<p>
-《法兰克福汇报》16日在其网页版发表署名文章"民主的奖励（Der Preis der Demokratie）"。这篇来自台湾的文章开头写道："数以千计的中国大陆游客这几天可以在台湾惊羡一场他们在家不能进行的活动：中国民主社会里的竞选。"</p>
-<p>
-"如果大陆访客和台湾人聊起政治和选举，访客会发现，每个台湾人对几大党的优劣势都有自己的看法，他们也很愿意跟访客细聊自己为什么会选择哪个党。台湾人为其民主和自由而骄傲。</p>
-<p>
-每年有数百万游客从共产党领导的大陆来到台湾，这是现任总统马英九和其所属国民党的政策结果。"</p>
-<p>
-<b>"</b><b>和中国保持稳定关系事关台湾存亡</b><b>"</b></p>
-<p>
-《法兰克福汇报》的作者在文章小标题"和中国保持稳定关系事关台湾存亡"下继续指出，蔡英文一度否认"九二共识"，甚至质疑其内容，因此，当她在大选前不久突然表示"九二共识"也是一个"选项"时，她的选民及对手国民党才更加惊讶。"在她此前已表示将维持北京和台北关系的'现状'之后，大选前的这一态度转变十分值得关注。"</p>
-<p>
-文章分析："蔡英文也清楚，两岸政策中没有意外，这事关台湾存亡。台湾的经济和中国息息相关。数十万台湾企业在大陆投资生产，数百万台湾人在那里生活。台湾出口大陆占其出口总额的40％。""事实上，相比和大陆的政治关系，台湾选民在这场选举中更关心的是同大陆的经济关系。"</p>
-<p>
-<em> [摘编自其它媒体，不代表德国之声观点]</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>

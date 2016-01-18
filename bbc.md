@@ -23,6 +23,18 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160118_cameron_muslim" target="bbc-mirror">英首相促穆斯林女性学英语抵抗极端主义</a>
+</h2>
+<p>卡梅伦说，为英国穆斯林妇女学英语准备的两千万英镑资金将帮助解决社会隔离，并帮助她们抵御极端主义的诱惑。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_skorea_press_taiwan" target="bbc-mirror">韩媒：周子瑜道歉风波冲击台海两岸关系</a>
+</h2>
+<p>台湾大选结果出炉后，韩国各大报皆用整版以上篇幅集中报道。“子瑜道歉影带风波”对选情造成的冲击与未来的两岸关系，是韩媒的关心焦点。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_germany_africa_refugee" target="bbc-mirror">德要求北非国家接回移民 否则停止援助</a>
 </h2>
 <p>德国副总理加布里尔说，德国愿意向阿尔及利亚和摩洛哥提供发展援助，但是这两个国家的政府需要接回没有理由在德国避难的自己的国民。</p>
@@ -63,7 +75,7 @@
 </h2>
 <p>美国就伊朗试射弹道导弹宣布对其实施新制裁之后，德黑兰表示谴责，并声表示美国新制裁“没有法律和道义上的合法性”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160118_aiib_governance_projects" target="bbc-mirror">金立群履新 承诺亚投行“创新最佳国际准则”</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>美国前副国务卿比尔·伯恩斯到台北台湾总统当选人蔡英文会面，他被认为是奥巴马政府派遣送的特使。</p>
 <p>
 	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_tennis_australian_open_ads" target="bbc-mirror">澳大利亚网球公开赛首日现博彩广告被批</a>
-</h2>
-<p>在最新的网球比赛假球指控之后，澳大利亚公开赛与博彩公司威廉希尔合作的赞助广告在开赛首日备受批评。</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：瑞典寻求中国澄清桂明海下落</a>
-</h2>
-<p>中国官煤播发香港铜锣湾书店负责人桂明海的“认罪”报道后，瑞典外交部称将继续寻求中方澄清。</p>
-<p>
-	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
