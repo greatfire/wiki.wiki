@@ -17,6 +17,53 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HfE5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">基社盟给默克尔下“最后通牒”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）前基社盟党主席、前巴伐利亚州州长施托伊贝尔（Edmund Stoiber）敦促联邦总理默克尔做出实际行动，应对难民危机。而且他还强调，默克尔的时间非常紧迫。"最迟到3月底，问题必须要得到解决"，施托伊贝尔在接受《南德意志报》（SZ）采访时明确指出。</p>
+<p>
+<b>着眼州议会选举</b></p>
+<p>
+施托伊贝尔还进一步阐述道，之所以这么做，是因为基社盟认为必须要把基民盟拉到自己的立场这一边来。"在必要的情况下，甚至不惜违背默克尔女士的意愿"。3月中旬，莱茵兰-普法尔茨、巴登-符滕堡和萨克森-安哈特三个联邦州要举行州议会的选举。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18986389/18982271" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18982271_404,00.jpg" alt="Österreich Flüchtlinge an der Grenze zu Deutschland" title="在奥地利边境等待进入德国的一家阿富汗难民"></a>
+<p>在奥地利边境等待进入德国的一家阿富汗难民</p>
+</div>
+<p>这位前巴伐利亚州长建议，作为"最后的手段"，德国应该彻底关闭边界。"我们必须要确保，难民问题应该作为一个全欧洲性的问题来处理。"他在采访中提出，德国应该宣布在德国边界重新恢复德国和欧洲法律的执行，即任何来自安全第三国的难民不能被允许进入德国国境。</p>
+<p>
+<b>默克尔受邀出席基社盟冬季闭门会议</b></p>
+<p>
+施托伊贝尔指责默克尔在难民问题上的"特立独行"已经给欧洲格局造成了"严重的扭曲"，并且引起了人们对于德国要独霸欧洲的恐惧。默克尔现在必须改变立场。</p>
+<p>
+基社盟在巴伐利亚州议会的党团本周一开始进行传统的冬季闭门会议。周三晚上，默克尔预计将作为嘉宾参加在温泉度假胜地克罗伊特举行的该会议，与州议员就难民潮问题进行讨论。</p>
+<p>
+在去年11月的基社盟党代会上，该党主席泽霍费尔（Horst Seehofer）将"姐妹党"之间在难民政策上的分歧公开化--而且是在默克尔在场的情况下。</p>
+<p>
+<b>巴伐利亚计划修改基本法</b></p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18986389/18964071" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18964071_404,00.jpg" alt="Wildbad Kreuth CSU Klausur Seehofer Merkel" title="默克尔将出席基社盟的冬季闭门会议"></a>
+<p>默克尔将出席基社盟的冬季闭门会议</p>
+</div>
+<p>除此之外，基社盟还有意通过修改巴伐利亚州宪法，要求移民履行遵守德国基本价值观的义务。"修宪的分量要比制定一部法律更重。仅仅是与修宪相关的讨论就会使我们的观点在社会上得到更多的关注，在公众当中对移民形成一种明确的期望值"，基社盟在巴伐利亚州议会的党团主席克罗伊策尔（Thomas Kreuzer）对《慕尼黑水星报》（Münchner Merkur）表示。如果修宪计划在州议会得不到所需的三分之二多数支持，基社盟将会启动一项公民表决。</p>
+<p>
+基社盟基本原则委员会主席布鲁默（Markus Blume）表示，这一修宪计划的核心内容包括，要求移民学习和使用德语、接受德国传统，此外还要对宽容进行明确定义。其重点内容将在本周的冬季闭门会议上进行讨论。</p>
+<p>
+<b>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</b></p>
+</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HfDc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">清华大学教学网站遭自称"IS"黑客入侵</a>
 </h2>
 <p>
@@ -43,7 +90,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hf9e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《环球时报》喊话蔡英文：看你怎么选</a>
 </h2>
@@ -699,40 +746,6 @@
 <p>
 <b><i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></b></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HeZM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布基纳法索酒店遇袭 救援行动仍未结束</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据报道，当地时间15日晚，非洲国家布基纳法索(Burkina Faso)首都瓦加杜古，数名持械的蒙面男子袭击一间多为西方游客及联合国职员入住的
-<a href="http://dw.com/zh/%E5%B8%83%E5%9F%BA%E7%BA%B3%E6%B3%95%E7%B4%A2%E9%85%92%E5%BA%97%E9%81%AD%E5%8F%97%E8%A1%80%E8%85%A5%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB/a-18983753">名为“Splendid”的豪华酒店</a>
-。<br><br>
-瓦加杜古大学医院院长桑加尔（Robert Sangare）说，15名受伤者被送到医院，其中包括一位欧洲妇女。据受伤者说，至少有20人被打死。布基纳法索通讯部长丹吉努（Remis Dandjinou）在推特上发表短消息称，在酒店附近一家咖啡馆的平台上发现了10具尸体。这是极端伊斯兰分子在布基纳法索首都制造的首次袭击事件。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18983864/18983743" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18983743_404,00.jpg" alt="Burkina Faso Anschlag auf Splendid Hotel in Ouagadougou" title="布基纳法索安全部队包围酒店解救人质"></a>
-<p>布基纳法索安全部队包围酒店解救人质</p>
-</div>
-<p><br><br>
-“基地组织”非洲分支“伊斯兰马格里布基地组织”(AQIM)和非洲“圣战”组织“穆拉比通”（Al-Mourabitoun）已经宣称对事件负责。“伊斯兰马格里布基地组织”(AQIM)在互联网上宣称，此次袭击是对“法国和无信仰的西方进行的报复”。<br><br>
-据布基纳法索通讯部长公布的消息，此间已经有33名受伤的人质获救，另有30名人质安全逃离酒店，其中包括袭击发生之际正在酒店内的布基纳法索劳动部长萨瓦多戈（Clément Sawadogo）。<br><br>
-邻国马里的恐怖袭击<br><br>
-这次袭击让人想起了在布基纳法索邻国马里发生的类似攻击。刚刚在两个月前，马里首都巴马科一家多为外国人居住的酒店遭到恐怖袭击，大约20人被打死。袭击布基纳法索酒店的2个极端伊斯兰组织也对
-<a href="http://dw.com/zh/%E4%B8%89%E5%90%8D%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E9%81%87%E5%AE%B3-%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%BC%BA%E7%83%88%E8%B0%B4%E8%B4%A3%E9%A9%AC%E9%87%8C%E8%A2%AD%E5%87%BB%E4%BA%8B%E4%BB%B6/a-18863851">巴马科的袭击事件</a>
-负有责任。<br><br>
-近年来，马里一再发生极端伊斯兰分子袭击有外国人居住的酒店事件。在布基纳法索的邻国马里，也驻扎着德国联邦国防军士兵。<br><br>
-在此之前，布基纳法索本身一直幸免于激进伊斯兰分子的袭击。此间该国军方公布消息说，在与马里接壤的边境地区发生袭击事件，造成2人丧生。大约20名武装分子袭击了警察。<br><br>
-去年11月底，布基纳法索举行了50多年来的首次自由选举。反对派政治家和前总理马克·克里斯蒂安卡波里（ Marc Christian Kaboré）赢得选举
-<a href="http://dw.com/zh/%E5%B8%83%E5%9F%BA%E7%BA%B3%E6%B3%95%E7%B4%A2%E6%80%BB%E7%BB%9F%E8%BE%9E%E8%81%8C-%E5%86%9B%E6%96%B9%E9%A2%86%E5%AF%BC%E4%BA%BA%E4%B8%8A%E5%8F%B0/a-18031760">当选为新总统</a>
-。该国是非洲最大的产棉国，并拥有丰富的金矿。然而，这个与马里、加纳和科特迪瓦比邻的内陆国家是世界上最贫穷的国家之一。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><br><br></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
