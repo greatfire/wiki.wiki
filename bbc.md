@@ -51,7 +51,7 @@
 </h2>
 <p>随着就业市场的改善，英国一流公司正在“争抢”优秀的大学毕业生。预计，2016年投资银行给毕业生的起薪会达到47000英镑。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_tw_maozhiguo_cabinet_resign" target="bbc-mirror">台大选：毛内阁总辞  蔡尚未同意多数党组阁</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>格瓦拉疗养、度蜜月的故地现在要被打造成度假、水上运动的天堂。“革命领袖”泉下有知，看到今日古巴的变化又会作何感想？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_taiwan_election_chen_wei_ting" target="bbc-mirror">台湾学运领袖陈为廷称将退出所属政党</a>
 </h2>
