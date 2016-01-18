@@ -57,7 +57,7 @@
 </h2>
 <p>台湾太阳花学运领袖之一的陈为廷，周一凌晨在Facebook上宣布，要退出所属的政党“时代力量”，拟服兵役后出国深造。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_taiwan_election_us" target="bbc-mirror">美国“特使”伯恩斯赴台会晤蔡英文</a>
 </h2>
