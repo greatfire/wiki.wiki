@@ -32,7 +32,7 @@
 </h2>
 <p>与马英九相比，新总统蔡英文更强调台湾自由民主的政体与价值观。北京如果还想仅靠经济实力和庞大的市场来处理对台湾的关系，恐怕难以取得良好的效果。                Damir Sagolj/Reuters                周六，蔡英文在台北庆祝胜选。她的政党亦获得立法院控制权。                                    Wally Santana/Associated Press                    周六，民进党总统候选人蔡英文成为台湾历史上第一位女性领导人。                    “总统好！总统好！”2016...</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160119/c19lawyer/" target="nyt-mirror">国际法律界人士致信习近平，呼吁释放人权律师</a>
 </h2>

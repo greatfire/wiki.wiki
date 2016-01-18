@@ -21,7 +21,7 @@
 </h2>
 <p>中国证监会发表声明称，路透社发布的肖钢请辞的消息与事实不符。证监会已与路透社联系，要求其更正。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_world_hollande_emergency" target="bbc-mirror">奥朗德宣布法国进入经济紧急状态</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>摩洛哥官方表示，他们抓捕的一名摩洛哥裔的比利时人与发动巴西袭击事件的伊斯兰枪手和自杀爆炸者之间有直接联系。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_libo_hk" target="bbc-mirror">港警方发声明接到“李波在内地”的信函</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>行政院长毛治国于18日进行内阁总辞，并请假等待交接，希望能由新的多数党组阁。但蔡英文的回应是？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_china_living_buddha" target="bbc-mirror">中国推活佛查询系统“辨活佛真假”</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>亚投行于1月16日正式开业，金立群任首任行长。截至去年4月15日，亚投行的意向创始成员国已经达到57个。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_cr_tw-election_92-consensus" target="bbc-mirror">点评中国：台湾大选-九二共识引起的反弹</a>
 </h2>
