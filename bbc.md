@@ -51,7 +51,7 @@
 </h2>
 <p>国民党总统候选人朱立伦于1月16日晚间发表落选感言时，宣布请辞国民党主席一职。国民党于今日（1月18日）下午举行临时中常会进行讨论。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_oxfam_wealth_gap" target="bbc-mirror">乐施会：全球最富1%人口财富抵其余99%</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>行政院长毛治国于18日进行内阁总辞，并请假等待交接，希望能由新的多数党组阁。但蔡英文的回应是？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_china_living_buddha" target="bbc-mirror">中国推活佛查询系统“辨活佛真假”</a>
 </h2>
