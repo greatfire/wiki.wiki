@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_hawking_risk" target="bbc-mirror">霍金：人类面临“自食恶果”的致命危险</a>
+</h2>
+<p>英国著名科学家霍金警告，人类一手造成的一系列东西可能给自身的生存带来威胁。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160119_fooc_delhi_driving" target="bbc-mirror">记者来鸿：德里人要开车还是要呼吸？</a>
+</h2>
+<p>德里人爱车。限号结束，出行恢复蜗牛速度。不过事实表明，天性不守规矩的德里人的确也能忍痛割爱。但靠限号治霾无异说梦。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_taiwan_shoe_church" target="bbc-mirror">特写：台湾的“玻璃鞋”教堂</a>
 </h2>
 <p>一间约16米高的“玻璃鞋”教堂即将在台湾落成，这座教堂特地设计吸引女性。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>最新数字显示，中国2015年经济增速6.9%，创25年来最低。中国经济减速，全球经济亦因此受到影响。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_us_taiwan_tsai_china_douglas-paal" target="bbc-mirror">包道格：蔡英文兑现经济承诺有难度</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_oxfam_wealth_gap" target="bbc-mirror">乐施会：全球最富1%人口财富抵其余99%</a>
 </h2>
 <p>这份报告的作者指责借用关系让富人更富的说客，以及使用避税天堂逃税的富人；但批评者说这份报告的数据“充满误导”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160118_vd_ice_chess" target="bbc-mirror">视频：看着浑身发冷！牛人泡冰桶下象棋</a>
-</h2>
-<p>仅穿游泳裤在齐腰深的冰块中坚持一个小时，被冻得瑟瑟发抖的同时坚持下象棋，这名男子就是绰号“黄山北极熊”的崔德益。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160118_cameron_muslim" target="bbc-mirror">英首相促穆斯林女性学英语抵抗极端主义</a>
-</h2>
-<p>卡梅伦说，为英国穆斯林妇女学英语准备的两千万英镑资金将帮助解决社会隔离，并帮助她们抵御极端主义的诱惑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
