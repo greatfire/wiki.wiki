@@ -21,7 +21,7 @@
 </h2>
 <p>“红军派”起源于1960年代激进的学生运动，主要由中产阶级家庭出身的年轻人组成，他们曾把自己视为努力推翻西德资本主义的斗士。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_china_sweden_detention" target="bbc-mirror">中国：被拘瑞典活动人士危及国家安全</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>距我家200米的度假村将要安置750名难民，我要与难民做邻居。原计划是950名，经抗争后变成750名，和整个村里居民人口差不多。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_gong_under_investigation" target="bbc-mirror">中共国台办副主任龚清概“严重违纪”被查</a>
 </h2>
