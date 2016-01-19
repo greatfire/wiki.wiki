@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_china_xi_middle_east" target="bbc-mirror">沙特伊朗僵持未解　习近平如期出访中东</a>
+</h2>
+<p>中东国家因处决什叶派伊斯兰教士而僵持不下之际，中国国家主席习近平启程访问沙特阿拉伯、伊朗和埃及。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_french_foreign_legionnaires_killed" target="bbc-mirror">阿尔卑斯山雪崩法国五外籍兵团士兵丧生</a>
 </h2>
 <p>法国官员表示，五名外籍兵团士兵在法国阿尔卑斯山进行训练时遇雪崩死亡，另有六名士兵受伤。法国国防部长勒德里安正前往雪崩现场视察。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_philippines_south_sea" target="bbc-mirror">菲律宾将在南海中业岛建立飞行跟踪系统</a>
 </h2>
 <p>菲律宾民用航空局副局长乔亚说，在这一地区没有雷达的情况下，这个以卫星为基础的系统将帮助跟踪民航飞机的飞行，保障安全。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160118_vid_tw_election_hk" target="bbc-mirror">视频：香港大学观选团台湾选举“心得分享”</a>
-</h2>
-<p>香港大学学生组“观选团”来台湾体验总统选举，离台前在机场分享她们的“观选心得”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
