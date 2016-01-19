@@ -93,7 +93,7 @@
 </h2>
 <p>一间约16米高的“玻璃鞋”教堂即将在台湾落成，这座教堂特地设计吸引女性。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_taiwan_election_china_relations" target="bbc-mirror">台湾选后观察：“天然独”与“当然统”</a>
 </h2>

@@ -38,7 +38,13 @@
 </h2>
 <p>官方数据显示，中国第四季度GDP增速6.8%，为2009年3月以来的最低值。2015年全年，中国经济增速为6.9%，低于政府7%的目标。                Wang Zhao/Agence France-Presse — Getty Images                北京证券交易所内的一位投资者。近几周来，受中国股市动荡及人民币汇率浮动的影响，投资者感到紧张不安。                香港——中国第四季度国内生产总值(GDP)增速达到自2009年以来的最低速，这一增速不太可能使投资者们安心，认为世界第二大经济体一切顺利。官方于周二发布的数据显示，中国第四季度GD...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20160119/t19fat/" target="nyt-mirror">肥胖遭时尚界排挤的历史</a>
+</h2>
+<p>曾经，胖女人会遭到讥讽，被认为怪异不得体。如今，肥胖或许已不再是那么耻辱的事，但那也只是时尚界之外的世界。即便启用“特大号”的模特，也需要把她们的赘肉遮起来。                Refinery29, via 80WSE Gallery                “超越尺寸：时尚与特大号女人”展览上展出了一组特大号秀台模特的照片。那些照片首次出现是在Refinery29网站的一组幻灯里。模特们的赘肉被巧妙地用衬料遮盖或掩饰。                                    Jean Paul Gaultier, via 80WSE Gallery     ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160119/c19shenzhen/" target="nyt-mirror">深圳滑坡事件十余官员被起诉</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160118/c18db-chinadebt/" target="nyt-mirror">企业债务危机恶化，中国经济管控压力剧增</a>
 </h2>
 <p>中国政府正加紧实施刺激措施，避免经济硬着陆。但随着产品价格下降、劳动力成本上升，陷入债务危机面临破产的企业给经济管控带来更多压力。当局发出关闭僵尸企业的信号。                Agence France-Presse — Getty Images                重庆一家造船厂内的一名焊工。                香港——舜天船舶股份有限公司一开始是家小公司，在1980年代曾经买卖过一些船只。但过去几年，这家中国国有企业依靠贷款大肆扩张，开了几间造船厂，还签下几个价值数亿美元的订单。现在，中国的经济问题引起了货币汇率、大宗商品和股市的波动，而像舜天这样负债累...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/people/20160118/t18bowie/" target="nyt-mirror">隐身的纽约客，大卫·鲍伊</a>
-</h2>
-<p>人们常常会忘记，69岁的大卫·鲍伊一直是个纽约客。几乎没有人在街头见过他。为什么一个大牌明星能够大摇大摆地穿行入市而依然避人眼目？为什么没有人能认出他来？                    Masayoshi Sukita, via Morrison Hotel Gallery                    1989年的大卫·鲍伊。他在纽约市居住了20余年。                                        Art Zelin/Getty Images                    大卫·鲍伊在纽约上东城卡莱尔饭店外，时间大约是1980年。   ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
