@@ -57,7 +57,7 @@
 </h2>
 <p>距我家200米的度假村将要安置750名难民，我要与难民做邻居。原计划是950名，经抗争后变成750名，和整个村里居民人口差不多。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_gong_under_investigation" target="bbc-mirror">中共国台办副主任龚清概“严重违纪”被查</a>
 </h2>
