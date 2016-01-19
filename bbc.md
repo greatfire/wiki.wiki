@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_us_taiwan_tsai_china_douglas-paal" target="bbc-mirror">包道格：蔡英文兑现经济承诺有难度</a>
+</h2>
+<p>美国卡内基国际和平基金会研究副院长、亚洲项目主任包道格（Douglas Paal）在华盛顿对BBC中文网表示，蔡英文兑现振兴经济的竞选承诺，困难重重。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/01/160119_viewpoint_taiwan_election_tsai_ing-wen" target="bbc-mirror">观点：背着十字架走在钢索上的小英总统</a>
 </h2>
 <p>2016台湾大选有3组人马角逐总统、25个政党556人竞争113个国会席次，但66.27%的投票率虽不低，然对全民普选才仅20年，仍在跌跌撞撞中学习的台湾来说，1/3选民的政治冷感未免来得快了些。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>铜锣湾书店人员失踪事件继续发酵，香港警方发表中英文声明，称收到广东省公安厅发来的关于一名失踪人员李波的信函。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_world_afghanistan_talks" target="bbc-mirror">巴中美首轮会晤呼吁塔利班重返和谈</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_china_living_buddha" target="bbc-mirror">中国推活佛查询系统“辨活佛真假”</a>
 </h2>
 <p>今日上线的第一批数据包含870位中国境内的活佛信息。但批评者指责官方的真正意图在于控制达赖喇嘛去世后下一任转世活佛选择。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_philippines_south_sea" target="bbc-mirror">菲律宾将在南海中业岛建立飞行跟踪系统</a>
-</h2>
-<p>菲律宾民用航空局副局长乔亚说，在这一地区没有雷达的情况下，这个以卫星为基础的系统将帮助跟踪民航飞机的飞行，保障安全。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
