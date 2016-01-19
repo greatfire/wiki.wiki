@@ -39,7 +39,7 @@
 </h2>
 <p>引发"坚果返航"风波并导致前大韩航空副社长赵显娥获刑后，韩国公布了新的航空法规，以对付干扰飞行的乘客。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160119_coc_ana_tw_kuomintang" target="bbc-mirror">大家谈中国：国民党大败只怪党内“阿斗”！</a>
 </h2>
@@ -111,13 +111,13 @@
 </h2>
 <p>2016台湾大选有3组人马角逐总统、25个政党556人竞争113个国会席次，但66.27%的投票率虽不低，然对全民普选才仅20年，仍在跌跌撞撞中学习的台湾来说，1/3选民的政治冷感未免来得快了些。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_china_xi_middle_east" target="bbc-mirror">沙特伊朗僵持未解　习近平如期出访中东</a>
 </h2>
 <p>中东国家因处决什叶派伊斯兰教士而僵持不下之际，中国国家主席习近平启程访问沙特阿拉伯、伊朗和埃及。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_french_foreign_legionnaires_killed" target="bbc-mirror">阿尔卑斯山雪崩法国五外籍兵团士兵丧生</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>中国国家统计局局长王保安在周二（19日）国新办举行的新闻发布会上透露，2015年中国国内生产总值比上年增长6.9%，创25年来最低。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_australia_china_turnbull" target="bbc-mirror">澳总理：中国遵守国际法才能避免修昔底德陷阱</a>
 </h2>
