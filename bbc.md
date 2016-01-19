@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_syrian_refugees_belgium" target="bbc-mirror">网友来稿：我和难民做邻居</a>
+</h2>
+<p>距我家200米的度假村将要安置750名难民，我要与难民做邻居。原计划是950名，经抗争后变成750名，和整个村里居民人口差不多。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_gong_under_investigation" target="bbc-mirror">中共国台办副主任龚清概“严重违纪”被查</a>
 </h2>
 <p>中共中央台湾工作办公室、国务院台湾事务办公室副主任龚清概“涉嫌严重违纪接受组织调查”。</p>
@@ -24,6 +30,12 @@
 	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160119_press_review" target="bbc-mirror">英媒：中国经济面临三难·英高校拟增加中餐</a>
+</h2>
+<p>英国媒体评论称，习近平为寻求“供给侧”改革而向里根和撒切尔夫人靠拢；英国各大高校食堂计划改变菜单，以迎合中国留学生的口味。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160119_press_review" target="bbc-mirror">英媒：中国经济面临三难·英高校拟加强中餐</a>
 </h2>
 <p>英国媒体评论称，习近平为寻求“供给侧”改革而向里根和撒切尔夫人靠拢；英国各大高校食堂计划改变菜单，以迎合中国留学生的口味。</p>
 <p>
@@ -87,7 +99,7 @@
 </h2>
 <p>台湾立法院秘书长林钖山办公室遭到调查局突袭搜索，此一在立法院改选后的司法动作，引起议论纷纷。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_china_corruption_shanghai" target="bbc-mirror">中国反腐：上海“首虎”艾宝俊被双开</a>
 </h2>
@@ -105,7 +117,7 @@
 </h2>
 <p>美国卡内基国际和平基金会研究副院长、亚洲项目主任包道格（Douglas Paal）在华盛顿对BBC中文网表示，蔡英文兑现振兴经济的竞选承诺，困难重重。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/01/160119_viewpoint_taiwan_election_tsai_ing-wen" target="bbc-mirror">观点：背着十字架走在钢索上的小英总统</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>法国官员表示，五名外籍兵团士兵在法国阿尔卑斯山进行训练时遇雪崩死亡，另有六名士兵受伤。法国国防部长勒德里安正前往雪崩现场视察。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_china_economy_gdp" target="bbc-mirror">中国2015年经济增速6.9%  创25年来最低</a>
-</h2>
-<p>中国国家统计局局长王保安在周二（19日）国新办举行的新闻发布会上透露，2015年中国国内生产总值比上年增长6.9%，创25年来最低。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_australia_china_turnbull" target="bbc-mirror">澳总理：中国遵守国际法才能避免修昔底德陷阱</a>
-</h2>
-<p>澳大利亚总理特恩布尔（Malcolm Turnbull）周一（1月18日）在美国华盛顿表示，中国遵守国际法，才能在和平崛起中避免冲突。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
