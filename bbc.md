@@ -69,13 +69,13 @@
 </h2>
 <p>英国媒体评论称，习近平为寻求“供给侧”改革而向里根和撒切尔夫人靠拢；英国各大高校食堂计划改变菜单，以迎合中国留学生的口味。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160119_press_review" target="bbc-mirror">英媒：中国经济面临三难·英高校拟加强中餐</a>
 </h2>
 <p>英国媒体评论称，习近平为寻求“供给侧”改革而向里根和撒切尔夫人靠拢；英国各大高校食堂计划改变菜单，以迎合中国留学生的口味。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_hkreview_hk_libo_missing" target="bbc-mirror">香港观察：从“网络主权”到“信息主权”</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>由英国创意艺术中心，香港焦媛实验剧团联合呈现的“邓丽君，我们的青春和怀念”邓丽君逝世20周年，《邓丽君》音乐剧日前在伦敦连映两场。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_hawking_risk" target="bbc-mirror">霍金：人类面临“自食恶果”的致命危险</a>
 </h2>
