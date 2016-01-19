@@ -27,7 +27,7 @@
 </h2>
 <p>法国总统奥朗德希望通过一项20亿欧元的就业促进计划将法国带出“经济紧急状态”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_world_morocco_arrest" target="bbc-mirror">巴黎袭击嫌疑人摩洛哥被抓</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>这份报告的作者指责借用关系让富人更富的说客，以及使用避税天堂逃税的富人；但批评者说这份报告的数据“充满误导”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160118_vd_ice_chess" target="bbc-mirror">视频：看着浑身发冷！牛人泡冰桶下象棋</a>
 </h2>
