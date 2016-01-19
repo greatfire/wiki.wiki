@@ -21,7 +21,7 @@
 </h2>
 <p>美国卡内基国际和平基金会研究副院长、亚洲项目主任包道格（Douglas Paal）在华盛顿对BBC中文网表示，蔡英文兑现振兴经济的竞选承诺，困难重重。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/01/160119_viewpoint_taiwan_election_tsai_ing-wen" target="bbc-mirror">观点：背着十字架走在钢索上的小英总统</a>
 </h2>
