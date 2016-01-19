@@ -21,7 +21,7 @@
 </h2>
 <p>“伊斯兰国”（IS）通过自己的网络杂志《达比克》证实，英籍武装分子“圣战约翰”恩瓦济已经在去年11月份美军发动的一次无人机空袭中死亡。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_norway_russia_refugee" target="bbc-mirror">挪威开始向俄国遣返数千有俄国签证移民</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>距我家200米的度假村将要安置750名难民，我要与难民做邻居。原计划是950名，经抗争后变成750名，和整个村里居民人口差不多。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_gong_under_investigation" target="bbc-mirror">中共国台办副主任龚清概“严重违纪”被查</a>
 </h2>
