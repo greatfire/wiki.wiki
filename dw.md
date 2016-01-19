@@ -71,7 +71,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hg53?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：外国护照也不是护身符</a>
 </h2>
@@ -349,7 +349,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HfoU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两名前中国高官被“双开”</a>
 </h2>
