@@ -39,7 +39,7 @@
 </h2>
 <p>铜锣湾书店人员失踪事件继续发酵，香港警方发表中英文声明，称收到广东省公安厅发来的关于一名失踪人员李波的信函。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_world_afghanistan_talks" target="bbc-mirror">巴中美首轮会晤呼吁塔利班重返和谈</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>台湾大选结果出炉后，韩国各大报皆用整版以上篇幅集中报道。“子瑜道歉影带风波”对选情造成的冲击与未来的两岸关系，是韩媒的关心焦点。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_germany_africa_refugee" target="bbc-mirror">德要求北非国家接回移民 否则停止援助</a>
 </h2>
 <p>德国副总理加布里尔说，德国愿意向阿尔及利亚和摩洛哥提供发展援助，但是这两个国家的政府需要接回没有理由在德国避难的自己的国民。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160118_graduates_jobs" target="bbc-mirror">就业前景：英国大公司争抢优秀毕业生</a>
 </h2>
