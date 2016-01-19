@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160119/t19bookawards/" target="nyt-mirror">全美书评人协会奖公布年度图书提名</a>
+</h2>
+<p>全美书评人协会奖公布了提名名单，已获得国家图书奖的塔-奈希西·科茨或将把最佳评论书籍奖也收入囊中。该奖评审团由评论家和书评编辑组成，结果将于3月17日公布。                Gabriella Demczuk for The New York Times                2015年的塔-奈希西·科茨(Ta-Nehisi Coates)。                已凭借《在我和世界之间》(Between the World and Me)获得国家图书奖(National Book Award)的塔-奈希西·科茨(Ta-Nehisi Coates)，现在有可能把全...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20160119/t19fat/" target="nyt-mirror">肥胖遭时尚界排挤的历史</a>
 </h2>
 <p>曾经，胖女人会遭到讥讽，被认为怪异不得体。如今，肥胖或许已不再是那么耻辱的事，但那也只是时尚界之外的世界。即便启用“特大号”的模特，也需要把她们的赘肉遮起来。                Refinery29, via 80WSE Gallery                “超越尺寸：时尚与特大号女人”展览上展出了一组特大号秀台模特的照片。那些照片首次出现是在Refinery29网站的一组幻灯里。模特们的赘肉被巧妙地用衬料遮盖或掩饰。                                    Jean Paul Gaultier, via 80WSE Gallery     ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160118/t18retro/" target="nyt-mirror">吃什么才健康，其实大家都是靠猜</a>
 </h2>
 <p>为了保持健康应该或不应该吃什么，专家们一直在灌输相互矛盾的意见，多少次，一项研究言之凿凿，宣称这种或那种食物“罪大恶极”，结果不久，就又有人提出相反的论断。                Ben Wiseman                                医生甲说：“那家伙说今天早餐想吃……某种叫做‘小麦胚芽、有机蜂蜜和Tiger's Milk有机蛋白质营养棒’的东西。”医生乙：“对啊。很多年前，人们对这些东西可着迷啦，他们笃信这里面含有维持生命必备的营养成分。”如果你是伍迪·艾伦(Woody Allen)的粉丝，或许你已经认出上述对话是他1973年的喜剧电影《傻瓜大闹科学城...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160118/c18db-chinadebt/" target="nyt-mirror">企业债务危机恶化，中国经济管控压力剧增</a>
-</h2>
-<p>中国政府正加紧实施刺激措施，避免经济硬着陆。但随着产品价格下降、劳动力成本上升，陷入债务危机面临破产的企业给经济管控带来更多压力。当局发出关闭僵尸企业的信号。                Agence France-Presse — Getty Images                重庆一家造船厂内的一名焊工。                香港——舜天船舶股份有限公司一开始是家小公司，在1980年代曾经买卖过一些船只。但过去几年，这家中国国有企业依靠贷款大肆扩张，开了几间造船厂，还签下几个价值数亿美元的订单。现在，中国的经济问题引起了货币汇率、大宗商品和股市的波动，而像舜天这样负债累...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

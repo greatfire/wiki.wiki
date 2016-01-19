@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_south_korea_jvp_hack" target="bbc-mirror">周子瑜事件发酵 韩国经纪公司网站被黑</a>
+</h2>
+<p>韩国少女团体“TWICE”的台湾女孩周子瑜“国旗道歉”事件继续发酵，她所在公司JYP Entertainment表示，其官方网站遭到黑客攻击。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_china_growth_down" target="bbc-mirror">中国经济放缓：是阵痛还是深层衰退？</a>
 </h2>
 <p>中国经济2015年的增长率由2014年的7.3%下降到了6.9%，中国经济增长放慢对世界有何影响？</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/01/160119_viewpoint_taiwan_election_tsai_ing-wen" target="bbc-mirror">观点：背着十字架走在钢索上的小英总统</a>
 </h2>
 <p>2016台湾大选有3组人马角逐总统、25个政党556人竞争113个国会席次，但66.27%的投票率虽不低，然对全民普选才仅20年，仍在跌跌撞撞中学习的台湾来说，1/3选民的政治冷感未免来得快了些。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_china_xi_middle_east" target="bbc-mirror">沙特伊朗僵持未解　习近平如期出访中东</a>
-</h2>
-<p>中东国家因处决什叶派伊斯兰教士而僵持不下之际，中国国家主席习近平启程访问沙特阿拉伯、伊朗和埃及。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>

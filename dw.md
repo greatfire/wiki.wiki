@@ -17,6 +17,116 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hg2R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平在中东走“平衡木”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）习近平已经于1月19日抵达沙特阿拉伯首都利雅得，开始对中东三国进行为期五天的访问。这是中国最高领导人2009年以来首次访问沙特，2004年以来首次访问埃及，2002年以来首次访问伊朗。从时机上来说正值国际社会几天前刚刚宣布取消对伊朗的制裁措施，原因是该国已经按照协议，减少了核项目的规模。</p>
+<p>
+<b>外交推进？</b></p>
+<p>
+另外，习近平访问的时间正值伊朗和沙特关系陷入紧张之际，也助长了有关中国可能想成为伊沙之前潜在调和者的猜测。但包括宾夕法尼亚州立大学国际事务教授莱弗里特（Flynt Leverett）在内的分析人士相信，这样的猜测难免有些"夸张"，因为习近平早在一年前就开始制定此次拜访中东的行程。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%BC%80%E5%90%AF%E4%BB%BB%E6%9C%9F%E5%86%85%E9%A6%96%E6%AC%A1%E4%B8%AD%E4%B8%9C%E8%A1%8C/a-18988368" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平开启任期内首次中东行</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>习近平以沙特阿拉伯为首站，开始了新年后的首次出访。启程前，习近平通过在当地媒体发表文章向沙特示好。在沙特与伊朗的激烈冲突中，中国选择“谁也不得罪。 (19.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B8%AD%E4%B8%9C%E6%9C%89%E9%A3%8E%E9%99%A9%E4%BD%86%E6%98%AF%E5%8F%AF%E6%8E%A7/a-18986549" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：中东有风险，但是可控</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家主席习近平1月19日起对中东3国开始正式访问。中国是否开始了更为积极主动的中东政策？中国国际问题研究所中东研究中心主任李国富接受了德国之声采访。 (18.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B7%AF%E9%80%8F%E7%A4%BE%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%89%AE%E6%BC%94%E4%B8%AD%E4%B8%9C%E5%8D%8F%E8%B0%83%E5%91%98/a-18982594" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">路透社：习近平扮演中东“协调员”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家主席习近平下周将不同寻常地出访沙特阿拉伯和伊朗。外界认为，北京方面有可能在目前沙特和伊朗之间的矛盾冲突中扮演“真诚的协调员”的角色。 (15.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%96%B0%E7%89%88%E4%B8%9D%E7%BB%B8%E4%B9%8B%E8%B7%AF/a-18933275" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国的新版丝绸之路</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>"新丝绸之路"是中国外交政策的一个重要组成部分，它承载着北京的中国梦。然而，中国的这个战略构想却在国际上招致了许多质疑的目光。 (26.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>莱弗里特断定："一旦抵达该地区，习近平无疑会在最高的层面上强调双方应该表现克制，并努力缓和双边的紧张局势。除此以外，中国不太可能为自己树立外交上的角色。"</p>
+<p>
+美国巴克内尔大学中国研究所所长朱智群也同意这种说法。这位专家指出，中国在中东的首要关注点是经济和战略。所以习近平的此次访问不会有意解决地区争端。</p>
+<p>
+朱智群向德国之声表示："习近平主席有可能强调中国的政策，主张必须通过对话来和平解决争端。但是，任何希望中国担任起诚实的中间人角色，让冲突各方进行对话的人都会感到失望。"</p>
+<p>
+<b>机会之窗</b></p>
+<p>
+习近平原本计划于去年春天拜访这中东三国。但由于沙特当时在也门展开军事行动，原本的访问计划被延期。</p>
+<p>
+德国马歇尔基金会亚洲项目研究员斯莫尔（Andrew Small）分析称："这次延期已经成为一种政治上的敏感问题，对于伊朗来说尤其如此，因为该国争取这次访问已经有一段时间。但除此以外，中国推迟访问也是想等到伊朗核协议开始生效。"斯莫尔补充说，习近平花了这么长的时间才踏上拜访中东三国的旅程，更说明这个地区对于中国领导层来说具有怎样的"政治挑战性"。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18989511/18226757" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18226757_401,00.jpg" alt="Saudi-Arabien Erdölraffinerie" title="沙特连续多年是中国在全球第一大原油供应国"></a>
+<p>沙特连续多年是中国在全球第一大原油供应国</p>
+</div> <p>
+所以说，北京在中东依然小心行事。事实上，这五天的行程相对来说其实很短。习近平当时拜访英国一国的时间几乎是这三国时间的总和。</p>
+<p>
+英国皇家国际事务研究所(Chatham House)研究员米夏尔-迈丹(Michal Meidan)向德国之声表示："与彻底调和相比，习近平更注重避免冲突。他拜访伊朗和沙特阿拉伯的安排是为了保持平衡。所以现在成行的原因也许是考虑到事态恶化前的机会之窗。"</p>
+<p>
+<b>不仅仅是石油</b></p>
+<p>
+随着伊朗准备再次向世界开放，许多人认为中国的当务之急是采取措施，巩固它与该地区各国的关系。实际上，中国确实想加强和中东展开一系列合作关系，包括在卫星技术、可再生能源以及核能领域。</p>
+<p>
+结果就是，包括斯莫尔在内的分析人士相信北京政府想迅速行动，成为首批能够完全从伊朗的开放中获益的国家。中国官方媒体新华社在有关报道中已经暗示了这一点。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18989511/18932770" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18932770_401,00.png" alt="Infografik Chinas neue Seidenstraße Englisch" title="德黑兰在中国的“一带一路”布局中占有举足轻重的位置"></a>
+<p>德黑兰在中国的“一带一路”布局中占有举足轻重的位置</p>
+</div> <p>
+<b>伊朗和"一带一路"</b></p>
+<p>
+伊朗的重要性也植根于该国在中国"一带一路"布局上的关键性角色。它是这一跨大陆海陆运输线上的一处重地。</p>
+<p>
+事实上，伊朗是"一带一路"规划的途经国家之一。这一规划能够让中国的能源供给实现多元化。据分析人士斯莫尔称，伊朗也是地区内少数几个和中国军方及情报部门建立联系，而且没有与对手美国结盟的国家。</p>
+<p>
+这也就意味着，习近平此次访伊的主要焦点是基础设施建设项目和中方的投资。值得关注的是中国和伊朗宣布签署的合作项目规模会有多大。从理论上来说，伊朗是中方投资可以大举进军的国家之一。</p>
+<p>
+这也是为什么许多分析人士认为习近平此次带给德黑兰的"干货"会比给利雅得的多。许多人都等待着中国是否会和伊朗签署修建一条连接乌鲁木齐和德黑兰的高速铁路合同。但正如斯莫尔所说，伊朗也知道在接下来的时间内会有其它的"追求者"，所以也不想和中国走的过近。</p>
+<p>
+在这种情况下，习近平要走的"平衡木"就是在和伊朗深入发展关系的同时，不让沙特阿拉伯感到不快。</p>
+<p>
+就埃及来说，该国是中国阿拉伯世界外交的关键点之一。随着两国建交60周年，习近平对开罗的拜访将带有喜庆的气息。而且开罗也对"一带一路"热情有加，专家们预计两国将就此达成某些协议。</p>
+<p>
+所以朱智群分析称，习近平此次拜访沙特、埃及和伊朗这三个中东国家的主要成果将是经济上的。"和这些中东国家建立良好的友谊对于'一带一路'来说至关重要。所以，合作将是此次习近平访问的主要议题。"</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hfr7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧中世贸争端 中国首战首胜</a>
 </h2>
 <p>
@@ -190,6 +300,81 @@
 </p>
 <p>
 	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Hfk0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平开启任期内首次中东行</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国国家主席习近平从本周二（1月19日）开始，将对沙特、埃及、伊朗进行国事访问。中国外交部副部长张明表示，这也是进入2016年以来，中国外交的"第一场重大行动"。他指出，此次习近平访问中东三国时逢中国同埃及建交60周年，也是同阿拉伯国家开启外交关系60周年。沙特、埃及、伊朗是中东有重要影响的国家，习近平此访"旨在巩固传统友好，加强互利合作，推动文明交流互鉴。"</p>
+<p>
+19日，习近平将首先抵达沙特首都利雅得。中国外交部宣称，沙特目前是中国在西亚北非地区的最大贸易国，中国也是沙特的最大贸易伙伴之一。此访是中国国家主席7年来首次访沙，访问期间，两国将发表建立全面战略伙伴关系的联合声明。</p>
+<p>
+日前，沙特《利雅得报》刊登了习近平发表的题为《做共同发展的好伙伴》的署名文章。习近平在其中指出，沙特是他今年首次出访的第一站，也是担任中国国家主席后访问的第一个阿拉伯国家。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18988368/18989366" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18989366_401,00.jpg" alt="China Xi Jinping in Saudi-Arabien" title="习近平是2009年以来首次访问沙特的中国最高领导人"></a>
+<p>习近平是2009年以来首次访问沙特的中国最高领导人</p>
+</div> <p>
+<b>经贸合作是重点</b></p>
+<p>
+习近平在文中对2008年中国四川汶川特大地震中，沙特第一时间向中国提供6000多万美元现金和物资援助的做法表示感谢，指出这是中国政府收到的最大一笔海外单项援助。另外，习近平强调沙特连续多年是中国在全球第一大原油供应国和在西亚非洲地区第一大贸易伙伴。2013年，中国首次成为沙特第一大贸易伙伴。2014年，中沙双边贸易额比建交时增长230多倍，达到691亿美元。如今，中国每进口6桶原油就有1桶来自沙特，沙特出口每收入7里亚尔就有1里亚尔来自中国。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B8%AD%E4%B8%9C%E6%9C%89%E9%A3%8E%E9%99%A9%E4%BD%86%E6%98%AF%E5%8F%AF%E6%8E%A7/a-18986549" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：中东有风险，但是可控</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家主席习近平1月19日起对中东3国开始正式访问。中国是否开始了更为积极主动的中东政策？中国国际问题研究所中东研究中心主任李国富接受了德国之声采访。 (18.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B7%AF%E9%80%8F%E7%A4%BE%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%89%AE%E6%BC%94%E4%B8%AD%E4%B8%9C%E5%8D%8F%E8%B0%83%E5%91%98/a-18982594" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">路透社：习近平扮演中东“协调员”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家主席习近平下周将不同寻常地出访沙特阿拉伯和伊朗。外界认为，北京方面有可能在目前沙特和伊朗之间的矛盾冲突中扮演“真诚的协调员”的角色。 (15.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%80%8A%E5%B0%BC%E6%B4%BE%E5%92%8C%E4%BB%80%E5%8F%B6%E6%B4%BE%E7%A9%86%E6%96%AF%E6%9E%97%E7%9A%84%E5%8E%86%E5%8F%B2%E7%BA%B7%E4%BA%89/a-18959721" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">逊尼派和什叶派穆斯林的历史纷争</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>伊朗和沙特阿拉伯正在推动逊尼派和什叶派穆斯林之间的教派冲突。出于各自的目的，双方在加剧伊斯兰教1300多年来的裂痕。
+(10.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%9F%9B%E7%9B%BE%E6%BF%80%E5%8C%96-%E6%B2%99%E7%89%B9%E4%BC%8A%E6%9C%97%E5%94%87%E6%9E%AA%E8%88%8C%E6%88%98/a-18956058" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">矛盾激化 沙特伊朗唇枪舌战</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>沙特处死什叶派反政府人士之后，示威者冲击了该国驻德黑兰使馆。伊朗精神领袖哈梅内伊甚至将利雅得政权和“伊斯兰国”相提并论。与此同时，沙特方面也反唇相讥。 (03.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>从习近平的表态中，可以看出此次访问沙特阿拉伯的重点是经贸合作与反恐。据中国官方媒体的消息，陪同习近平出访的高层官员还包括中共中央政治局委员、中央政策研究室主任王沪宁，中共中央政治局委员、中央书记处书记、中央办公厅主任栗战书，国务委员杨洁篪等。</p>
+<p>
+路透社报道称，这是2009年以来中国国家主席首次访问沙特，上一次访问该国的中国国家主席是胡锦涛。而上一次访问伊朗的国家主席是江泽民，他曾与2002年出访伊朗。今年年初，沙特宣布处死多名什叶派反政府人士。导致伊朗示威者冲击沙特驻德黑兰大使馆。伊朗精神领袖哈梅内伊甚至将利雅得政权和"伊斯兰国"相提并论。沙特政府则反驳指责伊朗"无耻地"支持"恐怖主义"，威胁地区稳定。据路透社报道，外交部副部长张明曾表示中国在沙特与伊朗的争端中选择中立。</p>
+<p>
+路透社还报道称，习近平此次访问中东三国的行程保密性高。到目前为止，外交部还没有透露习近平的具体行程。</p>
+<p>
+<em><span style="color: rgb(0, 0, 0); font-stretch: normal; font-size: 19px; line-height: 25px; font-family: 'MS Song', 'MS Hei';">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</span></em></p>
+</p>
+<p>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hfk1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国去年GDP增长创25年来最低</a>
 </h2>
@@ -778,60 +963,6 @@ rechts
 中国当局称穆斯林为主的新疆发生的暴力和血腥事件由极端宗教分子和境外势力所为。中国官媒谴责逃离中国的维吾尔人参加境外圣战组织。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hf9e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《环球时报》喊话蔡英文：看你怎么选</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）上周六，民进党人士蔡英文赢得选举，得票数远远超过国民党候选人朱立伦。民进党在国会也获得过半席次。</p>
-<p>
-尽管蔡英文已经表示，即使当选也不会对中国大陆采取挑衅政策，处理两岸关系的基本原则是"维持两岸现状"。不过中国社会科学院台湾研究所所长周志怀在这篇评论中指出，"如果她（蔡英文）想走过去曾钟情的老路，与大陆分道扬镳，那就钻进了一条死胡同。"</p>
-<p>
-《环球时报》这篇标题为《和平或对立，蔡英文将作何选择》的文章写到："从蔡英文在选后第一时间发表的言论中，我们实在看不到她胜选后要表现的'谦卑、谦卑、再谦卑'，也完全看不出她有调整两岸政策的意愿。"</p>
-<p>
-周志怀还写到，北京"对蔡英文不会抱不切实际的幻想，也绝不会放弃底线。" 文章最后还写到"和平与对立两条路，就看蔡英文作何选择了。"</p>
-<p>
-蔡英文在上周六晚间的记者招待会上表示，两岸必须做最大的努力，确保没有侥幸也没有意外。台湾的民主制度和国际空间必须受到尊重，任何打压都不容许。</p>
-<p>
-法新社报道指出，英文版《环球日报》也发表了一篇关于蔡英文的评论。该文作者张华也来自中国社会科学院台湾研究所。这篇评论指责蔡英文"虚伪掩饰她的台独主张"。</p>
-<p>
-本周一英文版的《中国日报》一篇文章坚持认为，国民党败选的原因是失业率上升等等，而不是国民党亲近北京的政策。该文章还表示，蔡英文的两岸论述模糊不清，并指出，蔡英文负有维持两岸关系平发展轨道的责任。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hf9c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">梁振英：内地媒体助港府了解李波案</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）梁振英在出席亚洲金融论坛间隙被记者问及桂敏海失踪事件时回应称，"桂敏海没有向香港警方报案。但警方会尽一切了解所有报案销案情况"，"而内地传媒的相关报道，部分与李波案件有关的地方，可以帮助警方及港府了解案件。"</p>
-<p>
-香港《南华早报》透露，身为铜锣湾书店老板的桂敏海去年10月失踪，虽然警方曾在一月初去过桂敏海的香港住所，但是梁振英表示，香港警方并没有收到相关报案。</p>
-<p>
-上周日（1月17日）新华社发表的一篇有关香港铜锣湾书店老板桂敏海"失踪"事件调查的文章中称，2003年12月8日，在宁波经商的桂敏海因酒后驾车，经过宁波某大学时，将一名横过马路的在校女大学生撞倒致其死亡。次年8月，桂敏海因交通肇事罪被法院判处有期徒刑两年，缓刑两年。对于上述判决，受害者家属提出异议，强烈要求给予桂敏海严厉惩处。</p>
-<p>
-央视也对桂敏海案件予以关注，并播出桂敏海"忏悔"片断。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18986112/18958731" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18958731_401,00.jpg" alt="China Buchhandlung"></a>
-
-</div> <p>
-<b>李波："被桂敏海所累"</b></p>
-<p>
-另据港媒报道，"铜锣湾书店"5名失踪者中的另一人李波近日给妻子发送了第三封信。信中除报平安外，还提及桂敏海背景复杂，而且涉及其他犯罪。信中称，"桂敏海品行上'极其要不得'，自己是被桂敏海所累。"</p>
-<p>
-梁振英至今未对"铜锣湾书店"股东李波的失踪做出回应，但表示港府会向内地当局要求尽快回应查询，当局也会在不影响案件调查的情况下，向公众公布案情。</p>
 
 </p>
 <p>
