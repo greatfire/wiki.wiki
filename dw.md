@@ -85,7 +85,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hfbh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">加布里尔:北非国家不接回移民便取消援助</a>
 </h2>
@@ -321,7 +321,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HfTR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">主席肖钢辞职？证监会出面辟谣</a>
 </h2>
