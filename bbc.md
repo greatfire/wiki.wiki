@@ -45,7 +45,7 @@
 </h2>
 <p>阿富汗、巴基斯坦、中国和美国的谈判代表周一在喀布尔举行首轮会谈，希望能为由美国支持的阿富汗政府军和目前不断发动攻势的塔利班之间停火找到谈判契合点。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_taiwan_chu" target="bbc-mirror">朱立伦请辞党主席　接位人选仍未知</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>这份报告的作者指责借用关系让富人更富的说客，以及使用避税天堂逃税的富人；但批评者说这份报告的数据“充满误导”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160118_vd_ice_chess" target="bbc-mirror">视频：看着浑身发冷！牛人泡冰桶下象棋</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>今日上线的第一批数据包含870位中国境内的活佛信息。但批评者指责官方的真正意图在于控制达赖喇嘛去世后下一任转世活佛选择。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_philippines_south_sea" target="bbc-mirror">菲律宾将在南海中业岛建立飞行跟踪系统</a>
 </h2>
