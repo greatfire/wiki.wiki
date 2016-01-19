@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160120/c20chinaecon/" target="nyt-mirror">东莞制造业衰退折射中国经济转型阵痛</a>
+</h2>
+<p>中国经济持续恶化，以轻工业出口为主的东莞正失去世界工厂的地位，TPP更可能加速其衰落。政府鼓励产业升级和转型，但制造业萎缩仍加剧了经济风险。                    Lam Yik Fei for The New York Times                    东莞，工人经过提供厂房租赁的广告，这里曾经是加工制造业的中心。                                        Lam Yik Fei for The New York Times                    东莞，一处废弃的鞋业批发市场。这座镇上的工厂目前举步维艰，但曾...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160119/c19db-sorkin/" target="nyt-mirror">达沃斯论坛为何回避争议</a>
 </h2>
 <p>周三开幕的世界经济论坛年会原定邀请朝鲜参加，平壤核试验后，论坛撤销了邀请。论坛组织者一向谨小慎微，似乎很害怕达沃斯变成争议、对抗的场所。                Michel Euler/Associated Press                世界经济论坛本周三在瑞士达沃斯召开年会。                                    Sergei Grits/Associated Press                    朝鲜外相李洙墉。本月初朝鲜进行核试验后，世界经济论坛撤销了对李洙墉的邀请。                    邀请已经发出，但两...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160118/c18iran/" target="nyt-mirror">美国针对伊朗导弹试验实施新制裁</a>
 </h2>
 <p>奥巴马政府取消对伊朗的原有制裁之后，宣布了新的有限制裁措施。措施针对与伊导弹试验有关的个人和公司。此前不久，伊朗刚刚释放了被扣押的美国士兵和记者。                Abedin Taherkenareh/European Pressphoto Agency                国际社会解除针对伊朗的制裁后，伊朗议员在周日议会开会期间亲吻伊朗外交部长穆罕默德·贾瓦德·扎里夫。                                    Denis Balibouse/Reuters                    周日，载有三名被伊朗释放的美国囚徒的瑞士飞...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160118/t18retro/" target="nyt-mirror">吃什么才健康，其实大家都是靠猜</a>
-</h2>
-<p>为了保持健康应该或不应该吃什么，专家们一直在灌输相互矛盾的意见，多少次，一项研究言之凿凿，宣称这种或那种食物“罪大恶极”，结果不久，就又有人提出相反的论断。                Ben Wiseman                                医生甲说：“那家伙说今天早餐想吃……某种叫做‘小麦胚芽、有机蜂蜜和Tiger's Milk有机蛋白质营养棒’的东西。”医生乙：“对啊。很多年前，人们对这些东西可着迷啦，他们笃信这里面含有维持生命必备的营养成分。”如果你是伍迪·艾伦(Woody Allen)的粉丝，或许你已经认出上述对话是他1973年的喜剧电影《傻瓜大闹科学城...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
