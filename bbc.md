@@ -17,6 +17,30 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_hkreview_hk_libo_missing" target="bbc-mirror">香港观察：从“网络主权”到“信息主权”</a>
+</h2>
+<p>香港评论界对于李波失踪事件甚为愤慨，担心若是内地人员来港执法，损害了香港高度自治，令“一国两制”受到冲击。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160119_coc_ana_tw_kuomintang" target="bbc-mirror">大家谈中国：国民党大败只怪党内“阿斗”！</a>
+</h2>
+<p>2016台湾大选是国民党惨败，还是泛蓝惨败？黑龙江网友认为，这只是一党之败，而非泛监势力走入绝谷。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160119_mi5_gay" target="bbc-mirror">英军情五处：对同性恋“最友善雇主”</a>
+</h2>
+<p>英国一家主要的同性恋权益慈善组织把情报机构军情五处评为“对同性恋雇员最友善的雇主”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/01/160119_musical_denglijun_london" target="bbc-mirror">邓丽君逝世20周年 同名音乐剧伦敦献演</a>
+</h2>
+<p>由英国创意艺术中心，香港焦媛实验剧团联合呈现的“邓丽君，我们的青春和怀念”邓丽君逝世20周年，《邓丽君》音乐剧日前在伦敦连映两场。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_hawking_risk" target="bbc-mirror">霍金：人类面临“自食恶果”的致命危险</a>
 </h2>
 <p>英国著名科学家霍金警告，人类一手造成的一系列东西可能给自身的生存带来威胁。</p>
@@ -110,30 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_world_morocco_arrest" target="bbc-mirror">巴黎袭击嫌疑人摩洛哥被抓</a>
 </h2>
 <p>摩洛哥官方表示，他们抓捕的一名摩洛哥裔的比利时人与发动巴西袭击事件的伊斯兰枪手和自杀爆炸者之间有直接联系。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_libo_hk" target="bbc-mirror">港警方发声明接到“李波在内地”的信函</a>
-</h2>
-<p>铜锣湾书店人员失踪事件继续发酵，香港警方发表中英文声明，称收到广东省公安厅发来的关于一名失踪人员李波的信函。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_world_afghanistan_talks" target="bbc-mirror">巴中美首轮会晤呼吁塔利班重返和谈</a>
-</h2>
-<p>阿富汗、巴基斯坦、中国和美国的谈判代表周一在喀布尔举行首轮会谈，希望能为由美国支持的阿富汗政府军和目前不断发动攻势的塔利班之间停火找到谈判契合点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_taiwan_chu" target="bbc-mirror">朱立伦请辞党主席　接位人选仍未知</a>
-</h2>
-<p>国民党总统候选人朱立伦于1月16日晚间发表落选感言时，宣布请辞国民党主席一职。国民党于今日（1月18日）下午举行临时中常会进行讨论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_oxfam_wealth_gap" target="bbc-mirror">乐施会：全球最富1%人口财富抵其余99%</a>
-</h2>
-<p>这份报告的作者指责借用关系让富人更富的说客，以及使用避税天堂逃税的富人；但批评者说这份报告的数据“充满误导”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
