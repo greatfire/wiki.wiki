@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160119/c19hulse/" target="nyt-mirror">美总统身世论引争议：“生来即公民”被指过时</a>
+</h2>
+<p>和即将卸任的奥巴马一样，共和党总统候选人克鲁兹也因“生来即为公民”这一总统资质要求遭到质疑。有学者称该条款在当代语境下已经过时，但一系列因素让移除它也不容易。                Eric Thayer for The New York Times                本月，参议院特德·克鲁兹在竞选期间在艾奥瓦州韦弗利停留。他出生在加拿大，母亲是美国人，父亲是古巴人。                                    T.J. Kirkpatrick/Getty Images                    康涅狄格州的民主党众议员吉姆·海姆斯（右...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160119/c19hulse/" target="nyt-mirror">美总统“身世论”引争议：“生来即公民”过时了？</a>
 </h2>
 <p>和即将卸任的奥巴马一样，共和党总统候选人克鲁兹也因“生来即为公民”这一总统资质要求遭到质疑。有学者称该条款在当代语境下已经过时，但一系列因素让移除它也不容易。                Eric Thayer for The New York Times                本月，参议院特德·克鲁兹在竞选期间在艾奥瓦州韦弗利停留。他出生在加拿大，母亲是美国人，父亲是古巴人。                                    T.J. Kirkpatrick/Getty Images                    康涅狄格州的民主党众议员吉姆·海姆斯（右...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160118/c18heng/" target="nyt-mirror">联合国的谴责吓不着平壤（漫画）</a>
 </h2>
 <p>1月初，朝鲜再次进行核试验，并对外宣称成功引爆了氢弹。事后，联合国很快对朝鲜发出了新的谴责。平壤发展核武器的计划仍在继续。                Heng                                朝鲜1月初进行的核试验立即招致了联合国安理会的又一次谴责。相关文章:纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160118/c18china/" target="nyt-mirror">中国首次承认令计划之弟现居美国</a>
-</h2>
-<p>中国官方在周五记者会上首次公开承认，令计划的弟弟令完成现在住在美国。据悉令完成获取了中共核心机密，如申请美国庇护，将成为破坏性极大的叛逃者。                Max Whittaker for The New York Times                2013年，令完成和妻子在加利福尼亚州卢米斯从一位职业篮球运动员手中购买了一处7800平方英尺的住宅。                                    Lintao Zhang/Getty Images                    令完成的兄长令计划曾是中国高官。              ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
