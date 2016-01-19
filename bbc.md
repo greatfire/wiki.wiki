@@ -33,7 +33,7 @@
 </h2>
 <p>中国经济2015年的增长率由2014年的7.3%下降到了6.9%，中国经济增长放慢对世界有何影响？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_syrian_refugees_belgium" target="bbc-mirror">网友来稿：我和难民做邻居</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>英国一家主要的同性恋权益慈善组织把情报机构军情五处评为“对同性恋雇员最友善的雇主”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/01/160119_musical_denglijun_london" target="bbc-mirror">邓丽君逝世20周年 同名音乐剧伦敦献演</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>2016年台湾总统与立法院选举落幕，在这次的投票中，台湾的新世代选民展现了被称为“天然独”的国家认同。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_taiwan_legislative_yuan" target="bbc-mirror">台湾立法院秘书长遭到调查局搜索</a>
 </h2>
