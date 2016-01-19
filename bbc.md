@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_gong_under_investigation" target="bbc-mirror">中共国台办副主任龚清概“严重违纪”被查</a>
+</h2>
+<p>中共中央台湾工作办公室、国务院台湾事务办公室副主任龚清概“涉嫌严重违纪接受组织调查”。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160119_press_review" target="bbc-mirror">英媒：中国经济面临三难·英高校拟增加中餐</a>
 </h2>
 <p>英国媒体评论称，习近平为寻求“供给侧”改革而向里根和撒切尔夫人靠拢；英国各大高校食堂计划改变菜单，以迎合中国留学生的口味。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_xiaogang" target="bbc-mirror">路透报道肖钢请辞 中国证监会否认</a>
 </h2>
 <p>中国证监会发表声明称，路透社发布的肖钢请辞的消息与事实不符。证监会已与路透社联系，要求其更正。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_world_hollande_emergency" target="bbc-mirror">奥朗德宣布法国进入经济紧急状态</a>
-</h2>
-<p>法国总统奥朗德希望通过一项20亿欧元的就业促进计划将法国带出“经济紧急状态”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
