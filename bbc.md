@@ -39,7 +39,7 @@
 </h2>
 <p>韩国少女团体“TWICE”的台湾女孩周子瑜“国旗道歉”事件继续发酵，她所在公司JYP Entertainment表示，其官方网站遭到黑客攻击。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_china_growth_down" target="bbc-mirror">中国经济放缓：是阵痛还是深层衰退？</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>英国著名科学家霍金警告，人类一手造成的一系列东西可能给自身的生存带来威胁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160119_fooc_delhi_driving" target="bbc-mirror">记者来鸿：德里人要开车还是要呼吸？</a>
 </h2>
