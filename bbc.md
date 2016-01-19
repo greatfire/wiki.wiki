@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/01/160119_viewpoint_taiwan_election_tsai_ing-wen" target="bbc-mirror">观点：背着十字架走在钢索上的小英总统</a>
+</h2>
+<p>2016台湾大选有3组人马角逐总统、25个政党556人竞争113个国会席次，但66.27%的投票率虽不低，然对全民普选才仅20年，仍在跌跌撞撞中学习的台湾来说，1/3选民的政治冷感未免来得快了些。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_french_foreign_legionnaires_killed" target="bbc-mirror">阿尔卑斯山雪崩法国五外籍兵团士兵丧生</a>
 </h2>
 <p>法国官员表示，五名外籍兵团士兵在法国阿尔卑斯山进行训练时遇雪崩死亡，另有六名士兵受伤。法国国防部长勒德里安正前往雪崩现场视察。</p>
@@ -33,13 +39,13 @@
 </h2>
 <p>澳大利亚总理特恩布尔（Malcolm Turnbull）周一（1月18日）在美国华盛顿表示，中国遵守国际法，才能在和平崛起中避免冲突。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_xiaogang" target="bbc-mirror">路透报道肖钢请辞 中国证监会否认</a>
 </h2>
 <p>中国证监会发表声明称，路透社发布的肖钢请辞的消息与事实不符。证监会已与路透社联系，要求其更正。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_world_hollande_emergency" target="bbc-mirror">奥朗德宣布法国进入经济紧急状态</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>国民党总统候选人朱立伦于1月16日晚间发表落选感言时，宣布请辞国民党主席一职。国民党于今日（1月18日）下午举行临时中常会进行讨论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_oxfam_wealth_gap" target="bbc-mirror">乐施会：全球最富1%人口财富抵其余99%</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160118_vid_tw_election_hk" target="bbc-mirror">视频：香港大学观选团台湾选举“心得分享”</a>
 </h2>
 <p>香港大学学生组“观选团”来台湾体验总统选举，离台前在机场分享她们的“观选心得”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_iran_us_reactions" target="bbc-mirror">导弹风波：伊朗谴责美对其实施新制裁</a>
-</h2>
-<p>美国就伊朗试射弹道导弹宣布对其实施新制裁之后，德黑兰表示谴责，并声表示美国新制裁“没有法律和道义上的合法性”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

@@ -85,7 +85,7 @@
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hfbh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">加布里尔:北非国家不接回移民便取消援助</a>
 </h2>
@@ -688,7 +688,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HezP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国难民营中犯罪率明显增加</a>
 </h2>
