@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_taiwan_election_china_relations" target="bbc-mirror">台湾选后观察：“天然独”与“当然统”</a>
+</h2>
+<p>2016年台湾总统与立法院选举落幕，在这次的投票中，台湾的新世代选民展现了被称为“天然独”的国家认同。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_taiwan_legislative_yuan" target="bbc-mirror">台湾立法院秘书长遭到调查局搜索</a>
 </h2>
 <p>台湾立法院秘书长林钖山办公室遭到调查局突袭搜索，此一在立法院改选后的司法动作，引起议论纷纷。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160119_china_gdp" target="bbc-mirror">视频：中国去年经济增速创25年来最低</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_germany_africa_refugee" target="bbc-mirror">德要求北非国家接回移民 否则停止援助</a>
 </h2>
 <p>德国副总理加布里尔说，德国愿意向阿尔及利亚和摩洛哥提供发展援助，但是这两个国家的政府需要接回没有理由在德国避难的自己的国民。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160118_graduates_jobs" target="bbc-mirror">就业前景：英国大公司争抢优秀毕业生</a>
-</h2>
-<p>随着就业市场的改善，英国一流公司正在“争抢”优秀的大学毕业生。预计，2016年投资银行给毕业生的起薪会达到47000英镑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
