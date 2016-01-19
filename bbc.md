@@ -21,7 +21,7 @@
 </h2>
 <p>2016台湾大选有3组人马角逐总统、25个政党556人竞争113个国会席次，但66.27%的投票率虽不低，然对全民普选才仅20年，仍在跌跌撞撞中学习的台湾来说，1/3选民的政治冷感未免来得快了些。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_french_foreign_legionnaires_killed" target="bbc-mirror">阿尔卑斯山雪崩法国五外籍兵团士兵丧生</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>摩洛哥官方表示，他们抓捕的一名摩洛哥裔的比利时人与发动巴西袭击事件的伊斯兰枪手和自杀爆炸者之间有直接联系。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_libo_hk" target="bbc-mirror">港警方发声明接到“李波在内地”的信函</a>
 </h2>
