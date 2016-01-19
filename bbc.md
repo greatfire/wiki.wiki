@@ -75,13 +75,13 @@
 </h2>
 <p>澳大利亚总理特恩布尔（Malcolm Turnbull）周一（1月18日）在美国华盛顿表示，中国遵守国际法，才能在和平崛起中避免冲突。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_xiaogang" target="bbc-mirror">路透报道肖钢请辞 中国证监会否认</a>
 </h2>
 <p>中国证监会发表声明称，路透社发布的肖钢请辞的消息与事实不符。证监会已与路透社联系，要求其更正。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_world_hollande_emergency" target="bbc-mirror">奥朗德宣布法国进入经济紧急状态</a>
 </h2>
