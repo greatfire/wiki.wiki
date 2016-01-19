@@ -21,7 +21,7 @@
 </h2>
 <p>“红军派”起源于1960年代激进的学生运动，主要由中产阶级家庭出身的年轻人组成，他们曾把自己视为努力推翻西德资本主义的斗士。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_china_sweden_detention" target="bbc-mirror">中国：被拘瑞典活动人士危及国家安全</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>由英国创意艺术中心，香港焦媛实验剧团联合呈现的“邓丽君，我们的青春和怀念”邓丽君逝世20周年，《邓丽君》音乐剧日前在伦敦连映两场。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_hawking_risk" target="bbc-mirror">霍金：人类面临“自食恶果”的致命危险</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>德里人爱车。限号结束，出行恢复蜗牛速度。不过事实表明，天性不守规矩的德里人的确也能忍痛割爱。但靠限号治霾无异说梦。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_taiwan_shoe_church" target="bbc-mirror">特写：台湾的“玻璃鞋”教堂</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>台湾立法院秘书长林钖山办公室遭到调查局突袭搜索，此一在立法院改选后的司法动作，引起议论纷纷。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_china_corruption_shanghai" target="bbc-mirror">中国反腐：上海“首虎”艾宝俊被双开</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>最新数字显示，中国2015年经济增速6.9%，创25年来最低。中国经济减速，全球经济亦因此受到影响。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
