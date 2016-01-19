@@ -33,7 +33,13 @@
 </h2>
 <p>香港评论界对于李波失踪事件甚为愤慨，担心若是内地人员来港执法，损害了香港高度自治，令“一国两制”受到冲击。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_nut_rage_law" target="bbc-mirror">防“坚果门”重演 韩国实施航空保安法</a>
+</h2>
+<p>引发"坚果返航"风波并导致前大韩航空副社长赵显娥获刑后，韩国公布了新的航空法规，以对付干扰飞行的乘客。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160119_coc_ana_tw_kuomintang" target="bbc-mirror">大家谈中国：国民党大败只怪党内“阿斗”！</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>英国著名科学家霍金警告，人类一手造成的一系列东西可能给自身的生存带来威胁。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160119_fooc_delhi_driving" target="bbc-mirror">记者来鸿：德里人要开车还是要呼吸？</a>
 </h2>
@@ -117,7 +123,7 @@
 </h2>
 <p>法国官员表示，五名外籍兵团士兵在法国阿尔卑斯山进行训练时遇雪崩死亡，另有六名士兵受伤。法国国防部长勒德里安正前往雪崩现场视察。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_china_economy_gdp" target="bbc-mirror">中国2015年经济增速6.9%  创25年来最低</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>澳大利亚总理特恩布尔（Malcolm Turnbull）周一（1月18日）在美国华盛顿表示，中国遵守国际法，才能在和平崛起中避免冲突。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_xiaogang" target="bbc-mirror">路透报道肖钢请辞 中国证监会否认</a>
-</h2>
-<p>中国证监会发表声明称，路透社发布的肖钢请辞的消息与事实不符。证监会已与路透社联系，要求其更正。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
