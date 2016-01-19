@@ -21,7 +21,7 @@
 </h2>
 <p>“红军派”起源于1960年代激进的学生运动，主要由中产阶级家庭出身的年轻人组成，他们曾把自己视为努力推翻西德资本主义的斗士。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_china_sweden_detention" target="bbc-mirror">中国：被拘瑞典活动人士危及国家安全</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中共中央台湾工作办公室、国务院台湾事务办公室副主任龚清概“涉嫌严重违纪接受组织调查”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160119_press_review" target="bbc-mirror">英媒：中国经济面临三难·英高校拟增加中餐</a>
 </h2>
