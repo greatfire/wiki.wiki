@@ -21,7 +21,7 @@
 </h2>
 <p>澳大利亚总理特恩布尔（Malcolm Turnbull）周一（1月18日）在美国华盛顿表示，中国遵守国际法，才能在和平崛起中避免冲突。</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_xiaogang" target="bbc-mirror">路透报道肖钢请辞 中国证监会否认</a>
 </h2>
