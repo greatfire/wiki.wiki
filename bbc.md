@@ -21,13 +21,13 @@
 </h2>
 <p>2016年台湾总统与立法院选举落幕，在这次的投票中，台湾的新世代选民展现了被称为“天然独”的国家认同。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_taiwan_legislative_yuan" target="bbc-mirror">台湾立法院秘书长遭到调查局搜索</a>
 </h2>
 <p>台湾立法院秘书长林钖山办公室遭到调查局突袭搜索，此一在立法院改选后的司法动作，引起议论纷纷。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160119_china_gdp" target="bbc-mirror">视频：中国去年经济增速创25年来最低</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>美国卡内基国际和平基金会研究副院长、亚洲项目主任包道格（Douglas Paal）在华盛顿对BBC中文网表示，蔡英文兑现振兴经济的竞选承诺，困难重重。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/01/160119_viewpoint_taiwan_election_tsai_ing-wen" target="bbc-mirror">观点：背着十字架走在钢索上的小英总统</a>
 </h2>
