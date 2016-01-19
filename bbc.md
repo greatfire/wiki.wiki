@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_china_economy_gdp" target="bbc-mirror">中国2015年经济增速6.9%  创25年来最低</a>
+</h2>
+<p>中国国家统计局局长王保安在周二（19日）国新办举行的新闻发布会上透露，2015年中国国内生产总值比上年增长6.9%，创25年来最低。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_australia_china_turnbull" target="bbc-mirror">澳总理：中国遵守国际法才能避免修昔底德陷阱</a>
 </h2>
 <p>澳大利亚总理特恩布尔（Malcolm Turnbull）周一（1月18日）在美国华盛顿表示，中国遵守国际法，才能在和平崛起中避免冲突。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_xiaogang" target="bbc-mirror">路透报道肖钢请辞 中国证监会否认</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160118_aiib_governance_projects" target="bbc-mirror">金立群履新 承诺亚投行“创新最佳国际准则”</a>
 </h2>
 <p>亚投行于1月16日正式开业，金立群任首任行长。截至去年4月15日，亚投行的意向创始成员国已经达到57个。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_cr_tw-election_92-consensus" target="bbc-mirror">点评中国：台湾大选-九二共识引起的反弹</a>
-</h2>
-<p>1月16日，台湾完成了一次奇异的国家认同的公民投票，得票结论非常悬殊，台湾国认同大获全胜。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
