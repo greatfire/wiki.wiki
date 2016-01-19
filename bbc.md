@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_china_sweden_detention" target="bbc-mirror">中国：被拘瑞典活动人士危及国家安全</a>
+</h2>
+<p>中国国家媒体周二报道，一名被拘禁的瑞典人被中国指为对国家安全构成威胁，这名瑞典人是一个人权组织的发起人之一。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_south_korea_jvp_hack" target="bbc-mirror">周子瑜事件发酵 韩国经纪公司网站被黑</a>
 </h2>
 <p>韩国少女团体“TWICE”的台湾女孩周子瑜“国旗道歉”事件继续发酵，她所在公司JYP Entertainment表示，其官方网站遭到黑客攻击。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>由英国创意艺术中心，香港焦媛实验剧团联合呈现的“邓丽君，我们的青春和怀念”邓丽君逝世20周年，《邓丽君》音乐剧日前在伦敦连映两场。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_hawking_risk" target="bbc-mirror">霍金：人类面临“自食恶果”的致命危险</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>德里人爱车。限号结束，出行恢复蜗牛速度。不过事实表明，天性不守规矩的德里人的确也能忍痛割爱。但靠限号治霾无异说梦。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_taiwan_shoe_church" target="bbc-mirror">特写：台湾的“玻璃鞋”教堂</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>台湾立法院秘书长林钖山办公室遭到调查局突袭搜索，此一在立法院改选后的司法动作，引起议论纷纷。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_china_corruption_shanghai" target="bbc-mirror">中国反腐：上海“首虎”艾宝俊被双开</a>
 </h2>
@@ -123,19 +129,13 @@
 </h2>
 <p>最新数字显示，中国2015年经济增速6.9%，创25年来最低。中国经济减速，全球经济亦因此受到影响。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_us_taiwan_tsai_china_douglas-paal" target="bbc-mirror">包道格：蔡英文兑现经济承诺有难度</a>
 </h2>
 <p>美国卡内基国际和平基金会研究副院长、亚洲项目主任包道格（Douglas Paal）在华盛顿对BBC中文网表示，蔡英文兑现振兴经济的竞选承诺，困难重重。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/01/160119_viewpoint_taiwan_election_tsai_ing-wen" target="bbc-mirror">观点：背着十字架走在钢索上的小英总统</a>
-</h2>
-<p>2016台湾大选有3组人马角逐总统、25个政党556人竞争113个国会席次，但66.27%的投票率虽不低，然对全民普选才仅20年，仍在跌跌撞撞中学习的台湾来说，1/3选民的政治冷感未免来得快了些。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
