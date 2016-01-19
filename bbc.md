@@ -51,7 +51,7 @@
 </h2>
 <p>由英国创意艺术中心，香港焦媛实验剧团联合呈现的“邓丽君，我们的青春和怀念”邓丽君逝世20周年，《邓丽君》音乐剧日前在伦敦连映两场。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_hawking_risk" target="bbc-mirror">霍金：人类面临“自食恶果”的致命危险</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>德里人爱车。限号结束，出行恢复蜗牛速度。不过事实表明，天性不守规矩的德里人的确也能忍痛割爱。但靠限号治霾无异说梦。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_taiwan_shoe_church" target="bbc-mirror">特写：台湾的“玻璃鞋”教堂</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>台湾立法院秘书长林钖山办公室遭到调查局突袭搜索，此一在立法院改选后的司法动作，引起议论纷纷。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_china_corruption_shanghai" target="bbc-mirror">中国反腐：上海“首虎”艾宝俊被双开</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>最新数字显示，中国2015年经济增速6.9%，创25年来最低。中国经济减速，全球经济亦因此受到影响。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_us_taiwan_tsai_china_douglas-paal" target="bbc-mirror">包道格：蔡英文兑现经济承诺有难度</a>
 </h2>
