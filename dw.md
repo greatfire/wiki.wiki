@@ -49,7 +49,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HffQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿富汗称次轮和平四方会谈取得“一定进展”</a>
 </h2>
