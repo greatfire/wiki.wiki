@@ -27,7 +27,7 @@
 </h2>
 <p>大批中东移民在2015年涌入欧洲，其中许多人骑自行车跨越俄罗斯和挪威在北极地区的边界进入挪威。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_burkina_faso_attack" target="bbc-mirror">布基纳法索酒店袭击案仍有三名枪手在逃</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中共中央台湾工作办公室、国务院台湾事务办公室副主任龚清概“涉嫌严重违纪接受组织调查”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160119_press_review" target="bbc-mirror">英媒：中国经济面临三难·英高校拟增加中餐</a>
 </h2>
