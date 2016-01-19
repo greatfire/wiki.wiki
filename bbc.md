@@ -21,7 +21,7 @@
 </h2>
 <p>中国国家统计局局长王保安在周二（19日）国新办举行的新闻发布会上透露，2015年中国国内生产总值比上年增长6.9%，创25年来最低。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_australia_china_turnbull" target="bbc-mirror">澳总理：中国遵守国际法才能避免修昔底德陷阱</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>这份报告的作者指责借用关系让富人更富的说客，以及使用避税天堂逃税的富人；但批评者说这份报告的数据“充满误导”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160118_vd_ice_chess" target="bbc-mirror">视频：看着浑身发冷！牛人泡冰桶下象棋</a>
 </h2>
