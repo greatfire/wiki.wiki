@@ -69,7 +69,7 @@
 </h2>
 <p>铜锣湾书店人员失踪事件继续发酵，香港警方发表中英文声明，称收到广东省公安厅发来的关于一名失踪人员李波的信函。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_world_afghanistan_talks" target="bbc-mirror">巴中美首轮会晤呼吁塔利班重返和谈</a>
 </h2>
