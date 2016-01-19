@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_taiwan_shoe_church" target="bbc-mirror">特写：台湾的“玻璃鞋”教堂</a>
+</h2>
+<p>一间约16米高的“玻璃鞋”教堂即将在台湾落成，这座教堂特地设计吸引女性。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_taiwan_election_china_relations" target="bbc-mirror">台湾选后观察：“天然独”与“当然统”</a>
 </h2>
 <p>2016年台湾总统与立法院选举落幕，在这次的投票中，台湾的新世代选民展现了被称为“天然独”的国家认同。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_taiwan_legislative_yuan" target="bbc-mirror">台湾立法院秘书长遭到调查局搜索</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>法国官员表示，五名外籍兵团士兵在法国阿尔卑斯山进行训练时遇雪崩死亡，另有六名士兵受伤。法国国防部长勒德里安正前往雪崩现场视察。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_china_economy_gdp" target="bbc-mirror">中国2015年经济增速6.9%  创25年来最低</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_skorea_press_taiwan" target="bbc-mirror">韩媒：周子瑜道歉风波冲击台海两岸关系</a>
 </h2>
 <p>台湾大选结果出炉后，韩国各大报皆用整版以上篇幅集中报道。“子瑜道歉影带风波”对选情造成的冲击与未来的两岸关系，是韩媒的关心焦点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_germany_africa_refugee" target="bbc-mirror">德要求北非国家接回移民 否则停止援助</a>
-</h2>
-<p>德国副总理加布里尔说，德国愿意向阿尔及利亚和摩洛哥提供发展援助，但是这两个国家的政府需要接回没有理由在德国避难的自己的国民。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
