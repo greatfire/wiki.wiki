@@ -87,7 +87,7 @@
 </h2>
 <p>引发"坚果返航"风波并导致前大韩航空副社长赵显娥获刑后，韩国公布了新的航空法规，以对付干扰飞行的乘客。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160119_coc_ana_tw_kuomintang" target="bbc-mirror">大家谈中国：国民党大败只怪党内“阿斗”！</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>英国一家主要的同性恋权益慈善组织把情报机构军情五处评为“对同性恋雇员最友善的雇主”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/01/160119_musical_denglijun_london" target="bbc-mirror">邓丽君逝世20周年 同名音乐剧伦敦献演</a>
 </h2>
