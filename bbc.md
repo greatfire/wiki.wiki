@@ -69,7 +69,7 @@
 </h2>
 <p>卡梅伦说，为英国穆斯林妇女学英语准备的两千万英镑资金将帮助解决社会隔离，并帮助她们抵御极端主义的诱惑。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_skorea_press_taiwan" target="bbc-mirror">韩媒：周子瑜道歉风波冲击台海两岸关系</a>
 </h2>
