@@ -21,7 +21,7 @@
 </h2>
 <p>中国证监会发表声明称，路透社发布的肖钢请辞的消息与事实不符。证监会已与路透社联系，要求其更正。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_world_hollande_emergency" target="bbc-mirror">奥朗德宣布法国进入经济紧急状态</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>摩洛哥官方表示，他们抓捕的一名摩洛哥裔的比利时人与发动巴西袭击事件的伊斯兰枪手和自杀爆炸者之间有直接联系。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_libo_hk" target="bbc-mirror">港警方发声明接到“李波在内地”的信函</a>
 </h2>
