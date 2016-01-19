@@ -32,13 +32,13 @@
 </h2>
 <p>周三开幕的世界经济论坛年会原定邀请朝鲜参加，平壤核试验后，论坛撤销了邀请。论坛组织者一向谨小慎微，似乎很害怕达沃斯变成争议、对抗的场所。                Michel Euler/Associated Press                世界经济论坛本周三在瑞士达沃斯召开年会。                                    Sergei Grits/Associated Press                    朝鲜外相李洙墉。本月初朝鲜进行核试验后，世界经济论坛撤销了对李洙墉的邀请。                    邀请已经发出，但两...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160119/c19chinagdp/" target="nyt-mirror">中国经济增速创2009年以来新低</a>
 </h2>
 <p>官方数据显示，中国第四季度GDP增速6.8%，为2009年3月以来的最低值。2015年全年，中国经济增速为6.9%，低于政府7%的目标。                Wang Zhao/Agence France-Presse — Getty Images                北京证券交易所内的一位投资者。近几周来，受中国股市动荡及人民币汇率浮动的影响，投资者感到紧张不安。                香港——中国第四季度国内生产总值(GDP)增速达到自2009年以来的最低速，这一增速不太可能使投资者们安心，认为世界第二大经济体一切顺利。官方于周二发布的数据显示，中国第四季度GD...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160119/t19bookawards/" target="nyt-mirror">全美书评人协会奖公布年度图书提名</a>
 </h2>
