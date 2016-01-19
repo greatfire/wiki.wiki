@@ -21,13 +21,13 @@
 </h2>
 <p>一间约16米高的“玻璃鞋”教堂即将在台湾落成，这座教堂特地设计吸引女性。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_taiwan_election_china_relations" target="bbc-mirror">台湾选后观察：“天然独”与“当然统”</a>
 </h2>
 <p>2016年台湾总统与立法院选举落幕，在这次的投票中，台湾的新世代选民展现了被称为“天然独”的国家认同。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_taiwan_legislative_yuan" target="bbc-mirror">台湾立法院秘书长遭到调查局搜索</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>法国总统奥朗德希望通过一项20亿欧元的就业促进计划将法国带出“经济紧急状态”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160118_world_morocco_arrest" target="bbc-mirror">巴黎袭击嫌疑人摩洛哥被抓</a>
 </h2>
