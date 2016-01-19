@@ -44,7 +44,13 @@
 </h2>
 <p>这是12月20日深圳建筑渣土滑坡事故后，第一次有政府官员被追责。被起诉者级别不高，是区级和市级官员。深圳事故造成至少69人丧生，仍有八人失踪。                Kim Kyung-Hoon/Reuters                中国深圳上月发生的渣土场崩塌事件造成至少69人遇难，一批政府官员因此事遭到起诉。                北京——本周一，官方通讯社新华社报道，中国当局因深圳滑坡事件起诉了十多名政府官员。上个月南部城市深圳的一堆建筑垃圾滑坡，造成大量人员死伤。12月20日的灾难造成至少69人丧生，至今仍有八人失踪。最高人民检察院采取的举措是首次有官员因这场灾...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20160119/t19fat/" target="nyt-mirror">肥胖遭时尚界的排挤史</a>
+</h2>
+<p>曾经，胖女人会遭到讥讽，被认为怪异不得体。如今，肥胖或许已不再是那么耻辱的事，但那也只是时尚界之外的世界。即便启用“特大号”的模特，也需要把她们的赘肉遮起来。                Refinery29, via 80WSE Gallery                “超越尺寸：时尚与特大号女人”展览上展出了一组特大号秀台模特的照片。那些照片首次出现是在Refinery29网站的一组幻灯里。模特们的赘肉被巧妙地用衬料遮盖或掩饰。                                    Jean Paul Gaultier, via 80WSE Gallery     ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160119/t19bookawards/" target="nyt-mirror">美国国家图书评论界奖提名公布</a>
 </h2>
@@ -141,12 +147,6 @@
 <p>人们常常会忘记，69岁的大卫·鲍伊一直是个纽约客。几乎没有人在街头见过他。为什么一个大牌明星能够大摇大摆地穿行入市而依然避人眼目？为什么没有人能认出他来？                    Masayoshi Sukita, via Morrison Hotel Gallery                    1989年的大卫·鲍伊。他在纽约市居住了20余年。                                        Art Zelin/Getty Images                    大卫·鲍伊在纽约上东城卡莱尔饭店外，时间大约是1980年。   ...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160118/c18shenzhen/" target="nyt-mirror">深圳滑坡再曝监管漏洞：安全预警屡遭无视</a>
-</h2>
-<p>负责监察工程的公司曾多次警告，渣土场存在各种风险，相关部门也曾承诺采取措施处理隐患，却不了了之。调查还显示项目的很多做法涉及文件篡改和身份作假。                China Stringer Network/Reuters                12月21日，消防员在中国深圳被摧毁建筑的废墟中搜寻幸存者。                                    China Stringer Network/Reuters                    上个月，在中国深圳开展搜救任务期间，救援人员在倒塌建筑的废墟中睡觉休息。              ...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
