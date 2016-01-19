@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_is_john_dead" target="bbc-mirror">IS证实“圣战约翰”遭美军空袭丧生</a>
+</h2>
+<p>“伊斯兰国”（IS）通过自己的网络杂志《达比克》证实，英籍武装分子“圣战约翰”恩瓦济已经在去年11月份美军发动的一次无人机空袭中死亡。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_norway_russia_refugee" target="bbc-mirror">挪威开始向俄国遣返数千有俄国签证移民</a>
 </h2>
 <p>大批中东移民在2015年涌入欧洲，其中许多人骑自行车跨越俄罗斯和挪威在北极地区的边界进入挪威。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_taiwan_election_china_relations" target="bbc-mirror">台湾选后观察：“天然独”与“当然统”</a>
 </h2>
 <p>2016年台湾总统与立法院选举落幕，在这次的投票中，台湾的新世代选民展现了被称为“天然独”的国家认同。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_taiwan_legislative_yuan" target="bbc-mirror">台湾立法院秘书长遭到调查局搜索</a>
-</h2>
-<p>台湾立法院秘书长林钖山办公室遭到调查局突袭搜索，此一在立法院改选后的司法动作，引起议论纷纷。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
