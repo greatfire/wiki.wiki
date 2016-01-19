@@ -39,7 +39,7 @@
 </h2>
 <p>法国官员表示，五名外籍兵团士兵在法国阿尔卑斯山进行训练时遇雪崩死亡，另有六名士兵受伤。法国国防部长勒德里安正前往雪崩现场视察。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_china_economy_gdp" target="bbc-mirror">中国2015年经济增速6.9%  创25年来最低</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>摩洛哥官方表示，他们抓捕的一名摩洛哥裔的比利时人与发动巴西袭击事件的伊斯兰枪手和自杀爆炸者之间有直接联系。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_libo_hk" target="bbc-mirror">港警方发声明接到“李波在内地”的信函</a>
 </h2>
