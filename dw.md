@@ -17,6 +17,98 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hfr7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧中世贸争端 中国首战首胜</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）世界贸易组织本周一（1月18日）判决欧盟对中国产钢铁紧固件实施反倾销措施的做法违反世贸组织的规则。路透社报道称，由此，中国可以要求对欧盟相关的反倾销措施进行制裁。</p>
+<p>
+自从中国2001年加入世界贸易组织以来，从没有要求过该组织实施贸易制裁。但随着这一长达7年的争端案尘埃落定，中国理论上可以申请获得赔偿。</p>
+<p>
+<b>中国业界"强烈不满"</b></p>
+<p>
+中国商务部条法司负责人在一份官方声明中指出，欧盟从2009年1月30日起对自中国进口的钢铁紧固件产品征收高达85%的反倾销税，这直接影响了中国近10亿美元的出口，以及上千家紧固件企业的生存和超过十万人就业，对中国产业造成巨大经济损失，中国业界对此"强烈不满"。</p>
+
+<div class="picBox	
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,15581596_4,00.jpg" alt="Symbolbild China WTO" title="中国加入世贸组织将满15年"><p>中国加入世贸组织将满15年</p>
+</div>
+<p>据中国商务部发布的信息，中国政府于2009年7月31日将欧方措施诉诸世贸组织争端解决机制，并于原审专家组和上诉阶段接连胜诉。此后，欧方为执行原审专家组和上诉机构裁决修改了欧盟《反倾销基本条例》，调整了原有歧视性单独税率规定，但通过再调查对中国紧固件继续维持反倾销措施。中国政府将欧方再调查措施继续诉诸世贸争端解决机制。</p>
+<p>
+中国商务部在声明中表态称，中国在紧固件争端中的胜诉，充分说明了部分贸易伙伴对中国产品和企业实施歧视性调查做法和反倾销措施是缺乏多边法律基础和无法获得世贸组织认可的。商业部要求欧方认真遵守世贸组织上诉机构作出的最新裁决，尽快撤销目前对中国紧固件产品仍在实施的违规反倾销措施。否则"中方将保留在世贸组织争端解决框架下采取进一步行动的权利。"</p>
+<p>
+据路透社对国际贸易中心的数据分析结果。2008年中国向欧盟的该产品出口总量曾创下新高，超过10亿美元。但自从欧盟对中国产品征收惩罚性关税后，出口总额减少了大约两亿美金。国际贸易中心是联合国与世界贸易组织共同成立的机构。</p>
+<p>
+<b>欧盟事与愿违</b></p>
+<p>
+根据世界贸易组织的规则，成员国可以对"倾销"或以不公平的低价出口产品的做法进行惩罚，防止其他成员国以人为压低价格的做法故意打压其外国竞争对手。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E4%B8%8B%E5%8D%8A%E5%B9%B4%E5%86%B3%E5%AE%9A%E6%98%AF%E5%90%A6%E7%BB%99%E4%BA%88%E4%B8%AD%E5%9B%BD%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E%E5%9C%B0%E4%BD%8D/a-18976069" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟下半年决定是否给予中国市场经济地位</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧盟首次就是否给予中国市场经济地位举行磋商。不过，决定预计将在下半年作出。欧盟制造业要求维持现状。 (13.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E4%B8%AD%E8%A7%A3%E5%86%B3%E8%91%A1%E8%90%84%E9%85%92%E8%B4%B8%E6%98%93%E4%BA%89%E8%AE%AE/a-17513773" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧、中解决葡萄酒贸易争议</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>多年里，欧盟和中国之间贸易争议不断，去年更一度达到高潮。作为对欧盟对廉价中国光伏板征收惩罚性关税的报复，中国启动对来自欧盟成员国葡萄酒倾销行为调查。现在，双方似乎已重归于好，消除了葡萄酒贸易争端
+(21.03.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E4%B8%AD%E8%AF%95%E5%9B%BE%E4%BF%AE%E5%A4%8D%E8%B4%B8%E6%98%93%E5%85%B3%E7%B3%BB/a-17182761" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧中试图修复贸易关系</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧盟与中国在布鲁塞尔举行经贸高层对话，中方表达改善双边贸易关系的意愿。欧盟则表示希望北京方面取消对欧洲企业在华投资的限制，并警告针有关电信企业的贸易争议还没有解决。 (25.10.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%96%E7%95%8C%E8%B4%B8%E6%98%93%E7%9A%84%E6%96%B0%E7%8E%B0%E5%AE%9E/a-17104130" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“世界贸易的新现实”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>伴随着大国崛起，中国在世界各领域的话语权都在增加。德语媒体认为，中国改变了世界贸易规则。今年的欧中贸易争端，给欧盟和世贸上了一课。
+(21.09.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>但反倾销措施受到严格的法律限制。在此次欧中就钢铁紧固件产品出口的贸易争端中，中国指责欧盟的做法违反规则，世贸组织的仲裁机构同意了中方的立场。</p>
+<p>
+路透社就此报道称，欧盟的申诉事与愿违。世贸组织改变了之前对欧盟有利的多处判决内容，加大了对欧盟的管制力度。路透社曾要求采访一位欧盟贸易官员，但后者拒绝就此表态。</p>
+<p>
+<b>争执的核心</b></p>
+<p>
+欧盟方面的核心论点之一是需要用印度的相关产品价格作为参照来评定中国产品的价格是否为倾销价。理由是中国还不是世界贸易组织规则框架所承认的"市场经济"，所以其自身价格不具备参考价值。</p>
+<p>
+但中方表示中国将从2016年12月开始有权获得"市场经济地位"。这距离中国加入世贸组织有15年的时间，同时也将迫使欧盟承认中国出口商品的票面价值，否则将面对更多与中国的世贸纠纷。</p>
+<p>
+北京方面称中国市场经济地位应该是一个自动化的过程，但欧盟方面仍在就是否予以承认展开讨论。</p>
+<p>
+锦天城律师事务所的经理合伙人傅东辉在商务部记者会上表示，世贸组织周一公布的最新裁定有利于中国有关获得市场经济地位的立场。该决定将颠覆欧盟的"替代国制度"，强力助推中国在年底获得市场经济地位。</p>
+<p>
+"替代国制度"是指针对来自于非市场经济体的商品，在确定其正常价值时，不使用其出口国商品的实际成本，而选择一个市场经济第三国或进口国的同类相似商品价格，作为计算正常价值的方法，所被采用的市场经济国家通常称为"替代国"。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hfq9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：蔡英文为何不接受“多数党组阁”？</a>
 </h2>
 <p>
@@ -54,7 +146,7 @@
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HfoU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两名前中国高官被“双开”</a>
 </h2>
@@ -744,39 +836,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hf3E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">亚投行正式开业 拟年内批准首批贷款</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在提出筹建亚投行的倡议两年后，由57国加入的亚投行于1月16日正式开业。亚投行法定股本为1000亿美元，中国占总股本金的约30%，是亚投行最大的股东。</p>
-<p>
-中国国家主席习近平在开业致辞中表示，"亚洲基础设施融资需求巨大"，"新老机构互补空间巨大，可以通过开展联合融资、知识共享、能力建设等多种形式的合作和良性竞争"。他还表示，中国作为亚投行倡议方，在银行成立后，除按期缴纳股本金之外，还将向银行即将设立的项目准备特别基金出资5000万美元，用于支持欠发达成员国开展基础设施项目准备。</p>
-<p>
-中国财政部部长楼继伟在接受《经济日报》采访时说，他将担任亚投行中国理事，财政部副部长史耀斌将担任副理事，代表中方参与亚投行的治理和重大事项决策。楼继伟还表示，作为亚投行第一大股东，中方将向亚投行提供最大的资金支持，中国的股本金占亚投行总股本金30.34%，首笔11.91亿美元股本金已缴付到位。此外，作为东道国，中方将为亚投行提供临时和永久性办公场所。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18985716/18985113" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18985113_404,00.jpg" alt="China AIIB Entwicklungsbank Jin Liqun" title="亚投行首任行长金立群"></a>
-<p>亚投行首任行长金立群</p>
-</div> 
-<p>
-<b>金立群任亚投行首任行长</b></p>
-<p>
-亚投行开业仪式后还举行了理事会成立大会并选举曾在世行和亚行担任要职的金立群为亚投行首任行长。在本周日首次新闻发布会上，金立群表示，亚投行力争在年内批准首批贷款。他还表示，亚洲面临"严重的基础设施瓶颈"，亚投行欢迎美国和日本加入该机构。</p>
-<p>
-<b>简单贷款人？</b></p>
-<p>
-本月初，亚洲发展银行行长中尾武彦（Takehiko Nakao）表示，亚洲开发银行和亚投行可以起到互补作用。出于对中国在亚洲影响力加强的担忧，美国和日本拒绝加入亚投行。</p>
-<p>
-习近平在亚投行开业致辞中表示，"各成员国遵循多边程序，协力推进各项筹建议程，使亚投行在治理结构、业务政策、保障和采购政策、人力资源管理等方面都体现出国际性、规范性、高标准。"尽管如此，对亚投行持怀疑态度的不仅包括中国的地缘政治对手美国和日本。一个位于菲律宾的非政府组织--亚洲开发银行非政府组织论坛表示，担心亚投行会更多扮演简单的贷款人的角色，而不是发展银行的角色。</p>
-
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
