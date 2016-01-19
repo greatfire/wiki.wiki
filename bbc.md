@@ -33,7 +33,7 @@
 </h2>
 <p>中国国家媒体周二报道，一名被拘禁的瑞典人被中国指为对国家安全构成威胁，这名瑞典人是一个人权组织的发起人之一。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_south_korea_jvp_hack" target="bbc-mirror">周子瑜事件发酵 韩国经纪公司网站被黑</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>一间约16米高的“玻璃鞋”教堂即将在台湾落成，这座教堂特地设计吸引女性。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_taiwan_election_china_relations" target="bbc-mirror">台湾选后观察：“天然独”与“当然统”</a>
 </h2>
