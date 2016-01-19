@@ -24,7 +24,7 @@
 </h2>
 <p>//@黎津平老师: 当过委员长和总理的人还专门挂个勋章。汪某兴也爱干这事。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3933019833949947" target="freeweibo-mirror">SPAM //@剑君DV://@织梦作坊:[闭嘴]//@荒堂…</a>
 </h2>
