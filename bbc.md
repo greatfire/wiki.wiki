@@ -21,7 +21,7 @@
 </h2>
 <p>中国国家统计局局长王保安在周二（19日）国新办举行的新闻发布会上透露，2015年中国国内生产总值比上年增长6.9%，创25年来最低。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_australia_china_turnbull" target="bbc-mirror">澳总理：中国遵守国际法才能避免修昔底德陷阱</a>
 </h2>
