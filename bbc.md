@@ -27,7 +27,7 @@
 </h2>
 <p>法国总理瓦尔斯在向议会介绍事件经过时说，有6名枪手参加了攻击行动，其中三人被打死，三人在逃。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_germany_red_army_robbery" target="bbc-mirror">德国前极左集团成员老年缺钱抢劫押钞车</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中国经济2015年的增长率由2014年的7.3%下降到了6.9%，中国经济增长放慢对世界有何影响？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_syrian_refugees_belgium" target="bbc-mirror">网友来稿：我和难民做邻居</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>英国一家主要的同性恋权益慈善组织把情报机构军情五处评为“对同性恋雇员最友善的雇主”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/01/160119_musical_denglijun_london" target="bbc-mirror">邓丽君逝世20周年 同名音乐剧伦敦献演</a>
 </h2>
