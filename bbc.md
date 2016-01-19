@@ -81,7 +81,7 @@
 </h2>
 <p>香港评论界对于李波失踪事件甚为愤慨，担心若是内地人员来港执法，损害了香港高度自治，令“一国两制”受到冲击。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_nut_rage_law" target="bbc-mirror">防“坚果门”重演 韩国实施航空保安法</a>
 </h2>
