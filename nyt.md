@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160119/t19bookawards/" target="nyt-mirror">美国国家图书评论界奖提名公布</a>
+</h2>
+<p>美国国家图书评论界奖公布了提名名单，已获得国家图书奖的塔-奈希西·科茨或将把最佳评论书籍奖也收入囊中。奖项评审团由评论家和书评编辑组成，结果将于3月17日公布。                Gabriella Demczuk for The New York Times                2015年的塔-奈希西·科茨(Ta-Nehisi Coates)。                已凭借《在我和世界之间》(Between the World and Me)获得国家图书奖(National Book Award)的塔-奈希西·科茨(Ta-Nehisi Coates)，现在有可能...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160119/c19hulse/" target="nyt-mirror">美总统身世论引争议：“生来即公民”被指过时</a>
 </h2>
 <p>和即将卸任的奥巴马一样，共和党总统候选人克鲁兹也因“生来即为公民”这一总统资质要求遭到质疑。有学者称该条款在当代语境下已经过时，但一系列因素让移除它也不容易。                Eric Thayer for The New York Times                本月，参议院特德·克鲁兹在竞选期间在艾奥瓦州韦弗利停留。他出生在加拿大，母亲是美国人，父亲是古巴人。                                    T.J. Kirkpatrick/Getty Images                    康涅狄格州的民主党众议员吉姆·海姆斯（右...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160118/c18shenzhen/" target="nyt-mirror">深圳滑坡再曝监管漏洞：安全预警屡遭无视</a>
 </h2>
 <p>负责监察工程的公司曾多次警告，渣土场存在各种风险，相关部门也曾承诺采取措施处理隐患，却不了了之。调查还显示项目的很多做法涉及文件篡改和身份作假。                China Stringer Network/Reuters                12月21日，消防员在中国深圳被摧毁建筑的废墟中搜寻幸存者。                                    China Stringer Network/Reuters                    上个月，在中国深圳开展搜救任务期间，救援人员在倒塌建筑的废墟中睡觉休息。              ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160118/c18heng/" target="nyt-mirror">联合国的谴责吓不着平壤（漫画）</a>
-</h2>
-<p>1月初，朝鲜再次进行核试验，并对外宣称成功引爆了氢弹。事后，联合国很快对朝鲜发出了新的谴责。平壤发展核武器的计划仍在继续。                Heng                                朝鲜1月初进行的核试验立即招致了联合国安理会的又一次谴责。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
