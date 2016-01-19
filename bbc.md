@@ -63,7 +63,7 @@
 </h2>
 <p>摩洛哥官方表示，他们抓捕的一名摩洛哥裔的比利时人与发动巴西袭击事件的伊斯兰枪手和自杀爆炸者之间有直接联系。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160118_libo_hk" target="bbc-mirror">港警方发声明接到“李波在内地”的信函</a>
 </h2>
