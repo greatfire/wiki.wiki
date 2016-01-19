@@ -32,7 +32,7 @@
 </h2>
 <p>周三开幕的世界经济论坛年会原定邀请朝鲜参加，平壤核试验后，论坛撤销了邀请。论坛组织者一向谨小慎微，似乎很害怕达沃斯变成争议、对抗的场所。                Michel Euler/Associated Press                世界经济论坛本周三在瑞士达沃斯召开年会。                                    Sergei Grits/Associated Press                    朝鲜外相李洙墉。本月初朝鲜进行核试验后，世界经济论坛撤销了对李洙墉的邀请。                    邀请已经发出，但两...</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160119/c19chinagdp/" target="nyt-mirror">中国经济增速创2009年以来新低</a>
 </h2>
