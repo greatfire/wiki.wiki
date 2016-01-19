@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_burkina_faso_attack" target="bbc-mirror">布基纳法索酒店袭击案仍有三名枪手在逃</a>
+</h2>
+<p>法国总理瓦尔斯在向议会介绍事件经过时说，有6名枪手参加了攻击行动，其中三人被打死，三人在逃。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_germany_red_army_robbery" target="bbc-mirror">德国前极左集团成员老年缺钱抢劫押钞车</a>
 </h2>
 <p>“红军派”起源于1960年代激进的学生运动，主要由中产阶级家庭出身的年轻人组成，他们曾把自己视为努力推翻西德资本主义的斗士。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>韩国少女团体“TWICE”的台湾女孩周子瑜“国旗道歉”事件继续发酵，她所在公司JYP Entertainment表示，其官方网站遭到黑客攻击。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_china_growth_down" target="bbc-mirror">中国经济放缓：是阵痛还是深层衰退？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_china_corruption_shanghai" target="bbc-mirror">中国反腐：上海“首虎”艾宝俊被双开</a>
 </h2>
 <p>上海首名落马的省部级官员——副市长艾宝俊被中共中央纪律检查委员会开除党籍公职，移送司法处理。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160119_china_gdp" target="bbc-mirror">视频：中国去年经济增速创25年来最低</a>
-</h2>
-<p>最新数字显示，中国2015年经济增速6.9%，创25年来最低。中国经济减速，全球经济亦因此受到影响。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
