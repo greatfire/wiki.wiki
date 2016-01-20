@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160120/c20pakistan/" target="nyt-mirror">巴基斯坦大学校园遭袭，至少22人死亡</a>
+</h2>
+<p>据巴基斯坦官方称，武装人员于周三上午袭击了该国西北部查沙达的帕夏汗大学。遇难者包括两名女性学生和一名高级教职人员、四名保安。巴基斯坦塔利班声称对此事负责。                A Majeed/Agence France-Presse — Getty Images                周三，营救人员携袭击受害者在巴基斯坦西北部的帕夏汗大学外围。                                    A Majeed/Agence France-Presse — Getty Images                    周三，持枪者袭击校园后，帕夏汗大学...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160120/c20pakistan/" target="nyt-mirror">巴基斯坦大学校园遭袭，至少19人死亡</a>
 </h2>
 <p>据巴基斯坦官方称，武装人员于周三上午袭击了该国西北部查沙达的帕夏汗大学。遇难者包括两名女性学生和一名高级教职人员、四名保安。巴基斯坦塔利班声称对此事负责。                A Majeed/Agence France-Presse — Getty Images                周三，营救人员携袭击受害者在巴基斯坦西北部的帕夏汗大学外围。                                    A Majeed/Agence France-Presse — Getty Images                    周三，持枪者袭击校园后，帕夏汗大学...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160119/c19shenzhen/" target="nyt-mirror">深圳滑坡事件十余官员被起诉</a>
 </h2>
 <p>这是12月20日深圳建筑渣土滑坡事故后，第一次有政府官员被追责。被起诉者级别不高，是区级和市级官员。深圳事故造成至少69人丧生，仍有八人失踪。                Kim Kyung-Hoon/Reuters                中国深圳上月发生的渣土场崩塌事件造成至少69人遇难，一批政府官员因此事遭到起诉。                北京——本周一，官方通讯社新华社报道，中国当局因深圳滑坡事件起诉了十多名政府官员。上个月南部城市深圳的一堆建筑垃圾滑坡，造成大量人员死伤。12月20日的灾难造成至少69人丧生，至今仍有八人失踪。最高人民检察院采取的举措是首次有官员因这场灾...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20160119/t19fat/" target="nyt-mirror">肥胖遭时尚界的排挤史</a>
-</h2>
-<p>曾经，胖女人会遭到讥讽，被认为怪异不得体。如今，肥胖或许已不再是那么耻辱的事，但那也只是时尚界之外的世界。即便启用“特大号”的模特，也需要把她们的赘肉遮起来。                Refinery29, via 80WSE Gallery                “超越尺寸：时尚与特大号女人”展览上展出了一组特大号秀台模特的照片。那些照片首次出现是在Refinery29网站的一组幻灯里。模特们的赘肉被巧妙地用衬料遮盖或掩饰。                                    Jean Paul Gaultier, via 80WSE Gallery     ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
