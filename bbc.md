@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_greece_cosco_port" target="bbc-mirror">希腊批准中远集团购买比雷埃夫斯港股权</a>
+</h2>
+<p>中国中远集团（COSCO）在成功完成这项交易之后，将会全面控制比雷埃夫斯港这个通往亚洲、东欧和北非的门户。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_kabul_suicide_bombing" target="bbc-mirror">喀布尔自杀爆炸致七名电视台员工身亡</a>
 </h2>
 <p>塔利班宣称对此次事件负责。此前，塔利班曾因该电视台9月份的一则新闻报道而威胁其可能受到攻击。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>最新研究发现，有心房颤动的女性患致命心脏病或中风的可能性高出男性一倍。专家们提醒医生关注这一最新发现，</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_taiwan_zhang_rongfa_death" target="bbc-mirror">台湾“世界船王”张荣发病逝享寿90岁</a>
 </h2>
@@ -129,13 +135,7 @@
 </h2>
 <p>中国给达沃斯经济论坛吹来一股寒风，令人战栗。中国经济对世界的影响究竟有多大？英国报章提出不同观点。</p>
 <p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_pakistan_university_attacked" target="bbc-mirror">巴基斯坦西北一大学遭袭击19死17伤</a>
-</h2>
-<p>巴基斯坦西北部贾尔瑟达的帕夏汗大学发生疑似塔利班激进民兵发动的枪击案。校园内的枪战已经停止，政府军士兵仍在校园里展开搜索行动。</p>
-<p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
