@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160119/c19zika/" target="nyt-mirror">里约奥运会在即，兹卡病毒肆虐拉美</a>
+</h2>
+<p>兹卡病毒由蚊子传播，可能导致婴儿出生时患有脑损伤。美国对计划前往拉美的孕妇发出警告。随着里约奥运会临近，该地区国家应对蚊媒传播疾病的能力引发担忧和争论。                Ernesto Benavides/Agence France-Presse — Getty Images                上周五，专业人士在秘鲁首都利马郊区的一个墓地开展熏蒸作业。美国疾病控制与预防中心提醒孕妇不要前往十多个拉美国家，因为蚊子在那里传播的疾病可能引发婴儿畸形。                                    Nelson Almeida/Agence Fran...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160119/t19bookawards/" target="nyt-mirror">全美书评人协会奖公布年度图书提名</a>
 </h2>
 <p>全美书评人协会奖公布了提名名单，已获得国家图书奖的塔-奈希西·科茨或将把最佳评论书籍奖也收入囊中。该奖评审团由评论家和书评编辑组成，结果将于3月17日公布。                Gabriella Demczuk for The New York Times                2015年的塔-奈希西·科茨(Ta-Nehisi Coates)。                已凭借《在我和世界之间》(Between the World and Me)获得国家图书奖(National Book Award)的塔-奈希西·科茨(Ta-Nehisi Coates)，现在有可能把全...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160119/c19chinataiwan/" target="nyt-mirror">台湾大选后，中国大陆网民骂国民党软弱</a>
 </h2>
 <p>在国内网络论坛上，中国人对民进党赢得选举的反应大多比较负面。很多人质问国民党为什么不旗帜鲜明地倡导两岸统一，回应民进党的政治立场。                Reuters                蔡英文周一在台北民进党总部。两天前她当选台湾总统。                蔡英文当选台湾新任总统一事，周一在中国大陆得到稀稀落落且多半偏于不满的评论。这显示了中国对这个总统候选人缺少兴趣，她所属政党的本土保护倾向令许多中国民众无法理解。这也显示了共产党为了这个他们不乐于见到的选举结果对新闻媒体与网络论坛所展开的审查。许多发言议论这次选举的网民，因为国民党败选的缘故，对其加以强烈抨击...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160119/cc19bits-whatsapp/" target="nyt-mirror">WhatsApp计划取消收费（英文）</a>
-</h2>
-<p>即时通讯应用WhatsApp将取消每人99美分的年费，探索一种新型的盈利模式，包括向希望获取用户联系方式的银行、航空公司收取费用。（中文网欢迎读者试译本文。）                Tobias Hase/DPA, via Agence France-Presse — Getty Images                WhatsApp公司创始人、首席执行官简·库姆周一在慕尼黑参加一个会议时讲话。                摘要：即时通讯应用WhatsApp将取消每人99美分的年费，探索一种新型的盈利模式，包括向希望获取用户联系方式的银行、航空公司收取费用。MUNICH — W...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
