@@ -75,7 +75,7 @@
 </h2>
 <p>新媒体法调控国人谈性，推出时机与动机引起热议。记者慨叹，难道不久还要由警察裁决谁人上天堂、政府指令何时可享床第欢？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_background_china_rights_lawyers_count" target="bbc-mirror">新闻背景：北京锋锐律师事务所人员抓捕情况</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>本周，中国国家主席习近平在沙特阿拉伯、埃及与伊朗三国展开国事访问。中国最高领导人访问中东并不常见，加之这是开年来中国外交的第一场行动，习近平的这次中东之行备受关注。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_bbc_journalist_usa_visa" target="bbc-mirror">BBC波斯语记者试图前往美国受阻</a>
 </h2>
