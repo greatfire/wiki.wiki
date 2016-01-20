@@ -81,7 +81,7 @@
 </h2>
 <p>“伊斯兰国”（IS）通过自己的网络杂志《达比克》证实，英籍武装分子“圣战约翰”恩瓦济已经在去年11月份美军发动的一次无人机空袭中死亡。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_norway_russia_refugee" target="bbc-mirror">挪威开始向俄国遣返数千有俄国签证移民</a>
 </h2>
