@@ -45,7 +45,7 @@
 </h2>
 <p>中国国家媒体周二报道，一名被拘禁的瑞典人被中国指为对国家安全构成威胁，这名瑞典人是一个人权组织的发起人之一。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_south_korea_jvp_hack" target="bbc-mirror">周子瑜事件发酵 韩国经纪公司网站被黑</a>
 </h2>
