@@ -57,7 +57,7 @@
 </h2>
 <p>中国经济2015年的增长率由2014年的7.3%下降到了6.9%，中国经济增长放慢对世界有何影响？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_syrian_refugees_belgium" target="bbc-mirror">网友来稿：我和难民做邻居</a>
 </h2>
