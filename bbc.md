@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160120_report_savile_bbc" target="bbc-mirror">萨维尔调查报告“将批评BBC的企业文化”</a>
+</h2>
+<p>英国警方在2013年1月发布的一份报告称，萨维尔性侵行为长达50年，受害者最小年龄8岁。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_ninth_planet" target="bbc-mirror">美国天文学家声称太阳系存在第九颗行星</a>
+</h2>
+<p>加州理工学院（Caltech）的研究小组说，他们还没有直接的观测结果证明这颗行星的存在，但是他们能够通过其他遥远天体的运行得出上述结论。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/01/160120_nta_downtown_abbey" target="bbc-mirror">《唐顿庄园》获英国国家电视奖最佳戏剧奖</a>
 </h2>
 <p>这意味着《唐顿庄园》过去五年中连续四年打败了BBC的《神秘博士》（Doctor Who）、《急诊室》（Casualty），以及独立电视台的《小镇疑云》（Broadchurch）等剧集。</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>英国气象办公室（Met Office）的数据显示，2015年的平均气温比1961年到1990年的长期平均气温高出0.75摄氏度。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_china_saudi_refinery" target="bbc-mirror">习近平结束沙特访问 中沙炼厂投产启动</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>越南一只象征民族独立的斑鳖本周被发现在栖息湖中死亡，被认为是不祥的征兆,与即将举行的党代会也牵上了关系。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_china_rights_sweden" target="bbc-mirror">中国拘瑞典人权活动人士 欧盟表深切关注</a>
-</h2>
-<p>欧盟驻中国大使史伟表示对中国打击人权活动人士，包括拘禁数位欧盟国家的公民表示“深切关注”。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_taiwan_kmt_hung" target="bbc-mirror">洪秀柱宣布参选党主席 发誓重建国民党</a>
-</h2>
-<p>台湾立法院副院长洪秀柱宣布参选国民党主席。她表示，国民党在大选遭遇空前溃败，如果再不洗心革面，国民党恐怕将被扫入历史的灰烬之中。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
