@@ -17,6 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HgJY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平访沙特 获勋章、谈也门</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）路透社1月20日报道说，习近平在访问沙特阿拉伯首日时释放出支持也门政府的信号。<br><br>
+也门政府从去年以来与被普遍认为是受伊朗什叶派政权支持的胡塞武装交战。去年10月，也门政府宣布与伊朗断绝外交关系。也门总统哈迪目前正在该国南部港口城市亚丁。<br><br><br>
+路透社20日的报道说，习近平与沙特国王萨勒曼19日晚进行了会谈。中国外交部官网在两位元首会谈之后发表了双方关于建立全面战略伙伴关系的联合声明，“双方强调维护也门统一、独立和主权的坚定立场，要求也门各社会、宗教、政治派别维护自身民族团结，避免采取任何可能造成也门社会分裂和混乱的决定。”声明中双方同时强调“支持也门合法政权，支持联合国安理会有关决议及海合会关于也门的倡议。”<br><br>
+《环球时报》20日报道说，沙特国王萨勒曼在与习近平会谈后向习近平授予阿卜杜勒-阿齐兹勋章，这是沙特最高级别的勋章。<br><br>
+沙特逊尼派政府是为也门政府提供支持的领头国家。沙特与伊朗也是多年处于关系僵持的两国。本周末，习近平在短访埃及之后也将抵达德黑兰对伊朗进行访问。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18990572/18970030" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18970030_401,00.jpg" alt="Jemen - Zerstörte Gebäude in Sanaa" title="也门首都萨那遭战火摧残"></a>
+<p>也门首都萨那遭战火摧残</p>
+</div>
+<p><br>
+习近平此次访问沙特是自2009年时任中国国家主席胡锦涛之后沙特再度迎来中国国家主席访问。而上一位访问伊朗的中国国家主席则是江泽民、于2002年对伊朗进行了访问。<br><br>
+习近平出任中国国家主席的首次中东之行选择了访问沙特和伊朗两国，被外界评价为是在中东寻求平衡的外交之旅。<br><br><br>
+中国同时希望能在解决叙利亚危机中扮演更重要的角色。今年年初，中国外长王毅刚刚会见了应中国人民外交学会邀请访华的叙利亚反对派组织“反对派和革命力量全国联盟”主席胡杰一行。<br><br>
+习近平在与沙特国王会谈时，双方也对叙利亚的局势表达了担忧。双方联合声明中也重申“应尽快以和平方式政治解决叙利亚问题，全面落实2012年6月30日第一次日内瓦会议公报、2015年叙利亚问题国际支持小组两份维也纳会议公报和安理会第2254号决议。同时强调应继续向叙利亚难民提供人道主义援助和救济，鼓励国际社会提供更多支持。”<br><br><br><em><strong>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</strong></em></p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HgEM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">当今德国仍有“红军旅”？</a>
 </h2>
 <p>
@@ -920,69 +947,6 @@ rechts
 近5年内，全球62名富豪的财富增至1.76万亿美元。而同一时期内，贫困人群的财富下降了41%，减少了约1万亿美元--尽管全球人口的数量在这段时间内增多了4亿。</p>
 <p>
 《联合早报》周一相关文章指出，这62人当中，近一半人来自美国，17人来自欧洲，其他人来自中国、巴西、墨西哥、日本和沙特阿拉伯。</p></p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HfGf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：中东有风险，但是可控</a>
-</h2>
-<p>
-<p>
-<b>德国之声：叙利亚冲突爆发后，我们看到中国在该地区越发积极起来。中国国家主席习近平周二出访沙特、伊朗和埃及。这是否意味着中国外交策略的转变，变得更为积极地参与中东事务？</b></p>
-<p>
-李国富：中国事实上一直在积极参与中东事务，尤其在新领导上台后，中国一直采取积极进取的中东政策。这并不是从叙利亚冲突才开始，比如，中国积极推动了有关伊朗核问题的谈判。但可以肯定的是，习近平主席对中东3国的访问，一定会推动和拉近中国同中东地区、特别是阿拉伯国家的关系，会将双方的合作关系推上一个新的历史高度。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B7%AF%E9%80%8F%E7%A4%BE%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%89%AE%E6%BC%94%E4%B8%AD%E4%B8%9C%E5%8D%8F%E8%B0%83%E5%91%98/a-18982594" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">路透社：习近平扮演中东“协调员”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国家主席习近平下周将不同寻常地出访沙特阿拉伯和伊朗。外界认为，北京方面有可能在目前沙特和伊朗之间的矛盾冲突中扮演“真诚的协调员”的角色。 (15.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B2%99%E7%89%B9%E8%A6%81%E4%BC%8A%E6%9C%97%E5%B0%91%E7%AE%A1%E9%97%B2%E4%BA%8B-%E5%BE%B7%E5%9B%BD%E5%86%9B%E5%94%AE%E5%BC%95%E4%BA%89%E8%AE%AE/a-18958941" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">沙特要伊朗“少管闲事” 德国军售引争议</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>沙特驻联合国大使表示，伊朗必须停止“干涉”别国内政，利雅得政府才会恢复与德黑兰的外交关系。与此同时，德国舆论有关是否应该重新考虑与沙特关系的讨论也再次热烈起来。 (05.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B2%99%E7%89%B9%E4%BC%8A%E6%9C%97%E7%9B%B8%E4%BA%89-%E7%9F%B3%E6%B2%B9%E4%BB%B7%E6%A0%BC%E4%B8%8A%E6%B6%A8/a-18957717" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">沙特伊朗相争 石油价格上涨</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>因为一名什叶派神职人员被处死，利雅得和德黑兰之间爆发外交冲突，并导致石油价格出现反弹。但专家认为，有鉴于全球供过于求的现状，石油价格仍将维持在低位。 (04.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b><b>德国之声：</b>中国在中东地区有哪些重大利益？</b></p>
-<p>
-李国富：为实现中国梦，实现中华民族的复兴，中国需要平和稳定的周边和国际环境。中东地区非常重要，中东地区的不稳定将会影响世界和平，波及到中国。中国在中东地区的利益非常广泛，包括安全、能源以及发展等许多方面。</p>
-<p>
-<b><b>德国之声：</b>包括美国在内的其他强国也在中东地区发挥着重要影响。与它们相比，比如美国，中国的表现有所不同吗？</b></p>
-<p>
-李国富：中国奉行和平共处5项原则。中国不会干涉其他国家内政，并倡导两国间的关系建立在联合国宪章和国际法准则基础上。这一点同美国的外交政策有着很大区别。还有一个区别是，中国同其他国家发展关系建立在互利共赢的基础上。最后一点，中国参加中东事务，不会将自己的意愿强加给对方，而是本着共同协商以期找到解决途径的原则。最终要看问题的解决是否符合当地国家人民的根本长远利益。</p>
-<p>
-<b><b>德国之声：</b>中国担心西北部新疆等地区出现宗教极端化现象。而习近平即将访问的中东</b><b>3</b><b>国都是穆斯林国家，那么这次访问会在这个问题上会产生怎样的影响？</b></p>
-<p>
-李国富：毫无疑问，中国在中东有其安全利益的考虑。全世界都在进行反恐、反对极端势力。这一背景下，中国同中东地区国家的合作也包括打击极端势力以及加强反恐的合作。这一合作会巩固中国周边环境的稳定，这一点得到实现的话，中国的安全形势也会得到改善。</p>
-<p>
-<b><b>德国之声：</b>中东地区战火不断。中国与该地区的合作会有怎样的风险？</b></p>
-<p>
-李国富：习近平出访中东3国也会推动"一带一路"计划，将自身的发展同当地对接。我们认为，共赢发展有利于当地国家和人民，应该得到当地人民的支持。当然，对中国在当地的公司而言，存在着一些风险，但在如今的世界上，找不到一个完全没有风险的地区。风险当然会有，但如果加强防范，风险应该在可控范围内。</p>
-<p>
-<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
-
-</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
