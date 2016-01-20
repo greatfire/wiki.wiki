@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_taiwan_kmt_hung" target="bbc-mirror">洪秀柱宣布参选党主席 发誓重建国民党</a>
+</h2>
+<p>台湾立法院副院长洪秀柱宣布参选国民党主席。她表示，国民党在大选遭遇空前溃败，如果再不洗心革面，国民党恐怕将被扫入历史的灰烬之中。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_pakistan_university_attacked" target="bbc-mirror">巴基斯坦西北一大学遭袭击20死50伤</a>
 </h2>
 <p>巴基斯坦西北部贾尔瑟达的帕夏汗大学发生疑似塔利班激进民兵发动的枪击案。校园内的枪战已经停止，政府军士兵仍在校园里展开搜索行动。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_south_korea_jvp_hack" target="bbc-mirror">周子瑜事件发酵 韩国经纪公司网站被黑</a>
 </h2>
 <p>韩国少女团体“TWICE”的台湾女孩周子瑜“国旗道歉”事件继续发酵，她所在公司JYP Entertainment表示，其官方网站遭到黑客攻击。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_china_growth_down" target="bbc-mirror">中国经济放缓：是阵痛还是深层衰退？</a>
-</h2>
-<p>中国经济2015年的增长率由2014年的7.3%下降到了6.9%，中国经济增长放慢对世界有何影响？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
