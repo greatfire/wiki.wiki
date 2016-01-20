@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_china_corruption_yanggang" target="bbc-mirror">新疆原副主席杨刚受贿千万获刑12年</a>
+</h2>
+<p>北京第三中级人民法院以腐败受贿罪判处前新疆高官杨刚12年有期徒刑，并没收其个人财产人民币100万元。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_vietnam_turtle" target="bbc-mirror">越南“神鳖”仙逝 牵动全国人心</a>
 </h2>
 <p>越南一只象征民族独立的斑鳖本周被发现在栖息湖中死亡，被认为是不祥的征兆,与即将举行的党代会也牵上了关系。</p>
@@ -39,13 +45,13 @@
 </h2>
 <p>中国给达沃斯经济论坛吹来一股寒风，令人战栗。中国经济对世界的影响究竟有多大？英国报章提出不同观点。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_pakistan_university_attacked" target="bbc-mirror">巴基斯坦西北一大学遭袭击20死50伤</a>
 </h2>
 <p>巴基斯坦西北部贾尔瑟达的帕夏汗大学发生疑似塔利班激进民兵发动的枪击案。校园内的枪战已经停止，政府军士兵仍在校园里展开搜索行动。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160120_coc_china_government_zero-lost" target="bbc-mirror">大家谈中国：“零败诉”中国的举世悲哀</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>代表律师证实，继王全璋等人后，北京锋锐律所的李和平兄弟也被中国当局以“颠覆国家政权罪”批捕。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_taiwan_election_dalai_lama" target="bbc-mirror">达赖喇嘛祝贺蔡英文当选台湾总统</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>台湾太阳花学运的领袖之一，前台湾中研院的研究员黄国昌，放弃学者之路决定从政后拿下高票顺利当选，即将迎来2月1日的会期。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_usa_election_trump_palin" target="bbc-mirror">美国大选：莎拉·佩林宣布支持特朗普</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_norway_russia_refugee" target="bbc-mirror">挪威开始向俄国遣返数千有俄国签证移民</a>
 </h2>
 <p>大批中东移民在2015年涌入欧洲，其中许多人骑自行车跨越俄罗斯和挪威在北极地区的边界进入挪威。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_burkina_faso_attack" target="bbc-mirror">布基纳法索酒店袭击案仍有三名枪手在逃</a>
-</h2>
-<p>法国总理瓦尔斯在向议会介绍事件经过时说，有6名枪手参加了攻击行动，其中三人被打死，三人在逃。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
