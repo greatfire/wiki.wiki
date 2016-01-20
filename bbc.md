@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_asylum_red_doors" target="bbc-mirror">英难民被“红门”遭歧视 当局下令改色</a>
+</h2>
+<p>居住在英国米德尔斯伯勒的避难者告诉《泰晤士报》，由于他们特有的红门而经常受到歧视，人们向他们的前门扔鸡蛋以及石块等。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160120_vd_sydney_car" target="bbc-mirror">视频：轿车冲入澳洲悉尼的加油站</a>
+</h2>
+<p>在澳大利亚悉尼一辆汽车突然撞进加油站，一名妇女惊险逃生。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160120_global_market" target="bbc-mirror">石油价格继续下跌 全球股市狂泻濒熊市</a>
 </h2>
 <p>全球股市下滑，投资者担心石油价格继续下跌和全球经济表现。英国、德国和法国股市都下跌大约3%，抵消前一天的涨幅。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160120_boy_terrorist_house" target="bbc-mirror">英国反恐：男孩拼写错误　招来警察光顾</a>
 </h2>
@@ -45,13 +57,13 @@
 </h2>
 <p>台湾长荣集团发布声明，其创办人张荣发于20日11点5分安详辞世，集团员工闻此噩耗，皆感到“痛心”与“不舍”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_taiwan_zhang_rongfa_death" target="bbc-mirror">台湾“世界船王”张荣发病逝享年90岁</a>
 </h2>
 <p>台湾长荣集团发布声明，其创办人张荣发于20日11点5分安详辞世，集团员工闻此噩耗，皆感到“痛心”与“不舍”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_china_corruption_yanggang" target="bbc-mirror">新疆原副主席杨刚受贿千万获刑12年</a>
 </h2>
@@ -69,7 +81,7 @@
 </h2>
 <p>欧盟驻中国大使史伟表示对中国打击人权活动人士，包括拘禁数位欧盟国家的公民表示“深切关注”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_taiwan_kmt_hung" target="bbc-mirror">洪秀柱宣布参选党主席 发誓重建国民党</a>
 </h2>
@@ -111,7 +123,7 @@
 </h2>
 <p>中国公检人员陆续逮捕北京锋锐律师事务所的维权律师与相关人员，BBC中文网汇总有关信息。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_vietnam_china_waters_diplomacy" target="bbc-mirror">越南要求中国石油钻井平台撤出争议海域</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>代表律师证实，继王全璋等人后，北京锋锐律所的李和平兄弟也被中国当局以“颠覆国家政权罪”批捕。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_taiwan_election_dalai_lama" target="bbc-mirror">达赖喇嘛祝贺蔡英文当选台湾总统</a>
-</h2>
-<p>西藏流亡精神领袖达赖喇嘛周日写信向蔡英文道贺，祝贺她赢得台湾大选，成为台湾首任女总统。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_china_taiwan_relations_reax" target="bbc-mirror">国台办副主任遭调查引起台湾议论</a>
-</h2>
-<p>中国国务院台湾办公室副主任龚清概因＂涉嫌严重违纪＂而遭中共中纪委组织调查一事，在台湾受到了舆论关注与议论。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
