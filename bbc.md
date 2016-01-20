@@ -63,7 +63,7 @@
 </h2>
 <p>民进党秘书长吴钊燮周二（1月19日）在美国华盛顿说，对于3天前刚刚结束的台湾大选来说，台湾与中国大陆的关系并非关键影响因素。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_focus-on-china_china_middle_east_diplomacy" target="bbc-mirror">透视中国：中国要在中东扮演更大角色了吗？</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>“伊斯兰国”（IS）通过自己的网络杂志《达比克》证实，英籍武装分子“圣战约翰”恩瓦济已经在去年11月份美军发动的一次无人机空袭中死亡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_norway_russia_refugee" target="bbc-mirror">挪威开始向俄国遣返数千有俄国签证移民</a>
 </h2>
