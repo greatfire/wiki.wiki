@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_china_rights_lawyers" target="bbc-mirror">中国维权律师抓捕：锋锐李和平等相继被批捕</a>
+</h2>
+<p>代表律师证实，继王全璋等人后，北京锋锐律所的李和平兄弟也被中国当局以“颠覆国家政权罪”批捕。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_taiwan_election_dalai_lama" target="bbc-mirror">达赖喇嘛祝贺蔡英文当选台湾总统</a>
 </h2>
 <p>西藏流亡精神领袖达赖喇嘛周日写信向蔡英文道贺，祝贺她赢得台湾大选，成为台湾首任女总统。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>中国国务院台湾办公室副主任龚清概因＂涉嫌严重违纪＂而遭中共中纪委组织调查一事，在台湾受到了舆论关注与议论。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_taiwan_huang-kuochang" target="bbc-mirror">台湾选后专访：台湾“时代力量”黄国昌</a>
 </h2>
@@ -39,7 +45,7 @@
 </h2>
 <p>正在竞逐美国总统共和党候选人的唐纳德·特朗普获得了2008年副总统候选人莎拉·佩林的支持。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_taiwan_china_dpp_policy" target="bbc-mirror">民进党秘书长：新民进党政府不会单边改变两岸现状</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>拥有英国和伊朗双重国籍的英国广播公司（BBC）记者拉纳·拉希姆普尔被美国当局告知不符合修改之后的美国签证规定，她表示“非常不公平”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_is_john_dead" target="bbc-mirror">IS证实“圣战约翰”遭美军空袭丧生</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_hkreview_hk_libo_missing" target="bbc-mirror">香港观察：从“网络主权”到“信息主权”</a>
 </h2>
 <p>香港评论界对于李波失踪事件甚为愤慨，担心若是内地人员来港执法，损害了香港高度自治，令“一国两制”受到冲击。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_nut_rage_law" target="bbc-mirror">防“坚果门”重演 韩国实施航空保安法</a>
-</h2>
-<p>引发"坚果返航"风波并导致前大韩航空副社长赵显娥获刑后，韩国公布了新的航空法规，以对付干扰飞行的乘客。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
