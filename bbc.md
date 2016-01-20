@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_taiwan_china_dpp_policy" target="bbc-mirror">民进党秘书长：新民进党政府不会单边改变两岸现状</a>
+</h2>
+<p>民进党秘书长吴钊燮周二（1月19日）在美国华盛顿说，对于3天前刚刚结束的台湾大选来说，台湾与中国大陆的关系并非关键影响因素。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_focus-on-china_china_middle_east_diplomacy" target="bbc-mirror">透视中国：中国要在中东扮演更大角色了吗？</a>
 </h2>
 <p>本周，中国国家主席习近平在沙特阿拉伯、埃及与伊朗三国展开国事访问。中国最高领导人访问中东并不常见，加之这是开年来中国外交的第一场行动，习近平的这次中东之行备受关注。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>大批中东移民在2015年涌入欧洲，其中许多人骑自行车跨越俄罗斯和挪威在北极地区的边界进入挪威。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_burkina_faso_attack" target="bbc-mirror">布基纳法索酒店袭击案仍有三名枪手在逃</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160119_fooc_delhi_driving" target="bbc-mirror">记者来鸿：德里人要开车还是要呼吸？</a>
 </h2>
 <p>德里人爱车。限号结束，出行恢复蜗牛速度。不过事实表明，天性不守规矩的德里人的确也能忍痛割爱。但靠限号治霾无异说梦。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_taiwan_shoe_church" target="bbc-mirror">特写：台湾的“玻璃鞋”教堂</a>
-</h2>
-<p>一间约16米高的“玻璃鞋”教堂即将在台湾落成，这座教堂特地设计吸引女性。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
