@@ -63,7 +63,7 @@
 </h2>
 <p>全球股市下滑，投资者担心石油价格继续下跌和全球经济表现。英国、德国和法国股市都下跌大约3%，抵消前一天的涨幅。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160120_boy_terrorist_house" target="bbc-mirror">英国反恐：男孩拼写错误　招来警察光顾</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>欧盟驻中国大使史伟表示对中国打击人权活动人士，包括拘禁数位欧盟国家的公民表示“深切关注”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_taiwan_kmt_hung" target="bbc-mirror">洪秀柱宣布参选党主席 发誓重建国民党</a>
 </h2>
