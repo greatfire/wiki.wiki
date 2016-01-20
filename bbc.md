@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/01/160120_nta_downtown_abbey" target="bbc-mirror">《唐顿庄园》获英国国家电视奖最佳戏剧奖</a>
+</h2>
+<p>这意味着《唐顿庄园》过去五年中连续四年打败了BBC的《神秘博士》（Doctor Who）、《急诊室》（Casualty），以及独立电视台的《小镇疑云》（Broadchurch）等剧集。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_greece_cosco_port" target="bbc-mirror">希腊批准中远集团购买比雷埃夫斯港股权</a>
 </h2>
 <p>中国中远集团（COSCO）在成功完成这项交易之后，将会全面控制比雷埃夫斯港这个通往亚洲、东欧和北非的门户。</p>
@@ -130,12 +136,6 @@
 <p>台湾立法院副院长洪秀柱宣布参选国民党主席。她表示，国民党在大选遭遇空前溃败，如果再不洗心革面，国民党恐怕将被扫入历史的灰烬之中。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160120_press_reveiw" target="bbc-mirror">英媒：不要把帐都算到中国的头上</a>
-</h2>
-<p>中国给达沃斯经济论坛吹来一股寒风，令人战栗。中国经济对世界的影响究竟有多大？英国报章提出不同观点。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
