@@ -40,6 +40,18 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160120/t20techtip-web/" target="nyt-mirror">如何用一个密码管理所有的密码</a>
+</h2>
+<p>需要记住的用户名和密码越来越多，把账户信息记在纸上或电子设备里是一个便宜的方法，但不太安全，不妨试试专门的密码管理程序，它可以帮你创立、组织并管理更多的密码。                    The New York Times                    有些密码管理应用程序，比如Dashlane（如图），能帮你寻找你的电子设备上的网站账户，并把它们的密码加到这个应用程序上的数据库里。                    问：我使用社交媒体、在网上尝试新事物时遇到的一个麻烦是必须记住各种用户名和密码。有什么办法能让这件事变得容易一些吗？答：把账户信息记在纸上或电子设备里是一...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160120/t20bryson/" target="nyt-mirror">《小不列颠札记》作者比尔·布莱森的枕边书</a>
+</h2>
+<p>《小不列颠札记》的作者比尔·布莱森说，他读《安娜·卡列尼娜》读得非常慢，以致总会忘记人物关系；他认为《英国病人》是最忠于原著的电影；而他最想见的作家是莎士比亚。                Illustration by Jillian Tamaki                比尔·布赖森。                前不久，《小溪之路》(The Road to Little Dribbling)的作者说，他曾以非常缓慢的速度阅读《安娜·卡列尼娜》(Anna Karenina)，“我早就忘了大部分人物是谁”。问：你的床头柜上现在放着什么书？答：我的床边堆了很多书，我都不太确定我真的有...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160120/c20vietnam/" target="nyt-mirror">越共选举新领导人，中美成关键因素</a>
 </h2>
 <p>更亲近美国的总理阮晋勇可能接替现任书记阮富仲。自石油钻井平台争端以来，中越关系恶化，越南需要美国作为制衡力量遏制中国。TPP也将强化越美贸易关系。                Agence France-Presse — Getty Images                越共全国代表大会周三召开，周一工人们在越南河内的一个会议中心布置装饰物。                                    Brendan Smialowski/A.F.P. — Getty Images                    越共总书记阮富仲                    ...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160119/c19db-sorkin/" target="nyt-mirror">达沃斯论坛为何回避争议</a>
 </h2>
 <p>周三开幕的世界经济论坛年会原定邀请朝鲜参加，平壤核试验后，论坛撤销了邀请。论坛组织者一向谨小慎微，似乎很害怕达沃斯变成争议、对抗的场所。                Michel Euler/Associated Press                世界经济论坛本周三在瑞士达沃斯召开年会。                                    Sergei Grits/Associated Press                    朝鲜外相李洙墉。本月初朝鲜进行核试验后，世界经济论坛撤销了对李洙墉的邀请。                    邀请已经发出，但两...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160119/c19chinagdp/" target="nyt-mirror">中国经济增速创2009年以来新低</a>
-</h2>
-<p>官方数据显示，中国第四季度GDP增速6.8%，为2009年3月以来的最低值。2015年全年，中国经济增速为6.9%，低于政府7%的目标。                Wang Zhao/Agence France-Presse — Getty Images                北京证券交易所内的一位投资者。近几周来，受中国股市动荡及人民币汇率浮动的影响，投资者感到紧张不安。                香港——中国第四季度国内生产总值(GDP)增速达到自2009年以来的最低速，这一增速不太可能使投资者们安心，认为世界第二大经济体一切顺利。官方于周二发布的数据显示，中国第四季度GD...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160119/c19zika/" target="nyt-mirror">里约奥运会在即，兹卡病毒肆虐拉美</a>
-</h2>
-<p>兹卡病毒由蚊子传播，可能导致婴儿出生时患有脑损伤。美国对计划前往拉美的孕妇发出警告。随着里约奥运会临近，该地区国家应对蚊媒传播疾病的能力引发担忧和争论。                Ernesto Benavides/Agence France-Presse — Getty Images                上周五，专业人士在秘鲁首都利马郊区的一个墓地开展熏蒸作业。美国疾病控制与预防中心提醒孕妇不要前往十多个拉美国家，因为蚊子在那里传播的疾病可能引发婴儿畸形。                                    Nelson Almeida/Agence Fran...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
