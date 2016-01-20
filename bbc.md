@@ -93,7 +93,7 @@
 </h2>
 <p>全球股市下滑，投资者担心石油价格继续下跌和全球经济表现。英国、德国和法国股市都下跌大约3%，抵消前一天的涨幅。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160120_boy_terrorist_house" target="bbc-mirror">英国反恐：男孩拼写错误　招来警察光顾</a>
 </h2>
