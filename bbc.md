@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_china_saudi_refinery" target="bbc-mirror">习近平结束沙特访问前 中沙炼厂投产启动</a>
+</h2>
+<p>延布炼厂项目是中国在沙特的最大投资项目。分析人士指出，在全球油价不断下跌之时，这显示北京对中东能源的需求不减。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_ana_hung_kuomingtang" target="bbc-mirror">分析：洪秀柱是否能带国民党重新崛起？</a>
 </h2>
 <p>前国民党总统参选人洪秀柱，正式角逐国民党党主席大位，希望带党摆脱僵局，但外界普遍认为，洪秀柱整合能力有待评估。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>在澳大利亚悉尼一辆汽车突然撞进加油站，一名妇女惊险逃生。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160120_global_market" target="bbc-mirror">石油价格继续下跌 全球股市狂泻濒熊市</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>英国一名10岁穆斯林男孩上英语课时错把“排房”拼写成“恐怖分子房”，被警方调查。男孩的家人说对事件深感震惊，要求学校和警方道歉。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160120_vd_oscars_racial" target="bbc-mirror">视频：奥斯卡奖提名“不可原谅”将遭抵制</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160120_fooc_kenya_banned_on-air_sex" target="bbc-mirror">记者来鸿：肯尼亚为什么要禁止说性？</a>
 </h2>
 <p>新媒体法调控国人谈性，推出时机与动机引起热议。记者慨叹，难道不久还要由警察裁决谁人上天堂、政府指令何时可享床第欢？</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_background_china_rights_lawyers_count" target="bbc-mirror">新闻背景：北京锋锐律师事务所人员抓捕情况</a>
-</h2>
-<p>中国公检人员陆续逮捕北京锋锐律师事务所的维权律师与相关人员，BBC中文网汇总有关信息。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
