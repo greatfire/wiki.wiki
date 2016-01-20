@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_taiwan_huang-kuochang" target="bbc-mirror">台湾选后专访：台湾“时代力量”黄国昌</a>
+</h2>
+<p>台湾太阳花学运的领袖之一，前台湾中研院的研究员黄国昌，放弃学者之路决定从政后拿下高票顺利当选，即将迎来2月1日的会期。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_taiwan_china_dpp_policy" target="bbc-mirror">民进党秘书长：新民进党政府不会单边改变两岸现状</a>
 </h2>
 <p>民进党秘书长吴钊燮周二（1月19日）在美国华盛顿说，对于3天前刚刚结束的台湾大选来说，台湾与中国大陆的关系并非关键影响因素。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/01/160119_musical_denglijun_london" target="bbc-mirror">邓丽君逝世20周年 同名音乐剧伦敦献演</a>
 </h2>
 <p>由英国创意艺术中心，香港焦媛实验剧团联合呈现的“邓丽君，我们的青春和怀念”邓丽君逝世20周年，《邓丽君》音乐剧日前在伦敦连映两场。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_hawking_risk" target="bbc-mirror">霍金：人类面临“自食恶果”的致命危险</a>
-</h2>
-<p>英国著名科学家霍金警告，人类一手造成的一系列东西可能给自身的生存带来威胁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
