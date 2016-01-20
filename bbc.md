@@ -21,13 +21,13 @@
 </h2>
 <p>中国公检人员陆续逮捕北京锋锐律师事务所的维权律师与相关人员，BBC中文网汇总有关信息。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_vietnam_china_waters_diplomacy" target="bbc-mirror">越南要求中国石油钻井平台撤出争议海域</a>
 </h2>
 <p>中国海洋石油981钻井平台再度移进中越双方有主权争议的海域，越南外交部发言人表示将保留其合法权利。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_china_rights_lawyers" target="bbc-mirror">中国维权律师抓捕：锋锐李和平等相继被批捕</a>
 </h2>
