@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_pakistan_university_attacked" target="bbc-mirror">巴基斯坦西北一大学遭袭击20死50伤</a>
+</h2>
+<p>巴基斯坦西北部贾尔瑟达的帕夏汗大学发生疑似塔利班激进民兵发动的枪击案。校园内的枪战已经停止，政府军士兵仍在校园里展开搜索行动。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160120_fooc_kenya_banned_on-air_sex" target="bbc-mirror">记者来鸿：肯尼亚为什么要禁止说性？</a>
+</h2>
+<p>新媒体法调控国人谈性，推出时机与动机引起热议。记者慨叹，难道不久还要由警察裁决谁人上天堂、政府指令何时可享床第欢？</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_background_china_rights_lawyers_count" target="bbc-mirror">新闻背景：北京锋锐律师事务所人员抓捕情况</a>
 </h2>
 <p>中国公检人员陆续逮捕北京锋锐律师事务所的维权律师与相关人员，BBC中文网汇总有关信息。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>中国海洋石油981钻井平台再度移进中越双方有主权争议的海域，越南外交部发言人表示将保留其合法权利。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_china_rights_lawyers" target="bbc-mirror">中国维权律师抓捕：锋锐李和平等相继被批捕</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_syrian_refugees_belgium" target="bbc-mirror">网友来稿：我和难民做邻居</a>
 </h2>
 <p>距我家200米的度假村将要安置750名难民，我要与难民做邻居。原计划是950名，经抗争后变成750名，和整个村里居民人口差不多。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_gong_under_investigation" target="bbc-mirror">中共国台办副主任龚清概“严重违纪”被查</a>
-</h2>
-<p>中共中央台湾工作办公室、国务院台湾事务办公室副主任龚清概“涉嫌严重违纪接受组织调查”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160119_press_review" target="bbc-mirror">英媒：中国经济面临三难·英高校拟增加中餐</a>
-</h2>
-<p>英国媒体评论称，习近平为寻求“供给侧”改革而向里根和撒切尔夫人靠拢；英国各大高校食堂计划改变菜单，以迎合中国留学生的口味。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

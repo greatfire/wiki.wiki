@@ -50,7 +50,13 @@
 </h2>
 <p>中国经济持续恶化，以轻工业出口为主的东莞正失去世界工厂的地位，TPP更可能加速其衰落。政府鼓励产业升级和转型，但制造业萎缩仍加剧了经济风险。                    Lam Yik Fei for The New York Times                    东莞，工人经过提供厂房租赁的广告，这里曾经是加工制造业的中心。                                        Lam Yik Fei for The New York Times                    东莞，一处废弃的鞋业批发市场。这座镇上的工厂目前举步维艰，但曾...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160120/c20planets/" target="nyt-mirror">十年罕见的天体秀：五大行星同时现身</a>
+</h2>
+<p>五颗行星将列队穿过黎明时分的天空，北半球的天文爱好者们如果在日出前45分钟起床，用肉眼就能在东方的天空观赏到这一奇景。最佳观测时间为1月末到2月的第一周。                Sky & Telescope                五颗行星将排成一条弧线，出现在天空中。水星将最先出现，随后是金星、土星、火星和木星。心宿二和角宿一两颗恒星也将出场，分别在土星和火星，以及火星和木星之间闪烁。                周三凌晨，五颗行星将列队穿过黎明时分的天空。这一罕见天象可能每天都会出现，直到下月底。这场行星表演的主角分别是水星、金星、火星、土星和木星。据纽约业余天文爱好者协...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160120/c20emanuel/" target="nyt-mirror">死在美国没那么糟糕</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160119/t19bookawards/" target="nyt-mirror">美国国家图书评论界奖提名公布</a>
 </h2>
 <p>美国国家图书评论界奖公布了提名名单，已获得国家图书奖的塔-奈希西·科茨或将把最佳评论书籍奖也收入囊中。奖项评审团由评论家和书评编辑组成，结果将于3月17日公布。                Gabriella Demczuk for The New York Times                2015年的塔-奈希西·科茨(Ta-Nehisi Coates)。                已凭借《在我和世界之间》(Between the World and Me)获得国家图书奖(National Book Award)的塔-奈希西·科茨(Ta-Nehisi Coates)，现在有可能...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160119/c19hulse/" target="nyt-mirror">美总统身世论引争议：“生来即公民”被指过时</a>
-</h2>
-<p>和即将卸任的奥巴马一样，共和党总统候选人克鲁兹也因“生来即为公民”这一总统资质要求遭到质疑。有学者称该条款在当代语境下已经过时，但一系列因素让移除它也不容易。                Eric Thayer for The New York Times                本月，参议院特德·克鲁兹在竞选期间在艾奥瓦州韦弗利停留。他出生在加拿大，母亲是美国人，父亲是古巴人。                                    T.J. Kirkpatrick/Getty Images                    康涅狄格州的民主党众议员吉姆·海姆斯（右...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
