@@ -261,7 +261,7 @@ rechts
 <b>使用我们的</b><b>App</b><b>，阅读文章更方便！给</b><b>yingyong@dingyue.info</b><b>发送一封空白电子邮件就能得到软件和相关信息！</b></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HgMm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴基斯坦大学遭袭 至少21人丧生</a>
 </h2>
