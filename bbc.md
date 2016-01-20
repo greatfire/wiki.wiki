@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160120_global_market" target="bbc-mirror">石油价格继续下跌 全球股市狂泻濒熊市</a>
+</h2>
+<p>全球股市下滑，投资者担心石油价格继续下跌和全球经济表现。英国、德国和法国股市都下跌大约3%，抵消前一天的涨幅。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160120_boy_terrorist_house" target="bbc-mirror">英国反恐：男孩拼写错误　招来警察光顾</a>
+</h2>
+<p>英国一名10岁穆斯林男孩上英语课时错把“排房”拼写成“恐怖分子房”，被警方调查。男孩的家人说对事件深感震惊，要求学校和警方道歉。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160120_vd_oscars_racial" target="bbc-mirror">视频：奥斯卡奖提名“不可原谅”将遭抵制</a>
 </h2>
 <p>在奥斯卡奖连续两年的提名中没有黑人演员，英国演员戴维·奥伊罗（David Oyelowo）说这“不可原谅”。</p>
@@ -26,6 +38,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160120_irregular_heart_beat" target="bbc-mirror">研究：心律不齐 “女性中风危险更大”</a>
 </h2>
 <p>最新研究发现，有心房颤动的女性患致命心脏病或中风的可能性高出男性一倍。专家们提醒医生关注这一最新发现，</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_taiwan_zhang_rongfa_death" target="bbc-mirror">台湾“世界船王”张荣发病逝享寿90岁</a>
+</h2>
+<p>台湾长荣集团发布声明，其创办人张荣发于20日11点5分安详辞世，集团员工闻此噩耗，皆感到“痛心”与“不舍”。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -87,7 +105,7 @@
 </h2>
 <p>新媒体法调控国人谈性，推出时机与动机引起热议。记者慨叹，难道不久还要由警察裁决谁人上天堂、政府指令何时可享床第欢？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_background_china_rights_lawyers_count" target="bbc-mirror">新闻背景：北京锋锐律师事务所人员抓捕情况</a>
 </h2>
@@ -118,24 +136,6 @@
 <p>中国国务院台湾办公室副主任龚清概因＂涉嫌严重违纪＂而遭中共中纪委组织调查一事，在台湾受到了舆论关注与议论。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_taiwan_huang-kuochang" target="bbc-mirror">台湾选后专访：台湾“时代力量”黄国昌</a>
-</h2>
-<p>台湾太阳花学运的领袖之一，前台湾中研院的研究员黄国昌，放弃学者之路决定从政后拿下高票顺利当选，即将迎来2月1日的会期。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_usa_election_trump_palin" target="bbc-mirror">美国大选：莎拉·佩林宣布支持特朗普</a>
-</h2>
-<p>正在竞逐美国总统共和党候选人的唐纳德·特朗普获得了2008年副总统候选人莎拉·佩林的支持。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_taiwan_china_dpp_policy" target="bbc-mirror">民进党秘书长：新民进党政府不会单边改变两岸现状</a>
-</h2>
-<p>民进党秘书长吴钊燮周二（1月19日）在美国华盛顿说，对于3天前刚刚结束的台湾大选来说，台湾与中国大陆的关系并非关键影响因素。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
