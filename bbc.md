@@ -21,7 +21,7 @@
 </h2>
 <p>西藏流亡精神领袖达赖喇嘛周日写信向蔡英文道贺，祝贺她赢得台湾大选，成为台湾首任女总统。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_china_taiwan_relations_reax" target="bbc-mirror">国台办副主任遭调查引起台湾议论</a>
 </h2>
