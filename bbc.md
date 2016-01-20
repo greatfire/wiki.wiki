@@ -21,7 +21,7 @@
 </h2>
 <p>台湾长荣集团发布声明，其创办人张荣发于20日11点5分安详辞世，集团员工闻此噩耗，皆感到“痛心”与“不舍”。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_china_corruption_yanggang" target="bbc-mirror">新疆原副主席杨刚受贿千万获刑12年</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>越南一只象征民族独立的斑鳖本周被发现在栖息湖中死亡，被认为是不祥的征兆,与即将举行的党代会也牵上了关系。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_china_rights_sweden" target="bbc-mirror">中国拘瑞典人权活动人士 欧盟表深切关注</a>
 </h2>
