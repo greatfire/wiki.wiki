@@ -33,7 +33,7 @@
 </h2>
 <p>拥有英国和伊朗双重国籍的英国广播公司（BBC）记者拉纳·拉希姆普尔被美国当局告知不符合修改之后的美国签证规定，她表示“非常不公平”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_is_john_dead" target="bbc-mirror">IS证实“圣战约翰”遭美军空袭丧生</a>
 </h2>
