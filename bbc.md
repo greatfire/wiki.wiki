@@ -57,7 +57,7 @@
 </h2>
 <p>法国总理瓦尔斯在向议会介绍事件经过时说，有6名枪手参加了攻击行动，其中三人被打死，三人在逃。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_germany_red_army_robbery" target="bbc-mirror">德国前极左集团成员老年缺钱抢劫押钞车</a>
 </h2>
