@@ -50,7 +50,7 @@
 </h2>
 <p>中国经济持续恶化，以轻工业出口为主的东莞正失去世界工厂的地位，TPP更可能加速其衰落。政府鼓励产业升级和转型，但制造业萎缩仍加剧了经济风险。                    Lam Yik Fei for The New York Times                    东莞，工人经过提供厂房租赁的广告，这里曾经是加工制造业的中心。                                        Lam Yik Fei for The New York Times                    东莞，一处废弃的鞋业批发市场。这座镇上的工厂目前举步维艰，但曾...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160120/c20emanuel/" target="nyt-mirror">死在美国并没有那么糟糕</a>
 </h2>
