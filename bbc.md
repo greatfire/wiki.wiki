@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_china_rights_sweden" target="bbc-mirror">中国拘瑞典人权活动人士 欧盟表深切关注</a>
+</h2>
+<p>欧盟驻中国大使史伟表示对中国打击人权活动人士，包括拘禁数位欧盟国家的公民表示“深切关注”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_taiwan_kmt_hung" target="bbc-mirror">洪秀柱宣布参选党主席 发誓重建国民党</a>
 </h2>
 <p>台湾立法院副院长洪秀柱宣布参选国民党主席。她表示，国民党在大选遭遇空前溃败，如果再不洗心革面，国民党恐怕将被扫入历史的灰烬之中。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_china_sweden_detention" target="bbc-mirror">中国：被拘瑞典活动人士危及国家安全</a>
 </h2>
 <p>中国国家媒体周二报道，一名被拘禁的瑞典人被中国指为对国家安全构成威胁，这名瑞典人是一个人权组织的发起人之一。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_south_korea_jvp_hack" target="bbc-mirror">周子瑜事件发酵 韩国经纪公司网站被黑</a>
-</h2>
-<p>韩国少女团体“TWICE”的台湾女孩周子瑜“国旗道歉”事件继续发酵，她所在公司JYP Entertainment表示，其官方网站遭到黑客攻击。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
