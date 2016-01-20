@@ -32,13 +32,13 @@
 </h2>
 <p>对无家可归者来说，德里的酷热与极寒天气是致命的，每年约有3000人倒毙街头。每到冬季，团伙商贩趁机向流浪者出租被子。这类“夜宿黑帮”决定着谁能睡一个安稳觉。                Daniel Berehulak for The New York Times                                                    Daniel Berehulak for The New York Times                    旧德里的无家可归者盖着租来的毯子，在一座夜宿市场睡觉。                    印度德里——临近午...</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160120/c20chinaecon/" target="nyt-mirror">东莞制造业衰退折射中国经济转型阵痛</a>
 </h2>
 <p>中国经济持续恶化，以轻工业出口为主的东莞正失去世界工厂的地位，TPP更可能加速其衰落。政府鼓励产业升级和转型，但制造业萎缩仍加剧了经济风险。                    Lam Yik Fei for The New York Times                    东莞，工人经过提供厂房租赁的广告，这里曾经是加工制造业的中心。                                        Lam Yik Fei for The New York Times                    东莞，一处废弃的鞋业批发市场。这座镇上的工厂目前举步维艰，但曾...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160119/c19db-sorkin/" target="nyt-mirror">达沃斯论坛为何回避争议</a>
 </h2>
