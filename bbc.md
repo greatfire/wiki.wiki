@@ -111,7 +111,7 @@
 </h2>
 <p>民众之所以将地方政府列为被告，并非没事找事，更不是刻意与政府为难、给政府难堪，实在是将政府视为解决问题的最后途径。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160120_fooc_kenya_banned_on-air_sex" target="bbc-mirror">记者来鸿：肯尼亚为什么要禁止说性？</a>
 </h2>
