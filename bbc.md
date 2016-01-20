@@ -21,13 +21,13 @@
 </h2>
 <p>西藏流亡精神领袖达赖喇嘛周日写信向蔡英文道贺，祝贺她赢得台湾大选，成为台湾首任女总统。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_china_taiwan_relations_reax" target="bbc-mirror">国台办副主任遭调查引起台湾议论</a>
 </h2>
 <p>中国国务院台湾办公室副主任龚清概因＂涉嫌严重违纪＂而遭中共中纪委组织调查一事，在台湾受到了舆论关注与议论。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_taiwan_huang-kuochang" target="bbc-mirror">台湾选后专访：台湾“时代力量”黄国昌</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>拥有英国和伊朗双重国籍的英国广播公司（BBC）记者拉纳·拉希姆普尔被美国当局告知不符合修改之后的美国签证规定，她表示“非常不公平”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_is_john_dead" target="bbc-mirror">IS证实“圣战约翰”遭美军空袭丧生</a>
 </h2>
