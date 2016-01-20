@@ -44,13 +44,19 @@
 </h2>
 <p>对无家可归者来说，德里的酷热与极寒天气是致命的，每年约有3000人倒毙街头。每到冬季，团伙商贩趁机向流浪者出租被子。这类“夜宿黑帮”决定着谁能睡一个安稳觉。                Daniel Berehulak for The New York Times                                                    Daniel Berehulak for The New York Times                    旧德里的无家可归者盖着租来的毯子，在一座夜宿市场睡觉。                    印度德里——临近午...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160120/c20chinaecon/" target="nyt-mirror">东莞制造业衰退折射中国经济转型阵痛</a>
 </h2>
 <p>中国经济持续恶化，以轻工业出口为主的东莞正失去世界工厂的地位，TPP更可能加速其衰落。政府鼓励产业升级和转型，但制造业萎缩仍加剧了经济风险。                    Lam Yik Fei for The New York Times                    东莞，工人经过提供厂房租赁的广告，这里曾经是加工制造业的中心。                                        Lam Yik Fei for The New York Times                    东莞，一处废弃的鞋业批发市场。这座镇上的工厂目前举步维艰，但曾...</p>
 <p>
 	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160120/c20emanuel/" target="nyt-mirror">死在美国没那么糟糕</a>
+</h2>
+<p>尽管存在过度医疗、费用高昂等问题，美国的临终关怀已经取得了进步和改善。全民适用的高品质缓和疗护应成为所有临终美国人的默认方案。                Arianna Vairo                                我们经常听到对美国临终患者治疗的抱怨。患者身上插着各色胶管，身陷医疗器械的包围之中，被施以过多的开刀手术。比起留在家中得到亲人陪伴，发生在医院的死亡要更频繁，并且昂贵得多。每年，临终年长患者的治疗，要花费美国联邦医疗保险(Medicare)逾25%的支出。美国的死亡案例常被和其他国家的进行不利的比较。在那些国家，人们也许没有那么极尽所能地关注如何延续...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160120/c20emanuel/" target="nyt-mirror">死在美国并没有那么糟糕</a>
 </h2>
@@ -137,12 +143,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160119/c19hulse/" target="nyt-mirror">美总统身世论引争议：“生来即公民”被指过时</a>
-</h2>
-<p>和即将卸任的奥巴马一样，共和党总统候选人克鲁兹也因“生来即为公民”这一总统资质要求遭到质疑。有学者称该条款在当代语境下已经过时，但一系列因素让移除它也不容易。                Eric Thayer for The New York Times                本月，参议院特德·克鲁兹在竞选期间在艾奥瓦州韦弗利停留。他出生在加拿大，母亲是美国人，父亲是古巴人。                                    T.J. Kirkpatrick/Getty Images                    康涅狄格州的民主党众议员吉姆·海姆斯（右...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160119/c19hulse/" target="nyt-mirror">美总统“身世论”引争议：“生来即公民”过时了？</a>
 </h2>
 <p>和即将卸任的奥巴马一样，共和党总统候选人克鲁兹也因“生来即为公民”这一总统资质要求遭到质疑。有学者称该条款在当代语境下已经过时，但一系列因素让移除它也不容易。                Eric Thayer for The New York Times                本月，参议院特德·克鲁兹在竞选期间在艾奥瓦州韦弗利停留。他出生在加拿大，母亲是美国人，父亲是古巴人。                                    T.J. Kirkpatrick/Getty Images                    康涅狄格州的民主党众议员吉姆·海姆斯（右...</p>
 <p>
