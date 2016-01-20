@@ -27,7 +27,7 @@
 </h2>
 <p>在澳大利亚悉尼一辆汽车突然撞进加油站，一名妇女惊险逃生。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160120_global_market" target="bbc-mirror">石油价格继续下跌 全球股市狂泻濒熊市</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>英国一名10岁穆斯林男孩上英语课时错把“排房”拼写成“恐怖分子房”，被警方调查。男孩的家人说对事件深感震惊，要求学校和警方道歉。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160120_vd_oscars_racial" target="bbc-mirror">视频：奥斯卡奖提名“不可原谅”将遭抵制</a>
 </h2>
