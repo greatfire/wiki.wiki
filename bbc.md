@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_vietnam_turtle" target="bbc-mirror">越南“神鳖”仙逝 牵动全国人心</a>
+</h2>
+<p>越南一只象征民族独立的斑鳖本周被发现在栖息湖中死亡，被认为是不祥的征兆,与即将举行的党代会也牵上了关系。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_china_rights_sweden" target="bbc-mirror">中国拘瑞典人权活动人士 欧盟表深切关注</a>
 </h2>
 <p>欧盟驻中国大使史伟表示对中国打击人权活动人士，包括拘禁数位欧盟国家的公民表示“深切关注”。</p>
@@ -28,6 +34,12 @@
 <p>台湾立法院副院长洪秀柱宣布参选国民党主席。她表示，国民党在大选遭遇空前溃败，如果再不洗心革面，国民党恐怕将被扫入历史的灰烬之中。</p>
 <p>
 	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160120_press_reveiw" target="bbc-mirror">英媒：不要把帐都算到中国的头上</a>
+</h2>
+<p>中国给达沃斯经济论坛吹来一股寒风，令人战栗。中国经济对世界的影响究竟有多大？英国报章提出不同观点。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_pakistan_university_attacked" target="bbc-mirror">巴基斯坦西北一大学遭袭击20死50伤</a>
 </h2>
@@ -93,7 +105,7 @@
 </h2>
 <p>民进党秘书长吴钊燮周二（1月19日）在美国华盛顿说，对于3天前刚刚结束的台湾大选来说，台湾与中国大陆的关系并非关键影响因素。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_focus-on-china_china_middle_east_diplomacy" target="bbc-mirror">透视中国：中国要在中东扮演更大角色了吗？</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_burkina_faso_attack" target="bbc-mirror">布基纳法索酒店袭击案仍有三名枪手在逃</a>
 </h2>
 <p>法国总理瓦尔斯在向议会介绍事件经过时说，有6名枪手参加了攻击行动，其中三人被打死，三人在逃。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_germany_red_army_robbery" target="bbc-mirror">德国前极左集团成员老年缺钱抢劫押钞车</a>
-</h2>
-<p>“红军派”起源于1960年代激进的学生运动，主要由中产阶级家庭出身的年轻人组成，他们曾把自己视为努力推翻西德资本主义的斗士。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_china_sweden_detention" target="bbc-mirror">中国：被拘瑞典活动人士危及国家安全</a>
-</h2>
-<p>中国国家媒体周二报道，一名被拘禁的瑞典人被中国指为对国家安全构成威胁，这名瑞典人是一个人权组织的发起人之一。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
