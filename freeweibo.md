@@ -42,7 +42,13 @@
 </h2>
 <p>//@AC浮生问道://@水门冤案尼克松:没错儿～//@博阿尔内:你说得很到位。我来简化一下：这些人不是眼睛瞎了、脑门堵了，而是良心黑了！//@明月出怀<br><br>RE: 这个国家的宣传被一群根本不懂年轻人的老怂货控制着，他们只会窝里横，只会用最愚蠢的删除去应对一切自己不懂的舆情，只会舔领导菊花，却从来不懂真正的宣传。所以，他们不仅搞不定港台，也搞不定自己的年轻人。by@耿直的MT （作者删了这条，我觉得说得不错，所以自己重发一遍）</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3933294766561939" target="freeweibo-mirror">李鵬總理1994年12月14日在三峽工程開工典禮上講話：＂三…</a>
+</h2>
+<p>李鵬總理1994年12月14日在三峽工程開工典禮上講話：＂三峽電站建成後，可以提供全國2/3的用電，居民用電降到8分錢一度。＂<br><img src="http://ww2.sinaimg.cn/large/006cWmg1gw1f051bwgykaj30ci0bngnz.jpg"></p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3933266233028157" target="freeweibo-mirror">环球时报是一张经常喜欢出来圆谎的报纸，虽然谎圆得乱七八糟，顾…</a>
 </h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3933103531753408" target="freeweibo-mirror">SPAM 谢正义~~~~~~~~~~</a>
 </h2>
 <p>SPAM 谢正义~~~~~~~~~~<br><img src="http://ww4.sinaimg.cn/large/8f1bd71bgw1f053rava9zj20pq0q543c.jpg"></p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3933099572547626" target="freeweibo-mirror">SPAM 随便逛了圈。徽章胶带书签本子明信片都很好看。就是杯…</a>
-</h2>
-<p>SPAM 随便逛了圈。徽章胶带书签本子明信片都很好看。就是杯子都猴贵啊！ http://t.cn/R4Q5rRm //@二次元种草机: 回复@奈落_小姐要来盘小松子么:卧槽看到啦！！！为什么要伤害我的钱包[怒骂][怒骂][怒骂][怒骂]  http://t.cn/R4Qq4OI</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
