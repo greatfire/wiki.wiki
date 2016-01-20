@@ -59,6 +59,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_pakistan_university_attacked" target="bbc-mirror">巴基斯坦西北一大学遭袭击19死17伤</a>
+</h2>
+<p>巴基斯坦西北部贾尔瑟达的帕夏汗大学发生疑似塔利班激进民兵发动的枪击案。校园内的枪战已经停止，政府军士兵仍在校园里展开搜索行动。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_pakistan_university_attacked" target="bbc-mirror">巴基斯坦西北一大学遭袭击20死50伤</a>
 </h2>
 <p>巴基斯坦西北部贾尔瑟达的帕夏汗大学发生疑似塔利班激进民兵发动的枪击案。校园内的枪战已经停止，政府军士兵仍在校园里展开搜索行动。</p>
@@ -99,7 +105,7 @@
 </h2>
 <p>西藏流亡精神领袖达赖喇嘛周日写信向蔡英文道贺，祝贺她赢得台湾大选，成为台湾首任女总统。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_china_taiwan_relations_reax" target="bbc-mirror">国台办副主任遭调查引起台湾议论</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_focus-on-china_china_middle_east_diplomacy" target="bbc-mirror">透视中国：中国要在中东扮演更大角色了吗？</a>
 </h2>
 <p>本周，中国国家主席习近平在沙特阿拉伯、埃及与伊朗三国展开国事访问。中国最高领导人访问中东并不常见，加之这是开年来中国外交的第一场行动，习近平的这次中东之行备受关注。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_bbc_journalist_usa_visa" target="bbc-mirror">BBC波斯语记者试图前往美国受阻</a>
-</h2>
-<p>拥有英国和伊朗双重国籍的英国广播公司（BBC）记者拉纳·拉希姆普尔被美国当局告知不符合修改之后的美国签证规定，她表示“非常不公平”。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
