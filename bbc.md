@@ -27,7 +27,7 @@
 </h2>
 <p>本周，中国国家主席习近平在沙特阿拉伯、埃及与伊朗三国展开国事访问。中国最高领导人访问中东并不常见，加之这是开年来中国外交的第一场行动，习近平的这次中东之行备受关注。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_bbc_journalist_usa_visa" target="bbc-mirror">BBC波斯语记者试图前往美国受阻</a>
 </h2>
