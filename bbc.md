@@ -39,7 +39,7 @@
 </h2>
 <p>“红军派”起源于1960年代激进的学生运动，主要由中产阶级家庭出身的年轻人组成，他们曾把自己视为努力推翻西德资本主义的斗士。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_china_sweden_detention" target="bbc-mirror">中国：被拘瑞典活动人士危及国家安全</a>
 </h2>
