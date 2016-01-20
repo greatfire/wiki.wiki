@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160120/cc20oregon/" target="nyt-mirror">美国反政府武装招致抗议（英文）</a>
+</h2>
+<p>在俄勒冈州马卢尔国家野生动物保护区和联邦政府对峙的武装分子遭到了环保人士、退休公务员和徒步旅行者的抗议。他们要求公共土地对公众开放。（欢迎读者试译本文。）                Jarod Opperman for The New York Times                堪迪·亨德森周二在距离俄勒冈的马卢尔国家野生动物保护区不远的帐篷中休息。                                    Jarod Opperman for The New York Times                    周二，热衷于环保的抗议者在该地区转角处反对对马卢尔...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160120/c20chinaventure/" target="nyt-mirror">中国互联网初创企业投资热或将消退</a>
 </h2>
 <p>研究报告显示，中国互联网初创公司获得的风险投资在去年第四季度“暴跌”，比第三季度减少29%。中国经济放缓与近期的金融动荡可能会影响具有战略意义的科技行业。                Greg Baker/Agence France-Presse — Getty Images                百度在北京的总部。百度冻结了招聘，显示它在支出上变得谨慎。                                    Greg Baker/Agence France-Presse — Getty Images                    北京的一个网吧。一份新的报告...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160119/cc19kato-taiwan/" target="nyt-mirror">蔡英文大胜，两岸关系向何处去？</a>
 </h2>
 <p>与马英九相比，新总统蔡英文更强调台湾自由民主的政体与价值观。北京如果还想仅靠经济实力和庞大的市场来处理对台湾的关系，恐怕难以取得良好的效果。                Damir Sagolj/Reuters                周六，蔡英文在台北庆祝胜选。她的政党亦获得立法院控制权。                                    Wally Santana/Associated Press                    周六，民进党总统候选人蔡英文成为台湾历史上第一位女性领导人。                    “总统好！总统好！”2016...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160119/c19lawyer/" target="nyt-mirror">国际法律界人士致信习近平，呼吁释放人权律师</a>
-</h2>
-<p>20位国际法律界知名人士联名发表公开信，称中国打压人权律师的现状违背“依法治国”，担忧在押司法工作者可能遭遇酷刑及非人道待遇，呼吁尽快予以释放。北京——国外律师协会会长、著名律师，以及前法官周一发表公开信，对中国最近以颠覆国家罪逮捕国内律师及其共事者表示强烈谴责。他们称这些指控是对在中国代理有争议人权案件的倡导者的一次“空前打击”。“您曾一再表示‘中国是一个法治国家’，”这封写给国家主席习近平的公开信说。“然而前述事件似乎全然违背您的承诺。”这封批评信针对的是中国警方上周突然发给家属的通知函，通知函透露，至少有10名律师、法律助手及活动人士因被指控犯有“颠覆国家政权罪”、或略轻一点的“煽动颠覆...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
