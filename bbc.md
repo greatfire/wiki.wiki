@@ -21,7 +21,7 @@
 </h2>
 <p>西藏流亡精神领袖达赖喇嘛周日写信向蔡英文道贺，祝贺她赢得台湾大选，成为台湾首任女总统。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_china_taiwan_relations_reax" target="bbc-mirror">国台办副主任遭调查引起台湾议论</a>
 </h2>
@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_usa_election_trump_palin" target="bbc-mirror">美国大选：莎拉·佩林宣布支持特朗普</a>
+</h2>
+<p>正在竞逐美国总统共和党候选人的唐纳德·特朗普获得了2008年副总统候选人莎拉·佩林的支持。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_taiwan_china_dpp_policy" target="bbc-mirror">民进党秘书长：新民进党政府不会单边改变两岸现状</a>
 </h2>
 <p>民进党秘书长吴钊燮周二（1月19日）在美国华盛顿说，对于3天前刚刚结束的台湾大选来说，台湾与中国大陆的关系并非关键影响因素。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>本周，中国国家主席习近平在沙特阿拉伯、埃及与伊朗三国展开国事访问。中国最高领导人访问中东并不常见，加之这是开年来中国外交的第一场行动，习近平的这次中东之行备受关注。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_bbc_journalist_usa_visa" target="bbc-mirror">BBC波斯语记者试图前往美国受阻</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_nut_rage_law" target="bbc-mirror">防“坚果门”重演 韩国实施航空保安法</a>
 </h2>
 <p>引发"坚果返航"风波并导致前大韩航空副社长赵显娥获刑后，韩国公布了新的航空法规，以对付干扰飞行的乘客。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160119_coc_ana_tw_kuomintang" target="bbc-mirror">大家谈中国：国民党大败只怪党内“阿斗”！</a>
-</h2>
-<p>2016台湾大选是国民党惨败，还是泛蓝惨败？黑龙江网友认为，这只是一党之败，而非泛监势力走入绝谷。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
