@@ -21,7 +21,7 @@
 </h2>
 <p>居住在英国米德尔斯伯勒的避难者告诉《泰晤士报》，由于他们特有的红门而经常受到歧视，人们向他们的前门扔鸡蛋以及石块等。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160120_vd_sydney_car" target="bbc-mirror">视频：轿车冲入澳洲悉尼的加油站</a>
 </h2>
