@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_ana_hung_kuomingtang" target="bbc-mirror">分析：洪秀柱是否能带国民党重新崛起？</a>
+</h2>
+<p>前国民党总统参选人洪秀柱，正式角逐国民党党主席大位，希望带党摆脱僵局，但外界普遍认为，洪秀柱整合能力有待评估。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_south_sea_china_us" target="bbc-mirror">中国称南海岛礁设防水平取决受威胁程度</a>
+</h2>
+<p>中国海军司令员吴胜利在同美国海军作战部长理查森视频通话时说，中国不会谋求南海岛礁的军事化，但也绝不会不设防。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_asylum_red_doors" target="bbc-mirror">英难民被“红门”遭歧视 当局下令改色</a>
 </h2>
 <p>居住在英国米德尔斯伯勒的避难者告诉《泰晤士报》，由于他们特有的红门而经常受到歧视，人们向他们的前门扔鸡蛋以及石块等。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>在澳大利亚悉尼一辆汽车突然撞进加油站，一名妇女惊险逃生。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160120_global_market" target="bbc-mirror">石油价格继续下跌 全球股市狂泻濒熊市</a>
 </h2>
@@ -39,7 +51,7 @@
 </h2>
 <p>英国一名10岁穆斯林男孩上英语课时错把“排房”拼写成“恐怖分子房”，被警方调查。男孩的家人说对事件深感震惊，要求学校和警方道歉。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160120_vd_oscars_racial" target="bbc-mirror">视频：奥斯卡奖提名“不可原谅”将遭抵制</a>
 </h2>
@@ -99,13 +111,13 @@
 </h2>
 <p>巴基斯坦西北部贾尔瑟达的帕夏汗大学发生疑似塔利班激进民兵发动的枪击案。校园内的枪战已经停止，政府军士兵仍在校园里展开搜索行动。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_pakistan_university_attacked" target="bbc-mirror">巴基斯坦西北一大学遭袭击20死50伤</a>
 </h2>
 <p>巴基斯坦西北部贾尔瑟达的帕夏汗大学发生疑似塔利班激进民兵发动的枪击案。校园内的枪战已经停止，政府军士兵仍在校园里展开搜索行动。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160120_coc_china_government_zero-lost" target="bbc-mirror">大家谈中国：“零败诉”中国的举世悲哀</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>中国公检人员陆续逮捕北京锋锐律师事务所的维权律师与相关人员，BBC中文网汇总有关信息。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_vietnam_china_waters_diplomacy" target="bbc-mirror">越南要求中国石油钻井平台撤出争议海域</a>
-</h2>
-<p>中国海洋石油981钻井平台再度移进中越双方有主权争议的海域，越南外交部发言人表示将保留其合法权利。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_china_rights_lawyers" target="bbc-mirror">中国维权律师抓捕：锋锐李和平等相继被批捕</a>
-</h2>
-<p>代表律师证实，继王全璋等人后，北京锋锐律所的李和平兄弟也被中国当局以“颠覆国家政权罪”批捕。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
