@@ -32,13 +32,25 @@
 </h2>
 <p>美国和欧洲国家于周六解除了对伊朗长期的石油和金融制裁。对于多数伊朗人来说，他们的生活会受到怎样的影响？                                                美国和欧洲国家周六解除了对伊朗的石油和金融制裁。相关文章:伊朗履行核协议，欧美解除对伊制裁美国针对伊朗导弹试验实施新制裁纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160120/c20chinamanchu/" target="nyt-mirror">用锡伯语唱一段三国故事</a>
 </h2>
 <p>在新疆察布查尔锡伯族自治县，清朝远征军的后裔仍然保存着祖先的语言和民族记忆。72岁的贺文君用濒临失传的锡伯语唱了一段《小乔哭周瑜》的民歌。                    Adam Dean for The New York Times                    10月，锡伯族农民在察布查尔县附近的棉田里。                    满语是清朝（1644年至1912年）的官方语言，实际上可能已经没有人使用了，但在一个看似不可能的地方，满语的一个近亲尚有生机。那就是中国与哈萨克斯坦边境附近的几座城镇，与中国东北部过去的满语区相距逾4500公里。锡伯语是满语的一种方言...</p>
 <p>
 	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160120/c20db-emerge/" target="nyt-mirror">达沃斯和新兴市场的美好理想终结了吗？</a>
+</h2>
+<p>随着资金大量移出中东、拉丁美洲，中国的经济持续放缓，人们质疑是否需要重新考量达沃斯论坛曾经提倡的新兴市场驱动经济的模式。分析人士还担心，发达国家将受到极大拖累。                Ruben Sprich/Reuters                大批政府决策者和企业领导人前往位于瑞士阿尔卑斯山区的时髦小镇达沃斯。                自从新兴市场在90年代初成为一项主要资产类别以来，许多当权者、决策者和企业负责人蜂拥前往瑞士阿尔卑斯山区的时髦小镇达沃斯，希望成为全球最新的米姆(meme)。每年1月份全球精英都会聚集在达沃斯参加世界经济论坛(World Economi...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160120/t20mammograms/" target="nyt-mirror">美专家小组建议女性不要每年做乳腺癌筛查</a>
+</h2>
+<p>美国一权威医学专家小组提出，乳腺癌风险普通的女性无需40岁起每年筛查，等到50岁以后开始每隔一年进行检查也一样安全。但也有专家指出此举会延误诊断并导致更多死亡。                Daniel Brenner for The New York Times                美国预防服务工作组的前任主席迈克尔·勒菲弗博士表示，关于乳腺X线影像筛查，年轻女性必须为自己作出决定。                2009年，一权威医学专家小组提出，女性并不像此前长期以来建议的那样需要接受那么多乳腺X线影像检查。这个观点引发举国哗然。该小组表示，乳腺癌风险为普通级别的女性无需从4...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160120/t20techtip-web/" target="nyt-mirror">如何用一个密码管理所有的密码</a>
 </h2>
@@ -133,18 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160120/c20chinaventure/" target="nyt-mirror">中国互联网初创企业投资热或将消退</a>
 </h2>
 <p>研究报告显示，中国互联网初创公司获得的风险投资在去年第四季度“暴跌”，比第三季度减少29%。中国经济放缓与近期的金融动荡可能会影响具有战略意义的科技行业。                Greg Baker/Agence France-Presse — Getty Images                百度在北京的总部。百度冻结了招聘，显示它在支出上变得谨慎。                                    Greg Baker/Agence France-Presse — Getty Images                    北京的一个网吧。一份新的报告...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160119/t19dino/" target="nyt-mirror">世界最大的恐龙亮相美国自然历史博物馆</a>
-</h2>
-<p>发现于阿根廷沙漠农场的泰坦巨龙被认为是已知的最大的恐龙，成为博物馆最新的标志性展品。研究人员也希望新化石能拓展恐龙研究项目的新视野，如恐龙的生理机能等。                Brian Harkin for The New York Times                在纽约的美国自然历史博物馆里，泰坦巨龙的头伸进了走廊。这件化石一开始是由阿根廷巴塔哥尼亚地区的一名农场主发现的。                                    Dr. Alejandro Otero                    泰坦巨龙铸件的恐龙原型是从阿根廷拉弗莱什附近的沙漠挖...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160119/c19db-sorkin/" target="nyt-mirror">达沃斯论坛为何回避争议</a>
-</h2>
-<p>周三开幕的世界经济论坛年会原定邀请朝鲜参加，平壤核试验后，论坛撤销了邀请。论坛组织者一向谨小慎微，似乎很害怕达沃斯变成争议、对抗的场所。                Michel Euler/Associated Press                世界经济论坛本周三在瑞士达沃斯召开年会。                                    Sergei Grits/Associated Press                    朝鲜外相李洙墉。本月初朝鲜进行核试验后，世界经济论坛撤销了对李洙墉的邀请。                    邀请已经发出，但两...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
