@@ -69,7 +69,7 @@
 </h2>
 <p>前国民党总统参选人洪秀柱，正式角逐国民党党主席大位，希望带党摆脱僵局，但外界普遍认为，洪秀柱整合能力有待评估。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_south_sea_china_us" target="bbc-mirror">中国称南海岛礁设防水平取决受威胁程度</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>在奥斯卡奖连续两年的提名中没有黑人演员，英国演员戴维·奥伊罗（David Oyelowo）说这“不可原谅”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160120_irregular_heart_beat" target="bbc-mirror">研究：心律不齐 “女性中风危险更大”</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>北京第三中级人民法院以腐败受贿罪判处前新疆高官杨刚12年有期徒刑，并没收其个人财产人民币100万元。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_vietnam_turtle" target="bbc-mirror">越南“神鳖”仙逝 牵动全国人心</a>
 </h2>
