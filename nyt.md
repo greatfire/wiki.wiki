@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160120/c20chinaswede/" target="nyt-mirror">瑞典人权工作者在囚禁中向中国道歉</a>
+</h2>
+<p>人权卫士紧急救援协会联合创始人彼得·达林月初被带走。新华社周二报道，达林承认违反中国法律，并为此道歉。达林的组织为中国公民提供法律援助。                    Chinese Urgent Action Working Group/Agence France-Presse — Getty Images                    在北京工作的瑞典人权工作者彼得·达林。1月3日，达林在北京首都国际机场准备搭乘飞往泰国的航班时被带走。                    北京——中国官方通讯社新华社周二报道，一家在北京运作的非政府组织的瑞典籍联合创始人，为参与危害国家的...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160120/cc20oregon/" target="nyt-mirror">美国反政府武装招致抗议（英文）</a>
 </h2>
 <p>在俄勒冈州马卢尔国家野生动物保护区和联邦政府对峙的武装分子遭到了环保人士、退休公务员和徒步旅行者的抗议。他们要求公共土地对公众开放。（欢迎读者试译本文。）                Jarod Opperman for The New York Times                堪迪·亨德森周二在距离俄勒冈的马卢尔国家野生动物保护区不远的帐篷中休息。                                    Jarod Opperman for The New York Times                    周二，热衷于环保的抗议者在该地区转角处反对对马卢尔...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160119/c19delhi/" target="nyt-mirror">德里流浪者垂死过冬：买得起被子吗？</a>
 </h2>
 <p>露宿街头者在严冬面临生死考验，出售被子成为巨大的灰色市场。精明冷血的摊贩会在降温时涨价，买不起被子的人甚至“没资格死”。“夜宿黑帮”主宰了流浪者的睡眠和生命。                Daniel Berehulak for The New York Times                                                    Daniel Berehulak for The New York Times                    旧德里的无家可归者盖着租来的毯子，在一座夜宿市场睡觉。                    印度德里——临近...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160119/cc19kato-taiwan/" target="nyt-mirror">蔡英文大胜，两岸关系向何处去？</a>
-</h2>
-<p>与马英九相比，新总统蔡英文更强调台湾自由民主的政体与价值观。北京如果还想仅靠经济实力和庞大的市场来处理对台湾的关系，恐怕难以取得良好的效果。                Damir Sagolj/Reuters                周六，蔡英文在台北庆祝胜选。她的政党亦获得立法院控制权。                                    Wally Santana/Associated Press                    周六，民进党总统候选人蔡英文成为台湾历史上第一位女性领导人。                    “总统好！总统好！”2016...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_background_china_rights_lawyers_count" target="bbc-mirror">新闻背景：北京锋锐律师事务所人员抓捕情况</a>
+</h2>
+<p>中国公检人员陆续逮捕北京锋锐律师事务所的维权律师与相关人员，BBC中文网汇总有关信息。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_vietnam_china_waters_diplomacy" target="bbc-mirror">越南要求中国石油钻井平台撤出争议海域</a>
+</h2>
+<p>中国海洋石油981钻井平台再度移进中越双方有主权争议的海域，越南外交部发言人表示将保留其合法权利。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_china_rights_lawyers" target="bbc-mirror">中国维权律师抓捕：锋锐李和平等相继被批捕</a>
 </h2>
 <p>代表律师证实，继王全璋等人后，北京锋锐律所的李和平兄弟也被中国当局以“颠覆国家政权罪”批捕。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160119_press_review" target="bbc-mirror">英媒：中国经济面临三难·英高校拟增加中餐</a>
 </h2>
 <p>英国媒体评论称，习近平为寻求“供给侧”改革而向里根和撒切尔夫人靠拢；英国各大高校食堂计划改变菜单，以迎合中国留学生的口味。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160119_press_review" target="bbc-mirror">英媒：中国经济面临三难·英高校拟加强中餐</a>
-</h2>
-<p>英国媒体评论称，习近平为寻求“供给侧”改革而向里根和撒切尔夫人靠拢；英国各大高校食堂计划改变菜单，以迎合中国留学生的口味。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_hkreview_hk_libo_missing" target="bbc-mirror">香港观察：从“网络主权”到“信息主权”</a>
-</h2>
-<p>香港评论界对于李波失踪事件甚为愤慨，担心若是内地人员来港执法，损害了香港高度自治，令“一国两制”受到冲击。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
