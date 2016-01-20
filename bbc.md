@@ -75,7 +75,7 @@
 </h2>
 <p>越南一只象征民族独立的斑鳖本周被发现在栖息湖中死亡，被认为是不祥的征兆,与即将举行的党代会也牵上了关系。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_china_rights_sweden" target="bbc-mirror">中国拘瑞典人权活动人士 欧盟表深切关注</a>
 </h2>
