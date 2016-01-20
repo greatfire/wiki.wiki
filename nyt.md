@@ -44,7 +44,7 @@
 </h2>
 <p>对无家可归者来说，德里的酷热与极寒天气是致命的，每年约有3000人倒毙街头。每到冬季，团伙商贩趁机向流浪者出租被子。这类“夜宿黑帮”决定着谁能睡一个安稳觉。                Daniel Berehulak for The New York Times                                                    Daniel Berehulak for The New York Times                    旧德里的无家可归者盖着租来的毯子，在一座夜宿市场睡觉。                    印度德里——临近午...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160120/c20chinaecon/" target="nyt-mirror">东莞制造业衰退折射中国经济转型阵痛</a>
 </h2>
