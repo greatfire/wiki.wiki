@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_focus-on-china_china_middle_east_diplomacy" target="bbc-mirror">透视中国：中国要在中东扮演更大角色了吗？</a>
+</h2>
+<p>本周，中国国家主席习近平在沙特阿拉伯、埃及与伊朗三国展开国事访问。中国最高领导人访问中东并不常见，加之这是开年来中国外交的第一场行动，习近平的这次中东之行备受关注。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_is_john_dead" target="bbc-mirror">IS证实“圣战约翰”遭美军空袭丧生</a>
 </h2>
 <p>“伊斯兰国”（IS）通过自己的网络杂志《达比克》证实，英籍武装分子“圣战约翰”恩瓦济已经在去年11月份美军发动的一次无人机空袭中死亡。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_taiwan_shoe_church" target="bbc-mirror">特写：台湾的“玻璃鞋”教堂</a>
 </h2>
 <p>一间约16米高的“玻璃鞋”教堂即将在台湾落成，这座教堂特地设计吸引女性。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160119_taiwan_election_china_relations" target="bbc-mirror">台湾选后观察：“天然独”与“当然统”</a>
-</h2>
-<p>2016年台湾总统与立法院选举落幕，在这次的投票中，台湾的新世代选民展现了被称为“天然独”的国家认同。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
