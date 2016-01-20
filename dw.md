@@ -17,6 +17,75 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HgNG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“伊斯兰国”证实：“圣战约翰”死于空袭</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）早在去年11月中旬，美国国防部就宣布，已经基本确定"圣战约翰"在叙利亚的一次空袭中被打死。当时
+<a href="http://dw.com/zh/%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E7%A7%B0%E5%B7%B2%E5%A4%84%E5%86%B3%E4%B8%AD%E5%9B%BD%E5%92%8C%E6%8C%AA%E5%A8%81%E4%BA%BA%E8%B4%A8/a-18860482">恐怖组织"伊斯兰国"</a>
+对此没有进行表态。极端分子现在在其网站上公布消息说，"圣战约翰"2个月前在"伊斯兰国"武装分子盘踞的叙利亚东部城市拉卡被打死。据称，他的汽车被一架无人机发射的导弹击中。</p>
+<p>
+<b>视频中斩首人质的刽子手</b></p>
+<p>
+据媒体报道，凶犯"圣战约翰"的真实名字叫穆罕默德·恩瓦济（Mohammed Emwasi）。据英国BBC电台报道，他1988年出生在科威特，在伦敦长大，曾就读于威斯敏斯特大学计算机专业。</p>
+<p>
+2014年8月这名英国公民在恐怖组织"伊斯兰国"公布的一个残酷处决人质的视频中出现，因此获得"圣战约翰"的绰号。该视频展示了这名恐怖分子将被"伊斯兰国"在叙利亚劫持的美国记者詹姆斯·福利（James Foley）
+<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E4%BA%BA%E8%B4%A8%E9%81%AD%E6%96%A9%E9%A6%96-%E5%A5%A5%E6%9C%97%E5%BE%B7%E7%A7%B0%E5%86%B3%E4%B8%8D%E5%B1%88%E6%9C%8D/a-17954522">斩首的画面</a>
+。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18990802/17920439" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17920439_401,00.jpg" alt="David Haines / Enthauptung / IS / Video *** NICHT VERWENDEN ***" title="“伊斯兰国”残酷处决人质"></a>
+<p>“伊斯兰国”残酷处决人质</p>
+</div> <p>
+之后，恩瓦济继续处决人质，视频中一再出现他头戴黑色面罩，手持尖刀的镜头。"圣战约翰"
+<a href="http://dw.com/zh/%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E5%86%8D%E6%AC%A1%E6%9D%80%E5%AE%B3%E8%A5%BF%E6%96%B9%E4%BA%BA%E8%B4%A8/a-17973372">杀害了来自英国、美国和日本的记者以及发展援助人员</a>
+。据叙利亚活动家称，所有"伊斯兰国"公布的处决人质视频都是他自己拍摄的。</p>
+<p>
+<b>从英国前来加入"伊斯兰国"</b></p>
+<p>
+美国《华盛顿邮报》此前报道，恩瓦济属于一个来自英国，内部称为"披头士"的极端"伊斯兰国"武装小组的成员。据曾被极端分子劫持的人质说，"圣战约翰"也在"伊斯兰国"劫持的人质中使用臭名昭著的酷刑"水刑"，也就是模拟溺水。2015年2月初，英国BBC报道说，恩瓦济曾被英国秘密情报机构监视多年，尽管如此他还是成功离境前往叙利亚。</p>
+<p>
+<b>使用我们的</b><b>App</b><b>，阅读文章更方便！给</b><b>yingyong@dingyue.info</b><b>发送一封空白电子邮件就能得到软件和相关信息！</b></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HgMm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴基斯坦大学遭袭 至少21人丧生</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）当地时间1月20日上午9点半左右，数名枪手长闯入巴基斯坦西北部恰尔萨达（Charsadda)市的巴查·汗（（Bacha Khan）大学，向教室和宿舍里的教师和学生开枪扫射。目击者听到枪声和两次剧烈的爆炸声。警方、军队和特种部队士兵冲入学校，逐一清缴各建筑物中的袭击者。当地警察局长萨伊德·瓦兹尔（Saeed Wazir)向法新社表示，枪手被警方击毙，清缴行动结束。他还表示，包括学生、教师以及安全力量在内的30多人受伤。死去的学生中大部分是一所男生宿舍的学生。</p>
+<p>
+巴基斯坦军方发言人巴贾瓦（Asim Bajwa)在推特上表示，四名袭击者被击毙。尚不清楚的是，这四人是否包含在警方所说的21名死者之内。校方称，该校在校人数大约为3000人。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18990772/18990583" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18990583_404,00.jpg" alt="Pakistan Schusswechsel und Explosionen auf Universitätscampus in Charsadda" title="袭击过后的巴查·汗（（Bacha Khan）大学"></a>
+<p>袭击过后的巴查·汗（（Bacha Khan）大学</p>
+</div> <p>
+
+
+已宣布对袭击负责。隐藏于一个秘密地点的该组织指挥曼苏尔（Umar Mansoor）在电话中向法新社表示，"我们的自杀袭击者在巴查·汗大学发动了袭击。"</p>
+<p>
+<b>袭击频发</b></p>
+<p>
+与阿富汗交界的这一巴基斯坦地区屡屡发生袭击事件。本周二，自杀式袭击者对白沙瓦附近的一个警察哨所发动袭击，至少造成11人丧生，20多人受伤。</p>
+<p>
+开伯尔-普什图省是巴基斯坦塔利班的老巢。2014年12月，白沙瓦一所学校遇袭，
+<a href="http://dw.com/zh/%E5%A1%94%E5%88%A9%E7%8F%AD%E8%A1%80%E8%85%A5%E8%A2%AD%E5%87%BB%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E5%AD%A6%E6%A0%A1%E8%87%B4%E5%A4%A7%E9%87%8F%E5%84%BF%E7%AB%A5%E6%AD%BB%E4%BA%A1/a-18133991">136名儿童惨遭屠杀</a>
+。之后，巴基斯坦军方对极端分子展开了大规模攻势。</p>
+<p>
+使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HgJY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平访沙特 获勋章、谈也门</a>
 </h2>
 <p>
@@ -879,74 +948,6 @@ rechts
 <p>伊朗外交部发言人 Hossein Dschaber Ansari </p>
 </div> <p> 伊朗外交部还称，美国每年向中东地区盟友贩售价值数十亿美元的武器，这些武器也被用来"对巴勒斯坦、黎巴嫩和也门人民实施战争罪行"。</p> <p> 上周六，美国和欧盟解除了几乎所有对德黑兰的制裁。此前国际原子能机构(IAEA)证实，伊朗已实现六个月前与联合国安理会五常任理事国和德国达成的协议。</p> <p> 国际原子能机构总干事天野之弥（Yukiya Amano）本周一前往德黑兰进行会谈。他将与伊朗正、副总统以及该国原子能机构负责人萨利希（ Ali Akbar Salehi）讨论未来如何依照国际协议框架对伊朗核设施进行考察。</p> 
 </p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HfPB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾大选后，美台互动频繁</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周六（1月16日）举行的台湾选举中，民进党主席蔡英文未出意料当选总统，该党在立法院选举中也大获全胜。之后中国大陆媒体发表文章，要求台湾放弃独立幻想 。路透社的报道称，新局面的出现有可能造成新一轮不稳定，海峡对岸的大陆认为台湾是中国的领土。中国从未排除动用武力收回台湾的可能，尤其是在台湾宣布独立的情况下。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E7%BE%8E%E5%AF%B9%E5%8F%B0%E6%B9%BE%E5%A4%A7%E9%80%89%E5%8F%8D%E5%BA%94%E7%A7%AF%E6%9E%81/a-18984775" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德美对台湾大选反应积极</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾大选结束后，美国和德国政府分别作出反应。在强调坚持一个中国政策的同时，对台湾的民主体制加以肯定，并强调了维护台海和平稳定的重要性。 (16.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BB%A4%E7%99%BD%E5%AE%AB%E5%A4%B4%E7%96%BC%E7%9A%84%E5%8F%B0%E6%B9%BE%E9%80%89%E4%B8%BE/a-18980613" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">令白宫头疼的台湾选举</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>面对台湾大选，华盛顿虽然表态不选边站，但是对于民进党上台后可能出现的台海紧张局势，白宫还是充满担忧。何况在这任期的最后一年，奥巴马要操心的事真不少。 (14.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%AF%B9%E5%8F%B0%E5%86%9B%E5%94%AE-%E8%B0%81%E5%96%9C%E8%B0%81%E6%82%B2/a-18924225" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美对台军售 谁喜谁悲？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>时隔4年，美国政府再次宣布对台军售。北京方面立刻做出强烈反应。但台湾军事问题专家指出，在中美台三方间进行的地缘博弈中，真正吃亏的是台湾的军事与国防。 (17.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-路透社的报道还称，台湾大选一结束，民进党就派高层同美国沟通的事实，凸显了台北高度重视对美关系。美国不仅是台湾的最重要盟友，同时也是其最大军火供应商。蔡英文当选台湾总统后，美国白宫发言人亦立即向其表示祝贺。</p>
-<p>
-出访美国的吴钊燮目前担任民进党秘书长，是该党安全问题专家。他将于1月19日在华盛顿战略与国际研究中心（CSIS）发表主题演说，讨论台湾大选过后的政治与经济局势。民进党称吴钊燮的美国之行是一次例行出访活动，没有公布进一步的访问细节。</p>
-<p>
-美国前副国务卿伯恩斯（Bill Burns）与美国在台协会主席薄瑞光(Raymond Burghardt)周一会晤了民进党高层。因美台之间没有外交关系、相互不设使馆，美国在台协会扮演了某种使馆的角色。</p>
-<p>
-美国在台协会发布声明称，伯恩斯同薄瑞光都表示支持台湾的继续繁荣与发展，同时阐明了"海峡两岸和平和稳定的长久利益"。</p>
-<p>
-民进党的声明写道，蔡英文告诉以上两位外交官，她会担负起维护地区和平与稳定的责任。她还说，她的政府将会致力于维系同美国"紧密与友好"的关系。</p>
-<p>
-新的立法院将于今年2月开始工作。蔡英文周一接受台湾一家杂志的采访时说，立法领域的一个重点将会是讨论"两岸协议监督条例草案"。2014年台湾以学生为主的"太阳花运动"使两岸之间的"服贸协议"搁浅，之后台湾行政院就服贸协议推出旨在设立监督机制的法律草案。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HfNl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">财富报告：62名富豪拥有半个世界</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）发展援助组织乐施会（Oxfam）在达沃斯世界经济论坛召开前夕发布的一份报告中指出，全球社会不平等现象激增。全球62名富豪拥有的财富与占全球人口一半的最贫穷人口拥有的财富相当。</p>
-<p>
-近5年内，全球62名富豪的财富增至1.76万亿美元。而同一时期内，贫困人群的财富下降了41%，减少了约1万亿美元--尽管全球人口的数量在这段时间内增多了4亿。</p>
-<p>
-《联合早报》周一相关文章指出，这62人当中，近一半人来自美国，17人来自欧洲，其他人来自中国、巴西、墨西哥、日本和沙特阿拉伯。</p></p>
 <p>
 	<small> ============== 2天前</small>
 </p>
