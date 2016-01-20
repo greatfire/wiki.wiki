@@ -44,7 +44,13 @@
 </h2>
 <p>对无家可归者来说，德里的酷热与极寒天气是致命的，每年约有3000人倒毙街头。每到冬季，团伙商贩趁机向流浪者出租被子。这类“夜宿黑帮”决定着谁能睡一个安稳觉。                Daniel Berehulak for The New York Times                                                    Daniel Berehulak for The New York Times                    旧德里的无家可归者盖着租来的毯子，在一座夜宿市场睡觉。                    印度德里——临近午...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160120/c20uktrump/" target="nyt-mirror">禁止特朗普入境？英国国会激辩三小时</a>
+</h2>
+<p>多数议员批评特朗普哗众取宠，称其“有毒”，但不赞成禁止他入境。还有人提出应邀请他来英国，体验移民社区的生活。特朗普禁止穆斯林进入美国的言论在英国引发众怒。                -/Agence France-Presse — Getty Images                周一，英国国会议员对是否应禁止特朗普进入该国进行了辩论。                伦敦——他们管他叫“傻子”(fool)、“小丑”(buffon)，甚至是“wazzock”——这是英语俚语，意思是傻子兼小丑。然而，尽管粗鄙的共和党总统候选人唐纳德·J·特朗普(Donald J. Trump)周一遭到了...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160120/c20afghanistan/" target="nyt-mirror">阿富汗年轻女子惨遭丈夫割鼻</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160119/t19bookawards/" target="nyt-mirror">全美书评人协会奖公布年度图书提名</a>
 </h2>
 <p>全美书评人协会奖公布了提名名单，已获得国家图书奖的塔-奈希西·科茨或将把最佳评论书籍奖也收入囊中。该奖评审团由评论家和书评编辑组成，结果将于3月17日公布。                Gabriella Demczuk for The New York Times                2015年的塔-奈希西·科茨(Ta-Nehisi Coates)。                已凭借《在我和世界之间》(Between the World and Me)获得国家图书奖(National Book Award)的塔-奈希西·科茨(Ta-Nehisi Coates)，现在有可能把全...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20160119/t19fat/" target="nyt-mirror">肥胖遭时尚界排挤的历史</a>
-</h2>
-<p>曾经，胖女人会遭到讥讽，被认为怪异不得体。如今，肥胖或许已不再是那么耻辱的事，但那也只是时尚界之外的世界。即便启用“特大号”的模特，也需要把她们的赘肉遮起来。                Refinery29, via 80WSE Gallery                “超越尺寸：时尚与特大号女人”展览上展出了一组特大号秀台模特的照片。那些照片首次出现是在Refinery29网站的一组幻灯里。模特们的赘肉被巧妙地用衬料遮盖或掩饰。                                    Jean Paul Gaultier, via 80WSE Gallery     ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
