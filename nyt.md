@@ -28,6 +28,18 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20160121/cc21textbook/" target="nyt-mirror">如何把中国历史教科书翻译成英文</a>
+</h2>
+<p>当一群中外学生尝试翻译中国历史课本时，他们发现，语言并非最大屏障，学校阶段被灌输的历史“事实”，以及基于这些“事实”而形成的身份认同，才是交流的严重障碍。                Courtesy of Donny Li                去年10月，斯坦福中美学生论坛上，38位来自全球的本科和研究生参会代表在一起交流。                                    Courtesy of Donny Li                    论坛的一项作业是将中国的历史课本片段翻译成英文，代表们起初有些疑惑。                    ...</p>
+<p>
+	<small> ============== 3分钟前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160121/c21vietnam/" target="nyt-mirror">越南抗议中国石油钻井平台进入争议海域</a>
+</h2>
+<p>月初中国飞机降落在争议岛屿就曾导致双方关系紧张。此次领海争端正值越共换届敏感时期，分析称越方将有所克制。2014年越南曾爆发大规模反华暴乱。                Pool photo by Luong Thai Linh                越共书记阮富仲（前）、国家主席张晋创（右）、总理阮晋勇（阮富仲身后）。周三，越共在河内召开代表大会。                                    Jin Liangkuai/Xinhua, via Associated Press                    2012年，南中国海的“海洋石油981号”...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160120/c20iht-edchappatte/" target="nyt-mirror">解除制裁的伊朗会怎样（漫画）</a>
 </h2>
 <p>美国和欧洲国家于周六解除了对伊朗长期的石油和金融制裁。对于多数伊朗人来说，他们的生活会受到怎样的影响？                                                美国和欧洲国家周六解除了对伊朗的石油和金融制裁。相关文章:伊朗履行核协议，欧美解除对伊制裁美国针对伊朗导弹试验实施新制裁纽约时报中文网 国际纵览...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160120/c20chinaswede/" target="nyt-mirror">瑞典人权工作者在囚禁中向中国道歉</a>
 </h2>
 <p>人权卫士紧急救援协会联合创始人彼得·达林月初被带走。新华社周二报道，达林承认违反中国法律，并为此道歉。达林的组织为中国公民提供法律援助。                    Chinese Urgent Action Working Group/Agence France-Presse — Getty Images                    在北京工作的瑞典人权工作者彼得·达林。1月3日，达林在北京首都国际机场准备搭乘飞往泰国的航班时被带走。                    北京——中国官方通讯社新华社周二报道，一家在北京运作的非政府组织的瑞典籍联合创始人，为参与危害国家的...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160120/cc20oregon/" target="nyt-mirror">美国反政府武装招致抗议（英文）</a>
-</h2>
-<p>在俄勒冈州马卢尔国家野生动物保护区和联邦政府对峙的武装分子遭到了环保人士、退休公务员和徒步旅行者的抗议。他们要求公共土地对公众开放。（欢迎读者试译本文。）                Jarod Opperman for The New York Times                堪迪·亨德森周二在距离俄勒冈的马卢尔国家野生动物保护区不远的帐篷中休息。                                    Jarod Opperman for The New York Times                    周二，热衷于环保的抗议者在该地区转角处反对对马卢尔...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160120/c20chinaventure/" target="nyt-mirror">中国互联网初创企业投资热或将消退</a>
-</h2>
-<p>研究报告显示，中国互联网初创公司获得的风险投资在去年第四季度“暴跌”，比第三季度减少29%。中国经济放缓与近期的金融动荡可能会影响具有战略意义的科技行业。                Greg Baker/Agence France-Presse — Getty Images                百度在北京的总部。百度冻结了招聘，显示它在支出上变得谨慎。                                    Greg Baker/Agence France-Presse — Getty Images                    北京的一个网吧。一份新的报告...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
