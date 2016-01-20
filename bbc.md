@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_taiwan_election_dalai_lama" target="bbc-mirror">达赖喇嘛祝贺蔡英文当选台湾总统</a>
+</h2>
+<p>西藏流亡精神领袖达赖喇嘛周日写信向蔡英文道贺，祝贺她赢得台湾大选，成为台湾首任女总统。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_china_taiwan_relations_reax" target="bbc-mirror">国台办副主任遭调查引起台湾议论</a>
+</h2>
+<p>中国国务院台湾办公室副主任龚清概因＂涉嫌严重违纪＂而遭中共中纪委组织调查一事，在台湾受到了舆论关注与议论。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_taiwan_huang-kuochang" target="bbc-mirror">台湾选后专访：台湾“时代力量”黄国昌</a>
 </h2>
 <p>台湾太阳花学运的领袖之一，前台湾中研院的研究员黄国昌，放弃学者之路决定从政后拿下高票顺利当选，即将迎来2月1日的会期。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>“伊斯兰国”（IS）通过自己的网络杂志《达比克》证实，英籍武装分子“圣战约翰”恩瓦济已经在去年11月份美军发动的一次无人机空袭中死亡。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_norway_russia_refugee" target="bbc-mirror">挪威开始向俄国遣返数千有俄国签证移民</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160119_coc_ana_tw_kuomintang" target="bbc-mirror">大家谈中国：国民党大败只怪党内“阿斗”！</a>
 </h2>
 <p>2016台湾大选是国民党惨败，还是泛蓝惨败？黑龙江网友认为，这只是一党之败，而非泛监势力走入绝谷。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160119_mi5_gay" target="bbc-mirror">英军情五处：对同性恋“最友善雇主”</a>
-</h2>
-<p>英国一家主要的同性恋权益慈善组织把情报机构军情五处评为“对同性恋雇员最友善的雇主”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/01/160119_musical_denglijun_london" target="bbc-mirror">邓丽君逝世20周年 同名音乐剧伦敦献演</a>
-</h2>
-<p>由英国创意艺术中心，香港焦媛实验剧团联合呈现的“邓丽君，我们的青春和怀念”邓丽君逝世20周年，《邓丽君》音乐剧日前在伦敦连映两场。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
