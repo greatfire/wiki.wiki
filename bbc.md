@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_kabul_suicide_bombing" target="bbc-mirror">喀布尔自杀爆炸致七名电视台员工身亡</a>
+</h2>
+<p>塔利班宣称对此次事件负责。此前，塔利班曾因该电视台9月份的一则新闻报道而威胁其可能受到攻击。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_temperature_high_records" target="bbc-mirror">去年全球气温达136年有记录以来最高点</a>
 </h2>
 <p>英国气象办公室（Met Office）的数据显示，2015年的平均气温比1961年到1990年的长期平均气温高出0.75摄氏度。</p>
@@ -117,7 +123,7 @@
 </h2>
 <p>台湾立法院副院长洪秀柱宣布参选国民党主席。她表示，国民党在大选遭遇空前溃败，如果再不洗心革面，国民党恐怕将被扫入历史的灰烬之中。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160120_press_reveiw" target="bbc-mirror">英媒：不要把帐都算到中国的头上</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_pakistan_university_attacked" target="bbc-mirror">巴基斯坦西北一大学遭袭击19死17伤</a>
-</h2>
-<p>巴基斯坦西北部贾尔瑟达的帕夏汗大学发生疑似塔利班激进民兵发动的枪击案。校园内的枪战已经停止，政府军士兵仍在校园里展开搜索行动。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_pakistan_university_attacked" target="bbc-mirror">巴基斯坦西北一大学遭袭击20死50伤</a>
 </h2>
 <p>巴基斯坦西北部贾尔瑟达的帕夏汗大学发生疑似塔利班激进民兵发动的枪击案。校园内的枪战已经停止，政府军士兵仍在校园里展开搜索行动。</p>
 <p>
