@@ -21,7 +21,7 @@
 </h2>
 <p>中国中远集团（COSCO）在成功完成这项交易之后，将会全面控制比雷埃夫斯港这个通往亚洲、东欧和北非的门户。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_kabul_suicide_bombing" target="bbc-mirror">喀布尔自杀爆炸致七名电视台员工身亡</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>台湾立法院副院长洪秀柱宣布参选国民党主席。她表示，国民党在大选遭遇空前溃败，如果再不洗心革面，国民党恐怕将被扫入历史的灰烬之中。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160120_press_reveiw" target="bbc-mirror">英媒：不要把帐都算到中国的头上</a>
 </h2>
