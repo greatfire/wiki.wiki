@@ -129,7 +129,7 @@
 </h2>
 <p>正在竞逐美国总统共和党候选人的唐纳德·特朗普获得了2008年副总统候选人莎拉·佩林的支持。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_taiwan_china_dpp_policy" target="bbc-mirror">民进党秘书长：新民进党政府不会单边改变两岸现状</a>
 </h2>
