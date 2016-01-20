@@ -123,19 +123,19 @@
 </h2>
 <p>中国给达沃斯经济论坛吹来一股寒风，令人战栗。中国经济对世界的影响究竟有多大？英国报章提出不同观点。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_pakistan_university_attacked" target="bbc-mirror">巴基斯坦西北一大学遭袭击19死17伤</a>
 </h2>
 <p>巴基斯坦西北部贾尔瑟达的帕夏汗大学发生疑似塔利班激进民兵发动的枪击案。校园内的枪战已经停止，政府军士兵仍在校园里展开搜索行动。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_pakistan_university_attacked" target="bbc-mirror">巴基斯坦西北一大学遭袭击20死50伤</a>
 </h2>
 <p>巴基斯坦西北部贾尔瑟达的帕夏汗大学发生疑似塔利班激进民兵发动的枪击案。校园内的枪战已经停止，政府军士兵仍在校园里展开搜索行动。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
