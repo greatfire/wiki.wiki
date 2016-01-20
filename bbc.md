@@ -51,7 +51,7 @@
 </h2>
 <p>最新研究发现，有心房颤动的女性患致命心脏病或中风的可能性高出男性一倍。专家们提醒医生关注这一最新发现，</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_taiwan_zhang_rongfa_death" target="bbc-mirror">台湾“世界船王”张荣发病逝享寿90岁</a>
 </h2>
