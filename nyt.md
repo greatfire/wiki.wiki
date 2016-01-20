@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160120/c20pakistan/" target="nyt-mirror">巴基斯坦大学校园遭袭，至少19人死亡</a>
+</h2>
+<p>据巴基斯坦官方称，武装人员于周三上午袭击了该国西北部查沙达的帕夏汗大学。遇难者包括两名女性学生和一名高级教职人员、四名保安。巴基斯坦塔利班声称对此事负责。                A Majeed/Agence France-Presse — Getty Images                周三，营救人员携袭击受害者在巴基斯坦西北部的帕夏汗大学外围。                                    A Majeed/Agence France-Presse — Getty Images                    周三，持枪者袭击校园后，帕夏汗大学...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160120/c20chinaecon/" target="nyt-mirror">东莞制造业衰退折射中国经济转型阵痛</a>
 </h2>
 <p>中国经济持续恶化，以轻工业出口为主的东莞正失去世界工厂的地位，TPP更可能加速其衰落。政府鼓励产业升级和转型，但制造业萎缩仍加剧了经济风险。                    Lam Yik Fei for The New York Times                    东莞，工人经过提供厂房租赁的广告，这里曾经是加工制造业的中心。                                        Lam Yik Fei for The New York Times                    东莞，一处废弃的鞋业批发市场。这座镇上的工厂目前举步维艰，但曾...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20160119/t19fat/" target="nyt-mirror">肥胖遭时尚界的排挤史</a>
 </h2>
 <p>曾经，胖女人会遭到讥讽，被认为怪异不得体。如今，肥胖或许已不再是那么耻辱的事，但那也只是时尚界之外的世界。即便启用“特大号”的模特，也需要把她们的赘肉遮起来。                Refinery29, via 80WSE Gallery                “超越尺寸：时尚与特大号女人”展览上展出了一组特大号秀台模特的照片。那些照片首次出现是在Refinery29网站的一组幻灯里。模特们的赘肉被巧妙地用衬料遮盖或掩饰。                                    Jean Paul Gaultier, via 80WSE Gallery     ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160119/t19bookawards/" target="nyt-mirror">美国国家图书评论界奖提名公布</a>
-</h2>
-<p>美国国家图书评论界奖公布了提名名单，已获得国家图书奖的塔-奈希西·科茨或将把最佳评论书籍奖也收入囊中。奖项评审团由评论家和书评编辑组成，结果将于3月17日公布。                Gabriella Demczuk for The New York Times                2015年的塔-奈希西·科茨(Ta-Nehisi Coates)。                已凭借《在我和世界之间》(Between the World and Me)获得国家图书奖(National Book Award)的塔-奈希西·科茨(Ta-Nehisi Coates)，现在有可能...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
