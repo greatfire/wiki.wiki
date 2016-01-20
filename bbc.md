@@ -33,7 +33,7 @@
 </h2>
 <p>台湾太阳花学运的领袖之一，前台湾中研院的研究员黄国昌，放弃学者之路决定从政后拿下高票顺利当选，即将迎来2月1日的会期。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_usa_election_trump_palin" target="bbc-mirror">美国大选：莎拉·佩林宣布支持特朗普</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>大批中东移民在2015年涌入欧洲，其中许多人骑自行车跨越俄罗斯和挪威在北极地区的边界进入挪威。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160119_burkina_faso_attack" target="bbc-mirror">布基纳法索酒店袭击案仍有三名枪手在逃</a>
 </h2>
