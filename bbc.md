@@ -75,7 +75,7 @@
 </h2>
 <p>中国海洋石油981钻井平台再度移进中越双方有主权争议的海域，越南外交部发言人表示将保留其合法权利。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_china_rights_lawyers" target="bbc-mirror">中国维权律师抓捕：锋锐李和平等相继被批捕</a>
 </h2>
