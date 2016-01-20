@@ -105,7 +105,7 @@
 </h2>
 <p>中国给达沃斯经济论坛吹来一股寒风，令人战栗。中国经济对世界的影响究竟有多大？英国报章提出不同观点。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_pakistan_university_attacked" target="bbc-mirror">巴基斯坦西北一大学遭袭击19死17伤</a>
 </h2>
