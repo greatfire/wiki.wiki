@@ -21,7 +21,7 @@
 </h2>
 <p>延布炼厂项目是中国在沙特的最大投资项目。分析人士指出，在全球油价不断下跌之时，这显示北京对中东能源的需求不减。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_ana_hung_kuomingtang" target="bbc-mirror">分析：洪秀柱是否能带国民党重新崛起？</a>
 </h2>
@@ -111,19 +111,19 @@
 </h2>
 <p>中国给达沃斯经济论坛吹来一股寒风，令人战栗。中国经济对世界的影响究竟有多大？英国报章提出不同观点。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_pakistan_university_attacked" target="bbc-mirror">巴基斯坦西北一大学遭袭击19死17伤</a>
 </h2>
 <p>巴基斯坦西北部贾尔瑟达的帕夏汗大学发生疑似塔利班激进民兵发动的枪击案。校园内的枪战已经停止，政府军士兵仍在校园里展开搜索行动。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_pakistan_university_attacked" target="bbc-mirror">巴基斯坦西北一大学遭袭击20死50伤</a>
 </h2>
 <p>巴基斯坦西北部贾尔瑟达的帕夏汗大学发生疑似塔利班激进民兵发动的枪击案。校园内的枪战已经停止，政府军士兵仍在校园里展开搜索行动。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160120_coc_china_government_zero-lost" target="bbc-mirror">大家谈中国：“零败诉”中国的举世悲哀</a>
 </h2>
