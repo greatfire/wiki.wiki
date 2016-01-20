@@ -45,7 +45,7 @@
 </h2>
 <p>新媒体法调控国人谈性，推出时机与动机引起热议。记者慨叹，难道不久还要由警察裁决谁人上天堂、政府指令何时可享床第欢？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_background_china_rights_lawyers_count" target="bbc-mirror">新闻背景：北京锋锐律师事务所人员抓捕情况</a>
 </h2>
