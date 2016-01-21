@@ -17,6 +17,51 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hhmp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">谋杀利特维年科“可能”由普京批准</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）负责利特维年科谋杀案法庭调查的英国法官罗伯特·欧文（Robert Owen)在调查报告中写道，毒死利特维年科很可能由俄罗斯联邦安全局授意并经得该局局长尼古拉·帕特鲁谢夫（Nikolai Patruschew）及俄罗斯总统普京批准。</p>
+<p>
+报告中被指参与谋杀的杜马议员安德烈·卢戈沃伊（Andrej Lugowoi)驳斥指控是"荒唐"的。他对俄罗斯国际文传电讯社表示，正如所料，报告没有轰动性，调查结果证明了伦敦反俄罗斯立场、英国人的偏执以及对利特维年科真正的死因缺乏兴趣。</p>
+<p>
+俄罗斯司法部发言人称该调查结果具有"政治动机"。一名不愿透露姓名的工作人员称，莫斯科不会因此对卢戈沃伊以及被同样指控谋杀的迪米特里·科夫图恩（Dmitri Kowtun) 展开司法程序。此外，俄罗斯宪法也不允许俄罗斯公民被引渡到国外接受可能的司法调查。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18996231/18366701" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18366701_404,00.jpg" alt="Russland Dmitry Kovtun Geschäftsmann Zeuge im Litwinenko Fall" title="迪米特里·科夫图恩（Dmitri Kowtun)"></a>
+<p>迪米特里·科夫图恩（Dmitri Kowtun)</p>
+</div> <p>
+<b>英外交官担心英俄关系恶化</b></p>
+<p>
+英国方面的法庭调查不同于司法程序，不具有直接的司法后果。调查结果可能给脆弱的俄英关系雪上加霜。《卫报》报道，英国外交官呼吁英国首相卡梅伦不要因此对俄罗斯采取强硬的制裁手段。</p>
+<p>
+<b>梅费尔区的绿茶</b></p>
+<p>
+前俄罗斯特工利特维年科2006年在一次神秘的谋杀事件中死亡。他可能在一家酒店里喝下了含有钚-210的茶 。这种高放射性物质非常罕见，只有核国家才有。</p>
+<p>
+利特维年科之前和莫斯科闹翻。1998年，他在莫斯科表示，俄罗斯联邦安全局派他去刺杀石油大亨波利斯·别列佐夫斯基（Boris Beresowski）。2000年底，他逃到伦敦并获得政治避难。他在一本书里写道，1999年俄罗斯居民楼的炸弹袭击是特工制造的，目的是为了发动第二次车臣战争找借口。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18996231/18995585" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18995585_404,00.jpg" alt="England Ergebnisse der gerichtlichen Untersuchung im Fall Litwinenko " title="亚历山大·利特维年科的遗孀玛丽娜·利特维年科"></a>
+<p>亚历山大·利特维年科的遗孀玛丽娜·利特维年科</p>
+</div> <p>
+2006年11月，也为英国情报机构军情六处服务的利特维年科在伦敦梅费尔区的千禧酒店和以前的同事安德烈·卢戈沃伊基及迪米特里·科夫图恩一起喝了茶。数小时后，他被送往医院，3周后去世。</p>
+<p>
+在病床上，亚历山大·利特维年科指责俄罗斯总统普京应对向他下毒负责。莫斯科反驳称没有参与谋杀。时至今日，没有明确证据证明莫斯科参与其中，该事件背景仍然扑朔迷离。</p>
+<p>
+这一事件导致伦敦与莫斯科的关系落入冰点。作为对俄罗斯拒绝引渡前特工、杜马议员安德烈·卢戈沃伊的反应，英国驱逐了俄罗斯外交官。莫斯科之后又驱逐了四名英国使馆工作人员。2010年，莫斯科和伦敦就重启双方关系达成一致。尽管如此，双方对这件案子仍存在长期分歧。</p>
+<p>
+<b><i>使用我们的</i></b><b><i>App</i></b><b><i>，阅读文章更方便！给</i></b><b><i>yingyong@dingyue.info</i></b><b> </b><b><i>发送一封空白电子邮件就能得到软件和相关信息！</i></b></p>
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hhkc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">面对难民不断涌入 德国延长边检</a>
 </h2>
 <p>
@@ -191,7 +236,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hhdf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">电视认罪发酵 “记者无疆界”吁制裁中国官媒</a>
 </h2>
@@ -842,62 +887,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HgEM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">当今德国仍有“红军旅”？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）带着冲锋枪和一个火箭筒的三个陌生人于2015年6月在不来梅试图抢劫一辆运钞车。车门没有打开，抢劫没有成功，三人落荒而逃。这一切听起来并不出奇。然而发生在半年前的这起事件如今在德国上下引发关注：据媒体报道，在3人逃跑时使用的两车内留下的DNA证据显示，他们是"红军旅"（RAF）的成员：柯莱特（Daniela Klette）、施道普（Ernst-Volker Staub）和加维格（Burkhard Garweg）。</p>
-<p>
-与此同时，据德新社援引德国下萨克森州费尔登检方报道，这三人也是2015年年底在沃尔夫斯堡的另一起运钞车抢劫案的嫌犯。</p>
-<p>
-据北德意志电视台（NDR）报道，柯莱特、施道普和加维格属于最后一代"红军旅"，多年来一直被通缉。据德新社消息，德国安保部门已经对此进行了证实。</p>
-<p>
-<b>"红军旅"的兴起、猖獗</b></p>
-<p>
-"红军旅"是德国左翼恐怖组织，由巴德尔（Andreas Baader）、恩斯林（Gudrun Ensslin）等人在上世纪60年代末建立。其在70年初发动了第一场恐怖袭击。</p>
-<p>
-1977年，"红军旅"的恐怖活动达到顶峰，引起了大规模社会危机，让当时的西德陷入忧虑与恐慌，史称"德意志之秋"。时任德国联邦总检察长布巴克（Siegfried Buback）、银行家彭托（Jürgen Ponto）等政要也被"红军旅"枪杀；德国雇主联合会主席施莱尔（Hanns-Martin Schleyer）在科隆被绑架，施莱尔的数名保卫当场被杀。</p>
-<p>
-当时，"红军旅"想以施莱尔作为人质，换回其狱中成员--第一代"红军旅"核心首领巴德尔和恩斯林等人早在1972年就被捕入狱。时任德国总理施密特没有同意"红军旅"的要求，表示不会向恐怖分子让步。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18990250/17560143" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17560143_404,00.gif" alt="Entführung der Landshut 1977" title="1977年的“摩加迪沙机场劫机事件”"></a>
-<p>1977年的“摩加迪沙机场劫机事件”</p>
-</div> <p>
-1977年10月，与"红军旅"交好的巴勒斯坦恐怖分子劫持了一架德国飞机，降落在索马里首都摩加迪沙。这些极左翼恐怖分子要求释放狱中的"红军旅"成员，否则就处死人质。最终，西德派出了特种部队冲进了飞机，制伏了恐怖分子，解救了人质。在德国，巴德尔、恩斯林和拉斯沛（Jan-Carl Raspe）在狱中自杀；德国雇主联合会主席施莱尔被谋杀。</p>
-<p>
-<b>衰落与解散</b></p>
-<p>
-那之后，猖獗的"红军旅"走向衰落。然而该组织又谋杀多人，其中包括90年代初谋杀时任西德外务部部长布劳恩莫尔（Gerold von Braunmühl）、托管局局长罗韦德尔（Detlev Rohwedder）。</p>
-<p>
-在1998年，"红军旅"宣布解散。当时的声明称："'红军旅'形式的城市游击队已经成为历史。这个项目的终止意味着，我们在这条路上没有走通。"</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18990250/16783381" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16783381_404,00.jpg" alt="RAF Fahndungsfoto Fahndungsbild" title="70年代西德当局对“红军旅”成员的通缉令"></a>
-<p>70年代西德当局对“红军旅”成员的通缉令</p>
-</div> <p>
-这个声明是一种投降，但并不意味着远离暴力，更不是对70年代初以来近30名死者及其家属的道歉。事实上，每当有"红军旅"被抓，他们在法庭上都会三缄其口、坚决不认罪。</p>
-<p>
-很多曾经的"红军旅"恐怖分子逐渐销声匿迹，第一代、第二代"红军旅"成员在刑满后逐渐被释放。最后一名被释放的是霍格费尔德（Birgit Hogefeld），她在经过近20年的铁窗生活后于2011年被释放。</p>
-<p>
-<b>再次浮出水面？</b></p>
-<p>
-据NDR报道，柯莱特、施道普和加维格三人在1993年参与了黑森州魏特尔斯塔特监狱爆炸案，当时也采集到了三人的DNA证据。自1997年以来，北威州曾经发生多起运钞车遭袭的事件，其中案犯也使用了火箭筒--就像去年夏天发生在不来梅的运钞车袭击案一样。</p>
-<p>
-"红军旅"如今仍在活动？近来的这些袭击是为了支持这些恐怖分子的地下生活吗？还有多少这个恐怖组织的阴暗故事没被揭出来？这些都需要答案。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
