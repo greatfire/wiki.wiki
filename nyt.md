@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160121/c21db-cauliflower/" target="nyt-mirror">油价走低加元贬值，加拿大人“吃不起”花菜</a>
+</h2>
+<p>随着大宗商品及石油价格下跌，加元贬值，加拿大进口商品的价格显得格外夸张，许多新鲜蔬菜价格翻了数倍，成了“奢侈品”。不过，旅游业和服务业也从货币贬值中获益。                Dave Chan for The New York Times                渥太华食品杂货店McKeen Metro Glebe老板吉姆·麦基恩表示，他以前经历过高价。但他表示，这次是“一场完美风暴”。                                    Dave Chan for The New York Times                    加拿大渥太华一家...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20150724/c24planet/" target="nyt-mirror">NASA宣布发现与地球相似的新行星</a>
 </h2>
 <p>美国航空航天局开普勒行星探测飞船项目寻找“地球2.0”获进展。名为“开普勒452b”的行星被发现，距地球1400光年。                T. Pyle/Jet Propulsion Laboratory/NASA                开普勒452b行星距离地球1400光年。图为艺术家创作的概念图，显示它围绕着其恒星旋转。以这颗行星的大小而论，它正好介于地球这样的岩石星球和海王星那样的气体星球之间。                                    Danielle Futselaar/SETI Institute                   ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160120/t20techtip-web/" target="nyt-mirror">如何用一个密码管理所有的密码</a>
 </h2>
 <p>需要记住的用户名和密码越来越多，把账户信息记在纸上或电子设备里是一个便宜的方法，但不太安全，不妨试试专门的密码管理程序，它可以帮你创立、组织并管理更多的密码。                    The New York Times                    有些密码管理应用程序，比如Dashlane（如图），能帮你寻找你的电子设备上的网站账户，并把它们的密码加到这个应用程序上的数据库里。                    问：我使用社交媒体、在网上尝试新事物时遇到的一个麻烦是必须记住各种用户名和密码。有什么办法能让这件事变得容易一些吗？答：把账户信息记在纸上或电子设备里是一...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160120/t20bryson/" target="nyt-mirror">《小不列颠札记》作者比尔·布莱森的枕边书</a>
-</h2>
-<p>《小不列颠札记》的作者比尔·布莱森说，他读《安娜·卡列尼娜》读得非常慢，以致总会忘记人物关系；他认为《英国病人》是最忠于原著的电影；而他最想见的作家是莎士比亚。                Illustration by Jillian Tamaki                比尔·布赖森。                前不久，《小溪之路》(The Road to Little Dribbling)的作者说，他曾以非常缓慢的速度阅读《安娜·卡列尼娜》(Anna Karenina)，“我早就忘了大部分人物是谁”。问：你的床头柜上现在放着什么书？答：我的床边堆了很多书，我都不太确定我真的有...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
