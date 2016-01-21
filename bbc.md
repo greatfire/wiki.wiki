@@ -63,7 +63,7 @@
 </h2>
 <p>经济学人智库公布2015年度民主指数，中国在167个国家及地区之中排行136，评分及排名都比去年稍微上升，但仍然被评为“独裁”政体。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160121_fooc_poland_government_flap" target="bbc-mirror">记者来鸿：华沙强言“我的国家我做主”</a>
 </h2>
