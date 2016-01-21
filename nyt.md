@@ -44,7 +44,13 @@
 </h2>
 <p>据巴基斯坦官方称，武装人员于周三上午袭击了该国西北部查沙达的帕夏汗大学。遇难者包括两名女性学生和一名高级教职人员、四名保安。巴基斯坦塔利班声称对此事负责。                Bilawal Arbab/European Pressphoto Agency                周三，查沙达一家医院内袭击遇难者的棺木。                                    A Majeed/Agence France-Presse — Getty Images                    周三，营救人员携袭击受害者在巴基斯坦西北部的帕夏汗大学外围。 ...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160119/t19bookawards/" target="nyt-mirror">全美书评人协会奖年度图书提名</a>
+</h2>
+<p>全美书评人协会奖公布了提名名单，已获得国家图书奖的塔-奈希西·科茨或将把最佳评论书籍奖也收入囊中。该奖评审团由评论家和书评编辑组成，结果将于3月17日公布。                Gabriella Demczuk for The New York Times                2015年的塔-奈希西·科茨(Ta-Nehisi Coates)。                已凭借《在我和世界之间》(Between the World and Me)获得国家图书奖(National Book Award)的塔-奈希西·科茨(Ta-Nehisi Coates)，现在有可能把全...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160121/t21tirana/" target="nyt-mirror">地拉那：走出共产主义的城市变形记</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160119/c19delhi/" target="nyt-mirror">印度“被子黑帮”垄断流浪汉的睡眠生意</a>
 </h2>
 <p>对无家可归者来说，德里的酷热与极寒天气是致命的，每年约有3000人倒毙街头。每到冬季，团伙商贩趁机向流浪者出租被子。这类“夜宿黑帮”决定着谁能睡一个安稳觉。                Daniel Berehulak for The New York Times                                                    Daniel Berehulak for The New York Times                    旧德里的无家可归者盖着租来的毯子，在一座夜宿市场睡觉。                    印度德里——临近午...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160120/c20uktrump/" target="nyt-mirror">禁止特朗普入境？英国国会激辩三小时</a>
-</h2>
-<p>多数议员批评特朗普哗众取宠，称其“有毒”，但不赞成禁止他入境。还有人提出应邀请他来英国，体验移民社区的生活。特朗普禁止穆斯林进入美国的言论在英国引发众怒。                -/Agence France-Presse — Getty Images                周一，英国国会议员对是否应禁止特朗普进入该国进行了辩论。                伦敦——他们管他叫“傻子”(fool)、“小丑”(buffon)，甚至是“wazzock”——这是英语俚语，意思是傻子兼小丑。然而，尽管粗鄙的共和党总统候选人唐纳德·J·特朗普(Donald J. Trump)周一遭到了...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
