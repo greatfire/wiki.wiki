@@ -27,7 +27,7 @@
 </h2>
 <p>中国国家主席习近平访问埃及签署价值数百亿美元经贸协议。但中东地区各国之间错综复杂的紧张关系也让中国面临挑战</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160121_vid_vietnam_congress" target="bbc-mirror">视频：越共选新领导层 对华关系或变</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>港元对美元汇率持续走弱。香港恒生指数周三创下三年半以来的新低。“汇股双杀”触动投资者神经，但市场人士称香港的联系汇率机制非常稳定，近期汇率变化属于正常波动。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_hongkong_banned_books_publishing" target="bbc-mirror">香港书店事件余波未了：《前哨》员工曾被带走问话</a>
 </h2>
