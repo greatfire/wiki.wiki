@@ -69,7 +69,7 @@
 </h2>
 <p>前国民党总统参选人洪秀柱，正式角逐国民党党主席大位，希望带党摆脱僵局，但外界普遍认为，洪秀柱整合能力有待评估。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_south_sea_china_us" target="bbc-mirror">中国称南海岛礁设防水平取决受威胁程度</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>最新研究发现，有心房颤动的女性患致命心脏病或中风的可能性高出男性一倍。专家们提醒医生关注这一最新发现，</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_taiwan_zhang_rongfa_death" target="bbc-mirror">台湾“世界船王”张荣发病逝享寿90岁</a>
 </h2>
