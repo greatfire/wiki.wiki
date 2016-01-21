@@ -57,13 +57,13 @@
 </h2>
 <p>中国央视播出解放军实弹军演画面，台湾陆委会表示，政府呼吁北京采取务实理性态度，因为维持台海和平是双方的责任。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_taiwan_china_military" target="bbc-mirror">中国登陆军演 台陆委会吁北京务实理性</a>
 </h2>
 <p>中国央视播出解放军实弹军演画面，台湾陆委会表示，政府呼吁北京采取务实理性态度，因为维持台海和平是双方的责任。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_vietnam_party_congress" target="bbc-mirror">越共选新领导人 将影响对美对华关系走向</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>美国宾夕法尼亚州检察官起诉五名华人窃取英国葛兰素史克药剂研发中心的商业机密，并试图售往中国。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160121_hongkong_market_currency" target="bbc-mirror">香港股汇波动引发强烈关注</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>中纪委驻教育部的官员表示，他们加强了监督检查高校教师在课堂上“传播不正当的言论”的问题，指纪检部门的工作是执行党的政治纪律。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160120_report_savile_bbc" target="bbc-mirror">萨维尔调查报告“将批评BBC的企业文化”</a>
 </h2>
