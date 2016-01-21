@@ -87,7 +87,7 @@
 </h2>
 <p>星期三（1月20日）晚上，大批中国的网军，注册脸书（Facebook）帐号后，对于台湾几个偏台独媒体及蔡英文专页大量“洗版”留言。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_indonesia_china_high_speed_railway" target="bbc-mirror">印尼总统佐科主持中国参建高铁动土礼</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>中纪委驻教育部的官员表示，他们加强了监督检查高校教师在课堂上“传播不正当的言论”的问题，指纪检部门的工作是执行党的政治纪律。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160120_report_savile_bbc" target="bbc-mirror">萨维尔调查报告“将批评BBC的企业文化”</a>
 </h2>
