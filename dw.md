@@ -17,6 +17,66 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HhgP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">波恩海姆游泳禁令之后的思考</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"我每周都去波恩海姆游一次泳，从来没有受到过性骚扰。"这位一头披肩金发的年轻姑娘一边摇头一边说道。然而现在当她走在波恩海姆的大街上，迎面碰到陌生男人时总会有一种怪怪的感觉。她说："我不觉得害怕，但那些故事总会萦绕在脑海里。"</p>
+<p>
+周一早上的波恩海姆中心大街显得有些冷清，过往的行人穿的严严实实，双手抄在口袋里。一位中年妇女说："你总得转身看看，我感觉自己总是被人盯着。"现在只有在丈夫的陪伴下她才会走出家门。旁边的丈夫一边点头附和，一边嘟囔着"太糟糕了，很多男人四处游荡"之类的话语。</p>
+<p>
+小城波恩海姆落在莱茵河畔，位于科隆和波恩之间，上周因"游泳禁令"而掀起了轩然大波。该市负责社会事务的部门宣布对所有移民实施游泳禁令，不允许他们进入当地的游泳场馆，原因是一些女性感觉自己受到了"带有移民背景的男人"的性骚扰。这一针对所有难民的禁令一出，立刻在国际媒体上引起强烈反响，招致广泛批评。批评者认为这是赤裸裸的歧视、排外和种族主义行为。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18995833/18994669" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18994669_404,00.jpg" alt=" Erstaufnahmeeinrichtung für Flüchtlinge in Bornheim" title="波恩海姆体育馆里的难民临时安置所"></a>
+<p>波恩海姆体育馆里的难民临时安置所</p>
+</div> 
+<p>
+<b>舆论使得剧情发生反转？</b></p>
+<p>
+波恩海姆社会事务部门的解释是，新年之夜发生在科隆和其它德国城市的大规模性骚事件让人们对难民话题变得更加敏感，对难民有了新的认识。一部分难民的所在国有着完全不同的行为规范和价值观，尤其是在针对女性的问题上。进入游泳馆看到的是只穿着泳衣的人，对一些人来说，这种文化的转换并不是那么容易。</p>
+<p>
+很多被安置在波恩海姆的难民对这一禁令表示震惊，虽然该市同时对相关禁令作了说明，只是一个有时限的临时措施，不过人们不曾预料短期内会取消禁令。是什么促使他们改变了初衷目前尚不得而知，不过有一点是肯定的：游泳禁令现在已经取消了。而当地的民众对此又有什么反应呢？</p>
+<p>
+孩子们从约翰瓦尔拉夫学校（Johann-Wallraf-Schule）的教学楼涌出来，两位妈妈正在等自己的女儿。她们承认有些担心害怕，说如果有人表达自己的意见，马上就会被扣上种族歧视的帽子。让她气愤的是，到底发生了什么？涉嫌性骚扰行为有多么严重？真的是难民干的吗？对此市政当局都没有及时发布相关的信息，这些疑问也使得波恩海姆谣言四起，加深了人们的成见和不安全感。这位妈妈说："作为女人会变得警觉不再单独出行，起初骚扰是发生在科隆，现在却发现就在自己身边。"一位老先生则表示，性骚扰一直存在，在难民到来之前就有这样的问题。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18995833/18994665" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18994665_404,00.jpg" alt=" Erstaufnahmeeinrichtung für Flüchtlinge in Bornheim" title="来自阿富汗的难民卡里木·艾哈迈迪"></a>
+<p>来自阿富汗的难民卡里木·艾哈迈迪</p>
+</div> 
+<p>
+<strong>继续为难民提供帮助</strong></p>
+<p>
+波恩海姆的难民救助者对此更是不以为然，志愿者伊莎贝乐·吕茨说："新来的客人们热情友好，都可以成为有些德国人的榜样。"她主要负责协调当地的难民志愿者工作，当她来到学校体育馆时，很多人面带微笑地和她打招呼。她的信条就是：志愿者会用友情和热心解决问题。每天她都会来到体育与政府工作人员以及其他志愿者会面，一起帮助难民。吕茨表示，波恩海姆愿意帮助难民的人很多，她的名单表格上已经填满了志愿者，估计每个安顿在波恩海姆的难民身后都站着一个帮助他的人，而吕茨的任务就是协调好他们的关系。</p>
+<p>
+栅栏将体育馆分隔成若干单独的生活区，入口处挂着五颜六色的装饰。吕茨说："每当我拉开门帘说你好的时候，立刻就会有人邀请我喝咖啡吃坚果，他们如此热情，都有点让人不好意思。"下一个门帘后面住着卡里木·艾哈迈迪一家五口，来自阿富汗。在接受德国之声记者采访前，他还迅速地把住的地方收拾了一下。他们仅有的几件东西整整齐齐地挂在墙上：一个提包、两个装满衣服的塑料袋。在八平米的空间里支着一张上下床，上面放着睡袋，下面一层用被子遮着，作为需要之时的隐秘场所。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18995833/18994672" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18994672_404,00.jpg" alt=" Erstaufnahmeeinrichtung für Flüchtlinge in Bornheim" title="难民救助工作志愿者伊莎贝乐·吕茨"></a>
+<p>难民救助工作志愿者伊莎贝乐·吕茨</p>
+</div> 
+<p>
+<b>抛开冷漠敞开心扉</b> <b>热情对待我们的客人</b></p>
+<p>
+在德国逗留期间，卡里木已经参加过三次球赛，罗森海姆、慕尼黑和多特蒙德的绿茵场上都留下了他的身影，现在在波恩海姆球队踢球。他说从进入德国的那一刻起他和全家人就受到很好的对待，对波恩海姆以及科隆的性骚扰事件表示无法理解，他说："那些来到这里的人是因为他们需要帮助，他们应该心存感激，尤其不能去做违法的事情。（之前发生的那些事件）真的让我感到震惊。"同时，他也希望那种迄今祥和的气氛以及相互之间的热情能够继续保持下去。很多人不计个人报酬地过来帮助难民的义举，深深地打动了卡里木。</p>
+<p>
+伊莎贝乐·吕茨把大量时间用在难民工作上，很多人对融入德国社会非常积极，但是苦于不懂德语，而与外界唯一接触到的就是与外国人管理局、工作介绍中心以及社会福利部门和安全人员。当然，这种接触和交流也是相互的，吕茨说："我们也得与我们的居民进行很多谈话，告诉他们难民需要和德国人接触，否则他们会认为我们排外。"她认为有关游泳池的讨论加剧了人们的不安全感，然而必须要对这一话题进行讨论，并且参与者也不应该担心自己的言论会被贴上"歧视"的标签。她说："如果一个人对我们的难民申请者和我们的朋友进行无中生有地抹黑，会让我很受伤。"总之，游泳禁令给人们带来了全方位的思考。</p>
+<p>
+<b><i>使用我们的</i></b><b><i>App</i></b><b><i>，阅读文章更方便！给</i></b><b><i>yingyong@dingyue.info</i></b><b> </b><b><i>发送一封空白电子邮件就能得到软件和相关信息！</i></b></p>
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hhe2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大陆网民组团冲击台湾社交网站</a>
 </h2>
 <p>
@@ -336,7 +396,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HhQx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平抵埃 强调两国是真朋友</a>
 </h2>
@@ -833,116 +893,6 @@ rechts
 文章最后总结："北京看来不会再愿意袖手旁观香港的自由活动。'一国两制'原则似乎已时日无多。"</p>
 <p>
 <i>[摘编自其它媒体，不代表德国之声观点]</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hg2R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平在中东走“平衡木”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）习近平已经于1月19日抵达沙特阿拉伯首都利雅得，开始对中东三国进行为期五天的访问。这是中国最高领导人2009年以来首次访问沙特，2004年以来首次访问埃及，2002年以来首次访问伊朗。从时机上来说正值国际社会几天前刚刚宣布取消对伊朗的制裁措施，原因是该国已经按照协议，减少了核项目的规模。</p>
-<p>
-<b>外交推进？</b></p>
-<p>
-另外，习近平访问的时间正值伊朗和沙特关系陷入紧张之际，也助长了有关中国可能想成为伊沙之前潜在调和者的猜测。但包括宾夕法尼亚州立大学国际事务教授莱弗里特（Flynt Leverett）在内的分析人士相信，这样的猜测难免有些"夸张"，因为习近平早在一年前就开始制定此次拜访中东的行程。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%BC%80%E5%90%AF%E4%BB%BB%E6%9C%9F%E5%86%85%E9%A6%96%E6%AC%A1%E4%B8%AD%E4%B8%9C%E8%A1%8C/a-18988368" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平开启任期内首次中东行</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>习近平以沙特阿拉伯为首站，开始了新年后的首次出访。启程前，习近平通过在当地媒体发表文章向沙特示好。在沙特与伊朗的激烈冲突中，中国选择“谁也不得罪。 (19.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B8%AD%E4%B8%9C%E6%9C%89%E9%A3%8E%E9%99%A9%E4%BD%86%E6%98%AF%E5%8F%AF%E6%8E%A7/a-18986549" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：中东有风险，但是可控</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国家主席习近平1月19日起对中东3国开始正式访问。中国是否开始了更为积极主动的中东政策？中国国际问题研究所中东研究中心主任李国富接受了德国之声采访。 (18.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B7%AF%E9%80%8F%E7%A4%BE%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%89%AE%E6%BC%94%E4%B8%AD%E4%B8%9C%E5%8D%8F%E8%B0%83%E5%91%98/a-18982594" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">路透社：习近平扮演中东“协调员”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国家主席习近平下周将不同寻常地出访沙特阿拉伯和伊朗。外界认为，北京方面有可能在目前沙特和伊朗之间的矛盾冲突中扮演“真诚的协调员”的角色。 (15.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%96%B0%E7%89%88%E4%B8%9D%E7%BB%B8%E4%B9%8B%E8%B7%AF/a-18933275" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国的新版丝绸之路</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>"新丝绸之路"是中国外交政策的一个重要组成部分，它承载着北京的中国梦。然而，中国的这个战略构想却在国际上招致了许多质疑的目光。 (26.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>莱弗里特断定："一旦抵达该地区，习近平无疑会在最高的层面上强调双方应该表现克制，并努力缓和双边的紧张局势。除此以外，中国不太可能为自己树立外交上的角色。"</p>
-<p>
-美国巴克内尔大学中国研究所所长朱智群也同意这种说法。这位专家指出，中国在中东的首要关注点是经济和战略。所以习近平的此次访问不会有意解决地区争端。</p>
-<p>
-朱智群向德国之声表示："习近平主席有可能强调中国的政策，主张必须通过对话来和平解决争端。但是，任何希望中国担任起诚实的中间人角色，让冲突各方进行对话的人都会感到失望。"</p>
-<p>
-<b>机会之窗</b></p>
-<p>
-习近平原本计划于去年春天拜访这中东三国。但由于沙特当时在也门展开军事行动，原本的访问计划被延期。</p>
-<p>
-德国马歇尔基金会亚洲项目研究员斯莫尔（Andrew Small）分析称："这次延期已经成为一种政治上的敏感问题，对于伊朗来说尤其如此，因为该国争取这次访问已经有一段时间。但除此以外，中国推迟访问也是想等到伊朗核协议开始生效。"斯莫尔补充说，习近平花了这么长的时间才踏上拜访中东三国的旅程，更说明这个地区对于中国领导层来说具有怎样的"政治挑战性"。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18989511/18226757" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18226757_401,00.jpg" alt="Saudi-Arabien Erdölraffinerie" title="沙特连续多年是中国在全球第一大原油供应国"></a>
-<p>沙特连续多年是中国在全球第一大原油供应国</p>
-</div> <p>
-所以说，北京在中东依然小心行事。事实上，这五天的行程相对来说其实很短。习近平当时拜访英国一国的时间几乎是这三国时间的总和。</p>
-<p>
-英国皇家国际事务研究所(Chatham House)研究员米夏尔-迈丹(Michal Meidan)向德国之声表示："与彻底调和相比，习近平更注重避免冲突。他拜访伊朗和沙特阿拉伯的安排是为了保持平衡。所以现在成行的原因也许是考虑到事态恶化前的机会之窗。"</p>
-<p>
-<b>不仅仅是石油</b></p>
-<p>
-随着伊朗准备再次向世界开放，许多人认为中国的当务之急是采取措施，巩固它与该地区各国的关系。实际上，中国确实想加强和中东展开一系列合作关系，包括在卫星技术、可再生能源以及核能领域。</p>
-<p>
-结果就是，包括斯莫尔在内的分析人士相信北京政府想迅速行动，成为首批能够完全从伊朗的开放中获益的国家。中国官方媒体新华社在有关报道中已经暗示了这一点。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18989511/18932770" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18932770_401,00.png" alt="Infografik Chinas neue Seidenstraße Englisch" title="德黑兰在中国的“一带一路”布局中占有举足轻重的位置"></a>
-<p>德黑兰在中国的“一带一路”布局中占有举足轻重的位置</p>
-</div> <p>
-<b>伊朗和"一带一路"</b></p>
-<p>
-伊朗的重要性也植根于该国在中国"一带一路"布局上的关键性角色。它是这一跨大陆海陆运输线上的一处重地。</p>
-<p>
-事实上，伊朗是"一带一路"规划的途经国家之一。这一规划能够让中国的能源供给实现多元化。据分析人士斯莫尔称，伊朗也是地区内少数几个和中国军方及情报部门建立联系，而且没有与对手美国结盟的国家。</p>
-<p>
-这也就意味着，习近平此次访伊的主要焦点是基础设施建设项目和中方的投资。值得关注的是中国和伊朗宣布签署的合作项目规模会有多大。从理论上来说，伊朗是中方投资可以大举进军的国家之一。</p>
-<p>
-这也是为什么许多分析人士认为习近平此次带给德黑兰的"干货"会比给利雅得的多。许多人都等待着中国是否会和伊朗签署修建一条连接乌鲁木齐和德黑兰的高速铁路合同。但正如斯莫尔所说，伊朗也知道在接下来的时间内会有其它的"追求者"，所以也不想和中国走的过近。</p>
-<p>
-在这种情况下，习近平要走的"平衡木"就是在和伊朗深入发展关系的同时，不让沙特阿拉伯感到不快。</p>
-<p>
-就埃及来说，该国是中国阿拉伯世界外交的关键点之一。随着两国建交60周年，习近平对开罗的拜访将带有喜庆的气息。而且开罗也对"一带一路"热情有加，专家们预计两国将就此达成某些协议。</p>
-<p>
-所以朱智群分析称，习近平此次拜访沙特、埃及和伊朗这三个中东国家的主要成果将是经济上的。"和这些中东国家建立良好的友谊对于'一带一路'来说至关重要。所以，合作将是此次习近平访问的主要议题。"</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
