@@ -69,7 +69,7 @@
 </h2>
 <p>前国民党总统参选人洪秀柱，正式角逐国民党党主席大位，希望带党摆脱僵局，但外界普遍认为，洪秀柱整合能力有待评估。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_south_sea_china_us" target="bbc-mirror">中国称南海岛礁设防水平取决受威胁程度</a>
 </h2>
