@@ -83,7 +83,7 @@
 
 </p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hhd0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">7大军区机关报休刊 军区改革将揭幕？</a>
 </h2>
@@ -133,7 +133,7 @@
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HhWM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">越共召开党代会 外界关注路线之争</a>
 </h2>
