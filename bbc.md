@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_googlehangout_second_child_policy" target="bbc-mirror">视频讨论预告：“国策”新挑战——中国二孩政策的未来走向</a>
+</h2>
+<p>2015年底，中国政府宣布全面放开二孩生育，以“独生子女”政策为代表的计划生育国策出现重大改变。但这一改革面临诸多细节挑战。BBC中文网记者江川找来三位嘉宾讨论。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_googlehangout_second_child_policy" target="bbc-mirror">视频讨论：“国策”新挑战——中国二孩政策的未来走向</a>
 </h2>
 <p>2015年底，中国政府宣布全面放开二孩生育，以“独生子女”政策为代表的计划生育国策出现重大改变。但这一改革面临诸多细节挑战。BBC中文网记者江川找来三位嘉宾讨论。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>日前，上海一座外形酷似美国五角大楼的空置建筑引起了人们的关注。这座死气沉沉的“空楼”，在网上更是被称为“沪上最大闲置楼”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_us_china_gsk_espionage" target="bbc-mirror">美国起诉五华人窃取葛兰素史克药厂机密</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_kabul_suicide_bombing" target="bbc-mirror">喀布尔自杀爆炸致七名电视台员工身亡</a>
 </h2>
 <p>塔利班宣称对此次事件负责。此前，塔利班曾因该电视台9月份的一则新闻报道而威胁其可能受到攻击。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_temperature_high_records" target="bbc-mirror">去年全球气温达136年有记录以来最高点</a>
-</h2>
-<p>英国气象办公室（Met Office）的数据显示，2015年的平均气温比1961年到1990年的长期平均气温高出0.75摄氏度。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
