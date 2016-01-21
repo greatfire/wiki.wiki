@@ -32,7 +32,7 @@
 </h2>
 <p>科学家宣布，2015年是有记录以来最热的一年，刷新了2014年的高温纪录。去年出现了严重厄尔尼诺现象，但科学家强调，人类活动是地球变暖的一个重要因素。                Clockwise from top left; Tsering Topgyal/Associated Press, Jeff Roberson/Associated Press, Edgar Su/Reuters, Stuart Graham/Associated Press                左上顺时针：去年5月，新德里，睡在房顶上的一家人；12月31日，阿诺德，密苏里州，人们滑行独木舟通过淹没的街...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160121/c21drug/" target="nyt-mirror">5人被控盗窃葛兰素史克新药成果，谋划卖往中国</a>
 </h2>
@@ -50,13 +50,13 @@
 </h2>
 <p>当一群中外学生尝试翻译中国历史课本时，他们发现，语言并非最大屏障，学校阶段被灌输的历史“事实”，以及基于这些“事实”而形成的身份认同，才是交流的严重障碍。                Courtesy of Donny Li                去年10月，斯坦福中美学生论坛上，38位来自全球的本科和研究生参会代表在一起交流。                                    Courtesy of Donny Li                    论坛的一项作业是将中国的历史课本片段翻译成英文，代表们起初有些疑惑。                    ...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160121/c21vietnam/" target="nyt-mirror">越南抗议中国石油钻井平台进入争议海域</a>
 </h2>
 <p>月初中国飞机降落在争议岛屿就曾导致双方关系紧张。此次领海争端正值越共换届敏感时期，分析称越方将有所克制。2014年越南曾爆发大规模反华暴乱。                Pool photo by Luong Thai Linh                越共书记阮富仲（前）、国家主席张晋创（右）、总理阮晋勇（阮富仲身后）。周三，越共在河内召开代表大会。                                    Jin Liangkuai/Xinhua, via Associated Press                    2012年，南中国海的“海洋石油981号”...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160121/c21up-stocks/" target="nyt-mirror">全球金融市场暴跌，新危机真的要来了吗？</a>
 </h2>
