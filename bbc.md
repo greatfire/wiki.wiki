@@ -27,7 +27,7 @@
 </h2>
 <p>加州理工学院（Caltech）的研究小组说，他们还没有直接的观测结果证明这颗行星的存在，但是他们能够通过其他遥远天体的运行得出上述结论。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/01/160120_nta_downtown_abbey" target="bbc-mirror">《唐顿庄园》获英国国家电视奖最佳戏剧奖</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>中国中远集团（COSCO）在成功完成这项交易之后，将会全面控制比雷埃夫斯港这个通往亚洲、东欧和北非的门户。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_kabul_suicide_bombing" target="bbc-mirror">喀布尔自杀爆炸致七名电视台员工身亡</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>全球股市下滑，投资者担心石油价格继续下跌和全球经济表现。英国、德国和法国股市都下跌大约3%，抵消前一天的涨幅。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160120_boy_terrorist_house" target="bbc-mirror">英国反恐：男孩拼写错误　招来警察光顾</a>
 </h2>
