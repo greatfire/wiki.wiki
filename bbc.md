@@ -21,7 +21,7 @@
 </h2>
 <p>日前，上海一座外形酷似美国五角大楼的空置建筑引起了人们的关注。这座死气沉沉的“空楼”，在网上更是被称为“沪上最大闲置楼”。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160121_hongkong_market_currency" target="bbc-mirror">香港股汇波动引发强烈关注</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>加州理工学院（Caltech）的研究小组说，他们还没有直接的观测结果证明这颗行星的存在，但是他们能够通过其他遥远天体的运行得出上述结论。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/01/160120_nta_downtown_abbey" target="bbc-mirror">《唐顿庄园》获英国国家电视奖最佳戏剧奖</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中国中远集团（COSCO）在成功完成这项交易之后，将会全面控制比雷埃夫斯港这个通往亚洲、东欧和北非的门户。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_kabul_suicide_bombing" target="bbc-mirror">喀布尔自杀爆炸致七名电视台员工身亡</a>
 </h2>
