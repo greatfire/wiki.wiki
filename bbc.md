@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_twletter_election_policy" target="bbc-mirror">台湾来鸿：大选过后 政治计算才开始</a>
+</h2>
+<p>选后台湾政局一片混沌，不论蓝绿，人人一把算盘，选后的台湾政局，显然比选前还要诡谲多变。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_vietnam_party_congress" target="bbc-mirror">越共选新领导人 将影响对美对华关系走向</a>
 </h2>
 <p>越南共产党代表在河内参加党代会，越南新领导层将在这次会议中选举产生。选举产生的新领导人将决定未来越南对美及对华关系的走向。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>中国承包建设的印度尼西亚首条高铁线路正式开工建设，连接首都雅加达与该国第三大城市万隆。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160121_china_gdp_shanghai_pentagon_mall" target="bbc-mirror">视频：酷似五角大楼的“沪上最大闲置楼”</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>港元对美元汇率持续走弱。香港恒生指数周三创下三年半以来的新低。“汇股双杀”触动投资者神经，但市场人士称香港的联系汇率机制非常稳定，近期汇率变化属于正常波动。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_hongkong_banned_books_publishing" target="bbc-mirror">香港书店事件余波未了：《前哨》员工曾被带走问话</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_china_saudi_refinery" target="bbc-mirror">习近平结束沙特访问前 中沙炼厂投产启动</a>
 </h2>
 <p>延布炼厂项目是中国在沙特的最大投资项目。分析人士指出，在全球油价不断下跌之时，这显示北京对中东能源的需求不减。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_ana_hung_kuomingtang" target="bbc-mirror">分析：洪秀柱是否能带国民党重新崛起？</a>
-</h2>
-<p>前国民党总统参选人洪秀柱，正式角逐国民党党主席大位，希望带党摆脱僵局，但外界普遍认为，洪秀柱整合能力有待评估。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
