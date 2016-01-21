@@ -32,7 +32,7 @@
 </h2>
 <p>科学家宣布，2015年是有记录以来最热的一年，刷新了2014年的高温纪录。去年出现了严重厄尔尼诺现象，但科学家强调，人类活动是地球变暖的一个重要因素。                Clockwise from top left; Tsering Topgyal/Associated Press, Jeff Roberson/Associated Press, Edgar Su/Reuters, Stuart Graham/Associated Press                左上顺时针：去年5月，新德里，睡在房顶上的一家人；12月31日，阿诺德，密苏里州，人们滑行独木舟通过淹没的街...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160121/c21drug/" target="nyt-mirror">5人被控盗窃葛兰素史克新药成果，谋划卖往中国</a>
 </h2>
