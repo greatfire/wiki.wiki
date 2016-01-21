@@ -143,7 +143,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hi0d?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平继续访埃行程  开罗郊区发生爆炸</a>
 </h2>
@@ -201,7 +201,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HhxA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">标准普尔警示中国金融业风险</a>
 </h2>
@@ -257,7 +257,7 @@ rechts
 <em>[摘编自其它媒体，不代表德国之声观点]</em></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hhmp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">谋杀利特维年科“可能”由普京批准</a>
 </h2>
