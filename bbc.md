@@ -45,7 +45,7 @@
 </h2>
 <p>香港铜锣湾书店五名相关人士失踪，各个禁书出版社反应不一，夏菲尔出版社说，其中一名员工亦曾在大陆被带走问话。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_china_education_political_inspection" target="bbc-mirror">中纪委部门称加强监督高校教师“不当言论”</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>塔利班宣称对此次事件负责。此前，塔利班曾因该电视台9月份的一则新闻报道而威胁其可能受到攻击。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_temperature_high_records" target="bbc-mirror">去年全球气温达136年有记录以来最高点</a>
 </h2>
