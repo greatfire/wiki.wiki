@@ -17,6 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HhxA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">标准普尔警示中国金融业风险</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）该机构在本周四（1月21日）发布的一篇报告中指出：如果不采取有效措施树立投资者的信心，中国个人财富的巨额贬值有可能让经济和金融系统变得不稳定。</p>
+<p>
+报告认为，中国的金融经济即将面临艰难的一年。标准普尔认为，中国企业倒闭的风险越来越大。如果北京政府要采取拯救措施予以应对的话，估计最后为此承担代价的是银行系统。该评级机构认为，中国金融领域内外的信贷质量将有所恶化，尤其是对于市场中的小型参与者来说。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18996872/18207898" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18207898_401,00.jpg" alt="China Geisterstadt Rushan city 01/2014" title="金融领域最大的风险是房地产市场 不是股市"></a>
+<p>金融领域最大的风险是房地产市场 不是股市</p>
+</div> <p>
+报告还指出，中国政府的经济改革将影响工业和银行领域的盈利，并由此影响投资者的信心。如果房地产和债券市场受损，将大幅度提高金融领域的风险。该评级机构还对中国政府的政策提出批评。指出眼下的相关改革措施是建立在"摸着石头过河"的基础上。如果哪些政策看上去效果不佳，领导层就又会取消执行这些政策。这会给金融业带来产生巨大经济和政治后续成本的风险。</p>
+<p>
+标准普尔所指的是2015年年中以来中国股市和货币市场的动荡。从2016年年初开始，中国股市实施自动熔断机制后股指连续数日大幅跌落。之后，中国政府在推出熔断机制一周内又很快将其叫停。有批评人士指出，中国政府需要为金融市场的大幅动荡承担一定的责任。</p>
+</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hhui?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：习近平任务棘手和北京多疑妄想</a>
 </h2>
 <p>
@@ -453,7 +476,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HhWM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">越共召开党代会 外界关注路线之争</a>
 </h2>
@@ -857,39 +880,6 @@ rechts
 美国《华盛顿邮报》此前报道，恩瓦济属于一个来自英国，内部称为"披头士"的极端"伊斯兰国"武装小组的成员。据曾被极端分子劫持的人质说，"圣战约翰"也在"伊斯兰国"劫持的人质中使用臭名昭著的酷刑"水刑"，也就是模拟溺水。2015年2月初，英国BBC报道说，恩瓦济曾被英国秘密情报机构监视多年，尽管如此他还是成功离境前往叙利亚。</p>
 <p>
 <b>使用我们的</b><b>App</b><b>，阅读文章更方便！给</b><b>yingyong@dingyue.info</b><b>发送一封空白电子邮件就能得到软件和相关信息！</b></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HgMm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴基斯坦大学遭袭 至少21人丧生</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）当地时间1月20日上午9点半左右，数名枪手长闯入巴基斯坦西北部恰尔萨达（Charsadda)市的巴查·汗（（Bacha Khan）大学，向教室和宿舍里的教师和学生开枪扫射。目击者听到枪声和两次剧烈的爆炸声。警方、军队和特种部队士兵冲入学校，逐一清缴各建筑物中的袭击者。当地警察局长萨伊德·瓦兹尔（Saeed Wazir)向法新社表示，枪手被警方击毙，清缴行动结束。他还表示，包括学生、教师以及安全力量在内的30多人受伤。死去的学生中大部分是一所男生宿舍的学生。</p>
-<p>
-巴基斯坦军方发言人巴贾瓦（Asim Bajwa)在推特上表示，四名袭击者被击毙。尚不清楚的是，这四人是否包含在警方所说的21名死者之内。校方称，该校在校人数大约为3000人。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18990772/18990583" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18990583_404,00.jpg" alt="Pakistan Schusswechsel und Explosionen auf Universitätscampus in Charsadda" title="袭击过后的巴查·汗（（Bacha Khan）大学"></a>
-<p>袭击过后的巴查·汗（（Bacha Khan）大学</p>
-</div> <p>
-
-
-已宣布对袭击负责。隐藏于一个秘密地点的该组织指挥曼苏尔（Umar Mansoor）在电话中向法新社表示，"我们的自杀袭击者在巴查·汗大学发动了袭击。"</p>
-<p>
-<b>袭击频发</b></p>
-<p>
-与阿富汗交界的这一巴基斯坦地区屡屡发生袭击事件。本周二，自杀式袭击者对白沙瓦附近的一个警察哨所发动袭击，至少造成11人丧生，20多人受伤。</p>
-<p>
-开伯尔-普什图省是巴基斯坦塔利班的老巢。2014年12月，白沙瓦一所学校遇袭，
-<a href="http://dw.com/zh/%E5%A1%94%E5%88%A9%E7%8F%AD%E8%A1%80%E8%85%A5%E8%A2%AD%E5%87%BB%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E5%AD%A6%E6%A0%A1%E8%87%B4%E5%A4%A7%E9%87%8F%E5%84%BF%E7%AB%A5%E6%AD%BB%E4%BA%A1/a-18133991">136名儿童惨遭屠杀</a>
-。之后，巴基斯坦军方对极端分子展开了大规模攻势。</p>
-<p>
-使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
