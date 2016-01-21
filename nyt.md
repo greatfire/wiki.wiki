@@ -32,13 +32,13 @@
 </h2>
 <p>美国联邦检察官指控两名科学家及其同谋盗窃制药公司葛兰素史克的商业机密，称被告谋划利用其研究成果自制药品在中国销售。被窃机密涉及抗癌新药。费城联邦检察官周三表示，他们已起诉五人从英国制药巨头葛兰素史克公司(GlaxoSmithKline)窃取商业秘密。这些商业秘密涉及治疗癌症和其他疾病的药物。其中两人是药物研究科学家。检方表示，这两名科学家薛羽（音）和露西·席(Lucy Xi)在葛兰素史克位于宾夕法尼亚州上梅仁(Upper Merion)的研究机构工作。她们下载了该公司十几个或更多产品的机密数据，并通过电邮发送给同案犯。后者谋划通过自己设在中国的任诺药业(Renopharma)，出售和推广这些商...</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160120/c20pakistan/" target="nyt-mirror">塔利班袭击巴基斯坦大学，20人死难</a>
 </h2>
 <p>据巴基斯坦官方称，武装人员于周三上午袭击了该国西北部查沙达的帕夏汗大学。遇难者包括两名女性学生和一名高级教职人员、四名保安。巴基斯坦塔利班声称对此事负责。                Bilawal Arbab/European Pressphoto Agency                周三，查沙达一家医院内袭击遇难者的棺木。                                    A Majeed/Agence France-Presse — Getty Images                    周三，营救人员携袭击受害者在巴基斯坦西北部的帕夏汗大学外围。 ...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20160121/cc21textbook/" target="nyt-mirror">如何把中国历史教科书翻译成英文</a>
 </h2>
