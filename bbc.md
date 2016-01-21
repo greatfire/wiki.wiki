@@ -33,7 +33,7 @@
 </h2>
 <p>无国界记者组织表示，欧盟应该对中国国家媒体实行制裁。该组织还谴责中国官媒播出被拘禁者“被强迫忏悔”的画面。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_xi_jinping_egypt" target="bbc-mirror">面对中东乱局 习近平访埃及签巨额经贸协议</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>越南共产党代表在河内参加党代会，越南新领导层将在这次会议中选举产生。选举产生的新领导人将决定未来越南对美及对华关系的走向。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_china_eiu_democracy_index" target="bbc-mirror">英智库公布民主指数 中国被评为“独裁”政体</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>日前，上海一座外形酷似美国五角大楼的空置建筑引起了人们的关注。这座死气沉沉的“空楼”，在网上更是被称为“沪上最大闲置楼”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_us_china_gsk_espionage" target="bbc-mirror">美国起诉五华人窃取葛兰素史克药厂机密</a>
 </h2>
