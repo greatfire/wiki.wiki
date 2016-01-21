@@ -44,7 +44,13 @@
 </h2>
 <p>据巴基斯坦官方称，武装人员于周三上午袭击了该国西北部查沙达的帕夏汗大学。遇难者包括两名女性学生和一名高级教职人员、四名保安。巴基斯坦塔利班声称对此事负责。                Bilawal Arbab/European Pressphoto Agency                周三，查沙达一家医院内袭击遇难者的棺木。                                    A Majeed/Agence France-Presse — Getty Images                    周三，营救人员携袭击受害者在巴基斯坦西北部的帕夏汗大学外围。 ...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20150724/c24planet/" target="nyt-mirror">NASA宣布发现与地球相似的新行星</a>
+</h2>
+<p>美国航空航天局开普勒行星探测飞船项目寻找“地球2.0”获进展。名为“开普勒452b”的行星被发现，距地球1400光年。                T. Pyle/Jet Propulsion Laboratory/NASA                开普勒452b行星距离地球1400光年。图为艺术家创作的概念图，显示它围绕着其恒星旋转。以这颗行星的大小而论，它正好介于地球这样的岩石星球和海王星那样的气体星球之间。                                    Danielle Futselaar/SETI Institute                   ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160121/c21db-cauliflower/" target="nyt-mirror">油价走低加元贬值，加拿大人吃不起花菜了</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160120/t20bryson/" target="nyt-mirror">《小不列颠札记》作者比尔·布莱森的枕边书</a>
 </h2>
 <p>《小不列颠札记》的作者比尔·布莱森说，他读《安娜·卡列尼娜》读得非常慢，以致总会忘记人物关系；他认为《英国病人》是最忠于原著的电影；而他最想见的作家是莎士比亚。                Illustration by Jillian Tamaki                比尔·布赖森。                前不久，《小溪之路》(The Road to Little Dribbling)的作者说，他曾以非常缓慢的速度阅读《安娜·卡列尼娜》(Anna Karenina)，“我早就忘了大部分人物是谁”。问：你的床头柜上现在放着什么书？答：我的床边堆了很多书，我都不太确定我真的有...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160120/c20vietnam/" target="nyt-mirror">越共选举新领导人，中美成关键因素</a>
-</h2>
-<p>更亲近美国的总理阮晋勇可能接替现任书记阮富仲。自石油钻井平台争端以来，中越关系恶化，越南需要美国作为制衡力量遏制中国。TPP也将强化越美贸易关系。                Agence France-Presse — Getty Images                越共全国代表大会周三召开，周一工人们在越南河内的一个会议中心布置装饰物。                                    Brendan Smialowski/A.F.P. — Getty Images                    越共总书记阮富仲                    ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
