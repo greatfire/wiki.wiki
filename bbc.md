@@ -21,7 +21,7 @@
 </h2>
 <p>港元对美元汇率持续走弱。香港恒生指数周三创下三年半以来的新低。“汇股双杀”触动投资者神经，但市场人士称香港的联系汇率机制非常稳定，近期汇率变化属于正常波动。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160120_report_savile_bbc" target="bbc-mirror">萨维尔调查报告“将批评BBC的企业文化”</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>中国海军司令员吴胜利在同美国海军作战部长理查森视频通话时说，中国不会谋求南海岛礁的军事化，但也绝不会不设防。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_asylum_red_doors" target="bbc-mirror">英难民被“红门”遭歧视 当局下令改色</a>
 </h2>
