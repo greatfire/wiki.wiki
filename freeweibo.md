@@ -80,6 +80,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://freeweibo.com/weibo/3933500376043986" target="freeweibo-mirror">“同志们！跟我一起去攻占敌军的桥头堡！”“太好了！我们怎么开…</a>
+</h2>
+<p>“同志们！跟我一起去攻占敌军的桥头堡！”“太好了！我们怎么开始？”“第一步，我们首先攻破我军的防线。。。”</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3933498731633090" target="freeweibo-mirror">//@巫一观://@章鱼小笑: //@时光隧道XMGF:还有…</a>
 </h2>
 <p>//@巫一观://@章鱼小笑: //@时光隧道XMGF:还有多少人记得六四大屠杀？那些刽子手最终都将会被审判的，一条条正义的绞索等着牠们呢。//@在地球做客://@天狼0216v: 转发微博<br><br>RE: 【心如刀割，怎堪回首？】肖杰，中国*人民大学新闻系86级学生。胡* 耀* 邦逝世后，他是长跪在人*民*大*会*堂前学生之一。8     *9年6月5日他已购得回成*都的火车票，下午2点10分行至南池子南口，因拍照被戒*   严*部*队的子弹从后背穿过前胸，众多民众用平板车将其送到公* 安医院抢救，2点55分死亡。<br><img src="http://ww3.sinaimg.cn/large/006cY543gw1f0687p24kuj304304kjrc.jpg"></p>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3933361531268214" target="freeweibo-mirror">现在还封锁的国家就剩3个， 朝鲜，古巴，和其他国家[挖鼻]</a>
 </h2>
 <p>现在还封锁的国家就剩3个， 朝鲜，古巴，和其他国家[挖鼻]<br><br>RE: 长期以来，伊朗一直对民众执行互联网禁令和限制，这也导致伊朗网民无法登陆Twitter、YouTube或是Facebook等社交网站或视频网站。不过伊朗网民日前惊异的发现，他们已经能够使用YouTube和Twitter等网站的服务，伊朗已经悄然取消Twitter和YouTube网站限制。<br><img src="http://ww3.sinaimg.cn/large/59183920gw1f05wd5ua9ej20h80armyi.jpg"></p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3933358306550021" target="freeweibo-mirror">SPAM [哆啦A梦吃惊]MIKE隋模仿互联网大佬 ，心痛三…</a>
-</h2>
-<p>SPAM [哆啦A梦吃惊]MIKE隋模仿互联网大佬 ，心痛三位，一下子都被玩坏了</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

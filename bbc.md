@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160121_hongkong_market_currency" target="bbc-mirror">香港股汇波动引发强烈关注</a>
+</h2>
+<p>港元对美元汇率持续走弱。香港恒生指数周三创下三年半以来的新低。“汇股双杀”触动投资者神经，但市场人士称香港的联系汇率机制非常稳定，近期汇率变化属于正常波动。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160120_report_savile_bbc" target="bbc-mirror">萨维尔调查报告“将批评BBC的企业文化”</a>
 </h2>
 <p>英国警方在2013年1月发布的一份报告称，萨维尔性侵行为长达50年，受害者最小年龄8岁。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_china_corruption_yanggang" target="bbc-mirror">新疆原副主席杨刚受贿千万获刑12年</a>
 </h2>
 <p>北京第三中级人民法院以腐败受贿罪判处前新疆高官杨刚12年有期徒刑，并没收其个人财产人民币100万元。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_vietnam_turtle" target="bbc-mirror">越南“神鳖”仙逝 牵动全国人心</a>
-</h2>
-<p>越南一只象征民族独立的斑鳖本周被发现在栖息湖中死亡，被认为是不祥的征兆,与即将举行的党代会也牵上了关系。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
