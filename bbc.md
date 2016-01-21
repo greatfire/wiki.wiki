@@ -123,7 +123,7 @@
 </h2>
 <p>星期三（1月20日）晚上，大批中国的网军，注册脸书（Facebook）帐号后，对于台湾几个偏台独媒体及蔡英文专页大量“洗版”留言。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_indonesia_china_high_speed_railway" target="bbc-mirror">印尼总统佐科主持中国参建高铁动土礼</a>
 </h2>
