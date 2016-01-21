@@ -27,7 +27,7 @@
 </h2>
 <p>美国宾夕法尼亚州检察官起诉五名华人窃取英国葛兰素史克药剂研发中心的商业机密，并试图售往中国。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160121_hongkong_market_currency" target="bbc-mirror">香港股汇波动引发强烈关注</a>
 </h2>
