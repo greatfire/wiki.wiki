@@ -44,7 +44,7 @@
 </h2>
 <p>据巴基斯坦官方称，武装人员于周三上午袭击了该国西北部查沙达的帕夏汗大学。遇难者包括两名女性学生和一名高级教职人员、四名保安。巴基斯坦塔利班声称对此事负责。                Bilawal Arbab/European Pressphoto Agency                周三，查沙达一家医院内袭击遇难者的棺木。                                    A Majeed/Agence France-Presse — Getty Images                    周三，营救人员携袭击受害者在巴基斯坦西北部的帕夏汗大学外围。 ...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160121/c21iht-edlian/" target="nyt-mirror">香港书商事件折射中共高层权力斗争</a>
 </h2>
