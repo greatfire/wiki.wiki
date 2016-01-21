@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_uk_russia_litvinenko_report" target="bbc-mirror">英国调查称俄前特工被谋杀或普京授意</a>
+</h2>
+<p>英国的公共调查认为，俄罗斯前特工亚历山大·利特维年科2006年被谋杀“可能”是经过俄罗斯总统普京同意。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_vietnam_party_congress" target="bbc-mirror">越共选新领导人 将影响对美对华关系走向</a>
 </h2>
 <p>越南共产党代表在河内参加党代会，越南新领导层将在这次会议中选举产生。选举产生的新领导人将决定未来越南对美及对华关系的走向。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_china_eiu_democracy_index" target="bbc-mirror">英智库公布民主指数 中国被评为“独裁”政体</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_ana_hung_kuomingtang" target="bbc-mirror">分析：洪秀柱是否能带国民党重新崛起？</a>
 </h2>
 <p>前国民党总统参选人洪秀柱，正式角逐国民党党主席大位，希望带党摆脱僵局，但外界普遍认为，洪秀柱整合能力有待评估。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_south_sea_china_us" target="bbc-mirror">中国称南海岛礁设防水平取决受威胁程度</a>
-</h2>
-<p>中国海军司令员吴胜利在同美国海军作战部长理查森视频通话时说，中国不会谋求南海岛礁的军事化，但也绝不会不设防。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
