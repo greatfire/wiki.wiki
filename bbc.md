@@ -21,7 +21,7 @@
 </h2>
 <p>日前，上海一座外形酷似美国五角大楼的空置建筑引起了人们的关注。这座死气沉沉的“空楼”，在网上更是被称为“沪上最大闲置楼”。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160121_hongkong_market_currency" target="bbc-mirror">香港股汇波动引发强烈关注</a>
 </h2>
