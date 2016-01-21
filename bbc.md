@@ -21,13 +21,13 @@
 </h2>
 <p>英国警方在2013年1月发布的一份报告称，萨维尔性侵行为长达50年，受害者最小年龄8岁。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_ninth_planet" target="bbc-mirror">美国天文学家声称太阳系存在第九颗行星</a>
 </h2>
 <p>加州理工学院（Caltech）的研究小组说，他们还没有直接的观测结果证明这颗行星的存在，但是他们能够通过其他遥远天体的运行得出上述结论。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/01/160120_nta_downtown_abbey" target="bbc-mirror">《唐顿庄园》获英国国家电视奖最佳戏剧奖</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>中国中远集团（COSCO）在成功完成这项交易之后，将会全面控制比雷埃夫斯港这个通往亚洲、东欧和北非的门户。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_kabul_suicide_bombing" target="bbc-mirror">喀布尔自杀爆炸致七名电视台员工身亡</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>台湾长荣集团发布声明，其创办人张荣发于20日11点5分安详辞世，集团员工闻此噩耗，皆感到“痛心”与“不舍”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_taiwan_zhang_rongfa_death" target="bbc-mirror">台湾“世界船王”张荣发病逝享年90岁</a>
 </h2>
 <p>台湾长荣集团发布声明，其创办人张荣发于20日11点5分安详辞世，集团员工闻此噩耗，皆感到“痛心”与“不舍”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_china_corruption_yanggang" target="bbc-mirror">新疆原副主席杨刚受贿千万获刑12年</a>
 </h2>
