@@ -38,7 +38,7 @@
 </h2>
 <p>当一群中外学生尝试翻译中国历史课本时，他们发现，语言并非最大屏障，学校阶段被灌输的历史“事实”，以及基于这些“事实”而形成的身份认同，才是交流的严重障碍。                Courtesy of Donny Li                去年10月，斯坦福中美学生论坛上，38位来自全球的本科和研究生参会代表在一起交流。                                    Courtesy of Donny Li                    论坛的一项作业是将中国的历史课本片段翻译成英文，代表们起初有些疑惑。                    ...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160121/c21vietnam/" target="nyt-mirror">越南抗议中国石油钻井平台进入争议海域</a>
 </h2>
