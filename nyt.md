@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160121/c21up-stocks/" target="nyt-mirror">全球金融市场暴跌，新危机真的要来了吗？</a>
+</h2>
+<p>全球股市、债市、大宗商品市场新年以来陷入大动荡，原因令人费解。人们担忧金融市场对衰退的敏锐预知，但也有经济学家乐观地认为，这种波动更多源自基金经理的担忧。                Andy Wong/Associated Press                周二，在北京的一个股票交易厅，一名男子边吃午饭边注意股价。                                                                                                Robert Neubecker                        ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160121/t21insidewealth/" target="nyt-mirror">《福布斯》杂志新旧东家为4.6万美元起争议</a>
 </h2>
 <p>由于《福布斯》杂志的买家未能及时支付4.6万美元的利息，而被福布斯家族告上法院。令人意想不到的是，以富豪榜闻名的《福布斯》杂志的买家和卖家都指责对方缺现金。                Alexey Danichev/European Pressphoto Agency                在俄罗斯圣彼得堡国立艾尔米塔什博物馆举办的法贝热彩蛋展。                                    Evan Agostini/Getty Images                    蒂姆·福布斯和简·罗森塔尔在福布斯的游艇上。                ...</p>
@@ -137,12 +143,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160120/c20pakistan/" target="nyt-mirror">巴基斯坦大学校园遭袭，至少22人死亡</a>
-</h2>
-<p>据巴基斯坦官方称，武装人员于周三上午袭击了该国西北部查沙达的帕夏汗大学。遇难者包括两名女性学生和一名高级教职人员、四名保安。巴基斯坦塔利班声称对此事负责。                A Majeed/Agence France-Presse — Getty Images                周三，营救人员携袭击受害者在巴基斯坦西北部的帕夏汗大学外围。                                    A Majeed/Agence France-Presse — Getty Images                    周三，持枪者袭击校园后，帕夏汗大学...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160120/c20pakistan/" target="nyt-mirror">巴基斯坦大学校园遭袭，至少19人死亡</a>
 </h2>
 <p>据巴基斯坦官方称，武装人员于周三上午袭击了该国西北部查沙达的帕夏汗大学。遇难者包括两名女性学生和一名高级教职人员、四名保安。巴基斯坦塔利班声称对此事负责。                A Majeed/Agence France-Presse — Getty Images                周三，营救人员携袭击受害者在巴基斯坦西北部的帕夏汗大学外围。                                    A Majeed/Agence France-Presse — Getty Images                    周三，持枪者袭击校园后，帕夏汗大学...</p>
 <p>
