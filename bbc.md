@@ -75,7 +75,7 @@
 </h2>
 <p>加州理工学院（Caltech）的研究小组说，他们还没有直接的观测结果证明这颗行星的存在，但是他们能够通过其他遥远天体的运行得出上述结论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/01/160120_nta_downtown_abbey" target="bbc-mirror">《唐顿庄园》获英国国家电视奖最佳戏剧奖</a>
 </h2>

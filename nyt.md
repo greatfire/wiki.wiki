@@ -46,6 +46,18 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160121/t21tirana/" target="nyt-mirror">地拉那：走出共产主义的城市变形记</a>
+</h2>
+<p>游走在阿尔巴尼亚首都地拉那，总能感受到那段共产主义的独裁历史给这座城市打下的烙印。如今的地拉那，每天都在经历新的变化。人们带着刻板印象来到这里，都总会想要回来。                Elie Gardner for The New York Times                金字塔(Pyramid)，原本是一间用来纪念独裁者恩维尔·霍查的博物馆，后来改建成了会议中心。                                    Elie Gardner for The New York Times                    斯坎德培广场一带的政府大厦中，...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20160121/t21sat/" target="nyt-mirror">关于新版SAT考纲，你应该知道的一些事</a>
+</h2>
+<p>2016年3月开始实施的新SAT中，阅读的比重在大大加强，但不会再像以前那样深奥晦涩。即使是数学部分也需要更多的阅读。考试中纯方程式题目减少了，应用题增加了。                Roger Chouinard                                伴随着一波大胆的承诺，新版SAT即将面世。美国大学理事会(College Board)宣称，这一重新设计的入学测试将“不再神秘”。SAT将不再令人困惑猜疑，相反，它将与高中课程密切相关，从而更好地成为学生所学知识的真实反映。这个说法听起来不错，但实际情况是否如此？本着不打无准备之仗的精神，让我们来回顾一下，迄今为止...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20160121/cc21textbook/" target="nyt-mirror">如何把中国历史教科书翻译成英文</a>
 </h2>
 <p>当一群中外学生尝试翻译中国历史课本时，他们发现，语言并非最大屏障，学校阶段被灌输的历史“事实”，以及基于这些“事实”而形成的身份认同，才是交流的严重障碍。                Courtesy of Donny Li                去年10月，斯坦福中美学生论坛上，38位来自全球的本科和研究生参会代表在一起交流。                                    Courtesy of Donny Li                    论坛的一项作业是将中国的历史课本片段翻译成英文，代表们起初有些疑惑。                    ...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160120/c20uktrump/" target="nyt-mirror">禁止特朗普入境？英国国会激辩三小时</a>
 </h2>
 <p>多数议员批评特朗普哗众取宠，称其“有毒”，但不赞成禁止他入境。还有人提出应邀请他来英国，体验移民社区的生活。特朗普禁止穆斯林进入美国的言论在英国引发众怒。                -/Agence France-Presse — Getty Images                周一，英国国会议员对是否应禁止特朗普进入该国进行了辩论。                伦敦——他们管他叫“傻子”(fool)、“小丑”(buffon)，甚至是“wazzock”——这是英语俚语，意思是傻子兼小丑。然而，尽管粗鄙的共和党总统候选人唐纳德·J·特朗普(Donald J. Trump)周一遭到了...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160120/c20afghanistan/" target="nyt-mirror">阿富汗年轻女子惨遭丈夫割鼻</a>
-</h2>
-<p>由于丈夫打算再娶一名年仅六七岁的女孩，两人发生争吵并酿成惨剧。塔利班称已逮捕行凶者。列扎·古尔长期遭受丈夫的虐待和殴打。阿富汗女性恶劣的生存环境再次引发关注。                Hasan Sirdash/Agence France-Presse — Getty Images                周二，20岁的列扎·古尔在北方省份法里亚布的一家医院里。当局称，她遭到了丈夫的袭击。                阿富汗喀布尔——警方和一名年轻女子的家人周二表示，在被丈夫割去鼻子后，该女子在阿富汗北部的医院接受治疗，现在正希望去土耳其做整形手术。这名女子叫列扎·古尔(Reza...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160120/c20pakistan/" target="nyt-mirror">巴基斯坦大学校园遭袭，至少22人死亡</a>
-</h2>
-<p>据巴基斯坦官方称，武装人员于周三上午袭击了该国西北部查沙达的帕夏汗大学。遇难者包括两名女性学生和一名高级教职人员、四名保安。巴基斯坦塔利班声称对此事负责。                A Majeed/Agence France-Presse — Getty Images                周三，营救人员携袭击受害者在巴基斯坦西北部的帕夏汗大学外围。                                    A Majeed/Agence France-Presse — Getty Images                    周三，持枪者袭击校园后，帕夏汗大学...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
