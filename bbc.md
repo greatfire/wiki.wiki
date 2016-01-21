@@ -75,7 +75,7 @@
 </h2>
 <p>中国海军司令员吴胜利在同美国海军作战部长理查森视频通话时说，中国不会谋求南海岛礁的军事化，但也绝不会不设防。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_asylum_red_doors" target="bbc-mirror">英难民被“红门”遭歧视 当局下令改色</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>在澳大利亚悉尼一辆汽车突然撞进加油站，一名妇女惊险逃生。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160120_global_market" target="bbc-mirror">石油价格继续下跌 全球股市狂泻濒熊市</a>
 </h2>
