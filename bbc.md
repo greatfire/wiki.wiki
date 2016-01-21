@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160121_press_review" target="bbc-mirror">英媒：中国“绑架”公民 欧盟不能坐视不理</a>
+</h2>
+<p>《金融时报》发表社论指出，作为自由民主国家的西方都应该站出来捍卫自由民主以及法制的价值，并让北京为它的行为负责。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_googlehangout_second_child_policy" target="bbc-mirror">视频讨论：“国策”新挑战——中国二孩政策的未来走向</a>
 </h2>
 <p>2015年底，中国政府宣布全面放开二孩生育，以“独生子女”政策为代表的计划生育国策出现重大改变。但这一改革面临诸多细节挑战。BBC中文网记者江川找来三位嘉宾讨论。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>美国宾夕法尼亚州检察官起诉五名华人窃取英国葛兰素史克药剂研发中心的商业机密，并试图售往中国。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160121_hongkong_market_currency" target="bbc-mirror">香港股汇波动引发强烈关注</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_temperature_high_records" target="bbc-mirror">去年全球气温达136年有记录以来最高点</a>
 </h2>
 <p>英国气象办公室（Met Office）的数据显示，2015年的平均气温比1961年到1990年的长期平均气温高出0.75摄氏度。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_china_saudi_refinery" target="bbc-mirror">习近平结束沙特访问 中沙炼厂投产启动</a>
-</h2>
-<p>延布炼厂项目是中国在沙特的最大投资项目。分析人士指出，在全球油价不断下跌之时，这显示北京对中东能源的需求不减。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
