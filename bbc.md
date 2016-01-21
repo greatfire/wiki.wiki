@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_rsf_sanction_china_media" target="bbc-mirror">无国界记者呼吁欧盟制裁中国国家媒体</a>
+</h2>
+<p>无国界记者组织表示，欧盟应该对中国国家媒体实行制裁。该组织还谴责中国官媒播出被拘禁者“被强迫忏悔”的画面。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_xi_jinping_egypt" target="bbc-mirror">面对中东乱局 习近平访埃及签巨额经贸协议</a>
+</h2>
+<p>中国国家主席习近平访问埃及签署价值数百亿美元经贸协议。但中东地区各国之间错综复杂的紧张关系也让中国面临挑战</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160121_vid_vietnam_congress" target="bbc-mirror">视频：越共选新领导层 对华关系或变</a>
 </h2>
 <p>越南共产党举行第十二届党代表大会，将选出新领导班子，影响未来对美对华的关系。</p>
@@ -33,13 +45,13 @@
 </h2>
 <p>2015年底，中国政府宣布全面放开二孩生育，以“独生子女”政策为代表的计划生育国策出现重大改变。但这一改革面临诸多细节挑战。BBC中文网记者江川找来三位嘉宾讨论。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_googlehangout_second_child_policy" target="bbc-mirror">视频讨论：“国策”新挑战——中国二孩政策的未来走向</a>
 </h2>
 <p>2015年底，中国政府宣布全面放开二孩生育，以“独生子女”政策为代表的计划生育国策出现重大改变。但这一改革面临诸多细节挑战。BBC中文网记者江川找来三位嘉宾讨论。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_uk_russia_litvinenko_report" target="bbc-mirror">英国调查称俄前特工被谋杀或普京授意</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_hongkong_banned_books_publishing" target="bbc-mirror">香港书店事件余波未了：《前哨》员工曾被带走问话</a>
 </h2>
 <p>香港铜锣湾书店五名相关人士失踪，各个禁书出版社反应不一，夏菲尔出版社说，其中一名员工亦曾在大陆被带走问话。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_china_education_political_inspection" target="bbc-mirror">中纪委部门称加强监督高校教师“不当言论”</a>
-</h2>
-<p>中纪委驻教育部的官员表示，他们加强了监督检查高校教师在课堂上“传播不正当的言论”的问题，指纪检部门的工作是执行党的政治纪律。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160120_report_savile_bbc" target="bbc-mirror">萨维尔调查报告“将批评BBC的企业文化”</a>
-</h2>
-<p>英国警方在2013年1月发布的一份报告称，萨维尔性侵行为长达50年，受害者最小年龄8岁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
