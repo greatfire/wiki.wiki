@@ -47,7 +47,7 @@
 
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HhQx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平抵埃 强调两国是真朋友</a>
 </h2>
@@ -124,7 +124,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HhOu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">穆斯林女性穿布卡在德银行吃闭门羹</a>
 </h2>
