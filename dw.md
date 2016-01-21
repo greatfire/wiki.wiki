@@ -75,7 +75,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hhe2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大陆网民组团冲击台湾社交网站</a>
 </h2>
@@ -152,7 +152,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hhdf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">电视认罪发酵 “记者无疆界”吁制裁中国官媒</a>
 </h2>
