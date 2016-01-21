@@ -33,7 +33,7 @@
 </h2>
 <p>中国承包建设的印度尼西亚首条高铁线路正式开工建设，连接首都雅加达与该国第三大城市万隆。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160121_china_gdp_shanghai_pentagon_mall" target="bbc-mirror">视频：酷似五角大楼的“沪上最大闲置楼”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>港元对美元汇率持续走弱。香港恒生指数周三创下三年半以来的新低。“汇股双杀”触动投资者神经，但市场人士称香港的联系汇率机制非常稳定，近期汇率变化属于正常波动。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_hongkong_banned_books_publishing" target="bbc-mirror">香港书店事件余波未了：《前哨》员工曾被带走问话</a>
 </h2>
