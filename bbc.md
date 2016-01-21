@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_china_china_netizens_vpn_fb_sticker_war" target="bbc-mirror">台湾选后：中国网民“翻墙洗版”引两岸论战</a>
+</h2>
+<p>星期三（1月20日）晚上，大批中国的网军，注册脸书（Facebook）帐号后，对于台湾几个偏台独媒体及蔡英文专页大量“洗版”留言。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160121_china_gdp_shanghai_pentagon_mall" target="bbc-mirror">视频：酷似五角大楼的“沪上最大闲置楼”</a>
 </h2>
 <p>日前，上海一座外形酷似美国五角大楼的空置建筑引起了人们的关注。这座死气沉沉的“空楼”，在网上更是被称为“沪上最大闲置楼”。</p>
@@ -38,6 +44,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_hongkong_banned_books_publishing" target="bbc-mirror">香港书店事件余波未了：《前哨》员工曾被带走问话</a>
 </h2>
 <p>香港铜锣湾书店五名相关人士失踪，各个禁书出版社反应不一，夏菲尔出版社说，其中一名员工亦曾在大陆被带走问话。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_china_education_political_inspection" target="bbc-mirror">中纪委部门称加强监督高校教师“不当言论”</a>
+</h2>
+<p>中纪委驻教育部的官员表示，他们加强了监督检查高校教师在课堂上“传播不正当的言论”的问题，指纪检部门的工作是执行党的政治纪律。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160120_boy_terrorist_house" target="bbc-mirror">英国反恐：男孩拼写错误　招来警察光顾</a>
 </h2>
 <p>英国一名10岁穆斯林男孩上英语课时错把“排房”拼写成“恐怖分子房”，被警方调查。男孩的家人说对事件深感震惊，要求学校和警方道歉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160120_vd_oscars_racial" target="bbc-mirror">视频：奥斯卡奖提名“不可原谅”将遭抵制</a>
-</h2>
-<p>在奥斯卡奖连续两年的提名中没有黑人演员，英国演员戴维·奥伊罗（David Oyelowo）说这“不可原谅”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160120_irregular_heart_beat" target="bbc-mirror">研究：心律不齐 “女性中风危险更大”</a>
-</h2>
-<p>最新研究发现，有心房颤动的女性患致命心脏病或中风的可能性高出男性一倍。专家们提醒医生关注这一最新发现，</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

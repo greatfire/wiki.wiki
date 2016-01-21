@@ -17,6 +17,34 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HhWM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">越共召开党代会 外界关注路线之争</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)越共总书记阮富仲在开幕式上表示，越南将签订一些新的自由贸易协定，比以往更深入地融入国际社会。他还强调，越南需要转变经济增长模式，推动结构转型，加强工业化以及现代化的力度，走上知识经济的发展轨道。</p>
+<p>
+共有约1500名党代表出席了越共十二大。本次全会为期8天，会上将发布新一轮的社会经济发展规划，并选举出新一届的中央委员会。随后，中央委员会还将选出越共总书记、国家主席、总理、国会主席这四个要职，并于下周四(1月28日)公布总书记人选。</p>
+<p>
+越共党内一名消息人士对德新社透露，现任总书记、71岁的亲华派阮富仲有望连任；而亲美的现任总理、66岁的阮晋勇则很有可能退休。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18995210/18980328" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18980328_404,00.jpg" alt="Nguyen Tan Dung Vietnam Premierminister " title="总理阮晋勇被认为是亲美派、改革派"></a>
+<p>总理阮晋勇被认为是亲美派、改革派</p>
+</div> <p>
+<b>退休外交官：中国一直施压</b></p>
+<p>
+外界此前也猜测，此次党代会，将会是以总书记阮富仲为首的保守派与总理阮晋勇为代表的改革派之间的路线之争。后者力推越南加入世界贸易组织，并促成参加了由美国主导的跨太平洋伙伴关系协定（TPP）。不过，如果阮晋勇真如上述消息人士所述，在本届大会后宣告退休，将会对改革派构成重挫。美国的越南问题专家泰耶尔(Carl Thayer)对法新社表示，如果阮晋勇能够执掌越南大权，这个国家的改革将走得更快、更远。</p>
+<p>
+曾经在越南驻华大使馆任职14年的退休外交官杨名易则表示，每逢越南召开党代会，中国方面总是会对越南高层施加更大的压力。相比总书记阮富仲，总理阮晋勇在南海(越南称东海)争端问题上采取更为强硬的对华立场。</p>
+<p>
+<b><i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info 发送一封空白电子邮件就能得到软件和相关信息！</i></b></p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HhVx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔勇赴“鸿门宴” 拒不让步</a>
 </h2>
 <p>
@@ -828,81 +856,6 @@ rechts
 <a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E7%8E%AF%E4%BF%9D%E6%9C%BA%E6%9E%84%E9%A9%B3%E5%9B%9E%E5%A4%A7%E4%BC%97%E5%8F%AC%E5%9B%9E%E8%AE%A1%E5%88%92/a-18974713">美国环保当局</a>
 、政府以及国会之间的关系非常紧张。</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hfk0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平开启任期内首次中东行</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国国家主席习近平从本周二（1月19日）开始，将对沙特、埃及、伊朗进行国事访问。中国外交部副部长张明表示，这也是进入2016年以来，中国外交的"第一场重大行动"。他指出，此次习近平访问中东三国时逢中国同埃及建交60周年，也是同阿拉伯国家开启外交关系60周年。沙特、埃及、伊朗是中东有重要影响的国家，习近平此访"旨在巩固传统友好，加强互利合作，推动文明交流互鉴。"</p>
-<p>
-19日，习近平将首先抵达沙特首都利雅得。中国外交部宣称，沙特目前是中国在西亚北非地区的最大贸易国，中国也是沙特的最大贸易伙伴之一。此访是中国国家主席7年来首次访沙，访问期间，两国将发表建立全面战略伙伴关系的联合声明。</p>
-<p>
-日前，沙特《利雅得报》刊登了习近平发表的题为《做共同发展的好伙伴》的署名文章。习近平在其中指出，沙特是他今年首次出访的第一站，也是担任中国国家主席后访问的第一个阿拉伯国家。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18988368/18989366" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18989366_401,00.jpg" alt="China Xi Jinping in Saudi-Arabien" title="习近平是2009年以来首次访问沙特的中国最高领导人"></a>
-<p>习近平是2009年以来首次访问沙特的中国最高领导人</p>
-</div> <p>
-<b>经贸合作是重点</b></p>
-<p>
-习近平在文中对2008年中国四川汶川特大地震中，沙特第一时间向中国提供6000多万美元现金和物资援助的做法表示感谢，指出这是中国政府收到的最大一笔海外单项援助。另外，习近平强调沙特连续多年是中国在全球第一大原油供应国和在西亚非洲地区第一大贸易伙伴。2013年，中国首次成为沙特第一大贸易伙伴。2014年，中沙双边贸易额比建交时增长230多倍，达到691亿美元。如今，中国每进口6桶原油就有1桶来自沙特，沙特出口每收入7里亚尔就有1里亚尔来自中国。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B8%AD%E4%B8%9C%E6%9C%89%E9%A3%8E%E9%99%A9%E4%BD%86%E6%98%AF%E5%8F%AF%E6%8E%A7/a-18986549" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：中东有风险，但是可控</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国家主席习近平1月19日起对中东3国开始正式访问。中国是否开始了更为积极主动的中东政策？中国国际问题研究所中东研究中心主任李国富接受了德国之声采访。 (18.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B7%AF%E9%80%8F%E7%A4%BE%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%89%AE%E6%BC%94%E4%B8%AD%E4%B8%9C%E5%8D%8F%E8%B0%83%E5%91%98/a-18982594" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">路透社：习近平扮演中东“协调员”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国家主席习近平下周将不同寻常地出访沙特阿拉伯和伊朗。外界认为，北京方面有可能在目前沙特和伊朗之间的矛盾冲突中扮演“真诚的协调员”的角色。 (15.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%80%8A%E5%B0%BC%E6%B4%BE%E5%92%8C%E4%BB%80%E5%8F%B6%E6%B4%BE%E7%A9%86%E6%96%AF%E6%9E%97%E7%9A%84%E5%8E%86%E5%8F%B2%E7%BA%B7%E4%BA%89/a-18959721" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">逊尼派和什叶派穆斯林的历史纷争</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>伊朗和沙特阿拉伯正在推动逊尼派和什叶派穆斯林之间的教派冲突。出于各自的目的，双方在加剧伊斯兰教1300多年来的裂痕。
-(10.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%9F%9B%E7%9B%BE%E6%BF%80%E5%8C%96-%E6%B2%99%E7%89%B9%E4%BC%8A%E6%9C%97%E5%94%87%E6%9E%AA%E8%88%8C%E6%88%98/a-18956058" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">矛盾激化 沙特伊朗唇枪舌战</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>沙特处死什叶派反政府人士之后，示威者冲击了该国驻德黑兰使馆。伊朗精神领袖哈梅内伊甚至将利雅得政权和“伊斯兰国”相提并论。与此同时，沙特方面也反唇相讥。 (03.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>从习近平的表态中，可以看出此次访问沙特阿拉伯的重点是经贸合作与反恐。据中国官方媒体的消息，陪同习近平出访的高层官员还包括中共中央政治局委员、中央政策研究室主任王沪宁，中共中央政治局委员、中央书记处书记、中央办公厅主任栗战书，国务委员杨洁篪等。</p>
-<p>
-路透社报道称，这是2009年以来中国国家主席首次访问沙特，上一次访问该国的中国国家主席是胡锦涛。而上一次访问伊朗的国家主席是江泽民，他曾与2002年出访伊朗。今年年初，沙特宣布处死多名什叶派反政府人士。导致伊朗示威者冲击沙特驻德黑兰大使馆。伊朗精神领袖哈梅内伊甚至将利雅得政权和"伊斯兰国"相提并论。沙特政府则反驳指责伊朗"无耻地"支持"恐怖主义"，威胁地区稳定。据路透社报道，外交部副部长张明曾表示中国在沙特与伊朗的争端中选择中立。</p>
-<p>
-路透社还报道称，习近平此次访问中东三国的行程保密性高。到目前为止，外交部还没有透露习近平的具体行程。</p>
-<p>
-<em><span style="color: rgb(0, 0, 0); font-stretch: normal; font-size: 19px; line-height: 25px; font-family: 'MS Song', 'MS Hei';">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</span></em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
