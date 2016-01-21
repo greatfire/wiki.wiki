@@ -45,7 +45,7 @@
 </h2>
 <p>塔利班宣称对此次事件负责。此前，塔利班曾因该电视台9月份的一则新闻报道而威胁其可能受到攻击。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_temperature_high_records" target="bbc-mirror">去年全球气温达136年有记录以来最高点</a>
 </h2>
