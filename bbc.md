@@ -75,19 +75,19 @@
 </h2>
 <p>英国气象办公室（Met Office）的数据显示，2015年的平均气温比1961年到1990年的长期平均气温高出0.75摄氏度。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_china_saudi_refinery" target="bbc-mirror">习近平结束沙特访问 中沙炼厂投产启动</a>
 </h2>
 <p>延布炼厂项目是中国在沙特的最大投资项目。分析人士指出，在全球油价不断下跌之时，这显示北京对中东能源的需求不减。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_china_saudi_refinery" target="bbc-mirror">习近平结束沙特访问前 中沙炼厂投产启动</a>
 </h2>
 <p>延布炼厂项目是中国在沙特的最大投资项目。分析人士指出，在全球油价不断下跌之时，这显示北京对中东能源的需求不减。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_ana_hung_kuomingtang" target="bbc-mirror">分析：洪秀柱是否能带国民党重新崛起？</a>
 </h2>
