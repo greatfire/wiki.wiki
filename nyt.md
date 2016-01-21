@@ -32,7 +32,7 @@
 </h2>
 <p>科学家宣布，2015年是有记录以来最热的一年，刷新了2014年的高温纪录。去年出现了严重厄尔尼诺现象，但科学家强调，人类活动是地球变暖的一个重要因素。                Clockwise from top left; Tsering Topgyal/Associated Press, Jeff Roberson/Associated Press, Edgar Su/Reuters, Stuart Graham/Associated Press                左上顺时针：去年5月，新德里，睡在房顶上的一家人；12月31日，阿诺德，密苏里州，人们滑行独木舟通过淹没的街...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160121/c21drug/" target="nyt-mirror">5人被控盗窃葛兰素史克新药成果，谋划卖往中国</a>
 </h2>
@@ -57,6 +57,12 @@
 <p>月初中国飞机降落在争议岛屿就曾导致双方关系紧张。此次领海争端正值越共换届敏感时期，分析称越方将有所克制。2014年越南曾爆发大规模反华暴乱。                Pool photo by Luong Thai Linh                越共书记阮富仲（前）、国家主席张晋创（右）、总理阮晋勇（阮富仲身后）。周三，越共在河内召开代表大会。                                    Jin Liangkuai/Xinhua, via Associated Press                    2012年，南中国海的“海洋石油981号”...</p>
 <p>
 	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160121/c21euchina/" target="nyt-mirror">外国人在华遭遇引发欧盟关切</a>
+</h2>
+<p>欧盟驻华大使史伟周三举行新闻发布会谈及中国恶化的人权环境。他说最近多名欧盟公民失踪、被关押或被驱逐，欧洲密切关注，并说这种趋势令人担忧。                Greg Baker/Agence France-Presse — Getty Images                法国记者高洁12月因写了一篇在新疆发生的暴力事件被中国驱逐出境。                                    Chinese Urgent Action Working Group, via Agence France-Presse — Getty Images          ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160120/c20iht-edchappatte/" target="nyt-mirror">解除制裁的伊朗会怎样（漫画）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160120/c20planets/" target="nyt-mirror">十年罕见的天体秀：五大行星同时现身</a>
 </h2>
 <p>五颗行星将列队穿过黎明时分的天空，北半球的天文爱好者们如果在日出前45分钟起床，用肉眼就能在东方的天空观赏到这一奇景。最佳观测时间为1月末到2月的第一周。                Sky & Telescope                五颗行星将排成一条弧线，出现在天空中。水星将最先出现，随后是金星、土星、火星和木星。心宿二和角宿一两颗恒星也将出场，分别在土星和火星，以及火星和木星之间闪烁。                周三凌晨，五颗行星将列队穿过黎明时分的天空。这一罕见天象可能每天都会出现，直到下月底。这场行星表演的主角分别是水星、金星、火星、土星和木星。据纽约业余天文爱好者协...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160120/c20emanuel/" target="nyt-mirror">死在美国没那么糟糕</a>
-</h2>
-<p>尽管存在过度医疗、费用高昂等问题，美国的临终关怀已经取得了进步和改善。全民适用的高品质缓和疗护应成为所有临终美国人的默认方案。                Arianna Vairo                                我们经常听到对美国临终患者治疗的抱怨。患者身上插着各色胶管，身陷医疗器械的包围之中，被施以过多的开刀手术。比起留在家中得到亲人陪伴，发生在医院的死亡要更频繁，并且昂贵得多。每年，临终年长患者的治疗，要花费美国联邦医疗保险(Medicare)逾25%的支出。美国的死亡案例常被和其他国家的进行不利的比较。在那些国家，人们也许没有那么极尽所能地关注如何延续...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
