@@ -27,7 +27,7 @@
 </h2>
 <p>桑切斯否认她与“小矮子”有过这次会面，并指责政府将这次抓捕行动变成一场“媒体秀”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_vid_china_econ_consumers" target="bbc-mirror">视频：经济放缓将令中国消费减少吗？</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>经济学人智库公布2015年度民主指数，中国在167个国家及地区之中排行136，评分及排名都比去年稍微上升，但仍然被评为“独裁”政体。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160121_fooc_poland_government_flap" target="bbc-mirror">记者来鸿：华沙强言“我的国家我做主”</a>
 </h2>
