@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160121_vid_vietnam_congress" target="bbc-mirror">视频：越共选新领导层 对华关系或变</a>
+</h2>
+<p>越南共产党举行第十二届党代表大会，将选出新领导班子，影响未来对美对华的关系。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160121_press_review" target="bbc-mirror">英媒：中国“绑架”公民 欧盟不能坐视不理</a>
 </h2>
 <p>《金融时报》发表社论指出，作为自由民主国家的西方都应该站出来捍卫自由民主以及法制的价值，并让北京为它的行为负责。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_googlehangout_second_child_policy" target="bbc-mirror">视频讨论预告：“国策”新挑战——中国二孩政策的未来走向</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>史无前例，欧盟委员会调查波兰右翼新政府改革举措是否威胁民主、法治，华沙回复，“别指手画脚教训我如何治国”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_china_china_netizens_vpn_fb_sticker_war" target="bbc-mirror">台湾选后：中国网民“翻墙洗版”引两岸论战</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_greece_cosco_port" target="bbc-mirror">希腊批准中远集团购买比雷埃夫斯港股权</a>
 </h2>
 <p>中国中远集团（COSCO）在成功完成这项交易之后，将会全面控制比雷埃夫斯港这个通往亚洲、东欧和北非的门户。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_kabul_suicide_bombing" target="bbc-mirror">喀布尔自杀爆炸致七名电视台员工身亡</a>
-</h2>
-<p>塔利班宣称对此次事件负责。此前，塔利班曾因该电视台9月份的一则新闻报道而威胁其可能受到攻击。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
