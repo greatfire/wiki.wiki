@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_mexico_drug_lord_congresswoman" target="bbc-mirror">墨西哥地方议员因曾探访毒枭“小矮子”遭盘问</a>
+</h2>
+<p>桑切斯否认她与“小矮子”有过这次会面，并指责政府将这次抓捕行动变成一场“媒体秀”。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_vid_china_econ_consumers" target="bbc-mirror">视频：经济放缓将令中国消费减少吗？</a>
 </h2>
 <p>上海居民与分析人士对中国民众消费的看法。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>《金融时报》发表社论指出，作为自由民主国家的西方都应该站出来捍卫自由民主以及法制的价值，并让北京为它的行为负责。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_googlehangout_second_child_policy" target="bbc-mirror">视频讨论预告：“国策”新挑战——中国二孩政策的未来走向</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>史无前例，欧盟委员会调查波兰右翼新政府改革举措是否威胁民主、法治，华沙回复，“别指手画脚教训我如何治国”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_china_china_netizens_vpn_fb_sticker_war" target="bbc-mirror">台湾选后：中国网民“翻墙洗版”引两岸论战</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_us_china_gsk_espionage" target="bbc-mirror">美国起诉五华人窃取葛兰素史克药厂机密</a>
 </h2>
 <p>美国宾夕法尼亚州检察官起诉五名华人窃取英国葛兰素史克药剂研发中心的商业机密，并试图售往中国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160121_hongkong_market_currency" target="bbc-mirror">香港股汇波动引发强烈关注</a>
-</h2>
-<p>港元对美元汇率持续走弱。香港恒生指数周三创下三年半以来的新低。“汇股双杀”触动投资者神经，但市场人士称香港的联系汇率机制非常稳定，近期汇率变化属于正常波动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
