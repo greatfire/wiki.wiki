@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160120/c20pakistan/" target="nyt-mirror">塔利班袭击巴基斯坦大学，20人死难</a>
+</h2>
+<p>据巴基斯坦官方称，武装人员于周三上午袭击了该国西北部查沙达的帕夏汗大学。遇难者包括两名女性学生和一名高级教职人员、四名保安。巴基斯坦塔利班声称对此事负责。                Bilawal Arbab/European Pressphoto Agency                周三，查沙达一家医院内袭击遇难者的棺木。                                    A Majeed/Agence France-Presse — Getty Images                    周三，营救人员携袭击受害者在巴基斯坦西北部的帕夏汗大学外围。 ...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20160121/cc21textbook/" target="nyt-mirror">如何把中国历史教科书翻译成英文</a>
 </h2>
 <p>当一群中外学生尝试翻译中国历史课本时，他们发现，语言并非最大屏障，学校阶段被灌输的历史“事实”，以及基于这些“事实”而形成的身份认同，才是交流的严重障碍。                Courtesy of Donny Li                去年10月，斯坦福中美学生论坛上，38位来自全球的本科和研究生参会代表在一起交流。                                    Courtesy of Donny Li                    论坛的一项作业是将中国的历史课本片段翻译成英文，代表们起初有些疑惑。                    ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20160120/t20modern/" target="nyt-mirror">约会时我们究竟该聊些什么</a>
 </h2>
 <p>我们为什么不能放弃无意义的寒暄，从一开始就问彼此一些深刻的话题？谈论最重要的信仰和最深的忧虑？谈论那些能够体现出我们到底是什么样的人，以及想要往哪里去的话题。                Brian Rea                                两年前，一段感情结束后，我决定暂停自己在波士顿的精算师职业生涯，到哥斯达黎加休个长假，在那里学冲浪、练瑜伽。没错，对于像我这样的一个处在心碎之中的32岁西方人来说，这是最为俗套的一种应对方法。到那四周以后，在和几个冲浪学校认识的朋友乘车旅行的途中，我们偶然认识了一个脸颊绯红的中年女子，她刚徒步走到一个小村庄外。我们的收音机坏了...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160120/c20chinaswede/" target="nyt-mirror">瑞典人权工作者在囚禁中向中国道歉</a>
-</h2>
-<p>人权卫士紧急救援协会联合创始人彼得·达林月初被带走。新华社周二报道，达林承认违反中国法律，并为此道歉。达林的组织为中国公民提供法律援助。                    Chinese Urgent Action Working Group/Agence France-Presse — Getty Images                    在北京工作的瑞典人权工作者彼得·达林。1月3日，达林在北京首都国际机场准备搭乘飞往泰国的航班时被带走。                    北京——中国官方通讯社新华社周二报道，一家在北京运作的非政府组织的瑞典籍联合创始人，为参与危害国家的...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
