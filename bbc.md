@@ -63,7 +63,7 @@
 </h2>
 <p>越南共产党举行第十二届党代表大会，将选出新领导班子，影响未来对美对华的关系。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160121_press_review" target="bbc-mirror">英媒：中国“绑架”公民 欧盟不能坐视不理</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>经济学人智库公布2015年度民主指数，中国在167个国家及地区之中排行136，评分及排名都比去年稍微上升，但仍然被评为“独裁”政体。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160121_fooc_poland_government_flap" target="bbc-mirror">记者来鸿：华沙强言“我的国家我做主”</a>
 </h2>
