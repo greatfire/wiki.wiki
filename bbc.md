@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_antibiotics_davos" target="bbc-mirror">国际制药公司呼吁政府合作应对抗药病菌</a>
+</h2>
+<p>葛兰素史克（GSK）总裁威蒂（Andrew Witty）说，找到新的抗生素非常困难，这是一个非常非常难以取得进展的领域。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160121_cameron_litvinenko_russia_condemnation" target="bbc-mirror">俄前特工被杀调查报告后续：卡梅伦谴责俄国</a>
 </h2>
 <p>卡梅伦说，这起谋杀案件“绝对是骇人听闻的”，并且说这一调查“确认了我们一直相信的（事实）”；但俄国说，这是“荒诞派戏剧”。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_tunisia_unemployment_protest" target="bbc-mirror">抗议青年失业率高企 突尼斯爆发冲突</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_taiwan_china_military" target="bbc-mirror">中国登陆军演 台陆委会吁北京务实理性</a>
 </h2>
 <p>中国央视播出解放军实弹军演画面，台湾陆委会表示，政府呼吁北京采取务实理性态度，因为维持台海和平是双方的责任。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_vietnam_party_congress" target="bbc-mirror">越共选新领导人 将影响对美对华关系走向</a>
-</h2>
-<p>越南共产党代表在河内参加党代会，越南新领导层将在这次会议中选举产生。选举产生的新领导人将决定未来越南对美及对华关系的走向。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
