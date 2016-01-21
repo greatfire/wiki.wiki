@@ -69,7 +69,7 @@
 </h2>
 <p>越南共产党代表在河内参加党代会，越南新领导层将在这次会议中选举产生。选举产生的新领导人将决定未来越南对美及对华关系的走向。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_china_eiu_democracy_index" target="bbc-mirror">英智库公布民主指数 中国被评为“独裁”政体</a>
 </h2>
