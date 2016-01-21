@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160121_cameron_litvinenko_russia_condemnation" target="bbc-mirror">俄前特工被杀调查报告后续：卡梅伦谴责俄国</a>
+</h2>
+<p>卡梅伦说，这起谋杀案件“绝对是骇人听闻的”，并且说这一调查“确认了我们一直相信的（事实）”；但俄国说，这是“荒诞派戏剧”。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_tunisia_unemployment_protest" target="bbc-mirror">抗议青年失业率高企 突尼斯爆发冲突</a>
 </h2>
 <p>自2011年“阿拉伯之春”革命以来，突尼斯的失业率不断恶化。一些本周上街抗议的人士说，突尼斯的问题在2011年革命发生后并没有解决。</p>
@@ -105,13 +111,13 @@
 </h2>
 <p>英国的公共调查认为，俄罗斯前特工亚历山大·利特维年科2006年被谋杀“可能”是经过俄罗斯总统普京同意。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_twletter_election_policy" target="bbc-mirror">台湾来鸿：大选过后 政治计算才开始</a>
 </h2>
 <p>选后台湾政局一片混沌，不论蓝绿，人人一把算盘，选后的台湾政局，显然比选前还要诡谲多变。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_taiwan_china_military" target="bbc-mirror">中国央视播军演 台陆委会吁北京务实理性</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_vietnam_party_congress" target="bbc-mirror">越共选新领导人 将影响对美对华关系走向</a>
 </h2>
 <p>越南共产党代表在河内参加党代会，越南新领导层将在这次会议中选举产生。选举产生的新领导人将决定未来越南对美及对华关系的走向。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_china_eiu_democracy_index" target="bbc-mirror">英智库公布民主指数 中国被评为“独裁”政体</a>
-</h2>
-<p>经济学人智库公布2015年度民主指数，中国在167个国家及地区之中排行136，评分及排名都比去年稍微上升，但仍然被评为“独裁”政体。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
