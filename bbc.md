@@ -129,7 +129,7 @@
 </h2>
 <p>北京第三中级人民法院以腐败受贿罪判处前新疆高官杨刚12年有期徒刑，并没收其个人财产人民币100万元。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_vietnam_turtle" target="bbc-mirror">越南“神鳖”仙逝 牵动全国人心</a>
 </h2>
