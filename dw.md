@@ -73,7 +73,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HhxA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">标准普尔警示中国金融业风险</a>
 </h2>
@@ -129,7 +129,7 @@ rechts
 <em>[摘编自其它媒体，不代表德国之声观点]</em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hhmp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">谋杀利特维年科“可能”由普京批准</a>
 </h2>
@@ -350,7 +350,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hhdf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">电视认罪发酵 “记者无疆界”吁制裁中国官媒</a>
 </h2>
