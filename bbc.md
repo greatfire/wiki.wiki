@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160121_fooc_poland_government_flap" target="bbc-mirror">记者来鸿：华沙强言“我的国家我做主”</a>
+</h2>
+<p>史无前例，欧盟委员会调查波兰右翼新政府改革举措是否威胁民主、法治，华沙回复，“别指手画脚教训我如何治国”。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_china_china_netizens_vpn_fb_sticker_war" target="bbc-mirror">台湾选后：中国网民“翻墙洗版”引两岸论战</a>
 </h2>
 <p>星期三（1月20日）晚上，大批中国的网军，注册脸书（Facebook）帐号后，对于台湾几个偏台独媒体及蔡英文专页大量“洗版”留言。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_indonesia_china_high_speed_railway" target="bbc-mirror">印尼总统佐科主持中国援建高铁动土礼</a>
+</h2>
+<p>中国承包建设的印度尼西亚首条高铁线路正式开工建设，连接首都雅加达与该国第三大城市万隆。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -45,7 +57,7 @@
 </h2>
 <p>香港铜锣湾书店五名相关人士失踪，各个禁书出版社反应不一，夏菲尔出版社说，其中一名员工亦曾在大陆被带走问话。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_china_education_political_inspection" target="bbc-mirror">中纪委部门称加强监督高校教师“不当言论”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160120_vd_sydney_car" target="bbc-mirror">视频：轿车冲入澳洲悉尼的加油站</a>
 </h2>
 <p>在澳大利亚悉尼一辆汽车突然撞进加油站，一名妇女惊险逃生。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160120_global_market" target="bbc-mirror">石油价格继续下跌 全球股市狂泻濒熊市</a>
-</h2>
-<p>全球股市下滑，投资者担心石油价格继续下跌和全球经济表现。英国、德国和法国股市都下跌大约3%，抵消前一天的涨幅。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160120_boy_terrorist_house" target="bbc-mirror">英国反恐：男孩拼写错误　招来警察光顾</a>
-</h2>
-<p>英国一名10岁穆斯林男孩上英语课时错把“排房”拼写成“恐怖分子房”，被警方调查。男孩的家人说对事件深感震惊，要求学校和警方道歉。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
