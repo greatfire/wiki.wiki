@@ -39,7 +39,7 @@
 </h2>
 <p>《金融时报》发表社论指出，作为自由民主国家的西方都应该站出来捍卫自由民主以及法制的价值，并让北京为它的行为负责。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_googlehangout_second_child_policy" target="bbc-mirror">视频讨论预告：“国策”新挑战——中国二孩政策的未来走向</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>史无前例，欧盟委员会调查波兰右翼新政府改革举措是否威胁民主、法治，华沙回复，“别指手画脚教训我如何治国”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_china_china_netizens_vpn_fb_sticker_war" target="bbc-mirror">台湾选后：中国网民“翻墙洗版”引两岸论战</a>
 </h2>
