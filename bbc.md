@@ -33,13 +33,13 @@
 </h2>
 <p>2015年底，中国政府宣布全面放开二孩生育，以“独生子女”政策为代表的计划生育国策出现重大改变。但这一改革面临诸多细节挑战。BBC中文网记者江川找来三位嘉宾讨论。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_googlehangout_second_child_policy" target="bbc-mirror">视频讨论：“国策”新挑战——中国二孩政策的未来走向</a>
 </h2>
 <p>2015年底，中国政府宣布全面放开二孩生育，以“独生子女”政策为代表的计划生育国策出现重大改变。但这一改革面临诸多细节挑战。BBC中文网记者江川找来三位嘉宾讨论。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_uk_russia_litvinenko_report" target="bbc-mirror">英国调查称俄前特工被谋杀或普京授意</a>
 </h2>
@@ -89,6 +89,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_indonesia_china_high_speed_railway" target="bbc-mirror">印尼总统佐科主持中国参建高铁动土礼</a>
+</h2>
+<p>中国承包建设的印度尼西亚首条高铁线路正式开工建设，连接首都雅加达与该国第三大城市万隆。</p>
+<p>
+	<small> ============== 8小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_indonesia_china_high_speed_railway" target="bbc-mirror">印尼总统佐科主持中国援建高铁动土礼</a>
 </h2>
 <p>中国承包建设的印度尼西亚首条高铁线路正式开工建设，连接首都雅加达与该国第三大城市万隆。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160120_report_savile_bbc" target="bbc-mirror">萨维尔调查报告“将批评BBC的企业文化”</a>
 </h2>
 <p>英国警方在2013年1月发布的一份报告称，萨维尔性侵行为长达50年，受害者最小年龄8岁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_ninth_planet" target="bbc-mirror">美国天文学家声称太阳系存在第九颗行星</a>
-</h2>
-<p>加州理工学院（Caltech）的研究小组说，他们还没有直接的观测结果证明这颗行星的存在，但是他们能够通过其他遥远天体的运行得出上述结论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
