@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_china_eiu_democracy_index" target="bbc-mirror">英智库公布民主指数 中国被评为“独裁”政体</a>
+</h2>
+<p>经济学人智库公布2015年度民主指数，中国在167个国家及地区之中排行136，评分及排名都比去年稍微上升，但仍然被评为“独裁”政体。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160121_fooc_poland_government_flap" target="bbc-mirror">记者来鸿：华沙强言“我的国家我做主”</a>
 </h2>
 <p>史无前例，欧盟委员会调查波兰右翼新政府改革举措是否威胁民主、法治，华沙回复，“别指手画脚教训我如何治国”。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>中国承包建设的印度尼西亚首条高铁线路正式开工建设，连接首都雅加达与该国第三大城市万隆。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160121_china_gdp_shanghai_pentagon_mall" target="bbc-mirror">视频：酷似五角大楼的“沪上最大闲置楼”</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>港元对美元汇率持续走弱。香港恒生指数周三创下三年半以来的新低。“汇股双杀”触动投资者神经，但市场人士称香港的联系汇率机制非常稳定，近期汇率变化属于正常波动。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_hongkong_banned_books_publishing" target="bbc-mirror">香港书店事件余波未了：《前哨》员工曾被带走问话</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_asylum_red_doors" target="bbc-mirror">英难民被“红门”遭歧视 当局下令改色</a>
 </h2>
 <p>居住在英国米德尔斯伯勒的避难者告诉《泰晤士报》，由于他们特有的红门而经常受到歧视，人们向他们的前门扔鸡蛋以及石块等。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160120_vd_sydney_car" target="bbc-mirror">视频：轿车冲入澳洲悉尼的加油站</a>
-</h2>
-<p>在澳大利亚悉尼一辆汽车突然撞进加油站，一名妇女惊险逃生。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

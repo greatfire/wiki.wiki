@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160121/c21db-cauliflower/" target="nyt-mirror">油价走低加元贬值，加拿大人吃不起花菜了</a>
+</h2>
+<p>随着大宗商品及石油价格下跌，加元贬值，加拿大进口商品的价格显得格外夸张，许多新鲜蔬菜价格翻了数倍，成了“奢侈品”。不过，旅游业和服务业也从货币贬值中获益。                Dave Chan for The New York Times                渥太华食品杂货店McKeen Metro Glebe老板吉姆·麦基恩表示，他以前经历过高价。但他表示，这次是“一场完美风暴”。                                    Dave Chan for The New York Times                    加拿大渥太华一家...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160119/t19bookawards/" target="nyt-mirror">全美书评人协会奖年度图书提名</a>
 </h2>
 <p>全美书评人协会奖公布了提名名单，已获得国家图书奖的塔-奈希西·科茨或将把最佳评论书籍奖也收入囊中。该奖评审团由评论家和书评编辑组成，结果将于3月17日公布。                Gabriella Demczuk for The New York Times                2015年的塔-奈希西·科茨(Ta-Nehisi Coates)。                已凭借《在我和世界之间》(Between the World and Me)获得国家图书奖(National Book Award)的塔-奈希西·科茨(Ta-Nehisi Coates)，现在有可能把全...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160120/c20vietnam/" target="nyt-mirror">越共选举新领导人，中美成关键因素</a>
 </h2>
 <p>更亲近美国的总理阮晋勇可能接替现任书记阮富仲。自石油钻井平台争端以来，中越关系恶化，越南需要美国作为制衡力量遏制中国。TPP也将强化越美贸易关系。                Agence France-Presse — Getty Images                越共全国代表大会周三召开，周一工人们在越南河内的一个会议中心布置装饰物。                                    Brendan Smialowski/A.F.P. — Getty Images                    越共总书记阮富仲                    ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160119/c19delhi/" target="nyt-mirror">印度“被子黑帮”垄断流浪汉的睡眠生意</a>
-</h2>
-<p>对无家可归者来说，德里的酷热与极寒天气是致命的，每年约有3000人倒毙街头。每到冬季，团伙商贩趁机向流浪者出租被子。这类“夜宿黑帮”决定着谁能睡一个安稳觉。                Daniel Berehulak for The New York Times                                                    Daniel Berehulak for The New York Times                    旧德里的无家可归者盖着租来的毯子，在一座夜宿市场睡觉。                    印度德里——临近午...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
