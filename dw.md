@@ -47,7 +47,7 @@
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HhQx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平抵埃 强调两国是真朋友</a>
 </h2>
@@ -509,7 +509,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hg53?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：外国护照也不是护身符</a>
 </h2>
