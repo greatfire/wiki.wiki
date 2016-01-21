@@ -51,13 +51,13 @@
 </h2>
 <p>2015年底，中国政府宣布全面放开二孩生育，以“独生子女”政策为代表的计划生育国策出现重大改变。但这一改革面临诸多细节挑战。BBC中文网记者江川找来三位嘉宾讨论。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_googlehangout_second_child_policy" target="bbc-mirror">视频讨论：“国策”新挑战——中国二孩政策的未来走向</a>
 </h2>
 <p>2015年底，中国政府宣布全面放开二孩生育，以“独生子女”政策为代表的计划生育国策出现重大改变。但这一改革面临诸多细节挑战。BBC中文网记者江川找来三位嘉宾讨论。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_uk_russia_litvinenko_report" target="bbc-mirror">英国调查称俄前特工被谋杀或普京授意</a>
 </h2>
