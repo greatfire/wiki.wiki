@@ -57,7 +57,7 @@
 </h2>
 <p>越南共产党举行第十二届党代表大会，将选出新领导班子，影响未来对美对华的关系。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160121_press_review" target="bbc-mirror">英媒：中国“绑架”公民 欧盟不能坐视不理</a>
 </h2>
