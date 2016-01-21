@@ -504,7 +504,7 @@ rechts
 <b><i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info 发送一封空白电子邮件就能得到软件和相关信息！</i></b></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HhVx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔勇赴“鸿门宴” 拒不让步</a>
 </h2>
@@ -536,7 +536,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HhQx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平抵埃 强调两国是真朋友</a>
 </h2>
