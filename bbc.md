@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_vietnam_party_congress" target="bbc-mirror">越共选新领导人 将影响对美对华关系走向</a>
+</h2>
+<p>越南共产党代表在河内参加党代会，越南新领导层将在这次会议中选举产生。选举产生的新领导人将决定未来越南对美及对华关系的走向。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_china_eiu_democracy_index" target="bbc-mirror">英智库公布民主指数 中国被评为“独裁”政体</a>
 </h2>
 <p>经济学人智库公布2015年度民主指数，中国在167个国家及地区之中排行136，评分及排名都比去年稍微上升，但仍然被评为“独裁”政体。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>日前，上海一座外形酷似美国五角大楼的空置建筑引起了人们的关注。这座死气沉沉的“空楼”，在网上更是被称为“沪上最大闲置楼”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_us_china_gsk_espionage" target="bbc-mirror">美国起诉五华人窃取葛兰素史克药厂机密</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_south_sea_china_us" target="bbc-mirror">中国称南海岛礁设防水平取决受威胁程度</a>
 </h2>
 <p>中国海军司令员吴胜利在同美国海军作战部长理查森视频通话时说，中国不会谋求南海岛礁的军事化，但也绝不会不设防。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160120_asylum_red_doors" target="bbc-mirror">英难民被“红门”遭歧视 当局下令改色</a>
-</h2>
-<p>居住在英国米德尔斯伯勒的避难者告诉《泰晤士报》，由于他们特有的红门而经常受到歧视，人们向他们的前门扔鸡蛋以及石块等。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
