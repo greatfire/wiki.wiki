@@ -21,7 +21,7 @@
 </h2>
 <p>星期三（1月20日）晚上，大批中国的网军，注册脸书（Facebook）帐号后，对于台湾几个偏台独媒体及蔡英文专页大量“洗版”留言。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160121_china_gdp_shanghai_pentagon_mall" target="bbc-mirror">视频：酷似五角大楼的“沪上最大闲置楼”</a>
 </h2>
