@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_vid_china_econ_consumers" target="bbc-mirror">视频：经济放缓将令中国消费减少吗？</a>
+</h2>
+<p>上海居民与分析人士对中国民众消费的看法。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_rsf_sanction_china_media" target="bbc-mirror">无国界记者呼吁欧盟制裁中国国家媒体</a>
 </h2>
 <p>无国界记者组织表示，欧盟应该对中国国家媒体实行制裁。该组织还谴责中国官媒播出被拘禁者“被强迫忏悔”的画面。</p>
@@ -69,13 +75,13 @@
 </h2>
 <p>中国央视播出解放军实弹军演画面，台湾陆委会表示，政府呼吁北京采取务实理性态度，因为维持台海和平是双方的责任。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_taiwan_china_military" target="bbc-mirror">中国登陆军演 台陆委会吁北京务实理性</a>
 </h2>
 <p>中国央视播出解放军实弹军演画面，台湾陆委会表示，政府呼吁北京采取务实理性态度，因为维持台海和平是双方的责任。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_vietnam_party_congress" target="bbc-mirror">越共选新领导人 将影响对美对华关系走向</a>
 </h2>
@@ -123,17 +129,11 @@
 </h2>
 <p>美国宾夕法尼亚州检察官起诉五名华人窃取英国葛兰素史克药剂研发中心的商业机密，并试图售往中国。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160121_hongkong_market_currency" target="bbc-mirror">香港股汇波动引发强烈关注</a>
 </h2>
 <p>港元对美元汇率持续走弱。香港恒生指数周三创下三年半以来的新低。“汇股双杀”触动投资者神经，但市场人士称香港的联系汇率机制非常稳定，近期汇率变化属于正常波动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_hongkong_banned_books_publishing" target="bbc-mirror">香港书店事件余波未了：《前哨》员工曾被带走问话</a>
-</h2>
-<p>香港铜锣湾书店五名相关人士失踪，各个禁书出版社反应不一，夏菲尔出版社说，其中一名员工亦曾在大陆被带走问话。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
