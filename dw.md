@@ -48,7 +48,7 @@
 <em>[摘编自其它媒体，不代表德国之声观点]</em></p>
 </p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hhmp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">谋杀利特维年科“可能”由普京批准</a>
 </h2>
@@ -453,7 +453,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HhWM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">越共召开党代会 外界关注路线之争</a>
 </h2>
