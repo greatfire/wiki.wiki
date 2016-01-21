@@ -75,7 +75,7 @@
 </h2>
 <p>上海居民与分析人士对中国民众消费的看法。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_rsf_sanction_china_media" target="bbc-mirror">无国界记者呼吁欧盟制裁中国国家媒体</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>中国国家主席习近平访问埃及签署价值数百亿美元经贸协议。但中东地区各国之间错综复杂的紧张关系也让中国面临挑战</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160121_vid_vietnam_congress" target="bbc-mirror">视频：越共选新领导层 对华关系或变</a>
 </h2>
