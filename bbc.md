@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160121_china_gdp_shanghai_pentagon_mall" target="bbc-mirror">视频：酷似五角大楼的“沪上最大闲置楼”</a>
+</h2>
+<p>日前，上海一座外形酷似美国五角大楼的空置建筑引起了人们的关注。这座死气沉沉的“空楼”，在网上更是被称为“沪上最大闲置楼”。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160121_hongkong_market_currency" target="bbc-mirror">香港股汇波动引发强烈关注</a>
 </h2>
 <p>港元对美元汇率持续走弱。香港恒生指数周三创下三年半以来的新低。“汇股双杀”触动投资者神经，但市场人士称香港的联系汇率机制非常稳定，近期汇率变化属于正常波动。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_taiwan_zhang_rongfa_death" target="bbc-mirror">台湾“世界船王”张荣发病逝享年90岁</a>
 </h2>
 <p>台湾长荣集团发布声明，其创办人张荣发于20日11点5分安详辞世，集团员工闻此噩耗，皆感到“痛心”与“不舍”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160120_china_corruption_yanggang" target="bbc-mirror">新疆原副主席杨刚受贿千万获刑12年</a>
-</h2>
-<p>北京第三中级人民法院以腐败受贿罪判处前新疆高官杨刚12年有期徒刑，并没收其个人财产人民币100万元。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
