@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_davos_li_yuanchao_stock" target="bbc-mirror">中国副主席李源潮说政府将继续监管股市</a>
+</h2>
+<p>李源潮在瑞士小镇达沃斯表示，中国的股票市场“尚未成熟”，中国政府会加强监管，来避免市场更大的波动。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_china_djibouti_deals" target="bbc-mirror">中国和东非国家吉布提签署数项合作协议</a>
 </h2>
 <p>吉布提总统盖莱发表声明说，计划建立的自由贸易区占地48平方公里，他希望占地1.5平方公里的第一期项目能在2016年底以前运作。</p>
@@ -130,12 +136,6 @@
 <p>中国承包建设的印度尼西亚首条高铁线路正式开工建设，连接首都雅加达与该国第三大城市万隆。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160121_china_gdp_shanghai_pentagon_mall" target="bbc-mirror">视频：酷似五角大楼的“沪上最大闲置楼”</a>
-</h2>
-<p>日前，上海一座外形酷似美国五角大楼的空置建筑引起了人们的关注。这座死气沉沉的“空楼”，在网上更是被称为“沪上最大闲置楼”。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
