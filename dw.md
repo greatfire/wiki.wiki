@@ -94,6 +94,72 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1Hhdf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">电视认罪发酵 “记者无疆界”吁制裁中国官媒</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）近日，在非政府组织（NGO）"中国维权紧急援助组"工作的瑞典人彼得· 达林（Peter Dahlin）也步瑞典籍香港书商桂民海后尘，现身央视，进行忏悔、认罪。</p>
+<p>
+中国官媒新华社周二（1月19日）发文，指瑞典人彼得与内地维权律师王全璋一起，在香港注册非政府组织，从事危害国家安全的活动。央视（CCTV）随后播出了彼得在电视上检讨认罪的视频。</p>
+<p>
+在央视视频中，这位瑞典人说，"我在这里进行的活动违反了中国法律"。彼得还表示没有怨言，"我认为，自己得到了公平对待"。另外，还有据称是彼得的中国同事的两人也在视频中认罪。</p>
+<p>
+<b>"不再是新闻媒体"</b></p>
+<p>
+"记者无疆界"（RSF）组织呼吁欧盟，对中国官媒新华社和央视（CCTV）发表和播放很可能是胁迫下作出的"认罪"，进行制裁。</p>
+<p>
+该国际维权组织在一份新闻声明中说，中国官媒越来越多地使用这一手段令该组织感到惊恐，"也给自由地报道新闻和信息造成威胁"。</p>
+<p>
+"对于传播这种毫无价值的被迫'认罪'，我们非常愤怒"，"记者无疆界"亚太地区负责人伊斯迈尔（Benjamin Ismaïl）说。"故意传播谎言以及很可能是胁迫下作出的声明，央视和新华社已经成为大规模的宣传武器，而不再是新闻媒体了。"</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18995663/18990547" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18990547_404,00.jpg" alt="China nimmt schwedischen Menschenrechtsaktivisten fest - Botschaft von Schweden in Peking" title="瑞典驻京大使馆"></a>
+<p>瑞典驻京大使馆</p>
+</div> <p>
+伊斯迈尔还说，鉴于央视和新华社在国际上所扮演的角色--央视的国际合作伙伴日益增加、很多国际媒体订阅新华社消息，这两个媒体"已对符合公众利益的自由报道造成威胁"，因此呼吁欧盟对其进行紧急制裁。</p>
+<p>
+<b>欧盟："希望不要成为新常态"</b></p>
+<p>
+欧盟驻华大使史伟（Hans-Dietmar Schweisgut）周三（1月20日）对路透社表示，欧盟对于彼得等事件"深表关切"。"我们希望，这还不是新常态，但是我们确实看到了一个非常令人担忧的发展趋势。"</p>
+<p>
+去年以来，中国当局加强了对维权律师的打压。有分析人士指出，致力于推进司法改革的非政府组织也成为整肃对象。此外，中国正在制定《境外非政府组织管理法》，规定所有境外组织都将直接受到安全部门的管控。</p>
+<p>
+史伟对路透社说，中国加强对国际NGO的管控，可能对中国"整体经济表现、商业关系和学术交流造成影响"，并称"其影响远不止于人权领域"。"这是一个严肃的大问题。"</p>
+<p>
+<b>电视认罪是一石二鸟</b></p>
+<p>
+"大赦国际"组织的中国区观察员王玛雅（Maya Wang）对法新社说，伴随着中国《境外非政府组织管理法》通过，"外国基金将会更多被刻画为中国维权人士背后的'黑手'"。</p>
+<p>
+瑞典人彼得在电视"认罪"时，承认对中国律师进行了资助。王玛雅说，承认这个罪状对中国政府有两点"好处": "抹黑被关押的维权律师，并建立假罪案；同时吓走那些中国维权人士的资助者。" </p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
+<p lang="en" dir="ltr"><a href="https://twitter.com/hashtag/China?src=hash">#China</a> accuses detained Swede of "Endangering State Security" <a href="https://t.co/57aIKcSfiV">https://t.co/57aIKcSfiV</a> "Training lawyers" now a crime <a href="https://t.co/GqEKtQo2CW">pic.twitter.com/GqEKtQo2CW</a></p>— Phelim Kine 林海 (@PhelimKine) <a href="https://twitter.com/PhelimKine/status/689947911220805637">January 20, 2016</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+<b>"荒唐"的指控？</b></p>
+<p>
+彼得在"中国维权紧急援助组"的同事卡斯特（Michael Caster）周三在推特（Twitter）上写道，中方称彼得参与搞乱、抹黑中国的指控"很荒唐"。</p>
+<p>
+据《南华早报》报道，卡斯特周三表示，该组织的首要工作任务是向中国公民传播法律知识，并称该组织的资金来源是欧盟的多家大型机构和数家大使馆。他说，彼得的电视认罪“向中国国内的维权人士和国际社会都发出了一个强烈的信号：……任何挑战（中国）政府独断法治和人权的行为都将被盯上并面临惩罚”。</p>
+<p>
+中国维权律师李方平在社交媒体上写道，有种说法称"瑞典人彼得是法律界的白求恩"，为了世界大同、普世人权来到中国。</p>
+<p>
+李方平说，彼得"意图通过公民律师培训、法律援助来提升中国法治状况"，与白求恩的相同之处是都受到了"国际主义精神驱使"来到中国。 </p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hhdf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">电视认罪发酵 “记者无疆界”吁欧盟制裁中国官媒</a>
 </h2>
 <p>
@@ -875,98 +941,6 @@ rechts
 就埃及来说，该国是中国阿拉伯世界外交的关键点之一。随着两国建交60周年，习近平对开罗的拜访将带有喜庆的气息。而且开罗也对"一带一路"热情有加，专家们预计两国将就此达成某些协议。</p>
 <p>
 所以朱智群分析称，习近平此次拜访沙特、埃及和伊朗这三个中东国家的主要成果将是经济上的。"和这些中东国家建立良好的友谊对于'一带一路'来说至关重要。所以，合作将是此次习近平访问的主要议题。"</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hfr7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧中世贸争端 中国首战首胜</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）世界贸易组织本周一（1月18日）判决欧盟对中国产钢铁紧固件实施反倾销措施的做法违反世贸组织的规则。路透社报道称，由此，中国可以要求对欧盟相关的反倾销措施进行制裁。</p>
-<p>
-自从中国2001年加入世界贸易组织以来，从没有要求过该组织实施贸易制裁。但随着这一长达7年的争端案尘埃落定，中国理论上可以申请获得赔偿。</p>
-<p>
-<b>中国业界"强烈不满"</b></p>
-<p>
-中国商务部条法司负责人在一份官方声明中指出，欧盟从2009年1月30日起对自中国进口的钢铁紧固件产品征收高达85%的反倾销税，这直接影响了中国近10亿美元的出口，以及上千家紧固件企业的生存和超过十万人就业，对中国产业造成巨大经济损失，中国业界对此"强烈不满"。</p>
-
-<div class="picBox	
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,15581596_4,00.jpg" alt="Symbolbild China WTO" title="中国加入世贸组织将满15年"><p>中国加入世贸组织将满15年</p>
-</div>
-<p>据中国商务部发布的信息，中国政府于2009年7月31日将欧方措施诉诸世贸组织争端解决机制，并于原审专家组和上诉阶段接连胜诉。此后，欧方为执行原审专家组和上诉机构裁决修改了欧盟《反倾销基本条例》，调整了原有歧视性单独税率规定，但通过再调查对中国紧固件继续维持反倾销措施。中国政府将欧方再调查措施继续诉诸世贸争端解决机制。</p>
-<p>
-中国商务部在声明中表态称，中国在紧固件争端中的胜诉，充分说明了部分贸易伙伴对中国产品和企业实施歧视性调查做法和反倾销措施是缺乏多边法律基础和无法获得世贸组织认可的。商业部要求欧方认真遵守世贸组织上诉机构作出的最新裁决，尽快撤销目前对中国紧固件产品仍在实施的违规反倾销措施。否则"中方将保留在世贸组织争端解决框架下采取进一步行动的权利。"</p>
-<p>
-据路透社对国际贸易中心的数据分析结果。2008年中国向欧盟的该产品出口总量曾创下新高，超过10亿美元。但自从欧盟对中国产品征收惩罚性关税后，出口总额减少了大约两亿美金。国际贸易中心是联合国与世界贸易组织共同成立的机构。</p>
-<p>
-<b>欧盟事与愿违</b></p>
-<p>
-根据世界贸易组织的规则，成员国可以对"倾销"或以不公平的低价出口产品的做法进行惩罚，防止其他成员国以人为压低价格的做法故意打压其外国竞争对手。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E4%B8%8B%E5%8D%8A%E5%B9%B4%E5%86%B3%E5%AE%9A%E6%98%AF%E5%90%A6%E7%BB%99%E4%BA%88%E4%B8%AD%E5%9B%BD%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E%E5%9C%B0%E4%BD%8D/a-18976069" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟下半年决定是否给予中国市场经济地位</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧盟首次就是否给予中国市场经济地位举行磋商。不过，决定预计将在下半年作出。欧盟制造业要求维持现状。 (13.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E4%B8%AD%E8%A7%A3%E5%86%B3%E8%91%A1%E8%90%84%E9%85%92%E8%B4%B8%E6%98%93%E4%BA%89%E8%AE%AE/a-17513773" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧、中解决葡萄酒贸易争议</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>多年里，欧盟和中国之间贸易争议不断，去年更一度达到高潮。作为对欧盟对廉价中国光伏板征收惩罚性关税的报复，中国启动对来自欧盟成员国葡萄酒倾销行为调查。现在，双方似乎已重归于好，消除了葡萄酒贸易争端
-(21.03.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E4%B8%AD%E8%AF%95%E5%9B%BE%E4%BF%AE%E5%A4%8D%E8%B4%B8%E6%98%93%E5%85%B3%E7%B3%BB/a-17182761" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧中试图修复贸易关系</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧盟与中国在布鲁塞尔举行经贸高层对话，中方表达改善双边贸易关系的意愿。欧盟则表示希望北京方面取消对欧洲企业在华投资的限制，并警告针有关电信企业的贸易争议还没有解决。 (25.10.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%96%E7%95%8C%E8%B4%B8%E6%98%93%E7%9A%84%E6%96%B0%E7%8E%B0%E5%AE%9E/a-17104130" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“世界贸易的新现实”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>伴随着大国崛起，中国在世界各领域的话语权都在增加。德语媒体认为，中国改变了世界贸易规则。今年的欧中贸易争端，给欧盟和世贸上了一课。
-(21.09.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>但反倾销措施受到严格的法律限制。在此次欧中就钢铁紧固件产品出口的贸易争端中，中国指责欧盟的做法违反规则，世贸组织的仲裁机构同意了中方的立场。</p>
-<p>
-路透社就此报道称，欧盟的申诉事与愿违。世贸组织改变了之前对欧盟有利的多处判决内容，加大了对欧盟的管制力度。路透社曾要求采访一位欧盟贸易官员，但后者拒绝就此表态。</p>
-<p>
-<b>争执的核心</b></p>
-<p>
-欧盟方面的核心论点之一是需要用印度的相关产品价格作为参照来评定中国产品的价格是否为倾销价。理由是中国还不是世界贸易组织规则框架所承认的"市场经济"，所以其自身价格不具备参考价值。</p>
-<p>
-但中方表示中国将从2016年12月开始有权获得"市场经济地位"。这距离中国加入世贸组织有15年的时间，同时也将迫使欧盟承认中国出口商品的票面价值，否则将面对更多与中国的世贸纠纷。</p>
-<p>
-北京方面称中国市场经济地位应该是一个自动化的过程，但欧盟方面仍在就是否予以承认展开讨论。</p>
-<p>
-锦天城律师事务所的经理合伙人傅东辉在商务部记者会上表示，世贸组织周一公布的最新裁定有利于中国有关获得市场经济地位的立场。该决定将颠覆欧盟的"替代国制度"，强力助推中国在年底获得市场经济地位。</p>
-<p>
-"替代国制度"是指针对来自于非市场经济体的商品，在确定其正常价值时，不使用其出口国商品的实际成本，而选择一个市场经济第三国或进口国的同类相似商品价格，作为计算正常价值的方法，所被采用的市场经济国家通常称为"替代国"。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
