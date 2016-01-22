@@ -81,7 +81,7 @@
 </h2>
 <p>据信，双方除了加强经济纽带外，还将讨论区域以及国际事务等方面的重大议题。中国希望能够说服伊朗加入上海合作组织。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160122_chinese_english_enguage_essociation" target="bbc-mirror">建沟通桥梁 英中语言家协会在伦敦成立</a>
 </h2>
