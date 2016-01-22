@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_us_east_coast_snow_storm" target="bbc-mirror">美国东部沿海地区将遭遇超强暴风雪</a>
+</h2>
+<p>美国国家气象局说，美国中大西洋沿海地区数百万居民将遭遇超强暴风雪的侵袭。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_antibiotics_davos" target="bbc-mirror">国际制药公司呼吁政府合作应对抗药病菌</a>
 </h2>
 <p>葛兰素史克（GSK）总裁威蒂（Andrew Witty）说，找到新的抗生素非常困难，这是一个非常非常难以取得进展的领域。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160121_cameron_litvinenko_russia_condemnation" target="bbc-mirror">俄前特工被杀调查报告后续：卡梅伦谴责俄国</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_taiwan_china_military" target="bbc-mirror">中国央视播军演 台陆委会吁北京务实理性</a>
-</h2>
-<p>中国央视播出解放军实弹军演画面，台湾陆委会表示，政府呼吁北京采取务实理性态度，因为维持台海和平是双方的责任。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_taiwan_china_military" target="bbc-mirror">中国登陆军演 台陆委会吁北京务实理性</a>
 </h2>
 <p>中国央视播出解放军实弹军演画面，台湾陆委会表示，政府呼吁北京采取务实理性态度，因为维持台海和平是双方的责任。</p>
 <p>
