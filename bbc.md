@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_china_internet" target="bbc-mirror">中国网民接近七亿 网络改变生活服务</a>
+</h2>
+<p>中国官方统计显示，截至2015年，中国网民人数接近7亿人，高居世界首位，超过美国网民人数一倍。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160122_vid_arnie_wrongway" target="bbc-mirror">视频：“魔鬼终结者”爱丁堡逆行骑车</a>
+</h2>
+<p>扮演过“魔鬼终结者”的大牌明星周四（1月21日）早上在爱丁堡潇洒骑车，然而镜头显示他却是在逆道行使。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_nkorea_us_student" target="bbc-mirror">朝鲜拘一美国学生 称其进行“敌对活动”</a>
 </h2>
 <p>朝鲜当局指一名美国学生进行“敌对活动”，将其拘捕。此学生透过一家在中国的旅行社进入朝鲜。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_mexico_drug_lord_congresswoman" target="bbc-mirror">墨西哥地方议员因曾探访毒枭“小矮子”遭盘问</a>
 </h2>
 <p>桑切斯否认她与“小矮子”有过这次会面，并指责政府将这次抓捕行动变成一场“媒体秀”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_vid_china_econ_consumers" target="bbc-mirror">视频：经济放缓将令中国消费减少吗？</a>
-</h2>
-<p>上海居民与分析人士对中国民众消费的看法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_rsf_sanction_china_media" target="bbc-mirror">无国界记者呼吁欧盟制裁中国国家媒体</a>
-</h2>
-<p>无国界记者组织表示，欧盟应该对中国国家媒体实行制裁。该组织还谴责中国官媒播出被拘禁者“被强迫忏悔”的画面。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
