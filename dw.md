@@ -17,6 +17,41 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hi5e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北约讨论打击“伊斯兰国”军事行动</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）北约是否将直接参加打击恐怖组织"伊斯兰国"的战斗？位于布鲁塞尔的北约总部证实收到来自美国的相关询问。北约一位发言人说，目前北约伙伴正在讨论这一问题。</p>
+<p>
+据来自官方的消息，讨论的具体问题是北约提供其预警飞机。装备着雷达和通讯设备的预警飞机可以作为"飞行作战指挥部"协调对叙利亚和伊拉克恐怖分子阵地的空袭。</p>
+<p>
+如果北约成员国同意参加战斗，预计德国士兵也会参加行动。据德国联邦国防军公布的消息，北约预警机飞行大队目前共有16架飞机，三分之一的驾驶员来自德国联邦国防军。</p>
+<p>
+<b>北约参战是否有碍和平？</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18997398/18967335" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18967335_404,00.jpg" alt="Deutschland Fliegerhorst Jagel Start Tornado-Aufklärungsjet" title="德国狂风式侦查机"></a>
+<p>德国狂风式侦查机</p>
+</div>
+<p>北约迄今没有参加打击"伊斯兰国"联盟。北约成员国仅各自以国家的名义采用不同的方式方法为打击"伊斯兰国"的斗争提供支持。例如不久前德国派遣狂风式侦察机参加打击"伊斯兰国"的行动，还为库尔德反"伊斯兰国"武装提供武器。</p>
+<p>
+德国联邦政府迄今为北约没有直接参加打击"伊斯兰国"的行动表示赞赏。理由是正式的联盟行动有可能防碍叙利亚冲突的和平解决。此外，阿拉伯地区的反"伊斯兰国"联盟成员也持保留态度。</p>
+<p>
+美国国务卿克里（ John Kerry）认为，打击圣战者的斗争未来数月内将取得决定性胜利。他在瑞士达沃斯参加世界经济年会之际表示，"我相信，到2016年年底我们将能够达到大规模削弱叙利亚和伊拉克的"伊斯兰国"武装的目标 。"</p>
+<p>
+<b>巴黎只是一个开端？ </b></p>
+<p>
+欧盟反恐特使克尔乔夫（Gilles de Kerchove）此间发出警告，"伊斯兰国"追随者有可能继续在欧洲制造袭击事件。他说："伊斯兰国"面临的压力越大，该组织就会越频繁地试图在西方制造袭击事件，以证明其成功。"克尔乔夫说，人们担心再次发生类似去年11月13日导致130人丧生的巴黎恐怖袭击事件。</p>
+<p>
+<i style='color: rgb(62, 62, 62); line-height: 25px; font-family: "MS Song", "MS Hei"; font-size: 17px;'>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hi5a?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">央视播军演 警告台独 还是被过度解读？</a>
 </h2>
 <p>
@@ -41,7 +76,7 @@
 <i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hi1M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">李源潮力挺中国经济 表态将继续干预股市</a>
 </h2>
@@ -111,7 +146,7 @@
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hi0d?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平访埃亮点多  开罗郊区发生爆炸</a>
 </h2>
@@ -883,46 +918,6 @@ rechts
 文章随后介绍，去年12月发改委已批复700亿欧元的新项目。汇丰银行(HSBC)香港经济学家王然向《柏林报》表示："国家支出如何发展将成为2016年经济发展的关键。"文章继续写道："她预计，中央很快也将允许城镇增加负债，市长由此能在公共基础设施建设开始新的投资。"</p>
 <p>
 <em>[摘编自其它媒体，不代表德国之声观点]</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HhHM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“伊斯兰国”释放270名人质</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）圣战组织"伊斯兰国"在叙利亚东部城市代尔祖尔（ Deir Essor）绑架400平民数天之后，叙利亚活动家称有270人获释。据叙利亚人权观察组织负责人拉曼（Rami Abdel Rahman）说，获释的主要是妇女、儿童和老年人。</p>
-<p>
-据称这些人质在获释前被审问是否与大马士革政权保持密切关系。如果留下的130位平民人质被确认同政府没有联系也将被释放。</p>
-<p>
-上周六（1月16日）"伊斯兰国"武装分子向叙利亚军队控制的代尔祖尔部分地区发起进攻。据叙利亚人权观察组织公布的消息，"伊斯兰国"武装分子向城市北部挺进并占领了郊区Al-Baghalijeh地区。他们不仅
-<a href="http://dw.com/zh/%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E6%81%90%E6%80%96%E7%BB%84%E7%BB%87%E5%9C%A8%E5%8F%99%E5%8A%AB%E6%8C%81400%E4%BD%99%E5%B9%B3%E6%B0%91/a-18985543">绑架了400位平民</a>
-，而且至少杀害了135人，其中包括85位平民，大约50名政府军和盟军士兵。大多数人是被处死的。美国要求"伊斯兰国"释放被绑架的所有平民。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18994280/18984885" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18984885_401,00.jpg" alt="Syrien Krieg IS-Kämpfer in Deir el-Zour " title="伊斯兰国武装分子进攻叙利亚城市代尔祖尔"></a>
-<p>"伊斯兰国"武装分子进攻叙利亚城市代尔祖尔</p>
-</div> 
-<p>
-据叙利亚人权观察组织报道，"伊斯兰国"将对其伊拉克和叙利亚追随者的军饷减半，减少到大约每人每月200美元。人权观察组织公布了一封估计是"伊斯兰国"领导人发布的通知，通知中谈到"非常状态"。</p>
-<p>
-<b>外国人只有400美元军饷</b></p>
-<p>
-"伊斯兰国"首领的声明称，该决定对任何人都不例外。据叙利亚人权观察组织公布的消息，迄今叙利亚"伊斯兰国"的外国武装分子每月的800美元军饷现在也被减少一半，减至每月400美元。</p>
-<p>
-总部设在伦敦的叙利亚人权观察组织的消息来源于密集的叙利亚活动家网络，但是这些消息很难受到中立方的核实。</p>
-<p>
-2014年夏季，"伊斯兰国"民兵占领了叙利亚和邻国伊拉克的广大地区。圣战分子在自封的"哈里发"组建政府，办学校和办医院。但是最近以来，"伊斯兰国"受到
-<a href="http://dw.com/zh/%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E8%AF%81%E5%AE%9E%E5%9C%A3%E6%88%98%E7%BA%A6%E7%BF%B0%E6%AD%BB%E4%BA%8E%E7%A9%BA%E8%A2%AD/a-18990802">重大打击</a>
-，损失了部分"领土"。</p>
-<p>
-此外，美国领导的盟军有针对性的进攻被"伊斯兰国"控制的叙利亚和伊拉克油田。石油收入是这些极端分子的最重要经济来源之一。</p>
-
-<p>
-使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a> 发送一封空白电子邮件就能得到软件和相关信息！</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
