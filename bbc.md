@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_lagarde_imf" target="bbc-mirror">多国“力挺” 拉加德有望连任IMF总裁</a>
+</h2>
+<p>国际货币基金组织（IMF）总裁拉加德证实，她将寻求第二个任期。拉加德还得到来自德国、中国、法国以及韩国的支持。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160122_poland_british_troop" target="bbc-mirror">波兰称英军将从明年在波“永久驻军”</a>
+</h2>
+<p>波兰国防部宣布，从2017年开始，1000名英军将永久性的在波兰驻扎。英国国防部未予置评。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_new_zealand_sheep_stop_fugitives" target="bbc-mirror">新西兰警察高速追逃犯 羊群围堵立大功</a>
 </h2>
 <p>新西兰一司机由于驾驶超速被警察拦截，但之后警察发现他的车没有车牌，于是双方展开了一场惊心动魄的追逐大戏。</p>
@@ -75,7 +87,7 @@
 </h2>
 <p>扮演过“魔鬼终结者”的大牌明星周四（1月21日）早上在爱丁堡潇洒骑车，然而镜头显示他却是在逆道行使。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_nkorea_us_student" target="bbc-mirror">朝鲜拘一美国学生 称其进行“敌对活动”</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>美国国家气象局说，美国中大西洋沿海地区数百万居民将遭遇超强暴风雪的侵袭。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_australia_real_estate_money_rules" target="bbc-mirror">澳大利亚考虑收紧法例防范房地产洗钱</a>
-</h2>
-<p>约有70%的中国买家在收购房产时支付的是现金，国际监督机构则批评澳大利亚房地产以及珠宝买卖的监管制度。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_antibiotics_davos" target="bbc-mirror">国际制药公司呼吁政府合作应对抗药病菌</a>
-</h2>
-<p>葛兰素史克（GSK）总裁威蒂（Andrew Witty）说，找到新的抗生素非常困难，这是一个非常非常难以取得进展的领域。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
