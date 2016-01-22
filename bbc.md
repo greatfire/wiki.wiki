@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_syrian_un_peacekeeper_germany" target="bbc-mirror">涉联合国维和人员绑架 叙利亚人在德被捕</a>
+</h2>
+<p>不过，检方并没有说该叙利亚人为何会在德国，或者他是否前往德国寻求避难。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_sweden_embassy_china" target="bbc-mirror">瑞典驻华使馆对瑞典公民被拘表示关注</a>
 </h2>
 <p>在北京的瑞典大使馆对瑞典公民桂民海和达林在中国被拘禁的事情表示关注。此前，两人在中国媒体上均表示悔过。</p>
@@ -99,7 +105,7 @@
 </h2>
 <p>瓦尔斯在瑞士达沃斯论坛期间接受BBC采访说，移民危机正严重威胁欧盟。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_china_restaurants_poppy" target="bbc-mirror">中国多家餐馆非法使用罂粟粉被罚或被查</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160122_britain_focus_illness" target="bbc-mirror">漫话英伦：英国人的世纪“疾病图”</a>
 </h2>
 <p>一个世纪前，肺结核、肺炎、流感是最大的健康杀手。今天，最要命的是心肌梗塞、癌症和痴呆。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160122_fooc_mutton_flaps" target="bbc-mirror">记者来鸿：“新西兰羊排”置人于死地？</a>
-</h2>
-<p>汤加是世界第一胖。40%的人患糖尿病，人均寿命越来越短。除了以胖为美的传统观念作祟，廉价的低质羊排也是一大罪魁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
