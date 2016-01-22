@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_n-korea_arrests_usa_student" target="bbc-mirror">朝鲜因“敌对行为”拘捕一名美国学生</a>
+</h2>
+<p>朝鲜声称一名美国学生作出对朝鲜政府的“敌对行为”，将其拘捕，但尚未透露更多细节。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_china_us_activist" target="bbc-mirror">美国关注瑞典在华人权活动人士疑被逼公开认罪</a>
+</h2>
+<p>瑞典维权工作者达林(Peter Dahlin)和瑞典籍的书商桂民海（中国官媒称桂敏海）的悔过视频分别于中国中央电视台播出，美国国务院表示关注同类事件。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_us_east_coast_snow_storm" target="bbc-mirror">美国东部沿海地区将遭遇超强暴风雪</a>
 </h2>
 <p>美国国家气象局说，美国中大西洋沿海地区数百万居民将遭遇超强暴风雪的侵袭。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_googlehangout_second_child_policy" target="bbc-mirror">视频讨论：“国策”新挑战——中国二孩政策的未来走向</a>
 </h2>
 <p>2015年底，中国政府宣布全面放开二孩生育，以“独生子女”政策为代表的计划生育国策出现重大改变。但这一改革面临诸多细节挑战。BBC中文网记者江川找来三位嘉宾讨论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_uk_russia_litvinenko_report" target="bbc-mirror">英国调查称俄前特工被谋杀或普京授意</a>
-</h2>
-<p>英国的公共调查认为，俄罗斯前特工亚历山大·利特维年科2006年被谋杀“可能”是经过俄罗斯总统普京同意。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_twletter_election_policy" target="bbc-mirror">台湾来鸿：大选过后 政治计算才开始</a>
-</h2>
-<p>选后台湾政局一片混沌，不论蓝绿，人人一把算盘，选后的台湾政局，显然比选前还要诡谲多变。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
