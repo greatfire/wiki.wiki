@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160122/c22update-zikatravel/" target="nyt-mirror">兹卡病毒传播范围扩大，速度加快</a>
+</h2>
+<p>截至去年底，全球已在亚、非、美洲和太平洋岛屿45个国家发现兹卡病毒传播的证据。该病毒对孕妇和胎儿非常危险，美国已经发出前往南美多国的旅行警告。                Andre Penner/Associated Press                在圣保罗，卫生工作者向士兵展示蚊子的幼虫，她在清洁工作中找到了这只幼虫。                目前关于兹卡病毒的旅行警告，尤其是对孕妇的警告，受到了新闻媒体的广泛报道。但这种病毒早在半个世纪之前就已被发现，你可能已经去过兹卡流行的地方了。截至2015年12月，亚特兰大的美国疾病控制与预防中心（Centers for Dise...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160122/cc22well-the-right-way/" target="nyt-mirror">运动前怎样拉伸最有益（英文）</a>
 </h2>
 <p>新研究发现，运动前做拉伸运动单次超过60秒可能会暂时抑制身体爆发力，但短暂拉伸继之以慢跑等热身运动，的确有助于身体健康。（中文网欢迎读者试译本文。）                    Illustration by Sam Island                                        摘要：曾有研究对运动前拉伸的好处提出了质疑，研究称，单次拉伸超过60秒，可能会暂时性抑制身体爆发力。但在现实中，很少有人会拉伸那么久。相反，短暂拉伸，继之以慢跑等热身动作，的确有助于降低运动损伤风险。For generations, gym students were taugh...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160121/c21vietnam/" target="nyt-mirror">越南抗议中国石油钻井平台进入争议海域</a>
 </h2>
 <p>月初中国飞机降落在争议岛屿就曾导致双方关系紧张。此次领海争端正值越共换届敏感时期，分析称越方将有所克制。2014年越南曾爆发大规模反华暴乱。                Pool photo by Luong Thai Linh                越共书记阮富仲（前）、国家主席张晋创（右）、总理阮晋勇（阮富仲身后）。周三，越共在河内召开代表大会。                                    Jin Liangkuai/Xinhua, via Associated Press                    2012年，南中国海的“海洋石油981号”...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160121/c21up-stocks/" target="nyt-mirror">全球金融市场暴跌，新危机真的要来了吗？</a>
-</h2>
-<p>全球股市、债市、大宗商品市场新年以来陷入大动荡，原因令人费解。人们担忧金融市场对衰退的敏锐预知，但也有经济学家乐观地认为，这种波动更多源自基金经理的担忧。                Andy Wong/Associated Press                周二，在北京的一个股票交易厅，一名男子边吃午饭边注意股价。                                                                                                Robert Neubecker                        ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
