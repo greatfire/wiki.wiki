@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160122/c22demwomen/" target="nyt-mirror">克林顿陈年性丑闻殃及希拉里选情</a>
+</h2>
+<p>希拉里是强力女权领袖，还是投机分子？最近几周，关于90年代性丑闻的讨论卷土重来，希拉里在其中扮演的角色引发争论，为其以鼓舞女性选民为基础的竞选活动蒙上阴影。                Travis Dove for The New York Times                希拉里·克林顿周一在南卡罗来纳州哥伦比亚演讲。随着有关比尔·克林顿过去丑闻的讨论增加，她的竞选团队在尽力巩固女性选民的支持。                                    Brian Frank/Reuters                    莉娜·杜汉姆一直在为希拉里·克林顿助选...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160122/t22state/" target="nyt-mirror">科技行业五大巨头：生生不息，繁荣昌盛</a>
 </h2>
 <p>在目前的科技行业，亚马逊、苹果、脸书、谷歌和微软是无可争辩的统治者。它们通过并购、投资等方式扩大规模，控制着科技领域的方方面，霸主地位在可预见的未来无可撼动。                Pablo Blazquez Dominguez/Getty Images                位于马德里的亚马逊物流中心。五大科技巨头公司在竞争的保护中越来越庞大，越来越稳固。                                     Stuart Goldenberg                                        硅谷的人喜欢玩一个小小的室内游戏。...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160119/t19bookawards/" target="nyt-mirror">全美书评人协会奖年度图书提名</a>
 </h2>
 <p>全美书评人协会奖公布了提名名单，已获得国家图书奖的塔-奈希西·科茨或将把最佳评论书籍奖也收入囊中。该奖评审团由评论家和书评编辑组成，结果将于3月17日公布。                Gabriella Demczuk for The New York Times                2015年的塔-奈希西·科茨(Ta-Nehisi Coates)。                已凭借《在我和世界之间》(Between the World and Me)获得国家图书奖(National Book Award)的塔-奈希西·科茨(Ta-Nehisi Coates)，现在有可能把全...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160121/t21tirana/" target="nyt-mirror">地拉那：走出共产主义的城市变形记</a>
-</h2>
-<p>游走在阿尔巴尼亚首都地拉那，总能感受到那段共产主义的独裁历史给这座城市打下的烙印。如今的地拉那，每天都在经历新的变化。人们带着刻板印象来到这里，都总会想要回来。                Elie Gardner for The New York Times                金字塔(Pyramid)，原本是一间用来纪念独裁者恩维尔·霍查的博物馆，后来改建成了会议中心。                                    Elie Gardner for The New York Times                    斯坎德培广场一带的政府大厦中，...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
