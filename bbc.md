@@ -21,7 +21,7 @@
 </h2>
 <p>美国多地遭受暴风雪侵袭，首都华盛顿情况尤为严重。民众都在忙着购物储备，为暴风雪到来作应急准备。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_lagarde_imf" target="bbc-mirror">多国“力挺” 拉加德有望连任IMF总裁</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>新西兰一司机由于驾驶超速被警察拦截，但之后警察发现他的车没有车牌，于是双方展开了一场惊心动魄的追逐大戏。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_press_review" target="bbc-mirror">英媒：蔡英文无意制造轰动</a>
 </h2>
