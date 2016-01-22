@@ -39,7 +39,7 @@
 </h2>
 <p>扮演过“魔鬼终结者”的大牌明星周四（1月21日）早上在爱丁堡潇洒骑车，然而镜头显示他却是在逆道行使。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_nkorea_us_student" target="bbc-mirror">朝鲜拘一美国学生 称其进行“敌对活动”</a>
 </h2>
