@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_nkorea_us_student" target="bbc-mirror">朝鲜拘一美国学生 称其进行“敌对活动”</a>
+</h2>
+<p>朝鲜当局指一名美国学生进行“敌对活动”，将其拘捕。此学生透过一家在中国的旅行社进入朝鲜。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_taiwan_zhang_rongfa_life" target="bbc-mirror">台湾船王张荣发　海洋之子建企业帝国</a>
+</h2>
+<p>由平民船工白手起家，开创长荣集团跨海跨领域盛世，而张荣发对于外交、艺文、两岸经贸等亦有许多贡献。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_taiwan_election_campaign_helpers" target="bbc-mirror">台湾选举后记：候选人背后的那些帮手</a>
 </h2>
 <p>2016台湾总统与立法院选举结束，当候选人不论落选或者当选，他们的后面都有一批协助他们竞选的人。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160121_vid_vietnam_congress" target="bbc-mirror">视频：越共选新领导层 对华关系或变</a>
 </h2>
 <p>越南共产党举行第十二届党代表大会，将选出新领导班子，影响未来对美对华的关系。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160121_press_review" target="bbc-mirror">英媒：中国“绑架”公民 欧盟不能坐视不理</a>
-</h2>
-<p>《金融时报》发表社论指出，作为自由民主国家的西方都应该站出来捍卫自由民主以及法制的价值，并让北京为它的行为负责。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_googlehangout_second_child_policy" target="bbc-mirror">视频讨论预告：“国策”新挑战——中国二孩政策的未来走向</a>
-</h2>
-<p>2015年底，中国政府宣布全面放开二孩生育，以“独生子女”政策为代表的计划生育国策出现重大改变。但这一改革面临诸多细节挑战。BBC中文网记者江川找来三位嘉宾讨论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
