@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_usa_russian_consuls" target="bbc-mirror">美国剥夺了5名俄罗斯名誉领事的资格</a>
+</h2>
+<p>美国剥夺了5名俄罗斯的名誉领事资格，理由是俄罗斯骚扰美国在俄罗斯的雇员。俄罗斯在美国共有6名名誉领事。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_syrian_un_peacekeeper_germany" target="bbc-mirror">涉l联合国维和人员绑架 叙利亚人在德被捕</a>
+</h2>
+<p>不过，检方并没有说该叙利亚人为何会在德国，或者他是否前往德国寻求避难。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_sweden_embassy_china" target="bbc-mirror">瑞典驻华使馆对瑞典公民被拘表示关注</a>
 </h2>
 <p>在北京的瑞典大使馆对瑞典公民桂民海和达林在中国被拘禁的事情表示关注。此前，两人在中国媒体上均表示悔过。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>波兰国防部宣布，从2017年开始，1000名英军将永久性的在波兰驻扎。英国国防部未予置评。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_new_zealand_sheep_stop_fugitives" target="bbc-mirror">新西兰警察高速追逃犯 羊群围堵立大功</a>
 </h2>
@@ -111,7 +123,7 @@
 </h2>
 <p>朝鲜当局指一名美国学生进行“敌对活动”，将其拘捕。此学生透过一家在中国的旅行社进入朝鲜。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160122_britain_focus_illness" target="bbc-mirror">漫话英伦：英国人的世纪“疾病图”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160122_fooc_mutton_flaps" target="bbc-mirror">记者来鸿：“新西兰羊排”置人于死地？</a>
 </h2>
 <p>汤加是世界第一胖。40%的人患糖尿病，人均寿命越来越短。除了以胖为美的传统观念作祟，廉价的低质羊排也是一大罪魁。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_taiwan_zhang_rongfa_life" target="bbc-mirror">台湾船王张荣发　海洋之子建企业帝国</a>
-</h2>
-<p>由平民船工白手起家，开创长荣集团跨海跨领域盛世，而张荣发对于外交、艺文、两岸经贸等亦有许多贡献。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_taiwan_election_campaign_helpers" target="bbc-mirror">台湾选举后记：候选人背后的那些帮手</a>
-</h2>
-<p>2016台湾总统与立法院选举结束，当候选人不论落选或者当选，他们的后面都有一批协助他们竞选的人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
