@@ -129,13 +129,13 @@
 </h2>
 <p>朝鲜声称一名美国学生作出对朝鲜政府的“敌对行为”，将其拘捕，但尚未透露更多细节。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_china_us_activist" target="bbc-mirror">美国关注瑞典在华人权活动人士疑被逼公开认罪</a>
 </h2>
 <p>瑞典维权工作者达林(Peter Dahlin)和瑞典籍的书商桂民海（中国官媒称桂敏海）的悔过视频分别于中国中央电视台播出，美国国务院表示关注同类事件。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
