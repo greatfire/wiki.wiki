@@ -33,11 +33,17 @@
 </h2>
 <p>来自英国政治、经济、文化界的150多位嘉宾出席了当天的典礼仪式，并对协会未来发展给出了自己的建议。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160122_vid_haka_video" target="bbc-mirror">视频：新西兰婚礼哈卡舞令新人落泪</a>
 </h2>
 <p>新西兰的一个婚礼上，新人的朋友和家人表演了毛利人的哈卡舞在社交媒体上被广泛转发，点击数量达数百万。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_europe_migrants" target="bbc-mirror">法国总理：欧洲不能接收所有难民</a>
+</h2>
+<p>瓦尔斯在瑞士达沃斯论坛期间接受BBC采访说，移民危机正严重威胁欧盟。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>汤加是世界第一胖。40%的人患糖尿病，人均寿命越来越短。除了以胖为美的传统观念作祟，廉价的低质羊排也是一大罪魁。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_taiwan_zhang_rongfa_life" target="bbc-mirror">台湾船王张荣发　海洋之子建企业帝国</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_tunisia_unemployment_protest" target="bbc-mirror">抗议青年失业率高企 突尼斯爆发冲突</a>
 </h2>
 <p>自2011年“阿拉伯之春”革命以来，突尼斯的失业率不断恶化。一些本周上街抗议的人士说，突尼斯的问题在2011年革命发生后并没有解决。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_ecb_economy_stimulus" target="bbc-mirror">欧洲央行行长称将考虑更多刺激经济措施</a>
-</h2>
-<p>欧洲中央银行行长德拉吉说，欧洲央行将在3月份的下次会议上重新审议自己的货币政策，考虑采取进一步的刺激经济措施。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
