@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160122/c22db-markets/" target="nyt-mirror">亚洲股市又度过恐慌的一天</a>
+</h2>
+<p>全球金融市场受到中国经济走低和石油价格下跌的影响。周四，恐慌情绪继续影响亚洲，各股普遍下跌。上证综指跌3.2%，深圳股市跌4%。但欧洲股市小幅回升。                Toshifumi Kitamura/Agence France-Presse — Getty Images                周四，一名行人观看东京证券交易所的收盘状况。当日股市下跌约2.4%。                香港——在恐慌情绪的影响下，亚洲股市周四普遍下跌，而这种恐慌已经在前一天导致了日本和欧美股市的下挫。今年的股市波动性较大，投资者对中国经济增长放缓和油价下跌感到焦虑。在这些担忧的推...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160122/c22litvinenko/" target="nyt-mirror">英国调查称普京“可能批准”毒杀前克格勃特工</a>
 </h2>
 <p>9年前，叛逃的俄国前特工利特维年科在喝下含钋-210的绿茶后中毒身亡。英国最新的案件调查报告将矛头直指普京。俄方指责英国将案件政治化，英俄关系或进一步恶化。                Natasja Weitsz/Getty Images                2006年，亚历山大·利特维年科在伦敦的一家医院中。                                    Pool photo by Alexei Druzhinin                    去年12月，俄罗斯总统弗拉基米尔·V·普京。一项调查发现，他“可能批准”了对利特维年科下毒。     ...</p>
@@ -141,12 +147,6 @@
 <p>欧盟驻华大使史伟周三举行新闻发布会谈及中国恶化的人权环境。他说最近多名欧盟公民失踪、被关押或被驱逐，欧洲密切关注，并说这种趋势令人担忧。                Greg Baker/Agence France-Presse — Getty Images                法国记者高洁12月因写了一篇在新疆发生的暴力事件被中国驱逐出境。                                    Chinese Urgent Action Working Group, via Agence France-Presse — Getty Images          ...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160120/c20iht-edchappatte/" target="nyt-mirror">解除制裁的伊朗会怎样（漫画）</a>
-</h2>
-<p>美国和欧洲国家于周六解除了对伊朗长期的石油和金融制裁。对于多数伊朗人来说，他们的生活会受到怎样的影响？                                                美国和欧洲国家周六解除了对伊朗的石油和金融制裁。相关文章:伊朗履行核协议，欧美解除对伊制裁美国针对伊朗导弹试验实施新制裁纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
