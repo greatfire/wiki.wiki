@@ -257,7 +257,7 @@ rechts
 <em>[摘编自其它媒体，不代表德国之声观点]</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hhmp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">谋杀利特维年科“可能”由普京批准</a>
 </h2>
