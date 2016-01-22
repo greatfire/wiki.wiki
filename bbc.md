@@ -39,7 +39,7 @@
 </h2>
 <p>美国国家气象局说，美国中大西洋沿海地区数百万居民将遭遇超强暴风雪的侵袭。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_australia_real_estate_money_rules" target="bbc-mirror">澳大利亚考虑收紧法例防范房地产洗钱</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>葛兰素史克（GSK）总裁威蒂（Andrew Witty）说，找到新的抗生素非常困难，这是一个非常非常难以取得进展的领域。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160121_cameron_litvinenko_russia_condemnation" target="bbc-mirror">俄前特工被杀调查报告后续：卡梅伦谴责俄国</a>
 </h2>
