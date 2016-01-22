@@ -17,6 +17,83 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hiaz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民危机：默克尔有求于土耳其</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在首次德土政府磋商会议召开之际，德国总理默克尔用军礼迎接到访的土耳其总理达武特奥卢（Ahmed Davutoglu）。同时，两国的多名部长也将举行会晤。</p>
+<p>
+会晤关注的内容有难民危机和反恐。在德国旅行团于伊斯坦布尔受袭后，双方都希望在打击恐怖组织"伊斯兰国"方面展开更加紧密的合作。</p>
+<p>
+<b>针对土耳其的批评</b></p>
+<p>
+有关难民危机的磋商将会异常艰难。土耳其如今要因没有遵循去年11月和欧盟达成的行动纲领，而面对批评。德国经济部长社民党主席加布里尔（Sigmar Gabriel）在接受德国媒体采访时表示，土耳其政府当时承诺检查该国边境，制止人贩子从土耳其向希腊偷渡难民。"到目前为止，我们没有看到这个协定产生任何效果。"这位德国副总理表态称，只有安卡拉信守承诺，才会"一物换一物"地得到欧盟所承诺支付的30亿欧元援助款项。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18999341/18885601" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18885601_401,00.jpg" alt="Türkei Küstenwache fängt Flüchtlinge ab" title="土耳其海岸保卫队拦截难民"></a>
+<p>土耳其海岸保卫队拦截难民</p>
+</div> <p>
+尤其是对于来自叙利亚、想要前往欧盟的难民来说，土耳其是最重要的中转国。土耳其和欧盟达成的行动纲领目的在于显著的降低前往欧盟难民的数量。但安卡拉减少难民流量的举措效果实在有限。</p>
+<p>
+<b>安卡拉要更多的钱</b></p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%9D%A2%E5%AF%B9%E9%9A%BE%E6%B0%91%E4%B8%8D%E6%96%AD%E6%B6%8C%E5%85%A5-%E5%BE%B7%E5%9B%BD%E5%BB%B6%E9%95%BF%E8%BE%B9%E6%A3%80/a-18996094" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">面对难民不断涌入 德国延长边检</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>伴随着大量难民不断涌入，德国内政部长德迈齐埃决定维持去年9月开始的边检，并称目前无法预见何时才会停止这一举措。
+(21.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%92%8C%E5%9C%9F%E8%80%B3%E5%85%B6%E5%90%AF%E5%8A%A8%E6%94%BF%E5%BA%9C%E9%97%B4%E5%8D%8F%E5%95%86%E6%9C%BA%E5%88%B6/a-18982883" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国和土耳其启动政府间协商机制</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>政府间协商是备受德国政府青睐的外交工具。如今，和德国设立政府间协商机制的国家又多了一个—土耳其。两国政府高层将共同商讨一系列棘手问题。 (15.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E9%87%87%E5%8F%96%E6%8A%A5%E5%A4%8D%E6%89%93%E5%87%BBis%E7%9B%AE%E6%A0%87/a-18981298" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其采取报复打击IS目标</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>伊斯坦布尔发生恐怖袭击后，土耳其政府以军事打击作为回应。土耳其军队对叙利亚和伊拉克的"伊斯兰国"据点发动攻势，据称打死了200名"圣战"分子。
+(14.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BC%8A%E6%96%AF%E5%9D%A6%E5%B8%83%E5%B0%94%E6%81%90%E8%A2%AD-%E8%87%B3%E5%B0%918%E5%90%8D%E5%BE%B7%E5%9B%BD%E4%BA%BA%E4%B8%A7%E5%91%BD/a-18974407" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伊斯坦布尔恐袭 至少8名德国人丧命</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周二发生在伊斯坦布尔的恐怖袭击造成至少10人死亡，据悉有8人是德国游客。土耳其政府认为这场袭击是由“伊斯兰国”成员所发起。德国总理默克尔表示，恐怖分子是所有自由人的敌人，德国将与国际伙伴共同坚决对抗恐怖主义。 (12.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>土耳其总理达武特奥卢在出访德国前接受德新社采访时反驳了上述说法。谈到难民潮时，这位伊斯兰保守派政治家指出："我们没有输出危机，这个危机被输出至土耳其。如今，它已经演变为欧盟危机。我们土耳其已经接纳了250万名来自叙利亚的难民，还有30万名来自伊拉克的难民。"他表示，土耳其已为难民支付了大约90亿欧元的费用。"没人能指望着让土耳其自己来承担这一切。"</p>
+<p>
+由此，达武特奥卢也清楚地指出欧盟承诺支付的30亿欧元远远不够。他向德新社表示："我们不是要从欧盟那儿讨钱。但如果真的有共同分担的意愿，那我们就必须坐下来好好商议一下危机的细节。30亿欧元只能表达共同分担的政治意愿。"</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HiUV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“电视刑柱”与中国的算盘</a>
 </h2>
 <p>
@@ -370,7 +447,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HiBW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德美对欧盟公民在华拘捕处境表示忧虑</a>
 </h2>
@@ -422,7 +499,7 @@ rechts
 <i style='color: rgb(62, 62, 62); line-height: 25px; font-family: "MS Song", "MS Hei"; font-size: 17px;'>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hi5e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北约酝酿打击“伊斯兰国”行动</a>
 </h2>
@@ -461,7 +538,7 @@ rechts
 <i style='color: rgb(62, 62, 62); line-height: 25px; font-family: "MS Song", "MS Hei"; font-size: 17px;'>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hi5a?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">央视播军演 警告台独 还是被过度解读？</a>
 </h2>
@@ -487,7 +564,7 @@ rechts
 <i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hi1M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">李源潮力挺中国经济 表态将继续干预股市</a>
 </h2>
@@ -811,66 +888,6 @@ rechts
 据《世界报》援引IOM这份尚未公布的评估称，今年的分配情况将会类似。另外，欧洲内部的难民分配状况几乎没有改善。这份报导写道，欧委会在去年9月建议，对从叙利亚、厄立特里亚、伊拉克来到欧洲的16万难民，在全部欧盟成员国根据一个自愿达成的配额进行分配；然而迄今为止，只有272人真正被分配。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HhgP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">波恩海姆游泳禁令之后的思考</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"我每周都去波恩海姆游一次泳，从来没有受到过性骚扰。"这位一头披肩金发的年轻姑娘一边摇头一边说道。然而现在当她走在波恩海姆的大街上，迎面碰到陌生男人时总会有一种怪怪的感觉。她说："我不觉得害怕，但那些故事总会萦绕在脑海里。"</p>
-<p>
-周一早上的波恩海姆中心大街显得有些冷清，过往的行人穿的严严实实，双手抄在口袋里。一位中年妇女说："你总得转身看看，我感觉自己总是被人盯着。"现在只有在丈夫的陪伴下她才会走出家门。旁边的丈夫一边点头附和，一边嘟囔着"太糟糕了，很多男人四处游荡"之类的话语。</p>
-<p>
-小城波恩海姆落在莱茵河畔，位于科隆和波恩之间，上周因"游泳禁令"而掀起了轩然大波。该市负责社会事务的部门宣布对所有移民实施游泳禁令，不允许他们进入当地的游泳场馆，原因是一些女性感觉自己受到了"带有移民背景的男人"的性骚扰。这一针对所有难民的禁令一出，立刻在国际媒体上引起强烈反响，招致广泛批评。批评者认为这是赤裸裸的歧视、排外和种族主义行为。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18995833/18994669" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18994669_404,00.jpg" alt=" Erstaufnahmeeinrichtung für Flüchtlinge in Bornheim" title="波恩海姆体育馆里的难民临时安置所"></a>
-<p>波恩海姆体育馆里的难民临时安置所</p>
-</div> 
-<p>
-<b>舆论使得剧情发生反转？</b></p>
-<p>
-波恩海姆社会事务部门的解释是，新年之夜发生在科隆和其它德国城市的大规模性骚事件让人们对难民话题变得更加敏感，对难民有了新的认识。一部分难民的所在国有着完全不同的行为规范和价值观，尤其是在针对女性的问题上。进入游泳馆看到的是只穿着泳衣的人，对一些人来说，这种文化的转换并不是那么容易。</p>
-<p>
-很多被安置在波恩海姆的难民对这一禁令表示震惊，虽然该市同时对相关禁令作了说明，只是一个有时限的临时措施，不过人们不曾预料短期内会取消禁令。是什么促使他们改变了初衷目前尚不得而知，不过有一点是肯定的：游泳禁令现在已经取消了。而当地的民众对此又有什么反应呢？</p>
-<p>
-孩子们从约翰瓦尔拉夫学校（Johann-Wallraf-Schule）的教学楼涌出来，两位妈妈正在等自己的女儿。她们承认有些担心害怕，说如果有人表达自己的意见，马上就会被扣上种族歧视的帽子。让她气愤的是，到底发生了什么？涉嫌性骚扰行为有多么严重？真的是难民干的吗？对此市政当局都没有及时发布相关的信息，这些疑问也使得波恩海姆谣言四起，加深了人们的成见和不安全感。这位妈妈说："作为女人会变得警觉不再单独出行，起初骚扰是发生在科隆，现在却发现就在自己身边。"一位老先生则表示，性骚扰一直存在，在难民到来之前就有这样的问题。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18995833/18994665" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18994665_404,00.jpg" alt=" Erstaufnahmeeinrichtung für Flüchtlinge in Bornheim" title="来自阿富汗的难民卡里木·艾哈迈迪"></a>
-<p>来自阿富汗的难民卡里木·艾哈迈迪</p>
-</div> 
-<p>
-<strong>继续为难民提供帮助</strong></p>
-<p>
-波恩海姆的难民救助者对此更是不以为然，志愿者伊莎贝乐·吕茨说："新来的客人们热情友好，都可以成为有些德国人的榜样。"她主要负责协调当地的难民志愿者工作，当她来到学校体育馆时，很多人面带微笑地和她打招呼。她的信条就是：志愿者会用友情和热心解决问题。每天她都会来到体育与政府工作人员以及其他志愿者会面，一起帮助难民。吕茨表示，波恩海姆愿意帮助难民的人很多，她的名单表格上已经填满了志愿者，估计每个安顿在波恩海姆的难民身后都站着一个帮助他的人，而吕茨的任务就是协调好他们的关系。</p>
-<p>
-栅栏将体育馆分隔成若干单独的生活区，入口处挂着五颜六色的装饰。吕茨说："每当我拉开门帘说你好的时候，立刻就会有人邀请我喝咖啡吃坚果，他们如此热情，都有点让人不好意思。"下一个门帘后面住着卡里木·艾哈迈迪一家五口，来自阿富汗。在接受德国之声记者采访前，他还迅速地把住的地方收拾了一下。他们仅有的几件东西整整齐齐地挂在墙上：一个提包、两个装满衣服的塑料袋。在八平米的空间里支着一张上下床，上面放着睡袋，下面一层用被子遮着，作为需要之时的隐秘场所。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18995833/18994672" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18994672_404,00.jpg" alt=" Erstaufnahmeeinrichtung für Flüchtlinge in Bornheim" title="难民救助工作志愿者伊莎贝乐·吕茨"></a>
-<p>难民救助工作志愿者伊莎贝乐·吕茨</p>
-</div> 
-<p>
-<b>抛开冷漠敞开心扉</b> <b>热情对待我们的客人</b></p>
-<p>
-在德国逗留期间，卡里木已经参加过三次球赛，罗森海姆、慕尼黑和多特蒙德的绿茵场上都留下了他的身影，现在在波恩海姆球队踢球。他说从进入德国的那一刻起他和全家人就受到很好的对待，对波恩海姆以及科隆的性骚扰事件表示无法理解，他说："那些来到这里的人是因为他们需要帮助，他们应该心存感激，尤其不能去做违法的事情。（之前发生的那些事件）真的让我感到震惊。"同时，他也希望那种迄今祥和的气氛以及相互之间的热情能够继续保持下去。很多人不计个人报酬地过来帮助难民的义举，深深地打动了卡里木。</p>
-<p>
-伊莎贝乐·吕茨把大量时间用在难民工作上，很多人对融入德国社会非常积极，但是苦于不懂德语，而与外界唯一接触到的就是与外国人管理局、工作介绍中心以及社会福利部门和安全人员。当然，这种接触和交流也是相互的，吕茨说："我们也得与我们的居民进行很多谈话，告诉他们难民需要和德国人接触，否则他们会认为我们排外。"她认为有关游泳池的讨论加剧了人们的不安全感，然而必须要对这一话题进行讨论，并且参与者也不应该担心自己的言论会被贴上"歧视"的标签。她说："如果一个人对我们的难民申请者和我们的朋友进行无中生有地抹黑，会让我很受伤。"总之，游泳禁令给人们带来了全方位的思考。</p>
-<p>
-<b><i>使用我们的</i></b><b><i>App</i></b><b><i>，阅读文章更方便！给</i></b><b><i>yingyong@dingyue.info</i></b><b> </b><b><i>发送一封空白电子邮件就能得到软件和相关信息！</i></b></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
