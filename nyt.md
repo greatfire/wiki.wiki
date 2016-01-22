@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160122/c22confessions/" target="nyt-mirror">活动家、记者和社会名人的中国式招供</a>
+</h2>
+<p>2013年以来，中国官方电视台接二连三地播出了涉案人员招供的内容。这些案件大多含有政治因素，这种控制舆论的战略让很多人想起毛泽东时代公开的自我批评会议。                China Central Television, via Associated Press                瑞典人彼得·达林，一个人权组织的创始人。图像截自中国中央电视台本周二晚播放的视频。                自2013年以来，中国官方电视台接二连三地播出了涉案人员与重罪嫌疑人招供的内容，他们涉及的都是一些具有政治因素的案件。播出时间往往是在他们出庭受审之前。这些供述突显了一种中国当局...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160122/c22demwomen/" target="nyt-mirror">克林顿陈年性丑闻殃及希拉里选情</a>
 </h2>
 <p>希拉里是强力女权领袖，还是投机分子？最近几周，关于90年代性丑闻的讨论卷土重来，希拉里在其中扮演的角色引发争论，为其以鼓舞女性选民为基础的竞选活动蒙上阴影。                Travis Dove for The New York Times                希拉里·克林顿周一在南卡罗来纳州哥伦比亚演讲。随着有关比尔·克林顿过去丑闻的讨论增加，她的竞选团队在尽力巩固女性选民的支持。                                    Brian Frank/Reuters                    莉娜·杜汉姆一直在为希拉里·克林顿助选...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160121/c21db-cauliflower/" target="nyt-mirror">油价走低加元贬值，加拿大人吃不起花菜了</a>
 </h2>
 <p>随着大宗商品及石油价格下跌，加元贬值，加拿大进口商品的价格显得格外夸张，许多新鲜蔬菜价格翻了数倍，成了“奢侈品”。不过，旅游业和服务业也从货币贬值中获益。                Dave Chan for The New York Times                渥太华食品杂货店McKeen Metro Glebe老板吉姆·麦基恩表示，他以前经历过高价。但他表示，这次是“一场完美风暴”。                                    Dave Chan for The New York Times                    加拿大渥太华一家...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160119/t19bookawards/" target="nyt-mirror">全美书评人协会奖年度图书提名</a>
-</h2>
-<p>全美书评人协会奖公布了提名名单，已获得国家图书奖的塔-奈希西·科茨或将把最佳评论书籍奖也收入囊中。该奖评审团由评论家和书评编辑组成，结果将于3月17日公布。                Gabriella Demczuk for The New York Times                2015年的塔-奈希西·科茨(Ta-Nehisi Coates)。                已凭借《在我和世界之间》(Between the World and Me)获得国家图书奖(National Book Award)的塔-奈希西·科茨(Ta-Nehisi Coates)，现在有可能把全...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
