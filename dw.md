@@ -50,7 +50,7 @@
 <i>[摘编自其它媒体，不代表德国之声观点]</i></p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HiPT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞典对难民犯罪记录秘而不宣</a>
 </h2>
@@ -87,7 +87,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HiNY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">多国"力挺"拉加德竞选连任IMF总裁</a>
 </h2>
