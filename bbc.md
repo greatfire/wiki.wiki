@@ -27,7 +27,7 @@
 </h2>
 <p>卡梅伦说，这起谋杀案件“绝对是骇人听闻的”，并且说这一调查“确认了我们一直相信的（事实）”；但俄国说，这是“荒诞派戏剧”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_tunisia_unemployment_protest" target="bbc-mirror">抗议青年失业率高企 突尼斯爆发冲突</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>无国界记者组织表示，欧盟应该对中国国家媒体实行制裁。该组织还谴责中国官媒播出被拘禁者“被强迫忏悔”的画面。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_xi_jinping_egypt" target="bbc-mirror">面对中东乱局 习近平访埃及签巨额经贸协议</a>
 </h2>
