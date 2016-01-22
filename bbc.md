@@ -75,7 +75,7 @@
 </h2>
 <p>桑切斯否认她与“小矮子”有过这次会面，并指责政府将这次抓捕行动变成一场“媒体秀”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_vid_china_econ_consumers" target="bbc-mirror">视频：经济放缓将令中国消费减少吗？</a>
 </h2>
