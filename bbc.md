@@ -21,7 +21,7 @@
 </h2>
 <p>78岁的本扬当选在专家的预料之中。分析认为，这表明老挝共产党会继续控制权力，与此同时执行促进经济增长的政策。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160122_vid_us_storm" target="bbc-mirror">美国暴风雪来临 民众购物储备</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>一份最新报告称，习近平上台展开反腐运动以来，落马贪官贪污挪用公款达63亿元人民币，约合10亿美元。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_xi_jinping_iran" target="bbc-mirror">习近平即将访问伊朗 旨在加强双边关系</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>中国35家餐馆被发现非法使用罂粟鸦片提取物作食品调料。这些餐馆遍布全国各地，包括上海的饺子馆、重庆的面馆等。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_china_internet" target="bbc-mirror">中国网民接近七亿 网络改变生活服务</a>
 </h2>

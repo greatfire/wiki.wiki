@@ -77,7 +77,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 10分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hiaz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民危机：默克尔有求于土耳其</a>
 </h2>
@@ -254,7 +254,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HiKq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国大学生在朝鲜被拘捕</a>
 </h2>
