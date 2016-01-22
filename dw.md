@@ -17,6 +17,41 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HiUV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“电视刑柱”与中国的算盘</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"在党和国家一把手习近平执政下，'电视刑柱'的做法得到推广：被捕的律师、维权人士和异议人士都作为懊悔的罪人，在尚未进入诉讼程序前先上了宣传喉舌央视"，《南德意志报》1月21日一篇名为"中国的电视刑柱"的文章在开头这样写道。</p>
+<p>
+这里指的是本周二上央视认罪的彼得·达林（Peter Dahlin）。这位在2009年建立了非政府组织（NGO）"中国维权紧急援助组"的瑞典人在央视节目中承认，"伤害了中国人的感情"、"触犯了法律"。</p>
+<p>
+"针对这名瑞典人及其NGO的该做法，恰逢中国政府在两方面同时加强打压之时。一方面是去年夏天以来对有声望的维权律师的讨伐，这些律师在一夜之间被列为了国家敌人……。另一方面，国家安全机器也瞄准了公民社会。目前，中国当局正在制定一部法律（《境外非政府组织管理法》），其中要求外方资助或者经营的组织未来必须受到安全部门管控，以保证中国的'国家安全'。"</p>
+<p>
+文章随后表示：显然，（中国的）新政策带有明显"普京的俄罗斯教父"特征。"与此同时，中共的政治宣传中排外的语气加强，越来越频繁地呼吁民众，要小心试图破坏中国发展的'西方敌对势力'。"</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18998939/18938201" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18938201_404,00.jpg" alt="Walid al-Moallem Wang Yi Peking China" title="中国外长王毅与叙利亚外长"></a>
+<p>中国外长王毅与叙利亚外长</p>
+</div> <p>
+<b>中国为何积极斡旋叙利亚危机？ </b></p>
+<p>
+《新苏黎世报》1月22日的一篇客座评论在开头写道："在地理上，叙利亚距离中国很远。……中国不需要担心，那些因战火和恐怖主义而背景离乡的440多万叙利亚人会来到中国。尽管如此，中国近来通过与叙政府以及反对派代表对话，而积极扮演斡旋者角色。这背后是地缘政治利益，以及在外交红毯上被看作是有影响力的大国这一愿望。"</p>
+<p>
+文章表示，北京如此积极地为叙利亚和谈斡旋，这是"一件新鲜事"--早就坐在谈判桌上的中国，以往只是表示要尊重叙利亚主权，最多是空洞地呼吁要寻求和平解决。</p>
+<p>
+"然而，该地区的稳定是中国一个核心意愿：按照北京的战略，要很快用一个基础设施网络将中东、非洲和欧洲连接起来。……无休止的打斗和恐怖袭击可能给这个宏伟计划造成威胁。此外，中国领导层也担心，叙利亚和伊拉克的恐怖主义也可能危及中国。"</p>
+<p>
+"中国参与叙利亚危机还有另一个原因：这是一种外交领域的实验气球（测验风速的气球）。迄今，中国在国际争端的解决方面经验有限。……中国政府希望培养有危机经验的外交官。毕竟，习近平希望中国成为能影响国际争端解决的大国。"</p>
+<p>
+<i>[摘编自其它媒体，不代表德国之声观点]</i></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HiPT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞典对难民犯罪记录秘而不宣</a>
 </h2>
 <p>
@@ -80,7 +115,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HiKq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国大学生在朝鲜被拘捕</a>
 </h2>
@@ -335,7 +370,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HiBW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德美对欧盟公民在华拘捕处境表示忧虑</a>
 </h2>
@@ -835,83 +870,6 @@ rechts
 伊莎贝乐·吕茨把大量时间用在难民工作上，很多人对融入德国社会非常积极，但是苦于不懂德语，而与外界唯一接触到的就是与外国人管理局、工作介绍中心以及社会福利部门和安全人员。当然，这种接触和交流也是相互的，吕茨说："我们也得与我们的居民进行很多谈话，告诉他们难民需要和德国人接触，否则他们会认为我们排外。"她认为有关游泳池的讨论加剧了人们的不安全感，然而必须要对这一话题进行讨论，并且参与者也不应该担心自己的言论会被贴上"歧视"的标签。她说："如果一个人对我们的难民申请者和我们的朋友进行无中生有地抹黑，会让我很受伤。"总之，游泳禁令给人们带来了全方位的思考。</p>
 <p>
 <b><i>使用我们的</i></b><b><i>App</i></b><b><i>，阅读文章更方便！给</i></b><b><i>yingyong@dingyue.info</i></b><b> </b><b><i>发送一封空白电子邮件就能得到软件和相关信息！</i></b></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hhe2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大陆网民组团冲击台湾社交网站</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)蔡英文脸书页面上的简体字留言，许多内容都是在强调中共的立场。不少前去刷屏的大陆网民，用中英文贴出了中共中央前些年提出的"八荣八耻"，并着重突出其中的"以热爱祖国为荣、以危害祖国为耻"。还有人刻意将蔡英文称作候任"台湾省长"，并称"除非在上学时受到误导，否则大家都认为台湾绝对是中国的一部分"。</p>
-<p>
-在蔡英文脸书页面上，也有不少台湾网民发起"反击"，指责刷屏的大陆网民"素质低下"、"常遭洗脑"。大陆网民则反驳说，从小就受教育"台湾人民都是我们的同胞，要爱护他们、珍惜他们"，"……难道不接受台独，就是狭隘？"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18995686/18185040" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18185040_404,00.jpg" alt="Next Media Taiwan Hauptquartier " title="台湾《苹果日报》由于采取鲜明的反中立场，此次也遭到了大陆网民的冲击"></a>
-<p>台湾《苹果日报》由于采取鲜明的反中立场，此次也遭到了大陆网民的冲击</p>
-</div> <p>
-除了蔡英文，民进党其他政治人物以及机构的脸书页面也受到了一些冲击。</p>
-<p>
-民进党发言人阮昭雄则认为，中国网民此举是在行使言论自由权利；只要没有过激言论，都会得到尊重。蔡英文本人则在自己脸书上发帖："这个国家伟大的地方，就在于每一个人都有做自己的权利。"</p>
-<p>
-值得注意的是，由于当局的屏蔽措施，Facebook在大陆无法访问。大陆网民此次组团刷屏，都要采取各种"翻墙"措施。因此，也有不少台湾网民揶揄"祝贺"大陆网民成功翻墙。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%94%A1%E8%8B%B1%E6%96%87%E8%84%B8%E4%B9%A6%E5%86%8D%E8%A2%AB%E7%81%8C%E6%B0%B4-%E4%BA%A4%E9%94%8B%E9%AA%82%E6%88%98%E7%BB%A7%E7%BB%AD%E4%B8%8A%E6%BC%94/a-18853432" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">蔡英文脸书再被灌水 交锋骂战继续上演</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%94%A1%E8%8B%B1%E6%96%87%E8%84%B8%E4%B9%A6%E9%81%AD%E7%AE%80%E4%BD%93%E5%AD%97%E7%81%8C%E6%B0%B4%E5%BC%95%E5%8F%91%E7%BD%91%E5%8F%8B%E9%AA%82%E6%88%98/a-18842673" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">蔡英文脸书遭简体字灌水引发网友骂战</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%94%A1%E8%8B%B1%E6%96%87%E8%B5%A2%E5%BE%97%E5%A4%A7%E9%80%89/a-18984033" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">蔡英文赢得大选</h2>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<strong>卖萌搞笑 "圣战"最终走了娱乐路线</strong></p>
-<p>
-蔡英文的脸书页面去年11月已经遭到过大陆网民刷屏。而这次发生在台湾大选之后的行动，则主要是在几个热门的百度贴吧内发起的，"出征"的"主战场"是蔡英文、三立新闻、台湾苹果日报的社交媒体页面。参与此次行动的大陆网民，起初是用中、英、韩、日等多种语言张贴"八荣八耻 "等中共官方风格的宣传文字，而随着时间的推移，这场"出征"逐渐走向搞笑路线，大陆网民频频使用各类搞笑表情，台湾网民也不甘示弱。更有不少台湾网民与大陆网民"无心恋战"，开始发私信互相交换表情包。甚至有不少"热心台湾网民"指路，将大陆网民吸引到台湾的色情网站进行分流。</p>
-<p>
-在Facebook中也有不少大陆网民 "迷路"，进入了三立娱乐星闻的脸书页面。该页面编辑则极尽卖萌之能事，为大陆网民"指路"，告诉他们应该去三立政治新闻的页面，并表示"不用谢、记得按个赞再走啊"。这名娱乐编辑与大陆网民的搞笑互动，也引起了台海两岸的网民"围观"、"朝圣"。</p>	<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
-<p lang="zh" dir="ltr">５毛功課做不夠！
-
-５毛：人呢？
-三立娛樂星聞：在別棚
-
-５毛：怎麼没人？
-三立娛樂星聞：政治新聞在這邊喔❤️
-
-５毛：這裏是戰場嗎？
-三立娛樂星聞：不是
-
-圖 <a href="https://t.co/y7tZrHM9RV">https://t.co/y7tZrHM9RV</a> （台灣人親切又熱情ww <a href="https://t.co/G8JRNAsENb">pic.twitter.com/G8JRNAsENb</a></p>— Chou Hui-Chi (@SumiKeiKi) <a href="https://twitter.com/SumiKeiKi/status/689796698151845888">January 20, 2016</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-台湾《科技新报》网站的一篇文章，最后就总结道："全世界的网友大致上都是同一德性：嘴硬、心软、爱瞎扯，褪下国族意识大致不外乎就是那么一回事。"</p>
-<p>
-<b><i>使用我们的</i></b><b><i>App</i></b><b><i>，阅读文章更方便！给</i></b><b><i>yingyong@dingyue.info </i></b><b><i>发送一封空白电子邮件就能得到软件和相关信息！</i></b></p>
 
 </p>
 <p>
