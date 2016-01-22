@@ -39,7 +39,7 @@
 </h2>
 <p>由平民船工白手起家，开创长荣集团跨海跨领域盛世，而张荣发对于外交、艺文、两岸经贸等亦有许多贡献。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_taiwan_election_campaign_helpers" target="bbc-mirror">台湾选举后记：候选人背后的那些帮手</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>瑞典维权工作者达林(Peter Dahlin)和瑞典籍的书商桂民海（中国官媒称桂敏海）的悔过视频分别于中国中央电视台播出，美国国务院表示关注同类事件。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_us_east_coast_snow_storm" target="bbc-mirror">美国东部沿海地区将遭遇超强暴风雪</a>
 </h2>
