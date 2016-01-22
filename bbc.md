@@ -57,7 +57,7 @@
 </h2>
 <p>《经济学人》本周刊登文章说，蔡英文当选下届台湾总体“不是要试图制造大轰动”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_corruption_1bn" target="bbc-mirror">中国反腐：贪官贪污挪用公款“63亿”</a>
 </h2>
