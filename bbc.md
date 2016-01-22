@@ -45,7 +45,7 @@
 </h2>
 <p>关于欧盟，卡梅伦到底想要什么？BBC中文网记者各用一句话来为您梳理。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_cameron_eu_davos" target="bbc-mirror">卡梅伦呼吁商界领袖支持其欧盟改革建议</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>无国界记者组织表示，欧盟应该对中国国家媒体实行制裁。该组织还谴责中国官媒播出被拘禁者“被强迫忏悔”的画面。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_xi_jinping_egypt" target="bbc-mirror">面对中东乱局 习近平访埃及签巨额经贸协议</a>
 </h2>
