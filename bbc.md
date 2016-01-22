@@ -69,7 +69,7 @@
 </h2>
 <p>李源潮在瑞士小镇达沃斯表示，中国的股票市场“尚未成熟”，中国政府会加强监管，来避免市场更大的波动。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_china_djibouti_deals" target="bbc-mirror">中国和东非国家吉布提签署数项合作协议</a>
 </h2>
