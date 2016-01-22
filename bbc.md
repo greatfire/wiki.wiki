@@ -105,7 +105,7 @@
 </h2>
 <p>中国35家餐馆被发现非法使用罂粟鸦片提取物作食品调料。这些餐馆遍布全国各地，包括上海的饺子馆、重庆的面馆等。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_china_internet" target="bbc-mirror">中国网民接近七亿 网络改变生活服务</a>
 </h2>
