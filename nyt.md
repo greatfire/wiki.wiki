@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160122/c22china/" target="nyt-mirror">“电视认罪”折射中共政治文化</a>
+</h2>
+<p>不断有触怒当局的中外人士在被羁押期间上电视自证其罪。观察人士认为，这种认罪让人无法判断当事人是否发自真心，体现了党和国家的权威，令人心生恐惧。                China Central Television, via Associated Press                瑞典人彼得·达林，一个人权组织的创始人。图像截自中国中央电视台本周二晚播放的视频。                                    China Central Television, via Agence France-Presse — Getty Images         ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160122/c22update-zikatravel/" target="nyt-mirror">兹卡病毒传播范围扩大，速度加快</a>
 </h2>
 <p>截至去年底，全球已在亚、非、美洲和太平洋岛屿45个国家发现兹卡病毒传播的证据。该病毒对孕妇和胎儿非常危险，美国已经发出前往南美多国的旅行警告。                Andre Penner/Associated Press                在圣保罗，卫生工作者向士兵展示蚊子的幼虫，她在清洁工作中找到了这只幼虫。                目前关于兹卡病毒的旅行警告，尤其是对孕妇的警告，受到了新闻媒体的广泛报道。但这种病毒早在半个世纪之前就已被发现，你可能已经去过兹卡流行的地方了。截至2015年12月，亚特兰大的美国疾病控制与预防中心（Centers for Dise...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20160121/cc21textbook/" target="nyt-mirror">如何把中国历史教科书翻译成英文</a>
 </h2>
 <p>当一群中外学生尝试翻译中国历史课本时，他们发现，语言并非最大屏障，学校阶段被灌输的历史“事实”，以及基于这些“事实”而形成的身份认同，才是交流的严重障碍。                Courtesy of Donny Li                去年10月，斯坦福中美学生论坛上，38位来自全球的本科和研究生参会代表在一起交流。                                    Courtesy of Donny Li                    论坛的一项作业是将中国的历史课本片段翻译成英文，代表们起初有些疑惑。                    ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160121/c21vietnam/" target="nyt-mirror">越南抗议中国石油钻井平台进入争议海域</a>
-</h2>
-<p>月初中国飞机降落在争议岛屿就曾导致双方关系紧张。此次领海争端正值越共换届敏感时期，分析称越方将有所克制。2014年越南曾爆发大规模反华暴乱。                Pool photo by Luong Thai Linh                越共书记阮富仲（前）、国家主席张晋创（右）、总理阮晋勇（阮富仲身后）。周三，越共在河内召开代表大会。                                    Jin Liangkuai/Xinhua, via Associated Press                    2012年，南中国海的“海洋石油981号”...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
