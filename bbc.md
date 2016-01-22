@@ -81,7 +81,7 @@
 </h2>
 <p>瓦尔斯在瑞士达沃斯论坛期间接受BBC采访说，移民危机正严重威胁欧盟。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_china_restaurants_poppy" target="bbc-mirror">中国多家餐馆非法使用罂粟粉被罚或被查</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>由平民船工白手起家，开创长荣集团跨海跨领域盛世，而张荣发对于外交、艺文、两岸经贸等亦有许多贡献。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_taiwan_election_campaign_helpers" target="bbc-mirror">台湾选举后记：候选人背后的那些帮手</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>朝鲜声称一名美国学生作出对朝鲜政府的“敌对行为”，将其拘捕，但尚未透露更多细节。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
