@@ -77,7 +77,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hiaz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民危机：默克尔有求于土耳其</a>
 </h2>
@@ -154,7 +154,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HiUV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“电视刑柱”与中国的算盘</a>
 </h2>
@@ -189,7 +189,7 @@ rechts
 <i>[摘编自其它媒体，不代表德国之声观点]</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HiPT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞典对难民犯罪记录秘而不宣</a>
 </h2>
@@ -226,7 +226,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HiNY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">多国"力挺"拉加德竞选连任IMF总裁</a>
 </h2>
