@@ -38,7 +38,7 @@
 </h2>
 <p>全球金融市场受到中国经济走低和石油价格下跌的影响。周四，恐慌情绪继续影响亚洲，各股普遍下跌。上证综指跌3.2%，深圳股市跌4%。但欧洲股市小幅回升。                Toshifumi Kitamura/Agence France-Presse — Getty Images                周四，一名行人观看东京证券交易所的收盘状况。当日股市下跌约2.4%。                香港——在恐慌情绪的影响下，亚洲股市周四普遍下跌，而这种恐慌已经在前一天导致了日本和欧美股市的下挫。今年的股市波动性较大，投资者对中国经济增长放缓和油价下跌感到焦虑。在这些担忧的推...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160122/c22demwomen/" target="nyt-mirror">克林顿陈年性丑闻殃及希拉里选情</a>
 </h2>
@@ -128,7 +128,7 @@
 </h2>
 <p>随着大宗商品及石油价格下跌，加元贬值，加拿大进口商品的价格显得格外夸张，许多新鲜蔬菜价格翻了数倍，成了“奢侈品”。不过，旅游业和服务业也从货币贬值中获益。                Dave Chan for The New York Times                渥太华食品杂货店McKeen Metro Glebe老板吉姆·麦基恩表示，他以前经历过高价。但他表示，这次是“一场完美风暴”。                                    Dave Chan for The New York Times                    加拿大渥太华一家...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20150724/c24planet/" target="nyt-mirror">NASA宣布发现与地球相似的新行星</a>
 </h2>
