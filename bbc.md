@@ -33,7 +33,7 @@
 </h2>
 <p>中国35家餐馆被发现非法使用罂粟鸦片提取物作食品调料。这些餐馆遍布全国各地，包括上海的饺子馆、重庆的面馆等。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_china_internet" target="bbc-mirror">中国网民接近七亿 网络改变生活服务</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>约有70%的中国买家在收购房产时支付的是现金，国际监督机构则批评澳大利亚房地产以及珠宝买卖的监管制度。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_antibiotics_davos" target="bbc-mirror">国际制药公司呼吁政府合作应对抗药病菌</a>
 </h2>
