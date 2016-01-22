@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_taiwan_election_campaign_helpers" target="bbc-mirror">台湾选举后记：候选人背后的那些帮手</a>
+</h2>
+<p>2016台湾总统与立法院选举结束，当候选人不论落选或者当选，他们的后面都有一批协助他们竞选的人。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_n-korea_arrests_usa_student" target="bbc-mirror">朝鲜因“敌对行为”拘捕一名美国学生</a>
 </h2>
 <p>朝鲜声称一名美国学生作出对朝鲜政府的“敌对行为”，将其拘捕，但尚未透露更多细节。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>约有70%的中国买家在收购房产时支付的是现金，国际监督机构则批评澳大利亚房地产以及珠宝买卖的监管制度。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_antibiotics_davos" target="bbc-mirror">国际制药公司呼吁政府合作应对抗药病菌</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_googlehangout_second_child_policy" target="bbc-mirror">视频讨论预告：“国策”新挑战——中国二孩政策的未来走向</a>
-</h2>
-<p>2015年底，中国政府宣布全面放开二孩生育，以“独生子女”政策为代表的计划生育国策出现重大改变。但这一改革面临诸多细节挑战。BBC中文网记者江川找来三位嘉宾讨论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_googlehangout_second_child_policy" target="bbc-mirror">视频讨论：“国策”新挑战——中国二孩政策的未来走向</a>
 </h2>
 <p>2015年底，中国政府宣布全面放开二孩生育，以“独生子女”政策为代表的计划生育国策出现重大改变。但这一改革面临诸多细节挑战。BBC中文网记者江川找来三位嘉宾讨论。</p>
 <p>
