@@ -90,7 +90,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HiIi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德两州收缴难民财物"充公"</a>
 </h2>
@@ -169,7 +169,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HiCU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲还有救吗？</a>
 </h2>
