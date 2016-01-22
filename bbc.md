@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_sweden_embassy_china" target="bbc-mirror">瑞典驻华使馆对瑞典公民被拘表示关注</a>
+</h2>
+<p>在北京的瑞典大使馆对瑞典公民桂民海和达林在中国被拘禁的事情表示关注。此前，两人在中国媒体上均表示悔过。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_laos_party_congress" target="bbc-mirror">老挝共产党代表大会产生新领导人</a>
 </h2>
 <p>78岁的本扬当选在专家的预料之中。分析认为，这表明老挝共产党会继续控制权力，与此同时执行促进经济增长的政策。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>来自英国政治、经济、文化界的150多位嘉宾出席了当天的典礼仪式，并对协会未来发展给出了自己的建议。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160122_vid_haka_video" target="bbc-mirror">视频：新西兰婚礼哈卡舞令新人落泪</a>
 </h2>
@@ -117,7 +123,7 @@
 </h2>
 <p>汤加是世界第一胖。40%的人患糖尿病，人均寿命越来越短。除了以胖为美的传统观念作祟，廉价的低质羊排也是一大罪魁。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_taiwan_zhang_rongfa_life" target="bbc-mirror">台湾船王张荣发　海洋之子建企业帝国</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>2016台湾总统与立法院选举结束，当候选人不论落选或者当选，他们的后面都有一批协助他们竞选的人。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_n-korea_arrests_usa_student" target="bbc-mirror">朝鲜因“敌对行为”拘捕一名美国学生</a>
-</h2>
-<p>朝鲜声称一名美国学生作出对朝鲜政府的“敌对行为”，将其拘捕，但尚未透露更多细节。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
