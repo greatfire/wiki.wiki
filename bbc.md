@@ -81,7 +81,7 @@
 </h2>
 <p>据信，双方除了加强经济纽带外，还将讨论区域以及国际事务等方面的重大议题。中国希望能够说服伊朗加入上海合作组织。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160122_chinese_english_enguage_essociation" target="bbc-mirror">建沟通桥梁 英中语言家协会在伦敦成立</a>
 </h2>
@@ -111,13 +111,13 @@
 </h2>
 <p>中国官方统计显示，截至2015年，中国网民人数接近7亿人，高居世界首位，超过美国网民人数一倍。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160122_vid_arnie_wrongway" target="bbc-mirror">视频：“魔鬼终结者”爱丁堡逆行骑车</a>
 </h2>
 <p>扮演过“魔鬼终结者”的大牌明星周四（1月21日）早上在爱丁堡潇洒骑车，然而镜头显示他却是在逆道行使。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_nkorea_us_student" target="bbc-mirror">朝鲜拘一美国学生 称其进行“敌对活动”</a>
 </h2>
