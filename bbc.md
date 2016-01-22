@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160122_chinese_english_enguage_essociation" target="bbc-mirror">建沟通桥梁 英中语言家协会在伦敦成立</a>
+</h2>
+<p>来自英国政治、经济、文化界的150多位嘉宾出席了当天的典礼仪式，并对协会未来发展给出了自己的建议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160122_vid_haka_video" target="bbc-mirror">视频：新西兰婚礼哈卡舞令新人落泪</a>
 </h2>
 <p>新西兰的一个婚礼上，新人的朋友和家人表演了毛利人的哈卡舞在社交媒体上被广泛转发，点击数量达数百万。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>汤加是世界第一胖。40%的人患糖尿病，人均寿命越来越短。除了以胖为美的传统观念作祟，廉价的低质羊排也是一大罪魁。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_taiwan_zhang_rongfa_life" target="bbc-mirror">台湾船王张荣发　海洋之子建企业帝国</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_cameron_eu_davos" target="bbc-mirror">卡梅伦呼吁商界领袖支持其欧盟改革建议</a>
 </h2>
 <p>英国首相卡梅伦说，他希望能够在下个月的欧盟高峰会议上就自己提出的改革要求达成协议，从而为今年晚些时候计划在英国举行的全民公决做好准备。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_davos_li_yuanchao_stock" target="bbc-mirror">中国副主席李源潮说政府将继续监管股市</a>
-</h2>
-<p>李源潮在瑞士小镇达沃斯表示，中国的股票市场“尚未成熟”，中国政府会加强监管，来避免市场更大的波动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
