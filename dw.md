@@ -52,7 +52,7 @@
 
 </p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HiNY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">多国"力挺"拉加德竞选连任IMF总裁</a>
 </h2>
@@ -80,7 +80,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HiKq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国大学生在朝鲜被拘捕</a>
 </h2>
