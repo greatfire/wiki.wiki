@@ -27,7 +27,7 @@
 </h2>
 <p>一个世纪前，肺结核、肺炎、流感是最大的健康杀手。今天，最要命的是心肌梗塞、癌症和痴呆。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160122_fooc_mutton_flaps" target="bbc-mirror">记者来鸿：“新西兰羊排”置人于死地？</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>2016台湾总统与立法院选举结束，当候选人不论落选或者当选，他们的后面都有一批协助他们竞选的人。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_n-korea_arrests_usa_student" target="bbc-mirror">朝鲜因“敌对行为”拘捕一名美国学生</a>
 </h2>

@@ -38,7 +38,13 @@
 </h2>
 <p>全球金融市场受到中国经济走低和石油价格下跌的影响。周四，恐慌情绪继续影响亚洲，各股普遍下跌。上证综指跌3.2%，深圳股市跌4%。但欧洲股市小幅回升。                Toshifumi Kitamura/Agence France-Presse — Getty Images                周四，一名行人观看东京证券交易所的收盘状况。当日股市下跌约2.4%。                香港——在恐慌情绪的影响下，亚洲股市周四普遍下跌，而这种恐慌已经在前一天导致了日本和欧美股市的下挫。今年的股市波动性较大，投资者对中国经济增长放缓和油价下跌感到焦虑。在这些担忧的推...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160122/t22state/" target="nyt-mirror">科技行业五大巨头：生生不息，繁荣昌盛</a>
+</h2>
+<p>在目前的科技行业，亚马逊、苹果、脸书、谷歌和微软是无可争辩的统治者。它们通过并购、投资等方式扩大规模，控制着科技领域的方方面，霸主地位在可预见的未来无可撼动。                Pablo Blazquez Dominguez/Getty Images                位于马德里的亚马逊物流中心。五大科技巨头公司在竞争的保护中越来越庞大，越来越稳固。                                     Stuart Goldenberg                                        硅谷的人喜欢玩一个小小的室内游戏。...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160122/c22litvinenko/" target="nyt-mirror">英国调查称普京“可能批准”毒杀前克格勃特工</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160121/t21tirana/" target="nyt-mirror">地拉那：走出共产主义的城市变形记</a>
 </h2>
 <p>游走在阿尔巴尼亚首都地拉那，总能感受到那段共产主义的独裁历史给这座城市打下的烙印。如今的地拉那，每天都在经历新的变化。人们带着刻板印象来到这里，都总会想要回来。                Elie Gardner for The New York Times                金字塔(Pyramid)，原本是一间用来纪念独裁者恩维尔·霍查的博物馆，后来改建成了会议中心。                                    Elie Gardner for The New York Times                    斯坎德培广场一带的政府大厦中，...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20160121/t21sat/" target="nyt-mirror">关于新版SAT考纲，你应该知道的一些事</a>
-</h2>
-<p>2016年3月开始实施的新SAT中，阅读的比重在大大加强，但不会再像以前那样深奥晦涩。即使是数学部分也需要更多的阅读。考试中纯方程式题目减少了，应用题增加了。                Roger Chouinard                                伴随着一波大胆的承诺，新版SAT即将面世。美国大学理事会(College Board)宣称，这一重新设计的入学测试将“不再神秘”。SAT将不再令人困惑猜疑，相反，它将与高中课程密切相关，从而更好地成为学生所学知识的真实反映。这个说法听起来不错，但实际情况是否如此？本着不打无准备之仗的精神，让我们来回顾一下，迄今为止...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>

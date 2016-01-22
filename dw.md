@@ -17,6 +17,82 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HiCU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲还有救吗？</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)法国总理瓦尔斯(Manuel Valls)在论坛上悲观地说："欧洲一体化可能很快要完结。这不是几十年或者几年后发生的事情，而是很快。"瓦尔斯认为，欧洲各国是否能找到应对恐怖主义的共同道路，这是问题的关键；而难民问题也只有在各国共同行动时才能得以解决。法国总理还补充说，奥地利近日单方面宣布将关闭边境，这恰恰再次说明了欧洲各国的分歧。</p>
+<p>
+荷兰首相吕特(Mark Rutte)则说："时间紧迫，现在我们只有6至8周的时间来应对入境移民的问题。"他指出，2015年1月进入欧盟的难民数量为1600人，而今年1月至今，仅三个星期的时间就已经涌入了3.5万人。吕特说，随着春天的邻近，难民入境数量将急剧上升，欧洲届时将无法应对。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18997822/18995568" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18995568_404,00.jpg" alt="Schweiz Davos Weltwirtschaftsforum 2016 Wolfgang Schäuble" title="朔伊布勒：投资中东也是为了欧洲自己"></a>
+<p>朔伊布勒：投资中东也是为了欧洲自己</p>
+</div> <p>
+<b>德国财长：欧洲应投资帮助中东国家</b></p>
+<p>
+德国财政部长朔伊布勒(Wolfgang Schäuble)则建议大举增加投资规模，而投资地点则应该是难民的来源国。朔伊布勒解释说，这将有助于缓解欧盟外部边界所面临的压力，欧洲也不必变成一个密不透风的堡垒--希腊总理齐普拉斯(Alexis Tsipras)曾说，欧洲若变为堡垒，即为欧洲之耻辱。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%86%AC%E5%AD%A3%E8%BE%BE%E6%B2%83%E6%96%AF%E5%BC%80%E5%B9%95-%E9%AB%98%E5%85%8B%E5%91%BC%E5%90%81%E5%9B%A2%E7%BB%93%E5%BA%94%E5%AF%B9%E9%9A%BE%E6%B0%91%E9%97%AE%E9%A2%98/a-18994239" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">冬季达沃斯开幕 高克呼吁团结应对难民问题</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>2016年世界经济年会周三在瑞士达沃斯开幕。德国总统高克在开幕致词时表示，难民危机是欧洲史上最大的挑战。他呼吁欧洲团结，也提及了限制移民的必要性。 (20.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%9D%A2%E5%AF%B9%E9%9A%BE%E6%B0%91%E4%B8%8D%E6%96%AD%E6%B6%8C%E5%85%A5-%E5%BE%B7%E5%9B%BD%E5%BB%B6%E9%95%BF%E8%BE%B9%E6%A3%80/a-18996094" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">面对难民不断涌入 德国延长边检</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>伴随着大量难民不断涌入，德国内政部长德迈齐埃决定维持去年9月开始的边检，并称目前无法预见何时才会停止这一举措。
+(21.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A5%A5%E5%9C%B0%E5%88%A9%E5%88%B6%E5%AE%9A%E9%9A%BE%E6%B0%91%E4%B8%8A%E9%99%90/a-18993589" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥地利制定难民上限</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>奥地利制定了接收难民的上限，决定2016年只接收37500名申请庇护者。截至2019年年中，最多总共接收127500名难民。奥地利执政联盟就此作出了决定。
+(20.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+朔伊布勒承认，对中东国家大举投资需要很多钱，"其规模将比我们此前所料想的多得多；我们一直以为，中东以及非洲的问题不是我们的问题。但是现在却发现，这就是我们的问题，我们欧洲的问题。"</p>
+<p>
+德国财长同时也强调，对中东国家追加投资并不意味着背离近年来他所推崇的财政紧缩与改革政策。他说："我担心，整个欧洲都低估了全球快速变革所带来的巨大挑战。"</p>
+<p>
+<b>更多改革、更多竞争</b></p>
+<p>
+荷兰首相吕特也呼吁加大改革力度，从而让欧洲经济在全球保持竞争力。他说，欧洲经济的2/3尚未放开自由化；在数字经济、能源、服务业以及资本市场还有许多限制和壁垒。吕特认为，如果取消这些壁垒，欧洲市场真正实现一体化，欧洲经济总量还有望提高1.25万亿欧元--这相当于荷兰GDP的两倍。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18997822/18996225" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18996225_404,00.jpg" alt="Schweiz Weltwirtschaftsforum 2016 Davos David Cameron" title="卡梅伦：欧盟不改革，英国没准要退出"></a>
+<p>卡梅伦：欧盟不改革，英国没准要退出</p>
+</div> <p>
+同样大声疾呼欧盟改革的还有英国首相卡梅伦(David Cameron)。他指出："在科技以及生产效率方面，欧洲落后于美国。我们应该提升欧洲企业以及宏观经济体的竞争力，而不是限制其竞争力。"卡梅伦希望在2月举行的欧盟峰会上，各国能够就改革达成一致。他说：只有在达成一份令人满意的改革协议之前提下，他才能尽全力去说服英国公众(在全民公投中)支持英国留在欧盟内。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HiBW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德美对欧盟公民在华拘捕处境表示忧虑</a>
 </h2>
 <p>
@@ -874,46 +950,6 @@ rechts
 习近平出任中国国家主席的首次中东之行选择了访问沙特和伊朗两国，被外界评价为是在中东寻求平衡的外交之旅。</p>
 <p>
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a> 发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HhPt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：叛逆时光</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）本周西方媒体对中国经济所下的标题可能造成恐慌。"中国经济跌至25年来的最低点。"听起来就像一场伴随着硬着陆的大型危机。但只是乍看之下如此。因为经济增速下滑以及可能的改革，糟糕的程度大概就像儿童进入青春期。没错，这是段煎熬的时光，不过人们总要经历，而且通常情况会更好。</p>
-<p>
-中国转变为成熟工业社会的这段"青春期"，过程相对有条理：这个全球第二大经济体去年的经济增速只有6.9%。对中国的发展水平而言，这是个正常增长速度。中国的人均收入与美国相比还相差了约30年的距离。事实上，1984年是美国的经济增速最后一次超过7%。德国1955年的经济奇迹之年是以超过12%的经济增速收尾，但随之而来的却是小规模的萧条：1966年，德国的经济增长率只有0.2%，不过这个国家并没有因此陷入混乱。自战争结束后，德国目前已经安然度过五次经济衰退。</p>
-<p>
-<b>中国未现萧条</b></p>
-<p>
-中国如今距离萧条还相当遥远。西方国家对来自中国的各种坏消息的都紧张过头了。约莫是一年前，中国总理李克强前往达沃斯论坛，向西方宣布了中国的"新常态"。他所预言的几乎都如实发生：中国对全球经济增长的贡献率再次达到30%。若没有中国这个增长引擎，美国和欧洲如何立足呢？</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101356/c-18994809/18561289" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18561289_404,00.jpg" alt="Frank Sieren *PROVISORISCH*" title="本文作者泽林"></a>
-<p>本文作者泽林</p>
-</div>
-<p>中国经济的改造还在持续。去年服务业在经济表现中的占比首次超过50%。第三产业正缓缓超越工业，如同一个现代经济体应有的模样。这相当重要，因为这让全球出口冠军中国不再依赖出口业。中国经济增长的来源越多，对经济的稳定甚至是德国而言就越好。社会气氛的稳定使得消费价格只上升了1.4%，并未到达中国政府所担心的3%。</p>
-<p>
-在部分领域中，北京必须出手干预，以达到预定目标。例如对汽车工业实施减税；过去一年里，汽车业的销售数字出乎意料地创新低。去年9月的销量增长仅为2.5%，12月则达到18%，明显出现起色。</p>
-<p>
-<b>无法尽如人意</b></p>
-<p>
-中国总理李克强的预期目标当然并未全盘实现。例如，李克强希望零售业的销售增长能达到13%，但最终只有10%。而最严重的判断错误则发生在贸易额上：原本预期贸易额能增长6%，但却下滑了7%。令人惊讶的是，中国经济竟能承受这样的跌幅。</p>
-<p>
-尽管西方国家使用了各种戏剧化的标题，但亚洲股市却能理解中国并未陷入危机中，北京的努力也在一个艰难环境中获得回报。中国股市在周二公布经济数据后出现显著回温。上证综合指数上涨超过3%，香港恒生指数涨幅则为2%。日本股市也是相同情形。</p>
-<p>
-但德国《图片报》却依然质疑：中国是否马上要面临破产？此类骇人的情节分散了对合理讨论的注意力，应该被注意的问题诸如：中国政府如何能更好地行事，顺畅地进行经济改造，并降低全球经济风险？目前有许多值得讨论的要点，中国上至共产党高层也对此激烈争论。比起北京公布的数据究竟有多可信等毫无意义的问题，这些要点更为有趣。今年最重要的问题是：中国需要在哪些经济领域实施更多调控，又能给予哪些领域更多自由空间？</p>
-<p>
-<i>德国之声专栏作者泽林在北京生活了</i><i>20</i><i>多年。</i></p>
-<p>
-<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
