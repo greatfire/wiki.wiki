@@ -69,7 +69,7 @@
 </h2>
 <p>欧洲中央银行行长德拉吉说，欧洲央行将在3月份的下次会议上重新审议自己的货币政策，考虑采取进一步的刺激经济措施。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160121_backgrounder_uk_eu" target="bbc-mirror">新闻背景：关于欧盟 卡梅伦到底要什么？</a>
 </h2>
