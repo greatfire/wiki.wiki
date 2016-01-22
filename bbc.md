@@ -39,7 +39,7 @@
 </h2>
 <p>新西兰的一个婚礼上，新人的朋友和家人表演了毛利人的哈卡舞在社交媒体上被广泛转发，点击数量达数百万。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_china_restaurants_poppy" target="bbc-mirror">中国多家餐馆非法使用罂粟粉被罚或被查</a>
 </h2>
