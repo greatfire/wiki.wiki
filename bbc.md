@@ -27,7 +27,7 @@
 </h2>
 <p>国际货币基金组织（IMF）总裁拉加德证实，她将寻求第二个任期。拉加德还得到来自德国、中国、法国以及韩国的支持。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160122_poland_british_troop" target="bbc-mirror">波兰称英军将从明年在波“永久驻军”</a>
 </h2>
