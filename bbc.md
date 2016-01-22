@@ -51,7 +51,7 @@
 </h2>
 <p>英国首相卡梅伦说，他希望能够在下个月的欧盟高峰会议上就自己提出的改革要求达成协议，从而为今年晚些时候计划在英国举行的全民公决做好准备。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_davos_li_yuanchao_stock" target="bbc-mirror">中国副主席李源潮说政府将继续监管股市</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>中国国家主席习近平访问埃及签署价值数百亿美元经贸协议。但中东地区各国之间错综复杂的紧张关系也让中国面临挑战</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160121_vid_vietnam_congress" target="bbc-mirror">视频：越共选新领导层 对华关系或变</a>
 </h2>
