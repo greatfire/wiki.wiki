@@ -21,7 +21,7 @@
 </h2>
 <p>朝鲜当局指一名美国学生进行“敌对活动”，将其拘捕。此学生透过一家在中国的旅行社进入朝鲜。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160122_britain_focus_illness" target="bbc-mirror">漫话英伦：英国人的世纪“疾病图”</a>
 </h2>
