@@ -45,7 +45,7 @@
 </h2>
 <p>汤加是世界第一胖。40%的人患糖尿病，人均寿命越来越短。除了以胖为美的传统观念作祟，廉价的低质羊排也是一大罪魁。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_taiwan_zhang_rongfa_life" target="bbc-mirror">台湾船王张荣发　海洋之子建企业帝国</a>
 </h2>
