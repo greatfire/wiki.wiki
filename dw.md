@@ -224,7 +224,7 @@ rechts
 标准普尔所指的是2015年年中以来中国股市和货币市场的动荡。从2016年年初开始，中国股市实施自动熔断机制后股指连续数日大幅跌落。之后，中国政府在推出熔断机制一周内又很快将其叫停。有批评人士指出，中国政府需要为金融市场的大幅动荡承担一定的责任。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hhui?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：习近平任务棘手和北京多疑妄想</a>
 </h2>
@@ -899,7 +899,7 @@ rechts
 使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a> 发送一封空白电子邮件就能得到软件和相关信息！</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HhGh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">冬季达沃斯开幕 高克呼吁团结应对难民问题</a>
 </h2>
