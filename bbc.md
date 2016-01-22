@@ -57,13 +57,13 @@
 </h2>
 <p>李源潮在瑞士小镇达沃斯表示，中国的股票市场“尚未成熟”，中国政府会加强监管，来避免市场更大的波动。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_china_djibouti_deals" target="bbc-mirror">中国和东非国家吉布提签署数项合作协议</a>
 </h2>
 <p>吉布提总统盖莱发表声明说，计划建立的自由贸易区占地48平方公里，他希望占地1.5平方公里的第一期项目能在2016年底以前运作。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_mexico_drug_lord_congresswoman" target="bbc-mirror">墨西哥地方议员因曾探访毒枭“小矮子”遭盘问</a>
 </h2>
