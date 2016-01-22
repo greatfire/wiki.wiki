@@ -30,7 +30,7 @@
 </h2>
 <p>厉害厉害！这个歌唱的我给满分！ #王健林上春晚#</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3934112961973440" target="freeweibo-mirror">//@朱德泉: 对这样的记者要宽容[笑cry]他冷，直接让他…</a>
 </h2>
@@ -104,6 +104,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://freeweibo.com/weibo/3934006380649450" target="freeweibo-mirror">#我冷# 央视记者就是牛逼，不但网上到处屏蔽和删除相关视频及…</a>
+</h2>
+<p>#我冷# 央视记者就是牛逼，不但网上到处屏蔽和删除相关视频及发言，还把手伸向了安检工作。作为国家媒体你们能不知道新疆反恐工作的严峻？干的漂亮，央视你们是恐怖分子的帮凶？或者你们就是恐怖分子？安检以后得对你们特权放行，信不信恐怖分子以后人手一张央视记者采访证？央视记者面子大于别人的命<br><img src="http://ww2.sinaimg.cn/large/76102133jw1f07zi3orpzj20k00ph41f.jpg"></p>
+<p>
+	<small> ============== 10小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3933991658751528" target="freeweibo-mirror">SPAM 跋扈 //@性感玉米:官方回复临时工妥妥的…</a>
 </h2>
 <p>SPAM 跋扈 //@性感玉米:官方回复临时工妥妥的…<br><br>RE: #央视记者好冷#@王大年年 你现在可火了，不冷了吧[doge] http://t.cn/RbHsA3m .</p>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3933872733494499" target="freeweibo-mirror">SPAM 你丫冷…你丫冷…[鄙视][鄙视][鄙视]</a>
 </h2>
 <p>SPAM 你丫冷…你丫冷…[鄙视][鄙视][鄙视]<br><br>RE: CCAV记者就是牛逼啊，咋上不了天呢[挖鼻]http://t.cn/RbHmblK</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3933872192257910" target="freeweibo-mirror">//@方圆_100:呵呵，这就是王大年？[围观] //@孙警…</a>
-</h2>
-<p>//@方圆_100:呵呵，这就是王大年？[围观] //@孙警官说事:扰乱公共秩序，抓起来了没?//@施怀基:这次，我必须帮警官转发！<br><br>RE: 原来是CCTV的记者，佩服[作揖][作揖][作揖]你虽然怕冷，但是你很火 http://t.cn/R4RyYH1</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
