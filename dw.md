@@ -17,6 +17,43 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HiPT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞典对难民犯罪记录秘而不宣</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）上周瑞典一个难民营内发生流血事件，具体情况外界了解不多。只知道来了6辆警车，有3人被逮捕。其它详情则被存档立案，档案代号"291"。</p>
+<p>
+据瑞典《每日新闻》报报道，自去年秋季以来， 警方所有有关
+<a href="http://dw.com/zh/%E8%B5%AB%E5%B0%94%E8%BE%9B%E5%9F%BA%E8%B7%A8%E5%B9%B4%E5%A4%9C%E4%B9%9F%E5%87%BA%E7%8E%B0%E5%A4%9A%E8%B5%B7%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6/a-18968313">难民刑事犯罪</a>
+的记录都在"代号291"存档立案。档案的内容无疑令人关注。估计其中也包括具有高度爆炸性的舆情报告。这也正是档案内容为什么不被公开的原因。</p>
+<p>
+直到斯德哥尔摩音乐节上难民
+<a href="http://dw.com/zh/%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E8%BF%91800%E6%8A%A5%E6%A1%88-8%E4%BA%BA%E8%A2%AB%E6%8B%98/a-18988116">性侵年轻女性事件</a>
+被披露之后，警方才对隐瞒案件表示道歉。但是瑞典警方的工作方式显然并没有因此而改变。他们仍继续对他们存档的刑事犯罪记录保持缄默。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18998627/18972281" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18972281_404,00.jpg" alt="Stockholm We Are Sthlm 2015 – Kungsträdgården Musikfestival" title="瑞典警方对隐瞒斯德哥尔摩音乐节难民性侵事件道歉"></a>
+<p>瑞典警方对隐瞒斯德哥尔摩音乐节难民性侵事件道歉</p>
+</div> <p>
+<strong>涉嫌出于政治原因掩盖案情</strong></p>
+<p>
+据瑞典报纸报道，警方为难民犯罪问题设立了"阿尔马"项目，记录警方如何投入尽可能多的警力，对与难民有关的犯罪行为进行统计、分析和调查。这在瑞典是一项非常敏感的工作，因为按照人口的比例，
+<a href="http://dw.com/zh/%E7%91%9E%E5%85%B8%E5%9C%A8%E7%91%9E-%E4%B8%B9%E5%87%BA%E5%85%A5%E5%A2%83%E5%8F%A3%E5%B2%B8%E6%81%A2%E5%A4%8D%E8%BE%B9%E6%A3%80/a-18957463">瑞典接收的难民之多</a>
+超过所有其它欧洲国家。这使得公开仇外的瑞典民主党的支持者越来越多。一项民调结果显示，如今该政党的支持率已经超过20%。 瑞典广播电台言论自由委员会的记者兼作家冯克（ Nils Funcke）因此认为，瑞典警方涉嫌出于政治原因而尽可能地掩盖案情。</p>
+<p>
+"代号291"档案所收集的案件资料继续保密。现在就连一些警察也认为这样的做法是错误和危险的。但是瑞典警方领导层坚持认为："只要"阿尔马"项目还在进行之中，在公布信息方面就要谨慎起见，以避免威胁到正在进行的调查工作。"</p>
+<p>
+看来，只有"阿尔马"项目结束，"代号291"的档案资料才将被公布。不过这一天定于2月18日，日期已经临近，除非警方认为有必要延期。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HiNY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">多国"力挺"拉加德竞选连任IMF总裁</a>
 </h2>
 <p>
@@ -43,7 +80,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HiKq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国大学生在朝鲜被拘捕</a>
 </h2>
@@ -875,72 +912,6 @@ rechts
 台湾《科技新报》网站的一篇文章，最后就总结道："全世界的网友大致上都是同一德性：嘴硬、心软、爱瞎扯，褪下国族意识大致不外乎就是那么一回事。"</p>
 <p>
 <b><i>使用我们的</i></b><b><i>App</i></b><b><i>，阅读文章更方便！给</i></b><b><i>yingyong@dingyue.info </i></b><b><i>发送一封空白电子邮件就能得到软件和相关信息！</i></b></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hhdf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">电视认罪发酵 “记者无疆界”吁制裁中国官媒</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）近日，在非政府组织（NGO）"中国维权紧急援助组"工作的瑞典人彼得· 达林（Peter Dahlin）也步瑞典籍香港书商桂民海后尘，现身央视，进行忏悔、认罪。</p>
-<p>
-中国官媒新华社周二（1月19日）发文，指瑞典人彼得与内地维权律师王全璋一起，在香港注册非政府组织，从事危害国家安全的活动。央视（CCTV）随后播出了彼得在电视上检讨认罪的视频。</p>
-<p>
-在央视视频中，这位瑞典人说，"我在这里进行的活动违反了中国法律"。彼得还表示没有怨言，"我认为，自己得到了公平对待"。另外，还有据称是彼得的中国同事的两人也在视频中认罪。</p>
-<p>
-<b>"不再是新闻媒体"</b></p>
-<p>
-"记者无疆界"（RSF）组织呼吁欧盟，对中国官媒新华社和央视（CCTV）发表和播放很可能是胁迫下作出的"认罪"，进行制裁。</p>
-<p>
-该国际维权组织在一份新闻声明中说，中国官媒越来越多地使用这一手段令该组织感到惊恐，"也给自由地报道新闻和信息造成威胁"。</p>
-<p>
-"对于传播这种毫无价值的被迫'认罪'，我们非常愤怒"，"记者无疆界"亚太地区负责人伊斯迈尔（Benjamin Ismaïl）说。"故意传播谎言以及很可能是胁迫下作出的声明，央视和新华社已经成为大规模的宣传武器，而不再是新闻媒体了。"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18995663/18990547" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18990547_404,00.jpg" alt="China nimmt schwedischen Menschenrechtsaktivisten fest - Botschaft von Schweden in Peking" title="瑞典驻京大使馆"></a>
-<p>瑞典驻京大使馆</p>
-</div> <p>
-伊斯迈尔还说，鉴于央视和新华社在国际上所扮演的角色--央视的国际合作伙伴日益增加、很多国际媒体订阅新华社消息，这两个媒体"已对符合公众利益的自由报道造成威胁"，因此呼吁欧盟对其进行紧急制裁。</p>
-<p>
-<b>欧盟："希望不要成为新常态"</b></p>
-<p>
-欧盟驻华大使史伟（Hans-Dietmar Schweisgut）周三（1月20日）对路透社表示，欧盟对于彼得等事件"深表关切"。"我们希望，这还不是新常态，但是我们确实看到了一个非常令人担忧的发展趋势。"</p>
-<p>
-去年以来，中国当局加强了对维权律师的打压。有分析人士指出，致力于推进司法改革的非政府组织也成为整肃对象。此外，中国正在制定《境外非政府组织管理法》，规定所有境外组织都将直接受到安全部门的管控。</p>
-<p>
-史伟对路透社说，中国加强对国际NGO的管控，可能对中国"整体经济表现、商业关系和学术交流造成影响"，并称"其影响远不止于人权领域"。"这是一个严肃的大问题。"</p>
-<p>
-<b>电视认罪是一石二鸟</b></p>
-<p>
-"大赦国际"组织的中国区观察员王玛雅（Maya Wang）对法新社说，伴随着中国《境外非政府组织管理法》通过，"外国基金将会更多被刻画为中国维权人士背后的'黑手'"。</p>
-<p>
-瑞典人彼得在电视"认罪"时，承认对中国律师进行了资助。王玛雅说，承认这个罪状对中国政府有两点"好处": "抹黑被关押的维权律师，并建立假罪案；同时吓走那些中国维权人士的资助者。" </p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
-<p lang="en" dir="ltr"><a href="https://twitter.com/hashtag/China?src=hash">#China</a> accuses detained Swede of "Endangering State Security" <a href="https://t.co/57aIKcSfiV">https://t.co/57aIKcSfiV</a> "Training lawyers" now a crime <a href="https://t.co/GqEKtQo2CW">pic.twitter.com/GqEKtQo2CW</a></p>— Phelim Kine 林海 (@PhelimKine) <a href="https://twitter.com/PhelimKine/status/689947911220805637">January 20, 2016</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-<b>"荒唐"的指控？</b></p>
-<p>
-彼得在"中国维权紧急援助组"的同事卡斯特（Michael Caster）周三在推特（Twitter）上写道，中方称彼得参与搞乱、抹黑中国的指控"很荒唐"。</p>
-<p>
-据《南华早报》报道，卡斯特周三表示，该组织的首要工作任务是向中国公民传播法律知识，并称该组织的资金来源是欧盟的多家大型机构和数家大使馆。他说，彼得的电视认罪“向中国国内的维权人士和国际社会都发出了一个强烈的信号：……任何挑战（中国）政府独断法治和人权的行为都将被盯上并面临惩罚”。</p>
-<p>
-中国维权律师李方平在社交媒体上写道，有种说法称"瑞典人彼得是法律界的白求恩"，为了世界大同、普世人权来到中国。</p>
-<p>
-李方平说，彼得"意图通过公民律师培训、法律援助来提升中国法治状况"，与白求恩的相同之处是都受到了"国际主义精神驱使"来到中国。 </p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
