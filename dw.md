@@ -50,7 +50,46 @@
 <i style='color: rgb(62, 62, 62); line-height: 25px; font-family: "MS Song", "MS Hei"; font-size: 17px;'>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Hi5e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北约酝酿打击“伊斯兰国”行动</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）北约是否将直接参加打击恐怖组织"伊斯兰国"的战斗？位于布鲁塞尔的北约总部证实收到来自美国的相关询问。北约一位发言人说，目前北约伙伴正在讨论这一问题。</p>
+<p>
+据来自官方的消息，讨论的具体问题是北约提供其预警飞机。装备着雷达和通讯设备的预警飞机可以作为"飞行作战指挥部"协调对叙利亚和伊拉克恐怖分子阵地的空袭。</p>
+<p>
+如果北约成员国同意参加战斗，预计德国士兵也会参加行动。据
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%AE%AE%E4%BC%9A%E6%89%B9%E5%87%86%E6%B4%BE%E5%85%B5%E5%8F%82%E4%B8%8E%E6%89%93%E5%87%BB%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD/a-18894434">德国联邦国防军</a>
+公布的消息，北约预警机飞行大队目前共有16架飞机，三分之一的驾驶员来自德国联邦国防军。</p>
+<p>
+<b>北约参战是否有碍和平？</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18997398/18967335" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18967335_404,00.jpg" alt="Deutschland Fliegerhorst Jagel Start Tornado-Aufklärungsjet" title="德国狂风式侦查机"></a>
+<p>德国狂风式侦查机</p>
+</div>
+<p>北约迄今没有参加打击"伊斯兰国"联盟。北约成员国仅各自以国家的名义采用不同的方式方法为打击"伊斯兰国"的斗争提供支持。例如不久前德国派遣狂风式侦察机参加打击"伊斯兰国"的行动，还为库尔德反"伊斯兰国"武装提供武器。</p>
+<p>
+德国联邦政府迄今为北约没有直接参加打击"伊斯兰国"的行动表示赞赏。理由是正式的联盟行动有可能防碍叙利亚冲突的和平解决。此外，阿拉伯地区的反"伊斯兰国"联盟成员也持保留态度。</p>
+<p>
+美国国务卿克里（ John Kerry）认为，打击圣战者的斗争未来数月内将取得决定性胜利。他在瑞士达沃斯参加世界经济年会之际表示，"我相信，到2016年年底我们将能够达到大规模削弱叙利亚和伊拉克的"伊斯兰国"武装的目标 。"</p>
+<p>
+<b>巴黎只是一个开端？ </b></p>
+<p>
+欧盟反恐特使克尔乔夫（Gilles de Kerchove）此间发出警告，"伊斯兰国"追随者有可能继续在欧洲制造袭击事件。他说："伊斯兰国"面临的压力越大，该组织就会越频繁地试图在西方制造袭击事件，以证明其成功。"克尔乔夫说，人们担心再次发生类似去年11月13日导致130人丧生的
+<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E8%A2%AD%E5%87%BB%E6%A1%88%E7%8A%AF%E6%9B%BE%E4%BD%8F%E5%BE%B7%E5%9B%BD%E9%9A%BE%E6%B0%91%E8%90%A5/a-18969736">巴黎恐怖袭击事件</a>
+。</p>
+<p>
+<i style='color: rgb(62, 62, 62); line-height: 25px; font-family: "MS Song", "MS Hei"; font-size: 17px;'>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hi5a?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">央视播军演 警告台独 还是被过度解读？</a>
 </h2>
@@ -76,7 +115,7 @@
 <i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hi1M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">李源潮力挺中国经济 表态将继续干预股市</a>
 </h2>
@@ -881,43 +920,6 @@ rechts
 <p>
 使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a> 发送一封空白电子邮件就能得到软件和相关信息！</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HhIs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：北京心怀恐惧和铤而走险</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国国家统计局公布，2015年国内生产总值（GDP）增速为6.9%，这是四分之一个世纪以来中国经济增长幅度最小的一年。《法兰克福汇报》周三（1月20日）就此在其政治版发表署名文章"北京的恐惧（Pekings Angst）"。</p>
-<p>
-文章指出，这样的增速和德国或美国的经济发展势头相比依旧充满活力。"然而，撇开中国统计数据的可信度，官方数据展示了和往年繁荣景象之间的巨大差距。这将造成带来相应后果。"</p>
-<p>
-<b>前景迷茫</b></p>
-<p>
-文章继续写道："和西方的发达经济相比，中国依旧是一个发展中国家：在这个拥有世界五分之一人口的超级大国，人均GDP水平只有德国或美国人的三分之一。中国政府对人民许下今后五年内建成'小康'社会、并领导中国走向世界之巅的承诺，这是这一威权政权执政合法性的唯一支柱，因此（如今的经济发展状况）对该政权的稳定具有威胁性。"</p>
-<p>
-《法兰克福汇报》的作者在结尾处总结:"中国高官在讲话中偶尔表示要作出诸多改善。但是介入金融市场的行为却制造了恐慌。如果今年问题国企真能解聘大量员工，那么北京可能依照旧有模式为经济增长注入巨资，并由此错过亟待改革的机会。对于世界经济，尤其是对中国自身，这样的前景将一片迷茫。"</p>
-<p>
-<b>"北京铤而走险"</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18994374/18966370" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18966370_404,00.jpg" alt="China Börse" title="经济放缓、股市告急，北京如何应对？"></a>
-<p>经济放缓、股市告急，北京如何应对？</p>
-</div>
-<p>《柏林报》当天也将目光投向中国的经济增速创下25年最低，并在其经济版发表署名文章"北京铤而走险（Peking geht aufs Ganze）"。文章写道，相比以往好消息不绝于耳，现在从中国几乎每天都传来让人沮丧的消息，</p>
-<p>
-"但是，最新的数据中仍有一线希望：中国国内消费目前显著增长，弥补了经济增速放缓的空缺。但是股市下半年的崩盘又给数据带来缺口。尤其金融公司的日子很不好过。</p>
-<p>
-现在北京试图重振经济。新年刚开始的十天里，中国国家发改委就已批复约300亿欧元的项目。其中包括两条铁路线和多条高速公路。"</p>
-<p>
-文章随后介绍，去年12月发改委已批复700亿欧元的新项目。汇丰银行(HSBC)香港经济学家王然向《柏林报》表示："国家支出如何发展将成为2016年经济发展的关键。"文章继续写道："她预计，中央很快也将允许城镇增加负债，市长由此能在公共基础设施建设开始新的投资。"</p>
-<p>
-<em>[摘编自其它媒体，不代表德国之声观点]</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
