@@ -81,7 +81,7 @@
 </h2>
 <p>新西兰的一个婚礼上，新人的朋友和家人表演了毛利人的哈卡舞在社交媒体上被广泛转发，点击数量达数百万。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_europe_migrants" target="bbc-mirror">法国总理：欧洲不能接收所有难民</a>
 </h2>
