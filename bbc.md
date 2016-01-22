@@ -87,7 +87,7 @@
 </h2>
 <p>来自英国政治、经济、文化界的150多位嘉宾出席了当天的典礼仪式，并对协会未来发展给出了自己的建议。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160122_vid_haka_video" target="bbc-mirror">视频：新西兰婚礼哈卡舞令新人落泪</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>朝鲜当局指一名美国学生进行“敌对活动”，将其拘捕。此学生透过一家在中国的旅行社进入朝鲜。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160122_britain_focus_illness" target="bbc-mirror">漫话英伦：英国人的世纪“疾病图”</a>
 </h2>
