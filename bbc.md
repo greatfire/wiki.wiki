@@ -123,7 +123,7 @@
 </h2>
 <p>约有70%的中国买家在收购房产时支付的是现金，国际监督机构则批评澳大利亚房地产以及珠宝买卖的监管制度。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_antibiotics_davos" target="bbc-mirror">国际制药公司呼吁政府合作应对抗药病菌</a>
 </h2>
