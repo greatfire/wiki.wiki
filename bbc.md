@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_australia_real_estate_money_rules" target="bbc-mirror">澳大利亚考虑收紧法例防范房地产洗钱</a>
+</h2>
+<p>约有70%的中国买家在收购房产时支付的是现金，国际监督机构则批评澳大利亚房地产以及珠宝买卖的监管制度。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_antibiotics_davos" target="bbc-mirror">国际制药公司呼吁政府合作应对抗药病菌</a>
 </h2>
 <p>葛兰素史克（GSK）总裁威蒂（Andrew Witty）说，找到新的抗生素非常困难，这是一个非常非常难以取得进展的领域。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>欧洲中央银行行长德拉吉说，欧洲央行将在3月份的下次会议上重新审议自己的货币政策，考虑采取进一步的刺激经济措施。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160121_backgrounder_uk_eu" target="bbc-mirror">新闻背景：关于欧盟 卡梅伦到底要什么？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_twletter_election_policy" target="bbc-mirror">台湾来鸿：大选过后 政治计算才开始</a>
 </h2>
 <p>选后台湾政局一片混沌，不论蓝绿，人人一把算盘，选后的台湾政局，显然比选前还要诡谲多变。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_taiwan_china_military" target="bbc-mirror">中国央视播军演 台陆委会吁北京务实理性</a>
-</h2>
-<p>中国央视播出解放军实弹军演画面，台湾陆委会表示，政府呼吁北京采取务实理性态度，因为维持台海和平是双方的责任。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
