@@ -117,7 +117,7 @@
 </h2>
 <p>美国国家气象局说，美国中大西洋沿海地区数百万居民将遭遇超强暴风雪的侵袭。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_australia_real_estate_money_rules" target="bbc-mirror">澳大利亚考虑收紧法例防范房地产洗钱</a>
 </h2>
