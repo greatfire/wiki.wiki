@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160122_vid_haka_video" target="bbc-mirror">视频：新西兰婚礼哈卡舞令新人落泪</a>
+</h2>
+<p>新西兰的一个婚礼上，新人的朋友和家人表演了毛利人的哈卡舞在社交媒体上被广泛转发，点击数量达数百万。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_china_restaurants_poppy" target="bbc-mirror">中国多家餐馆非法使用罂粟粉被罚或被查</a>
+</h2>
+<p>中国35家餐馆被发现非法使用罂粟鸦片提取物作食品调料。这些餐馆遍布全国各地，包括上海的饺子馆、重庆的面馆等。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_china_internet" target="bbc-mirror">中国网民接近七亿 网络改变生活服务</a>
 </h2>
 <p>中国官方统计显示，截至2015年，中国网民人数接近7亿人，高居世界首位，超过美国网民人数一倍。</p>
@@ -75,7 +87,7 @@
 </h2>
 <p>美国国家气象局说，美国中大西洋沿海地区数百万居民将遭遇超强暴风雪的侵袭。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_australia_real_estate_money_rules" target="bbc-mirror">澳大利亚考虑收紧法例防范房地产洗钱</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_davos_li_yuanchao_stock" target="bbc-mirror">中国副主席李源潮说政府将继续监管股市</a>
 </h2>
 <p>李源潮在瑞士小镇达沃斯表示，中国的股票市场“尚未成熟”，中国政府会加强监管，来避免市场更大的波动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_china_djibouti_deals" target="bbc-mirror">中国和东非国家吉布提签署数项合作协议</a>
-</h2>
-<p>吉布提总统盖莱发表声明说，计划建立的自由贸易区占地48平方公里，他希望占地1.5平方公里的第一期项目能在2016年底以前运作。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_mexico_drug_lord_congresswoman" target="bbc-mirror">墨西哥地方议员因曾探访毒枭“小矮子”遭盘问</a>
-</h2>
-<p>桑切斯否认她与“小矮子”有过这次会面，并指责政府将这次抓捕行动变成一场“媒体秀”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
