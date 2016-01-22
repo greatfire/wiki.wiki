@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_zika_travel_warnings" target="bbc-mirror">兹卡病毒继续扩散 美国增加旅行警告国家</a>
+</h2>
+<p>美国卫生当局已经将23个国家列入旅行警告范围，涵盖中南美洲、加勒比海、大洋洲和非洲国家。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_usa_russian_consuls" target="bbc-mirror">美国剥夺了5名俄罗斯名誉领事的资格</a>
 </h2>
 <p>美国剥夺了5名俄罗斯的名誉领事资格，理由是俄罗斯骚扰美国在俄罗斯的雇员。俄罗斯在美国共有6名名誉领事。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_syrian_un_peacekeeper_germany" target="bbc-mirror">涉l联合国维和人员绑架 叙利亚人在德被捕</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>《经济学人》本周刊登文章说，蔡英文当选下届台湾总体“不是要试图制造大轰动”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_corruption_1bn" target="bbc-mirror">中国反腐：贪官贪污挪用公款“63亿”</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>新西兰的一个婚礼上，新人的朋友和家人表演了毛利人的哈卡舞在社交媒体上被广泛转发，点击数量达数百万。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_europe_migrants" target="bbc-mirror">法国总理：欧洲不能接收所有难民</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_nkorea_us_student" target="bbc-mirror">朝鲜拘一美国学生 称其进行“敌对活动”</a>
 </h2>
 <p>朝鲜当局指一名美国学生进行“敌对活动”，将其拘捕。此学生透过一家在中国的旅行社进入朝鲜。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160122_britain_focus_illness" target="bbc-mirror">漫话英伦：英国人的世纪“疾病图”</a>
-</h2>
-<p>一个世纪前，肺结核、肺炎、流感是最大的健康杀手。今天，最要命的是心肌梗塞、癌症和痴呆。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
