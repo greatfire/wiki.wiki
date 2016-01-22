@@ -111,7 +111,7 @@
 </h2>
 <p>中国官方统计显示，截至2015年，中国网民人数接近7亿人，高居世界首位，超过美国网民人数一倍。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160122_vid_arnie_wrongway" target="bbc-mirror">视频：“魔鬼终结者”爱丁堡逆行骑车</a>
 </h2>
