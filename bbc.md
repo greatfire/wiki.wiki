@@ -21,7 +21,7 @@
 </h2>
 <p>美国多地遭受暴风雪侵袭，首都华盛顿情况尤为严重。民众都在忙着购物储备，为暴风雪到来作应急准备。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_lagarde_imf" target="bbc-mirror">多国“力挺” 拉加德有望连任IMF总裁</a>
 </h2>
