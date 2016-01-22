@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_new_zealand_sheep_stop_fugitives" target="bbc-mirror">新西兰警察高速追逃犯 羊群围堵立大功</a>
+</h2>
+<p>新西兰一司机由于驾驶超速被警察拦截，但之后警察发现他的车没有车牌，于是双方展开了一场惊心动魄的追逐大戏。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_press_review" target="bbc-mirror">英媒：蔡英文无意制造轰动</a>
 </h2>
 <p>《经济学人》本周刊登文章说，蔡英文当选下届台湾总体“不是要试图制造大轰动”。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>据信，双方除了加强经济纽带外，还将讨论区域以及国际事务等方面的重大议题。中国希望能够说服伊朗加入上海合作组织。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160122_chinese_english_enguage_essociation" target="bbc-mirror">建沟通桥梁 英中语言家协会在伦敦成立</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>中国官方统计显示，截至2015年，中国网民人数接近7亿人，高居世界首位，超过美国网民人数一倍。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160122_vid_arnie_wrongway" target="bbc-mirror">视频：“魔鬼终结者”爱丁堡逆行骑车</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>一个世纪前，肺结核、肺炎、流感是最大的健康杀手。今天，最要命的是心肌梗塞、癌症和痴呆。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160122_fooc_mutton_flaps" target="bbc-mirror">记者来鸿：“新西兰羊排”置人于死地？</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>2016台湾总统与立法院选举结束，当候选人不论落选或者当选，他们的后面都有一批协助他们竞选的人。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_n-korea_arrests_usa_student" target="bbc-mirror">朝鲜因“敌对行为”拘捕一名美国学生</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_antibiotics_davos" target="bbc-mirror">国际制药公司呼吁政府合作应对抗药病菌</a>
 </h2>
 <p>葛兰素史克（GSK）总裁威蒂（Andrew Witty）说，找到新的抗生素非常困难，这是一个非常非常难以取得进展的领域。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160121_cameron_litvinenko_russia_condemnation" target="bbc-mirror">俄前特工被杀调查报告后续：卡梅伦谴责俄国</a>
-</h2>
-<p>卡梅伦说，这起谋杀案件“绝对是骇人听闻的”，并且说这一调查“确认了我们一直相信的（事实）”；但俄国说，这是“荒诞派戏剧”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
