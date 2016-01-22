@@ -23,6 +23,18 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160122_britain_focus_illness" target="bbc-mirror">漫话英伦：英国人的世纪“疾病图”</a>
+</h2>
+<p>一个世纪前，肺结核、肺炎、流感是最大的健康杀手。今天，最要命的是心肌梗塞、癌症和痴呆。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160122_fooc_mutton_flaps" target="bbc-mirror">记者来鸿：“新西兰羊排”置人于死地？</a>
+</h2>
+<p>汤加是世界第一胖。40%的人患糖尿病，人均寿命越来越短。除了以胖为美的传统观念作祟，廉价的低质羊排也是一大罪魁。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_taiwan_zhang_rongfa_life" target="bbc-mirror">台湾船王张荣发　海洋之子建企业帝国</a>
 </h2>
 <p>由平民船工白手起家，开创长荣集团跨海跨领域盛世，而张荣发对于外交、艺文、两岸经贸等亦有许多贡献。</p>
@@ -69,7 +81,7 @@
 </h2>
 <p>卡梅伦说，这起谋杀案件“绝对是骇人听闻的”，并且说这一调查“确认了我们一直相信的（事实）”；但俄国说，这是“荒诞派戏剧”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_tunisia_unemployment_protest" target="bbc-mirror">抗议青年失业率高企 突尼斯爆发冲突</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_rsf_sanction_china_media" target="bbc-mirror">无国界记者呼吁欧盟制裁中国国家媒体</a>
 </h2>
 <p>无国界记者组织表示，欧盟应该对中国国家媒体实行制裁。该组织还谴责中国官媒播出被拘禁者“被强迫忏悔”的画面。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160121_xi_jinping_egypt" target="bbc-mirror">面对中东乱局 习近平访埃及签巨额经贸协议</a>
-</h2>
-<p>中国国家主席习近平访问埃及签署价值数百亿美元经贸协议。但中东地区各国之间错综复杂的紧张关系也让中国面临挑战</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160121_vid_vietnam_congress" target="bbc-mirror">视频：越共选新领导层 对华关系或变</a>
-</h2>
-<p>越南共产党举行第十二届党代表大会，将选出新领导班子，影响未来对美对华的关系。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

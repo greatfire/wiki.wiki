@@ -44,7 +44,7 @@
 </h2>
 <p>9年前，叛逃的俄国前特工利特维年科在喝下含钋-210的绿茶后中毒身亡。英国最新的案件调查报告将矛头直指普京。俄方指责英国将案件政治化，英俄关系或进一步恶化。                Natasja Weitsz/Getty Images                2006年，亚历山大·利特维年科在伦敦的一家医院中。                                    Pool photo by Alexei Druzhinin                    去年12月，俄罗斯总统弗拉基米尔·V·普京。一项调查发现，他“可能批准”了对利特维年科下毒。     ...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160122/c22demwomen/" target="nyt-mirror">克林顿性丑闻为希拉里争取女性选民策略蒙上阴影</a>
 </h2>
@@ -128,13 +128,13 @@
 </h2>
 <p>随着大宗商品及石油价格下跌，加元贬值，加拿大进口商品的价格显得格外夸张，许多新鲜蔬菜价格翻了数倍，成了“奢侈品”。不过，旅游业和服务业也从货币贬值中获益。                Dave Chan for The New York Times                渥太华食品杂货店McKeen Metro Glebe老板吉姆·麦基恩表示，他以前经历过高价。但他表示，这次是“一场完美风暴”。                                    Dave Chan for The New York Times                    加拿大渥太华一家...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160119/t19bookawards/" target="nyt-mirror">全美书评人协会奖年度图书提名</a>
 </h2>
 <p>全美书评人协会奖公布了提名名单，已获得国家图书奖的塔-奈希西·科茨或将把最佳评论书籍奖也收入囊中。该奖评审团由评论家和书评编辑组成，结果将于3月17日公布。                Gabriella Demczuk for The New York Times                2015年的塔-奈希西·科茨(Ta-Nehisi Coates)。                已凭借《在我和世界之间》(Between the World and Me)获得国家图书奖(National Book Award)的塔-奈希西·科茨(Ta-Nehisi Coates)，现在有可能把全...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160121/t21tirana/" target="nyt-mirror">地拉那：走出共产主义的城市变形记</a>
 </h2>
