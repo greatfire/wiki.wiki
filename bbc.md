@@ -57,7 +57,7 @@
 </h2>
 <p>波兰国防部宣布，从2017年开始，1000名英军将永久性的在波兰驻扎。英国国防部未予置评。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_new_zealand_sheep_stop_fugitives" target="bbc-mirror">新西兰警察高速追逃犯 羊群围堵立大功</a>
 </h2>
