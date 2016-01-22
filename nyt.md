@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160122/c22demwomen/" target="nyt-mirror">克林顿性丑闻为希拉里争取女性选民策略蒙上阴影</a>
+</h2>
+<p>希拉里是强力女权领袖，还是投机分子？最近几周，关于90年代性丑闻的讨论卷土重来，希拉里在其中扮演的角色引发争论，为其以鼓舞女性选民为基础的竞选活动蒙上阴影。                Travis Dove for The New York Times                希拉里·克林顿周一在南卡罗来纳州哥伦比亚演讲。随着有关比尔·克林顿过去丑闻的讨论增加，她的竞选团队在尽力巩固女性选民的支持。                                    Brian Frank/Reuters                    莉娜·杜汉姆一直在为希拉里·克林顿助选...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160122/c22china/" target="nyt-mirror">“电视认罪”折射中共政治文化</a>
 </h2>
 <p>不断有触怒当局的中外人士在被羁押期间上电视自证其罪。观察人士认为，这种认罪让人无法判断当事人是否发自真心，体现了党和国家的权威，令人心生恐惧。                China Central Television, via Associated Press                瑞典人彼得·达林，一个人权组织的创始人。图像截自中国中央电视台本周二晚播放的视频。                                    China Central Television, via Agence France-Presse — Getty Images         ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20160121/t21sat/" target="nyt-mirror">关于新版SAT考纲，你应该知道的一些事</a>
 </h2>
 <p>2016年3月开始实施的新SAT中，阅读的比重在大大加强，但不会再像以前那样深奥晦涩。即使是数学部分也需要更多的阅读。考试中纯方程式题目减少了，应用题增加了。                Roger Chouinard                                伴随着一波大胆的承诺，新版SAT即将面世。美国大学理事会(College Board)宣称，这一重新设计的入学测试将“不再神秘”。SAT将不再令人困惑猜疑，相反，它将与高中课程密切相关，从而更好地成为学生所学知识的真实反映。这个说法听起来不错，但实际情况是否如此？本着不打无准备之仗的精神，让我们来回顾一下，迄今为止...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20160121/cc21textbook/" target="nyt-mirror">如何把中国历史教科书翻译成英文</a>
-</h2>
-<p>当一群中外学生尝试翻译中国历史课本时，他们发现，语言并非最大屏障，学校阶段被灌输的历史“事实”，以及基于这些“事实”而形成的身份认同，才是交流的严重障碍。                Courtesy of Donny Li                去年10月，斯坦福中美学生论坛上，38位来自全球的本科和研究生参会代表在一起交流。                                    Courtesy of Donny Li                    论坛的一项作业是将中国的历史课本片段翻译成英文，代表们起初有些疑惑。                    ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

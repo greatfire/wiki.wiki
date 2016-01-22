@@ -27,7 +27,7 @@
 </h2>
 <p>朝鲜声称一名美国学生作出对朝鲜政府的“敌对行为”，将其拘捕，但尚未透露更多细节。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_china_us_activist" target="bbc-mirror">美国关注瑞典在华人权活动人士疑被逼公开认罪</a>
 </h2>
