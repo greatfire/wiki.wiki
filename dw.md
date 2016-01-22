@@ -17,6 +17,34 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HiNY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">多国"力挺"拉加德竞选连任IMF总裁</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周四（1月21日），国际货币基金组织正式启动换届竞选总裁的程序。现总裁拉加德首次公开表示有意连任。德国、英国和其家乡法国对拉加德再次竞选表示支持。此外美国财长杰克·卢（Jack Lew）也给予积极评价。</p>
+<p>
+拉加德的任期将于今年7月底到期。候选人的提名程序于2月10日结束。周四德国财政部表示，拉加德"是金融危机后艰困时期，谨慎而成功的危机经理人"，并"极大的"促成了国际货币基金组织享有极高的声誉。英国财政大臣乔治·奥斯本（George Osborne）称赞说，"拉加德具有非凡的领导者的能力和敏锐的眼光。"他相信，拉加德留任有助引领全球经济度过未来几年。</p>
+<p>
+墨西哥也表示支持。该国此次未派出候选人参与总裁一职的竞选，而是支持拉加德争取第二任期连任。2011年，墨西哥央行行长阿古斯丁·卡斯滕斯（ Agustín Carstens）和拉加德共同竞争国际货币基金组织领导人一职，但卡斯滕斯最终败选。根据一项不成文的规定，欧洲人担任国际货币基金组织总裁，美国人担任世行行长。但这样的规定越来越受到批评，新兴经济体和发展中国家要求提高在国际金融机构中的影响力。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18998508/18931257" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18931257_404,00.jpg" alt="Frankreich Bernard Tapie" title="涉案法国商人贝尔纳·塔皮"></a>
+<p>涉案法国商人贝尔纳·塔皮</p>
+</div> <p>
+这位前法国财长拉加德在金融市场动荡时期接手国际货币基金组织的管理：其前任卡恩（Dominique Strauss-Kahn）因卷入性丑闻于2011年辞职。尽管拉加德在法国也已遇到司法问题。</p>
+<p>
+因在担任法国财长期间，向法国一名商人贝尔纳·塔皮（Bernard Tapie）支付数亿欧元赔偿遭到质疑，将在法庭受审。2014年8月，法院以公职人员疏忽罪名对拉加德提出正式指控。拉加德表示上诉，称有信心赢得官司。8年前的这桩财务丑闻又回来了，当时拉加德在法国担任财长。法国总理瓦尔斯在达沃斯世界经济论坛间隙表示，法国对拉加德"很有信心"，我们会支持她。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HiKq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国大学生在朝鲜被拘捕</a>
 </h2>
 <p>
@@ -194,7 +222,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HiCU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲还有救吗？</a>
 </h2>
@@ -901,74 +929,6 @@ rechts
 
 </div>
 </div>
-<p>
-<b>"荒唐"的指控？</b></p>
-<p>
-彼得在"中国维权紧急援助组"的同事卡斯特（Michael Caster）周三在推特（Twitter）上写道，中方称彼得参与搞乱、抹黑中国的指控"很荒唐"。</p>
-<p>
-据《南华早报》报道，卡斯特周三表示，该组织的首要工作任务是向中国公民传播法律知识，并称该组织的资金来源是欧盟的多家大型机构和数家大使馆。他说，彼得的电视认罪“向中国国内的维权人士和国际社会都发出了一个强烈的信号：……任何挑战（中国）政府独断法治和人权的行为都将被盯上并面临惩罚”。</p>
-<p>
-中国维权律师李方平在社交媒体上写道，有种说法称"瑞典人彼得是法律界的白求恩"，为了世界大同、普世人权来到中国。</p>
-<p>
-李方平说，彼得"意图通过公民律师培训、法律援助来提升中国法治状况"，与白求恩的相同之处是都受到了"国际主义精神驱使"来到中国。 </p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hhdf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">电视认罪发酵 “记者无疆界”吁欧盟制裁中国官媒</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）近日，在非政府组织（NGO）"中国维权紧急援助组"工作的瑞典人彼得· 达林（Peter Dahlin）也步瑞典籍香港书商桂民海后尘，现身央视，进行忏悔、认罪。</p>
-<p>
-中国官媒新华社周二（1月19日）发文，指瑞典人彼得与内地维权律师王全璋一起，在香港注册非政府组织，从事危害国家安全的活动。央视（CCTV）随后播出了彼得在电视上检讨认罪的视频。</p>
-<p>
-在央视视频中，这位瑞典人说，"我在这里进行的活动违反了中国法律"。彼得还表示没有怨言，"我认为，自己得到了公平对待"。另外，还有据称是彼得的中国同事的两人也在视频中认罪。</p>
-<p>
-<b>"不再是新闻媒体"</b></p>
-<p>
-"记者无疆界"（RSF）组织呼吁欧盟，对中国官媒新华社和央视（CCTV）发表和播放很可能是胁迫下作出的"认罪"，进行制裁。</p>
-<p>
-该国际维权组织在一份新闻声明中说，中国官媒越来越多地使用这一手段令该组织感到惊恐，"也给自由地报道新闻和信息造成威胁"。</p>
-<p>
-"对于传播这种毫无价值的被迫'认罪'，我们非常愤怒"，"记者无疆界"亚太地区负责人伊斯迈尔（Benjamin Ismaïl）说。"故意传播谎言以及很可能是胁迫下作出的声明，央视和新华社已经成为大规模的宣传武器，而不再是新闻媒体了。"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18995663/18990547" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18990547_404,00.jpg" alt="China nimmt schwedischen Menschenrechtsaktivisten fest - Botschaft von Schweden in Peking" title="瑞典驻京大使馆"></a>
-<p>瑞典驻京大使馆</p>
-</div> 
-<p>
-伊斯迈尔还说，鉴于央视和新华社在国际上所扮演的角色--央视的国际合作伙伴日益增加、很多国际媒体订阅新华社消息，这两个媒体"已对符合公众利益的自由报道造成威胁"，因此呼吁欧盟对其进行紧急制裁。</p>
-<p>
-<b>欧盟："希望不要成为新常态"</b></p>
-<p>
-欧盟驻华大使史伟（Hans-Dietmar Schweisgut）周三（1月20日）对路透社表示，欧盟对于彼得等事件"深表关切"。"我们希望，这还不是新常态，但是我们确实看到了一个非常令人担忧的发展趋势。"</p>
-<p>
-去年以来，中国当局加强了对维权律师的打压。有分析人士指出，致力于推进司法改革的非政府组织也成为整肃对象。此外，中国正在制定《境外非政府组织管理法》，规定所有境外组织都将直接受到安全部门的管控。</p>
-<p>
-史伟对路透社说，中国加强对国际NGO的管控，可能对中国"整体经济表现、商业关系和学术交流造成影响"，并称"其影响远不止于人权领域"。"这是一个严肃的大问题。"</p>
-<p>
-<b>电视认罪是一石二鸟</b></p>
-<p>
-"大赦国际"组织的中国区观察员王玛雅（Maya Wang）对法新社说，伴随着中国《境外非政府组织管理法》通过，"外国基金将会更多被刻画为中国维权人士背后的'黑手'"。</p>
-<p>
-瑞典人彼得在电视"认罪"时，承认对中国律师进行了资助。王玛雅说，承认这个罪状对中国政府有两点"好处": "抹黑被关押的维权律师，并建立假罪案；同时吓走那些中国维权人士的资助者。" </p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
-<p lang="en" dir="ltr"><a href="https://twitter.com/hashtag/China?src=hash">#China</a> accuses detained Swede of "Endangering State Security" <a href="https://t.co/57aIKcSfiV">https://t.co/57aIKcSfiV</a> "Training lawyers" now a crime <a href="https://t.co/GqEKtQo2CW">pic.twitter.com/GqEKtQo2CW</a></p>— Phelim Kine 林海 (@PhelimKine) <a href="https://twitter.com/PhelimKine/status/689947911220805637">January 20, 2016</a>
-</blockquote>
-
-</div>
-</div>
-
 <p>
 <b>"荒唐"的指控？</b></p>
 <p>
