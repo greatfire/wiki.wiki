@@ -27,7 +27,7 @@
 </h2>
 <p>瑞典维权工作者达林(Peter Dahlin)和瑞典籍的书商桂民海（中国官媒称桂敏海）的悔过视频分别于中国中央电视台播出，美国国务院表示关注同类事件。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_us_east_coast_snow_storm" target="bbc-mirror">美国东部沿海地区将遭遇超强暴风雪</a>
 </h2>
