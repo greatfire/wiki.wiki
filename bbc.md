@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160122_vid_us_storm" target="bbc-mirror">美国暴风雪来临 民众购物储备</a>
+</h2>
+<p>美国多地遭受暴风雪侵袭，首都华盛顿情况尤为严重。民众都在忙着购物储备，为暴风雪到来作应急准备。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_lagarde_imf" target="bbc-mirror">多国“力挺” 拉加德有望连任IMF总裁</a>
 </h2>
 <p>国际货币基金组织（IMF）总裁拉加德证实，她将寻求第二个任期。拉加德还得到来自德国、中国、法国以及韩国的支持。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>新西兰的一个婚礼上，新人的朋友和家人表演了毛利人的哈卡舞在社交媒体上被广泛转发，点击数量达数百万。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_europe_migrants" target="bbc-mirror">法国总理：欧洲不能接收所有难民</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>瑞典维权工作者达林(Peter Dahlin)和瑞典籍的书商桂民海（中国官媒称桂敏海）的悔过视频分别于中国中央电视台播出，美国国务院表示关注同类事件。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_us_east_coast_snow_storm" target="bbc-mirror">美国东部沿海地区将遭遇超强暴风雪</a>
-</h2>
-<p>美国国家气象局说，美国中大西洋沿海地区数百万居民将遭遇超强暴风雪的侵袭。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
