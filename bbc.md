@@ -51,7 +51,7 @@
 </h2>
 <p>英国首相卡梅伦说，他希望能够在下个月的欧盟高峰会议上就自己提出的改革要求达成协议，从而为今年晚些时候计划在英国举行的全民公决做好准备。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_davos_li_yuanchao_stock" target="bbc-mirror">中国副主席李源潮说政府将继续监管股市</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>上海居民与分析人士对中国民众消费的看法。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160121_rsf_sanction_china_media" target="bbc-mirror">无国界记者呼吁欧盟制裁中国国家媒体</a>
 </h2>
