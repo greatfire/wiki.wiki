@@ -44,7 +44,7 @@
 </h2>
 <p>2013年以来，中国官方电视台接二连三地播出了涉案人员招供的内容。这些案件大多含有政治因素，这种控制舆论的战略让很多人想起毛泽东时代公开的自我批评会议。                China Central Television, via Associated Press                瑞典人彼得·达林，一个人权组织的创始人。图像截自中国中央电视台本周二晚播放的视频。                自2013年以来，中国官方电视台接二连三地播出了涉案人员与重罪嫌疑人招供的内容，他们涉及的都是一些具有政治因素的案件。播出时间往往是在他们出庭受审之前。这些供述突显了一种中国当局...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160122/c22demwomen/" target="nyt-mirror">克林顿陈年性丑闻殃及希拉里选情</a>
 </h2>
@@ -134,7 +134,7 @@
 </h2>
 <p>随着大宗商品及石油价格下跌，加元贬值，加拿大进口商品的价格显得格外夸张，许多新鲜蔬菜价格翻了数倍，成了“奢侈品”。不过，旅游业和服务业也从货币贬值中获益。                Dave Chan for The New York Times                渥太华食品杂货店McKeen Metro Glebe老板吉姆·麦基恩表示，他以前经历过高价。但他表示，这次是“一场完美风暴”。                                    Dave Chan for The New York Times                    加拿大渥太华一家...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20150724/c24planet/" target="nyt-mirror">NASA宣布发现与地球相似的新行星</a>
 </h2>
