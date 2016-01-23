@@ -17,6 +17,122 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hith?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平防伊 德黑兰献礼</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）伊朗和中国在两国领导人德黑兰会面之际宣布，中伊合作关系将走入"新纪元"。两国总共签署了17项合同,伊朗总统鲁哈尼（Hassan Rouhani）和中国国家主席习近平出席了签字仪式。项目包括在南部伊朗修建两座核电站以及伊朗长期向中国输送石油。</p>
+<p>
+伊朗总统鲁哈尼表示："这次两国峰会在伊朗履行核协议之后的背景下具有特殊的历史意义。标志着双边关系进入了一个新纪元。"</p>
+<p>
+<b>不止经济 还有政治合作</b></p>
+<p>
+除了签署确立经济合作关系的合同之外，两国还准备加强政治层的合作力度，尤其是在反恐方面。鲁哈尼表态称，必须帮助那些在地区内直接受到恐怖主义威胁的国家。但目前并不清楚鲁哈尼此番表态的具体所指。</p>
+<p>
+习近平表示和鲁哈尼的对话颇富成果。据包括"人民网"在内的中国媒体报道，习近平强调中伊两国在历史上没有战争纠葛，在现实中也没有"根本矛盾"。在伊朗核问题全面协议落实顺利的背景下，中国"欢迎伊朗以崭新姿态出现在地区和国际舞台"，并愿意努力推动两国在"政治、经贸、能源、基础设施、安全、人文等互利合作迈上新台阶。"</p>
+<p>
+<b>访问"新伊朗"的首位外国元首</b></p>
+<p>
+中国媒体报道称，鲁哈尼表示，习近平是伊朗核问题解决后首位到访伊朗的外国元首，这反映伊中积极友好关系的水平。伊方重视中方在国际事务中的重要作用，铭记中方长期以来给予的支持和帮助，感谢中方为推动伊朗核问题政治解决作出的贡献。新形势下，伊方愿同中方保持高层交往，深化经贸、投资、能源、金融、环保等领域合作，积极参与"一带一路"建设，密切双方在国际事务中沟通协调。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19000501/19000051" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19000051_401,00.jpg" alt="Xi Jinping Iran Hassan Rohani " title="中伊双方签署了多份合作文件"></a>
+<p>中伊双方签署了多份合作文件</p>
+</div> <p>
+随后，习近平和鲁哈尼共同见证了《中华人民共和国政府和伊朗伊斯兰共和国政府关于共同推进丝绸之路经济带和21世纪海上丝绸之路建设的谅解备忘录》的签署。除此以外，中伊双方还在能源、产能、金融、投资、通信、文化、司法、科技、新闻、海关、气候变化、人力资源等领域签署了多项双边合作文件。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%BC%80%E5%A7%8B%E8%AE%BF%E9%97%AE%E4%BC%8A%E6%9C%97-%E7%BB%8F%E6%B5%8E%E5%90%88%E4%BD%9C%E5%85%88%E8%B5%B0%E4%B8%80%E6%AD%A5/a-18999646" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平开始访问伊朗 经济合作先走一步</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家主席习近平已经于当地时间２２日晚抵达德黑兰，开始对伊朗进行国事访问。此访是中国国家主席时隔１４年再次访伊。在国际社会刚刚放松对伊朗制裁力度之际，习近平也深知“早起的鸟儿有虫吃 ”的道理。 (22.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%BB%BB%E5%8A%A1%E6%A3%98%E6%89%8B%E5%92%8C%E5%8C%97%E4%BA%AC%E5%A4%9A%E7%96%91%E5%A6%84%E6%83%B3/a-18996720" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：习近平任务棘手和北京多疑妄想</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家领导人习近平抵达中东之行的第二站。德语媒体认为他此行的任务艰巨。另外，外国人在央视认罪一事也受到德媒的密切关注。 (21.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BC%8A%E6%9C%97%E8%AE%A1%E5%88%92%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%90%88%E4%BD%9C%E5%BB%BA%E9%80%A0%E6%A0%B8%E7%94%B5%E7%AB%99/a-18989661" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伊朗计划与中国合作建造核电站</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>自从国际原子能机构宣布伊朗全面履行核协议后，作为回报，美欧决定取消对伊朗的相关经济制裁。伊朗表示将开展国际间的合作，尤其是与中国合作发展核电站。
+(19.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%9C%A8%E4%B8%AD%E4%B8%9C%E8%B5%B0%E5%B9%B3%E8%A1%A1%E6%9C%A8/a-18989511" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平在中东走“平衡木”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>习近平此次拜访埃及、伊朗和沙特三国的主要议程是建立更加紧密的经济关系。但专家指出，习近平不会成为沙特和伊朗之间的调和者。
+(19.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%BC%80%E5%90%AF%E4%BB%BB%E6%9C%9F%E5%86%85%E9%A6%96%E6%AC%A1%E4%B8%AD%E4%B8%9C%E8%A1%8C/a-18988368" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平开启任期内首次中东行</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>习近平以沙特阿拉伯为首站，开始了新年后的首次出访。启程前，习近平通过在当地媒体发表文章向沙特示好。在沙特与伊朗的激烈冲突中，中国选择“谁也不得罪。 (19.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E7%BE%8E%E8%A7%A3%E9%99%A4%E5%AF%B9%E4%BC%8A%E6%9C%97%E7%9A%84%E7%BB%8F%E6%B5%8E%E5%88%B6%E8%A3%81/a-18985097" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧美解除对伊朗的经济制裁</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧盟外交和安全政策高级代表莫盖里尼和伊朗外长扎里夫周六晚间在维也纳宣布，与伊朗核问题有关的经济和金融制裁得到解除。美国总统奥巴马也已签署行政命令，根据伊核协议规定取消对伊朗的经济制裁。 (17.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>伊朗总统鲁哈尼表示，中国将继续是伊朗领先的贸易伙伴。习近平则表态称，在国际组织合作方面，北京和德黑兰也会在地区层面上展开政治合作。这种合作不仅符合两国利益，以能够维护地区和平。</p>
+<p>
+14年来，习近平是第一位访问伊朗的中国国家元首。多年来，中国一直是伊朗最大的贸易伙伴。双边贸易额从上世纪７０年代的几千万美元增长到２０１４年的５１８亿美元。由于国际原油价格下滑，两国2015年的贸易额有所减少。但哪怕是在国际社会因伊朗核计划而加强对其经济制裁力度的2012年，中国仍继续从伊朗进口石油。鲁哈尼表示，在接下来的10年里，两国贸易总额将达到5550亿美元。</p>
+<p>
+<b>"忠实的合作伙伴"</b></p>
+<p>
+据新华社消息，目前有近百家中国公司活跃在中国与伊朗经贸合作的各个领域。包括高铁、油气、水电、化工、电信等。其中德黑兰地铁工程、奇瑞汽车园等项目"已成为中伊经贸合作的典范。"</p>
+<p>
+本周六，习近平还将与伊朗最高领袖哈梅内伊（Ayatollah Ali Khamenei）举行会晤。德新社报道称，习近平可能也会尝试在伊朗和沙特阿拉伯近期爆发的争端中进行调和。但到目前为止，他还没有就此进行公开表态。</p>
+<p>
+今年年初，沙特宣布处死多名什叶派反政府人士。导致伊朗示威者冲击沙特驻德黑兰大使馆。伊朗最高领袖哈梅内伊甚至将利雅得政权和"伊斯兰国"相提并论。沙特政府则反驳指责伊朗"无耻地"支持"恐怖主义"，威胁地区稳定。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19000501/18984847" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18984847_401,00.jpg" alt="Österreich Wien Atomverhandlungen USA Iran IAEA" title="2016年1月16日 欧盟和美国宣布解除对伊朗的经济制裁"></a>
+<p>2016年1月16日 欧盟和美国宣布解除对伊朗的经济制裁</p>
+</div> <p>
+德新社报道称，伊朗将中国视为忠实的合作伙伴。总统鲁哈尼表示中国在国际社会因核争端问题制裁伊朗时，中国仍然支持伊朗。所以，伊朗签署了核协议之后，中国仍将是伊朗的第一大贸易伙伴国。</p>
+<p>
+德新社的报道则指出，鲁哈尼的表态是伊朗的企业不愿意听到的。尤其是在核争端和国际经济制裁时期技术后，伊朗的企业家们更愿意和西方企业合作。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hir2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">跨年夜性侵 不只科隆有</a>
 </h2>
 <p>
@@ -310,7 +426,7 @@
 <em>使用我们的</em><em>App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><em><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></em><em>发送一封空白电子邮件就能得到软件和相关信息</em><em>！</em></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HikL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">加拿大校园枪击案 四死两伤</a>
 </h2>
@@ -336,7 +452,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HgSM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">工业4.0将成为就业杀手？</a>
 </h2>
@@ -386,7 +502,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HikM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞典外长向中国当局"要人"</a>
 </h2>
@@ -890,41 +1006,6 @@ rechts
 事实上，德国"寻求庇护福利法"规定的相当清楚：所有难民申请者可支配的收入和财富，包括其随行家人或亲属，在得到救济前都必须用完，包括支付在德住宿费。他们只允许保留350欧元，同每月的社会救济金相当。</p>
 <p>
 <i style='color: rgb(62, 62, 62); line-height: 25px; font-family: "MS Song", "MS Hei"; font-size: 17px;'>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HiCo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马和默克尔欲联手解决难民危机</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国总统奥巴马和联邦总理默克尔进行了一次电话交谈之后，美国总统府公布消息说，双方的谈话主要涉及生命受到战争威胁的成千上万难民的生存与保护问题。计划2月份在伦敦举行的叙利亚难民出资国会议将是进一步推动全球为解决难民危机进行努力的良好机会。</p>
-<p>
-德国联邦政府发言人塞伯特（Steffen Seibert）说，奥巴马已经承诺，美国政府将"务实"的参加出资国会议。在谈话中，默克尔总理向奥巴马总统阐述了2月4日将在伦敦举行的叙利亚问题出资国会议的目标。</p>
-<p>
-<b>谁来代表反对派出席会议？</b></p>
-<p>
-现在的迹象表明，有关旨在结束持续了近5年的
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E4%BB%8E%E4%B8%AD%E6%96%A1%E6%97%8B-%E5%8F%99%E6%94%BF%E5%BA%9C%E6%84%BF%E4%B8%8E%E5%8F%8D%E5%AF%B9%E6%B4%BE%E5%92%8C%E8%B0%88/a-18938187">叙利亚冲突的和平谈判</a>
-，前期筹备工作进展不顺。按照原计划，下周一（1月25日）就应在日内瓦开始谈判。联合国秘书长潘基文的一位发言人在纽约表示，原定1月25日召开的会议将向后推迟数日。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18997842/18971384" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18971384_404,00.jpg" alt="Syrien Zerstörung in Daraa" title="叙利亚内战造成的严重破坏"></a>
-<p>叙利亚内战造成的严重破坏</p>
-</div> <p>
-据悉，对出席日内瓦会议的
-<a href="http://dw.com/zh/%E5%8F%99%E5%88%A9%E4%BA%9A%E9%97%AE%E9%A2%98%E5%9B%BD%E9%99%85%E4%BC%9A%E8%AE%AE-%E5%90%84%E6%96%B9%E8%BE%BE%E6%88%90%E4%B8%80%E8%87%B4/a-18850636">叙利亚反对派代表的意见分歧</a>
-是导致会议被推迟的原因。沙特阿拉伯坚持让激进叛军组织如叙利亚自由军（Ahrar al-Scham）的代表出席会议，而俄罗斯则力主大马士革政府容忍的温和派反叛组织参加会议。土耳其反对库尔德民兵代表出席会议，西方却将库尔德民兵视为其打击圣战分子斗争中的重要盟友。阿萨德政府则表示，要根据出席会议的反对派代表名单来最后决定是否出席会议。</p>
-<p>
-自2011年叙利亚爆发内战以来，已经造成
-<a href="http://dw.com/zh/2015%E5%B9%B4%E5%8F%99%E5%88%A9%E4%BA%9A%E5%86%85%E6%88%98%E6%AD%BB%E4%BA%A1%E4%BA%BA%E6%95%B0%E8%B6%85%E8%BF%8755000/a-18953848">超过25万人丧生</a>
-。据联合国公布的数据，460万叙利亚人为躲避暴力逃亡国外，另有660万人在国内遭驱逐。目前大约1300万叙利亚人的生存依靠人道主义援助。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
