@@ -21,13 +21,13 @@
 </h2>
 <p>对于两名瑞典公民被中国拘留并在电视广播上公开认罪，瑞典外交部长玛戈特・瓦尔斯特伦（Margot Wallstrom）谴责中国，形容事件“不能接受”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160123_sweden_confession_response" target="bbc-mirror">瑞典外交部：达林与桂民海上电视认罪“不能接受”</a>
 </h2>
 <p>对于两名瑞典公民被中国拘留并在电视广播上公开认罪，瑞典外交部长玛戈特・瓦尔斯特伦（Margot Wallstrom）谴责中国，形容事件“不能接受”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_canada_school_shooting" target="bbc-mirror">加拿大发生校园枪击案致四人死</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>美国剥夺了5名俄罗斯的名誉领事资格，理由是俄罗斯骚扰美国在俄罗斯的雇员。俄罗斯在美国共有6名名誉领事。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_syrian_un_peacekeeper_germany" target="bbc-mirror">涉l联合国维和人员绑架 叙利亚人在德被捕</a>
 </h2>
