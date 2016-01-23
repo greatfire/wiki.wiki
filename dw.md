@@ -17,6 +17,43 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HikM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞典外长向中国当局"要人"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）瑞典外交部长瓦尔斯特伦对瑞典通讯社TT表示，"我们已经通过外交渠道表明这种行为是不能接受的。我们希望得到两人的信息，希望见到他们。"</p>
+<p>
+其中一名被拘留的是瑞典人权活动人士彼得·达林（Peter Dahlin），他在中国曾参与人权卫士紧急救援协会(Chinese Urgent Action Working Group)的工作。</p>
+<p>
+两周前，达林计划从北京飞往泰国，但在北京机场准备登机时被"带走"。</p>
+<p>
+央视周二（1月19日）播出达林为其行为道歉的视频片断。国家媒体新华社也引用该视频进行报道。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18999922/18993983" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18993983_401,00.jpg" alt="China Schweden Peter Dahlin Menschenrechtler festgenommen" title="瑞典人彼得·达林"></a>
+<p>瑞典人彼得·达林</p>
+</div> <p>
+此前，央视已播出香港铜锣湾书店老板、瑞典公民桂民海（报道称桂敏海）的"认罪"视频。他在电视上对自己十几年前的一次酒驾车祸行为表示"忏悔"，并声称不希望瑞典政府介入案件。</p>
+<p>
+法新社在相关报道中称，被迫公开认罪被认为是中国当局的常规做法。自从习近平2012年上台以来，这一做法再次出现"复苏"迹象。</p>
+<p>
+瑞典外交部长瓦尔斯特伦周五还表示，"达林和桂民海在电视上被迫认罪这种方式是完全不能被接受的。"</p>
+<p>
+北京很少指控外籍公民危害国家安全。危害国家安全罪名可以重判。</p>
+<p>
+欧盟一名发言人就达林在中国拘留事件发声明称，"欧盟希望事件能依据国际人权法规迅速的得到解决。"</p>
+<p>
+"达林先生被逮捕及拘留的事件，令人对中国对法制表现出的尊重和对国际人权应担负的责任感到质疑。"</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HifL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：“小红粉”不仅仅是笑话</a>
 </h2>
 <p>
@@ -866,51 +903,6 @@ rechts
 文章继续指出："中国当局打压公民社会、逮捕女权人士、宣布维权律师为国家公敌并对其起诉，而这些罪名让中国的长年观察者都震惊不已。国家电视台成为新的耻辱柱，距离开庭还有很长一段时间，被捕的人就要在电视上忏悔。这种手段让人不禁想到文革时期。现在看来中国安全机构在追捕异议人士时连香港和外国人也不会放过。"<br><br></p>
 <p>
 <em>[摘编自其它媒体，不代表德国之声观点]</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hhmp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">谋杀利特维年科“可能”由普京批准</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）负责利特维年科谋杀案法庭调查的英国法官罗伯特·欧文（Robert Owen)在调查报告中写道，毒死利特维年科很可能由俄罗斯联邦安全局授意并经得该局局长尼古拉·帕特鲁谢夫（Nikolai Patruschew）及俄罗斯总统普京批准。</p>
-<p>
-报告中被指参与谋杀的杜马议员安德烈·卢戈沃伊（Andrej Lugowoi)驳斥指控是"荒唐"的。他对俄罗斯国际文传电讯社表示，正如所料，报告没有轰动性，调查结果证明了伦敦反俄罗斯立场、英国人的偏执以及对利特维年科真正的死因缺乏兴趣。</p>
-<p>
-俄罗斯司法部发言人称该调查结果具有"政治动机"。一名不愿透露姓名的工作人员称，莫斯科不会因此对卢戈沃伊以及被同样指控谋杀的迪米特里·科夫图恩（Dmitri Kowtun) 展开司法程序。此外，俄罗斯宪法也不允许俄罗斯公民被引渡到国外接受可能的司法调查。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18996231/18366701" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18366701_404,00.jpg" alt="Russland Dmitry Kovtun Geschäftsmann Zeuge im Litwinenko Fall" title="迪米特里·科夫图恩（Dmitri Kowtun)"></a>
-<p>迪米特里·科夫图恩（Dmitri Kowtun)</p>
-</div> <p>
-<b>英外交官担心英俄关系恶化</b></p>
-<p>
-英国方面的法庭调查不同于司法程序，不具有直接的司法后果。调查结果可能给脆弱的俄英关系雪上加霜。《卫报》报道，英国外交官呼吁英国首相卡梅伦不要因此对俄罗斯采取强硬的制裁手段。</p>
-<p>
-<b>梅费尔区的绿茶</b></p>
-<p>
-前俄罗斯特工利特维年科2006年在一次神秘的谋杀事件中死亡。他可能在一家酒店里喝下了含有钚-210的茶 。这种高放射性物质非常罕见，只有核国家才有。</p>
-<p>
-利特维年科之前和莫斯科闹翻。1998年，他在莫斯科表示，俄罗斯联邦安全局派他去刺杀石油大亨波利斯·别列佐夫斯基（Boris Beresowski）。2000年底，他逃到伦敦并获得政治避难。他在一本书里写道，1999年俄罗斯居民楼的炸弹袭击是特工制造的，目的是为了发动第二次车臣战争找借口。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18996231/18995585" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18995585_404,00.jpg" alt="England Ergebnisse der gerichtlichen Untersuchung im Fall Litwinenko " title="亚历山大·利特维年科的遗孀玛丽娜·利特维年科"></a>
-<p>亚历山大·利特维年科的遗孀玛丽娜·利特维年科</p>
-</div> <p>
-2006年11月，也为英国情报机构军情六处服务的利特维年科在伦敦梅费尔区的千禧酒店和以前的同事安德烈·卢戈沃伊基及迪米特里·科夫图恩一起喝了茶。数小时后，他被送往医院，3周后去世。</p>
-<p>
-在病床上，亚历山大·利特维年科指责俄罗斯总统普京应对向他下毒负责。莫斯科反驳称没有参与谋杀。时至今日，没有明确证据证明莫斯科参与其中，该事件背景仍然扑朔迷离。</p>
-<p>
-这一事件导致伦敦与莫斯科的关系落入冰点。作为对俄罗斯拒绝引渡前特工、杜马议员安德烈·卢戈沃伊的反应，英国驱逐了俄罗斯外交官。莫斯科之后又驱逐了四名英国使馆工作人员。2010年，莫斯科和伦敦就重启双方关系达成一致。尽管如此，双方对这件案子仍存在长期分歧。</p>
-<p>
-<b><i>使用我们的</i></b><b><i>App</i></b><b><i>，阅读文章更方便！给</i></b><b><i>yingyong@dingyue.info</i></b><b> </b><b><i>发送一封空白电子邮件就能得到软件和相关信息！</i></b></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
