@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_usa_military_jet_crash_taiwan" target="bbc-mirror">台军官驾F16战机在美坠毁曝光“凤凰计划”</a>
+</h2>
+<p>一架出勤训练的美式F16战斗机坠毁于亚利桑那州附近的小镇，一名台籍军官罹难；事件具体印证了台空军在美国受训的“凤凰计划”存在。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160123_uk_eu-exit_campaign_group" target="bbc-mirror">英国即将成立新的脱离欧盟倡导组织</a>
+</h2>
+<p>有英国多个党派成员支持的组织“Grassroots Out”意在倡导英国退出欧盟，它即将在将在北安普敦郡进行成立仪式。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160123_sweden_confession_response" target="bbc-mirror">瑞典外交部：中国扣留达林与桂民海“不能接受”</a>
 </h2>
 <p>对于两名瑞典公民被中国拘留并在电视广播上公开认罪，瑞典外交部长玛戈特・瓦尔斯特伦（Margot Wallstrom）谴责中国，形容事件“不能接受”。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160122_chinese_english_enguage_essociation" target="bbc-mirror">建沟通桥梁 英中语言家协会在伦敦成立</a>
 </h2>
 <p>来自英国政治、经济、文化界的150多位嘉宾出席了当天的典礼仪式，并对协会未来发展给出了自己的建议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160122_vid_haka_video" target="bbc-mirror">视频：新西兰婚礼哈卡舞令新人落泪</a>
-</h2>
-<p>新西兰的一个婚礼上，新人的朋友和家人表演了毛利人的哈卡舞在社交媒体上被广泛转发，点击数量达数百万。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_europe_migrants" target="bbc-mirror">法国总理：欧洲不能接收所有难民</a>
-</h2>
-<p>瓦尔斯在瑞士达沃斯论坛期间接受BBC采访说，移民危机正严重威胁欧盟。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
