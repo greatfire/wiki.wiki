@@ -51,7 +51,7 @@
 </h2>
 <p>中国国家主席习近平抵达伊朗首都德黑兰进行短暂访问，希望加强两国经济合作联系。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_usa_military_jet_crash_taiwan" target="bbc-mirror">台军官驾F16战机在美坠毁曝光“凤凰计划”</a>
 </h2>
