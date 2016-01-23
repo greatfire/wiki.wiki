@@ -63,7 +63,7 @@
 </h2>
 <p>“霸王级”寒流来袭，令大中华地区气温骤降；另外，美国亦迎来超强暴风雪“乔纳斯”（Jonas）。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_china_xi_jinping_iran_visit" target="bbc-mirror">习近平抵达伊朗商讨经济合作关系</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>主办奥斯卡的美国影艺学院宣布，2020年之前，女性及少数族裔成员将会增加一倍。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160123_uk_eu-exit_campaign_group" target="bbc-mirror">英国即将成立新的脱离欧盟倡导组织</a>
 </h2>
