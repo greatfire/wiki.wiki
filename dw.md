@@ -75,7 +75,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HgN2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">走近马克斯－奥菲尔斯电影节</a>
 </h2>
@@ -170,7 +170,7 @@
 <em>使用我们的</em><em>App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><em><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></em><em>发送一封空白电子邮件就能得到软件和相关信息</em><em>！</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HikL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">加拿大校园枪击案 四死两伤</a>
 </h2>
@@ -196,7 +196,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HgSM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">工业4.0将成为就业杀手？</a>
 </h2>
@@ -246,7 +246,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HikM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞典外长向中国当局"要人"</a>
 </h2>
