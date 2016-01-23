@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_china_xi_iran_update" target="bbc-mirror">中国伊朗签署多项协议促进经贸关系</a>
+</h2>
+<p>中国国家主席习近平与伊朗总统鲁哈尼在德黑兰会晤；两国承诺建立更紧密政治经贸关系。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_world_us_nuclear_missile_damaged" target="bbc-mirror">美军：民兵三型核导弹曾因事故受损</a>
 </h2>
 <p>美国空军迟迟透露消息，一枚洲际核导弹曾因事故受损，幸好未造成任何人员伤亡。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160122_vid_us_storm" target="bbc-mirror">美国暴风雪来临 民众购物储备</a>
 </h2>
 <p>美国多地遭受暴风雪侵袭，首都华盛顿情况尤为严重。民众都在忙着购物储备，为暴风雪到来作应急准备。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_lagarde_imf" target="bbc-mirror">多国“力挺” 拉加德有望连任IMF总裁</a>
-</h2>
-<p>国际货币基金组织（IMF）总裁拉加德证实，她将寻求第二个任期。拉加德还得到来自德国、中国、法国以及韩国的支持。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
