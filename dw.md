@@ -913,7 +913,7 @@ rechts
 <b><i>使用我们的</i></b><b><i>App</i></b><b><i>，阅读文章更方便！给</i></b><b><i>yingyong@dingyue.info</i></b><b> </b><b><i>发送一封空白电子邮件就能得到软件和相关信息！</i></b></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>

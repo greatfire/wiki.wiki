@@ -33,13 +33,13 @@
 </h2>
 <p>不过，检方并没有说该叙利亚人为何会在德国，或者他是否前往德国寻求避难。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_syrian_un_peacekeeper_germany" target="bbc-mirror">涉联合国维和人员绑架 叙利亚人在德被捕</a>
 </h2>
 <p>不过，检方并没有说该叙利亚人为何会在德国，或者他是否前往德国寻求避难。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_sweden_embassy_china" target="bbc-mirror">瑞典驻华使馆对瑞典公民被拘表示关注</a>
 </h2>
