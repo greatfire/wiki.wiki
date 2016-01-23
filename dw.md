@@ -17,6 +17,81 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hir2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">跨年夜性侵 不只科隆有</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 西德电台、北德电台以及《南德意志报》的新闻调查团队了解到了德国联邦刑警总局的这份机密报告。这份报告是应各州内政部长的要求而撰写的。文件显示，跨年夜大规模性侵的范围比人们此前所料想的更为广泛；同时也指出并无有组织犯罪的迹象。</p>
+<p>
+这份报告主要调查了公共场所的群体性侵犯以及盗窃案件。调查结果显示，在巴伐利亚州跨年夜共有27起性侵及偷盗案件，主要发生在纽伦堡、慕尼黑两市。巴符州则有25起，柏林6起，黑森州31起。在不莱梅，虽然没有性侵报案，但是却有11起偷盗案件，作案人面向受害者跳舞，分散其注意力，伺机偷盗。此外，下萨克森、勃兰登堡、萨克森、莱茵兰-普法尔茨以及萨尔州也发生了零星的案件。</p>
+<p>
+案发数量最多的则是汉堡以及北威两州。前者共发生了195起案件，其中大部分都是纯粹的性侵案件；汉堡目前已经确认了8名嫌疑人的身份。</p>
+<p>
+北威州则在跨年夜发生了1076起此类案件，其中，科隆、杜塞尔多夫、比勒菲尔德是重灾区。北威州目前已经确定了72名嫌疑人的身份，其中12人为德国籍，其余60人则分别来自阿尔及利亚、伊拉克、阿富汗以及叙利亚。</p>
+<p>
+负责8座重要火车站治安的联邦警察部门也接到了43起报案。目前已经确定身份的嫌疑人则分属摩洛哥、阿尔及利亚以及突尼斯国籍。</p>
+<p>
+没有接到此类报案的只有梅前、萨安、石荷以及图林根四州。</p>
+<p>
+联邦刑警总局在报告中指出，此份文件的信息截止到1月13日；随着调查的继续进行，依然有可能发生变化。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19000336/18966617" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18966617_401,00.jpg" alt="Deutschland Köln HBF Vorplatz nach sexuellen Übergriffen" title="科隆火车站前广场是重灾区"></a>
+<p>科隆火车站前广场是重灾区</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E8%BF%91800%E6%8A%A5%E6%A1%88-8%E4%BA%BA%E8%A2%AB%E6%8B%98/a-18988116" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">科隆性骚扰事件：近800报案 8人被拘</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在科隆跨年夜大规模性骚扰事件后，已经接到766起报案，其中近500起是因为性犯罪。目前，总共八人被拘留，其中只有一人是因被指控性犯罪。 (18.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E5%A8%81%E5%B7%9E%E5%86%85%E6%94%BF%E9%83%A8%E9%95%BF%E6%89%B9%E8%AF%84%E7%A7%91%E9%9A%86%E8%AD%A6%E6%96%B9%E4%B8%A5%E9%87%8D%E5%A4%B1%E8%81%8C/a-18972493" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北威州内政部长批评科隆警方严重失职</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>北威州内政部长野格尔严词批评科隆警方，在跨年夜时误判应该部署的警力规模，导致许多女性遭到性侵犯。反对党则要求野格尔为有关错误道歉。
+(11.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%8F%B8%E6%B3%95%E9%83%A8%E9%95%BF%E7%A7%91%E9%9A%86%E8%B7%A8%E5%B9%B4%E5%A4%9C%E6%80%A7%E4%BE%B5%E4%BA%8B%E4%BB%B6%E5%BF%85%E6%9C%89%E9%A2%84%E8%B0%8B/a-18970058" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国司法部长：科隆跨年夜性侵事件必有预谋</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国联邦司法部长马斯认为，科隆跨年夜群体性侵是一起有组织有预谋的事件。德国司法部门正在调查幕后的组织者究竟是谁。 (10.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>作案人是谁</b></p>
+<p>
+在绝大多数案件中，受害人都是女性。而作案人大都是17~30岁间的年轻男子。报告中也可以看出，负责调查的相关部门似乎难以明确指出作案人的"移民或难民背景"，各州的描述也是五花八门。比如，巴符州在一起案件中写道：嫌疑犯分别是美国人以及阿尔及利亚人。但在另一起案件中，却只是笼统地写"嫌犯具有阿拉伯外貌"。</p>
+<p>
+汉堡方面则写"具有南方国家外貌特征的男子组成的小型团伙"，黑森州写"具有北非/阿拉伯/南欧/东欧外貌的男子"。北威州的描述更为模糊："外貌上具有移民背景"、"外国人相貌"，根本没有具体指出具体是怎样的相貌、究竟是怎样判定作案人的移民背景。</p>
+<p>
+在这份报告中，联邦刑警总局还提到了跨年夜发生在其他国家的此类案件。法国、希腊、瑞典、土耳其也有类似的性侵或盗抢案件，但规模都不及德国这般严重。不过，这份报告的境外部分，其信息来源都是公开媒体报道，而非安全机关的正式统计。</p>
+<p>
+按照计划，1月底，欧洲刑警组织将召开会议，旨在加强欧洲各国对此类案件的信息交换。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HipX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被批"太白"奥斯卡改革成员比例</a>
 </h2>
 <p>
@@ -851,82 +926,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HiCU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲还有救吗？</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)法国总理瓦尔斯(Manuel Valls)在论坛上悲观地说："欧洲一体化可能很快要完结。这不是几十年或者几年后发生的事情，而是很快。"瓦尔斯认为，欧洲各国是否能找到应对恐怖主义的共同道路，这是问题的关键；而难民问题也只有在各国共同行动时才能得以解决。法国总理还补充说，奥地利近日单方面宣布将关闭边境，这恰恰再次说明了欧洲各国的分歧。</p>
-<p>
-荷兰首相吕特(Mark Rutte)则说："时间紧迫，现在我们只有6至8周的时间来应对入境移民的问题。"他指出，2015年1月进入欧盟的难民数量为1600人，而今年1月至今，仅三个星期的时间就已经涌入了3.5万人。吕特说，随着春天的邻近，难民入境数量将急剧上升，欧洲届时将无法应对。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18997822/18995568" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18995568_404,00.jpg" alt="Schweiz Davos Weltwirtschaftsforum 2016 Wolfgang Schäuble" title="朔伊布勒：投资中东也是为了欧洲自己"></a>
-<p>朔伊布勒：投资中东也是为了欧洲自己</p>
-</div> <p>
-<b>德国财长：欧洲应投资帮助中东国家</b></p>
-<p>
-德国财政部长朔伊布勒(Wolfgang Schäuble)则建议大举增加投资规模，而投资地点则应该是难民的来源国。朔伊布勒解释说，这将有助于缓解欧盟外部边界所面临的压力，欧洲也不必变成一个密不透风的堡垒--希腊总理齐普拉斯(Alexis Tsipras)曾说，欧洲若变为堡垒，即为欧洲之耻辱。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%86%AC%E5%AD%A3%E8%BE%BE%E6%B2%83%E6%96%AF%E5%BC%80%E5%B9%95-%E9%AB%98%E5%85%8B%E5%91%BC%E5%90%81%E5%9B%A2%E7%BB%93%E5%BA%94%E5%AF%B9%E9%9A%BE%E6%B0%91%E9%97%AE%E9%A2%98/a-18994239" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">冬季达沃斯开幕 高克呼吁团结应对难民问题</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>2016年世界经济年会周三在瑞士达沃斯开幕。德国总统高克在开幕致词时表示，难民危机是欧洲史上最大的挑战。他呼吁欧洲团结，也提及了限制移民的必要性。 (20.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%9D%A2%E5%AF%B9%E9%9A%BE%E6%B0%91%E4%B8%8D%E6%96%AD%E6%B6%8C%E5%85%A5-%E5%BE%B7%E5%9B%BD%E5%BB%B6%E9%95%BF%E8%BE%B9%E6%A3%80/a-18996094" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">面对难民不断涌入 德国延长边检</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>伴随着大量难民不断涌入，德国内政部长德迈齐埃决定维持去年9月开始的边检，并称目前无法预见何时才会停止这一举措。
-(21.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A5%A5%E5%9C%B0%E5%88%A9%E5%88%B6%E5%AE%9A%E9%9A%BE%E6%B0%91%E4%B8%8A%E9%99%90/a-18993589" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥地利制定难民上限</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>奥地利制定了接收难民的上限，决定2016年只接收37500名申请庇护者。截至2019年年中，最多总共接收127500名难民。奥地利执政联盟就此作出了决定。
-(20.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-朔伊布勒承认，对中东国家大举投资需要很多钱，"其规模将比我们此前所料想的多得多；我们一直以为，中东以及非洲的问题不是我们的问题。但是现在却发现，这就是我们的问题，我们欧洲的问题。"</p>
-<p>
-德国财长同时也强调，对中东国家追加投资并不意味着背离近年来他所推崇的财政紧缩与改革政策。他说："我担心，整个欧洲都低估了全球快速变革所带来的巨大挑战。"</p>
-<p>
-<b>更多改革、更多竞争</b></p>
-<p>
-荷兰首相吕特也呼吁加大改革力度，从而让欧洲经济在全球保持竞争力。他说，欧洲经济的2/3尚未放开自由化；在数字经济、能源、服务业以及资本市场还有许多限制和壁垒。吕特认为，如果取消这些壁垒，欧洲市场真正实现一体化，欧洲经济总量还有望提高1.25万亿欧元--这相当于荷兰GDP的两倍。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18997822/18996225" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18996225_404,00.jpg" alt="Schweiz Weltwirtschaftsforum 2016 Davos David Cameron" title="卡梅伦：欧盟不改革，英国没准要退出"></a>
-<p>卡梅伦：欧盟不改革，英国没准要退出</p>
-</div> <p>
-同样大声疾呼欧盟改革的还有英国首相卡梅伦(David Cameron)。他指出："在科技以及生产效率方面，欧洲落后于美国。我们应该提升欧洲企业以及宏观经济体的竞争力，而不是限制其竞争力。"卡梅伦希望在2月举行的欧盟峰会上，各国能够就改革达成一致。他说：只有在达成一份令人满意的改革协议之前提下，他才能尽全力去说服英国公众(在全民公投中)支持英国留在欧盟内。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
