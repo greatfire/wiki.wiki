@@ -47,7 +47,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hiob?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾政局空窗期问题难解</a>
 </h2>
@@ -80,7 +80,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hins?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前南都编辑李新泰国失踪 疑遭中国绑架</a>
 </h2>
