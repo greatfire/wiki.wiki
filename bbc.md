@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_us_snow_update" target="bbc-mirror">暴风雪侵袭美国已造成9人丧生</a>
+</h2>
+<p>强暴雪肆虐美国，十州宣布紧急状态，成千上万住宅停电，数千航班取消，公路铁路瘫痪。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160123_bezos_rocket_relaunch" target="bbc-mirror">贝索斯可复用火箭完成二度升空回收</a>
+</h2>
+<p>亚马逊创始人贝索斯推动开发的“蓝色起源”可重复使用火箭再度完成发射回收使命。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_china_xi_iran_update" target="bbc-mirror">中国伊朗签署多项协议促进经贸关系</a>
 </h2>
 <p>中国国家主席习近平与伊朗总统鲁哈尼在德黑兰会晤；两国承诺建立更紧密政治经贸关系。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>随着欧洲对新移民涌入和性骚扰事件的担忧加剧，芬兰正尝试通过教育促进文化融合……</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_us_snowstorm" target="bbc-mirror">雪暴侵袭美国北部 危及华盛顿特区</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_sweden_embassy_china" target="bbc-mirror">瑞典驻华使馆对瑞典公民被拘表示关注</a>
 </h2>
 <p>在北京的瑞典大使馆对瑞典公民桂民海和达林在中国被拘禁的事情表示关注。此前，两人在中国媒体上均表示悔过。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_laos_party_congress" target="bbc-mirror">老挝共产党代表大会产生新领导人</a>
-</h2>
-<p>78岁的本扬当选在专家的预料之中。分析认为，这表明老挝共产党会继续控制权力，与此同时执行促进经济增长的政策。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160122_vid_us_storm" target="bbc-mirror">美国暴风雪来临 民众购物储备</a>
-</h2>
-<p>美国多地遭受暴风雪侵袭，首都华盛顿情况尤为严重。民众都在忙着购物储备，为暴风雪到来作应急准备。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
