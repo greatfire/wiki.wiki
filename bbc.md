@@ -33,7 +33,7 @@
 </h2>
 <p>2016年首场强雪暴在美国东岸肆虐，降雪深达60厘米。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_gal_winter_worldwide" target="bbc-mirror">图辑：寒流来袭 各地迎接迟来冬天</a>
 </h2>
