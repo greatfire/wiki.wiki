@@ -33,7 +33,7 @@
 </h2>
 <p>中国国家主席习近平与伊朗总统鲁哈尼在德黑兰会晤；两国承诺建立更紧密政治经贸关系。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_world_us_nuclear_missile_damaged" target="bbc-mirror">美军：民兵三型核导弹曾因事故受损</a>
 </h2>
