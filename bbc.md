@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_gal_winter_worldwide" target="bbc-mirror">图辑：寒流来袭 各地迎接迟来冬天</a>
+</h2>
+<p>“霸王级”寒流来袭，令大中华地区气温骤降；另外，美国亦迎来超强暴风雪“乔纳斯”（Jonas）。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_china_xi_jinping_iran_visit" target="bbc-mirror">习近平抵达伊朗商讨经济合作关系</a>
 </h2>
 <p>中国国家主席习近平抵达伊朗首都德黑兰进行短暂访问，希望加强两国经济合作联系。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_press_review" target="bbc-mirror">英媒：蔡英文无意制造轰动</a>
 </h2>
 <p>《经济学人》本周刊登文章说，蔡英文当选下届台湾总体“不是要试图制造大轰动”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_corruption_1bn" target="bbc-mirror">中国反腐：贪官贪污挪用公款“63亿”</a>
-</h2>
-<p>一份最新报告称，习近平上台展开反腐运动以来，落马贪官贪污挪用公款达63亿元人民币，约合10亿美元。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
