@@ -33,7 +33,7 @@
 </h2>
 <p>英国一名被控强奸女性的男子被判无罪，但他被命令若打算采取性行为，要提前24小时通知警察。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_usa_russian_consuls" target="bbc-mirror">美国剥夺了5名俄罗斯名誉领事的资格</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>78岁的本扬当选在专家的预料之中。分析认为，这表明老挝共产党会继续控制权力，与此同时执行促进经济增长的政策。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160122_vid_us_storm" target="bbc-mirror">美国暴风雪来临 民众购物储备</a>
 </h2>
