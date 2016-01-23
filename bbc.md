@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_poland_surveillance_law" target="bbc-mirror">波兰监控法案引发反政府抗议</a>
+</h2>
+<p>成千上万名波兰人在华沙和其他城市举行示威游行，抗议保守派政府的修改法律计划危害隐私和自由。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_france_calais_delay" target="bbc-mirror">移民闯入渡轮导致法国加莱港交通延误</a>
 </h2>
 <p>法国加莱市长布沙尔说，在大约50名移民闯入一艘渡轮之后，加莱港的港务服务受到影响，渡轮交通误点。</p>
@@ -26,6 +32,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_us_blizzard" target="bbc-mirror">美国东部暴风雪10个州宣布紧急状态</a>
 </h2>
 <p>随着一场巨大的狂风暴雪横扫美国东海岸，10个州宣布进入紧急状态，至少已经有10人死亡。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_us_blizzard" target="bbc-mirror">美国东部暴风雪11个州宣布紧急状态</a>
+</h2>
+<p>随着一场巨大的狂风暴雪横扫美国东海岸，11个州宣布进入紧急状态，已经有至少11人死亡。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -63,7 +75,7 @@
 </h2>
 <p>美国空军迟迟透露消息，一枚洲际核导弹曾因事故受损，幸好未造成任何人员伤亡。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_world_migrants_finland" target="bbc-mirror">国际纵横：教育移民适应西方社会</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_canada_school_shooting" target="bbc-mirror">加拿大发生校园枪击案致四人死</a>
 </h2>
 <p>加拿大总理特鲁多确认，西部省份萨斯喀彻温发生的校园枪击案已造成四人死亡，并有数人重伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_zika_travel_warnings" target="bbc-mirror">兹卡病毒继续扩散 美国增加旅行警告国家</a>
-</h2>
-<p>美国卫生当局已经将23个国家列入旅行警告范围，涵盖中南美洲、加勒比海、大洋洲和非洲国家。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160122_sex_order" target="bbc-mirror">法庭命令英国一男子作性事前要通知警察</a>
-</h2>
-<p>英国一名被控强奸女性的男子被判无罪，但他被命令若打算采取性行为，要提前24小时通知警察。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
