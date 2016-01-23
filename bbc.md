@@ -21,7 +21,7 @@
 </h2>
 <p>美国卫生当局已经将23个国家列入旅行警告范围，涵盖中南美洲、加勒比海、大洋洲和非洲国家。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_usa_russian_consuls" target="bbc-mirror">美国剥夺了5名俄罗斯名誉领事的资格</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>国际货币基金组织（IMF）总裁拉加德证实，她将寻求第二个任期。拉加德还得到来自德国、中国、法国以及韩国的支持。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160122_poland_british_troop" target="bbc-mirror">波兰称英军将从明年在波“永久驻军”</a>
 </h2>
