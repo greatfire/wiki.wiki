@@ -45,7 +45,7 @@
 </h2>
 <p>在北京的瑞典大使馆对瑞典公民桂民海和达林在中国被拘禁的事情表示关注。此前，两人在中国媒体上均表示悔过。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_laos_party_congress" target="bbc-mirror">老挝共产党代表大会产生新领导人</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>美国多地遭受暴风雪侵袭，首都华盛顿情况尤为严重。民众都在忙着购物储备，为暴风雪到来作应急准备。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_lagarde_imf" target="bbc-mirror">多国“力挺” 拉加德有望连任IMF总裁</a>
 </h2>
 <p>国际货币基金组织（IMF）总裁拉加德证实，她将寻求第二个任期。拉加德还得到来自德国、中国、法国以及韩国的支持。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160122_poland_british_troop" target="bbc-mirror">波兰称英军将从明年在波“永久驻军”</a>
 </h2>
