@@ -39,7 +39,7 @@
 </h2>
 <p>强暴雪肆虐美国，十州宣布紧急状态，成千上万住宅停电，数千航班取消，公路铁路瘫痪。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160123_bezos_rocket_relaunch" target="bbc-mirror">贝索斯可复用火箭完成二度升空回收</a>
 </h2>
