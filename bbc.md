@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/01/160123_entertainment_oscars_changes" target="bbc-mirror">奥斯卡：2020年前女性及少数族裔成员将翻倍</a>
+</h2>
+<p>主办奥斯卡的美国影艺学院宣布，2020年之前，女性及少数族裔成员将会增加一倍。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160123_uk_eu-exit_campaign_group" target="bbc-mirror">英国即将成立新的脱离欧盟倡导组织</a>
 </h2>
 <p>有英国多个党派成员支持的组织“Grassroots Out”意在倡导英国退出欧盟，它即将在将在北安普敦郡进行成立仪式。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_xi_jinping_iran" target="bbc-mirror">习近平即将访问伊朗 旨在加强双边关系</a>
 </h2>
 <p>据信，双方除了加强经济纽带外，还将讨论区域以及国际事务等方面的重大议题。中国希望能够说服伊朗加入上海合作组织。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160122_chinese_english_enguage_essociation" target="bbc-mirror">建沟通桥梁 英中语言家协会在伦敦成立</a>
-</h2>
-<p>来自英国政治、经济、文化界的150多位嘉宾出席了当天的典礼仪式，并对协会未来发展给出了自己的建议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
