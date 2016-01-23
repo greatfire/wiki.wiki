@@ -17,6 +17,82 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HivS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：全球经济引擎的“硬着陆”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国经济究竟糟糕到什么程度？根据本周北京公布的官方数据，2015年中国国内生产总值的增长率跌到25年来的最低谷。而从年初开始，中国股市的动荡混乱局面更是令全球金融市场忧心忡忡。德国"n-tv"电视台网页版发表了一篇署名评论文章，指出即使出现了疲态，中国的经济增长仍然比美国更为稳定。文章开篇写道："中国经济奇迹的繁荣期显然已经接近尾声。去年中国经济增长率仅为6.9%，低于国家制定的7%目标值。就在前年，中国的GDP还增长了7.3%。"</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9D%8E%E6%BA%90%E6%BD%AE%E5%8A%9B%E6%8C%BA%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E-%E8%A1%A8%E6%80%81%E5%B0%86%E7%BB%A7%E7%BB%AD%E5%B9%B2%E9%A2%84%E8%82%A1%E5%B8%82/a-18997132" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">李源潮力挺中国经济 表态将继续干预股市</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在此次达沃斯世界经济年会上，中国经济面临的巨大下行压力是与会者关注的焦点问题之一。代表中国政府出席会议的中国国家副主席李源潮表示，中国政府会继续干预股市，并“有信心、有能力保持经济中高速增长。” (21.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%A0%87%E5%87%86%E6%99%AE%E5%B0%94%E8%AD%A6%E7%A4%BA%E4%B8%AD%E5%9B%BD%E9%87%91%E8%9E%8D%E4%B8%9A%E9%A3%8E%E9%99%A9/a-18996872" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">标准普尔警示中国金融业风险</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国信用评级机构标准普尔（Standard & Poor's）警告称，中国的金融系统中存在着可观的风险，许多企业面临倒闭。而政府的改革措施更像“摸着石头过河”，会催生经济和政治上的风险 。 (21.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%8E%BB%E5%B9%B4gdp%E5%A2%9E%E9%95%BF%E5%88%9B25%E5%B9%B4%E6%9D%A5%E6%9C%80%E4%BD%8E/a-18988369" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国去年GDP增长创25年来最低</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家统计局本周二（1月19日）发布了2015年中国GDP数据。 (19.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E7%9A%84%E8%82%A1%E5%B8%82%E6%B5%81%E6%84%9F/a-18967571" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：中国的股市流感</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国股市本周启动两次熔断机制，德国达克思指数也应声下跌。德语媒体周五关注中国股市近期起伏动荡是否会对德国经济造成影响。 (08.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>作者接着笔锋一转指出："这样的数字从中国的情形来看，是疲弱而令人失望的，但是从国际标准来看，仍然是相对有力的增长，即使不能算是非常强劲。在所谓的金砖国家圈子内，目前也只有中国和印度仍然能够寄托希望。"</p>
+<p>
+文章继续阐述道，如果回顾中国经济过去几十年走过的历程就会发现，虽然其增长率如今降到了1990年来的最低水平，但是在此期间，从未出现过急剧的增长率下跌乃至经济萧条的景象。相比之下其它"金砖国家"的成绩单就逊色不少："印度在过去25年中，经济增长率曾经四度跌至4%以下；巴西在同样的时期内则曾经三次濒临经济停滞的边缘，并且在1990、1992和2009还出现过负增长。"</p>
+<p>
+而俄罗斯的情况就更糟了，文章指出："直到1999年，俄罗斯经济才从前苏联解体之后的剧变中恢复过来，开始出现增长。在2008年秋全球金融危机爆发之后，莫斯科再度面临经济萎缩的困境：2009年，俄罗斯经济总产值收缩了7.8%。2015年的经济数据目前俄罗斯尚未公布。 "</p>
+<p>
+即使作为全球头号经济大国，如果忽略经济发展水平和经济总量的绝对值，仅仅拿美国的经济增长率与中国进行直接的比较，也是相形见绌的："在过去25年中，美国未能成功避免经济萧条的出现。1991、2008和2009年，美国经济三次出现负增长，而且即使是在90年代末的好年景，GDP增长率也从未超出5%。"</p>
+<p>
+<b>"硬着陆"已不能避免？</b></p>
+<p>
+尽管中国经济增长率的绝对数据从实际比较来看并不差，然而北京亟需对经济结构进行改革，这也是不争的事实。尤其是金融系统，更是存在严重的问题。中国股市2016年并没有迎来新年"开门红"，而是连续出现急剧震荡，甚至引起了关于新一轮全球金融危机的恐惧。德国《世界报》在线版的一篇文章关注了这一发展，作者引用了金融投资大亨索罗斯（George Soros）在达沃斯世界经济论坛期间接受彭博社采访时说的话："硬着陆看来已经是不可避免了。……而且这并不是我的猜测，而是我眼前已经观察到的现实。"不过他也指出，中国仍然拥有足够的资金储备来应对这样的局面。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19000610/18624027" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18624027_404,00.jpg" alt="George Soros Stiftung " title="索罗斯：中国经济硬着陆已不可避免"></a>
+<p>索罗斯：中国经济硬着陆已不可避免</p>
+</div>
+<p>文章作者还指出，中国的企业普遍债台高筑，这也隐藏着巨大的威胁："根据国际清算银行（BIS）提供的数据，目前中国企业的负债总额已经达到中国经济总产值的160%左右。相比之下，德国企业的这一负债率才不到60%。……高负债会在中国经济的改革过程中产生杠杆效应，即使很小的经济增长率波动也会引发剧烈动荡。"</p>
+<p>
+除了股市的暴跌之外，人民币的贬值也在全世界引发了关于新一轮货币战争的担忧。知名的美国对冲基金经理人达里奥（Ray Dalio）指出，中国的资本外流是一大问题。《世界报》的文章引述了他的评价："中国必须要应对四大挑战：除了要阻止资本外流之外，还要对不良贷款进行结构重组，开放资本市场，以及改革经济结构。"</p>
+<p>
+<em>[摘编自其它媒体，不代表德国之声观点]</em></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hith?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平防伊 德黑兰献礼</a>
 </h2>
 <p>
@@ -539,7 +615,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hifu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平开始访问伊朗 经济合作先走一步</a>
 </h2>
@@ -962,50 +1038,6 @@ rechts
 当然，这将会非常困难。首先，两个议会都不承认新政府。位于的黎波里的伊斯兰武装已经警告说，如果内阁成员敢踏入利比亚国土的话，都要做好被逮捕的准备。</p>
 <p>
 <b><i>使用我们的</i></b><b><i>App</i></b><b><i>，阅读文章更方便！给</i></b><b><i>yingyong@dingyue.info </i></b><b><i>发送一封空白电子邮件就能得到软件和相关信息！</i></b></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HiIi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德两州收缴难民财物"充公"</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）巴伐利亚州内政部长海尔曼（Joachim Herrmann）周四（1月21日）对德国《图片报》表示，"难民在抵达巴伐利亚州难民接待中心后会被检查证件、贵重物品和随身携带现金"，"如果难民身上的现金和贵重物品总价值超过750欧元（约5300元）就会被没收。"</p>
-<p>
-该报还报道，除巴伐利亚州之外，德国南部的巴符州（Baden-Württemberg）也开始执行这一规定。所不同的是，抵达该州的新难民身上的贵重物品和现金总数不能超过350欧元。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18998208/18943848" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18943848_404,00.jpg" alt="Joachim Herrmann CSU Bayern " title="巴伐利亚州内政部长海尔曼"></a>
-<p>巴伐利亚州内政部长海尔曼</p>
-</div> <p>
-<b>"他们一直这么做！"</b></p>
-<p>
-巴符州移民局一名发言人向德国之声透露，尽管该州执行了这一规定，但警方对难民只是抽查而不是对每一个难民进行搜查。</p>
-<p>
-巴符州发言人克里斯托夫·哈林（Christoph Häring）表示，"警方没有针对难民的财产和贵重物品进行系统性检查。"</p>
-<p>
-实际上，这并不是什么新规定。巴伐利亚难民委员会的斯蒂芬·多瓦尔德（Stephan Dünnwald）表示，"他们（当局）一直这样做。"他说，"难民会得到一张政府开出的收据，上边列出国家每月为其支付的各项开支，每月每人400欧元左右。这是德国基本法中的一部分--与任何其他新的限制无关。"</p>
-<p>
-多瓦尔德补充说，"去年秋天一个志愿者给我打电话，告诉我检查中发现一个来自叙利亚的难民家庭身上带着1万欧元，并在边境处将1万欧元没收。这家人想知道，是否德国当局还能将这些钱还回来。""我在电话中说，现在不行。我想说的是，一个5口之家，按每个人400欧元的补贴计算，这笔钱仅够5个月的生活开支。"</p>
-<p>
-<b>"被迫进入一个被动的角色"</b></p>
-<p>
-巴符州则认为，没收的财物并不是简单地被"充公"，用于补贴政府为安置难民的开销。巴符州发言人克里斯托夫·哈林说，"难民进入德国后被分配到德国各个州。这笔钱也会跟随他们抵达接收难民的各地政府。如果难民在当地开银行帐户，存入帐户。当然在做整个费用预算时，这笔钱也会被考虑进去。</p>
-<p>
-巴伐利亚难民委员会的斯蒂芬·多瓦尔德的观点则不同，他人为,"大部分难民的财产已经被人贩子诈取，他们终于逃到了德国，现在还要被拿走他们剩下的'全部财产'。"</p>
-<p>
-多瓦尔德接着说，"这些难民之所以变成穷人是人为造成的，当然这所有的一切都是为了防止他们前往比利时、瑞典或欧洲其他地方。所有的一切都变得令他们更加困难--难民无法自主安排自己的生活、没有自己的一席之地、更别说是找工作了。他们不能自己决定任何事情。这就是德国保护难民的方式。"</p>
-<p>
-<b>法律依据</b></p>
-<p>
-事实上，德国"寻求庇护福利法"规定的相当清楚：所有难民申请者可支配的收入和财富，包括其随行家人或亲属，在得到救济前都必须用完，包括支付在德住宿费。他们只允许保留350欧元，同每月的社会救济金相当。</p>
-<p>
-<i style='color: rgb(62, 62, 62); line-height: 25px; font-family: "MS Song", "MS Hei"; font-size: 17px;'>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
