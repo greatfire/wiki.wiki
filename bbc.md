@@ -45,7 +45,7 @@
 </h2>
 <p>彭博社消息，为确保iPhone操作系统继续默认使用谷歌引擎，谷歌曾支付十亿美元。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_world_us_nuclear_missile_damaged" target="bbc-mirror">美军：民兵三型核导弹曾因事故受损</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>一架出勤训练的美式F16战斗机坠毁于亚利桑那州附近的小镇，一名台籍军官罹难；事件具体印证了台空军在美国受训的“凤凰计划”存在。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/01/160123_entertainment_oscars_changes" target="bbc-mirror">奥斯卡：2020年前女性及少数族裔成员将翻倍</a>
 </h2>
