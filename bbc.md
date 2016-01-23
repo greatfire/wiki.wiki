@@ -45,7 +45,7 @@
 </h2>
 <p>中国国家主席习近平与伊朗总统鲁哈尼在德黑兰会晤；两国承诺建立更紧密政治经贸关系。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160123_google_apple" target="bbc-mirror">谷歌付苹果十亿美元保iPhone搜索</a>
 </h2>
