@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_world_migrants_finland" target="bbc-mirror">国际纵横：教育移民适应西方社会</a>
+</h2>
+<p>随着欧洲对新移民涌入和性骚扰事件的担忧加剧，芬兰正尝试通过教育促进文化融合……</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_us_snowstorm" target="bbc-mirror">雪暴侵袭美国北部 危及华盛顿特区</a>
+</h2>
+<p>2016年首场强雪暴在美国东岸肆虐，降雪深达60厘米。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_gal_winter_worldwide" target="bbc-mirror">图辑：寒流来袭 各地迎接迟来冬天</a>
 </h2>
 <p>“霸王级”寒流来袭，令大中华地区气温骤降；另外，美国亦迎来超强暴风雪“乔纳斯”（Jonas）。</p>
@@ -69,7 +81,7 @@
 </h2>
 <p>美国卫生当局已经将23个国家列入旅行警告范围，涵盖中南美洲、加勒比海、大洋洲和非洲国家。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160122_sex_order" target="bbc-mirror">法庭命令英国一男子作性事前要通知警察</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160122_poland_british_troop" target="bbc-mirror">波兰称英军将从明年在波“永久驻军”</a>
 </h2>
 <p>波兰国防部宣布，从2017年开始，1000名英军将永久性的在波兰驻扎。英国国防部未予置评。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_new_zealand_sheep_stop_fugitives" target="bbc-mirror">新西兰警察高速追逃犯 羊群围堵立大功</a>
-</h2>
-<p>新西兰一司机由于驾驶超速被警察拦截，但之后警察发现他的车没有车牌，于是双方展开了一场惊心动魄的追逐大戏。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_press_review" target="bbc-mirror">英媒：蔡英文无意制造轰动</a>
-</h2>
-<p>《经济学人》本周刊登文章说，蔡英文当选下届台湾总体“不是要试图制造大轰动”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
