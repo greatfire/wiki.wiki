@@ -75,7 +75,7 @@
 </h2>
 <p>78岁的本扬当选在专家的预料之中。分析认为，这表明老挝共产党会继续控制权力，与此同时执行促进经济增长的政策。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160122_vid_us_storm" target="bbc-mirror">美国暴风雪来临 民众购物储备</a>
 </h2>
