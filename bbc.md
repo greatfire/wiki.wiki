@@ -63,7 +63,7 @@
 </h2>
 <p>随着欧洲对新移民涌入和性骚扰事件的担忧加剧，芬兰正尝试通过教育促进文化融合……</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_us_snowstorm" target="bbc-mirror">雪暴侵袭美国北部 危及华盛顿特区</a>
 </h2>

@@ -17,6 +17,68 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HiyZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">弗莱堡酒吧禁止难民入内引争议</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据弗莱堡当地媒体报道，夜总会经营者解释道，之所以限制难民入内是因为出现了女性遭到外国人性骚扰、扒窃和酒吧看门人被袭击的事件。但上述事件的当事人大多没有报警。据《巴登日报》（Badische Zeitung）报道，目前弗莱堡市几乎所有酒吧和迪厅都实行了对特定群体的入场限制。其中一家酒吧根据当晚的活动主题来决定是否允许外国人入内；而另一家俱乐部则要求所有客人出示特殊的入场券，只有明确表示抵制暴力和性别歧视的人才能得到这一入场券。</p>
+<p>
+<b>一概禁止所有难民入场与法律不符</b></p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%94%B7%E6%80%A7%E9%9A%BE%E6%B0%91%E6%B3%B3%E6%B1%A0%E5%86%85%E6%80%A7%E9%AA%9A%E6%89%B0-%E8%A2%AB%E4%B8%8B%E9%80%90%E5%AE%A2%E4%BB%A4/a-18982265" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">男性难民泳池内性骚扰 被下“逐客令”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>由于男性难民在游泳池内性骚扰女性，德国北威州博尔恩海姆市的公共泳池向男性难民发出了“逐客令”。狂欢节将至，已经有德国城市因为与难民有关的安保问题取消了狂欢节庆祝游行。 (15.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%A2%E6%81%A9%E6%B5%B7%E5%A7%86%E6%B8%B8%E6%B3%B3%E7%A6%81%E4%BB%A4%E4%B9%8B%E5%90%8E%E7%9A%84%E6%80%9D%E8%80%83/a-18995833" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">博尔恩海姆游泳禁令之后的思考</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>近日，博尔恩海姆市取消了对难民的游泳禁令，允许男性难民进入该市的游泳池。这一禁令曾经引起媒体的强烈反响，并引发了一系列后果。 (21.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E8%BF%91800%E6%8A%A5%E6%A1%88-8%E4%BA%BA%E8%A2%AB%E6%8B%98/a-18988116" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">科隆性骚扰事件：近800报案 8人被拘</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在科隆跨年夜大规模性骚扰事件后，已经接到766起报案，其中近500起是因为性犯罪。目前，总共八人被拘留，其中只有一人是因被指控性犯罪。 (18.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E9%9A%BE%E6%B0%91%E8%90%A5%E4%B8%AD%E7%8A%AF%E7%BD%AA%E7%8E%87%E6%98%8E%E6%98%BE%E5%A2%9E%E5%8A%A0/a-18985479" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国难民营中犯罪率明显增加</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国联邦刑警局局长慕尼希在接受《图片报》周日版采访时表示，德国难民营里的犯罪率“显著”增加，但是，犯罪案件的增长速度远远不及新来难民的增长速度。他不希望外界得出一个错误的印象。 (17.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>然而，这些俱乐部采取的措施其实是游走在法律边缘的。餐饮业不能够笼统地拒绝接待所有难民或其他带有移民背景的人，因为这侵犯了对方受到平等对待的权利。弗莱堡主管文化、社会和移民融入事务的副市长冯·基尔希巴赫（Ulrich von Kirchbach）在接受德新社采访时明确表示："歧视行为是被法律所禁止的。不能一概排除某一个群体的所有人。"这位来自社民党的市长强调，从总体上看，目前被安置在弗莱堡的大约3千多名难民都是"行为得体"的，尽管"害群之马"在哪里都有。</p>
+<p>
+冯·基尔希巴赫将酒吧经营者的上述措施称作"无助之举"。他将考虑是否要召集这些酒吧老板进行一次会谈。"弗莱堡的欢迎文化是深入人心的，但是在法律领域，我们也必须建立一种认可的文化。"</p>
+<p>
+据警方表示，目前对于外国移民实施性骚扰事件的报案数量并没有增加，在酒吧夜总会也是如此。"扒窃事件总是在发生的"，但是行窃者往往身份不明，也不一定就是外国人，警方发言人里斯克（Laura Riske）强调，禁止所有难民进入酒吧的行为是违法的。</p>
+<p>
+此前，北威州城市博尔恩海姆（Bornheim）曾一度禁止男性难民进入公共游泳池，成为媒体关注的焦点。在此之前发生了女性遭到性骚扰的事件。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HiyY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">拉加德：中国经济增长减速属正常现象</a>
 </h2>
 <p>
@@ -46,7 +108,7 @@
 拉加德在任内大力推动了将人民币纳入IMF特别提款权货币篮的决定，这一具有很大象征意义的进程得到了北京方面的欢迎。</p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HivS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：全球经济引擎的“硬着陆”</a>
 </h2>
@@ -313,7 +375,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HipX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被批"太白"奥斯卡改革成员比例</a>
 </h2>
@@ -969,31 +1031,6 @@ rechts
 因在担任法国财长期间，向法国一名商人贝尔纳·塔皮（Bernard Tapie）支付数亿欧元赔偿遭到质疑，将在法庭受审。2014年8月，法院以公职人员疏忽罪名对拉加德提出正式指控。拉加德表示上诉，称有信心赢得官司。8年前的这桩财务丑闻又回来了，当时拉加德在法国担任财长。法国总理瓦尔斯在达沃斯世界经济论坛间隙表示，法国对拉加德"很有信心"，我们会支持她。</p>
 <p>
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HiKq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国大学生在朝鲜被拘捕</a>
-</h2>
-<p>
-<p>
-<span lang="ZH">(德国之声中文网)朝鲜官方通讯社朝中社报道称，该名美国学生是以旅游名义进入朝鲜的。他因在朝鲜境内进行“反朝敌对活动”而被拘捕，他的目的是要“破坏国家的统一”。朝中社还表示，他受到美国政府的纵容和操控，但未澄清具体情况。</span></p>
-<p>
-<span lang="ZH">美国驻韩国首尔大使馆一名官员表示，他已经获悉该名学生被捕的消息。根据组织朝鲜旅游团的中国旅旅行社的说法，该名学生自1月2号已经被当局逮捕。</span></p>
-<p>
-<span lang="ZH"><strong>其他美国公民也遭朝鲜警方拘留</strong><br>
-仅在几天前，美国CNN电视台曾报道称，朝鲜当局指控一位韩裔美国公民在境内从事间谍活动，对其拘捕。</span></p>
-<p>
-<span lang="ZH">目前美国力图以更严厉的手段制裁朝鲜这个在很大程度上被孤立的国家。1月初平壤自称测试氢弹成功，国际专家对此消息持怀疑态度，并且认为，朝鲜实际上是又进行了一次原子弹爆炸试验。</span></p>
-
-<p>
-<span lang="ZH">联合国安理会已言辞犀利地对朝鲜的氢弹测试表示谴责。安理会的15个成员国表示，朝鲜的行为给世界和平与安全带来了明显的威胁，并宣布他们将加强对朝鲜的制裁力度。安理会常任理事国之一的中国作为平壤的亲密盟友，也对联合国的这一决定表示支持。</span></p>
-
-<p>
-<span lang="ZH"><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></span></p>
-<p>
-<span lang="ZH"> </span></p>
 
 </p>
 <p>
