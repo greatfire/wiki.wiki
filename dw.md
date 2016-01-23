@@ -17,6 +17,66 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hins?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前南都编辑李新泰国失踪 疑遭中国绑架</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)据美联社报道，李新妻子说，她的丈夫1月11日早上正在从曼谷开往泰国北部边境城市廊开的火车上，准备前往老挝。这也是两人最后一次联系。李新妻子还透露，在失踪前，李新正计划申请政治避难；由于签证因素，李新必须先离境，再从老挝入境泰国。</p>
+<p>
+现年37岁的李新是去年10月从中国逃往印度的。他曾对美联社透露，他出逃的原因是不愿再为国安部门充当线人。后者要求他搜集维权人士以及其他记者的信息。而在李新将一些信息披露给台湾政府部门后，国安人员威胁要将其监禁。李新于是出逃印度。由于印度没有为其延长签证，因此又在今年1月1日来到泰国。</p>
+<p>
+中国民主党东南亚分部负责人黎小龙21日对自由亚洲电台透露，泰国朋友曾向警方报案，但泰国警方不接受报案，反而称"应该去中国大使馆报案，由中国大使馆出门跟我们交涉。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19000140/19000153" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19000153_404,00.jpg" alt=" Li Xin Indien Journalist " title="去年11月，李新在美联社新德里办公室。"></a>
+<p>去年11月，李新在美联社新德里办公室。</p>
+</div> <p>
+<b>不愿合作</b></p>
+<p>
+早在2007年，李新就开设了一个网站，致力于构建公民社会。2008年，他也在刘晓波发起的《零八宪章》上签字。而在成为南都网的编辑后，李新称他时常将当局向报社发送的媒体管控指令透露给台湾政府。不过，台湾外交部拒绝证实这一消息。</p>
+<p>
+李新自称，国安部门要求其充当线人后，他没有向后者提供什么有用的信息。2013年夏天，当局一度以向台湾部门泄露信息为由将其拘禁，并威胁要判刑。李新在印度接受媒体采访时表示，2013年后，他依然不愿意向当局提供维权人士以及记者的信息；他说："我非常害怕，他们可以随时将我送入监狱。我不想和他们合作，但又觉得没有选择。"李新还表示，他相信有许多人都在为中国当局充当线人，"但我无法成为那样的人。" </p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%96%B0%E5%8D%8E%E7%A4%BE%E7%A7%B0%E9%93%9C%E9%94%A3%E6%B9%BE%E4%B9%A6%E5%BA%97%E8%80%81%E6%9D%BF%E5%9B%A0%E8%BD%A6%E7%A5%B8%E6%A1%88%E5%9B%9E%E5%86%85%E5%9C%B0%E8%87%AA%E9%A6%96/a-18985692" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">新华社称铜锣湾书店老板因车祸案回内地自首</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家通讯社新华社周日晚间发表文章称，香港“铜锣湾书店”老板桂民海因为一件十几年前发生的车祸案回内地自首。文章中所写的当事人名字为“桂敏海”。 (17.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%A6%99%E6%B8%AF%E6%B0%91%E4%B8%BB%E5%9B%A2%E4%BD%93%E6%8A%97%E8%AE%AE%E5%8F%88%E4%B8%80%E7%A6%81%E4%B9%A6%E4%B9%A6%E5%95%86%E5%A4%B1%E8%B8%AA/a-18954441" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">香港民主团体抗议又一“禁书”书商失踪</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>以销售中国大陆禁书闻名的香港铜锣湾书店又一名工作人员日前失联，这已是3个月来这家书店失踪的第5名员工。香港泛民议员何俊仁表示，这一消息令人震惊。
+(01.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>跨国执法？</b></p>
+<p>
+中国当局通过线人来了解敏感人物的动态并非个别现象。就在去年，6名定居加拿大的维吾尔裔人士在前往中国时遭到当局拘禁，后者要求这六人在加拿大刺探同情维吾尔人士的信息。</p>
+<p>
+而在近期，中国当局也屡遭外界怀疑在东南亚跨国绑架敏感人士。去年10月，香港书商桂敏海在泰国度假村突然失踪；而本周，他在央视露面，称他在十多年前于大陆交通肇事，此次回大陆是来自首。桂敏海是香港一书店老板，该店以销售"禁书"闻名。书店的一些其他员工也都离奇失踪。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HgN2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">走近马克斯－奥菲尔斯电影节</a>
 </h2>
 <p>
@@ -852,45 +912,6 @@ rechts
 <b>巴黎只是一个开端？ </b></p>
 <p>
 欧盟反恐特使克尔乔夫（Gilles de Kerchove）此间发出警告，"伊斯兰国"追随者有可能继续在欧洲制造袭击事件。他说："伊斯兰国"面临的压力越大，该组织就会越频繁地试图在西方制造袭击事件，以证明其成功。"克尔乔夫说，人们担心再次发生类似去年11月13日导致130人丧生的巴黎恐怖袭击事件。</p>
-<p>
-<i style='color: rgb(62, 62, 62); line-height: 25px; font-family: "MS Song", "MS Hei"; font-size: 17px;'>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hi5e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北约酝酿打击“伊斯兰国”行动</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）北约是否将直接参加打击恐怖组织"伊斯兰国"的战斗？位于布鲁塞尔的北约总部证实收到来自美国的相关询问。北约一位发言人说，目前北约伙伴正在讨论这一问题。</p>
-<p>
-据来自官方的消息，讨论的具体问题是北约提供其预警飞机。装备着雷达和通讯设备的预警飞机可以作为"飞行作战指挥部"协调对叙利亚和伊拉克恐怖分子阵地的空袭。</p>
-<p>
-如果北约成员国同意参加战斗，预计德国士兵也会参加行动。据
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%AE%AE%E4%BC%9A%E6%89%B9%E5%87%86%E6%B4%BE%E5%85%B5%E5%8F%82%E4%B8%8E%E6%89%93%E5%87%BB%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD/a-18894434">德国联邦国防军</a>
-公布的消息，北约预警机飞行大队目前共有16架飞机，三分之一的驾驶员来自德国联邦国防军。</p>
-<p>
-<b>北约参战是否有碍和平？</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18997398/18967335" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18967335_404,00.jpg" alt="Deutschland Fliegerhorst Jagel Start Tornado-Aufklärungsjet" title="德国狂风式侦查机"></a>
-<p>德国狂风式侦查机</p>
-</div>
-<p>北约迄今没有参加打击"伊斯兰国"联盟。北约成员国仅各自以国家的名义采用不同的方式方法为打击"伊斯兰国"的斗争提供支持。例如不久前德国派遣狂风式侦察机参加打击"伊斯兰国"的行动，还为库尔德反"伊斯兰国"武装提供武器。</p>
-<p>
-德国联邦政府迄今为北约没有直接参加打击"伊斯兰国"的行动表示赞赏。理由是正式的联盟行动有可能防碍叙利亚冲突的和平解决。此外，阿拉伯地区的反"伊斯兰国"联盟成员也持保留态度。</p>
-<p>
-美国国务卿克里（ John Kerry）认为，打击圣战者的斗争未来数月内将取得决定性胜利。他在瑞士达沃斯参加世界经济年会之际表示，"我相信，到2016年年底我们将能够达到大规模削弱叙利亚和伊拉克的"伊斯兰国"武装的目标 。"</p>
-<p>
-<b>巴黎只是一个开端？ </b></p>
-<p>
-欧盟反恐特使克尔乔夫（Gilles de Kerchove）此间发出警告，"伊斯兰国"追随者有可能继续在欧洲制造袭击事件。他说："伊斯兰国"面临的压力越大，该组织就会越频繁地试图在西方制造袭击事件，以证明其成功。"克尔乔夫说，人们担心再次发生类似去年11月13日导致130人丧生的
-<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E8%A2%AD%E5%87%BB%E6%A1%88%E7%8A%AF%E6%9B%BE%E4%BD%8F%E5%BE%B7%E5%9B%BD%E9%9A%BE%E6%B0%91%E8%90%A5/a-18969736">巴黎恐怖袭击事件</a>
-。</p>
 <p>
 <i style='color: rgb(62, 62, 62); line-height: 25px; font-family: "MS Song", "MS Hei"; font-size: 17px;'>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>

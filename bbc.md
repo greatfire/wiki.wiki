@@ -21,7 +21,7 @@
 </h2>
 <p>随着欧洲对新移民涌入和性骚扰事件的担忧加剧，芬兰正尝试通过教育促进文化融合……</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_us_snowstorm" target="bbc-mirror">雪暴侵袭美国北部 危及华盛顿特区</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>加拿大总理特鲁多确认，西部省份萨斯喀彻温发生的校园枪击案已造成四人死亡，并有数人重伤。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_zika_travel_warnings" target="bbc-mirror">兹卡病毒继续扩散 美国增加旅行警告国家</a>
 </h2>
