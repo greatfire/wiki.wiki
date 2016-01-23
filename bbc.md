@@ -45,7 +45,7 @@
 </h2>
 <p>亚马逊创始人贝索斯推动开发的“蓝色起源”可重复使用火箭再度完成发射回收使命。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_china_xi_iran_update" target="bbc-mirror">中国伊朗签署多项协议促进经贸关系</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>“霸王级”寒流来袭，令大中华地区气温骤降；另外，美国亦迎来超强暴风雪“乔纳斯”（Jonas）。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_china_xi_jinping_iran_visit" target="bbc-mirror">习近平抵达伊朗商讨经济合作关系</a>
 </h2>
