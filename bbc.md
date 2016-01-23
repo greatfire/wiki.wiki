@@ -27,7 +27,7 @@
 </h2>
 <p>美国剥夺了5名俄罗斯的名誉领事资格，理由是俄罗斯骚扰美国在俄罗斯的雇员。俄罗斯在美国共有6名名誉领事。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_syrian_un_peacekeeper_germany" target="bbc-mirror">涉l联合国维和人员绑架 叙利亚人在德被捕</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>《经济学人》本周刊登文章说，蔡英文当选下届台湾总体“不是要试图制造大轰动”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_corruption_1bn" target="bbc-mirror">中国反腐：贪官贪污挪用公款“63亿”</a>
 </h2>
