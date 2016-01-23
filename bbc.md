@@ -69,7 +69,7 @@
 </h2>
 <p>波兰国防部宣布，从2017年开始，1000名英军将永久性的在波兰驻扎。英国国防部未予置评。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_new_zealand_sheep_stop_fugitives" target="bbc-mirror">新西兰警察高速追逃犯 羊群围堵立大功</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>来自英国政治、经济、文化界的150多位嘉宾出席了当天的典礼仪式，并对协会未来发展给出了自己的建议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160122_vid_haka_video" target="bbc-mirror">视频：新西兰婚礼哈卡舞令新人落泪</a>
 </h2>
