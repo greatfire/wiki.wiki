@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_us_blizzard" target="bbc-mirror">美国东部暴风雪10个州宣布紧急状态</a>
+</h2>
+<p>随着一场巨大的狂风暴雪横扫美国东海岸，10个州宣布进入紧急状态，至少已经有10人死亡。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160123_uk_lottery_ticket_washed" target="bbc-mirror">3千万英镑彩票“放在牛仔裤里洗过了”</a>
 </h2>
 <p>英国一名女子出面认领高达3,300万英镑国家乐透彩票头奖，但是她说彩票放在一条牛仔裤里一起洗过而看不清了。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>“霸王级”寒流来袭，令大中华地区气温骤降；另外，美国亦迎来超强暴风雪“乔纳斯”（Jonas）。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_china_xi_jinping_iran_visit" target="bbc-mirror">习近平抵达伊朗商讨经济合作关系</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_usa_russian_consuls" target="bbc-mirror">美国剥夺了5名俄罗斯名誉领事的资格</a>
 </h2>
 <p>美国剥夺了5名俄罗斯的名誉领事资格，理由是俄罗斯骚扰美国在俄罗斯的雇员。俄罗斯在美国共有6名名誉领事。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_syrian_un_peacekeeper_germany" target="bbc-mirror">涉l联合国维和人员绑架 叙利亚人在德被捕</a>
-</h2>
-<p>不过，检方并没有说该叙利亚人为何会在德国，或者他是否前往德国寻求避难。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
