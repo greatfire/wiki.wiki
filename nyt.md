@@ -86,7 +86,7 @@
 </h2>
 <p>新研究发现，运动前做拉伸运动单次超过60秒可能会暂时抑制身体爆发力，但短暂拉伸继之以慢跑等热身运动，的确有助于身体健康。（中文网欢迎读者试译本文。）                    Illustration by Sam Island                                        摘要：曾有研究对运动前拉伸的好处提出了质疑，研究称，单次拉伸超过60秒，可能会暂时性抑制身体爆发力。但在现实中，很少有人会拉伸那么久。相反，短暂拉伸，继之以慢跑等热身动作，的确有助于降低运动损伤风险。For generations, gym students were taugh...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160122/c22chinacorrupt/" target="nyt-mirror">“老虎苍蝇”数据库：盘点中国落马官员</a>
 </h2>
