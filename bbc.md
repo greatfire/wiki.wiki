@@ -39,7 +39,7 @@
 </h2>
 <p>美国卫生当局已经将23个国家列入旅行警告范围，涵盖中南美洲、加勒比海、大洋洲和非洲国家。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160122_sex_order" target="bbc-mirror">法庭命令英国一男子作性事前要通知警察</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>在北京的瑞典大使馆对瑞典公民桂民海和达林在中国被拘禁的事情表示关注。此前，两人在中国媒体上均表示悔过。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_laos_party_congress" target="bbc-mirror">老挝共产党代表大会产生新领导人</a>
 </h2>
