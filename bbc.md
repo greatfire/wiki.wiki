@@ -27,25 +27,25 @@
 </h2>
 <p>主办奥斯卡的美国影艺学院宣布，2020年之前，女性及少数族裔成员将会增加一倍。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160123_uk_eu-exit_campaign_group" target="bbc-mirror">英国即将成立新的脱离欧盟倡导组织</a>
 </h2>
 <p>有英国多个党派成员支持的组织“Grassroots Out”意在倡导英国退出欧盟，它即将在将在北安普敦郡进行成立仪式。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160123_sweden_confession_response" target="bbc-mirror">瑞典外交部：中国扣留达林与桂民海“不能接受”</a>
 </h2>
 <p>对于两名瑞典公民被中国拘留并在电视广播上公开认罪，瑞典外交部长玛戈特・瓦尔斯特伦（Margot Wallstrom）谴责中国，形容事件“不能接受”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160123_sweden_confession_response" target="bbc-mirror">瑞典外交部：达林与桂民海上电视认罪“不能接受”</a>
 </h2>
 <p>对于两名瑞典公民被中国拘留并在电视广播上公开认罪，瑞典外交部长玛戈特・瓦尔斯特伦（Margot Wallstrom）谴责中国，形容事件“不能接受”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_canada_school_shooting" target="bbc-mirror">加拿大发生校园枪击案致四人死</a>
 </h2>
@@ -69,19 +69,19 @@
 </h2>
 <p>美国剥夺了5名俄罗斯的名誉领事资格，理由是俄罗斯骚扰美国在俄罗斯的雇员。俄罗斯在美国共有6名名誉领事。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_syrian_un_peacekeeper_germany" target="bbc-mirror">涉l联合国维和人员绑架 叙利亚人在德被捕</a>
 </h2>
 <p>不过，检方并没有说该叙利亚人为何会在德国，或者他是否前往德国寻求避难。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_syrian_un_peacekeeper_germany" target="bbc-mirror">涉联合国维和人员绑架 叙利亚人在德被捕</a>
 </h2>
 <p>不过，检方并没有说该叙利亚人为何会在德国，或者他是否前往德国寻求避难。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_sweden_embassy_china" target="bbc-mirror">瑞典驻华使馆对瑞典公民被拘表示关注</a>
 </h2>
