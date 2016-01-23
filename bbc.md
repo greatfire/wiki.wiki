@@ -39,7 +39,7 @@
 </h2>
 <p>美国剥夺了5名俄罗斯的名誉领事资格，理由是俄罗斯骚扰美国在俄罗斯的雇员。俄罗斯在美国共有6名名誉领事。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_syrian_un_peacekeeper_germany" target="bbc-mirror">涉l联合国维和人员绑架 叙利亚人在德被捕</a>
 </h2>
