@@ -57,7 +57,7 @@
 </h2>
 <p>“霸王级”寒流来袭，令大中华地区气温骤降；另外，美国亦迎来超强暴风雪“乔纳斯”（Jonas）。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_china_xi_jinping_iran_visit" target="bbc-mirror">习近平抵达伊朗商讨经济合作关系</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>有英国多个党派成员支持的组织“Grassroots Out”意在倡导英国退出欧盟，它即将在将在北安普敦郡进行成立仪式。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160123_sweden_confession_response" target="bbc-mirror">瑞典外交部：中国扣留达林与桂民海“不能接受”</a>
 </h2>
