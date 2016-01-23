@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160123_uk_lottery_ticket_washed" target="bbc-mirror">3千万英镑彩票“放在牛仔裤里洗过了”</a>
+</h2>
+<p>英国一名女子出面认领高达3,300万英镑国家乐透彩票头奖，但是她说彩票放在一条牛仔裤里一起洗过而看不清了。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_us_snow_update" target="bbc-mirror">暴风雪侵袭美国已造成9人丧生</a>
 </h2>
 <p>强暴雪肆虐美国，十州宣布紧急状态，成千上万住宅停电，数千航班取消，公路铁路瘫痪。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>中国国家主席习近平抵达伊朗首都德黑兰进行短暂访问，希望加强两国经济合作联系。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_usa_military_jet_crash_taiwan" target="bbc-mirror">台军官驾F16战机在美坠毁曝光“凤凰计划”</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_syrian_un_peacekeeper_germany" target="bbc-mirror">涉l联合国维和人员绑架 叙利亚人在德被捕</a>
-</h2>
-<p>不过，检方并没有说该叙利亚人为何会在德国，或者他是否前往德国寻求避难。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_syrian_un_peacekeeper_germany" target="bbc-mirror">涉联合国维和人员绑架 叙利亚人在德被捕</a>
 </h2>
 <p>不过，检方并没有说该叙利亚人为何会在德国，或者他是否前往德国寻求避难。</p>
 <p>
