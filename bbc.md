@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_france_calais_delay" target="bbc-mirror">移民闯入渡轮导致法国加莱港交通延误</a>
+</h2>
+<p>法国加莱市长布沙尔说，在大约50名移民闯入一艘渡轮之后，加莱港的港务服务受到影响，渡轮交通误点。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_us_blizzard" target="bbc-mirror">美国东部暴风雪10个州宣布紧急状态</a>
 </h2>
 <p>随着一场巨大的狂风暴雪横扫美国东海岸，10个州宣布进入紧急状态，至少已经有10人死亡。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>中国国家主席习近平与伊朗总统鲁哈尼在德黑兰会晤；两国承诺建立更紧密政治经贸关系。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160123_google_apple" target="bbc-mirror">谷歌付苹果十亿美元保iPhone搜索</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160122_sex_order" target="bbc-mirror">法庭命令英国一男子作性事前要通知警察</a>
 </h2>
 <p>英国一名被控强奸女性的男子被判无罪，但他被命令若打算采取性行为，要提前24小时通知警察。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_usa_russian_consuls" target="bbc-mirror">美国剥夺了5名俄罗斯名誉领事的资格</a>
-</h2>
-<p>美国剥夺了5名俄罗斯的名誉领事资格，理由是俄罗斯骚扰美国在俄罗斯的雇员。俄罗斯在美国共有6名名誉领事。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
