@@ -57,7 +57,7 @@
 </h2>
 <p>一架出勤训练的美式F16战斗机坠毁于亚利桑那州附近的小镇，一名台籍军官罹难；事件具体印证了台空军在美国受训的“凤凰计划”存在。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/01/160123_entertainment_oscars_changes" target="bbc-mirror">奥斯卡：2020年前女性及少数族裔成员将翻倍</a>
 </h2>
