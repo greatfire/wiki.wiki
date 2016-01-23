@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_china_xi_jinping_iran_visit" target="bbc-mirror">习近平抵达伊朗商讨经济合作关系</a>
+</h2>
+<p>中国国家主席习近平抵达伊朗首都德黑兰进行短暂访问，希望加强两国经济合作联系。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_usa_military_jet_crash_taiwan" target="bbc-mirror">台军官驾F16战机在美坠毁曝光“凤凰计划”</a>
 </h2>
 <p>一架出勤训练的美式F16战斗机坠毁于亚利桑那州附近的小镇，一名台籍军官罹难；事件具体印证了台空军在美国受训的“凤凰计划”存在。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160122_corruption_1bn" target="bbc-mirror">中国反腐：贪官贪污挪用公款“63亿”</a>
 </h2>
 <p>一份最新报告称，习近平上台展开反腐运动以来，落马贪官贪污挪用公款达63亿元人民币，约合10亿美元。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_xi_jinping_iran" target="bbc-mirror">习近平即将访问伊朗 旨在加强双边关系</a>
-</h2>
-<p>据信，双方除了加强经济纽带外，还将讨论区域以及国际事务等方面的重大议题。中国希望能够说服伊朗加入上海合作组织。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
