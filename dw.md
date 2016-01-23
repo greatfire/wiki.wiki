@@ -180,6 +180,93 @@ rechts
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1Hifu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平开始访问伊朗 经济合作先走一步</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）伊斯兰共和国通讯社报道称，陪伴习近平访问伊朗的包括3名副总理和6名部长。此外，一同抵达的还包括一个高规格的商务代表团。伊朗外长扎里夫（Mohammad Javad Zarif）赶赴机场迎接习近平一行。</p>
+<p>
+在抵达德黑兰之前，刚刚结束对沙特和埃及访问的习近平继续演沿袭了此行在目的地国家媒体发表署名文章的做法，向伊朗表示友好。习近平在为《伊朗报》撰写题为"共创中伊关系美好明天"的文章中指出，这是他第一次访问伊朗。但"同很多中国人一样，我对你们古老而美丽的国度并不陌生，因为丝绸之路早就把我们两个伟大民族联结在一起。史书记载下一个又一个精彩故事。"</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%9C%A8%E4%B8%AD%E4%B8%9C%E8%B5%B0%E5%B9%B3%E8%A1%A1%E6%9C%A8/a-18989511" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平在中东走“平衡木”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>习近平此次拜访埃及、伊朗和沙特三国的主要议程是建立更加紧密的经济关系。但专家指出，习近平不会成为沙特和伊朗之间的调和者。
+(19.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%BC%80%E5%90%AF%E4%BB%BB%E6%9C%9F%E5%86%85%E9%A6%96%E6%AC%A1%E4%B8%AD%E4%B8%9C%E8%A1%8C/a-18988368" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平开启任期内首次中东行</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>习近平以沙特阿拉伯为首站，开始了新年后的首次出访。启程前，习近平通过在当地媒体发表文章向沙特示好。在沙特与伊朗的激烈冲突中，中国选择“谁也不得罪。 (19.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BC%8A%E6%9C%97%E8%AE%A1%E5%88%92%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%90%88%E4%BD%9C%E5%BB%BA%E9%80%A0%E6%A0%B8%E7%94%B5%E7%AB%99/a-18989661" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伊朗计划与中国合作建造核电站</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>自从国际原子能机构宣布伊朗全面履行核协议后，作为回报，美欧决定取消对伊朗的相关经济制裁。伊朗表示将开展国际间的合作，尤其是与中国合作发展核电站。
+(19.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B8%AD%E4%B8%9C%E6%9C%89%E9%A3%8E%E9%99%A9%E4%BD%86%E6%98%AF%E5%8F%AF%E6%8E%A7/a-18986549" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：中东有风险，但是可控</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家主席习近平1月19日起对中东3国开始正式访问。中国是否开始了更为积极主动的中东政策？中国国际问题研究所中东研究中心主任李国富接受了德国之声采访。 (18.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E7%BE%8E%E8%A7%A3%E9%99%A4%E5%AF%B9%E4%BC%8A%E6%9C%97%E7%9A%84%E7%BB%8F%E6%B5%8E%E5%88%B6%E8%A3%81/a-18985097" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧美解除对伊朗的经济制裁</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧盟外交和安全政策高级代表莫盖里尼和伊朗外长扎里夫周六晚间在维也纳宣布，与伊朗核问题有关的经济和金融制裁得到解除。美国总统奥巴马也已签署行政命令，根据伊核协议规定取消对伊朗的经济制裁。 (17.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%AE%A1%E5%88%92%E5%B0%86%E4%BC%8A%E6%9C%97%E7%BA%B3%E5%85%A5%E6%96%B0%E4%B8%9D%E7%BB%B8%E4%B9%8B%E8%B7%AF/a-18933324" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国计划将伊朗纳入“新丝绸之路”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>伊朗是中国在中东最亲密的一个合作伙伴。如今随着伊朗受到的经济制裁即将被放松，中国计划将其纳入新丝路计划中。 (22.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>习近平在文章中回顾了中国和伊朗的历史中渊源，强调了丝绸之路对连接两国关系和东西方文化起到的作用。表示双方愿意"相互理解，相互信任，患难与共。"习近平代表中方赞赏了伊朗无意发展核武的承诺，同时中国也支持"伊朗维护自身正当权益"。</p>
+<p>
+<b>早起的鸟儿有虫吃</b></p>
+<p>
+北京是伊朗石油出口的最大购买国。两国2014年贸易额约为520亿欧元。随着国际社会不久前因为伊朗遵守核谈判协议而解除对该国的经济制裁，中国在伊朗有很大的经济活动空间。</p>
+<p>
+德国马歇尔基金会亚洲项目研究员斯莫尔（Andrew Small）曾向德国之声表示，北京政府想迅速行动，成为首批能够完全从伊朗的开放中获益的国家。</p>
+<p>
+从习近平的表态中，也能够看出这种迹象。他在伊朗媒体发文时表示，中方在铁路、电力、通信、工程机械、冶金、建材等领域优势明显、竞争力强，并于2014年出资400亿美元成立丝路基金，以支持"一带一路"沿线国家有关合作项目。伊朗位于亚洲东西交通要冲，区位优势明显。中方愿同伊方在公路、铁路、海路、网路领域深化合作，推进亚洲东西通道建设。</p>
+<p>
+中国驻伊朗大使庞森日向新华社透露，此次习近平访伊期间，将在国际产能合作、互联互通、投资、油气、能源、人力资源开发、文化交流、信息通信、海关等多个领域签署达成多项协议或备忘录，为中伊经贸合作的机制化开展奠定基础。他强调，中伊是传统友好国家，没有任何历史遗留问题，也不存在现实利益冲突，发展中伊友好合作关系不仅符合两国和两国人民的根本利益，也有利于地区的和平、稳定和繁荣。</p>
+<p>
+另据伊朗当地媒体消息，习近平本周六将和伊朗总统鲁哈尼（Hassan Rouhani）会面。此外，习近平还将会面伊朗最高领袖哈梅内伊（Ayatollah Ali Khamenei）。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HifL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：“小红粉”不仅仅是笑话</a>
 </h2>
 <p>
@@ -790,76 +877,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hi1M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">李源潮力挺中国经济 表态将继续干预股市</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国国家副主席李源潮是此次出席达沃斯论坛的最高级别中国领导人，他在会上特别指出，中国正处于从投资型经济向消费型经济的转型过程中，并取得了一定的成绩。2015年，消费对经济增长的贡献率比2014年提高了15.4个百分点，达到了66.4%，比投资高出30个百分点。服务业在GDP的比重当中提高了2.4个百分点，达到了50.5%，也就是说超过了一半。另外，中国经济在网上零售、进出口、对外直接投资、居民出境游和境外消费等方面增长显著，"仍然是全球经济增长的重要动力"。</p>
-<p>
-<b>无法"保7"的解释</b></p>
-<p>
-两天前，中国国家统计局发布的2015年GPD数据显示，中国2015年国内生产总值（GDP）增速为6.9%，低于政府的"保7"目标,也是1990年以来中国经济增长幅度最小的一年。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18997132/18956926" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18956926_404,00.jpg" alt="China Börse Yuan Symbolbild" title="李源潮：中国人向来有勤俭持家的传统"></a>
-<p>李源潮：中国人向来有勤俭持家的传统</p>
-</div>
-<p>就此，李源潮在达沃斯发表主旨演讲时指出，2015年中国的GDP增量超过了5千亿美元，预计排全球的首位，这是在经济总量超过10万亿美元的高基础上获得的，在全球主要经济体当中，继续排在前列。同时他也强调，世界经济现在正处在动力转换的重要阶段，中国的经济发展也进入了新常态。随着世界经济总需求不足，国际市场大宗商品价格大幅度下跌，同时中国的经济总量不断的增大，资源环境的制约不断的增强，中国的经济增速相应有所放缓。在李源潮看来，这"符合一般经济发展规律"。</p>
-<p>
-李源潮表态称，中国经济发展有很大的潜力，韧劲和回旋余地，有信心也有能力保持一定的增长速度。一方面，中国目前大专以上文化程度的人数超过了一亿人，所以高素质高质量的发展具有充裕的人力资源基础。另外，"中国人向来有勤俭持家的传统"，近年来中国的居民储蓄率一直保持在38%以上，2008年以来中国的居民储蓄累计增加了35万亿人民币，这为中国扩大消费和有效投资提供了充分的条件。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/2016%E8%BE%BE%E6%B2%83%E6%96%AF%E8%AE%BA%E5%9D%9B%E4%B8%8A%E7%9A%84%E7%A4%BE%E4%BC%9A%E4%BC%81%E4%B8%9A%E5%AE%B6/a-18994318" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">2016达沃斯论坛上的社会企业家</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>参加达沃斯论坛的企业家就住在这座海拔1800高的宾馆里。舍利·巴特拉是一名医生，来自印度首都德里，一直致力于通过ASHA组织抗击肺结核，她希望在世界经济论坛上也能就相关话题展开讨论。 (20.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%86%AC%E5%AD%A3%E8%BE%BE%E6%B2%83%E6%96%AF%E5%BC%80%E5%B9%95-%E9%AB%98%E5%85%8B%E5%91%BC%E5%90%81%E5%9B%A2%E7%BB%93%E5%BA%94%E5%AF%B9%E9%9A%BE%E6%B0%91%E9%97%AE%E9%A2%98/a-18994239" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">冬季达沃斯开幕 高克呼吁团结应对难民问题</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>2016年世界经济年会周三在瑞士达沃斯开幕。德国总统高克在开幕致词时表示，难民危机是欧洲史上最大的挑战。他呼吁欧洲团结，也提及了限制移民的必要性。 (20.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%BE%BE%E6%B2%83%E6%96%AF%E5%B3%B0%E4%BC%9A%E8%81%9A%E7%84%A6%E7%AC%AC%E5%9B%9B%E6%AC%A1%E5%B7%A5%E4%B8%9A%E9%9D%A9%E5%91%BD/a-18976150" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">达沃斯峰会聚焦"第四次工业革命"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在数以千计的安全力量保护下，世界论坛会议第46届年会定于2016年1月20日至23日在瑞士冬季度假胜地达沃斯召开。因再度进行核试验，朝鲜被拒绝与会。
-(13.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>达沃斯论坛创始人施瓦布（Klaus Schwab）认为，李源潮的表态能让人对于中国经济感到乐观，尤其是在和其他国家面临的挑战相比时。他从李源潮的发言中，看到一个以前以制造业为主的国家，而现在却在不断的创新当中。这在过去是"少见的"。</p>
-<p>
-<b>政府将继续干预股市</b></p>
-<p>
-另外，据中国媒体报道，李源潮在达沃斯接受博社采访时表示，中国打算保持对股市的干预，以确保不使少数投机者得利，而牺牲普通投资者的利益。李源潮称中国的股市"还不成熟"，政府将加强监管，避免过度波动。在发表主旨演讲时，李源潮特别提及了上市制度的改革。</p>
-<p>
-同时出席达沃斯峰会的中国证监会副主席方星海也做出了类似表态。他声称，如果流动性问题很严重，可能导致系统性风险，中国政府将准备好再次干预市场。</p>
-<p>
-在采访中，李源潮在谈及人民币汇率时表态称，中国政府不打算让人民币贬值。外汇市场波动是市场力量作用的结果，而这种波动始于美联储决定加息。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
