@@ -300,7 +300,7 @@
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HiyY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">拉加德：中国经济增长减速属正常现象</a>
 </h2>
@@ -663,7 +663,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hins?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前南都编辑李新泰国失踪 疑遭中国绑架</a>
 </h2>

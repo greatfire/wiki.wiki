@@ -33,13 +33,13 @@
 </h2>
 <p>随着一场巨大的狂风暴雪横扫美国东海岸，10个州宣布进入紧急状态，至少已经有10人死亡。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_us_blizzard" target="bbc-mirror">美国东部暴风雪11个州宣布紧急状态</a>
 </h2>
 <p>随着一场巨大的狂风暴雪横扫美国东海岸，11个州宣布进入紧急状态，已经有至少11人死亡。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160123_uk_lottery_ticket_washed" target="bbc-mirror">3千万英镑彩票“放在牛仔裤里洗过了”</a>
 </h2>
