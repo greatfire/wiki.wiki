@@ -57,7 +57,7 @@
 </h2>
 <p>彭博社消息，为确保iPhone操作系统继续默认使用谷歌引擎，谷歌曾支付十亿美元。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_world_us_nuclear_missile_damaged" target="bbc-mirror">美军：民兵三型核导弹曾因事故受损</a>
 </h2>
