@@ -21,7 +21,7 @@
 </h2>
 <p>“霸王级”寒流来袭，令大中华地区气温骤降；另外，美国亦迎来超强暴风雪“乔纳斯”（Jonas）。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_china_xi_jinping_iran_visit" target="bbc-mirror">习近平抵达伊朗商讨经济合作关系</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>英国一名被控强奸女性的男子被判无罪，但他被命令若打算采取性行为，要提前24小时通知警察。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_usa_russian_consuls" target="bbc-mirror">美国剥夺了5名俄罗斯名誉领事的资格</a>
 </h2>
