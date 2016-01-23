@@ -140,7 +140,7 @@
 </h2>
 <p>美国航空航天局开普勒行星探测飞船项目寻找“地球2.0”获进展。名为“开普勒452b”的行星被发现，距地球1400光年。                T. Pyle/Jet Propulsion Laboratory/NASA                开普勒452b行星距离地球1400光年。图为艺术家创作的概念图，显示它围绕着其恒星旋转。以这颗行星的大小而论，它正好介于地球这样的岩石星球和海王星那样的气体星球之间。                                    Danielle Futselaar/SETI Institute                   ...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160121/c21db-cauliflower/" target="nyt-mirror">油价走低加元贬值，加拿大人吃不起花菜了</a>
 </h2>
