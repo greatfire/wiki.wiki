@@ -21,7 +21,7 @@
 </h2>
 <p>中国国家主席习近平抵达伊朗首都德黑兰进行短暂访问，希望加强两国经济合作联系。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_usa_military_jet_crash_taiwan" target="bbc-mirror">台军官驾F16战机在美坠毁曝光“凤凰计划”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>英国一名被控强奸女性的男子被判无罪，但他被命令若打算采取性行为，要提前24小时通知警察。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_usa_russian_consuls" target="bbc-mirror">美国剥夺了5名俄罗斯名誉领事的资格</a>
 </h2>

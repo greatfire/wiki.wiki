@@ -17,6 +17,51 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HgN2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">走近马克斯－奥菲尔斯电影节</a>
+</h2>
+<p>
+<p>
+马克思－奥菲尔斯电影节（Max-Ophüls-Filmfestival ）是萨尔布吕肯（Saarbrücken）每年的文化盛事。电影节为年轻的电影工作者、初具影响的导演、评论家、演员和制片人提供展示个人电影才华与作品的平台，旨在促进德语国家包括德国、奥地利和瑞士电影后备力量的成长。自30年前马克思－奥菲尔斯电影节创立至今，它已经成为独具特色并且在欧洲范围内有广泛影响的青年电影节。</p>
+<p>
+马克思－奥菲尔斯电影节是从出生于萨尔布吕肯的德国电影与戏剧导演马克思·奥菲尔斯的名字而得名。马克思·奥菲尔斯（1902 - 1957）1933年为了免于纳粹的迫害流亡海外， 1941年在美国开始第二阶段的电影创作。第二次世界大战结束后回到欧洲。在他的三十多部作品中马克思·奥菲尔斯对时间、空间与镜头运动的交接进行大胆创新，強调了"运动"即是电影生命的创作理念，形成自己的独特电影美学。因此他被认为是20世纪最伟大的欧洲导演之一。他的代表作品包括富有盛名的《一个陌生女子的来信》、《情海惊魂》和《马戏团尤物》。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18990788/18990778" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18990778_401,00.jpg" alt="Film Looping" title="参展影片Looping"></a>
+<p>参展影片Looping</p>
+</div> 
+<p>
+<b>吸引年轻人的</b><b>电影节</b></p>
+<p>
+马克思－奥菲尔斯电影节对德国电影界，尤其是青年电影人具有莫大的吸引力。年轻的电影制作人、摄影师和演员往往在这里获得初试啼声的机会，迈出他们电影生涯的重要一步。例如，尼科·霍夫曼（Nico Hofmann）作为德国最成功和有影响力的电影电视节目制作人，曾经长期为马克思－奥菲尔斯电影基金工作，由他制作的历史剧关于忏悔纳粹暴行的《我们的母亲，我们的父亲》和纪念柏林墙倒塌25周年的《伯恩霍尔默大街》，将上百万观众吸引到电视屏幕前。此外，还有电影界的提尔史威格（Til Schweiger），沃尔夫冈·贝克（Wolfgang Becker）和多丽丝·多莉（Doris Dörrie），都是从这里开始他们的艺术人生。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18990788/18990771" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18990771_401,00.jpg" alt="Film Ferien" title="参展影片《假期》"></a>
+<p>参展影片《假期》</p>
+</div> 
+<p>
+在为期一周的奥菲尔斯电影节上，有许多出自德国电影高校的青年学生的作品在这里首演。今年大约共有65部影片参与故事片、短片和纪录片的不同竞争单元，16部影片角逐最高奖马克思－奥菲尔斯奖。获奖总金额超过11万欧元。</p>
+<p>
+<b>反映社会现实的电影题材</b><br><br>
+在本届的马克斯·奥菲尔斯电影节上，反映社会现实、聚焦于难民问题都成为新的关注点。特别是在参赛的电影人中有三个叙利亚来的年轻人Roulan Jadan，Muhanad Al-Hariri 和Diana Kadah。他们的短片《回望过去》（Blick zurück nach vorne）去年在家乡叙利亚就开始拍摄，现已在德国完成。这部电影将在电影节上展映，向观众展现年轻移民在欧洲的生活，并且也会帮助来自叙利亚的电影人与德国的电影界建立联系。此外，电影节开幕的电影《封闭空间的氛围》（Das Wetter in geschlossenen Räumen）讲述的是一名德国援助工作者在阿拉伯危机地区豪华酒店里发生的故事。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18990788/18986952" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18986952_401,00.jpg" alt="Filmfestival Max Ophüls Preis Das Wetter in geschlossenen Räumen" title="《封闭空间的氛围》"></a>
+<p>《封闭空间的氛围》</p>
+</div> 
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HiWy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“欣欣向荣”的欧元伪造业</a>
 </h2>
 <p>
@@ -65,7 +110,7 @@
 <em>使用我们的</em><em>App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><em><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></em><em>发送一封空白电子邮件就能得到软件和相关信息</em><em>！</em></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HikL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">加拿大校园枪击案 四死两伤</a>
 </h2>
@@ -91,7 +136,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HgSM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">工业4.0将成为就业杀手？</a>
 </h2>
@@ -141,7 +186,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HikM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞典外长向中国当局"要人"</a>
 </h2>
@@ -848,32 +893,6 @@ rechts
 。</p>
 <p>
 <i style='color: rgb(62, 62, 62); line-height: 25px; font-family: "MS Song", "MS Hei"; font-size: 17px;'>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hi5a?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">央视播军演 警告台独 还是被过度解读？</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)央视连续于周三、周四两天在军事新闻中播出解放军在东南沿海进行实弹演习的画面。其中，第31集团军更是在福建外海举行大规模登陆演习。</p>
-<p>
-由于台湾在周末刚刚进行了总统大选，因此央视连续两天播出军演画面，就格外引人联想。解放军退役少将、曾经担任国台办副主任的王在希更是指出，此举是在"告诫台独分裂势力适可而止"。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18997394/18984396" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18984396_404,00.jpg" alt="Taiwan Wahl Tsai Ing-wen" title="蔡英文上周六在台湾总统大选中胜出"></a>
-<p>蔡英文上周六在台湾总统大选中胜出</p>
-</div> <p>
-周五(1月22日)，中国国防部新闻局则就此事回应了外界闻讯，表示央视报道只是对相关部队去年组织演习和训练的综述，呼吁外界"不必过度联想、解读"。</p>
-<p>
-而在周四晚间，台湾国防部也已对央视电视新闻作出了回应，指出这不过是剪辑组合了解放军去年多项演习训练的电视画面，相关报道"夸大不实"。台湾国防部还具体指出，央视报道未揭露演习的确切地点以及日期；部分画面还可以看出演习场景是在内陆沙漠，而福建并没有这样的地貌。台军强调，他们注意到共军近期在各驻地进行例行性、计划性的冬季训练，央视此次播出的演习画面，均与共军近期冬训实况不符。台军方称掌握中国相关演训信息，呼吁外界放心。</p>
-<p>
-与此同时，美国方面则对台海局势表示高度关切。美国常务副国务卿布林肯(Antony Blinken)周四在北京会晤国台办主任张志军时重申，两岸关系持续和平稳定，是美国的长久利益所在。布林肯还在北京与中方举行了临时战略安全对话。而在本周早些时候，美国总统特使伯恩斯(William Burns)也赴台与现任总统马英九以及新当选候任总统蔡英文举行会晤，表达美方对两岸关系未来走向的关切。</p>
-<p>
-<i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
