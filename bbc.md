@@ -27,7 +27,7 @@
 </h2>
 <p>随着一场巨大的狂风暴雪横扫美国东海岸，10个州宣布进入紧急状态，至少已经有10人死亡。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160123_uk_lottery_ticket_washed" target="bbc-mirror">3千万英镑彩票“放在牛仔裤里洗过了”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>2016年首场强雪暴在美国东岸肆虐，降雪深达60厘米。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_gal_winter_worldwide" target="bbc-mirror">图辑：寒流来袭 各地迎接迟来冬天</a>
 </h2>
