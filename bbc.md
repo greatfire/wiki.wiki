@@ -27,7 +27,7 @@
 </h2>
 <p>法国加莱市长布沙尔说，在大约50名移民闯入一艘渡轮之后，加莱港的港务服务受到影响，渡轮交通误点。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_us_blizzard" target="bbc-mirror">美国东部暴风雪10个州宣布紧急状态</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国国家主席习近平与伊朗总统鲁哈尼在德黑兰会晤；两国承诺建立更紧密政治经贸关系。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160123_google_apple" target="bbc-mirror">谷歌付苹果十亿美元保iPhone搜索</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>美国空军迟迟透露消息，一枚洲际核导弹曾因事故受损，幸好未造成任何人员伤亡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_world_migrants_finland" target="bbc-mirror">国际纵横：教育移民适应西方社会</a>
 </h2>
