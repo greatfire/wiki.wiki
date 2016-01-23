@@ -87,7 +87,7 @@
 </h2>
 <p>加拿大总理特鲁多确认，西部省份萨斯喀彻温发生的校园枪击案已造成四人死亡，并有数人重伤。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_zika_travel_warnings" target="bbc-mirror">兹卡病毒继续扩散 美国增加旅行警告国家</a>
 </h2>
