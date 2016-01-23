@@ -87,7 +87,7 @@
 </h2>
 <p>一份最新报告称，习近平上台展开反腐运动以来，落马贪官贪污挪用公款达63亿元人民币，约合10亿美元。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160122_xi_jinping_iran" target="bbc-mirror">习近平即将访问伊朗 旨在加强双边关系</a>
 </h2>
