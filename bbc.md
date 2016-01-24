@@ -33,7 +33,7 @@
 </h2>
 <p>在轻微心脏病发作10天之后，以色列前总统西蒙·佩雷斯再次因胸痛住院。发言人称，医生发现佩雷斯“心律不齐”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160124_uk_refugee_children" target="bbc-mirror">英国政府“考虑”接纳少年难民</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>警察在排查过程中找到了其中的263名曾被列为失踪的妇女，她们生活在英国各地，处在安全和良好的状况之中。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160124_egypt_tutankhamun_mask" target="bbc-mirror">埃及博物馆误修法老面具工作人员将受审</a>
 </h2>
