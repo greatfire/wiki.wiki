@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160124_israel_peres_hospital" target="bbc-mirror">以色列前总统佩雷斯因胸痛住院</a>
+</h2>
+<p>在轻微心脏病发作10天之后，以色列前总统西蒙·佩雷斯再次因胸痛住院。发言人称，医生发现佩雷斯“心律不齐”。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160124_uk_refugee_children" target="bbc-mirror">英国政府“考虑”接纳少年难民</a>
+</h2>
+<p>英国内阁官员表示，政府正在考虑接纳数以千计无成年人陪伴抵达欧洲的少年难民。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160124_pic_china_freezing_cold" target="bbc-mirror">图辑：千里冰封 万里雪飘</a>
 </h2>
 <p>寒冷天气袭击多地，河流冰封、海水结冻，春城飘雪......</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160123_bezos_rocket_relaunch" target="bbc-mirror">贝索斯可复用火箭完成二度升空回收</a>
 </h2>
 <p>亚马逊创始人贝索斯推动开发的“蓝色起源”可重复使用火箭再度完成发射回收使命。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_china_xi_iran_update" target="bbc-mirror">中国伊朗签署多项协议促进经贸关系</a>
-</h2>
-<p>中国国家主席习近平与伊朗总统鲁哈尼在德黑兰会晤；两国承诺建立更紧密政治经贸关系。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160123_google_apple" target="bbc-mirror">谷歌付苹果十亿美元保iPhone搜索</a>
-</h2>
-<p>彭博社消息，为确保iPhone操作系统继续默认使用谷歌引擎，谷歌曾支付十亿美元。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
