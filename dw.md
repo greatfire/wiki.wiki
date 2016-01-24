@@ -100,7 +100,7 @@
 <strong><em>[摘编自其它媒体，不代表德国之声观点]</em></strong></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hikn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东京奥运筹办工作问题丛生</a>
 </h2>
@@ -489,6 +489,70 @@
 但如果被那些最大的悲观主义者不幸言中，12个月后，下一次达沃斯论坛召开之际的世界又会是什么样子呢？《金融时报》认为，到那时"特朗普先生就会成为美国总统，英国就会同意退出欧盟，欧洲各国又会重启边境检查。"</p>
 <p>
 <i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HiyZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">弗莱堡酒吧“逐客令”引市政府关注</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）弗莱堡市政府欲邀请当地多家酒吧和夜生活娱乐场所老板召开圆桌会议，讨论关于上述场所给当地难民申请者下入场禁令一事。</p>
+<p>
+此前据弗莱堡当地媒体报道，夜总会经营者解释道，之所以限制难民入内是因为出现了女性遭到外国人性骚扰、扒窃和酒吧看门人被袭击的事件。但上述事件的当事人大多没有报警。据《巴登日报》（Badische Zeitung）报道，目前弗莱堡市几乎所有酒吧和迪厅都实行了对特定群体的入场限制。其中一家酒吧根据当晚的活动主题来决定是否允许外国人入内；而另一家俱乐部则要求所有客人出示特殊的入场券，只有明确表示抵制暴力和性别歧视的人才能得到这一入场券。</p>
+<p>
+<b>一概禁止所有难民入场与法律不符</b></p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%94%B7%E6%80%A7%E9%9A%BE%E6%B0%91%E6%B3%B3%E6%B1%A0%E5%86%85%E6%80%A7%E9%AA%9A%E6%89%B0-%E8%A2%AB%E4%B8%8B%E9%80%90%E5%AE%A2%E4%BB%A4/a-18982265" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">男性难民泳池内性骚扰 被下“逐客令”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>由于男性难民在游泳池内性骚扰女性，德国北威州博尔恩海姆市的公共泳池向男性难民发出了“逐客令”。狂欢节将至，已经有德国城市因为与难民有关的安保问题取消了狂欢节庆祝游行。 (15.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%A2%E6%81%A9%E6%B5%B7%E5%A7%86%E6%B8%B8%E6%B3%B3%E7%A6%81%E4%BB%A4%E4%B9%8B%E5%90%8E%E7%9A%84%E6%80%9D%E8%80%83/a-18995833" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">博尔恩海姆游泳禁令之后的思考</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>近日，博尔恩海姆市取消了对难民的游泳禁令，允许男性难民进入该市的游泳池。这一禁令曾经引起媒体的强烈反响，并引发了一系列后果。 (21.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E8%BF%91800%E6%8A%A5%E6%A1%88-8%E4%BA%BA%E8%A2%AB%E6%8B%98/a-18988116" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">科隆性骚扰事件：近800报案 8人被拘</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在科隆跨年夜大规模性骚扰事件后，已经接到766起报案，其中近500起是因为性犯罪。目前，总共八人被拘留，其中只有一人是因被指控性犯罪。 (18.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E9%9A%BE%E6%B0%91%E8%90%A5%E4%B8%AD%E7%8A%AF%E7%BD%AA%E7%8E%87%E6%98%8E%E6%98%BE%E5%A2%9E%E5%8A%A0/a-18985479" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国难民营中犯罪率明显增加</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国联邦刑警局局长慕尼希在接受《图片报》周日版采访时表示，德国难民营里的犯罪率“显著”增加，但是，犯罪案件的增长速度远远不及新来难民的增长速度。他不希望外界得出一个错误的印象。 (17.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>然而，这些俱乐部采取的措施其实是游走在法律边缘的。餐饮业不能够笼统地拒绝接待所有难民或其他带有移民背景的人，因为这侵犯了对方受到平等对待的权利。弗莱堡主管文化、社会和移民融入事务的副市长冯·基尔希巴赫（Ulrich von Kirchbach）在接受德新社采访时明确表示："歧视行为是被法律所禁止的。不能一概排除某一个群体的所有人。"这位来自社民党的市长强调，从总体上看，目前被安置在弗莱堡的大约3千多名难民都是"行为得体"的，尽管"害群之马"在哪里都有。</p>
+<p>
+冯·基尔希巴赫将酒吧经营者的上述措施称作"无助之举"。他将考虑是否要召集这些酒吧老板进行一次会谈。"弗莱堡的欢迎文化是深入人心的，但是在法律领域，我们也必须建立一种认可的文化。"</p>
+<p>
+据警方表示，目前对于外国移民实施性骚扰事件的报案数量并没有增加，在酒吧夜总会也是如此。"扒窃事件总是在发生的"，但是行窃者往往身份不明，也不一定就是外国人，警方发言人里斯克（Laura Riske）强调，禁止所有难民进入酒吧的行为是违法的。</p>
+<p>
+此前，北威州城市博尔恩海姆（Bornheim）曾一度禁止男性难民进入公共游泳池，成为媒体关注的焦点。在此之前发生了女性遭到性骚扰的事件。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
@@ -1069,32 +1133,6 @@
 
 <p>
 <em>使用我们的</em><em>App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><em><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></em><em>发送一封空白电子邮件就能得到软件和相关信息</em><em>！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HikL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">加拿大校园枪击案 四死两伤</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 枪击案发生后，正在瑞士达沃斯出席世界经济论坛的加拿大总理特鲁多(Justin Trudeau)召开了临时新闻发布会，向外界披露了一些枪击案的细节。他说，一名身份不明的凶手在萨斯喀彻温省西北部小镇拉洛什(La Loche)的一座学校内开枪扫射，造成了伤亡。特鲁多表示，这是"可怕而灾难的一天"，也是"所有父母的噩梦"。另据多家媒体报道，当地警方目前已经拘捕了一名嫌犯并缴获了枪支，嫌犯身份尚未正式公布，但警方已经证实，嫌疑人系该校学生，且已经年满16岁。</p>
-<p>
-枪击案发生后，当地警方封锁了校园，校方则呼吁学生家长暂时不要赶往学校。学校在网站上写道："在我们搞清楚究竟发生了什么之前，我们不会让任何人进入学校，也不会让任何人离开学校。"</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18999921/18999749" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18999749_401,00.jpg" alt="Kanada Premierminister Justin Trudeau PK Schießerei in Saskatchewan" title="总理特鲁多：“这是所有家长的噩梦”"></a>
-<p>总理特鲁多：“这是所有家长的噩梦”</p>
-</div> <p>
-这所学校总共有大约110名教师以及900名学生，涵盖了从幼儿园到高中的众多年级。发生枪击的那座建筑内，主要是7年级~12年级的中学生；事发前，校内学生刚刚吃完了午饭。</p>
-<p>
-该校一名10年级学生对加拿大广播公司(CBC)说："我奔出了校园。很多人都在尖叫。在我跑出学校之前，听到了大约六七声枪响。此后好像还有枪击的声音。"</p>
-<p>
-目前，遇害者的年龄以及身份暂时没有向外界公布。另据当地报纸《凤凰星报》报道，拉洛什镇上当天早些时候已经发生过另一起枪击案。警方已经对枪击现场进行过了搜查。美联社援引镇长詹维尔(Kevin Janvier)称，凶手先在家中枪杀了他的两个兄弟，然后再前往校园作案。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
