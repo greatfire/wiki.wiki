@@ -21,7 +21,7 @@
 </h2>
 <p>香港警方通报，铜锣湾书店股东李波夫妇“于内地一间宾馆会面”，妻子蔡嘉苹称丈夫目前以证人身份助查。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_poland_surveillance_law" target="bbc-mirror">波兰监控法案引发反政府抗议</a>
 </h2>
