@@ -92,7 +92,7 @@
 </h2>
 <p>不断有触怒当局的中外人士在被羁押期间上电视自证其罪。观察人士认为，这种认罪让人无法判断当事人是否发自真心，体现了党和国家的权威，令人心生恐惧。                China Central Television, via Associated Press                瑞典人彼得·达林，一个人权组织的创始人。图像截自中国中央电视台本周二晚播放的视频。                                    China Central Television, via Agence France-Presse — Getty Images         ...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160122/c22update-zikatravel/" target="nyt-mirror">兹卡病毒传播范围扩大，速度加快</a>
 </h2>
