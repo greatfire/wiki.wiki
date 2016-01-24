@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160124_egypt_tutankhamun_mask" target="bbc-mirror">埃及博物馆误修法老面具工作人员将受审</a>
+</h2>
+<p>埃及博物馆的8名雇员将因为违规修理博物馆所收藏的珍贵文物图坦卡蒙法老黄金面具而出庭受审。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160124_us_storm" target="bbc-mirror">美国东部暴风雪严重 至少18人死亡</a>
+</h2>
+<p>美国东部部分地区暴雪积雪厚度超过1米。铁路、公路、航空交通都处于瘫痪状态，另外20万居民的家中停电。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160124_us_chinese_murder_hongkong" target="bbc-mirror">美国洛杉矶华人兄弟命案嫌犯香港落网</a>
+</h2>
+<p>美国洛杉矶县警方表示，一名涉嫌杀害两名侄儿后逃逸的中国公民在香港机场就逮。香港警方不予置评。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160124_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：李波夫妇不明地点会面</a>
 </h2>
 <p>香港警方通报，铜锣湾书店股东李波夫妇“于内地一间宾馆会面”，妻子蔡嘉苹称丈夫目前以证人身份助查。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/01/160123_entertainment_oscars_changes" target="bbc-mirror">奥斯卡：2020年前女性及少数族裔成员将翻倍</a>
 </h2>
 <p>主办奥斯卡的美国影艺学院宣布，2020年之前，女性及少数族裔成员将会增加一倍。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160123_uk_eu-exit_campaign_group" target="bbc-mirror">英国即将成立新的脱离欧盟倡导组织</a>
-</h2>
-<p>有英国多个党派成员支持的组织“Grassroots Out”意在倡导英国退出欧盟，它即将在将在北安普敦郡进行成立仪式。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160123_sweden_confession_response" target="bbc-mirror">瑞典外交部：中国扣留达林与桂民海“不能接受”</a>
-</h2>
-<p>对于两名瑞典公民被中国拘留并在电视广播上公开认罪，瑞典外交部长玛戈特・瓦尔斯特伦（Margot Wallstrom）谴责中国，形容事件“不能接受”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160123_sweden_confession_response" target="bbc-mirror">瑞典外交部：达林与桂民海上电视认罪“不能接受”</a>
-</h2>
-<p>对于两名瑞典公民被中国拘留并在电视广播上公开认罪，瑞典外交部长玛戈特・瓦尔斯特伦（Margot Wallstrom）谴责中国，形容事件“不能接受”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
