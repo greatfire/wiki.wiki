@@ -45,7 +45,7 @@
 </h2>
 <p>英国一名女子出面认领高达3,300万英镑国家乐透彩票头奖，但是她说彩票放在一条牛仔裤里一起洗过而看不清了。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_us_snow_update" target="bbc-mirror">暴风雪侵袭美国已造成9人丧生</a>
 </h2>
