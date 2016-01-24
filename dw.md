@@ -17,6 +17,52 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HjAj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊朗有望购置127架空客</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）伊朗方面将向欧洲空客生产商购置A350、A330、A340以及A380型长途客运飞机。该国运输部副部长法善（Asghar Fachrieh Kaschan）在德黑兰表示，希望下周借卢哈尼总统访问巴黎之际签署相关合同。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BC%8A%E6%9C%97%E8%AE%A1%E5%88%92%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%90%88%E4%BD%9C%E5%BB%BA%E9%80%A0%E6%A0%B8%E7%94%B5%E7%AB%99/a-18989661" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伊朗计划与中国合作建造核电站</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>自从国际原子能机构宣布伊朗全面履行核协议后，作为回报，美欧决定取消对伊朗的相关经济制裁。伊朗表示将开展国际间的合作，尤其是与中国合作发展核电站。
+(19.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E7%BE%8E%E8%A7%A3%E9%99%A4%E5%AF%B9%E4%BC%8A%E6%9C%97%E7%9A%84%E7%BB%8F%E6%B5%8E%E5%88%B6%E8%A3%81/a-18985097" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧美解除对伊朗的经济制裁</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧盟外交和安全政策高级代表莫盖里尼和伊朗外长扎里夫周六晚间在维也纳宣布，与伊朗核问题有关的经济和金融制裁得到解除。美国总统奥巴马也已签署行政命令，根据伊核协议规定取消对伊朗的经济制裁。 (17.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>伊朗需要500架新飞机</b></p>
+<p>
+伊朗宣布，购买8架A380大型长途客机的谈判已接近尾声。交货期定于2019年。伊朗交通部长阿崇蒂（Abbas Achundi）对该国媒体说，除购买空客外，伊朗还对购置100架波音飞机保持兴趣。他的国家总共需要400架长途客机、100架短程飞机。目前伊朗能够飞行的飞机只有大约150架，它们的服务年限都已超过20年。</p>
+<p>
+核争议引发的对伊朗的金融与贸易制裁，让该国的经济一直处于危机状态，依赖进口的航空领域更是这里的"重灾区"。不仅不能购买新的飞机，就连飞机配件也无从得到。伊朗67座机场中，目前只有9座在运营。去年7月达成的协议终于在上周开始生效，根据这一协议对伊朗的制裁大部分得以取消，这一背景下，德黑兰终于可以在国际市场上购买新的飞机。</p>
+<p>
+伊朗交通部长阿崇蒂还表示，同空客的谈判已经进行了10个月之久。制裁结束前，伊朗没有任何办法转帐购买资金。他透露，同空客的竞争对手波音之间还没有开启合同的筹备程序，其主要原因是，美国联邦财政部还没有对此进行授权。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hj6a?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：打压催生更多政治传言</a>
 </h2>
 <p>
@@ -54,7 +100,7 @@
 <strong><em>[摘编自其它媒体，不代表德国之声观点]</em></strong></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hikn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东京奥运筹办工作问题丛生</a>
 </h2>
@@ -1049,56 +1095,6 @@
 目前，遇害者的年龄以及身份暂时没有向外界公布。另据当地报纸《凤凰星报》报道，拉洛什镇上当天早些时候已经发生过另一起枪击案。警方已经对枪击现场进行过了搜查。美联社援引镇长詹维尔(Kevin Janvier)称，凶手先在家中枪杀了他的两个兄弟，然后再前往校园作案。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HgSM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">工业4.0将成为就业杀手？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"我们正处于一场革命的开端，它将对我们的生活、工作以及人际关系带来根本性改变"，达沃斯世界经济论坛组织者克劳斯·施瓦博（Klaus Schwab)这样说道。他说的是工业4.0,也就是计算机控制的、全自动化、网络化的生产以及服务业中高科技的广泛应用，比如使用机器人。</p>
-<p>
-就连市场自由化经济学家现在也敲响警钟。一项针对15个经济体经管人员所的调查显示，工业4.0已经对就业市场产生了消极影响，今后5年里可能导致工业国多达7百万就业岗位流失。</p>
-<p>
-这份下周三将在达沃斯公布的调查显示，工业4.0不仅将对已实现全自动化的工厂产生影响，还将对办公室职员及服务业带来冲击。设备咨询员、护士、计程车司机将面临来自高科技的竞争。《法兰克福星期日汇报》报道，这份调查显示，工业4.0将在计算机和高科技领域催生新的工作岗位，但数量只有2百万。这就意味着，至2020年将有5百万个工作岗位流失。</p>
-<p>
-<b>失业阶段</b></p>
-<div class="picBox	
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18991118/18951902" rel="nofollow" style="cursor: pointer;">
-<img width="220" height="293" border="0" src="http://dw.com/image/0,,18951902_404,00.jpg" alt="Carebots in Amsterdam" title="机器人未来在护理领域也将接替人的工作"></a>
-<p>机器人未来在护理领域也将接替人的工作</p>
-</div> 
-<p>
-这样的预警并不新鲜。每当世界面临一场新的技术革命时，人们都非常担心大量工作岗位流失。纽伦堡就业市场和职业研究所学者恩佐·韦伯（Enzo Weber)表示，"进步和新的风险总是并存，有这样的担心很正常，但因此说我们就会没工作干了，却是危言耸听。"</p>
-<p>
-早在18世纪，经济学家已对工业化带给就业市场的影响进行过辩论。纺织业和农业中引进新技术导致大量人员被解雇。手工业者和农民不得不当起了雇佣工人，劳动条件较以前明显恶化。机器接替了简单工作，但却给专业技术行业提供了新的机会。</p>
-<p>
-这样的趋势在工业4.0引入后仍将继续。韦伯说，没有专业技术的劳动力找工作会越来越难，需要中等技术的行业，就业机会也会减少，现代职场首先需要受过大学教育的人。</p>
-<p>
-但他认为，这样的变革时期不会只带来负面的影响。"技术进步会激励创新，促进投资，创造新机遇。"韦伯认为，挑战在于对那些被排挤出就业市场的人员进行再培训。"工作永远不会没有"，他说，但在根本性变革后总是会出现短期的失业问题。纽伦堡就业市场与职业研究所2015年10月的一项研究显示，今后几年里德国将有大约6万个工作岗位流失。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18991118/18986766" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18986766_404,00.jpg" alt="Enzo Weber " title="纽伦堡就业市场和职业研究所学者恩佐·韦伯（Enzo Weber)"></a>
-<p>纽伦堡就业市场和职业研究所学者恩佐·韦伯（Enzo Weber)</p>
-</div> 
-<p>
-<b>如何分配收益</b></p>
-<p>
-美国研究者卡尔·佛雷（Carl Benedikt Frey)和米歇尔·奥斯本（Michael Osborne）认为，一般的工作都可以用计算机来代替 。麻省理工大学的经济学家布林优夫森（Erik Brynjolffson）在其著作《第二次机器时代》中写道，社会必须思考如何分配新产生的财富。</p>
-<p>
-没有人怀疑工业4.0能够带来新的财富，问题在于谁能得到它。布林优夫森建议提高税收或者制定最低收入标准。也可以由其它办法，重要的是，复杂高端机器的拥有者是否能成功阻止重新分配。因为这一切还是远景，各国还有时间去考虑如何面对。据达沃斯即将发表的调查，德国比其它欧洲国家更容易受这场变革的冲击。但纽伦堡就业市场与职业研究所韦伯认为，德国经济界可以从中获得巨大利益，尤其传感技术和机械制造领域的高科技能助德国一臂之力。工业4.0并非仅仅是将设备联网，而且是对数据进行大量评估和加工。</p>
-<p>
-在这一方面，美国处于领先地位。韦伯认为，这正是新变革最大的风险。"灵活处理大量数据潮并非德国的强项，德国要小心自己不要成为美国主导的数据工业的延伸工厂。一旦出现这样的情况，德国就业岗位的流失会比达沃斯调查预测得更严重。</p>
-
-<p>
-使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
