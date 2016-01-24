@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160124_pic_china_freezing_cold" target="bbc-mirror">图辑：千里冰封 万里雪飘</a>
+</h2>
+<p>寒冷天气袭击多地，河流冰封、海水结冻，春城飘雪......</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160124_un_eu_refugee" target="bbc-mirror">联合国难民署：欧洲应该承担更多责任</a>
 </h2>
 <p>联合国难民署新负责人在接受BBC采访时表示，如果各成员国加强合作，欧盟应可以接纳更多来自叙利亚的真正难民。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>在联合国解除对伊朗的制裁之后，该国正在考虑从美国的飞机制造商波音公司购买飞机。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160124_taiwan_snow" target="bbc-mirror">寒流发威台湾北部各地罕见出现银白世界</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160123_google_apple" target="bbc-mirror">谷歌付苹果十亿美元保iPhone搜索</a>
 </h2>
 <p>彭博社消息，为确保iPhone操作系统继续默认使用谷歌引擎，谷歌曾支付十亿美元。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_world_us_nuclear_missile_damaged" target="bbc-mirror">美军：民兵三型核导弹曾因事故受损</a>
-</h2>
-<p>美国空军迟迟透露消息，一枚洲际核导弹曾因事故受损，幸好未造成任何人员伤亡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
