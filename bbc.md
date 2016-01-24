@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160124_is_video_paris_suspect" target="bbc-mirror">伊斯兰国IS发布巴黎惨案“攻击者视频”</a>
+</h2>
+<p>监测圣战者活动的组织Site说，所谓的“伊斯兰国”在互联网上发布一段视频，显示涉嫌制造巴黎袭击案的人在中东地区活动。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160124_hongkong_cold" target="bbc-mirror">寒流来袭 香港气温跌至59年最低</a>
+</h2>
+<p>香港在星期日（1月24日）曾测到市区最低气温3摄氏度，政府宣布周一幼儿园和小学停课。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160124_israel_peres_hospital" target="bbc-mirror">以色列前总统佩雷斯因胸痛住院</a>
 </h2>
 <p>在轻微心脏病发作10天之后，以色列前总统西蒙·佩雷斯再次因胸痛住院。发言人称，医生发现佩雷斯“心律不齐”。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160123_uk_lottery_ticket_washed" target="bbc-mirror">3千万英镑彩票“放在牛仔裤里洗过了”</a>
 </h2>
 <p>英国一名女子出面认领高达3,300万英镑国家乐透彩票头奖，但是她说彩票放在一条牛仔裤里一起洗过而看不清了。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_us_snow_update" target="bbc-mirror">暴风雪侵袭美国已造成9人丧生</a>
-</h2>
-<p>强暴雪肆虐美国，十州宣布紧急状态，成千上万住宅停电，数千航班取消，公路铁路瘫痪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160123_bezos_rocket_relaunch" target="bbc-mirror">贝索斯可复用火箭完成二度升空回收</a>
-</h2>
-<p>亚马逊创始人贝索斯推动开发的“蓝色起源”可重复使用火箭再度完成发射回收使命。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
