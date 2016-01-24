@@ -100,7 +100,7 @@
 <strong><em>[摘编自其它媒体，不代表德国之声观点]</em></strong></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hikn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东京奥运筹办工作问题丛生</a>
 </h2>
