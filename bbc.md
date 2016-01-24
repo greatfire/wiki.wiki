@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160124_un_eu_refugee" target="bbc-mirror">联合国难民署：欧洲应该承担更多责任</a>
+</h2>
+<p>联合国难民署新负责人在接受BBC采访时表示，如果各成员国加强合作，欧盟应可以接纳更多来自叙利亚的真正难民。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160124_iran_boeing" target="bbc-mirror">伊朗制裁解除后考虑购买波音飞机</a>
+</h2>
+<p>在联合国解除对伊朗的制裁之后，该国正在考虑从美国的飞机制造商波音公司购买飞机。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160124_taiwan_snow" target="bbc-mirror">寒流发威台湾北部各地罕见出现银白世界</a>
 </h2>
 <p>1月24日，一场台湾当局形容宛如“霸王级”的寒流袭级台湾北部，许多平常不会出现下雪的地方，皆被白雪覆盖住。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_world_us_nuclear_missile_damaged" target="bbc-mirror">美军：民兵三型核导弹曾因事故受损</a>
 </h2>
 <p>美国空军迟迟透露消息，一枚洲际核导弹曾因事故受损，幸好未造成任何人员伤亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_world_migrants_finland" target="bbc-mirror">国际纵横：教育移民适应西方社会</a>
-</h2>
-<p>随着欧洲对新移民涌入和性骚扰事件的担忧加剧，芬兰正尝试通过教育促进文化融合……</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_us_snowstorm" target="bbc-mirror">雪暴侵袭美国北部 危及华盛顿特区</a>
-</h2>
-<p>2016年首场强雪暴在美国东岸肆虐，降雪深达60厘米。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
