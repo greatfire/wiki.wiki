@@ -86,7 +86,7 @@
 </h2>
 <p>希拉里是强力女权领袖，还是投机分子？最近几周，关于90年代性丑闻的讨论卷土重来，希拉里在其中扮演的角色引发争论，为其以鼓舞女性选民为基础的竞选活动蒙上阴影。                Travis Dove for The New York Times                希拉里·克林顿周一在南卡罗来纳州哥伦比亚演讲。随着有关比尔·克林顿过去丑闻的讨论增加，她的竞选团队在尽力巩固女性选民的支持。                                    Brian Frank/Reuters                    莉娜·杜汉姆一直在为希拉里·克林顿助选...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160122/c22china/" target="nyt-mirror">“电视认罪”折射中共政治文化</a>
 </h2>
