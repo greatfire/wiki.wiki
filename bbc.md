@@ -21,13 +21,13 @@
 </h2>
 <p>在轻微心脏病发作10天之后，以色列前总统西蒙·佩雷斯再次因胸痛住院。发言人称，医生发现佩雷斯“心律不齐”。</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160124_uk_refugee_children" target="bbc-mirror">英国政府“考虑”接纳少年难民</a>
 </h2>
 <p>英国内阁官员表示，政府正在考虑接纳数以千计无成年人陪伴抵达欧洲的少年难民。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160124_pic_china_freezing_cold" target="bbc-mirror">图辑：千里冰封 万里雪飘</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>联合国难民署新负责人在接受BBC采访时表示，如果各成员国加强合作，欧盟应可以接纳更多来自叙利亚的真正难民。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160124_iran_boeing" target="bbc-mirror">伊朗制裁解除后考虑购买波音飞机</a>
 </h2>
