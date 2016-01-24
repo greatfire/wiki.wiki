@@ -39,13 +39,13 @@
 </h2>
 <p>埃及博物馆的8名雇员将因为违规修理博物馆所收藏的珍贵文物图坦卡蒙法老黄金面具而出庭受审。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160124_us_storm" target="bbc-mirror">美国东部暴风雪严重 至少18人死亡</a>
 </h2>
 <p>美国东部部分地区暴雪积雪厚度超过1米。铁路、公路、航空交通都处于瘫痪状态，另外20万居民的家中停电。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160124_china_chunyun_begins" target="bbc-mirror">“霸王级”寒潮下　中国拉开2016年春运大幕</a>
 </h2>
