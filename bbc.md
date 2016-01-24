@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160124_taiwan_snow" target="bbc-mirror">寒流发威台湾北部各地罕见出现银白世界</a>
+</h2>
+<p>1月24日，一场台湾当局形容宛如“霸王级”的寒流袭级台湾北部，许多平常不会出现下雪的地方，皆被白雪覆盖住。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160124_vietnam_trong_dung" target="bbc-mirror">越共党代会：阮富仲是“唯一候选人”</a>
 </h2>
 <p>越南共产党代表在河内参加党代会，外界对于新领导层的人选倍加瞩目。越南的官媒表示，越共总书记阮富仲将会是新任总书记的唯一人选。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_us_snowstorm" target="bbc-mirror">雪暴侵袭美国北部 危及华盛顿特区</a>
 </h2>
 <p>2016年首场强雪暴在美国东岸肆虐，降雪深达60厘米。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_gal_winter_worldwide" target="bbc-mirror">图辑：寒流来袭 各地迎接迟来冬天</a>
-</h2>
-<p>“霸王级”寒流来袭，令大中华地区气温骤降；另外，美国亦迎来超强暴风雪“乔纳斯”（Jonas）。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
