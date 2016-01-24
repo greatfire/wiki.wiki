@@ -21,7 +21,7 @@
 </h2>
 <p>埃及博物馆的8名雇员将因为违规修理博物馆所收藏的珍贵文物图坦卡蒙法老黄金面具而出庭受审。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160124_us_storm" target="bbc-mirror">美国东部暴风雪严重 至少18人死亡</a>
 </h2>
