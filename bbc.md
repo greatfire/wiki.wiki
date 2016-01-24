@@ -51,7 +51,7 @@
 </h2>
 <p>警察在排查过程中找到了其中的263名曾被列为失踪的妇女，她们生活在英国各地，处在安全和良好的状况之中。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160124_egypt_tutankhamun_mask" target="bbc-mirror">埃及博物馆误修法老面具工作人员将受审</a>
 </h2>
