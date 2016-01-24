@@ -74,7 +74,7 @@
 </h2>
 <p>在目前的科技行业，亚马逊、苹果、脸书、谷歌和微软是无可争辩的统治者。它们通过并购、投资等方式扩大规模，控制着科技领域的方方面，霸主地位在可预见的未来无可撼动。                Pablo Blazquez Dominguez/Getty Images                位于马德里的亚马逊物流中心。五大科技巨头公司在竞争的保护中越来越庞大，越来越稳固。                                     Stuart Goldenberg                                        硅谷的人喜欢玩一个小小的室内游戏。...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160122/c22litvinenko/" target="nyt-mirror">英国调查称普京“可能批准”毒杀前克格勃特工</a>
 </h2>
