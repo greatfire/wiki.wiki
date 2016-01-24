@@ -17,6 +17,174 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hikn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东京奥运筹办工作问题丛生</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)一周前，世界反兴奋剂组织出具了一份报告，指出了国际田联内部的种种严重违法现象。其中还提到日本此前每年向国际田联缴纳四五百万美元的款项。</p>
+<p>
+日本缴款时，国际田联的主席是现在已经身败名裂的迪亚克(Lamine Diack)。报告指出，迪亚克原本是支持伊斯坦布尔申办2020年奥运会的，但是后来却转而支持了东京。日本奥委会主席竹田恒和则迅速驳回了外界的各种猜测。他说：日本的申办过程是公正、合规的，"就申办委员会而言，我们并未听说有过此类付款行为。"</p>
+<p>
+日本体育局局长铃木大地也对媒体表示，东京奥运的申办过程是干净的。然而，国际奥委会却要求世界反兴奋剂组织提交所有相关证据，以便开展更为完整的调查。</p>
+<p>
+对于东京奥运筹办方而言，这可不是什么好消息。焦头烂额的他们，眼下正面临着诸多棘手的问题。明治大学访问学者奥村准对德国之声说："主要问题就是整个项目缺乏一个合适的领导统筹负责。"他指出，目前还不清楚是否在申办过程中存在违法行为，但是不能排除有个别工作人员擅自行动。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18999949/18685248" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18685248_404,00.jpg" alt="Belgien Theatre de Liege Plagiatsverdacht Olympisches Logo Tokyo 2020" title="左图为会徽，右图为列日剧场的标志"></a>
+<p>左图为会徽，右图为列日剧场的标志</p>
+</div> <p>
+<b>是抄袭还是巧合？</b></p>
+<p>
+除了申办过程中的疑点，东京奥运的会徽也成为了一桩丑闻。去年夏天，会徽发布后，比利时一设计师便提出了质疑，认为东京奥运会徽涉嫌抄袭了他设计的比利时列日剧场的标志。这名设计师向国际奥委会以及东京奥组委发起了诉讼，而后者则在去年9月宣布弃用该会徽。</p>
+<p>
+奥运会主会场的新设计方案也同样惹上了抄袭丑闻。2012年，著名英国建筑师哈迪德女爵士(Dame Zaha Hadid)的方案胜选，但旋即遭到日本建筑师的猛烈抨击，认为该设计与周边环境极不协调。去年7月，日本方面以预算费用不断上升为由，推翻了该设计，重新竞标。但哈迪德表示，她在竞标时，从未有人告知她有关预算上限的事宜，并坚称她的设计符合甲方的一切要求。</p>
+<p>
+原方案被推翻后，日本著名建筑师隈研吾的方案胜出。但是哈迪德的团队发现隈研吾的新设计中，有诸多元素和哈迪德的设计雷同。哈迪德现在正在与律师商量对策。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B6%89%E5%AB%8C%E6%8A%84%E8%A2%AD%E4%B8%9C%E4%BA%AC%E5%BC%83%E7%94%A82020%E5%B9%B4%E5%A5%A5%E8%BF%90%E4%BC%9At%E5%AD%97%E5%BE%BD%E6%A0%87/a-18688141" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">涉嫌抄袭，东京弃用2020年奥运会“T”字徽标</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>针对2020年东京奥运会会徽的争吵似乎划上了句点：据媒体报道，东京奥委会决定放弃使用这一陷入抄袭风波的标志。 (01.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%9C%E4%BA%AC%E5%A5%A5%E8%BF%90%E6%A0%87%E5%BF%97%E9%A6%96%E4%BA%AE%E7%9B%B8-%E8%B5%9B%E5%9C%BA%E5%BC%95%E4%BA%89%E8%AE%AE/a-18615049" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">东京奥运：标志首亮相 赛场引争议</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>2020年东京夏季奥运会的标志正式公布。而与此同时，新建奥运体育场的设计和建设招标却必须推翻重来。 (28.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+面对英国建筑师的指控，隈研吾上周承认两个设计方案确实有一些相似的部分，但同时也坚称新设计与旧设计的理念完全不同。</p>
+<p>
+此外，日本体育协会(JSC)也被指责拒不支付哈迪德的设计尾款。哈迪德被要求签署一份协议，保证不再纠缠体育场新设计的著作权问题；该协议还要求哈迪德停止抨击日本体协。哈迪德拒绝签署该协议，并强调她的团队为了实现独一无二的设计效果，整整花费了两年时间。而隈研吾的团队则只花14个星期就作出了设计方案。</p>
+<p>
+日本天普大学的亚洲问题专家金斯顿教授(Jeff Kingston)指出，组委会正面临严重预算超支、设计剽窃丑闻、申办贿赂丑闻等诸多问题，但是最严重的危机已经过去。"随着奥运临近，我相信日本会齐心协力，成功举办2020年东京奥运会。当然，他们如果能够避免这些负面消息，那就再好不过了。"</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Hikz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">电影《十年》预视香港未来黑暗面 导演望港人觉醒</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在《十年》的世界里，未来的香港似乎更悲切。有人认为，《十年》的出现是因为经历占中。不过，《十年》策划人兼导演伍嘉良接受德国之声访问时表示，电影构思早于2013年底已酝酿，是为了表达对香港前路的无力感，籍此令香港人反思。</p>
+<p>
+伍嘉良在香港土生土长，跟不少香港人一样也爱这片土地，但近几年连番社会争议，反高铁丶国民教育丶政制改革丶免费电视发牌等风波，社会处于困局，前路走到瓶颈。他说，曾与不少街坊倾谈，对于香港现状，大家都无法释怀。"但很有趣，当大家谈到将来又会变得释放，其实要想得远些，探讨将来是否可以铺路。《十年》就是要拍给现在的香港人看，无论过去现在将来，很多历史都在重演，以写实手法接连历史，让人推敲。"</p>
+<p>
+<b>题材涉港独恐袭</b> <b>港核心价值受冲击</b></p>
+<p>
+伍嘉良与另外四名年轻导演，在没有创作限制下，构想出五个短篇故事，探讨香港核心价值之馀，剧情也来得坦荡荡。《浮瓜》讲述中国政府为求在香港推行《国家安全法》，联同建制阵营自编自导一场恐怖袭击；《自焚者》提及港独主义者自焚抗争；《方言》中有对广东话被淘汰的恐惧，《冬蝉》对保育意识作了探讨。由伍嘉良执导的《本地蛋》，则承接另外四个故事的背景，设想十年後民众盲从盲撑，下一代成为文革红卫兵的可能。"触及政治背景只是其中一个层面，事实上故事中也有很多人性选择问题，我们没有也抽离现实，以写实去反映一个时代。"</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18999961/18999989" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18999989_401,00.jpg" alt="Filmszene Shi Nian Ten Years" title="《方言》剧照"></a>
+<p>《方言》剧照</p>
+</div> <p>
+《十年》去年在香港亚洲电影节首映，再到正式公映，虽然只曾在八间戏院上画，但上映六周连场满座，录得超过300多万港元票房，更一度击败同期上映的《星球大战》。"观众有共鸣，自然有讨论，大家过去几年过度抑压，只是我们愿意将大家想法，坦白地在电影中描述，而原来这种坦白已很久没有出现，其实很可悲。"</p>
+<p>
+<b>环时：《十年》是宣扬绝望</b> <b>如思想病毒</b> </p>
+<p>
+电影赢得掌声与肯定，就连香港立法会的建制派议员也要入场"观摩"，亦引起中国内地关注。中国官媒《环球时报》周五（22日）的社评，以"《十年》吓唬香港社会，内地管不了"为题，直斥电影完全荒诞，所描绘的场景十年后不可能在香港出现。而导演们是宣扬绝望，是他们的任性，这个时候冒出来，带给香港社会的害处很可能大过好处。更谓"希望300多万票房表明它影响的只是香港小众，而且那些港人尚存应有的分辨力和对'思想病毒'的抵抗力"。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18999961/18999993" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18999993_401,00.jpg" alt="Filmszene Shi Nian Ten Years" title="《本地蛋》剧照"></a>
+<p>《本地蛋》剧照</p>
+</div> <p>
+对于批评，伍嘉良一笑置之，反而引用内文反讽批评，"希望香港人真的对这些思想病毒有抵抗力，凭良知作出判断。"他慨叹，在梁振英上任特首後，过去几年一直采取排他对抗，冲击港人核心价值，标签反对声音，"如果一个社会连坦白有勇气都受胁逼，标签也就是另类挑衅。"</p>
+<p>
+香港大学校委会风波，以至铜锣湾书局失踪事件，更令港人忧虑会失去免于恐惧的自由。伍嘉良认为，香港权贵旨在靠拢中国，未有了解香港核心价值，更以不合逻辑处理问题。如此下去，十年後的香港，各方面均只会逐步收窄。他坦言，创作《十年》就是不愿见到电影中所描绘的情节，终有一日发生，用来提醒香港人抱有希望，"时势愈恶，愈要觉醒。"他表示，会继续把握尚存的创作自由，跟随信念行事，不会噤声。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18999961/18999991" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18999991_401,00.jpg" alt="Filmszene Shi Nian Ten Years" title="《冬蝉》剧照"></a>
+<p>《冬蝉》剧照</p>
+</div> 
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HiDK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：黄金时代已逝 中国市场仍存</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国墨卡托中国研究中心（Merics）于1月20日在柏林举办一场对话会，主题是：中国经济下行压力下的投资气氛。主讲人施图肯（Bernd Uwe Stucken）博士接受了德国之声采访。<br><br><strong>德国之声：中国经济增速去年降至7%以下，许多人说，“黄金时代”已经过去。外国企业对中国投资的气氛也在降温吗？从外国企业的角度来看，他们的投资热情如何？</strong><br><br><strong>施图肯（Bernd Uwe Stucken）：</strong>气氛有好有坏。我想，黄金时代的确已经过去，这是众人的共识。但不同的行业气氛不同。有的行业势头良好，比如与铁路相关的供货商。有的公司去年的增长率还达到10-15%。原因是中国国家对铁路建设予以大力支持。汽车行业有所放缓，建筑行业相关的供货商业务下滑。也有些行业处境很糟糕，特别是钢铁、纺织，还有近期经历巨变的电子行业。可以看到，世界电子行业巨头如日本、韩国公司从中国撤出，苹果供应商富士康也将生产转移至其他国家。供应链下一环节的德国中型企业也步其后尘。我们也知道有的企业去年的营业额锐减四成至五成。这也导致这些企业决定退出中国市场。<br><br>
+不能一概而论地说，气氛很糟或很好。不过，总体而言， 大概自2012年起，大幅度增长的阶段就宣告终结。对中国的狂热也随之逝去。<br><br><strong><strong>德国之声：</strong>您说到电子行业近期经历巨变，撤出中国市场的原因是因为劳工成本上升吗？</strong><br><br><strong>施图肯（Bernd Uwe Stucken）：</strong>有许多不同的动因，但一个重要的原因是劳工成本，上升很快，多年来一直以10%的速度递增。我记得2012年，一家德国公司如果只同意提高工资8%，会引发罢工，因为工人已经习惯每年涨工资10%。刚开始（对公司而言）还可以承受，因为产量不断增加，总产量很大，可以聘用新工人，降低单位生产成本。但2012年大概是一个分界点。涨工资的要求让企业的业务更为困难，也显示在收支平衡表上。<br><br>
+另一个原因至少同样重要，那就是人民币元的强势。人民币特别是对欧元大幅升值。也可以说欧元贬值了。对德国经济而言当然很棒，因为可以以很好的价格向中国出口。但对于从中国向外出口的外国和中国企业而言，价格就变得太高了。他们遇到很大的问题。<br><br>
+另外一个问题是比如钢铁和光伏产业，存在严重的产能过剩。也就是说，这些企业会以任何价格把产品卖出去。特别在钢铁和风能产业，其价格之低是德国中型企业无法抗衡的。他们就不得不退出市场。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-18997874/18997934" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18997934_401,00.jpg" alt="China-Lounge bei Merics in Berlin - Bernd Uwe Stucken " title="施图肯（Bernd Uwe Stucken）：有些行业处境很糟糕，特别是钢铁、纺织，还有电子"></a>
+<p>施图肯（Bernd Uwe Stucken）：有些行业处境很糟糕，特别是钢铁、纺织，还有电子</p>
+</div>
+<p><br><br><strong><strong>德国之声：</strong>那么，从中国政府的角度来看，对待外国投资的态度又是如何呢？中国欧盟商会主席伍德克（Jörg Wuttke）不久前向媒体表示：“我们不知道自己是否还继续受欢迎。”您怎么看？</strong><br><br><strong>施图肯（Bernd Uwe Stucken）：</strong>我不会说，对待外国企业的态度恶化，只是，有一些框架条件对外国企业不利。比如“合规”（compliance）这一话题。在中国有不错的法律体系，但很多人并不遵照行事。所以，无论是不正当竞争、腐败、触犯环保法规，国家都有权依法调查，但调查的方式方法，从外国企业的感知来看，会觉得更多是针对外企的。在食品行业受到大规模安全调查的有外国企业。汽车行业的调查也针对外国企业，尽管部分违规的做法是其中国合作伙伴推荐的。这些外企单方面承受制裁的事件，导致消极的评价。我当然觉得这是不好的，但这也并非中国特有的做法。美国对待德国企业的态度也不同于对待本国企业。如果外国企业的行为过于严重，我们在欧洲也会采取这样的措施。<br><br>
+我并没有消极的感受。但我认为，有一些障碍不利于中国经济发展。比如互联网审查、互联网减速。对于中国的现代化改革而言，这是个很大的问题。<br><br>
+此外，从全球化的角度来看，还有一个我们很关注的问题，就是中国很高的债务水平，特别是地方债和国企债务。自2008年以来，债务水平大幅上升。挑衅一点说，中国的负债就和日本、希腊相似。关键是外界是否有钢铁般坚定的信任：对日本人们有信任，对希腊没有。同时，中国的部分债务落在错误的领域。比如房地产存在严重的过剩，有些投资完全没有带来盈利，只有负债。就在两天前，我刚看到一个视频，一栋全新的高楼在中国被爆破拆除，因为完全不需要。但建这座高楼的债务却没有随之消失。<br><br><strong><strong>德国之声：</strong>对于已经在中国并且取得成功的外国企业，比如大众汽车，在中国经济放缓的背景下，是否还能续写成功的历史呢？</strong><br><br><strong>施图肯（Bernd Uwe Stucken）：</strong>长期来看是的。尽管存在债务、软着陆、硬着陆的讨论，中国仍是个巨大的经济体，就像美国一样。美国在经济上同样经历过困难的时期，但对德国企业而言仍是个重要的市场。中国也是如此。无论发生什么，即便是很糟糕的事情，中国仍很重要。德国企业的确应谨慎行事，但对大多数企业而言，现在因此就退出中国市场是错误的决定。真正退出中国市场的企业是因为赤字连连，那么退出也是合理的。从汽车行业来看，长期而言，仍应当留在中国市场。<br><br><em>本·乌·施图肯（Bernd Uwe Stucken）在中国已生活了20多年，先后为多家德国和国际律师事务所工作，目前就职于品诚梅森律师事务所。他在企业的外国投资、并购、重组方面有多年的经验。1989年，施图肯前往中国南京的中德法学研究所教授课程。 </em> </p>
+<p>
+<strong style="font-weight: normal; color: rgb(0, 0, 0); font-style: normal; font-variant: normal; font-stretch: normal; font-size: 19px; line-height: 25px; font-family: 'MS Song', 'MS Hei'; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Hirg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“中国制造”需要创新人才</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）无论是晚会上还是餐桌旁，在达沃斯，中国经济是一个无处不在的话题。多数人并不认为中国经济遇到了真正的危机。按银行界人士的话说，这是一个"必要的调整"，目前的问题是可以解决的。</p>
+<p>
+尽管金融市场还在大起大落，中国政府仍坚信走在结构改革的正确道路上。中国国家副主席李源潮在达沃斯强调，2015年中国的国内生产总值仍提高了5000亿美元，这可能是全世界最强劲的增长。而这一增长的三分之二归功于中国国内的消费者。</p>
+<p>
+<b>中国制造叫不响</b></p>
+<p>
+在一个题为"中国制造的明天"（The Future of Made in China）的有关中国产品未来前景的讨论会上，与会者得出的一个结论是，在世界市场上，中国产品仍面临形象问题。"中国制造"是廉价的代名词，而不是品质。讨论与会者大多来自中国，北京大学教授林毅夫说："过去人们需要廉价的产品。但现在我们必须注重质量。"中国希望通过创新技术项目打造自己的品牌，提升中国产品的声誉。像华为、小米和阿里巴巴这样的企业在国内创造了大批就业岗位，受到公众的高度认可。但这样的品牌仍是少数。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19000376/18999637" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18999637_401,00.jpg" alt=" Veranstaltung The Future of Made in China beim Weltwirtschaftsforum in Davos" title="中国制造的明天研讨会"></a>
+<p>"中国制造的明天"研讨会</p>
+</div> <p>
+<b>有创意的年轻人在哪里？</b></p>
+<p>
+一个突出的问题是：中国还缺乏来自国内外的年轻创意人才。中国需要的是能开发新产品，而不是仿造他人产品的企业家。参加讨论会的人士试图分析造成这一现象的原因，提出的观点包括薪金待遇过低、缺乏有国际知名度的本土品牌，以及教育体制的种种缺陷等。</p>
+<p>
+来自美国斯坦福大学的经济学教授威尔金森（Amy Wilkinson）则指出了另一个问题，"中国市场对外国创意人才还是有吸引力的，但有一点要命的是--这里的空气质量、水质和居住环境。有的年轻人因为环境和健康原因离开了中国城市。与此相比，加州北部更适宜居住和孩子的成长。"</p>
+<p>
+这场有关中国制造未来的讨论会的结果是一份长长的问题清单。结论是：中国不仅要提高产品的质量，也要提高这里生活的质量，才能让经济发展的各个要素全面改善。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hith?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平访伊 德黑兰献礼</a>
 </h2>
 <p>
@@ -932,267 +1100,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hifu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平开始访问伊朗 经济合作先走一步</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）伊斯兰共和国通讯社报道称，陪伴习近平访问伊朗的包括3名副总理和6名部长。此外，一同抵达的还包括一个高规格的商务代表团。伊朗外长扎里夫（Mohammad Javad Zarif）赶赴机场迎接习近平一行。</p>
-<p>
-在抵达德黑兰之前，刚刚结束对沙特和埃及访问的习近平继续演沿袭了此行在目的地国家媒体发表署名文章的做法，向伊朗表示友好。习近平在为《伊朗报》撰写题为"共创中伊关系美好明天"的文章中指出，这是他第一次访问伊朗。但"同很多中国人一样，我对你们古老而美丽的国度并不陌生，因为丝绸之路早就把我们两个伟大民族联结在一起。史书记载下一个又一个精彩故事。"</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%9C%A8%E4%B8%AD%E4%B8%9C%E8%B5%B0%E5%B9%B3%E8%A1%A1%E6%9C%A8/a-18989511" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平在中东走“平衡木”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>习近平此次拜访埃及、伊朗和沙特三国的主要议程是建立更加紧密的经济关系。但专家指出，习近平不会成为沙特和伊朗之间的调和者。
-(19.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%BC%80%E5%90%AF%E4%BB%BB%E6%9C%9F%E5%86%85%E9%A6%96%E6%AC%A1%E4%B8%AD%E4%B8%9C%E8%A1%8C/a-18988368" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平开启任期内首次中东行</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>习近平以沙特阿拉伯为首站，开始了新年后的首次出访。启程前，习近平通过在当地媒体发表文章向沙特示好。在沙特与伊朗的激烈冲突中，中国选择“谁也不得罪。 (19.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BC%8A%E6%9C%97%E8%AE%A1%E5%88%92%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%90%88%E4%BD%9C%E5%BB%BA%E9%80%A0%E6%A0%B8%E7%94%B5%E7%AB%99/a-18989661" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伊朗计划与中国合作建造核电站</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>自从国际原子能机构宣布伊朗全面履行核协议后，作为回报，美欧决定取消对伊朗的相关经济制裁。伊朗表示将开展国际间的合作，尤其是与中国合作发展核电站。
-(19.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B8%AD%E4%B8%9C%E6%9C%89%E9%A3%8E%E9%99%A9%E4%BD%86%E6%98%AF%E5%8F%AF%E6%8E%A7/a-18986549" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：中东有风险，但是可控</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国家主席习近平1月19日起对中东3国开始正式访问。中国是否开始了更为积极主动的中东政策？中国国际问题研究所中东研究中心主任李国富接受了德国之声采访。 (18.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E7%BE%8E%E8%A7%A3%E9%99%A4%E5%AF%B9%E4%BC%8A%E6%9C%97%E7%9A%84%E7%BB%8F%E6%B5%8E%E5%88%B6%E8%A3%81/a-18985097" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧美解除对伊朗的经济制裁</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧盟外交和安全政策高级代表莫盖里尼和伊朗外长扎里夫周六晚间在维也纳宣布，与伊朗核问题有关的经济和金融制裁得到解除。美国总统奥巴马也已签署行政命令，根据伊核协议规定取消对伊朗的经济制裁。 (17.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%AE%A1%E5%88%92%E5%B0%86%E4%BC%8A%E6%9C%97%E7%BA%B3%E5%85%A5%E6%96%B0%E4%B8%9D%E7%BB%B8%E4%B9%8B%E8%B7%AF/a-18933324" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国计划将伊朗纳入“新丝绸之路”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>伊朗是中国在中东最亲密的一个合作伙伴。如今随着伊朗受到的经济制裁即将被放松，中国计划将其纳入新丝路计划中。 (22.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>习近平在文章中回顾了中国和伊朗的历史中渊源，强调了丝绸之路对连接两国关系和东西方文化起到的作用。表示双方愿意"相互理解，相互信任，患难与共。"习近平代表中方赞赏了伊朗无意发展核武的承诺，同时中国也支持"伊朗维护自身正当权益"。</p>
-<p>
-<b>早起的鸟儿有虫吃</b></p>
-<p>
-北京是伊朗石油出口的最大购买国。两国2014年贸易额约为520亿欧元。随着国际社会不久前因为伊朗遵守核谈判协议而解除对该国的经济制裁，中国在伊朗有很大的经济活动空间。</p>
-<p>
-德国马歇尔基金会亚洲项目研究员斯莫尔（Andrew Small）曾向德国之声表示，北京政府想迅速行动，成为首批能够完全从伊朗的开放中获益的国家。</p>
-<p>
-从习近平的表态中，也能够看出这种迹象。他在伊朗媒体发文时表示，中方在铁路、电力、通信、工程机械、冶金、建材等领域优势明显、竞争力强，并于2014年出资400亿美元成立丝路基金，以支持"一带一路"沿线国家有关合作项目。伊朗位于亚洲东西交通要冲，区位优势明显。中方愿同伊方在公路、铁路、海路、网路领域深化合作，推进亚洲东西通道建设。</p>
-<p>
-中国驻伊朗大使庞森日向新华社透露，此次习近平访伊期间，将在国际产能合作、互联互通、投资、油气、能源、人力资源开发、文化交流、信息通信、海关等多个领域签署达成多项协议或备忘录，为中伊经贸合作的机制化开展奠定基础。他强调，中伊是传统友好国家，没有任何历史遗留问题，也不存在现实利益冲突，发展中伊友好合作关系不仅符合两国和两国人民的根本利益，也有利于地区的和平、稳定和繁荣。</p>
-<p>
-另据伊朗当地媒体消息，习近平本周六将和伊朗总统鲁哈尼（Hassan Rouhani）会面。此外，习近平还将会面伊朗最高领袖哈梅内伊（Ayatollah Ali Khamenei）。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HifL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：“小红粉”不仅仅是笑话</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）这些天，中国大陆的宣传机器成了马戏团的小丑，源源不断地为全世界提供笑料。先是爱中国的台湾歌手黄安，举报同样来自台湾的年轻同行周子瑜持台独立场，结果变成了支持民进党选票的乌龙球。接着，因为被指将用户信息出售给医疗骗子而恶名昭彰的"百度贴吧"突然横刀立马，正气凛然，其中一个叫"帝吧"的论坛里组织了轰轰烈烈的"反台独圣战"。被称作"小红粉兵团"的中国网民，"翻墙""出征"被中国政府封禁的FACEBOOK，用组织上统一发放的武器"表情包""轰炸"蔡英文等民进党领导人主页，由于不熟悉境外网站，闹出许多笑话。</p>
-<p>
-这些笑话成为境外社交媒体传媒的主要内容。一些主流媒体不满足于看热闹，从中发掘出正面的意义，那就是这场看起来刀光剑影的战争，在你来我往中出现了意外的喜感：其一是大陆"战士"们迷路之后，台湾三立新闻的娱乐编辑，以"卖萌"的姿态为他们指路；二是不少论战双方跑偏主题，聊起了美食和电影，不知不觉间相谈甚欢。媒体得出结论说，前者表明幽默可以化解仇恨；后者表明只要超越意识形态，大家都是有血有肉的普通人。</p>
-<p>
-<b>"精神自杀式炸弹"</b></p>
-<p>
-娱乐和美食的确可以化干戈为玉帛，让彼此袒露出柔软而可爱的人性，甚至让敌人互生爱意。幽默、讽刺、调侃和恶搞，从来都是释放压力、对抗威胁、解构强权和夺回生活权利的武器。来自港台及西方的"恶搞"风一度在中国网络发扬光大，在严格控制的舆论中撕开一道口子，成为网民们揭露腐败、嘲笑权威的狂欢派对。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-18999611/18994628" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18994628_404,00.jpg" alt="Taiwan Chou Tzu-yu"></a>
-
-</div> <p>
-然而，只看到这一点还远远不够。中共宣传的厉害之处在于，它一方面冥顽不化，继续那套假大空的宣传话语；一方面却与时俱进，将计就计，征用网络幽默甚至恶搞形式来维护这套话语。在完全掌控舆论生杀予夺大权的前提下，它并不担心玩火自焚，也不怕丢人现眼。左手玩弄把戏，右手称赞左手。通过这样的方式，网络幽默俨然成了趁手的宣传工具。</p>
-<p>
-此次"圣战"使用的武器"表情包"，就是网络"恶搞"的一种形式：截取照片或影视作品人物表情，加上牵强附会的文字说明，产生出令人忍俊不住的幽默效果。但是，当这些图片上写的是"王之蔑视"（称颂习近平的强大）、"炸死你个小婊砸（子啊）"（意思是轰炸并辱骂台湾人）、"快看那个傻逼"（以辱骂回应不同观点）等等文字，而且用于维护极权专制时，实在让人笑不出来。</p>
-<p>
-"出征战士"称这场网络攻击为"圣战"，并非为了讽刺或解构这个词的原意，而是赋予原意更多的形式。恐怖分子的"圣战"使用的是肉身自杀式炸弹，这场以复制指令图片及语言为主要内容的网络"圣战"，使用的则是精神自杀式炸弹。这些被称为"小红粉"的网民，早已将自己的思想祭献给神圣的祖国和伟大的党。</p>
-<p>
-<b>奥威尔与王小波的预言</b></p>
-<p>
-在高压政治中成长起来的年轻人，为什么不是满怀悲愤的叛逆青年，而是任人摆布的"肉鸡"？有人在网络上贴出了奥威尔在《1984》中的描述："如今，几乎所有的孩子都变得很可怕"，"他们都被系统地训练成了放肆的小野人，却不会令他们产生任何反对党的纪律的倾向。恰恰相反，他们崇拜党和与之相关的一切。歌唱、游行、旗帜、远足、手持木枪操练、高喊口号，崇拜老大哥--对他们而言这些都是光荣的趣事。他们的凶残是对外的，指向国家公敌、外国人、叛徒、破坏分子以及思想犯"。</p>
-<p>
-二十多年前，中国作家王小波在小说《2015》中，也作出了精确的预言。他讲了一个小偷的故事：他是盗窃惯犯，却认为自己思想高尚。一边入室盗窃，一边对屋主的东西进行思想检查，发现"错误倾向"会留下字条苦心劝诫。包括警察在内的全社会人都被小偷的"高尚道德"感动，都憎恶小说主人公--一位具有自由倾向的"无证画家"。</p>
-<p>
-奥威尔和王小波的小说都写得妙趣横生，但是他们并不是在讲笑话。他们担忧的正是极权统治投向人类的精神自杀式炸弹。他们能在几十年前看到世界今天的样子，我们也可以在今天看到几十年之后人类的处境。如果你不愿相信，那么请看看一个"圣战"辩护者的价值观：在一个网贴中，他说中国大陆网民本来对台湾有好感，翻墙出去一看，到处都是"翻墙"、"六四"等"侮辱的语句"，他们感到震怒，不得不心生仇恨。</p>
-<p>
-<strong>朝鲜人没有发疯，中国人更没有</strong></p>
-<p>
-几天前，美国约翰·霍普金斯大学韩美研究所的研究员乔尔·威特（JOEL S. WIT）在《纽约时报》发表了一篇文章《朝鲜人有多"疯狂"？》，以自己长期参与美朝谈判的经历及深入研究，指出朝鲜之所以能在严防核扩散的国际环境中一再进行核试验，成为事实上被国际社会接受的有核国家，其中一个重要原因就是，在美国人和国际社会看来，朝鲜就像漫画书一样，没有把他们当回事儿。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-18999611/17665334" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17665334_404,00.jpg" alt="Chinesischer Journalist Chang Ping" title="本文作者长平"></a>
-<p>本文作者长平</p>
-</div> <p>
-威特指出，朝鲜人并不像人们想象的那样疯狂，相反他们是现实主义者，对国际社会相当了解（当然也不是什么都知道），懂得怎样为自己谋取利益。除非美国严肃对待他们，制定遏制这一威胁的长期战略，而非采取临时的应对措施，否则他们几年后还会让人"感到震惊"。</p>
-<p>
-我非常赞同威特的分析，而且认为也适用于中国。可以肯定地说，中国比朝鲜更了解国际社会，也具有更大的野心和能力。就意识形态宣传而言，在西方人眼里，中共宣传机器从来都是马戏团的小丑，一次又一次地提供笑料，很多中国人觉得它丢人现眼。我自己也常常忍俊不住。但是，我们也应该看到，这些年来，它不仅培育出数以千万计的"小红粉兵团"，而且也让很多西方人接受了"中国模式"论调。西方主流媒体在批评中共的人权问题或者高层腐败时，越来越小心翼翼，甚至退避三舍。</p>
-<p>
-"小红粉兵团"不仅仅是笑话，也没有人们想象的那样愚蠢。他们一方面凶猛顽劣地为专制卖力，一方面也知道怎样利用西方价值观为自己打掩护。在接受境外媒体采访时，一个"战士"说，"翻墙出征"的目的之一，是"希望推倒柏林墙的那个时候，可以在墙上留下自己的手印"。很多人从中看出了正面意义。这就好比当年守护柏林墙的东德士兵说，他们冲过墙去抓回越境者，或者是让子弹穿墙而过射击他们，"可以在墙上留下自己的手印"。这真的那么令人鼓舞吗？</p>
-<p>
-当然有人不买他们的账，甚至厌恶至极。有些香港人称大陆游客为"蝗虫"，也有人更为形象地描述这场"圣战"是"蛆虫爬出粪坑"。这些比喻虽然解恨，却并不解决问题。问题在于，正如台湾网民发现的那样，他们不是蝗虫，也不是蛆虫，他们真的也是人类，也喜欢娱乐和美食。朝鲜人没有发疯，中国人更没有，他们不仅仅是一个笑话，而是正在非常严肃地颠覆着人类政治文明。如果西方社会不能严肃地采取针对如此人类和国家的对策，而是一笑了之，奥威尔和王小波的预言还会一再应验。</p>
-<p>
-<i>长平是中国资深媒体人、时事评论作家，现居德国。</i></p>
-<p>
-<strong>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hiaz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民危机：默克尔有求于土耳其</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在首次德土政府磋商会议召开之际，德国总理默克尔用军礼迎接到访的土耳其总理达武特奥卢（Ahmed Davutoglu）。同时，两国的多名部长也将举行会晤。</p>
-<p>
-会晤关注的内容有难民危机和反恐。在德国旅行团于伊斯坦布尔受袭后，双方都希望在打击恐怖组织"伊斯兰国"方面展开更加紧密的合作。</p>
-<p>
-<b>针对土耳其的批评</b></p>
-<p>
-有关难民危机的磋商将会异常艰难。土耳其如今要因没有遵循去年11月和欧盟达成的行动纲领，而面对批评。德国经济部长社民党主席加布里尔（Sigmar Gabriel）在接受德国媒体采访时表示，土耳其政府当时承诺检查该国边境，制止人贩子从土耳其向希腊偷渡难民。"到目前为止，我们没有看到这个协定产生任何效果。"这位德国副总理表态称，只有安卡拉信守承诺，才会"一物换一物"地得到欧盟所承诺支付的30亿欧元援助款项。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18999341/18885601" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18885601_401,00.jpg" alt="Türkei Küstenwache fängt Flüchtlinge ab" title="土耳其海岸保卫队拦截难民"></a>
-<p>土耳其海岸保卫队拦截难民</p>
-</div> <p>
-尤其是对于来自叙利亚、想要前往欧盟的难民来说，土耳其是最重要的中转国。土耳其和欧盟达成的行动纲领目的在于显著的降低前往欧盟难民的数量。但安卡拉减少难民流量的举措效果实在有限。</p>
-<p>
-<b>安卡拉要更多的钱</b></p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%9D%A2%E5%AF%B9%E9%9A%BE%E6%B0%91%E4%B8%8D%E6%96%AD%E6%B6%8C%E5%85%A5-%E5%BE%B7%E5%9B%BD%E5%BB%B6%E9%95%BF%E8%BE%B9%E6%A3%80/a-18996094" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">面对难民不断涌入 德国延长边检</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>伴随着大量难民不断涌入，德国内政部长德迈齐埃决定维持去年9月开始的边检，并称目前无法预见何时才会停止这一举措。
-(21.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%92%8C%E5%9C%9F%E8%80%B3%E5%85%B6%E5%90%AF%E5%8A%A8%E6%94%BF%E5%BA%9C%E9%97%B4%E5%8D%8F%E5%95%86%E6%9C%BA%E5%88%B6/a-18982883" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国和土耳其启动政府间协商机制</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>政府间协商是备受德国政府青睐的外交工具。如今，和德国设立政府间协商机制的国家又多了一个—土耳其。两国政府高层将共同商讨一系列棘手问题。 (15.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E9%87%87%E5%8F%96%E6%8A%A5%E5%A4%8D%E6%89%93%E5%87%BBis%E7%9B%AE%E6%A0%87/a-18981298" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其采取报复打击IS目标</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>伊斯坦布尔发生恐怖袭击后，土耳其政府以军事打击作为回应。土耳其军队对叙利亚和伊拉克的"伊斯兰国"据点发动攻势，据称打死了200名"圣战"分子。
-(14.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BC%8A%E6%96%AF%E5%9D%A6%E5%B8%83%E5%B0%94%E6%81%90%E8%A2%AD-%E8%87%B3%E5%B0%918%E5%90%8D%E5%BE%B7%E5%9B%BD%E4%BA%BA%E4%B8%A7%E5%91%BD/a-18974407" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伊斯坦布尔恐袭 至少8名德国人丧命</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周二发生在伊斯坦布尔的恐怖袭击造成至少10人死亡，据悉有8人是德国游客。土耳其政府认为这场袭击是由“伊斯兰国”成员所发起。德国总理默克尔表示，恐怖分子是所有自由人的敌人，德国将与国际伙伴共同坚决对抗恐怖主义。 (12.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>土耳其总理达武特奥卢在出访德国前接受德新社采访时反驳了上述说法。谈到难民潮时，这位伊斯兰保守派政治家指出："我们没有输出危机，这个危机被输出至土耳其。如今，它已经演变为欧盟危机。我们土耳其已经接纳了250万名来自叙利亚的难民，还有30万名来自伊拉克的难民。"他表示，土耳其已为难民支付了大约90亿欧元的费用。"没人能指望着让土耳其自己来承担这一切。"</p>
-<p>
-由此，达武特奥卢也清楚地指出欧盟承诺支付的30亿欧元远远不够。他向德新社表示："我们不是要从欧盟那儿讨钱。但如果真的有共同分担的意愿，那我们就必须坐下来好好商议一下危机的细节。30亿欧元只能表达共同分担的政治意愿。"</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HiUV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“电视刑柱”与中国的算盘</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"在党和国家一把手习近平执政下，'电视刑柱'的做法得到推广：被捕的律师、维权人士和异议人士都作为懊悔的罪人，在尚未进入诉讼程序前先上了宣传喉舌央视"，《南德意志报》1月21日一篇名为"中国的电视刑柱"的文章在开头这样写道。</p>
-<p>
-这里指的是本周二上央视认罪的彼得·达林（Peter Dahlin）。这位在2009年建立了非政府组织（NGO）"中国维权紧急援助组"的瑞典人在央视节目中承认，"伤害了中国人的感情"、"触犯了法律"。</p>
-<p>
-"针对这名瑞典人及其NGO的该做法，恰逢中国政府在两方面同时加强打压之时。一方面是去年夏天以来对有声望的维权律师的讨伐，这些律师在一夜之间被列为了国家敌人……。另一方面，国家安全机器也瞄准了公民社会。目前，中国当局正在制定一部法律（《境外非政府组织管理法》），其中要求外方资助或者经营的组织未来必须受到安全部门管控，以保证中国的'国家安全'。"</p>
-<p>
-文章随后表示：显然，（中国的）新政策带有明显"普京的俄罗斯教父"特征。"与此同时，中共的政治宣传中排外的语气加强，越来越频繁地呼吁民众，要小心试图破坏中国发展的'西方敌对势力'。"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18998939/18938201" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18938201_404,00.jpg" alt="Walid al-Moallem Wang Yi Peking China" title="中国外长王毅与叙利亚外长"></a>
-<p>中国外长王毅与叙利亚外长</p>
-</div> <p>
-<b>中国为何积极斡旋叙利亚危机？ </b></p>
-<p>
-《新苏黎世报》1月22日的一篇客座评论在开头写道："在地理上，叙利亚距离中国很远。……中国不需要担心，那些因战火和恐怖主义而背景离乡的440多万叙利亚人会来到中国。尽管如此，中国近来通过与叙政府以及反对派代表对话，而积极扮演斡旋者角色。这背后是地缘政治利益，以及在外交红毯上被看作是有影响力的大国这一愿望。"</p>
-<p>
-文章表示，北京如此积极地为叙利亚和谈斡旋，这是"一件新鲜事"--早就坐在谈判桌上的中国，以往只是表示要尊重叙利亚主权，最多是空洞地呼吁要寻求和平解决。</p>
-<p>
-"然而，该地区的稳定是中国一个核心意愿：按照北京的战略，要很快用一个基础设施网络将中东、非洲和欧洲连接起来。……无休止的打斗和恐怖袭击可能给这个宏伟计划造成威胁。此外，中国领导层也担心，叙利亚和伊拉克的恐怖主义也可能危及中国。"</p>
-<p>
-"中国参与叙利亚危机还有另一个原因：这是一种外交领域的实验气球（测验风速的气球）。迄今，中国在国际争端的解决方面经验有限。……中国政府希望培养有危机经验的外交官。毕竟，习近平希望中国成为能影响国际争端解决的大国。"</p>
-<p>
-<i>[摘编自其它媒体，不代表德国之声观点]</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
