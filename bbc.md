@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160124_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：李波夫妇不明地点会面</a>
+</h2>
+<p>香港警方通报，铜锣湾书店股东李波夫妇“于内地一间宾馆会面”，妻子蔡嘉苹称丈夫目前以证人身份助查。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_poland_surveillance_law" target="bbc-mirror">波兰监控法案引发反政府抗议</a>
 </h2>
 <p>成千上万名波兰人在华沙和其他城市举行示威游行，抗议保守派政府的修改法律计划危害隐私和自由。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160123_sweden_confession_response" target="bbc-mirror">瑞典外交部：达林与桂民海上电视认罪“不能接受”</a>
 </h2>
 <p>对于两名瑞典公民被中国拘留并在电视广播上公开认罪，瑞典外交部长玛戈特・瓦尔斯特伦（Margot Wallstrom）谴责中国，形容事件“不能接受”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_canada_school_shooting" target="bbc-mirror">加拿大发生校园枪击案致四人死</a>
-</h2>
-<p>加拿大总理特鲁多确认，西部省份萨斯喀彻温发生的校园枪击案已造成四人死亡，并有数人重伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
