@@ -45,7 +45,7 @@
 </h2>
 <p>越南共产党代表在河内参加党代会，外界对于新领导层的人选倍加瞩目。越南的官媒表示，越共总书记阮富仲将会是新任总书记的唯一人选。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160124_uk_headless_case" target="bbc-mirror">英警查无头尸案41年 寻获数百“失踪”妇女</a>
 </h2>
