@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160124_china_chunyun_begins" target="bbc-mirror">“霸王级”寒潮下　中国拉开2016年春运大幕</a>
+</h2>
+<p>中国2016年春运在西伯利亚“霸王级”寒潮吹袭下拉开帷幕，预料40日春运总客流量将达29.1亿人次。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160124_us_chinese_murder_hongkong" target="bbc-mirror">美国洛杉矶华人兄弟命案嫌犯香港落网</a>
 </h2>
 <p>美国洛杉矶县警方表示，一名涉嫌杀害两名侄儿后逃逸的中国公民在香港机场就逮。香港警方不予置评。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_usa_military_jet_crash_taiwan" target="bbc-mirror">台军官驾F16战机在美坠毁曝光“凤凰计划”</a>
 </h2>
 <p>一架出勤训练的美式F16战斗机坠毁于亚利桑那州附近的小镇，一名台籍军官罹难；事件具体印证了台空军在美国受训的“凤凰计划”存在。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/01/160123_entertainment_oscars_changes" target="bbc-mirror">奥斯卡：2020年前女性及少数族裔成员将翻倍</a>
-</h2>
-<p>主办奥斯卡的美国影艺学院宣布，2020年之前，女性及少数族裔成员将会增加一倍。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
