@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_world_dahlin_released" target="bbc-mirror">中国释放瑞典人权活动人士彼得达林</a>
+</h2>
+<p>瑞典外交部周一证实说，本月早些时候被中国拘禁的瑞典公民彼得-达林已被释放。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_tito_possessions" target="bbc-mirror">法庭判决前南斯拉夫领导人铁托遗产归国有</a>
+</h2>
+<p>塞尔维亚法庭判决前南斯拉夫领导人铁托的家属无权继承他的个人遗产，家属将提出上诉。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_world_putin_corrupt" target="bbc-mirror">美国财政部称俄罗斯总统普京“腐败”</a>
 </h2>
 <p>美国财政部在接受BBC的一个新闻调查采访时称，他们认为俄罗斯总统普京腐败。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160125_tw_kmt_zhang-shanzheng" target="bbc-mirror">马英九宣布张善政出任看守政府行政院长</a>
 </h2>
 <p>台湾总统马英九宣布任命行政院副院长张善政出任看守政府的行政院长，接替辞职的毛治国，直至五月二十日蔡英文政府上台。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160125_cr_tw_election" target="bbc-mirror">点评中国：从大选看台湾主体意识的上升</a>
-</h2>
-<p>人们或许习惯于以两岸的视角来看待台湾主体意识，但若我们不局限于此，将眼光投向世界，我们会发现这种对主体性的追求是一种世界性的普遍现象。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_us_chinese_murder_hongkong" target="bbc-mirror">香港法院拒绝美国洛杉矶华人兄弟命案嫌犯取保候审</a>
-</h2>
-<p>涉嫌在美国洛杉矶县杀害两名侄儿后逃逸的中国公民史德运向香港法院申请取保候审，被裁判官拒绝。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
