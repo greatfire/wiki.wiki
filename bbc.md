@@ -33,7 +33,7 @@
 </h2>
 <p>在轻微心脏病发作10天之后，以色列前总统西蒙·佩雷斯再次因胸痛住院。发言人称，医生发现佩雷斯“心律不齐”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160124_uk_refugee_children" target="bbc-mirror">英国政府“考虑”接纳少年难民</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>1月24日，一场台湾当局形容宛如“霸王级”的寒流袭级台湾北部，许多平常不会出现下雪的地方，皆被白雪覆盖住。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160124_vietnam_trong_dung" target="bbc-mirror">越共党代会：阮富仲是“唯一候选人”</a>
 </h2>
