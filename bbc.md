@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160125_china_hk_bookseller" target="bbc-mirror">铜锣湾书店案：广东高官称“没什么好解释”</a>
+</h2>
+<p>中国广东省省长朱小丹首次回应李波事件表示，“相信会有实事求是的公正评价，强调个别个案不影响粤港关系”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160125_uk_press_mon" target="bbc-mirror">英媒：铜锣湾书店事件“奇异转折”</a>
 </h2>
 <p>英国主流媒体关注的焦点是“被失踪”的香港书店东主李波，报道引述他妻子说，在中国境内与丈夫见了面。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>台湾总统马英九宣布任命行政院副院长张善政出任看守政府的行政院长，接替辞职的毛治国，直至五月二十日蔡英文政府上台。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160125_cr_tw_election" target="bbc-mirror">点评中国：从大选看台湾主体意识的上升</a>
 </h2>
@@ -63,13 +69,13 @@
 </h2>
 <p>中国外长王毅据称回避日本外相岸田文雄提出电话会谈朝核问题的建议，东京感到不满。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_us_kerry_asia" target="bbc-mirror">美国务卿克里亚洲行聚焦南海与朝鲜核问题</a>
 </h2>
 <p>美国国务卿克里访问老挝、柬埔寨与中国，寻求东盟在南海问题上团结一致，又促请中国加紧对朝鲜施压。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_us_storm" target="bbc-mirror">美国东岸暴风雪减弱　清理工作开始</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160124_taiwan_snow" target="bbc-mirror">寒流发威台湾北部各地罕见出现银白世界</a>
 </h2>
 <p>1月24日，一场台湾当局形容宛如“霸王级”的寒流袭级台湾北部，许多平常不会出现下雪的地方，皆被白雪覆盖住。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160124_vietnam_trong_dung" target="bbc-mirror">越共党代会：阮富仲是“唯一候选人”</a>
-</h2>
-<p>越南共产党代表在河内参加党代会，外界对于新领导层的人选倍加瞩目。越南的官媒表示，越共总书记阮富仲将会是新任总书记的唯一人选。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
