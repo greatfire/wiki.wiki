@@ -27,7 +27,7 @@
 </h2>
 <p>世界卫生组织警告说，茲卡病毒将继续在南北美洲所有地区蔓延。病毒感染可导致新生婴儿大脑发育不全，到目前还没有预防这种感染的疫苗。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160125_taiwan_snow_death" target="bbc-mirror">台湾“帝王级”寒流持续发威85人丧生</a>
 </h2>
