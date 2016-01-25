@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160125_uk_press_mon" target="bbc-mirror">英媒：铜锣湾书店事件“奇异转折”</a>
+</h2>
+<p>英国主流媒体关注的焦点是“被失踪”的香港书店东主李波，报道引述他妻子说，在中国境内与丈夫见了面。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160125_fooc_davos_economic_forum" target="bbc-mirror">记者来鸿：达沃斯—吃着佳肴谈饥饿？</a>
 </h2>
 <p>略有讽刺意味？杯光斛影中，大人物们享用着高大上的美食佳肴探讨实现零饥饿。不过知情人说，这很有必要，红花总要绿叶衬。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_kerry_laos" target="bbc-mirror">克里访问老挝敦促东盟团结一致应对中国</a>
+</h2>
+<p>美国国务卿克里在会见了老挝总理通辛·坦马冯后说，老挝希望海洋权利得到尊重，避免在南海增强军力。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160124_uk_headless_case" target="bbc-mirror">英警查无头尸案41年 寻获数百“失踪”妇女</a>
 </h2>
 <p>警察在排查过程中找到了其中的263名曾被列为失踪的妇女，她们生活在英国各地，处在安全和良好的状况之中。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160124_egypt_tutankhamun_mask" target="bbc-mirror">埃及博物馆误修法老面具工作人员将受审</a>
-</h2>
-<p>埃及博物馆的8名雇员将因为违规修理博物馆所收藏的珍贵文物图坦卡蒙法老黄金面具而出庭受审。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160124_us_storm" target="bbc-mirror">美国东部暴风雪严重 至少18人死亡</a>
-</h2>
-<p>美国东部部分地区暴雪积雪厚度超过1米。铁路、公路、航空交通都处于瘫痪状态，另外20万居民的家中停电。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
