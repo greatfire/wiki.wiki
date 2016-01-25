@@ -39,7 +39,7 @@
 </h2>
 <p>监测圣战者活动的组织Site说，所谓的“伊斯兰国”在互联网上发布一段视频，显示涉嫌制造巴黎袭击案的人在中东地区活动。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160124_hongkong_cold" target="bbc-mirror">寒流来袭 香港气温跌至59年最低</a>
 </h2>
