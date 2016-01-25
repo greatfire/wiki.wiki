@@ -47,7 +47,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HjOu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">走进中国遭惨洗的股票小散户</a>
 </h2>
@@ -264,7 +264,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HjGa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">广东省两高官首次回应"李波事件"</a>
 </h2>
