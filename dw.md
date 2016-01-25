@@ -324,7 +324,7 @@ Hans-Jürgen Grasemann先生是前西德高级检察官，也是专门记录东�
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HjH6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">克里访万象 老挝不太平</a>
 </h2>
