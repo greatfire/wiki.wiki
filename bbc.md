@@ -63,7 +63,7 @@
 </h2>
 <p>越南共产党继续在河内举行党代会，党内几个匿名消息来源证实，改革派总理阮晋勇拒绝接受提名，竞逐新一任越共总书记，获大会表决接纳。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160125_taiwan_cg_vnboat" target="bbc-mirror">台湾海巡署：越南渔船入侵领海后才驱离</a>
 </h2>
