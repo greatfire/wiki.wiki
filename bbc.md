@@ -33,7 +33,7 @@
 </h2>
 <p>香港在星期日（1月24日）曾测到市区最低气温3摄氏度，政府宣布周一幼儿园和小学停课。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160124_israel_peres_hospital" target="bbc-mirror">以色列前总统佩雷斯因胸痛住院</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>联合国难民署新负责人在接受BBC采访时表示，如果各成员国加强合作，欧盟应可以接纳更多来自叙利亚的真正难民。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160124_iran_boeing" target="bbc-mirror">伊朗制裁解除后考虑购买波音飞机</a>
 </h2>
