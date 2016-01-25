@@ -21,7 +21,7 @@
 </h2>
 <p>美国财政部在接受BBC的一个新闻调查采访时称，他们认为俄罗斯总统普京腐败。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_world_europol_attacks" target="bbc-mirror">新版“伊斯兰国”组织计划袭击欧洲</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>世界卫生组织称，各国政府应该限制不健康食品的市场营销，并应考虑对含糖饮料额外征税，以减少儿童肥胖问题。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_japan_emperor_philippines" target="bbc-mirror">日本天皇夫妇访菲悼念二战亡魂成焦点</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>中国大陆民众与台湾民众如果使用同一个社交网络，要胜过无数次由官方组织的文化交流或青年交流活动。 北京建立的防火墙增添了中国与世界的隔离感。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160125_coc_fb_internet_firewall" target="bbc-mirror">大家谈中国：“出征FB”事件凸显中国防火墙危害</a>
 </h2>
 <p>台海两岸民众如果使用同一个社交网络，要胜过无数次由官方组织的文化交流或青年交流活动。 北京建立的防火墙增添了中国与世界的隔离感。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160125_fooc_davos_economic_forum" target="bbc-mirror">记者来鸿：达沃斯—吃着佳肴谈饥饿？</a>
 </h2>
