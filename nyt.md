@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160125/t25academy/" target="nyt-mirror">白人主宰的奥斯卡该怎样提升种族多样性</a>
+</h2>
+<p>今年的奥斯卡最佳表演奖再次被白人垄断，奥斯卡因为严重缺乏种族多样性而遭到批评和抵制。美国电影艺术与科学学院计划改革，可能的方案包括扩大提名名额和投票者群体。                Kevin Winter/Getty Images                上周，洛杉矶，在公布第88届奥斯卡奖提名人的仪式上，演员约翰·卡拉辛斯基和学院主席谢丽尔·布恩·艾萨克斯共同宣布获最佳导演提名的人选。                洛杉矶——知情人士周三表示，美国电影艺术与科学学院(The Academy of Motion Picture Arts and Sciences)预计最早将于下周...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160125/tc25app/" target="nyt-mirror">不想开Uber？也可以回家做饭</a>
 </h2>
 <p>在北上广深等城市，一些主妇、退休长者和烹饪爱好者正在利用家厨共享应用平台，给附近写字楼里的白领做家常饭。共享经济下的互联网化给餐饮服务和食品安全打开了新窗口。                Courtesy of Home-Cooked                打包好的菜                                    Courtesy of Home-Cooked                    “回家吃饭”CEO唐万里与联合创始人谭婧                                        Courtesy of Home-Cooke...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160124/c24greenisland/" target="nyt-mirror">杨小娜：“二二八事件”与台湾的身份认同</a>
 </h2>
 <p>台裔作家杨小娜通过小说《绿岛》回溯了“二二八事件”给现代台湾的身份形成带来的决定性影响。她认为身份认同表达了共同经历，蕴含了造就现代台湾的力量。                    Anna Wu Photography                    为了给新书做研究，台湾裔美国人杨小娜在台湾生活了几年。                                                            《绿岛》讲述了一个台湾家庭几十年间的故事。                    北京——在《绿岛》一书中，小说家杨小娜(Shawna Yang Ryan)讲述了台...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160124/cc24keyboard/" target="nyt-mirror">用法语打字很难？政府：都是键盘的错（英文）</a>
-</h2>
-<p>法国政府称目前法语国家使用的AZERTY键盘“几乎不可能”打出正确的法语，因此号召设计全新的键盘布局设计，方便打出特殊字母及重音等。（中文网欢迎读者试译本文。）                                                摘要：法语是一门复杂的语言，而法国政府认为，使用现有的法语键盘“几乎不可能”打出正确的法语，因此必须对键盘布局制定新的标准。QWERTY键盘布局是目前英语国家和全世界的主流键盘布局，而为了打出法语中的特殊字母如é、è、œ等，法国和比利时使用了AZERTY的键盘布局，但人们仍需要配合快捷键才能打出相应的语句，且制造商没有统一标准，键位可能存在差...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
