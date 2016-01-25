@@ -45,7 +45,7 @@
 </h2>
 <p>中国大陆民众与台湾民众如果使用同一个社交网络，要胜过无数次由官方组织的文化交流或青年交流活动。 北京建立的防火墙增添了中国与世界的隔离感。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160125_fooc_davos_economic_forum" target="bbc-mirror">记者来鸿：达沃斯—吃着佳肴谈饥饿？</a>
 </h2>
