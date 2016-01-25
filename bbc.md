@@ -57,7 +57,7 @@
 </h2>
 <p>英国内阁官员表示，政府正在考虑接纳数以千计无成年人陪伴抵达欧洲的少年难民。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160124_pic_china_freezing_cold" target="bbc-mirror">图辑：千里冰封 万里雪飘</a>
 </h2>
