@@ -21,7 +21,7 @@
 </h2>
 <p>涉嫌在美国洛杉矶县杀害两名侄儿后逃逸的中国公民史德运向香港法院申请取保候审，被裁判官拒绝。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160125_japan_china_north_korea" target="bbc-mirror">“日本不满中国回避讨论朝核问题”</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>中国驻老挝大使馆证实有“不明身份的暴力分子”在赛宋奔省发动袭击，造成两名中国公民死亡，一人受伤。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160124_is_video_paris_suspect" target="bbc-mirror">伊斯兰国IS发布巴黎惨案“攻击者视频”</a>
 </h2>
