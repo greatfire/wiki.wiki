@@ -32,7 +32,7 @@
 </h2>
 <p>中国从非洲进口商品的总额去年下降了近40%。来自中国的需求曾经推动非洲各国经济增长，随着这种需求的衰减，被人们津津乐道的非洲崛起又显得渺茫了。                Rogan Ward/Reuters                中国宣布2015年来自非洲的进口下跌近40%。本月南非货币兰特跌至创纪录低点。                                    Joao Silva/The New York Times                    10月，赞比亚钦戈拉，在一个铜矿场的工人。随着大宗商品价格的走低，这个依靠铜矿出口的国家成了受灾最严重的非洲国...</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160125/c25heng/" target="nyt-mirror">蔡英文vs“一个中国”（漫画）</a>
 </h2>
