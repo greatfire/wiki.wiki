@@ -63,7 +63,7 @@
 </h2>
 <p>越南共产党继续在河内举行党代会，党内几个匿名消息来源证实，改革派总理阮晋勇拒绝接受提名，竞逐新一任越共总书记，获大会表决接纳。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160125_taiwan_cg_vnboat" target="bbc-mirror">台湾海巡署：越南渔船入侵领海后才驱离</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>中国大陆民众与台湾民众如果使用同一个社交网络，要胜过无数次由官方组织的文化交流或青年交流活动。 北京建立的防火墙增添了中国与世界的隔离感。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160125_coc_fb_internet_firewall" target="bbc-mirror">大家谈中国：“出征FB”事件凸显中国防火墙危害</a>
 </h2>
 <p>台海两岸民众如果使用同一个社交网络，要胜过无数次由官方组织的文化交流或青年交流活动。 北京建立的防火墙增添了中国与世界的隔离感。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160125_fooc_davos_economic_forum" target="bbc-mirror">记者来鸿：达沃斯—吃着佳肴谈饥饿？</a>
 </h2>
