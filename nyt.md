@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160125/c25italy/" target="nyt-mirror">同性恋能否结婚，意大利人争论不休</a>
+</h2>
+<p>意大利是唯一还不承认同性伴侣法律地位的欧洲国家。天主教过去一直是该国反对同性婚姻的重要力量。与同性婚姻相关的代孕和领养问题，也是争议焦点。                Alberto Pizzoli/Agence France-Presse — Getty Images                上周六，一些同性婚姻的支持者在罗马中部的万神殿附近拿着钟表亲吻，目的是“唤醒意大利”。                                    Matteo Bazzi/European Pressphoto Agency                    在米兰，有大批公众参...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160125/c25iran/" target="nyt-mirror">西方制裁下，伊朗与中国贸易活跃</a>
 </h2>
 <p>习近平宣布中国与伊朗达成新的贸易协议，两国贸易额未来10年计划增至6000亿美元。中国投资曾帮助伊朗打破西方制裁，也为中国找到重要的中东市场。                Ebrahim Noroozi/Associated Press                中国国家主席习近平（左）与伊朗总统哈桑·鲁哈尼上周六在德黑兰。                                    Newsha Tavakolian for The New York Times                    中国富裕商人李盛宽拥有的一座钢铁厂，他将中国的劳动力也带到了这里。     ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160122/c22demwomen/" target="nyt-mirror">克林顿陈年性丑闻殃及希拉里选情</a>
 </h2>
 <p>希拉里是强力女权领袖，还是投机分子？最近几周，关于90年代性丑闻的讨论卷土重来，希拉里在其中扮演的角色引发争论，为其以鼓舞女性选民为基础的竞选活动蒙上阴影。                Travis Dove for The New York Times                希拉里·克林顿周一在南卡罗来纳州哥伦比亚演讲。随着有关比尔·克林顿过去丑闻的讨论增加，她的竞选团队在尽力巩固女性选民的支持。                                    Brian Frank/Reuters                    莉娜·杜汉姆一直在为希拉里·克林顿助选...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160122/t22state/" target="nyt-mirror">科技行业五大巨头：生生不息，繁荣昌盛</a>
-</h2>
-<p>在目前的科技行业，亚马逊、苹果、脸书、谷歌和微软是无可争辩的统治者。它们通过并购、投资等方式扩大规模，控制着科技领域的方方面，霸主地位在可预见的未来无可撼动。                Pablo Blazquez Dominguez/Getty Images                位于马德里的亚马逊物流中心。五大科技巨头公司在竞争的保护中越来越庞大，越来越稳固。                                     Stuart Goldenberg                                        硅谷的人喜欢玩一个小小的室内游戏。...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
