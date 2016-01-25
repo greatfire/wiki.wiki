@@ -140,7 +140,7 @@
 </h2>
 <p>本文作者探访了聂鲁达这位享誉世界的诗人在智利的三处故居，这些住所见证了他与玛蒂尔德·乌鲁蒂亚的爱情，也处处诠释着他的梦想。同时，也激发起本文作者对诗人的好奇。                Danielle Villasana for The New York Times                圣地亚哥的La Chascona的就餐区，聂鲁达1951年为当时的秘密情人玛蒂尔德购买了这处房产。                参观圣地亚哥的巴勃罗·聂鲁达(Pablo Neruda)故居，是机缘巧合。我和丈夫吉姆(Jim)游览了智利的许多地方，打算在首都圣地亚哥逗留一天。乘坐缆索铁路到大都会...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160124/cc24keyboard/" target="nyt-mirror">用法语打字很难？法政府：都怪键盘（英文）</a>
 </h2>
