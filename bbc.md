@@ -57,7 +57,7 @@
 </h2>
 <p>在联合国解除对伊朗的制裁之后，该国正在考虑从美国的飞机制造商波音公司购买飞机。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160124_taiwan_snow" target="bbc-mirror">寒流发威台湾北部各地罕见出现银白世界</a>
 </h2>
