@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160125_tw_kmt_zhang-shanzheng" target="bbc-mirror">马英九宣布张善政出任看守政府行政院长</a>
+</h2>
+<p>台湾总统马英九宣布任命行政院副院长张善政出任看守政府的行政院长，接替辞职的毛治国，直至五月二十日蔡英文政府上台。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160125_cr_tw_election" target="bbc-mirror">点评中国：从大选看台湾主体意识的上升</a>
+</h2>
+<p>人们或许习惯于以两岸的视角来看待台湾主体意识，但若我们不局限于此，将眼光投向世界，我们会发现这种对主体性的追求是一种世界性的普遍现象。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_us_chinese_murder_hongkong" target="bbc-mirror">香港法院拒绝美国洛杉矶华人兄弟命案嫌犯取保候审</a>
 </h2>
 <p>涉嫌在美国洛杉矶县杀害两名侄儿后逃逸的中国公民史德运向香港法院申请取保候审，被裁判官拒绝。</p>
@@ -27,13 +39,13 @@
 </h2>
 <p>中国外长王毅据称回避日本外相岸田文雄提出电话会谈朝核问题的建议，东京感到不满。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_us_kerry_asia" target="bbc-mirror">美国务卿克里亚洲行聚焦南海与朝鲜核问题</a>
 </h2>
 <p>美国国务卿克里访问老挝、柬埔寨与中国，寻求东盟在南海问题上团结一致，又促请中国加紧对朝鲜施压。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_us_storm" target="bbc-mirror">美国东岸暴风雪减弱　清理工作开始</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160124_china_chunyun_begins" target="bbc-mirror">“霸王级”寒潮下　中国拉开2016年春运大幕</a>
 </h2>
 <p>中国2016年春运在西伯利亚“霸王级”寒潮吹袭下拉开帷幕，预料40日春运总客流量将达29.1亿人次。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160124_us_chinese_murder_hongkong" target="bbc-mirror">美国洛杉矶华人兄弟命案嫌犯香港落网</a>
-</h2>
-<p>美国洛杉矶县警方表示，一名涉嫌杀害两名侄儿后逃逸的中国公民在香港机场就逮。香港警方不予置评。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160124_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：李波夫妇不明地点会面</a>
-</h2>
-<p>香港警方通报，铜锣湾书店股东李波夫妇“于内地一间宾馆会面”，妻子蔡嘉苹称丈夫目前以证人身份助查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
