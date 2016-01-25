@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160125/tc25app/" target="nyt-mirror">不想开Uber？也可以回家做饭</a>
+</h2>
+<p>在北上广深等城市，一些主妇、退休长者和烹饪爱好者正在利用家厨共享应用平台，给附近写字楼里的白领做家常饭。共享经济下的互联网化给餐饮服务和食品安全打开了新窗口。                Courtesy of Home-Cooked                打包好的菜                                    Courtesy of Home-Cooked                    “回家吃饭”CEO唐万里与联合创始人谭婧                                        Courtesy of Home-Cooke...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160125/t25bookkalanithi/" target="nyt-mirror">一位患癌大夫的离世过程全记录</a>
 </h2>
 <p>在人生的最后22个月里，卡拉尼蒂医生写出了一本超乎寻常的精彩之作《当呼吸成为空气》。全书毫无多愁善感与夸张之辞。书中探讨的，也不仅仅是关于生与死的问题。                    Norbert von der Groeben                    保罗·卡拉尼蒂医生。                                        Sonny Figueroa/The New York Times                                        2013年5月，保罗·卡拉尼蒂(Paul Kalanithi)医生给最好的朋...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160124/cc24keyboard/" target="nyt-mirror">用法语打字很难？政府：都是键盘的错（英文）</a>
 </h2>
 <p>法国政府称目前法语国家使用的AZERTY键盘“几乎不可能”打出正确的法语，因此号召设计全新的键盘布局设计，方便打出特殊字母及重音等。（中文网欢迎读者试译本文。）                                                摘要：法语是一门复杂的语言，而法国政府认为，使用现有的法语键盘“几乎不可能”打出正确的法语，因此必须对键盘布局制定新的标准。QWERTY键盘布局是目前英语国家和全世界的主流键盘布局，而为了打出法语中的特殊字母如é、è、œ等，法国和比利时使用了AZERTY的键盘布局，但人们仍需要配合快捷键才能打出相应的语句，且制造商没有统一标准，键位可能存在差...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160124/c24korea/" target="nyt-mirror">朝鲜扣押一名美国大学生，称其有“敌对行动”</a>
-</h2>
-<p>这名弗吉尼亚大学学生以游客身份进入朝鲜，是一家总部位于中国的旅行社的客户。朝中社报道称其意图“损害其团结一致的基础”。目前朝鲜至少还关押着两名西方人士。                Ed Jones/Agence France-Presse — Getty Images                去年10月，平壤的一名朝鲜士兵。美国大学生奥托·弗雷德里克·瓦姆比尔被指进入朝鲜，意图“损害其团结一致的基础”。                香港——朝鲜官方新闻媒体周五表示，一名以游客身份进入朝鲜的美国大学生因有“敌对行为”而被扣押。据朝鲜官方通讯社朝中社(Korean Central Ne...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
