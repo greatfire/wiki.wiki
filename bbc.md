@@ -45,7 +45,7 @@
 </h2>
 <p>寒冷天气袭击多地，河流冰封、海水结冻，春城飘雪......</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160124_un_eu_refugee" target="bbc-mirror">联合国难民署：欧洲应该承担更多责任</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>1月24日，一场台湾当局形容宛如“霸王级”的寒流袭级台湾北部，许多平常不会出现下雪的地方，皆被白雪覆盖住。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160124_vietnam_trong_dung" target="bbc-mirror">越共党代会：阮富仲是“唯一候选人”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>警察在排查过程中找到了其中的263名曾被列为失踪的妇女，她们生活在英国各地，处在安全和良好的状况之中。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160124_egypt_tutankhamun_mask" target="bbc-mirror">埃及博物馆误修法老面具工作人员将受审</a>
 </h2>
