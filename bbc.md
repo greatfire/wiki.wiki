@@ -99,7 +99,7 @@
 </h2>
 <p>台湾总统马英九宣布任命行政院副院长张善政出任看守政府的行政院长，接替辞职的毛治国，直至五月二十日蔡英文政府上台。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160125_cr_tw_election" target="bbc-mirror">点评中国：从大选看台湾主体意识的上升</a>
 </h2>
@@ -117,19 +117,19 @@
 </h2>
 <p>中国外长王毅据称回避日本外相岸田文雄提出电话会谈朝核问题的建议，东京感到不满。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_us_kerry_asia" target="bbc-mirror">美国务卿克里亚洲行聚焦南海与朝鲜核问题</a>
 </h2>
 <p>美国国务卿克里访问老挝、柬埔寨与中国，寻求东盟在南海问题上团结一致，又促请中国加紧对朝鲜施压。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_us_storm" target="bbc-mirror">美国东岸暴风雪减弱　清理工作开始</a>
 </h2>
 <p>美国东岸遭受规模巨大的暴风雪吹袭后，数以百万级群众正设法清理，解除多座城市的停摆瘫痪局面。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160125_laos_attack" target="bbc-mirror">老挝发生爆炸物袭击　三名中国公民死伤</a>
 </h2>
