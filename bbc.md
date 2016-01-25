@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_world_putin_corrupt" target="bbc-mirror">美国财政部称俄罗斯总统普京“腐败”</a>
+</h2>
+<p>美国财政部在接受BBC的一个新闻调查采访时称，他们认为俄罗斯总统普京腐败。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_world_europol_attacks" target="bbc-mirror">新版“伊斯兰国”组织计划袭击欧洲</a>
+</h2>
+<p>欧洲刑警组织负责人称，所谓的“伊斯兰国”已经训练出新的“别动队”风格的武装人员计划袭击欧洲。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160125_ford_japan_indonesia" target="bbc-mirror">福特汽车公司全面撤出日本及印尼市场</a>
 </h2>
 <p>福特宣布在2016年底之前全面撤出日本和印尼，因为去年在两国仅售出1.1万辆，“没有合理赢利的途径”。</p>
@@ -81,7 +93,7 @@
 </h2>
 <p>英国主流媒体关注的焦点是“被失踪”的香港书店东主李波，报道引述他妻子说，在中国境内与丈夫见了面。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160125_coc_fb_internet_firewall" target="bbc-mirror">大家谈中国：“出征FB”事件凸显中国防火长城危害</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>涉嫌在美国洛杉矶县杀害两名侄儿后逃逸的中国公民史德运向香港法院申请取保候审，被裁判官拒绝。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160125_japan_china_north_korea" target="bbc-mirror">“日本不满中国回避讨论朝核问题”</a>
-</h2>
-<p>中国外长王毅据称回避日本外相岸田文雄提出电话会谈朝核问题的建议，东京感到不满。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_us_kerry_asia" target="bbc-mirror">美国务卿克里亚洲行聚焦南海与朝鲜核问题</a>
-</h2>
-<p>美国国务卿克里访问老挝、柬埔寨与中国，寻求东盟在南海问题上团结一致，又促请中国加紧对朝鲜施压。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
