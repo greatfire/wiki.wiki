@@ -58,7 +58,7 @@ Hans-Jürgen Grasemann先生是前西德高级检察官，也是专门记录东�
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HjYy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国要求难民佩戴手环惹争议</a>
 </h2>
@@ -338,7 +338,7 @@ Hans-Jürgen Grasemann先生是前西德高级检察官，也是专门记录东�
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HjGa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">广东省两高官首次回应"李波事件"</a>
 </h2>
