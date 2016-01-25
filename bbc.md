@@ -39,7 +39,7 @@
 </h2>
 <p>在轻微心脏病发作10天之后，以色列前总统西蒙·佩雷斯再次因胸痛住院。发言人称，医生发现佩雷斯“心律不齐”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160124_uk_refugee_children" target="bbc-mirror">英国政府“考虑”接纳少年难民</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>寒冷天气袭击多地，河流冰封、海水结冻，春城飘雪......</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160124_un_eu_refugee" target="bbc-mirror">联合国难民署：欧洲应该承担更多责任</a>
 </h2>
