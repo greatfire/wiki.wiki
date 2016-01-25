@@ -39,7 +39,7 @@
 </h2>
 <p>英国内阁官员表示，政府正在考虑接纳数以千计无成年人陪伴抵达欧洲的少年难民。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160124_pic_china_freezing_cold" target="bbc-mirror">图辑：千里冰封 万里雪飘</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>联合国难民署新负责人在接受BBC采访时表示，如果各成员国加强合作，欧盟应可以接纳更多来自叙利亚的真正难民。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160124_iran_boeing" target="bbc-mirror">伊朗制裁解除后考虑购买波音飞机</a>
 </h2>
