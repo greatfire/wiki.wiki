@@ -44,7 +44,67 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Hjbl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲刑警组织：恐袭目标对准欧洲</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）欧洲刑警组织负责人温赖特（Rob Wainwright）周一在阿姆斯特丹表示，"伊斯兰国"已经发展了"新的作战可能性"，将在全球范围内实施"大规模恐怖袭击。"欧洲刑警组织的一份相关报告得的出结论是，圣战分子"尤其将欧洲"作为其袭击的目标。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E5%88%91%E8%AD%A6%E7%BB%84%E7%BB%87%E5%B0%86%E8%8E%B7%E6%9B%B4%E5%A4%9A%E6%9D%83%E9%99%90/a-4751969" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧洲刑警组织将获更多权限</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>设在海牙的欧洲刑警组织已建立多年。这是一个警察机构，首要任务是打击跨境有组织犯罪和恐怖主义活动。该机构的工作主要是通过数据交换和数据分析完成。现在该机构的权限将得到拓展。10月1日在欧盟轮值主席国瑞典的主持下，欧洲内政部长在海牙会面，讨论欧洲刑警组织在未来的定位。
+(05.10.2009)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E5%88%91%E8%AD%A6%E7%BB%84%E7%BB%87%E8%AD%A6%E5%91%8A%E6%81%90%E6%80%96%E5%88%86%E5%AD%90%E6%B7%B7%E5%85%A5%E9%9A%BE%E6%B0%91%E9%98%9F%E4%BC%8D/a-15001164" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧洲刑警组织警告恐怖分子混入难民队伍</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p> (19.04.2011)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<strong>德国正面临15年来最大的危险</strong><br><br>
+德国著名研究恐怖主义的专家、在英国国王学院供职的诺伊曼（Peter Neumann）指出，德国发生恐怖袭击的危险程度是15年来的最高。他对德国之声表示，必须加强国内以及各国间安全部门的合作，进行有效的情报交流。此外防患于未然，加强对年轻穆斯林的教育工作，避免他们受到恐怖组织的迷惑而投入他们的怀抱。<br><br>
+诺伊曼说，2015年年初以来，人们就知道所谓的“伊斯兰国”在招兵买马，目标尤其对准来自欧洲的青年。这些人经过培训后返回欧洲，在那里“实施恐怖袭击”。去年11月巴黎发生的血腥屠杀就是按照这一模式操作。“我们还会在欧洲其他城市看到类似的恐袭。”而恐怖袭击的地点在诺伊曼看来会是一些颇具敏感度的目标比如大型比赛场地或者地铁站等。<br><br>
+这位科学工作者还说，法国和英国所面临的恐袭危险更要高于德国，但在德国，危险程度则高于过去15年。</p>
+<p>
+<b>法国是恐怖袭击的主要目标</b></p>
+<p>
+
+<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E5%88%91%E8%AD%A6%E7%BB%84%E7%BB%87%E8%AD%A6%E5%91%8A%E6%81%90%E6%80%96%E5%88%86%E5%AD%90%E6%B7%B7%E5%85%A5%E9%9A%BE%E6%B0%91%E9%98%9F%E4%BC%8D/a-15001164">欧洲刑警组织</a>
+的报告称，"伊斯兰国"有足够的理由亲自出面、幕后策划恐怖分子或者其他宗教团体"在欧洲任何一地再次实施恐怖袭击。"袭击的目标是造成平民百姓的大规模伤亡，受到最大威胁的预计仍然是法国。去年11月13日同一时间在法国首都巴黎多个地点发生的系列爆炸袭击案，总共导致130人死亡。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19003233/18969438" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18969438_401,00.jpg" alt="Frankreich Gedenken an Anschläge im jüdischen Supermarkt Hyper Cacher" title="法国人悼念恐怖袭击遇难者"></a>
+<p>法国人悼念恐怖袭击遇难者</p>
+</div> <p>
+欧洲刑警组织负责人温赖特在欧盟内政部长在新建的欧盟刑警反恐中心投入使用之际发表了该份报告。他表示，成立反恐中心是打击
+<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E5%88%91%E8%AD%A6%E7%BB%84%E7%BB%87%E8%AD%A6%E5%91%8A%E6%81%90%E6%80%96%E5%88%86%E5%AD%90%E6%B7%B7%E5%85%A5%E9%9A%BE%E6%B0%91%E9%98%9F%E4%BC%8D/a-15001164">国际恐怖主义</a>
+新的攻击方式的一个重要步骤。当下暂时有40至50名专家在该中心工作，其主要任务是进一步改进各成员国之间的信息交流。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HjZ6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：线人的挣扎与沉沦</a>
 </h2>
@@ -87,7 +147,7 @@ Hans-Jürgen Grasemann先生是前西德高级检察官，也是专门记录东�
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HjYy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国要求难民佩戴手环惹争议</a>
 </h2>
@@ -412,7 +472,7 @@ Hans-Jürgen Grasemann先生是前西德高级检察官，也是专门记录东�
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HjGa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">广东省两高官首次回应"李波事件"</a>
 </h2>
@@ -933,68 +993,6 @@ Hans-Jürgen Grasemann先生是前西德高级检察官，也是专门记录东�
 （德国之声中文网）弗莱堡市政府欲邀请当地多家酒吧和夜生活娱乐场所老板召开圆桌会议，讨论关于上述场所给当地难民申请者下入场禁令一事。</p>
 <p>
 此前据弗莱堡当地媒体报道，夜总会经营者解释道，之所以限制难民入内是因为出现了女性遭到外国人性骚扰、扒窃和酒吧看门人被袭击的事件。但上述事件的当事人大多没有报警。据《巴登日报》（Badische Zeitung）报道，目前弗莱堡市几乎所有酒吧和迪厅都实行了对特定群体的入场限制。其中一家酒吧根据当晚的活动主题来决定是否允许外国人入内；而另一家俱乐部则要求所有客人出示特殊的入场券，只有明确表示抵制暴力和性别歧视的人才能得到这一入场券。</p>
-<p>
-<b>一概禁止所有难民入场与法律不符</b></p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%94%B7%E6%80%A7%E9%9A%BE%E6%B0%91%E6%B3%B3%E6%B1%A0%E5%86%85%E6%80%A7%E9%AA%9A%E6%89%B0-%E8%A2%AB%E4%B8%8B%E9%80%90%E5%AE%A2%E4%BB%A4/a-18982265" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">男性难民泳池内性骚扰 被下“逐客令”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>由于男性难民在游泳池内性骚扰女性，德国北威州博尔恩海姆市的公共泳池向男性难民发出了“逐客令”。狂欢节将至，已经有德国城市因为与难民有关的安保问题取消了狂欢节庆祝游行。 (15.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%A2%E6%81%A9%E6%B5%B7%E5%A7%86%E6%B8%B8%E6%B3%B3%E7%A6%81%E4%BB%A4%E4%B9%8B%E5%90%8E%E7%9A%84%E6%80%9D%E8%80%83/a-18995833" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">博尔恩海姆游泳禁令之后的思考</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>近日，博尔恩海姆市取消了对难民的游泳禁令，允许男性难民进入该市的游泳池。这一禁令曾经引起媒体的强烈反响，并引发了一系列后果。 (21.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E8%BF%91800%E6%8A%A5%E6%A1%88-8%E4%BA%BA%E8%A2%AB%E6%8B%98/a-18988116" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">科隆性骚扰事件：近800报案 8人被拘</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在科隆跨年夜大规模性骚扰事件后，已经接到766起报案，其中近500起是因为性犯罪。目前，总共八人被拘留，其中只有一人是因被指控性犯罪。 (18.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E9%9A%BE%E6%B0%91%E8%90%A5%E4%B8%AD%E7%8A%AF%E7%BD%AA%E7%8E%87%E6%98%8E%E6%98%BE%E5%A2%9E%E5%8A%A0/a-18985479" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国难民营中犯罪率明显增加</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国联邦刑警局局长慕尼希在接受《图片报》周日版采访时表示，德国难民营里的犯罪率“显著”增加，但是，犯罪案件的增长速度远远不及新来难民的增长速度。他不希望外界得出一个错误的印象。 (17.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>然而，这些俱乐部采取的措施其实是游走在法律边缘的。餐饮业不能够笼统地拒绝接待所有难民或其他带有移民背景的人，因为这侵犯了对方受到平等对待的权利。弗莱堡主管文化、社会和移民融入事务的副市长冯·基尔希巴赫（Ulrich von Kirchbach）在接受德新社采访时明确表示："歧视行为是被法律所禁止的。不能一概排除某一个群体的所有人。"这位来自社民党的市长强调，从总体上看，目前被安置在弗莱堡的大约3千多名难民都是"行为得体"的，尽管"害群之马"在哪里都有。</p>
-<p>
-冯·基尔希巴赫将酒吧经营者的上述措施称作"无助之举"。他将考虑是否要召集这些酒吧老板进行一次会谈。"弗莱堡的欢迎文化是深入人心的，但是在法律领域，我们也必须建立一种认可的文化。"</p>
-<p>
-据警方表示，目前对于外国移民实施性骚扰事件的报案数量并没有增加，在酒吧夜总会也是如此。"扒窃事件总是在发生的"，但是行窃者往往身份不明，也不一定就是外国人，警方发言人里斯克（Laura Riske）强调，禁止所有难民进入酒吧的行为是违法的。</p>
-<p>
-此前，北威州城市博尔恩海姆（Bornheim）曾一度禁止男性难民进入公共游泳池，成为媒体关注的焦点。在此之前发生了女性遭到性骚扰的事件。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HiyZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">弗莱堡酒吧禁止难民入内引争议</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据弗莱堡当地媒体报道，夜总会经营者解释道，之所以限制难民入内是因为出现了女性遭到外国人性骚扰、扒窃和酒吧看门人被袭击的事件。但上述事件的当事人大多没有报警。据《巴登日报》（Badische Zeitung）报道，目前弗莱堡市几乎所有酒吧和迪厅都实行了对特定群体的入场限制。其中一家酒吧根据当晚的活动主题来决定是否允许外国人入内；而另一家俱乐部则要求所有客人出示特殊的入场券，只有明确表示抵制暴力和性别歧视的人才能得到这一入场券。</p>
 <p>
 <b>一概禁止所有难民入场与法律不符</b></p>
 
