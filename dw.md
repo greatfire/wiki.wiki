@@ -17,6 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hjnt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞典人权人士达林获释</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据法新社援引斯德哥尔摩政府报道，今年1月初在中国被捕的瑞典人权活动人士已经重获自由。瑞典外长瓦尔斯特伦（Margot Wallström）周一表示，她对达林（Peter Dahlin）的获释表示欢迎。这是瑞典外交部和中国方面代表进行"紧密联系沟通的结果"。</p>
+<p>
+年初，原计划从北京飞往泰国的达林就在前往机场的路上失踪，其工作的组织"中国维权紧急援助组"（Chinese Urgent Action Working Group）为中国维权律师提供支持。</p>
+<p>
+上周，中国中央电视台播放了一段达林"认罪"的录像。在视频中，这位瑞典维权人士承认自己"行为违反了中国法律"，他认为中国当局对他采取的措施是"公平"的，他没有什么要抱怨的。</p>
+<p>
+瑞典外长表示，她对另一名瑞典公民桂民海的命运仍感担忧。桂民海是香港铜锣湾书店的股东之一，去年末在泰国失踪。</p>
+<p>
+一周前，桂民海突然现身央视，为其11年前的一次酒后驾车造成的死亡交通事故"认罪"，他说，他现在回到大陆，是为"承担法律责任"。</p>
+<p>
+瑞典外长说，斯德哥尔摩正在努力弄清有关桂民海事件的真相以及争取能够同他见面。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hjbl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">Europol警告欧洲提防大规模恐怖袭击</a>
 </h2>
 <p>
@@ -982,70 +1003,6 @@ Hans-Jürgen Grasemann先生是前西德高级检察官，也是专门记录东�
 但如果被那些最大的悲观主义者不幸言中，12个月后，下一次达沃斯论坛召开之际的世界又会是什么样子呢？《金融时报》认为，到那时"特朗普先生就会成为美国总统，英国就会同意退出欧盟，欧洲各国又会重启边境检查。"</p>
 <p>
 <i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HiyZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">弗莱堡酒吧“逐客令”引市政府关注</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）弗莱堡市政府欲邀请当地多家酒吧和夜生活娱乐场所老板召开圆桌会议，讨论关于上述场所给当地难民申请者下入场禁令一事。</p>
-<p>
-此前据弗莱堡当地媒体报道，夜总会经营者解释道，之所以限制难民入内是因为出现了女性遭到外国人性骚扰、扒窃和酒吧看门人被袭击的事件。但上述事件的当事人大多没有报警。据《巴登日报》（Badische Zeitung）报道，目前弗莱堡市几乎所有酒吧和迪厅都实行了对特定群体的入场限制。其中一家酒吧根据当晚的活动主题来决定是否允许外国人入内；而另一家俱乐部则要求所有客人出示特殊的入场券，只有明确表示抵制暴力和性别歧视的人才能得到这一入场券。</p>
-<p>
-<b>一概禁止所有难民入场与法律不符</b></p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%94%B7%E6%80%A7%E9%9A%BE%E6%B0%91%E6%B3%B3%E6%B1%A0%E5%86%85%E6%80%A7%E9%AA%9A%E6%89%B0-%E8%A2%AB%E4%B8%8B%E9%80%90%E5%AE%A2%E4%BB%A4/a-18982265" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">男性难民泳池内性骚扰 被下“逐客令”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>由于男性难民在游泳池内性骚扰女性，德国北威州博尔恩海姆市的公共泳池向男性难民发出了“逐客令”。狂欢节将至，已经有德国城市因为与难民有关的安保问题取消了狂欢节庆祝游行。 (15.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%A2%E6%81%A9%E6%B5%B7%E5%A7%86%E6%B8%B8%E6%B3%B3%E7%A6%81%E4%BB%A4%E4%B9%8B%E5%90%8E%E7%9A%84%E6%80%9D%E8%80%83/a-18995833" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">博尔恩海姆游泳禁令之后的思考</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>近日，博尔恩海姆市取消了对难民的游泳禁令，允许男性难民进入该市的游泳池。这一禁令曾经引起媒体的强烈反响，并引发了一系列后果。 (21.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E8%BF%91800%E6%8A%A5%E6%A1%88-8%E4%BA%BA%E8%A2%AB%E6%8B%98/a-18988116" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">科隆性骚扰事件：近800报案 8人被拘</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在科隆跨年夜大规模性骚扰事件后，已经接到766起报案，其中近500起是因为性犯罪。目前，总共八人被拘留，其中只有一人是因被指控性犯罪。 (18.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E9%9A%BE%E6%B0%91%E8%90%A5%E4%B8%AD%E7%8A%AF%E7%BD%AA%E7%8E%87%E6%98%8E%E6%98%BE%E5%A2%9E%E5%8A%A0/a-18985479" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国难民营中犯罪率明显增加</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国联邦刑警局局长慕尼希在接受《图片报》周日版采访时表示，德国难民营里的犯罪率“显著”增加，但是，犯罪案件的增长速度远远不及新来难民的增长速度。他不希望外界得出一个错误的印象。 (17.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>然而，这些俱乐部采取的措施其实是游走在法律边缘的。餐饮业不能够笼统地拒绝接待所有难民或其他带有移民背景的人，因为这侵犯了对方受到平等对待的权利。弗莱堡主管文化、社会和移民融入事务的副市长冯·基尔希巴赫（Ulrich von Kirchbach）在接受德新社采访时明确表示："歧视行为是被法律所禁止的。不能一概排除某一个群体的所有人。"这位来自社民党的市长强调，从总体上看，目前被安置在弗莱堡的大约3千多名难民都是"行为得体"的，尽管"害群之马"在哪里都有。</p>
-<p>
-冯·基尔希巴赫将酒吧经营者的上述措施称作"无助之举"。他将考虑是否要召集这些酒吧老板进行一次会谈。"弗莱堡的欢迎文化是深入人心的，但是在法律领域，我们也必须建立一种认可的文化。"</p>
-<p>
-据警方表示，目前对于外国移民实施性骚扰事件的报案数量并没有增加，在酒吧夜总会也是如此。"扒窃事件总是在发生的"，但是行窃者往往身份不明，也不一定就是外国人，警方发言人里斯克（Laura Riske）强调，禁止所有难民进入酒吧的行为是违法的。</p>
-<p>
-此前，北威州城市博尔恩海姆（Bornheim）曾一度禁止男性难民进入公共游泳池，成为媒体关注的焦点。在此之前发生了女性遭到性骚扰的事件。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
