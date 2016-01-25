@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_vietnam_party_leaders" target="bbc-mirror">越共开会选领导人 总理阮晋勇退出竞争</a>
+</h2>
+<p>越南共产党继续在河内举行党代会，党内几个匿名消息来源证实，改革派总理阮晋勇拒绝接受提名，竞逐新一任越共总书记，获大会表决接纳。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160125_taiwan_cg_vnboat" target="bbc-mirror">台湾海巡署：越南渔船入侵领海后才驱离</a>
 </h2>
 <p>负责守卫太平岛的台湾海巡署反驳越南官方称该署以水炮“攻击”越南渔船的说法，并说是越南渔船入侵在先。</p>
@@ -63,13 +69,13 @@
 </h2>
 <p>略有讽刺意味？杯光斛影中，大人物们享用着高大上的美食佳肴探讨实现零饥饿。不过知情人说，这很有必要，红花总要绿叶衬。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_kerry_laos" target="bbc-mirror">克里访问老挝敦促东盟团结一致应对中国</a>
 </h2>
 <p>美国国务卿克里在会见了老挝总理通辛·坦马冯后说，老挝希望海洋权利得到尊重，避免在南海增强军力。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160125_tw_kmt_zhang-shanzheng" target="bbc-mirror">马英九宣布张善政出任看守政府行政院长</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>涉嫌在美国洛杉矶县杀害两名侄儿后逃逸的中国公民史德运向香港法院申请取保候审，被裁判官拒绝。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160125_japan_china_north_korea" target="bbc-mirror">“日本不满中国回避讨论朝核问题”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160124_israel_peres_hospital" target="bbc-mirror">以色列前总统佩雷斯因胸痛住院</a>
 </h2>
 <p>在轻微心脏病发作10天之后，以色列前总统西蒙·佩雷斯再次因胸痛住院。发言人称，医生发现佩雷斯“心律不齐”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160124_uk_refugee_children" target="bbc-mirror">英国政府“考虑”接纳少年难民</a>
-</h2>
-<p>英国内阁官员表示，政府正在考虑接纳数以千计无成年人陪伴抵达欧洲的少年难民。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

@@ -128,7 +128,7 @@
 </h2>
 <p>中国把昂山素季视作实用主义者，与其领导的全民盟修好。中国可能敦促达成缅甸全国性停火协议，昂山则在基建和投资项目上向中国妥协。                Dominic McKenzie                                缅甸仰光——去年11月，当来自掸邦众民族民主联盟(Shan Nationalities League for Democracy)的候选人赛温妙乌(Sai Win Myat Oo)竞选代表缅甸南部掸邦的议员席位时，他对自己的连任充满信心。他所在选区的选民过去一直为本地的掸族党派投票。然而，他输给了来自全国民主联盟（National League ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160124/t24sleep/" target="nyt-mirror">我们真需要睡七个小时？一项新研究持否定态度</a>
 </h2>
