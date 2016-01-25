@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160125_video_indonesian_robotic_arm" target="bbc-mirror">视频： 印尼村民左臂瘫痪 自制“机器手”</a>
+</h2>
+<p>左臂失去知觉的印尼村民生活困顿，求医无方，最后自己动手，做了一个能动的机器手，从此名声鹊起。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_vietnam_party_leaders" target="bbc-mirror">越共开会选领导人 总理阮晋勇退出竞争</a>
 </h2>
 <p>越南共产党继续在河内举行党代会，党内几个匿名消息来源证实，改革派总理阮晋勇拒绝接受提名，竞逐新一任越共总书记，获大会表决接纳。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>台湾总统马英九宣布任命行政院副院长张善政出任看守政府的行政院长，接替辞职的毛治国，直至五月二十日蔡英文政府上台。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160125_cr_tw_election" target="bbc-mirror">点评中国：从大选看台湾主体意识的上升</a>
 </h2>
@@ -99,13 +105,13 @@
 </h2>
 <p>中国外长王毅据称回避日本外相岸田文雄提出电话会谈朝核问题的建议，东京感到不满。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_us_kerry_asia" target="bbc-mirror">美国务卿克里亚洲行聚焦南海与朝鲜核问题</a>
 </h2>
 <p>美国国务卿克里访问老挝、柬埔寨与中国，寻求东盟在南海问题上团结一致，又促请中国加紧对朝鲜施压。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_us_storm" target="bbc-mirror">美国东岸暴风雪减弱　清理工作开始</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160124_hongkong_cold" target="bbc-mirror">寒流来袭 香港气温跌至59年最低</a>
 </h2>
 <p>香港在星期日（1月24日）曾测到市区最低气温3摄氏度，政府宣布周一幼儿园和小学停课。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160124_israel_peres_hospital" target="bbc-mirror">以色列前总统佩雷斯因胸痛住院</a>
-</h2>
-<p>在轻微心脏病发作10天之后，以色列前总统西蒙·佩雷斯再次因胸痛住院。发言人称，医生发现佩雷斯“心律不齐”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
