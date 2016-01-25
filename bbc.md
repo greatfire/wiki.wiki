@@ -33,7 +33,7 @@
 </h2>
 <p>印度官员说，印度将在越南南部建立一个卫星跟踪和成像中心，越南可以从覆盖中国和南海的印度的卫星获取图像。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_vietnam_party_leaders" target="bbc-mirror">越共开会选领导人 总理阮晋勇退出竞争</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国广东省省长朱小丹首次回应李波事件表示，“相信会有实事求是的公正评价，强调个别个案不影响粤港关系”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160125_uk_press_mon" target="bbc-mirror">英媒：铜锣湾书店事件“奇异转折”</a>
 </h2>
