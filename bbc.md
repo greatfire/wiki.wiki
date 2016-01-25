@@ -45,7 +45,7 @@
 </h2>
 <p>中国广东省省长朱小丹首次回应李波事件表示，“相信会有实事求是的公正评价，强调个别个案不影响粤港关系”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160125_uk_press_mon" target="bbc-mirror">英媒：铜锣湾书店事件“奇异转折”</a>
 </h2>
