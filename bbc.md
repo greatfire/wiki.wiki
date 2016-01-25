@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_japan_emperor_philippines" target="bbc-mirror">日本天皇夫妇访菲悼念二战亡魂成焦点</a>
+</h2>
+<p>日本明仁天皇夫妇周二赴菲律宾访问，明仁夫妇前往当地的纪念碑悼念二战死者亡灵却是此行所关注的重点。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160125_video_indonesian_robotic_arm" target="bbc-mirror">视频： 印尼村民左臂瘫痪 自制“机器手”</a>
 </h2>
 <p>左臂失去知觉的印尼村民生活困顿，求医无方，最后自己动手，做了一个能动的机器手，从此名声鹊起。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_india_vietnam_satellite" target="bbc-mirror">印度在越南建卫星站协助监视中国及南海</a>
+</h2>
+<p>印度官员说，印度将在越南南部建立一个卫星跟踪和成像中心，越南可以从覆盖中国和南海的印度的卫星获取图像。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -39,13 +51,13 @@
 </h2>
 <p>世界卫生组织警告说，茲卡病毒将继续在南北美洲所有地区蔓延。病毒感染可导致新生婴儿大脑发育不全，到目前还没有预防这种感染的疫苗。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160125_taiwan_snow_death" target="bbc-mirror">台湾“帝王级”寒流持续发威85人丧生</a>
 </h2>
 <p>“帝王级”寒流持续发威，亚热带的台湾许多地方飘起白雪，已经造成至少85人死亡，人数未来恐怕还会上升。由于气温过低，养殖渔业遭受重大损失。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160125_china_hk_bookseller" target="bbc-mirror">铜锣湾书店案：广东高官称“没什么好解释”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160125_laos_attack" target="bbc-mirror">老挝发生爆炸物袭击　三名中国公民死伤</a>
 </h2>
 <p>中国驻老挝大使馆证实有“不明身份的暴力分子”在赛宋奔省发动袭击，造成两名中国公民死亡，一人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160124_is_video_paris_suspect" target="bbc-mirror">伊斯兰国IS发布巴黎惨案“攻击者视频”</a>
-</h2>
-<p>监测圣战者活动的组织Site说，所谓的“伊斯兰国”在互联网上发布一段视频，显示涉嫌制造巴黎袭击案的人在中东地区活动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160124_hongkong_cold" target="bbc-mirror">寒流来袭 香港气温跌至59年最低</a>
-</h2>
-<p>香港在星期日（1月24日）曾测到市区最低气温3摄氏度，政府宣布周一幼儿园和小学停课。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
