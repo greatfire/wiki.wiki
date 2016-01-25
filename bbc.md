@@ -51,7 +51,7 @@
 </h2>
 <p>左臂失去知觉的印尼村民生活困顿，求医无方，最后自己动手，做了一个能动的机器手，从此名声鹊起。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_india_vietnam_satellite" target="bbc-mirror">印度在越南建卫星站协助监视中国及南海</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>人们或许习惯于以两岸的视角来看待台湾主体意识，但若我们不局限于此，将眼光投向世界，我们会发现这种对主体性的追求是一种世界性的普遍现象。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_us_chinese_murder_hongkong" target="bbc-mirror">香港法院拒绝美国洛杉矶华人兄弟命案嫌犯取保候审</a>
 </h2>
