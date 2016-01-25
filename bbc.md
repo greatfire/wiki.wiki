@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160125_ford_japan_indonesia" target="bbc-mirror">福特汽车公司全面撤出日本及印尼市场</a>
+</h2>
+<p>福特宣布在2016年底之前全面撤出日本和印尼，因为去年在两国仅售出1.1万辆，“没有合理赢利的途径”。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_world_who_childhood_obesity" target="bbc-mirror">世卫组织呼吁各国对含糖饮料额外征税</a>
+</h2>
+<p>世界卫生组织称，各国政府应该限制不健康食品的市场营销，并应考虑对含糖饮料额外征税，以减少儿童肥胖问题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_japan_emperor_philippines" target="bbc-mirror">日本天皇夫妇访菲悼念二战亡魂成焦点</a>
 </h2>
 <p>日本明仁天皇夫妇周二赴菲律宾访问，明仁夫妇前往当地的纪念碑悼念二战死者亡灵却是此行所关注的重点。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160125_video_indonesian_robotic_arm" target="bbc-mirror">视频： 印尼村民左臂瘫痪 自制“机器手”</a>
 </h2>
@@ -45,7 +57,7 @@
 </h2>
 <p>负责守卫太平岛的台湾海巡署反驳越南官方称该署以水炮“攻击”越南渔船的说法，并说是越南渔船入侵在先。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_zika_virus" target="bbc-mirror">世卫组织：茲卡病毒继续在南北美洲蔓延</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_us_kerry_asia" target="bbc-mirror">美国务卿克里亚洲行聚焦南海与朝鲜核问题</a>
 </h2>
 <p>美国国务卿克里访问老挝、柬埔寨与中国，寻求东盟在南海问题上团结一致，又促请中国加紧对朝鲜施压。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_us_storm" target="bbc-mirror">美国东岸暴风雪减弱　清理工作开始</a>
-</h2>
-<p>美国东岸遭受规模巨大的暴风雪吹袭后，数以百万级群众正设法清理，解除多座城市的停摆瘫痪局面。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160125_laos_attack" target="bbc-mirror">老挝发生爆炸物袭击　三名中国公民死伤</a>
-</h2>
-<p>中国驻老挝大使馆证实有“不明身份的暴力分子”在赛宋奔省发动袭击，造成两名中国公民死亡，一人受伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
