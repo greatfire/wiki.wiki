@@ -21,7 +21,7 @@
 </h2>
 <p>英国主流媒体关注的焦点是“被失踪”的香港书店东主李波，报道引述他妻子说，在中国境内与丈夫见了面。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160125_fooc_davos_economic_forum" target="bbc-mirror">记者来鸿：达沃斯—吃着佳肴谈饥饿？</a>
 </h2>
