@@ -36,7 +36,7 @@
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hjbl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">Europol警告欧洲提防大规模恐怖袭击</a>
 </h2>
@@ -493,7 +493,7 @@ Hans-Jürgen Grasemann先生是前西德高级检察官，也是专门记录东�
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HjGa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">广东省两高官首次回应"李波事件"</a>
 </h2>
