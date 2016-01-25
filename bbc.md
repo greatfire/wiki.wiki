@@ -21,7 +21,7 @@
 </h2>
 <p>福特宣布在2016年底之前全面撤出日本和印尼，因为去年在两国仅售出1.1万辆，“没有合理赢利的途径”。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_world_who_childhood_obesity" target="bbc-mirror">世卫组织呼吁各国对含糖饮料额外征税</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>人们或许习惯于以两岸的视角来看待台湾主体意识，但若我们不局限于此，将眼光投向世界，我们会发现这种对主体性的追求是一种世界性的普遍现象。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_us_chinese_murder_hongkong" target="bbc-mirror">香港法院拒绝美国洛杉矶华人兄弟命案嫌犯取保候审</a>
 </h2>
