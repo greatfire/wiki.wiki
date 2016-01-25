@@ -17,6 +17,37 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HjYy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国要求难民佩戴手环惹争议</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）英国威尔士首府加的夫市的一处难民收容所要求避难申请者全天佩戴一种色彩鲜亮的手坏才能领取食物，此举引起英国当局的注意。</p>
+<p>
+负责经营这家难民收容所的是与英国内政部签订合约的私人公司"清泉预备屋"（Clearsprings Ready Homes）。住在这家收容所的难民称，手环是为了在公众场所能辨识出难民身份，难民们还因为佩戴手坏而在街上受到骚扰。</p>
+<p>
+威尔士难民委员会（WRC）将此种做法与德国纳粹强迫犹太人佩戴"黄星"识别标记相提并论。但清泉公司声称，要求佩戴手环只是让难民领取食物的一种有效做法。</p>
+<p>
+威尔士难民委员会的一名政策官员沃尔夫（Hannah Wharf）表示："我们向威尔士政府提起这个问题许多次，它令人联想起纳粹政府强迫民众佩戴'犹太星'的过往。这绝对是骇人听闻，这种方式好像把难民当成次等人对待，如同在喂养排队等待食物的动物。"</p>
+<p>
+在该收容所住了一个月的Eric Ngalle对英国《卫报》表示："他们告诉我们，如果拒绝佩戴手环，就会被通报给内政部。我曾经对清泉公司提出申诉，不过毫无下文。"</p>
+<p>
+<b>"完全无法接受"</b></p>
+<p>
+英国自由民主党领袖法伦（Tim Farron）在提及此事以及另一家安顿难民的公司G4S将难民的门漆成红色的争议事件时表示，此类的做法"令人完全无法接受"。</p>
+<p>
+反对党工党议员、影子司法大臣史蒂文斯（Jo Stevens）在推特上表示，她已与清泉公司的执行长谈及此事，该公司证实将会停止这种做法。史蒂文斯在推文中写道，"我很高兴避难申请者佩戴手环的做法今日被取消了。仍在要求政府对此事做出回应。"</p>
+<p>0066cc">691554506128105472#</p>
+<p>
+英国政府周一预定将在议会中对难民被迫佩戴手环一事接受质询。</p>
+<p>
+面对外界的质疑，清泉公司周一发表声明称，佩戴手环是去年5月开始推行的措施，以分辨哪些人有资格获得食物。该公司在声明中表示，由于此类收容设施必须服务大量避难申请者，手环被认为是最可靠且能有效确保物资顺利发放的方式。"我们不断检视提供服务的方式，并决定停止使用手环。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HjXU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国商业气候达到近一年来最低值</a>
 </h2>
 <p>
@@ -1121,81 +1152,6 @@
 德新社报道称，伊朗将中国视为忠实的合作伙伴。总统鲁哈尼表示中国在国际社会因核争端问题制裁伊朗时，中国仍然支持伊朗。所以，伊朗签署了核协议之后，中国仍将是伊朗的第一大贸易伙伴国。</p>
 <p>
 德新社的报道则指出，鲁哈尼的表态是伊朗的企业不愿意听到的。尤其是在核争端和国际经济制裁时期技术后，伊朗的企业家们更愿意和西方企业合作。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hir2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">跨年夜性侵 不只科隆有</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 西德电台、北德电台以及《南德意志报》的新闻调查团队了解到了德国联邦刑警总局的这份机密报告。这份报告是应各州内政部长的要求而撰写的。文件显示，跨年夜大规模性侵的范围比人们此前所料想的更为广泛；同时也指出并无有组织犯罪的迹象。</p>
-<p>
-这份报告主要调查了公共场所的群体性侵犯以及盗窃案件。调查结果显示，在巴伐利亚州跨年夜共有27起性侵及偷盗案件，主要发生在纽伦堡、慕尼黑两市。巴符州则有25起，柏林6起，黑森州31起。在不莱梅，虽然没有性侵报案，但是却有11起偷盗案件，作案人面向受害者跳舞，分散其注意力，伺机偷盗。此外，下萨克森、勃兰登堡、萨克森、莱茵兰-普法尔茨以及萨尔州也发生了零星的案件。</p>
-<p>
-案发数量最多的则是汉堡以及北威两州。前者共发生了195起案件，其中大部分都是纯粹的性侵案件；汉堡目前已经确认了8名嫌疑人的身份。</p>
-<p>
-北威州则在跨年夜发生了1076起此类案件，其中，科隆、杜塞尔多夫、比勒菲尔德是重灾区。北威州目前已经确定了72名嫌疑人的身份，其中12人为德国籍，其余60人则分别来自阿尔及利亚、伊拉克、阿富汗以及叙利亚。</p>
-<p>
-负责8座重要火车站治安的联邦警察部门也接到了43起报案。目前已经确定身份的嫌疑人则分属摩洛哥、阿尔及利亚以及突尼斯国籍。</p>
-<p>
-没有接到此类报案的只有梅前、萨安、石荷以及图林根四州。</p>
-<p>
-联邦刑警总局在报告中指出，此份文件的信息截止到1月13日；随着调查的继续进行，依然有可能发生变化。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19000336/18966617" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18966617_401,00.jpg" alt="Deutschland Köln HBF Vorplatz nach sexuellen Übergriffen" title="科隆火车站前广场是重灾区"></a>
-<p>科隆火车站前广场是重灾区</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E8%BF%91800%E6%8A%A5%E6%A1%88-8%E4%BA%BA%E8%A2%AB%E6%8B%98/a-18988116" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">科隆性骚扰事件：近800报案 8人被拘</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在科隆跨年夜大规模性骚扰事件后，已经接到766起报案，其中近500起是因为性犯罪。目前，总共八人被拘留，其中只有一人是因被指控性犯罪。 (18.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E5%A8%81%E5%B7%9E%E5%86%85%E6%94%BF%E9%83%A8%E9%95%BF%E6%89%B9%E8%AF%84%E7%A7%91%E9%9A%86%E8%AD%A6%E6%96%B9%E4%B8%A5%E9%87%8D%E5%A4%B1%E8%81%8C/a-18972493" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北威州内政部长批评科隆警方严重失职</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>北威州内政部长野格尔严词批评科隆警方，在跨年夜时误判应该部署的警力规模，导致许多女性遭到性侵犯。反对党则要求野格尔为有关错误道歉。
-(11.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%8F%B8%E6%B3%95%E9%83%A8%E9%95%BF%E7%A7%91%E9%9A%86%E8%B7%A8%E5%B9%B4%E5%A4%9C%E6%80%A7%E4%BE%B5%E4%BA%8B%E4%BB%B6%E5%BF%85%E6%9C%89%E9%A2%84%E8%B0%8B/a-18970058" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国司法部长：科隆跨年夜性侵事件必有预谋</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国联邦司法部长马斯认为，科隆跨年夜群体性侵是一起有组织有预谋的事件。德国司法部门正在调查幕后的组织者究竟是谁。 (10.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>作案人是谁</b></p>
-<p>
-在绝大多数案件中，受害人都是女性。而作案人大都是17~30岁间的年轻男子。报告中也可以看出，负责调查的相关部门似乎难以明确指出作案人的"移民或难民背景"，各州的描述也是五花八门。比如，巴符州在一起案件中写道：嫌疑犯分别是美国人以及阿尔及利亚人。但在另一起案件中，却只是笼统地写"嫌犯具有阿拉伯外貌"。</p>
-<p>
-汉堡方面则写"具有南方国家外貌特征的男子组成的小型团伙"，黑森州写"具有北非/阿拉伯/南欧/东欧外貌的男子"。北威州的描述更为模糊："外貌上具有移民背景"、"外国人相貌"，根本没有具体指出具体是怎样的相貌、究竟是怎样判定作案人的移民背景。</p>
-<p>
-在这份报告中，联邦刑警总局还提到了跨年夜发生在其他国家的此类案件。法国、希腊、瑞典、土耳其也有类似的性侵或盗抢案件，但规模都不及德国这般严重。不过，这份报告的境外部分，其信息来源都是公开媒体报道，而非安全机关的正式统计。</p>
-<p>
-按照计划，1月底，欧洲刑警组织将召开会议，旨在加强欧洲各国对此类案件的信息交换。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
