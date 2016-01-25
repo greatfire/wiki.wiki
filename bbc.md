@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_us_chinese_murder_hongkong" target="bbc-mirror">香港法院拒绝美国洛杉矶华人兄弟命案嫌犯取保候审</a>
+</h2>
+<p>涉嫌在美国洛杉矶县杀害两名侄儿后逃逸的中国公民史德运向香港法院申请取保候审，被裁判官拒绝。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160125_japan_china_north_korea" target="bbc-mirror">“日本不满中国回避讨论朝核问题”</a>
+</h2>
+<p>中国外长王毅据称回避日本外相岸田文雄提出电话会谈朝核问题的建议，东京感到不满。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_us_kerry_asia" target="bbc-mirror">美国务卿克里亚洲行聚焦南海与朝鲜核问题</a>
 </h2>
 <p>美国国务卿克里访问老挝、柬埔寨与中国，寻求东盟在南海问题上团结一致，又促请中国加紧对朝鲜施压。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_us_storm" target="bbc-mirror">美国东岸暴风雪减弱　清理工作开始</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>香港警方通报，铜锣湾书店股东李波夫妇“于内地一间宾馆会面”，妻子蔡嘉苹称丈夫目前以证人身份助查。</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_poland_surveillance_law" target="bbc-mirror">波兰监控法案引发反政府抗议</a>
-</h2>
-<p>成千上万名波兰人在华沙和其他城市举行示威游行，抗议保守派政府的修改法律计划危害隐私和自由。</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_france_calais_delay" target="bbc-mirror">移民闯入渡轮导致法国加莱港交通延误</a>
-</h2>
-<p>法国加莱市长布沙尔说，在大约50名移民闯入一艘渡轮之后，加莱港的港务服务受到影响，渡轮交通误点。</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
