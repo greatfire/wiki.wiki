@@ -21,7 +21,13 @@
 </h2>
 <p>英国主流媒体关注的焦点是“被失踪”的香港书店东主李波，报道引述他妻子说，在中国境内与丈夫见了面。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160125_coc_fb_internet_firewall" target="bbc-mirror">大家谈中国：“出征FB”事件凸显中国防火长城危害</a>
+</h2>
+<p>中国大陆民众与台湾民众如果使用同一个社交网络，要胜过无数次由官方组织的文化交流或青年交流活动。 北京建立的防火墙增添了中国与世界的隔离感。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160125_fooc_davos_economic_forum" target="bbc-mirror">记者来鸿：达沃斯—吃着佳肴谈饥饿？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160124_vietnam_trong_dung" target="bbc-mirror">越共党代会：阮富仲是“唯一候选人”</a>
 </h2>
 <p>越南共产党代表在河内参加党代会，外界对于新领导层的人选倍加瞩目。越南的官媒表示，越共总书记阮富仲将会是新任总书记的唯一人选。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160124_uk_headless_case" target="bbc-mirror">英警查无头尸案41年 寻获数百“失踪”妇女</a>
-</h2>
-<p>警察在排查过程中找到了其中的263名曾被列为失踪的妇女，她们生活在英国各地，处在安全和良好的状况之中。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
