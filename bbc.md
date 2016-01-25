@@ -27,7 +27,7 @@
 </h2>
 <p>负责守卫太平岛的台湾海巡署反驳越南官方称该署以水炮“攻击”越南渔船的说法，并说是越南渔船入侵在先。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_zika_virus" target="bbc-mirror">世卫组织：茲卡病毒继续在南北美洲蔓延</a>
 </h2>
