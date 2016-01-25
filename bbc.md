@@ -57,7 +57,7 @@
 </h2>
 <p>日本明仁天皇夫妇周二赴菲律宾访问，明仁夫妇前往当地的纪念碑悼念二战死者亡灵却是此行所关注的重点。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160125_video_indonesian_robotic_arm" target="bbc-mirror">视频： 印尼村民左臂瘫痪 自制“机器手”</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>负责守卫太平岛的台湾海巡署反驳越南官方称该署以水炮“攻击”越南渔船的说法，并说是越南渔船入侵在先。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_zika_virus" target="bbc-mirror">世卫组织：茲卡病毒继续在南北美洲蔓延</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>中国广东省省长朱小丹首次回应李波事件表示，“相信会有实事求是的公正评价，强调个别个案不影响粤港关系”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160125_uk_press_mon" target="bbc-mirror">英媒：铜锣湾书店事件“奇异转折”</a>
 </h2>
