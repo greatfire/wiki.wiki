@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160125_laos_attack" target="bbc-mirror">老挝发生爆炸物袭击　三名中国公民死伤</a>
+</h2>
+<p>中国驻老挝大使馆证实有“不明身份的暴力分子”在赛宋奔省发动袭击，造成两名中国公民死亡，一人受伤。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160124_is_video_paris_suspect" target="bbc-mirror">伊斯兰国IS发布巴黎惨案“攻击者视频”</a>
 </h2>
 <p>监测圣战者活动的组织Site说，所谓的“伊斯兰国”在互联网上发布一段视频，显示涉嫌制造巴黎袭击案的人在中东地区活动。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160123_us_blizzard" target="bbc-mirror">美国东部暴风雪11个州宣布紧急状态</a>
 </h2>
 <p>随着一场巨大的狂风暴雪横扫美国东海岸，11个州宣布进入紧急状态，已经有至少11人死亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160123_uk_lottery_ticket_washed" target="bbc-mirror">3千万英镑彩票“放在牛仔裤里洗过了”</a>
-</h2>
-<p>英国一名女子出面认领高达3,300万英镑国家乐透彩票头奖，但是她说彩票放在一条牛仔裤里一起洗过而看不清了。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
