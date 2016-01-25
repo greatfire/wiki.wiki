@@ -33,7 +33,7 @@
 </h2>
 <p>中国驻老挝大使馆证实有“不明身份的暴力分子”在赛宋奔省发动袭击，造成两名中国公民死亡，一人受伤。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160124_is_video_paris_suspect" target="bbc-mirror">伊斯兰国IS发布巴黎惨案“攻击者视频”</a>
 </h2>
