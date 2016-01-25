@@ -27,7 +27,7 @@
 </h2>
 <p>美国东岸遭受规模巨大的暴风雪吹袭后，数以百万级群众正设法清理，解除多座城市的停摆瘫痪局面。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160125_laos_attack" target="bbc-mirror">老挝发生爆炸物袭击　三名中国公民死伤</a>
 </h2>
