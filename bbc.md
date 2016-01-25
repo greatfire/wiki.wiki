@@ -45,7 +45,7 @@
 </h2>
 <p>寒冷天气袭击多地，河流冰封、海水结冻，春城飘雪......</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160124_un_eu_refugee" target="bbc-mirror">联合国难民署：欧洲应该承担更多责任</a>
 </h2>
