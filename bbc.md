@@ -21,7 +21,7 @@
 </h2>
 <p>美国财政部说，俄罗斯总统普京腐败，克林姆林宫要求美方提供证据。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160126_zika_explainer_correct" target="bbc-mirror">视频：茲卡病毒感染蔓延美洲</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>上海与深圳股市在中国人民银行进行4400亿元人民币逆回购操作下仍暴跌收场，沪深股市跌幅超过6%。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_philippines_japan_emperor" target="bbc-mirror">日本天皇皇后破例访问菲律宾慰灵</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>根据美国物业顾问机构Demographia最新的调查，香港的楼价是全球87个大城市最高的，是平均家庭入息的19倍。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_china_swedish_ngo_worker" target="bbc-mirror">中国释放瑞典人权活动人士彼得·达林</a>
 </h2>
