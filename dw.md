@@ -17,6 +17,74 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hk84?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国网民数量：6.88亿</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)中国互联网络信息中心每年都会发布一次网络发展状况统计报告。本年度的数据显示，中国网民规模较上一年新增3951万，且增速也比2014年提升1.1个百分点。同时，使用手机上网的中国网民数量惊人，占全部网民的90.1%。其中，更有1.27亿网民只使用手机上网。</p>
+<p>
+报告指出，随着手机上网的网民数量迅速上升，移动互联网应用的需求不断被激发。其中一个显著的增长点就是手机网上支付业务。截至2015年底，使用手机支付业务的用户规模达到3.58亿，较上一年猛增了64.5%。此外，使用网络医疗业务的中国网民数量也已经达到了1.52亿，1.1亿网民通过互联网使用在线教育服务。网络预约出租车业务的用户规模也已经有9664万人。</p>
+<p>
+需求的上升也带来了供给的扩大。2015年底，全中国的网站总数为423万，较前一年大幅增长了88万；网页数量更是首次突破2000亿。报告还指出，目前，中国国家顶级域名".cn"的注册总数达到1636万，超越了德国的".de"，成为了全球注册保有量第一的国家级顶级域名。</p>
+<p>
+腾讯公司副总裁谢呼在1月初曾经在一次公开演讲中估算，在中国的GDP中，互联网经济目前大约占比7%。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19005236/18074762" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18074762_404,00.jpg" alt="China Zensur Messenger App" title="如果国际巨头没有被墙，腾讯等本土企业是否还会拥有如此大的发展机遇？"></a>
+<p>如果国际巨头没有被墙，腾讯等本土企业是否还会拥有如此大的发展机遇？</p>
+</div> 
+<p>
+<b>"墙"对互联网经济构成阻碍</b></p>
+<p>
+中国互联网产业飞速增长的同时，当局对网络的管制、屏蔽力度也没有放松。2015年，欧盟中国商会曾经公开表示，中国当局对互联网的全面控制对企业发展形成严重的遏制，也会使企业对科技和研发的投资陷入停滞。欧盟商会的一项调查显示，86%的在华欧洲企业认为，网络封锁对企业的业务发展造成了限制。商会主席武特克(Jörg Wuttke)还曾特别指出，许多中国本土企业也对互联网封锁表示不满，"而面向国际市场的企业恰恰应该是未来几年推动中国经济增长的重要力量之一。"</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BC%BA%E8%B0%83%E7%BD%91%E7%BB%9C%E4%B8%BB%E6%9D%83-%E6%9C%89%E6%82%96%E4%BA%8E%E4%BA%92%E8%81%94%E7%BD%91%E7%90%86%E5%BF%B5/a-18921056" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">强调网络主权 有悖于互联网理念？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在媒体与网络受到严格审查和管控的中国，一场官方主持的网络主题盛会展开了。与会的中国一把手习近平强调“网络主权”，推出了一个全球网络治理的“中国方案”。 (16.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B8%AD%E5%9B%BD%E7%9A%84%E7%BD%91%E7%BB%9C%E4%B8%BB%E6%9D%83%E5%9C%A8%E5%93%AA%E9%87%8C/a-18926603" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：中国的“网络主权”在哪里？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>为期三天的第二届世界互联网大会在浙江乌镇落下帷幕。德国墨卡托中国研究中心的网络问题专家龙纳诚对德国之声解读习近平提出的"网络主权"、"网络治理"等概念。 (18.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E5%95%86%E4%BC%9A%E7%BD%91%E7%BB%9C%E5%B0%81%E9%94%81%E9%98%BB%E7%A2%8D%E5%9C%A8%E5%8D%8E%E6%AC%A7%E4%BC%81%E4%B8%9A%E5%8A%A1/a-18251892" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟商会：网络封锁阻碍在华欧企业务</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国政府对于互联网的控制不断收紧。数周以来，用于绕过网络封锁的翻墙软件遭到严重干扰。如今欧盟商会也发出了抱怨，表示在华欧洲企业的运营因网络封锁而受到负面影响。 (12.02.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+一名不愿具名的中国软件开发人员则对德国之声表示，目前，中国的开发人员技术社区已经和国际上的知名社区存在一些沟通障碍，"这其中固然有语言的因素，但是'墙'的负面作用其实是相当大的。"他强调，技术交流方面的阻碍，最终会影响整个产业的创新能力。</p>
+<p>
+这名开发人员同时还认为，即便在短期内，'墙'的存在也会对中国本土互联网企业的业务构成不利影响，"比如不久前，国内一个开发团队做了一个基于JS的统计功能插件，在国际性的技术社区Github上一度排名第一，并且被许多国外的项目所使用。这说明中国的互联网产业其实是可以有国际竞争力的。"他进一步指出，由于"墙"造成的隔绝环境，许多从业人员长期以来只考虑国内市场的需求，而忽略了拓展国际竞争力。"所以很多开发团队根本不会想到将自己的产品、代码放到Github这样的国际性社区上进行交流。"</p>
+<p>
+他表示，固然，谷歌、Facebook等国际网络巨头被墙，给了百度、腾讯巨大的发展机会，"但是我们不能就此去拔高'墙'的正面意义。从技术进步角度而言，竞争对手被墙绝不是好事情。此外，'墙'让不少开发人员缺乏国际视野，使得中国缺少具备全球意义的网络企业。"</p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hk6w?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国股市再跌 节前“无心恋战”？</a>
 </h2>
 <p>
@@ -764,51 +832,6 @@ Hans-Jürgen Grasemann先生是前西德高级检察官，也是专门记录东�
 <i>时殷弘是中国人民大学</i><i>国际关系学院学术委员会主席、美国研究中心主任，2011年2月起被聘任为中国国务院参事。</i></p>
 <p>
 <b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HjH6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">老挝愿意积极协调南海事务</a>
-</h2>
-<p>
-<div>
-<p>
-（德国之声中文网）美国国务卿克里周一（1月25日）在万象与老挝总理通辛·坦马冯（Thongsing Thammavong ）举行了会面，双方讨论的议题包括中国在东南亚的影响力以及美国越战期间在老挝境内投下的多枚没有爆炸炸弹的事宜。</p>
-<p>
-老挝总理通辛·坦马冯说，老挝会有助于应对中国在南海的强硬立场。克里在会后的新闻发布会上说，老挝希望避免南中国海地区出现军事化和冲突。</p>
-<p>
-老挝、柬埔寨和缅甸都被视为中国在东盟里的传统盟友。老挝是2016年东盟轮值主席国。美国和中国都将参加今年的东盟峰会。</p>
-<p>
-记者会上，当被问到老挝作为东盟轮值主席国是否会在南海主权争端问题上持强硬立场时，克里回应表示："通辛·坦马冯在会谈中明确的表示，希望东盟团结一致，希望海上权益受到尊重，希望避免军事化和冲突。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19001952/19001967" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19001967_404,00.jpg" alt="Laos John Kerry trifft Thongsing Thammavong" title="美国国务卿克里同老挝总理通辛·坦马冯会晤（2015.1.25）"></a>
-<p>美国国务卿克里同老挝总理通辛·坦马冯会晤（2015.1.25）</p>
-</div>
-<p>法新社指出，克里此行是为下月美国总统奥巴马在加州主持的美国与东盟峰会做准备。</p>
-<p>
-老挝总理对克里的到来表示欢迎，他说此次访问是"双边关系的一个里程碑。"</p>
-<p>
-老挝糟糕的人权纪录也受到外界关注，老挝著名人权活动家桑姆2012年失踪，至今下落不明。</p>
-<p>
-有美国国务院官员表示："老挝与柬埔寨的情况相似，无论是在经济和政治方面，中国对其都产生重要的影响。……因此，老挝在过去几年，尤其在去年，积极加强和建立与美国的关系，这值得人们注意。"</p>
-<p>
-中国在老挝注入了巨额投资，2014年，中国成为老挝的最大投资国。结束在老挝的行程后，克里还将访问柬埔寨和中国。</p>
-<p>
-<strong>中国公民遭遇意外</strong></p>
-<p>
-中国官媒新华社周一报道，1月24日，克里抵达万象的当日，两名中国公民在一起疑似炸弹袭击事件中死亡，另有一名中国公民受伤。事发在老挝赛宋奔省。</p>
-<p>
-中国驻老挝使馆领事部网站消息，事发当天下午，中国驻老挝使馆领事部主任吴浩智偕警务联络官陆洲前往万象市友谊医院探望受伤的中国公民周某。</p>
-<p>
-负责该事件的中国驻老挝使馆新闻负责人洪先生接受德国之声采访时介绍说，事件发生在周日上午，正在核实三名中国公民的身份是否和矿业有关。使馆正在和老挝方面一起调查事件：“受伤者伤势不重，三人均为男性。事发突然，我们只知道是在矿业附近的一条公路上发生的，袭击目前不知道是否冲着他们的，但是他们当时在车里，所以受到了牵连。但是他们的身份我们还有待核实。”</p>
-</div>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
