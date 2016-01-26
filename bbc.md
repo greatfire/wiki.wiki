@@ -21,7 +21,7 @@
 </h2>
 <p>日本天皇明仁和皇后美智子周二（1月26日）启程、国事访问菲律宾5天。这次访问不仅是登基28年来首次，更是历代日本天皇中，首位访问菲律宾的日本天皇、皇后。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_hongkong_property_price" target="bbc-mirror">香港楼价连续六年被评为最难负担城市</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>被控危害中国国家安全的瑞士公民彼得·达林已获释，并被驱逐出境。瑞典外交部证实达林已离开中国。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_world_dahlin_released" target="bbc-mirror">中国释放瑞典人权活动人士彼得达林</a>
 </h2>
