@@ -63,7 +63,7 @@
 </h2>
 <p>左臂失去知觉的印尼村民生活困顿，求医无方，最后自己动手，做了一个能动的机器手，从此名声鹊起。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_india_vietnam_satellite" target="bbc-mirror">印度在越南建卫星站协助监视中国及南海</a>
 </h2>
