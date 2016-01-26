@@ -17,6 +17,64 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HkBG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">越共12大 权力斗争决出胜负</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周一晚上的结果显示，现任越南总理阮晋勇将不再被列入越共中央委员会候选人名单，他谋取党内最高职位的仕途因此中断。越南中央政治局委员是从180名中央委员会委员中选出的，因而只有进入中央政治局才有获任越共总书记的机会。</p>
+<p>
+<b>不寻常的权斗</b></p>
+<p>
+无论从哪个方面来看，此次越共党代会上的权力争斗的形式都是前所未有的。在过去的70年中，越南共产党至少对外展示一种坚持原则团结一致的形象。无论内部斗争多么激烈，最终都是由越共决定党和政府都必须执行的统一方针。其中包括在党代会和国民大会召开前，由党中央提前决定党和政府最高领导人人选，保障他们顺利当选。在权力垄断的这个一党制国家，这种形式旨在突出党的牢不可破的团结。</p>
+<p>
+但是今年，直到
+<a href="http://dw.com/zh/%E8%B6%8A%E5%85%B1%E5%8F%AC%E5%BC%80%E5%85%9A%E4%BB%A3%E4%BC%9A-%E5%A4%96%E7%95%8C%E5%85%B3%E6%B3%A8%E8%B7%AF%E7%BA%BF%E4%B9%8B%E4%BA%89/a-18995210">越南共产党代表大会</a>
+开幕都没有最后确定国家最具影响力的职位-越共总书记的人选，原因是现任总书记阮富仲同现任总理阮晋勇之间的权力斗争激烈，难分胜负。</p>
+<p>
+<b>保守的马克思主义与务实的资本主义</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19005434/18980353" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18980353_404,00.jpg" alt="Vietnam 70 Jahre Unabhängigkeit" title="越南12届党代会保守势力占上风"></a>
+<p>越南12届党代会保守势力占上风</p>
+</div>
+<p>阮富仲自2011年以来担任越共总书记，被视为是思想保守、坚持原则和立场坚定的马列主义者。在对外政策方面，他倾向于亲近中国。他在讲话中反复强调，最重要的任务是保证党的连续性。</p>
+<p>
+许多观察员认为，已经连任两届的现任总理软晋勇主张走务实的资本主义道路。他在任期内建立了由支持者和受益者组成的庞大关系网。他将在美国大学毕业的子女和关系密切的亲戚都安插在越南重要的政治和经济部门。其中的一个儿子在越南南部的建江省担任省委书记，也是越南最年轻的省委书记。在外交政策上，阮晋勇走的是亲美路线。</p>
+<p>
+<b>长期的对头</b></p>
+<p>
+阮富仲和阮晋勇之间长期以来一直存在意见分歧。阮晋勇大力推广的改革，尤其是他为加入跨大西洋战略伙伴关系自由贸易协定（TPP）而大刀阔斧进行的经济改革，被许多保守人士视为操之过急，或者走的太远。他们担心越南因此脱离社会主义道路，抱怨在阮晋勇的任期贪污腐败严重或者指责他不具备掌控公共债务的能力。</p>
+<p>
+保守派多次试图推翻阮晋勇，但是都以失败告终。他们先是抓住在他任期内国营造船公司Vinashin巨额亏损的把柄。2012年，他成功通过了党内的一种不信任投票。但是这一次，他的庞大的关系网显然无法再保障他免于失败。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19005434/16406354" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16406354_404,00.jpg" alt="Vietnam Wirtschaft Baustelle" title="最近30年来的经济改革给越南带来繁荣"></a>
+<p>最近30年来的经济改革给越南带来繁荣</p>
+</div> 
+<p>
+<b>给越南政策带来的后果</b></p>
+<p>
+现任越共总书记阮富仲是否将连任，现在尚未确定。不过周三（1月27日），他肯定能够确保他在中央委员会的位置。国家主席、总理和国民大会主席等最高领导人的人选现在都还不得而知，但是迹象显示，党内的保守势力占了上风。</p>
+<p>
+然而，这并不意味着越南将与迄今的政治路线彻底决裂。越南将奉行其一贯的政策，不会出现跳跃。1986年举行的第6届越共党代会曾经出现例外。当年的党代会决定实行经济改革，从而带来了越南最近30年来的繁荣。</p>
+<p>
+现在，人们难以期待新政府也能做出类似的大胆决定。新的共产党领导人所奉行的路线，将是坚决抵制安全机构所担心的所谓外国非政府组织煽动的"和平演变"。对博客和媒体，越南新政府可能会采取
+<a href="http://dw.com/zh/%E8%B6%8A%E5%8D%97%E5%A4%9A%E5%90%8D%E5%BC%82%E8%AE%AE%E4%BA%BA%E5%A3%AB%E8%A2%AB%E5%88%A4%E5%88%91/a-16509046">更强硬的打压政策</a>
+。对迫切需要进行的经济改革，他们的态度会更加谨慎，但是绝不会忽略。因为经济发展对党的合法性来说至关重要。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hk84?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国网民数量：6.88亿</a>
 </h2>
 <p>
@@ -80,6 +138,58 @@
 这名开发人员同时还认为，即便在短期内，'墙'的存在也会对中国本土互联网企业的业务构成不利影响，"比如不久前，国内一个开发团队做了一个基于JS的统计功能插件，在国际性的技术社区Github上一度排名第一，并且被许多国外的项目所使用。这说明中国的互联网产业其实是可以有国际竞争力的。"他进一步指出，由于"墙"造成的隔绝环境，许多从业人员长期以来只考虑国内市场的需求，而忽略了拓展国际竞争力。"所以很多开发团队根本不会想到将自己的产品、代码放到Github这样的国际性社区上进行交流。"</p>
 <p>
 他表示，固然，谷歌、Facebook等国际网络巨头被墙，给了百度、腾讯巨大的发展机会，"但是我们不能就此去拔高'墙'的正面意义。从技术进步角度而言，竞争对手被墙绝不是好事情。此外，'墙'让不少开发人员缺乏国际视野，使得中国缺少具备全球意义的网络企业。"</p>
+
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Hk89?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国国家统计局局长王保安被调查</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）新华社本周二公布消息，中国国家统计局局长、党组书记王保安涉嫌严重违纪，目前正在接受组织调查。有关详情没有透露，但"严重违纪"一词一般都是指嫌疑腐败。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%8F%82%E9%A6%86%E8%80%81%E8%99%8E%E8%8B%8D%E8%9D%87%E7%9B%97%E7%94%A8%E5%85%AC%E6%AC%BE%E8%B6%8563%E4%BA%BF%E5%85%83/a-18999466" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中参馆：“老虎、苍蝇”盗用公款超63亿元</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>一份新研究显示，在习近平反腐运动中被公开揭出来的官员总共挪用、滥用公款超过63亿元。然而，这些恐怕还只是冰山一角。
+(22.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9B%BD%E5%8F%B0%E5%8A%9E%E5%89%AF%E4%B8%BB%E4%BB%BB%E6%B6%89%E4%B8%A5%E9%87%8D%E8%BF%9D%E7%BA%AA%E5%8F%97%E8%B0%83%E6%9F%A5/a-18989191" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国台办副主任涉“严重违纪”受调查</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中纪委周二公布消息，国台办副主任龚清概因涉嫌严重违纪受到组织调查。在中国反腐运动中，罕见有涉台官员牵扯其中。 (19.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E5%B8%82%E5%A7%94%E5%8E%9F%E5%89%AF%E4%B9%A6%E8%AE%B0%E5%90%95%E9%94%A1%E6%96%87%E8%A2%AB%E5%8F%8C%E5%BC%80/a-18958573" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京市委原副书记吕锡文被“双开”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周二（1月5日），中国中纪委网站发布通知，北京市委原副书记吕锡文因严重违纪被"双开"。多家媒体纷纷报道了这一消息。 (05.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+据中国国内媒体报道，宣布王保安被调查的当天下午，他还出现在一场谈论经济形势的记者吹风会上。他在会上的谈话基本与中央的口径保持一致。他说，"中国不会推出强刺激的措施"，不过，中国"财政赤字或上升，因为政府推出措施为企业减税。"去年年底时有报道称，中国2016年的国家财政赤字率会上调至3%，是上世纪60年代以来最高。</p>
+<p>
+一周前，国务院新闻办公室举行新闻发布会，请来王保安介绍2015年国民经济运行情况。有记者在会上表示对中国GDP数据的怀疑时，王保安回应说中国的数据是可靠的："我们的统计数据核算方法是与国际接轨的，机制是有保障的，数据质量也有法律保障。"</p>
+<p>
+王保安与1963南出生，河南鲁山人， 1984年入党。中国国家统计局于1978年恢复以来，多数局长同时兼任党组书记，王保安刚于去年4月调任国家统计局，并延续了这一传统。此前他主要在中国国家财政部任要职。中国国内媒体报道，王保安属于学者型官员，曾在中南财经大学学习工业经济并获得博士学衔。后来在北京大学光华管理学院博士后流动站从事研究，据悉，他曾师从中国著名经济学家厉以宁。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
@@ -695,134 +805,6 @@ Hans-Jürgen Grasemann先生是前西德高级检察官，也是专门记录东�
 尽管如此，专家们认为德国经济今年仍能够达到去年1.7%的增长幅度，原因是就业率创纪录，工资上涨和通过能源价格下跌获益，刺激了
 <a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%BA%BA%E4%BB%8A%E5%B9%B4%E5%9C%A3%E8%AF%9E%E6%B6%88%E8%B4%B9%E5%88%9B%E5%8E%86%E5%8F%B2%E7%BA%AA%E5%BD%95/a-17273364">消费者的购买欲</a>
 。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HjOu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">走进中国遭惨洗的股票小散户</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)张玉祥坐在上海市中心的一家咖啡馆里。她时间不多。距离中国的传统新年春节已经没剩几天了，玉祥还得赶去加班。但要是谈谈她在股市里的经历，这位29岁的新股民还是愿意花点时间的。</p>
-<p>
-"股市就像iPhone一样，变成了一个街机。不管什么行业，什么性质、工种的人，都在研究这个股票。包括周围我所认识的，我的同事，我的朋友，我的亲戚。我的亲戚里面有很多做各种各样不同行业的。不管是比较高段的还是比较低端的。其实所有人只要聊到股票，大家都有一个共同的话题，都能产生共鸣。"</p>
-<p>
-<b>5200点杀入股市</b></p>
-<p>
-张玉祥在上海一家日本电器公司的采购部工作。她的收入不错，所以从去年开始向股市投钱。"我买的时候是5200多点，已经是最高位的时候买的。那当时很多所谓的专家他们预言会涨到8000点。说当时的5200点还只是一个'半山腰'。以后还有空间。我当时就觉得，如果我在5200点买入，那如果再往下掉，其实当时我也没有觉得有多担心、震荡。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19002436/18570174" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18570174_401,00.jpg" alt="Symbolbild Börse Schanghai" title="上海证交所：当时大多数人相信没到前期的6000多高点就不叫牛市。"></a>
-<p>上海证交所：当时大多数人相信没到前期的6000多高点就不叫牛市。</p>
-</div> <p>
-如今，上证综合指数已经跌破3000点，对于张玉祥来说，等于跌了大约42%。从一开始的大约12万人民币到现在，她已经赔了5万多。"因为我用的是我的闲钱。所以就算股市震荡，那对于我来说可能我心里能承受的范围比较大，就是说心里压力不会那么大。相对比较淡定一点。如果我赚了，我开心。如果不赚，我就放在里面，就做一个长期的投资。"</p>
-<p>
-<b>"其实我不是很懂"</b></p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9D%8E%E6%BA%90%E6%BD%AE%E5%8A%9B%E6%8C%BA%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E-%E8%A1%A8%E6%80%81%E5%B0%86%E7%BB%A7%E7%BB%AD%E5%B9%B2%E9%A2%84%E8%82%A1%E5%B8%82/a-18997132" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">李源潮力挺中国经济 表态将继续干预股市</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在此次达沃斯世界经济年会上，中国经济面临的巨大下行压力是与会者关注的焦点问题之一。代表中国政府出席会议的中国国家副主席李源潮表示，中国政府会继续干预股市，并“有信心、有能力保持经济中高速增长。” (21.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%A0%87%E5%87%86%E6%99%AE%E5%B0%94%E8%AD%A6%E7%A4%BA%E4%B8%AD%E5%9B%BD%E9%87%91%E8%9E%8D%E4%B8%9A%E9%A3%8E%E9%99%A9/a-18996872" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">标准普尔警示中国金融业风险</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国信用评级机构标准普尔（Standard & Poor's）警告称，中国的金融系统中存在着可观的风险，许多企业面临倒闭。而政府的改革措施更像“摸着石头过河”，会催生经济和政治上的风险 。 (21.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%BB%E5%B8%AD%E8%82%96%E9%92%A2%E8%BE%9E%E8%81%8C%E8%AF%81%E7%9B%91%E4%BC%9A%E5%87%BA%E9%9D%A2%E8%BE%9F%E8%B0%A3/a-18987341" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">主席肖钢辞职？证监会出面辟谣</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>作为“熔断机制”的推动者，肖钢已经承认近期股市的异常波动与证监会监管不力有关。但证监会周一发表声明称相关报道“与事实不符”。 (18.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%82%A1%E5%B8%82%E8%B7%8C%E5%8A%BF%E9%9A%BE%E5%88%B9/a-18970612" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国股市跌势难刹</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>经过上一周的大幅下挫后， 中国股市本周一遭遇"开门黑"，沪深股市大幅低开。随着中国股市暴跌，亚太股市也普遍大幅下挫，韩国指数开盘即跌，而香港恒生指数两年半以来首次跌破2万点。 (11.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>有张玉祥这种想法的人在中国的股民里却是个例外。对于大多数人来说，进股市等于进赌场。钱要做到快进快出，风险再高都不是问题。有一点，29岁的张玉祥完全符合人们对中国股民的一贯看法：有关投资，股市和金融产品的那些事儿，她其实一点也不懂。她自己是这么说的："我觉得股票的话，其实我不是很懂。可能有的时候就是在边做边学习。因为我在做股票的过程当中，我可能会更多的关注一些网站的报道，或者说看一些电台的节目。或者说相关的一些长辈的推荐，可能会多学习。不像说我炒股之前，我什么东西都不用管。别人讲股票，我觉得那是和我不搭嘎（没有关系）的事情。"</p>
-<p>
-如今，经常看股市行情已经成为张玉祥生活中的固定内容。她说，有些时候她自己都不认识自己的样子了。"对于我来说，我炒股之前，我所关注的，每天看电视看的都是一些综艺节目，或者说是一些流行的电影、电视剧这样的节目。但是自从我介入到这个股市之后。很长一段时间，我每天打开电视都是第一财经频道。"</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HjRQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民危机：巴尔干国家有无B计划？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）维也纳制定的接受难民的上限意味着这什么？一旦第37500名难民向奥地利递交了避难申请，就真的会关闭南边的边界吗？</p>
-<p>
-就在欧盟对此猜测纷纷之时，巴尔干路线国家已经炸开了锅：斯洛文尼亚、科罗地亚、塞尔维也和马其顿四国担心，它们会成为关闭的奥地利边界和从爱琴海不断涌入的难民潮之间的一块夹心饼干。这四个前南共和国都不愿成为难民收容站。</p>
-<p>
-<b>不符合国际公约，但是……</b></p>
-<p>
-自从奥地利正式制定了难民上限后，巴尔干国家只允许那些在申明里明确表示将向德国或奥地利提出避难申请的人入境。克罗地亚内政部长奥斯托吉奇（Ranko Ostojić）在一次新闻会上说："这其实不符合国际公约，但我们将这样做。所有一切取决于德国。克罗地亚是中转国，而不是所谓的热点（Hotspot）国家。危机必须在希腊与土耳其之间的外部边界解决。"斯洛文尼亚警方上周逮捕了数十名既不把德国、也不把奥地利作为最终目的地的难民。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19002592/18999892" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18999892_404,00.jpg" alt="Flüchtlinge Grenze Mazedonien Griechenland " title="难民在希腊北部与马其顿交界的地区排队领取食物"></a>
-<p>难民在希腊北部与马其顿交界的地区排队领取食物</p>
-</div> <p>
-贝尔格莱德人权中心研究人员克里巴达（Pavle Kilibarda）对巴尔干国家的惊恐和强硬措施并不感到惊讶。他说，所有国家都知道新的措施违反日内瓦公约，但是，"西巴尔干国家跟着欧盟大国行事，如果它们违反国际法，巴尔干国家也就有借口违反国际法。"</p>
-<p>
-上周二，马其顿关闭与希腊的边界长达48小时，理由是斯洛文尼亚境内发生铁路事故，但斯洛文尼亚很快否认了这一说法。就连该地区对德国总理默克尔的欢迎政策最抱有好感的塞尔维亚总理武契奇（Aleksandar Vučić）也不再坚定，他表示，塞尔维亚最多只能供给5000名难民，否则国民经济无法承受。</p>
-<p>
-了解情况的人一致认为，巴尔干国家的B计划和A计划一样不成熟。现在这些国家是挥手让难民通过，很快也许就会走向另一个极端，那就是封锁边界。</p>
-<p>
-<b>帮助可怜的难民，但是……</b></p>
-<p>
-巴尔干国家的政局让情况变得更为糟糕。斯洛文尼亚反对党领袖、前总理亚内兹·扬沙（Janez Janša）攻击自由派政府说，如果奥地利关闭边界，难民会留在斯洛文尼亚，从而威胁该国的生存。在克罗地亚，数月来一直呼吁实行严格移民政策的保守派联盟刚刚上台。而塞尔维亚和马其顿两国很可能将于4月24日提前举行大选，现在执政的民粹主义政党都希望武契奇和格鲁埃夫斯基（Nikola Gruevski ）两位总理再次当选，自然不愿受难民之累或被指责冒"安全风险"。</p>
-<p>
-<strong></strong></p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19002592/18999142" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18999142_401,00.jpg" alt="Flüchtlinge an der Grenze zu Kroatien und Serbien" title="滞留克罗地亚、塞尔维亚边境的难民"></a>
-<p>滞留克罗地亚、塞尔维亚边境的难民</p>
-</div>
-<p></p>
-<p>
-塞尔维亚人权人士克里巴达（Kilibarda)说，政治家会听公众的声音，而巴尔干公众的想法是"可怜的人应该得到帮助，但是请他们不要呆在这里，因为我们也穷。"克里巴达认为，塞尔维亚以及邻国的公民会支持修建边界铁丝网，而不是接受难民。这将产生骨牌效应。</p>
-<p>
-<b>蛇头的天堂</b></p>
-<p>
-去年11月，斯洛文尼亚、克罗地亚、塞尔维亚和马其顿突然决定只允许来自战争地区的人过境。这样一来，只有叙利亚、伊拉克和阿富汗人符合过境条件。甚至连在德国和其它地方总是能够被承认难民身份的非洲国家厄立特里亚人也不行过境。不过，巴尔干四国并没有检查得很严格。不仅从北非抵达德国的难民越来越多，克里巴达说，每天都会有伊朗人和摩洛哥人向他们寻求法律帮助。上周末，匈牙利警方逮捕了5名从土耳其、索马里、尼日利亚、印度和斯里兰卡偷运难民的塞尔维亚人。</p>
-<p>
-斯洛文尼亚专栏作者埃斯（Uroš Esih）对前景感到悲观："人道主义走廊会在一夜之间成为人口贩子的金矿。"他写道，只有那些拿得出钱的人才能找到通往欧洲堡垒的路。过去几个月里，人们几乎忘了巴尔干蛇头的存在，因为巴尔干国家不仅挥手让难民通过，还派车送他们去下一个边界，让蛇头无生意可做。仅在今年就有近4万人经巴尔干路线逃难。但是，官僚主义程序和奥地利制定的难民上限让巴尔干路线不再是一条寻常路线。寒冬也挡住了许多难民的步伐。夜里气温有时会降至零下10度。医生们报告，已有越来越多的难民被冻伤。而早早从冬眠中苏醒的蛇头们却开始摩拳擦掌。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
