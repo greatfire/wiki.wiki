@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_russia_us_putin_corruption" target="bbc-mirror">美国指普京腐败 莫斯科要求美方拿出证据</a>
+</h2>
+<p>美国财政部说，俄罗斯总统普京腐败，克林姆林宫要求美方提供证据。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160126_zika_explainer_correct" target="bbc-mirror">视频：茲卡病毒感染蔓延美洲</a>
 </h2>
 <p>茲卡病毒感染引起低烧、结膜炎和头痛等症状。目前已经在加勒比、南美洲和北美洲发现了这种病毒传染。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>丹麦议会即将就一项极具争议的法案投票。法案提议没收避难者拥有的现金和财务，以支付为他们提供生活保障的费用。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_malayasia_corruption_cleared" target="bbc-mirror">马来西亚总检察长撤销对总理受贿指控</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_world_dahlin_released" target="bbc-mirror">中国释放瑞典人权活动人士彼得达林</a>
 </h2>
 <p>瑞典外交部周一证实说，本月早些时候被中国拘禁的瑞典公民彼得-达林已被释放。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_tito_possessions" target="bbc-mirror">法庭判决前南斯拉夫领导人铁托遗产归国有</a>
-</h2>
-<p>塞尔维亚法庭判决前南斯拉夫领导人铁托的家属无权继承他的个人遗产，家属将提出上诉。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
