@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160126/c26db-emerging/" target="nyt-mirror">新兴市场疲软引发基金投资者大逃亡</a>
+</h2>
+<p>大型资产管理公司曾在过去十多年鼓励投资者向中国、巴西、南非等新兴市场疯狂注资。但现在，中国货币汇率动荡，全球经济放缓，投资者集体转身，让这些公司措手不及。                Jodi Hilton for The New York Times                奥本海默基金公司发展中市场基金主管贾斯廷·莱韦伦茨2014年在土耳其。                中国货币汇率动荡，再加上对全球经济放缓的多种担忧，导致投资者成群结队地放弃新兴市场，使大型资产管理公司陷入不安，因为他们在不断追求更高投资回报的过程中，一直在推动对此类市场的投资。过去十多年，富兰克林-邓普顿(F...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160126/c26africaecon/" target="nyt-mirror">中国经济放缓打碎“非洲梦”</a>
 </h2>
 <p>中国从非洲进口商品的总额去年下降了近40%。来自中国的需求曾经推动非洲各国经济增长，随着这种需求的衰减，被人们津津乐道的非洲崛起又显得渺茫了。                Rogan Ward/Reuters                中国宣布2015年来自非洲的进口下跌近40%。本月南非货币兰特跌至创纪录低点。                                    Joao Silva/The New York Times                    10月，赞比亚钦戈拉，在一个铜矿场的工人。随着大宗商品价格的走低，这个依靠铜矿出口的国家成了受灾最严重的非洲国...</p>
@@ -104,7 +110,7 @@
 </h2>
 <p>在北上广深等城市，一些主妇、退休长者和烹饪爱好者正在利用家厨共享应用平台，给附近写字楼里的白领做家常饭。共享经济下的互联网化给餐饮服务和食品安全打开了新窗口。                Courtesy of Home-Cooked                打包好的菜                                    Courtesy of Home-Cooked                    “回家吃饭”CEO唐万里与联合创始人谭婧                                        Courtesy of Home-Cooke...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160125/t25bookkalanithi/" target="nyt-mirror">一位患癌大夫的离世过程全记录</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160125/c25italy/" target="nyt-mirror">同性恋能否结婚，意大利人争论不休</a>
 </h2>
 <p>意大利是唯一还不承认同性伴侣法律地位的欧洲国家。天主教过去一直是该国反对同性婚姻的重要力量。与同性婚姻相关的代孕和领养问题，也是争议焦点。                Alberto Pizzoli/Agence France-Presse — Getty Images                上周六，一些同性婚姻的支持者在罗马中部的万神殿附近拿着钟表亲吻，目的是“唤醒意大利”。                                    Matteo Bazzi/European Pressphoto Agency                    在米兰，有大批公众参...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160125/c25iran/" target="nyt-mirror">西方制裁下，伊朗与中国贸易活跃</a>
-</h2>
-<p>习近平宣布中国与伊朗达成新的贸易协议，两国贸易额未来10年计划增至6000亿美元。中国投资曾帮助伊朗打破西方制裁，也为中国找到重要的中东市场。                Ebrahim Noroozi/Associated Press                中国国家主席习近平（左）与伊朗总统哈桑·鲁哈尼上周六在德黑兰。                                    Newsha Tavakolian for The New York Times                    中国富裕商人李盛宽拥有的一座钢铁厂，他将中国的劳动力也带到了这里。     ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
