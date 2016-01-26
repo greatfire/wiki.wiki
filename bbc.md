@@ -21,7 +21,7 @@
 </h2>
 <p>意大利政府为迎接到访的伊朗总统鲁哈尼，在鲁哈尼参加活动的卡比托利欧博物馆遮盖起了一些古代裸体塑像，引起嘲笑和批评。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_china_sweden_dalin" target="bbc-mirror">遭中国驱逐的人权活动人士达林返回瑞典</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中国官方网站公布的消息说，中国国家统计局长王保安“涉嫌严重违纪”，正在接受调查。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160126_press_review" target="bbc-mirror">英媒：中国游客不雅举止令日本人“发疯”</a>
 </h2>
@@ -93,13 +93,13 @@
 </h2>
 <p>现在台湾，外省人普遍失去了认同、尊严和人格。他怕共产党，怕民进党，怕学运，怕美国人。没有权力的他们感觉被鄙视、被忽视、被遗弃。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_denmark_migrant_vote" target="bbc-mirror">丹麦议会即将就没收难民财产法案投票</a>
 </h2>
 <p>丹麦议会即将就一项极具争议的法案投票。法案提议没收避难者拥有的现金和财务，以支付为他们提供生活保障的费用。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_malayasia_corruption_cleared" target="bbc-mirror">马来西亚总检察长撤销对总理受贿指控</a>
 </h2>
