@@ -17,6 +17,138 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HkMN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞典维权人士达林返回家乡</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在因"危害国家安全"的罪名被监禁三个星期之后，瑞典法律专家彼得·达林（Peter Dahlin）被中国驱逐出境。</p>
+<p>
+"我已经回到瑞典。我是今天上午回来的虽然在经历了各种航班晚点延误，但是我现在终于回到家乡，和我的父母团聚了"，达林对瑞典电台表示。"我很高兴能回来，但是我的三名同事和好友仍然被拘禁"，他说。这位35岁的瑞典人患有爱迪生氏病，他说中方就是出于"医疗和外交方面的原因"才释放他的。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%AE%E8%A7%86%E8%AE%A4%E7%BD%AA%E7%91%9E%E5%85%B8%E4%BA%BA%E6%9D%83%E4%BA%BA%E5%A3%AB%E8%A2%AB%E9%A9%B1%E9%80%90/a-19003985" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">央视“认罪”瑞典人权人士被驱逐</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>"中国维权紧急援助组"的发言人表示，近日在央视“认罪”的彼得·达林于周一被中国当局驱逐出境，前往瑞典。这一消息得到瑞典大使馆的证实。 (26.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%91%9E%E5%85%B8%E5%A4%96%E9%95%BF%E5%90%91%E4%B8%AD%E5%9B%BD%E5%BD%93%E5%B1%80%E8%A6%81%E4%BA%BA/a-18999922" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">瑞典外长向中国当局"要人"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>瑞典外交部长玛戈特·瓦尔斯特伦( Margot Wallstrom)周五（1月22日）谴责中国扣留两名瑞典公民，认为这种行为是"不能接受"的。当天欧盟也发出声明，要求中国当局"迅速解决"并对事件作出澄清。 (23.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E7%BE%8E%E5%AF%B9%E6%AC%A7%E7%9B%9F%E5%85%AC%E6%B0%91%E5%9C%A8%E5%8D%8E%E6%8B%98%E6%8D%95%E5%A4%84%E5%A2%83%E8%A1%A8%E7%A4%BA%E5%BF%A7%E8%99%91/a-18997762" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德美对欧盟公民在华拘捕处境表示忧虑</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>围绕瑞典公民达林在央视认罪事件，德国和美国都表示对欧盟公民在中国的遭受表示关注。 (22.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%94%B5%E8%A7%86%E8%AE%A4%E7%BD%AA%E5%8F%91%E9%85%B5-%E8%AE%B0%E8%80%85%E6%97%A0%E7%96%86%E7%95%8C%E5%90%81%E5%88%B6%E8%A3%81%E4%B8%AD%E5%9B%BD%E5%AE%98%E5%AA%92/a-18995663" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">电视认罪发酵 “记者无疆界”吁制裁中国官媒</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>瑞典人彼得被中国官媒指为“反华势力安插在中国的眼线”，他周二现身央视，检讨认罪。此事引发了国际社会对中国官媒的批驳，称其已经沦为“大规模宣传武器”。 (21.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%AF%81%E5%AE%9E%E6%8B%98%E6%8D%95%E7%91%9E%E5%85%B8%E7%B1%8D%E4%BA%BA%E6%9D%83%E4%BA%BA%E5%A3%AB/a-18991059" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国证实拘捕瑞典籍人权人士</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>1月3日，瑞典籍人权活动人士彼得·达林在前往北京机场的路上失踪。本周三，中国媒体证实，达林因在中国从事“危害国家安全”活动被警方拘捕。 (20.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>为"中国维权紧急援助组"（Chinese Urgent Action Working Group）工作的达林1月初在准备从北京飞到泰国之前失踪。他的被捕引起了强烈的抗议和外交摩擦。之后，中国中央电视台播放了达林"认罪"的视频，他承认自己"违反了中国法律"，并且为"伤害中国人民感情"而道歉。人权人士认为，达林是被迫做出的忏悔。</p>
+<p>
+这是中国在新一轮的打压律师和维权人士的行动中逮捕的第一个外国人。这一案件使得其它在华工作的非政府独立组织外国工作人员感到极为不安。达林所供职的机构，主要是为维权人士和律师提供帮助。该组织被指控从事违法行为。新华社报道称，"该组织长期接受某外国非政府组织等7家境外机构的巨额资助，……在中国资助和培训无照'律师'、少数访民，利用他们搜集各类负面情况，加以歪曲、扩大甚至凭空捏造，向境外提供所谓'中国人权报告'。"</p>
+<p>
+"尽管他可以离开中国是件好事，但是这一切却在令人压抑的气氛下进行逆光"，大赦国际组织香港办事处的倪伟平（William Nee）对德新社表示，"他被秘密逮捕，并且被迫在央视上认罪。"达林的中国女友潘金玲（音）与其同时失踪，据达林同事透露她目前也已经重获自由，但是人还在中国。</p>
+<p>
+法新社报道称，观察人士认为，中国当局旨在通过达林的案例向非政府组织发出警告。"我可以猜到为什么中国现在释放他"，纽约大学法学教授孔杰荣（Jerome Cohen）在自己的博客中写道，"当局已经达到了他们的目的，在国内外的法律界和NGO组织中间散播了威胁和恐怖气氛。"</p>
+<p>
+欧盟此前因为这名瑞典人的被捕而向中国施压，并且对两名香港书商被捕或被带走配合调查的事件表示关注。此二人分别持有英国和瑞典护照。他们此前公开表示是自己从香港进入内地的，但是他们的朋友对此表示怀疑。</p>
+<p>
+从去年夏天起，中国加强对律师、律师事务所工作人员以及人权活动人士的打压。一家香港的律师联合会组织称，到目前为止，已经有超过300人被捕、被拘留或者是被审讯。他们当中大多数已经重获自由，但是仍然有超过30人身陷囹圄或者是下落不明。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HkMQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">丹麦立法，难民1300欧元以上财物须没收</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）收信人是丹麦国家融合部部长，信的作者是该国侦探作家莫克（Christian Mørk）。该信写道，"我的曾祖父1860年间从俄国逃到丹麦，没听说，他在丹麦边界上交出了他随身所带的物品。现在想到那些不得不经历这类屈辱的人，我将我祖母留下的戒指寄送给您。"的确，他在信中附上了这只从祖母那里继承的戒指。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E4%B8%A4%E5%B7%9E%E6%94%B6%E7%BC%B4%E9%9A%BE%E6%B0%91%E8%B4%A2%E7%89%A9%E5%85%85%E5%85%AC/a-18998208" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德两州收缴难民财物"充公"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国多家媒体周四报道称，巴伐利亚和巴符州已加入丹麦和瑞士的行列，开始"收缴"新入境难民的"超额"财产及贵重物品。 (22.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E8%BF%98%E6%9C%89%E6%95%91%E5%90%97/a-18997822" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧洲还有救吗？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>正在瑞士达沃斯举行的世界经济论坛上，欧洲各国政要纷纷谈及了难民危机、反恐危机、经济危机等令人头疼的紧迫问题，描绘了欧洲的惨淡前景。 (22.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%86%AC%E5%AD%A3%E8%BE%BE%E6%B2%83%E6%96%AF%E5%BC%80%E5%B9%95-%E9%AB%98%E5%85%8B%E5%91%BC%E5%90%81%E5%9B%A2%E7%BB%93%E5%BA%94%E5%AF%B9%E9%9A%BE%E6%B0%91%E9%97%AE%E9%A2%98/a-18994239" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">冬季达沃斯开幕 高克呼吁团结应对难民问题</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>2016年世界经济年会周三在瑞士达沃斯开幕。德国总统高克在开幕致词时表示，难民危机是欧洲史上最大的挑战。他呼吁欧洲团结，也提及了限制移民的必要性。 (20.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+莫克把信和戒指摄成图片并放到了脸书上。早在去年12月，莫克就对丹麦的一项法律草案发出抗议，根据法案，丹麦警方届时有权搜查难民的行李寻找贵重物品以及现金，个人只能留下约合1300欧元的物品和现金，其余都被警方收留。不过婚戒或者其他信物可作例外处理。周二（2016.01.26），丹麦议院通过了这条法案。</p>
+<p>
+<b>丹麦的基本法律</b></p>
+<p>
+丹麦的这一做法受到国际批评。联合国人权理事会甚至要求丹麦外长延森（Kristian Jensen）前去解释政策变更的原因。联合国难民年署警告道，新法将加重丹麦国内的恐惧以及仇外情绪。大赦国际组织认为丹麦的做法是一种"歧视性措施"，尤其针对被战争蹂躏的难民。一些批评者更是将其比作纳粹系统性没收犹太人的财产。</p>
+<p>
+丹麦融合部长施多伊贝格（Inger Støjberg）说，以上批评并非公正。她说，"在丹麦领取国家福利救济的人，也必须出售1300欧元以外的财务。这是丹麦的原则，即可以自食其力的人，也应当这样去做。到目前为止，大家都坚持这一规矩，现在，它对新到的人也有效。"</p>
+<p>
+<b>出现法律纠纷？</b></p>
+<p>
+鉴于公共批评声音过于高涨，政府修改了草案的初稿，初稿将难民随身携带的财物上限定为约合400欧元。普遍认为，目前通过的法律旨在威慑难民，减缓难民潮的压力。法律还包括提高家庭团聚的门槛。此外，申请难民程序的时间从1年升至3年。批评者认为，丹麦的做法违反欧洲人权公约。施多伊贝格部长表示不应急于表态："我们不担心法律纠纷。丹麦的移民政策是在丹麦决定，不是在布鲁塞尔。"</p>
+<p>
+侦探小说家莫克低估了他的国民。在脸书发帖后仅数小时，他又删除了它。"我太过于天真，对我的信函引发如此巨大的仇视和愤怒，是我始料未及的。不过，至少我叙述了我对事件的看法。"</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HkFy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国日本领跑全球高铁市场</a>
 </h2>
 <p>
@@ -115,7 +247,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hk84?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国网民数量：6.88亿</a>
 </h2>
@@ -567,7 +699,7 @@ Demographia物业顾问公司的调查涵盖了澳大利亚、加拿大、香港
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hjnt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">央视“认罪”瑞典人权人士被驱逐</a>
 </h2>
@@ -600,7 +732,7 @@ Demographia物业顾问公司的调查涵盖了澳大利亚、加拿大、香港
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hjnt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞典人权人士达林获释</a>
 </h2>
@@ -707,83 +839,6 @@ Demographia物业顾问公司的调查涵盖了澳大利亚、加拿大、香港
 新的攻击方式的一个重要步骤。当下暂时有40至50名专家在该中心工作，其主要任务是进一步改进各成员国之间的信息交流。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HjU1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高级定制：美的让人心动 贵的让人颤抖</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）一提到巴黎，许多人就会联想到带着精致妆容，踏着纤细高跟鞋在香榭丽舍大街优雅漫步的窈窕淑女。它不仅是令人向往的浪漫城市，也是处处衣香鬓影的时尚之都。 "高级定制"（Haute Couture）在巴黎已有悠久的传统。每年夏奈尔、迪奥等奢华品牌都举行两次"高定秀"。"高级定制"代表着量身裁衣和精湛的制作技艺。因为复杂、精细的制作流程，一些高定礼服往往要花费数天才能完成。夏奈尔设计的一条唯美的长袍就是15个裁缝花了30天手工工期才完成的。</p>
-<p>
-2016年春季巴黎高级定制时装周于1月24日到27日举行。"高级定制"不能自封，只有获得建于1973年"法国时装协会"的认可才可被冠以"高级定制"之名。</p>
-<p>
-"高级定制"的门槛很高，每年都要"重新洗牌"，各大品牌得重新向协会递交申请。去年只有12名设计师跻进名单之列。除了是量身制作之外，"高级定制"的衣服须是手工制作，设计师的工作室必须拥有至少15名裁缝。他们在1月和7月的发布会上必须各推出一个新品系列，其中每个系列至少有包含日装和晚装35套造型。另外，提出申请的公司总部必须在巴黎--不过范思哲和阿玛尼这两个来自米兰的品牌却得到了网开一面的待遇。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19002753/19002186" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19002186_401,00.jpg" alt="Frankreich Modenschau Donatella Versace in Paris " title="2016年范思哲“高定秀”"></a>
-<p>2016年范思哲“高定秀”</p>
-</div>
-<p> "高级定制之父"</p>
-<p>
-其实"高级定制"的创始人并不来自法国，而是英国人查尔斯·弗雷德里克·沃斯（Charles Frederick Worth）。这位"高级定制之父" 13岁就当了布商的学徒。他从国家美术馆的名作中汲取灵感，给妻子量身份缝制的时装获得了广大女客户的关注。1851年伦敦举办的首届世博会上，他的设计获得了金牌。<br></p>
-<p>
-1858年，查尔斯在巴黎和平街开了一家时装店，人们可以买到设计精美、风格华丽的晚装，独特的设计很快在受到了王公贵族、明星名媛的青睐。茜茜公主或者是英国维多利亚女王、法国女明星莎拉·伯恩哈特（Sarah Bernhardt）都是他的客户。查尔斯每年会举办4次时装秀展示最新的设计，顾客可量身制定，选出心仪的设计后可以自行选择布料。精心打造也意味着价格不菲，只有社会上最富有的女性才能欣然为查尔斯礼服高昂的价格欣然买单--这一点至今没变。根据《南方周末》2013年7月高级定制时装周期间发表的一篇文章，大牌的高级定制价格，一套套装5万美元，而礼服的价格可以到达10万美元。文章称，女装高级定制店拥有一批新的顾客，她们来自中国、中东、俄罗斯、巴西，大部分很年轻。</p>
-<p>
-太瘦可不行！</p>
-<p>
-高级订制时装周近几年在法国也招人侧目。一方面，它与批量生产的成衣不同，只服务于极少数人。另外，一些走"高定秀"的模特过瘦，看起来像得了厌食症，这或对年轻的女孩子产生不良影响。因此法国议会去年年底通过一项新法，模特走秀之前必须出示医生证明，被医生列为太瘦的模特不被允许参加高级订制时装周的时装秀。</p>
-<p>
-虽然人们十分关注高级制定的顾客群，但是各大品牌对此一直守口如瓶。人们只知道，只有区区几百名超级富婆是他们的老顾客。据悉，甚至连明星也只能通过和关系友好的品牌租借才有机会穿上。<br></p>
-<p>
-<i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HjZ6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：线人的挣扎与沉沦</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）李新曾是南方报业集团旗下南都网的评论编辑，也是宣称"自由思想、独立人格"的"公民社会网"的创办人，同时他是一名国安线人。他一边编发着臧否时事的评论，一边秘密地向国安（和国保、文保等机构一起构成中国的秘密警察系统）汇报情报。最近，李新不能忍受这种分裂的生活，逃往泰国公开线人身份，寻求政治避难。</p>
-<p>
-李新的故事让我想到另一个国安线人李宇宙的遭遇。2003年，杨子立等四名青年因聚会读书、讨论如何改变中国，被北京法院以"煽动颠覆国家政权罪"判刑八至十年。李宇宙是该读书小组的成员之一。他在聚会中积极参与讨论，回家就向国安写秘密报告。得知杨子立等人将因他的报告被判刑，李宇宙良心不安，又匿名向外披露这桩思想迫害案。随后，他设法逃往泰国寻求避难。</p>
-<p>
-2004年，知名记者Philip P. Pan在《华盛顿邮报》发表了一篇长篇报道，详细地叙述了李宇宙在信念、生存、朋友和良心之间的挣扎。我读了之后，深受触动。没过多久，我工作的媒体有两位记者先后找我诉苦，说国安找他们定期聊天，要求他们汇报媒体内部信息，包括我本人（时任常务副主编）的工作情况。我推荐他们看了这篇报道，让他们明白，当国安或国保线人，可能意味着进入一个无边的黑洞，超出预期成为摧毁别人和自己生活的专制工具。</p>
-<p>
-接到秘密警察约请喝茶的电话之后，很少有人会立即拒绝。秘密警察代表着专制机器最黑暗的部分，没有人知道拒绝他们会有什么麻烦。同时，他们会让你相信，配合他们的工作，是一个明智的选择。开始的时候，只是"随便聊聊天而已"，你只讲自己觉得可以讲的信息即可。这往往给人一种错觉，以为这是自己可以控制的事情。事实上，跟李宇宙的经历一样，秘密警察怎样利用你的信息，不会和你商量。</p>
-<p>
-<b>反戈一击只是例外</b></p>
-<p>
-不过，我并不想像秘密警察那样利用人们的恐惧心理。我也向那两位同事指出：当局利用大量的秘密警察和更大量的线人，监督和控制着人们的思想，迫害杨子立等思想独立的公民。但是，并不是每一条线索都有明显的后果，并不是每一个后果都让线人良心挣扎。大多线人都能安之所素，或者只是偶尔不安。</p>
-<p>
-李宇宙和李新的奋力挣扎，反戈一击，只是千千万万线人中的例外。通常情况下，即便有人良心不安，也会采取更加温和的做法。我对那两位同事的建议是，在还没有卷入太深之前，尽快更换工作或者工作地点。其中一位听从了我的建议，成功地摆脱了秘密警察。另一位再也没有跟我谈过此事，我怀疑他被迫继续合作，以更长的时间寻求改变机会。据我所知，有些人花了若干年时间换工作或者工作地点，甚至去到国外，才扯断和秘密警察的联系。在这若干年内，他们定期提供着情报。</p>
-<p>
-<b>多少良知已永远不再</b></p>
-<p>
-这样说仍然小看了这套情报系统。它除了监督、控制和迫害之外，还有教育和自我教育功能。很多线人和秘密警察一样，相信自己尽管偷偷摸摸，但是问心无愧，做着对国家有益的事情。他们甚至自我感动地想，为了国家利益，他们不得不强忍各种污名，委曲求全。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-19003068/18800129" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18800129_404,00.jpg" alt="Thailand Bangkok Sathorn Unique Tower" title="国安线人李新在泰国失踪"></a>
-<p>国安线人李新在泰国失踪</p>
-</div> <p>
-讲述东德秘密警良知未泯的电影《窃听风暴》（德语：Das Leben der Anderen ）上映之后，好评如潮。但是专业人士指出，这只是虚构的童话故事而已，没有一个秘密警察帮助过他的受害者。《史塔西国》（英语/德语：Stasiland）作者 Anna Funder在《卫报》撰文说，专制政府的本性决定了，秘密警察没有空间翻然悔悟。恰恰相反，直到柏林墙倒塌、德国统一之后，他们中的很多人仍然相信自己的清白。《史塔西国》出版之后，遭到大量辱骂、威胁和诉讼。</p>
-<p>
-Hans-Jürgen Grasemann先生是前西德高级检察官，也是专门记录东德政府违反人权案例的国家法治登记中心（ZESt，Salzgitter）负责人之一。上周我在柏林有机会和他共进晚餐。他告诉我说，直到今天，前东德的秘密警察还在威胁自己的受害者，不让他们讲出过去的经历。</p>
-<p>
-我相信，很多和秘密警察合作的线人也是如此。李宇宙逃往泰国之后，经历种种挫折，据称十多年后才得以前往欧洲。最新消息称，李新在泰国失踪，家人怀疑他已被中国警方抓捕。也许有人认为，他们应该为自己的人生污点付出代价。但是，我们也应该看到，那些配合秘密警察工作的线人，并不需要付出这些代价。这就是专制政治对人性和公义的摧残。</p>
-<p>
-长平是中国资深媒体人、时事评论作家，现居德国。</p>
-<p>
-<em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 
 </p>
 <p>
