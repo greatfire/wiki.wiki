@@ -57,7 +57,7 @@
 </h2>
 <p>世界卫生组织称，各国政府应该限制不健康食品的市场营销，并应考虑对含糖饮料额外征税，以减少儿童肥胖问题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_japan_emperor_philippines" target="bbc-mirror">日本天皇夫妇访菲悼念二战亡魂成焦点</a>
 </h2>
