@@ -89,7 +89,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HkMQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">丹麦立法，难民1300欧元以上财物须没收</a>
 </h2>
@@ -147,7 +147,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HkFy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国日本领跑全球高铁市场</a>
 </h2>
@@ -156,7 +156,7 @@
 就在十年前，全球高铁列车的产能，将近3/4都集中在欧洲。剩余的大约1/4则来自日本以及韩国。而到了2014年，市场格局发生了重大变化。全球年产量上升到了1100列，其中绝大部分产能都集中在中国。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HkDh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：关于硬着陆的讨论与天价外援</a>
 </h2>
