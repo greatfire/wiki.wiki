@@ -17,6 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hjrn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“央妈”大笔注资 保障春节资金市场</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据中国人民银行网站消息，央行周二通过公开市场投放4400亿元资金。据澎湃新闻报导，这一数字刷新了2013年以来央行公开市场逆回购注资的最高纪录。央行在"毫不吝啬地向市场提供资金支持"。</p>
+<p>
+有分析师测算，春节前后短期资金缺口规模约在2万亿左右。按照央行当前资金投放量来看，市场普遍预计，央行在本周接下来时间仍会加大对跨春节资金的投放。</p>
+<p>
+法新社报道指出，中国企业通常在春节前发放工资和红利，人们也会在假期中互赠礼物和现金。报道援引专业调研机构"资本经济"（Capital Economics）上周的一份报告称，中国央行在农历新年前向银行系统注入大笔流动资金是惯常的做法。"否则的话，假日期间市场对现金需求的增加将造成流动状况显著收紧，银行间的借贷利率上升。 </p>
+<p>
+上周，中国央行已向金融系统累计实现净投放13075亿元。一些分析家认为，央行最近的注资行动是货币政策放松的表现，同时可能是为了弥补资金外流造成的损失。 </p>
+<p>
+报道援引澳新银行集团（ANZ）周一发布的一份报告称，中国央行对市场的注资是为了避免或推迟降准。但认为尽管采取其他手段维持市场流动性，但进一步的降准措施还是有必要的。 </p>
+<p>
+尽管央行此前释放了不会轻易降准的信号，但澎湃新闻援引国信证券首席宏观分析师董德志认为，在当前中央银行暗示不采用降准措施条件下，春节后，由外汇占款所导致的长期资金缺口必须由降准来对冲，因此降准的时间点一定在3月底或4月初。</p>
+
+<p>
+<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em> </p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hjnt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国连夜释放驱逐瑞典人权人士</a>
 </h2>
 <p>
@@ -811,127 +834,6 @@ Hans-Jürgen Grasemann先生是前西德高级检察官，也是专门记录东�
 这场有关中国制造未来的讨论会的结果是一份长长的问题清单。结论是：中国不仅要提高产品的质量，也要提高这里生活的质量，才能让经济发展的各个要素全面改善。</p>
 <p>
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hith?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平访伊 德黑兰献礼</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）伊朗和中国在两国领导人德黑兰会面之际宣布，中伊合作关系将走入"新纪元"。两国总共签署了17项合同,伊朗总统鲁哈尼（Hassan Rouhani）和中国国家主席习近平出席了签字仪式。项目包括在南部伊朗修建两座核电站以及伊朗长期向中国输送石油。</p>
-<p>
-伊朗总统鲁哈尼表示："这次两国峰会在伊朗履行核协议之后的背景下具有特殊的历史意义。标志着双边关系进入了一个新纪元。"</p>
-<p>
-<b>不止经济 还有政治合作</b></p>
-<p>
-除了签署确立经济合作关系的合同之外，两国还准备加强政治层的合作力度，尤其是在反恐方面。鲁哈尼表态称，必须帮助那些在地区内直接受到恐怖主义威胁的国家。但目前并不清楚鲁哈尼此番表态的具体所指。</p>
-<p>
-习近平表示和鲁哈尼的对话颇富成果。据包括"人民网"在内的中国媒体报道，习近平强调中伊两国在历史上没有战争纠葛，在现实中也没有"根本矛盾"。在伊朗核问题全面协议落实顺利的背景下，中国"欢迎伊朗以崭新姿态出现在地区和国际舞台"，并愿意努力推动两国在"政治、经贸、能源、基础设施、安全、人文等互利合作迈上新台阶。"</p>
-<p>
-<b>访问"新伊朗"的首位外国元首</b></p>
-<p>
-中国媒体报道称，鲁哈尼表示，习近平是伊朗核问题解决后首位到访伊朗的外国元首，这反映伊中积极友好关系的水平。伊方重视中方在国际事务中的重要作用，铭记中方长期以来给予的支持和帮助，感谢中方为推动伊朗核问题政治解决作出的贡献。新形势下，伊方愿同中方保持高层交往，深化经贸、投资、能源、金融、环保等领域合作，积极参与"一带一路"建设，密切双方在国际事务中沟通协调。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19000501/19000051" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19000051_401,00.jpg" alt="Xi Jinping Iran Hassan Rohani " title="中伊双方签署了多份合作文件"></a>
-<p>中伊双方签署了多份合作文件</p>
-</div> <p>
-随后，习近平和鲁哈尼共同见证了《中华人民共和国政府和伊朗伊斯兰共和国政府关于共同推进丝绸之路经济带和21世纪海上丝绸之路建设的谅解备忘录》的签署。除此以外，中伊双方还在能源、产能、金融、投资、通信、文化、司法、科技、新闻、海关、气候变化、人力资源等领域签署了多项双边合作文件。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%BC%80%E5%A7%8B%E8%AE%BF%E9%97%AE%E4%BC%8A%E6%9C%97-%E7%BB%8F%E6%B5%8E%E5%90%88%E4%BD%9C%E5%85%88%E8%B5%B0%E4%B8%80%E6%AD%A5/a-18999646" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平开始访问伊朗 经济合作先走一步</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国家主席习近平已经于当地时间２２日晚抵达德黑兰，开始对伊朗进行国事访问。此访是中国国家主席时隔１４年再次访伊。在国际社会刚刚放松对伊朗制裁力度之际，习近平也深知“早起的鸟儿有虫吃 ”的道理。 (22.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%BB%BB%E5%8A%A1%E6%A3%98%E6%89%8B%E5%92%8C%E5%8C%97%E4%BA%AC%E5%A4%9A%E7%96%91%E5%A6%84%E6%83%B3/a-18996720" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：习近平任务棘手和北京多疑妄想</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国家领导人习近平抵达中东之行的第二站。德语媒体认为他此行的任务艰巨。另外，外国人在央视认罪一事也受到德媒的密切关注。 (21.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BC%8A%E6%9C%97%E8%AE%A1%E5%88%92%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%90%88%E4%BD%9C%E5%BB%BA%E9%80%A0%E6%A0%B8%E7%94%B5%E7%AB%99/a-18989661" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伊朗计划与中国合作建造核电站</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>自从国际原子能机构宣布伊朗全面履行核协议后，作为回报，美欧决定取消对伊朗的相关经济制裁。伊朗表示将开展国际间的合作，尤其是与中国合作发展核电站。
-(19.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%9C%A8%E4%B8%AD%E4%B8%9C%E8%B5%B0%E5%B9%B3%E8%A1%A1%E6%9C%A8/a-18989511" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平在中东走“平衡木”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>习近平此次拜访埃及、伊朗和沙特三国的主要议程是建立更加紧密的经济关系。但专家指出，习近平不会成为沙特和伊朗之间的调和者。
-(19.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%BC%80%E5%90%AF%E4%BB%BB%E6%9C%9F%E5%86%85%E9%A6%96%E6%AC%A1%E4%B8%AD%E4%B8%9C%E8%A1%8C/a-18988368" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平开启任期内首次中东行</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>习近平以沙特阿拉伯为首站，开始了新年后的首次出访。启程前，习近平通过在当地媒体发表文章向沙特示好。在沙特与伊朗的激烈冲突中，中国选择“谁也不得罪。 (19.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E7%BE%8E%E8%A7%A3%E9%99%A4%E5%AF%B9%E4%BC%8A%E6%9C%97%E7%9A%84%E7%BB%8F%E6%B5%8E%E5%88%B6%E8%A3%81/a-18985097" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧美解除对伊朗的经济制裁</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧盟外交和安全政策高级代表莫盖里尼和伊朗外长扎里夫周六晚间在维也纳宣布，与伊朗核问题有关的经济和金融制裁得到解除。美国总统奥巴马也已签署行政命令，根据伊核协议规定取消对伊朗的经济制裁。 (17.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>伊朗总统鲁哈尼表示，中国将继续是伊朗领先的贸易伙伴。习近平则表态称，在国际组织合作方面，北京和德黑兰也会在地区层面上展开政治合作。这种合作不仅符合两国利益，以能够维护地区和平。</p>
-<p>
-14年来，习近平是第一位访问伊朗的中国国家元首。多年来，中国一直是伊朗最大的贸易伙伴。双边贸易额从上世纪７０年代的几千万美元增长到２０１４年的５１８亿美元。由于国际原油价格下滑，两国2015年的贸易额有所减少。但哪怕是在国际社会因伊朗核计划而加强对其经济制裁力度的2012年，中国仍继续从伊朗进口石油。鲁哈尼表示，在接下来的10年里，两国贸易总额将达到5550亿美元。</p>
-<p>
-<b>"忠实的合作伙伴"</b></p>
-<p>
-据新华社消息，目前有近百家中国公司活跃在中国与伊朗经贸合作的各个领域。包括高铁、油气、水电、化工、电信等。其中德黑兰地铁工程、奇瑞汽车园等项目"已成为中伊经贸合作的典范。"</p>
-<p>
-本周六，习近平还与伊朗最高领袖哈梅内伊（Ayatollah Ali Khamenei）举行会晤。德新社报道称，习近平可能也会尝试在伊朗和沙特阿拉伯近期爆发的争端中进行调和。但到目前为止，他还没有就此进行公开表态。</p>
-<p>
-今年年初，沙特宣布处死多名什叶派反政府人士。导致伊朗示威者冲击沙特驻德黑兰大使馆。伊朗最高领袖哈梅内伊甚至将利雅得政权和"伊斯兰国"相提并论。沙特政府则反驳指责伊朗"无耻地"支持"恐怖主义"，威胁地区稳定。</p>
-<div>
-<strong>伊朗“从来不信任西方”</strong>
-</div>
-<div>
-另据路透社消息，哈梅内伊周六在与习近平会晤后呼吁两国在经济和安全问题上缔结更紧密的合作关系。他表示，两国可以成为可靠的伙伴，尤其是在能源方面。这位伊朗最高领袖向习近平表态称：“伊朗是地区内能源方面最可靠的国家，因为它的能源政策永远不会受外国人的影响”。美国在打击该地区恐怖主义方面“并不诚实”，伊朗“从来不信任西方”，所以希望和中国进行更多的合作。哈梅内伊的官方网站在会晤结束后公布了他的上述表态。</div>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19000501/18984847" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18984847_401,00.jpg" alt="Österreich Wien Atomverhandlungen USA Iran IAEA" title="2016年1月16日 欧盟和美国宣布解除对伊朗的经济制裁"></a>
-<p>2016年1月16日 欧盟和美国宣布解除对伊朗的经济制裁</p>
-</div> <p>
-德新社报道称，伊朗将中国视为忠实的合作伙伴。总统鲁哈尼表示中国在国际社会因核争端问题制裁伊朗时，中国仍然支持伊朗。所以，伊朗签署了核协议之后，中国仍将是伊朗的第一大贸易伙伴国。</p>
-<p>
-德新社的报道则指出，鲁哈尼的表态是伊朗的企业不愿意听到的。尤其是在核争端和国际经济制裁时期技术后，伊朗的企业家们更愿意和西方企业合作。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
