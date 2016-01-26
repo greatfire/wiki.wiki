@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_rouhani_italy_statues" target="bbc-mirror">意大利迎接伊朗总统鲁哈尼遮盖裸体雕塑</a>
+</h2>
+<p>意大利政府为迎接到访的伊朗总统鲁哈尼，在鲁哈尼参加活动的卡比托利欧博物馆遮盖起了一些古代裸体塑像，引起嘲笑和批评。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_china_sweden_dalin" target="bbc-mirror">遭中国驱逐的人权活动人士达林返回瑞典</a>
+</h2>
+<p>达林在星期二（1月26日）通过瑞典广播电台说，“我能够回来当然非常高兴，但是我的三个同事和密友仍遭关押，而且看不到迅速解决问题的前景。”</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_denmark_refugee_vote" target="bbc-mirror">丹麦议会通过新法律将收缴难民随身财物</a>
 </h2>
 <p>批评人士已经把丹麦的这一新措施同第二次世界大战期间纳粹收缴犹太人财物的行动相提并论，发出了严厉的批评。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_china_swedish_ngo_worker" target="bbc-mirror">中国释放瑞典人权活动人士彼得·达林</a>
 </h2>
 <p>被控危害中国国家安全的瑞士公民彼得·达林已获释，并被驱逐出境。瑞典外交部证实达林已离开中国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160126_ana_apple_iphone" target="bbc-mirror">观察：中国市场殆矣　苹果iPhone可安？</a>
-</h2>
-<p>美国苹果公司在2015年业务表现出色，但面对着经济走下坡的中国，苹果与它的iPhone在2016年该如何自处？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160126_ana_apple_iphone" target="bbc-mirror">观察：中国市场若殆　苹果iPhone可安？</a>
-</h2>
-<p>美国苹果公司在2015年业务表现出色，但面对着经济走下坡的中国，苹果与它的iPhone在2016年该如何自处？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
