@@ -134,7 +134,7 @@
 </h2>
 <p>一只在神话中象征长寿的斑鳖在河内死亡，时值越南共产党换届，被认为对“党国”不利。这只斑鳖还是古代越南人抗击中国侵略的象征。而今，中越又因领海纠纷发生摩擦。                Justin Mott for The New York Times                河内玉山寺里有一尊龟祖的雕像。                                    European Pressphoto Agency                    2011年，龟祖在河内的还剑湖。据信它是自然死亡，其具体年龄未知。                           ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160125/c25italy/" target="nyt-mirror">同性恋能否结婚，意大利人争论不休</a>
 </h2>
