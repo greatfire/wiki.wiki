@@ -69,7 +69,7 @@
 </h2>
 <p>印度官员说，印度将在越南南部建立一个卫星跟踪和成像中心，越南可以从覆盖中国和南海的印度的卫星获取图像。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_vietnam_party_leaders" target="bbc-mirror">越共开会选领导人 总理阮晋勇退出竞争</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>负责守卫太平岛的台湾海巡署反驳越南官方称该署以水炮“攻击”越南渔船的说法，并说是越南渔船入侵在先。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_zika_virus" target="bbc-mirror">世卫组织：茲卡病毒继续在南北美洲蔓延</a>
 </h2>

@@ -231,7 +231,7 @@ Hans-Jürgen Grasemann先生是前西德高级检察官，也是专门记录东�
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HjOu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">走进中国遭惨洗的股票小散户</a>
 </h2>
@@ -614,7 +614,7 @@ Hans-Jürgen Grasemann先生是前西德高级检察官，也是专门记录东�
 <strong><em>[摘编自其它媒体，不代表德国之声观点]</em></strong></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hikn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东京奥运筹办工作问题丛生</a>
 </h2>
