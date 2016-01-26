@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160126_coc_tw_mainlander" target="bbc-mirror">大家谈中国： 一个外省死灵魂的自诉</a>
+</h2>
+<p>现在台湾，外省人普遍失去了认同、尊严和人格。他怕共产党，怕民进党，怕学运，怕美国人。没有权力的他们感觉被鄙视、被忽视、被遗弃。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_malayasia_corruption_cleared" target="bbc-mirror">马来西亚总检察长撤销对总理受贿指控</a>
+</h2>
+<p>由马来西亚总理任命的总检察长，上任不久便宣布撤销了对总理纳吉布的受贿指控。 纳吉布此前被控将6.81亿美元“公款”转入自己的私人账户。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160126_fooc_russia_syria" target="bbc-mirror">记者来鸿：俄国要在叙利亚打持久战？</a>
 </h2>
 <p>普京保证速战速决，叙利亚绝不会是阿富汗。记者随俄军报道发现，四个月了，天上在轰炸，地下在屯兵，看不到战事结束迹象。</p>
@@ -51,13 +63,13 @@
 </h2>
 <p>美国苹果公司在2015年业务表现出色，但面对着经济走下坡的中国，苹果与它的iPhone在2016年该如何自处？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160126_ana_apple_iphone" target="bbc-mirror">观察：中国市场若殆　苹果iPhone可安？</a>
 </h2>
 <p>美国苹果公司在2015年业务表现出色，但面对着经济走下坡的中国，苹果与它的iPhone在2016年该如何自处？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_world_dahlin_released" target="bbc-mirror">中国释放瑞典人权活动人士彼得达林</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160125_taiwan_cg_vnboat" target="bbc-mirror">台湾海巡署：越南渔船入侵领海后才驱离</a>
 </h2>
 <p>负责守卫太平岛的台湾海巡署反驳越南官方称该署以水炮“攻击”越南渔船的说法，并说是越南渔船入侵在先。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_zika_virus" target="bbc-mirror">世卫组织：茲卡病毒继续在南北美洲蔓延</a>
-</h2>
-<p>世界卫生组织警告说，茲卡病毒将继续在南北美洲所有地区蔓延。病毒感染可导致新生婴儿大脑发育不全，到目前还没有预防这种感染的疫苗。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160125_taiwan_snow_death" target="bbc-mirror">台湾“帝王级”寒流持续发威85人丧生</a>
-</h2>
-<p>“帝王级”寒流持续发威，亚热带的台湾许多地方飘起白雪，已经造成至少85人死亡，人数未来恐怕还会上升。由于气温过低，养殖渔业遭受重大损失。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
