@@ -27,7 +27,7 @@
 </h2>
 <p>意大利政府为迎接到访的伊朗总统鲁哈尼，在鲁哈尼参加活动的卡比托利欧博物馆遮盖起了一些古代裸体塑像，引起嘲笑和批评。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_china_sweden_dalin" target="bbc-mirror">遭中国驱逐的人权活动人士达林返回瑞典</a>
 </h2>
