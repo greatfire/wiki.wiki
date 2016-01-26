@@ -21,7 +21,7 @@
 </h2>
 <p>根据美国物业顾问机构Demographia最新的调查，香港的楼价是全球87个大城市最高的，是平均家庭入息的19倍。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_china_swedish_ngo_worker" target="bbc-mirror">中国释放瑞典人权活动人士彼得·达林</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>福特宣布在2016年底之前全面撤出日本和印尼，因为去年在两国仅售出1.1万辆，“没有合理赢利的途径”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_world_who_childhood_obesity" target="bbc-mirror">世卫组织呼吁各国对含糖饮料额外征税</a>
 </h2>
