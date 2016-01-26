@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160126_fooc_russia_syria" target="bbc-mirror">记者来鸿：俄国要在叙利亚打持久战？</a>
+</h2>
+<p>普京保证速战速决，叙利亚绝不会是阿富汗。记者随俄军报道发现，四个月了，天上在轰炸，地下在屯兵，看不到战事结束迹象。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160126_china_stock" target="bbc-mirror">逆回购无阻中国股市急跌　沪市再创新低</a>
 </h2>
 <p>上海与深圳股市在中国人民银行进行4400亿元人民币逆回购操作下仍暴跌收场，沪深股市跌幅超过6%。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160125_taiwan_snow_death" target="bbc-mirror">台湾“帝王级”寒流持续发威85人丧生</a>
 </h2>
 <p>“帝王级”寒流持续发威，亚热带的台湾许多地方飘起白雪，已经造成至少85人死亡，人数未来恐怕还会上升。由于气温过低，养殖渔业遭受重大损失。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160125_china_hk_bookseller" target="bbc-mirror">铜锣湾书店案：广东高官称“没什么好解释”</a>
-</h2>
-<p>中国广东省省长朱小丹首次回应李波事件表示，“相信会有实事求是的公正评价，强调个别个案不影响粤港关系”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
