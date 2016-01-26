@@ -27,7 +27,7 @@
 </h2>
 <p>茲卡病毒感染引起低烧、结膜炎和头痛等症状。目前已经在加勒比、南美洲和北美洲发现了这种病毒传染。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_tw-director_linboxun" target="bbc-mirror">台湾导演林伯勋珠海遇袭遭痛打重伤昏迷</a>
 </h2>
