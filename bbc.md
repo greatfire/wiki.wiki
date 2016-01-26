@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_philippines_japan_emperor" target="bbc-mirror">日本天皇皇后破例访问菲律宾慰灵</a>
+</h2>
+<p>日本天皇明仁和皇后美智子周二（1月26日）启程、国事访问菲律宾5天。这次访问不仅是登基28年来首次，更是历代日本天皇中，首位访问菲律宾的日本天皇、皇后。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_hongkong_property_price" target="bbc-mirror">香港楼价连续六年被评为最难负担城市</a>
 </h2>
 <p>根据美国物业顾问机构Demographia最新的调查，香港的楼价是全球87个大城市最高的，是平均家庭入息的19倍。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>欧洲刑警组织负责人称，所谓的“伊斯兰国”已经训练出新的“别动队”风格的武装人员计划袭击欧洲。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160125_ford_japan_indonesia" target="bbc-mirror">福特汽车公司全面撤出日本及印尼市场</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160125_coc_fb_internet_firewall" target="bbc-mirror">大家谈中国：“出征FB”事件凸显中国防火墙危害</a>
 </h2>
 <p>台海两岸民众如果使用同一个社交网络，要胜过无数次由官方组织的文化交流或青年交流活动。 北京建立的防火墙增添了中国与世界的隔离感。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160125_fooc_davos_economic_forum" target="bbc-mirror">记者来鸿：达沃斯—吃着佳肴谈饥饿？</a>
-</h2>
-<p>略有讽刺意味？杯光斛影中，大人物们享用着高大上的美食佳肴探讨实现零饥饿。不过知情人说，这很有必要，红花总要绿叶衬。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
