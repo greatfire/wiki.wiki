@@ -24,7 +24,7 @@
 就在十年前，全球高铁列车的产能，将近3/4都集中在欧洲。剩余的大约1/4则来自日本以及韩国。而到了2014年，市场格局发生了重大变化。全球年产量上升到了1100列，其中绝大部分产能都集中在中国。</p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HkDh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：关于硬着陆的讨论与天价外援</a>
 </h2>
@@ -115,7 +115,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hk84?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国网民数量：6.88亿</a>
 </h2>
@@ -567,7 +567,7 @@ Demographia物业顾问公司的调查涵盖了澳大利亚、加拿大、香港
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hjnt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">央视“认罪”瑞典人权人士被驱逐</a>
 </h2>
@@ -600,7 +600,7 @@ Demographia物业顾问公司的调查涵盖了澳大利亚、加拿大、香港
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hjnt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞典人权人士达林获释</a>
 </h2>
