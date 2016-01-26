@@ -75,7 +75,7 @@
 </h2>
 <p>在媒体政客争相声讨谷歌、脸书等跨国企业避税“可耻”时，伦敦市长却挺身而出鸣不平。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160126_coc_tw_mainlander" target="bbc-mirror">大家谈中国： 一个外省死灵魂的自诉</a>
 </h2>
