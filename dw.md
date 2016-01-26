@@ -17,6 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HkOP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉莎携手中国大疆试水无人机市场</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据路透社报道，汉莎航空公司计划通过与来自中国的无人机制造商合作，在这一迅速发展的市场占据一席之地。大疆创新科技有限公司是全球最大的无人机生产企业，据汉莎公司周二透露，两家企业已经建立了合作伙伴关系，未来将共同开发大宗客户无人机业务。大疆将负责提供无人机，由汉莎旗下航空服务公司（Aerial Services）对其进行适合商业化用途的改装。而之后的业务运营也由汉莎来负责。第一批进入应用的无人机是对风能发电设备的运行状况进行监测观察。"对于我们来说，这是一项测试，来观察是否有客户感兴趣"，汉莎公司一名发言人说。</p>
+<p>
+其它可能的无人机应用领域还包括对输油气管道进行检测，或者是在建筑工地进行测量工作。到今年年底，汉莎公司会最终决定是否要真正涉足无人机市场。由于传统的核心业务航班运营目前承受着压力，汉莎正在寻找新的赢利来源。该集团总裁施波尔（Carsten Spohr）表示，由于汉莎拥有自己的飞行学校，所以培训无人机驾驶员也成为其"命中注定"要面临的任务。不过这方面的具体计划还尚未制定。无人机的应用不仅会开辟很多新的商业领域，而且航空公司也可以降低自己的运营成本。比如易捷航空（Easyjet）就使用遥控无人机来对航空客机进行监控视察。</p>
+<p>
+专家表示，无人机领域将进入飞速增长阶段。大疆创新科技公司2014年的全年无人机销售额为64亿欧元，预计在大约十年后将增长一倍，其中10%来自民用无人机。</p>
+<p>
+大疆创新自2006年创建以来每年的营业额都同比增加5倍。该公司先在德国法兰克福设有一处分公司，去年又在法兰克福机场开设了第一家商店。据大疆自己的数据，该企业占有全球无人机市场70%的份额。大疆蓬勃的发展气势吸引了一些投资企业，其中包括全球顶级风险投资公司 Accel Partners，该公司曾是首批投资脸书的投资商。目前，大疆创新共有4000名雇员，公司市值大约在80亿欧元。</p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HkMN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞典维权人士达林返回家乡</a>
 </h2>
 <p>
@@ -760,66 +775,6 @@ Demographia物业顾问公司的调查涵盖了澳大利亚、加拿大、香港
 <p>
 <p>
 （德国之声中文网）欧洲刑警组织负责人温赖特（Rob Wainwright）周一在阿姆斯特丹表示，"伊斯兰国"已经发展了"新的作战可能性"，将在全球范围内实施"大规模恐怖袭击。"欧洲刑警组织的一份相关报告得的出结论是，圣战分子"尤其将欧洲"作为其袭击的目标。</p>
-<p>
-<b>法国是恐怖袭击的主要目标</b></p>
-<p>
-
-<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E5%88%91%E8%AD%A6%E7%BB%84%E7%BB%87%E8%AD%A6%E5%91%8A%E6%81%90%E6%80%96%E5%88%86%E5%AD%90%E6%B7%B7%E5%85%A5%E9%9A%BE%E6%B0%91%E9%98%9F%E4%BC%8D/a-15001164">欧洲刑警组织</a>
-的报告称，"伊斯兰国"有足够的理由亲自出面、幕后策划恐怖分子或者其他宗教团体"在欧洲任何一地再次实施恐怖袭击。"袭击的目标是造成平民百姓的大规模伤亡，受到最大威胁的预计仍然是法国。去年11月13日同一时间在法国首都巴黎多个地点发生的系列爆炸袭击案，总共导致130人死亡。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19003233/18969438" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18969438_401,00.jpg" alt="Frankreich Gedenken an Anschläge im jüdischen Supermarkt Hyper Cacher" title="法国人悼念恐怖袭击遇难者"></a>
-<p>法国人悼念恐怖袭击遇难者</p>
-</div> <p>
-欧洲刑警组织负责人温赖特在欧盟内政部长在新建的欧盟刑警反恐中心投入使用之际发表了该份报告。他表示，成立反恐中心是打击
-<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E5%88%91%E8%AD%A6%E7%BB%84%E7%BB%87%E8%AD%A6%E5%91%8A%E6%81%90%E6%80%96%E5%88%86%E5%AD%90%E6%B7%B7%E5%85%A5%E9%9A%BE%E6%B0%91%E9%98%9F%E4%BC%8D/a-15001164">国际恐怖主义</a>
-新的攻击方式的一个重要步骤。当下暂时有40至50名专家在该中心工作，其主要任务是进一步改进各成员国之间的信息交流。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hjbl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲刑警组织：恐袭目标对准欧洲</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）欧洲刑警组织负责人温赖特（Rob Wainwright）周一在阿姆斯特丹表示，"伊斯兰国"已经发展了"新的作战可能性"，将在全球范围内实施"大规模恐怖袭击。"欧洲刑警组织的一份相关报告得的出结论是，圣战分子"尤其将欧洲"作为其袭击的目标。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E5%88%91%E8%AD%A6%E7%BB%84%E7%BB%87%E5%B0%86%E8%8E%B7%E6%9B%B4%E5%A4%9A%E6%9D%83%E9%99%90/a-4751969" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧洲刑警组织将获更多权限</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>设在海牙的欧洲刑警组织已建立多年。这是一个警察机构，首要任务是打击跨境有组织犯罪和恐怖主义活动。该机构的工作主要是通过数据交换和数据分析完成。现在该机构的权限将得到拓展。10月1日在欧盟轮值主席国瑞典的主持下，欧洲内政部长在海牙会面，讨论欧洲刑警组织在未来的定位。
-(05.10.2009)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E5%88%91%E8%AD%A6%E7%BB%84%E7%BB%87%E8%AD%A6%E5%91%8A%E6%81%90%E6%80%96%E5%88%86%E5%AD%90%E6%B7%B7%E5%85%A5%E9%9A%BE%E6%B0%91%E9%98%9F%E4%BC%8D/a-15001164" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧洲刑警组织警告恐怖分子混入难民队伍</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p> (19.04.2011)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<strong>德国正面临15年来最大的危险</strong><br><br>
-德国著名研究恐怖主义的专家、在英国国王学院供职的诺伊曼（Peter Neumann）指出，德国发生恐怖袭击的危险程度是15年来的最高。他对德国之声表示，必须加强国内以及各国间安全部门的合作，进行有效的情报交流。此外防患于未然，加强对年轻穆斯林的教育工作，避免他们受到恐怖组织的迷惑而投入他们的怀抱。<br><br>
-诺伊曼说，2015年年初以来，人们就知道所谓的“伊斯兰国”在招兵买马，目标尤其对准来自欧洲的青年。这些人经过培训后返回欧洲，在那里“实施恐怖袭击”。去年11月巴黎发生的血腥屠杀就是按照这一模式操作。“我们还会在欧洲其他城市看到类似的恐袭。”而恐怖袭击的地点在诺伊曼看来会是一些颇具敏感度的目标比如大型比赛场地或者地铁站等。<br><br>
-这位科学工作者还说，法国和英国所面临的恐袭危险更要高于德国，但在德国，危险程度则高于过去15年。</p>
 <p>
 <b>法国是恐怖袭击的主要目标</b></p>
 <p>
