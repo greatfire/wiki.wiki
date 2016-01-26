@@ -63,7 +63,7 @@
 </h2>
 <p>言论自由与诽谤官司，有时相伴而至，如影随形，反应了自由与法制的关系，即任何自由都是在法律制约下的相对自由。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160126_business_google_tax_johnson" target="bbc-mirror">“避税”争议加剧：伦敦市长为谷歌站台</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>日本天皇明仁和皇后美智子周二（1月26日）启程、国事访问菲律宾5天。这次访问不仅是登基28年来首次，更是历代日本天皇中，首位访问菲律宾的日本天皇、皇后。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_hongkong_property_price" target="bbc-mirror">香港楼价连续六年被评为最难负担城市</a>
 </h2>
