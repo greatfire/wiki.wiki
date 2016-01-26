@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_china_wangbaoan" target="bbc-mirror">中国国家统计局长王保安“涉嫌严重违纪”被查</a>
+</h2>
+<p>中国官方网站公布的消息说，中国国家统计局长王保安“涉嫌严重违纪”，正在接受调查。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160126_press_review" target="bbc-mirror">英媒：中国游客不雅举止令日本人“发疯”</a>
 </h2>
 <p>英国媒体报道说，随着中国游客到日本旅游和购物人数的增多，也出现了许多由于中国游客行为和举止不雅令日本人无奈和苦恼的事情。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_world_europol_attacks" target="bbc-mirror">新版“伊斯兰国”组织计划袭击欧洲</a>
 </h2>
 <p>欧洲刑警组织负责人称，所谓的“伊斯兰国”已经训练出新的“别动队”风格的武装人员计划袭击欧洲。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160125_ford_japan_indonesia" target="bbc-mirror">福特汽车公司全面撤出日本及印尼市场</a>
-</h2>
-<p>福特宣布在2016年底之前全面撤出日本和印尼，因为去年在两国仅售出1.1万辆，“没有合理赢利的途径”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
