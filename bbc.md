@@ -57,7 +57,7 @@
 </h2>
 <p>日本明仁天皇夫妇周二赴菲律宾访问，明仁夫妇前往当地的纪念碑悼念二战死者亡灵却是此行所关注的重点。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160125_video_indonesian_robotic_arm" target="bbc-mirror">视频： 印尼村民左臂瘫痪 自制“机器手”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>印度官员说，印度将在越南南部建立一个卫星跟踪和成像中心，越南可以从覆盖中国和南海的印度的卫星获取图像。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_vietnam_party_leaders" target="bbc-mirror">越共开会选领导人 总理阮晋勇退出竞争</a>
 </h2>
