@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160126/t26panorama/" target="nyt-mirror">兴建吴哥博物馆，柬埔寨请朝鲜帮忙</a>
+</h2>
+<p>去年底开馆的吴哥博物馆全景展示柬埔寨的历史文化。这座博物馆是由朝鲜艺术家担纲设计的。朝鲜的万寿台工作室不仅是唯一钦定为领袖塑像的艺术机构，也承接海外项目。                Luc Forsyth for The New York Times                人们在参观吴哥全景博物馆新展出的360度全景展品。                                    Luc Forsyth for The New York Times                    全景画描述的是12世纪的吴哥历史。图为全景画的一处细节。              ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160126/c26db-emerging/" target="nyt-mirror">新兴市场疲软引发基金投资者大逃亡</a>
 </h2>
 <p>大型资产管理公司曾在过去十多年鼓励投资者向中国、巴西、南非等新兴市场疯狂注资。但现在，中国货币汇率动荡，全球经济放缓，投资者集体转身，让这些公司措手不及。                Jodi Hilton for The New York Times                奥本海默基金公司发展中市场基金主管贾斯廷·莱韦伦茨2014年在土耳其。                中国货币汇率动荡，再加上对全球经济放缓的多种担忧，导致投资者成群结队地放弃新兴市场，使大型资产管理公司陷入不安，因为他们在不断追求更高投资回报的过程中，一直在推动对此类市场的投资。过去十多年，富兰克林-邓普顿(F...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160125/c25turtle/" target="nyt-mirror">越南“神鳖”死亡被视为不祥之兆</a>
 </h2>
 <p>一只在神话中象征长寿的斑鳖在河内死亡，时值越南共产党换届，被认为对“党国”不利。这只斑鳖还是古代越南人抗击中国侵略的象征。而今，中越又因领海纠纷发生摩擦。                Justin Mott for The New York Times                河内玉山寺里有一尊龟祖的雕像。                                    European Pressphoto Agency                    2011年，龟祖在河内的还剑湖。据信它是自然死亡，其具体年龄未知。                           ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160125/c25italy/" target="nyt-mirror">同性恋能否结婚，意大利人争论不休</a>
-</h2>
-<p>意大利是唯一还不承认同性伴侣法律地位的欧洲国家。天主教过去一直是该国反对同性婚姻的重要力量。与同性婚姻相关的代孕和领养问题，也是争议焦点。                Alberto Pizzoli/Agence France-Presse — Getty Images                上周六，一些同性婚姻的支持者在罗马中部的万神殿附近拿着钟表亲吻，目的是“唤醒意大利”。                                    Matteo Bazzi/European Pressphoto Agency                    在米兰，有大批公众参...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
