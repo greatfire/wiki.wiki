@@ -21,7 +21,7 @@
 </h2>
 <p>被控危害中国国家安全的瑞士公民彼得·达林已获释，并被驱逐出境。瑞典外交部证实达林已离开中国。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_world_dahlin_released" target="bbc-mirror">中国释放瑞典人权活动人士彼得达林</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>塞尔维亚法庭判决前南斯拉夫领导人铁托的家属无权继承他的个人遗产，家属将提出上诉。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_world_putin_corrupt" target="bbc-mirror">美国财政部称俄罗斯总统普京“腐败”</a>
 </h2>
