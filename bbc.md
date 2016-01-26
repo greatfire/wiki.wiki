@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160126_press_review" target="bbc-mirror">英媒：中国游客不雅举止令日本人“发疯”</a>
+</h2>
+<p>英国媒体报道说，随着中国游客到日本旅游和购物人数的增多，也出现了许多由于中国游客行为和举止不雅令日本人无奈和苦恼的事情。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160126_vd_asia_frozen" target="bbc-mirror">航空视频：亚洲东部万里冰封</a>
 </h2>
 <p>航空摄影显示冷锋横扫东亚国家，许多河流湖泊被冰冻。严寒已经导致数十人死亡，6万多名游客在韩国被困。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_world_who_childhood_obesity" target="bbc-mirror">世卫组织呼吁各国对含糖饮料额外征税</a>
 </h2>
 <p>世界卫生组织称，各国政府应该限制不健康食品的市场营销，并应考虑对含糖饮料额外征税，以减少儿童肥胖问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_japan_emperor_philippines" target="bbc-mirror">日本天皇夫妇访菲悼念二战亡魂成焦点</a>
-</h2>
-<p>日本明仁天皇夫妇周二赴菲律宾访问，明仁夫妇前往当地的纪念碑悼念二战死者亡灵却是此行所关注的重点。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
