@@ -122,7 +122,7 @@
 </h2>
 <p>中国正在改变置身事外的外交态度，转而寻求积极介入阿富汗和平进程，促成阿政府与塔利班和谈。分析人士认为，这符合中国的安全战略需要与经济利益。                Omar Sobhani/Reuters                阿富汗外长萨拉胡丁·拉巴尼（中）上周在喀布尔。周一，拉巴尼开始访问中国。                                    Shah Marai/Agence France-Presse — Getty Images                    上周，中国的阿富汗事务特使邓锡军在阿富汗喀布尔总统府参加会议，旨在恢复与塔利班的和...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160125/c25db-davoschina/" target="nyt-mirror">金融大鳄唱衰中国，悲观预期弥漫达沃斯</a>
 </h2>
