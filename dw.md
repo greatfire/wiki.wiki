@@ -171,7 +171,7 @@
 就在十年前，全球高铁列车的产能，将近3/4都集中在欧洲。剩余的大约1/4则来自日本以及韩国。而到了2014年，市场格局发生了重大变化。全球年产量上升到了1100列，其中绝大部分产能都集中在中国。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HkDh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：关于硬着陆的讨论与天价外援</a>
 </h2>
@@ -660,7 +660,7 @@ Demographia物业顾问公司的调查涵盖了澳大利亚、加拿大、香港
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hjrn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“央妈”大笔注资 保障春节资金市场</a>
 </h2>
