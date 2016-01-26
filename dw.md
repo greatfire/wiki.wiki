@@ -17,6 +17,37 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hjnt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国连夜释放驱逐瑞典人权人士</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）瑞典大使馆发言人周二（1月26日）证实该国人权活动人士彼得·达林（Peter Dahlin）已离开中国，但是无法提供更多细节。<br><br>
+据法新社援引斯德哥尔摩政府报道，今年1月初在中国被捕的瑞典人权活动人士已经重获自由。瑞典外长瓦尔斯特伦（Margot Wallström）周一表示，她对达林（Peter Dahlin）的获释表示欢迎。这是瑞典外交部和中国方面代表进行"紧密联系沟通的结果"。<br><br>
+年初，原计划从北京飞往泰国的达林就在前往机场的路上失踪，其工作的组织"中国维权紧急援助组"（Chinese Urgent Action Working Group）为中国维权律师提供支持。<br><br>
+该组织的发言人卡斯特（Michael Caster）在一份声明中表示，达林于周一被中国当局驱逐出境前往瑞典，其大约在同一时间被捕的中国籍女友潘金玲（Pan Jinling，音译）也已获释，但是依旧在中国。<br><br>
+卡斯特向英国《卫报》表示，他对达林的释放表示高兴，但是，卡斯特指出，“他的获释不能掩盖彼得寻求支持的许多中国人权活动人士依旧在押，他们只不过从事了推广和保护中国人权的工作。”</p>
+<p>
+<strong>另一名瑞典公民依旧在押</strong></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19003985/18989833" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18989833_404,00.jpg" alt="China Staatsfernsehen - Gui Minhai " title="桂民海近日突然现身央视“忏悔”"></a>
+<p>桂民海近日突然现身央视“忏悔”</p>
+</div>
+<p>瑞典外长表示，她对另一名瑞典公民桂民海的命运仍感担忧。桂民海是香港铜锣湾书店的股东之一，去年末在泰国失踪。</p>
+<p>
+一周前，桂民海突然现身央视，为其11年前的一次酒后驾车造成的死亡交通事故"认罪"，他说，他现在回到大陆，是为"承担法律责任"。</p>
+<p>
+瑞典外长说，斯德哥尔摩正在努力弄清有关桂民海事件的真相以及争取能够同他见面。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hjnt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞典人权人士达林获释</a>
 </h2>
 <p>
@@ -904,108 +935,6 @@ Hans-Jürgen Grasemann先生是前西德高级检察官，也是专门记录东�
 </p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hiyj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016经济走向? 达沃斯忧喜参半</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）每年的达沃斯都会为全球未来的经济走势算一卦。但算卦的问题就是，你得预测未来。如今在第46届世界经济论坛上，你也能经常听到这样的预测--人们会把2016年所有不愿意看到的事情都罗列一遍。比如说：中国经济下滑的速度变得更快；油价崩溃；恐怖袭击；武装冲突升级以及难民危机愈演愈烈；英国退出欧盟；各国央行货币政策之争导致汇率混乱。</p>
-<p>
-《华尔街日报》达沃斯世界经济论坛特别版一篇文章的标题是"欢迎进入嘈杂混乱的危机经济"。确实，有不少人都加入了悲观主义者的合唱团。企业咨询公司普华永道指出，2015年年底，全球各大集团公司领导人的信心与2014年相比有所下降。国际劳工组织（ILO）预计全球失业率将有所上升。国际发展及救援组织"乐施会"（Oxfam）发布的报告更是成为媒体头条。报告称，全球社会不公现象急剧增加：62名超级富豪所拥有的财富相当于占全球人口一半的最贫困人口的总财富。去年这个超级富豪圈的人数还是80人。天主教教宗方济各（Franziskus）更是呼吁：不要忘记穷人们。</p>
-<p>
-<b>"末日预言家"不提末日</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19000813/16015766" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16015766_404,00.jpg" alt="Nouriel Roubini " title="有末日预言家之称的美国经济学者鲁比尼（Nouriel Roubini）"></a>
-<p>有"末日预言家"之称的美国经济学者鲁比尼（Nouriel Roubini）</p>
-</div>
-<p>可偏偏就是在这种情况下，有"末日预言家"之称的美国经济学者鲁比尼（Nouriel Roubini）的温和表态就更让人感到惊讶。好歹他也是准确预言了2008年金融危机的人，所以得到了"末日博士"的头衔。他在接受美国"商业内幕"（Business Insider）网站采访时表示，2016年不会是新版的2008。"我不认为会有全球经济萧条或金融危机发生。"他虽然可以理解人们对当前全球经济发展现状的担心，但他认为这种担心的根源主要和几个因素有关。最重要的就是对中国经济放缓可能导致中国股市和人民币崩盘的恐惧感。鲁比尼认为，不用担心中国的经济会"硬着陆"。中国将有能力完成从出口型经济向内需消费型经济的转型。</p>
-<p>
-持类似观点的还包括国际货币基金组织总裁拉加德（Christine Lagarde）。她认为，中国可以实现"可控的过渡"。虽然其中风险不容忽视，但确实有乐观的理由。这也说出了美国国务卿克里的心里话。他发表了动情的讲话呼吁人们应该保持信心。克里指出：巴黎气候保护协议以及伊朗核协议的达成都是伟大的成功典范。这给予了人们继续为结束叙利亚战争而不断努力的决心。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19000813/18980774" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18980774_401,00.jpg" alt="Davos Weltwirtschaftsforum 2016" title="本次经济论坛的中心议题是：第四次工业革命"></a>
-<p>本次经济论坛的中心议题是：第四次工业革命</p>
-</div> <p>
-
-
-</p>
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%8B%89%E5%8A%A0%E5%BE%B7%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%E5%87%8F%E9%80%9F%E5%B1%9E%E6%AD%A3%E5%B8%B8%E7%8E%B0%E8%B1%A1/a-19000802" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">拉加德：中国经济增长减速属正常现象</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>IMF总裁拉加德认为中国目前经济增长速度放缓是其改革过程中的“正常现象”，但她也指出这条改革的道路将会困难重重。 (23.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%85%A8%E7%90%83%E7%BB%8F%E6%B5%8E%E5%BC%95%E6%93%8E%E7%9A%84%E7%A1%AC%E7%9D%80%E9%99%86/a-19000610" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：全球经济引擎的“硬着陆”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>面对中国经济，德语媒体中也存在不同观点。从国际比较来看，中国过去25年的经济增长已经是相当稳健；但也不乏有观点认为，所谓的“硬着陆”已经不可避免。 (23.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%A5%E4%B8%9A40%E5%B0%86%E6%88%90%E4%B8%BA%E5%B0%B1%E4%B8%9A%E6%9D%80%E6%89%8B/a-18991118" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">工业4.0将成为就业杀手？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>就业市场正面临一场巨大的变革。机器、设备相互交流、联网，成为智能工厂。人们会因此失业吗？达沃斯经济论坛丝毫不感到乐观。 (23.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E8%BF%98%E6%9C%89%E6%95%91%E5%90%97/a-18997822" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧洲还有救吗？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>正在瑞士达沃斯举行的世界经济论坛上，欧洲各国政要纷纷谈及了难民危机、反恐危机、经济危机等令人头疼的紧迫问题，描绘了欧洲的惨淡前景。 (22.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9D%8E%E6%BA%90%E6%BD%AE%E5%8A%9B%E6%8C%BA%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E-%E8%A1%A8%E6%80%81%E5%B0%86%E7%BB%A7%E7%BB%AD%E5%B9%B2%E9%A2%84%E8%82%A1%E5%B8%82/a-18997132" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">李源潮力挺中国经济 表态将继续干预股市</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在此次达沃斯世界经济年会上，中国经济面临的巨大下行压力是与会者关注的焦点问题之一。代表中国政府出席会议的中国国家副主席李源潮表示，中国政府会继续干预股市，并“有信心、有能力保持经济中高速增长。” (21.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B4%A2%E5%AF%8C%E6%8A%A5%E5%91%8A62%E5%90%8D%E5%AF%8C%E8%B1%AA%E6%8B%A5%E6%9C%89%E5%8D%8A%E4%B8%AA%E4%B8%96%E7%95%8C/a-18986989" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">财富报告：62名富豪拥有半个世界</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>全球62名超级富豪的财富相当于占全球人口一半的最贫困人口的总财富。乐施会发布的报告还指出，全球范围内，"蚁民"们与富豪的财富差距越来越大。 (18.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>最坏的情况</p>
-<p>
-虽然今年44岁的加拿大总理特鲁多(Justin Trudeau)口口声声的说难民是"我们国家的未来"。但几乎所有参加达沃斯会议讨论的欧洲高层领导人所释放的确是另外一种信息：必须抑制并明显减少涌向欧洲的难民潮规模。同时，在达沃斯论坛会议中心弯曲扭折走廊中，一种担忧情绪正油然而生。这就是：民粹主义简化派的强势发展。"特朗普（Donald Trump）会帮'伊斯兰国'解决问题"，这是美国投资名人索罗斯（George Soros）对梦想成为美国总统的特朗普的评价。他说，特朗普的竞选口号会将穆斯林排除在外，正好把他们逼向极端组织。</p>
-<p>
-在本次经济论坛的中心议题--第四次工业革命的问题上，乐观派确实占了上风。虽然有人认为随着数字化和自动化的强势发展以及对机器人技术的利用，工业生产结构将面临大规模转型。但更多的声音是呼吁利用好与其相关的机会。</p>
-<p>
-但如果被那些最大的悲观主义者不幸言中，12个月后，下一次达沃斯论坛召开之际的世界又会是什么样子呢？《金融时报》认为，到那时"特朗普先生就会成为美国总统，英国就会同意退出欧盟，欧洲各国又会重启边境检查。"</p>
-<p>
-<i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
