@@ -45,7 +45,7 @@
 </h2>
 <p>英国媒体报道说，随着中国游客到日本旅游和购物人数的增多，也出现了许多由于中国游客行为和举止不雅令日本人无奈和苦恼的事情。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160126_vd_asia_frozen" target="bbc-mirror">航空视频：亚洲东部万里冰封</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>被控危害中国国家安全的瑞士公民彼得·达林已获释，并被驱逐出境。瑞典外交部证实达林已离开中国。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160126_ana_apple_iphone" target="bbc-mirror">观察：中国市场殆矣　苹果iPhone可安？</a>
 </h2>

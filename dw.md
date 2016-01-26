@@ -48,7 +48,7 @@
 <i>[</i><i>摘编自其它媒体，不代表德国之声观点</i><i>]</i></p>
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HkBG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">越共12大 权力斗争决出胜负</a>
 </h2>
@@ -226,7 +226,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hk6w?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国股市再跌 节前“无心恋战”？</a>
 </h2>
@@ -289,7 +289,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hk35?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟敦促希腊加强边境管控</a>
 </h2>
