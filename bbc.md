@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160126_vd_asia_frozen" target="bbc-mirror">航空视频：亚洲东部万里冰封</a>
+</h2>
+<p>航空摄影显示冷锋横扫东亚国家，许多河流湖泊被冰冻。严寒已经导致数十人死亡，6万多名游客在韩国被困。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_china_business_suicide" target="bbc-mirror">中国长江证券前董事长杨泽柱坠楼身亡</a>
 </h2>
 <p>中国长江证券前董事长杨泽柱坠楼身亡。根据媒体报道，杨泽柱目前因涉嫌违纪，正停职接受当局调查。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_hkreview_hk_book_control" target="bbc-mirror">香港观察：言论自由与诽谤官司</a>
+</h2>
+<p>言论自由与诽谤官司，有时相伴而至，如影随形，反应了自由与法制的关系，即任何自由都是在法律制约下的相对自由。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -51,7 +63,7 @@
 </h2>
 <p>上海与深圳股市在中国人民银行进行4400亿元人民币逆回购操作下仍暴跌收场，沪深股市跌幅超过6%。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_philippines_japan_emperor" target="bbc-mirror">日本天皇皇后破例访问菲律宾慰灵</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_japan_emperor_philippines" target="bbc-mirror">日本天皇夫妇访菲悼念二战亡魂成焦点</a>
 </h2>
 <p>日本明仁天皇夫妇周二赴菲律宾访问，明仁夫妇前往当地的纪念碑悼念二战死者亡灵却是此行所关注的重点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160125_video_indonesian_robotic_arm" target="bbc-mirror">视频： 印尼村民左臂瘫痪 自制“机器手”</a>
-</h2>
-<p>左臂失去知觉的印尼村民生活困顿，求医无方，最后自己动手，做了一个能动的机器手，从此名声鹊起。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_india_vietnam_satellite" target="bbc-mirror">印度在越南建卫星站协助监视中国及南海</a>
-</h2>
-<p>印度官员说，印度将在越南南部建立一个卫星跟踪和成像中心，越南可以从覆盖中国和南海的印度的卫星获取图像。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
