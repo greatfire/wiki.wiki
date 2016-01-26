@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_denmark_refugee_vote" target="bbc-mirror">丹麦议会通过新法律将收缴难民随身财物</a>
+</h2>
+<p>批评人士已经把丹麦的这一新措施同第二次世界大战期间纳粹收缴犹太人财物的行动相提并论，发出了严厉的批评。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_russia_us_putin_corruption" target="bbc-mirror">美国指普京腐败 莫斯科要求美方拿出证据</a>
 </h2>
 <p>美国财政部说，俄罗斯总统普京腐败，克林姆林宫要求美方提供证据。</p>
@@ -99,7 +105,7 @@
 </h2>
 <p>上海与深圳股市在中国人民银行进行4400亿元人民币逆回购操作下仍暴跌收场，沪深股市跌幅超过6%。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_philippines_japan_emperor" target="bbc-mirror">日本天皇皇后破例访问菲律宾慰灵</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160126_ana_apple_iphone" target="bbc-mirror">观察：中国市场若殆　苹果iPhone可安？</a>
 </h2>
 <p>美国苹果公司在2015年业务表现出色，但面对着经济走下坡的中国，苹果与它的iPhone在2016年该如何自处？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_world_dahlin_released" target="bbc-mirror">中国释放瑞典人权活动人士彼得达林</a>
-</h2>
-<p>瑞典外交部周一证实说，本月早些时候被中国拘禁的瑞典公民彼得-达林已被释放。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
