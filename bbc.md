@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_tw-director_linboxun" target="bbc-mirror">台湾导演林伯勋珠海遇袭遭痛打重伤昏迷</a>
+</h2>
+<p>41岁台湾导演林伯勋在珠海地区遭流浪汉袭击，以利器猛力攻击头部、眼睛，目前在广东中山大学附属第五医院抢救，意识不清病危。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_china_wangbaoan" target="bbc-mirror">中国国家统计局长王保安“涉嫌严重违纪”被查</a>
 </h2>
 <p>中国官方网站公布的消息说，中国国家统计局长王保安“涉嫌严重违纪”，正在接受调查。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>根据美国物业顾问机构Demographia最新的调查，香港的楼价是全球87个大城市最高的，是平均家庭入息的19倍。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_china_swedish_ngo_worker" target="bbc-mirror">中国释放瑞典人权活动人士彼得·达林</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_world_putin_corrupt" target="bbc-mirror">美国财政部称俄罗斯总统普京“腐败”</a>
 </h2>
 <p>美国财政部在接受BBC的一个新闻调查采访时称，他们认为俄罗斯总统普京腐败。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_world_europol_attacks" target="bbc-mirror">新版“伊斯兰国”组织计划袭击欧洲</a>
-</h2>
-<p>欧洲刑警组织负责人称，所谓的“伊斯兰国”已经训练出新的“别动队”风格的武装人员计划袭击欧洲。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
