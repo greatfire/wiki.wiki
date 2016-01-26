@@ -33,7 +33,7 @@
 </h2>
 <p>根据美国物业顾问机构Demographia最新的调查，香港的楼价是全球87个大城市最高的，是平均家庭入息的19倍。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_china_swedish_ngo_worker" target="bbc-mirror">中国释放瑞典人权活动人士彼得·达林</a>
 </h2>
