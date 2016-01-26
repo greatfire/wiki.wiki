@@ -33,7 +33,7 @@
 </h2>
 <p>批评人士已经把丹麦的这一新措施同第二次世界大战期间纳粹收缴犹太人财物的行动相提并论，发出了严厉的批评。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_russia_us_putin_corruption" target="bbc-mirror">美国指普京腐败 莫斯科要求美方拿出证据</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>41岁台湾导演林伯勋在珠海地区遭流浪汉袭击，以利器猛力攻击头部、眼睛，目前在广东中山大学附属第五医院抢救，意识不清病危。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_china_wangbaoan" target="bbc-mirror">中国国家统计局长王保安“涉嫌严重违纪”被查</a>
 </h2>
@@ -93,13 +93,13 @@
 </h2>
 <p>现在台湾，外省人普遍失去了认同、尊严和人格。他怕共产党，怕民进党，怕学运，怕美国人。没有权力的他们感觉被鄙视、被忽视、被遗弃。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_denmark_migrant_vote" target="bbc-mirror">丹麦议会即将就没收难民财产法案投票</a>
 </h2>
 <p>丹麦议会即将就一项极具争议的法案投票。法案提议没收避难者拥有的现金和财务，以支付为他们提供生活保障的费用。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_malayasia_corruption_cleared" target="bbc-mirror">马来西亚总检察长撤销对总理受贿指控</a>
 </h2>
