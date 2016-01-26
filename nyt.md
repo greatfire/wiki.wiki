@@ -32,7 +32,7 @@
 </h2>
 <p>手工编织带来的成就感可以减少压力和焦虑，甚至帮助控制体重。学校和监狱运用这项活动培养社会技能，一些机构还利用它辅助癌症的治疗。（中文网欢迎读者试译本文。）                Paul Rogers                                                                        作者简·E·布洛迪编织的一条毯子。                    摘要：手工活动带来的创造感可以帮助减少人们的压力和焦虑，由于双手同时被占据，把甜食放进嘴里的机会也相对变得更少。此外，学校和监狱运用这项活动培养社会技能，一些机构还利用织毛衣...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160126/c26africaecon/" target="nyt-mirror">中国经济放缓打碎“非洲梦”</a>
 </h2>
@@ -110,7 +110,7 @@
 </h2>
 <p>在人生的最后22个月里，卡拉尼蒂医生写出了一本超乎寻常的精彩之作《当呼吸成为空气》。全书毫无多愁善感与夸张之辞。书中探讨的，也不仅仅是关于生与死的问题。                    Norbert von der Groeben                    保罗·卡拉尼蒂医生。                                        Sonny Figueroa/The New York Times                                        2013年5月，保罗·卡拉尼蒂(Paul Kalanithi)医生给最好的朋...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160125/t25antiques/" target="nyt-mirror">殡葬主题藏品：博物馆和拍卖行的新宠</a>
 </h2>
