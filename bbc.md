@@ -63,7 +63,7 @@
 </h2>
 <p>美国财政部在接受BBC的一个新闻调查采访时称，他们认为俄罗斯总统普京腐败。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_world_europol_attacks" target="bbc-mirror">新版“伊斯兰国”组织计划袭击欧洲</a>
 </h2>
