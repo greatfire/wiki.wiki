@@ -39,7 +39,7 @@
 </h2>
 <p>欧洲刑警组织负责人称，所谓的“伊斯兰国”已经训练出新的“别动队”风格的武装人员计划袭击欧洲。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160125_ford_japan_indonesia" target="bbc-mirror">福特汽车公司全面撤出日本及印尼市场</a>
 </h2>
