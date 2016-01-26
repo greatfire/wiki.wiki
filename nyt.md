@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160126/t26porter/" target="nyt-mirror">美国最好的岁月已经过去了吗？</a>
+</h2>
+<p>美国人认为自己生活在一个飞速发展的时代，但西北大学经济学教授罗伯特·J·戈登预测，美国科技创新的脚步将和过去40年来一样迟缓。资本市场的下滑也印证了他的观点。                The Hudson River Museum                玛丽·泰勒·摩尔在《迪克·范·戴克秀》中。尽管互联网与电视游戏尚未发明，20世纪60年代的生活和现在差别并不算多。                回望20世纪60年代中期那些最受欢迎的电视节目，诸如“迪克·范·戴克秀”(The Dick Van Dyke Show)、《家有仙妻》(Bewitched)，甚至《贝弗利山人》(The ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160126/t26panorama/" target="nyt-mirror">兴建吴哥博物馆，柬埔寨请朝鲜帮忙</a>
 </h2>
 <p>去年底开馆的吴哥博物馆全景展示柬埔寨的历史文化。这座博物馆是由朝鲜艺术家担纲设计的。朝鲜的万寿台工作室不仅是唯一钦定为领袖塑像的艺术机构，也承接海外项目。                Luc Forsyth for The New York Times                人们在参观吴哥全景博物馆新展出的360度全景展品。                                    Luc Forsyth for The New York Times                    全景画描述的是12世纪的吴哥历史。图为全景画的一处细节。              ...</p>
@@ -110,7 +116,7 @@
 </h2>
 <p>今年的奥斯卡最佳表演奖再次被白人垄断，奥斯卡因为严重缺乏种族多样性而遭到批评和抵制。美国电影艺术与科学学院计划改革，可能的方案包括扩大提名名额和投票者群体。                Kevin Winter/Getty Images                上周，洛杉矶，在公布第88届奥斯卡奖提名人的仪式上，演员约翰·卡拉辛斯基和学院主席谢丽尔·布恩·艾萨克斯共同宣布获最佳导演提名的人选。                洛杉矶——知情人士周三表示，美国电影艺术与科学学院(The Academy of Motion Picture Arts and Sciences)预计最早将于下周...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160125/tc25app/" target="nyt-mirror">不想开Uber？也可以回家做饭</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160125/c25db-davoschina/" target="nyt-mirror">金融大鳄唱衰中国，悲观预期弥漫达沃斯</a>
 </h2>
 <p>索罗斯预测中国经济硬着陆“几乎不可避免”，并将当前金融危机的根源归因于中国。中国债务和监管问题仍是关注焦点。中国官员和企业家则为经济状况辩护。                Ruben Sprich/Reuters                左起，姜建清、克里斯蒂娜·拉加德、方星海、盖瑞·科恩在达沃斯论坛的一次会议上。                瑞士达沃斯——在这里召开的世界经济论坛上，首席执行官和投资者们都把全球市场的低迷归咎于中国。随着中国的官方增长数字降低到25年来的最低水平，对该国经济下行的恐惧占据了这个高级论坛的中心地位，无论是在公开的辩论会上，还是在小型的闭门会上。金融家乔...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160125/c25turtle/" target="nyt-mirror">越南“神鳖”死亡被视为不祥之兆</a>
-</h2>
-<p>一只在神话中象征长寿的斑鳖在河内死亡，时值越南共产党换届，被认为对“党国”不利。这只斑鳖还是古代越南人抗击中国侵略的象征。而今，中越又因领海纠纷发生摩擦。                Justin Mott for The New York Times                河内玉山寺里有一尊龟祖的雕像。                                    European Pressphoto Agency                    2011年，龟祖在河内的还剑湖。据信它是自然死亡，其具体年龄未知。                           ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
