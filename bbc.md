@@ -51,13 +51,13 @@
 </h2>
 <p>航空摄影显示冷锋横扫东亚国家，许多河流湖泊被冰冻。严寒已经导致数十人死亡，6万多名游客在韩国被困。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_china_business_suicide" target="bbc-mirror">中国长江证券前董事长杨泽柱坠楼身亡</a>
 </h2>
 <p>中国长江证券前董事长杨泽柱坠楼身亡。根据媒体报道，杨泽柱目前因涉嫌违纪，正停职接受当局调查。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_hkreview_hk_book_control" target="bbc-mirror">香港观察：言论自由与诽谤官司</a>
 </h2>
