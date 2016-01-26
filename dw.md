@@ -249,6 +249,39 @@ Demographia物业顾问公司的调查涵盖了澳大利亚、加拿大、香港
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1Hjnt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">央视“认罪”瑞典人权人士被驱逐</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）瑞典大使馆发言人周二（1月26日）证实该国人权活动人士彼得·达林（Peter Dahlin）已离开中国，但是无法提供更多细节。<br><br>
+据法新社援引斯德哥尔摩政府报道，今年1月初在中国被捕的瑞典人权活动人士已经重获自由。瑞典外长瓦尔斯特伦（Margot Wallström）周一表示，她对达林（Peter Dahlin）的获释表示欢迎。这是瑞典外交部和中国方面代表进行"紧密联系沟通的结果"。</p>
+<p>
+然而，周二，中国外交部发言人华春莹被问及释放原因时回答：“首先我要纠正你的说法，不是‘释放’，是驱逐出境。 据向有关部门了解，瑞典籍人员彼得涉嫌资助危害中国国家安全犯罪活动罪。根据《中华人民共和国刑事诉讼法》有关规定，北京市国家安全局于2016年1月4日依法对其采取指定居所监视居住强制措施。经讯问，彼得对涉嫌犯罪经过供认不讳。根据中国相关法律，中方于2016年1月25日将其驱逐出境。 ” 　　<br><br>
+年初，原计划从北京飞往泰国的达林就在前往机场的路上失踪，其工作的组织"中国维权紧急援助组"（Chinese Urgent Action Working Group）为中国维权律师提供支持。<br><br>
+该组织的发言人卡斯特（Michael Caster）在一份声明中表示，达林于周一被中国当局驱逐出境前往瑞典，其大约在同一时间被捕的中国籍女友潘金玲（Pan Jinling，音译）也已获释，但是依旧在中国。<br><br>
+卡斯特向英国《卫报》表示，他对达林的释放表示高兴，但是，卡斯特指出，“他的获释不能掩盖彼得寻求支持的许多中国人权活动人士依旧在押，他们只不过从事了推广和保护中国人权的工作。”</p>
+<p>
+<strong>另一名瑞典公民依旧在押</strong></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19003985/18989833" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18989833_404,00.jpg" alt="China Staatsfernsehen - Gui Minhai " title="桂民海近日突然现身央视“忏悔”"></a>
+<p>桂民海近日突然现身央视“忏悔”</p>
+</div>
+<p>瑞典外长表示，她对另一名瑞典公民桂民海的命运仍感担忧。桂民海是香港铜锣湾书店的股东之一，去年末在泰国失踪。</p>
+<p>
+一周前，桂民海突然现身央视，为其11年前的一次酒后驾车造成的死亡交通事故"认罪"，他说，他现在回到大陆，是为"承担法律责任"。</p>
+<p>
+瑞典外长说，斯德哥尔摩正在努力弄清有关桂民海事件的真相以及争取能够同他见面。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hjnt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞典人权人士达林获释</a>
 </h2>
 <p>
@@ -796,52 +829,6 @@ Hans-Jürgen Grasemann先生是前西德高级检察官，也是专门记录东�
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HjAj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊朗有望购置127架空客</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）伊朗方面将向欧洲空客生产商购置A350、A330、A340以及A380型长途客运飞机。该国运输部副部长法善（Asghar Fachrieh Kaschan）在德黑兰表示，希望下周借卢哈尼总统访问巴黎之际签署相关合同。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BC%8A%E6%9C%97%E8%AE%A1%E5%88%92%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%90%88%E4%BD%9C%E5%BB%BA%E9%80%A0%E6%A0%B8%E7%94%B5%E7%AB%99/a-18989661" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伊朗计划与中国合作建造核电站</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>自从国际原子能机构宣布伊朗全面履行核协议后，作为回报，美欧决定取消对伊朗的相关经济制裁。伊朗表示将开展国际间的合作，尤其是与中国合作发展核电站。
-(19.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E7%BE%8E%E8%A7%A3%E9%99%A4%E5%AF%B9%E4%BC%8A%E6%9C%97%E7%9A%84%E7%BB%8F%E6%B5%8E%E5%88%B6%E8%A3%81/a-18985097" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧美解除对伊朗的经济制裁</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧盟外交和安全政策高级代表莫盖里尼和伊朗外长扎里夫周六晚间在维也纳宣布，与伊朗核问题有关的经济和金融制裁得到解除。美国总统奥巴马也已签署行政命令，根据伊核协议规定取消对伊朗的经济制裁。 (17.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>伊朗需要500架新飞机</b></p>
-<p>
-伊朗宣布，购买8架A380大型长途客机的谈判已接近尾声。交货期定于2019年。伊朗交通部长阿崇蒂（Abbas Achundi）对该国媒体说，除购买空客外，伊朗还对购置100架波音飞机保持兴趣。他的国家总共需要400架长途客机、100架短程飞机。目前伊朗能够飞行的飞机只有大约150架，它们的服务年限都已超过20年。</p>
-<p>
-核争议引发的对伊朗的金融与贸易制裁，让该国的经济一直处于危机状态，依赖进口的航空领域更是这里的"重灾区"。不仅不能购买新的飞机，就连飞机配件也无从得到。伊朗67座机场中，目前只有9座在运营。去年7月达成的协议终于在上周开始生效，根据这一协议对伊朗的制裁大部分得以取消，这一背景下，德黑兰终于可以在国际市场上购买新的飞机。</p>
-<p>
-伊朗交通部长阿崇蒂还表示，同空客的谈判已经进行了10个月之久。制裁结束前，伊朗没有任何办法转帐购买资金。他透露，同空客的竞争对手波音之间还没有开启合同的筹备程序，其主要原因是，美国联邦财政部还没有对此进行授权。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
