@@ -41,29 +41,35 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160126_business_google_tax_johnson" target="bbc-mirror">“避税”争议加剧：伦敦市长为谷歌站台</a>
+</h2>
+<p>在媒体政客争相声讨谷歌、脸书等跨国企业避税“可耻”时，伦敦市长却挺身而出鸣不平。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160126_coc_tw_mainlander" target="bbc-mirror">大家谈中国： 一个外省死灵魂的自诉</a>
 </h2>
 <p>现在台湾，外省人普遍失去了认同、尊严和人格。他怕共产党，怕民进党，怕学运，怕美国人。没有权力的他们感觉被鄙视、被忽视、被遗弃。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_denmark_migrant_vote" target="bbc-mirror">丹麦议会即将就没收难民财产法案投票</a>
 </h2>
 <p>丹麦议会即将就一项极具争议的法案投票。法案提议没收避难者拥有的现金和财务，以支付为他们提供生活保障的费用。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_malayasia_corruption_cleared" target="bbc-mirror">马来西亚总检察长撤销对总理受贿指控</a>
 </h2>
 <p>由马来西亚总理任命的总检察长，上任不久便宣布撤销了对总理纳吉布的受贿指控。 纳吉布此前被控将6.81亿美元“公款”转入自己的私人账户。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160126_fooc_russia_syria" target="bbc-mirror">记者来鸿：俄国要在叙利亚打持久战？</a>
 </h2>
 <p>普京保证速战速决，叙利亚绝不会是阿富汗。记者随俄军报道发现，四个月了，天上在轰炸，地下在屯兵，看不到战事结束迹象。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160126_china_stock" target="bbc-mirror">逆回购无阻中国股市急跌　沪市再创新低</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160125_ford_japan_indonesia" target="bbc-mirror">福特汽车公司全面撤出日本及印尼市场</a>
 </h2>
 <p>福特宣布在2016年底之前全面撤出日本和印尼，因为去年在两国仅售出1.1万辆，“没有合理赢利的途径”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_world_who_childhood_obesity" target="bbc-mirror">世卫组织呼吁各国对含糖饮料额外征税</a>
-</h2>
-<p>世界卫生组织称，各国政府应该限制不健康食品的市场营销，并应考虑对含糖饮料额外征税，以减少儿童肥胖问题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

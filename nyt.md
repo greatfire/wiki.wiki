@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160126/t26well-melatonin/" target="nyt-mirror">褪黑素真能解决睡眠问题吗？</a>
+</h2>
+<p>存在有力证据表明褪黑素可有效地防止或减少时差反应。它不仅帮助人们更快地入睡以及睡得更香，还能减少人日间的疲劳感并提高总体舒适感。但对于失眠等慢性疾病，它有效吗？                Stuart Bradford                                问：有没有充分的证据证明褪黑素可以有效地解决睡眠问题？答：褪黑素的效果已在被视为医学金标准的随机临床试验中得到证实，但它可能对某些特定种类的睡眠问题尤其有效。“相当有力的证据表明褪黑素可有效地帮你调整时差，”美国国立卫生研究院(National Institutes of Health)国家补充与替代医学中心(N...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160126/t26knoedler/" target="nyt-mirror">中国画家卷入纽约画廊造假案</a>
 </h2>
 <p>纽约诺德勒画廊艺术品伪造案本周公开审理。画廊卖出的30多件大师作品，其实均出自一位中国移民之手。画廊究竟是故意参与欺诈，还是毫不知情？专家鉴定又是否真的可靠？                    Fred R. Conrad/The New York Times                    安妮·弗里德曼是诺德勒美术馆的长期主管。                                                            一幅以罗思科《无题，1956》的名义卖出的伪作。                    近些年，没有哪桩丑闻像诺德勒公司(Knoedle...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160125/t25antiques/" target="nyt-mirror">殡葬主题藏品：博物馆和拍卖行的新宠</a>
 </h2>
 <p>殡葬主题藏品正吸引博物馆和拍卖行的注意：展览“国王死了”展示了路易十四尸体的腐烂；玛丽莲·梦露的墓碑以20多万美元拍卖售出。另有一批中国艺术品在纽约进行拍卖。                    Sotheby's                    拍卖藏品中的一幅版画作品。                                        Martyn Gregory                    19世纪50年代末不知名中国艺术家的作品。                    悼念和埋葬死者的痛苦主题正引起博物馆和拍卖公司的注意，虽然这一领域的某些具有吸引力的物品...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160125/c25afghanchina/" target="nyt-mirror">中国考虑积极参与阿富汗和平进程</a>
-</h2>
-<p>中国正在改变置身事外的外交态度，转而寻求积极介入阿富汗和平进程，促成阿政府与塔利班和谈。分析人士认为，这符合中国的安全战略需要与经济利益。                Omar Sobhani/Reuters                阿富汗外长萨拉胡丁·拉巴尼（中）上周在喀布尔。周一，拉巴尼开始访问中国。                                    Shah Marai/Agence France-Presse — Getty Images                    上周，中国的阿富汗事务特使邓锡军在阿富汗喀布尔总统府参加会议，旨在恢复与塔利班的和...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
