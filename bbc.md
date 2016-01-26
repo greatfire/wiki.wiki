@@ -21,7 +21,7 @@
 </h2>
 <p>瑞典外交部周一证实说，本月早些时候被中国拘禁的瑞典公民彼得-达林已被释放。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_tito_possessions" target="bbc-mirror">法庭判决前南斯拉夫领导人铁托遗产归国有</a>
 </h2>
