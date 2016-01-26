@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160126_zika_explainer_correct" target="bbc-mirror">视频：茲卡病毒感染蔓延美洲</a>
+</h2>
+<p>茲卡病毒感染引起低烧、结膜炎和头痛等症状。目前已经在加勒比、南美洲和北美洲发现了这种病毒传染。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_tw-director_linboxun" target="bbc-mirror">台湾导演林伯勋珠海遇袭遭痛打重伤昏迷</a>
 </h2>
 <p>41岁台湾导演林伯勋在珠海地区遭流浪汉袭击，以利器猛力攻击头部、眼睛，目前在广东中山大学附属第五医院抢救，意识不清病危。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>英国媒体报道说，随着中国游客到日本旅游和购物人数的增多，也出现了许多由于中国游客行为和举止不雅令日本人无奈和苦恼的事情。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160126_vd_asia_frozen" target="bbc-mirror">航空视频：亚洲东部万里冰封</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_tito_possessions" target="bbc-mirror">法庭判决前南斯拉夫领导人铁托遗产归国有</a>
 </h2>
 <p>塞尔维亚法庭判决前南斯拉夫领导人铁托的家属无权继承他的个人遗产，家属将提出上诉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_world_putin_corrupt" target="bbc-mirror">美国财政部称俄罗斯总统普京“腐败”</a>
-</h2>
-<p>美国财政部在接受BBC的一个新闻调查采访时称，他们认为俄罗斯总统普京腐败。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
