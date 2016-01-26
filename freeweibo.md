@@ -90,7 +90,7 @@
 </h2>
 <p>SPAM 一号线的出没。<br><img src="http://ww2.sinaimg.cn/large/67780590jw1f0cpqovs6xj20gn0m740g.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3935468884547968" target="freeweibo-mirror">瑞典人彼得.达林在被拘押23天后释放并驱逐出境。这些天令人迷…</a>
 </h2>
