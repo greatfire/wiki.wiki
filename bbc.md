@@ -21,7 +21,7 @@
 </h2>
 <p>批评人士已经把丹麦的这一新措施同第二次世界大战期间纳粹收缴犹太人财物的行动相提并论，发出了严厉的批评。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_russia_us_putin_corruption" target="bbc-mirror">美国指普京腐败 莫斯科要求美方拿出证据</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>41岁台湾导演林伯勋在珠海地区遭流浪汉袭击，以利器猛力攻击头部、眼睛，目前在广东中山大学附属第五医院抢救，意识不清病危。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_china_wangbaoan" target="bbc-mirror">中国国家统计局长王保安“涉嫌严重违纪”被查</a>
 </h2>
