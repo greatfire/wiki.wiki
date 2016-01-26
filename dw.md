@@ -48,7 +48,7 @@
 <i>[</i><i>摘编自其它媒体，不代表德国之声观点</i><i>]</i></p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HkBG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">越共12大 权力斗争决出胜负</a>
 </h2>
@@ -174,7 +174,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hk89?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国国家统计局局长王保安被调查</a>
 </h2>
@@ -249,7 +249,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息</em>！</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hk6Z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐袭阴影笼罩 德国空军严防空域</a>
 </h2>
@@ -343,7 +343,7 @@ rechts
 <em> 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hk1z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日天皇首访菲律宾  慰安妇问题受关注</a>
 </h2>
@@ -403,7 +403,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hjym?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">克里访柬埔寨 赞经济吁人权</a>
 </h2>
