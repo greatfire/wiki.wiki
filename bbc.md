@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_china_business_suicide" target="bbc-mirror">中国长江证券前董事长杨泽柱坠楼身亡</a>
+</h2>
+<p>中国长江证券前董事长杨泽柱坠楼身亡。根据媒体报道，杨泽柱目前因涉嫌违纪，正停职接受当局调查。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160126_coc_tw_mainlander" target="bbc-mirror">大家谈中国： 一个外省死灵魂的自诉</a>
 </h2>
 <p>现在台湾，外省人普遍失去了认同、尊严和人格。他怕共产党，怕民进党，怕学运，怕美国人。没有权力的他们感觉被鄙视、被忽视、被遗弃。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>丹麦议会即将就一项极具争议的法案投票。法案提议没收避难者拥有的现金和财务，以支付为他们提供生活保障的费用。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_malayasia_corruption_cleared" target="bbc-mirror">马来西亚总检察长撤销对总理受贿指控</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_india_vietnam_satellite" target="bbc-mirror">印度在越南建卫星站协助监视中国及南海</a>
 </h2>
 <p>印度官员说，印度将在越南南部建立一个卫星跟踪和成像中心，越南可以从覆盖中国和南海的印度的卫星获取图像。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_vietnam_party_leaders" target="bbc-mirror">越共开会选领导人 总理阮晋勇退出竞争</a>
-</h2>
-<p>越南共产党继续在河内举行党代会，党内几个匿名消息来源证实，改革派总理阮晋勇拒绝接受提名，竞逐新一任越共总书记，获大会表决接纳。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
