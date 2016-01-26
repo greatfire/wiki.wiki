@@ -39,7 +39,7 @@
 </h2>
 <p>塞尔维亚法庭判决前南斯拉夫领导人铁托的家属无权继承他的个人遗产，家属将提出上诉。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_world_putin_corrupt" target="bbc-mirror">美国财政部称俄罗斯总统普京“腐败”</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>福特宣布在2016年底之前全面撤出日本和印尼，因为去年在两国仅售出1.1万辆，“没有合理赢利的途径”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160125_world_who_childhood_obesity" target="bbc-mirror">世卫组织呼吁各国对含糖饮料额外征税</a>
 </h2>
