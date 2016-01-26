@@ -134,7 +134,7 @@
 </h2>
 <p>意大利是唯一还不承认同性伴侣法律地位的欧洲国家。天主教过去一直是该国反对同性婚姻的重要力量。与同性婚姻相关的代孕和领养问题，也是争议焦点。                Alberto Pizzoli/Agence France-Presse — Getty Images                上周六，一些同性婚姻的支持者在罗马中部的万神殿附近拿着钟表亲吻，目的是“唤醒意大利”。                                    Matteo Bazzi/European Pressphoto Agency                    在米兰，有大批公众参...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160125/c25iran/" target="nyt-mirror">西方制裁下，伊朗与中国贸易活跃</a>
 </h2>
