@@ -134,7 +134,7 @@
 </h2>
 <p>习近平宣布中国与伊朗达成新的贸易协议，两国贸易额未来10年计划增至6000亿美元。中国投资曾帮助伊朗打破西方制裁，也为中国找到重要的中东市场。                Ebrahim Noroozi/Associated Press                中国国家主席习近平（左）与伊朗总统哈桑·鲁哈尼上周六在德黑兰。                                    Newsha Tavakolian for The New York Times                    中国富裕商人李盛宽拥有的一座钢铁厂，他将中国的劳动力也带到了这里。     ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160125/cc25prime/" target="nyt-mirror">美国计算机找出目前已知的最大质数（英文）</a>
 </h2>
