@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160126_china_stock" target="bbc-mirror">逆回购无阻中国股市急跌　沪市再创新低</a>
+</h2>
+<p>上海与深圳股市在中国人民银行进行4400亿元人民币逆回购操作下仍暴跌收场，沪深股市跌幅超过6%。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_philippines_japan_emperor" target="bbc-mirror">日本天皇皇后破例访问菲律宾慰灵</a>
 </h2>
 <p>日本天皇明仁和皇后美智子周二（1月26日）启程、国事访问菲律宾5天。这次访问不仅是登基28年来首次，更是历代日本天皇中，首位访问菲律宾的日本天皇、皇后。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160125_china_hk_bookseller" target="bbc-mirror">铜锣湾书店案：广东高官称“没什么好解释”</a>
 </h2>
 <p>中国广东省省长朱小丹首次回应李波事件表示，“相信会有实事求是的公正评价，强调个别个案不影响粤港关系”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160125_uk_press_mon" target="bbc-mirror">英媒：铜锣湾书店事件“奇异转折”</a>
-</h2>
-<p>英国主流媒体关注的焦点是“被失踪”的香港书店东主李波，报道引述他妻子说，在中国境内与丈夫见了面。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
