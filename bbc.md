@@ -51,7 +51,7 @@
 </h2>
 <p>英国媒体报道说，随着中国游客到日本旅游和购物人数的增多，也出现了许多由于中国游客行为和举止不雅令日本人无奈和苦恼的事情。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160126_vd_asia_frozen" target="bbc-mirror">航空视频：亚洲东部万里冰封</a>
 </h2>
