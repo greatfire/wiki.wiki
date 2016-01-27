@@ -438,7 +438,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HkZa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国警方结束俄勒冈州"占领"行动</a>
 </h2>
@@ -460,7 +460,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HkUo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">越共十二大 现任总书记在权斗中胜出</a>
 </h2>
