@@ -17,6 +17,72 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hkmd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">克里访问后，美中制裁朝鲜犹存分歧</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）克里在同王毅会谈后举行的新闻会上表示，中国、美国与联合国安理会成员其他成员国，有责任对朝鲜在1月6日进行的核试验采取行动。但王毅回应称，"新的决议不是为了刺激局势紧张，更不是要把半岛搞乱，而是旨在把半岛核问题重新拉回谈判的轨道。"</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%8B%E9%87%8C%E6%9C%9D%E6%A0%B8%E9%97%AE%E9%A2%98%E5%A8%81%E8%83%81%E5%85%A8%E7%90%83%E5%AE%89%E5%85%A8/a-19006533" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">克里：朝核问题“威胁全球安全”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国国务卿克里周三（1月27日）在同中国外长王毅会面后表示，朝核问题“对全球安全构成威胁”，敦促中国领导人对朝鲜施加更多压力。美方还与中国商定共同起草一份针对朝鲜核计划的联合国决议。 (27.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%8B%E9%87%8C%E8%AE%BF%E6%9F%AC%E5%9F%94%E5%AF%A8-%E8%B5%9E%E7%BB%8F%E6%B5%8E%E5%90%81%E4%BA%BA%E6%9D%83/a-19004660" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">克里访柬埔寨 赞经济吁人权</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>柬埔寨领导人与到访的美国国务卿克里与举行会晤后，并没有显示出有意在南海问题上与美国靠拢的姿态。
+(26.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%9B%9E%E5%BA%94%E6%9C%9D%E9%B2%9C%E6%A0%B8%E8%AF%95%E9%AA%8C-%E6%B4%BE%E6%88%98%E6%9C%BA%E9%A3%9E%E8%B6%8A%E9%9F%A9%E5%9B%BD/a-18969770" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国回应朝鲜核试验 派战机飞越韩国</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国本周日派出可携带核武的战机飞越韩国。路透社援引美军表示，此次行动是针对平壤挑衅行为做出的回应。 (10.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+克里说，"金正恩的行为肆无忌惮并非常危险"。随着朝鲜导弹计划的实施，这个国家将有能力攻击到世界上的每一个角落。美国会以极其认真的态度对待这一威胁。"为了美国人民和美国在全世界的朋友，美国必要采取行动。"</p>
+<p>
+克里强调，美国坚信，中国因其同朝鲜的密切关系有能力帮助解决这个问题。他认为，计划中的决议还有待确定其内容，美中双方应该加紧完成对决议的起草程序。</p>
+<p>
+此外，克里敦促所有国家，尤其是在全球扮演领导角色的大国，有责任面对挑战。中美在阿富汗、伊朗核问题上都达成了广泛共识，发挥了建设性的作用，在朝核问题上，克里呼吁与中国等国建立一条"统一战线"，以遏制朝鲜的核武计划。</p>
+<p>
+虽然克里访华受到包括与习近平会晤在内的高规格接待，新华社当天以标题为"美把朝鲜推向一意孤行"发表语气比王毅更为强硬的文章，认为"在对中方施压要求对朝鲜核项目采取更强硬立场之前，作为美国最高级别的外交官，克里应当首先重新审视一下美国在这一问题上的顽固态度"。文章说，朝鲜半岛局势紧张最终"归结于山姆大叔毫不妥协的敌意，从针对朝鲜声誉不间断的诋毁，对该国的制裁、孤立和激怒，让朝鲜感受到深深的不安，并由此将这个国家推向核问题上的一意孤行。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19007751/19006469" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19006469_404,00.jpg" alt="China US Außenminister John Kerry mit Wang Yi" title="克里会晤王毅"></a>
+<p>克里会晤王毅</p>
+</div> <p>
+<b>美国关注南海活动</b></p>
+<p>
+克里在周三同王毅会面时还表示关注中国在南海的活动。双方就南海事务上的分歧借机表达了各自的观点。中国在南海填海造地的行动引发邻国的不满。在南海领土主权问题上，克里再次重申美国将继续保持中立立场，不会选边站，但他同时表示，现存的争议应在国际法的框架下通过谈判得到解决。去年，海牙国际仲裁法院接受由菲律宾递交的南海主权争议案，但中国迄今为止的态度是拒绝国际法庭的仲裁。</p>
+<p>
+中国外长王毅为中国填海工程进行了辩护，称中国建造的人工岛屿均是民用设施，或者是用于自卫所必要建筑。他说，如果说这些东西被理解成中国在当地搞"军事化"，那么也不是中国先开始的，因为在中国之前，已有国家在岛上修建这些设施。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hkmf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">电动汽车    减少雾霾的战斗机？</a>
 </h2>
 <p>
@@ -48,7 +114,7 @@
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hkl1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">透明国际：光抓坏人治标不治本</a>
 </h2>
@@ -199,7 +265,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HkcF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">当狂欢节遇到难民潮</a>
 </h2>
@@ -771,58 +837,6 @@ rechts
 这名开发人员同时还认为，即便在短期内，'墙'的存在也会对中国本土互联网企业的业务构成不利影响，"比如不久前，国内一个开发团队做了一个基于JS的统计功能插件，在国际性的技术社区Github上一度排名第一，并且被许多国外的项目所使用。这说明中国的互联网产业其实是可以有国际竞争力的。"他进一步指出，由于"墙"造成的隔绝环境，许多从业人员长期以来只考虑国内市场的需求，而忽略了拓展国际竞争力。"所以很多开发团队根本不会想到将自己的产品、代码放到Github这样的国际性社区上进行交流。"</p>
 <p>
 他表示，固然，谷歌、Facebook等国际网络巨头被墙，给了百度、腾讯巨大的发展机会，"但是我们不能就此去拔高'墙'的正面意义。从技术进步角度而言，竞争对手被墙绝不是好事情。此外，'墙'让不少开发人员缺乏国际视野，使得中国缺少具备全球意义的网络企业。"</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hk89?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国国家统计局局长王保安被调查</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）新华社本周二公布消息，中国国家统计局局长、党组书记王保安涉嫌严重违纪，目前正在接受组织调查。有关详情没有透露，但"严重违纪"一词一般都是指嫌疑腐败。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%8F%82%E9%A6%86%E8%80%81%E8%99%8E%E8%8B%8D%E8%9D%87%E7%9B%97%E7%94%A8%E5%85%AC%E6%AC%BE%E8%B6%8563%E4%BA%BF%E5%85%83/a-18999466" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中参馆：“老虎、苍蝇”盗用公款超63亿元</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>一份新研究显示，在习近平反腐运动中被公开揭出来的官员总共挪用、滥用公款超过63亿元。然而，这些恐怕还只是冰山一角。
-(22.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9B%BD%E5%8F%B0%E5%8A%9E%E5%89%AF%E4%B8%BB%E4%BB%BB%E6%B6%89%E4%B8%A5%E9%87%8D%E8%BF%9D%E7%BA%AA%E5%8F%97%E8%B0%83%E6%9F%A5/a-18989191" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国台办副主任涉“严重违纪”受调查</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中纪委周二公布消息，国台办副主任龚清概因涉嫌严重违纪受到组织调查。在中国反腐运动中，罕见有涉台官员牵扯其中。 (19.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E5%B8%82%E5%A7%94%E5%8E%9F%E5%89%AF%E4%B9%A6%E8%AE%B0%E5%90%95%E9%94%A1%E6%96%87%E8%A2%AB%E5%8F%8C%E5%BC%80/a-18958573" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京市委原副书记吕锡文被“双开”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周二（1月5日），中国中纪委网站发布通知，北京市委原副书记吕锡文因严重违纪被"双开"。多家媒体纷纷报道了这一消息。 (05.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-据中国国内媒体报道，宣布王保安被调查的当天下午，他还出现在一场谈论经济形势的记者吹风会上。他在会上的谈话基本与中央的口径保持一致。他说，"中国不会推出强刺激的措施"，不过，中国"财政赤字或上升，因为政府推出措施为企业减税。"去年年底时有报道称，中国2016年的国家财政赤字率会上调至3%，是上世纪60年代以来最高。</p>
-<p>
-一周前，国务院新闻办公室举行新闻发布会，请来王保安介绍2015年国民经济运行情况。有记者在会上表示对中国GDP数据的怀疑时，王保安回应说中国的数据是可靠的："我们的统计数据核算方法是与国际接轨的，机制是有保障的，数据质量也有法律保障。"</p>
-<p>
-王保安与1963南出生，河南鲁山人， 1984年入党。中国国家统计局于1978年恢复以来，多数局长同时兼任党组书记，王保安刚于去年4月调任国家统计局，并延续了这一传统。此前他主要在中国国家财政部任要职。中国国内媒体报道，王保安属于学者型官员，曾在中南财经大学学习工业经济并获得博士学衔。后来在北京大学光华管理学院博士后流动站从事研究，据悉，他曾师从中国著名经济学家厉以宁。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
