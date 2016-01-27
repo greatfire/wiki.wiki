@@ -45,19 +45,19 @@
 </h2>
 <p>美国国务卿克里在北京会晤中国外长王毅，商讨朝鲜核试验的后续问题，以及中国在南海的“错误行为”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_china_us_kerry" target="bbc-mirror">克里：中美须设法解决朝鲜与南海问题</a>
 </h2>
 <p>美国国务卿克里在北京会晤中国外长王毅时说，中美两国必须在朝鲜核问题与南海争端上“寻求途径往前走”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_tennis_anti_corruption_review" target="bbc-mirror">网坛假球指控：管理机构将展开独立审查</a>
 </h2>
 <p>在媒体披露网球比赛长期存在假球现象后，多家网球管理机构联合宣布将独立复核这项运动的反腐败措施。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_south-china_sea_taiwan_ma-ying-jeou" target="bbc-mirror">马英九将在周四前往太平岛宣示对南海主权</a>
 </h2>
