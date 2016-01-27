@@ -17,6 +17,68 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HkvE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">远在阿富汗的中国利益</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)《南德意志报》以"一个新玩家"为题，注意到中国正在努力促成阿富汗各方和谈，并指出中国这样做，并非没有自身利益。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%98%BF%E5%AF%8C%E6%B1%97%E7%A7%B0%E6%AC%A1%E8%BD%AE%E5%92%8C%E5%B9%B3%E5%9B%9B%E6%96%B9%E4%BC%9A%E8%B0%88%E5%8F%96%E5%BE%97%E4%B8%80%E5%AE%9A%E8%BF%9B%E5%B1%95/a-18988084" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">阿富汗称次轮和平四方会谈取得“一定进展”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>阿富汗、巴基斯坦、中国和美国周一再次就重启塔利班和谈举行会晤。四方在会后发表联合声明，呼吁塔利班与阿富汗政府举行和平谈判。 (18.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%87%8D%E5%90%AF%E5%A1%94%E5%88%A9%E7%8F%AD%E5%92%8C%E8%B0%88-%E4%B8%AD%E5%9B%BD%E6%88%96%E6%88%90%E5%85%B3%E9%94%AE%E5%9B%A0%E7%B4%A0/a-18971536" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">重启塔利班和谈 中国或成关键因素</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国、美国、阿富汗和巴基斯坦本周一就重启与塔利班的和谈举行了会晤。有专家认为，在推动和谈方面，中国是理想的斡旋人。 (11.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+"上周日(1月24日)，阿富汗外长拉巴尼(Salahuddin Rabbani)开始对北京进行为期四天的访问，主要讨论中国在和谈中的角色。他周一会晤了中国外长王毅，而在上周，中国的阿富汗事务特使邓锡军前往喀布尔，参加由中国、美国、巴基斯坦以及阿富汗组成的协调小组会谈。"</p>
+<p>
+"中国与阿富汗有一条大约90公里长的边境线。而中国现在积极主动地介入邻国的冲突，则是新鲜事。过去，北京总是坚持不干涉他国内政原则，当一个被动的旁观者。……在阿富汗问题上，中国则认识到，美国全面撤军让阿富汗陷入一片混乱，而这种局面也很容易对中国造成不利影响。"</p>
+<p>
+"北京方面最主要的担心来自与新疆，担心跨国的恐怖主义以及极端伊斯兰主义影响。就在过去几年间，新疆多次发生暴力骚乱以及恐怖事件。分析人士指出，一方面，北京对维族文化以及宗教的压制策略对这些暴力事件负有责任，而中国境外的圣战思潮煽动，也同样是一大因素。" </p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19008284/18942567" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18942567_404,00.jpg" alt="Dim Sum in Bamboo Steamed Bowl"></a>
+
+</div> <p>
+<strong>"只靠中国菜是不够的"</strong></p>
+<p>
+<b>《世界报》</b>则以"外国人快来"为题，注意到了中国当局正有意松动对外国人的签证限制。作者指出，在中国，外国人比例非常低。现在中国这一人口大国又是出于什么原因需要人呢？</p>
+<p>
+"改革开放已经进行了35年，但是统计数据显示，在中国生活的外国人依然凤毛麟角。……在国际比较中，中国只有80万登记居住的外国人。这个13.6亿人口的大国，外国人比例只有0.06%。人口大国印度的外国居民比例是0.4%，将近中国的7倍。而发展中国家的平均值是1.6%，工业国家的平均外国人比例则是10.8%。比如德国：2014年12月31日登记在案的外国居民数量超过81.5万人，将近总人口的10%。"</p>
+<p>
+"现代德国的发展，从外国移民身上获益良多。北京政府现在想要转型成为创新型经济体，因此中国也必须在更好地融合外国人方面好好考虑。"</p>
+<p>
+作者进一步指出，中国目前还不是移民国家，少量的外国人还大多集中在个别几个大城市中。目前在华长期居住的20315名德国人中，大约8500人生活在上海，7000人生活在北京；而在德国生活的中国人，则超过11万名。</p>
+<p>
+文章末尾，作者写道："在上海或者广州生活的外国人，对中国菜非常满意。但仅靠中国菜，恐怕难以如北京当局所愿，吸引更多高素质外国人去中国生活。"</p>
+<p>
+[摘编自其他媒体的内容，不代表德国之声的观点或立场]</p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hknl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“德国已经改变”</a>
 </h2>
 <p>
@@ -151,7 +213,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hkmf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">电动汽车    减少雾霾的战斗机？</a>
 </h2>
@@ -782,64 +844,6 @@ rechts
 然而作者笔锋一转接着反问道："身价上千万的格乌瓦尼奥显然是不用为自己的薪水操心了。但问题是，这名巴西球员在中国究竟能够获得多少关注呢？中国人当中球迷虽大有人在，但是很多本地的俱乐部水平实在太差，大家一般都会选择观看中超联赛，而不是中甲。在去年的阅兵式期间，北京的足球体育场甚至在赛季进行中就被当作了参加阅兵的装甲车的临时停车场，可见足球的地位在中国还有待提升。"</p>
 <p>
 <i>[</i><i>摘编自其它媒体，不代表德国之声观点</i><i>]</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HkBG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">越共12大 权力斗争决出胜负</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周一晚上的结果显示，现任越南总理阮晋勇将不再被列入越共中央委员会候选人名单，他谋取党内最高职位的仕途因此中断。越南中央政治局委员是从180名中央委员会委员中选出的，因而只有进入中央政治局才有获任越共总书记的机会。</p>
-<p>
-<b>不寻常的权斗</b></p>
-<p>
-无论从哪个方面来看，此次越共党代会上的权力争斗的形式都是前所未有的。在过去的70年中，越南共产党至少对外展示一种坚持原则团结一致的形象。无论内部斗争多么激烈，最终都是由越共决定党和政府都必须执行的统一方针。其中包括在党代会和国民大会召开前，由党中央提前决定党和政府最高领导人人选，保障他们顺利当选。在权力垄断的这个一党制国家，这种形式旨在突出党的牢不可破的团结。</p>
-<p>
-但是今年，直到
-<a href="http://dw.com/zh/%E8%B6%8A%E5%85%B1%E5%8F%AC%E5%BC%80%E5%85%9A%E4%BB%A3%E4%BC%9A-%E5%A4%96%E7%95%8C%E5%85%B3%E6%B3%A8%E8%B7%AF%E7%BA%BF%E4%B9%8B%E4%BA%89/a-18995210">越南共产党代表大会</a>
-开幕都没有最后确定国家最具影响力的职位-越共总书记的人选，原因是现任总书记阮富仲同现任总理阮晋勇之间的权力斗争激烈，难分胜负。</p>
-<p>
-<b>保守的马克思主义与务实的资本主义</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19005434/18980353" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18980353_404,00.jpg" alt="Vietnam 70 Jahre Unabhängigkeit" title="越南12届党代会保守势力占上风"></a>
-<p>越南12届党代会保守势力占上风</p>
-</div>
-<p>阮富仲自2011年以来担任越共总书记，被视为是思想保守、坚持原则和立场坚定的马列主义者。在对外政策方面，他倾向于亲近中国。他在讲话中反复强调，最重要的任务是保证党的连续性。</p>
-<p>
-许多观察员认为，已经连任两届的现任总理软晋勇主张走务实的资本主义道路。他在任期内建立了由支持者和受益者组成的庞大关系网。他将在美国大学毕业的子女和关系密切的亲戚都安插在越南重要的政治和经济部门。其中的一个儿子在越南南部的建江省担任省委书记，也是越南最年轻的省委书记。在外交政策上，阮晋勇走的是亲美路线。</p>
-<p>
-<b>长期的对头</b></p>
-<p>
-阮富仲和阮晋勇之间长期以来一直存在意见分歧。阮晋勇大力推广的改革，尤其是他为加入跨大西洋战略伙伴关系自由贸易协定（TPP）而大刀阔斧进行的经济改革，被许多保守人士视为操之过急，或者走的太远。他们担心越南因此脱离社会主义道路，抱怨在阮晋勇的任期贪污腐败严重或者指责他不具备掌控公共债务的能力。</p>
-<p>
-保守派多次试图推翻阮晋勇，但是都以失败告终。他们先是抓住在他任期内国营造船公司Vinashin巨额亏损的把柄。2012年，他成功通过了党内的一种不信任投票。但是这一次，他的庞大的关系网显然无法再保障他免于失败。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19005434/16406354" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16406354_404,00.jpg" alt="Vietnam Wirtschaft Baustelle" title="最近30年来的经济改革给越南带来繁荣"></a>
-<p>最近30年来的经济改革给越南带来繁荣</p>
-</div> 
-<p>
-<b>给越南政策带来的后果</b></p>
-<p>
-现任越共总书记阮富仲是否将连任，现在尚未确定。不过周三（1月27日），他肯定能够确保他在中央委员会的位置。国家主席、总理和国民大会主席等最高领导人的人选现在都还不得而知，但是迹象显示，党内的保守势力占了上风。</p>
-<p>
-然而，这并不意味着越南将与迄今的政治路线彻底决裂。越南将奉行其一贯的政策，不会出现跳跃。1986年举行的第6届越共党代会曾经出现例外。当年的党代会决定实行经济改革，从而带来了越南最近30年来的繁荣。</p>
-<p>
-现在，人们难以期待新政府也能做出类似的大胆决定。新的共产党领导人所奉行的路线，将是坚决抵制安全机构所担心的所谓外国非政府组织煽动的"和平演变"。对博客和媒体，越南新政府可能会采取
-<a href="http://dw.com/zh/%E8%B6%8A%E5%8D%97%E5%A4%9A%E5%90%8D%E5%BC%82%E8%AE%AE%E4%BA%BA%E5%A3%AB%E8%A2%AB%E5%88%A4%E5%88%91/a-16509046">更强硬的打压政策</a>
-。对迫切需要进行的经济改革，他们的态度会更加谨慎，但是绝不会忽略。因为经济发展对党的合法性来说至关重要。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
