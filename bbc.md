@@ -21,7 +21,7 @@
 </h2>
 <p>在河内举行的越共第十二次代表大会上，72岁的阮富仲再次当选为越共总书记，成功获得连任。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_vietnam_partycongress" target="bbc-mirror">越共新领导出炉“亲中”阮富仲留任总书记</a>
 </h2>
