@@ -27,7 +27,7 @@
 </h2>
 <p>根据最新研究，中国去年约有430万人确诊患上癌症，另有280万人因癌症去世。研究人员表示，慢性感染、吸烟及污染都是导致中国癌症个案急速上升的原因。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_hongkong_hku_conflict" target="bbc-mirror">李国章首次主持香港大学校委会会议遇学生通宵围堵</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>苹果在去年12月26日截止的财政季度，也就是开始出售iPhone 6S和6S Plus的第一个完整财政季度里，售出7480万台iPhone，同上年同期的7450万台相比，仅增长了0.4%。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_rouhani_italy_statues" target="bbc-mirror">意大利迎接伊朗总统鲁哈尼遮盖裸体雕塑</a>
 </h2>
@@ -92,6 +92,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_denmark_refugee_vote" target="bbc-mirror">丹麦议会通过新法律将收缴难民随身财物</a>
 </h2>
 <p>批评人士已经把丹麦的这一新措施同第二次世界大战期间纳粹收缴犹太人财物的行动相提并论，发出了严厉的批评。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/01/160127_focusonchina_economy" target="bbc-mirror">透视中国：经济“硬着陆”还是“软着陆”？</a>
+</h2>
+<p>中国股市下跌、经济减速受到国际上高度的关注，中国经济放缓被指为全球经济面临的挑战之一。 中国经济可能硬着陆吗？</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160126_press_review" target="bbc-mirror">英媒：中国游客不雅举止令日本人“发疯”</a>
 </h2>
 <p>英国媒体报道说，随着中国游客到日本旅游和购物人数的增多，也出现了许多由于中国游客行为和举止不雅令日本人无奈和苦恼的事情。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160126_vd_asia_frozen" target="bbc-mirror">航空视频：亚洲东部万里冰封</a>
-</h2>
-<p>航空摄影显示冷锋横扫东亚国家，许多河流湖泊被冰冻。严寒已经导致数十人死亡，6万多名游客在韩国被困。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
