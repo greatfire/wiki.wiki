@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_world_corruption_transparency_ranking" target="bbc-mirror">透明国际：中国清廉指数微升排位83</a>
+</h2>
+<p>透明国际发表2015年清廉指数，中国在168个国家中的排名上升17位，排在第83位，与贝宁、哥伦比亚、利比里亚和斯里兰卡等国并列。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_world_corruption_transparency_ranking" target="bbc-mirror">透明国际：中国清廉指数有轻微上升</a>
 </h2>
 <p>透明国际（Transparency International）发表的2015年清廉指数（CPI）显示，中国在168个国家中的排名上升了17位，但是评估指数的上升并不明显。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160126_zika_explainer_correct" target="bbc-mirror">视频：茲卡病毒感染蔓延美洲</a>
 </h2>
 <p>茲卡病毒感染引起低烧、结膜炎和头痛等症状。目前已经在加勒比、南美洲和北美洲发现了这种病毒传染。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_hk_booksellers" target="bbc-mirror">英国议员敦促查明香港书店人员失踪案</a>
-</h2>
-<p>两位英国议员就铜锣湾书店5名职员可能在大陆被押公开表态，呼吁尽快查明他们的下落。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
