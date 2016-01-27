@@ -17,6 +17,61 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hkwj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人权观察谴责西方国家限制基本权利</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)国际组织“人权观察”（Human Rights Watch）周三在纽约发表年度报告。其中特别批评欧洲忽视人权现象正在增加；由于对恐怖袭击的担心以及难民危机，越来越多的自由权利正受到限制。人权观察理事会主席罗特(Kenneth Roth)在新闻会上点名批评了丹麦的难民政策。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%B9%E9%BA%A6%E7%AB%8B%E6%B3%95%E9%9A%BE%E6%B0%911300%E6%AC%A7%E5%85%83%E4%BB%A5%E4%B8%8A%E8%B4%A2%E7%89%A9%E9%A1%BB%E6%B2%A1%E6%94%B6/a-19006126" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">丹麦立法，难民1300欧元以上财物须没收</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>丹麦议会周二通过了备受争议的法案，今后难民入境时现金和财物超过约合1300欧元一律被没收。该国融合部长称，此举的目的在于伸张公正。 (26.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E5%A4%9A%E5%9B%BD%E6%AC%B2%E5%BB%B6%E9%95%BF%E8%BE%B9%E5%A2%83%E7%AE%A1%E6%8E%A7%E6%9C%9F%E9%99%90/a-19000127" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟多国欲延长边境管控期限</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>有德语媒体报道，由于难民危机，欧盟多国打算延长申根区国家内部的边界管控措施。奥地利甚至威胁暂时取消希腊的申根成员国资格。 (23.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A5%A5%E5%9C%B0%E5%88%A9%E5%88%B6%E5%AE%9A%E9%9A%BE%E6%B0%91%E4%B8%8A%E9%99%90/a-18993589" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥地利制定难民上限</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>奥地利制定了接收难民的上限，决定2016年只接收37500名申请庇护者。截至2019年年中，最多总共接收127500名难民。奥地利执政联盟就此作出了决定。
+(20.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p><br><br>
+在谈到美国时，鉴于目前的总统选战，罗特说，从对伊斯兰的公开敌视，以及对难民的毫无廉耻的诋毁，已逐渐转变成了一种“非宽容政策”。美国共和党总统参选人特朗普公开要求对全体穆斯林关闭边境，罗特警告道，以前，“我们抵制他们”不过是边缘现象，而现在它可能成为主流。<br><br>
+今年人权观察发布的年度报告有650页，对90多个国家的人权状况进行了评估，其中列举法国的例子，称去年11月恐怖袭击巴黎之后，法国即进入非常状态，这一状态下，政府部门扩大权限，可以在没有法官决议的情况下，夜间搜查公民住宅，民众不得集会，危险嫌疑人可以被软禁等等。人权观察认为，以上措施限制了行动、集会以及表达意见的自由，引发人们的忧虑。<br><br>
+该组织呼吁，欧洲在难民潮的背景下，正确的回应不该是加强边界控制，而是更有效地分配难民；为阻止更多难民冒险渡过地中海，应该向停留在黎巴嫩和巴基斯坦的难民发放人道签证。2015年进入欧洲的难民人数大约为100万，罗特指出，如果每个欧盟成员国为化解这一难题参与分摊的话，这个数字大约是欧盟人口的0.2%，<br></p>
+<p>
+<strong>富裕的丹麦，有必要这样做吗？</strong></p>
+<p>
+人权观察尤其谴责了丹麦议会通过了更为严格的难民政策。罗特说，丹麦和瑞士的做法从某种程度上说“令人鄙视”，那些难民已非常贫穷，即便如此，剩下的一点儿个人物品还遭没收。 他问道，一个像丹麦这样富裕的国家有必要这样做吗？<br><br>
+丹麦议会周二顶住国际社会的批评，通过了更为严格的难民法。根据新法，新到难民随身携带的物品以及现金不得超过约合1340欧元，超出这个界限的将被没收，没收的资金用来支付难民的住宿。此外，家庭团聚的门槛也被提升，拘留许可期限给缩短。丹麦政府希望藉此对难民造成威慑效应。<br><br>
+人权观察的年度报告也点名批评了威权国家中国和俄罗斯践踏人权的现象并指出，中国和俄罗斯对公民社会的打压力度堪称数十年来之最。<br><br></p>
+<p>
+<strong><em>使用我们的App，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></strong></p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HkwK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马其顿关闭与希腊边境</a>
 </h2>
 <p>
@@ -681,7 +736,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HkSz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">克里：朝核问题“威胁全球安全”</a>
 </h2>
@@ -719,7 +774,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HkT0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马英九将登太平岛宣示对南海主权</a>
 </h2>
@@ -863,64 +918,6 @@ rechts
 欧盟此前因为这名瑞典人的被捕而向中国施压，并且对两名香港书商被捕或被带走配合调查的事件表示关注。此二人分别持有英国和瑞典护照。他们此前公开表示是自己从香港进入内地的，但是他们的朋友对此表示怀疑。</p>
 <p>
 从去年夏天起，中国加强对律师、律师事务所工作人员以及人权活动人士的打压。一家香港的律师联合会组织称，到目前为止，已经有超过300人被捕、被拘留或者是被审讯。他们当中大多数已经重获自由，但是仍然有超过30人身陷囹圄或者是下落不明。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HkMQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">丹麦立法，难民1300欧元以上财物须没收</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）收信人是丹麦国家融合部部长，信的作者是该国侦探作家莫克（Christian Mørk）。该信写道，"我的曾祖父1860年间从俄国逃到丹麦，没听说，他在丹麦边界上交出了他随身所带的物品。现在想到那些不得不经历这类屈辱的人，我将我祖母留下的戒指寄送给您。"的确，他在信中附上了这只从祖母那里继承的戒指。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E4%B8%A4%E5%B7%9E%E6%94%B6%E7%BC%B4%E9%9A%BE%E6%B0%91%E8%B4%A2%E7%89%A9%E5%85%85%E5%85%AC/a-18998208" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德两州收缴难民财物"充公"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国多家媒体周四报道称，巴伐利亚和巴符州已加入丹麦和瑞士的行列，开始"收缴"新入境难民的"超额"财产及贵重物品。 (22.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E8%BF%98%E6%9C%89%E6%95%91%E5%90%97/a-18997822" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧洲还有救吗？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>正在瑞士达沃斯举行的世界经济论坛上，欧洲各国政要纷纷谈及了难民危机、反恐危机、经济危机等令人头疼的紧迫问题，描绘了欧洲的惨淡前景。 (22.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%86%AC%E5%AD%A3%E8%BE%BE%E6%B2%83%E6%96%AF%E5%BC%80%E5%B9%95-%E9%AB%98%E5%85%8B%E5%91%BC%E5%90%81%E5%9B%A2%E7%BB%93%E5%BA%94%E5%AF%B9%E9%9A%BE%E6%B0%91%E9%97%AE%E9%A2%98/a-18994239" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">冬季达沃斯开幕 高克呼吁团结应对难民问题</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>2016年世界经济年会周三在瑞士达沃斯开幕。德国总统高克在开幕致词时表示，难民危机是欧洲史上最大的挑战。他呼吁欧洲团结，也提及了限制移民的必要性。 (20.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-莫克把信和戒指摄成图片并放到了脸书上。早在去年12月，莫克就对丹麦的一项法律草案发出抗议，根据法案，丹麦警方届时有权搜查难民的行李寻找贵重物品以及现金，个人只能留下约合1300欧元的物品和现金，其余都被警方收留。不过婚戒或者其他信物可作例外处理。周二（2016.01.26），丹麦议院通过了这条法案。</p>
-<p>
-<b>丹麦的基本法律</b></p>
-<p>
-丹麦的这一做法受到国际批评。联合国人权理事会甚至要求丹麦外长延森（Kristian Jensen）前去解释政策变更的原因。联合国难民年署警告道，新法将加重丹麦国内的恐惧以及仇外情绪。大赦国际组织认为丹麦的做法是一种"歧视性措施"，尤其针对被战争蹂躏的难民。一些批评者更是将其比作纳粹系统性没收犹太人的财产。</p>
-<p>
-丹麦融合部长施多伊贝格（Inger Støjberg）说，以上批评并非公正。她说，"在丹麦领取国家福利救济的人，也必须出售1300欧元以外的财务。这是丹麦的原则，即可以自食其力的人，也应当这样去做。到目前为止，大家都坚持这一规矩，现在，它对新到的人也有效。"</p>
-<p>
-<b>出现法律纠纷？</b></p>
-<p>
-鉴于公共批评声音过于高涨，政府修改了草案的初稿，初稿将难民随身携带的财物上限定为约合400欧元。普遍认为，目前通过的法律旨在威慑难民，减缓难民潮的压力。法律还包括提高家庭团聚的门槛。此外，申请难民程序的时间从1年升至3年。批评者认为，丹麦的做法违反欧洲人权公约。施多伊贝格部长表示不应急于表态："我们不担心法律纠纷。丹麦的移民政策是在丹麦决定，不是在布鲁塞尔。"</p>
-<p>
-侦探小说家莫克低估了他的国民。在脸书发帖后仅数小时，他又删除了它。"我太过于天真，对我的信函引发如此巨大的仇视和愤怒，是我始料未及的。不过，至少我叙述了我对事件的看法。"</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
