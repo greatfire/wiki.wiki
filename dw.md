@@ -74,7 +74,7 @@
 据欧盟估计，2015年，大约有85万难民是通过希腊进入欧洲的。但是，希腊国内的难民营仅能容纳大约1万人，该国的海岸警卫队以及边防机关正在超负荷工作。绝大多数难民都选择继续北上，穿过巴尔干国家前往西欧。</p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HkvE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体:远在阿富汗的中国利益</a>
 </h2>
@@ -136,7 +136,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HkvE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">远在阿富汗的中国利益</a>
 </h2>
@@ -198,7 +198,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hknl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“德国已经改变”</a>
 </h2>
@@ -268,7 +268,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hkmd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">克里访问后，美中制裁朝鲜犹存分歧</a>
 </h2>

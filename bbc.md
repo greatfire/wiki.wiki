@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_eu_greece_border" target="bbc-mirror">欧盟指责希腊“严重忽略”控制边界义务</a>
+</h2>
+<p>欧盟委员会在一份报告草案中指出，希腊“严重忽略”了其对欧盟申根区的外部边界的控制义务。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_france_minister_resign" target="bbc-mirror">法国司法部长因反对反恐立法新建议辞职</a>
 </h2>
 <p>在法国司法部长托比拉宣布辞职之后不久，法国总理瓦尔斯向议会提交了有关剥夺被认定犯有恐怖罪行的犯罪分子国籍的立法建议，供议会讨论。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_world_corruption_transparency_ranking" target="bbc-mirror">透明国际：中国清廉指数微升排83位</a>
 </h2>
 <p>透明国际发表2015年清廉指数，中国在168个国家中的排名上升17位，排在第83位，与贝宁、哥伦比亚、利比里亚和斯里兰卡等国并列。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_world_corruption_transparency_ranking" target="bbc-mirror">透明国际：中国清廉指数有轻微上升</a>
-</h2>
-<p>透明国际（Transparency International）发表的2015年清廉指数（CPI）显示，中国在168个国家中的排名上升了17位，但是评估指数的上升并不明显。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
