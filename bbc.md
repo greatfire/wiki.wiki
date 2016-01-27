@@ -21,7 +21,7 @@
 </h2>
 <p>英超切尔西和中超江苏苏宁星期三（1月27日）同时发表声明，宣布了巴西籍足球运动员拉米雷斯从切尔西转会江苏苏宁的消息。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_eu_greece_border" target="bbc-mirror">欧盟指责希腊“严重忽略”控制边界义务</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>盖茨旗下图库被中国公司收购，其中包括六四事件等历史照片。前六四学生领袖王丹和吾尓开希表示，本次收购意味着中共审查扩大到全球范围。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160127_uk_hinkley_edf" target="bbc-mirror">法国EDF“推迟”对英欣克利核电决策</a>
 </h2>
@@ -111,13 +111,13 @@
 </h2>
 <p>2016是文化大革命发动50周年，结束四十周年。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160127_coc_cultural_revolution" target="bbc-mirror">大家谈中国：独立思考是对文革结束40周年最好纪念</a>
 </h2>
 <p>今年是文化大革命发动50周年，结束40周年。 我们共同见证了这个伟大时代的荒谬，而历史的旁批是我们的冷漠与无力。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160127_fooc_job_cuts_uniting_workers" target="bbc-mirror">记者来鸿：下岗—中英炼钢工人的共同命运</a>
 </h2>
