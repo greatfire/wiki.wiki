@@ -51,13 +51,13 @@
 </h2>
 <p>越南共产党代会选举现任领导人阮富仲继续留任越共总书记。被认为是改革派的现任总理阮晋勇出局。72岁的阮富仲被普遍视为是“亲中派”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_vietnam_partycongress" target="bbc-mirror">越共新领导出炉“亲中”阮富仲留任总书记</a>
 </h2>
 <p>越南共产党代会选举现任领导人阮富仲继续留任越共总书记。被认为是改革派的现任总理阮晋勇出局。72岁的阮富仲被普遍视为是“亲中派”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_oregon_armed_protesters_arrest" target="bbc-mirror">美国反政府民兵与执法人员冲突1死1伤</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>英国最大钢厂宣布裁员时，记者正在走访不久前关停的杭州钢铁基地，慨叹在全球市场相互竞争的中英工人，面临如此相同的遭遇。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_hongkong_icac_row" target="bbc-mirror">香港不起诉前廉政专员汤显明涉嫌腐败案</a>
 </h2>
 <p>香港律政司宣布，由于没有合理定罪机会，决定不对前廉政专员汤显明涉嫌贪污腐败案件提起公诉。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_world_corruption_transparency_ranking" target="bbc-mirror">透明国际：中国清廉指数微升排位83</a>
 </h2>
