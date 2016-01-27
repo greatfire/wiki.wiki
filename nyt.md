@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160127/t27watchcollector/" target="nyt-mirror">一个台湾人与独立手表的表缘</a>
+</h2>
+<p>台湾人谢承晔从小迷恋手表，与妻子也是因为手表而结缘。从斯沃琪到限量独立手表，手表的魅力一直吸引着他。他还把艺术与雕塑结合，制作出售价1.2万美元的手表展示盒。                Sean Marc Lee for The New York Times                艾伦·谢和他的其中一款可上发条的展示盒。                                    Sean Marc Lee for The New York Times                    谢的收藏包括劳力士迪通拿（最左边）和定制的播威珐琅镶饰手表（右起第二个）。    ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160127/t27well-supplements/" target="nyt-mirror">看完此文，吃深海鱼油前你会三思罢</a>
 </h2>
 <p>深海鱼油是美国第三流行的补充剂。鱼油补充剂普遍被以“有益于心血管健康”的名头推销给消费者。但大多数临床试验显示，尚无任何证据表明鱼油对心脏病有预防效果。                Tony Cenicola/The New York Times                                每年美国人在鱼油类产品上的花费大约可达13亿美元，使得此类产品成为了该国最常被食用的膳食补充剂之一。但是，你可知鱼油产品中都有些什么成分？新纪录片《补充剂与安全》(Supplements and Safety)为您揭开了美国部分最受欢迎的补充剂的神秘面纱，该片表明，许多人其实并没能买到他...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160126/c26dowd/" target="nyt-mirror">萨拉·佩林救了女权主义</a>
 </h2>
 <p>多亏了萨拉·佩林，让我们知道，女性真的是与男性平等的；她们中间，也会出一些狂悖无知、贪婪虚伪、满口昏话的政客。                Sam Hodgson for The New York Times                上周，萨拉·佩林在艾奥瓦支持了特朗普。                                    Fred R.Conrad/The New York Times                     莫琳·多德                    华盛顿——要确定哪个地方更愚昧，这是一个艰难的抉择：是好莱坞，还是沙特阿拉伯？沙特阿拉伯实行...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160126/t26well-melatonin/" target="nyt-mirror">褪黑素真能解决睡眠问题吗？</a>
-</h2>
-<p>存在有力证据表明褪黑素可有效地防止或减少时差反应。它不仅帮助人们更快地入睡以及睡得更香，还能减少人日间的疲劳感并提高总体舒适感。但对于失眠等慢性疾病，它有效吗？                Stuart Bradford                                问：有没有充分的证据证明褪黑素可以有效地解决睡眠问题？答：褪黑素的效果已在被视为医学金标准的随机临床试验中得到证实，但它可能对某些特定种类的睡眠问题尤其有效。“相当有力的证据表明褪黑素可有效地帮你调整时差，”美国国立卫生研究院(National Institutes of Health)国家补充与替代医学中心(N...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
