@@ -99,7 +99,7 @@
 </h2>
 <p>盖茨旗下图库被中国公司收购，其中包括六四事件等历史照片。前六四学生领袖王丹和吾尓开希表示，本次收购意味着中共审查扩大到全球范围。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160127_uk_hinkley_edf" target="bbc-mirror">法国EDF“推迟”对英欣克利核电决策</a>
 </h2>
