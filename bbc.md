@@ -27,7 +27,7 @@
 </h2>
 <p>香港大学校委会新任主席李国章首次主持会议，引起几百学生及示威人士到场围堵，事件扰攘至深夜。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_taiwan_china_housing" target="bbc-mirror">特写：两岸年轻人的“租房正义”</a>
 </h2>
