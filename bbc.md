@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_vietnam_partycongress" target="bbc-mirror">越共新领导出炉“亲中”阮富仲连任总书记</a>
+</h2>
+<p>越南共产党代会选举现任领导人阮富仲继续留任越共总书记。被认为是改革派的现任总理阮晋勇出局。72岁的阮富仲被普遍视为是“亲中派”。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_vietnam_partycongress" target="bbc-mirror">越共新领导出炉“亲中”阮富仲留任总书记</a>
 </h2>
 <p>越南共产党代会选举现任领导人阮富仲继续留任越共总书记。被认为是改革派的现任总理阮晋勇出局。72岁的阮富仲被普遍视为是“亲中派”。</p>
@@ -129,13 +135,7 @@
 </h2>
 <p>美国国务卿克里在北京会晤中国外长王毅，商讨朝鲜核试验的后续问题，以及中国在南海的“错误行为”。</p>
 <p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_china_us_kerry" target="bbc-mirror">克里：中美须设法解决朝鲜与南海问题</a>
-</h2>
-<p>美国国务卿克里在北京会晤中国外长王毅时说，中美两国必须在朝鲜核问题与南海争端上“寻求途径往前走”。</p>
-<p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
