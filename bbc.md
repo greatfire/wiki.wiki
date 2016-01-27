@@ -57,11 +57,17 @@
 </h2>
 <p>根据最新研究，中国去年约有430万人确诊患上癌症，另有280万人因癌症去世。研究人员表示，慢性感染、吸烟及污染都是导致中国癌症个案急速上升的原因。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_hongkong_hku_conflict" target="bbc-mirror">李国章首次主持香港大学校委会会议遇学生通宵围堵</a>
 </h2>
 <p>香港大学校委会新任主席李国章首次主持会议，引起几百学生及示威人士到场围堵，事件扰攘至深夜。</p>
+<p>
+	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_hongkong_hku_conflict" target="bbc-mirror">港大校长马斐森谴责学生围堵校委会成员行动</a>
+</h2>
+<p>香港大学校长马斐森星期三（1月27日）发表声明，谴责学生周二晚上围堵校委会成员的行动，斥责他们的行为妄顾校委成员、大学职员及保安人员的人身安全。</p>
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/01/160127_focusonchina_economy" target="bbc-mirror">透视中国：经济“硬着陆”还是“软着陆”？</a>
 </h2>
 <p>中国股市下跌、经济减速受到国际上高度的关注，中国经济放缓被指为全球经济面临的挑战之一。 中国经济可能硬着陆吗？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_russia_us_putin_corruption" target="bbc-mirror">美国指普京腐败 莫斯科要求美方拿出证据</a>
-</h2>
-<p>美国财政部说，俄罗斯总统普京腐败，克林姆林宫要求美方提供证据。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
