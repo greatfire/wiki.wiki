@@ -117,7 +117,7 @@
 </h2>
 <p>香港律政司宣布，由于没有合理定罪机会，决定不对前廉政专员汤显明涉嫌贪污腐败案件提起公诉。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_world_corruption_transparency_ranking" target="bbc-mirror">透明国际：中国清廉指数微升排位83</a>
 </h2>
