@@ -45,13 +45,13 @@
 </h2>
 <p>国民党党主席补选，现任副总统吴敦义在截止时间为止并没有出来领表。前台北市长郝龙斌则是在脸书临时发文宣布“不参选”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160127_social_media_sleep" target="bbc-mirror">研究：经常浏览社交媒体会影响睡眠</a>
 </h2>
 <p>最新研究显示，白天不停浏览社交网站的人，夜晚容易出现睡眠障碍。有睡眠问题者可能将社交媒体当成打发时间的消遣方式。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_vietnam_nguyen_phu_trong_profile" target="bbc-mirror">新闻人物：再度执掌越共的阮富仲</a>
 </h2>
