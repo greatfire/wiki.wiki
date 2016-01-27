@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_press_reveiw" target="bbc-mirror">英媒：中国如何过猴年？如何控制资本外流？</a>
+</h2>
+<p>英国人讲解中国春节习俗，雾里看花。中国资本外流如何止泻，隔岸支招。这是今天英国报章上值得一读的内容。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_tank_man_pics_acquisition" target="bbc-mirror">中资收购美图片库“六四”照片命运堪忧</a>
 </h2>
 <p>盖茨旗下图库被中国公司收购，其中包括六四事件等历史照片。前六四学生领袖王丹和吾尓开希表示，本次收购意味着中共审查扩大到全球范围。</p>
@@ -130,12 +136,6 @@
 <p>台湾总统府发言人星期三（1月27日）表示，在天气状况许可的前提下，马英九总统将在周四前往南沙太平岛视察，宣示对南海的主权。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_apple_iphone_sale" target="bbc-mirror">苹果iPhone销售量出现上市以来最低增长</a>
-</h2>
-<p>苹果在去年12月26日截止的财政季度，也就是开始出售iPhone 6S和6S Plus的第一个完整财政季度里，售出7480万台iPhone，同上年同期的7450万台相比，仅增长了0.4%。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
