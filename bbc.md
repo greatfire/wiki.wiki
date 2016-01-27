@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_vietnam_partycongress" target="bbc-mirror">越共新领导出炉“亲中”阮富仲留任总书记</a>
+</h2>
+<p>越南共产党代会选举现任领导人阮富仲继续留任越共总书记。被认为是改革派的现任总理阮晋勇出局。72岁的阮富仲被普遍视为是“亲中派”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_oregon_armed_protesters_arrest" target="bbc-mirror">美国反政府民兵与执法人员冲突1死1伤</a>
+</h2>
+<p>美国警方表示已逮捕占领俄勒冈州野生动物保护区的武装民兵领袖，一民兵在枪战中被打死。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_tank_man_pics_acquisition" target="bbc-mirror">中资收购美图片库“六四”照片命运堪忧</a>
 </h2>
 <p>盖茨旗下图库被中国公司收购，其中包括六四事件等历史照片。前六四学生领袖王丹和吾尓开希表示，本次收购意味着中共审查扩大到全球范围。</p>
@@ -63,7 +75,7 @@
 </h2>
 <p>根据最新研究，中国去年约有430万人确诊患上癌症，另有280万人因癌症去世。研究人员表示，慢性感染、吸烟及污染都是导致中国癌症个案急速上升的原因。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_hongkong_hku_conflict" target="bbc-mirror">李国章首次主持香港大学校委会会议遇学生通宵围堵</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_rouhani_italy_statues" target="bbc-mirror">意大利迎接伊朗总统鲁哈尼遮盖裸体雕塑</a>
 </h2>
 <p>意大利政府为迎接到访的伊朗总统鲁哈尼，在鲁哈尼参加活动的卡比托利欧博物馆遮盖起了一些古代裸体塑像，引起嘲笑和批评。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_china_sweden_dalin" target="bbc-mirror">遭中国驱逐的人权活动人士达林返回瑞典</a>
-</h2>
-<p>达林在星期二（1月26日）通过瑞典广播电台说，“我能够回来当然非常高兴，但是我的三个同事和密友仍遭关押，而且看不到迅速解决问题的前景。”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_denmark_refugee_vote" target="bbc-mirror">丹麦议会通过新法律将收缴难民随身财物</a>
-</h2>
-<p>批评人士已经把丹麦的这一新措施同第二次世界大战期间纳粹收缴犹太人财物的行动相提并论，发出了严厉的批评。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
