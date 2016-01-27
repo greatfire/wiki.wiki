@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160127_coc_cultural_revolution" target="bbc-mirror">大家谈中国： 独立思考是对文革结束四十周年最好纪念</a>
+</h2>
+<p>2016是文化大革命发动50周年，结束四十周年。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160127_fooc_job_cuts_uniting_workers" target="bbc-mirror">记者来鸿：下岗—中英炼钢工人的共同命运</a>
+</h2>
+<p>英国最大钢厂宣布裁员时，记者正在走访不久前关停的杭州钢铁基地，慨叹在全球市场相互竞争的中英工人，面临如此相同的遭遇。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_world_corruption_transparency_ranking" target="bbc-mirror">透明国际：中国清廉指数有轻微上升</a>
 </h2>
 <p>透明国际（Transparency International）发表的2015年清廉指数（CPI）显示，中国在168个国家中的排名上升了17位，但是评估指数的上升并不明显。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_tw-director_linboxun" target="bbc-mirror">台湾导演林伯勋珠海遇袭遭痛打重伤昏迷</a>
 </h2>
 <p>41岁台湾导演林伯勋在珠海地区遭流浪汉袭击，以利器猛力攻击头部、眼睛，目前在广东中山大学附属第五医院抢救，意识不清病危。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_china_wangbaoan" target="bbc-mirror">中国国家统计局长王保安“涉嫌严重违纪”被查</a>
-</h2>
-<p>中国官方网站公布的消息说，中国国家统计局长王保安“涉嫌严重违纪”，正在接受调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160126_press_review" target="bbc-mirror">英媒：中国游客不雅举止令日本人“发疯”</a>
-</h2>
-<p>英国媒体报道说，随着中国游客到日本旅游和购物人数的增多，也出现了许多由于中国游客行为和举止不雅令日本人无奈和苦恼的事情。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
