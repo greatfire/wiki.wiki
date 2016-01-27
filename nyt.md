@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160127/c27db-markets/" target="nyt-mirror">中国股市周二跌至13个月来最低，亚洲股市普跌</a>
+</h2>
+<p>中国股市周二跌至13个月来最低点。经济发展中的深层问题突显：钢铁、煤炭等产业产能过剩，资本外逃严重。央行周二宣布展开大规模资金投放操作。                Johannes Eisele/Agence France-Presse — Getty Images                上海的一个证券交易所。中国股市周二下跌超过6%。                香港——本周二，中国股市遭受重挫，越来越多的证据暴露出中国经济的深层问题，与此同时，中国央行将巨额资金注入了银行系统。在周二的暴跌中，中国股市创下了13个月来的新低。在此之前，作为全球经济健康状况指标之一的油价出现下挫...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160127/c27db-markets/" target="nyt-mirror">中国股市跌至13个月来最低点，亚洲股市普跌</a>
 </h2>
 <p>中国股市周二跌至13个月来最低点。经济发展中的深层问题突显：钢铁、煤炭等产业产能过剩，资本外逃严重。央行周二宣布展开大规模资金投放操作。                Johannes Eisele/Agence France-Presse — Getty Images                上海的一个证券交易所。中国股市周二下跌超过6%。                香港——本周二，中国股市遭受重挫，越来越多的证据暴露出中国经济的深层问题，与此同时，中国央行将巨额资金注入了银行系统。在周二的暴跌中，中国股市创下了13个月来的新低。在此之前，作为全球经济健康状况指标之一的油价出现下挫...</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160127/c27chinaecon/" target="nyt-mirror">中国统计局局长被查，官方经济数据又添疑云</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160125/c25apple/" target="nyt-mirror">苹果突飞猛进式的增长已经告终？</a>
 </h2>
 <p>苹果公司短期内没有重大新品推出，中国市场的降温也连累公司业绩。苹果营收高增长的时代可能正在远去，其股票面临着从成长型向价值型的转变。                Sam Hodgson for The New York Times                曼哈顿的一家苹果店。一些投资者已经开始把苹果当“价值型”股票，即可靠但却不再会带来迅猛增长的股票。                旧金山——投资者一直指望着苹果公司(Apple)能维持一种重要的特性：增长。现在，他们开始怀疑，苹果作为成长型股票的时代是否即将结束。苹果的首要产品iPhone的销量增长预计会放缓，而且没有明显迹象表明即将...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160125/t25academy/" target="nyt-mirror">白人主宰的奥斯卡该怎样提升种族多样性</a>
-</h2>
-<p>今年的奥斯卡最佳表演奖再次被白人垄断，奥斯卡因为严重缺乏种族多样性而遭到批评和抵制。美国电影艺术与科学学院计划改革，可能的方案包括扩大提名名额和投票者群体。                Kevin Winter/Getty Images                上周，洛杉矶，在公布第88届奥斯卡奖提名人的仪式上，演员约翰·卡拉辛斯基和学院主席谢丽尔·布恩·艾萨克斯共同宣布获最佳导演提名的人选。                洛杉矶——知情人士周三表示，美国电影艺术与科学学院(The Academy of Motion Picture Arts and Sciences)预计最早将于下周...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
