@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_taiwan_china_housing" target="bbc-mirror">特写：两岸年轻人的“居住正义”</a>
+</h2>
+<p>居者有其屋本是年轻人奋斗的梦想。但现在两岸高居不下的房价让青年们想也不敢想。一套房，两个人，三餐饭，四季衣裳的生活理想，似乎第一步就难以实现。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_china_us_kerry" target="bbc-mirror">美国国务卿克里访华商讨朝鲜核问题</a>
 </h2>
 <p>美国国务卿克里在北京会晤中国外长王毅，商讨朝鲜核试验的后续问题，以及中国在南海的“错误行为”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160126_business_google_tax_johnson" target="bbc-mirror">“避税”争议加剧：伦敦市长为谷歌站台</a>
 </h2>
 <p>在媒体政客争相声讨谷歌、脸书等跨国企业避税“可耻”时，伦敦市长却挺身而出鸣不平。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160126_coc_tw_mainlander" target="bbc-mirror">大家谈中国： 一个外省死灵魂的自诉</a>
-</h2>
-<p>现在台湾，外省人普遍失去了认同、尊严和人格。他怕共产党，怕民进党，怕学运，怕美国人。没有权力的他们感觉被鄙视、被忽视、被遗弃。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
