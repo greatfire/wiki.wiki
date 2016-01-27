@@ -116,7 +116,7 @@
 </h2>
 <p>美国人认为自己生活在一个飞速发展的时代，但西北大学经济学教授罗伯特·J·戈登预测，美国科技创新的脚步将和过去40年来一样迟缓。资本市场的下滑也印证了他的观点。                The Hudson River Museum                玛丽·泰勒·摩尔在《迪克·范·戴克秀》中。尽管互联网与电视游戏尚未发明，20世纪60年代的生活和现在差别并不算多。                回望20世纪60年代中期那些最受欢迎的电视节目，诸如“迪克·范·戴克秀”(The Dick Van Dyke Show)、《家有仙妻》(Bewitched)，甚至《贝弗利山人》(The ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160126/t26panorama/" target="nyt-mirror">兴建吴哥博物馆，柬埔寨请朝鲜帮忙</a>
 </h2>
