@@ -140,7 +140,7 @@
 </h2>
 <p>奥巴马是首位真正痴迷电子设备的美国总统。但作为黑客和恐怖分子的最大目标之一，他参与技术革命的热情被无情的现实阻挠。他没有iPhone，黑莓手机也经过特殊处理。                Stephen Crowley/The New York Times                去年12月巴黎会议期间，奥巴马总统左手腕上的Fitbit手环明显可见。                华盛顿——在这个时刻在线、永远互联的世界，没有GPS功能的Fitbit，无法连接云端的iPad，能有什么用?给你个提示：问问奥巴马总统。奥巴马是第一位真正痴迷电子设备的美国总统，但他参与个人技术革命的巨大热情...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160126/c26thailand/" target="nyt-mirror">中国记者在泰国失踪，曾谋求政治避难</a>
 </h2>
