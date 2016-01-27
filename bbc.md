@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160127_uk_hinkley_edf" target="bbc-mirror">法国EDF“推迟”对英欣克利核电决策</a>
+</h2>
+<p>有报道说，法国电力公司（EDF）董事会可能会推迟就英国欣克利角核电站投资决策。这可能会涉及到中国对英投资最大项目。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160127_coc_cultural_revolution" target="bbc-mirror">大家谈中国： 独立思考是对文革结束四十周年最好纪念</a>
 </h2>
 <p>2016是文化大革命发动50周年，结束四十周年。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_apple_iphone_sale" target="bbc-mirror">苹果iPhone销售量出现上市以来最低增长</a>
 </h2>
 <p>苹果在去年12月26日截止的财政季度，也就是开始出售iPhone 6S和6S Plus的第一个完整财政季度里，售出7480万台iPhone，同上年同期的7450万台相比，仅增长了0.4%。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_rouhani_italy_statues" target="bbc-mirror">意大利迎接伊朗总统鲁哈尼遮盖裸体雕塑</a>
-</h2>
-<p>意大利政府为迎接到访的伊朗总统鲁哈尼，在鲁哈尼参加活动的卡比托利欧博物馆遮盖起了一些古代裸体塑像，引起嘲笑和批评。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
