@@ -21,7 +21,7 @@
 </h2>
 <p>美国国务卿克里在北京会晤中国外长王毅，商讨朝鲜核试验的后续问题，以及中国在南海的“错误行为”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_south-china_sea_taiwan_ma-ying-jeou" target="bbc-mirror">马英九将在周四前往太平岛宣示对南海主权</a>
 </h2>
