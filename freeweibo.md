@@ -36,7 +36,7 @@
 </h2>
 <p>【专家：电商生鲜自建物流是伪命题或为转嫁成本】现在很多电商平台都在自建物流，商务部门、供销部门，导致物流资源投资过多，资源浪费明显，上海冷链利用率仅为67%。京东等电商做生鲜的主要原因是因为物流成本太重，必须靠生鲜这种复购率高的行业来分担成本，缓解持续亏损局面。http://t.cn/Rbmdu15</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3935847373809784" target="freeweibo-mirror">SPAM //@茉莉芬芳茶清香:截图大师。哈哈哈</a>
 </h2>
@@ -48,7 +48,7 @@
 </h2>
 <p>SPAM 寒冬的温度也会达到沸点，为什么？因有暖暖地、感人地关怀与爱。#爱从未离家#<br><img src="http://ww2.sinaimg.cn/large/6e8a81a3gw1f0dukdj66ej204x087q3u.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3935812968424559" target="freeweibo-mirror">广州三君子案将于本月29日9.30分在广州中院宣判，估计将成…</a>
 </h2>
