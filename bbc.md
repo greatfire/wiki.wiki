@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_tennis_anti_corruption_review" target="bbc-mirror">网坛假球指控：管理机构将展开独立审查</a>
+</h2>
+<p>在媒体披露网球比赛长期存在假球现象后，多家网球管理机构联合宣布将独立复核这项运动的反腐败措施。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_south-china_sea_taiwan_ma-ying-jeou" target="bbc-mirror">马英九将在周四前往太平岛宣示对南海主权</a>
 </h2>
 <p>台湾总统府发言人星期三（1月27日）表示，在天气状况许可的前提下，马英九总统将在周四前往南沙太平岛视察，宣示对南海的主权。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_malayasia_corruption_cleared" target="bbc-mirror">马来西亚总检察长撤销对总理受贿指控</a>
 </h2>
 <p>由马来西亚总理任命的总检察长，上任不久便宣布撤销了对总理纳吉布的受贿指控。 纳吉布此前被控将6.81亿美元“公款”转入自己的私人账户。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160126_fooc_russia_syria" target="bbc-mirror">记者来鸿：俄国要在叙利亚打持久战？</a>
-</h2>
-<p>普京保证速战速决，叙利亚绝不会是阿富汗。记者随俄军报道发现，四个月了，天上在轰炸，地下在屯兵，看不到战事结束迹象。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
