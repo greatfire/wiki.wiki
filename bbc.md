@@ -93,7 +93,7 @@
 </h2>
 <p>英国人讲解中国春节习俗，雾里看花。中国资本外流如何止泻，隔岸支招。这是今天英国报章上值得一读的内容。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_tank_man_pics_acquisition" target="bbc-mirror">中资收购美图片库“六四”照片命运堪忧</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>英国最大钢厂宣布裁员时，记者正在走访不久前关停的杭州钢铁基地，慨叹在全球市场相互竞争的中英工人，面临如此相同的遭遇。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_hongkong_icac_row" target="bbc-mirror">香港不起诉前廉政专员汤显明涉嫌腐败案</a>
 </h2>
