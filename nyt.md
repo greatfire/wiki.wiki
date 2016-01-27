@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160127/c27climate/" target="nyt-mirror">全球减排协议面临新挑战：廉价石油</a>
+</h2>
+<p>为了确保气候协议奏效，政府必须抵抗住廉价化石能源的诱惑，采取往往要求零碳排放的能源政策。但这些政策也许成本极高，也难受欢迎，特别是当传统燃料变得便宜的时候。                Andrea Morales for The New York Times                在低油价的驱动下，消费者购入高油耗的卡车和越野车，新款机动车在燃油经济性方面的稳步提升陷入了停滞。                世界各国领导人签署削减碳排放的全面协议还不到一个月，全球对转向可持续能源的承诺就遭遇了第一个重大挑战：油价的大幅下跌。受低油价驱动，美国人基本不愿使用电动车，而是偏爱油耗高的卡...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160127/c27ten/" target="nyt-mirror">10美元头像换谁？美国人吵得不可开交</a>
 </h2>
 <p>美国准备把一位女性历史人物的肖像印在新版10美元上，没想到引来无数美国人的争论。有人抱怨为什么不换掉20美元上的杰克逊，为什么只把10美元留给女性。                Joe Raedle/Getty Images                1866年印行的1美元银币券上的玛莎·华盛顿                                    Top right and bottom left, Library of Congress; bottom right, The New York Times                    左上起顺时针：哈丽雅特·塔...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160126/c26db-emerging/" target="nyt-mirror">新兴市场疲软引发基金投资者大逃亡</a>
 </h2>
 <p>大型资产管理公司曾在过去十多年鼓励投资者向中国、巴西、南非等新兴市场疯狂注资。但现在，中国货币汇率动荡，全球经济放缓，投资者集体转身，让这些公司措手不及。                Jodi Hilton for The New York Times                奥本海默基金公司发展中市场基金主管贾斯廷·莱韦伦茨2014年在土耳其。                中国货币汇率动荡，再加上对全球经济放缓的多种担忧，导致投资者成群结队地放弃新兴市场，使大型资产管理公司陷入不安，因为他们在不断追求更高投资回报的过程中，一直在推动对此类市场的投资。过去十多年，富兰克林-邓普顿(F...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160126/c26africaecon/" target="nyt-mirror">中国经济放缓打碎“非洲梦”</a>
-</h2>
-<p>中国从非洲进口商品的总额去年下降了近40%。来自中国的需求曾经推动非洲各国经济增长，随着这种需求的衰减，被人们津津乐道的非洲崛起又显得渺茫了。                Rogan Ward/Reuters                中国宣布2015年来自非洲的进口下跌近40%。本月南非货币兰特跌至创纪录低点。                                    Joao Silva/The New York Times                    10月，赞比亚钦戈拉，在一个铜矿场的工人。随着大宗商品价格的走低，这个依靠铜矿出口的国家成了受灾最严重的非洲国...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
