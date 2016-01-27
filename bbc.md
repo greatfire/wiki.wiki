@@ -21,13 +21,13 @@
 </h2>
 <p>美国国务卿克里在北京会晤中国外长王毅，商讨朝鲜核试验的后续问题，以及中国在南海的“错误行为”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_china_us_kerry" target="bbc-mirror">克里：中美须设法解决朝鲜与南海问题</a>
 </h2>
 <p>美国国务卿克里在北京会晤中国外长王毅时说，中美两国必须在朝鲜核问题与南海争端上“寻求途径往前走”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_south-china_sea_taiwan_ma-ying-jeou" target="bbc-mirror">马英九将在周四前往太平岛宣示对南海主权</a>
 </h2>
