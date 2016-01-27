@@ -93,7 +93,7 @@
 </h2>
 <p>英国人讲解中国春节习俗，雾里看花。中国资本外流如何止泻，隔岸支招。这是今天英国报章上值得一读的内容。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_tank_man_pics_acquisition" target="bbc-mirror">中资收购美图片库“六四”照片命运堪忧</a>
 </h2>
