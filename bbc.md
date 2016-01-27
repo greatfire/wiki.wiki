@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_china_us_kerry" target="bbc-mirror">美国国务卿克里访华商讨朝鲜核问题</a>
+</h2>
+<p>美国国务卿克里在北京会晤中国外长王毅，商讨朝鲜核试验的后续问题，以及中国在南海的“错误行为”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_south-china_sea_taiwan_ma-ying-jeou" target="bbc-mirror">马英九将在周四前往太平岛宣示对南海主权</a>
 </h2>
 <p>台湾总统府发言人星期三（1月27日）表示，在天气状况许可的前提下，马英九总统将在周四前往南沙太平岛视察，宣示对南海的主权。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_apple_iphone_sale" target="bbc-mirror">苹果iPhone销售量出现上市以来最低增长</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160126_china_stock" target="bbc-mirror">逆回购无阻中国股市急跌　沪市再创新低</a>
 </h2>
 <p>上海与深圳股市在中国人民银行进行4400亿元人民币逆回购操作下仍暴跌收场，沪深股市跌幅超过6%。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_philippines_japan_emperor" target="bbc-mirror">日本天皇皇后破例访问菲律宾慰灵</a>
-</h2>
-<p>日本天皇明仁和皇后美智子周二（1月26日）启程、国事访问菲律宾5天。这次访问不仅是登基28年来首次，更是历代日本天皇中，首位访问菲律宾的日本天皇、皇后。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
