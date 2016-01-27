@@ -111,13 +111,13 @@
 </h2>
 <p>2016是文化大革命发动50周年，结束四十周年。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160127_coc_cultural_revolution" target="bbc-mirror">大家谈中国：独立思考是对文革结束40周年最好纪念</a>
 </h2>
 <p>今年是文化大革命发动50周年，结束40周年。 我们共同见证了这个伟大时代的荒谬，而历史的旁批是我们的冷漠与无力。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160127_fooc_job_cuts_uniting_workers" target="bbc-mirror">记者来鸿：下岗—中英炼钢工人的共同命运</a>
 </h2>
