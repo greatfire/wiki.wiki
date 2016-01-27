@@ -21,7 +21,7 @@
 </h2>
 <p>透明国际（Transparency International）发表的2015年清廉指数（CPI）显示，中国在168个国家中的排名上升了17位，但是评估指数的上升并不明显。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_health_china_cancer" target="bbc-mirror">最新研究：每天7500名中国人因癌症死亡</a>
 </h2>
