@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160127_vid_vietnam_state_firm_challenge" target="bbc-mirror">视频：越南经济改革 国企所面临的挑战</a>
+</h2>
+<p>跟中国类似，越南也面临国企改革和改造问题。越南国企在经济中占据非常重要的位置，但是越南国企的改革到底能被允许走多远呢？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160127_vid_vietnam_state_firm_challenge" target="bbc-mirror">视频：越南经济改革 国企面临挑战</a>
 </h2>
 <p>与中国类似，越南也面临国企改革问题。越南国企在经济中占据非常重要的位置，但是越南国企改革到底能被允许走多远呢？</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_hongkong_hku_conflict" target="bbc-mirror">李国章首次主持香港大学校委会会议遇学生通宵围堵</a>
 </h2>
 <p>香港大学校委会新任主席李国章首次主持会议，引起几百学生及示威人士到场围堵，事件扰攘至深夜。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_hongkong_hku_conflict" target="bbc-mirror">港大校长马斐森谴责学生围堵校委会成员行动</a>
-</h2>
-<p>香港大学校长马斐森星期三（1月27日）发表声明，谴责学生周二晚上围堵校委会成员的行动，斥责他们的行为妄顾校委成员、大学职员及保安人员的人身安全。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
