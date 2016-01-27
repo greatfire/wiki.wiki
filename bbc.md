@@ -63,7 +63,7 @@
 </h2>
 <p>台湾总统府发言人星期三（1月27日）表示，在天气状况许可的前提下，马英九总统将在周四前往南沙太平岛视察，宣示对南海的主权。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_apple_iphone_sale" target="bbc-mirror">苹果iPhone销售量出现上市以来最低增长</a>
 </h2>
