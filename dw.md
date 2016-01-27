@@ -129,7 +129,7 @@
 据欧盟估计，2015年，大约有85万难民是通过希腊进入欧洲的。但是，希腊国内的难民营仅能容纳大约1万人，该国的海岸警卫队以及边防机关正在超负荷工作。绝大多数难民都选择继续北上，穿过巴尔干国家前往西欧。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HkvE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体:远在阿富汗的中国利益</a>
 </h2>
@@ -676,7 +676,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HkZa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国警方结束俄勒冈州"占领"行动</a>
 </h2>
@@ -698,7 +698,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HkUo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">越共十二大 现任总书记在权斗中胜出</a>
 </h2>
