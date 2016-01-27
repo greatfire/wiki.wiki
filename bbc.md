@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_health_china_cancer" target="bbc-mirror">最新研究：每天7500名中国人因癌症死亡</a>
+</h2>
+<p>根据最新研究，中国去年约有430万人确诊患上癌症，另有280万人因癌症去世。研究人员表示，慢性感染、吸烟及污染都是导致中国癌症个案急速上升的原因。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_hongkong_hku_conflict" target="bbc-mirror">李国章首次主持香港大学校委会会议遇学生通宵围堵</a>
 </h2>
 <p>香港大学校委会新任主席李国章首次主持会议，引起几百学生及示威人士到场围堵，事件扰攘至深夜。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_hkreview_hk_book_control" target="bbc-mirror">香港观察：言论自由与诽谤官司</a>
 </h2>
 <p>言论自由与诽谤官司，有时相伴而至，如影随形，反应了自由与法制的关系，即任何自由都是在法律制约下的相对自由。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160126_business_google_tax_johnson" target="bbc-mirror">“避税”争议加剧：伦敦市长为谷歌站台</a>
-</h2>
-<p>在媒体政客争相声讨谷歌、脸书等跨国企业避税“可耻”时，伦敦市长却挺身而出鸣不平。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
