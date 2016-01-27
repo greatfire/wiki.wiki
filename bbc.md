@@ -45,13 +45,13 @@
 </h2>
 <p>跟中国类似，越南也面临国企改革和改造问题。越南国企在经济中占据非常重要的位置，但是越南国企的改革到底能被允许走多远呢？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160127_vid_vietnam_state_firm_challenge" target="bbc-mirror">视频：越南经济改革 国企面临挑战</a>
 </h2>
 <p>与中国类似，越南也面临国企改革问题。越南国企在经济中占据非常重要的位置，但是越南国企改革到底能被允许走多远呢？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_tw_election" target="bbc-mirror">国民党主席补选领表 郝龙斌吴敦义弃权</a>
 </h2>
