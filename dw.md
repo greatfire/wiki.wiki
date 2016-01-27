@@ -17,6 +17,76 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hknl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“德国已经改变”</a>
+</h2>
+<p>
+<p>
+<b>德国之声：克吕格女士，您周三在德国联邦议会讲话，重回柏林这一曾经的纳粹重镇，您有什么感触？</b></p>
+<p>
+克吕格：我看到，很多事情发生了变化：一年又一年，人们庆祝这个纪念日；一个民族面对和总结的并非是战场上的荣耀而是罪过，这非常不寻常。我看到了新的几代人，他们努力做好事。我惊喜于政府以及在我看来的大部分民众接受难民时那种率直态度。从我的德国犹太人角度来看，这是新事物。倒回去两代，那时还不是这样。</p>
+<p>
+在这里，我不是盲目地说，所有德国人对待外国群体时都是友好的。我了解，这里也有大问题，有大规模的、阻挠新的对待外族态度的民众团体。但是，如果我理解正确的话，主流民众或者说一部分坚强、坚定的民众是支持打开大门、接受他人的。这非常激动人心，我对于在这里经历这些很好奇。因此，我愉快接受了在这里（联邦议会）发言的邀请。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-19007821/18654107" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18654107_404,00.jpg" alt="Deutschland KZ Auschwitz"></a>
+
+</div> 
+<p>
+<b>德国之声：您曾被关进三个集中营：（捷克）特莱西恩施塔特、奥斯威辛和（波兰）克日斯特科维采。那时您还是个孩子。在特莱西恩施塔特时，您才11岁。您当时明白究竟发生了什么吗？</b></p>
+<p>
+克吕格：孩子们将其所经历的一切都看作是自然的、不言而喻的，他们没法想象出其他样子。即便他们知道，自己所经历的是不同寻常的，孩子就会想：我将来可以就此发言。另外，我自己也很常这样想：我有一些可以讲的。这是一种救命办法。当然，后来或许没人想听，但是那是另一回事。当时，主要是那种感觉，在那里要先经历这些，然后就开始缤纷的美丽人生。我当时对于其他任何事都知之甚少。</p>
+<p>
+在希特勒和他的部队进驻奥地利时，我才7岁。从那时起，生活整个变了样。从7岁到14岁（1945年），对我而言是"希特勒岁月"。我不了解其他现实。</p>
+<p>
+<b>德国之声：在集中营时，您所热爱的文学、诗歌是否给予了您帮助？</b></p>
+<p>
+克吕格：当时，人们做一切可能的可以消磨时光的事。我是背诵诗歌。然而能够在那种情况下幸存是一个偶然。当您和幸存者对话时，您会发现：每个人都有其独特的幸存故事。当时幸存并非常态，常态是死亡。</p>
+<p>
+<b>德国之声：让您成名的、记述您童年记忆的一书名为《继续活着》。在书中，您是这样描述自己的："不喜欢长期定居于任何一个地方，常常从不同城市和住宅中搬走……不用嗅到危险，在开始紧张时就逃跑。"您至今如此吗？</b></p>
+<p>
+克吕格：我今年84岁了，这种感觉在过去10-15年发生了变化。我喜欢在家，我有一个漂亮的公寓，养着一只猫。另一方面，我又会不断去想，天哪，那些老年妇女当时（纳粹时期）是怎么忍受那一切的呢？我会想如果我现在被送进集中营将会怎么样。这是一个可怕的想法。我会想象我和另外四人在一张木板床上睡觉，那里怎么可能睡觉？在我舒适的床垫上，我都要服用安眠药物。想象一下，没有自己的浴缸，也没有自己的厕所。孩子们可以在任何地方睡觉、在任何地方上厕所，然而老女人们一起蹲在厕所里！如果现在被敌对的当权者从公寓里揪出来、送走，这对于我而言无法想象。这些最近萦绕在我脑海里。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-19007821/18379961" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18379961_404,00.jpg" alt="Timeline 2er Weltkrieg Auschwitz wird befreit" title="奥斯威辛集中营被解放时"></a>
+<p>奥斯威辛集中营被解放时</p>
+</div> 
+<p>
+<b>德国之声：（1945年）1月27日，奥斯威辛集中营被解放，这一天如今成为国际上对大屠杀死难者的纪念日。这一天对您个人而言意味着什么？</b></p>
+<p>
+克吕格：我总会想，我那一天在哪里。我想，我当时是在逃亡的路上，根本不知道奥斯威辛被解放了。而且当时也并非是百万人获释。因为之前那里已经使用过毒气，剩下的人被送往"死亡行军"。能够幸存的是那些在集中营医务所里，之前已被认为没有生还希望的人。选这一天作为纪念日是随意的，不过这并非不好的选择，因为它（奥斯威辛）是一个特别具有毁灭性的集中营。</p>
+<p>
+<b>德国之声：您个人的获释是怎么样的？</b></p>
+<p>
+克吕格：我们当时正在逃亡。我们谎称自己是躲避俄国人（苏军）的德国人。而讽刺的是，我们其实是想要逃到俄方一边的。1945年4月，美军挺进巴伐利亚施特劳宾，战争结束了。那七年，之前提到的我的"希特勒岁月"结束了。我当时曾欣喜若狂。然而在后面的日子里，这种感觉逐渐沉淀，变成了另外一种完全不同的人生感触。</p>
+<p>
+<b>德国之声：今年，我们庆祝德国与以色列建交50周年：宽恕还是可能的吗？</b></p>
+<p>
+克吕格：我很不喜欢宽恕一词。毕竟，我究竟要宽恕什么？我不能替他人宽恕。我不能替我在乌克兰被枪杀的兄弟宽恕，不能替我那不知在哪里、或许是立陶宛丧生的父亲宽恕。这对于我而言不合适。</p>
+<p>
+<b>德国之声：纪念的日子也是关于"永不再犯"。您想要通过您在德国议会中的讲话表达什么？</b></p>
+<p>
+克吕格：重要的是大转折发生了。这曾经是一个极端的国家，不仅是针对犹太人。然而现在它变成了一个和平力量。这一点我至今仍在消化、理解。</p>
+<p>
+<b>德国之声：报道像您这样的纳粹恐怖的时代见证人有多重要？很多可以讲述那段历史的人都已经去世了。</b></p>
+<p>
+克吕格：我认为，对"很快我们就再也没有能讲述那段历史的人"的担忧是夸大其词和不必要的。数百年来，人们一直从史料中学习，未来也将如此。你们不需要我们。如果想要记住，你们就会记住。如同我们的讲述一样，你们年轻人的意愿，在其中也发挥着同样大的作用。</p>
+<p>
+<i>克吕格（</i><i>Ruth Klüger </i><i>）1931年出生于维也纳。她和母亲共同经历了特莱西恩施塔特、奥斯威辛和克日斯特科维采三个集中营。她1947年移民美国，先在加州大学柏克莱分校求学，而后在普林斯顿、德国哥廷根等校教授日尔曼文学。作为作家，她凭借1992年出版的《继续活着》一书博得盛誉。如今，她生活在美国加州。</i></p>
+<p>
+<b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hkmd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">克里访问后，美中制裁朝鲜犹存分歧</a>
 </h2>
 <p>
@@ -81,7 +151,7 @@
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hkmf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">电动汽车    减少雾霾的战斗机？</a>
 </h2>
@@ -769,74 +839,6 @@ rechts
 。对迫切需要进行的经济改革，他们的态度会更加谨慎，但是绝不会忽略。因为经济发展对党的合法性来说至关重要。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hk84?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国网民数量：6.88亿</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)中国互联网络信息中心每年都会发布一次网络发展状况统计报告。本年度的数据显示，中国网民规模较上一年新增3951万，且增速也比2014年提升1.1个百分点。同时，使用手机上网的中国网民数量惊人，占全部网民的90.1%。其中，更有1.27亿网民只使用手机上网。</p>
-<p>
-报告指出，随着手机上网的网民数量迅速上升，移动互联网应用的需求不断被激发。其中一个显著的增长点就是手机网上支付业务。截至2015年底，使用手机支付业务的用户规模达到3.58亿，较上一年猛增了64.5%。此外，使用网络医疗业务的中国网民数量也已经达到了1.52亿，1.1亿网民通过互联网使用在线教育服务。网络预约出租车业务的用户规模也已经有9664万人。</p>
-<p>
-需求的上升也带来了供给的扩大。2015年底，全中国的网站总数为423万，较前一年大幅增长了88万；网页数量更是首次突破2000亿。报告还指出，目前，中国国家顶级域名".cn"的注册总数达到1636万，超越了德国的".de"，成为了全球注册保有量第一的国家级顶级域名。</p>
-<p>
-腾讯公司副总裁谢呼在1月初曾经在一次公开演讲中估算，在中国的GDP中，互联网经济目前大约占比7%。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19005236/18074762" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18074762_404,00.jpg" alt="China Zensur Messenger App" title="如果国际巨头没有被墙，腾讯等本土企业是否还会拥有如此大的发展机遇？"></a>
-<p>如果国际巨头没有被墙，腾讯等本土企业是否还会拥有如此大的发展机遇？</p>
-</div> 
-<p>
-<b>"墙"对互联网经济构成阻碍</b></p>
-<p>
-中国互联网产业飞速增长的同时，当局对网络的管制、屏蔽力度也没有放松。2015年，欧盟中国商会曾经公开表示，中国当局对互联网的全面控制对企业发展形成严重的遏制，也会使企业对科技和研发的投资陷入停滞。欧盟商会的一项调查显示，86%的在华欧洲企业认为，网络封锁对企业的业务发展造成了限制。商会主席武特克(Jörg Wuttke)还曾特别指出，许多中国本土企业也对互联网封锁表示不满，"而面向国际市场的企业恰恰应该是未来几年推动中国经济增长的重要力量之一。"</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BC%BA%E8%B0%83%E7%BD%91%E7%BB%9C%E4%B8%BB%E6%9D%83-%E6%9C%89%E6%82%96%E4%BA%8E%E4%BA%92%E8%81%94%E7%BD%91%E7%90%86%E5%BF%B5/a-18921056" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">强调网络主权 有悖于互联网理念？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在媒体与网络受到严格审查和管控的中国，一场官方主持的网络主题盛会展开了。与会的中国一把手习近平强调“网络主权”，推出了一个全球网络治理的“中国方案”。 (16.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B8%AD%E5%9B%BD%E7%9A%84%E7%BD%91%E7%BB%9C%E4%B8%BB%E6%9D%83%E5%9C%A8%E5%93%AA%E9%87%8C/a-18926603" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：中国的“网络主权”在哪里？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>为期三天的第二届世界互联网大会在浙江乌镇落下帷幕。德国墨卡托中国研究中心的网络问题专家龙纳诚对德国之声解读习近平提出的"网络主权"、"网络治理"等概念。 (18.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E5%95%86%E4%BC%9A%E7%BD%91%E7%BB%9C%E5%B0%81%E9%94%81%E9%98%BB%E7%A2%8D%E5%9C%A8%E5%8D%8E%E6%AC%A7%E4%BC%81%E4%B8%9A%E5%8A%A1/a-18251892" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟商会：网络封锁阻碍在华欧企业务</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国政府对于互联网的控制不断收紧。数周以来，用于绕过网络封锁的翻墙软件遭到严重干扰。如今欧盟商会也发出了抱怨，表示在华欧洲企业的运营因网络封锁而受到负面影响。 (12.02.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-一名不愿具名的中国软件开发人员则对德国之声表示，目前，中国的开发人员技术社区已经和国际上的知名社区存在一些沟通障碍，"这其中固然有语言的因素，但是'墙'的负面作用其实是相当大的。"他强调，技术交流方面的阻碍，最终会影响整个产业的创新能力。</p>
-<p>
-这名开发人员同时还认为，即便在短期内，'墙'的存在也会对中国本土互联网企业的业务构成不利影响，"比如不久前，国内一个开发团队做了一个基于JS的统计功能插件，在国际性的技术社区Github上一度排名第一，并且被许多国外的项目所使用。这说明中国的互联网产业其实是可以有国际竞争力的。"他进一步指出，由于"墙"造成的隔绝环境，许多从业人员长期以来只考虑国内市场的需求，而忽略了拓展国际竞争力。"所以很多开发团队根本不会想到将自己的产品、代码放到Github这样的国际性社区上进行交流。"</p>
-<p>
-他表示，固然，谷歌、Facebook等国际网络巨头被墙，给了百度、腾讯巨大的发展机会，"但是我们不能就此去拔高'墙'的正面意义。从技术进步角度而言，竞争对手被墙绝不是好事情。此外，'墙'让不少开发人员缺乏国际视野，使得中国缺少具备全球意义的网络企业。"</p>
 
 </p>
 <p>
