@@ -70,7 +70,7 @@
 <strong><em>使用我们的App，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></strong></p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HkwK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马其顿关闭与希腊边境</a>
 </h2>
@@ -422,7 +422,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hkl1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">透明国际：光抓坏人治标不治本</a>
 </h2>
@@ -573,7 +573,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HkcF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">当狂欢节遇到难民潮</a>
 </h2>
