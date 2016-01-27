@@ -21,7 +21,7 @@
 </h2>
 <p>发表在英国《皇家天文学会月报》上的报告说，这颗行星由气体组成，距离恒星大约1万亿公里，是地球所在太阳系矮行星冥王星到太阳距离的140倍。</p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_football_ramires_suning" target="bbc-mirror">巴西国脚拉米雷斯从切尔西转会江苏苏宁</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>越南共产党代会选举现任领导人阮富仲继续留任越共总书记。被认为是改革派的现任总理阮晋勇出局。72岁的阮富仲被普遍视为是“亲中派”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_vietnam_partycongress" target="bbc-mirror">越共新领导出炉“亲中”阮富仲留任总书记</a>
 </h2>
 <p>越南共产党代会选举现任领导人阮富仲继续留任越共总书记。被认为是改革派的现任总理阮晋勇出局。72岁的阮富仲被普遍视为是“亲中派”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_oregon_armed_protesters_arrest" target="bbc-mirror">美国反政府民兵与执法人员冲突1死1伤</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>英国人讲解中国春节习俗，雾里看花。中国资本外流如何止泻，隔岸支招。这是今天英国报章上值得一读的内容。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_tank_man_pics_acquisition" target="bbc-mirror">中资收购美图片库“六四”照片命运堪忧</a>
 </h2>
