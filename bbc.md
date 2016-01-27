@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_world_corruption_transparency_ranking" target="bbc-mirror">透明国际：中国清廉指数有轻微上升</a>
+</h2>
+<p>透明国际（Transparency International）发表的2015年清廉指数（CPI）显示，中国在168个国家中的排名上升了17位，但是评估指数的上升并不明显。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_health_china_cancer" target="bbc-mirror">最新研究：每天7500名中国人因癌症死亡</a>
 </h2>
 <p>根据最新研究，中国去年约有430万人确诊患上癌症，另有280万人因癌症去世。研究人员表示，慢性感染、吸烟及污染都是导致中国癌症个案急速上升的原因。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>意大利政府为迎接到访的伊朗总统鲁哈尼，在鲁哈尼参加活动的卡比托利欧博物馆遮盖起了一些古代裸体塑像，引起嘲笑和批评。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_china_sweden_dalin" target="bbc-mirror">遭中国驱逐的人权活动人士达林返回瑞典</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_china_business_suicide" target="bbc-mirror">中国长江证券前董事长杨泽柱坠楼身亡</a>
 </h2>
 <p>中国长江证券前董事长杨泽柱坠楼身亡。根据媒体报道，杨泽柱目前因涉嫌违纪，正停职接受当局调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_hkreview_hk_book_control" target="bbc-mirror">香港观察：言论自由与诽谤官司</a>
-</h2>
-<p>言论自由与诽谤官司，有时相伴而至，如影随形，反应了自由与法制的关系，即任何自由都是在法律制约下的相对自由。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
