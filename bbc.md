@@ -63,7 +63,7 @@
 </h2>
 <p>苹果在去年12月26日截止的财政季度，也就是开始出售iPhone 6S和6S Plus的第一个完整财政季度里，售出7480万台iPhone，同上年同期的7450万台相比，仅增长了0.4%。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_rouhani_italy_statues" target="bbc-mirror">意大利迎接伊朗总统鲁哈尼遮盖裸体雕塑</a>
 </h2>
