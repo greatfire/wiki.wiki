@@ -63,7 +63,7 @@
 </h2>
 <p>台湾总统府发言人星期三（1月27日）表示，在天气状况许可的前提下，马英九总统将在周四前往南沙太平岛视察，宣示对南海的主权。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_apple_iphone_sale" target="bbc-mirror">苹果iPhone销售量出现上市以来最低增长</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>达林在星期二（1月26日）通过瑞典广播电台说，“我能够回来当然非常高兴，但是我的三个同事和密友仍遭关押，而且看不到迅速解决问题的前景。”</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_denmark_refugee_vote" target="bbc-mirror">丹麦议会通过新法律将收缴难民随身财物</a>
 </h2>
