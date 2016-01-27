@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160127/c27db-markets/" target="nyt-mirror">中国股市跌至13个月来最低点，亚洲股市普跌</a>
+</h2>
+<p>中国股市周二跌至13个月来最低点。经济发展中的深层问题突显：钢铁、煤炭等产业产能过剩，资本外逃严重。央行周二宣布展开大规模资金投放操作。                Johannes Eisele/Agence France-Presse — Getty Images                上海的一个证券交易所。中国股市周二下跌超过6%。                香港——本周二，中国股市遭受重挫，越来越多的证据暴露出中国经济的深层问题，与此同时，中国央行将巨额资金注入了银行系统。在周二的暴跌中，中国股市创下了13个月来的新低。在此之前，作为全球经济健康状况指标之一的油价出现下挫...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160127/c27chinaecon/" target="nyt-mirror">中国统计局局长被查，官方经济数据又添疑云</a>
 </h2>
 <p>中国国家统计局局长王保安涉嫌“严重违纪”，正接受调查。消息加重了外界对中国经济数据的怀疑。有学者认为中国经济增长可能远不及官方宣称的6.9%。                European Pressphoto Agency                国家统计局局长王保安上周在新闻发布会上。                香港——随着中国经济增长以震惊世界的速度放缓，中国经济数据的真实性也越来越多地受到怀疑。对负责统计的官员的新近调查不太可能激发人们对中国数字的信心。共产党的反腐败委员会于周二晚间宣布，中国国家统计局负责人因政府称之为“严重违纪”的问题，正在接受调查。现在还不清楚对统计局...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160125/t25academy/" target="nyt-mirror">白人主宰的奥斯卡该怎样提升种族多样性</a>
 </h2>
 <p>今年的奥斯卡最佳表演奖再次被白人垄断，奥斯卡因为严重缺乏种族多样性而遭到批评和抵制。美国电影艺术与科学学院计划改革，可能的方案包括扩大提名名额和投票者群体。                Kevin Winter/Getty Images                上周，洛杉矶，在公布第88届奥斯卡奖提名人的仪式上，演员约翰·卡拉辛斯基和学院主席谢丽尔·布恩·艾萨克斯共同宣布获最佳导演提名的人选。                洛杉矶——知情人士周三表示，美国电影艺术与科学学院(The Academy of Motion Picture Arts and Sciences)预计最早将于下周...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160125/tc25app/" target="nyt-mirror">不想开Uber？也可以回家做饭</a>
-</h2>
-<p>在北上广深等城市，一些主妇、退休长者和烹饪爱好者正在利用家厨共享应用平台，给附近写字楼里的白领做家常饭。共享经济下的互联网化给餐饮服务和食品安全打开了新窗口。                Courtesy of Home-Cooked                打包好的菜                                    Courtesy of Home-Cooked                    “回家吃饭”CEO唐万里与联合创始人谭婧                                        Courtesy of Home-Cooke...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
