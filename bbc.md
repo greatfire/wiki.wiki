@@ -57,7 +57,7 @@
 </h2>
 <p>盖茨旗下图库被中国公司收购，其中包括六四事件等历史照片。前六四学生领袖王丹和吾尓开希表示，本次收购意味着中共审查扩大到全球范围。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160127_uk_hinkley_edf" target="bbc-mirror">法国EDF“推迟”对英欣克利核电决策</a>
 </h2>
@@ -69,13 +69,13 @@
 </h2>
 <p>2016是文化大革命发动50周年，结束四十周年。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160127_coc_cultural_revolution" target="bbc-mirror">大家谈中国：独立思考是对文革结束40周年最好纪念</a>
 </h2>
 <p>今年是文化大革命发动50周年，结束40周年。 我们共同见证了这个伟大时代的荒谬，而历史的旁批是我们的冷漠与无力。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160127_fooc_job_cuts_uniting_workers" target="bbc-mirror">记者来鸿：下岗—中英炼钢工人的共同命运</a>
 </h2>
@@ -93,19 +93,19 @@
 </h2>
 <p>透明国际发表2015年清廉指数，中国在168个国家中的排名上升17位，排在第83位，与贝宁、哥伦比亚、利比里亚和斯里兰卡等国并列。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_world_corruption_transparency_ranking" target="bbc-mirror">透明国际：中国清廉指数微升排83位</a>
 </h2>
 <p>透明国际发表2015年清廉指数，中国在168个国家中的排名上升17位，排在第83位，与贝宁、哥伦比亚、利比里亚和斯里兰卡等国并列。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_world_corruption_transparency_ranking" target="bbc-mirror">透明国际：中国清廉指数有轻微上升</a>
 </h2>
 <p>透明国际（Transparency International）发表的2015年清廉指数（CPI）显示，中国在168个国家中的排名上升了17位，但是评估指数的上升并不明显。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_health_china_cancer" target="bbc-mirror">最新研究：每天7500名中国人因癌症死亡</a>
 </h2>
