@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_france_minister_resign" target="bbc-mirror">法国司法部长因反对反恐立法新建议辞职</a>
+</h2>
+<p>在法国司法部长托比拉宣布辞职之后不久，法国总理瓦尔斯向议会提交了有关剥夺被认定犯有恐怖罪行的犯罪分子国籍的立法建议，供议会讨论。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_human_rights_russa_china" target="bbc-mirror">人权观察指俄中惧怕挑战打压公民社会</a>
+</h2>
+<p>人权观察组织在年度全球报告中指俄罗斯和中国正在大力打压公民社会，与此同时欧盟应付移民危机的努力正危及到他们的核心价值。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160127_vid_vietnam_state_firm_challenge" target="bbc-mirror">视频：越南经济改革 国企所面临的挑战</a>
 </h2>
 <p>跟中国类似，越南也面临国企改革和改造问题。越南国企在经济中占据非常重要的位置，但是越南国企的改革到底能被允许走多远呢？</p>
@@ -124,18 +136,6 @@
 <p>透明国际（Transparency International）发表的2015年清廉指数（CPI）显示，中国在168个国家中的排名上升了17位，但是评估指数的上升并不明显。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_health_china_cancer" target="bbc-mirror">最新研究：每天7500名中国人因癌症死亡</a>
-</h2>
-<p>根据最新研究，中国去年约有430万人确诊患上癌症，另有280万人因癌症去世。研究人员表示，慢性感染、吸烟及污染都是导致中国癌症个案急速上升的原因。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_hongkong_hku_conflict" target="bbc-mirror">李国章首次主持香港大学校委会会议遇学生通宵围堵</a>
-</h2>
-<p>香港大学校委会新任主席李国章首次主持会议，引起几百学生及示威人士到场围堵，事件扰攘至深夜。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
