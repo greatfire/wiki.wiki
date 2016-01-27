@@ -33,7 +33,7 @@
 </h2>
 <p>香港大学校委会新任主席李国章首次主持会议，引起几百学生及示威人士到场围堵，事件扰攘至深夜。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_taiwan_china_housing" target="bbc-mirror">特写：两岸年轻人的“租房正义”</a>
 </h2>
@@ -107,6 +107,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_hk_booksellers" target="bbc-mirror">英国议员敦促查明香港书店人员失踪案</a>
+</h2>
+<p>两位英国议员就铜锣湾书店5名职员可能在大陆被押公开表态，呼吁尽快查明他们的下落。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_tw-director_linboxun" target="bbc-mirror">台湾导演林伯勋珠海遇袭遭痛打重伤昏迷</a>
 </h2>
 <p>41岁台湾导演林伯勋在珠海地区遭流浪汉袭击，以利器猛力攻击头部、眼睛，目前在广东中山大学附属第五医院抢救，意识不清病危。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160126_vd_asia_frozen" target="bbc-mirror">航空视频：亚洲东部万里冰封</a>
 </h2>
 <p>航空摄影显示冷锋横扫东亚国家，许多河流湖泊被冰冻。严寒已经导致数十人死亡，6万多名游客在韩国被困。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160126_china_business_suicide" target="bbc-mirror">中国长江证券前董事长杨泽柱坠楼身亡</a>
-</h2>
-<p>中国长江证券前董事长杨泽柱坠楼身亡。根据媒体报道，杨泽柱目前因涉嫌违纪，正停职接受当局调查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
