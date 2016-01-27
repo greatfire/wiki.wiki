@@ -39,7 +39,7 @@
 </h2>
 <p>最新研究显示，白天不停浏览社交网站的人，夜晚容易出现睡眠障碍。有睡眠问题者可能将社交媒体当成打发时间的消遣方式。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_vietnam_nguyen_phu_trong_profile" target="bbc-mirror">新闻人物：再度执掌越共的阮富仲</a>
 </h2>
