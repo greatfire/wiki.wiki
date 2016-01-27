@@ -27,15 +27,21 @@
 </h2>
 <p>英国最大钢厂宣布裁员时，记者正在走访不久前关停的杭州钢铁基地，慨叹在全球市场相互竞争的中英工人，面临如此相同的遭遇。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_hongkong_icac_row" target="bbc-mirror">香港不起诉前廉政专员汤显明涉嫌腐败案</a>
 </h2>
 <p>香港律政司宣布，由于没有合理定罪机会，决定不对前廉政专员汤显明涉嫌贪污腐败案件提起公诉。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_world_corruption_transparency_ranking" target="bbc-mirror">透明国际：中国清廉指数微升排位83</a>
+</h2>
+<p>透明国际发表2015年清廉指数，中国在168个国家中的排名上升17位，排在第83位，与贝宁、哥伦比亚、利比里亚和斯里兰卡等国并列。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_world_corruption_transparency_ranking" target="bbc-mirror">透明国际：中国清廉指数微升排83位</a>
 </h2>
 <p>透明国际发表2015年清廉指数，中国在168个国家中的排名上升17位，排在第83位，与贝宁、哥伦比亚、利比里亚和斯里兰卡等国并列。</p>
 <p>
@@ -93,13 +99,13 @@
 </h2>
 <p>台湾总统府发言人星期三（1月27日）表示，在天气状况许可的前提下，马英九总统将在周四前往南沙太平岛视察，宣示对南海的主权。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_apple_iphone_sale" target="bbc-mirror">苹果iPhone销售量出现上市以来最低增长</a>
 </h2>
 <p>苹果在去年12月26日截止的财政季度，也就是开始出售iPhone 6S和6S Plus的第一个完整财政季度里，售出7480万台iPhone，同上年同期的7450万台相比，仅增长了0.4%。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_rouhani_italy_statues" target="bbc-mirror">意大利迎接伊朗总统鲁哈尼遮盖裸体雕塑</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_russia_us_putin_corruption" target="bbc-mirror">美国指普京腐败 莫斯科要求美方拿出证据</a>
 </h2>
 <p>美国财政部说，俄罗斯总统普京腐败，克林姆林宫要求美方提供证据。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160126_zika_explainer_correct" target="bbc-mirror">视频：茲卡病毒感染蔓延美洲</a>
-</h2>
-<p>茲卡病毒感染引起低烧、结膜炎和头痛等症状。目前已经在加勒比、南美洲和北美洲发现了这种病毒传染。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
