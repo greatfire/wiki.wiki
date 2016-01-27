@@ -104,7 +104,7 @@
 </h2>
 <p>多亏了萨拉·佩林，让我们知道，女性真的是与男性平等的；她们中间，也会出一些狂悖无知、贪婪虚伪、满口昏话的政客。                Sam Hodgson for The New York Times                上周，萨拉·佩林在艾奥瓦支持了特朗普。                                    Fred R.Conrad/The New York Times                     莫琳·多德                    华盛顿——要确定哪个地方更愚昧，这是一个艰难的抉择：是好莱坞，还是沙特阿拉伯？沙特阿拉伯实行...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160126/t26well-melatonin/" target="nyt-mirror">褪黑素真能解决睡眠问题吗？</a>
 </h2>
