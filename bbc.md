@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_tank_man_pics_acquisition" target="bbc-mirror">中资收购美图片库“六四”照片命运堪忧</a>
+</h2>
+<p>盖茨旗下图库被中国公司收购，其中包括六四事件等历史照片。前六四学生领袖王丹和吾尓开希表示，本次收购意味着中共审查扩大到全球范围。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160127_coc_cultural_revolution" target="bbc-mirror">大家谈中国： 独立思考是对文革结束四十周年最好纪念</a>
 </h2>
 <p>2016是文化大革命发动50周年，结束四十周年。</p>
@@ -75,13 +81,13 @@
 </h2>
 <p>居者有其屋本是年轻人奋斗的梦想。但现在两岸高居不下的房价让青年们想也不敢想。一套房，两个人，三餐饭，四季衣裳的生活理想，似乎第一步就难以实现。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_taiwan_china_housing" target="bbc-mirror">特写：两岸年轻人的“居住正义”</a>
 </h2>
 <p>居者有其屋本是年轻人奋斗的梦想。但现在两岸高居不下的房价让青年们想也不敢想。一套房，两个人，三餐饭，四季衣裳的生活理想，似乎第一步就难以实现。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_china_us_kerry" target="bbc-mirror">美国国务卿克里访华商讨朝鲜核问题</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_denmark_refugee_vote" target="bbc-mirror">丹麦议会通过新法律将收缴难民随身财物</a>
 </h2>
 <p>批评人士已经把丹麦的这一新措施同第二次世界大战期间纳粹收缴犹太人财物的行动相提并论，发出了严厉的批评。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/01/160127_focusonchina_economy" target="bbc-mirror">透视中国：经济“硬着陆”还是“软着陆”？</a>
-</h2>
-<p>中国股市下跌、经济减速受到国际上高度的关注，中国经济放缓被指为全球经济面临的挑战之一。 中国经济可能硬着陆吗？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
