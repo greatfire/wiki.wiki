@@ -21,7 +21,7 @@
 </h2>
 <p>欧盟委员会在一份报告草案中指出，希腊“严重忽略”了其对欧盟申根区的外部边界的控制义务。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_france_minister_resign" target="bbc-mirror">法国司法部长因反对反恐立法新建议辞职</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>美国警方表示已逮捕占领俄勒冈州野生动物保护区的武装民兵领袖，一民兵在枪战中被打死。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_press_reveiw" target="bbc-mirror">英媒：中国如何过猴年？如何控制资本外流？</a>
 </h2>
