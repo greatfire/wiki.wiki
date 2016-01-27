@@ -39,7 +39,7 @@
 </h2>
 <p>英国人讲解中国春节习俗，雾里看花。中国资本外流如何止泻，隔岸支招。这是今天英国报章上值得一读的内容。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_tank_man_pics_acquisition" target="bbc-mirror">中资收购美图片库“六四”照片命运堪忧</a>
 </h2>
@@ -51,11 +51,17 @@
 </h2>
 <p>有报道说，法国电力公司（EDF）董事会可能会推迟就英国欣克利角核电站投资决策。这可能会涉及到中国对英投资最大项目。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160127_coc_cultural_revolution" target="bbc-mirror">大家谈中国： 独立思考是对文革结束四十周年最好纪念</a>
 </h2>
 <p>2016是文化大革命发动50周年，结束四十周年。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160127_coc_cultural_revolution" target="bbc-mirror">大家谈中国：独立思考是对文革结束40周年最好纪念</a>
+</h2>
+<p>今年是文化大革命发动50周年，结束40周年。 我们共同见证了这个伟大时代的荒谬，而历史的旁批是我们的冷漠与无力。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -99,13 +105,13 @@
 </h2>
 <p>香港大学校委会新任主席李国章首次主持会议，引起几百学生及示威人士到场围堵，事件扰攘至深夜。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_hongkong_hku_conflict" target="bbc-mirror">港大校长马斐森谴责学生围堵校委会成员行动</a>
 </h2>
 <p>香港大学校长马斐森星期三（1月27日）发表声明，谴责学生周二晚上围堵校委会成员的行动，斥责他们的行为妄顾校委成员、大学职员及保安人员的人身安全。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_taiwan_china_housing" target="bbc-mirror">特写：两岸年轻人的“租房正义”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_china_us_kerry" target="bbc-mirror">克里：中美须设法解决朝鲜与南海问题</a>
 </h2>
 <p>美国国务卿克里在北京会晤中国外长王毅时说，中美两国必须在朝鲜核问题与南海争端上“寻求途径往前走”。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_tennis_anti_corruption_review" target="bbc-mirror">网坛假球指控：管理机构将展开独立审查</a>
-</h2>
-<p>在媒体披露网球比赛长期存在假球现象后，多家网球管理机构联合宣布将独立复核这项运动的反腐败措施。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
