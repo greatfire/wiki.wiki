@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160127_solar_system_discovery" target="bbc-mirror">澳大利亚天文学家发现最大的恒星行星系</a>
+</h2>
+<p>发表在英国《皇家天文学会月报》上的报告说，这颗行星由气体组成，距离恒星大约1万亿公里，是地球所在太阳系矮行星冥王星到太阳距离的140倍。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_football_ramires_suning" target="bbc-mirror">巴西国脚拉米雷斯从切尔西转会江苏苏宁</a>
 </h2>
 <p>英超切尔西和中超江苏苏宁星期三（1月27日）同时发表声明，宣布了巴西籍足球运动员拉米雷斯从切尔西转会江苏苏宁的消息。</p>
@@ -57,13 +63,13 @@
 </h2>
 <p>国民党党主席补选，现任副总统吴敦义在截止时间为止并没有出来领表。前台北市长郝龙斌则是在脸书临时发文宣布“不参选”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160127_social_media_sleep" target="bbc-mirror">研究：经常浏览社交媒体会影响睡眠</a>
 </h2>
 <p>最新研究显示，白天不停浏览社交网站的人，夜晚容易出现睡眠障碍。有睡眠问题者可能将社交媒体当成打发时间的消遣方式。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_vietnam_nguyen_phu_trong_profile" target="bbc-mirror">新闻人物：再度执掌越共的阮富仲</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_hongkong_icac_row" target="bbc-mirror">香港不起诉前廉政专员汤显明涉嫌腐败案</a>
 </h2>
 <p>香港律政司宣布，由于没有合理定罪机会，决定不对前廉政专员汤显明涉嫌贪污腐败案件提起公诉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_world_corruption_transparency_ranking" target="bbc-mirror">透明国际：中国清廉指数微升排位83</a>
-</h2>
-<p>透明国际发表2015年清廉指数，中国在168个国家中的排名上升17位，排在第83位，与贝宁、哥伦比亚、利比里亚和斯里兰卡等国并列。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
