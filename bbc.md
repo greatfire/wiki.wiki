@@ -45,7 +45,7 @@
 </h2>
 <p>美国财政部说，俄罗斯总统普京腐败，克林姆林宫要求美方提供证据。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160126_zika_explainer_correct" target="bbc-mirror">视频：茲卡病毒感染蔓延美洲</a>
 </h2>
