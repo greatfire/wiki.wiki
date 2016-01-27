@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_vietnam_nguyen_phu_trong_profile" target="bbc-mirror">新闻人物：再度执掌越共的阮富仲</a>
+</h2>
+<p>在河内举行的越共第十二次代表大会上，72岁的阮富仲再次当选为越共总书记，成功获得连任。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_vietnam_partycongress" target="bbc-mirror">越共新领导出炉“亲中”阮富仲留任总书记</a>
 </h2>
 <p>越南共产党代会选举现任领导人阮富仲继续留任越共总书记。被认为是改革派的现任总理阮晋勇出局。72岁的阮富仲被普遍视为是“亲中派”。</p>
@@ -130,12 +136,6 @@
 <p>在媒体披露网球比赛长期存在假球现象后，多家网球管理机构联合宣布将独立复核这项运动的反腐败措施。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_south-china_sea_taiwan_ma-ying-jeou" target="bbc-mirror">马英九将在周四前往太平岛宣示对南海主权</a>
-</h2>
-<p>台湾总统府发言人星期三（1月27日）表示，在天气状况许可的前提下，马英九总统将在周四前往南沙太平岛视察，宣示对南海的主权。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
