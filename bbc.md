@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_hongkong_hku_conflict" target="bbc-mirror">李国章首次主持香港大学校委会会议遇学生通宵围堵</a>
+</h2>
+<p>香港大学校委会新任主席李国章首次主持会议，引起几百学生及示威人士到场围堵，事件扰攘至深夜。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_taiwan_china_housing" target="bbc-mirror">特写：两岸年轻人的“租房正义”</a>
+</h2>
+<p>居者有其屋本是年轻人奋斗的梦想。但现在两岸高居不下的房价让青年们想也不敢想。一套房，两个人，三餐饭，四季衣裳的生活理想，似乎第一步就难以实现。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_china_us_kerry" target="bbc-mirror">美国国务卿克里访华商讨朝鲜核问题</a>
 </h2>
 <p>美国国务卿克里在北京会晤中国外长王毅，商讨朝鲜核试验的后续问题，以及中国在南海的“错误行为”。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>苹果在去年12月26日截止的财政季度，也就是开始出售iPhone 6S和6S Plus的第一个完整财政季度里，售出7480万台iPhone，同上年同期的7450万台相比，仅增长了0.4%。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_rouhani_italy_statues" target="bbc-mirror">意大利迎接伊朗总统鲁哈尼遮盖裸体雕塑</a>
 </h2>
@@ -57,7 +69,7 @@
 </h2>
 <p>达林在星期二（1月26日）通过瑞典广播电台说，“我能够回来当然非常高兴，但是我的三个同事和密友仍遭关押，而且看不到迅速解决问题的前景。”</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_denmark_refugee_vote" target="bbc-mirror">丹麦议会通过新法律将收缴难民随身财物</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160126_coc_tw_mainlander" target="bbc-mirror">大家谈中国： 一个外省死灵魂的自诉</a>
 </h2>
 <p>现在台湾，外省人普遍失去了认同、尊严和人格。他怕共产党，怕民进党，怕学运，怕美国人。没有权力的他们感觉被鄙视、被忽视、被遗弃。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_denmark_migrant_vote" target="bbc-mirror">丹麦议会即将就没收难民财产法案投票</a>
-</h2>
-<p>丹麦议会即将就一项极具争议的法案投票。法案提议没收避难者拥有的现金和财务，以支付为他们提供生活保障的费用。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_malayasia_corruption_cleared" target="bbc-mirror">马来西亚总检察长撤销对总理受贿指控</a>
-</h2>
-<p>由马来西亚总理任命的总检察长，上任不久便宣布撤销了对总理纳吉布的受贿指控。 纳吉布此前被控将6.81亿美元“公款”转入自己的私人账户。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
