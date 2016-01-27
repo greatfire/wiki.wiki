@@ -52,7 +52,7 @@
 <table width="620"><tr><td>
 <b></p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.boxun.com/news/gb/taiwan/2016/01/201601270717.shtml" target="boxun-mirror">北京做法太过份：瑞典派调查组赴泰调查桂民海事件</a>
 </h2>
