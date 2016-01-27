@@ -27,7 +27,7 @@
 </h2>
 <p>美国警方表示已逮捕占领俄勒冈州野生动物保护区的武装民兵领袖，一民兵在枪战中被打死。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_tank_man_pics_acquisition" target="bbc-mirror">中资收购美图片库“六四”照片命运堪忧</a>
 </h2>
