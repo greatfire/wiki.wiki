@@ -21,7 +21,7 @@
 </h2>
 <p>发表在英国《皇家天文学会月报》上的报告说，这颗行星由气体组成，距离恒星大约1万亿公里，是地球所在太阳系矮行星冥王星到太阳距离的140倍。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_football_ramires_suning" target="bbc-mirror">巴西国脚拉米雷斯从切尔西转会江苏苏宁</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>人权观察组织在年度全球报告中指俄罗斯和中国正在大力打压公民社会，与此同时欧盟应付移民危机的努力正危及到他们的核心价值。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160127_vid_vietnam_state_firm_challenge" target="bbc-mirror">视频：越南经济改革 国企所面临的挑战</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>在河内举行的越共第十二次代表大会上，72岁的阮富仲再次当选为越共总书记，成功获得连任。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_vietnam_partycongress" target="bbc-mirror">越共新领导出炉“亲中”阮富仲连任总书记</a>
 </h2>
