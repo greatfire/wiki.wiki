@@ -32,7 +32,7 @@
 </h2>
 <p>苹果财报显示，第一财季iPhone销量增长不足1%，是2007年面世以来的最低纪录；季度总营收低于华尔街预期。未推出新热门设备的苹果正在经历成熟期的考验。                Eric Risberg/Associated Press                苹果首席执行官蒂莫西·D·库克去年在一个产品发布会上。                旧金山——苹果的iPhone已经正式进入了缓慢增长期。苹果本周二表示，在截至12月26日的第一财季，公司售出了7480万部iPhone，与上年同期7450万部相比，销量增长不到1%。这创下了iPhone自2007年面世以来的最低年同比增长...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160127/cc27take/" target="nyt-mirror">谁是最机智的肉食动物？（英文）</a>
 </h2>
@@ -122,7 +122,7 @@
 </h2>
 <p>去年底开馆的吴哥博物馆全景展示柬埔寨的历史文化。这座博物馆是由朝鲜艺术家担纲设计的。朝鲜的万寿台工作室不仅是唯一钦定为领袖塑像的艺术机构，也承接海外项目。                Luc Forsyth for The New York Times                人们在参观吴哥全景博物馆新展出的360度全景展品。                                    Luc Forsyth for The New York Times                    全景画描述的是12世纪的吴哥历史。图为全景画的一处细节。              ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160126/c26db-emerging/" target="nyt-mirror">新兴市场疲软引发基金投资者大逃亡</a>
 </h2>
