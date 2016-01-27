@@ -33,7 +33,7 @@
 </h2>
 <p>美国警方表示已逮捕占领俄勒冈州野生动物保护区的武装民兵领袖，一民兵在枪战中被打死。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_press_reveiw" target="bbc-mirror">英媒：中国如何过猴年？如何控制资本外流？</a>
 </h2>

@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160127/c27ten/" target="nyt-mirror">10美元头像换谁？美国人吵得不可开交</a>
+</h2>
+<p>美国准备把一位女性历史人物的肖像印在新版10美元上，没想到引来无数美国人的争论。有人抱怨为什么不换掉20美元上的杰克逊，为什么只把10美元留给女性。                Joe Raedle/Getty Images                1866年印行的1美元银币券上的玛莎·华盛顿                                    Top right and bottom left, Library of Congress; bottom right, The New York Times                    左上起顺时针：哈丽雅特·塔...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160127/c27zika/" target="nyt-mirror">对抗兹卡病毒的绝望方案：两年内不要生育</a>
 </h2>
 <p>兹卡病毒在萨尔瓦多肆虐。这种蚊媒疾病会导致婴儿小头症。巨大的防疫压力下，萨尔瓦多政府发出呼吁，建议民众推迟怀孕，2018年以前别要小孩。                Marvin Recinos/Agence France-Presse — Getty Images                圣萨尔瓦多附近，卫生部的一名雇员在对一处房屋进行防蚊消毒，以防止兹卡扩散。                                    Jose Cabezas/Reuters                    上周在索亚潘戈，卫生员消毒时，一个男人抱着孩子离开了家。在萨尔瓦多至少出现...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160126/c26africaecon/" target="nyt-mirror">中国经济放缓打碎“非洲梦”</a>
 </h2>
 <p>中国从非洲进口商品的总额去年下降了近40%。来自中国的需求曾经推动非洲各国经济增长，随着这种需求的衰减，被人们津津乐道的非洲崛起又显得渺茫了。                Rogan Ward/Reuters                中国宣布2015年来自非洲的进口下跌近40%。本月南非货币兰特跌至创纪录低点。                                    Joao Silva/The New York Times                    10月，赞比亚钦戈拉，在一个铜矿场的工人。随着大宗商品价格的走低，这个依靠铜矿出口的国家成了受灾最严重的非洲国...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160126/c26turkana/" target="nyt-mirror">史前大屠杀，人类的第一场战争？</a>
-</h2>
-<p>肯尼亚的考古发现呈现了一场狩猎、采集为生的部落之间的一次血腥屠戮：死者头颅被击碎，就连孕妇也被捆绑手脚，无情杀害。这就是人类的第一场战争吗？学者仍无定论。                Marta Mirazon Lahr                一个男人的骸骨在肯尼亚图尔卡纳湖沿岸发现。科学家称，骸骨有一万年前之久，有明显被钝工具击伤的痕迹。                                    Marta Mirazon Lahr                    在遗址中发现了一个女人的骨架。胎儿的骨架还保存在她的腹腔里。从她手脚的位置可以推测，她在罹难前可能遭...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
