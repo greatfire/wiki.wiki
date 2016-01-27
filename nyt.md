@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20160127/t27unbuttoned/" target="nyt-mirror">成耶？败耶？终于没有人再关注希拉里穿什么</a>
+</h2>
+<p>民主党辩论输赢尚无定论，但希拉里似乎在一个方面已经胜利：人们终于不再讨论她的着装。曾经的一身水果色被无趣暗淡的套装所取代，摆脱争议的同时也丢掉了她的时尚武器。                Travis Dove for The New York Times                （左起）伯尼·桑德斯、希拉里·克林顿和马丁·奥马利在NBC新闻频道举办的民主党总统候选人辩论会上。                                    Mandel Ngan/Agence France-Presse — Getty Images                    民主党...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160127/t27watchcollector/" target="nyt-mirror">一个台湾人与独立手表的表缘</a>
 </h2>
 <p>台湾人谢承晔从小迷恋手表，与妻子也是因为手表而结缘。从斯沃琪到限量独立手表，手表的魅力一直吸引着他。他还把艺术与雕塑结合，制作出售价1.2万美元的手表展示盒。                Sean Marc Lee for The New York Times                艾伦·谢和他的其中一款可上发条的展示盒。                                    Sean Marc Lee for The New York Times                    谢的收藏包括劳力士迪通拿（最左边）和定制的播威珐琅镶饰手表（右起第二个）。    ...</p>
@@ -141,12 +147,6 @@
 <p>手工编织带来的成就感可以减少压力和焦虑，甚至帮助控制体重。学校和监狱运用这项活动培养社会技能，一些机构还利用它辅助癌症的治疗。（中文网欢迎读者试译本文。）                Paul Rogers                                                                        作者简·E·布洛迪编织的一条毯子。                    摘要：手工活动带来的创造感可以帮助减少人们的压力和焦虑，由于双手同时被占据，把甜食放进嘴里的机会也相对变得更少。此外，学校和监狱运用这项活动培养社会技能，一些机构还利用织毛衣...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160126/c26dowd/" target="nyt-mirror">萨拉·佩林救了女权主义</a>
-</h2>
-<p>多亏了萨拉·佩林，让我们知道，女性真的是与男性平等的；她们中间，也会出一些狂悖无知、贪婪虚伪、满口昏话的政客。                Sam Hodgson for The New York Times                上周，萨拉·佩林在艾奥瓦支持了特朗普。                                    Fred R.Conrad/The New York Times                     莫琳·多德                    华盛顿——要确定哪个地方更愚昧，这是一个艰难的抉择：是好莱坞，还是沙特阿拉伯？沙特阿拉伯实行...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
