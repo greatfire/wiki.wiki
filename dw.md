@@ -17,6 +17,65 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HkwK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马其顿关闭与希腊边境</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E5%8D%B1%E6%9C%BA%E5%B7%B4%E5%B0%94%E5%B9%B2%E5%9B%BD%E5%AE%B6%E6%9C%89%E6%97%A0b%E8%AE%A1%E5%88%92/a-19002592" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">难民危机：巴尔干国家有无B计划？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>巴尔干国家正在为德国和奥地利结束对难民的“欢迎文化”做准备。这些国家也会仿效北边邻国，称自己别无选择。 (25.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%A9%AC%E5%85%B6%E9%A1%BF%E4%BF%AE%E9%93%81%E6%A0%8F%E6%8C%A1%E9%9A%BE%E6%B0%91%E5%BC%95%E5%8F%91%E5%86%B2%E7%AA%81/a-18881881" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">马其顿修铁栏挡难民引发冲突</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>继匈牙利和斯洛文尼亚之后，马其顿也开始在希腊边境修筑铁栏抵御来自非洲和亚洲的难民潮，此举引发了警察和难民的冲突，造成人员受伤。 (28.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E7%AB%99%E7%BA%AA%E5%AE%9E%E9%80%83%E4%BA%A1%E7%9A%84%E7%BB%88%E7%82%B9-%E6%96%B0%E7%94%9F%E7%9A%84%E5%BA%8F%E5%B9%95/a-18951485" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">难民站纪实：逃亡的终点 新生的序幕</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>2015年，德国接收逾100万名难民，超越原先估计的80万人。随着大批难民到达，也引发一些社会争议。不过，在争议声中，欢迎难民的工作仍在进行。记者走访科隆-波恩机场的难民中转站，实地了解他们的运作。 (02.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%BA%E4%BD%95%E9%9A%BE%E6%B0%91%E5%AF%B9%E4%BF%9D%E5%8A%A0%E5%88%A9%E4%BA%9A%E6%95%AC%E8%80%8C%E8%BF%9C%E4%B9%8B/a-18720579" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">为何难民对保加利亚敬而远之？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在一本以阿拉伯文撰写的《难民手册》中，保加利亚名列避难申请者应避免前往国家的第一位。书中指出，保加利亚国内的排外和对伊斯兰教的恐慌情绪不断蔓延。 (19.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+(德国之声中文网)靠近边境的希腊小镇依多美尼的警方向《明镜周刊》确认了马其顿关闭边境的消息。而德国《图片报》则获知，马其顿今后将每过12个小时开放一次边境，每次大约放入数百名来自叙利亚、伊拉克以及阿富汗的难民。目前，位于依多美尼的边境口岸积压了大约2400名难民。其中大约一半暂时居住在当地难民营中，其他难民则在附近一座加油站内栖身。</p>
+<p>
+上周，马其顿当局已经以多种理由临时关闭了多处希腊边境口岸。而从去年起，马其顿方面就加强了边防检控，只允许叙利亚、阿富汗以及伊拉克难民过境，且必须提交书面保证，承诺将继续前往德国或者奥地利。</p>
+<p>
+就在不久前，塞尔维亚关闭了马其顿边境，不再允许难民入境。而在难民辗转通往西欧的道路上，斯洛文尼亚、匈牙利此前都已经强化了边防检查，导致大量难民积压在巴尔干半岛。</p>
+<p>
+目前，欧盟各国正在商量，今后是否加强马希边境希腊一侧的边防检控。</p>
+<p>
+据欧盟估计，2015年，大约有85万难民是通过希腊进入欧洲的。但是，希腊国内的难民营仅能容纳大约1万人，该国的海岸警卫队以及边防机关正在超负荷工作。绝大多数难民都选择继续北上，穿过巴尔干国家前往西欧。</p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HkvE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体:远在阿富汗的中国利益</a>
 </h2>
 <p>
@@ -864,15 +923,6 @@ rechts
 侦探小说家莫克低估了他的国民。在脸书发帖后仅数小时，他又删除了它。"我太过于天真，对我的信函引发如此巨大的仇视和愤怒，是我始料未及的。不过，至少我叙述了我对事件的看法。"</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HkFy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国日本领跑全球高铁市场</a>
-</h2>
-<p>
-<p>
-就在十年前，全球高铁列车的产能，将近3/4都集中在欧洲。剩余的大约1/4则来自日本以及韩国。而到了2014年，市场格局发生了重大变化。全球年产量上升到了1100列，其中绝大部分产能都集中在中国。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>

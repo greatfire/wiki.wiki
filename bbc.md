@@ -81,7 +81,7 @@
 </h2>
 <p>英国人讲解中国春节习俗，雾里看花。中国资本外流如何止泻，隔岸支招。这是今天英国报章上值得一读的内容。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_tank_man_pics_acquisition" target="bbc-mirror">中资收购美图片库“六四”照片命运堪忧</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>有报道说，法国电力公司（EDF）董事会可能会推迟就英国欣克利角核电站投资决策。这可能会涉及到中国对英投资最大项目。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160127_coc_cultural_revolution" target="bbc-mirror">大家谈中国： 独立思考是对文革结束四十周年最好纪念</a>
 </h2>
