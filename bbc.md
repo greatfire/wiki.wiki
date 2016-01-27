@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_china_us_kerry" target="bbc-mirror">克里：中美须设法解决朝鲜与南海问题</a>
+</h2>
+<p>美国国务卿克里在北京会晤中国外长王毅时说，中美两国必须在朝鲜核问题与南海争端上“寻求途径往前走”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_south-china_sea_taiwan_ma-ying-jeou" target="bbc-mirror">马英九将在周四前往太平岛宣示对南海主权</a>
 </h2>
 <p>台湾总统府发言人星期三（1月27日）表示，在天气状况许可的前提下，马英九总统将在周四前往南沙太平岛视察，宣示对南海的主权。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160126_fooc_russia_syria" target="bbc-mirror">记者来鸿：俄国要在叙利亚打持久战？</a>
 </h2>
 <p>普京保证速战速决，叙利亚绝不会是阿富汗。记者随俄军报道发现，四个月了，天上在轰炸，地下在屯兵，看不到战事结束迹象。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160126_china_stock" target="bbc-mirror">逆回购无阻中国股市急跌　沪市再创新低</a>
-</h2>
-<p>上海与深圳股市在中国人民银行进行4400亿元人民币逆回购操作下仍暴跌收场，沪深股市跌幅超过6%。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
