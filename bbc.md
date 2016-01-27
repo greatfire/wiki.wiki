@@ -51,7 +51,7 @@
 </h2>
 <p>批评人士已经把丹麦的这一新措施同第二次世界大战期间纳粹收缴犹太人财物的行动相提并论，发出了严厉的批评。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160126_russia_us_putin_corruption" target="bbc-mirror">美国指普京腐败 莫斯科要求美方拿出证据</a>
 </h2>
