@@ -17,6 +17,68 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HkvE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体:远在阿富汗的中国利益</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)《南德意志报》以"一个新玩家"为题，注意到中国正在努力促成阿富汗各方和谈，并指出中国这样做，并非没有自身利益。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%98%BF%E5%AF%8C%E6%B1%97%E7%A7%B0%E6%AC%A1%E8%BD%AE%E5%92%8C%E5%B9%B3%E5%9B%9B%E6%96%B9%E4%BC%9A%E8%B0%88%E5%8F%96%E5%BE%97%E4%B8%80%E5%AE%9A%E8%BF%9B%E5%B1%95/a-18988084" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">阿富汗称次轮和平四方会谈取得“一定进展”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>阿富汗、巴基斯坦、中国和美国周一再次就重启塔利班和谈举行会晤。四方在会后发表联合声明，呼吁塔利班与阿富汗政府举行和平谈判。 (18.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%87%8D%E5%90%AF%E5%A1%94%E5%88%A9%E7%8F%AD%E5%92%8C%E8%B0%88-%E4%B8%AD%E5%9B%BD%E6%88%96%E6%88%90%E5%85%B3%E9%94%AE%E5%9B%A0%E7%B4%A0/a-18971536" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">重启塔利班和谈 中国或成关键因素</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国、美国、阿富汗和巴基斯坦本周一就重启与塔利班的和谈举行了会晤。有专家认为，在推动和谈方面，中国是理想的斡旋人。 (11.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+"上周日(1月24日)，阿富汗外长拉巴尼(Salahuddin Rabbani)开始对北京进行为期四天的访问，主要讨论中国在和谈中的角色。他周一会晤了中国外长王毅，而在上周，中国的阿富汗事务特使邓锡军前往喀布尔，参加由中国、美国、巴基斯坦以及阿富汗组成的协调小组会谈。"</p>
+<p>
+"中国与阿富汗有一条大约90公里长的边境线。而中国现在积极主动地介入邻国的冲突，则是新鲜事。过去，北京总是坚持不干涉他国内政原则，当一个被动的旁观者。……在阿富汗问题上，中国则认识到，美国全面撤军让阿富汗陷入一片混乱，而这种局面也很容易对中国造成不利影响。"</p>
+<p>
+"北京方面最主要的担心来自与新疆，担心跨国的恐怖主义以及极端伊斯兰主义影响。就在过去几年间，新疆多次发生暴力骚乱以及恐怖事件。分析人士指出，一方面，北京对维族文化以及宗教的压制策略对这些暴力事件负有责任，而中国境外的圣战思潮煽动，也同样是一大因素。" </p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19008284/18942567" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18942567_404,00.jpg" alt="Dim Sum in Bamboo Steamed Bowl"></a>
+
+</div> <p>
+<strong>"只靠中国菜是不够的"</strong></p>
+<p>
+<b>《世界报》</b>则以"外国人快来"为题，注意到了中国当局正有意松动对外国人的签证限制。作者指出，在中国，外国人比例非常低。现在中国这一人口大国又是出于什么原因需要人呢？</p>
+<p>
+"改革开放已经进行了35年，但是统计数据显示，在中国生活的外国人依然凤毛麟角。……在国际比较中，中国只有80万登记居住的外国人。这个13.6亿人口的大国，外国人比例只有0.06%。人口大国印度的外国居民比例是0.4%，将近中国的7倍。而发展中国家的平均值是1.6%，工业国家的平均外国人比例则是10.8%。比如德国：2014年12月31日登记在案的外国居民数量超过81.5万人，将近总人口的10%。"</p>
+<p>
+"现代德国的发展，从外国移民身上获益良多。北京政府现在想要转型成为创新型经济体，因此中国也必须在更好地融合外国人方面好好考虑。"</p>
+<p>
+作者进一步指出，中国目前还不是移民国家，少量的外国人还大多集中在个别几个大城市中。目前在华长期居住的20315名德国人中，大约8500人生活在上海，7000人生活在北京；而在德国生活的中国人，则超过11万名。</p>
+<p>
+文章末尾，作者写道："在上海或者广州生活的外国人，对中国菜非常满意。但仅靠中国菜，恐怕难以如北京当局所愿，吸引更多高素质外国人去中国生活。"</p>
+<p>
+[摘编自其他媒体的内容，不代表德国之声的观点或立场]</p>
+
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HkvE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">远在阿富汗的中国利益</a>
 </h2>
 <p>
@@ -77,7 +139,7 @@
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hknl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“德国已经改变”</a>
 </h2>
@@ -811,39 +873,6 @@ rechts
 <p>
 <p>
 就在十年前，全球高铁列车的产能，将近3/4都集中在欧洲。剩余的大约1/4则来自日本以及韩国。而到了2014年，市场格局发生了重大变化。全球年产量上升到了1100列，其中绝大部分产能都集中在中国。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HkDh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：关于硬着陆的讨论与天价外援</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）2016年的开局对于中国经济来说绝非顺利，股市动荡，人民币贬值，而官方公布的2015年经济增长率也跌到了25年来的最低点。在这样的背景下，关于中国经济"硬着陆"将无法避免的预言也甚嚣尘上。德国《商报》（Handelsblatt）周二一期的"亚洲商业洞察"专版上（Asia Business Insights）发表题为《中国的新常态》的文章，援引专家分析指出，所谓的"硬着陆"应该不太可能出现，但是中国经济局面肯定会发生变化。</p>
-<p>
-汇丰银行（德国）有限公司的董事会发言人冯·施迈托夫（Carola Gräfin von Schmettow）女士在该银行与《商报》联合主办的"亚洲商业洞察"年会上表示，有关中国经济崩溃的预言都过分夸大其辞。"恰恰相反，中国对于投资者和企业来说，仍然是富有吸引力的。增长速度的放缓是中国政府推行的改革所必然导致的结果。"</p>
-<p>
-文章继续分析道，中国人的消费热情仍然十分"给力"："尽管去年夏天出现了股市的崩盘，但内需消费仍然在经济总产值中占了大约66%的比例。这是2000年以来的最高比例。施迈托夫也强调，居民的富裕水平仍在继续提高。"</p>
-<p>
-为了在国际竞争中取得成功，北京致力于对经济进行革新。"在中国制造2025的口号之下，中国希望向德国这样的工业国家看齐。柏林墨卡托中国研究中心主任韩博天（Sebastian Heilmann）指出，'中国企业将会给德国构成前所未有的激烈竞争。'不过这条道路是否会成功，还很难确定。……更多的还是中国企业学习欧洲经验：比如德国就是中国发展工业4.0所希望借鉴的范本。"</p>
-<p>
-不过，《商报》的记者在最后还是提出了一个假设，万一到头来中国还是硬着陆了怎么办？它会给欧洲乃至世界带来什么影响呢？文章在结尾援引了汇丰银行新兴市场研究专家艾瑟尔（Bernhard Esser）的判断，即中国现在的状况和上世纪80年代末的日本类似。"当时日本作为崛起中的经济强国遭遇萧条，但是全球经济并未因此受到重创。所以艾瑟尔预测：如果中国也出现类似局面，其对世界经济的影响应该还是可以预见的。"</p>
-<p>
-<b>中甲俱乐部何以天价"买进"外援</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19005585/18593534" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18593534_404,00.jpg" alt="FC Bayern München in China" title="很多中国球迷更愿意关注高水平的欧洲赛事，比如德甲——图为一位年轻的拜仁球迷。"></a>
-<p>很多中国球迷更愿意关注高水平的欧洲赛事，比如德甲——图为一位年轻的拜仁球迷。</p>
-</div>
-<p>《南德意志报》在线版（sueddeutsche.de）周二则关注了不久前公布的一则足球运动员转会消息：23岁的前锋球员格乌瓦尼奥（Geuvânio）以1100万欧元的创纪录转会费离开巴甲桑托斯俱乐部（Santos），加盟中甲球队天津权健。而令人不解的是，一个中甲俱乐部怎么会有如此雄厚的资金实力去引进外援呢，尤其是在此前已经出资500万欧元买进了另一位巴西球员贾德森（Jadson）的情况下？文章接着就指出答案所在："权健自然医学。这个2004年才成立的公司经营传统中医学药品。……显然其产品得到了很多顾客的青睐，才使其具备了雄厚的资金基础，能够去赞助--或者说控制一家足球俱乐部。"</p>
-<p>
-然而作者笔锋一转接着反问道："身价上千万的格乌瓦尼奥显然是不用为自己的薪水操心了。但问题是，这名巴西球员在中国究竟能够获得多少关注呢？中国人当中球迷虽大有人在，但是很多本地的俱乐部水平实在太差，大家一般都会选择观看中超联赛，而不是中甲。在去年的阅兵式期间，北京的足球体育场甚至在赛季进行中就被当作了参加阅兵的装甲车的临时停车场，可见足球的地位在中国还有待提升。"</p>
-<p>
-<i>[</i><i>摘编自其它媒体，不代表德国之声观点</i><i>]</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
