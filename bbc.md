@@ -21,13 +21,13 @@
 </h2>
 <p>发表在英国《皇家天文学会月报》上的报告说，这颗行星由气体组成，距离恒星大约1万亿公里，是地球所在太阳系矮行星冥王星到太阳距离的140倍。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_football_ramires_suning" target="bbc-mirror">巴西国脚拉米雷斯从切尔西转会江苏苏宁</a>
 </h2>
 <p>英超切尔西和中超江苏苏宁星期三（1月27日）同时发表声明，宣布了巴西籍足球运动员拉米雷斯从切尔西转会江苏苏宁的消息。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_eu_greece_border" target="bbc-mirror">欧盟指责希腊“严重忽略”控制边界义务</a>
 </h2>
