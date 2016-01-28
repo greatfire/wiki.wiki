@@ -32,7 +32,7 @@
 </h2>
 <p>移动端广告业务强劲，日常用户持续增加，销售收入和利润均大幅攀升，远超华尔街预期。在主要竞争对手境遇不佳的大环境下，Facebook交出了令投资者满意的业绩。                    Shirish Shete/Press Trust of India                    Facebook首席执行官马克·扎克伯格                    休了两个月产假来陪伴刚出生的女儿之后，马克·扎克伯格(Mark Zuckerberg)回归工作。事实证明，生意非常地兴旺。本周三，扎克伯格的公司Facebook公布季报，营收再一次飙升。由于移动端广告业务的强劲表现和...</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160128/cc28bits-alphabet/" target="nyt-mirror">人类又输给了AI，这次是围棋（英文）</a>
 </h2>
@@ -56,7 +56,7 @@
 </h2>
 <p>两国外长在京会面后，中国声明支持阿富汗和平进程。此番表态被认为是中国对促成阿政府与塔利班恢复谈判的承诺。美国与阿富汗一直希望中国发挥更大作用。                Pool photo by Mark Schiefelbein                周二，北京外交部，中国外交部长王毅（左）与阿富汗外长拉巴尼。                北京——中国外交部表示，中国官员正在敦促阿富汗政府重启与塔利班的和平谈判，此前，双方的最后一轮讨论已崩溃。外交部周二晚的声明表明，中国领导人肯定了他们对新生和平进程的承诺，尽管这一进程去年面临问题，原因是几个主要有关国家获知塔利班创始人毛拉...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160127/c27apple/" target="nyt-mirror">iPhone销量增速创新低，苹果告别高速增长时代</a>
 </h2>
