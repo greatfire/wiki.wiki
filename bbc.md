@@ -69,7 +69,7 @@
 </h2>
 <p>美国科学家敦促世界卫生组织WHO对兹卡病毒采取紧急措施，否则，他们说该病毒具有可能“疫情迅速扩大”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160128_press_review" target="bbc-mirror">英媒：从美国海军历史看中国军事意图</a>
 </h2>
