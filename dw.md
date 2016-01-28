@@ -45,7 +45,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hl1k?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马英九登太平岛 强调和平发展</a>
 </h2>
