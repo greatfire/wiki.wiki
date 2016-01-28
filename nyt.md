@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160128/c28facebook/" target="nyt-mirror">移动广告业务抢眼，Facebook营收飙升</a>
+</h2>
+<p>移动端广告业务强劲，日常用户持续增加，销售收入和利润均大幅攀升，远超华尔街预期。在主要竞争对手境遇不佳的大环境下，Facebook交出了令投资者满意的业绩。                    Shirish Shete/Press Trust of India                    Facebook首席执行官马克·扎克伯格                    休了两个月产假来陪伴刚出生的女儿之后，马克·扎克伯格(Mark Zuckerberg)回归工作。事实证明，生意非常地兴旺。本周三，扎克伯格的公司Facebook公布季报，营收再一次飙升。由于移动端广告业务的强劲表现和...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160128/cc28bits-alphabet/" target="nyt-mirror">人类又输给了AI，这次是围棋（英文）</a>
 </h2>
 <p>Google母公司字母表研制的人工智能程序在一场五局的围棋人机大战中零封欧洲冠军。由于围棋的走法比象棋复杂，胜利具有突破性意义。（中文网欢迎读者试译本文。）                    Alphabet                    字母表DeepMind项目的工程副主席杰米斯·哈萨比斯引领着人工智能的研究，他曾是一位象棋神童。                    摘要：Google母公司字母表(Alphabet)旗下的研究机构DeepMind周三称，其开发的人工智能程序AlphaGo在一场五局的围棋比赛中零封欧洲围棋冠军樊麾。AlphaGo今年三月还将迎战韩国名将李世石。...</p>
@@ -44,7 +50,7 @@
 </h2>
 <p>中国股市周二跌至13个月来最低点。经济发展中的深层问题突显：钢铁、煤炭等产业产能过剩，资本外逃严重。央行周二宣布展开大规模资金投放操作。                Johannes Eisele/Agence France-Presse — Getty Images                上海的一个证券交易所。中国股市周二下跌超过6%。                香港——本周二，中国股市遭受重挫，越来越多的证据暴露出中国经济的深层问题，与此同时，中国央行将巨额资金注入了银行系统。在周二的暴跌中，中国股市创下了13个月来的新低。在此之前，作为全球经济健康状况指标之一的油价出现下挫...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160128/c28chinaafghan/" target="nyt-mirror">中国敦促阿富汗与塔利班恢复和谈</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160127/c27cameras/" target="nyt-mirror">装上电子眼，国际空间站变成间谍站？</a>
 </h2>
 <p>欧盟文件显示，一家加拿大公司与俄罗斯合作，在国际空间站上安装监控摄像头，为欧洲提供边境监控服务。该公司称，他们的摄像头还可对其他各种特定地区与事件实施监控。                                伊里斯，俄罗斯帮助安装在国际空间站上的两架摄影机之一。                                    UrtheCast                    UrtheCast装载在国际空间站上的摄像机拍到的寇蒂兹海图像。                                        UrtheCast                 ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160127/c27chinaecon/" target="nyt-mirror">中国统计局局长被查，官方经济数据又添疑云</a>
-</h2>
-<p>中国国家统计局局长王保安涉嫌“严重违纪”，正接受调查。消息加重了外界对中国经济数据的怀疑。有学者认为中国经济增长可能远不及官方宣称的6.9%。                European Pressphoto Agency                国家统计局局长王保安上周在新闻发布会上。                香港——随着中国经济增长以震惊世界的速度放缓，中国经济数据的真实性也越来越多地受到怀疑。对负责统计的官员的新近调查不太可能激发人们对中国数字的信心。共产党的反腐败委员会于周二晚间宣布，中国国家统计局负责人因政府称之为“严重违纪”的问题，正在接受调查。现在还不清楚对统计局...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
