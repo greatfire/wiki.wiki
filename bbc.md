@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_us_iran_chinese_sentence" target="bbc-mirror">美法庭因走私核技术判中国公民9年监禁</a>
+</h2>
+<p>程思海的辩护律师说，美国政府根据一项交易决定不起诉同案嫌疑人贾米利，却对他的当事人做出惩罚，这是极不公平的。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_eurodisney_arrest" target="bbc-mirror">携枪男子试图进入巴黎迪士尼乐园时被捕</a>
+</h2>
+<p>法国警方透露，在巴黎的迪士尼乐园入口逮捕了一名携带两支枪的男子。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/01/160128_tw_letter_noodle" target="bbc-mirror">台湾来鸿：从巷子口的那家卖面摊子说起</a>
 </h2>
 <p>其实也不过就是吃一碗面，朴素得很，也没什么大不了的，但是这家摊子却反映了台湾的变化。</p>
@@ -57,7 +69,7 @@
 </h2>
 <p>对最新考试成绩的分析指出，英国英格兰地区公立女校的中学会考成绩，普遍超过男女混合学校。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_jp_amari_resigning" target="bbc-mirror">安倍政权“栋梁”大臣涉嫌受贿辞职</a>
 </h2>
@@ -81,7 +93,7 @@
 </h2>
 <p>香港大学校委会新任主席李国章表示，周二发动围堵校委行动的学生受公民党煽动，并形容参与学生的行为犹如吸毒、被毒害一样。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160128_vid_skier_survives_fall" target="bbc-mirror">视频：专业滑雪员滚下300米山坡无恙</a>
 </h2>
@@ -105,7 +117,7 @@
 </h2>
 <p>《金融时报》刊登分析评论，比较中国海军2008年第一次出海远征打击索马里海盗，与19世纪初美国海军在北非海岸清剿海盗如出一辙。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_backgrounder_ltu_aba_island_taiwan" target="bbc-mirror">新闻背景：太平岛与台湾总统</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>周三（27日）晚间，2016年春夏巴黎高级定制时装周（Paris Haute Couture fashion week ）品牌秀最后一天，以中国设计师郭培的“庭院”主题作品做压轴。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_china_paris_fashion_couture_guo_pei" target="bbc-mirror">中国设计师郭培作品在巴黎高定时装周压轴登场</a>
-</h2>
-<p>周三晚间，2016年春夏巴黎高级定制时装周品牌秀最后一天，以中国设计师郭培的“庭院”主题作品做压轴。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_china_fox-hunt_operation_claim" target="bbc-mirror">中国公安部：“猎狐2015”抓获外逃人员857人</a>
-</h2>
-<p>中国公安部公告指，2015年追捕涉腐败外人员的“猎狐”行动中总共抓获857人，同时宣布成立专责部门缉捕境外贪腐人员。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>

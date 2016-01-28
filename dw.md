@@ -17,6 +17,83 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HlUu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：美国人算盘中的关键角色</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)瑞士<b>《新苏黎世报》</b>以"恼怒中的共识"为题，指出中美两国都愿意推动一份针对朝鲜的安理会决议，但在决议的具体内容上还存在不少分歧。</p>
+<p>
+"至少在一点上，北京和华盛顿是有一致看法的：在朝鲜第四次进行核试验的三周后，中美两国都有意共同推动一份针对朝鲜的新决议。2013年，安理会通过的2087号以及2094号决议禁止朝鲜进行弹道导弹以及核武器试验。" </p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%88%B6%E8%A3%81%E6%9C%9D%E9%B2%9C-%E4%B8%AD%E5%9B%BD%E6%89%AE%E6%BC%94%E7%8B%A0%E8%A7%92%E8%89%B2/a-19009145" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">制裁朝鲜 中国扮演狠角色?</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>尽管北京与平壤的亲密关系如今转淡，然而出于自身利益，中国仍然给予虚弱的朝鲜经济以救命支持。与此同时，要阻止朝核项目，还需北京拿出杀手锏。 (28.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%8B%E9%87%8C%E8%AE%BF%E9%97%AE%E5%90%8E%E7%BE%8E%E4%B8%AD%E5%88%B6%E8%A3%81%E6%9C%9D%E9%B2%9C%E7%8A%B9%E5%AD%98%E5%88%86%E6%AD%A7/a-19007751" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">克里访问后，美中制裁朝鲜犹存分歧</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>克里访华期间，中美双方在诸多问题上的立场仍然针锋相对。德新社认为，美国希望中国在朝核问题上向朝鲜施压，但中国则将美国看作是这场危机的主要责任者。 (27.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%8B%E9%87%8C%E6%9C%9D%E6%A0%B8%E9%97%AE%E9%A2%98%E5%A8%81%E8%83%81%E5%85%A8%E7%90%83%E5%AE%89%E5%85%A8/a-19006533" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">克里：朝核问题“威胁全球安全”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国国务卿克里周三（1月27日）在同中国外长王毅会面后表示，朝核问题“对全球安全构成威胁”，敦促中国领导人对朝鲜施加更多压力。美方还与中国商定共同起草一份针对朝鲜核计划的联合国决议。 (27.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AE%98%E5%AA%92%E7%8B%A0%E6%89%B9%E7%B4%A2%E7%BD%97%E6%96%AF%E5%90%91%E4%B8%AD%E5%9B%BD%E5%AE%A3%E6%88%98/a-19006952" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">官媒狠批索罗斯“向中国宣战”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>金融巨头索罗斯提出有关“中国经济硬着陆”的观点后，连日来中国官方媒体一再高调批驳，并指责索罗斯及其他投机商“做空中国”、“向中国货币宣战”。 (27.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+文章继续指出，在是否应当加强对朝鲜制裁这一问题上，中美两国则存在分歧。"华盛顿要进一步压缩朝鲜的活动空间，在美国人的算盘中，中国将起到关键作用。……而中国则警告，新的对朝制裁可能会导致人道灾难。中国外长王毅指出，制裁伤及的是民众，而非朝鲜政权。"</p>
+<p>
+作者在文末分析道："中国正面临两难境地。金正恩富有攻击性的政策固然是北京的眼中钉，但如果相邻的朝鲜陷入政治动荡，也不符合中国的利益。如果朝鲜政权崩溃，美国在该地区的军事影响可能会从韩国进一步扩大；对中国而言，这一危险性太大了。"</p>
+<p>
+<b>《法兰克福汇报》</b>则注意到中国近期加强了资本监管的力度。该报驻华记者指出，由于经济降温、人民币贬值，大量资金正在逃离中国。</p>
+<p>
+"据估计，去年逃离中国的资金大约有7000亿至1万亿美元。中国经济增速还在进一步放缓，人民币还将进一步贬值，因此全球第二大经济体的资金逃离潮还将持续。这些天在中国的经济参与者以及分析人士都感到有些紧张。"</p>
+<p>
+"毫无疑问，资金外流确实对中国政府造成了麻烦。就在最近，日本央行总裁黑田东彦在达沃斯论坛上，呼吁中国进一步加强资本管制。……同样与会的国际货币基金组织总裁拉加德(Christine Lagarde)也不反对日本央行总裁的看法。去年秋天，拉加德决定将人民币列入国际储备货币。不知道她现在是否为这个决定而后悔。" </p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19010496/18931538" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18931538_404,00.jpg" alt="China Goldene Zeiten sind vorbei - Investoren schauen sich um" title="中国经济是否会陷入“中等收入陷阱”?"></a>
+<p>中国经济是否会陷入“中等收入陷阱”?</p>
+</div> <p>
+<b>《法兰克福汇报》网站</b>则在周三以"3%的增速对中国而言已然足够"为题，介绍了哈佛大学著名经济学家巴洛(Robert Barro)的一篇最新论文，指出了今后中国经济的现实增速区间。文章指出，没有任何一个国家能够逃脱这一铁律，中国经济在今后十年的年均增长率大约在3%至4%之间。巴洛在对比了其他发展中国家后认为，这一增速对中国而言完全足够。</p>
+<p>
+文章进一步指出，中国的下一步是迈入人均高收入国家的行列。而很多发展中国家都是在这一步中跌入了"中等收入陷阱"：这些国家最初凭借低工资优势，向发达国家出口具有竞争力的商品，通过这一途径迈入了中等收入水平国家之行列。但与此同时，工资水平也水涨船高；如果生产力不能同步显著增长，这些国家将失去竞争力，不再上升。巴西就时常被视为一个典型案例。</p>
+<p>
+巴洛认为，"中等收入陷阱"这一理论不适用于中国经济；这是因为中国今后数十年保持住3%至4%的增速是完全可能的，而这足以使得中国在长期内迈入高人均收入国家的行列。而目前的国际金融市场则必须要认识到，中国官方现在坚持的6%~7%之增长目标，从长期来看完全是幻想。</p>
+<p>
+<em>[摘编自其他媒体的内容，不代表德国之声的立场或观点]</em></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HlM6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日经济再生大臣含泪辞职</a>
 </h2>
 <p>
@@ -111,7 +188,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HlFS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科特迪瓦前总统海牙受审 被控反人类</a>
 </h2>
@@ -914,67 +991,6 @@ rechts
 不过清华大学研究显示，北京、天津与河北对煤炭能源的依赖均超过能源总量的90%。</p>
 <p>
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hkl1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">透明国际：光抓坏人治标不治本</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）总部在德国柏林的非政府组织"透明国际"周三（1月27日）发布最新年度"全球清廉指数"（Corruption Perceptions Index，直译为腐败感知指数）。报告强调，2015年表明，如果人们齐心协力，就能成功战胜腐败。尽管腐败仍然猖獗，但更多国家在透明国际2015年公布的清廉指数中的得分提高而非降低。</p>
-<p>
-在此次评估的168个国家和地区中，中国的得分为37，比去年多了1分，排名为第83名，较去年的第100名有所改善。</p>
-<p>
-该组织亚太区负责人普利帕特（Srirak Plipat）向德国之声表示："中国比去年多得一分，我们对此的解释是：和去年相比，中国的腐败程度基本没有太大变化。略微改善和以下原因有关：中国领导人持续向政府机构发出反腐讯息、不断起诉腐败高官、在追回贪腐资金方面加强与澳大利亚等国的合作。我们对这一点改善表示欢迎，但也希望中国政府可以继续进步，尤其希望他们能采取不同的反腐方式。</p>
-<p>
-<b>治本更重要</b></p>
-<p>
-但是，普利帕特继续说："我们对中国的腐败问题依旧忧心忡忡。中国的分数依旧低于50分（编者注：0分为高度腐败，100分为非常清廉），仍旧低于2012和2013年，这意味着中国公共领域的贪腐问题依然严重。"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19007651/19007622" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19007622_404,00.jpg" alt="Srirak Plipat Transparency International Asien Pazifik" title="透明国际亚太区负责人Srirak Plipat"></a>
-<p>"透明国际"亚太区负责人Srirak Plipat</p>
-</div>
-<p>最新的报告中写道，中国起诉腐败官员的做法并非解决腐败问题的长久之计。普利帕特建议："政府需要作好预防工作、加强惩罚力度、改善法律法规与国际标准接轨。最重要的一点是政府要重视治理腐败问题的根源，因为如果只是不停地追踪坏人，那么真正解决问题将遥遥无期。根源之一是公务员工资很低。另外，政府需要遵循缺乏分权制衡，不能仅追踪政界官员。最后值得重视的是送礼文化，在此方面的监管依旧有待加强。"</p>
-<p>
-<b>"鲜有证据证明反腐运动有效"</b></p>
-<p>
-英国萨塞克斯大学（The University of Sussex）腐败问题研究中心的主任霍夫（Dan Hough）在香港《南华早报》英文网络版撰文指出，以习近平反腐行动的高调程度来看，中国在2015年的表现依然平平，但是假如习近平是要认真解决中国腐败问题的话，这一指数也不是一个特别好的工具来判断该运动是否有进展。</p>
-<p>
-针对习近平高调反腐的成效，普利帕特指出："事实上，鲜有证据可以证明反腐运动取得成效，虽然抓到了一些'大老虎'，但是中国没有独立的司法，很多案件都缺乏透明度，因此并没有解决普遍存在的腐败问题。我们建议中国政府对反腐运动的作出评估。现在有不少研究指出这一反腐运动未能解决反腐问题，甚至有研究具体指出该运动增加了案件审理的保密性。</p>
-<p>
-<b>"理解中国的反应"</b></p>
-<p>
-2014年"全球清廉指数"曾指出，国际社会认为，中国的腐败程度大幅加剧，该国2014年在175个国家中排第104位，与2013年相比下降了20位，是排名跌幅最大的国家。而2015年的结果却显示，中国上升了17位。对于这种显著的波动，普利帕特解释说："这和我们调查的国家和地区的数量有关，今年我们只调查了168个国家，比去年少了7个，这也是大多数国家排名有所上升的原因，因此还是要看国家得分的变化。"</p>
-<p>
-对于2014年的清廉指数排名结果，中国外交部发言人 华春莹在记者会上曾驳斥称："2014年中国'清廉印象指数'评分和排名与中国反腐败取得举世瞩目成就的现实情况完全相背、严重不符。中国反腐败工作取得的明显成效自有人民群众的公正评价，不以透明国际'清廉印象指数'为标准。"</p>
-<p>
-普利帕特对中国这样的反应表示理解，他说："我们理解部分国家不同意我们的调查结果，但是这个结果不会说谎，对所有168个国家我们都使用了相同的办法。不难发现，中国政府将注意力大部分集中在起诉官员和腐败案件上，但这是远远不够的。我们很希望政府可以听到我们的讯息，我们也愿意为其提供相应的帮助。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19007651/19006828" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19006828_401,00.png" alt="Infografik Korruptionsindex 2015 Englisch" title="2015全球清廉指数"></a>
-<p>2015全球清廉指数</p>
-</div> 
-<p>
-<b>其他国家排名</b></p>
-<p>
-"透明国际"每年发布"全球清廉指数"。今年的报告中介绍，2015年清廉指数是在收集了11个独立研究机构在过去两年发布的12个有关腐败观察的数据后计算得。这些数据提供了商界人士和国情专家对一个国家公共领域的腐败程度的评价。</p>
-<p>
-2015年的调查中，有超过三分之二的国家得分低于50分。德国此次得分81分，排名为第十名，和英国以及卢森堡并列。</p>
-<p>
-香港和台湾的清廉指数评分分别为75和62，分别排第18和第30位。朝鲜和索马里被列为最腐败国家，其次为阿富汗和南苏丹。</p>
-<p>
-丹麦以91的高分再次蝉联榜首，其次为芬兰和瑞典。该组织指出，高度新闻自由、信息公开、当权者高度廉洁以及司法独立等等因素是清廉指数高的国家和地区共同的特点。</p>
 
 </p>
 <p>
