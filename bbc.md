@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_soviet_poo_lab" target="bbc-mirror">前苏联特工称苏联曾化验分析毛泽东粪便</a>
+</h2>
+<p>伊戈尔·阿塔马年科说，他在研究俄罗斯情报部门档案的过程中发现了这个秘密计划，就是通过分析粪便了解领导人的心理状态。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_greece_drown_migrants" target="bbc-mirror">希腊岛屿附近移民乘船倾覆24人溺亡</a>
 </h2>
 <p>靠近土耳其的希腊岛屿萨默斯岛附近移民乘坐的船只倾覆沉没24人溺水身亡。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>86版《西游记》播出30周年，剧中六小龄童扮演的美猴王孙悟空深入人心，陪伴着几代人的童年。所以，不是网友太任性，而是情怀这东西太微妙。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160128_eu_china_russia_steel" target="bbc-mirror">欧盟将对中俄冷轧扁钢征收更高关税</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_backgrounder_ltu_aba_island_taiwan" target="bbc-mirror">新闻背景：太平岛与台湾总统</a>
 </h2>
 <p>中国、台湾、越南、菲律宾、汶莱都声称在南海拥有主权。马英九于2016年1月28日登上太平岛视察，而第一位登上太平岛的台湾总统是陈水扁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160128_fooc_children_refugees_spain" target="bbc-mirror">记者来鸿：逃难路上的童真童趣</a>
-</h2>
-<p>恐惧和好奇，泪水和笑容……逃亡路漫长艰难，孩子们困境中玩耍的画面恐怕最能打动人心。面对汹涌难民潮，欧洲该怎么办？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
