@@ -93,7 +93,7 @@
 </h2>
 <p>连任越共总书记的阮富仲强调，共产党的集体领导，强过民主掩盖下的专制。阮富仲被认为是“亲中”派，在越南最高层中继续占据上风。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_hongkong_hku_conference" target="bbc-mirror">李国章：围堵校委港大学生犹如吸毒</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>安吉·克林逊在拍摄电影特技期间滚下300米山坡，可幸她仅受了轻伤。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_japan_nkorea_missile" target="bbc-mirror">日媒：朝鲜正准备发射远程弹道导弹</a>
 </h2>
