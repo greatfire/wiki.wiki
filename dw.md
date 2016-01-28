@@ -191,7 +191,7 @@
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HkvE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">远在阿富汗的中国利益</a>
 </h2>
@@ -253,7 +253,7 @@
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hknl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“德国已经改变”</a>
 </h2>
