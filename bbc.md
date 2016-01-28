@@ -33,13 +33,13 @@
 </h2>
 <p>欧盟委员会在一份报告草案中指出，希腊“严重忽略”了其对欧盟申根区的外部边界的控制义务。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_france_minister_resign" target="bbc-mirror">法国司法部长因反对反恐立法新建议辞职</a>
 </h2>
 <p>在法国司法部长托比拉宣布辞职之后不久，法国总理瓦尔斯向议会提交了有关剥夺被认定犯有恐怖罪行的犯罪分子国籍的立法建议，供议会讨论。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_human_rights_russa_china" target="bbc-mirror">人权观察指俄中惧怕挑战打压公民社会</a>
 </h2>
