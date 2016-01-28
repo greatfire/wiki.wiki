@@ -63,7 +63,7 @@
 </h2>
 <p>英超切尔西和中超江苏苏宁星期三（1月27日）同时发表声明，宣布了巴西籍足球运动员拉米雷斯从切尔西转会江苏苏宁的消息。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_eu_greece_border" target="bbc-mirror">欧盟指责希腊“严重忽略”控制边界义务</a>
 </h2>
