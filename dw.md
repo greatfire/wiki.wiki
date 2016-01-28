@@ -45,7 +45,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hl1k?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马英九登太平岛 强调和平发展</a>
 </h2>
@@ -115,7 +115,7 @@
 克里强调，美国在关于南中国海各岛屿主权归属问题上不会选边站，但是华盛顿将南中国海的地区局势发展视为关乎其国家安全的重要议题。该海域是世界贸易重要的通商航道，同时拥有丰富的渔业资源，以及潜在的油气资源。</p>
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hkwj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人权观察谴责西方国家限制基本权利</a>
 </h2>
@@ -170,7 +170,7 @@
 <strong><em>使用我们的App，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></strong></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HkwK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马其顿关闭与希腊边境</a>
 </h2>
@@ -229,7 +229,7 @@
 据欧盟估计，2015年，大约有85万难民是通过希腊进入欧洲的。但是，希腊国内的难民营仅能容纳大约1万人，该国的海岸警卫队以及边防机关正在超负荷工作。绝大多数难民都选择继续北上，穿过巴尔干国家前往西欧。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HkvE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体:远在阿富汗的中国利益</a>
 </h2>
