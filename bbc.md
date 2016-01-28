@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_rouhani_france_visit" target="bbc-mirror">伊朗总统访问法国将签署大笔贸易订单</a>
+</h2>
+<p>伊朗总统鲁哈尼访问法国称两国关系进入“新篇章”，并希望与法国签署几笔大的订单，其中包括购买100架空中客车的飞机。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_vietnam_party_leader" target="bbc-mirror">越共总书记：集体领导强过民主掩盖的专制</a>
 </h2>
 <p>连任越共总书记的阮富仲强调，共产党的集体领导，强过民主掩盖下的专制。阮富仲被认为是“亲中”派，在越南最高层中继续占据上风。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>台湾总统马英九周四（28日）登上南海太平岛发表谈话，表示太平岛是“岛屿”而非 “岩礁”，因此除了领海外，也有权提出经济区及大陆礁层主张。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_sweden_expel_failed_asylum-seekers" target="bbc-mirror">瑞典将驱逐多达八万名难民庇护者</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_eu_greece_border" target="bbc-mirror">欧盟指责希腊“严重忽略”控制边界义务</a>
 </h2>
 <p>欧盟委员会在一份报告草案中指出，希腊“严重忽略”了其对欧盟申根区的外部边界的控制义务。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_france_minister_resign" target="bbc-mirror">法国司法部长因反对反恐立法新建议辞职</a>
-</h2>
-<p>在法国司法部长托比拉宣布辞职之后不久，法国总理瓦尔斯向议会提交了有关剥夺被认定犯有恐怖罪行的犯罪分子国籍的立法建议，供议会讨论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
