@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_taiwan_president_itu_aba_island" target="bbc-mirror">马英九登上太平岛宣示主权：是“岛屿”而非 “岩礁”</a>
+</h2>
+<p>台湾总统马英九周四（28日）登上南海太平岛发表谈话，表示太平岛是“岛屿”而非 “岩礁”，因此除了领海外，也有权提出经济区及大陆礁层主张。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_sweden_expel_failed_asylum-seekers" target="bbc-mirror">瑞典将驱逐多达八万名难民庇护者</a>
 </h2>
 <p>瑞典内政部长伊格曼表示，将把八万名寻求庇护失败的难民驱逐出境。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_tank_man_pics_acquisition" target="bbc-mirror">中资收购美图片库“六四”照片命运堪忧</a>
 </h2>
 <p>盖茨旗下图库被中国公司收购，其中包括六四事件等历史照片。前六四学生领袖王丹和吾尓开希表示，本次收购意味着中共审查扩大到全球范围。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160127_uk_hinkley_edf" target="bbc-mirror">法国EDF“推迟”对英欣克利核电决策</a>
-</h2>
-<p>有报道说，法国电力公司（EDF）董事会可能会推迟就英国欣克利角核电站投资决策。这可能会涉及到中国对英投资最大项目。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
