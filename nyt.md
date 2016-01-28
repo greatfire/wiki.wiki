@@ -38,7 +38,7 @@
 </h2>
 <p>Google母公司字母表研制的人工智能程序在一场五局的围棋人机大战中零封欧洲冠军。由于围棋的走法比象棋复杂，胜利具有突破性意义。（中文网欢迎读者试译本文。）                    Alphabet                    字母表DeepMind项目的工程副主席杰米斯·哈萨比斯引领着人工智能的研究，他曾是一位象棋神童。                    摘要：Google母公司字母表(Alphabet)旗下的研究机构DeepMind周三称，其开发的人工智能程序AlphaGo在一场五局的围棋比赛中零封欧洲围棋冠军樊麾。AlphaGo今年三月还将迎战韩国名将李世石。...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160128/c28chinahospital/" target="nyt-mirror">女子怒斥北京医院号贩子：300元挂号费炒到4500</a>
 </h2>
