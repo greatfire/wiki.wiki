@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_china_paris_fashion_couture_guo_pei" target="bbc-mirror">中国设计师郭培作品在巴黎高定时装周压轴登场</a>
+</h2>
+<p>周三晚间，2016年春夏巴黎高级定制时装周品牌秀最后一天，以中国设计师郭培的“庭院”主题作品做压轴。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_china_fox-hunt_operation_claim" target="bbc-mirror">中国公安部：“猎狐2015”抓获外逃人员857人</a>
 </h2>
 <p>中国公安部公告指，2015年追捕涉腐败外人员的“猎狐”行动中总共抓获857人，同时宣布成立专责部门缉捕境外贪腐人员。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>美军太平洋舰队司令哈里斯在华盛顿表示，中国崛起并非坏事，他所关注的是中国将如何运用崛起之力量。他并表示，美军的南海巡航将继续下去。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_taiwan_president_itu_aba_island" target="bbc-mirror">马英九登上太平岛宣示主权：是“岛屿”而非 “岩礁”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_vietnam_partycongress" target="bbc-mirror">越共新领导出炉“亲中”阮富仲留任总书记</a>
 </h2>
 <p>越南共产党代会选举现任领导人阮富仲继续留任越共总书记。被认为是改革派的现任总理阮晋勇出局。72岁的阮富仲被普遍视为是“亲中派”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_oregon_armed_protesters_arrest" target="bbc-mirror">美国反政府民兵与执法人员冲突1死1伤</a>
-</h2>
-<p>美国警方表示已逮捕占领俄勒冈州野生动物保护区的武装民兵领袖，一民兵在枪战中被打死。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
