@@ -27,7 +27,7 @@
 </h2>
 <p>程思海的辩护律师说，美国政府根据一项交易决定不起诉同案嫌疑人贾米利，却对他的当事人做出惩罚，这是极不公平的。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_eurodisney_arrest" target="bbc-mirror">携枪男子试图进入巴黎迪士尼乐园时被捕</a>
 </h2>
@@ -129,13 +129,13 @@
 </h2>
 <p>中国、台湾、越南、菲律宾、汶莱都声称在南海拥有主权。马英九于2016年1月28日登上太平岛视察，而第一位登上太平岛的台湾总统是陈水扁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160128_fooc_children_refugees_spain" target="bbc-mirror">记者来鸿：逃难路上的童真童趣</a>
 </h2>
 <p>恐惧和好奇，泪水和笑容……逃亡路漫长艰难，孩子们困境中玩耍的画面恐怕最能打动人心。面对汹涌难民潮，欧洲该怎么办？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
