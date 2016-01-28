@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_jp_amari_resigning" target="bbc-mirror">安倍政权“栋梁”大臣涉嫌受贿辞职</a>
+</h2>
+<p>日本内阁经济财政、经济再生大臣甘利明涉嫌受贿宣布辞职。甘利的辞职被各大日本传媒形容为沉痛打击了安倍政权。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_rouhani_france_visit" target="bbc-mirror">伊朗总统访问法国将签署大笔贸易订单</a>
 </h2>
 <p>伊朗总统鲁哈尼访问法国称两国关系进入“新篇章”，并希望与法国签署几笔大的订单，其中包括购买100架空中客车的飞机。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_football_ramires_suning" target="bbc-mirror">巴西国脚拉米雷斯从切尔西转会江苏苏宁</a>
 </h2>
 <p>英超切尔西和中超江苏苏宁星期三（1月27日）同时发表声明，宣布了巴西籍足球运动员拉米雷斯从切尔西转会江苏苏宁的消息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_eu_greece_border" target="bbc-mirror">欧盟指责希腊“严重忽略”控制边界义务</a>
-</h2>
-<p>欧盟委员会在一份报告草案中指出，希腊“严重忽略”了其对欧盟申根区的外部边界的控制义务。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
