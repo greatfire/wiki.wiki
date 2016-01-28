@@ -21,7 +21,7 @@
 </h2>
 <p>伊戈尔·阿塔马年科说，他在研究俄罗斯情报部门档案的过程中发现了这个秘密计划，就是通过分析粪便了解领导人的心理状态。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_greece_drown_migrants" target="bbc-mirror">希腊岛屿附近移民乘船倾覆24人溺亡</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>台湾总统马英九结束了短促的一日太平岛视察，大约在当天晚间6时抵达台北，并宣布这一趟视察的重大涵义。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_zika_emergency_team" target="bbc-mirror">兹卡病毒：WHO成立紧急小组应对疫情</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>美国科学家敦促世界卫生组织WHO对兹卡病毒采取紧急措施，否则，他们说该病毒具有可能“疫情迅速扩大”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160128_press_review" target="bbc-mirror">英媒：从美国海军历史看中国军事意图</a>
 </h2>
