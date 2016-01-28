@@ -129,7 +129,7 @@
 </h2>
 <p>周三晚间，2016年春夏巴黎高级定制时装周品牌秀最后一天，以中国设计师郭培的“庭院”主题作品做压轴。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_china_fox-hunt_operation_claim" target="bbc-mirror">中国公安部：“猎狐2015”抓获外逃人员857人</a>
 </h2>
