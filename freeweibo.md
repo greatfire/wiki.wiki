@@ -48,7 +48,7 @@
 </h2>
 <p>总结三个字，伟光正！ //@况秀猛:【何谓赵国?】中华民族5000年的历史沉淀？中华民族还是有很多美德的？<br><br>RE: 【何谓赵国?】一网友神回复：如今集合了商的酒池肉林，周的贵族世袭，秦的言论管制，晋魏的炫富糜烂，南北朝的文化断层，汉的好大喜功，隋的大兴土木，唐的雍容体态，宋的软弱外交，元的税赋镇压，明的腐败党争，清的专制封闭——乃赵国也！看来这个赵国，果然集古今精粹之大成！@于建嵘 #听海观潮#<br><img src="http://ww1.sinaimg.cn/large/4fa29975gw1f0dtsws5unj204a05kdfv.jpg"></p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3936079373273909" target="freeweibo-mirror">SPAM 你有本事转发里ky去，别他妈缩在我评论里ky。再有…</a>
 </h2>
@@ -114,7 +114,7 @@
 </h2>
 <p>快讯：广州三君子涉“煽颠”案将于本周五宣判<br><img src="http://ww1.sinaimg.cn/large/78149615gw1f0djiddgv7j20qc13r10e.jpg"></p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3935687293812937" target="freeweibo-mirror">小粉红事件 update：团中央删帖了。炸裂！一次特大型宣传…</a>
 </h2>

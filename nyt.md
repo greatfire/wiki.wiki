@@ -56,7 +56,13 @@
 </h2>
 <p>两国外长在京会面后，中国声明支持阿富汗和平进程。此番表态被认为是中国对促成阿政府与塔利班恢复谈判的承诺。美国与阿富汗一直希望中国发挥更大作用。                Pool photo by Mark Schiefelbein                周二，北京外交部，中国外交部长王毅（左）与阿富汗外长拉巴尼。                北京——中国外交部表示，中国官员正在敦促阿富汗政府重启与塔利班的和平谈判，此前，双方的最后一轮讨论已崩溃。外交部周二晚的声明表明，中国领导人肯定了他们对新生和平进程的承诺，尽管这一进程去年面临问题，原因是几个主要有关国家获知塔利班创始人毛拉...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160128/c28chinaletter/" target="nyt-mirror">习近平内部讲话出版，首度公开抨击政治阴谋</a>
+</h2>
+<p>习近平在近期出版的内部讲话中严厉抨击周永康、薄熙来等落马高官“搞政治阴谋”，被解读为首次半公开谈政变活动。分析称此举意在彰显战胜对手的自信。                Andy Wong/Associated Press                去年三月，中国官方电视台播放中国国家主席习近平的讲话。分析人士称，习近平在2015年年初的一次讲话，似乎展示了他摆脱对手的自信。                                    Didi Kirsten Tatlow                    近日出版的《习近平关于严明党的纪律和规矩论述摘编》        ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20160127/t27unbuttoned/" target="nyt-mirror">终于没人再关注希拉里穿什么，是好是坏？</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160127/c27climate/" target="nyt-mirror">全球减排协议面临新挑战：廉价石油</a>
 </h2>
 <p>为了确保气候协议奏效，政府必须抵抗住廉价化石能源的诱惑，采取往往要求零碳排放的能源政策。但这些政策也许成本极高，也难受欢迎，特别是当传统燃料变得便宜的时候。                Andrea Morales for The New York Times                在低油价的驱动下，消费者购入高油耗的卡车和越野车，新款机动车在燃油经济性方面的稳步提升陷入了停滞。                世界各国领导人签署削减碳排放的全面协议还不到一个月，全球对转向可持续能源的承诺就遭遇了第一个重大挑战：油价的大幅下跌。受低油价驱动，美国人基本不愿使用电动车，而是偏爱油耗高的卡...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160127/c27ten/" target="nyt-mirror">10美元头像换谁？美国人吵得不可开交</a>
-</h2>
-<p>美国准备把一位女性历史人物的肖像印在新版10美元上，没想到引来无数美国人的争论。有人抱怨为什么不换掉20美元上的杰克逊，为什么只把10美元留给女性。                Joe Raedle/Getty Images                1866年印行的1美元银币券上的玛莎·华盛顿                                    Top right and bottom left, Library of Congress; bottom right, The New York Times                    左上起顺时针：哈丽雅特·塔...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
