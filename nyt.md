@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160128/c28xp-corbis/" target="nyt-mirror">中国公司购知名图片社，六四照片命运引发关注</a>
+</h2>
+<p>收购了比尔·盖茨名下的科比斯图片社后，视觉中国将成为“坦克人”等天安门事件历史照片的新主人。外界担忧这些照片将被进一步限制传播。科比斯称交易不会改变现状。                Arthur Tsang Hin Wah/Reuters                这项交易使得视觉中国集团拥有了大量家喻户晓的图片。这张拍摄于1989年天安门事件镇压行动中的照片就是其一，不过Corbis表示，照片版权实际上属于路透社。                比尔·盖茨(Bill Gates)名下的科比斯图片社(Corbis)拥有很多史上最为人知的照片，该公司最近将其图片及版权部门卖给了一家中国公...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160127/c27apple/" target="nyt-mirror">iPhone销量增速创新低，苹果告别高速增长时代</a>
 </h2>
 <p>苹果财报显示，第一财季iPhone销量增长不足1%，是2007年面世以来的最低纪录；季度总营收低于华尔街预期。未推出新热门设备的苹果正在经历成熟期的考验。                Eric Risberg/Associated Press                苹果首席执行官蒂莫西·D·库克去年在一个产品发布会上。                旧金山——苹果的iPhone已经正式进入了缓慢增长期。苹果本周二表示，在截至12月26日的第一财季，公司售出了7480万部iPhone，与上年同期7450万部相比，销量增长不到1%。这创下了iPhone自2007年面世以来的最低年同比增长...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160127/c27zika/" target="nyt-mirror">对抗兹卡病毒的绝望方案：两年内不要生育</a>
 </h2>
 <p>兹卡病毒在萨尔瓦多肆虐。这种蚊媒疾病会导致婴儿小头症。巨大的防疫压力下，萨尔瓦多政府发出呼吁，建议民众推迟怀孕，2018年以前别要小孩。                Marvin Recinos/Agence France-Presse — Getty Images                圣萨尔瓦多附近，卫生部的一名雇员在对一处房屋进行防蚊消毒，以防止兹卡扩散。                                    Jose Cabezas/Reuters                    上周在索亚潘戈，卫生员消毒时，一个男人抱着孩子离开了家。在萨尔瓦多至少出现...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160127/c27cameras/" target="nyt-mirror">装上电子眼，国际空间站变成间谍站？</a>
-</h2>
-<p>欧盟文件显示，一家加拿大公司与俄罗斯合作，在国际空间站上安装监控摄像头，为欧洲提供边境监控服务。该公司称，他们的摄像头还可对其他各种特定地区与事件实施监控。                                伊里斯，俄罗斯帮助安装在国际空间站上的两架摄影机之一。                                    UrtheCast                    UrtheCast装载在国际空间站上的摄像机拍到的寇蒂兹海图像。                                        UrtheCast                 ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
