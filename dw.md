@@ -70,7 +70,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HlWf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国暂停难民亲属家庭团聚权利</a>
 </h2>
@@ -94,7 +94,7 @@
 <em>用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HlOj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：“坦克人”将会再次被秘密处决吗？</a>
 </h2>
@@ -341,7 +341,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HlFS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科特迪瓦前总统海牙受审 被控反人类</a>
 </h2>
