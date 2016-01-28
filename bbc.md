@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_vietnam_party_leader" target="bbc-mirror">越共总书记：集体领导强过民主掩盖的专制</a>
+</h2>
+<p>连任越共总书记的阮富仲强调，共产党的集体领导，强过民主掩盖下的专制。阮富仲被认为是“亲中”派，在越南最高层中继续占据上风。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_japan_nkorea_missile" target="bbc-mirror">日媒：朝鲜正准备发射远程弹道导弹</a>
 </h2>
 <p>日本媒体引述政府消息人士透露，有迹象表明朝鲜正在西北部的导弹发射场推进发射远程弹道导弹的准备。最快可能在一周前后发射。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_human_rights_russa_china" target="bbc-mirror">人权观察指俄中惧怕挑战打压公民社会</a>
 </h2>
 <p>人权观察组织在年度全球报告中指俄罗斯和中国正在大力打压公民社会，与此同时欧盟应付移民危机的努力正危及到他们的核心价值。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160127_vid_vietnam_state_firm_challenge" target="bbc-mirror">视频：越南经济改革 国企所面临的挑战</a>
-</h2>
-<p>跟中国类似，越南也面临国企改革和改造问题。越南国企在经济中占据非常重要的位置，但是越南国企的改革到底能被允许走多远呢？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
