@@ -323,7 +323,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hkmd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">克里访问后，美中制裁朝鲜犹存分歧</a>
 </h2>

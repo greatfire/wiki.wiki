@@ -33,7 +33,7 @@
 </h2>
 <p>德国警告俄罗斯不要将一个刑事案件政治化，该案件是关于德国的一个俄罗斯族裔的女孩的强奸案。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_football_ramires_suning" target="bbc-mirror">巴西国脚拉米雷斯从切尔西转会江苏苏宁</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>人权观察组织在年度全球报告中指俄罗斯和中国正在大力打压公民社会，与此同时欧盟应付移民危机的努力正危及到他们的核心价值。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160127_vid_vietnam_state_firm_challenge" target="bbc-mirror">视频：越南经济改革 国企所面临的挑战</a>
 </h2>
