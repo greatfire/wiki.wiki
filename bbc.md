@@ -33,13 +33,19 @@
 </h2>
 <p>连任越共总书记的阮富仲强调，共产党的集体领导，强过民主掩盖下的专制。阮富仲被认为是“亲中”派，在越南最高层中继续占据上风。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_hongkong_hku_conference" target="bbc-mirror">李国章：围堵校委港大学生犹如吸毒</a>
 </h2>
 <p>香港大学校委会新任主席李国章表示，周二发动围堵校委行动的学生受公民党煽动，并形容参与学生的行为犹如吸毒、被毒害一样。</p>
 <p>
 	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160128_vid_skier_survives_fall" target="bbc-mirror">视频：专业滑雪员滚下300米山坡无恙</a>
+</h2>
+<p>安吉·克林逊在拍摄电影特技期间滚下300米山坡，可幸她仅受了轻伤。</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_japan_nkorea_missile" target="bbc-mirror">日媒：朝鲜正准备发射远程弹道导弹</a>
 </h2>
@@ -68,6 +74,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160128_fooc_children_refugees_spain" target="bbc-mirror">记者来鸿：逃难路上的童真童趣</a>
 </h2>
 <p>恐惧和好奇，泪水和笑容……逃亡路漫长艰难，孩子们困境中玩耍的画面恐怕最能打动人心。面对汹涌难民潮，欧洲该怎么办？</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160128_guo_pei" target="bbc-mirror">视频：中国设计师巴黎时装秀作品压轴展出</a>
+</h2>
+<p>周三（27日）晚间，2016年春夏巴黎高级定制时装周（Paris Haute Couture fashion week ）品牌秀最后一天，以中国设计师郭培的“庭院”主题作品做压轴。</p>
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160127_solar_system_discovery" target="bbc-mirror">澳大利亚天文学家发现最大的恒星行星系</a>
 </h2>
 <p>发表在英国《皇家天文学会月报》上的报告说，这颗行星由气体组成，距离恒星大约1万亿公里，是地球所在太阳系矮行星冥王星到太阳距离的140倍。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_german_russia_rape" target="bbc-mirror">德国警告俄国勿将俄裔少女强奸案政治化</a>
-</h2>
-<p>德国警告俄罗斯不要将一个刑事案件政治化，该案件是关于德国的一个俄罗斯族裔的女孩的强奸案。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_football_ramires_suning" target="bbc-mirror">巴西国脚拉米雷斯从切尔西转会江苏苏宁</a>
-</h2>
-<p>英超切尔西和中超江苏苏宁星期三（1月27日）同时发表声明，宣布了巴西籍足球运动员拉米雷斯从切尔西转会江苏苏宁的消息。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
