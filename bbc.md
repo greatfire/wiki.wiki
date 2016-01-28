@@ -23,6 +23,18 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_sweden_expel_failed_asylum-seekers" target="bbc-mirror">瑞典“将驱逐多达八万名难民庇护者”</a>
+</h2>
+<p>瑞典内政部长伊格曼表示，将把八万名寻求庇护失败的难民驱逐出境。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_ai_weiwei_denmark_protest" target="bbc-mirror">艾未未关闭丹麦艺术展抗议没收难民财产</a>
+</h2>
+<p>丹麦计划将避难者的有价值财物充公以用作供养费用，中国艺术家艾未未关闭他在该国的展览，以示抗议。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160127_solar_system_discovery" target="bbc-mirror">澳大利亚天文学家发现最大的恒星行星系</a>
 </h2>
 <p>发表在英国《皇家天文学会月报》上的报告说，这颗行星由气体组成，距离恒星大约1万亿公里，是地球所在太阳系矮行星冥王星到太阳距离的140倍。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160127_uk_hinkley_edf" target="bbc-mirror">法国EDF“推迟”对英欣克利核电决策</a>
 </h2>
 <p>有报道说，法国电力公司（EDF）董事会可能会推迟就英国欣克利角核电站投资决策。这可能会涉及到中国对英投资最大项目。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160127_coc_cultural_revolution" target="bbc-mirror">大家谈中国： 独立思考是对文革结束四十周年最好纪念</a>
-</h2>
-<p>2016是文化大革命发动50周年，结束四十周年。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160127_coc_cultural_revolution" target="bbc-mirror">大家谈中国：独立思考是对文革结束40周年最好纪念</a>
-</h2>
-<p>今年是文化大革命发动50周年，结束40周年。 我们共同见证了这个伟大时代的荒谬，而历史的旁批是我们的冷漠与无力。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
