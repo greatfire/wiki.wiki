@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160128_girls_gcse_results" target="bbc-mirror">英格兰公立女校“中学会考成绩更好”</a>
+</h2>
+<p>对最新考试成绩的分析指出，英国英格兰地区公立女校的中学会考成绩，普遍超过男女混合学校。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_jp_amari_resigning" target="bbc-mirror">安倍政权“栋梁”大臣涉嫌受贿辞职</a>
 </h2>
 <p>日本内阁经济财政、经济再生大臣甘利明涉嫌受贿宣布辞职。甘利的辞职被各大日本传媒形容为沉痛打击了安倍政权。</p>
@@ -130,12 +136,6 @@
 <p>丹麦计划将避难者的有价值财物充公以用作供养费用，中国艺术家艾未未关闭他在该国的展览，以示抗议。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160127_solar_system_discovery" target="bbc-mirror">澳大利亚天文学家发现最大的恒星行星系</a>
-</h2>
-<p>发表在英国《皇家天文学会月报》上的报告说，这颗行星由气体组成，距离恒星大约1万亿公里，是地球所在太阳系矮行星冥王星到太阳距离的140倍。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
