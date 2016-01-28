@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_hongkong_hku_conference" target="bbc-mirror">李国章：围堵校委港大学生犹如吸毒</a>
+</h2>
+<p>香港大学校委会新任主席李国章表示，周二发动围堵校委行动的学生受公民党煽动，并形容参与学生的行为犹如吸毒、被毒害一样。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_japan_nkorea_missile" target="bbc-mirror">日媒：朝鲜正准备发射远程弹道导弹</a>
 </h2>
 <p>日本媒体引述政府消息人士透露，有迹象表明朝鲜正在西北部的导弹发射场推进发射远程弹道导弹的准备。最快可能在一周前后发射。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_france_minister_resign" target="bbc-mirror">法国司法部长因反对反恐立法新建议辞职</a>
 </h2>
 <p>在法国司法部长托比拉宣布辞职之后不久，法国总理瓦尔斯向议会提交了有关剥夺被认定犯有恐怖罪行的犯罪分子国籍的立法建议，供议会讨论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_human_rights_russa_china" target="bbc-mirror">人权观察指俄中惧怕挑战打压公民社会</a>
-</h2>
-<p>人权观察组织在年度全球报告中指俄罗斯和中国正在大力打压公民社会，与此同时欧盟应付移民危机的努力正危及到他们的核心价值。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
