@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_south-china-sea_us_pacific_chief_harris" target="bbc-mirror">美军太平洋舰队司令：南海巡航将继续</a>
+</h2>
+<p>美军太平洋舰队司令哈里斯在华盛顿表示，中国崛起并非坏事，他所关注的是中国将如何运用崛起之力量。他并表示，美军的南海巡航将继续下去。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_taiwan_president_itu_aba_island" target="bbc-mirror">马英九登上太平岛宣示主权：是“岛屿”而非 “岩礁”</a>
 </h2>
 <p>台湾总统马英九周四（28日）登上南海太平岛发表谈话，表示太平岛是“岛屿”而非 “岩礁”，因此除了领海外，也有权提出经济区及大陆礁层主张。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_press_reveiw" target="bbc-mirror">英媒：中国如何过猴年？如何控制资本外流？</a>
 </h2>
 <p>英国人讲解中国春节习俗，雾里看花。中国资本外流如何止泻，隔岸支招。这是今天英国报章上值得一读的内容。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_tank_man_pics_acquisition" target="bbc-mirror">中资收购美图片库“六四”照片命运堪忧</a>
-</h2>
-<p>盖茨旗下图库被中国公司收购，其中包括六四事件等历史照片。前六四学生领袖王丹和吾尓开希表示，本次收购意味着中共审查扩大到全球范围。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
