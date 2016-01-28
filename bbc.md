@@ -27,7 +27,7 @@
 </h2>
 <p>连任越共总书记的阮富仲强调，共产党的集体领导，强过民主掩盖下的专制。阮富仲被认为是“亲中”派，在越南最高层中继续占据上风。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_hongkong_hku_conference" target="bbc-mirror">李国章：围堵校委港大学生犹如吸毒</a>
 </h2>
