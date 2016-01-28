@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160128_coc_chinese_new-year_show" target="bbc-mirror">大家谈中国： 呼喊“大圣归来”  绝不是为了起哄</a>
+</h2>
+<p>86版《西游记》播出30周年，剧中六小龄童扮演的美猴王孙悟空深入人心，陪伴着几代人的童年。所以，不是网友太任性，而是情怀这东西太微妙。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160128_girls_gcse_results" target="bbc-mirror">英格兰公立女校“中学会考成绩更好”</a>
 </h2>
 <p>对最新考试成绩的分析指出，英国英格兰地区公立女校的中学会考成绩，普遍超过男女混合学校。</p>
@@ -75,13 +81,13 @@
 </h2>
 <p>中国、台湾、越南、菲律宾、汶莱都声称在南海拥有主权。马英九于2016年1月28日登上太平岛视察，而第一位登上太平岛的台湾总统是陈水扁。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160128_fooc_children_refugees_spain" target="bbc-mirror">记者来鸿：逃难路上的童真童趣</a>
 </h2>
 <p>恐惧和好奇，泪水和笑容……逃亡路漫长艰难，孩子们困境中玩耍的画面恐怕最能打动人心。面对汹涌难民潮，欧洲该怎么办？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160128_guo_pei" target="bbc-mirror">视频：中国设计师巴黎时装秀作品压轴展出</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>瑞典内政部长伊格曼表示，将把八万名寻求庇护失败的难民驱逐出境。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_ai_weiwei_denmark_protest" target="bbc-mirror">艾未未关闭丹麦艺术展抗议没收难民财产</a>
-</h2>
-<p>丹麦计划将避难者的有价值财物充公以用作供养费用，中国艺术家艾未未关闭他在该国的展览，以示抗议。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
