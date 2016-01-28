@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160128_vid_ai_go_victory" target="bbc-mirror">视频：人工智能击败欧洲围棋王</a>
+</h2>
+<p>由一家英国公司研制的人工智能程式连续五次赢了围棋，对手是欧洲冠军樊麾。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_tw_ma_ying-jeou_press" target="bbc-mirror">马英九出访太平岛记者会重申南海和平</a>
 </h2>
 <p>台湾总统马英九结束了短促的一日太平岛视察，大约在当天晚间6时抵达台北，并宣布这一趟视察的重大涵义。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>针对疫情不断蔓延，世界卫生组织总干事陈冯富珍说，兹卡病毒从一个小威胁发展到令人警觉的地步，并且有着令人“心碎的”影响。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160128_coc_chinese_new-year_show" target="bbc-mirror">大家谈中国： 呼喊“大圣归来”  绝不是为了起哄</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>在欧盟对来自中国、俄罗斯的冷轧扁钢开展反倾销调查之际，决定将对两国此类钢材暂时提高关税最多达16%和26%。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160128_girls_gcse_results" target="bbc-mirror">英格兰公立女校“中学会考成绩更好”</a>
 </h2>
@@ -105,13 +111,13 @@
 </h2>
 <p>中国、台湾、越南、菲律宾、汶莱都声称在南海拥有主权。马英九于2016年1月28日登上太平岛视察，而第一位登上太平岛的台湾总统是陈水扁。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160128_fooc_children_refugees_spain" target="bbc-mirror">记者来鸿：逃难路上的童真童趣</a>
 </h2>
 <p>恐惧和好奇，泪水和笑容……逃亡路漫长艰难，孩子们困境中玩耍的画面恐怕最能打动人心。面对汹涌难民潮，欧洲该怎么办？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160128_guo_pei" target="bbc-mirror">视频：中国设计师巴黎时装秀作品压轴展出</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_china_fox-hunt_operation_claim" target="bbc-mirror">中国公安部：“猎狐2015”抓获外逃人员857人</a>
 </h2>
 <p>中国公安部公告指，2015年追捕涉腐败外人员的“猎狐”行动中总共抓获857人，同时宣布成立专责部门缉捕境外贪腐人员。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_south-china-sea_us_pacific_chief_harris" target="bbc-mirror">美军太平洋舰队司令：南海巡航将继续</a>
-</h2>
-<p>美军太平洋舰队司令哈里斯在华盛顿表示，中国崛起并非坏事，他所关注的是中国将如何运用崛起之力量。他并表示，美军的南海巡航将继续下去。</p>
 <p>
 	<small> ============== 9小时前</small>
 </p>
