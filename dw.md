@@ -89,7 +89,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HlUu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：美国人算盘中的关键角色</a>
 </h2>
@@ -599,7 +599,7 @@ rechts
 克里强调，美国在关于南中国海各岛屿主权归属问题上不会选边站，但是华盛顿将南中国海的地区局势发展视为关乎其国家安全的重要议题。该海域是世界贸易重要的通商航道，同时拥有丰富的渔业资源，以及潜在的油气资源。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hkwj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人权观察谴责西方国家限制基本权利</a>
 </h2>
