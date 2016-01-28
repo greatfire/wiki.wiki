@@ -69,7 +69,7 @@
 </h2>
 <p>伊朗总统鲁哈尼访问法国称两国关系进入“新篇章”，并希望与法国签署几笔大的订单，其中包括购买100架空中客车的飞机。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_vietnam_party_leader" target="bbc-mirror">越共总书记：集体领导强过民主掩盖的专制</a>
 </h2>
