@@ -75,7 +75,7 @@
 </h2>
 <p>连任越共总书记的阮富仲强调，共产党的集体领导，强过民主掩盖下的专制。阮富仲被认为是“亲中”派，在越南最高层中继续占据上风。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_hongkong_hku_conference" target="bbc-mirror">李国章：围堵校委港大学生犹如吸毒</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>安吉·克林逊在拍摄电影特技期间滚下300米山坡，可幸她仅受了轻伤。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_japan_nkorea_missile" target="bbc-mirror">日媒：朝鲜正准备发射远程弹道导弹</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>周三晚间，2016年春夏巴黎高级定制时装周品牌秀最后一天，以中国设计师郭培的“庭院”主题作品做压轴。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_china_fox-hunt_operation_claim" target="bbc-mirror">中国公安部：“猎狐2015”抓获外逃人员857人</a>
 </h2>
