@@ -92,7 +92,7 @@
 <em>[摘编自其他媒体的内容，不代表德国之声的立场或观点]</em></p>
 </p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HlM6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日经济再生大臣含泪辞职</a>
 </h2>
@@ -119,7 +119,7 @@
 <br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HlLN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">历史学家：特朗普证明了美国人变愚昧</a>
 </h2>
@@ -525,7 +525,7 @@ rechts
 克里强调，美国在关于南中国海各岛屿主权归属问题上不会选边站，但是华盛顿将南中国海的地区局势发展视为关乎其国家安全的重要议题。该海域是世界贸易重要的通商航道，同时拥有丰富的渔业资源，以及潜在的油气资源。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hkwj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人权观察谴责西方国家限制基本权利</a>
 </h2>
