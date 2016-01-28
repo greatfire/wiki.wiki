@@ -44,7 +44,7 @@
 巴博2011年11月起被海牙国际法庭拘留，而古德则是于2013年1月在加纳被捕，随即被引渡到荷兰的。</p>
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hl97?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">制裁朝鲜 中国扮演狠角色?</a>
 </h2>
@@ -530,6 +530,68 @@ rechts
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://dw.com/p/1HkvE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：远在阿富汗的中国利益</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)《南德意志报》以"一个新玩家"为题，注意到中国正在努力促成阿富汗各方和谈，并指出中国这样做，并非没有自身利益。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%98%BF%E5%AF%8C%E6%B1%97%E7%A7%B0%E6%AC%A1%E8%BD%AE%E5%92%8C%E5%B9%B3%E5%9B%9B%E6%96%B9%E4%BC%9A%E8%B0%88%E5%8F%96%E5%BE%97%E4%B8%80%E5%AE%9A%E8%BF%9B%E5%B1%95/a-18988084" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">阿富汗称次轮和平四方会谈取得“一定进展”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>阿富汗、巴基斯坦、中国和美国周一再次就重启塔利班和谈举行会晤。四方在会后发表联合声明，呼吁塔利班与阿富汗政府举行和平谈判。 (18.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%87%8D%E5%90%AF%E5%A1%94%E5%88%A9%E7%8F%AD%E5%92%8C%E8%B0%88-%E4%B8%AD%E5%9B%BD%E6%88%96%E6%88%90%E5%85%B3%E9%94%AE%E5%9B%A0%E7%B4%A0/a-18971536" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">重启塔利班和谈 中国或成关键因素</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国、美国、阿富汗和巴基斯坦本周一就重启与塔利班的和谈举行了会晤。有专家认为，在推动和谈方面，中国是理想的斡旋人。 (11.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+"上周日(1月24日)，阿富汗外长拉巴尼(Salahuddin Rabbani)开始对北京进行为期四天的访问，主要讨论中国在和谈中的角色。他周一会晤了中国外长王毅，而在上周，中国的阿富汗事务特使邓锡军前往喀布尔，参加由中国、美国、巴基斯坦以及阿富汗组成的协调小组会谈。"</p>
+<p>
+"中国与阿富汗有一条大约90公里长的边境线。而中国现在积极主动地介入邻国的冲突，则是新鲜事。过去，北京总是坚持不干涉他国内政原则，当一个被动的旁观者。……在阿富汗问题上，中国则认识到，美国全面撤军让阿富汗陷入一片混乱，而这种局面也很容易对中国造成不利影响。"</p>
+<p>
+"北京方面最主要的担心来自与新疆，担心跨国的恐怖主义以及极端伊斯兰主义影响。就在过去几年间，新疆多次发生暴力骚乱以及恐怖事件。分析人士指出，一方面，北京对维族文化以及宗教的压制策略对这些暴力事件负有责任，而中国境外的圣战思潮煽动，也同样是一大因素。" </p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19008284/18942567" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18942567_404,00.jpg" alt="Dim Sum in Bamboo Steamed Bowl"></a>
+
+</div> <p>
+<strong>"只靠中国菜是不够的"</strong></p>
+<p>
+<b>《世界报》</b>则以"外国人快来"为题，注意到了中国当局正有意松动对外国人的签证限制。作者指出，在中国，外国人比例非常低。现在中国这一人口大国又是出于什么原因需要人呢？</p>
+<p>
+"改革开放已经进行了35年，但是统计数据显示，在中国生活的外国人依然凤毛麟角。……在国际比较中，中国只有80万登记居住的外国人。这个13.6亿人口的大国，外国人比例只有0.06%。人口大国印度的外国居民比例是0.4%，将近中国的7倍。而发展中国家的平均值是1.6%，工业国家的平均外国人比例则是10.8%。比如德国：2014年12月31日登记在案的外国居民数量超过81.5万人，将近总人口的10%。"</p>
+<p>
+"现代德国的发展，从外国移民身上获益良多。北京政府现在想要转型成为创新型经济体，因此中国也必须在更好地融合外国人方面好好考虑。"</p>
+<p>
+作者进一步指出，中国目前还不是移民国家，少量的外国人还大多集中在个别几个大城市中。目前在华长期居住的20315名德国人中，大约8500人生活在上海，7000人生活在北京；而在德国生活的中国人，则超过11万名。</p>
+<p>
+文章末尾，作者写道："在上海或者广州生活的外国人，对中国菜非常满意。但仅靠中国菜，恐怕难以如北京当局所愿，吸引更多高素质外国人去中国生活。"</p>
+<p>
+[摘编自其他媒体的内容，不代表德国之声的观点或立场]</p>
+
+</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HkvE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">远在阿富汗的中国利益</a>
 </h2>
 <p>
@@ -951,33 +1013,6 @@ rechts
 <p>
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HkdH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林通过法案 驱逐外国犯罪分子更容易</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国司法部长马斯（Heiko Maas）在柏林表示，在德国，没人可以凌驾于法律之上，犯罪分子都必须受到法律追究，这也有利于保护那些生活在德国的难民们。马斯说，这些难民"不应该被与犯罪分子混为一谈"。</p>
-<p>
-司法部长马斯与内政部长德迈齐埃（Thomas de Maizière）在联邦内阁中负责法律事务。他们鉴于新年夜发生在科隆等地的大规模性骚扰事件，商议了该法案，如今法案得到联邦内阁通过。</p>
-<p>
-该法案规定，未来，一名外国人如果有任何侵犯人身安全、性自决权的犯罪行为、被判监禁或者少管，无论处罚程度高低，都可以被驱逐出境。</p>
-<p>
-同样，"重大驱逐理由"条规也适用于使用暴力、威胁、欺诈等手段违抗警员执法、侵犯他人财产的人，无论处罚是否被判延缓执行。</p>
-<p>
-如果因为上述犯罪行为而遭到一年及以上监禁处罚，未来将适用"特别重大的驱逐理由"条规。同之前一样，该条例仍要结合个人居留权。依据该法案，如果一名寻求避难者因为上述罪行而被判处一年及以上监禁，将会更明确地被剥夺难民身份。</p>
-<p>
-<b>针对家庭团聚方面的妥协方案</b></p>
-<p>
-针对数周以来颇具争议的难民一揽子决议第二部分，联合执政的基民盟、基社盟和社民党党首将在周四（1月28日）举行峰会。目前，各方已经达成了一份妥协方案。</p>
-<p>
-据德新社报道，基民盟主席、总理默克尔以及社民党主席加布里尔试图更多对难民家庭团聚做出限制。收紧后的规定可能涉及高达五分之一目前来德的叙利亚难民。</p>
-<p>
-社民党联邦议会党团主席奥珀曼（Thomas Oppermann）在德国电视一台（ARD）上表示，大联盟政府将会在内部达成一致。基社盟主席泽霍费尔（Horst Seehofer）明确要求，在周四峰会前获得一些时间，考虑自己是否要支持这个妥协方案。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
