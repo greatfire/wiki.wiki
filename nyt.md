@@ -146,7 +146,7 @@
 </h2>
 <p>民主党辩论输赢尚无定论，但希拉里似乎在一个方面已经胜利：人们终于不再讨论她的着装。曾经的一身水果色被无趣暗淡的套装所取代，摆脱争议的同时也丢掉了她的时尚武器。                Travis Dove for The New York Times                （左起）伯尼·桑德斯、希拉里·克林顿和马丁·奥马利在NBC新闻频道举办的民主党总统候选人辩论会上。                                    Mandel Ngan/Agence France-Presse — Getty Images                    民主党...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
