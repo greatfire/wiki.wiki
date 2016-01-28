@@ -21,7 +21,7 @@
 </h2>
 <p>日本内阁经济财政、经济再生大臣甘利明涉嫌受贿宣布辞职。甘利的辞职被各大日本传媒形容为沉痛打击了安倍政权。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_rouhani_france_visit" target="bbc-mirror">伊朗总统访问法国将签署大笔贸易订单</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>台湾总统马英九周四（28日）登上南海太平岛发表谈话，表示太平岛是“岛屿”而非 “岩礁”，因此除了领海外，也有权提出经济区及大陆礁层主张。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_sweden_expel_failed_asylum-seekers" target="bbc-mirror">瑞典将驱逐多达八万名难民庇护者</a>
 </h2>
