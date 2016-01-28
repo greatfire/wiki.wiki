@@ -27,7 +27,7 @@
 </h2>
 <p>中国公安部公告指，2015年追捕涉腐败外人员的“猎狐”行动中总共抓获857人，同时宣布成立专责部门缉捕境外贪腐人员。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_south-china-sea_us_pacific_chief_harris" target="bbc-mirror">美军太平洋舰队司令：南海巡航将继续</a>
 </h2>
