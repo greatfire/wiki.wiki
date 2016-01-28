@@ -27,7 +27,7 @@
 </h2>
 <p>欧盟委员会表示正在考虑如何回复苏格兰民族党关于谷歌公司纳税的投诉，谷歌根据最近同英国达成的纳税协议只纳税1.3亿英镑。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_soviet_poo_lab" target="bbc-mirror">前苏联特工称苏联曾化验分析毛泽东粪便</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>其实也不过就是吃一碗面，朴素得很，也没什么大不了的，但是这家摊子却反映了台湾的变化。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160128_vid_ai_go_victory" target="bbc-mirror">视频：人工智能击败欧洲围棋王</a>
 </h2>
 <p>由一家英国公司研制的人工智能程式连续五次赢了围棋，对手是欧洲冠军樊麾。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_tw_ma_ying-jeou_press" target="bbc-mirror">马英九出访太平岛记者会重申南海和平</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>日本内阁经济财政、经济再生大臣甘利明涉嫌受贿宣布辞职。甘利的辞职被各大日本传媒形容为沉痛打击了安倍政权。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_rouhani_france_visit" target="bbc-mirror">伊朗总统访问法国将签署大笔贸易订单</a>
 </h2>
