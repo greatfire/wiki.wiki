@@ -266,7 +266,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hl71?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">警方辟谣"柏林难民猝死案"</a>
 </h2>
@@ -302,7 +302,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hl5z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：我们是否再次被 “德国式恐惧”笼罩？</a>
 </h2>
