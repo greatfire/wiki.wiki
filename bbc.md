@@ -23,6 +23,18 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_zika_pandemic_potential" target="bbc-mirror">兹卡病毒疫情：美专家促WHO采取紧急措施</a>
+</h2>
+<p>美国科学家敦促世界卫生组织WHO对兹卡病毒采取紧急措施，否则，他们说该病毒具有可能“疫情迅速扩大”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160128_press_review" target="bbc-mirror">英媒：从美国海军历史看中国军事意图</a>
+</h2>
+<p>《金融时报》刊登分析评论，比较中国海军2008年第一次出海远征打击索马里海盗，与19世纪初美国海军在北非海岸清剿海盗如出一辙。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_backgrounder_ltu_aba_island_taiwan" target="bbc-mirror">新闻背景：太平岛与台湾总统</a>
 </h2>
 <p>中国、台湾、越南、菲律宾、汶莱都声称在南海拥有主权。马英九于2016年1月28日登上太平岛视察，而第一位登上太平岛的台湾总统是陈水扁。</p>
@@ -62,6 +74,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_sweden_expel_failed_asylum-seekers" target="bbc-mirror">瑞典将驱逐多达八万名难民庇护者</a>
 </h2>
 <p>瑞典内政部长伊格曼表示，将把八万名寻求庇护失败的难民驱逐出境。</p>
+<p>
+	<small> ============== 9小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_sweden_expel_failed_asylum-seekers" target="bbc-mirror">瑞典“将驱逐多达8万名难民庇护者”</a>
+</h2>
+<p>瑞典内政部长伊格曼表示，将把8万名寻求庇护失败的难民驱逐出境。</p>
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160127_vid_vietnam_state_firm_challenge" target="bbc-mirror">视频：越南经济改革 国企所面临的挑战</a>
 </h2>
 <p>跟中国类似，越南也面临国企改革和改造问题。越南国企在经济中占据非常重要的位置，但是越南国企的改革到底能被允许走多远呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160127_vid_vietnam_state_firm_challenge" target="bbc-mirror">视频：越南经济改革 国企面临挑战</a>
-</h2>
-<p>与中国类似，越南也面临国企改革问题。越南国企在经济中占据非常重要的位置，但是越南国企改革到底能被允许走多远呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160127_tw_election" target="bbc-mirror">国民党主席补选领表 郝龙斌吴敦义弃权</a>
-</h2>
-<p>国民党党主席补选，现任副总统吴敦义在截止时间为止并没有出来领表。前台北市长郝龙斌则是在脸书临时发文宣布“不参选”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160127_social_media_sleep" target="bbc-mirror">研究：经常浏览社交媒体会影响睡眠</a>
-</h2>
-<p>最新研究显示，白天不停浏览社交网站的人，夜晚容易出现睡眠障碍。有睡眠问题者可能将社交媒体当成打发时间的消遣方式。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
