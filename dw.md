@@ -92,7 +92,7 @@
 <em>[摘编自其他媒体的内容，不代表德国之声的立场或观点]</em></p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HlM6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日经济再生大臣含泪辞职</a>
 </h2>
@@ -147,7 +147,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HlGq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：德国足协曾隐瞒贿赂线索</a>
 </h2>
