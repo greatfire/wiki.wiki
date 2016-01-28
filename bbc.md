@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_backgrounder_ltu_aba_island_taiwan" target="bbc-mirror">新闻背景：太平岛与台湾总统</a>
+</h2>
+<p>中国、台湾、越南、菲律宾、汶莱都声称在南海拥有主权。马英九于2016年1月28日登上太平岛视察，而第一位登上太平岛的台湾总统是陈水扁。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_china_paris_fashion_couture_guo_pei" target="bbc-mirror">中国设计师郭培作品在巴黎高定时装周压轴登场</a>
 </h2>
 <p>周三晚间，2016年春夏巴黎高级定制时装周品牌秀最后一天，以中国设计师郭培的“庭院”主题作品做压轴。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_china_fox-hunt_operation_claim" target="bbc-mirror">中国公安部：“猎狐2015”抓获外逃人员857人</a>
 </h2>
@@ -33,7 +39,7 @@
 </h2>
 <p>美军太平洋舰队司令哈里斯在华盛顿表示，中国崛起并非坏事，他所关注的是中国将如何运用崛起之力量。他并表示，美军的南海巡航将继续下去。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_taiwan_president_itu_aba_island" target="bbc-mirror">马英九登上太平岛宣示主权：是“岛屿”而非 “岩礁”</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_vietnam_partycongress" target="bbc-mirror">越共新领导出炉“亲中”阮富仲连任总书记</a>
-</h2>
-<p>越南共产党代会选举现任领导人阮富仲继续留任越共总书记。被认为是改革派的现任总理阮晋勇出局。72岁的阮富仲被普遍视为是“亲中派”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_vietnam_partycongress" target="bbc-mirror">越共新领导出炉“亲中”阮富仲留任总书记</a>
 </h2>
 <p>越南共产党代会选举现任领导人阮富仲继续留任越共总书记。被认为是改革派的现任总理阮晋勇出局。72岁的阮富仲被普遍视为是“亲中派”。</p>
 <p>
