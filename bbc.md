@@ -69,7 +69,7 @@
 </h2>
 <p>86版《西游记》播出30周年，剧中六小龄童扮演的美猴王孙悟空深入人心，陪伴着几代人的童年。所以，不是网友太任性，而是情怀这东西太微妙。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160128_eu_china_russia_steel" target="bbc-mirror">欧盟将对中俄冷轧扁钢征收更高关税</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>日本媒体引述政府消息人士透露，有迹象表明朝鲜正在西北部的导弹发射场推进发射远程弹道导弹的准备。最快可能在一周前后发射。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_zika_pandemic_potential" target="bbc-mirror">兹卡病毒疫情：美专家促WHO采取紧急措施</a>
 </h2>
