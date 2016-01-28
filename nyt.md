@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20160127/t27unbuttoned/" target="nyt-mirror">终于没人再关注希拉里穿什么，是好是坏？</a>
+</h2>
+<p>民主党辩论输赢尚无定论，但希拉里似乎在一个方面已经胜利：人们终于不再讨论她的着装。曾经的一身水果色被无趣暗淡的套装所取代，摆脱争议的同时也丢掉了她的时尚武器。                Travis Dove for The New York Times                （左起）伯尼·桑德斯、希拉里·克林顿和马丁·奥马利在NBC新闻频道举办的民主党总统候选人辩论会上。                                    Mandel Ngan/Agence France-Presse — Getty Images                    民主党...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160128/c28xp-corbis/" target="nyt-mirror">中国公司购知名图片社，六四照片命运引发关注</a>
 </h2>
 <p>收购了比尔·盖茨名下的科比斯图片社后，视觉中国将成为“坦克人”等天安门事件历史照片的新主人。外界担忧这些照片将被进一步限制传播。科比斯称交易不会改变现状。                Arthur Tsang Hin Wah/Reuters                这项交易使得视觉中国集团拥有了大量家喻户晓的图片。这张拍摄于1989年天安门事件镇压行动中的照片就是其一，不过Corbis表示，照片版权实际上属于路透社。                比尔·盖茨(Bill Gates)名下的科比斯图片社(Corbis)拥有很多史上最为人知的照片，该公司最近将其图片及版权部门卖给了一家中国公...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160127/c27ten/" target="nyt-mirror">10美元头像换谁？美国人吵得不可开交</a>
 </h2>
 <p>美国准备把一位女性历史人物的肖像印在新版10美元上，没想到引来无数美国人的争论。有人抱怨为什么不换掉20美元上的杰克逊，为什么只把10美元留给女性。                Joe Raedle/Getty Images                1866年印行的1美元银币券上的玛莎·华盛顿                                    Top right and bottom left, Library of Congress; bottom right, The New York Times                    左上起顺时针：哈丽雅特·塔...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160127/c27zika/" target="nyt-mirror">对抗兹卡病毒的绝望方案：两年内不要生育</a>
-</h2>
-<p>兹卡病毒在萨尔瓦多肆虐。这种蚊媒疾病会导致婴儿小头症。巨大的防疫压力下，萨尔瓦多政府发出呼吁，建议民众推迟怀孕，2018年以前别要小孩。                Marvin Recinos/Agence France-Presse — Getty Images                圣萨尔瓦多附近，卫生部的一名雇员在对一处房屋进行防蚊消毒，以防止兹卡扩散。                                    Jose Cabezas/Reuters                    上周在索亚潘戈，卫生员消毒时，一个男人抱着孩子离开了家。在萨尔瓦多至少出现...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
