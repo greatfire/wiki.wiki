@@ -33,13 +33,13 @@
 </h2>
 <p>瑞典内政部长伊格曼表示，将把八万名寻求庇护失败的难民驱逐出境。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_sweden_expel_failed_asylum-seekers" target="bbc-mirror">瑞典“将驱逐多达八万名难民庇护者”</a>
 </h2>
 <p>瑞典内政部长伊格曼表示，将把八万名寻求庇护失败的难民驱逐出境。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_ai_weiwei_denmark_protest" target="bbc-mirror">艾未未关闭丹麦艺术展抗议没收难民财产</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>欧盟委员会在一份报告草案中指出，希腊“严重忽略”了其对欧盟申根区的外部边界的控制义务。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_france_minister_resign" target="bbc-mirror">法国司法部长因反对反恐立法新建议辞职</a>
 </h2>
