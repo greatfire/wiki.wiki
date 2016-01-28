@@ -45,7 +45,7 @@
 </h2>
 <p>日本媒体引述政府消息人士透露，有迹象表明朝鲜正在西北部的导弹发射场推进发射远程弹道导弹的准备。最快可能在一周前后发射。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_zika_pandemic_potential" target="bbc-mirror">兹卡病毒疫情：美专家促WHO采取紧急措施</a>
 </h2>

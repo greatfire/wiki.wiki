@@ -52,6 +52,18 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20160128/t28otr/" target="nyt-mirror">澳网公开赛上的时装秀：吓倒对手的水果色</a>
+</h2>
+<p>在欧洲各大时装秀轮番上演之时，澳网亮眼的运动装大秀同样赚足眼球。奠定四大满贯开年时装风格的澳网主打色彩牌，满身水果色的选手们活力四射，或许还“为了吓倒对手”。                Scott Barbour/Getty Images                澳大利亚的艾莉森·白和奈科莎·贝恩斯。                巴黎的欧洲男装系列已经接近尾声，周日（1月24日）晚上，范思哲(Versace)以健身为灵感的魅力时装秀拉开了高级定制的大幕，眼下时尚界的焦点可能都集中在那里。但是在另一个半球，一场同样引人瞩目的活动正在进行，它值得我们停下来思考一下。我说的当然是澳大利亚...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20160128/t28guo/" target="nyt-mirror">郭培：把中式高定时装带到巴黎舞台</a>
+</h2>
+<p>因设计蕾哈娜在Met Gala上的一袭“龙袍”而声名鹊起的中国设计师郭培，本周在巴黎高定时装周献上首秀。她表示对中国经济放缓在高级定制市场的潜在影响没有顾虑。                Dmitry Kostyukov for The New York Times                郭培在巴黎为自己的第一场高级定制时装秀做准备。                                    Josh Haner/The New York Times                    去年5月，蕾哈娜身穿郭培设计的精致长袍和披风参加大都会博物馆时装学院的晚宴。    ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160128/c28chinagay/" target="nyt-mirror">中国同志婚姻权第一案，民政局被告上法庭</a>
 </h2>
 <p>两名中国男同性恋者把长沙民政局告上了法庭，原因是该机构拒绝他们的婚姻登记请求。当地法院受理了他们的起诉。这是中国首次受理有关同性恋结婚权利的诉讼。                Gilles Sabrie for The New York Times                周三，孙文麟（左）和男友胡明亮在长沙。                中国长沙——两名年轻男子通过一个网络聊天群认识了。他们开始每天见面、在公园长时间散步、看电影、泡吧、和祖父母一起吃饭。去年6月，在他们的一周年纪念日当天，名叫孙文麟和胡明亮的这两名男子试图在这座南方省会城市的民政局登记结婚。但一名工作人员拒绝了他们...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20160127/t27unbuttoned/" target="nyt-mirror">成耶？败耶？终于没有人再关注希拉里穿什么</a>
 </h2>
 <p>民主党辩论输赢尚无定论，但希拉里似乎在一个方面已经胜利：人们终于不再讨论她的着装。曾经的一身水果色被无趣暗淡的套装所取代，摆脱争议的同时也丢掉了她的时尚武器。                Travis Dove for The New York Times                （左起）伯尼·桑德斯、希拉里·克林顿和马丁·奥马利在NBC新闻频道举办的民主党总统候选人辩论会上。                                    Mandel Ngan/Agence France-Presse — Getty Images                    民主党...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160127/t27watchcollector/" target="nyt-mirror">一个台湾人与独立手表的表缘</a>
-</h2>
-<p>台湾人谢承晔从小迷恋手表，与妻子也是因为手表而结缘。从斯沃琪到限量独立手表，手表的魅力一直吸引着他。他还把艺术与雕塑结合，制作出售价1.2万美元的手表展示盒。                Sean Marc Lee for The New York Times                艾伦·谢和他的其中一款可上发条的展示盒。                                    Sean Marc Lee for The New York Times                    谢的收藏包括劳力士迪通拿（最左边）和定制的播威珐琅镶饰手表（右起第二个）。    ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160127/t27well-supplements/" target="nyt-mirror">看完此文，吃深海鱼油前你会三思罢</a>
-</h2>
-<p>深海鱼油是美国第三流行的补充剂。鱼油补充剂普遍被以“有益于心血管健康”的名头推销给消费者。但大多数临床试验显示，尚无任何证据表明鱼油对心脏病有预防效果。                Tony Cenicola/The New York Times                                每年美国人在鱼油类产品上的花费大约可达13亿美元，使得此类产品成为了该国最常被食用的膳食补充剂之一。但是，你可知鱼油产品中都有些什么成分？新纪录片《补充剂与安全》(Supplements and Safety)为您揭开了美国部分最受欢迎的补充剂的神秘面纱，该片表明，许多人其实并没能买到他...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
