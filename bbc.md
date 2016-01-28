@@ -39,7 +39,7 @@
 </h2>
 <p>丹麦计划将避难者的有价值财物充公以用作供养费用，中国艺术家艾未未关闭他在该国的展览，以示抗议。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160127_solar_system_discovery" target="bbc-mirror">澳大利亚天文学家发现最大的恒星行星系</a>
 </h2>
