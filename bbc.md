@@ -21,7 +21,7 @@
 </h2>
 <p>瑞典内政部长伊格曼表示，将把八万名寻求庇护失败的难民驱逐出境。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160127_solar_system_discovery" target="bbc-mirror">澳大利亚天文学家发现最大的恒星行星系</a>
 </h2>
