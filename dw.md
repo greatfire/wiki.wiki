@@ -17,6 +17,106 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hl1i?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞典内政部："将遣返多达8万难民"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）瑞典报纸《今日工业（Dagens Industri）》对瑞典当局"将驱逐数万名难民"的计划进行了报道。该报援引瑞典内政部长伊格曼（Anders Ygeman ）的话称："我想我们谈论的是6万难民，但实际人数可能增加至8万人。"瑞典政府已要求警方和移民事务当局安排驱逐事宜。</p>
+<p>
+去年有超过16万难民向瑞典政府申请庇护。政府估计，其中45%的申请遭拒绝。现在，人们要为难民自愿返乡创造一个良好的条件。该报援引伊格曼的话称，"但是如果我们不能顺利进行，就不得不采取强制措施帮助难民返回各自家乡。"</p>
+<p>
+<b>边境管控：寻求难民庇护者人数大幅下降</b></p>
+<p>
+瑞典政府报告，遣返难民计划存在"显著风险"，申请遭拒难民中的大规模群体"隐身"在国内各处。因此，警方已准备增加边境警察的数量，加大对国内外国人口的检察。据瑞典纸媒的消息透露，瑞典当局正同阿富汗及摩洛哥进行遣返难民的谈判。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19008686/18847846" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18847846_401,00.jpg" alt="Schweden führt vorübergehende Grenzkontrollen ein" title="瑞典临时边境检查站
+"></a>
+<p>瑞典临时边境检查站
+</p>
+</div> <p>
+去年11月，瑞典开始实施边境检查措施。自今年1月开始，所有经厄勒海峡大桥从丹麦进入瑞典的大巴和火车旅客都要出示合法证件。厄勒海峡大桥连接丹麦和瑞典。当局表示，新规执行以来，到达瑞典的难民人数有所下降：从2015年10月的每周近1万人减少到每周约700人。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Hl1k?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马英九登太平岛 强调和平发展</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据美联社报道，即将卸任的台湾总统马英九不顾美国的反对，于周四登上了南中国海具有主权争议的太平岛，并且在岛上发表讲话，呼吁地区和平发展。</p>
+<p>
+在30名工作人员的陪同下，马英九周四早晨离开台北，乘坐一架空军C-130运输机到达太平岛（亦称Itu Aba）。该岛位于南沙群岛（国际称斯普拉特利，Spratly ）之中，而且是其中面积最大的天然岛屿。不过在中国前一段时间填海造岛的工程完成之后， 其人工岛屿的面积已经超过太平岛。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%A9%AC%E8%8B%B1%E4%B9%9D%E8%B5%B4%E5%A4%AA%E5%B9%B3%E5%B2%9B%E7%90%86%E6%89%80%E5%BD%93%E7%84%B6/a-19007579" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">马英九赴太平岛理所当然?</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>马英九总统将于1月28日前往太平岛巡视，此举引起周遭国家和美国的反对。台湾学者认为，国家领导人视察国家的固有疆域，理所当然。 (27.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%A9%AC%E8%8B%B1%E4%B9%9D%E5%B0%86%E7%99%BB%E5%A4%AA%E5%B9%B3%E5%B2%9B%E5%AE%A3%E7%A4%BA%E5%AF%B9%E5%8D%97%E6%B5%B7%E4%B8%BB%E6%9D%83/a-19006534" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">马英九将登太平岛宣示对南海主权</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾总统马英九计划周四前往南沙群岛的太平岛视察，宣示对南海的主权。这将是他任内第一次，想必也是最后一次登上这座南海岛礁。 (27.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%A9%AC%E8%8B%B1%E4%B9%9D%E6%8B%9F%E7%99%BB%E5%A4%AA%E5%B9%B3%E5%B2%9B/a-18875918" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">马英九拟登太平岛</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾媒体披露，马英九总统将于12月12日登上太平岛，主持新码头的启用仪式，并宣示太平岛的主权。专家解析其意义和影响。 (25.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%AA%E5%B9%B3%E5%B2%9B%E6%98%AF-%E5%B2%9B%E5%B1%BF%E8%BF%98%E6%98%AF-%E5%B2%A9%E7%A4%81/a-18823579" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">太平岛是 “岛屿”？还是 “岩礁”？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>有关太平岛是“岛屿”还是“岩礁”的问题，台湾外交部重申，太平岛是“岛屿”，毋庸置疑，而且主权属于中华民国。 (03.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>目前由台湾方面实际控制，但是中国、越南和菲律宾也宣称对此岛拥有主权。台湾方面在岛上驻扎了大约200名海岸警卫人员、科研人员和医疗工作者。台湾还对南沙群岛北端的东沙群岛（Pratas）掌握实际控制权。</p>
+<p>
+在登上太平岛之后，马英九在岛上的"国碑"前发表了讲话，再次重申了去年关于和平利用南海海域的立场。他还谈到了岛上设施的发展，目前建有一个可安置10名患者的医院，以及一座灯塔。他再次强调了台湾对该岛的主权以及其附近水域的专属经济区等权利。</p>
+<p>
+<b>美菲表达忧虑</b></p>
+<p>
+目前北京方面还未对马英九的这一举动作出回应。但是菲律宾已经对台湾方面此举表示担忧。"我们提醒有关各方不要忘记我们在南中国海地区采取克制态度、避免任何可能引发局势升级行动的责任"，菲外交部发言人傅查理（Charles Jose）在马尼拉表示。菲律宾实际控制着太平岛附近的一系列岛礁。</p>
+<p>
+美联社评述认为，马英九希望在其八年的总统任期行将结束之前，再次强调台湾对南中国海的主权要求。由于北京方面始终宣称台湾是其领土的一部分，台湾在外交政策方面处处面临掣肘，马英九希望台北在南中国海域的主权争议中也能够被视为一个合法的声索方。</p>
+<p>
+"马英九总统将推进（台湾）的海上权益看作是自己任期内留下的遗产"，美国智库战略与国际研究中心（CSIS）亚洲问题专家葛来仪（Bonnie Glaser）分析道，"他的登岛行动将会进一步刺激地区相关声索国的民族主义势力，加剧地区局势紧张。"</p>
+<p>
+周三，美国国务院发言人托纳（Mark Toner）表示，美国对马英九登岛的行动表示失望，因为这可能会导致紧张局势升级。</p>
+<p>
+美国国务卿克里周三在访问北京时鼓励南中国海主权争议各方澄清各自的主权要求，表现克制态度，并且在国际法基础上展开谈判。</p>
+<p>
+克里强调，美国在关于南中国海各岛屿主权归属问题上不会选边站，但是华盛顿将南中国海的地区局势发展视为关乎其国家安全的重要议题。该海域是世界贸易重要的通商航道，同时拥有丰富的渔业资源，以及潜在的油气资源。</p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hkwj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人权观察谴责西方国家限制基本权利</a>
 </h2>
 <p>
@@ -834,95 +934,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HkOP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉莎携手中国大疆试水无人机市场</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据路透社报道，汉莎航空公司计划通过与来自中国的无人机制造商合作，在这一迅速发展的市场占据一席之地。大疆创新科技有限公司是全球最大的无人机生产企业，据汉莎公司周二透露，两家企业已经建立了合作伙伴关系，未来将共同开发大宗客户无人机业务。大疆将负责提供无人机，由汉莎旗下航空服务公司（Aerial Services）对其进行适合商业化用途的改装。而之后的业务运营也由汉莎来负责。第一批进入应用的无人机是对风能发电设备的运行状况进行监测观察。"对于我们来说，这是一项测试，来观察是否有客户感兴趣"，汉莎公司一名发言人说。</p>
-<p>
-其它可能的无人机应用领域还包括对输油气管道进行检测，或者是在建筑工地进行测量工作。到今年年底，汉莎公司会最终决定是否要真正涉足无人机市场。由于传统的核心业务航班运营目前承受着压力，汉莎正在寻找新的赢利来源。该集团总裁施波尔（Carsten Spohr）表示，由于汉莎拥有自己的飞行学校，所以培训无人机驾驶员也成为其"命中注定"要面临的任务。不过这方面的具体计划还尚未制定。无人机的应用不仅会开辟很多新的商业领域，而且航空公司也可以降低自己的运营成本。比如易捷航空（Easyjet）就使用遥控无人机来对航空客机进行监控视察。</p>
-<p>
-专家表示，无人机领域将进入飞速增长阶段。大疆创新科技公司2014年的全年无人机销售额为64亿欧元，预计在大约十年后将增长一倍，其中10%来自民用无人机。</p>
-<p>
-大疆创新自2006年创建以来每年的营业额都同比增加5倍。该公司先在德国法兰克福设有一处分公司，去年又在法兰克福机场开设了第一家商店。据大疆自己的数据，该企业占有全球无人机市场70%的份额。大疆蓬勃的发展气势吸引了一些投资企业，其中包括全球顶级风险投资公司 Accel Partners，该公司曾是首批投资脸书的投资商。目前，大疆创新共有4000名雇员，公司市值大约在80亿欧元。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HkMN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞典维权人士达林返回家乡</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在因"危害国家安全"的罪名被监禁三个星期之后，瑞典法律专家彼得·达林（Peter Dahlin）被中国驱逐出境。</p>
-<p>
-"我已经回到瑞典。我是今天上午回来的虽然在经历了各种航班晚点延误，但是我现在终于回到家乡，和我的父母团聚了"，达林对瑞典电台表示。"我很高兴能回来，但是我的三名同事和好友仍然被拘禁"，他说。这位35岁的瑞典人患有爱迪生氏病，他说中方就是出于"医疗和外交方面的原因"才释放他的。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%AE%E8%A7%86%E8%AE%A4%E7%BD%AA%E7%91%9E%E5%85%B8%E4%BA%BA%E6%9D%83%E4%BA%BA%E5%A3%AB%E8%A2%AB%E9%A9%B1%E9%80%90/a-19003985" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">央视“认罪”瑞典人权人士被驱逐</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>"中国维权紧急援助组"的发言人表示，近日在央视“认罪”的彼得·达林于周一被中国当局驱逐出境，前往瑞典。这一消息得到瑞典大使馆的证实。 (26.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%91%9E%E5%85%B8%E5%A4%96%E9%95%BF%E5%90%91%E4%B8%AD%E5%9B%BD%E5%BD%93%E5%B1%80%E8%A6%81%E4%BA%BA/a-18999922" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">瑞典外长向中国当局"要人"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>瑞典外交部长玛戈特·瓦尔斯特伦( Margot Wallstrom)周五（1月22日）谴责中国扣留两名瑞典公民，认为这种行为是"不能接受"的。当天欧盟也发出声明，要求中国当局"迅速解决"并对事件作出澄清。 (23.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E7%BE%8E%E5%AF%B9%E6%AC%A7%E7%9B%9F%E5%85%AC%E6%B0%91%E5%9C%A8%E5%8D%8E%E6%8B%98%E6%8D%95%E5%A4%84%E5%A2%83%E8%A1%A8%E7%A4%BA%E5%BF%A7%E8%99%91/a-18997762" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德美对欧盟公民在华拘捕处境表示忧虑</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>围绕瑞典公民达林在央视认罪事件，德国和美国都表示对欧盟公民在中国的遭受表示关注。 (22.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%94%B5%E8%A7%86%E8%AE%A4%E7%BD%AA%E5%8F%91%E9%85%B5-%E8%AE%B0%E8%80%85%E6%97%A0%E7%96%86%E7%95%8C%E5%90%81%E5%88%B6%E8%A3%81%E4%B8%AD%E5%9B%BD%E5%AE%98%E5%AA%92/a-18995663" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">电视认罪发酵 “记者无疆界”吁制裁中国官媒</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>瑞典人彼得被中国官媒指为“反华势力安插在中国的眼线”，他周二现身央视，检讨认罪。此事引发了国际社会对中国官媒的批驳，称其已经沦为“大规模宣传武器”。 (21.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%AF%81%E5%AE%9E%E6%8B%98%E6%8D%95%E7%91%9E%E5%85%B8%E7%B1%8D%E4%BA%BA%E6%9D%83%E4%BA%BA%E5%A3%AB/a-18991059" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国证实拘捕瑞典籍人权人士</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>1月3日，瑞典籍人权活动人士彼得·达林在前往北京机场的路上失踪。本周三，中国媒体证实，达林因在中国从事“危害国家安全”活动被警方拘捕。 (20.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>为"中国维权紧急援助组"（Chinese Urgent Action Working Group）工作的达林1月初在准备从北京飞到泰国之前失踪。他的被捕引起了强烈的抗议和外交摩擦。之后，中国中央电视台播放了达林"认罪"的视频，他承认自己"违反了中国法律"，并且为"伤害中国人民感情"而道歉。人权人士认为，达林是被迫做出的忏悔。</p>
-<p>
-这是中国在新一轮的打压律师和维权人士的行动中逮捕的第一个外国人。这一案件使得其它在华工作的非政府独立组织外国工作人员感到极为不安。达林所供职的机构，主要是为维权人士和律师提供帮助。该组织被指控从事违法行为。新华社报道称，"该组织长期接受某外国非政府组织等7家境外机构的巨额资助，……在中国资助和培训无照'律师'、少数访民，利用他们搜集各类负面情况，加以歪曲、扩大甚至凭空捏造，向境外提供所谓'中国人权报告'。"</p>
-<p>
-"尽管他可以离开中国是件好事，但是这一切却在令人压抑的气氛下进行逆光"，大赦国际组织香港办事处的倪伟平（William Nee）对德新社表示，"他被秘密逮捕，并且被迫在央视上认罪。"达林的中国女友潘金玲（音）与其同时失踪，据达林同事透露她目前也已经重获自由，但是人还在中国。</p>
-<p>
-法新社报道称，观察人士认为，中国当局旨在通过达林的案例向非政府组织发出警告。"我可以猜到为什么中国现在释放他"，纽约大学法学教授孔杰荣（Jerome Cohen）在自己的博客中写道，"当局已经达到了他们的目的，在国内外的法律界和NGO组织中间散播了威胁和恐怖气氛。"</p>
-<p>
-欧盟此前因为这名瑞典人的被捕而向中国施压，并且对两名香港书商被捕或被带走配合调查的事件表示关注。此二人分别持有英国和瑞典护照。他们此前公开表示是自己从香港进入内地的，但是他们的朋友对此表示怀疑。</p>
-<p>
-从去年夏天起，中国加强对律师、律师事务所工作人员以及人权活动人士的打压。一家香港的律师联合会组织称，到目前为止，已经有超过300人被捕、被拘留或者是被审讯。他们当中大多数已经重获自由，但是仍然有超过30人身陷囹圄或者是下落不明。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
