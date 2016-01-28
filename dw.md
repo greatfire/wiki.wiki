@@ -370,7 +370,7 @@
 巴博2011年11月起被海牙国际法庭拘留，而古德则是于2013年1月在加纳被捕，随即被引渡到荷兰的。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hl97?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">制裁朝鲜 中国扮演狠角色?</a>
 </h2>
