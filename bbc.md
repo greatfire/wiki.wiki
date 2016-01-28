@@ -21,7 +21,7 @@
 </h2>
 <p>对最新考试成绩的分析指出，英国英格兰地区公立女校的中学会考成绩，普遍超过男女混合学校。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_jp_amari_resigning" target="bbc-mirror">安倍政权“栋梁”大臣涉嫌受贿辞职</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>香港大学校委会新任主席李国章表示，周二发动围堵校委行动的学生受公民党煽动，并形容参与学生的行为犹如吸毒、被毒害一样。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160128_vid_skier_survives_fall" target="bbc-mirror">视频：专业滑雪员滚下300米山坡无恙</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>《金融时报》刊登分析评论，比较中国海军2008年第一次出海远征打击索马里海盗，与19世纪初美国海军在北非海岸清剿海盗如出一辙。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_backgrounder_ltu_aba_island_taiwan" target="bbc-mirror">新闻背景：太平岛与台湾总统</a>
 </h2>
@@ -117,19 +117,19 @@
 </h2>
 <p>瑞典内政部长伊格曼表示，将把八万名寻求庇护失败的难民驱逐出境。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_sweden_expel_failed_asylum-seekers" target="bbc-mirror">瑞典“将驱逐多达8万名难民庇护者”</a>
 </h2>
 <p>瑞典内政部长伊格曼表示，将把8万名寻求庇护失败的难民驱逐出境。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_sweden_expel_failed_asylum-seekers" target="bbc-mirror">瑞典“将驱逐多达八万名难民庇护者”</a>
 </h2>
 <p>瑞典内政部长伊格曼表示，将把八万名寻求庇护失败的难民驱逐出境。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_ai_weiwei_denmark_protest" target="bbc-mirror">艾未未关闭丹麦艺术展抗议没收难民财产</a>
 </h2>
