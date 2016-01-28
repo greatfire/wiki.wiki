@@ -93,7 +93,7 @@
 </h2>
 <p>伊朗总统鲁哈尼访问法国称两国关系进入“新篇章”，并希望与法国签署几笔大的订单，其中包括购买100架空中客车的飞机。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_vietnam_party_leader" target="bbc-mirror">越共总书记：集体领导强过民主掩盖的专制</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>美国科学家敦促世界卫生组织WHO对兹卡病毒采取紧急措施，否则，他们说该病毒具有可能“疫情迅速扩大”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160128_press_review" target="bbc-mirror">英媒：从美国海军历史看中国军事意图</a>
 </h2>
