@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/01/160128_tw_letter_noodle" target="bbc-mirror">台湾来鸿：从巷子口的那家卖面摊子说起</a>
+</h2>
+<p>其实也不过就是吃一碗面，朴素得很，也没什么大不了的，但是这家摊子却反映了台湾的变化。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_tw_ma_ying-jeou_press" target="bbc-mirror">马英九出访太平岛记者会重申南海和平</a>
 </h2>
 <p>台湾总统马英九结束了短促的一日太平岛视察，大约在当天晚间6时抵达台北，并宣布这一趟视察的重大涵义。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_zika_emergency_team" target="bbc-mirror">兹卡病毒：WHO成立紧急小组应对疫情</a>
+</h2>
+<p>针对疫情不断蔓延，世界卫生组织总干事陈冯富珍说，兹卡病毒从一个小威胁发展到令人警觉的地步，并且有着令人“心碎的”影响。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -124,18 +136,6 @@
 <p>美军太平洋舰队司令哈里斯在华盛顿表示，中国崛起并非坏事，他所关注的是中国将如何运用崛起之力量。他并表示，美军的南海巡航将继续下去。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_taiwan_president_itu_aba_island" target="bbc-mirror">马英九登上太平岛宣示主权：是“岛屿”而非 “岩礁”</a>
-</h2>
-<p>台湾总统马英九周四（28日）登上南海太平岛发表谈话，表示太平岛是“岛屿”而非 “岩礁”，因此除了领海外，也有权提出经济区及大陆礁层主张。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_sweden_expel_failed_asylum-seekers" target="bbc-mirror">瑞典将驱逐多达八万名难民庇护者</a>
-</h2>
-<p>瑞典内政部长伊格曼表示，将把八万名寻求庇护失败的难民驱逐出境。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
