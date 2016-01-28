@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160129/c29alibaba/" target="nyt-mirror">阿里巴巴上季度利润翻番</a>
+</h2>
+<p>在中国经济下行压力下，阿里巴巴利润翻番，营业额增30%，似乎显示中国消费者消费欲望与能力依然强劲。悲观的投资者则认为经济增速放缓的后果迟早会传递给零售业。                Carlos Barria/Reuters                中国杭州附近，在阿里巴巴仓库的工作人员。                香港——中国的阿里巴巴集团表示，其利润在最近一个季度里翻了一番，销售额增长了近三分之一，这表现出国内消费力有潜在的积极信号。在中国经营电子商务平台的阿里巴巴被视为消费者信心的晴雨表。中国领导人和投资者都在指望消费者来帮助抵消中国工业发展的放缓。以实体零售店为代价的网上...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160128/c28facebook/" target="nyt-mirror">移动广告业务抢眼，Facebook营收飙升</a>
 </h2>
 <p>移动端广告业务强劲，日常用户持续增加，销售收入和利润均大幅攀升，远超华尔街预期。在主要竞争对手境遇不佳的大环境下，Facebook交出了令投资者满意的业绩。                    Shirish Shete/Press Trust of India                    Facebook首席执行官马克·扎克伯格                    休了两个月产假来陪伴刚出生的女儿之后，马克·扎克伯格(Mark Zuckerberg)回归工作。事实证明，生意非常地兴旺。本周三，扎克伯格的公司Facebook公布季报，营收再一次飙升。由于移动端广告业务的强劲表现和...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160127/c27iht-edchappatte/" target="nyt-mirror">石油土豪的穷日子（漫画）</a>
 </h2>
 <p>随着中国、印度和巴西等新兴市场的需求减少，大宗商品价格持续下滑，国际油价屡创新低。分析人士预测，这种下降的趋势还将一直持续。                                                石油输出国迎来薄暮？油价下跌让中东的大笔财富人间蒸发。相关文章:纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20160127/t27unbuttoned/" target="nyt-mirror">成耶？败耶？终于没有人再关注希拉里穿什么</a>
-</h2>
-<p>民主党辩论输赢尚无定论，但希拉里似乎在一个方面已经胜利：人们终于不再讨论她的着装。曾经的一身水果色被无趣暗淡的套装所取代，摆脱争议的同时也丢掉了她的时尚武器。                Travis Dove for The New York Times                （左起）伯尼·桑德斯、希拉里·克林顿和马丁·奥马利在NBC新闻频道举办的民主党总统候选人辩论会上。                                    Mandel Ngan/Agence France-Presse — Getty Images                    民主党...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
