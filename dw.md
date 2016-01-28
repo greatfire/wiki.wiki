@@ -17,6 +17,85 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HlX0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">荷兰在起草欧盟新版难民政策</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）如果成功，这将是难民危机中的重大突破。荷兰政府希望同欧盟主要国家一道大幅降低难民数字。这一措施便是，抵达希腊的难民将直接被送上开往土耳其的渡船。包括德国在内的多个欧盟国家正在起草这一方案。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%91%9E%E5%85%B8%E5%86%85%E6%94%BF%E9%83%A8%E5%B0%86%E9%81%A3%E8%BF%94%E5%A4%9A%E8%BE%BE8%E4%B8%87%E9%9A%BE%E6%B0%91/a-19008686" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">瑞典内政部："将遣返多达8万难民"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>多达8万名难民将不得不离开瑞典。当局希望难民能自愿离开。但瑞典内政部也已作好准备，必要时将"采取强制措施帮助难民返回家乡"。 (28.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%A9%AC%E5%85%B6%E9%A1%BF%E5%85%B3%E9%97%AD%E4%B8%8E%E5%B8%8C%E8%85%8A%E8%BE%B9%E5%A2%83/a-19008352" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">马其顿关闭与希腊边境</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>目前，从希腊登陆欧洲的难民，如欲前往西欧，马其顿是必经之路。而据德国《明镜周刊》消息，马其顿周三下午关闭了与希腊的边境。 (27.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%B9%E9%BA%A6%E7%AB%8B%E6%B3%95%E9%9A%BE%E6%B0%911300%E6%AC%A7%E5%85%83%E4%BB%A5%E4%B8%8A%E8%B4%A2%E7%89%A9%E9%A1%BB%E6%B2%A1%E6%94%B6/a-19006126" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">丹麦立法，难民1300欧元以上财物须没收</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>丹麦议会周二通过了备受争议的法案，今后难民入境时现金和财物超过约合1300欧元一律被没收。该国融合部长称，此举的目的在于伸张公正。 (26.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+按照荷兰的愿望，将只有有限数量的难民被允许进入欧盟，这个数字可以定为每年25万人。欧盟成员国有义务接纳这个数量的难民。</p>
+<p>
+<b>说服工作是关键</b></p>
+<p>
+根据荷兰方面的解释，土耳其将接受这一条件，接纳被欧洲拒绝的难民，为此，土耳其还必须"适当调整多项法律并改善叙利亚难民在土耳其的境况"。</p>
+<p>
+遣返难民的渡船将于今年3、4月间开始运作。目前，大量难民从土耳其渡海前往希腊岛屿，荷兰方面的新方案旨在睹死这条海上通道。就在本周四(1月28日)，爱琴海再次发生难民渡船倾覆的悲剧，24人溺亡，其中有10名儿童。</p>
+<p>
+据荷兰媒体报道，荷兰正在为这一方案同德国、瑞典与奥地利三国展开密集磋商，并希望法国、西班牙和葡萄牙乃至英国都能参与其中，但这一作为法律的方案必须经由全体28个欧盟国家的一致通过。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HlWf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国暂停难民亲属家庭团聚权利</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)暂时冻结家庭团聚权利，主要是由执政联盟中的基社盟所坚持要求的。社民党起初对此持反对态度。而在周四达成一致后，社民党主席加布里尔则强调，执政各党还将进一步讨论家庭团聚限额问题；届时，家庭团聚权利将优先适用于来自土耳其、约旦、黎巴嫩难民营中的难民。加布里尔表示，这是一个"不错的折衷妥协"。</p>
+<p>
+暂停家庭团聚权利是执政联盟第二阶段难民问题一揽子计划的一部分。在计划中，执政各党还一致同意将摩洛哥、阿尔及利亚、突尼斯宣布为"安全国家"。来自这些国家的难民将能够更快地被遣返。这也是执政联盟对去年跨年夜发生在科隆的大规模性侵事件所作出的回应。警方称，大多数作案人都是来自北非以及阿拉伯国家的男子。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19010605/18835615" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18835615_404,00.jpg" alt="Symbolbild Flüchtlinge Familiennachzug in Deutschland"></a>
+
+</div> <p>
+社民党、基民盟、基社盟同时还将出台措施，方便难民参加职业培训。按照计划，凡是在德国完成职业培训的难民，都可以在德国再工作两年，在这段时间内不受其居留身份的限制。</p>
+<p>
+德国的人权组织“支持难民”则猛烈抨击了执政联盟的这一方案。该组织主席布克哈特(Günter Burkhardt)表示，暂停家庭团聚权是对基本权利的严重侵犯，这会导致当事人只能求助于蛇头等非法渠道。他同时还批评执政党有意将摩洛哥、阿尔及利亚、突尼斯宣布为安全国家。布克哈特说，这三国存在侵犯人权的现象。</p>
+<p>
+<em>用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HlOj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：“坦克人”将会再次被秘密处决吗？</a>
 </h2>
 <p>
@@ -383,7 +462,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hl6a?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾未未: “这是我唯一能做的”</a>
 </h2>
@@ -897,142 +976,6 @@ rechts
 <p>
 [摘编自其他媒体的内容，不代表德国之声的观点或立场]</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hknl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“德国已经改变”</a>
-</h2>
-<p>
-<p>
-<b>德国之声：克吕格女士，您周三在德国联邦议会讲话，重回柏林这一曾经的纳粹重镇，您有什么感触？</b></p>
-<p>
-克吕格：我看到，很多事情发生了变化：一年又一年，人们庆祝这个纪念日；一个民族面对和总结的并非是战场上的荣耀而是罪过，这非常不寻常。我看到了新的几代人，他们努力做好事。我惊喜于政府以及在我看来的大部分民众接受难民时那种率直态度。从我的德国犹太人角度来看，这是新事物。倒回去两代，那时还不是这样。</p>
-<p>
-在这里，我不是盲目地说，所有德国人对待外国群体时都是友好的。我了解，这里也有大问题，有大规模的、阻挠新的对待外族态度的民众团体。但是，如果我理解正确的话，主流民众或者说一部分坚强、坚定的民众是支持打开大门、接受他人的。这非常激动人心，我对于在这里经历这些很好奇。因此，我愉快接受了在这里（联邦议会）发言的邀请。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-19007821/18654107" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18654107_404,00.jpg" alt="Deutschland KZ Auschwitz"></a>
-
-</div> 
-<p>
-<b>德国之声：您曾被关进三个集中营：（捷克）特莱西恩施塔特、奥斯威辛和（波兰）克日斯特科维采。那时您还是个孩子。在特莱西恩施塔特时，您才11岁。您当时明白究竟发生了什么吗？</b></p>
-<p>
-克吕格：孩子们将其所经历的一切都看作是自然的、不言而喻的，他们没法想象出其他样子。即便他们知道，自己所经历的是不同寻常的，孩子就会想：我将来可以就此发言。另外，我自己也很常这样想：我有一些可以讲的。这是一种救命办法。当然，后来或许没人想听，但是那是另一回事。当时，主要是那种感觉，在那里要先经历这些，然后就开始缤纷的美丽人生。我当时对于其他任何事都知之甚少。</p>
-<p>
-在希特勒和他的部队进驻奥地利时，我才7岁。从那时起，生活整个变了样。从7岁到14岁（1945年），对我而言是"希特勒岁月"。我不了解其他现实。</p>
-<p>
-<b>德国之声：在集中营时，您所热爱的文学、诗歌是否给予了您帮助？</b></p>
-<p>
-克吕格：当时，人们做一切可能的可以消磨时光的事。我是背诵诗歌。然而能够在那种情况下幸存是一个偶然。当您和幸存者对话时，您会发现：每个人都有其独特的幸存故事。当时幸存并非常态，常态是死亡。</p>
-<p>
-<b>德国之声：让您成名的、记述您童年记忆的一书名为《继续活着》。在书中，您是这样描述自己的："不喜欢长期定居于任何一个地方，常常从不同城市和住宅中搬走……不用嗅到危险，在开始紧张时就逃跑。"您至今如此吗？</b></p>
-<p>
-克吕格：我今年84岁了，这种感觉在过去10-15年发生了变化。我喜欢在家，我有一个漂亮的公寓，养着一只猫。另一方面，我又会不断去想，天哪，那些老年妇女当时（纳粹时期）是怎么忍受那一切的呢？我会想如果我现在被送进集中营将会怎么样。这是一个可怕的想法。我会想象我和另外四人在一张木板床上睡觉，那里怎么可能睡觉？在我舒适的床垫上，我都要服用安眠药物。想象一下，没有自己的浴缸，也没有自己的厕所。孩子们可以在任何地方睡觉、在任何地方上厕所，然而老女人们一起蹲在厕所里！如果现在被敌对的当权者从公寓里揪出来、送走，这对于我而言无法想象。这些最近萦绕在我脑海里。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-19007821/18379961" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18379961_404,00.jpg" alt="Timeline 2er Weltkrieg Auschwitz wird befreit" title="奥斯威辛集中营被解放时"></a>
-<p>奥斯威辛集中营被解放时</p>
-</div> 
-<p>
-<b>德国之声：（1945年）1月27日，奥斯威辛集中营被解放，这一天如今成为国际上对大屠杀死难者的纪念日。这一天对您个人而言意味着什么？</b></p>
-<p>
-克吕格：我总会想，我那一天在哪里。我想，我当时是在逃亡的路上，根本不知道奥斯威辛被解放了。而且当时也并非是百万人获释。因为之前那里已经使用过毒气，剩下的人被送往"死亡行军"。能够幸存的是那些在集中营医务所里，之前已被认为没有生还希望的人。选这一天作为纪念日是随意的，不过这并非不好的选择，因为它（奥斯威辛）是一个特别具有毁灭性的集中营。</p>
-<p>
-<b>德国之声：您个人的获释是怎么样的？</b></p>
-<p>
-克吕格：我们当时正在逃亡。我们谎称自己是躲避俄国人（苏军）的德国人。而讽刺的是，我们其实是想要逃到俄方一边的。1945年4月，美军挺进巴伐利亚施特劳宾，战争结束了。那七年，之前提到的我的"希特勒岁月"结束了。我当时曾欣喜若狂。然而在后面的日子里，这种感觉逐渐沉淀，变成了另外一种完全不同的人生感触。</p>
-<p>
-<b>德国之声：今年，我们庆祝德国与以色列建交50周年：宽恕还是可能的吗？</b></p>
-<p>
-克吕格：我很不喜欢宽恕一词。毕竟，我究竟要宽恕什么？我不能替他人宽恕。我不能替我在乌克兰被枪杀的兄弟宽恕，不能替我那不知在哪里、或许是立陶宛丧生的父亲宽恕。这对于我而言不合适。</p>
-<p>
-<b>德国之声：纪念的日子也是关于"永不再犯"。您想要通过您在德国议会中的讲话表达什么？</b></p>
-<p>
-克吕格：重要的是大转折发生了。这曾经是一个极端的国家，不仅是针对犹太人。然而现在它变成了一个和平力量。这一点我至今仍在消化、理解。</p>
-<p>
-<b>德国之声：报道像您这样的纳粹恐怖的时代见证人有多重要？很多可以讲述那段历史的人都已经去世了。</b></p>
-<p>
-克吕格：我认为，对"很快我们就再也没有能讲述那段历史的人"的担忧是夸大其词和不必要的。数百年来，人们一直从史料中学习，未来也将如此。你们不需要我们。如果想要记住，你们就会记住。如同我们的讲述一样，你们年轻人的意愿，在其中也发挥着同样大的作用。</p>
-<p>
-<i>克吕格（</i><i>Ruth Klüger </i><i>）1931年出生于维也纳。她和母亲共同经历了特莱西恩施塔特、奥斯威辛和克日斯特科维采三个集中营。她1947年移民美国，先在加州大学柏克莱分校求学，而后在普林斯顿、德国哥廷根等校教授日尔曼文学。作为作家，她凭借1992年出版的《继续活着》一书博得盛誉。如今，她生活在美国加州。</i></p>
-<p>
-<b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hkmd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">克里访问后，美中制裁朝鲜犹存分歧</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）克里在同王毅会谈后举行的新闻会上表示，中国、美国与联合国安理会成员其他成员国，有责任对朝鲜在1月6日进行的核试验采取行动。但王毅回应称，"新的决议不是为了刺激局势紧张，更不是要把半岛搞乱，而是旨在把半岛核问题重新拉回谈判的轨道。"</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%8B%E9%87%8C%E6%9C%9D%E6%A0%B8%E9%97%AE%E9%A2%98%E5%A8%81%E8%83%81%E5%85%A8%E7%90%83%E5%AE%89%E5%85%A8/a-19006533" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">克里：朝核问题“威胁全球安全”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国国务卿克里周三（1月27日）在同中国外长王毅会面后表示，朝核问题“对全球安全构成威胁”，敦促中国领导人对朝鲜施加更多压力。美方还与中国商定共同起草一份针对朝鲜核计划的联合国决议。 (27.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%8B%E9%87%8C%E8%AE%BF%E6%9F%AC%E5%9F%94%E5%AF%A8-%E8%B5%9E%E7%BB%8F%E6%B5%8E%E5%90%81%E4%BA%BA%E6%9D%83/a-19004660" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">克里访柬埔寨 赞经济吁人权</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>柬埔寨领导人与到访的美国国务卿克里与举行会晤后，并没有显示出有意在南海问题上与美国靠拢的姿态。
-(26.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%9B%9E%E5%BA%94%E6%9C%9D%E9%B2%9C%E6%A0%B8%E8%AF%95%E9%AA%8C-%E6%B4%BE%E6%88%98%E6%9C%BA%E9%A3%9E%E8%B6%8A%E9%9F%A9%E5%9B%BD/a-18969770" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国回应朝鲜核试验 派战机飞越韩国</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国本周日派出可携带核武的战机飞越韩国。路透社援引美军表示，此次行动是针对平壤挑衅行为做出的回应。 (10.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-克里说，"金正恩的行为肆无忌惮并非常危险"。随着朝鲜导弹计划的实施，这个国家将有能力攻击到世界上的每一个角落。美国会以极其认真的态度对待这一威胁。"为了美国人民和美国在全世界的朋友，美国必要采取行动。"</p>
-<p>
-克里强调，美国坚信，中国因其同朝鲜的密切关系有能力帮助解决这个问题。他认为，计划中的决议还有待确定其内容，美中双方应该加紧完成对决议的起草程序。</p>
-<p>
-此外，克里敦促所有国家，尤其是在全球扮演领导角色的大国，有责任面对挑战。中美在阿富汗、伊朗核问题上都达成了广泛共识，发挥了建设性的作用，在朝核问题上，克里呼吁与中国等国建立一条"统一战线"，以遏制朝鲜的核武计划。</p>
-<p>
-虽然克里访华受到包括与习近平会晤在内的高规格接待，新华社当天以标题为"美把朝鲜推向一意孤行"发表语气比王毅更为强硬的文章，认为"在对中方施压要求对朝鲜核项目采取更强硬立场之前，作为美国最高级别的外交官，克里应当首先重新审视一下美国在这一问题上的顽固态度"。文章说，朝鲜半岛局势紧张最终"归结于山姆大叔毫不妥协的敌意，从针对朝鲜声誉不间断的诋毁，对该国的制裁、孤立和激怒，让朝鲜感受到深深的不安，并由此将这个国家推向核问题上的一意孤行。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19007751/19006469" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19006469_404,00.jpg" alt="China US Außenminister John Kerry mit Wang Yi" title="克里会晤王毅"></a>
-<p>克里会晤王毅</p>
-</div> <p>
-<b>美国关注南海活动</b></p>
-<p>
-克里在周三同王毅会面时还表示关注中国在南海的活动。双方就南海事务上的分歧借机表达了各自的观点。中国在南海填海造地的行动引发邻国的不满。在南海领土主权问题上，克里再次重申美国将继续保持中立立场，不会选边站，但他同时表示，现存的争议应在国际法的框架下通过谈判得到解决。去年，海牙国际仲裁法院接受由菲律宾递交的南海主权争议案，但中国迄今为止的态度是拒绝国际法庭的仲裁。</p>
-<p>
-中国外长王毅为中国填海工程进行了辩护，称中国建造的人工岛屿均是民用设施，或者是用于自卫所必要建筑。他说，如果说这些东西被理解成中国在当地搞"军事化"，那么也不是中国先开始的，因为在中国之前，已有国家在岛上修建这些设施。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
