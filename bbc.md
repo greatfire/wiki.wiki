@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_iran_airbus" target="bbc-mirror">伊朗同空客签约250亿购买118架客机</a>
+</h2>
+<p>这项协议是在伊朗总统鲁哈尼访问法国期间签署的，这也是西方国家解除对伊朗的制裁以来伊朗签署的最大订单之一。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_uk_google_tax" target="bbc-mirror">谷歌纳税争议：欧盟委员会接到投诉</a>
 </h2>
 <p>欧盟委员会表示正在考虑如何回复苏格兰民族党关于谷歌公司纳税的投诉，谷歌根据最近同英国达成的纳税协议只纳税1.3亿英镑。</p>
@@ -105,13 +111,13 @@
 </h2>
 <p>连任越共总书记的阮富仲强调，共产党的集体领导，强过民主掩盖下的专制。阮富仲被认为是“亲中”派，在越南最高层中继续占据上风。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_hongkong_hku_conference" target="bbc-mirror">李国章：围堵校委港大学生犹如吸毒</a>
 </h2>
 <p>香港大学校委会新任主席李国章表示，周二发动围堵校委行动的学生受公民党煽动，并形容参与学生的行为犹如吸毒、被毒害一样。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160128_vid_skier_survives_fall" target="bbc-mirror">视频：专业滑雪员滚下300米山坡无恙</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_zika_pandemic_potential" target="bbc-mirror">兹卡病毒疫情：美专家促WHO采取紧急措施</a>
 </h2>
 <p>美国科学家敦促世界卫生组织WHO对兹卡病毒采取紧急措施，否则，他们说该病毒具有可能“疫情迅速扩大”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160128_press_review" target="bbc-mirror">英媒：从美国海军历史看中国军事意图</a>
-</h2>
-<p>《金融时报》刊登分析评论，比较中国海军2008年第一次出海远征打击索马里海盗，与19世纪初美国海军在北非海岸清剿海盗如出一辙。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
