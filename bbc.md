@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_japan_nkorea_missile" target="bbc-mirror">日媒：朝鲜正准备发射远程弹道导弹</a>
+</h2>
+<p>日本媒体引述政府消息人士透露，有迹象表明朝鲜正在西北部的导弹发射场推进发射远程弹道导弹的准备。最快可能在一周前后发射。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_backgrounder_ltu_aba_island_taiwan" target="bbc-mirror">新闻背景：太平岛与台湾总统</a>
 </h2>
 <p>中国、台湾、越南、菲律宾、汶莱都声称在南海拥有主权。马英九于2016年1月28日登上太平岛视察，而第一位登上太平岛的台湾总统是陈水扁。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>丹麦计划将避难者的有价值财物充公以用作供养费用，中国艺术家艾未未关闭他在该国的展览，以示抗议。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160127_solar_system_discovery" target="bbc-mirror">澳大利亚天文学家发现最大的恒星行星系</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160127_social_media_sleep" target="bbc-mirror">研究：经常浏览社交媒体会影响睡眠</a>
 </h2>
 <p>最新研究显示，白天不停浏览社交网站的人，夜晚容易出现睡眠障碍。有睡眠问题者可能将社交媒体当成打发时间的消遣方式。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160127_vietnam_nguyen_phu_trong_profile" target="bbc-mirror">新闻人物：再度执掌越共的阮富仲</a>
-</h2>
-<p>在河内举行的越共第十二次代表大会上，72岁的阮富仲再次当选为越共总书记，成功获得连任。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
