@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_china_canadian_espionage_charged_reax" target="bbc-mirror">加拿大关注加籍公民高凯文被中国起诉窃密</a>
+</h2>
+<p>加拿大外交部对中国当局起诉加拿大公民高凯文表示关注，并称将密切跟进事态发展。新华社周四说，加拿大公民高凯文因涉嫌非法刺探、窃取国家秘密罪，被辽宁省丹东市人民检察院提出公诉。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_iran_airbus" target="bbc-mirror">伊朗同空客签约250亿购买118架客机</a>
 </h2>
 <p>这项协议是在伊朗总统鲁哈尼访问法国期间签署的，这也是西方国家解除对伊朗的制裁以来伊朗签署的最大订单之一。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_japan_nkorea_missile" target="bbc-mirror">日媒：朝鲜正准备发射远程弹道导弹</a>
 </h2>
 <p>日本媒体引述政府消息人士透露，有迹象表明朝鲜正在西北部的导弹发射场推进发射远程弹道导弹的准备。最快可能在一周前后发射。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_zika_pandemic_potential" target="bbc-mirror">兹卡病毒疫情：美专家促WHO采取紧急措施</a>
-</h2>
-<p>美国科学家敦促世界卫生组织WHO对兹卡病毒采取紧急措施，否则，他们说该病毒具有可能“疫情迅速扩大”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
