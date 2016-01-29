@@ -27,7 +27,7 @@
 </h2>
 <p>为了进一步遏制日益增长的难民庇护申请，德国已将阿尔及利亚、摩洛哥和突尼斯等列为安全国家。德国经济部长加布里尔表示，来自上述三个国家的人现在将不再可能获得难民庇护。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_china_canadian_espionage_charged_reax" target="bbc-mirror">加拿大关注加籍公民高凯文被中国起诉窃密</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>伊戈尔·阿塔马年科说，他在研究俄罗斯情报部门档案的过程中发现了这个秘密计划，就是通过分析粪便了解领导人的心理状态。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_greece_drown_migrants" target="bbc-mirror">希腊岛屿附近移民乘船倾覆24人溺亡</a>
 </h2>
