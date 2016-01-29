@@ -44,7 +44,7 @@
 </h2>
 <p>中国已是世界第七大葡萄酒生产国，但大部分酒很难达到西方饮用标准。宁夏想成为中国的纳帕谷。当地酒厂已获得不少著名大奖，打造葡萄酒旅游中心的方案也在酝酿中。                Amanda Kho for The New York Times                中国宁夏银色高地酒庄周围高楼环绕。                                    Amanda Kho for The New York Times                    沈旸是法国酿酒商酩悦公司在宁夏产业的经理。这家起泡酒厂在两年前开张，顿时成了当地一景。          ...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/food-wine/20160129/tc29luxe-tokyo/" target="nyt-mirror">LUXE旅游指南：精选东京美食</a>
 </h2>
@@ -62,7 +62,7 @@
 </h2>
 <p>WHO官员发出高级别预警，称兹卡病毒在南美已呈“爆炸式”传播，预计今年将有400万人感染。兹卡病毒通过蚊子传播，被认为与婴儿先天性脑损伤有关。                Miguel Gutierrez/European Pressphoto Agency                委内瑞拉公共卫生官员周四喷洒药剂消灭埃及伊蚊。                世界卫生组织周四发出兹卡病毒全球预警，称该病毒在南美洲已呈“爆炸式”传播，到今年底，可能会有多达400万人感染。世卫组织总干事陈冯富珍说，她将在周一召开紧急会议，决定是否宣布进入公共卫生紧急状态。此举显示了世卫组织对兹卡疫情的爆发...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160129/c29chinadonkey/" target="nyt-mirror">毛驴越来越少，中国阿胶产业面临原料危机</a>
 </h2>
