@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160129_transasia_pilot_error" target="bbc-mirror">复兴空难调查：机组成员屡次违规操作</a>
+</h2>
+<p>台湾飞安会公布2014年复兴航空客机坠毁的调查结论，坠机原因总结为机师错误、过度疲劳和未遵守操作程序。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160129_vid_barbie" target="bbc-mirror">视频：芭比娃娃“环肥燕瘦”新增3种体型</a>
 </h2>
 <p>芭比娃娃素来以其完美体型呈现给世人。如今生产商新推出了高挑、丰腴和娇小体型板的芭比，另外还会呈现出不同的肤色，不同的眼睛和头发颜色</p>
@@ -130,12 +136,6 @@
 <p>在朝鲜实施核试验，使东北亚局势陷入紧张后，韩国是否引进美国的末端高空防御体系统的议题，再度浮上台面。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_migrant_crisis_germany_cut_asylum_claims" target="bbc-mirror">移民危机：德国计划收紧难民庇护申请</a>
-</h2>
-<p>为了进一步遏制日益增长的难民庇护申请，德国已将阿尔及利亚、摩洛哥和突尼斯等列为安全国家。德国经济部长加布里尔表示，来自上述三个国家的人现在将不再可能获得难民庇护。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
