@@ -117,7 +117,7 @@
 </h2>
 <p>加拿大外交部对中国当局起诉加拿大公民高凯文表示关注，并称将密切跟进事态发展。新华社周四说，加拿大公民高凯文因涉嫌非法刺探、窃取国家秘密罪，被辽宁省丹东市人民检察院提出公诉。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160129_china_human-rights_lawyer_tang_sentence" target="bbc-mirror">中国律师唐荆陵煽动颠覆政权案在广州宣判</a>
 </h2>
