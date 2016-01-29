@@ -64,7 +64,7 @@
 去年以来，中国领导层一直在强调"经济新常态"，即增速放缓的同时，推动向可持续、内需拉动型经济的转型。</p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hlxc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">沙特东部清真寺遭袭 多人伤亡</a>
 </h2>
@@ -81,7 +81,7 @@
 德国外长施泰因迈尔对这一针对参加礼拜的信徒的袭击予以"严厉谴责"。在通过外交部发表的一份声明中，施泰因迈尔表示，没有任何理由可以为杀害无辜民众、挑拨仇恨和分歧的行为辩护。"这一袭击事件再次证明：恐怖主义是不分宗教的--我们所有人都受到它的威胁，我们必须继续齐心合力，打击恐怖主义。"</p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HlvL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：为非暴力不合作正名</a>
 </h2>
