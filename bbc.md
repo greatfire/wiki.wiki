@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160129_china_mine_servivors" target="bbc-mirror">山东石膏矿难：3名矿工被困36天成功升井</a>
+</h2>
+<p>中国山东平邑石膏矿坍塌，经过36天连续救援，1月29日晚间3名被困矿工获救，成功升井。井下还有1人正等待救援，救援工作还在紧张进行中。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160129_vid_barbie" target="bbc-mirror">视频：芭比娃娃“环肥燕瘦”新增3种体型</a>
 </h2>
 <p>芭比娃娃素来以其完美体型呈现给世人。如今生产商新推出了高挑、丰腴和娇小体型板的芭比，另外还会呈现出不同的肤色，不同的眼睛和头发颜色</p>
@@ -38,6 +44,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_japan_nkorea_missile" target="bbc-mirror">日本政府已下令自卫队可拦截朝鲜导弹</a>
 </h2>
 <p>鉴于有迹象表明朝鲜正在准备发射远程弹道导弹，日本政府已向自卫队下达“摧毁措施命令”，允许其对导弹实施拦截。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_zika_the_mosquito" target="bbc-mirror">埃及斑蚊：传播兹卡病毒的罪魁祸首</a>
+</h2>
+<p>兹卡病毒在巴西引发疫情并已蔓延到20几个国家。这场正在引起全世界警觉的危机，始作俑者是小小的蚊子。我们对埃及斑蚊知多少？</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160129_china_human-rights_lawyer_tang_sentence" target="bbc-mirror">中国律师唐荆陵煽动颠覆政权案在广州宣判</a>
 </h2>
 <p>被控“煽动颠覆国家政权罪”的中国大陆维权律师唐荆陵、异见人士袁新亭和王清营在周五（1月29日）早上于广州中院被判刑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_iran_airbus" target="bbc-mirror">伊朗同空客签约250亿购买118架客机</a>
-</h2>
-<p>这项协议是在伊朗总统鲁哈尼访问法国期间签署的，这也是西方国家解除对伊朗的制裁以来伊朗签署的最大订单之一。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_uk_google_tax" target="bbc-mirror">谷歌纳税争议：欧盟委员会接到投诉</a>
-</h2>
-<p>欧盟委员会表示正在考虑如何回复苏格兰民族党关于谷歌公司纳税的投诉，谷歌根据最近同英国达成的纳税协议只纳税1.3亿英镑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
