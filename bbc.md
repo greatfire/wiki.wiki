@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160129_taiwan_sujiaquan" target="bbc-mirror">蔡英文前副手苏嘉全角逐台立院“龙头”</a>
+</h2>
+<p>台湾选举结束后，立法院的“龙头”院长白热化竞争也告一段落，民进党决定推选蔡英文前副手人选苏嘉全角逐。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160129_fooc_power_old_lps" target="bbc-mirror">记者来鸿：往日情怀—老唱片的神奇魅力</a>
 </h2>
 <p>一首曾经喜欢的老歌，一段难忘的青春记忆。看一看听一听，每时每刻随时随地，都能让你回到从前，重温当年的温馨，或是心痛？</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>美国多所大学已经采用视频面试的方式对申请就读的国际学生进行考核，一些高校工作人员指这样可有效防止舞弊行为。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_nkorea_skorea_us_thaad" target="bbc-mirror">朝鲜试爆氢弹后韩国部属“萨德”问题再浮台面</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_tw_ma_ying-jeou_press" target="bbc-mirror">马英九出访太平岛记者会重申南海和平</a>
 </h2>
 <p>台湾总统马英九结束了短促的一日太平岛视察，大约在当天晚间6时抵达台北，并宣布这一趟视察的重大涵义。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_zika_emergency_team" target="bbc-mirror">兹卡病毒：WHO成立紧急小组应对疫情</a>
-</h2>
-<p>针对疫情不断蔓延，世界卫生组织总干事陈冯富珍说，兹卡病毒从一个小威胁发展到令人警觉的地步，并且有着令人“心碎的”影响。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
