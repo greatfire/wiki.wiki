@@ -32,7 +32,7 @@
 </h2>
 <p>由于用橡果喂养猪，西班牙伊比利亚猪肉腌成的火腿带有甜美的坚果风味，口感独特。热爱猪肉类产品的中国食客热烈追捧高级火腿，内地食品安全问题也让他们更信任进口货。                Laura Leon for The New York Times                在哈武戈的5J火腿公司，伊比利亚火腿悬挂在地窖顶部。                                    Laura Leon for The New York Times                    5J火腿的包装区。西班牙的伊比利亚火腿在全球各地都越来越受追捧，尤其是那些对本国食品...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160129/c29rouhani/" target="nyt-mirror">解除制裁的伊朗去欧洲大采购</a>
 </h2>
@@ -140,7 +140,7 @@
 </h2>
 <p>中国股市周二跌至13个月来最低点。经济发展中的深层问题突显：钢铁、煤炭等产业产能过剩，资本外逃严重。央行周二宣布展开大规模资金投放操作。                Johannes Eisele/Agence France-Presse — Getty Images                上海的一个证券交易所。中国股市周二下跌超过6%。                香港——本周二，中国股市遭受重挫，越来越多的证据暴露出中国经济的深层问题，与此同时，中国央行将巨额资金注入了银行系统。在周二的暴跌中，中国股市创下了13个月来的新低。在此之前，作为全球经济健康状况指标之一的油价出现下挫...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20160128/t28otr/" target="nyt-mirror">澳网公开赛上的时装秀：吓倒对手的水果色</a>
 </h2>
