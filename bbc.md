@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160129_vid_barbie" target="bbc-mirror">视频：芭比娃娃“环肥燕瘦”新增3种体型</a>
+</h2>
+<p>芭比娃娃素来以其完美体型呈现给世人。如今生产商新推出了高挑、丰腴和娇小体型板的芭比，另外还会呈现出不同的肤色，不同的眼睛和头发颜色</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160129_japan_rate_impact" target="bbc-mirror">分析：日本采取负利率措施影响几何？</a>
+</h2>
+<p>英国布鲁内尔大学经济学教授刘芍佳认为，日本负利率政策的影响可能十分有限。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_japan_nkorea_missile" target="bbc-mirror">日本政府已下令自卫队可拦截朝鲜导弹</a>
 </h2>
 <p>鉴于有迹象表明朝鲜正在准备发射远程弹道导弹，日本政府已向自卫队下达“摧毁措施命令”，允许其对导弹实施拦截。</p>
@@ -63,7 +75,7 @@
 </h2>
 <p>美国多所大学已经采用视频面试的方式对申请就读的国际学生进行考核，一些高校工作人员指这样可有效防止舞弊行为。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_nkorea_skorea_us_thaad" target="bbc-mirror">朝鲜试爆氢弹后韩国部属“萨德”问题再浮台面</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_greece_drown_migrants" target="bbc-mirror">希腊岛屿附近移民乘船倾覆24人溺亡</a>
 </h2>
 <p>靠近土耳其的希腊岛屿萨默斯岛附近移民乘坐的船只倾覆沉没24人溺水身亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_us_iran_chinese_sentence" target="bbc-mirror">美法庭因走私核技术判中国公民9年监禁</a>
-</h2>
-<p>程思海的辩护律师说，美国政府根据一项交易决定不起诉同案嫌疑人贾米利，却对他的当事人做出惩罚，这是极不公平的。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_eurodisney_arrest" target="bbc-mirror">携枪男子试图进入巴黎迪士尼乐园时被捕</a>
-</h2>
-<p>法国警方透露，在巴黎的迪士尼乐园入口逮捕了一名携带两支枪的男子。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
