@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160129_britain_focus_trident_debate" target="bbc-mirror">漫话英伦：英国三叉戟核潜艇揭秘</a>
+</h2>
+<p>“保持核潜艇，不装核弹头”？养着它作甚？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160129_thailand_sweden_hk_bookstore" target="bbc-mirror">香港书店案：瑞典警方协助泰国调查桂民海失踪</a>
 </h2>
 <p>香港铜锣湾书店老板员工等5人相继失踪，泰国警方表示，瑞典警方已派人到泰国，协助调查书店老板在泰国失踪、后来却在中国现身事件。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>“官二代”结婚会不会成为难题？取决于官员本人，如果想要趁机敛财或者另有所图的话，那就是自掘坟墓的事情，所以这必然是要成为难题。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160129_taiwan_sujiaquan" target="bbc-mirror">蔡英文前副手苏嘉全角逐台立院“龙头”</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>为了进一步遏制日益增长的难民庇护申请，德国已将阿尔及利亚、摩洛哥和突尼斯等列为安全国家。德国经济部长加布里尔表示，来自上述三个国家的人现在将不再可能获得难民庇护。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_china_canadian_espionage_charged_reax" target="bbc-mirror">加拿大关注加籍公民高凯文被中国起诉窃密</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160128_vid_beijing_ma_taiping" target="bbc-mirror">视频：北京回应马英九访太平岛</a>
 </h2>
 <p>中国外交部发言人华春莹表示，两岸人民均有责任维护中华民族祖产。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/01/160128_tw_letter_noodle" target="bbc-mirror">台湾来鸿：从巷子口的那家卖面摊子说起</a>
-</h2>
-<p>其实也不过就是吃一碗面，朴素得很，也没什么大不了的，但是这家摊子却反映了台湾的变化。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
