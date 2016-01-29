@@ -93,7 +93,7 @@
 </h2>
 <p>兹卡病毒在巴西引发疫情并已蔓延到20几个国家。这场正在引起全世界警觉的危机，始作俑者是小小的蚊子。我们对埃及斑蚊知多少？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160129_britain_focus_trident_debate" target="bbc-mirror">漫话英伦：英国三叉戟核潜艇揭秘</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>一首曾经喜欢的老歌，一段难忘的青春记忆。看一看听一听，每时每刻随时随地，都能让你回到从前，重温当年的温馨，或是心痛？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160129_japan_negative_rate" target="bbc-mirror">日本央行首次推出负利率政策</a>
 </h2>
