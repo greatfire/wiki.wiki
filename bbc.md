@@ -81,7 +81,7 @@
 </h2>
 <p>美国多所大学已经采用视频面试的方式对申请就读的国际学生进行考核，一些高校工作人员指这样可有效防止舞弊行为。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_nkorea_skorea_us_thaad" target="bbc-mirror">朝鲜试爆氢弹后韩国部属“萨德”问题再浮台面</a>
 </h2>
