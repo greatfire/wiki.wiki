@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160129_thailand_sweden_hk_bookstore" target="bbc-mirror">香港书店案：瑞典警方协助泰国调查桂民海失踪</a>
+</h2>
+<p>香港铜锣湾书店老板员工等5人相继失踪，泰国警方表示，瑞典警方已派人到泰国，协助调查书店老板在泰国失踪、后来却在中国现身事件。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160129_coc_rich_marriage" target="bbc-mirror">大家谈中国：“官二代”结个婚难在哪里？</a>
 </h2>
 <p>“官二代”结婚会不会成为难题？取决于官员本人，如果想要趁机敛财或者另有所图的话，那就是自掘坟墓的事情，所以这必然是要成为难题。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>台湾选举结束后，立法院的“龙头”院长白热化竞争也告一段落，民进党决定推选蔡英文前副手人选苏嘉全角逐。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160129_fooc_power_old_lps" target="bbc-mirror">记者来鸿：往日情怀—老唱片的神奇魅力</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/01/160128_tw_letter_noodle" target="bbc-mirror">台湾来鸿：从巷子口的那家卖面摊子说起</a>
 </h2>
 <p>其实也不过就是吃一碗面，朴素得很，也没什么大不了的，但是这家摊子却反映了台湾的变化。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160128_vid_ai_go_victory" target="bbc-mirror">视频：人工智能击败欧洲围棋王</a>
-</h2>
-<p>由一家英国公司研制的人工智能程式连续五次赢了围棋，对手是欧洲冠军樊麾。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
