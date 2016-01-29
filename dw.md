@@ -17,6 +17,95 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HlgO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾陷入经济萧条 出口面临压力</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）台湾官方负责统计经济数据的主计总处周五发布消息称，台湾经济2015年第四季度对上季折成年率(SAAR)的经济成长率为3.22%,与2014年同期相比衰退了0.28%，劣于市场预估的0.25%。2015年全年GDP较之前一年成长0.85%，为2009年以来最低，当年的经济衰退率为1.57%。</p>
+<p>
+台湾主计总处分析称，造成台湾经济下滑的主要原因是"民间消费成长低于预期"。此外，在外需方面，受全球经济增长动能微弱，电子产品库存持续去化，加以中国大陆供应链自主化排挤效应以及农工原料价格续跌等影响，台湾2015年第4季度按美元计价商品出口减少了13.94％(以新台币计价减8.49％)，主要货品出口均呈衰退。</p>
+<p>
+法新社报道称，受第四季度经济数据意外下滑的影响，台湾全年的经济增速也被拉低。另外台湾第三季度的经济增长率为-0.63%。连续两个季度经济负增长的事实符合技术上对经济萧条的定义。</p>
+<p>
+<b>中国经济疲软的影响</b></p>
+<p>
+此前不久，中国国家统计局于1月19日发布了2015年的中国经济统计数据。结果是，中国2015年国内生产总值（GDP）为 6.9%，低于政府的"保7"目标,也是1990年以来中国经济增长幅度最小的一年。</p>
+<p>
+中国是台湾最大的出口市场，出口货物规模占台湾总体出口量的约四分之一。去年，台湾对中国大陆的出口贸易额减少了大约10%。2014年的减速更是曾经达到12.3%的水平。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19011208/18984396" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18984396_401,00.jpg" alt="Taiwan Wahl Tsai Ing-wen" title="法新社称，蔡英文出任下一届台湾总统，可能会令两岸关系更加冷淡"></a>
+<p>法新社称，蔡英文出任下一届台湾总统，可能会令两岸关系更加冷淡</p>
+</div> <p>
+台湾政府一直尝试采取措施刺激经济发展，在过去的两个季度中连续两次降低基准利率，并推出了一系列政策刺激个人消费。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B8%A4%E5%B2%B8%E5%85%B3%E7%B3%BB%E7%9F%AD%E6%9C%9F%E5%86%85%E5%8F%98%E5%8C%96%E4%B8%8D%E5%A4%A7/a-18987783" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：两岸关系短期内变化不大 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>民进党总统候选人蔡英文在刚刚拉下帷幕的台湾大选中胜出，成为台湾第一位女性总统。她将带领台湾走向何方？这对两岸关系意味着什么？台湾中央研究院社会学研究所副研究员吴介民接受了德国之声采访。 (28.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E8%94%A1%E8%8B%B1%E6%96%87%E4%B8%8E%E5%8C%97%E4%BA%AC%E7%9A%84%E6%94%BF%E6%B2%BB%E6%A3%8B%E5%B1%80/a-19003319" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：蔡英文与北京的政治棋局</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德媒关注新当选的台湾总统蔡英文如何处理与北京之间的关系，并指出南中国海在其中的关键角色。此外，油价继续走低，作为石油进口大户的中国能省下多少钱？ (25.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A2%99%E5%A4%96%E6%96%87%E6%91%98%E5%8F%B0%E6%B9%BE%E6%80%BB%E7%BB%9F%E5%B9%B6%E4%B8%8D%E5%A5%BD%E5%BD%93/a-18985248" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">墙外文摘：台湾总统并不好当</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>评论普遍认为，蔡英文当选台湾总统之后，面临着前所未有的压力。 (17.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%94%A1%E8%8B%B1%E6%96%87%E5%8F%91%E8%A1%A8%E8%83%9C%E9%80%89%E6%BC%94%E8%AF%B4%E5%9B%A2%E7%BB%93-%E5%A3%AE%E5%A4%A7-%E4%B8%80%E8%87%B4%E5%AF%B9%E5%A4%96/a-18984297" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">蔡英文发表胜选演说：团结 壮大 一致对外</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾2016年总统大选结束，民进党总统候选人蔡英文在选举中胜出，将接替现任国民党总统马英九，成为台湾历史上首位女总统。胜选后，蔡英文就两岸关系，台湾改革和领土争端等议题发表了演说。 (16.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BA%A2%E8%89%B2%E9%92%B1%E6%BD%AE%E8%A2%AD%E5%8F%B0-%E5%8F%82%E8%82%A1%E5%8F%B0%E6%B9%BE%E7%A7%91%E6%8A%80%E4%BA%A7%E4%B8%9A/a-18914084" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">红色钱潮袭台 参股台湾科技产业</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国大陆紫光集团继入股台湾半导体大厂力成后，11日再连下两城，砸重金认购另两家大厂硅品、南茂各25%股份。不过，台湾经济部官员直言兹事体大，投审会也表示，全部通过的可能性很小。 (12.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>法新社报道称，台湾民众对经济萎靡不振感到不满，于本月选出主要反对党领导人蔡英文出任下一届台湾总统。而这也会令两岸关系更加冷淡。</p>
+<p>
+<b>德国外贸与投资署的担忧</b></p>
+<p>
+台湾经济面临困难的现状也引起了德国联邦外贸与投资署（GTAI）的注意。该署报道称，在台湾国内生产总值中占有大约60%比重的出口多年来首次下降，而这也会影响到台湾的进口总额。因为出口量的下降意味着企业对相关配套产品的需求量也将减少。目前，德国对台湾的出口情况尚处于稳定的状态。</p>
+<p>
+虽然2015年已经不易，但2016年台湾经济的前景仍不乐观。德国联邦外贸与投资署预计，台湾经济2016年也将面临出口上的困难。当地企业能够明显感受到全球经济仍将处于相对疲软的状态，而同时竞争压力却在不断增加。该署指出，台湾的贸易额如果想回到正增长的时代，就必须依赖于其重要出口市场的明显好转，包括中国、欧洲和东南亚市场。但目前，这些国家市场的复苏前景并不令人乐观。</p>
+<p>
+<span style="display: none;"> </span><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i><span style="display: none;"> </span></p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hlfc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">数千难民起诉德国难民审批机构"不作为"</a>
 </h2>
 <p>
@@ -45,7 +134,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HlbL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维权律师唐荆陵等涉“煽颠”案广州宣判</a>
 </h2>
@@ -789,76 +878,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hl1k?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马英九登太平岛 强调和平发展</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据美联社报道，即将卸任的台湾总统马英九不顾美国的反对，于周四登上了南中国海具有主权争议的太平岛，并且在岛上发表讲话，呼吁地区和平发展。</p>
-<p>
-在30名工作人员的陪同下，马英九周四早晨离开台北，乘坐一架空军C-130运输机到达太平岛（亦称Itu Aba）。该岛位于南沙群岛（国际称斯普拉特利，Spratly ）之中，而且是其中面积最大的天然岛屿。不过在中国前一段时间填海造岛的工程完成之后， 其人工岛屿的面积已经超过太平岛。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%A9%AC%E8%8B%B1%E4%B9%9D%E8%B5%B4%E5%A4%AA%E5%B9%B3%E5%B2%9B%E7%90%86%E6%89%80%E5%BD%93%E7%84%B6/a-19007579" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">马英九赴太平岛理所当然?</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>马英九总统将于1月28日前往太平岛巡视，此举引起周遭国家和美国的反对。台湾学者认为，国家领导人视察国家的固有疆域，理所当然。 (27.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%A9%AC%E8%8B%B1%E4%B9%9D%E5%B0%86%E7%99%BB%E5%A4%AA%E5%B9%B3%E5%B2%9B%E5%AE%A3%E7%A4%BA%E5%AF%B9%E5%8D%97%E6%B5%B7%E4%B8%BB%E6%9D%83/a-19006534" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">马英九将登太平岛宣示对南海主权</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾总统马英九计划周四前往南沙群岛的太平岛视察，宣示对南海的主权。这将是他任内第一次，想必也是最后一次登上这座南海岛礁。 (27.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%A9%AC%E8%8B%B1%E4%B9%9D%E6%8B%9F%E7%99%BB%E5%A4%AA%E5%B9%B3%E5%B2%9B/a-18875918" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">马英九拟登太平岛</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾媒体披露，马英九总统将于12月12日登上太平岛，主持新码头的启用仪式，并宣示太平岛的主权。专家解析其意义和影响。 (25.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%AA%E5%B9%B3%E5%B2%9B%E6%98%AF-%E5%B2%9B%E5%B1%BF%E8%BF%98%E6%98%AF-%E5%B2%A9%E7%A4%81/a-18823579" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">太平岛是 “岛屿”？还是 “岩礁”？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>有关太平岛是“岛屿”还是“岩礁”的问题，台湾外交部重申，太平岛是“岛屿”，毋庸置疑，而且主权属于中华民国。 (03.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>目前由台湾方面实际控制，但是中国、越南和菲律宾也宣称对此岛拥有主权。台湾方面在岛上驻扎了大约200名海岸警卫人员、科研人员和医疗工作者。台湾还对南沙群岛北端的东沙群岛（Pratas）掌握实际控制权。</p>
-<p>
-在登上太平岛之后，马英九在岛上的"国碑"前发表了讲话，再次重申了去年关于和平利用南海海域的立场。他还谈到了岛上设施的发展，目前建有一个可安置10名患者的医院，以及一座灯塔。他再次强调了台湾对该岛的主权以及其附近水域的专属经济区等权利。</p>
-<p>
-<b>美菲表达忧虑</b></p>
-<p>
-目前北京方面还未对马英九的这一举动作出回应。但是菲律宾已经对台湾方面此举表示担忧。"我们提醒有关各方不要忘记我们在南中国海地区采取克制态度、避免任何可能引发局势升级行动的责任"，菲外交部发言人傅查理（Charles Jose）在马尼拉表示。菲律宾实际控制着太平岛附近的一系列岛礁。</p>
-<p>
-美联社评述认为，马英九希望在其八年的总统任期行将结束之前，再次强调台湾对南中国海的主权要求。由于北京方面始终宣称台湾是其领土的一部分，台湾在外交政策方面处处面临掣肘，马英九希望台北在南中国海域的主权争议中也能够被视为一个合法的声索方。</p>
-<p>
-"马英九总统将推进（台湾）的海上权益看作是自己任期内留下的遗产"，美国智库战略与国际研究中心（CSIS）亚洲问题专家葛来仪（Bonnie Glaser）分析道，"他的登岛行动将会进一步刺激地区相关声索国的民族主义势力，加剧地区局势紧张。"</p>
-<p>
-周三，美国国务院发言人托纳（Mark Toner）表示，美国对马英九登岛的行动表示失望，因为这可能会导致紧张局势升级。</p>
-<p>
-美国国务卿克里周三在访问北京时鼓励南中国海主权争议各方澄清各自的主权要求，表现克制态度，并且在国际法基础上展开谈判。</p>
-<p>
-克里强调，美国在关于南中国海各岛屿主权归属问题上不会选边站，但是华盛顿将南中国海的地区局势发展视为关乎其国家安全的重要议题。该海域是世界贸易重要的通商航道，同时拥有丰富的渔业资源，以及潜在的油气资源。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
