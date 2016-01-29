@@ -93,13 +93,13 @@
 </h2>
 <p>兹卡病毒在巴西引发疫情并已蔓延到20几个国家。这场正在引起全世界警觉的危机，始作俑者是小小的蚊子。我们对埃及斑蚊知多少？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160129_britain_focus_trident_debate" target="bbc-mirror">漫话英伦：英国三叉戟核潜艇揭秘</a>
 </h2>
 <p>“保持核潜艇，不装核弹头”？养着它作甚？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160129_thailand_sweden_hk_bookstore" target="bbc-mirror">香港书店案：瑞典警方协助泰国调查桂民海失踪</a>
 </h2>
