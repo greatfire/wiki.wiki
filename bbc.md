@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_migrant_crisis_germany_cut_asylum_claims" target="bbc-mirror">移民危机：德国计划收紧难民庇护申请</a>
+</h2>
+<p>为了进一步遏制日益增长的难民庇护申请，德国已将阿尔及利亚、摩洛哥和突尼斯等列为安全国家。德国经济部长加布里尔表示，来自上述三个国家的人现在将不再可能获得难民庇护。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_china_canadian_espionage_charged_reax" target="bbc-mirror">加拿大关注加籍公民高凯文被中国起诉窃密</a>
 </h2>
 <p>加拿大外交部对中国当局起诉加拿大公民高凯文表示关注，并称将密切跟进事态发展。新华社周四说，加拿大公民高凯文因涉嫌非法刺探、窃取国家秘密罪，被辽宁省丹东市人民检察院提出公诉。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>程思海的辩护律师说，美国政府根据一项交易决定不起诉同案嫌疑人贾米利，却对他的当事人做出惩罚，这是极不公平的。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_eurodisney_arrest" target="bbc-mirror">携枪男子试图进入巴黎迪士尼乐园时被捕</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_hongkong_hku_conference" target="bbc-mirror">李国章：围堵校委港大学生犹如吸毒</a>
 </h2>
 <p>香港大学校委会新任主席李国章表示，周二发动围堵校委行动的学生受公民党煽动，并形容参与学生的行为犹如吸毒、被毒害一样。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160128_vid_skier_survives_fall" target="bbc-mirror">视频：专业滑雪员滚下300米山坡无恙</a>
-</h2>
-<p>安吉·克林逊在拍摄电影特技期间滚下300米山坡，可幸她仅受了轻伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
