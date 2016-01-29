@@ -17,6 +17,36 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hlfc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">数千难民起诉德国难民审批机构"不作为"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周五（1月29日）《图林根汇报》（Thüringer Allgemeine）援引德国内政部的相关回应报道称，到2015年底，全德国共收到2299份来自寻求庇护者的起诉，他们对联邦移民和难民事务局（BAMF）的不作为向行政法院提出控告。</p>
+<p>
+提出控告最多的难民申请者来自阿富汗（560），然后是伊拉克（337）、厄立特里亚（217）和叙利亚（207）。</p>
+<p>
+左翼党议会党团的移民政策发言人达格迪伦（Sevim Dagdelen）批评说，部分寻求庇护的难民往往要等上数月才能递交申请。达格迪伦对《图林根汇报》表示，"这种做法是不能容忍和违法的（....）这是有组织的国家失职。"</p>
+<p>
+该报文章还称，德国内政部为加快难民工作的办理速度，去年向联邦移民和难民事务局（BAMF）增加了40%的人手。此外，该机构还增开了20个新的分支机构，在庇护审批中心增派了400名审批员。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19011160/18988187" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18988187_401,00.jpg" alt="Deutschland Flüchtlinge in Passau"></a>
+
+</div> <p>
+为优化对难民申请的处理程序，确保有效的工作进度，如今的工作程序按照来源地区和工作量分三组进行。</p>
+<p>
+德国内政部的报告称，2015年获得难民申请批准的人数为28万2726人，比2014年的12万8911人翻了一番。</p>
+<p>
+<span style="display: none;"> </span><i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i><span style="display: none;"> </span></p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HlbL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维权律师唐荆陵等涉“煽颠”案广州宣判</a>
 </h2>
 <p>
@@ -832,61 +862,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hkwj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人权观察谴责西方国家限制基本权利</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)国际组织“人权观察”（Human Rights Watch）周三在纽约发表年度报告。其中特别批评欧洲忽视人权现象正在增加；由于对恐怖袭击的担心以及难民危机，越来越多的自由权利正受到限制。人权观察理事会主席罗特(Kenneth Roth)在新闻会上点名批评了丹麦的难民政策。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%B9%E9%BA%A6%E7%AB%8B%E6%B3%95%E9%9A%BE%E6%B0%911300%E6%AC%A7%E5%85%83%E4%BB%A5%E4%B8%8A%E8%B4%A2%E7%89%A9%E9%A1%BB%E6%B2%A1%E6%94%B6/a-19006126" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">丹麦立法，难民1300欧元以上财物须没收</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>丹麦议会周二通过了备受争议的法案，今后难民入境时现金和财物超过约合1300欧元一律被没收。该国融合部长称，此举的目的在于伸张公正。 (26.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E5%A4%9A%E5%9B%BD%E6%AC%B2%E5%BB%B6%E9%95%BF%E8%BE%B9%E5%A2%83%E7%AE%A1%E6%8E%A7%E6%9C%9F%E9%99%90/a-19000127" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟多国欲延长边境管控期限</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>有德语媒体报道，由于难民危机，欧盟多国打算延长申根区国家内部的边界管控措施。奥地利甚至威胁暂时取消希腊的申根成员国资格。 (23.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A5%A5%E5%9C%B0%E5%88%A9%E5%88%B6%E5%AE%9A%E9%9A%BE%E6%B0%91%E4%B8%8A%E9%99%90/a-18993589" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥地利制定难民上限</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>奥地利制定了接收难民的上限，决定2016年只接收37500名申请庇护者。截至2019年年中，最多总共接收127500名难民。奥地利执政联盟就此作出了决定。
-(20.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p><br><br>
-在谈到美国时，鉴于目前的总统选战，罗特说，从对伊斯兰的公开敌视，以及对难民的毫无廉耻的诋毁，已逐渐转变成了一种“非宽容政策”。美国共和党总统参选人特朗普公开要求对全体穆斯林关闭边境，罗特警告道，以前，“我们抵制他们”不过是边缘现象，而现在它可能成为主流。<br><br>
-今年人权观察发布的年度报告有650页，对90多个国家的人权状况进行了评估，其中列举法国的例子，称去年11月恐怖袭击巴黎之后，法国即进入非常状态，这一状态下，政府部门扩大权限，可以在没有法官决议的情况下，夜间搜查公民住宅，民众不得集会，危险嫌疑人可以被软禁等等。人权观察认为，以上措施限制了行动、集会以及表达意见的自由，引发人们的忧虑。<br><br>
-该组织呼吁，欧洲在难民潮的背景下，正确的回应不该是加强边界控制，而是更有效地分配难民；为阻止更多难民冒险渡过地中海，应该向停留在黎巴嫩和巴基斯坦的难民发放人道签证。2015年进入欧洲的难民人数大约为100万，罗特指出，如果每个欧盟成员国为化解这一难题参与分摊的话，这个数字大约是欧盟人口的0.2%，<br></p>
-<p>
-<strong>富裕的丹麦，有必要这样做吗？</strong></p>
-<p>
-人权观察尤其谴责了丹麦议会通过了更为严格的难民政策。罗特说，丹麦和瑞士的做法从某种程度上说“令人鄙视”，那些难民已非常贫穷，即便如此，剩下的一点儿个人物品还遭没收。 他问道，一个像丹麦这样富裕的国家有必要这样做吗？<br><br>
-丹麦议会周二顶住国际社会的批评，通过了更为严格的难民法。根据新法，新到难民随身携带的物品以及现金不得超过约合1340欧元，超出这个界限的将被没收，没收的资金用来支付难民的住宿。此外，家庭团聚的门槛也被提升，拘留许可期限给缩短。丹麦政府希望藉此对难民造成威慑效应。<br><br>
-人权观察的年度报告也点名批评了威权国家中国和俄罗斯践踏人权的现象并指出，中国和俄罗斯对公民社会的打压力度堪称数十年来之最。<br><br></p>
-<p>
-<strong><em>使用我们的App，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></strong></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>

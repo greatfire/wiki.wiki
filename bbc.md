@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160129_fooc_power_old_lps" target="bbc-mirror">记者来鸿：往日情怀—老唱片的神奇魅力</a>
+</h2>
+<p>一首曾经喜欢的老歌，一段难忘的青春记忆。看一看听一听，每时每刻随时随地，都能让你回到从前，重温当年的温馨，或是心痛？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160129_japan_negative_rate" target="bbc-mirror">日本央行首次推出负利率政策</a>
 </h2>
 <p>日本的央行-日本银行周五（1月29日）在金融政策会议上，决定把民间各银行今后储蓄在央行的存款利率从现在的0.1%下调到0.1%负利率，今后还可能进一步下调。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_zika_emergency_team" target="bbc-mirror">兹卡病毒：WHO成立紧急小组应对疫情</a>
 </h2>
 <p>针对疫情不断蔓延，世界卫生组织总干事陈冯富珍说，兹卡病毒从一个小威胁发展到令人警觉的地步，并且有着令人“心碎的”影响。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160128_coc_chinese_new-year_show" target="bbc-mirror">大家谈中国： 呼喊“大圣归来”  绝不是为了起哄</a>
-</h2>
-<p>86版《西游记》播出30周年，剧中六小龄童扮演的美猴王孙悟空深入人心，陪伴着几代人的童年。所以，不是网友太任性，而是情怀这东西太微妙。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
