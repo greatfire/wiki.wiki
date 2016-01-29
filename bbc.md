@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160129_china_mine_servivors" target="bbc-mirror">山东石膏矿难：两矿工被困36天成功升井</a>
+</h2>
+<p>中国山东平邑石膏矿坍塌，经过36天连续救援，1月29日晚间两名被困矿工获救，成功升井。井下还有2人正等待救援，救援工作还在紧张进行中。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160129_vid_barbie" target="bbc-mirror">视频：芭比娃娃“环肥燕瘦”新增3种体型</a>
 </h2>
 <p>芭比娃娃素来以其完美体型呈现给世人。如今生产商新推出了高挑、丰腴和娇小体型板的芭比，另外还会呈现出不同的肤色，不同的眼睛和头发颜色</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>美国多所大学已经采用视频面试的方式对申请就读的国际学生进行考核，一些高校工作人员指这样可有效防止舞弊行为。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_nkorea_skorea_us_thaad" target="bbc-mirror">朝鲜试爆氢弹后韩国部属“萨德”问题再浮台面</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_uk_google_tax" target="bbc-mirror">谷歌纳税争议：欧盟委员会接到投诉</a>
 </h2>
 <p>欧盟委员会表示正在考虑如何回复苏格兰民族党关于谷歌公司纳税的投诉，谷歌根据最近同英国达成的纳税协议只纳税1.3亿英镑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_soviet_poo_lab" target="bbc-mirror">前苏联特工称苏联曾化验分析毛泽东粪便</a>
-</h2>
-<p>伊戈尔·阿塔马年科说，他在研究俄罗斯情报部门档案的过程中发现了这个秘密计划，就是通过分析粪便了解领导人的心理状态。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
