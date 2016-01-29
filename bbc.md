@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_eu_china_steel" target="bbc-mirror">欧盟向中国产钢筋征收惩罚关税</a>
+</h2>
+<p>欧盟宣布在“倾销”调查仍在进行同时，临时向中国产HFP钢筋产品增收关税13%。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160129_uk_driveless_car_test" target="bbc-mirror">英国无人驾驶汽车今年7月上路试车</a>
 </h2>
 <p>首批在伦敦街头测试的无人驾驶车将以希思罗机场电子接驳车相似。试车将持续3个月，首先邀请一些特定使用者，随后推广至公众。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>英国布鲁内尔大学经济学教授刘芍佳认为，日本负利率政策的影响可能十分有限。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_japan_nkorea_missile" target="bbc-mirror">日本政府已下令自卫队可拦截朝鲜导弹</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>“保持核潜艇，不装核弹头”？养着它作甚？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160129_thailand_sweden_hk_bookstore" target="bbc-mirror">香港书店案：瑞典警方协助泰国调查桂民海失踪</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>台湾选举结束后，立法院的“龙头”院长白热化竞争也告一段落，民进党决定推选蔡英文前副手人选苏嘉全角逐。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160129_press_reveiw_confessions_banks" target="bbc-mirror">英媒：“央视认罪”现象让人们想起文革</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>日本的央行-日本银行周五（1月29日）在金融政策会议上，决定把民间各银行今后储蓄在央行的存款利率从现在的0.1%下调到0.1%负利率，今后还可能进一步下调。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_usa_college_interviews_int_students" target="bbc-mirror">美国大学通过视频面试考核中国学生</a>
-</h2>
-<p>美国多所大学已经采用视频面试的方式对申请就读的国际学生进行考核，一些高校工作人员指这样可有效防止舞弊行为。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
