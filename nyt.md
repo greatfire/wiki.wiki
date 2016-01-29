@@ -74,7 +74,13 @@
 </h2>
 <p>在中国经济下行压力下，阿里巴巴利润翻番，营业额增30%，似乎显示中国消费者消费欲望与能力依然强劲。悲观的投资者则认为经济增速放缓的后果迟早会传递给零售业。                Carlos Barria/Reuters                中国杭州附近，在阿里巴巴仓库的工作人员。                香港——中国的阿里巴巴集团表示，其利润在最近一个季度里翻了一番，销售额增长了近三分之一，这表现出国内消费力有潜在的积极信号。在中国经营电子商务平台的阿里巴巴被视为消费者信心的晴雨表。中国领导人和投资者都在指望消费者来帮助抵消中国工业发展的放缓。以实体零售店为代价的网上...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160129/c29kristof/" target="nyt-mirror">克林顿与美国性别歧视</a>
+</h2>
+<p>美国已经进步到了可以接受一个女权主义者竞选总统的程度。然而讽刺的是，希拉里还是有可能因为比尔的性丑闻而付出比他更高的代价。                Pool photo by Shannon Stapleton                2012年，印度，时任美国国务卿的希拉里·克林顿出席一项反对人口贩卖的活动。                                    Damon Winter/The New York Times                    纪思道                    在事业生涯中大多数时候，希拉里·克林顿(Hillary ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151230/c30chinaland/" target="nyt-mirror">印度神山之侧能否容许中国建厂？</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160128/c28first-draft-trump/" target="nyt-mirror">特朗普和Fox闹翻，拒绝参加电视辩论</a>
 </h2>
 <p>Fox新闻频道记者的尖锐提问惹恼了特朗普，他宣布缺席周四的辩论会。特朗普是共和党竞选中的大热门，过去总是能极大提升收视率。Fox声明不向政客的威胁低头。                Damon Winter/The New York Times                唐纳德·J·特朗普缺席后，周四的共和党辩论会场上，就缺少了在全国民调中领跑的参选人。                                    Eric Thayer for The New York Times                    本月，唐纳德·特朗普、泰德·克鲁兹、本·卡森和杰布·布什在...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160128/c28chinasociety/" target="nyt-mirror">调查显示中国贫富失衡，中产阶级自安现状</a>
-</h2>
-<p>中国研究机构的两份调查报告显示，收入、教育机会和医疗保健的不平等是中国社会的突出问题。家庭背景和政治特权影响个人发展。富有的中产阶级趋于维持现状。                Gilles Sabrie for The New York Times                北京的办公室员工。尽管收入增加，但研究指出，中国的贫富不均及教育和医疗等社会保障方面的机会不平等现象在加深。                北京——习近平将其称为他的“中国梦”——一个有凝聚力的平等社会，日益富裕，健康状况不断改善，乐见共产党的统治，热切追求爱国主义和传统价值观。这一设想在这里的电视和街头广告牌上随处...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
