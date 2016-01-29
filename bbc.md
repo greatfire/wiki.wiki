@@ -21,7 +21,7 @@
 </h2>
 <p>首批在伦敦街头测试的无人驾驶车将以希思罗机场电子接驳车相似。试车将持续3个月，首先邀请一些特定使用者，随后推广至公众。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160129_korea_training" target="bbc-mirror">视频：韩美士兵雪中赤膊训练</a>
 </h2>
@@ -40,6 +40,12 @@
 <p>中国山东平邑石膏矿坍塌，经过36天连续救援，1月29日晚间3名被困矿工获救，成功升井。井下还有1人正等待救援，救援工作还在紧张进行中。</p>
 <p>
 	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160129_uk_warship_repair" target="bbc-mirror">英国防部：天价新战舰将开膛换“心”</a>
+</h2>
+<p>英国最先进的45型导弹驱逐舰服役不久便因动力系统频繁出问题而不得不进行“心脏手术”——从侧翼切割开船体并重新换装新型发动机。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160129_transasia_pilot_error" target="bbc-mirror">复兴空难调查：机组成员屡次违规操作</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>“官二代”结婚会不会成为难题？取决于官员本人，如果想要趁机敛财或者另有所图的话，那就是自掘坟墓的事情，所以这必然是要成为难题。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160129_taiwan_sujiaquan" target="bbc-mirror">蔡英文前副手苏嘉全角逐台立院“龙头”</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_nkorea_skorea_us_thaad" target="bbc-mirror">朝核试：韩部署“萨德”反导系统再浮台面</a>
-</h2>
-<p>在朝鲜实施核试验，使东北亚局势陷入紧张后，韩国是否引进美国的末端高空防御体系统的议题，再度浮上台面。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_nkorea_skorea_us_thaad" target="bbc-mirror">朝核试爆：韩部署“萨德”问题再浮台面</a>
 </h2>
 <p>在朝鲜实施核试验，使东北亚局势陷入紧张后，韩国是否引进美国的末端高空防御体系统的议题，再度浮上台面。</p>
 <p>

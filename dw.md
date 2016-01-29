@@ -17,6 +17,72 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hly6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国今年经济增长目标是多少？</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)去年12月在北京召开的中央经济工作会议上，中国当局就为2016年设定了6.5%的增长区间下限。不过，这一通过内部人士传出的消息尚未得到官方的证实。而在3月初召开的全国人大会议上，中国官方将正式公布今年的增长目标以及下一个五年规划。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%AE%E5%A6%88%E5%A4%A7%E7%AC%94%E6%B3%A8%E8%B5%84-%E4%BF%9D%E9%9A%9C%E6%98%A5%E8%8A%82%E8%B5%84%E9%87%91%E5%B8%82%E5%9C%BA/a-19004227" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“央妈”大笔注资 保障春节资金市场</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国央行周二（1月26日）宣布，向市场注入资金4400亿元，以缓解春节假期前银行系统流动资金的紧缺。
+(26.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%8B%89%E5%8A%A0%E5%BE%B7%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%E5%87%8F%E9%80%9F%E5%B1%9E%E6%AD%A3%E5%B8%B8%E7%8E%B0%E8%B1%A1/a-19000802" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">拉加德：中国经济增长减速属正常现象</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>IMF总裁拉加德认为中国目前经济增长速度放缓是其改革过程中的“正常现象”，但她也指出这条改革的道路将会困难重重。 (23.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%A0%87%E5%87%86%E6%99%AE%E5%B0%94%E8%AD%A6%E7%A4%BA%E4%B8%AD%E5%9B%BD%E9%87%91%E8%9E%8D%E4%B8%9A%E9%A3%8E%E9%99%A9/a-18996872" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">标准普尔警示中国金融业风险</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国信用评级机构标准普尔（Standard & Poor's）警告称，中国的金融系统中存在着可观的风险，许多企业面临倒闭。而政府的改革措施更像“摸着石头过河”，会催生经济和政治上的风险 。 (21.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+知情人士透露，由于国内经济结构转型以及全球经济不确定性的双重影响，去年12月的中央经济工作会议的与会者最后非常艰难地达成了共识。一名供职于中国政府的经济学家对路透社表示，中国政府不会为本年度的增速过度紧张，当局将更加侧重于经济结构调整；他估计2016年的经济增速最终会在6.5%~6.6%之间。</p>
+<p>
+一月中旬，中国国家统计局公布了2015年度经济增速的初步数据，仅为6.9%，为25年来的最低值。中国官方为去年制订的增长目标即为"7%左右"。而中国央行在2014年11月之后出台的一系列降息、降准措施，并没有能够遏制住中国经济降温的趋势。分析人士预计，北京今后将更多地运用财政手段来促进增长，其中包括减低税赋、将财政赤字提升到GDP的3%左右。</p>
+<p>
+去年以来，中国领导层一直在强调"经济新常态"，即增速放缓的同时，推动向可持续、内需拉动型经济的转型。</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Hlxc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">沙特东部清真寺遭袭 多人伤亡</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据路透社报道，在沙特阿拉伯一家清真寺发生的炸弹袭击事件中，至少有四人死亡，另有多人受伤。该国内政部称，在清真寺内举行传统的周五礼拜仪式时，安全力量先是阻止了两名袭击者闯入寺内。但是随后其中的一名袭击者就引爆了身上的炸弹。安全人员接着与另一名袭击者进行了交火。目击者称，当这名袭击者闯入清真寺正要开枪扫射的时候，参加礼拜的人群将其制服。在袭击发生时，寺内大约有200名信徒。</p>
+<p>
+据德新社报道，第二名袭击者在准备引爆自己身上的炸弹装置时被安全力量开枪打伤，随后被捕。</p>
+<p>
+袭击事件发生在沙特东部以逊尼派穆斯林占绝对多数的地区。生活在那里的什叶派少数群体最近一段时间里越来越多地成为袭击的对象。在沙特当局处死了47名被指控恐怖主义罪名的罪犯之后，该国逊尼和什叶两派之间的矛盾冲突进一步升级。在被执行死刑的囚犯中，包括一位知名什叶派神职人员。</p>
+<p>
+目前尚没有组织宣称对这一袭击事件负责。但是从袭击行动方式来看，逊尼派极端伊斯兰民兵组织"伊斯兰国"具有很大的嫌疑。伊斯兰国目前主要在叙利亚和伊拉克活动，一个沙特阿拉伯也有所参与的国际军事联盟正在对其武装实施打击。对于"伊斯兰国"的极端分子来说，什叶派穆斯林也是异教徒。不过在1月初沙特处死一大批囚犯之后，基地组织（Al-Kaida）也曾扬言要采取报复行动，因为在被执行死刑者当中，也包括该极端组织的成员。</p>
+<p>
+德国外长施泰因迈尔对这一针对参加礼拜的信徒的袭击予以"严厉谴责"。在通过外交部发表的一份声明中，施泰因迈尔表示，没有任何理由可以为杀害无辜民众、挑拨仇恨和分歧的行为辩护。"这一袭击事件再次证明：恐怖主义是不分宗教的--我们所有人都受到它的威胁，我们必须继续齐心合力，打击恐怖主义。"</p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HlvL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：为非暴力不合作正名</a>
 </h2>
 <p>
@@ -861,75 +927,6 @@ rechts
 甘利明表示，日本经济在经过15年的通货紧缩后，即将克服这一问题。"我们必须尽快落实一系列法案，以增强经济，并扫除一切阻碍--我也不是例外。"</p>
 <p>
 <br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HlLN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">历史学家：特朗普证明了美国人变愚昧</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"特朗普（Donald Trump）是最好的例子，证明这个国家变得愚昧，而金钱扮演着令人绝望的角色。这是一个完全不符合道德标准、卖弄金钱和傲慢的家伙"，历史学家施特恩（Fritz Stern）在纽约对德新社说。</p>
-<p>
-他说，"一个像特朗普这样除了钱、无比的虚荣心与卑鄙一无所有的人，不但自己想要参选，而且被很多民众看作是候选人，这完全令人无法理解"。</p>
-<p>
-施特恩的这一看法并不罕见。在社交媒体脸书(Facebook）上，一位德国网友说，如果特朗普当选下任美国总统，"我将质疑美国人的平均智商"。</p>
-
-<div class="picBox	
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,5312241_4,00.jpg" alt="Historiker Fritz Stern Unser Jahrhundert" title="历史学家施特恩"><p>历史学家施特恩</p>
-</div> <p>
-<b>不相信特朗普会当选</b></p>
-<p>
-历史学家施特恩还称，奥巴马的两次当选是很大的成绩，因为奥巴马让美国不再陷入战争泥潭，引入了全面医保。"然而现在的局势如此严重、具有毁灭性且局势一片混乱，让人不得不非常担忧"，施特恩说。不过他并不认为，特朗普真的会当选美国总统。</p>
-<p>
-施特恩在1938年与其犹太裔父母从纳粹德国移民逃亡，下周二就将年满90。他曾获得德国联邦十字勋章（用以表彰在政治、经济和社会文化方面做出了杰出贡献的人士）、德国书业和平奖等众多奖项。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HlGq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：德国足协曾隐瞒贿赂线索</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）《南德意志报》、北德广播电视台（NDR）、西德广播电视台（WDR）报道称，德国足协在围绕2006年世界杯主办权的丑闻中，曾多年隐瞒指向腐败或至少可疑商业活动的文件与线索。这些媒体报道是基于富而德（Freshfields）律师事务所的调查。</p>
-<p>
-<b>可疑的700万欧元非洲援助金</b></p>
-<p>
-《南德意志报》在周四的报道中援引了调查人员对前德国足协副秘书长汉斯（Stefan Hans）等人的问讯，汉斯本人的回答中有令人生疑之处。富而德律所受德国足协委托，对丑闻进行调查，而汉斯本人也因受到丑闻影响被足协辞退。</p>
-<p>
-多年来，汉斯是前德国足协主席尼尔斯巴赫（Wolfgang Niersbach）的亲信。这位前德国足协副秘书长表示，可疑的700万欧元非洲援助金可能与贿赂有关。国际足联在宣布2006年世界杯主办权后，向德国世界杯组委会提出该款项要求，称用于在非洲修建青少年球场。不过，汉斯表示，修建青少年球场"可能用不了700万欧元"。</p>
-<p>
-据《南德意志报》文章称，富而德律所如今开始追踪，"这些数百万的援助金是否是对南非在2006年世界杯主办权表决中输给德国的补偿"。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19009624/18837441" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18837441_404,00.jpg" alt="DFB Wolfgang Niersbach " title="前德国足协主席尼尔斯巴赫"></a>
-<p>前德国足协主席尼尔斯巴赫</p>
-</div> <p>
-<b>前德国足协主席处于重压之下</b></p>
-<p>
-此外，富而德律所的调查也让前德国足协主席尼尔斯巴赫更加处于重压之下。尼尔斯巴赫虽然不再担任德国足协主席，然而目前仍在国际足联执行委员会和欧足联中任职。</p>
-<p>
-如果报道属实，那么在尼尔斯巴赫担任德足协主席期间，德足协曾经多年隐瞒一个清单，上面记录着前国际足联市场领域合作伙伴ISL支付的多项贿金。据报道，这个清单上包括ISL的一项25万美元支付款。2000年，该款额在确定世界杯主办权一天前打给了不知名的收款人。尼尔斯巴赫的前任茨旺齐格（Theo Zwanziger ）曾多次表示，2001年破产的ISL的档案中存在大量贿金记录。</p>
-<p>
-<b>说不清的670万欧元</b></p>
-<p>
-目前，在丑闻漩涡中心的仍然是那笔说不清的670万欧元款项。这笔钱先是通过时任阿迪达斯总裁路易-德莱福斯(Robert Louis-Dreyfus)、受到德国世界杯组委会委托支付给了国际足联，然后又在世界杯前被国际足联打回给路易-德莱福斯。</p>
-<p>
-《南德意志报》援引前德国足协副秘书长汉斯表示，当时人们不可以查阅德国足协的收支结算，以便掩盖这个可能的非法款项。</p>
-<p>
-这笔声称资助国际足联文化项目的款项被曝光，导致检察机关现在对时任组委会成员尼尔斯巴赫、茨旺齐格等人展开调查。预计，富而德律所将在二月底公布其对德国世界杯申办丑闻的调查结果。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
