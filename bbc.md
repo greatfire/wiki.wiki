@@ -33,7 +33,7 @@
 </h2>
 <p>香港铜锣湾书店老板员工等5人相继失踪，泰国警方表示，瑞典警方已派人到泰国，协助调查书店老板在泰国失踪、后来却在中国现身事件。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160129_coc_rich_marriage" target="bbc-mirror">大家谈中国：“官二代”结个婚难在哪里？</a>
 </h2>
