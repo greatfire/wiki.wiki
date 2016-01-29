@@ -17,6 +17,59 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hm4W?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被困36天 山东矿难4名工人获救</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 4名矿工是在周五(1月29日)深夜被救出的。据新华社报道，其中一名矿工甚至还能自己走路。救援队伍先后向地下220米的事故地点挖掘了4条宽窄不一的通道；在矿工获救前，救援人员已经通过这些通道向幸存者传送了食物、饮用水、衣物等物资。最后，救援人员通过消防吊带将救生吊具送入井下，四名矿工依次升井。</p>
+<p>
+山东临沂市平邑石膏矿是在去年12月25日发生垮塌事故的。事发时，井下共有29人，其中一人当时就被确认遇难。随着本次4名矿工获救，事故中总共已有15人幸存。目前尚有13名工人依旧处于失联状态。临沂市长张术平表示，只要希望尚存，搜救工作还会继续。</p>
+<p>
+张术平还对媒体表示，4名获救矿工已经被立刻送往医院，目前生理及心理状况平稳。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19012704/19012630" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19012630_401,00.jpg" alt="China Rettung von Bergleuten in Pingyi" title="救援人员12月27日工作照"></a>
+<p>救援人员12月27日工作照</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B9%B3%E9%82%91%E5%9D%8D%E5%A1%8C%E7%9F%BF%E4%BA%95%E7%9F%BF%E4%B8%BB%E8%87%AA%E6%9D%80%E8%BA%AB%E4%BA%A1/a-18943923" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">平邑坍塌矿井矿主自杀身亡</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据中国媒体报道，山东平邑石膏矿坍塌事故公司董事长马丛波周日凌晨在井下配合救援时，跳进佯井自杀身亡。事故发生后第三天，仍有17人失联。
+(27.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B1%B1%E4%B8%9C%E5%B9%B3%E9%82%91%E7%9F%B3%E8%86%8F%E7%9F%BF%E5%9D%8D%E5%A1%8C-20%E5%A4%9A%E4%BA%BA%E8%A2%AB%E5%9B%B0%E4%BA%95%E4%B8%8B/a-18941653" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">山东平邑石膏矿坍塌 20多人被困井下</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>12月25日上午，山东平邑一个石膏矿发生垮塌事故，20多人被困井下。中国媒体报道，救援官兵正在现场施救。 (25.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+中央电视台则报道，由于长时间身处潮湿环境，4名矿工出现了一些皮肤病症状；此外，消化系统也有问题。</p>
+<p>
+在矿难发生五天后，中国媒体曾一度报道称，已经通过红外线设备探测到了8名幸存者。但是周五当天中国各媒体则报道其他13名矿工依然失联。</p>
+<p>
+这也是中国首次使用大口径钻孔技术实施矿难救援。在救援通道掘进过程中，也一度出现了岩石塌落、矿井结构失稳等困难。官方称，本次救援工作总共有700余人参加，来自外国的救援专家也参与了救援。</p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hm08?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林：那场子虚乌有的“轮奸案”</a>
 </h2>
 <p>
@@ -888,83 +941,6 @@ rechts
 <p>
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HlUu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：美国人算盘中的关键角色</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)瑞士<b>《新苏黎世报》</b>以"恼怒中的共识"为题，指出中美两国都愿意推动一份针对朝鲜的安理会决议，但在决议的具体内容上还存在不少分歧。</p>
-<p>
-"至少在一点上，北京和华盛顿是有一致看法的：在朝鲜第四次进行核试验的三周后，中美两国都有意共同推动一份针对朝鲜的新决议。2013年，安理会通过的2087号以及2094号决议禁止朝鲜进行弹道导弹以及核武器试验。" </p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%88%B6%E8%A3%81%E6%9C%9D%E9%B2%9C-%E4%B8%AD%E5%9B%BD%E6%89%AE%E6%BC%94%E7%8B%A0%E8%A7%92%E8%89%B2/a-19009145" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">制裁朝鲜 中国扮演狠角色?</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>尽管北京与平壤的亲密关系如今转淡，然而出于自身利益，中国仍然给予虚弱的朝鲜经济以救命支持。与此同时，要阻止朝核项目，还需北京拿出杀手锏。 (28.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%8B%E9%87%8C%E8%AE%BF%E9%97%AE%E5%90%8E%E7%BE%8E%E4%B8%AD%E5%88%B6%E8%A3%81%E6%9C%9D%E9%B2%9C%E7%8A%B9%E5%AD%98%E5%88%86%E6%AD%A7/a-19007751" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">克里访问后，美中制裁朝鲜犹存分歧</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>克里访华期间，中美双方在诸多问题上的立场仍然针锋相对。德新社认为，美国希望中国在朝核问题上向朝鲜施压，但中国则将美国看作是这场危机的主要责任者。 (27.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%8B%E9%87%8C%E6%9C%9D%E6%A0%B8%E9%97%AE%E9%A2%98%E5%A8%81%E8%83%81%E5%85%A8%E7%90%83%E5%AE%89%E5%85%A8/a-19006533" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">克里：朝核问题“威胁全球安全”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国国务卿克里周三（1月27日）在同中国外长王毅会面后表示，朝核问题“对全球安全构成威胁”，敦促中国领导人对朝鲜施加更多压力。美方还与中国商定共同起草一份针对朝鲜核计划的联合国决议。 (27.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AE%98%E5%AA%92%E7%8B%A0%E6%89%B9%E7%B4%A2%E7%BD%97%E6%96%AF%E5%90%91%E4%B8%AD%E5%9B%BD%E5%AE%A3%E6%88%98/a-19006952" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">官媒狠批索罗斯“向中国宣战”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>金融巨头索罗斯提出有关“中国经济硬着陆”的观点后，连日来中国官方媒体一再高调批驳，并指责索罗斯及其他投机商“做空中国”、“向中国货币宣战”。 (27.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-文章继续指出，在是否应当加强对朝鲜制裁这一问题上，中美两国则存在分歧。"华盛顿要进一步压缩朝鲜的活动空间，在美国人的算盘中，中国将起到关键作用。……而中国则警告，新的对朝制裁可能会导致人道灾难。中国外长王毅指出，制裁伤及的是民众，而非朝鲜政权。"</p>
-<p>
-作者在文末分析道："中国正面临两难境地。金正恩富有攻击性的政策固然是北京的眼中钉，但如果相邻的朝鲜陷入政治动荡，也不符合中国的利益。如果朝鲜政权崩溃，美国在该地区的军事影响可能会从韩国进一步扩大；对中国而言，这一危险性太大了。"</p>
-<p>
-<b>《法兰克福汇报》</b>则注意到中国近期加强了资本监管的力度。该报驻华记者指出，由于经济降温、人民币贬值，大量资金正在逃离中国。</p>
-<p>
-"据估计，去年逃离中国的资金大约有7000亿至1万亿美元。中国经济增速还在进一步放缓，人民币还将进一步贬值，因此全球第二大经济体的资金逃离潮还将持续。这些天在中国的经济参与者以及分析人士都感到有些紧张。"</p>
-<p>
-"毫无疑问，资金外流确实对中国政府造成了麻烦。就在最近，日本央行总裁黑田东彦在达沃斯论坛上，呼吁中国进一步加强资本管制。……同样与会的国际货币基金组织总裁拉加德(Christine Lagarde)也不反对日本央行总裁的看法。去年秋天，拉加德决定将人民币列入国际储备货币。不知道她现在是否为这个决定而后悔。" </p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19010496/18931538" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18931538_404,00.jpg" alt="China Goldene Zeiten sind vorbei - Investoren schauen sich um" title="中国经济是否会陷入“中等收入陷阱”?"></a>
-<p>中国经济是否会陷入“中等收入陷阱”?</p>
-</div> <p>
-<b>《法兰克福汇报》网站</b>则在周三以"3%的增速对中国而言已然足够"为题，介绍了哈佛大学著名经济学家巴洛(Robert Barro)的一篇最新论文，指出了今后中国经济的现实增速区间。文章指出，没有任何一个国家能够逃脱这一铁律，中国经济在今后十年的年均增长率大约在3%至4%之间。巴洛在对比了其他发展中国家后认为，这一增速对中国而言完全足够。</p>
-<p>
-文章进一步指出，中国的下一步是迈入人均高收入国家的行列。而很多发展中国家都是在这一步中跌入了"中等收入陷阱"：这些国家最初凭借低工资优势，向发达国家出口具有竞争力的商品，通过这一途径迈入了中等收入水平国家之行列。但与此同时，工资水平也水涨船高；如果生产力不能同步显著增长，这些国家将失去竞争力，不再上升。巴西就时常被视为一个典型案例。</p>
-<p>
-巴洛认为，"中等收入陷阱"这一理论不适用于中国经济；这是因为中国今后数十年保持住3%至4%的增速是完全可能的，而这足以使得中国在长期内迈入高人均收入国家的行列。而目前的国际金融市场则必须要认识到，中国官方现在坚持的6%~7%之增长目标，从长期来看完全是幻想。</p>
-<p>
-<em>[摘编自其他媒体的内容，不代表德国之声的立场或观点]</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
