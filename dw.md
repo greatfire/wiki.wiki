@@ -47,7 +47,7 @@
 
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HliF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">凉州警方抓记者   扑朔迷离惹人疑</a>
 </h2>
@@ -211,7 +211,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HlbL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维权律师唐荆陵等涉“煽颠”案广州宣判</a>
 </h2>
