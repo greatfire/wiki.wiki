@@ -55,7 +55,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HlbL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维权律师唐荆陵等涉“煽颠”案在广州宣判</a>
 </h2>
@@ -95,7 +95,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HlX0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">荷兰在起草欧盟新版难民政策</a>
 </h2>
@@ -174,7 +174,7 @@
 <em>用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HlWf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国执政党就收紧难民政策达成一致</a>
 </h2>
@@ -207,7 +207,7 @@
 <em>用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HlOj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：“坦克人”将会再次被秘密处决吗？</a>
 </h2>

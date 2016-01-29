@@ -21,7 +21,7 @@
 </h2>
 <p>在朝鲜实施核子试验，使东北亚局势陷入紧张后，韩国是否引进美国的末端高空防御体系统（THAAD，简称萨德）的议题，再度浮上台面。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_migrant_crisis_germany_cut_asylum_claims" target="bbc-mirror">移民危机：德国计划收紧难民庇护申请</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>加拿大外交部对中国当局起诉加拿大公民高凯文表示关注，并称将密切跟进事态发展。新华社周四说，加拿大公民高凯文因涉嫌非法刺探、窃取国家秘密罪，被辽宁省丹东市人民检察院提出公诉。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160129_china_human-rights_lawyer_tang_sentence" target="bbc-mirror">中国律师唐荆陵煽动颠覆政权案在广州宣判</a>
 </h2>
