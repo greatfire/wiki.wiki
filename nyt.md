@@ -76,6 +76,18 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160129/c29wheels/" target="nyt-mirror">“中国制造”终于敲开美国汽车市场的大门</a>
+</h2>
+<p>倒退10年，人们对中国生产商为美国人造车的愿景或许还只是付之一笑。如今，这个愿景成真了。沃尔沃已被中国公司收购，别克和凯迪拉克也在中国生产，返销美国。                ChinaFotoPress, via Getty Images                中国成都的沃尔沃S60L轿车生产线。                打开沃尔沃(Volvo)、别克(Buick)和凯迪拉克(Cadillac)的三款新车的引擎盖，乍一看没有“Made in China”（中国制造）的标签。但它们是第一批中国制造并出口到美国的车型，在汽车行业中具有开创性意义。瑞典的沃尔沃现在是中国吉利汽车...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20140806/c06espionage/" target="nyt-mirror">加拿大夫妇在中国被疑窃密遭调查</a>
+</h2>
+<p>生活在中朝边境丹东的加勒特夫妇“涉嫌从事窃取国家军事和国防科研秘密的活动”被中国当局调查，他们1984年来到中国，现经营咖啡店。                Ben Blanchard/Reuters                位于丹东的这家咖啡店由一对加拿大夫妇凯文和茱莉亚·唐·加勒特经营，他们因被怀疑为间谍而正在接受调查。                                    Courtesy of the Garratt family                    加勒特一家在他们女儿汉娜的高中毕业典礼上。从左至右，凯文，茱莉亚·唐，汉娜和西米恩·加勒特。 ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160129/c29kristof/" target="nyt-mirror">克林顿与美国性别歧视</a>
 </h2>
 <p>美国已经进步到了可以接受一个女权主义者竞选总统的程度。然而讽刺的是，希拉里还是有可能因为比尔的性丑闻而付出比他更高的代价。                Pool photo by Shannon Stapleton                2012年，印度，时任美国国务卿的希拉里·克林顿出席一项反对人口贩卖的活动。                                    Damon Winter/The New York Times                    纪思道                    在事业生涯中大多数时候，希拉里·克林顿(Hillary ...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160128/c28aiweiwei/" target="nyt-mirror">艾未未宣布撤展，抗议丹麦难民政策</a>
 </h2>
 <p>艾未未在社交媒体上宣布终止在丹麦的艺术展，以此表达丹麦政府没收难民贵重财物的法令。过去一段时间，艾未未在Instagram上关注欧洲难民的情况。                Giorgos Moutafis/Reuters                周一，中国艺术家艾未未帮助抵达希腊莱斯沃斯岛的移民。                异见艺术家、活动人士艾未未周三表示，将结束目前在哥本哈根林冠艺术基金会(Faurschou Foundation)展出的展览，以此抗议一项新法律。该法允许丹麦没收难民的贵重物品，以帮助支付他们留在该国产生的费用。周二在议会获得通过的新法要求难民交出一切价值超1...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160128/c28china/" target="nyt-mirror">美国考虑布置防空系统提防朝鲜</a>
-</h2>
-<p>美国国务卿克里与中国外交部部长王毅在北京会面后发表声明，称中国如不能对朝鲜采取更强硬措施，美国将考虑加强防御，在韩国部署萨德导弹防御系统。                Jason Lee/Reuters                周三，美国国务卿约翰·克里（左）与中国外交部部长王毅在北京的新闻发布会上。                北京——美国国务卿约翰·克里周三发出警告，表示如果中国不采取更多行动遏制朝鲜日益增强的核能力，华盛顿将采取中国曾强烈反对的一些措施，包括部署防御系统，以保护美国在亚洲的盟友。“这是美国必须极端重视的一个威胁，”克里在与中国外交部长王毅一起参加的一场新闻发布会...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160128/c28first-draft-trump/" target="nyt-mirror">特朗普和Fox闹翻，拒绝参加电视辩论</a>
-</h2>
-<p>Fox新闻频道记者的尖锐提问惹恼了特朗普，他宣布缺席周四的辩论会。特朗普是共和党竞选中的大热门，过去总是能极大提升收视率。Fox声明不向政客的威胁低头。                Damon Winter/The New York Times                唐纳德·J·特朗普缺席后，周四的共和党辩论会场上，就缺少了在全国民调中领跑的参选人。                                    Eric Thayer for The New York Times                    本月，唐纳德·特朗普、泰德·克鲁兹、本·卡森和杰布·布什在...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
