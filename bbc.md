@@ -39,7 +39,7 @@
 </h2>
 <p>靠近土耳其的希腊岛屿萨默斯岛附近移民乘坐的船只倾覆沉没24人溺水身亡。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_us_iran_chinese_sentence" target="bbc-mirror">美法庭因走私核技术判中国公民9年监禁</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>对最新考试成绩的分析指出，英国英格兰地区公立女校的中学会考成绩，普遍超过男女混合学校。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_jp_amari_resigning" target="bbc-mirror">安倍政权“栋梁”大臣涉嫌受贿辞职</a>
 </h2>
