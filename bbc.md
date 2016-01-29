@@ -21,7 +21,7 @@
 </h2>
 <p>日本的央行-日本银行周五（1月29日）在金融政策会议上，决定把民间各银行今后储蓄在央行的存款利率从现在的0.1%下调到0.1%负利率，今后还可能进一步下调。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_nkorea_skorea_us_thaad" target="bbc-mirror">朝鲜试爆氢弹后韩国部属“萨德”问题再浮台面</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>这项协议是在伊朗总统鲁哈尼访问法国期间签署的，这也是西方国家解除对伊朗的制裁以来伊朗签署的最大订单之一。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_uk_google_tax" target="bbc-mirror">谷歌纳税争议：欧盟委员会接到投诉</a>
 </h2>
