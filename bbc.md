@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_nkorea_skorea_us_thaad" target="bbc-mirror">朝核试：韩部署“萨德”反导系统再浮台面</a>
+</h2>
+<p>在朝鲜实施核试验，使东北亚局势陷入紧张后，韩国是否引进美国的末端高空防御体系统的议题，再度浮上台面。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_nkorea_skorea_us_thaad" target="bbc-mirror">朝核试爆：韩部署“萨德”问题再浮台面</a>
 </h2>
 <p>在朝鲜实施核试验，使东北亚局势陷入紧张后，韩国是否引进美国的末端高空防御体系统的议题，再度浮上台面。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160128_coc_chinese_new-year_show" target="bbc-mirror">大家谈中国： 呼喊“大圣归来”  绝不是为了起哄</a>
 </h2>
 <p>86版《西游记》播出30周年，剧中六小龄童扮演的美猴王孙悟空深入人心，陪伴着几代人的童年。所以，不是网友太任性，而是情怀这东西太微妙。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160128_eu_china_russia_steel" target="bbc-mirror">欧盟将对中俄冷轧扁钢征收更高关税</a>
-</h2>
-<p>在欧盟对来自中国、俄罗斯的冷轧扁钢开展反倾销调查之际，决定将对两国此类钢材暂时提高关税最多达16%和26%。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
