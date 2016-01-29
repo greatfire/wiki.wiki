@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160129_japan_negative_rate" target="bbc-mirror">日本央行首次推出负利率政策</a>
+</h2>
+<p>日本的央行-日本银行周五（1月29日）在金融政策会议上，决定把民间各银行今后储蓄在央行的存款利率从现在的0.1%下调到0.1%负利率，今后还可能进一步下调。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_nkorea_skorea_us_thaad" target="bbc-mirror">朝鲜试爆氢弹后韩国部属“萨德”问题再浮台面</a>
 </h2>
 <p>在朝鲜实施核子试验，使东北亚局势陷入紧张后，韩国是否引进美国的末端高空防御体系统（THAAD，简称萨德）的议题，再度浮上台面。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_rouhani_france_visit" target="bbc-mirror">伊朗总统访问法国将签署大笔贸易订单</a>
 </h2>
 <p>伊朗总统鲁哈尼访问法国称两国关系进入“新篇章”，并希望与法国签署几笔大的订单，其中包括购买100架空中客车的飞机。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_vietnam_party_leader" target="bbc-mirror">越共总书记：集体领导强过民主掩盖的专制</a>
-</h2>
-<p>连任越共总书记的阮富仲强调，共产党的集体领导，强过民主掩盖下的专制。阮富仲被认为是“亲中”派，在越南最高层中继续占据上风。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
