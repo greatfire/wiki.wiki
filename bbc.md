@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160129_korea_training" target="bbc-mirror">视频：韩美士兵雪中赤膊训练</a>
+</h2>
+<p>韩美海军陆战队员在江原道的平昌地区举行极寒雪地联合训练。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160129_china_mine_servivors" target="bbc-mirror">山东石膏矿难：两矿工被困36天成功升井</a>
 </h2>
 <p>中国山东平邑石膏矿坍塌，经过36天连续救援，1月29日晚间两名被困矿工获救，成功升井。井下还有2人正等待救援，救援工作还在紧张进行中。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>英国布鲁内尔大学经济学教授刘芍佳认为，日本负利率政策的影响可能十分有限。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_japan_nkorea_missile" target="bbc-mirror">日本政府已下令自卫队可拦截朝鲜导弹</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>“保持核潜艇，不装核弹头”？养着它作甚？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160129_thailand_sweden_hk_bookstore" target="bbc-mirror">香港书店案：瑞典警方协助泰国调查桂民海失踪</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>台湾选举结束后，立法院的“龙头”院长白热化竞争也告一段落，民进党决定推选蔡英文前副手人选苏嘉全角逐。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160129_press_reveiw_confessions_banks" target="bbc-mirror">英媒：“央视认罪”现象让人们想起文革</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_china_canadian_espionage_charged_reax" target="bbc-mirror">加拿大关注加籍公民高凯文被中国起诉窃密</a>
 </h2>
 <p>加拿大外交部对中国当局起诉加拿大公民高凯文表示关注，并称将密切跟进事态发展。新华社周四说，加拿大公民高凯文因涉嫌非法刺探、窃取国家秘密罪，被辽宁省丹东市人民检察院提出公诉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160129_china_human-rights_lawyer_tang_sentence" target="bbc-mirror">中国律师唐荆陵煽动颠覆政权案在广州宣判</a>
-</h2>
-<p>被控“煽动颠覆国家政权罪”的中国大陆维权律师唐荆陵、异见人士袁新亭和王清营在周五（1月29日）早上于广州中院被判刑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
