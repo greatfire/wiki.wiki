@@ -69,7 +69,7 @@
 </h2>
 <p>台湾总统马英九结束了短促的一日太平岛视察，大约在当天晚间6时抵达台北，并宣布这一趟视察的重大涵义。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_zika_emergency_team" target="bbc-mirror">兹卡病毒：WHO成立紧急小组应对疫情</a>
 </h2>
