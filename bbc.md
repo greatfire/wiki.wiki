@@ -75,7 +75,7 @@
 </h2>
 <p>一首曾经喜欢的老歌，一段难忘的青春记忆。看一看听一听，每时每刻随时随地，都能让你回到从前，重温当年的温馨，或是心痛？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160129_japan_negative_rate" target="bbc-mirror">日本央行首次推出负利率政策</a>
 </h2>
