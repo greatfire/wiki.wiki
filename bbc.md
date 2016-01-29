@@ -75,7 +75,7 @@
 </h2>
 <p>针对疫情不断蔓延，世界卫生组织总干事陈冯富珍说，兹卡病毒从一个小威胁发展到令人警觉的地步，并且有着令人“心碎的”影响。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160128_coc_chinese_new-year_show" target="bbc-mirror">大家谈中国： 呼喊“大圣归来”  绝不是为了起哄</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>在欧盟对来自中国、俄罗斯的冷轧扁钢开展反倾销调查之际，决定将对两国此类钢材暂时提高关税最多达16%和26%。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160128_girls_gcse_results" target="bbc-mirror">英格兰公立女校“中学会考成绩更好”</a>
 </h2>
