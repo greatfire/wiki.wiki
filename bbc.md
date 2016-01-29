@@ -45,7 +45,7 @@
 </h2>
 <p>程思海的辩护律师说，美国政府根据一项交易决定不起诉同案嫌疑人贾米利，却对他的当事人做出惩罚，这是极不公平的。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_eurodisney_arrest" target="bbc-mirror">携枪男子试图进入巴黎迪士尼乐园时被捕</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>针对疫情不断蔓延，世界卫生组织总干事陈冯富珍说，兹卡病毒从一个小威胁发展到令人警觉的地步，并且有着令人“心碎的”影响。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160128_coc_chinese_new-year_show" target="bbc-mirror">大家谈中国： 呼喊“大圣归来”  绝不是为了起哄</a>
 </h2>
