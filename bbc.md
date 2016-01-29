@@ -21,7 +21,7 @@
 </h2>
 <p>日本的央行-日本银行周五（1月29日）在金融政策会议上，决定把民间各银行今后储蓄在央行的存款利率从现在的0.1%下调到0.1%负利率，今后还可能进一步下调。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_nkorea_skorea_us_thaad" target="bbc-mirror">朝鲜试爆氢弹后韩国部属“萨德”问题再浮台面</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>欧盟委员会表示正在考虑如何回复苏格兰民族党关于谷歌公司纳税的投诉，谷歌根据最近同英国达成的纳税协议只纳税1.3亿英镑。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_soviet_poo_lab" target="bbc-mirror">前苏联特工称苏联曾化验分析毛泽东粪便</a>
 </h2>
