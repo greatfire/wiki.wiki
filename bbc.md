@@ -33,7 +33,7 @@
 </h2>
 <p>鉴于有迹象表明朝鲜正在准备发射远程弹道导弹，日本政府已向自卫队下达“摧毁措施命令”，允许其对导弹实施拦截。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160129_britain_focus_trident_debate" target="bbc-mirror">漫话英伦：英国三叉戟核潜艇揭秘</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>被控“煽动颠覆国家政权罪”的中国大陆维权律师唐荆陵、异见人士袁新亭和王清营在周五（1月29日）早上于广州中院被判刑。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_iran_airbus" target="bbc-mirror">伊朗同空客签约250亿购买118架客机</a>
 </h2>
