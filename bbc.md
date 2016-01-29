@@ -33,7 +33,7 @@
 </h2>
 <p>这项协议是在伊朗总统鲁哈尼访问法国期间签署的，这也是西方国家解除对伊朗的制裁以来伊朗签署的最大订单之一。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_uk_google_tax" target="bbc-mirror">谷歌纳税争议：欧盟委员会接到投诉</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>法国警方透露，在巴黎的迪士尼乐园入口逮捕了一名携带两支枪的男子。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/01/160128_tw_letter_noodle" target="bbc-mirror">台湾来鸿：从巷子口的那家卖面摊子说起</a>
 </h2>
