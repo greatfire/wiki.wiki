@@ -64,7 +64,7 @@
 去年以来，中国领导层一直在强调"经济新常态"，即增速放缓的同时，推动向可持续、内需拉动型经济的转型。</p>
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hlxc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">沙特东部清真寺遭袭 多人伤亡</a>
 </h2>
@@ -519,7 +519,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HlbL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维权律师唐荆陵等涉“煽颠”案广州宣判</a>
 </h2>
