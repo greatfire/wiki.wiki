@@ -104,7 +104,7 @@
 
 </p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hlfc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">数千难民起诉德国难民审批机构"不作为"</a>
 </h2>
@@ -134,7 +134,7 @@
 
 </p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HlbL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维权律师唐荆陵等涉“煽颠”案广州宣判</a>
 </h2>
