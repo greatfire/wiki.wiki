@@ -55,7 +55,47 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HlbL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维权律师唐荆陵等涉“煽颠”案在广州宣判</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周五（1月29日）总部位于伦敦的国际特赦组织（Amnesty International ）在一份新闻稿中称，广州市中级人民法院以"煽动颠覆国家政权罪"判处唐荆陵有期徒刑五年，袁朝阳（笔名袁新亭）和王清营则分别被判有期徒刑三年零6个月和2年零6个月。</p>
+<p>
+在法院旁听的唐荆陵妻子汪艳芳表示，"这是一个荒谬的判决"。</p>
+<p>
+汪艳芳对法新社记者说，"我觉得对他们三人的判决是欲加之罪，他们三人没有犯任何罪，只是伸张了正义的价值观。"。</p>
+<p>
+中共当局不会容忍对其统治构成潜在威胁的任何形式，习近平上台以来，不少持不同政见者被监禁。</p>
+<p>
+庭审中，检察官指控"广州民主三剑客"曾寄出5本关于"非暴力不合作"的书籍，并以此作为证据指控三人"煽动颠覆国家政权"。</p>
+<p>
+根据起诉书，被告的罪行之一是"公然鼓动他人参与'公民不合作运动'"。起诉书描述，唐荆陵、袁新亭和王清营散发并讨论他人出版的关于以和平手段终结独裁的书刊，以及在维权人士聚会场合传播上述理念，作为他们触犯"煽动颠覆国家政权罪"的证据。他们传播的书刊包括全球非暴力运动研究者吉恩・夏普 （Gene Sharp）的著作。</p>
+<p>
+法院认为这些书刊含有"严重政治错误"。</p>
+<p>
+唐荆陵妻子汪艳芳说，法院认为那五本书中涉及到中国，书中有反对社会主义，反对共产党，法院以此来举证唐荆陵、袁新亭和王清营。</p>
+<p>
+她表示，"法庭认为，在中国传播'非暴力不合作理念'触犯了中国法律。"</p>
+<p>
+法院拒绝对法新社的提问予以置评。</p>
+<p>
+<strong>三剑客和三次庭审</strong></p>
+<p>
+"广州民主三剑客"案历经三次庭审。2014年5月16日被广州当局以"寻衅滋事罪"刑事拘留。1个月后，以涉嫌"煽动颠覆国家政权"批捕3人。</p>
+<p>
+时隔1年，2015年6月和7月，广州中院进行了第一次和第二次庭审。第一次庭审开庭审判不久便被迫中止。被告家属曾透露，原因是法庭拒绝传唤有关证人，并拒绝让共产党党内人士回避。</p>
+<p>
+44岁的唐荆陵曾通过推特介绍自己称，他从1998年开始在广州从事律师职业，因多次参与维护人权的工作于05年被当局迫害失去律师执照。现为中国公民不合作运动的首倡者和积极推动者。</p>
+<p>
+同为44岁的袁新亭和33岁的王清营，近年与唐荆陵一起参与维权活动。三人积极倡导公民非暴力不合作理念，也是《零八宪章》的首批签署者。</p>
+<p>
+<i>使用我们的App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HlX0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">荷兰在起草欧盟新版难民政策</a>
 </h2>
@@ -863,68 +903,6 @@ rechts
 目前，欧盟各国正在商量，今后是否加强马希边境希腊一侧的边防检控。</p>
 <p>
 据欧盟估计，2015年，大约有85万难民是通过希腊进入欧洲的。但是，希腊国内的难民营仅能容纳大约1万人，该国的海岸警卫队以及边防机关正在超负荷工作。绝大多数难民都选择继续北上，穿过巴尔干国家前往西欧。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HkvE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体:远在阿富汗的中国利益</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)《南德意志报》以"一个新玩家"为题，注意到中国正在努力促成阿富汗各方和谈，并指出中国这样做，并非没有自身利益。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%98%BF%E5%AF%8C%E6%B1%97%E7%A7%B0%E6%AC%A1%E8%BD%AE%E5%92%8C%E5%B9%B3%E5%9B%9B%E6%96%B9%E4%BC%9A%E8%B0%88%E5%8F%96%E5%BE%97%E4%B8%80%E5%AE%9A%E8%BF%9B%E5%B1%95/a-18988084" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">阿富汗称次轮和平四方会谈取得“一定进展”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>阿富汗、巴基斯坦、中国和美国周一再次就重启塔利班和谈举行会晤。四方在会后发表联合声明，呼吁塔利班与阿富汗政府举行和平谈判。 (18.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%87%8D%E5%90%AF%E5%A1%94%E5%88%A9%E7%8F%AD%E5%92%8C%E8%B0%88-%E4%B8%AD%E5%9B%BD%E6%88%96%E6%88%90%E5%85%B3%E9%94%AE%E5%9B%A0%E7%B4%A0/a-18971536" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">重启塔利班和谈 中国或成关键因素</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国、美国、阿富汗和巴基斯坦本周一就重启与塔利班的和谈举行了会晤。有专家认为，在推动和谈方面，中国是理想的斡旋人。 (11.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-"上周日(1月24日)，阿富汗外长拉巴尼(Salahuddin Rabbani)开始对北京进行为期四天的访问，主要讨论中国在和谈中的角色。他周一会晤了中国外长王毅，而在上周，中国的阿富汗事务特使邓锡军前往喀布尔，参加由中国、美国、巴基斯坦以及阿富汗组成的协调小组会谈。"</p>
-<p>
-"中国与阿富汗有一条大约90公里长的边境线。而中国现在积极主动地介入邻国的冲突，则是新鲜事。过去，北京总是坚持不干涉他国内政原则，当一个被动的旁观者。……在阿富汗问题上，中国则认识到，美国全面撤军让阿富汗陷入一片混乱，而这种局面也很容易对中国造成不利影响。"</p>
-<p>
-"北京方面最主要的担心来自与新疆，担心跨国的恐怖主义以及极端伊斯兰主义影响。就在过去几年间，新疆多次发生暴力骚乱以及恐怖事件。分析人士指出，一方面，北京对维族文化以及宗教的压制策略对这些暴力事件负有责任，而中国境外的圣战思潮煽动，也同样是一大因素。" </p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19008284/18942567" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18942567_404,00.jpg" alt="Dim Sum in Bamboo Steamed Bowl"></a>
-
-</div> <p>
-<strong>"只靠中国菜是不够的"</strong></p>
-<p>
-<b>《世界报》</b>则以"外国人快来"为题，注意到了中国当局正有意松动对外国人的签证限制。作者指出，在中国，外国人比例非常低。现在中国这一人口大国又是出于什么原因需要人呢？</p>
-<p>
-"改革开放已经进行了35年，但是统计数据显示，在中国生活的外国人依然凤毛麟角。……在国际比较中，中国只有80万登记居住的外国人。这个13.6亿人口的大国，外国人比例只有0.06%。人口大国印度的外国居民比例是0.4%，将近中国的7倍。而发展中国家的平均值是1.6%，工业国家的平均外国人比例则是10.8%。比如德国：2014年12月31日登记在案的外国居民数量超过81.5万人，将近总人口的10%。"</p>
-<p>
-"现代德国的发展，从外国移民身上获益良多。北京政府现在想要转型成为创新型经济体，因此中国也必须在更好地融合外国人方面好好考虑。"</p>
-<p>
-作者进一步指出，中国目前还不是移民国家，少量的外国人还大多集中在个别几个大城市中。目前在华长期居住的20315名德国人中，大约8500人生活在上海，7000人生活在北京；而在德国生活的中国人，则超过11万名。</p>
-<p>
-文章末尾，作者写道："在上海或者广州生活的外国人，对中国菜非常满意。但仅靠中国菜，恐怕难以如北京当局所愿，吸引更多高素质外国人去中国生活。"</p>
-<p>
-[摘编自其他媒体的内容，不代表德国之声的观点或立场]</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>

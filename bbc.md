@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_nkorea_skorea_us_thaad" target="bbc-mirror">朝鲜试爆氢弹后韩国部属“萨德”问题再浮台面</a>
+</h2>
+<p>在朝鲜实施核子试验，使东北亚局势陷入紧张后，韩国是否引进美国的末端高空防御体系统（THAAD，简称萨德）的议题，再度浮上台面。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_migrant_crisis_germany_cut_asylum_claims" target="bbc-mirror">移民危机：德国计划收紧难民庇护申请</a>
 </h2>
 <p>为了进一步遏制日益增长的难民庇护申请，德国已将阿尔及利亚、摩洛哥和突尼斯等列为安全国家。德国经济部长加布里尔表示，来自上述三个国家的人现在将不再可能获得难民庇护。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_vietnam_party_leader" target="bbc-mirror">越共总书记：集体领导强过民主掩盖的专制</a>
 </h2>
 <p>连任越共总书记的阮富仲强调，共产党的集体领导，强过民主掩盖下的专制。阮富仲被认为是“亲中”派，在越南最高层中继续占据上风。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_hongkong_hku_conference" target="bbc-mirror">李国章：围堵校委港大学生犹如吸毒</a>
-</h2>
-<p>香港大学校委会新任主席李国章表示，周二发动围堵校委行动的学生受公民党煽动，并形容参与学生的行为犹如吸毒、被毒害一样。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
