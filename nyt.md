@@ -32,7 +32,7 @@
 </h2>
 <p>由于用橡果喂养猪，西班牙伊比利亚猪肉腌成的火腿带有甜美的坚果风味，口感独特。热爱猪肉类产品的中国食客热烈追捧高级火腿，内地食品安全问题也让他们更信任进口货。                Laura Leon for The New York Times                在哈武戈的5J火腿公司，伊比利亚火腿悬挂在地窖顶部。                                    Laura Leon for The New York Times                    5J火腿的包装区。西班牙的伊比利亚火腿在全球各地都越来越受追捧，尤其是那些对本国食品...</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160129/c29rouhani/" target="nyt-mirror">解除制裁的伊朗去欧洲大采购</a>
 </h2>
