@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_israel_drone_hacking" target="bbc-mirror">美英黑客攻入以色列军用飞机获取情报</a>
+</h2>
+<p>报道说美国和英国在以色列无人机和其他飞机收集情报的时候黑客攻入这些飞机，据说这种黑客行动从90年代后期就已经开始。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_iran_drone_uss_carrier" target="bbc-mirror">伊朗无人侦察机在演习中飞越美国航母</a>
+</h2>
+<p>伊朗国家媒体报道说，伊朗的无人机在海军演习中飞越在波斯湾美国航母上空并且拍摄了“准确”的照片。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_german_refugee_hostel" target="bbc-mirror">德国西南部收容难民的旅馆被投掷手榴弹</a>
 </h2>
 <p>官员说，在德国西南部有攻击者向一个移民居住的小旅馆投掷手榴弹。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>欧盟宣布在“倾销”调查仍在进行同时，临时向中国产HFP钢筋产品增收关税13%。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160129_uk_driveless_car_test" target="bbc-mirror">英国无人驾驶汽车今年7月上路试车</a>
 </h2>
@@ -75,7 +87,7 @@
 </h2>
 <p>芭比娃娃素来以其完美体型呈现给世人。如今生产商新推出了高挑、丰腴和娇小体型板的芭比，另外还会呈现出不同的肤色，不同的眼睛和头发颜色</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160129_japan_rate_impact" target="bbc-mirror">分析：日本采取负利率措施影响几何？</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160129_press_reveiw_confessions_banks" target="bbc-mirror">英媒：“央视认罪”现象让人们想起文革</a>
 </h2>
 <p>《经济学人》分析中国出现的电视认罪现象；《卫报》说瑞典警方协助泰国调查香港书店老板失踪案；《金融时报》说中国向银行体系增加注入资金。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160129_fooc_power_old_lps" target="bbc-mirror">记者来鸿：往日情怀—老唱片的神奇魅力</a>
-</h2>
-<p>一首曾经喜欢的老歌，一段难忘的青春记忆。看一看听一听，每时每刻随时随地，都能让你回到从前，重温当年的温馨，或是心痛？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160129_japan_negative_rate" target="bbc-mirror">日本央行首次推出负利率政策</a>
-</h2>
-<p>日本的央行-日本银行周五（1月29日）在金融政策会议上，决定把民间各银行今后储蓄在央行的存款利率从现在的0.1%下调到0.1%负利率，今后还可能进一步下调。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
