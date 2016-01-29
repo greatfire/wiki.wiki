@@ -123,7 +123,7 @@
 </h2>
 <p>《经济学人》分析中国出现的电视认罪现象；《卫报》说瑞典警方协助泰国调查香港书店老板失踪案；《金融时报》说中国向银行体系增加注入资金。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/01/160129_fooc_power_old_lps" target="bbc-mirror">记者来鸿：往日情怀—老唱片的神奇魅力</a>
 </h2>
