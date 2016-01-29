@@ -27,7 +27,7 @@
 </h2>
 <p>欧盟宣布在“倾销”调查仍在进行同时，临时向中国产HFP钢筋产品增收关税13%。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160129_uk_driveless_car_test" target="bbc-mirror">英国无人驾驶汽车今年7月上路试车</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>芭比娃娃素来以其完美体型呈现给世人。如今生产商新推出了高挑、丰腴和娇小体型板的芭比，另外还会呈现出不同的肤色，不同的眼睛和头发颜色</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160129_japan_rate_impact" target="bbc-mirror">分析：日本采取负利率措施影响几何？</a>
 </h2>
