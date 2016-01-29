@@ -56,7 +56,7 @@
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hluh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：有财却无才的中国足球</a>
 </h2>
@@ -185,7 +185,7 @@
 <em>使用我们的</em><em>App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息</em><em>！</em></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HlkQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞典警方协助泰国调查香港书商失踪案</a>
 </h2>
@@ -334,7 +334,7 @@ rechts
 <em> 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HlgO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾陷入经济萧条 出口面临压力</a>
 </h2>
