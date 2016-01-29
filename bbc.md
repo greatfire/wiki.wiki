@@ -51,7 +51,7 @@
 </h2>
 <p>靠近土耳其的希腊岛屿萨默斯岛附近移民乘坐的船只倾覆沉没24人溺水身亡。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_us_iran_chinese_sentence" target="bbc-mirror">美法庭因走私核技术判中国公民9年监禁</a>
 </h2>
