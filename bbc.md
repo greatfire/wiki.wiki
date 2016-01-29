@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_usa_college_interviews_int_students" target="bbc-mirror">美国大学通过视频面试考核中国学生</a>
+</h2>
+<p>美国多所大学已经采用视频面试的方式对申请就读的国际学生进行考核，一些高校工作人员指这样可有效防止舞弊行为。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_nkorea_skorea_us_thaad" target="bbc-mirror">朝鲜试爆氢弹后韩国部属“萨德”问题再浮台面</a>
 </h2>
 <p>在朝鲜实施核子试验，使东北亚局势陷入紧张后，韩国是否引进美国的末端高空防御体系统（THAAD，简称萨德）的议题，再度浮上台面。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>被控“煽动颠覆国家政权罪”的中国大陆维权律师唐荆陵、异见人士袁新亭和王清营在周五（1月29日）早上于广州中院被判刑。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_iran_airbus" target="bbc-mirror">伊朗同空客签约250亿购买118架客机</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_jp_amari_resigning" target="bbc-mirror">安倍政权“栋梁”大臣涉嫌受贿辞职</a>
 </h2>
 <p>日本内阁经济财政、经济再生大臣甘利明涉嫌受贿宣布辞职。甘利的辞职被各大日本传媒形容为沉痛打击了安倍政权。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_rouhani_france_visit" target="bbc-mirror">伊朗总统访问法国将签署大笔贸易订单</a>
-</h2>
-<p>伊朗总统鲁哈尼访问法国称两国关系进入“新篇章”，并希望与法国签署几笔大的订单，其中包括购买100架空中客车的飞机。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
