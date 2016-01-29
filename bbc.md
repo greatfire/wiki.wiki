@@ -27,7 +27,7 @@
 </h2>
 <p>欧盟委员会表示正在考虑如何回复苏格兰民族党关于谷歌公司纳税的投诉，谷歌根据最近同英国达成的纳税协议只纳税1.3亿英镑。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_soviet_poo_lab" target="bbc-mirror">前苏联特工称苏联曾化验分析毛泽东粪便</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>其实也不过就是吃一碗面，朴素得很，也没什么大不了的，但是这家摊子却反映了台湾的变化。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160128_vid_ai_go_victory" target="bbc-mirror">视频：人工智能击败欧洲围棋王</a>
 </h2>
 <p>由一家英国公司研制的人工智能程式连续五次赢了围棋，对手是欧洲冠军樊麾。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_tw_ma_ying-jeou_press" target="bbc-mirror">马英九出访太平岛记者会重申南海和平</a>
 </h2>
