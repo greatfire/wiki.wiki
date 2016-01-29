@@ -33,7 +33,7 @@
 </h2>
 <p>官员说，在德国西南部有攻击者向一个移民居住的小旅馆投掷手榴弹。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_eu_china_steel" target="bbc-mirror">欧盟向中国产钢筋征收惩罚关税</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>首批在伦敦街头测试的无人驾驶车将以希思罗机场电子接驳车相似。试车将持续3个月，首先邀请一些特定使用者，随后推广至公众。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160129_korea_training" target="bbc-mirror">视频：韩美士兵雪中赤膊训练</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>鉴于有迹象表明朝鲜正在准备发射远程弹道导弹，日本政府已向自卫队下达“摧毁措施命令”，允许其对导弹实施拦截。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_zika_the_mosquito" target="bbc-mirror">埃及斑蚊：传播兹卡病毒的罪魁祸首</a>
 </h2>
