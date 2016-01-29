@@ -21,7 +21,7 @@
 </h2>
 <p>芭比娃娃素来以其完美体型呈现给世人。如今生产商新推出了高挑、丰腴和娇小体型板的芭比，另外还会呈现出不同的肤色，不同的眼睛和头发颜色</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160129_japan_rate_impact" target="bbc-mirror">分析：日本采取负利率措施影响几何？</a>
 </h2>
@@ -56,6 +56,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160129_taiwan_sujiaquan" target="bbc-mirror">蔡英文前副手苏嘉全角逐台立院“龙头”</a>
 </h2>
 <p>台湾选举结束后，立法院的“龙头”院长白热化竞争也告一段落，民进党决定推选蔡英文前副手人选苏嘉全角逐。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160129_press_reveiw_confessions_banks" target="bbc-mirror">英媒：“央视认罪”现象让人们想起文革</a>
+</h2>
+<p>《经济学人》分析中国出现的电视认罪现象；《卫报》说瑞典警方协助泰国调查香港书店老板失踪案；《金融时报》说中国向银行体系增加注入资金。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160128_soviet_poo_lab" target="bbc-mirror">前苏联特工称苏联曾化验分析毛泽东粪便</a>
 </h2>
 <p>伊戈尔·阿塔马年科说，他在研究俄罗斯情报部门档案的过程中发现了这个秘密计划，就是通过分析粪便了解领导人的心理状态。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160128_greece_drown_migrants" target="bbc-mirror">希腊岛屿附近移民乘船倾覆24人溺亡</a>
-</h2>
-<p>靠近土耳其的希腊岛屿萨默斯岛附近移民乘坐的船只倾覆沉没24人溺水身亡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
