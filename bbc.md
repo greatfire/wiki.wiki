@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160129_uk_driveless_car_test" target="bbc-mirror">英国无人驾驶汽车今年7月上路试车</a>
+</h2>
+<p>首批在伦敦街头测试的无人驾驶车将以希思罗机场电子接驳车相似。试车将持续3个月，首先邀请一些特定使用者，随后推广至公众。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160129_korea_training" target="bbc-mirror">视频：韩美士兵雪中赤膊训练</a>
 </h2>
 <p>韩美海军陆战队员在江原道的平昌地区举行极寒雪地联合训练。</p>
@@ -27,13 +33,13 @@
 </h2>
 <p>中国山东平邑石膏矿坍塌，经过36天连续救援，1月29日晚间两名被困矿工获救，成功升井。井下还有2人正等待救援，救援工作还在紧张进行中。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160129_china_mine_servivors" target="bbc-mirror">山东石膏矿难：3名矿工被困36天成功升井</a>
 </h2>
 <p>中国山东平邑石膏矿坍塌，经过36天连续救援，1月29日晚间3名被困矿工获救，成功升井。井下还有1人正等待救援，救援工作还在紧张进行中。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160129_vid_barbie" target="bbc-mirror">视频：芭比娃娃“环肥燕瘦”新增3种体型</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>美国多所大学已经采用视频面试的方式对申请就读的国际学生进行考核，一些高校工作人员指这样可有效防止舞弊行为。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_nkorea_skorea_us_thaad" target="bbc-mirror">朝鲜试爆氢弹后韩国部属“萨德”问题再浮台面</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>为了进一步遏制日益增长的难民庇护申请，德国已将阿尔及利亚、摩洛哥和突尼斯等列为安全国家。德国经济部长加布里尔表示，来自上述三个国家的人现在将不再可能获得难民庇护。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_china_canadian_espionage_charged_reax" target="bbc-mirror">加拿大关注加籍公民高凯文被中国起诉窃密</a>
-</h2>
-<p>加拿大外交部对中国当局起诉加拿大公民高凯文表示关注，并称将密切跟进事态发展。新华社周四说，加拿大公民高凯文因涉嫌非法刺探、窃取国家秘密罪，被辽宁省丹东市人民检察院提出公诉。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
