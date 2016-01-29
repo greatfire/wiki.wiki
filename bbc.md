@@ -27,11 +27,17 @@
 </h2>
 <p>美国多所大学已经采用视频面试的方式对申请就读的国际学生进行考核，一些高校工作人员指这样可有效防止舞弊行为。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_nkorea_skorea_us_thaad" target="bbc-mirror">朝鲜试爆氢弹后韩国部属“萨德”问题再浮台面</a>
 </h2>
 <p>在朝鲜实施核子试验，使东北亚局势陷入紧张后，韩国是否引进美国的末端高空防御体系统（THAAD，简称萨德）的议题，再度浮上台面。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_nkorea_skorea_us_thaad" target="bbc-mirror">朝核试爆：韩部署“萨德”问题再浮台面</a>
+</h2>
+<p>在朝鲜实施核试验，使东北亚局势陷入紧张后，韩国是否引进美国的末端高空防御体系统的议题，再度浮上台面。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160128_eu_china_russia_steel" target="bbc-mirror">欧盟将对中俄冷轧扁钢征收更高关税</a>
 </h2>
 <p>在欧盟对来自中国、俄罗斯的冷轧扁钢开展反倾销调查之际，决定将对两国此类钢材暂时提高关税最多达16%和26%。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160128_girls_gcse_results" target="bbc-mirror">英格兰公立女校“中学会考成绩更好”</a>
-</h2>
-<p>对最新考试成绩的分析指出，英国英格兰地区公立女校的中学会考成绩，普遍超过男女混合学校。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
