@@ -33,7 +33,7 @@
 </h2>
 <p>报道说美国和英国在以色列无人机和其他飞机收集情报的时候黑客攻入这些飞机，据说这种黑客行动从90年代后期就已经开始。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_iran_drone_uss_carrier" target="bbc-mirror">伊朗无人侦察机在演习中飞越美国航母</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>欧盟宣布在“倾销”调查仍在进行同时，临时向中国产HFP钢筋产品增收关税13%。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160129_uk_driveless_car_test" target="bbc-mirror">英国无人驾驶汽车今年7月上路试车</a>
 </h2>
