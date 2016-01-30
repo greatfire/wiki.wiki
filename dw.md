@@ -17,6 +17,145 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HmMm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚问题：谈判启动 饥饿依旧</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)饱受饥饿之苦的民众已成为叙利亚内战灾难性后果的一个标志：根据"无国界医生"的数据，叙利亚小城马达亚（Madaya）又有16人因饥饿而死，其中包括2名儿童和4名女性。自去年12月起，因为饥饿而死亡的人数至少达到46人。</p>
+<p>
+最近一个援助小组将数百吨物资运送到这个小城。马达亚被叙政府军和黎巴嫩真主党武装围困半年有余。在这之前，"无国界医生"的数据显示已经有30人死亡。当时联合国表示，有400人有生命危险，必须尽快撤离该城。为阻止约4.2万名居民离开，叙利亚政府军在城市周边埋设了地雷。</p>
+<p>
+除了马达亚之外，同样被政府军占据的扎巴达尼（Sabadani）以及反对阿萨德政权的武装力量围困的福阿（Fua）和克福拉贾（Kefraja）也受到国际援助组织的关注。尽管去年9月签订了援助物资运输协议，但到目前为止，援助者几乎不能进入这些地区。</p>
+<p>
+联合国估计，叙利亚50个地区的40万民众遭到围困。联合国秘书长潘基文将这种将饥馑作为武器的行为称为战争犯罪行为。</p>
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="18691905">
+<div class="mediaItem" data-media-id="18691905">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2015/bchi150903_001_flucht_01v_sd"><input type="hidden" name="file_duration" value="141"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="逃离叙利亚"><input type="hidden" name="media_id" value="18691905"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2015/bchi150903_001_flucht_01v.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">02:21</span>
+</div>
+
+</div>
+
+<div class="teaserContentWrap share" style="display:none;">
+<div class="buttons">
+<span class="button right closeShare"></span>
+</div>
+<div class="shareInfo">
+<h4>分享</h4>
+<h2>逃离叙利亚</h2>
+<p>
+<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/293/18691905">发送</a>
+<span dir="ltr">
+<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1GQcL%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'facebook')">Facebook</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A+http%3A%2F%2Fdw.com%2Fp%2F1GQcL%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'twitter')">推特</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'google')">Google+</a>
+</span>
+
+<span dir="ltr" class="share_whatsapp" style="display: none;">
+<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'whatsapp')">Whatsapp</a>
+</span>
+
+<script type="text/javascript">
+$(document).ready(function(){
+if (typeof WURFL === 'object') {
+if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
+$('.share_whatsapp').show();
+}
+}
+});
+</script><span dir="ltr" class="share_tumblr">
+<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905%3Fmaca%3Dzh-Tumblr-sharing&name=%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'tumblr')">Tumblr</a>
+</span>
+
+
+
+<span dir="ltr" class="share_qzone">
+<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'qzone')">Qzone</a>
+</span>
+
+
+
+<span dir="ltr" class="share_weibo">
+<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905%3Fmaca%3Dzh-Weibo-sharing&title=%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'weibo')">Weibo</a>
+</span>
+
+
+
+<span dir="ltr" class="share_renren">
+<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905%3Fmaca%3Dzh-Renren-sharing&title=%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'renren')">Renren</a>
+</span>
+
+
+
+<span dir="ltr" class="share_douban">
+<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'douban')">Douban</a>
+</span>
+
+
+
+<span dir="ltr" class="share_kaixin">
+<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905%3Fmaca%3Dzh-Kaixin-sharing&title=%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'kaixin')">Kaixin</a>
+</span>
+
+
+
+<span dir="ltr" class="share_digg">
+<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905%3Fmaca%3Dzh-Digg-sharing&title=%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'digg')">Digg</a>
+</span>
+
+
+
+<span dir="ltr" class="share_newsvine">
+<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'newsvine')">Newsvine</a>
+</span>
+
+
+</p>
+<p><strong>固定链接</strong> http://dw.com/p/1GQcL</p>
+</div>
+</div>
+<div class="teaserContentWrap information">
+<h2>逃离叙利亚</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div>
+<p>德国外长施泰因迈尔（Frank-Walter Steinmeier）认为，遭到围困叙利亚民众的境遇是在日内瓦举行的叙利亚和平谈判的关键因素。他接受《星期日世界报》（Welt am Sonntag）采访时表示，只有当人道主义方面取得真正的进展时，谈判才有可能取得成功。</p>
+<p>
+施泰因迈尔称赞沙特阿拉伯成功说服叙利亚反对派加入谈判。沙特阿拉伯是斡旋叙利亚问题的重要角色之一。法新社报道，叙反对派代表团已经在周六当地时间晚间抵达日内瓦。受到沙特阿拉伯支持的、最重要的叙反对派组织高级谈判委员会（HNC）宣布了这个消息。在此之前，该组织对是否参加谈判犹豫了数天之久。</p>
+<p>
+联合国特使德米斯图拉（Staffan de Mistura）昨日下午（1月29日）在日内瓦已与叙利亚政府的谈判代表进行了第一次会谈。叙反对派组织高级谈判委员会一名发言人透露，反对派代表很可能在周日与德米斯图拉见面。</p>
+<p>
+根据国际各方在维也纳磋商制定的一份路线图，叙利亚将组建一个过渡政府，并且制订新宪法。在18个月之内，叙利亚将在联合国的监督之下举行自由选举。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HmIu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国的"德国购物车清单"</a>
 </h2>
 <p>
@@ -879,46 +1018,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HlbL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">民主三剑客“煽颠”案在广州宣判</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周五（1月29日）总部位于伦敦的国际特赦组织（Amnesty International ）在一份新闻稿中称，广州市中级人民法院以"煽动颠覆国家政权罪"判处唐荆陵有期徒刑五年，袁朝阳（笔名袁新亭）和王清营则分别被判有期徒刑三年零6个月和2年零6个月。</p>
-<p>
-在法院旁听的唐荆陵妻子汪艳芳表示，"这是一个荒谬的判决"。</p>
-<p>
-汪艳芳对法新社记者说，"我觉得对他们三人的判决是欲加之罪，他们三人没有犯任何罪，只是伸张了正义的价值观。"。</p>
-<p>
-中共当局不会容忍对其统治构成潜在威胁的任何形式，习近平上台以来，不少持不同政见者被监禁。</p>
-<p>
-庭审中，检察官指控"广州民主三剑客"曾寄出5本关于"非暴力不合作"的书籍，并以此作为证据指控三人"煽动颠覆国家政权"。</p>
-<p>
-根据起诉书，被告的罪行之一是"公然鼓动他人参与'公民不合作运动'"。起诉书描述，唐荆陵、袁新亭和王清营散发并讨论他人出版的关于以和平手段终结独裁的书刊，以及在维权人士聚会场合传播上述理念，作为他们触犯"煽动颠覆国家政权罪"的证据。他们传播的书刊包括全球非暴力运动研究者吉恩・夏普 （Gene Sharp）的著作。</p>
-<p>
-法院认为这些书刊含有"严重政治错误"。</p>
-<p>
-唐荆陵妻子汪艳芳说，法院认为那五本书中涉及到中国，书中有反对社会主义，反对共产党，法院以此来举证唐荆陵、袁新亭和王清营。</p>
-<p>
-她表示，"法庭认为，在中国传播'非暴力不合作理念'触犯了中国法律。"</p>
-<p>
-法院拒绝对法新社的提问予以置评。</p>
-<p>
-<strong>三剑客和三次庭审</strong></p>
-<p>
-"广州民主三剑客"案历经三次庭审。2014年5月16日被广州当局以"寻衅滋事罪"刑事拘留。1个月后，以涉嫌"煽动颠覆国家政权"批捕3人。</p>
-<p>
-时隔1年，2015年6月和7月，广州中院进行了第一次和第二次庭审。第一次庭审开庭审判不久便被迫中止。被告家属曾透露，原因是法庭拒绝传唤有关证人，并拒绝让共产党党内人士回避。</p>
-<p>
-44岁的唐荆陵曾通过推特介绍自己称，他从1998年开始在广州从事律师职业，因多次参与维护人权的工作于05年被当局迫害失去律师执照。现为中国公民不合作运动的首倡者和积极推动者。</p>
-<p>
-同为44岁的袁新亭和33岁的王清营，近年与唐荆陵一起参与维权活动。三人积极倡导公民非暴力不合作理念，也是《零八宪章》的首批签署者。</p>
-<p>
-<i>使用我们的App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
