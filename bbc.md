@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_us_hillary_clinton_email" target="bbc-mirror">希拉里电邮被指涉及“最高机密”</a>
+</h2>
+<p>希拉里·克林顿担任美国国务卿期间使用家中的伺服器传发电邮，白宫周五（1月29日）称，其中十多封邮件涉及“最高机密”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_malaysia_fund_investigation" target="bbc-mirror">马来西亚国有公司“或丢失40亿美元”</a>
 </h2>
 <p>据马来西亚1MDB公司财政调查案检控官指，这个有马政府拥有的公司中可能已有40亿美元被盗。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160129_britain_focus_trident_debate" target="bbc-mirror">漫话英伦：英国三叉戟核潜艇揭秘</a>
 </h2>
 <p>“保持核潜艇，不装核弹头”？养着它作甚？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160129_thailand_sweden_hk_bookstore" target="bbc-mirror">香港书店案：瑞典警方协助泰国调查桂民海失踪</a>
-</h2>
-<p>香港铜锣湾书店老板员工等5人相继失踪，泰国警方表示，瑞典警方已派人到泰国，协助调查书店老板在泰国失踪、后来却在中国现身事件。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
