@@ -51,13 +51,13 @@
 </h2>
 <p>据马来西亚1MDB公司财政调查案检控官指，这个有马政府拥有的公司中可能已有40亿美元被盗。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_larry_summers_us_china_economy" target="bbc-mirror">前美财政部长萨默斯：中美经济非“零和游戏”</a>
 </h2>
 <p>美国前财政部长劳伦斯·萨默斯周五（1月29日）在华盛顿说，美中经济不是零和游戏，应该倡导共享繁荣（shared prosperity）经济政策。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_zika_inspection_rio2016" target="bbc-mirror">兹卡病毒：里约奥运会场馆将每日进行检查</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>报道说美国和英国在以色列无人机和其他飞机收集情报的时候黑客攻入这些飞机，据说这种黑客行动从90年代后期就已经开始。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_iran_drone_uss_carrier" target="bbc-mirror">伊朗无人侦察机在演习中飞越美国航母</a>
 </h2>
