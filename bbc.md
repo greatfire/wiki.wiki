@@ -75,7 +75,7 @@
 </h2>
 <p>国际记者联会周六（1月30日）公布2015年中国新闻自由年报，指中国政府在过去一年，以法律、行政法规、限制令及审查等新手段加强对媒体的控制。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_usa_south_china_sea_navigation" target="bbc-mirror">美舰西沙中建岛12海里内挑战中国</a>
 </h2>
