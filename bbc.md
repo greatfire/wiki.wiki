@@ -27,7 +27,7 @@
 </h2>
 <p>土耳其外长表示，他已经召见俄罗斯驻安卡拉大使，就俄罗斯战机侵犯土耳其领空一事表达“严重抗议和谴责”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160130_dover_clash" target="bbc-mirror">极右翼与反种族主义示威者多弗起冲突</a>
 </h2>
