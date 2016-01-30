@@ -168,7 +168,7 @@ rechts
 国际记者联盟的最新报告里还指出，中国大陆的前景更加令人堪忧。中国当局使用各种手段限制和影响媒体报道，其中包括抓捕和恐吓记者、逼迫记者在电视上认罪。<br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hm4W?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被困36天 山东矿难4名工人获救</a>
 </h2>
