@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_zika_inspection_rio2016" target="bbc-mirror">兹卡病毒：里约奥运会场馆将每日进行检查</a>
+</h2>
+<p>为将兹卡病毒疫情的影响降至最低，在今天夏天的里约奥运会前夕以及举行期间，比赛场馆将每天进行检查。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_israel_drone_hacking" target="bbc-mirror">美英黑客攻入以色列军用飞机获取情报</a>
 </h2>
 <p>报道说美国和英国在以色列无人机和其他飞机收集情报的时候黑客攻入这些飞机，据说这种黑客行动从90年代后期就已经开始。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>伊朗国家媒体报道说，伊朗的无人机在海军演习中飞越在波斯湾美国航母上空并且拍摄了“准确”的照片。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_german_refugee_hostel" target="bbc-mirror">德国西南部收容难民的旅馆被投掷手榴弹</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160129_taiwan_sujiaquan" target="bbc-mirror">蔡英文前副手苏嘉全角逐台立院“龙头”</a>
 </h2>
 <p>台湾选举结束后，立法院的“龙头”院长白热化竞争也告一段落，民进党决定推选蔡英文前副手人选苏嘉全角逐。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/01/160129_press_reveiw_confessions_banks" target="bbc-mirror">英媒：“央视认罪”现象让人们想起文革</a>
-</h2>
-<p>《经济学人》分析中国出现的电视认罪现象；《卫报》说瑞典警方协助泰国调查香港书店老板失踪案；《金融时报》说中国向银行体系增加注入资金。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
