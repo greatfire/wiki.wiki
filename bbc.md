@@ -87,7 +87,7 @@
 </h2>
 <p>据马来西亚1MDB公司财政调查案检控官指，这个有马政府拥有的公司中可能已有40亿美元被盗。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_larry_summers_us_china_economy" target="bbc-mirror">前美财政部长萨默斯：中美经济非“零和游戏”</a>
 </h2>
