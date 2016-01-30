@@ -39,13 +39,13 @@
 </h2>
 <p>五角大楼确认，美军驱逐舰驶入西沙中建岛12海里范围内，意在“挑战中、台、越限制航海自由的意图”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_usa_south_china_sea_navigation" target="bbc-mirror">南海争议：美军战舰进入中建岛行使“航行自由”</a>
 </h2>
 <p>五角大楼确认，美军导弹驱逐舰驶进中国南海的中建岛周围12海里范围内，意在“挑战中国、台湾和越南限制航海自由的意图”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_us_hillary_clinton_email" target="bbc-mirror">希拉里电邮被指涉及“最高机密”</a>
 </h2>
