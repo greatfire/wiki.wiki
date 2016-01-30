@@ -51,7 +51,7 @@
 </h2>
 <p>韩美海军陆战队员在江原道的平昌地区举行极寒雪地联合训练。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160129_china_mine_servivors" target="bbc-mirror">山东石膏矿难：4名矿工被困36天成功获救</a>
 </h2>
