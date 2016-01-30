@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_turkey_immigrants" target="bbc-mirror">数十船民试图西渡希腊溺亡爱琴海</a>
+</h2>
+<p>土耳其海岸警卫说，包括儿童在内至少39人在试图西渡希腊途中溺亡爱琴海。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_china_us_southchinasea" target="bbc-mirror">中国：美舰南海严重政治和军事挑衅</a>
 </h2>
 <p>中国批评美舰“擅自进入中国领海”航行，并“敦促美方尊重、遵守中国相关法律。”</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>叙利亚主要的反对派组织说，它将参加已经在日内瓦召开的和平谈判会议。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160130_science_european_space" target="bbc-mirror">欧洲太空激光信息高速公路网将建成</a>
 </h2>
@@ -75,13 +81,13 @@
 </h2>
 <p>据马来西亚1MDB公司财政调查案检控官指，这个有马政府拥有的公司中可能已有40亿美元被盗。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_larry_summers_us_china_economy" target="bbc-mirror">前美财政部长萨默斯：中美经济非“零和游戏”</a>
 </h2>
 <p>美国前财政部长劳伦斯·萨默斯周五（1月29日）在华盛顿说，美中经济不是零和游戏，应该倡导共享繁荣（shared prosperity）经济政策。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_zika_inspection_rio2016" target="bbc-mirror">兹卡病毒：里约奥运会场馆将每日进行检查</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160129_korea_training" target="bbc-mirror">视频：韩美士兵雪中赤膊训练</a>
 </h2>
 <p>韩美海军陆战队员在江原道的平昌地区举行极寒雪地联合训练。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160129_china_mine_servivors" target="bbc-mirror">山东石膏矿难：4名矿工被困36天成功获救</a>
-</h2>
-<p>中国山东平邑石膏矿坍塌，经过36天连续救援，1月29日晚间4名被困矿工先后获救，成功升井。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
