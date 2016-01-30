@@ -17,6 +17,65 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hm9r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国政党要求警察“万不得已”可以向难民开枪</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）考虑到大量难民不断涌入德国，德国选项党（AFD）领导人佩特里（Frauke Petry）主张大幅加强监管德国边境的力度。她在接受德国《曼海姆早报》（Mannheimer Morgen）采访时表示："我们需要全面监管，不再让那么多未经注册登记的难民从奥地利进入德国。"这位德国右翼民粹主义党的领导人还声称，驻守边境的警察在必要的时候"也应该可以开枪，这是法律规定的。"</p>
+<p>
+佩特里解释说，没有警察愿意向难民开枪。"我也不愿意。但开枪确实是万不得已的办法。"重要的是，不能让事态发展到那种地步，并且能够通过和奥地利达成协议以及监管欧盟边境来抑制难民潮涌入。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19013035/18943763" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18943763_401,00.jpg" alt="Österreich Deutschland Grenze Nähe Bayern Passau Polizei Flüchtlinge Migranten Asylbewerber" title="在奥地利边境等待进入德国的难民（资料图片）"></a>
+<p>在奥地利边境等待进入德国的难民（资料图片）</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B0%91%E8%B0%83%E8%BF%914%E6%88%90%E5%BE%B7%E5%9B%BD%E4%BA%BA%E8%A6%81%E6%B1%82%E9%BB%98%E5%85%8B%E5%B0%94%E4%B8%8B%E5%8F%B0/a-19011433" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">民调：近4成德国人要求默克尔下台</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>一项民意调查显示，鉴于当前的难民危机，近40%受访的德国人要求总理默克尔下台。另一项调查显示，绝大多数德国民众对于危机的解决持悲观态度。 (29.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%89%A7%E6%94%BF%E5%85%9A%E5%B0%B1%E6%94%B6%E7%B4%A7%E9%9A%BE%E6%B0%91%E6%94%BF%E7%AD%96%E8%BE%BE%E6%88%90%E4%B8%80%E8%87%B4/a-19010605" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国执政党就收紧难民政策达成一致</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国执政联盟各党29日晚达成共识：暂停难民亲属的家庭团聚权利，为期两年。预计下周三内阁将会就这一计划作出决定。 (28.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E6%88%91%E4%BB%AC%E6%98%AF%E5%90%A6%E5%86%8D%E6%AC%A1%E8%A2%AB-%E5%BE%B7%E5%9B%BD%E5%BC%8F%E6%81%90%E6%83%A7%E7%AC%BC%E7%BD%A9/a-19008951" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：我们是否再次被 “德国式恐惧”笼罩？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>大规模难民潮之下，德国人担心可能带来的变化。阿伦斯巴赫民意调查研究所专家彼得森分析这种害怕的缘由。 (28.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>在难民危机的背景下，德国已经于去年9月13日重新启动了德奥边境的检查。从此以后，德国内政部长德迈齐埃（Thomas de Maizière）多次延长了边检的期限。最后一次于2015年11月再次延长3个月。由此，目前德奥边境的检查至少将持续至2016年2月13日。</p>
+<p>
+2015年11月，佩特里同属德国选项党的男友普雷泽尔（Marcus Pretzell）已经因为"在万不得已的情况下动用武力"保护德国边境的呼吁而备受争议。在有关难民的讨论中，该党的激进主张越来越在民众中能够找到共鸣。最新民调结果显示，德国选项党已经有实力成为继联盟党和社民党之后的议会第三大党，领先于德国的左翼党和绿党。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hm91?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">报告称香港新闻自由再恶化</a>
 </h2>
 <p>
@@ -868,39 +927,6 @@ rechts
 社民党、基民盟、基社盟同时还将出台措施，方便难民参加职业培训。按照计划，凡是在德国完成职业培训的难民，都可以在德国再工作两年，在这段时间内不受其居留身份的限制。</p>
 <p>
 德国的人权组织“支持难民”则猛烈抨击了执政联盟的这一方案。该组织主席布克哈特(Günter Burkhardt)表示，暂停家庭团聚权是对基本权利的严重侵犯，这会导致当事人只能求助于蛇头等非法渠道。他同时还批评执政党有意将摩洛哥、阿尔及利亚、突尼斯宣布为安全国家。布克哈特说，这三国存在侵犯人权的现象。</p>
-<p>
-<em>用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HlWf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国执政党就收紧难民政策达成一致</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)暂时冻结家庭团聚权利，主要是由执政联盟中的基社盟所坚持要求的。社民党起初对此持反对态度。根据德国执政联盟各党最新达成的协议，个人没有受到直接迫害的难民庇护者两年内不可邀请亲属前往德国。</p>
-<p>
-周四达成一致后，社民党主席加布里尔强调，执政各党还将进一步讨论家庭团聚限额问题；届时，家庭团聚权利将优先适用于来自土耳其、约旦、黎巴嫩难民营中的难民。这也意味着 ，2015年9月之后来到德国避难的叙利亚人中约20%将受到新计划的影响。加布里尔表示，这是一个"不错的折衷妥协"。预计下周三内阁将会就这一计划作出决定。</p>
-<p>
-暂停家庭团聚权利是执政联盟第二阶段难民问题一揽子计划的一部分。在计划中，执政各党还一致同意将摩洛哥、阿尔及利亚、突尼斯宣布为"安全国家"。来自这些国家的难民将能够更快地被遣返。这也是执政联盟对去年跨年夜发生在科隆的大规模性侵事件所作出的回应。警方称，大多数作案人都是来自北非以及阿拉伯国家的男子。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19010605/18835615" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18835615_404,00.jpg" alt="Symbolbild Flüchtlinge Familiennachzug in Deutschland"></a>
-
-</div> <p>
-社民党、基民盟、基社盟同时还将出台措施，方便难民参加职业培训。按照计划，凡是在德国完成职业培训的难民，都可以在德国再工作两年，在这段时间内不受其居留身份的限制。另外，按照新计划，难民申请者今后将需自行承担部分融合和语言课程的费用：每月10欧元。</p>
-<p>
-<strong>遭遇批评</strong></p>
-<p>
-在野党绿党对执政党的新决定作出尖锐批评。该党家庭政策发言人布郎特乃尔（Franziska Brantner）表示：“暂停家庭团聚权利就等于是默许让妇女和儿童在地中海淹死。”</p>
-<p>
-德国的人权组织“支持难民”也猛烈抨击了执政联盟的这一方案。该组织主席布克哈特(Günter Burkhardt)表示，暂停家庭团聚权是对基本权利的严重侵犯，这会导致当事人只能求助于蛇头等非法渠道。他同时还批评执政党有意将摩洛哥、阿尔及利亚、突尼斯宣布为安全国家。布克哈特说，这三国存在侵犯人权的现象。</p>
-<p>
-<br>
-新一揽子计划的核心其实是建立特别难民接收中心。11月初的执政联盟各党会谈中已对此作出决定。在特别接受中心里，特定群体的避难申请将被更快拒绝，例如那些来自“安全来源国”的申请者。但是如果检测结果现实申请者身患重病，将不会被直接遣返。另外，难民还将获得新的统一难民证。申请者只有经历完整登记程序后，才能获得相应社会福利。</p>
 <p>
 <em>用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
