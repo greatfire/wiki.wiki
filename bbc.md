@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160130_science_european_space" target="bbc-mirror">欧洲太空激光信息高速公路网将建成</a>
+</h2>
+<p>欧洲在地球轨道即将建成利用激光束传输太空数据信息的“高速公路网”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_sweden_more_boys" target="bbc-mirror">男难民涌入 导致瑞典人口比例失衡</a>
+</h2>
+<p>研究显示，大量特别是来自阿富汗的男难民涌入，已导致瑞典16-17岁人口严重失衡。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160130_china_media_freedom" target="bbc-mirror">国际记者联会：中国媒体环境日益严峻</a>
 </h2>
 <p>国际记者联会周六（1月30日）公布2015年中国新闻自由年报，指中国政府在过去一年，以法律、行政法规、限制令及审查等新手段加强对媒体的控制。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160129_vid_barbie" target="bbc-mirror">视频：芭比娃娃“环肥燕瘦”新增3种体型</a>
 </h2>
 <p>芭比娃娃素来以其完美体型呈现给世人。如今生产商新推出了高挑、丰腴和娇小体型板的芭比，另外还会呈现出不同的肤色，不同的眼睛和头发颜色</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/01/160129_japan_rate_impact" target="bbc-mirror">分析：日本采取负利率措施影响几何？</a>
-</h2>
-<p>英国布鲁内尔大学经济学教授刘芍佳认为，日本负利率政策的影响可能十分有限。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_japan_nkorea_missile" target="bbc-mirror">日本政府已下令自卫队可拦截朝鲜导弹</a>
-</h2>
-<p>鉴于有迹象表明朝鲜正在准备发射远程弹道导弹，日本政府已向自卫队下达“摧毁措施命令”，允许其对导弹实施拦截。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

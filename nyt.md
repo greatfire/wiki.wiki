@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/real-estate/20160107/t07okura/" target="nyt-mirror">无人不爱的大仓酒店，如何说再见</a>
+</h2>
+<p>大仓酒店融合了日本传统元素和西方现代派风格，被很多人视为东京战后最伟大的建筑。拆除重建引发了许多外国人，尤其是设计师的抗议，人们担忧东京正在失去多层次性。                Jeremie Souteyrat for The New York Times                                                    Jeremie Souteyrat for The New York Times                    东京大仓酒店陈旧的主楼已拆除。新的主楼将于2019年启用。                          ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160130/tc30inytm-europe/" target="nyt-mirror">欧洲五城，负担得起的奢华</a>
 </h2>
 <p>不管是哪一种奢华游，我们的撰稿人都准备出了十分诱人的旅游方案，涵盖佛罗伦萨、马德里、哥本哈根等人气目的地，特色美食、风景如画的一流街区一览无遗。                Laerke Posselt for The New York Times                托斯腾·维尔德高在Studio。                                    Andrea Wyner for The New York Times                    萨瓦托·菲拉格慕；玛丽·安托瓦内特商店，佛罗伦萨。                    不管是哪一种奢...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151230/c30chinaland/" target="nyt-mirror">印度神山之侧能否容许中国建厂？</a>
 </h2>
 <p>三年前，北汽福田在一个印度村庄买下一块风水福地，计划兴建工厂，但由此引发了一系列宗教、政治和社会经济冲突。这是很多中国企业在国内不会遇到的。                Atul Loke for The New York Times                辛德当地农民在寻找可以放牧的地方。由于中国工厂买下大片土地建厂，辛德出现田地不足的现象。                印度辛德——一家中国卡车公司想在印度开工厂时，公司总裁看上了一片地皮，那里靠山临水，按照风水的讲究是特别吉利的位置。北汽福田汽车公司(Beiqi Foton Motor)找到了一个看似完美的地点，买到了印度西部这...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160128/c28facebook/" target="nyt-mirror">移动广告业务抢眼，Facebook营收飙升</a>
-</h2>
-<p>移动端广告业务强劲，日常用户持续增加，销售收入和利润均大幅攀升，远超华尔街预期。在主要竞争对手境遇不佳的大环境下，Facebook交出了令投资者满意的业绩。                    Shirish Shete/Press Trust of India                    Facebook首席执行官马克·扎克伯格                    休了两个月产假来陪伴刚出生的女儿之后，马克·扎克伯格(Mark Zuckerberg)回归工作。事实证明，生意非常地兴旺。本周三，扎克伯格的公司Facebook公布季报，营收再一次飙升。由于移动端广告业务的强劲表现和...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
