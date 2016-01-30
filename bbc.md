@@ -57,31 +57,31 @@
 </h2>
 <p>中国山东平邑石膏矿坍塌，经过36天连续救援，1月29日晚间4名被困矿工先后获救，成功升井。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160129_china_mine_servivors" target="bbc-mirror">山东石膏矿难：两矿工被困36天成功升井</a>
 </h2>
 <p>中国山东平邑石膏矿坍塌，经过36天连续救援，1月29日晚间两名被困矿工获救，成功升井。井下还有2人正等待救援，救援工作还在紧张进行中。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160129_china_mine_servivors" target="bbc-mirror">山东石膏矿难：3名矿工被困36天成功升井</a>
 </h2>
 <p>中国山东平邑石膏矿坍塌，经过36天连续救援，1月29日晚间3名被困矿工获救，成功升井。井下还有1人正等待救援，救援工作还在紧张进行中。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160129_uk_warship_repair" target="bbc-mirror">英国防部：天价新战舰将开膛换“心”</a>
 </h2>
 <p>英国最先进的45型导弹驱逐舰服役不久便因动力系统频繁出问题而不得不进行“心脏手术”——从侧翼切割开船体并重新换装新型发动机。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160129_transasia_pilot_error" target="bbc-mirror">复兴空难调查：机组成员屡次违规操作</a>
 </h2>
 <p>台湾飞安会公布2014年复兴航空客机坠毁的调查结论，坠机原因总结为机师错误、过度疲劳和未遵守操作程序。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160129_vid_barbie" target="bbc-mirror">视频：芭比娃娃“环肥燕瘦”新增3种体型</a>
 </h2>
