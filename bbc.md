@@ -27,7 +27,7 @@
 </h2>
 <p>五角大楼确认，美军导弹驱逐舰驶进中国南海的中建岛周围12海里范围内，意在“挑战中国、台湾和越南限制航海自由的意图”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_us_hillary_clinton_email" target="bbc-mirror">希拉里电邮被指涉及“最高机密”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>伊朗国家媒体报道说，伊朗的无人机在海军演习中飞越在波斯湾美国航母上空并且拍摄了“准确”的照片。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_german_refugee_hostel" target="bbc-mirror">德国西南部收容难民的旅馆被投掷手榴弹</a>
 </h2>

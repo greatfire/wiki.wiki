@@ -134,7 +134,7 @@
 </h2>
 <p>美国已经进步到了可以接受一个女权主义者竞选总统的程度。然而讽刺的是，希拉里还是有可能因为比尔的性丑闻而付出比他更高的代价。                Pool photo by Shannon Stapleton                2012年，印度，时任美国国务卿的希拉里·克林顿出席一项反对人口贩卖的活动。                                    Damon Winter/The New York Times                    纪思道                    在事业生涯中大多数时候，希拉里·克林顿(Hillary ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151230/c30chinaland/" target="nyt-mirror">印度神山之侧能否容许中国建厂？</a>
 </h2>
