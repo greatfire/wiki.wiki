@@ -27,13 +27,13 @@
 </h2>
 <p>反移民的极右翼示威者与反种族主义示威者在英国东南部港口多弗发生冲突，双方互扔砖头石块。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_turkey_immigrants" target="bbc-mirror">数十船民试图西渡希腊溺亡爱琴海</a>
 </h2>
 <p>土耳其海岸警卫说，包括儿童在内至少39人在试图西渡希腊途中溺亡爱琴海。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_china_us_southchinasea" target="bbc-mirror">中国：美舰南海严重政治和军事挑衅</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>叙利亚主要的反对派组织说，它将参加已经在日内瓦召开的和平谈判会议。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160130_science_european_space" target="bbc-mirror">欧洲太空激光信息高速公路网将建成</a>
 </h2>
