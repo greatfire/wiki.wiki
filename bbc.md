@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_us_facebook_gun_ban" target="bbc-mirror">脸书Instagram禁个人买卖枪支</a>
+</h2>
+<p>著名社交平台网站脸书和Instagram宣布禁止个人打出枪支广告和买卖枪支。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_syria_talks" target="bbc-mirror">叙主要反对派表示将参加日内瓦和谈</a>
 </h2>
 <p>叙利亚主要的反对派组织说，它将参加已经在日内瓦召开的和平谈判会议。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160129_china_mine_servivors" target="bbc-mirror">山东石膏矿难：4名矿工被困36天成功获救</a>
 </h2>
 <p>中国山东平邑石膏矿坍塌，经过36天连续救援，1月29日晚间4名被困矿工先后获救，成功升井。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160129_china_mine_servivors" target="bbc-mirror">山东石膏矿难：两矿工被困36天成功升井</a>
-</h2>
-<p>中国山东平邑石膏矿坍塌，经过36天连续救援，1月29日晚间两名被困矿工获救，成功升井。井下还有2人正等待救援，救援工作还在紧张进行中。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
