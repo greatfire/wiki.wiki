@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160130/tc30inytm-nikko/" target="nyt-mirror">奥日光：驻日外交官的另一个家</a>
+</h2>
+<p>奥日光位于栃木县西部的日光市，是日光国立公园的一部分。奥日光中央是日本海拔最高的湖泊中禅寺湖。明治天皇形容它是“幸运之湖”，佐藤爱之助则认为它“秀美如画”。                DAISUKE KIKUCHI                前英国大使馆别墅，这里曾经是英国外交官萨道义的避暑别墅。                内容自《日本时报》，印刷版发表于2月号的《国际纽约时报月刊》日本版。“行者畅游的首要地点之一，就是中禅寺湖(Chuzenji)，” 佐藤爱之助(Ernest Mason Satow) 在《日光旅行指南》(A Guide Book To Nikko) 中写道。这本...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/real-estate/20160107/t07okura/" target="nyt-mirror">无人不爱的大仓酒店，如何说再见</a>
 </h2>
 <p>大仓酒店融合了日本传统元素和西方现代派风格，被很多人视为东京战后最伟大的建筑。拆除重建引发了许多外国人，尤其是设计师的抗议，人们担忧东京正在失去多层次性。                Jeremie Souteyrat for The New York Times                                                    Jeremie Souteyrat for The New York Times                    东京大仓酒店陈旧的主楼已拆除。新的主楼将于2019年启用。                          ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160129/c29kristof/" target="nyt-mirror">克林顿与美国性别歧视</a>
 </h2>
 <p>美国已经进步到了可以接受一个女权主义者竞选总统的程度。然而讽刺的是，希拉里还是有可能因为比尔的性丑闻而付出比他更高的代价。                Pool photo by Shannon Stapleton                2012年，印度，时任美国国务卿的希拉里·克林顿出席一项反对人口贩卖的活动。                                    Damon Winter/The New York Times                    纪思道                    在事业生涯中大多数时候，希拉里·克林顿(Hillary ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151230/c30chinaland/" target="nyt-mirror">印度神山之侧能否容许中国建厂？</a>
-</h2>
-<p>三年前，北汽福田在一个印度村庄买下一块风水福地，计划兴建工厂，但由此引发了一系列宗教、政治和社会经济冲突。这是很多中国企业在国内不会遇到的。                Atul Loke for The New York Times                辛德当地农民在寻找可以放牧的地方。由于中国工厂买下大片土地建厂，辛德出现田地不足的现象。                印度辛德——一家中国卡车公司想在印度开工厂时，公司总裁看上了一片地皮，那里靠山临水，按照风水的讲究是特别吉利的位置。北汽福田汽车公司(Beiqi Foton Motor)找到了一个看似完美的地点，买到了印度西部这...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
