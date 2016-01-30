@@ -21,13 +21,13 @@
 </h2>
 <p>欧洲在地球轨道即将建成利用激光束传输太空数据信息的“高速公路网”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_sweden_more_boys" target="bbc-mirror">男难民涌入 导致瑞典人口比例失衡</a>
 </h2>
 <p>研究显示，大量特别是来自阿富汗的男难民涌入，已导致瑞典16-17岁人口严重失衡。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160130_china_media_freedom" target="bbc-mirror">国际记者联会：中国媒体环境日益严峻</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>希拉里·克林顿担任美国国务卿期间使用家中的伺服器传发电邮，白宫周五（1月29日）称，其中十多封邮件涉及“最高机密”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_malaysia_fund_investigation" target="bbc-mirror">马来西亚国有公司“或丢失40亿美元”</a>
 </h2>
