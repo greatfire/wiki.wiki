@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_sweden_migrants_attack" target="bbc-mirror">蒙面者团伙在斯德哥尔摩“袭击移民”</a>
+</h2>
+<p>有报道说，最多100名黑衣蒙面者团伙在瑞典首都斯德哥尔摩市中心袭击移民。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_turkey_russia" target="bbc-mirror">土耳其指责俄罗斯侵犯领空</a>
 </h2>
 <p>土耳其外长表示，他已经召见俄罗斯驻安卡拉大使，就俄罗斯战机侵犯土耳其领空一事表达“严重抗议和谴责”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_german_refugee_hostel" target="bbc-mirror">德国西南部收容难民的旅馆被投掷手榴弹</a>
 </h2>
 <p>官员说，在德国西南部有攻击者向一个移民居住的小旅馆投掷手榴弹。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_eu_china_steel" target="bbc-mirror">欧盟向中国产钢筋征收惩罚关税</a>
-</h2>
-<p>欧盟宣布在“倾销”调查仍在进行同时，临时向中国产HFP钢筋产品增收关税13%。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
