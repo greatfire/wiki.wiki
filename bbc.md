@@ -21,7 +21,7 @@
 </h2>
 <p>美国前财政部长劳伦斯·萨默斯周五（1月29日）在华盛顿说，美中经济不是零和游戏，应该倡导共享繁荣（shared prosperity）经济政策。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_zika_inspection_rio2016" target="bbc-mirror">兹卡病毒：里约奥运会场馆将每日进行检查</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>欧盟宣布在“倾销”调查仍在进行同时，临时向中国产HFP钢筋产品增收关税13%。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160129_uk_driveless_car_test" target="bbc-mirror">英国无人驾驶汽车今年7月上路试车</a>
 </h2>
