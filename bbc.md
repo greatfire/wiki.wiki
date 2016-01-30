@@ -75,13 +75,13 @@
 </h2>
 <p>英国最先进的45型导弹驱逐舰服役不久便因动力系统频繁出问题而不得不进行“心脏手术”——从侧翼切割开船体并重新换装新型发动机。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160129_transasia_pilot_error" target="bbc-mirror">复兴空难调查：机组成员屡次违规操作</a>
 </h2>
 <p>台湾飞安会公布2014年复兴航空客机坠毁的调查结论，坠机原因总结为机师错误、过度疲劳和未遵守操作程序。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160129_vid_barbie" target="bbc-mirror">视频：芭比娃娃“环肥燕瘦”新增3种体型</a>
 </h2>
