@@ -68,7 +68,7 @@
 这也是中国首次使用大口径钻孔技术实施矿难救援。在救援通道掘进过程中，也一度出现了岩石塌落、矿井结构失稳等困难。官方称，本次救援工作总共有700余人参加，来自外国的救援专家也参与了救援。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hm08?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林：那场子虚乌有的“轮奸案”</a>
 </h2>
@@ -346,7 +346,7 @@
 <i>用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HlsA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴符州难民收容所遭投掷手榴弹</a>
 </h2>
