@@ -27,19 +27,19 @@
 </h2>
 <p>中国批评美舰“擅自进入中国领海”航行，并“敦促美方尊重、遵守中国相关法律。”</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_china_us_southchinasea" target="bbc-mirror">美舰闯西沙 北京促尊重中国法律</a>
 </h2>
 <p>中国批评美舰“擅自进入中国领海”航行，并“敦促美方尊重、遵守中国相关法律。”</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_us_facebook_gun_ban" target="bbc-mirror">脸书Instagram禁个人买卖枪支</a>
 </h2>
 <p>著名社交平台网站脸书和Instagram宣布禁止个人打出枪支广告和买卖枪支。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_syria_talks" target="bbc-mirror">叙主要反对派表示将参加日内瓦和谈</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>希拉里·克林顿担任美国国务卿期间使用家中的伺服器传发电邮，白宫周五（1月29日）称，其中十多封邮件涉及“最高机密”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_malaysia_fund_investigation" target="bbc-mirror">马来西亚国有公司“或丢失40亿美元”</a>
 </h2>
