@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_usa_south_china_sea_navigation" target="bbc-mirror">美舰西沙中建岛12海里内挑战中国</a>
+</h2>
+<p>五角大楼确认，美军驱逐舰驶入西沙中建岛12海里范围内，意在“挑战中、台、越限制航海自由的意图”。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_usa_south_china_sea_navigation" target="bbc-mirror">南海争议：美军战舰进入中建岛行使“航行自由”</a>
 </h2>
 <p>五角大楼确认，美军导弹驱逐舰驶进中国南海的中建岛周围12海里范围内，意在“挑战中国、台湾和越南限制航海自由的意图”。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>为将兹卡病毒疫情的影响降至最低，在今天夏天的里约奥运会前夕以及举行期间，比赛场馆将每天进行检查。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_israel_drone_hacking" target="bbc-mirror">美英黑客攻入以色列军用飞机获取情报</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160129_uk_warship_repair" target="bbc-mirror">英国防部：天价新战舰将开膛换“心”</a>
 </h2>
 <p>英国最先进的45型导弹驱逐舰服役不久便因动力系统频繁出问题而不得不进行“心脏手术”——从侧翼切割开船体并重新换装新型发动机。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160129_transasia_pilot_error" target="bbc-mirror">复兴空难调查：机组成员屡次违规操作</a>
-</h2>
-<p>台湾飞安会公布2014年复兴航空客机坠毁的调查结论，坠机原因总结为机师错误、过度疲劳和未遵守操作程序。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
