@@ -57,13 +57,13 @@
 </h2>
 <p>欧洲在地球轨道即将建成利用激光束传输太空数据信息的“高速公路网”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_sweden_more_boys" target="bbc-mirror">男难民涌入 导致瑞典人口比例失衡</a>
 </h2>
 <p>研究显示，大量特别是来自阿富汗的男难民涌入，已导致瑞典16-17岁人口严重失衡。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160130_china_media_freedom" target="bbc-mirror">国际记者联会：中国媒体环境日益严峻</a>
 </h2>
