@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160130_china_media_freedom" target="bbc-mirror">国际记者联会：中国媒体环境日益严峻</a>
+</h2>
+<p>国际记者联会周六（1月30日）公布2015年中国新闻自由年报，指中国政府在过去一年，以法律、行政法规、限制令及审查等新手段加强对媒体的控制。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_usa_south_china_sea_navigation" target="bbc-mirror">南海争议：美军战舰进入中建岛行使“航行自由”</a>
+</h2>
+<p>五角大楼确认，美军导弹驱逐舰驶进中国南海的中建岛周围12海里范围内，意在“挑战中国、台湾和越南限制航海自由的意图”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_us_hillary_clinton_email" target="bbc-mirror">希拉里电邮被指涉及“最高机密”</a>
 </h2>
 <p>希拉里·克林顿担任美国国务卿期间使用家中的伺服器传发电邮，白宫周五（1月29日）称，其中十多封邮件涉及“最高机密”。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_japan_nkorea_missile" target="bbc-mirror">日本政府已下令自卫队可拦截朝鲜导弹</a>
 </h2>
 <p>鉴于有迹象表明朝鲜正在准备发射远程弹道导弹，日本政府已向自卫队下达“摧毁措施命令”，允许其对导弹实施拦截。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_zika_the_mosquito" target="bbc-mirror">埃及斑蚊：传播兹卡病毒的罪魁祸首</a>
-</h2>
-<p>兹卡病毒在巴西引发疫情并已蔓延到20几个国家。这场正在引起全世界警觉的危机，始作俑者是小小的蚊子。我们对埃及斑蚊知多少？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160129_britain_focus_trident_debate" target="bbc-mirror">漫话英伦：英国三叉戟核潜艇揭秘</a>
-</h2>
-<p>“保持核潜艇，不装核弹头”？养着它作甚？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
