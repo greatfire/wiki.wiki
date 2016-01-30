@@ -17,6 +17,42 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hm91?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">报告称香港新闻自由再恶化</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）与中国大陆新闻的严格限制相比，1997回归的香港一直对拥有相对自由的言论权利感到骄傲。<br><br>
+国际记者联盟（International Federation of Journalists）在30日发表的最新报告中表示： “2015年中共使用各种手段控制媒体，中国内地、香港和澳门的新闻自由进一步恶化。”<br><br>
+这份报告发表正值香港五名书商失踪之际。外界猜测他们可能都被羁押在内地，这让香港的居民对这个半自治区的自由受到侵害感到极其担心。</p>
+<p>
+<strong>粤公安厅回复李波事件</strong><br><br></p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19012983/18965559" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18965559_404,00.jpg" alt="Hongkong Demonstration Lee Bo Verschwinden " title="示威者抗议李波的“失踪”"></a>
+<p>示威者抗议李波的“失踪”</p>
+</div>
+<p>五名书商来自出版批判北京领导人书籍与野史的香港巨流传媒（Mighty Current）出版公司。五人失踪后，国际记者联盟表示：“香港人对此发出强烈的抗议，许多人对他们的个人安全和言论自由感到担忧。”<br><br>
+香港电台周五（1月29日）报道称，广东省公安厅表示，已经就铜锣湾书店负责人李波事件回覆香港警方。公安厅说，据了解李波日前已去信香港警务处，说明不是被绑架，而是自愿返回内地接受调查，他在内地是自由和安全的。具体情况有关传媒已详细报道，目前没有更多消息<br><br>
+英国政府依旧在等待北京回复其希望获得信息和接触李波的外交请求。<br><br><strong>“情况糟糕”</strong><br><br>
+香港将分别于今年和2017年举行立法会和特首的选举。最新的报告预计，中共将使用各种资源加强对香港的控制。<br><br></p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19012983/17453601" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17453601_404,00.jpg" alt="Journalisten Protest Hongkong" title="香港人对言论自由受到侵害感到担忧"></a>
+<p>香港人对言论自由受到侵害感到担忧</p>
+</div>
+<p>2014年晚些时候，在经历长达两个多月要求真普选的大规模示威活动后，香港社会氛围仍高度紧张。国际记者联盟在去年的报告中警告香港的媒体受到来自“幕后的干涉”。<br><br>
+民主派人士曾健超曾在示威活动中遭遇警察殴打，相关视频引起广泛关注，曾健超指出，香港的情况糟糕。周四（1月28日）他在一场听证会后向法新社表示：“也许可以说我们有很多自由，但是也有人正在背后恐吓你，我想所有香港人都能感觉到这一点。”“现在的情况不好，我们都感到害怕。”<br><br>
+国际记者联盟的最新报告里还指出，中国大陆的前景更加令人堪忧。中国当局使用各种手段限制和影响媒体报道，其中包括抓捕和恐吓记者、逼迫记者在电视上认罪。<br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hm4W?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被困36天 山东矿难4名工人获救</a>
 </h2>
 <p>
@@ -867,80 +903,6 @@ rechts
 新一揽子计划的核心其实是建立特别难民接收中心。11月初的执政联盟各党会谈中已对此作出决定。在特别接受中心里，特定群体的避难申请将被更快拒绝，例如那些来自“安全来源国”的申请者。但是如果检测结果现实申请者身患重病，将不会被直接遣返。另外，难民还将获得新的统一难民证。申请者只有经历完整登记程序后，才能获得相应社会福利。</p>
 <p>
 <em>用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HlOj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：“坦克人”将会再次被秘密处决吗？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）十多年前的新年假期，我在巴黎街头闲逛，看见卢森堡公园的围栏上挂满了巨幅照片。那是人类二十世纪重大事件及重要成就图片展。一幅幅照片看过去，每一幅都令人心潮澎湃。我下意识地期待着中国人的贡献，突然就看见了《坦克人》。我还记得当时的震撼。我对这张照片并不陌生，但是此前都是在中国夜半上网"翻墙"才见。这是我第一次见到它以如此巨幅，在光天化日之下骄傲地站立。我意识到，它不只是我们内心的耻辱和恐惧，而且和登月、青霉素和相对论一样，是人类二十世纪的杰出贡献。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E7%BA%BF%E4%BA%BA%E7%9A%84%E6%8C%A3%E6%89%8E%E4%B8%8E%E6%B2%89%E6%B2%A6/a-19003068" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：线人的挣扎与沉沦</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>前南都网评论编辑、国安线人李新逃亡泰国寻求避难后失踪。时评人长平认为，专制政治对人性与公义的摧毁往往超出人们的想象。 (25.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E5%B0%8F%E7%BA%A2%E7%B2%89%E4%B8%8D%E4%BB%85%E4%BB%85%E6%98%AF%E7%AC%91%E8%AF%9D/a-18999611" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：“小红粉”不仅仅是笑话</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国网民有组织地“翻墙”“出征”参与“圣战”，制造不少笑料。时评人长平认为，国际社会应该更加严肃地对待中共的宣传攻势。 (22.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E4%B8%BE%E6%8A%A5%E8%83%8C%E5%90%8E%E7%9A%84%E6%9D%83%E5%8A%9B%E9%BB%91%E5%B9%95/a-18994386" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：举报背后的权力黑幕</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>黄安举报周子瑜事件余波未了。时评人长平认为，举报的可恶不在举报者人品问题，而是事件背后肮脏的政治土壤。 (20.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-那是1989年6月5日，"六四"镇压的第二天，军队以炫耀残暴的姿态，穿梭在北京街道。一位青年从容上前，用单薄的身子拦住一长队隆隆驶来的坦克。这个被中国央视称为"螳臂挡车的歹徒"的青年，进入了现场至少五位摄影师的镜头，立即传遍全球，成为人类民主运动史上的英雄。正如将他列入"二十世纪最具影响力100人"的《时代》杂志的评论所说， "他的这一举动，为这个世界重塑了勇气的象征"。</p>
-<p>
-"六四"运动开启了导致苏联、东欧巨变的民主大潮，在中国至今仍被中共定性为"动乱"。作为这场运动的标志性图像，《坦克人》被中共严厉禁止。所幸在中国的大墙之外，它得以自由地传播，进入抗议队伍、博物馆、影视、文学和音乐作品中，一再地激励人们勇敢地反抗专制暴政，追求民主自由。</p>
-<p>
-然而，最近的一桩交易，让人们担忧它的传播自由是否还能继续。比尔·盖茨(Bill Gates)名下的科比斯图片社(Corbis)，最近将其图片及版权部门卖给了一家中国公司。这些图片中包括《坦克人》等珍贵的历史记录。</p>
-<p>
-<b>市场资本和专制政权的合谋</b></p>
-<p>
-科比斯图片社表示，它是版权代理机构，只拥有一张《坦克人》照片的版权，更多有关天安门镇压照片的版权属于美联社和路透社。相关人士还对媒体说，这桩交易不会影响政治敏感照片的使用。这让人想到，中国商人马云收购香港老牌媒体《南华早报》之后，一边宣称此举是为了重塑中国的媒体形象，一边强调他会坚持媒体的客观公正原则。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-19010113/17665334" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17665334_404,00.jpg" alt="Chinesischer Journalist Chang Ping"></a>
-
-</div> <p>
-至少可以推论，这些照片的传播在两个方面发生了变化：其一，版权及版权代理落入中国公司，为中共控制提供了更多的便利；其二，中国公司不会主动推广被中共禁止的政治图片。</p>
-<p>
-如果这两点推论成立的话，那么我们可以确定地说，在这件事情上，市场资本已经和专制政权合谋，限制了自由意志和抗争勇气的传播。</p>
-<p>
-媒体报道中强调交易一方是比尔·盖茨名下公司，不仅仅因为他的名字如雷贯耳，而且还让人深思：即便像他这样富可敌国，而且以慈善作为后半生事业的人，也无法守住人类的良知？或许毋宁说，正是这种将良知待价而沽的资本游戏，让邪恶而狡猾的专制者如鱼得水？</p>
-<p>
-的确，这桩交易无法完全阻止《坦克人》的传播，最多只是在其传播自由场上竖起一小段栅栏。然而，自由从来都是一点一点丧失的。正如哲人们反复警示的那样，只要一处不自由，全世界的自由都受到威胁；只要一人出卖良知，全人类的良知都受到羞辱。</p>
-<p>
-二十六年前，那位勇敢的"坦克人"也许被中共秘密处决了；今天，记录这一珍贵历史时刻的照片，在已经传遍世界之后，还会被中共秘密处决吗？</p>
-<p>
-<i>长平是中国资深媒体人、时事评论作家，现居德国。</i></p>
-<p>
-<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
