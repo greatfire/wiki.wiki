@@ -928,7 +928,7 @@
       
       </p>
 <p>
-	<small> ============== 54天前</small>
+	<small> ============== 55天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//fazhizhongguo/20151204/15242.html" target="rmjd-mirror">湖南日报报业集团社长覃晓光被查 </a>
 </h2>

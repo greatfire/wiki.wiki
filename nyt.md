@@ -128,7 +128,7 @@
 </h2>
 <p>三年前，北汽福田在一个印度村庄买下一块风水福地，计划兴建工厂，但由此引发了一系列宗教、政治和社会经济冲突。这是很多中国企业在国内不会遇到的。                Atul Loke for The New York Times                辛德当地农民在寻找可以放牧的地方。由于中国工厂买下大片土地建厂，辛德出现田地不足的现象。                印度辛德——一家中国卡车公司想在印度开工厂时，公司总裁看上了一片地皮，那里靠山临水，按照风水的讲究是特别吉利的位置。北汽福田汽车公司(Beiqi Foton Motor)找到了一个看似完美的地点，买到了印度西部这...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160128/c28facebook/" target="nyt-mirror">移动广告业务抢眼，Facebook营收飙升</a>
 </h2>
