@@ -45,7 +45,7 @@
 </h2>
 <p>官员说，在德国西南部有攻击者向一个移民居住的小旅馆投掷手榴弹。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_eu_china_steel" target="bbc-mirror">欧盟向中国产钢筋征收惩罚关税</a>
 </h2>
