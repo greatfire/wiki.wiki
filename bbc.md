@@ -45,7 +45,7 @@
 </h2>
 <p>首批在伦敦街头测试的无人驾驶车将以希思罗机场电子接驳车相似。试车将持续3个月，首先邀请一些特定使用者，随后推广至公众。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160129_korea_training" target="bbc-mirror">视频：韩美士兵雪中赤膊训练</a>
 </h2>
