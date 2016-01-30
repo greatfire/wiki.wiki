@@ -17,6 +17,43 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HmB8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希拉里“邮件门” 发酵 政府首称涉最高机密</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国国务院周五（1月29日）宣布，7组前国务卿希拉里·克林顿的电子邮件中含有最高机密，其内容将不对外公布。</p>
+<p>
+这些共有37页的电邮中含有被美国情报机构列为最高机密的信息。美国国务院发言人柯比（John Kirby）指出:" 这些邮件当初被发送时并未被标注保密级别。"国务院将调查这些邮件中的内容是否在发送的时候已被归档为机密。</p>
+<p>
+目前并不清楚这些最高机密邮件所涉及的内容，但这是美国政府首次正式将希拉里的电邮列为最高机密。希拉里发言人法伦（Brian Fallon）对此表示强烈抗议："我们坚决反对（国务院）完全封锁这些邮件的公开。"</p>
+<p>
+希拉里于2009年至2013年担任国务卿期间在纽约的家中使用私人电子邮件服务器收发公务邮件而被调查。美国国务院周五公布了另外1000页的希拉里在上述期间收发的电邮。</p>
+<p>
+这一旷日持久的调查贯穿民主党希拉里的总统竞选活动：</p>	<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
+<p lang="en" dir="ltr">Hillary is handing over her Snapchat account to <a href="https://twitter.com/billclinton">@billclinton</a> today! Don’t miss it: <a href="https://t.co/upx5tZdvKe">https://t.co/upx5tZdvKe</a> <a href="https://t.co/qOHp1meLsC">pic.twitter.com/qOHp1meLsC</a></p>— Hillary Clinton (@HillaryClinton) <a href="https://twitter.com/HillaryClinton/status/693133936914997249">January 29, 2016</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+希拉里的批评者认为使用私人邮件服务器收发邮件对美国的机密造成风险。这名前国务卿长达55000页的邮件记录卷入多起诉讼。美国联邦调查局正在调查希拉里的服务器，以确定机密内容是否遭到不当处理。许多新闻媒体和国会中的共和党议员希望可以检查邮件。</p>
+<p>
+阿肯色州共和党籍新进联邦参议员柯登(Tom Cotton)说："在不安全的、私人服务器上储存最高机密邮件的行为给国家安全带来严重的风险。参议院情报委员会的成员柯登在一份声明中追问："我们的敌人是否窃取了这些信息？有生命因此而面临风险吗？</p>
+<p>
+<b>法院指令</b></p>
+<p>
+美国一家法院要求国务院在2015年前公布82%的希拉里的邮件，但是后来同意将最后期限延长至2月29日。国务院发言人柯比说："处理这些长达55000页的邮件是一项巨大的工程，既要保护敏感信息，又要反映我们要保持透明公开的承诺，我们的工作人员正极其努力地完成这项任务。"</p>
+<p>
+接任希拉里国务卿一职的克里表示他对这些邮件无法发表评论，周五他在加拿大的一场记者会上说："我无法对相关的技术和内容作出任何具体表态，因为这不是我们的工作。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HmAn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">承认中国完全市场经济地位不会造成大量失业</a>
 </h2>
 <p>
@@ -36,7 +73,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hm9r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国政党要求警察“万不得已”可以向难民开枪</a>
 </h2>
@@ -874,61 +911,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HlX0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">荷兰在起草欧盟新版难民政策</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）如果成功，这将是难民危机中的重大突破。荷兰政府希望同欧盟主要国家一道大幅降低难民数字。这一措施便是，抵达希腊的难民将直接被送上开往土耳其的渡船。包括德国在内的多个欧盟国家正在起草这一方案。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%91%9E%E5%85%B8%E5%86%85%E6%94%BF%E9%83%A8%E5%B0%86%E9%81%A3%E8%BF%94%E5%A4%9A%E8%BE%BE8%E4%B8%87%E9%9A%BE%E6%B0%91/a-19008686" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">瑞典内政部："将遣返多达8万难民"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>多达8万名难民将不得不离开瑞典。当局希望难民能自愿离开。但瑞典内政部也已作好准备，必要时将"采取强制措施帮助难民返回家乡"。 (28.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%A9%AC%E5%85%B6%E9%A1%BF%E5%85%B3%E9%97%AD%E4%B8%8E%E5%B8%8C%E8%85%8A%E8%BE%B9%E5%A2%83/a-19008352" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">马其顿关闭与希腊边境</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>目前，从希腊登陆欧洲的难民，如欲前往西欧，马其顿是必经之路。而据德国《明镜周刊》消息，马其顿周三下午关闭了与希腊的边境。 (27.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%B9%E9%BA%A6%E7%AB%8B%E6%B3%95%E9%9A%BE%E6%B0%911300%E6%AC%A7%E5%85%83%E4%BB%A5%E4%B8%8A%E8%B4%A2%E7%89%A9%E9%A1%BB%E6%B2%A1%E6%94%B6/a-19006126" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">丹麦立法，难民1300欧元以上财物须没收</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>丹麦议会周二通过了备受争议的法案，今后难民入境时现金和财物超过约合1300欧元一律被没收。该国融合部长称，此举的目的在于伸张公正。 (26.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-按照荷兰的愿望，将只有有限数量的难民被允许进入欧盟，这个数字可以定为每年25万人。欧盟成员国有义务接纳这个数量的难民。</p>
-<p>
-<b>说服工作是关键</b></p>
-<p>
-根据荷兰方面的解释，土耳其将接受这一条件，接纳被欧洲拒绝的难民，为此，土耳其还必须"适当调整多项法律并改善叙利亚难民在土耳其的境况"。</p>
-<p>
-遣返难民的渡船将于今年3、4月间开始运作。目前，大量难民从土耳其渡海前往希腊岛屿，荷兰方面的新方案旨在睹死这条海上通道。就在本周四(1月28日)，爱琴海再次发生难民渡船倾覆的悲剧，24人溺亡，其中有10名儿童。</p>
-<p>
-据荷兰媒体报道，荷兰正在为这一方案同德国、瑞典与奥地利三国展开密集磋商，并希望法国、西班牙和葡萄牙乃至英国都能参与其中，但这一作为法律的方案必须经由全体28个欧盟国家的一致通过。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
