@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160130/tc30inytm-europe/" target="nyt-mirror">欧洲五城，负担得起的奢华</a>
+</h2>
+<p>不管是哪一种奢华游，我们的撰稿人都准备出了十分诱人的旅游方案，涵盖佛罗伦萨、马德里、哥本哈根等人气目的地，特色美食、风景如画的一流街区一览无遗。                Laerke Posselt for The New York Times                托斯腾·维尔德高在Studio。                                    Andrea Wyner for The New York Times                    萨瓦托·菲拉格慕；玛丽·安托瓦内特商店，佛罗伦萨。                    不管是哪一种奢...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160104/c04xinjiang/" target="nyt-mirror">高压下新疆的怒与路</a>
 </h2>
 <p>本报记者最近在新疆的一次旅行揭示了一个充满愤怒和恐慌的社会。中国政府采取行动来进一步管控1000万维吾尔人的行为和信仰。很多中产阶层的维吾尔族对反抗北京的意愿不是很大。但政府认为， 更严密的安全措施以及对宗教风俗的限制，是阻止激进伊斯兰主义与暴力事件的最佳途径。而国外专家称，这反而让情况进一步恶化。                Adam Dean for The New York Times                在新疆喀什举行的一个传统婚礼。                中国喀什——家庭因一批又一批的拘禁而支离破碎。清真寺被禁止用广播唤拜。对劳动力流动性的限制给当地农业造成严重损...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160128/c28facebook/" target="nyt-mirror">移动广告业务抢眼，Facebook营收飙升</a>
 </h2>
 <p>移动端广告业务强劲，日常用户持续增加，销售收入和利润均大幅攀升，远超华尔街预期。在主要竞争对手境遇不佳的大环境下，Facebook交出了令投资者满意的业绩。                    Shirish Shete/Press Trust of India                    Facebook首席执行官马克·扎克伯格                    休了两个月产假来陪伴刚出生的女儿之后，马克·扎克伯格(Mark Zuckerberg)回归工作。事实证明，生意非常地兴旺。本周三，扎克伯格的公司Facebook公布季报，营收再一次飙升。由于移动端广告业务的强劲表现和...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160128/cc28bits-alphabet/" target="nyt-mirror">人类又输给了AI，这次是围棋（英文）</a>
-</h2>
-<p>Google母公司字母表研制的人工智能程序在一场五局的围棋人机大战中零封欧洲冠军。由于围棋的走法比象棋复杂，胜利具有突破性意义。（中文网欢迎读者试译本文。）                    Alphabet                    字母表DeepMind项目的工程副主席杰米斯·哈萨比斯引领着人工智能的研究，他曾是一位象棋神童。                    摘要：Google母公司字母表(Alphabet)旗下的研究机构DeepMind周三称，其开发的人工智能程序AlphaGo在一场五局的围棋比赛中零封欧洲围棋冠军樊麾。AlphaGo今年三月还将迎战韩国名将李世石。...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
