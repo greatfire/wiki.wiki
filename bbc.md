@@ -21,7 +21,7 @@
 </h2>
 <p>土耳其外长表示，他已经召见俄罗斯驻安卡拉大使，就俄罗斯战机侵犯土耳其领空一事表达“严重抗议和谴责”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160130_dover_clash" target="bbc-mirror">极右翼与反种族主义示威者多弗起冲突</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>国际记者联会周六（1月30日）公布2015年中国新闻自由年报，指中国政府在过去一年，以法律、行政法规、限制令及审查等新手段加强对媒体的控制。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_usa_south_china_sea_navigation" target="bbc-mirror">美舰西沙中建岛12海里内挑战中国</a>
 </h2>
