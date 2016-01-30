@@ -27,7 +27,7 @@
 </h2>
 <p>数千人周六（1月30日）在巴黎街头游行，谴责政府计划延长法国的紧急状态，撤销被判有恐怖罪名的双重国籍者的法国公民权。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_sweden_migrants_attack" target="bbc-mirror">蒙面者团伙在斯德哥尔摩“袭击移民”</a>
 </h2>
@@ -57,19 +57,19 @@
 </h2>
 <p>中国批评美舰“擅自进入中国领海”航行，并“敦促美方尊重、遵守中国相关法律。”</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_china_us_southchinasea" target="bbc-mirror">美舰闯西沙 北京促尊重中国法律</a>
 </h2>
 <p>中国批评美舰“擅自进入中国领海”航行，并“敦促美方尊重、遵守中国相关法律。”</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_us_facebook_gun_ban" target="bbc-mirror">脸书Instagram禁个人买卖枪支</a>
 </h2>
 <p>著名社交平台网站脸书和Instagram宣布禁止个人打出枪支广告和买卖枪支。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_syria_talks" target="bbc-mirror">叙主要反对派表示将参加日内瓦和谈</a>
 </h2>
