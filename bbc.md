@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_china_us_southchinasea" target="bbc-mirror">美舰闯西沙 北京促尊重中国法律</a>
+</h2>
+<p>中国批评美舰“擅自进入中国领海”航行，并“敦促美方尊重、遵守中国相关法律。”</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_us_facebook_gun_ban" target="bbc-mirror">脸书Instagram禁个人买卖枪支</a>
 </h2>
 <p>著名社交平台网站脸书和Instagram宣布禁止个人打出枪支广告和买卖枪支。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_russia_troubled_vostochny" target="bbc-mirror">国际纵横：俄国受困的东方港太空站</a>
 </h2>
 <p>普京提议修建东方港太空站，旨在替代原苏联时代的拜科努尔中心，但好事多磨……</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/01/160129_korea_training" target="bbc-mirror">视频：韩美士兵雪中赤膊训练</a>
-</h2>
-<p>韩美海军陆战队员在江原道的平昌地区举行极寒雪地联合训练。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
