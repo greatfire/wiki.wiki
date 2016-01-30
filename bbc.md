@@ -21,7 +21,7 @@
 </h2>
 <p>土耳其海岸警卫说，包括儿童在内至少39人在试图西渡希腊途中溺亡爱琴海。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_china_us_southchinasea" target="bbc-mirror">中国：美舰南海严重政治和军事挑衅</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>叙利亚主要的反对派组织说，它将参加已经在日内瓦召开的和平谈判会议。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160130_science_european_space" target="bbc-mirror">欧洲太空激光信息高速公路网将建成</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>据马来西亚1MDB公司财政调查案检控官指，这个有马政府拥有的公司中可能已有40亿美元被盗。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_larry_summers_us_china_economy" target="bbc-mirror">前美财政部长萨默斯：中美经济非“零和游戏”</a>
 </h2>
