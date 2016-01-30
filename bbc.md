@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_germany_refugee" target="bbc-mirror">德国民粹政客：警察“应向移民开枪”</a>
+</h2>
+<p>德国一个右翼民粹政党党魁说，“如有必要”时警方应该向试图非法进入该国的移民开枪。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_france_paris_march" target="bbc-mirror">数千人巴黎游行抗议政府计划延长紧急状态</a>
+</h2>
+<p>数千人周六（1月30日）在巴黎街头游行，谴责政府计划延长法国的紧急状态，撤销被判有恐怖罪名的双重国籍者的法国公民权。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_sweden_migrants_attack" target="bbc-mirror">蒙面者团伙在斯德哥尔摩“袭击移民”</a>
 </h2>
 <p>有报道说，最多100名黑衣蒙面者团伙在瑞典首都斯德哥尔摩市中心袭击移民。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_israel_drone_hacking" target="bbc-mirror">美英黑客攻入以色列军用飞机获取情报</a>
 </h2>
 <p>报道说美国和英国在以色列无人机和其他飞机收集情报的时候黑客攻入这些飞机，据说这种黑客行动从90年代后期就已经开始。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_iran_drone_uss_carrier" target="bbc-mirror">伊朗无人侦察机在演习中飞越美国航母</a>
-</h2>
-<p>伊朗国家媒体报道说，伊朗的无人机在海军演习中飞越在波斯湾美国航母上空并且拍摄了“准确”的照片。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_german_refugee_hostel" target="bbc-mirror">德国西南部收容难民的旅馆被投掷手榴弹</a>
-</h2>
-<p>官员说，在德国西南部有攻击者向一个移民居住的小旅馆投掷手榴弹。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
