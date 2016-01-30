@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_malaysia_fund_investigation" target="bbc-mirror">马来西亚国有公司“或丢失40亿美元”</a>
+</h2>
+<p>据马来西亚1MDB公司财政调查案检控官指，这个有马政府拥有的公司中可能已有40亿美元被盗。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_larry_summers_us_china_economy" target="bbc-mirror">前美财政部长萨默斯：中美经济非“零和游戏”</a>
 </h2>
 <p>美国前财政部长劳伦斯·萨默斯周五（1月29日）在华盛顿说，美中经济不是零和游戏，应该倡导共享繁荣（shared prosperity）经济政策。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>报道说美国和英国在以色列无人机和其他飞机收集情报的时候黑客攻入这些飞机，据说这种黑客行动从90年代后期就已经开始。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_iran_drone_uss_carrier" target="bbc-mirror">伊朗无人侦察机在演习中飞越美国航母</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160129_thailand_sweden_hk_bookstore" target="bbc-mirror">香港书店案：瑞典警方协助泰国调查桂民海失踪</a>
 </h2>
 <p>香港铜锣湾书店老板员工等5人相继失踪，泰国警方表示，瑞典警方已派人到泰国，协助调查书店老板在泰国失踪、后来却在中国现身事件。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/01/160129_coc_rich_marriage" target="bbc-mirror">大家谈中国：“官二代”结个婚难在哪里？</a>
-</h2>
-<p>“官二代”结婚会不会成为难题？取决于官员本人，如果想要趁机敛财或者另有所图的话，那就是自掘坟墓的事情，所以这必然是要成为难题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
