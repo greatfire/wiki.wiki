@@ -21,7 +21,7 @@
 </h2>
 <p>希拉里·克林顿担任美国国务卿期间使用家中的伺服器传发电邮，白宫周五（1月29日）称，其中十多封邮件涉及“最高机密”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_malaysia_fund_investigation" target="bbc-mirror">马来西亚国有公司“或丢失40亿美元”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>伊朗国家媒体报道说，伊朗的无人机在海军演习中飞越在波斯湾美国航母上空并且拍摄了“准确”的照片。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_german_refugee_hostel" target="bbc-mirror">德国西南部收容难民的旅馆被投掷手榴弹</a>
 </h2>
