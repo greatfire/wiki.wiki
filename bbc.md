@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_china_us_southchinasea" target="bbc-mirror">中国：美舰南海严重政治和军事挑衅</a>
+</h2>
+<p>中国批评美舰“擅自进入中国领海”航行，并“敦促美方尊重、遵守中国相关法律。”</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_syria_talks" target="bbc-mirror">叙主要反对派表示将参加日内瓦和谈</a>
+</h2>
+<p>叙利亚主要的反对派组织说，它将参加已经在日内瓦召开的和平谈判会议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160130_science_european_space" target="bbc-mirror">欧洲太空激光信息高速公路网将建成</a>
 </h2>
 <p>欧洲在地球轨道即将建成利用激光束传输太空数据信息的“高速公路网”。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160129_china_mine_servivors" target="bbc-mirror">山东石膏矿难：两矿工被困36天成功升井</a>
 </h2>
 <p>中国山东平邑石膏矿坍塌，经过36天连续救援，1月29日晚间两名被困矿工获救，成功升井。井下还有2人正等待救援，救援工作还在紧张进行中。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160129_china_mine_servivors" target="bbc-mirror">山东石膏矿难：3名矿工被困36天成功升井</a>
-</h2>
-<p>中国山东平邑石膏矿坍塌，经过36天连续救援，1月29日晚间3名被困矿工获救，成功升井。井下还有1人正等待救援，救援工作还在紧张进行中。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160129_uk_warship_repair" target="bbc-mirror">英国防部：天价新战舰将开膛换“心”</a>
-</h2>
-<p>英国最先进的45型导弹驱逐舰服役不久便因动力系统频繁出问题而不得不进行“心脏手术”——从侧翼切割开船体并重新换装新型发动机。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
