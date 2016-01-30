@@ -21,7 +21,7 @@
 </h2>
 <p>德国一个右翼民粹政党党魁说，“如有必要”时警方应该向试图非法进入该国的移民开枪。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_france_paris_march" target="bbc-mirror">数千人巴黎游行抗议政府计划延长紧急状态</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>叙利亚主要的反对派组织说，它将参加已经在日内瓦召开的和平谈判会议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160130_science_european_space" target="bbc-mirror">欧洲太空激光信息高速公路网将建成</a>
 </h2>
