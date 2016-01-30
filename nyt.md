@@ -128,7 +128,7 @@
 </h2>
 <p>生活在中朝边境丹东的加勒特夫妇“涉嫌从事窃取国家军事和国防科研秘密的活动”被中国当局调查，他们1984年来到中国，现经营咖啡店。                Ben Blanchard/Reuters                位于丹东的这家咖啡店由一对加拿大夫妇凯文和茱莉亚·唐·加勒特经营，他们因被怀疑为间谍而正在接受调查。                                    Courtesy of the Garratt family                    加勒特一家在他们女儿汉娜的高中毕业典礼上。从左至右，凯文，茱莉亚·唐，汉娜和西米恩·加勒特。 ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160129/c29kristof/" target="nyt-mirror">克林顿与美国性别歧视</a>
 </h2>
