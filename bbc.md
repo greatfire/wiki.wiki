@@ -39,7 +39,7 @@
 </h2>
 <p>五角大楼确认，美军导弹驱逐舰驶进中国南海的中建岛周围12海里范围内，意在“挑战中国、台湾和越南限制航海自由的意图”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_us_hillary_clinton_email" target="bbc-mirror">希拉里电邮被指涉及“最高机密”</a>
 </h2>
