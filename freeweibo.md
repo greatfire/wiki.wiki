@@ -48,7 +48,7 @@
 </h2>
 <p>为了毁灭证据，e租宝的犯罪嫌疑人将1200余册证据材料装入80余个编织袋，埋藏在合肥市郊外某处6米深的地下，专案组动用两台挖掘机，历时20余个小时才将其挖出。 我就想问犯罪嫌疑人一个问题：人类发明火是干啥用的？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3937476424584004" target="freeweibo-mirror">挂 //@都是不是事:举报文革余孽，企图为腐败分子翻案！@首…</a>
 </h2>
@@ -138,7 +138,7 @@
 </h2>
 <p>SPAM 摸鱼，找找感觉。。<br><img src="http://ww4.sinaimg.cn/large/67c89502jw1f0irurvehmj20l007rwgq.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
