@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160131_terry_wogan" target="bbc-mirror">英国广播界常青树特里·沃根爵士去世</a>
+</h2>
+<p>特里·沃根爵士主持每年BBC为儿童慈善募捐的“患难儿童”活动，因癌症周日去世，享年77岁。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_mh370_search_china" target="bbc-mirror">马航MH370：中国搜救船加入南印度洋搜寻</a>
 </h2>
 <p>“东海救101”号声纳搜救船即将抵达南印度洋，加入另外三艘船搜寻失踪近两年的客机MH370。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>在比利时进行的世界越野自行车锦标赛（Cyclo-cross World Championships）一辆参赛自行车怀疑安装了马达，该辆车已被没收调查。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_germany_refugee" target="bbc-mirror">德国民粹政客：警察“应向移民开枪”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160130_china_media_freedom" target="bbc-mirror">国际记者联会：中国媒体环境日益严峻</a>
 </h2>
 <p>国际记者联会周六（1月30日）公布2015年中国新闻自由年报，指中国政府在过去一年，以法律、行政法规、限制令及审查等新手段加强对媒体的控制。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_usa_south_china_sea_navigation" target="bbc-mirror">美舰西沙中建岛12海里内挑战中国</a>
-</h2>
-<p>五角大楼确认，美军驱逐舰驶入西沙中建岛12海里范围内，意在“挑战中、台、越限制航海自由的意图”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
