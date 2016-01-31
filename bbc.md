@@ -21,7 +21,7 @@
 </h2>
 <p>在叙利亚首都大马士革东南郊的赛义德泽纳布(Sayyida Zeinab)什叶派圣地附近发生两次爆炸，至少45人死亡。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160131_terry_wogan" target="bbc-mirror">英国广播界常青树特里·沃根爵士去世</a>
 </h2>
