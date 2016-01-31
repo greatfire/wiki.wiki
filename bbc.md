@@ -21,7 +21,7 @@
 </h2>
 <p>德国一个右翼民粹政党党魁说，“如有必要”时警方应该向试图非法进入该国的移民开枪。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_france_paris_march" target="bbc-mirror">数千人巴黎游行抗议政府计划延长紧急状态</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>土耳其海岸警卫说，包括儿童在内至少39人在试图西渡希腊途中溺亡爱琴海。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_china_us_southchinasea" target="bbc-mirror">中国：美舰南海严重政治和军事挑衅</a>
 </h2>
