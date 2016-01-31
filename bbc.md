@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_syria_blast" target="bbc-mirror">和谈尚未举行 叙利亚什叶派圣地连环爆炸</a>
+</h2>
+<p>在叙利亚首都大马士革东南郊的赛义德泽纳布(Sayyida Zeinab)什叶派圣地附近发生两次爆炸，至少45人死亡。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160131_terry_wogan" target="bbc-mirror">英国广播界常青树特里·沃根爵士去世</a>
 </h2>
 <p>特里·沃根爵士主持每年BBC为儿童慈善募捐的“患难儿童”活动，因癌症周日去世，享年77岁。</p>
@@ -33,13 +39,13 @@
 </h2>
 <p>旅美学者吴祚来：当习近平真正被“拥戴”为新核心之时，这是否意味着习的讲话可以通行全国，上行即可下效？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_kpop_jpop_stars_dark_side" target="bbc-mirror">日本韩国偶像明星背后的产业黑暗面</a>
 </h2>
 <p>他们是“偶像”，他们的工作是“销售美梦”。但这些光鲜亮丽的背后，是由精明的经纪公司用“铁腕”管理的暴利行业。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_mh370_search_china" target="bbc-mirror">马航MH370：中国搜救船加入南印度洋搜寻</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_us_facebook_gun_ban" target="bbc-mirror">脸书Instagram禁个人买卖枪支</a>
 </h2>
 <p>著名社交平台网站脸书和Instagram宣布禁止个人打出枪支广告和买卖枪支。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_syria_talks" target="bbc-mirror">叙主要反对派表示将参加日内瓦和谈</a>
-</h2>
-<p>叙利亚主要的反对派组织说，它将参加已经在日内瓦召开的和平谈判会议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
