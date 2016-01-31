@@ -21,7 +21,7 @@
 </h2>
 <p>欧洲刑警组织说，过去两年，可能有超过1万名儿童在抵达欧洲后下落不明。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_syria_blast" target="bbc-mirror">和谈尚未举行 叙利亚什叶派圣地连环爆炸</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>台湾台北市政府公布2016年台北灯节主灯“福禄猴”，猴年意象结合葫芦的创意造型，引发一波波“美学论战”延烧至今。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160131_taiwan_us_military_death" target="bbc-mirror">美国坠机丧生台湾军官灵灰运返家乡</a>
 </h2>
