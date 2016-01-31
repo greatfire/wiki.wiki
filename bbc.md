@@ -33,7 +33,7 @@
 </h2>
 <p>台湾空军军官高鼎程的灵灰运返家乡苗栗，其坠机丧生一事让美国培训台湾军官的“凤凰计划”得到印证。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_us_election_nyt_endorsement" target="bbc-mirror">美国总统大选：《纽时》支持希拉里与卡西奇对决</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>有报道说，最多100名黑衣蒙面者团伙在瑞典首都斯德哥尔摩市中心袭击移民。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_turkey_russia" target="bbc-mirror">土耳其指责俄罗斯侵犯领空</a>
 </h2>
