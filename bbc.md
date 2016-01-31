@@ -21,7 +21,7 @@
 </h2>
 <p>中国华彬集团在英国买下著名的温特沃斯高尔夫球俱乐部后决定大幅提高会费，被认为是想赶走俱乐部现有会员，从而建立一个超级富人俱乐部。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_venice_carnical_security" target="bbc-mirror">威尼斯狂欢节警方要参加者亮出“真容”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>报道称，2015年中朝双边贸易总值为54.34亿美元，同比减少14.7%。有分析称，这种下降趋势与中朝关系变冷有关。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160131_terry_wogan" target="bbc-mirror">英国广播界常青树特里·沃根爵士去世</a>
 </h2>
