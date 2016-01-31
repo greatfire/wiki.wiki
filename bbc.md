@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_tanzania_uk_pilot" target="bbc-mirror">坦桑尼亚大象偷猎者射杀英直升机飞行员</a>
+</h2>
+<p>一名英国飞行员在执行任务期间驾驶的直升机被大象偷猎者击中，伤重不治。坦桑尼亚警方逮捕三名嫌疑人。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160131_google_tax" target="bbc-mirror">谷歌补缴税款 英国政府“不光彩”</a>
+</h2>
+<p>英国商务大臣贾伟德承认说，谷歌在英国补缴1.3亿英镑的税款对于英国政府来说，“是不光彩的时刻”。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_migrants_children_missing" target="bbc-mirror">欧洲移民危机：至少1万个儿童失踪</a>
 </h2>
 <p>欧洲刑警组织说，过去两年，可能有超过1万名儿童在抵达欧洲后下落不明。</p>
@@ -63,13 +75,13 @@
 </h2>
 <p>“东海救101”号声纳搜救船即将抵达南印度洋，加入另外三艘船搜寻失踪近两年的客机MH370。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160131_china_yuan_geng_dies" target="bbc-mirror">“改革开放探索者”袁庚逝世 享年99岁</a>
 </h2>
 <p>中国招商局集团创始人袁庚在深圳蛇口逝世；他曾为中共负责地区情报工作，并推动建立蛇口经济工业区。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160131_taiwan_taipei_monkey_lantern" target="bbc-mirror">台北灯节主灯“福禄猴”造型引发美学论战</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160130_dover_clash" target="bbc-mirror">极右翼与反种族主义示威者多弗起冲突</a>
 </h2>
 <p>反移民的极右翼示威者与反种族主义示威者在英国东南部港口多弗发生冲突，双方互扔砖头石块。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_turkey_immigrants" target="bbc-mirror">数十船民试图西渡希腊溺亡爱琴海</a>
-</h2>
-<p>土耳其海岸警卫说，包括儿童在内至少39人在试图西渡希腊途中溺亡爱琴海。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_china_us_southchinasea" target="bbc-mirror">中国：美舰南海严重政治和军事挑衅</a>
-</h2>
-<p>中国批评美舰“擅自进入中国领海”航行，并“敦促美方尊重、遵守中国相关法律。”</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
