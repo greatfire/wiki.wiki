@@ -17,6 +17,78 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HmZ4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：不安的德国人</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）可能德国人是浪漫主义者。至少他们已经深感不安。面对一百万难民，他们不知所措。刚开始的时候，他们帮助难民的热情高涨，而现在又群情激愤，怨声载道。与此有关的政治和社会方面的讨论有时充满着仇恨，起码很少，甚至完全无法做到就事论事。目前最要紧的问题是：德国如何接待这一百万人，如何长远地让他们融入社会。而几乎没有人回答这一问题，哪怕只是尝试一下。谁为难民说话，就是幼稚的傻子或幻想家。谁反对他们，很快就被归类为极右翼分子或纳粹。政治讨论已经脱轨。更糟糕的是：几乎每天都会发生袭击难民居住地的事情--目前已经超过1000起。这是一个令人震惊的数字。</p>
+<p>
+<b>从新年开始，一切都变了</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-19014598/18376509" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18376509_404,00.jpg" alt="Kudascheff Alexander Kommentarbild App" title="德国之声总编Alexander Kudascheff"></a>
+<p>德国之声总编Alexander Kudascheff</p>
+</div>
+<p>自从跨年夜当晚一伙大多来自北非的人在科隆盗窃、严重性骚扰、甚至强奸了个别女性之后，几乎就没人再愿意提起难民的事情。德国警察在此期间以惊人的方式告败，没能保护好妇女的尊严。也没能保护好需要备受数个小时焰火爆竹袭击的科隆大教堂。他们没能让人尊重欧洲这座最精美的教堂之一，也没能让人们尊重当时在教堂里正举行的礼拜仪式。而其实这种尊重和敬意是世界上每位难民都应该具备的。从那时德国人对自己、对难民的的信念就都开始分崩瓦解了。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%8F%90%E4%BE%9B%E6%83%85%E6%8A%A5%E4%BF%A1%E6%81%AF-%E5%B0%B1%E8%83%BD%E5%9C%A8%E5%BE%B7%E9%81%BF%E9%9A%BE/a-19014227" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">提供情报信息 就能在德避难？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>有德国媒体披露，德国情报机构试图从难民身上获得信息，并曾以提供避难为诱饵。反对党认为这种行为违法道德，而且如此得来的信息不可靠。内政部驳回了这一说法。 (31.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E5%B8%8C%E6%9C%9B%E6%88%98%E4%BA%89%E7%BB%93%E6%9D%9F%E5%90%8E%E9%9A%BE%E6%B0%91%E8%83%BD%E5%A4%9F%E5%9B%9E%E5%9B%BD/a-19013869" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔希望战争结束后难民能够回国</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国总理默克尔周六称，她希望在叙利亚、伊拉克的战乱结束后，能有大量难民选择回国。而在同一天，又有一艘难民船在爱琴海沉没，至少37人丧生。 (30.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%94%BF%E5%85%9A%E8%A6%81%E6%B1%82%E8%AD%A6%E5%AF%9F%E4%B8%87%E4%B8%8D%E5%BE%97%E5%B7%B2%E5%8F%AF%E4%BB%A5%E5%90%91%E9%9A%BE%E6%B0%91%E5%BC%80%E6%9E%AA/a-19013035" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国政党要求警察“万不得已”可以向难民开枪</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在难民危机愈演愈烈的背景下，德国选项党领导人又爆出惊人语录，指出德国警察在“万不得已”的情况下“可以向难民开枪”。就是这样的一个政党，在德国已经渐渐有能力成为议会中的第三大政党。 (30.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9F%8F%E6%9E%97%E9%82%A3%E5%9C%BA%E5%AD%90%E8%99%9A%E4%B9%8C%E6%9C%89%E7%9A%84%E8%BD%AE%E5%A5%B8%E6%A1%88/a-19012432" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">柏林：那场子虚乌有的“轮奸案”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>一位失踪并据传在此期间被强奸的俄罗斯女孩在俄裔德国人中引发轩然大波，以致政界都卷了进来。而事实是：该女孩只是因为在学校遇到问题，因此不敢回家。 (29.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>也是从那时开始，对总理默克尔的批评声音急剧增加。当难民们在匈牙利无处可归的时候，她以人道主义的理由开放了边境，这当时也得到了大多数德国人的赞同和支持。但她对除此以外的事情根本没有概念。压力排山倒海似地到来，默克尔只能重复她那几句陈词：保护好欧盟的边境，在欧盟范围内分摊难民，保护好申根，也就是开放的边境，与难民逃往的根本原因做斗争，和土耳其合作。用一句话总结来说就是：理智、道德的找到一个欧洲式的解决方案。但这其中的问题就是：到目前为止没有这种方案。同时德国以及默克尔的党派对她的支持就好比春雪一样慢慢消融。默克尔如今孤零零地站在政治舞台上，也是被孤零零地留在了那里。就算一个政府的女领导人可以成为历史伟人，也一样可以跌入万丈深渊。</p>
+<p>
+<b>没有人知道接下来该怎么办</b></p>
+<p>
+这就带来了两种令人不悦的政治上的副作用：欧洲空前未有的不团结，空前未有的抵制德国和默克尔。同时在德国，一个右翼，一个极右主义力量正不知不觉的成长为一股政治势力。虽然说如果难民危机解决后，这种现象可能又会消失。但欧盟的承受能力，以及它的内部团结已经被逼到了崩溃的边缘--结果还未知。所以有些人自问：欧盟到底是不是一个一拍脑瓜就想出来的主意？不管怎么说，如今的现状是民粹利己主义四起，许多国家都做好了自行其是的准备。</p>
+<p>
+这是默克尔人道姿态的高额代价。而且当人们发现快速让难民融入社会的想法其实是幻想时，这种代价还会更高。当平行社会开始产生，当与伊斯兰传统文化的冲击比人们想象的要更加激烈。这是另许多德国人担心害怕的事情。这让他们变得激动，让政治上的讨论更加激烈，更具攻击性。而且，这还会让他们感到不安，因为他们能用来理性思考，冷静分析，沉着应对的力量越来越少。就像之前所说：德国人经常是浪漫主义者。</p>
+<p>
+<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HmT5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">提供情报信息 就能在德避难？</a>
 </h2>
 <p>
@@ -936,38 +1008,6 @@ rechts
 华春莹在回答有关中方如何评论"人权观察"组织发表年度报告，批评中国的提问时说，"中国的人权状况到底怎么样，只有中国人民自己最有发言权。……中国是法治国家，违反法律的人将受到法律制裁。希望有关方面客观、公正、理性地看待当前中国社会各项事业发展。"</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hlk1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">民调：近4成德国人要求默克尔下台</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国《焦点》杂志周五（1月29日）报道称，调查机构Insa的民调数据显示，鉴于目前的难民危机，近40%受访的德国人要求总理默克尔下台；45.2%的人则反对这一看法，认为这位女总理的难民政策不应该致使她下台；另外近15%受访者则没有明确的表态。</p>
-<p>
-在受访的"德国选项党"（AfD）支持者中，要求默克尔下台的比例高达三分之二；在"左翼党"（Die Linke）支持者中的比例为45.4%；自民党（FDP）的比例为44%；社民党（SPD）为41.3%。比较其他党派，绿党拥护者们对这位女总理相对比较支持，只有30%多要求其下台；在默克尔所在的基民盟（CDU）与基社盟(CSU)，要求她下台的民众比例为26.6%。</p>
-<p>
-据报道，有超过2000名德国人在1月22-25日之间参与了该项调查。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19011433/19010661" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19010661_404,00.jpg" alt="Deutschland Bund Länder Spitzentreffen zur Flüchtlingskrise Gabriel und Merkel" title="1月28日德国政界高层举行了针对难民问题的峰会"></a>
-<p>1月28日德国政界高层举行了针对难民问题的峰会</p>
-</div> <p>
-<b>民众对难民危机的解决不乐观</b></p>
-<p>
-据德国二台（ZDF）周五（1月29日）"政治晴雨表"(Politbarometer)调查显示，绝大多数受访者（80%）不相信，能够很快找到限制难民涌入德国的欧洲层面解决方案。另外，大多数受访者（57% ）不相信，德国可以承受如此多的难民；相信德国可以承受的只有39%。</p>
-<p>
-此外，68%的受访者担心，德国的犯罪率将增加，31%的人没有该顾虑。与此同时，30%的受访者表示，他们害怕难民所带来的犯罪问题，70%的人则没有类似担心。35-59岁的妇女最容易有此恐惧，她们中的42%承认感到害怕。</p>
-<p>
-在政客受欢迎度排名上，排在第一的是德国外长施泰因迈尔（Frank-Walter Steinmeier），第二是德国财长朔伊布勒，总理默克尔排在第三。而在难民危机爆发前，默克尔曾在很长时间里高举受欢迎度榜首。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
