@@ -21,7 +21,25 @@
 </h2>
 <p>特里·沃根爵士主持每年BBC为儿童慈善募捐的“患难儿童”活动，因癌症周日去世，享年77岁。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_syria_opposition" target="bbc-mirror">叙利亚主要反对派抵达日内瓦提和谈条件</a>
+</h2>
+<p>叙利亚主要反对派组织的成员星期六抵达日内瓦，就在一天之前，反对派表示不再抵制和谈。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/01/160131_viewpoint_xi_jinping_core" target="bbc-mirror">观点：2016——中共“习核心”元年？</a>
+</h2>
+<p>旅美学者吴祚来：当习近平真正被“拥戴”为新核心之时，这是否意味着习的讲话可以通行全国，上行即可下效？</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_kpop_jpop_stars_dark_side" target="bbc-mirror">日本韩国偶像明星背后的产业黑暗面</a>
+</h2>
+<p>他们是“偶像”，他们的工作是“销售美梦”。但这些光鲜亮丽的背后，是由精明的经纪公司用“铁腕”管理的暴利行业。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_mh370_search_china" target="bbc-mirror">马航MH370：中国搜救船加入南印度洋搜寻</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_syria_talks" target="bbc-mirror">叙主要反对派表示将参加日内瓦和谈</a>
 </h2>
 <p>叙利亚主要的反对派组织说，它将参加已经在日内瓦召开的和平谈判会议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/01/160130_science_european_space" target="bbc-mirror">欧洲太空激光信息高速公路网将建成</a>
-</h2>
-<p>欧洲在地球轨道即将建成利用激光束传输太空数据信息的“高速公路网”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_sweden_more_boys" target="bbc-mirror">男难民涌入 导致瑞典人口比例失衡</a>
-</h2>
-<p>研究显示，大量特别是来自阿富汗的男难民涌入，已导致瑞典16-17岁人口严重失衡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160130_china_media_freedom" target="bbc-mirror">国际记者联会：中国媒体环境日益严峻</a>
-</h2>
-<p>国际记者联会周六（1月30日）公布2015年中国新闻自由年报，指中国政府在过去一年，以法律、行政法规、限制令及审查等新手段加强对媒体的控制。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
