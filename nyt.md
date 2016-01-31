@@ -128,7 +128,7 @@
 </h2>
 <p>中国已是世界第七大葡萄酒生产国，但大部分酒很难达到西方饮用标准。宁夏想成为中国的纳帕谷。当地酒厂已获得不少著名大奖，打造葡萄酒旅游中心的方案也在酝酿中。                Amanda Kho for The New York Times                中国宁夏银色高地酒庄周围高楼环绕。                                    Amanda Kho for The New York Times                    沈旸是法国酿酒商酩悦公司在宁夏产业的经理。这家起泡酒厂在两年前开张，顿时成了当地一景。          ...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160129/t29places/" target="nyt-mirror">杭州、贵州入选《纽约时报》52个年度目的地</a>
 </h2>
