@@ -17,6 +17,84 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HmS7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：内地无法律，香港无“两制”？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国人权活动人士唐荆陵以煽动颠覆国家政权罪被判刑五年，台湾《风传媒》发表了他的不上诉声明《不破楼兰终不还─我们将在艰难之地继续战斗》。唐荆陵说，"在法院堂皇的大楼裡，我们可以看到庄严华丽的陈设和装饰，看到衣冠俨然的政府雇员，唯独看不到法律，更看不到正义"；"我们之无罪，正如对我们的关押、侦查、起诉、审判之有罪一样清楚"。</p>
+<p>
+唐荆陵认为，在中国，法的统治之建设尚未开步，也缺乏如此传统，法律技术论的观点就很容易成为误导公众的工具。"持这种观点的人试图让人们相信，凭藉单纯法律技术性和职业性的努力，可以完全在中共当局所设定的框架内实现保卫人权的目标，而无视这个框架本身与人权价值普遍和深刻的对立。这就好像身陷网罗而不自知一般"。</p>
+<p>
+唐荆陵说，法庭是战斗的起点。"尽管看起来双方力量对比如此悬殊，我希望一切嚮往自由的人们，尤其是尚未踏足监狱这一自由战场的人们，不要在这一波攻击面前丧胆"，"我们也要在这艰难之地继续战斗，直至自由的佳音传遍！"</p>
+<p>
+<b>"一国两制"已经告终？</b></p>
+<p>
+政治学者陈永政在香港《端传媒》发表文章《一国两制，于斯终焉？》，认为中共坚决否则掠走，因为一旦承认，那基本上意味着"一国两制"作为一套宪制，已然终结。 而终结之后， 相信"港独"呼声在香港将会进一步成为一股道德号召力量。"'一国两制'已走到存亡的分岔口──又或者，其实我们已经过了这分岔口"。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19014167/18985851" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18985851_401,00.jpg" alt="China Hong Kong Gui Minhai Vermisste Buchhändler" title="陈永政：“李波事件对一国两制已造成深层而巨大的冲击。”"></a>
+<p>陈永政：“李波事件对"一国两制"已造成深层而巨大的冲击。”</p>
+</div> <p>
+陈永政说，李波事件已严重破坏香港的言论自由，直接威胁人身安全的做法可以很容易造成寒蝉效应，已令部分书商收起关于内地的政治书籍，以后出于恐惧的自我审查必然会更加严重。这种恐惧，正好反映出李波事件对"一国两制"已造成深层而巨大的冲击。若内地政府部门可以绕过"一国两制"、《基本法》及香港法律，直接掳走香港公民到内地，以施行内地法律， 那在政治现实上，内地法律已经等同在香港实施。"一国两制"作为一套宪制安排其实经已终结。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A2%99%E5%A4%96%E6%96%87%E6%91%98%E6%89%93%E5%8E%8B%E5%82%AC%E7%94%9F%E6%9B%B4%E5%A4%9A%E6%94%BF%E6%B2%BB%E4%BC%A0%E8%A8%80/a-19001300" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">墙外文摘：打压催生更多政治传言</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>香港铜锣湾书店事件之后，香港如何保护言论自由？两岸关系怎样化解危机，维持和平稳定？ (24.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A2%99%E5%A4%96%E6%96%87%E6%91%98%E5%8F%B0%E6%B9%BE%E6%80%BB%E7%BB%9F%E5%B9%B6%E4%B8%8D%E5%A5%BD%E5%BD%93/a-18985248" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">墙外文摘：台湾总统并不好当</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>评论普遍认为，蔡英文当选台湾总统之后，面临着前所未有的压力。 (17.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A2%99%E5%A4%96%E6%96%87%E6%91%98%E4%B8%A4%E5%B2%B8%E9%83%BD%E5%B0%86%E8%BF%8E%E6%9D%A5%E5%A4%A7%E5%8F%98%E5%8C%96/a-18969992" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">墙外文摘：两岸都将迎来大变化？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>有评论认为，台湾大选将造就两岸政治史上的历史剧变，而中国大陆的经济面临前所未有的风险。 (10.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A2%99%E5%A4%96%E6%96%87%E6%91%98%E4%B9%A6%E5%BA%97%E8%80%81%E6%9D%BF%E4%BD%95%E5%A4%84%E8%BF%8E%E6%96%B0%E5%B9%B4/a-18956169" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">墙外文摘：书店老板何处迎新年？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>香港铜锣湾书店五人失联失踪不同寻常，本土意识能否抗衡政治高压？“马习会”能否进入诺贝尔和平奖的殿堂？ (03.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>陈永政认为，在"两制"被毁后，香港人在道义上便再无责任接受"一国"了。"港人绝无责任继续视中国为合法政权；若我们仍然相信人生而自由，无任何人或政权与生俱来有权管辖其他人，在'社会契约'被撕毁后，香港人要推动独立，在道义上更无问题"。</p>
+<p>
+<b>中共"蓄意拙劣"以显示体制权力？</b></p>
+<p>
+香港《信报》特约评论员练乙铮发表文章《 掳人：并非侮辱港人智慧，而是党官"蓄意拙劣"》，认为 铜锣湾书店五人失踪╱被掳事件继续燃烧，大陆公安的处理手法十分生硬拙劣。他说，中共的表演能力其实非常高，"如果它要在铜锣湾书店事件及所有其他无数次包括刘晓波、李旺阳等打杀事件里把事情做得天衣无缝教世人看了口服心服，非无可能"。</p>
+<p>
+练乙铮说，在"法治"、"人权"等方面表演和表述上的蓄意拙劣，才是"后极权"国家的最佳选择：它就是要你不相信它说的一套是真的，就是要令你知道那不过是一场表演，而且要你知道，在薄薄的皮相下面，就是雷霆万钧、对任何个人或小团体而言都是毁灭性的党国暴力。不怕大众指摘无视法治，只因为政权高调无视法治，才更显其体制权力。</p>
+<p>
+<i>[</i><i>摘编自其它媒体，不代表德国之声观点</i><i>]</i></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HmNJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔希望战争结束后难民能够回国</a>
 </h2>
 <p>
@@ -905,95 +983,6 @@ rechts
 《新湘报》首席评论员当天发表文章《凉州警方抓记者：没有新闻监督的社会走向何方》表示："这段时间，一线记者因工作职务行为，而被警方冠以各种罪名'依法采取措施'，可谓屡见不鲜，轻则有'涉嫌嫖娼'的，重则有'涉嫌敲诈勒索'的，再重则有'涉嫌非法获取国家秘密'的。" 文章继续分析："表面上看，是以警方为代表的国家行政机关依法对记者的违法案例进行查处，如此以来倒也无可厚非；然而不惮的揣测，透过现象看本质，则是被誉为'第四权力'的新闻舆论监督权，被行政权为代表的公权力的挤压、蚕食。"</p>
 <p>
 <em> 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HlgO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾陷入经济萧条 出口面临压力</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）台湾官方负责统计经济数据的主计总处周五发布消息称，台湾经济2015年第四季度对上季折成年率(SAAR)的经济成长率为3.22%,与2014年同期相比衰退了0.28%，劣于市场预估的0.25%。2015年全年GDP较之前一年成长0.85%，为2009年以来最低，当年的经济衰退率为1.57%。</p>
-<p>
-台湾主计总处分析称，造成台湾经济下滑的主要原因是"民间消费成长低于预期"。此外，在外需方面，受全球经济增长动能微弱，电子产品库存持续去化，加以中国大陆供应链自主化排挤效应以及农工原料价格续跌等影响，台湾2015年第4季度按美元计价商品出口减少了13.94％(以新台币计价减8.49％)，主要货品出口均呈衰退。</p>
-<p>
-法新社报道称，受第四季度经济数据意外下滑的影响，台湾全年的经济增速也被拉低。另外台湾第三季度的经济增长率为-0.63%。连续两个季度经济负增长的事实符合技术上对经济萧条的定义。</p>
-<p>
-<b>中国经济疲软的影响</b></p>
-<p>
-此前不久，中国国家统计局于1月19日发布了2015年的中国经济统计数据。结果是，中国2015年国内生产总值（GDP）为 6.9%，低于政府的"保7"目标,也是1990年以来中国经济增长幅度最小的一年。</p>
-<p>
-中国是台湾最大的出口市场，出口货物规模占台湾总体出口量的约四分之一。去年，台湾对中国大陆的出口贸易额减少了大约10%。2014年的减速更是曾经达到12.3%的水平。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19011208/18984396" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18984396_401,00.jpg" alt="Taiwan Wahl Tsai Ing-wen" title="法新社称，蔡英文出任下一届台湾总统，可能会令两岸关系更加冷淡"></a>
-<p>法新社称，蔡英文出任下一届台湾总统，可能会令两岸关系更加冷淡</p>
-</div> <p>
-台湾政府一直尝试采取措施刺激经济发展，在过去的两个季度中连续两次降低基准利率，并推出了一系列政策刺激个人消费。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B8%A4%E5%B2%B8%E5%85%B3%E7%B3%BB%E7%9F%AD%E6%9C%9F%E5%86%85%E5%8F%98%E5%8C%96%E4%B8%8D%E5%A4%A7/a-18987783" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：两岸关系短期内变化不大 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>民进党总统候选人蔡英文在刚刚拉下帷幕的台湾大选中胜出，成为台湾第一位女性总统。她将带领台湾走向何方？这对两岸关系意味着什么？台湾中央研究院社会学研究所副研究员吴介民接受了德国之声采访。 (28.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E8%94%A1%E8%8B%B1%E6%96%87%E4%B8%8E%E5%8C%97%E4%BA%AC%E7%9A%84%E6%94%BF%E6%B2%BB%E6%A3%8B%E5%B1%80/a-19003319" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：蔡英文与北京的政治棋局</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德媒关注新当选的台湾总统蔡英文如何处理与北京之间的关系，并指出南中国海在其中的关键角色。此外，油价继续走低，作为石油进口大户的中国能省下多少钱？ (25.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A2%99%E5%A4%96%E6%96%87%E6%91%98%E5%8F%B0%E6%B9%BE%E6%80%BB%E7%BB%9F%E5%B9%B6%E4%B8%8D%E5%A5%BD%E5%BD%93/a-18985248" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">墙外文摘：台湾总统并不好当</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>评论普遍认为，蔡英文当选台湾总统之后，面临着前所未有的压力。 (17.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%94%A1%E8%8B%B1%E6%96%87%E5%8F%91%E8%A1%A8%E8%83%9C%E9%80%89%E6%BC%94%E8%AF%B4%E5%9B%A2%E7%BB%93-%E5%A3%AE%E5%A4%A7-%E4%B8%80%E8%87%B4%E5%AF%B9%E5%A4%96/a-18984297" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">蔡英文发表胜选演说：团结 壮大 一致对外</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾2016年总统大选结束，民进党总统候选人蔡英文在选举中胜出，将接替现任国民党总统马英九，成为台湾历史上首位女总统。胜选后，蔡英文就两岸关系，台湾改革和领土争端等议题发表了演说。 (16.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BA%A2%E8%89%B2%E9%92%B1%E6%BD%AE%E8%A2%AD%E5%8F%B0-%E5%8F%82%E8%82%A1%E5%8F%B0%E6%B9%BE%E7%A7%91%E6%8A%80%E4%BA%A7%E4%B8%9A/a-18914084" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">红色钱潮袭台 参股台湾科技产业</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国大陆紫光集团继入股台湾半导体大厂力成后，11日再连下两城，砸重金认购另两家大厂硅品、南茂各25%股份。不过，台湾经济部官员直言兹事体大，投审会也表示，全部通过的可能性很小。 (12.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>法新社报道称，台湾民众对经济萎靡不振感到不满，于本月选出主要反对党领导人蔡英文出任下一届台湾总统。而这也会令两岸关系更加冷淡。</p>
-<p>
-<b>德国外贸与投资署的担忧</b></p>
-<p>
-台湾经济面临困难的现状也引起了德国联邦外贸与投资署（GTAI）的注意。该署报道称，在台湾国内生产总值中占有大约60%比重的出口多年来首次下降，而这也会影响到台湾的进口总额。因为出口量的下降意味着企业对相关配套产品的需求量也将减少。目前，德国对台湾的出口情况尚处于稳定的状态。</p>
-<p>
-虽然2015年已经不易，但2016年台湾经济的前景仍不乐观。德国联邦外贸与投资署预计，台湾经济2016年也将面临出口上的困难。当地企业能够明显感受到全球经济仍将处于相对疲软的状态，而同时竞争压力却在不断增加。该署指出，台湾的贸易额如果想回到正增长的时代，就必须依赖于其重要出口市场的明显好转，包括中国、欧洲和东南亚市场。但目前，这些国家市场的复苏前景并不令人乐观。</p>
-<p>
-<span style="display: none;"> </span><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i><span style="display: none;"> </span></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
