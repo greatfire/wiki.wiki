@@ -21,7 +21,7 @@
 </h2>
 <p>每年一度的威尼斯狂欢节上，警方加强安全防范，要求参加者简短打开化妆面具，显露真容。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_tanzania_uk_pilot" target="bbc-mirror">坦桑尼亚大象偷猎者射杀英直升机飞行员</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>特里·沃根爵士主持每年BBC为儿童慈善募捐的“患难儿童”活动，因癌症周日去世，享年77岁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_syria_opposition" target="bbc-mirror">叙利亚主要反对派抵达日内瓦提和谈条件</a>
 </h2>
