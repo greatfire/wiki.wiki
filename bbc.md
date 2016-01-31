@@ -27,7 +27,7 @@
 </h2>
 <p>叙利亚主要反对派组织的成员星期六抵达日内瓦，就在一天之前，反对派表示不再抵制和谈。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/01/160131_viewpoint_xi_jinping_core" target="bbc-mirror">观点：2016——中共“习核心”元年？</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>美国《纽约时报》表态支持希拉里·克林顿代表民主党，卡西奇代表共和党，竞争2016年底美国总统选举大位。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_uci_motor_fraud" target="bbc-mirror">自行车世界大赛有赛车疑安装马达被扣押</a>
 </h2>
