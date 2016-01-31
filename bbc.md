@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160131_taiwan_us_military_death" target="bbc-mirror">美国坠机丧生台湾军官灵灰运返家乡</a>
+</h2>
+<p>台湾空军军官高鼎程的灵灰运返家乡苗栗，其坠机丧生一事让美国培训台湾军官的“凤凰计划”得到印证。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_us_election_nyt_endorsement" target="bbc-mirror">美国总统大选：《纽时》支持希拉里与卡西奇对决</a>
 </h2>
 <p>美国《纽约时报》表态支持希拉里·克林顿代表民主党，卡西奇代表共和党，竞争2016年底美国总统选举大位。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>在比利时进行的世界越野自行车锦标赛（Cyclo-cross World Championships）一辆参赛自行车怀疑安装了马达，该辆车已被没收调查。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_germany_refugee" target="bbc-mirror">德国民粹政客：警察“应向移民开枪”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_malaysia_fund_investigation" target="bbc-mirror">马来西亚国有公司“或丢失40亿美元”</a>
 </h2>
 <p>据马来西亚1MDB公司财政调查案检控官指，这个有马政府拥有的公司中可能已有40亿美元被盗。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_larry_summers_us_china_economy" target="bbc-mirror">前美财政部长萨默斯：中美经济非“零和游戏”</a>
-</h2>
-<p>美国前财政部长劳伦斯·萨默斯周五（1月29日）在华盛顿说，美中经济不是零和游戏，应该倡导共享繁荣（shared prosperity）经济政策。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
