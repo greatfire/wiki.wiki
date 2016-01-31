@@ -27,7 +27,7 @@
 </h2>
 <p>特里·沃根爵士主持每年BBC为儿童慈善募捐的“患难儿童”活动，因癌症周日去世，享年77岁。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_syria_opposition" target="bbc-mirror">叙利亚主要反对派抵达日内瓦提和谈条件</a>
 </h2>
