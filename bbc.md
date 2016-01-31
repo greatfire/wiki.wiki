@@ -51,7 +51,7 @@
 </h2>
 <p>数千人周六（1月30日）在巴黎街头游行，谴责政府计划延长法国的紧急状态，撤销被判有恐怖罪名的双重国籍者的法国公民权。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_sweden_migrants_attack" target="bbc-mirror">蒙面者团伙在斯德哥尔摩“袭击移民”</a>
 </h2>
