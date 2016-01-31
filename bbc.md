@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_mexico_drug_arrest" target="bbc-mirror">墨西哥警方抓获贩毒团伙多名成员</a>
+</h2>
+<p>在美国协助下，墨西哥警方抓获锡纳罗亚贩毒集团24名成员。该团伙头目、绰号“矮子”的古兹曼不久前在越狱六个月后落网。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160131_uk_golf_reignwood" target="bbc-mirror">在英中资公司增加高球俱乐部会费引抗议</a>
 </h2>
 <p>中国华彬集团在英国买下著名的温特沃斯高尔夫球俱乐部后决定大幅提高会费，被认为是想赶走俱乐部现有会员，从而建立一个超级富人俱乐部。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_germany_refugee" target="bbc-mirror">德国民粹政客：警察“应向移民开枪”</a>
 </h2>
 <p>德国一个右翼民粹政党党魁说，“如有必要”时警方应该向试图非法进入该国的移民开枪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_france_paris_march" target="bbc-mirror">数千人巴黎游行抗议政府计划延长紧急状态</a>
-</h2>
-<p>数千人周六（1月30日）在巴黎街头游行，谴责政府计划延长法国的紧急状态，撤销被判有恐怖罪名的双重国籍者的法国公民权。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
