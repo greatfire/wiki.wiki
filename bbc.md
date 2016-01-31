@@ -27,7 +27,7 @@
 </h2>
 <p>尽管历史上从来没有成功分离过这么小的婴儿，但这两名在年仅8天时接受分离手术的女婴目前状况良好，已经开始增加体重并吸食母乳。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160131_google_tax" target="bbc-mirror">谷歌补缴税款 英国政府“不光彩”</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>欧洲刑警组织说，过去两年，可能有超过1万名儿童在抵达欧洲后下落不明。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_syria_blast" target="bbc-mirror">和谈尚未举行 叙利亚什叶派圣地连环爆炸</a>
 </h2>
