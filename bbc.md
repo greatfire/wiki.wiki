@@ -21,7 +21,7 @@
 </h2>
 <p>一名英国飞行员在执行任务期间驾驶的直升机被大象偷猎者击中，伤重不治。坦桑尼亚警方逮捕三名嫌疑人。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160131_google_tax" target="bbc-mirror">谷歌补缴税款 英国政府“不光彩”</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>欧洲刑警组织说，过去两年，可能有超过1万名儿童在抵达欧洲后下落不明。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_syria_blast" target="bbc-mirror">和谈尚未举行 叙利亚什叶派圣地连环爆炸</a>
 </h2>
