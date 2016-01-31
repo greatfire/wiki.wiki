@@ -45,7 +45,7 @@
 </h2>
 <p>反移民的极右翼示威者与反种族主义示威者在英国东南部港口多弗发生冲突，双方互扔砖头石块。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_turkey_immigrants" target="bbc-mirror">数十船民试图西渡希腊溺亡爱琴海</a>
 </h2>
