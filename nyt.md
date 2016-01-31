@@ -32,7 +32,7 @@
 </h2>
 <p>筑地渔市是东京仍在营业的11个批发市场之一，建于1935年，是东京最古老的市场。占地23公顷的它将在一片面积更大的多层市场中获得新生，但老顾客恋恋不舍。                Ko Sasaki for The New York Times                东京的筑地渔市。                 内容自《日本时报》，印刷版发表于2月号的《国际纽约时报月刊》日本版。通常，柴山高志（Takashi Shibayama，音）的一天是从凌晨1点开始的。起床匆匆穿上衣服后，他会坐下吃妻子为他准备的简单早餐：一碗米饭、味噌汤和济州梅。哥哥新一（Shinichi，音译）会在凌...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160131/c31up-china/" target="nyt-mirror">美国如何才能在贸易上“打垮中国”？</a>
 </h2>
@@ -74,7 +74,7 @@
 </h2>
 <p>奥日光位于栃木县西部的日光市，是日光国立公园的一部分。奥日光中央是日本海拔最高的湖泊中禅寺湖。明治天皇形容它是“幸运之湖”，佐藤爱之助则认为它“秀美如画”。                DAISUKE KIKUCHI                前英国大使馆别墅，这里曾经是英国外交官萨道义的避暑别墅。                内容自《日本时报》，印刷版发表于2月号的《国际纽约时报月刊》日本版。“行者畅游的首要地点之一，就是中禅寺湖(Chuzenji)，” 佐藤爱之助(Ernest Mason Satow) 在《日光旅行指南》(A Guide Book To Nikko) 中写道。这本...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/real-estate/20160107/t07okura/" target="nyt-mirror">无人不爱的大仓酒店，如何说再见</a>
 </h2>
