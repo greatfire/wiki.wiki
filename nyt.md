@@ -38,7 +38,7 @@
 </h2>
 <p>新近研究显示与中国的贸易正给美国部分劳动力市场带来负面影响。如何扭转这种局面？有的经济学家认为应通过外交手段敦促中国停止操纵货币；有的则认为应改变美国经济自身。                Liang Xiao Peng/Imaginechina, via Getty Images                2015年12月，山东省即墨市一家服装厂的工人正在缝制衣服。                如果你是唐纳德·特朗普(Donald Trump)，你可能会用这样一句话总结各种学术研究的成果：中国正在打垮我们。戴维·奥特(David Autor)、戴维·多恩(David Dorn) 和戈...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20150429/cc29xiaoshu/" target="nyt-mirror">传知行案标志中国仇外思维抬头</a>
 </h2>
