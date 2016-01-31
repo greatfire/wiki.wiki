@@ -51,13 +51,13 @@
 </h2>
 <p>旅美学者吴祚来：当习近平真正被“拥戴”为新核心之时，这是否意味着习的讲话可以通行全国，上行即可下效？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_kpop_jpop_stars_dark_side" target="bbc-mirror">日本韩国偶像明星背后的产业黑暗面</a>
 </h2>
 <p>他们是“偶像”，他们的工作是“销售美梦”。但这些光鲜亮丽的背后，是由精明的经纪公司用“铁腕”管理的暴利行业。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_mh370_search_china" target="bbc-mirror">马航MH370：中国搜救船加入南印度洋搜寻</a>
 </h2>
