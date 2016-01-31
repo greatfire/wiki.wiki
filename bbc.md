@@ -39,7 +39,7 @@
 </h2>
 <p>德国一个右翼民粹政党党魁说，“如有必要”时警方应该向试图非法进入该国的移民开枪。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_france_paris_march" target="bbc-mirror">数千人巴黎游行抗议政府计划延长紧急状态</a>
 </h2>
