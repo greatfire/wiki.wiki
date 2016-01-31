@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_us_election_nyt_endorsement" target="bbc-mirror">美国总统大选：《纽时》支持希拉里与卡西奇对决</a>
+</h2>
+<p>美国《纽约时报》表态支持希拉里·克林顿代表民主党，卡西奇代表共和党，竞争2016年底美国总统选举大位。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_uci_motor_fraud" target="bbc-mirror">自行车世界大赛有赛车疑安装马达被扣押</a>
+</h2>
+<p>在比利时进行的世界越野自行车锦标赛（Cyclo-cross World Championships）一辆参赛自行车怀疑安装了马达，该辆车已被没收调查。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_germany_refugee" target="bbc-mirror">德国民粹政客：警察“应向移民开枪”</a>
 </h2>
 <p>德国一个右翼民粹政党党魁说，“如有必要”时警方应该向试图非法进入该国的移民开枪。</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>土耳其外长表示，他已经召见俄罗斯驻安卡拉大使，就俄罗斯战机侵犯土耳其领空一事表达“严重抗议和谴责”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160130_dover_clash" target="bbc-mirror">极右翼与反种族主义示威者多弗起冲突</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_larry_summers_us_china_economy" target="bbc-mirror">前美财政部长萨默斯：中美经济非“零和游戏”</a>
 </h2>
 <p>美国前财政部长劳伦斯·萨默斯周五（1月29日）在华盛顿说，美中经济不是零和游戏，应该倡导共享繁荣（shared prosperity）经济政策。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_zika_inspection_rio2016" target="bbc-mirror">兹卡病毒：里约奥运会场馆将每日进行检查</a>
-</h2>
-<p>为将兹卡病毒疫情的影响降至最低，在今天夏天的里约奥运会前夕以及举行期间，比赛场馆将每天进行检查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160129_israel_drone_hacking" target="bbc-mirror">美英黑客攻入以色列军用飞机获取情报</a>
-</h2>
-<p>报道说美国和英国在以色列无人机和其他飞机收集情报的时候黑客攻入这些飞机，据说这种黑客行动从90年代后期就已经开始。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
