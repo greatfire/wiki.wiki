@@ -102,7 +102,7 @@
 </h2>
 <p>正在认真学习一位省委书记对政法要员的训话http://t.cn/RbrW7W3<br><img src="http://ww4.sinaimg.cn/large/621d03b7gw1f0ip51753nj20k20d17al.jpg"></p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3937336822162402" target="freeweibo-mirror">给国军老兵的救济就像给犹太人的补偿一样，是对侵略罪行的追溯，…</a>
 </h2>
