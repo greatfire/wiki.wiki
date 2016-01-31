@@ -63,7 +63,7 @@
 </h2>
 <p>叙利亚主要反对派组织的成员星期六抵达日内瓦，就在一天之前，反对派表示不再抵制和谈。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/01/160131_viewpoint_xi_jinping_core" target="bbc-mirror">观点：2016——中共“习核心”元年？</a>
 </h2>
