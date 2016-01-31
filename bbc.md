@@ -33,7 +33,7 @@
 </h2>
 <p>德国一个右翼民粹政党党魁说，“如有必要”时警方应该向试图非法进入该国的移民开枪。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_france_paris_march" target="bbc-mirror">数千人巴黎游行抗议政府计划延长紧急状态</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>反移民的极右翼示威者与反种族主义示威者在英国东南部港口多弗发生冲突，双方互扔砖头石块。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_turkey_immigrants" target="bbc-mirror">数十船民试图西渡希腊溺亡爱琴海</a>
 </h2>
