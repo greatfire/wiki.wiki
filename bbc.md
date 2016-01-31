@@ -75,13 +75,13 @@
 </h2>
 <p>台湾台北市政府公布2016年台北灯节主灯“福禄猴”，猴年意象结合葫芦的创意造型，引发一波波“美学论战”延烧至今。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160131_taiwan_us_military_death" target="bbc-mirror">美国坠机丧生台湾军官灵灰运返家乡</a>
 </h2>
 <p>台湾空军军官高鼎程的灵灰运返家乡苗栗，其坠机丧生一事让美国培训台湾军官的“凤凰计划”得到印证。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_us_election_nyt_endorsement" target="bbc-mirror">美国总统大选：《纽时》支持希拉里与卡西奇对决</a>
 </h2>
