@@ -21,7 +21,7 @@
 </h2>
 <p>美国《纽约时报》表态支持希拉里·克林顿代表民主党，卡西奇代表共和党，竞争2016年底美国总统选举大位。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_uci_motor_fraud" target="bbc-mirror">自行车世界大赛有赛车疑安装马达被扣押</a>
 </h2>
