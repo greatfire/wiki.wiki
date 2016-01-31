@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160131_uk_golf_reignwood" target="bbc-mirror">在英中资公司增加高球俱乐部会费引抗议</a>
+</h2>
+<p>中国华彬集团在英国买下著名的温特沃斯高尔夫球俱乐部后决定大幅提高会费，被认为是想赶走俱乐部现有会员，从而建立一个超级富人俱乐部。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_venice_carnical_security" target="bbc-mirror">威尼斯狂欢节警方要参加者亮出“真容”</a>
 </h2>
 <p>每年一度的威尼斯狂欢节上，警方加强安全防范，要求参加者简短打开化妆面具，显露真容。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_france_paris_march" target="bbc-mirror">数千人巴黎游行抗议政府计划延长紧急状态</a>
 </h2>
 <p>数千人周六（1月30日）在巴黎街头游行，谴责政府计划延长法国的紧急状态，撤销被判有恐怖罪名的双重国籍者的法国公民权。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_sweden_migrants_attack" target="bbc-mirror">蒙面者团伙在斯德哥尔摩“袭击移民”</a>
-</h2>
-<p>有报道说，最多100名黑衣蒙面者团伙在瑞典首都斯德哥尔摩市中心袭击移民。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
