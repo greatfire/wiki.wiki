@@ -93,7 +93,7 @@
 <i>[</i><i>摘编自其它媒体，不代表德国之声观点</i><i>]</i></p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HmNJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔希望战争结束后难民能够回国</a>
 </h2>
