@@ -68,7 +68,7 @@
 </h2>
 <p>不管是哪一种奢华游，我们的撰稿人都准备出了十分诱人的旅游方案，涵盖佛罗伦萨、马德里、哥本哈根等人气目的地，特色美食、风景如画的一流街区一览无遗。                Laerke Posselt for The New York Times                托斯腾·维尔德高在Studio。                                    Andrea Wyner for The New York Times                    萨瓦托·菲拉格慕；玛丽·安托瓦内特商店，佛罗伦萨。                    不管是哪一种奢...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160104/c04xinjiang/" target="nyt-mirror">高压下新疆的怒与路</a>
 </h2>
