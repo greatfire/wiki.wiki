@@ -33,13 +33,13 @@
 </h2>
 <p>报道称，2015年中朝双边贸易总值为54.34亿美元，同比减少14.7%。有分析称，这种下降趋势与中朝关系变冷有关。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160131_terry_wogan" target="bbc-mirror">英国广播界常青树特里·沃根爵士去世</a>
 </h2>
 <p>特里·沃根爵士主持每年BBC为儿童慈善募捐的“患难儿童”活动，因癌症周日去世，享年77岁。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_syria_opposition" target="bbc-mirror">叙利亚主要反对派抵达日内瓦提和谈条件</a>
 </h2>
