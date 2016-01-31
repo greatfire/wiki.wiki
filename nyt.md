@@ -62,7 +62,7 @@
 </h2>
 <p>大仓酒店融合了日本传统元素和西方现代派风格，被很多人视为东京战后最伟大的建筑。拆除重建引发了许多外国人，尤其是设计师的抗议，人们担忧东京正在失去多层次性。                Jeremie Souteyrat for The New York Times                                                    Jeremie Souteyrat for The New York Times                    东京大仓酒店陈旧的主楼已拆除。新的主楼将于2019年启用。                          ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160130/tc30inytm-europe/" target="nyt-mirror">欧洲五城，负担得起的奢华</a>
 </h2>
@@ -134,7 +134,7 @@
 </h2>
 <p>被起诉的男子此前在中朝边境经营一家咖啡馆。新华社称其涉嫌接受加拿大间谍情报机关任务，在华从事情报搜集活动。近期已有多起境外公民在中国司法系统中的遭遇引发关注。                Simeon Garratt/Agence France-Presse — Getty Images                加拿大的基督徒夫妇朱莉亚与凯文·加勒特之前在中朝边境的丹东市开了一家咖啡馆。夫妇二人的左右分别站着儿子彼得和女儿汉娜。                北京——检察部门周五宣布，在中朝边境经营咖啡馆的一名加拿大男性将因涉嫌非法刺探、窃取国家秘密罪受审。此时距离他及妻子起初遭警方扣...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160129/c29chinadonkey/" target="nyt-mirror">毛驴数量锐减，威胁中国阿胶产业</a>
 </h2>
