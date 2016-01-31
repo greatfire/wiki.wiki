@@ -21,7 +21,7 @@
 </h2>
 <p>一名英国飞行员在执行任务期间驾驶的直升机被大象偷猎者击中，伤重不治。坦桑尼亚警方逮捕三名嫌疑人。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_switzerland_conjoined_twins" target="bbc-mirror">瑞士医生成功分离历史上最年幼连体婴儿</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>英国商务大臣贾伟德承认说，谷歌在英国补缴1.3亿英镑的税款对于英国政府来说，“是不光彩的时刻”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_migrants_children_missing" target="bbc-mirror">欧洲移民危机：至少1万个儿童失踪</a>
 </h2>
@@ -69,13 +69,13 @@
 </h2>
 <p>旅美学者吴祚来：当习近平真正被“拥戴”为新核心之时，这是否意味着习的讲话可以通行全国，上行即可下效？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_kpop_jpop_stars_dark_side" target="bbc-mirror">日本韩国偶像明星背后的产业黑暗面</a>
 </h2>
 <p>他们是“偶像”，他们的工作是“销售美梦”。但这些光鲜亮丽的背后，是由精明的经纪公司用“铁腕”管理的暴利行业。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_mh370_search_china" target="bbc-mirror">马航MH370：中国搜救船加入南印度洋搜寻</a>
 </h2>
