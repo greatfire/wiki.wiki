@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160201/t01malvina/" target="nyt-mirror">在芝加哥看“胡适”：雕塑展凝结的尴尬种族观</a>
+</h2>
+<p>师从罗丹的马尔维娜在30年代挑选世界各地模特制作了“种族类型”雕像。中国学者胡适成为黄种人代表入选。尽管已被证伪，展览表达的种族存在优劣的观念仍影响着后世。                David Kasnic for The New York Times                这些雕像是马尔维娜·霍夫曼几十年前为菲尔德博物馆创作的，1969年它们被丢进储藏室。如今再次被拿出来展览。（左起）苏格兰的阿瑟·基思爵士；一个身份不明的苏丹女人；芒贝图女人诺博索罗；来自中国东部的胡适。                                    The Field Museum  ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160201/c01chinahong/" target="nyt-mirror">电影《十年》预言香港黑色未来</a>
 </h2>
 <p>电影用5个反乌托邦短片描绘了香港在中共严厉管控下的未来：粤语边缘化、政府策划恐袭恐吓民众、抗议者自焚，呼应当下民众的恐惧和抗争。中共喉舌批其为“思想病毒”。                Andy Wong                电影《十年》想象了十年后中国对香港严加管控的情形。小红卫兵朝一家出售禁书的书店扔鸡蛋。                                    Andy Wong                    电影《十年》中，香港一些区域禁止不会讲国语的司机载客。                    香港——十年后香港会是什么样？香港导演伍嘉良(Ng ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/people/20160131/t31page/" target="nyt-mirror">拉里·佩奇：一位有“知识漫游癖”的谷歌领袖</a>
 </h2>
 <p>身价近400亿的谷歌领袖拉里·佩奇一直远离公众视野。但对于科学的热爱，促使他常参与各种学术和知识集会。他还成立了Alphabet公司，以实践他的创新科技梦。                Minh Uong/The New York Times                                                    Google                    谷歌正在开发的汽车模型。                                        Justin Sullivan/Getty Images                    ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160130/tc30inytm-fish/" target="nyt-mirror">向东京的传奇渔市说“撒哟啦啦”</a>
-</h2>
-<p>筑地渔市是东京仍在营业的11个批发市场之一，建于1935年，是东京最古老的市场。占地23公顷的它将在一片面积更大的多层市场中获得新生，但老顾客恋恋不舍。                Ko Sasaki for The New York Times                东京的筑地渔市。                 内容自《日本时报》，印刷版发表于2月号的《国际纽约时报月刊》日本版。通常，柴山高志（Takashi Shibayama，音）的一天是从凌晨1点开始的。起床匆匆穿上衣服后，他会坐下吃妻子为他准备的简单早餐：一碗米饭、味噌汤和济州梅。哥哥新一（Shinichi，音译）会在凌...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

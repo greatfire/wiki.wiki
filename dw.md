@@ -17,6 +17,26 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hmws?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日方：拦截两架接近其领空的中国军机</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）日本防卫省表示，中国军方的Y9电子侦察机和Y8早期预警机周日早上从东海飞经对马海峡，前往日本海。</p>
+<p>
+防卫省一名官员拒绝透露日本有多少战机参与了针对中国军机的拦截行动。至周日下午的数小时内，中国军机返回前再次飞经对马海峡。</p>
+<p>
+另据《朝日新闻》报道称，日本方面发现后，马上指令日本航空自卫队军机起飞进行警告和拦截，双方产生对峙，但均未出现过激行为。</p>
+<p>
+日本防卫省表示，他们认为，中国出动军机的目的，是为了收集日本海上自卫队"宙斯盾级"护卫舰的动向。部署在日本海的护卫舰是为拦截朝鲜可能发射的导弹。</p>
+<p>
+防卫省还表示，中国军机没有侵犯日本领空。2015年4月至12月期间，日本航空自卫队战斗机共紧急升空373次。另外，针对俄罗斯飞机的紧急升空次数为183次，仅次于中国。</p>
+<p>
+<em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hmvc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟全面使用国际银行帐号</a>
 </h2>
 <p>
@@ -42,7 +62,7 @@
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HmrC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">陆客赴台中转 重庆等三市展开试点</a>
 </h2>
@@ -815,42 +835,6 @@ rechts
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hm91?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">报告称香港新闻自由再恶化</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）与中国大陆新闻的严格限制相比，1997回归的香港一直对拥有相对自由的言论权利感到骄傲。<br><br>
-国际记者联盟（International Federation of Journalists）在30日发表的最新报告中表示： “2015年中共使用各种手段控制媒体，中国内地、香港和澳门的新闻自由进一步恶化。”<br><br>
-这份报告发表正值香港五名书商失踪之际。外界猜测他们可能都被羁押在内地，这让香港的居民对这个半自治区的自由受到侵害感到极其担心。</p>
-<p>
-<strong>粤公安厅回复李波事件</strong><br><br></p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19012983/18965559" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18965559_404,00.jpg" alt="Hongkong Demonstration Lee Bo Verschwinden " title="示威者抗议李波的“失踪”"></a>
-<p>示威者抗议李波的“失踪”</p>
-</div>
-<p>五名书商来自出版批判北京领导人书籍与野史的香港巨流传媒（Mighty Current）出版公司。五人失踪后，国际记者联盟表示：“香港人对此发出强烈的抗议，许多人对他们的个人安全和言论自由感到担忧。”<br><br>
-香港电台周五（1月29日）报道称，广东省公安厅表示，已经就铜锣湾书店负责人李波事件回覆香港警方。公安厅说，据了解李波日前已去信香港警务处，说明不是被绑架，而是自愿返回内地接受调查，他在内地是自由和安全的。具体情况有关传媒已详细报道，目前没有更多消息<br><br>
-英国政府依旧在等待北京回复其希望获得信息和接触李波的外交请求。<br><br><strong>“情况糟糕”</strong><br><br>
-香港将分别于今年和2017年举行立法会和特首的选举。最新的报告预计，中共将使用各种资源加强对香港的控制。<br><br></p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19012983/17453601" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17453601_404,00.jpg" alt="Journalisten Protest Hongkong" title="香港人对言论自由受到侵害感到担忧"></a>
-<p>香港人对言论自由受到侵害感到担忧</p>
-</div>
-<p>2014年晚些时候，在经历长达两个多月要求真普选的大规模示威活动后，香港社会氛围仍高度紧张。国际记者联盟在去年的报告中警告香港的媒体受到来自“幕后的干涉”。<br><br>
-民主派人士曾健超曾在示威活动中遭遇警察殴打，相关视频引起广泛关注，曾健超指出，香港的情况糟糕。周四（1月28日）他在一场听证会后向法新社表示：“也许可以说我们有很多自由，但是也有人正在背后恐吓你，我想所有香港人都能感觉到这一点。”“现在的情况不好，我们都感到害怕。”<br><br>
-国际记者联盟的最新报告里还指出，中国大陆的前景更加令人堪忧。中国当局使用各种手段限制和影响媒体报道，其中包括抓捕和恐吓记者、逼迫记者在电视上认罪。<br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
