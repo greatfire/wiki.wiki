@@ -45,7 +45,7 @@
 </h2>
 <p>缅甸新一届议会成立，肩负着选举议长、推举总统、组阁的重要使命，昂山素季领导的全国民主联盟正式走上缅甸政治舞台中心。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160201_press_review" target="bbc-mirror">英媒：中国富人子弟涌入威胁英国私校未来</a>
 </h2>

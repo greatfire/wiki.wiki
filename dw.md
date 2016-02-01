@@ -35,7 +35,7 @@
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hmvc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟全面使用国际银行帐号</a>
 </h2>
@@ -94,7 +94,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hmnl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">涉“挪用资金”？浙江牧师被调查引争议</a>
 </h2>
