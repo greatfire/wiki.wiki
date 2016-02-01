@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_who_zika_emergency" target="bbc-mirror">WHO宣布兹卡病毒列为全球紧急公共卫生事件</a>
+</h2>
+<p>世界卫生组织（WHO）召开紧急会议后宣布，将兹卡病毒列为全球紧急公共卫生事件。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160201_eu_uk_cameron" target="bbc-mirror">与欧盟”关键“谈判 英首相称获“进展”</a>
 </h2>
 <p>在英国同欧盟国家就英国对欧盟成员国资格举行会谈的“关键”一天，英国声称取得了“进展” ，但是还有“更多工作要做”。</p>
@@ -130,12 +136,6 @@
 <p>美国将在今年11月8日举行总统选举。这次选举将会左右未来四年美国政坛的格局。BBC中文网为大家介绍一下美国选举制度以及与美国宪制的关系。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_view_taiwan" target="bbc-mirror">观点：台湾民主深化中的两党及两岸关系</a>
-</h2>
-<p>台湾大选完成新的政党轮替；一个新时代开始。民主深化过程中的国、民两党的走向，两岸关系可能的演变，都事关重大，有待观察，值得探讨。</p>
-<p>
-	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
