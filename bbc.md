@@ -93,13 +93,13 @@
 </h2>
 <p>荷兰皇家壳牌公司周一（2月1日）表示，以6630万美元的价格将其在马来西亚炼油公司的股份出售给一家中国私有炼油企业。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160201_video_myanmar_parliament_drone" target="bbc-mirror">无人机航拍缅甸新议会楼群</a>
 </h2>
 <p>通过去年11月民主选举产生的缅甸新议会周一开幕，并将很快选出更多国家的重要职位。BBC记者带你鸟瞰缅甸壮观的议会楼群。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160201_embryo_dna_modify" target="bbc-mirror">英国科学家获准做人类胚胎基因改造研究</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>台湾民进党的明星人物萧美琴这次在花莲的立委选举中获胜，而她“翻盘逆转”的成功故事，也成为民进党经过两次大选失败后重掌执政权的一个写照。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_us_iowa" target="bbc-mirror">2016美国总统大选：候选人在艾奥瓦州拉票</a>
 </h2>
