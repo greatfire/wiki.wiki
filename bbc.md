@@ -27,7 +27,7 @@
 </h2>
 <p>日本丰田汽车宣布，因旗下工厂爆炸导致钢材零部件供应无法跟上，日本全国丰田工厂将罕有地停工一周。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_taiwan_new_cabinet" target="bbc-mirror">台湾新阁揆张善政率领“看守内阁”就职</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>中国内蒙古当局公布对呼格吉勒图冤案办案人员的处分，其父母对27人绝大多数只被警告记过感到失望。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_mexico_drug_arrest" target="bbc-mirror">墨西哥警方抓获贩毒团伙多名成员</a>
 </h2>
