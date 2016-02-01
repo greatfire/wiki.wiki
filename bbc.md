@@ -21,7 +21,7 @@
 </h2>
 <p>世界卫生组织（WHO）召开紧急会议后宣布，将兹卡病毒列为全球紧急公共卫生事件。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160201_eu_uk_cameron" target="bbc-mirror">与欧盟”关键“谈判 英首相称获“进展”</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>中国农历丙申猴年新春将至，英国100多家华侨华人社团在伦敦举办首届全英华侨华人新春团拜会。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160201_strongloydes_gene" target="bbc-mirror">英日台专家联手破解致命寄生虫基因密码</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>尽管对人类胚胎进行基因改造一直是一个存在严重争议的领域，但科学家认为了解一个人类胚胎成功发展成一个健康婴儿的基因要求非常重要。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_eu_china_economy" target="bbc-mirror">欧洲央行要员：中国经济放缓特别令人担忧</a>
 </h2>
