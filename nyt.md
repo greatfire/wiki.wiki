@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160201/c01chinapoppy/" target="nyt-mirror">中国再次查禁鸦片，这次是在中餐馆</a>
+</h2>
+<p>新华社报道，全国至少有36家餐馆被查出在食品中添加罂粟壳等违规成分。官员发现，罂粟壳往往用在重口味的菜肴里，比如在火锅店、烤鱼店或炸鸡店。                Mark Schiefelbein/Associated Press                胡大火锅餐饮连锁公司在北京的一家分店。中国至少有36家餐馆因在调味料中非法使用罂粟壳遭到调查，胡大就是其中之一。                北京——这不是什么秘密，嗜好中餐的人往往会觉得它令人上瘾。谈到四川花椒的麻味，或者云南的酸菜时，他们的向往之情常常溢于言表。中国至少有36家餐馆在使人上瘾这条路上更进一步，跨越了法律的界...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160201/c01beijing/" target="nyt-mirror">习近平中东行：谈生意，不谈政治</a>
 </h2>
 <p>中东地区局势由于伊朗沙特断交等问题愈发紧张，习近平选择此时出访三国，虽然希望提高中国的国际声望，但无意介入政治冲突，主旨仍是推进能源等贸易合作。                Agence France-Presse — Getty Images                1月19日，习近平主席与沙特国王沙特萨勒曼访问利雅得。                                    Ebrahim Noroozi/Associated Press                    四天后，习近平与伊朗总统哈桑·鲁哈尼在德黑兰会晤。                    北...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160129/t29places/" target="nyt-mirror">杭州、贵州入选《纽约时报》52个年度目的地</a>
 </h2>
 <p>每年一月，时报旅游编辑会选出年度目的地。今年中国的贵州和杭州入选。贵州获得的评语是“未被大众旅游开发的纯正中国山寨”，杭州则因为阿里巴巴和G20峰会受到关注。                Yao Yuan/500px                中国，贵州的梯田。                                    Rodolphe Escher for The New York Times                    法国波尔多，位于圣拉代贡德镇的让福酒庄。                                        Andrea Wyner...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/food-wine/20160129/tc29luxe-tokyo/" target="nyt-mirror">LUXE旅游指南：精选东京美食</a>
-</h2>
-<p>东京美食向来讲究食材和细节，在业内享有极高声誉，纵使价格不菲，但绝对物超所值，来这里品尝美食必将是终生难忘的经历。请留意，多数餐厅席位和营业时间均有限。                《LUXE》                                东京美食向来讲究食材和细节，在业内享有极高声誉，纵使价格不菲，但绝对物超所值，来这里品尝美食必将是终生难忘的经历。请留意，多数餐厅因席位和营业时间有限，请务必提前预订。Ukai-tei这间拥有150年历史的老餐厅以海洋风马赛克砖、漆木等材料装饰，洋溢着艺术装饰风的氛围，其令人眼花缭乱的现场铁板 烧最为受人追捧。纹理如大理石般完美、入口即化...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
