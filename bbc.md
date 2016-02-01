@@ -21,13 +21,13 @@
 </h2>
 <p>荷兰皇家壳牌公司周一（2月1日）表示，以6630万美元的价格将其在马来西亚炼油公司的股份出售给一家中国私有炼油企业。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160201_video_myanmar_parliament_drone" target="bbc-mirror">无人机航拍缅甸新议会楼群</a>
 </h2>
 <p>通过去年11月民主选举产生的缅甸新议会周一开幕，并将很快选出更多国家的重要职位。BBC记者带你鸟瞰缅甸壮观的议会楼群。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160201_embryo_dna_modify" target="bbc-mirror">英国科学家获准做人类胚胎基因改造研究</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>当关注失踪书商这一离奇连续剧和经常出人意料的大陆香港关系的下一步错综复杂的进展时，我们都有必要提及1997年的承诺和质疑。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160201_coc_lisiya" target="bbc-mirror">大家谈中国：李思涯事件凸显高校青年教师生存困境</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>第一批由台湾转机前往第三地的中国旅客抵达台湾桃园国际机场，两岸商谈多时的“陆客中转”政策启动。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_china_zhejiang_church_detention" target="bbc-mirror">浙江官方教会牧师顾约瑟“涉挪用资金被查”</a>
 </h2>
