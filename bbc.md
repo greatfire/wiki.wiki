@@ -21,13 +21,13 @@
 </h2>
 <p>一名携子前往叙利亚、加入“伊斯兰国”（IS）的英国穆斯林妇女周一（2月1日）被判刑6年。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160201_uk_muslim_woman_sentence" target="bbc-mirror">携子加入伊斯兰国 英国妇女获刑六年</a>
 </h2>
 <p>一名携子前往叙利亚、加入伊斯兰国（IS）的英国穆斯林妇女周一（2月1日）被判刑6年。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/02/160201_manchester_city_boss" target="bbc-mirror">曼城俱乐部签约新主教练瓜迪奥拉</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>中国富人子弟涌入威胁英国私校未来 《泰晤士报》周一刊登该报教育主编格雷戈·赫斯特的报道说，英国中产阶级因中国富人的到来而无法负担得起子女上私校。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_us_election_systems" target="bbc-mirror">关于美国大选 你要知道的几件事</a>
 </h2>
 <p>美国将在今年11月8日举行总统选举。这次选举将会左右未来四年美国政坛的格局。BBC中文网为大家介绍一下美国选举制度以及与美国宪制的关系。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_view_taiwan" target="bbc-mirror">观点：台湾民主深化中的两党及两岸关系</a>
 </h2>
