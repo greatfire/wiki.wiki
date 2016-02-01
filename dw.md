@@ -47,7 +47,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hmnl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">涉“挪用资金”？浙江牧师被调查引争议</a>
 </h2>
@@ -105,7 +105,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hmlo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国经济部设TTIP阅览室 议员批规定严苛</a>
 </h2>
