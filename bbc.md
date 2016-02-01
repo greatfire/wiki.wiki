@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_netherland_eagle_drone" target="bbc-mirror">面临空中威胁 荷兰训练老鹰捕捉无人机</a>
+</h2>
+<p>荷兰警察训练老鹰捕捉空中的非法无人机。无人机使用越来越频繁，而且还发生多起无人机险些同飞机相撞的事故。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_japan_nkorea_missile_alert" target="bbc-mirror">日本自卫队加强警戒 防备朝鲜发射导弹</a>
 </h2>
 <p>据日本媒体报道，为了防备朝鲜发射弹道导弹，日本政府部署了宙斯盾舰和地对空拦截导弹“爱国者-3”的“两段”迎击态势。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>中国农历丙申猴年新春将至，英国100多家华侨华人社团在伦敦举办首届全英华侨华人新春团拜会。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160201_strongloydes_gene" target="bbc-mirror">英日台专家联手破解致命寄生虫基因密码</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>尽管对人类胚胎进行基因改造一直是一个存在严重争议的领域，但科学家认为了解一个人类胚胎成功发展成一个健康婴儿的基因要求非常重要。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_eu_china_economy" target="bbc-mirror">欧洲央行要员：中国经济放缓特别令人担忧</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_china_army_reform" target="bbc-mirror">中国军改新举措：七大军区改为五大战区</a>
 </h2>
 <p>中国领导人习近平在军方军战区成立大会上发表讲话讲话，强调中国共产党对军队的绝对领导，要求各战区“不折不扣执行党中央和中央军委命令指示”。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160201_fooc_vietnam_politics" target="bbc-mirror">记者来鸿：越南—高层忙争权 百姓要生活</a>
-</h2>
-<p>越共大会外界相当瞩目—事关领导人、经济政策、对美对华关系等大问题。河内宣传画满天飞，但不少百姓感觉，党代会非常遥远。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
