@@ -33,7 +33,7 @@
 </h2>
 <p>台湾新内阁上任，由张善政担任行政院长，副院长由杜紫军出任。新选出的国会立法委员也宣誓就职。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_china_wrongful_execution" target="bbc-mirror">呼格吉勒图冤案：内蒙古处分27人　父母失望</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>在美国协助下，墨西哥警方抓获锡纳罗亚贩毒集团24名成员。该团伙头目、绰号“矮子”的古兹曼不久前在越狱六个月后落网。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160131_uk_golf_reignwood" target="bbc-mirror">在英中资公司增加高球俱乐部会费引抗议</a>
 </h2>
