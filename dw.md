@@ -17,6 +17,67 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HmhP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸召开新议会 开启政治历史新纪元</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）数以百计的新代表参加了周一缅甸召开的新一届联邦议会。议会将选出该国50年多来第一个民选政府。由70岁诺贝尔奖得主昂山素季领导的"全国民主联盟(NLD)"在去年11月该国举行的大选中赢得80%的议会席位，在上下两院中拥有绝对多数。该党胜选后承诺将改革宪法，减少军队的政治权力。</p>
+<p>
+尽管如此，改革仍面临阻力。"全国民主联盟"议员奈帝（Nyein Thit）对法新社表示，"我们将共同致力于缅甸的人权、民主与和平。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19015115/18973062" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18973062_401,00.jpg" alt="Myanmar Friedensgespräche Aung San Suu Kyi" title="昂山素季曾被软禁15年"></a>
+<p>昂山素季曾被软禁15年</p>
+</div> <p>
+周一举行的新一届议会上，下议院首先选出了下议院议长--"全国民主联盟"的温敏（Win Myint）。据称，温敏曾以民族代表身份在1990年大选、2012年补选和2015年的大选中胜出，赢得议会内一席位。之前，他曾参加过昂山素季和总统吴登盛的会谈。</p>
+<p>
+另外，根据宪法，议会中仍有约四分之一的席位留给军方。军职人员占据缅甸政府重要部门也是不争的事实。</p>
+<p>
+由于目前宪法的限制，昂山素季不能担任总统一职，不过她曾表示参与幕后决策。</p>
+<p>
+新议会的一个重要任务是选举总统，总统一职将由军方、上、下议院各提名一位候选人，再由全体议员投票选出。而现任总统吴登盛将于三月底下台，由新议会选举产生的新总统及其组建的新政府随后宣誓就职。</p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HmhO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾新国会上任 民进党人首任立法院长</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）台湾新一届立法院周一（2月1日）开议，展开四年任期。第九届立法委员上午至立法院报道并宣誓就职，随后举行新任立法院正副院长投票。据台湾媒体报道，民进党立委苏嘉全以压倒性票数当选立法院长。由于民进党在1月16日的总统、副总统及立法委员选举中取得胜利，夺下立法院过半席位，因此由民进党推举的不分区立委苏嘉全当选院长已在外界预料中，苏嘉全由此成为史上首位民进党籍立法院长。至今在任17年的立法院长王金平则于1月31日正式卸下职位。</p>
+<p>
+此次第九届立委的113席次中，民进党占68席，国民党35席，时代力量获得5席，亲民党3席，无党籍立委1席，无党团结联盟1席。</p>
+<p>
+<b>"看守内阁"就任</b></p>
+<p>
+与此同时，台湾总统马英九周一主持了新任行政院长宣誓典礼。前任立法立法院长毛治国在总统大选过后提出辞呈，并率领内阁总辞。马英九曾向民进党籍总统当选人抛出"多数党组阁"的提议，但蔡英文认为其中存在宪政争议，拒绝多数党组阁。马英九在慰留毛治国未果后，1月25日同意毛治国辞职，并任命行政院副院长张善政为新行政院长，杜紫军接任副院长。台湾中央社报道，张善政和杜紫军及所有阁员周一上午9时在总统府宣誓，行政院于9时40分举行各主管机关卸任、新任首长联合交接典礼。</p>
+<p>
+由于2月1日起台湾出现"旧政府、新国会"的现象，任期仅剩下不满四个月的马英九特别在周一的就职典礼上强调，"我们要做积极有为的政府，不做消息无为的看守政府"。中央社引述马英九称，目前的"老手内阁"将协助未来的"新手内阁"做到"顺利过渡，无缝接轨"。他也勉励新内阁作为有为有守的政府，同时乐见蔡英文要求民进党立委在监督时不可故意刁难行政官员的承诺能兑现。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19015114/19015120" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19015120_401,00.jpg" alt="Taiwan Democratic Progressive Party in Taipei" title="台湾立法院周一投票选出新院长"></a>
+<p>台湾立法院周一投票选出新院长</p>
+</div> 
+<p>
+据台湾宪法规定，行政院应对立法院负责。台湾《联合晚报》此前报道称，张善政原本无意接任行政院长一职，原因是担心会受到新一届立法院的"羞辱"，并且不愿被视为看守内阁。由于马英九表示内阁并无看守期，而蔡英文也承诺尊重阁员，因此决定接任阁揆。</p>
+<p>
+中央社引述张善政周一上任致词时表示，他此任可能是史上任期最短、压力最大的院长。他承诺在接下来不满四月的任期内与新政府有效、深度交接。张善政将这段任期比喻为赛跑的最后冲刺，"我们是八年执政里的最后一棒，一定要把最后一棒跑得漂亮"。他更呼吁内阁"坚持岗位、为所当为"。</p>
+<p>
+民进党主席蔡英文在总统大选中赢得56%选票成为下任总统，第三度实现政党轮替。蔡英文将于5月20日宣誓就职。</p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HmbC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲刑警组织：一万名逃难儿童失踪</a>
 </h2>
 <p>
@@ -657,7 +718,7 @@ rechts
 这也是中国首次使用大口径钻孔技术实施矿难救援。在救援通道掘进过程中，也一度出现了岩石塌落、矿井结构失稳等困难。官方称，本次救援工作总共有700余人参加，来自外国的救援专家也参与了救援。</p>
 </p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hm08?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林：那场子虚乌有的“轮奸案”</a>
 </h2>
@@ -860,102 +921,6 @@ rechts
 那么阿里巴巴成功的秘密在哪里呢？"增长的活力一方面来自智能手机购物的兴起：手机客户端销售总额达到187亿元，几乎是一年前同期的三倍。另一方面，阿里巴巴在大城市以外的许多农村地区推广业务，也令其收益颇丰"，作者分析道："对阿里巴巴来说，在农村扩展业务的战略是成功了：该集团计划将地区性特色食品的销售和物流递送结合起来。阿里巴巴CEO张勇表示，该公司希望未来能够一方面将城市的工业产品在农村销售，另一方面又帮助农民将其新鲜农副产品运送到人口聚居的城区中去。"</p>
 <p>
 <i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点]</i></p>
-</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HluN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国幼儿园园长反悔雇用叙利亚难民引争议</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）布莱克德镇（Bleckede）幼儿园园长曾在一份公开告示中表示："考虑到家长对幼儿园雇佣一名男性叙利亚难民的合理担忧，我们决定不会雇佣这个人。"汉诺威地方教会、下萨克森州基督教执事会和布莱克德镇的当地教会本周五明确表示不支持这一表态。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BD%93%E7%8B%82%E6%AC%A2%E8%8A%82%E9%81%87%E5%88%B0%E9%9A%BE%E6%B0%91%E6%BD%AE/a-19007107" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">当狂欢节遇到难民潮</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>莱茵地区即将迎来热闹的狂欢节，花车游行是这个节日的高潮部分。而花车上涉及到政治人物或是社会热点的巨幅漫画是一大看点。今年的花车上会不会出现备受关注的难民话题呢？ (27.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9F%8F%E6%9E%97%E9%80%9A%E8%BF%87%E6%B3%95%E6%A1%88-%E9%A9%B1%E9%80%90%E5%A4%96%E5%9B%BD%E7%8A%AF%E7%BD%AA%E5%88%86%E5%AD%90%E6%9B%B4%E5%AE%B9%E6%98%93/a-19007171" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">柏林通过法案 驱逐外国犯罪分子更容易</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>未来，德国驱逐外国犯罪分子将变得相对容易，联邦内阁已经通过了相关法案。此外，德国执政党将在周四举行峰会，可能对难民家庭团聚也做出限制。 (27.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E6%95%A6%E4%BF%83%E5%B8%8C%E8%85%8A%E5%8A%A0%E5%BC%BA%E8%BE%B9%E5%A2%83%E7%AE%A1%E6%8E%A7/a-19004927" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟敦促希腊加强边境管控</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧盟28个成员国的内政部长在阿姆斯特丹就解决难民危机问题进行了磋商，但是欧洲难民危机的全面解决仍遥遥无期。现在，欧盟内政部长们又开始在希腊的边检问题上产生新一轮争议。
-(26.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B0%91%E8%B0%83%E8%BF%914%E6%88%90%E5%BE%B7%E5%9B%BD%E4%BA%BA%E8%A6%81%E6%B1%82%E9%BB%98%E5%85%8B%E5%B0%94%E4%B8%8B%E5%8F%B0/a-19011433" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">民调：近4成德国人要求默克尔下台</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>一项民意调查显示，鉴于当前的难民危机，近40%受访的德国人要求总理默克尔下台。另一项调查显示，绝大多数德国民众对于危机的解决持悲观态度。 (29.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%89%A7%E6%94%BF%E5%85%9A%E5%B0%B1%E6%94%B6%E7%B4%A7%E9%9A%BE%E6%B0%91%E6%94%BF%E7%AD%96%E8%BE%BE%E6%88%90%E4%B8%80%E8%87%B4/a-19010605" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国执政党就收紧难民政策达成一致</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国执政联盟各党29日晚达成共识：暂停难民亲属的家庭团聚权利，为期两年。预计下周三内阁将会就这一计划作出决定。 (28.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>上述机构在一份共同的声明中表示："这一非常不恰当的表态有可能让人觉得：雇佣男性避难者总体而言会让人产生对人身安全的担忧。"声明指出，这不是教会的态度。"该幼儿园园长张贴这一告示的行为是自作主张，未加思考，也没有和他人商量。她没有看到自己的行为将产生怎样的后果。"</p>
-<p>
-<b>不予雇佣的真实原因</b></p>
-<p>
-据称，该幼儿园曾经考虑在一定时间内雇佣一名来自叙利亚的难民为辅助工作人员。但他的职能范围不包括照管幼儿园各班的孩子们。但有关声明表示，没有雇用他的唯一原因是需要他出示警方开具的无犯罪前科证明。而由于其难民身份，他目前无法获得此类证明。</p>
-<p>
-布莱克德地区新教教会的宗教事务负责人库尔德斯（Christian Cordes）向德国福音教新闻社（EPD）表示，以"一欧元时薪"的政策雇佣此人的主意原本出自该幼儿园园长本人。据当地教会和基督教执事会的消息，园长的反应主要是考虑到部分家长的强烈反对意见。"很明显，这位园长感觉应该采取行动平缓家长的情绪。"</p>
-<p>
-这个幼儿园一位家长在脸书上公开的照片引起了公众对此事的关注。照片上，人们可以看到幼儿园张贴的告示原文，但通过涂改隐去了那位叙利亚人的真实姓名。名为"Ralf Göttert"的脸书用户对此表示："简直难以置信。而且这些人是基督徒，注意到了吗？"</p>
-<p>
-同时，名为"Egon Wenkstern"的用户表示愿意让这位叙利亚人在他所在地区的幼儿园中工作。他说："我希望这不是真的。所有的幼儿园--包括我们的，都应该为找到一名称职的工作人员而高兴。我了解的幼儿园里，没有一家会把种族背景当作挑选工作人员的标准。非常欢迎xyz先生来我们这儿申请工作。"</p>
-<p>
-<i>用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HlsA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴符州难民收容所遭投掷手榴弹</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在巴登-符腾堡州的厄菲林根-施文宁根市，不明身份者向一个难民收容所投掷了一枚手榴弹。图特林根市警方宣称，该手榴弹中确实有炸药，但是没有爆炸。在周四夜间的袭击事件中无人受伤，也无财产损失。警方现正展开全面调查。联邦司法部长海科·马斯（Heiko Maas）对此表示震惊。</p>
-<p>
-目前的调查表明，周五凌晨一点刚过，肇事者越过篱笆，向一个难民临时安置点投掷了一枚手榴弹。负责安全的员工发现了炸弹，并通知了警方。联邦刑事调查局（LKA）的专家在清晨五点成功引爆炸弹。尚不清楚的是，该手榴弹是否存在一个引信。</p>
-<p>
-图特林根警方称，此事件的背景尚无可知。目前已展开全面调查。刑警部门已成立了一个名为“集装箱”的特别委员会，并呼吁市民提供线索。同时寻找留意到可疑车辆或人士的目击证人。</p>
-<p>
-近20名难民不得不暂时离开他们的住处，但在清晨已经可以回到自己的房间。在这个由前军营改造的难民营中，约170名申请庇护者分别住在几栋不同的建筑中。</p>
-<p>
-联邦司法部长马斯表示，该袭击事件所表现的“暴力程度”是“可怕的”。肇事者必须受到惩罚。“万幸的是，这次没有人受伤。”马斯强调。对难民、帮助难民的人，以及警察的袭击事件之数量“总体而言大幅上升”。</p>
-<p>
-司法部长呼吁，“程度更甚的煽动和暴力”应该激励所有追求民主的人，更坚定地支持一个开放、宽容的社会。“现在就有人向难民收容所扔炸弹，我们不能坐视不顾，直到有人因此死亡。”</p>
-<p>
-“用手榴弹进行袭击，表明仇恨已经进入一个新的、可怕的层面，这必须是一个明确的警告”，绿党主席西蒙娜·彼得（Simone Peter）说。在德国，针对难民机构的暴力行为的数量，在过去一年增长了六倍。“总理必须把和右翼恐怖主义的斗争当作头等大事”，彼得表示。“安全部门必须有强有力的工作组，以在出现第一起死亡事件前，阻止右翼势力的暴力行为。”</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息</em><em>！</em></p>
 </p>
 <p>
 	<small> ============== 3天前</small>
