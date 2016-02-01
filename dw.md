@@ -17,6 +17,52 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hn3C?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科贝尔：现在大家都认识我了</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周一（2月1日）早晨，安吉里克·科贝尔（Angelique Kerber）在赢得澳网公开赛冠军后重返德国。在法兰克福机场，数十名粉丝和记者欢迎她的归来。"在飞机上就有很多掌声，我也拍了很多合影。我慢慢觉得，大家现在都认识我了。这次比赛获胜带来很多改变。"</p>
+<p>
+这位28岁的大满贯赛事冠军仅在法兰克福短暂停留，之后继续飞往波兰。她和大部分家人生活在那里。周二晚，科贝尔将乘车前往德国莱比锡。周六日，德国队将在联合会杯的比赛中迎战瑞士。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19016466/19015300" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19015300_401,00.jpg" alt="Angelique Kerber Tennis Frankfurt Deutschland " title="科贝尔抵达法兰克福"></a>
+<p>科贝尔抵达法兰克福</p>
+</div> <p>
+科贝尔表示，继格拉夫之后，德国再次掀起网球热，她感到十分高兴。那么，墨尔本的成功之后，她今后的职业生涯将如何发展呢？</p>
+<p>
+联合会杯德国队队长芭芭拉·雷特纳（Barbara Rittner）向《图片报》表示，科贝尔很可能再次获得胜利。"只是不应期待她场场必赢。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19016466/19014431" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19014431_401,00.jpg" alt="Melbourne Angelique Kerber badet im Yarra Fluß" title="科贝尔游泳庆祝胜利"></a>
+<p>科贝尔游泳庆祝胜利</p>
+</div> <p>
+过去数年来，头号种子选手小威廉姆斯（Serena Williams）拿下21座大满贯冠军。其他选手难以望其项背。德国足球明星"小猪" 施魏因施泰格的女友伊万诺维奇（Ana Ivanovic）摘得2008年法网公开赛冠军后，再未赢得大满贯赛事冠军。中国选手李娜、捷克选手克维托娃（Petra Kvitova）、白俄罗斯选手阿扎伦卡（Viktoria Asarenka）曾获得两项大满贯赛事冠军。34岁的小威虽然年纪比科贝尔（28岁）、拉德万斯卡（26岁）、莎拉波娃（28岁）都大，却仍遥遥领先。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19016466/19013251" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19013251_401,00.jpg" alt="Australien Open 2016 Damen Finale Angelique Kerber gegen Serena Williams" title="科贝尔赢得澳网冠军后"></a>
+<p>科贝尔赢得澳网冠军后</p>
+</div> <p>
+科贝尔在法兰克福机场表示："我不知道如今迎接我的会是什么。不过我满怀期待。我实现了所有网球选手的梦想。现在再也不必向任何人证明什么。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a> </i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hn2x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国军改 解放军成立五大战区</a>
 </h2>
 <p>
@@ -44,7 +90,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hn10?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾国会首次政党轮替</a>
 </h2>
@@ -244,7 +290,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hmnl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">涉“挪用资金”？浙江牧师被调查引争议</a>
 </h2>
@@ -819,54 +865,6 @@ $('.share_whatsapp').show();
 根据国际各方在维也纳磋商制定的一份路线图，叙利亚将组建一个过渡政府，并且制订新宪法。在18个月之内，叙利亚将在联合国的监督之下举行自由选举。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HmIu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国的"德国购物车清单"</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"中国收购德国公司的胃口越来越大。2016年刚刚过了4个星期，中国投资者就创下了一个纪录。中国化工1月斥资9.25亿欧元收购了德国特种机械制造商克劳斯玛菲(Krauss Maffei)，这笔交易是迄今中国在德国的最大投资行为。与此同时，德国废弃物管理公司EEW也引发了中国企业的竞购兴趣。"德国《商报》（Handelsblatt）周五（1月29日）发表的一篇文章开篇写道。</p>
-<p>
-作者接着指出，乍看上去中国人在德国的投资任意随性， 仔细观察却可以总结出两大趋势："其一，中国买家对熟悉'工业4.0'的企业感兴趣，即工业生产数字化、网络化的公司。另外，绿色增长领域也是一个明确的重点。这方面包括循环利用、水处理和可再生能源。"<br></p>
-<p>
-标题为"中国五花八门的购物车"（Chinas bunter Einkaufszettel）的文章指出，中国在德国的首波投资中有一部分是失败的尝试，比如2002年中国家电巨头TCL收购德国电视生产商施耐德的案例。仅过了两年这家公司在德国就宣告破产。然而，随着时间的推移，现在的情况大有不同。作者写道："中国企业的脚步更为谨慎。中方对德国经理们放松管制。中国建筑机械生产商三一重工收购德国水泥泵生产商普茨迈斯特（Putzmeister)被视为一个成功典范。维柴动力对德国老牌叉车生产企业凯傲（Kion）的收购也同样顺利。"</p>
-<p>
-文章写道："中国商务部拥有囊括几乎全球所有具有重要战略意义国家的十分全面的研究报告。目前关于德国的报告就有长达139页，其中不仅列举了相关法律框架，也明细地记录了各个行业的具体情况以及优秀企业的名称。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19013596/16253666" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16253666_404,00.jpg" alt="Deutschland Wirtschaft Logo Betonpumpenhersteller Putzmeister " title="2010年中国机械制造商三一重工收购了德国混凝土巨头普茨迈斯特"></a>
-<p>2010年中国机械制造商三一重工收购了德国混凝土巨头普茨迈斯特</p>
-</div>
-<p>北京的经济转型纲略"中国制造2025"的灵感很大程度上来自于德国的"工业4.0"计划。作者Stephan Scheuer指出，购物清单上机械制造、汽车配件供应商等行业都是转型纲略中举足轻重的角色。北京的"中国制造2025"战略制定了一个路线图。这是投资者们奉行的准则。</p>
-<p>
-文章最后指出："克劳斯玛菲、普茨迈斯特和凯傲仅仅是个开始。将来中国公司在德国一定会有更大手笔的收购。与'工业4.0'相关的企业和拥有绿色科技的公司都要留心。"</p>
-<p>
-"7000万隐形人"</p>
-<p>
-德国《日报》（TAZ）周六（1月30日）发表的一篇文章关注到了中国的一则新闻：长沙同性恋起诉民政局获得法院受理。文章写道："这是中国法院首次接纳同性婚姻案件。长沙市人民法院将在6个月内作出裁决。……如果恰恰是这个专制国家成为亚洲首个认同LGBT人群（同性恋者、双性恋者及跨性别人群）婚姻为合法婚姻关系的话，这将成为一个轰动事件。"</p>
-<p>
-标题为"7000万隐形人"（Die unsichtbaren 70 Millionen）的文章指出，保守估计，全球人口约5%都是同性恋者，据此推算，中国的同性恋人数约为7000万人，这是一个不容忽视的群体。很可能，中国共产党希望用这种相对中立的态度面对
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%B7%A8%E6%80%A7%E5%88%AB%E4%BA%BA%E7%BE%A4%E4%BB%96-%E5%A5%B9%E4%BB%AC%E8%BF%87%E7%9A%84%E6%80%8E%E4%B9%88%E6%A0%B7/a-18837257">LGBT人群</a>
-，避免疏远一个群体。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19013596/18837360" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18837360_404,00.jpg" alt="Jin Xing Porträt" title="金星也许是中国跨性别群体中最为知名的一位（资料图片）"></a>
-<p>金星也许是中国跨性别群体中最为知名的一位（资料图片）</p>
-</div>
-<p>接着作者话锋一转，指出，尽管出现了令人鼓舞的信号，中国的同性恋距离能够公开自己身份的距离还遥远："家庭传统是一个主要原因：因为顾及父母的感受和声誉，甚至活跃在组织中的同性恋也很少公开出柜。"</p>
-<p>
-文章最后写道，就算湖南的法院最后作出了令人出乎意料的裁决，为同性婚姻开启大门，也并不表示中国的同性恋者今后的道路变得更为平坦："抱孙子的愿望在许多家长们的头脑里根深蒂固。一位怀疑自己儿子是同性恋的妈妈接受采访时表示，为了保险起见她物色了代孕妈妈，她说，儿子以后可以与男性在一起，她并不反对，但是他必须得有后代。"</p>
-<p>
-<i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i><i>]</i></p>
 
 </p>
 <p>
