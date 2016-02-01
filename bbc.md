@@ -21,7 +21,7 @@
 </h2>
 <p>世界卫生组织（WHO）召开紧急会议后宣布，将兹卡病毒列为全球紧急公共卫生事件。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160201_eu_uk_cameron" target="bbc-mirror">与欧盟”关键“谈判 英首相称获“进展”</a>
 </h2>
