@@ -39,7 +39,7 @@
 </h2>
 <p>一名英国飞行员在执行任务期间驾驶的直升机被大象偷猎者击中，伤重不治。坦桑尼亚警方逮捕三名嫌疑人。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_switzerland_conjoined_twins" target="bbc-mirror">瑞士医生成功分离历史上最年幼连体婴儿</a>
 </h2>
