@@ -17,6 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hmnl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">涉“挪用资金”？浙江牧师被调查引争议</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）浙江省基督教三自爱国运动委员会、浙江省基督教协会（合称两会）的官方网站发布日期为2016年1月29日的通告，称"近日，省基督教两会从相关部门得知，顾约瑟牧师因涉嫌挪用资金罪等经济问题正在协助相关部门调查"。</p>
+<p>
+通告称，"我们深感震惊和惋惜"，发生此事"属个人行为，与省基督教两会工作无关"，"我们认为在法律面前人人平等，全面依法治国的今天，以事实为依据，法律为准绳，教牧人员要引以为戒"。</p>
+<p>
+浙江省民族宗教事务委员会官方网站的信息显示，顾约瑟任浙江省基督教协会会长，于2012年4月当选。</p>
+<p>
+2015年7月，中国多家基督教新闻网站转发了一封"浙江省基督教协会致浙江省民族宗教事务委员会的公开信"的网络照片，信中称"自2014年2月杭州市余杭区黄湖基督教堂十字架被拆的一年半时间以来，以'三改一拆'名义拆除我省基督教界活动场所的十字架已超过1200多处"，"在对此现象深感痛心之际，省基督教协会会务扩大会议成员（会长、副会长、总干事、副总干事）经电话会议决定一致要求强烈呼吁省民宗委将此信上报省委、省政府，立即叫停有关部门强拆十字架的谬行"。信中还写道："我会承担的'桥梁'作用已无发挥和存在的意义。"</p>
+<p>
+据中新社2012年12月报道，顾约瑟任主任牧师的杭州市基督教崇一堂有"全球最大的华人教堂"。崇一堂的网站上介绍说，主堂能同时容纳五千余人聚会。</p>
+<p>
+浙江省基督教"两会"1月29日的通告中并未说明顾约瑟何时被拘留在何地。</p>
+<p>
+美国"对华援助协会"（China Aid）1月28日发布消息称，顾约瑟于1月27日"因反对强拆十字架失联"。1月28日，其家人和堂会长老收到他的拘押通知，顾约瑟被"指定居所监视居住"。该消息称，顾约瑟的太太周莲美师母也被失联，家里被强行搜查。"对华援助协会"1月20日转发一份"杭州市基督教三自爱国运动委员会、杭州市基督教协会"文件的照片，其中称两会决定即日起"顾约瑟牧师不再担任杭州基督教会崇一堂主任牧师"。</p>
+<p>
+2015年7月，一些维权机构还转发一份"浙江省天主教爱国会、教务委员会文件"的照片，题为"关于强烈要求立即停止拆除教堂十字架的报告"，其中称"强烈要求停止拆除天主教堂十字架的恶行"。</p>
+<p>
+中国基督教两会的官方网站称，全国现已开放了堂点近53000多座，信徒人数近2000万。网站未注明相关数据的统计日期。中国国家宗教事务局网站上称，中国现有基督徒约2305万人，教牧传道人员3.7万余人，教堂2.5万余座，简易活动场所(聚会点)3万余处；中国现有天主教徒约550多万人，教职人员约7000多人，教堂、会所约6000处。相关数字亦未注明统计日期。除官方教会外，家庭教会和地下教会人数不在注册统计之内。</p>
+<p>
+<em><font color="#3e3e3e" size="4">使用我们的App</font></em><i style='font-size: 17px; font-family: "MS Song", "MS Hei"; font-variant: normal; white-space: normal; word-spacing: 0px; text-transform: none; font-weight: normal; color: rgb(62,62,62); widows: 1; letter-spacing: normal; line-height: 25px; background-color: rgb(255,255,255); text-indent: 0px; -webkit-text-stroke-width: 0px'>，阅读文章更方便！给</i><i style='font-size: 17px; font-family: "MS Song", "MS Hei"; font-variant: normal; white-space: normal; word-spacing: 0px; text-transform: none; font-weight: normal; color: rgb(62,62,62); widows: 1; letter-spacing: normal; line-height: 25px; background-color: rgb(255,255,255); text-indent: 0px; -webkit-text-stroke-width: 0px'><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HmmB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">内蒙冤案追责 27人受处分</a>
 </h2>
 <p>
@@ -883,55 +910,6 @@ rechts
 柏林市警察局长汉科尔强调：“我们不会因为存在来自国外的政治压力，而改变我们的法治国家原则。我反对在今后的任何案件中施加影响的企图。我信任调查人员的工作。”尽管当局引发了大量批评与猜疑，但此事终归涉及到女孩的个人权利。“这是在一个言论自由的国家，就是如此。”</p>
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hly6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国今年经济增长目标是多少？</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)去年12月在北京召开的中央经济工作会议上，中国当局就为2016年设定了6.5%的增长区间下限。不过，这一通过内部人士传出的消息尚未得到官方的证实。而在3月初召开的全国人大会议上，中国官方将正式公布今年的增长目标以及下一个五年规划。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%AE%E5%A6%88%E5%A4%A7%E7%AC%94%E6%B3%A8%E8%B5%84-%E4%BF%9D%E9%9A%9C%E6%98%A5%E8%8A%82%E8%B5%84%E9%87%91%E5%B8%82%E5%9C%BA/a-19004227" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“央妈”大笔注资 保障春节资金市场</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国央行周二（1月26日）宣布，向市场注入资金4400亿元，以缓解春节假期前银行系统流动资金的紧缺。
-(26.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%8B%89%E5%8A%A0%E5%BE%B7%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%E5%87%8F%E9%80%9F%E5%B1%9E%E6%AD%A3%E5%B8%B8%E7%8E%B0%E8%B1%A1/a-19000802" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">拉加德：中国经济增长减速属正常现象</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>IMF总裁拉加德认为中国目前经济增长速度放缓是其改革过程中的“正常现象”，但她也指出这条改革的道路将会困难重重。 (23.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%A0%87%E5%87%86%E6%99%AE%E5%B0%94%E8%AD%A6%E7%A4%BA%E4%B8%AD%E5%9B%BD%E9%87%91%E8%9E%8D%E4%B8%9A%E9%A3%8E%E9%99%A9/a-18996872" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">标准普尔警示中国金融业风险</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国信用评级机构标准普尔（Standard & Poor's）警告称，中国的金融系统中存在着可观的风险，许多企业面临倒闭。而政府的改革措施更像“摸着石头过河”，会催生经济和政治上的风险 。 (21.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-知情人士透露，由于国内经济结构转型以及全球经济不确定性的双重影响，去年12月的中央经济工作会议的与会者最后非常艰难地达成了共识。一名供职于中国政府的经济学家对路透社表示，中国政府不会为本年度的增速过度紧张，当局将更加侧重于经济结构调整；他估计2016年的经济增速最终会在6.5%~6.6%之间。</p>
-<p>
-一月中旬，中国国家统计局公布了2015年度经济增速的初步数据，仅为6.9%，为25年来的最低值。中国官方为去年制订的增长目标即为"7%左右"。而中国央行在2014年11月之后出台的一系列降息、降准措施，并没有能够遏制住中国经济降温的趋势。分析人士预计，北京今后将更多地运用财政手段来促进增长，其中包括减低税赋、将财政赤字提升到GDP的3%左右。</p>
-<p>
-去年以来，中国领导层一直在强调"经济新常态"，即增速放缓的同时，推动向可持续、内需拉动型经济的转型。</p>
 </p>
 <p>
 	<small> ============== 3天前</small>
