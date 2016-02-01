@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160201_uk_muslim_woman_sentence" target="bbc-mirror">携子加入“伊斯兰国” 英国妇女获刑六年</a>
+</h2>
+<p>一名携子前往叙利亚、加入“伊斯兰国”（IS）的英国穆斯林妇女周一（2月1日）被判刑6年。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160201_uk_muslim_woman_sentence" target="bbc-mirror">携子加入伊斯兰国 英国妇女获刑六年</a>
 </h2>
 <p>一名携子前往叙利亚、加入伊斯兰国（IS）的英国穆斯林妇女周一（2月1日）被判刑6年。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/02/160201_manchester_city_boss" target="bbc-mirror">曼城俱乐部签约新主教练瓜迪奥拉</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>台湾立法院改选后举办院长宝座投票，新任多数党民进党推选的苏嘉全以74票当选新一届立法院长。</p>
 <p>
 	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_taiwan_china_tourist_transfer" target="bbc-mirror">“陆客中转”启动　中国大陆首批转机客抵台</a>
-</h2>
-<p>第一批由台湾转机前往第三地的中国旅客抵达台湾桃园国际机场，两岸商谈多时的“陆客中转”政策启动。</p>
-<p>
-	<small> ============== 8小时前</small>
 </p>
 <table>
     <tr>
