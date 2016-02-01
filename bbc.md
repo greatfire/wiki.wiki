@@ -33,7 +33,7 @@
 </h2>
 <p>在美国协助下，墨西哥警方抓获锡纳罗亚贩毒集团24名成员。该团伙头目、绰号“矮子”的古兹曼不久前在越狱六个月后落网。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160131_uk_golf_reignwood" target="bbc-mirror">在英中资公司增加高球俱乐部会费引抗议</a>
 </h2>
