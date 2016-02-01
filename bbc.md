@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_us_iowa" target="bbc-mirror">2016美国总统大选：候选人在艾奥瓦州拉票</a>
+</h2>
+<p>有意参选美国总统者们在艾奥瓦州候选人提名投票周一（2月1日）举行之前做最后的努力。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160201_eu_britain" target="bbc-mirror">去还是留？英国欧盟谈判进入“关键”阶段</a>
+</h2>
+<p>英国欧盟去留问题谈判，周一继续进行。英国的四大诉求究竟能否取得进展？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_china_army_reform" target="bbc-mirror">中国军改新举措：七大军区改为五大战区</a>
 </h2>
 <p>中国领导人习近平在军方军战区成立大会上发表讲话讲话，强调中国共产党对军队的绝对领导，要求各战区“不折不扣执行党中央和中央军委命令指示”。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_venice_carnical_security" target="bbc-mirror">威尼斯狂欢节警方要参加者亮出“真容”</a>
 </h2>
 <p>每年一度的威尼斯狂欢节上，警方加强安全防范，要求参加者简短打开化妆面具，显露真容。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_tanzania_uk_pilot" target="bbc-mirror">坦桑尼亚大象偷猎者射杀英直升机飞行员</a>
-</h2>
-<p>一名英国飞行员在执行任务期间驾驶的直升机被大象偷猎者击中，伤重不治。坦桑尼亚警方逮捕三名嫌疑人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_switzerland_conjoined_twins" target="bbc-mirror">瑞士医生成功分离历史上最年幼连体婴儿</a>
-</h2>
-<p>尽管历史上从来没有成功分离过这么小的婴儿，但这两名在年仅8天时接受分离手术的女婴目前状况良好，已经开始增加体重并吸食母乳。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
