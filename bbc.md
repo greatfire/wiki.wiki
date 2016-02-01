@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_china_army_reform" target="bbc-mirror">中国军改新举措：七大军区改为五大战区</a>
+</h2>
+<p>中国领导人习近平在军方军战区成立大会上发表讲话讲话，强调中国共产党对军队的绝对领导，要求各战区“不折不扣执行党中央和中央军委命令指示”。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_burma_parliament" target="bbc-mirror">缅甸民选新议会开幕 民盟走向新舞台</a>
 </h2>
 <p>缅甸新一届议会成立，肩负着选举议长、推举总统、组阁的重要使命，昂山素季领导的全国民主联盟正式走上缅甸政治舞台中心。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160131_google_tax" target="bbc-mirror">谷歌补缴税款 英国政府“不光彩”</a>
 </h2>
 <p>英国商务大臣贾伟德承认说，谷歌在英国补缴1.3亿英镑的税款对于英国政府来说，“是不光彩的时刻”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_migrants_children_missing" target="bbc-mirror">欧洲移民危机：至少1万个儿童失踪</a>
-</h2>
-<p>欧洲刑警组织说，过去两年，可能有超过1万名儿童在抵达欧洲后下落不明。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
