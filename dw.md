@@ -173,7 +173,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hmy0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">揭开美国总统选举党内初选的神秘面纱</a>
 </h2>
@@ -627,7 +627,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HmS7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：内地无法律，香港无“两制”？</a>
 </h2>
