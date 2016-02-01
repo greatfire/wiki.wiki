@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160201/c01chinahong/" target="nyt-mirror">电影《十年》预言香港黑色未来</a>
+</h2>
+<p>电影用5个反乌托邦短片描绘了香港在中共严厉管控下的未来：粤语边缘化、政府策划恐袭恐吓民众、抗议者自焚，呼应当下民众的恐惧和抗争。中共喉舌批其为“思想病毒”。                Andy Wong                电影《十年》想象了十年后中国对香港严加管控的情形。小红卫兵朝一家出售禁书的书店扔鸡蛋。                                    Andy Wong                    电影《十年》中，香港一些区域禁止不会讲国语的司机载客。                    香港——十年后香港会是什么样？香港导演伍嘉良(Ng ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160201/c01elephants/" target="nyt-mirror">伐木业衰退，缅甸大象陷入失业危机</a>
 </h2>
 <p>伐木大象在缅甸享有独特地位，但随着缅甸森林萎缩和伐木业衰退，约2500头大象已经失业，健康状况堪忧。政府正探索将大象放归山林的可能性，有的大象则被卖到泰国。                Adam Dean for The New York Times                                                    Adam Dean for The New York Times                    本月的一天晚上，在瓦卡鲁普丛林附近，一位象夫正在为38岁的失业大象Hsar Hlay洗澡。                    缅甸瓦卡鲁...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160130/tc30inytm-fish/" target="nyt-mirror">向东京的传奇渔市说“撒哟啦啦”</a>
 </h2>
 <p>筑地渔市是东京仍在营业的11个批发市场之一，建于1935年，是东京最古老的市场。占地23公顷的它将在一片面积更大的多层市场中获得新生，但老顾客恋恋不舍。                Ko Sasaki for The New York Times                东京的筑地渔市。                 内容自《日本时报》，印刷版发表于2月号的《国际纽约时报月刊》日本版。通常，柴山高志（Takashi Shibayama，音）的一天是从凌晨1点开始的。起床匆匆穿上衣服后，他会坐下吃妻子为他准备的简单早餐：一碗米饭、味噌汤和济州梅。哥哥新一（Shinichi，音译）会在凌...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160131/t31holocaust/" target="nyt-mirror">来自纳粹大屠杀期间的艺术</a>
-</h2>
-<p>该展览将展出50位大屠杀期间的艺术家们秘密创作的100件作品。人们一听说这种艺术，往往会联想到铁丝网、黄星、烟囱，这次展览将打破人们的此种刻板印象。                Collection of the Yad Vashem Art Museum, Jerusalem, Gift of Nelly Toll                1943年奈莉·托尔创作的《田野中的女孩》这是1月25日在柏林的德国历史博物馆开幕的“纳粹大屠杀中的艺术”展览中的展品。                                    Jessica Kourkounis for The N...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
