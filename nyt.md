@@ -32,7 +32,7 @@
 </h2>
 <p>朝鲜在发展核武器的道路上稳步前进，现有的国际制裁并未见效。美国呼吁中国对朝采取更强硬措施，并警告否则将考虑在韩国加强防空部署。                                                美国呼吁中国采取更有效措施遏制朝鲜的核野心。相关文章:美国考虑加强对朝鲜制裁韩国要求北京积极约束朝鲜纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160201/c01heng/" target="nyt-mirror">谁来管教朝鲜？</a>
 </h2>
@@ -57,6 +57,12 @@
 <p>中东地区局势由于伊朗沙特断交等问题愈发紧张，习近平选择此时出访三国，虽然希望提高中国的国际声望，但无意介入政治冲突，主旨仍是推进能源等贸易合作。                Agence France-Presse — Getty Images                1月19日，习近平主席与沙特国王沙特萨勒曼访问利雅得。                                    Ebrahim Noroozi/Associated Press                    四天后，习近平与伊朗总统哈桑·鲁哈尼在德黑兰会晤。                    北...</p>
 <p>
 	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160201/cc01johnson/" target="nyt-mirror">为什么高海拔地区居民不易患肺癌（英文）</a>
+</h2>
+<p>这是个困扰了科学家很久的问题。最近有学者提出，这可能与吸氧量有关。氧气产生代谢废物自由基，这种物质会破坏DNA，引发癌变。（中文网欢迎读者试译本文。）                    Jon Krause                                        摘要：这是个困扰了科学家很久的问题。最近有学者提出，这可能与吸氧量有关。氧气产生代谢废物自由基，这种物质可能会导致DNA突变，引发癌症。Epidemiologists have long been puzzled by a strange pattern in their data: People livin...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20120621/c21moon/" target="nyt-mirror">看似不幸的生活</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20150119/c19murong/" target="nyt-mirror">习近平的选择性反腐</a>
 </h2>
 <p>习近平的反腐行动更像是斯大林式的党内清洗，落马官员中鲜有习本人的亲信。当他清除对手稳固权力后，反腐就将落幕，一切故态复萌。                Jorge Silva/Reuters                中国国家主席习近平。                                                                            香港——我认识的一位官员最近被“双规”了，他去年被拘留了几个月，现在正等待审判。他是云南省的一位中层官员，主要负责城市规划和建设。我不知道他为什么被双规，但听朋友们议论，他有能力，也有成绩，经济上或许不那...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160131/c31china/" target="nyt-mirror">山东矿难36天后4名矿工获救，仍有13人失踪</a>
-</h2>
-<p>救援采用了2010年成功营救智利33名矿工的创新技术。失踪者生还希望渺茫。中国每年因矿山事故死亡的人数巨大，引发公众愤怒加剧。此次矿难发生后，矿主跳井自杀。                China Daily/Reuters                中国山东，在与工友一同被困36天后，一名矿工获救升井。此次事故中仍有13人生死未卜。                北京——四名矿工在地下720英尺（约合220米）深处被困36天后，成功获救。在矿难频发的中国，山东省的这场救援行动受到了新闻媒体的密切关注。数以百计的救援人员给被困矿工打通了一条孔道，并让他们保持振作。周五晚上，当被吊起到地面...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
