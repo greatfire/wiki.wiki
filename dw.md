@@ -73,7 +73,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hmy0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">揭开美国总统选举党内初选的神秘面纱</a>
 </h2>
@@ -136,7 +136,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hmws?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日方：拦截两架接近其领空的中国军机</a>
 </h2>
