@@ -17,6 +17,69 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hmy0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">揭开美国总统选举党内初选的神秘面纱</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）即使是在美国，也没有人能够真正弄明白，党团会议预选（Caucus）究竟是怎么回事儿，它与初选（Primary）又有什么区别，而共和党和民主党在推选总统候选人的程序上又存在什么差异。但是，每个美国人都知道的是，爱荷华和新罕布什尔两个州的党内初选是关系到未来两党分别由谁作为代表去角逐总统宝座的关键事件。</p>
+<p>
+对于并非在美国政治体制下长大的人来说，很难理解为什么小小的爱荷华州会对全球政治带来这么大的影响。这个以农业为主的联邦州，人口只占到全美人口的1%，猪的数量是人口的四倍，美国五分之一的玉米都是在这里种植。2月1日，争夺总统候选人提名权的战斗就在那里正式打响。</p>
+<p>
+<b>小小初选，大大意义</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19016144/19007696" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19007696_404,00.jpg" alt="US Wahlen Symbolbild Flaggen" title="小小的艾奥瓦州，只有在每四年一次初选的时候才会引来如此大的关注"></a>
+<p>小小的艾奥瓦州，只有在每四年一次初选的时候才会引来如此大的关注</p>
+</div>
+<p>为什么这头一场的初选会具有如此重要的意义，几乎是一个哲学命题。究竟它是因为可以为整个初选的发展趋势定调，所以才如此受重视；还是因为它的结果太受重视，所以才会给未来几个月的发展趋势定调？</p>
+<p>
+这其中哪个是因哪个是果，恐怕也只有哲学家才能搞明白吧。但是对于参选人来说，有一点是很清楚的：谁要是在2016的大选年中一开始就不能赢得民意的话，那么之后也就很难再迎头赶上了。而谁要是在爱荷华州和新罕布什尔州一个提名都没有赢到的话，那么他在党内竞争候选人提名的道路也就基本上可以宣告终结了。这是为什么呢？</p>
+<p>
+<b>赢得选民</b></p>
+<p>
+在这两个州的初选中，各位候选人必须要展示出争取选民的能力。因为仅仅有能力筹集数以百万计的巨额竞选资金，或者是争取重量级人物的支持，这些还都不够，最根本的是赢得选民的心，而且光有民调支持率还不行，必须是实实在在的选民。候选人必须要证明，自己能够兑现人们对他所寄托的期望--也就是说，徒有虚表的不要，得是货真价实的才行。</p>
+<p>
+<b>特朗普的作秀并非人人买账</b></p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19016144/18990448" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18990448_404,00.jpg" alt="Sarah Palin Donald Trump " title="特朗普和佩林：“黄金搭档”？"></a>
+<p>特朗普和佩林：“黄金搭档”？</p>
+</div>
+<p>当然，人们对于每个竞选人的期望又因人而异。让我们先从特朗普（Donald Trump）开始：半年来，媒体对共和党候选人的认知都集中在他的身上。不管对他的评价如何，也不管他的有些表态是否令人反感：他就是媒体头条的制造者。如果单纯相信民调数据的话，那么特朗普看起来似乎真的是广受欢迎，因为他懂得如何将自己塑造成一个独立的局外人，一个无法用金钱收买的人，一个值得信任的人。最重要的是，这是一个深谙博弈之道的人。</p>
+<p>
+然而，不幸的是，在爱荷华，这一优势恰恰会成为他的硬伤。因为这是一个非常小的联邦州，白人占据主导地位，而且宗教意识很强。这里的选民大多是农场主，他们笃信上帝，对于那些自以为是、不正经的玩笑并不感冒。特朗普的媒体秀很可能不对他们的胃口。即使这位大富豪近来像变魔术一样地招来了萨拉·佩林（Sarah Palin）为其助阵，以争取虔诚的工人阶层，但是恐怕也很难奏效。</p>
+<p>
+如果这位已经志在必得的竞选人在爱荷华州真的失败了，那该怎么办？他会放弃吗？可能会。而且即使是他在党内的竞争对手也一定会抓住这个机会。共和党内的大佬反正是恨透了他，甚至前纽约市长、亿万富翁布隆伯格（Michael Bloomberg）已经公开表示，如果特朗普赢得了共和党的最终提名，而民主党又选择桑德斯（Bernie Sanders）作为总统候选人的话，那么他就会考虑作为无党籍人士参加对总统宝座的角逐。</p>
+<p>
+<b>民主党这边怎么样？</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19016144/18986049" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18986049_404,00.jpg" alt="USA Wahlkampf Demokraten Präsidentschaftskandidaten TV-Debatte" title="克林顿和桑德斯：究竟鹿死谁手？"></a>
+<p>克林顿和桑德斯：究竟鹿死谁手？</p>
+</div>
+<p>而在另一个阵营，桑德斯则是扮演着挑战者的角色。就在几周以前，这位名不见经传的、自我提名的社会主义人士看起来还丝毫不能对目前以希拉里作为领袖的克林顿家族构成任何威胁，但是如果现在再看民调结果的话，这似乎已经成为现实。</p>
+<p>
+如果桑德斯在爱荷华州赢了，那么这对克林顿又意味着什么呢？因为这正是2008年奥巴马走过的轨迹。奥巴马当年的竞选顾问事后回忆起来也表示，在爱荷华州的胜利是后来获得民主党内最终提名的重要基础。因为谁只要赢下了爱荷华，就等于也赢得了所有的关注和媒体的正面报道。而失败者得到的只有冷嘲热讽，以及一个巨大的问号：他/她究竟能不能在最后的大选中成功？--毕竟最终投票的是选民，而不是党内成员。</p>
+<p>
+这样的怀疑，对于竞选出资方、支持者乃至那些犹豫不定的选民来说，都是毒药。很少有一届美国大选在初选阶段就如此扣人心弦，悬念迭生。而现代美国也从来没有出现过像今天这样深的裂痕，桑德斯和特朗普就分别是这两个极端上的代表性面孔。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hmws?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日方：拦截两架接近其领空的中国军机</a>
 </h2>
 <p>
@@ -251,7 +314,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HmhO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾新国会上任 民进党人首任立法院长</a>
 </h2>
@@ -284,7 +347,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HmbC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲刑警组织：一万名逃难儿童失踪</a>
 </h2>
@@ -776,65 +839,6 @@ rechts
 议定书中的相关规定有效期为15年。今年12月11日将正式失效。欧洲议会和欧盟理事会在此之前需要对是否承认中国完全市场经济地位做出表决。欧盟委员会计划今年7月商讨此事。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hm9r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国政党要求警察“万不得已”可以向难民开枪</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）考虑到大量难民不断涌入德国，德国选项党（AFD）领导人佩特里（Frauke Petry）主张大幅加强监管德国边境的力度。她在接受德国《曼海姆早报》（Mannheimer Morgen）采访时表示："我们需要全面监管，不再让那么多未经注册登记的难民从奥地利进入德国。"这位德国右翼民粹主义党的领导人还声称，驻守边境的警察在必要的时候"也应该可以开枪，这是法律规定的。"</p>
-<p>
-佩特里解释说，没有警察愿意向难民开枪。"我也不愿意。但开枪确实是万不得已的办法。"重要的是，不能让事态发展到那种地步，并且能够通过和奥地利达成协议以及监管欧盟边境来抑制难民潮涌入。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19013035/18943763" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18943763_401,00.jpg" alt="Österreich Deutschland Grenze Nähe Bayern Passau Polizei Flüchtlinge Migranten Asylbewerber" title="在奥地利边境等待进入德国的难民（资料图片）"></a>
-<p>在奥地利边境等待进入德国的难民（资料图片）</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B0%91%E8%B0%83%E8%BF%914%E6%88%90%E5%BE%B7%E5%9B%BD%E4%BA%BA%E8%A6%81%E6%B1%82%E9%BB%98%E5%85%8B%E5%B0%94%E4%B8%8B%E5%8F%B0/a-19011433" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">民调：近4成德国人要求默克尔下台</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>一项民意调查显示，鉴于当前的难民危机，近40%受访的德国人要求总理默克尔下台。另一项调查显示，绝大多数德国民众对于危机的解决持悲观态度。 (29.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%89%A7%E6%94%BF%E5%85%9A%E5%B0%B1%E6%94%B6%E7%B4%A7%E9%9A%BE%E6%B0%91%E6%94%BF%E7%AD%96%E8%BE%BE%E6%88%90%E4%B8%80%E8%87%B4/a-19010605" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国执政党就收紧难民政策达成一致</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国执政联盟各党29日晚达成共识：暂停难民亲属的家庭团聚权利，为期两年。预计下周三内阁将会就这一计划作出决定。 (28.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E6%88%91%E4%BB%AC%E6%98%AF%E5%90%A6%E5%86%8D%E6%AC%A1%E8%A2%AB-%E5%BE%B7%E5%9B%BD%E5%BC%8F%E6%81%90%E6%83%A7%E7%AC%BC%E7%BD%A9/a-19008951" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：我们是否再次被 “德国式恐惧”笼罩？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>大规模难民潮之下，德国人担心可能带来的变化。阿伦斯巴赫民意调查研究所专家彼得森分析这种害怕的缘由。 (28.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>在难民危机的背景下，德国已经于去年9月13日重新启动了德奥边境的检查。从此以后，德国内政部长德迈齐埃（Thomas de Maizière）多次延长了边检的期限。最后一次于2015年11月再次延长3个月。由此，目前德奥边境的检查至少将持续至2016年2月13日。</p>
-<p>
-2015年11月，佩特里同属德国选项党的男友普雷泽尔（Marcus Pretzell）已经因为"在万不得已的情况下动用武力"保护德国边境的呼吁而备受争议。在有关难民的讨论中，该党的激进主张越来越在民众中能够找到共鸣。最新民调结果显示，德国选项党已经有实力成为继联盟党和社民党之后的议会第三大党，领先于德国的左翼党和绿党。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
