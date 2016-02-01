@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_taiwan_new_cabinet" target="bbc-mirror">台湾新阁揆张善政率领“看守内阁”就职</a>
+</h2>
+<p>台湾新内阁上任，由张善政担任行政院长，副院长由杜紫军出任。新选出的国会立法委员也宣誓就职。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_china_wrongful_execution" target="bbc-mirror">呼格吉勒图冤案：内蒙古处分27人　父母失望</a>
+</h2>
+<p>中国内蒙古当局公布对呼格吉勒图冤案办案人员的处分，其父母对27人绝大多数只被警告记过感到失望。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_mexico_drug_arrest" target="bbc-mirror">墨西哥警方抓获贩毒团伙多名成员</a>
 </h2>
 <p>在美国协助下，墨西哥警方抓获锡纳罗亚贩毒集团24名成员。该团伙头目、绰号“矮子”的古兹曼不久前在越狱六个月后落网。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>每年一度的威尼斯狂欢节上，警方加强安全防范，要求参加者简短打开化妆面具，显露真容。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_tanzania_uk_pilot" target="bbc-mirror">坦桑尼亚大象偷猎者射杀英直升机飞行员</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_us_election_nyt_endorsement" target="bbc-mirror">美国总统大选：《纽时》支持希拉里与卡西奇对决</a>
 </h2>
 <p>美国《纽约时报》表态支持希拉里·克林顿代表民主党，卡西奇代表共和党，竞争2016年底美国总统选举大位。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_uci_motor_fraud" target="bbc-mirror">自行车世界大赛有赛车疑安装马达被扣押</a>
-</h2>
-<p>在比利时进行的世界越野自行车锦标赛（Cyclo-cross World Championships）一辆参赛自行车怀疑安装了马达，该辆车已被没收调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160130_germany_refugee" target="bbc-mirror">德国民粹政客：警察“应向移民开枪”</a>
-</h2>
-<p>德国一个右翼民粹政党党魁说，“如有必要”时警方应该向试图非法进入该国的移民开枪。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
