@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_us_election_systems" target="bbc-mirror">关于美国大选 你要知道的几件事</a>
+</h2>
+<p>美国将在今年11月8日举行总统选举。这次选举将会左右未来四年美国政坛的格局。BBC中文网为大家介绍一下美国选举制度以及与美国宪制的关系。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_view_taiwan" target="bbc-mirror">观点：台湾民主深化中的两党及两岸关系</a>
 </h2>
 <p>台湾大选完成新的政党轮替；一个新时代开始。民主深化过程中的国、民两党的走向，两岸关系可能的演变，都事关重大，有待观察，值得探讨。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_migrants_children_missing" target="bbc-mirror">欧洲移民危机：至少1万个儿童失踪</a>
 </h2>
 <p>欧洲刑警组织说，过去两年，可能有超过1万名儿童在抵达欧洲后下落不明。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_syria_blast" target="bbc-mirror">和谈尚未举行 叙利亚什叶派圣地连环爆炸</a>
-</h2>
-<p>在叙利亚首都大马士革东南郊的赛义德泽纳布(Sayyida Zeinab)什叶派圣地附近发生两次爆炸，至少45人死亡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
