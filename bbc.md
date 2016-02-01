@@ -39,7 +39,7 @@
 </h2>
 <p>台湾立法院改选后举办院长宝座投票，新任多数党民进党推选的苏嘉全以74票当选新一届立法院长。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_taiwan_china_tourist_transfer" target="bbc-mirror">“陆客中转”启动　中国大陆首批转机客抵台</a>
 </h2>
