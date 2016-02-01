@@ -33,7 +33,7 @@
 </h2>
 <p>当关注失踪书商这一离奇连续剧和经常出人意料的大陆香港关系的下一步错综复杂的进展时，我们都有必要提及1997年的承诺和质疑。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160201_coc_lisiya" target="bbc-mirror">大家谈中国：李思涯事件凸显高校青年教师生存困境</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>第一批由台湾转机前往第三地的中国旅客抵达台湾桃园国际机场，两岸商谈多时的“陆客中转”政策启动。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_china_zhejiang_church_detention" target="bbc-mirror">浙江官方教会牧师顾约瑟“涉挪用资金被查”</a>
 </h2>
