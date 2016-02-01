@@ -33,13 +33,13 @@
 </h2>
 <p>中国领导人习近平在军方军战区成立大会上发表讲话讲话，强调中国共产党对军队的绝对领导，要求各战区“不折不扣执行党中央和中央军委命令指示”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160201_fooc_vietnam_politics" target="bbc-mirror">记者来鸿：越南—高层忙争权 百姓要生活</a>
 </h2>
 <p>越共大会外界相当瞩目—事关领导人、经济政策、对美对华关系等大问题。河内宣传画满天飞，但不少百姓感觉，党代会非常遥远。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_burma_parliament" target="bbc-mirror">缅甸民选新议会开幕 民盟走向新舞台</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>中国富人子弟涌入威胁英国私校未来 《泰晤士报》周一刊登该报教育主编格雷戈·赫斯特的报道说，英国中产阶级因中国富人的到来而无法负担得起子女上私校。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_us_election_systems" target="bbc-mirror">关于美国大选 你要知道的几件事</a>
 </h2>
 <p>美国将在今年11月8日举行总统选举。这次选举将会左右未来四年美国政坛的格局。BBC中文网为大家介绍一下美国选举制度以及与美国宪制的关系。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_view_taiwan" target="bbc-mirror">观点：台湾民主深化中的两党及两岸关系</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>日本丰田汽车宣布，因旗下工厂爆炸导致钢材零部件供应无法跟上，日本全国丰田工厂将罕有地停工一周。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_taiwan_new_cabinet" target="bbc-mirror">台湾新阁揆张善政率领“看守内阁”就职</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>中国内蒙古当局公布对呼格吉勒图冤案办案人员的处分，其父母对27人绝大多数只被警告记过感到失望。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_mexico_drug_arrest" target="bbc-mirror">墨西哥警方抓获贩毒团伙多名成员</a>
 </h2>
