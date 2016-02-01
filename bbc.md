@@ -21,7 +21,7 @@
 </h2>
 <p>通过去年11月民主选举产生的缅甸新议会周一开幕，并将很快选出更多国家的重要职位。BBC记者带你鸟瞰缅甸壮观的议会楼群。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_iv_taiwan_xiaomeiqin" target="bbc-mirror">特写：从萧美琴看民进党的翻转力量</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中国浙江知名官方教会牧师顾约瑟涉嫌“挪用资金罪”被扣查，活动人士认为这与他曾反对强拆十字架有关。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160201_toyota_suspension" target="bbc-mirror">丰田汽车缺特殊钢材停产六天引关注</a>
 </h2>
