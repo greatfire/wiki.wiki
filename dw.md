@@ -17,6 +17,38 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HmrC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">陆客赴台中转 重庆等三市展开试点</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）自周一（2月1日）开始，中国大陆乘客将能经台湾中转前往第三目的地。"陆客中转"的实施是两岸航运的重要突破。</p>
+<p>
+大陆和台湾已讨论此计划多年。中方上月5日公布，拟试点开放大陆居民经台湾桃园机场的中转业务，南昌、昆明、重庆为首批试点城市。</p>
+<p>
+台湾中央社周一报道，两名中转陆客上午搭乘中华航空与东方航空共用班号班机，从南昌飞抵桃园机场，不久后转机前往曼谷。</p>
+<p>
+台湾三立新闻引述海峡交流基金会（简称海基会）表示，周一总计有3班飞机8名大陆游客经台湾中转，分别前往泰国曼谷和美国洛杉矶。陆委会主委夏立言周一表示，希望让陆客中转持续下去并且制度化，"然后变成全面性的中转"。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19015722/18833680" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18833680_404,00.jpg" alt="Taiwan Singapur Treffen Ma Ying-jeou und Xi Jinping" title="海基会指出，马英九与习近平会晤时曾经讨论陆客中转问题"></a>
+<p>海基会指出，马英九与习近平会晤时曾经讨论陆客中转问题</p>
+</div>
+<p>海基会上午发表新闻稿指出，台湾总统马英九去年11月7日与中国国家主席习近平会晤时曾经就陆客中转问题进行讨论，马英九表示希望尽速推动。会谈后，经海基会与海协会的沟通与安排，由2月1日开放实施中转业务。</p>
+<p>
+海基会指出，大陆居民可持因私护照、前往第三地签证或入境许可（免签除外）、前往第三地登机证或行程单，经由桃园机场中转第三地。声明强调，台湾机场对于赴台中转陆客将采取"不入境、不查验、不盖章"措施，并保证其相关权益。</p>
+<p>
+台湾《联合报》引述桃园机场公司副总温永松表示，桃园机场自去年开始筹备陆客中转作业，现已完备。桃园机场安检区域已扩大三倍，航警局也增加执勤人力，预计过境转机旅客人数将可增加50%。该报报道称，桃园机场预估，由于陆客中转目前只开放三个试点城市，一年约只有2.5万至2.6万经台湾转机的陆客。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a> </i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hmnl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">涉“挪用资金”？浙江牧师被调查引争议</a>
 </h2>
 <p>
@@ -42,7 +74,7 @@
 <em><font color="#3e3e3e" size="4">使用我们的App</font></em><i style='font-size: 17px; font-family: "MS Song", "MS Hei"; font-variant: normal; white-space: normal; word-spacing: 0px; text-transform: none; font-weight: normal; color: rgb(62,62,62); widows: 1; letter-spacing: normal; line-height: 25px; background-color: rgb(255,255,255); text-indent: 0px; -webkit-text-stroke-width: 0px'>，阅读文章更方便！给</i><i style='font-size: 17px; font-family: "MS Song", "MS Hei"; font-variant: normal; white-space: normal; word-spacing: 0px; text-transform: none; font-weight: normal; color: rgb(62,62,62); widows: 1; letter-spacing: normal; line-height: 25px; background-color: rgb(255,255,255); text-indent: 0px; -webkit-text-stroke-width: 0px'><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HmmB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">内蒙冤案追责 27人受处分</a>
 </h2>
@@ -115,7 +147,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HmlI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德媒：亚投行执行副行长将由德国人担任</a>
 </h2>
@@ -144,7 +176,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HmhP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸召开新议会 开启政治历史新纪元</a>
 </h2>
@@ -845,71 +877,6 @@ rechts
 在矿难发生五天后，中国媒体曾一度报道称，已经通过红外线设备探测到了8名幸存者。但是周五当天中国各媒体则报道其他13名矿工依然失联。</p>
 <p>
 这也是中国首次使用大口径钻孔技术实施矿难救援。在救援通道掘进过程中，也一度出现了岩石塌落、矿井结构失稳等困难。官方称，本次救援工作总共有700余人参加，来自外国的救援专家也参与了救援。</p>
-</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hm08?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林：那场子虚乌有的“轮奸案”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）柏林一位13岁的俄裔德国女孩据传被绑架和强奸，因此引起轰动，现在真相大白。该女孩编造自己失踪的故事，引起了轩然大波。德国检察机关发言人周五对德国新闻社说，那个充满疑问的1月11日的夜晚，这位女孩是在一位朋友家度过的。因为在学校遇到问题，她不敢回家去见父母。“她想离开家，然后就住在了朋友处。”</p>
-<p>
-警方在这位女孩19岁的男性朋友处找到了她的物品。检察机关发言人称，该男子也承认，女孩11日夜里在他那里。没有证据证明该男子与女孩间有性犯罪行为或者性接触。警方没有对这名男子展开调查，他只作为证人。女孩自己没有提供进一步的有用信息。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19012432/19001825" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19001825_404,00.jpg" alt="Deutschland Proteste von Russlanddeutschen für mehr Sicherheit" title="图中文字：没有恐惧的生活"></a>
-<p>图中文字：没有恐惧的生活</p>
-</div> <p>
-这名13岁的女孩住在马灿- 海勒斯多夫（Marzahn-Hellersdorf），她从1月11日晨起，失踪30个小时。此后她对她的家人声称，自己被绑架，且被一伙南欧面孔的男性强奸。但是警方对此无法找到任何证据。为此进行的医学检查也没有发现。在询问时，女孩对自己的失踪，一共提供了四个不同版本的解释。</p>
-<p>
-柏林市公安局长弗兰克·汉科尔（Frank Henkel）说，“事件的新发展明确揭穿了最近几天关于此事的政治性宣传。”检察机关和警察没有因为近来几天的重重压力而受到干扰，依然认真、坚持地完成了他们的工作。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%89%A7%E6%94%BF%E5%85%9A%E5%B0%B1%E6%94%B6%E7%B4%A7%E9%9A%BE%E6%B0%91%E6%94%BF%E7%AD%96%E8%BE%BE%E6%88%90%E4%B8%80%E8%87%B4/a-19010605" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国执政党就收紧难民政策达成一致</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%B9%E9%BA%A6%E7%AB%8B%E6%B3%95%E9%9A%BE%E6%B0%911300%E6%AC%A7%E5%85%83%E4%BB%A5%E4%B8%8A%E8%B4%A2%E7%89%A9%E9%A1%BB%E6%B2%A1%E6%94%B6/a-19006126" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">丹麦立法，难民1300欧元以上财物须没收</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E8%A6%81%E6%98%AF%E8%BF%99%E6%A0%B7%E6%90%9E%E6%88%91%E4%BB%AC%E5%8A%9E%E4%B8%8D%E5%88%B0/a-18971902" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：要是这样搞，我们办不到！</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B7%A8%E5%B9%B4%E5%A4%9C%E9%97%B9%E5%BF%83-%E7%A7%91%E9%9A%86%E5%A5%B3%E6%80%A7%E8%BF%98%E5%A5%BD%E5%90%97/a-18971072" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">跨年夜"闹心" 科隆女性还好吗？</h2>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-警方是通过女孩的一个破损手机找到这名男子的踪迹的。他的公寓也遭到搜查。</p>
-<p>
-但是对两名年轻男子的“严重儿童性虐待行为”的调查将继续。他们被怀疑在这名女孩失踪前的数月，跟她有过性接触。警方猜测，该女孩认识这两名男子已有数月。因为她尚未满14岁，成年人尽管与她发生“自愿性行为”也属违法行为。</p>
-<p>
-在该女孩重新出现后的数周，大批柏林的俄裔德国人群情激奋。互联网上充斥、散布着阴谋论和针对难民的仇外言论。俄罗斯媒体也对此事大肆渲染。</p>
-<p>
-俄罗斯外长拉夫罗夫（Sergej Lawrow）曾指责德国当局长期隐瞒此事。他说，按照“文明世界的一切规则”，俄罗斯早就应该及时被告知该事件。莫斯科当局最先得知此事并非通过德国有关部门，而是通过在德国的“俄语社区”。“正是因此出现了这种情况……因为这关系到一名俄罗斯公民，我们无法坐等调查结束。”但根据有关部门的资料，该女孩同时也拥有德国国籍。</p>
-<p>
-德国外长施泰因迈尔此后对俄罗斯提出了批评，同时说，没有任何理由将此事件用于“政治宣传”，以推动在德国已然艰难的关于移民融合的辩论。</p>
-<p>
-柏林市警察局长汉科尔强调：“我们不会因为存在来自国外的政治压力，而改变我们的法治国家原则。我反对在今后的任何案件中施加影响的企图。我信任调查人员的工作。”尽管当局引发了大量批评与猜疑，但此事终归涉及到女孩的个人权利。“这是在一个言论自由的国家，就是如此。”</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 3天前</small>
