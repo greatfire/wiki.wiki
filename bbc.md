@@ -17,11 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_shell_chinese_malaysia" target="bbc-mirror">中国私有油企收购壳牌马来炼油公司股份</a>
+</h2>
+<p>荷兰皇家壳牌公司周一（2月1日）表示，以6630万美元的价格将其在马来西亚炼油公司的股份出售给一家中国私有炼油企业。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160201_video_myanmar_parliament_drone" target="bbc-mirror">无人机航拍缅甸新议会楼群</a>
 </h2>
 <p>通过去年11月民主选举产生的缅甸新议会周一开幕，并将很快选出更多国家的重要职位。BBC记者带你鸟瞰缅甸壮观的议会楼群。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160201_embryo_dna_modify" target="bbc-mirror">英国科学家获准做人类胚胎基因改造研究</a>
+</h2>
+<p>尽管对人类胚胎进行基因改造一直是一个存在严重争议的领域，但科学家认为了解一个人类胚胎成功发展成一个健康婴儿的基因要求非常重要。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_eu_china_economy" target="bbc-mirror">欧洲央行要员：中国经济放缓特别令人担忧</a>
+</h2>
+<p>欧洲央行执委、奥地利央行行长厄瓦尔德·诺沃特尼担心，中国经济放缓将增加发达国家经济危机风险。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_iv_taiwan_xiaomeiqin" target="bbc-mirror">特写：从萧美琴看民进党的翻转力量</a>
 </h2>
@@ -75,7 +93,7 @@
 </h2>
 <p>台湾大选完成新的政党轮替；一个新时代开始。民主深化过程中的国、民两党的走向，两岸关系可能的演变，都事关重大，有待观察，值得探讨。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/02/160201_viewpoint_taiwan_election_implications" target="bbc-mirror">观点：台湾2016大选究竟说了什么？</a>
 </h2>
@@ -99,7 +117,7 @@
 </h2>
 <p>台湾立法院改选后举办院长宝座投票，新任多数党民进党推选的苏嘉全以74票当选新一届立法院长。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_taiwan_china_tourist_transfer" target="bbc-mirror">“陆客中转”启动　中国大陆首批转机客抵台</a>
 </h2>
@@ -118,24 +136,6 @@
 <p>日本丰田汽车宣布，因旗下工厂爆炸导致钢材零部件供应无法跟上，日本全国丰田工厂将罕有地停工一周。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_taiwan_new_cabinet" target="bbc-mirror">台湾新阁揆张善政率领“看守内阁”就职</a>
-</h2>
-<p>台湾新内阁上任，由张善政担任行政院长，副院长由杜紫军出任。新选出的国会立法委员也宣誓就职。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_china_wrongful_execution" target="bbc-mirror">呼格吉勒图冤案：内蒙古处分27人　父母失望</a>
-</h2>
-<p>中国内蒙古当局公布对呼格吉勒图冤案办案人员的处分，其父母对27人绝大多数只被警告记过感到失望。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_mexico_drug_arrest" target="bbc-mirror">墨西哥警方抓获贩毒团伙多名成员</a>
-</h2>
-<p>在美国协助下，墨西哥警方抓获锡纳罗亚贩毒集团24名成员。该团伙头目、绰号“矮子”的古兹曼不久前在越狱六个月后落网。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
