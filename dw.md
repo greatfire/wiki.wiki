@@ -342,7 +342,7 @@ rechts
 <em><font color="#3e3e3e" size="4">使用我们的App</font></em><i style='font-size: 17px; font-family: "MS Song", "MS Hei"; font-variant: normal; white-space: normal; word-spacing: 0px; text-transform: none; font-weight: normal; color: rgb(62,62,62); widows: 1; letter-spacing: normal; line-height: 25px; background-color: rgb(255,255,255); text-indent: 0px; -webkit-text-stroke-width: 0px'>，阅读文章更方便！给</i><i style='font-size: 17px; font-family: "MS Song", "MS Hei"; font-variant: normal; white-space: normal; word-spacing: 0px; text-transform: none; font-weight: normal; color: rgb(62,62,62); widows: 1; letter-spacing: normal; line-height: 25px; background-color: rgb(255,255,255); text-indent: 0px; -webkit-text-stroke-width: 0px'><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HmmB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">内蒙冤案追责 27人受处分</a>
 </h2>
@@ -415,7 +415,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HmlI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德媒：亚投行执行副行长将由德国人担任</a>
 </h2>
@@ -444,7 +444,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HmhP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸召开新议会 开启政治历史新纪元</a>
 </h2>
