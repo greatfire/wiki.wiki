@@ -63,7 +63,7 @@
 </h2>
 <p>尽管对人类胚胎进行基因改造一直是一个存在严重争议的领域，但科学家认为了解一个人类胚胎成功发展成一个健康婴儿的基因要求非常重要。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_eu_china_economy" target="bbc-mirror">欧洲央行要员：中国经济放缓特别令人担忧</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>台湾大选完成新的政党轮替；一个新时代开始。民主深化过程中的国、民两党的走向，两岸关系可能的演变，都事关重大，有待观察，值得探讨。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/02/160201_viewpoint_taiwan_election_implications" target="bbc-mirror">观点：台湾2016大选究竟说了什么？</a>
 </h2>
