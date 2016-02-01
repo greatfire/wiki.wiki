@@ -44,7 +44,7 @@
 </h2>
 <p>朝鲜在发展核武器的道路上稳步前进，现有的国际制裁并未见效。美国呼吁中国对朝采取更强硬措施，并警告否则将考虑在韩国加强防空部署。                                                美国呼吁中国采取更有效措施遏制朝鲜的核野心。相关文章:美国考虑加强对朝鲜制裁韩国要求北京积极约束朝鲜纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160201/c01chinapoppy/" target="nyt-mirror">中国再次查禁鸦片，这次是在中餐馆</a>
 </h2>
@@ -57,6 +57,12 @@
 <p>中东地区局势由于伊朗沙特断交等问题愈发紧张，习近平选择此时出访三国，虽然希望提高中国的国际声望，但无意介入政治冲突，主旨仍是推进能源等贸易合作。                Agence France-Presse — Getty Images                1月19日，习近平主席与沙特国王沙特萨勒曼访问利雅得。                                    Ebrahim Noroozi/Associated Press                    四天后，习近平与伊朗总统哈桑·鲁哈尼在德黑兰会晤。                    北...</p>
 <p>
 	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160201/c01brazil/" target="nyt-mirror">兹卡病毒扩散阴影笼罩里约奥运</a>
+</h2>
+<p>预计有约50万人前往巴西观看奥运会，传染病专家担心游客被感染后可能将兹卡病毒带到其他国家与地区，增加全球扩散的可能性。面临重重挑战的里约奥运再次蒙上阴影。                Christophe Simon/Agence France-Presse — Getty Images                巴西萨尔瓦多，可莱塞·马塞利娜周四怀抱她两个月大患有小头症的孩子彼得罗。                                    Felipe Dana/Associated Press                    巴西累西腓的一位医生展示一名小头症婴儿...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160201/t01chinahockey/" target="nyt-mirror">中国少年在美国追逐“冰球梦”</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160131/c31up-china/" target="nyt-mirror">美国如何才能在贸易上“打垮中国”？</a>
 </h2>
 <p>新近研究显示与中国的贸易正给美国部分劳动力市场带来负面影响。如何扭转这种局面？有的经济学家认为应通过外交手段敦促中国停止操纵货币；有的则认为应改变美国经济自身。                Liang Xiao Peng/Imaginechina, via Getty Images                2015年12月，山东省即墨市一家服装厂的工人正在缝制衣服。                如果你是唐纳德·特朗普(Donald Trump)，你可能会用这样一句话总结各种学术研究的成果：中国正在打垮我们。戴维·奥特(David Autor)、戴维·多恩(David Dorn) 和戈...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160131/t31antiques/" target="nyt-mirror">美国著名建筑师设计的住宅将于洛杉矶拍卖</a>
-</h2>
-<p>美国建筑师弗兰克·劳埃德·赖特在洛杉矶设计的一座住宅将于下月拍卖，但家具与住宅分开拍卖的处理方案引发了争议。在纽约，鎏金大师皮埃尔·古谢尔的作品也在展出当中。                Grant Mudford/Los Angeles Modern Auctions                乔治和塞尔玛·斯特奇斯的故居将于2月21日拍卖。此住宅由弗兰克·劳埃德·赖特设计，建于1939年，位于洛杉矶。                                    Michael Bodycomb/Frick Collection                    一张大理...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
