@@ -17,6 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hmvc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟全面使用国际银行帐号</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）从本周一(2月1日）开始，德国所有银行用户在以欧元汇款或授权转帐时也必须使用国际银行帐号。"2月1日起，仍旧使用旧的账户号码的用户，其汇款就有可能无法到帐，或者将耗费更长时间"，德国联邦银行董事蒂勒（Carl-Ludwig Thiele）对德新社表示："这也可能造成额外的费用，如果款项不能正常到达收款方的话。"</p>
+<p>
+比如，要是因为使用旧的银行帐号汇款，造成罚款未能在指定期限内到达政府部门，或支付款未能在合同期限内到帐，支付方就可能得承担由此产生的催付费用或滞纳金。</p>
+<p>
+缩写为IBAN（International Bank Account Number）的国际银行账户号码的作用是通过标准化，提高跨境汇款、记借转帐和持卡支付的速度。现在实施这一标准的有34个国家，称为 "单一欧元支付区"（Single Euro Payments Area，缩写为Sepa），除了28个欧盟成员国外，还有冰岛、列支敦士登、挪威、瑞士、摩纳哥和圣马力诺。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19015996/19014980" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19014980_404,00.jpg" alt="Carl-Ludwig Thiele Vorstandsmitglied der Bundesbank" title="联邦银行董事蒂勒"></a>
+<p>联邦银行董事蒂勒</p>
+</div> <p>
+在德国使用的国际银行帐号由22个字符组成。2014年8月1日开始，企业和社团组织就已必须使用这一新的账户代码。个人用户则有一个更长的过渡期，到今年2月1日为止。在过渡期里，遇到用户填写旧的帐号，银行就会把它自动转换成新的格式。</p>
+<p>
+据德国联邦银行提供的数字，目前在德国各商业银行每天进行的约2400万笔汇款中，仍有大约10%使用的是旧的账号格式。联邦银行董事蒂勒说，绝大部分用户已经逐渐适应了新的帐号形式并且会使用，而记住这22个字符的窍门是将它们分拆成4字一组。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HmrC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">陆客赴台中转 重庆等三市展开试点</a>
 </h2>
 <p>
@@ -827,59 +854,6 @@ rechts
 </p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hm4W?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被困36天 山东矿难4名工人获救</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 4名矿工是在周五(1月29日)深夜被救出的。据新华社报道，其中一名矿工甚至还能自己走路。救援队伍先后向地下220米的事故地点挖掘了4条宽窄不一的通道；在矿工获救前，救援人员已经通过这些通道向幸存者传送了食物、饮用水、衣物等物资。最后，救援人员通过消防吊带将救生吊具送入井下，四名矿工依次升井。</p>
-<p>
-山东临沂市平邑石膏矿是在去年12月25日发生垮塌事故的。事发时，井下共有29人，其中一人当时就被确认遇难。随着本次4名矿工获救，事故中总共已有15人幸存。目前尚有13名工人依旧处于失联状态。临沂市长张术平表示，只要希望尚存，搜救工作还会继续。</p>
-<p>
-张术平还对媒体表示，4名获救矿工已经被立刻送往医院，目前生理及心理状况平稳。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19012704/19012630" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19012630_401,00.jpg" alt="China Rettung von Bergleuten in Pingyi" title="救援人员12月27日工作照"></a>
-<p>救援人员12月27日工作照</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B9%B3%E9%82%91%E5%9D%8D%E5%A1%8C%E7%9F%BF%E4%BA%95%E7%9F%BF%E4%B8%BB%E8%87%AA%E6%9D%80%E8%BA%AB%E4%BA%A1/a-18943923" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">平邑坍塌矿井矿主自杀身亡</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据中国媒体报道，山东平邑石膏矿坍塌事故公司董事长马丛波周日凌晨在井下配合救援时，跳进佯井自杀身亡。事故发生后第三天，仍有17人失联。
-(27.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B1%B1%E4%B8%9C%E5%B9%B3%E9%82%91%E7%9F%B3%E8%86%8F%E7%9F%BF%E5%9D%8D%E5%A1%8C-20%E5%A4%9A%E4%BA%BA%E8%A2%AB%E5%9B%B0%E4%BA%95%E4%B8%8B/a-18941653" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">山东平邑石膏矿坍塌 20多人被困井下</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>12月25日上午，山东平邑一个石膏矿发生垮塌事故，20多人被困井下。中国媒体报道，救援官兵正在现场施救。 (25.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-中央电视台则报道，由于长时间身处潮湿环境，4名矿工出现了一些皮肤病症状；此外，消化系统也有问题。</p>
-<p>
-在矿难发生五天后，中国媒体曾一度报道称，已经通过红外线设备探测到了8名幸存者。但是周五当天中国各媒体则报道其他13名矿工依然失联。</p>
-<p>
-这也是中国首次使用大口径钻孔技术实施矿难救援。在救援通道掘进过程中，也一度出现了岩石塌落、矿井结构失稳等困难。官方称，本次救援工作总共有700余人参加，来自外国的救援专家也参与了救援。</p>
-</p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
