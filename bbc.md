@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_iv_taiwan_xiaomeiqin" target="bbc-mirror">特写：从萧美琴看民进党的翻转力量</a>
+</h2>
+<p>台湾民进党的明星人物萧美琴这次在花莲的立委选举中获胜，而她“翻盘逆转”的成功故事，也成为民进党经过两次大选失败后重掌执政权的一个写照。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_us_iowa" target="bbc-mirror">2016美国总统大选：候选人在艾奥瓦州拉票</a>
 </h2>
 <p>有意参选美国总统者们在艾奥瓦州候选人提名投票周一（2月1日）举行之前做最后的努力。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>英国欧盟去留问题谈判，周一继续进行。英国的四大诉求究竟能否取得进展？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_china_army_reform" target="bbc-mirror">中国军改新举措：七大军区改为五大战区</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160131_uk_golf_reignwood" target="bbc-mirror">在英中资公司增加高球俱乐部会费引抗议</a>
 </h2>
 <p>中国华彬集团在英国买下著名的温特沃斯高尔夫球俱乐部后决定大幅提高会费，被认为是想赶走俱乐部现有会员，从而建立一个超级富人俱乐部。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_venice_carnical_security" target="bbc-mirror">威尼斯狂欢节警方要参加者亮出“真容”</a>
-</h2>
-<p>每年一度的威尼斯狂欢节上，警方加强安全防范，要求参加者简短打开化妆面具，显露真容。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
