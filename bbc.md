@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160201_strongloydes_gene" target="bbc-mirror">英日台专家联手破解致命寄生虫基因密码</a>
+</h2>
+<p>台湾、英国以及日本的專家合作破解了线虫基因体，未来可能有助于研发对抗此类寄生虫的疫苗。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_kasyanov_gunsights" target="bbc-mirror">车臣领袖向俄反对派发威胁性视频遭谴责</a>
+</h2>
+<p>车臣领导人卡德罗夫一直指责普京的反对派同西方勾结，他最新发表的视频被认为是他对普京反对派卡西亚诺夫直接发出的死亡威胁。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160201_uk_muslim_woman_sentence" target="bbc-mirror">携子加入“伊斯兰国” 英国妇女获刑六年</a>
 </h2>
 <p>一名携子前往叙利亚、加入“伊斯兰国”（IS）的英国穆斯林妇女周一（2月1日）被判刑6年。</p>
@@ -57,7 +69,7 @@
 </h2>
 <p>欧洲央行执委、奥地利央行行长厄瓦尔德·诺沃特尼担心，中国经济放缓将增加发达国家经济危机风险。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_iv_taiwan_xiaomeiqin" target="bbc-mirror">特写：从萧美琴看民进党的翻转力量</a>
 </h2>
@@ -117,25 +129,13 @@
 </h2>
 <p>x</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_cr_wasserstrom_hk-and-disappearing-booksellers" target="bbc-mirror">点评中国：失踪的书商们 香港的倒计时</a>
 </h2>
 <p>当关注失踪书商这一离奇连续剧和经常出人意料的大陆香港关系的下一步错综复杂的进展时，我们都有必要提及1997年的承诺和质疑。</p>
 <p>
 	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160201_coc_lisiya" target="bbc-mirror">大家谈中国：李思涯事件凸显高校青年教师生存困境</a>
-</h2>
-<p>1月7日，中山大学博雅学院出现了令人瞠目结舌的一幕：因面临解聘之忧，青年教师李思涯掌掴院长甘阳。如此暴力场景掀起了不小的波澜......</p>
-<p>
-	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_taiwan_legislative_yuan_election" target="bbc-mirror">苏嘉全当选台湾立法院长　 民进党“完全执政”</a>
-</h2>
-<p>台湾立法院改选后举办院长宝座投票，新任多数党民进党推选的苏嘉全以74票当选新一届立法院长。</p>
-<p>
-	<small> ============== 8小时前</small>
 </p>
 <table>
     <tr>
