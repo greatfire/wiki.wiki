@@ -51,7 +51,7 @@
 </h2>
 <p>车臣领导人卡德罗夫一直指责普京的反对派同西方勾结，他最新发表的视频被认为是他对普京反对派卡西亚诺夫直接发出的死亡威胁。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160201_uk_muslim_woman_sentence" target="bbc-mirror">携子加入“伊斯兰国” 英国妇女获刑六年</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>有意参选美国总统者们在艾奥瓦州候选人提名投票周一（2月1日）举行之前做最后的努力。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160201_eu_britain" target="bbc-mirror">去还是留？英国欧盟谈判进入“关键”阶段</a>
 </h2>
