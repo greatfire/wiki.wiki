@@ -17,6 +17,31 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HnIj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德内政部长访阿 亲闻袭击爆炸声</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国内政部长德迈齐埃（Thomas de Maizière）访问阿富汗期间，首都喀布尔发生自杀式爆炸袭击。德迈齐埃的发言人说，听到了巨大的响声。据阿富汗内政部称，一名袭击者在喀布尔动物园引爆炸弹，附近有一处阿富汗警察局，袭击已造成至少20人死亡，近30人受伤。袭击发生时，德迈齐埃正在德国驻阿富汗的大使馆里吃午餐。</p>
+<p>
+按计划，德迈齐埃将与阿富汗内政部长乌鲁米（Noorulhak Olumi）等举行会谈。会谈的主要内容是减少来德的阿富汗难民数量。据官方统计，去年共有超过15万阿富汗人来到德国申请避难。2014年的时候还仅有9700人。德国政府对这一态势的发展感到忧虑，并希望能尽快停止增长势头。内政部长访问喀布尔就是解决这个问题的重要一步，因为此事是否能解决和阿富汗政府的意愿也息息相关。他们必须愿意收回那些没有出境证明的阿富汗难民，这些难民现在是无国籍者。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19017429/19015685" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19015685_401,00.jpg" alt="Afghanistan Anschlag in Kabul " title="爆炸附近的街道被封锁"></a>
+<p>爆炸附近的街道被封锁</p>
+</div> <p>
+<b>尽量自愿回国</b></p>
+<p>
+德国内政部长之前表示，那些没有希望留在德国避难的阿富汗人应尽量自愿回国，回到阿富汗的安全地区。他还说，这些人可能会在当地领导补助金，以便他们可以开始新的生活，难民现在就可以申领回途所需费用。德迈齐埃坦言："阿富汗的安全局势当然是很复杂的。但是阿富汗是一个大国。那里有安全和不安全的地方。大多数人来到德国也不是因为他们担心自己的安全，而是想获得更好的未来。"</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info 发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hn3C?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科贝尔：现在大家都认识我了</a>
 </h2>
 <p>
@@ -317,7 +342,7 @@ rechts
 <em><font color="#3e3e3e" size="4">使用我们的App</font></em><i style='font-size: 17px; font-family: "MS Song", "MS Hei"; font-variant: normal; white-space: normal; word-spacing: 0px; text-transform: none; font-weight: normal; color: rgb(62,62,62); widows: 1; letter-spacing: normal; line-height: 25px; background-color: rgb(255,255,255); text-indent: 0px; -webkit-text-stroke-width: 0px'>，阅读文章更方便！给</i><i style='font-size: 17px; font-family: "MS Song", "MS Hei"; font-variant: normal; white-space: normal; word-spacing: 0px; text-transform: none; font-weight: normal; color: rgb(62,62,62); widows: 1; letter-spacing: normal; line-height: 25px; background-color: rgb(255,255,255); text-indent: 0px; -webkit-text-stroke-width: 0px'><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HmmB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">内蒙冤案追责 27人受处分</a>
 </h2>
@@ -390,7 +415,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HmlI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德媒：亚投行执行副行长将由德国人担任</a>
 </h2>
@@ -419,7 +444,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HmhP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸召开新议会 开启政治历史新纪元</a>
 </h2>
@@ -480,7 +505,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HmbC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲刑警组织：一万名逃难儿童失踪</a>
 </h2>
@@ -726,145 +751,6 @@ rechts
 北约秘书长史托腾柏格（Jens Stoltenberg）向莫斯科发出"充分尊重"成员国领空的呼吁。他说，莫斯科应该对行动负起责任,"俄罗斯必须采取一切必要措施，以确保此类（领空）侵犯不再发生。"</p>
 <p>
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HmMm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚问题：谈判启动 饥饿依旧</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)饱受饥饿之苦的民众已成为叙利亚内战灾难性后果的一个标志：根据"无国界医生"的数据，叙利亚小城马达亚（Madaya）又有16人因饥饿而死，其中包括2名儿童和4名女性。自去年12月起，因为饥饿而死亡的人数至少达到46人。</p>
-<p>
-最近一个援助小组将数百吨物资运送到这个小城。马达亚被叙政府军和黎巴嫩真主党武装围困半年有余。在这之前，"无国界医生"的数据显示已经有30人死亡。当时联合国表示，有400人有生命危险，必须尽快撤离该城。为阻止约4.2万名居民离开，叙利亚政府军在城市周边埋设了地雷。</p>
-<p>
-除了马达亚之外，同样被政府军占据的扎巴达尼（Sabadani）以及反对阿萨德政权的武装力量围困的福阿（Fua）和克福拉贾（Kefraja）也受到国际援助组织的关注。尽管去年9月签订了援助物资运输协议，但到目前为止，援助者几乎不能进入这些地区。</p>
-<p>
-联合国估计，叙利亚50个地区的40万民众遭到围困。联合国秘书长潘基文将这种将饥馑作为武器的行为称为战争犯罪行为。</p>
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="18691905">
-<div class="mediaItem" data-media-id="18691905">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2015/bchi150903_001_flucht_01v_sd"><input type="hidden" name="file_duration" value="141"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="逃离叙利亚"><input type="hidden" name="media_id" value="18691905"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2015/bchi150903_001_flucht_01v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">02:21</span>
-</div>
-
-</div>
-
-<div class="teaserContentWrap share" style="display:none;">
-<div class="buttons">
-<span class="button right closeShare"></span>
-</div>
-<div class="shareInfo">
-<h4>分享</h4>
-<h2>逃离叙利亚</h2>
-<p>
-<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/293/18691905">发送</a>
-<span dir="ltr">
-<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1GQcL%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'facebook')">Facebook</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A+http%3A%2F%2Fdw.com%2Fp%2F1GQcL%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'twitter')">推特</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'google')">Google+</a>
-</span>
-
-<span dir="ltr" class="share_whatsapp" style="display: none;">
-<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'whatsapp')">Whatsapp</a>
-</span>
-
-<script type="text/javascript">
-$(document).ready(function(){
-if (typeof WURFL === 'object') {
-if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
-$('.share_whatsapp').show();
-}
-}
-});
-</script><span dir="ltr" class="share_tumblr">
-<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905%3Fmaca%3Dzh-Tumblr-sharing&name=%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'tumblr')">Tumblr</a>
-</span>
-
-
-
-<span dir="ltr" class="share_qzone">
-<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'qzone')">Qzone</a>
-</span>
-
-
-
-<span dir="ltr" class="share_weibo">
-<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905%3Fmaca%3Dzh-Weibo-sharing&title=%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'weibo')">Weibo</a>
-</span>
-
-
-
-<span dir="ltr" class="share_renren">
-<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905%3Fmaca%3Dzh-Renren-sharing&title=%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'renren')">Renren</a>
-</span>
-
-
-
-<span dir="ltr" class="share_douban">
-<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'douban')">Douban</a>
-</span>
-
-
-
-<span dir="ltr" class="share_kaixin">
-<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905%3Fmaca%3Dzh-Kaixin-sharing&title=%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'kaixin')">Kaixin</a>
-</span>
-
-
-
-<span dir="ltr" class="share_digg">
-<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905%3Fmaca%3Dzh-Digg-sharing&title=%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'digg')">Digg</a>
-</span>
-
-
-
-<span dir="ltr" class="share_newsvine">
-<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'newsvine')">Newsvine</a>
-</span>
-
-
-</p>
-<p><strong>固定链接</strong> http://dw.com/p/1GQcL</p>
-</div>
-</div>
-<div class="teaserContentWrap information">
-<h2>逃离叙利亚</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div>
-<p>德国外长施泰因迈尔（Frank-Walter Steinmeier）认为，遭到围困叙利亚民众的境遇是在日内瓦举行的叙利亚和平谈判的关键因素。他接受《星期日世界报》（Welt am Sonntag）采访时表示，只有当人道主义方面取得真正的进展时，谈判才有可能取得成功。</p>
-<p>
-施泰因迈尔称赞沙特阿拉伯成功说服叙利亚反对派加入谈判。沙特阿拉伯是斡旋叙利亚问题的重要角色之一。法新社报道，叙反对派代表团已经在周六当地时间晚间抵达日内瓦。受到沙特阿拉伯支持的、最重要的叙反对派组织高级谈判委员会（HNC）宣布了这个消息。在此之前，该组织对是否参加谈判犹豫了数天之久。</p>
-<p>
-联合国特使德米斯图拉（Staffan de Mistura）昨日下午（1月29日）在日内瓦已与叙利亚政府的谈判代表进行了第一次会谈。叙反对派组织高级谈判委员会一名发言人透露，反对派代表很可能在周日与德米斯图拉见面。</p>
-<p>
-根据国际各方在维也纳磋商制定的一份路线图，叙利亚将组建一个过渡政府，并且制订新宪法。在18个月之内，叙利亚将在联合国的监督之下举行自由选举。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
