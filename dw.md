@@ -61,7 +61,7 @@
 
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hn2x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国军改 解放军成立五大战区</a>
 </h2>
@@ -231,7 +231,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hmvc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟全面使用国际银行帐号</a>
 </h2>
