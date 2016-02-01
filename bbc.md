@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_china_fraud_arrest" target="bbc-mirror">“e租宝”非法集资500亿涉案90万人</a>
+</h2>
+<p>中国当局逮捕了20多名被指组织庞氏骗局嫌疑人，这些人被指一年半内非法吸收资金500多亿元，90万受害投资人遍布全国31个省市区。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_who_zika_emergency" target="bbc-mirror">WHO宣布兹卡病毒列为全球紧急公共卫生事件</a>
 </h2>
 <p>世界卫生组织（WHO）召开紧急会议后宣布，将兹卡病毒列为全球紧急公共卫生事件。</p>
@@ -69,13 +75,13 @@
 </h2>
 <p>荷兰皇家壳牌公司周一（2月1日）表示，以6630万美元的价格将其在马来西亚炼油公司的股份出售给一家中国私有炼油企业。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160201_video_myanmar_parliament_drone" target="bbc-mirror">无人机航拍缅甸新议会楼群</a>
 </h2>
 <p>通过去年11月民主选举产生的缅甸新议会周一开幕，并将很快选出更多国家的重要职位。BBC记者带你鸟瞰缅甸壮观的议会楼群。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160201_embryo_dna_modify" target="bbc-mirror">英国科学家获准做人类胚胎基因改造研究</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>台湾民进党的明星人物萧美琴这次在花莲的立委选举中获胜，而她“翻盘逆转”的成功故事，也成为民进党经过两次大选失败后重掌执政权的一个写照。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_us_iowa" target="bbc-mirror">2016美国总统大选：候选人在艾奥瓦州拉票</a>
 </h2>
@@ -123,17 +129,11 @@
 </h2>
 <p>缅甸新一届议会成立，肩负着选举议长、推举总统、组阁的重要使命，昂山素季领导的全国民主联盟正式走上缅甸政治舞台中心。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160201_press_review" target="bbc-mirror">英媒：中国富人子弟涌入威胁英国私校未来</a>
 </h2>
 <p>中国富人子弟涌入威胁英国私校未来 《泰晤士报》周一刊登该报教育主编格雷戈·赫斯特的报道说，英国中产阶级因中国富人的到来而无法负担得起子女上私校。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_us_election_systems" target="bbc-mirror">关于美国大选 你要知道的几件事</a>
-</h2>
-<p>美国将在今年11月8日举行总统选举。这次选举将会左右未来四年美国政坛的格局。BBC中文网为大家介绍一下美国选举制度以及与美国宪制的关系。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
