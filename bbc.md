@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160201_uk_muslim_woman_sentence" target="bbc-mirror">携子加入伊斯兰国 英国妇女获刑六年</a>
+</h2>
+<p>一名携子前往叙利亚、加入伊斯兰国（IS）的英国穆斯林妇女周一（2月1日）被判刑6年。</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/02/160201_manchester_city_boss" target="bbc-mirror">曼城俱乐部签约新主教练瓜迪奥拉</a>
 </h2>
 <p>曼城俱乐部通过官方网站宣布，瓜迪奥拉将在今夏接过球队的主教练一职，合同三年。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>有意参选美国总统者们在艾奥瓦州候选人提名投票周一（2月1日）举行之前做最后的努力。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160201_eu_britain" target="bbc-mirror">去还是留？英国欧盟谈判进入“关键”阶段</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>第一批由台湾转机前往第三地的中国旅客抵达台湾桃园国际机场，两岸商谈多时的“陆客中转”政策启动。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_china_zhejiang_church_detention" target="bbc-mirror">浙江官方教会牧师顾约瑟“涉挪用资金被查”</a>
-</h2>
-<p>中国浙江知名官方教会牧师顾约瑟涉嫌“挪用资金罪”被扣查，活动人士认为这与他曾反对强拆十字架有关。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
