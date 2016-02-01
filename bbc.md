@@ -81,13 +81,13 @@
 </h2>
 <p>中国领导人习近平在军方军战区成立大会上发表讲话讲话，强调中国共产党对军队的绝对领导，要求各战区“不折不扣执行党中央和中央军委命令指示”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160201_fooc_vietnam_politics" target="bbc-mirror">记者来鸿：越南—高层忙争权 百姓要生活</a>
 </h2>
 <p>越共大会外界相当瞩目—事关领导人、经济政策、对美对华关系等大问题。河内宣传画满天飞，但不少百姓感觉，党代会非常遥远。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_burma_parliament" target="bbc-mirror">缅甸民选新议会开幕 民盟走向新舞台</a>
 </h2>
