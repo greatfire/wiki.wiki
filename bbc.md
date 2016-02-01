@@ -63,7 +63,7 @@
 </h2>
 <p>在叙利亚首都大马士革东南郊的赛义德泽纳布(Sayyida Zeinab)什叶派圣地附近发生两次爆炸，至少45人死亡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_korea_china_trade" target="bbc-mirror">中朝双边贸易总值连续两年呈下降趋势</a>
 </h2>
