@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_china_zhejiang_church_detention" target="bbc-mirror">浙江官方教会牧师顾约瑟“涉挪用资金被查”</a>
+</h2>
+<p>中国浙江知名官方教会牧师顾约瑟涉嫌“挪用资金罪”被扣查，活动人士认为这与他曾反对强拆十字架有关。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160201_toyota_suspension" target="bbc-mirror">丰田汽车缺特殊钢材停产六天引关注</a>
+</h2>
+<p>日本丰田汽车宣布，因旗下工厂爆炸导致钢材零部件供应无法跟上，日本全国丰田工厂将罕有地停工一周。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_taiwan_new_cabinet" target="bbc-mirror">台湾新阁揆张善政率领“看守内阁”就职</a>
 </h2>
 <p>台湾新内阁上任，由张善政担任行政院长，副院长由杜紫军出任。新选出的国会立法委员也宣誓就职。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160131_taiwan_taipei_monkey_lantern" target="bbc-mirror">台北灯节主灯“福禄猴”造型引发美学论战</a>
 </h2>
 <p>台湾台北市政府公布2016年台北灯节主灯“福禄猴”，猴年意象结合葫芦的创意造型，引发一波波“美学论战”延烧至今。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/01/160131_taiwan_us_military_death" target="bbc-mirror">美国坠机丧生台湾军官灵灰运返家乡</a>
-</h2>
-<p>台湾空军军官高鼎程的灵灰运返家乡苗栗，其坠机丧生一事让美国培训台湾军官的“凤凰计划”得到印证。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_us_election_nyt_endorsement" target="bbc-mirror">美国总统大选：《纽时》支持希拉里与卡西奇对决</a>
-</h2>
-<p>美国《纽约时报》表态支持希拉里·克林顿代表民主党，卡西奇代表共和党，竞争2016年底美国总统选举大位。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
