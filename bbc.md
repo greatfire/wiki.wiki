@@ -21,7 +21,7 @@
 </h2>
 <p>在英国同欧盟国家就英国对欧盟成员国资格举行会谈的“关键”一天，英国声称取得了“进展” ，但是还有“更多工作要做”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160201_uk_china_cny_celebrations" target="bbc-mirror">百家华社举办首届全英华侨华人新春团拜会</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>欧洲央行执委、奥地利央行行长厄瓦尔德·诺沃特尼担心，中国经济放缓将增加发达国家经济危机风险。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_iv_taiwan_xiaomeiqin" target="bbc-mirror">特写：从萧美琴看民进党的翻转力量</a>
 </h2>
