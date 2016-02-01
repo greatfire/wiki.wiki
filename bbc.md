@@ -33,7 +33,7 @@
 </h2>
 <p>台湾、英国以及日本的專家合作破解了线虫基因体，未来可能有助于研发对抗此类寄生虫的疫苗。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_kasyanov_gunsights" target="bbc-mirror">车臣领袖向俄反对派发威胁性视频遭谴责</a>
 </h2>
