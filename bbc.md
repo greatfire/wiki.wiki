@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_burma_parliament" target="bbc-mirror">缅甸民选新议会开幕 民盟走向新舞台</a>
+</h2>
+<p>缅甸新一届议会成立，肩负着选举议长、推举总统、组阁的重要使命，昂山素季领导的全国民主联盟正式走上缅甸政治舞台中心。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160201_press_review" target="bbc-mirror">英媒：中国富人子弟涌入威胁英国私校未来</a>
+</h2>
+<p>中国富人子弟涌入威胁英国私校未来 《泰晤士报》周一刊登该报教育主编格雷戈·赫斯特的报道说，英国中产阶级因中国富人的到来而无法负担得起子女上私校。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_view_taiwan" target="bbc-mirror">观点：台湾民主深化中的两党及两岸关系</a>
 </h2>
 <p>台湾大选完成新的政党轮替；一个新时代开始。民主深化过程中的国、民两党的走向，两岸关系可能的演变，都事关重大，有待观察，值得探讨。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_syria_blast" target="bbc-mirror">和谈尚未举行 叙利亚什叶派圣地连环爆炸</a>
 </h2>
 <p>在叙利亚首都大马士革东南郊的赛义德泽纳布(Sayyida Zeinab)什叶派圣地附近发生两次爆炸，至少45人死亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_korea_china_trade" target="bbc-mirror">中朝双边贸易总值连续两年呈下降趋势</a>
-</h2>
-<p>报道称，2015年中朝双边贸易总值为54.34亿美元，同比减少14.7%。有分析称，这种下降趋势与中朝关系变冷有关。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160131_terry_wogan" target="bbc-mirror">英国广播界常青树特里·沃根爵士去世</a>
-</h2>
-<p>特里·沃根爵士主持每年BBC为儿童慈善募捐的“患难儿童”活动，因癌症周日去世，享年77岁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
