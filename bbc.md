@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_japan_nkorea_missile_alert" target="bbc-mirror">日本自卫队加强警戒 防备朝鲜发射导弹</a>
+</h2>
+<p>据日本媒体报道，为了防备朝鲜发射弹道导弹，日本政府部署了宙斯盾舰和地对空拦截导弹“爱国者-3”的“两段”迎击态势。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_salvador_taiwan_florez_death" target="bbc-mirror">萨尔瓦多前总统病逝 涉嫌收受台湾献金案终止</a>
+</h2>
+<p>任内因收受台湾政治献金而被以挪用公款起诉的萨尔瓦多前总统弗朗西斯科·弗洛雷斯1月30日深夜因脑梗去世，享年56岁。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_china_fraud_arrest" target="bbc-mirror">“e租宝”非法集资500亿涉案90万人</a>
 </h2>
 <p>中国当局逮捕了20多名被指组织庞氏骗局嫌疑人，这些人被指一年半内非法吸收资金500多亿元，90万受害投资人遍布全国31个省市区。</p>
@@ -124,18 +136,6 @@
 <p>越共大会外界相当瞩目—事关领导人、经济政策、对美对华关系等大问题。河内宣传画满天飞，但不少百姓感觉，党代会非常遥远。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_burma_parliament" target="bbc-mirror">缅甸民选新议会开幕 民盟走向新舞台</a>
-</h2>
-<p>缅甸新一届议会成立，肩负着选举议长、推举总统、组阁的重要使命，昂山素季领导的全国民主联盟正式走上缅甸政治舞台中心。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160201_press_review" target="bbc-mirror">英媒：中国富人子弟涌入威胁英国私校未来</a>
-</h2>
-<p>中国富人子弟涌入威胁英国私校未来 《泰晤士报》周一刊登该报教育主编格雷戈·赫斯特的报道说，英国中产阶级因中国富人的到来而无法负担得起子女上私校。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
