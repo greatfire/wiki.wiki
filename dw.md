@@ -35,7 +35,7 @@
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HmZ4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：不安的德国人</a>
 </h2>
@@ -451,7 +451,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HmB8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希拉里“邮件门” 发酵 政府首称涉最高机密</a>
 </h2>
@@ -788,7 +788,7 @@ rechts
 德国外长施泰因迈尔对这一针对参加礼拜的信徒的袭击予以"严厉谴责"。在通过外交部发表的一份声明中，施泰因迈尔表示，没有任何理由可以为杀害无辜民众、挑拨仇恨和分歧的行为辩护。"这一袭击事件再次证明：恐怖主义是不分宗教的--我们所有人都受到它的威胁，我们必须继续齐心合力，打击恐怖主义。"</p>
 </p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HlvL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：为非暴力不合作正名</a>
 </h2>
