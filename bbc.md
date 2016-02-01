@@ -105,7 +105,7 @@
 </h2>
 <p>欧洲央行执委、奥地利央行行长厄瓦尔德·诺沃特尼担心，中国经济放缓将增加发达国家经济危机风险。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_iv_taiwan_xiaomeiqin" target="bbc-mirror">特写：从萧美琴看民进党的翻转力量</a>
 </h2>
