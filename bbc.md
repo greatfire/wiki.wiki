@@ -33,7 +33,7 @@
 </h2>
 <p>每年一度的威尼斯狂欢节上，警方加强安全防范，要求参加者简短打开化妆面具，显露真容。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_tanzania_uk_pilot" target="bbc-mirror">坦桑尼亚大象偷猎者射杀英直升机飞行员</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>报道称，2015年中朝双边贸易总值为54.34亿美元，同比减少14.7%。有分析称，这种下降趋势与中朝关系变冷有关。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/01/160131_terry_wogan" target="bbc-mirror">英国广播界常青树特里·沃根爵士去世</a>
 </h2>
