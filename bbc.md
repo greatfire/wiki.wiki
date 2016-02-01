@@ -21,7 +21,7 @@
 </h2>
 <p>中国领导人习近平在军方军战区成立大会上发表讲话讲话，强调中国共产党对军队的绝对领导，要求各战区“不折不扣执行党中央和中央军委命令指示”。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_burma_parliament" target="bbc-mirror">缅甸民选新议会开幕 民盟走向新舞台</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>x</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_cr_wasserstrom_hk-and-disappearing-booksellers" target="bbc-mirror">点评中国：失踪的书商们 香港的倒计时</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>1月7日，中山大学博雅学院出现了令人瞠目结舌的一幕：因面临解聘之忧，青年教师李思涯掌掴院长甘阳。如此暴力场景掀起了不小的波澜......</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_taiwan_legislative_yuan_election" target="bbc-mirror">苏嘉全当选台湾立法院长　 民进党“完全执政”</a>
 </h2>
