@@ -123,7 +123,7 @@
 </h2>
 <p>中国内蒙古当局公布对呼格吉勒图冤案办案人员的处分，其父母对27人绝大多数只被警告记过感到失望。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/01/160131_mexico_drug_arrest" target="bbc-mirror">墨西哥警方抓获贩毒团伙多名成员</a>
 </h2>
