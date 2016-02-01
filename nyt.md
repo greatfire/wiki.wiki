@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160201/c01elephants/" target="nyt-mirror">伐木业衰退，缅甸大象陷入失业危机</a>
+</h2>
+<p>伐木大象在缅甸享有独特地位，但随着缅甸森林萎缩和伐木业衰退，约2500头大象已经失业，健康状况堪忧。政府正探索将大象放归山林的可能性，有的大象则被卖到泰国。                Adam Dean for The New York Times                                                    Adam Dean for The New York Times                    本月的一天晚上，在瓦卡鲁普丛林附近，一位象夫正在为38岁的失业大象Hsar Hlay洗澡。                    缅甸瓦卡鲁...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160201/c01beijing/" target="nyt-mirror">习近平中东行：谈生意，不谈政治</a>
 </h2>
 <p>中东地区局势由于伊朗沙特断交等问题愈发紧张，习近平选择此时出访三国，虽然希望提高中国的国际声望，但无意介入政治冲突，主旨仍是推进能源等贸易合作。                Agence France-Presse — Getty Images                1月19日，习近平主席与沙特国王沙特萨勒曼访问利雅得。                                    Ebrahim Noroozi/Associated Press                    四天后，习近平与伊朗总统哈桑·鲁哈尼在德黑兰会晤。                    北...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160131/t31holocaust/" target="nyt-mirror">来自纳粹大屠杀期间的艺术</a>
 </h2>
 <p>该展览将展出50位大屠杀期间的艺术家们秘密创作的100件作品。人们一听说这种艺术，往往会联想到铁丝网、黄星、烟囱，这次展览将打破人们的此种刻板印象。                Collection of the Yad Vashem Art Museum, Jerusalem, Gift of Nelly Toll                1943年奈莉·托尔创作的《田野中的女孩》这是1月25日在柏林的德国历史博物馆开幕的“纳粹大屠杀中的艺术”展览中的展品。                                    Jessica Kourkounis for The N...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160131/c31up-china/" target="nyt-mirror">美国如何才能在贸易上“打垮中国”？</a>
-</h2>
-<p>新近研究显示与中国的贸易正给美国部分劳动力市场带来负面影响。如何扭转这种局面？有的经济学家认为应通过外交手段敦促中国停止操纵货币；有的则认为应改变美国经济自身。                Liang Xiao Peng/Imaginechina, via Getty Images                2015年12月，山东省即墨市一家服装厂的工人正在缝制衣服。                如果你是唐纳德·特朗普(Donald Trump)，你可能会用这样一句话总结各种学术研究的成果：中国正在打垮我们。戴维·奥特(David Autor)、戴维·多恩(David Dorn) 和戈...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
