@@ -17,6 +17,41 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HnN8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">克鲁兹在艾奥瓦州预选中击败特朗普</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）来自德克萨斯州的共和党竞选人克鲁兹（Ted Cruz）在艾奥瓦州共和党党内预选中获得近28%的支持率，而此前在民调中一直占据优势的特朗普（Donald Trump）的得票率则为24%。</p>
+<p>
+克鲁兹是得克萨斯州共和党参议员，他反对非法移民、质疑精英教育。《华尔街日报》曾将克鲁兹形容为"最能代表茶党运动和保守派理念"。他与佛罗里达州参议员卢比奥以及新任众议院议长瑞恩被认为是共和党新生代"三剑客"。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19017702/19017589" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19017589_401,00.jpg" alt="US Wahlen Parteikonferenz in Iowa Caucus Donald Trump" title="特朗普"></a>
+<p>特朗普</p>
+</div> <p>
+排名第三的共和党总统竞选人卢比奥（Marco Rubio）的支持率为23%。</p>
+<p>
+共和党其他竞选人在艾奥瓦州的党内预选中成绩都差强人意。例如佛罗里达州前州长杰布·布什（Jeb Bush）的得票率甚至低于3%。</p>
+<p>
+民主党总统竞选人、前国务卿希拉里·克林顿的得票率为49.9%，仅领先党内左翼竞选人桑德斯0.3个百分点。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19017702/19017626" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19017626_401,00.jpg" alt="US Wahlen Parteikonferenz in Iowa Caucus Hillary Clinton" title="前国务卿希拉里·克林顿"></a>
+<p>前国务卿希拉里·克林顿</p>
+</div> <p>
+艾奥瓦州虽然人口数量不多，但是自1972年以来，该州举行的预选成为全国大选的重要试验场与风向标。在此之后新罕布什尔州、南卡罗来纳州以及内华达州3个州都将在2月开始初选。一直到6月7日，初选将在美国各州全部结束。7月，共和党和民主党将分别最终提出各自的总统候选人。今年的美国总统大选将于11月8日举行。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HnMn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国呼吁中国澄清失踪香港书商下落</a>
 </h2>
 <p>
@@ -52,7 +87,7 @@
 <em>使用我们的App，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em> 发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HnIj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德内政部长访阿 亲闻袭击爆炸声</a>
 </h2>
@@ -740,37 +775,6 @@ rechts
 练乙铮说，在"法治"、"人权"等方面表演和表述上的蓄意拙劣，才是"后极权"国家的最佳选择：它就是要你不相信它说的一套是真的，就是要令你知道那不过是一场表演，而且要你知道，在薄薄的皮相下面，就是雷霆万钧、对任何个人或小团体而言都是毁灭性的党国暴力。不怕大众指摘无视法治，只因为政权高调无视法治，才更显其体制权力。</p>
 <p>
 <i>[</i><i>摘编自其它媒体，不代表德国之声观点</i><i>]</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HmNJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔希望战争结束后难民能够回国</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）默克尔周六出席了基民盟梅前州党代会，在会上，她表示，目前德国依照《日内瓦难民地位公约》而给难民提供的保护，有效时长为3年；当事人必须清楚他们只是具有临时的居留权。默克尔说："我们希望，当和平降临叙利亚、'伊斯兰国'在伊拉克被打败以后，你们能够回到你们自己的故乡，也希望届时你们能够清楚你们现在从我们这儿得到了些什么。"德国总理还特别指出，90年代的前南斯拉夫内战结束后，大约有七成的在德难民选择了返回家乡。</p>
-<p>
-目前，德国总理希望能够通过终结战乱、加强与土耳其合作从而保护欧盟边境等手段，来减少难民入境人数。此外，她还努力促使欧盟各成员国能够保持团结，公平分配难民接纳额度。就在周四夜间，德国执政各党刚刚就收紧难民政策艰难地
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%89%A7%E6%94%BF%E5%85%9A%E5%B0%B1%E6%94%B6%E7%B4%A7%E9%9A%BE%E6%B0%91%E6%94%BF%E7%AD%96%E8%BE%BE%E6%88%90%E4%B8%80%E8%87%B4/a-19010605">达成了一致</a>
-。</p>
-<p>
-批评人士认为，默克尔为减缓难民涌入而所采取的措施还远远不够。周六，大约有200名右翼的"德国选择党"(AfD)成员在基民盟梅前州党代会门前示威，反对默克尔的难民方针。</p>
-<p>
-德国内政部长德梅齐埃(Thomas de Maizière)日前则对媒体表示，今年1月难民涌入德国的速度有所放缓，大约是每天2000人。而在去年九、十月间，每天大约有1万名难民入境。德梅齐埃认为，天气寒冷是难民入境数量减少的主要原因。他还呼吁土耳其切实加大阻止非法移民的力度，"时间紧迫，无论如何应当防止难民涌入速度在春天再次急剧上升。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19013869/19013630" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19013630_401,00.jpg" alt="Griechenland Lesbos Flüchtlinge ertrinken vor türkischer Küste"></a>
-
-</div> <p>
-2015年，德国总共接纳了100多万难民，其中大部分来自叙利亚。他们大多通过土耳其、希腊、巴尔干半岛辗转来到德国。逃难中，难民时常面临生命危险。</p>
-<p>
-就在本周六早晨，又有一条难民船在爱琴海遇难，至少37人溺水身亡，还有75人则被土耳其海岸警卫队所救。事发时，遇难船只正由土耳其海岸前往数公里外的希腊莱斯沃斯岛，而船难发生地点离土耳其海岸仅有约50米。船上难民大多来自叙利亚以及阿富汗，此外还有少数来自缅甸的难民。</p>
-<p>
-<em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
