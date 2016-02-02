@@ -57,7 +57,7 @@
 </h2>
 <p>在为印度最大的英文杂志《今日印度》拍摄的一张照片中，艾未未模仿库迪的姿势，面朝下手掌朝上趴在希腊莱斯博斯岛的一片碎石沙滩上。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_us_elections_2016_ted_cruz_iowa" target="bbc-mirror">美国大选：克鲁兹赢得艾奥瓦州共和党初选</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>台湾现任最资深立委王金平，同时也是任期最长的国会议长。来看看他如何成为叱咤国会的风云人物。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_us_elections_2016_iowa" target="bbc-mirror">2016美国总统大选：艾奥瓦州初选投票开始</a>
 </h2>
