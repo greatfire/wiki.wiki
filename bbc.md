@@ -27,7 +27,7 @@
 </h2>
 <p>美国国防部长卡特发表讲话说，美国在过去25年都没有对俄罗斯的挑战感到担忧，但是现在不得不担心这个问题。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_north_korea_satellite_launch" target="bbc-mirror">朝鲜计划本月发射卫星</a>
 </h2>
