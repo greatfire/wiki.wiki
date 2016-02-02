@@ -39,7 +39,7 @@
 </h2>
 <p>美国艾奥瓦州候选人争取赢得提名参加今年11月举行的美国大选的初选投票已经开始。德克萨斯州参议员克鲁兹（Ted Cruz）预计将在共和党初选中胜出。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_netherland_eagle_drone" target="bbc-mirror">面临空中威胁 荷兰训练老鹰捕捉无人机</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国当局逮捕了20多名被指组织庞氏骗局嫌疑人，这些人被指一年半内非法吸收资金500多亿元，90万受害投资人遍布全国31个省市区。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_who_zika_emergency" target="bbc-mirror">WHO宣布兹卡病毒列为全球紧急公共卫生事件</a>
 </h2>
