@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160202/c02zika/" target="nyt-mirror">WHO：兹卡疫情构成全球突发公共卫生事件</a>
+</h2>
+<p>世界卫生组织周一宣布，兹卡病毒已经构成全球公共卫生突发事件，呼吁全球合作，减少国际传播风险。巴西去年发现兹卡疫情以来，病毒已蔓延到拉美20多国。                Mariana Bazo/Reuters                秘鲁利马郊区的一个墓地，一名工人正在熏蒸用以抵御兹卡病毒的扩散。                世界卫生组织(World Health Organization)周一宣布，兹卡病毒及其与一些先天缺陷之间可能的关联，已经构成国际关注的突发公共卫生事件。这种少见的举动显示了兹卡疫情的严重性，并为各国提供了强有力的新工具来与之对抗。兹卡病毒(Zika)主要...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160201/c01iowa/" target="nyt-mirror">美国大选第一站：聚焦艾奥瓦</a>
 </h2>
 <p>艾奥瓦州放大了全国对政界权威的反叛情绪，两党大多数选民持边缘意识形态，“非主流”的桑德斯和特朗普因此受益。如果他们在艾奥瓦获胜，很可能改变整个大选走势。                Todd Heisler/The New York Times                周六的时候，伯尼·桑德斯参议员探望了艾奥瓦州查尔斯城的志愿者们。                                    Damon Winter/The New York Times                    周六，唐纳德·特朗普在迪比克举行的竞选活动中向支持者致意。             ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20120621/c21moon/" target="nyt-mirror">看似不幸的生活</a>
 </h2>
 <p>伊安·布朗（Ian Brown）的非虚构作品《月亮上的男孩》(The Boy in the Moon)，用一位父亲的口吻讲述了他患有罕见疾病的儿子沃克的故事。作家也向我们展示了一个父亲从儿子身上学到的真理：那种看似要毁灭你的生活，恰恰正是你渴望的。                Illustration by Jens Bonnke                                                    John Barber                    《月亮上的男孩》作者伊安·布朗                    深夜，伊安·布朗（Ian Br...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20120817/c17cohen/" target="nyt-mirror">保罗·瑞安如何拯救大兵罗姆尼</a>
-</h2>
-<p>罗姆尼挑选保罗·瑞安作为竞选搭档，能把债务问题放在核心位置，而债务问题是美国国家安全最大的长期威胁。如果越来越依赖中国借款，那么美国就不可避免地会在21世纪衰落。                    Damon Winter/The New York Times                    罗杰·科恩                    纽约——米特·罗姆尼和他新挑选的竞选搭档，来自威斯康星州的保罗·瑞安(Paul Ryan)刚刚把自己称为“美国重回巅峰团队”(America’s Comeback Team)，美国总统巴拉克·奥巴马就在Twitter上说，“罗姆尼-瑞安：重蹈覆辙...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
