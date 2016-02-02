@@ -21,7 +21,7 @@
 </h2>
 <p>日前，BBC电视2台在伦敦举行了三集电视连续剧One Child《独生子女》媒体看片会。该片制片人、编剧、导演及主演均悉数到场。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_heritage_report_freedom" target="bbc-mirror">2016经济自由度排名出炉 香港蝉联榜首</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>美国德克萨斯州参议员克鲁兹赢得艾奥瓦州共和党初选。民主党的选票仍在计票当中。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_hongkong_beijing_media_merge" target="bbc-mirror">香港亲北京报章文汇大公落实合并</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>台湾现任最资深立委王金平，同时也是任期最长的国会议长。来看看他如何成为叱咤国会的风云人物。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_us_elections_2016_iowa" target="bbc-mirror">2016美国总统大选：艾奥瓦州初选投票开始</a>
 </h2>
