@@ -27,7 +27,7 @@
 </h2>
 <p>英国报章周二报道了中国的经济，中国与缅甸关系，以及中国被错关23年的陈满近日获得自由的消息。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160202_vid_beijing_streetartist" target="bbc-mirror">视频：北京街头废墟展露头角的艺术家</a>
 </h2>
