@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_vatican_china_pope" target="bbc-mirror">教皇方济各：钦佩中国并希望中梵开展对话</a>
+</h2>
+<p>罗马天主教皇方济各表示，他尊重中国、中国的文化及在全球的角色地位，并期望中国与梵蒂冈开展对话，求同存异。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_china_xinjiang_prisoners" target="bbc-mirror">中国对新疆11名“危害国安”罪犯减刑</a>
 </h2>
 <p>中国当局对新疆11名“危害国家安全”罪犯获减刑。 官媒新华社说，“他们部分曾是恐怖组织头目，也有犯罪集团的首要分子。 ”</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160202_press_review" target="bbc-mirror">英媒：中国“让全球放贷人失去信心”</a>
 </h2>
 <p>英国报章周二报道了中国的经济，中国与缅甸关系，以及中国被错关23年的陈满近日获得自由的消息。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_profile_ted_cruz" target="bbc-mirror">美国大选：共和党黑马总统候选人克鲁兹</a>
-</h2>
-<p>仅两年前，克鲁兹还是个不为人所知的刚出炉的德克萨斯州参议员。今天，它是美国共和党最炙手的总统竞选提名人之一。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
