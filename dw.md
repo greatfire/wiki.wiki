@@ -17,6 +17,38 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HnQL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">Alphabet挤下苹果 市值跃升全球之冠</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）2015年最后三个月，Alphabet赚进了近50亿美元，增长达5%。这样的涨幅甚至超过股市投资者的预期。Alphabet本周公布了2015年第四季度的财报，数据显示该公司的股价呈现上升趋势，涨幅超过5%至794美元。Alphabet的营收同比增长18%，达到213.3亿美元。</p>
+<p>
+Alphabet在2015年全年共进帐745亿美元，2014年时还只有657亿美元。备受关注的谷歌母公司的广告收益同比增加17%至190.8亿美元。</p>
+<p>
+Alphabet的成长远超过分析家预测。此前外界对Alphabet在谷歌进行结构改组后首次发布的财务报告皆屏息以待。网络巨头谷歌去年八月突然宣布全面重组公司，成立Alphabet母公司，并且在10月完成改组。</p>
+<p>
+<b>股市开盘便可见分晓</b></p>
+<p>
+Alphabet周二的盘后交易价格更令投资者欣喜若狂。其收市后交易股价上升6%，市值增至5540亿美元，超越迄今的市值冠军苹果公司的5340亿美元。若两家公司晚间能以今日收市后的水准开价，Alphabet便能正式超越苹果，跃升为"全球最值钱公司"。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19017901/19017741" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19017741_404,00.jpg" alt="USA Alphabet Börse" title="Alphabet周二的盘后交易价格大幅上扬"></a>
+<p>Alphabet周二的盘后交易价格大幅上扬</p>
+</div> 
+<p>
+谷歌是互联网上雄霸一方的搜寻引擎龙头，开发了许多智能手机都使用的系统程式安卓，并提供电子邮箱Gmail服务。视频网站youtube也隶属于Alphabet旗下。此外，该公司正拓展网上付费服务，同时正对各种未来产品如无人驾驶汽车进行试验，并在网络无法接通的地区尝试热气球互联网服务。</p>
+<p>
+要正式登上"全球最有价值企业"的宝座，Alphabet还必须在美股周二晚间开盘时有亮眼表现。不过从该公司在收市后的交易价格看来，Alphabet距离正式成为市值冠军已经不远。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HnN8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">克鲁兹在艾奥瓦州预选中击败特朗普</a>
 </h2>
 <p>
@@ -50,7 +82,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HnMn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国呼吁中国澄清失踪香港书商下落</a>
 </h2>
@@ -697,84 +729,6 @@ rechts
 <a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E5%B8%8C%E6%9C%9B%E6%88%98%E4%BA%89%E7%BB%93%E6%9D%9F%E5%90%8E%E9%9A%BE%E6%B0%91%E8%83%BD%E5%A4%9F%E5%9B%9E%E5%9B%BD/a-19013869">德国总理默克尔周六称</a>
 ，她希望在叙利亚、伊拉克的战乱结束后，能有大量难民选择回国。</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HmS7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：内地无法律，香港无“两制”？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国人权活动人士唐荆陵以煽动颠覆国家政权罪被判刑五年，台湾《风传媒》发表了他的不上诉声明《不破楼兰终不还─我们将在艰难之地继续战斗》。唐荆陵说，"在法院堂皇的大楼裡，我们可以看到庄严华丽的陈设和装饰，看到衣冠俨然的政府雇员，唯独看不到法律，更看不到正义"；"我们之无罪，正如对我们的关押、侦查、起诉、审判之有罪一样清楚"。</p>
-<p>
-唐荆陵认为，在中国，法的统治之建设尚未开步，也缺乏如此传统，法律技术论的观点就很容易成为误导公众的工具。"持这种观点的人试图让人们相信，凭藉单纯法律技术性和职业性的努力，可以完全在中共当局所设定的框架内实现保卫人权的目标，而无视这个框架本身与人权价值普遍和深刻的对立。这就好像身陷网罗而不自知一般"。</p>
-<p>
-唐荆陵说，法庭是战斗的起点。"尽管看起来双方力量对比如此悬殊，我希望一切嚮往自由的人们，尤其是尚未踏足监狱这一自由战场的人们，不要在这一波攻击面前丧胆"，"我们也要在这艰难之地继续战斗，直至自由的佳音传遍！"</p>
-<p>
-<b>"一国两制"已经告终？</b></p>
-<p>
-政治学者陈永政在香港《端传媒》发表文章《一国两制，于斯终焉？》，认为中共坚决否则掠走，因为一旦承认，那基本上意味着"一国两制"作为一套宪制，已然终结。 而终结之后， 相信"港独"呼声在香港将会进一步成为一股道德号召力量。"'一国两制'已走到存亡的分岔口──又或者，其实我们已经过了这分岔口"。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19014167/18985851" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18985851_401,00.jpg" alt="China Hong Kong Gui Minhai Vermisste Buchhändler" title="陈永政：“李波事件对一国两制已造成深层而巨大的冲击。”"></a>
-<p>陈永政：“李波事件对"一国两制"已造成深层而巨大的冲击。”</p>
-</div> <p>
-陈永政说，李波事件已严重破坏香港的言论自由，直接威胁人身安全的做法可以很容易造成寒蝉效应，已令部分书商收起关于内地的政治书籍，以后出于恐惧的自我审查必然会更加严重。这种恐惧，正好反映出李波事件对"一国两制"已造成深层而巨大的冲击。若内地政府部门可以绕过"一国两制"、《基本法》及香港法律，直接掳走香港公民到内地，以施行内地法律， 那在政治现实上，内地法律已经等同在香港实施。"一国两制"作为一套宪制安排其实经已终结。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A2%99%E5%A4%96%E6%96%87%E6%91%98%E6%89%93%E5%8E%8B%E5%82%AC%E7%94%9F%E6%9B%B4%E5%A4%9A%E6%94%BF%E6%B2%BB%E4%BC%A0%E8%A8%80/a-19001300" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">墙外文摘：打压催生更多政治传言</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>香港铜锣湾书店事件之后，香港如何保护言论自由？两岸关系怎样化解危机，维持和平稳定？ (24.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A2%99%E5%A4%96%E6%96%87%E6%91%98%E5%8F%B0%E6%B9%BE%E6%80%BB%E7%BB%9F%E5%B9%B6%E4%B8%8D%E5%A5%BD%E5%BD%93/a-18985248" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">墙外文摘：台湾总统并不好当</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>评论普遍认为，蔡英文当选台湾总统之后，面临着前所未有的压力。 (17.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A2%99%E5%A4%96%E6%96%87%E6%91%98%E4%B8%A4%E5%B2%B8%E9%83%BD%E5%B0%86%E8%BF%8E%E6%9D%A5%E5%A4%A7%E5%8F%98%E5%8C%96/a-18969992" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">墙外文摘：两岸都将迎来大变化？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>有评论认为，台湾大选将造就两岸政治史上的历史剧变，而中国大陆的经济面临前所未有的风险。 (10.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A2%99%E5%A4%96%E6%96%87%E6%91%98%E4%B9%A6%E5%BA%97%E8%80%81%E6%9D%BF%E4%BD%95%E5%A4%84%E8%BF%8E%E6%96%B0%E5%B9%B4/a-18956169" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">墙外文摘：书店老板何处迎新年？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>香港铜锣湾书店五人失联失踪不同寻常，本土意识能否抗衡政治高压？“马习会”能否进入诺贝尔和平奖的殿堂？ (03.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>陈永政认为，在"两制"被毁后，香港人在道义上便再无责任接受"一国"了。"港人绝无责任继续视中国为合法政权；若我们仍然相信人生而自由，无任何人或政权与生俱来有权管辖其他人，在'社会契约'被撕毁后，香港人要推动独立，在道义上更无问题"。</p>
-<p>
-<b>中共"蓄意拙劣"以显示体制权力？</b></p>
-<p>
-香港《信报》特约评论员练乙铮发表文章《 掳人：并非侮辱港人智慧，而是党官"蓄意拙劣"》，认为 铜锣湾书店五人失踪╱被掳事件继续燃烧，大陆公安的处理手法十分生硬拙劣。他说，中共的表演能力其实非常高，"如果它要在铜锣湾书店事件及所有其他无数次包括刘晓波、李旺阳等打杀事件里把事情做得天衣无缝教世人看了口服心服，非无可能"。</p>
-<p>
-练乙铮说，在"法治"、"人权"等方面表演和表述上的蓄意拙劣，才是"后极权"国家的最佳选择：它就是要你不相信它说的一套是真的，就是要令你知道那不过是一场表演，而且要你知道，在薄薄的皮相下面，就是雷霆万钧、对任何个人或小团体而言都是毁灭性的党国暴力。不怕大众指摘无视法治，只因为政权高调无视法治，才更显其体制权力。</p>
-<p>
-<i>[</i><i>摘编自其它媒体，不代表德国之声观点</i><i>]</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>

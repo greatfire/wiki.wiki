@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160202/c02hui/" target="nyt-mirror">中国回族穆斯林的生活：管制宽松，相对自由</a>
+</h2>
+<p>与新疆的维吾尔族不同，回族人过着另一种生活：更少的冲突，更多的宗教和社会自由。他们忠于中共，不跨越政治界限。共产党想把回族塑造成通向穆斯林世界的商业使节。                Adam Dean for The New York Times                去年10月，宁夏吴忠市板桥道堂的回族学生在晚祷之前。                                    Adam Dean for The New York Times                    在临夏县附近的大塬顶村，回族牧羊人赶羊回家。                       ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160202/c02whatowatch/" target="nyt-mirror">艾奥瓦的游戏规则，时报记者讲给你听</a>
 </h2>
 <p>艾奥瓦州预选会是全美国第一个投票的地方，在人气走势、新闻媒体的关注和捐赠者的青睐等方面发挥了举足轻重的作用。本文回答了有关艾奥瓦州预选会的一些常见问题。                Max Whittaker for The New York Times                艾奥瓦州预选会之前的最后一个周末，伯尼·桑德斯参议员的支持者在得梅因拉票，留下了一张宣传单。                                    Eric Thayer for The New York Times                    周日，泰德·克鲁兹在艾奥瓦州厄本代尔的竞...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160201/t01chinahockey/" target="nyt-mirror">中国少年在美国追逐“冰球梦”</a>
 </h2>
 <p>刚满19岁的宋安东去年成为NHL首位中国球员。十年前，他和一群同伴无意间掀起了中国的冰球热，如今他们仍然在美国为梦想奋斗。这些明日之星能否改变中国冰球的未来？                Gretchen Ertl for The New York Times                本月，出生于中国的宋安东代表他所在的马萨诸塞州安多佛菲利普斯学院打冰球比赛。他被纽约岛人冰球队选中。                                    Gretchen Ertl for The New York Times                    菲利普斯学院的另一名球...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160201/c01grant/" target="nyt-mirror">神童能改变世界吗？虎妈请先学会放手</a>
-</h2>
-<p>你无法通过设计让一个孩子变得有创造力。如果你希望自己的孩子能给世界带来前所未有的观念，你需要让他们追寻自己的激情，而不是你的。                Brian Chippendale                                他们2岁学会阅读、4岁演奏巴赫的乐曲、6岁轻松地学会微积分、8岁讲一口流利的外语。同学对他们嫉妒不已；他们的父母则仿佛中了大奖而欢欣鼓舞。不过，借用T·S·艾略特(T. S. Eliot)的诗句，他们的职业生涯往往并不会以“一声巨响”告终，而是以“一阵呜咽”作结。我们可以看看为具有科学天赋的美国高中生设置的至高荣誉西屋科学奖(Westingh...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
