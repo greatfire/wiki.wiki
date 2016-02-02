@@ -69,7 +69,7 @@
 </h2>
 <p>马来西亚拒绝来自瑞士的有关“一马基金”数十亿美元可能被盗的指控。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_tw-legislative_yuan_future" target="bbc-mirror">台立法院提前至19日开议 称将”公开透明“</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>仅两年前，克鲁兹还是个不为人所知的刚出炉的德克萨斯州参议员。今天，它是美国共和党最炙手的总统竞选提名人之一。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160202_vid_beijing_streetartist" target="bbc-mirror">视频：北京街头废墟展露头角的艺术家</a>
 </h2>
