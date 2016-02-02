@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_china_xinjiang_prisoners" target="bbc-mirror">中国对新疆11名“危害国安”罪犯减刑</a>
+</h2>
+<p>中国当局对新疆11名“危害国家安全”罪犯获减刑。 官媒新华社说，“他们部分曾是恐怖组织头目，也有犯罪集团的首要分子。 ”</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_us_defence_russia" target="bbc-mirror">美国将增加在欧洲军费开支应对俄国挑战</a>
 </h2>
 <p>美国国防部长卡特发表讲话说，美国在过去25年都没有对俄罗斯的挑战感到担忧，但是现在不得不担心这个问题。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>台湾立法院2日首度开放媒体拍摄“朝野协商”，并决议将开议日由23日提前至19日，破除长年“黑箱政治”印象。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160202_bp_cuts" target="bbc-mirror">利润下跌 英国石油公司宣布裁员3千人</a>
 </h2>
@@ -123,17 +129,11 @@
 </h2>
 <p>英国报章周二报道了中国的经济，中国与缅甸关系，以及中国被错关23年的陈满近日获得自由的消息。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_profile_ted_cruz" target="bbc-mirror">美国大选：共和党黑马总统候选人克鲁兹</a>
 </h2>
 <p>仅两年前，克鲁兹还是个不为人所知的刚出炉的德克萨斯州参议员。今天，它是美国共和党最炙手的总统竞选提名人之一。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160202_vid_beijing_streetartist" target="bbc-mirror">视频：北京街头废墟展露头角的艺术家</a>
-</h2>
-<p>北京在过去几十年里城市风貌变化巨大。自从2008年奥运会以来，北京城的变化一直没有停止。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
