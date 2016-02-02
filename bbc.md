@@ -27,7 +27,7 @@
 </h2>
 <p>据日本媒体报道，为了防备朝鲜发射弹道导弹，日本政府部署了宙斯盾舰和地对空拦截导弹“爱国者-3”的“两段”迎击态势。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_salvador_taiwan_florez_death" target="bbc-mirror">萨尔瓦多前总统病逝 涉嫌收受台湾献金案终止</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>车臣领导人卡德罗夫一直指责普京的反对派同西方勾结，他最新发表的视频被认为是他对普京反对派卡西亚诺夫直接发出的死亡威胁。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160201_uk_muslim_woman_sentence" target="bbc-mirror">携子加入“伊斯兰国” 英国妇女获刑六年</a>
 </h2>
