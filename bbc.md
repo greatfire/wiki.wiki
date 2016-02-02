@@ -51,7 +51,7 @@
 </h2>
 <p>韩国女人舍得花钱，为肌肤无暇付出巨大代价和努力；韩国商家勇于研发，创新化妆品走向世界，在美国引起一阵“韩流”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_aiweiwe_imitate_syria_toddler" target="bbc-mirror">艾未未用行为艺术演绎欧洲难民潮引关注</a>
 </h2>
