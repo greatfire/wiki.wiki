@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_tw-legislative_yuan_future" target="bbc-mirror">台立法院提前至19日开议 称将”公开透明“</a>
+</h2>
+<p>台湾立法院2日首度开放媒体拍摄“朝野协商”，并决议将开议日由23日提前至19日，破除长年“黑箱政治”印象。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160202_bp_cuts" target="bbc-mirror">利润下跌 英国石油公司宣布裁员3千人</a>
+</h2>
+<p>石油业巨头公司英国石油（BP）公布年度核心利润减半消息后宣布最新裁员决定。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_nkorea_china_diplomacy" target="bbc-mirror">中国朝鲜半岛事务特使武大伟抵达平壤</a>
 </h2>
 <p>中国政府朝鲜半岛事务特别代表武大伟周二抵达朝鲜首都平壤，这次访问正值以美国为首的国际社会试图对朝鲜进行制裁之际。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_japan_nkorea_missile_alert" target="bbc-mirror">日本自卫队加强警戒 防备朝鲜发射导弹</a>
 </h2>
 <p>据日本媒体报道，为了防备朝鲜发射弹道导弹，日本政府部署了宙斯盾舰和地对空拦截导弹“爱国者-3”的“两段”迎击态势。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_salvador_taiwan_florez_death" target="bbc-mirror">萨尔瓦多前总统病逝 涉嫌收受台湾献金案终止</a>
-</h2>
-<p>任内因收受台湾政治献金而被以挪用公款起诉的萨尔瓦多前总统弗朗西斯科·弗洛雷斯1月30日深夜因脑梗去世，享年56岁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_china_fraud_arrest" target="bbc-mirror">“e租宝”非法集资500亿涉案90万人</a>
-</h2>
-<p>中国当局逮捕了20多名被指组织庞氏骗局嫌疑人，这些人被指一年半内非法吸收资金500多亿元，90万受害投资人遍布全国31个省市区。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
