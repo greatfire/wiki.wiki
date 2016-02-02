@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160202_coc_china_garbage_sort" target="bbc-mirror">大家谈中国： 垃圾分类成“马拉松”缘于“药不对症”</a>
+</h2>
+<p>“史上最严”的垃圾分类法规，竟然成了史上最罕见的“一地鸡毛”，不仅政府没有面子，就是连法规也没有面子，这让法规和政府尊严很受伤。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_airstrike_is_radio" target="bbc-mirror">美军空袭阿富汗 “伊斯兰国”电台被炸毁</a>
 </h2>
 <p>美国和阿富汗的官员表示，美军对阿富汗东部地区进行的空袭炸毁了一个由“伊斯兰国”（IS）使用的广播电台。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_hongkong_beijing_media_merge" target="bbc-mirror">中共驻香港报章文汇大公落实合并</a>
 </h2>
 <p>中共港澳工委控制的香港《文汇报》和《大公报》宣布成立报业集团，此前亲民主派报章的传言得到证实。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_taiwan_legislature_speaker_wang" target="bbc-mirror">特写：17年议长卸任  回顾王金平立委生涯</a>
-</h2>
-<p>台湾现任最资深立委王金平，同时也是任期最长的国会议长。来看看他如何成为叱咤国会的风云人物。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
