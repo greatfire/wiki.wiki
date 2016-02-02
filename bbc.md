@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_china_mortgage" target="bbc-mirror">刺激楼市 中国下调部分城市房贷首付比例</a>
+</h2>
+<p>此举被认为是支撑中国家庭购房市场的最新举措。一些分析说，首付下调可将水引入实体经济。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_aiweiwe_imitate_syria_toddler" target="bbc-mirror">艾未未用行为艺术演绎欧洲难民潮引关注</a>
 </h2>
 <p>在为印度最大的英文杂志《今日印度》拍摄的一张照片中，艾未未模仿库迪的姿势，面朝下手掌朝上趴在希腊莱斯博斯岛的一片碎石沙滩上。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>美国艾奥瓦州候选人争取赢得提名参加今年11月举行的美国大选的初选投票已经开始。德克萨斯州参议员克鲁兹（Ted Cruz）预计将在共和党初选中胜出。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_netherland_eagle_drone" target="bbc-mirror">面临空中威胁 荷兰训练老鹰捕捉无人机</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_shell_chinese_malaysia" target="bbc-mirror">中国私有油企收购壳牌马来炼油公司股份</a>
 </h2>
 <p>荷兰皇家壳牌公司周一（2月1日）表示，以6630万美元的价格将其在马来西亚炼油公司的股份出售给一家中国私有炼油企业。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160201_video_myanmar_parliament_drone" target="bbc-mirror">无人机航拍缅甸新议会楼群</a>
-</h2>
-<p>通过去年11月民主选举产生的缅甸新议会周一开幕，并将很快选出更多国家的重要职位。BBC记者带你鸟瞰缅甸壮观的议会楼群。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
