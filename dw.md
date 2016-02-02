@@ -192,7 +192,7 @@ Alphabet周二的盘后交易价格更令投资者欣喜若狂。其收市后交
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HnN8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">克鲁兹在艾奥瓦州预选中击败特朗普</a>
 </h2>
