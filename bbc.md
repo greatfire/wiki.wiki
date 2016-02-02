@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_us_elections_2016_iowa" target="bbc-mirror">2016美国总统大选：艾奥瓦州初选投票开始</a>
+</h2>
+<p>美国艾奥瓦州候选人争取赢得提名参加今年11月举行的美国大选的初选投票已经开始。德克萨斯州参议员克鲁兹（Ted Cruz）预计将在共和党初选中胜出。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_netherland_eagle_drone" target="bbc-mirror">面临空中威胁 荷兰训练老鹰捕捉无人机</a>
 </h2>
 <p>荷兰警察训练老鹰捕捉空中的非法无人机。无人机使用越来越频繁，而且还发生多起无人机险些同飞机相撞的事故。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160201_eu_britain" target="bbc-mirror">去还是留？英国欧盟谈判进入“关键”阶段</a>
 </h2>
 <p>英国欧盟去留问题谈判，周一继续进行。英国的四大诉求究竟能否取得进展？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_china_army_reform" target="bbc-mirror">中国军改新举措：七大军区改为五大战区</a>
-</h2>
-<p>中国领导人习近平在军方军战区成立大会上发表讲话讲话，强调中国共产党对军队的绝对领导，要求各战区“不折不扣执行党中央和中央军委命令指示”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
