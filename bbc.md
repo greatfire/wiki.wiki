@@ -21,13 +21,19 @@
 </h2>
 <p>来自韩国媒体的消息称，朝鲜当局已向国际海事组织通报，称其正计划本月发射火箭搭载的地球观测卫星。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_north_korea_satellite_launch" target="bbc-mirror">半岛局势：朝鲜计划本月“发射卫星”</a>
+</h2>
+<p>国际海事组织接获朝鲜通报，将在本月发射一枚地球观测卫星。外界普遍认为，朝鲜发射卫星，实际是试射远程导弹。</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_north_korea_satellite_launch" target="bbc-mirror">朝鲜计划本月“发射卫星”</a>
 </h2>
 <p>来自韩国媒体的消息称，朝鲜当局已向国际海事组织通报，称其正计划本月发射火箭搭载的地球观测卫星。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_japan_tokyo_handstraps" target="bbc-mirror">东京警方追捕神秘铁路车厢扶手窃贼</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160202_china_one_child_policy_drama" target="bbc-mirror">BBC剧集《独生子女》将于二月首播</a>
 </h2>
 <p>日前，BBC电视2台在伦敦举行了三集电视连续剧One Child《独生子女》媒体看片会。该片制片人、编剧、导演及主演均悉数到场。</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_heritage_report_freedom" target="bbc-mirror">2016经济自由度排名出炉 香港蝉联榜首</a>
-</h2>
-<p>美国传统基金会发表了2016年经济自由度指数排名，香港连续22年登顶全球最自由经济体位置。中国大陆排名第144名。</p>
 <p>
 	<small> ============== 8小时前</small>
 </p>
