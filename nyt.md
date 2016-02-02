@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160202/t02table/" target="nyt-mirror">当电影人来敲门：对话作家沃克与托宾</a>
+</h2>
+<p>沃克的《紫色》曾被斯皮尔伯格翻拍成电影，托宾《布鲁克林》的改编版今年也获得三项奥斯卡提名。两人近日共进午餐，聊电影人是怎么找上门的，以及现实生活如何影响了写作。                Peter Earl McCollough for The New York Times                科尔姆·托宾和爱丽丝·沃克得以亲见自己的书在大屏幕上或舞台上重获新生。                                    Peter Earl McCollough for The New York Times                    爱丽丝·沃克的作品...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160202/c02iht-edchappatte/" target="nyt-mirror">去丹麦避难竟然收费（漫画）</a>
 </h2>
 <p>丹麦通过法律，要求进入丹麦的难民上缴贵重财物，用于支付在该国逗留期间产生的费用。丹麦的难民政策引发了批评。                                                进门交费：这个国家不让空着手去。相关文章:艾未未宣布撤展，抗议丹麦难民政策欧盟将向土耳其提供30亿欧元以安置难民德国促使难民尽快就业以融入社会纽约时报中文网 国际纵览...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160201/c01heng/" target="nyt-mirror">谁来教训朝鲜？</a>
 </h2>
 <p>朝鲜在发展核武器的道路上稳步前进，现有的国际制裁并未见效。美国呼吁中国对朝采取更强硬措施，并警告否则将考虑在韩国加强防空部署。                                                美国呼吁中国采取更有效措施遏制朝鲜的核野心。相关文章:美国考虑加强对朝鲜制裁韩国要求北京积极约束朝鲜纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160201/c01chinapoppy/" target="nyt-mirror">中国再次查禁鸦片，这次是在中餐馆</a>
-</h2>
-<p>新华社报道，全国至少有36家餐馆被查出在食品中添加罂粟壳等违规成分。官员发现，罂粟壳往往用在重口味的菜肴里，比如在火锅店、烤鱼店或炸鸡店。                Mark Schiefelbein/Associated Press                胡大火锅餐饮连锁公司在北京的一家分店。中国至少有36家餐馆因在调味料中非法使用罂粟壳遭到调查，胡大就是其中之一。                北京——这不是什么秘密，嗜好中餐的人往往会觉得它令人上瘾。谈到四川花椒的麻味，或者云南的酸菜时，他们的向往之情常常溢于言表。中国至少有36家餐馆在使人上瘾这条路上更进一步，跨越了法律的界...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
