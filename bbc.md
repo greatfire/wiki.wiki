@@ -21,7 +21,7 @@
 </h2>
 <p>荷兰警察训练老鹰捕捉空中的非法无人机。无人机使用越来越频繁，而且还发生多起无人机险些同飞机相撞的事故。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_japan_nkorea_missile_alert" target="bbc-mirror">日本自卫队加强警戒 防备朝鲜发射导弹</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>在英国同欧盟国家就英国对欧盟成员国资格举行会谈的“关键”一天，英国声称取得了“进展” ，但是还有“更多工作要做”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160201_uk_china_cny_celebrations" target="bbc-mirror">百家华社举办首届全英华侨华人新春团拜会</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>英国欧盟去留问题谈判，周一继续进行。英国的四大诉求究竟能否取得进展？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_china_army_reform" target="bbc-mirror">中国军改新举措：七大军区改为五大战区</a>
 </h2>
