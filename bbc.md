@@ -69,7 +69,7 @@
 </h2>
 <p>在英国同欧盟国家就英国对欧盟成员国资格举行会谈的“关键”一天，英国声称取得了“进展” ，但是还有“更多工作要做”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160201_uk_china_cny_celebrations" target="bbc-mirror">百家华社举办首届全英华侨华人新春团拜会</a>
 </h2>
