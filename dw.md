@@ -17,6 +17,80 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ho0K?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾未未模仿叙男童溺毙照 关注难民议题</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）2015年9月，三岁的叙利亚男童阿兰·库尔迪（Aylan Kurdi）在随家人乘船前往希腊的途中溺毙。阿兰的小身躯趴在海滩上的照片在全球引起哗然，中国知名艺术家艾未未也受到了震动。目前生活在柏林的艾未未曾多次因为艺术创作登上媒体版面，但他模仿小阿兰趴在海滩的照片却让一些人觉得做得太过火。</p>
+<p>
+这张模仿难民儿童溺毙的照片在网上被多次转贴，并且出现了两极的评价。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="de" dir="ltr"><a href="https://twitter.com/aiww">@aiww</a> hat den Strand der ethischen Grenze erreicht. Und kommt mir jetzt nicht mit "Kontroverse Kunst" <a href="https://twitter.com/hashtag/auweiweia?src=hash">#auweiweia</a> <a href="https://t.co/7I42rG8R9N">https://t.co/7I42rG8R9N</a></p>— Tanja Haeusler (@elektrotanja) <a href="https://twitter.com/elektrotanja/status/693781667291533312">January 31, 2016</a>
+</blockquote>
+
+</div>
+</div>
+
+<p>
+一名推特用户写道，"艾未未触碰了伦理的边界，我甚至不认为这是'争议性艺术'"。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="de" dir="ltr">Wer einen toten Flüchtling spielt, hat die Kontrolle über sein Leben verloren, <a href="https://twitter.com/aiww">@Aiww</a>. <a href="https://t.co/JItBnwQA3d">https://t.co/JItBnwQA3d</a> <a href="https://t.co/AkUFGM19LY">pic.twitter.com/AkUFGM19LY</a></p>— Alexander Nabert (@Nabertronic) <a href="https://twitter.com/Nabertronic/status/694108183418265600">February 1, 2016</a>
+</blockquote>
+
+</div>
+</div>
+
+<p>
+另一名推特使用者认为，"模仿死亡的难民，这样的人失去了对自己人生的控制。"</p>
+<p>
+这张摄于希腊莱斯沃斯岛（Lesbos）是摄影师乔拉（Rohit Chawla）为《今日印度》杂志（India Today）所拍摄。除了批评意见外，也有部分网民认为艾未未的照片充满张力，让人们不忘难民的悲惨命运。推特用户Sadaf Zuberi便写道："不是所有影像都能撼动世界……艾未未对叙利亚难民悲剧的最新回应是多么具有震撼力。"</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="en" dir="ltr">Not every image can shake the world..... <a href="https://twitter.com/aiww">@aiww</a> latest response to the Syrian migrant tragedy, so powerful <a href="https://t.co/CztVrgfDWf">https://t.co/CztVrgfDWf</a></p>— Sadaf Zuberi (@sadafzuberi) <a href="https://twitter.com/sadafzuberi/status/694448221003841536">February 2, 2016</a>
+</blockquote>
+
+</div>
+</div>
+
+<p>
+艾未未在接受媒体采访时表示，艺术表达应该是"更趋近于人性而非政治"。他还批评，同样的悲剧正不断重演。艾未未强调，拍摄这张照片是为了再次提醒人们难民所面临的危机。</p>
+<p>
+在随家人前往希腊途中，阿兰·库尔迪与五岁的哥哥和母亲一同溺毙。许多难民在逃难途中也遭遇了相同命运。阿兰陈尸海滩的照片几乎成为难民危机的悲剧象征。</p>
+<p>
+<b>艾未未在丹麦撤展抗议</b></p>
+
+<p>
+不到一周前，艾未未为抗议丹麦政府收紧难民政策，撤除了在丹麦奥胡斯博物馆（Aros Museum）和哥本哈根林冠艺术基金会（Faurschou Foundation）艺廊中的展品。丹麦议会上周二通过了一项法律草案，要求避难申请者上缴身上价值超过1万克朗(合1340欧元)的财物。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19020132/19008816" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19008816_401,00.jpg" alt="Griechenland Ai Weiwei hilft Flüchtlinge bei Lesbos" title="艾未未在莱斯博斯岛关注难民议题"></a>
+<p>艾未未在莱斯博斯岛关注难民议题</p>
+</div> 
+<p>
+艾未未批评："这样的政治举措基本上只是对个人尊严的羞辱。"上述两家博物馆则对艾未未的立场表示支持。</p>
+<p>
+艾未未称："这些人饥寒交迫地到来，只是想逃离战争。这并不意味着他们必须身无分文地活着。他们不是乞丐。这攸关着人的尊严。"</p>
+<p>
+难民危机目前已成为艾未未艺术创作的重要主题。随着二战以来最大难民潮爆发，艾未未不久前在莱斯博斯岛成立了一间工作室。他希望与难民在当地合作进行不同的项目。</p>
+<p>
+"亲自到这里来并且成为事件的一份，这很重要。"艾未未如是说。他计划今年多次前往莱斯博斯岛，就近关注难民议题。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HnS3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">年年庆祝狂欢节 今年警察特别多</a>
 </h2>
 <p>
@@ -691,34 +765,6 @@ rechts
 中国在亚投行中拥有26.06%的投票权，也就是说相当于拥有否决权。一共有四分之三的表决权都留给了亚洲国家。印度拥有7.5%，俄罗斯5.9%。德国则拥有4.1%的表决权，为银行的启动资本出资9亿美元。在2016到2019年之间，柏林还将提供36亿美元的贷款担保。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HmhP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸召开新议会 开启政治历史新纪元</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）数以百计的新代表参加了周一缅甸召开的新一届联邦议会。议会将选出该国50年多来第一个民选政府。由70岁诺贝尔奖得主昂山素季领导的"全国民主联盟(NLD)"在去年11月该国举行的大选中赢得80%的议会席位，在上下两院中拥有绝对多数。该党胜选后承诺将改革宪法，减少军队的政治权力。</p>
-<p>
-尽管如此，改革仍面临阻力。"全国民主联盟"议员奈帝（Nyein Thit）对法新社表示，"我们将共同致力于缅甸的人权、民主与和平。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19015115/18973062" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18973062_401,00.jpg" alt="Myanmar Friedensgespräche Aung San Suu Kyi" title="昂山素季曾被软禁15年"></a>
-<p>昂山素季曾被软禁15年</p>
-</div> <p>
-周一举行的新一届议会上，下议院首先选出了下议院议长--"全国民主联盟"的温敏（Win Myint）。据称，温敏曾以民族代表身份在1990年大选、2012年补选和2015年的大选中胜出，赢得议会内一席位。之前，他曾参加过昂山素季和总统吴登盛的会谈。</p>
-<p>
-另外，根据宪法，议会中仍有约四分之一的席位留给军方。军职人员占据缅甸政府重要部门也是不争的事实。</p>
-<p>
-由于目前宪法的限制，昂山素季不能担任总统一职，不过她曾表示参与幕后决策。</p>
-<p>
-新议会的一个重要任务是选举总统，总统一职将由军方、上、下议院各提名一位候选人，再由全体议员投票选出。而现任总统吴登盛将于三月底下台，由新议会选举产生的新总统及其组建的新政府随后宣誓就职。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
