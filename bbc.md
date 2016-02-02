@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_us_defence_russia" target="bbc-mirror">美国将增加在欧洲军费开支应对俄国挑战</a>
+</h2>
+<p>美国国防部长卡特发表讲话说，美国在过去25年都没有对俄罗斯的挑战感到担忧，但是现在不得不担心这个问题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_north_korea_satellite_launch" target="bbc-mirror">朝鲜计划本月发射卫星</a>
 </h2>
 <p>来自韩国媒体的消息称，朝鲜当局已向国际海事组织通报，称其正计划本月发射火箭搭载的地球观测卫星。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>美国和阿富汗的官员表示，美军对阿富汗东部地区进行的空袭炸毁了一个由“伊斯兰国”（IS）使用的广播电台。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_health_asia_zika" target="bbc-mirror">特稿：为何亚洲也必须提防兹卡病毒？</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>石油业巨头公司英国石油（BP）公布年度核心利润减半消息后宣布最新裁员决定。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_nkorea_china_diplomacy" target="bbc-mirror">中国朝鲜半岛事务特使武大伟抵达平壤</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160202_vid_beijing_streetartist" target="bbc-mirror">视频：北京街头废墟展露头角的艺术家</a>
 </h2>
 <p>北京在过去几十年里城市风貌变化巨大。自从2008年奥运会以来，北京城的变化一直没有停止。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160202_china_one_child_policy_drama" target="bbc-mirror">BBC剧集《独生子女》将于二月首播</a>
-</h2>
-<p>日前，BBC电视2台在伦敦举行了三集电视连续剧One Child《独生子女》媒体看片会。该片制片人、编剧、导演及主演均悉数到场。</p>
 <p>
 	<small> ============== 9小时前</small>
 </p>
