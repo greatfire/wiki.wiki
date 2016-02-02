@@ -49,7 +49,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ho7h?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">力阻英国退欧 欧盟再次让步</a>
 </h2>
@@ -236,7 +236,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ho0K?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾未未模仿叙男童溺毙照 关注难民议题</a>
 </h2>
@@ -432,7 +432,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HnQy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">厦门副市长李栋梁被双开</a>
 </h2>

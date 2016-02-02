@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_japan_tokyo_handstraps" target="bbc-mirror">东京警方追捕神秘铁路车厢扶手窃贼</a>
+</h2>
+<p>日本东京铁路和地铁车厢内数百个不值钱的胶环扶手失窃，警方正在追查这一离奇的案子。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/02/160202_hkreview_homeless" target="bbc-mirror">香港观察：露宿者面临的生存困境</a>
 </h2>
 <p>香港无家可归的露宿者逐年增加，目前未看到政府有任何改善情况的对策，在这个冬天，天寒，人心更寒。</p>
@@ -52,6 +58,12 @@
 <p>美国和阿富汗的官员表示，美军对阿富汗东部地区进行的空袭炸毁了一个由“伊斯兰国”（IS）使用的广播电台。</p>
 <p>
 	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_health_asia_zika" target="bbc-mirror">特稿：为何亚洲也必须提防兹卡病毒？</a>
+</h2>
+<p>世卫组织宣布将兹卡病毒列为全球紧急公共卫生事件。在兹卡病毒肆虐南美同时，科学家们也提醒亚洲人也应提高警惕。</p>
+<p>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_malaysia_1mdb" target="bbc-mirror">马来西亚拒绝“一马基金”巨款被盗指控</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>美国传统基金会发表了2016年经济自由度指数排名，香港连续22年登顶全球最自由经济体位置。中国大陆排名第144名。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_profile_hongkong_beijing_newspapers" target="bbc-mirror">新闻焦点：香港两大“左报”——《文汇报》与《大公报》</a>
-</h2>
-<p>中共港澳工委控制的香港《文汇报》和《大公报》宣布成立报业集团，BBC中文网为您介绍这两份“香港左报”的发展历程。</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_china_mortgage" target="bbc-mirror">刺激楼市 中国下调部分城市房贷首付比例</a>
-</h2>
-<p>此举被认为是支撑中国家庭购房市场的最新举措。一些分析说，首付下调可将水引入实体经济。</p>
-<p>
-	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
