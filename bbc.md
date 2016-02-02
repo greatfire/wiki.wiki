@@ -75,13 +75,13 @@
 </h2>
 <p>一名携子前往叙利亚、加入“伊斯兰国”（IS）的英国穆斯林妇女周一（2月1日）被判刑6年。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160201_uk_muslim_woman_sentence" target="bbc-mirror">携子加入伊斯兰国 英国妇女获刑六年</a>
 </h2>
 <p>一名携子前往叙利亚、加入伊斯兰国（IS）的英国穆斯林妇女周一（2月1日）被判刑6年。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/02/160201_manchester_city_boss" target="bbc-mirror">曼城俱乐部签约新主教练瓜迪奥拉</a>
 </h2>
