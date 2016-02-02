@@ -27,7 +27,7 @@
 </h2>
 <p>中共港澳工委控制的香港《文汇报》和《大公报》宣布成立报业集团，此前亲民主派报章的传言得到证实。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_taiwan_legislature_speaker_wang" target="bbc-mirror">特写：17年议长卸任  回顾王金平立委生涯</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国当局逮捕了20多名被指组织庞氏骗局嫌疑人，这些人被指一年半内非法吸收资金500多亿元，90万受害投资人遍布全国31个省市区。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_who_zika_emergency" target="bbc-mirror">WHO宣布兹卡病毒列为全球紧急公共卫生事件</a>
 </h2>
