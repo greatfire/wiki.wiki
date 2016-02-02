@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_airstrike_is_radio" target="bbc-mirror">美军空袭阿富汗 “伊斯兰国”电台被炸毁</a>
+</h2>
+<p>美国和阿富汗的官员表示，美军对阿富汗东部地区进行的空袭炸毁了一个由“伊斯兰国”（IS）使用的广播电台。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_malaysia_1mdb" target="bbc-mirror">马来西亚拒绝“一马基金”巨款被盗指控</a>
 </h2>
 <p>马来西亚拒绝来自瑞士的有关“一马基金”数十亿美元可能被盗的指控。</p>
@@ -51,11 +57,17 @@
 </h2>
 <p>随着美国电视连续剧《纸牌屋》在全球的风靡，原作者迈克尔. 道布斯勋爵这个真正的《纸牌屋》之父也终于揭开神秘面纱，走入大家的视线。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160202_press_review" target="bbc-mirror">英媒：中国“让全球放贷人失去信心”</a>
 </h2>
 <p>英国报章周二报道了中国的经济，中国与缅甸关系，以及中国被错关23年的陈满近日获得自由的消息。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_profile_ted_cruz" target="bbc-mirror">美国大选：共和党黑马总统候选人克鲁兹</a>
+</h2>
+<p>仅两年前，克鲁兹还是个不为人所知的刚出炉的德克萨斯州参议员。今天，它是美国共和党最炙手的总统竞选提名人之一。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -99,7 +111,7 @@
 </h2>
 <p>在为印度最大的英文杂志《今日印度》拍摄的一张照片中，艾未未模仿库迪的姿势，面朝下手掌朝上趴在希腊莱斯博斯岛的一片碎石沙滩上。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_us_elections_2016_ted_cruz_iowa" target="bbc-mirror">美国大选：克鲁兹赢得艾奥瓦州共和党初选</a>
 </h2>
@@ -123,19 +135,7 @@
 </h2>
 <p>台湾现任最资深立委王金平，同时也是任期最长的国会议长。来看看他如何成为叱咤国会的风云人物。</p>
 <p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_us_elections_2016_iowa" target="bbc-mirror">2016美国总统大选：艾奥瓦州初选投票开始</a>
-</h2>
-<p>美国艾奥瓦州候选人争取赢得提名参加今年11月举行的美国大选的初选投票已经开始。德克萨斯州参议员克鲁兹（Ted Cruz）预计将在共和党初选中胜出。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_netherland_eagle_drone" target="bbc-mirror">面临空中威胁 荷兰训练老鹰捕捉无人机</a>
-</h2>
-<p>荷兰警察训练老鹰捕捉空中的非法无人机。无人机使用越来越频繁，而且还发生多起无人机险些同飞机相撞的事故。</p>
-<p>
-	<small> ============== 1天前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
