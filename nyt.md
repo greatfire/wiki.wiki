@@ -44,7 +44,19 @@
 </h2>
 <p>丹麦通过法律，要求进入丹麦的难民上缴贵重财物，用于支付在该国逗留期间产生的费用。丹麦的难民政策引发了批评。                                                进门交费：这个国家不让空着手去。相关文章:艾未未宣布撤展，抗议丹麦难民政策欧盟将向土耳其提供30亿欧元以安置难民德国促使难民尽快就业以融入社会纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160202/t02table/" target="nyt-mirror">当电影人来敲门：对话作家爱丽丝·沃克与托宾</a>
+</h2>
+<p>沃克的《紫色》曾被斯皮尔伯格翻拍成电影，托宾《布鲁克林》的改编版今年也获得三项奥斯卡提名。两人近日共进午餐，聊电影人是怎么找上门的，以及现实生活如何影响了写作。                Peter Earl McCollough for The New York Times                科尔姆·托宾和爱丽丝·沃克得以亲见自己的书在大屏幕上或舞台上重获新生。                                    Peter Earl McCollough for The New York Times                    爱丽丝·沃克的作品...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160202/t02snowflake/" target="nyt-mirror">谁说没有两片一模一样的雪花！</a>
+</h2>
+<p>老话说，不存在两片一模一样的雪花。但事实真是这样吗？加州理工学院的一位物理学家希望找到方法，在实验室里去除大自然的不确定性，制作出“同卵双生”的雪花。                Kenneth Libbrecht                这些在同样环境中并排放置生长出来的双胞胎雪花几乎一模一样。                                    Kenneth Libbrecht                    在相同温度和湿度环境中从雪晶培植出来的双胞胎雪花。                                        Kenneth L...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160202/c02tanzania/" target="nyt-mirror">坦桑尼亚偷猎猖獗：不仅屠杀大象还杀人</a>
 </h2>
@@ -135,18 +147,6 @@
 <p>新华社报道，全国至少有36家餐馆被查出在食品中添加罂粟壳等违规成分。官员发现，罂粟壳往往用在重口味的菜肴里，比如在火锅店、烤鱼店或炸鸡店。                Mark Schiefelbein/Associated Press                胡大火锅餐饮连锁公司在北京的一家分店。中国至少有36家餐馆因在调味料中非法使用罂粟壳遭到调查，胡大就是其中之一。                北京——这不是什么秘密，嗜好中餐的人往往会觉得它令人上瘾。谈到四川花椒的麻味，或者云南的酸菜时，他们的向往之情常常溢于言表。中国至少有36家餐馆在使人上瘾这条路上更进一步，跨越了法律的界...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160201/c01iowa/" target="nyt-mirror">艾奥瓦州预选会或为美国总统大选定调</a>
-</h2>
-<p>艾奥瓦州放大了全国对政界权威的反叛情绪，两党代表中大多数选民持边缘意识形态，“非主流”的桑德斯和特朗普因此受益。如果他们在艾奥瓦获胜，很可能改变整个大选走势。                Todd Heisler/The New York Times                周六的时候，伯尼·桑德斯参议员探望了艾奥瓦州查尔斯城的志愿者们。                                    Damon Winter/The New York Times                    周六，唐纳德·特朗普在迪比克举行的竞选活动中向支持者致意。          ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160201/t01malvina/" target="nyt-mirror">在芝加哥看“胡适”：雕塑展上的尴尬种族观</a>
-</h2>
-<p>师从罗丹的马尔维娜在30年代挑选世界各地模特制作了“种族类型”雕像。中国学者胡适成为黄种人代表入选。尽管已被证伪，展览表达的种族存在优劣的观念仍影响着后世。                David Kasnic for The New York Times                这些雕像是马尔维娜·霍夫曼几十年前为菲尔德博物馆创作的，1969年它们被丢进储藏室。如今再次被拿出来展览。（左起）苏格兰的阿瑟·基思爵士；一个身份不明的苏丹女人；芒贝图女人诺博索罗；来自中国东部的胡适。                                    The Field Museum  ...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
