@@ -123,13 +123,13 @@
 </h2>
 <p>中共港澳工委控制的香港《文汇报》和《大公报》宣布成立报业集团，此前亲民主派报章的传言得到证实。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_hongkong_beijing_media_merge" target="bbc-mirror">中共驻香港报章文汇大公落实合并</a>
 </h2>
 <p>中共港澳工委控制的香港《文汇报》和《大公报》宣布成立报业集团，此前亲民主派报章的传言得到证实。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_taiwan_legislature_speaker_wang" target="bbc-mirror">特写：17年议长卸任  回顾王金平立委生涯</a>
 </h2>
