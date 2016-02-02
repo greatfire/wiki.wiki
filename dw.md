@@ -40,7 +40,7 @@
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info 发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hn3C?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科贝尔：现在大家都认识我了</a>
 </h2>
@@ -236,7 +236,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hmws?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日方：拦截两架接近其领空的中国军机</a>
 </h2>
