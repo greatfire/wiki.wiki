@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_taiwan_legislature_speaker_wang" target="bbc-mirror">特写：17年议长卸任  回顾王金平立委生涯</a>
+</h2>
+<p>台湾现任最资深立委王金平，同时也是任期最长的国会议长。来看看他如何成为叱咤国会的风云人物。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_us_elections_2016_iowa" target="bbc-mirror">2016美国总统大选：艾奥瓦州初选投票开始</a>
 </h2>
 <p>美国艾奥瓦州候选人争取赢得提名参加今年11月举行的美国大选的初选投票已经开始。德克萨斯州参议员克鲁兹（Ted Cruz）预计将在共和党初选中胜出。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_us_iowa" target="bbc-mirror">2016美国总统大选：候选人在艾奥瓦州拉票</a>
 </h2>
 <p>有意参选美国总统者们在艾奥瓦州候选人提名投票周一（2月1日）举行之前做最后的努力。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160201_eu_britain" target="bbc-mirror">去还是留？英国欧盟谈判进入“关键”阶段</a>
-</h2>
-<p>英国欧盟去留问题谈判，周一继续进行。英国的四大诉求究竟能否取得进展？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
