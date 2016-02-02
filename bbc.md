@@ -21,13 +21,13 @@
 </h2>
 <p>来自韩国媒体的消息称，朝鲜当局已向国际海事组织通报，称其正计划本月发射火箭搭载的地球观测卫星。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_north_korea_satellite_launch" target="bbc-mirror">朝鲜计划本月“发射卫星”</a>
 </h2>
 <p>来自韩国媒体的消息称，朝鲜当局已向国际海事组织通报，称其正计划本月发射火箭搭载的地球观测卫星。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160202_uk_eu_draft_deal" target="bbc-mirror">卡梅伦：与欧盟谈判取得“实质”成果</a>
 </h2>
@@ -117,19 +117,19 @@
 </h2>
 <p>美国传统基金会发表了2016年经济自由度指数排名，香港连续22年登顶全球最自由经济体位置。中国大陆排名第144名。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_china_mortgage" target="bbc-mirror">刺激楼市 中国下调部分城市房贷首付比例</a>
 </h2>
 <p>此举被认为是支撑中国家庭购房市场的最新举措。一些分析说，首付下调可将水引入实体经济。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160202_fooc_skorea_skincare" target="bbc-mirror">记者来鸿：韩国女性护肤秘方走向世界</a>
 </h2>
 <p>韩国女人舍得花钱，为肌肤无暇付出巨大代价和努力；韩国商家勇于研发，创新化妆品走向世界，在美国引起一阵“韩流”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_world_analysis_iowa_importance" target="bbc-mirror">美国大选：为何艾奥瓦州如此重要？</a>
 </h2>
