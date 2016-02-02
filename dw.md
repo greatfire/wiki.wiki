@@ -17,6 +17,55 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ho6R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">好莱坞+难民危机：柏林电影节开幕在即</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）第66届柏林电影节（2016年2月11日-21日）即将开幕。来自好莱坞、亚洲、欧洲的明星又将在电影节的红毯上熠熠生辉。此外，德国首都的这场盛事还将有为数不少的政治影片呈现给观众。</p>
+<p>
+此次电影节在不同的单元中将展映约400部作品。主竞赛单元则有18部电影，角逐金熊奖和银熊奖。电影节主席考斯雷克（Dieter Kosslick）此前已宣布，不少影片也反映出"难民"的主题。</p>
+<p>
+中国导演杨超的作品《长江图》也入选主竞赛单元。据中国媒体报道，这是一部有魔幻现实主义色彩的影片，拍摄历时四年。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19020511/18895452" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18895452_401,00.jpg" alt="Filmstill Hail, Caesar! Eröffnungsfilm 66.Berlinale" title="开幕影片是科恩兄弟的新片《凯撒万岁》"></a>
+<p>开幕影片是科恩兄弟的新片《凯撒万岁》</p>
+</div> <p>
+电影节早已宣布，国际评审团主席是好莱坞大牌明星梅丽尔·斯特里普。如今其他的评委也已公布，来自德国的评委是戏剧电影明星拉斯·埃丁格（Lars Eidinger）。</p>
+<p>
+本届电影节有不少来自欧洲的评审，如英国演员克里夫·欧文（Clive Owen）、意大利女导演阿尔巴·洛娃赫（Alba Rohwacher）、波兰女导演苏莫夫斯卡（Malgorzata Szumowska）、法国女摄影师拉孔柏（Brigitte Lacombe）、英国影评家尼克·詹姆斯（Nick James）。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19020511/19010726" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19010726_401,00.jpg" alt="Filmstill Where To Invade Next" title="美国导演迈克·摩尔（Michael Moore）的新片《接着侵略哪儿》（Where To Invade Next）令人期待"></a>
+<p>美国导演迈克·摩尔（Michael Moore）的新片《接着侵略哪儿》（Where To Invade Next）令人期待</p>
+</div> <p>
+主竞赛单元只有一部纯德国制作电影--安娜·佐拉·贝拉切特（Anne Zohra Berrached）执导的《24周》。知名导演包括美国的斯派克·李（Spike Lee）、丹麦的温特贝格（Thomas Vinterberg）、法国的泰希内（André Téchiné）。开幕影片是科恩兄弟的新片《凯撒万岁》。之后不久，该片也将在德国影院上线。</p>
+<p>
+美国导演迈克·摩尔（Michael Moore）的新片《接着侵略哪儿》（Where To Invade Next）令人期待。此外，第66届柏林电影节的高潮之一将是展映修复的老电影--导演弗里茨·朗（Fritz Lang）的《疲惫的死亡》。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19020511/19010729" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19010729_401,00.jpg" alt="Filmstill Der müde Tod" title="老电影--导演弗里茨·朗的《疲惫的死亡》"></a>
+<p>老电影--导演弗里茨·朗的《疲惫的死亡》</p>
+</div> <p>
+2月13日-18日还将举行每年一度的电影新秀"柏林电影节达人"（Berlinale Talents）活动。世界各地的年轻电影学生与知名导演和制作人交流，也会制作产生一些小短片。德国之声也是该活动的协办方之一。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Ho6N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">对冲基金备战 扬言人民币三年贬四成</a>
 </h2>
 <p>
@@ -93,7 +142,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ho5v?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国朝鲜特使武大伟抵达平壤</a>
 </h2>
@@ -123,7 +172,7 @@
 
 </p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ho0K?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾未未模仿叙男童溺毙照 关注难民议题</a>
 </h2>
@@ -319,7 +368,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HnQy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">厦门副市长李栋梁被双开</a>
 </h2>
@@ -771,37 +820,6 @@ rechts
 中国基督教两会的官方网站称，全国现已开放了堂点近53000多座，信徒人数近2000万。网站未注明相关数据的统计日期。中国国家宗教事务局网站上称，中国现有基督徒约2305万人，教牧传道人员3.7万余人，教堂2.5万余座，简易活动场所(聚会点)3万余处；中国现有天主教徒约550多万人，教职人员约7000多人，教堂、会所约6000处。相关数字亦未注明统计日期。除官方教会外，家庭教会和地下教会人数不在注册统计之内。</p>
 <p>
 <em><font color="#3e3e3e" size="4">使用我们的App</font></em><i style='font-size: 17px; font-family: "MS Song", "MS Hei"; font-variant: normal; white-space: normal; word-spacing: 0px; text-transform: none; font-weight: normal; color: rgb(62,62,62); widows: 1; letter-spacing: normal; line-height: 25px; background-color: rgb(255,255,255); text-indent: 0px; -webkit-text-stroke-width: 0px'>，阅读文章更方便！给</i><i style='font-size: 17px; font-family: "MS Song", "MS Hei"; font-variant: normal; white-space: normal; word-spacing: 0px; text-transform: none; font-weight: normal; color: rgb(62,62,62); widows: 1; letter-spacing: normal; line-height: 25px; background-color: rgb(255,255,255); text-indent: 0px; -webkit-text-stroke-width: 0px'><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HmmB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">内蒙冤案追责 27人受处分</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据新华网报道，内蒙古自治区司法部门2月1日公布了对呼格吉勒图案办案人员的处理结果。除时任呼和浩特市公安局新城区公安分局副局长冯志明因涉嫌职务犯罪另案处理外，其他26人获行政记过、党内警告等处分。</p>
-<p>
-呼格吉勒图的父母对这一结果表示不能接受。母亲尚爱云对《北京青年报》表示，追责启动了一年多，没想到会今天是这样的一个结果。"这么大的案子，一个无辜的孩子生命停留在18岁了，就一个行政记过、警告就完了？"</p>
-<p>
-<b>二十年前的冤案</b></p>
-<p>
-1996年4月，一名年轻女工在呼和浩特一家毛纺厂的公厕内被害。18岁的呼格吉勒图是此案第一时间的发现者和报案者。他在接受问讯后，很快被警方认定为命案凶手，被控"流氓罪、故意杀人罪"。当时正值"严打"期间，在"从重从快"的政策之下，被告呼格吉勒图在事发后2个月即被判死刑并立即执行。</p>
-<p>
-在此案发生近10年后的2005年，一名叫赵志红的嫌疑人因涉嫌系列强奸杀人案被逮捕，其后交待他为"呼格吉勒图案"的真凶。据BBC报道，赵志红案曾长时间休庭，期间媒体争议不断。而呼格吉勒图的父母也多次上访，要求为儿子翻案重审。</p>
-<p>
-直到2014年11月，内蒙古高级法院才对呼格吉勒图案开始重审，12月15日宣布撤销原判、呼格吉勒图无罪。</p>
-<p>
-据中国媒体报道，呼格吉勒图案重申宣判无罪后，内蒙古高院副院长赵建平向其父母致歉。内蒙古高院作出国家赔偿决定，向呼格吉勒图的父母赔偿2059621元。此外有关机关和部门启动了追责程序，依法对呼格吉勒图错案负有责任的27人进行追责。</p>
-<p>
-<b>屈打成招？</b></p>
-<p>
-但呼格吉勒图的母亲尚爱云认为追责结果并没有到位，家人原本希望"起码能对那些主办人员比如那些对呼格严刑逼供的人、造假的人，有个明确的法律责任认定"。新浪微博认证账户"呼格吉勒图父母"发帖说："这就是对社会一个交待吗？在依法治国的今天。人命关天就一个处分而已。根本没有起到任何警示作用。"</p>
-<p>
-非政府组织人权观察（Human Rights Watch）中国部的研究员王松莲在推特（Twitter）上称这是"中国特色的追责"。"对一个18岁的青年施以酷刑后枉法冤判后处死，只换来个内部处分！"</p>
-<p>
-法新社此前对此案的报道称，在中国，法院承认错判并翻案的案例十分罕见。司法部门经过很长的延迟后，才作出重审的决定，尽管被认定为真凶的赵志红在近10年前已承认犯下此案。与此同时，中国的宣判有罪率在2013年几乎为100%。刑讯逼供得出不实供词的事件时有发生。</p>
-
-
 </p>
 <p>
 	<small> ============== 1天前</small>
