@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160202_press_review" target="bbc-mirror">英媒：中国“让全球放贷人失去信心”</a>
+</h2>
+<p>英国报章周二报道了中国的经济，中国与缅甸关系，以及中国被错关23年的陈满近日获得自由的消息。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160202_vid_beijing_streetartist" target="bbc-mirror">视频：北京街头废墟展露头角的艺术家</a>
+</h2>
+<p>北京在过去几十年里城市风貌变化巨大。自从2008年奥运会以来，北京城的变化一直没有停止。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160202_china_one_child_policy_drama" target="bbc-mirror">BBC剧集《独生子女》将于二月首播</a>
 </h2>
 <p>日前，BBC电视2台在伦敦举行了三集电视连续剧One Child《独生子女》媒体看片会。该片制片人、编剧、导演及主演均悉数到场。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160201_strongloydes_gene" target="bbc-mirror">英日台专家联手破解致命寄生虫基因密码</a>
 </h2>
 <p>台湾、英国以及日本的專家合作破解了线虫基因体，未来可能有助于研发对抗此类寄生虫的疫苗。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_kasyanov_gunsights" target="bbc-mirror">车臣领袖向俄反对派发威胁性视频遭谴责</a>
-</h2>
-<p>车臣领导人卡德罗夫一直指责普京的反对派同西方勾结，他最新发表的视频被认为是他对普京反对派卡西亚诺夫直接发出的死亡威胁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160201_uk_muslim_woman_sentence" target="bbc-mirror">携子加入“伊斯兰国” 英国妇女获刑六年</a>
-</h2>
-<p>一名携子前往叙利亚、加入“伊斯兰国”（IS）的英国穆斯林妇女周一（2月1日）被判刑6年。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
