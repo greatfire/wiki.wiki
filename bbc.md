@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_nkorea_china_diplomacy" target="bbc-mirror">中国朝鲜事务特使武大伟抵达平壤</a>
+</h2>
+<p>中国政府朝鲜半岛事务特别代表武大伟周二抵达朝鲜首都平壤，这次访问正值以美国为首的国际社会试图对朝鲜进行制裁之际。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160202_press_review" target="bbc-mirror">英媒：中国“让全球放贷人失去信心”</a>
 </h2>
 <p>英国报章周二报道了中国的经济，中国与缅甸关系，以及中国被错关23年的陈满近日获得自由的消息。</p>
@@ -52,6 +58,12 @@
 <p>韩国女人舍得花钱，为肌肤无暇付出巨大代价和努力；韩国商家勇于研发，创新化妆品走向世界，在美国引起一阵“韩流”。</p>
 <p>
 	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_world_analysis_iowa_importance" target="bbc-mirror">美国大选：为何艾奥瓦州如此重要？</a>
+</h2>
+<p>美国2016大选两党提名大战正式拉开帷幕，首战艾奥瓦戏剧性结果究竟传递了哪些信息？</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_aiweiwe_imitate_syria_toddler" target="bbc-mirror">艾未未用行为艺术演绎欧洲难民潮引关注</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160201_eu_uk_cameron" target="bbc-mirror">与欧盟”关键“谈判 英首相称获“进展”</a>
 </h2>
 <p>在英国同欧盟国家就英国对欧盟成员国资格举行会谈的“关键”一天，英国声称取得了“进展” ，但是还有“更多工作要做”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160201_uk_china_cny_celebrations" target="bbc-mirror">百家华社举办首届全英华侨华人新春团拜会</a>
-</h2>
-<p>中国农历丙申猴年新春将至，英国100多家华侨华人社团在伦敦举办首届全英华侨华人新春团拜会。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160201_strongloydes_gene" target="bbc-mirror">英日台专家联手破解致命寄生虫基因密码</a>
-</h2>
-<p>台湾、英国以及日本的專家合作破解了线虫基因体，未来可能有助于研发对抗此类寄生虫的疫苗。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
