@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_us_elections_2016_ted_cruz_iowa" target="bbc-mirror">美国大选：克鲁兹赢得艾奥瓦州共和党初选</a>
+</h2>
+<p>美国德克萨斯州参议员克鲁兹赢得艾奥瓦州共和党初选。民主党的选票仍在计票当中。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_hongkong_beijing_media_merge" target="bbc-mirror">中共驻香港报章文汇大公落实合并</a>
 </h2>
 <p>中共港澳工委控制的香港《文汇报》和《大公报》宣布成立报业集团，此前亲民主派报章的传言得到证实。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_eu_china_economy" target="bbc-mirror">欧洲央行要员：中国经济放缓特别令人担忧</a>
 </h2>
 <p>欧洲央行执委、奥地利央行行长厄瓦尔德·诺沃特尼担心，中国经济放缓将增加发达国家经济危机风险。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_iv_taiwan_xiaomeiqin" target="bbc-mirror">特写：从萧美琴看民进党的翻转力量</a>
-</h2>
-<p>台湾民进党的明星人物萧美琴这次在花莲的立委选举中获胜，而她“翻盘逆转”的成功故事，也成为民进党经过两次大选失败后重掌执政权的一个写照。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
