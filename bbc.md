@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_malaysia_1mdb" target="bbc-mirror">马来西亚拒绝“一马基金”巨款被盗指控</a>
+</h2>
+<p>马来西亚拒绝来自瑞士的有关“一马基金”数十亿美元可能被盗的指控。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_tw-legislative_yuan_future" target="bbc-mirror">台立法院提前至19日开议 称将”公开透明“</a>
 </h2>
 <p>台湾立法院2日首度开放媒体拍摄“朝野协商”，并决议将开议日由23日提前至19日，破除长年“黑箱政治”印象。</p>
@@ -57,13 +63,13 @@
 </h2>
 <p>北京在过去几十年里城市风貌变化巨大。自从2008年奥运会以来，北京城的变化一直没有停止。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160202_china_one_child_policy_drama" target="bbc-mirror">BBC剧集《独生子女》将于二月首播</a>
 </h2>
 <p>日前，BBC电视2台在伦敦举行了三集电视连续剧One Child《独生子女》媒体看片会。该片制片人、编剧、导演及主演均悉数到场。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_heritage_report_freedom" target="bbc-mirror">2016经济自由度排名出炉 香港蝉联榜首</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>美国德克萨斯州参议员克鲁兹赢得艾奥瓦州共和党初选。民主党的选票仍在计票当中。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_hongkong_beijing_media_merge" target="bbc-mirror">香港亲北京报章文汇大公落实合并</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_netherland_eagle_drone" target="bbc-mirror">面临空中威胁 荷兰训练老鹰捕捉无人机</a>
 </h2>
 <p>荷兰警察训练老鹰捕捉空中的非法无人机。无人机使用越来越频繁，而且还发生多起无人机险些同飞机相撞的事故。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_japan_nkorea_missile_alert" target="bbc-mirror">日本自卫队加强警戒 防备朝鲜发射导弹</a>
-</h2>
-<p>据日本媒体报道，为了防备朝鲜发射弹道导弹，日本政府部署了宙斯盾舰和地对空拦截导弹“爱国者-3”的“两段”迎击态势。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
