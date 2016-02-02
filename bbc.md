@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_north_korea_satellite_launch" target="bbc-mirror">朝鲜计划本月发射卫星</a>
+</h2>
+<p>来自韩国媒体的消息称，朝鲜当局已向国际海事组织通报，称其正计划本月发射火箭搭载的地球观测卫星。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160202_uk_eu_draft_deal" target="bbc-mirror">卡梅伦：与欧盟谈判取得“实质”成果</a>
+</h2>
+<p>英国首相卡梅伦表示，就欧盟去留问题展开的谈判达成草案协议，在几个关键要求上取得突破。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160202_coc_china_garbage_sort" target="bbc-mirror">大家谈中国： 垃圾分类成“马拉松”缘于“药不对症”</a>
 </h2>
 <p>“史上最严”的垃圾分类法规，竟然成了史上最罕见的“一地鸡毛”，不仅政府没有面子，就是连法规也没有面子，这让法规和政府尊严很受伤。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>美国和阿富汗的官员表示，美军对阿富汗东部地区进行的空袭炸毁了一个由“伊斯兰国”（IS）使用的广播电台。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_malaysia_1mdb" target="bbc-mirror">马来西亚拒绝“一马基金”巨款被盗指控</a>
 </h2>
@@ -45,19 +57,25 @@
 </h2>
 <p>石油业巨头公司英国石油（BP）公布年度核心利润减半消息后宣布最新裁员决定。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_nkorea_china_diplomacy" target="bbc-mirror">中国朝鲜半岛事务特使武大伟抵达平壤</a>
 </h2>
 <p>中国政府朝鲜半岛事务特别代表武大伟周二抵达朝鲜首都平壤，这次访问正值以美国为首的国际社会试图对朝鲜进行制裁之际。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_nkorea_china_diplomacy" target="bbc-mirror">中国朝鲜事务特使武大伟抵达平壤</a>
 </h2>
 <p>中国政府朝鲜半岛事务特别代表武大伟周二抵达朝鲜首都平壤，这次访问正值以美国为首的国际社会试图对朝鲜进行制裁之际。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_house_of_cards_author" target="bbc-mirror">特写：与《纸牌屋》原作者道布斯勋爵面对面</a>
+</h2>
+<p>随着美国电视连续剧《纸牌屋》在全球的风靡，原作者迈克尔. 道布斯勋爵这个真正的《纸牌屋》之父也终于揭开神秘面纱，走入大家的视线。</p>
+<p>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_house_of_cards_author" target="bbc-mirror">《纸牌屋》与中国梦：对话作者道布斯勋爵</a>
 </h2>
@@ -118,24 +136,6 @@
 <p>在为印度最大的英文杂志《今日印度》拍摄的一张照片中，艾未未模仿库迪的姿势，面朝下手掌朝上趴在希腊莱斯博斯岛的一片碎石沙滩上。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_us_elections_2016_ted_cruz_iowa" target="bbc-mirror">美国大选：克鲁兹赢得艾奥瓦州共和党初选</a>
-</h2>
-<p>美国德克萨斯州参议员克鲁兹赢得艾奥瓦州共和党初选。民主党的选票仍在计票当中。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_hongkong_beijing_media_merge" target="bbc-mirror">香港亲北京报章文汇大公落实合并</a>
-</h2>
-<p>中共港澳工委控制的香港《文汇报》和《大公报》宣布成立报业集团，此前亲民主派报章的传言得到证实。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_hongkong_beijing_media_merge" target="bbc-mirror">中共驻香港报章文汇大公落实合并</a>
-</h2>
-<p>中共港澳工委控制的香港《文汇报》和《大公报》宣布成立报业集团，此前亲民主派报章的传言得到证实。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
