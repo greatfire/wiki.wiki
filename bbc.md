@@ -93,13 +93,13 @@
 </h2>
 <p>荷兰皇家壳牌公司周一（2月1日）表示，以6630万美元的价格将其在马来西亚炼油公司的股份出售给一家中国私有炼油企业。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160201_video_myanmar_parliament_drone" target="bbc-mirror">无人机航拍缅甸新议会楼群</a>
 </h2>
 <p>通过去年11月民主选举产生的缅甸新议会周一开幕，并将很快选出更多国家的重要职位。BBC记者带你鸟瞰缅甸壮观的议会楼群。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160201_embryo_dna_modify" target="bbc-mirror">英国科学家获准做人类胚胎基因改造研究</a>
 </h2>
