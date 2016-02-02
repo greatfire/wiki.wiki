@@ -32,13 +32,13 @@
 </h2>
 <p>艾奥瓦州放大了全国对政界权威的反叛情绪，两党大多数选民持边缘意识形态，“非主流”的桑德斯和特朗普因此受益。如果他们在艾奥瓦获胜，很可能改变整个大选走势。                Todd Heisler/The New York Times                周六的时候，伯尼·桑德斯参议员探望了艾奥瓦州查尔斯城的志愿者们。                                    Damon Winter/The New York Times                    周六，唐纳德·特朗普在迪比克举行的竞选活动中向支持者致意。             ...</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160202/c02iht-edchappatte/" target="nyt-mirror">去丹麦避难竟然收费（漫画）</a>
 </h2>
 <p>丹麦通过法律，要求进入丹麦的难民上缴贵重财物，用于支付在该国逗留期间产生的费用。丹麦的难民政策引发了批评。                                                进门交费：这个国家不让空着手去。相关文章:艾未未宣布撤展，抗议丹麦难民政策欧盟将向土耳其提供30亿欧元以安置难民德国促使难民尽快就业以融入社会纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160202/c02db-chinalend/" target="nyt-mirror">e租宝曝500亿元庞氏骗局，超95%项目虚假</a>
 </h2>
