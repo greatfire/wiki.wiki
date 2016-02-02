@@ -81,7 +81,7 @@
 </h2>
 <p>韩国女人舍得花钱，为肌肤无暇付出巨大代价和努力；韩国商家勇于研发，创新化妆品走向世界，在美国引起一阵“韩流”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_world_analysis_iowa_importance" target="bbc-mirror">美国大选：为何艾奥瓦州如此重要？</a>
 </h2>
