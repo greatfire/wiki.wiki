@@ -69,7 +69,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ho5v?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国特使抵达平壤 恰逢朝鲜计划发射火箭</a>
 </h2>
@@ -103,7 +103,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ho5v?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国特使抵达平壤 恰逢朝鲜计划发射运载火箭</a>
 </h2>
@@ -137,7 +137,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ho7h?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">力阻英国退欧 欧盟再次让步</a>
 </h2>
