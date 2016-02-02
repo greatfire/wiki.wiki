@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_aiweiwe_imitate_syria_toddler" target="bbc-mirror">艾未未用行为艺术演绎欧洲难民潮引关注</a>
+</h2>
+<p>在为印度最大的英文杂志《今日印度》拍摄的一张照片中，艾未未模仿库迪的姿势，面朝下手掌朝上趴在希腊莱斯博斯岛的一片碎石沙滩上。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_us_elections_2016_ted_cruz_iowa" target="bbc-mirror">美国大选：克鲁兹赢得艾奥瓦州共和党初选</a>
 </h2>
 <p>美国德克萨斯州参议员克鲁兹赢得艾奥瓦州共和党初选。民主党的选票仍在计票当中。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>中共港澳工委控制的香港《文汇报》和《大公报》宣布成立报业集团，此前亲民主派报章的传言得到证实。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_taiwan_legislature_speaker_wang" target="bbc-mirror">特写：17年议长卸任  回顾王金平立委生涯</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160201_embryo_dna_modify" target="bbc-mirror">英国科学家获准做人类胚胎基因改造研究</a>
 </h2>
 <p>尽管对人类胚胎进行基因改造一直是一个存在严重争议的领域，但科学家认为了解一个人类胚胎成功发展成一个健康婴儿的基因要求非常重要。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_eu_china_economy" target="bbc-mirror">欧洲央行要员：中国经济放缓特别令人担忧</a>
-</h2>
-<p>欧洲央行执委、奥地利央行行长厄瓦尔德·诺沃特尼担心，中国经济放缓将增加发达国家经济危机风险。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
