@@ -57,7 +57,7 @@
 </h2>
 <p>任内因收受台湾政治献金而被以挪用公款起诉的萨尔瓦多前总统弗朗西斯科·弗洛雷斯1月30日深夜因脑梗去世，享年56岁。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_china_fraud_arrest" target="bbc-mirror">“e租宝”非法集资500亿涉案90万人</a>
 </h2>
