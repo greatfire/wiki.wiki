@@ -28,17 +28,23 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160201/c01iowa/" target="nyt-mirror">美国大选第一站：聚焦艾奥瓦</a>
+</h2>
+<p>艾奥瓦州放大了全国对政界权威的反叛情绪，两党大多数选民持边缘意识形态，“非主流”的桑德斯和特朗普因此受益。如果他们在艾奥瓦获胜，很可能改变整个大选走势。                Todd Heisler/The New York Times                周六的时候，伯尼·桑德斯参议员探望了艾奥瓦州查尔斯城的志愿者们。                                    Damon Winter/The New York Times                    周六，唐纳德·特朗普在迪比克举行的竞选活动中向支持者致意。             ...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160202/c02iht-edchappatte/" target="nyt-mirror">去丹麦避难竟然收费（漫画）</a>
 </h2>
 <p>丹麦通过法律，要求进入丹麦的难民上缴贵重财物，用于支付在该国逗留期间产生的费用。丹麦的难民政策引发了批评。                                                进门交费：这个国家不让空着手去。相关文章:艾未未宣布撤展，抗议丹麦难民政策欧盟将向土耳其提供30亿欧元以安置难民德国促使难民尽快就业以融入社会纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160202/c02db-chinalend/" target="nyt-mirror">e租宝曝500亿元庞氏骗局，超95%项目虚假</a>
 </h2>
 <p>调查称该公司高管大肆挥霍，花费超10亿元购买车房或送礼，有人月薪超过百万；案发后为毁灭证据将资料埋入6米深的地下。中国P2P借贷行业隐忧丛生。                Agence France-Presse — Getty Images                2015年12月，“e租宝”在杭州的办公地点大门紧锁。                 香港——中国一家网络金融公司诈骗投资者资金500多亿人民币（约合76亿美元），把巨额金钱花在赠送他人和支付高工资上，还埋藏证据，正在调查这个当局称之为巨大庞氏骗局的当地警方说。这些指控让中国的网络金融行业蒙上阴影，尽管这一利润丰厚的行业...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160201/c01heng/" target="nyt-mirror">谁来管教朝鲜？（漫画）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20120817/c17cohen/" target="nyt-mirror">保罗·瑞安如何拯救大兵罗姆尼</a>
 </h2>
 <p>罗姆尼挑选保罗·瑞安作为竞选搭档，能把债务问题放在核心位置，而债务问题是美国国家安全最大的长期威胁。如果越来越依赖中国借款，那么美国就不可避免地会在21世纪衰落。                    Damon Winter/The New York Times                    罗杰·科恩                    纽约——米特·罗姆尼和他新挑选的竞选搭档，来自威斯康星州的保罗·瑞安(Paul Ryan)刚刚把自己称为“美国重回巅峰团队”(America’s Comeback Team)，美国总统巴拉克·奥巴马就在Twitter上说，“罗姆尼-瑞安：重蹈覆辙...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20120804/c01friedman/" target="nyt-mirror">罗姆尼不如干脆去拉斯维加斯</a>
-</h2>
-<p>罗姆尼的以色列之行既然是为迎合迎合右翼人物、美国博彩业犹太人巨头谢尔登·埃德森的政治冲动，为何不干脆去拉斯维加斯？为了得到捐款，以色列右翼势力想听什么，他就说什么。                    Josh Haner/The New York Times                    托马斯·L·弗里德曼                     我会尽量简洁地把问题说清楚。对于罗姆尼的以色列之行，我有一个问题和一点见解。我的问题是：既然此行并非为了学习任何东西，而是为了迎合右翼人物、比比·内塔尼亚胡(Bibi Netanyahu)的超级支持者、美国博彩业犹太人巨头谢尔登·埃德森...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
