@@ -21,7 +21,7 @@
 </h2>
 <p>荷兰警察训练老鹰捕捉空中的非法无人机。无人机使用越来越频繁，而且还发生多起无人机险些同飞机相撞的事故。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_japan_nkorea_missile_alert" target="bbc-mirror">日本自卫队加强警戒 防备朝鲜发射导弹</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>在英国同欧盟国家就英国对欧盟成员国资格举行会谈的“关键”一天，英国声称取得了“进展” ，但是还有“更多工作要做”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160201_uk_china_cny_celebrations" target="bbc-mirror">百家华社举办首届全英华侨华人新春团拜会</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>曼城俱乐部通过官方网站宣布，瓜迪奥拉将在今夏接过球队的主教练一职，合同三年。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_shell_chinese_malaysia" target="bbc-mirror">中国私有油企收购壳牌马来炼油公司股份</a>
 </h2>
