@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160202/c02myanmar/" target="nyt-mirror">民选新议会开幕，缅甸政治走向新时代</a>
+</h2>
+<p>下院选出昂山素季政党的成员温敏担任新议长，有军方背景的反对党成员被选为副议长，被视为和解信号。由于昂山素季无法担任总统，民盟将选择何人作为总统候选也引发猜测。                Ye Aung Thu/Agence France-Presse — Getty Images                缅甸首都内比都，民主运动领袖昂山素季来到议会下院，参加本周一的开幕活动。                                    Ye Aung Thu/Agence France-Presse — Getty Images                    缅甸军...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160202/c02db-chinalend/" target="nyt-mirror">e租宝曝500亿元庞氏骗局，超95%项目虚假</a>
 </h2>
 <p>调查称该公司高管大肆挥霍，花费超10亿元购买车房或送礼，有人月薪超过百万；案发后为毁灭证据将资料埋入6米深的地下。中国P2P借贷行业隐忧丛生。                Agence France-Presse — Getty Images                2015年12月，“e租宝”在杭州的办公地点大门紧锁。                 香港——中国一家网络金融公司诈骗投资者资金500多亿人民币（约合76亿美元），把巨额金钱花在赠送他人和支付高工资上，还埋藏证据，正在调查这个当局称之为巨大庞氏骗局的当地警方说。这些指控让中国的网络金融行业蒙上阴影，尽管这一利润丰厚的行业...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160201/c01beijing/" target="nyt-mirror">习近平中东行：谈生意，不谈政治</a>
 </h2>
 <p>中东地区局势由于伊朗沙特断交等问题愈发紧张，习近平选择此时出访三国，虽然希望提高中国的国际声望，但无意介入政治冲突，主旨仍是推进能源等贸易合作。                Agence France-Presse — Getty Images                1月19日，习近平主席与沙特国王沙特萨勒曼访问利雅得。                                    Ebrahim Noroozi/Associated Press                    四天后，习近平与伊朗总统哈桑·鲁哈尼在德黑兰会晤。                    北...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160201/c01brazil/" target="nyt-mirror">兹卡病毒扩散阴影笼罩里约奥运</a>
-</h2>
-<p>预计有约50万人前往巴西观看奥运会，传染病专家担心游客被感染后可能将兹卡病毒带到其他国家与地区，增加全球扩散的可能性。面临重重挑战的里约奥运再次蒙上阴影。                Christophe Simon/Agence France-Presse — Getty Images                巴西萨尔瓦多，可莱塞·马塞利娜周四怀抱她两个月大患有小头症的孩子彼得罗。                                    Felipe Dana/Associated Press                    巴西累西腓的一位医生展示一名小头症婴儿...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
