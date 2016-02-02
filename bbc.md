@@ -39,7 +39,7 @@
 </h2>
 <p>中国当局逮捕了20多名被指组织庞氏骗局嫌疑人，这些人被指一年半内非法吸收资金500多亿元，90万受害投资人遍布全国31个省市区。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_who_zika_emergency" target="bbc-mirror">WHO宣布兹卡病毒列为全球紧急公共卫生事件</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>一名携子前往叙利亚、加入“伊斯兰国”（IS）的英国穆斯林妇女周一（2月1日）被判刑6年。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160201_uk_muslim_woman_sentence" target="bbc-mirror">携子加入伊斯兰国 英国妇女获刑六年</a>
 </h2>
 <p>一名携子前往叙利亚、加入伊斯兰国（IS）的英国穆斯林妇女周一（2月1日）被判刑6年。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/02/160201_manchester_city_boss" target="bbc-mirror">曼城俱乐部签约新主教练瓜迪奥拉</a>
 </h2>
