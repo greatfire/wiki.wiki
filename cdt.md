@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d33nkrvz012k0m.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d2p9xuzeb0m4p4.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,9 +21,49 @@
                 <td></td>
                 
         
-        <td><a href="https://d33nkrvz012k0m.cloudfront.net">https://d33nkrvz012k0m.cloudfront.net</a><br/><a href="https://d3l3lkinz3f56t.cloudfront.net">https://d3l3lkinz3f56t.cloudfront.net</a><br/><a href="https://dgyqr055mfays.cloudfront.net">https://dgyqr055mfays.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d2p9xuzeb0m4p4.cloudfront.net">https://d2p9xuzeb0m4p4.cloudfront.net</a><br/><a href="https://d3l3lkinz3f56t.cloudfront.net">https://d3l3lkinz3f56t.cloudfront.net</a><br/><a href="https://dgyqr055mfays.cloudfront.net">https://dgyqr055mfays.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/02/%E5%A5%87%E9%97%BB%E5%BD%95-%E4%B8%80%E6%97%A5%E6%AE%B5%E5%AD%90%E8%8D%9F%E8%90%83-2-1-2/" target="cdt-mirror">奇闻录 | 一日段子荟萃 2-1</a>
+</h2>
+<p><p>@CCAV：晚饭后，我舒舒服服的坐在沙 发上看着新闻，我一哥们不停的在我旁边瞎吹牛。“我昨天赚了几百万”、“我和好多明星睡过”…几分钟后，我实在是听不下去这些让人恼火的胡编乱造的谎言，于是我愤怒的走上前去，关掉了《新闻联播》，专心听哥们吹牛。<span></span></p>
+<p>@作家崔成浩：新闻说，呼格冤案，27人被追责。可翻开处分结果一看，却几乎都是警告和记过。我仿佛看见一大腹便便者举杯说，“来来来，罚酒三杯！” 一团和气无关痛痒的追责，不但丝毫起不到惊醒作用，反而会助长漠视法律滥用权力的歪风。如果有人重写《20年目睹之怪现状》，此事真可大书一笔。</p>
+<p>@hnjhj：农民工兄弟们，回家过年前如果工资还没有拿到，就搬点厂里的东西回去吧。根据以往经验，过完年回来厂应该都搬越南去了。</p>
+<p>@gongminyaoyao：近期来看见很多消息，甚至不想说话。之前猜想的悲观局势，在逐渐验证变为现实。不仅个人无力去抗拒这种悲观，甚至于很大可能将成为其中的牺牲品。即便曾经无数遍预演过最坏可能的出现，如今真正看见即将变成现实的时候，还是忍不住的黯然。</p>
+<p>@PhilipsShiu：有線電視的說法是六小齡童令人想到《西遊記》大鬧天宮，不利政局穩定。</p>
+<p>@laoyang945：#转 现在中国经济最大的难题不是索罗斯做空人民币或者港币，更不是中国经济是否硬着陆，而是索罗斯已经快九十岁，无法嫖娼了。</p>
+<p>@ranxiangmm：如今的散户心理大抵如同清朝末年穷苦人家的孩子。每天都在问自己割不割，从5岁问到15岁。眼瞅着隔壁家的二顺子入宫两年都过上好日子了，时不时还领着个小宫女四处溜达，甚是羡慕。终于没能耐住诱惑，咬紧牙关一刀下去，猛地就听到旁边有人喊：中华民国成立啦。</p>
+<p>@Chillylin：認識朋友、同學之類一見面就談政治挺好的，特別是對華人——可以盡快把智商不夠和沒有道德的篩選掉。 #腦洞社</p>
+<p>@lijiansion：当年齐奥塞斯库时代的罗马尼亚政府对舆论的操纵： 一方面允许一些非常“敢讲话”的高层官员或御用文人批评对于大多说人来说纯属禁忌话题的负面现象，同时却有策略地攻击一些诚实正直的知识分子和艺术家，设法孤立他们，使他们成为边缘人……历史真的可以重复。</p>
+<p>@usabignews：波士顿破获索尼大法人员聚众传播邪教案。派出所接到群众报案称，钻石城一住户家中有多名不明身份人员出入，怀疑他们从事非法活动。民警依法调查发现，现场已聚集了多人，纷纷举着印有“索尼大法好”的旗帜，集体在推特上发表索尼大法好的刷屏推文。民警当场逮捕了一名自称“姨父微笑守护者”的男子。</p>
+<p>@wuyagege：我高中的时候还是小粉红，后来大学的时候没那么傻X了，原因无非是因为接触互联网和外语水平变高了。啃几本外语的社科/历史教科书，闲着没事儿多看看外文的新闻网站，慢慢就发现事实和阐述和简体中文世界的完全不同版本，而哪个版本更接近人的本真和世界的本真，越比越清楚。</p>
+<p>@szstupidcool：这就是你国的原生态。他们从不会去关心自己身边的公义，他们从提不起自己起码的良知，他们也从不会知道明白自己做人应有的起码权利。但是一提钓鱼岛、台独什么的，这群傻逼就会扑出来，向你吠。一群被洗脑奴役惯了总还是这般得意自得，恰似当年宫中的那些太监奴才。</p>
+<p>@letscorp：阿玛尼少年事件刺激民众的是什么呢？当然是“共产主义”、“共同富裕”等理想的破灭感。少先队歌唱的是：我们是共产主义接班人。你是接班人，我也是接班人，怎么你穿着阿玛尼接班了，我还穿着脏兮兮的厂服干着重复的工作（维权还要被打压）？这歌到底还有啥意义？</p>
+<p>@hnjhj：当深圳政协少年称“不要让考卷决定未来”时，你应该庆幸还有考卷这种东西，不然你将来可能只配擦他的阿玛尼皮鞋。</p>
+<p>@高嵩：魏晋时期的官吏选拔实行察举制，结果就是所有官吏皆为世家子弟。隋文帝首创科举制，等于是给寒门子弟开了一扇门，由一张考卷决定命运，意思就是考卷有可能改变命运。反对科举制的，毫无疑问是世族势力。深圳这孩子能跻身会场，就是世族势力在推动，总之不是老百姓投票选他在会场代表人民的利益。</p>
+<p>@YE5MQ5Vtp2jlWX7：对中国大学生的涨学费，对外国留学生涨补贴。如果你现在扔掉中国户口本，随便加入索马里、阿富汗什么的国籍，然后跑到北京上大学，就可一路绿灯，每年获得5万到9万元补贴。</p>
+<p>@mozhixu：2006年前后，跟当时的网友后来的公知们辩论，我认为央视和新华社不是媒体是喉舌，理由很简单，其主要职能是宣传，如新闻联播，如春晚，都是宣传，其绝大多数新闻节目和内容，也至少七成宣传，三成新闻，可几乎没有人赞同我，不是我说得不对，无非是他们不愿意承认自己是宣传体制的一部分。</p>
+<p>@应天澜：人民日报发微博称，由于老年患者普遍存在“有病乱投医”的情况，浪费了大量的医疗资源。在一个没有免费医疗的社会，竟然说老年人“有病乱投医”浪费了大量的医疗资源，无耻地把责任推给普通百姓，而对那些真正浪费了大量医疗资源的退休高干们只字未提。人日，你永远是一种赵家人的思维逻辑。</p>
+<p>@Zannmuling：最后我只想说，国内的企业就像养猪，例如本色集团吴英案，快播王欣案，东星案，都是如此，等你长大了养肥了，会有一千种让你非法违规的政策，死刑或者没收财产。可能也许中国的企业家是世界风险最高的职业吧，因为在现在情况下，企业的偷税漏税，合理避税，融资众筹，都可以分分钟让你背上罪名。</p>
+<p>@汉卓律师韩冰：在安徽省高院法庭上，我第一次提出异议时麦克风声音正常，再发言时没声音了。技术人员进来，调了几个地方都不行，最后到审判长位置的桌面上按了一下，麦克风就恢复工作了。中午休庭后我带着疑问到审判长桌面一看，原来有个控制按钮器！为了限制律师发言真是费尽心机啊！</p>
+<p>@kujou_rin：被親戚拉進一個微信群，然後前天小姨發了「XX市發生大火，損失慘重」的假新聞，今天又發了一個「千萬別打開網上傳播的毛澤東復活的視頻，是病毒！」好想拉黑她……</p>
+<p>@@勿怪幸 ：米国小学5年级孩子的教材。作业题另一个“为何历史学家对始皇帝的统治的看法不同？儒家思想如何影响人们在家庭、政府、社会中的角色？”另一个“汉朝时谁属于第一第二阶级？汉武帝时期考察系统的目的是什么？什么发明显示中国人研究自然？”还真的是很难。</p>
+<p>@maylogcom：#转：过年了，想跳槽的朋友往这边看。西藏朋友的公司招人，每天工作4小时，活儿简单，就是粘虫草，把金针菇和小虫粘到一起，晒干就行。风清月白，涤荡心灵，月薪12K。</p>
+<p>@williamlong：【转】有人吸毒，家产几乎耗尽，他妈把他关戒毒所强制隔离两年。出来后，他痛改前非，开始学习炒股票，这几天，他妈跟他说，要不，你还是吸毒吧……</p>
+<p>@luogl： 祖国有感，不分析公司报表商业模式，拿着自己好几年辛苦的家底去买中国股票，还特么买的是习总的中国梦一带一路，又没有经济数据支撑，散户大妈大爷还去“金融公司免费借钱”玩杠杆作死，活该亏的饭钱都没有啊。</p>
+<p>@yaoboshi：昨天儿子为了能够趁我们不在的时候打游戏，从网上自学了破解BIOS密码的操作，然后就开机箱把主板电池拔掉（但应该没放电），不过也没有消掉开机密码。我回家后，知道了这种情况，没有批评他，毕竟敢动手操作是好事。现在的小孩子只会用电子产品，不知道原理，也不敢操作硬件，我觉得这样不好。</p>
+<p>@阑兰：你年薪千万财务自由，你用一万字阐述哈耶克和凯恩斯的区别，你输入“XY”之后第一个词组选项就是“谢邀”你看不起朋友圈那些无知而可悲的众生，你认为即使是在知乎上像自己这样的智者也为数太少，你把格调视作人生第一准则。你只在乎心地善良的女神，给她打钱，因为只有她的学识和文化配得上你。</p>
+<p>@VinkySimon：我邻居的亲戚，一个贫困地区的小朋友，15年考上了大学，家里人不知道哪儿听来的程序员挣钱多，非让小朋友选了计算机专业。这孩子上大学之前没见过电脑，有一台非智能手机。到了大学，别人学数据结构 C 语言，他学 windows 的基本操作。现在厌学，闹着要休学打工去。</p>
+<p>@KevinZL：昨天正在上课，突然老爸就打电话给我说让“闺女赶紧回家，你弟弟出事了”。我一听就心慌了。请了个假就奔回家。到了家就看到妈妈眼睛红了一圈坐在沙发上，我问爸爸“爸，怎么了？” 老爸说“你弟把你妈的开心消消乐删除了，你妈都玩到五百多关了！”</p>
+<p>@szstupidcool：今天跟一个投资大鳄聊天，他神秘兮兮地跟我说，他经过多年研究设计出了一款保本保收益又有机会冲击高额回报的理财产品，我一听赶快请他吃饭虚心求教，他说他存了三万到余额宝里，每天拿两块钱利息买双色球。</p>
+<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2016. |
+<a href="https://chinadigitaltimes.net/chinese/2016/02/%E5%A5%87%E9%97%BB%E5%BD%95-%E4%B8%80%E6%97%A5%E6%AE%B5%E5%AD%90%E8%8D%9F%E8%90%83-2-1-2/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E6%AE%B5%E5%AD%90/?category=18271" rel="tag">段子</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2016/01/bbc-%E5%91%BC%E6%A0%BC%E5%90%89%E5%8B%92%E5%9B%BE%E5%86%A4%E6%A1%88%EF%BC%9A%E5%86%85%E8%92%99%E5%8F%A4%E5%A4%84%E5%88%8627%E4%BA%BA%E3%80%80%E7%88%B6%E6%AF%8D%E5%A4%B1%E6%9C%9B/" target="cdt-mirror">BBC | 呼格吉勒图冤案：内蒙古处分27人　父母失望</a>
 </h2>
 <p><div><img src="http://chinadigitaltimes.net/chinese/files/2016/01/150209091644_cn_huugjilt_grave_976x549_xinhua.jpg" alt="中国媒体称呼格吉勒图案是“全国首例公开宣告纠正已执行死刑的错案”。" width="550" height="309" srcset="http://chinadigitaltimes.net/chinese/files/2016/01/150209091644_cn_huugjilt_grave_976x549_xinhua-300x169.jpg 300w, http://chinadigitaltimes.net/chinese/files/2016/01/150209091644_cn_huugjilt_grave_976x549_xinhua.jpg 660w" sizes="(max-width: 550px) 100vw, 550px"><p>中国媒体称呼格吉勒图案是“全国首例公开宣告纠正已执行死刑的错案”。</p></div>
@@ -842,57 +882,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%94%90%E8%8D%86
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/01/426979/" target="cdt-mirror">东网 | 赵思乐：汪艳芳的1月29日</a>
-</h2>
-<p><p><img src="http://chinadigitaltimes.net/chinese/files/2016/01/Screen-Shot-2016-01-30-at-%E4%B8%8A%E5%8D%883.20.21.png" alt="Screen Shot 2016-01-30 at 上午3.20.21" width="576" height="413" srcset="http://chinadigitaltimes.net/chinese/files/2016/01/Screen-Shot-2016-01-30-at-上午3.20.21-300x215.png 300w, http://chinadigitaltimes.net/chinese/files/2016/01/Screen-Shot-2016-01-30-at-上午3.20.21.png 576w" sizes="(max-width: 576px) 100vw, 576px"><br><span>唐荆陵的妻子汪艳芳。</span></p>
-<p>1月29日清晨，天还没有真正亮，汪艳芳就起来了。屋外下着大雨，广州十几年没有在冬季下过这样大的雨了。她拿出买了一两年都没擦过的BB霜，轻轻地挤了一点，薄薄地打了一层，再用咖啡色眉笔描出对称的眉尾。</p>
-<p>她知道自己今天能见到他，半年多没见过的丈夫唐荆陵，上次见他还是在一审第二次开庭时。唐荆陵涉嫌「煽动颠覆国家政权」被抓走已经快要两年了，她只见过他两次，一审第一次开庭、一审第二次开庭，然后就是今天，宣判。</p>
-<p>汪艳芳说临近宣判她心里没底，已经不安难受一段时间了，虽然要宣判的通知是几天前才来的，但她知道在家附近专门盯她的保安的合约2月就到期了。</p>
-<p>7:30，汪艳芳准时出门，白色短羽绒服配上浆果红毛线围巾，显得气色很好。室外气温不低却潮寒刺骨，她在大雨中不自觉地缩起脖子。汪艳芳跟3位唐荆陵的亲戚一起，坐公交车到仓边路，广州市中级法院。</p>
-<p>在车上她的背从来没有靠上椅子，不说话时就在上「电报」和关心唐荆陵的朋友们联系，好几个外媒记者也事先跟她打了招呼。她说自己的脑子现在是一片空白，但只要向她问起唐荆陵的案情，她的语速就变快了，数出审判过程中的种种荒谬：许多年前的事情起诉书都列了，但这些事当时怎么不判；唐荆陵自费印刷的吉恩·夏普阐述「非暴力不合作」的著作，在许多地区都是公开出版的；检察官说唐荆陵把书寄给「危害国家安全」的人员，但这是没有根据的······</p>
-<p>她说到这些就开始懊悔上次开庭后没有做完整的整理，「那是一种备战状态。」她说，开庭那段时间精神很紧张，开完了就觉得很累难以提起精神处理这些事。</p>
-<p>她说不好猜测唐荆陵的刑期，又说想想要是判四五年还是挺心疼的，又说这种案件总是按影响力判刑，广州这边郭飞雄影响力更大些，他判了6年······她大概已经琢磨了这些好几天，甚至已经琢磨了近两年。</p>
-<p>「煽动颠覆国家政权罪」的内容是：以造谣、诽谤或者其他方式煽动颠覆国家政权、推翻社会主义制度的，处5年以下有期徒刑、拘役、管制或者剥夺政治权利；首要分子或者罪行重大的，处5年以上有期徒刑。</p>
-<p>汪艳芳在法院门口遇到了「同案」袁新亭的女友，她们一起到附近一家面馆吃早餐，她点了一碗小面，却一口也吃不动。</p>
-<p>开始有记者不断打电话给她，一位早已熟识的香港记者找到了面馆，他坐下，什么都没有问，直直地盯进她的眼睛，说：「无论怎样，坚持下去。」两个人都沉默了，汪艳芳的表情起着微妙的变化，从紧绷的亢奋中软化了一点点，她的眼睛动了一动，却忍住了没有转向别处。</p>
-<p>「在这个时候我们只能靠上帝，」记者接着说，「上帝是最公正的。」又是一阵沉默，汪艳芳终于开口说：「哎呀，心里还是没有底······」「香港很多朋友都是支持你的，我肯定是支持你的，你们都是我的好朋友，你知道的。」记者先生说。坐在旁边的我鼻子已经酸了。</p>
-<p>又是一段短暂的沉默。 「我们需要的，等一下出来，律师，还有你，说一段话······」记者先生进入了工作状态，汪艳芳的脸上恢复了原来的紧绷，我鼻子的酸也收了回去。</p>
-<p>汪艳芳带着记者去找刚到的律师，中途遇见了一个来围观庭审的民间人士，他说，一大早警察已经带走了好几个来围观人。</p>
-<p>法院门口已被铁栏层层圈住，众多记者和民间人士在挡在铁栏之外，一辆停在路边的警用面包车开着们，一群警察围在面包车外撑开黑色长柄伞，可能是为了不让人看到刚被塞进去的人的挣扎。</p>
-<p>汪艳芳领着前一天已报定名字的六个「亲属」进入铁栏，从铁栏走进法院的路上，她们看着一位老妇人被塞进警车。老妇人在嘶喊着，至少两个男警察架着她往里塞，她的叫声和灰白的长发一起飘在湿冷的空气中。</p>
-<p>进了法院就是安检，然后人工审核姓名与身份证，普通法庭都只要在机器上刷身份证就可以旁听，而唐荆陵案所在的15号庭，旁听者的名字只要跟汪艳芳报的错了一个字，就无论如何也不能进入。</p>
-<p>我就是那个被报错了名字的人，只能坐在法庭外等候。 15号法庭有内外两道门，各守着近十个警察。据进去了的人说，二十多人的小厅坐满了，其他的是「他们」的人，法庭里也有八九个警察。</p>
-<p>宣判的时间有二十多分钟，守在门外的警察跟我一样百无聊赖。</p>
-<p>「今就广东省广州市人民检察院指定被告人唐荆陵、袁朝阳（即袁新亭）、王清营涉嫌煽动颠覆国家政权一案进行宣判······」门里的法官说。</p>
-<p>门外的警察踱到饮水机前，摸了摸放在上面到纸杯束，并没有拿出来喝。<br>
-「被告人唐荆陵又印制了民心片行动、六四静思节、林昭遇难46周年文章······」</p>
-<p>一个警察从里面走出来，另一个警察问他，「一字不漏地念啊？」他回答：「一字不漏，要是漏了一个字，就回到那个地方，再念一遍。」</p>
-<p>「本院认为，被告人唐荆陵、袁朝阳、王清营以编辑、印刷、传播非法出版物、印刷品等方式煽动颠覆国家政权、推翻社会主义制度······」</p>
-<p>门外的警察聊起刚刚有个莽撞的律师，本来就是来法院拿个判决书，想顺便听一场刑事庭审，走到这里发现阵势很大，并不知道这是什么案件就往里走，被他们拦下来还「很横地」说「不给听啊？」又打电话给法院朋友抱怨，最后发现警察人多势众争不过，只好灰溜溜地走了。</p>
-<p>「被告人唐荆陵首先提出『公民不合作运动』的理念，继而发起、组织、参加各式具有针对性的活动······」</p>
-<p>门外的年轻女警在法庭门外的椅子坐下，拿出或是执行公务用的卡片相机，对着做了水晶指甲的手，自拍起来。</p>
-<p>「辩护人的辩护意见与事实不符，本院不予采纳······」</p>
-<p>「怎么这么久啊？」我问。 「要念判决书。」警察们说。 「判决书很长吗？」「那么厚一本！」女警用水晶手指掐起的空气有约三厘米高。其他男警冷漠地看着我们的对话。</p>
-<p>「判决如下：被告人唐荆陵犯煽动颠覆国家政权罪，判处有期徒刑五年，剥夺政治权利三年······被告人袁朝阳犯煽动颠覆国家政权罪，判处有期徒刑三年六个月，剥夺政治权利两年······被告人王清营犯煽动颠覆国家政权罪，判处有期徒刑两年六个月，剥夺政治权利一年······」</p>
-<p>法官将判决书宣读完毕，询问被告人的上诉意见，唐荆陵的声音出现了：「因为司法程序已经完全沦为政治迫害的工具，这个判决对于我没有任何的法律意义，又考虑到中共政权的非法性，我们已经被剥夺了上诉的资格，所以我只向上帝和人民上诉。」</p>
-<p>终于结束了，唐荆陵的两位律师葛永喜、燕薪走出法庭时在讨论：</p>
-<p>「判决书写得『挺好的』。」</p>
-<p>「对，把唐荆陵『首先提出公民不合作运动』固定进了判决书，在中国他肯定是第一个提出的。」</p>
-<p>「这在这个时代肯定是一个荣耀，要记入历史。」······</p>
-<p>汪艳芳一边说这个结果算是「意料之中」，一边拿出寄存的手机开始给外界发消息，还一边盘算着「出来就是2019年了······」</p>
-<p>家属律师在议论时，警察出来了，说每个人只能有两名家属入内探视五分钟······汪艳芳进去了。又出来了，她好像还处于恍惚状态。</p>
-<p>「2019年······」她走进法院的电梯时还在念叨。我尝试让她说说自己的感受，她挤出了「难过」，我又尝试问她对不上诉的看法，她说：「就像唐荆陵说的，非法判决······」我不再追问，尝试缓和一下气氛，笑笑说：「你现在脑子还是蒙的吧？」她像得到赦免：「是啊！所以你问我什么也······」</p>
-<p>走出电梯，走出法院，所有记者的长枪短炮都对准了她，她茫然地直直地走过去。突然看见被铁栏四四方方地圈起来的两个外国人，她知道那可能是外国领馆人权官员，她向他们走去，被警察拦住，她又转向记者走，又被警察拦住，警察把她像木偶一样推出铁栏外。</p>
-<p>记者们轰地涌上来，瘦小的汪艳芳被淹没了。</p>
-<p>站在人群中心，她出窍的魂魄勉强地飞了回来，她开始说：中国的法院触犯了中国的法律、法院判决是政治打压、希望媒体和国内外的朋友更多地关注唐荆陵等人在狱中的状况······汪艳芳知道她必须完成这个任务，虽然这仍不是最后的任务。</p>
-<hr><p><small>© 审查你妹 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2016. |
-<a href="https://chinadigitaltimes.net/chinese/2016/01/426979/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%AC%E6%B0%91%E4%B8%8D%E5%90%88%E4%BD%9C%E8%BF%90%E5%8A%A8/?category=18271" rel="tag">公民不合作运动</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%94%90%E8%8D%86%E9%99%B5/?category=18271" rel="tag">唐荆陵</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%B1%B1%E5%B7%85/?category=18271" rel="tag">山巅</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%B9%BF%E5%B7%9E/?category=18271" rel="tag">广州</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%B9%BF%E5%B7%9E%E4%B8%89%E5%90%9B%E5%AD%90/?category=18271" rel="tag">广州三君子</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%BC%82%E8%A7%81%E4%BA%BA%E5%A3%AB/?category=18271" rel="tag">异见人士</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%BC%82%E8%A7%81%E4%BA%BA%E5%A3%AB%E5%AE%B6%E4%BA%BA/?category=18271" rel="tag">异见人士家人</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%BC%82%E8%AE%AE%E4%BA%BA%E5%A3%AB/?category=18271" rel="tag">异议人士</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B1%AA%E8%89%B3%E8%8A%B3/?category=18271" rel="tag">汪艳芳</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%85%BD%E5%8A%A8%E9%A2%A0%E8%A6%86%E5%9B%BD%E5%AE%B6%E6%94%BF%E6%9D%83/?category=18271" rel="tag">煽动颠覆国家政权</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%9D%9E%E6%9A%B4%E5%8A%9B%E4%B8%8D%E5%90%88%E4%BD%9C/?category=18271" rel="tag">非暴力不合作</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
@@ -904,7 +893,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%AC%E6%B0%91
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d25am4jn3jtwv.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d22weoaxwadxjh.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -914,5 +903,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%AC%E6%B0%91
                 <td></td>
                 
         
-        <td><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://db4ntzw9weua3.cloudfront.net">https://db4ntzw9weua3.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d2p9xuzeb0m4p4.cloudfront.net">https://d2p9xuzeb0m4p4.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://dgyqr055mfays.cloudfront.net">https://dgyqr055mfays.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d3l3lkinz3f56t.cloudfront.net">https://d3l3lkinz3f56t.cloudfront.net</a><br/></td>    </tr>
 </table>
