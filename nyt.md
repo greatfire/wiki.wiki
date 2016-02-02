@@ -32,7 +32,7 @@
 </h2>
 <p>世界卫生组织周一宣布，兹卡病毒已经构成全球公共卫生突发事件，呼吁全球合作，减少国际传播风险。巴西去年发现兹卡疫情以来，病毒已蔓延到拉美20多国。                Mariana Bazo/Reuters                秘鲁利马郊区的一个墓地，一名工人正在熏蒸用以抵御兹卡病毒的扩散。                世界卫生组织(World Health Organization)周一宣布，兹卡病毒及其与一些先天缺陷之间可能的关联，已经构成国际关注的突发公共卫生事件。这种少见的举动显示了兹卡疫情的严重性，并为各国提供了强有力的新工具来与之对抗。兹卡病毒(Zika)主要...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160201/c01iowa/" target="nyt-mirror">美国大选第一站：聚焦艾奥瓦</a>
 </h2>
@@ -51,6 +51,12 @@
 <p>调查称该公司高管大肆挥霍，花费超10亿元购买车房或送礼，有人月薪超过百万；案发后为毁灭证据将资料埋入6米深的地下。中国P2P借贷行业隐忧丛生。                Agence France-Presse — Getty Images                2015年12月，“e租宝”在杭州的办公地点大门紧锁。                 香港——中国一家网络金融公司诈骗投资者资金500多亿人民币（约合76亿美元），把巨额金钱花在赠送他人和支付高工资上，还埋藏证据，正在调查这个当局称之为巨大庞氏骗局的当地警方说。这些指控让中国的网络金融行业蒙上阴影，尽管这一利润丰厚的行业...</p>
 <p>
 	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160202/c02whatowatch/" target="nyt-mirror">艾奥瓦的游戏规则，时报记者讲给你听</a>
+</h2>
+<p>艾奥瓦州预选会是全美国第一个投票的地方，在人气走势、新闻媒体的关注和捐赠者的青睐等方面发挥了举足轻重的作用。本文回答了有关艾奥瓦州预选会的一些常见问题。                Max Whittaker for The New York Times                艾奥瓦州预选会之前的最后一个周末，伯尼·桑德斯参议员的支持者在得梅因拉票，留下了一张宣传单。                                    Eric Thayer for The New York Times                    周日，泰德·克鲁兹在艾奥瓦州厄本代尔的竞...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160202/c02chinawildlife/" target="nyt-mirror">中国修订野生动物保护法，再启保护与利用之争</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160201/c01grant/" target="nyt-mirror">神童能改变世界吗？虎妈请先学会放手</a>
 </h2>
 <p>你无法通过设计让一个孩子变得有创造力。如果你希望自己的孩子能给世界带来前所未有的观念，你需要让他们追寻自己的激情，而不是你的。                Brian Chippendale                                他们2岁学会阅读、4岁演奏巴赫的乐曲、6岁轻松地学会微积分、8岁讲一口流利的外语。同学对他们嫉妒不已；他们的父母则仿佛中了大奖而欢欣鼓舞。不过，借用T·S·艾略特(T. S. Eliot)的诗句，他们的职业生涯往往并不会以“一声巨响”告终，而是以“一阵呜咽”作结。我们可以看看为具有科学天赋的美国高中生设置的至高荣誉西屋科学奖(Westingh...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160201/cc01johnson/" target="nyt-mirror">为什么高海拔地区居民不易患肺癌（英文）</a>
-</h2>
-<p>这是个困扰了科学家很久的问题。最近有学者提出，这可能与吸氧量有关。氧气产生代谢废物自由基，这种物质会破坏DNA，引发癌变。（中文网欢迎读者试译本文。）                    Jon Krause                                        摘要：这是个困扰了科学家很久的问题。最近有学者提出，这可能与吸氧量有关。氧气产生代谢废物自由基，这种物质可能会导致DNA突变，引发癌症。Epidemiologists have long been puzzled by a strange pattern in their data: People livin...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
