@@ -87,7 +87,7 @@
 </h2>
 <p>美国2016大选两党提名大战正式拉开帷幕，首战艾奥瓦戏剧性结果究竟传递了哪些信息？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_aiweiwe_imitate_syria_toddler" target="bbc-mirror">艾未未用行为艺术演绎欧洲难民潮引关注</a>
 </h2>

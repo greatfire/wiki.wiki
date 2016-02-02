@@ -17,6 +17,36 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ho7h?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">力阻英国退欧 欧盟再次让步</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）欧盟理事会主席图斯克（Donald Tusk）周二在布鲁塞尔表示，有关措施包括被称为"急刹车"的允许限制欧盟移民获得某些社会福利待遇的规定。据悉，为实施上述措施，不必修改欧盟现行条约。</p>
+<p>
+此前欧盟与英国就后者提出的留在欧盟的条件进行了拉锯战似的谈判。按照首相卡梅伦的计划，英国可能在今年内就会对是否退出欧盟举行全民公投。</p>
+<p>
+根据图斯克公布的建议，英国有权限制其他欧盟国家公民在英国享受社会福利，对个人来说，受限时间至多可达4年。建议内容还包括，非欧元区国家的权益将受到保护，以及各成员国议会的地位得到加强。来自英国政府圈内的消息称，欧盟各成员国议会将获得否决欧盟决议的权力，如果反对欧盟某项立法提案的议会数量达到总数的55%，该提案就可能被否决。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19020589/19014939" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19014939_401,00.jpg" alt="England EU Ratspräsident Tusk bei David Cameron" title="图斯克与卡梅伦在唐宁街10号会谈（2016年1月31日）"></a>
+<p>图斯克与卡梅伦在唐宁街10号会谈（2016年1月31日）</p>
+</div> <p>
+主张应该脱离欧盟的右翼民粹主义政党英国独立党（Ukip）主席法拉奇（Nigel Farage）认为，赋予各国议会更大发言权的建议走得还不够远。他说："把这样一个集体红牌的机制当作胜利成果来吹嘘，简直可笑。"</p>
+<p>
+他认为，如果欧盟28个成员国中必须有15个投反对票才能阻止一项立法，那就根本不是什么突破。"这就跟我们目前在欧盟理事会里的情况差不多，多数否决可以阻止立法程序。"</p>
+<p>
+英国首相卡梅伦的目标是,在举行公投之前让欧盟承诺在四个方面实施改革。除了加强各国议会的权力和限制欧盟内部移民外，英国还要求在欧元区国家决策中获得发言权，以及加强经济竞争力。卡梅伦周二通过Twitter表示，在同欧盟的谈判中，在所有核心领域都有"切实的进展"，但仍有很多工作要做。</p>
+<p>
+2月18日和19日在布鲁塞尔举行的欧盟将峰会上，各国将就图斯克提出的上述建议进行磋商。而在此次峰会上是否能就与英国的妥协方案达成一致，还是个未知数。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Ho6R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">好莱坞+难民危机：柏林电影节开幕在即</a>
 </h2>
 <p>
@@ -64,7 +94,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ho6N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">对冲基金备战 扬言人民币三年贬四成</a>
 </h2>
@@ -142,7 +172,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ho5v?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国朝鲜特使武大伟抵达平壤</a>
 </h2>
@@ -495,7 +525,7 @@ Alphabet周二的盘后交易价格更令投资者欣喜若狂。其收市后交
 <em>使用我们的App，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em> 发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HnIj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德内政部长访阿 亲闻袭击爆炸声</a>
 </h2>
@@ -793,33 +823,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a> </i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hmnl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">涉“挪用资金”？浙江牧师被调查引争议</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）浙江省基督教三自爱国运动委员会、浙江省基督教协会（合称两会）的官方网站发布日期为2016年1月29日的通告，称"近日，省基督教两会从相关部门得知，顾约瑟牧师因涉嫌挪用资金罪等经济问题正在协助相关部门调查"。</p>
-<p>
-通告称，"我们深感震惊和惋惜"，发生此事"属个人行为，与省基督教两会工作无关"，"我们认为在法律面前人人平等，全面依法治国的今天，以事实为依据，法律为准绳，教牧人员要引以为戒"。</p>
-<p>
-浙江省民族宗教事务委员会官方网站的信息显示，顾约瑟任浙江省基督教协会会长，于2012年4月当选。</p>
-<p>
-2015年7月，中国多家基督教新闻网站转发了一封"浙江省基督教协会致浙江省民族宗教事务委员会的公开信"的网络照片，信中称"自2014年2月杭州市余杭区黄湖基督教堂十字架被拆的一年半时间以来，以'三改一拆'名义拆除我省基督教界活动场所的十字架已超过1200多处"，"在对此现象深感痛心之际，省基督教协会会务扩大会议成员（会长、副会长、总干事、副总干事）经电话会议决定一致要求强烈呼吁省民宗委将此信上报省委、省政府，立即叫停有关部门强拆十字架的谬行"。信中还写道："我会承担的'桥梁'作用已无发挥和存在的意义。"</p>
-<p>
-据中新社2012年12月报道，顾约瑟任主任牧师的杭州市基督教崇一堂有"全球最大的华人教堂"。崇一堂的网站上介绍说，主堂能同时容纳五千余人聚会。</p>
-<p>
-浙江省基督教"两会"1月29日的通告中并未说明顾约瑟何时被拘留在何地。</p>
-<p>
-美国"对华援助协会"（China Aid）1月28日发布消息称，顾约瑟于1月27日"因反对强拆十字架失联"。1月28日，其家人和堂会长老收到他的拘押通知，顾约瑟被"指定居所监视居住"。该消息称，顾约瑟的太太周莲美师母也被失联，家里被强行搜查。"对华援助协会"1月20日转发一份"杭州市基督教三自爱国运动委员会、杭州市基督教协会"文件的照片，其中称两会决定即日起"顾约瑟牧师不再担任杭州基督教会崇一堂主任牧师"。</p>
-<p>
-2015年7月，一些维权机构还转发一份"浙江省天主教爱国会、教务委员会文件"的照片，题为"关于强烈要求立即停止拆除教堂十字架的报告"，其中称"强烈要求停止拆除天主教堂十字架的恶行"。</p>
-<p>
-中国基督教两会的官方网站称，全国现已开放了堂点近53000多座，信徒人数近2000万。网站未注明相关数据的统计日期。中国国家宗教事务局网站上称，中国现有基督徒约2305万人，教牧传道人员3.7万余人，教堂2.5万余座，简易活动场所(聚会点)3万余处；中国现有天主教徒约550多万人，教职人员约7000多人，教堂、会所约6000处。相关数字亦未注明统计日期。除官方教会外，家庭教会和地下教会人数不在注册统计之内。</p>
-<p>
-<em><font color="#3e3e3e" size="4">使用我们的App</font></em><i style='font-size: 17px; font-family: "MS Song", "MS Hei"; font-variant: normal; white-space: normal; word-spacing: 0px; text-transform: none; font-weight: normal; color: rgb(62,62,62); widows: 1; letter-spacing: normal; line-height: 25px; background-color: rgb(255,255,255); text-indent: 0px; -webkit-text-stroke-width: 0px'>，阅读文章更方便！给</i><i style='font-size: 17px; font-family: "MS Song", "MS Hei"; font-variant: normal; white-space: normal; word-spacing: 0px; text-transform: none; font-weight: normal; color: rgb(62,62,62); widows: 1; letter-spacing: normal; line-height: 25px; background-color: rgb(255,255,255); text-indent: 0px; -webkit-text-stroke-width: 0px'><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
