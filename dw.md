@@ -17,6 +17,43 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HnMn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国呼吁中国澄清失踪香港书商下落</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国国务院继续关注香港铜锣湾书店五名书商失踪一事。该书店因销售中国大陆禁书闻名，五人都是在近月失去下落，外界认为很可能是受到中国政府拘留。</p>
+<p>
+美国国务院发言人柯比（John Kirby）在例行简报会上表示，美方对此事"深切关注"。</p>
+<p>
+"这起事件引起对于中国政府在一国两制下保证香港自治、尊重普世人权和基本自由的承诺，都产生了怀疑。"</p>
+<p>
+"我们呼吁中国澄清五名书商的处境以及他们是如何失踪的，并且允许他们返回自己的家。"</p>
+<p>
+五名失踪者中包括65岁的英国公民李波，他自12月30日不知去向，是香港铜锣湾书店最近数月以来失踪的第5人。英国政府已要求有关当局调查李波的处境和下落。</p>
+<p>
+李波的妻子表示，1月23日她曾经在内地的一处宾馆与李波会面，并发表了一份声明称李波身体健康、精神良好，目前正以证人身份协助调查。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19017681/18986624" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18986624_404,00.jpg" alt="China Hongkong Gui Minhai" title="桂民海等五名铜锣湾书店书商失踪多时"></a>
+<p>桂民海等五名铜锣湾书店书商失踪多时</p>
+</div> 
+<p>
+据信包括瑞典籍书商桂民海等四人仍在中国大陆被拘。桂民海去年10月在泰国巴达雅的住处失踪。</p>
+<p>
+1月17日晚间，央视播出桂民海"忏悔"的短片。其中，他表示自己返回中国 "是来承担法律责任的"。</p>
+<p>
+这一系列的失踪事件令香港人权活动分子、反对派政治家、香港媒体乃至建制派成员感到深切忧虑，担忧北京政府正使用秘密手段侵蚀"一国两制"的原则。</p>
+<p>
+中国当局至今未对路透社所提出的疑问作出任何回应，也未发表任何实质声明，解释北京在此事件中扮演何种角色。英国及欧盟官员此前也对五名书商失踪表示关注。瑞典外长称，其公民受到如此对待令人"完全无法接受"。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em> 发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HnIj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德内政部长访阿 亲闻袭击爆炸声</a>
 </h2>
 <p>
@@ -734,24 +771,6 @@ rechts
 就在本周六早晨，又有一条难民船在爱琴海遇难，至少37人溺水身亡，还有75人则被土耳其海岸警卫队所救。事发时，遇难船只正由土耳其海岸前往数公里外的希腊莱斯沃斯岛，而船难发生地点离土耳其海岸仅有约50米。船上难民大多来自叙利亚以及阿富汗，此外还有少数来自缅甸的难民。</p>
 <p>
 <em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HmNY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安卡拉指责俄罗斯战机侵入土领空</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德新社报道称，土耳其外长因此周六召见俄罗斯大使。土外交部表示，本周五，一架俄罗斯战机忽略了土耳其军方发出的多次警告。</p>
-<p>
-两个月之前，土耳其击落了一架俄罗斯战机，并引发了两国之间的危机。</p>
-<p>
-土耳其总统埃尔多安向媒体表示："如果俄罗斯继续侵犯土耳其的主权，就必须为此承担后果。"这种"不负责任"的行为将损害俄罗斯、损害北约与俄罗斯的关系。也不利于地区和世界和平。</p>
-<p>
-北约秘书长史托腾柏格（Jens Stoltenberg）向莫斯科发出"充分尊重"成员国领空的呼吁。他说，莫斯科应该对行动负起责任,"俄罗斯必须采取一切必要措施，以确保此类（领空）侵犯不再发生。"</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
