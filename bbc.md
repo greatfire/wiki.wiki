@@ -21,7 +21,7 @@
 </h2>
 <p>美国德克萨斯州参议员克鲁兹赢得艾奥瓦州共和党初选。民主党的选票仍在计票当中。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_hongkong_beijing_media_merge" target="bbc-mirror">中共驻香港报章文汇大公落实合并</a>
 </h2>
