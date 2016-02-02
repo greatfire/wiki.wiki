@@ -173,7 +173,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hmy0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">揭开美国总统选举党内初选的神秘面纱</a>
 </h2>
