@@ -123,13 +123,13 @@
 </h2>
 <p>随着美国电视连续剧《纸牌屋》在全球的风靡，原作者迈克尔. 道布斯勋爵这个真正的《纸牌屋》之父也终于揭开神秘面纱，走入大家的视线。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_house_of_cards_author" target="bbc-mirror">《纸牌屋》与中国梦：对话作者道布斯勋爵</a>
 </h2>
 <p>随着美国电视连续剧《纸牌屋》在全球的风靡，原作者迈克尔. 道布斯勋爵这个真正的《纸牌屋》之父也终于揭开神秘面纱，走入大家的视线。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160202_press_review" target="bbc-mirror">英媒：中国“让全球放贷人失去信心”</a>
 </h2>
