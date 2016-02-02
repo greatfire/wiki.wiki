@@ -17,6 +17,84 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ho6N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">对冲基金备战 扬言人民币三年贬四成</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）一段时间以来，中国经济陷入增长疲软，而金融投机者也开始寻找新的战场--他们把目标放在了中国。据《华尔街日报》（Wall Street Journal）报道，在金融大亨索罗斯（George Soros）的带头下，不少大型的对冲基金正在发动一场针对人民币的"货币战争"。其中海曼资本管理公司（Hayman Capital Management）的创始人巴斯（Kyle Bass）甚至扬言：人民币在未来三年之内贬值幅度可能达到40%。--果真如此，那将是比当年美国次贷危机更为严峻的局面。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AE%98%E5%AA%92%E7%8B%A0%E6%89%B9%E7%B4%A2%E7%BD%97%E6%96%AF%E5%90%91%E4%B8%AD%E5%9B%BD%E5%AE%A3%E6%88%98/a-19006952" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">官媒狠批索罗斯“向中国宣战”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>金融巨头索罗斯提出有关“中国经济硬着陆”的观点后，连日来中国官方媒体一再高调批驳，并指责索罗斯及其他投机商“做空中国”、“向中国货币宣战”。 (27.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BA%BA%E6%B0%91%E5%B8%81%E5%8A%A0%E9%80%9F%E8%B4%AC%E5%80%BC-%E5%85%91%E7%BE%8E%E5%85%83%E5%88%9B%E6%96%B0%E4%BD%8E/a-18964518" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">人民币加速贬值 兑美元创新低</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在中国股市再度大跌，触发“熔断机制”的同时，人民币对美元汇率也创下近五年来新低。投资者担心，人民币持续贬值会引发中国的贸易伙伴也竞相贬值本国货币以增强竞争力。 (07.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B5%B7%E5%A4%96%E5%AF%B9%E5%86%B2%E5%9F%BA%E9%87%91%E5%9C%A8%E4%B8%AD%E5%9B%BD%E8%82%A1%E5%B8%82%E7%A7%98%E5%AF%86%E6%8A%95%E6%9C%BA/a-18642056" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“海外对冲基金在中国股市秘密投机”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据路透社报道，数百家海外对冲基金在中国股市进行投机。他们的所作所为秘密，但合法。这让重拳救市的中国政府很头痛。 (11.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%85%A8%E7%90%83%E7%BB%8F%E6%B5%8E%E5%BC%95%E6%93%8E%E7%9A%84%E7%A1%AC%E7%9D%80%E9%99%86/a-19000610" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：全球经济引擎的“硬着陆”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>面对中国经济，德语媒体中也存在不同观点。从国际比较来看，中国过去25年的经济增长已经是相当稳健；但也不乏有观点认为，所谓的“硬着陆”已经不可避免。 (23.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>数年前，巴斯在美国房地产市场的投机生意中就名声大噪--据估计他当时赚下了大约5亿美元。这位美国知名对冲基金经理人目前已经大笔抛售原先持有的股票、原材料和养老基金，为的就是这一场豪赌。据《华尔街日报》报道，海曼总资产的大约85%目前都用在所谓的"空头交易"业务中，为的就是让人民币和港币贬值。该对冲基金在对中国的银行系统进行了一番分析之后，发现迅速增长的银行负债是一个巨大的风险，并且预测，中国央行不久就会投入数十亿以上的巨额资金帮助这些银行进行资产重组。</p>
+<p>
+而巴斯显然还不是孤军奋战，因为还有一系列资金雄厚的美国对冲基金都在做这笔生意。据悉，2008年成功预测了美国雷曼兄弟银行破产的绿光资本（Greenlight Capital）目前也坐拥大笔的空头交易，只等在人民币暴跌的情况下大捞一笔。此外还有德鲁肯米勒（Stanley Druckenmiller）和泰珀（David Tepper）等知名对冲基金大鳄都在做同样的事情。</p>
+<p>
+<b>都是索罗斯惹的祸？</b></p>
+<p>
+事实上，人民币目前的确是"压力山大"：中国经济增长率降到了25年以来的最低点，股市动荡不安，资本流失的速度也越来越快。不久前在瑞士达沃斯举行的世界经济论坛上，金融界传奇人物索罗斯就扬言"中国经济的硬着陆不可避免"。他还指出，2008年全球金融危机是由美国房地产次贷危机开始，"而这回的导火索就是中国"。中国企业债台高筑，经济深陷于通缩泥潭，中国还会将自己的问题出口到全世界。</p>
+<p>
+这样的话不免有点耸人听闻，但说这话的人是索罗斯，曾经在1992年成功搞垮英镑后狂捞10亿美元的金融大鳄。现在，他把袭击的目标对准了中国。</p>
+<p>
+<b>预言会否成真？</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19020507/18176860" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18176860_404,00.jpg" alt="George Soros" title="索罗斯在今年的达沃斯经济论坛上"></a>
+<p>索罗斯在今年的达沃斯经济论坛上</p>
+</div>
+<p>不过，德国《明镜周刊》在线版（Spiegel.de）也分析指出，索罗斯目前发动的这场针对人民币的战争，和20多年前针对英镑的战争有一个本质的区别：这次的对手更为强硬和坚决。上周，中共党报《人民日报》发表文章警告索罗斯，不要妄想做空人民币，标题是《向中国货币宣战？"呵呵"》。作者坚定地表示，"索罗斯对人民币和港元的挑战不可能成功--对此，无须怀疑"。</p>
+<p>
+事实上，中国手里的确还是有一些牌的。中国人民银行拥有大约3.3万亿美元的外汇储备--这就可以作为武器。只要抛售其中的一部分，美元就会贬值，人民币的压力就能有所缓解。尽管如此，这一手段已经用过一次了：在过去一年半中，中国的外汇储备已经缩水了大约7000亿美元，而对冲基金针对人民币的攻击还在一波又一波地袭来。</p>
+<p>
+也许，给中国政府造成压力的并不是索罗斯本人，而是他的预言所造成的"索罗斯效应"。这位已经85岁高龄的传奇人物在金融界毕竟还是享有一定的号召力的，在他振臂一呼之下，越来越多的金融投资者闻风而动，人民币将会承受越来越大的压力。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Ho5v?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国朝鲜特使武大伟抵达平壤</a>
 </h2>
 <p>
@@ -45,7 +123,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ho0K?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾未未模仿叙男童溺毙照 关注难民议题</a>
 </h2>
@@ -723,48 +801,6 @@ rechts
 <p>
 法新社此前对此案的报道称，在中国，法院承认错判并翻案的案例十分罕见。司法部门经过很长的延迟后，才作出重审的决定，尽管被认定为真凶的赵志红在近10年前已承认犯下此案。与此同时，中国的宣判有罪率在2013年几乎为100%。刑讯逼供得出不实供词的事件时有发生。</p>
 
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hmlo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国经济部设TTIP阅览室 议员批规定严苛</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）去年12月，"中止跨大西洋贸易与投资伙伴协定联盟"（Bündnis Stopp TTIP）在柏林勃兰登堡门前将近330万份联署签名递交给欧盟议会主席舒尔茨（Martin Schulz）。参与联署的近半数民众都是德国人。除了全球化的反对者外，传统保守领域也对跨大西洋贸易与投资伙伴协定（TTIP）发出批评：由5家来自机械制造、饮品、食品、展场设置和服务业领域的企业发起的"中小企业反TTIP"倡议(KMU gegen TTIP)已经获得超过2000家德国中小企业的支持。欧洲其它国家也出现了由企业发起的类似活动，例如英国的"商业反TTIP"( business against TTIP)。</p>
-<p>
-批评者同声指责，大西洋双边的谈判代表都对谈判内容讳莫如深，公众只得到有选择性公开的微少信息。而TTIP却将大幅度影响国家政策的制定，例如在技术和社会标准上，甚至是税务政策。欧委会正试图通过宣传活动应对排山倒海的批评声浪。欧委会不断声称，TTIP高度公开透明。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19015388/18809473" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18809473_401,00.jpg" alt="Symbolbild Protest gegen TTIP" title="欧洲多个国家出现反对TTIP的团体"></a>
-<p>欧洲多个国家出现反对TTIP的团体</p>
-</div> 
-<p>
-<b>保密义务</b></p>
-<p>
-为了展现迄今复杂的马拉松谈判的透明度，有关当局的最新举措是在联邦经济部中开放一间阅览室。自本周一（2月1日）起，联邦政府、联邦议会议员及联邦参议院成员三个群体可以在阅览室中浏览被选出的谈判文件，毕竟这三个群体终有一日将对该协议进行表决。不过浏览相关文件的条件却极端严苛，也显示出对这些人民代表们的强烈不信任：议员在进入阅览室前必须将手机、笔记型电脑和其它电子用品交出，并且在监督下阅读文件，只能手写重点笔记，不得抄录文件。</p>
-<p>
-德国绿党议员德勒格（Katharina Dröge）还透露了其它规定："我们必须签名保证对文件内容守口如瓶。"若有议员公开文件内容，或将面临监禁。德勒格认为这样的规定令人愤慨，因为"公众有权知情，以他们的名义进行了怎么样的谈判"。</p>
-<p>
-在选民的委任下，议员们的职责是公开互相讨论、辩论，争取达成解决方案和妥协。但鉴于对浏览TTIP资料的规定，这样的职责却无法获得履行。德国反游说非政府组织Lobbycontrol的邦克（Max Bank）表示："在民主社会的眼中看来，这完全不可接受。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19015388/19012030" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19012030_401,00.jpg" alt="Deutschland TTIP Leseraum für Abgeordnete" title="议员必须在监督人员陪伴下使用阅览室"></a>
-<p>议员必须在监督人员陪伴下使用阅览室</p>
-</div> 
-<p>
-德国经济部长加布里尔上周五为阅览室举行开幕式，他表示期望能有更公开呈现谈判文件的方式，但欧委会和美国不愿让步。但加布里尔称，阅览室的开放已经是一个朝透明化迈进的良好的一大步，而且这将不会是最后一步。回顾争取TTIP透明化的历史：2014年时，联邦政府在绿党的质询下不得不承认，政府也无法一窥谈判文件。直至2015年5月，在美国驻柏林大使馆中才为联邦政府成员设立了一间阅览室，阅览规则与如今同样严苛。但绿党议员德勒格表示，这间阅览室鲜少被使用。德国政府今年一月对绿党有关阅览室的提问做出回应：设于美国大使馆中的阅览室共被使用了37次，没有一位联邦部长曾经前往阅览室。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a> </i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
