@@ -87,7 +87,7 @@
 </h2>
 <p>台湾立法院2日首度开放媒体拍摄“朝野协商”，并决议将开议日由23日提前至19日，破除长年“黑箱政治”印象。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160202_bp_cuts" target="bbc-mirror">利润下跌 英国石油公司宣布裁员3千人</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>英国报章周二报道了中国的经济，中国与缅甸关系，以及中国被错关23年的陈满近日获得自由的消息。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_profile_ted_cruz" target="bbc-mirror">美国大选：共和党黑马总统候选人克鲁兹</a>
 </h2>
