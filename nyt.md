@@ -32,7 +32,7 @@
 </h2>
 <p>世界卫生组织周一宣布，兹卡病毒已经构成全球公共卫生突发事件，呼吁全球合作，减少国际传播风险。巴西去年发现兹卡疫情以来，病毒已蔓延到拉美20多国。                Mariana Bazo/Reuters                秘鲁利马郊区的一个墓地，一名工人正在熏蒸用以抵御兹卡病毒的扩散。                世界卫生组织(World Health Organization)周一宣布，兹卡病毒及其与一些先天缺陷之间可能的关联，已经构成国际关注的突发公共卫生事件。这种少见的举动显示了兹卡疫情的严重性，并为各国提供了强有力的新工具来与之对抗。兹卡病毒(Zika)主要...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160201/c01iowa/" target="nyt-mirror">美国大选第一站：聚焦艾奥瓦</a>
 </h2>
@@ -140,7 +140,7 @@
 </h2>
 <p>艾奥瓦州放大了全国对政界权威的反叛情绪，两党代表中大多数选民持边缘意识形态，“非主流”的桑德斯和特朗普因此受益。如果他们在艾奥瓦获胜，很可能改变整个大选走势。                Todd Heisler/The New York Times                周六的时候，伯尼·桑德斯参议员探望了艾奥瓦州查尔斯城的志愿者们。                                    Damon Winter/The New York Times                    周六，唐纳德·特朗普在迪比克举行的竞选活动中向支持者致意。          ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160201/t01malvina/" target="nyt-mirror">在芝加哥看“胡适”：雕塑展上的尴尬种族观</a>
 </h2>

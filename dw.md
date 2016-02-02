@@ -93,7 +93,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ho5v?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国朝鲜特使武大伟抵达平壤</a>
 </h2>
@@ -123,7 +123,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ho0K?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾未未模仿叙男童溺毙照 关注难民议题</a>
 </h2>
@@ -342,7 +342,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HnQL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">Alphabet挤下苹果 市值跃升全球之冠</a>
 </h2>
