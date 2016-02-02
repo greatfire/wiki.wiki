@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160202/c02mosquito/" target="nyt-mirror">对抗兹卡病毒的新武器：以蚊攻蚊</a>
+</h2>
+<p>巴西正在尝试用携带致死基因的蚊子消灭蚊子，基因驱动技术也是可能的新方法。但新举措效果有待证明，疫苗短时间内也难面世，预防兹卡病毒最好的方式仍是传统的杀虫剂等。                Cristiano Burmester for The New York Times                Oxitec公司在巴西皮拉西卡巴释放转基因雄性蚊子，以此抗击登革热和兹卡等疾病。                                    Cristiano Burmester for The New York Times                    生物技术公司Oxi...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160202/c02myanmar/" target="nyt-mirror">民选新议会开幕，缅甸政治走向新时代</a>
 </h2>
 <p>下院选出昂山素季政党的成员温敏担任新议长，有军方背景的反对党成员被选为副议长，被视为和解信号。由于昂山素季无法担任总统，民盟将选择何人作为总统候选也引发猜测。                Ye Aung Thu/Agence France-Presse — Getty Images                缅甸首都内比都，民主运动领袖昂山素季来到议会下院，参加本周一的开幕活动。                                    Ye Aung Thu/Agence France-Presse — Getty Images                    缅甸军...</p>
@@ -141,12 +147,6 @@
 <p>伐木大象在缅甸享有独特地位，但随着缅甸森林萎缩和伐木业衰退，约2500头大象已经失业，健康状况堪忧。政府正探索将大象放归山林的可能性，有的大象则被卖到泰国。                Adam Dean for The New York Times                                                    Adam Dean for The New York Times                    本月的一天晚上，在瓦卡鲁普丛林附近，一位象夫正在为38岁的失业大象Hsar Hlay洗澡。                    缅甸瓦卡鲁...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160201/c01beijing/" target="nyt-mirror">习近平中东行：谈生意，不谈政治</a>
-</h2>
-<p>中东地区局势由于伊朗沙特断交等问题愈发紧张，习近平选择此时出访三国，虽然希望提高中国的国际声望，但无意介入政治冲突，主旨仍是推进能源等贸易合作。                Agence France-Presse — Getty Images                1月19日，习近平主席与沙特国王沙特萨勒曼访问利雅得。                                    Ebrahim Noroozi/Associated Press                    四天后，习近平与伊朗总统哈桑·鲁哈尼在德黑兰会晤。                    北...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>

@@ -17,9 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160202_china_one_child_policy_drama" target="bbc-mirror">BBC剧集《独生子女》将于二月首播</a>
+</h2>
+<p>日前，BBC电视2台在伦敦举行了三集电视连续剧One Child《独生子女》媒体看片会。该片制片人、编剧、导演及主演均悉数到场。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_heritage_report_freedom" target="bbc-mirror">2016经济自由度排名出炉 香港蝉联榜首</a>
+</h2>
+<p>美国传统基金会发表了2016年经济自由度指数排名，香港连续22年登顶全球最自由经济体位置。中国大陆排名第144名。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_china_mortgage" target="bbc-mirror">刺激楼市 中国下调部分城市房贷首付比例</a>
 </h2>
 <p>此举被认为是支撑中国家庭购房市场的最新举措。一些分析说，首付下调可将水引入实体经济。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160202_fooc_skorea_skincare" target="bbc-mirror">记者来鸿：韩国女性护肤秘方走向世界</a>
+</h2>
+<p>韩国女人舍得花钱，为肌肤无暇付出巨大代价和努力；韩国商家勇于研发，创新化妆品走向世界，在美国引起一阵“韩流”。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160201_uk_muslim_woman_sentence" target="bbc-mirror">携子加入“伊斯兰国” 英国妇女获刑六年</a>
 </h2>
 <p>一名携子前往叙利亚、加入“伊斯兰国”（IS）的英国穆斯林妇女周一（2月1日）被判刑6年。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160201_uk_muslim_woman_sentence" target="bbc-mirror">携子加入伊斯兰国 英国妇女获刑六年</a>
-</h2>
-<p>一名携子前往叙利亚、加入伊斯兰国（IS）的英国穆斯林妇女周一（2月1日）被判刑6年。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/02/160201_manchester_city_boss" target="bbc-mirror">曼城俱乐部签约新主教练瓜迪奥拉</a>
-</h2>
-<p>曼城俱乐部通过官方网站宣布，瓜迪奥拉将在今夏接过球队的主教练一职，合同三年。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_shell_chinese_malaysia" target="bbc-mirror">中国私有油企收购壳牌马来炼油公司股份</a>
-</h2>
-<p>荷兰皇家壳牌公司周一（2月1日）表示，以6630万美元的价格将其在马来西亚炼油公司的股份出售给一家中国私有炼油企业。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
