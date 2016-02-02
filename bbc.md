@@ -21,7 +21,7 @@
 </h2>
 <p>日前，BBC电视2台在伦敦举行了三集电视连续剧One Child《独生子女》媒体看片会。该片制片人、编剧、导演及主演均悉数到场。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_heritage_report_freedom" target="bbc-mirror">2016经济自由度排名出炉 香港蝉联榜首</a>
 </h2>
