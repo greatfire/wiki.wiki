@@ -17,6 +17,51 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HnR3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国安置难民到底需要花多少钱？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国科隆经济研究所(IW)公布的最新研究报告显示，2016年和2017年，德国政府需要在运输难民、建造难民营以及提供食品等诸多方面花费500亿欧元。这项研究受到一些公司和企业联合会的委托调查完成。</p>
+<p>
+研究指出，每位难民每年在住所、食品以及福利等方面的开销达到1.2万欧元。另外德国政府每年还需要在每个难民身上投入3300欧元供其参加语言班以及移民融入课程的学习。这样总计下来，每个难民每年需要的花费达到1.5万欧元。</p>
+<p>
+参与撰写这份报告的海因茨（Tobias Hentze）在接受德国之声采访时说："当然，政府在难民身上花出去的每一分钱也相应会变成一些人的工资，因为无论建筑公司建造难民住所，还是语言班授课都需要雇员。也就是说，这些花在难民身上的钱变成这些雇员的工资。"</p>
+<p>
+海因茨补充说："这也是为什么我们说在安置难民方面的支出会成为一种小型的刺激经济方式。"</p>
+<p>
+但是这项研究中研究人员们只计算预测了政府财政的支出。这笔支出对应的难民数量也只是预测。去年进入德国的难民数量为110万，今年预计将会再有80万难民抵达德国，明年估计人数将减少至50万。</p>
+<p>
+报告中预计今年德国境内难民数量约为152.5万，明年为216.3万。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19017945/18998278" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18998278_404,00.jpg" alt="Irakische Flüchtlinge am Flughafen Tegel" title="今年预计将有80万难民抵达德国"></a>
+<p>今年预计将有80万难民抵达德国</p>
+</div> 
+<p>
+一些人在获得难民身份后同时也拥有的工作许可。研究预测，今年大约有99000名难民（找到工作后）生活不再需要依赖于政府提供的难民福利。政府仅需继续向这些难民提供免费的语言班和移民融入学习班。这一数字明年可升至27.6万。节省下来的费用没有被算入报告中。</p>
+<p>
+海因茨说："如果难民找到工作，那么他们缴纳个人所得税，缴纳社会保险，这些钱又都会重新流入国库。"</p>
+<p>
+所有这些有关难民开销的调查研究在进行时都遇到一个相同的问题：数据不足。有一个问题显然还不清楚：究竟有多少难民能够找到工作？</p>
+<p>
+德国联邦劳动局负责人施乐（Detlef Scheele）在接受《南德意志报》采访时曾表示："我们的期待不是很高。在不错的情况下，大约10%的难民能够在达到德国后的第一年就找到工作，一半的难民能在来到德国5年后找到工作，70%的难民在来德15年后找到工作。"</p>
+<p>
+科隆经济研究所的学者海因茨说："移民融入最好的方式是让他们加入劳动大军。政府应该加快审核速度，这样也可以节省开支。"</p>
+<p>
+科隆经济研究所分析认为，今明两年德国政府在安置难民方面各需要221亿欧元和276亿欧元的开支，共计近500亿欧元。这同基尔世界经济研究所(IfW)做出的预测基本一致。基尔世界经济研究所预测，今明两年根据难民来德的数量多少，德国需要520亿至630亿欧元安置难民。</p>
+<p>
+今年1月，德国联邦财政部长朔伊布勒宣布去年的财政盈余达到120亿欧元。很多联邦州在听到这个消息后纷纷向中央政府请求更多的财政拨款。</p>
+<p>
+报告指出，如果地方和中央政府不在其它方面节省开支，那么新一轮借贷风潮的危险就在眼前。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HnQy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">厦门副市长李栋梁被双开</a>
 </h2>
 <p>
@@ -38,7 +83,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HnQL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">Alphabet挤下苹果 市值跃升全球之冠</a>
 </h2>
@@ -650,78 +695,6 @@ rechts
 <p>
 <i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HmZ4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：不安的德国人</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）可能德国人是浪漫主义者。至少他们已经深感不安。面对一百万难民，他们不知所措。刚开始的时候，他们帮助难民的热情高涨，而现在又群情激愤，怨声载道。与此有关的政治和社会方面的讨论有时充满着仇恨，起码很少，甚至完全无法做到就事论事。目前最要紧的问题是：德国如何接待这一百万人，如何长远地让他们融入社会。而几乎没有人回答这一问题，哪怕只是尝试一下。谁为难民说话，就是幼稚的傻子或幻想家。谁反对他们，很快就被归类为极右翼分子或纳粹。政治讨论已经脱轨。更糟糕的是：几乎每天都会发生袭击难民居住地的事情--目前已经超过1000起。这是一个令人震惊的数字。</p>
-<p>
-<b>从新年开始，一切都变了</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-19014598/18376509" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18376509_404,00.jpg" alt="Kudascheff Alexander Kommentarbild App" title="德国之声总编Alexander Kudascheff"></a>
-<p>德国之声总编Alexander Kudascheff</p>
-</div>
-<p>自从跨年夜当晚一伙大多来自北非的人在科隆盗窃、严重性骚扰、甚至强奸了个别女性之后，几乎就没人再愿意提起难民的事情。德国警察在此期间以惊人的方式告败，没能保护好妇女的尊严。也没能保护好需要备受数个小时焰火爆竹袭击的科隆大教堂。他们没能让人尊重欧洲这座最精美的教堂之一，也没能让人们尊重当时在教堂里正举行的礼拜仪式。而其实这种尊重和敬意是世界上每位难民都应该具备的。从那时德国人对自己、对难民的的信念就都开始分崩瓦解了。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%8F%90%E4%BE%9B%E6%83%85%E6%8A%A5%E4%BF%A1%E6%81%AF-%E5%B0%B1%E8%83%BD%E5%9C%A8%E5%BE%B7%E9%81%BF%E9%9A%BE/a-19014227" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">提供情报信息 就能在德避难？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>有德国媒体披露，德国情报机构试图从难民身上获得信息，并曾以提供避难为诱饵。反对党认为这种行为违法道德，而且如此得来的信息不可靠。内政部驳回了这一说法。 (31.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E5%B8%8C%E6%9C%9B%E6%88%98%E4%BA%89%E7%BB%93%E6%9D%9F%E5%90%8E%E9%9A%BE%E6%B0%91%E8%83%BD%E5%A4%9F%E5%9B%9E%E5%9B%BD/a-19013869" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔希望战争结束后难民能够回国</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国总理默克尔周六称，她希望在叙利亚、伊拉克的战乱结束后，能有大量难民选择回国。而在同一天，又有一艘难民船在爱琴海沉没，至少37人丧生。 (30.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%94%BF%E5%85%9A%E8%A6%81%E6%B1%82%E8%AD%A6%E5%AF%9F%E4%B8%87%E4%B8%8D%E5%BE%97%E5%B7%B2%E5%8F%AF%E4%BB%A5%E5%90%91%E9%9A%BE%E6%B0%91%E5%BC%80%E6%9E%AA/a-19013035" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国政党要求警察“万不得已”可以向难民开枪</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在难民危机愈演愈烈的背景下，德国选项党领导人又爆出惊人语录，指出德国警察在“万不得已”的情况下“可以向难民开枪”。就是这样的一个政党，在德国已经渐渐有能力成为议会中的第三大政党。 (30.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9F%8F%E6%9E%97%E9%82%A3%E5%9C%BA%E5%AD%90%E8%99%9A%E4%B9%8C%E6%9C%89%E7%9A%84%E8%BD%AE%E5%A5%B8%E6%A1%88/a-19012432" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">柏林：那场子虚乌有的“轮奸案”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>一位失踪并据传在此期间被强奸的俄罗斯女孩在俄裔德国人中引发轩然大波，以致政界都卷了进来。而事实是：该女孩只是因为在学校遇到问题，因此不敢回家。 (29.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>也是从那时开始，对总理默克尔的批评声音急剧增加。当难民们在匈牙利无处可归的时候，她以人道主义的理由开放了边境，这当时也得到了大多数德国人的赞同和支持。但她对除此以外的事情根本没有概念。压力排山倒海似地到来，默克尔只能重复她那几句陈词：保护好欧盟的边境，在欧盟范围内分摊难民，保护好申根，也就是开放的边境，与难民逃往的根本原因做斗争，和土耳其合作。用一句话总结来说就是：理智、道德的找到一个欧洲式的解决方案。但这其中的问题就是：到目前为止没有这种方案。同时德国以及默克尔的党派对她的支持就好比春雪一样慢慢消融。默克尔如今孤零零地站在政治舞台上，也是被孤零零地留在了那里。就算一个政府的女领导人可以成为历史伟人，也一样可以跌入万丈深渊。</p>
-<p>
-<b>没有人知道接下来该怎么办</b></p>
-<p>
-这就带来了两种令人不悦的政治上的副作用：欧洲空前未有的不团结，空前未有的抵制德国和默克尔。同时在德国，一个右翼，一个极右主义力量正不知不觉的成长为一股政治势力。虽然说如果难民危机解决后，这种现象可能又会消失。但欧盟的承受能力，以及它的内部团结已经被逼到了崩溃的边缘--结果还未知。所以有些人自问：欧盟到底是不是一个一拍脑瓜就想出来的主意？不管怎么说，如今的现状是民粹利己主义四起，许多国家都做好了自行其是的准备。</p>
-<p>
-这是默克尔人道姿态的高额代价。而且当人们发现快速让难民融入社会的想法其实是幻想时，这种代价还会更高。当平行社会开始产生，当与伊斯兰传统文化的冲击比人们想象的要更加激烈。这是另许多德国人担心害怕的事情。这让他们变得激动，让政治上的讨论更加激烈，更具攻击性。而且，这还会让他们感到不安，因为他们能用来理性思考，冷静分析，沉着应对的力量越来越少。就像之前所说：德国人经常是浪漫主义者。</p>
-<p>
-<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
