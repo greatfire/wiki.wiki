@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_north_korea_satellite_launch" target="bbc-mirror">朝鲜计划本月“发射卫星”</a>
+</h2>
+<p>来自韩国媒体的消息称，朝鲜当局已向国际海事组织通报，称其正计划本月发射火箭搭载的地球观测卫星。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160202_uk_eu_draft_deal" target="bbc-mirror">卡梅伦：与欧盟谈判取得“实质”成果</a>
 </h2>
 <p>英国首相卡梅伦表示，就欧盟去留问题展开的谈判达成草案协议，在几个关键要求上取得突破。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>台湾立法院2日首度开放媒体拍摄“朝野协商”，并决议将开议日由23日提前至19日，破除长年“黑箱政治”印象。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160202_bp_cuts" target="bbc-mirror">利润下跌 英国石油公司宣布裁员3千人</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>英国报章周二报道了中国的经济，中国与缅甸关系，以及中国被错关23年的陈满近日获得自由的消息。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_profile_ted_cruz" target="bbc-mirror">美国大选：共和党黑马总统候选人克鲁兹</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>美国2016大选两党提名大战正式拉开帷幕，首战艾奥瓦戏剧性结果究竟传递了哪些信息？</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_aiweiwe_imitate_syria_toddler" target="bbc-mirror">艾未未用行为艺术演绎欧洲难民潮引关注</a>
-</h2>
-<p>在为印度最大的英文杂志《今日印度》拍摄的一张照片中，艾未未模仿库迪的姿势，面朝下手掌朝上趴在希腊莱斯博斯岛的一片碎石沙滩上。</p>
-<p>
-	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
