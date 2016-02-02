@@ -146,7 +146,7 @@
 </h2>
 <p>刚满19岁的宋安东去年成为NHL首位中国球员。十年前，他和一群同伴无意间掀起了中国的冰球热，如今他们仍然在美国为梦想奋斗。这些明日之星能否改变中国冰球的未来？                Gretchen Ertl for The New York Times                本月，出生于中国的宋安东代表他所在的马萨诸塞州安多佛菲利普斯学院打冰球比赛。他被纽约岛人冰球队选中。                                    Gretchen Ertl for The New York Times                    菲利普斯学院的另一名球...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
