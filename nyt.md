@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160202/c02iht-edchappatte/" target="nyt-mirror">去丹麦避难竟然收费（漫画）</a>
+</h2>
+<p>丹麦通过法律，要求进入丹麦的难民上缴贵重财物，用于支付在该国逗留期间产生的费用。丹麦的难民政策引发了批评。                                                进门交费：这个国家不让空着手去。相关文章:艾未未宣布撤展，抗议丹麦难民政策欧盟将向土耳其提供30亿欧元以安置难民德国促使难民尽快就业以融入社会纽约时报中文网 国际纵览...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160202/c02db-chinalend/" target="nyt-mirror">e租宝曝500亿元庞氏骗局，超95%项目虚假</a>
 </h2>
 <p>调查称该公司高管大肆挥霍，花费超10亿元购买车房或送礼，有人月薪超过百万；案发后为毁灭证据将资料埋入6米深的地下。中国P2P借贷行业隐忧丛生。                Agence France-Presse — Getty Images                2015年12月，“e租宝”在杭州的办公地点大门紧锁。                 香港——中国一家网络金融公司诈骗投资者资金500多亿人民币（约合76亿美元），把巨额金钱花在赠送他人和支付高工资上，还埋藏证据，正在调查这个当局称之为巨大庞氏骗局的当地警方说。这些指控让中国的网络金融行业蒙上阴影，尽管这一利润丰厚的行业...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20120804/c01friedman/" target="nyt-mirror">罗姆尼不如干脆去拉斯维加斯</a>
 </h2>
 <p>罗姆尼的以色列之行既然是为迎合迎合右翼人物、美国博彩业犹太人巨头谢尔登·埃德森的政治冲动，为何不干脆去拉斯维加斯？为了得到捐款，以色列右翼势力想听什么，他就说什么。                    Josh Haner/The New York Times                    托马斯·L·弗里德曼                     我会尽量简洁地把问题说清楚。对于罗姆尼的以色列之行，我有一个问题和一点见解。我的问题是：既然此行并非为了学习任何东西，而是为了迎合右翼人物、比比·内塔尼亚胡(Bibi Netanyahu)的超级支持者、美国博彩业犹太人巨头谢尔登·埃德森...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20120804/c04social/" target="nyt-mirror">社交媒体成商家市场调查新宠</a>
-</h2>
-<p>Facebook、Twitter等社交媒体已经变成企业市场调查部门的延伸。如沃尔玛通过Twitter调查是否应该储备棒棒糖蛋糕机，MAC化妆品让社交媒体用户投票选色度。                Peter DaSilva for The New York Times                @WalmartLabs的拉维·拉杰（站立者）和潘卡杰·里斯布德以及肯·特纳在分析社交媒体上的数据。                                                        菲多利公司应用程序上的“帮我们选个口味”活动。                   ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
