@@ -27,7 +27,7 @@
 </h2>
 <p>石油业巨头公司英国石油（BP）公布年度核心利润减半消息后宣布最新裁员决定。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_nkorea_china_diplomacy" target="bbc-mirror">中国朝鲜半岛事务特使武大伟抵达平壤</a>
 </h2>
