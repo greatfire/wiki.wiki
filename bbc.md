@@ -45,7 +45,7 @@
 </h2>
 <p>“史上最严”的垃圾分类法规，竟然成了史上最罕见的“一地鸡毛”，不仅政府没有面子，就是连法规也没有面子，这让法规和政府尊严很受伤。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_airstrike_is_radio" target="bbc-mirror">美军空袭阿富汗 “伊斯兰国”电台被炸毁</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>中共港澳工委控制的香港《文汇报》和《大公报》宣布成立报业集团，BBC中文网为您介绍这两份“香港左报”的发展历程。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_china_mortgage" target="bbc-mirror">刺激楼市 中国下调部分城市房贷首付比例</a>
 </h2>
