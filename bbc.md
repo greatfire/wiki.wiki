@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_nkorea_china_diplomacy" target="bbc-mirror">中国朝鲜半岛事务特使武大伟抵达平壤</a>
+</h2>
+<p>中国政府朝鲜半岛事务特别代表武大伟周二抵达朝鲜首都平壤，这次访问正值以美国为首的国际社会试图对朝鲜进行制裁之际。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_nkorea_china_diplomacy" target="bbc-mirror">中国朝鲜事务特使武大伟抵达平壤</a>
 </h2>
 <p>中国政府朝鲜半岛事务特别代表武大伟周二抵达朝鲜首都平壤，这次访问正值以美国为首的国际社会试图对朝鲜进行制裁之际。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_house_of_cards_author" target="bbc-mirror">《纸牌屋》与中国梦：对话作者道布斯勋爵</a>
+</h2>
+<p>随着美国电视连续剧《纸牌屋》在全球的风靡，原作者迈克尔. 道布斯勋爵这个真正的《纸牌屋》之父也终于揭开神秘面纱，走入大家的视线。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160201_china_fraud_arrest" target="bbc-mirror">“e租宝”非法集资500亿涉案90万人</a>
 </h2>
 <p>中国当局逮捕了20多名被指组织庞氏骗局嫌疑人，这些人被指一年半内非法吸收资金500多亿元，90万受害投资人遍布全国31个省市区。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_who_zika_emergency" target="bbc-mirror">WHO宣布兹卡病毒列为全球紧急公共卫生事件</a>
-</h2>
-<p>世界卫生组织（WHO）召开紧急会议后宣布，将兹卡病毒列为全球紧急公共卫生事件。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160201_eu_uk_cameron" target="bbc-mirror">与欧盟”关键“谈判 英首相称获“进展”</a>
-</h2>
-<p>在英国同欧盟国家就英国对欧盟成员国资格举行会谈的“关键”一天，英国声称取得了“进展” ，但是还有“更多工作要做”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
