@@ -51,7 +51,7 @@
 </h2>
 <p>据日本媒体报道，为了防备朝鲜发射弹道导弹，日本政府部署了宙斯盾舰和地对空拦截导弹“爱国者-3”的“两段”迎击态势。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160201_salvador_taiwan_florez_death" target="bbc-mirror">萨尔瓦多前总统病逝 涉嫌收受台湾献金案终止</a>
 </h2>
