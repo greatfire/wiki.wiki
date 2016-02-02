@@ -17,6 +17,60 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HoJe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">教宗方济各：“我对中国有钦佩之情”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）教宗方济各向北京示好，这并非新闻：从教宗2014年8月飞越中国领空、向习近平发问候电报，到圣座代表团2015年10月访问北京，这一切都显示着梵蒂冈与北京的渐行渐近。</p>
+<p>
+在接受采访时，教宗方济各曾经多次表示愿意访问中国，称中国"是一个友好的国家、一个伟大的民族"。
+<a href="http://press.vatican.va/content/salastampa/de/bollettino/pubblico/2016/02/02/0076/00172.html" rel="nofollow" target="external" class="icon external">在他这次春节前夕接受网络媒体《亚洲时报》（Asia Time）采访时</a>，也不例外。</p>
+<p>
+<b>从利玛窦的经历中学习</b></p>
+<p>
+在采访中，教宗表示，对他而言，中国一直是一个伟大的国家，"但不仅仅是一个国家，也是一种伟大的文化，有着取之不尽、用之不竭的智慧"。他还强调说，"我对中国有钦佩之情"，并提到了明朝在中国传教的著名西方学者、天主教神父利玛窦（Matteo Ricci）。</p>
+<p>
+"利玛窦的经历教育我们，和中国对话是必要的，因为该国是智慧与历史的累积"，教宗对《亚洲时报》说。他表示，尊重所有文明本身就是天主教的职责之一，而在中国文明前，天主教更应该表现出这种尊重。</p>
+<p>
+教宗说："第一次飞越中国时……，我承认自己感到很激动，这对我而言不同寻常。我因为飞越这片文化与智慧的伟大聚集地而感动。"</p>
+<p>
+<b>强调东西方对话</b></p>
+<p>
+作为天主教教宗，方济各在讲话中反复呼吁世界的和平、宽容与尊重。这其中也包括东、西方不同意识形态阵营的宽容与融合。在他2015年9月访问南美期间，他与两位卡斯特罗（现古巴总统劳尔·卡斯特罗以及前革命领袖菲德尔·卡斯特罗）会面。另外据美国方面称，教宗方济各和梵蒂冈在华盛顿与哈瓦那的外交"融冰"中发挥了关键作用。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19021330/18726154" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18726154_401,00.jpg" alt="Kuba Havanna Papst Franziskus und Fidel Castro" title="教宗方济各2015年9月20日与菲德尔·卡斯特罗会面"></a>
+<p>教宗方济各2015年9月20日与菲德尔·卡斯特罗会面</p>
+</div> <p>
+在这次接受采访时，教宗也强调，西方世界和中国以及东方世界有保持和平的能力，必须并永远要通过对话找到和平道路，除此以外，别无他法。</p>
+<p>
+<b>如何看待计划生育政策？</b></p>
+<p>
+从上世纪80年初开始，计划生育成为了中国的"基本国策"，然而近年来，该政策逐渐松动。在去年10月，中国全面放开二胎，正式宣告独生子女政策的终结。《亚洲时报》记者在采访中提及，中国民众自80年代起在孩子问题上做出牺牲的问题--毕竟，天主教教义坚决反对堕胎。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19021330/18936356" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18936356_404,00.jpg" alt="Papst Franziskus "></a>
+
+</div> <p>
+在这里，教宗则先是谈到世界各地的人口老龄化和不愿意要小孩儿问题，然后才讲到中国。"不能多要小孩这个问题，当然非常令人痛苦，因为这样金字塔倒了过来，父辈、祖父辈的负担都在一个孩子身上。这是累人的、苛刻的、令人迷惘的，不是自然的。"但是教宗也表示，中国在这方面如今有所改变。</p>
+<p>
+他说，"只要是在进步、在向前走，我就不担心，因为这证明了他们正在创造历史。我认为，中国人在向前走，这也是他们伟大的地方。……对自己选择的路负责是健康、有益的。我们走了这条路，没有完全走通，所以现在其他可能被开辟出来"。</p>
+<p>
+在采访的结尾，教宗向"习近平主席和所有中国人民致以最美好的问候与祝福"。他表示，希望"他们（中国人民）永远不要丢失其作为伟大民族的历史觉悟"，也希望中国向世界多做贡献。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Ho5v?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国特使抵达平壤 恰逢朝鲜计划发射火箭</a>
 </h2>
 <p>
@@ -797,33 +851,6 @@ rechts
 防卫省还表示，中国军机没有侵犯日本领空。2015年4月至12月期间，日本航空自卫队战斗机共紧急升空373次。另外，针对俄罗斯飞机的紧急升空次数为183次，仅次于中国。</p>
 <p>
 <em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hmvc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟全面使用国际银行帐号</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）从本周一(2月1日）开始，德国所有银行用户在以欧元汇款或授权转帐时也必须使用国际银行帐号。"2月1日起，仍旧使用旧的账户号码的用户，其汇款就有可能无法到帐，或者将耗费更长时间"，德国联邦银行董事蒂勒（Carl-Ludwig Thiele）对德新社表示："这也可能造成额外的费用，如果款项不能正常到达收款方的话。"</p>
-<p>
-比如，要是因为使用旧的银行帐号汇款，造成罚款未能在指定期限内到达政府部门，或支付款未能在合同期限内到帐，支付方就可能得承担由此产生的催付费用或滞纳金。</p>
-<p>
-缩写为IBAN（International Bank Account Number）的国际银行账户号码的作用是通过标准化，提高跨境汇款、记借转帐和持卡支付的速度。现在实施这一标准的有34个国家，称为 "单一欧元支付区"（Single Euro Payments Area，缩写为Sepa），除了28个欧盟成员国外，还有冰岛、列支敦士登、挪威、瑞士、摩纳哥和圣马力诺。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19015996/19014980" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19014980_404,00.jpg" alt="Carl-Ludwig Thiele Vorstandsmitglied der Bundesbank" title="联邦银行董事蒂勒"></a>
-<p>联邦银行董事蒂勒</p>
-</div> <p>
-在德国使用的国际银行帐号由22个字符组成。2014年8月1日开始，企业和社团组织就已必须使用这一新的账户代码。个人用户则有一个更长的过渡期，到今年2月1日为止。在过渡期里，遇到用户填写旧的帐号，银行就会把它自动转换成新的格式。</p>
-<p>
-据德国联邦银行提供的数字，目前在德国各商业银行每天进行的约2400万笔汇款中，仍有大约10%使用的是旧的账号格式。联邦银行董事蒂勒说，绝大部分用户已经逐渐适应了新的帐号形式并且会使用，而记住这22个字符的窍门是将它们分拆成4字一组。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
