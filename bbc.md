@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_australia_offshore_asylum_policy" target="bbc-mirror">澳洲高等法院裁决海外难民羁押中心合法</a>
+</h2>
+<p>澳大利亚高等法院星期三（2月3日）裁决，称政府将难民庇护申请者羁押在海外设立的难民羁押中心的政策合法。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160203_aisa_stock_market" target="bbc-mirror">油价暴跌影响  亚洲股市持续走低</a>
 </h2>
 <p>一些主要股市周三开盘继续大跌。日经225指数3日开盘大跌3.5%至17106.63点。香港恒生指数下跌3%至18844.90点。</p>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_nkorea_china_diplomacy" target="bbc-mirror">中国朝鲜半岛事务特使武大伟抵达平壤</a>
-</h2>
-<p>中国政府朝鲜半岛事务特别代表武大伟周二抵达朝鲜首都平壤，这次访问正值以美国为首的国际社会试图对朝鲜进行制裁之际。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_nkorea_china_diplomacy" target="bbc-mirror">中国朝鲜事务特使武大伟抵达平壤</a>
 </h2>
 <p>中国政府朝鲜半岛事务特别代表武大伟周二抵达朝鲜首都平壤，这次访问正值以美国为首的国际社会试图对朝鲜进行制裁之际。</p>
 <p>
