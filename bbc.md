@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160203_aisa_stock_market" target="bbc-mirror">油价暴跌影响  亚洲股市持续走低</a>
+</h2>
+<p>一些主要股市周三开盘继续大跌。日经225指数3日开盘大跌3.5%至17106.63点。香港恒生指数下跌3%至18844.90点。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_djibouti_china_military_base" target="bbc-mirror">吉布提总统：中国将很快开始海军基地修建工作</a>
 </h2>
 <p>非洲国家吉布提总统盖莱在接受路透社专访时表示，中国预料很快将开始在吉布提修建海军基地的工作。一旦开建，这将是中国在非洲大陆最繁忙航道修建的首个军事基地。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>美国国防部长卡特发表讲话说，美国在过去25年都没有对俄罗斯的挑战感到担忧，但是现在不得不担心这个问题。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_north_korea_satellite_launch" target="bbc-mirror">朝鲜计划本月发射卫星</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_nkorea_china_diplomacy" target="bbc-mirror">中国朝鲜事务特使武大伟抵达平壤</a>
 </h2>
 <p>中国政府朝鲜半岛事务特别代表武大伟周二抵达朝鲜首都平壤，这次访问正值以美国为首的国际社会试图对朝鲜进行制裁之际。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_house_of_cards_author" target="bbc-mirror">特写：与《纸牌屋》原作者道布斯勋爵面对面</a>
-</h2>
-<p>随着美国电视连续剧《纸牌屋》在全球的风靡，原作者迈克尔. 道布斯勋爵这个真正的《纸牌屋》之父也终于揭开神秘面纱，走入大家的视线。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
