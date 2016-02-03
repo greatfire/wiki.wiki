@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_luxembourg_space_mining" target="bbc-mirror">卢森堡政府决定支持太空小行星矿业开发</a>
+</h2>
+<p>卢森堡政府顾问多尔丹说，开发太空矿业已经不再仅仅是科学幻想小说的内容，因为在小行星上着陆并取回材料的技术已经基本得到证明。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160203_us_philippines_china" target="bbc-mirror">美国称对美菲南海联合巡逻持开放态度</a>
 </h2>
 <p>美国驻菲律宾大使表示，美国对联合巡逻南海的可能性持开放态度，强调美国将继续在有争议水域行使“航行自由”权利。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160203_aisa_stock_market" target="bbc-mirror">油价暴跌影响  亚洲股市持续走低</a>
 </h2>
 <p>一些主要股市周三开盘继续大跌。日经225指数3日开盘大跌3.5%至17106.63点。香港恒生指数下跌3%至18844.90点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_djibouti_china_military_base" target="bbc-mirror">吉布提总统：中国将很快开始海军基地修建工作</a>
-</h2>
-<p>非洲国家吉布提总统盖莱在接受路透社专访时表示，中国预料很快将开始在吉布提修建海军基地的工作。一旦开建，这将是中国在非洲大陆最繁忙航道修建的首个军事基地。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
