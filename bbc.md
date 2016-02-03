@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160203_vd_us_primary_explainer" target="bbc-mirror">视频：美国总统初选是如何进行的？</a>
+</h2>
+<p>BBC记者Katty Kay介绍说，美国总统候选人获得党内提名的初选从2月1日开始，这是个复杂的过程，需要数月时间才能产生结果。</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160203_china_economy" target="bbc-mirror">美财长雅各布·卢敦促中国金融政策透明</a>
 </h2>
 <p>美国财政部发表声明称，财长雅各布·卢与中国副总理汪洋通电话，强调人民币汇率有序、透明过渡到市场调节机制的重要性。</p>
@@ -105,7 +111,7 @@
 </h2>
 <p>澳大利亚高等法院星期三（2月3日）裁决，称政府将难民庇护申请者羁押在海外设立的难民羁押中心的政策合法。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160203_eu_china_trade" target="bbc-mirror">欧盟拟公开咨询是否承认中国为市场经济</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_zika_sex_infection" target="bbc-mirror">美国发现首个经性传播兹卡病毒感染病例</a>
 </h2>
 <p>这个病例出现在得克萨斯州达拉斯，一名患者显然在同从疫区国家返回的人有过性接触后受到了感染。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_vatican_china_pope" target="bbc-mirror">教皇方济各：钦佩中国并希望中梵开展对话</a>
-</h2>
-<p>罗马天主教皇方济各表示，他尊重中国、中国的文化及在全球的角色地位，并期望中国与梵蒂冈开展对话，求同存异。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
