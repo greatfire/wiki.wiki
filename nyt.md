@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160203/c03chappatte/" target="nyt-mirror">特朗普的支持率只是幻象？（漫画）</a>
+</h2>
+<p>共和党总统候选人特朗普在艾奥瓦预选中不敌对手，得票数屈居第二。特朗普以极端的言论和挑衅的姿态，一直在选战中占尽风头。                                                一直强势的特朗普在共和党初选第一回合败给了对手，在艾奥瓦州的得票数排名第二。相关文章:希拉里在艾奥瓦险胜桑德斯特朗普和Fox闹翻，拒绝参加电视辩论纽约时报中文网 国际纵览...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160203/c03dems/" target="nyt-mirror">希拉里团队把艾奥瓦预选视为“重大胜利”</a>
 </h2>
 <p>希拉里·克林顿在艾奥瓦州以史上罕见的微小优势险胜伯尼·桑德斯，考虑到上次竞选她在该州名列第三，这仍不失为重大胜利。而且希拉里在其他更关键的州仍然有优势。得梅因——据美联社(Associated Press)等新闻机构报道，希拉里·克林顿(Hillary Clinton)成为艾奥瓦州本周二预选会的赢家。最终计票结果显示，她险胜佛蒙特州参议员伯尼·桑德斯(Bernie Sanders)。从艾奥瓦州民主党公布的最终结果来看，希拉里获得了该州的700.59个“代表当量”(delegate equivalents)——这是艾奥瓦州用来代表候选人预选得票份额的一个术语。桑德斯获得了696.82个代表当量，...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160202/c02whatowatch/" target="nyt-mirror">艾奥瓦的游戏规则，时报记者讲给你听</a>
 </h2>
 <p>艾奥瓦州预选会是全美国第一个投票的地方，在人气走势、新闻媒体的关注和捐赠者的青睐等方面发挥了举足轻重的作用。本文回答了有关艾奥瓦州预选会的一些常见问题。                Max Whittaker for The New York Times                艾奥瓦州预选会之前的最后一个周末，伯尼·桑德斯参议员的支持者在得梅因拉票，留下了一张宣传单。                                    Eric Thayer for The New York Times                    周日，泰德·克鲁兹在艾奥瓦州厄本代尔的竞...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160202/c02chinawildlife/" target="nyt-mirror">中国修订野生动物保护法，再启保护与利用之争</a>
-</h2>
-<p>这是26年来中国第一次大幅度修订野生动物保护法，修订草案一出，引发动物保护团体的强烈反对，称新法过份向商业利用倾斜，而对动物保护却继续语焉不详。                Qilai Shen/The Washington Post, via Getty Images                中国哈尔滨的东北虎林园。动物保护人士警告称，《野生动物保护法》修改草案可能会给商业用途的濒危物种养殖提供便利。                                    Mu Chen/European Pressphoto Agency                    归真堂...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
