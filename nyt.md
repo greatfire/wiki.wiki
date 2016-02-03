@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160203/t03yahoo/" target="nyt-mirror">雅虎将裁员15%，重新考虑出售核心资产</a>
+</h2>
+<p>CEO梅耶尔上任近三年来，雅虎仍在原地踏步，未能实现增长。面对来自投资者的压力，雅虎决定裁员15%并重新考虑出售核心资产。梅耶尔是否还有时间来重振公司？                Eric Risberg/Associated Press                去年，梅耶尔在雅虎的移动开发者大会上。                旧金山——雅虎正在向着多个方向全速前进。这家互联网先驱周二表示，它愿意考虑出售其核心资产，那将意味着雅虎作为一个独立实体的终结。而就在刚刚过去的十二月，公司还表达了截然不同的立场。此外雅虎还在推进分拆核心资产的计划。这将把该公司最宝贵的资产——中国电子商务...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160203/c03bahamar/" target="nyt-mirror">中国企业深陷巴哈马“烂尾”度假村泥潭</a>
 </h2>
 <p>中建公司承建了一座巨型度假村，却与合伙人产生纠纷，项目迟迟未能完工甚至申请破产。这彰显出中国在海外投资遭遇的挑战：语言文化障碍、缺乏监管以及面临贪污指控。                Jennifer Jett/The New York Times                2015年4月，位于巴哈玛群岛拿骚的巴哈-玛度假村正在海滩上布置棕榈树，该项目后来陷入停滞。                巴哈马群岛拿骚——在巴哈马找了一年工作后，特雷·贝塞尔(Trei Bethel)终于时来运转。这个梦寐以求的机会就是巴哈-玛度假村(Baha Mar)的巴哈马年轻员工培训项目。在白沙无垠的凯布尔...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160202/t02table/" target="nyt-mirror">当电影人来敲门：对话作家爱丽丝·沃克与托宾</a>
 </h2>
 <p>沃克的《紫色》曾被斯皮尔伯格翻拍成电影，托宾《布鲁克林》的改编版今年也获得三项奥斯卡提名。两人近日共进午餐，聊电影人是怎么找上门的，以及现实生活如何影响了写作。                Peter Earl McCollough for The New York Times                科尔姆·托宾和爱丽丝·沃克得以亲见自己的书在大屏幕上或舞台上重获新生。                                    Peter Earl McCollough for The New York Times                    爱丽丝·沃克的作品...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160202/t02snowflake/" target="nyt-mirror">谁说没有两片一模一样的雪花！</a>
-</h2>
-<p>老话说，不存在两片一模一样的雪花。但事实真是这样吗？加州理工学院的一位物理学家希望找到方法，在实验室里去除大自然的不确定性，制作出“同卵双生”的雪花。                Kenneth Libbrecht                这些在同样环境中并排放置生长出来的双胞胎雪花几乎一模一样。                                    Kenneth Libbrecht                    在相同温度和湿度环境中从雪晶培植出来的双胞胎雪花。                                        Kenneth L...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
