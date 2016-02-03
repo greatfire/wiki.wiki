@@ -51,7 +51,7 @@
 </h2>
 <p>非洲国家吉布提总统盖莱在接受路透社专访时表示，中国预料很快将开始在吉布提修建海军基地的工作。一旦开建，这将是中国在非洲大陆最繁忙航道修建的首个军事基地。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_zika_sex_infection" target="bbc-mirror">美国发现首个经性传播兹卡病毒感染病例</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>罗马天主教皇方济各表示，他尊重中国、中国的文化及在全球的角色地位，并期望中国与梵蒂冈开展对话，求同存异。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_china_xinjiang_prisoners" target="bbc-mirror">中国对新疆11名“危害国安”罪犯减刑</a>
 </h2>
