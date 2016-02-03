@@ -21,13 +21,13 @@
 </h2>
 <p>南非总统祖马已经同意归还政府1500万英镑用以装修其私有住房中的部分款项。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_china_lixincase" target="bbc-mirror">“失踪记者李新自愿返回中国接受调查”</a>
 </h2>
 <p>据报在泰国失踪的前南都网记者李新的妻子何方美说，她接到了丈夫的电话说已经返回中国。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160203_coc_china_chen_man_release" target="bbc-mirror">大家谈中国：“追责”不应凭“想不想”</a>
 </h2>
