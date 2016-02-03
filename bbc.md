@@ -27,7 +27,7 @@
 </h2>
 <p>中国当局对新疆11名“危害国家安全”罪犯获减刑。 官媒新华社说，“他们部分曾是恐怖组织头目，也有犯罪集团的首要分子。 ”</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_us_defence_russia" target="bbc-mirror">美国将增加在欧洲军费开支应对俄国挑战</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>世卫组织宣布将兹卡病毒列为全球紧急公共卫生事件。在兹卡病毒肆虐南美同时，科学家们也提醒亚洲人也应提高警惕。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_malaysia_1mdb" target="bbc-mirror">马来西亚拒绝“一马基金”巨款被盗指控</a>
 </h2>
