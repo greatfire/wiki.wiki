@@ -69,7 +69,7 @@
 </h2>
 <p>周三（2月3日）英国媒体关注中国化工集团接近就收购瑞士农化集团先正达(Syngenta)达成协议，交易金额约为430亿美元。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_safrica_zuma_repay" target="bbc-mirror">南非总统同意归还部分私宅装修公款</a>
 </h2>
