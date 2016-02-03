@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160204/c04chinaconvict/" target="nyt-mirror">呼格吉勒图案引争议：中国拒绝严惩冤案制造者</a>
+</h2>
+<p>20年前内蒙古一桩强奸杀人案被裁定为冤案后，当局仅给予涉事官员记过、警告等处分，引发争议。中国近年来加大纠正冤假错案力度，但拒绝严惩冤案制造者。                Agence France-Presse — Getty Images                2014年，呼格吉勒图的父母在内蒙古呼和浩特接受采访。                                    Agence France-Presse — Getty Images                    2015年，赵志红（中）因系列强奸杀人案而被审判。                  ...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160203/c03chappatte/" target="nyt-mirror">特朗普的支持率只是幻象？（漫画）</a>
 </h2>
 <p>共和党总统候选人特朗普在艾奥瓦预选中不敌对手，得票数屈居第二。特朗普以极端的言论和挑衅的姿态，一直在选战中占尽风头。                                                一直强势的特朗普在共和党初选第一回合败给了对手，在艾奥瓦州的得票数排名第二。相关文章:希拉里在艾奥瓦险胜桑德斯特朗普和Fox闹翻，拒绝参加电视辩论纽约时报中文网 国际纵览...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160203/c03db-syngenta/" target="nyt-mirror">中国海外收购第一大单：中国化工拟购瑞士公司</a>
 </h2>
 <p>国企中国化工集团收购瑞士农业化工公司先正达的谈判接近尾声，如果成交，这将是中国公司收购外国公司规模最大的一次。交易估计可达430亿美元。                Daniel Acker/Bloomberg                伊利诺伊州普林斯顿，农场经理助理马特·威基在先正达杂交玉米种子的幼苗之间掘土。                据知情人士爆料，中国国有的中国化工集团收购先正达公司(Syngenta)的谈判接近尾声，如果成功，将是中国公司收购外国公司的规模最大的一宗交易。先正达是瑞士农业化工巨头。一名知情人士说，该公司在这宗交易中很可能估值在430亿美元左右。这些不愿具名...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160203/c03zika-sex/" target="nyt-mirror">美国发现通过性传播兹卡病毒病例</a>
-</h2>
-<p>德克萨斯州达拉斯县通报，一人在与一名从疫区委内瑞拉回国的病人发生性关系后，被感染了兹卡病毒。对于通过性传播的传染病，安全套是禁欲以外最佳防护措施。                Science Source                电子显微镜下的兹卡病毒。                周一，德克萨斯州通报了一起通过性行为而非蚊虫叮咬传播兹卡病毒导致感染的病例。达拉斯县卫生与公共服务局(Dallas County Health and Human Services Department)通报称，一人在与一名从疫区委内瑞拉回国的病人发生性关系后，被感染了兹卡病毒。该机构并未提供其他身份信息...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
