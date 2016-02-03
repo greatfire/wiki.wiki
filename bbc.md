@@ -21,7 +21,7 @@
 </h2>
 <p>联合国秘书长潘基文通过联合国发言人表示，朝鲜在使用弹道导弹技术的问题上应当保持克制。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_luxembourg_space_mining" target="bbc-mirror">卢森堡政府决定支持太空小行星矿业开发</a>
 </h2>
