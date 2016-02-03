@@ -45,7 +45,7 @@
 </h2>
 <p>阿尔巴尼亚准备举行拍卖会，拍卖40架前的苏联和中国战斗机和军用直升机，拍卖起价8572美元。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160203_us_philippines_china" target="bbc-mirror">美国称对美菲南海联合巡逻持开放态度</a>
 </h2>
