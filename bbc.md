@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160203_china_economy" target="bbc-mirror">美财长雅各布·卢敦促中国金融政策透明</a>
+</h2>
+<p>美国财政部发表声明称，财长雅各布·卢与中国副总理汪洋通电话，强调人民币汇率有序、透明过渡到市场调节机制的重要性。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160203_business_ford_redundency" target="bbc-mirror">福特汽车欧洲裁员以期节省2亿美元开支</a>
+</h2>
+<p>美国公司巨头福特公司宣布在其欧洲分部裁员，以期节省2亿美元开支。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/02/160203_china_football_martinez" target="bbc-mirror">广州恒大签约马丁内斯破亚洲转会记录</a>
 </h2>
 <p>广州恒大淘宝足球俱乐部以3100万英镑签约马德里竞技队射手、哥伦比亚国脚杰克逊·马丁内斯，破亚洲俱乐部转会记录。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_vatican_china_pope" target="bbc-mirror">教皇方济各：钦佩中国并希望中梵开展对话</a>
 </h2>
 <p>罗马天主教皇方济各表示，他尊重中国、中国的文化及在全球的角色地位，并期望中国与梵蒂冈开展对话，求同存异。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_china_xinjiang_prisoners" target="bbc-mirror">中国对新疆11名“危害国安”罪犯减刑</a>
-</h2>
-<p>中国当局对新疆11名“危害国家安全”罪犯获减刑。 官媒新华社说，“他们部分曾是恐怖组织头目，也有犯罪集团的首要分子。 ”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_us_defence_russia" target="bbc-mirror">美国将增加在欧洲军费开支应对俄国挑战</a>
-</h2>
-<p>美国国防部长卡特发表讲话说，美国在过去25年都没有对俄罗斯的挑战感到担忧，但是现在不得不担心这个问题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
