@@ -27,7 +27,7 @@
 </h2>
 <p>美国驻菲律宾大使表示，美国对联合巡逻南海的可能性持开放态度，强调美国将继续在有争议水域行使“航行自由”权利。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160203_vd_us_primary_explainer" target="bbc-mirror">视频：美国总统初选是如何进行的？</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>美国报道了一个通过性行为、而非蚊子叮咬传染兹卡病毒的罕见病例。澳大利亚和爱尔兰也发现兹卡病例。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160203_fooc_libya_gaddfi" target="bbc-mirror">记者来鸿：身边人讲述卡扎菲放纵淫欲</a>
 </h2>
