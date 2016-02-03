@@ -21,7 +21,7 @@
 </h2>
 <p>美国财政部发表声明称，财长雅各布·卢与中国副总理汪洋通电话，强调人民币汇率有序、透明过渡到市场调节机制的重要性。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160203_business_ford_redundency" target="bbc-mirror">福特汽车欧洲裁员以期节省2亿美元开支</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>周三（2月3日）英国媒体关注中国化工集团接近就收购瑞士农化集团先正达(Syngenta)达成协议，交易金额约为430亿美元。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_safrica_zuma_repay" target="bbc-mirror">南非总统同意归还部分私宅装修公款</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>美国总统奥巴马将在本月稍晚时候主持召开东南亚领导人峰会。美国助理国务卿丹尼尔•拉塞尔表示，这一区域的国家应该遵守国际准则和相关法律。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_australia_offshore_asylum_policy" target="bbc-mirror">澳洲高等法院裁决海外难民羁押中心合法</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>欧洲委员会宣布将公开咨询是否承认中国的“市场经济地位”。北京强调这是在“入世”协议中保障的权益。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160203_aisa_stock_market" target="bbc-mirror">油价暴跌影响  亚洲股市持续走低</a>
 </h2>
