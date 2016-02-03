@@ -32,7 +32,7 @@
 </h2>
 <p>共和党总统候选人特朗普在艾奥瓦预选中不敌对手，得票数屈居第二。特朗普以极端的言论和挑衅的姿态，一直在选战中占尽风头。                                                一直强势的特朗普在共和党初选第一回合败给了对手，在艾奥瓦州的得票数排名第二。相关文章:希拉里在艾奥瓦险胜桑德斯特朗普和Fox闹翻，拒绝参加电视辩论纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160203/c03dems/" target="nyt-mirror">希拉里团队把艾奥瓦预选视为“重大胜利”</a>
 </h2>
@@ -51,6 +51,12 @@
 <p>我第一次去台湾，正值选战如火如荼。目睹多元政治的吵吵嚷嚷，聆听当地人对家园的不同体认，记忆中那个“日月潭阿里山”的宝岛渐渐远去，代之以一个更丰富真实的台湾。                Courtesy of Chaoqun Kan                1月14日，时代力量的集会上手持“台湾独立”旗帜的年轻人。                                    Courtesy of Chaoqun Kan                    1月9日，国民党支持者在台北中正区参加游行。                                     ...</p>
 <p>
 	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160203/c03chinavideo/" target="nyt-mirror">中共“神曲”用饶舌和贝多芬歌颂“四个全面”</a>
+</h2>
+<p>歌曲颂扬了习近平指示的四大核心目标，称它们可引领实现中国梦。新华社称这首歌不仅“涨姿势”，还能让人强身健体。近年来，中共对用音乐和动画进行宣传显出浓厚兴趣。北京——许多民众在死板的党政口号长年洗礼下已经变得无感，但中国共产党的宣传人员在本周开始采用饶舌唱法和贝多芬的旋律，期望能打动人心。“全面建成小康，是每个人的梦想，”在官方新闻机构新华社发布的一则动画视频中，一首歌这么唱着。这首歌颂扬的是“四个全面”，也就是国家主席习近平在2014年12月提出的核心目标：全面建成小康社会全面深化改革全面依法治国全面从严治党官方媒体自那时起便大力推崇这些目标，宣扬它们可以引领实现“中国梦”，而这个代表着繁荣与...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160203/c03iht-edfrisch/" target="nyt-mirror">回不去了：蔡英文与她的台湾的不归路</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160202/c02mosquito/" target="nyt-mirror">对抗兹卡病毒的新武器：以蚊攻蚊</a>
 </h2>
 <p>巴西正在尝试用携带致死基因的蚊子消灭蚊子，基因驱动技术也是可能的新方法。但新举措效果有待证明，疫苗短时间内也难面世，预防兹卡病毒最好的方式仍是传统的杀虫剂等。                Cristiano Burmester for The New York Times                Oxitec公司在巴西皮拉西卡巴释放转基因雄性蚊子，以此抗击登革热和兹卡等疾病。                                    Cristiano Burmester for The New York Times                    生物技术公司Oxi...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160202/c02myanmar/" target="nyt-mirror">民选新议会开幕，缅甸政治走向新时代</a>
-</h2>
-<p>下院选出昂山素季政党的成员温敏担任新议长，有军方背景的反对党成员被选为副议长，被视为和解信号。由于昂山素季无法担任总统，民盟将选择何人作为总统候选也引发猜测。                Ye Aung Thu/Agence France-Presse — Getty Images                缅甸首都内比都，民主运动领袖昂山素季来到议会下院，参加本周一的开幕活动。                                    Ye Aung Thu/Agence France-Presse — Getty Images                    缅甸军...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
