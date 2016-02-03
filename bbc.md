@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160203_us_philippines_china" target="bbc-mirror">美国称对美菲南海联合巡逻持开放态度</a>
+</h2>
+<p>美国驻菲律宾大使表示，美国对联合巡逻南海的可能性持开放态度，强调美国将继续在有争议水域行使“航行自由”权利。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160203_vd_us_primary_explainer" target="bbc-mirror">视频：美国总统初选是如何进行的？</a>
 </h2>
 <p>BBC记者Katty Kay介绍说，美国总统候选人获得党内提名的初选从2月1日开始，这是个复杂的过程，需要数月时间才能产生结果。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160203_china_economy" target="bbc-mirror">美财长雅各布·卢敦促中国金融政策透明</a>
 </h2>
@@ -39,7 +45,7 @@
 </h2>
 <p>广州恒大淘宝足球俱乐部以3100万英镑签约马德里竞技队射手、哥伦比亚国脚杰克逊·马丁内斯，破亚洲俱乐部转会记录。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160203_press_review" target="bbc-mirror">英媒：中国化工430亿美元收购瑞企创纪录</a>
 </h2>
@@ -51,13 +57,13 @@
 </h2>
 <p>南非总统祖马已经同意归还政府1500万英镑用以装修其私有住房中的部分款项。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_china_lixincase" target="bbc-mirror">“失踪记者李新自愿返回中国接受调查”</a>
 </h2>
 <p>据报在泰国失踪的前南都网记者李新的妻子何方美说，她接到了丈夫的电话说已经返回中国。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160203_coc_china_chen_man_release" target="bbc-mirror">大家谈中国：“追责”不应凭“想不想”</a>
 </h2>
@@ -75,13 +81,13 @@
 </h2>
 <p>美国考虑军事干预利比亚，遏制IS。推翻卡扎菲将近五年，当时现场报道的记者重返故地，遇到上校当年的个人摄影师……</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_koreas_satellite_launch" target="bbc-mirror">半岛局势：中日韩回应朝鲜试射卫星计划</a>
 </h2>
 <p>韩国官员说朝鲜试射要“付出惨痛代价”；日本下令击落任何威胁日本领土的导弹；中方呼吁各方克制。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160203_backgroud_china_pla_reform" target="bbc-mirror">新闻背景：完成新一轮洗牌后的中国军队及将领</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_djibouti_china_military_base" target="bbc-mirror">吉布提总统：中国将很快开始海军基地修建工作</a>
 </h2>
 <p>非洲国家吉布提总统盖莱在接受路透社专访时表示，中国预料很快将开始在吉布提修建海军基地的工作。一旦开建，这将是中国在非洲大陆最繁忙航道修建的首个军事基地。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_zika_sex_infection" target="bbc-mirror">美国发现首个经性传播兹卡病毒感染病例</a>
-</h2>
-<p>这个病例出现在得克萨斯州达拉斯，一名患者显然在同从疫区国家返回的人有过性接触后受到了感染。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
