@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160203/c03bahamar/" target="nyt-mirror">中国企业深陷巴哈马“烂尾”度假村泥潭</a>
+</h2>
+<p>中建公司承建了一座巨型度假村，却与合伙人产生纠纷，项目迟迟未能完工甚至申请破产。这彰显出中国在海外投资遭遇的挑战：语言文化障碍、缺乏监管以及面临贪污指控。                Jennifer Jett/The New York Times                2015年4月，位于巴哈玛群岛拿骚的巴哈-玛度假村正在海滩上布置棕榈树，该项目后来陷入停滞。                巴哈马群岛拿骚——在巴哈马找了一年工作后，特雷·贝塞尔(Trei Bethel)终于时来运转。这个梦寐以求的机会就是巴哈-玛度假村(Baha Mar)的巴哈马年轻员工培训项目。在白沙无垠的凯布尔...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/people/20160203/t03bullfight/" target="nyt-mirror">“斗牛之神”何塞·托马斯：用玩命战胜死亡</a>
 </h2>
 <p>托马斯的斗牛表演就像是野性的芭蕾，融合了优雅、无畏、时机选择和献祭的元素。多年来他被视为斗牛运动的救世主，凭借勇敢和技艺激发观众的热情，但他也会经历低谷。                Adriana Zehbrauskas for The New York Times                斗牛士何塞·托马斯很少表演，创造了一种神秘氛围。周日，他在墨西哥城与公牛贝罗特罗进行比赛。                                    Adriana Zehbrauskas for The New York Times                    墨西哥城，一...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160202/t02snowflake/" target="nyt-mirror">谁说没有两片一模一样的雪花！</a>
 </h2>
 <p>老话说，不存在两片一模一样的雪花。但事实真是这样吗？加州理工学院的一位物理学家希望找到方法，在实验室里去除大自然的不确定性，制作出“同卵双生”的雪花。                Kenneth Libbrecht                这些在同样环境中并排放置生长出来的双胞胎雪花几乎一模一样。                                    Kenneth Libbrecht                    在相同温度和湿度环境中从雪晶培植出来的双胞胎雪花。                                        Kenneth L...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160202/c02tanzania/" target="nyt-mirror">坦桑尼亚偷猎猖獗：不仅屠杀大象还杀人</a>
-</h2>
-<p>一名英国飞行员在搜寻偷猎迹象时，被偷猎者枪击身亡。近年来，坦桑尼亚大象数量因偷猎活动大幅减少。偷猎者越发军事化和残忍，非洲各地有数十名保护区巡逻员被杀。                Daniel Hayduk/Agence France-Presse — Getty Images                坦桑尼亚米库米国家公园里的大象。 该国的大象数量因为偷猎活动而大幅减少，从2009年的10.9万头减少到2014年的4.3万头。                坦桑尼亚阿鲁沙——周五，经验丰富的英国直升机飞行员罗格·高尔(Roger Gower)低空飞越坦桑尼亚塞伦盖蒂国家公园附近的野...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
