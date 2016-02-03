@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160203_backgroud_china_pla_reform" target="bbc-mirror">新闻背景：完成新一轮洗牌后的中国军队及将领</a>
+</h2>
+<p>随着军委、战区、军种的机构及主要负责将领全部调整到位，中国军队已完成了新一轮的洗牌。最后一名到位的是转任转任军事科学院院长的原南京军区司令员蔡英挺。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160203_jump_start_entrepreneur_china" target="bbc-mirror">特写：创业激情能否安渡资本寒冬？</a>
 </h2>
 <p>“大众创业，万众创新”成为了推动经济继续前行的“双引擎之一”，也在多数年轻人中掀起了一股创业潮。但投资人眼里的资本寒冬并未结束，他们手里不是没钱，是创业市场缺乏好项目。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>美国总统奥巴马将在本月稍晚时候主持召开东南亚领导人峰会。美国助理国务卿丹尼尔•拉塞尔表示，这一区域的国家应该遵守国际准则和相关法律。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_australia_offshore_asylum_policy" target="bbc-mirror">澳洲高等法院裁决海外难民羁押中心合法</a>
 </h2>
@@ -39,7 +45,7 @@
 </h2>
 <p>欧洲委员会宣布将公开咨询是否承认中国的“市场经济地位”。北京强调这是在“入世”协议中保障的权益。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160203_aisa_stock_market" target="bbc-mirror">油价暴跌影响  亚洲股市持续走低</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_health_asia_zika" target="bbc-mirror">特稿：为何亚洲也必须提防兹卡病毒？</a>
 </h2>
 <p>世卫组织宣布将兹卡病毒列为全球紧急公共卫生事件。在兹卡病毒肆虐南美同时，科学家们也提醒亚洲人也应提高警惕。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_malaysia_1mdb" target="bbc-mirror">马来西亚拒绝“一马基金”巨款被盗指控</a>
-</h2>
-<p>马来西亚拒绝来自瑞士的有关“一马基金”数十亿美元可能被盗的指控。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
