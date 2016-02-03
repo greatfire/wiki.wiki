@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/art/20160203/t03iht-reyburn01/" target="nyt-mirror">2016将是艺术市场的好年份还是坏年份</a>
+</h2>
+<p>随着中国、俄罗斯的经济放缓，2016年的艺术品市场充满了不确定性。佳士得和苏富比在2015年的业绩都比2014年有所下降。艺术品是否还是明智的投资对象？                    2016 Estate of Pablo Picasso/Artists Rights Society (ARS), New York                    巴勃罗·毕加索1935年的习作《女人头像》，画的是他的情人玛丽-泰蕾兹·沃尔特。                                        Peter Doig. All Rights Reserved, DACS...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160203/c03military/" target="nyt-mirror">美国计划增加对欧军费开支以遏制俄罗斯</a>
 </h2>
 <p>美国政府官员称，奥巴马计划申请逾34亿美元的2017年对欧军事开支预算，以大幅加强在北约的中东欧成员国的武器装备。此举意在遏制俄罗斯进一步进犯该地区。                Bryan Denton for The New York Times                去年的一次演习中，立陶宛士兵检查美国陆军斯特赖克装甲车。波罗的海三国立陶宛、爱沙尼亚、拉脱维亚，以及其他一些北约成员国，一直要求美国发表会给予军事支持的声明。                华盛顿——奥巴马总统计划大幅增加在北约的中东欧成员国部署的重型武器、装甲车辆等装备。奥巴马政府官员说，此举的目的是遏制俄罗斯，...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160203/c03zika-sex/" target="nyt-mirror">美国发现通过性传播兹卡病毒病例</a>
 </h2>
 <p>德克萨斯州达拉斯县通报，一人在与一名从疫区委内瑞拉回国的病人发生性关系后，被感染了兹卡病毒。对于通过性传播的传染病，安全套是禁欲以外最佳防护措施。                Science Source                电子显微镜下的兹卡病毒。                周一，德克萨斯州通报了一起通过性行为而非蚊虫叮咬传播兹卡病毒导致感染的病例。达拉斯县卫生与公共服务局(Dallas County Health and Human Services Department)通报称，一人在与一名从疫区委内瑞拉回国的病人发生性关系后，被感染了兹卡病毒。该机构并未提供其他身份信息...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160202/c02zika/" target="nyt-mirror">WHO：兹卡疫情构成全球突发公共卫生事件</a>
-</h2>
-<p>世界卫生组织周一宣布，兹卡病毒已经构成全球公共卫生突发事件，呼吁全球合作，减少国际传播风险。巴西去年发现兹卡疫情以来，病毒已蔓延到拉美20多国。                Mariana Bazo/Reuters                秘鲁利马郊区的一个墓地，一名工人正在熏蒸用以抵御兹卡病毒的扩散。                世界卫生组织(World Health Organization)周一宣布，兹卡病毒及其与一些先天缺陷之间可能的关联，已经构成国际关注的突发公共卫生事件。这种少见的举动显示了兹卡疫情的严重性，并为各国提供了强有力的新工具来与之对抗。兹卡病毒(Zika)主要...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
