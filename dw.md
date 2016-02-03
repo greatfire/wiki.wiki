@@ -775,7 +775,7 @@ Alphabet周二的盘后交易价格更令投资者欣喜若狂。其收市后交
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hn2x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国军改 解放军成立五大战区</a>
 </h2>
