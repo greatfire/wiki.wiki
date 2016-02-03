@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160203_press_review" target="bbc-mirror">英媒：中国化工430亿美元收购瑞企创纪录</a>
+</h2>
+<p>周三（2月3日）英国媒体关注中国化工集团接近就收购瑞士农化集团先正达(Syngenta)达成协议，交易金额约为430亿美元。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_safrica_zuma_repay" target="bbc-mirror">南非总统同意归还部分私宅装修公款</a>
 </h2>
 <p>南非总统祖马已经同意归还政府1500万英镑用以装修其私有住房中的部分款项。</p>
@@ -99,7 +105,7 @@
 </h2>
 <p>非洲国家吉布提总统盖莱在接受路透社专访时表示，中国预料很快将开始在吉布提修建海军基地的工作。一旦开建，这将是中国在非洲大陆最繁忙航道修建的首个军事基地。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_zika_sex_infection" target="bbc-mirror">美国发现首个经性传播兹卡病毒感染病例</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_north_korea_satellite_launch" target="bbc-mirror">朝鲜计划本月发射卫星</a>
 </h2>
 <p>来自韩国媒体的消息称，朝鲜当局已向国际海事组织通报，称其正计划本月发射火箭搭载的地球观测卫星。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_north_korea_satellite_launch" target="bbc-mirror">半岛局势：朝鲜计划本月“发射卫星”</a>
-</h2>
-<p>国际海事组织接获朝鲜通报，将在本月发射一枚地球观测卫星。外界普遍认为，朝鲜发射卫星，实际是试射远程导弹。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
