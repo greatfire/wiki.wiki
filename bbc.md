@@ -21,7 +21,7 @@
 </h2>
 <p>BBC记者Katty Kay介绍说，美国总统候选人获得党内提名的初选从2月1日开始，这是个复杂的过程，需要数月时间才能产生结果。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160203_china_economy" target="bbc-mirror">美财长雅各布·卢敦促中国金融政策透明</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>陈满29岁蒙冤入狱，23年后无罪释放。冤屈得以昭雪，时间何其漫长，道路何其艰辛。但陈满不想追责，个中缘由，引人深思。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_zika_us_west" target="bbc-mirror">美国发现兹卡病例 “通过性行为”传染</a>
 </h2>
