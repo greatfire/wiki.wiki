@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160203_uk_eu_package" target="bbc-mirror">欧盟同英国关系改革方案引起巨大争议</a>
+</h2>
+<p>英国即将就是否留在欧盟举行全民共投，而欧盟提出的改革方案被认为是为了避免英国成为第一个退出欧盟的国家而采取的措施。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_myanmar_suu_kyi_president" target="bbc-mirror">昂山素季“不急于提名总统人选”引发揣测</a>
+</h2>
+<p>缅甸全国民主联盟领导人昂山素季表示，她不急于提名新总统人选，引发揣测，她可能设法暂停宪法中禁止她担任总统的条款。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_un_korea_satellite" target="bbc-mirror">联合国秘书长潘基文促朝鲜放弃发射卫星</a>
 </h2>
 <p>联合国秘书长潘基文通过联合国发言人表示，朝鲜在使用弹道导弹技术的问题上应当保持克制。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_luxembourg_space_mining" target="bbc-mirror">卢森堡政府决定支持太空小行星矿业开发</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160203_jump_start_entrepreneur_china" target="bbc-mirror">特写：创业激情能否安渡资本寒冬？</a>
 </h2>
 <p>“大众创业，万众创新”成为了推动经济继续前行的“双引擎之一”，也在多数年轻人中掀起了一股创业潮。但投资人眼里的资本寒冬并未结束，他们手里不是没钱，是创业市场缺乏好项目。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_se_asia_summit_america" target="bbc-mirror">美助理国务卿：东南亚峰会并非针对中国</a>
-</h2>
-<p>美国总统奥巴马将在本月稍晚时候主持召开东南亚领导人峰会。美国助理国务卿丹尼尔•拉塞尔表示，这一区域的国家应该遵守国际准则和相关法律。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_australia_offshore_asylum_policy" target="bbc-mirror">澳洲高等法院裁决海外难民羁押中心合法</a>
-</h2>
-<p>澳大利亚高等法院星期三（2月3日）裁决，称政府将难民庇护申请者羁押在海外设立的难民羁押中心的政策合法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
