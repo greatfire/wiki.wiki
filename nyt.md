@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160203/c03zika-sex/" target="nyt-mirror">美国发现通过性传播兹卡病毒病例</a>
+</h2>
+<p>德克萨斯州达拉斯县通报，一人在与一名从疫区委内瑞拉回国的病人发生性关系后，被感染了兹卡病毒。对于通过性传播的传染病，安全套是禁欲以外最佳防护措施。                Science Source                电子显微镜下的兹卡病毒。                周一，德克萨斯州通报了一起通过性行为而非蚊虫叮咬传播兹卡病毒导致感染的病例。达拉斯县卫生与公共服务局(Dallas County Health and Human Services Department)通报称，一人在与一名从疫区委内瑞拉回国的病人发生性关系后，被感染了兹卡病毒。该机构并未提供其他身份信息...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160202/c02zika/" target="nyt-mirror">WHO：兹卡疫情构成全球突发公共卫生事件</a>
 </h2>
 <p>世界卫生组织周一宣布，兹卡病毒已经构成全球公共卫生突发事件，呼吁全球合作，减少国际传播风险。巴西去年发现兹卡疫情以来，病毒已蔓延到拉美20多国。                Mariana Bazo/Reuters                秘鲁利马郊区的一个墓地，一名工人正在熏蒸用以抵御兹卡病毒的扩散。                世界卫生组织(World Health Organization)周一宣布，兹卡病毒及其与一些先天缺陷之间可能的关联，已经构成国际关注的突发公共卫生事件。这种少见的举动显示了兹卡疫情的严重性，并为各国提供了强有力的新工具来与之对抗。兹卡病毒(Zika)主要...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160202/c02hui/" target="nyt-mirror">中国回族穆斯林的生活：管制宽松，相对自由</a>
 </h2>
 <p>与新疆的维吾尔族不同，回族人过着另一种生活：更少的冲突，更多的宗教和社会自由。他们忠于中共，不跨越政治界限。共产党想把回族塑造成通向穆斯林世界的商业使节。                Adam Dean for The New York Times                去年10月，宁夏吴忠市板桥道堂的回族学生在晚祷之前。                                    Adam Dean for The New York Times                    在临夏县附近的大塬顶村，回族牧羊人赶羊回家。                       ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160202/c02whatowatch/" target="nyt-mirror">艾奥瓦的游戏规则，时报记者讲给你听</a>
-</h2>
-<p>艾奥瓦州预选会是全美国第一个投票的地方，在人气走势、新闻媒体的关注和捐赠者的青睐等方面发挥了举足轻重的作用。本文回答了有关艾奥瓦州预选会的一些常见问题。                Max Whittaker for The New York Times                艾奥瓦州预选会之前的最后一个周末，伯尼·桑德斯参议员的支持者在得梅因拉票，留下了一张宣传单。                                    Eric Thayer for The New York Times                    周日，泰德·克鲁兹在艾奥瓦州厄本代尔的竞...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
