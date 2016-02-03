@@ -21,7 +21,7 @@
 </h2>
 <p>随着军委、战区、军种的机构及主要负责将领全部调整到位，中国军队已完成了新一轮的洗牌。最后一名到位的是转任转任军事科学院院长的原南京军区司令员蔡英挺。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160203_jump_start_entrepreneur_china" target="bbc-mirror">特写：创业激情能否安渡资本寒冬？</a>
 </h2>
