@@ -39,7 +39,7 @@
 </h2>
 <p>美国公司巨头福特公司宣布在其欧洲分部裁员，以期节省2亿美元开支。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/02/160203_china_football_martinez" target="bbc-mirror">广州恒大签约马丁内斯破亚洲转会记录</a>
 </h2>
