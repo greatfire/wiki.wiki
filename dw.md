@@ -160,7 +160,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ho5v?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国特使抵达平壤 恰逢朝鲜计划发射运载火箭</a>
 </h2>
@@ -194,7 +194,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ho7h?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">力阻英国退欧 欧盟再次让步</a>
 </h2>
