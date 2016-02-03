@@ -167,7 +167,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HoW5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国政治家访问莫斯科——并非受命于默克尔！</a>
 </h2>
@@ -416,7 +416,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HoKG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">对冲基金“空袭” 人民币何去何从？</a>
 </h2>
