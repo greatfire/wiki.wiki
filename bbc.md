@@ -39,19 +39,19 @@
 </h2>
 <p>来自韩国媒体的消息称，朝鲜当局已向国际海事组织通报，称其正计划本月发射火箭搭载的地球观测卫星。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_north_korea_satellite_launch" target="bbc-mirror">半岛局势：朝鲜计划本月“发射卫星”</a>
 </h2>
 <p>国际海事组织接获朝鲜通报，将在本月发射一枚地球观测卫星。外界普遍认为，朝鲜发射卫星，实际是试射远程导弹。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_north_korea_satellite_launch" target="bbc-mirror">朝鲜计划本月“发射卫星”</a>
 </h2>
 <p>来自韩国媒体的消息称，朝鲜当局已向国际海事组织通报，称其正计划本月发射火箭搭载的地球观测卫星。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_japan_tokyo_handstraps" target="bbc-mirror">东京警方追捕神秘铁路车厢扶手窃贼</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>马来西亚拒绝来自瑞士的有关“一马基金”数十亿美元可能被盗的指控。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_tw-legislative_yuan_future" target="bbc-mirror">台立法院提前至19日开议 称将”公开透明“</a>
 </h2>
