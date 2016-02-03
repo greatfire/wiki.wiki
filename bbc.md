@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160203_fooc_libya_gaddfi" target="bbc-mirror">记者来鸿：身边人讲述卡扎菲放纵淫欲</a>
+</h2>
+<p>美国考虑军事干预利比亚，遏制IS。推翻卡扎菲将近五年，当时现场报道的记者重返故地，遇到上校当年的个人摄影师……</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160203_backgroud_china_pla_reform" target="bbc-mirror">新闻背景：完成新一轮洗牌后的中国军队及将领</a>
 </h2>
 <p>随着军委、战区、军种的机构及主要负责将领全部调整到位，中国军队已完成了新一轮的洗牌。最后一名到位的是转任转任军事科学院院长的原南京军区司令员蔡英挺。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2016/02/160203_china_watch_movie" target="bbc-mirror">透视中国：《老炮儿》折射出社会变迁</a>
+</h2>
+<p>去年岁末推出的电影《老炮儿》赢得一片叫好声，对于《老炮儿》表现的“人活一口气”的精神的不同议论反映出不同的政治标准。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160203_jump_start_entrepreneur_china" target="bbc-mirror">特写：创业激情能否安渡资本寒冬？</a>
 </h2>
@@ -33,7 +45,7 @@
 </h2>
 <p>美国总统奥巴马将在本月稍晚时候主持召开东南亚领导人峰会。美国助理国务卿丹尼尔•拉塞尔表示，这一区域的国家应该遵守国际准则和相关法律。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_australia_offshore_asylum_policy" target="bbc-mirror">澳洲高等法院裁决海外难民羁押中心合法</a>
 </h2>
@@ -45,7 +57,7 @@
 </h2>
 <p>欧洲委员会宣布将公开咨询是否承认中国的“市场经济地位”。北京强调这是在“入世”协议中保障的权益。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160203_aisa_stock_market" target="bbc-mirror">油价暴跌影响  亚洲股市持续走低</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160202_coc_china_garbage_sort" target="bbc-mirror">大家谈中国： 垃圾分类成“马拉松”缘于“药不对症”</a>
 </h2>
 <p>“史上最严”的垃圾分类法规，竟然成了史上最罕见的“一地鸡毛”，不仅政府没有面子，就是连法规也没有面子，这让法规和政府尊严很受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_airstrike_is_radio" target="bbc-mirror">美军空袭阿富汗 “伊斯兰国”电台被炸毁</a>
-</h2>
-<p>美国和阿富汗的官员表示，美军对阿富汗东部地区进行的空袭炸毁了一个由“伊斯兰国”（IS）使用的广播电台。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_health_asia_zika" target="bbc-mirror">特稿：为何亚洲也必须提防兹卡病毒？</a>
-</h2>
-<p>世卫组织宣布将兹卡病毒列为全球紧急公共卫生事件。在兹卡病毒肆虐南美同时，科学家们也提醒亚洲人也应提高警惕。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
