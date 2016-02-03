@@ -804,7 +804,7 @@ Alphabet周二的盘后交易价格更令投资者欣喜若狂。其收市后交
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hn10?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾国会首次政党轮替</a>
 </h2>
