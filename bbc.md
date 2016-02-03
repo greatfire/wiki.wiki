@@ -21,7 +21,7 @@
 </h2>
 <p>美国总统奥巴马将在本月稍晚时候主持召开东南亚领导人峰会。美国助理国务卿丹尼尔•拉塞尔表示，这一区域的国家应该遵守国际准则和相关法律。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_australia_offshore_asylum_policy" target="bbc-mirror">澳洲高等法院裁决海外难民羁押中心合法</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>欧洲委员会宣布将公开咨询是否承认中国的“市场经济地位”。北京强调这是在“入世”协议中保障的权益。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160203_aisa_stock_market" target="bbc-mirror">油价暴跌影响  亚洲股市持续走低</a>
 </h2>
