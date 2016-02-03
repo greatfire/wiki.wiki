@@ -75,13 +75,13 @@
 </h2>
 <p>“史上最严”的垃圾分类法规，竟然成了史上最罕见的“一地鸡毛”，不仅政府没有面子，就是连法规也没有面子，这让法规和政府尊严很受伤。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_airstrike_is_radio" target="bbc-mirror">美军空袭阿富汗 “伊斯兰国”电台被炸毁</a>
 </h2>
 <p>美国和阿富汗的官员表示，美军对阿富汗东部地区进行的空袭炸毁了一个由“伊斯兰国”（IS）使用的广播电台。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_health_asia_zika" target="bbc-mirror">特稿：为何亚洲也必须提防兹卡病毒？</a>
 </h2>
