@@ -27,7 +27,7 @@
 </h2>
 <p>这个病例出现在得克萨斯州达拉斯，一名患者显然在同从疫区国家返回的人有过性接触后受到了感染。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_vatican_china_pope" target="bbc-mirror">教皇方济各：钦佩中国并希望中梵开展对话</a>
 </h2>
