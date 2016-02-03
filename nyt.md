@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160203/t03xp-shirts/" target="nyt-mirror">黑人历史月送猴年T恤，NBA球队惹麻烦</a>
+</h2>
+<p>为庆祝中国新年，萨克拉门托国王队在主场为球迷准备了免费的猴年T恤。但正值黑人历史月，这一举动引发了队中黑人球员的抗议，最终球队临时撤掉了所有的T恤。                Rich Pedroncelli/Associated Press                在周一在萨克拉门托举行的一场篮球赛中，密尔沃基雄鹿队后卫拉沙德·沃恩（左）拦下萨克拉门托国王队后卫拉琼·龙多的进球。原本要赠送的免费T恤在当天被撤下。                在同一时间庆祝两种文化活动，可能会引发争议，本周萨克拉门托国王(Sacramento Kings)篮球队得到了这方面的教训。周一晚上，国王队...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160203/t03yahoo/" target="nyt-mirror">雅虎将裁员15%，重新考虑出售核心资产</a>
 </h2>
 <p>CEO梅耶尔上任近三年来，雅虎仍在原地踏步，未能实现增长。面对来自投资者的压力，雅虎决定裁员15%并重新考虑出售核心资产。梅耶尔是否还有时间来重振公司？                Eric Risberg/Associated Press                去年，梅耶尔在雅虎的移动开发者大会上。                旧金山——雅虎正在向着多个方向全速前进。这家互联网先驱周二表示，它愿意考虑出售其核心资产，那将意味着雅虎作为一个独立实体的终结。而就在刚刚过去的十二月，公司还表达了截然不同的立场。此外雅虎还在推进分拆核心资产的计划。这将把该公司最宝贵的资产——中国电子商务...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160202/c02iht-edchappatte/" target="nyt-mirror">去丹麦避难竟然收费（漫画）</a>
 </h2>
 <p>丹麦通过法律，要求进入丹麦的难民上缴贵重财物，用于支付在该国逗留期间产生的费用。丹麦的难民政策引发了批评。                                                进门交费：这个国家不让空着手去。相关文章:艾未未宣布撤展，抗议丹麦难民政策欧盟将向土耳其提供30亿欧元以安置难民德国促使难民尽快就业以融入社会纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160202/t02table/" target="nyt-mirror">当电影人来敲门：对话作家爱丽丝·沃克与托宾</a>
-</h2>
-<p>沃克的《紫色》曾被斯皮尔伯格翻拍成电影，托宾《布鲁克林》的改编版今年也获得三项奥斯卡提名。两人近日共进午餐，聊电影人是怎么找上门的，以及现实生活如何影响了写作。                Peter Earl McCollough for The New York Times                科尔姆·托宾和爱丽丝·沃克得以亲见自己的书在大屏幕上或舞台上重获新生。                                    Peter Earl McCollough for The New York Times                    爱丽丝·沃克的作品...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
