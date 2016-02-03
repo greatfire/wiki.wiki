@@ -17,6 +17,44 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HpU1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国特使宣布“暂停”叙利亚和谈</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）联合国的叙利亚问题特使德米斯图拉（Staffan de Mistura）周三（2月3日）在日内瓦宣布，将叙利亚会谈暂停至2月25日。</p>
+<p>
+"经过一周的预备会谈，我坦率地得出结论，还有更多的工作需要做，不仅是我们要做，还有那些利益相关者"，德米斯图拉在经过了数日会谈后对记者说。截至目前，会谈旨在让叙利亚政府与反对派之间开始间接的谈判。</p>
+<p>
+"我在第一天就表示，不会为了谈而谈。因此，我决定暂停。这不意味着给谈判画上句点，或者谈判失败"，这位联合国叙利亚特使表示。</p>
+<p>
+他同时称，将赶赴伦敦参加一个由90个国际组织以及叙利亚团体组织的捐助者会议，参与者包括乐施会（Oxfam）、诺贝尔和平奖得主马拉拉等。该会议呼吁国际社会大力加强对叙利亚的资金援助，为平民提供更好的保护以及更多的教育机会。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19025817/18971384" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18971384_401,00.jpg" alt="Syrien Zerstörung in Daraa" title="经过四年内张的叙利亚满目狼藉"></a>
+<p>经过四年内张的叙利亚满目狼藉</p>
+</div> <p>
+在日内瓦和谈中，叙利亚反对势力代表以"高级谈判委员会"的身份参加。目前叙利亚反对派呼吁，"停止主要造成平民丧生、导致难民潮的狂轰滥炸"。</p>
+<p>
+在伦敦举行的这场会议旨在筹集83亿欧元的援助款，来帮助受战火侵袭的叙利亚人及其邻国。</p>
+<p>
+<b>俄罗斯空袭</b></p>
+<p>
+俄罗斯在叙利亚持续不断进行空袭，这之前被看作日内瓦叙利亚和谈的一个风险点。俄罗斯外长拉夫罗夫周三在阿曼表示："在我们真的战胜了恐怖组织'伊斯兰国'和'努斯拉阵线'之前，俄罗斯空袭不会停止。而且，我看不到任何应该停止空袭的原因。"</p>
+<p>
+叙利亚电视台周三报道称，在俄罗斯空袭支持下，叙利亚空军已经打破了长期围攻，进驻叙利亚北部的两个什叶派村庄。</p>
+<p>
+周一（2月1日）时，联合国叙利亚问题特使德米斯图拉曾表示，日内瓦会议计划持续6个月，叙利亚政府和反对派将分别坐在不同房间，联合国官员与双方进行对话、斡旋。官员们称，第一要务是全面停火、为战争受害者提供人道主义援助。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HpTG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国化工天价买瑞企 破海外收购纪录</a>
 </h2>
 <p>
@@ -100,7 +138,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HpKJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：生肖迷信与天价转会</a>
 </h2>
@@ -802,80 +840,6 @@ rechts
 根据一组卫星图像，外界猜测平壤正进行发射远程导弹的准备，此举将再次违反联合国决议。朝鲜在2012年12月利用"银河3号"运载火箭将卫星送入轨道。虽然平壤坚持这只是单纯的科研活动，但国际社会仍质疑朝鲜此举是在掩饰弹道导弹测试，联合国也因此收紧对朝鲜的制裁。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ho0K?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾未未模仿叙男童溺毙照 关注难民议题</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）2015年9月，三岁的叙利亚男童阿兰·库尔迪（Aylan Kurdi）在随家人乘船前往希腊的途中溺毙。阿兰的小身躯趴在海滩上的照片在全球引起哗然，中国知名艺术家艾未未也受到了震动。目前生活在柏林的艾未未曾多次因为艺术创作登上媒体版面，但他模仿小阿兰趴在海滩的照片却让一些人觉得做得太过火。</p>
-<p>
-这张模仿难民儿童溺毙的照片在网上被多次转贴，并且出现了两极的评价。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
-<p lang="de" dir="ltr"><a href="https://twitter.com/aiww">@aiww</a> hat den Strand der ethischen Grenze erreicht. Und kommt mir jetzt nicht mit "Kontroverse Kunst" <a href="https://twitter.com/hashtag/auweiweia?src=hash">#auweiweia</a> <a href="https://t.co/7I42rG8R9N">https://t.co/7I42rG8R9N</a></p>— Tanja Haeusler (@elektrotanja) <a href="https://twitter.com/elektrotanja/status/693781667291533312">January 31, 2016</a>
-</blockquote>
-
-</div>
-</div>
-
-<p>
-一名推特用户写道，"艾未未触碰了伦理的边界，我甚至不认为这是'争议性艺术'"。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
-<p lang="de" dir="ltr">Wer einen toten Flüchtling spielt, hat die Kontrolle über sein Leben verloren, <a href="https://twitter.com/aiww">@Aiww</a>. <a href="https://t.co/JItBnwQA3d">https://t.co/JItBnwQA3d</a> <a href="https://t.co/AkUFGM19LY">pic.twitter.com/AkUFGM19LY</a></p>— Alexander Nabert (@Nabertronic) <a href="https://twitter.com/Nabertronic/status/694108183418265600">February 1, 2016</a>
-</blockquote>
-
-</div>
-</div>
-
-<p>
-另一名推特使用者认为，"模仿死亡的难民，这样的人失去了对自己人生的控制。"</p>
-<p>
-这张摄于希腊莱斯沃斯岛（Lesbos）是摄影师乔拉（Rohit Chawla）为《今日印度》杂志（India Today）所拍摄。除了批评意见外，也有部分网民认为艾未未的照片充满张力，让人们不忘难民的悲惨命运。推特用户Sadaf Zuberi便写道："不是所有影像都能撼动世界……艾未未对叙利亚难民悲剧的最新回应是多么具有震撼力。"</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
-<p lang="en" dir="ltr">Not every image can shake the world..... <a href="https://twitter.com/aiww">@aiww</a> latest response to the Syrian migrant tragedy, so powerful <a href="https://t.co/CztVrgfDWf">https://t.co/CztVrgfDWf</a></p>— Sadaf Zuberi (@sadafzuberi) <a href="https://twitter.com/sadafzuberi/status/694448221003841536">February 2, 2016</a>
-</blockquote>
-
-</div>
-</div>
-
-<p>
-艾未未在接受媒体采访时表示，艺术表达应该是"更趋近于人性而非政治"。他还批评，同样的悲剧正不断重演。艾未未强调，拍摄这张照片是为了再次提醒人们难民所面临的危机。</p>
-<p>
-在随家人前往希腊途中，阿兰·库尔迪与五岁的哥哥和母亲一同溺毙。许多难民在逃难途中也遭遇了相同命运。阿兰陈尸海滩的照片几乎成为难民危机的悲剧象征。</p>
-<p>
-<b>艾未未在丹麦撤展抗议</b></p>
-
-<p>
-不到一周前，艾未未为抗议丹麦政府收紧难民政策，撤除了在丹麦奥胡斯博物馆（Aros Museum）和哥本哈根林冠艺术基金会（Faurschou Foundation）艺廊中的展品。丹麦议会上周二通过了一项法律草案，要求避难申请者上缴身上价值超过1万克朗(合1340欧元)的财物。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19020132/19008816" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19008816_401,00.jpg" alt="Griechenland Ai Weiwei hilft Flüchtlinge bei Lesbos" title="艾未未在莱斯博斯岛关注难民议题"></a>
-<p>艾未未在莱斯博斯岛关注难民议题</p>
-</div> 
-<p>
-艾未未批评："这样的政治举措基本上只是对个人尊严的羞辱。"上述两家博物馆则对艾未未的立场表示支持。</p>
-<p>
-艾未未称："这些人饥寒交迫地到来，只是想逃离战争。这并不意味着他们必须身无分文地活着。他们不是乞丐。这攸关着人的尊严。"</p>
-<p>
-难民危机目前已成为艾未未艺术创作的重要主题。随着二战以来最大难民潮爆发，艾未未不久前在莱斯博斯岛成立了一间工作室。他希望与难民在当地合作进行不同的项目。</p>
-<p>
-"亲自到这里来并且成为事件的一份，这很重要。"艾未未如是说。他计划今年多次前往莱斯博斯岛，就近关注难民议题。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 
 </p>
 <p>
