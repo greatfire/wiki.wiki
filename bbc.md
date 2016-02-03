@@ -39,7 +39,7 @@
 </h2>
 <p>卢森堡政府顾问多尔丹说，开发太空矿业已经不再仅仅是科学幻想小说的内容，因为在小行星上着陆并取回材料的技术已经基本得到证明。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_albania_planes_sale" target="bbc-mirror">阿尔巴尼亚拟出售前苏联和中国军机</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>周三（2月3日）英国媒体关注中国化工集团接近就收购瑞士农化集团先正达(Syngenta)达成协议，交易金额约为430亿美元。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_safrica_zuma_repay" target="bbc-mirror">南非总统同意归还部分私宅装修公款</a>
 </h2>
