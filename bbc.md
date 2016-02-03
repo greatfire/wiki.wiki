@@ -69,7 +69,7 @@
 </h2>
 <p>中国当局对新疆11名“危害国家安全”罪犯获减刑。 官媒新华社说，“他们部分曾是恐怖组织头目，也有犯罪集团的首要分子。 ”</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_us_defence_russia" target="bbc-mirror">美国将增加在欧洲军费开支应对俄国挑战</a>
 </h2>
