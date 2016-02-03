@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/02/160203_china_football_martinez" target="bbc-mirror">广州恒大签约马丁内斯破亚洲转会记录</a>
+</h2>
+<p>广州恒大淘宝足球俱乐部以3100万英镑签约马德里竞技队射手、哥伦比亚国脚杰克逊·马丁内斯，破亚洲俱乐部转会记录。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160203_press_review" target="bbc-mirror">英媒：中国化工430亿美元收购瑞企创纪录</a>
 </h2>
 <p>周三（2月3日）英国媒体关注中国化工集团接近就收购瑞士农化集团先正达(Syngenta)达成协议，交易金额约为430亿美元。</p>
@@ -27,13 +33,13 @@
 </h2>
 <p>南非总统祖马已经同意归还政府1500万英镑用以装修其私有住房中的部分款项。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_china_lixincase" target="bbc-mirror">“失踪记者李新自愿返回中国接受调查”</a>
 </h2>
 <p>据报在泰国失踪的前南都网记者李新的妻子何方美说，她接到了丈夫的电话说已经返回中国。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160203_coc_china_chen_man_release" target="bbc-mirror">大家谈中国：“追责”不应凭“想不想”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_us_defence_russia" target="bbc-mirror">美国将增加在欧洲军费开支应对俄国挑战</a>
 </h2>
 <p>美国国防部长卡特发表讲话说，美国在过去25年都没有对俄罗斯的挑战感到担忧，但是现在不得不担心这个问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_north_korea_satellite_launch" target="bbc-mirror">朝鲜计划本月发射卫星</a>
-</h2>
-<p>来自韩国媒体的消息称，朝鲜当局已向国际海事组织通报，称其正计划本月发射火箭搭载的地球观测卫星。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
