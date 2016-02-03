@@ -27,7 +27,7 @@
 </h2>
 <p>BBC记者Katty Kay介绍说，美国总统候选人获得党内提名的初选从2月1日开始，这是个复杂的过程，需要数月时间才能产生结果。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160203_china_economy" target="bbc-mirror">美财长雅各布·卢敦促中国金融政策透明</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>广州恒大淘宝足球俱乐部以3100万英镑签约马德里竞技队射手、哥伦比亚国脚杰克逊·马丁内斯，破亚洲俱乐部转会记录。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160203_press_review" target="bbc-mirror">英媒：中国化工430亿美元收购瑞企创纪录</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>南非总统祖马已经同意归还政府1500万英镑用以装修其私有住房中的部分款项。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_china_lixincase" target="bbc-mirror">“失踪记者李新自愿返回中国接受调查”</a>
 </h2>
 <p>据报在泰国失踪的前南都网记者李新的妻子何方美说，她接到了丈夫的电话说已经返回中国。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160203_coc_china_chen_man_release" target="bbc-mirror">大家谈中国：“追责”不应凭“想不想”</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>美国考虑军事干预利比亚，遏制IS。推翻卡扎菲将近五年，当时现场报道的记者重返故地，遇到上校当年的个人摄影师……</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_koreas_satellite_launch" target="bbc-mirror">半岛局势：中日韩回应朝鲜试射卫星计划</a>
 </h2>
 <p>韩国官员说朝鲜试射要“付出惨痛代价”；日本下令击落任何威胁日本领土的导弹；中方呼吁各方克制。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160203_backgroud_china_pla_reform" target="bbc-mirror">新闻背景：完成新一轮洗牌后的中国军队及将领</a>
 </h2>
