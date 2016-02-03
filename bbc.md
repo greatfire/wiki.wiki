@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_un_korea_satellite" target="bbc-mirror">联合国秘书长潘基文促朝鲜放弃发射卫星</a>
+</h2>
+<p>联合国秘书长潘基文通过联合国发言人表示，朝鲜在使用弹道导弹技术的问题上应当保持克制。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_luxembourg_space_mining" target="bbc-mirror">卢森堡政府决定支持太空小行星矿业开发</a>
 </h2>
 <p>卢森堡政府顾问多尔丹说，开发太空矿业已经不再仅仅是科学幻想小说的内容，因为在小行星上着陆并取回材料的技术已经基本得到证明。</p>
 <p>
 	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_albania_planes_sale" target="bbc-mirror">阿尔巴尼亚拟出售前苏联和中国军机</a>
+</h2>
+<p>阿尔巴尼亚准备举行拍卖会，拍卖40架前的苏联和中国战斗机和军用直升机，拍卖起价8572美元。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160203_us_philippines_china" target="bbc-mirror">美国称对美菲南海联合巡逻持开放态度</a>
 </h2>
@@ -75,7 +87,7 @@
 </h2>
 <p>陈满29岁蒙冤入狱，23年后无罪释放。冤屈得以昭雪，时间何其漫长，道路何其艰辛。但陈满不想追责，个中缘由，引人深思。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_zika_us_west" target="bbc-mirror">美国发现兹卡病例 “通过性行为”传染</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_australia_offshore_asylum_policy" target="bbc-mirror">澳洲高等法院裁决海外难民羁押中心合法</a>
 </h2>
 <p>澳大利亚高等法院星期三（2月3日）裁决，称政府将难民庇护申请者羁押在海外设立的难民羁押中心的政策合法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160203_eu_china_trade" target="bbc-mirror">欧盟拟公开咨询是否承认中国为市场经济</a>
-</h2>
-<p>欧洲委员会宣布将公开咨询是否承认中国的“市场经济地位”。北京强调这是在“入世”协议中保障的权益。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160203_aisa_stock_market" target="bbc-mirror">油价暴跌影响  亚洲股市持续走低</a>
-</h2>
-<p>一些主要股市周三开盘继续大跌。日经225指数3日开盘大跌3.5%至17106.63点。香港恒生指数下跌3%至18844.90点。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
