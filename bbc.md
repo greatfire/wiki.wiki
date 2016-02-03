@@ -33,7 +33,7 @@
 </h2>
 <p>美国国防部长卡特发表讲话说，美国在过去25年都没有对俄罗斯的挑战感到担忧，但是现在不得不担心这个问题。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_north_korea_satellite_launch" target="bbc-mirror">朝鲜计划本月发射卫星</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>日本东京铁路和地铁车厢内数百个不值钱的胶环扶手失窃，警方正在追查这一离奇的案子。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/02/160202_hkreview_homeless" target="bbc-mirror">香港观察：露宿者面临的生存困境</a>
 </h2>
