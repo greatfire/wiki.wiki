@@ -17,6 +17,75 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HoTq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜扬言发射卫星惹怒美日韩 中国吁平壤克制</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）朝鲜周二表示，近期计划发射卫星运载火箭，时间介于2月8日至2月25日之间。韩国政府周三呼吁平壤放弃进行发射卫星的计划，声称此举将严重违反联合国决议，并且"直接挑战"国际社会。</p>
+<p>
+日本首相安倍晋三谴责朝鲜的行为是"严重挑衅"，该国防卫大臣已经下令，若朝鲜的火箭有坠落于日本领土的可能性，应以地对空导弹予以击毁。</p>
+<p>
+联合国决议禁止朝鲜使用任何弹道导弹技术。朝鲜日前宣称在１月６日成功试爆氢弹，此举已经引发国际社会不满，并且正致力就制裁朝鲜的新决议达成一致。而朝鲜周二公布的"卫星"发射计划可能使其面临更严重的制裁。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19021962/19021594" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19021594_404,00.jpg" alt="Shinzo Abe Geste Japan Tokio " title="日本首相安倍晋三谴责朝鲜的行为是严重挑衅"></a>
+<p>日本首相安倍晋三谴责朝鲜的行为是"严重挑衅"</p>
+</div> 
+<p>
+首尔延世大学副教授鲁乐汉（John Delury）认为，这是个高端策略。"在等待（国际社会）对核试验做出全面回应前，干脆再进行一次火箭发射。朝鲜倾向于一起做这些事。"</p>
+<p>
+正极力呼吁对平壤采取强硬制裁手段的美国，已经在第一时间对平壤的火箭发射计划做出谴责。美国负责亚太事务的助理国务卿拉塞尔（Daniel Russel）批评这是"又一次令人震惊"的违反联合国决议的行为。"这促使人们更坚定支持联合国安理会采取行动，以及要求国际社会实行严格的额外制裁。"</p>
+<p>
+朝鲜周二正式知会包括国际海事组织（IMO）在内的三个联合国机构称，发射时间将在平壤时间上午7时至中午之间。而发射火箭的时间段则是在2月16日朝鲜领导人金正日的冥辰前后。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19021962/19021595" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19021595_404,00.jpg" alt="Cho Tae Yong Südkorea Seoul " title="韩国在一份声明中呼吁平壤立即取消发射火箭"></a>
+<p>韩国在一份声明中呼吁平壤立即取消发射火箭</p>
+</div> 
+<p>
+韩国在一份声明中呼吁平壤立即取消发射火箭，否则将因为威胁区域和平与稳定付出"严重代价"。</p>
+<p>
+在2012年12月朝鲜发射"银河3号"运载火箭将"光明星3号"卫星送上轨道后，联合国决议便收紧对朝鲜的制裁。朝鲜若再次发射火箭，将使已经因为如何制裁朝鲜核试验而意见分歧的国际社会陷入两难境地。</p>
+<p>
+<b>北京呼吁朝鲜保持克制</b></p>
+<p>
+中国外交部周三对于朝鲜发射火箭的计划也表达"严重关切"。其发言人陆慷在周三的例行记者会上呼吁朝鲜克制行为。陆慷指出："我们注意到有关报道，我们对此表示严重关切。中方认为，朝鲜本来应该拥有和平利用太空的权利，但当前朝方这一权利受到了安理会决议的限制。当前形势下，我们希望朝方在射星问题上保持克制，慎重行事，不要采取可能导致半岛局势进一步紧张升级的行动。"</p>
+<p>
+陆慷接着表示，"维护朝鲜半岛和平稳定是有关各方的共同责任，也符合各方共同利益。中方愿意与有关各方保持沟通协调，共同为维护半岛和本地区的和平稳定发挥建设性作用"。 </p>
+<p>
+首尔延世大学副教授鲁乐汉不确定中国是否会改变其立场。"对北京而言，核试验是比发射火箭更严重的事，所以无论美国作何种表态，我不认为中国的立场会有明确变化。"</p>
+<p>
+虽然朝鲜最高领导人金正恩拒绝放弃核野心已使中国耐心渐失，但北京的主要关切重点仍是避免朝鲜政权垮台，担忧在自家门前出现一个与美国结盟统一的朝鲜半岛。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19021962/19006469" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19006469_401,00.jpg" alt="China US Außenminister John Kerry mit Wang Yi" title="美国国务卿克里上周访问北京时曾就朝鲜问题向中国外长王毅施压"></a>
+<p>美国国务卿克里上周访问北京时曾就朝鲜问题向中国外长王毅施压</p>
+</div> 
+<p>
+美国国务卿克里上周访问北京时曾就朝鲜问题向中国外长王毅施压。虽然双方同意"加速努力"解决对联合国新制裁决议的分歧，但克里也承认，中美并未就具体该如何表态或行事达成一致。</p>
+<p>
+朝鲜自2013年初开始升级其西海卫星发射站，以容纳更大型、载荷力更大的远程火箭，但多数专家认为，平壤距离取得可靠的洲际弹道导弹技术还需要许多年的时间。</p>
+<p>
+根据朝鲜发给国际海事组织的火箭发射计划，此次的火箭发射与2012年12月类似，"银河3号"可能再次被选为运载火箭。火箭发射的第一阶段残骸预计将掉落在距离韩国西岸约200公里的黄海，第二阶段残骸则将落入菲律宾海。</p>
+
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HoOy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国外长访伊朗拓展双边关系</a>
 </h2>
 <p>
@@ -777,52 +846,6 @@ Alphabet周二的盘后交易价格更令投资者欣喜若狂。其收市后交
 德国内政部长之前表示，那些没有希望留在德国避难的阿富汗人应尽量自愿回国，回到阿富汗的安全地区。他还说，这些人可能会在当地领导补助金，以便他们可以开始新的生活，难民现在就可以申领回途所需费用。德迈齐埃坦言："阿富汗的安全局势当然是很复杂的。但是阿富汗是一个大国。那里有安全和不安全的地方。大多数人来到德国也不是因为他们担心自己的安全，而是想获得更好的未来。"</p>
 <p>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info 发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hn3C?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科贝尔：现在大家都认识我了</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周一（2月1日）早晨，安吉里克·科贝尔（Angelique Kerber）在赢得澳网公开赛冠军后重返德国。在法兰克福机场，数十名粉丝和记者欢迎她的归来。"在飞机上就有很多掌声，我也拍了很多合影。我慢慢觉得，大家现在都认识我了。这次比赛获胜带来很多改变。"</p>
-<p>
-这位28岁的大满贯赛事冠军仅在法兰克福短暂停留，之后继续飞往波兰。她和大部分家人生活在那里。周二晚，科贝尔将乘车前往德国莱比锡。周六日，德国队将在联合会杯的比赛中迎战瑞士。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19016466/19015300" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19015300_401,00.jpg" alt="Angelique Kerber Tennis Frankfurt Deutschland " title="科贝尔抵达法兰克福"></a>
-<p>科贝尔抵达法兰克福</p>
-</div> <p>
-科贝尔表示，继格拉夫之后，德国再次掀起网球热，她感到十分高兴。那么，墨尔本的成功之后，她今后的职业生涯将如何发展呢？</p>
-<p>
-联合会杯德国队队长芭芭拉·雷特纳（Barbara Rittner）向《图片报》表示，科贝尔很可能再次获得胜利。"只是不应期待她场场必赢。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19016466/19014431" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19014431_401,00.jpg" alt="Melbourne Angelique Kerber badet im Yarra Fluß" title="科贝尔游泳庆祝胜利"></a>
-<p>科贝尔游泳庆祝胜利</p>
-</div> <p>
-过去数年来，头号种子选手小威廉姆斯（Serena Williams）拿下21座大满贯冠军。其他选手难以望其项背。德国足球明星"小猪" 施魏因施泰格的女友伊万诺维奇（Ana Ivanovic）摘得2008年法网公开赛冠军后，再未赢得大满贯赛事冠军。中国选手李娜、捷克选手克维托娃（Petra Kvitova）、白俄罗斯选手阿扎伦卡（Viktoria Asarenka）曾获得两项大满贯赛事冠军。34岁的小威虽然年纪比科贝尔（28岁）、拉德万斯卡（26岁）、莎拉波娃（28岁）都大，却仍遥遥领先。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19016466/19013251" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19013251_401,00.jpg" alt="Australien Open 2016 Damen Finale Angelique Kerber gegen Serena Williams" title="科贝尔赢得澳网冠军后"></a>
-<p>科贝尔赢得澳网冠军后</p>
-</div> <p>
-科贝尔在法兰克福机场表示："我不知道如今迎接我的会是什么。不过我满怀期待。我实现了所有网球选手的梦想。现在再也不必向任何人证明什么。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a> </i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
