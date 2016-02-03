@@ -32,19 +32,19 @@
 </h2>
 <p>希拉里·克林顿在艾奥瓦州以史上罕见的微小优势险胜伯尼·桑德斯，考虑到上次竞选她在该州名列第三，这仍不失为重大胜利。而且希拉里在其他更关键的州仍然有优势。得梅因——据美联社(Associated Press)等新闻机构报道，希拉里·克林顿(Hillary Clinton)成为艾奥瓦州本周二预选会的赢家。最终计票结果显示，她险胜佛蒙特州参议员伯尼·桑德斯(Bernie Sanders)。从艾奥瓦州民主党公布的最终结果来看，希拉里获得了该州的700.59个“代表当量”(delegate equivalents)——这是艾奥瓦州用来代表候选人预选得票份额的一个术语。桑德斯获得了696.82个代表当量，...</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160203/c03chinamarry/" target="nyt-mirror">中国单身青年反“逼婚”，没那么容易</a>
 </h2>
 <p>无处不在的社会和家庭压力让中国的单身青年对“逼婚”深恶痛绝。有人自费在北京地铁购买了广告牌刊登反逼婚广告，却被有关部门禁止使用“逼”字，称该字眼不雅。                Carlos Barria/Reuters                在上海的一个配对交友聚会上，为了鼓励单身人群结婚，现场上演了一个集体婚礼的活动。                                    Coby                                                            Coby                            ...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160203/cc03taiwanletter/" target="nyt-mirror">在大选月，寻找一个真实的台湾</a>
 </h2>
 <p>我第一次去台湾，正值选战如火如荼。目睹多元政治的吵吵嚷嚷，聆听当地人对家园的不同体认，记忆中那个“日月潭阿里山”的宝岛渐渐远去，代之以一个更丰富真实的台湾。                Courtesy of Chaoqun Kan                1月14日，时代力量的集会上手持“台湾独立”旗帜的年轻人。                                    Courtesy of Chaoqun Kan                    1月9日，国民党支持者在台北中正区参加游行。                                     ...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160202/c02zika/" target="nyt-mirror">WHO：兹卡疫情构成全球突发公共卫生事件</a>
 </h2>
