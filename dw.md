@@ -90,7 +90,7 @@
 《环球时报》英文报道援引自由亚洲电台（RFA）此前报道，称甘孜州炉霍县约四成商店店主可能曾悬挂或出售过达赖喇嘛的照片。但这一说法受到苟亚东的否认。《环球时报》报道称，一些当地人表示达赖喇嘛画像会在佛教用品店秘密出售。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Honb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“中国政府把索罗斯的话太当真了”</a>
 </h2>
@@ -354,7 +354,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HoOe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">1月中国财新服务业PMI大幅回升</a>
 </h2>
