@@ -75,13 +75,13 @@
 </h2>
 <p>去年岁末推出的电影《老炮儿》赢得一片叫好声，对于《老炮儿》表现的“人活一口气”的精神的不同议论反映出不同的政治标准。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160203_jump_start_entrepreneur_china" target="bbc-mirror">特写：创业激情能否安渡资本寒冬？</a>
 </h2>
 <p>“大众创业，万众创新”成为了推动经济继续前行的“双引擎之一”，也在多数年轻人中掀起了一股创业潮。但投资人眼里的资本寒冬并未结束，他们手里不是没钱，是创业市场缺乏好项目。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_se_asia_summit_america" target="bbc-mirror">美助理国务卿：东南亚峰会并非针对中国</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>一些主要股市周三开盘继续大跌。日经225指数3日开盘大跌3.5%至17106.63点。香港恒生指数下跌3%至18844.90点。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_djibouti_china_military_base" target="bbc-mirror">吉布提总统：中国将很快开始海军基地修建工作</a>
 </h2>
