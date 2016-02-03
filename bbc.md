@@ -21,7 +21,7 @@
 </h2>
 <p>罗马天主教皇方济各表示，他尊重中国、中国的文化及在全球的角色地位，并期望中国与梵蒂冈开展对话，求同存异。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160202_china_xinjiang_prisoners" target="bbc-mirror">中国对新疆11名“危害国安”罪犯减刑</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>美国和阿富汗的官员表示，美军对阿富汗东部地区进行的空袭炸毁了一个由“伊斯兰国”（IS）使用的广播电台。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160202_health_asia_zika" target="bbc-mirror">特稿：为何亚洲也必须提防兹卡病毒？</a>
 </h2>
