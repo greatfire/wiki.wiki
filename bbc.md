@@ -21,7 +21,7 @@
 </h2>
 <p>BBC记者Katty Kay介绍说，美国总统候选人获得党内提名的初选从2月1日开始，这是个复杂的过程，需要数月时间才能产生结果。</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160203_china_economy" target="bbc-mirror">美财长雅各布·卢敦促中国金融政策透明</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>美国报道了一个通过性行为、而非蚊子叮咬传染兹卡病毒的罕见病例。澳大利亚和爱尔兰也发现兹卡病例。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160203_fooc_libya_gaddfi" target="bbc-mirror">记者来鸿：身边人讲述卡扎菲放纵淫欲</a>
 </h2>
