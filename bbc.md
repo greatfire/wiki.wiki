@@ -21,7 +21,7 @@
 </h2>
 <p>BBC记者Katty Kay介绍说，美国总统候选人获得党内提名的初选从2月1日开始，这是个复杂的过程，需要数月时间才能产生结果。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160203_china_economy" target="bbc-mirror">美财长雅各布·卢敦促中国金融政策透明</a>
 </h2>
