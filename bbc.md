@@ -27,7 +27,7 @@
 </h2>
 <p>澳大利亚高等法院星期三（2月3日）裁决，称政府将难民庇护申请者羁押在海外设立的难民羁押中心的政策合法。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160203_eu_china_trade" target="bbc-mirror">欧盟拟公开咨询是否承认中国为市场经济</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>一些主要股市周三开盘继续大跌。日经225指数3日开盘大跌3.5%至17106.63点。香港恒生指数下跌3%至18844.90点。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_djibouti_china_military_base" target="bbc-mirror">吉布提总统：中国将很快开始海军基地修建工作</a>
 </h2>
