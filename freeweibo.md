@@ -108,13 +108,13 @@
 </h2>
 <p>【李克强宁夏清真寺与民族宗教人士恳谈】昨天，国家主席习近平再上井冈山看望当地群众，国务院总理李克强赶赴宁夏向各族人民“云拜年”。http://t.cn/RbkIdTw把团结的希望放在宗教权贵身上，而不是放在世俗群众身上，抱薪救火，缘木求鱼。<br><img src="http://ww2.sinaimg.cn/large/dd260bddgw1f0lv0viy9sj208m064jrn.jpg"></p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3938354636689277" target="freeweibo-mirror">今天去花市买一盆水仙，门口贴上好友针对我写的春联：毛病未改（…</a>
 </h2>
 <p>今天去花市买一盆水仙，门口贴上好友针对我写的春联：毛病未改（上联）   积恶成习（下联）横批：没治    报告网友：章诒和迎春活动准备完毕！</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3938233945741955" target="freeweibo-mirror">共青团是一个多么无耻的存在？和大陆相比，台湾像原始社会？别说…</a>
 </h2>
