@@ -146,7 +146,7 @@
 </h2>
 <p>托马斯的斗牛表演就像是野性的芭蕾，融合了优雅、无畏、时机选择和献祭的元素。多年来他被视为斗牛运动的救世主，凭借勇敢和技艺激发观众的热情，但他也会经历低谷。                Adriana Zehbrauskas for The New York Times                斗牛士何塞·托马斯很少表演，创造了一种神秘氛围。周日，他在墨西哥城与公牛贝罗特罗进行比赛。                                    Adriana Zehbrauskas for The New York Times                    墨西哥城，一...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
