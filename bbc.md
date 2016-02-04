@@ -21,7 +21,7 @@
 </h2>
 <p>去年逾百万人在德国避难。政客忙着找对策，也有人在忙着赚大钱。难民潮短期内能否提升经济？长远看能否化解人口定时炸弹？</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_nkorea_japan_okinawa" target="bbc-mirror">日本部署导弹迎击系统防备朝鲜</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>联合国叫停叙利亚和谈，美国指责阿萨德政权试图军事解决五年内战，叙政府指责反对派故意破坏和谈。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_is_commanders_libya" target="bbc-mirror">“伊斯兰国”高级指挥官“正藏身利比亚”</a>
 </h2>
