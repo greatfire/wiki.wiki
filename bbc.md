@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_nkorea_missile_launch_skorea" target="bbc-mirror">韩国：“已做好应对朝鲜试射飞弹的准备”</a>
+</h2>
+<p>在1月初实施核子试验后，朝鲜当局又公开表示可能在8到25日间“试射人造卫星”，东北亚各国认为这可能是飞弹试射，使局势陷入紧绷。韩国政府表示，已做好包括拦截及行驶自卫权等因应准备。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_syria_talks" target="bbc-mirror">日内瓦叙利亚和谈暂停　双方互相指责</a>
 </h2>
 <p>联合国叫停叙利亚和谈，美国指责阿萨德政权试图军事解决五年内战，叙政府指责反对派故意破坏和谈。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160203_fooc_libya_gaddfi" target="bbc-mirror">记者来鸿：身边人讲述卡扎菲放纵淫欲</a>
 </h2>
 <p>美国考虑军事干预利比亚，遏制IS。推翻卡扎菲将近五年，当时现场报道的记者重返故地，遇到上校当年的个人摄影师……</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_koreas_satellite_launch" target="bbc-mirror">半岛局势：中日韩回应朝鲜试射卫星计划</a>
-</h2>
-<p>韩国官员说朝鲜试射要“付出惨痛代价”；日本下令击落任何威胁日本领土的导弹；中方呼吁各方克制。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
