@@ -117,7 +117,7 @@
 </h2>
 <p>叙利亚人道捐助大会在伦敦召开之际，和谈却暂停，中国外交部表示和谈是解决问题的唯一途径，呼吁各方显示诚意。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160204_fooc_migrant_crisis" target="bbc-mirror">记者来鸿：德国—难民危机是危是机？</a>
 </h2>
