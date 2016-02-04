@@ -51,7 +51,7 @@
 </h2>
 <p>美国驻菲律宾大使表示，美国对联合巡逻南海的可能性持开放态度，强调美国将继续在有争议水域行使“航行自由”权利。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160203_vd_us_primary_explainer" target="bbc-mirror">视频：美国总统初选是如何进行的？</a>
 </h2>
