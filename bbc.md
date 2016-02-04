@@ -81,7 +81,7 @@
 </h2>
 <p>日本家电厂商夏普4日召开董事会，董事长高桥兴三表示，将在未来一个月内决定“援助方案”对象，尽速达成协议。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160204_press_review" target="bbc-mirror">英媒：中国国企跨境并购案政治经济风险</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>越南媒体报道称，从昆明铁路局进口的约160节车厢大部分是有20年车龄的旧车厢。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/02/160204_twletter_election_parties" target="bbc-mirror">台湾来鸿：台湾首次完全政党轮替</a>
 </h2>
 <p>台湾新一届的立法委员本周宣誓就职，并选出民进党籍的正副立法院长。伴随着五月马英九政府任期届满即将失去的行政权，标志出台湾从1949年以来国民党被首度完全政党轮替。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_us_cater_trump" target="bbc-mirror">美国前总统卡统:希望特朗普在共和党出线</a>
 </h2>
