@@ -111,13 +111,13 @@
 </h2>
 <p>国际油企荷兰皇家壳牌石油在经历了13年来最严重的利润下滑后，宣布裁员1万人。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160204_vid_taiwan_monkey_miniature" target="bbc-mirror">视频：台湾艺术家陈逢显一毫米猴雕贺春节</a>
 </h2>
 <p>在新北市的毫芒雕刻家陈逢显雕刻比米粒还小的猴子贺新年。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160204_cn_sichuan_weihong" target="bbc-mirror">“对党不忠诚” 四川前省长魏宏遭降职</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>去年逾百万人在德国避难。政客忙着找对策，也有人在忙着赚大钱。难民潮短期内能否提升经济？长远看能否化解人口定时炸弹？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
