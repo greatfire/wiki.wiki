@@ -45,13 +45,13 @@
 </h2>
 <p>缅甸全国民主联盟领导人昂山素季表示，她不急于提名新总统人选，引发揣测，她可能设法暂停宪法中禁止她担任总统的条款。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_un_korea_satellite" target="bbc-mirror">联合国秘书长潘基文促朝鲜放弃发射卫星</a>
 </h2>
 <p>联合国秘书长潘基文通过联合国发言人表示，朝鲜在使用弹道导弹技术的问题上应当保持克制。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_luxembourg_space_mining" target="bbc-mirror">卢森堡政府决定支持太空小行星矿业开发</a>
 </h2>
