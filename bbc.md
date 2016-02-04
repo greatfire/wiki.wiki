@@ -21,7 +21,7 @@
 </h2>
 <p>为了防备朝鲜从下周一开始可能发射的弹道导弹落在日本，日本正在向发射轨迹附近的冲绳县石垣岛和宫古岛派遣迎击导弹部队，以便在下周一之前完成所有必要的防卫态势。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_pope_francis_china_talk_reax" target="bbc-mirror">教皇方济各对中国“仁慈”谈话引发争议</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>联合国叫停叙利亚和谈，美国指责阿萨德政权试图军事解决五年内战，叙政府指责反对派故意破坏和谈。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_is_commanders_libya" target="bbc-mirror">“伊斯兰国”高级指挥官“正藏身利比亚”</a>
 </h2>
