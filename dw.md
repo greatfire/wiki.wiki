@@ -26,7 +26,7 @@
 <p>
 文章接着写道，北京方面到目前为止的公开态度相对保留，有中国官媒称，台湾疲弱的经济是选民投票的重要考量。而习近平表示"这些问题不能一代一代地传下去"。作者Peter Sturm问道："习近平是想要在2022年任期结束之前'解决'问题吗？"</p></p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HpuO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欲在柏林制造袭击 两名嫌犯被捕</a>
 </h2>
@@ -132,7 +132,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hpp3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊大罢工 抗议退休金改革</a>
 </h2>
@@ -296,7 +296,7 @@
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HpdX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">8成德国人认为难民危机已失控</a>
 </h2>
