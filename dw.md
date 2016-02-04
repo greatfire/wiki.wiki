@@ -48,7 +48,7 @@ EEW总部位于下萨克森州的黑尔姆斯特(Helmstedt)，有逾千名员工
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hpvo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国拿走了我们什么？</a>
 </h2>
@@ -301,7 +301,7 @@ EEW总部位于下萨克森州的黑尔姆斯特(Helmstedt)，有逾千名员工
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hpcy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：中国人来了？这是好事啊！</a>
 </h2>
