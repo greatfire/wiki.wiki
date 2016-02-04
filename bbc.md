@@ -21,13 +21,31 @@
 </h2>
 <p>若证实“桂姓人士”为桂民海，这说明，截至目前，涉及香港铜锣湾书店案件的五人下落都已明确。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/02/160204_bbc_topgear_leblanc" target="bbc-mirror">美国演员勒布朗将参加BBC汽车秀主持</a>
+</h2>
+<p>美国喜剧演员马特·勒布朗（Matt LeBlanc）将在BBC的《疯狂汽车秀》（Top Gear）节目中担任共同主持。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_un_assange" target="bbc-mirror">联合国工作组裁定：阿桑奇被强制拘禁</a>
+</h2>
+<p>联合国工作组裁定维基解密创办人阿桑奇被“强制拘禁”，但英国警方表示此裁定并无法律约束力。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160204_taiwan_sharp" target="bbc-mirror">台湾鸿海提案60亿美金收购日本夏普电子</a>
+</h2>
+<p>日本家电厂商夏普4日召开董事会，董事长高桥兴三表示，将在未来一个月内决定“援助方案”对象，尽速达成协议。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160204_press_review" target="bbc-mirror">英媒：中国国企跨境并购案政治经济风险</a>
 </h2>
 <p>继前一日报道中国化工集团就收购瑞士农化集团先正达可能创中国企业跨境收购案记录消息后，英国媒体周四（2月4日）深入分析这一交易可能涉及的问题。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160204_health_world_cancer_day" target="bbc-mirror">世界癌症日：你对中国与全球癌症知多少？</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_syria_talks" target="bbc-mirror">日内瓦叙利亚和谈暂停　双方互相指责</a>
 </h2>
 <p>联合国叫停叙利亚和谈，美国指责阿萨德政权试图军事解决五年内战，叙政府指责反对派故意破坏和谈。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_is_commanders_libya" target="bbc-mirror">“伊斯兰国”高级指挥官“正藏身利比亚”</a>
-</h2>
-<p>利比亚高级情报官员表示，几名“伊斯兰国”组织的高级指挥官最近几个月已从伊拉克和叙利亚前往利比亚。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160204_tpp_trade_deal_signed" target="bbc-mirror">TPP协议正式签署  奥巴马称“订立规则者仍是美国”</a>
-</h2>
-<p>TPP协议的正式签署意味着去年10月各国商定的协议内容得到正式确定。但这一协议仍有待各国国会的批准。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160204_tpp_trade_deal_signed" target="bbc-mirror">TPP协议签署  奥巴马称“订立规则者仍是美国”</a>
-</h2>
-<p>TPP协议的正式签署意味着去年10月各国商定的协议内容得到正式确定。但这一协议仍有待各国国会的批准。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
