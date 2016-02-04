@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/02/160204_twletter_election_parties" target="bbc-mirror">台湾来鸿：台湾首次完全政党轮替</a>
+</h2>
+<p>台湾新一届的立法委员本周宣誓就职，并选出民进党籍的正副立法院长。伴随着五月马英九政府任期届满即将失去的行政权，标志出台湾从1949年以来国民党被首度完全政党轮替。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_us_cater_trump" target="bbc-mirror">美国前总统卡统:希望特朗普在共和党出线</a>
 </h2>
 <p>美国前总统吉米·卡特周三在伦敦英国上议院发表演说，演讲主旨为Guinea worm disease(麦地那龙线虫病)在全球的治理及进展。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_un_korea_satellite" target="bbc-mirror">联合国秘书长潘基文促朝鲜放弃发射卫星</a>
 </h2>
 <p>联合国秘书长潘基文通过联合国发言人表示，朝鲜在使用弹道导弹技术的问题上应当保持克制。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_luxembourg_space_mining" target="bbc-mirror">卢森堡政府决定支持太空小行星矿业开发</a>
-</h2>
-<p>卢森堡政府顾问多尔丹说，开发太空矿业已经不再仅仅是科学幻想小说的内容，因为在小行星上着陆并取回材料的技术已经基本得到证明。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
