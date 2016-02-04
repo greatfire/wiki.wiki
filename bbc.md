@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160204_vid_taiwan_monkey_miniature" target="bbc-mirror">视频：台湾艺术家陈逢显一毫米猴雕贺春节</a>
+</h2>
+<p>在新北市的毫芒雕刻家陈逢显雕刻比米粒还小的猴子贺新年。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160204_cn_sichuan_weihong" target="bbc-mirror">“对党不忠诚” 四川前省长魏宏遭降职</a>
 </h2>
 <p>中纪委官方网站披露, 前省委副书记、省长魏宏因为严重违纪问题被降为副厅级非领导职务。</p>
@@ -81,13 +87,13 @@
 </h2>
 <p>TPP协议的正式签署意味着去年10月各国商定的协议内容得到正式确定。但这一协议仍有待各国国会的批准。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160204_tpp_trade_deal_signed" target="bbc-mirror">TPP协议签署  奥巴马称“订立规则者仍是美国”</a>
 </h2>
 <p>TPP协议的正式签署意味着去年10月各国商定的协议内容得到正式确定。但这一协议仍有待各国国会的批准。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160203_uk_eu_package" target="bbc-mirror">欧盟同英国关系改革方案引起巨大争议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160203_vd_us_primary_explainer" target="bbc-mirror">视频：美国总统初选是如何进行的？</a>
 </h2>
 <p>BBC记者Katty Kay介绍说，美国总统候选人获得党内提名的初选从2月1日开始，这是个复杂的过程，需要数月时间才能产生结果。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160203_china_economy" target="bbc-mirror">美财长雅各布·卢敦促中国金融政策透明</a>
-</h2>
-<p>美国财政部发表声明称，财长雅各布·卢与中国副总理汪洋通电话，强调人民币汇率有序、透明过渡到市场调节机制的重要性。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
