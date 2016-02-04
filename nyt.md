@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160204/c04db-syngenta/" target="nyt-mirror">中国化工收购先正达意在保障粮食安全</a>
+</h2>
+<p>中国面临人口和耕地差距过大、粮食作物产量不足的问题，官员担忧过分依赖国外粮食供应商，正在逐渐放开对转基因的限制。中化收购获得的种子技术等将有助于保障粮食安全。                Arnd Wiegmann/Reuters                中国化工董事长任建新在先正达总部。                                    Michele Limina/Bloomberg                    位于瑞士巴塞尔的先正达总部。                    半年前，先正达(Syngenta)拒绝了孟山都(Monsanto)470亿...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160204/c04osterholm/" target="nyt-mirror">兹卡病毒究竟有多可怕</a>
 </h2>
 <p>过去40年，埃及伊蚊种群规模激增，分布范围急剧扩大。我们本该预料到潜在的疫情大爆发，可惜我们总是事发后才匆忙应对。                Roman Muradov                                每次有令人生畏的传染性疾病大爆发的时候——埃博拉病毒于2014年在非洲西部流行，中东呼吸综合征(MERS)于2012年在阿拉伯半岛、2015年在韩国肆掠，如今是兹卡病毒在南美州、中美州及加勒比海地区蔓延——政府领导人、公众和新闻媒体都会要求得到解释、指导和预测，往往还会对预防措施不足表示愤慨。此时此刻，每个人都在提出有关兹卡的问题：这场危机是如何发生的？我们需要...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160203/c03dems/" target="nyt-mirror">希拉里团队把艾奥瓦预选视为“重大胜利”</a>
 </h2>
 <p>希拉里·克林顿在艾奥瓦州以史上罕见的微小优势险胜伯尼·桑德斯，考虑到上次竞选她在该州名列第三，这仍不失为重大胜利。而且希拉里在其他更关键的州仍然有优势。得梅因——据美联社(Associated Press)等新闻机构报道，希拉里·克林顿(Hillary Clinton)成为艾奥瓦州本周二预选会的赢家。最终计票结果显示，她险胜佛蒙特州参议员伯尼·桑德斯(Bernie Sanders)。从艾奥瓦州民主党公布的最终结果来看，希拉里获得了该州的700.59个“代表当量”(delegate equivalents)——这是艾奥瓦州用来代表候选人预选得票份额的一个术语。桑德斯获得了696.82个代表当量，...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/art/20160203/t03iht-reyburn01/" target="nyt-mirror">2016将是艺术市场的好年份还是坏年份</a>
-</h2>
-<p>随着中国、俄罗斯的经济放缓，2016年的艺术品市场充满了不确定性。佳士得和苏富比在2015年的业绩都比2014年有所下降。艺术品是否还是明智的投资对象？                    2016 Estate of Pablo Picasso/Artists Rights Society (ARS), New York                    巴勃罗·毕加索1935年的习作《女人头像》，画的是他的情人玛丽-泰蕾兹·沃尔特。                                        Peter Doig. All Rights Reserved, DACS...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
