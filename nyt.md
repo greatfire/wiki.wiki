@@ -56,7 +56,7 @@
 </h2>
 <p>20年前内蒙古一桩强奸杀人案被裁定为冤案后，当局仅给予涉事官员记过、警告等处分，引发争议。中国近年来加大纠正冤假错案力度，但拒绝严惩冤案制造者。                Agence France-Presse — Getty Images                2014年，呼格吉勒图的父母在内蒙古呼和浩特接受采访。                                    Agence France-Presse — Getty Images                    2015年，赵志红（中）因系列强奸杀人案而被审判。                  ...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160204/c04xp-exonerations/" target="nyt-mirror">2015年美国冤案平反人数创新高</a>
 </h2>

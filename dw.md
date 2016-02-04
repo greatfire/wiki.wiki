@@ -89,6 +89,29 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1HpXp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国调查委员会裁定对阿桑奇的“拘禁”不合理</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）此前曾有报道表示，本周五，联合国下属的一家负责调查恣意逮捕拘禁案例的委员会即将对阿桑奇（Julian Assange）所涉的案件公布调查结果。维基解密创办人、澳大利亚国籍的阿桑奇投诉英国和瑞典侵犯了他的合法权益。如果联合国调查委员会得出的结论对阿桑奇有利，他希望能够迅速重新获得护照，并且相关国家应该立即终止所有逮捕他的企图。</p>
+<p>
+周四，英国广播公司报道称，联合国的调查委员会做出对阿桑奇有利的裁定。截至发稿，联合国方面没有对这一报道做出回应。</p>
+<p>
+2010年，瑞典两名女性指控阿桑奇对她们实施过性侵犯和性骚扰。阿桑奇因为担心自己会被瑞典警方引渡至美国，而于2012年向厄瓜多尔驻英国大使馆寻求政治庇护。到目前为止，阿桑奇已经在该使馆居住了近4年。</p>
+<p>
+阿桑奇在Twitter上表示："如果联合国调查委员会做出的结论是我对英国和瑞典的指控无效，那么我会于本周五离开厄瓜多尔大使馆，接受英国警方的逮捕。因为已经不存在上诉的可能性了。"</p>
+<p>
+阿桑奇创办的维基解密成立于2006年。2010年该网站公布了阿富汗战争日记，伊拉克战争日志，特别是泄露的大量美国外交电文令全世界对美国的行动有了新的和较为负面的看法。</p>
+<p>
+这令华盛顿政府大为恼火。美国政客公开主张刺杀阿桑奇。美国政府决定以最严厉的手段对付维基解密网站，同时也包括那些帮助维基解密泄露秘密文件者。</p>
+<p>
+2013年，美国一家军事法庭判处美国陆军士兵曼宁（Bradley Manning）35年监禁。曼宁曾向维基解密提供了超过70万份涉及美国政府和军方的秘密文件。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HpXp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维基解密创办人阿桑奇可能向英国警方自首</a>
 </h2>
 <p>
@@ -777,55 +800,6 @@ rechts
 2月18日和19日在布鲁塞尔举行的欧盟将峰会上，各国将就图斯克提出的上述建议进行磋商。而在此次峰会上是否能就与英国的妥协方案达成一致，还是个未知数。</p>
 <p>
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ho6R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">好莱坞+难民危机：柏林电影节开幕在即</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）第66届柏林电影节（2016年2月11日-21日）即将开幕。来自好莱坞、亚洲、欧洲的明星又将在电影节的红毯上熠熠生辉。此外，德国首都的这场盛事还将有为数不少的政治影片呈现给观众。</p>
-<p>
-此次电影节在不同的单元中将展映约400部作品。主竞赛单元则有18部电影，角逐金熊奖和银熊奖。电影节主席考斯雷克（Dieter Kosslick）此前已宣布，不少影片也反映出"难民"的主题。</p>
-<p>
-中国导演杨超的作品《长江图》也入选主竞赛单元。据中国媒体报道，这是一部有魔幻现实主义色彩的影片，拍摄历时四年。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19020511/18895452" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18895452_401,00.jpg" alt="Filmstill Hail, Caesar! Eröffnungsfilm 66.Berlinale" title="开幕影片是科恩兄弟的新片《凯撒万岁》"></a>
-<p>开幕影片是科恩兄弟的新片《凯撒万岁》</p>
-</div> <p>
-电影节早已宣布，国际评审团主席是好莱坞大牌明星梅丽尔·斯特里普。如今其他的评委也已公布，来自德国的评委是戏剧电影明星拉斯·埃丁格（Lars Eidinger）。</p>
-<p>
-本届电影节有不少来自欧洲的评审，如英国演员克里夫·欧文（Clive Owen）、意大利女导演阿尔巴·洛娃赫（Alba Rohwacher）、波兰女导演苏莫夫斯卡（Malgorzata Szumowska）、法国女摄影师拉孔柏（Brigitte Lacombe）、英国影评家尼克·詹姆斯（Nick James）。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19020511/19010726" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19010726_401,00.jpg" alt="Filmstill Where To Invade Next" title="美国导演迈克·摩尔（Michael Moore）的新片《接着侵略哪儿》（Where To Invade Next）令人期待"></a>
-<p>美国导演迈克·摩尔（Michael Moore）的新片《接着侵略哪儿》（Where To Invade Next）令人期待</p>
-</div> <p>
-主竞赛单元只有一部纯德国制作电影--安娜·佐拉·贝拉切特（Anne Zohra Berrached）执导的《24周》。知名导演包括美国的斯派克·李（Spike Lee）、丹麦的温特贝格（Thomas Vinterberg）、法国的泰希内（André Téchiné）。开幕影片是科恩兄弟的新片《凯撒万岁》。之后不久，该片也将在德国影院上线。</p>
-<p>
-美国导演迈克·摩尔（Michael Moore）的新片《接着侵略哪儿》（Where To Invade Next）令人期待。此外，第66届柏林电影节的高潮之一将是展映修复的老电影--导演弗里茨·朗（Fritz Lang）的《疲惫的死亡》。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19020511/19010729" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19010729_401,00.jpg" alt="Filmstill Der müde Tod" title="老电影--导演弗里茨·朗的《疲惫的死亡》"></a>
-<p>老电影--导演弗里茨·朗的《疲惫的死亡》</p>
-</div> <p>
-2月13日-18日还将举行每年一度的电影新秀"柏林电影节达人"（Berlinale Talents）活动。世界各地的年轻电影学生与知名导演和制作人交流，也会制作产生一些小短片。德国之声也是该活动的协办方之一。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
