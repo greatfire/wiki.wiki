@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_india_navies_review" target="bbc-mirror">印度举行海上阅舰式 50国舰船参加</a>
+</h2>
+<p>印度开始举行国际海上阅舰式，来自50个国家的海军舰队船舰齐聚印度东部海岸。印度正寻求扩大在这个地区的影响力。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_renminbi_dollar_dominance" target="bbc-mirror">美智库称人民币不可能在10年内取代美元</a>
+</h2>
+<p>美国“美中经济与安全评估委员会”发表报告说，人民币将在未来10年占据日元、欧元和英镑的失地，同时“小幅度侵蚀”美元地位。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160204_vid_tpp_winners_losers" target="bbc-mirror">视频：哪个国家从TPP获益最多？</a>
 </h2>
 <p>美国与环太平洋等12个国家2月4日签署“跨太平洋伙伴关系协定”（TPP，Trans-Pacific Partnership）。哪个国家获益最大？</p>
@@ -124,18 +136,6 @@
 <p>去年逾百万人在德国避难。政客忙着找对策，也有人在忙着赚大钱。难民潮短期内能否提升经济？长远看能否化解人口定时炸弹？</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_indonesia_china_high_speed_railway" target="bbc-mirror">印尼总统府否认中国参建高铁因无照停工</a>
-</h2>
-<p>中国参建雅加达—万隆高铁项目举行开工礼后传出未获发许可，印尼总统府发言人对BBC否认有关说法。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_nkorea_japan_okinawa" target="bbc-mirror">日本部署导弹迎击系统防备朝鲜</a>
-</h2>
-<p>为了防备朝鲜从下周一开始可能发射的弹道导弹落在日本，日本正在向发射轨迹附近的冲绳县石垣岛和宫古岛派遣迎击导弹部队，以便在下周一之前完成所有必要的防卫态势。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
