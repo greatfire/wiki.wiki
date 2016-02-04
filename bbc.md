@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_greece_strike_police" target="bbc-mirror">希腊举行全国大罢工抗议退休金改革计划</a>
+</h2>
+<p>希腊全国各行各业举行24小时大罢工，抗议左派政府的退休金改革计划。在首都雅典的游行演变成暴力冲突。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160204_eu_uk_deal" target="bbc-mirror">欧盟成员国普遍不满与英国关系改革方案</a>
 </h2>
 <p>英国首相卡梅伦和欧洲理会主席图斯克达成的有关欧盟与英国关系的欧盟改革计划不仅在英国受到强烈批评，也令所有其他欧盟成员国感到不满。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>印度开始举行国际海上阅舰式，来自50个国家的海军舰队船舰齐聚印度东部海岸。印度正寻求扩大在这个地区的影响力。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_renminbi_dollar_dominance" target="bbc-mirror">美智库称人民币不可能在10年内取代美元</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160204_cn_sichuan_weihong" target="bbc-mirror">“对党不忠诚” 四川前省长魏宏遭降职</a>
 </h2>
 <p>中纪委官方网站披露, 前省委副书记、省长魏宏因为严重违纪问题被降为副厅级非领导职务。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_syria_china" target="bbc-mirror">中国呼吁叙利亚和谈各方拿出诚意</a>
-</h2>
-<p>叙利亚人道捐助大会在伦敦召开之际，和谈却暂停，中国外交部表示和谈是解决问题的唯一途径，呼吁各方显示诚意。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
