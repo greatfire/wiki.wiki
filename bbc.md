@@ -21,7 +21,7 @@
 </h2>
 <p>为了防备朝鲜从下周一开始可能发射的弹道导弹落在日本，日本正在向发射轨迹附近的冲绳县石垣岛和宫古岛派遣迎击导弹部队，以便在下周一之前完成所有必要的防卫态势。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_pope_francis_china_talk_reax" target="bbc-mirror">教皇方济各对中国“仁慈”谈话引发争议</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>缅甸全国民主联盟领导人昂山素季表示，她不急于提名新总统人选，引发揣测，她可能设法暂停宪法中禁止她担任总统的条款。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_un_korea_satellite" target="bbc-mirror">联合国秘书长潘基文促朝鲜放弃发射卫星</a>
 </h2>
