@@ -39,25 +39,25 @@
 </h2>
 <p>在伦敦召开的叙利亚援助大会上，欧盟、德国、英国和美国都承诺提供巨额资金。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_syria_donors_conference" target="bbc-mirror">伦敦援助叙难民大会承诺捐助逾百亿美元</a>
 </h2>
 <p>叙利亚援助大会在伦敦召开，英国首相卡梅伦宣布，各捐助国承诺提供资金总额已经超过100亿美元。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160204_hongkong_booksellers_mainland" target="bbc-mirror">铜锣湾书店案：另三名员工在内地“接受审查”</a>
 </h2>
 <p>若证实“桂姓人士”为桂民海，这说明，截至目前，涉及香港铜锣湾书店案件的五人下落都已明确。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/02/160204_bbc_topgear_leblanc" target="bbc-mirror">美国演员勒布朗将参加BBC汽车秀主持</a>
 </h2>
 <p>美国喜剧演员马特·勒布朗（Matt LeBlanc）将在BBC的《疯狂汽车秀》（Top Gear）节目中担任共同主持。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_un_assange" target="bbc-mirror">联合国工作组裁定：阿桑奇被强制拘禁</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>继前一日报道中国化工集团就收购瑞士农化集团先正达可能创中国企业跨境收购案记录消息后，英国媒体周四（2月4日）深入分析这一交易可能涉及的问题。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160204_health_world_cancer_day" target="bbc-mirror">世界癌症日：你对中国与全球癌症知多少？</a>
 </h2>
