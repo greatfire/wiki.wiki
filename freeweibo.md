@@ -96,7 +96,7 @@
 </h2>
 <p>SPAM [good][good][哈哈]<br><br>RE: 德国自干五妄议「四个全面」[生病][生病][生病] http://t.cn/Rbs4KWf .</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3938831121865269" target="freeweibo-mirror">微信看到的：＂核心＂来了，＂伟大＂还远吗；＂伟大＂来了，＂万…</a>
 </h2>
@@ -114,7 +114,7 @@
 </h2>
 <p>SPAM 这份右翼报纸一贯靠谱啊<br><br>RE: 美媒：令完成正在向美情报机构汇报<br><img src="http://ww1.sinaimg.cn/large/006lqV4Pjw1f0n6465wqrj30k02tbav1.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3938793290087762" target="freeweibo-mirror">SPAM 石头的声音听起来好着急，涛叔究竟怎样回答了呀？他今…</a>
 </h2>

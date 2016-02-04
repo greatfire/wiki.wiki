@@ -69,7 +69,7 @@
 </h2>
 <p>根据最新研究，中国去年约有430万人确诊癌症，另外280万人因癌症去世。其中，肺癌在中国是众多癌症之中的头号杀手。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_vietnam_china_train" target="bbc-mirror">越南铁路官员进口中国旧车厢被撤职</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>美国前总统吉米·卡特周三在伦敦英国上议院发表演说，演讲主旨为Guinea worm disease(麦地那龙线虫病)在全球的治理及进展。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_us_cater_trump" target="bbc-mirror">美国前总统卡特希望特朗普在共和党出线</a>
 </h2>
 <p>美国前总统吉米·卡特周三在伦敦英国上议院发表演说，演讲主旨为Guinea worm disease(麦地那龙线虫病)在全球的治理及进展。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160204_business_shell_job_cuts" target="bbc-mirror">油价下跌利润下滑 壳牌石油裁员1万</a>
 </h2>
