@@ -27,7 +27,7 @@
 </h2>
 <p>联合国叫停叙利亚和谈，美国指责阿萨德政权试图军事解决五年内战，叙政府指责反对派故意破坏和谈。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_is_commanders_libya" target="bbc-mirror">“伊斯兰国”高级指挥官“正藏身利比亚”</a>
 </h2>
