@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160204/c04pussyriot/" target="nyt-mirror">Pussy Riot回归舞台，嘲讽俄罗斯政府依旧犀利</a>
+</h2>
+<p>曾因抗议性表演被俄罗斯政府打压的女子朋克乐团Pussy Riot回来了，她们的新视频辛辣嘲讽俄罗斯总检察长柴卡，矛头直指该国刑事司法制度。                Denis Sinyakov                俄罗斯朋克抗议团体Pussy Riot新发行的音乐视频《柴卡》中的镜头。                莫斯科——她们穿着警察制服和网眼袜，用鞭子抽打蒙着头的犯人，在牢房里对他们用水刑。这些妆容精致的女子兴高采烈地把一沓沓现金扔向空中，大肆挑逗观众。周三，俄罗斯朋克抗议团体Pussy Riot发布了一则音乐视频，潇洒地回归公众的视野。视频对该国总检察长尤里·柴卡(Yu...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160203/c03chappatte/" target="nyt-mirror">特朗普的支持率只是幻象？（漫画）</a>
 </h2>
 <p>共和党总统候选人特朗普在艾奥瓦预选中不敌对手，得票数屈居第二。特朗普以极端的言论和挑衅的姿态，一直在选战中占尽风头。                                                一直强势的特朗普在共和党初选第一回合败给了对手，在艾奥瓦州的得票数排名第二。相关文章:希拉里在艾奥瓦险胜桑德斯特朗普和Fox闹翻，拒绝参加电视辩论纽约时报中文网 国际纵览...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160203/cc03taiwanletter/" target="nyt-mirror">在大选月，寻找一个真实的台湾</a>
 </h2>
 <p>我第一次去台湾，正值选战如火如荼。目睹多元政治的吵吵嚷嚷，聆听当地人对家园的不同体认，记忆中那个“日月潭阿里山”的宝岛渐渐远去，代之以一个更丰富真实的台湾。                Courtesy of Chaoqun Kan                1月14日，时代力量的集会上手持“台湾独立”旗帜的年轻人。                                    Courtesy of Chaoqun Kan                    1月9日，国民党支持者在台北中正区参加游行。                                     ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160203/c03nkorea/" target="nyt-mirror">朝鲜计划本月发射卫星，或为试射远程导弹</a>
-</h2>
-<p>朝鲜通知相关国际机构，将在2月8日至25日期间发射搭载“光明星”卫星的多级火箭。美国及盟友担忧实为试射远程导弹。美国正在推动对朝实施新一轮制裁。                David Guttenfelder/Associated Press                2002年，朝鲜西北部与中国接壤的边境附近，东仓里发射场的”银河3号”火箭。                韩国首尔——朝鲜再次激将美国及其盟友，通知联合国负责航行安全的机构称，为把一颗卫星送入轨道，该国计划于本月发射一枚远程火箭。国际海事组织(International Maritime Organization)周二...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
