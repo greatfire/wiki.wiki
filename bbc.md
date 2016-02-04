@@ -21,7 +21,7 @@
 </h2>
 <p>希腊全国各行各业举行24小时大罢工，抗议左派政府的退休金改革计划。在首都雅典的游行演变成暴力冲突。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160204_eu_uk_deal" target="bbc-mirror">欧盟成员国普遍不满与英国关系改革方案</a>
 </h2>
