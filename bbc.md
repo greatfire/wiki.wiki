@@ -39,7 +39,7 @@
 </h2>
 <p>卢森堡政府顾问多尔丹说，开发太空矿业已经不再仅仅是科学幻想小说的内容，因为在小行星上着陆并取回材料的技术已经基本得到证明。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_albania_planes_sale" target="bbc-mirror">阿尔巴尼亚拟出售前苏联和中国军机</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>美国财政部发表声明称，财长雅各布·卢与中国副总理汪洋通电话，强调人民币汇率有序、透明过渡到市场调节机制的重要性。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160203_business_ford_redundency" target="bbc-mirror">福特汽车欧洲裁员以期节省2亿美元开支</a>
 </h2>
