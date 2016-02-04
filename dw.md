@@ -17,6 +17,78 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HpYT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">抗议相伴 十二国签署TPP</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AE%89%E5%80%8Dtpp%E5%B0%86%E5%BC%80%E5%90%AF%E4%BA%9A%E6%B4%B2%E6%96%B0%E4%B8%96%E7%BA%AA/a-18762503" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安倍：TPP将开启亚洲“新世纪”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>历时5年的TPP谈判于周一结束。日本首相安倍晋三称，这个全球最大贸易区的建立将开启亚洲“新世纪”，并希望中国有朝一日能参与TPP。 (06.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%BD%91%E6%B0%91%E6%89%B9tpp%E6%84%8F%E5%9C%A8%E6%8A%97%E8%A1%A1%E4%B8%AD%E5%9B%BD/a-18763337" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国网民批TPP意在抗衡中国</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>北京对TPP的签订做出表态称，TPP是当前亚太地区重要的自贸协定之一。而中国社交媒体上则出现批评声浪，认为这个新设立的自贸区意在抗衡中国的影响力。 (06.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%B0%E5%B0%BC%E6%9C%89%E6%84%8F%E5%8A%A0%E5%85%A5%E7%BE%8E%E5%9B%BD%E4%B8%BB%E5%AF%BC%E7%9A%84tpp/a-18807659" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">印尼有意加入美国主导的TPP</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>印尼总统佐科·维多多周一在美国华盛顿与美国总统奥巴马举行会晤后表示，印尼有意加入跨太平洋伙伴关系协定(TPP)。 (27.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E5%B0%86%E5%9C%A8apec%E4%B8%8A%E5%A4%A7%E5%8A%9B%E6%8E%A8%E9%94%80ftaap/a-18839533" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京将在APEC上大力推销FTAAP</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>亚太经合组织(APEC)峰会下周即将在菲律宾举行。北京方面希望借此机会继续推广亚太自贸区（FTAAP）。亚太自贸区被看作是应对美国主导的“跨太平洋伙伴关系协定”（TPP）的“北京版”。 (10.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+(德国之声中文网)周四一早，大约2000名示威者聚集在新西兰首都惠灵顿的市中心，不少人还堵住了一些重要的路口。他们在抗议TPP--一份由美国、日本、加拿大、澳大利亚、新西兰越南、新加坡、文莱、马来西亚、智利、墨西哥、秘鲁共12国参与的自由贸易协定。抗议者认为，协议的谈判过程中充满了暗箱操作，协议今后还有可能侵蚀一国主权；还有不少人认为，这份协议太过倾向于美国。</p>
+<p>
+而对于会场内的12国政府高官而言，TPP则有助于打破贸易与投资壁垒；东道主、新西兰总理约翰·基(John Key)说："对于新西兰以及其他11个协议签署国而言，今天都是一个重要的日子。我们的目标是增进共同繁荣、创造就业岗位、促进经济可持续发展。"</p>
+<p>
+没有出席签字仪式的美国总统奥巴马也通过一份声明表达了祝贺。他说，TPP将使得美国--而非中国这样的国家--能够主导21世纪的路线与规则，尤其是在亚太这一充满活力的地区。奥巴马的这份声明同时也面向美国国内受众，他指出，TPP是一份"全新类型的贸易协定，将美国劳动者的利益置于首位。……简而言之，TPP将巩固美国在国外的领导力、并将提升美国国内的就业水平。"</p>
+<p>
+澳大利亚贸易部长罗布(Andrew Robb)则说，TPP将消除签署国之间98%的贸易壁垒。他希望各签署国都能尽快在国内立法落实该协议，"这将使得商品以及贸易能够更好地触及12国的8亿民众；这占到全球GDP的36%。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19026093/18762795" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18762795_404,00.jpg" alt="Transpazifische Partnerschaft Freihandelsabkommen TTP" title="2015年10月5日，12国就协议文本达成一致"></a>
+<p>2015年10月5日，12国就协议文本达成一致</p>
+</div> <p>
+<b>中国被排除在外</b></p>
+<p>
+早在2005年，新加坡、文莱、新西兰、智利即协议发起跨太平洋伙伴关系。而在美国有意加入后，该协议的重要性迅速提高。去年10月，12国就协议文本正式达成了一致。新西兰总理约翰·基(John Key)还透露，目前，一些其他国家也有意加入TPP，"这将形成更大规模的区域经济整合。"</p>
+<p>
+而作为亚太地区国家、全球第二大经济体，中国却被排除在TPP协议之外。中国商务部在周四上午通过其网站表示，中方已经注意到协议正式签署，并称中方正在研究、评估这份内容广泛的协议。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HpXp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维基解密创办人阿桑奇可能向英国警方自首</a>
 </h2>
 <p>
@@ -752,84 +824,6 @@ rechts
 <p>老电影--导演弗里茨·朗的《疲惫的死亡》</p>
 </div> <p>
 2月13日-18日还将举行每年一度的电影新秀"柏林电影节达人"（Berlinale Talents）活动。世界各地的年轻电影学生与知名导演和制作人交流，也会制作产生一些小短片。德国之声也是该活动的协办方之一。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ho6N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">对冲基金备战 扬言人民币三年贬四成</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）一段时间以来，中国经济陷入增长疲软，而金融投机者也开始寻找新的战场--他们把目标放在了中国。据《华尔街日报》（Wall Street Journal）报道，在金融大亨索罗斯（George Soros）的带头下，不少大型的对冲基金正在发动一场针对人民币的"货币战争"。其中海曼资本管理公司（Hayman Capital Management）的创始人巴斯（Kyle Bass）甚至扬言：人民币在未来三年之内贬值幅度可能达到40%。--果真如此，那将是比当年美国次贷危机更为严峻的局面。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AE%98%E5%AA%92%E7%8B%A0%E6%89%B9%E7%B4%A2%E7%BD%97%E6%96%AF%E5%90%91%E4%B8%AD%E5%9B%BD%E5%AE%A3%E6%88%98/a-19006952" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">官媒狠批索罗斯“向中国宣战”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>金融巨头索罗斯提出有关“中国经济硬着陆”的观点后，连日来中国官方媒体一再高调批驳，并指责索罗斯及其他投机商“做空中国”、“向中国货币宣战”。 (27.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BA%BA%E6%B0%91%E5%B8%81%E5%8A%A0%E9%80%9F%E8%B4%AC%E5%80%BC-%E5%85%91%E7%BE%8E%E5%85%83%E5%88%9B%E6%96%B0%E4%BD%8E/a-18964518" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">人民币加速贬值 兑美元创新低</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在中国股市再度大跌，触发“熔断机制”的同时，人民币对美元汇率也创下近五年来新低。投资者担心，人民币持续贬值会引发中国的贸易伙伴也竞相贬值本国货币以增强竞争力。 (07.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B5%B7%E5%A4%96%E5%AF%B9%E5%86%B2%E5%9F%BA%E9%87%91%E5%9C%A8%E4%B8%AD%E5%9B%BD%E8%82%A1%E5%B8%82%E7%A7%98%E5%AF%86%E6%8A%95%E6%9C%BA/a-18642056" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“海外对冲基金在中国股市秘密投机”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据路透社报道，数百家海外对冲基金在中国股市进行投机。他们的所作所为秘密，但合法。这让重拳救市的中国政府很头痛。 (11.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%85%A8%E7%90%83%E7%BB%8F%E6%B5%8E%E5%BC%95%E6%93%8E%E7%9A%84%E7%A1%AC%E7%9D%80%E9%99%86/a-19000610" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：全球经济引擎的“硬着陆”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>面对中国经济，德语媒体中也存在不同观点。从国际比较来看，中国过去25年的经济增长已经是相当稳健；但也不乏有观点认为，所谓的“硬着陆”已经不可避免。 (23.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>数年前，巴斯在美国房地产市场的投机生意中就名声大噪--据估计他当时赚下了大约5亿美元。这位美国知名对冲基金经理人目前已经大笔抛售原先持有的股票、原材料和养老基金，为的就是这一场豪赌。据《华尔街日报》报道，海曼总资产的大约85%目前都用在所谓的"空头交易"业务中，为的就是让人民币和港币贬值。该对冲基金在对中国的银行系统进行了一番分析之后，发现迅速增长的银行负债是一个巨大的风险，并且预测，中国央行不久就会投入数十亿以上的巨额资金帮助这些银行进行资产重组。</p>
-<p>
-而巴斯显然还不是孤军奋战，因为还有一系列资金雄厚的美国对冲基金都在做这笔生意。据悉，2008年成功预测了美国雷曼兄弟银行破产的绿光资本（Greenlight Capital）目前也坐拥大笔的空头交易，只等在人民币暴跌的情况下大捞一笔。此外还有德鲁肯米勒（Stanley Druckenmiller）和泰珀（David Tepper）等知名对冲基金大鳄都在做同样的事情。</p>
-<p>
-<b>都是索罗斯惹的祸？</b></p>
-<p>
-事实上，人民币目前的确是"压力山大"：中国经济增长率降到了25年以来的最低点，股市动荡不安，资本流失的速度也越来越快。不久前在瑞士达沃斯举行的世界经济论坛上，金融界传奇人物索罗斯就扬言"中国经济的硬着陆不可避免"。他还指出，2008年全球金融危机是由美国房地产次贷危机开始，"而这回的导火索就是中国"。中国企业债台高筑，经济深陷于通缩泥潭，中国还会将自己的问题出口到全世界。</p>
-<p>
-这样的话不免有点耸人听闻，但说这话的人是索罗斯，曾经在1992年成功搞垮英镑后狂捞10亿美元的金融大鳄。现在，他把袭击的目标对准了中国。</p>
-<p>
-<b>预言会否成真？</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19020507/18176860" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18176860_404,00.jpg" alt="George Soros" title="索罗斯在今年的达沃斯经济论坛上"></a>
-<p>索罗斯在今年的达沃斯经济论坛上</p>
-</div>
-<p>不过，德国《明镜周刊》在线版（Spiegel.de）也分析指出，索罗斯目前发动的这场针对人民币的战争，和20多年前针对英镑的战争有一个本质的区别：这次的对手更为强硬和坚决。上周，中共党报《人民日报》发表文章警告索罗斯，不要妄想做空人民币，标题是《向中国货币宣战？"呵呵"》。作者坚定地表示，"索罗斯对人民币和港元的挑战不可能成功--对此，无须怀疑"。</p>
-<p>
-事实上，中国手里的确还是有一些牌的。中国人民银行拥有大约3.3万亿美元的外汇储备--这就可以作为武器。只要抛售其中的一部分，美元就会贬值，人民币的压力就能有所缓解。尽管如此，这一手段已经用过一次了：在过去一年半中，中国的外汇储备已经缩水了大约7000亿美元，而对冲基金针对人民币的攻击还在一波又一波地袭来。</p>
-<p>
-也许，给中国政府造成压力的并不是索罗斯本人，而是他的预言所造成的"索罗斯效应"。这位已经85岁高龄的传奇人物在金融界毕竟还是享有一定的号召力的，在他振臂一呼之下，越来越多的金融投资者闻风而动，人民币将会承受越来越大的压力。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
