@@ -38,7 +38,7 @@
 </h2>
 <p>南都记者李新因批露自己被国安人员胁迫做线人而逃亡境外，在泰国失踪。其妻周三称接到他的电话，说现已被中国警方扣押。李新说自己自愿回国。                Saurabh Das/Associated Press                上月失踪的中国记者李新。照片于去年11月拍摄于新德里。                北京——一名在泰国寻求避难期间失踪的中国记者的妻子周三称，丈夫通过电话告诉她，自己已回国，目前被警方扣押着。这通10分钟的电话，是这位名叫李新的记者自上月在泰国与老挝的边境地区失踪后，给妻子何芳梅发出的自己还活着的首个信号。在数月时间里，李新一直试图避免返回中国...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160204/c04osterholm/" target="nyt-mirror">兹卡病毒究竟有多可怕</a>
 </h2>
@@ -56,7 +56,7 @@
 </h2>
 <p>20年前内蒙古一桩强奸杀人案被裁定为冤案后，当局仅给予涉事官员记过、警告等处分，引发争议。中国近年来加大纠正冤假错案力度，但拒绝严惩冤案制造者。                Agence France-Presse — Getty Images                2014年，呼格吉勒图的父母在内蒙古呼和浩特接受采访。                                    Agence France-Presse — Getty Images                    2015年，赵志红（中）因系列强奸杀人案而被审判。                  ...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160203/c03chappatte/" target="nyt-mirror">特朗普的支持率只是幻象？（漫画）</a>
 </h2>
