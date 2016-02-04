@@ -173,7 +173,7 @@
 <i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点]</i></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HpEC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体报四川没收达赖喇嘛画像</a>
 </h2>
