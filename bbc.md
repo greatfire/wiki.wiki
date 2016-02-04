@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_nkorea_japan_okinawa" target="bbc-mirror">日本部署导弹迎击系统防备朝鲜</a>
+</h2>
+<p>为了防备朝鲜从下周一开始可能发射的弹道导弹落在日本，日本正在向发射轨迹附近的冲绳县石垣岛和宫古岛派遣迎击导弹部队，以便在下周一之前完成所有必要的防卫态势。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_pope_francis_china_talk_reax" target="bbc-mirror">教皇方济各对中国“仁慈”谈话引发争议</a>
 </h2>
 <p>有评论赞扬教皇采取“仁慈的地缘政治”方式解决中国崛起带来的挑战，也有人批评教皇对于宗教和信仰自由问题“完全沉默”，还有消息说梵蒂冈已经同北京改善关系。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>英国即将就是否留在欧盟举行全民共投，而欧盟提出的改革方案被认为是为了避免英国成为第一个退出欧盟的国家而采取的措施。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_myanmar_suu_kyi_president" target="bbc-mirror">昂山素季“不急于提名总统人选”引发揣测</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160203_coc_china_chen_man_release" target="bbc-mirror">大家谈中国：“追责”不应凭“想不想”</a>
 </h2>
 <p>陈满29岁蒙冤入狱，23年后无罪释放。冤屈得以昭雪，时间何其漫长，道路何其艰辛。但陈满不想追责，个中缘由，引人深思。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_zika_us_west" target="bbc-mirror">美国发现兹卡病例 “通过性行为”传染</a>
-</h2>
-<p>美国报道了一个通过性行为、而非蚊子叮咬传染兹卡病毒的罕见病例。澳大利亚和爱尔兰也发现兹卡病例。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
