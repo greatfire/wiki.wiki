@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160204_vid_tpp_winners_losers" target="bbc-mirror">视频：哪个国家从TPP获益最多？</a>
+</h2>
+<p>美国与环太平洋等12个国家2月4日签署“跨太平洋伙伴关系协定”（TPP，Trans-Pacific Partnership）。哪个国家获益最大？</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_syria_donors_conference" target="bbc-mirror">援助叙利亚伦敦大会承诺提供紧急援助</a>
 </h2>
 <p>在伦敦召开的叙利亚援助大会上，欧盟、德国、英国和美国都承诺提供巨额资金。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>联合国工作组裁定维基解密创办人阿桑奇被“强制拘禁”，但英国警方表示此裁定并无法律约束力。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160204_taiwan_sharp" target="bbc-mirror">台湾鸿海提案60亿美金收购日本夏普电子</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>中纪委官方网站披露, 前省委副书记、省长魏宏因为严重违纪问题被降为副厅级非领导职务。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_syria_china" target="bbc-mirror">中国呼吁叙利亚和谈各方拿出诚意</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>有评论赞扬教皇采取“仁慈的地缘政治”方式解决中国崛起带来的挑战，也有人批评教皇对于宗教和信仰自由问题“完全沉默”，还有消息说梵蒂冈已经同北京改善关系。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_nkorea_missile_launch_skorea" target="bbc-mirror">韩国：“已做好应对朝鲜试射飞弹的准备”</a>
-</h2>
-<p>在1月初实施核子试验后，朝鲜当局又公开表示可能在8到25日间“试射人造卫星”，东北亚各国认为这可能是飞弹试射，使局势陷入紧绷。韩国政府表示，已做好包括拦截及行驶自卫权等因应准备。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
