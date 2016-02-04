@@ -26,7 +26,7 @@
 <p>
 文章接着写道，北京方面到目前为止的公开态度相对保留，有中国官媒称，台湾疲弱的经济是选民投票的重要考量。而习近平表示"这些问题不能一代一代地传下去"。作者Peter Sturm问道："习近平是想要在2022年任期结束之前'解决'问题吗？"</p></p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HpuO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欲在柏林制造袭击 两名嫌犯被捕</a>
 </h2>
@@ -468,7 +468,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HpXp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国调查委员会裁定对阿桑奇的“拘禁”不合理</a>
 </h2>
