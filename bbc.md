@@ -39,7 +39,7 @@
 </h2>
 <p>TPP协议的正式签署意味着去年10月各国商定的协议内容得到正式确定。但这一协议仍有待各国国会的批准。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160203_uk_eu_package" target="bbc-mirror">欧盟同英国关系改革方案引起巨大争议</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>卢森堡政府顾问多尔丹说，开发太空矿业已经不再仅仅是科学幻想小说的内容，因为在小行星上着陆并取回材料的技术已经基本得到证明。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_albania_planes_sale" target="bbc-mirror">阿尔巴尼亚拟出售前苏联和中国军机</a>
 </h2>
