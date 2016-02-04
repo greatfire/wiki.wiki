@@ -93,7 +93,7 @@
 </h2>
 <p>根据最新研究，中国去年约有430万人确诊癌症，另外280万人因癌症去世。其中，肺癌在中国是众多癌症之中的头号杀手。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_vietnam_china_train" target="bbc-mirror">越南铁路官员进口中国旧车厢被撤职</a>
 </h2>
