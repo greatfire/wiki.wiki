@@ -117,7 +117,7 @@ EEW总部位于下萨克森州的黑尔姆斯特(Helmstedt)，有逾千名员工
 <p>
 文章接着写道，北京方面到目前为止的公开态度相对保留，有中国官媒称，台湾疲弱的经济是选民投票的重要考量。而习近平表示"这些问题不能一代一代地传下去"。作者Peter Sturm问道："习近平是想要在2022年任期结束之前'解决'问题吗？"</p></p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HpuO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欲在柏林制造袭击 两名嫌犯被捕</a>
 </h2>
@@ -308,7 +308,7 @@ EEW总部位于下萨克森州的黑尔姆斯特(Helmstedt)，有逾千名员工
 <a href="www.Dw-gmf.com" rel="nofollow" target="external" class="icon external">德国之声全球媒体论坛（Deutsche Welle Global Media Forum）</a>上举行。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HpeR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜欲发射卫星 韩日宣布拦截碎片</a>
 </h2>
