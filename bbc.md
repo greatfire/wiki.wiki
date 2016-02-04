@@ -93,7 +93,7 @@
 </h2>
 <p>根据最新研究，中国去年约有430万人确诊癌症，另外280万人因癌症去世。其中，肺癌在中国是众多癌症之中的头号杀手。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_vietnam_china_train" target="bbc-mirror">越南铁路官员进口中国旧车厢被撤职</a>
 </h2>
@@ -111,25 +111,25 @@
 </h2>
 <p>美国前总统吉米·卡特周三在伦敦英国上议院发表演说，演讲主旨为Guinea worm disease(麦地那龙线虫病)在全球的治理及进展。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_us_cater_trump" target="bbc-mirror">美国前总统卡特希望特朗普在共和党出线</a>
 </h2>
 <p>美国前总统吉米·卡特周三在伦敦英国上议院发表演说，演讲主旨为Guinea worm disease(麦地那龙线虫病)在全球的治理及进展。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160204_business_shell_job_cuts" target="bbc-mirror">油价下跌利润下滑 壳牌石油裁员1万</a>
 </h2>
 <p>国际油企荷兰皇家壳牌石油在经历了13年来最严重的利润下滑后，宣布裁员1万人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160204_vid_taiwan_monkey_miniature" target="bbc-mirror">视频：台湾艺术家陈逢显一毫米猴雕贺春节</a>
 </h2>
 <p>在新北市的毫芒雕刻家陈逢显雕刻比米粒还小的猴子贺新年。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160204_cn_sichuan_weihong" target="bbc-mirror">“对党不忠诚” 四川前省长魏宏遭降职</a>
 </h2>
