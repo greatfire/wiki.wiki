@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160204_business_shell_job_cuts" target="bbc-mirror">油价下跌利润下滑 壳牌石油裁员1万</a>
+</h2>
+<p>国际油企荷兰皇家壳牌石油在经历了13年来最严重的利润下滑后，宣布裁员1万人。</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160204_cn_sichuan_weihong" target="bbc-mirror">“对党不忠诚” 四川前省长魏宏遭降职</a>
 </h2>
 <p>中纪委官方网站披露, 前省委副书记、省长魏宏因为严重违纪问题被降为副厅级非领导职务。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>有评论赞扬教皇采取“仁慈的地缘政治”方式解决中国崛起带来的挑战，也有人批评教皇对于宗教和信仰自由问题“完全沉默”，还有消息说梵蒂冈已经同北京改善关系。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_nkorea_missile_launch_skorea" target="bbc-mirror">韩国：“已做好应对朝鲜试射飞弹的准备”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160203_business_ford_redundency" target="bbc-mirror">福特汽车欧洲裁员以期节省2亿美元开支</a>
 </h2>
 <p>美国公司巨头福特公司宣布在其欧洲分部裁员，以期节省2亿美元开支。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/02/160203_china_football_martinez" target="bbc-mirror">广州恒大签约马丁内斯破亚洲转会记录</a>
-</h2>
-<p>广州恒大淘宝足球俱乐部以3100万英镑签约马德里竞技队射手、哥伦比亚国脚杰克逊·马丁内斯，破亚洲俱乐部转会记录。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

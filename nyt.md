@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160204/c04taiwan/" target="nyt-mirror">台湾的白色恐怖记忆：迟到60年的绝笔家书</a>
+</h2>
+<p>白色恐怖时期，上千名被指控为中共从事间谍活动的台湾人被处决。近年来遇害者的临终信件重现人间。这些信件不仅是历史的记录，更是逝者临终前对孩子和伴侣的爱意表达。                Billy H.C. Kwok for The New York Times                郭素珍正在台北料理她的花园。她的父亲于1952年在台湾政治迫害行动中被处决。                                    Billy H.C. Kwok for The New York Times                    白色恐怖受害人刘耀廷在狱中自制的相册。相...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160204/c04chinaconvict/" target="nyt-mirror">呼格吉勒图案引争议：中国拒绝严惩冤案制造者</a>
 </h2>
 <p>20年前内蒙古一桩强奸杀人案被裁定为冤案后，当局仅给予涉事官员记过、警告等处分，引发争议。中国近年来加大纠正冤假错案力度，但拒绝严惩冤案制造者。                Agence France-Presse — Getty Images                2014年，呼格吉勒图的父母在内蒙古呼和浩特接受采访。                                    Agence France-Presse — Getty Images                    2015年，赵志红（中）因系列强奸杀人案而被审判。                  ...</p>
@@ -141,12 +147,6 @@
 <p>托马斯的斗牛表演就像是野性的芭蕾，融合了优雅、无畏、时机选择和献祭的元素。多年来他被视为斗牛运动的救世主，凭借勇敢和技艺激发观众的热情，但他也会经历低谷。                Adriana Zehbrauskas for The New York Times                斗牛士何塞·托马斯很少表演，创造了一种神秘氛围。周日，他在墨西哥城与公牛贝罗特罗进行比赛。                                    Adriana Zehbrauskas for The New York Times                    墨西哥城，一...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160203/t03obs-ovulation/" target="nyt-mirror">排卵期的女性更容易抢走你的男朋友？</a>
-</h2>
-<p>曾有研究发现，男性认为处于月经周期排卵阶段的女性更具有吸引力。而一项新的研究则发现，女性并不认为处于排卵期的女性特别诱人，但却认为她们有抢走自己男友的威胁。                Janek Lobmaier                参与有关排卵期影响这项研究的人员拿到两张照片，并被问到哪位女性更可能吸引约会对象。                几项研究发现，男性认为处于月经周期排卵阶段的女性更具有吸引力。在一项新研究中，该论题出现了奇怪的转变，而参与此次调查问答都是女性。每一名调查对象都被问到，一张照片上的女性是否可能吸引自己正在交往的男性。科学家们发现，虽然女性们并不觉得处于...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
