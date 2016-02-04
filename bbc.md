@@ -33,7 +33,7 @@
 </h2>
 <p>台湾新一届的立法委员本周宣誓就职，并选出民进党籍的正副立法院长。伴随着五月马英九政府任期届满即将失去的行政权，标志出台湾从1949年以来国民党被首度完全政党轮替。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_us_cater_trump" target="bbc-mirror">美国前总统卡统:希望特朗普在共和党出线</a>
 </h2>
@@ -111,13 +111,13 @@
 </h2>
 <p>TPP协议的正式签署意味着去年10月各国商定的协议内容得到正式确定。但这一协议仍有待各国国会的批准。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160204_tpp_trade_deal_signed" target="bbc-mirror">TPP协议签署  奥巴马称“订立规则者仍是美国”</a>
 </h2>
 <p>TPP协议的正式签署意味着去年10月各国商定的协议内容得到正式确定。但这一协议仍有待各国国会的批准。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160203_uk_eu_package" target="bbc-mirror">欧盟同英国关系改革方案引起巨大争议</a>
 </h2>
