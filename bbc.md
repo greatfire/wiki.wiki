@@ -27,7 +27,7 @@
 </h2>
 <p>美国“美中经济与安全评估委员会”发表报告说，人民币将在未来10年占据日元、欧元和英镑的失地，同时“小幅度侵蚀”美元地位。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160204_vid_tpp_winners_losers" target="bbc-mirror">视频：哪个国家从TPP获益最多？</a>
 </h2>
