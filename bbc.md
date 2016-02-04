@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_indonesia_china_high_speed_railway" target="bbc-mirror">印尼总统府否认中国参建高铁因无照停工</a>
+</h2>
+<p>中国参建雅加达—万隆高铁项目举行开工礼后传出未获发许可，印尼总统府发言人对BBC否认有关说法。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_nkorea_japan_okinawa" target="bbc-mirror">日本部署导弹迎击系统防备朝鲜</a>
 </h2>
 <p>为了防备朝鲜从下周一开始可能发射的弹道导弹落在日本，日本正在向发射轨迹附近的冲绳县石垣岛和宫古岛派遣迎击导弹部队，以便在下周一之前完成所有必要的防卫态势。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/02/160203_china_football_martinez" target="bbc-mirror">广州恒大签约马丁内斯破亚洲转会记录</a>
 </h2>
 <p>广州恒大淘宝足球俱乐部以3100万英镑签约马德里竞技队射手、哥伦比亚国脚杰克逊·马丁内斯，破亚洲俱乐部转会记录。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160203_press_review" target="bbc-mirror">英媒：中国化工430亿美元收购瑞企创纪录</a>
-</h2>
-<p>周三（2月3日）英国媒体关注中国化工集团接近就收购瑞士农化集团先正达(Syngenta)达成协议，交易金额约为430亿美元。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
