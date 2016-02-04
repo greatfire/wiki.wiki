@@ -21,7 +21,7 @@
 </h2>
 <p>英国即将就是否留在欧盟举行全民共投，而欧盟提出的改革方案被认为是为了避免英国成为第一个退出欧盟的国家而采取的措施。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_myanmar_suu_kyi_president" target="bbc-mirror">昂山素季“不急于提名总统人选”引发揣测</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>广州恒大淘宝足球俱乐部以3100万英镑签约马德里竞技队射手、哥伦比亚国脚杰克逊·马丁内斯，破亚洲俱乐部转会记录。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160203_press_review" target="bbc-mirror">英媒：中国化工430亿美元收购瑞企创纪录</a>
 </h2>
