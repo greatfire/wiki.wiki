@@ -21,13 +21,13 @@
 </h2>
 <p>根据最新研究，中国去年约有430万人确诊癌症，另外280万人因癌症去世。其中，肺癌在中国是众多癌症之中的头号杀手。</p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_vietnam_china_train" target="bbc-mirror">越南铁路官员进口中国旧车厢被撤职</a>
 </h2>
 <p>越南媒体报道称，从昆明铁路局进口的约160节车厢大部分是有20年车龄的旧车厢。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_us_cater_trump" target="bbc-mirror">美国前总统卡统:希望特朗普在共和党出线</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>叙利亚人道捐助大会在伦敦召开之际，和谈却暂停，中国外交部表示和谈是解决问题的唯一途径，呼吁各方显示诚意。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160204_fooc_migrant_crisis" target="bbc-mirror">记者来鸿：德国—难民危机是危是机？</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>在1月初实施核子试验后，朝鲜当局又公开表示可能在8到25日间“试射人造卫星”，东北亚各国认为这可能是飞弹试射，使局势陷入紧绷。韩国政府表示，已做好包括拦截及行驶自卫权等因应准备。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_syria_talks" target="bbc-mirror">日内瓦叙利亚和谈暂停　双方互相指责</a>
 </h2>
