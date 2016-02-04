@@ -21,11 +21,17 @@
 </h2>
 <p>国际油企荷兰皇家壳牌石油在经历了13年来最严重的利润下滑后，宣布裁员1万人。</p>
 <p>
-	<small> ============== 7分钟前</small>
+	<small> ============== 12分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160204_cn_sichuan_weihong" target="bbc-mirror">“对党不忠诚” 四川前省长魏宏遭降职</a>
 </h2>
 <p>中纪委官方网站披露, 前省委副书记、省长魏宏因为严重违纪问题被降为副厅级非领导职务。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_syria_china" target="bbc-mirror">中国呼吁叙利亚和谈各方拿出诚意</a>
+</h2>
+<p>叙利亚人道捐助大会在伦敦召开之际，和谈却暂停，中国外交部表示和谈是解决问题的唯一途径，呼吁各方显示诚意。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160203_china_economy" target="bbc-mirror">美财长雅各布·卢敦促中国金融政策透明</a>
 </h2>
 <p>美国财政部发表声明称，财长雅各布·卢与中国副总理汪洋通电话，强调人民币汇率有序、透明过渡到市场调节机制的重要性。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160203_business_ford_redundency" target="bbc-mirror">福特汽车欧洲裁员以期节省2亿美元开支</a>
-</h2>
-<p>美国公司巨头福特公司宣布在其欧洲分部裁员，以期节省2亿美元开支。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
