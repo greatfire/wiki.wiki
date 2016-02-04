@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_syria_talks" target="bbc-mirror">日内瓦叙利亚和谈暂停　双方互相指责</a>
+</h2>
+<p>联合国叫停叙利亚和谈，美国指责阿萨德政权试图军事解决五年内战，叙政府指责反对派故意破坏和谈。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_is_commanders_libya" target="bbc-mirror">“伊斯兰国”高级指挥官“正藏身利比亚”</a>
 </h2>
 <p>利比亚高级情报官员表示，几名“伊斯兰国”组织的高级指挥官最近几个月已从伊拉克和叙利亚前往利比亚。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_koreas_satellite_launch" target="bbc-mirror">半岛局势：中日韩回应朝鲜试射卫星计划</a>
 </h2>
 <p>韩国官员说朝鲜试射要“付出惨痛代价”；日本下令击落任何威胁日本领土的导弹；中方呼吁各方克制。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160203_backgroud_china_pla_reform" target="bbc-mirror">新闻背景：完成新一轮洗牌后的中国军队及将领</a>
-</h2>
-<p>随着军委、战区、军种的机构及主要负责将领全部调整到位，中国军队已完成了新一轮的洗牌。最后一名到位的是转任转任军事科学院院长的原南京军区司令员蔡英挺。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
