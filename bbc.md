@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160204_cn_sichuan_weihong" target="bbc-mirror">“对党不忠诚” 四川前省长魏宏遭降职</a>
+</h2>
+<p>中纪委官方网站披露, 前省委副书记、省长魏宏因为严重违纪问题被降为副厅级非领导职务。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160204_fooc_migrant_crisis" target="bbc-mirror">记者来鸿：德国—难民危机是危是机？</a>
 </h2>
 <p>去年逾百万人在德国避难。政客忙着找对策，也有人在忙着赚大钱。难民潮短期内能否提升经济？长远看能否化解人口定时炸弹？</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>为了防备朝鲜从下周一开始可能发射的弹道导弹落在日本，日本正在向发射轨迹附近的冲绳县石垣岛和宫古岛派遣迎击导弹部队，以便在下周一之前完成所有必要的防卫态势。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_pope_francis_china_talk_reax" target="bbc-mirror">教皇方济各对中国“仁慈”谈话引发争议</a>
 </h2>
@@ -54,6 +60,12 @@
 	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160204_tpp_trade_deal_signed" target="bbc-mirror">TPP协议正式签署  奥巴马称“订立规则者仍是美国”</a>
+</h2>
+<p>TPP协议的正式签署意味着去年10月各国商定的协议内容得到正式确定。但这一协议仍有待各国国会的批准。</p>
+<p>
+	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160204_tpp_trade_deal_signed" target="bbc-mirror">TPP协议签署  奥巴马称“订立规则者仍是美国”</a>
 </h2>
 <p>TPP协议的正式签署意味着去年10月各国商定的协议内容得到正式确定。但这一协议仍有待各国国会的批准。</p>
 <p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160203_press_review" target="bbc-mirror">英媒：中国化工430亿美元收购瑞企创纪录</a>
 </h2>
 <p>周三（2月3日）英国媒体关注中国化工集团接近就收购瑞士农化集团先正达(Syngenta)达成协议，交易金额约为430亿美元。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_safrica_zuma_repay" target="bbc-mirror">南非总统同意归还部分私宅装修公款</a>
-</h2>
-<p>南非总统祖马已经同意归还政府1500万英镑用以装修其私有住房中的部分款项。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_china_lixincase" target="bbc-mirror">“失踪记者李新自愿返回中国接受调查”</a>
-</h2>
-<p>据报在泰国失踪的前南都网记者李新的妻子何方美说，她接到了丈夫的电话说已经返回中国。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
