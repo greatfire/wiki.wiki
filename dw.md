@@ -17,6 +17,89 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HprC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前内蒙古公安厅长被控谋杀提起公诉</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)现年64岁的赵黎平，曾经在内蒙古自治区公安副厅长、厅长职务上任职18年，2012年年满60岁退休。去年，他在赤峰市因涉嫌故意杀害一名28岁女子被捕。</p>
+<p>
+中国媒体引述目击者报告称，"2015年3月20日21时30分左右，一辆白色轿车驶入赤峰市百合新城小区，停在17号楼西侧；紧随其后的一辆黑色奥迪轿车也停了下来，一男子从车上下来，举枪朝刚从白色轿车下来的一名女子开了一枪。女子被击中头部，后被该男子装进了奥迪车的后备厢。"而在两天后，即有消息称赵黎平
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%89%AF%E9%83%A8%E7%BA%A7%E5%AE%98%E5%91%98%E6%B6%89%E5%AB%8C%E6%95%85%E6%84%8F%E6%9D%80%E4%BA%BA/a-18332752">因涉嫌杀人被警方羁押</a>。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19027254/18120149" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18120149_404,00.jpg" alt="China Gerichtsprozess Liu Tienan 10.12.2014" title="中国发改委原副主任、国家能源局原局长刘铁男即是因情人揭发而倒台"></a>
+<p>中国发改委原副主任、国家能源局原局长刘铁男即是因情人揭发而倒台</p>
+</div> 
+<p>
+《新京报》则援引一名赤峰市警方人士称，赵黎平先在桥北街道开枪，但受害人没死；后者随即向百合新城小区逃跑，赵黎平驾驶着黑色奥迪车追赶。在路上，李某某拨通了110，她告诉接线民警：原公安厅长赵黎平要杀她。这也成了赵黎平在案发后快速被警方抓获的重要原因之一。</p>
+<p>
+还有多家媒体曾报道称，赵黎平与受害女子相识多年，疑为情人关系，后者曾想向相关部门揭发赵黎平。但这一消息未获官方证实。中国许多贪腐高官落马后，都被发觉有不正当情人关系；而前情人揭发，也是贪官落马的一个重要因素。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%89%AF%E9%83%A8%E7%BA%A7%E5%AE%98%E5%91%98%E6%B6%89%E5%AB%8C%E6%95%85%E6%84%8F%E6%9D%80%E4%BA%BA/a-18332752" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国副部级官员涉嫌故意杀人</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>一名中国副部级官员被警方带走：涉嫌的罪名并非是贪腐，而是故意杀人罪。 (22.03.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%86%85%E8%92%99%E5%86%A4%E6%A1%88%E8%BF%BD%E8%B4%A3-27%E4%BA%BA%E5%8F%97%E5%A4%84%E5%88%86/a-19015411" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">内蒙冤案追责 27人受处分</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>内蒙古司法当局公布对呼格吉勒图冤案办案人员的追责处分，27名办案人员中除一人面临刑事追究外，其他均受到党内警告或行政记过处分。
+(01.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%91%BC%E6%A0%BC%E5%90%89%E5%8B%92%E5%9B%BE%E6%A1%88%E7%9C%9F%E5%87%B6%E8%A2%AB%E8%AE%A4%E5%AE%9A%E5%B9%B6%E5%88%A4%E6%AD%BB%E5%88%91/a-18244393" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“呼格吉勒图案”真凶被认定并判死刑</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>1996年，18岁的呼格吉勒图被控流氓罪、故意杀人罪执行死刑。2005年，赵志红被捕后交待犯下此案。2014年，呼格吉勒图案重审宣判无罪。2015年2月9日，赵志红一审被判死刑。 (09.02.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%91%BC%E6%A0%BC%E6%A1%88%E4%B8%93%E6%A1%88%E7%BB%84%E7%BB%84%E9%95%BF%E5%86%AF%E5%BF%97%E6%98%8E%E8%A2%AB%E6%A3%80%E5%AF%9F%E6%9C%BA%E5%85%B3%E5%B8%A6%E8%B5%B0/a-18129176" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">呼格案专案组组长冯志明被检察机关带走</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>18年前的一个命案被匆匆定罪、判决、执行死刑。现在内蒙古高法复查后发现是错案。当年办案人员接受调查。 (18.12.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%86%85%E8%92%99%E5%86%8D%E7%8E%B0%E9%94%99%E6%9D%80%E6%A1%88%E6%9C%89%E5%A4%9A%E5%B0%91%E7%94%9F%E5%91%BD%E5%8F%AF%E4%BB%A5%E9%87%8D%E6%9D%A5/a-17261631" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">内蒙再现“错杀案”：有多少生命可以重来</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据《法制晚报》报道，又一起与河北聂树斌案相近的案例浮出水面，17年前内蒙呼和浩特市青年呼格吉勒图被认定“猥亵杀人”后判处死刑；9年后本案真凶落网。但呼格吉勒图父母为子翻案多次受阻。 (29.11.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+<b>任职副厅长期间发生呼格吉勒图冤案</b></p>
+<p>
+赵黎平也是2012年习近平出任中共总书记以来，落马的第100只"老虎"(省部级高官)。赵黎平在任职内蒙古公安厅期间，曾经对外主推富有争议的"速决战"概念。他在接受《人民日报》等官媒采访时一度表示，维护国家安全、打击犯罪时，"如果打持久战、打消耗战的话必败无疑"，"最后我们公安机关没有威慑力，法律失去了起码的威慑力，社会必然要大乱。"他还说，国际上，相当多的命案都破不了，破案率不到60%，而内蒙古的命案破案率达95%，"有重大社会影响的案件100%必破，一个都不能留下，而且我要求在短时间内破。"</p>
+<p>
+正是在他任职内蒙古公安厅副厅长期间，内蒙古发生了呼格吉勒图冤案，呼格吉勒图被"从重从快"判处、执行死刑。而在多年之后，内蒙司法机关证实此系冤案，并在2014年宣布撤消原判、呼格吉勒图无罪。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hpp3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊大罢工 抗议退休金改革</a>
 </h2>
 <p>
@@ -279,7 +362,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HpYT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">抗议相伴 十二国签署TPP</a>
 </h2>
@@ -672,75 +755,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HoTq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜扬言发射卫星惹怒美日韩 中国吁平壤克制</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）朝鲜周二表示，近期计划发射卫星运载火箭，时间介于2月8日至2月25日之间。韩国政府周三呼吁平壤放弃进行发射卫星的计划，声称此举将严重违反联合国决议，并且"直接挑战"国际社会。</p>
-<p>
-日本首相安倍晋三谴责朝鲜的行为是"严重挑衅"，该国防卫大臣已经下令，若朝鲜的火箭有坠落于日本领土的可能性，应以地对空导弹予以击毁。</p>
-<p>
-联合国决议禁止朝鲜使用任何弹道导弹技术。朝鲜日前宣称在１月６日成功试爆氢弹，此举已经引发国际社会不满，并且正致力就制裁朝鲜的新决议达成一致。而朝鲜周二公布的"卫星"发射计划可能使其面临更严重的制裁。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19021962/19021594" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19021594_404,00.jpg" alt="Shinzo Abe Geste Japan Tokio " title="日本首相安倍晋三谴责朝鲜的行为是严重挑衅"></a>
-<p>日本首相安倍晋三谴责朝鲜的行为是"严重挑衅"</p>
-</div> 
-<p>
-首尔延世大学副教授鲁乐汉（John Delury）认为，这是个高端策略。"在等待（国际社会）对核试验做出全面回应前，干脆再进行一次火箭发射。朝鲜倾向于一起做这些事。"</p>
-<p>
-正极力呼吁对平壤采取强硬制裁手段的美国，已经在第一时间对平壤的火箭发射计划做出谴责。美国负责亚太事务的助理国务卿拉塞尔（Daniel Russel）批评这是"又一次令人震惊"的违反联合国决议的行为。"这促使人们更坚定支持联合国安理会采取行动，以及要求国际社会实行严格的额外制裁。"</p>
-<p>
-朝鲜周二正式知会包括国际海事组织（IMO）在内的三个联合国机构称，发射时间将在平壤时间上午7时至中午之间。而发射火箭的时间段则是在2月16日朝鲜领导人金正日的冥辰前后。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19021962/19021595" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19021595_404,00.jpg" alt="Cho Tae Yong Südkorea Seoul " title="韩国在一份声明中呼吁平壤立即取消发射火箭"></a>
-<p>韩国在一份声明中呼吁平壤立即取消发射火箭</p>
-</div> 
-<p>
-韩国在一份声明中呼吁平壤立即取消发射火箭，否则将因为威胁区域和平与稳定付出"严重代价"。</p>
-<p>
-在2012年12月朝鲜发射"银河3号"运载火箭将"光明星3号"卫星送上轨道后，联合国决议便收紧对朝鲜的制裁。朝鲜若再次发射火箭，将使已经因为如何制裁朝鲜核试验而意见分歧的国际社会陷入两难境地。</p>
-<p>
-<b>北京呼吁朝鲜保持克制</b></p>
-<p>
-中国外交部周三对于朝鲜发射火箭的计划也表达"严重关切"。其发言人陆慷在周三的例行记者会上呼吁朝鲜克制行为。陆慷指出："我们注意到有关报道，我们对此表示严重关切。中方认为，朝鲜本来应该拥有和平利用太空的权利，但当前朝方这一权利受到了安理会决议的限制。当前形势下，我们希望朝方在射星问题上保持克制，慎重行事，不要采取可能导致半岛局势进一步紧张升级的行动。"</p>
-<p>
-陆慷接着表示，"维护朝鲜半岛和平稳定是有关各方的共同责任，也符合各方共同利益。中方愿意与有关各方保持沟通协调，共同为维护半岛和本地区的和平稳定发挥建设性作用"。 </p>
-<p>
-首尔延世大学副教授鲁乐汉不确定中国是否会改变其立场。"对北京而言，核试验是比发射火箭更严重的事，所以无论美国作何种表态，我不认为中国的立场会有明确变化。"</p>
-<p>
-虽然朝鲜最高领导人金正恩拒绝放弃核野心已使中国耐心渐失，但北京的主要关切重点仍是避免朝鲜政权垮台，担忧在自家门前出现一个与美国结盟统一的朝鲜半岛。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19021962/19006469" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19006469_401,00.jpg" alt="China US Außenminister John Kerry mit Wang Yi" title="美国国务卿克里上周访问北京时曾就朝鲜问题向中国外长王毅施压"></a>
-<p>美国国务卿克里上周访问北京时曾就朝鲜问题向中国外长王毅施压</p>
-</div> 
-<p>
-美国国务卿克里上周访问北京时曾就朝鲜问题向中国外长王毅施压。虽然双方同意"加速努力"解决对联合国新制裁决议的分歧，但克里也承认，中美并未就具体该如何表态或行事达成一致。</p>
-<p>
-朝鲜自2013年初开始升级其西海卫星发射站，以容纳更大型、载荷力更大的远程火箭，但多数专家认为，平壤距离取得可靠的洲际弹道导弹技术还需要许多年的时间。</p>
-<p>
-根据朝鲜发给国际海事组织的火箭发射计划，此次的火箭发射与2012年12月类似，"银河3号"可能再次被选为运载火箭。火箭发射的第一阶段残骸预计将掉落在距离韩国西岸约200公里的黄海，第二阶段残骸则将落入菲律宾海。</p>
-
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HoTq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜欲发射卫星惹怒美日韩 中国吁平壤克制</a>
 </h2>
 <p>
 <p>
