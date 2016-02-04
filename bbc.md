@@ -69,7 +69,7 @@
 </h2>
 <p>日本家电厂商夏普4日召开董事会，董事长高桥兴三表示，将在未来一个月内决定“援助方案”对象，尽速达成协议。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160204_press_review" target="bbc-mirror">英媒：中国国企跨境并购案政治经济风险</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>越南媒体报道称，从昆明铁路局进口的约160节车厢大部分是有20年车龄的旧车厢。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/02/160204_twletter_election_parties" target="bbc-mirror">台湾来鸿：台湾首次完全政党轮替</a>
 </h2>
