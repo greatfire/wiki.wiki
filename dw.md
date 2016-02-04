@@ -82,7 +82,7 @@ EEW总部位于下萨克森州的黑尔姆斯特(Helmstedt)，有逾千名员工
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HprC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前内蒙古公安厅长被控谋杀提起公诉</a>
 </h2>
@@ -214,7 +214,7 @@ EEW总部位于下萨克森州的黑尔姆斯特(Helmstedt)，有逾千名员工
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hpft?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“Bobs新媒体大赛”寻找互联网时代的英雄</a>
 </h2>
