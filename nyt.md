@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160204/c04chinafrayer/" target="nyt-mirror">在Instagram上“放眼中国”</a>
+</h2>
+<p>两个常驻中国的摄影记者在Instagram上开设了一个集体账号，供中外记者交流传播，自由分享他们捕捉到的中国的不同侧面。但中国人需要翻墙才能看到。                Kevin Frayer/Getty Images                                北京——盖蒂图片社(Getty Images)的凯文·弗雷尔(Kevin Frayer)和法新社(Agence France-Presse)的弗雷德·杜福尔(Fred Dufour)是两名在中国生活的摄影师。去年6月，他们开设了一个集体Instagram帐号，用来展示在中国各地拍摄的照片和视频短片。这个帐号...</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160204/c04chinaconvict/" target="nyt-mirror">呼格吉勒图案引争议：中国拒绝严惩冤案制造者</a>
 </h2>
 <p>20年前内蒙古一桩强奸杀人案被裁定为冤案后，当局仅给予涉事官员记过、警告等处分，引发争议。中国近年来加大纠正冤假错案力度，但拒绝严惩冤案制造者。                Agence France-Presse — Getty Images                2014年，呼格吉勒图的父母在内蒙古呼和浩特接受采访。                                    Agence France-Presse — Getty Images                    2015年，赵志红（中）因系列强奸杀人案而被审判。                  ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20151216/t16otr/" target="nyt-mirror">2016年流行色组合有怎样的政治意味</a>
 </h2>
 <p>“色彩权威”潘通公司首次将粉水晶和宁静蓝天这两种颜色的组合列为流行色，体现了性别平等和流动的概念。性别界限的加速模糊化正在从卫生间标志、时装秀，扩大到时尚界。                -                与以往不同，潘通首次选择两种颜色的组合作为2016年的年度色彩：粉水晶和宁静蓝天。                                    -                    潘通的年度色彩已经体现在（左起）Delpozo2015秋季系列中；Harper's Bazaar2015年9月刊封面上；以及妮基·米纳杰在全美音乐奖上的晚礼服上。         ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160203/c03db-syngenta/" target="nyt-mirror">中国海外收购第一大单：中国化工拟购瑞士公司</a>
-</h2>
-<p>国企中国化工集团收购瑞士农业化工公司先正达的谈判接近尾声，如果成交，这将是中国公司收购外国公司规模最大的一次。交易估计可达430亿美元。                Daniel Acker/Bloomberg                伊利诺伊州普林斯顿，农场经理助理马特·威基在先正达杂交玉米种子的幼苗之间掘土。                据知情人士爆料，中国国有的中国化工集团收购先正达公司(Syngenta)的谈判接近尾声，如果成功，将是中国公司收购外国公司的规模最大的一宗交易。先正达是瑞士农业化工巨头。一名知情人士说，该公司在这宗交易中很可能估值在430亿美元左右。这些不愿具名...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
