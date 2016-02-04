@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_is_commanders_libya" target="bbc-mirror">“伊斯兰国”高级指挥官“正藏身利比亚”</a>
+</h2>
+<p>利比亚高级情报官员表示，几名“伊斯兰国”组织的高级指挥官最近几个月已从伊拉克和叙利亚前往利比亚。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160204_tpp_trade_deal_signed" target="bbc-mirror">TPP协议正式签署  奥巴马称“订立规则者仍是美国”</a>
+</h2>
+<p>TPP协议的正式签署意味着去年10月各国商定的协议内容得到正式确定。但这一协议仍有待各国国会的批准。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160203_uk_eu_package" target="bbc-mirror">欧盟同英国关系改革方案引起巨大争议</a>
 </h2>
 <p>英国即将就是否留在欧盟举行全民共投，而欧盟提出的改革方案被认为是为了避免英国成为第一个退出欧盟的国家而采取的措施。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160203_backgroud_china_pla_reform" target="bbc-mirror">新闻背景：完成新一轮洗牌后的中国军队及将领</a>
 </h2>
 <p>随着军委、战区、军种的机构及主要负责将领全部调整到位，中国军队已完成了新一轮的洗牌。最后一名到位的是转任转任军事科学院院长的原南京军区司令员蔡英挺。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2016/02/160203_china_watch_movie" target="bbc-mirror">透视中国：《老炮儿》折射出社会变迁</a>
-</h2>
-<p>去年岁末推出的电影《老炮儿》赢得一片叫好声，对于《老炮儿》表现的“人活一口气”的精神的不同议论反映出不同的政治标准。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160203_jump_start_entrepreneur_china" target="bbc-mirror">特写：创业激情能否安渡资本寒冬？</a>
-</h2>
-<p>“大众创业，万众创新”成为了推动经济继续前行的“双引擎之一”，也在多数年轻人中掀起了一股创业潮。但投资人眼里的资本寒冬并未结束，他们手里不是没钱，是创业市场缺乏好项目。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
