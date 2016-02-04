@@ -21,7 +21,7 @@
 </h2>
 <p>中纪委官方网站披露, 前省委副书记、省长魏宏因为严重违纪问题被降为副厅级非领导职务。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160204_fooc_migrant_crisis" target="bbc-mirror">记者来鸿：德国—难民危机是危是机？</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>TPP协议的正式签署意味着去年10月各国商定的协议内容得到正式确定。但这一协议仍有待各国国会的批准。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160204_tpp_trade_deal_signed" target="bbc-mirror">TPP协议签署  奥巴马称“订立规则者仍是美国”</a>
 </h2>
 <p>TPP协议的正式签署意味着去年10月各国商定的协议内容得到正式确定。但这一协议仍有待各国国会的批准。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160203_uk_eu_package" target="bbc-mirror">欧盟同英国关系改革方案引起巨大争议</a>
 </h2>
