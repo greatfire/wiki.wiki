@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160204_eu_uk_deal" target="bbc-mirror">欧盟成员国普遍不满与英国关系改革方案</a>
+</h2>
+<p>英国首相卡梅伦和欧洲理会主席图斯克达成的有关欧盟与英国关系的欧盟改革计划不仅在英国受到强烈批评，也令所有其他欧盟成员国感到不满。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_india_navies_review" target="bbc-mirror">印度举行海上阅舰式 50国舰船参加</a>
 </h2>
 <p>印度开始举行国际海上阅舰式，来自50个国家的海军舰队船舰齐聚印度东部海岸。印度正寻求扩大在这个地区的影响力。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>美国与环太平洋等12个国家2月4日签署“跨太平洋伙伴关系协定”（TPP，Trans-Pacific Partnership）。哪个国家获益最大？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_syria_donors_conference" target="bbc-mirror">援助叙利亚伦敦大会承诺提供紧急援助</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>联合国工作组裁定维基解密创办人阿桑奇被“强制拘禁”，但英国警方表示此裁定并无法律约束力。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160204_taiwan_sharp" target="bbc-mirror">台湾鸿海提案60亿美金收购日本夏普电子</a>
 </h2>
@@ -123,17 +129,11 @@
 </h2>
 <p>中纪委官方网站披露, 前省委副书记、省长魏宏因为严重违纪问题被降为副厅级非领导职务。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_syria_china" target="bbc-mirror">中国呼吁叙利亚和谈各方拿出诚意</a>
 </h2>
 <p>叙利亚人道捐助大会在伦敦召开之际，和谈却暂停，中国外交部表示和谈是解决问题的唯一途径，呼吁各方显示诚意。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160204_fooc_migrant_crisis" target="bbc-mirror">记者来鸿：德国—难民危机是危是机？</a>
-</h2>
-<p>去年逾百万人在德国避难。政客忙着找对策，也有人在忙着赚大钱。难民潮短期内能否提升经济？长远看能否化解人口定时炸弹？</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
