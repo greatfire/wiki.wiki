@@ -81,7 +81,7 @@
 </h2>
 <p>有评论赞扬教皇采取“仁慈的地缘政治”方式解决中国崛起带来的挑战，也有人批评教皇对于宗教和信仰自由问题“完全沉默”，还有消息说梵蒂冈已经同北京改善关系。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_nkorea_missile_launch_skorea" target="bbc-mirror">韩国：“已做好应对朝鲜试射飞弹的准备”</a>
 </h2>
