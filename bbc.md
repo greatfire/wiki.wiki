@@ -21,7 +21,7 @@
 </h2>
 <p>在1月初实施核子试验后，朝鲜当局又公开表示可能在8到25日间“试射人造卫星”，东北亚各国认为这可能是飞弹试射，使局势陷入紧绷。韩国政府表示，已做好包括拦截及行驶自卫权等因应准备。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_syria_talks" target="bbc-mirror">日内瓦叙利亚和谈暂停　双方互相指责</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>阿尔巴尼亚准备举行拍卖会，拍卖40架前的苏联和中国战斗机和军用直升机，拍卖起价8572美元。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160203_us_philippines_china" target="bbc-mirror">美国称对美菲南海联合巡逻持开放态度</a>
 </h2>
