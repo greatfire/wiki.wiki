@@ -36,7 +36,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HpU1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国特使宣布“暂停”叙利亚和谈</a>
 </h2>
@@ -74,7 +74,7 @@
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HpTG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国化工天价买瑞企 破海外收购纪录</a>
 </h2>
