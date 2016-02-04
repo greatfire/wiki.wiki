@@ -21,7 +21,7 @@
 </h2>
 <p>中纪委官方网站披露, 前省委副书记、省长魏宏因为严重违纪问题被降为副厅级非领导职务。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160204_fooc_migrant_crisis" target="bbc-mirror">记者来鸿：德国—难民危机是危是机？</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>利比亚高级情报官员表示，几名“伊斯兰国”组织的高级指挥官最近几个月已从伊拉克和叙利亚前往利比亚。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160204_tpp_trade_deal_signed" target="bbc-mirror">TPP协议正式签署  奥巴马称“订立规则者仍是美国”</a>
 </h2>
