@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_pope_francis_china_talk_reax" target="bbc-mirror">教皇方济各对中国“仁慈”谈话引发争议</a>
+</h2>
+<p>有评论赞扬教皇采取“仁慈的地缘政治”方式解决中国崛起带来的挑战，也有人批评教皇对于宗教和信仰自由问题“完全沉默”，还有消息说梵蒂冈已经同北京改善关系。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_nkorea_missile_launch_skorea" target="bbc-mirror">韩国：“已做好应对朝鲜试射飞弹的准备”</a>
 </h2>
 <p>在1月初实施核子试验后，朝鲜当局又公开表示可能在8到25日间“试射人造卫星”，东北亚各国认为这可能是飞弹试射，使局势陷入紧绷。韩国政府表示，已做好包括拦截及行驶自卫权等因应准备。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_zika_us_west" target="bbc-mirror">美国发现兹卡病例 “通过性行为”传染</a>
 </h2>
 <p>美国报道了一个通过性行为、而非蚊子叮咬传染兹卡病毒的罕见病例。澳大利亚和爱尔兰也发现兹卡病例。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160203_fooc_libya_gaddfi" target="bbc-mirror">记者来鸿：身边人讲述卡扎菲放纵淫欲</a>
-</h2>
-<p>美国考虑军事干预利比亚，遏制IS。推翻卡扎菲将近五年，当时现场报道的记者重返故地，遇到上校当年的个人摄影师……</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
