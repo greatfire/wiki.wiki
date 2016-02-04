@@ -32,7 +32,7 @@
 </h2>
 <p>随着申请留学的中国学生迅猛增加，脱颖而出的难度越来越大。甚至SAT近满分的学生，都被多所名校拒录。作者担任留学申请顾问多年，他分析成功的国际化教育是怎样的。                Charlie Mahoney for The New York Times                随着中国学生申请外国大学人数的迅猛增加，他们脱颖而出的难度也越来越大。留学潮中的国际化教育格外受人关注。                去年底在北京举办了一次由一家中国国际教育机构和一家互联网站共同主办的国际学校发展大会。这次会议旨在见证中国国际化教育的过去并展望未来，参加者多为国际教育界业内人士。在会...</p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160204/c04china/" target="nyt-mirror">逃亡中国记者称自愿回国接受调查</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>两个常驻中国的摄影记者在Instagram上开设了一个集体账号，供中外记者交流传播，自由分享他们捕捉到的中国的不同侧面。但中国人需要翻墙才能看到。                Kevin Frayer/Getty Images                                北京——盖蒂图片社(Getty Images)的凯文·弗雷尔(Kevin Frayer)和法新社(Agence France-Presse)的弗雷德·杜福尔(Fred Dufour)是两名在中国生活的摄影师。去年6月，他们开设了一个集体Instagram帐号，用来展示在中国各地拍摄的照片和视频短片。这个帐号...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160204/c04chinaconvict/" target="nyt-mirror">呼格吉勒图案引争议：中国拒绝严惩冤案制造者</a>
 </h2>
