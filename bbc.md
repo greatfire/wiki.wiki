@@ -33,7 +33,7 @@
 </h2>
 <p>英国即将就是否留在欧盟举行全民共投，而欧盟提出的改革方案被认为是为了避免英国成为第一个退出欧盟的国家而采取的措施。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_myanmar_suu_kyi_president" target="bbc-mirror">昂山素季“不急于提名总统人选”引发揣测</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>BBC记者Katty Kay介绍说，美国总统候选人获得党内提名的初选从2月1日开始，这是个复杂的过程，需要数月时间才能产生结果。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160203_china_economy" target="bbc-mirror">美财长雅各布·卢敦促中国金融政策透明</a>
 </h2>
