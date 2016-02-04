@@ -45,7 +45,7 @@
 </h2>
 <p>利比亚高级情报官员表示，几名“伊斯兰国”组织的高级指挥官最近几个月已从伊拉克和叙利亚前往利比亚。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160204_tpp_trade_deal_signed" target="bbc-mirror">TPP协议正式签署  奥巴马称“订立规则者仍是美国”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>缅甸全国民主联盟领导人昂山素季表示，她不急于提名新总统人选，引发揣测，她可能设法暂停宪法中禁止她担任总统的条款。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_un_korea_satellite" target="bbc-mirror">联合国秘书长潘基文促朝鲜放弃发射卫星</a>
 </h2>
