@@ -21,7 +21,7 @@
 </h2>
 <p>中纪委官方网站披露, 前省委副书记、省长魏宏因为严重违纪问题被降为副厅级非领导职务。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160204_fooc_migrant_crisis" target="bbc-mirror">记者来鸿：德国—难民危机是危是机？</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>英国即将就是否留在欧盟举行全民共投，而欧盟提出的改革方案被认为是为了避免英国成为第一个退出欧盟的国家而采取的措施。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_myanmar_suu_kyi_president" target="bbc-mirror">昂山素季“不急于提名总统人选”引发揣测</a>
 </h2>
