@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160204_health_world_cancer_day" target="bbc-mirror">世界癌症日：你对中国与全球癌症知多少？</a>
+</h2>
+<p>根据最新研究，中国去年约有430万人确诊癌症，另外280万人因癌症去世。其中，肺癌在中国是众多癌症之中的头号杀手。</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_vietnam_china_train" target="bbc-mirror">越南铁路官员进口中国旧车厢被撤职</a>
+</h2>
+<p>越南媒体报道称，从昆明铁路局进口的约160节车厢大部分是有20年车龄的旧车厢。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_us_cater_trump" target="bbc-mirror">美国前总统卡统:希望特朗普在共和党出线</a>
+</h2>
+<p>美国前总统吉米·卡特周三在伦敦英国上议院发表演说，演讲主旨为Guinea worm disease(麦地那龙线虫病)在全球的治理及进展。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160204_business_shell_job_cuts" target="bbc-mirror">油价下跌利润下滑 壳牌石油裁员1万</a>
 </h2>
 <p>国际油企荷兰皇家壳牌石油在经历了13年来最严重的利润下滑后，宣布裁员1万人。</p>
@@ -57,7 +75,7 @@
 </h2>
 <p>为了防备朝鲜从下周一开始可能发射的弹道导弹落在日本，日本正在向发射轨迹附近的冲绳县石垣岛和宫古岛派遣迎击导弹部队，以便在下周一之前完成所有必要的防卫态势。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_pope_francis_china_talk_reax" target="bbc-mirror">教皇方济各对中国“仁慈”谈话引发争议</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_luxembourg_space_mining" target="bbc-mirror">卢森堡政府决定支持太空小行星矿业开发</a>
 </h2>
 <p>卢森堡政府顾问多尔丹说，开发太空矿业已经不再仅仅是科学幻想小说的内容，因为在小行星上着陆并取回材料的技术已经基本得到证明。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160203_albania_planes_sale" target="bbc-mirror">阿尔巴尼亚拟出售前苏联和中国军机</a>
-</h2>
-<p>阿尔巴尼亚准备举行拍卖会，拍卖40架前的苏联和中国战斗机和军用直升机，拍卖起价8572美元。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160203_us_philippines_china" target="bbc-mirror">美国称对美菲南海联合巡逻持开放态度</a>
-</h2>
-<p>美国驻菲律宾大使表示，美国对联合巡逻南海的可能性持开放态度，强调美国将继续在有争议水域行使“航行自由”权利。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160203_vd_us_primary_explainer" target="bbc-mirror">视频：美国总统初选是如何进行的？</a>
-</h2>
-<p>BBC记者Katty Kay介绍说，美国总统候选人获得党内提名的初选从2月1日开始，这是个复杂的过程，需要数月时间才能产生结果。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
