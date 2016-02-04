@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160204/t04uberorganizing/" target="nyt-mirror">承包商还是雇员？优步司机争取权益</a>
+</h2>
+<p>随着网络零工经济的快速增长，Uber和其他平台的从业人员感到并没有获得自主权，反而受到日益强大的公司的摆布。有些从业者开始联合起来，争取更加公平的劳工待遇。                Luke Johnson for The New York Times                一个优步司机在佛罗里达州坦帕一个夜生活区揽活，他的车上写着抗议优步政策的标语。                                    Luke Johnson for The New York Times                    在近日的一次抗议活动前，佛罗里达州坦帕的前优步司机...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160204/c04uberorganizing/" target="nyt-mirror">承包商还是雇员？优步司机争取权益</a>
 </h2>
 <p>随着网络零工经济的快速增长，Uber和其他平台的从业人员感到并没有获得自主权，反而受到日益强大的公司的摆布。有些从业者开始联合起来，争取更加公平的劳工待遇。                Luke Johnson for The New York Times                一个优步司机在佛罗里达州坦帕一个夜生活区揽活，他的车上写着抗议优步政策的标语。                                    Luke Johnson for The New York Times                    在近日的一次抗议活动前，佛罗里达州坦帕的前优步司机...</p>
@@ -134,17 +140,11 @@
 </h2>
 <p>希拉里·克林顿在艾奥瓦州以史上罕见的微小优势险胜伯尼·桑德斯，考虑到上次竞选她在该州名列第三，这仍不失为重大胜利。而且希拉里在其他更关键的州仍然有优势。得梅因——据美联社(Associated Press)等新闻机构报道，希拉里·克林顿(Hillary Clinton)成为艾奥瓦州本周二预选会的赢家。最终计票结果显示，她险胜佛蒙特州参议员伯尼·桑德斯(Bernie Sanders)。从艾奥瓦州民主党公布的最终结果来看，希拉里获得了该州的700.59个“代表当量”(delegate equivalents)——这是艾奥瓦州用来代表候选人预选得票份额的一个术语。桑德斯获得了696.82个代表当量，...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/art/20160203/t03iht-reyburn01/" target="nyt-mirror">2016将是艺术市场的好年份还是坏年份</a>
 </h2>
 <p>随着中国、俄罗斯的经济放缓，2016年的艺术品市场充满了不确定性。佳士得和苏富比在2015年的业绩都比2014年有所下降。艺术品是否还是明智的投资对象？                    2016 Estate of Pablo Picasso/Artists Rights Society (ARS), New York                    巴勃罗·毕加索1935年的习作《女人头像》，画的是他的情人玛丽-泰蕾兹·沃尔特。                                        Peter Doig. All Rights Reserved, DACS...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160203/c03military/" target="nyt-mirror">美国计划增加对欧军费开支以遏制俄罗斯</a>
-</h2>
-<p>美国政府官员称，奥巴马计划申请逾34亿美元的2017年对欧军事开支预算，以大幅加强在北约的中东欧成员国的武器装备。此举意在遏制俄罗斯进一步进犯该地区。                Bryan Denton for The New York Times                去年的一次演习中，立陶宛士兵检查美国陆军斯特赖克装甲车。波罗的海三国立陶宛、爱沙尼亚、拉脱维亚，以及其他一些北约成员国，一直要求美国发表会给予军事支持的声明。                华盛顿——奥巴马总统计划大幅增加在北约的中东欧成员国部署的重型武器、装甲车辆等装备。奥巴马政府官员说，此举的目的是遏制俄罗斯，...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
