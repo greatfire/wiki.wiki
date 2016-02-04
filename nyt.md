@@ -50,7 +50,7 @@
 </h2>
 <p>两个常驻中国的摄影记者在Instagram上开设了一个集体账号，供中外记者交流传播，自由分享他们捕捉到的中国的不同侧面。但中国人需要翻墙才能看到。                Kevin Frayer/Getty Images                                北京——盖蒂图片社(Getty Images)的凯文·弗雷尔(Kevin Frayer)和法新社(Agence France-Presse)的弗雷德·杜福尔(Fred Dufour)是两名在中国生活的摄影师。去年6月，他们开设了一个集体Instagram帐号，用来展示在中国各地拍摄的照片和视频短片。这个帐号...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160204/c04letters/" target="nyt-mirror">那些白色恐怖时代的狱中家书</a>
 </h2>
@@ -140,7 +140,7 @@
 </h2>
 <p>为庆祝中国新年，萨克拉门托国王队在主场为球迷准备了免费的猴年T恤。但正值黑人历史月，这一举动引发了队中黑人球员的抗议，最终球队临时撤掉了所有的T恤。                Rich Pedroncelli/Associated Press                在周一在萨克拉门托举行的一场篮球赛中，密尔沃基雄鹿队后卫拉沙德·沃恩（左）拦下萨克拉门托国王队后卫拉琼·龙多的进球。原本要赠送的免费T恤在当天被撤下。                在同一时间庆祝两种文化活动，可能会引发争议，本周萨克拉门托国王(Sacramento Kings)篮球队得到了这方面的教训。周一晚上，国王队...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160203/t03yahoo/" target="nyt-mirror">雅虎将裁员15%，重新考虑出售核心资产</a>
 </h2>
