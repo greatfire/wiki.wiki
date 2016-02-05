@@ -93,7 +93,7 @@
 </h2>
 <p>北京与台北热线再次通话。国台办主任张志军说两岸关系未来不明朗；陆委会主委夏立言则说选举基本上与两岸政策因素无关。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_china_tianjin_blast_investigation" target="bbc-mirror">天津港大爆炸“是重大生产安全事故”</a>
 </h2>
