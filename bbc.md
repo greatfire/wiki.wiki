@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160205_world_zimbabwe_drought" target="bbc-mirror">津巴布韦宣告承认全国遭遇严重旱灾</a>
+</h2>
+<p>津巴布韦宣布全国严重旱灾；BBC记者报道：除粮食外，烟草和棉花生产也遭沉重打击。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_china_tianjin_blast_investigation" target="bbc-mirror">天津港大爆炸“是重大生产安全事故”</a>
 </h2>
 <p>中国国务院调查组认定，去年天津港“8·12”火灾爆炸事故“是一起特别重大生产安全责任事故”。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>中资涌入引发一定担心：中国这是要掌控美国经济？来试一回吧，从穿衣吃饭、到娱乐交友……在纽约能否仅靠中国产品过活？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_china_illegal_fundraising" target="bbc-mirror">中国国务院要求地方政府打击非法集资</a>
 </h2>
@@ -93,13 +99,13 @@
 </h2>
 <p>美国民主党总统候选人希拉里·克林顿与伯尼·桑德斯在新罕布什尔州举行的电视论坛上首次进行一对一的辩论交锋。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_china_retired_officials_party_rule" target="bbc-mirror">中共组织部：离退休干部党员要守规矩不信教</a>
 </h2>
 <p>中组部负责人称，离退休干部党员应做到“树立纪律和规矩意识，验收政治纪律和政治规矩”；“不能信仰宗教、不能参加宗教活动”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_poland_crash_investigate" target="bbc-mirror">波兰重新调查前总统专机俄罗斯坠毁原因</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_renminbi_dollar_dominance" target="bbc-mirror">美智库称人民币不可能在10年内取代美元</a>
 </h2>
 <p>美国“美中经济与安全评估委员会”发表报告说，人民币将在未来10年占据日元、欧元和英镑的失地，同时“小幅度侵蚀”美元地位。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160204_vid_tpp_winners_losers" target="bbc-mirror">视频：哪个国家从TPP获益最多？</a>
-</h2>
-<p>美国与环太平洋等12个国家2月4日签署“跨太平洋伙伴关系协定”（TPP，Trans-Pacific Partnership）。哪个国家获益最大？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
