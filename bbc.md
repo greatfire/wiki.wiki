@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160205_fooc_chinese_goods_us" target="bbc-mirror">记者来鸿：在纽约靠“中国制造”过一天</a>
+</h2>
+<p>中资涌入引发一定担心：中国这是要掌控美国经济？来试一回吧，从穿衣吃饭、到娱乐交友……在纽约能否仅靠中国产品过活？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_china_illegal_fundraising" target="bbc-mirror">中国国务院要求地方政府打击非法集资</a>
 </h2>
 <p>中国官方逮捕了20多名被指组织庞氏骗局嫌疑人后，中国国务院发布防范和处置非法集资工作的官方意见，要求地方政府依法打击非法集资。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_un_assange" target="bbc-mirror">联合国工作组裁定：阿桑奇被强制拘禁</a>
 </h2>
 <p>联合国工作组裁定维基解密创办人阿桑奇被“强制拘禁”，但英国警方表示此裁定并无法律约束力。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160204_taiwan_sharp" target="bbc-mirror">台湾鸿海提案60亿美金收购日本夏普电子</a>
-</h2>
-<p>日本家电厂商夏普4日召开董事会，董事长高桥兴三表示，将在未来一个月内决定“援助方案”对象，尽速达成协议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
