@@ -21,7 +21,13 @@
 </h2>
 <p>中国国务院调查组认定，去年天津港“8·12”火灾爆炸事故“是一起特别重大生产安全责任事故”。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160205_coc_china_cancer_crisis" target="bbc-mirror">大家谈中国：你对中国与全球癌症知多少？</a>
+</h2>
+<p>防癌成为国人“生命保卫战”中的“大决战”。可是“决战”并没有“决胜”，关键就是找不到高效的“救生之路”。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160205_fooc_chinese_goods_us" target="bbc-mirror">记者来鸿：在纽约靠“中国制造”过一天</a>
 </h2>
@@ -39,7 +45,7 @@
 </h2>
 <p>拉加德表示，中国向更慢但更可持续的经济增长转型将产生一定溢出效应，继续冲击全球石油和大宗商品出口国，增加对IMF和其他国际机构的融资需求。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_hongkong_booksellers_xi_book" target="bbc-mirror">香港铜锣湾书店事件：涉习近平新书作者现身</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160204_hongkong_booksellers_mainland" target="bbc-mirror">铜锣湾书店案：另三名员工在内地“接受审查”</a>
 </h2>
 <p>若证实“桂姓人士”为桂民海，这说明，截至目前，涉及香港铜锣湾书店案件的五人下落都已明确。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/02/160204_bbc_topgear_leblanc" target="bbc-mirror">美国演员勒布朗将参加BBC汽车秀主持</a>
-</h2>
-<p>美国喜剧演员马特·勒布朗（Matt LeBlanc）将在BBC的《疯狂汽车秀》（Top Gear）节目中担任共同主持。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
