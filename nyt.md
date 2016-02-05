@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160205/c05chinachips/" target="nyt-mirror">中国开发微芯片技术，美国疑虑重重</a>
+</h2>
+<p>中国公司欲收购飞利浦旗下从事汽车和发光二极管业务的子公司，该计划近日因美国的反对落空。发光二极管涉及氮化镓，这种材料在军事和太空领域应用广泛。                The Yomiuri Shimbun, via Associated Press Images                “爱国者先进能力-3”导弹拦截装置等先进武器之中，使用的半导体都是用一种叫氮化镓的材料。这种材料少有人知，但却越来越重要。中国据说想掌握生产氮化镓芯片的技术。                                    Imaginechina                    金沙...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160205/cc05serials-shell/" target="nyt-mirror">长篇连载合辑</a>
 </h2>
 <p>纽约时报中文网将长篇专题报道以连载形式陆续刊出，和你分享传奇华人虾仔、拉登死亡之谜、终极武器红水银、最后的达赖喇嘛等精彩故事，欢迎持续关注。                Jen Siska                2007年，绰号“虾仔”的周国祥，在致公堂总部。                纽约时报中文网连载故事合辑荟萃了时报的长篇报道，和你分享传奇华人虾仔、拉登死亡之谜、终极武器红水银、最后的达赖喇嘛等精彩故事。点击这里进入合辑。相关文章:纽约时报中文网 国际纵览...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160204/c04taiwan/" target="nyt-mirror">台湾的白色恐怖记忆：迟到60年的绝笔家书</a>
 </h2>
 <p>白色恐怖时期，上千名被指控为中共从事间谍活动的台湾人被处决。近年来遇害者的临终信件重现人间。这些信件不仅是历史的记录，更是逝者临终前对孩子和伴侣的爱意表达。                Billy H.C. Kwok for The New York Times                郭素珍正在台北料理她的花园。她的父亲于1952年在台湾政治迫害行动中被处决。                                    Billy H.C. Kwok for The New York Times                    白色恐怖受害人刘耀廷在狱中自制的相册。相...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160204/c04chinaconvict/" target="nyt-mirror">呼格吉勒图案引争议：中国拒绝严惩冤案制造者</a>
-</h2>
-<p>20年前内蒙古一桩强奸杀人案被裁定为冤案后，当局仅给予涉事官员记过、警告等处分，引发争议。中国近年来加大纠正冤假错案力度，但拒绝严惩冤案制造者。                Agence France-Presse — Getty Images                2014年，呼格吉勒图的父母在内蒙古呼和浩特接受采访。                                    Agence France-Presse — Getty Images                    2015年，赵志红（中）因系列强奸杀人案而被审判。                  ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
