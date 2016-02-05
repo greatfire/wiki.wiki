@@ -57,7 +57,7 @@
 </h2>
 <p>传闻说铜锣湾书店五名相关人士失踪与一本描述习近平私生活的书有关。BBC记者刘林报道：</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160205_uk_taiwan" target="bbc-mirror">台湾：英国对连署回应不损独立国家事实</a>
 </h2>
