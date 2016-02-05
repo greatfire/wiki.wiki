@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_taiwan_japan_hon-hai_sharp" target="bbc-mirror">夏普选择鸿海度量日本社会价值观</a>
+</h2>
+<p>日本大型电机公司夏普（Sharp）董事会决定接受台湾大型电机企业鸿海7000亿日元（约60亿美元）援助。鸿海董事长郭台铭周五（2月5日）说：“希望今天下午两、三点前后就能签署最终合约”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160205_hk_flower_market" target="bbc-mirror">视频：香港猴年春节花市</a>
 </h2>
 <p>一年一度的香港年宵市场已拉开帷幕。位于市区的为多利亚公园是全港最大的年宵市场，今年有近2000多个摊位的年货和花卉供市民和游客选择。其中，花市吸引了不少目光。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/02/160204_twletter_election_parties" target="bbc-mirror">台湾来鸿：台湾首次完全政党轮替</a>
 </h2>
 <p>台湾新一届的立法委员本周宣誓就职，并选出民进党籍的正副立法院长。伴随着五月马英九政府任期届满即将失去的行政权，标志出台湾从1949年以来国民党被首度完全政党轮替。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_us_cater_trump" target="bbc-mirror">美国前总统卡统:希望特朗普在共和党出线</a>
-</h2>
-<p>美国前总统吉米·卡特周三在伦敦英国上议院发表演说，演讲主旨为Guinea worm disease(麦地那龙线虫病)在全球的治理及进展。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
