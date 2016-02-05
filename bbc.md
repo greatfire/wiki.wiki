@@ -21,7 +21,7 @@
 </h2>
 <p>英国首相卡梅伦在2016年农历猴年新春之际发表拜年贺辞。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160205_uk_taiwan" target="bbc-mirror">英国官方回应“承认台湾为国家”连署案</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>中资涌入引发一定担心：中国这是要掌控美国经济？来试一回吧，从穿衣吃饭、到娱乐交友……在纽约能否仅靠中国产品过活？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160205_ukpress_xi_financial_scams" target="bbc-mirror">英媒：金融骗案为习近平带来政治烦恼</a>
 </h2>
