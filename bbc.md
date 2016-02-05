@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160205_skorea_china_nkorea" target="bbc-mirror">朴槿惠与习近平通话吁中方协助制裁朝鲜</a>
+</h2>
+<p>韩国总统朴槿惠同国家主席习近平通电话，双方对话45分钟，朴槿惠呼吁中方支持联合国安理会制裁朝鲜的决议。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160205_scotland_china_tourism" target="bbc-mirror">苏格兰开会讨论如何吸引更多中国游客</a>
 </h2>
 <p>一批专家正在爱丁堡开会，讨论苏格兰及其首府应该如何更好地打入中国这个全球利润最丰厚的旅游市场。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160205_ukpress_xi_financial_scams" target="bbc-mirror">英媒：金融骗案为习近平带来政治烦恼</a>
 </h2>
 <p>《经济学人》杂志探讨e租宝等同类金融诈骗对习近平带来的问题；《每日电讯报》分析最近美元下跌是“中国的及时雨”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_china_illegal_fundraising" target="bbc-mirror">中国国务院要求地方政府打击非法集资</a>
-</h2>
-<p>中国官方逮捕了20多名被指组织庞氏骗局嫌疑人后，中国国务院发布防范和处置非法集资工作的官方意见，要求地方政府依法打击非法集资。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
