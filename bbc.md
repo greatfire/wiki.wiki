@@ -45,7 +45,7 @@
 </h2>
 <p>英国首相卡梅伦在欧盟改革计划问题上获得丹麦支持。首相拉斯姆森表示，停止对移民发放福利是“可以理解和接受的”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160205_taiwan_madonna_flag" target="bbc-mirror">麦当娜台北演唱披青天白日旗引发热议</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>英国首相卡梅伦在2016年农历猴年新春之际发表拜年贺辞。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160205_vid_hk_bookstore" target="bbc-mirror">视频：新书“作者”呼吁释放香港书店五人</a>
 </h2>
