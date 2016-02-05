@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_china_illegal_fundraising" target="bbc-mirror">中国国务院要求地方政府打击非法集资</a>
+</h2>
+<p>中国官方逮捕了20多名被指组织庞氏骗局嫌疑人后，中国国务院发布防范和处置非法集资工作的官方意见，要求地方政府依法打击非法集资。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160205_lagarde_imf_comment_china_economy" target="bbc-mirror">拉加德：中国可避免硬着陆  但转型会冲击市场</a>
 </h2>
 <p>拉加德表示，中国向更慢但更可持续的经济增长转型将产生一定溢出效应，继续冲击全球石油和大宗商品出口国，增加对IMF和其他国际机构的融资需求。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_taiwan_japan_hon-hai_sharp" target="bbc-mirror">夏普选择鸿海度量日本社会价值观</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>波兰宣布，政府就前总统卡钦斯基所乘专机在俄罗斯西部坠毁原因重新展开调查。那次事件导致波兰总统和其他95人丧生。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_greece_strike_police" target="bbc-mirror">希腊举行全国大罢工抗议退休金改革计划</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160204_health_world_cancer_day" target="bbc-mirror">世界癌症日：你对中国与全球癌症知多少？</a>
 </h2>
 <p>根据最新研究，中国去年约有430万人确诊癌症，另外280万人因癌症去世。其中，肺癌在中国是众多癌症之中的头号杀手。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_vietnam_china_train" target="bbc-mirror">越南铁路官员进口中国旧车厢被撤职</a>
-</h2>
-<p>越南媒体报道称，从昆明铁路局进口的约160节车厢大部分是有20年车龄的旧车厢。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
