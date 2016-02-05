@@ -81,7 +81,7 @@
 </h2>
 <p>日本家电厂商夏普4日召开董事会，董事长高桥兴三表示，将在未来一个月内决定“援助方案”对象，尽速达成协议。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160204_press_review" target="bbc-mirror">英媒：中国国企跨境并购案政治经济风险</a>
 </h2>
