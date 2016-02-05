@@ -21,7 +21,7 @@
 </h2>
 <p>英国首相卡梅伦在2016年农历猴年新春之际发表拜年贺辞。</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160205_uk_taiwan" target="bbc-mirror">英国官方回应“承认台湾为国家”连署案</a>
 </h2>
