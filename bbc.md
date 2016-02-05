@@ -99,7 +99,7 @@
 </h2>
 <p>越南媒体报道称，从昆明铁路局进口的约160节车厢大部分是有20年车龄的旧车厢。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/02/160204_twletter_election_parties" target="bbc-mirror">台湾来鸿：台湾首次完全政党轮替</a>
 </h2>
