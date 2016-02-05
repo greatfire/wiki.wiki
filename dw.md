@@ -17,6 +17,37 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HqPI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：媒体自由与失踪的书商</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）过去数月，这一事件一直受到香港人关注。一家对中国政府持批评态度的书店多名工作人员先后失踪。“铜锣湾书店”以出售对中共领导人持批评态度的书籍闻名。新近计划出版的一本书显然与中国国家主席习近平的感情生活有关。</p>
+
+<p>
+如今，中国警方首次承认，去年失踪的工作人员中有三人在内地被拘押。在一封致香港警方的信中，中国南方省份广东警方写道：三人因“在内地从事违法犯罪活动”被拘押，“现正接受审查”。此前已有消息披露，另外两名工作人员被关押在内地。</p>
+
+<p>
+<strong>来自内地的特工？</strong></p>
+
+<p>
+失踪案此前引发外界猜测，内地特工可能从香港劫持了书店工作人员。英国于1997年将香港这一前殖民地归还给中国。此后，香港实行的是“一国两制”政策。一项重要的原则是言论与新闻自由。根据基本法，中国安全人员也没有权利在香港采取行动。</p>
+
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-19029368/18376324" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18376324_404,00.jpg" alt="Bilsky Philipp Kommentarbild App"></a>
+
+</div>
+<p>书商失踪事件的许多细节仍不清楚。但该事件加深了人们的忧虑，即北京可能会试图进一步限制香港的新闻与言论自由。书商被拘押可能令相关趋势进一步加强。许多出版商未来可能会更加谨慎地思考出版什么，以及在不确定的情况下实行自我审查。对于香港言论与新闻自由走势的忧虑，是合理的。</p>
+<p>
+<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HqMS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津爆炸案：165人遇难 49人遭调查</a>
 </h2>
 <p>
@@ -143,7 +174,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HqCp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国部门糊涂 难民返家无路</a>
 </h2>
@@ -655,83 +686,6 @@ EEW总部位于下萨克森州的黑尔姆斯特(Helmstedt)，有逾千名员工
 
 <p>
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HpdX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">8成德国人认为难民危机已失控</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)81%的民众认为，总体上，联邦政府已经失去对难民危机的掌控，只有18%的民众认为政府依旧掌控着局势。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%AE%89%E7%BD%AE%E9%9A%BE%E6%B0%91%E5%88%B0%E5%BA%95%E9%9C%80%E8%A6%81%E8%8A%B1%E5%A4%9A%E5%B0%91%E9%92%B1/a-19017945" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国安置难民到底需要花多少钱？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国科隆经济研究所最新公布的一项研究报告显示，今年和明年两年，德国政府需要在安置解决难民问题方面花费500亿欧元。报告还呼吁政府在其它领域节省开支。 (02.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E5%B8%8C%E6%9C%9B%E6%88%98%E4%BA%89%E7%BB%93%E6%9D%9F%E5%90%8E%E9%9A%BE%E6%B0%91%E8%83%BD%E5%A4%9F%E5%9B%9E%E5%9B%BD/a-19013869" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔希望战争结束后难民能够回国</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国总理默克尔周六称，她希望在叙利亚、伊拉克的战乱结束后，能有大量难民选择回国。而在同一天，又有一艘难民船在爱琴海沉没，至少37人丧生。 (30.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B0%91%E8%B0%83%E8%BF%914%E6%88%90%E5%BE%B7%E5%9B%BD%E4%BA%BA%E8%A6%81%E6%B1%82%E9%BB%98%E5%85%8B%E5%B0%94%E4%B8%8B%E5%8F%B0/a-19011433" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">民调：近4成德国人要求默克尔下台</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>一项民意调查显示，鉴于当前的难民危机，近40%受访的德国人要求总理默克尔下台。另一项调查显示，绝大多数德国民众对于危机的解决持悲观态度。 (29.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%89%A7%E6%94%BF%E5%85%9A%E5%B0%B1%E6%94%B6%E7%B4%A7%E9%9A%BE%E6%B0%91%E6%94%BF%E7%AD%96%E8%BE%BE%E6%88%90%E4%B8%80%E8%87%B4/a-19010605" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国执政党就收紧难民政策达成一致</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国执政联盟各党29日晚达成共识：暂停难民亲属的家庭团聚权利，为期两年。预计下周三内阁将会就这一计划作出决定。 (28.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-而在德国政府出台的针对难民问题的具体措施上，民众的支持度相对略高一些：44%的民众认为，限制战争难民的家属团聚权是正确的做法(49%反对)；78%的民众支持将摩洛哥、阿尔及利亚以及突尼斯列入"安全国家"。来自这些国家的难民将能够更快地被遣返。而社会保障部长纳勒斯(Andrea Nahles)建议削减没有融入意愿难民的社保福利，更是得到了88%的民众之拥护。</p>
-<p>
-77%的民众支持在德国边境设立接纳中心，以便能够将没有避难权利的难民直接遣送出境。63%的德国民众认为，德国应当就难民接纳人数设定一固定上限，较之上个月的调查结果上升了2个百分点。</p>
-<p>
-此外，53%的民众认为，应当在欧盟内部各国之间重新引入边防检查，该数据比上月小幅下滑了4个百分点。反对这一做法的民众比例为42%。</p>
-<p>
-<b>默克尔满意度探新低</b></p>
-<p>
-虽然上述数据显示大部分民众都认为应当限制难民入境数量、削减难民福利，但是依然有94%的民众认为，德国接纳战乱国家难民的做法是正确的；73%的民众支持德国接纳因政治或宗教迫害而逃亡之难民的做法。即便是右翼民粹政党"德国选项党"(AfD)的选民，对这两项的支持率也分别有76%、50%。</p>
-<p>
-相反，认为德国应当接纳经济难民(即因在本国找不到工作、收入过低而逃亡)的民众比例只有25%。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19026407/19010749" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19010749_404,00.jpg" alt="Deutschland PK Angela Merkel " title="默克尔的民意支持度创下近五年来最低值"></a>
-<p>默克尔的民意支持度创下近五年来最低值</p>
-</div> <p>
-大部分民众认为德国政府失去了对难民危机局势的掌控，与之一同跳水的还有德国政府的民意满意度。目前，对联邦内阁工作表示满意的民众只有38%，而在1月的调查中，内阁的满意度尚有51%。德国总理默克尔的民意支持度也在大幅下挫，目前仅有46%，比上个月又减少了12个百分点，达到了2011年8月以来的最低值。民意支持度最高的政界人物则是外长施泰因迈尔以及财长朔伊布勒，分别为70%以及64%。默克尔排名第三。</p>
-<p>
-<b>七成民众感到不安</b></p>
-<p>
-在本次调查中，70%的民众表示对德国的总体气氛感到不安，较上月猛增了8个百分点；只有25%的民众对总体局势依然有信心。而在科隆大规模性侵事件过去一个月之后，依然有22%的民众表示，会避开人群密集的场所。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
