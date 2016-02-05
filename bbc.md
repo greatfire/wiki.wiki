@@ -27,7 +27,7 @@
 </h2>
 <p>英国首相卡梅伦和欧洲理会主席图斯克达成的有关欧盟与英国关系的欧盟改革计划不仅在英国受到强烈批评，也令所有其他欧盟成员国感到不满。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_india_navies_review" target="bbc-mirror">印度举行海上阅舰式 50国舰船参加</a>
 </h2>
@@ -45,31 +45,31 @@
 </h2>
 <p>美国与环太平洋等12个国家2月4日签署“跨太平洋伙伴关系协定”（TPP，Trans-Pacific Partnership）。哪个国家获益最大？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_syria_donors_conference" target="bbc-mirror">援助叙利亚伦敦大会承诺提供紧急援助</a>
 </h2>
 <p>在伦敦召开的叙利亚援助大会上，欧盟、德国、英国和美国都承诺提供巨额资金。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_syria_donors_conference" target="bbc-mirror">伦敦援助叙难民大会承诺捐助逾百亿美元</a>
 </h2>
 <p>叙利亚援助大会在伦敦召开，英国首相卡梅伦宣布，各捐助国承诺提供资金总额已经超过100亿美元。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160204_hongkong_booksellers_mainland" target="bbc-mirror">铜锣湾书店案：另三名员工在内地“接受审查”</a>
 </h2>
 <p>若证实“桂姓人士”为桂民海，这说明，截至目前，涉及香港铜锣湾书店案件的五人下落都已明确。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/02/160204_bbc_topgear_leblanc" target="bbc-mirror">美国演员勒布朗将参加BBC汽车秀主持</a>
 </h2>
 <p>美国喜剧演员马特·勒布朗（Matt LeBlanc）将在BBC的《疯狂汽车秀》（Top Gear）节目中担任共同主持。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_un_assange" target="bbc-mirror">联合国工作组裁定：阿桑奇被强制拘禁</a>
 </h2>
