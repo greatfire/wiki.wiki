@@ -21,7 +21,7 @@
 </h2>
 <p>美国流行天后麦当娜（玛丹娜)周四在台湾台北举办睽违已久的演唱会。在演唱会结束前，她身披青天白日满地红旗再度出场。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_hk_atv_administration" target="bbc-mirror">香港亚视：王征以债权人身份申请清盘</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中国官方逮捕了20多名被指组织庞氏骗局嫌疑人后，中国国务院发布防范和处置非法集资工作的官方意见，要求地方政府依法打击非法集资。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160205_lagarde_imf_comment_china_economy" target="bbc-mirror">拉加德：中国可避免硬着陆  但转型会冲击市场</a>
 </h2>
