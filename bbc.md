@@ -21,7 +21,7 @@
 </h2>
 <p>英国首相卡梅伦在2016年农历猴年新春之际发表拜年贺辞。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160205_uk_taiwan" target="bbc-mirror">英国官方回应“承认台湾为国家”连署案</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>国际田联就一封据称是中国长跑名将王军霞1995年指控“马家军”使用禁药的检举信展开正式调查。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160205_coc_china_cancer_crisis" target="bbc-mirror">大家谈中国：你对中国与全球癌症知多少？</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>坊间传闻铜锣湾书店五名相关人士失踪与一本描述习近平私生活的书有关。一名作家对BBC说，他就是该本书的其中一名作者。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_hongkong_booksellers_xi_book" target="bbc-mirror">香港铜锣湾书店事件：涉习近平新书“作者”现身</a>
 </h2>
 <p>坊间传闻铜锣湾书店五名相关人士失踪与一本描述习近平私生活的书有关。一名作家对BBC说，他就是该本书的其中一名作者。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_taiwan_japan_hon-hai_sharp" target="bbc-mirror">夏普选择鸿海度量日本社会价值观</a>
 </h2>
