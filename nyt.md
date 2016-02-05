@@ -116,13 +116,13 @@
 </h2>
 <p>随着网络零工经济的快速增长，Uber和其他平台的从业人员感到并没有获得自主权，反而受到日益强大的公司的摆布。有些从业者开始联合起来，争取更加公平的劳工待遇。                Luke Johnson for The New York Times                一个优步司机在佛罗里达州坦帕一个夜生活区揽活，他的车上写着抗议优步政策的标语。                                    Luke Johnson for The New York Times                    在近日的一次抗议活动前，佛罗里达州坦帕的前优步司机...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160204/c04uberorganizing/" target="nyt-mirror">承包商还是雇员？优步司机争取权益</a>
 </h2>
 <p>随着网络零工经济的快速增长，Uber和其他平台的从业人员感到并没有获得自主权，反而受到日益强大的公司的摆布。有些从业者开始联合起来，争取更加公平的劳工待遇。                Luke Johnson for The New York Times                一个优步司机在佛罗里达州坦帕一个夜生活区揽活，他的车上写着抗议优步政策的标语。                                    Luke Johnson for The New York Times                    在近日的一次抗议活动前，佛罗里达州坦帕的前优步司机...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/art/20160204/t04reyburn/" target="nyt-mirror">谁能成为古根汉的后继者？</a>
 </h2>
