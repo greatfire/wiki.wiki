@@ -45,7 +45,7 @@
 </h2>
 <p>美国与环太平洋等12个国家2月4日签署“跨太平洋伙伴关系协定”（TPP，Trans-Pacific Partnership）。哪个国家获益最大？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_syria_donors_conference" target="bbc-mirror">援助叙利亚伦敦大会承诺提供紧急援助</a>
 </h2>
