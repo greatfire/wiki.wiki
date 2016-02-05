@@ -39,7 +39,7 @@
 </h2>
 <p>一批专家正在爱丁堡开会，讨论苏格兰及其首府应该如何更好地打入中国这个全球利润最丰厚的旅游市场。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160205_eu_uk_denmark" target="bbc-mirror">英国与欧盟关系改革方案获丹麦支持</a>
 </h2>
