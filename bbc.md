@@ -21,7 +21,13 @@
 </h2>
 <p>美国民主党总统候选人希拉里·克林顿与伯尼·桑德斯在新罕布什尔州举行的电视论坛上首次进行一对一的辩论交锋。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_china_retired_officials_party_rule" target="bbc-mirror">中共组织部：离退休干部党员要守规矩不信教</a>
+</h2>
+<p>中组部负责人称，离退休干部党员应做到“树立纪律和规矩意识，验收政治纪律和政治规矩”；“不能信仰宗教、不能参加宗教活动”。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_poland_crash_investigate" target="bbc-mirror">波兰重新调查前总统专机俄罗斯坠毁原因</a>
 </h2>
@@ -33,7 +39,7 @@
 </h2>
 <p>希腊全国各行各业举行24小时大罢工，抗议左派政府的退休金改革计划。在首都雅典的游行演变成暴力冲突。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160204_eu_uk_deal" target="bbc-mirror">欧盟成员国普遍不满与英国关系改革方案</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_us_cater_trump" target="bbc-mirror">美国前总统卡特希望特朗普在共和党出线</a>
 </h2>
 <p>美国前总统吉米·卡特周三在伦敦英国上议院发表演说，演讲主旨为Guinea worm disease(麦地那龙线虫病)在全球的治理及进展。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160204_business_shell_job_cuts" target="bbc-mirror">油价下跌利润下滑 壳牌石油裁员1万</a>
-</h2>
-<p>国际油企荷兰皇家壳牌石油在经历了13年来最严重的利润下滑后，宣布裁员1万人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
