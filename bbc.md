@@ -21,7 +21,7 @@
 </h2>
 <p>美国地质勘探局报道，台湾南部当地时间周六（6日）清晨3点56分发生里氏6.7级地震。包括屏东、台南、新竹、台北都出现剧烈摇晃。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160205_scotland_china_tourism" target="bbc-mirror">苏格兰开会讨论如何吸引更多中国游客</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>津巴布韦宣布全国严重旱灾；BBC记者报道：除粮食外，烟草和棉花生产也遭沉重打击。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_cross_strait_call" target="bbc-mirror">两岸热线谈未来关系与政党轮替</a>
 </h2>
