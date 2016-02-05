@@ -57,19 +57,19 @@
 </h2>
 <p>美国民主党总统候选人希拉里·克林顿与伯尼·桑德斯在新罕布什尔州举行的电视论坛上首次进行一对一的辩论交锋。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_china_retired_officials_party_rule" target="bbc-mirror">中共组织部：离退休干部党员要守规矩不信教</a>
 </h2>
 <p>中组部负责人称，离退休干部党员应做到“树立纪律和规矩意识，验收政治纪律和政治规矩”；“不能信仰宗教、不能参加宗教活动”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_poland_crash_investigate" target="bbc-mirror">波兰重新调查前总统专机俄罗斯坠毁原因</a>
 </h2>
 <p>波兰宣布，政府就前总统卡钦斯基所乘专机在俄罗斯西部坠毁原因重新展开调查。那次事件导致波兰总统和其他95人丧生。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_greece_strike_police" target="bbc-mirror">希腊举行全国大罢工抗议退休金改革计划</a>
 </h2>
