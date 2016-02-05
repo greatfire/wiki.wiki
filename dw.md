@@ -17,6 +17,36 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hqbz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩国发呼吁：制裁朝鲜 请中国更给力</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）法新社报道，习近平与朴槿惠通话长约45分钟。韩国总统府青瓦台发布的一份声明称："朴总统强调，这次联合国安理会必须采用强而有力、切实有效的制裁决议，以迫使朝鲜改变其态度。"</p>
+<p>
+朝鲜已向国际组织告知，将于2月8日-25日之间发射一枚观测卫星运载火箭。朝鲜一月初刚进行了一次
+<a href="http://dw.com/zh/%E5%88%B6%E8%A3%81%E6%9C%9D%E9%B2%9C-%E4%B8%AD%E5%9B%BD%E6%89%AE%E6%BC%94%E7%8B%A0%E8%A7%92%E8%89%B2/a-19009145">核试验</a>，此举受到了国际社会的谴责，并促使联合国就新的制裁措施进行讨论。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19030155/18968563" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18968563_404,00.jpg" alt="Nordkorea feiert erfolgreiche H-Bombe Test" title="朝鲜庆祝其“氢弹”试验成功"></a>
+<p>朝鲜庆祝其“氢弹”试验成功</p>
+</div>
+<p>根据韩联社报道，朴槿惠在电话中强调，朝鲜发起的挑衅对东北亚乃至全球和平构成威胁，国际社会应该及时采取行动向朝鲜释放强烈信号。朴槿惠说，中国是安理会常任理事国之一，且拥有应对朝鲜问题的多种方法，希望中方积极协助国际社会强力制裁朝鲜。</p>
+<p>
+中国官方媒体新华社消息，习近平在通话中强调，中方在任何情况下都坚定致力于实现半岛无核化，坚定致力于维护半岛和平稳定，坚持通过对话协商解决问题。这符合包括中韩在内东北亚各国的共同利益。他还表示，中方愿就半岛问题继续同韩方保持沟通和协调。</p>
+<p>
+韩朝社报道指出，这是韩中领导人在朝鲜历次进行核试验后第一次通电话。朝鲜曾在2006年10月、2009年5月、2013年2月进行核试验，这三次核试后韩中领导人并没有通电话商讨相关问题。</p>
+<p>
+因为之前的核试验，朝鲜已经受到联合国制裁，不过朴槿惠表示，朝鲜依旧继续的做法可以表明这些措施并没有得到成效。 她认为，唯一的解决办法是，制裁要严厉到"使之认识到，除非放弃核计划，否则将无法生存 。"</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HqTI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿桑奇要求英国瑞典还其自由</a>
 </h2>
 <p>
@@ -60,7 +90,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HqS7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">亚投行任命五名副行长</a>
 </h2>
@@ -119,7 +149,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HqPI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：媒体自由与失踪的书商</a>
 </h2>
@@ -675,42 +705,6 @@ EEW总部位于下萨克森州的黑尔姆斯特(Helmstedt)，有逾千名员工
 《新京报》报道称，这一团伙通过黑客手段获取的账号主要用于淘宝刷单、抢单，并出售给诈骗团伙。涉案金额高达200余万元。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hpft?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“Bobs新媒体大赛”寻找互联网时代的英雄</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国之声第12次面向全世界的互联网作品颁发“Bobs新媒体奖”。从现在开始截止到3月3日，网友们可以为2016年
-<a href="https://thebobs.com/chinese/" rel="nofollow" target="external" class="icon external">Bobs新媒体大赛</a>的14个参赛语种推荐作品。</p>
-<p>
-曾经担任Bobs大赛国际评委的乌尔里希（Claire Ulrich）在一篇
-<a href="https://thebobs.com/english/2015/5729/" rel="nofollow" target="external" class="icon external">为Bobs大赛英文官网撰写的文章</a>中表示：“互联网的言论自由正处于一种复杂的境地，情况好比´第22条军规´。”一方面，尤其是在巴黎恐怖袭击事件之后，网络世界特别需要年轻人的积极参与。另一方面，网络行动派在全世界的许多地方遭监控和打压的力度越来越大，威胁人身安全。在这一背景下，德国之声第12次奖励那些为维护言论自由、加强网络公民社会建设而表现出众的项目。从2016年2月4日开始截止到3月3日，网友们可以登录Bobs的官方主页（https://thebobs.com/chinese/），通过主页上的推荐功能为2016年Bobs新媒体大赛的4个跨语种大奖和14个参赛语言的公众奖推荐候选作品。</p>
-<p>
-<strong>独立国际评委会</strong></p>
-<p>
-“Bobs新媒体大赛”的独到之处是语言的多样性。这种多样性也体现在国际评委会的组成中。每一种大赛语言都有一名相对应的专家评委。他会独立地评审网友的推荐，并为相应语种的奖项确定最后入围的候选作品。</p>
-<p>
-今年大赛的中文评委是胡泳。他是新闻和传播学教授，有13本著作。同时也是社会活动人士、企业家、翻译、资深记者、数字化和社交媒体领域的创新者。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19026553/18537318" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18537318_401,00.jpg" alt="GMF 2015 The Bobs Awards Ceremony" title="2015年Bobs新媒体大赛颁奖仪式现场"></a>
-<p>2015年Bobs新媒体大赛颁奖仪式现场</p>
-</div> <p>
-<strong>新奖项以及特别奖：言论自由奖</strong></p>
-<p>
-现在，Bobs大赛已经进入第一阶段，也就是网友推荐阶段。大家可以为“社会变革奖（Social Change）”、“科技为善奖（Tech for Good）” 、“艺术文化奖（Arts and Culture）”、“公民新闻奖（Citizen Journalism）”这四个跨语种大奖以及每个参赛语言的公众奖推荐作品。去年，来自世界各地的网友们共发来了4800个推荐。国际评委会将从网友的推荐中选出最后入围的作品。德国之声将于3月31日公布入围作品名单。</p>
-<p>
-之后，网友们可以在3月31日至5月2日的时间里通过网络投票选出今年Bobs新媒体大赛公众奖的得主。在过去的时间里，我们一年之内最多收到了12万名网友的投票。</p>
-<p>
-5月2日，也就是国际新闻自由日的前一天，国际评委会将公布本年度Bobs新媒体大赛的获奖者名单。作为特别奖，今年德国之声领导层还将第二次颁发“新闻自由奖”。2015年，身陷囹圄的沙特博主巴达维（Raif Badawi）是该奖的首位获奖者。2016年度Bobs新媒体大赛的颁奖仪式将于6月14日在波恩的
-<a href="www.Dw-gmf.com" rel="nofollow" target="external" class="icon external">德国之声全球媒体论坛（Deutsche Welle Global Media Forum）</a>上举行。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
