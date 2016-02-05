@@ -17,6 +17,110 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HqTI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿桑奇要求英国瑞典还其自由</a>
+</h2>
+<p>
+<p>
+（德国之声中文网） 维基解密创始人阿桑奇（Julian Assange）要求瑞典和英国对联合国调查委员会的决定予以执行，结束对他的强制拘禁。周五，已经在厄瓜多尔驻英使馆停留三年多的阿桑奇通过其律师召开的新闻发布会进行视频连线，表示联合国工作组作出了一个"意义重大的决定"，现在需要由瑞典和英国来"执行这一裁决"。</p>
+<p>
+<b>"人身自由受限制"</b></p>
+<p>
+在此之前，联合国下属的一个负责调查肆意捕拘禁案例的委员会周五发表了一份长达18页的报告文件，认为维基解密创始人阿桑奇从2010年12月起至今一直受到英国和瑞典当局的"肆意拘禁"。该工作组认为阿桑奇应该重获自由，并且得到赔偿。</p>
+<p>
+瑞典司法机构计划对阿桑奇进行有关2010年涉嫌性侵犯案件的问讯。阿桑奇虽然一直坚称自己无罪，但是却拒绝到瑞典接受司法审理。因此他在厄瓜多尔驻伦敦大使馆寻得庇护，从2012年6月起就一直生活在使馆内。</p>
+<p>
+阿桑奇在周五的视频讲话中说，联合国认定自己被非法拘禁的裁决是一个重要的胜利，这也证明了他的清白。说到这里，阿桑奇的脸上露出了微笑。</p>
+<p>
+阿桑奇代理律师表示其当事人必须立刻获得自由，而且应该获得一定的保护，防止美国将其引渡。泰勒（Melinda Taylor）律师说，联合国相关调查结果显示，阿桑奇长期遭受精神上的折磨，而且在厄瓜多尔使馆寻求安全庇护的他至今仍然面对24小时的监控。</p>
+<p>
+西班牙知名法学学者加尔松（Baltasar Garzon）表示，瑞典和英国"必须"尊重联合国相关委员会的决定。</p>
+<p>
+<b>各执一词</b></p>
+<p>
+不过，英国和瑞典方面仍然坚持不接受联合国调查委员会的裁定。英国外交大臣哈蒙德（Philip Hammond）称这一裁决"可笑"。伦敦方面宣称只要这位维基解密的创始人一离开厄瓜多尔驻英大使馆，就会立刻对其实施逮捕。</p>
+<p>
+"这（联合国的裁决）不能改变任何事情。我们完全反对任何有关阿桑奇受到肆意拘禁的断言。英国政府已经向联合国明确表达了立场，我们将会对相关工作委员会的立场提出正式的交涉"，一位英国政府发言人表示。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19029616/19029596" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19029596_404,00.jpg" alt="London ecuadorianische Botschaft " title="聚集在厄瓜多尔驻伦敦大使馆门前的阿桑奇支持者"></a>
+<p>聚集在厄瓜多尔驻伦敦大使馆门前的阿桑奇支持者</p>
+</div>
+<p>阿桑奇则认为，瑞典针对他的指控是一个阴谋的一部分，目的就是将他交给美国。在那里他可能会面临与维基解密曝光机密文件内容有关的指控。</p>
+<p>
+据美联社报道，联合国调查委员会的相关裁决并非全盘通过：该工作组的乌克兰成员土奇洛夫斯基（Vladimir Tochilovsky）投了反对票。他不同意其他三位投票成员的观点，认为工作组没有权限去调查阿桑奇的案件，也不认为阿桑奇受到了拘禁。还有第五名工作组成员由于是澳大利亚公民，和阿桑奇一样，所以出于避嫌的考虑弃权。</p>
+<p>
+目前尚不清楚美国司法机构是否寻求逮捕阿桑奇，并且在美国对其进行司法控诉。联合国相关调查委员会在报告中指出，阿桑奇从未在瑞典受到任何正式的指控，只是接受了初步调查而已。</p>
+<p>
+厄瓜多尔外交部长帕蒂诺（Ricardo Patino）表示，是时候还阿桑奇自由了。帕蒂诺在电视讲话中对英国和瑞典方面"喊话"："究竟还要怎样，他们才能够认识到自己犯了一个错误？"他还表示，厄瓜多尔将会对下一步的行动予以评估。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HqS7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">亚投行任命五名副行长</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%AA%92%E4%BA%9A%E6%8A%95%E8%A1%8C%E6%89%A7%E8%A1%8C%E5%89%AF%E8%A1%8C%E9%95%BF%E5%B0%86%E7%94%B1%E5%BE%B7%E5%9B%BD%E4%BA%BA%E6%8B%85%E4%BB%BB/a-19015356" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德媒：亚投行执行副行长将由德国人担任</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BA%9A%E6%8A%95%E8%A1%8C%E6%AD%A3%E5%BC%8F%E5%BC%80%E4%B8%9A-%E6%8B%9F%E5%B9%B4%E5%86%85%E6%89%B9%E5%87%86%E9%A6%96%E6%89%B9%E8%B4%B7%E6%AC%BE/a-18985716" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">亚投行正式开业 拟年内批准首批贷款</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%96%B0%E7%89%88%E4%B8%9D%E7%BB%B8%E4%B9%8B%E8%B7%AF/a-18933275" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国的新版丝绸之路</h2>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+(德国之声中文网)亚投行在声明中介绍，这五名新任命的副行长分别是来自德国的冯·阿姆斯贝格(Joachim von Amsberg)、来自英国的亚历山大爵士(Sir Danny Alexander)、来自韩国的洪起泽、来自印度的潘迪安(D.J. Pandian)以及来自印尼的拉克齐(Luky Edo Wuryanto)。</p>
+<p>
+德国人冯·阿姆斯贝格曾经在世界银行任职25年，此次将在亚投行负责主管政策和战略。亚历山大爵士曾经任英国财政部首席秘书，在亚投行他将兼任公司秘书。洪起泽是韩国产业银行的董事长兼首席执行官，他将兼任亚投行的首席风险官。潘迪安曾在印度长期担任高级公务员，他将兼任亚投行首席投资官。来自印尼的资深公务员拉克齐则将兼任首席行政官。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19029543/18985113" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18985113_404,00.jpg" alt="China AIIB Entwicklungsbank Jin Liqun" title="金立群：亚投行不会成为中国政府的工具"></a>
+<p>金立群：亚投行不会成为中国政府的工具</p>
+</div> 
+<p>
+亚投行行长金立群表示，这是一个有着广泛经验且坚定有力的团队，这将更好地服务于亚投行的工作，并期待在今后几年内和几位副行长密切合作。他还透露，亚投行将在2016年开始运作，计划在第一年内发放20亿美元的贷款，并在今后五六年间，将年贷款发放量提升到100亿至150亿美元。金立群强调，亚投行将会有一个直接向董事会负责的内审团队，"不会成为中国政府的工具。"</p>
+<p>
+亚洲基础设施投资银行最初由中国国家主席习近平于2014年提议，其筹建过程堪称中国外交的巨大成就：澳大利亚、英国、德国、意大利、菲律宾、韩国等美国盟友纷纷不顾华盛顿的反对，宣布加入亚投行。美国与日本则拒绝加入。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19029543/18932777" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18932777_401,00.png" alt="Infografik Chinas neue Seidenstraße Chinesisch" title="亚投行也是中国“一带一路”规划中的重要组成部分"></a>
+<p>亚投行也是中国“一带一路”规划中的重要组成部分</p>
+</div> 
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HqPI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：媒体自由与失踪的书商</a>
 </h2>
 <p>
@@ -607,85 +711,6 @@ EEW总部位于下萨克森州的黑尔姆斯特(Helmstedt)，有逾千名员工
 <p>
 5月2日，也就是国际新闻自由日的前一天，国际评委会将公布本年度Bobs新媒体大赛的获奖者名单。作为特别奖，今年德国之声领导层还将第二次颁发“新闻自由奖”。2015年，身陷囹圄的沙特博主巴达维（Raif Badawi）是该奖的首位获奖者。2016年度Bobs新媒体大赛的颁奖仪式将于6月14日在波恩的
 <a href="www.Dw-gmf.com" rel="nofollow" target="external" class="icon external">德国之声全球媒体论坛（Deutsche Welle Global Media Forum）</a>上举行。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HpeR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜欲发射卫星 韩日宣布拦截碎片</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）朝鲜向国际组织告知，将于2月8日-25日之间发射一枚观测卫星运载火箭。韩国、美国等方面表示，此举是为了掩饰被禁止的导弹测试，这样的导弹射程或可及美国本土。</p>
-<p>
-今年1月6日，朝鲜进行第四次核试验，引发世界各国一片谴责声。</p>
-<p>
-韩国国防部周四（2月4日）表示，朝鲜计划在西岸东仓里发射卫星的计划正在推进中。韩国防部发言人表示，韩国正在使用宙斯盾驱逐舰、飞机、复杂雷达系统等装置监控朝鲜的发射前期动作。但他没有透露进一步详情。</p>
-<p>
-新近商业卫星图片显示，朝鲜西海卫星发射场2月1日的车辆数量比一周前增加。约翰·霍普金斯高级国际研究学院美韩研究所网站"38北"（38 North）认为，这意味着朝鲜未来数周内将实施发射行动。</p>
-<p>
-不过，该网站也指出，无法从卫星图片中识别是否有发射车在现场。</p>
-<p>
-联合国安理会决议禁止朝鲜参与任何核弹和弹道导弹活动。</p>
-<p>
-朝鲜新近的核试验后，联合国安理会外交人员已表态，将寻求对朝鲜实施新制裁。</p>
-<p>
-韩国总统周四呼吁联合国采取强有力制裁，迫使朝鲜认识到，必须放弃其武器计划。</p>
-<p>
-但朝鲜最后一个主要盟国、拥有联合国安理会否决权的中国不愿对该国实施强硬的惩罚措施。</p>
-<p>
-朝鲜宣布发射卫星计划后，北京周三呼吁朝方保持克制，同时对美国要求实施强硬新制裁的呼吁表示质疑。</p>
-<p>
-联合国秘书长潘基文表示，朝鲜宣布发射卫星的消息将进一步加深国际社会在新近核试验后的深切忧虑。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19026463/19021606" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19021606_401,00.jpg" alt="Patriot Advanced Capability PAC-3 System Tokio Raketenabwehrsystem " title="日本PAC-3导弹防御系统"></a>
-<p>日本PAC-3导弹防御系统</p>
-</div> 
-<p>
-韩国和日本担心坠落碎片进入其国境以内。不过，朝鲜新近几次发射并未发生类似状况。首尔官员估计，火箭初级将坠落在韩国西岸，更多的碎片将坠落在韩国济州岛附近，次级将坠落在菲律宾东岸。</p>
-<p>
-韩国军方发言人表示，如果存在朝鲜火箭或其碎片进入韩国国境的威胁，韩方将发射导弹予以拦截。日本国防部长周三表示，已发布类似的命令，并在东京和冲绳岛附近部署宙斯盾驱逐舰和PAC-3导弹防御系统，以应对碎片坠入日本境内的情况。</p>
-<p>
-朝鲜最近数年来宣布类似的导弹发射计划后，首尔和东京也采取了类似行动。</p>
-<p>
-朝鲜数十年来一直尝试研发可运作的核武器以及射程可及美国本土的导弹。</p>
-<p>
-朝鲜上次于2012年12月发射远程导弹，被视为成功将该国首颗卫星送入轨道。此前曾经历一系列失败。每次新的火箭发射都使该国的导弹技术有改进。但该国核计划和导弹计划对外高度保密。平壤能否制造足够小的核弹可装载在导弹上，以及导弹能否可靠地将核弹运载到远程目标，都存在相当的争议。</p>
-
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hpcy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：中国人来了？这是好事啊！</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）430亿欧元，国有企业中国化工集团愿意拿出这样的一笔天文数字，来收购精于杀虫剂和种子领域的瑞士化工企业先正达（Syngenta）。如果这笔交易能够达成，那它将成为中国至今以来在欧洲最大宗的收购。430亿欧元：仅仅这一笔交易，就轻易超过了中国去年在欧洲总共220亿欧元的投资，而且还几乎达到了后者的两倍。即使在去年，中国化工也是在投资热潮中最为积极的买主之一：它出资70亿买下了意大利倍耐力轮胎公司（Pirelli），又花了将近10亿收购德国橡塑化机制造商克劳斯玛菲集团（Krauss-Maffei）。对于有些人来说，这无异于一盆冷水当头浇下，随之而来的就是中国人要把西方买空的阴谋论了。</p>
-<p>
-<b>但这完全是无稽之谈。</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-19026372/18376325" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18376325_404,00.jpg" alt="Boehme Henrik Kommentarbild App" title="本文作者Henrik Böhme"></a>
-<p>本文作者Henrik Böhme</p>
-</div>
-<p>中国企业也无非是在做自己的功课而已。他们在执行共产党制定的计划。而在中国，党说的话就是真理。一方面，中国希望摆脱世界工厂的形象，改变国际上对中国制造的廉价产品泛滥的印象--虽然在中国生产的苹果iPhone手机也并不便宜。但绝无虚言的是，对于中国人，经济改革已经成为关系到国家兴衰的大计，他们必须要在高科技领域迎头赶上，在欧洲有的放矢地寻找收购目标。比如，在联网生产领域（关键词：工业4.0）领先的企业。所以，中国投资者在德国寻求收购也是情理之中的事情。</p>
-<p>
-<b>没有任何理由产生恐惧。</b></p>
-<p>
-三个星期前，当中国人收购克劳斯玛菲的交易敲定之后，不可思议的事情发生了：不管是管理层，还是公司员工，一致对新东家表示欢迎。甚至连行业公会也没有异议。这其实并不奇怪：中国化工不仅承诺会保留所有的生产基地和就业岗位，而且还计划要新增岗位。自然，这些承诺能够兑现，还需要时间来证明。而在法国发生的情景就正好相反：美国通用电气（GE）在收购阿尔斯通（Alstom）之后，就一反之前的诺言，大肆裁员。不过这只是个特例。到目前为止，被中国投资方收购的德国中小企业普遍反响较为积极。其中大多数企业主要也将收购视为一个机遇，因为这样就可以更轻松地在中国市场上占据一席之地。而即使中国经济目前处在低潮期，这个巨大的市场，也仍然是世界上最具吸引力的市场之一。</p>
-
-<p>
-<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
