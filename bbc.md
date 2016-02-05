@@ -33,13 +33,13 @@
 </h2>
 <p>针对英国官方网站上有人连署“承认台湾是一国家”案，英国官方也在4号正式回应，希望两岸问题“透过对话解决”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160205_uk_taiwan" target="bbc-mirror">英国官方回应“承认台湾为国家”连署案</a>
 </h2>
 <p>针对英国官方网站上有人连署“承认台湾是一国家”案，英国官方也在4号正式回应，希望两岸问题“透过对话解决”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160205_world_zimbabwe_drought" target="bbc-mirror">津巴布韦宣告承认全国遭遇严重旱灾</a>
 </h2>
