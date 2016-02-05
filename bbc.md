@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160205_lagarde_imf_comment_china_economy" target="bbc-mirror">拉加德：中国可避免硬着陆  但转型会冲击市场</a>
+</h2>
+<p>拉加德表示，中国向更慢但更可持续的经济增长转型将产生一定溢出效应，继续冲击全球石油和大宗商品出口国，增加对IMF和其他国际机构的融资需求。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_taiwan_japan_hon-hai_sharp" target="bbc-mirror">夏普选择鸿海度量日本社会价值观</a>
 </h2>
 <p>日本大型电机公司夏普（Sharp）董事会决定接受台湾大型电机企业鸿海7000亿日元（约60亿美元）援助。鸿海董事长郭台铭周五（2月5日）说：“希望今天下午两、三点前后就能签署最终合约”。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>一年一度的香港年宵市场已拉开帷幕。位于市区的为多利亚公园是全港最大的年宵市场，今年有近2000多个摊位的年货和花卉供市民和游客选择。其中，花市吸引了不少目光。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160205_us_election_2016_clinton_sanders" target="bbc-mirror">美国大选：希拉里与桑德斯电视辩论再交锋</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_vietnam_china_train" target="bbc-mirror">越南铁路官员进口中国旧车厢被撤职</a>
 </h2>
 <p>越南媒体报道称，从昆明铁路局进口的约160节车厢大部分是有20年车龄的旧车厢。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/02/160204_twletter_election_parties" target="bbc-mirror">台湾来鸿：台湾首次完全政党轮替</a>
-</h2>
-<p>台湾新一届的立法委员本周宣誓就职，并选出民进党籍的正副立法院长。伴随着五月马英九政府任期届满即将失去的行政权，标志出台湾从1949年以来国民党被首度完全政党轮替。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
