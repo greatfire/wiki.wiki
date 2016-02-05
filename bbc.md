@@ -33,7 +33,7 @@
 </h2>
 <p>波兰宣布，政府就前总统卡钦斯基所乘专机在俄罗斯西部坠毁原因重新展开调查。那次事件导致波兰总统和其他95人丧生。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_greece_strike_police" target="bbc-mirror">希腊举行全国大罢工抗议退休金改革计划</a>
 </h2>
