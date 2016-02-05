@@ -21,13 +21,13 @@
 </h2>
 <p>美国地质勘探局报道，台湾南部当地时间周六（6日）清晨3点56分发生里氏6.4级地震。包括屏东、台南、新竹、台北都出现剧烈摇晃。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_taiwan_quake" target="bbc-mirror">台湾南部6.7级地震 全岛有强烈震感</a>
 </h2>
 <p>美国地质勘探局报道，台湾南部当地时间周六（6日）清晨3点56分发生里氏6.7级地震。包括屏东、台南、新竹、台北都出现剧烈摇晃。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160205_scotland_china_tourism" target="bbc-mirror">苏格兰开会讨论如何吸引更多中国游客</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美国流行天后麦当娜（玛丹娜)周四在台湾台北举办睽违已久的演唱会。在演唱会结束前，她身披青天白日满地红旗再度出场。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_hk_atv_administration" target="bbc-mirror">香港亚视：王征以债权人身份申请清盘</a>
 </h2>
