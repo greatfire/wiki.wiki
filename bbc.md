@@ -21,7 +21,7 @@
 </h2>
 <p>美国民主党总统候选人希拉里·克林顿与伯尼·桑德斯在新罕布什尔州举行的电视论坛上首次进行一对一的辩论交锋。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_poland_crash_investigate" target="bbc-mirror">波兰重新调查前总统专机俄罗斯坠毁原因</a>
 </h2>
