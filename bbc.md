@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_vid_chinese_new_year" target="bbc-mirror">视频：春节将至民工讲述漫漫回家路</a>
+</h2>
+<p>春运期间在外打工的民工要回家可谓是路漫漫。BBC摄制组跟踪拍摄。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_china_athletics_scandal_ma" target="bbc-mirror">国际田联开始调查马家军“用药”指称</a>
 </h2>
 <p>国际田联就一封据称是中国长跑名将王军霞1995年指控“马家军”使用禁药的检举信展开正式调查。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160204_vid_tpp_winners_losers" target="bbc-mirror">视频：哪个国家从TPP获益最多？</a>
 </h2>
 <p>美国与环太平洋等12个国家2月4日签署“跨太平洋伙伴关系协定”（TPP，Trans-Pacific Partnership）。哪个国家获益最大？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_syria_donors_conference" target="bbc-mirror">援助叙利亚伦敦大会承诺提供紧急援助</a>
-</h2>
-<p>在伦敦召开的叙利亚援助大会上，欧盟、德国、英国和美国都承诺提供巨额资金。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
