@@ -21,7 +21,7 @@
 </h2>
 <p>中国国务院调查组认定，去年天津港“8·12”火灾爆炸事故“是一起特别重大生产安全责任事故”。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160205_fooc_chinese_goods_us" target="bbc-mirror">记者来鸿：在纽约靠“中国制造”过一天</a>
 </h2>
