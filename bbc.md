@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160205_eu_uk_denmark" target="bbc-mirror">英国与欧盟关系改革方案获丹麦支持</a>
+</h2>
+<p>英国首相卡梅伦在欧盟改革计划问题上获得丹麦支持。首相拉斯姆森表示，停止对移民发放福利是“可以理解和接受的”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160205_taiwan_madonna_flag" target="bbc-mirror">麦当娜台北演唱披青天白日旗引发热议</a>
 </h2>
 <p>美国流行天后麦当娜（玛丹娜)周四在台湾台北举办睽违已久的演唱会。在演唱会结束前，她身披青天白日满地红旗再度出场。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_hongkong_booksellers_xi_book" target="bbc-mirror">香港铜锣湾书店事件：涉习近平新书“作者”现身</a>
 </h2>
 <p>坊间传闻铜锣湾书店五名相关人士失踪与一本描述习近平私生活的书有关。一名作家对BBC说，他就是该本书的其中一名作者。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_taiwan_japan_hon-hai_sharp" target="bbc-mirror">夏普选择鸿海度量日本社会价值观</a>
-</h2>
-<p>日本大型电机公司夏普（Sharp）董事会决定接受台湾大型电机企业鸿海7000亿日元（约60亿美元）援助。鸿海董事长郭台铭周五（2月5日）说：“希望今天下午两、三点前后就能签署最终合约”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
