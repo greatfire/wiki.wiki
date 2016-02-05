@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160205_us_election_2016_clinton_sanders" target="bbc-mirror">美国大选：希拉里与桑德斯电视辩论再交锋</a>
+</h2>
+<p>美国民主党总统候选人希拉里·克林顿与伯尼·桑德斯在新罕布什尔州举行的电视论坛上首次进行一对一的辩论交锋。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_poland_crash_investigate" target="bbc-mirror">波兰重新调查前总统专机俄罗斯坠毁原因</a>
+</h2>
+<p>波兰宣布，政府就前总统卡钦斯基所乘专机在俄罗斯西部坠毁原因重新展开调查。那次事件导致波兰总统和其他95人丧生。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_greece_strike_police" target="bbc-mirror">希腊举行全国大罢工抗议退休金改革计划</a>
 </h2>
 <p>希腊全国各行各业举行24小时大罢工，抗议左派政府的退休金改革计划。在首都雅典的游行演变成暴力冲突。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>英国首相卡梅伦和欧洲理会主席图斯克达成的有关欧盟与英国关系的欧盟改革计划不仅在英国受到强烈批评，也令所有其他欧盟成员国感到不满。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_india_navies_review" target="bbc-mirror">印度举行海上阅舰式 50国舰船参加</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160204_business_shell_job_cuts" target="bbc-mirror">油价下跌利润下滑 壳牌石油裁员1万</a>
 </h2>
 <p>国际油企荷兰皇家壳牌石油在经历了13年来最严重的利润下滑后，宣布裁员1万人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160204_vid_taiwan_monkey_miniature" target="bbc-mirror">视频：台湾艺术家陈逢显一毫米猴雕贺春节</a>
-</h2>
-<p>在新北市的毫芒雕刻家陈逢显雕刻比米粒还小的猴子贺新年。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160204_cn_sichuan_weihong" target="bbc-mirror">“对党不忠诚” 四川前省长魏宏遭降职</a>
-</h2>
-<p>中纪委官方网站披露, 前省委副书记、省长魏宏因为严重违纪问题被降为副厅级非领导职务。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
