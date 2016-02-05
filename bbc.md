@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_hongkong_booksellers_xi_book" target="bbc-mirror">香港铜锣湾书店事件：涉习近平新书“作者”现身</a>
+</h2>
+<p>坊间传闻铜锣湾书店五名相关人士失踪与一本描述习近平私生活的书有关。一名作家对BBC说，他就是该本书的其中一名作者。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_taiwan_japan_hon-hai_sharp" target="bbc-mirror">夏普选择鸿海度量日本社会价值观</a>
 </h2>
 <p>日本大型电机公司夏普（Sharp）董事会决定接受台湾大型电机企业鸿海7000亿日元（约60亿美元）援助。鸿海董事长郭台铭周五（2月5日）说：“希望今天下午两、三点前后就能签署最终合约”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160204_taiwan_sharp" target="bbc-mirror">台湾鸿海提案60亿美金收购日本夏普电子</a>
 </h2>
 <p>日本家电厂商夏普4日召开董事会，董事长高桥兴三表示，将在未来一个月内决定“援助方案”对象，尽速达成协议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160204_press_review" target="bbc-mirror">英媒：中国国企跨境并购案政治经济风险</a>
-</h2>
-<p>继前一日报道中国化工集团就收购瑞士农化集团先正达可能创中国企业跨境收购案记录消息后，英国媒体周四（2月4日）深入分析这一交易可能涉及的问题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
