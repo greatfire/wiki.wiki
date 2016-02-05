@@ -140,7 +140,7 @@ EEW总部位于下萨克森州的黑尔姆斯特(Helmstedt)，有逾千名员工
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HprC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前内蒙古公安厅长被控谋杀提起公诉</a>
 </h2>
