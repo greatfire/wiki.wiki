@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160205_vid_hk_bookstore" target="bbc-mirror">视频：新书“作者”呼吁释放香港书店五人</a>
+</h2>
+<p>传闻说铜锣湾书店五名相关人士失踪与一本描述习近平私生活的书有关。BBC记者刘林报道：</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160205_uk_taiwan" target="bbc-mirror">英国官方回应“承认台湾为国家”连署案</a>
 </h2>
 <p>针对英国官方网站上有人连署“承认台湾是一国家”案，英国官方也在4号正式回应，希望两岸问题“透过对话解决”。</p>
@@ -45,13 +51,13 @@
 </h2>
 <p>中国国务院调查组认定，去年天津港“8·12”火灾爆炸事故“是一起特别重大生产安全责任事故”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_china_tianjin_blast_investigation" target="bbc-mirror">天津港爆炸报告建议处分5名省部级官员</a>
 </h2>
 <p>中国国务院调查组认定，去年天津港“8·12”火灾爆炸事故“是一起特别重大生产安全责任事故”，建议处分包括5名省部级官员在内171人。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_vid_chinese_new_year" target="bbc-mirror">视频：春节将至民工讲述漫漫回家路</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>拉加德表示，中国向更慢但更可持续的经济增长转型将产生一定溢出效应，继续冲击全球石油和大宗商品出口国，增加对IMF和其他国际机构的融资需求。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_hongkong_booksellers_xi_book" target="bbc-mirror">香港铜锣湾书店事件：涉习近平新书作者现身</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_china_retired_officials_party_rule" target="bbc-mirror">中共组织部：离退休干部党员要守规矩不信教</a>
 </h2>
 <p>中组部负责人称，离退休干部党员应做到“树立纪律和规矩意识，验收政治纪律和政治规矩”；“不能信仰宗教、不能参加宗教活动”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_poland_crash_investigate" target="bbc-mirror">波兰重新调查前总统专机俄罗斯坠毁原因</a>
-</h2>
-<p>波兰宣布，政府就前总统卡钦斯基所乘专机在俄罗斯西部坠毁原因重新展开调查。那次事件导致波兰总统和其他95人丧生。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
