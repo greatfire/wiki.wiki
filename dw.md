@@ -60,7 +60,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HqTI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿桑奇要求英国瑞典还其自由</a>
 </h2>
@@ -323,7 +323,7 @@
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HqCp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国部门糊涂 难民返家无路</a>
 </h2>

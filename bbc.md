@@ -69,7 +69,7 @@
 </h2>
 <p>传闻说铜锣湾书店五名相关人士失踪与一本描述习近平私生活的书有关。BBC记者刘林报道：</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160205_uk_taiwan" target="bbc-mirror">台湾：英国对连署回应不损独立国家事实</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>防癌成为国人“生命保卫战”中的“大决战”。可是“决战”并没有“决胜”，关键就是找不到高效的“救生之路”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160205_fooc_chinese_goods_us" target="bbc-mirror">记者来鸿：在纽约靠“中国制造”过一天</a>
 </h2>
