@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160205/c05panda/" target="nyt-mirror">一个美国众议员的夙愿：请中国大熊猫来纽约</a>
+</h2>
+<p>过去几年，马洛尼多方游说，要求纽约市长支持引进大熊猫，争取引进熊猫的私人赞助，还访问成都，希望说服中国人合作。尽管阻力重重，但她坚信：纽约需要一对大熊猫。                Todd Heisler/The New York Times                众议员卡罗琳·B·马洛尼在布朗克斯动物园。她已经游说多年，想将大熊猫引进到纽约市。                                    Office of Representative Carolyn Maloney                    2014年8月，马洛尼前往中国四川省成都大熊猫...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160205/c05china/" target="nyt-mirror">习近平强化集权，“习核心”指日可待？</a>
 </h2>
 <p>中国多名地方领导人陆续表态“维护习近平核心”，中共时隔多年再提“核心”说法。除了反腐、法制和军事改革外，习近平在巩固个人政治地位和权力上更进一步。                Jason Lee/Reuters                2015年9月，中国国家主席习近平在为庆祝中国人民抗日战争胜利70周年纪念章颁发的仪式上。                                    Tyrone Siu/Reuters                    中国深圳，游人在邓小平的肖像前留影。                    北京——中国国家主席习近平已经比他最近的两...</p>
@@ -134,17 +140,11 @@
 </h2>
 <p>虽然没有医生会建议你为了健康而开始饮酒，但确实有研究证据表明中度饮酒是安全的，对许多人来说甚至还可能有益于健康：它与心血管疾病、糖尿病和死亡率降低相关。                Matthew Staver for The New York Times                只要不引发滥用，适度饮酒通常是安全的，甚至可能对某些人的健康有益。                在过去的一年里，我试图澄清很多关于食品和饮料的误解：其中包括食盐、人工甜味剂，乃至于水。现在我来说说酒：葡萄酒、啤酒和鸡尾酒。虽然对于酒精滥用和误用导致的危险后果，我曾写过一些文章，但并不意味着它毫无可取之处。很...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160204/c04chinafrayer/" target="nyt-mirror">在Instagram上“放眼中国”</a>
 </h2>
 <p>两个常驻中国的摄影记者在Instagram上开设了一个集体账号，供中外记者交流传播，自由分享他们捕捉到的中国的不同侧面。但中国人需要翻墙才能看到。                Kevin Frayer/Getty Images                                北京——盖蒂图片社(Getty Images)的凯文·弗雷尔(Kevin Frayer)和法新社(Agence France-Presse)的弗雷德·杜福尔(Fred Dufour)是两名在中国生活的摄影师。去年6月，他们开设了一个集体Instagram帐号，用来展示在中国各地拍摄的照片和视频短片。这个帐号...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160204/c04letters/" target="nyt-mirror">那些白色恐怖时代的狱中家书</a>
-</h2>
-<p>遇难者在被处决前留下的只言片语里，有对妻子的嘱托、对父母的不舍和对儿女的牵挂。这些信件在多年后终于回到家人的手中。                Billy H.C. Kwok for The New York Times                刘耀廷在白色恐怖期间在狱中写下的一封家书。他于1954年被处决。                在被成为“白色恐怖”的台湾政治独裁统治期间，囚犯们在在被处决前获准给家人们写信。这些最后的家书在多年后重见天日，以下是部分信件的节选。郭庆(Guo Ching)被处决于1952年“一个人总是有一天要死的，请您们不要过分伤心吧！”——写给妻子的遗书​​...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
