@@ -40,7 +40,7 @@
 <i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hq7r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">失踪香港书商"显身"内地看守所</a>
 </h2>
@@ -64,7 +64,7 @@
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hq3Q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：猴年大“移”</a>
 </h2>
