@@ -27,7 +27,7 @@
 </h2>
 <p>据香港亚视新闻报道指，商人王征以亚视主要债权人身份，向高等法院申请临时清盘令。亚视营运总裁马熙宣布辞职。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160205_uk_china_cny" target="bbc-mirror">英国首相卡梅伦发表农历猴年拜年贺辞</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>国际田联就一封据称是中国长跑名将王军霞1995年指控“马家军”使用禁药的检举信展开正式调查。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160205_coc_china_cancer_crisis" target="bbc-mirror">大家谈中国：你对中国与全球癌症知多少？</a>
 </h2>
