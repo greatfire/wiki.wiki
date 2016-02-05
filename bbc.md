@@ -33,7 +33,7 @@
 </h2>
 <p>一批专家正在爱丁堡开会，讨论苏格兰及其首府应该如何更好地打入中国这个全球利润最丰厚的旅游市场。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160205_eu_uk_denmark" target="bbc-mirror">英国与欧盟关系改革方案获丹麦支持</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>防癌成为国人“生命保卫战”中的“大决战”。可是“决战”并没有“决胜”，关键就是找不到高效的“救生之路”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160205_fooc_chinese_goods_us" target="bbc-mirror">记者来鸿：在纽约靠“中国制造”过一天</a>
 </h2>
