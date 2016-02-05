@@ -27,7 +27,7 @@
 </h2>
 <p>津巴布韦宣布全国严重旱灾；BBC记者报道：除粮食外，烟草和棉花生产也遭沉重打击。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_china_tianjin_blast_investigation" target="bbc-mirror">天津港大爆炸“是重大生产安全事故”</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>日本大型电机公司夏普（Sharp）董事会决定接受台湾大型电机企业鸿海7000亿日元（约60亿美元）援助。鸿海董事长郭台铭周五（2月5日）说：“希望今天下午两、三点前后就能签署最终合约”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160205_hk_flower_market" target="bbc-mirror">视频：香港猴年春节花市</a>
 </h2>
