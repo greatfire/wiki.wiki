@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160205_hk_flower_market" target="bbc-mirror">视频：香港猴年春节花市</a>
+</h2>
+<p>一年一度的香港年宵市场已拉开帷幕。位于市区的为多利亚公园是全港最大的年宵市场，今年有近2000多个摊位的年货和花卉供市民和游客选择。其中，花市吸引了不少目光。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160205_us_election_2016_clinton_sanders" target="bbc-mirror">美国大选：希拉里与桑德斯电视辩论再交锋</a>
 </h2>
 <p>美国民主党总统候选人希拉里·克林顿与伯尼·桑德斯在新罕布什尔州举行的电视论坛上首次进行一对一的辩论交锋。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>美国“美中经济与安全评估委员会”发表报告说，人民币将在未来10年占据日元、欧元和英镑的失地，同时“小幅度侵蚀”美元地位。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160204_vid_tpp_winners_losers" target="bbc-mirror">视频：哪个国家从TPP获益最多？</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_us_cater_trump" target="bbc-mirror">美国前总统卡统:希望特朗普在共和党出线</a>
-</h2>
-<p>美国前总统吉米·卡特周三在伦敦英国上议院发表演说，演讲主旨为Guinea worm disease(麦地那龙线虫病)在全球的治理及进展。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_us_cater_trump" target="bbc-mirror">美国前总统卡特希望特朗普在共和党出线</a>
 </h2>
 <p>美国前总统吉米·卡特周三在伦敦英国上议院发表演说，演讲主旨为Guinea worm disease(麦地那龙线虫病)在全球的治理及进展。</p>
 <p>
