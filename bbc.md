@@ -45,7 +45,7 @@
 </h2>
 <p>国际田联就一封据称是中国长跑名将王军霞1995年指控“马家军”使用禁药的检举信展开正式调查。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160205_coc_china_cancer_crisis" target="bbc-mirror">大家谈中国：你对中国与全球癌症知多少？</a>
 </h2>
@@ -56,6 +56,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160205_fooc_chinese_goods_us" target="bbc-mirror">记者来鸿：在纽约靠“中国制造”过一天</a>
 </h2>
 <p>中资涌入引发一定担心：中国这是要掌控美国经济？来试一回吧，从穿衣吃饭、到娱乐交友……在纽约能否仅靠中国产品过活？</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160205_ukpress_xi_financial_scams" target="bbc-mirror">英媒：金融骗案为习近平带来政治烦恼</a>
+</h2>
+<p>《经济学人》杂志探讨e租宝等同类金融诈骗对习近平带来的问题；《每日电讯报》分析最近美元下跌是“中国的及时雨”。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -75,13 +81,13 @@
 </h2>
 <p>坊间传闻铜锣湾书店五名相关人士失踪与一本描述习近平私生活的书有关。一名作家对BBC说，他就是该本书的其中一名作者。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_hongkong_booksellers_xi_book" target="bbc-mirror">香港铜锣湾书店事件：涉习近平新书“作者”现身</a>
 </h2>
 <p>坊间传闻铜锣湾书店五名相关人士失踪与一本描述习近平私生活的书有关。一名作家对BBC说，他就是该本书的其中一名作者。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_taiwan_japan_hon-hai_sharp" target="bbc-mirror">夏普选择鸿海度量日本社会价值观</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_india_navies_review" target="bbc-mirror">印度举行海上阅舰式 50国舰船参加</a>
 </h2>
 <p>印度开始举行国际海上阅舰式，来自50个国家的海军舰队船舰齐聚印度东部海岸。印度正寻求扩大在这个地区的影响力。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_renminbi_dollar_dominance" target="bbc-mirror">美智库称人民币不可能在10年内取代美元</a>
-</h2>
-<p>美国“美中经济与安全评估委员会”发表报告说，人民币将在未来10年占据日元、欧元和英镑的失地，同时“小幅度侵蚀”美元地位。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
