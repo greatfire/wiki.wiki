@@ -27,7 +27,7 @@
 </h2>
 <p>英国首相卡梅伦和欧洲理会主席图斯克达成的有关欧盟与英国关系的欧盟改革计划不仅在英国受到强烈批评，也令所有其他欧盟成员国感到不满。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_india_navies_review" target="bbc-mirror">印度举行海上阅舰式 50国舰船参加</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美国与环太平洋等12个国家2月4日签署“跨太平洋伙伴关系协定”（TPP，Trans-Pacific Partnership）。哪个国家获益最大？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_syria_donors_conference" target="bbc-mirror">援助叙利亚伦敦大会承诺提供紧急援助</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>联合国工作组裁定维基解密创办人阿桑奇被“强制拘禁”，但英国警方表示此裁定并无法律约束力。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160204_taiwan_sharp" target="bbc-mirror">台湾鸿海提案60亿美金收购日本夏普电子</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>继前一日报道中国化工集团就收购瑞士农化集团先正达可能创中国企业跨境收购案记录消息后，英国媒体周四（2月4日）深入分析这一交易可能涉及的问题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160204_health_world_cancer_day" target="bbc-mirror">世界癌症日：你对中国与全球癌症知多少？</a>
 </h2>
