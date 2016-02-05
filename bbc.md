@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_taiwan_quake" target="bbc-mirror">台湾南部6.7级地震 全岛有强烈震感</a>
+</h2>
+<p>美国地质勘探局报道，台湾南部当地时间周六（6日）清晨3点56分发生里氏6.7级地震。包括屏东、台南、新竹、台北都出现剧烈摇晃。</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160205_scotland_china_tourism" target="bbc-mirror">苏格兰开会讨论如何吸引更多中国游客</a>
+</h2>
+<p>一批专家正在爱丁堡开会，讨论苏格兰及其首府应该如何更好地打入中国这个全球利润最丰厚的旅游市场。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160205_eu_uk_denmark" target="bbc-mirror">英国与欧盟关系改革方案获丹麦支持</a>
 </h2>
 <p>英国首相卡梅伦在欧盟改革计划问题上获得丹麦支持。首相拉斯姆森表示，停止对移民发放福利是“可以理解和接受的”。</p>
@@ -69,7 +81,7 @@
 </h2>
 <p>北京与台北热线再次通话。国台办主任张志军说两岸关系未来不明朗；陆委会主委夏立言则说选举基本上与两岸政策因素无关。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_china_tianjin_blast_investigation" target="bbc-mirror">天津港大爆炸“是重大生产安全事故”</a>
 </h2>
@@ -111,7 +123,7 @@
 </h2>
 <p>《经济学人》杂志探讨e租宝等同类金融诈骗对习近平带来的问题；《每日电讯报》分析最近美元下跌是“中国的及时雨”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_china_illegal_fundraising" target="bbc-mirror">中国国务院要求地方政府打击非法集资</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160205_lagarde_imf_comment_china_economy" target="bbc-mirror">拉加德：中国可避免硬着陆  但转型会冲击市场</a>
 </h2>
 <p>拉加德表示，中国向更慢但更可持续的经济增长转型将产生一定溢出效应，继续冲击全球石油和大宗商品出口国，增加对IMF和其他国际机构的融资需求。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_hongkong_booksellers_xi_book" target="bbc-mirror">香港铜锣湾书店事件：涉习近平新书作者现身</a>
-</h2>
-<p>坊间传闻铜锣湾书店五名相关人士失踪与一本描述习近平私生活的书有关。一名作家对BBC说，他就是该本书的其中一名作者。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_hongkong_booksellers_xi_book" target="bbc-mirror">香港铜锣湾书店事件：涉习近平新书“作者”现身</a>
-</h2>
-<p>坊间传闻铜锣湾书店五名相关人士失踪与一本描述习近平私生活的书有关。一名作家对BBC说，他就是该本书的其中一名作者。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
