@@ -21,7 +21,7 @@
 </h2>
 <p>日本大型电机公司夏普（Sharp）董事会决定接受台湾大型电机企业鸿海7000亿日元（约60亿美元）援助。鸿海董事长郭台铭周五（2月5日）说：“希望今天下午两、三点前后就能签署最终合约”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160205_hk_flower_market" target="bbc-mirror">视频：香港猴年春节花市</a>
 </h2>
