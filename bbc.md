@@ -63,7 +63,7 @@
 </h2>
 <p>印度开始举行国际海上阅舰式，来自50个国家的海军舰队船舰齐聚印度东部海岸。印度正寻求扩大在这个地区的影响力。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160204_renminbi_dollar_dominance" target="bbc-mirror">美智库称人民币不可能在10年内取代美元</a>
 </h2>
