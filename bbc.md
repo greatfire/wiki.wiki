@@ -63,7 +63,7 @@
 </h2>
 <p>《经济学人》杂志探讨e租宝等同类金融诈骗对习近平带来的问题；《每日电讯报》分析最近美元下跌是“中国的及时雨”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_china_illegal_fundraising" target="bbc-mirror">中国国务院要求地方政府打击非法集资</a>
 </h2>
