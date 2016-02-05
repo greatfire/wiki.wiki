@@ -17,6 +17,46 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HqG1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿桑奇应获自由？英国瑞典不买账</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据路透社报道，英国方面周五表示，不接受联合国调查委员会对于阿桑奇受到"肆意拘禁"的裁定，并且宣称只要这位维基解密的创始人一离开厄瓜多尔驻英大使馆，就会立刻对其实施逮捕。</p>
+<p>
+"这（联合国的裁决）不能改变任何事情。我们完全反对任何有关阿桑奇受到肆意拘禁的断言。英国政府已经向联合国明确表达了立场，我们将会对相关工作委员会的立场提出正式的交涉"，一位英国政府发言人表示。</p>
+<p>
+"事实上，他（阿桑奇）是为了躲避司法责任的追究才自愿选择留在厄瓜多尔大使馆里的"，这位发言人在伦敦表示，"针对他的性侵指控仍然存在，欧洲通缉令也仍然有效，所以英国会继续保留将其引渡至瑞典的合法权利。"</p>
+<p>
+<b>"人身自由受限制"</b></p>
+<p>
+在此之前，联合国下属的一个负责调查肆意捕拘禁案例的委员会周五发表了一份长达18页的报告文件，认为维基解密创始人阿桑奇从2010年12月起至今一直受到英国和瑞典当局的"肆意拘禁"。该工作组认为阿桑奇应该重获自由，并且得到赔偿。</p>
+<p>
+瑞典司法机构计划对阿桑奇进行有关2010年涉嫌性侵犯案件的问讯。阿桑奇虽然一直坚称自己无罪，但是却拒绝到瑞典接受司法审理。因此他在厄瓜多尔驻伦敦大使馆寻得庇护，从2012年6月起就一直生活在使馆内。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19028793/19026317" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19026317_401,00.jpg" alt="London ecuadorianische Botschaft Julian Assange" title="英国警方仍然时刻准备逮捕阿桑奇"></a>
+<p>英国警方仍然时刻准备逮捕阿桑奇</p>
+</div> 
+<p>
+联合国相关调查委员会在报告中指出，阿桑奇从未在瑞典受到任何正式的指控，只是接受了初步调查而已。这也是对瑞典司法系统提出的间接批评。该委员会主席洪晟弼（Seong-Phil Hong）在一份声明中表示，阿桑奇所遭受的对人身自由的各种形式的限制，已经构成了"肆意拘禁"。</p>
+<p>
+<b>"案件调查不受任何影响"</b></p>
+<p>
+该委员会还援引了《公民及政治权利国际公约》的内容，指出应该"保障阿桑奇先生的行动自由，并且尊重他获得赔偿的正当权利"。瑞典和英国都是上述国际公约的签约国。联合国这一工作组的裁定对相关国家并不具有约束力。</p>
+<p>
+"根据瑞典法律，该工作组的声明对于正在进行的案件调查不会构成任何正式的影响"，瑞典最高检察院发言人罗桑德（Karin Rosander）表示。她表示，负责阿桑奇案件的检察官目前正在出行途中，不方便对联合国机构的相关裁决发表评论。</p>
+<p>
+该工作组在声明中批评瑞典司法机构行动"失当"，因为他们宁愿对阿桑奇发起欧洲通缉令，也不愿去寻求通过与英国达成双边共识而对阿桑奇进行问讯。声明还认为，瑞典检方"拒绝"考虑可以兼顾到阿桑奇避难权的其它方式来审问他。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hq7r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">3名失踪香港书商"现身"内地看守所</a>
 </h2>
 <p>
@@ -83,6 +123,29 @@
 德国联邦移民与难民管理局接连因为审批难民申请过程冗长受到各界批评。德国内政部长也几次明确提出，必须加快难民审批程序，避免官僚拥堵。联邦移民与难民管理局在被德国电视一台"Monitor"节目记者问及为什么部分难民申请人的证件在德国部门不翼而飞时，该管理局承认，有过证件存放处不明的情况，但一般来说都可以重新找回。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Hq3O?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高瑜赴德就医受阻</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）根据德新社消息，中国记者高瑜出境赴德国治病受阻。71岁的高瑜患有心脏疾病，去年11月她被获准保外就医。高瑜的代理律师尚宝军本周四（2月4日）向德新社表示，虽然高瑜有护照和签证，但是已经等了两个月，官方还没有批准。他说当局没有批准也没有给予拒绝，他们就是不做回应。</p>
+<p>
+尚宝军还表示，高瑜迫切地需要治疗。除了心脏有问题外，她也有患有高血压和其他疾病。因为没有退休金和医保，她在中国没有能力支付医药费用。在德国她获得援助支持。法国国际广播电台本周四援引尚宝军表示，高瑜几个月前获释时，当局曾经承诺将负担她的退休以及医疗等费用，但是承诺至今并未兑现。如今高瑜前往德国治疗的手续齐全，唯一欠缺的就是中国官方的批准。</p>
+<p>
+德新社指出，尚宝军的言语十分谨慎，因为不与外媒联系是高瑜保释的条件之一。这名律师表示："我十分担忧她的情况会恶化。但是我们没有其它的选择。"</p>
+<p>
+高瑜的另一名律师莫少平则对德国之声表示，高瑜在被羁押期间，身体状况确实很不好，原先就有的一些疾病进一步恶化；但在获准保外就医后，她的健康状况已经明显有所好转。他还对德国之声透露，按照相关法规，保外就医、监外执刑期间，当事人未经监管当局批准不得离开居住地，“更不用说去国外了；但是如果经过当局的批准和同意，(高瑜)出国也并非不可以。”</p>
+<p>
+莫少平介绍说，中国此前已经有过服刑人员保外就医期间获批出国的先例。</p>
+<p>
+高瑜2014年被捕，去年4月她被判处7年有期徒刑。11月的二审将刑期
+<a href="http://dw.com/zh/%E9%AB%98%E7%91%9C%E6%A1%88%E4%BA%8C%E5%AE%A1%E6%94%B9%E5%88%A45%E5%B9%B4%E6%9A%82%E4%BA%88%E7%9B%91%E5%A4%96%E6%89%A7%E8%A1%8C/a-18877419">由原先的7年减至5年</a>，当天法院判决允许高瑜保外就医。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
 </p>
 <p>
 	<small> ============== 1小时前</small>
@@ -610,101 +673,6 @@ EEW总部位于下萨克森州的黑尔姆斯特(Helmstedt)，有逾千名员工
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HpXp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国调查委员会裁定对阿桑奇的“拘禁”不当</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）此前曾有报道表示，本周五，联合国下属的一家负责调查恣意逮捕拘禁案例的委员会即将对阿桑奇（Julian Assange）所涉的案件公布调查结果。维基解密创办人、澳大利亚国籍的阿桑奇投诉英国和瑞典侵犯了他的合法权益。如果联合国调查委员会得出的结论对阿桑奇有利，他希望能够迅速重新获得护照，并且相关国家应该立即终止所有逮捕他的企图。</p>
-<p>
-周四，英国广播公司报道称，联合国的调查委员会做出对阿桑奇有利的裁定。截至发稿，联合国方面没有对这一报道做出回应。</p>
-<p>
-2010年，瑞典两名女性指控阿桑奇对她们实施过性侵犯和性骚扰。阿桑奇因为担心自己会被瑞典警方引渡至美国，而于2012年向厄瓜多尔驻英国大使馆寻求政治庇护。到目前为止，阿桑奇已经在该使馆居住了近4年。</p>
-<p>
-阿桑奇在Twitter上表示："如果联合国调查委员会做出的结论是我对英国和瑞典的指控无效，那么我会于本周五离开厄瓜多尔大使馆，接受英国警方的逮捕。因为已经不存在上诉的可能性了。"</p>
-<p>
-阿桑奇创办的维基解密成立于2006年。2010年该网站公布了阿富汗战争日记，伊拉克战争日志，特别是泄露的大量美国外交电文令全世界对美国的行动有了新的和较为负面的看法。</p>
-<p>
-这令华盛顿政府大为恼火。美国政客公开主张刺杀阿桑奇。美国政府决定以最严厉的手段对付维基解密网站，同时也包括那些帮助维基解密泄露秘密文件者。</p>
-<p>
-2013年，美国一家军事法庭判处美国陆军士兵曼宁（Bradley Manning）35年监禁。曼宁曾向维基解密提供了超过70万份涉及美国政府和军方的秘密文件。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HpYT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">抗议相伴 十二国签署TPP</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AE%89%E5%80%8Dtpp%E5%B0%86%E5%BC%80%E5%90%AF%E4%BA%9A%E6%B4%B2%E6%96%B0%E4%B8%96%E7%BA%AA/a-18762503" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安倍：TPP将开启亚洲“新世纪”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>历时5年的TPP谈判于周一结束。日本首相安倍晋三称，这个全球最大贸易区的建立将开启亚洲“新世纪”，并希望中国有朝一日能参与TPP。 (06.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%BD%91%E6%B0%91%E6%89%B9tpp%E6%84%8F%E5%9C%A8%E6%8A%97%E8%A1%A1%E4%B8%AD%E5%9B%BD/a-18763337" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国网民批TPP意在抗衡中国</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>北京对TPP的签订做出表态称，TPP是当前亚太地区重要的自贸协定之一。而中国社交媒体上则出现批评声浪，认为这个新设立的自贸区意在抗衡中国的影响力。 (06.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%B0%E5%B0%BC%E6%9C%89%E6%84%8F%E5%8A%A0%E5%85%A5%E7%BE%8E%E5%9B%BD%E4%B8%BB%E5%AF%BC%E7%9A%84tpp/a-18807659" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">印尼有意加入美国主导的TPP</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>印尼总统佐科·维多多周一在美国华盛顿与美国总统奥巴马举行会晤后表示，印尼有意加入跨太平洋伙伴关系协定(TPP)。 (27.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E5%B0%86%E5%9C%A8apec%E4%B8%8A%E5%A4%A7%E5%8A%9B%E6%8E%A8%E9%94%80ftaap/a-18839533" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京将在APEC上大力推销FTAAP</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>亚太经合组织(APEC)峰会下周即将在菲律宾举行。北京方面希望借此机会继续推广亚太自贸区（FTAAP）。亚太自贸区被看作是应对美国主导的“跨太平洋伙伴关系协定”（TPP）的“北京版”。 (10.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-(德国之声中文网)周四一早，大约2000名示威者聚集在新西兰首都惠灵顿的市中心，不少人还堵住了一些重要的路口。他们在抗议TPP--一份由美国、日本、加拿大、澳大利亚、新西兰越南、新加坡、文莱、马来西亚、智利、墨西哥、秘鲁共12国参与的自由贸易协定。抗议者认为，协议的谈判过程中充满了暗箱操作，协议今后还有可能侵蚀一国主权；还有不少人认为，这份协议太过倾向于美国。</p>
-<p>
-而对于会场内的12国政府高官而言，TPP则有助于打破贸易与投资壁垒；东道主、新西兰总理约翰·基(John Key)说："对于新西兰以及其他11个协议签署国而言，今天都是一个重要的日子。我们的目标是增进共同繁荣、创造就业岗位、促进经济可持续发展。"</p>
-<p>
-没有出席签字仪式的美国总统奥巴马也通过一份声明表达了祝贺。他说，TPP将使得美国--而非中国这样的国家--能够主导21世纪的路线与规则，尤其是在亚太这一充满活力的地区。奥巴马的这份声明同时也面向美国国内受众，他指出，TPP是一份"全新类型的贸易协定，将美国劳动者的利益置于首位。……简而言之，TPP将巩固美国在国外的领导力、并将提升美国国内的就业水平。"</p>
-<p>
-澳大利亚贸易部长罗布(Andrew Robb)则说，TPP将消除签署国之间98%的贸易壁垒。他希望各签署国都能尽快在国内立法落实该协议，"这将使得商品以及贸易能够更好地触及12国的8亿民众；这占到全球GDP的36%。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19026093/18762795" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18762795_404,00.jpg" alt="Transpazifische Partnerschaft Freihandelsabkommen TTP" title="2015年10月5日，12国就协议文本达成一致"></a>
-<p>2015年10月5日，12国就协议文本达成一致</p>
-</div> <p>
-<b>中国被排除在外</b></p>
-<p>
-早在2005年，新加坡、文莱、新西兰、智利即协议发起跨太平洋伙伴关系。而在美国有意加入后，该协议的重要性迅速提高。去年10月，12国就协议文本正式达成了一致。新西兰总理约翰·基(John Key)还透露，目前，一些其他国家也有意加入TPP，"这将形成更大规模的区域经济整合。"</p>
-<p>
-而作为亚太地区国家、全球第二大经济体，中国却被排除在TPP协议之外。中国商务部在周四上午通过其网站表示，中方已经注意到协议正式签署，并称中方正在研究、评估这份内容广泛的协议。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HpXp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国调查委员会裁定对阿桑奇的“拘禁”不合理</a>
 </h2>
 <p>
 <p>
