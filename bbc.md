@@ -21,7 +21,7 @@
 </h2>
 <p>英国首相卡梅伦在2016年农历猴年新春之际发表拜年贺辞。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160205_uk_taiwan" target="bbc-mirror">英国官方回应“承认台湾为国家”连署案</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>春运期间在外打工的民工要回家可谓是路漫漫。BBC摄制组跟踪拍摄。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_china_athletics_scandal_ma" target="bbc-mirror">国际田联开始调查马家军“用药”指称</a>
 </h2>
