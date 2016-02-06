@@ -17,6 +17,55 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hqjx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">反恐要紧 推特封闭12.5万账号</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)推特是在企业的官方博客上公布这一消息的；文章称，这些账号都曾威胁使用恐怖主义手段或是为恐怖主义做宣传。此外，推特还增加了人手来检验用户举报的涉恐内容。</p>
+<p>
+推特同时也承认，在鉴别恐怖主义内容方面，并不存在什么"神奇的算法"；因此，全球的网络平台都不得不依照相对有限的信息来作出是否封闭一个账号的决定。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%89%8E%E5%85%8B%E4%BC%AF%E6%A0%BC%E8%87%B4%E7%94%B5%E5%A5%A5%E5%B7%B4%E9%A9%AC-%E6%89%B9%E8%AF%84%E6%94%BF%E5%BA%9C%E7%BD%91%E7%BB%9C%E7%9B%91%E6%8E%A7/a-17498156" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">扎克伯格致电奥巴马 批评政府网络监控</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国硅谷和政府之间的关系进入冷冻期，原因是情报机构在网上收集信息的行为已威胁到其生意。Facebook首席执行官扎克伯格表示深感失望，微软创始人比尔·盖茨也就此发表言论。
+(15.03.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A5%A5%E5%B7%B4%E9%A9%AC%E4%B8%BA%E5%AE%89%E5%85%A8%E5%B1%80%E7%BD%91%E7%BB%9C%E9%97%B4%E8%B0%8D%E6%B4%BB%E5%8A%A8%E8%BE%A9%E6%8A%A4/a-16867516" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥巴马为安全局网络间谍活动辩护</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p> (07.06.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>和政府合作</b></p>
+<p>
+许多极端主义者的账号被封闭后，往往会立刻重开一个新账号。推特公司在博客中表示，公司团队现在正尝试鉴别出这些相似账户并予以封闭。这一社交网络平台还透露，在反恐事宜上正和美国联邦调查局等国家机关开展合作。</p>
+<p>
+包括美国在内的众多国家都曾经要求推特加强措施，应对涉恐内容。"伊斯兰国"支持者曾经通过推特发布视频链接，展示人质被斩首的画面。</p>
+<p>
+<b>反恐与言论自由如何平衡？</b></p>
+<p>
+推特的博客文章还指出，一方面，该网站在贯彻公司自己的规定以及国家制订的法律，另一方面，也尽量为用户提供自由表达观点的空间--这也包括一些人所不同意甚至令其感到受伤害的观点。推特将努力实现这两方面的平衡。不过，这一全球最为重要的社交媒体之一也承认，虽然封闭了大量账户，但是恐怖分子及其支持者不会停止其宣传；他们会转而利用其他网络平台作为其传播工具。尽管如此，推特依然表示要继续"坚决贯彻"公司在反恐领域的方针，加强与政府当局以及相关组织的合作，寻求 "删除恐怖主义内容的解决之道"。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hqgs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习奥通电话 寻求共识制裁朝鲜</a>
 </h2>
 <p>
@@ -711,30 +760,6 @@
 2月4日，香港警方称，失踪事件又有最新消息：港警收到广东省公安厅警务联络科的复函，表示"经了解，吕波、张志平、林荣基先生因涉嫌一名桂人士的案件，在内地从事违法犯罪活动，被内地有关部门依法采取刑事强制措施，现正接受审查"。</p>
 <p>
 但吕波、张志平、林荣基的具体下落，目前还不清楚。内地警方的复函中也没有明确桂人士的案件是否就是桂敏海（或桂民海、桂明海），也未透露涉案细节。</p>
-<p>
-此外，复函中内地警方还附上书店股东李波的又一封信件。香港《明报》引述信中内容称，内地有关部门已转达港警希望在内地与李波会面的要求，但李波"暂不需要与港警会面"，表示"若有需要，李波会主动联络港警。"</p>
-<p>
-其中林荣基的儿子向《明报》表示，据他所知父亲没有在内地犯案，要求港府全力协助调查。</p>
-<p>
-欧盟议会要求，立即释放5名香港书商。声明中称，"呼吁立即将5人安全释放，并要求立即释放所有其他因言论自由和在香港出版遭任意逮捕者。"</p>
-<p>
-路透社的报道称，事件引发国际关注，这几人的失踪令外界担心内地当局可能正采取秘密手段，侵蚀自香港1997年从英国回归中国后一直实行的"一国两制"。</p>
-<p>
-<i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hq7r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">失踪香港书商"显身"内地看守所</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）销售所谓"禁书"的5名香港书商在3个月内神秘失踪。期间外界不断猜测，5人可能遭中国当局"绑架"至内地。年初，书店老板桂敏海突然出现在央视公开"认罪"。接着国家媒体又报道，书店股东李波在给家人的信中称，因在内地配合警方调查暂不能回港，身体安好。</p>
-<p>
-2月4日，香港警方称，失踪事件又有最新消息：港警收到广东省公安厅警务联络科的复函，表示"经了解，吕波、张志平、林荣基先生因涉嫌一名桂人士的案件，在内地从事违法犯罪活动，被内地有关部门依法采取刑事强制措施，现正接受审查"。</p>
-<p>
-但吕波、张志平、林荣基的具体下落，目前还不清楚。内地警方的复函中也没有明确桂人士的案件是否就是桂敏海（或桂民海、桂明海），也未透露对涉案细节。</p>
 <p>
 此外，复函中内地警方还附上书店股东李波的又一封信件。香港《明报》引述信中内容称，内地有关部门已转达港警希望在内地与李波会面的要求，但李波"暂不需要与港警会面"，表示"若有需要，李波会主动联络港警。"</p>
 <p>
