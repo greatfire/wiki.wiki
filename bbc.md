@@ -57,7 +57,7 @@
 </h2>
 <p>英国首相卡梅伦在欧盟改革计划问题上获得丹麦支持。首相拉斯姆森表示，停止对移民发放福利是“可以理解和接受的”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160205_taiwan_madonna_flag" target="bbc-mirror">麦当娜台北演唱披青天白日旗引发热议</a>
 </h2>
