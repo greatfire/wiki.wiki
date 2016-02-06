@@ -17,6 +17,37 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hqtr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾地震引发网络余震</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）不久前刚刚赢得台湾总统大选的民进党领导人蔡英文的脸书帐户再次成为两岸网民"唇枪舌战"的主要战场。地震发生约两小时后，蔡英文在脸书上发布的第一个信息是："农历年前深夜传来地震，想必大家都只有一个期盼：希望伤亡能减到最轻，一切都要平安、再平安！台南应变中心已于第一时间开设，由赖清德市长指挥处理。我也将关心转达给赖市长，并请台南市府救灾救护系统全力抢救。也请民众不要围观、不要妨碍救灾。天佑台湾！"</p>
+<p>
+也就是在这个脸书贴下，大陆和台湾两地的网民再次用展开了一场繁体字和简体字之间的直接互动。截至发稿，单贴评论数量超过1900次，分享超过1560次。署名"李欣洁"的脸书用户说："前几天FB上还一堆人在嘲笑南京大屠杀、汶川地震和天津爆炸，还说希望中国多死点人，现在呢?? 真是讽刺喔，不是不报，时候未到!"但也有包括"黄定东"在内的用户指出："虽然在统一方面有分歧，不过对于天灾我们还是要做到团结一心的，如果大陆方面有捐钱活动我也会捐。人道主义方面无关政治。"署名"黄良心"的用户则表态称："湾湾挺住！大过年的平平安安！有什么事咱过了年再吵吵！还给你们留表情包！"用户"Frankie Y Ting"用简体字发言表示："你们要好好活着 活着我们才能继续掐架 继续相互呛 继续斗图 对不？"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19031263/19031272" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19031272_401,00.jpg" alt="Screenshot von der Facebookseite von Tsai Ing-wen" title="蔡英文的脸书帐号再次成为“台独”和“小红粉”的阵地"></a>
+<p>蔡英文的脸书帐号再次成为“台独”和“小红粉”的阵地</p>
+</div> <p>
+<b>两极分化</b></p>
+<p>
+面对大陆网民的上述表态，台湾网民的两极分化严重，一方面有像"Yumi Chan"这样的网民表示："谢谢对岸的人的关心，我们台湾人是比你们想像的更坚强，更有手足之情会互相帮忙，因为我们台湾人有个共同的母亲叫'台湾'"。另一方面，也有像"Yuk Wah Chan"这样的用户说："屌！好多支那孽畜抽水！千万不要接受支那所谓'人道援助'。因为之后它们会讲为"如果不是中蝈帮忙，台湾冇能力救灾。"</p>
+<p>
+但在脸书上的大多数台湾本地用户还是关注督促政府应尽快采取行动抢险救灾，名为"Louis Shieh"的用户呼吁："日本，美国，中国，都愿过来支援。都要让他们来。分散救援。谁可以决定，请马总统不要再政治算计，答应吧！时间宝贵。"同中国汶川地震过去后的情形一样，也有许多台湾民众在地震过去后的第一时间要求政府大力检查"豆腐渣"工程。包括"鄭均章"在内的脸书用户呼吁："请台南市长赖清德先生先查封盖豆腐碴大楼的相关人员!不能让他们逍遥法外!请快点做!"</p>
+<p>
+而在中国大陆的社交媒体新浪上，许多网友的反应却并不十分理智。署名"DoomDaDaDiDaDak"坦言，在看到台湾地震的新闻时"我被我的第一反应惊呆了，我居然不是同情你知道吗，我为我这样的感情感到很可悲，更为台湾感到可悲，你们的所作所为把我的感情已经磨得差不多了。即使是这样，生命毕竟是生命，望平安！"名为"翔Kenshin"用户的发言也颇具代表性，他说："这回我相信蔡主席果然是天选之人了，一上任就天崩地裂了。"</p>
+<p>
+在新浪微博允许发布的评论中，虽然有人叫嚣"台独狗都应该被震死"，大多数人还是"为台湾祈福"，愿台湾平安。但也有不少人的态度是："没什么想法，我对台湾的好感全被台独败光了。"</p>
+<p>
+<b><i>使用我们的</i></b><b><i>App</i></b><b><i>，阅读文章更方便！给</i></b><b><i>yingyong@dingyue.info<span class="Apple-converted-space"> </span></i></b><b><i>发送一封空白电子邮件就能得到软件和相关信息！</i></b></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hqtb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：无所作为即是鼓励</a>
 </h2>
 <p>
@@ -119,7 +150,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hqjx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">反恐要紧 推特封闭12.5万账号</a>
 </h2>
@@ -234,7 +265,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hqh1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">地震影响台湾春运</a>
 </h2>
@@ -757,52 +788,6 @@ rechts
 <p>
 <i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HqCp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国部门糊涂 难民返家无路</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在德国申请并获批难民身份的主要是来自战乱国家的人。而目前在德国等待难民申请结果的人中，有不少是来自巴尔干地区或非洲地区被德国列为"安全国家"的申请人。这些人自己也知道在德国获得避难身份无望，部分人表示自愿返回原籍国家。</p>
-<p>
-而难民申请人想返回原籍国家，必不可少的是拿回自己当初递交难民申请时上交的护照。简单地说：没有护照，没法回家！</p>
-<p>
-德国电视一台节目"Monitor"走访了一个在德国申请避难的阿尔巴尼亚三口之家。这家夫妻俩到德国来就是想工作挣钱改善生活。他们目前生活在巴伐利亚州，避难申请递交了有一两年，一直没有回音，且获批难民身份希望渺茫。因此夫妻二人同意终止在德国的避难申请，返回阿尔巴尼亚。然而就在他们向德国有关部门索回自己的护照时，被告知护照去向不明，如果找到立即通知。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19028595/18708799" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18708799_401,00.jpg" alt="Deutschland Muslime Flüchtlingshilfe" title="抵达德国边境的难民申请人"></a>
-<p>抵达德国边境的难民申请人</p>
-</div> 
-<p>
-<b>部门一问三不知</b></p>
-<p>
-这家阿尔巴尼亚人如今等待拿回护照已经等了4个月。每次讯问都是无果而终，且各部门之间推脱责任，甚至无法说明究竟哪个部门应该对此负责。</p>
-<p>
-德国电视一台"Monitor"起初认为这只是个例，但节目记者对多个德国移民手续办理部门进行了走访后发现，德国这样的情况并不罕见。该节目对总共45个德国比较大的城市和地区的难民移民局进行了问询，其中三分之二的部门表示有过难民申请人证件丢失的现象，有些部门甚至表示时常发生这样的情况。莱茵地区福音新教慈善协会迪阿科尼（Diakonie）为难民申请人提供免费咨询的工作人员介绍说，仅在科隆一个城市就发生过上百人等待拿回证件而证件去向不明的情况。部分申请人等了半年之久才重获护照可以返回原籍国家。有些证件则至今没有下落。</p>
-<p>
-自从去年8月大批中东和北非难民申请者进入德国以来，德国政界一些代表几乎隔三差五就提出各种"高见"，控制难民接收数量以及减少已经在德国的申请人数。然而真有难民申请者自愿返回原籍国家时，却因为德国部门的失职，让这些人无法踏上返乡之路。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19028595/19028578" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19028578_404,00.jpg" alt="Frank-Juergen Weise BAMF Bundesamt für Migration und Flüchtlinge PK " title="BAMF负责人维泽（Frank-Juergen Weise）"></a>
-<p>BAMF负责人维泽（Frank-Juergen Weise）</p>
-</div> 
-<p>
-<b>找回证件不容易</b></p>
-<p>
-"Monitor"节目记者认为，德国难民接受和难民申请审核程序太过官僚，进入德国境内的难民申请人往往会经过联邦警察、州一级警察、难民申请登记处、地方难民临时住所这一级一级的登记注册，之后申请材料才递交到联邦移民与难民管理局（BAMF），这之后难民又在全德境内被分配到各个地方进行安置。在这一漫长的、经过无数部门的过程中，申请人的证件不翼而飞的情况时有发生。外加德国各部门没有对应付大批难民潮做好准备，诸多部门的档案库也没有联网，以至于要找回某个难民申请人的证件等同大海捞针。</p>
-<p>
-德国联邦移民与难民管理局接连因为审批难民申请过程冗长受到各界批评。德国内政部长也几次明确提出，必须加快难民审批程序，避免官僚拥堵。联邦移民与难民管理局在被德国电视一台"Monitor"节目记者问及为什么部分难民申请人的证件在德国部门不翼而飞时，该管理局承认，有过证件存放处不明的情况，但一般来说都可以重新找回。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
