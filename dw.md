@@ -149,7 +149,7 @@
 据台南市政府消防局信息显示，目前已经救出226人，派出300多名消防及救援人员。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hqtr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾地震引发网络余震</a>
 </h2>
