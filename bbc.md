@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160206_syria_turkey_refugee" target="bbc-mirror">土耳其边境地区叙利亚难民激增</a>
+</h2>
+<p>土耳其官员说，叙利亚北部冲突加剧之际，试图越过边境逃往土耳其的叙利亚人急剧增多。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_taiwan_quake_zhengzhonglan" target="bbc-mirror">台南地震维冠大楼倒塌暴露建筑问题</a>
 </h2>
 <p>台南芮氏6.4地震，至少11处建筑物倒榻或倾斜，最严重的“维冠金龙”仍在抢救中。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160205_scotland_china_tourism" target="bbc-mirror">苏格兰开会讨论如何吸引更多中国游客</a>
 </h2>
 <p>一批专家正在爱丁堡开会，讨论苏格兰及其首府应该如何更好地打入中国这个全球利润最丰厚的旅游市场。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160205_eu_uk_denmark" target="bbc-mirror">英国与欧盟关系改革方案获丹麦支持</a>
-</h2>
-<p>英国首相卡梅伦在欧盟改革计划问题上获得丹麦支持。首相拉斯姆森表示，停止对移民发放福利是“可以理解和接受的”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
