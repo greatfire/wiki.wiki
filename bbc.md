@@ -27,7 +27,7 @@
 </h2>
 <p>法国海岸警卫队周六（2月6日）早上在英吉利海峡救起4名试图乘坐充气橡皮艇前往英国的移民。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_taiwan_quake_rof" target="bbc-mirror">观察：位处太平洋“火之环”的台湾</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>美国教授博伊恩顿接受BBC中文网专访，讲述他调查朝鲜绑架日本人质背后的故事。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_taiwan_china_social_media" target="bbc-mirror">南台湾6.4地震　中国大陆高度关注</a>
 </h2>
