@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160206_uk_netizen_taiwan" target="bbc-mirror">“台湾女婿”回应英政府对网民联署表态</a>
+</h2>
+<p>发起网上联署要求英国政府“承认台湾国”的“台湾女婿”查普曼就政府回应再表态。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160206_video_tainan_quake" target="bbc-mirror">台南地震灾区航拍画面</a>
 </h2>
 <p>台南地震已经造成11人死亡，475人受伤。BBC中文网为您呈现航拍画面，让灾区状况一目了然。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160205_taiwan_madonna_flag" target="bbc-mirror">麦当娜台北演唱披青天白日旗引发热议</a>
 </h2>
 <p>美国流行天后麦当娜（玛丹娜)周四在台湾台北举办睽违已久的演唱会。在演唱会结束前，她身披青天白日满地红旗再度出场。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_hk_atv_administration" target="bbc-mirror">香港亚视：王征以债权人身份申请清盘</a>
-</h2>
-<p>据香港亚视新闻报道指，商人王征以亚视主要债权人身份，向高等法院申请临时清盘令。亚视营运总裁马熙宣布辞职。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
