@@ -21,7 +21,7 @@
 </h2>
 <p>台湾南部发生里氏6.4级地震，在台南等地引发楼房倒塌，目前陆续传出人员伤亡的消息。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_live_taiwan_earthquake" target="bbc-mirror">滚动播报：台湾南部6.4级地震　搜救持续</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>传闻说铜锣湾书店五名相关人士失踪与一本描述习近平私生活的书有关。BBC记者刘林报道：</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160205_uk_taiwan" target="bbc-mirror">台湾：英国对连署回应不损独立国家事实</a>
 </h2>
