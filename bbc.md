@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_taiwan_quake_morning" target="bbc-mirror">台湾南部里氏6.4级地震引发楼房倒塌</a>
+</h2>
+<p>台湾南部发生里氏6.4级地震，在台南等地引发楼房倒塌，目前陆续传出人员伤亡的消息。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_live_taiwan_earthquake" target="bbc-mirror">滚动播报：台湾南部6.4级地震　搜救持续</a>
+</h2>
+<p>台湾南部发生里氏6.4级强烈地震，台南等地传出楼房倒塌。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_taiwan_quake" target="bbc-mirror">台湾南部6.4级地震 全岛有强烈震感</a>
 </h2>
 <p>美国地质勘探局报道，台湾南部当地时间周六（6日）清晨3点56分发生里氏6.4级地震。包括屏东、台南、新竹、台北都出现剧烈摇晃。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160205_coc_china_cancer_crisis" target="bbc-mirror">大家谈中国：你对中国与全球癌症知多少？</a>
 </h2>
 <p>防癌成为国人“生命保卫战”中的“大决战”。可是“决战”并没有“决胜”，关键就是找不到高效的“救生之路”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160205_fooc_chinese_goods_us" target="bbc-mirror">记者来鸿：在纽约靠“中国制造”过一天</a>
-</h2>
-<p>中资涌入引发一定担心：中国这是要掌控美国经济？来试一回吧，从穿衣吃饭、到娱乐交友……在纽约能否仅靠中国产品过活？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160205_ukpress_xi_financial_scams" target="bbc-mirror">英媒：金融骗案为习近平带来政治烦恼</a>
-</h2>
-<p>《经济学人》杂志探讨e租宝等同类金融诈骗对习近平带来的问题；《每日电讯报》分析最近美元下跌是“中国的及时雨”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
