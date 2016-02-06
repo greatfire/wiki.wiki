@@ -14,6 +14,25 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.rmjdw.com//fanfuqianshao/20160206/15396.html" target="rmjd-mirror">中化总经理蔡希有被调查 </a>
+</h2>
+<p>
+	  <p align="justify">
+	<span style="font-size:18px;">  中国中化集团公司党组成员、董事、总经理蔡希有涉嫌严重违纪，目前正接受组织调查。</span></p>
+<p align="justify">
+	<span style="font-size:18px;"><strong>　　蔡希有简历：</strong></span></p>
+<p align="justify">
+	<span style="font-size:18px;">　　2014年8月出任中化集团总裁。</span></p>
+<p align="justify">
+	<span style="font-size:18px;">　　此前在中国石油化工集团公司先后担任锦州石油化工公司副总经理，大连西太平洋石油化工有限公司副总经理、代总经理，中国石化销售有限公司常务副经理，中国国际石油化工联合有限责任公司总经理、党委书记，中石化炼化工程（集团）股份有限公司董事长，中国石化集团公司党组成员、中国石化股份有限公司高级副总裁、总法律顾问等职务。兼任中国中化股份有限公司副董事长、中化泉州石化有限公司董事长、中国金茂控股集团有限公司董事长、金茂（中国）投资控股有限公司董事长。</span></p>
+<p align="justify">
+	<span style="font-size:18px;">　　毕业于抚顺石油学院，后获中国科技大连培训中心工商管理专业硕士学位，教授级高级经济师。（简历摘自中国中化集团公司网站）</span></p>
+
+      
+      </p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="http://www.rmjdw.com//fanfuqianshao/20160205/15337.html" target="rmjd-mirror">广东副省长刘志庚被查 </a>
 </h2>
 <p>
@@ -1310,26 +1329,6 @@
       </p>
 <p>
 	<small> ============== 62天前</small>
-</p><h2>
-	<a href="http://www.rmjdw.com//fazhizhongguo/20151204/15242.html" target="rmjd-mirror">湖南日报报业集团社长覃晓光被查 </a>
-</h2>
-<p>
-	  <center>
-	<span style="font-size:18px;"><img src="http://newpic.jxnews.com.cn/0/13/34/44/13344431_554793.jpg"></span>
-</center>
-<p style="text-align: center;">
-	<span style="font-size:18px;">　　覃晓光。资料图</span></p>
-<p>
-	<span style="font-size:18px;">　　中国经济网北京12月2日讯据湖南省纪委消息，湖南日报社党组书记、社长覃晓光涉嫌严重违纪，目前正接受组织调查。</span></p>
-<p>
-	<span style="font-size:18px;">　　<strong>覃晓光简历：</strong></span></p>
-<p>
-	<span style="font-size:18px;">　　覃晓光，男，1957年出生，湖南桃源人，中共党员，高级编辑，湖南大学研究生毕业，硕士学位。1980年3月任湖南电视台记者,1985年任湖南电视台新闻部副主任，1988年任湖南电视台新闻部主任；1993年任湖南电视台副台长；1996年1月起，任湖南省广播电视厅党组成员、副厅长、副总编辑并兼任湖南电视台副台长；2001年12月至2005年10月，任中共湖南省委宣传部副部长、湖南省新闻工作者协会主席；2005年10月至今任湖南日报报业集团(湖南日报社)党组书记、社长。</span></p>
-
-      
-      </p>
-<p>
-	<small> ============== 65天前</small>
 </p>
 <table>
     <tr>
