@@ -27,7 +27,7 @@
 </h2>
 <p>台湾南部发生里氏6.4级强烈地震，台南等地传出楼房倒塌。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_taiwan_quake" target="bbc-mirror">台湾南部6.4级地震 全岛有强烈震感</a>
 </h2>
