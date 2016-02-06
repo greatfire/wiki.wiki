@@ -40,7 +40,7 @@
 </div>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hqcn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾南部大地震 多处房屋倒塌</a>
 </h2>
@@ -110,7 +110,7 @@
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HqTI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿桑奇要求英国瑞典还其自由</a>
 </h2>
