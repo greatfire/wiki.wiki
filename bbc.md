@@ -21,13 +21,13 @@
 </h2>
 <p>台南芮氏6.4地震，至少11处建筑物倒榻或倾斜，最严重的“维冠金龙”仍在抢救中。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160206_business_taiwan_japan_sharp" target="bbc-mirror">鸿海收购夏普案变“长夜”计划</a>
 </h2>
 <p>原本被预计即将签约的鸿海收购夏普案，时下似乎显露出“长夜”状态……</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160206_video_tainan_quake" target="bbc-mirror">台南地震灾区航拍画面</a>
 </h2>
