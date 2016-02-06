@@ -27,7 +27,7 @@
 </h2>
 <p>台湾南部发生里氏6.4级强烈地震，台南等地传出楼房倒塌。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_taiwan_quake" target="bbc-mirror">台湾南部6.4级地震 全岛有强烈震感</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>韩国总统朴槿惠同国家主席习近平通电话，双方对话45分钟，朴槿惠呼吁中方支持联合国安理会制裁朝鲜的决议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160205_scotland_china_tourism" target="bbc-mirror">苏格兰开会讨论如何吸引更多中国游客</a>
 </h2>
