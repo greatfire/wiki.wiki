@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_taiwan_quake_zhengzhonglan" target="bbc-mirror">台南地震维冠大楼倒塌暴露建筑问题</a>
+</h2>
+<p>台南芮氏6.4地震，至少11处建筑物倒榻或倾斜，最严重的“维冠金龙”仍在抢救中。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160206_business_taiwan_japan_sharp" target="bbc-mirror">鸿海收购夏普案变“长夜”计划</a>
+</h2>
+<p>原本被预计即将签约的鸿海收购夏普案，时下似乎显露出“长夜”状态……</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160206_video_tainan_quake" target="bbc-mirror">台南地震灾区航拍画面</a>
 </h2>
 <p>台南地震已经造成11人死亡，475人受伤。BBC中文网为您呈现航拍画面，让灾区状况一目了然。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>美国教授博伊恩顿接受BBC中文网专访，讲述他调查朝鲜绑架日本人质背后的故事。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_taiwan_china_social_media" target="bbc-mirror">南台湾6.4地震　中国大陆高度关注</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_hk_atv_administration" target="bbc-mirror">香港亚视：王征以债权人身份申请清盘</a>
 </h2>
 <p>据香港亚视新闻报道指，商人王征以亚视主要债权人身份，向高等法院申请临时清盘令。亚视营运总裁马熙宣布辞职。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160205_uk_china_cny" target="bbc-mirror">英国首相卡梅伦发表农历猴年拜年贺辞</a>
-</h2>
-<p>英国首相卡梅伦在2016年农历猴年新春之际发表拜年贺辞。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160205_vid_hk_bookstore" target="bbc-mirror">视频：新书“作者”呼吁释放香港书店五人</a>
-</h2>
-<p>传闻说铜锣湾书店五名相关人士失踪与一本描述习近平私生活的书有关。BBC记者刘林报道：</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
