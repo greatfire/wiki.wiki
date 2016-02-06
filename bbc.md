@@ -57,7 +57,7 @@
 </h2>
 <p>美国教授博伊恩顿接受BBC中文网专访，讲述他调查朝鲜绑架日本人质背后的故事。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_taiwan_china_social_media" target="bbc-mirror">南台湾6.4地震　中国大陆高度关注</a>
 </h2>
