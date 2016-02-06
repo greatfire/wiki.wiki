@@ -34,7 +34,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HpmJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">纽约高端房产：暂处困境  崩盘尚远</a>
 </h2>
@@ -103,7 +103,7 @@
 德芙林指出，与普遍看法相反，纽约市场首先恰恰是面向美国客户的市场。她不认为她长期客户中的某一个会在经由她推介的业务中从事洗钱活动。不过她还补上了一句："当然没有人能确切的了解（所有情况）" 。</p>
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HqFi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林：流浪者要给难民让位？</a>
 </h2>
@@ -151,7 +151,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hqcn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">地震重创台湾 已7死300多伤</a>
 </h2>
