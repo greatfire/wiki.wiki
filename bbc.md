@@ -33,13 +33,13 @@
 </h2>
 <p>台湾南部大地震，在台南等地引发楼房倒塌，目前陆续传出人员伤亡的消息。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_taiwan_quake_morning" target="bbc-mirror">台湾南部里氏6.4级地震引发楼房倒塌</a>
 </h2>
 <p>台湾南部发生里氏6.4级地震，在台南等地引发楼房倒塌，目前陆续传出人员伤亡的消息。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_live_taiwan_earthquake" target="bbc-mirror">滚动播报：台湾南部6.4级地震　搜救持续</a>
 </h2>
