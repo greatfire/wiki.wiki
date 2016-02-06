@@ -47,7 +47,7 @@
 德国总理默克尔则呼吁俄罗斯以及叙利亚政府停止对反对派的攻势。她说，人道状况的恶化会进一步降低政治对话的成功几率。</p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HqmH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">Pegida"行动日" 欧洲多地"凑热闹"</a>
 </h2>
@@ -211,7 +211,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HpmJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">纽约高端房产：暂处困境  崩盘尚远</a>
 </h2>
