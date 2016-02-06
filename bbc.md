@@ -57,7 +57,7 @@
 </h2>
 <p>据香港亚视新闻报道指，商人王征以亚视主要债权人身份，向高等法院申请临时清盘令。亚视营运总裁马熙宣布辞职。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160205_uk_china_cny" target="bbc-mirror">英国首相卡梅伦发表农历猴年拜年贺辞</a>
 </h2>
