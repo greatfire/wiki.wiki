@@ -51,7 +51,7 @@
 </h2>
 <p>原本被预计即将签约的鸿海收购夏普案，时下似乎显露出“长夜”状态……</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160206_uk_netizen_taiwan" target="bbc-mirror">“台湾女婿”回应英政府对网民联署表态</a>
 </h2>
