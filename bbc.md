@@ -33,7 +33,7 @@
 </h2>
 <p>南台湾发生里氏6.4级地震，中国大陆关注地震灾情，但网民讨论再次与政治扯上关系。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_taiwan_quake_morning" target="bbc-mirror">台湾南部6.4级地震导致楼房倒塌</a>
 </h2>
