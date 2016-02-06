@@ -17,6 +17,36 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HqmH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">Pegida"行动日" 欧洲多地"凑热闹"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在"欧洲堡垒（Festung Europa）"的口号下，周六（2月6日）"Pegida"运动和欧洲其他反伊斯兰化组织发起一个共同的"行动日"集会活动。除"Pegida"大本营德累斯顿会有示威者上街游行外，华沙、布拉格、布拉迪斯拉发、格拉茨、阿姆斯特丹、伯明翰和波尔多的支持者也计划加入"行动日"活动。</p>
+<p>
+此外，澳大利亚堪培拉也有约400人走上街头，加入到反伊斯兰化的示威中。示威者手持横幅，上面写道"伊斯兰教就是反人类罪。"</p>
+<p>
+德累斯顿是"Pegida"运动的诞生地和大本营。据警方估计，周六该市将有约有1万5千名参加者。为防止仇外运动支持者和反对者之间发生冲突，当地警方尤其加强了戒备。</p>
+<p>
+警方和德累斯顿市估计，"行动日"现场将有约400名暴力左翼极端分子。来自德国多个联邦州的约1万名警察将参与到周六的安保行动中去。</p>
+<p>
+<b>"要对追随者的违法行为提出指控"</b></p>
+<p>
+萨克森州州长提里希（Stanislaw Tillich）对德国芬克传媒集团（Funke Mediengruppe）一家纸媒表示，"'爱国欧洲人反对西方伊斯兰（简称 Pegida）'的演讲者发言时从来都无所顾忌，他们公开呼吁对外国人和政治家使用暴力。"</p>
+<p>
+提里希认为，要对这一仇外组织采取一个行之有效的法律手段。提里希说，"我们必须对'Pegida'及其追随者的违法行为提出指控。"</p>
+<p>
+提里希还指出，"要明确区分组织者和那些因种种不满走上大街的示威者。"目前面临的挑战是，将"Pegida"的支持者召回对话桌前。</p>
+<p>
+<b>类似暴力事件数量急增</b></p>
+<p>
+此外，德国具有右翼极端背景的公开示威活动数量急剧上升。德国《明镜》在线公布的数据显示，去年第三季度和第四季度的统计数据表明，几个月内，此类游行的数量翻了1倍多，从95次增加至208次。参加示威的人数增加了两倍多，从1万零600人增至3万5900人。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hqjx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">反恐要紧 推特封闭12.5万账号</a>
 </h2>
 <p>
@@ -747,30 +777,6 @@
 就在同一天，美国国防部一发言人表示，在利比亚的"伊斯兰国"武装人员数量正在快速上升，目前已达5000人。</p>
 <p>
 <i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hq7r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">3名失踪香港书商"显身"内地看守所</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）销售所谓"禁书"的5名香港书商在3个月内神秘失踪。期间外界不断猜测，5人可能遭中国当局"绑架"至内地。年初，书店老板桂敏海突然出现在央视公开"认罪"。接着国家媒体又报道，书店股东李波在给家人的信中称，因在内地配合警方调查暂不能回港，身体安好。</p>
-<p>
-2月4日，香港警方称，失踪事件又有最新消息：港警收到广东省公安厅警务联络科的复函，表示"经了解，吕波、张志平、林荣基先生因涉嫌一名桂人士的案件，在内地从事违法犯罪活动，被内地有关部门依法采取刑事强制措施，现正接受审查"。</p>
-<p>
-但吕波、张志平、林荣基的具体下落，目前还不清楚。内地警方的复函中也没有明确桂人士的案件是否就是桂敏海（或桂民海、桂明海），也未透露涉案细节。</p>
-<p>
-此外，复函中内地警方还附上书店股东李波的又一封信件。香港《明报》引述信中内容称，内地有关部门已转达港警希望在内地与李波会面的要求，但李波"暂不需要与港警会面"，表示"若有需要，李波会主动联络港警。"</p>
-<p>
-其中林荣基的儿子向《明报》表示，据他所知父亲没有在内地犯案，要求港府全力协助调查。</p>
-<p>
-欧盟议会要求，立即释放5名香港书商。声明中称，"呼吁立即将5人安全释放，并要求立即释放所有其他因言论自由和在香港出版遭任意逮捕者。"</p>
-<p>
-路透社的报道称，事件引发国际关注，这几人的失踪令外界担心内地当局可能正采取秘密手段，侵蚀自香港1997年从英国回归中国后一直实行的"一国两制"。</p>
-<p>
-<i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
