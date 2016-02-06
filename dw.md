@@ -17,6 +17,103 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hqxn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">广东新年“第一虎”被指为东莞色情“保护伞”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据隶属于上海东方报业有限公司的"澎湃新闻"网站报道：春节前被打下的又一只"大老虎"--原广东省副省长刘志庚与东莞色情业有关联。他的家属也曾利用其权力大范围敛财。</p>
+<p>
+"澎湃新闻"在2月5日发表的一篇专题报道中指出，东莞"扫黄风暴"整整两年后，这位深耕东莞七年的前市委书记，终未能逃脱"裁决"，成为十八大以来继万庆良、朱明国后广东第三位落马的省部级官员。针对其人及其家属经商敛财的举报，彼时甚嚣尘上，几乎满城皆知。刘志庚落马消息公开后，国内多家媒体报道称其为东莞色情产业的"保护伞"。</p>
+<p>
+本周四（2月4日）刘志庚即被中央纪委带走调查。中央纪委监察部网站当日于北京时间晚间22点发布消息称，广东省副省长刘志庚涉嫌严重违纪，目前正接受组织调查。而就在一天前，他还在率队赴湛江、韶关等地检查督导春运工作。</p>
+<p>
+<b>刘志庚其人</b></p>
+<p>
+刘志庚1956年6月生，广东兴宁人。1985年2月加入中国共产党，曾就读于吉林大学政治经济学专业，拥有博士研究生学历。他曾经是兴宁县陂宁公社小学的一名教师，后被调入深圳市计划局综合计划处。从科员开始，他在不到10年的时间里升至深圳市计划局副局长。随后，他曾担任东莞市委书记、市人大常委会主任、党组书记，东莞军分区党委第一书记。并从2011年11月开始出任广东省副省长。</p>
+<p>
+"澎湃新闻"在报道中指出，刘志庚主政东莞期间，东莞"性都"之名愈演愈烈。刘志庚曾坦言，"很多妻子在丈夫去东莞出差时都会担心，这让我们感到丢脸！"但他还是解释称，这是外界对东莞的误解，"我们接触了很多高层、中层和基层的朋友，他们在来东莞之前就说东莞比较黄，但来了以后，就都不这么说了。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19031507/16627774" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,16627774_401,00.jpg" alt="China Dongguan Plastik Fabrik Industrie " title="东莞除了性产业以外，制造业也很发达"></a>
+<p>东莞除了性产业以外，制造业也很发达</p>
+</div> <p>
+报道称，这也让刘志庚从此背上"性都正名者"之名。2009年至2010年间，刘志庚也曾部署开展大规模扫黄，上千名色情从业人员被抓。当时，刘志庚表示要"拿出最硬的措施，执行最严的标准……扫黄工作要高调抓，决不能给外界以'黄色地带'的印象。"没过多久，刘志庚却开始批评"运动式"扫黄，指出"扫黄不能矫枉过正，各镇要把握好度。"事实证明，东莞色情业很快死灰复燃。直到2014年2月央视曝光后，"扫黄风暴"引起举国关注。</p>
+<p>
+<b>东莞色情产业的</b><b>"</b><b>保护伞</b><b>"</b></p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%AE%B0%E8%80%85%E8%B5%B0%E8%AE%BF%E6%80%A7%E9%83%BD%E4%B8%9C%E8%8E%9E/a-17576291" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国记者走访“性都”东莞</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国警方大动作扫荡东莞性服务业，引发人们对于这个东南小城的极大兴趣。德国《日报》记者特地前往当地采访，试图了解如今的东莞境况如何。此外中国经济是否出现萧条趋势也是德媒关心的话题。 (17.04.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%BC%82%E7%99%BD%E5%90%8E%E7%9A%84%E6%80%A7%E9%83%BD%E4%B8%9C%E8%8E%9E/a-17521167" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">漂白后的“性都”东莞</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>扫黄过后的中国“性都”东莞如今境况如何？德广联记者就此采访了当地的居民们。 (29.03.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%9C%E8%8E%9E%E6%89%AB%E9%BB%84%E5%8D%87%E7%BA%A7%E5%AE%98%E5%AA%92%E5%89%91%E6%8C%87%E6%80%9D%E6%83%B3%E9%BB%84%E6%B5%81/a-17438322" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">东莞扫黄升级，官媒剑指“思想黄流”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>东莞扫黄行动推广至全国范围。与中国公安部门并不少见的扫黄严打行动相比，这次东莞事件中的舆论升级更令人关注。
+(17.02.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BD%91%E6%B0%91%E6%8A%97%E8%AE%AE%E5%AE%98%E6%96%B9%E6%89%AB%E9%BB%84%E5%96%8A%E4%B8%9C%E8%8E%9E%E6%8C%BA%E4%BD%8F/a-17422163" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">网民抗议官方扫黄喊“东莞挺住！”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>央视报道东莞色情业，遭到网民前所未有的集体“吐槽”。色情业在中国存在争议，但运动式的“扫黄”被斥为虚伪，网民尤其反感对弱势群体尊严的践踏。
+(10.02.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>财新网援引知情人士消息称，此次"扫黄"运动，与有关部门从外围着手调查刘志庚在东莞的违纪违法行为有关。2013年底，中央第八巡视组进驻广东后，收到诸多关于刘志庚在东莞任上涉嫌违纪违法的举报材料，刘志庚被指是东莞色情产业的"保护伞"。</p>
+<p>
+"澎湃新闻"报道显示，在东莞市民眼里，刘志庚推动的"禁摩"（治理飞车抢夺）、"禁猪"（改善城市环境）、"禁人"（提高房租限制人口）政策，因触及各方利益，毁誉参半。财新网援引知情人士消息称，"扫黄"运动则与有关部门从外围着手调查刘志庚在东莞的违纪违法行为有关。2013年底，中央第八巡视组进驻广东后，收到诸多关于刘志庚在东莞任上涉嫌违纪违法的举报材料，刘志庚被指是东莞色情产业的"保护伞"。</p>
+<p>
+另外，刘志庚的家属也曾多次被人举报。"澎湃新闻"指出，东莞酒店娱乐业最需打点的，数刘志庚的妻子郑某。其大量承包消防器材及安保工程，已是公开的秘密。接近刘志庚的知情人士称，很多经营场所碰到消防检查"被不合格"，找其他消防公司整修都没用，这时会有人指点，找郑某的公司接手工程，就能通过检查。据报道，刘志庚同父异母的哥哥刘某以及刘志庚的妹妹也涉嫌利用刘志庚在政界任要职，收取贿赂，开设涉黄、涉毒的娱乐场所，并涉足房地产开发业。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19031507/17440402" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17440402_401,00.jpg" alt="China Prostitution " title="刘志庚也曾部署开展大规模扫黄，上千名色情从业人员被抓"></a>
+<p>刘志庚也曾部署开展大规模扫黄，上千名色情从业人员被抓</p>
+</div> <p>
+<b>打虎的目的</b></p>
+<p>
+东方报业旗下新闻网站"东网"报道称，今年广东省首名倒台高官刘志庚涉严重违纪受查后，东莞市民今日在观音山国家森林公园大门上挂起横额，写下"坚决拥护中央为民除害　东莞人民欢心鼓舞"，并就地放炮仗赠庆，更有人雇鼓手打鼓庆祝。</p>
+<p>
+香港资深记者、政论家林和立向美联社表示，刘志庚的落马表明习近平反腐倡廉运动的打击目标已经扩大到那些没有向他的大权亲表效忠的人。林和立认为，在之前的中国领导人还能容忍一定程度党派之争的背景下，看上去如今习近平要除掉所有那些"站错队"的人。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hqtr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾地震引发网络余震</a>
 </h2>
 <p>
@@ -46,7 +143,7 @@
 <b><i>使用我们的</i></b><b><i>App</i></b><b><i>，阅读文章更方便！给</i></b><b><i>yingyong@dingyue.info<span class="Apple-converted-space"> </span></i></b><b><i>发送一封空白电子邮件就能得到软件和相关信息！</i></b></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hqtb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：无所作为即是鼓励</a>
 </h2>
@@ -393,7 +490,7 @@ rechts
 德芙林指出，与普遍看法相反，纽约市场首先恰恰是面向美国客户的市场。她不认为她长期客户中的某一个会在经由她推介的业务中从事洗钱活动。不过她还补上了一句："当然没有人能确切的了解（所有情况）" 。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HqFi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林：流浪者要给难民让位？</a>
 </h2>
@@ -764,46 +861,6 @@ rechts
 <a href="http://dw.com/zh/%E5%8E%9F%E5%9B%BD%E5%AE%B6%E5%AE%89%E7%9B%91%E5%B1%80%E5%B1%80%E9%95%BF%E6%9D%A8%E6%A0%8B%E6%A2%81%E8%A2%AB%E9%AB%98%E6%A3%80%E7%AB%8B%E6%A1%88%E4%BE%A6%E6%9F%A5/a-18821367">杨栋梁</a>便因为"涉嫌严重违纪违法"而接受调查。据称，在其接受调查之前的两天，杨栋梁还出席了国务院工作组和天津抢险救援指挥部联席会议。杨栋梁此后被 "双开"（开除党籍、公职），并在11月初被正式宣布拘捕及立案侦查，涉嫌罪名为"利用职务便利收受财物、占有公共财物，并为他人谋取利益"。</p>
 <p>
 但中国官方从未说明，杨栋梁案是否与"8·12"天津爆炸案有关。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HqG1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿桑奇应获自由？英国瑞典不买账</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据路透社报道，英国方面周五表示，不接受联合国调查委员会对于阿桑奇受到"肆意拘禁"的裁定，并且宣称只要这位维基解密的创始人一离开厄瓜多尔驻英大使馆，就会立刻对其实施逮捕。</p>
-<p>
-"这（联合国的裁决）不能改变任何事情。我们完全反对任何有关阿桑奇受到肆意拘禁的断言。英国政府已经向联合国明确表达了立场，我们将会对相关工作委员会的立场提出正式的交涉"，一位英国政府发言人表示。</p>
-<p>
-"事实上，他（阿桑奇）是为了躲避司法责任的追究才自愿选择留在厄瓜多尔大使馆里的"，这位发言人在伦敦表示，"针对他的性侵指控仍然存在，欧洲通缉令也仍然有效，所以英国会继续保留将其引渡至瑞典的合法权利。"</p>
-<p>
-<b>"人身自由受限制"</b></p>
-<p>
-在此之前，联合国下属的一个负责调查肆意捕拘禁案例的委员会周五发表了一份长达18页的报告文件，认为维基解密创始人阿桑奇从2010年12月起至今一直受到英国和瑞典当局的"肆意拘禁"。该工作组认为阿桑奇应该重获自由，并且得到赔偿。</p>
-<p>
-瑞典司法机构计划对阿桑奇进行有关2010年涉嫌性侵犯案件的问讯。阿桑奇虽然一直坚称自己无罪，但是却拒绝到瑞典接受司法审理。因此他在厄瓜多尔驻伦敦大使馆寻得庇护，从2012年6月起就一直生活在使馆内。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19028793/19026317" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19026317_401,00.jpg" alt="London ecuadorianische Botschaft Julian Assange" title="英国警方仍然时刻准备逮捕阿桑奇"></a>
-<p>英国警方仍然时刻准备逮捕阿桑奇</p>
-</div> 
-<p>
-联合国相关调查委员会在报告中指出，阿桑奇从未在瑞典受到任何正式的指控，只是接受了初步调查而已。这也是对瑞典司法系统提出的间接批评。该委员会主席洪晟弼（Seong-Phil Hong）在一份声明中表示，阿桑奇所遭受的对人身自由的各种形式的限制，已经构成了"肆意拘禁"。</p>
-<p>
-<b>"案件调查不受任何影响"</b></p>
-<p>
-该委员会还援引了《公民及政治权利国际公约》的内容，指出应该"保障阿桑奇先生的行动自由，并且尊重他获得赔偿的正当权利"。瑞典和英国都是上述国际公约的签约国。联合国这一工作组的裁定对相关国家并不具有约束力。</p>
-<p>
-"根据瑞典法律，该工作组的声明对于正在进行的案件调查不会构成任何正式的影响"，瑞典最高检察院发言人罗桑德（Karin Rosander）表示。她表示，负责阿桑奇案件的检察官目前正在出行途中，不方便对联合国机构的相关裁决发表评论。</p>
-<p>
-该工作组在声明中批评瑞典司法机构行动"失当"，因为他们宁愿对阿桑奇发起欧洲通缉令，也不愿去寻求通过与英国达成双边共识而对阿桑奇进行问讯。声明还认为，瑞典检方"拒绝"考虑可以兼顾到阿桑奇避难权的其它方式来审问他。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
