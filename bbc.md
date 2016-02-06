@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160206_video_tainan_quake" target="bbc-mirror">台南地震灾区航拍画面</a>
+</h2>
+<p>台南地震已经造成11人死亡，475人受伤。BBC中文网为您呈现航拍画面，让灾区状况一目了然。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160206_northkorea_japan" target="bbc-mirror">专访：美国人讲述朝鲜绑架日本人质内幕</a>
 </h2>
 <p>美国教授博伊恩顿接受BBC中文网专访，讲述他调查朝鲜绑架日本人质背后的故事。</p>
@@ -33,13 +39,13 @@
 </h2>
 <p>台湾南部大地震，在台南等地引发楼房倒塌，目前陆续传出人员伤亡的消息。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_taiwan_quake_morning" target="bbc-mirror">台湾南部里氏6.4级地震引发楼房倒塌</a>
 </h2>
 <p>台湾南部发生里氏6.4级地震，在台南等地引发楼房倒塌，目前陆续传出人员伤亡的消息。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_live_taiwan_earthquake" target="bbc-mirror">滚动播报：台湾南部6.4级地震　搜救持续</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_cross_strait_call" target="bbc-mirror">两岸热线谈未来关系与政党轮替</a>
 </h2>
 <p>北京与台北热线再次通话。国台办主任张志军说两岸关系未来不明朗；陆委会主委夏立言则说选举基本上与两岸政策因素无关。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_china_tianjin_blast_investigation" target="bbc-mirror">天津港大爆炸“是重大生产安全事故”</a>
-</h2>
-<p>中国国务院调查组认定，去年天津港“8·12”火灾爆炸事故“是一起特别重大生产安全责任事故”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
