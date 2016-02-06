@@ -33,7 +33,7 @@
 </h2>
 <p>台南地震已经造成11人死亡，475人受伤。BBC中文网为您呈现航拍画面，让灾区状况一目了然。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160206_northkorea_japan" target="bbc-mirror">专访：美国人讲述朝鲜绑架日本人质内幕</a>
 </h2>
