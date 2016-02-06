@@ -21,7 +21,7 @@
 </h2>
 <p>台湾高雄发生芮氏规模6.4的地震，南部县市陆续传出灾情，而脸书在这天再次发挥快速传播资讯的特性。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2016/02/160206_iv_karen_mok" target="bbc-mirror">专访莫文蔚：用音乐和电影模糊文化界限</a>
 </h2>
