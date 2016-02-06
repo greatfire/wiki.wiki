@@ -21,7 +21,7 @@
 </h2>
 <p>台湾高雄发生芮氏规模6.4的地震，南部县市陆续传出灾情，而脸书在这天再次发挥快速传播资讯的特性。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2016/02/160206_iv_karen_mok" target="bbc-mirror">专访莫文蔚：用音乐和电影模糊文化界限</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>台南地震已经造成11人死亡，475人受伤。BBC中文网为您呈现航拍画面，让灾区状况一目了然。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160206_northkorea_japan" target="bbc-mirror">专访：美国人讲述朝鲜绑架日本人质内幕</a>
 </h2>
