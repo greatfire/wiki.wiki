@@ -17,6 +17,31 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hqcn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">地震重创台湾 已7死300多伤</a>
+</h2>
+<p>
+<div>
+<p>
+（德国之声中文网）据台湾交通部中央气象局消息，当地时间2月6日凌晨，台湾南部多个地区发生4.3级至6.4级地震。地震深度总长超过74公里。地震发生的位置分别为台南市政府东南方10.5 公里的台南市归仁区；东北方11.9 公里的台南市新市区以及屏东县政府北偏东方27.4 公里的高雄市美浓区。</p>
+<p>
+而中国地震台网则称，台湾此次地震的震级为6.7级。而就在之前的2月2日晚，台湾东北部海域就曾发生里氏6.8级地震，据台湾中央气象局报告，震中在基隆东方185公里处，地震深度213公里。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19030205/19030285" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19030285_401,00.jpg" alt="Taiwan Erdbeben "></a>
+
+</div>
+<p>台湾媒体报道称，地震造成台南市包括一家银行大楼在内的多处房屋倒塌，有民众受困。据称，相关单位已经抵达灾难现场组织施救。</p>
+<p>
+另据中国媒体报道，台湾的这次地震令居住在厦门、福州、泉州、莆田以及广东一带的居民均有震感。其中多地网友表示震感强烈。</p>
+</div>
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hqcn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾南部大地震 多处房屋倒塌</a>
 </h2>
 <p>
@@ -613,89 +638,6 @@ EEW总部位于下萨克森州的黑尔姆斯特(Helmstedt)，有逾千名员工
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HprC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前内蒙古公安厅长被控谋杀提起公诉</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)现年64岁的赵黎平，曾经在内蒙古自治区公安副厅长、厅长职务上任职18年，2012年年满60岁退休。去年，他在赤峰市因涉嫌故意杀害一名28岁女子被捕。</p>
-<p>
-中国媒体引述目击者报告称，"2015年3月20日21时30分左右，一辆白色轿车驶入赤峰市百合新城小区，停在17号楼西侧；紧随其后的一辆黑色奥迪轿车也停了下来，一男子从车上下来，举枪朝刚从白色轿车下来的一名女子开了一枪。女子被击中头部，后被该男子装进了奥迪车的后备厢。"而在两天后，即有消息称赵黎平
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%89%AF%E9%83%A8%E7%BA%A7%E5%AE%98%E5%91%98%E6%B6%89%E5%AB%8C%E6%95%85%E6%84%8F%E6%9D%80%E4%BA%BA/a-18332752">因涉嫌杀人被警方羁押</a>。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19027254/18120149" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18120149_404,00.jpg" alt="China Gerichtsprozess Liu Tienan 10.12.2014" title="中国发改委原副主任、国家能源局原局长刘铁男即是因情人揭发而倒台"></a>
-<p>中国发改委原副主任、国家能源局原局长刘铁男即是因情人揭发而倒台</p>
-</div> 
-<p>
-《新京报》则援引一名赤峰市警方人士称，赵黎平先在桥北街道开枪，但受害人没死；后者随即向百合新城小区逃跑，赵黎平驾驶着黑色奥迪车追赶。在路上，李某某拨通了110，她告诉接线民警：原公安厅长赵黎平要杀她。这也成了赵黎平在案发后快速被警方抓获的重要原因之一。</p>
-<p>
-还有多家媒体曾报道称，赵黎平与受害女子相识多年，疑为情人关系，后者曾想向相关部门揭发赵黎平。但这一消息未获官方证实。中国许多贪腐高官落马后，都被发觉有不正当情人关系；而前情人揭发，也是贪官落马的一个重要因素。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%89%AF%E9%83%A8%E7%BA%A7%E5%AE%98%E5%91%98%E6%B6%89%E5%AB%8C%E6%95%85%E6%84%8F%E6%9D%80%E4%BA%BA/a-18332752" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国副部级官员涉嫌故意杀人</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>一名中国副部级官员被警方带走：涉嫌的罪名并非是贪腐，而是故意杀人罪。 (22.03.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%86%85%E8%92%99%E5%86%A4%E6%A1%88%E8%BF%BD%E8%B4%A3-27%E4%BA%BA%E5%8F%97%E5%A4%84%E5%88%86/a-19015411" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">内蒙冤案追责 27人受处分</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>内蒙古司法当局公布对呼格吉勒图冤案办案人员的追责处分，27名办案人员中除一人面临刑事追究外，其他均受到党内警告或行政记过处分。
-(01.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%91%BC%E6%A0%BC%E5%90%89%E5%8B%92%E5%9B%BE%E6%A1%88%E7%9C%9F%E5%87%B6%E8%A2%AB%E8%AE%A4%E5%AE%9A%E5%B9%B6%E5%88%A4%E6%AD%BB%E5%88%91/a-18244393" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“呼格吉勒图案”真凶被认定并判死刑</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>1996年，18岁的呼格吉勒图被控流氓罪、故意杀人罪执行死刑。2005年，赵志红被捕后交待犯下此案。2014年，呼格吉勒图案重审宣判无罪。2015年2月9日，赵志红一审被判死刑。 (09.02.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%91%BC%E6%A0%BC%E6%A1%88%E4%B8%93%E6%A1%88%E7%BB%84%E7%BB%84%E9%95%BF%E5%86%AF%E5%BF%97%E6%98%8E%E8%A2%AB%E6%A3%80%E5%AF%9F%E6%9C%BA%E5%85%B3%E5%B8%A6%E8%B5%B0/a-18129176" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">呼格案专案组组长冯志明被检察机关带走</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>18年前的一个命案被匆匆定罪、判决、执行死刑。现在内蒙古高法复查后发现是错案。当年办案人员接受调查。 (18.12.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%86%85%E8%92%99%E5%86%8D%E7%8E%B0%E9%94%99%E6%9D%80%E6%A1%88%E6%9C%89%E5%A4%9A%E5%B0%91%E7%94%9F%E5%91%BD%E5%8F%AF%E4%BB%A5%E9%87%8D%E6%9D%A5/a-17261631" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">内蒙再现“错杀案”：有多少生命可以重来</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据《法制晚报》报道，又一起与河北聂树斌案相近的案例浮出水面，17年前内蒙呼和浩特市青年呼格吉勒图被认定“猥亵杀人”后判处死刑；9年后本案真凶落网。但呼格吉勒图父母为子翻案多次受阻。 (29.11.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-<b>任职副厅长期间发生呼格吉勒图冤案</b></p>
-<p>
-赵黎平也是2012年习近平出任中共总书记以来，落马的第100只"老虎"(省部级高官)。赵黎平在任职内蒙古公安厅期间，曾经对外主推富有争议的"速决战"概念。他在接受《人民日报》等官媒采访时一度表示，维护国家安全、打击犯罪时，"如果打持久战、打消耗战的话必败无疑"，"最后我们公安机关没有威慑力，法律失去了起码的威慑力，社会必然要大乱。"他还说，国际上，相当多的命案都破不了，破案率不到60%，而内蒙古的命案破案率达95%，"有重大社会影响的案件100%必破，一个都不能留下，而且我要求在短时间内破。"</p>
-<p>
-正是在他任职内蒙古公安厅副厅长期间，内蒙古发生了呼格吉勒图冤案，呼格吉勒图被"从重从快"判处、执行死刑。而在多年之后，内蒙司法机关证实此系冤案，并在2014年宣布撤消原判、呼格吉勒图无罪。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
