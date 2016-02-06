@@ -63,7 +63,7 @@
 </h2>
 <p>南台湾发生里氏6.4级地震，中国大陆关注地震灾情，但网民讨论再次与政治扯上关系。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_northkorea_test_early" target="bbc-mirror">朝鲜或将“卫星”发射提前到周日</a>
 </h2>
