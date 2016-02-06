@@ -39,7 +39,7 @@
 </h2>
 <p>土耳其官员说，叙利亚北部冲突加剧之际，试图越过边境逃往土耳其的叙利亚人急剧增多。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_taiwan_quake_zhengzhonglan" target="bbc-mirror">台南地震维冠大楼倒塌暴露建筑问题</a>
 </h2>
