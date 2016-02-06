@@ -104,7 +104,7 @@
 </h2>
 <p>佩姬·古根汉是20世纪最受尊崇的女性收藏家，与众多艺术家交好，并在威尼斯留下了一座艺术馆。虽然现在有很多亿万富翁把大把钞票投资在艺术上，但她依旧令人望尘莫及。                    Roloff Beny/National Archives of Canada                    丽莎·伊莫迪诺·弗里兰德关于佩姬·古根汉记录片中的一幕。                                        Miriam Elia                    伦敦艺术家米利安姆·埃利亚的《我们去画廊》中的一页。                 ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160205/c05xp-assange/" target="nyt-mirror">维基解密创始人抱怨遭受非法监禁</a>
 </h2>
