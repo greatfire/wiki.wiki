@@ -45,7 +45,7 @@
 </h2>
 <p>韩国总统朴槿惠同国家主席习近平通电话，双方对话45分钟，朴槿惠呼吁中方支持联合国安理会制裁朝鲜的决议。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160205_scotland_china_tourism" target="bbc-mirror">苏格兰开会讨论如何吸引更多中国游客</a>
 </h2>
