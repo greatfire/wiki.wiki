@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160206_northkorea_japan" target="bbc-mirror">专访：美国人讲述朝鲜绑架日本人质内幕</a>
+</h2>
+<p>美国教授博伊恩顿接受BBC中文网专访，讲述他调查朝鲜绑架日本人质背后的故事。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_taiwan_china_social_media" target="bbc-mirror">南台湾6.4地震　中国大陆高度关注</a>
+</h2>
+<p>南台湾发生里氏6.4级地震，中国大陆关注地震灾情，但网民讨论再次与政治扯上关系。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_taiwan_quake_morning" target="bbc-mirror">台湾南部里氏6.4级地震引发楼房倒塌</a>
 </h2>
 <p>台湾南部发生里氏6.4级地震，在台南等地引发楼房倒塌，目前陆续传出人员伤亡的消息。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_vid_chinese_new_year" target="bbc-mirror">视频：春节将至民工讲述漫漫回家路</a>
 </h2>
 <p>春运期间在外打工的民工要回家可谓是路漫漫。BBC摄制组跟踪拍摄。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_china_athletics_scandal_ma" target="bbc-mirror">国际田联开始调查马家军“用药”指称</a>
-</h2>
-<p>国际田联就一封据称是中国长跑名将王军霞1995年指控“马家军”使用禁药的检举信展开正式调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160205_coc_china_cancer_crisis" target="bbc-mirror">大家谈中国：你对中国与全球癌症知多少？</a>
-</h2>
-<p>防癌成为国人“生命保卫战”中的“大决战”。可是“决战”并没有“决胜”，关键就是找不到高效的“救生之路”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
