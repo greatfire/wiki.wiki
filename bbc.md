@@ -57,19 +57,19 @@
 </h2>
 <p>台湾南部发生里氏6.4级强烈地震，台南等地传出楼房倒塌。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_live_taiwan_earthquake" target="bbc-mirror">台南地震已经造成12人死亡482人受伤</a>
 </h2>
 <p>台湾南部发生里氏6.4级强烈地震，台南等地传出楼房倒塌。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_live_taiwan_earthquake" target="bbc-mirror">台南地震已经造成11人死亡475人受伤</a>
 </h2>
 <p>台湾南部发生里氏6.4级强烈地震，台南等地传出楼房倒塌。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_taiwan_quake" target="bbc-mirror">台湾南部6.4级地震 全岛有强烈震感</a>
 </h2>
