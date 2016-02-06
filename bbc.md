@@ -57,7 +57,7 @@
 </h2>
 <p>据香港亚视新闻报道指，商人王征以亚视主要债权人身份，向高等法院申请临时清盘令。亚视营运总裁马熙宣布辞职。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160205_uk_china_cny" target="bbc-mirror">英国首相卡梅伦发表农历猴年拜年贺辞</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>津巴布韦宣布全国严重旱灾；BBC记者报道：除粮食外，烟草和棉花生产也遭沉重打击。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_cross_strait_call" target="bbc-mirror">两岸热线谈未来关系与政党轮替</a>
 </h2>
