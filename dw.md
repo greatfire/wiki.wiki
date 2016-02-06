@@ -254,7 +254,7 @@ rechts
 德国总理默克尔则呼吁俄罗斯以及叙利亚政府停止对反对派的攻势。她说，人道状况的恶化会进一步降低政治对话的成功几率。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HqmH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">Pegida"行动日" 德累斯顿参与人数不如预期</a>
 </h2>
