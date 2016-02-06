@@ -53,6 +53,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_live_taiwan_earthquake" target="bbc-mirror">台南地震已经造成13人死亡 94人仍在医院</a>
+</h2>
+<p>台湾南部发生里氏6.4级强烈地震，台南等地传出楼房倒塌。</p>
+<p>
+	<small> ============== 12小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_live_taiwan_earthquake" target="bbc-mirror">滚动播报：台湾南部6.4级地震　搜救持续</a>
 </h2>
 <p>台湾南部发生里氏6.4级强烈地震，台南等地传出楼房倒塌。</p>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160205_uk_taiwan" target="bbc-mirror">台湾：英国对连署回应不损独立国家事实</a>
-</h2>
-<p>针对英国官方网站上有人连署“承认台湾是一国家”案，英国官方也在4号正式回应，希望两岸问题“透过对话解决”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160205_uk_taiwan" target="bbc-mirror">英国官方回应“承认台湾为国家”连署案</a>
 </h2>
 <p>针对英国官方网站上有人连署“承认台湾是一国家”案，英国官方也在4号正式回应，希望两岸问题“透过对话解决”。</p>
 <p>
