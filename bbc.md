@@ -21,7 +21,7 @@
 </h2>
 <p>台南芮氏6.4地震，至少11处建筑物倒榻或倾斜，最严重的“维冠金龙”仍在抢救中。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160206_business_taiwan_japan_sharp" target="bbc-mirror">鸿海收购夏普案变“长夜”计划</a>
 </h2>
@@ -101,6 +101,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_live_taiwan_earthquake" target="bbc-mirror">台南地震已致14人死 维冠建商正遭调查</a>
+</h2>
+<p>台湾南部发生里氏6.4级强烈地震，台南等地传出楼房倒塌。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_taiwan_quake" target="bbc-mirror">台湾南部6.4级地震 全岛有强烈震感</a>
 </h2>
 <p>美国地质勘探局报道，台湾南部当地时间周六（6日）清晨3点56分发生里氏6.4级地震。包括屏东、台南、新竹、台北都出现剧烈摇晃。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160205_eu_uk_denmark" target="bbc-mirror">英国与欧盟关系改革方案获丹麦支持</a>
 </h2>
 <p>英国首相卡梅伦在欧盟改革计划问题上获得丹麦支持。首相拉斯姆森表示，停止对移民发放福利是“可以理解和接受的”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160205_taiwan_madonna_flag" target="bbc-mirror">麦当娜台北演唱披青天白日旗引发热议</a>
-</h2>
-<p>美国流行天后麦当娜（玛丹娜)周四在台湾台北举办睽违已久的演唱会。在演唱会结束前，她身披青天白日满地红旗再度出场。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
