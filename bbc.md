@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_live_taiwan_earthquake" target="bbc-mirror">台南地震已经造成11人死亡475人受伤</a>
+</h2>
+<p>台湾南部发生里氏6.4级强烈地震，台南等地传出楼房倒塌。</p>
+<p>
+	<small> ============== 9小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_taiwan_quake" target="bbc-mirror">台湾南部6.4级地震 全岛有强烈震感</a>
 </h2>
 <p>美国地质勘探局报道，台湾南部当地时间周六（6日）清晨3点56分发生里氏6.4级地震。包括屏东、台南、新竹、台北都出现剧烈摇晃。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_china_tianjin_blast_investigation" target="bbc-mirror">天津港爆炸报告建议处分5名省部级官员</a>
 </h2>
 <p>中国国务院调查组认定，去年天津港“8·12”火灾爆炸事故“是一起特别重大生产安全责任事故”，建议处分包括5名省部级官员在内171人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_vid_chinese_new_year" target="bbc-mirror">视频：春节将至民工讲述漫漫回家路</a>
-</h2>
-<p>春运期间在外打工的民工要回家可谓是路漫漫。BBC摄制组跟踪拍摄。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
