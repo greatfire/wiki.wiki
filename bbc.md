@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2016/02/160206_iv_karen_mok" target="bbc-mirror">专访莫文蔚：用音乐和电影模糊文化界限</a>
+</h2>
+<p>即将举行首次欧洲巡演的香港歌手莫文蔚接受BBC中文网专访，畅谈音乐理念。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160206_english_channel_migrants_boat" target="bbc-mirror">乘充气橡皮艇渡海峡 4名移民获救</a>
+</h2>
+<p>法国海岸警卫队周六（2月6日）早上在英吉利海峡救起4名试图乘坐充气橡皮艇前往英国的移民。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_taiwan_quake_rof" target="bbc-mirror">观察：位处太平洋“火之环”的台湾</a>
 </h2>
 <p>太平洋“火之环”也就是太平洋沿岸所谓“地质活动”频繁的地区，这次发生地震的台湾也位在其中。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_live_taiwan_earthquake" target="bbc-mirror">台南地震已致14人死 维冠建商正遭调查</a>
 </h2>
 <p>台湾南部发生里氏6.4级强烈地震，台南等地传出楼房倒塌。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_taiwan_quake" target="bbc-mirror">台湾南部6.4级地震 全岛有强烈震感</a>
-</h2>
-<p>美国地质勘探局报道，台湾南部当地时间周六（6日）清晨3点56分发生里氏6.4级地震。包括屏东、台南、新竹、台北都出现剧烈摇晃。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_taiwan_quake" target="bbc-mirror">台湾南部6.7级地震 全岛有强烈震感</a>
-</h2>
-<p>美国地质勘探局报道，台湾南部当地时间周六（6日）清晨3点56分发生里氏6.7级地震。包括屏东、台南、新竹、台北都出现剧烈摇晃。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
