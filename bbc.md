@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_taiwan_earthquake_politician_reaction" target="bbc-mirror">台湾南部地震 政界反应与社群传播</a>
+</h2>
+<p>台湾高雄发生芮氏规模6.4的地震，南部县市陆续传出灾情，而脸书在这天再次发挥快速传播资讯的特性。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2016/02/160206_iv_karen_mok" target="bbc-mirror">专访莫文蔚：用音乐和电影模糊文化界限</a>
 </h2>
 <p>即将举行首次欧洲巡演的香港歌手莫文蔚接受BBC中文网专访，畅谈音乐理念。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160206_english_channel_migrants_boat" target="bbc-mirror">乘充气橡皮艇渡海峡 4名移民获救</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_live_taiwan_earthquake" target="bbc-mirror">台南地震已经造成14人死亡 92人仍在医院</a>
-</h2>
-<p>台湾南部发生里氏6.4级强烈地震，台南等地传出楼房倒塌。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_live_taiwan_earthquake" target="bbc-mirror">台南地震已致14人死 维冠建商正遭调查</a>
 </h2>
 <p>台湾南部发生里氏6.4级强烈地震，台南等地传出楼房倒塌。</p>
 <p>
