@@ -53,6 +53,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_live_taiwan_earthquake" target="bbc-mirror">台南地震已经造成12人死亡482人受伤</a>
+</h2>
+<p>台湾南部发生里氏6.4级强烈地震，台南等地传出楼房倒塌。</p>
+<p>
+	<small> ============== 11小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_live_taiwan_earthquake" target="bbc-mirror">台南地震已经造成11人死亡475人受伤</a>
 </h2>
 <p>台湾南部发生里氏6.4级强烈地震，台南等地传出楼房倒塌。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160205_world_zimbabwe_drought" target="bbc-mirror">津巴布韦宣告承认全国遭遇严重旱灾</a>
 </h2>
 <p>津巴布韦宣布全国严重旱灾；BBC记者报道：除粮食外，烟草和棉花生产也遭沉重打击。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160205_cross_strait_call" target="bbc-mirror">两岸热线谈未来关系与政党轮替</a>
-</h2>
-<p>北京与台北热线再次通话。国台办主任张志军说两岸关系未来不明朗；陆委会主委夏立言则说选举基本上与两岸政策因素无关。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
