@@ -27,7 +27,7 @@
 </h2>
 <p>即将举行首次欧洲巡演的香港歌手莫文蔚接受BBC中文网专访，畅谈音乐理念。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160206_english_channel_migrants_boat" target="bbc-mirror">乘充气橡皮艇渡海峡 4名移民获救</a>
 </h2>
