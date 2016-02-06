@@ -33,7 +33,7 @@
 </h2>
 <p>韩国总统朴槿惠同国家主席习近平通电话，双方对话45分钟，朴槿惠呼吁中方支持联合国安理会制裁朝鲜的决议。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160205_scotland_china_tourism" target="bbc-mirror">苏格兰开会讨论如何吸引更多中国游客</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>针对英国官方网站上有人连署“承认台湾是一国家”案，英国官方也在4号正式回应，希望两岸问题“透过对话解决”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160205_uk_taiwan" target="bbc-mirror">英国官方回应“承认台湾为国家”连署案</a>
 </h2>
 <p>针对英国官方网站上有人连署“承认台湾是一国家”案，英国官方也在4号正式回应，希望两岸问题“透过对话解决”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160205_world_zimbabwe_drought" target="bbc-mirror">津巴布韦宣告承认全国遭遇严重旱灾</a>
 </h2>
