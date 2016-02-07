@@ -31,7 +31,7 @@
       
       </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//fanfuqianshao/20160205/15337.html" target="rmjd-mirror">广东副省长刘志庚被查 </a>
 </h2>
@@ -964,7 +964,7 @@
       
       </p>
 <p>
-	<small> ============== 33天前</small>
+	<small> ============== 34天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//fazhizhongguo/20160104/15255.html" target="rmjd-mirror">张千帆:宪政是强国之本</a>
 </h2>
