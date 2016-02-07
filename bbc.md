@@ -45,7 +45,7 @@
 </h2>
 <p>土耳其总统埃尔多安在厄瓜多尔首都基多发表讲话时，当地示威者被“暴力驱逐”，厄瓜多尔政府向土耳其提出抗议。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_taiwan_earthquake_politician_reaction" target="bbc-mirror">观察：台湾地震 政界反应与社群传播</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>法国海岸警卫队周六（2月6日）早上在英吉利海峡救起4名试图乘坐充气橡皮艇前往英国的移民。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_taiwan_quake_rof" target="bbc-mirror">观察：位处太平洋“火之环”的台湾</a>
 </h2>
