@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_taiwan_actor_huangan_back" target="bbc-mirror">台湾艺人黄安于地震隔天深夜悄回台</a>
+</h2>
+<p>黄安搭乘的飞机于7号零点五分左右抵达桃园机场，而台湾移民署的官员随后就立刻登机，希望黄安能配合调查。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_taiwan_earthquake_weiguan_apartment_collapse" target="bbc-mirror">台湾地震：维冠大厦坍塌已致12死 上百人被困</a>
 </h2>
 <p>官方公布的最新死亡数据是15人，其中12人来自这栋倒塌的大楼，其余人系被高空坠物砸中。此外大楼废墟中仍有132人被困。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>据韩国和日本媒体报道，朝鲜不顾各方的严厉警告，于当地时间周日（2月7日）早上9点30分左右发射了远程火箭。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160206_turkey_pkk_ecuador" target="bbc-mirror">示威者被“扔出会场” 厄瓜多尔向土耳其抗议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_taiwan_quake_morning" target="bbc-mirror">台湾南部6.4级地震导致楼房倒塌</a>
 </h2>
 <p>台湾南部大地震，在台南等地引发楼房倒塌，目前陆续传出人员伤亡的消息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_taiwan_quake_morning" target="bbc-mirror">台湾南部里氏6.4级地震引发楼房倒塌</a>
-</h2>
-<p>台湾南部发生里氏6.4级地震，在台南等地引发楼房倒塌，目前陆续传出人员伤亡的消息。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
