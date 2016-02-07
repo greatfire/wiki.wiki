@@ -29,11 +29,17 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_taiwan_earthquake_weiguan_apartment_collapse" target="bbc-mirror">台湾地震：维冠大厦坍塌已致22死 上百人被困</a>
+</h2>
+<p>官方公布的最新死亡数据是24人，其中22人来自这栋倒塌的大楼，其余人系被高空坠物砸中。此外大楼废墟中仍有超过100人被困。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_japan_reax_north_korea_missile" target="bbc-mirror">日本促加强制裁朝鲜关注中国应对</a>
 </h2>
 <p>各大日本传媒最关注的是，美国和中国对朝鲜发射行动将做何应对。其中议论最多的是中国负责朝鲜半岛事务的特别代表武大伟刚刚结束在朝鲜一无所获的斡旋访问。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_condemnation_north_korea_missile_launch" target="bbc-mirror">美日韩要求联合国紧急会议讨论朝鲜事务</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_northkorea_test_early" target="bbc-mirror">朝鲜或将“卫星”发射提前到周日</a>
 </h2>
 <p>朝鲜地方政府说，将提前发射有争议的“卫星”，最早可能在2月7日星期日。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_taiwan_quake_morning" target="bbc-mirror">台湾南部6.4级地震导致楼房倒塌</a>
-</h2>
-<p>台湾南部大地震，在台南等地引发楼房倒塌，目前陆续传出人员伤亡的消息。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
