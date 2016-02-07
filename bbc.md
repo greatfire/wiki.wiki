@@ -75,7 +75,7 @@
 </h2>
 <p>各大日本传媒最关注的是，美国和中国对朝鲜发射行动将做何应对。其中议论最多的是中国负责朝鲜半岛事务的特别代表武大伟刚刚结束在朝鲜一无所获的斡旋访问。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_condemnation_north_korea_missile_launch" target="bbc-mirror">美日韩要求联合国紧急会议讨论朝鲜事务</a>
 </h2>
