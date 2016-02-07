@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_north_korea_fire_rocket" target="bbc-mirror">朝鲜今早发射远程火箭 日本称导弹飞跃冲绳</a>
+</h2>
+<p>据韩国和日本媒体报道，朝鲜不顾各方的严厉警告，于当地时间周日（2月7日）早上9点30分左右发射了远程火箭。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160206_turkey_pkk_ecuador" target="bbc-mirror">示威者被“扔出会场” 厄瓜多尔向土耳其抗议</a>
 </h2>
 <p>土耳其总统埃尔多安在厄瓜多尔首都基多发表讲话时，当地示威者被“暴力驱逐”，厄瓜多尔政府向土耳其提出抗议。</p>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_live_taiwan_earthquake" target="bbc-mirror">台南地震已经造成12人死亡482人受伤</a>
-</h2>
-<p>台湾南部发生里氏6.4级强烈地震，台南等地传出楼房倒塌。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_live_taiwan_earthquake" target="bbc-mirror">台南地震已经造成11人死亡475人受伤</a>
 </h2>
 <p>台湾南部发生里氏6.4级强烈地震，台南等地传出楼房倒塌。</p>
 <p>
