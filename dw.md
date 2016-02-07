@@ -41,7 +41,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hr9p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾加紧震后救援工作</a>
 </h2>
@@ -183,7 +183,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hqxn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">广东新年“第一虎”被指为东莞色情“保护伞”</a>
 </h2>
