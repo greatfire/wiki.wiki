@@ -63,7 +63,7 @@
 </h2>
 <p>朝鲜官方通讯社说，2月7日用“光明星”火箭“成功发射的是“光明星４号”地球观测卫星。但韩国则认为，朝鲜发射的是一枚“远程火箭”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_china_reax_north_korea_rocket" target="bbc-mirror">中国外交部对朝鲜“发射卫星”反应平和</a>
 </h2>
