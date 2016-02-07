@@ -63,13 +63,13 @@
 </h2>
 <p>中国外交部发言人华春莹表示，中方对朝方不顾国际社会普遍反对，执意以弹道导弹技术实施发射卫星表示遗憾。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_china_reax_north_korea_rocket" target="bbc-mirror">中国外交部对朝鲜“发射卫星”反应温和</a>
 </h2>
 <p>中国外交部发言人华春莹表示，中方对朝方不顾国际社会普遍反对，执意以弹道导弹技术实施发射卫星表示遗憾。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_taiwan_actor_huangan_back" target="bbc-mirror">台湾艺人黄安于地震隔天深夜悄回台</a>
 </h2>
