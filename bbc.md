@@ -27,7 +27,7 @@
 </h2>
 <p>即将举行首次欧洲巡演的香港歌手莫文蔚接受BBC中文网专访，畅谈音乐理念。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160206_english_channel_migrants_boat" target="bbc-mirror">乘充气橡皮艇渡海峡 4名移民获救</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>原本被预计即将签约的鸿海收购夏普案，时下似乎显露出“长夜”状态……</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160206_uk_netizen_taiwan" target="bbc-mirror">“台湾女婿”回应英政府对网民联署表态</a>
 </h2>
