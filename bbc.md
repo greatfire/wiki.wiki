@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_taiwan_earthquake_weiguan_apartment_collapse" target="bbc-mirror">台湾地震：维冠大厦坍塌已致12死 上百人被困</a>
+</h2>
+<p>官方公布的最新死亡数据是15人，其中12人来自这栋倒塌的大楼，其余人系被高空坠物砸中。此外大楼废墟中仍有132人被困。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_japan_reax_north_korea_missile" target="bbc-mirror">日本促加强制裁朝鲜关注中国应对</a>
 </h2>
 <p>各大日本传媒最关注的是，美国和中国对朝鲜发射行动将做何应对。其中议论最多的是中国负责朝鲜半岛事务的特别代表武大伟刚刚结束在朝鲜一无所获的斡旋访问。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>美国国务卿克里则强调了美国对日本和韩国的安保承诺，表示美国将和联合国安理会一道，采取针对平壤的有效措施。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_north_korea_fire_rocket" target="bbc-mirror">朝鲜今早发射远程火箭 日本称导弹飞跃冲绳</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>太平洋“火之环”也就是太平洋沿岸所谓“地质活动”频繁的地区，这次发生地震的台湾也位在其中。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160206_syria_turkey_refugee" target="bbc-mirror">土耳其边境地区叙利亚难民激增</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_taiwan_quake_morning" target="bbc-mirror">台湾南部里氏6.4级地震引发楼房倒塌</a>
 </h2>
 <p>台湾南部发生里氏6.4级地震，在台南等地引发楼房倒塌，目前陆续传出人员伤亡的消息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_live_taiwan_earthquake" target="bbc-mirror">台南地震已经造成13人死亡 94人仍在医院</a>
-</h2>
-<p>台湾南部发生里氏6.4级强烈地震，台南等地传出楼房倒塌。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
