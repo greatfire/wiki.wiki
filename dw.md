@@ -149,7 +149,7 @@
 据台南市政府消防局信息显示，目前已经救出226人，派出300多名消防及救援人员。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hqtr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾地震引发网络余震</a>
 </h2>
@@ -254,7 +254,7 @@ rechts
 德国总理默克尔则呼吁俄罗斯以及叙利亚政府停止对反对派的攻势。她说，人道状况的恶化会进一步降低政治对话的成功几率。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HqmH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">Pegida"行动日" 德累斯顿参与人数不如预期</a>
 </h2>
@@ -836,7 +836,7 @@ rechts
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
