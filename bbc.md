@@ -39,7 +39,7 @@
 </h2>
 <p>太平洋“火之环”也就是太平洋沿岸所谓“地质活动”频繁的地区，这次发生地震的台湾也位在其中。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160206_syria_turkey_refugee" target="bbc-mirror">土耳其边境地区叙利亚难民激增</a>
 </h2>
