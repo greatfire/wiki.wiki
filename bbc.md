@@ -69,13 +69,13 @@
 </h2>
 <p>官方公布的最新死亡数据是15人，其中12人来自这栋倒塌的大楼，其余人系被高空坠物砸中。此外大楼废墟中仍有132人被困。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_taiwan_earthquake_weiguan_apartment_collapse" target="bbc-mirror">台湾地震：维冠大厦坍塌已致22死 上百人被困</a>
 </h2>
 <p>官方公布的最新死亡数据是24人，其中22人来自这栋倒塌的大楼，其余人系被高空坠物砸中。此外大楼废墟中仍有超过100人被困。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_japan_reax_north_korea_missile" target="bbc-mirror">日本促加强制裁朝鲜关注中国应对</a>
 </h2>
