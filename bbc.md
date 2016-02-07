@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_north_korea_un" target="bbc-mirror">朝鲜发射火箭：联合国安理会紧急开会</a>
+</h2>
+<p>应韩国、日本和美国的要求，联合国安理会将召开紧急会议，共同商讨对策。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_taiwan_quake_rescue" target="bbc-mirror">台湾地震搜救进行中 死亡人数继续增加</a>
 </h2>
 <p>官方公布的最新死亡数据是29人，其中27人来自倒塌的维冠大楼，另外122人失联。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_taiwan_quake_rof" target="bbc-mirror">观察：位处太平洋“火之环”的台湾</a>
 </h2>
 <p>太平洋“火之环”也就是太平洋沿岸所谓“地质活动”频繁的地区，这次发生地震的台湾也位在其中。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160206_syria_turkey_refugee" target="bbc-mirror">土耳其边境地区叙利亚难民激增</a>
-</h2>
-<p>土耳其官员说，叙利亚北部冲突加剧之际，试图越过边境逃往土耳其的叙利亚人急剧增多。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
