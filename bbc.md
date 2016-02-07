@@ -27,7 +27,7 @@
 </h2>
 <p>联合国安理会在纽约召开紧急会议，强烈谴责朝鲜发射远程火箭。安理会还表示，将采纳新的制裁决议。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_sangin_afghan" target="bbc-mirror">赫尔曼德重镇“几近落入塔利班之手”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>官方公布的最新死亡数据是29人，其中27人来自倒塌的维冠大楼，另外122人失联。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160207_video_year_of_monkey_explainer" target="bbc-mirror">一分钟动漫视频：猴年说猴</a>
 </h2>
