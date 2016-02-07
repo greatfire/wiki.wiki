@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_nkorea_un_response" target="bbc-mirror">联合国安理会强烈谴责朝鲜发射火箭</a>
+</h2>
+<p>联合国安理会在纽约召开紧急会议，强烈谴责朝鲜发射远程火箭。安理会还表示，将采纳新的制裁决议。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_sangin_afghan" target="bbc-mirror">赫尔曼德重镇“几近落入塔利班之手”</a>
 </h2>
 <p>阿富汗政府军一位指挥官向BBC透露，阿富汗南部赫尔曼德省重镇桑金市（Sangin）几乎再次被塔利班控制。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>西班牙警方表示，这些人涉嫌以慈善活动为掩护，向伊拉克和叙利亚的恐怖分子提供资金、武器、计算机设备和爆炸物。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_north_korea_un" target="bbc-mirror">朝鲜发射火箭：联合国安理会紧急开会</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_taiwan_earthquake_politician_reaction" target="bbc-mirror">台湾南部地震 政界反应与社群传播</a>
 </h2>
 <p>台湾高雄发生芮氏规模6.4的地震，南部县市陆续传出灾情，而脸书在这天再次发挥快速传播资讯的特性。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2016/02/160206_iv_karen_mok" target="bbc-mirror">专访莫文蔚：用音乐和电影模糊文化界限</a>
-</h2>
-<p>即将举行首次欧洲巡演的香港歌手莫文蔚接受BBC中文网专访，畅谈音乐理念。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
