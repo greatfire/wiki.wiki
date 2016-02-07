@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160207_uk_mosque_islam" target="bbc-mirror">英国清真寺“开放日”争取减少宗教误解</a>
+</h2>
+<p>英国各地90多家清真寺周日（7日）向公众开放，穆斯林人有机会向到访者“解释敌意新闻后他们的信仰”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_nkorea_un_response" target="bbc-mirror">联合国安理会强烈谴责朝鲜发射火箭</a>
 </h2>
 <p>联合国安理会在纽约召开紧急会议，强烈谴责朝鲜发射远程火箭。安理会还表示，将采纳新的制裁决议。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>猴年到了！猴在中国文化中的地位和形象如何？猴年生的名人是谁？今年又有什么“猴运呢”？一分钟视频轻松解读。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_china_pastor_arrested" target="bbc-mirror">浙江官方教会牧师顾约瑟“被逮捕”</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_taiwan_earthquake_politician_reaction" target="bbc-mirror">观察：台湾地震 政界反应与社群传播</a>
-</h2>
-<p>台湾高雄发生芮氏规模6.4的地震，南部县市陆续传出灾情，而脸书在这天再次发挥快速传播资讯的特性。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_taiwan_earthquake_politician_reaction" target="bbc-mirror">台湾南部地震 政界反应与社群传播</a>
 </h2>
 <p>台湾高雄发生芮氏规模6.4的地震，南部县市陆续传出灾情，而脸书在这天再次发挥快速传播资讯的特性。</p>
 <p>
