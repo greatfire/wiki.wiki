@@ -21,7 +21,7 @@
 </h2>
 <p>朝鲜官方通讯社说，2月7日用“光明星”火箭“成功发射的是“光明星４号”地球观测卫星。但韩国则认为，朝鲜发射的是一枚“远程火箭”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_china_reax_north_korea_rocket" target="bbc-mirror">中国外交部对朝鲜“发射卫星”反应平和</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>土耳其总统埃尔多安在厄瓜多尔首都基多发表讲话时，当地示威者被“暴力驱逐”，厄瓜多尔政府向土耳其提出抗议。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_taiwan_earthquake_politician_reaction" target="bbc-mirror">观察：台湾地震 政界反应与社群传播</a>
 </h2>

@@ -17,6 +17,34 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hr4C?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜自称发射地球观测卫星引周边国家不安</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）朝鲜国家宇宙开发局7日发表公报，当地时间2016年2月7日9时，朝鲜国家宇宙开发局在平安北道铁山郡西海卫星发射场，用"光明星"运载火箭成功发射新研制的对地观测卫星"光明星四号"。9分46秒后，卫星顺利进入轨道。公报中还称，朝鲜国家宇宙开发局将遵循朝鲜劳动党重视科技政策，继续发射更多的卫星。</p>
+<p>
+据报道，韩国官方确认朝鲜的确于周日上午9点半左右发射过一个物体。但是对于朝鲜究竟发射的是何种物体，目前仍说法不一。上周朝鲜方面曾通报联合国，称计划于本月发射一枚远程火箭，目的是将一颗被命名为"光明星"的地球观测卫星送入轨道。</p>
+<p>
+朝鲜方面坚称，发射火箭是为了和平和科学的目的。但是美国方面则担心，朝鲜用发射卫星作为掩护，实则试验射程可到达美国本土的弹道导弹技术，并携挂核武器。联合国安理会禁止朝鲜开展核试验及弹道导弹试验。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19031904/19031823" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19031823_401,00.jpg" alt="Nordkorea Start von Langstreckenrakete - TV-Übertragung"></a>
+
+</div> <p>
+今年1月初，朝鲜进行了该国第4次核试验。中国外交部长王毅表示，"朝鲜不顾国际社会反对进行核试验，联合国安理会势必要采取进一步措施，目前各方正在就此进行商谈，以便形成新的决议。如果朝鲜采取弹道导弹技术发射卫星，同样得不到国际社会的认可，而且会使形势更加复杂"。</p>
+<p>
+韩国国防部表示，朝鲜此举是对联合国安理会决议的挑衅。日本政府强烈谴责朝鲜此次的发射行动。日本方面认为朝鲜发射"远程火箭"威胁日本及周边国家安全，违反联合国安理会决议。日本首相安倍晋三称，朝鲜此举"绝对不可容忍"。</p>
+<p>
+美国国家安全顾问赖斯当天表示，朝鲜的发射行动是又一起破坏稳定和挑衅的行为，公然违反了多项联合国安理会决议。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HnJN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">研究：中国投资者继续青睐德国企业</a>
 </h2>
 <p>
@@ -768,65 +796,6 @@ rechts
 目前尚不清楚美国司法机构是否寻求逮捕阿桑奇，并且在美国对其进行司法控诉。联合国相关调查委员会在报告中指出，阿桑奇从未在瑞典受到任何正式的指控，只是接受了初步调查而已。</p>
 <p>
 厄瓜多尔外交部长帕蒂诺（Ricardo Patino）表示，是时候还阿桑奇自由了。帕蒂诺在电视讲话中对英国和瑞典方面"喊话"："究竟还要怎样，他们才能够认识到自己犯了一个错误？"他还表示，厄瓜多尔将会对下一步的行动予以评估。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HqS7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">亚投行任命五名副行长</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%AA%92%E4%BA%9A%E6%8A%95%E8%A1%8C%E6%89%A7%E8%A1%8C%E5%89%AF%E8%A1%8C%E9%95%BF%E5%B0%86%E7%94%B1%E5%BE%B7%E5%9B%BD%E4%BA%BA%E6%8B%85%E4%BB%BB/a-19015356" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德媒：亚投行执行副行长将由德国人担任</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BA%9A%E6%8A%95%E8%A1%8C%E6%AD%A3%E5%BC%8F%E5%BC%80%E4%B8%9A-%E6%8B%9F%E5%B9%B4%E5%86%85%E6%89%B9%E5%87%86%E9%A6%96%E6%89%B9%E8%B4%B7%E6%AC%BE/a-18985716" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">亚投行正式开业 拟年内批准首批贷款</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%96%B0%E7%89%88%E4%B8%9D%E7%BB%B8%E4%B9%8B%E8%B7%AF/a-18933275" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国的新版丝绸之路</h2>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-(德国之声中文网)亚投行在声明中介绍，这五名新任命的副行长分别是来自德国的冯·阿姆斯贝格(Joachim von Amsberg)、来自英国的亚历山大爵士(Sir Danny Alexander)、来自韩国的洪起泽、来自印度的潘迪安(D.J. Pandian)以及来自印尼的拉克齐(Luky Edo Wuryanto)。</p>
-<p>
-德国人冯·阿姆斯贝格曾经在世界银行任职25年，此次将在亚投行负责主管政策和战略。亚历山大爵士曾经任英国财政部首席秘书，在亚投行他将兼任公司秘书。洪起泽是韩国产业银行的董事长兼首席执行官，他将兼任亚投行的首席风险官。潘迪安曾在印度长期担任高级公务员，他将兼任亚投行首席投资官。来自印尼的资深公务员拉克齐则将兼任首席行政官。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19029543/18985113" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18985113_404,00.jpg" alt="China AIIB Entwicklungsbank Jin Liqun" title="金立群：亚投行不会成为中国政府的工具"></a>
-<p>金立群：亚投行不会成为中国政府的工具</p>
-</div> 
-<p>
-亚投行行长金立群表示，这是一个有着广泛经验且坚定有力的团队，这将更好地服务于亚投行的工作，并期待在今后几年内和几位副行长密切合作。他还透露，亚投行将在2016年开始运作，计划在第一年内发放20亿美元的贷款，并在今后五六年间，将年贷款发放量提升到100亿至150亿美元。金立群强调，亚投行将会有一个直接向董事会负责的内审团队，"不会成为中国政府的工具。"</p>
-<p>
-亚洲基础设施投资银行最初由中国国家主席习近平于2014年提议，其筹建过程堪称中国外交的巨大成就：澳大利亚、英国、德国、意大利、菲律宾、韩国等美国盟友纷纷不顾华盛顿的反对，宣布加入亚投行。美国与日本则拒绝加入。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19029543/18932777" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18932777_401,00.png" alt="Infografik Chinas neue Seidenstraße Chinesisch" title="亚投行也是中国“一带一路”规划中的重要组成部分"></a>
-<p>亚投行也是中国“一带一路”规划中的重要组成部分</p>
-</div> 
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
