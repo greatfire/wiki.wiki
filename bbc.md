@@ -21,7 +21,7 @@
 </h2>
 <p>中国外交部发言人华春莹表示，中方对朝方不顾国际社会普遍反对，执意以弹道导弹技术实施发射卫星表示遗憾。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_taiwan_actor_huangan_back" target="bbc-mirror">台湾艺人黄安于地震隔天深夜悄回台</a>
 </h2>
