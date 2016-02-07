@@ -17,6 +17,32 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HnJN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">研究：中国投资者继续青睐德国企业</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）安永会计师事务所（Ernst & Young）周一在斯图加特发布消息，中国投资者去年购置了36家德国企业，数量与前年持平。中国人对德国的投资热情超过任何其他欧洲国家。</p>
+<p>
+例如，汉堡的私人银行 Hauck & Aufhäuser被中国复兴集团以近2亿欧元购置；慕尼黑老牌机械工程企业克劳斯-玛菲（KraussMaffei）在2016年1月中旬被中国化工集团以9.25亿欧元收购。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19017469/16245583" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,16245583_401,00.jpg" alt="Symbolbild Deutschland Maschinenbau "></a>
+
+</div> <p>
+安永的专家孙怡（音）表示，中国对德国"潜在冠军"的兴趣未来也将继续高涨，"德国的工业技术企业在中国声望很高"。她表示，虽然德国中型企业并没有多少招揽外国股东的意愿，但与来自远东的合作伙伴所积累的积极经验口口相传。"因此，我们未来肯定还会看到更多该领域的交易。" </p>
+<p>
+如今，中国已上升为在德的第五大外国投资方。排在第一位的是美国（购置了159家德企），第二位的是英国（77家）。据安永的调查，2015年总共有652家德国企业的股权部分或者全部被外方收购。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hqxn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">广东新年“第一虎”被指为东莞色情“保护伞”</a>
 </h2>
 <p>
@@ -803,37 +829,6 @@ rechts
 </div> 
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HqPI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：媒体自由与失踪的书商</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）过去数月，这一事件一直受到香港人关注。一家对中国政府持批评态度的书店多名工作人员先后失踪。“铜锣湾书店”以出售对中共领导人持批评态度的书籍闻名。新近计划出版的一本书显然与中国国家主席习近平的感情生活有关。</p>
-
-<p>
-如今，中国警方首次承认，去年失踪的工作人员中有三人在内地被拘押。在一封致香港警方的信中，中国南方省份广东警方写道：三人因“在内地从事违法犯罪活动”被拘押，“现正接受审查”。此前已有消息披露，另外两名工作人员被关押在内地。</p>
-
-<p>
-<strong>来自内地的特工？</strong></p>
-
-<p>
-失踪案此前引发外界猜测，内地特工可能从香港劫持了书店工作人员。英国于1997年将香港这一前殖民地归还给中国。此后，香港实行的是“一国两制”政策。一项重要的原则是言论与新闻自由。根据基本法，中国安全人员也没有权利在香港采取行动。</p>
-
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-19029368/18376324" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18376324_404,00.jpg" alt="Bilsky Philipp Kommentarbild App"></a>
-
-</div>
-<p>书商失踪事件的许多细节仍不清楚。但该事件加深了人们的忧虑，即北京可能会试图进一步限制香港的新闻与言论自由。书商被拘押可能令相关趋势进一步加强。许多出版商未来可能会更加谨慎地思考出版什么，以及在不确定的情况下实行自我审查。对于香港言论与新闻自由走势的忧虑，是合理的。</p>
-<p>
-<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
