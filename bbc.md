@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160206_turkey_pkk_ecuador" target="bbc-mirror">示威者被“扔出会场” 厄瓜多尔向土耳其抗议</a>
+</h2>
+<p>土耳其总统埃尔多安在厄瓜多尔首都基多发表讲话时，当地示威者被“暴力驱逐”，厄瓜多尔政府向土耳其提出抗议。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_taiwan_earthquake_politician_reaction" target="bbc-mirror">台湾南部地震 政界反应与社群传播</a>
 </h2>
 <p>台湾高雄发生芮氏规模6.4的地震，南部县市陆续传出灾情，而脸书在这天再次发挥快速传播资讯的特性。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2016/02/160206_iv_karen_mok" target="bbc-mirror">专访莫文蔚：用音乐和电影模糊文化界限</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_live_taiwan_earthquake" target="bbc-mirror">台南地震已经造成11人死亡475人受伤</a>
-</h2>
-<p>台湾南部发生里氏6.4级强烈地震，台南等地传出楼房倒塌。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_live_taiwan_earthquake" target="bbc-mirror">台南地震已经造成14人死亡 92人仍在医院</a>
 </h2>
 <p>台湾南部发生里氏6.4级强烈地震，台南等地传出楼房倒塌。</p>
 <p>

@@ -1158,7 +1158,7 @@
  <br>
  </span><br></p>
 <p>
-	<small> ============== 55天前</small>
+	<small> ============== 56天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//fanfuqianshao/20151208/15246.html" target="rmjd-mirror">黑龙江人大常委会党组书记盖如垠被查 </a>
 </h2>
