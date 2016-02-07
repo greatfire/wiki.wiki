@@ -63,7 +63,7 @@
 </h2>
 <p>发起网上联署要求英国政府“承认台湾国”的“台湾女婿”查普曼就政府回应再表态。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160206_video_tainan_quake" target="bbc-mirror">台南地震灾区航拍画面</a>
 </h2>
