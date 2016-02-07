@@ -21,7 +21,7 @@
 </h2>
 <p>美国国务卿克里则强调了美国对日本和韩国的安保承诺，表示美国将和联合国安理会一道，采取针对平壤的有效措施。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_north_korea_fire_rocket" target="bbc-mirror">朝鲜今早发射远程火箭 日本称导弹飞跃冲绳</a>
 </h2>
