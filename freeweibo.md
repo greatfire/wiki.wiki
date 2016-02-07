@@ -56,6 +56,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="https://freeweibo.com/weibo/3940034333157362" target="freeweibo-mirror">我们家有三个人属猴，本来以为春晚是围绕猴子的，看了半天发现是…</a>
+</h2>
+<p>我们家有三个人属猴，本来以为春晚是围绕猴子的，看了半天发现是围绕包子的。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3940033569845634" target="freeweibo-mirror">感觉自己在朝鲜。。。 //@同道大叔:</a>
 </h2>
 <p>感觉自己在朝鲜。。。 //@同道大叔:</p>
@@ -78,7 +84,7 @@
 </h2>
 <p>SPAM //@李成腾讯://@财经网:[挖鼻]</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3940028906174159" target="freeweibo-mirror">嗯 //@bird_雨://@我的前任是极品:同感…… //…</a>
 </h2>
@@ -133,12 +139,6 @@
 <p>【这是我看过最好的一次新闻联播】它摒弃了惯常新闻联播单一的口播加图像形式，集歌曲，舞蹈，小品，vcr等形式于一体。深入浅出地宣传了党的好政策，国家欣欣向荣，人民安居乐业，是新闻宣传工作的又一次创新型突破，入脑入心，深刻践行了三贴近原则，值得所有新闻宣传战线同志们深入学习领会。（转）</p>
 <p>
 	<small> ============== 4小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3940014889475441" target="freeweibo-mirror">薄三没死，习四来了[哈哈] http://t.cn/R2Wx…</a>
-</h2>
-<p>薄三没死，习四来了[哈哈] http://t.cn/R2WxNLx<br><img src="http://ww2.sinaimg.cn/large/006gDjJgjw1f0r5ju45cnj30ei0jpdh5.jpg"></p>
-<p>
-	<small> ============== 5小时前</small>
 </p>
 <table>
     <tr>
