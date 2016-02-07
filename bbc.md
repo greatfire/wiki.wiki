@@ -69,13 +69,13 @@
 </h2>
 <p>据韩国和日本媒体报道，朝鲜不顾各方的严厉警告，于当地时间周日（2月7日）早上9点30分左右发射了远程火箭。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160206_turkey_pkk_ecuador" target="bbc-mirror">示威者被“扔出会场” 厄瓜多尔向土耳其抗议</a>
 </h2>
 <p>土耳其总统埃尔多安在厄瓜多尔首都基多发表讲话时，当地示威者被“暴力驱逐”，厄瓜多尔政府向土耳其提出抗议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_taiwan_earthquake_politician_reaction" target="bbc-mirror">观察：台湾地震 政界反应与社群传播</a>
 </h2>
