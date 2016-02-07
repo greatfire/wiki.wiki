@@ -21,13 +21,13 @@
 </h2>
 <p>中国外交部发言人华春莹表示，中方对朝方不顾国际社会普遍反对，执意以弹道导弹技术实施发射卫星表示遗憾。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_china_reax_north_korea_rocket" target="bbc-mirror">中国外交部对朝鲜“发射卫星”反应温和</a>
 </h2>
 <p>中国外交部发言人华春莹表示，中方对朝方不顾国际社会普遍反对，执意以弹道导弹技术实施发射卫星表示遗憾。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_taiwan_actor_huangan_back" target="bbc-mirror">台湾艺人黄安于地震隔天深夜悄回台</a>
 </h2>
@@ -39,13 +39,13 @@
 </h2>
 <p>官方公布的最新死亡数据是15人，其中12人来自这栋倒塌的大楼，其余人系被高空坠物砸中。此外大楼废墟中仍有132人被困。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_taiwan_earthquake_weiguan_apartment_collapse" target="bbc-mirror">台湾地震：维冠大厦坍塌已致22死 上百人被困</a>
 </h2>
 <p>官方公布的最新死亡数据是24人，其中22人来自这栋倒塌的大楼，其余人系被高空坠物砸中。此外大楼废墟中仍有超过100人被困。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_japan_reax_north_korea_missile" target="bbc-mirror">日本促加强制裁朝鲜关注中国应对</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>美国国务卿克里则强调了美国对日本和韩国的安保承诺，表示美国将和联合国安理会一道，采取针对平壤的有效措施。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_north_korea_fire_rocket" target="bbc-mirror">朝鲜今早发射远程火箭 日本称导弹飞跃冲绳</a>
 </h2>
