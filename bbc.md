@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_sangin_afghan" target="bbc-mirror">赫尔曼德重镇“几近落入塔利班之手”</a>
+</h2>
+<p>阿富汗政府军一位指挥官向BBC透露，阿富汗南部赫尔曼德省重镇桑金市（Sangin）几乎再次被塔利班控制。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_spain_jihadist_arrest" target="bbc-mirror">西班牙警方突袭逮捕7名恐怖犯罪嫌疑人</a>
+</h2>
+<p>西班牙警方表示，这些人涉嫌以慈善活动为掩护，向伊拉克和叙利亚的恐怖分子提供资金、武器、计算机设备和爆炸物。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_north_korea_un" target="bbc-mirror">朝鲜发射火箭：联合国安理会紧急开会</a>
 </h2>
 <p>应韩国、日本和美国的要求，联合国安理会将召开紧急会议，共同商讨对策。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2016/02/160206_iv_karen_mok" target="bbc-mirror">专访莫文蔚：用音乐和电影模糊文化界限</a>
 </h2>
 <p>即将举行首次欧洲巡演的香港歌手莫文蔚接受BBC中文网专访，畅谈音乐理念。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160206_english_channel_migrants_boat" target="bbc-mirror">乘充气橡皮艇渡海峡 4名移民获救</a>
-</h2>
-<p>法国海岸警卫队周六（2月6日）早上在英吉利海峡救起4名试图乘坐充气橡皮艇前往英国的移民。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_taiwan_quake_rof" target="bbc-mirror">观察：位处太平洋“火之环”的台湾</a>
-</h2>
-<p>太平洋“火之环”也就是太平洋沿岸所谓“地质活动”频繁的地区，这次发生地震的台湾也位在其中。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
