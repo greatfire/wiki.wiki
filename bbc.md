@@ -39,7 +39,7 @@
 </h2>
 <p>中国浙江知名官方教会牧师顾约瑟春节前夕“被正式逮捕”，有报道认为这与他曾反对强拆十字架有关。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_focus_north_korea_missile" target="bbc-mirror">新闻焦点：朝鲜究竟发射的是什么？</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>黄安搭乘的飞机于7号零点五分左右抵达桃园机场，而台湾移民署的官员随后就立刻登机，希望黄安能配合调查。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_taiwan_earthquake_weiguan_apartment_collapse" target="bbc-mirror">台湾地震：维冠大厦坍塌已致12死 上百人被困</a>
 </h2>
