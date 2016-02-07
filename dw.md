@@ -41,7 +41,7 @@
 
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hr9p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾加紧震后救援工作</a>
 </h2>
@@ -80,7 +80,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hr6n?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：请享用春晚政治兴奋剂</a>
 </h2>
@@ -129,7 +129,7 @@
 <em>[摘编自其它媒体，不代表德国之声观点]</em></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hr4C?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜自称发射地球观测卫星引周边国家不安</a>
 </h2>
