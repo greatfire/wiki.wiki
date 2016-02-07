@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_condemnation_north_korea_missile_launch" target="bbc-mirror">美日韩要求联合国紧急会议讨论朝鲜事务</a>
+</h2>
+<p>美国国务卿克里则强调了美国对日本和韩国的安保承诺，表示美国将和联合国安理会一道，采取针对平壤的有效措施。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_north_korea_fire_rocket" target="bbc-mirror">朝鲜今早发射远程火箭 日本称导弹飞跃冲绳</a>
 </h2>
 <p>据韩国和日本媒体报道，朝鲜不顾各方的严厉警告，于当地时间周日（2月7日）早上9点30分左右发射了远程火箭。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160206_turkey_pkk_ecuador" target="bbc-mirror">示威者被“扔出会场” 厄瓜多尔向土耳其抗议</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_live_taiwan_earthquake" target="bbc-mirror">滚动播报：台湾南部6.4级地震　搜救持续</a>
-</h2>
-<p>台湾南部发生里氏6.4级强烈地震，台南等地传出楼房倒塌。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_live_taiwan_earthquake" target="bbc-mirror">台南地震已经造成12人死亡482人受伤</a>
 </h2>
 <p>台湾南部发生里氏6.4级强烈地震，台南等地传出楼房倒塌。</p>
 <p>
