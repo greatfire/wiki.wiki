@@ -45,7 +45,7 @@
 </h2>
 <p>猴年到了！猴在中国文化中的地位和形象如何？猴年生的名人是谁？今年又有什么“猴运呢”？一分钟视频轻松解读。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_china_pastor_arrested" target="bbc-mirror">浙江官方教会牧师顾约瑟“被逮捕”</a>
 </h2>
