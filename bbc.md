@@ -51,7 +51,7 @@
 </h2>
 <p>中国浙江知名官方教会牧师顾约瑟春节前夕“被正式逮捕”，有报道认为这与他曾反对强拆十字架有关。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_focus_north_korea_missile" target="bbc-mirror">新闻焦点：朝鲜究竟发射的是什么？</a>
 </h2>
