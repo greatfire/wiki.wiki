@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_taiwan_quake_rescue" target="bbc-mirror">台湾地震搜救进行中 死亡人数继续增加</a>
+</h2>
+<p>官方公布的最新死亡数据是29人，其中27人来自倒塌的维冠大楼，另外122人失联。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160207_video_year_of_monkey_explainer" target="bbc-mirror">一分钟动漫视频：猴年说猴</a>
 </h2>
 <p>猴年到了！猴在中国文化中的地位和形象如何？猴年生的名人是谁？今年又有什么“猴运呢”？一分钟视频轻松解读。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160206_syria_turkey_refugee" target="bbc-mirror">土耳其边境地区叙利亚难民激增</a>
 </h2>
 <p>土耳其官员说，叙利亚北部冲突加剧之际，试图越过边境逃往土耳其的叙利亚人急剧增多。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_taiwan_quake_zhengzhonglan" target="bbc-mirror">台南地震维冠大楼倒塌暴露建筑问题</a>
-</h2>
-<p>台南芮氏6.4地震，至少11处建筑物倒榻或倾斜，最严重的“维冠金龙”仍在抢救中。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
