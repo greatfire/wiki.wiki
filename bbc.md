@@ -33,7 +33,7 @@
 </h2>
 <p>应韩国、日本和美国的要求，联合国安理会将召开紧急会议，共同商讨对策。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_taiwan_quake_rescue" target="bbc-mirror">台湾地震搜救进行中 死亡人数继续增加</a>
 </h2>

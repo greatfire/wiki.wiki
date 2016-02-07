@@ -33,7 +33,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hr9c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">4成申请者欧盟避难无望</a>
 </h2>
@@ -59,7 +59,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hr9p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾加紧震后救援工作</a>
 </h2>
@@ -201,7 +201,7 @@
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hqxn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">广东新年“第一虎”被指为东莞色情“保护伞”</a>
 </h2>
@@ -761,7 +761,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hqcn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">地震重创台湾 数百人伤亡</a>
 </h2>
@@ -792,7 +792,7 @@ rechts
 </div>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hqcn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">地震重创台湾 已7死300多伤</a>
 </h2>
