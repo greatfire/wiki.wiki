@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160207_video_year_of_monkey_explainer" target="bbc-mirror">一分钟动漫视频：猴年说猴</a>
+</h2>
+<p>猴年到了！猴在中国文化中的地位和形象如何？猴年生的名人是谁？今年又有什么“猴运呢”？一分钟视频轻松解读。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_china_pastor_arrested" target="bbc-mirror">浙江官方教会牧师顾约瑟“被逮捕”</a>
+</h2>
+<p>中国浙江知名官方教会牧师顾约瑟春节前夕“被正式逮捕”，有报道认为这与他曾反对强拆十字架有关。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_focus_north_korea_missile" target="bbc-mirror">新闻焦点：朝鲜究竟发射的是什么？</a>
 </h2>
 <p>朝鲜官方通讯社说，2月7日用“光明星”火箭“成功发射的是“光明星４号”地球观测卫星。但韩国则认为，朝鲜发射的是一枚“远程火箭”。</p>
@@ -71,6 +83,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_north_korea_fire_rocket" target="bbc-mirror">朝鲜今早发射远程火箭 日本称导弹飞越冲绳</a>
+</h2>
+<p>据韩国和日本媒体报道，朝鲜于当地时间周日（2月7日）早上9点30分左右发射了远程火箭。朝鲜中央电视台称当天成功发射一颗人造卫星。</p>
+<p>
+	<small> ============== 10小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160206_turkey_pkk_ecuador" target="bbc-mirror">示威者被“扔出会场” 厄瓜多尔向土耳其抗议</a>
 </h2>
 <p>土耳其总统埃尔多安在厄瓜多尔首都基多发表讲话时，当地示威者被“暴力驱逐”，厄瓜多尔政府向土耳其提出抗议。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_taiwan_quake_zhengzhonglan" target="bbc-mirror">台南地震维冠大楼倒塌暴露建筑问题</a>
 </h2>
 <p>台南芮氏6.4地震，至少11处建筑物倒榻或倾斜，最严重的“维冠金龙”仍在抢救中。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160206_business_taiwan_japan_sharp" target="bbc-mirror">鸿海收购夏普案变“长夜”计划</a>
-</h2>
-<p>原本被预计即将签约的鸿海收购夏普案，时下似乎显露出“长夜”状态……</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160206_uk_netizen_taiwan" target="bbc-mirror">“台湾女婿”回应英政府对网民联署表态</a>
-</h2>
-<p>发起网上联署要求英国政府“承认台湾国”的“台湾女婿”查普曼就政府回应再表态。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160206_video_tainan_quake" target="bbc-mirror">台南地震灾区航拍画面</a>
-</h2>
-<p>台南地震已经造成11人死亡，475人受伤。BBC中文网为您呈现航拍画面，让灾区状况一目了然。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
