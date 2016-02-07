@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_focus_north_korea_missile" target="bbc-mirror">新闻焦点：朝鲜究竟发射的是什么？</a>
+</h2>
+<p>朝鲜官方通讯社说，2月7日用“光明星”火箭“成功发射的是“光明星４号”地球观测卫星。但韩国则认为，朝鲜发射的是一枚“远程火箭”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_china_reax_north_korea_rocket" target="bbc-mirror">中国外交部对朝鲜“发射卫星”反应平和</a>
 </h2>
 <p>中国外交部发言人华春莹表示，中方对朝方不顾国际社会普遍反对，执意以弹道导弹技术实施发射卫星表示遗憾。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160206_video_tainan_quake" target="bbc-mirror">台南地震灾区航拍画面</a>
 </h2>
 <p>台南地震已经造成11人死亡，475人受伤。BBC中文网为您呈现航拍画面，让灾区状况一目了然。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160206_northkorea_japan" target="bbc-mirror">专访：美国人讲述朝鲜绑架日本人质内幕</a>
-</h2>
-<p>美国教授博伊恩顿接受BBC中文网专访，讲述他调查朝鲜绑架日本人质背后的故事。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
