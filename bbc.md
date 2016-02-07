@@ -51,7 +51,7 @@
 </h2>
 <p>据韩国和日本媒体报道，朝鲜不顾各方的严厉警告，于当地时间周日（2月7日）早上9点30分左右发射了远程火箭。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160206_turkey_pkk_ecuador" target="bbc-mirror">示威者被“扔出会场” 厄瓜多尔向土耳其抗议</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>法国海岸警卫队周六（2月6日）早上在英吉利海峡救起4名试图乘坐充气橡皮艇前往英国的移民。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160206_taiwan_quake_rof" target="bbc-mirror">观察：位处太平洋“火之环”的台湾</a>
 </h2>
