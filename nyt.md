@@ -140,7 +140,7 @@
 </h2>
 <p>中国面临人口和耕地差距过大、粮食作物产量不足的问题，官员担忧过分依赖国外粮食供应商，正在逐渐放开对转基因的限制。中化收购获得的种子技术等将有助于保障粮食安全。                Arnd Wiegmann/Reuters                中国化工董事长任建新在先正达总部。                                    Michele Limina/Bloomberg                    位于瑞士巴塞尔的先正达总部。                    半年前，先正达(Syngenta)拒绝了孟山都(Monsanto)470亿...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160204/c04osterholm/" target="nyt-mirror">兹卡病毒究竟有多可怕</a>
 </h2>
