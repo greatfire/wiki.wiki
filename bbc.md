@@ -27,7 +27,7 @@
 </h2>
 <p>阿富汗政府军一位指挥官向BBC透露，阿富汗南部赫尔曼德省重镇桑金市（Sangin）几乎再次被塔利班控制。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_spain_jihadist_arrest" target="bbc-mirror">西班牙警方突袭逮捕7名恐怖犯罪嫌疑人</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>朝鲜官方通讯社说，2月7日用“光明星”火箭“成功发射的是“光明星４号”地球观测卫星。但韩国则认为，朝鲜发射的是一枚“远程火箭”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_china_reax_north_korea_rocket" target="bbc-mirror">中国外交部对朝鲜“发射卫星”反应平和</a>
 </h2>
