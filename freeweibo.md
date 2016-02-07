@@ -20,11 +20,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://freeweibo.com/weibo/3940028701237139" target="freeweibo-mirror">评论得太认真了</a>
+</h2>
+<p>评论得太认真了<br><br>RE: 这是我活了三十多年看的最好的一次新闻联播。它摒弃了惯常新闻联播单一的口播加图像形式,集歌曲、舞蹈、小品、vcr等形式于一体。深入浅出的宣传了党的好政策,国家欣欣向荣.人民安居乐业,是新闻宣传的又一次创新型突破,入脑入心,深刻践行了三贴近原则,值得所有新闻宣传战线同志们学习领会。转发自网络</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3940026196830108" target="freeweibo-mirror">SPAM 看到大家对今年春晚的评论，作为刑辩律师，我有个大胆…</a>
 </h2>
 <p>SPAM 看到大家对今年春晚的评论，作为刑辩律师，我有个大胆的建议：以后侦查机关审讯犯罪嫌疑人别再刑讯逼供了，直接给他们看今年在春晚吧。<br><img src="http://ww2.sinaimg.cn/large/4bdb1fa0jw1f0r6p62rtmj20ku112jw5.jpg"></p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3940016894398096" target="freeweibo-mirror">【这是我看过最好的一次新闻联播】它摒弃了惯常新闻联播单一的口…</a>
 </h2>
@@ -72,13 +78,13 @@
 </h2>
 <p>哈哈哈哈 //@Maggie_小麦:看来看去转你这条了！<br><br>RE: #春晚吐槽大战# 这台春晚每一个节目都在努力传达这样的讯息：“我就是喜欢你看不惯我，却不得不和我一同建设中国特色社会主义的样子。”<br><img src="http://ww4.sinaimg.cn/large/6710d616jw1f0r1wmdn0tj20go0godiq.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3939995863329014" target="freeweibo-mirror">#春晚# 就像是新闻联播的超长版。主持人负责时政类，尽说大话…</a>
 </h2>
 <p>#春晚# 就像是新闻联播的超长版。主持人负责时政类，尽说大话。小品负责社会主义道德建设。歌舞类负责祖国的大好河山。就差一唱衰外国的节目了。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3939993921582886" target="freeweibo-mirror">SPAM 你不是人家的目标 //@何兵:三十年，春晚烂到如此…</a>
 </h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3939982983021468" target="freeweibo-mirror">#春晚吐槽大战# 这台春晚每一个节目都在努力传达这样的讯息：…</a>
 </h2>
 <p>#春晚吐槽大战# 这台春晚每一个节目都在努力传达这样的讯息：“我就是喜欢你看不惯我，却不得不和我一同建设中国特色社会主义的样子。”<br><img src="http://ww4.sinaimg.cn/large/6710d616jw1f0r1wmdn0tj20go0godiq.jpg"></p>
-<p>
-	<small> ============== 4小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3939981267907744" target="freeweibo-mirror">SPAM 如图。</a>
-</h2>
-<p>SPAM 如图。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p>
