@@ -27,7 +27,7 @@
 </h2>
 <p>官方公布的最新死亡数据是15人，其中12人来自这栋倒塌的大楼，其余人系被高空坠物砸中。此外大楼废墟中仍有132人被困。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_japan_reax_north_korea_missile" target="bbc-mirror">日本促加强制裁朝鲜关注中国应对</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>美国国务卿克里则强调了美国对日本和韩国的安保承诺，表示美国将和联合国安理会一道，采取针对平壤的有效措施。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_north_korea_fire_rocket" target="bbc-mirror">朝鲜今早发射远程火箭 日本称导弹飞跃冲绳</a>
 </h2>
