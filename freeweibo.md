@@ -20,6 +20,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://freeweibo.com/weibo/3940033569845634" target="freeweibo-mirror">感觉自己在朝鲜。。。 //@同道大叔:</a>
+</h2>
+<p>感觉自己在朝鲜。。。 //@同道大叔:</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3940032387378842" target="freeweibo-mirror">转：【评#春晚#】这是我活了40年看的最好的一次新闻联播。它…</a>
 </h2>
 <p>转：【评#春晚#】这是我活了40年看的最好的一次新闻联播。它摒弃了惯常新闻联播单一的口播加图像形式，集歌曲，舞蹈，小品，vcr等形式于一体。深入浅出的宣传了党的好政策，国家欣欣向荣，人民安居乐业，是新闻宣传的又一次创新型突破，入脑入心，深刻践行了三贴近原则，值得所有新闻宣传战线同志们学...全文： http://m.weibo.cn/1197863207/3940032387378842</p>
@@ -29,6 +35,12 @@
 	<a href="https://freeweibo.com/weibo/3940031778920952" target="freeweibo-mirror">尊敬的聂辰席台长 ！这届春晚是三十多年看的最好的一次新闻联播…</a>
 </h2>
 <p>尊敬的聂辰席台长 ！这届春晚是三十多年看的最好的一次新闻联播。它摒弃了惯常新闻联播单一的口播加图像形式，集歌曲，舞蹈，小品，vcr等形式于一体。深入浅出的宣传了党的好政策，国家欣欣向荣，人民安居乐业，是新闻宣传的又一次创新型突破，入脑入心，深刻践行了三贴近原则，值得所有新闻宣传战线同...全文： http://m.weibo.cn/1666381533/3940031778920952<br><img src="http://ww3.sinaimg.cn/large/6352f6ddjw1f0r7i9zupvj20k00da0tt.jpg"></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3940028906174159" target="freeweibo-mirror">嗯 //@bird_雨://@我的前任是极品:同感…… //…</a>
+</h2>
+<p>嗯 //@bird_雨://@我的前任是极品:同感…… //@知乎大神:爱国主义教育主题晚会//@思想聚焦:这是有史以来节目形式最为丰富多彩的一部新闻联播<br><br>RE: #春晚#今晚新闻联播4个半小时<br><img src="http://ww4.sinaimg.cn/large/6227049agw1f0r5wlec03j21840qugt1.jpg"></p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -127,18 +139,6 @@
 <p>SPAM 呸  你知道他们有多努力啊？！赞！<br><br>RE: 我认为，春晚今年最烂。同意的，赞个。</p>
 <p>
 	<small> ============== 4小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3939988599167311" target="freeweibo-mirror">SPAM 一千三百多赞！</a>
-</h2>
-<p>SPAM 一千三百多赞！<br><br>RE: 我认为，春晚今年最烂。同意的，赞个。</p>
-<p>
-	<small> ============== 5小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3939987168704748" target="freeweibo-mirror">SPAM 明年的可能表示不服～</a>
-</h2>
-<p>SPAM 明年的可能表示不服～<br><br>RE: 我认为，春晚今年最烂。同意的，赞个。</p>
-<p>
-	<small> ============== 5小时前</small>
 </p>
 <table>
     <tr>
