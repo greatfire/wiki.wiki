@@ -21,7 +21,7 @@
 </h2>
 <p>应韩国、日本和美国的要求，联合国安理会将召开紧急会议，共同商讨对策。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_taiwan_quake_rescue" target="bbc-mirror">台湾地震搜救进行中 死亡人数继续增加</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>黄安搭乘的飞机于7号零点五分左右抵达桃园机场，而台湾移民署的官员随后就立刻登机，希望黄安能配合调查。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_taiwan_earthquake_weiguan_apartment_collapse" target="bbc-mirror">台湾地震：维冠大厦坍塌已致12死 上百人被困</a>
 </h2>
