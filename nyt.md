@@ -68,7 +68,7 @@
 </h2>
 <p>过去几年，马洛尼多方游说，要求纽约市长支持引进大熊猫，争取引进熊猫的私人赞助，还访问成都，希望说服中国人合作。尽管阻力重重，但她坚信：纽约需要一对大熊猫。                Todd Heisler/The New York Times                众议员卡罗琳·B·马洛尼在布朗克斯动物园。她已经游说多年，想将大熊猫引进到纽约市。                                    Office of Representative Carolyn Maloney                    2014年8月，马洛尼前往中国四川省成都大熊猫...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160205/c05china/" target="nyt-mirror">习近平强化集权，“习核心”指日可待？</a>
 </h2>
