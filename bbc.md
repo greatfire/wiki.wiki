@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_philippines_rosario_resign" target="bbc-mirror">菲律宾外交部长罗萨里奥因健康原因辞职</a>
+</h2>
+<p>罗萨里奥现年76岁，菲律宾资深外交官，曾担任菲律宾驻美国大使，以在南中国海问题上对中国立场强硬而著称。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_migrant_crisis_boats_sink" target="bbc-mirror">移民危机：两船倾覆 “35人土耳其附近遇难”</a>
+</h2>
+<p>国际移民组织说，截至2月5日，至少374人在今年试图前往欧洲的路上丧生。他们中的多数人都试图前往希腊。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160208_press_reivew" target="bbc-mirror">英媒：台湾地震死亡人数可能过百</a>
 </h2>
 <p>周一的英国各大媒体关注周末发生在台湾南部的地震救援以及朝鲜发射远程导弹后的中国反应。</p>
@@ -69,7 +81,7 @@
 </h2>
 <p>舞狮是亚洲春节华人社区不可或缺的民间传统表演艺术。来看看舞狮队伍里年轻的面孔，他们来自台湾、新加坡和马来西亚。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_taiwan_earthquake_survivors" target="bbc-mirror">台湾地震：8岁女孩60小时后被救出</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_sangin_afghan" target="bbc-mirror">赫尔曼德重镇“几近落入塔利班之手”</a>
 </h2>
 <p>阿富汗政府军一位指挥官向BBC透露，阿富汗南部赫尔曼德省重镇桑金市（Sangin）几乎再次被塔利班控制。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_spain_jihadist_arrest" target="bbc-mirror">西班牙警方突袭逮捕7名恐怖犯罪嫌疑人</a>
-</h2>
-<p>西班牙警方表示，这些人涉嫌以慈善活动为掩护，向伊拉克和叙利亚的恐怖分子提供资金、武器、计算机设备和爆炸物。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_north_korea_un" target="bbc-mirror">朝鲜发射火箭：联合国安理会紧急开会</a>
-</h2>
-<p>应韩国、日本和美国的要求，联合国安理会将召开紧急会议，共同商讨对策。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
