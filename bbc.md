@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_myanmar_president" target="bbc-mirror">缅甸议长称新总统人选最早下月才能确定</a>
+</h2>
+<p>有观察家说，缅甸迟迟不能确定新总统人选，显示全国民主联盟同军方的谈判陷入争执，未能为允许昂山素季执政达成某种协议。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_2016_chunwan" target="bbc-mirror">观点：教育与感恩的中国春晚</a>
 </h2>
 <p>人人都有体会，正襟危坐想学什么东西，往往效果不好，特别是为了应付考试而学，更为痛苦，想想这么多年来中国人的政治课都是怎么过来的。但是换个场合，以轻松愉快、寓教于乐的方式政治学习，效果会不太一样。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>两名生还者周一（2月8日）早上从倒塌的台南维冠金龙大楼内救出。 这时距离地震发生已超过50小时。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160208_fooc_tibet_monastic" target="bbc-mirror">记者来鸿：难抗手机诱惑的西藏小喇嘛</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_taiwan_quake_rescue" target="bbc-mirror">台湾地震搜救进行中 死亡人数继续增加</a>
 </h2>
 <p>官方公布的最新死亡数据是29人，其中27人来自倒塌的维冠大楼，另外122人失联。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160207_video_year_of_monkey_explainer" target="bbc-mirror">一分钟动漫视频：猴年说猴</a>
-</h2>
-<p>猴年到了！猴在中国文化中的地位和形象如何？猴年生的名人是谁？今年又有什么“猴运呢”？一分钟视频轻松解读。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
