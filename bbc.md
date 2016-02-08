@@ -87,7 +87,7 @@
 </h2>
 <p>喜马拉雅山脚下的寺庙中，年轻的喇嘛也爱上了智能手机、电视节目。那么，传统的出家人生活方式是否面临威胁？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_nkorea_missile_why_now" target="bbc-mirror">分析：为什么朝鲜现在发射“光明星4号”？</a>
 </h2>
