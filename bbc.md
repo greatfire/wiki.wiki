@@ -21,7 +21,7 @@
 </h2>
 <p>两名生还者周一（2月8日）早上从倒塌的台南维冠金龙大楼内救出。 这时距离地震发生已超过50小时。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160208_fooc_tibet_monastic" target="bbc-mirror">记者来鸿：难抗手机诱惑的西藏小喇嘛</a>
 </h2>
