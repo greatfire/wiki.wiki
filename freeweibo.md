@@ -36,7 +36,7 @@
 </h2>
 <p>所以说毛是千古罪人，遗患无穷，必须彻底清算！//@凯风快晴: 转发微博<br><br>RE: 刚才在鹿特丹吃饭，朋友们一致认为中国三界政府，最开放，最自由的是江政府。言论开放，经济自由，政治宽松。我认为这是因为他们那代人接受的教育毕竟还是民国教育，而包子这一代人，从处长以上的几万高级官员，全部接受的是文革教育！一窝的文革造反派。这不是他一个人的问题，是整个一代人的问题。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3940120799418042" target="freeweibo-mirror">新人不如故 //@LifeTime:[汗]</a>
 </h2>
@@ -78,7 +78,13 @@
 </h2>
 <p>有网友把我劝进的英文春联装裱出来了。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3940048217385501" target="freeweibo-mirror">看完这场倒退几十年的晚会，终于可以放弃对你大大的幻想了吧。</a>
+</h2>
+<p>看完这场倒退几十年的晚会，终于可以放弃对你大大的幻想了吧。</p>
+<p>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3940043502255484" target="freeweibo-mirror">SPAM 一台淘宝定制。 //@一个提问者:这是一台真正不再…</a>
 </h2>
@@ -96,13 +102,13 @@
 </h2>
 <p>//@李成腾讯://@有雨天自凉60世://@亮剑兄又来了: //@网易Pegasus: //@对立至统一: //@青城公子W: //@老许祈福-15s://@哥们儿好_88840:转发微博<br><br>RE: 薄三没死，习四来了[哈哈] http://t.cn/R2WxNLx<br><img src="http://ww2.sinaimg.cn/large/006gDjJgjw1f0r5ju45cnj30ei0jpdh5.jpg"></p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3940034333157362" target="freeweibo-mirror">我们家有三个人属猴，本来以为春晚是围绕猴子的，看了半天发现是…</a>
 </h2>
 <p>我们家有三个人属猴，本来以为春晚是围绕猴子的，看了半天发现是围绕包子的。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3940033569845634" target="freeweibo-mirror">感觉自己在朝鲜。。。 //@同道大叔:</a>
 </h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3940028906174159" target="freeweibo-mirror">嗯 //@bird_雨://@我的前任是极品:同感…… //…</a>
 </h2>
 <p>嗯 //@bird_雨://@我的前任是极品:同感…… //@知乎大神:爱国主义教育主题晚会//@思想聚焦:这是有史以来节目形式最为丰富多彩的一部新闻联播<br><br>RE: #春晚#今晚新闻联播4个半小时<br><img src="http://ww4.sinaimg.cn/large/6227049agw1f0r5wlec03j21840qugt1.jpg"></p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3940028701237139" target="freeweibo-mirror">评论得太认真了</a>
-</h2>
-<p>评论得太认真了<br><br>RE: 这是我活了三十多年看的最好的一次新闻联播。它摒弃了惯常新闻联播单一的口播加图像形式,集歌曲、舞蹈、小品、vcr等形式于一体。深入浅出的宣传了党的好政策,国家欣欣向荣.人民安居乐业,是新闻宣传的又一次创新型突破,入脑入心,深刻践行了三贴近原则,值得所有新闻宣传战线同志们学习领会。转发自网络</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
