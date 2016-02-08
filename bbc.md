@@ -51,7 +51,7 @@
 </h2>
 <p>农历猴年到来，在华人社会中，“压岁钱”与“红包”已经成为新年重头戏。BBC中文网将带您认识两岸三地、新加坡、马来西亚等华人社会的压岁钱习俗起源与异同。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_taiwan_earthquake_investigate_weiguan_apartment" target="bbc-mirror">台湾地震：检方启动维冠大楼倒塌案调查</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>亚洲各地的华人纷纷庆祝中国新年，在英国的华人也加入了这个庆祝的行列。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160207_uk_mosque_islam" target="bbc-mirror">英国清真寺“开放日”争取减少宗教误解</a>
 </h2>
