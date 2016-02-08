@@ -17,6 +17,54 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HrWr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国"超级碗"究竟值多少钱？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）这是一个怎样受瞩目的大型体育赛事：全球超过10亿观众观看了美国国家美式橄榄球大联盟（NFL）"超级碗"在美国当地时间2月7日进行的年度冠军总决赛的电视直播。第50届"超级碗"的总决赛在丹佛野马和卡莱罗纳黑豹队之间进行。据NFL官网介绍，最终，野马以24比10战胜黑豹队，成为本赛季冠军。</p>
+<p>
+此次电视转播动用了11架摄像机。美国哥伦比亚广播公司(CBS)向全球70家电视台提供转播。广告的价格可表明"超级碗"在媒体中的受欢迎度。首届"超级碗"中一段30秒的广告需花费37500美元。而今年想要在"超级碗"做30秒的广告就要花费500万美元，当然价位还会根据广告播出的位置和时段变得更贵。</p>
+<p>
+<b>奥迪创纪录</b></p>
+<p>
+按照传统，国际汽车厂商在"超级碗"的广告中仍占重要地位。据估计，德国汽车制造商奥迪今年的广告投入打破了史上纪录。奥迪的这段电视广告中，描述了一个前宇航员驾驶着奥迪车找回了年轻时的"追月"情怀。片中：这位宇航员的儿子送给他一辆奥迪R8汽车。当老人发动拥有610马力的新车时又寻回了当年乘着阿波罗登月的那段记忆。广告的背景音乐是1月10日去世的英国歌手大卫·鲍伊 (David Bowie)的歌曲"Starman"。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19033681/19032671" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19032671_401,00.jpg" alt="USA 50. Super Bowl 2016 " title="第50届“超级碗”比赛现场"></a>
+<p>第50届“超级碗”比赛现场</p>
+</div> <p>
+<b>"超级碗"带动多领域消费热潮</b></p>
+<p>
+此外，不只是在餐饮及食品业上，大商场的消费业绩也因"超级碗"获得大大提高。许多美国人以观看"超级碗"为由，购买了新电视。据估计，共有870万台电视被售出。</p>
+<p>
+当然，荧光屏上出现的不只是橄榄球。赛前，碧昂丝、酷玩乐队和Lady Gaga都在球场上献唱。Lady Gaga还演唱了美国国歌。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19033681/19032690" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19032690_401,00.jpg" alt="USA 50. Super Bowl 2016 " title="票价贵到没天理？"></a>
+<p>票价贵到没天理？</p>
+</div> <p>
+<b>天价票难求</b></p>
+<p>
+1967年，首届"超级碗"在历史悠久的洛杉矶纪念体育场比赛，吸引了6万1946名观众。此后历届"超级碗"赛事的观众人数都超越了这一数字。</p>
+<p>
+1980年，在美国帕萨迪纳的玫瑰碗体育场举行的"超级碗"现场，吸引了10万3985人。当时，看台最上方、也是最便宜的票价为2999美元一张，距离赛场最近看台的票价高达18000美元。</p>
+<p>
+然而，与观众不同的是，参赛选手却从赞助商那里赚足大把钞票。1967年在美国洛杉矶举行的"超级碗"比赛中，"绿湾包装工队（Green Bay Packers）"获得了冠军，当时获胜队每人可获15000美元的奖金。而今年，"超级碗"野马和黑豹队之间的对决中，获胜球队每人可获近10万美元的奖金。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HrX6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国联邦劳动局：难民就业前景良好</a>
 </h2>
 <p>
@@ -41,7 +89,7 @@
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息</em><em>！</em></p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HrRT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：叙利亚的最后一役？</a>
 </h2>
@@ -705,55 +753,6 @@ rechts
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hqjx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">反恐要紧 推特封闭12.5万账号</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)推特是在企业的官方博客上公布这一消息的；文章称，这些账号都曾威胁使用恐怖主义手段或是为恐怖主义做宣传。此外，推特还增加了人手来检验用户举报的涉恐内容。</p>
-<p>
-推特同时也承认，在鉴别恐怖主义内容方面，并不存在什么"神奇的算法"；因此，全球的网络平台都不得不依照相对有限的信息来作出是否封闭一个账号的决定。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%89%8E%E5%85%8B%E4%BC%AF%E6%A0%BC%E8%87%B4%E7%94%B5%E5%A5%A5%E5%B7%B4%E9%A9%AC-%E6%89%B9%E8%AF%84%E6%94%BF%E5%BA%9C%E7%BD%91%E7%BB%9C%E7%9B%91%E6%8E%A7/a-17498156" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">扎克伯格致电奥巴马 批评政府网络监控</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国硅谷和政府之间的关系进入冷冻期，原因是情报机构在网上收集信息的行为已威胁到其生意。Facebook首席执行官扎克伯格表示深感失望，微软创始人比尔·盖茨也就此发表言论。
-(15.03.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A5%A5%E5%B7%B4%E9%A9%AC%E4%B8%BA%E5%AE%89%E5%85%A8%E5%B1%80%E7%BD%91%E7%BB%9C%E9%97%B4%E8%B0%8D%E6%B4%BB%E5%8A%A8%E8%BE%A9%E6%8A%A4/a-16867516" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥巴马为安全局网络间谍活动辩护</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p> (07.06.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>和政府合作</b></p>
-<p>
-许多极端主义者的账号被封闭后，往往会立刻重开一个新账号。推特公司在博客中表示，公司团队现在正尝试鉴别出这些相似账户并予以封闭。这一社交网络平台还透露，在反恐事宜上正和美国联邦调查局等国家机关开展合作。</p>
-<p>
-包括美国在内的众多国家都曾经要求推特加强措施，应对涉恐内容。"伊斯兰国"支持者曾经通过推特发布视频链接，展示人质被斩首的画面。</p>
-<p>
-<b>反恐与言论自由如何平衡？</b></p>
-<p>
-推特的博客文章还指出，一方面，该网站在贯彻公司自己的规定以及国家制订的法律，另一方面，也尽量为用户提供自由表达观点的空间--这也包括一些人所不同意甚至令其感到受伤害的观点。推特将努力实现这两方面的平衡。不过，这一全球最为重要的社交媒体之一也承认，虽然封闭了大量账户，但是恐怖分子及其支持者不会停止其宣传；他们会转而利用其他网络平台作为其传播工具。尽管如此，推特依然表示要继续"坚决贯彻"公司在反恐领域的方针，加强与政府当局以及相关组织的合作，寻求 "删除恐怖主义内容的解决之道"。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
