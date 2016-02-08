@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160208_us_stock_market" target="bbc-mirror">国际市场动荡之际美国股市下跌</a>
+</h2>
+<p>欧洲股市动荡之际，美国华尔街股市周一（2月8日）收盘下跌。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_korea_us_thaad" target="bbc-mirror">美韩将正式商讨在韩部署先进导弹防御系统</a>
+</h2>
+<p>美国国防部五角大楼说，美军将尽快协助韩国部署先进的防空系统，以对抗朝鲜发射卫星所造成的威胁。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_syria_un_report" target="bbc-mirror">联合国报告：叙利亚“灭绝”在押者</a>
 </h2>
 <p>联合国人道调查员表示，叙利亚政府向数千在押者采取灭绝政策。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>中国和日本在台湾南部发生地震之后的态度，成为了两岸网民之间大战的理由，在网上掀起论战。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_taiwan_quake_fourthday" target="bbc-mirror">台湾地震：“40人”死亡、百余人失联</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160208_fooc_tibet_monastic" target="bbc-mirror">记者来鸿：难抗手机诱惑的西藏小喇嘛</a>
 </h2>
 <p>喜马拉雅山脚下的寺庙中，年轻的喇嘛也爱上了智能手机、电视节目。那么，传统的出家人生活方式是否面临威胁？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_nkorea_missile_why_now" target="bbc-mirror">分析：为什么朝鲜现在发射“光明星4号”？</a>
-</h2>
-<p>对于朝鲜发射的到底是卫星还是导弹，各方正疑问重重。似乎金正恩想在朝鲜5月举行第七次劳动党代表大会前把自己成功塑造成最伟大的领导人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160208_young_lion_dancers" target="bbc-mirror">视频：舞狮队伍里的年轻华人面孔</a>
-</h2>
-<p>舞狮是亚洲春节华人社区不可或缺的民间传统表演艺术。来看看舞狮队伍里年轻的面孔，他们来自台湾、新加坡和马来西亚。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
