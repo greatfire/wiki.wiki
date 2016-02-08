@@ -57,7 +57,7 @@
 </h2>
 <p>对于朝鲜发射的到底是卫星还是导弹，各方正疑问重重。似乎金正恩想在朝鲜5月举行第七次劳动党代表大会前把自己成功塑造成最伟大的领导人。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160208_young_lion_dancers" target="bbc-mirror">视频：舞狮队伍里的年轻华人面孔</a>
 </h2>
