@@ -61,7 +61,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HrLC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">商议控制难民 默克尔再访土耳其</a>
 </h2>
@@ -90,7 +90,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HrIz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国对朝鲜发出强烈谴责</a>
 </h2>

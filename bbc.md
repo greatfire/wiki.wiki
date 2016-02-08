@@ -21,7 +21,7 @@
 </h2>
 <p>中国外交部副部长周日“紧急约见”朝鲜驻华大使，就朝鲜利用弹道导弹技术发射卫星提出交涉。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160208_taiwan_earthquake_survivor" target="bbc-mirror">视频：台南地震50小时后两名生还者获救</a>
 </h2>
