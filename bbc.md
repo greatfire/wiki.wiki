@@ -39,7 +39,7 @@
 </h2>
 <p>中国和日本在台湾南部发生地震之后的态度，成为了两岸网民之间大战的理由，在网上掀起论战。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_taiwan_quake_fourthday" target="bbc-mirror">台湾地震：“40人”死亡、百余人失联</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>罗萨里奥现年76岁，菲律宾资深外交官，曾担任菲律宾驻美国大使，以在南中国海问题上对中国立场强硬而著称。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_nkorea_missile" target="bbc-mirror">观察：朝鲜试射飞弹前后的“明”与“暗”</a>
 </h2>
 <p>朝鲜在8日发射“光明星4号”人工卫星，周边国家视为导弹试射，韩日美三国皆发出谴责扬言制裁，韩美并正式宣布针对部属战区高空防御导弹系统(THAAD，简称萨德)展开讨论；另一方面，中俄则对高强度制裁持反对态度。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_migrant_crisis_boats_sink" target="bbc-mirror">移民危机：两船倾覆 “24人土耳其附近遇难”</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>两名生还者周一（2月8日）早上从倒塌的台南维冠金龙大楼内救出。 这时距离地震发生已超过50小时。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160208_fooc_tibet_monastic" target="bbc-mirror">记者来鸿：难抗手机诱惑的西藏小喇嘛</a>
 </h2>
