@@ -148,7 +148,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HrIy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾地震：“维冠”是问题大楼？</a>
 </h2>
@@ -186,7 +186,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HrBu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">本月末塔利班与阿富汗政府将举行和谈</a>
 </h2>
