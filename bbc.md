@@ -33,7 +33,7 @@
 </h2>
 <p>联合国人道调查员表示，叙利亚政府向数千在押者采取灭绝政策。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_hk_police_stall_clash" target="bbc-mirror">港媒：旺角示威者投掷砖头攻击警察</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>罗萨里奥现年76岁，菲律宾资深外交官，曾担任菲律宾驻美国大使，以在南中国海问题上对中国立场强硬而著称。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_nkorea_missile" target="bbc-mirror">观察：朝鲜试射飞弹前后的“明”与“暗”</a>
 </h2>
 <p>朝鲜在8日发射“光明星4号”人工卫星，周边国家视为导弹试射，韩日美三国皆发出谴责扬言制裁，韩美并正式宣布针对部属战区高空防御导弹系统(THAAD，简称萨德)展开讨论；另一方面，中俄则对高强度制裁持反对态度。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_migrant_crisis_boats_sink" target="bbc-mirror">移民危机：两船倾覆 “24人土耳其附近遇难”</a>
 </h2>
