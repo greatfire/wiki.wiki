@@ -39,7 +39,7 @@
 </h2>
 <p>阿富汗政府军一位指挥官向BBC透露，阿富汗南部赫尔曼德省重镇桑金市（Sangin）几乎再次被塔利班控制。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_spain_jihadist_arrest" target="bbc-mirror">西班牙警方突袭逮捕7名恐怖犯罪嫌疑人</a>
 </h2>
