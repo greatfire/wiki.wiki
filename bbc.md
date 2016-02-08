@@ -17,11 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_breaking_hk_police_clash" target="bbc-mirror">最新消息：取缔摊贩爆冲突港警对空鸣枪</a>
+</h2>
+<p>香港警察在旺角取缔无照摊贩时，传出与市民发生激烈冲突的消息，媒体报道称警员一度对空鸣枪示警。</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_taiwanquake_netizen_japan" target="bbc-mirror">台湾地震再掀两岸网民“亲日仇中”论战</a>
+</h2>
+<p>中国和日本在台湾南部发生地震之后的态度，成为了两岸网民之间大战的理由，在网上掀起论战。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_taiwan_quake_fourthday" target="bbc-mirror">台湾地震：“40人”死亡、百余人失联</a>
+</h2>
+<p>台湾南部的地震发生之后第4天，虽然仍传出有人获救的消息，但是还有一百多人可能还被埋在瓦砾之下。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_usa_fund_zika" target="bbc-mirror">美国政府要求国会拨款18亿应对兹卡病毒</a>
 </h2>
 <p>兹卡病毒主要是通过蚊虫叮咬传播的，美国政府希望把紧急拨款用来灭蚊，并且用于疫苗研发等工作。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_philippines_rosario_resign" target="bbc-mirror">菲律宾外交部长罗萨里奥因健康原因辞职</a>
 </h2>
@@ -118,24 +136,6 @@
 <p>两名生还者周一（2月8日）早上从倒塌的台南维冠金龙大楼内救出，这时距离地震发生已超过50小时。仍有超过100人被困在这栋大楼的废墟中。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_chinese_tradition_red_envelope" target="bbc-mirror">华人社会不同的压岁钱与红包文化</a>
-</h2>
-<p>农历猴年到来，在华人社会中，“压岁钱”与“红包”已经成为新年重头戏。BBC中文网将带您认识两岸三地、新加坡、马来西亚等华人社会的压岁钱习俗起源与异同。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_taiwan_earthquake_investigate_weiguan_apartment" target="bbc-mirror">台湾地震：检方启动维冠大楼倒塌案调查</a>
-</h2>
-<p>截至周一上午9时10分，维冠金龙大楼死亡人数上升到36人，失联113人。台南市长称，检方正式启动了针对维冠金龙大楼建筑质量的调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160207_pic_new_year_eve" target="bbc-mirror">图辑：中国新年除夕</a>
-</h2>
-<p>亚洲各地的华人纷纷庆祝中国新年，在英国的华人也加入了这个庆祝的行列。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
