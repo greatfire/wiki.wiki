@@ -65,7 +65,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HrZW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国也拿朝鲜没辙</a>
 </h2>
@@ -103,7 +103,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HrWr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国"超级碗"究竟值多少钱？</a>
 </h2>
