@@ -21,7 +21,7 @@
 </h2>
 <p>罗萨里奥现年76岁，菲律宾资深外交官，曾担任菲律宾驻美国大使，以在南中国海问题上对中国立场强硬而著称。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_migrant_crisis_boats_sink" target="bbc-mirror">移民危机：两船倾覆 “35人土耳其附近遇难”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>对于朝鲜发射的到底是卫星还是导弹，各方正疑问重重。似乎金正恩想在朝鲜5月举行第七次劳动党代表大会前把自己成功塑造成最伟大的领导人。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160208_young_lion_dancers" target="bbc-mirror">视频：舞狮队伍里的年轻华人面孔</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>截至周一上午9时10分，维冠金龙大楼死亡人数上升到36人，失联113人。台南市长称，检方正式启动了针对维冠金龙大楼建筑质量的调查。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160207_pic_new_year_eve" target="bbc-mirror">图辑：中国新年除夕</a>
 </h2>
