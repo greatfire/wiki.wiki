@@ -99,7 +99,7 @@
 </h2>
 <p>舞狮是亚洲春节华人社区不可或缺的民间传统表演艺术。来看看舞狮队伍里年轻的面孔，他们来自台湾、新加坡和马来西亚。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_taiwan_earthquake_survivors" target="bbc-mirror">台湾地震：8岁女孩60小时后被救出</a>
 </h2>
