@@ -33,13 +33,13 @@
 </h2>
 <p>香港警察在旺角取缔无照摊贩时，传出与市民发生激烈冲突的消息，媒体报道称警员一度对空鸣枪示警。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_breaking_hk_police_clash" target="bbc-mirror">最新消息：取缔摊贩爆冲突港警对空鸣枪</a>
 </h2>
 <p>香港警察在旺角取缔无照摊贩时，传出与市民发生激烈冲突的消息，媒体报道称警员一度对空鸣枪示警。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_taiwanquake_netizen_japan" target="bbc-mirror">台湾地震再掀两岸网民“亲日仇中”论战</a>
 </h2>

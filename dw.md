@@ -188,7 +188,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HrZW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国也拿朝鲜没辙</a>
 </h2>
@@ -378,7 +378,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HrLC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">商议控制难民 默克尔再访土耳其</a>
 </h2>
@@ -631,7 +631,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HnJN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">研究：中国投资者继续青睐德国企业</a>
 </h2>
