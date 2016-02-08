@@ -27,13 +27,13 @@
 </h2>
 <p>中国于2016年初开始实行全面两孩生育政策，结束了长达35年的一孩政策。中国的一孩政策对中国的人口变化及经济社会发展都产生了全面、深刻的影响。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_china_north_korea" target="bbc-mirror">朝鲜发射远程火箭 中国提出交涉</a>
 </h2>
 <p>中国外交部副部长周日“紧急约见”朝鲜驻华大使，就朝鲜利用弹道导弹技术发射卫星提出交涉。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160208_taiwan_earthquake_survivor" target="bbc-mirror">视频：台南地震50小时后两名生还者获救</a>
 </h2>
@@ -66,6 +66,12 @@
 	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_taiwan_earthquake_survivors" target="bbc-mirror">台湾地震：维冠大楼内找到数名生还者</a>
+</h2>
+<p>两名生还者周一（2月8日）早上从倒塌的台南维冠金龙大楼内救出，这时距离地震发生已超过50小时。仍有超过100人被困在这栋大楼的废墟中。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_taiwan_earthquake_survivors" target="bbc-mirror">台湾地震：8岁女孩被困60小时后被救出</a>
 </h2>
 <p>两名生还者周一（2月8日）早上从倒塌的台南维冠金龙大楼内救出，这时距离地震发生已超过50小时。仍有超过100人被困在这栋大楼的废墟中。</p>
 <p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160207_video_year_of_monkey_explainer" target="bbc-mirror">一分钟动漫视频：猴年说猴</a>
 </h2>
 <p>猴年到了！猴在中国文化中的地位和形象如何？猴年生的名人是谁？今年又有什么“猴运呢”？一分钟视频轻松解读。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_china_pastor_arrested" target="bbc-mirror">浙江官方教会牧师顾约瑟“被逮捕”</a>
-</h2>
-<p>中国浙江知名官方教会牧师顾约瑟春节前夕“被正式逮捕”，有报道认为这与他曾反对强拆十字架有关。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
