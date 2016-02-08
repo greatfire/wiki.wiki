@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_2016_chunwan" target="bbc-mirror">观点：教育与感恩的中国春晚</a>
+</h2>
+<p>人人都有体会，正襟危坐想学什么东西，往往效果不好，特别是为了应付考试而学，更为痛苦，想想这么多年来中国人的政治课都是怎么过来的。但是换个场合，以轻松愉快、寓教于乐的方式政治学习，效果会不太一样。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_cr_children_policy" target="bbc-mirror">点评中国：全面两孩生育政策面临的挑战</a>
+</h2>
+<p>中国于2016年初开始实行全面两孩生育政策，结束了长达35年的一孩政策。中国的一孩政策对中国的人口变化及经济社会发展都产生了全面、深刻的影响。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_china_north_korea" target="bbc-mirror">朝鲜发射远程火箭 中国提出交涉</a>
 </h2>
 <p>中国外交部副部长周日“紧急约见”朝鲜驻华大使，就朝鲜利用弹道导弹技术发射卫星提出交涉。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_focus_north_korea_missile" target="bbc-mirror">新闻焦点：朝鲜究竟发射的是什么？</a>
 </h2>
 <p>朝鲜官方通讯社说，2月7日用“光明星”火箭“成功发射的是“光明星４号”地球观测卫星。但韩国则认为，朝鲜发射的是一枚“远程火箭”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_china_reax_north_korea_rocket" target="bbc-mirror">中国外交部对朝鲜“发射卫星”反应平和</a>
-</h2>
-<p>中国外交部发言人华春莹表示，中方对朝方不顾国际社会普遍反对，执意以弹道导弹技术实施发射卫星表示遗憾。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_china_reax_north_korea_rocket" target="bbc-mirror">中国外交部对朝鲜“发射卫星”反应温和</a>
-</h2>
-<p>中国外交部发言人华春莹表示，中方对朝方不顾国际社会普遍反对，执意以弹道导弹技术实施发射卫星表示遗憾。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
