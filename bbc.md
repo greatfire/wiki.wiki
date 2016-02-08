@@ -39,7 +39,7 @@
 </h2>
 <p>联合国安理会在纽约召开紧急会议，强烈谴责朝鲜发射远程火箭。安理会还表示，将采纳新的制裁决议。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_sangin_afghan" target="bbc-mirror">赫尔曼德重镇“几近落入塔利班之手”</a>
 </h2>
