@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_hk_police_stall_clash" target="bbc-mirror">港媒：旺角示威者投掷砖头攻击警察</a>
+</h2>
+<p>香港的媒体报道说，在九龙旺角与警方对峙的示威者，向警察投掷砖头，并且燃烧杂物，甚至企图焚烧出租车。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_hk_police_stall_clash" target="bbc-mirror">港府过年取缔摊贩爆发冲突传警对空鸣枪</a>
 </h2>
 <p>香港警察在旺角取缔无照摊贩时，传出与市民发生激烈冲突的消息，媒体报道称警员一度对空鸣枪示警。</p>
@@ -45,13 +51,13 @@
 </h2>
 <p>香港警察在旺角取缔无照摊贩时，传出与市民发生激烈冲突的消息，媒体报道称警员一度对空鸣枪示警。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_breaking_hk_police_clash" target="bbc-mirror">最新消息：取缔摊贩爆冲突港警对空鸣枪</a>
 </h2>
 <p>香港警察在旺角取缔无照摊贩时，传出与市民发生激烈冲突的消息，媒体报道称警员一度对空鸣枪示警。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_taiwanquake_netizen_japan" target="bbc-mirror">台湾地震再掀两岸网民“亲日仇中”论战</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160208_taiwan_earthquake_survivor" target="bbc-mirror">视频：台南地震50小时后两名生还者获救</a>
 </h2>
 <p>两名生还者周一（2月8日）早上从倒塌的台南维冠金龙大楼内救出。 这时距离地震发生已超过50小时。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160208_fooc_tibet_monastic" target="bbc-mirror">记者来鸿：难抗手机诱惑的西藏小喇嘛</a>
-</h2>
-<p>喜马拉雅山脚下的寺庙中，年轻的喇嘛也爱上了智能手机、电视节目。那么，传统的出家人生活方式是否面临威胁？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
