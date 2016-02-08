@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160208_press_reivew" target="bbc-mirror">英媒：台湾地震死亡人数可能过百</a>
+</h2>
+<p>周一的英国各大媒体关注周末发生在台湾南部的地震救援以及朝鲜发射远程导弹后的中国反应。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_myanmar_president" target="bbc-mirror">缅甸议长称新总统人选最早下月才能确定</a>
 </h2>
 <p>有观察家说，缅甸迟迟不能确定新总统人选，显示全国民主联盟同军方的谈判陷入争执，未能为允许昂山素季执政达成某种协议。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_2016_chunwan" target="bbc-mirror">观点：教育与感恩的中国春晚</a>
 </h2>
@@ -69,19 +75,19 @@
 </h2>
 <p>两名生还者周一（2月8日）早上从倒塌的台南维冠金龙大楼内救出，这时距离地震发生已超过50小时。仍有超过100人被困在这栋大楼的废墟中。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_taiwan_earthquake_survivors" target="bbc-mirror">台湾地震：维冠大楼内找到数名生还者</a>
 </h2>
 <p>两名生还者周一（2月8日）早上从倒塌的台南维冠金龙大楼内救出，这时距离地震发生已超过50小时。仍有超过100人被困在这栋大楼的废墟中。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_taiwan_earthquake_survivors" target="bbc-mirror">台湾地震：8岁女孩被困60小时后被救出</a>
 </h2>
 <p>两名生还者周一（2月8日）早上从倒塌的台南维冠金龙大楼内救出，这时距离地震发生已超过50小时。仍有超过100人被困在这栋大楼的废墟中。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_chinese_tradition_red_envelope" target="bbc-mirror">华人社会不同的压岁钱与红包文化</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_north_korea_un" target="bbc-mirror">朝鲜发射火箭：联合国安理会紧急开会</a>
 </h2>
 <p>应韩国、日本和美国的要求，联合国安理会将召开紧急会议，共同商讨对策。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_taiwan_quake_rescue" target="bbc-mirror">台湾地震搜救进行中 死亡人数继续增加</a>
-</h2>
-<p>官方公布的最新死亡数据是29人，其中27人来自倒塌的维冠大楼，另外122人失联。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
