@@ -39,13 +39,13 @@
 </h2>
 <p>国际移民组织说，截至2月5日，至少374人在今年试图前往欧洲的路上丧生。他们中的多数人都试图前往希腊。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_migrant_crisis_boats_sink" target="bbc-mirror">移民危机：两船倾覆 “35人土耳其附近遇难”</a>
 </h2>
 <p>国际移民组织说，截至2月5日，至少374人在今年试图前往欧洲的路上丧生。他们中的多数人都试图前往希腊。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160208_press_reivew" target="bbc-mirror">英媒：台湾地震死亡人数可能过百</a>
 </h2>
