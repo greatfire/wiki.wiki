@@ -57,7 +57,7 @@
 </h2>
 <p>有观察家说，缅甸迟迟不能确定新总统人选，显示全国民主联盟同军方的谈判陷入争执，未能为允许昂山素季执政达成某种协议。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_2016_chunwan" target="bbc-mirror">观点：教育与感恩的中国春晚</a>
 </h2>
@@ -105,19 +105,19 @@
 </h2>
 <p>两名生还者周一（2月8日）早上从倒塌的台南维冠金龙大楼内救出，这时距离地震发生已超过50小时。仍有超过100人被困在这栋大楼的废墟中。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_taiwan_earthquake_survivors" target="bbc-mirror">台湾地震：维冠大楼内找到数名生还者</a>
 </h2>
 <p>两名生还者周一（2月8日）早上从倒塌的台南维冠金龙大楼内救出，这时距离地震发生已超过50小时。仍有超过100人被困在这栋大楼的废墟中。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_taiwan_earthquake_survivors" target="bbc-mirror">台湾地震：8岁女孩被困60小时后被救出</a>
 </h2>
 <p>两名生还者周一（2月8日）早上从倒塌的台南维冠金龙大楼内救出，这时距离地震发生已超过50小时。仍有超过100人被困在这栋大楼的废墟中。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_chinese_tradition_red_envelope" target="bbc-mirror">华人社会不同的压岁钱与红包文化</a>
 </h2>
