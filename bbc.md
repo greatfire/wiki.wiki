@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_china_north_korea" target="bbc-mirror">朝鲜发射远程火箭 中国提出交涉</a>
+</h2>
+<p>中国外交部副部长周日“紧急约见”朝鲜驻华大使，就朝鲜利用弹道导弹技术发射卫星提出交涉。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160208_taiwan_earthquake_survivor" target="bbc-mirror">视频：台南地震50小时后两名生还者获救</a>
 </h2>
 <p>两名生还者周一（2月8日）早上从倒塌的台南维冠金龙大楼内救出。 这时距离地震发生已超过50小时。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_china_reax_north_korea_rocket" target="bbc-mirror">中国外交部对朝鲜“发射卫星”反应温和</a>
 </h2>
 <p>中国外交部发言人华春莹表示，中方对朝方不顾国际社会普遍反对，执意以弹道导弹技术实施发射卫星表示遗憾。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_taiwan_actor_huangan_back" target="bbc-mirror">台湾艺人黄安于地震隔天深夜悄回台</a>
-</h2>
-<p>黄安搭乘的飞机于7号零点五分左右抵达桃园机场，而台湾移民署的官员随后就立刻登机，希望黄安能配合调查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
