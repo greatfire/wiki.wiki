@@ -27,7 +27,7 @@
 </h2>
 <p>香港警察在旺角取缔无照摊贩时，传出与市民发生激烈冲突的消息，媒体报道称警员一度对空鸣枪示警。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_breaking_hk_police_clash" target="bbc-mirror">取缔摊贩爆冲突港警对空鸣枪</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>人人都有体会，正襟危坐想学什么东西，往往效果不好，特别是为了应付考试而学，更为痛苦，想想这么多年来中国人的政治课都是怎么过来的。但是换个场合，以轻松愉快、寓教于乐的方式政治学习，效果会不太一样。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_cr_children_policy" target="bbc-mirror">点评中国：全面两孩生育政策面临的挑战</a>
 </h2>
