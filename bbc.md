@@ -45,7 +45,7 @@
 </h2>
 <p>西班牙警方表示，这些人涉嫌以慈善活动为掩护，向伊拉克和叙利亚的恐怖分子提供资金、武器、计算机设备和爆炸物。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_north_korea_un" target="bbc-mirror">朝鲜发射火箭：联合国安理会紧急开会</a>
 </h2>
