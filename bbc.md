@@ -81,7 +81,7 @@
 </h2>
 <p>有观察家说，缅甸迟迟不能确定新总统人选，显示全国民主联盟同军方的谈判陷入争执，未能为允许昂山素季执政达成某种协议。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_2016_chunwan" target="bbc-mirror">观点：教育与感恩的中国春晚</a>
 </h2>
