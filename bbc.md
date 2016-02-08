@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_taiwan_earthquake_survivors" target="bbc-mirror">台湾地震：维冠大楼内找到数名生还者</a>
+</h2>
+<p>两名生还者周一（2月8日）早上从倒塌的台南维冠金龙大楼内救出，这时距离地震发生已超过50小时。仍有超过100人被困在这栋大楼的废墟中。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_chinese_tradition_red_envelope" target="bbc-mirror">华人社会不同的压岁钱与红包文化</a>
 </h2>
 <p>农历猴年到来，在华人社会中，“压岁钱”与“红包”已经成为新年重头戏。BBC中文网将带您认识两岸三地、新加坡、马来西亚等华人社会的压岁钱习俗起源与异同。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_condemnation_north_korea_missile_launch" target="bbc-mirror">美日韩要求联合国紧急会议讨论朝鲜事务</a>
 </h2>
 <p>美国国务卿克里则强调了美国对日本和韩国的安保承诺，表示美国将和联合国安理会一道，采取针对平壤的有效措施。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_north_korea_fire_rocket" target="bbc-mirror">朝鲜今早发射远程火箭 日本称导弹飞跃冲绳</a>
-</h2>
-<p>据韩国和日本媒体报道，朝鲜不顾各方的严厉警告，于当地时间周日（2月7日）早上9点30分左右发射了远程火箭。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
