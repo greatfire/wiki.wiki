@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160208_taiwan_earthquake_survivor" target="bbc-mirror">视频：台南地震50小时后两名生还者获救</a>
+</h2>
+<p>两名生还者周一（2月8日）早上从倒塌的台南维冠金龙大楼内救出。 这时距离地震发生已超过50小时。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160208_fooc_tibet_monastic" target="bbc-mirror">记者来鸿：难抗手机诱惑的西藏小喇嘛</a>
+</h2>
+<p>喜马拉雅山脚下的寺庙中，年轻的喇嘛也爱上了智能手机、电视节目。那么，传统的出家人生活方式是否面临威胁？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_nkorea_missile_why_now" target="bbc-mirror">分析：为什么朝鲜现在发射“光明星4号”？</a>
 </h2>
 <p>对于朝鲜发射的到底是卫星还是导弹，各方正疑问重重。似乎金正恩想在朝鲜5月举行第七次劳动党代表大会前把自己成功塑造成最伟大的领导人。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>截至周一上午9时10分，维冠金龙大楼死亡人数上升到36人，失联113人。台南市长称，检方正式启动了针对维冠金龙大楼建筑质量的调查。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160207_pic_new_year_eve" target="bbc-mirror">图辑：中国新年除夕</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_taiwan_actor_huangan_back" target="bbc-mirror">台湾艺人黄安于地震隔天深夜悄回台</a>
 </h2>
 <p>黄安搭乘的飞机于7号零点五分左右抵达桃园机场，而台湾移民署的官员随后就立刻登机，希望黄安能配合调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_taiwan_earthquake_weiguan_apartment_collapse" target="bbc-mirror">台湾地震：维冠大厦坍塌已致12死 上百人被困</a>
-</h2>
-<p>官方公布的最新死亡数据是15人，其中12人来自这栋倒塌的大楼，其余人系被高空坠物砸中。此外大楼废墟中仍有132人被困。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_taiwan_earthquake_weiguan_apartment_collapse" target="bbc-mirror">台湾地震：维冠大厦坍塌已致22死 上百人被困</a>
-</h2>
-<p>官方公布的最新死亡数据是24人，其中22人来自这栋倒塌的大楼，其余人系被高空坠物砸中。此外大楼废墟中仍有超过100人被困。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
