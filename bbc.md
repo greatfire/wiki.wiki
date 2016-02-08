@@ -39,7 +39,7 @@
 </h2>
 <p>农历猴年到来，在华人社会中，“压岁钱”与“红包”已经成为新年重头戏。BBC中文网将带您认识两岸三地、新加坡、马来西亚等华人社会的压岁钱习俗起源与异同。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_taiwan_earthquake_investigate_weiguan_apartment" target="bbc-mirror">台湾地震：检方启动维冠大楼倒塌案调查</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>英国各地90多家清真寺周日（7日）向公众开放，穆斯林人有机会向到访者“解释敌意新闻后他们的信仰”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_nkorea_un_response" target="bbc-mirror">联合国安理会强烈谴责朝鲜发射火箭</a>
 </h2>
