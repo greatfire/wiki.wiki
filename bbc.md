@@ -21,7 +21,7 @@
 </h2>
 <p>截至周一上午9时10分，维冠金龙大楼死亡人数上升到36人，失联113人。台南市长称，检方正式启动了针对维冠金龙大楼建筑质量的调查。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160207_pic_new_year_eve" target="bbc-mirror">图辑：中国新年除夕</a>
 </h2>

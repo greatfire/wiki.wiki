@@ -30,7 +30,7 @@
 </h2>
 <p>SPAM 一个孩子喊：看，他没穿衣服<br><br>RE: 一群猴子扮演《皇帝的新装》。（附网文《从整风运动到窑洞美学》作者不详）<br><img src="http://ww3.sinaimg.cn/large/6362d8eajw1f0rhuy49qcj20qo4hv7vi.jpg"></p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3940168451139648" target="freeweibo-mirror">SPAM 看弹幕已够，解说好评 //@晋江iceheart:…</a>
 </h2>
@@ -96,7 +96,7 @@
 </h2>
 <p>刚才在鹿特丹吃饭，朋友们一致认为中国三界政府，最开放，最自由的是江政府。言论开放，经济自由，政治宽松。我认为这是因为他们那代人接受的教育毕竟还是民国教育，而包子这一代人，从处长以上的几万高级官员，全部接受的是文革教育！一窝的文革造反派。这不是他一个人的问题，是整个一代人的问题。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3940068589117279" target="freeweibo-mirror">SPAM [怒] //@陈业文新大都:[笑cry] //@北…</a>
 </h2>
