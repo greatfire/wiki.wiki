@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_nkorea_missile_why_now" target="bbc-mirror">分析：为什么朝鲜现在发射“光明星4号”？</a>
+</h2>
+<p>对于朝鲜发射的到底是卫星还是导弹，各方正疑问重重。似乎金正恩想在朝鲜5月举行第七次劳动党代表大会前把自己成功塑造成最伟大的领导人。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160208_young_lion_dancers" target="bbc-mirror">视频：舞狮队伍里的年轻华人面孔</a>
+</h2>
+<p>舞狮是亚洲春节华人社区不可或缺的民间传统表演艺术。来看看舞狮队伍里年轻的面孔，他们来自台湾、新加坡和马来西亚。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_taiwan_earthquake_survivors" target="bbc-mirror">台湾地震：维冠大楼内找到数名生还者</a>
 </h2>
 <p>两名生还者周一（2月8日）早上从倒塌的台南维冠金龙大楼内救出，这时距离地震发生已超过50小时。仍有超过100人被困在这栋大楼的废墟中。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_taiwan_earthquake_weiguan_apartment_collapse" target="bbc-mirror">台湾地震：维冠大厦坍塌已致22死 上百人被困</a>
 </h2>
 <p>官方公布的最新死亡数据是24人，其中22人来自这栋倒塌的大楼，其余人系被高空坠物砸中。此外大楼废墟中仍有超过100人被困。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_japan_reax_north_korea_missile" target="bbc-mirror">日本促加强制裁朝鲜关注中国应对</a>
-</h2>
-<p>各大日本传媒最关注的是，美国和中国对朝鲜发射行动将做何应对。其中议论最多的是中国负责朝鲜半岛事务的特别代表武大伟刚刚结束在朝鲜一无所获的斡旋访问。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_condemnation_north_korea_missile_launch" target="bbc-mirror">美日韩要求联合国紧急会议讨论朝鲜事务</a>
-</h2>
-<p>美国国务卿克里则强调了美国对日本和韩国的安保承诺，表示美国将和联合国安理会一道，采取针对平壤的有效措施。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
