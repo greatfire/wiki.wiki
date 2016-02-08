@@ -65,7 +65,7 @@
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HrZW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国也拿朝鲜没辙</a>
 </h2>
@@ -255,7 +255,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HrLC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">商议控制难民 默克尔再访土耳其</a>
 </h2>
