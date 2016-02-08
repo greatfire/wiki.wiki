@@ -59,6 +59,12 @@
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_taiwan_earthquake_survivors" target="bbc-mirror">台湾地震：8岁女孩60小时后被救出</a>
+</h2>
+<p>两名生还者周一（2月8日）早上从倒塌的台南维冠金龙大楼内救出，这时距离地震发生已超过50小时。仍有超过100人被困在这栋大楼的废墟中。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_taiwan_earthquake_survivors" target="bbc-mirror">台湾地震：维冠大楼内找到数名生还者</a>
 </h2>
 <p>两名生还者周一（2月8日）早上从倒塌的台南维冠金龙大楼内救出，这时距离地震发生已超过50小时。仍有超过100人被困在这栋大楼的废墟中。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160207_china_pastor_arrested" target="bbc-mirror">浙江官方教会牧师顾约瑟“被逮捕”</a>
 </h2>
 <p>中国浙江知名官方教会牧师顾约瑟春节前夕“被正式逮捕”，有报道认为这与他曾反对强拆十字架有关。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_focus_north_korea_missile" target="bbc-mirror">新闻焦点：朝鲜究竟发射的是什么？</a>
-</h2>
-<p>朝鲜官方通讯社说，2月7日用“光明星”火箭“成功发射的是“光明星４号”地球观测卫星。但韩国则认为，朝鲜发射的是一枚“远程火箭”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
