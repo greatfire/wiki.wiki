@@ -407,7 +407,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HrIz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国对朝鲜发出强烈谴责</a>
 </h2>
@@ -657,7 +657,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hqxn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">广东新年“第一虎”被指为东莞色情“保护伞”</a>
 </h2>
