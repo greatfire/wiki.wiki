@@ -17,17 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_usa_fund_zika" target="bbc-mirror">美国政府要求国会拨款18亿应对兹卡病毒</a>
+</h2>
+<p>兹卡病毒主要是通过蚊虫叮咬传播的，美国政府希望把紧急拨款用来灭蚊，并且用于疫苗研发等工作。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_philippines_rosario_resign" target="bbc-mirror">菲律宾外交部长罗萨里奥因健康原因辞职</a>
 </h2>
 <p>罗萨里奥现年76岁，菲律宾资深外交官，曾担任菲律宾驻美国大使，以在南中国海问题上对中国立场强硬而著称。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_nkorea_missile" target="bbc-mirror">观察：朝鲜试射飞弹前后的“明”与“暗”</a>
 </h2>
 <p>朝鲜在8日发射“光明星4号”人工卫星，周边国家视为导弹试射，韩日美三国皆发出谴责扬言制裁，韩美并正式宣布针对部属战区高空防御导弹系统(THAAD，简称萨德)展开讨论；另一方面，中俄则对高强度制裁持反对态度。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_migrant_crisis_boats_sink" target="bbc-mirror">移民危机：两船倾覆 “24人土耳其附近遇难”</a>
+</h2>
+<p>国际移民组织说，截至2月5日，至少374人在今年试图前往欧洲的路上丧生。他们中的多数人都试图前往希腊。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_migrant_crisis_boats_sink" target="bbc-mirror">移民危机：两船倾覆 “35人土耳其附近遇难”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160207_pic_new_year_eve" target="bbc-mirror">图辑：中国新年除夕</a>
 </h2>
 <p>亚洲各地的华人纷纷庆祝中国新年，在英国的华人也加入了这个庆祝的行列。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160207_uk_mosque_islam" target="bbc-mirror">英国清真寺“开放日”争取减少宗教误解</a>
-</h2>
-<p>英国各地90多家清真寺周日（7日）向公众开放，穆斯林人有机会向到访者“解释敌意新闻后他们的信仰”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_nkorea_un_response" target="bbc-mirror">联合国安理会强烈谴责朝鲜发射火箭</a>
-</h2>
-<p>联合国安理会在纽约召开紧急会议，强烈谴责朝鲜发射远程火箭。安理会还表示，将采纳新的制裁决议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
