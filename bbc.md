@@ -33,7 +33,7 @@
 </h2>
 <p>中国于2016年初开始实行全面两孩生育政策，结束了长达35年的一孩政策。中国的一孩政策对中国的人口变化及经济社会发展都产生了全面、深刻的影响。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_china_north_korea" target="bbc-mirror">朝鲜发射远程火箭 中国提出交涉</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>农历猴年到来，在华人社会中，“压岁钱”与“红包”已经成为新年重头戏。BBC中文网将带您认识两岸三地、新加坡、马来西亚等华人社会的压岁钱习俗起源与异同。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_taiwan_earthquake_investigate_weiguan_apartment" target="bbc-mirror">台湾地震：检方启动维冠大楼倒塌案调查</a>
 </h2>
