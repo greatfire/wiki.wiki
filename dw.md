@@ -17,6 +17,32 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HrX6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国联邦劳动局：难民就业前景良好</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国联邦劳动局（Bundesagentur für Arbeit）局长施乐（Detlef Scheele）对“世界报”（Die Welt）表示，在德国，每年有35万难民可能找到工作。这点“单就数量上来说目前不是问题，因为每年都会新增70万个就业机会”，他解释说。“至于我们的国家能否从整体上承受这样的局面，是另一个问题。至少就业市场目前有一定的容纳能力。”施乐补充说。</p>
+<p>
+但是，联邦劳动局局长也给经济界“移民能在短期内解决技术工人短缺问题”的期待泼了冷水。他说，通往德国就业市场的道路是漫长的。“不是每一个人都会找到工作，但是许多人可以。一半的人五年之后就可能找到工作，四分之三的人12到13年后也可能找到工作”，施乐说。难以找到工作的人首先是那些40岁以上的难民。但是对于年轻人，他的看法就不同了：“如果我们让儿童和青少年尽快进入德国常规教育体系，他们以后就可能对技术工人短缺作出明显的贡献。” </p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19033696/19032800" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19032800_404,00.jpg" alt="德国联邦劳动局长施乐"></a>
+
+</div> <p>
+<strong>德国人不用担心！</strong></p>
+<p>
+施乐说，但是通常而言，失业的德国人不必担心难民会带来竞争。因为移民群体终究比较小。2015年，有将近110万难民来到德国，其中主要是来自叙利亚和中东的战争地区。早前联邦劳动局就已预计，今年会有将近35万获准申请避难者会在德国寻找职业培训或者工作。</p>
+<p>
+关于难民职业资格状况，联邦劳动局到目前为止还知之甚少。“我们还处在职业技能考核的初始阶段，并且与联邦移民与难民管理局（Bundesamt für Migration und Flüchtlinge）一同努力打造一个职业发展体系”，施乐说。这位联邦劳动局局长说，必须尽快使难民的职业资格能与德国劳动力市场的要求相匹配。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息</em><em>！</em></p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HrRT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：叙利亚的最后一役？</a>
 </h2>
 <p>
@@ -93,7 +119,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HrLC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">商议控制难民 默克尔再访土耳其</a>
 </h2>
@@ -728,72 +754,6 @@ rechts
 推特的博客文章还指出，一方面，该网站在贯彻公司自己的规定以及国家制订的法律，另一方面，也尽量为用户提供自由表达观点的空间--这也包括一些人所不同意甚至令其感到受伤害的观点。推特将努力实现这两方面的平衡。不过，这一全球最为重要的社交媒体之一也承认，虽然封闭了大量账户，但是恐怖分子及其支持者不会停止其宣传；他们会转而利用其他网络平台作为其传播工具。尽管如此，推特依然表示要继续"坚决贯彻"公司在反恐领域的方针，加强与政府当局以及相关组织的合作，寻求 "删除恐怖主义内容的解决之道"。</p>
 <p>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hqgs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习奥通电话 寻求共识制裁朝鲜</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%9F%A9%E5%9B%BD%E5%8F%91%E5%91%BC%E5%90%81%E5%88%B6%E8%A3%81%E6%9C%9D%E9%B2%9C-%E8%AF%B7%E4%B8%AD%E5%9B%BD%E6%9B%B4%E7%BB%99%E5%8A%9B/a-19030155" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0"> 韩国发呼吁：制裁朝鲜 请中国更给力</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>韩国总统朴槿惠与中国国家主席习近平周五互通电话。朴槿惠向对方发出呼吁，希望中国能够在强力制裁朝鲜上发挥更积极的作用。奥巴马也在当天与习近平就朝鲜问题进行了沟通。 (05.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E6%AC%B2%E5%8F%91%E5%B0%84%E5%8D%AB%E6%98%9F-%E9%9F%A9%E6%97%A5%E5%AE%A3%E5%B8%83%E6%8B%A6%E6%88%AA%E7%A2%8E%E7%89%87/a-19026463" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜欲发射卫星 韩日宣布拦截碎片</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>朝鲜宣布本月发射一枚卫星运载火箭后，韩国和日本均表示，一旦面临碎片坠入本国国境的威胁，将发射导弹予以拦截。 (04.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E6%AC%B2%E5%8F%91%E5%B0%84%E5%8D%AB%E6%98%9F%E6%83%B9%E6%80%92%E7%BE%8E%E6%97%A5%E9%9F%A9-%E4%B8%AD%E5%9B%BD%E5%90%81%E5%B9%B3%E5%A3%A4%E5%85%8B%E5%88%B6/a-19021962" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜欲发射卫星惹怒美日韩 中国吁平壤克制</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>韩国和日本周三同声表示支持美国立场，警告朝鲜若依照计划发射远程火箭，将为此付出昂贵代价。中国外交部周三则呼吁朝鲜，在当前形势下应保持克制，不要采取可能导致半岛局势进一步紧张升级的行动。 (03.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E7%A7%B0%E6%B0%A2%E5%BC%B9%E8%AF%95%E9%AA%8C%E6%88%90%E5%8A%9F-%E5%90%84%E5%9B%BD%E7%82%B8%E5%BC%80%E4%BA%86%E9%94%85/a-18962603" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜称氢弹试验成功 各国“炸开了锅”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p> 朝鲜6日宣布首次成功进行氢弹试验后，中国表示未被提前告知，将传唤朝鲜大使。虽然消息尚未被各方证实，日、韩、德、美、英、法、俄，以及欧盟和北约皆作出回应。 (06.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-(德国之声中文网) 美国白宫发布消息称，美中两国领导人在电话中均表达了对朝鲜可能进行弹道导弹试验的忧虑。奥巴马与习近平都认为，朝鲜如果进行导弹试验，将是一种挑衅、破坏稳定的行径。双方还达成一致，指出国际社会应当就朝鲜的挑衅给出"坚定的答案"，这其中包括推动形成一份切实有效的联合国安理会决议。奥巴马与习近平都表示，将致力于半岛无核化，不会接受朝鲜成为核国家。奥巴马强调，美国愿意就此加强与中方的合作。</p>
-<p>
-中国官方的新华社也发布消息，习近平在电话中表示中方赞成维护联合国安理会有关决议以及国际核不扩散体系，并主张致力于通过对话协商解决问题。习近平还强调，中国愿同包括美国在内的有关各方就朝鲜问题保持沟通和协调。</p>
-<p>
-就在同一天，习近平还与韩国总统朴瑾惠通了电话。两人除互致农历新年问候，也谈及了半岛局势问题。中国外交部网站报道，朴瑾惠对朝鲜不久前刚进行的第四次核试验以及宣布将再次进行发射活动表示严重关切，并表示韩国希望国际社会密切协调、希望安理会快速作出反应。习近平则回应道：中方在任何情况下都致力于半岛无核化、维护半岛稳定，并指出通过对话协商解决问题符合东北亚各国的共同利益。</p>
-<p>
-朝鲜此前已经向联合国相关机构通报，称计划于2月8日~2月25日期间发射一枚地球观测卫星。韩国、日本等国家认为，朝鲜的真实目的是进行弹道导弹试验。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19030458/18962727" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18962727_401,00.png" alt="Karte Nordkorea Punggye-ri Englisch" title="一月初，朝鲜东北部进行了第四次核试验"></a>
-<p>一月初，朝鲜东北部进行了第四次核试验</p>
-</div> <p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
