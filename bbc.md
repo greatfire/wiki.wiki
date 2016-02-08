@@ -45,7 +45,7 @@
 </h2>
 <p>台湾南部的地震发生之后第4天，虽然仍传出有人获救的消息，但是还有一百多人可能还被埋在瓦砾之下。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_usa_fund_zika" target="bbc-mirror">美国政府要求国会拨款18亿应对兹卡病毒</a>
 </h2>
@@ -69,13 +69,13 @@
 </h2>
 <p>国际移民组织说，截至2月5日，至少374人在今年试图前往欧洲的路上丧生。他们中的多数人都试图前往希腊。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_migrant_crisis_boats_sink" target="bbc-mirror">移民危机：两船倾覆 “35人土耳其附近遇难”</a>
 </h2>
 <p>国际移民组织说，截至2月5日，至少374人在今年试图前往欧洲的路上丧生。他们中的多数人都试图前往希腊。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160208_press_reivew" target="bbc-mirror">英媒：台湾地震死亡人数可能过百</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>喜马拉雅山脚下的寺庙中，年轻的喇嘛也爱上了智能手机、电视节目。那么，传统的出家人生活方式是否面临威胁？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_nkorea_missile_why_now" target="bbc-mirror">分析：为什么朝鲜现在发射“光明星4号”？</a>
 </h2>
