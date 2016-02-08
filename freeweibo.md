@@ -36,7 +36,7 @@
 </h2>
 <p>古今中外，莫出其右。 //@雨后晴29:无语伦比，震惊宇宙。//@林滤山:已经实现了？ //@Icerock中荷教育:还没实现吗？ //@林滤山:【如此伟大，多么荣光！】新闻联播:央视春晚好评如潮！我是真的醉了……中国，只要央视存在，中国梦的实现就是指日可待！目测我们大家很快就会过上幸福美满的生活。<br><br>RE: 今年的春晚真不错……<br><img src="http://ww1.sinaimg.cn/large/562f4083gw1f0r7hk7g5bj20ze0ku431.jpg"></p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3940389113572899" target="freeweibo-mirror">已经实现了？ //@Icerock中荷教育:还没实现吗？ /…</a>
 </h2>
@@ -60,7 +60,7 @@
 </h2>
 <p>有文化的大学生，和土包子在文化修养上还是天差地别的 //@菊十一画:长者当年说《泰坦尼克号》好，于是一刀不剪全国上映，就这眼光，已经甩后面人几条街了。<br><br>RE: 长者虽然被黑多年，但至少骨子里是风雅的，吹拉弹唱样样都能来几下，属于性情中人，对艺术相对宽容。现在看来，一个爱好文艺的领导的确太重要了——至少对于春晚来说。<br><img src="http://ww3.sinaimg.cn/large/5d413e05gw1f0s24iuv48j20i50b7dhl.jpg"></p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3940357873644926" target="freeweibo-mirror">SPAM //@ECO中文网:[思考]//@NewBigge…</a>
 </h2>
