@@ -69,7 +69,7 @@
 </h2>
 <p>中国于2016年初开始实行全面两孩生育政策，结束了长达35年的一孩政策。中国的一孩政策对中国的人口变化及经济社会发展都产生了全面、深刻的影响。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_china_north_korea" target="bbc-mirror">朝鲜发射远程火箭 中国提出交涉</a>
 </h2>
