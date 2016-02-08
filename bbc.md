@@ -21,7 +21,7 @@
 </h2>
 <p>人人都有体会，正襟危坐想学什么东西，往往效果不好，特别是为了应付考试而学，更为痛苦，想想这么多年来中国人的政治课都是怎么过来的。但是换个场合，以轻松愉快、寓教于乐的方式政治学习，效果会不太一样。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_cr_children_policy" target="bbc-mirror">点评中国：全面两孩生育政策面临的挑战</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>截至周一上午9时10分，维冠金龙大楼死亡人数上升到36人，失联113人。台南市长称，检方正式启动了针对维冠金龙大楼建筑质量的调查。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160207_pic_new_year_eve" target="bbc-mirror">图辑：中国新年除夕</a>
 </h2>
