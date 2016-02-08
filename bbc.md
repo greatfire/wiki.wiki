@@ -87,7 +87,7 @@
 </h2>
 <p>人人都有体会，正襟危坐想学什么东西，往往效果不好，特别是为了应付考试而学，更为痛苦，想想这么多年来中国人的政治课都是怎么过来的。但是换个场合，以轻松愉快、寓教于乐的方式政治学习，效果会不太一样。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_cr_children_policy" target="bbc-mirror">点评中国：全面两孩生育政策面临的挑战</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>对于朝鲜发射的到底是卫星还是导弹，各方正疑问重重。似乎金正恩想在朝鲜5月举行第七次劳动党代表大会前把自己成功塑造成最伟大的领导人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160208_young_lion_dancers" target="bbc-mirror">视频：舞狮队伍里的年轻华人面孔</a>
 </h2>
