@@ -33,7 +33,7 @@
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hr9c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">4成申请者欧盟避难无望</a>
 </h2>
@@ -59,7 +59,7 @@
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hr9p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾加紧震后救援工作</a>
 </h2>
