@@ -21,13 +21,13 @@
 </h2>
 <p>香港警察在旺角取缔无照摊贩时，传出与市民发生激烈冲突的消息，媒体报道称警员一度对空鸣枪示警。</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_taiwanquake_netizen_japan" target="bbc-mirror">台湾地震再掀两岸网民“亲日仇中”论战</a>
 </h2>
 <p>中国和日本在台湾南部发生地震之后的态度，成为了两岸网民之间大战的理由，在网上掀起论战。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_taiwan_quake_fourthday" target="bbc-mirror">台湾地震：“40人”死亡、百余人失联</a>
 </h2>
@@ -45,13 +45,13 @@
 </h2>
 <p>罗萨里奥现年76岁，菲律宾资深外交官，曾担任菲律宾驻美国大使，以在南中国海问题上对中国立场强硬而著称。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_nkorea_missile" target="bbc-mirror">观察：朝鲜试射飞弹前后的“明”与“暗”</a>
 </h2>
 <p>朝鲜在8日发射“光明星4号”人工卫星，周边国家视为导弹试射，韩日美三国皆发出谴责扬言制裁，韩美并正式宣布针对部属战区高空防御导弹系统(THAAD，简称萨德)展开讨论；另一方面，中俄则对高强度制裁持反对态度。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_migrant_crisis_boats_sink" target="bbc-mirror">移民危机：两船倾覆 “24人土耳其附近遇难”</a>
 </h2>
