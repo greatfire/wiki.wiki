@@ -33,7 +33,7 @@
 </h2>
 <p>两名生还者周一（2月8日）早上从倒塌的台南维冠金龙大楼内救出，这时距离地震发生已超过50小时。仍有超过100人被困在这栋大楼的废墟中。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_chinese_tradition_red_envelope" target="bbc-mirror">华人社会不同的压岁钱与红包文化</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>亚洲各地的华人纷纷庆祝中国新年，在英国的华人也加入了这个庆祝的行列。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160207_uk_mosque_islam" target="bbc-mirror">英国清真寺“开放日”争取减少宗教误解</a>
 </h2>
 <p>英国各地90多家清真寺周日（7日）向公众开放，穆斯林人有机会向到访者“解释敌意新闻后他们的信仰”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_nkorea_un_response" target="bbc-mirror">联合国安理会强烈谴责朝鲜发射火箭</a>
 </h2>
