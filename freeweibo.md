@@ -20,6 +20,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://freeweibo.com/weibo/3940398151255814" target="freeweibo-mirror">//@鲲鹏展翅qd://@北京道哥:转发微博</a>
+</h2>
+<p>//@鲲鹏展翅qd://@北京道哥:转发微博<br><br>RE: 【美国价值观】王立军夜奔美领馆4周年了， 在这个事件中可以看出这位警察英模对美国的价值观一无所知。自称看过的书可以火烧重庆。当警察的王局长竟然天真到认为美国会庇护他。希拉里这样描述：他有着腐败和凶残的过往，我们没有任何理由收留他。但两个月后，美国兴师动众的在大使馆庇护了山东农民陈光...全文： http://m.weibo.cn/5127098030/3940353230674533<br><img src="http://ww2.sinaimg.cn/large/005AYMpwjw1f0s8fbyzzbj308c050jrl.jpg"></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3940397438632542" target="freeweibo-mirror">SPAM #东方卫视女医明妃传#  过新年，穿新衣！穿衣就穿…</a>
 </h2>
 <p>SPAM #东方卫视女医明妃传#  过新年，穿新衣！穿衣就穿谭允贤同款！明明是古代造型，却引领了现代的风尚！扫描二维码，关注#东方卫视电视剧#微信公众号！了解更多最新、最好玩剧资讯！[好爱哦][求关注]<br><img src="http://ww1.sinaimg.cn/large/71b654e6gw1f0sdg8v594j20es0hxjs9.jpg"></p>
@@ -54,7 +60,7 @@
 </h2>
 <p>有文化的大学生，和土包子在文化修养上还是天差地别的 //@菊十一画:长者当年说《泰坦尼克号》好，于是一刀不剪全国上映，就这眼光，已经甩后面人几条街了。<br><br>RE: 长者虽然被黑多年，但至少骨子里是风雅的，吹拉弹唱样样都能来几下，属于性情中人，对艺术相对宽容。现在看来，一个爱好文艺的领导的确太重要了——至少对于春晚来说。<br><img src="http://ww3.sinaimg.cn/large/5d413e05gw1f0s24iuv48j20i50b7dhl.jpg"></p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3940357873644926" target="freeweibo-mirror">SPAM //@ECO中文网:[思考]//@NewBigge…</a>
 </h2>
@@ -133,12 +139,6 @@
 <p>SPAM 总是yy自己了解内幕，客观上是高级黑。 //@防务君:还是真的？ //@船人-老姚:[哆啦A梦吃惊]</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3940242032062185" target="freeweibo-mirror">SPAM 这事，求证下哈～[微笑]</a>
-</h2>
-<p>SPAM 这事，求证下哈～[微笑]<br><img src="http://ww4.sinaimg.cn/large/8f1bd71bgw1f0rvlm05z9j20ku0mzq47.jpg"></p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
