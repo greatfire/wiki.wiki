@@ -33,19 +33,19 @@
 </h2>
 <p>亚洲各地的华人纷纷庆祝中国新年，在英国的华人也加入了这个庆祝的行列。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160207_uk_mosque_islam" target="bbc-mirror">英国清真寺“开放日”争取减少宗教误解</a>
 </h2>
 <p>英国各地90多家清真寺周日（7日）向公众开放，穆斯林人有机会向到访者“解释敌意新闻后他们的信仰”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_nkorea_un_response" target="bbc-mirror">联合国安理会强烈谴责朝鲜发射火箭</a>
 </h2>
 <p>联合国安理会在纽约召开紧急会议，强烈谴责朝鲜发射远程火箭。安理会还表示，将采纳新的制裁决议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160207_sangin_afghan" target="bbc-mirror">赫尔曼德重镇“几近落入塔利班之手”</a>
 </h2>
