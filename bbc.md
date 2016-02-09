@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160209_fooc_russian_sweden" target="bbc-mirror">记者来鸿：俄国兴风作浪 瑞典亲近北约</a>
+</h2>
+<p>克里姆林宫在波罗的海频频出招，下步棋难以预测。面对强邻，自己的军队又令人“脸红”，瑞典反思中立，步步亲近北约。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_taiwan_earthquake_china_rescue_team" target="bbc-mirror">台湾海基会：大陆“公羊会”赴台救灾“目的不合”</a>
 </h2>
 <p>台湾台南地震后，中国首支民间救难队抵台，但海基会副董事长表示，救援恐“目的不合”。如果透过“自由行”来到台湾，访台目的就应该为单纯“观光”，</p>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_migrant_crisis_boats_sink" target="bbc-mirror">移民危机：两船倾覆 “24人土耳其附近遇难”</a>
-</h2>
-<p>国际移民组织说，截至2月5日，至少374人在今年试图前往欧洲的路上丧生。他们中的多数人都试图前往希腊。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_migrant_crisis_boats_sink" target="bbc-mirror">移民危机：两船倾覆 “35人土耳其附近遇难”</a>
 </h2>
 <p>国际移民组织说，截至2月5日，至少374人在今年试图前往欧洲的路上丧生。他们中的多数人都试图前往希腊。</p>
 <p>
