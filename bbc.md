@@ -27,7 +27,7 @@
 </h2>
 <p>今年猴年大年初一是二月八日。二八，“易发”的意思，相当好彩头。农历开首，人们都爱用好语相贺，互祝好运。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_germany_train_crash" target="bbc-mirror">德国发生旅客列车对撞事故至少8人死亡</a>
 </h2>
