@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_hongkong_riot_eyewitness" target="bbc-mirror">亲历者回忆旺角冲突：没想到如此严重</a>
+</h2>
+<p>一位香港市民说，以往示威者看见胡椒喷雾人们会散开，或再极端，出盾或出警棍，人们受不了就会离开。今次最特别的地方是，他们真的还手。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_hk_riot_rex" target="bbc-mirror">梁振英：香港旺角冲突事件为“暴乱”</a>
+</h2>
+<p>香港特首梁振英将9号凌晨在香港旺角发生的严重冲突定性为“暴乱”，并形容抗议者为“暴徒”。他说，在任何一个城市、任何一个社会发生类似事件，社会都会定为暴乱。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160208_us_stock_market" target="bbc-mirror">国际市场动荡之际美国股市下跌</a>
 </h2>
 <p>欧洲股市动荡之际，美国华尔街股市周一（2月8日）收盘下跌。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160208_press_reivew" target="bbc-mirror">英媒：台湾地震死亡人数可能过百</a>
 </h2>
 <p>周一的英国各大媒体关注周末发生在台湾南部的地震救援以及朝鲜发射远程导弹后的中国反应。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_myanmar_president" target="bbc-mirror">缅甸议长称新总统人选最早下月才能确定</a>
-</h2>
-<p>有观察家说，缅甸迟迟不能确定新总统人选，显示全国民主联盟同军方的谈判陷入争执，未能为允许昂山素季执政达成某种协议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_2016_chunwan" target="bbc-mirror">观点：教育与感恩的中国春晚</a>
-</h2>
-<p>人人都有体会，正襟危坐想学什么东西，往往效果不好，特别是为了应付考试而学，更为痛苦，想想这么多年来中国人的政治课都是怎么过来的。但是换个场合，以轻松愉快、寓教于乐的方式政治学习，效果会不太一样。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
