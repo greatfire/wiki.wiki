@@ -65,7 +65,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HsFA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：选举跟着感觉走</a>
 </h2>
@@ -248,7 +248,7 @@ meig（德国之声中文网）在周二（2月9日）公布的政府2017年度�
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hs1m?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">抢险在继续 希望在消失</a>
 </h2>
@@ -538,7 +538,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hriq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾地震：黄金救援时间已过 100余人受困</a>
 </h2>
