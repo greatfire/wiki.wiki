@@ -33,7 +33,7 @@
 </h2>
 <p>联合国人道调查员表示，叙利亚政府向数千在押者采取灭绝政策。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_hk_police_stall_clash" target="bbc-mirror">香港旺角大年初二发生严重骚乱 警察鸣枪</a>
 </h2>
