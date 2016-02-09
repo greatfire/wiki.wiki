@@ -21,7 +21,7 @@
 </h2>
 <p>台湾台南地震后，中国首支民间救难队抵台，但海基会副董事长表示，救援恐“目的不合”。如果透过“自由行”来到台湾，访台目的就应该为单纯“观光”，</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_hongkong_riot_eyewitness" target="bbc-mirror">亲历者回忆旺角冲突：没想到如此严重</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>联合国人道调查员表示，叙利亚政府向数千在押者采取灭绝政策。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_hk_police_stall_clash" target="bbc-mirror">香港旺角大年初二发生严重骚乱 警察鸣枪</a>
 </h2>

@@ -92,7 +92,7 @@
 </h2>
 <p>每年一月，时报旅游编辑会选出年度目的地。今年中国的贵州和杭州入选。贵州获得的评语是“未被大众旅游开发的纯正中国山寨”，杭州则因为阿里巴巴和G20峰会受到关注。                Yao Yuan/500px                中国，贵州的梯田。                                    Rodolphe Escher for The New York Times                    法国波尔多，位于圣拉代贡德镇的让福酒庄。                                        Andrea Wyner...</p>
 <p>
-	<small> ============== 4天前</small>
+	<small> ============== 5天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160205/cc05oversea-shell/" target="nyt-mirror">华人在海外，酸甜苦辣咸</a>
 </h2>
