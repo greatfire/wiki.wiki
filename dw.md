@@ -65,7 +65,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HsFA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：选举跟着感觉走</a>
 </h2>
@@ -107,7 +107,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HsDM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：被金正恩挟持的中国</a>
 </h2>
