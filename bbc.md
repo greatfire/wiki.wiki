@@ -69,7 +69,7 @@
 </h2>
 <p>台湾台南地震后，中国首支民间救难队抵台，但海基会副董事长表示，救援恐“目的不合”。如果透过“自由行”来到台湾，访台目的就应该为单纯“观光”，</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_hongkong_riot_eyewitness" target="bbc-mirror">亲历旺角冲突：“为何我熟悉的香港会成这样”</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>香港特首梁振英将9号凌晨在香港旺角发生的严重冲突定性为“暴乱”，并形容抗议者为“暴徒”。他说，在任何一个城市、任何一个社会发生类似事件，社会都会定为暴乱。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160208_us_stock_market" target="bbc-mirror">国际市场动荡之际美国股市下跌</a>
 </h2>
