@@ -314,7 +314,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hro2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">梁振英回应旺角事件</a>
 </h2>
