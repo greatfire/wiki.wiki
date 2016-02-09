@@ -105,7 +105,7 @@
 </h2>
 <p>周一的英国各大媒体关注周末发生在台湾南部的地震救援以及朝鲜发射远程导弹后的中国反应。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_myanmar_president" target="bbc-mirror">缅甸议长称新总统人选最早下月才能确定</a>
 </h2>
