@@ -21,7 +21,7 @@
 </h2>
 <p>一份美国监管文件显示，谷歌的首席执行官桑达尔·皮查伊（Sundar Pichai）本周被授予了价值为1.99亿美元的等值股份。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/02/160209_hkreview_hk_monkey-year_blessing" target="bbc-mirror">香港观察：猴年政经躁动，港人有何狂想？</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>春节长假期间燃放烟花爆竹集中，引发的火灾占总数的10%，诸多家庭的欢乐年关也就成了悲哀年关。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_north_korea_satellite" target="bbc-mirror">韩国国防部称朝鲜所发射卫星已进入轨道</a>
 </h2>
 <p>在朝鲜发射卫星之后，联合国安理会召开紧急会议，强烈谴责了朝鲜的行动，并且表示将对朝鲜采取新的制裁措施。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160209_fooc_russian_sweden" target="bbc-mirror">记者来鸿：俄国兴风作浪 瑞典亲近北约</a>
 </h2>
@@ -75,19 +75,19 @@
 </h2>
 <p>一位香港市民说，以往示威者看见胡椒喷雾人们会散开，或再极端，出盾或出警棍，人们受不了就会离开。今次最特别的地方是，他们真的还手。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_hongkong_riot_eyewitness" target="bbc-mirror">亲历者回忆旺角冲突：没想到如此严重</a>
 </h2>
 <p>一位香港市民说，以往示威者看见胡椒喷雾人们会散开，或再极端，出盾或出警棍，人们受不了就会离开。今次最特别的地方是，他们真的还手。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_hongkong_riot_eyewitness" target="bbc-mirror">亲历者回忆旺角冲突：“为何我熟悉的香港会成这样”</a>
 </h2>
 <p>一位香港市民说，以往示威者看见胡椒喷雾人们会散开，或再极端，出盾或出警棍，人们受不了就会离开。今次最特别的地方是，他们真的还手。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_hk_riot_rex" target="bbc-mirror">梁振英：香港旺角冲突事件为“暴乱”</a>
 </h2>
