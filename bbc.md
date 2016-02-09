@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/02/160209_hkreview_hk_monkey-year_blessing" target="bbc-mirror">香港观察：猴年政经躁动，港人有何狂想？</a>
+</h2>
+<p>今年猴年大年初一是二月八日。二八，“易发”的意思，相当好彩头。农历开首，人们都爱用好语相贺，互祝好运。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_germany_train_crash" target="bbc-mirror">德国发生旅客列车对撞事故至少8人死亡</a>
 </h2>
 <p>事故发生地点在德国南部巴特艾布灵镇附近，在巴伐利亚州首府慕尼黑东南方大约60公里的地方。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_breaking_hk_police_clash" target="bbc-mirror">最新消息：取缔摊贩爆冲突港警对空鸣枪</a>
 </h2>
 <p>香港警察在旺角取缔无照摊贩时，传出与市民发生激烈冲突的消息，媒体报道称警员一度对空鸣枪示警。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_taiwanquake_netizen_japan" target="bbc-mirror">台湾地震再掀两岸网民“亲日仇中”论战</a>
-</h2>
-<p>中国和日本在台湾南部发生地震之后的态度，成为了两岸网民之间大战的理由，在网上掀起论战。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
