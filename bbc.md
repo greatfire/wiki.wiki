@@ -81,7 +81,7 @@
 </h2>
 <p>今年猴年大年初一是二月八日。二八，“易发”的意思，相当好彩头。农历开首，人们都爱用好语相贺，互祝好运。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_germany_train_crash" target="bbc-mirror">德国发生旅客列车对撞事故至少8人死亡</a>
 </h2>
@@ -93,13 +93,13 @@
 </h2>
 <p>在周二（9日）凌晨香港旺角发生严重警民冲突之后，包括中央政府驻港机构中联办在内的北京官员至今尚未对有关事件发表任何评论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_beijing_hk_riot" target="bbc-mirror">北京对旺角冲突保缄默  官媒报道称“暴乱”</a>
 </h2>
 <p>在周二（9日）凌晨香港旺角发生严重警民冲突之后，包括中央政府驻港机构中联办在内的北京官员至今尚未对有关事件发表任何评论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160209_coc_monkey-year_fireworks" target="bbc-mirror">大家谈中国：一个“燃放点”有着“一揽子诉说”</a>
 </h2>
