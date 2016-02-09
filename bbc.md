@@ -17,17 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_germany_train_crash" target="bbc-mirror">德国发生旅客列车对撞事故至少8人死亡</a>
+</h2>
+<p>事故发生地点在德国南部巴特艾布灵镇附近，在巴伐利亚州首府慕尼黑东南方大约60公里的地方。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_beijing_hk_riot" target="bbc-mirror">旺角冲突：北京缄默  官媒报道称“暴乱”</a>
 </h2>
 <p>在周二（9日）凌晨香港旺角发生严重警民冲突之后，包括中央政府驻港机构中联办在内的北京官员至今尚未对有关事件发表任何评论。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_beijing_hk_riot" target="bbc-mirror">北京对旺角冲突保缄默  官媒报道称“暴乱”</a>
 </h2>
 <p>在周二（9日）凌晨香港旺角发生严重警民冲突之后，包括中央政府驻港机构中联办在内的北京官员至今尚未对有关事件发表任何评论。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160209_coc_monkey-year_fireworks" target="bbc-mirror">大家谈中国：一个“燃放点”有着“一揽子诉说”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_taiwanquake_netizen_japan" target="bbc-mirror">台湾地震再掀两岸网民“亲日仇中”论战</a>
 </h2>
 <p>中国和日本在台湾南部发生地震之后的态度，成为了两岸网民之间大战的理由，在网上掀起论战。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_taiwan_quake_fourthday" target="bbc-mirror">台湾地震：“40人”死亡、百余人失联</a>
-</h2>
-<p>台湾南部的地震发生之后第4天，虽然仍传出有人获救的消息，但是还有一百多人可能还被埋在瓦砾之下。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
