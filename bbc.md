@@ -21,13 +21,13 @@
 </h2>
 <p>欧洲股市动荡之际，美国华尔街股市周一（2月8日）收盘下跌。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_korea_us_thaad" target="bbc-mirror">美韩将正式商讨在韩部署先进导弹防御系统</a>
 </h2>
 <p>美国国防部五角大楼说，美军将尽快协助韩国部署先进的防空系统，以对抗朝鲜发射卫星所造成的威胁。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_syria_un_report" target="bbc-mirror">联合国报告：叙利亚“灭绝”在押者</a>
 </h2>
