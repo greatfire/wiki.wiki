@@ -27,7 +27,7 @@
 </h2>
 <p>香港警方周二（2月9日）表示，其已经逮捕了61名涉嫌昨晚与警方冲突的人士。这其中，52人为男性，9人为女性。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160209_sugar_daddies_app" target="bbc-mirror">手机应用公司：“25万”英国学生登记“求包养”</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>事故发生地点在德国南部巴特艾布灵镇附近，在巴伐利亚州首府慕尼黑东南方大约60公里的地方。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_beijing_hk_riot" target="bbc-mirror">旺角冲突：北京缄默  官媒报道称“暴乱”</a>
 </h2>
