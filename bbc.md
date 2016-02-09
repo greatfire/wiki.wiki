@@ -27,7 +27,7 @@
 </h2>
 <p>台湾台南地震后，中国首支民间救难队抵台，但海基会副董事长表示，救援恐“目的不合”。如果透过“自由行”来到台湾，访台目的就应该为单纯“观光”，</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_hongkong_riot_eyewitness" target="bbc-mirror">亲历者回忆旺角冲突：没想到如此严重</a>
 </h2>
@@ -39,19 +39,19 @@
 </h2>
 <p>香港特首梁振英将9号凌晨在香港旺角发生的严重冲突定性为“暴乱”，并形容抗议者为“暴徒”。他说，在任何一个城市、任何一个社会发生类似事件，社会都会定为暴乱。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160208_us_stock_market" target="bbc-mirror">国际市场动荡之际美国股市下跌</a>
 </h2>
 <p>欧洲股市动荡之际，美国华尔街股市周一（2月8日）收盘下跌。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_korea_us_thaad" target="bbc-mirror">美韩将正式商讨在韩部署先进导弹防御系统</a>
 </h2>
 <p>美国国防部五角大楼说，美军将尽快协助韩国部署先进的防空系统，以对抗朝鲜发射卫星所造成的威胁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_syria_un_report" target="bbc-mirror">联合国报告：叙利亚“灭绝”在押者</a>
 </h2>
