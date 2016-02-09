@@ -27,7 +27,7 @@
 </h2>
 <p>世界粮食计划署称，叙利亚重镇阿勒颇即将被政府军合围，三十万生命受到威胁。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_nkorea" target="bbc-mirror">美国：朝鲜可能很快将拥有钚弹</a>
 </h2>
