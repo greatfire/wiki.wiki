@@ -42,7 +42,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hs1m?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">抢险在继续 希望在消失</a>
 </h2>
@@ -233,7 +233,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hrrs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国“小持枪证”数量激增</a>
 </h2>
