@@ -17,6 +17,81 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hs1m?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">抢险在继续 希望在消失</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）台湾台南市2月6日发生6.4级地震后，截止到9日当地时间中午，死亡人数已累计上升至41人，其中在维冠大楼遇难的人数为39人，伤者人数超过500，目前仍有109人失联。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E5%9C%B0%E9%9C%87%E9%BB%84%E9%87%91%E6%95%91%E6%8F%B4%E6%97%B6%E9%97%B4%E5%B7%B2%E8%BF%87-100%E4%BD%99%E4%BA%BA%E5%8F%97%E5%9B%B0/a-19034424" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾地震：黄金救援时间已过 100余人受困</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾南部发生严重地震，救灾的黄金72小时在周二凌晨告终，目前仍有100余人失联。救援人员周一夜间动用重型机具开挖，开发新的救援空间，以深入倒塌的大楼内寻找生还者。 (08.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E5%9C%B0%E9%9C%87%E7%BB%B4%E5%86%A0%E6%98%AF%E9%97%AE%E9%A2%98%E5%A4%A7%E6%A5%BC/a-19032820" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾地震：“维冠”是问题大楼？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾地震发生两天后，死亡人数已上升到37人。周一（2月8日）仍有幸存者从受创最严重的维冠大楼废墟中获救。台媒称，100多名失联者中的大多数仍被压在"维冠"底部。台南当局宣布，将启动对维冠大楼建筑质量的调查。 (08.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E5%8A%A0%E7%B4%A7%E9%9C%87%E5%90%8E%E6%95%91%E6%8F%B4%E5%B7%A5%E4%BD%9C/a-19032253" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾加紧震后救援工作</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周六台湾南部发生里氏6.4级的地震后，在灾难中遇难的人数仍在增加。在台南市倒塌的维冠金龙住宅楼中发现的遇难者数量截至发稿已经升至27人。这是这次地震中台南市倒塌最严重的大楼。 (07.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%B0%E9%9C%87%E9%87%8D%E5%88%9B%E5%8F%B0%E6%B9%BE-%E6%8F%B4%E6%95%91%E7%B4%A7%E5%BC%A0%E8%BF%9B%E8%A1%8C/a-19031274" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">地震重创台湾 援救紧张进行</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾南部周六凌晨发生里氏6.4级地震，引发多地大楼倾斜或倒塌。据台湾中央社消息，截至目前，死亡者已增至15人，480多人受伤，超过140人失踪。强震造成的停水、停电导致全台40万用户生活受困。 (06.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+虽然灾难发生后72小时的黄金救生期已过，台湾政府仍在尽最大努力在灾区进行抢险。</p>
+<p>
+仅从屋龄为22年的维冠大楼，救援人员救出210多人。该楼有16层，是台南市高层建筑在此次地震中全盘倒塌的唯一高楼。抢险队认为，大楼内还掩埋着失联的受灾者。</p>
+<p>
+<b>生还希望的消失 </b></p>
+<p>
+台南市长赖清德已下令动用重型机械深入受灾地区。他于周二在受灾现场表示，灾难发生后即将进入第73个小时，"受灾家属越发担心，从而也对救援寄予更大希望，他们希望有新的救援行动"。</p>
+<p>
+一名妇女对赖清德说，"我们家还有三口人被埋在里面。"当赖清德市长就援救进展作简短汇报时，多次被人们的愤怒声和呼号打断。一名在场的男性说，"你总在让我们等待，而我们只能从媒体上得到救灾的最新进展，可消息相互矛盾。我们简直要崩溃了。"另一人能说，"我对救援队失去了希望和信心。如果里面的人活着出来，那是奇迹。我希望对他们来说一切快一点过去，不要磨难太久。"</p>
+<p>
+动用重型机械的指令已被多次推迟。期间，救灾人员在倒塌大楼的上半部分多次发现了生命的迹象。</p>
+<p>
+周二当天，台南救灾还在高速进行时，台湾东部又发生了4.9级地震，但没有生命损失 。</p>
+<p>
+<b>柯文哲：台北发生这种级别的地震将是大问题</b></p>
+<p>
+救灾的同时，台湾警方就维冠大楼倒塌一事开始立案调查。在倒塌的废墟中，人们发现了建筑材料里有沙拉油桶和泡沫塑料，怀疑"豆腐渣工程"导致人为惨剧。</p>
+<p>
+台南地震也引发了台北市政府的思索。该市市长柯文哲对记者表示，台北市的城市现代化建设必须要有更大的決心，短期內市府也预计会推出台北市有关的战略方案。"如果台北市发生6级以上地震，的确是一个大问题。"</p>
+<p>
+台湾岛位于两大地质板块交界的附近，是地震的多发地带。台湾中央气象局发布资料认为，该岛每年可能发生一次灾害性地震。最近数十年以来，台湾于1999年9月发生的7.6级地震造成的伤害最为严重，有2400余人遇难。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hrz0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国去年出口创新高</a>
 </h2>
 <p>
@@ -131,7 +206,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hrrs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国“小持枪证”数量激增</a>
 </h2>
@@ -699,32 +774,6 @@ rechts
 推动阿富汗和平进程的协调小组计划于2月23日再次举行新的会谈。</p>
 <p>
 巴基斯坦高级外交事务官员阿齐兹说："从我们这一方的角度来看，为阿富汗政府同塔利班组织之间的和平进程制定一份清晰、明确、可执行性的路线图十分重要。"巴基斯坦军方曾长期支持塔利班。去年7月，巴基斯坦方面首次组织了包括塔利班组织参与的和谈。但是塔利班组织领导人穆拉·奥马尔（Mullah Omar）因病去世的消息引发塔利班内部的权力争夺，最终导致和谈中断。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hr9c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">4成申请者欧盟避难无望</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国《法兰克福汇报》（FAZ）2月7日援引欧洲边境管理局（Frontex）官员提供的数据报道说，在今年刚刚过去的1月份，从土耳其抵达希腊从而进入欧盟境内的难民申请人中有39%的是叙利亚人。而这个比例在去年9月份还高达69%。来自叙利亚这样战乱国国家的难民申请者获得在欧盟避难的机会最大。</p>
-<p>
-所有申请人中，来自伊拉克的难民申请者的比例从去年的8%上升至目前的25%，来自阿富汗的申请者比例也从18%上升至24%。来自北非国家阿尔及利亚、突尼斯、摩洛哥的难民申请者也占不少，而这几个国家的难民基本会被认作是经济难民。德国政府两周前刚刚将这三个国家定为"安全国家"，意味着来自这些国家的避难申请基本会被拒绝、申请人被遣返。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19032240/18988187" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18988187_401,00.jpg" alt="Deutschland Flüchtlinge in Passau" title="德国奥地利边境等待进入德国的难民申请者（慑于2016年1月28日）"></a>
-<p>德国奥地利边境等待进入德国的难民申请者（慑于2016年1月28日）</p>
-</div> <p>
-欧洲边境管理局的官员认为，目前申请在欧盟避难的人中，有40%的人基本无望获得难民身份。</p>
-<p>
-另据联合国难民援助署提供的数字，今年开始截至2月6号，共有近7万人从土耳其走海路进入希腊境内。本月的前六天，有7521位难民申请人进入希腊，相比去年2月份一个月，从土耳其进入希腊的难民申请人数是2873。选择走陆路"巴尔干路线"进入欧盟申请避难的人数也有增无减。联合国难民援助署估计，目前有5000到7000难民申请人滞留在马其顿-希腊边境，等待进入希腊申请在欧盟的避难机会。而当地目前夜间温度可至零下。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
