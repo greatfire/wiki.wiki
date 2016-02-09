@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_taiwan_quake_builder_arrest" target="bbc-mirror">台南地震最惨重维冠大楼原建商收押禁见</a>
+</h2>
+<p>台南地震“维冠大楼”伤亡重大。台南地检署怀疑“偷工减料”，原建商三人收押禁见。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_hk_riots_arrest" target="bbc-mirror">香港旺角冲突后续：52男9女以不同罪名被捕</a>
+</h2>
+<p>香港警方周二（2月9日）表示，其已经逮捕了61名涉嫌昨晚与警方冲突的人士。这其中，52人为男性，9人为女性。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160209_sugar_daddies_app" target="bbc-mirror">手机应用公司：“25万”英国学生登记“求包养”</a>
 </h2>
 <p>根据英国的一个手机“求包养”的手机应用程序（sugar daddy app），将近有25万的英国大学生登记使用该软件。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_syria_un_report" target="bbc-mirror">联合国报告：叙利亚“灭绝”在押者</a>
 </h2>
 <p>联合国人道调查员表示，叙利亚政府向数千在押者采取灭绝政策。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_hk_police_stall_clash" target="bbc-mirror">香港旺角大年初二发生严重骚乱 警察鸣枪</a>
-</h2>
-<p>香港的媒体报道说，在九龙旺角与警方对峙的示威者，向警察投掷砖头，并且燃烧杂物，甚至企图焚烧出租车。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_hk_police_stall_clash" target="bbc-mirror">港媒：旺角示威者投掷砖头攻击警察</a>
-</h2>
-<p>香港的媒体报道说，在九龙旺角与警方对峙的示威者，向警察投掷砖头，并且燃烧杂物，甚至企图焚烧出租车。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
