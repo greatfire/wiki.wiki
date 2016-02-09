@@ -75,7 +75,7 @@
 </h2>
 <p>兹卡病毒主要是通过蚊虫叮咬传播的，美国政府希望把紧急拨款用来灭蚊，并且用于疫苗研发等工作。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_philippines_rosario_resign" target="bbc-mirror">菲律宾外交部长罗萨里奥因健康原因辞职</a>
 </h2>
