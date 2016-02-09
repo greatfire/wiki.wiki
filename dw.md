@@ -155,7 +155,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hro2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">旺角通宵骚乱   警方拘捕逾50人</a>
 </h2>
@@ -201,7 +201,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hrmb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港爆发占中以来最激烈骚乱：警察开枪 示威者放火</a>
 </h2>
