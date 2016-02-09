@@ -63,7 +63,7 @@
 </h2>
 <p>刚刚在剑桥学联春晚上表演，并在剑桥大学举办讲座的中国艺人黄雅莉接受BBC中文网专访，畅谈心路历程。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_breaking_hk_police_clash" target="bbc-mirror">取缔摊贩爆冲突港警对空鸣枪</a>
 </h2>
