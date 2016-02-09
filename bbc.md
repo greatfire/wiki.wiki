@@ -99,7 +99,7 @@
 </h2>
 <p>台湾台南地震后，中国首支民间救难队抵台，但海基会副董事长表示，救援恐“目的不合”。如果透过“自由行”来到台湾，访台目的就应该为单纯“观光”，</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_hongkong_riot_eyewitness" target="bbc-mirror">亲历旺角冲突：“为何我熟悉的香港会成这样”</a>
 </h2>
