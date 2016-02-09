@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_north_korea_satellite" target="bbc-mirror">韩国国防部称朝鲜所发射卫星已进入轨道</a>
+</h2>
+<p>在朝鲜发射卫星之后，联合国安理会召开紧急会议，强烈谴责了朝鲜的行动，并且表示将对朝鲜采取新的制裁措施。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160209_fooc_russian_sweden" target="bbc-mirror">记者来鸿：俄国兴风作浪 瑞典亲近北约</a>
 </h2>
 <p>克里姆林宫在波罗的海频频出招，下步棋难以预测。面对强邻，自己的军队又令人“脸红”，瑞典反思中立，步步亲近北约。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>一位香港市民说，以往示威者看见胡椒喷雾人们会散开，或再极端，出盾或出警棍，人们受不了就会离开。今次最特别的地方是，他们真的还手。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_hk_riot_rex" target="bbc-mirror">梁振英：香港旺角冲突事件为“暴乱”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_nkorea_missile" target="bbc-mirror">观察：朝鲜试射飞弹前后的“明”与“暗”</a>
 </h2>
 <p>朝鲜在8日发射“光明星4号”人工卫星，周边国家视为导弹试射，韩日美三国皆发出谴责扬言制裁，韩美并正式宣布针对部属战区高空防御导弹系统(THAAD，简称萨德)展开讨论；另一方面，中俄则对高强度制裁持反对态度。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_migrant_crisis_boats_sink" target="bbc-mirror">移民危机：两船倾覆 “24人土耳其附近遇难”</a>
-</h2>
-<p>国际移民组织说，截至2月5日，至少374人在今年试图前往欧洲的路上丧生。他们中的多数人都试图前往希腊。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
