@@ -57,19 +57,19 @@
 </h2>
 <p>刚刚在剑桥学联春晚上表演，并在剑桥大学举办讲座的中国艺人黄雅莉接受BBC中文网专访，畅谈心路历程。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_breaking_hk_police_clash" target="bbc-mirror">取缔摊贩爆冲突港警对空鸣枪</a>
 </h2>
 <p>香港警察在旺角取缔无照摊贩时，传出与市民发生激烈冲突的消息，媒体报道称警员一度对空鸣枪示警。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_breaking_hk_police_clash" target="bbc-mirror">最新消息：取缔摊贩爆冲突港警对空鸣枪</a>
 </h2>
 <p>香港警察在旺角取缔无照摊贩时，传出与市民发生激烈冲突的消息，媒体报道称警员一度对空鸣枪示警。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_taiwanquake_netizen_japan" target="bbc-mirror">台湾地震再掀两岸网民“亲日仇中”论战</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>台湾南部的地震发生之后第4天，虽然仍传出有人获救的消息，但是还有一百多人可能还被埋在瓦砾之下。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_usa_fund_zika" target="bbc-mirror">美国政府要求国会拨款18亿应对兹卡病毒</a>
 </h2>
