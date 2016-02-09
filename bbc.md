@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_beijing_hk_riot" target="bbc-mirror">北京对旺角冲突保缄默  官媒报道称“暴乱”</a>
+</h2>
+<p>在周二（9日）凌晨香港旺角发生严重警民冲突之后，包括中央政府驻港机构中联办在内的北京官员至今尚未对有关事件发表任何评论。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160209_coc_monkey-year_fireworks" target="bbc-mirror">大家谈中国：一个“燃放点”有着“一揽子诉说”</a>
 </h2>
 <p>春节长假期间燃放烟花爆竹集中，引发的火灾占总数的10%，诸多家庭的欢乐年关也就成了悲哀年关。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_usa_fund_zika" target="bbc-mirror">美国政府要求国会拨款18亿应对兹卡病毒</a>
 </h2>
 <p>兹卡病毒主要是通过蚊虫叮咬传播的，美国政府希望把紧急拨款用来灭蚊，并且用于疫苗研发等工作。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_philippines_rosario_resign" target="bbc-mirror">菲律宾外交部长罗萨里奥因健康原因辞职</a>
-</h2>
-<p>罗萨里奥现年76岁，菲律宾资深外交官，曾担任菲律宾驻美国大使，以在南中国海问题上对中国立场强硬而著称。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
