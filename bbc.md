@@ -105,19 +105,19 @@
 </h2>
 <p>一位香港市民说，以往示威者看见胡椒喷雾人们会散开，或再极端，出盾或出警棍，人们受不了就会离开。今次最特别的地方是，他们真的还手。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_hongkong_riot_eyewitness" target="bbc-mirror">亲历者回忆旺角冲突：没想到如此严重</a>
 </h2>
 <p>一位香港市民说，以往示威者看见胡椒喷雾人们会散开，或再极端，出盾或出警棍，人们受不了就会离开。今次最特别的地方是，他们真的还手。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_hongkong_riot_eyewitness" target="bbc-mirror">亲历者回忆旺角冲突：“为何我熟悉的香港会成这样”</a>
 </h2>
 <p>一位香港市民说，以往示威者看见胡椒喷雾人们会散开，或再极端，出盾或出警棍，人们受不了就会离开。今次最特别的地方是，他们真的还手。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_hk_riot_rex" target="bbc-mirror">梁振英：香港旺角冲突事件为“暴乱”</a>
 </h2>
