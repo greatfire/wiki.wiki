@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_beijing_hk_riot" target="bbc-mirror">旺角冲突：北京缄默  官媒报道称“暴乱”</a>
+</h2>
+<p>在周二（9日）凌晨香港旺角发生严重警民冲突之后，包括中央政府驻港机构中联办在内的北京官员至今尚未对有关事件发表任何评论。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_beijing_hk_riot" target="bbc-mirror">北京对旺角冲突保缄默  官媒报道称“暴乱”</a>
 </h2>
 <p>在周二（9日）凌晨香港旺角发生严重警民冲突之后，包括中央政府驻港机构中联办在内的北京官员至今尚未对有关事件发表任何评论。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>克里姆林宫在波罗的海频频出招，下步棋难以预测。面对强邻，自己的军队又令人“脸红”，瑞典反思中立，步步亲近北约。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_taiwan_earthquake_china_rescue_team" target="bbc-mirror">台湾海基会：大陆“公羊会”赴台救灾“目的不合”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_taiwan_quake_fourthday" target="bbc-mirror">台湾地震：“40人”死亡、百余人失联</a>
 </h2>
 <p>台湾南部的地震发生之后第4天，虽然仍传出有人获救的消息，但是还有一百多人可能还被埋在瓦砾之下。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_usa_fund_zika" target="bbc-mirror">美国政府要求国会拨款18亿应对兹卡病毒</a>
-</h2>
-<p>兹卡病毒主要是通过蚊虫叮咬传播的，美国政府希望把紧急拨款用来灭蚊，并且用于疫苗研发等工作。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
