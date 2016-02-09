@@ -45,7 +45,7 @@
 </h2>
 <p>英国多份报章的网络版在周二（9日）纷纷报道了初二凌晨发生在香港旺角街头的严重冲突。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_google_wage" target="bbc-mirror">谁是美国收入最高的打工仔？谷歌CEO</a>
 </h2>
