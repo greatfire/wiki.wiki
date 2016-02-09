@@ -65,7 +65,7 @@
 
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HsD3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：旺角枪声不是“最后一枪”</a>
 </h2>
@@ -371,7 +371,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hro2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">旺角通宵骚乱   警方拘捕逾50人</a>
 </h2>
@@ -417,7 +417,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hrmb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港爆发占中以来最激烈骚乱：警察开枪 示威者放火</a>
 </h2>
