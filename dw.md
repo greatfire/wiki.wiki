@@ -17,6 +17,30 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hro2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">旺角通宵骚乱   警方拘捕逾50人</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）香港《文汇报》报道，香港警务署长卢伟聪周二在记者会上表示，警方谴责破坏法纪行为，不排除这是有组织和有预谋的事件。他强调警方已十分克制。有近90名警员和多名記者在骚乱中受伤。到目前为止，警方共拘54人，他们涉嫌非法集结、殴打警员和阻差办公等。</p>
+<p>
+他还补充表示，警方正在搜集证据，将会有进一步拘捕行动。</p>
+<p>
+根据《香港电台》本周二报道，当天早些时候，梁振英探望受伤警员时曾向媒体表示，有超过80名警务人员和4名新闻记者受伤。他今早开记者会时将旺角事件定性为暴乱，称香港警方的处理手法，是在世界各大城市中最克制手法，认为香港警方十分容忍。</p>
+<p>
+香港《苹果日报》报道，梁振英严厉谴责暴徒行为，强调决不姑息目无法纪的行为。</p>
+<p>
+《苹果日报》报道，事态至今晨已大致平息，仍有持盾牌的警察在旺角地区巡逻戒备。一夜混战后，街头满目疮痍，路牌倒塌，汽车挡风玻璃被砸，地上还有一堆堆焚烧过的垃圾。</p>
+<p>
+有媒体在记者会上向梁振英提问，有评论指出，该事件的发生源于市民对政府以及他本人的不信任，梁振英表示，不应为任何暴乱行为作任何姑息评论，称大家都看到旺角情况。当被问到，事件源于小贩问题，食环署是否有需要如此打压新年小贩时，梁振英称，任何一个城市，政府及社会都会将之定性为暴乱，而新闻在凌晨报道时已用相关字眼。</p>
+<p>
+今晚香港将举行烟花汇演的计划没有被取消。香港警务署长卢伟聪称，活动期间将加强警力。 </p>
+<p>
+<em>使用我们的</em><em>App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息</em><em>！</em></p>
+
+</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hro2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">梁振英回应旺角事件</a>
 </h2>
 <p>
@@ -709,103 +733,6 @@ rechts
 </p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hqxn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">广东新年“第一虎”被指为东莞色情“保护伞”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据隶属于上海东方报业有限公司的"澎湃新闻"网站报道：春节前被打下的又一只"大老虎"--原广东省副省长刘志庚与东莞色情业有关联。他的家属也曾利用其权力大范围敛财。</p>
-<p>
-"澎湃新闻"在2月5日发表的一篇专题报道中指出，东莞"扫黄风暴"整整两年后，这位深耕东莞七年的前市委书记，终未能逃脱"裁决"，成为十八大以来继万庆良、朱明国后广东第三位落马的省部级官员。针对其人及其家属经商敛财的举报，彼时甚嚣尘上，几乎满城皆知。刘志庚落马消息公开后，国内多家媒体报道称其为东莞色情产业的"保护伞"。</p>
-<p>
-本周四（2月4日）刘志庚即被中央纪委带走调查。中央纪委监察部网站当日于北京时间晚间22点发布消息称，广东省副省长刘志庚涉嫌严重违纪，目前正接受组织调查。而就在一天前，他还在率队赴湛江、韶关等地检查督导春运工作。</p>
-<p>
-<b>刘志庚其人</b></p>
-<p>
-刘志庚1956年6月生，广东兴宁人。1985年2月加入中国共产党，曾就读于吉林大学政治经济学专业，拥有博士研究生学历。他曾经是兴宁县陂宁公社小学的一名教师，后被调入深圳市计划局综合计划处。从科员开始，他在不到10年的时间里升至深圳市计划局副局长。随后，他曾担任东莞市委书记、市人大常委会主任、党组书记，东莞军分区党委第一书记。并从2011年11月开始出任广东省副省长。</p>
-<p>
-"澎湃新闻"在报道中指出，刘志庚主政东莞期间，东莞"性都"之名愈演愈烈。刘志庚曾坦言，"很多妻子在丈夫去东莞出差时都会担心，这让我们感到丢脸！"但他还是解释称，这是外界对东莞的误解，"我们接触了很多高层、中层和基层的朋友，他们在来东莞之前就说东莞比较黄，但来了以后，就都不这么说了。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19031507/16627774" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,16627774_401,00.jpg" alt="China Dongguan Plastik Fabrik Industrie " title="东莞除了性产业以外，制造业也很发达"></a>
-<p>东莞除了性产业以外，制造业也很发达</p>
-</div> <p>
-报道称，这也让刘志庚从此背上"性都正名者"之名。2009年至2010年间，刘志庚也曾部署开展大规模扫黄，上千名色情从业人员被抓。当时，刘志庚表示要"拿出最硬的措施，执行最严的标准……扫黄工作要高调抓，决不能给外界以'黄色地带'的印象。"没过多久，刘志庚却开始批评"运动式"扫黄，指出"扫黄不能矫枉过正，各镇要把握好度。"事实证明，东莞色情业很快死灰复燃。直到2014年2月央视曝光后，"扫黄风暴"引起举国关注。</p>
-<p>
-<b>东莞色情产业的</b><b>"</b><b>保护伞</b><b>"</b></p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%AE%B0%E8%80%85%E8%B5%B0%E8%AE%BF%E6%80%A7%E9%83%BD%E4%B8%9C%E8%8E%9E/a-17576291" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国记者走访“性都”东莞</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国警方大动作扫荡东莞性服务业，引发人们对于这个东南小城的极大兴趣。德国《日报》记者特地前往当地采访，试图了解如今的东莞境况如何。此外中国经济是否出现萧条趋势也是德媒关心的话题。 (17.04.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%BC%82%E7%99%BD%E5%90%8E%E7%9A%84%E6%80%A7%E9%83%BD%E4%B8%9C%E8%8E%9E/a-17521167" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">漂白后的“性都”东莞</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>扫黄过后的中国“性都”东莞如今境况如何？德广联记者就此采访了当地的居民们。 (29.03.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%9C%E8%8E%9E%E6%89%AB%E9%BB%84%E5%8D%87%E7%BA%A7%E5%AE%98%E5%AA%92%E5%89%91%E6%8C%87%E6%80%9D%E6%83%B3%E9%BB%84%E6%B5%81/a-17438322" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">东莞扫黄升级，官媒剑指“思想黄流”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>东莞扫黄行动推广至全国范围。与中国公安部门并不少见的扫黄严打行动相比，这次东莞事件中的舆论升级更令人关注。
-(17.02.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BD%91%E6%B0%91%E6%8A%97%E8%AE%AE%E5%AE%98%E6%96%B9%E6%89%AB%E9%BB%84%E5%96%8A%E4%B8%9C%E8%8E%9E%E6%8C%BA%E4%BD%8F/a-17422163" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">网民抗议官方扫黄喊“东莞挺住！”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>央视报道东莞色情业，遭到网民前所未有的集体“吐槽”。色情业在中国存在争议，但运动式的“扫黄”被斥为虚伪，网民尤其反感对弱势群体尊严的践踏。
-(10.02.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>财新网援引知情人士消息称，此次"扫黄"运动，与有关部门从外围着手调查刘志庚在东莞的违纪违法行为有关。2013年底，中央第八巡视组进驻广东后，收到诸多关于刘志庚在东莞任上涉嫌违纪违法的举报材料，刘志庚被指是东莞色情产业的"保护伞"。</p>
-<p>
-"澎湃新闻"报道显示，在东莞市民眼里，刘志庚推动的"禁摩"（治理飞车抢夺）、"禁猪"（改善城市环境）、"禁人"（提高房租限制人口）政策，因触及各方利益，毁誉参半。财新网援引知情人士消息称，"扫黄"运动则与有关部门从外围着手调查刘志庚在东莞的违纪违法行为有关。2013年底，中央第八巡视组进驻广东后，收到诸多关于刘志庚在东莞任上涉嫌违纪违法的举报材料，刘志庚被指是东莞色情产业的"保护伞"。</p>
-<p>
-另外，刘志庚的家属也曾多次被人举报。"澎湃新闻"指出，东莞酒店娱乐业最需打点的，数刘志庚的妻子郑某。其大量承包消防器材及安保工程，已是公开的秘密。接近刘志庚的知情人士称，很多经营场所碰到消防检查"被不合格"，找其他消防公司整修都没用，这时会有人指点，找郑某的公司接手工程，就能通过检查。据报道，刘志庚同父异母的哥哥刘某以及刘志庚的妹妹也涉嫌利用刘志庚在政界任要职，收取贿赂，开设涉黄、涉毒的娱乐场所，并涉足房地产开发业。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19031507/17440402" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17440402_401,00.jpg" alt="China Prostitution " title="刘志庚也曾部署开展大规模扫黄，上千名色情从业人员被抓"></a>
-<p>刘志庚也曾部署开展大规模扫黄，上千名色情从业人员被抓</p>
-</div> <p>
-<b>打虎的目的</b></p>
-<p>
-东方报业旗下新闻网站"东网"报道称，今年广东省首名倒台高官刘志庚涉严重违纪受查后，东莞市民今日在观音山国家森林公园大门上挂起横额，写下"坚决拥护中央为民除害　东莞人民欢心鼓舞"，并就地放炮仗赠庆，更有人雇鼓手打鼓庆祝。</p>
-<p>
-香港资深记者、政论家林和立向美联社表示，刘志庚的落马表明习近平反腐倡廉运动的打击目标已经扩大到那些没有向他的大权亲表效忠的人。林和立认为，在之前的中国领导人还能容忍一定程度党派之争的背景下，看上去如今习近平要除掉所有那些"站错队"的人。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
