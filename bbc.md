@@ -33,7 +33,7 @@
 </h2>
 <p>事故发生地点在德国南部巴特艾布灵镇附近，在巴伐利亚州首府慕尼黑东南方大约60公里的地方。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_beijing_hk_riot" target="bbc-mirror">旺角冲突：北京缄默  官媒报道称“暴乱”</a>
 </h2>
