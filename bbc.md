@@ -33,7 +33,7 @@
 </h2>
 <p>美国中情局表示，朝鲜或已重启可生产钚的核反应堆，很快就能拥有足够制造核弹的钚。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_german_train_updated" target="bbc-mirror">德国列车恶性迎头对撞事故九死百伤</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>台南地震“维冠大楼”伤亡重大。台南地检署怀疑“偷工减料”，原建商三人收押禁见。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_hk_riots_arrest" target="bbc-mirror">香港旺角冲突后续：52男9女以不同罪名被捕</a>
 </h2>
