@@ -123,7 +123,7 @@
 </h2>
 <p>香港特首梁振英将9号凌晨在香港旺角发生的严重冲突定性为“暴乱”，并形容抗议者为“暴徒”。他说，在任何一个城市、任何一个社会发生类似事件，社会都会定为暴乱。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160208_us_stock_market" target="bbc-mirror">国际市场动荡之际美国股市下跌</a>
 </h2>
