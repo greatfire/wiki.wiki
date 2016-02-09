@@ -39,13 +39,13 @@
 </h2>
 <p>香港的媒体报道说，在九龙旺角与警方对峙的示威者，向警察投掷砖头，并且燃烧杂物，甚至企图焚烧出租车。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_hk_police_stall_clash" target="bbc-mirror">港府过年取缔摊贩爆发冲突传警对空鸣枪</a>
 </h2>
 <p>香港警察在旺角取缔无照摊贩时，传出与市民发生激烈冲突的消息，媒体报道称警员一度对空鸣枪示警。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160208_breaking_hk_police_clash" target="bbc-mirror">取缔摊贩爆冲突港警对空鸣枪</a>
 </h2>
