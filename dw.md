@@ -65,7 +65,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HsFA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：选举跟着感觉走</a>
 </h2>

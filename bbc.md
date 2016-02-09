@@ -63,13 +63,13 @@
 </h2>
 <p>春节长假期间燃放烟花爆竹集中，引发的火灾占总数的10%，诸多家庭的欢乐年关也就成了悲哀年关。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_north_korea_satellite" target="bbc-mirror">韩国国防部称朝鲜所发射卫星已进入轨道</a>
 </h2>
 <p>在朝鲜发射卫星之后，联合国安理会召开紧急会议，强烈谴责了朝鲜的行动，并且表示将对朝鲜采取新的制裁措施。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160209_fooc_russian_sweden" target="bbc-mirror">记者来鸿：俄国兴风作浪 瑞典亲近北约</a>
 </h2>
