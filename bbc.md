@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160209_coc_monkey-year_fireworks" target="bbc-mirror">大家谈中国：一个“燃放点”有着“一揽子诉说”</a>
+</h2>
+<p>春节长假期间燃放烟花爆竹集中，引发的火灾占总数的10%，诸多家庭的欢乐年关也就成了悲哀年关。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_north_korea_satellite" target="bbc-mirror">韩国国防部称朝鲜所发射卫星已进入轨道</a>
 </h2>
 <p>在朝鲜发射卫星之后，联合国安理会召开紧急会议，强烈谴责了朝鲜的行动，并且表示将对朝鲜采取新的制裁措施。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_philippines_rosario_resign" target="bbc-mirror">菲律宾外交部长罗萨里奥因健康原因辞职</a>
 </h2>
 <p>罗萨里奥现年76岁，菲律宾资深外交官，曾担任菲律宾驻美国大使，以在南中国海问题上对中国立场强硬而著称。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_nkorea_missile" target="bbc-mirror">观察：朝鲜试射飞弹前后的“明”与“暗”</a>
-</h2>
-<p>朝鲜在8日发射“光明星4号”人工卫星，周边国家视为导弹试射，韩日美三国皆发出谴责扬言制裁，韩美并正式宣布针对部属战区高空防御导弹系统(THAAD，简称萨德)展开讨论；另一方面，中俄则对高强度制裁持反对态度。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
