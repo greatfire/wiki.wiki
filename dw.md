@@ -17,6 +17,30 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hrrs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国“小持枪证”数量激增</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）自去年11月底到今年1月底，德国小持枪证的数量新增21000多张。据绿党议员询问内政部后获得的数据，在德国全境，1月底登记的"小持枪证"总共达到30万1000张。按照德国现行的《持枪法》，年满18岁的公民可以购买具有警告性的防身武器以及可射出刺激性气体的武器，但必须要申请所谓的"小持枪证"。</p>
+<p>
+警察出身的绿党政治家伊瑞娜·米哈利克（Irene Mihalic)对这样的趋势提出批评。她向德新社表示，"想象一下，如果在狂欢节这样的大型活动中有人在特定情况下轻率地拿出武器，那么也许就更有可能引发混乱和暴力。"
+<a href="http://dw.com/zh/%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E8%BF%91800%E6%8A%A5%E6%A1%88-8%E4%BA%BA%E8%A2%AB%E6%8B%98/a-18988116">跨年夜科隆火车站的性侵事件</a>发生后，德国多个联邦州都出现"小持枪证 "申请数量增加的情况。目前，在德国申请"小持枪证"并没有什么限制。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19034984/19034705" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19034705_404,00.jpg" alt="Deutschland Irene Mihalic" title="绿党政治家伊瑞娜·米哈利克（Irene Mihalic)"></a>
+<p>绿党政治家伊瑞娜·米哈利克（Irene Mihalic)</p>
+</div> <p>
+伊瑞娜·米哈利克表示，小持枪证数量激增反映出民众中的不安情绪在加剧。但是，这位在绿党议会党团中负责内政安全的政治家也指出，"如果越来越多的人持有武器，只会起到让局势升级，而不是让局势平息的作用。"她呼吁堵住持枪法中的漏洞，其中包括购置及拥有威慑性防身武器、胡椒喷雾和类似器械必须获得许可。"我们绝不需要更多武器"，她说，政界更多应该把重点放在加强警力并且提高警察配备上。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hro2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">旺角通宵骚乱   警方拘捕逾50人</a>
 </h2>
 <p>
@@ -704,32 +728,6 @@ rechts
 美国国家安全顾问赖斯当天表示，朝鲜的发射行动是又一起破坏稳定和挑衅的行为，公然违反了多项联合国安理会决议。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HnJN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">研究：中国投资者继续青睐德国企业</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）安永会计师事务所（Ernst & Young）周一在斯图加特发布消息，中国投资者去年购置了36家德国企业，数量与前年持平。中国人对德国的投资热情超过任何其他欧洲国家。</p>
-<p>
-例如，汉堡的私人银行 Hauck & Aufhäuser被中国复兴集团以近2亿欧元购置；慕尼黑老牌机械工程企业克劳斯-玛菲（KraussMaffei）在2016年1月中旬被中国化工集团以9.25亿欧元收购。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19017469/16245583" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,16245583_401,00.jpg" alt="Symbolbild Deutschland Maschinenbau "></a>
-
-</div> <p>
-安永的专家孙怡（音）表示，中国对德国"潜在冠军"的兴趣未来也将继续高涨，"德国的工业技术企业在中国声望很高"。她表示，虽然德国中型企业并没有多少招揽外国股东的意愿，但与来自远东的合作伙伴所积累的积极经验口口相传。"因此，我们未来肯定还会看到更多该领域的交易。" </p>
-<p>
-如今，中国已上升为在德的第五大外国投资方。排在第一位的是美国（购置了159家德企），第二位的是英国（77家）。据安永的调查，2015年总共有652家德国企业的股权部分或者全部被外方收购。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
