@@ -75,7 +75,7 @@
 </h2>
 <p>一份美国监管文件显示，谷歌的首席执行官桑达尔·皮查伊（Sundar Pichai）本周被授予了价值为1.99亿美元的等值股份。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/02/160209_hkreview_hk_monkey-year_blessing" target="bbc-mirror">香港观察：猴年政经躁动，港人有何狂想？</a>
 </h2>
