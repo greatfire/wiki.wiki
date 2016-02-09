@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_german_train_updated" target="bbc-mirror">德国列车恶性迎头对撞事故九死百伤</a>
+</h2>
+<p>事故发生在德国南部巴伐利亚州首府慕尼黑东南方大约60公里地方。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_taiwan_quake_builder_arrest" target="bbc-mirror">台南地震最惨重维冠大楼原建商收押禁见</a>
 </h2>
 <p>台南地震“维冠大楼”伤亡重大。台南地检署怀疑“偷工减料”，原建商三人收押禁见。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_korea_us_thaad" target="bbc-mirror">美韩将正式商讨在韩部署先进导弹防御系统</a>
 </h2>
 <p>美国国防部五角大楼说，美军将尽快协助韩国部署先进的防空系统，以对抗朝鲜发射卫星所造成的威胁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160208_syria_un_report" target="bbc-mirror">联合国报告：叙利亚“灭绝”在押者</a>
-</h2>
-<p>联合国人道调查员表示，叙利亚政府向数千在押者采取灭绝政策。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
