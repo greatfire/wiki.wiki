@@ -66,7 +66,7 @@
 </h2>
 <p>@王小东:是别人吃一刀//@裸炮:慷慨歌北大，从容做美囚。引刀成一快，不负民主头[笑cry]<br><br>RE: 满街挤余生，无处觅兆铭[挖鼻]读著名作家要刺杀政治领导人有感<br><img src="http://ww4.sinaimg.cn/large/53a7ac51jw1f0t1ybjom5j20la08gjsl.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3940851685652271" target="freeweibo-mirror">//@御风依旧:当要求辟谣的时候，结果往往是发布消息的人被抓…</a>
 </h2>
