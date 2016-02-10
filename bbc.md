@@ -21,7 +21,7 @@
 </h2>
 <p>初级医生是因为对薪酬以及周末上班计划感到不满而举行罢工的，星期三的最新罢工导致近3000个手术被取消。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160210_coc_rent_girefriend" target="bbc-mirror">大家谈中国：“租女友回家过年”是个“苦果”</a>
 </h2>
@@ -38,6 +38,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_japan_stock" target="bbc-mirror">东京股市连跌 日经失守15个月大关</a>
 </h2>
 <p>东京股市周三（2月10日）延续前一日跌势，日经平均指数跌破15个月前的16000大关，较周二跌372点，跌幅为2.31%。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_skorea_nkorea_industrial_park" target="bbc-mirror">韩国停止与朝鲜共同经营的开城工业园区</a>
+</h2>
+<p>在朝鲜周末发射远程火箭后，韩国方面周三（2月10日）停止了与朝鲜共同经营的一个工业园区项目。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_german_train_updated" target="bbc-mirror">德国列车恶性迎头对撞事故至少十人死亡</a>
 </h2>
 <p>事故发生在德国南部巴伐利亚州首府慕尼黑东南方大约60公里地方。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_taiwan_quake_builder_arrest" target="bbc-mirror">台南地震最惨重维冠大楼原建商收押禁见</a>
-</h2>
-<p>台南地震“维冠大楼”伤亡重大。台南地检署怀疑“偷工减料”，原建商三人收押禁见。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
