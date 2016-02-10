@@ -63,7 +63,7 @@
 </h2>
 <p>初级医生是因为对薪酬以及周末上班计划感到不满而举行罢工的，星期三的最新罢工导致近3000个手术被取消。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160210_coc_rent_girefriend" target="bbc-mirror">大家谈中国：“租女友回家过年”是个“苦果”</a>
 </h2>
