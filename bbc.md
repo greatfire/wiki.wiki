@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_zika_china" target="bbc-mirror">中国确认首名兹卡病毒感染者 曾途经香港</a>
+</h2>
+<p>中国官方于周二确认首例输入性兹卡（Zika）病毒感染病例。该患者发病前曾有委内瑞拉旅行史，后途经香港和广东深圳入境中国。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_america_election_new_hampshire_primary" target="bbc-mirror">桑德斯特朗普赢得美初选第二站</a>
 </h2>
 <p>和初选首站艾奥瓦州的投票结果相比，新罕布什尔州的两党党团投票结果出现了反转。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160209_fooc_russian_sweden" target="bbc-mirror">记者来鸿：俄国兴风作浪 瑞典亲近北约</a>
 </h2>
 <p>克里姆林宫在波罗的海频频出招，下步棋难以预测。面对强邻，自己的军队又令人“脸红”，瑞典反思中立，步步亲近北约。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_taiwan_earthquake_china_rescue_team" target="bbc-mirror">台湾海基会：大陆“公羊会”赴台救灾“目的不合”</a>
-</h2>
-<p>台湾台南地震后，中国首支民间救难队抵台，但海基会副董事长表示，救援恐“目的不合”。如果透过“自由行”来到台湾，访台目的就应该为单纯“观光”，</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
