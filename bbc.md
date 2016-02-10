@@ -17,17 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160210_uk_doctors_strike" target="bbc-mirror">英格兰初级医生举行第二次24小时大罢工</a>
+</h2>
+<p>初级医生是因为对薪酬以及周末上班计划感到不满而举行罢工的，星期三的最新罢工导致近3000个手术被取消。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160210_coc_rent_girefriend" target="bbc-mirror">大家谈中国：“租女友回家过年”是个“苦果”</a>
 </h2>
 <p>“租女友回家过年”是社会畸形化的产物，原罪不在外出的男子汉，而在家庭期望值过高。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_japan_stock" target="bbc-mirror">东京股市连跌 日经失守15个月大关</a>
 </h2>
 <p>东京股市周三（2月10日）延续前一日跌势，日经平均指数跌破15个月前的16000大关，较周二跌372点，跌幅为2.31%。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_skorea_nkorea_industrial_park" target="bbc-mirror">韩国停止与朝鲜共同经营的工业园区</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160209_sugar_daddies_app" target="bbc-mirror">手机应用公司：“25万”英国学生登记“求包养”</a>
 </h2>
 <p>根据英国的一个手机“求包养”的手机应用程序（sugar daddy app），将近有25万的英国大学生登记使用该软件。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160209_press_review" target="bbc-mirror">英媒：香港春节发生的“鱼蛋革命”</a>
-</h2>
-<p>英国多份报章的网络版在周二（9日）纷纷报道了初二凌晨发生在香港旺角街头的严重冲突。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
