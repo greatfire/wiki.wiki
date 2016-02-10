@@ -68,7 +68,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HsL9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴伐利亚火车对撞事故 至少10人死亡</a>
 </h2>
@@ -207,7 +207,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HsDM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：被金正恩挟持的中国</a>
 </h2>
