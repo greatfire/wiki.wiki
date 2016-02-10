@@ -81,13 +81,13 @@
 </h2>
 <p>东京股市周三（2月10日）延续前一日跌势，日经平均指数跌破15个月前的16000大关，较周二跌372点，跌幅为2.31%。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_japan_stock" target="bbc-mirror">东京股市连跌 日经失守15个月大关</a>
 </h2>
 <p>东京股市周三（2月10日）延续前一日跌势，日经平均指数跌破15个月前的16000大关，较周二跌372点，跌幅为2.31%。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_skorea_nkorea_industrial_park" target="bbc-mirror">韩国停止与朝鲜共同经营的开城工业园区</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>河内、北京富豪喜爱犀牛角。肯尼亚保护区请特种兵、培训特权民兵保护面临灭顶之灾的犀牛。不过，格杀勿论合情合理合法吗？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_hk_riot_joseph_cheng" target="bbc-mirror">香港温和民主派：旺角冲突不是“鱼蛋革命”</a>
 </h2>
