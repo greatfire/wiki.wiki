@@ -139,7 +139,7 @@ Rüdiger Frank是维也纳大学东亚学教授，也是韩国朝鲜大学和首
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HsYN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴伐利亚火车对撞疑似“人为错误”</a>
 </h2>
@@ -412,7 +412,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HsYN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴伐利亚火车对撞显然因“人为错误”</a>
 </h2>
