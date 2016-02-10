@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160210_yellen_us_rates" target="bbc-mirror">耶伦警告美国金融情况关注中国经济走势</a>
+</h2>
+<p>美国联储局局长耶伦给美联储短期内继续升息的预期泼冷水，并表示中国的不明朗因素令经济前景更难把握。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_taiwan_earthquake_15days" target="bbc-mirror">台湾台南地震15日公家机关降半旗</a>
 </h2>
 <p>台湾台南芮氏规模6.4强烈地震，造成“维冠金龙大楼”倒塌，至当地时间10日19时止，已有47死91仍失踪。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>初级医生是因为对薪酬以及周末上班计划感到不满而举行罢工的，星期三的最新罢工导致近3000个手术被取消。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160210_coc_rent_girefriend" target="bbc-mirror">大家谈中国：“租女友回家过年”是个“苦果”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_zika_china" target="bbc-mirror">中国确认首名兹卡病毒感染者 曾途经香港</a>
 </h2>
 <p>中国官方于周二确认首例输入性兹卡（Zika）病毒感染病例。该患者发病前曾有委内瑞拉旅行史，后途经香港和广东深圳入境中国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_america_election_new_hampshire_primary" target="bbc-mirror">桑德斯特朗普赢得美初选第二站</a>
-</h2>
-<p>和初选首站艾奥瓦州的投票结果相比，新罕布什尔州的两党党团投票结果出现了反转。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
