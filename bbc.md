@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_syria_turkey_us_russia" target="bbc-mirror">土耳其就叙利亚局势强烈批评美俄联合国</a>
+</h2>
+<p>土耳其领导层批评美、俄、联合国对叙利亚北部危机的作用或态度。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160210_yellen_us_rates" target="bbc-mirror">耶伦警告美国金融情况关注中国经济走势</a>
 </h2>
 <p>美国联储局局长耶伦给美联储短期内继续升息的预期泼冷水，并表示中国的不明朗因素令经济前景更难把握。</p>
@@ -111,13 +117,13 @@
 </h2>
 <p>香港泛民主派组织“民主动力”副召集人郑宇硕表示，旺角冲突不是一场革命，而是因为香港社会累积了很多的不满和矛盾。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_hk_riot_joseph_cheng" target="bbc-mirror">香港民主派学者：旺角冲突不是“鱼蛋革命”</a>
 </h2>
 <p>香港泛民主派组织“民主动力”副召集人郑宇硕表示，旺角冲突不是一场革命，而是因为香港社会累积了很多的不满和矛盾。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_hongkong_unrest_investigation_police_shots" target="bbc-mirror">香港旺角冲突后续：警方将调查警员开枪行为</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_zika_china" target="bbc-mirror">中国确认首名兹卡病毒感染者 为亚洲首例</a>
 </h2>
 <p>中国官方于周二确认一例输入性兹卡（Zika）病毒感染病例，这也是亚洲首例兹卡病例。该患者发病前曾有委内瑞拉旅行史，后途经香港和广东深圳入境中国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_zika_china" target="bbc-mirror">中国确认首名兹卡病毒感染者 曾途经香港</a>
-</h2>
-<p>中国官方于周二确认首例输入性兹卡（Zika）病毒感染病例。该患者发病前曾有委内瑞拉旅行史，后途经香港和广东深圳入境中国。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
