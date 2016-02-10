@@ -39,7 +39,7 @@
 </h2>
 <p>和初选首站艾奥瓦州的投票结果相比，新罕布什尔州的两党党团投票结果出现了反转。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_uselection" target="bbc-mirror">新罕布什尔州初选三大看点不能错过</a>
 </h2>
