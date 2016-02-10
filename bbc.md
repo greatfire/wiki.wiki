@@ -21,7 +21,7 @@
 </h2>
 <p>香港警方因大年初二凌晨的旺角骚乱已经拘捕64人，并将分别以暴动罪起诉其中38名男女。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_syria_turkey_us_russia" target="bbc-mirror">土耳其就叙利亚局势强烈批评美俄联合国</a>
 </h2>
