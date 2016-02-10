@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_hongkong_riot_prosecution" target="bbc-mirror">香港法院将起诉涉嫌旺角骚乱暴动罪人士</a>
+</h2>
+<p>香港警方因大年初二凌晨的旺角骚乱已经拘捕64人，并将分别以暴动罪起诉其中38名男女。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_syria_turkey_us_russia" target="bbc-mirror">土耳其就叙利亚局势强烈批评美俄联合国</a>
 </h2>
 <p>土耳其领导层批评美、俄、联合国对叙利亚北部危机的作用或态度。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>初级医生是因为对薪酬以及周末上班计划感到不满而举行罢工的，星期三的最新罢工导致近3000个手术被取消。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160210_coc_rent_girefriend" target="bbc-mirror">大家谈中国：“租女友回家过年”是个“苦果”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_hongkong_unrest_investigation_police_shots" target="bbc-mirror">香港旺角冲突后续：警方将调查警员开枪行为</a>
 </h2>
 <p>警方将对一名警员在旺角冲突中的开枪行为进行调查，以确认这名警员的行为是否恰当。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_zika_china" target="bbc-mirror">中国确认首名兹卡病毒感染者 为亚洲首例</a>
-</h2>
-<p>中国官方于周二确认一例输入性兹卡（Zika）病毒感染病例，这也是亚洲首例兹卡病例。该患者发病前曾有委内瑞拉旅行史，后途经香港和广东深圳入境中国。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
