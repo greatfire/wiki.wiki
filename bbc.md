@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_japan_stock" target="bbc-mirror">日经指数连续震荡　东京股市进入熊市</a>
+</h2>
+<p>东京股市周三（2月10日）延续前一日跌势，日经平均指数跌破15个月前的16000大关，较周二跌372点，跌幅为2.31%。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_japan_stock" target="bbc-mirror">东京股市连跌 日经失守15个月大关</a>
 </h2>
 <p>东京股市周三（2月10日）延续前一日跌势，日经平均指数跌破15个月前的16000大关，较周二跌372点，跌幅为2.31%。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>在朝鲜周末发射远程火箭后，韩国方面周三（2月10日）停止了与朝鲜共同经营的一个工业园区项目。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_sanders" target="bbc-mirror">新闻人物：谁是伯尼·桑德斯</a>
 </h2>
@@ -54,6 +60,12 @@
 	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_hk_riot_joseph_cheng" target="bbc-mirror">香港温和民主派：旺角冲突不是“鱼蛋革命”</a>
+</h2>
+<p>香港泛民主派组织“民主动力”副召集人郑宇硕表示，旺角冲突不是一场革命，而是因为香港社会累积了很多的不满和矛盾。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_hk_riot_joseph_cheng" target="bbc-mirror">香港民主派学者：旺角冲突不是“鱼蛋革命”</a>
 </h2>
 <p>香港泛民主派组织“民主动力”副召集人郑宇硕表示，旺角冲突不是一场革命，而是因为香港社会累积了很多的不满和矛盾。</p>
 <p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_taiwan_quake_builder_arrest" target="bbc-mirror">台南地震最惨重维冠大楼原建商收押禁见</a>
 </h2>
 <p>台南地震“维冠大楼”伤亡重大。台南地检署怀疑“偷工减料”，原建商三人收押禁见。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_hk_riots_arrest" target="bbc-mirror">香港旺角冲突后续：52男9女以不同罪名被捕</a>
-</h2>
-<p>香港警方周二（2月9日）表示，其已经逮捕了61名涉嫌昨晚与警方冲突的人士。这其中，52人为男性，9人为女性。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160209_sugar_daddies_app" target="bbc-mirror">手机应用公司：“25万”英国学生登记“求包养”</a>
-</h2>
-<p>根据英国的一个手机“求包养”的手机应用程序（sugar daddy app），将近有25万的英国大学生登记使用该软件。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
