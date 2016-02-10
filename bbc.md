@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_taiwan_earthquake_15days" target="bbc-mirror">台湾台南地震15日公家机关降半旗</a>
+</h2>
+<p>台湾台南芮氏规模6.4强烈地震，造成“维冠金龙大楼”倒塌，至当地时间10日19时止，已有47死91仍失踪。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_hk_riot_vendors" target="bbc-mirror">观察：香港旺角冲突为何因小贩纠纷而起？</a>
 </h2>
 <p>香港年初二凌晨爆发严重冲突，警方向示威者喷射胡椒喷雾、向天开枪示警，示威者则以砖头回击，在街道燃烧杂物，情势一发不可收拾。这场旺角骚动，可能成为香港政治的一个分水岭。</p>
@@ -87,13 +93,13 @@
 </h2>
 <p>美国佛蒙特州参议员伯尼·桑德斯刚刚在新罕布什州的民主党总统候选人初选中击败劲敌希拉里。BBC中文网为您介绍这位美国政坛人物。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160210_fooc_rhinos" target="bbc-mirror">记者来鸿：偷猎的下场—格杀勿论就地正法</a>
 </h2>
 <p>河内、北京富豪喜爱犀牛角。肯尼亚保护区请特种兵、培训特权民兵保护面临灭顶之灾的犀牛。不过，格杀勿论合情合理合法吗？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_hk_riot_joseph_cheng" target="bbc-mirror">香港温和民主派：旺角冲突不是“鱼蛋革命”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_america_election_new_hampshire_primary" target="bbc-mirror">桑德斯特朗普赢得美初选第二站</a>
 </h2>
 <p>和初选首站艾奥瓦州的投票结果相比，新罕布什尔州的两党党团投票结果出现了反转。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_uselection" target="bbc-mirror">新罕布什尔州初选三大看点不能错过</a>
-</h2>
-<p>新罕布什尔初选看点：特朗普能否重整旗鼓，希拉里能否力挽狂澜，卢比奥是否真“有货”？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
