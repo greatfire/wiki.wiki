@@ -60,7 +60,7 @@
 </h2>
 <p>五毛跟帖指令！<br><img src="http://ww3.sinaimg.cn/large/006m305Cjw1f0uhv1lpygj309m0eamz1.jpg"></p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3941053695866094" target="freeweibo-mirror">看来官员不贪几个亿对不起党对不起人民![嘻嘻]//@陈茂来-…</a>
 </h2>
