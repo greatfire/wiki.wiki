@@ -107,7 +107,7 @@ rechts
 霍夫特：那还是得整个地更换信号系统。从基本原理上而言，PZB已经解决了铁路行车上的很多安全缺陷。但是，如果出现非常情况，需要人工操作时--而人是会犯错误的--依然会出现事故。就算装备了自动化的ETCS信号系统，可能也依然无法保障百分百的安全。</p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HsYY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜是否会引发东北亚军备竞赛？</a>
 </h2>
@@ -159,7 +159,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HsYN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴伐利亚火车对撞显然因“人为错误”</a>
 </h2>
@@ -292,7 +292,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息</em><em>！</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HsSa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">特朗普同桑德斯是美国第二场州选举赢家</a>
 </h2>

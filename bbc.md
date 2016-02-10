@@ -21,7 +21,7 @@
 </h2>
 <p>初级医生是因为对薪酬以及周末上班计划感到不满而举行罢工的，星期三的最新罢工导致近3000个手术被取消。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160210_coc_rent_girefriend" target="bbc-mirror">大家谈中国：“租女友回家过年”是个“苦果”</a>
 </h2>
@@ -69,13 +69,13 @@
 </h2>
 <p>中国官方于周二确认一例输入性兹卡（Zika）病毒感染病例，这也是亚洲首例兹卡病例。该患者发病前曾有委内瑞拉旅行史，后途经香港和广东深圳入境中国。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_zika_china" target="bbc-mirror">中国确认首名兹卡病毒感染者 曾途经香港</a>
 </h2>
 <p>中国官方于周二确认首例输入性兹卡（Zika）病毒感染病例。该患者发病前曾有委内瑞拉旅行史，后途经香港和广东深圳入境中国。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_america_election_new_hampshire_primary" target="bbc-mirror">桑德斯特朗普赢得美初选第二站</a>
 </h2>
