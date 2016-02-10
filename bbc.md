@@ -57,7 +57,7 @@
 </h2>
 <p>美国中情局表示，朝鲜或已重启可生产钚的核反应堆，很快就能拥有足够制造核弹的钚。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_german_train_updated" target="bbc-mirror">德国列车恶性迎头对撞事故九死百伤</a>
 </h2>
