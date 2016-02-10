@@ -17,6 +17,98 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HsZE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：德国的铁路信号系统“其实很可靠”</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B7%B4%E4%BC%90%E5%88%A9%E4%BA%9A%E7%81%AB%E8%BD%A6%E5%AF%B9%E6%92%9E%E6%98%BE%E7%84%B6%E5%9B%A0%E4%BA%BA%E4%B8%BA%E9%94%99%E8%AF%AF/a-19037619" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">巴伐利亚火车对撞显然因“人为错误”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据30多家德国日报组成“德国编辑网”报道，巴伐利亚火车严重的对撞事故估计是因一名铁路工作人员的“错误决定”造成的。
+(10.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B7%B4%E4%BC%90%E5%88%A9%E4%BA%9A%E7%81%AB%E8%BD%A6%E5%AF%B9%E6%92%9E%E4%BA%8B%E6%95%85-%E8%87%B3%E5%B0%9110%E4%BA%BA%E6%AD%BB%E4%BA%A1/a-19036799" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">巴伐利亚火车对撞事故 至少10人死亡</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>巴伐利亚南部周二发生火车对撞事故，造成10人死亡，多人受伤。出于对死者的尊重，德国各政党宣布取消“圣灰星期三”在巴伐利亚的政治活动。德媒援引消息人士指出，事故可能是“人为疏失”造成。 (09.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B7%B4%E4%BC%90%E5%88%A9%E4%BA%9A%E8%BF%91%E5%B9%B4%E6%9D%A5%E6%9C%80%E4%B8%A5%E9%87%8D%E7%9A%84%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85/a-19036053" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“巴伐利亚近年来最严重的交通事故”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周二（2016.2.9）清晨，德国巴伐利亚南部靠近奥地利边境的埃贝林（Bad Aibling）地区，发生两列火车相撞的严重事故，9人死亡，百余人受伤，其中10人伤势严重。 (09.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>德国之声：目前，这起事故的原因仍然在调查中，我们还不清楚究竟是人为因素还是技术原因。我们注意到发生事故的单线路段和德国许多其他同类线路一样，都是使用了</b><b>PZB90</b><b>信号系统。您是否能解释一下</b><b>PZB90</b><b>的工作机理？</b></p>
+<p>
+霍夫特(Prof. Dr. Uwe Höft)：PZB全称是"点式列车安全系统"，这本是一个很可靠的系统，已经应用了许多年。其工作原理是这样的：在铁轨旁安装有若干枚电磁铁，分布在信号机等处；而在列车上，也安装有电磁铁，它们与轨旁电磁铁协同，监控列车的行驶速度。比如，当信号机显示停车信号时，该处轨旁电磁铁的载频是2000赫兹；如果列车闯过了这个红灯，信号系统就会自动对这列车进行制动。</p>
+<p>
+除了停车信号，还有预备停车信号，由轨旁电磁铁以1000赫兹的载频表示。列车驶过预备停车信号时，司机必须按键确认该信号，并开始对列车进行减速。如果司机没有进行对应的操作，信号系统也会自动煞停列车。而在停车信号机前150米~300米处，通常还会有一个载频为500赫兹的轨旁电磁铁，用于监视行车速度。如果列车此时的车速大于限值，也会触发自动制动。</p>
+<p>
+<b>德国之声：那么，两列车在同一条轨道上迎头相撞，这又怎么会发生呢？</b></p>
+<p>
+霍夫特：正常情况下这是不会发生的。调度员负责铁路运行的安全有序，他向列车发布行车许可，并且确保列车相撞之类的事故不会发生。当然，也有一系列的技术保障措施来协助调度员的工作。而在信号系统出现故障的情况下，则有不同的降级行车模式；此时就必须要由人工来进行操作--关键是操作正确。至于此次事故的原因，现在大家都在猜测。调查事故原因是联邦铁路局、联邦铁路事故调查处的职责，他们会分析多项数据：比如司机和调度之间的通话记录，当然还有记录了司机所有操作的列车黑匣子。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1686/c-19037672/19035307" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19035307_404,00.jpg" alt="Deutschland Zugunglück bei Bad Aibling" title="事故原因依旧在调查中"></a>
+<p>事故原因依旧在调查中</p>
+</div> <p>
+<b>德国之声：在这样一套安全体系下，可能出错的环节在哪？</b></p>
+<p>
+霍夫特：信号系统有可能出现干扰或故障。此时，人工可以干预，以便绕过故障的信号系统。调度员可以进行操作，启用后备信号；司机这时就能得知他被允许闯过(故障的)停车信号。</p>
+<p>
+<b>德国之声：信号机显示红灯，却偏偏要闯过去，可以这样吗？</b></p>
+<p>
+霍夫特：当然不可以。停车信号就是用来指示你停车的。但是有时确实会有信号故障的情况，此时调度员却依然需要保证铁路继续运营。在这种人工操作模式下，安全等级确实不很高，但是我们还有司机和调度员，他们都必须按照既定的规程进行操作。最简单的一种后备信号，确实就是调度员指示司机可以闯过一个停车信号。正是因为铁路运营会出现故障，所以才要有这种允许闯红灯的可能性。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1686/c-19037672/19036718" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19036718_404,00.jpg" alt="Professor Uwe Höft" title="霍夫特教授"></a>
+<p>霍夫特教授</p>
+</div> <p>
+<b>德国之声：在可以预见的未来，全自动铁路系统有没有可能取代这种使用电磁铁的信号系统？</b></p>
+<p>
+霍夫特：更为现代化的信号系统理论上已经可以实现自动驾驶。但是德国的铁路网非常庞大，进行相应的改造需要大量的投入。全自动行车的铁路信号系统能够真正安全地投入运营，也许还需要非常长的时间。</p>
+<p>
+<b>德国之声：您刚才说"更为现代化的信号系统"，这究竟会是什么样子？</b></p>
+<p>
+霍夫特：欧洲现在正在推行一套新的信号系统，即ETCS(欧洲列车控制系统)。在最新通车的莱比锡-埃尔福特高铁线路上，就运用了这一系统。而在柏林和莱比锡之间的铁路线上，也安装了ETCS。不过，后者同时也保留有传统的信号系统，作为ETCS故障时的降级模式。</p>
+<p>
+莱比锡-埃尔福特高铁则完全放弃了传统信号。该线路的道床上分布着许多"应答机"，也就是小型的无线传感器。列车与调度所之间通过应答机传递数据。这已经很接近自动驾驶了。就算车头依然坐着司机，大部分操作都是自动化完成的。</p>
+<p>
+<b>德国之声：但是呢？</b></p>
+<p>
+霍夫特：但是相应的投资也是巨大的。短期内，德国不会大面积铺开ETCS系统，而是继续使用非常可靠的点式列车安全系统(PZB)。</p>
+<p>
+<b>德国之声：可是，我们也注意到</b><b>PZB</b><b>系统并不是完全地安全，您刚才也说到了这一点。有没有可能采取一些措施，让</b><b>PZB</b><b>更完善呢？</b></p>
+<p>
+霍夫特：那还是得整个地更换信号系统。从基本原理上而言，PZB已经解决了铁路行车上的很多安全缺陷。但是，如果出现非常情况，需要人工操作时--而人是会犯错误的--依然会出现事故。就算装备了自动化的ETCS信号系统，可能也依然无法保障百分百的安全。</p>
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HsYY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜是否会引发东北亚军备竞赛？</a>
 </h2>
 <p>
@@ -67,7 +159,7 @@
 
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HsYN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴伐利亚火车对撞显然因“人为错误”</a>
 </h2>
@@ -100,7 +192,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HsUo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾总统府将降半旗悼念地震罹难者</a>
 </h2>
@@ -259,7 +351,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HsSU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"学民思潮"成员涉嫌参与旺角冲突被捕</a>
 </h2>
@@ -810,30 +902,6 @@ rechts
 由于目前股市出现的激荡不断，投资人们希望美联储更为谨慎地出台新的货币政策。上周欧元兑美元涨至3个月来最高水平，1欧元兑换1.1243美元。周一晚间跌回1欧元兑换1.1156美元。周二再次出现小幅回升，1欧元兑换1.1208美元。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hrrs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国“小持枪证”数量激增</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）自去年11月底到今年1月底，德国小持枪证的数量新增21000多张。据绿党议员询问内政部后获得的数据，在德国全境，1月底登记的"小持枪证"总共达到30万1000张。按照德国现行的《持枪法》，年满18岁的公民可以购买具有警告性的防身武器以及可射出刺激性气体的武器，但必须要申请所谓的"小持枪证"。</p>
-<p>
-警察出身的绿党政治家伊瑞娜·米哈利克（Irene Mihalic)对这样的趋势提出批评。她向德新社表示，"想象一下，如果在狂欢节这样的大型活动中有人在特定情况下轻率地拿出武器，那么也许就更有可能引发混乱和暴力。"
-<a href="http://dw.com/zh/%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E8%BF%91800%E6%8A%A5%E6%A1%88-8%E4%BA%BA%E8%A2%AB%E6%8B%98/a-18988116">跨年夜科隆火车站的性侵事件</a>发生后，德国多个联邦州都出现"小持枪证 "申请数量增加的情况。目前，在德国申请"小持枪证"并没有什么限制。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19034984/19034705" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19034705_404,00.jpg" alt="Deutschland Irene Mihalic" title="绿党政治家伊瑞娜·米哈利克（Irene Mihalic)"></a>
-<p>绿党政治家伊瑞娜·米哈利克（Irene Mihalic)</p>
-</div> <p>
-伊瑞娜·米哈利克表示，小持枪证数量激增反映出民众中的不安情绪在加剧。但是，这位在绿党议会党团中负责内政安全的政治家也指出，"如果越来越多的人持有武器，只会起到让局势升级，而不是让局势平息的作用。"她呼吁堵住持枪法中的漏洞，其中包括购置及拥有威慑性防身武器、胡椒喷雾和类似器械必须获得许可。"我们绝不需要更多武器"，她说，政界更多应该把重点放在加强警力并且提高警察配备上。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
