@@ -21,19 +21,19 @@
 </h2>
 <p>在朝鲜周末发射远程火箭后，韩国方面周三（2月10日）停止了与朝鲜共同经营的一个工业园区项目。</p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_sanders" target="bbc-mirror">新闻人物：谁是伯尼·桑德斯</a>
 </h2>
 <p>美国佛蒙特州参议员伯尼·桑德斯刚刚在新罕布什州的民主党总统候选人初选中击败劲敌希拉里。BBC中文网为您介绍这位美国政坛人物。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160210_fooc_rhinos" target="bbc-mirror">记者来鸿：偷猎的下场—格杀勿论就地正法</a>
 </h2>
 <p>河内、北京富豪喜爱犀牛角。肯尼亚保护区请特种兵、培训特权民兵保护面临灭顶之灾的犀牛。不过，格杀勿论合情合理合法吗？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_hongkong_unrest_investigation_police_shots" target="bbc-mirror">香港旺角冲突后续：警方将调查警员开枪行为</a>
 </h2>
