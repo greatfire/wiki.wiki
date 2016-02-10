@@ -27,7 +27,7 @@
 </h2>
 <p>警方将对一名警员在旺角冲突中的开枪行为进行调查，以确认这名警员的行为是否恰当。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_zika_china" target="bbc-mirror">中国确认首名兹卡病毒感染者 为亚洲首例</a>
 </h2>
