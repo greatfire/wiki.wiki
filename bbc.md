@@ -21,7 +21,7 @@
 </h2>
 <p>美国联储局局长耶伦给美联储短期内继续升息的预期泼冷水，并表示中国的不明朗因素令经济前景更难把握。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_taiwan_earthquake_15days" target="bbc-mirror">台湾台南地震15日公家机关降半旗</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>香港年初二凌晨爆发严重冲突，警方向示威者喷射胡椒喷雾、向天开枪示警，示威者则以砖头回击，在街道燃烧杂物，情势一发不可收拾。这场旺角骚动，可能成为香港政治的一个分水岭。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_nkorea_execution" target="bbc-mirror">“朝鲜人民军总参谋长李永吉遭处决”</a>
 </h2>
