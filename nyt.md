@@ -104,7 +104,7 @@
 </h2>
 <p>中国公司欲收购飞利浦旗下从事汽车和发光二极管业务的子公司，该计划近日因美国的反对落空。发光二极管涉及氮化镓，这种材料在军事和太空领域应用广泛。                The Yomiuri Shimbun, via Associated Press Images                “爱国者先进能力-3”导弹拦截装置等先进武器之中，使用的半导体都是用一种叫氮化镓的材料。这种材料少有人知，但却越来越重要。中国据说想掌握生产氮化镓芯片的技术。                                    Imaginechina                    金沙...</p>
 <p>
-	<small> ============== 5天前</small>
+	<small> ============== 6天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160205/cc05serials-shell/" target="nyt-mirror">长篇连载合辑</a>
 </h2>
