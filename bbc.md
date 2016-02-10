@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_zika_china" target="bbc-mirror">中国确认首名兹卡病毒感染者 为亚洲首例</a>
+</h2>
+<p>中国官方于周二确认一例输入性兹卡（Zika）病毒感染病例，这也是亚洲首例兹卡病例。该患者发病前曾有委内瑞拉旅行史，后途经香港和广东深圳入境中国。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_america_election_new_hampshire_primary" target="bbc-mirror">桑德斯特朗普赢得美初选第二站</a>
 </h2>
 <p>和初选首站艾奥瓦州的投票结果相比，新罕布什尔州的两党党团投票结果出现了反转。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_taiwan_earthquake_china_rescue_team" target="bbc-mirror">台湾海基会：大陆“公羊会”赴台救灾“目的不合”</a>
 </h2>
 <p>台湾台南地震后，中国首支民间救难队抵台，但海基会副董事长表示，救援恐“目的不合”。如果透过“自由行”来到台湾，访台目的就应该为单纯“观光”，</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_hongkong_riot_eyewitness" target="bbc-mirror">亲历旺角冲突：“为何我熟悉的香港会成这样”</a>
-</h2>
-<p>一位香港市民说，以往示威者看见胡椒喷雾人们会散开，或再极端，出盾或出警棍，人们受不了就会离开。今次最特别的地方是，他们真的还手。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
