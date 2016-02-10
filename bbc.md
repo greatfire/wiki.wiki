@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_hk_riot_vendors" target="bbc-mirror">观察：香港旺角冲突为何因小贩纠纷而起？</a>
+</h2>
+<p>香港年初二凌晨爆发严重冲突，警方向示威者喷射胡椒喷雾、向天开枪示警，示威者则以砖头回击，在街道燃烧杂物，情势一发不可收拾。这场旺角骚动，可能成为香港政治的一个分水岭。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_nkorea_execution" target="bbc-mirror">“朝鲜人民军总参谋长李永吉遭处决”</a>
+</h2>
+<p>韩联社报道说，朝鲜人民军总参谋长、陆军大将李永吉已遭处决。路透社也表示，来自朝鲜的消息来源报告了同样的消息。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_hk_riot_linchunxuan" target="bbc-mirror">旺角冲突：学民思潮成员“被控‘暴动罪’”</a>
 </h2>
 <p>香港学民思潮表示，其成员林淳轩因为被指涉及日前旺角冲突事件，已遭香港警方拘捕。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_uselection" target="bbc-mirror">新罕布什尔州初选三大看点不能错过</a>
 </h2>
 <p>新罕布什尔初选看点：特朗普能否重整旗鼓，希拉里能否力挽狂澜，卢比奥是否真“有货”？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_syria_aleppo_un" target="bbc-mirror">联合国：围城阿勒颇威胁数十万生命</a>
-</h2>
-<p>世界粮食计划署称，叙利亚重镇阿勒颇即将被政府军合围，三十万生命受到威胁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_nkorea" target="bbc-mirror">美国：朝鲜可能很快将拥有钚弹</a>
-</h2>
-<p>美国中情局表示，朝鲜或已重启可生产钚的核反应堆，很快就能拥有足够制造核弹的钚。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
