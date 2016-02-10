@@ -257,7 +257,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HsD3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：旺角枪声不是“最后一枪”</a>
 </h2>
@@ -348,7 +348,7 @@ meig（德国之声中文网）在周二（2月9日）公布的政府2017年度�
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hs1m?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">抢险在继续 希望在消失</a>
 </h2>

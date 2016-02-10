@@ -21,7 +21,7 @@
 </h2>
 <p>新罕布什尔初选看点：特朗普能否重整旗鼓，希拉里能否力挽狂澜，卢比奥是否真“有货”？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_syria_aleppo_un" target="bbc-mirror">联合国：围城阿勒颇威胁数十万生命</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>美国中情局表示，朝鲜或已重启可生产钚的核反应堆，很快就能拥有足够制造核弹的钚。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_german_train_updated" target="bbc-mirror">德国列车恶性迎头对撞事故九死百伤</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>台南地震“维冠大楼”伤亡重大。台南地检署怀疑“偷工减料”，原建商三人收押禁见。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_hk_riots_arrest" target="bbc-mirror">香港旺角冲突后续：52男9女以不同罪名被捕</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>一份美国监管文件显示，谷歌的首席执行官桑达尔·皮查伊（Sundar Pichai）本周被授予了价值为1.99亿美元的等值股份。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/02/160209_hkreview_hk_monkey-year_blessing" target="bbc-mirror">香港观察：猴年政经躁动，港人有何狂想？</a>
 </h2>
