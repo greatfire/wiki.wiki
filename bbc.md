@@ -21,7 +21,7 @@
 </h2>
 <p>河内、北京富豪喜爱犀牛角。肯尼亚保护区请特种兵、培训特权民兵保护面临灭顶之灾的犀牛。不过，格杀勿论合情合理合法吗？</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_hongkong_unrest_investigation_police_shots" target="bbc-mirror">香港旺角冲突后续：警方将调查警员开枪行为</a>
 </h2>
