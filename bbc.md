@@ -21,13 +21,13 @@
 </h2>
 <p>和初选首站艾奥瓦州的投票结果相比，新罕布什尔州的两党党团投票结果出现了反转。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_uselection" target="bbc-mirror">新罕布什尔州初选三大看点不能错过</a>
 </h2>
 <p>新罕布什尔初选看点：特朗普能否重整旗鼓，希拉里能否力挽狂澜，卢比奥是否真“有货”？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_syria_aleppo_un" target="bbc-mirror">联合国：围城阿勒颇威胁数十万生命</a>
 </h2>
