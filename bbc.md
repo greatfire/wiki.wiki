@@ -21,7 +21,7 @@
 </h2>
 <p>在朝鲜周末发射远程火箭后，韩国方面周三（2月10日）停止了与朝鲜共同经营的一个工业园区项目。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_sanders" target="bbc-mirror">新闻人物：谁是伯尼·桑德斯</a>
 </h2>
