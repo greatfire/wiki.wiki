@@ -45,7 +45,7 @@
 </h2>
 <p>有法国媒体报道说，奥朗德总统可能会让法比尤斯去领导法国的宪法法庭。 目前还没有迹象表明谁将接替法比尤斯。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_us_carbon_plan_blocked" target="bbc-mirror">美国最高法院决定暂缓执行政府减排计划</a>
 </h2>
