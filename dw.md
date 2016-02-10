@@ -380,7 +380,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hro2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">旺角骚乱隔日 香港烟花汇演如期举行</a>
 </h2>
