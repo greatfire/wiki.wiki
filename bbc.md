@@ -21,13 +21,13 @@
 </h2>
 <p>香港学民思潮表示，其成员林淳轩因为被指涉及日前旺角冲突事件，已遭香港警方拘捕。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_french_foreign_minister" target="bbc-mirror">法国外长洛朗·法比尤斯称其已经辞职</a>
 </h2>
 <p>有法国媒体报道说，奥朗德总统可能会让法比尤斯去领导法国的宪法法庭。 目前还没有迹象表明谁将接替法比尤斯。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160210_uk_doctors_strike" target="bbc-mirror">英格兰初级医生举行第二次24小时大罢工</a>
 </h2>

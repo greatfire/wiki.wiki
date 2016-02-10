@@ -30,7 +30,7 @@
 </h2>
 <p>SPAM [嘻嘻]//@唐师曾: [嘻嘻]</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3941009954557014" target="freeweibo-mirror">政治经济学！</a>
 </h2>
