@@ -33,7 +33,7 @@
 </h2>
 <p>美国最高法院的裁决可能对奥巴马政府削减碳排放的计划造成严重影响，从而破坏美国政府去年在巴黎联合国气候大会上所作的承诺。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160210_uk_doctors_strike" target="bbc-mirror">英格兰初级医生举行第二次24小时大罢工</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>和初选首站艾奥瓦州的投票结果相比，新罕布什尔州的两党党团投票结果出现了反转。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_uselection" target="bbc-mirror">新罕布什尔州初选三大看点不能错过</a>
 </h2>
