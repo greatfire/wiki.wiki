@@ -20,6 +20,24 @@
             </tr>
 </table>
 <h2>
+	<a href="https://freeweibo.com/weibo/3940975980322704" target="freeweibo-mirror">SPAM 遥望中书房，痴迷国师梦，三年来不惜指鹿为马信口雌黄…</a>
+</h2>
+<p>SPAM 遥望中书房，痴迷国师梦，三年来不惜指鹿为马信口雌黄，直舔得舌头生蒼满嘴流血，依然自娱自乐意淫连连欲罢不能！<br><br>RE: 吴稼祥老师。<br><img src="http://ww2.sinaimg.cn/large/6031cd2fgw1f0u3qcmjg9j20u01hc7no.jpg"></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3940967495346984" target="freeweibo-mirror">政幻小说。怎么写都可以。//@何葆国: //@陶然万柳世界:…</a>
+</h2>
+<p>政幻小说。怎么写都可以。//@何葆国: //@陶然万柳世界: 这个人最可笑！//@山河-万朵:意淫。//@法律及其价值:改革派？谁是改革派？操！！//@崔小平律师:扯！//@孫海峯:[生病]//@财经评论徐斌: [吃惊] //@张五常经济学:转发微博<br><br>RE: 吴稼祥老师。<br><img src="http://ww2.sinaimg.cn/large/6031cd2fgw1f0u3qcmjg9j20u01hc7no.jpg"></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3940963527782914" target="freeweibo-mirror">//@法律及其价值: 改革派？谁是改革派？操！！//@崔小平…</a>
+</h2>
+<p>//@法律及其价值: 改革派？谁是改革派？操！！//@崔小平律师:扯！//@孫海峯:[生病]//@财经评论徐斌: [吃惊] //@张五常经济学:转发微博<br><br>RE: 吴稼祥老师。<br><img src="http://ww2.sinaimg.cn/large/6031cd2fgw1f0u3qcmjg9j20u01hc7no.jpg"></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3940951607250470" target="freeweibo-mirror">//@亮剑兄又来了://@荒漠A甘泉: 大规模、有组织金融犯…</a>
 </h2>
 <p>//@亮剑兄又来了://@荒漠A甘泉: 大规模、有组织金融犯罪集团！<br><br>RE: 42萬億呀，追的回來嗎？<br><img src="http://ww1.sinaimg.cn/large/006lMCCFgw1f0thl4y5rbj30ku112grb.jpg"></p>
@@ -30,7 +48,7 @@
 </h2>
 <p>这图未必是真的，不过也是时候港人思考一下当时为什么那么积极的参与64了，是真的认为那一场革命能救中国，还是觉得一个软弱或者内乱的中国让他们更能保持优越感?<br><br>RE: 捡到张图，可惜找不到原视频，看看港人参加6.4后的看法@孤烟暮蝉 @点子正 @昭華君 @香港沉默之聲<br><img src="http://ww4.sinaimg.cn/large/44d85863jw1f0u456xi8ij20hm6oak8s.jpg"></p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3940942837292730" target="freeweibo-mirror">捡到张图，可惜找不到原视频，看看港人参加6.4后的看法@孤烟…</a>
 </h2>
@@ -54,7 +72,7 @@
 </h2>
 <p>批评本来只是一种权利，但是当批评的话会被删除的时候，批评就成了每个人的一种责任。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3940916915908773" target="freeweibo-mirror">//@云医疗阳仔://@何兵:那年广告不停，被观众骂死。 /…</a>
 </h2>
@@ -121,24 +139,6 @@
 <p>30年前的中国人，良知还没有完全泯灭。//@林卿颖://@何兵:那年广告不停，被观众骂死。 //@老李头06:转发微博</p>
 <p>
 	<small> ============== 6小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3940895969786634" target="freeweibo-mirror">试试看这条可以活多久[doge]</a>
-</h2>
-<p>试试看这条可以活多久[doge]<br><img src="http://ww2.sinaimg.cn/large/a11fe4afjw1f0tyrc78t9j20u01hcdpv.jpg"></p>
-<p>
-	<small> ============== 6小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3940893087869761" target="freeweibo-mirror">SPAM 以后再没人敢惹@民警吕宏伟 先生了吧。</a>
-</h2>
-<p>SPAM 以后再没人敢惹@民警吕宏伟 先生了吧。</p>
-<p>
-	<small> ============== 6小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3940883214890040" target="freeweibo-mirror">我聽到的，看到的只是2.1%//@昕静自然好:[哈哈]//@…</a>
-</h2>
-<p>我聽到的，看到的只是2.1%//@昕静自然好:[哈哈]//@B2B2C研究:[哈哈]//@孟浩然大律师: 我们只在2.1%里面调查[笑cry] //@荣剑2001:调查的人群不一样？你们是网上调查，我们是内部调查。</p>
-<p>
-	<small> ============== 7小时前</small>
 </p>
 <table>
     <tr>
