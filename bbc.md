@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_us_carbon_plan_blocked" target="bbc-mirror">美国最高法院决定暂缓执行政府减排计划</a>
+</h2>
+<p>美国最高法院的裁决可能对奥巴马政府削减碳排放的计划造成严重影响，从而破坏美国政府去年在巴黎联合国气候大会上所作的承诺。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160210_uk_doctors_strike" target="bbc-mirror">英格兰初级医生举行第二次24小时大罢工</a>
 </h2>
 <p>初级医生是因为对薪酬以及周末上班计划感到不满而举行罢工的，星期三的最新罢工导致近3000个手术被取消。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_nkorea" target="bbc-mirror">美国：朝鲜可能很快将拥有钚弹</a>
 </h2>
 <p>美国中情局表示，朝鲜或已重启可生产钚的核反应堆，很快就能拥有足够制造核弹的钚。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/02/160210_focusonchina_economyyearofmonkey" target="bbc-mirror">透视中国：猴年“火焰山”和“金箍咒”</a>
-</h2>
-<p>猴年伊始之际，中国经济步入一个面临重重挑战的转型阶段，新的一年里经济金融发展主要的挑战何在？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
