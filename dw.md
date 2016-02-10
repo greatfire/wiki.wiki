@@ -60,7 +60,7 @@
 
 </p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HtVn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北约将在东欧扩大军力部署抵御俄罗斯</a>
 </h2>
@@ -248,7 +248,7 @@ Rüdiger Frank是维也纳大学东亚学教授，也是韩国朝鲜大学和首
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HsfD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民危机：北约讨论参与打击偷渡</a>
 </h2>
@@ -586,7 +586,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hs1I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016年柏林电影节的10个要素</a>
 </h2>
