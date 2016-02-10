@@ -75,7 +75,7 @@
 </h2>
 <p>初级医生是因为对薪酬以及周末上班计划感到不满而举行罢工的，星期三的最新罢工导致近3000个手术被取消。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160210_coc_rent_girefriend" target="bbc-mirror">大家谈中国：“租女友回家过年”是个“苦果”</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>在朝鲜周末发射远程火箭后，韩国方面周三（2月10日）停止了与朝鲜共同经营的一个工业园区项目。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_skorea_nkorea_industrial_park" target="bbc-mirror">韩国停止与朝鲜共同经营的工业园区</a>
 </h2>
 <p>在朝鲜周末发射远程火箭后，韩国方面周三（2月10日）停止了与朝鲜共同经营的一个工业园区项目。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_sanders" target="bbc-mirror">新闻人物：谁是伯尼·桑德斯</a>
 </h2>
