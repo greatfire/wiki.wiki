@@ -39,13 +39,13 @@
 </h2>
 <p>事故发生在德国南部巴伐利亚州首府慕尼黑东南方大约60公里地方。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_german_train_updated" target="bbc-mirror">德国列车恶性迎头对撞事故至少十人死亡</a>
 </h2>
 <p>事故发生在德国南部巴伐利亚州首府慕尼黑东南方大约60公里地方。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_taiwan_quake_builder_arrest" target="bbc-mirror">台南地震最惨重维冠大楼原建商收押禁见</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>香港警方周二（2月9日）表示，其已经逮捕了61名涉嫌昨晚与警方冲突的人士。这其中，52人为男性，9人为女性。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160209_sugar_daddies_app" target="bbc-mirror">手机应用公司：“25万”英国学生登记“求包养”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>英国多份报章的网络版在周二（9日）纷纷报道了初二凌晨发生在香港旺角街头的严重冲突。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_google_wage" target="bbc-mirror">谁是美国收入最高的打工仔？谷歌CEO</a>
 </h2>
