@@ -171,7 +171,7 @@ Rüdiger Frank是维也纳大学东亚学教授，也是韩国朝鲜大学和首
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HsfD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民危机：北约讨论参与打击偷渡</a>
 </h2>
@@ -604,7 +604,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HsSU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"学民思潮"成员涉嫌参与旺角冲突被捕</a>
 </h2>
