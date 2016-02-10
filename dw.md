@@ -17,6 +17,58 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hs1I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016年柏林电影节的10个要素</a>
+</h2>
+<p>
+<p>
+<b>1. </b><b>节目单</b></p>
+<p>
+（德国之声中文网）此次柏林电影节送选影片共计7004部，其中434部通过了评委的初选<b>。</b>这些风格迥异、不同长度和形式的电影将会在电影节期间进行981场放映。</p>
+<p>
+<b>2. 单元</b></p>
+<p>
+柏林电影节由不同的单元组成，各具特色：国际大片将出现在“竞赛单元”，独立影片和艺术片则在“全景单元”。 “代际单元”面向的是年轻观众。“德国影院视角单元”里以新手法拍摄的德国电影令人充满了期待。“美食影院单元”将会由顶级厨师在影片中为人们展示食品与生态，“老片回顾单元”则将继续作历史回顾，这次讲述的是1966年德国动荡不安的东西部之间的故事。</p>
+<p>
+<b>3. </b><b>影片角逐</b></p>
+<p>
+在今年的竞赛单元中，有来自23个国家和地区的作品参赛，18部影片对金熊和银熊展开角逐。有19部影片是全球首映，其中两部为首次亮相。</p>
+<p>
+<b>4. </b><b>电影节上的明星</b></p>
+<p>
+2016年柏林电影节上亮相的明星有：狄尔霍尔姆（Trine Dyrholm）、汤普森（Emma Thompson）、裘德洛（Jude Law）、伊恩迟（Julia Jentsch）、柴德尔（Don Cheadle）、斯温顿（Tilda Swinton）、比尔（Susanne Bier）、斯皮克李（Spike Lee）、胡珀尔特（Isabelle Huppert）、乔治·克鲁尼（George Clooney）、奥古斯特（Pernille August）、布吕尔（Daniel Brühl）等诸多大腕明星出场。</p>
+<p>
+<b>5. </b><b>评委</b></p>
+<p>
+评委会由50位评委组成，曾多次获奖的美国电影演员斯特雷普（Meryl Streep）担任主席。并且由她亲自为此次电影节的获奖者颁发金熊和银熊。</p>
+<p>
+<b>6. </b><b>最长的影片</b></p>
+<p>
+女艺术家奥汀格尔（Ulrike Ottinger）跟随三位世界旅行家从阿拉斯加通过楚科奇到达堪察加半岛，并且将这一经历拍摄成了一部长达709分钟的影片《沙米索的阴影》。</p>
+<p>
+<b>7. </b><b>最美片名</b></p>
+<p>
+《鸭子与独自在家的女孩》这部片子不是在美食影院放映，而是一部儿童片。当然故事也与鸭子有关，但主要讲述的是友情和亲情。</p>
+<p>
+<b>8. </b><b>与难民相关的活动</b></p>
+<p>
+去年有8万难民来到柏林，现在柏林电影节也想为该市的"欢迎文化"贡献自己的一份力量。电影节期间将会为一些年轻难民提供培训的机会，为弱势群体提供优惠票，支持德国家庭收容难民，并且号召大家为"酷刑受害者救助中心"捐款。还有共进晚午餐计划，在"美食影院单元"的 "街道美食倡议"下，撒丁岛的高级厨师佩查（Roberto Petza）将会与一名来自柏林的难民倡议者一起在卡车上用餐。</p>
+<p>
+</p>
+<p>
+<b>9. </b><b>社交网络平台</b></p>
+<p>
+柏林电影节不仅仅在影院里进行，还有大量的网络社交平台如脸书、推特、Youtube等等也将参与其中，将会对电影节的幕后新闻、嘉宾的情况、派对活动等等一系列与电影节有关的内容进行实时发布。人们当然也可以通过"柏林电影节朋友圈"参与所有活动。</p>
+<p>
+<b>10. 独特</b><b>之处</b></p>
+<p>
+柏林电影节期间售出的各类票券达33万5000张，它不仅是一场业内的盛大活动，同时也是一个世界最大的观众节日。在长达两周的时间里艺术、魅力、派对和商业交汇在一起。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HsSa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">特朗普同桑德斯是美国第二场州选举赢家</a>
 </h2>
 <p>
@@ -103,7 +155,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hro2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">旺角骚乱隔日 香港烟花汇演如期举行</a>
 </h2>
@@ -774,79 +826,6 @@ rechts
 <p>
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HrjJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国进一步承诺支援土耳其应对难民危机</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）为了解决难民危机，默克尔越来越寄希望于欧盟范围内那些愿意合作的国家，以及德国和土耳其的合作。本周一，她在安卡拉和土耳其总理达武特奥卢（Ahmet Davutoglu）会晤后表示，当前重要的是不让叙利亚难民的途径土耳其之路变得非法，而是"在合法，可控的情况下由我们组织"。谈及下周即将在布鲁塞尔召开的欧盟峰会，默克尔表示，欧盟范围内有一些国家自愿"走出第一步"。</p>
-<p>
-德国计划和土耳其一道，共同减缓数万名叙利亚难民所处的危机局势。由于家园被轰炸，所以这些叙利亚人逃到了土耳其边境地区。默克尔向土耳其总理保证会让德国的技术援助组织（Technische Hilfswerk）提供帮助。安卡拉则承诺将照管好叙利亚边境地区的难民。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19034453/19032836" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19032836_401,00.jpg" alt="Türkisch-syrische Grenze Hilfslieferungen für syrische Flüchtlinge" title="逗留在叙土边境的叙利亚难民（资料图片）"></a>
-<p>逗留在叙土边境的叙利亚难民（资料图片）</p>
-</div> <p>
-据"医生无国界组织"估计，目前有大约8万名叙利亚人在逃往土耳其基利斯（Kilis）边境地区的路上。目前，已经有大约1万名难民在那里等待。"医生无国界组织"的叙利亚地区负责人向德新社表示，这些等待土耳其批准入境的难民处境愈发恶化。他们缺少住宿、饮用水和卫生设施。</p>
-<p>
-<b>德土共同谴责俄罗斯</b></p>
-<p>
-默克尔和达武特奥卢还共同谴责了叙利亚政府和俄罗斯对阿勒坡（Aleppo）地区发动的空袭行动。默克尔说："我们为袭击行动给人们带来的痛苦感到震惊，包括俄罗斯方面的袭击行动。"这位德国总理说，俄罗斯的轰炸违反了联合国有关反对攻击平民的决议。达武特奥卢指责俄罗斯根本不愿意为和平做出贡献。俄罗斯也重新坚决反驳了对其发动空袭的批评。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%95%86%E8%AE%AE%E6%8E%A7%E5%88%B6%E9%9A%BE%E6%B0%91-%E9%BB%98%E5%85%8B%E5%B0%94%E5%86%8D%E8%AE%BF%E5%9C%9F%E8%80%B3%E5%85%B6/a-19032958" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">商议控制难民 默克尔再访土耳其</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>为了尽快减少入境难民数量，德国总理默克尔再次访问土耳其。作为叙利亚的邻国，土耳其是许多难民前往欧洲途中关键的一站。 (08.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%99%E5%9C%9F%E8%BE%B9%E5%A2%83%E7%A7%AF%E5%8E%8B%E6%95%B0%E4%B8%87%E5%8F%99%E5%88%A9%E4%BA%9A%E9%9A%BE%E6%B0%91/a-19030974" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙土边境积压数万叙利亚难民</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>随着叙利亚政府军以及俄罗斯空军在阿勒坡的攻势加剧，又有更多的叙利亚人踏上了逃亡之路。目前，在叙利亚土耳其边境，积压了数万难民，等待进入土耳其。西方国家指责俄罗斯正在破坏叙利亚和平进程。 (06.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E6%95%A6%E4%BF%83%E5%B8%8C%E8%85%8A%E5%8A%A0%E5%BC%BA%E8%BE%B9%E5%A2%83%E7%AE%A1%E6%8E%A7/a-19004927" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟敦促希腊加强边境管控</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧盟28个成员国的内政部长在阿姆斯特丹就解决难民危机问题进行了磋商，但是欧洲难民危机的全面解决仍遥遥无期。现在，欧盟内政部长们又开始在希腊的边检问题上产生新一轮争议。
-(26.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E5%8D%B1%E6%9C%BA%E9%BB%98%E5%85%8B%E5%B0%94%E6%9C%89%E6%B1%82%E4%BA%8E%E5%9C%9F%E8%80%B3%E5%85%B6/a-18999341" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">难民危机：默克尔有求于土耳其</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其在难民危机中扮演着关键的角色。这也是德国为什么把这个北约成员国纳入为数不多的和德国开展政府磋商的国家之列。 (22.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>安卡拉政府已经向欧盟承诺更好的检查边境。为此，欧盟将向土耳其提供至少30亿欧元的资金，用于安顿进入该国的难民。土耳其自称，已经至少从叙利亚接收了250万难民。当被问及土耳其是否需要更多的资金时，默克尔表示："我觉得现在我们应该先把这些钱花出去。等花完以后再说。"</p>
-<p>
-就在默克尔和达武特奥卢举行会晤期间，有两艘载有难民的船只在土耳其爱琴海海域沉船，据称至少有38人溺水丧生，其中包括11名儿童。默克尔和达武特奥卢决定应该派遣北约打击土耳其和希腊海域海上人贩的行动。默克尔表示，本周即将召开的北约防长会议将会讨论这一议题。并加强土耳其边防力量与希腊以及欧洲边境管理局（Frontex）的合作。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
