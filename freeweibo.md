@@ -38,6 +38,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="https://freeweibo.com/weibo/3940957965053092" target="freeweibo-mirror">这是嘴炮恐怖分子 //@-梁生宝-:刺杀有用还要革命干嘛</a>
+</h2>
+<p>这是嘴炮恐怖分子 //@-梁生宝-:刺杀有用还要革命干嘛<br><br>RE: 图穷匕首见，中国的新右派精英露出了本来面目——恐怖分子！<br><img src="http://ww1.sinaimg.cn/large/3f840b6bjw1f0u0afppxmj20c804v0t6.jpg"></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3940951607250470" target="freeweibo-mirror">//@亮剑兄又来了://@荒漠A甘泉: 大规模、有组织金融犯…</a>
 </h2>
 <p>//@亮剑兄又来了://@荒漠A甘泉: 大规模、有组织金融犯罪集团！<br><br>RE: 42萬億呀，追的回來嗎？<br><img src="http://ww1.sinaimg.cn/large/006lMCCFgw1f0thl4y5rbj30ku112grb.jpg"></p>
@@ -59,6 +65,12 @@
 	<a href="https://freeweibo.com/weibo/3940925045134822" target="freeweibo-mirror">嗯！</a>
 </h2>
 <p>嗯！<br><br>RE: 批评本来只是一种权利，但是当批评的话会被删除的时候，批评就成了每个人的一种责任。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3940923592793760" target="freeweibo-mirror">必须认真对待//@郭松民:我认为应该严肃的看待余杰的表态。中…</a>
+</h2>
+<p>必须认真对待//@郭松民:我认为应该严肃的看待余杰的表态。中国的新右派已经失去了耐心，非常有可能真的铤而走险，走上恐怖主义的道路。国家应该按照恐怖主义的现实威胁予以应对。//@领袖_誓夺九省: 这。。。搞刺杀？//@侯宁:[晕]//@玩ERP：这些书生啊，也就敢在洋主子面前放个嘴炮。<br><br>RE: 图穷匕首见，中国的新右派精英露出了本来面目——恐怖分子！<br><img src="http://ww1.sinaimg.cn/large/3f840b6bjw1f0u0afppxmj20c804v0t6.jpg"></p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -114,7 +126,7 @@
 </h2>
 <p>//@作家郑午然: 世事如棋。前几年薄王之势汹汹，抓这个抓那个，结果也被他们自己逆转了。//@老芋头: 这几天重读《资治通鉴》，常掩卷太息。有西大律师、童大教授，当以史为鉴，如不改弦更张，妄议时政，祸不远矣！<br><br>RE: 【顺天应制】@童之伟：袁世凱时只有个《顺天时报》，现在什么都有顺天牌的，春晚即顺天晚会。现在很多现象着眼于顺天，都极易解释，用不着多少学识。[doge]<br><img src="http://ww3.sinaimg.cn/large/6b804b51gw1f0ttsnvmetj208c069aas.jpg"></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3940903326706306" target="freeweibo-mirror">习仲勋的部下，这关系攀的，你咋不说你祖上姓习呢 //@地瓜熊…</a>
 </h2>
@@ -125,18 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3940903242583937" target="freeweibo-mirror">//@孙万宝: //@山东荣辱不惊:应当申请公开央视报道的数…</a>
 </h2>
 <p>//@孙万宝: //@山东荣辱不惊:应当申请公开央视报道的数据来历@米家那个山  @加贝98858 @北外乔木 //@专职法律顾问:谎言一千遍就是真理，宣传春晚成功是小事，官媒宣传的其他事情呢？</p>
-<p>
-	<small> ============== 6小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3940902453394915" target="freeweibo-mirror">SPAM 我二大爷是左权[doge]//@沈阳网警小胖:我家…</a>
-</h2>
-<p>SPAM 我二大爷是左权[doge]//@沈阳网警小胖:我家祖上还是将军呢[doge]嗯，清朝的//@奉普慈特慈真主之名:我爷爷是董必武的部下。</p>
-<p>
-	<small> ============== 6小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3940901976385107" target="freeweibo-mirror">30年前的中国人，良知还没有完全泯灭。//@林卿颖://@何…</a>
-</h2>
-<p>30年前的中国人，良知还没有完全泯灭。//@林卿颖://@何兵:那年广告不停，被观众骂死。 //@老李头06:转发微博</p>
 <p>
 	<small> ============== 6小时前</small>
 </p>
