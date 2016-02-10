@@ -21,7 +21,7 @@
 </h2>
 <p>新罕布什尔初选看点：特朗普能否重整旗鼓，希拉里能否力挽狂澜，卢比奥是否真“有货”？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_syria_aleppo_un" target="bbc-mirror">联合国：围城阿勒颇威胁数十万生命</a>
 </h2>
