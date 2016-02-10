@@ -464,7 +464,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hs1I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016年柏林电影节的10个要素</a>
 </h2>
@@ -604,7 +604,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HsSU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"学民思潮"成员涉嫌参与旺角冲突被捕</a>
 </h2>
