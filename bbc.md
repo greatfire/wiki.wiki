@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_french_foreign_minister" target="bbc-mirror">法国外长洛朗·法比尤斯称其已经辞职</a>
+</h2>
+<p>有法国媒体报道说，奥朗德总统可能会让法比尤斯去领导法国的宪法法庭。 目前还没有迹象表明谁将接替法比尤斯。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160210_uk_doctors_strike" target="bbc-mirror">英格兰初级医生举行第二次24小时大罢工</a>
 </h2>
 <p>初级医生是因为对薪酬以及周末上班计划感到不满而举行罢工的，星期三的最新罢工导致近3000个手术被取消。</p>
@@ -57,13 +63,13 @@
 </h2>
 <p>美国佛蒙特州参议员伯尼·桑德斯刚刚在新罕布什州的民主党总统候选人初选中击败劲敌希拉里。BBC中文网为您介绍这位美国政坛人物。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160210_fooc_rhinos" target="bbc-mirror">记者来鸿：偷猎的下场—格杀勿论就地正法</a>
 </h2>
 <p>河内、北京富豪喜爱犀牛角。肯尼亚保护区请特种兵、培训特权民兵保护面临灭顶之灾的犀牛。不过，格杀勿论合情合理合法吗？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_hk_riot_joseph_cheng" target="bbc-mirror">香港温和民主派：旺角冲突不是“鱼蛋革命”</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_german_train_updated" target="bbc-mirror">德国列车恶性迎头对撞事故九死百伤</a>
-</h2>
-<p>事故发生在德国南部巴伐利亚州首府慕尼黑东南方大约60公里地方。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_german_train_updated" target="bbc-mirror">德国列车恶性迎头对撞事故至少十人死亡</a>
 </h2>
 <p>事故发生在德国南部巴伐利亚州首府慕尼黑东南方大约60公里地方。</p>
 <p>
