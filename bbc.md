@@ -21,7 +21,7 @@
 </h2>
 <p>香港学民思潮表示，其成员林淳轩因为被指涉及日前旺角冲突事件，已遭香港警方拘捕。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_french_foreign_minister" target="bbc-mirror">法国外长洛朗·法比尤斯称其已经辞职</a>
 </h2>
