@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_america_election_new_hampshire_primary" target="bbc-mirror">桑德斯特朗普赢得美初选第二站</a>
+</h2>
+<p>和初选首站艾奥瓦州的投票结果相比，新罕布什尔州的两党党团投票结果出现了反转。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_uselection" target="bbc-mirror">新罕布什尔州初选三大看点不能错过</a>
 </h2>
 <p>新罕布什尔初选看点：特朗普能否重整旗鼓，希拉里能否力挽狂澜，卢比奥是否真“有货”？</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>世界粮食计划署称，叙利亚重镇阿勒颇即将被政府军合围，三十万生命受到威胁。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_nkorea" target="bbc-mirror">美国：朝鲜可能很快将拥有钚弹</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_hongkong_riot_eyewitness" target="bbc-mirror">亲历旺角冲突：“为何我熟悉的香港会成这样”</a>
-</h2>
-<p>一位香港市民说，以往示威者看见胡椒喷雾人们会散开，或再极端，出盾或出警棍，人们受不了就会离开。今次最特别的地方是，他们真的还手。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_hongkong_riot_eyewitness" target="bbc-mirror">亲历者回忆旺角冲突：没想到如此严重</a>
 </h2>
 <p>一位香港市民说，以往示威者看见胡椒喷雾人们会散开，或再极端，出盾或出警棍，人们受不了就会离开。今次最特别的地方是，他们真的还手。</p>
 <p>
