@@ -69,7 +69,7 @@
 </h2>
 <p>根据英国的一个手机“求包养”的手机应用程序（sugar daddy app），将近有25万的英国大学生登记使用该软件。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160209_press_review" target="bbc-mirror">英媒：香港春节发生的“鱼蛋革命”</a>
 </h2>
