@@ -277,7 +277,7 @@ Rüdiger Frank是维也纳大学东亚学教授，也是韩国朝鲜大学和首
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HsfD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">参与打击偷渡？北约还要考虑</a>
 </h2>
@@ -322,7 +322,7 @@ Rüdiger Frank是维也纳大学东亚学教授，也是韩国朝鲜大学和首
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HsWP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜的"反制裁手腕"</a>
 </h2>
@@ -482,7 +482,7 @@ rechts
 霍夫特：那还是得整个地更换信号系统。从基本原理上而言，PZB已经解决了铁路行车上的很多安全缺陷。但是，如果出现非常情况，需要人工操作时--而人是会犯错误的--依然会出现事故。就算装备了自动化的ETCS信号系统，可能也依然无法保障百分百的安全。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HsYY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜是否会引发东北亚军备竞赛？</a>
 </h2>
