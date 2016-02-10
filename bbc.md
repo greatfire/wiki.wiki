@@ -21,7 +21,7 @@
 </h2>
 <p>警方将对一名警员在旺角冲突中的开枪行为进行调查，以确认这名警员的行为是否恰当。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_zika_china" target="bbc-mirror">中国确认首名兹卡病毒感染者 为亚洲首例</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>世界粮食计划署称，叙利亚重镇阿勒颇即将被政府军合围，三十万生命受到威胁。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_nkorea" target="bbc-mirror">美国：朝鲜可能很快将拥有钚弹</a>
 </h2>
