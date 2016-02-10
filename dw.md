@@ -31,7 +31,7 @@
 法国媒体猜测，目前的环境部长、总统奥朗德的前女友罗亚尔(Ségolène Royal)将接任法比尤斯，出任外交部长。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HskM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“朝鲜将进行更多核试验”</a>
 </h2>
