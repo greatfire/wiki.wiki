@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_hongkong_unrest_investigation_police_shots" target="bbc-mirror">香港旺角冲突后续：警方将调查警员开枪行为</a>
+</h2>
+<p>警方将对一名警员在旺角冲突中的开枪行为进行调查，以确认这名警员的行为是否恰当。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_zika_china" target="bbc-mirror">中国确认首名兹卡病毒感染者 为亚洲首例</a>
 </h2>
 <p>中国官方于周二确认一例输入性兹卡（Zika）病毒感染病例，这也是亚洲首例兹卡病例。该患者发病前曾有委内瑞拉旅行史，后途经香港和广东深圳入境中国。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160209_north_korea_satellite" target="bbc-mirror">韩国国防部称朝鲜所发射卫星已进入轨道</a>
 </h2>
 <p>在朝鲜发射卫星之后，联合国安理会召开紧急会议，强烈谴责了朝鲜的行动，并且表示将对朝鲜采取新的制裁措施。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160209_fooc_russian_sweden" target="bbc-mirror">记者来鸿：俄国兴风作浪 瑞典亲近北约</a>
-</h2>
-<p>克里姆林宫在波罗的海频频出招，下步棋难以预测。面对强邻，自己的军队又令人“脸红”，瑞典反思中立，步步亲近北约。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
