@@ -17,6 +17,74 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HsWP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜的"反制裁手腕"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）负责监控制裁朝鲜的专家表示，平壤仍在向中东国家继续出口同弹道导弹有关的部件、做军火生意以及将有关原材料运到非洲。该专家小组撰写的一份报告显示，朝鲜之所以能够规避制裁的原因是在贯彻联合国制裁平壤决议的过程中漏洞百出。2006年朝鲜进行第一次核试验以来，联合国193个成员国一共出台了4项制裁决议。 </p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E8%A2%AB%E9%87%91%E6%AD%A3%E6%81%A9%E6%8C%9F%E6%8C%81%E7%9A%84%E4%B8%AD%E5%9B%BD/a-19036316" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：被金正恩挟持的中国</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>《南德意志报》指出，金正恩的所作所为都经过冷静计算，而担忧朝鲜政权垮台的中国在某种程度上可说是受到金正恩的挟持。另外，中国企业在西方大肆采购也是本期德语媒体关注的话题。 (09.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%9F%A9%E5%9B%BD%E6%88%96%E5%85%81%E8%AE%B8%E7%BE%8E%E5%9B%BD%E9%83%A8%E7%BD%B2%E8%90%A8%E5%BE%B7%E5%AF%BC%E5%BC%B9%E9%98%B2%E5%BE%A1%E7%B3%BB%E7%BB%9F/a-19034873" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">韩国或允许美国部署"萨德"导弹防御系统</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>朝鲜发射卫星后，美韩均对这一行径作出快速反应。五角大楼表示将尽快落实在韩国部署导弹防御系统事宜。 (09.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E8%87%AA%E7%A7%B0%E5%8F%91%E5%B0%84%E5%9C%B0%E7%90%83%E8%A7%82%E6%B5%8B%E5%8D%AB%E6%98%9F%E5%BC%95%E5%91%A8%E8%BE%B9%E5%9B%BD%E5%AE%B6%E4%B8%8D%E5%AE%89/a-19031904" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜自称发射地球观测卫星引周边国家不安</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据韩联社报道，朝鲜当地时间周日上午发射了一枚远程火箭。美日韩三国要求联合国安理会召开紧急会议，讨论朝鲜发射“远程火箭”一事。 (07.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+这个专家小组还称，贯彻决议为何不利有诸多原因，其中包括"缺乏政治意愿"、国家层面缺乏立法、对安理会决议缺乏理解以及重视不够。他们认为，报告以及它的结论就"制裁机制的基本有效性"提出重大质疑。</p>
+<p>
+这份专家报告已送交联合国安理会，这一层面上，美国正同中国一道起草新一轮制裁朝鲜决议的文本。本次制裁的原因是平壤于今年1月6日进行了核试验。上周日（2月7日）朝鲜发射观察卫星后，安理会举行紧急会议呼吁采取"新的制裁得力措施"。朝鲜自称的卫星发射在外界看来是测试其远程导弹的运载和发射能力。安理会成员国认为朝鲜的最新动作是"不可原谅的挑衅"并呼吁禁止测试危险的弹道导弹技术。</p>
+<p>
+专家在报告中称，平壤利用的绕过制裁的非法方式包括，在外国企业安插间谍并利用外交人员的免检身份以及滥用商业伙伴关系等。报告举例写道，朝鲜海洋管理公 司（Ocean Maritime Management Company Ltd.）一直通过运营悬挂外国国旗的船只、使用外国船名、重新注册公司、为外国船只招揽水手等手段，暗中进行着非法生意，而这一切让2014年就生效的 联合国制裁决议形同虚设。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19037497/19036708" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19036708_404,00.jpg" alt="Nordkorea startet Atomreaktor neu" title="朝鲜周二宣布重启核反应堆"></a>
+<p>朝鲜周二宣布重启核反应堆</p>
+</div> <p>
+<strong>日韩分别出台单方面制裁措施</strong></p>
+<p>
+受到西方盟友以及日本、韩国的支持，美国希望新一轮更为严格的制裁措施伤及朝鲜的经济运行能力。周二，日本首相安倍同韩国总统朴槿惠都向美国总统奥巴马表示支持对平壤的新制裁。不过，外交官则认为，平壤的盟友以及该国在安理会的保护国中国会千方百计阻止出台经济制裁措施，因为它将导致平壤的经济全线崩溃。这一背景下，韩国总统府发表声明称，朴槿惠总统同奥巴马总统认为有必要在联合国框架外对朝鲜采取制裁。</p>
+<p>
+周三，日本方面已经宣布将进一步加强对朝鲜的制裁。具体措施包括：禁止向朝鲜汇款(低于10万日元且用于人道救援目的的款项除外)、加强针对朝鲜的旅行限制，并禁止一切朝鲜船只停泊日本港口。即便是出于人道救援目的，朝鲜船只也不将不被允许在日本港口停泊。而停靠过朝鲜港口的第三国船只，停泊日本港口也将受到限制。日本内阁官房长官菅义伟同时也强调，虽然加强了制裁，但是谈判的大门依然打开，以解决困扰两国多年的日本人质问题。</p>
+<p>
+2014年7月，日本曾经一度松动对朝鲜的制裁，起因则是平壤同意重开日本人质问题谈判。</p>
+<p>
+韩国方面周三也宣布，完全关闭南北共同经营的开城工业园。该工业基地位于朝韩分界线以北约10公里处，驻有约124家韩国企业，雇佣了5.3万名朝鲜员工。2004年开始运营以来，经历过朝鲜核试验、导弹试验、海上炮击等多次危机，但之前从未被彻底关闭过。韩国政府在声明中说，韩国除了关闭开城“别无选择”，它必须采取“非常措施”来促使朝鲜放弃其核计划。韩国政府还称，多年来，向开城注入的资金最终都被朝鲜用于研发核武器以及弹道导弹。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HsZE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：德国的铁路信号系统“其实很可靠”</a>
 </h2>
 <p>
@@ -351,7 +419,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HsSU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"学民思潮"成员涉嫌参与旺角冲突被捕</a>
 </h2>
@@ -873,35 +941,6 @@ rechts
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HrtF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">全球股市阴云密布</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）本周一（2月8日）全球股市都遭到重压。周二，东京股市持续大跌。日经指数跌幅达到5.4%。当日大盘曾一度跌至16025.94点，几乎接近今年1月21日达到的谷底。日本股市大跌的主要原因是对全球经济景气欠佳以及金融业稳定性的担忧。</p>
-<p>
-另外，交易员称，日元高汇率也是影响股市表现的一个重要因素。日元升值加重了日本出口的负担，东京政府以及日本央行不得不通过大量发行货币的方式压制日元汇率，刺激经济增长。</p>
-<p>
-日本财务大臣麻生太郎就周二美元兑日元汇率再次下跌的情况表示："这显然说明此间曾出现过大量货币流动的现象。"再加上日本发行的10年期国家债券利率跌至负利率，这些都是目前金融市场状况反常的标志。</p>
-<p>
-中国由于正逢春节，本周股市休市一周。</p>
-<p>
-<b>美国和欧洲的担忧</b></p>
-<p>
-本周已，欧洲股市特别是金融板块跌幅惨重，其中主要的原因是市场对经济景气的担忧，以及能源市场有可能出现的信贷亏缺导致的不安情绪。德国DAX指数一天之内跌幅达到3.3%，收盘于8979.36点，是自2014年10月以来首次跌破9000点心理安全点。</p>
-<p>
-美国石油天然气巨头Chesapeake周一盘中暴跌40%，跌至1.71美元，已经为其重组破产准备相关事宜。Chesapeake股票的暴跌给市场制造大量不安情绪。外汇报价商英国CMC Markets公司分析师施坦策尔（Jochen Stanzl）说："目前世界经济状况虚弱，油价暴跌，所以市场对银行业稳定的担忧就与日俱增。这些都容易让人们回想起金融危机。"</p>
-<p>
-<b>油价维持最低价格</b></p>
-<p>
-投资人担心油价持续下跌可能会引起多米诺反应。许多石油和天然气公司都负债累累。去年，美国40%的石油公司宣布破产。股市投机商们担心，银行最终可能会面临一堆呆赖坏账。周一市场上传来Chesapeake准备重组破产的消息，更是激起了股市的不安。</p>
-<p>
-由于目前股市出现的激荡不断，投资人们希望美联储更为谨慎地出台新的货币政策。上周欧元兑美元涨至3个月来最高水平，1欧元兑换1.1243美元。周一晚间跌回1欧元兑换1.1156美元。周二再次出现小幅回升，1欧元兑换1.1208美元。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
