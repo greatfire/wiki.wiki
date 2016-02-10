@@ -87,13 +87,13 @@
 </h2>
 <p>东京股市周三（2月10日）延续前一日跌势，日经平均指数跌破15个月前的16000大关，较周二跌372点，跌幅为2.31%。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_japan_stock" target="bbc-mirror">东京股市连跌 日经失守15个月大关</a>
 </h2>
 <p>东京股市周三（2月10日）延续前一日跌势，日经平均指数跌破15个月前的16000大关，较周二跌372点，跌幅为2.31%。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_skorea_nkorea_industrial_park" target="bbc-mirror">韩国停止与朝鲜共同经营的开城工业园区</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>美国佛蒙特州参议员伯尼·桑德斯刚刚在新罕布什州的民主党总统候选人初选中击败劲敌希拉里。BBC中文网为您介绍这位美国政坛人物。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160210_fooc_rhinos" target="bbc-mirror">记者来鸿：偷猎的下场—格杀勿论就地正法</a>
 </h2>
