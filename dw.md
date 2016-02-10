@@ -60,7 +60,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HtVn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北约将在东欧扩大军力部署抵御俄罗斯</a>
 </h2>
@@ -108,7 +108,7 @@
 法国媒体猜测，目前的环境部长、总统奥朗德的前女友罗亚尔(Ségolène Royal)将接任法比尤斯，出任外交部长。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HskM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“朝鲜将进行更多核试验”</a>
 </h2>
@@ -638,7 +638,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HsSU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">小贩再现旺角</a>
 </h2>
