@@ -48,7 +48,7 @@
 </h2>
 <p>SPAM 一直听说文宣部门和今上不对付，我觉得这不是传言……</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3940911009891699" target="freeweibo-mirror">#随思随行# 学习了，本来看到全国人大向政治ju汇报工作我还…</a>
 </h2>
