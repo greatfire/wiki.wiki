@@ -17,6 +17,65 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HsSa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">特朗普同桑德斯是美国第二场州选举赢家</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国多个电视台在投票站关闭不久后便做出宣布，代表右翼民粹主义的巨富特朗普同左翼参议员桑德斯分别在共和党和民主党阵营中战胜对手，成为当晚的赢家。这场选战并不具悬念，与投票前各家民意测验的结果相吻合。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E9%80%89%E4%B8%BE%E8%B7%9F%E7%9D%80%E6%84%9F%E8%A7%89%E8%B5%B0/a-19036428" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：选举跟着感觉走</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国大选的初选关键何在？不是具有现实意义的方案，而是情感说了算。德国之声评论员Ines Pohl认为，这让选情捉摸不定。 (09.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E9%80%89%E6%B0%91%E4%B8%BA%E4%BD%95%E7%9C%8B%E5%A5%BD%E7%89%B9%E6%9C%97%E6%99%AE%E6%A1%91%E5%BE%B7%E6%96%AF/a-19035282" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国选民为何看好特朗普、桑德斯</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>许多美国人相信，只有像特朗普和桑德斯这样的"圈外人"才能重整腐败的政治体制。德国之声记者走访了周二举行初选的新罕布什尔州的选民。 (09.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%8B%E9%B2%81%E5%85%B9%E5%9C%A8%E8%89%BE%E5%A5%A5%E7%93%A6%E5%B7%9E%E9%A2%84%E9%80%89%E4%B8%AD%E5%87%BB%E8%B4%A5%E7%89%B9%E6%9C%97%E6%99%AE/a-19017702" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">克鲁兹在艾奥瓦州预选中击败特朗普</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国共和党总统竞选人克鲁兹宣布击败特朗普，赢得艾奥瓦州共和党党内预选。克鲁兹和特朗普获得票数支持率分别为28%和24%。而民主党候选人希拉里·克林顿只以微弱的优势胜出桑德斯。 (02.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+克林顿认输</p>
+<p>
+在这个位于美国东北部的小州，民主党总统参选人桑德斯以明显优势击败党内政敌、前第一夫人、前国务卿希拉里·克林顿。一周前在艾奥瓦举行的第一场州选举中，克林顿以极其微弱的优势战胜了桑德斯。当地时间周二晚关闭选举站之后，当统计选票进行到66%时，情势已不容逆转，选民将60%的选票投给了桑德斯，而克林顿的支持率只有38%。这一优势是此前的民意测验也未能预料。</p>
+<p>
+克林顿当即给桑德斯打去电话，祝贺其胜出并承认自己的失败。此时的克林顿已将目光投向了南卡罗来纳州和内华达州。今年3月还将举行数场州级初选，克林顿的选举总管穆克（ Robby Mook）说，那些州不太偏僻，将能够反映出民主党党内的多样性，"总统候选人的提名极有可能不是在2月、而是在3月举行。"</p>
+<p>
+对克林顿而言这一在新罕布什尔州的失败仍然惨痛。2008年那次出征白宫时，初选时败于现任总统奥巴马，但在新罕布什尔州，奥巴马却输给了克林顿。</p>
+<p>
+<b>特朗普优势明显</b></p>
+<p>
+在共和党一方，特朗普的优势则更为明显，得到34%的支持率，遥遥领先于第二位的卡西奇（John Kasich）的16%。接下来并列第三位的是杰普·布什（Jeb Bush）和克鲁兹（Ted Cruz），得票率均为12%。一周前，克鲁兹是艾奥瓦的赢家，这回却跌出第三名。</p>
+<p>
+美国州一级的初选将持续到今年夏季。这类选举对党内总统候选人的产生有直接影响，因为在州选举中，民主党与共和党都对参加党代会的成员人数做出决定，这些党代表投票表决党内总统候选人。正式提名党内总统候选人的党代会将于今年夏季举行。选举总统的最终投票日是11月8日。现任总统奥巴马因连任两届总统，按照美国宪法不能再次参选。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HsSU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"学民思潮"成员涉嫌参与旺角冲突被捕</a>
 </h2>
 <p>
@@ -44,7 +103,7 @@
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hro2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">旺角骚乱隔日 香港烟花汇演如期举行</a>
 </h2>
@@ -788,56 +847,6 @@ rechts
 就在默克尔和达武特奥卢举行会晤期间，有两艘载有难民的船只在土耳其爱琴海海域沉船，据称至少有38人溺水丧生，其中包括11名儿童。默克尔和达武特奥卢决定应该派遣北约打击土耳其和希腊海域海上人贩的行动。默克尔表示，本周即将召开的北约防长会议将会讨论这一议题。并加强土耳其边防力量与希腊以及欧洲边境管理局（Frontex）的合作。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hriq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾地震：黄金救援时间将尽 100余人受困</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）台湾南部2月6日凌晨发生里氏规模6.4级大地震，台南地区受到重创。位于台南市永康区的"维冠大楼"在地震后倒塌，救援工作至今已经持续逾60个小时。救难人员周一午后又救出一名8岁女童以及28岁的越南籍女子，搜救团队因此士气大振。台南市消防局统计，截至当地时间周二凌晨，死亡人数上升至42人，伤者逾500人。此次地震的罹难者多数来自维冠大楼，另外有两名台南归仁区民众分别因为水塔压伤和遭仓库货物砸伤而死亡。维冠大楼中还有100余人受困。</p>
-<p>
-台湾中央社报道，周一晚间救难队已经开始动员重机具协助开挖，希望能打出救援通道。台南市长赖清德在灾区现场表示，由于许多人可能受困于倒塌大楼的最底部，时间拖延越久，受困者的生还希望便越少，而当前的人力及有限的机械已无法进行更深入的救援行动，因此晚间动用重机具作业。《苹果日报》报道称，部分家属认为救灾的黄金72小时未到，重机具开挖可能导致石块崩落减少受困者生存机会，但赖清德澄清启动重机具不是放弃救援，而是借此执行减重、减压，开发新的救援空间。台湾媒体报道，搜救人员夜间出动重机具挖掘后探测到生命迹象，再次暂停机械作业。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19034424/19034415" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19034415_401,00.jpg" alt="Taiwan Erdbeben Rettung von Überlebenden" title="维冠大楼中还有100余人受困"></a>
-<p>维冠大楼中还有100余人受困</p>
-</div> 
-<p>
-<b>"豆腐渣工程"?</b></p>
-<p>
-台湾下届总统蔡英文周一取消向民众发放红包的行程，前往台南当地医院探视地震伤者，并肯定中央及地方救灾效率。蔡英文还指出，未来的施政优先项目将是强化建筑防灾能力，推出大规模都市更新计划。</p>
-<p>
-台湾总统马英九周一上午也搭乘总统专机前往台南慰问伤患。他认为，虽然灾害的黄金救援时间为72小时，但只是参考，并非绝对标准。他以10多年前的"921大地震"为例，强调不到最后关头绝不放弃救援。马英九也表示，经历此次灾害后，将彻底检讨及修改相当规范。为避免影响救灾，马英九及蔡英文皆未前往灾区视察。</p>
-<p>
-屋龄22年的维冠大楼倒塌引起外界质疑，该楼是否为偷工减料的"豆腐渣工程"。搜救人员发现，维冠大楼的梁柱和地板层中有沙拉油桶及保丽龙等填充物。但专家指出，建筑界中经常使用沙拉油桶等为装饰柱或装饰墙塑形以增加美观，以免建筑物过重，因此是否偷工减料必须看大楼的结构图才能断定。</p>
-<p>
-中央社周六引述台湾内政部长陈威任表示，该栋大楼的建商维冠建设公司与承造的大信工程公司皆已不存在，只有负责设计的建筑事务所尚在，救灾工作告一段落后将调查责任归属。台南地检署目前已经对维冠大楼倒塌案立案展开调查。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19034424/19034413" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19034413_401,00.jpg" alt="Taiwan Erdbeben Rettung von Überlebenden" title="救难工作自地震发生持续至今"></a>
-<p>救难工作自地震发生持续至今</p>
-</div> 
-<p>
-<b>台南市大停水 瓶装水脱销</b></p>
-<p>
-一名住在台南市区的民众向德国之声介绍地震发生情形时表示，"26地震"的震感比1999年"921大地震"时更强烈，周五凌晨地震发生时住宅内天摇地动，许多物品砸落地面，当时他与妻子立刻拿着"防灾背包"逃出家门口。他表示，由于台湾各地经常发生小规模地震，一般都是先"静观其变"才决定是否逃离室内，"但此次的地震震度之大，真的让人强烈感觉可能会没命"。</p>
-<p>
-1999年9月21日台湾中部山区发生里氏（台湾称芮氏）规模7.3级地震，震央约在南投集集县境内。该场地震在全台湾造成逾2400人死亡，许多楼房坍塌。自此之后，台湾民众的地震防灾意识有所加强。台湾内政部、地方政府、学校等单位近年宣导呼吁民众加强防灾意识，在家中随时准备地震防灾背包。所谓的防灾背包内装的是在灾难发生时能紧急携带逃命的物品，一般包括重要证件、干电池、小型收音机、饮用水、干粮、口罩、求救示警用的哨子、保温毯，手电筒等照明用品、工作手套、简易医疗用品以及现金。</p>
-<p>
-由于2月6日的地震造成台南市大停水，最快2月14日才能恢复供水，当地民众纷纷到超市中抢购饮用水。台湾媒体报道称，台南多家小卖场、加油站等商店所贩卖的桶装水和瓶装水已被抢购一空。中央灾害指挥中心副指挥官林慈玲表示，消防署及国防部已经调度水车支援无法正常供水地区。</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
