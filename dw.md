@@ -17,6 +17,52 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hskd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：旺角骚乱与鱼蛋革命</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）香港旺角街头周二凌晨发生激烈骚乱，多家德语媒体周三纷纷关注了这一事件。瑞士《新苏黎世报》在一篇署名文章中指出，旺角新年骚乱的背后隐藏着本土派对北京的不满情绪。</p>
+<p>
+文章介绍道，骚乱的起因是香港警方在旺角因公共卫生问题取缔无牌小贩。当地时间约晚间9时，街头的小贩们在本土派团体"本土民主前线"成员陪伴下回到现场，与有关当局人员展开交涉。与此同时，越来越多警察出现在旺角。示威者以花盆、砖头和玻璃瓶投掷安全人员，警方则以胡椒喷雾和警棍应对，在示威者试图攻击倒地的警察时，警方共对空鸣枪两次，最终演变成严重警民冲突。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19038379/19037459" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19037459_404,00.jpg" alt="China Straßenküche in Hongkong" title="事件的导火索是警方在旺角取缔无牌小贩"></a>
+<p>事件的导火索是警方在旺角取缔无牌小贩</p>
+</div> 
+<p>
+作者指出："打击违反卫生规定的无牌摊贩只是这场骚乱的表面原因。'本土民主前线'是一个新成立的团体，其成员主要是90后。他们致力于争取香港从中国独立，并希望至少能减少北京对这个昔日英国殖民地的影响力。"</p>
+<p>
+"香港民众对于北京的统治越发感到恐惧。中国掌权者以及民主运动支持者之间的鸿沟越来越深，这点从去年夏天便可见端倪，当时双方无法就2017年香港特首普选的方式达成共识。过去几周内，北京再一次使外界对'一国两制'的口号生疑。五名香港禁书书店书商的失踪清楚显示，中国掌权者的触手能伸得多远。目前已知这五人都被中国安全机构带走并在其掌控中。"</p>
+<p>
+文章最后写道："前天的骚乱是否能再次吹起民主运动之风令人怀疑。它倒是给北京一个采取更强硬手段的理由。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19038379/19034587" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19034587_401,00.jpg" alt="Hongkong Proteste" title="旺角新年夜发生严重警民冲突"></a>
+<p>旺角新年夜发生严重警民冲突</p>
+</div>
+<p><br><b>香港人的"鱼蛋革命"</b></p>
+<p>
+《南德意志报》周三在政治栏目发表了题为"鱼蛋革命"（Fischbällchen-Revolution)的署名文章，关注香港旺角事件以及民众对政府的不满。"旺角在2014年已经是暴力骚乱的发生地。一群显然是受到指示的打手在旺角攻击一个'占中'示威者营地。当时这场所谓的雨伞运动占领了香港市中心街道和广场。他们要求政府，尤其是北京当局,实现特首直选。北京态度强硬，最终示威者落败。自此之后，许多香港市民对当地政府以及北京不断的介入越发不满。由北京钦点的选举委员会所选出的特首梁振英是最不受欢迎的香港行政长官之一。他不仅被视为北京的爪牙，也被认为是香港企业界大亨的代表。 "</p>
+<p>
+作者指出，梁振英政府近日才因为任命亲北京人士担任香港大学校委会主席登上媒体头条。此外，梁振英也被指责在五名香港书商失踪后缺乏作为。</p>
+<p>
+"批评者指责梁振英和香港警方，未认真处理五名香港公民下落不明一事，书商李波甚至是在香港失踪，疑似遭到中国特务绑架。旺角骚乱事件在社交媒体上被称为'鱼蛋革命'，因为这是旺角夜市中最受欢迎的小吃。"</p>
+<p>
+文章最后提到，一则被广为转发的推文以四格连环画讽刺警方，第一和第二格画的分别是李波和一名耸肩说"无能为力"的警察，接下来的两格画则是一碗鱼蛋和一群防暴警察，警察上方写着"出尽全力！"，讽刺警方对李波无能为力，对小市民鱼蛋却全力镇压。</p>
+<p>
+<i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i><i>]</i></p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HsYN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴伐利亚火车对撞疑似“人为错误”</a>
 </h2>
 <p>
@@ -47,7 +93,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HsfD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民危机：北约讨论参与打击偷渡</a>
 </h2>
@@ -480,7 +526,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HsSU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"学民思潮"成员涉嫌参与旺角冲突被捕</a>
 </h2>
@@ -839,81 +885,6 @@ meig（德国之声中文网）在周二（2月9日）公布的政府2017年度�
 在孟加拉国家美术馆举办的达卡艺术峰会是该国最知名的艺术展，展出了约300名南亚艺术家的作品。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hs1m?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">抢险在继续 希望在消失</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）台湾台南市2月6日发生6.4级地震后，截止到9日当地时间中午，死亡人数已累计上升至41人，其中在维冠大楼遇难的人数为39人，伤者人数超过500，目前仍有109人失联。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E5%9C%B0%E9%9C%87%E9%BB%84%E9%87%91%E6%95%91%E6%8F%B4%E6%97%B6%E9%97%B4%E5%B7%B2%E8%BF%87-100%E4%BD%99%E4%BA%BA%E5%8F%97%E5%9B%B0/a-19034424" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾地震：黄金救援时间已过 100余人受困</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾南部发生严重地震，救灾的黄金72小时在周二凌晨告终，目前仍有100余人失联。救援人员周一夜间动用重型机具开挖，开发新的救援空间，以深入倒塌的大楼内寻找生还者。 (08.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E5%9C%B0%E9%9C%87%E7%BB%B4%E5%86%A0%E6%98%AF%E9%97%AE%E9%A2%98%E5%A4%A7%E6%A5%BC/a-19032820" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾地震：“维冠”是问题大楼？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾地震发生两天后，死亡人数已上升到37人。周一（2月8日）仍有幸存者从受创最严重的维冠大楼废墟中获救。台媒称，100多名失联者中的大多数仍被压在"维冠"底部。台南当局宣布，将启动对维冠大楼建筑质量的调查。 (08.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E5%8A%A0%E7%B4%A7%E9%9C%87%E5%90%8E%E6%95%91%E6%8F%B4%E5%B7%A5%E4%BD%9C/a-19032253" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾加紧震后救援工作</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周六台湾南部发生里氏6.4级的地震后，在灾难中遇难的人数仍在增加。在台南市倒塌的维冠金龙住宅楼中发现的遇难者数量截至发稿已经升至27人。这是这次地震中台南市倒塌最严重的大楼。 (07.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%B0%E9%9C%87%E9%87%8D%E5%88%9B%E5%8F%B0%E6%B9%BE-%E6%8F%B4%E6%95%91%E7%B4%A7%E5%BC%A0%E8%BF%9B%E8%A1%8C/a-19031274" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">地震重创台湾 援救紧张进行</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾南部周六凌晨发生里氏6.4级地震，引发多地大楼倾斜或倒塌。据台湾中央社消息，截至目前，死亡者已增至15人，480多人受伤，超过140人失踪。强震造成的停水、停电导致全台40万用户生活受困。 (06.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-虽然灾难发生后72小时的黄金救生期已过，台湾政府仍在尽最大努力在灾区进行抢险。</p>
-<p>
-仅从屋龄为22年的维冠大楼，救援人员救出210多人。该楼有16层，是台南市高层建筑在此次地震中全盘倒塌的唯一高楼。抢险队认为，大楼内还掩埋着失联的受灾者。</p>
-<p>
-<b>生还希望的消失 </b></p>
-<p>
-台南市长赖清德已下令动用重型机械深入受灾地区。他于周二在受灾现场表示，灾难发生后即将进入第73个小时，"受灾家属越发担心，从而也对救援寄予更大希望，他们希望有新的救援行动"。</p>
-<p>
-一名妇女对赖清德说，"我们家还有三口人被埋在里面。"当赖清德市长就援救进展作简短汇报时，多次被人们的愤怒声和呼号打断。一名在场的男性说，"你总在让我们等待，而我们只能从媒体上得到救灾的最新进展，可消息相互矛盾。我们简直要崩溃了。"另一人能说，"我对救援队失去了希望和信心。如果里面的人活着出来，那是奇迹。我希望对他们来说一切快一点过去，不要磨难太久。"</p>
-<p>
-动用重型机械的指令已被多次推迟。期间，救灾人员在倒塌大楼的上半部分多次发现了生命的迹象。</p>
-<p>
-周二当天，台南救灾还在高速进行时，台湾东部又发生了4.9级地震，但没有生命损失 。</p>
-<p>
-<b>柯文哲：台北发生这种级别的地震将是大问题</b></p>
-<p>
-救灾的同时，台湾警方就维冠大楼倒塌一事开始立案调查。在倒塌的废墟中，人们发现了建筑材料里有沙拉油桶和泡沫塑料，怀疑"豆腐渣工程"导致人为惨剧。</p>
-<p>
-台南地震也引发了台北市政府的思索。该市市长柯文哲对记者表示，台北市的城市现代化建设必须要有更大的決心，短期內市府也预计会推出台北市有关的战略方案。"如果台北市发生6级以上地震，的确是一个大问题。"</p>
-<p>
-台湾岛位于两大地质板块交界的附近，是地震的多发地带。台湾中央气象局发布资料认为，该岛每年可能发生一次灾害性地震。最近数十年以来，台湾于1999年9月发生的7.6级地震造成的伤害最为严重，有2400余人遇难。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 
 </p>
 <p>
