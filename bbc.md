@@ -69,7 +69,7 @@
 </h2>
 <p>香港警方周二（2月9日）表示，其已经逮捕了61名涉嫌昨晚与警方冲突的人士。这其中，52人为男性，9人为女性。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160209_sugar_daddies_app" target="bbc-mirror">手机应用公司：“25万”英国学生登记“求包养”</a>
 </h2>
