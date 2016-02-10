@@ -69,7 +69,7 @@
 </h2>
 <p>台南地震“维冠大楼”伤亡重大。台南地检署怀疑“偷工减料”，原建商三人收押禁见。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160209_hk_riots_arrest" target="bbc-mirror">香港旺角冲突后续：52男9女以不同罪名被捕</a>
 </h2>
