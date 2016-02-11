@@ -21,7 +21,7 @@
 </h2>
 <p>检控官说，汉宁曾在位于纳粹占领区波兰的奥斯维辛集中营接收犹太人囚犯，并且可能押送一些囚犯走进毒气室。</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160211_coc_hk_social_conflict" target="bbc-mirror">大家谈中国：子弹、鱼蛋与社会冲突</a>
 </h2>
