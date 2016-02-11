@@ -21,7 +21,13 @@
 </h2>
 <p>来自香港的报道说，周四（11日）晚间警察和民众在旺角行人专用区发生冲突，至少3人受伤。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_nato_aegean_sea_migrants" target="bbc-mirror">北约向爱琴海派遣军舰阻截人口偷运</a>
+</h2>
+<p>北约宣布派出由德国指挥的常设海军第二集团的五艘军舰到爱琴海，协助希腊和土耳其对付偷运人口团伙。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_hk_search_weapons_recycling" target="bbc-mirror">香港环保组织：警方检获“武器”实乃回收物</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>沙特阿拉伯官员周四（2月11日）说，该国南部吉赞省的一名教师开枪打死了至少六名同事。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_tw_earthquake_rescue" target="bbc-mirror">台湾台南地震已超过132小时仍有59人被困</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>控罪书指，他们违反香港法例第245章公安条例第19（2）条，于2016年2月8日至9日凌晨，在旺角一带与其他人士参与暴动。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160211_england_junior_doctor_strike" target="bbc-mirror">英格兰罢工医生拒绝政府新提议</a>
-</h2>
-<p>英格兰初级医生们拒绝了政府在薪酬上的让步，并表示英政府的最新提议还不够。 如果双方僵持不下无法解决争议，英政府将会宣布新的医生合同。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
