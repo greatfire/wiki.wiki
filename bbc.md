@@ -21,13 +21,13 @@
 </h2>
 <p>发生在墨西哥北部一座监狱的骚乱和大火已经造成数十人死亡。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_china_us_india_south_sea" target="bbc-mirror">中国就美印南海联合巡逻建议发出警告</a>
 </h2>
 <p>中国外交部发言人对有关美国和印度正在讨论在南中国海进行联合海军巡逻的报道做出回应说，区域外国家的介入会威胁地区和平。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_saudi_killer" target="bbc-mirror">沙特一名教师开枪打死六名同事</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>台湾台南里氏规模6.4强烈地震，造成“维冠金龙大楼”倒塌，至当地时间11日20时止，已有65死59仍失踪。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160211_explainer_bernie_sanders" target="bbc-mirror">美国大选中的“怪咖”：伯尼·桑德斯</a>
 </h2>
