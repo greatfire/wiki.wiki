@@ -433,6 +433,60 @@ rechts
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1HtaW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">旺角骚乱37人出庭应讯后获准保释</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周四（2月11日）上午，被香港警方落案起诉的37人在九龙城裁判法院出庭应讯。控罪指，被告在2016年2月8日晚至2月9日凌晨在旺角一带参与暴动。</p>
+<p>
+根据香港《公安条例》第19条，触犯暴动罪者最高可判刑10年。</p>
+<p>
+据通讯社消息，37名被告在出庭应讯后全部获准保释，其中一人被改控“参与非法集结罪”。下场听证会将于4月初举行。据报道，另外一名15岁的被告已经于周三晚获得保释，他周五将在少年法庭出庭应讯。</p>
+<p>
+在64名被拘捕者中，另有16人被获准取保候审，10人仍被扣留配合调查。</p>
+<p>
+<strong>法院大楼前一片混乱</strong></p>
+<p>
+在九龙城裁判法院大楼前，大量媒体及社会人士集结此地，形势一度混乱。支持者们试图为被告们打伞、用衣服遮头，避免其在媒体曝光。一些被告头部带伤，应是在骚乱中受的伤。</p>
+<p>
+“一名便衣警察打了他胸部三次”，一名律师在谈到他17岁的当事人时说。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19041596/19034585" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19034585_404,00.jpg" alt="Hongkong Proteste" title="2月9日凌晨的旺角"></a>
+<p>2月9日凌晨的旺角</p>
+</div> <p>
+香港旺角周二（2月9日）凌晨发生激烈警民冲突。数百名本土派示威者因为不满警方驱逐无牌熟食小贩，与警方发生冲突，造成多人受伤。</p>
+<p>
+香港商业电台的报道称，旺角骚乱被捕者中至少有6名是大学生：其中港大3人、公开大学1人、中大2人。</p>
+<p>
+<strong>“事件源于政治压迫”</strong></p>
+<p>
+港大学生会在随后发表的一份声明中称，有被捕同学多次被搜身。警方在不提供任何理由的情况下，将学生脱光搜身，被捕后遭警方踢背部。学生会质疑警方的做法，认为"事件源于专制政权压迫。"</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19041596/19035020" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19035020_404,00.jpg" alt="Hong Kong Krawalle nach Razzia" title="骚乱过后的旺角街头"></a>
+<p>骚乱过后的旺角街头</p>
+</div> <p>
+被捕大学生中还包括就读中大的"学民思潮"成员--22岁的林淳轩。据称，林淳轩周三（2月10日）本打算去台湾，在香港机场离境时被警方扣查，警方随即对其住所进行搜证，但因当时警方没有搜查令，仅在其家中逗留十分钟。</p>
+<p>
+周三傍晚，在取得正式搜查令后，警方再次带林淳轩返回其住所搜证，并带走一些证物。</p>
+<p>
+警方至今拘捕的64人中，除涉及暴动罪，也有人涉嫌非法集结、袭警、阻碍公务、藏有攻击性武器和公众地方行为不检等。旺角骚乱是2014年"占中"行动以来最激烈的警民冲突。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HtaW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">旺角骚乱38人被控暴动罪出庭应讯</a>
 </h2>
 <p>
@@ -818,74 +872,6 @@ Rüdiger Frank是维也纳大学东亚学教授，也是韩国朝鲜大学和首
 目前美国的一部分AWACS飞机在叙利亚和伊拉克执行协助打击"伊斯兰国"恐怖武装的任务，华盛顿希望盟国能派遣同类飞机到美国本土，这样美国就可以派更多的飞机前往中东。如果北约同意这样作，德国也有可能派飞机和人员到美国，不过这不同于德国士兵参与叙利亚军事行动，不需要德国联邦议院表决批准。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HsWP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜的"反制裁手腕"</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）负责监控制裁朝鲜的专家表示，平壤仍在向中东国家继续出口同弹道导弹有关的部件、做军火生意以及将有关原材料运到非洲。该专家小组撰写的一份报告显示，朝鲜之所以能够规避制裁的原因是在贯彻联合国制裁平壤决议的过程中漏洞百出。2006年朝鲜进行第一次核试验以来，联合国193个成员国一共出台了4项制裁决议。 </p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E8%A2%AB%E9%87%91%E6%AD%A3%E6%81%A9%E6%8C%9F%E6%8C%81%E7%9A%84%E4%B8%AD%E5%9B%BD/a-19036316" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：被金正恩挟持的中国</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>《南德意志报》指出，金正恩的所作所为都经过冷静计算，而担忧朝鲜政权垮台的中国在某种程度上可说是受到金正恩的挟持。另外，中国企业在西方大肆采购也是本期德语媒体关注的话题。 (09.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%9F%A9%E5%9B%BD%E6%88%96%E5%85%81%E8%AE%B8%E7%BE%8E%E5%9B%BD%E9%83%A8%E7%BD%B2%E8%90%A8%E5%BE%B7%E5%AF%BC%E5%BC%B9%E9%98%B2%E5%BE%A1%E7%B3%BB%E7%BB%9F/a-19034873" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">韩国或允许美国部署"萨德"导弹防御系统</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>朝鲜发射卫星后，美韩均对这一行径作出快速反应。五角大楼表示将尽快落实在韩国部署导弹防御系统事宜。 (09.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E8%87%AA%E7%A7%B0%E5%8F%91%E5%B0%84%E5%9C%B0%E7%90%83%E8%A7%82%E6%B5%8B%E5%8D%AB%E6%98%9F%E5%BC%95%E5%91%A8%E8%BE%B9%E5%9B%BD%E5%AE%B6%E4%B8%8D%E5%AE%89/a-19031904" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜自称发射地球观测卫星引周边国家不安</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据韩联社报道，朝鲜当地时间周日上午发射了一枚远程火箭。美日韩三国要求联合国安理会召开紧急会议，讨论朝鲜发射“远程火箭”一事。 (07.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-这个专家小组还称，贯彻决议为何不利有诸多原因，其中包括"缺乏政治意愿"、国家层面缺乏立法、对安理会决议缺乏理解以及重视不够。他们认为，报告以及它的结论就"制裁机制的基本有效性"提出重大质疑。</p>
-<p>
-这份专家报告已送交联合国安理会，这一层面上，美国正同中国一道起草新一轮制裁朝鲜决议的文本。本次制裁的原因是平壤于今年1月6日进行了核试验。上周日（2月7日）朝鲜发射观察卫星后，安理会举行紧急会议呼吁采取"新的制裁得力措施"。朝鲜自称的卫星发射在外界看来是测试其远程导弹的运载和发射能力。安理会成员国认为朝鲜的最新动作是"不可原谅的挑衅"并呼吁禁止测试危险的弹道导弹技术。</p>
-<p>
-专家在报告中称，平壤利用的绕过制裁的非法方式包括，在外国企业安插间谍并利用外交人员的免检身份以及滥用商业伙伴关系等。报告举例写道，朝鲜海洋管理公 司（Ocean Maritime Management Company Ltd.）一直通过运营悬挂外国国旗的船只、使用外国船名、重新注册公司、为外国船只招揽水手等手段，暗中进行着非法生意，而这一切让2014年就生效的 联合国制裁决议形同虚设。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19037497/19036708" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19036708_404,00.jpg" alt="Nordkorea startet Atomreaktor neu" title="朝鲜周二宣布重启核反应堆"></a>
-<p>朝鲜周二宣布重启核反应堆</p>
-</div> <p>
-<strong>日韩分别出台单方面制裁措施</strong></p>
-<p>
-受到西方盟友以及日本、韩国的支持，美国希望新一轮更为严格的制裁措施伤及朝鲜的经济运行能力。周二，日本首相安倍同韩国总统朴槿惠都向美国总统奥巴马表示支持对平壤的新制裁。不过，外交官则认为，平壤的盟友以及该国在安理会的保护国中国会千方百计阻止出台经济制裁措施，因为它将导致平壤的经济全线崩溃。这一背景下，韩国总统府发表声明称，朴槿惠总统同奥巴马总统认为有必要在联合国框架外对朝鲜采取制裁。</p>
-<p>
-周三，日本方面已经宣布将进一步加强对朝鲜的制裁。具体措施包括：禁止向朝鲜汇款(低于10万日元且用于人道救援目的的款项除外)、加强针对朝鲜的旅行限制，并禁止一切朝鲜船只停泊日本港口。即便是出于人道救援目的，朝鲜船只也不将不被允许在日本港口停泊。而停靠过朝鲜港口的第三国船只，停泊日本港口也将受到限制。日本内阁官房长官菅义伟同时也强调，虽然加强了制裁，但是谈判的大门依然打开，以解决困扰两国多年的日本人质问题。</p>
-<p>
-2014年7月，日本曾经一度松动对朝鲜的制裁，起因则是平壤同意重开日本人质问题谈判。</p>
-<p>
-韩国方面周三也宣布，完全关闭南北共同经营的开城工业园。该工业基地位于朝韩分界线以北约10公里处，驻有约124家韩国企业，雇佣了5.3万名朝鲜员工。2004年开始运营以来，经历过朝鲜核试验、导弹试验、海上炮击等多次危机，但之前从未被彻底关闭过。韩国政府在声明中说，韩国除了关闭开城“别无选择”，它必须采取“非常措施”来促使朝鲜放弃其核计划。韩国政府还称，多年来，向开城注入的资金最终都被朝鲜用于研发核武器以及弹道导弹。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
