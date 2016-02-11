@@ -21,13 +21,13 @@
 </h2>
 <p>台湾台南里氏规模6.4强烈地震，造成“维冠金龙大楼”倒塌，至当地时间11日20时止，已有65死59仍失踪。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160211_explainer_bernie_sanders" target="bbc-mirror">美国大选中的“怪咖”：伯尼·桑德斯</a>
 </h2>
 <p>美国佛蒙特州参议员伯尼·桑德斯刚刚在新罕布什州的民主党总统候选人初选中击败劲敌希拉里。BBC中文网为您介绍这位美国政坛人物。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_auschwitz_nanning_trial" target="bbc-mirror">94岁前纳粹奥斯维辛集中营警卫出庭受审</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>新年初二在香港旺角发生警民激烈冲突，令在香港生活接近二十多年的我实在摸不头脑袋，何时让殖民、后殖民“怕死”的香港人变得如此“勇武”？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_us_ferguson_lawsuit" target="bbc-mirror">美联邦政府状告弗格森政府迫其警察改革</a>
 </h2>
