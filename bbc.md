@@ -17,17 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_tw_quake_rescue_quit" target="bbc-mirror">台湾地震：搜救传出官方排挤民间组织</a>
+</h2>
+<p>周五是台湾南部发生地震的第7天，但是却传出了民间的中华搜救总队大约300人撤离、退出救灾工作的消息。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_burma_sukyi_security" target="bbc-mirror">缅甸官方首次派遣特勤小组保护昂山素季</a>
 </h2>
 <p>在收到了死亡威胁之后，缅甸警方决定首次派遣特别小组保护该国全国民主阵线领导人昂山素季的安全。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_china_foreign_ministry_hk" target="bbc-mirror">旺角冲突：中国外交部首次表态称为暴乱</a>
 </h2>
 <p>中国外交部发言人洪磊形容旺角冲突是“由个别本土激进分离组织为主策动”的“暴乱”，并说香港“普遍谴责暴行”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_hk_mongkok_tension" target="bbc-mirror">香港旺角再传警察与民众发生冲突</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_sanction_on_north_korea" target="bbc-mirror">美日韩制裁朝鲜 平壤将切断与首尔热线</a>
 </h2>
 <p>美日韩开始单方面制裁朝鲜，朝鲜誓言将切断与韩国的两条通讯热线，并说开城工业园区现在已经成为了一个军事区域。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_sanction_on_north_korea" target="bbc-mirror">美日韩三国开始单方面制裁朝鲜</a>
-</h2>
-<p>朝鲜上周末发射“光明星4号”卫星引来国际社会一片声讨。美日韩认为朝鲜发射的是远程导弹，并开始单方面制裁朝鲜。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
