@@ -51,7 +51,7 @@
 </h2>
 <p>韩联社报道说，朝鲜人民军总参谋长、陆军大将李永吉已遭处决。路透社也表示，来自朝鲜的消息来源报告了同样的消息。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_hk_riot_linchunxuan" target="bbc-mirror">旺角冲突：学民思潮成员“被控‘暴动罪’”</a>
 </h2>
