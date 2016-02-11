@@ -51,7 +51,7 @@
 </h2>
 <p>朝鲜上周末发射“光明星4号”卫星引来国际社会一片声讨。美日韩认为朝鲜发射的是远程导弹，并开始单方面制裁朝鲜。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_hongkong_unrest_trial" target="bbc-mirror">香港旺角冲突  37人被控暴动罪受审</a>
 </h2>
