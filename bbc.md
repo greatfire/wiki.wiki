@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_auschwitz_nanning_trial" target="bbc-mirror">94岁前纳粹奥斯维辛集中营警卫出庭受审</a>
+</h2>
+<p>检控官说，汉宁曾在位于纳粹占领区波兰的奥斯维辛集中营接收犹太人囚犯，并且可能押送一些囚犯走进毒气室。</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160211_coc_hk_social_conflict" target="bbc-mirror">大家谈中国：子弹、鱼蛋与社会冲突</a>
 </h2>
 <p>新年初二在香港旺角发生警民激烈冲突，令在香港生活接近二十多年的我实在摸不头脑袋，何时让殖民、后殖民“怕死”的香港人变得如此“勇武”？</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>英格兰初级医生们拒绝了政府在薪酬上的让步，并表示英政府的最新提议还不够。 如果双方僵持不下无法解决争议，英政府将会宣布新的医生合同。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160211_hong_kong_stock_market_0211" target="bbc-mirror">香港股市开盘大跌超过4%</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_hk_riot_vendors" target="bbc-mirror">观察：香港旺角冲突为何因小贩纠纷而起？</a>
 </h2>
 <p>香港年初二凌晨爆发严重冲突，警方向示威者喷射胡椒喷雾、向天开枪示警，示威者则以砖头回击，在街道燃烧杂物，情势一发不可收拾。这场旺角骚动，可能成为香港政治的一个分水岭。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_nkorea_execution" target="bbc-mirror">“朝鲜人民军总参谋长李永吉遭处决”</a>
-</h2>
-<p>韩联社报道说，朝鲜人民军总参谋长、陆军大将李永吉已遭处决。路透社也表示，来自朝鲜的消息来源报告了同样的消息。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
