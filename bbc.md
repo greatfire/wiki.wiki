@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_burma_sukyi_security" target="bbc-mirror">缅甸官方首次派遣特勤小组保护昂山素季</a>
+</h2>
+<p>在收到了死亡威胁之后，缅甸警方决定首次派遣特别小组保护该国全国民主阵线领导人昂山素季的安全。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_china_foreign_ministry_hk" target="bbc-mirror">旺角冲突：中国外交部首次表态称为暴乱</a>
+</h2>
+<p>中国外交部发言人洪磊形容旺角冲突是“由个别本土激进分离组织为主策动”的“暴乱”，并说香港“普遍谴责暴行”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_hk_mongkok_tension" target="bbc-mirror">香港旺角再传警察与民众发生冲突</a>
 </h2>
 <p>来自香港的报道说，周四（11日）晚间警察和民众在旺角行人专用区发生冲突，至少3人受伤。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>北约宣布派出由德国指挥的常设海军第二集团的五艘军舰到爱琴海，协助希腊和土耳其对付偷运人口团伙。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_hk_search_weapons_recycling" target="bbc-mirror">香港环保组织：警方检获“武器”实乃回收物</a>
 </h2>
@@ -93,7 +105,7 @@
 </h2>
 <p>美国弗格森市一名白人警察在2014年射杀黑人少年布朗的事件曾引发严重抗议，随后进行的调查发现当地警察队伍中广泛存在着种族偏见。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_us_election_carly_fiorina" target="bbc-mirror">美共和党唯一女总统参选人宣布退出</a>
 </h2>
@@ -111,7 +123,7 @@
 </h2>
 <p>曾经两情相悦。现在芬兰好像降温，警告“我这不是天堂”；移民好像移情，高呼我的最爱是伦敦。现实与理想之差让双方警醒？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_sanction_on_north_korea" target="bbc-mirror">美日韩制裁朝鲜 平壤将切断与首尔热线</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_sanction_on_north_korea" target="bbc-mirror">美日韩三国开始单方面制裁朝鲜</a>
 </h2>
 <p>朝鲜上周末发射“光明星4号”卫星引来国际社会一片声讨。美日韩认为朝鲜发射的是远程导弹，并开始单方面制裁朝鲜。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_hongkong_unrest_trial" target="bbc-mirror">香港旺角冲突  37人被控暴动罪受审</a>
-</h2>
-<p>香港媒体披露，控罪书指，他们涉违反《公安条例》第19（2）条，于2016年2月8日至9日凌晨，在旺角一带与其他人士参与暴动。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_hongkong_unrest_trial" target="bbc-mirror">香港旺角冲突  37人被控暴动等罪受审</a>
-</h2>
-<p>控罪书指，他们违反香港法例第245章公安条例第19（2）条，于2016年2月8日至9日凌晨，在旺角一带与其他人士参与暴动。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
