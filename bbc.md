@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_eighth_harry_potter_book" target="bbc-mirror">哈利·波特舞台剧今夏首演后出版书籍</a>
+</h2>
+<p>《哈利·波特与被诅咒的孩子》舞台剧今年首演后第二天 - 7月31日出版硬底精装书籍和电子书。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_hongkong_riot_prosecution" target="bbc-mirror">香港法院将起诉涉嫌旺角骚乱暴动罪人士</a>
 </h2>
 <p>香港警方因大年初二凌晨的旺角骚乱已经拘捕64人，并将分别以暴动罪起诉其中38名男女。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_hk_riot_joseph_cheng" target="bbc-mirror">香港民主派学者：旺角冲突不是“鱼蛋革命”</a>
 </h2>
 <p>香港泛民主派组织“民主动力”副召集人郑宇硕表示，旺角冲突不是一场革命，而是因为香港社会累积了很多的不满和矛盾。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_hongkong_unrest_investigation_police_shots" target="bbc-mirror">香港旺角冲突后续：警方将调查警员开枪行为</a>
-</h2>
-<p>警方将对一名警员在旺角冲突中的开枪行为进行调查，以确认这名警员的行为是否恰当。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
