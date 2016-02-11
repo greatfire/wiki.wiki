@@ -44,7 +44,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HtaW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">旺角骚乱38人被控暴动罪出庭应讯</a>
 </h2>
@@ -78,7 +78,7 @@
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HtaF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国极右暴力事件在急剧上升</a>
 </h2>
