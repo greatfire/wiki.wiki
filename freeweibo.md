@@ -62,6 +62,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://freeweibo.com/weibo/3941328138064268" target="freeweibo-mirror">冯小刚做导演，至少你可以调侃他一下，他也不生气，是吧。</a>
+</h2>
+<p>冯小刚做导演，至少你可以调侃他一下，他也不生气，是吧。</p>
+<p>
+	<small> ============== 7小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3941327668783059" target="freeweibo-mirror">SPAM 帅帅哒[熊猫]</a>
 </h2>
 <p>SPAM 帅帅哒[熊猫]</p>
@@ -114,7 +120,7 @@
 </h2>
 <p>//@高小曜://@襄阳V: //@这个冬季特别冷:转发微博</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3941251558414762" target="freeweibo-mirror">//@于建嵘:最恨这些西方国家的坏分子，专搞假信息，造谣惑众…</a>
 </h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3941250472092589" target="freeweibo-mirror">最恨这些西方国家的坏分子，专搞假信息，造谣惑众。咱们的道德姐…</a>
 </h2>
 <p>最恨这些西方国家的坏分子，专搞假信息，造谣惑众。咱们的道德姐，全凭自己的能力，在国企任职，如何可能成为大客户？！<br><br>RE: 真实信息放出来了，而且官方未屏蔽信息。文章标题：瑞士银行大客户。@于建嵘；@南方都市报；@南方周末；http://t.cn/RGqIjAY</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3941248736168386" target="freeweibo-mirror">“再长的路，一步一步也能走完；再短的路，站着不动就到不了终点…</a>
-</h2>
-<p>“再长的路，一步一步也能走完；再短的路，站着不动就到不了终点。”——最高司令官<br><img src="http://ww1.sinaimg.cn/large/a8ef5277gw1f0v375lb9bj20qo0vfn2x.jpg"></p>
 <p>
 	<small> ============== 1天前</small>
 </p>
