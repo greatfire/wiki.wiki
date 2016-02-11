@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160211_explainer_bernie_sanders" target="bbc-mirror">美国大选中的“怪咖”：伯尼·桑德斯</a>
+</h2>
+<p>美国佛蒙特州参议员伯尼·桑德斯刚刚在新罕布什州的民主党总统候选人初选中击败劲敌希拉里。BBC中文网为您介绍这位美国政坛人物。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_auschwitz_nanning_trial" target="bbc-mirror">94岁前纳粹奥斯维辛集中营警卫出庭受审</a>
 </h2>
 <p>检控官说，汉宁曾在位于纳粹占领区波兰的奥斯维辛集中营接收犹太人囚犯，并且可能押送一些囚犯走进毒气室。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>美国弗格森市一名白人警察在2014年射杀黑人少年布朗的事件曾引发严重抗议，随后进行的调查发现当地警察队伍中广泛存在着种族偏见。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_us_election_carly_fiorina" target="bbc-mirror">美共和党唯一女总统参选人宣布退出</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>曾经两情相悦。现在芬兰好像降温，警告“我这不是天堂”；移民好像移情，高呼我的最爱是伦敦。现实与理想之差让双方警醒？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_sanction_on_north_korea" target="bbc-mirror">美日韩制裁朝鲜 平壤将切断与首尔热线</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160210_yellen_us_rates" target="bbc-mirror">耶伦警告美国金融情况关注中国经济走势</a>
 </h2>
 <p>美国联储局局长耶伦给美联储短期内继续升息的预期泼冷水，并表示中国的不明朗因素令经济前景更难把握。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_taiwan_earthquake_15days" target="bbc-mirror">台湾台南地震15日公家机关降半旗</a>
-</h2>
-<p>台湾台南芮氏规模6.4强烈地震，造成“维冠金龙大楼”倒塌，至当地时间10日19时止，已有47死91仍失踪。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
