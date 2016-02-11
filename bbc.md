@@ -21,7 +21,7 @@
 </h2>
 <p>香港警方因大年初二凌晨的旺角骚乱已经拘捕64人，并将分别以暴动罪起诉其中38名男女。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_syria_turkey_us_russia" target="bbc-mirror">土耳其就叙利亚局势强烈批评美俄联合国</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>香港学民思潮表示，其成员林淳轩因为被指涉及日前旺角冲突事件，已遭香港警方拘捕。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_french_foreign_minister" target="bbc-mirror">法国外长洛朗·法比尤斯称其已经辞职</a>
 </h2>
