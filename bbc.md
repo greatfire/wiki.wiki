@@ -21,7 +21,7 @@
 </h2>
 <p>在三天的中国春节休市结束后，香港股市当天早上恢复交易，周四开盘迅速下跌超过4%。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160211_vid_hongkong_clashes_hawkers" target="bbc-mirror">视频：香港旺角冲突中的小贩心声</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>台湾台南芮氏规模6.4强烈地震，造成“维冠金龙大楼”倒塌，至当地时间10日19时止，已有47死91仍失踪。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_hk_riot_vendors" target="bbc-mirror">观察：香港旺角冲突为何因小贩纠纷而起？</a>
 </h2>
 <p>香港年初二凌晨爆发严重冲突，警方向示威者喷射胡椒喷雾、向天开枪示警，示威者则以砖头回击，在街道燃烧杂物，情势一发不可收拾。这场旺角骚动，可能成为香港政治的一个分水岭。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_nkorea_execution" target="bbc-mirror">“朝鲜人民军总参谋长李永吉遭处决”</a>
 </h2>
