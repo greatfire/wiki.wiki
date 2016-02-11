@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_mexico_prison" target="bbc-mirror">墨西哥监狱起火与骚乱“已致数十人死亡”</a>
+</h2>
+<p>发生在墨西哥北部一座监狱的骚乱和大火已经造成数十人死亡。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_mexico_prison" target="bbc-mirror">西哥监狱起火与骚乱“已致数十人死亡”</a>
 </h2>
 <p>发生在墨西哥北部一座监狱的骚乱和大火已经造成数十人死亡。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>在大年初一香港旺角冲突中，其中一位备受瞩目的人物是香港“本土派”组织“本土民主前线”发言人黄台仰，BBC中文网为您介绍这位新闻人物。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160211_coc_hk_social_conflict" target="bbc-mirror">大家谈中国：子弹、鱼蛋与社会冲突</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160211_hong_kong_stock_market_0211" target="bbc-mirror">香港股市猴年首个交易日开盘大跌超4%</a>
 </h2>
 <p>在三天的中国春节休市结束后，香港股市当天早上恢复交易，周四开盘迅速下跌超过4%。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160211_vid_hongkong_clashes_hawkers" target="bbc-mirror">视频：香港旺角冲突中的小贩心声</a>
-</h2>
-<p>香港旺角冲突的背景是春节期间无照小贩摆卖问题，BBC记者听听小贩们有何想法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
