@@ -512,7 +512,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hsp3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比萨测试：德国学生仍然问题多多</a>
 </h2>
@@ -541,7 +541,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HtaW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">旺角骚乱37人出庭应讯后获准保释</a>
 </h2>
@@ -595,7 +595,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HtaW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">旺角骚乱38人被控暴动罪出庭应讯</a>
 </h2>
@@ -629,7 +629,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HtaF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国极右暴力事件在急剧上升</a>
 </h2>
