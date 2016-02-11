@@ -24,7 +24,7 @@
 </h2>
 <p>//@于建嵘:最恨这些西方国家的坏分子，专搞假信息，造谣惑众。咱们的道德姐，全凭自己的能力，在国企任职，如何可能成为大客户？！<br><br>RE: 真实信息放出来了，而且官方未屏蔽信息。文章标题：瑞士银行大客户。@于建嵘；@南方都市报；@南方周末；http://t.cn/RGqIjAY</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3941250472092589" target="freeweibo-mirror">最恨这些西方国家的坏分子，专搞假信息，造谣惑众。咱们的道德姐…</a>
 </h2>
@@ -54,7 +54,7 @@
 </h2>
 <p>[吃惊][吃惊]//@整合之道刘鸿雁:真的假的？[挖鼻]<br><br>RE: 五毛跟帖指令！<br><img src="http://ww3.sinaimg.cn/large/006m305Cjw1f0uhv1lpygj309m0eamz1.jpg"></p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3941088581063196" target="freeweibo-mirror">SPAM [哆啦A夢花心][哆啦A夢花心][哆啦A夢花心][…</a>
 </h2>
