@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160211_hong_kong_stock_market_0211" target="bbc-mirror">香港股市开盘大跌超过4%</a>
+</h2>
+<p>在三天的中国春节休市结束后，香港股市当天早上恢复交易，周四开盘迅速下跌超过4%。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160211_vid_hongkong_clashes_hawkers" target="bbc-mirror">视频：香港旺角冲突中的小贩心声</a>
 </h2>
 <p>香港旺角冲突的背景是春节期间无照小贩摆卖问题，BBC记者听听小贩们有何想法。</p>
@@ -27,13 +33,13 @@
 </h2>
 <p>《哈利·波特与被诅咒的孩子》舞台剧今年首演后第二天 - 7月31日出版硬底精装书籍和电子书。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_hongkong_riot_prosecution" target="bbc-mirror">香港法院将起诉涉嫌旺角骚乱暴动罪人士</a>
 </h2>
 <p>香港警方因大年初二凌晨的旺角骚乱已经拘捕64人，并将分别以暴动罪起诉其中38名男女。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_syria_turkey_us_russia" target="bbc-mirror">土耳其就叙利亚局势强烈批评美俄联合国</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160210_fooc_rhinos" target="bbc-mirror">记者来鸿：偷猎的下场—格杀勿论就地正法</a>
 </h2>
 <p>河内、北京富豪喜爱犀牛角。肯尼亚保护区请特种兵、培训特权民兵保护面临灭顶之灾的犀牛。不过，格杀勿论合情合理合法吗？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_hk_riot_joseph_cheng" target="bbc-mirror">香港温和民主派：旺角冲突不是“鱼蛋革命”</a>
-</h2>
-<p>香港泛民主派组织“民主动力”副召集人郑宇硕表示，旺角冲突不是一场革命，而是因为香港社会累积了很多的不满和矛盾。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
