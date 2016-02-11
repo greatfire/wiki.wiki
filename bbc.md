@@ -51,13 +51,13 @@
 </h2>
 <p>发生在墨西哥北部一座监狱的骚乱和大火已经造成数十人死亡。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_mexico_prison" target="bbc-mirror">西哥监狱起火与骚乱“已致数十人死亡”</a>
 </h2>
 <p>发生在墨西哥北部一座监狱的骚乱和大火已经造成数十人死亡。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_china_us_india_south_sea" target="bbc-mirror">中国就美印南海联合巡逻建议发出警告</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>同一天，新泽西州州长克里斯·克里斯蒂也宣布退出角逐。在费奥丽娜和克里斯蒂走后，共和党目前角逐党内提名的候选人只剩下7人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_twletter_tw-newyear_earthquake" target="bbc-mirror">台湾来鸿：祈求平安的一年</a>
 </h2>
