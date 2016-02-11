@@ -17,6 +17,77 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hu1c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：人民币汇率事关谁的利益？</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)<b>《法兰克福汇报》</b>以"我们的货币、你们的问题"为题，指出以中国经济的巨大体量，如果人民币陷于困境，对外界会有巨大影响。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AF%B9%E5%86%B2%E5%9F%BA%E9%87%91%E7%A9%BA%E8%A2%AD-%E4%BA%BA%E6%B0%91%E5%B8%81%E4%BD%95%E5%8E%BB%E4%BD%95%E4%BB%8E/a-19021368" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">对冲基金“空袭” 人民币何去何从？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国经济放缓的信号越来越多，外界不禁猜测这是否会使中国政府让人民币进一步贬值。大型对冲基金已大举押注人民币下跌。 (02.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AF%B9%E5%86%B2%E5%9F%BA%E9%87%91%E5%A4%87%E6%88%98-%E6%89%AC%E8%A8%80%E4%BA%BA%E6%B0%91%E5%B8%81%E4%B8%89%E5%B9%B4%E8%B4%AC%E5%9B%9B%E6%88%90/a-19020507" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">对冲基金备战 扬言人民币三年贬四成</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>这边中国经济降温，那边金融投机者却活络起来，准备趁机做空中国货币来大赚一笔。索罗斯大手一挥，美国多家对冲基金已经冲到了前线。中国央行手里的牌还够不够？ (02.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%8B%89%E5%8A%A0%E5%BE%B7%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%E5%87%8F%E9%80%9F%E5%B1%9E%E6%AD%A3%E5%B8%B8%E7%8E%B0%E8%B1%A1/a-19000802" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">拉加德：中国经济增长减速属正常现象</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>IMF总裁拉加德认为中国目前经济增长速度放缓是其改革过程中的“正常现象”，但她也指出这条改革的道路将会困难重重。 (23.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A6%82%E4%BD%95%E5%AE%89%E6%8E%92%E9%9A%BE%E6%B0%91%E8%BF%87%E5%86%AC%E5%BE%B7%E5%9B%BD%E5%90%84%E5%9C%B0%E5%87%BA%E5%A5%87%E6%8B%9B/a-18816530" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">如何安排难民过冬？德国各地出奇招</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>气温越来越低，冬天的脚步逐渐逼近。为了让难民在寒冷的冬季中能有温暖的栖身之所，德国各地政府及机构绞尽脑汁、各出奇招，其中不乏充满创意的收容方法。 (30.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+文章首先从金融专业的角度，分析后认为，虽然中国央行持有的外汇储备去年减少了5亿美元，但是"这和资金外逃没有关系，且不仅仅是因为中国依然有着巨额的外贸顺差。而中国企业斥巨资在海外收购企业引致的资金外流，也绝不是危机恐慌的理由。"</p>
+<p>
+作者随后笔锋一转，指出与此同时，有些贪官正出于对反腐运动的担心，通过非法渠道将财产转移往国外。"还有些中国的富人则将自己的财产转换为美元资产，这样做不再是因为他们觉得美元(汇率)具备吸引力。专业人士现在基本一致地认为，考虑到当前的经济环境，人民币可以对美元继续贬值。但是问题的关键是：贬值多少？人民币的贬值速度不能太快，幅度也不能太大，这不仅仅事关中国政府的利益。"</p>
+<p>
+"中国的邻国，以及欧洲、美国都不希望出现这种情况。现在，美联储主席耶伦(Janet Yellen)在被问及是否会在3月升息、今年升息频率时的表态已经比12月时更为谨慎。这原因也十分明朗：如果按照贸易量来衡量，人民币对美元汇率的影响比重大约有1/5；而如果将同美中两国都有大量贸易的加拿大、墨西哥计算进去，那人民币的影响比重将接近一半。所以，人民币对外国经济的影响力，现在越来越能套用70年代美国财长康纳利(John Bowden Connally)针对美元影响力所说的一句话：'这是我们的货币，但却是你们的问题。'"</p>
+<p>
+<b>《柏林报》</b>则以"立等可用的中国造集装箱"为题，报道了一家瑞士企业将在今年为柏林市政府建造可供1.5万人居住的集装箱板房，而这家瑞士企业，则是使用由中国企业制造的集装箱产品。</p>
+<p>
+"在德国，集装箱现在是紧俏商品。它能够被用作难民的简易居所。这家瑞士企业提供的集装箱板房，包括厕所、衣柜等内部措施，每个集装箱的价钱则至少一万欧元。价格还有进一步上涨的趋势。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19043276/18761274" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18761274_404,00.jpg" alt="Berlin Flüchtlingsunterkunft Container Flüchtlinge Deutschland Wohncontainerdorf " title="柏林的一处集装箱板房"></a>
+<p>柏林的一处集装箱板房</p>
+</div> <p>
+该企业负责人林丁格(Hans Georg Lindinger)介绍说，公司可以按照需求，每月建造2000~3000座集装箱板房，"中国厂商则会向我们供应符合欧洲标准的集装箱产品，每个标准箱可以提供14.78平方米的面积。"这名负责人还说，每个集装箱内可以安置2~4人，隔音材料、窗户、房门、暖气、灯光、遮阳板一应俱全。此外，还有专门用作厕所或者浴室的集装箱。林丁格说，如果有需求，还能把中国制造的集装箱搭建成三层板房。</p>
+<p>
+<i>[摘编自其他媒体的内容，不代表德国之声的立场或观点]</i></p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HtxS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察："永远跟党走"的爱国主义</a>
 </h2>
 <p>
@@ -512,7 +583,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hsp3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比萨测试：德国学生仍然问题多多</a>
 </h2>
@@ -541,7 +612,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HtaW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">旺角骚乱37人出庭应讯后获准保释</a>
 </h2>
@@ -595,7 +666,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HtaW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">旺角骚乱38人被控暴动罪出庭应讯</a>
 </h2>
@@ -629,7 +700,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HtaF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国极右暴力事件在急剧上升</a>
 </h2>
@@ -830,52 +901,6 @@ Rüdiger Frank：问题在于朝鲜并不是全局。这并非关系到朝鲜，
 Rüdiger Frank是维也纳大学东亚学教授，也是韩国朝鲜大学和首尔朝鲜研究大学的客座教授。2014年他出版了《朝鲜，一个集权国家的内政观》一书。</p>
 <p>
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hskd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：旺角骚乱与鱼蛋革命</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）香港旺角街头周二凌晨发生激烈骚乱，多家德语媒体周三纷纷关注了这一事件。瑞士《新苏黎世报》在一篇署名文章中指出，旺角新年骚乱的背后隐藏着本土派对北京的不满情绪。</p>
-<p>
-文章介绍道，骚乱的起因是香港警方在旺角因公共卫生问题取缔无牌小贩。当地时间约晚间9时，街头的小贩们在本土派团体"本土民主前线"成员陪伴下回到现场，与有关当局人员展开交涉。与此同时，越来越多警察出现在旺角。示威者以花盆、砖头和玻璃瓶投掷安全人员，警方则以胡椒喷雾和警棍应对，在示威者试图攻击倒地的警察时，警方共对空鸣枪两次，最终演变成严重警民冲突。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19038379/19037459" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19037459_404,00.jpg" alt="China Straßenküche in Hongkong" title="事件的导火索是警方在旺角取缔无牌小贩"></a>
-<p>事件的导火索是警方在旺角取缔无牌小贩</p>
-</div> 
-<p>
-作者指出："打击违反卫生规定的无牌摊贩只是这场骚乱的表面原因。'本土民主前线'是一个新成立的团体，其成员主要是90后。他们致力于争取香港从中国独立，并希望至少能减少北京对这个昔日英国殖民地的影响力。"</p>
-<p>
-"香港民众对于北京的统治越发感到恐惧。中国掌权者以及民主运动支持者之间的鸿沟越来越深，这点从去年夏天便可见端倪，当时双方无法就2017年香港特首普选的方式达成共识。过去几周内，北京再一次使外界对'一国两制'的口号生疑。五名香港禁书书店书商的失踪清楚显示，中国掌权者的触手能伸得多远。目前已知这五人都被中国安全机构带走并在其掌控中。"</p>
-<p>
-文章最后写道："前天的骚乱是否能再次吹起民主运动之风令人怀疑。它倒是给北京一个采取更强硬手段的理由。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19038379/19034587" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19034587_401,00.jpg" alt="Hongkong Proteste" title="旺角新年夜发生严重警民冲突"></a>
-<p>旺角新年夜发生严重警民冲突</p>
-</div>
-<p><br><b>香港人的"鱼蛋革命"</b></p>
-<p>
-《南德意志报》周三在政治栏目发表了题为"鱼蛋革命"（Fischbällchen-Revolution)的署名文章，关注香港旺角事件以及民众对政府的不满。"旺角在2014年已经是暴力骚乱的发生地。一群显然是受到指示的打手在旺角攻击一个'占中'示威者营地。当时这场所谓的雨伞运动占领了香港市中心街道和广场。他们要求政府，尤其是北京当局,实现特首直选。北京态度强硬，最终示威者落败。自此之后，许多香港市民对当地政府以及北京不断的介入越发不满。由北京钦点的选举委员会所选出的特首梁振英是最不受欢迎的香港行政长官之一。他不仅被视为北京的爪牙，也被认为是香港企业界大亨的代表。 "</p>
-<p>
-作者指出，梁振英政府近日才因为任命亲北京人士担任香港大学校委会主席登上媒体头条。此外，梁振英也被指责在五名香港书商失踪后缺乏作为。</p>
-<p>
-"批评者指责梁振英和香港警方，未认真处理五名香港公民下落不明一事，书商李波甚至是在香港失踪，疑似遭到中国特务绑架。旺角骚乱事件在社交媒体上被称为'鱼蛋革命'，因为这是旺角夜市中最受欢迎的小吃。"</p>
-<p>
-文章最后提到，一则被广为转发的推文以四格连环画讽刺警方，第一和第二格画的分别是李波和一名耸肩说"无能为力"的警察，接下来的两格画则是一碗鱼蛋和一群防暴警察，警察上方写着"出尽全力！"，讽刺警方对李波无能为力，对小市民鱼蛋却全力镇压。</p>
-<p>
-<i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i><i>]</i></p>
 
 </p>
 <p>
