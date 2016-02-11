@@ -87,7 +87,7 @@
 </h2>
 <p>检控官说，汉宁曾在位于纳粹占领区波兰的奥斯维辛集中营接收犹太人囚犯，并且可能押送一些囚犯走进毒气室。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_hk_ray_wong" target="bbc-mirror">新闻人物：谁是黄台仰？</a>
 </h2>
