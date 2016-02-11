@@ -39,7 +39,7 @@
 </h2>
 <p>北约宣布派出由德国指挥的常设海军第二集团的五艘军舰到爱琴海，协助希腊和土耳其对付偷运人口团伙。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_hk_search_weapons_recycling" target="bbc-mirror">香港环保组织：警方检获“武器”实乃回收物</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>美国弗格森市一名白人警察在2014年射杀黑人少年布朗的事件曾引发严重抗议，随后进行的调查发现当地警察队伍中广泛存在着种族偏见。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_us_election_carly_fiorina" target="bbc-mirror">美共和党唯一女总统参选人宣布退出</a>
 </h2>
