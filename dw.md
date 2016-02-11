@@ -17,6 +17,55 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HtaF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国极右暴力事件在急剧上升</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）过去一年里，德国国内极右翼犯罪现象急剧上升。根据目前安全机构得到的数据，2015年记录在案的该类犯罪共为13846起，同比增长率超过30%。这一数据还会增高，因为它们在年内还会得到补充和修改。与此同时，极右翼的暴力犯罪也在上升，去年的这一数字是496，今年则上升到921，其中691起暴力事件中有人身伤害行为。德国安全部门出具的极右翼暴力事件统计中，大部分即612起含有仇外动机。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%B8%AD%E9%97%B4%E6%B4%BE%E5%9C%A8%E5%90%91%E5%8F%B3%E8%BD%AC/a-18957577" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国中间派在向右转</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>去年德国发生600多起针对难民营的袭击案件。AfD和Pegida的兴起标志着，外国人在德国感受到的不只是热情好客，同时这个国家的仇外情绪也在增加。 (04.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%BB%8A%E5%B9%B4%E9%92%88%E5%AF%B9%E9%9A%BE%E6%B0%91%E8%90%A5%E7%9A%84%E8%A2%AD%E5%87%BB%E4%BA%8B%E4%BB%B6%E6%98%AF%E5%8E%BB%E5%B9%B44%E5%80%8D%E4%BB%A5%E4%B8%8A/a-18944330" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国今年针对难民营的袭击事件是去年4倍以上</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国圣诞节假日期间又发生针对难民营地的袭击。德国内政部长和宪法保卫局对排外袭击的增加和右翼势力的加强深感忧虑。 (27.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/pegida%E8%A1%8C%E5%8A%A8%E6%97%A5-%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%E5%8F%82%E4%B8%8E%E4%BA%BA%E6%95%B0%E4%B8%8D%E5%A6%82%E9%A2%84%E6%9C%9F/a-19030793" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">Pegida"行动日" 德累斯顿参与人数不如预期</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周六，全欧洲范围的“Pegida"支持者走上街头举行示威，德新社指出，在"Pegida"大本营德累斯顿，参与示威的人数比预期的少。在同一天，众多"Pegida"的反对者也走上街头。 (06.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+德国左翼党议员彼得拉·鲍（Petra Pau）定期得到联邦内政部的相关数据，并将它们公布在自己的网页上。本次她在网页上表示，以上发展趋势让人警醒。她对德新社说，正式修改后的数据会比现在公开的再增一倍，"这便意味着，我们每天经历3至4起含有极右动机的暴力事件。"它们显示，"只要同纳粹以人为敌的观念不相适应，就有可能遭遇生命危险。"</p>
+<p>
+她对德新社继续表示，据她的观察，新纳粹不是暴力危险的唯一来源，还有许多松散组织越爱越多地动员起来，袭击难民以及难民支持者。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HsfD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">参与打击偷渡？北约尚需考虑</a>
 </h2>
 <p>
@@ -852,56 +901,6 @@ rechts
 发生事故的短途火车属于法国企业Transdev，公司在德国使用"美丽地安"（Meridian）的名字。该列车来往于慕尼黑和罗森海姆之间，运营方是上巴伐利亚铁路公司。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HsEj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德专家预测猴年股市走向</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）经历新年开市见黑后，德国外汇股票经纪公司FXCM的首席市场分析师克拉特（Jens Klatt）表示："我们还是有潜力再次走高，但是为此我们要先走低。"他预计，德国DAX指数跌至7500点是有可能的。</p>
-<p>
-北德意志州银行（NordLB）股票分析师巴塞（Tobias Basse）说："问题是，那些能让市场回稳的人现在正在期待过度消极情绪进一步压低股市，这样一来，他们就能用更低的价格买入。"</p>
-<p>
-目前，DAX指数正在9000点上下浮动。本周早些时候，DAX指数跌破9000点，触及2014年10月以来最低水平。从2016年开始以来，DAX指数已下挫约16%。这股抛售股票浪潮的导火索是中国股市崩盘和油价暴跌。这两件事加上一连串让人失望的美国经济数据引发投资者的恐慌情绪，造成世界经济降温。</p>
-<p>
-<b>金融危机再现？</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19036401/19010431" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19010431_404,00.jpg" alt="Logo Deutsche Bank" title="2015年，德意志银行亏损近70亿欧元"></a>
-<p>2015年，德意志银行亏损近70亿欧元</p>
-</div>
-<p>持续走低的油价已成问题有多种原因。巴塞介绍，开采国的国际基金由此被迫脱离股票，因为这些国家要用这些资金填补国库空缺。与此同时，美国一批利用昂贵、复杂的液压破碎技术开采油气的企业面临破产的威胁。</p>
-<p>
-外汇报价商英国CMC Markets公司分析师施坦策尔（Jochen Stanzl）警告说，如果出现企业倒闭浪潮，银行领域的稳定也会不保。最新的德意志银行股价暴跌足以说明投资者的不稳定情绪。2015年，德意志银行亏损近70亿欧元，引发外界猜测该银行是否会破产。这种猜测造成德意志银行的股价周一暴跌9.5%，是6年半以来的最大单日跌幅。</p>
-<p>
-施坦策尔，因此德意志银行不得不出面否认这种谣言。"上一次发生类似的事情是在2008年，当时事情发生后，不少国家曾禁止卖空银行和券商股票。"</p>
-<p>
-巴塞指出，不可将目前的情况与美国投资银行雷曼兄弟公司破产造成的震动相提并论。他认为不会出现使金融体系动摇的破产浪潮，再者，他提醒，现在也没有像2008年那样的美国房市危机。</p>
-<p>
-而在FXCM的分析师克拉特看来，欧洲也存在一些对金融领域造成巨大风险的因素。欧洲央行持续向金融系统注入巨额资金削弱了意大利等危机国家的改革动力。另外，意大利的银行肩负两千亿欧元的贷款，恐怕无力偿还。克拉特警告："如果再次出现金融危机，那么对我们来说，2008年的那一场将是小巫见大巫。"</p>
-<p>
-<b>持续的焦点--中国</b></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19036401/19004652" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19004652_404,00.jpg" alt="China Kursrutsch an den Börsen" title="中国股市今年开市不利 "></a>
-<p>中国股市今年开市不利 </p>
-</div>
-<p>过去几周分别下跌逾20%的沪深股市正值春节休市。这也只能让德国股市投资者暂时喘口气。巴塞说："一批投资者认为，中国股市震荡预示着中国经济的'硬着陆'。" 这名北德意志州银行的专家强调，他不认为会有这种危险。</p>
-<p>
-世界第二大经济体目前正处于经济结构转型时期。政府希望减少经济对出口的依赖，加强国内消费。巴塞继续说："由此中国正在从新兴工业国迈向发达国家。所以不可能指望它一直有7%以上的增长率。" 中国去年GDP增长6.9％，为25年来最低。巴塞认为，这种经济转型带来的阵痛"很正常"。他也因此对新年怀抱希望：德国DAX指数在猴年里将会吉星高照。"我们相信，目前的损失将会由下个季度的盈利补偿。"</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
