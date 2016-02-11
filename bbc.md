@@ -99,7 +99,7 @@
 </h2>
 <p>小年夜清晨高雄美浓发生6.4级地震，让台湾今年的农历年，蒙上了一层阴影，今年拜年的最常用语，不再是往年的“恭喜发财”，而是“平安、健康”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160211_fooc_finland_migrant_crisis" target="bbc-mirror">记者来鸿：移民和芬兰“失恋了”？</a>
 </h2>
