@@ -90,7 +90,7 @@
 </h2>
 <p>冯小刚做导演，至少你可以调侃他一下，他也不生气，是吧。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3941327668783059" target="freeweibo-mirror">SPAM 帅帅哒[熊猫]</a>
 </h2>
@@ -126,7 +126,7 @@
 </h2>
 <p>SPAM [微笑] //@克羅迪厄斯三世:</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3941290801007892" target="freeweibo-mirror">SPAM //@張芷逢:自不自信，要不要臉都不重要，重要的是…</a>
 </h2>
