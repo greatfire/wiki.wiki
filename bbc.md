@@ -39,7 +39,7 @@
 </h2>
 <p>香港旺角冲突的背景是春节期间无照小贩摆卖问题，BBC记者听听小贩们有何想法。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_eighth_harry_potter_book" target="bbc-mirror">哈利·波特舞台剧今夏首演后出版书籍</a>
 </h2>
