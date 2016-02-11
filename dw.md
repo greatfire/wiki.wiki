@@ -17,6 +17,32 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HtrB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德防长:北约决定出兵爱琴海监控难民船只</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）本周四（2月11日），德国国防部长冯德莱恩（Ursula von der Leyen）在布鲁塞尔出席欧盟各国防长会议后宣布，北约已经决定在德国的指挥下于爱琴海附近海域对难民的行动展开监控。目的也在于遏制人贩集团的行动。冯德莱恩呼吁："最重要的就是我们必须迅速有所行动。"</p>
+<p>
+北约的这一决定是基本方针性的决定，还将策划进一步细节。目前一支受德国领导，由5艘舰船组成的北约联盟舰队正处于塞浦路斯附近。共同出席欧盟防长会议的北约秘书长斯托尔滕贝格(Jens Stoltenberg)在布鲁塞尔表示，这些船只"现在"就可以展开行动，开始收集人贩网络集团的信息。他强调，北约舰队的任务只是监控。"而不是阻止或遣返难民船只"。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19042629/19038606" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19038606_401,00.jpg" alt="Brüssel Treffen der NATO-Verteidigungsminister - Jens Stoltenberg" title="北约秘书长斯托尔滕贝格(Jens Stoltenberg)"></a>
+<p>北约秘书长斯托尔滕贝格(Jens Stoltenberg)</p>
+</div> 
+<p>
+斯托尔滕贝格表示，已经有"多个盟国"表示愿意进一步派遣船只参与行动。法新社援引军方代表报道称，监控目的海域船只的理想数量为5至7艘。</p>
+<p>
+路透社援引政界人士的消息报道称，之前土耳其、希腊和德国已经就共同采取军事行动达成一致。计划派遣舰艇搜寻载有难民的船只，并报告给土耳其官方。土耳其海岸警卫部队的任务是在陆地上遏制人贩的行动，在海上拦截难民船只，并将其带回土耳其。北约舰队没有直接采取行动的权限。据称，土耳其已经做好了准备收留北约发现或面临海难威胁的难民船只。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Htnk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">去德国！越来越受游客欢迎</a>
 </h2>
 <p>
@@ -402,7 +428,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hsp3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比萨测试：德国学生仍然问题多多</a>
 </h2>
@@ -431,7 +457,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HtaW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">旺角骚乱37人出庭应讯后获准保释</a>
 </h2>
@@ -485,7 +511,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HtaW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">旺角骚乱38人被控暴动罪出庭应讯</a>
 </h2>
@@ -519,7 +545,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HtaF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国极右暴力事件在急剧上升</a>
 </h2>
@@ -823,51 +849,6 @@ Rüdiger Frank是维也纳大学东亚学教授，也是韩国朝鲜大学和首
 <p>从土耳其横渡地中海是难民偷渡前往欧洲的一条主要路径</p>
 </div> <p>
 德国和土耳其共同提出的让北约参与土耳其海岸警戒的建议，也将是本周三（2月10日）举行的北约国防部长会议的议题之一。各国国防部长还将讨论美国提出的一项请求：希望盟国协同提供机载预警和控制系统（AWACS）飞机。</p>
-<p>
-目前美国的一部分AWACS飞机在叙利亚和伊拉克执行协助打击"伊斯兰国"恐怖武装的任务，华盛顿希望盟国能派遣同类飞机到美国本土，这样美国就可以派更多的飞机前往中东。如果北约同意这样作，德国也有可能派飞机和人员到美国，不过这不同于德国士兵参与叙利亚军事行动，不需要德国联邦议院表决批准。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HsfD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">参与打击偷渡？北约还要考虑</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国和土耳其共同提出的让北约参与土耳其海岸警戒的建议是本周三（2月10日）举行的北约国防部长会议的主要议题之一。</p>
-<p>
-周三的会晤中，希腊表现出基本愿意参与海岸警戒任务，但是，该国同时也指出，从海上被救的难民必须被遣送回土耳其。<br><br>
-北约对德国和土耳其提出的这一建议首先感到惊讶。北约秘书长斯托尔滕贝格（Jens Stoltenberg）周二表示，要求了解更多细节。<br><br>
-周三，斯托尔滕贝格说，北约将极其仔细地检审哪些是力所能及的事，北约将和受到难民危机最大影响的盟友就这一请求举行十分紧密的对话。他希望，能在周四——国防部长会议举行的第二天——就此作出更多表态。</p>
-<p>
-<strong>德国外长表怀疑</strong></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19038043/19025838" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19025838_404,00.jpg" alt="Saudi-Arabien Riad Janadriya-Festival Steinmeier " title="德国外交部长施泰因迈尔和总理观点不一"></a>
-<p>德国外交部长施泰因迈尔和总理观点不一</p>
-</div>
-<p>社民党籍的德国外交部长施泰因迈尔（Frank-Walter Steinmeier）对北约参与打击偷渡团伙，协助缓解难民危机的选项表达了质疑的看法。他对德国媒体表示："北约无法在控制难民的问题上发挥作用"，但可以考虑的是北约参与协助侦查，比如"为有效打击偷渡犯罪活动提供及时信息"。至于叙利亚的和平进程，施泰因迈尔希望在本周举行的慕尼黑安全会议上能出现积极的进展。</p>
-<p>
-德国外长表示，俄罗斯也清楚"解决叙利亚问题不能靠轰炸"。他说莫斯科已经认识到，打击"伊斯兰国"恐怖组织也是符合俄罗斯利益的，因此"我们必须在慕尼黑进行的会谈中努力让共同的利益转化为共同的行动"。</p>
-<p>
-<b>北约不是首选</b></p>
-<p>
-对总理默克尔提出的让北约加入克服难民危机的提议，德国社民党（SPD）联邦议会党团副主席米策尼西(Rolf Mützenich)表示意外。他对《柏林报》（Berliner Zeitung）说，自己是通过默克尔和土耳其总理达武特奥卢（Ahmet Davutoglu）本周一在安卡拉共同召开的新闻发布会才了解到这一设想的。米策尼西认为要求北约加入，来加强海岸警卫、阻止犯罪团伙从海上偷渡难民并非最好的选择。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19038043/18901950" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18901950_401,00.jpg" alt="Flüchtlinge Boot Meer Griechenland Türkei Ägäis " title="从土耳其横渡地中海是难民偷渡前往欧洲的一条主要路径"></a>
-<p>从土耳其横渡地中海是难民偷渡前往欧洲的一条主要路径</p>
-</div> <p>
-各国国防部长周四还将讨论美国提出的一项请求：希望盟国协同提供机载预警和控制系统（AWACS）飞机。</p>
 <p>
 目前美国的一部分AWACS飞机在叙利亚和伊拉克执行协助打击"伊斯兰国"恐怖武装的任务，华盛顿希望盟国能派遣同类飞机到美国本土，这样美国就可以派更多的飞机前往中东。如果北约同意这样作，德国也有可能派飞机和人员到美国，不过这不同于德国士兵参与叙利亚军事行动，不需要德国联邦议院表决批准。</p>
 <p>
