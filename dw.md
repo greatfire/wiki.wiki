@@ -17,6 +17,79 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HtgL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人的尊严不受侵犯</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）大量逃亡难民和移民让德国必须面对前所未有的巨大挑战。正因为这种挑战非同寻常，所以也就催生了这个独一无二，不同寻常的主张世界开放、团结、民主、法治的联盟。该联盟反对低容忍、仇视和暴力。参与联盟的包括来自社会福利、宗教、体育、自然保护、文化等领域的组织。这有可能是德国目前为止规模最大的公民社会联合体。</p>
+<p>
+<b>紧急发出政治信号</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19041957/19041930" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19041930_404,00.jpg" alt="Reiner Hoffmann" title="德国工会联合会主席霍夫曼（Reiner Hoffmann）"></a>
+<p>德国工会联合会主席霍夫曼（Reiner Hoffmann）</p>
+</div>
+<p>我们想借此呼吁发出一个紧急而明确的政治信号：是的，挑战是巨大的。但是我们相信作为公民社会组织，我们可以和那些逃难的人们一道应对这种挑战。这需要各方付出努力，对于我们，对于那些逃难者和移民来说都是如此。就像呼吁中提到的那样，想要成功没有条件和规则是不行的。没有在教育、基础设施和人员上的投资也是不行的。</p>
+<p>
+我们需要向那些用种族主义、敌视和仇恨的态度面对这些挑战的人明确表明我们的政治立场。看到900多次针对难民住所的攻击和许多欧盟成员国明显向右倾斜，我们必须遏制这种情况继续发展下去。每一次针对难民住所的攻击都是不因该发生的。必须清楚地认识到，如今在德国以及其他收留难民的国家里，数千名志愿者鼎立相助，地方政府、学校、警察局、企业、 难民和移民收容所中工作人员孜孜不倦的努力才是当今更重要的主流。我们的呼吁针对右翼民粹分子和右翼极端分子，不管他们披着什么样的外衣。我们号召行动起来抵制他们，在街道、工作岗位和互联网上。</p>
+<p>
+<b>工作能让人融入社会</b></p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%B7%A8%E5%85%9A%E6%B4%BE%E8%81%94%E7%9B%9F%E5%8F%91%E5%87%BA%E5%BC%80%E6%94%BE%E5%AE%BD%E5%AE%B9%E5%80%A1%E8%AE%AE/a-19041928" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国跨党派联盟发出“开放宽容倡议”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>来自德国社会和宗教界的代表们希望围绕难民问题的讨论能够更加实事求是，并签署呼吁书，要求德国更加面向世界，反对种族主义。 (11.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/5%E5%B9%B4%E6%9D%A5%E5%8F%99%E5%88%A9%E4%BA%9A%E4%B9%9D%E5%88%86%E4%B9%8B%E4%B8%80%E5%85%AC%E6%B0%91%E9%9D%9E%E6%AD%BB%E5%8D%B3%E4%BC%A4/a-19041835" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">5年来，叙利亚九分之一公民非死即伤</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据一个非政府组织的调查，叙利亚5年来的战争已造成40万人死亡，190万受伤。这一数据比联合国公布的高出近一倍。 (11.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%9E%81%E5%8F%B3%E6%9A%B4%E5%8A%9B%E4%BA%8B%E4%BB%B6%E5%9C%A8%E6%80%A5%E5%89%A7%E4%B8%8A%E5%8D%87/a-19041579" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国极右暴力事件在急剧上升</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国联邦内政部提供的数据显示，2015年德国极右翼犯罪行为在迅速增加，其中有仇外背景的又占多数。 (11.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%81%94%E9%82%A6%E5%8A%B3%E5%8A%A8%E5%B1%80%E9%9A%BE%E6%B0%91%E5%B0%B1%E4%B8%9A%E5%89%8D%E6%99%AF%E8%89%AF%E5%A5%BD/a-19033696" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国联邦劳动局：难民就业前景良好</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>反对默克尔政策的人有一个偏见：“难民抢了我们的饭碗”。德国联邦劳动局（Bundesagentur für Arbeit）对此却有别的看法：目前就业市场并未饱和。 (08.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>我们创立这个联盟的原因是，在工作中、无论是在办公室、工厂、工地或是超级市场，这些地方是能够全面使人融入社会的地方。几十年来，这里是不同文化，不同种族的人们相遇的地方。这些人齐心协力，互相了解，因此不再陌生。为了让他们融入社会，我们工会的成员和职工委员会将付出努力。联盟中的伙伴组织将在它们自己的框架内为实现呼吁的目标而努力。同时，我们也会为此共同开发新的组织形式。</p>
+<p>
+除此之外，目前的10个会员组织还希望能够进一步扩大世界开放联盟的规模。这不是一个只向少数人开放的活动。在接下来几周的时间里，我们会继续与潜在的伙伴机构、公共领域的名人取得联系，争取让他们与我们一起合作或加入到我们的行列。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Htfs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国跨党派联盟发出“开放宽容倡议”</a>
 </h2>
 <p>
@@ -180,7 +253,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hsp3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比萨测试：德国学生仍然问题多多</a>
 </h2>
@@ -209,7 +282,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HtaW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">旺角骚乱38人被控暴动罪出庭应讯</a>
 </h2>
@@ -243,7 +316,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HtaF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国极右暴力事件在急剧上升</a>
 </h2>
@@ -842,25 +915,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HsUo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾总统府将降半旗悼念地震罹难者</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据台湾中央社报道，台湾总统府周三（2月10日）对外通报称，为了悼念台南地震灾害中的罹难者，2月15日，总统府将降半旗表示哀悼，原定于当日举行的总统府新春团拜行程也一并取消。</p>
-<p>
-台湾行政院长张善政也表示，15日当天全台所有公职机关以及学校都将降半旗一天，表达对罹难者的默哀之意。</p>
-<p>
-另外，位于台南永康区的维冠大楼在地震中发生垂直倒塌，造成大量人员伤亡。据中评社报道，台南地检署初步调查发现，这栋居民楼在修建过程中有偷工减料的嫌疑。检方认定维冠大楼建筑商负责人王明辉、建筑师张魁宝、郑进贵涉嫌业务过失致死罪。</p>
-<p>
-据台湾媒体报道，调查方发现，维冠大楼的结构计算书与配筋详图明显不符，梁柱接头箍筋的数量也比结构计算书少50%之多，导致梁柱接头强度严重不足，影响抗震能力减弱，因此有偷工减料之嫌。</p>
-<p>
-周二，检方已经向法院提出对王明辉、张魁宝、郑进贵三人的羁押申请，当晚10点，法官裁准。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
