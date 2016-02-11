@@ -21,7 +21,7 @@
 </h2>
 <p>新年初二在香港旺角发生警民激烈冲突，令在香港生活接近二十多年的我实在摸不头脑袋，何时让殖民、后殖民“怕死”的香港人变得如此“勇武”？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_us_ferguson_lawsuit" target="bbc-mirror">美联邦政府状告弗格森政府迫其警察改革</a>
 </h2>
