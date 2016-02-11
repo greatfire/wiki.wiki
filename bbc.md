@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_tw_earthquake_rescue" target="bbc-mirror">台湾台南地震已超过132小时仍有59人被困</a>
+</h2>
+<p>台湾台南里氏规模6.4强烈地震，造成“维冠金龙大楼”倒塌，至当地时间11日20时止，已有65死59仍失踪。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160211_explainer_bernie_sanders" target="bbc-mirror">美国大选中的“怪咖”：伯尼·桑德斯</a>
 </h2>
 <p>美国佛蒙特州参议员伯尼·桑德斯刚刚在新罕布什州的民主党总统候选人初选中击败劲敌希拉里。BBC中文网为您介绍这位美国政坛人物。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>在大年初一香港旺角冲突中，其中一位备受瞩目的人物是香港“本土派”组织“本土民主前线”发言人黄台仰，BBC中文网为您介绍这位新闻人物。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160211_coc_hk_social_conflict" target="bbc-mirror">大家谈中国：子弹、鱼蛋与社会冲突</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_syria_turkey_us_russia" target="bbc-mirror">土耳其就叙利亚局势强烈批评美俄联合国</a>
 </h2>
 <p>土耳其领导层批评美、俄、联合国对叙利亚北部危机的作用或态度。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160210_yellen_us_rates" target="bbc-mirror">耶伦警告美国金融情况关注中国经济走势</a>
-</h2>
-<p>美国联储局局长耶伦给美联储短期内继续升息的预期泼冷水，并表示中国的不明朗因素令经济前景更难把握。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

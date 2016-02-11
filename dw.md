@@ -17,6 +17,35 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HtrF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">纳粹党卫军看守案首次开庭</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）现年94岁的这名被告据悉在1943和1944年作为奥斯威辛党卫军骷髅大队成员在当地集中营当看守。检方指控其协助大规模杀害及筛选进入毒气室的集中营囚徒。诉讼书中写道，作为看守，他参与了纳粹机器的运作。</p>
+<p>
+<b>国际关注</b></p>
+<p>
+被告承认被派到集中营，但否认参加了杀戮。数十名国内外当记者以及前集中营囚徒前往位于北莱茵-维斯特法伦的德特莫尔德参加了首日庭审。因受到强烈关注，庭审在工商会大厅举行。诉讼将持续至5月底，共有12个庭审日。首日庭审的内容是宣读起诉书，并传第一个证人出庭。检方认为，证人中没有人认识被告。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19042633/19041736" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19041736_404,00.jpg" alt="Deutschland Auschwitz-Prozess in Detmold Publikum" title="德特莫尔德州立法院在工商会大厅举行的党卫军看守案庭审吸引了大量旁听者"></a>
+<p>德特莫尔德州立法院在工商会大厅举行的党卫军看守案庭审吸引了大量旁听者</p>
+</div> <p>
+<b>迟了，但还不太晚</b></p>
+<p>
+附带起诉人和他们的律师周三在德特莫尔德举行的新闻会上表示，在一家德国法庭上陈述纳粹大屠杀给他们及其家庭带来的痛苦具有特殊意义。90岁高龄的贾斯丁·松德（Justin Sonder)说，"这起诉讼应该在40，50年前进行。但现在来讲述当时的事还不算太晚。"他是纳粹集中营和灭绝营的幸存者，被关押在那里时还是个少年。</p>
+<p>
+附带起诉人的律师科内利乌斯·内斯特勒（Cornelius Nestler)说，这是首次对奥斯威辛有组织的大规模谋杀进行全面控告。"看守的工作是保卫整个奥斯威辛灭绝工厂"，他说。对谋杀体系提供帮助不仅包括监视运送囚徒的火车，还意味着维护这种灭绝人性的状态以及保证大规模屠杀得以进行。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HtrB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德防长:北约决定出兵爱琴海监控难民船只</a>
 </h2>
 <p>
@@ -41,7 +70,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Htnk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">去德国！越来越受游客欢迎</a>
 </h2>
@@ -130,7 +159,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HtkD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">呼吁书全文：人的尊严不可侵犯</a>
 </h2>
@@ -825,35 +854,6 @@ Rüdiger Frank是维也纳大学东亚学教授，也是韩国朝鲜大学和首
 此次火车迎面相撞事故是德国2011年1月以来最严重的火车事故。当时，一列短途客运火车与一列货运火车在萨克森昂哈特州的奥舍斯莱本（Oschersleben)附近相撞，造成10人丧生。1975年，巴伐利亚的瓦恩高（Warngau) 发生一起更严重的火车对撞事故，造成41人丧生。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HsfD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民危机：北约讨论参与打击偷渡</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）社民党籍的德国外交部长施泰因迈尔（Frank-Walter Steinmeier）对北约参与打击偷渡团伙，协助缓解难民危机的选项表达了质疑的看法。他对德国媒体表示："北约无法在控制难民的问题上发挥作用"，但可以考虑的是北约参与协助侦查，比如"为有效打击偷渡犯罪活动提供及时信息"。至于叙利亚的和平进程，施泰因迈尔希望在本周举行的慕尼黑安全会议上能出现积极的进展。</p>
-<p>
-德国外长表示，俄罗斯也清楚"解决叙利亚问题不能靠轰炸"。他说莫斯科已经认识到，打击"伊斯兰国"恐怖组织也是符合俄罗斯利益的，因此"我们必须在慕尼黑进行的会谈中努力让共同的利益转化为共同的行动"。</p>
-<p>
-<b>北约不是首选</b></p>
-<p>
-对总理默克尔提出的让北约加入克服难民危机的提议，德国社民党（SPD）联邦议会党团副主席米策尼西(Rolf Mützenich)表示意外。他对《柏林报》（Berliner Zeitung）说，自己是通过默克尔和土耳其总理达武特奥卢（Ahmet Davutoglu）本周一在安卡拉共同召开的新闻发布会才了解到这一设想的。米策尼西认为要求北约加入，来加强海岸警卫、阻止犯罪团伙从海上偷渡难民并非最好的选择。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19038043/18901950" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18901950_401,00.jpg" alt="Flüchtlinge Boot Meer Griechenland Türkei Ägäis " title="从土耳其横渡地中海是难民偷渡前往欧洲的一条主要路径"></a>
-<p>从土耳其横渡地中海是难民偷渡前往欧洲的一条主要路径</p>
-</div> <p>
-德国和土耳其共同提出的让北约参与土耳其海岸警戒的建议，也将是本周三（2月10日）举行的北约国防部长会议的议题之一。各国国防部长还将讨论美国提出的一项请求：希望盟国协同提供机载预警和控制系统（AWACS）飞机。</p>
-<p>
-目前美国的一部分AWACS飞机在叙利亚和伊拉克执行协助打击"伊斯兰国"恐怖武装的任务，华盛顿希望盟国能派遣同类飞机到美国本土，这样美国就可以派更多的飞机前往中东。如果北约同意这样作，德国也有可能派飞机和人员到美国，不过这不同于德国士兵参与叙利亚军事行动，不需要德国联邦议院表决批准。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
