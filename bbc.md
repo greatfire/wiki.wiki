@@ -33,7 +33,7 @@
 </h2>
 <p>同一天，新泽西州州长克里斯·克里斯蒂也宣布退出角逐。在费奥丽娜和克里斯蒂走后，共和党目前角逐党内提名的候选人只剩下7人。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_twletter_tw-newyear_earthquake" target="bbc-mirror">台湾来鸿：祈求平安的一年</a>
 </h2>
@@ -46,6 +46,12 @@
 <p>曾经两情相悦。现在芬兰好像降温，警告“我这不是天堂”；移民好像移情，高呼我的最爱是伦敦。现实与理想之差让双方警醒？</p>
 <p>
 	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_sanction_on_north_korea" target="bbc-mirror">美日韩制裁朝鲜 平壤将切断与首尔热线</a>
+</h2>
+<p>美日韩开始单方面制裁朝鲜，朝鲜誓言将切断与韩国的两条通讯热线，并说开城工业园区现在已经成为了一个军事区域。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_sanction_on_north_korea" target="bbc-mirror">美日韩三国开始单方面制裁朝鲜</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_nkorea_execution" target="bbc-mirror">“朝鲜人民军总参谋长李永吉遭处决”</a>
 </h2>
 <p>韩联社报道说，朝鲜人民军总参谋长、陆军大将李永吉已遭处决。路透社也表示，来自朝鲜的消息来源报告了同样的消息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_hk_riot_linchunxuan" target="bbc-mirror">旺角冲突：学民思潮成员“被控‘暴动罪’”</a>
-</h2>
-<p>香港学民思潮表示，其成员林淳轩因为被指涉及日前旺角冲突事件，已遭香港警方拘捕。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
