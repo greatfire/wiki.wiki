@@ -51,7 +51,7 @@
 </h2>
 <p>检控官说，汉宁曾在位于纳粹占领区波兰的奥斯维辛集中营接收犹太人囚犯，并且可能押送一些囚犯走进毒气室。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_hk_ray_wong" target="bbc-mirror">新闻人物：谁是黄台仰？</a>
 </h2>
@@ -93,13 +93,13 @@
 </h2>
 <p>美日韩开始单方面制裁朝鲜，朝鲜誓言将切断与韩国的两条通讯热线，并说开城工业园区现在已经成为了一个军事区域。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_sanction_on_north_korea" target="bbc-mirror">美日韩三国开始单方面制裁朝鲜</a>
 </h2>
 <p>朝鲜上周末发射“光明星4号”卫星引来国际社会一片声讨。美日韩认为朝鲜发射的是远程导弹，并开始单方面制裁朝鲜。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_hongkong_unrest_trial" target="bbc-mirror">香港旺角冲突  37人被控暴动罪受审</a>
 </h2>
