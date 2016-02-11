@@ -17,6 +17,41 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HteX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">通过数字看慕尼黑安全会议</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）慕尼黑喜欢用"热情的国际都市"这一标语来描绘自己。每年2月，这里都成为世界外交之都：慕尼黑安全会议今年迎来了第52届。市中心豪华的"巴州霍夫酒店"酒店配有340间客房和40个会议厅，将在这3天里（2月12-14日）成为伙伴以及劲敌在正式以及非正式场合切磋、交锋之地。国际政治舞台上的大约600名政治决策者将在这里会晤，这其中包括近30名国家与政府首脑、近70名外长与防长以及5名情报部门负责人。</p>
+<p>
+例如，美国方面外长克里（John Kerry）将会出席；俄罗斯方面由总理梅德韦杰夫(Dmitri Medwedew) 与外长拉夫罗夫(Sergej Lawrow)参加；法国派来总理瓦尔斯(Manuel Valls)和防长德里安（Jean-Yves Le Drian）；德国的重量级与会者则包括外长施泰因迈尔（Frank-Walter Steinmeier）、防长冯德莱恩（Ursula von der Leyen）和总理府长官阿尔特迈尔（Peter Altmaier）。此外，"老冤家"伊朗与沙特的两位外长也将齐聚慕尼黑。</p>
+<p>
+<b>媒体很忙，警察也很忙</b></p>
+<p>
+这场政要云集的会议吸引了大量媒体人士：来自48个国家的700名记者被允许与会。此外，如此多政要也需要严密的安保措施。究竟将派遣多少警力，目前尚不清楚。去年慕尼黑安全会议部署的警力为3600。对比去年夏天在巴伐利亚埃尔毛城堡举行的G7峰会的2.4万警力，这场在大都市慕尼黑中心举行、有30多名国家级元首参加的会议，其警力部署似乎太少了。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19041845/18235894" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18235894_401,00.jpg" alt="Münchner Sicherheitskonferenz"></a>
+
+</div> <p>
+此外，会议期间还将出现示威活动：准确的说，是9场示威活动。据警方预计，周六"反对北约安全会议行动联盟"组织的示威活动将有4000名参与者。</p>
+<p>
+<b>4000顿饭，700瓶酒</b></p>
+<p>
+不过巴州霍夫酒店，应该不太会受到示威活动的干扰。为了这场会议，酒店将特设一个很宽的安保区。在会议期间，一条地铁线路的部分站将封闭。 目前酒店停车场已经停着140辆车，负责会议期间的宾客运输。</p>
+<p>
+谁有权进入安保区内呢？除了与会嘉宾外，还有巴州霍夫酒店的900名员工。其中640名是酒店雇员，另外260名是为此次会议特聘的。</p>
+<p>
+会议期间，酒店自己的面包房将出炉3000个面包。酒店的5个餐厅全部开放，厨师们将为与会人员提供约4000份菜肴。此外酒水自然也少不了：预计这次会议将会用掉5500瓶水、5000瓶软饮、700瓶葡萄酒和200瓶啤酒。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HslM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">充满政治味道的柏林电影节</a>
 </h2>
 <p>
@@ -42,7 +77,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hsp3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比萨测试：德国学生仍然问题多多</a>
 </h2>
@@ -71,7 +106,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HtaW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">旺角骚乱38人被控暴动罪出庭应讯</a>
 </h2>
@@ -105,7 +140,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HtaF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国极右暴力事件在急剧上升</a>
 </h2>
@@ -804,65 +839,6 @@ rechts
 香港食物及卫生局長高永文今日向媒体表示，旺角骚乱过后，公立医院接受约130名伤者，其中90人为警务人员，5人是媒体工作者。《明报》一名记者表示自己在骚乱期间被警员殴打，已向警方投诉。</p>
 <p>
 <em>使用我们的</em><em>App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息</em><em>！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HsSa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">特朗普同桑德斯是美国第二场州选举赢家</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国多个电视台在投票站关闭不久后便做出宣布，代表右翼民粹主义的巨富特朗普同左翼参议员桑德斯分别在共和党和民主党阵营中战胜对手，成为当晚的赢家。这场选战并不具悬念，与投票前各家民意测验的结果相吻合。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E9%80%89%E4%B8%BE%E8%B7%9F%E7%9D%80%E6%84%9F%E8%A7%89%E8%B5%B0/a-19036428" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：选举跟着感觉走</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国大选的初选关键何在？不是具有现实意义的方案，而是情感说了算。德国之声评论员Ines Pohl认为，这让选情捉摸不定。 (09.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E9%80%89%E6%B0%91%E4%B8%BA%E4%BD%95%E7%9C%8B%E5%A5%BD%E7%89%B9%E6%9C%97%E6%99%AE%E6%A1%91%E5%BE%B7%E6%96%AF/a-19035282" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国选民为何看好特朗普、桑德斯</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>许多美国人相信，只有像特朗普和桑德斯这样的"圈外人"才能重整腐败的政治体制。德国之声记者走访了周二举行初选的新罕布什尔州的选民。 (09.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%8B%E9%B2%81%E5%85%B9%E5%9C%A8%E8%89%BE%E5%A5%A5%E7%93%A6%E5%B7%9E%E9%A2%84%E9%80%89%E4%B8%AD%E5%87%BB%E8%B4%A5%E7%89%B9%E6%9C%97%E6%99%AE/a-19017702" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">克鲁兹在艾奥瓦州预选中击败特朗普</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国共和党总统竞选人克鲁兹宣布击败特朗普，赢得艾奥瓦州共和党党内预选。克鲁兹和特朗普获得票数支持率分别为28%和24%。而民主党候选人希拉里·克林顿只以微弱的优势胜出桑德斯。 (02.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-克林顿认输</p>
-<p>
-在这个位于美国东北部的小州，民主党总统参选人桑德斯以明显优势击败党内政敌、前第一夫人、前国务卿希拉里·克林顿。一周前在艾奥瓦举行的第一场州选举中，克林顿以极其微弱的优势战胜了桑德斯。当地时间周二晚关闭选举站之后，当统计选票进行到66%时，情势已不容逆转，选民将60%的选票投给了桑德斯，而克林顿的支持率只有38%。这一优势是此前的民意测验也未能预料。</p>
-<p>
-克林顿当即给桑德斯打去电话，祝贺其胜出并承认自己的失败。此时的克林顿已将目光投向了南卡罗来纳州和内华达州。今年3月还将举行数场州级初选，克林顿的选举总管穆克（ Robby Mook）说，那些州不太偏僻，将能够反映出民主党党内的多样性，"总统候选人的提名极有可能不是在2月、而是在3月举行。"</p>
-<p>
-对克林顿而言这一在新罕布什尔州的失败仍然惨痛。2008年那次出征白宫时，初选时败于现任总统奥巴马，但在新罕布什尔州，奥巴马却输给了克林顿。</p>
-<p>
-<b>特朗普优势明显</b></p>
-<p>
-在共和党一方，特朗普的优势则更为明显，得到34%的支持率，遥遥领先于第二位的卡西奇（John Kasich）的16%。接下来并列第三位的是杰普·布什（Jeb Bush）和克鲁兹（Ted Cruz），得票率均为12%。一周前，克鲁兹是艾奥瓦的赢家，这回却跌出第三名。</p>
-<p>
-美国州一级的初选将持续到今年夏季。这类选举对党内总统候选人的产生有直接影响，因为在州选举中，民主党与共和党都对参加党代会的成员人数做出决定，这些党代表投票表决党内总统候选人。正式提名党内总统候选人的党代会将于今年夏季举行。选举总统的最终投票日是11月8日。现任总统奥巴马因连任两届总统，按照美国宪法不能再次参选。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
