@@ -21,7 +21,13 @@
 </h2>
 <p>来自香港的报道说，周四（11日）晚间警察和民众在旺角行人专用区发生冲突，至少3人受伤。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_hk_search_weapons_recycling" target="bbc-mirror">香港环保组织：警方检获“武器”实乃回收物</a>
+</h2>
+<p>香港民间环保组织“结束一桶专弃”成员对BBC中文网说，警方搜到的所谓“武器”均是他们回收的弃用品。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_mexico_prison" target="bbc-mirror">墨西哥监狱起火与骚乱“已致数十人死亡”</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>沙特阿拉伯官员周四（2月11日）说，该国南部吉赞省的一名教师开枪打死了至少六名同事。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_tw_earthquake_rescue" target="bbc-mirror">台湾台南地震已超过132小时仍有59人被困</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160211_england_junior_doctor_strike" target="bbc-mirror">英格兰罢工医生拒绝政府新提议</a>
 </h2>
 <p>英格兰初级医生们拒绝了政府在薪酬上的让步，并表示英政府的最新提议还不够。 如果双方僵持不下无法解决争议，英政府将会宣布新的医生合同。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160211_hong_kong_stock_market_0211" target="bbc-mirror">香港股市开盘大跌超过4%</a>
-</h2>
-<p>在三天的中国春节休市结束后，香港股市当天早上恢复交易，周四开盘迅速下跌超过4%。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
