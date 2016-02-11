@@ -30,11 +30,17 @@
 </h2>
 <p>最恨这些西方国家的坏分子，专搞假信息，造谣惑众。咱们的道德姐，全凭自己的能力，在国企任职，如何可能成为大客户？！<br><br>RE: 真实信息放出来了，而且官方未屏蔽信息。文章标题：瑞士银行大客户。@于建嵘；@南方都市报；@南方周末；http://t.cn/RGqIjAY</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3941248736168386" target="freeweibo-mirror">“再长的路，一步一步也能走完；再短的路，站着不动就到不了终点…</a>
 </h2>
 <p>“再长的路，一步一步也能走完；再短的路，站着不动就到不了终点。”——最高司令官<br><img src="http://ww1.sinaimg.cn/large/a8ef5277gw1f0v375lb9bj20qo0vfn2x.jpg"></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3941248274197733" target="freeweibo-mirror">真实信息放出来了，而且官方未屏蔽信息。文章标题：瑞士银行大客…</a>
+</h2>
+<p>真实信息放出来了，而且官方未屏蔽信息。文章标题：瑞士银行大客户。@于建嵘；@南方都市报；@南方周末；http://t.cn/RGqIjAY</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3941047502084861" target="freeweibo-mirror">[怒][怒][怒]【官家回应：删文，禁转发】//@月影清风东…</a>
 </h2>
 <p>[怒][怒][怒]【官家回应：删文，禁转发】//@月影清风东方: 请赵同志公开此事的回应情况！</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3941047295447373" target="freeweibo-mirror">勾上了才有可能成为红色资本家。//@章诒和:转发微博</a>
-</h2>
-<p>勾上了才有可能成为红色资本家。//@章诒和:转发微博</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
