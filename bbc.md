@@ -21,7 +21,7 @@
 </h2>
 <p>在三天的中国春节休市结束后，香港股市当天早上恢复交易，周四开盘迅速下跌超过4%。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160211_vid_hongkong_clashes_hawkers" target="bbc-mirror">视频：香港旺角冲突中的小贩心声</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>土耳其领导层批评美、俄、联合国对叙利亚北部危机的作用或态度。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160210_yellen_us_rates" target="bbc-mirror">耶伦警告美国金融情况关注中国经济走势</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>韩联社报道说，朝鲜人民军总参谋长、陆军大将李永吉已遭处决。路透社也表示，来自朝鲜的消息来源报告了同样的消息。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_hk_riot_linchunxuan" target="bbc-mirror">旺角冲突：学民思潮成员“被控‘暴动罪’”</a>
 </h2>
