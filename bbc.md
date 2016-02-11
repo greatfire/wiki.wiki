@@ -21,7 +21,7 @@
 </h2>
 <p>台湾台南里氏规模6.4强烈地震，造成“维冠金龙大楼”倒塌，至当地时间11日20时止，已有65死59仍失踪。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160211_explainer_bernie_sanders" target="bbc-mirror">美国大选中的“怪咖”：伯尼·桑德斯</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>英格兰初级医生们拒绝了政府在薪酬上的让步，并表示英政府的最新提议还不够。 如果双方僵持不下无法解决争议，英政府将会宣布新的医生合同。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160211_hong_kong_stock_market_0211" target="bbc-mirror">香港股市开盘大跌超过4%</a>
 </h2>
