@@ -57,13 +57,13 @@
 </h2>
 <p>香港媒体披露，控罪书指，他们涉违反《公安条例》第19（2）条，于2016年2月8日至9日凌晨，在旺角一带与其他人士参与暴动。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_hongkong_unrest_trial" target="bbc-mirror">香港旺角冲突  37人被控暴动等罪受审</a>
 </h2>
 <p>控罪书指，他们违反香港法例第245章公安条例第19（2）条，于2016年2月8日至9日凌晨，在旺角一带与其他人士参与暴动。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160211_england_junior_doctor_strike" target="bbc-mirror">英格兰罢工医生拒绝政府新提议</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>在三天的中国春节休市结束后，香港股市当天早上恢复交易，周四开盘迅速下跌超过4%。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160211_hong_kong_stock_market_0211" target="bbc-mirror">香港股市猴年首个交易日开盘大跌超4%</a>
 </h2>
 <p>在三天的中国春节休市结束后，香港股市当天早上恢复交易，周四开盘迅速下跌超过4%。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160211_vid_hongkong_clashes_hawkers" target="bbc-mirror">视频：香港旺角冲突中的小贩心声</a>
 </h2>
