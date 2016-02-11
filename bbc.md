@@ -21,7 +21,7 @@
 </h2>
 <p>美国佛蒙特州参议员伯尼·桑德斯刚刚在新罕布什州的民主党总统候选人初选中击败劲敌希拉里。BBC中文网为您介绍这位美国政坛人物。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_auschwitz_nanning_trial" target="bbc-mirror">94岁前纳粹奥斯维辛集中营警卫出庭受审</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>在大年初一香港旺角冲突中，其中一位备受瞩目的人物是香港“本土派”组织“本土民主前线”发言人黄台仰，BBC中文网为您介绍这位新闻人物。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160211_coc_hk_social_conflict" target="bbc-mirror">大家谈中国：子弹、鱼蛋与社会冲突</a>
 </h2>
