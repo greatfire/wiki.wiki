@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160211_uk_hse_star_wars" target="bbc-mirror">英国工作安全机构起诉星战制作公司</a>
+</h2>
+<p>英国职业健康与安全管理局就演员哈里逊·福特（Harrison Ford）在拍摄星球大战期间受伤，控告制作公司Foodles Production (UK) Ltd。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_burma_sukyi_security" target="bbc-mirror">缅甸官方首次派遣特勤小组保护昂山素季</a>
 </h2>
 <p>在收到了死亡威胁之后，缅甸警方决定首次派遣特别小组保护该国全国民主阵线领导人昂山素季的安全。</p>
@@ -99,7 +105,7 @@
 </h2>
 <p>在大年初一香港旺角冲突中，其中一位备受瞩目的人物是香港“本土派”组织“本土民主前线”发言人黄台仰，BBC中文网为您介绍这位新闻人物。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160211_coc_hk_social_conflict" target="bbc-mirror">大家谈中国：子弹、鱼蛋与社会冲突</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160211_fooc_finland_migrant_crisis" target="bbc-mirror">记者来鸿：移民和芬兰“失恋了”？</a>
 </h2>
 <p>曾经两情相悦。现在芬兰好像降温，警告“我这不是天堂”；移民好像移情，高呼我的最爱是伦敦。现实与理想之差让双方警醒？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_sanction_on_north_korea" target="bbc-mirror">美日韩制裁朝鲜 平壤将切断与首尔热线</a>
-</h2>
-<p>美日韩开始单方面制裁朝鲜，朝鲜誓言将切断与韩国的两条通讯热线，并说开城工业园区现在已经成为了一个军事区域。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
