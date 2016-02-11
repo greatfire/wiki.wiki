@@ -105,7 +105,7 @@
 </h2>
 <p>美国弗格森市一名白人警察在2014年射杀黑人少年布朗的事件曾引发严重抗议，随后进行的调查发现当地警察队伍中广泛存在着种族偏见。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_us_election_carly_fiorina" target="bbc-mirror">美共和党唯一女总统参选人宣布退出</a>
 </h2>
