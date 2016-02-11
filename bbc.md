@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160211_vid_hongkong_clashes_hawkers" target="bbc-mirror">视频：香港旺角冲突中的小贩心声</a>
+</h2>
+<p>香港旺角冲突的背景是春节期间无照小贩摆卖问题，BBC记者听听小贩们有何想法。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_eighth_harry_potter_book" target="bbc-mirror">哈利·波特舞台剧今夏首演后出版书籍</a>
 </h2>
 <p>《哈利·波特与被诅咒的孩子》舞台剧今年首演后第二天 - 7月31日出版硬底精装书籍和电子书。</p>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_hk_riot_joseph_cheng" target="bbc-mirror">香港温和民主派：旺角冲突不是“鱼蛋革命”</a>
-</h2>
-<p>香港泛民主派组织“民主动力”副召集人郑宇硕表示，旺角冲突不是一场革命，而是因为香港社会累积了很多的不满和矛盾。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_hk_riot_joseph_cheng" target="bbc-mirror">香港民主派学者：旺角冲突不是“鱼蛋革命”</a>
 </h2>
 <p>香港泛民主派组织“民主动力”副召集人郑宇硕表示，旺角冲突不是一场革命，而是因为香港社会累积了很多的不满和矛盾。</p>
 <p>
