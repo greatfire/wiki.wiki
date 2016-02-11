@@ -64,7 +64,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HsfD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">参与打击偷渡？北约尚需考虑</a>
 </h2>
@@ -141,7 +141,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hsmf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国外长法比尤斯辞职</a>
 </h2>
