@@ -17,6 +17,44 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Htnk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">去德国！越来越受游客欢迎</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）到德国度假越来越受到欢迎。周四（2月11日），位于威斯巴登的德国联邦统计局公布的最新报告显示，从德国最北部城市弗兰斯堡(Flensburg)到南部巴伐利亚的奥伯斯多夫镇（Oberstdorf），2015年登记过夜的住宿人数（德国境内外）创下新高。旅馆、招待所、青年旅店、度假别墅和露营地共创下4亿3640万的住宿纪录，比2014年增加3%。这一数据已是连续第六次出现增长。</p>
+<p>
+2015年，外国游客的住宿人数为7970万，增加了5%。德国境内的住宿人数为3亿5670万。只有旅馆、招待所和至少可提供十张床位的其他住宿场所被列入了统计。</p>
+<p>
+<b>继续保持旺势</b></p>
+<p>
+德国旅游协会（DTV）会长莱茵哈德·迈耶（Reinhard Meyer）表示，"德国旅游业连续六年取得巨大成功"，这一上升趋势还将继续下去。他说，"迹象显示2016年将是不错的一年。""德国人的旅游热情依然很高，大部分德国人都希望在本国度假。"因此，迈耶预计2016年德国的旅客住宿人数将超过去年的成绩。</p>
+<p>
+<b>安全因素？</b></p>
+<p>
+其中一个可能的原因是，德国周边地区的安全变得更加不确定。欧洲第二大旅游公司托马斯·库克（Thomas Cook）已感受到恐袭威胁带来的影响。该公司负责人彼得·凡克豪尔（Peter Fankhauser ）周四（2月11日）在伦敦介绍说，"由于安全的不确定因素，部分客户延期或推迟了其旅游计划。"</p>
+<p>
+截至目前，该公司的夏季旅游项目售出29%，比去年同期减少2%。尽管如此，凡克豪尔预计，到土耳其的度假需求会迅速复苏。全球最大旅游公司途易（TUI）周二表示，与去年同期相比，到土耳其博斯普鲁斯（Bosporus）旅游的预定数量减少了40%。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19042416/15755624" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,15755624_401,00.jpg" alt="Chinesische Touristen in München" title="慕尼黑的中国游客"></a>
+<p>慕尼黑的中国游客</p>
+</div> 
+<p>
+<b>中国游客人数未减</b></p>
+<p>
+中国人已经是全世界范围内的旅游冠军，也更频繁的拜访德国。德国国家旅游局对2015年中国游客在德国过夜数量统计显示，去年1到8月份，中国游客在德国过夜数达170万。同比增长30.4%。德国国家旅游局预测，来自中国市场的过夜住宿人数将在2030年超过500万。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Htn6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">开城工业园变“军管区” 韩方人员遭驱逐</a>
 </h2>
 <p>
@@ -66,7 +104,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HtkD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">呼吁书全文：人的尊严不可侵犯</a>
 </h2>
@@ -849,98 +887,6 @@ Rüdiger Frank是维也纳大学东亚学教授，也是韩国朝鲜大学和首
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HsZE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：德国的铁路信号系统“其实很可靠”</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%B4%E4%BC%90%E5%88%A9%E4%BA%9A%E7%81%AB%E8%BD%A6%E5%AF%B9%E6%92%9E%E6%98%BE%E7%84%B6%E5%9B%A0%E4%BA%BA%E4%B8%BA%E9%94%99%E8%AF%AF/a-19037619" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">巴伐利亚火车对撞显然因“人为错误”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据30多家德国日报组成“德国编辑网”报道，巴伐利亚火车严重的对撞事故估计是因一名铁路工作人员的“错误决定”造成的。
-(10.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%B4%E4%BC%90%E5%88%A9%E4%BA%9A%E7%81%AB%E8%BD%A6%E5%AF%B9%E6%92%9E%E4%BA%8B%E6%95%85-%E8%87%B3%E5%B0%9110%E4%BA%BA%E6%AD%BB%E4%BA%A1/a-19036799" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">巴伐利亚火车对撞事故 至少10人死亡</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>巴伐利亚南部周二发生火车对撞事故，造成10人死亡，多人受伤。出于对死者的尊重，德国各政党宣布取消“圣灰星期三”在巴伐利亚的政治活动。德媒援引消息人士指出，事故可能是“人为疏失”造成。 (09.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%B4%E4%BC%90%E5%88%A9%E4%BA%9A%E8%BF%91%E5%B9%B4%E6%9D%A5%E6%9C%80%E4%B8%A5%E9%87%8D%E7%9A%84%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85/a-19036053" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“巴伐利亚近年来最严重的交通事故”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周二（2016.2.9）清晨，德国巴伐利亚南部靠近奥地利边境的埃贝林（Bad Aibling）地区，发生两列火车相撞的严重事故，9人死亡，百余人受伤，其中10人伤势严重。 (09.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>德国之声：目前，这起事故的原因仍然在调查中，我们还不清楚究竟是人为因素还是技术原因。我们注意到发生事故的单线路段和德国许多其他同类线路一样，都是使用了</b><b>PZB90</b><b>信号系统。您是否能解释一下</b><b>PZB90</b><b>的工作机理？</b></p>
-<p>
-霍夫特(Prof. Dr. Uwe Höft)：PZB全称是"点式列车安全系统"，这本是一个很可靠的系统，已经应用了许多年。其工作原理是这样的：在铁轨旁安装有若干枚电磁铁，分布在信号机等处；而在列车上，也安装有电磁铁，它们与轨旁电磁铁协同，监控列车的行驶速度。比如，当信号机显示停车信号时，该处轨旁电磁铁的载频是2000赫兹；如果列车闯过了这个红灯，信号系统就会自动对这列车进行制动。</p>
-<p>
-除了停车信号，还有预备停车信号，由轨旁电磁铁以1000赫兹的载频表示。列车驶过预备停车信号时，司机必须按键确认该信号，并开始对列车进行减速。如果司机没有进行对应的操作，信号系统也会自动煞停列车。而在停车信号机前150米~300米处，通常还会有一个载频为500赫兹的轨旁电磁铁，用于监视行车速度。如果列车此时的车速大于限值，也会触发自动制动。</p>
-<p>
-<b>德国之声：那么，两列车在同一条轨道上迎头相撞，这又怎么会发生呢？</b></p>
-<p>
-霍夫特：正常情况下这是不会发生的。调度员负责铁路运行的安全有序，他向列车发布行车许可，并且确保列车相撞之类的事故不会发生。当然，也有一系列的技术保障措施来协助调度员的工作。而在信号系统出现故障的情况下，则有不同的降级行车模式；此时就必须要由人工来进行操作--关键是操作正确。至于此次事故的原因，现在大家都在猜测。调查事故原因是联邦铁路局、联邦铁路事故调查处的职责，他们会分析多项数据：比如司机和调度之间的通话记录，当然还有记录了司机所有操作的列车黑匣子。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1686/c-19037672/19035307" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19035307_404,00.jpg" alt="Deutschland Zugunglück bei Bad Aibling" title="事故原因依旧在调查中"></a>
-<p>事故原因依旧在调查中</p>
-</div> <p>
-<b>德国之声：在这样一套安全体系下，可能出错的环节在哪？</b></p>
-<p>
-霍夫特：信号系统有可能出现干扰或故障。此时，人工可以干预，以便绕过故障的信号系统。调度员可以进行操作，启用后备信号；司机这时就能得知他被允许闯过(故障的)停车信号。</p>
-<p>
-<b>德国之声：信号机显示红灯，却偏偏要闯过去，可以这样吗？</b></p>
-<p>
-霍夫特：当然不可以。停车信号就是用来指示你停车的。但是有时确实会有信号故障的情况，此时调度员却依然需要保证铁路继续运营。在这种人工操作模式下，安全等级确实不很高，但是我们还有司机和调度员，他们都必须按照既定的规程进行操作。最简单的一种后备信号，确实就是调度员指示司机可以闯过一个停车信号。正是因为铁路运营会出现故障，所以才要有这种允许闯红灯的可能性。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1686/c-19037672/19036718" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19036718_404,00.jpg" alt="Professor Uwe Höft" title="霍夫特教授"></a>
-<p>霍夫特教授</p>
-</div> <p>
-<b>德国之声：在可以预见的未来，全自动铁路系统有没有可能取代这种使用电磁铁的信号系统？</b></p>
-<p>
-霍夫特：更为现代化的信号系统理论上已经可以实现自动驾驶。但是德国的铁路网非常庞大，进行相应的改造需要大量的投入。全自动行车的铁路信号系统能够真正安全地投入运营，也许还需要非常长的时间。</p>
-<p>
-<b>德国之声：您刚才说"更为现代化的信号系统"，这究竟会是什么样子？</b></p>
-<p>
-霍夫特：欧洲现在正在推行一套新的信号系统，即ETCS(欧洲列车控制系统)。在最新通车的莱比锡-埃尔福特高铁线路上，就运用了这一系统。而在柏林和莱比锡之间的铁路线上，也安装了ETCS。不过，后者同时也保留有传统的信号系统，作为ETCS故障时的降级模式。</p>
-<p>
-莱比锡-埃尔福特高铁则完全放弃了传统信号。该线路的道床上分布着许多"应答机"，也就是小型的无线传感器。列车与调度所之间通过应答机传递数据。这已经很接近自动驾驶了。就算车头依然坐着司机，大部分操作都是自动化完成的。</p>
-<p>
-<b>德国之声：但是呢？</b></p>
-<p>
-霍夫特：但是相应的投资也是巨大的。短期内，德国不会大面积铺开ETCS系统，而是继续使用非常可靠的点式列车安全系统(PZB)。</p>
-<p>
-<b>德国之声：可是，我们也注意到</b><b>PZB</b><b>系统并不是完全地安全，您刚才也说到了这一点。有没有可能采取一些措施，让</b><b>PZB</b><b>更完善呢？</b></p>
-<p>
-霍夫特：那还是得整个地更换信号系统。从基本原理上而言，PZB已经解决了铁路行车上的很多安全缺陷。但是，如果出现非常情况，需要人工操作时--而人是会犯错误的--依然会出现事故。就算装备了自动化的ETCS信号系统，可能也依然无法保障百分百的安全。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
