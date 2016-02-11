@@ -21,7 +21,7 @@
 </h2>
 <p>发生在墨西哥北部一座监狱的骚乱和大火已经造成数十人死亡。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_china_us_india_south_sea" target="bbc-mirror">中国就美印南海联合巡逻建议发出警告</a>
 </h2>
