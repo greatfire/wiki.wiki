@@ -27,13 +27,13 @@
 </h2>
 <p>在三天的中国春节休市结束后，香港股市当天早上恢复交易，周四开盘迅速下跌超过4%。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160211_hong_kong_stock_market_0211" target="bbc-mirror">香港股市猴年首个交易日开盘大跌超4%</a>
 </h2>
 <p>在三天的中国春节休市结束后，香港股市当天早上恢复交易，周四开盘迅速下跌超过4%。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160211_vid_hongkong_clashes_hawkers" target="bbc-mirror">视频：香港旺角冲突中的小贩心声</a>
 </h2>
