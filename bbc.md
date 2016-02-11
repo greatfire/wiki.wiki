@@ -93,7 +93,7 @@
 </h2>
 <p>在大年初一香港旺角冲突中，其中一位备受瞩目的人物是香港“本土派”组织“本土民主前线”发言人黄台仰，BBC中文网为您介绍这位新闻人物。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160211_coc_hk_social_conflict" target="bbc-mirror">大家谈中国：子弹、鱼蛋与社会冲突</a>
 </h2>
@@ -129,13 +129,13 @@
 </h2>
 <p>美日韩开始单方面制裁朝鲜，朝鲜誓言将切断与韩国的两条通讯热线，并说开城工业园区现在已经成为了一个军事区域。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_sanction_on_north_korea" target="bbc-mirror">美日韩三国开始单方面制裁朝鲜</a>
 </h2>
 <p>朝鲜上周末发射“光明星4号”卫星引来国际社会一片声讨。美日韩认为朝鲜发射的是远程导弹，并开始单方面制裁朝鲜。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
