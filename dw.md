@@ -316,7 +316,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HteN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">5年来，叙利亚九分之一公民非死即伤</a>
 </h2>
@@ -623,7 +623,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HsfD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">参与打击偷渡？北约尚需考虑</a>
 </h2>
