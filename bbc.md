@@ -93,7 +93,7 @@
 </h2>
 <p>英格兰初级医生们拒绝了政府在薪酬上的让步，并表示英政府的最新提议还不够。 如果双方僵持不下无法解决争议，英政府将会宣布新的医生合同。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160211_hong_kong_stock_market_0211" target="bbc-mirror">香港股市开盘大跌超过4%</a>
 </h2>
