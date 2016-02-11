@@ -51,13 +51,13 @@
 </h2>
 <p>美国联储局局长耶伦给美联储短期内继续升息的预期泼冷水，并表示中国的不明朗因素令经济前景更难把握。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_taiwan_earthquake_15days" target="bbc-mirror">台湾台南地震15日公家机关降半旗</a>
 </h2>
 <p>台湾台南芮氏规模6.4强烈地震，造成“维冠金龙大楼”倒塌，至当地时间10日19时止，已有47死91仍失踪。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_hk_riot_vendors" target="bbc-mirror">观察：香港旺角冲突为何因小贩纠纷而起？</a>
 </h2>
