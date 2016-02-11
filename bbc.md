@@ -21,7 +21,7 @@
 </h2>
 <p>来自香港的报道说，周四（11日）晚间警察和民众在旺角行人专用区发生冲突，至少3人受伤。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_nato_aegean_sea_migrants" target="bbc-mirror">北约向爱琴海派遣军舰阻截人口偷运</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>沙特阿拉伯官员周四（2月11日）说，该国南部吉赞省的一名教师开枪打死了至少六名同事。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_tw_earthquake_rescue" target="bbc-mirror">台湾台南地震已超过132小时仍有59人被困</a>
 </h2>
