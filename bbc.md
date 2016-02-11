@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_us_ferguson_lawsuit" target="bbc-mirror">美联邦政府状告弗格森政府迫其警察改革</a>
+</h2>
+<p>美国弗格森市一名白人警察在2014年射杀黑人少年布朗的事件曾引发严重抗议，随后进行的调查发现当地警察队伍中广泛存在着种族偏见。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_us_election_carly_fiorina" target="bbc-mirror">美共和党唯一女总统参选人宣布退出</a>
+</h2>
+<p>同一天，新泽西州州长克里斯·克里斯蒂也宣布退出角逐。在费奥丽娜和克里斯蒂走后，共和党目前角逐党内提名的候选人只剩下7人。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_twletter_tw-newyear_earthquake" target="bbc-mirror">台湾来鸿：祈求平安的一年</a>
+</h2>
+<p>小年夜清晨高雄美浓发生6.4级地震，让台湾今年的农历年，蒙上了一层阴影，今年拜年的最常用语，不再是往年的“恭喜发财”，而是“平安、健康”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160211_fooc_finland_migrant_crisis" target="bbc-mirror">记者来鸿：移民和芬兰“失恋了”？</a>
 </h2>
 <p>曾经两情相悦。现在芬兰好像降温，警告“我这不是天堂”；移民好像移情，高呼我的最爱是伦敦。现实与理想之差让双方警醒？</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_us_carbon_plan_blocked" target="bbc-mirror">美国最高法院决定暂缓执行政府减排计划</a>
 </h2>
 <p>美国最高法院的裁决可能对奥巴马政府削减碳排放的计划造成严重影响，从而破坏美国政府去年在巴黎联合国气候大会上所作的承诺。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160210_uk_doctors_strike" target="bbc-mirror">英格兰初级医生举行第二次24小时大罢工</a>
-</h2>
-<p>初级医生是因为对薪酬以及周末上班计划感到不满而举行罢工的，星期三的最新罢工导致近3000个手术被取消。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160210_coc_rent_girefriend" target="bbc-mirror">大家谈中国：“租女友回家过年”是个“苦果”</a>
-</h2>
-<p>“租女友回家过年”是社会畸形化的产物，原罪不在外出的男子汉，而在家庭期望值过高。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_japan_stock" target="bbc-mirror">日经指数连续震荡　东京股市进入熊市</a>
-</h2>
-<p>东京股市周三（2月10日）延续前一日跌势，日经平均指数跌破15个月前的16000大关，较周二跌372点，跌幅为2.31%。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
