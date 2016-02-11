@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160211_coc_hk_social_conflict" target="bbc-mirror">大家谈中国：子弹、鱼蛋与社会冲突</a>
+</h2>
+<p>新年初二在香港旺角发生警民激烈冲突，令在香港生活接近二十多年的我实在摸不头脑袋，何时让殖民、后殖民“怕死”的香港人变得如此“勇武”？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_us_ferguson_lawsuit" target="bbc-mirror">美联邦政府状告弗格森政府迫其警察改革</a>
 </h2>
 <p>美国弗格森市一名白人警察在2014年射杀黑人少年布朗的事件曾引发严重抗议，随后进行的调查发现当地警察队伍中广泛存在着种族偏见。</p>
@@ -50,6 +56,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_hongkong_unrest_trial" target="bbc-mirror">香港旺角冲突  37人被控暴动罪受审</a>
 </h2>
 <p>香港媒体披露，控罪书指，他们涉违反《公安条例》第19（2）条，于2016年2月8日至9日凌晨，在旺角一带与其他人士参与暴动。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_hongkong_unrest_trial" target="bbc-mirror">香港旺角冲突  37人被控暴动等罪受审</a>
+</h2>
+<p>控罪书指，他们违反香港法例第245章公安条例第19（2）条，于2016年2月8日至9日凌晨，在旺角一带与其他人士参与暴动。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160210_hk_riot_linchunxuan" target="bbc-mirror">旺角冲突：学民思潮成员“被控‘暴动罪’”</a>
 </h2>
 <p>香港学民思潮表示，其成员林淳轩因为被指涉及日前旺角冲突事件，已遭香港警方拘捕。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_french_foreign_minister" target="bbc-mirror">法国外长洛朗·法比尤斯称其已经辞职</a>
-</h2>
-<p>有法国媒体报道说，奥朗德总统可能会让法比尤斯去领导法国的宪法法庭。 目前还没有迹象表明谁将接替法比尤斯。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160210_us_carbon_plan_blocked" target="bbc-mirror">美国最高法院决定暂缓执行政府减排计划</a>
-</h2>
-<p>美国最高法院的裁决可能对奥巴马政府削减碳排放的计划造成严重影响，从而破坏美国政府去年在巴黎联合国气候大会上所作的承诺。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

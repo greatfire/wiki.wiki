@@ -39,7 +39,7 @@
 
 </p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HteN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">5年来，叙利亚九分之一公民非死即伤</a>
 </h2>
@@ -118,7 +118,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HteX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">通过数字看慕尼黑安全会议</a>
 </h2>
@@ -153,7 +153,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HslM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">充满政治味道的柏林电影节</a>
 </h2>
