@@ -17,6 +17,85 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HteN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">5年来，叙利亚九分之一公民非死即伤</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）2011年春季，叙利亚进入暴力统治时期，先是在阿拉伯之春的大背景下出现和平抗议，但很快抗议活动遭到镇压，国家陷入内战。本周四（2月11日），英国《卫报》独家发表非政府组织"叙利亚政治研究中心"的调研结果，该报告显示，在5年的时间里，叙利亚因战火死亡人数为47万，伤者190万。换言之，11.5%的叙利亚公民在这场战争中不是死亡便是受伤。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%99%E5%88%A9%E4%BA%9A%E9%98%BF%E5%8B%92%E9%A2%87%E6%88%98%E4%BA%8B%E5%B7%B2%E8%87%B4%E6%95%B0%E7%99%BE%E4%BA%BA%E4%B8%A7%E7%94%9F/a-19038396" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙利亚阿勒颇战事已致数百人丧生</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据人权组织称，叙利亚政府军在阿勒颇省发动的攻势已造成500多人死亡。与此同时，土耳其称在土叙边境拦截了一伙越境者，并在他们行李中发现爆炸物和自杀攻击腰带。 (10.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%BF%9B%E4%B8%80%E6%AD%A5%E6%89%BF%E8%AF%BA%E6%94%AF%E6%8F%B4%E5%9C%9F%E8%80%B3%E5%85%B6%E5%BA%94%E5%AF%B9%E9%9A%BE%E6%B0%91%E5%8D%B1%E6%9C%BA/a-19034453" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国进一步承诺支援土耳其应对难民危机</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在默克尔和土耳其总理达武特奥卢谈话的同时， 又有人在爱琴海海域溺死。身处土叙边境数万名难民的情况也变得更糟。由于欧盟并不团结，所以默克尔必须挨个“找朋友”。 (08.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%8F%99%E5%88%A9%E4%BA%9A%E7%9A%84%E6%9C%80%E5%90%8E%E4%B8%80%E5%BD%B9/a-19033347" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：叙利亚的最后一役？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在国际社会还寄希望于日内瓦和平谈判之际，俄罗斯和阿萨德政府已在通过进攻阿勒颇制造既成事实。而这场战争的最后只有一个得益者。
+(08.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%95%86%E8%AE%AE%E6%8E%A7%E5%88%B6%E9%9A%BE%E6%B0%91-%E9%BB%98%E5%85%8B%E5%B0%94%E5%86%8D%E8%AE%BF%E5%9C%9F%E8%80%B3%E5%85%B6/a-19032958" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">商议控制难民 默克尔再访土耳其</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>为了尽快减少入境难民数量，德国总理默克尔再次访问土耳其。作为叙利亚的邻国，土耳其是许多难民前往欧洲途中关键的一站。 (08.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+这一数据比联合国公布的叙利亚因战争死亡的25万人高出近一倍。"叙利亚政治研究中心"这份调研报告的作者纳萨（Rabie Nasser）对《卫报》对此解释，联合国在战争期间无法在叙利亚国内获取足够资料。据《卫报》报道，"叙利亚政治研究中心"在当地收集资料、进行调研后撰写的这份报告，此前，联合国也多次引用过这些报告提供的数据。报告还显示，2010年时，叙利亚的人均寿命为70岁，2015年则降到了55.4岁。45%的叙利亚人已离乡背井。</p>
+<p>
+据联合国最新消息，被叛军占领、受到叙政府军攻击的阿勒颇市内仍有30万人，他们的生存境况令人堪忧，不仅缺水，食品也全部依赖外援。红十字会每天在100个站点分发食品。阿勒颇市早已断电，汽油等能源燃料也供不应求。联合国估计，如果局势恶化下去，会有15万当地居民继续出逃。目前已有约5万人从阿勒颇新近走上逃亡道路，其中大多数人逃到叙土边境，在叙利亚一侧被收容。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19041835/19041441" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19041441_401,00.jpg" alt="Syrien Armut in Aleppo" title="空袭后的阿勒颇"></a>
+<p>空袭后的阿勒颇</p>
+</div> <p>
+<b>库尔德人夺下战略要地</b></p>
+<p>
+与此同时，活动人士传出消息称，库尔德武装在阿勒颇省从极端伊斯兰武装手中攻下一处战略地位极其重要的空军基地。据叙利亚人权监督机构的消息，库尔德人民保卫组织同阿拉伯联军一道，从空军基地赶走了极端伊斯兰武装以及其他武装团体。由此，极端伊斯兰分子失去了他们在该省控制的唯一军用机场。</p>
+<p>
+叙利亚政府军的地面作战受到俄罗斯军队的空中配合。阿勒颇市的境况恶化后，包括默克尔在内的政府家批评俄罗斯的空炸行为直接导致难民激增。她称土叙边境的难民潮是一场灾难并说，俄罗斯对平民的轰炸违反了联合国决议。</p>
+<p>
+<b>3月1日实现停火？</b></p>
+<p>
+联合国安理会若干成员国要求俄罗斯停止轰炸。新西兰驻联合国大使范·波门（Gerard van Bohemen）认为，俄罗斯的空袭是"阿勒颇危机的直接原因"。英法等国也呼吁莫斯科停止空袭，以便允许人道救援工作正常展开。</p>
+<p>
+是否实现停火，有媒体报道称，俄罗斯正与美国进行着磋商。这一说法得到俄罗斯驻联大大使舒尔金（Witali Tschurkin）的证实。据透露，俄罗斯提出3月1日停火的建议，但美国国务院发言人则说，慕尼黑安全会议前不可能对任何建议进行分析或讨论。</p>
+<p>
+不过，正是在慕尼黑会议前夕，所谓"叙利亚联络小组"成员计划召集会议。除美国国务卿克里、俄罗斯外长拉夫罗夫、德国外长施泰因迈尔外，伊朗和沙特的代表也将受邀到会。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HteX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">通过数字看慕尼黑安全会议</a>
 </h2>
 <p>
@@ -50,7 +129,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HslM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">充满政治味道的柏林电影节</a>
 </h2>
@@ -810,35 +889,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HsSU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">小贩再现旺角</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）香港《南华早报》报道，旺角通宵骚乱过后，一些小贩周三晚上（2月9日）重现街头。这些没有许可证的摊位指望能够趁春节期间多赚些钱。</p>
-<p>
-《苹果日报》报道，有小贩接受媒体采访时表示对警方和示威者同样不满，他们只想安安静静地做生意。一名姓邓的小贩表示：“他们的原意是好的，但好像太过激动。”另外一名姓黃的小贩对本土派十分不领情，他怀疑示威者过激，甚至质疑有人借他们与政府抗争。还有小贩说，食环署新年扫荡并不合理，不但让这种文化特色消失也增加了官民矛盾，另外一方面，本土派过激示威者帮倒忙，反而影响生意。</p>
-<p>
-曾任保安局长的新民党主席叶刘淑仪对旺角事件表态，她说法庭对“占中”时犯法的青年人裁决太轻，使暴力冲击行为越来越重。根据《明报》报道，这位新民党主席周三在商台节目中表示，法庭对前年“占中”时犯法的青年人裁决太轻，“罚几百块或者感化令”，让青年人以为犯法后不用负出什么代价，“令暴力冲击行为愈来愈重”。</p>
-<p>
-她还补充说道，香港的年青人情况与台湾类似，比如他们的收入常年并无增加，房价却飙升几倍，令他们看不到出路，所以有些人走入“歪路”，用暴力发泄不满。</p>
-<p>
-“学民思潮”成员被捕</p>
-<p>
-根据香港《南华早报》周三报道，当地时间周三早上，“学民思潮”成员林淳轩（Derek Lam Shun-hin）因涉嫌参与旺角骚乱事件在香港国际机场被警方带走。香港学生组织"学民思潮"确认了这一消息，但强调林淳轩并没有袭警，也没有暴力行为。</p>
-<p>
-《明报》援引该组织一名发言人表示，林淳轩当天计划飞赴台湾，与在那里的家人相聚。该学生组织要求警方立即将林释放，并称他只是在旺角街头光顾小贩。"学民思潮"发布的一份声明指出，林淳轩在初一晚抵达旺角光顾小贩。……过程中沒有做出袭击警方以及任何暴力行为，学民思潮对于警方滥捕深表愤慨，支持小贩也要面临政权打压实在可耻。"</p>
-<p>
-《南华早报》指出，林此前涉嫌于占中期间在政府机构袭击保安及警员而被控犯有普通袭击罪，审判定于2月18日举行。《香港商业电台》援引"学民思潮"召集人黄之锋批评警方不按照程序办公，没有搜查令就尝试强行进入林淳轩家搜屋。他质疑警方有黑名单，曾经声援的都要拘捕。</p>
-<p>
-该媒体指出，警方逮捕的人数已经上升到64人。</p>
-<p>
-香港食物及卫生局長高永文今日向媒体表示，旺角骚乱过后，公立医院接受约130名伤者，其中90人为警务人员，5人是媒体工作者。《明报》一名记者表示自己在骚乱期间被警员殴打，已向警方投诉。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息</em><em>！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
