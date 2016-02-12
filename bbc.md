@@ -27,13 +27,13 @@
 </h2>
 <p>路透社报道，前中共中央统战部部长令计划的弟弟令完成透过律师确认自己在美国，但拒绝透露是否申请政治庇护。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_tw_quake_rescue_quit" target="bbc-mirror">台湾地震：搜救传出官方排挤民间组织</a>
 </h2>
 <p>周五是台湾南部发生地震的第7天，但是却传出了民间的中华搜救总队大约300人撤离、退出救灾工作的消息。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160211_uk_hse_star_wars" target="bbc-mirror">英国工作安全机构起诉星战制作公司</a>
 </h2>
