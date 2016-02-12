@@ -33,13 +33,13 @@
 </h2>
 <p>中国外长王毅周五（2月12日）表示，中国将会支持联合国安理会的决议，让朝鲜对其近期的行动“付出必要的代价”，从而让平壤重回谈判桌。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160212_gravitational_waves" target="bbc-mirror">爱因斯坦预言百年 引力波终被发现</a>
 </h2>
 <p>距离爱因斯坦1916年预言引力波存在一百年后，科学家们终于证明了这一预言。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_eu_china_steel_investigation" target="bbc-mirror">欧盟扩大调查中国钢铁“倾销”种类</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>墨西哥北部蒙特雷市(Monterrey)一所监狱内两敌对帮派发生冲突，导致49人死亡，12人受伤。官方称目前已控制局势，无人逃狱。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_syrian_ceasefire" target="bbc-mirror">美国务卿克里：达成叙利亚停火协议</a>
 </h2>
