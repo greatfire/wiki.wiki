@@ -17,6 +17,47 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HuiX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚停火？反对派满腹狐疑</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）曾经在阿萨德麾下担任叙利亚副总理的希贾卜(Riad Hidschab)，2012年倒戈后，如今是叙反对派各派别的首席协调员，他对阿萨德的决策以及行为方式了如指掌。针对最新提出的停火建议，希贾卜以及其他反对派成员都认为，只有在阿萨德下台的情况下才能接受停火。</p>
+<p>
+希贾卜对媒体表示："停止对平民以及居民区的轰炸是'暂时放下武器'。真正实现'停火'，必须要切实推动政治进程，必须要让阿萨德交出大权，必须要让外国武装力量撤出叙利亚。"</p>
+<p>
+希贾卜对是否能够实现真正停火表示怀疑。目前，叙利亚政府军依然在强硬地对反对派各武装发动攻势，尤其是在北部的阿勒颇地区。阿勒颇市的东城目前为反对派所占领，但是最重要的补给线路已经被政府军切断；反对派事实上已经在阿勒颇市被政府军包围。</p>
+<p>
+政府军的盟友包括什叶派武装以及俄罗斯空军。不过，俄军一直坚称在叙利亚的空袭行动只针对恐怖组织"伊斯兰国"。日内瓦海湾研究中心的防务问题专家阿勒阿尼(Mustafa Alani)则指出，俄罗斯不仅仅是在打击"伊斯兰国"，"在叙利亚南部并没有'伊斯兰国'等极端组织，但是俄军依然对那里发动了大约800次空袭，帮助叙利亚政府军控制那里的边境；
+<a href="http://dw.com/zh/%E5%8F%99%E5%88%A9%E4%BA%9A%E9%98%BF%E5%8B%92%E9%A2%87%E6%88%98%E4%BA%8B%E5%B7%B2%E8%87%B4%E6%95%B0%E7%99%BE%E4%BA%BA%E4%B8%A7%E7%94%9F/a-19038396">在北部的阿勒颇地区也是同样的情况</a>。" </p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19045937/19044779" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19044779_404,00.jpg" alt="Deutschland Münchener Sicherheitskonferenz 2016 Staffan de Mistura" title="联合国叙利亚问题特使德米斯图拉"></a>
+<p>联合国叙利亚问题特使德米斯图拉</p>
+</div> <p>
+这也是上周有关叙利亚内战的谈判无法取得进展的一大原因。谈判代表在日内瓦谈着和平，与此同时政府军则在俄军战机的协同下向前推进，占领了此前由反对派控制的地区。也正因此，叙利亚反对派谈判委员会的穆斯拉特(Salim al-Muslat)对
+<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E7%A4%BE%E4%BC%9A%E5%AF%BB%E6%B1%82%E4%B8%80%E5%91%A8%E5%86%85%E5%9C%A8%E5%8F%99%E5%88%A9%E4%BA%9A%E5%AE%9E%E7%8E%B0%E5%81%9C%E7%81%AB/a-19044125">美俄的叙利亚停火共识</a>表示怀疑；他说："我们赞赏我们的朋友们为帮助叙利亚人民而作出的努力。而现在，我们需要看到切实的行动。一旦停火共识能够转化成现实，我们就准备好开启政治进程。"</p>
+<p>
+<b>阿萨德：决心收复全部国土</b></p>
+<p>
+联合国叙利亚问题特使德米斯图拉(Staffan de Mistura)则乐观地认为，叙利亚问题和平谈判能够重新开启。他在接受德国之声采访时表示，除了停火谈判，别无他选。德米斯图拉还特别强调了俄罗斯对叙利亚政府的影响力。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19045937/19045412" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19045412_404,00.jpg" alt="Damaskus Baschar al-Assad AFP Interview" title="阿萨德周四接受了法新社专访"></a>
+<p>阿萨德周四接受了法新社专访</p>
+</div> <p>
+就在周四，叙利亚总统阿萨德在接受法新社采访时强调，他决心收复整个叙利亚。"如果我们说，我们放弃国家的某一部分，这是不符合逻辑的。"阿萨德表示，打击反对派武装的战斗可能会是长期的。他还指出，收复全部国土是一个"我们毫不犹豫去争取实现的目标"。与此同时，阿萨德也表示愿意就结束内战问题参加谈判。他说，叙利亚政府从危机一开始就做好了"谈判以及政治行动的准备"，但是"谈判不意味着停止反恐战争"。阿萨德说，两方面都是必须的，而且并不相互关联。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hui8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">王毅：要让朝鲜“付出必要代价”</a>
 </h2>
 <p>
@@ -936,79 +977,6 @@ rechts
 ·实现一个保护人性尊严、具有和谐社会前景的欧洲。</p>
 <p>
 尤其在危机时刻，我们不能放弃这个社会取得的民主、社会福利和人道成果。保护人的尊严是我们的目标。在德国和整个欧洲，本着宽容、互助、民主和法治的精神团结在一起，我们责无旁贷。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HtgL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人的尊严不受侵犯</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）大量逃亡难民和移民让德国必须面对前所未有的巨大挑战。正因为这种挑战非同寻常，所以也就催生了这个独一无二，不同寻常的主张世界开放、团结、民主、法治的联盟。该联盟反对低容忍、仇视和暴力。参与联盟的包括来自社会福利、宗教、体育、自然保护、文化等领域的组织。这有可能是德国目前为止规模最大的公民社会联合体。</p>
-<p>
-<b>紧急发出政治信号</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19041957/19041930" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19041930_404,00.jpg" alt="Reiner Hoffmann" title="德国工会联合会主席霍夫曼（Reiner Hoffmann）"></a>
-<p>德国工会联合会主席霍夫曼（Reiner Hoffmann）</p>
-</div>
-<p>我们想借此呼吁发出一个紧急而明确的政治信号：是的，挑战是巨大的。但是我们相信作为公民社会组织，我们可以和那些逃难的人们一道应对这种挑战。这需要各方付出努力，对于我们，对于那些逃难者和移民来说都是如此。就像呼吁中提到的那样，想要成功没有条件和规则是不行的。没有在教育、基础设施和人员上的投资也是不行的。</p>
-<p>
-我们需要向那些用种族主义、敌视和仇恨的态度面对这些挑战的人明确表明我们的政治立场。看到900多次针对难民住所的攻击和许多欧盟成员国明显向右倾斜，我们必须遏制这种情况继续发展下去。每一次针对难民住所的攻击都是不因该发生的。必须清楚地认识到，如今在德国以及其他收留难民的国家里，数千名志愿者鼎立相助，地方政府、学校、警察局、企业、 难民和移民收容所中工作人员孜孜不倦的努力才是当今更重要的主流。我们的呼吁针对右翼民粹分子和右翼极端分子，不管他们披着什么样的外衣。我们号召行动起来抵制他们，在街道、工作岗位和互联网上。</p>
-<p>
-<b>工作能让人融入社会</b></p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%B7%A8%E5%85%9A%E6%B4%BE%E8%81%94%E7%9B%9F%E5%8F%91%E5%87%BA%E5%BC%80%E6%94%BE%E5%AE%BD%E5%AE%B9%E5%80%A1%E8%AE%AE/a-19041928" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国跨党派联盟发出“开放宽容倡议”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>来自德国社会和宗教界的代表们希望围绕难民问题的讨论能够更加实事求是，并签署呼吁书，要求德国更加面向世界，反对种族主义。 (11.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/5%E5%B9%B4%E6%9D%A5%E5%8F%99%E5%88%A9%E4%BA%9A%E4%B9%9D%E5%88%86%E4%B9%8B%E4%B8%80%E5%85%AC%E6%B0%91%E9%9D%9E%E6%AD%BB%E5%8D%B3%E4%BC%A4/a-19041835" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">5年来，叙利亚九分之一公民非死即伤</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据一个非政府组织的调查，叙利亚5年来的战争已造成40万人死亡，190万受伤。这一数据比联合国公布的高出近一倍。 (11.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%9E%81%E5%8F%B3%E6%9A%B4%E5%8A%9B%E4%BA%8B%E4%BB%B6%E5%9C%A8%E6%80%A5%E5%89%A7%E4%B8%8A%E5%8D%87/a-19041579" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国极右暴力事件在急剧上升</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国联邦内政部提供的数据显示，2015年德国极右翼犯罪行为在迅速增加，其中有仇外背景的又占多数。 (11.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%81%94%E9%82%A6%E5%8A%B3%E5%8A%A8%E5%B1%80%E9%9A%BE%E6%B0%91%E5%B0%B1%E4%B8%9A%E5%89%8D%E6%99%AF%E8%89%AF%E5%A5%BD/a-19033696" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国联邦劳动局：难民就业前景良好</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>反对默克尔政策的人有一个偏见：“难民抢了我们的饭碗”。德国联邦劳动局（Bundesagentur für Arbeit）对此却有别的看法：目前就业市场并未饱和。 (08.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>我们创立这个联盟的原因是，在工作中、无论是在办公室、工厂、工地或是超级市场，这些地方是能够全面使人融入社会的地方。几十年来，这里是不同文化，不同种族的人们相遇的地方。这些人齐心协力，互相了解，因此不再陌生。为了让他们融入社会，我们工会的成员和职工委员会将付出努力。联盟中的伙伴组织将在它们自己的框架内为实现呼吁的目标而努力。同时，我们也会为此共同开发新的组织形式。</p>
-<p>
-除此之外，目前的10个会员组织还希望能够进一步扩大世界开放联盟的规模。这不是一个只向少数人开放的活动。在接下来几周的时间里，我们会继续与潜在的伙伴机构、公共领域的名人取得联系，争取让他们与我们一起合作或加入到我们的行列。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
