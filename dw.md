@@ -80,7 +80,7 @@
 <i>[摘编自其他媒体的内容，不代表德国之声的立场或观点]</i></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HuU2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德银：下一个“雷曼兄弟”？</a>
 </h2>
@@ -250,7 +250,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HuQJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：惧怕崩溃</a>
 </h2>
