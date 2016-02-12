@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_syrian_ceasefire" target="bbc-mirror">美国务卿克里：达成叙利亚停火协议</a>
+</h2>
+<p>美国国务卿克里（John Kerry）周五（12号）称，慕尼黑会议的参会国一致同意叙利亚一周内在全国范围停止“敌对行动”。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_ling_wancheng_denial" target="bbc-mirror">“令完成否认向美国交出中国国家机密”</a>
+</h2>
+<p>路透社报道，前中共中央统战部部长令计划的弟弟令完成透过律师确认自己在美国，但拒绝透露是否申请政治庇护。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_tw_quake_rescue_quit" target="bbc-mirror">台湾地震：搜救传出官方排挤民间组织</a>
 </h2>
 <p>周五是台湾南部发生地震的第7天，但是却传出了民间的中华搜救总队大约300人撤离、退出救灾工作的消息。</p>
@@ -87,7 +99,7 @@
 </h2>
 <p>台湾台南里氏规模6.4强烈地震，造成“维冠金龙大楼”倒塌，至当地时间11日20时止，已有65死59仍失踪。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160211_explainer_bernie_sanders" target="bbc-mirror">美国大选中的“怪咖”：伯尼·桑德斯</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_us_election_carly_fiorina" target="bbc-mirror">美共和党唯一女总统参选人宣布退出</a>
 </h2>
 <p>同一天，新泽西州州长克里斯·克里斯蒂也宣布退出角逐。在费奥丽娜和克里斯蒂走后，共和党目前角逐党内提名的候选人只剩下7人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_twletter_tw-newyear_earthquake" target="bbc-mirror">台湾来鸿：祈求平安的一年</a>
-</h2>
-<p>小年夜清晨高雄美浓发生6.4级地震，让台湾今年的农历年，蒙上了一层阴影，今年拜年的最常用语，不再是往年的“恭喜发财”，而是“平安、健康”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160211_fooc_finland_migrant_crisis" target="bbc-mirror">记者来鸿：移民和芬兰“失恋了”？</a>
-</h2>
-<p>曾经两情相悦。现在芬兰好像降温，警告“我这不是天堂”；移民好像移情，高呼我的最爱是伦敦。现实与理想之差让双方警醒？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
