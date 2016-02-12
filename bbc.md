@@ -21,7 +21,7 @@
 </h2>
 <p>捕鲸受谴责影响国家形象，经济上不划算，国人也不吃鲸鱼肉了。那么日本为什么还一意孤行呢？记者一番研究，结果大跌眼镜！</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160212_hongkong_uk_report" target="bbc-mirror">英国外交部：李波失踪“严重违反”中英联合声明</a>
 </h2>

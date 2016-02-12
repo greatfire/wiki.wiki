@@ -17,6 +17,82 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HuFt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩朝关系紧张 开城工业园再"受伤"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）平壤本周四宣布驱逐开城工业园区内的所有韩方人员后，韩国向朝鲜发出不要损害园内设备的警告，并表示，朝鲜要为关闭工业园，驱逐韩国工作人员并冻结韩国公司的资产承担后果。路透社报道，韩国统一部长官洪容杓（Hong Yong Pyo）在记者会上表示，朝鲜冻结资产的行动是"非法的"。他向媒体表示： "从现在起发生的事情朝鲜应负全部责任。"</p>
+<p>
+在韩国周三决定中止开城工业园区的运行后，朝鲜一天之后（2月11日）宣布，
+<a href="http://dw.com/zh/%E5%BC%80%E5%9F%8E%E5%B7%A5%E4%B8%9A%E5%9B%AD%E5%8F%98%E5%86%9B%E7%AE%A1%E5%8C%BA-%E9%9F%A9%E6%96%B9%E4%BA%BA%E5%91%98%E9%81%AD%E9%A9%B1%E9%80%90/a-19042376">驱逐工业园区内的所有韩方人员</a>。朝鲜中央通讯社（KCNA）报道，开城工业园被朝鲜军方接管，至当地时间周四晚5点，所有韩方人员必须撤离。</p>
+<p>
+韩国政府表示，所有韩方人员已在几个小时内撤离工业园。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19044161/19041685" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19041685_404,00.jpg" alt="Südkorea Polizist" title="本周四的开城工业园"></a>
+<p>本周四的开城工业园</p>
+</div>
+<p>开城工业园位于朝韩边界几公里处的朝鲜境内，被认为是朝鲜对外界的窗口，是平壤仅有的几项外汇收入来源之一。</p>
+<p>
+园区内有超过124家企业，共雇用大约5.4万名朝鲜工人。人工成本低廉，主要生产纺织品、服装、家用电器及机器、汽车和半导体零配件。企业将工资支付给朝鲜政府，而不是直接交给工人本人。</p>
+<p>
+朝鲜祖国和平统一委员会在声明中表示："（工业园区内）资产，包括设备、材料和韩企产品被全部冻结.....除了私人物品之外，离开园区的人不准拿走任何东西。"</p>
+<p>
+声明还表示，一旦他们离开，朝将切断板门店与韩国的军事热线电话。</p>
+<p>
+该委员会称，韩方周三关闭开城工业园的行动结果了朝韩关系"最后的生命线"，是一个可能将朝鲜半岛推向争端边缘的"危险宣战"。</p>
+<p>
+今年年初朝鲜进行了
+<a href="http://dw.com/zh/%E6%9C%9D%E6%A0%B8%E8%AF%95%E9%AA%8C%E5%90%8E%E9%A9%BB%E9%9F%A9%E7%BE%8E%E5%86%9B%E8%BF%9B%E5%85%A5%E6%9C%80%E9%AB%98%E8%AD%A6%E6%88%92/a-18971629">第四次核试验</a>。不久之后，平壤又宣布发射了一枚远程火箭。</p>
+<p>
+西方国家和联合国安理会都发出谴责，认为朝鲜仍使用弹道导弹技术进行了违反安理会相关决议的发射行动，并发出威胁会对朝鲜收紧制裁。</p>
+<p>
+英国驻联合国大使里克罗夫特(Matthew Rycroft)表示，联合国计划"尽快"通过对朝鲜的制裁决议。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HuGm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台南举行地震头七法会  死亡人数或过百</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）上周发生的台湾南部6.4级地震进入第七天。台湾灾害应变中心公布的最新消息显示，截至12日下午，地震已造成96人罹难（其中维冠金龙大楼内94人）、550人受伤（71人住院）、失联28人，目前仍持续搜救中。《苹果日报》称，从12日凌晨到当天下午，搜救人员共寻获29具尸体。台南市长赖清德表示，（失联的人）如果生还最好，但目前看来生还机会非常非常小。</p>
+<p>
+台南震灾区罹难者头七超荐法会周五（2月12日）在南区殡仪馆举行。据台湾中央社报道，台南市殡葬管理所在南区殡仪馆景行厅搭设"0206震灾罹难者追思灵堂"，供家属及各界人士祭拜吊唁。头七当天，总统马英九、民进党总统当选人蔡英文，以及行政院长张善政、立法院长苏嘉全等人，陆续前往灵前致祭。下周一是全台湾哀悼日，当日下半旗致哀。</p>
+<p>
+台湾媒体援引防灾应变中心的工作汇报指出，维冠大楼的其中五栋11日已拆除完，估计剩余部分12日完成清拆，但为配合搜救，拆除进度较为缓慢。台南当地停水户数已减少至三万户，正全力抢修，预料14日晚可恢复大部分供水。</p>
+<p>
+<b>假扣押建商财产</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19044216/19034416" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19034416_404,00.jpg" alt="Taiwan Erdbeben Rettung von Überlebenden" title="搜救工作继续进行，发现生还者希望渺茫"></a>
+<p>搜救工作继续进行，发现生还者希望渺茫</p>
+</div>
+<p>地震发生后，当局怀疑灾情最严重的维冠金龙大楼承的建商有偷工减料之嫌，3名负责人被台南地方法院以涉及业务过失致死罪羈押禁见。台南市政府代表部分受灾户，向台南地院提出假扣押声请，避免林明辉、张魁宝、郑进贵及黄厚民等9人转移财产。地院周五裁定，假扣押建商林明辉等人在新台币3000万元范围内的财产。台南市政府表示，将尽快提供担保进行扣押程序，并吁请受灾户表达声请及委託假扣押意愿。</p>
+<p>
+中央社引述台南市府解释初步扣押金额3000万元的主要原因是："该等提出声请之受灾户均为房屋倒塌的受损者及轻伤者，遂先以房屋等财物损失估算声请金额。且维冠金龙大楼仍在救灾中，导致无法一次完整计算假扣押之实际金额。"</p>
+<p>
+台南市政府目前初步清查，林明辉名下的不动产分别坐落于台南市白河区、善化区、永康区、西港区、关庙区等至少30笔土地；张魁宝名下不动产坐落于新北市新庄区土地及建物各1笔；郑进贵名下不动产坐落于台南市南区土地及建物各1笔。</p>
+<p>
+中央社的消息还称，台南地检署周五提讯在押的维冠建商林明辉，并由检察事务官带同林明辉到位于永大五路的住处搜索，同时传唤相关证人到庭厘清案情。南检也派人到灾区钻探采样，并委托台南土木技师公会鉴定大楼倒塌原因。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Htgt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前东德禁片将在柏林电影节上放映</a>
 </h2>
 <p>
@@ -852,100 +928,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HtaF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国极右暴力事件在急剧上升</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）过去一年里，德国国内极右翼犯罪现象急剧上升。根据目前安全机构得到的数据，2015年记录在案的该类犯罪共为13846起，同比增长率超过30%。这一数据还会增高，因为它们在年内还会得到补充和修改。与此同时，极右翼的暴力犯罪也在上升，去年的这一数字是496，今年则上升到921，其中691起暴力事件中有人身伤害行为。德国安全部门出具的极右翼暴力事件统计中，大部分即612起含有仇外动机。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%B8%AD%E9%97%B4%E6%B4%BE%E5%9C%A8%E5%90%91%E5%8F%B3%E8%BD%AC/a-18957577" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国中间派在向右转</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>去年德国发生600多起针对难民营的袭击案件。AfD和Pegida的兴起标志着，外国人在德国感受到的不只是热情好客，同时这个国家的仇外情绪也在增加。 (04.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%BB%8A%E5%B9%B4%E9%92%88%E5%AF%B9%E9%9A%BE%E6%B0%91%E8%90%A5%E7%9A%84%E8%A2%AD%E5%87%BB%E4%BA%8B%E4%BB%B6%E6%98%AF%E5%8E%BB%E5%B9%B44%E5%80%8D%E4%BB%A5%E4%B8%8A/a-18944330" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国今年针对难民营的袭击事件是去年4倍以上</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国圣诞节假日期间又发生针对难民营地的袭击。德国内政部长和宪法保卫局对排外袭击的增加和右翼势力的加强深感忧虑。 (27.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/pegida%E8%A1%8C%E5%8A%A8%E6%97%A5-%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%E5%8F%82%E4%B8%8E%E4%BA%BA%E6%95%B0%E4%B8%8D%E5%A6%82%E9%A2%84%E6%9C%9F/a-19030793" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">Pegida"行动日" 德累斯顿参与人数不如预期</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周六，全欧洲范围的“Pegida"支持者走上街头举行示威，德新社指出，在"Pegida"大本营德累斯顿，参与示威的人数比预期的少。在同一天，众多"Pegida"的反对者也走上街头。 (06.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-德国左翼党议员彼得拉·鲍（Petra Pau）定期得到联邦内政部的相关数据，并将它们公布在自己的网页上。本次她在网页上表示，以上发展趋势让人警醒。她对德新社说，正式修改后的数据会比现在公开的再增一倍，"这便意味着，我们每天经历3至4起含有极右动机的暴力事件。"它们显示，"只要同纳粹以人为敌的观念不相适应，就有可能遭遇生命危险。"</p>
-<p>
-她对德新社继续表示，据她的观察，新纳粹不是暴力危险的唯一来源，还有许多松散组织越爱越多地动员起来，袭击难民以及难民支持者。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HsfD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">参与打击偷渡？北约尚需考虑</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国和土耳其共同提出的让北约参与土耳其海岸警戒的建议是本周三（2月10日）举行的北约国防部长会议的主要议题之一。</p>
-<p>
-周三的会晤中，希腊表现出基本愿意参与海岸警戒任务，但是，该国同时也指出，从海上被救的难民必须被遣送回土耳其。<br><br>
-北约对德国和土耳其提出的这一建议首先感到惊讶。北约秘书长斯托尔滕贝格（Jens Stoltenberg）周二表示，要求了解更多细节。<br><br>
-周三，斯托尔滕贝格说，北约将极其仔细地检审哪些是力所能及的事，北约将和受到难民危机最大影响的盟友就这一请求举行十分紧密的对话。他希望，能在周四——国防部长会议举行的第二天——就此作出更多表态。</p>
-<p>
-<strong>德国外长表怀疑</strong></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19038043/19025838" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19025838_404,00.jpg" alt="Saudi-Arabien Riad Janadriya-Festival Steinmeier " title="德国外交部长施泰因迈尔和总理观点不一"></a>
-<p>德国外交部长施泰因迈尔和总理观点不一</p>
-</div>
-<p>社民党籍的德国外交部长施泰因迈尔（Frank-Walter Steinmeier）对北约参与打击偷渡团伙，协助缓解难民危机的选项表达了质疑的看法。他对德国媒体表示："北约无法在控制难民的问题上发挥作用"，但可以考虑的是北约参与协助侦查，比如"为有效打击偷渡犯罪活动提供及时信息"。至于叙利亚的和平进程，施泰因迈尔希望在本周举行的慕尼黑安全会议上能出现积极的进展。</p>
-<p>
-德国外长表示，俄罗斯也清楚"解决叙利亚问题不能靠轰炸"。他说莫斯科已经认识到，打击"伊斯兰国"恐怖组织也是符合俄罗斯利益的，因此"我们必须在慕尼黑进行的会谈中努力让共同的利益转化为共同的行动"。</p>
-<p>
-<b>北约不是首选</b></p>
-<p>
-对总理默克尔提出的让北约加入克服难民危机的提议，德国社民党（SPD）联邦议会党团副主席米策尼西(Rolf Mützenich)表示意外。他对《柏林报》（Berliner Zeitung）说，自己是通过默克尔和土耳其总理达武特奥卢（Ahmet Davutoglu）本周一在安卡拉共同召开的新闻发布会才了解到这一设想的。米策尼西认为要求北约加入，来加强海岸警卫、阻止犯罪团伙从海上偷渡难民并非最好的选择。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19038043/18901950" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18901950_401,00.jpg" alt="Flüchtlinge Boot Meer Griechenland Türkei Ägäis " title="从土耳其横渡地中海是难民偷渡前往欧洲的一条主要路径"></a>
-<p>从土耳其横渡地中海是难民偷渡前往欧洲的一条主要路径</p>
-</div> <p>
-各国国防部长周四还将讨论美国提出的一项请求：希望盟国协同提供机载预警和控制系统（AWACS）飞机。</p>
-<p>
-目前美国的一部分AWACS飞机在叙利亚和伊拉克执行协助打击"伊斯兰国"恐怖武装的任务，华盛顿希望盟国能派遣同类飞机到美国本土，这样美国就可以派更多的飞机前往中东。如果北约同意这样作，德国也有可能派飞机和人员到美国，不过这不同于德国士兵参与叙利亚军事行动，不需要德国联邦议院表决批准。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
