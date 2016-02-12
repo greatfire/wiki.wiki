@@ -39,7 +39,7 @@
 </h2>
 <p>路透社报道，前中共中央统战部部长令计划的弟弟令完成透过律师确认自己在美国，但拒绝透露是否申请政治庇护。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_tw_quake_rescue_quit" target="bbc-mirror">台湾地震：搜救传出官方排挤民间组织</a>
 </h2>
