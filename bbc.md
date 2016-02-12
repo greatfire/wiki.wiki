@@ -69,7 +69,7 @@
 </h2>
 <p>香港民间环保组织“结束一桶专弃”成员对BBC中文网说，警方搜到的所谓“武器”均是他们回收的弃用品。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_mexico_prison" target="bbc-mirror">墨西哥监狱起火与骚乱“已致数十人死亡”</a>
 </h2>
