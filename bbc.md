@@ -33,7 +33,7 @@
 </h2>
 <p>美国国务卿克里（John Kerry）周五（12号）称，慕尼黑会议的参会国一致同意叙利亚一周内在全国范围停止“敌对行动”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_ling_wancheng_denial" target="bbc-mirror">“令完成否认向美国交出中国国家机密”</a>
 </h2>
