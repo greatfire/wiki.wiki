@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_japan_mp_quit_scandal" target="bbc-mirror">日本提倡男性休产假议员承认有外遇辞职</a>
+</h2>
+<p>一名曾经因呼吁让男性休“产假”而引发全国讨论的日本议员，本周承认在妻子怀孕期间有外遇。他随后辞去了议员的职务。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_japan_stock_abe" target="bbc-mirror">日元大升股市暴跌 安倍约见日本央行总裁</a>
 </h2>
 <p>基于东京股市暴跌陷入的股灾状况，首相安倍晋三在周五约见了作为日本央行的日本银行总裁黑田东彦，讨论了该行在1月29日推出的负利率政策等。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>捕鲸受谴责影响国家形象，经济上不划算，国人也不吃鲸鱼肉了。那么日本为什么还一意孤行呢？记者一番研究，结果大跌眼镜！</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160212_hongkong_uk_report" target="bbc-mirror">英国外交部：李波失踪“严重违反”中英联合声明</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_saudi_killer" target="bbc-mirror">沙特一名教师开枪打死六名同事</a>
 </h2>
 <p>沙特阿拉伯官员周四（2月11日）说，该国南部吉赞省的一名教师开枪打死了至少六名同事。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_tw_earthquake_rescue" target="bbc-mirror">台湾台南地震已超过132小时仍有59人被困</a>
-</h2>
-<p>台湾台南里氏规模6.4强烈地震，造成“维冠金龙大楼”倒塌，至当地时间11日20时止，已有65死59仍失踪。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
