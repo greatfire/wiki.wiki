@@ -56,7 +56,7 @@
 
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HuGm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台南举行地震头七法会  死亡人数或过百</a>
 </h2>
@@ -91,7 +91,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Htgt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前东德禁片将在柏林电影节上放映</a>
 </h2>
