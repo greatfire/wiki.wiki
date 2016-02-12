@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160212_uk_press_independent_cease" target="bbc-mirror">英国《独立报》及《星期日独立报》将停刊</a>
+</h2>
+<p>英国主要报章之一《独立报》及《星期日独立报》的母公司ESI媒体集团宣布，将在3月底停止发行和印刷这两份报纸。</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_china_north_korea" target="bbc-mirror">中国呼吁联合国行动 让朝鲜“付出必要代价”</a>
 </h2>
 <p>中国外长王毅周五（2月12日）表示，中国将会支持联合国安理会的决议，让朝鲜对其近期的行动“付出必要的代价”，从而让平壤重回谈判桌。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>这是欧盟针对非欧盟国家的最新一宗“倾销”调查；目前欧盟至少还在调查九宗各类涉嫌倾销案。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160212_taiwan_quake_seven_days" target="bbc-mirror">台南地震“头七”公祭罹难人数大幅上升</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>奥巴马总统下周将于当年习奥庄园峰会旧地会晤东盟领袖。白宫否认试图打造“反华圈”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160212_hongkong_uk_report" target="bbc-mirror">英国外交部：李波失踪“严重违反”中英联合声明</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_china_foreign_ministry_hk" target="bbc-mirror">旺角冲突：中国外交部首次表态称为暴乱</a>
 </h2>
 <p>中国外交部发言人洪磊形容旺角冲突是“由个别本土激进分离组织为主策动”的“暴乱”，并说香港“普遍谴责暴行”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_hk_mongkok_tension" target="bbc-mirror">香港旺角再传警察与民众发生冲突</a>
-</h2>
-<p>来自香港的报道说，周四（11日）晚间警察和民众在旺角行人专用区发生冲突，至少3人受伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
