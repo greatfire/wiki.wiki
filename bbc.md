@@ -17,11 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_china_north_korea" target="bbc-mirror">中国呼吁联合国行动 让朝鲜“付出必要代价”</a>
+</h2>
+<p>中国外长王毅周五（2月12日）表示，中国将会支持联合国安理会的决议，让朝鲜对其近期的行动“付出必要的代价”，从而让平壤重回谈判桌。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160212_gravitational_waves" target="bbc-mirror">爱因斯坦预言百年 引力波终被发现</a>
+</h2>
+<p>距离爱因斯坦1916年预言引力波存在一百年后，科学家们终于证明了这一预言。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_eu_china_steel_investigation" target="bbc-mirror">欧盟扩大调查中国钢铁“倾销”种类</a>
+</h2>
+<p>这是欧盟针对非欧盟国家的最新一宗“倾销”调查；目前欧盟至少还在调查九宗各类涉嫌倾销案。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160212_taiwan_quake_seven_days" target="bbc-mirror">台南地震“头七”公祭罹难人数大幅上升</a>
 </h2>
 <p>台南地震在12日举办了“头七法会”，包括马英九及蔡英文都亲自出席，目前官方统计，地震已97死27仍失踪。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_philippines_china_south_sea" target="bbc-mirror">菲律宾：会考虑与中国举行南海双边会谈</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_hk_mongkok_tension" target="bbc-mirror">香港旺角再传警察与民众发生冲突</a>
 </h2>
 <p>来自香港的报道说，周四（11日）晚间警察和民众在旺角行人专用区发生冲突，至少3人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_nato_aegean_sea_migrants" target="bbc-mirror">北约向爱琴海派遣军舰阻截人口偷运</a>
-</h2>
-<p>北约宣布派出由德国指挥的常设海军第二集团的五艘军舰到爱琴海，协助希腊和土耳其对付偷运人口团伙。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_hk_search_weapons_recycling" target="bbc-mirror">香港环保组织：警方检获“武器”实乃回收物</a>
-</h2>
-<p>香港民间环保组织“结束一桶专弃”成员对BBC中文网说，警方搜到的所谓“武器”均是他们回收的弃用品。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_mexico_prison" target="bbc-mirror">墨西哥监狱起火与骚乱“已致数十人死亡”</a>
-</h2>
-<p>发生在墨西哥北部一座监狱的骚乱和大火已经造成数十人死亡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
