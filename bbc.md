@@ -21,7 +21,7 @@
 </h2>
 <p>英国主要报章之一《独立报》及《星期日独立报》的母公司ESI媒体集团宣布，将在3月底停止发行和印刷这两份报纸。</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_china_north_korea" target="bbc-mirror">中国呼吁联合国行动 让朝鲜“付出必要代价”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>菲律宾外长罗萨里奥表示，如果海牙国际常设仲裁法院裁定菲律宾在南海诉讼案胜诉的话，菲律宾可能会考虑与中国举行双边会谈，解决双方在南海主权问题上的争端。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_japan_mp_quit_scandal" target="bbc-mirror">日本提倡男性休产假议员承认有外遇辞职</a>
 </h2>

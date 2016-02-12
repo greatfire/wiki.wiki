@@ -119,7 +119,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HuTO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">乔治·克鲁尼拜访默克尔谈难民危机</a>
 </h2>
@@ -404,7 +404,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hu7e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">旺角骚乱：本土派发言人称“宁为玉碎”</a>
 </h2>
