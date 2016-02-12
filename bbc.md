@@ -21,13 +21,13 @@
 </h2>
 <p>中国有些部门对处分决定打折扣执行，这是对国家法律规定的漠视，是对党纪政纪威严性的亵渎。处分决定并非买卖，毫无私情可言，谈何折扣？</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160212_uk_press_independent_cease" target="bbc-mirror">英国《独立报》及《星期日独立报》将停刊</a>
 </h2>
 <p>英国主要报章之一《独立报》及《星期日独立报》的母公司ESI媒体集团宣布，将在3月底停止发行和印刷这两份报纸。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_china_north_korea" target="bbc-mirror">中国呼吁联合国行动 让朝鲜“付出必要代价”</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>墨西哥北部蒙特雷市(Monterrey)一所监狱内两敌对帮派发生冲突，导致49人死亡，12人受伤。官方称目前已控制局势，无人逃狱。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_syrian_ceasefire" target="bbc-mirror">美国务卿克里：达成叙利亚停火协议</a>
 </h2>
