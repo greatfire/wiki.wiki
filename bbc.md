@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_japan_stock_abe" target="bbc-mirror">日元大升股市暴跌 安倍约见日本央行总裁</a>
+</h2>
+<p>基于东京股市暴跌陷入的股灾状况，首相安倍晋三在周五约见了作为日本央行的日本银行总裁黑田东彦，讨论了该行在1月29日推出的负利率政策等。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160212_fooc_japan_whale" target="bbc-mirror">记者来鸿：难以置信—日本的捕鲸情结</a>
 </h2>
 <p>捕鲸受谴责影响国家形象，经济上不划算，国人也不吃鲸鱼肉了。那么日本为什么还一意孤行呢？记者一番研究，结果大跌眼镜！</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_tw_earthquake_rescue" target="bbc-mirror">台湾台南地震已超过132小时仍有59人被困</a>
 </h2>
 <p>台湾台南里氏规模6.4强烈地震，造成“维冠金龙大楼”倒塌，至当地时间11日20时止，已有65死59仍失踪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160211_explainer_bernie_sanders" target="bbc-mirror">美国大选中的“怪咖”：伯尼·桑德斯</a>
-</h2>
-<p>美国佛蒙特州参议员伯尼·桑德斯刚刚在新罕布什州的民主党总统候选人初选中击败劲敌希拉里。BBC中文网为您介绍这位美国政坛人物。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
