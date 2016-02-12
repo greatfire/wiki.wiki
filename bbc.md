@@ -51,7 +51,7 @@
 </h2>
 <p>台南地震在12日举办了“头七法会”，包括马英九及蔡英文都亲自出席，目前官方统计，地震已97死27仍失踪。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_philippines_china_south_sea" target="bbc-mirror">菲律宾：会考虑与中国举行南海双边会谈</a>
 </h2>
