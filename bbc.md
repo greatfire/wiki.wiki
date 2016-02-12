@@ -63,7 +63,7 @@
 </h2>
 <p>这是欧盟针对非欧盟国家的最新一宗“倾销”调查；目前欧盟至少还在调查九宗各类涉嫌倾销案。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160212_taiwan_quake_seven_days" target="bbc-mirror">台南地震“头七”公祭罹难人数大幅上升</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>奥巴马总统下周将于当年习奥庄园峰会旧地会晤东盟领袖。白宫否认试图打造“反华圈”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160212_hongkong_uk_report" target="bbc-mirror">英国外交部：李波失踪“严重违反”中英联合声明</a>
 </h2>
