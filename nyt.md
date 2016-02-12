@@ -128,7 +128,7 @@
 </h2>
 <p>为逃避被引渡命运而在厄瓜多尔驻英国大使馆避难的阿桑奇向联合国人权机构申诉，说自己的处境相当于非法监禁，并说如果联合国不支持其申诉，他将出来自首。                Carl Court/Agence France-Presse — Getty Images                2012年，维基解密创始人朱利安·阿桑奇在厄瓜多尔驻伦敦大使馆阳台上向媒体和支持者发表演讲。                周四，维基解密(WikiLeaks)创始人朱利安·阿桑奇(Julian Assange)表示，假如联合国的一个委员会驳回他的申诉，他就会向英国警方自首。他提出，自己为了避免被引...</p>
 <p>
-	<small> ============== 7天前</small>
+	<small> ============== 8天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20160203/tc03college/" target="nyt-mirror">中国的国际化教育，只为去念名校吗？</a>
 </h2>

@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160212_hk_clash_twomore_suspects" target="bbc-mirror">旺角冲突再多2人被控暴动罪 案件押后再审</a>
+</h2>
+<p>据香港无线电视和香港电台报道，周五（12号）旺角冲突再多2人被控“暴动罪”提堂， 两名被告包括学民思潮成员林淳轩和一位送货工人，均获准以2000元港币保释。但被禁足旺角指定范围。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_mexico_prison_riot" target="bbc-mirror">墨西哥监狱内发生冲突致49死12伤</a>
 </h2>
 <p>墨西哥北部蒙特雷市(Monterrey)一所监狱内两敌对帮派发生冲突，导致49人死亡，12人受伤。官方称目前已控制局势，无人逃狱。</p>
@@ -33,13 +39,13 @@
 </h2>
 <p>路透社报道，前中共中央统战部部长令计划的弟弟令完成透过律师确认自己在美国，但拒绝透露是否申请政治庇护。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_tw_quake_rescue_quit" target="bbc-mirror">台湾地震：搜救传出官方排挤民间组织</a>
 </h2>
 <p>周五是台湾南部发生地震的第7天，但是却传出了民间的中华搜救总队大约300人撤离、退出救灾工作的消息。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160211_uk_hse_star_wars" target="bbc-mirror">英国工作安全机构起诉星战制作公司</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160211_coc_hk_social_conflict" target="bbc-mirror">大家谈中国：子弹、鱼蛋与社会冲突</a>
 </h2>
 <p>新年初二在香港旺角发生警民激烈冲突，令在香港生活接近二十多年的我实在摸不头脑袋，何时让殖民、后殖民“怕死”的香港人变得如此“勇武”？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_us_ferguson_lawsuit" target="bbc-mirror">美联邦政府状告弗格森政府迫其警察改革</a>
-</h2>
-<p>美国弗格森市一名白人警察在2014年射杀黑人少年布朗的事件曾引发严重抗议，随后进行的调查发现当地警察队伍中广泛存在着种族偏见。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
