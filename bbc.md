@@ -27,7 +27,7 @@
 </h2>
 <p>英国职业健康与安全管理局就演员哈里逊·福特（Harrison Ford）在拍摄星球大战期间受伤，控告制作公司Foodles Production (UK) Ltd。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_burma_sukyi_security" target="bbc-mirror">缅甸官方首次派遣特勤小组保护昂山素季</a>
 </h2>
