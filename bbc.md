@@ -87,7 +87,7 @@
 </h2>
 <p>中国外交部发言人对有关美国和印度正在讨论在南中国海进行联合海军巡逻的报道做出回应说，区域外国家的介入会威胁地区和平。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_saudi_killer" target="bbc-mirror">沙特一名教师开枪打死六名同事</a>
 </h2>
