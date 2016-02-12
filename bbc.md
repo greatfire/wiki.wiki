@@ -63,7 +63,7 @@
 </h2>
 <p>北约宣布派出由德国指挥的常设海军第二集团的五艘军舰到爱琴海，协助希腊和土耳其对付偷运人口团伙。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_hk_search_weapons_recycling" target="bbc-mirror">香港环保组织：警方检获“武器”实乃回收物</a>
 </h2>
