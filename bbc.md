@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_us_skorea_china_missile" target="bbc-mirror">美韩导弹防御系统“威胁中国”</a>
+</h2>
+<p>中国外长王毅促请美国放弃在韩国部署导弹防御系统，指系统“远超过朝鲜半岛的防卫需求”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_us_skorea_china_missile" target="bbc-mirror">美韩导弹防卫系统“威胁中国”</a>
 </h2>
 <p>中国外长王毅促请美国放弃在韩国部署导弹防御系统，指系统“远超过朝鲜半岛的防卫需求”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_ling_wancheng_denial" target="bbc-mirror">“令完成否认向美国交出中国国家机密”</a>
 </h2>
 <p>路透社报道，前中共中央统战部部长令计划的弟弟令完成透过律师确认自己在美国，但拒绝透露是否申请政治庇护。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_tw_quake_rescue_quit" target="bbc-mirror">台湾地震：搜救传出官方排挤民间组织</a>
-</h2>
-<p>周五是台湾南部发生地震的第7天，但是却传出了民间的中华搜救总队大约300人撤离、退出救灾工作的消息。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
