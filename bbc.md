@@ -45,7 +45,7 @@
 </h2>
 <p>英国主要报章之一《独立报》及《星期日独立报》的母公司ESI媒体集团宣布，将在3月底停止发行和印刷这两份报纸。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_schengen_greece_ultimatum" target="bbc-mirror">申根区向希腊发布限制移民最后期限</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>基于东京股市暴跌陷入的股灾状况，首相安倍晋三在周五约见了作为日本央行的日本银行总裁黑田东彦，讨论了该行在1月29日推出的负利率政策等。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160212_fooc_japan_whale" target="bbc-mirror">记者来鸿：难以置信—日本的捕鲸情结</a>
 </h2>
