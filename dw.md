@@ -351,7 +351,7 @@
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HuGm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台南举行地震头七法会  死亡人数或过百</a>
 </h2>
