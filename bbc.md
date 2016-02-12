@@ -33,13 +33,13 @@
 </h2>
 <p>中国外长王毅周五（2月12日）表示，中国将会支持联合国安理会的决议，让朝鲜对其近期的行动“付出必要的代价”，从而让平壤重回谈判桌。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160212_gravitational_waves" target="bbc-mirror">爱因斯坦预言百年 引力波终被发现</a>
 </h2>
 <p>距离爱因斯坦1916年预言引力波存在一百年后，科学家们终于证明了这一预言。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_eu_china_steel_investigation" target="bbc-mirror">欧盟扩大调查中国钢铁“倾销”种类</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>基于东京股市暴跌陷入的股灾状况，首相安倍晋三在周五约见了作为日本央行的日本银行总裁黑田东彦，讨论了该行在1月29日推出的负利率政策等。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160212_fooc_japan_whale" target="bbc-mirror">记者来鸿：难以置信—日本的捕鲸情结</a>
 </h2>
