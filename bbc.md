@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_pope_russian_patriach_meet" target="bbc-mirror">罗马教皇与俄国东正教宗主教历史会晤</a>
+</h2>
+<p>罗马天主教会与俄国东正教分裂近千年后两教领袖首次会晤，教皇方济各与俄国东正教宗主教基利尔签署联合声明。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_us_congress_nk_sanctions" target="bbc-mirror">美国众议院通过议案更严厉制裁朝鲜</a>
+</h2>
+<p>美国众议院几乎一致通过议案，就朝鲜的核计划、人权纪录等加强制裁该国，预料奥巴马将签署议案为法令。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_child_abusers_use_fb" target="bbc-mirror">BBC调查：娈童癖团伙用脸书秘密活动</a>
 </h2>
 <p>BBC记者的调查发现，娈童者用脸书小组专页可以设定为秘密的方法，互相联系和交换猥亵信息。</p>
@@ -27,13 +39,13 @@
 </h2>
 <p>中国外长王毅促请美国放弃在韩国部署导弹防御系统，指系统“远超过朝鲜半岛的防卫需求”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_us_skorea_china_missile" target="bbc-mirror">美韩导弹防卫系统“威胁中国”</a>
 </h2>
 <p>中国外长王毅促请美国放弃在韩国部署导弹防御系统，指系统“远超过朝鲜半岛的防卫需求”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160212_coc_punishment" target="bbc-mirror">大家谈中国：“处分决定”谈何折扣</a>
 </h2>
@@ -51,7 +63,7 @@
 </h2>
 <p>申根区协议国要求希腊在三个月内管控住移民潮，否则将允许协议国自行关闭边届。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_china_north_korea" target="bbc-mirror">中国呼吁联合国行动 让朝鲜“付出必要代价”</a>
 </h2>
@@ -87,7 +99,7 @@
 </h2>
 <p>一名曾经因呼吁让男性休“产假”而引发全国讨论的日本议员，本周承认在妻子怀孕期间有外遇。他随后辞去了议员的职务。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_japan_stock_abe" target="bbc-mirror">日元大升股市暴跌 安倍约见日本央行总裁</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160212_hk_clash_twomore_suspects" target="bbc-mirror">旺角冲突再多2人被控暴动罪 案件押后再审</a>
 </h2>
 <p>据香港无线电视和香港电台报道，周五（12号）旺角冲突再多2人被控“暴动罪”提堂， 两名被告包括学民思潮成员林淳轩和一位送货工人，均获准以2000元港币保释。但被禁足旺角指定范围。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_mexico_prison_riot" target="bbc-mirror">墨西哥监狱内发生冲突致49死12伤</a>
-</h2>
-<p>墨西哥北部蒙特雷市(Monterrey)一所监狱内两敌对帮派发生冲突，导致49人死亡，12人受伤。官方称目前已控制局势，无人逃狱。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_syrian_ceasefire" target="bbc-mirror">美国务卿克里：达成叙利亚停火协议</a>
-</h2>
-<p>美国国务卿克里（John Kerry）周五（12号）称，慕尼黑会议的参会国一致同意叙利亚一周内在全国范围停止“敌对行动”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
