@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_philippines_china_south_sea" target="bbc-mirror">菲律宾：会考虑与中国举行南海双边会谈</a>
+</h2>
+<p>菲律宾外长罗萨里奥表示，如果海牙国际常设仲裁法院裁定菲律宾在南海诉讼案胜诉的话，菲律宾可能会考虑与中国举行双边会谈，解决双方在南海主权问题上的争端。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_japan_mp_quit_scandal" target="bbc-mirror">日本提倡男性休产假议员承认有外遇辞职</a>
 </h2>
 <p>一名曾经因呼吁让男性休“产假”而引发全国讨论的日本议员，本周承认在妻子怀孕期间有外遇。他随后辞去了议员的职务。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_china_us_india_south_sea" target="bbc-mirror">中国就美印南海联合巡逻建议发出警告</a>
 </h2>
 <p>中国外交部发言人对有关美国和印度正在讨论在南中国海进行联合海军巡逻的报道做出回应说，区域外国家的介入会威胁地区和平。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_saudi_killer" target="bbc-mirror">沙特一名教师开枪打死六名同事</a>
-</h2>
-<p>沙特阿拉伯官员周四（2月11日）说，该国南部吉赞省的一名教师开枪打死了至少六名同事。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
