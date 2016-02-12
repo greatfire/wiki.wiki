@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_us_asean_summit_china" target="bbc-mirror">焦点：美国东盟庄园峰会打造遏华圈？</a>
+</h2>
+<p>奥巴马总统下周将于当年习奥庄园峰会旧地会晤东盟领袖。白宫否认试图打造“反华圈”。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160212_hongkong_uk_report" target="bbc-mirror">英国外交部：李波失踪“严重违反”中英联合声明</a>
 </h2>
 <p>英国外交部发言人对BBC确认，这是首次指出“严重违反”中英联合声明。不过，发言人指出，假如中英联合声明被破坏，未有法律条文规定如何处理。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>美国国务卿克里（John Kerry）周五（12号）称，慕尼黑会议的参会国一致同意叙利亚一周内在全国范围停止“敌对行动”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_ling_wancheng_denial" target="bbc-mirror">“令完成否认向美国交出中国国家机密”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_mexico_prison" target="bbc-mirror">西哥监狱起火与骚乱“已致数十人死亡”</a>
 </h2>
 <p>发生在墨西哥北部一座监狱的骚乱和大火已经造成数十人死亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_china_us_india_south_sea" target="bbc-mirror">中国就美印南海联合巡逻建议发出警告</a>
-</h2>
-<p>中国外交部发言人对有关美国和印度正在讨论在南中国海进行联合海军巡逻的报道做出回应说，区域外国家的介入会威胁地区和平。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
