@@ -21,7 +21,7 @@
 </h2>
 <p>一名曾经因呼吁让男性休“产假”而引发全国讨论的日本议员，本周承认在妻子怀孕期间有外遇。他随后辞去了议员的职务。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_japan_stock_abe" target="bbc-mirror">日元大升股市暴跌 安倍约见日本央行总裁</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>据香港无线电视和香港电台报道，周五（12号）旺角冲突再多2人被控“暴动罪”提堂， 两名被告包括学民思潮成员林淳轩和一位送货工人，均获准以2000元港币保释。但被禁足旺角指定范围。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_mexico_prison_riot" target="bbc-mirror">墨西哥监狱内发生冲突致49死12伤</a>
 </h2>
