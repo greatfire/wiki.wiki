@@ -21,7 +21,7 @@
 </h2>
 <p>周五是台湾南部发生地震的第7天，但是却传出了民间的中华搜救总队大约300人撤离、退出救灾工作的消息。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160211_uk_hse_star_wars" target="bbc-mirror">英国工作安全机构起诉星战制作公司</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>香港民间环保组织“结束一桶专弃”成员对BBC中文网说，警方搜到的所谓“武器”均是他们回收的弃用品。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_mexico_prison" target="bbc-mirror">墨西哥监狱起火与骚乱“已致数十人死亡”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>中国外交部发言人对有关美国和印度正在讨论在南中国海进行联合海军巡逻的报道做出回应说，区域外国家的介入会威胁地区和平。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_saudi_killer" target="bbc-mirror">沙特一名教师开枪打死六名同事</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>台湾台南里氏规模6.4强烈地震，造成“维冠金龙大楼”倒塌，至当地时间11日20时止，已有65死59仍失踪。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160211_explainer_bernie_sanders" target="bbc-mirror">美国大选中的“怪咖”：伯尼·桑德斯</a>
 </h2>
