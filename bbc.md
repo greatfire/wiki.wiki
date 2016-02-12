@@ -17,7 +17,19 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160212_fooc_japan_whale" target="bbc-mirror">记者来鸿：难以置信—日本的捕鲸情结</a>
+</h2>
+<p>捕鲸受谴责影响国家形象，经济上不划算，国人也不吃鲸鱼肉了。那么日本为什么还一意孤行呢？记者一番研究，结果大跌眼镜！</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160212_hongkong_uk_report" target="bbc-mirror">英国外交部：李波失踪“严重违反”中英联合声明</a>
+</h2>
+<p>英国外交部发言人对BBC确认，这是首次指出“严重违反”中英联合声明。不过，发言人指出，假如中英联合声明被破坏，未有法律条文规定如何处理。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160212_hongkong_uk_report" target="bbc-mirror">英外交部：李波失踪“严重违反”中英联合声明</a>
 </h2>
 <p>英国外交部发言人对BBC确认，这是首次指出“严重违反”中英联合声明。不过，发言人指出，假如中英联合声明被破坏，未有法律条文规定如何处理。</p>
 <p>
@@ -33,7 +45,7 @@
 </h2>
 <p>墨西哥北部蒙特雷市(Monterrey)一所监狱内两敌对帮派发生冲突，导致49人死亡，12人受伤。官方称目前已控制局势，无人逃狱。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_syrian_ceasefire" target="bbc-mirror">美国务卿克里：达成叙利亚停火协议</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160211_explainer_bernie_sanders" target="bbc-mirror">美国大选中的“怪咖”：伯尼·桑德斯</a>
 </h2>
 <p>美国佛蒙特州参议员伯尼·桑德斯刚刚在新罕布什州的民主党总统候选人初选中击败劲敌希拉里。BBC中文网为您介绍这位美国政坛人物。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_auschwitz_nanning_trial" target="bbc-mirror">94岁前纳粹奥斯维辛集中营警卫出庭受审</a>
-</h2>
-<p>检控官说，汉宁曾在位于纳粹占领区波兰的奥斯维辛集中营接收犹太人囚犯，并且可能押送一些囚犯走进毒气室。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_hk_ray_wong" target="bbc-mirror">新闻人物：谁是黄台仰？</a>
-</h2>
-<p>在大年初一香港旺角冲突中，其中一位备受瞩目的人物是香港“本土派”组织“本土民主前线”发言人黄台仰，BBC中文网为您介绍这位新闻人物。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
