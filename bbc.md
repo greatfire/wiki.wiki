@@ -51,7 +51,7 @@
 </h2>
 <p>台南地震在12日举办了“头七法会”，包括马英九及蔡英文都亲自出席，目前官方统计，地震已97死27仍失踪。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_philippines_china_south_sea" target="bbc-mirror">菲律宾：会考虑与中国举行南海双边会谈</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>基于东京股市暴跌陷入的股灾状况，首相安倍晋三在周五约见了作为日本央行的日本银行总裁黑田东彦，讨论了该行在1月29日推出的负利率政策等。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160212_fooc_japan_whale" target="bbc-mirror">记者来鸿：难以置信—日本的捕鲸情结</a>
 </h2>
