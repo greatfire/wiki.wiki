@@ -386,7 +386,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Htgt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前东德禁片将在柏林电影节上放映</a>
 </h2>
