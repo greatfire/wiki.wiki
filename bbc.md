@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160212_coc_punishment" target="bbc-mirror">大家谈中国：“处分决定”谈何折扣</a>
+</h2>
+<p>中国有些部门对处分决定打折扣执行，这是对国家法律规定的漠视，是对党纪政纪威严性的亵渎。处分决定并非买卖，毫无私情可言，谈何折扣？</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160212_uk_press_independent_cease" target="bbc-mirror">英国《独立报》及《星期日独立报》将停刊</a>
 </h2>
 <p>英国主要报章之一《独立报》及《星期日独立报》的母公司ESI媒体集团宣布，将在3月底停止发行和印刷这两份报纸。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_china_north_korea" target="bbc-mirror">中国呼吁联合国行动 让朝鲜“付出必要代价”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_burma_sukyi_security" target="bbc-mirror">缅甸官方首次派遣特勤小组保护昂山素季</a>
 </h2>
 <p>在收到了死亡威胁之后，缅甸警方决定首次派遣特别小组保护该国全国民主阵线领导人昂山素季的安全。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_china_foreign_ministry_hk" target="bbc-mirror">旺角冲突：中国外交部首次表态称为暴乱</a>
-</h2>
-<p>中国外交部发言人洪磊形容旺角冲突是“由个别本土激进分离组织为主策动”的“暴乱”，并说香港“普遍谴责暴行”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
