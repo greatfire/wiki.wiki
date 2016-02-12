@@ -57,7 +57,7 @@
 </h2>
 <p>菲律宾外长罗萨里奥表示，如果海牙国际常设仲裁法院裁定菲律宾在南海诉讼案胜诉的话，菲律宾可能会考虑与中国举行双边会谈，解决双方在南海主权问题上的争端。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_japan_mp_quit_scandal" target="bbc-mirror">日本提倡男性休产假议员承认有外遇辞职</a>
 </h2>
