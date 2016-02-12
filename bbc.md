@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_child_abusers_use_fb" target="bbc-mirror">BBC调查：娈童癖团伙用脸书秘密活动</a>
+</h2>
+<p>BBC记者的调查发现，娈童者用脸书小组专页可以设定为秘密的方法，互相联系和交换猥亵信息。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_us_skorea_china_missile" target="bbc-mirror">美韩导弹防御系统“威胁中国”</a>
 </h2>
 <p>中国外长王毅促请美国放弃在韩国部署导弹防御系统，指系统“远超过朝鲜半岛的防卫需求”。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>菲律宾外长罗萨里奥表示，如果海牙国际常设仲裁法院裁定菲律宾在南海诉讼案胜诉的话，菲律宾可能会考虑与中国举行双边会谈，解决双方在南海主权问题上的争端。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_japan_mp_quit_scandal" target="bbc-mirror">日本提倡男性休产假议员承认有外遇辞职</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_syrian_ceasefire" target="bbc-mirror">美国务卿克里：达成叙利亚停火协议</a>
 </h2>
 <p>美国国务卿克里（John Kerry）周五（12号）称，慕尼黑会议的参会国一致同意叙利亚一周内在全国范围停止“敌对行动”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_ling_wancheng_denial" target="bbc-mirror">“令完成否认向美国交出中国国家机密”</a>
-</h2>
-<p>路透社报道，前中共中央统战部部长令计划的弟弟令完成透过律师确认自己在美国，但拒绝透露是否申请政治庇护。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

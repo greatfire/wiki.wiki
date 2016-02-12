@@ -17,6 +17,78 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hui8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">王毅：要让朝鲜“付出必要代价”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据路透社报道，中国外长王毅周五在慕尼黑表示，中国将会支持联合国通过有关朝鲜问题的新决议，让平壤为最近的卫星发射行为"付出必要的代价"，最终的目标是将该国拉回到谈判桌上来。</p>
+<p>
+朝鲜从2006年进行第一次核试验之后，一直受到联合国的制裁。从那时至今，该国又进行了三次核试验，包括上个月的一次，此外还有多次利用弹道导弹技术进行的卫星发射。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E6%98%AF%E5%90%A6%E4%BC%9A%E5%BC%95%E5%8F%91%E4%B8%9C%E5%8C%97%E4%BA%9A%E5%86%9B%E5%A4%87%E7%AB%9E%E8%B5%9B/a-19037630" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜是否会引发东北亚军备竞赛？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>平壤试射远程火箭后，其邻国更加担忧朝鲜会进行新的核武器试验。东北亚地区是否会进入一场军备竞赛？ (10.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E8%A2%AB%E9%87%91%E6%AD%A3%E6%81%A9%E6%8C%9F%E6%8C%81%E7%9A%84%E4%B8%AD%E5%9B%BD/a-19036316" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：被金正恩挟持的中国</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>《南德意志报》指出，金正恩的所作所为都经过冷静计算，而担忧朝鲜政权垮台的中国在某种程度上可说是受到金正恩的挟持。另外，中国企业在西方大肆采购也是本期德语媒体关注的话题。 (09.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%9F%A9%E5%9B%BD%E6%88%96%E5%85%81%E8%AE%B8%E7%BE%8E%E5%9B%BD%E9%83%A8%E7%BD%B2%E8%90%A8%E5%BE%B7%E5%AF%BC%E5%BC%B9%E9%98%B2%E5%BE%A1%E7%B3%BB%E7%BB%9F/a-19034873" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">韩国或允许美国部署"萨德"导弹防御系统</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>朝鲜发射卫星后，美韩均对这一行径作出快速反应。五角大楼表示将尽快落实在韩国部署导弹防御系统事宜。 (09.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E5%A5%A5%E9%80%9A%E7%94%B5%E8%AF%9D-%E5%AF%BB%E6%B1%82%E5%85%B1%E8%AF%86%E5%88%B6%E8%A3%81%E6%9C%9D%E9%B2%9C/a-19030458" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习奥通电话 寻求共识制裁朝鲜</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国总统奥巴马与中国国家主席习近平在周五晚间就朝鲜问题通了电话，双方一致认为应当推动一份“有效的”安理会决议来应对平壤方面的挑衅。 (06.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>华盛顿和北京此前在如何应对朝鲜的问题上出现分歧，美国敦促采取更强硬的制裁措施，而中国则强调对话的重要性。</p>
+<p>
+尽管如此，王毅周五在接受路透社采访时指出，现在是时候推行"强硬的"决议了："我们支持联合国安理会采取进一步行动，通过一份新的决议来让朝鲜对自己的行为付出必要代价。"</p>
+<p>
+联合国安理会正在就制定一份新的有关朝鲜问题的决议进行商议。外交人士透露，美国已经在敦促将制裁措施的涉及范围扩大到超出朝鲜核武器和导弹计划之外的领域，而中国则坚持任何进一步的措施都必须聚焦在无核化这个问题上。</p>
+<p>
+在被问到北京是否会支持更严厉的经济制裁时，王毅表示，新决议的涉及面将十分广泛，但是其目标应该是制止平壤发展核武器和导弹技术的努力。</p>
+<p>
+"制裁不是最终目的，我们的目标应该是让朝鲜半岛核问题重新回到谈判解决的渠道上来"，他说。</p>
+<p>
+美国国务院发言人柯比（John Kirby）表示，美国国务卿克里在慕尼黑与王毅会面之后，敦促中国利用其对平壤的影响力，来协助国际社会加大对朝鲜的施压力度。</p>
+<p>
+王毅则对路透社表示，中国对于美国在韩国部署"萨德"导弹防御系统（THAAD）的计划存在担忧，因为"不需要专家，普通人也能看出来"，该反导系统并非仅仅用来保护韩国，而是有更广泛的目的，"甚至可能针对中国"。他呼吁美方重新考虑这一战略部署计划。</p>
+<p>
+除了朝鲜问题之外，王毅在接受路透社采访时还谈到了叙利亚和反恐问题。他表示，中国不会参加任何中东地区的反恐联盟，但是会通过自己的方式贡献力量，并强调中国已经在为伊拉克提供帮助。</p>
+<p>
+中国上个月在一份政策文件中宣布，北京希望与阿拉伯国家在国防和反恐领域加深合作，包括进行联合军事演习、情报共享、以及提供安全力量培训等。王毅说："中国外交政策有一个传统，那就是不参与军事性质的联盟，在国际反恐合作中也是如此。……但这并不意味着中国不愿意在反恐斗争中发挥自己的作用。中国已经在行动，只不过是用自己的方式。"</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hucw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国经济危机还有多远？</a>
 </h2>
 <p>
@@ -937,30 +1009,6 @@ rechts
 除此之外，目前的10个会员组织还希望能够进一步扩大世界开放联盟的规模。这不是一个只向少数人开放的活动。在接下来几周的时间里，我们会继续与潜在的伙伴机构、公共领域的名人取得联系，争取让他们与我们一起合作或加入到我们的行列。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Htfs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国跨党派联盟发出“开放宽容倡议”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在 "人类尊严不容侵犯"的主题之下，十位代表签署声明，呼吁"德国和欧洲面向世界、表现团结、坚持民主和法治"。</p>
-<p>
-发出这一呼吁的"支持开放、团结、民主与法治联盟"成员中包括大量宗教界领袖、工会人士、企业雇主和各协会代表。他们呼吁称，即便面临难民危机，德国依然应该是一个具有团结精神的和平国度。</p>
-<p>
-德国《时代》周报报道称，该联盟要求，围绕难民和移民的讨论必须在"实事求是并且面向解决方案"的基础上展开，而不是"煽动社会仇恨情绪"。</p>
-<p>
-<b>独一无二的联盟</b></p>
-<p>
-除此之外，这一跨党派联盟还呼吁，"反对任何反人类的表态和立场，无论其来自何方、针对哪些团体。"</p>
-<p>
-呼吁签署者还呼吁"对极右翼势力，针对逃亡者及其住宿地点、警察、新闻工作者和援助者的毫无人性的攻击行为坚决进行刑事调查。"</p>
-<p>
-所有违法犯罪行为都必须受到刑事调查，而具有外国国籍的犯罪者其在德国的居留权理应被取消。</p>
-<p>
-这一联盟将在当地时间周四（2月11日）在柏林公布其呼吁全文，而迄今为止德国还未曾有过类似倡议团体。</p>
 
 </p>
 <p>
