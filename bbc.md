@@ -57,13 +57,13 @@
 </h2>
 <p>在收到了死亡威胁之后，缅甸警方决定首次派遣特别小组保护该国全国民主阵线领导人昂山素季的安全。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_china_foreign_ministry_hk" target="bbc-mirror">旺角冲突：中国外交部首次表态称为暴乱</a>
 </h2>
 <p>中国外交部发言人洪磊形容旺角冲突是“由个别本土激进分离组织为主策动”的“暴乱”，并说香港“普遍谴责暴行”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_hk_mongkok_tension" target="bbc-mirror">香港旺角再传警察与民众发生冲突</a>
 </h2>
