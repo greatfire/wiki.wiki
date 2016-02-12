@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_mexico_prison_riot" target="bbc-mirror">墨西哥监狱内发生冲突致49死12伤</a>
+</h2>
+<p>墨西哥北部蒙特雷市(Monterrey)一所监狱内两敌对帮派发生冲突，导致49人死亡，12人受伤。官方称目前已控制局势，无人逃狱。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_syrian_ceasefire" target="bbc-mirror">美国务卿克里：达成叙利亚停火协议</a>
 </h2>
 <p>美国国务卿克里（John Kerry）周五（12号）称，慕尼黑会议的参会国一致同意叙利亚一周内在全国范围停止“敌对行动”。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>来自香港的报道说，周四（11日）晚间警察和民众在旺角行人专用区发生冲突，至少3人受伤。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_nato_aegean_sea_migrants" target="bbc-mirror">北约向爱琴海派遣军舰阻截人口偷运</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_us_ferguson_lawsuit" target="bbc-mirror">美联邦政府状告弗格森政府迫其警察改革</a>
 </h2>
 <p>美国弗格森市一名白人警察在2014年射杀黑人少年布朗的事件曾引发严重抗议，随后进行的调查发现当地警察队伍中广泛存在着种族偏见。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_us_election_carly_fiorina" target="bbc-mirror">美共和党唯一女总统参选人宣布退出</a>
-</h2>
-<p>同一天，新泽西州州长克里斯·克里斯蒂也宣布退出角逐。在费奥丽娜和克里斯蒂走后，共和党目前角逐党内提名的候选人只剩下7人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
