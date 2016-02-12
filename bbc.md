@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_us_skorea_china_missile" target="bbc-mirror">美韩导弹防卫系统“威胁中国”</a>
+</h2>
+<p>中国外长王毅促请美国放弃在韩国部署导弹防御系统，指系统“远超过朝鲜半岛的防卫需求”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160212_coc_punishment" target="bbc-mirror">大家谈中国：“处分决定”谈何折扣</a>
 </h2>
 <p>中国有些部门对处分决定打折扣执行，这是对国家法律规定的漠视，是对党纪政纪威严性的亵渎。处分决定并非买卖，毫无私情可言，谈何折扣？</p>
@@ -28,6 +34,12 @@
 <p>英国主要报章之一《独立报》及《星期日独立报》的母公司ESI媒体集团宣布，将在3月底停止发行和印刷这两份报纸。</p>
 <p>
 	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_schengen_greece_ultimatum" target="bbc-mirror">申根区向希腊发布限制移民最后期限</a>
+</h2>
+<p>申根区协议国要求希腊在三个月内管控住移民潮，否则将允许协议国自行关闭边届。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_china_north_korea" target="bbc-mirror">中国呼吁联合国行动 让朝鲜“付出必要代价”</a>
 </h2>
@@ -99,7 +111,7 @@
 </h2>
 <p>据香港无线电视和香港电台报道，周五（12号）旺角冲突再多2人被控“暴动罪”提堂， 两名被告包括学民思潮成员林淳轩和一位送货工人，均获准以2000元港币保释。但被禁足旺角指定范围。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_mexico_prison_riot" target="bbc-mirror">墨西哥监狱内发生冲突致49死12伤</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160211_tw_quake_rescue_quit" target="bbc-mirror">台湾地震：搜救传出官方排挤民间组织</a>
 </h2>
 <p>周五是台湾南部发生地震的第7天，但是却传出了民间的中华搜救总队大约300人撤离、退出救灾工作的消息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160211_uk_hse_star_wars" target="bbc-mirror">英国工作安全机构起诉星战制作公司</a>
-</h2>
-<p>英国职业健康与安全管理局就演员哈里逊·福特（Harrison Ford）在拍摄星球大战期间受伤，控告制作公司Foodles Production (UK) Ltd。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160211_burma_sukyi_security" target="bbc-mirror">缅甸官方首次派遣特勤小组保护昂山素季</a>
-</h2>
-<p>在收到了死亡威胁之后，缅甸警方决定首次派遣特别小组保护该国全国民主阵线领导人昂山素季的安全。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
