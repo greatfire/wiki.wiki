@@ -21,7 +21,7 @@
 </h2>
 <p>英国主要报章之一《独立报》及《星期日独立报》的母公司ESI媒体集团宣布，将在3月底停止发行和印刷这两份报纸。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_china_north_korea" target="bbc-mirror">中国呼吁联合国行动 让朝鲜“付出必要代价”</a>
 </h2>
