@@ -51,7 +51,7 @@
 </h2>
 <p>中国有些部门对处分决定打折扣执行，这是对国家法律规定的漠视，是对党纪政纪威严性的亵渎。处分决定并非买卖，毫无私情可言，谈何折扣？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160212_uk_press_independent_cease" target="bbc-mirror">英国《独立报》及《星期日独立报》将停刊</a>
 </h2>
