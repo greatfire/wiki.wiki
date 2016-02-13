@@ -33,7 +33,7 @@
 </h2>
 <p>罗马天主教会与俄国东正教分裂近千年后两教领袖首次会晤，教皇方济各与俄国东正教宗主教基利尔签署联合声明。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_us_congress_nk_sanctions" target="bbc-mirror">美国众议院通过议案更严厉制裁朝鲜</a>
 </h2>
