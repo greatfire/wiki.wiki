@@ -39,7 +39,7 @@
 </h2>
 <p>永康区维冠金龙大楼已经106死，待救9人。加上归仁区2名罹难者，地震死亡人数累计108人。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_pope_russian_patriach_meet" target="bbc-mirror">罗马教皇与俄国东正教宗主教历史会晤</a>
 </h2>
