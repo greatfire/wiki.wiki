@@ -45,7 +45,7 @@
 </h2>
 <p>法国总理罕见指责俄国停止轰炸叙利亚“平民”和平关键；俄国总理则不以为然。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160213_world_pollution_death_china" target="bbc-mirror">中国每年空气污染死亡人数世界第一</a>
 </h2>
