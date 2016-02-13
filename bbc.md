@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_north_korea_halt_search_japan_abductee" target="bbc-mirror">朝鲜宣布停止搜寻“绑架问题”所涉日本人员</a>
+</h2>
+<p>在日本因朝鲜发射火箭启动对朝新一轮制裁后，平壤已经宣布中止朝日双方关于调查被绑架日本人员的协议。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160213_hongkong_arson" target="bbc-mirror">香港连发两起“纵火案” 青衣码头数十辆车被毁</a>
 </h2>
 <p>香港先后发生两宗垃圾桶火警案，其中一宗列纵火案处理。青衣货柜码头一停车场13日凌晨起火，引致约30辆车烧毁。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>美国众议院几乎一致通过议案，就朝鲜的核计划、人权纪录等加强制裁该国，预料奥巴马将签署议案为法令。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_child_abusers_use_fb" target="bbc-mirror">BBC调查：娈童癖团伙用脸书秘密活动</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160212_fooc_japan_whale" target="bbc-mirror">记者来鸿：难以置信—日本的捕鲸情结</a>
 </h2>
 <p>捕鲸受谴责影响国家形象，经济上不划算，国人也不吃鲸鱼肉了。那么日本为什么还一意孤行呢？记者一番研究，结果大跌眼镜！</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_us_asean_summit_china" target="bbc-mirror">焦点：美国东盟庄园峰会打造遏华圈？</a>
-</h2>
-<p>奥巴马总统下周将于当年习奥庄园峰会旧地会晤东盟领袖。白宫否认试图打造“反华圈”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
