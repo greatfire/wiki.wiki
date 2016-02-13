@@ -21,7 +21,7 @@
 </h2>
 <p>最新研究显示，全球每年550万人死于空气污染导致的疾病；中国数字160万排第一。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_koreas_kaesong_analysis" target="bbc-mirror">国际纵横：波折重重的开城工业园区</a>
 </h2>
