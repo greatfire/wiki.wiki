@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160213/t13well-woozy/" target="nyt-mirror">滑手机头晕，当心数码动晕症！</a>
+</h2>
+<p>人群中晕屏幕者的比例高达50%到80%，女性比男性更容易出现数码动晕症，完美主义者或雄心勃勃的人也更可能出现症状。很多人错误地将其归咎于压力、胃不适、眼睛疲劳。                Ole Spata/European Pressphoto Agency                                如果你正在观看最新的动作片中由电脑特效制作出来的混乱场面或者快速滚动智能手机的屏幕，你可能会开始觉得有点不舒服：或许是隐隐的头痛，又或许是头晕或者犯恶心。不，这并不是你吃了什么不对劲的东西的缘故。这只是21世纪的一个奇特的副作用，叫做数码动晕症(digital motio...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160213/t13bookoffutt/" target="nyt-mirror">如果你的爸爸是色情作家……</a>
 </h2>
 <p>美剧《真爱如血》《单身毒妈》的作者生前出版过370本色情著作，还有众多未发表作品。他在遗嘱中让长子负责打开并处理他书房里的东西。于是就有了这样一本奇特的回忆录。                    Sonny Figueroa/The New York Times                                                            Sandra Dyas                    克里斯·奥法特                    一个心理治疗师曾经告诉我：“家庭让我们一直有事干。”作家们可能也会说同样的话，克里斯·奥法特(Ch...</p>
@@ -122,7 +128,7 @@
 </h2>
 <p>中国多名地方领导人陆续表态“维护习近平核心”，中共时隔多年再提“核心”说法。除了反腐、法制和军事改革外，习近平在巩固个人政治地位和权力上更进一步。                Jason Lee/Reuters                2015年9月，中国国家主席习近平在为庆祝中国人民抗日战争胜利70周年纪念章颁发的仪式上。                                    Tyrone Siu/Reuters                    中国深圳，游人在邓小平的肖像前留影。                    北京——中国国家主席习近平已经比他最近的两...</p>
 <p>
-	<small> ============== 8天前</small>
+	<small> ============== 9天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160129/t29places/" target="nyt-mirror">2016年应该去的52个地方</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160205/c05chinachips/" target="nyt-mirror">中国开发微芯片技术，美国疑虑重重</a>
 </h2>
 <p>中国公司欲收购飞利浦旗下从事汽车和发光二极管业务的子公司，该计划近日因美国的反对落空。发光二极管涉及氮化镓，这种材料在军事和太空领域应用广泛。                The Yomiuri Shimbun, via Associated Press Images                “爱国者先进能力-3”导弹拦截装置等先进武器之中，使用的半导体都是用一种叫氮化镓的材料。这种材料少有人知，但却越来越重要。中国据说想掌握生产氮化镓芯片的技术。                                    Imaginechina                    金沙...</p>
-<p>
-	<small> ============== 9天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160205/cc05serials-shell/" target="nyt-mirror">长篇连载合辑</a>
-</h2>
-<p>纽约时报中文网将长篇专题报道以连载形式陆续刊出，和你分享传奇华人虾仔、拉登死亡之谜、终极武器红水银、最后的达赖喇嘛等精彩故事，欢迎持续关注。                Jen Siska                2007年，绰号“虾仔”的周国祥，在致公堂总部。                纽约时报中文网连载故事合辑荟萃了时报的长篇报道，和你分享传奇华人虾仔、拉登死亡之谜、终极武器红水银、最后的达赖喇嘛等精彩故事。点击这里进入合辑。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
 	<small> ============== 9天前</small>
 </p>
