@@ -39,13 +39,13 @@
 </h2>
 <p>美国国务卿克里在慕尼黑的一次国际安全会议上，针对英国脱欧公投阐明态度。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_syria_france_russia_bombing" target="bbc-mirror">法国要求俄国在叙停止“轰炸平民”</a>
 </h2>
 <p>法国总理罕见指责俄国停止轰炸叙利亚“平民”和平关键；俄国总理则不以为然。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160213_world_pollution_death_china" target="bbc-mirror">中国每年空气污染死亡人数世界第一</a>
 </h2>
