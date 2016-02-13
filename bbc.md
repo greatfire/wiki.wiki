@@ -21,13 +21,13 @@
 </h2>
 <p>法国总理罕见指责俄国停止轰炸叙利亚“平民”和平关键；俄国总理则不以为然。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160213_world_pollution_death_china" target="bbc-mirror">中国每年空气污染死亡人数世界第一</a>
 </h2>
 <p>最新研究显示，全球每年550万人死于空气污染导致的疾病；中国数字160万排第一。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_koreas_kaesong_analysis" target="bbc-mirror">国际纵横：波折重重的开城工业园区</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>永康区维冠金龙大楼已经106死，待救9人。加上归仁区2名罹难者，地震死亡人数累计108人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_pope_russian_patriach_meet" target="bbc-mirror">罗马教皇与俄国东正教宗主教历史会晤</a>
 </h2>
