@@ -51,7 +51,7 @@
 </h2>
 <p>香港纪律部队首长周五发表联合声明，对旺角冲突“予以最严厉的谴责”，及“全力支持”警方执法。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160213_taiwan_earthquake_day8" target="bbc-mirror">台湾台南地震第8天 死亡人数超过百人</a>
 </h2>
