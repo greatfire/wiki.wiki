@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160213_hongkong_disciplined_services_announcement" target="bbc-mirror">香港纪律部队首长集体谴责旺角冲突</a>
+</h2>
+<p>香港纪律部队首长周五发表联合声明，对旺角冲突“予以最严厉的谴责”，及“全力支持”警方执法。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160213_taiwan_earthquake_day8" target="bbc-mirror">台湾台南地震第8天 死亡人数超过百人</a>
 </h2>
 <p>永康区维冠金龙大楼已经106死，待救9人。加上归仁区2名罹难者，地震死亡人数累计108人。</p>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160212_hongkong_uk_report" target="bbc-mirror">英国外交部：李波失踪“严重违反”中英联合声明</a>
-</h2>
-<p>英国外交部发言人对BBC确认，这是首次指出“严重违反”中英联合声明。不过，发言人指出，假如中英联合声明被破坏，未有法律条文规定如何处理。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160212_hongkong_uk_report" target="bbc-mirror">英外交部：李波失踪“严重违反”中英联合声明</a>
 </h2>
 <p>英国外交部发言人对BBC确认，这是首次指出“严重违反”中英联合声明。不过，发言人指出，假如中英联合声明被破坏，未有法律条文规定如何处理。</p>
 <p>
