@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_mexico_pope_visit" target="bbc-mirror">教皇方济各访问墨西哥呼吁打击毒品</a>
+</h2>
+<p>教皇方济各开始在墨西哥访问，他表示，墨西哥天主教会必须采取实际行动来对付毒品走私。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160213_taiwan_earthquake_rescue_over" target="bbc-mirror">台湾地震：罹难者遗体全数找到搜救完毕</a>
 </h2>
 <p>台湾台南市长赖清德周六（2月13日）表示，倒塌的维冠金龙大楼找到了最后一名罹难者的遗体，搜救任务告一段落。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_brazil_zika_virus" target="bbc-mirror">兹卡病毒：巴西出动军队投入防疫</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_schengen_greece_ultimatum" target="bbc-mirror">申根区向希腊发布限制移民最后期限</a>
 </h2>
 <p>申根区协议国要求希腊在三个月内管控住移民潮，否则将允许协议国自行关闭边届。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_china_north_korea" target="bbc-mirror">中国呼吁联合国行动 让朝鲜“付出必要代价”</a>
-</h2>
-<p>中国外长王毅周五（2月12日）表示，中国将会支持联合国安理会的决议，让朝鲜对其近期的行动“付出必要的代价”，从而让平壤重回谈判桌。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
