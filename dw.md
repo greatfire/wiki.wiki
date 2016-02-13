@@ -54,7 +54,7 @@
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hv2S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾未未用救生衣为溺亡难民“立碑”</a>
 </h2>
@@ -897,7 +897,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Htgt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前东德禁片将在柏林电影节上放映</a>
 </h2>
