@@ -39,13 +39,13 @@
 </h2>
 <p>中国外长王毅促请美国放弃在韩国部署导弹防御系统，指系统“远超过朝鲜半岛的防卫需求”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_us_skorea_china_missile" target="bbc-mirror">美韩导弹防卫系统“威胁中国”</a>
 </h2>
 <p>中国外长王毅促请美国放弃在韩国部署导弹防御系统，指系统“远超过朝鲜半岛的防卫需求”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160212_coc_punishment" target="bbc-mirror">大家谈中国：“处分决定”谈何折扣</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>申根区协议国要求希腊在三个月内管控住移民潮，否则将允许协议国自行关闭边届。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_china_north_korea" target="bbc-mirror">中国呼吁联合国行动 让朝鲜“付出必要代价”</a>
 </h2>
