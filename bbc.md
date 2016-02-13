@@ -63,7 +63,7 @@
 </h2>
 <p>申根区协议国要求希腊在三个月内管控住移民潮，否则将允许协议国自行关闭边届。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_china_north_korea" target="bbc-mirror">中国呼吁联合国行动 让朝鲜“付出必要代价”</a>
 </h2>
