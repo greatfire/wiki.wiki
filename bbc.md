@@ -27,7 +27,7 @@
 </h2>
 <p>印度总理莫迪错信推特，好心向阿富汗总统祝寿反而导致“国际笑谈”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160213_us_uk_eu_kerry" target="bbc-mirror">美国：希望英国留在强大的欧盟内部</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>象征半岛政经和解的开城工业园区在最近朝鲜氢弹、导弹危机中再度遭遇关闭命运。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_north_korea_halt_search_japan_abductee" target="bbc-mirror">朝鲜宣布停止搜寻“绑架问题”所涉日本人员</a>
 </h2>
