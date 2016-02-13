@@ -21,7 +21,7 @@
 </h2>
 <p>巴西派遣20多万军人到全国各地宣导民众兹卡病毒防疫工作，总统罗塞夫表示兹卡疫情不会危害到今年8月的里约奥运。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_india_afghan_birthday_gaff" target="bbc-mirror">莫迪弄错阿富汗总统生日成“国际笑谈”</a>
 </h2>
