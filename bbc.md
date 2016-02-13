@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160213_world_pollution_death_china" target="bbc-mirror">中国每年空气污染死亡人数世界第一</a>
+</h2>
+<p>最新研究显示，全球每年550万人死于空气污染导致的疾病；中国数字160万排第一。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_koreas_kaesong_analysis" target="bbc-mirror">国际纵横：波折重重的开城工业园区</a>
 </h2>
 <p>象征半岛政经和解的开城工业园区在最近朝鲜氢弹、导弹危机中再度遭遇关闭命运。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_japan_mp_quit_scandal" target="bbc-mirror">日本提倡男性休产假议员承认有外遇辞职</a>
 </h2>
 <p>一名曾经因呼吁让男性休“产假”而引发全国讨论的日本议员，本周承认在妻子怀孕期间有外遇。他随后辞去了议员的职务。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_japan_stock_abe" target="bbc-mirror">日元大升股市暴跌 安倍约见日本央行总裁</a>
-</h2>
-<p>基于东京股市暴跌陷入的股灾状况，首相安倍晋三在周五约见了作为日本央行的日本银行总裁黑田东彦，讨论了该行在1月29日推出的负利率政策等。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
