@@ -92,7 +92,7 @@
 
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Husl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑安全会议上的名人名言</a>
 </h2>
@@ -199,7 +199,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hund?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台南地震搜救收尾  罹难人数升至116</a>
 </h2>
@@ -234,7 +234,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hun6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天主教与东正教领袖千年一会</a>
 </h2>
