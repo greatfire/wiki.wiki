@@ -39,7 +39,7 @@
 </h2>
 <p>香港先后发生两宗垃圾桶火警案，其中一宗列纵火案处理。青衣货柜码头一停车场13日凌晨起火，引致约30辆车烧毁。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160213_hongkong_disciplined_services_announcement" target="bbc-mirror">香港纪律部队首长集体谴责旺角冲突</a>
 </h2>
