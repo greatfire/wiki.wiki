@@ -27,7 +27,7 @@
 </h2>
 <p>美国众议院几乎一致通过议案，就朝鲜的核计划、人权纪录等加强制裁该国，预料奥巴马将签署议案为法令。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_child_abusers_use_fb" target="bbc-mirror">BBC调查：娈童癖团伙用脸书秘密活动</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>英国主要报章之一《独立报》及《星期日独立报》的母公司ESI媒体集团宣布，将在3月底停止发行和印刷这两份报纸。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_schengen_greece_ultimatum" target="bbc-mirror">申根区向希腊发布限制移民最后期限</a>
 </h2>
