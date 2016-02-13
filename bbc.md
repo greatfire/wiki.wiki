@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160213_taiwan_earthquake_rescue_over" target="bbc-mirror">台湾地震：罹难者遗体全数找到搜救完毕</a>
+</h2>
+<p>台湾台南市长赖清德周六（2月13日）表示，倒塌的维冠金龙大楼找到了最后一名罹难者的遗体，搜救任务告一段落。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_brazil_zika_virus" target="bbc-mirror">兹卡病毒：巴西出动军队投入防疫</a>
 </h2>
 <p>巴西派遣20多万军人到全国各地宣导民众兹卡病毒防疫工作，总统罗塞夫表示兹卡疫情不会危害到今年8月的里约奥运。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_china_north_korea" target="bbc-mirror">中国呼吁联合国行动 让朝鲜“付出必要代价”</a>
 </h2>
 <p>中国外长王毅周五（2月12日）表示，中国将会支持联合国安理会的决议，让朝鲜对其近期的行动“付出必要的代价”，从而让平壤重回谈判桌。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160212_gravitational_waves" target="bbc-mirror">爱因斯坦预言百年 引力波终被发现</a>
-</h2>
-<p>距离爱因斯坦1916年预言引力波存在一百年后，科学家们终于证明了这一预言。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
