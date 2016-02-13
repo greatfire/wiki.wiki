@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_syria_france_russia_bombing" target="bbc-mirror">法国要求俄国在叙停止“轰炸平民”</a>
+</h2>
+<p>法国总理罕见指责俄国停止轰炸叙利亚“平民”和平关键；俄国总理则不以为然。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160213_world_pollution_death_china" target="bbc-mirror">中国每年空气污染死亡人数世界第一</a>
 </h2>
 <p>最新研究显示，全球每年550万人死于空气污染导致的疾病；中国数字160万排第一。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>香港纪律部队首长周五发表联合声明，对旺角冲突“予以最严厉的谴责”，及“全力支持”警方执法。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160213_taiwan_earthquake_day8" target="bbc-mirror">台湾台南地震第8天 死亡人数超过百人</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_philippines_china_south_sea" target="bbc-mirror">菲律宾：会考虑与中国举行南海双边会谈</a>
 </h2>
 <p>菲律宾外长罗萨里奥表示，如果海牙国际常设仲裁法院裁定菲律宾在南海诉讼案胜诉的话，菲律宾可能会考虑与中国举行双边会谈，解决双方在南海主权问题上的争端。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_japan_mp_quit_scandal" target="bbc-mirror">日本提倡男性休产假议员承认有外遇辞职</a>
-</h2>
-<p>一名曾经因呼吁让男性休“产假”而引发全国讨论的日本议员，本周承认在妻子怀孕期间有外遇。他随后辞去了议员的职务。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
