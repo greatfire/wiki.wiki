@@ -81,7 +81,7 @@
 </h2>
 <p>这是欧盟针对非欧盟国家的最新一宗“倾销”调查；目前欧盟至少还在调查九宗各类涉嫌倾销案。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160212_taiwan_quake_seven_days" target="bbc-mirror">台南地震“头七”公祭罹难人数大幅上升</a>
 </h2>
