@@ -17,6 +17,79 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Husl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑安全会议上的名人名言</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)我们来听听各国政要们在2016年慕尼黑国际安全会议上的"名人名言"：</p>
+<p>
+<strong>"民族主义回潮会让事情更糟，不会更好。我们需要更多的欧盟，句号。"</strong></p>
+<p>
+--慕尼黑国际安全会议主席伊辛格（Wolfgang Ischinger）</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19046571/19046327" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19046327_404,00.jpg" alt="Deutschland Steinmeier auf der Sicherheitskonferenz in München" title="德国外长施泰因迈尔（Frank-Walter Steinmeier）"></a>
+<p>德国外长施泰因迈尔（Frank-Walter Steinmeier）</p>
+</div>
+<p><strong>"这是一个风云变幻的时代……一个巨大的危机正在欧洲迅速酝酿……我们必须为欧洲而奋斗……如今欧洲的离心力如此之大，我们必须释放出信号，确保一年后还能看到像今天这样的欧洲。能做到这点就很不错了。"</strong></p>
+<p>
+--德国外长施泰因迈尔（Frank-Walter Steinmeier）在谈及欧盟面对危机，可能分崩离析时如此说。</p>
+<p>
+<strong>"难以忍受看到阿勒颇的居民惨遭地毯式轰炸的同时，维也纳会议却在试图建立信任。"</strong></p>
+<p>
+--德国国防部长冯德莱恩（Ursula von der Leyen）在谈到叙利亚危机时如是说。</p>
+<p>
+<strong>"我们计划让今年成为'伊斯兰国'在伊拉克的最后一年。"</strong></p>
+<p>
+--伊拉克总理阿巴迪</p>
+<p>
+<strong>"如果阿萨德离开，'伊斯兰国'就会失去在叙利亚的沃土。我们就可以对付他们了。"</strong></p>
+<p>
+--沙特阿拉伯外交大臣朱拜尔</p>
+<p>
+<strong>"我们还会遭遇袭击，大规模的袭击。这是肯定的事情……这种超级恐怖主义来到这里，就是为了留下来。"</strong></p>
+<p>
+--法国总理瓦尔斯(Manuel Valls)就极端伊斯兰分子是否还会向欧盟发起袭击时做出上述表态。</p>
+<p>
+<b>"第三次世界大震"</b> </p>
+<p>
+<strong>"我们已经陷入了一个冷战的新时期……制裁没有改变任何事情，很明显制裁也不符合我们长期的经济利益……欧盟和俄罗斯的关系已被损坏，乌克兰内战肆虐……难道我们还需要一个第三次世界大震才能明白如今我们需要的是合作，而不是对立？"</strong></p>
+<p>
+--俄罗斯总理梅德韦杰夫(Dmitri Medwedew)在慕尼黑安全会议上如此评价俄罗斯和西方国家的关系。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19046571/19046520" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19046520_404,00.jpg" alt="München Sicherheitskonferenz - Petro Poroschenko" title="乌克兰总统波罗申科（ Petro Poroschenko）"></a>
+<p>乌克兰总统波罗申科（ Petro Poroschenko）</p>
+</div>
+<p><strong>"每一天都有俄罗斯的士兵、俄罗斯的武器、俄罗斯的弹药越过边境来到我的国家。这不是乌克兰的内战。这是俄罗斯总统普京的暴力之举。俄罗斯在中东的做法也显示了它活在另外一个宇宙。叙利亚也没有内战。有的是普京的飞机轰炸平民。"</strong></p>
+<p>
+--乌克兰总统波罗申科（ Petro Poroschenko）</p>
+<p>
+<strong>"我们的威慑力中也有核武的成分……但没有人可以认为核武是常规冲突中的一部分。这会从本根上改变所有冲突的基本性质。"</strong></p>
+<p>
+--北约秘书长斯托尔滕贝格(Jens Stoltenberg)指出，在俄罗斯不断用核武恐吓邻国，威胁欧洲稳定的同时，北约却在减少核武数量。北约的核武更多具有威慑作用，不会用来强迫或恐吓他国。</p>
+<p>
+<strong>"现在是时候推行'强硬的'决议了……我们支持联合国安理会采取进一步行动，通过一份新的决议来让朝鲜对自己的行为付出必要代价。"</strong></p>
+<p>
+--中国外长王毅在谈及中方如何应对朝鲜最近从事核爆试验，发射卫星时如是说。</p>
+<p>
+<strong>"让我们几年后再次见面时不要谈起那些我们原本可以避免的危机。"</strong></p>
+<p>
+--约旦国王阿卜杜拉二世</p>
+<p>
+<em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info" style="color: rgb(0, 135, 235); text-decoration: none;">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hund?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台南地震搜救告一段落  共计罹难116人</a>
 </h2>
 <p>
@@ -930,32 +1003,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HtrB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德防长:北约决定出兵爱琴海监控难民船只</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）本周四（2月11日），德国国防部长冯德莱恩（Ursula von der Leyen）在布鲁塞尔出席欧盟各国防长会议后宣布，北约已经决定在德国的指挥下于爱琴海附近海域对难民的行动展开监控。目的也在于遏制人贩集团的行动。冯德莱恩呼吁："最重要的就是我们必须迅速有所行动。"</p>
-<p>
-北约的这一决定是基本方针性的决定，还将策划进一步细节。目前一支受德国领导，由5艘舰船组成的北约联盟舰队正处于塞浦路斯附近。共同出席欧盟防长会议的北约秘书长斯托尔滕贝格(Jens Stoltenberg)在布鲁塞尔表示，这些船只"现在"就可以展开行动，开始收集人贩网络集团的信息。他强调，北约舰队的任务只是监控。"而不是阻止或遣返难民船只"。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19042629/19038606" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19038606_401,00.jpg" alt="Brüssel Treffen der NATO-Verteidigungsminister - Jens Stoltenberg" title="北约秘书长斯托尔滕贝格(Jens Stoltenberg)"></a>
-<p>北约秘书长斯托尔滕贝格(Jens Stoltenberg)</p>
-</div> 
-<p>
-斯托尔滕贝格表示，已经有"多个盟国"表示愿意进一步派遣船只参与行动。法新社援引军方代表报道称，监控目的海域船只的理想数量为5至7艘。</p>
-<p>
-路透社援引政界人士的消息报道称，之前土耳其、希腊和德国已经就共同采取军事行动达成一致。计划派遣舰艇搜寻载有难民的船只，并报告给土耳其官方。土耳其海岸警卫部队的任务是在陆地上遏制人贩的行动，在海上拦截难民船只，并将其带回土耳其。北约舰队没有直接采取行动的权限。据称，土耳其已经做好了准备收留北约发现或面临海难威胁的难民船只。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
