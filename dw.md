@@ -17,6 +17,83 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HuuA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国在韩国增加部署爱国者导弹</a>
+</h2>
+<p>
+<p>
+<font size="4"><span lang="ZH">（德国之声中文网）作为对朝鲜核试验以及发射场成火箭的回应，美国决定临时在韩国增加部署“爱国者”导弹系统。而美韩下周将就在韩国部署战区高空防御导弹系统事宜展开讨论，此举引发了中国和俄罗斯的担忧。</span></font></p>
+
+<p>
+<font size="4"><span lang="ZH">韩国此前宣布无限期中断与朝鲜的合作项目开城工业园区的运营。首尔认为，朝鲜利用该园区资助其导弹及和项目。朝鲜随即作出强硬回应，驱逐园内所有韩方工作人员，冻结驻开诚工业园区韩国公司的资产，并将园区化为军事管制区。</span></font></p>
+
+<p>
+<font size="4"><span lang="ZH">韩国周五切断了对该园区的水电供应，并宣布计划最早自下周起与美国就部署“萨德”导弹防御系统（THAAD）进行讨论。“萨德”系统是全球最先进的高空防御导弹系统之一。知情官员表示，美韩尚未订立展开磋商的日期。</span></font></p>
+
+<p>
+<font size="4"><span lang="ZH">与此同时，驻韩美军第八集团军司令范达尔（Thomas Vandal）周六表示，一支由德州布利斯堡调派的防空作战连队在靠近首尔的乌山空军基地使用“爱国者”系统进行弹道导弹演练。范达尔称，此类演练能“确保我们随时为防御来自朝鲜的攻击做好准备”。</span></font></p>
+
+<p>
+<font size="4"><span lang="ZH">在朝鲜2月7日宣布发射一枚远程火箭的数小时后，韩国和美国宣布有意就部署“萨德”系统展开讨论。美国五角大楼强调，美方希望能“尽快”将该系统部署在韩国。</span></font></p>
+
+<p>
+<font size="4"><span lang="ZH"><strong>王毅：美国</strong><strong>“</strong><strong>司马昭之心</strong><strong>”</strong></span></font></p>
+
+<p>
+<font size="4"><span lang="ZH"></span></font></p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19046658/19045918" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19045918_404,00.jpg" alt="München Deutschland Wang Yi " title="中国外长王毅正在慕尼黑参加安全会议"></a>
+<p>中国外长王毅正在慕尼黑参加安全会议</p>
+</div>
+<p>北京和莫斯科对美方将“萨德”系统部署在韩国的计划感到不满。批评者认为，该系统将使美国的雷达能侦测到其它国家的导弹位置。</p>
+
+<p>
+<font size="4"><span lang="ZH">正在慕尼黑参加安全会议的中国外长王毅周五接受路透社专访时谈到，中国对美国有可能在韩国部署萨德反导系统的动向表示严重关切。“萨德反导系统覆盖范围，特别是其X波段雷达监测范围远远超出半岛防卫需求，深入亚洲大陆腹地，不仅将直接损害中国的战略安全利益，也将损害本地区其他国家的安全利益。中国有两句古话：一句是项庄舞剑，意在沛公；还有一句是，司马昭之心，路人皆知。我们坚决反对任何国家借用半岛核问题侵害中国的正当权益。”</span></font></p>
+
+<p>
+<font size="4"><span lang="ZH">通讯社报道称，美国国务卿克里在慕尼黑安全会议期间曾与王毅以及韩国外长会晤，他透露谈话内容与如何回应朝鲜行为有关，也谈及导弹系统。</span></font></p>
+
+<p>
+<font size="4"><span lang="ZH">一名不愿具名的韩国官员表示，“萨德”系统的部署是为了保护韩国不受朝鲜威胁，并非针对中国或任何一方。</span></font></p>
+
+<p>
+<font size="4"><span lang="ZH">中国是韩国最重要的贸易伙伴国。鉴于中国对此事的敏感态度，韩国此前拒绝与美方就部署“萨德”系统正式展开对话。但朝鲜近日的行为以及对北京不愿支持更严厉制裁朝鲜的不满，促使韩方改变了态度。</span></font></p>
+<p>
+<font size="4"><span lang="ZH"></span></font></p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19046658/19031779" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19031779_401,00.jpg" alt="Nordkorea Start von Langstreckenrakete" title="朝鲜2月7日发射了一枚长程运载火箭"></a>
+<p>朝鲜2月7日发射了一枚长程运载火箭</p>
+</div>
+<p></p>
+
+<p>
+<font size="4"><span lang="ZH"><strong>美国通过收紧对朝鲜制裁</strong></span></font></p>
+
+<p>
+<font size="4"><span lang="ZH">美国众议院周五通过更严厉制裁朝鲜的议案。该议案已经呈交给美国总统奥巴马等待签署。在朝鲜发射运载火箭不到一周后，美国众议院的共和党及民主党议员周五以408票赞成、2票反对的压倒性票数通过制裁朝鲜法案。奥巴马政府表示不会驳回该法案，但美方官员拒绝透露奥巴马何时或是否会签署文件。</span></font></p>
+
+<p>
+<font size="4"><span lang="ZH">美国的新制裁措施旨在防止朝鲜取得资金，研制小型核弹头以及发展可携带核弹头的长程导弹。</span></font></p>
+
+<p>
+<font size="4"><span lang="ZH">该法案还批准了在下五年内拨款5000万美元，用以向朝鲜播送收音机广播，购买通讯器材，以及支持人道主义援助项目。</span></font></p>
+
+<p>
+<font size="4"><span lang="ZH"><em>使用我们的</em><em>App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息</em><em>！</em></span></font></p>
+<p>
+<font size="4"><span lang="ZH"> </span></font></p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Husl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑安全会议上的名人名言</a>
 </h2>
 <p>
@@ -973,35 +1050,6 @@ rechts
 
 <p>
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HtrF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">纳粹党卫军看守案首次开庭</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）现年94岁的这名被告据悉在1943和1944年作为奥斯威辛党卫军骷髅大队成员在当地集中营当看守。检方指控其协助大规模杀害及筛选进入毒气室的集中营囚徒。诉讼书中写道，作为看守，他参与了纳粹机器的运作。</p>
-<p>
-<b>国际关注</b></p>
-<p>
-被告承认被派到集中营，但否认参加了杀戮。数十名国内外当记者以及前集中营囚徒前往位于北莱茵-维斯特法伦的德特莫尔德参加了首日庭审。因受到强烈关注，庭审在工商会大厅举行。诉讼将持续至5月底，共有12个庭审日。首日庭审的内容是宣读起诉书，并传第一个证人出庭。检方认为，证人中没有人认识被告。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19042633/19041736" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19041736_404,00.jpg" alt="Deutschland Auschwitz-Prozess in Detmold Publikum" title="德特莫尔德州立法院在工商会大厅举行的党卫军看守案庭审吸引了大量旁听者"></a>
-<p>德特莫尔德州立法院在工商会大厅举行的党卫军看守案庭审吸引了大量旁听者</p>
-</div> <p>
-<b>迟了，但还不太晚</b></p>
-<p>
-附带起诉人和他们的律师周三在德特莫尔德举行的新闻会上表示，在一家德国法庭上陈述纳粹大屠杀给他们及其家庭带来的痛苦具有特殊意义。90岁高龄的贾斯丁·松德（Justin Sonder)说，"这起诉讼应该在40，50年前进行。但现在来讲述当时的事还不算太晚。"他是纳粹集中营和灭绝营的幸存者，被关押在那里时还是个少年。</p>
-<p>
-附带起诉人的律师科内利乌斯·内斯特勒（Cornelius Nestler)说，这是首次对奥斯威辛有组织的大规模谋杀进行全面控告。"看守的工作是保卫整个奥斯威辛灭绝工厂"，他说。对谋杀体系提供帮助不仅包括监视运送囚徒的火车，还意味着维护这种灭绝人性的状态以及保证大规模屠杀得以进行。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
