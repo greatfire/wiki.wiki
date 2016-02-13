@@ -60,7 +60,7 @@
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HuuA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国在韩国增加部署爱国者导弹</a>
 </h2>
@@ -210,7 +210,7 @@ rechts
 <em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info" style="color: rgb(0, 135, 235); text-decoration: none;">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hund?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台南地震搜救告一段落  共计罹难116人</a>
 </h2>
@@ -337,7 +337,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HuiX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚停火？反对派满腹狐疑</a>
 </h2>
