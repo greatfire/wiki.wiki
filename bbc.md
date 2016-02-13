@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_koreas_kaesong_analysis" target="bbc-mirror">国际纵横：波折重重的开城工业园区</a>
+</h2>
+<p>象征半岛政经和解的开城工业园区在最近朝鲜氢弹、导弹危机中再度遭遇关闭命运。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_north_korea_halt_search_japan_abductee" target="bbc-mirror">朝鲜宣布停止搜寻“绑架问题”所涉日本人员</a>
 </h2>
 <p>在日本因朝鲜发射火箭启动对朝新一轮制裁后，平壤已经宣布中止朝日双方关于调查被绑架日本人员的协议。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>罗马天主教会与俄国东正教分裂近千年后两教领袖首次会晤，教皇方济各与俄国东正教宗主教基利尔签署联合声明。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_us_congress_nk_sanctions" target="bbc-mirror">美国众议院通过议案更严厉制裁朝鲜</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_japan_stock_abe" target="bbc-mirror">日元大升股市暴跌 安倍约见日本央行总裁</a>
 </h2>
 <p>基于东京股市暴跌陷入的股灾状况，首相安倍晋三在周五约见了作为日本央行的日本银行总裁黑田东彦，讨论了该行在1月29日推出的负利率政策等。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160212_fooc_japan_whale" target="bbc-mirror">记者来鸿：难以置信—日本的捕鲸情结</a>
-</h2>
-<p>捕鲸受谴责影响国家形象，经济上不划算，国人也不吃鲸鱼肉了。那么日本为什么还一意孤行呢？记者一番研究，结果大跌眼镜！</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
