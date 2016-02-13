@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160213_taiwan_earthquake_day8" target="bbc-mirror">台湾台南地震第8天 死亡人数超过百人</a>
+</h2>
+<p>永康区维冠金龙大楼已经106死，待救9人。加上归仁区2名罹难者，地震死亡人数累计108人。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_pope_russian_patriach_meet" target="bbc-mirror">罗马教皇与俄国东正教宗主教历史会晤</a>
 </h2>
 <p>罗马天主教会与俄国东正教分裂近千年后两教领袖首次会晤，教皇方济各与俄国东正教宗主教基利尔签署联合声明。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160212_hongkong_uk_report" target="bbc-mirror">英外交部：李波失踪“严重违反”中英联合声明</a>
 </h2>
 <p>英国外交部发言人对BBC确认，这是首次指出“严重违反”中英联合声明。不过，发言人指出，假如中英联合声明被破坏，未有法律条文规定如何处理。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160212_hk_clash_twomore_suspects" target="bbc-mirror">旺角冲突再多2人被控暴动罪 案件押后再审</a>
-</h2>
-<p>据香港无线电视和香港电台报道，周五（12号）旺角冲突再多2人被控“暴动罪”提堂， 两名被告包括学民思潮成员林淳轩和一位送货工人，均获准以2000元港币保释。但被禁足旺角指定范围。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
