@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_brazil_zika_virus" target="bbc-mirror">兹卡病毒：巴西出动军队投入防疫</a>
+</h2>
+<p>巴西派遣20多万军人到全国各地宣导民众兹卡病毒防疫工作，总统罗塞夫表示兹卡疫情不会危害到今年8月的里约奥运。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_india_afghan_birthday_gaff" target="bbc-mirror">莫迪弄错阿富汗总统生日成“国际笑谈”</a>
 </h2>
 <p>印度总理莫迪错信推特，好心向阿富汗总统祝寿反而导致“国际笑谈”。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>象征半岛政经和解的开城工业园区在最近朝鲜氢弹、导弹危机中再度遭遇关闭命运。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_north_korea_halt_search_japan_abductee" target="bbc-mirror">朝鲜宣布停止搜寻“绑架问题”所涉日本人员</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160212_gravitational_waves" target="bbc-mirror">爱因斯坦预言百年 引力波终被发现</a>
 </h2>
 <p>距离爱因斯坦1916年预言引力波存在一百年后，科学家们终于证明了这一预言。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_eu_china_steel_investigation" target="bbc-mirror">欧盟扩大调查中国钢铁“倾销”种类</a>
-</h2>
-<p>这是欧盟针对非欧盟国家的最新一宗“倾销”调查；目前欧盟至少还在调查九宗各类涉嫌倾销案。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
