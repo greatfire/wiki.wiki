@@ -128,7 +128,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hucw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国经济危机还有多远？</a>
 </h2>
@@ -193,7 +193,7 @@ rechts
 <i>[摘编自其他媒体的内容，不代表德国之声的立场或观点]</i></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HuU2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德银：下一个“雷曼兄弟”？</a>
 </h2>
@@ -320,7 +320,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HuRH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恒指跌至3年半最低点 焦急看节后中国表现</a>
 </h2>
