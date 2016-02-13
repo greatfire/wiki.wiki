@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160213_hongkong_arson" target="bbc-mirror">香港连发两起“纵火案” 青衣码头数十辆车被毁</a>
+</h2>
+<p>香港先后发生两宗垃圾桶火警案，其中一宗列纵火案处理。青衣货柜码头一停车场13日凌晨起火，引致约30辆车烧毁。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160213_hongkong_disciplined_services_announcement" target="bbc-mirror">香港纪律部队首长集体谴责旺角冲突</a>
 </h2>
 <p>香港纪律部队首长周五发表联合声明，对旺角冲突“予以最严厉的谴责”，及“全力支持”警方执法。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_us_asean_summit_china" target="bbc-mirror">焦点：美国东盟庄园峰会打造遏华圈？</a>
 </h2>
 <p>奥巴马总统下周将于当年习奥庄园峰会旧地会晤东盟领袖。白宫否认试图打造“反华圈”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160212_hongkong_uk_report" target="bbc-mirror">英国外交部：李波失踪“严重违反”中英联合声明</a>
-</h2>
-<p>英国外交部发言人对BBC确认，这是首次指出“严重违反”中英联合声明。不过，发言人指出，假如中英联合声明被破坏，未有法律条文规定如何处理。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
