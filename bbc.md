@@ -21,7 +21,7 @@
 </h2>
 <p>香港纪律部队首长周五发表联合声明，对旺角冲突“予以最严厉的谴责”，及“全力支持”警方执法。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160213_taiwan_earthquake_day8" target="bbc-mirror">台湾台南地震第8天 死亡人数超过百人</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>美国众议院几乎一致通过议案，就朝鲜的核计划、人权纪录等加强制裁该国，预料奥巴马将签署议案为法令。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_child_abusers_use_fb" target="bbc-mirror">BBC调查：娈童癖团伙用脸书秘密活动</a>
 </h2>
