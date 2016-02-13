@@ -17,6 +17,43 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hv2S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾未未用救生衣为溺亡难民“立碑”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）继不久前
+<a href="http://dw.com/zh/%E8%89%BE%E6%9C%AA%E6%9C%AA%E6%A8%A1%E4%BB%BF%E5%8F%99%E7%94%B7%E7%AB%A5%E6%BA%BA%E6%AF%99%E7%85%A7-%E5%85%B3%E6%B3%A8%E9%9A%BE%E6%B0%91%E8%AE%AE%E9%A2%98/a-19020132">用行为艺术模仿溺死在地中海的叙利亚男童</a>后，艾未未再次在其艺术作品中关注难民议题：这一次他在柏林宪兵广场的音乐厅，用橘红色救生衣为那些在逃亡途中溺死于地中海的难民搭起了纪念碑。</p>
+<p>
+早在今年一月，这位中国艺术家就已经谈到在希腊莱斯沃斯岛为难民建立纪念碑。据法新社报道，艾未未说：“很多人在海浪中丧生，我们需要一个纪念碑”。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19047172/19046896" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19046896_401,00.jpg" alt="Deutschland Kunstaktion Ai Weiwei Konzerthaus Berlin "></a>
+
+</div> <p>
+目前，艾未未在柏林艺术学院担任客座教授，同时致力于一部难民主题的电影。为此，他在本周前往被作为难民营的柏林滕佩尔霍夫机场，对新抵达的难民进行了采访。</p>
+<p>
+凭借着其活动与行为艺术，艾未未一再引起公众关注，同时也时常遭遇批评。今年初，他因拍照模仿叙利亚难民儿童阿兰·库尔迪陈尸海滩而受到抨击，一些人认为这样的艺术行为太过火、触及伦理底限。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19047172/19016850" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19016850_401,00.jpg" alt="Lesbos Strand Ai Weiwei Alan Kurdi Bild "></a>
+
+</div> <p>
+在2015年，超过一百万人从叙利亚、阿富汗、伊拉克等国前往欧洲、寻求庇护。他们中的大部分人在从土耳其前往希腊时都选择了海路。近700人于2015年溺亡在这条海路上，大部分是儿童，这其中也包括三岁的阿兰·库尔迪。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HuyE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">当东方遇到西方：香港设计师亮相纽约</a>
 </h2>
 <p>
@@ -137,7 +174,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Husl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑安全会议上的名人名言</a>
 </h2>
@@ -970,77 +1007,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hu1c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：人民币汇率事关谁的利益？</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)<b>《法兰克福汇报》</b>以"我们的货币、你们的问题"为题，指出以中国经济的巨大体量，如果人民币陷于困境，对外界会有巨大影响。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AF%B9%E5%86%B2%E5%9F%BA%E9%87%91%E7%A9%BA%E8%A2%AD-%E4%BA%BA%E6%B0%91%E5%B8%81%E4%BD%95%E5%8E%BB%E4%BD%95%E4%BB%8E/a-19021368" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">对冲基金“空袭” 人民币何去何从？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国经济放缓的信号越来越多，外界不禁猜测这是否会使中国政府让人民币进一步贬值。大型对冲基金已大举押注人民币下跌。 (02.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AF%B9%E5%86%B2%E5%9F%BA%E9%87%91%E5%A4%87%E6%88%98-%E6%89%AC%E8%A8%80%E4%BA%BA%E6%B0%91%E5%B8%81%E4%B8%89%E5%B9%B4%E8%B4%AC%E5%9B%9B%E6%88%90/a-19020507" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">对冲基金备战 扬言人民币三年贬四成</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>这边中国经济降温，那边金融投机者却活络起来，准备趁机做空中国货币来大赚一笔。索罗斯大手一挥，美国多家对冲基金已经冲到了前线。中国央行手里的牌还够不够？ (02.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%8B%89%E5%8A%A0%E5%BE%B7%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%E5%87%8F%E9%80%9F%E5%B1%9E%E6%AD%A3%E5%B8%B8%E7%8E%B0%E8%B1%A1/a-19000802" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">拉加德：中国经济增长减速属正常现象</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>IMF总裁拉加德认为中国目前经济增长速度放缓是其改革过程中的“正常现象”，但她也指出这条改革的道路将会困难重重。 (23.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A6%82%E4%BD%95%E5%AE%89%E6%8E%92%E9%9A%BE%E6%B0%91%E8%BF%87%E5%86%AC%E5%BE%B7%E5%9B%BD%E5%90%84%E5%9C%B0%E5%87%BA%E5%A5%87%E6%8B%9B/a-18816530" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">如何安排难民过冬？德国各地出奇招</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>气温越来越低，冬天的脚步逐渐逼近。为了让难民在寒冷的冬季中能有温暖的栖身之所，德国各地政府及机构绞尽脑汁、各出奇招，其中不乏充满创意的收容方法。 (30.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-文章首先从金融专业的角度，分析后认为，虽然中国央行持有的外汇储备去年减少了5亿美元，但是"这和资金外逃没有关系，且不仅仅是因为中国依然有着巨额的外贸顺差。而中国企业斥巨资在海外收购企业引致的资金外流，也绝不是危机恐慌的理由。"</p>
-<p>
-作者随后笔锋一转，指出与此同时，有些贪官正出于对反腐运动的担心，通过非法渠道将财产转移往国外。"还有些中国的富人则将自己的财产转换为美元资产，这样做不再是因为他们觉得美元(汇率)具备吸引力。专业人士现在基本一致地认为，考虑到当前的经济环境，人民币可以对美元继续贬值。但是问题的关键是：贬值多少？人民币的贬值速度不能太快，幅度也不能太大，这不仅仅事关中国政府的利益。"</p>
-<p>
-"中国的邻国，以及欧洲、美国都不希望出现这种情况。现在，美联储主席耶伦(Janet Yellen)在被问及是否会在3月升息、今年升息频率时的表态已经比12月时更为谨慎。这原因也十分明朗：如果按照贸易量来衡量，人民币对美元汇率的影响比重大约有1/5；而如果将同美中两国都有大量贸易的加拿大、墨西哥计算进去，那人民币的影响比重将接近一半。所以，人民币对外国经济的影响力，现在越来越能套用70年代美国财长康纳利(John Bowden Connally)针对美元影响力所说的一句话：'这是我们的货币，但却是你们的问题。'"</p>
-<p>
-<b>《柏林报》</b>则以"立等可用的中国造集装箱"为题，报道了一家瑞士企业将在今年为柏林市政府建造可供1.5万人居住的集装箱板房，而这家瑞士企业，则是使用由中国企业制造的集装箱产品。</p>
-<p>
-"在德国，集装箱现在是紧俏商品。它能够被用作难民的简易居所。这家瑞士企业提供的集装箱板房，包括厕所、衣柜等内部措施，每个集装箱的价钱则至少一万欧元。价格还有进一步上涨的趋势。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19043276/18761274" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18761274_404,00.jpg" alt="Berlin Flüchtlingsunterkunft Container Flüchtlinge Deutschland Wohncontainerdorf " title="柏林的一处集装箱板房"></a>
-<p>柏林的一处集装箱板房</p>
-</div> <p>
-该企业负责人林丁格(Hans Georg Lindinger)介绍说，公司可以按照需求，每月建造2000~3000座集装箱板房，"中国厂商则会向我们供应符合欧洲标准的集装箱产品，每个标准箱可以提供14.78平方米的面积。"这名负责人还说，每个集装箱内可以安置2~4人，隔音材料、窗户、房门、暖气、灯光、遮阳板一应俱全。此外，还有专门用作厕所或者浴室的集装箱。林丁格说，如果有需求，还能把中国制造的集装箱搭建成三层板房。</p>
-<p>
-<i>[摘编自其他媒体的内容，不代表德国之声的立场或观点]</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
