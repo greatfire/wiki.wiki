@@ -21,7 +21,7 @@
 </h2>
 <p>在日本因朝鲜发射火箭启动对朝新一轮制裁后，平壤已经宣布中止朝日双方关于调查被绑架日本人员的协议。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160213_hongkong_arson" target="bbc-mirror">香港连发两起“纵火案” 青衣码头数十辆车被毁</a>
 </h2>
