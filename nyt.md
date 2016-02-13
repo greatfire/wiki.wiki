@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160213/tc13valentine-callout/" target="nyt-mirror">开始一段关系之前，一定要问的那个问题</a>
+</h2>
+<p>在正式开展一段关系之前，试探性地提问和沟通是增进彼此了解的最佳途径。你一定要问对方的那个问题是什么？欢迎告诉我们。这里还收集了中文网编辑们的“必问题目”。                Andrew Rae                                去年情人节前，《纽约时报》发表文章《让陌生人迅速相爱的36个问题》，证明两个陌生人之间的亲密关系，或许可以通过彼此询问一些特别的个人化问题而迅速升温。那么在开展一段关系之前，有哪一个问题是你一定要问对方的呢？以下是一些中文网编辑们希望向对方提出的“痛点问题”：1. 你认为听昆曲的男性是不是很“娘”？2. 你相信水逆吗？3. 喝可...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160213/c13chinaletter/" target="nyt-mirror">春晚意识形态浓厚，被讽如新闻联播</a>
 </h2>
 <p>春晚已经成为中国的一项文化传统，而今年春晚浓重的意识形态信息、对军队的公开赞颂、主旋律政治宣传，引发巨大争议。网友讽刺地发问，“这是春晚还是新闻联播啊？”                                《将军与士兵》节目的视频截图。这是春晚中具有政治色彩的节目之一。春晚时长超过4个小时，世界各地有10亿观众观看了节目。                                    Timothy Grose/Twitter                    Twitter网友Timothy Grose认为，每年春晚都少不了大量民族团结的内容。            ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/art/20160204/t04reyburn/" target="nyt-mirror">受尊敬的艺术藏家，跟土豪气无关</a>
 </h2>
 <p>佩姬·古根汉是20世纪最受尊崇的女性收藏家，与众多艺术家交好，并在威尼斯留下了一座艺术馆。虽然现在有很多亿万富翁把大把钞票投资在艺术上，但她依旧令人望尘莫及。                    Roloff Beny/National Archives of Canada                    丽莎·伊莫迪诺·弗里兰德关于佩姬·古根汉记录片中的一幕。                                        Miriam Elia                    伦敦艺术家米利安姆·埃利亚的《我们去画廊》中的一页。                 ...</p>
-<p>
-	<small> ============== 9天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160205/c05xp-assange/" target="nyt-mirror">维基解密创始人抱怨遭受非法监禁</a>
-</h2>
-<p>为逃避被引渡命运而在厄瓜多尔驻英国大使馆避难的阿桑奇向联合国人权机构申诉，说自己的处境相当于非法监禁，并说如果联合国不支持其申诉，他将出来自首。                Carl Court/Agence France-Presse — Getty Images                2012年，维基解密创始人朱利安·阿桑奇在厄瓜多尔驻伦敦大使馆阳台上向媒体和支持者发表演讲。                周四，维基解密(WikiLeaks)创始人朱利安·阿桑奇(Julian Assange)表示，假如联合国的一个委员会驳回他的申诉，他就会向英国警方自首。他提出，自己为了避免被引...</p>
 <p>
 	<small> ============== 9天前</small>
 </p>
