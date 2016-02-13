@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_india_afghan_birthday_gaff" target="bbc-mirror">莫迪弄错阿富汗总统生日成“国际笑谈”</a>
+</h2>
+<p>印度总理莫迪错信推特，好心向阿富汗总统祝寿反而导致“国际笑谈”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160213_us_uk_eu_kerry" target="bbc-mirror">美国：希望英国留在强大的欧盟内部</a>
+</h2>
+<p>美国国务卿克里在慕尼黑的一次国际安全会议上，针对英国脱欧公投阐明态度。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_syria_france_russia_bombing" target="bbc-mirror">法国要求俄国在叙停止“轰炸平民”</a>
 </h2>
 <p>法国总理罕见指责俄国停止轰炸叙利亚“平民”和平关键；俄国总理则不以为然。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_eu_china_steel_investigation" target="bbc-mirror">欧盟扩大调查中国钢铁“倾销”种类</a>
 </h2>
 <p>这是欧盟针对非欧盟国家的最新一宗“倾销”调查；目前欧盟至少还在调查九宗各类涉嫌倾销案。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160212_taiwan_quake_seven_days" target="bbc-mirror">台南地震“头七”公祭罹难人数大幅上升</a>
-</h2>
-<p>台南地震在12日举办了“头七法会”，包括马英九及蔡英文都亲自出席，目前官方统计，地震已97死27仍失踪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_philippines_china_south_sea" target="bbc-mirror">菲律宾：会考虑与中国举行南海双边会谈</a>
-</h2>
-<p>菲律宾外长罗萨里奥表示，如果海牙国际常设仲裁法院裁定菲律宾在南海诉讼案胜诉的话，菲律宾可能会考虑与中国举行双边会谈，解决双方在南海主权问题上的争端。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
