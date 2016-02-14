@@ -17,6 +17,97 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HsoM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访："朝鲜的挑衅并非对准中国"</a>
+</h2>
+<p>
+<p>
+<b>德国之声：进入</b><b>2016</b><b>年后，朝鲜的军备活动异常频繁起来。先是自称成功爆破了"氢弹"，后来春节前夕又发射在外界被看作是试验远程导弹的卫星。这可解读成朝鲜的挑衅活动吗？如果是，针对谁？是否针对中国？</b></p>
+<p>
+巴尔巴赫：当然朝鲜的这些活动对国外都是挑衅行为。过去，挑衅事实上是朝鲜外交政策的一个组成部分。但在目前我们应当知道的是，朝鲜核计划以及导弹计划不仅具有外交上的意义，同时在内政上也意义重大，我甚至认为这里内政因素至少同外交因素同等重要。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E6%9C%9D%E9%B2%9C%E5%B0%86%E8%BF%9B%E8%A1%8C%E6%9B%B4%E5%A4%9A%E6%A0%B8%E8%AF%95%E9%AA%8C/a-19038362" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：“朝鲜将进行更多核试验”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>核试验、远程导弹试验、重启钚反应堆。朝鲜现在几乎每周都会上头版。维也纳大学东亚学教授、朝鲜专家Rüdiger Frank接受德国之声采访并对这一发展趋势作了评估。 (10.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E7%9A%84%E5%8F%8D%E5%88%B6%E8%A3%81%E6%89%8B%E8%85%95/a-19037497" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜的"反制裁手腕"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>一个监督对朝鲜制裁的专家小组推出报告指出，虽然历时10年、共有4个安理会制裁朝鲜的决议，但平壤仍能在很多情况下避开制裁，出口军事技术。而在周三，日本以及韩国分别宣布将加大对朝鲜的制裁力度。 (10.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E6%98%AF%E5%90%A6%E4%BC%9A%E5%BC%95%E5%8F%91%E4%B8%9C%E5%8C%97%E4%BA%9A%E5%86%9B%E5%A4%87%E7%AB%9E%E8%B5%9B/a-19037630" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜是否会引发东北亚军备竞赛？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>平壤试射远程火箭后，其邻国更加担忧朝鲜会进行新的核武器试验。东北亚地区是否会进入一场军备竞赛？ (10.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E8%A2%AB%E9%87%91%E6%AD%A3%E6%81%A9%E6%8C%9F%E6%8C%81%E7%9A%84%E4%B8%AD%E5%9B%BD/a-19036316" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：被金正恩挟持的中国</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>《南德意志报》指出，金正恩的所作所为都经过冷静计算，而担忧朝鲜政权垮台的中国在某种程度上可说是受到金正恩的挟持。另外，中国企业在西方大肆采购也是本期德语媒体关注的话题。 (09.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+金正恩希望同步发展经济和军事，在现实中这便意味着，透过军队放开资源，让这些资源汇入正常的经济渠道。不断地核试验也是为向其他国家出口武器进行的促销宣传。</p>
+<p>
+金正恩同金正日一样，将外来威胁看作是国家团结的前提，这样政府就成了人民的保护神。这一背景下，核计划耗资再多也是合理。外交上，先进的核威慑也会终究一日迫使美国坐到谈判桌前。</p>
+<p>
+<b>德国之声：</b><b>我们看到朝鲜本轮核试验、导弹试验后，各方的反应都很迅速。导弹试验的同一日，安理会为此召集紧急会议。韩国同美国这几天就将启动部署"萨特"导弹防御系统的谈判。显然，这些发展对中国不利。为什么中国未能阻止朝鲜的这类活动呢？</b></p>
+<p>
+巴尔巴赫：朝鲜的一系列活动对中国而言是一种挑战，但我认为，从朝鲜角度而言，并非对准中国。当然新形势使中国在地区扮演的角色有所减弱，对朝鲜挑衅行为的约束力在降低，与此同时，韩国同美国的安全合作重新加强。这同中国的地区战略利益形成对立。</p>
+<p>
+的确，这回国际社会反应迅速，但问题是，继续制裁朝鲜是否具有持续性、有效性。到目前为止没有任何一项制裁达到预期目标，即让朝鲜离开发展核武的轨道。其中的原因是，不是所有国家都长期性支持并执行对朝鲜的制裁。中国当然对朝鲜的行为非常恼怒，中国不想看到一个拥有核武器的朝鲜，但一个崩溃的朝鲜将是一场更为严峻的地缘战略噩梦。</p>
+<p>
+<b>德国之声：那么照理中国会竭尽全力阻止这一噩梦成真。不过，中国究竟对朝鲜还有多大影响力？</b></p>
+<p>
+巴尔巴赫：事实依旧是，中国是朝鲜最重要的贸易伙伴，尽管朝鲜正在尝试实现其外贸的多样性。朝鲜仍然在经济上完全依赖中国。但是直到目前，中国鉴于以上原因不愿意加足马力，最大限度地动用其经济影响力达到政治目的，而这一现象在朝鲜核试验之后也不会改变。</p>
+<p>
+中国发出"保持克制"的呼吁。即便中国必须执行某些制裁，北京也不会支持严重伤害朝鲜统治能力的制裁。而朝鲜对中国的窘境看得很清楚。这一背景下可以说，在平壤问题上，中国可以施加的政治影响是有限的，远低于经济影响。 </p>
+<p>
+<b>德国之声：</b><b>为什么一个崩溃的朝鲜对中国的威胁更大？会出现难民潮，大量难民将涌进中国？</b></p>
+<p>
+巴尔巴赫：同一个拥有核武器的朝鲜相比，一个崩溃的朝鲜以及由此产生的后果对中国而言更难以控制。前者还可以寄希望于国际社会的参与，比如通过国际原子能机构对朝鲜的核计划进行限制。但朝鲜崩溃后的时局后果对中国要严重得多。媒体上经常看到有关两大最主要后果的描述--"难民潮"或者韩国边界将一直延伸到中国边界。</p>
+<p>
+由此可见，中国希望得出的谈判结果一定是，允许朝鲜掌握有限的核武器，并将其置于国际机构的监督之下，同时给予朝鲜和平的保证。但问题是，国际社会在此必须承认，迄今的朝鲜战略失败了，并意识到，同朝鲜对话的基础全盘改变了。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19038610/16426726" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16426726_404,00.jpg" alt="Eric J. Ballbach Koreastudien Uni Berlin" title="巴尔巴赫( Eric J. Ballbach)"></a>
+<p>巴尔巴赫( Eric J. Ballbach)</p>
+</div> <p>
+<b>德国之声：在什么样的条件下朝鲜会崩溃？战争是崩溃的前提吗？那么战争的前提又是什么？</b></p>
+<p>
+巴尔巴赫：朝鲜国内的局势很难把握。又有一名军界将领被处决的消息告诉我们，金正恩巩固其政权的过程还未结束。不同的帮派受到不同利益的驱使，这在朝鲜也一样。朝鲜的政局并不像对外表现出的团结一致，发生骚乱的危险一直存在。避免政权四分五裂是金正恩面对的最大挑战，而在我看来，它要远高于外交挑战。</p>
+<p>
+去年在朝鲜会谈时，我们很快就发觉，朝鲜的政策高层清楚，一旦发生战争，便意味平壤政府的完结，因为朝鲜在军事上完全不是韩国和美国的对手。虽然朝鲜在外交上十分嚣张，但却在尽全力避免战争。只有在朝鲜感到走投无路的情况下，战争才会是可能的选项。国际社会应尽量避免将朝鲜推入这一境况。</p>
+<p>
+<i>采访专家：柏林自由大学韩朝问题研究所</i><i>Dr. Eric J. Ballbach</i><i>博士，目前正在首尔做调研。</i></p>
+<p>
+<i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HsU4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国电动单车欲登陆古巴</a>
 </h2>
 <p>
@@ -924,41 +1015,6 @@ rechts
 英国驻联合国大使里克罗夫特(Matthew Rycroft)表示，联合国计划"尽快"通过对朝鲜的制裁决议。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HuGm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台南举行地震头七法会  死亡人数或过百</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）上周发生的台湾南部6.4级地震进入第七天。台湾灾害应变中心公布的最新消息显示，截至12日下午，地震已造成96人罹难（其中维冠金龙大楼内94人）、550人受伤（71人住院）、失联28人，目前仍持续搜救中。《苹果日报》称，从12日凌晨到当天下午，搜救人员共寻获29具尸体。台南市长赖清德表示，（失联的人）如果生还最好，但目前看来生还机会非常非常小。</p>
-<p>
-台南震灾区罹难者头七超荐法会周五（2月12日）在南区殡仪馆举行。据台湾中央社报道，台南市殡葬管理所在南区殡仪馆景行厅搭设"0206震灾罹难者追思灵堂"，供家属及各界人士祭拜吊唁。头七当天，总统马英九、民进党总统当选人蔡英文，以及行政院长张善政、立法院长苏嘉全等人，陆续前往灵前致祭。下周一是全台湾哀悼日，当日下半旗致哀。</p>
-<p>
-台湾媒体援引防灾应变中心的工作汇报指出，维冠大楼的其中五栋11日已拆除完，估计剩余部分12日完成清拆，但为配合搜救，拆除进度较为缓慢。台南当地停水户数已减少至三万户，正全力抢修，预料14日晚可恢复大部分供水。</p>
-<p>
-<b>假扣押建商财产</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19044216/19034416" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19034416_404,00.jpg" alt="Taiwan Erdbeben Rettung von Überlebenden" title="搜救工作继续进行，发现生还者希望渺茫"></a>
-<p>搜救工作继续进行，发现生还者希望渺茫</p>
-</div>
-<p>地震发生后，当局怀疑灾情最严重的维冠金龙大楼承的建商有偷工减料之嫌，3名负责人被台南地方法院以涉及业务过失致死罪羈押禁见。台南市政府代表部分受灾户，向台南地院提出假扣押声请，避免林明辉、张魁宝、郑进贵及黄厚民等9人转移财产。地院周五裁定，假扣押建商林明辉等人在新台币3000万元范围内的财产。台南市政府表示，将尽快提供担保进行扣押程序，并吁请受灾户表达声请及委託假扣押意愿。</p>
-<p>
-中央社引述台南市府解释初步扣押金额3000万元的主要原因是："该等提出声请之受灾户均为房屋倒塌的受损者及轻伤者，遂先以房屋等财物损失估算声请金额。且维冠金龙大楼仍在救灾中，导致无法一次完整计算假扣押之实际金额。"</p>
-<p>
-台南市政府目前初步清查，林明辉名下的不动产分别坐落于台南市白河区、善化区、永康区、西港区、关庙区等至少30笔土地；张魁宝名下不动产坐落于新北市新庄区土地及建物各1笔；郑进贵名下不动产坐落于台南市南区土地及建物各1笔。</p>
-<p>
-中央社的消息还称，台南地检署周五提讯在押的维冠建商林明辉，并由检察事务官带同林明辉到位于永大五路的住处搜索，同时传唤相关证人到庭厘清案情。南检也派人到灾区钻探采样，并委托台南土木技师公会鉴定大楼倒塌原因。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 
 </p>
 <p>
