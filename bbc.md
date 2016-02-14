@@ -21,7 +21,7 @@
 </h2>
 <p>奥巴马敦促普京停止空袭叙利亚反对力量，普京强调建立打击恐怖主义共同阵线、俄美国防部建立工作关系的重要性。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_world_afghan_civilian_casualties" target="bbc-mirror">阿富汗平民死伤数量去年“创史上最高”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>近年来，情人节在巴基斯坦的很多城市都很盛行，如今巴基斯坦总统侯赛因提出了劝诫，表示情人节与该国的文化没有关联，不应庆祝。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_new_zealand_quake" target="bbc-mirror">新西兰基督城发生地震造成海岸山崖坍塌</a>
 </h2>
