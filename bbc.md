@@ -21,7 +21,7 @@
 </h2>
 <p>现任美国总统奥巴马是否应该任命继任者？民主党人士表达了望能及早任命继任者的意愿。然而共和党的总统候选人呼吁大选后再提名继任者。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_pakistan_valentinesday" target="bbc-mirror">巴基斯坦总统称情人节与传统文化不符</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>土耳其总理警告称，如果YPG不从位于土耳其边境附近的空军基地撤出，土耳其将会实施报复。土耳其外长表示，正在研究和沙特一道派出地面部队的事宜。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_cuba_return_us_missile" target="bbc-mirror">古巴归还美国地狱火导弹 曾被法航运至哈瓦那</a>
 </h2>
