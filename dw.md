@@ -17,6 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HvFM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">去年阿富汗伤亡平民人数达到历史最高</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在阿富汗，去年一年一共有11002名平民成为暴力战乱的牺牲者。这是联合国在喀布尔发布的一份有关平民伤亡情况的报告提供的数据。这些人当中，有3545人死亡，7457人受伤--比2014年的伤亡人数又增加了4%。联合国认为，塔利班和其它极端组织至少要为6858人的伤亡负责--占上述总人数的62%。而阿富汗部队也要为14%的伤亡负责，另有2%的伤亡是由国际部队造成的。余下的伤亡者大多数无法明确责任方。从2009年开始统计工作以来，联合国登记在案的阿富汗平民伤亡总人数已经达到58736人。</p>
+<p>
+"这种无端加诸在平民身上的痛苦，是绝对不能接受的"，联合国阿富汗问题特使海索姆（Nicholas Haysom）表示。他呼吁相关责任方，加强对平民的保护，停止针对平民的袭击。</p>
+<p>
+联合国的报告指出，由于政府军和反叛武装之间的战斗越来越陷入僵局，平息战乱的希望越来越渺茫，因此也有越来越多的无辜平民陷入交战双方的前沿阵地之中。交战方之间的交火直接造成的平民伤亡占总人数的37%，是无辜民众成为暴力牺牲品的最主要原因。此外，街头炸弹爆炸所占比例为21%，自杀式袭击所占比例为17%。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19047972/18668091" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18668091_404,00.jpg" alt="Afghanistan Mrasta Stiftung verteilt Hilfsgüter" title="在阿富汗坎大哈省等待救济食物的女童"></a>
+<p>在阿富汗坎大哈省等待救济食物的女童</p>
+</div>
+<p>这些受伤或死亡的平民当中大多数是成年男性，但是越来越多的妇女和儿童成为暴力的牺牲者：2015年，每四个伤亡平民中，就有一个是儿童，而妇女也在伤亡人数中占到了十分之一。这两个比例都比2014年分别上升了14%和37%。</p>
+<p>
+在国际驻阿富汗战斗部队撤出之后，塔利班日益猖獗，不断地进攻较大城市。去年9月，塔利班武装曾经短暂占领了东北部的昆都士。2014年底，国际驻阿部队结束了长达13年的阿富汗战斗使命，将该国安全责任移交给阿富汗政府。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HvDV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京将旺角骚乱归咎于“激进分离分子”</a>
 </h2>
 <p>
@@ -62,7 +89,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HsoM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访："朝鲜的挑衅并非对准中国"</a>
 </h2>
@@ -153,7 +180,7 @@ rechts
 <i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HsU4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国电动单车欲登陆古巴</a>
 </h2>
@@ -993,35 +1020,6 @@ rechts
 北京当然不想在自家门后看到军备竞赛。从中国政府的角度不难看出：平壤完全放弃核武器的可能性很小--即使面临经济压力。而且，朝鲜加强军备并不是针对中国，而是针对美国、韩国和日本，因此应该会令华盛顿、首尔和东京的政治家寝食难安。但面对朝鲜半岛统一、百万难民涌入带来的中国眼中的地缘噩梦，中国则必须要孤身应对。只要这一后果对北京而言更具灾难性，中国对平壤的态度应该也不会发生什么变化。</p>
 <p>
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HuJ0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴伐利亚相撞火车第三个"黑匣子"已找到</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）本周二，德国巴伐利亚南部靠近奥地利边境的埃贝林（Bad Aibling）地区发生严重的火车相撞事故,造成11人死亡。三天后，第三个"黑匣子"在列车事故现场被找到。</p>
-<p>
-周五（2月12日），警方一名发言人表示，黑匣子将被送往相关部门接受专家的评估。包括此前已经找到的两个黑匣子将有助于调查人员查明事故真相。</p>
-<p>
-当天，救援人员仍在事故现场继续搜寻工作。是否所有的搜寻工作将在周五晚间前结束，目前还尚不清楚。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19044354/19034817" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19034817_401,00.png" alt="Karte Bad Aibling Deutsch" title="地图：事故发生地埃贝林（Bad Aibling）"></a>
-<p>地图：事故发生地埃贝林（Bad Aibling）</p>
-</div> 
-<p>
-事故发生在当时时间周二清晨6点48分，地点离巴伐利亚州首府慕尼黑大约60公里。两列客车迎面相撞后，其中的一列被撞出轨道，多个车厢翻车。两列事故火车均属于"美丽地安"公司，由上巴伐利亚铁路公司经营。</p>
-<p>
-此前，据30多家德国日报组成"德国编辑部网络"报道，巴伐利亚火车严重的对撞事故估计是因一名铁路工作人员的"错误决定"造成的。但是警方则称，调度员暂无重大嫌疑。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>

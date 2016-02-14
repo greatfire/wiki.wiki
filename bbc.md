@@ -21,7 +21,7 @@
 </h2>
 <p>新西兰地震监测部门报告说，星期日（2月14日）地震的震中在基督城以东大约15公里的地方，震源深度15公里。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160214_feature_deaths_in_taiwan_earthquake" target="bbc-mirror">特写：台南地震维冠大厦中的逝者</a>
 </h2>
