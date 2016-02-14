@@ -27,7 +27,7 @@
 </h2>
 <p>联合国派驻阿富汗的小组称，2015年在阿富汗冲突中死伤的平民数量激增，并创下历史最高纪录。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_korea_kaesong_nuclear" target="bbc-mirror">韩国：朝鲜将开城收入七成用发展核武</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>事故发生在瑞典首都斯德哥尔摩附近一条公路的一座桥梁上，当时桥面张开，以便让桥下运河中的船只通过，遇难者乘坐的汽车坠入了这个张开的缝隙。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_us_supreme_court" target="bbc-mirror">美最高法院大法官去世 谁继任引发争议</a>
 </h2>
