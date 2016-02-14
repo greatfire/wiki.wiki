@@ -39,7 +39,7 @@
 </h2>
 <p>印度总理莫迪错信推特，好心向阿富汗总统祝寿反而导致“国际笑谈”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160213_us_uk_eu_kerry" target="bbc-mirror">美国：希望英国留在强大的欧盟内部</a>
 </h2>
