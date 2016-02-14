@@ -128,7 +128,7 @@
 </h2>
 <p>春晚已经成为中国的一项文化传统，而今年春晚浓重的意识形态信息、对军队的公开赞颂、主旋律政治宣传，引发巨大争议。网友讽刺地发问，“这是春晚还是新闻联播啊？”                                《将军与士兵》节目的视频截图。这是春晚中具有政治色彩的节目之一。春晚时长超过4个小时，世界各地有10亿观众观看了节目。                                    Timothy Grose/Twitter                    Twitter网友Timothy Grose认为，每年春晚都少不了大量民族团结的内容。            ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160212/tc12gravity/" target="nyt-mirror">视频：人类听到引力波的回响</a>
 </h2>
