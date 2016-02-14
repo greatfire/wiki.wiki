@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_syria_us_russia" target="bbc-mirror">奥巴马与普京电话商讨叙利亚危机</a>
+</h2>
+<p>奥巴马敦促普京停止空袭叙利亚反对力量，普京强调建立打击恐怖主义共同阵线、俄美国防部建立工作关系的重要性。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_world_afghan_civilian_casualties" target="bbc-mirror">阿富汗平民死伤数量去年“创史上最高”</a>
 </h2>
 <p>联合国派驻阿富汗的小组称，2015年在阿富汗冲突中死伤的平民数量激增，并创下历史最高纪录。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>新西兰地震监测部门报告说，星期日（2月14日）地震的震中在基督城以东大约15公里的地方，震源深度15公里。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160214_feature_deaths_in_taiwan_earthquake" target="bbc-mirror">特写：台南地震维冠大厦中的逝者</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_syria_france_russia_bombing" target="bbc-mirror">法国要求俄国在叙停止“轰炸平民”</a>
 </h2>
 <p>法国总理罕见指责俄国停止轰炸叙利亚“平民”和平关键；俄国总理则不以为然。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160213_world_pollution_death_china" target="bbc-mirror">中国每年空气污染死亡人数世界第一</a>
-</h2>
-<p>最新研究显示，全球每年550万人死于空气污染导致的疾病；中国数字160万排第一。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
