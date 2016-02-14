@@ -65,7 +65,7 @@
 
 </p>
 <p>
-	<small> ============== 7分钟前</small>
+	<small> ============== 12分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hrdh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国高速：愈塞愈长的2015</a>
 </h2>
@@ -80,7 +80,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hv5D?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国对默克尔的难民政策说“不”</a>
 </h2>
