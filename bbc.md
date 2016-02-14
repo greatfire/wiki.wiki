@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_new_zealand_quake" target="bbc-mirror">新西兰基督城发生地震造成海岸山崖坍塌</a>
+</h2>
+<p>新西兰地震监测部门报告说，星期日（2月14日）地震的震中在基督城以东大约15公里的地方，震源深度15公里。</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160214_feature_deaths_in_taiwan_earthquake" target="bbc-mirror">特写：台南地震维冠大厦中的逝者</a>
 </h2>
 <p>灾难之后，一副副悲怆的画面被逐渐还原。年轻人成为死亡人数最多的群体——三分之一的遇难者年龄低于25岁。一对大学学生的遗体被发现时，他们在废墟中紧紧相拥。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_us_congress_nk_sanctions" target="bbc-mirror">美国众议院通过议案更严厉制裁朝鲜</a>
 </h2>
 <p>美国众议院几乎一致通过议案，就朝鲜的核计划、人权纪录等加强制裁该国，预料奥巴马将签署议案为法令。</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_child_abusers_use_fb" target="bbc-mirror">BBC调查：娈童癖团伙用脸书秘密活动</a>
-</h2>
-<p>BBC记者的调查发现，娈童者用脸书小组专页可以设定为秘密的方法，互相联系和交换猥亵信息。</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
