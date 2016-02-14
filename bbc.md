@@ -45,7 +45,7 @@
 </h2>
 <p>台湾台南市长赖清德周六（2月13日）表示，倒塌的维冠金龙大楼找到了最后一名罹难者的遗体，搜救任务告一段落。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_brazil_zika_virus" target="bbc-mirror">兹卡病毒：巴西出动军队投入防疫</a>
 </h2>
