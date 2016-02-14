@@ -45,7 +45,7 @@
 </h2>
 <p>美国最高法院在职期间最长的大法官斯卡利亚在得克萨斯州西部一处度假牧场逝世，享寿79岁。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_mexico_pope_visit" target="bbc-mirror">教皇方济各访问墨西哥呼吁打击毒品</a>
 </h2>
