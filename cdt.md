@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1zg4pcthrwbwl.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://dgyqr055mfays.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,9 +21,146 @@
                 <td></td>
                 
         
-        <td><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d2tnzki5qovk8o.cloudfront.net">https://d2tnzki5qovk8o.cloudfront.net</a><br/><a href="https://d1rajlu05raxl4.cloudfront.net">https://d1rajlu05raxl4.cloudfront.net</a><br/><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://dgyqr055mfays.cloudfront.net">https://dgyqr055mfays.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d1rajlu05raxl4.cloudfront.net">https://d1rajlu05raxl4.cloudfront.net</a><br/><a href="https://d2tnzki5qovk8o.cloudfront.net">https://d2tnzki5qovk8o.cloudfront.net</a><br/><a href="https://d3l3lkinz3f56t.cloudfront.net">https://d3l3lkinz3f56t.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/02/%E8%98%8B%E6%9E%9C%E6%97%A5%E5%A0%B1%EF%BD%9C%E6%A2%81%E6%96%87%E9%81%93%EF%BC%9A%E4%BB%80%E9%BA%BC%E6%9B%B8%E5%8F%AB%E5%81%9A%E7%A6%81%E6%9B%B8%EF%BC%9F%EF%BC%88%E4%B8%AD%E5%9C%8B%E6%B2%92%E6%9C%89/" target="cdt-mirror">蘋果日報｜梁文道：什麼書叫做禁書？</a>
+</h2>
+<p><p>在種種關於「銅鑼灣書店」的推理小說式的，奇幻超常的言論當中，只有一種稍為顯得正大坦白，那就是乾脆承認問題的癥結在於禁書。例如「監警會」新任成員錢志庸律師，根據《中國刑法》，他首先說明：「犯罪的行為或者結果有一項發生在中華人民共和國境領域內的，就認為是中華人民共和國領域內犯罪」，然後他又推論，現時人在內地的李波只要是在大陸籌劃出版禁書，就算那些書是在香港印刷售賣，他也還是觸犯了中國法律。所以，只要他一踏足內地，當局就有拘捕他的權利云云。</p>
+<p>發表過類似看法的，還不只錢先生一人，他們都不願意糾纏李波先生究竟是用什麼辦法「踏足」內地這一點，反而強調出版禁書便是違反中國法律。有意思的是，即便反對這類言論的論者，再三聲明李先生在港消失的方式才是要害，又或者乾脆用盡粗言穢語去羞辱錢先生等人，好像也都默認「禁書犯法」的論點，覺得大陸當有一套規管禁書的法條。然而，出版和販賣禁書就真的觸犯了中國法律嗎？如果真的要用法律手段去對付所謂專出禁書的出版商，那麼我們必須首先確定到底什麼樣的書才算是禁書，而且還要在法條上為禁書劃出一個明晰的範圍。問題是中國有這樣的法律嗎？當局備有專門打擊禁書的法律？設定了一套可以操作的禁書定義嗎？</p>
+<p>答案是沒有。</p>
+<p>我們都曉得，攜帶禁書過境，若是被邊檢人員查到的話，可是要沒收的。但他們真有這麼做的合法權力嗎？過去十年以來，挑戰這種做法的人在所多有，有的是學者，有的是媒體人，他們試過把邊檢人員告上內地法庭，控訴他們侵吞私人財物，又或者逼迫他們交出禁書名單，甚至還有過勝訴的罕例。最近的案件發生在去年四月，這一回，狀告海關的起訴人是毛澤東前秘書李銳先生的女兒李南央，她兩年前從香港飛到北京的時候帶了幾十本她父親撰著的《李銳口述往事》，結果被海關查出沒收。她的提訴，法院受理了，只是一拖再拖，至今沒有下文，就和大部份同類案件一樣，石沉大海。</p>
+<p>為什麼？為什麼每回海關查到禁書都只是沒收，頂多禁告兩句，從不罰款，更不用說拘押帶書的旅客？那是因為他們沒有這麼幹的法律依據，可能也沒有一張完備的禁書名錄。他們查什麼收什麼，有時候靠的是上頭特別提點，說最近某本書很有問題又很受歡迎（例如從前的《吳法憲回憶錄》），必須「嚴防死守」；更多時候卻是靠他們個人的敏感程度。誇張起來，一本書的名字上頭只要是出現了「民主」二字都可能會變成需要截下的禁書，哪怕那是本非常專業的學術書籍。</p>
+<p>為什麼以出版物管制嚴格著稱的中國，會這麼掉以輕心，不為「禁書」立法？原因之一恰恰是因為它的管制體系太過完善，所有書籍刊物必須領號才能出版，而在出版之前又有一套審查流程，於是一切市面上可以流通的出版品都能保證不出問題，而在這套體系之外的自然就是非法出版了。至於那些不在大陸出版的書刊，若要進口，也得通過相關部門審批。故此未經進口審批，私下流進內地市場的書刊，也都不算合法出版品。換句話說，當局根本用不着為禁書專門立法，因為它已經界定了合法出版品的範疇。</p>
+<p>除此之外，不為禁書立下清晰定義和清單的更重要原因，是禁書根本無法圈定。同樣的一本書，可能幾年前不算禁書，幾年之後又會忽然出了問題；同樣的一個題材或者一種主張，這陣子沒有問題，隔一陣子又不知怎的變成了頭號敏感課題。所謂「問題」，所謂「敏感」，全憑時勢而定。這「時勢」，可以是政治形勢的變化，比如說一些涉及藏傳佛教、伊斯蘭教和基督信仰的書籍，在宗教與少數民族議題不緊張的時候還可以寬鬆處理，但是在矛盾比較尖銳的今天，就要一本一本地嚴格管控了。「時勢」還是一個人的運勢問題，比方余杰，十年前他在大陸有數本暢銷書，在校園間大行其道；可今天的他是個著名海外流亡異見份子，於是他當年的合法出版物便自動成了禁書，不得再版再印。又比方薄熙來的夫人谷開來，她的《勝訴在美國》，名動一時，現在自也不逃禁印命運。</p>
+<p>時勢變幻莫測，禁書的定義和範圍也就不可能不跟着演變。為它專門立法，遂有永遠跟不上時勢之弊。你今天要是立了法，頒佈了一份禁書名錄和敏感課題範圍，萬一明天領導發現又有嶄新的敏感源，而它偏偏還不在原有定義範圍之內，那該怎麼辦呢？所以不為禁書特地立法是有道理的，因為立了法之後，無異於自縛手腳，施展不開權力，於當局有害無利。還不如針對「國家安全」訂立一套最寬泛最能自由解釋的法規，在有需要的時候把《中南海台前幕後》和《後宮佳麗薄情人》之類的書納進國安範圍打擊。</p>
+<p>權力的運作隨意，所以禁書是個很含混的概念，它絕不只是一般港人心目當中那些在「銅鑼灣書店」發售的政治八卦和小道消息那麼簡單。有些書就像前面所說的，明明經過內地部門審批，明明領到了書號，甚至明明進了官方發行體系，可以在大陸各大小書店買到，但一轉眼卻被要求下架，自此消失。這些「被下架」的書籍又算不算是禁書呢？就算缺乏明晰定義，我們一般人也還是會用「被禁」這樣的字眼來形容此類書籍。於是這些幾天之前還堂而皇之地擺在新華書店架上的「合法出版物」，也就自動被歸進禁書的世界了。它們為什麼被禁？通常沒人解釋；有關部門又依據什麼法規去要求它們下架？通常也沒人深究，反正「禁了」就是禁了。中國沒有「禁書」，所以什麼書都有可能是禁書。</p>
+<p><small>本文由自动聚合程序取自网络，内容和观点不代表数字时代立场</small></p>
+<p>请在<a href="https://getlantern.org/">这里</a>下载最新版Lantern 2.0，翻墙快速易用小巧安全。</p>
+<hr><p><small>© 敏感瓷 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2016. |
+<a href="https://chinadigitaltimes.net/chinese/2016/02/%E8%98%8B%E6%9E%9C%E6%97%A5%E5%A0%B1%EF%BD%9C%E6%A2%81%E6%96%87%E9%81%93%EF%BC%9A%E4%BB%80%E9%BA%BC%E6%9B%B8%E5%8F%AB%E5%81%9A%E7%A6%81%E6%9B%B8%EF%BC%9F%EF%BC%88%E4%B8%AD%E5%9C%8B%E6%B2%92%E6%9C%89/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E6%94%BF%E6%B2%BB%E7%A6%81%E4%B9%A6/?category=18271" rel="tag">政治禁书</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%A2%81%E6%96%87%E9%81%93/?category=18271" rel="tag">梁文道</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%A6%81%E4%B9%A6/?category=18271" rel="tag">禁书</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%A6%99%E6%B8%AF%E7%A6%81%E4%B9%A6/?category=18271" rel="tag">香港禁书</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/02/%E4%B8%9C%E6%96%B9%E6%97%A5%E6%8A%A5%EF%BC%9A%E5%8F%B8%E4%BB%A4%E5%B8%B8%E6%9D%A5%E5%8F%88%E5%B8%B8%E5%BE%80%EF%BC%8C%E6%94%BF%E5%A7%94%E5%BE%85%E5%9C%A8%E8%80%81%E5%9C%B0%E6%96%B9-2/" target="cdt-mirror">东方日报：司令常来又常往，政委待在老地方</a>
+</h2>
+<p><p><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2015/09/CN8xQ69UYAAzPpE.jpg?resize=549%2C366" alt="解放军" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2015/09/CN8xQ69UYAAzPpE.jpg?resize=300%2C200 300w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2015/09/CN8xQ69UYAAzPpE.jpg?w=599 599w" sizes="(max-width: 549px) 100vw, 549px" data-recalc-dims="1"></p>
+<p>中国军改在高层层面落定。七大军区一并作古，五大战区业已开张。在关键的战区军事、政治主官选配中，思路十分清晰。五位战区司令，四位由原来的其他大军区司令异地调任，而这四大战区政委则是本地原有大军区政委就地转岗。唯有中部战区司令、政委，一为本地擢迁，一为军委空降。换言之，五大战区司令无一是本地留任。</p>
+<p>具体来看，原兰州军区司令刘粤军东调南京，担任东部战区司令。沈阳军区司令王教成南下广州，担任南部战区司令。济南军区司令赵宗岐西进成都，担任西部战区司令。北京军区司令宋普选北上沈阳，担任北部战区司令。而原南京军区政委郑卫平、广州军区政委魏亮、成都军区政委朱福熙、沈阳军区政委褚益民都原地不动，转任东、南、西、北四大战区政委。中部战区方面，原北京军区副司令韩卫国出任战区司令，原总政治部副主任殷方龙空降政委。</p>
+<p>这种大规模的调动洗牌，不禁让人联想其文革期间的八大军区司令对调。一九七三年底，毛泽东一声令下，全国十一个大军区中，除了履新时间不长的三个大军区之外，其馀八大军区司令对调。而当时的方法也很清楚，即“军区司令员互相调动，政治委员不走”。毛泽东还引用了当时流行的文革样板戏《沙家浜》里的唱段说，“就像阿庆嫂唱的‘司令常来又常往’嘛。”</p>
+<p>毛泽东谈及司令对调问题时明确说：“一切行动听指挥。调动一下有好处，也是加强集体领导，反对山头主义，保证党的绝对领导的重要一环。军队要统一，要整顿，要加强。”后来，邓小平在谈起此事的必要性时也认为指出：“这是因为毛主席很懂得领导军队的艺术，就是不允许任何军队领导干部有个团团，有个势力范围。一个领导在一个地方工作久了，容易形成各种盘根错节的关系，容易形成团团伙伙，特别是掌握一个大战略方向的党政大权的高级领导干部，更应避免这种情况出现。虽然共产党的干部不至于产生像中国历史上藩镇割据、地方大员拥兵自重的情况，但是也应防止类似情况出现。”</p>
+<p>无论是就涉及范围还是人事调动方式而言，本次五大战区司令调整，都堪称八大军区司令的升级加强版。以古鉴今，无复赘言。其目的都是保障对军队的绝对领导和集中统一，打破固有的利益体系和人事格局。十八大以来，在抓捕郭伯雄、徐才厚等军老虎的同时，军队人事已经进行了相当的调整。而此次军改，随着军委部门重组、新军种组建、战区司令对调，人事进行了翻天覆地洗牌。其“威力”已经远远超过了八大军区司令对调。</p>
+<p>当然，人事调整往往伴随着权力重构。昔日八大军区司令对调时，就趁机“杯酒释政权”，各大军区司令履新后，不再兼省委书记，改变了文革以来形成的军区司令兼任省委书记、党政军权集于一身的体制，“集中精力搞好军队工作，抓好部队建设，准备打仗”。</p>
+<p>时至今日，固然已经不存在地方上党政军集权的问题，然本次五大战区司令调整，亦参考借鉴了分权策略。原有集军政、军令、军备等于一体的大军区体制被废黜，陆军、海军、空军等军种总部掌军政，战区只掌军令，互为牵制，相互制约，战区司令“专司打仗”，无权负责部队建设管理，解除了“军政权”，与八大军区司令“杯酒释政权”有异曲同工之妙，只不过此处之“政”乃“军政”也。</p>
+<p><small>本文由自动聚合程序取自网络，内容和观点不代表数字时代立场</small></p>
+<p>请点击<a href="https://link.getsync.com/#f=CDTD-ChinaDigitalTimesDaily&sz=64E6&t=2&s=23CO2BME4HIWOMDT6RDKZ3LZZ4WBKS6IAGIQNXW2ICSRK576TILA&i=CPFG6S6GPCWYK6BFRIZISD4M73AXZIVQ4&v=2.0">这里</a>，使用SYNC分享软件穿墙阅读数字时代。</p>
+<hr><p><small>© 敏感瓷 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2016. |
+<a href="https://chinadigitaltimes.net/chinese/2016/02/%E4%B8%9C%E6%96%B9%E6%97%A5%E6%8A%A5%EF%BC%9A%E5%8F%B8%E4%BB%A4%E5%B8%B8%E6%9D%A5%E5%8F%88%E5%B8%B8%E5%BE%80%EF%BC%8C%E6%94%BF%E5%A7%94%E5%BE%85%E5%9C%A8%E8%80%81%E5%9C%B0%E6%96%B9-2/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E8%A7%A3%E6%94%BE%E5%86%9B/?category=18271" rel="tag">解放军</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/02/%E7%BA%BD%E7%BA%A6%E6%97%B6%E6%8A%A5%EF%BD%9C%E4%B8%AD%E5%9B%BD%E7%88%B1%E5%9B%BD%E4%B8%BB%E4%B9%89%E6%95%99%E8%82%B2%E7%9E%84%E5%87%86%E6%B5%B7%E5%A4%96%E7%95%99%E5%AD%A6%E7%94%9F/" target="cdt-mirror">纽约时报｜中国爱国主义教育瞄准海外留学生</a>
+</h2>
+<p><p>北京——在中国学生的课程和教材中，对共产党的民族主义式忠诚已经被作为一种基本价值来宣扬，而现在，从教育官员接到的一项新指示来看，中国学生必须被培养得更加忠党爱国，哪怕他们是在国外大学就读。</p>
+<p>这项指示是由教育部党组发出的，它敦促教育者在教育的每个阶段和方面进行“爱国主义教育”，将其融入到课本、学生评价、博物馆参观和互联网中。互联网是中国很多年轻人的主要信息来源。</p>
+<p>文件中说，“把爱国主义精神有机融入到大中小学德育、语文、历史、地理、体育、艺术等各学科课程”。该文件在今年1月下旬获得了批准，但直到上周二才由官方新闻机构新华社发布。</p>
+<p>该文件要求高等院校更彻底地教导学生“永远跟党走”，“讲清楚否定党史、国史、革命史和改革开放史以及诋毁英雄人物的危害性”。</p>
+<p>中国学校此前已经在教导学生，共产党是中国现代史上唯一的进步力量，结束了丧权辱国的历史，让中国重新在全球舞台上获得了尊重和权力。自从1989年学生领导了占领北京天安门广场的抗议活动之后，防止学生接受自由价值观已经被中共领导人视为当务之急。</p>
+<p>但是这份新文件说明，习近平主席在传扬党的精神方面，甚至比前任们更进了一步，还超出了中国的国界。该指示称，在开展习近平的民族复兴“中国梦”教育时，必须把中国留学生也作为一个重点。</p>
+<p>“聚集广大海外留学人员爱国能量，”该文件说，“构建‘祖国-使领馆-留学团体-广大留学人员’的海内外立体联系网络，使广大留学人员充分感受祖国关爱、主动宣传祖国发展。”</p>
+<p>该指示可能会引发批评者的担忧，他们此前就曾指责中国政府对留学生施加压力。</p>
+<p>据教育部统计，截至2014年底，有近170万中国学生在国外留学，其中很多在澳大利亚、英国、加拿大和美国。根据非营利组织国际教育协会(Institute of International Education)估计，2014-2015学年，在美国留学的中国学生突破了30万，较上年同期增长了近11%。</p>
+<p>习近平强调要恢复对一些古代传统的尊重，这些传统反映了中共的威权主义价值观。教育部的指示还敦促教育者，要加强对经典和美德的学习。</p>
+<p>“引导青少年学生树立和坚持正确的历史观、民族观、国家观、文化观，不断增强中华民族的归属感、认同感、尊严感、荣誉感。”</p>
+<p>储百亮(Chris Buckley)是《纽约时报》驻京记者。</p>
+<p><small>本文由自动聚合程序取自网络，内容和观点不代表数字时代立场</small></p>
+<p>请点击<a href="https://www.evernote.com/pub/cdtchinese/cdt#st=p&n=929d9b6d-42c7-4573-a841-83334e63af45">这里</a>，穿墙阅读数字时代。</p>
+<hr><p><small>© 敏感瓷 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2016. |
+<a href="https://chinadigitaltimes.net/chinese/2016/02/%E7%BA%BD%E7%BA%A6%E6%97%B6%E6%8A%A5%EF%BD%9C%E4%B8%AD%E5%9B%BD%E7%88%B1%E5%9B%BD%E4%B8%BB%E4%B9%89%E6%95%99%E8%82%B2%E7%9E%84%E5%87%86%E6%B5%B7%E5%A4%96%E7%95%99%E5%AD%A6%E7%94%9F/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">爱国主义</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/02/%E4%B8%9C%E6%96%B9%E6%97%A5%E6%8A%A5%EF%BD%9C%E8%80%81%E5%BE%90%EF%BC%9A%E4%B8%AD%E5%9B%BD%E5%9C%A8%E6%9C%9D%E9%B2%9C%E5%8D%8A%E5%B2%9B%E9%97%AE%E9%A2%98%E4%B8%8A%E5%B7%B2%E7%BB%8F%E6%97%A0%E7%89%8C/" target="cdt-mirror">东方日报｜老徐：中国在朝鲜半岛问题上已经无牌可打</a>
+</h2>
+<p><p>中国猴年春节这几天，朝鲜半岛也不消停。先是朝鲜在农历除夕这一天，使用弹道导弹技术发射了一颗卫星。然后朝韩关系紧张，韩国宣布暂时关闭开城工业区。而朝鲜更有绝的，将韩方人员驱逐出境，没收工业区所有资产。美韩宣布在韩国部署「萨德」系统。美国两个核动力航母群正在驶向朝鲜半岛。美国国会高票通过法案，将对朝鲜实施更严厉的制裁。</p>
+<p>中国在朝鲜半岛问题上的立场一直比较尴尬，导致朝鲜、韩国都对中国不满意</p>
+<p>一个不安分的朝鲜，又将半岛局势搞得紧紧张张，火药味十足。不过，不论是朝鲜还是美韩日，骨子里谁也不愿意真的开打，虚张声势而已，本身都没有发动战争的意愿。金正恩这个 80 后，目前主要精力是在全力拼经济，试验氢弹、发射卫星，无非是刷一下存在感，希望美国放松对朝鲜的制裁，以及与朝鲜签订和平协议，好让朝鲜发展经济有宽松的国际环境。尽管他搞的「悬崖战术」显示出年纪尚轻还不够老到，不像他上两辈那样玩得那么刚柔并济恰到好处，但还不至于傻到真想挨揍，毕竟他还是去欧洲喝过洋墨水的。</p>
+<p>中国在朝鲜半岛问题上的立场一直比较尴尬，导致朝鲜、韩国都对中国不满意。近年来中国一直致力于改善发展中韩关系，让朝鲜看了十分不爽。金正恩闹腾，不排除有逼中国选边站队的用意。如果中国继续支持朝鲜，那么以前与韩国在外交和经贸上的努力算是白费了，将会令韩国更加进一步倒向美国。如果中国放弃朝鲜，面子上又实在下不来。中国在同时向朝鲜、韩国两个国家输送大量的经济利益的同时，却换来这两个国家不断地要挟，实在是得不偿失。</p>
+<p>当下美日韩最愿意看到的是，加大对朝鲜的制裁力度，并且一致要求中国首先对朝鲜进行制裁。在这种大背景下，俄罗斯的态度已经发生微妙变化，接受有限制裁朝鲜。这就进一步加大了中国的压力。中国处在一个两难境地，原有的谁也不想得罪的中立立场已经难以为继，在朝鲜半岛问题上已经无牌可打，到了必须要选边站队的时候了。</p>
+<p>中国在朝鲜半岛问题上无牌可打，将会彻底失去对朝鲜半岛局势的主导权和话语权。因此，中国对朝政策到了必须要调整的关键时刻了，否则更有杀伤力的武器，将会源源不断进入朝鲜半岛，直接威胁中国的国家利益。</p>
+<p>不过，从中国外长王毅与美国国务卿克里的一段最新谈话看，对朝的基本态度还是老一套。他说中美双方都同意加快在安理会的磋商进程，尽快达成一份新的决议，采取有力和有效措施阻遏朝鲜进一步发展核、导计划。同时，中方重申制裁不是目的，我们的共同目标还是要一起想办法把半岛核问题重新拉回对话谈判的正确轨道，这完全符合包括中美在内各方的利益。</p>
+<p>显然，中国模棱两可的态度与美日韩的差距很大，不排除以后在联合国相关表决时，继续出现我们当「孤家寡人」的尴尬局面。</p>
+<p>世界上的大国里，很少有像中国这样与众多邻国关系如此紧张。这恐怕应该促使人们深刻反思我们的相关对外政策。与朝鲜的关系就是前车之鉴。几十年了，喂大了一个「白眼狼」，其中的经验教训，确实值得好好总结。</p>
+<p><small>本文由自动聚合程序取自网络，内容和观点不代表数字时代立场</small></p>
+<p>请点击<a href="https://github.com/cdtmirrors/m/">这里</a>，穿墙阅读数字时代。</p>
+<hr><p><small>© 敏感瓷 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2016. |
+<a href="https://chinadigitaltimes.net/chinese/2016/02/%E4%B8%9C%E6%96%B9%E6%97%A5%E6%8A%A5%EF%BD%9C%E8%80%81%E5%BE%90%EF%BC%9A%E4%B8%AD%E5%9B%BD%E5%9C%A8%E6%9C%9D%E9%B2%9C%E5%8D%8A%E5%B2%9B%E9%97%AE%E9%A2%98%E4%B8%8A%E5%B7%B2%E7%BB%8F%E6%97%A0%E7%89%8C/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9C%9D%E9%B2%9C/?category=18271" rel="tag">朝鲜</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%8E%8B%E6%AF%85/?category=18271" rel="tag">王毅</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/02/%E8%8E%AB%E4%B9%8B%E8%AE%B8%EF%BC%9A%E6%8B%99%E5%8A%A3%E7%9A%84%E6%96%B0%E6%9E%81%E6%9D%83%E6%96%87%E8%89%BA%E8%B7%AF%E7%BA%BF/" target="cdt-mirror">莫之许：拙劣的新极权文艺路线</a>
+</h2>
+<p><p>1986年，我从偏远的西南内陆，来到了台湾海峡的西岸，那时候，收音机是主要的娱乐工具，台湾的流行音乐吸引着正当青春的大学生。地利之便，校园里也能收听到台湾本地的中波电台，很快，我就发现，大陆一样，每天早上七点，台湾也有各地电台的新闻类节目联播，不过，随着台湾解除戒严，走向民主，这一现像在我还在就读期间，就迅速消失了。那时的我还不懂什么是极权主义宣传，但也朦胧地感觉到，联播之类，应该是不民主的一个表象，包括大陆这边每天广播早上6时30分联播的《新闻和报纸摘要》，以及更为着名的央视《新闻联播》。</p>
+<p>有此想法，很容易就会想到，难道春节联欢晚会不也一样吗？从一开始，央视春晚就是独此一家，别无分店，在绝大多数年份，不仅各地方台必须转播央视春晚，在同一时间段也不许播出自己制作的春节联欢晚会。春晚的独家，只有满足几个条件才能做到：国家对所有媒体的垄断；所有媒体听命于一个机关的指令；以及，对试图违背垄断的行为的排除和压制，这些条件，大多只在极权主义国家才能具备（台湾作为一个例外，是通过所谓戒严体制实现的），春晚从其诞生那一天起，就和《新闻联播》一样，属于极权宣传体制的一部分。</p>
+<p>春晚确实曾经深入人心，首次真正意义上的中央电视台春节联欢晚会，始于1983年除夕，时在中共12大刚刚召开之后，经济改革的基本路线得到了确立，联产承包责任制等改革措施全面推开，整个社会洋溢着一种解脱束缚，走向新时代的氛围，首次采用现场直播形式的春节联欢晚会，和当时正迅速普及的电视机相结合，获得了巨大的反响，尽管其诞生于极权宣传体制，但人们从中感受更多的，是各种新颖的节目形式，代表着从此前压抑时代的解放，而现场直播和全国范围内的同步观看，则又蕴含着某种指向未来的现代化图景，在那个时代，央视春晚被人看成是正面的东西，离不开特定的时代背景。</p>
+<p><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/460-1.jpg?resize=286%2C1600" alt="460 (1)" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/460-1.jpg?resize=183%2C1024 183w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/460-1.jpg?w=286 286w" sizes="(max-width: 286px) 100vw, 286px" data-recalc-dims="1"></p>
+<p>不过，并不能过高评价1980年代的自由和开放，就在央视春晚首次举办不久，1983年7月，即展开了严打，也就是“依法严厉打击刑事犯罪分子活动”，1983年10月，针对文艺和思想领域，也出现过一次短暂的“清除精神污染”运动。在整个1980年代，推行的时邓小平的两个基本点路线，既包含了在经济等领域的放松和探索，也包含了在思想和政治领域的严防死守。如今，人们更多地回忆到马季的宇宙牌香烟、姜昆的各种讽刺相声，陈佩斯朱时茂的小品，以及刘晓庆的轻松主持风格等等，但这其实只是选择性回忆的结果，央视春晚固然反映了特定的时代特色，但那只是体制在寻路时代时对差异化的一定容忍，且严格限制在特定领域和特定范围之内，春晚作为极权宣传体制的一部分，也始终担负着体制的相关任务：对越作战、计划生育、严打……这些当年的重大政治举措，也都编织进了当年的春晚节目，传播进了千家万户，即使是马季、姜昆、陈佩斯们的作品，其实也是为当局正在推行的改革路线服务的。</p>
+<p>1989之后，尤其是1992年邓小平南巡之后，市场化全面推进，与之相伴随的，则是消费主义的兴起，央视春晚一度更主动地迎合消费主义的浪潮，也给央视带来了天价的广告收入，不过，正如许多人所观察到的那样，随着时间的推移，央视春晚越来越变得形式主义，追求的是一种“唯漂亮主义”的形式，营造的是普通同庆的盛世景象，换言之，央视春晚承担了更多的体制文宣要求，而压缩了主动迎合消费主义的内容，这种变化，使得央视春晚越来越脱离年轻人的审美，也使其在网络民意中，越来越成为段子手们吐槽的对象。</p>
+<p>央视春晚的这种变化并不难解释，其根本源头依旧是邓小平的两个基本点路线。大陆的市场化后果之一，即是形成了以体制为边界的二元社会，一边是市场化产生的庞大新兴社会阶层，以消费主义为基本追求，但也开始萌生越来越强的权利意识；一边是原有的体制部分，包括党政军、教科文卫事业单位、垄断国企、基层组织等等，尽管也有所变形，依旧保持着极权体制的基本形态，并维持着对社会的整体控制。在这种二元格局之下，总是会呈现某种先放后收的过程，当推进市场化的时候，容许差异化，鼓励消费主义，似乎市场一元开始崛起，而随着体制目标的达成，体制一元则卷土重来，重建对新兴市场一元部分的控制，央视春晚从一度的相对丰富多彩，变成越来越刻板文宣，符合这一基本逻辑。</p>
+<p>不过，既然已经形成了二元社会，很难有人会设想，当局会再度将二元社会改造为一元，回归到市场化之前的状态，但是，这种相对乐观的想法，被2016年央视春晚呈现的面貌给打破了，如前所说，在此前多年，央视春晚已经表现出了体制试图重新控制社会的倾向，但无论如何，总能看到市场化和消费主义在的存在，哪怕是以广告为目的，也能看到体制与市场的共存。而在许多人看来，2016年春晚所体现的，已不仅是掌握强制权力的体制一元的卷土重来，而是体现出了一种一元化的倾向，对2016年央视的漫天吐槽中，一种全面的忧虑正在蔓延。</p>
+<p>这样的忧虑，在某种意义上是夸张的，当局并不准备摧毁市场化的成果，所以并不会回到传统极权体制，并不会重建公社制和单位制，也不会有所谓的文革重来，但在另一个方面，这样的忧虑又是现实的，当局确实想要从精神上到人身上，都重新建立起体制对个体的直接控制，如果说网格化维稳和即将推出的统一社会信用代码制度是人身控制的话，文艺路线就是精神上重建控制的一部分，近年来，这种趋势已经很明显，一方面，体制试图通过“七不讲”和清网行动等举措，将普世价值等异己内容从公共视野中加以彻底排除，一方面，在思想、教育、文艺等领域，体制则通过强制推行、灌输、占领的方式，将意识形态内容强行入脑入心，这包括社会主义核心价值，也包括爱国主义教育，当然也包括文艺路线，此次央视春晚，正是新极权文艺路线的一次公开亮相，是与此前习近平文艺座谈会讲话对位配合的具体实践，而不用怀疑，这也将会是以后的新常态。</p>
+<p>这一套以社会主义核心价值观、爱国主义教育，新文艺路线为内容的精神控制体系，其实已经公开推行有年，2016年春节联欢晚会，可以看成是新极权文艺路线的公开亮相和全面登场，没有人会怀疑，在形式上和表面上，体制有能力将异己内容加以清除，并填上自己满意的内容，但是，从漫天的吐槽也可以看出，实际效果却不会如体制所愿，在某种程度上，重建体制从精神到人身的全面控制，乃是对几十年前建政初期实践的模仿，但是，这种新极权构想缺乏供人信从的意识形态、与建政初期相比，官僚体制更是充满惰性，这决定了体制的作为更多地是形式化的，缺乏实际效果，而在另一方面，新兴社会阶层尽管缺乏组织资源，但却具有相当的人身和经济自由度，同时也更有创造力和文化符号能力，在价值理念上也更自信和主动——想想那些吐槽的段子和文章吧，而所有这一切，其实已经预示，尽管来势汹汹，包括新极权文艺路线在内的各种尝试，注定只是一次拙劣而又失败的模仿，像历史上许多人事那样，第一次是悲剧，第二次却沦为闹剧。</p>
+<p><small>本文由自动聚合程序取自网络，内容和观点不代表数字时代立场</small></p>
+<p>请在<a href="https://github.com/yinghuocho/download/blob/master/firefly-proxy-win-latest.zip?raw=true">这里</a>下载最新翻墙利器萤火虫代理。</p>
+<hr><p><small>© 敏感瓷 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2016. |
+<a href="https://chinadigitaltimes.net/chinese/2016/02/%E8%8E%AB%E4%B9%8B%E8%AE%B8%EF%BC%9A%E6%8B%99%E5%8A%A3%E7%9A%84%E6%96%B0%E6%9E%81%E6%9D%83%E6%96%87%E8%89%BA%E8%B7%AF%E7%BA%BF/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/2016%E6%98%A5%E6%99%9A/?category=18271" rel="tag">2016春晚</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/02/%E6%98%8E%E9%95%9C%EF%BD%9C%E7%99%BD%E4%B8%81%EF%BC%9A%E5%A4%AE%E8%A7%86%E6%98%A5%E6%99%9A%E4%B8%BA%E4%BD%95%E6%8A%8A%E4%B9%A0%E6%80%BB%E5%8F%88%E6%89%93%E5%9B%9E%E5%8E%9F%E5%BD%A2/" target="cdt-mirror">明镜｜白丁：央视春晚为何把习总又打回原形</a>
+</h2>
+<p><p>在大部分省市领导都表态支持“以习近平同志为核心的党中央”后，央视春晚忽然又改回到“以习近平同志为总书记的党中央”，与胡锦涛同等待遇，这让白丁产生了好奇：到底权力大还是民心大？</p>
+<p><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/Ca3ZIIHUEAApHn5.jpg?resize=550%2C320" alt="Ca3ZIIHUEAApHn5" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/Ca3ZIIHUEAApHn5.jpg?resize=300%2C175 300w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/Ca3ZIIHUEAApHn5.jpg?w=600 600w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"></p>
+<p>央视春晚透露出若干政治信号。</p>
+<p>按理说，小习的权力比老胡可是大得太多了，要当个“核心”怎么还阻力重重？官方或半官方喉舌会说要等到今年的五中全会，或是明年的十九大？这事当然宜早不宜迟，权力斗争暗流涌动，波诡云谲，当然是当了核心才更能保证两次会议开成“团结的大会，胜利的大会”。再说，那么多封疆大吏表态，正是气可鼓不可泄的要紧关头，怎么能在央视春晚这个亿万收视率的大平台上，被拨乱反正，被打回原形呢？</p>
+<p>白丁并没有什么内部权斗的爆料，只是纳闷儿，习组长忙活了三年多，大权小权都集到手了，还是这副指挥不动，流于表面，消极懈怠，甚至事与愿违的局面，为什么？只有一个解释，那就是给他办事的官僚机构在和他作对，在黑他。<br>
+你看，为了一本八卦的《习近平和他的女人们》到香港－泰国去抓人，是维护习大大，还是故意把事情搞大，散布他的绯闻，挑拨习大大－彭麻麻的关系，给他添堵？我们都经历过那个从禁欲主义到思想解放的年代，有什么事能经得起深究？何必此地无银三百两？你再看，突出主旋律，非得把那些让人嗤之以鼻的政治口号，编到歌舞、小品、相声里，让一台春晚搞得像文革初期的红海洋，大年三十让全国人民“政治学习”？你说老百姓会骂谁？那些黑了习组长的人，意犹未尽，雇佣五毛，一口咬定：这是以习为核心的共产党的央视，不爱看你滚。他们的中国梦就是把中国建成反民主的五毛家园，以后全党全国都要行纳粹礼：哈伊，习特勒！</p>
+<p>说起来，这些事都是按习总的指示办的，但谁给他汇报的情况，谁给他出的主意，交给谁去办，办的人什么心态、怎么控制火候，里面猫腻多了去了。习组长一定朗诵过毛的这段语录：“政策和策略是党的生命，各级领导同志务必充分注意，万万不可粗心大意。”也不知习是狂妄到无视毛的教导，还是领会不了毛的苦心孤诣。其实大家仔细看，习总从政三四十年来，就不是一个办实事的人，大喇化之，表面文章，顶层设计，强势张扬，不讲规矩，不计后果，简单粗暴，不行拉倒。更可惜的是，不会做事还不会用人──用干事的人，现在集了那么多权，只能天网恢恢，任其疏漏了，白生了一副做大官的好模样。</p>
+<p>BBC 做过一个 2016 展望的讨论，英国剑桥的张炜说，江胡时代，最高层和官僚集团之间是有谅解有默契的，你们拥护我的统治，我对你们贪污腐败眼开眼闭（我看不是默契，是共谋，一起化公为私，闷声发大财）。习上来后，出于红二代的权力傲慢和和后来者的革命义愤，妈的，我们的父辈打下的江山，凭什么让你们糟蹋（红二代糟蹋也罢了，老子打仗流过血，自己文革遭过难，这江山本来就是为红二代打的）？江胡纵容你们，我照样收拾你们，弄不好连他们也一起收拾！所以习从一开始就把自己摆在孤家寡人的地位，摆在官僚集团的对立面。要是有人跟他说，让官僚集团“先民主起来”，他准保“啊～～呸”。</p>
+<p>其实，老毛上个世纪文革就干过打倒官僚集团的事，大动干戈。可还是刘周邓的官僚集团因势利导，笑到了最后。老毛当时不怕你们官僚集团懒政怠工，黑我，坏我事情，我先发动群众打倒一切，把你们都送进专案组或干校，谁服软了，三结合，进班子干活，旁边有造反派、军宣队看着。老毛的整个思路就是“王侯将相宁有种乎”，专制制度就要用左激励人们争夺特权，打倒你们老官僚，自会有新的造反派来填补真空。我七八年又来一次，不停地折腾，看你们谁敢变修。这个后浪推前浪，竞争专制特权，只要比左，人人有机会的思路，至今激励着五毛、毛左和文革余孽。只可惜中国再出不了毛泽东。</p>
+<p>小习的红二代思维比老毛狭隘多了，他早就不惦记什么千秋万代了，他要保的那个红色江山事实上已变成了赵家人的“金色江山”。金色江山与红色江山比，权贵资本主义与社会主义比，最大的不同在它是非共享的，是你得我失的零和游戏。所以从一开始，小习就没想让群众参与进来── 遍地贪官都还搞不定呢，在中共最 vulnerable 最没合法性的时候，让老百姓跟着哄，反贪把江山反没了，反成老百姓的了，那就太搞笑了。因此他一上来就借王岐山读《旧制度与大革命》表明态度，坚决不惯老百姓的毛病，最危险的时刻，就是改革调起民众胃口、诱发革命的时刻。那群猪，再多，好好喂料，好好忽悠，把替他们出头的维权律师 – 公知记者抓了就行。而对付官员，咱用不了毛泽东思想，还用不了朱元璋手段？只是先要有朱元璋的合法性，从总书记到核心，从核心到陛下。你说，如果没老百姓什么事，官员们凭什么拥戴他配合他？</p>
+<p>不管你是不是认同白丁上面叙述的事实，有个撕裂中国的大问题摆在大家面前：习组长到底有多大权力？说他有绝对权力的人，有些是专门给他造势的习粉，谋求像当年的造反派那样将来递补成为官僚；有些呢，是喝地沟油的权力拜物教糊涂虫，希望习大权独揽，无所不能，让中国天下无敌；更有些是民营企业家和知识分子，心里明白，但不得不和权力勾结，以求生存，以求安全。</p>
+<p>什么是权力？权力不是官位，是大家听你的，不管是被迫还是自愿。从这点说，习最没权力，谁都不知道他到底想干嘛，空话之下，天心莫测，全民竞猜，怎么听你的？老有人希望他集了权后会政改，一厢情愿，毫无根据。又有人说他会成为毛泽东第二，那可又得进行社会主义改造，剥夺剥夺者，搞社会革命。何频甚至说他的最终意图在黑匣子里，飞机不掉下来，我们永远都不知道飞机真掉下来了，我们知道或不知道还有意义吗？</p>
+<p>白丁和一个习粉斗嘴，气他，说习如果下台，北京人又该像抓四人帮时那样放鞭炮了。其实习哪有四人帮坏，不过就抓了 317 名维权律师（好多又都放了），抓了高瑜、浦志强、许志永、郭飞雄收紧言论，管控网络，给学生夺志洗脑，派五毛惑乱天下那还不坏吗？你别说，放在毛泽东 – 四人帮 – 金正日的参照系中，真不算坏──薄熙来、周永康还好好地待在秦城，没被饿死或被高射炮炮决吧；政治犯上央视示众认罪，比胡锦涛 – 周永康时代国保人员审讯异议人士时透露的计划一夜之间秘密活埋，还让天下人知道个下落吧；国保跟踪、请喝茶、被旅游，比直接抓你去办学习班、体罚 – 逼供信文明吧；现在虽说删帖删微信，总没有人再大呼小叫地全民“追查谣言”了吧；这不，连政治学习都张灯结彩喜气洋洋搞成晚会了吗怎么说现在也是权贵资本主义了，赵家人是想保住金色江山，不是想“天翻地覆慨而慷” ，吓唬吓唬得了，真搞群众性阶级斗争岂不自取灭亡？</p>
+<p>情人节到了，电视里又放《西雅图不眠夜》，里面歌里唱“ make one someone happy ”。习现在问题就在这， nobody happy 。他只想抓权，用他的气场把官员、中产阶级、 13 亿人都镇住，镇住以后呢？“拔剑四顾心茫然”。所以他权大却不得人心，弄得大家都情绪低落，都在等出事。</p>
+<p>在这种气氛下，核心这事黄了。我们不妨设想一个场景，老江让秘书给政治局带话：“我退下多年，早不管事，早不是核心了。习近平同志主持中央的工作，是事实上的核心。但是不是这么宣传，还要考虑胡锦涛同志的感受，他为党工作十年，就这么被迈过去，妥否？请同志们考虑。”既然大佬发话，习自己也说过，前后 30 年都不能否定，本来就虚情假意，甚至心里老大不乐意的常委局委们，顺水推舟，一致决议：核心不核心，以后再议，春晚还改回来，沿用老的提法。</p>
+<p>在权力、官僚、民众的三角博弈中最微妙的是党。习近平搞那么多工作小组绕过党的正式分管部门，甚至要求政治局“与党保持一致”，可见他还没降服这个党。你说胡锦涛十年不作为，一事无成。从党角度说，你习组长又做成了什么？请注意，轰轰烈烈的反腐运动，除了一个反四风的政治局决议，竟然没有党的中央全会的决议，历次中央全会也回避对反腐作出评价，反腐究竟要达到什么目的，利用反腐抓权的习王和不甘被抓的大佬，都在刻意回避，搞成了现在万众怠工的僵局。习肯定不能像毛那样踢开这个党，但怎么降服它？很多人以为，习当了核心，就能从容布局十九大，搞个习家一言堂，问题是，到现在你那个“一言”说什么都没想好。</p>
+<p>中国人说“英雄造时势，时势造英雄”，现在习“英雄”面目模糊，中国的时势又命蹇事乖，最后也不知道谁造谁。英雄会瞎掰，时势不骗人，与其对英雄穿凿附会，不如睁开眼睛看世界。</p>
+<p><small>本文由自动聚合程序取自网络，内容和观点不代表数字时代立场</small></p>
+<p>请点击<a href="https://github.com/cdtmirrors/m/">这里</a>，穿墙阅读数字时代。</p>
+<hr><p><small>© 敏感瓷 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2016. |
+<a href="https://chinadigitaltimes.net/chinese/2016/02/%E6%98%8E%E9%95%9C%EF%BD%9C%E7%99%BD%E4%B8%81%EF%BC%9A%E5%A4%AE%E8%A7%86%E6%98%A5%E6%99%9A%E4%B8%BA%E4%BD%95%E6%8A%8A%E4%B9%A0%E6%80%BB%E5%8F%88%E6%89%93%E5%9B%9E%E5%8E%9F%E5%BD%A2/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E6%A0%B8%E5%BF%83/?category=18271" rel="tag">习核心</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2016/02/%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%EF%BD%9C%E7%BE%8E%E5%9B%BD%E5%9C%A8%E9%9F%A9%E5%9B%BD%E5%A2%9E%E5%8A%A0%E9%83%A8%E7%BD%B2%E7%88%B1%E5%9B%BD%E8%80%85%E5%AF%BC%E5%BC%B9/" target="cdt-mirror">德国之声｜美国在韩国增加部署爱国者导弹</a>
 </h2>
 <p><p>在朝鲜进行核试验并发射远程火箭后，美国众议会通过新制裁朝鲜法案，五角大楼则决定增加在韩国的“爱国者”导弹部署。美韩还计划就部署“萨德”反导系统事宜展开讨论。中国外长王毅批评美国此举是“司马昭之心，路人皆知”。</p>
@@ -577,184 +714,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/02/vicsforum%EF%BD%9C%E5%AD%94%E6%8D%B7%E7%94%9F%EF%BC%9A%E7%AE%A1%E5%BE%97%E4%BD%8F%E7%A6%81%E6%9B%B8%E5%B0%B1%E6%98%AF%E7%A1%AC%E9%81%93%E7%90%86/" target="cdt-mirror">Vicsforum｜孔捷生：管得住禁書就是硬道理</a>
-</h2>
-<p><p>香港蘋果日報 2016年2月11日</p>
-<p>春節前夕友人發來《習近平與他的情人們》掃描版，此書是銅鑼灣書店五子人間蒸發的肇源。我沒空看也無興趣轉發，這與李志綏《毛澤東私人醫生回憶錄》和羅宇的《告別總參謀部》的珍貴信史完全不同。然而北京出動強力部門實施國家綁架，越過不止一國之境拿下桂民海，還再派「四大名捕」去泰國搜查他的公寓。看來鬧出風波後這部八卦書籍反會不脛而走。</p>
-<p>如果說靠三分傳聞七分吹水的拼盤有吸睛率，那也是專制主義奇特的共生物。我和阿海有一面之緣，他當時有意拉我「下海」去寫急火快炒的政治禁書，被拒之後再無聯絡。和儒雅的李波不同，阿海本質就是低品書商，他被國家綁架之後聲淚俱下自認醉駕害命，十餘年後千里走單騎回國「自首」，這既符合他的為人，更符合這台暴力機器的性質。</p>
-<p>在極權政體下，真話真相就是危險的破壞力量；同時假話和傳謠又是共存共榮的常態。銅鑼灣五子事件其實是習近平「管得住就是硬道理」的延續，當局於2013年秋開始清網抓大V，習近平將之上升到亡黨亡國的高度。彼時廣東省公安廳某副處長在官網寫微博，大意是網絡要整頓，具體執行時要依法辦事，結果馬上被刪除，該名副處長也被停職。原因是他吃不透中央精神，黨已下決心奪取網絡的絕對統治權，此時講依法辦事實屬多此一舉。管得住就是硬道理，其他都是小道理，像國際形象、民間反應、法律依據等，都是芝麻綠豆。正如強力部門可以「規避法律」越境政治綁架一般。</p>
-<p>偏偏極權的信息封鎖足以讓傳謠褪去罪惡感，因為國家造謠更邪惡和更令人瞠目結舌。《毛澤東私人醫生回憶錄》出版後，北京組織逾百在毛身邊工作過的人指證李志綏造謠，其中不乏名人，諸如汪東興、戚本禹、毛的秘書林克、毛的護士長吳君旭，以及一堆宮廷衞士、理髮員之類。倒是書中惟一被李醫生「實名制」的張玉鳳沒有公開說話，在她產假期間請來代為「照顧」毛的妹妹張玉梅也沒有說話。</p>
-<p>不能永遠瞞騙所有人</p>
-<p>今有羅宇的《告別總參謀部》已證實李志綏所言非虛，羅瑞卿經手處理的主席「女友」就不少。羅宇還披露出李醫生所不知的軼事，李志綏認為江青的私生活安分守己，羅宇卻道出江青到處勾引衞士，「至少和一個衞士發生了兩性關係」，此事毛也知道，後由汪東興報告羅瑞卿，把衞士發配新疆。猛男侍衞和老太太上床很難說是自願，這令人想起了另一部禁書《為人民服務》（閻連科著）。</p>
-<p>毫無疑問，羅宇此書也將被國家謊言所圍剿。只不過羅宇身份特殊，要否認書中事實頗難，還不如直接對羅宇本人發動攻擊，比如他的政治取向，又或人身攻擊他的亡妻狄娜。當動員一國之力去對付異己聲音，你會發現真話往往敵不過謊言。然而正如林肯名言：高明的騙子可能在某個時刻欺騙所有人，也可能在所有時刻欺騙某些人，但不可能在所有時刻欺騙所有的人。</p>
-<p>孔捷生<br>
-專欄作家</p>
-<p><small>本文由自动聚合程序取自网络，内容和观点不代表数字时代立场</small></p>
-<p>请在<a href="https://github.com/yinghuocho/download/blob/master/firefly-proxy-win-latest.zip?raw=true">这里</a>下载最新翻墙利器萤火虫代理。</p>
-<hr><p><small>© 敏感瓷 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2016. |
-<a href="https://chinadigitaltimes.net/chinese/2016/02/vicsforum%EF%BD%9C%E5%AD%94%E6%8D%B7%E7%94%9F%EF%BC%9A%E7%AE%A1%E5%BE%97%E4%BD%8F%E7%A6%81%E6%9B%B8%E5%B0%B1%E6%98%AF%E7%A1%AC%E9%81%93%E7%90%86/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E7%A6%81%E8%AF%84/?category=18271" rel="tag">习禁评</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%94%BF%E6%B2%BB%E7%A6%81%E4%B9%A6/?category=18271" rel="tag">政治禁书</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%8B%AC%E8%A3%81/?category=18271" rel="tag">独裁</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%A8%80%E8%AE%BA%E8%87%AA%E7%94%B1/?category=18271" rel="tag">言论自由</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%93%9C%E9%94%A3%E6%B9%BE%E4%B9%A6%E5%BA%97%E5%91%98%E5%B7%A5%E5%A4%B1%E8%81%94/?category=18271" rel="tag">铜锣湾书店员工失联</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/02/428930/" target="cdt-mirror">【立此存照】网民们终于又找到了骂春晚的渠道</a>
-</h2>
-<p><p><a href="http://chinadigitaltimes.net/chinese/tag/2016%E6%98%A5%E6%99%9A/">2016年春晚</a>成为舆论灾难后，来自各界如潮的恶评似乎让当局有些紧张。宣传部门一边在自己的平台上自我表扬“一百分”“好评如潮”，一边却对微信、微博上对春晚的负面评价、吐槽内容进行大量删除。新浪微博在其搜索功能内设置了一系列<a href="http://chinadigitaltimes.net/chinese/2016/02/%E3%80%90%E6%95%8F%E6%84%9F%E8%AF%8D%E5%BA%93%E3%80%91%E6%98%A5%E6%99%9A%E5%8C%85%E5%AD%90%E3%80%81%E4%B9%A0%E9%9A%BE%E5%A0%AA%E7%AD%89%E7%83%AD%E7%82%B9-2016-2-9/">与今年春晚相关的搜索禁词</a>，<a href="http://weibo.com/cctvxinwen">@央视新闻</a> 官方微博甚至由于前去吐槽的网民过多而一度关闭了评论功能。</p>
-<p>不过，许多网民突然发现@央视新闻今天又悄悄开放了评论，于是大量抱怨无门的网民再次蜂拥而至，在该账号近日发布的几乎所有（与春晚无关的）微博下刷屏抱怨春晚。</p>
-<p>以下为部分热门评论截图，从环卫工到村支书到美国大选，没有什么能够阻止人们对2016春晚的恨意。<br>
-请随意感受：<br><a href="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E5%B8%AE%E4%BD%A0%E7%9C%8B%E6%87%82%E6%96%B0%E9%97%BB%E8%81%94%E6%92%AD.png" rel="attachment wp-att-428941"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E5%B8%AE%E4%BD%A0%E7%9C%8B%E6%87%82%E6%96%B0%E9%97%BB%E8%81%94%E6%92%AD.png?w=450" alt="帮你看懂新闻联播" height="" data-recalc-dims="1"></a></p>
-<p><a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E4%B8%80%E8%B5%B7%E8%BF%87%E5%A4%A7%E5%B9%B4.png" rel="attachment wp-att-428942"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E4%B8%80%E8%B5%B7%E8%BF%87%E5%A4%A7%E5%B9%B4.png?w=450" alt="一起过大年" height="" data-recalc-dims="1"></a></p>
-<p><a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E6%A1%91%E5%BE%B7%E6%96%AF%E4%B8%8E%E7%89%B9%E6%9C%97%E6%99%AE.png" rel="attachment wp-att-428943"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E6%A1%91%E5%BE%B7%E6%96%AF%E4%B8%8E%E7%89%B9%E6%9C%97%E6%99%AE.png?w=450" alt="桑德斯与特朗普" height="" data-recalc-dims="1"></a></p>
-<p><a href="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E5%A4%A7%E5%B9%B4%E5%88%9D%E5%9B%9B%E5%95%A6%E4%BB%8A%E5%A4%A9%E7%9A%84%E4%BB%BB%E5%8A%A1.png" rel="attachment wp-att-428944"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E5%A4%A7%E5%B9%B4%E5%88%9D%E5%9B%9B%E5%95%A6%E4%BB%8A%E5%A4%A9%E7%9A%84%E4%BB%BB%E5%8A%A1.png?w=450" alt="大年初四啦今天的任务" height="" data-recalc-dims="1"></a></p>
-<p><a href="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E6%96%B0%E9%97%BB%E6%9D%A5%E4%BA%86.png" rel="attachment wp-att-428946"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E6%96%B0%E9%97%BB%E6%9D%A5%E4%BA%86.png?w=450" alt="新闻来了" height="" data-recalc-dims="1"></a></p>
-<p><a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E6%96%B0%E9%97%BB%E6%9D%A5%E4%BA%862png.png" rel="attachment wp-att-428945"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E6%96%B0%E9%97%BB%E6%9D%A5%E4%BA%862png.png?w=450" alt="新闻来了2png" height="" data-recalc-dims="1"></a></p>
-<p><a href="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E6%B5%A6%E4%B8%9C%E6%9C%BA%E5%9C%BA%E5%8F%91%E5%B8%83%E8%88%AA%E7%8F%AD%E5%BB%B6%E8%AF%AF%E6%A9%99%E8%89%B2%E9%A2%84%E8%AD%A6.png" rel="attachment wp-att-428947"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E6%B5%A6%E4%B8%9C%E6%9C%BA%E5%9C%BA%E5%8F%91%E5%B8%83%E8%88%AA%E7%8F%AD%E5%BB%B6%E8%AF%AF%E6%A9%99%E8%89%B2%E9%A2%84%E8%AD%A6.png?w=450" alt="浦东机场发布航班延误橙色预警" height="" data-recalc-dims="1"></a></p>
-<p><a href="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E6%9D%91%E6%94%AF%E4%B9%A6%E6%9D%8E%E5%90%9B.png" rel="attachment wp-att-428948"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E6%9D%91%E6%94%AF%E4%B9%A6%E6%9D%8E%E5%90%9B.png?w=450" alt="村支书李君" height="" data-recalc-dims="1"></a></p>
-<p><a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E5%8C%97%E4%BA%AC%E7%8E%AF%E5%8D%AB%E5%B7%A5.png" rel="attachment wp-att-428936"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E5%8C%97%E4%BA%AC%E7%8E%AF%E5%8D%AB%E5%B7%A5.png?w=450" alt="北京环卫工" height="" data-recalc-dims="1"></a></p>
-<p><strong><br>
-以下评论由数字时代编辑收集自新浪微博：</strong></p>
-<p><a href="http://weibo.com/1822601473" target="_blank">@少年自疼自爱</a>：不错不错，可是春晚真的很烂，<img src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/emimage/ee8196.png?resize=20%2C20" alt="" px data-recalc-dims="1"><img src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/emimage/ee8196.png?resize=20%2C20" alt="" px data-recalc-dims="1"><img src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/emimage/ee8196.png?resize=20%2C20" alt="" px data-recalc-dims="1">关评论真的很大胆，今天关评论，指不定哪天来个文字狱，杀人灭口了<img src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/emimage/ee8196.png?resize=20%2C20" alt="" px data-recalc-dims="1"><img src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/emimage/ee8196.png?resize=20%2C20" alt="" px data-recalc-dims="1"><img src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/emimage/ee8196.png?resize=20%2C20" alt="" px data-recalc-dims="1"></p>
-<p><a href="http://weibo.com/2833576783" target="_blank">@追梦人走丢了</a><i></i>：<img title="[doge]" src="https://i1.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/b6/doge_org.gif" alt="[doge]" data-recalc-dims="1">开评论了啊，我又能夸你了，真够不要脸的95%啊</p>
-<p><a href="http://weibo.com/2360523763" target="_blank">@关先生的旅程</a><i></i>：有人说怎么还骂春晚啊，可你看看，都初四了还在滚动播出，没完没了爆料幕后，意思就是“你们知道他有多努力吗<img title="[泪]" src="https://i1.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/9d/sada_org.gif" alt="[泪]" data-recalc-dims="1">”。不论什么新闻，第一条都是“让我们首先来关注春晚~” 年夜饭都吐出来了</p>
-<p><a href="http://weibo.com/5711082649" target="_blank">@幻覺21552</a>：你包的饺子我不吃<img title="[doge]" src="https://i1.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/b6/doge_org.gif" alt="[doge]" data-recalc-dims="1"><img title="[doge]" src="https://i1.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/b6/doge_org.gif" alt="[doge]" data-recalc-dims="1"><img title="[doge]" src="https://i1.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/b6/doge_org.gif" alt="[doge]" data-recalc-dims="1"><img title="[doge]" src="https://i1.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/b6/doge_org.gif" alt="[doge]" data-recalc-dims="1">一股新闻联播味道</p>
-<p><a href="http://weibo.com/5297359744" target="_blank">@小光WBMW</a><i></i>：今年春晚不算差，不信看明年<img title="[打脸]" src="https://i0.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/32/dalian_org.gif" alt="[打脸]" data-recalc-dims="1"><img title="[打脸]" src="https://i0.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/32/dalian_org.gif" alt="[打脸]" data-recalc-dims="1"></p>
-<p><a href="http://weibo.com/2585095677" target="_blank">@安娜的梦想要记得</a><i title="微博达人"></i><i></i>：就是来打卡 大家不要忘了央博关评论拍马屁<img title="[害羞]" src="https://i1.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/6e/shamea_org.gif" alt="[害羞]" data-recalc-dims="1"></p>
-<p><a href="http://weibo.com/2649872173" target="_blank">@一本名叫半岛鉄盒</a>：啊咧，终于可以评论啦？你们这是掩耳盗铃造吗<img title="[微笑]" src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/5c/huanglianwx_org.gif" alt="[微笑]" data-recalc-dims="1"></p>
-<p><a href="http://weibo.com/1775756433" target="_blank">@咸鱼唱着小情歌</a>：春晚办得真好。<img title="[微笑]" src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/5c/huanglianwx_org.gif" alt="[微笑]" data-recalc-dims="1">妈妈再也不用担心我熬夜看电视了。</p>
-<p><a href="http://weibo.com/1798326440" target="_blank">@Tonyya</a>：热烈庆祝央视放开评论!<img title="[可爱]" src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/14/tza_org.gif" alt="[可爱]" data-recalc-dims="1"></p>
-<p><a href="http://weibo.com/2992328377" target="_blank">@顾红运</a>：并没有看到有人骂你<img title="[微笑]" src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/5c/huanglianwx_org.gif" alt="[微笑]" data-recalc-dims="1">看来大家是对你们失去关心了，信心了！</p>
-<p><a href="http://weibo.com/5192829987" target="_blank">@zhbfighting</a>：他们再牛逼也办不了我天朝春晚。不用担心<img title="[酷]" src="https://i1.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/40/cool_org.gif" alt="[酷]" data-recalc-dims="1"></p>
-<p><a href="http://weibo.com/1863956952" target="_blank">@_Ceeport_</a><i></i>：春晚和天津大爆炸调查结果禁止评论，还删微博，真是不要脸<img title="[鄙视]" src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/71/bs2_org.gif" alt="[鄙视]" data-recalc-dims="1"><img title="[鄙视]" src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/71/bs2_org.gif" alt="[鄙视]" data-recalc-dims="1"></p>
-<p><a href="http://weibo.com/mimang1993" target="_blank">@张张张张光</a><i></i>：你敢开评论可！？你以为春晚热度过了我们就不骂你？<img title="[鄙视]" src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/71/bs2_org.gif" alt="[鄙视]" data-recalc-dims="1"><img title="[鄙视]" src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/71/bs2_org.gif" alt="[鄙视]" data-recalc-dims="1"><img title="[鄙视]" src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/71/bs2_org.gif" alt="[鄙视]" data-recalc-dims="1"></p>
-<p><a href="http://weibo.com/3991947640" target="_blank">@我要保护爱附体</a>：到现在都不敢承认错误给个说法，还把自己夸得要上天。你咋那么厚颜无耻呢<img title="[微笑]" src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/5c/huanglianwx_org.gif" alt="[微笑]" data-recalc-dims="1"></p>
-<p><a href="http://weibo.com/3316190720" target="_blank">@变成小土豆</a><i></i>：辣鸡春晚关上评论就是好评一片，如此不知道诚信虚假报道的媒体，谁还相信呢，谁知道你播的新闻是不是和现实截然相反<img title="[微笑]" src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/5c/huanglianwx_org.gif" alt="[微笑]" data-recalc-dims="1"></p>
-<p><a href="http://weibo.com/happymyhehe789654852" target="_blank">@Npq_</a><i></i>：春晚不烂呀 全程让观众不笑看出来花了很大的心思 不要再说烂啦 <img title="[doge]" src="https://i1.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/b6/doge_org.gif" alt="[doge]" data-recalc-dims="1"></p>
-<p><a href="http://weibo.com/5033104722" target="_blank">@伊癫园Light</a><i></i>：【春晚最大笑话就是吓得央视不敢开评论】我想知道这帮人对“人民”和“民意”的定义，这不是网友在捣乱，而是这帮自欺欺人的家伙关评论、删差评强行代表民意表示“满意”这样的厚颜无耻行为引起了民愤<img title="[怒]" src="https://i0.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/7c/angrya_org.gif" alt="[怒]" data-recalc-dims="1"><img title="[怒]" src="https://i0.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/7c/angrya_org.gif" alt="[怒]" data-recalc-dims="1"><img title="[怒]" src="https://i0.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/7c/angrya_org.gif" alt="[怒]" data-recalc-dims="1">  我们这些没有背景奋斗在社会底层的普通老百姓悲哀到连人民都不算了各位<img title="[拜拜]" src="https://i1.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/70/88_org.gif" alt="[拜拜]" data-recalc-dims="1"><img title="[拜拜]" src="https://i1.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/70/88_org.gif" alt="[拜拜]" data-recalc-dims="1"></p>
-<blockquote><p>@逗比你才是逗比呢：图片评论<br><a href="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/005RtJUQgw1f0veu7ejbhj30e70m8ta3.jpg" rel="attachment wp-att-428955"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/005RtJUQgw1f0veu7ejbhj30e70m8ta3.jpg?w=400" alt="005RtJUQgw1f0veu7ejbhj30e70m8ta3" height="" data-recalc-dims="1"></a></p></blockquote>
-<p>@钱串子GO：为了避风头，所以关闭评论，以为风头过了，就打开评论，没想到此时（或者一直到来年春晚），大家会一直吐槽的</p>
-<p>@放开那只逢坂大河罒-罒：你以为到了现在没人吐槽春晚了？</p>
-<p>@6灵感来源9：你全程假唱，却告诉我们要诚信； 你漠视观众，却告诉我们要敬业； 你删我的言论，却告诉我们要自由； 你无限取悦上级，却告诉我们不能腐败</p>
-<p>@铠叔：孝顺就是全家人一起在电视机前看看电视，聊聊天。结果，你就给我看那种垃圾晚会……</p>
-<p>@sugar姐姐啊：我就是过来观光的。坐等春晚……</p>
-<p>@回顾JJJJ：我想去带个红领巾再来评论！</p>
-<p>@lynn_630：真搞不懂怎么就把评论关了，关的了评论，关不了我们的心声。竟然做不好，接受批评不是虚心的表现吗。</p>
-<p>@鲸圃：我翻了最近在央视新闻开放评论之后的网友的话，唏嘘之余我看到的是网友对言论自由的争取，不管你央视在没在听，我们仍然是有自己的权利，无论是什么时代，在一个大国里，对人民语言的倾听都无比重要，作为发声的大众传媒的央视新闻，你的作用不是掩耳盗铃……赞我朋友们，让他看到</p>
-<p>@紫川u2b：中国的选举制度就是好。（测试一下可不可以评论）</p>
-<p>@名字并不存在：能評論嗎？今年春晚是粉飾太平的樣板春晚</p>
-<p>@张力群先生：我在寻思。春晚难看大家都知道，你们又何必封了不让评论呢？粉饰太平也不是你一家可以做到的，民智已开，你让大家点评点评怎么了？适得其反不懂么？按理说中央不都是精英么，这点都不懂。</p>
-<p>@大雯雯有颗大心脏：在这里，给历届春晚导演道个歉</p>
-<p>@刘帅5201314：央视你好意思开评论了，你以为春晚完了就不会骂你了，是阅读量少了你才开的吧，我呸你那个破春晚我呸你这个缩头乌龟</p>
-<p>@skip-to-lou：我就说春晚辣鸡 看你删不删我的评论</p>
-<p>@小资小调的生活：央视别以为转移话题就能躲过人们的心声，那是不可能滴，今年春晚话题天天见，2016年天天聊猴年春晚，今年就和春晚过不去了！</p>
-<p>@惜抱轩006_pza：骂你的评论这么多，我实在赞不过来了</p>
-<p>@篮球动图大全：央视以为度过危险期了吗？我已经憋了好多天想骂你了！同感的点赞！</p>
-<p>@一咧一：哟，居然开评论了，我以为你要关一个猴年呢</p>
-<p>@捏你哒小脸蛋：我等屁民终于可以进屋说话啦？谢主隆恩！吾皇万岁万岁万万岁！</p>
-<p>@大月半子：虽然开了评论，但是某些评论瞬间失踪了，呵呵</p>
-<p>@心雨心愿21209：之前我不明白央视春晚为什么收视率那么高，今天我总算是弄明白了，因为打开电视除了CCTV1还是CCTV1根本就没有其他节目可看，也只能委屈的看一下了，这也体现了什么叫“霸权主义”如果允许地方节目在大年三十播出《春晚》，我就不信你的收视率还那么高。你已经“霸权”三十多年了该解放了……</p>
-<p>@关先生的旅程：哦，又让评论了啊？ 4个小时的政府工作报告你告我100分；开场第一个歌曲那明明是数来宝你硬说以年轻人喜闻乐见的说唱形式；那舞台布景上来直接给我晃瞎了，剩下4个小时闭着眼睛听下来的。我的导演侄儿，您嘛呐？</p>
-<p>@TracyJDawson：结论从哪里得来的 该不会是胳肢窝理论创造者说的吧 你们嘴里出来的。。不停的刷春晚的评论不是为了获得赞或者无聊 而是对于一台晚会的不同意见都不能接受 要动用到删微博 关评论 以后什么事会听意见 大家只是害怕一言堂 之所以在不相关的微博下评论是因为关于春晚的微博不给评论</p>
-<p>@铠叔：为好人点赞！可是说实话，春晚够烂</p>
-<p>@想去安联看场球XDD：呵呵你特么有脸说对得起良心？呵呵呵，好多人对春晚满意度被代表的时候你怎么不问问你们的良心？那么多网友喷春晚到你们这变成广泛好评的时候你怎么不问问你们的良心？</p>
-<p>@豆是吴彦祖：书读得少看不懂。我只看得懂chun弯。</p>
-<hr><p><small>© Sandra Fu for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2016. |
-<a href="https://chinadigitaltimes.net/chinese/2016/02/428930/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/2016%E6%98%A5%E6%99%9A/?category=18271" rel="tag">2016春晚</a>, <a href="https://chinadigitaltimes.net/chinese/tag/ccav/?category=18271" rel="tag">ccav</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BC%9F%E5%85%89%E6%AD%A3/?category=18271" rel="tag">伟光正</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A4%AE%E8%A7%86/?category=18271" rel="tag">央视</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%84%8F%E8%AF%86%E5%BD%A2%E6%80%81/?category=18271" rel="tag">意识形态</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BD%91%E7%BB%9C%E5%AE%A1%E6%9F%A5/?category=18271" rel="tag">网络审查</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/02/%E5%8D%9A%E8%B0%88%E7%BD%91%EF%BD%9C%E9%83%91%E5%B0%8F%E7%90%BC%EF%BC%9A%E9%9B%BE%E9%9C%BE%E5%BC%8F%E7%9A%84%E4%B9%A1%E6%84%81/" target="cdt-mirror">博谈网｜郑小琼：雾霾式的乡愁</a>
-</h2>
-<p><p><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/0_105.jpg?w=545" alt="雾霾式的乡愁" height="" data-recalc-dims="1"></p>
-<p>农民进入城市，不仅仅只是地理上的乡愁，更是价值观的改变、精神无根与失落产生的疼痛之愁。</p>
-<p>1. 首先请您讲一讲小时候在家乡的成长经历？期间有什么事和人令您至今难忘？也可以谈谈家人和儿时伙伴。</p>
-<p>答：我家在嘉陵江边一个很小的村庄，童年留给我最大的记忆可能就是嘉陵江，夏天涨水，江面变得很宽。在我成长过程中，我一直觉得嘉陵江是最大的河流，小时候我常在江边洗衣服，逢集时坐船去龙门古镇赶场。07年我回故乡，去龙门镇，写过一首《在龙门》的诗歌。刚出来打工的时候，我经常梦见坐船过嘉陵江，我曾写过一首有关于童年记忆的诗《江边》。在老家我是很老实的孩子，读书，帮家里做农活，喂猪，割猪草，很听话，很少出去玩，平淡得无话可说，村里人对我没有多少印象，在学校是那种没有太多人在意的学生，成绩偏上，也不活跃。有关童年最深的记忆是江边的芭茅地，心里有委屈便躲进芭茅地，到嘉陵江边看江水朝南而流，享受那里的安静，多少年后，当我想起故乡的嘉陵江，我突想冒出了两句话‌‌“江边人似树，岁月水中流‌‌”，我用这两句话当作我的诗歌《江边》题记，我不断地梦见坐船去龙门、去南充，想起昔日的朋友已各在一方，想起站在岸边送我上船的父亲逐渐老去，而坐船是童年最深刻的记忆，赶场对于儿时的我充满诱惑，虽然现在看来，那种机动船巨大的轰鸣而嘈杂的声音显得喧哗，座位是长条凳子，有些脏，乌篷子有些陈旧，正是这些老旧的东西留给我巨大的记忆，坐在船上，看江水流动，两边的树木与行人，牛羊与庄稼，江中有人用搬罾搬鱼，有客船过去，浪花扑岸，船中都是村上的熟人，大家在船上聊家常，碰上亲戚，需要唤年长为婆、姨、叔、伯之类，我害羞，躲在母亲身后，母亲背着背篓，篓中装满了花生、鸡鸭、蛋、白菜等，靠它们赶集换些钱，虽然贫寒，但是却和谐而温暖，让人充满美好的回忆，因为它是缓慢的，温情的，带着中国传统的气息。有关童年与朋友有着太多的记忆，老家是由一个个的院子组成，比如我家是郑家院子，大部分人都姓郑，大家往上几代几乎全是亲戚，在这种温情的熟人社会里，现在想来是那么美好，大家一起做游戏，泥土、木棍、竹枝、石头等自然万物都是我们游戏的玩具，这是现在乡村小孩子没有的。</p>
-<p>2. 您儿时的梦想是什么？在您的印象中，儿时的家乡是什么样？家乡给您最深刻的感受是怎样的？</p>
-<p>答：我的故乡位于四川南充嘉陵江边，儿时给我最深的记忆便是嘉陵江，江心的沙洲、水鸟、清澈的河水，河流两边是沙坝与卵石滩，有很多美丽的石头，它们有美丽的花纹，河流两边种满了桑树，柑子树，南充别名是果城与绸都，沿着村庄向河边走，是庄稼地，柑子林，桑树，芭茅地，直到河边，我小时候经常去河边洗衣服，江中不时有船过，船上的帮工与纤夫吼着川江号子，我记忆最深刻的是当我在河边洗衣服时，河中有小鱼不断地啜着我的光脚。老家的星空，星星像亮着的沙子布满了幽蓝的苍穹，河水清澈得可见水中鱼与石头。故乡的春天是美丽的，先是坝上田野里的油菜花盛开，金灿灿的一片，浓郁的花香散发在村庄的上空，久久不逝，虽然到现在，还有不少南充城市人去我的老家看油菜花，但是却没有了记忆中的味道了。桑树发芽，乡亲们采桑养蚕，再过一个月左右，柑树开花，柑橘树漫布田野，柑树花香随风吹送，在清晨的薄雾中弥漫开来，沁人心脾，在雾中有乡亲们去田里，他们背着农具经过，在雾中融化为自然的一部分，村庄的一部分，记忆中的故乡充满着温情脉脉的干净，散发着温暖的人情味。现在故乡正在丧失之中，江中的沙洲被挖沙船掏空了，河边的卵石与沙子被运少了，桑树被砍伐了，柑橘树死了，芭茅地也不见了，江水不再清澈，将脚伸入水，不再有小鱼，因为过度的开发，河水中漂浮一层油质。村庄不再有以前的干净，四处遍布着生活垃圾与建筑垃圾，以前老家屋前屋后有竹林，坐在屋中听风吹过竹林的响声，然后听祖母讲各种各样的民间传说，总会幻想幽深的竹林中会藏着蛇精与鬼怪，夜晚不敢独自去芭茅地，害怕有鬼魅出来，江中的鱼精会化作美丽的姑娘与小伙子躲在芭茅林中。记忆中的故乡，在祖母与老人们的嘴中，万物都是有生灵的，树会成善良的树精，水的田螺也会变成美丽的田螺姑娘，蛇会化作穿白衣的男子或者女子，对万物充满了敬畏，但是这些传说仅仅停留在祖母那一代，到父母这一代，不复再有这样美丽的传说，或者我还算幸运，至少还能从祖母那一代人的嘴中听到各种民间传说，还能感受到芭茅地、桑树林、柑橘林的幽深带给我童年无穷无尽的想象，到了我们下一代，这些传说与自然有机在一起的环境不再有了。当城市化的推土机用野蛮力量摧毁了我们过去的传统与旧物，这种摧毁不仅仅是物上，更是人类的生活习俗，当桑树林、芭茅地、竹林、树木、幽深的小径被毁掉了，当屋舍房子面目全非之后，故乡人的生活与情感等都发生了巨大的变化，当越来越多人面对时尚，将我们传统的物质与精神都被城市化的推土机铲掉后，我不敢想象，一个将过去与传统都抹掉的国度，有何历史可言。我儿时最大的梦想便是坐船沿着嘉陵江走，看船只能带着我往何处。</p>
-<p>3. 您毕业于南充卫校，从乡村到南充，这可以说是您第一次离开家吗？当时的情形是怎样的？在求学的生活中，您想家吗，又是如何排解乡愁的？那时的理想是什么？</p>
-<p>答：我1995年初中毕业考上了南充市卫校，上学，转户口，转粮食关系，将以前的农村户口转成了吃‌‌“商品粮‌‌”的城市户口，混上了当时的‌‌“国家配给‌‌”，如果不出意外，我毕业之后会由国家分配工作，属于80年代以来的典型的‌‌“鲤鱼跳龙门‌‌”式的离开乡村，跳出了农门，在当时的左邻右舍看来，是一件很荣耀的事情，在90年代，中国乡村的年青人离开村庄，主要有两种方式，一种是上学，一种是打工，在世俗的秩序中，前者是荣耀的，是属于极少数，后者是中国乡村青年的一种常态。村里的年青人都外出了，只剩下一些老人与孩子，从1995年到2015年，差不多二十年的时间里，中国乡村秩序发生了巨大的变化，昔日温情脉脉的乡村熟人社会早已被城市里的陌生人社会同化，价值观念不再是20年前的故乡，日落而息日出而作，邻里关系自然和谐，可以走家窜户的简单的社会关系不在了。每次回家，我都呆不了几天就要离开，尽管每次回家前都对故乡充满各种美好的回忆与想象，但是真正回到故乡，回到早已变化的故乡，我发现在回家前所有的想象、记忆、希望都无法修补岁月与现实对故乡的冲刷，昔日记忆中美好的故乡被时间冲刷得百疮千孔，昔日的记忆又怎么能修补这些‌‌“漏洞‌‌”，也许，我只适合远远怀念故乡，那里是我的童年，也是我的精神之地，却无法接受一个被现实与时间冲刷得百疮千孔的故乡。尽管多少年之后，当我回过头看到我日益衰落破败空心化的故乡，我对自己或者与自己一样的年青人离乡有一种复杂的情感，我觉得中国的乡村不断地被城市化抽空，城市通过上学招走了农村的聪明人，通过招工，招走了农村的劳动力，而中国本身城乡差异剪去了中国农村的经济未来，农村在丧失最有智慧，最有活力的年青人，中国乡村的破坏与衰老成为一种必然，是的，有时候，我觉得我们这些乡村的背叛者对故乡的衰落有着自己的责任，作为乡村最精英最年青的一部分人，我们几乎没有为乡村做任何事情，后来因为写作《女工记》，到中国很多乡村做社会调查，我觉得我们这一代对乡村的情感不如父辈那一代人浓，父辈那一代把自己整个青春留给乡村，他们在年青时候为中国乡村出力，比如修集体水利水库，有的围湖围垸，有的开山垦荒等，挖渠开道，渠道旁边种树等，中国的农业实际上很多水利设施都是那一代留下来的，而我们这一代几乎很年轻就离开乡村。我已记不得当初考上卫校的兴奋，现在更多的是一种反思，当我背上行李离开故乡时，我没有想过二十年后的故乡会是如此样子，我仍然对故乡有着儿时美好的记忆，当我那些没有考上学校的同学朋友，亲人，儿时的伙伴背上行李离开故乡时，每次过年短暂的相聚，我们都会谈论对身在异乡却心思故乡的游子记忆，比如怀念故乡那些人，那些事情，那些树木，庄稼，但是年少不更事，离家的兴奋永远超过了对故乡的记忆。</p>
-<p>4. 您在21岁时离开家乡，结束乡村医生的工作，开始打工生活，当时为什么选择这条路？您有过哪些思考？对未来的期待是怎样的？</p>
-<p>答：我是不得不离开故乡，来到广东谋生，我当时考上南充卫校，会包分配工作，但是1999年卫校毕业后实际上没有分配。那几年恰好逢撤乡并镇减员、城市下岗，如我这样的乡村孩子，分配工作太难了。我在家呆了一段时间，感觉分配无望。后来，我曾去乡村医院做过临时护士，做了一段时间，医院发不下工资，离开了。又经一个师姐介绍去了重庆的私家医院做护士，医院包治百病，实际什么病都治不好。做了差不多三个月，实在忍受不了良心的折磨，我再次选择了离开。那个医院对病人半吓半骗，直到将病人的钱坑光，还耽搁了病情。受骗者很多来自乡村，他们在一些报纸、杂志、小电视台、电台听到广告或者受医托的欺哄，来医院看病。医院给病人注射一些激素，对病没有任何好处，治不了病，只是骗钱，我受不了，就离开了重庆。回到南充在小餐馆做服务员，端菜洗盘子等，直到过年后，跟同乡来到广东。如果不出来，继续在家里等待，找一些熟人关系，花些钱等，也许会在小医院做一个医生，我同学大部分都在做医生。出来打工，不想再花这样一笔钱，也没有让父母去找门路，于是我只能选择跟大多数乡村青年一样，到广东来打工。当时想法很简单，只想找一份工作，好好生活。对未来最大的梦想，在广东打工赚点钱，回老家的小镇上开一个小店，后来，我写作《女工记》跟很多女工有过交流，大部分都与我有着相同的希望，就是来广东赚点钱，回家开店或者做其它。‌‌“跳农门‌‌”的‌‌“跳‌‌”的背后隐藏了一个乡村人离乡在城里扎根的艰难，这个‌‌“跳‌‌”的背后含有着中国社会的价值排序，城市与农村有着霄壤之别，是的，当我们现在返回故乡，面对的世俗压力并不会比呆在城市小。当每个农村青年都被动地或者主动地往城市跑，乡村青年被一种无形的力量推向都市，如果现在你在家里呆上一个月，父母会以为你在城里出了什么事，然后是左右邻舍，离乡成为了年青人不能拒绝的主题，我不知道在几千年的中国传统社会里，有没有过这样的一个时代，父辈不断地把孩子推开自己的身边，每次回家，看到村庄里那些孤独而苍老的老人，他们在中国的乡村守着那份难耐的孤寂，只有一根电话线或者过年候鸟式的迁徙牵系与儿孙们的情感，我心里倍感辛酸。</p>
-<p>5. 这一次远离家乡，挥手作别，踏上行进的车，您的内心感受是怎样的？您还记得具体的日期，以及当天发生的事吗？</p>
-<p>答：大约在离开南充的第四年，2004年，我曾写过一段文字描写我离开南充的心情，‌‌“那时，她很瘦弱，还有着一种忧伤，一种来自乡村的羞涩。如果想起那时的她，她会想到一个叫瓷器的词，明亮中却又有着淡淡的忧伤，透明的瓷器粉彩让她觉得自己生命的釉质是敏感的多疑的易碎的，她的生命才刚刚勒出白描图案……她的脸上还浮着一种刚从校园出来的那种青春的气息。她坐在车上，小心翼翼地打量着车厢里的人，她没有像现在这样经过数年的磨砺后，变得坚强而成熟。那年她二十岁，从校园里出来才一年，还没有脱去在学校的那份简单与从容。她没有恋爱过，也不曾独自出过远门，她的世界还没有定型，像一件尚在泥土阶段打磨的瓷器，准备迎接时间的风烤。她小心得像一只蜗牛，在阴凉的尘世间探出她柔软而湿漉的触角去感受着这个世界，认知着世界，然后在世界中找到自己。‌‌”‌‌“多年以后，她还记得当时见到火车时的慌乱、紧张，她握着火车票的手心全都是汗水，一路上生怕丢失了那张将要载她去远方的车票。她现在还一直认为火车是一匹奔跑的马，那张小小的火车票便是可以勒住马匹的缰绳。这匹奔跑的马会把她从炎热的夏天带到她曾经眺望着的远方。‌‌”那时还年青，我像所有的年青人一样，都希望去远方，去远方更大的世界里寻找自己的事业，是的，当若干年后，我们回忆起自己第一次离乡在火车上或者路上曾经设想的美好的未来，总会让人怦然心动，虽然远方与城市，一直到现在，我还在游离之中，我不知道这是不是我们这一代人的命运，游离在乡村与城市之间，我们对故乡的乡村有着深深的眷恋，有着浓郁的乡愁，我们离乡已经多年，我们像一棵棵移居植物一样，在城市有了自己的根，现在我们要把自己从生根的城市移回乡村也是一件艰难的事情，只有乡愁成为我们牵系城市与乡村的绳索，将城市与乡村拧在一起。</p>
-<p>6. 在打工的日子里，您遇到过哪些困难，是如何克服的？这时的您是否比以往任何时候都更加思念家乡及亲人？您是什么时候开始对诗歌感兴趣的，又是何时开始自己写作的？能否讲一讲爱诗、写诗的故事？您写过关于家乡、乡愁的诗吗？</p>
-<p>答：我2001年来到广东东莞，当时的东莞鱼龙混杂，有很好的工厂，也有很差的工厂，还有很多黑工厂及以招工骗人的工厂。那时找工很难，我记得有一个家具厂招两个人，下午两点半面试，我一点多到家具厂门口，已有五六十个人在排队等。到面试时间，门口排着长长的队伍，有接近两百来人。先是保安看毕业证、身份证后裁掉差不多一半，再让面试者跑步，做俯卧撑，再裁掉一些，最后人事小姐随便挑些顺眼的喊进去面试，面试两个合格了，后面的连面试的机会都没有。当时莞樟路上有很多黑工厂，做上半年也不会发工资给你；有的借着招工的名义，纯粹骗人，先收你二十报名费，接着收工衣保险伙食等等名目繁多的各种费用，直到把你的钱骗光。我第一年基本处于找工的状态，曾进过一个比较好的工厂，因为生病，请不到假，坚持上班，后来实在坚持不了了，两天没有去上班，按规定属自动离职。这些后来慢慢改善了，直到工厂出现了招工难，那些黑工厂以及借招工骗人的中介与工厂便渐渐少了。当时刚来这边，下班或找工作回来，实在无聊，在出租房里，没有电视，当时也没有手机、网络，除了逛街与读书，无事可做，我选择了看书。在工业区的很多地摊上有杂志卖，一块钱一本或两块钱一本。刚来东莞，还不习惯这一辈子就是打工的命运。考上中专时，按当时政策包分配，却没有分配工作，呆在家里，被人看不起，有人会笑话，读完书有什么用，还不是要种地。当时最怕见到老乡，见到了总有人问，你不是考上学校，不是要分配工作吗？我无言以答，感到很孤独、很迷茫。没事时，就看书，到工业区地摊找打工类杂志。当时广东有几十家打工类杂志，销量相当不错，有的每期发行量几十上百万份，这些杂志刊登反映打工生活为主的文字，很多杂志有一两个页码的诗歌。我觉得杂志上的诗歌很简单，觉得自己也能写出来，开始在纸上写，一直慢慢坚持下来。当时的自己内心是自卑的、孤独的，想找点事情打发内心的自卑与孤独。打工杂志刊登的一些打工者通过写作改变命运或者找到一份好的工作的文章似乎给那时灰暗的我打开了一扇窗口，让当时极度封闭的自己有了窗口窥探外界。有时候只需要一个简单的希望便为生命打开一扇窗口，在异乡的不如意，在刚开始写诗，我写了大量的怀念故乡的诗，有的是写故乡的河流、树木、槐花、荷花、池塘等。诗歌是我在异乡的安慰药，它给我受伤的心灵疗伤。</p>
-<p>7. 这么些年来，您平均多久回一次家乡？您关注家乡的发展变化吗，有什么变化？您的乡愁是什么样的？请您谈一谈您对家乡，对乡愁的理解和感悟。家乡对于您来说，意味着什么，有没有过变化？</p>
-<p>答：我前六年很少回家，后来几年回家比较多，有时一年一次，有时一年两次或者三次，我当然关注家乡的变化，不仅仅是家乡风景的变化，我更关注家乡的风俗、人情、生活习惯、价值观念等细微处的变化，我写过一组有关于故乡的长诗，《黄斛村纪实》系列，这组诗由九首长诗组成，我在上面提到的《江边》是其中的一首，老家因为离南充市区不远，城市化的推土机已经推到老家边沿，比如在邻近的村庄建起了农业观光基地，嘉陵江对面的龙门古镇在恢复往日四川四大古镇的风貌。这些年，我因为写作《女工记》的原因，去过中国很多乡村，越来越感受到作为多样化的中国乡村在消失，中国乡村在越来越伪城市化或者模拟山寨着相同的城市面孔，比如房屋，在过去处年代里，川中有川中的风格，皖式有皖式的韵味，山里山居的气息，水乡有水乡的风格……东南西北，山间水乡，平原与大山因为地理风貌等各不相同，使得各地建筑也千姿百态。当城市化的高楼不断地向乡村推进时，我见到各地建筑的楼房是大同小异，建筑空间改变的背后就是生活习俗的改变，我的故乡也如此，我曾在《女工记》里的一首诗中有过表达，当我们的乡村山寨着城市，我们山寨着城市，在山寨中，我们丧失了自己。实际上，当城市化越来越推进，我们的乡愁本身含义也在改变着，如果说中国传统的乡愁是‌‌“故乡‌‌”与‌‌“他乡‌‌”之间的情感，那么到了我们这一代年青人，比如像我一样，从乡村到城市的年青人，乡愁更多是‌‌“乡村‌‌”与‌‌“城市‌‌”之间的情感产物，如果古人之身在异乡怀念他乡的怀乡之情是一种乡愁，是一种缅怀故里的思乡之愁，那么对于我们这一代，出生在农村，后来进入城市，不仅仅只是地理上的乡愁，更是价值观的改变、精神无根与失落产生的疼痛之愁。当我们从乡村来到城市，回望故乡，昔日的乡村生态和人情不断在败退之中，我们成为了故乡的陌生人，实际上像我这样的年轻人已经无法回乡了，注定在城市中漂泊，因为在情感上我们似乎与故乡格格不入了，我们年青人实际上回乡是呆几天，更多不愿呆在故乡，选择外出，但是我们乡村青年进城，面对都市的高压力，实际也不能惬意地在都市生活，我们无时无刻不在感受着都市的势利和冷酷，当城市伸手将我们招入城市之中，我们实际上要从精神与物质上融入城市之中何其之艰难，这种巨大的文化差异与焦虑，让我们的精神在城市之中无法安放，于是我们很年青就有一种疼痛的乡愁，其实，我一直认为年青人不应该有乡愁，但是现实中，我们越来越多的年纪轻轻便有了，这是一种悲哀。是的，中国的城市化一直以一种无序而野蛮的方式推进着，如果现实中的雾霾是我们城市一个表象的痼疾，它的阴影如巨大的铁锅扣在我们头顶，进入我们的胃中、血液里，那么精神的雾霾对于我们的心灵影响则更大。</p>
-<p>关键词: 雾霾 过年 乡愁 栏目: 社会透视 栏目重点发表: 栏目头条 作者: 郑小琼</p>
-<p><small>本文由自动聚合程序取自网络，内容和观点不代表数字时代立场</small></p>
-<p>请点击<a href="https://github.com/cdtmirrors/cdt.unblocked">这里</a>下载火狐或者Chome浏览器扩展，穿墙阅读中国数字时代网站。</p>
-<hr><p><small>© 敏感瓷 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2016. |
-<a href="https://chinadigitaltimes.net/chinese/2016/02/%E5%8D%9A%E8%B0%88%E7%BD%91%EF%BD%9C%E9%83%91%E5%B0%8F%E7%90%BC%EF%BC%9A%E9%9B%BE%E9%9C%BE%E5%BC%8F%E7%9A%84%E4%B9%A1%E6%84%81/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%9F%8E%E5%B8%82%E5%8C%96/?category=18271" rel="tag">城市化</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%98%A5%E8%8A%82/?category=18271" rel="tag">春节</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%8E%AF%E5%A2%83%E6%B1%A1%E6%9F%93/?category=18271" rel="tag">环境污染</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%9B%BE%E9%9C%BE/?category=18271" rel="tag">雾霾</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%9B%BE%E9%9C%BE%E4%B8%AD%E5%9B%BD/?category=18271" rel="tag">雾霾中国</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/02/%E5%AD%9D%E9%A1%BA%E5%9B%BD%E5%AE%B6/" target="cdt-mirror">【图说天朝】孝顺走肖家</a>
-</h2>
-<p><p><a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/90b3b535gw1f0vcmxlu05j20j70csq4k.jpg" rel="attachment wp-att-428473"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/90b3b535gw1f0vcmxlu05j20j70csq4k.jpg?resize=485%2C323" alt="90b3b535gw1f0vcmxlu05j20j70csq4k" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/90b3b535gw1f0vcmxlu05j20j70csq4k.jpg?resize=300%2C200 300w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/90b3b535gw1f0vcmxlu05j20j70csq4k.jpg?w=691 691w" sizes="(max-width: 485px) 100vw, 485px" data-recalc-dims="1"></a><br><a href="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/90b3b535gw1f0vcmyymsnj20j20cqabj.jpg" rel="attachment wp-att-428472"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/90b3b535gw1f0vcmyymsnj20j20cqabj.jpg?resize=485%2C324" alt="90b3b535gw1f0vcmyymsnj20j20cqabj" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/90b3b535gw1f0vcmyymsnj20j20cqabj.jpg?resize=300%2C200 300w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/90b3b535gw1f0vcmyymsnj20j20cqabj.jpg?w=686 686w" sizes="(max-width: 485px) 100vw, 485px" data-recalc-dims="1"></a><br><a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/90b3b535gw1f0vcmytpm5j20j30crjsz.jpg" rel="attachment wp-att-428471"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/90b3b535gw1f0vcmytpm5j20j30crjsz.jpg?resize=485%2C324" alt="90b3b535gw1f0vcmytpm5j20j30crjsz" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/90b3b535gw1f0vcmytpm5j20j30crjsz.jpg?resize=300%2C200 300w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/90b3b535gw1f0vcmytpm5j20j30crjsz.jpg?w=687 687w" sizes="(max-width: 485px) 100vw, 485px" data-recalc-dims="1"></a><br><a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/90b3b535gw1f0vcmzhbygj20ja0cvdhk.jpg" rel="attachment wp-att-428470"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/90b3b535gw1f0vcmzhbygj20ja0cvdhk.jpg?resize=485%2C324" alt="90b3b535gw1f0vcmzhbygj20ja0cvdhk" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/90b3b535gw1f0vcmzhbygj20ja0cvdhk.jpg?resize=300%2C200 300w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/90b3b535gw1f0vcmzhbygj20ja0cvdhk.jpg?w=694 694w" sizes="(max-width: 485px) 100vw, 485px" data-recalc-dims="1"></a><br><a href="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/90b3b535gw1f0vcmzhdmmj20ja0csgn7.jpg" rel="attachment wp-att-428469"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/90b3b535gw1f0vcmzhdmmj20ja0csgn7.jpg?resize=485%2C321" alt="90b3b535gw1f0vcmzhdmmj20ja0csgn7" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/90b3b535gw1f0vcmzhdmmj20ja0csgn7.jpg?resize=300%2C199 300w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/90b3b535gw1f0vcmzhdmmj20ja0csgn7.jpg?w=694 694w" sizes="(max-width: 485px) 100vw, 485px" data-recalc-dims="1"></a><br><a href="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/90b3b535gw1f0vcn09l7jj20jb0csmyv.jpg" rel="attachment wp-att-428468"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/90b3b535gw1f0vcn09l7jj20jb0csmyv.jpg?resize=485%2C321" alt="90b3b535gw1f0vcn09l7jj20jb0csmyv" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/90b3b535gw1f0vcn09l7jj20jb0csmyv.jpg?resize=300%2C199 300w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/90b3b535gw1f0vcn09l7jj20jb0csmyv.jpg?w=695 695w" sizes="(max-width: 485px) 100vw, 485px" data-recalc-dims="1"></a></p>
-<blockquote><p><a href="http://weibo.com/2535191304/DhlBor2TR">@LeMcDull</a>：央视新闻都开始弄这种，右上角的“走”字真讽刺，不愧是走国，时刻教育全民要孝顺走家人</p></blockquote>
-<p><a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/90b3b535gw1f0vcn09l7jj20jb0csmyv-copy.jpg" rel="attachment wp-att-428476"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/90b3b535gw1f0vcn09l7jj20jb0csmyv-copy.jpg?resize=169%2C83" alt="90b3b535gw1f0vcn09l7jj20jb0csmyv copy" data-recalc-dims="1"></a><br><a href="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/107111_1291_1316696397488.jpg" rel="attachment wp-att-428481"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/107111_1291_1316696397488.jpg?resize=291%2C219" alt="107111_1291_1316696397488" data-recalc-dims="1"></a></p>
-<blockquote><p><a href="https://twitter.com/badiucao/status/684984449541357568">@badiucao</a>: #巴丢草 漫画 【#你也配姓赵？】分分的钟敏感词，让 #赵 字从此消失。</p></blockquote>
-<p><a href="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/CYGNuf5VAAA1NT_.png" rel="attachment wp-att-428477"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/CYGNuf5VAAA1NT_.png?resize=400%2C400" alt="赵家人" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/CYGNuf5VAAA1NT_.png?resize=150%2C150 150w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/CYGNuf5VAAA1NT_.png?resize=300%2C300 300w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/CYGNuf5VAAA1NT_.png?resize=70%2C70 70w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/CYGNuf5VAAA1NT_.png?resize=50%2C50 50w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/CYGNuf5VAAA1NT_.png?w=600 600w" sizes="(max-width: 400px) 100vw, 400px" data-recalc-dims="1"></a></p>
-<p><strong>原来CCTV一直都在以自己的方式来提醒观众。</strong></p>
-<p>（编者注：赵国＝走国＝走肖国＝走x国）</p>
-<hr><p><small>© Sandra Fu for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2016. |
-<a href="https://chinadigitaltimes.net/chinese/2016/02/%E5%AD%9D%E9%A1%BA%E5%9B%BD%E5%AE%B6/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/ccav/?category=18271" rel="tag">ccav</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BD%A0%E5%B9%B8%E7%A6%8F%E5%90%97/?category=18271" rel="tag">你幸福吗</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A4%AE%E8%A7%86/?category=18271" rel="tag">央视</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A5%89%E6%97%A8%E7%88%B1%E5%9B%BD/?category=18271" rel="tag">奉旨爱国</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AE%98%E5%AA%92%E5%96%89%E8%88%8C/?category=18271" rel="tag">官媒喉舌</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%84%9F%E8%B0%A2%E5%9B%BD%E5%AE%B6/?category=18271" rel="tag">感谢国家</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%B2%BE%E8%B5%B5/?category=18271" rel="tag">精赵</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%A2%AB%E5%B9%B8%E7%A6%8F/?category=18271" rel="tag">被幸福</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%B5%B5%E5%AE%B6%E4%BA%BA/?category=18271" rel="tag">赵家人</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/02/%E3%80%90%E9%BA%BB%E8%BE%A3%E6%80%BB%E5%B1%80%E3%80%91%E7%BD%91%E7%BA%A2-%E6%9D%91%E9%87%8C%E9%9C%80%E8%A6%81%E4%BD%A0/" target="cdt-mirror">【麻辣总局】网红 村里需要你</a>
-</h2>
-<p><p>过年了。琳达、薇薇安、Julia又变回了翠花、小红、丫蛋，这根本不是个段子啊，这是现实，据说，回家的网友们纷纷晒出了自己在村里的照片，让同事们惊掉了眼镜！</p>
-<p>为什么一到过年网红就销声匿迹了……</p>
-<p>下面的图就是原因！</p>
-<p><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E7%BD%91%E7%BA%A2%E5%9B%9E%E5%AE%B61.jpg?resize=497%2C497" alt="网红回家1" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家1.jpg?resize=150%2C150 150w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家1.jpg?resize=300%2C300 300w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家1.jpg?resize=70%2C70 70w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家1.jpg?resize=50%2C50 50w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家1.jpg?w=497 497w" sizes="(max-width: 497px) 100vw, 497px" data-recalc-dims="1"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E7%BD%91%E7%BA%A2%E5%9B%9E%E5%AE%B62.jpg?resize=497%2C497" alt="网红回家2" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家2.jpg?resize=150%2C150 150w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家2.jpg?resize=300%2C300 300w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家2.jpg?resize=70%2C70 70w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家2.jpg?resize=50%2C50 50w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家2.jpg?w=497 497w" sizes="(max-width: 497px) 100vw, 497px" data-recalc-dims="1"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E7%BD%91%E7%BA%A2%E5%9B%9E%E5%AE%B63.jpg?resize=497%2C497" alt="网红回家3" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家3.jpg?resize=150%2C150 150w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家3.jpg?resize=300%2C300 300w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家3.jpg?resize=70%2C70 70w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家3.jpg?resize=50%2C50 50w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家3.jpg?w=497 497w" sizes="(max-width: 497px) 100vw, 497px" data-recalc-dims="1"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E7%BD%91%E7%BA%A2%E5%9B%9E%E5%AE%B64.jpg?resize=440%2C440" alt="网红回家4" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家4.jpg?resize=150%2C150 150w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家4.jpg?resize=300%2C300 300w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家4.jpg?resize=70%2C70 70w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家4.jpg?resize=50%2C50 50w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家4.jpg?w=440 440w" sizes="(max-width: 440px) 100vw, 440px" data-recalc-dims="1"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E7%BD%91%E7%BA%A2%E5%9B%9E%E5%AE%B65.jpg?resize=497%2C497" alt="网红回家5" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家5.jpg?resize=150%2C150 150w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家5.jpg?resize=300%2C300 300w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家5.jpg?resize=70%2C70 70w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家5.jpg?resize=50%2C50 50w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家5.jpg?w=497 497w" sizes="(max-width: 497px) 100vw, 497px" data-recalc-dims="1"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E7%BD%91%E7%BA%A2%E5%9B%9E%E5%AE%B66.jpg?resize=440%2C783" alt="网红回家6" data-recalc-dims="1"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E7%BD%91%E7%BA%A2%E5%9B%9E%E5%AE%B67.jpg?resize=440%2C783" alt="网红回家7" data-recalc-dims="1"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E7%BD%91%E7%BA%A2%E5%9B%9E%E5%AE%B68.jpg?resize=497%2C497" alt="网红回家8" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家8.jpg?resize=150%2C150 150w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家8.jpg?resize=300%2C300 300w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家8.jpg?resize=70%2C70 70w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家8.jpg?resize=50%2C50 50w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家8.jpg?w=497 497w" sizes="(max-width: 497px) 100vw, 497px" data-recalc-dims="1"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E7%BD%91%E7%BA%A2%E5%9B%9E%E5%AE%B69.jpg?resize=440%2C586" alt="网红回家9" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家9.jpg?resize=225%2C300 225w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家9.jpg?w=440 440w" sizes="(max-width: 440px) 100vw, 440px" data-recalc-dims="1"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E7%BD%91%E7%BA%A2%E5%9B%9E%E5%AE%B610.jpg?resize=440%2C618" alt="网红回家10" data-recalc-dims="1"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E7%BD%91%E7%BA%A2%E5%9B%9E%E5%AE%B611.jpg?resize=366%2C633" alt="网红回家11" data-recalc-dims="1"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E7%BD%91%E7%BA%A2%E5%9B%9E%E5%AE%B612.jpg?resize=440%2C387" alt="网红回家12" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家12.jpg?resize=300%2C264 300w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家12.jpg?w=440 440w" sizes="(max-width: 440px) 100vw, 440px" data-recalc-dims="1"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E7%BD%91%E7%BA%A2%E5%9B%9E%E5%AE%B613.jpg?resize=440%2C317" alt="网红回家13" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家13.jpg?resize=300%2C216 300w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家13.jpg?w=440 440w" sizes="(max-width: 440px) 100vw, 440px" data-recalc-dims="1"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E7%BD%91%E7%BA%A2%E5%9B%9E%E5%AE%B614.jpg?resize=440%2C606" alt="网红回家14" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家14.jpg?resize=218%2C300 218w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家14.jpg?w=440 440w" sizes="(max-width: 440px) 100vw, 440px" data-recalc-dims="1"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E7%BD%91%E7%BA%A2%E5%9B%9E%E5%AE%B615.jpg?resize=356%2C633" alt="网红回家15" data-recalc-dims="1"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E7%BD%91%E7%BA%A2%E5%9B%9E%E5%AE%B616.jpg?resize=440%2C587" alt="网红回家16" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家16.jpg?resize=225%2C300 225w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家16.jpg?w=440 440w" sizes="(max-width: 440px) 100vw, 440px" data-recalc-dims="1"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E7%BD%91%E7%BA%A2%E5%9B%9E%E5%AE%B617.jpg?resize=640%2C853" alt="网红回家17" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家17.jpg?resize=225%2C300 225w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家17.jpg?w=640 640w" sizes="(max-width: 640px) 100vw, 640px" data-recalc-dims="1"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E7%BD%91%E7%BA%A2%E5%9B%9E%E5%AE%B618.jpg?resize=440%2C440" alt="网红回家18" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家18.jpg?resize=150%2C150 150w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家18.jpg?resize=300%2C300 300w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家18.jpg?resize=70%2C70 70w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家18.jpg?resize=50%2C50 50w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/网红回家18.jpg?w=440 440w" sizes="(max-width: 440px) 100vw, 440px" data-recalc-dims="1"></p>
-<p>一家三口，回家前回家后……<img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E7%BD%91%E7%BA%A2%E5%9B%9E%E5%AE%B619.jpg?resize=364%2C945" alt="网红回家19" data-recalc-dims="1"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E7%BD%91%E7%BA%A2%E5%9B%9E%E5%AE%B620.jpg?resize=364%2C945" alt="网红回家20" data-recalc-dims="1"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E7%BD%91%E7%BA%A2%E5%9B%9E%E5%AE%B621.jpg?resize=364%2C945" alt="网红回家21" data-recalc-dims="1"></p>
-<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2016. |
-<a href="https://chinadigitaltimes.net/chinese/2016/02/%E3%80%90%E9%BA%BB%E8%BE%A3%E6%80%BB%E5%B1%80%E3%80%91%E7%BD%91%E7%BA%A2-%E6%9D%91%E9%87%8C%E9%9C%80%E8%A6%81%E4%BD%A0/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/2016%E6%98%A5%E6%99%9A/?category=18271" rel="tag">2016春晚</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%9B%9E%E5%AE%B6/?category=18271" rel="tag">回家</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%98%A5%E8%8A%82/?category=18271" rel="tag">春节</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%8C%B4%E5%B9%B4%E6%98%A5%E8%8A%82/?category=18271" rel="tag">猴年春节</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BD%91%E7%BA%A2/?category=18271" rel="tag">网红</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%BF%87%E5%B9%B4/?category=18271" rel="tag">过年</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/02/%E8%87%AA%E7%94%B1%E4%BA%9A%E6%B4%B2%EF%BD%9C%E7%BB%8F%E4%BA%BA%E9%81%93%E4%B8%AD%E5%9B%BD%E6%95%91%E5%8A%A9-%E9%99%88%E6%AC%A3%E6%9C%88%E6%9D%A5%E5%88%B0%E7%BE%8E%E5%9B%BD/" target="cdt-mirror">自由亚洲｜经“人道中国”救助 陈欣月来到美国</a>
-</h2>
-<p><div><a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/a3ba755f-726f-4214-9622-f40efcd3327c.jpeg" rel="attachment wp-att-428458"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/a3ba755f-726f-4214-9622-f40efcd3327c.jpeg?w=575" alt="陈欣月（中）与张前进夫妇（张前进提供）" height="" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/a3ba755f-726f-4214-9622-f40efcd3327c.jpeg?resize=300%2C237 300w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/a3ba755f-726f-4214-9622-f40efcd3327c.jpeg?w=622 622w" sizes="(max-width: 622px) 100vw, 622px" data-recalc-dims="1"></a><p>陈欣月（中）与张前进夫妇（张前进提供）</p></div>
-<p>经美国华人“人道中国”组织救助，去年 4 月 30 日被中共以“煽动颠覆国家政权罪”和“寻衅滋事罪”逮捕入狱的四川著名民运人士陈云飞 19 岁的女儿陈欣月，成功来到美国。“人道中国”为她办好了入学手续并筹得头一年的学费和生活费，近日，陈欣月进入维吉尼亚州的一间大学，开始了她在美国的学习生活。</p>
-<p>陈云飞原为北京农业大学的学生，曾参加 89 民运。六四屠杀至今 26 年来，他坚持 89 民运的理念矢志不渝。 2007 年的六四 18 周年纪念日，陈云飞曾因在《成都晚报》上刊登“向坚强的 64 遇难者母亲致敬”的广告被当局关押，而后又因纪念赵紫阳和茉莉花革命被软禁。 2015 年 3 月 25 日，陈云飞与其他 20 多人为在 89 六四屠杀中死难的四川学生扫墓，被警察拦截带走，以“煽动颠覆国家政权”和“寻衅滋事”的罪名将其拘捕。</p>
-<p>长期被当局监控和关押的陈云飞，无法照顾自己的家庭，女儿陈欣月自小就生活在恐怖的环境中，她有极度的不安全感，甚至不敢直视陌生人的眼睛。陈欣月的处境引起“人道中国”的关注。负责救助陈欣月离开中国的“人道中国”理事张前进对记者说：“陈云飞这么多年还在坚持理念，为了把中国建成一个自由民主的国家付出了很多代价，颠沛流离，身无分文。这次在大规模抓捕中又被抓进去了，让我们对他有更多的关注。我们想到他的女儿在这种环境下肯定不会有一个好的发展，所以 就想到帮助他出来受教育，让他脱离那个专制体制。”</p>
-<p>“人道中国”在今年元旦前，为陈欣月申请学校。在 1 月下旬接到入学通知的第二天，陈欣月便飞来美国。警方发现后试图阻挠，已经来不及了。</p>
-<p>张前进表示：陈欣月到达美国时，不是新生入学的时间，学校破例接收了这位来自中国的苦难的孩子。张前进说：“那是一间很好的基督教学校，校园环境很美，是个读书的地方。那里就是一个大学城，很大，几万学生在一起，基督教的氛围很浓。我们想让她进入一个友爱的环境，对她的心灵也是一个疗伤的过程。”</p>
-<p>记者无法采访到陈欣月本人，但收到了《人道中国》主席葛洵传来的陈欣月来美国后写的一篇短文，讲述她的爸爸、妈妈和自己在中国经受的苦难。陈欣月的文章最后写道：“爸爸知道他有一天会彻底失去自由，爸爸是一个很公义好怜悯的人，但是这样的人却成为维稳监控的对象，所以我想走出去看看不同的世界，这也是到美国来学习的原因之一；之二我希望自己可以见识渊博，希望自己独立自主，有一个更好的前途，在未来的日子里让妈妈可以过上更好的生活来弥补爸爸对妈妈的亏欠。”</p>
-<p>（特约记者： CK 责编:何平）<br><strong><br>
-附陈欣月的短文：</strong></p>
-<p>从我很小的时候爸爸就开始了维权，后来经常被关押，全国各地 38 个警察局都有关押和审讯他，全国估计就他一个这么牛的了。自从他开始维权之后我们一家人时常担心害怕，他因为维权的事没有尽到一个父亲该有的责任，我一直是妈妈一个人带大的，他也没有给过抚养费之类的。</p>
-<p>在上初中时，妈妈告诉我有警察常常到我们家里来询问爸爸的情况，因为这件事周围的人都会议论纷纷，对我们家里人造成了很大的影响。</p>
-<p>有一次我在学校读书，有两个警察来接我回家，说是爸爸的朋友。朋友们都询问我关于我被带走这件事，当时还小不知道怎么回事，后来知道真相后感觉自己和普通孩子有些不一样，上课时也常常为这件事走神。再后来爸爸来我家我也看见了他脸上有被打了的淤青。</p>
-<p>爸爸常年在外维权，很少回家，他对那个国家的大爱多于我们这个小家。他没有收入，却常年为冤屈者呐喊，这些全是他自己掏钱，以至于对家庭几乎没有供给，但我知道他是爱我的，他让我到冉云飞叔叔家学古文，增长知识。</p>
-<p>爸爸知道他有一天会彻底失去自由，爸爸是一个很公义好怜悯的人，但是这样的人却成为维稳监控的对象，所以我想走出去看看不同的世界，这也是到美国来学习的原 因之一；之二我希望自己可以见识渊博，希望自己独立自主，有一个更好的前途，在未来的日子里让妈妈可以过上更好的生活来弥补爸爸对妈妈的亏欠。</p>
-<p>（“人道中国”提供）</p>
-<p><small>本文由自动聚合程序取自网络，内容和观点不代表数字时代立场</small></p>
-<p>请点击<a href="https://github.com/cdtmirrors/cdt.unblocked">这里</a>下载火狐或者Chome浏览器扩展，穿墙阅读中国数字时代网站。</p>
-<hr><p><small>© 好五倍 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2016. |
-<a href="https://chinadigitaltimes.net/chinese/2016/02/%E8%87%AA%E7%94%B1%E4%BA%9A%E6%B4%B2%EF%BD%9C%E7%BB%8F%E4%BA%BA%E9%81%93%E4%B8%AD%E5%9B%BD%E6%95%91%E5%8A%A9-%E9%99%88%E6%AC%A3%E6%9C%88%E6%9D%A5%E5%88%B0%E7%BE%8E%E5%9B%BD/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BA%BA%E9%81%93%E4%B8%AD%E5%9B%BD/?category=18271" rel="tag">人道中国</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%BC%BA%E5%9B%BD/?category=18271" rel="tag">强国</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%89%AF%E5%BF%83%E7%8A%AF/?category=18271" rel="tag">良心犯</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%99%88%E4%BA%91%E9%A3%9E/?category=18271" rel="tag">陈云飞</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%99%88%E6%AC%A3%E6%9C%88/?category=18271" rel="tag">陈欣月</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
@@ -766,7 +725,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BA%BA%E9%81%93
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://du9zdas90glfx.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d22weoaxwadxjh.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -776,5 +735,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BA%BA%E9%81%93
                 <td></td>
                 
         
-        <td><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/><a href="https://d2tnzki5qovk8o.cloudfront.net">https://d2tnzki5qovk8o.cloudfront.net</a><br/><a href="https://dgyqr055mfays.cloudfront.net">https://dgyqr055mfays.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d3l3lkinz3f56t.cloudfront.net">https://d3l3lkinz3f56t.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/><a href="https://d3l3lkinz3f56t.cloudfront.net">https://d3l3lkinz3f56t.cloudfront.net</a><br/><a href="https://dgyqr055mfays.cloudfront.net">https://dgyqr055mfays.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/></td>    </tr>
 </table>
