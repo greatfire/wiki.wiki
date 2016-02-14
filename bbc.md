@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_us_supreme_court" target="bbc-mirror">美最高法院大法官去世 谁继任引发争议</a>
+</h2>
+<p>现任美国总统奥巴马是否应该任命继任者？民主党人士表达了望能及早任命继任者的意愿。然而共和党的总统候选人呼吁大选后再提名继任者。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_pakistan_valentinesday" target="bbc-mirror">巴基斯坦总统称情人节与传统文化不符</a>
+</h2>
+<p>近年来，情人节在巴基斯坦的很多城市都很盛行，如今巴基斯坦总统侯赛因提出了劝诫，表示情人节与该国的文化没有关联，不应庆祝。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_new_zealand_quake" target="bbc-mirror">新西兰基督城发生地震造成海岸山崖坍塌</a>
 </h2>
 <p>新西兰地震监测部门报告说，星期日（2月14日）地震的震中在基督城以东大约15公里的地方，震源深度15公里。</p>
@@ -124,18 +136,6 @@
 <p>永康区维冠金龙大楼已经106死，待救9人。加上归仁区2名罹难者，地震死亡人数累计108人。</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_pope_russian_patriach_meet" target="bbc-mirror">罗马教皇与俄国东正教宗主教历史会晤</a>
-</h2>
-<p>罗马天主教会与俄国东正教分裂近千年后两教领袖首次会晤，教皇方济各与俄国东正教宗主教基利尔签署联合声明。</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_us_congress_nk_sanctions" target="bbc-mirror">美国众议院通过议案更严厉制裁朝鲜</a>
-</h2>
-<p>美国众议院几乎一致通过议案，就朝鲜的核计划、人权纪录等加强制裁该国，预料奥巴马将签署议案为法令。</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
