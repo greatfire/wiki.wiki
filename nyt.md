@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160214/c14chinahukou/" target="nyt-mirror">二孩放开了，曾经的超生“黑户”还得交罚款？</a>
+</h2>
+<p>全面开放二孩后，中国要求地方政府无条件为居民上户口，但对曾经的超生家庭而言，父母担心登记户口将导致他们被追罚超生罚款。这些罚款一直是计生部门的重要收入来源。                Andy Wong/Associated Press                北京一座为春节张灯结彩的公园。要求为所有公民上户口的推动措施引起了之前违反一胎政策的家长们的担忧。                                    How Hwee Young/European Pressphoto Agency                    北京的一座公园。一项为确保所有中国公...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/sports/20160214/c14iht-hughes/" target="nyt-mirror">去东方淘金：足球明星从欧洲向中国迁徙</a>
 </h2>
 <p>职业球员逐财富而居。欧洲曾是他们理想的目的地，也有大牌球星在职业生涯末期转战美国。而如今，中国俱乐部提供的诱人财富，正吸引更年轻、正处于巅峰的球员向中国迁徙。                Miguel Riopa/Agence France-Presse — Getty Images                上周，杰克逊·马丁内斯（左）离开西班牙的马德里竞技队，以4500万美元的价格转会到中超球队广州恒大。                伦敦——随着足球运动员不断从欧洲迁徙到中国，许多夸夸其谈已无法让人理解。在巴西球员阿莱士·特谢拉(Alex Teixeira)转会利物浦告吹，并在几天...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160213/t13well-woozy/" target="nyt-mirror">滑手机头晕，当心数码动晕症！</a>
 </h2>
 <p>人群中晕屏幕者的比例高达50%到80%，女性比男性更容易出现数码动晕症，完美主义者或雄心勃勃的人也更可能出现症状。很多人错误地将其归咎于压力、胃不适、眼睛疲劳。                Ole Spata/European Pressphoto Agency                                如果你正在观看最新的动作片中由电脑特效制作出来的混乱场面或者快速滚动智能手机的屏幕，你可能会开始觉得有点不舒服：或许是隐隐的头痛，又或许是头晕或者犯恶心。不，这并不是你吃了什么不对劲的东西的缘故。这只是21世纪的一个奇特的副作用，叫做数码动晕症(digital motio...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160213/t13bookoffutt/" target="nyt-mirror">如果你的爸爸是色情作家……</a>
-</h2>
-<p>美剧《真爱如血》《单身毒妈》的作者生前出版过370本色情著作，还有众多未发表作品。他在遗嘱中让长子负责打开并处理他书房里的东西。于是就有了这样一本奇特的回忆录。                    Sonny Figueroa/The New York Times                                                            Sandra Dyas                    克里斯·奥法特                    一个心理治疗师曾经告诉我：“家庭让我们一直有事干。”作家们可能也会说同样的话，克里斯·奥法特(Ch...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
