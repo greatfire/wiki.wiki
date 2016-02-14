@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160214_feature_deaths_in_taiwan_earthquake" target="bbc-mirror">特写：台南地震维冠大厦中的逝者</a>
+</h2>
+<p>灾难之后，一副副悲怆的画面被逐渐还原。年轻人成为死亡人数最多的群体——三分之一的遇难者年龄低于25岁。一对大学学生的遗体被发现时，他们在废墟中紧紧相拥。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_china_holiday_customer_japan" target="bbc-mirror">访日中国游客银根收紧“爆买”变异</a>
+</h2>
+<p>中国猴年春节长假落幕，不少设置了专卖柜、增添了汉语服务等的日本百货店、免税店等零售商望着中国游客的背影，纷纷叹息爆买已成“昨日黄花”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_syria_conflict_turkey_shell" target="bbc-mirror">叙利亚冲突：土耳其沙特可能派出地面部队</a>
 </h2>
 <p>土耳其总理警告称，如果YPG不从位于土耳其边境附近的空军基地撤出，土耳其将会实施报复。土耳其外长表示，正在研究和沙特一道派出地面部队的事宜。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_child_abusers_use_fb" target="bbc-mirror">BBC调查：娈童癖团伙用脸书秘密活动</a>
 </h2>
 <p>BBC记者的调查发现，娈童者用脸书小组专页可以设定为秘密的方法，互相联系和交换猥亵信息。</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_us_skorea_china_missile" target="bbc-mirror">美韩导弹防御系统“威胁中国”</a>
-</h2>
-<p>中国外长王毅促请美国放弃在韩国部署导弹防御系统，指系统“远超过朝鲜半岛的防卫需求”。</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_us_skorea_china_missile" target="bbc-mirror">美韩导弹防卫系统“威胁中国”</a>
-</h2>
-<p>中国外长王毅促请美国放弃在韩国部署导弹防御系统，指系统“远超过朝鲜半岛的防卫需求”。</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
