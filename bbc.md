@@ -45,7 +45,7 @@
 </h2>
 <p>古巴向美国归还了一枚训练用的惰性地狱火导弹。这枚导弹在2014年6月被误运至哈瓦那。两国有望于周二宣布重启哈瓦那和美国之间的商业航线。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_us_justice_scalia_dies" target="bbc-mirror">美国最高法院大法官斯卡利亚去世</a>
 </h2>
