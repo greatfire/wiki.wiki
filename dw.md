@@ -17,6 +17,88 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HvHA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：细思"鱼蛋革命"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）香港《明报》发表文章《从雨革到鱼革，公民社会的范式转移》，作者李达宁认为法治在西方不单是守法，更重要的是保护公民权利，令人民生活不受政府干预。另一个公民社会的价值是理性沟通。可惜中共完全没有退让，自由派没有办法运用公民社会的逻辑去处理问题。至此，公民社会的价值与规范也失去了现实条件。愈来愈多人对这套模式失去信心，也对这些公民价值不耐烦。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E5%B0%86%E6%97%BA%E8%A7%92%E9%AA%9A%E4%B9%B1%E5%BD%92%E5%92%8E%E4%BA%8E%E6%BF%80%E8%BF%9B%E5%88%86%E7%A6%BB%E5%88%86%E5%AD%90/a-19047857" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京将旺角骚乱归咎于“激进分离分子”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>香港中联办主任张晓明周日表示对旺角骚乱事件感到“震惊和痛心”，并对“激进分离分子”予以谴责。港首梁振英也强调，抗议者多为无业游民，不代表香港民意。 (14.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%BA%E8%A7%92%E9%AA%9A%E4%B9%B1%E5%86%8D%E6%9C%893%E4%BA%BA%E8%A2%AB%E6%8E%A7-%E5%AE%98%E5%91%98%E5%90%A6%E8%AE%A4%E6%94%BF%E6%B2%BB%E6%A3%80%E6%8E%A7/a-19043907" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">旺角骚乱再有3人被控 官员否认政治检控</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>香港警方因旺角冲突至今已拘捕65人。继37名被告出庭应讯后，周五（2月12日）又有3人出庭。香港律政司一名高官对港媒表示，"检控并无政治考量"。 (12.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%BA%E8%A7%92%E9%AA%9A%E4%B9%B1%E6%9C%AC%E5%9C%9F%E6%B4%BE%E5%8F%91%E8%A8%80%E4%BA%BA%E7%A7%B0%E5%AE%81%E4%B8%BA%E7%8E%89%E7%A2%8E/a-19043650" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">旺角骚乱：本土派发言人称“宁为玉碎”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周初发生的旺角骚乱，香港警方至今已经拘捕64人。本周四，被控“暴动罪”的37人在出庭应讯后获准保释。 此外，一名“学民思潮”成员被控参与暴动，而“本土民主前线”则发表一段其发言人录制的音频，称“宁为玉碎，不为瓦全”。 (11.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%BA%E8%A7%92%E9%AA%9A%E4%B9%B137%E4%BA%BA%E5%87%BA%E5%BA%AD%E5%BA%94%E8%AE%AF%E5%90%8E%E8%8E%B7%E5%87%86%E4%BF%9D%E9%87%8A/a-19041596" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">旺角骚乱37人出庭应讯后获准保释</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周初发生的旺角骚乱，香港警方至今已经拘捕64人。周四（2月11日），被控“暴动罪”的37人在出庭应讯后全部获准保释。 (11.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+李达宁认为，社会舆论现时几乎一致谴责暴动，连参与雨革的自由派都不例外。但那是因为大家还在用公民社会的规范去理解鱼革。骚动者而言，公民社会的运作已失效，有的不是个别的群体和议题，而是无处不在的社会矛盾。所有矛盾都是抗争的燃料，引发一次又一次的总体抗争。"在暴动的当下，所有抗争者都是一体的被压迫者，可以一体地向政府和警政系统挑战"。</p>
+<p>
+<b>反制度暴力的行动</b></p>
+<p>
+香港《苹果日报》发表评论《舆论要独立而非中立》，时评家李怡认为，旺角骚乱中，向警察掟砖头和烧垃圾桶的不是"暴徒"。这是三年来警察选择性执法与政府选择性检控，尤其是七警案、朱经纬案，所造成的社会后果。旺角事件是一次反制度暴力的行动。</p>
+<p>
+李怡认为，尽管行动中有失控的、伤及无辜的行为，尽管多数基层警察只是奉命行事，他们当中大都不是"黑警"，"但正如我们不会因为五四时学生痛打章宗祥、'火烧赵家楼'而否定五四运动，不会因为七十年代时美国学生砸碎店铺玻璃窗而否定美国民运，我们也不应该以一些污点而否定旺角反抗者的整体行为"。公正的舆论绝非中立的舆论，不是各打五十板的舆论，而是独立的舆论；公正的媒体也不是中立的媒体，而是独立的媒体。独立舆论对掌握公权力的体制，应该永远采取置疑的态度。</p>
+<p>
+<b>青年政策的失误</b></p>
+<p>
+香港网媒《立场新闻》发表评论《请坐稳，迎接更坏的明天》，作者区家麟说，梁振英治下三年多，"短短数年，仇恨滋长，培养了一群他眼中的暴徒，确实是过去几十年港督特首都无能力做到的事"。</p>
+<p>
+区家麟说，青年政策的失误，贫富之悬殊，买楼难，向上流窒息，制造大批抗争成本极低的青年人。特区政府的对策，是普教中、学习简体字，频密交流团、青少年军，摆明洗脑，只会换来几声讪笑，催生反抗的种子。</p>
+<p>
+区家麟认为，"和平抗争无用，暴力抗争死得更快，因为这个政权不放民意在眼内，也清楚知道利益能收买大部分人的心"。"旺角一次骚乱，就叫暴动；下一次，必定开枪，然后颁布紧急状态，可以明正言顺依法为所欲为"。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19048084/19034585" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19034585_401,00.jpg" alt="Hongkong Proteste" title="骚乱中的港警"></a>
+<p>骚乱中的港警</p>
+</div> <p>
+<b>充满政治计算</b></p>
+<p>
+香港《端传媒》发表文章《鱼蛋背后──有恃无恐的权谋政治》，作者刘细良认为，鱼蛋革命、鱼蛋骚乱，抑或是鱼蛋暴动，任何称呼都改变不了未来，香港大规模骚乱一触即发的形势。"梁振英认为年初一这场旺角骚乱，在任何地方都不会姑息容忍；同理，在任何一个正常的地方，都不能容忍姑息一个以政治斗争挂帅，以制造人民内部矛盾为管治手法的行政首长"。</p>
+<p>
+刘细良说，在占领运动后，梁应该要放弃斗争，同青年和解，但他最大的动作反而是拉高矛盾。港独本来不成气候，反被批得气势高涨。须知香港青年激进化并非受港独信念驱动，而是对内地及梁振英的管治手段不满，不满中港矛盾出现时政府总是站在内地一边谴责香港人，也厌倦共产党那套爱国民族主义维稳手法。打港独同时暴露出梁充满政治计算及谋略；他需要树立政治斗争的敌人，捧出一个港独危机。</p>
+<p>
+<em>[摘编自其它媒体，不代表德国之声观点]</em></p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HvFM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">去年阿富汗伤亡平民人数达到历史最高</a>
 </h2>
 <p>
@@ -989,37 +1071,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HuQJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：惧怕崩溃</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）原计划的缤纷演出最终却只留下一场外交羞辱。去年12月，朝鲜当权者金正恩派出朝鲜牡丹峰女子乐团赴华演出。她们的任务是：进行一场象征中朝两国关系回暖的表演。然而，抵京后，乐团成员又突然收拾行李、打道回府。演出就这样泡汤了。背后的具体原因至今依旧不明。一时间，各种谣言四起：有人说中朝双方在一首反美歌曲的歌词上无法达成一致，也有人说中国不满朝鲜的氢弹威胁等等。总之，这些朝鲜姑娘突然离境的举动对北京而言无疑是一记外交耳光。</p>
-<p>
-上述事件只是一个用来说明目前中朝两国关系有多差的小例子。过去几年里，中国再三明确表示反对朝鲜的核计划。朝鲜最新发射远程火箭后，北京称，此举只会导致半岛形势进一步紧张升级。1月初，朝鲜宣称其成功进行氢弹试验后，中国外交部强调，中国"坚决反对"核试验，并召见了朝鲜大使。中朝政治关系降至低点。之前的"兄弟情谊"显然已所剩无几。</p>
-<p>
-<b>中国能够进一步施压</b></p>
-<p>
-但是这意味着中国没有办法对朝鲜施压了吗？答案是否定的。因为可以肯定的是：朝鲜在经济上依赖中国。中国海关总署的数据显示，2015年前11个月，中国向朝鲜出口了约17万6000吨石油以及逾2300万吨谷物。如果中国冻结两国贸易往来，则可能会将朝鲜推向衰竭的边缘，甚至导致崩溃。这也正是问题所在。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-19044807/18376324" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18376324_404,00.jpg" alt="Bilsky Philipp Kommentarbild App" title="Philipp Bilsky"></a>
-<p>Philipp Bilsky</p>
-</div>
-<p>因为北京只会对少数几种情况如此担心，其中一种就是朝鲜政权崩塌。原因有两点：一方面，朝鲜崩溃将导致数百万难民涌入中国东北--由此引发难以估计的经济和社会后果；另一方面，朝鲜半岛可能统一，韩美可能会直接在中国边境附近驻军，这在北京看来将是一场地缘政治的噩梦。</p>
-<p>
-<b>其它担心</b></p>
-<p>
-北京当然不想在自家门后看到军备竞赛。从中国政府的角度不难看出：平壤完全放弃核武器的可能性很小--即使面临经济压力。而且，朝鲜加强军备并不是针对中国，而是针对美国、韩国和日本，因此应该会令华盛顿、首尔和东京的政治家寝食难安。但面对朝鲜半岛统一、百万难民涌入带来的中国眼中的地缘噩梦，中国则必须要孤身应对。只要这一后果对北京而言更具灾难性，中国对平壤的态度应该也不会发生什么变化。</p>
-<p>
-<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
