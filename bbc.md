@@ -21,13 +21,13 @@
 </h2>
 <p>灾难之后，一副副悲怆的画面被逐渐还原。年轻人成为死亡人数最多的群体——三分之一的遇难者年龄低于25岁。一对大学学生的遗体被发现时，他们在废墟中紧紧相拥。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_china_holiday_customer_japan" target="bbc-mirror">访日中国游客银根收紧“爆买”变异</a>
 </h2>
 <p>中国猴年春节长假落幕，不少设置了专卖柜、增添了汉语服务等的日本百货店、免税店等零售商望着中国游客的背影，纷纷叹息爆买已成“昨日黄花”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_syria_conflict_turkey_shell" target="bbc-mirror">叙利亚冲突：土耳其沙特可能派出地面部队</a>
 </h2>
