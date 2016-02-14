@@ -27,7 +27,7 @@
 </h2>
 <p>近年来，情人节在巴基斯坦的很多城市都很盛行，如今巴基斯坦总统侯赛因提出了劝诫，表示情人节与该国的文化没有关联，不应庆祝。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_new_zealand_quake" target="bbc-mirror">新西兰基督城发生地震造成海岸山崖坍塌</a>
 </h2>
