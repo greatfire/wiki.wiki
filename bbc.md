@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160214_zhouxiaochuan_rmb" target="bbc-mirror">中国中央银行行长谴责投机力量瞄准中国</a>
+</h2>
+<p>中国中央银行行长周小川表示，从基本面看人民币不具备持续贬值的基础，并不会让国际投机力量主导市场情绪。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160214_uk_viola_beach_crash" target="bbc-mirror">英国Viola Beach乐队全体成员在瑞典车祸身亡</a>
 </h2>
 <p>事故发生在瑞典首都斯德哥尔摩附近一条公路的一座桥梁上，当时桥面张开，以便让桥下运河中的船只通过，遇难者乘坐的汽车坠入了这个张开的缝隙。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160213_hongkong_arson" target="bbc-mirror">香港连发两起“纵火案” 青衣码头数十辆车被毁</a>
 </h2>
 <p>香港先后发生两宗垃圾桶火警案，其中一宗列纵火案处理。青衣货柜码头一停车场13日凌晨起火，引致约30辆车烧毁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160213_hongkong_disciplined_services_announcement" target="bbc-mirror">香港纪律部队首长集体谴责旺角冲突</a>
-</h2>
-<p>香港纪律部队首长周五发表联合声明，对旺角冲突“予以最严厉的谴责”，及“全力支持”警方执法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
