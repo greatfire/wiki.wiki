@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_syria_turkey_kurds" target="bbc-mirror">叙利亚指责土耳其轰炸“侵犯主权”</a>
+</h2>
+<p>叙利亚说，土耳其向库尔德武装在叙利亚境内控制的阵地展开轰炸侵犯了叙利亚主权，并呼吁联合国安理会采取行动。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_israel_palestine_attack" target="bbc-mirror">以色列打死巴勒斯坦青少年“攻击者”</a>
+</h2>
+<p>以色列官员说，以色列军警在西岸开枪打死试图袭击以方安全部队的三名巴勒斯坦青少年。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160214_uk_britons_held" target="bbc-mirror">希腊警方逮捕藏匿大量枪支的英国人</a>
 </h2>
 <p>希腊警方称，他们在希腊东北部逮捕了三名涉嫌向土耳其走私枪支和军火的嫌疑人。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>联合国派驻阿富汗的小组称，2015年在阿富汗冲突中死伤的平民数量激增，并创下历史最高纪录。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_korea_kaesong_nuclear" target="bbc-mirror">韩国：朝鲜将开城收入七成用发展核武</a>
 </h2>
@@ -57,7 +69,7 @@
 </h2>
 <p>事故发生在瑞典首都斯德哥尔摩附近一条公路的一座桥梁上，当时桥面张开，以便让桥下运河中的船只通过，遇难者乘坐的汽车坠入了这个张开的缝隙。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_us_supreme_court" target="bbc-mirror">美最高法院大法官去世 谁继任引发争议</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_brazil_zika_virus" target="bbc-mirror">兹卡病毒：巴西出动军队投入防疫</a>
 </h2>
 <p>巴西派遣20多万军人到全国各地宣导民众兹卡病毒防疫工作，总统罗塞夫表示兹卡疫情不会危害到今年8月的里约奥运。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_india_afghan_birthday_gaff" target="bbc-mirror">莫迪弄错阿富汗总统生日成“国际笑谈”</a>
-</h2>
-<p>印度总理莫迪错信推特，好心向阿富汗总统祝寿反而导致“国际笑谈”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160213_us_uk_eu_kerry" target="bbc-mirror">美国：希望英国留在强大的欧盟内部</a>
-</h2>
-<p>美国国务卿克里在慕尼黑的一次国际安全会议上，针对英国脱欧公投阐明态度。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
