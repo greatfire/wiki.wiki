@@ -129,7 +129,7 @@
 </h2>
 <p>美国众议院几乎一致通过议案，就朝鲜的核计划、人权纪录等加强制裁该国，预料奥巴马将签署议案为法令。</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_child_abusers_use_fb" target="bbc-mirror">BBC调查：娈童癖团伙用脸书秘密活动</a>
 </h2>
