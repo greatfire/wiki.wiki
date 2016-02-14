@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_world_afghan_civilian_casualties" target="bbc-mirror">阿富汗平民死伤数量去年“创史上最高”</a>
+</h2>
+<p>联合国派驻阿富汗的小组称，2015年在阿富汗冲突中死伤的平民数量激增，并创下历史最高纪录。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_korea_kaesong_nuclear" target="bbc-mirror">韩国：朝鲜将开城收入七成用发展核武</a>
 </h2>
 <p>韩国政府14日指出，朝鲜将开城工业园区内收入当中的70%用于发展核武器、购买奢侈品等。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_korea_kaesong_nuclear" target="bbc-mirror">韩国：朝鲜将开城收入七成用于发展核武</a>
+</h2>
+<p>韩国政府14日指出，朝鲜将开城工业园区内收入当中的70%用于发展核武器、购买奢侈品等。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160214_zhouxiaochuan_rmb" target="bbc-mirror">中国中央银行行长谴责投机力量瞄准中国</a>
 </h2>
@@ -39,7 +51,7 @@
 </h2>
 <p>现任美国总统奥巴马是否应该任命继任者？民主党人士表达了望能及早任命继任者的意愿。然而共和党的总统候选人呼吁大选后再提名继任者。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_pakistan_valentinesday" target="bbc-mirror">巴基斯坦总统称情人节与传统文化不符</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>最新研究显示，全球每年550万人死于空气污染导致的疾病；中国数字160万排第一。</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_koreas_kaesong_analysis" target="bbc-mirror">国际纵横：波折重重的开城工业园区</a>
-</h2>
-<p>象征半岛政经和解的开城工业园区在最近朝鲜氢弹、导弹危机中再度遭遇关闭命运。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_north_korea_halt_search_japan_abductee" target="bbc-mirror">朝鲜宣布停止搜寻“绑架问题”所涉日本人员</a>
-</h2>
-<p>在日本因朝鲜发射火箭启动对朝新一轮制裁后，平壤已经宣布中止朝日双方关于调查被绑架日本人员的协议。</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
