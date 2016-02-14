@@ -69,7 +69,7 @@
 </h2>
 <p>灾难之后，一副副悲怆的画面被逐渐还原。年轻人成为死亡人数最多的群体——三分之一的遇难者年龄低于25岁。一对大学学生的遗体被发现时，他们在废墟中紧紧相拥。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_china_holiday_customer_japan" target="bbc-mirror">访日中国游客银根收紧“爆买”变异</a>
 </h2>
