@@ -27,7 +27,7 @@
 </h2>
 <p>事故发生在瑞典首都斯德哥尔摩附近一条公路的一座桥梁上，当时桥面张开，以便让桥下运河中的船只通过，遇难者乘坐的汽车坠入了这个张开的缝隙。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_us_supreme_court" target="bbc-mirror">美最高法院大法官去世 谁继任引发争议</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中国猴年春节长假落幕，不少设置了专卖柜、增添了汉语服务等的日本百货店、免税店等零售商望着中国游客的背影，纷纷叹息爆买已成“昨日黄花”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_syria_conflict_turkey_shell" target="bbc-mirror">叙利亚冲突：土耳其沙特可能派出地面部队</a>
 </h2>
