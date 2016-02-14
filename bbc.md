@@ -21,7 +21,7 @@
 </h2>
 <p>土耳其总理警告称，如果YPG不从位于土耳其边境附近的空军基地撤出，土耳其将会实施报复。土耳其外长表示，正在研究和沙特一道派出地面部队的事宜。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_cuba_return_us_missile" target="bbc-mirror">古巴归还美国地狱火导弹 曾被法航运至哈瓦那</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>巴西派遣20多万军人到全国各地宣导民众兹卡病毒防疫工作，总统罗塞夫表示兹卡疫情不会危害到今年8月的里约奥运。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_india_afghan_birthday_gaff" target="bbc-mirror">莫迪弄错阿富汗总统生日成“国际笑谈”</a>
 </h2>
