@@ -27,7 +27,7 @@
 </h2>
 <p>台湾台南市长赖清德周六（2月13日）表示，倒塌的维冠金龙大楼找到了最后一名罹难者的遗体，搜救任务告一段落。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_brazil_zika_virus" target="bbc-mirror">兹卡病毒：巴西出动军队投入防疫</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>英国主要报章之一《独立报》及《星期日独立报》的母公司ESI媒体集团宣布，将在3月底停止发行和印刷这两份报纸。</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_schengen_greece_ultimatum" target="bbc-mirror">申根区向希腊发布限制移民最后期限</a>
 </h2>
