@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_us_justice_scalia_dies" target="bbc-mirror">美国最高法院大法官斯卡利亚去世</a>
+</h2>
+<p>美国最高法院在职期间最长的大法官斯卡利亚在得克萨斯州西部一处度假牧场逝世，享寿79岁。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_mexico_pope_visit" target="bbc-mirror">教皇方济各访问墨西哥呼吁打击毒品</a>
 </h2>
 <p>教皇方济各开始在墨西哥访问，他表示，墨西哥天主教会必须采取实际行动来对付毒品走私。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160212_uk_press_independent_cease" target="bbc-mirror">英国《独立报》及《星期日独立报》将停刊</a>
 </h2>
 <p>英国主要报章之一《独立报》及《星期日独立报》的母公司ESI媒体集团宣布，将在3月底停止发行和印刷这两份报纸。</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_schengen_greece_ultimatum" target="bbc-mirror">申根区向希腊发布限制移民最后期限</a>
-</h2>
-<p>申根区协议国要求希腊在三个月内管控住移民潮，否则将允许协议国自行关闭边届。</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
