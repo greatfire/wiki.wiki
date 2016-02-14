@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_korea_kaesong_nuclear" target="bbc-mirror">韩国：朝鲜将开城收入七成用发展核武</a>
+</h2>
+<p>韩国政府14日指出，朝鲜将开城工业园区内收入当中的70%用于发展核武器、购买奢侈品等。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160214_zhouxiaochuan_rmb" target="bbc-mirror">中国中央银行行长谴责投机力量瞄准中国</a>
 </h2>
 <p>中国中央银行行长周小川表示，从基本面看人民币不具备持续贬值的基础，并不会让国际投机力量主导市场情绪。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_north_korea_halt_search_japan_abductee" target="bbc-mirror">朝鲜宣布停止搜寻“绑架问题”所涉日本人员</a>
 </h2>
 <p>在日本因朝鲜发射火箭启动对朝新一轮制裁后，平壤已经宣布中止朝日双方关于调查被绑架日本人员的协议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160213_hongkong_arson" target="bbc-mirror">香港连发两起“纵火案” 青衣码头数十辆车被毁</a>
-</h2>
-<p>香港先后发生两宗垃圾桶火警案，其中一宗列纵火案处理。青衣货柜码头一停车场13日凌晨起火，引致约30辆车烧毁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
