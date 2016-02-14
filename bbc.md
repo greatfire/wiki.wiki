@@ -27,7 +27,7 @@
 </h2>
 <p>奥巴马敦促普京停止空袭叙利亚反对力量，普京强调建立打击恐怖主义共同阵线、俄美国防部建立工作关系的重要性。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_world_afghan_civilian_casualties" target="bbc-mirror">阿富汗平民死伤数量去年“创史上最高”</a>
 </h2>
