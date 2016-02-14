@@ -27,7 +27,7 @@
 </h2>
 <p>教皇方济各开始在墨西哥访问，他表示，墨西哥天主教会必须采取实际行动来对付毒品走私。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160213_taiwan_earthquake_rescue_over" target="bbc-mirror">台湾地震：罹难者遗体全数找到搜救完毕</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>中国有些部门对处分决定打折扣执行，这是对国家法律规定的漠视，是对党纪政纪威严性的亵渎。处分决定并非买卖，毫无私情可言，谈何折扣？</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160212_uk_press_independent_cease" target="bbc-mirror">英国《独立报》及《星期日独立报》将停刊</a>
 </h2>
