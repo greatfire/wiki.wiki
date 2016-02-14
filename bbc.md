@@ -21,7 +21,7 @@
 </h2>
 <p>教皇方济各开始在墨西哥访问，他表示，墨西哥天主教会必须采取实际行动来对付毒品走私。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160213_taiwan_earthquake_rescue_over" target="bbc-mirror">台湾地震：罹难者遗体全数找到搜救完毕</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美国国务卿克里在慕尼黑的一次国际安全会议上，针对英国脱欧公投阐明态度。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_syria_france_russia_bombing" target="bbc-mirror">法国要求俄国在叙停止“轰炸平民”</a>
 </h2>
