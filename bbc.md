@@ -45,7 +45,7 @@
 </h2>
 <p>中国中央银行行长周小川表示，从基本面看人民币不具备持续贬值的基础，并不会让国际投机力量主导市场情绪。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160214_uk_viola_beach_crash" target="bbc-mirror">英国Viola Beach乐队全体成员在瑞典车祸身亡</a>
 </h2>
