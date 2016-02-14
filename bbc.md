@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160214_uk_britons_held" target="bbc-mirror">希腊警方逮捕藏匿大量枪支的英国人</a>
+</h2>
+<p>希腊警方称，他们在希腊东北部逮捕了三名涉嫌向土耳其走私枪支和军火的嫌疑人。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_syria_us_russia" target="bbc-mirror">奥巴马与普京电话商讨叙利亚危机</a>
 </h2>
 <p>奥巴马敦促普京停止空袭叙利亚反对力量，普京强调建立打击恐怖主义共同阵线、俄美国防部建立工作关系的重要性。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160213_us_uk_eu_kerry" target="bbc-mirror">美国：希望英国留在强大的欧盟内部</a>
 </h2>
 <p>美国国务卿克里在慕尼黑的一次国际安全会议上，针对英国脱欧公投阐明态度。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_syria_france_russia_bombing" target="bbc-mirror">法国要求俄国在叙停止“轰炸平民”</a>
-</h2>
-<p>法国总理罕见指责俄国停止轰炸叙利亚“平民”和平关键；俄国总理则不以为然。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
