@@ -39,7 +39,7 @@
 </h2>
 <p>古巴向美国归还了一枚训练用的惰性地狱火导弹。这枚导弹在2014年6月被误运至哈瓦那。两国有望于周二宣布重启哈瓦那和美国之间的商业航线。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_us_justice_scalia_dies" target="bbc-mirror">美国最高法院大法官斯卡利亚去世</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>教皇方济各开始在墨西哥访问，他表示，墨西哥天主教会必须采取实际行动来对付毒品走私。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160213_taiwan_earthquake_rescue_over" target="bbc-mirror">台湾地震：罹难者遗体全数找到搜救完毕</a>
 </h2>
