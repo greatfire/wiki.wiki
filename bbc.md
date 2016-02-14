@@ -21,7 +21,7 @@
 </h2>
 <p>土耳其总理警告称，如果YPG不从位于土耳其边境附近的空军基地撤出，土耳其将会实施报复。土耳其外长表示，正在研究和沙特一道派出地面部队的事宜。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_cuba_return_us_missile" target="bbc-mirror">古巴归还美国地狱火导弹 曾被法航运至哈瓦那</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>BBC记者的调查发现，娈童者用脸书小组专页可以设定为秘密的方法，互相联系和交换猥亵信息。</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160212_us_skorea_china_missile" target="bbc-mirror">美韩导弹防御系统“威胁中国”</a>
 </h2>
