@@ -17,6 +17,63 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HvKl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜挪用开城外汇搞核试验</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）开城工业园区在韩朝分界线朝鲜一侧，离韩国首都首尔只有50公里。这个合营园区里54000名朝鲜员工分别受雇于120家韩国中小型企业。上周，首尔宣布作为对朝鲜发射远程导弹的报复而关闭开城工业园。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%9C%A8%E9%9F%A9%E5%9B%BD%E5%A2%9E%E5%8A%A0%E9%83%A8%E7%BD%B2%E7%88%B1%E5%9B%BD%E8%80%85%E5%AF%BC%E5%BC%B9/a-19046658" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国在韩国增加部署爱国者导弹</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在朝鲜进行核试验并发射远程火箭后，美国众议会通过新制裁朝鲜法案，五角大楼则决定增加在韩国的“爱国者”导弹部署。美韩还计划就部署“萨德”反导系统事宜展开讨论。中国外长王毅批评美国此举是“司马昭之心，路人皆知”。 (13.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%9F%A9%E6%9C%9D%E5%85%B3%E7%B3%BB%E7%B4%A7%E5%BC%A0-%E5%BC%80%E5%9F%8E%E5%B7%A5%E4%B8%9A%E5%9B%AD%E5%86%8D%E5%8F%97%E4%BC%A4/a-19044161" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">韩朝关系紧张 开城工业园再"受伤"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>朝鲜半岛紧张局势加剧。韩国称朝鲜应承担关闭开城工业园后果，并向对方发出不要损坏工业园区机械设备的警告。此前，平壤驱逐了园区内所有韩方人员并冻结了韩国公司的资产。 (12.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BC%80%E5%9F%8E%E5%B7%A5%E4%B8%9A%E5%9B%AD%E5%8F%98%E5%86%9B%E7%AE%A1%E5%8C%BA-%E9%9F%A9%E6%96%B9%E4%BA%BA%E5%91%98%E9%81%AD%E9%A9%B1%E9%80%90/a-19042376" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">开城工业园变“军管区” 韩方人员遭驱逐</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在韩国周三决定中止开城工业园区的运行后，朝鲜于周四宣布，驱逐工业园区内的所有韩方人员，同时称韩方叫停开城工业园的行为相当于“宣战”。 (11.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+周日韩国统一部发布一份声明说，自2004年开城工业园区成立以来，韩国向朝鲜雇员共支付了5.6亿美元的工资，但其中大约70%的资金被北方用来研发核弹、火箭，或者将之用于购买奢侈品。但这份声明没有详细说明"70%"这一数据是怎么得出来的。</p>
+<p>
+声明说，开城工业园里的朝鲜工人不是直接得到工资，因此这笔钱可以被扣押或挪用。开城园区的工资是以美元支付给朝鲜政府，他们可以轻易挪动，而发给工人的不过是朝鲜国内货币以及购物券。</p>
+<p>
+韩国宣布关闭开城工业区后，平壤宣布将"军管"该区并没收韩国公司的所有财务，同时勒令韩国公司的经理立刻离开朝鲜。</p>
+<p>
+当年启动开城工业园区时，韩朝两国的关系还处在相对平稳的年月，园区的思路是利用北方廉价的劳动力以及南方的资金和技术，而它是两国迄今以来很少的几个合作项目之一。</p>
+<p>
+朝鲜在年初进行了核试验以及后来发射了被广泛认为以卫星为幌子的远程火箭之后，韩国对两国关系的改善感到绝望并希望能以实际行动对北方施压。当然，关闭开城园区能够对朝鲜构成打击，但它不会对平壤的经济命脉形成致命打击，该国的主要外汇收入从同中国的贸易中得到。</p>
+<p>
+这不是开城工业园区的第一次关闭，上次是在2013年，即朝鲜进行了第3次核试验后两国关系恶化，北方主动撤出了开城区的工人而导致关闭。5个月后，园区又重新开放。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HvKU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马普京通电话 讨论叙利亚停火</a>
 </h2>
 <p>
@@ -48,7 +105,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HvHA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：细思"鱼蛋革命"</a>
 </h2>
@@ -130,7 +187,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HvFM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">去年阿富汗伤亡平民人数达到历史最高</a>
 </h2>
@@ -1038,29 +1095,6 @@ rechts
 
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HuTO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">乔治·克鲁尼拜访默克尔谈难民危机</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在柏林电影节开幕之前，克鲁尼就公开表示，非常愿意与默克尔会晤。对于他来说，与德国总理就难民政策进行交流是非常重要的一件事。"我完全赞同她的政策"，克鲁尼在周四晚的电影节红毯仪式上说，这个世界目前有太多的问题--尤其是美国，应该为解决这些问题作出更多的贡献。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19044998/19044037" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19044037_401,00.jpg" alt="Berlinale 2016 George Clooney" title="克鲁尼和夫人携手走上柏林电影节红毯"></a>
-<p>克鲁尼和夫人携手走上柏林电影节红毯</p>
-</div> <p>
-周五上午，克鲁尼携夫人阿玛尔共同在总理府参加了持续大约40分钟的会谈。主要话题包括怎样动员其它国家更多地参与解决难民危机的努力。</p>
-<p>
-克鲁尼这次来到柏林不只是为了宣传自己主演的《凯撒万岁！》。除了拜访总理府之外，他还计划参观一座难民营。克鲁尼曾多次因为积极参与社会慈善事业而受到表彰。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
