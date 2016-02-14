@@ -30,7 +30,7 @@
 
 </p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hv5D?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国对默克尔的难民政策说“不”</a>
 </h2>
