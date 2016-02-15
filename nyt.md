@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160215/t15cubafilm/" target="nyt-mirror">好莱坞递出橄榄枝，古巴本土电影人喜忧参半</a>
+</h2>
+<p>美国颁布新规，允许美国人在古巴拍摄电影，这为面临困境的古巴电影业带来了机遇。不过，一些本土独立电影人担忧好莱坞专注于商业大制作，缺乏对国内现实题材的关注。                Desmond Boylan/Associated Press                演员唐·钱德尔，右，在哈瓦那一家咖啡馆外拍摄《谎言屋》。                                    Desmond Boylan/Associated Press                    左起，演员本·施瓦茨、克里斯汀·贝尔和唐·钱德尔在街头和孩子们踢足球。他们正在哈瓦那拍摄S...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160215/c15ranch/" target="nyt-mirror">大法官斯卡利亚的最后一日</a>
 </h2>
 <p>去世前一天，斯卡利亚应邀参加了在德州西部牧场举行的周末聚会，他旁观了打猎，出席了酒会和晚宴，“十分愉快，十分热情友善”。第二天上午，牧场主人发现了他的遗体。                Charles Rex Arbogast/Associated Press                                休斯顿——周六早上8点半，约翰·B·波因德克斯特(John B. Poindexter)敲响最高法院大法官安东宁·斯卡利亚(Justice Antonin)在席博罗溪牧场(Cibolo Creek Ranch)的房门，但里面无人回应。那时牧场的主人波因德克斯特并没有在意。或...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160214/c14db-chinaexodus/" target="nyt-mirror">中国资本外流愈演愈烈，人民币再遇考验</a>
 </h2>
 <p>随着中国经济走势低迷，许多富裕家庭通过“蚂蚁搬家”等手段将资产转移出境。资本外流给人民币带来显著压力，政府已开始加强管控，如限制购买海外保险等。                Kim Kyung-Hoon/Reuters                工人们在清洁北京一家国有银行的窗子。                香港——随着中国经济走势低迷，富裕家庭担心人民币贬值，自己的存款价值缩水，正越来越多地试图将巨款转移出境。为了不违反中国的现金管制规定，一些人让朋友或家庭成员携带或汇款5万美元出境，这是中国规定的年度上限。100人一年可以转移500万美元到海外。这种做法被称为“smurfing”...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160214/c14dotearth-new-study/" target="nyt-mirror">空气污染造成中国印度数百万人死亡</a>
-</h2>
-<p>最新报告显示，2013年空气污染导致550万人过早死亡。中国死亡人数约160万，印度约140万。煤炭和柴草牛粪分别是两国主要污染源。                Institute for Health Metrics & Evaluation                这张地图显示了2013年空气污染造成的死亡人数分布。在中国，主要问题是燃煤电厂导致的城市空气污染。在印度，主要问题是烹饪和取暖用火产生的烟尘。                关于“全球疾病负担”的最新报告发现，在2013年，空气污染导致550万人过早死亡，中国和印度加起来占了全球总数的一半以上，其中中国略高于印度。这项研...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
