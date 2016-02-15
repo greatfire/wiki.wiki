@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/02/160215_viewpoint_love_story" target="bbc-mirror">读者来稿：我的爱情故事</a>
+</h2>
+<p>面对父母的“审讯”，她很快就“招供”了。她的父母得知我的家庭和个人情况之后，坚决表示反对，理由是我配不上她......</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160215_uk_press" target="bbc-mirror">英媒：杨继绳被禁领奖·汇丰总部不搬家</a>
 </h2>
 <p>英国主流媒体关注中国作家杨继绳无法赴美领奖；汇丰控股集团决定不把总部搬到香港。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>澳大利亚警方破获一起重大毒品走私案，截获价值10亿澳元的冰毒，逮捕一名中国男子和3名香港居民。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160215_cr_ai_weiwei_arts" target="bbc-mirror">点评中国：艾未未蹩脚的行为艺术</a>
 </h2>
@@ -125,15 +131,9 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_korea_kaesong_nuclear" target="bbc-mirror">韩国：朝鲜将开城收入七成用于发展核武</a>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_korea_kaesong_nuclear" target="bbc-mirror">韩国：暂停开城工业区运作以减轻安全担忧</a>
 </h2>
-<p>韩国政府14日指出，朝鲜将开城工业园区内收入当中的70%用于发展核武器、购买奢侈品等。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160214_zhouxiaochuan_rmb" target="bbc-mirror">中国中央银行行长谴责投机力量瞄准中国</a>
-</h2>
-<p>中国中央银行行长周小川表示，从基本面看人民币不具备持续贬值的基础，并不会让国际投机力量主导市场情绪。</p>
+<p>韩国统一部部长洪容杓表示，“朝鲜只会持续加强武器研发，而我们要采取果断行动来减轻人民对于国家安全的担忧。”</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
