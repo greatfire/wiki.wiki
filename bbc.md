@@ -21,7 +21,7 @@
 </h2>
 <p>叙利亚说，土耳其向库尔德武装在叙利亚境内控制的阵地展开轰炸侵犯了叙利亚主权，并呼吁联合国安理会采取行动。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_israel_palestine_attack" target="bbc-mirror">以色列打死巴勒斯坦青少年“攻击者”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国中央银行行长周小川表示，从基本面看人民币不具备持续贬值的基础，并不会让国际投机力量主导市场情绪。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160214_uk_viola_beach_crash" target="bbc-mirror">英国Viola Beach乐队全体成员在瑞典车祸身亡</a>
 </h2>
