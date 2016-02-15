@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160215_cr_ai_weiwei_arts" target="bbc-mirror">点评中国：艾未未蹩脚的行为艺术</a>
+</h2>
+<p>艾未未如此不加思索地作秀抗议，导致一个已因难民问题焦头烂额的北欧小国，受到世界不公正的误解、遭受不合理的谴责。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160215_coc_chunyun_chengguan" target="bbc-mirror">大家谈中国：城管变身“雷锋侠”折射出什么？</a>
 </h2>
 <p>过去城管都是“躺枪”的表率，这次春运难得上了一次头条，居然还给扣上“雷锋侠”的帽子，确实令人摸不着头脑。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160214_uk_viola_beach_crash" target="bbc-mirror">英国Viola Beach乐队全体成员在瑞典车祸身亡</a>
 </h2>
 <p>事故发生在瑞典首都斯德哥尔摩附近一条公路的一座桥梁上，当时桥面张开，以便让桥下运河中的船只通过，遇难者乘坐的汽车坠入了这个张开的缝隙。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_us_supreme_court" target="bbc-mirror">美最高法院大法官去世 谁继任引发争议</a>
-</h2>
-<p>现任美国总统奥巴马是否应该任命继任者？民主党人士表达了望能及早任命继任者的意愿。然而共和党的总统候选人呼吁大选后再提名继任者。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
