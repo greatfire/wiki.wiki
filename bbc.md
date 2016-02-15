@@ -33,7 +33,7 @@
 </h2>
 <p>来自欧洲钢铁行业数以千计的工人在布鲁塞尔举行集会游行，抗议中国的低价钢铁产品倾销到欧洲市场。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160215_taiwan_earthquake" target="bbc-mirror">台湾政府机关降半旗哀悼地震罹难者</a>
 </h2>
