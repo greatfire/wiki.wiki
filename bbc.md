@@ -75,7 +75,7 @@
 </h2>
 <p>现任美国总统奥巴马是否应该任命继任者？民主党人士表达了望能及早任命继任者的意愿。然而共和党的总统候选人呼吁大选后再提名继任者。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_pakistan_valentinesday" target="bbc-mirror">巴基斯坦总统称情人节与传统文化不符</a>
 </h2>
