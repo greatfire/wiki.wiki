@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160215_coc_chunyun_chengguan" target="bbc-mirror">大家谈中国：城管变身“雷锋侠”折射出什么？</a>
+</h2>
+<p>过去城管都是“躺枪”的表率，这次春运难得上了一次头条，居然还给扣上“雷锋侠”的帽子，确实令人摸不着头脑。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160215_fooc_saudi_arabia" target="bbc-mirror">记者来鸿：沙特梦打造出华美“鬼城”？</a>
 </h2>
 <p>投入巨资打造具有国际意义的经济城。但目前，城内似乎已有烂尾工程、居民寥寥无几。油价暴跌加文化挑战，沙特梦充满不定性。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_japan_economy_shake_abeconomics" target="bbc-mirror">观察：日本经济负增长压坏“安倍经济学”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_pakistan_valentinesday" target="bbc-mirror">巴基斯坦总统称情人节与传统文化不符</a>
 </h2>
 <p>近年来，情人节在巴基斯坦的很多城市都很盛行，如今巴基斯坦总统侯赛因提出了劝诫，表示情人节与该国的文化没有关联，不应庆祝。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_new_zealand_quake" target="bbc-mirror">新西兰基督城发生地震造成海岸山崖坍塌</a>
-</h2>
-<p>新西兰地震监测部门报告说，星期日（2月14日）地震的震中在基督城以东大约15公里的地方，震源深度15公里。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
