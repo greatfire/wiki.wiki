@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_us_elections_bush_brothers" target="bbc-mirror">美国前总统小布什亲自出马力挺弟弟杰布</a>
+</h2>
+<p>虽然小布什在美国是一个争议人物，但他与其也曾担任过美国总统的父亲都曾在南卡罗来纳州赢得过初选。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160215_cant_artandculture_audio" target="bbc-mirror">节目重温：环宇风情（粤语）</a>
 </h2>
 <p>节目重温：环宇风情（粤语）</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_japan_economy_shake_abeconomics" target="bbc-mirror">观察：日本经济负增长压坏“安倍经济学”</a>
 </h2>
 <p>今年1月日本央推出负利率政策，东京股市伴随世界经济多种忧虑因素暴跌，令“安倍经济学已结束”的看法扩大到政界。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160215_stiglitz_china_stock_market" target="bbc-mirror">斯蒂格利茨：中国应重新设计熔断机制</a>
-</h2>
-<p>“（中国的）熔断机制的问题是，两个熔断阀值太过靠近彼此了，你一旦触发了其中一个，每个人都认为另一个也将被触发。”</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
