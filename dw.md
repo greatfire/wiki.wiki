@@ -17,6 +17,91 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hviw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国在柏林的“逐熊”力作</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在电影落幕后雷鸣般的掌声中，备受感动的导演桃丽丝·多利带领着她的主创人员登上了柏林动物园电影宫（Zoopalast）历史悠久的舞台。观众的喝彩声依旧持续不断。不是每一部在此次第66届柏林电影节上映的参赛影片都能够如此受到观众的热忱欢迎。多利的影片被安排在柏林电影节的全景单元（Panorama）展映，这也是许多艺术电影公映前小试牛刀的地方。现在，观众的初步反应让人们有理由期待影片3月份上映后的表现。</p>
+<p>
+《来自福岛的问候》（Grüße aus Fukushima）是继多利2008年推出获奖影片《樱花盛开》（Hanami - Kirschblüten）之后，重返日本的又一力作。但是，她如今这部新作品的格调已经发生改变，变得更为粗旷。由托马斯（Rosalie Thomass）扮演的德国年轻人马莉于2011年海啸核难后前往福岛，目的是通过"小丑来帮忙"（Clowns4Help）这一项目给那里流离失所的人们带来一丝快乐。她的同事穆什（由Moshe Cohen出演）能笑得起来，但福岛的幸存者们却无法被她逗笑。《来自福岛的问候》所关注的也是本届柏林电影节上的一个核心话题：逃难。那里的居民住在辐射尚存的集装箱和紧急收容所里，不准回家。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19049806/19047811" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19047811_401,00.jpg" alt="Berlinale 2016 Filmszene Grüße aus Fukushima" title="《来自福岛的问候》用幽默诙谐的手段讲述了两个都有所失去的女人相互接近的故事"></a>
+<p>《来自福岛的问候》用幽默诙谐的手段讲述了两个都有所失去的女人相互接近的故事</p>
+</div> 
+<p>
+多利用幽默诙谐的手段讲述了两个都有所失去的女人相互接近的故事。故事的舞台是被福岛海啸席卷后的一片狼藉。导演多利在柏林表示："这个灾难不是日本的灾难，是我们的灾难。我就是想讲述这种同甘苦共命运的感觉。"</p>
+<p>
+<b>大师级的毕业作品</b></p>
+<p>
+与多利带有优雅浅色基调的黑白影片相对应，《24周》(24 WOCHEN)则是一部重量级影片。贝拉希德的这部毕业作品是此次参加柏林电影节竞赛单元的唯一一部德国影片。这之前也引起了一些争议。在柏林电影节竞赛影片都质量很高，而且并不缺乏新生代电影节的情况下，这样的决定确实让人难以理解。但不管怎么说，必须认可柏林电影节主席考斯雷克（Dieter Kosslick）和他的团队所做出的选择：他们还是找到了一部好电影。一部到目前为止超越了电影节上的其它影片，让观众为之撼动的作品。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19049806/19043184" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19043184_401,00.jpg" alt="Berlinale 2016 Filmszene 24 Wochen" title="《24周》讲述了母亲和孩子的生死分离"></a>
+<p>《24周》讲述了母亲和孩子的生死分离</p>
+</div> 
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%89%8D%E4%B8%9C%E5%BE%B7%E7%A6%81%E7%89%87%E5%B0%86%E5%9C%A8%E6%9F%8F%E6%9E%97%E7%94%B5%E5%BD%B1%E8%8A%82%E4%B8%8A%E6%94%BE%E6%98%A0/a-19041991" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">前东德禁片将在柏林电影节上放映</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>50年前，前东德国有电影公司德国电影股份公司出品的一部分影片在经过审查后遭禁。这些电影当中的一部分影片在经过数码修复后，今年将在柏林电影节上获得展映。 (12.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%85%E6%BB%A1%E6%94%BF%E6%B2%BB%E5%91%B3%E9%81%93%E7%9A%84%E6%9F%8F%E6%9E%97%E7%94%B5%E5%BD%B1%E8%8A%82/a-19038424" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">充满政治味道的柏林电影节</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>柏林电影节不仅是一场全球性的文化盛会，同时也是一场最具政治意味的国际性电影节。今年的柏林电影节自然也离不开当前被广泛讨论的难民话题。 (11.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E6%9F%8F%E6%9E%97%E7%94%B5%E5%BD%B1%E8%8A%82%E5%BD%93%E7%84%B6%E4%B9%9F%E6%9C%89%E4%B9%90%E8%B6%A3/a-19028713" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：柏林电影节当然也有乐趣！</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>迪特·考斯雷克（Dieter Kosslick）自2001年5月1日担任柏林电影节主席。第66届电影节即将开幕。考斯雷克感觉如何呢？ (05.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A5%BD%E8%8E%B1%E5%9D%9E%E9%9A%BE%E6%B0%91%E5%8D%B1%E6%9C%BA%E6%9F%8F%E6%9E%97%E7%94%B5%E5%BD%B1%E8%8A%82%E5%BC%80%E5%B9%95%E5%9C%A8%E5%8D%B3/a-19020511" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">好莱坞+难民危机：柏林电影节开幕在即</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>第66届柏林电影节即将开幕，不少电影以当前的难民危机为主题。主竞赛单元18部影片将角逐金银熊，其中也包括一部华语电影《长江图》。 (02.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>今年34岁的女导演在影片中平静叙事，但仍能登峰造极的本事已经可以被称作大师级水平。因为，所有的一切其实开始很平常：由耶恩奇（Julia Jentsch 曾出演过苏菲·绍尔 Sophie Scholl）扮演的喜剧演员罗伦斯（Astrid Lorenz）怀上了第二个孩子。也像曾经的德国娱乐女星舍内贝格尔（Barbara</p>
+<p>
+Schöneberger）一样在舞台小品节目中以此揶揄搞笑。她的老公是她的经纪人，全家住在郊外的一栋现代别墅中。一切都相当完美。但在怀孕中期一次检查中，才发现她肚子里的孩子有唐氏综合症。这两人想要这个孩子，不管朋友们听说后的目光有多么的尴尬，保姆是否要辞职走人。</p>
+
+<p>
+贝拉希德在影片中不放过任何细节。讲述了孩子的父母与命运作斗争的过程。最后的决定对于他们来说一点也不轻松。不管人们从伦理道德的角度上怎样看待，电影从人性深处的角度站在了母亲的这一边。没有人有资格替她做出决定。在今年的"逐熊之战"中，这部影片已经加入了实力猎手的行列。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HvgB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汇丰银行放弃总部迁往香港的计划</a>
 </h2>
 <p>
@@ -950,40 +1035,6 @@ rechts
 --约旦国王阿卜杜拉二世</p>
 <p>
 <em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info" style="color: rgb(0, 135, 235); text-decoration: none;">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hund?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台南地震搜救告一段落  共计罹难116人</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据台湾中央社报道，台南市副市长赖清德周六（2月13日）宣布，今天下午3时57分，寻获维冠金龙大楼最后一位罹难者谢镇宇，估计总救援289人，生还175人，不幸罹难114人，另有96人就医。<br><br>
-赖清德表示，根据户籍及住户报案的资料，积极搜寻，找到主委谢镇宇是大楼的最后一位，表示搜救任务告一段落。据官方统计，此次强震共造成台南市116人罹难，另1名特殊个案还待寻。据悉，待寻的个案是林姓失联者，搜救人员尚无法确定是否为维冠大楼的人。南市府统计共救出397人、送医人数共104人。</p>
-<p>
-上周六，台南发生强震，黄金救援时间72小时过后，受灾现场再未传出救出生还者的消息。本周五，
-<a href="http://dw.com/zh/%E5%8F%B0%E5%8D%97%E4%B8%BE%E8%A1%8C%E5%9C%B0%E9%9C%87%E5%A4%B4%E4%B8%83%E6%B3%95%E4%BC%9A-%E6%AD%BB%E4%BA%A1%E4%BA%BA%E6%95%B0%E6%88%96%E8%BF%87%E7%99%BE/a-19044216">台南举行地震罹难者"头七"追思法会</a>。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19046253/19046351" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19046351_404,00.jpg" alt="Taiwan Erdbeben Rettungsarbeiten" title="搜救行动接近尾声"></a>
-<p>搜救行动接近尾声</p>
-</div>
-<p>曾旭正13日还介绍，财政部已通知市府，尽快把受灾户成员名单及身分证字号整理出来，再通知相关银行暂停催缴贷款；当下受灾户重视的问题是住，市府以租金补贴，最能照顾意愿及需求。</p>
-<p>
-台南市长赖清德此前在接受台湾媒体采访时表示，以大钢牙逐步分解，是希望能救援到每个人，但若已无生命跡象时，会尽量将完整的遗体交给家属，这一部分在家属看到亲人完整的大体被移出后，能了解我们的苦心。</p>
-<p>
-<strong>"维冠金龙"建商的其它建案</strong></p>
-<p>
-另据台湾风传媒13日报道，"维冠金龙"建商林明辉在台南归仁区尚有"龙门世家"第3期建案，台南市工务局表示已委托土木、结构技师前往勘验。</p>
-<p>
-地震发生后，当局怀疑灾情最严重的维冠金龙大楼承的建商有偷工减料之嫌，3名负责人被台南地方法院以涉及业务过失致死罪羈押禁见。台南地方法院本周五裁定，假扣押建商林明辉等人在新台币3000万元范围内的财产。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
