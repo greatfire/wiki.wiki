@@ -188,6 +188,93 @@ rechts
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1HvkU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚医院、学校遭炸弹袭击 近50人丧生　</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据德新社援引联合国消息，叙利亚5座医院和2座学校周一（2月15日）遭到炸弹袭击，已经造成近50人丧生，其中包括多名儿童。另外还有多人受伤。<br><br>
+联合国秘书长潘基文谴责袭击是“对国际法的公然触犯”，美国也对袭击医院的行为进行了严厉抨击。</p>
+<p>
+<strong>“医生无疆界”医院被炸毁</strong></p>
+<p>
+周一，叙利亚西北部伊德利卜省（Idlib）一座受到"医生无疆界"组织援助的医院被空袭炸毁。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A5%A5%E5%B7%B4%E9%A9%AC%E6%99%AE%E4%BA%AC%E9%80%9A%E7%94%B5%E8%AF%9D-%E8%AE%A8%E8%AE%BA%E5%8F%99%E5%88%A9%E4%BA%9A%E5%81%9C%E7%81%AB/a-19048290" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥巴马普京通电话 讨论叙利亚停火</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据克里姆林宫公布的消息，俄美两国总统就叙利亚问题通了电话，并就两国国防部加强联系合作达成了共识。 (14.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%99%E5%88%A9%E4%BA%9A%E5%81%9C%E7%81%AB%E5%8F%8D%E5%AF%B9%E6%B4%BE%E6%BB%A1%E8%85%B9%E7%8B%90%E7%96%91/a-19045937" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙利亚停火？反对派满腹狐疑</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国与俄罗斯就叙利亚一周内促成停火达成共识后，叙利亚反对派对此表示了怀疑的态度。与此同时，阿萨德则对媒体强调，他决心要收复整个叙利亚。 (12.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%99%E5%88%A9%E4%BA%9A%E9%98%BF%E5%8B%92%E9%A2%87%E6%88%98%E4%BA%8B%E5%B7%B2%E8%87%B4%E6%95%B0%E7%99%BE%E4%BA%BA%E4%B8%A7%E7%94%9F/a-19038396" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙利亚阿勒颇战事已致数百人丧生</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据人权组织称，叙利亚政府军在阿勒颇省发动的攻势已造成500多人死亡。与此同时，土耳其称在土叙边境拦截了一伙越境者，并在他们行李中发现爆炸物和自杀攻击腰带。 (10.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+"医生无疆界"组织组织称，袭击中至少有7人死亡。而叙利亚人权观察站则报道，至少9人被炸死。后者认为，轰炸由俄罗斯空军的战斗机执行。死者人数还会增加，因为还有多人被埋在废墟之下。该医院共有54名医生及护理人员，30个床位。</p>
+<p>
+"医生无疆界"组织法国籍主席特尔让（ Mego Terzian）说，"俄罗斯空军或者叙利亚军队应为这场轰炸负责"。该组织的叙利亚分部主任雷鲍登格（Massimiliano Rebaudengo）谴责空袭是"有的放矢的对医疗机构的袭击"。他对法新社表示，这座医院被炸后，当地大约4万人将陷入缺医少药的境地。该组织在叙利亚总共为150座医院提供支持，自今年年初来，已有5座因空袭被毁。</p>
+<p>
+叙利亚驻莫斯科大使则表示，美国战机击毁了一座“医生无国界”援助的医院。他对俄罗斯媒体称，袭击与俄罗斯空袭无关。</p>
+<p>
+据救护人员以及当地民众提供的消息，周一北部城市阿萨斯（Asas）遭到多枚火箭弹袭击，17名平民死亡，另有一座儿童医院也被击中。土耳其政府圈传出消息称，轰炸是俄军所为。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19049902/19049283" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19049283_404,00.jpg" alt="Syrien Luftangriff auf MSF Krankenhaus in der Provinz Idlib"></a>
+
+</div> <p>
+一名当地居民说，阿萨斯南部一个难民营也被炮火击中。</p>
+<p>
+阿萨斯市位于被叙利亚反叛组织控制的一条狭长通道，连接阿勒颇同土耳其边境地区，"基地"在叙利亚的分支"人民阵线"（Nusra-Front）也属于这一通道的控制方。该通道在北部毗邻库尔德人地区。</p>
+<p>
+<b>土耳其威胁库尔德民兵</b></p>
+<p>
+土耳其已向正在叙利亚北部继续挺进的库尔德民兵发出警告，该国总理达武特奥卢（Ahmet Davutoglu）称安卡拉不会允许阿萨斯市落入库尔德人之手。他说，假如库尔德武装继续攻克阿萨斯市的话，将会受到"最严厉的回应"；如果库尔德武装不撤出该地，土耳其将把叙利亚军用机场美纳格（Menagh）夷为平地。在刚刚过去的周末，土耳其军队用炮火攻击了库尔德人在叙利亚的阵地。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19049902/19049287" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19049287_404,00.png" alt="Karte Syrien Maarat al-Numan Deutsch"></a>
+
+</div> <p>
+即便如此，据叙利亚人权观察站的消息，库尔德人仍在向激战中的阿勒颇继续挺进。在该市附近的泰勒里法特（Tall Rifaat）地区，库尔德人同受到土耳其空中支持的伊斯兰极端分子仍在交火。周日，至少有26名伊斯兰极端分子被打死。Tall Rifaat是伊斯兰极端分子在阿勒颇附近占领的3个要塞之一，2011年从叙利亚政府军手中夺下。</p>
+<p>
+人权观察站还报道，土耳其战斗机继续在泰勒里法特以西地区轰炸一条街道，旨在阻止库尔德人武装的前进。此外，还有350名伊斯兰极端武装分子越过土叙边界支援叙利亚一侧的伊斯兰兄弟。</p>
+<p>
+俄罗斯谴责土耳其对叙利亚政府军以及库尔德人的袭击是"挑衅"行为。俄罗斯外交部称，"莫斯科对土耳其政府的侵略行径表达深切的忧虑"，安卡拉在叙利亚奉行了一条"挑衅"路线，对中东和世界的和平与安全构成威胁。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HvkU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚西北部医院被炸　</a>
 </h2>
 <p>
@@ -1073,21 +1160,6 @@ rechts
 施陶卜说，现在只等同古巴合作单位协商出结果，就可以开始了。不过还是有几个不确定因素和法律上的门槛。"在这儿作生意，要有热情和毅力。"他说："没有现成的模式，我们现在还在试验探索阶段。此外还需要有耐心和对不同文化的理解。"施陶卜说着，已经跨上了电动车，准备在哈瓦那兜上一圈。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hrdh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国高速：愈塞愈长的2015</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）2015年最挑战德国司机们的是什么？塞车！根据全德汽车俱乐部（ADAC）最新的统计结果，在2015年，德国共出现568000次塞车，比2014年增加了20%；相比2014年96万公里的塞车总长度，2015年塞车总长度达110万公里——可以绕地球28圈！<br><br>
-当然，不是每个联邦州的交通状况都一样。面积不是最大、人口却是最多的北威州（Nordrhein-Westfalen）蝉联了2015年度的“塞车之最联邦州”：塞车总长度达322633公里，赛车总时间104933小时，几乎是排名第二的拜仁州的两倍。全德国将近三分之一的塞车出现在北威州。道路最畅通无阻的是梅克伦堡州（Mecklenburg-Vorpommern）：全年塞车长度只有1595公里，塞车时间525小时。<br><br>
-一年之中，塞车最严重的是什么时候？不是学生放暑假的七月和八月，而是九月和十月。无论是塞车公里数和塞车时间，这两个月都比其它月份多，尤其是十月，尽管这个月高速公路上施工地段并不是最多的。通常逢周五全德各地均有塞车，周五当天的平均塞车长度为4000公里，塞车最严重的4月2日更是达到了8000公里。<br><br>
-全德汽车俱乐部（ADAC）在它的统计报告中承认，塞车状况数年来都没有得到改善，原因是德国高速路网已趋饱和。德国的高速公路在1995年已经达到11143 公里，2005年进一步增加到12174公里， 之后的十年只有微弱增加，2015年的统计数据显示为12949公里。<br></p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息</em><em>！</em></p>
 
 </p>
 <p>
