@@ -21,7 +21,7 @@
 </h2>
 <p>无国界医生组织声称，该组织在叙利亚西北部的一所医院在空袭中被炸毁，造成七人死亡，并把此称为是“蓄意攻击”。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160215_zika_china" target="bbc-mirror">中国官方证实发现第二个兹卡病毒感染病例</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>英国主流媒体关注中国作家杨继绳无法赴美领奖；汇丰控股集团决定不把总部搬到香港。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_australia_hk_drug_arrest" target="bbc-mirror">澳洲查获大量冰毒价值10亿拘捕4中国人</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>“（中国的）熔断机制的问题是，两个熔断阀值太过靠近彼此了，你一旦触发了其中一个，每个人都认为另一个也将被触发。”</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_hsbc_headquaters" target="bbc-mirror">汇丰宣布总部续留伦敦 亚洲仍是策略核心</a>
 </h2>
