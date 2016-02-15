@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160215/t15cubafilm/" target="nyt-mirror">古巴向好莱坞敞开大门，本土电影人喜忧参半</a>
+</h2>
+<p>美国颁布新规，允许美国人在古巴拍摄电影，这为面临困境的古巴电影业带来了机遇。不过，一些本土独立电影人担忧好莱坞专注于商业大制作，缺乏对国内现实题材的关注。                Desmond Boylan/Associated Press                演员唐·钱德尔，右，在哈瓦那一家咖啡馆外拍摄《谎言屋》。                                    Desmond Boylan/Associated Press                    左起，演员本·施瓦茨、克里斯汀·贝尔和唐·钱德尔在街头和孩子们踢足球。他们正在哈瓦那拍摄S...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160215/c15assess/" target="nyt-mirror">大法官斯卡利亚继任者提名引发美国两党斗争</a>
 </h2>
 <p>大法官斯卡利亚的去世将美国两党拖入新的政治斗争，控制参众两院的共和党将力阻总统奥巴马在最后任期内提名自由派继任者，以免打破最高法院现有的平衡。                Charles Rex Arbogast/Associated Press                                                    Paul Hosefros/The New York Times                                        加利福尼亚州兰乔米拉奇——美国最高法院大法官安东宁·斯卡利亚(Justice Antonin Scali...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160214/c14asean/" target="nyt-mirror">美国主办峰会，拉拢东盟抗衡中国</a>
 </h2>
 <p>奥巴马下周将在加州与东盟领导人举行峰会，讨论南海问题、TPP等议题。分析认为，美国欲通过强化投资贸易，扩大其在东南亚地区的领导力，与中国抗衡。                Pablo Martinez Monsivais/Associated Press                周五，美国总统奥巴马在洛杉矶。他将于下周在举办东盟领导人峰会。                印度尼西亚雅加达——美国总统奥巴马周一将在加利福尼亚举行美国与东南亚国家领导人的首次峰会，会议的一个隐含目标牵涉到一个并不出席会议的国家：中国。自从奥巴马政府于2011年开始将关注重点“转向亚洲”以来，美国一直在东南亚...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160214/c14db-chinaexodus/" target="nyt-mirror">中国资本外流愈演愈烈，人民币再遇考验</a>
-</h2>
-<p>随着中国经济走势低迷，许多富裕家庭通过“蚂蚁搬家”等手段将资产转移出境。资本外流给人民币带来显著压力，政府已开始加强管控，如限制购买海外保险等。                Kim Kyung-Hoon/Reuters                工人们在清洁北京一家国有银行的窗子。                香港——随着中国经济走势低迷，富裕家庭担心人民币贬值，自己的存款价值缩水，正越来越多地试图将巨款转移出境。为了不违反中国的现金管制规定，一些人让朋友或家庭成员携带或汇款5万美元出境，这是中国规定的年度上限。100人一年可以转移500万美元到海外。这种做法被称为“smurfing”...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
