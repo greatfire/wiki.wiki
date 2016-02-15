@@ -110,7 +110,7 @@
 </h2>
 <p>全面开放二孩后，中国要求地方政府无条件为居民上户口，但对曾经的超生家庭而言，父母担心登记户口将导致他们被追罚超生罚款。这些罚款一直是计生部门的重要收入来源。                Andy Wong/Associated Press                北京一座为春节张灯结彩的公园。要求为所有公民上户口的推动措施引起了之前违反一胎政策的家长们的担忧。                                    How Hwee Young/European Pressphoto Agency                    北京的一座公园。一项为确保所有中国公...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/sports/20160214/c14iht-hughes/" target="nyt-mirror">去东方淘金：足球明星从欧洲向中国迁徙</a>
 </h2>
