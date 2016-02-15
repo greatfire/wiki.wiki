@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_hsbc_headquaters" target="bbc-mirror">汇丰宣布总部续留伦敦 亚洲仍是策略核心</a>
+</h2>
+<p>汇丰控股宣布总部续留伦敦，而非迁往香港。汇丰在声明中强调，亚洲“仍然是汇丰集团的策略核心”，而且“特别重视在珠江三角洲地区及东盟的进一步投资”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160215_china_trade_january" target="bbc-mirror">中国1月进出口数据大幅下降 贸易顺差创纪录</a>
 </h2>
 <p>1月中国进出口总值1.88万亿元人民币，同比下降9.8%。其中，出口1.14万亿元，下降6.6%；进口7375.4亿元，下降14.4%。贸易顺差达到创纪录的4062亿元。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_cuba_return_us_missile" target="bbc-mirror">古巴归还美国地狱火导弹 曾被法航运至哈瓦那</a>
 </h2>
 <p>古巴向美国归还了一枚训练用的惰性地狱火导弹。这枚导弹在2014年6月被误运至哈瓦那。两国有望于周二宣布重启哈瓦那和美国之间的商业航线。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_us_justice_scalia_dies" target="bbc-mirror">美国最高法院大法官斯卡利亚去世</a>
-</h2>
-<p>美国最高法院在职期间最长的大法官斯卡利亚在得克萨斯州西部一处度假牧场逝世，享寿79岁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
