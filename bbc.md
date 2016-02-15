@@ -51,7 +51,7 @@
 </h2>
 <p>去年泰国首都曼谷爆炸案两名嫌犯之中一名的辩护律师说，他的当事人是在酷刑折磨的情况下承认犯罪的。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160215_video_teenage_depression_explainer" target="bbc-mirror">视频：抑郁症如何影响青少年</a>
 </h2>
@@ -69,13 +69,13 @@
 </h2>
 <p>周日晚一架从伦敦起飞前往美国纽约的维珍航班由于驾驶舱遭到激光的故意照射，决定紧急返航。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_pope_tymieniecka" target="bbc-mirror">教皇约翰保罗二世信件暴露私密情感世界</a>
 </h2>
 <p>BBC获得的资料显示，已故罗马天主教皇约翰保罗二世曾经和一位名叫蒂米尼卡的女性保持了超过30年的亲密关系。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_eu_china_steel_protest" target="bbc-mirror">欧洲工人上街抗议 反对中国钢铁倾销</a>
 </h2>
