@@ -33,7 +33,7 @@
 </h2>
 <p>“（中国的）熔断机制的问题是，两个熔断阀值太过靠近彼此了，你一旦触发了其中一个，每个人都认为另一个也将被触发。”</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_hsbc_headquaters" target="bbc-mirror">汇丰宣布总部续留伦敦 亚洲仍是策略核心</a>
 </h2>
