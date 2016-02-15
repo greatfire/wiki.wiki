@@ -17,6 +17,41 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HvlU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：疲软的出口与兴旺的海外投资</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"中国经济的表现似乎比想象中还要差"，"明镜在线"周一（2月15日）的一篇文章在开头说。根据中国海关公布数据，中国1月份的出口同比回落了11.2%，进口回落了18.8%。</p>
+<p>
+"这些数字比预计中的还要差。此前，分析人士普遍预计，出口与进口分别将下滑1.9%和0.8%。……很多专家都感到不安。毕竟在去年全年，中国贸易数字下滑明显大于预期。总体上，2015年贸易额下降了8%，而中国共产党政府之前的预测是下降6%。"</p>
+<p>
+"这些都让人们担心，中国经济景气将继续降温。在2015年，中国依赖出口的经济增长是25年以来最弱的。大部分专家预测，2016年的经济增速将继续放缓。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19049964/17530474" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17530474_401,00.jpg" alt="Chinas Präsident Xi in NRW Sigmar Gabriel Hannelore Kraft " title="习近平在2014年3月访问德国时也来到了北威州"></a>
+<p>习近平在2014年3月访问德国时也来到了北威州</p>
+</div> <p>
+<b>"北威州欢迎中国投资人"</b></p>
+<p>
+"北威州如今成为了中国投资者青睐之地。（中国人）在经过初期对莱茵河、鲁尔区一带的怀疑后，表现出鲜明的合作意愿"，《新苏黎世报》周一的一篇文章说。</p>
+<p>
+文章写道，虽然中国本土经济目前的表现并非完美，但中国在德国北威州的投资逐年增加。北威州投资促进署仅在2015年就招揽了80个新企业以及360个新工作岗位，而在北威州的中国企业总数也上升至近900，这相当于驻德中国企业总数的三分之一。</p>
+<p>
+"目前，特别是那些中型企业以及中大型企业开始敢于来德投资。……在北威州的贸易额上，中国凭借335亿欧元仅次于荷兰。"</p>
+<p>
+"很久以来，对于与中方经济合作的评价都没有像今天这样积极。90年代的说法是'救命，中国人来了'……"，文章随后援引德国商会中国专家表示，所有的经验证明，那些有关工作岗位流失以及企业亏损等担忧如今已经不合适了，中国人学了很多东西，如今从企业战略角度进行思考。</p>
+<p>
+"目前看来，中国投资者遵守德国当地习俗和法律法规。未来长期是否也将如此，目前还不好说。然而，（中方）确实有一种根本上的思想转变，这一点得到了各方的证实。这些生产中心将会继续留在德国……获得的专业技能会留下来，研发也将在这里继续。"</p>
+<p>
+<i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i><i>]</i></p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HvkU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚西北部医院被炸　</a>
 </h2>
 <p>
@@ -959,83 +994,6 @@ rechts
 不过他也幽默地说，两座城市唯一的区别就是气候。"这里（纽约）太冷了，我们（在香港）不会穿那么厚的衣服。"</p>
 <p>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HuuA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国在韩国增加部署爱国者导弹</a>
-</h2>
-<p>
-<p>
-<font size="4"><span lang="ZH">（德国之声中文网）作为对朝鲜核试验以及发射场成火箭的回应，美国决定临时在韩国增加部署“爱国者”导弹系统。而美韩下周将就在韩国部署战区高空防御导弹系统事宜展开讨论，此举引发了中国和俄罗斯的担忧。</span></font></p>
-
-<p>
-<font size="4"><span lang="ZH">韩国此前宣布无限期中断与朝鲜的合作项目开城工业园区的运营。首尔认为，朝鲜利用该园区资助其导弹及和项目。朝鲜随即作出强硬回应，驱逐园内所有韩方工作人员，冻结驻开诚工业园区韩国公司的资产，并将园区化为军事管制区。</span></font></p>
-
-<p>
-<font size="4"><span lang="ZH">韩国周五切断了对该园区的水电供应，并宣布计划最早自下周起与美国就部署“萨德”导弹防御系统（THAAD）进行讨论。“萨德”系统是全球最先进的高空防御导弹系统之一。知情官员表示，美韩尚未订立展开磋商的日期。</span></font></p>
-
-<p>
-<font size="4"><span lang="ZH">与此同时，驻韩美军第八集团军司令范达尔（Thomas Vandal）周六表示，一支由德州布利斯堡调派的防空作战连队在靠近首尔的乌山空军基地使用“爱国者”系统进行弹道导弹演练。范达尔称，此类演练能“确保我们随时为防御来自朝鲜的攻击做好准备”。</span></font></p>
-
-<p>
-<font size="4"><span lang="ZH">在朝鲜2月7日宣布发射一枚远程火箭的数小时后，韩国和美国宣布有意就部署“萨德”系统展开讨论。美国五角大楼强调，美方希望能“尽快”将该系统部署在韩国。</span></font></p>
-
-<p>
-<font size="4"><span lang="ZH"><strong>王毅：美国</strong><strong>“</strong><strong>司马昭之心</strong><strong>”</strong></span></font></p>
-
-<p>
-<font size="4"><span lang="ZH"></span></font></p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19046658/19045918" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19045918_404,00.jpg" alt="München Deutschland Wang Yi " title="中国外长王毅正在慕尼黑参加安全会议"></a>
-<p>中国外长王毅正在慕尼黑参加安全会议</p>
-</div>
-<p>北京和莫斯科对美方将“萨德”系统部署在韩国的计划感到不满。批评者认为，该系统将使美国的雷达能侦测到其它国家的导弹位置。</p>
-
-<p>
-<font size="4"><span lang="ZH">正在慕尼黑参加安全会议的中国外长王毅周五接受路透社专访时谈到，中国对美国有可能在韩国部署萨德反导系统的动向表示严重关切。“萨德反导系统覆盖范围，特别是其X波段雷达监测范围远远超出半岛防卫需求，深入亚洲大陆腹地，不仅将直接损害中国的战略安全利益，也将损害本地区其他国家的安全利益。中国有两句古话：一句是项庄舞剑，意在沛公；还有一句是，司马昭之心，路人皆知。我们坚决反对任何国家借用半岛核问题侵害中国的正当权益。”</span></font></p>
-
-<p>
-<font size="4"><span lang="ZH">通讯社报道称，美国国务卿克里在慕尼黑安全会议期间曾与王毅以及韩国外长会晤，他透露谈话内容与如何回应朝鲜行为有关，也谈及导弹系统。</span></font></p>
-
-<p>
-<font size="4"><span lang="ZH">一名不愿具名的韩国官员表示，“萨德”系统的部署是为了保护韩国不受朝鲜威胁，并非针对中国或任何一方。</span></font></p>
-
-<p>
-<font size="4"><span lang="ZH">中国是韩国最重要的贸易伙伴国。鉴于中国对此事的敏感态度，韩国此前拒绝与美方就部署“萨德”系统正式展开对话。但朝鲜近日的行为以及对北京不愿支持更严厉制裁朝鲜的不满，促使韩方改变了态度。</span></font></p>
-<p>
-<font size="4"><span lang="ZH"></span></font></p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19046658/19031779" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19031779_401,00.jpg" alt="Nordkorea Start von Langstreckenrakete" title="朝鲜2月7日发射了一枚长程运载火箭"></a>
-<p>朝鲜2月7日发射了一枚长程运载火箭</p>
-</div>
-<p></p>
-
-<p>
-<font size="4"><span lang="ZH"><strong>美国通过收紧对朝鲜制裁</strong></span></font></p>
-
-<p>
-<font size="4"><span lang="ZH">美国众议院周五通过更严厉制裁朝鲜的议案。该议案已经呈交给美国总统奥巴马等待签署。在朝鲜发射运载火箭不到一周后，美国众议院的共和党及民主党议员周五以408票赞成、2票反对的压倒性票数通过制裁朝鲜法案。奥巴马政府表示不会驳回该法案，但美方官员拒绝透露奥巴马何时或是否会签署文件。</span></font></p>
-
-<p>
-<font size="4"><span lang="ZH">美国的新制裁措施旨在防止朝鲜取得资金，研制小型核弹头以及发展可携带核弹头的长程导弹。</span></font></p>
-
-<p>
-<font size="4"><span lang="ZH">该法案还批准了在下五年内拨款5000万美元，用以向朝鲜播送收音机广播，购买通讯器材，以及支持人道主义援助项目。</span></font></p>
-
-<p>
-<font size="4"><span lang="ZH"><em>使用我们的</em><em>App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息</em><em>！</em></span></font></p>
-<p>
-<font size="4"><span lang="ZH"> </span></font></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
