@@ -27,7 +27,7 @@
 </h2>
 <p>叙利亚说，土耳其向库尔德武装在叙利亚境内控制的阵地展开轰炸侵犯了叙利亚主权，并呼吁联合国安理会采取行动。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_israel_palestine_attack" target="bbc-mirror">以色列打死巴勒斯坦青少年“攻击者”</a>
 </h2>
