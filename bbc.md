@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_pope_tymieniecka" target="bbc-mirror">教皇约翰保罗二世信件暴露私密情感世界</a>
+</h2>
+<p>BBC获得的资料显示，已故罗马天主教皇约翰保罗二世曾经和一位名叫蒂米尼卡的女性保持了超过30年的亲密关系。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_eu_china_steel_protest" target="bbc-mirror">欧洲工人上街抗议 反对中国钢铁倾销</a>
 </h2>
 <p>来自欧洲钢铁行业数以千计的工人在布鲁塞尔举行集会游行，抗议中国的低价钢铁产品倾销到欧洲市场。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>投入巨资打造具有国际意义的经济城。但目前，城内似乎已有烂尾工程、居民寥寥无几。油价暴跌加文化挑战，沙特梦充满不定性。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_japan_economy_shake_abeconomics" target="bbc-mirror">观察：日本经济负增长压坏“安倍经济学”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_world_afghan_civilian_casualties" target="bbc-mirror">阿富汗平民死伤数量去年“创史上最高”</a>
 </h2>
 <p>联合国派驻阿富汗的小组称，2015年在阿富汗冲突中死伤的平民数量激增，并创下历史最高纪录。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_korea_kaesong_nuclear" target="bbc-mirror">韩国：朝鲜将开城收入七成用发展核武</a>
-</h2>
-<p>韩国政府14日指出，朝鲜将开城工业园区内收入当中的70%用于发展核武器、购买奢侈品等。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
