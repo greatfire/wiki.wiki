@@ -21,7 +21,7 @@
 </h2>
 <p>上证综指当天早上开盘大跌2.84%，跌破2700点大关，迅速赶上了上周全球股市的下跌步伐。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_syria_turkey_kurds" target="bbc-mirror">叙利亚指责土耳其轰炸“侵犯主权”</a>
 </h2>
