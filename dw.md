@@ -17,6 +17,93 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HvkU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚医院、学校遭炸弹袭击 近50人丧生</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据德新社援引联合国消息，叙利亚5座医院和2座学校周一（2月15日）遭到炸弹袭击，已经造成近50人丧生，其中包括多名儿童。另外还有多人受伤。<br><br>
+联合国秘书长潘基文谴责袭击是“对国际法的公然触犯”，美国也对袭击医院的行为进行了严厉抨击。</p>
+<p>
+<strong>“医生无疆界”医院被炸毁</strong></p>
+<p>
+周一，叙利亚西北部伊德利卜省（Idlib）一座受到"医生无疆界"组织援助的医院被空袭炸毁。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A5%A5%E5%B7%B4%E9%A9%AC%E6%99%AE%E4%BA%AC%E9%80%9A%E7%94%B5%E8%AF%9D-%E8%AE%A8%E8%AE%BA%E5%8F%99%E5%88%A9%E4%BA%9A%E5%81%9C%E7%81%AB/a-19048290" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥巴马普京通电话 讨论叙利亚停火</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据克里姆林宫公布的消息，俄美两国总统就叙利亚问题通了电话，并就两国国防部加强联系合作达成了共识。 (14.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%99%E5%88%A9%E4%BA%9A%E5%81%9C%E7%81%AB%E5%8F%8D%E5%AF%B9%E6%B4%BE%E6%BB%A1%E8%85%B9%E7%8B%90%E7%96%91/a-19045937" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙利亚停火？反对派满腹狐疑</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国与俄罗斯就叙利亚一周内促成停火达成共识后，叙利亚反对派对此表示了怀疑的态度。与此同时，阿萨德则对媒体强调，他决心要收复整个叙利亚。 (12.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%99%E5%88%A9%E4%BA%9A%E9%98%BF%E5%8B%92%E9%A2%87%E6%88%98%E4%BA%8B%E5%B7%B2%E8%87%B4%E6%95%B0%E7%99%BE%E4%BA%BA%E4%B8%A7%E7%94%9F/a-19038396" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙利亚阿勒颇战事已致数百人丧生</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据人权组织称，叙利亚政府军在阿勒颇省发动的攻势已造成500多人死亡。与此同时，土耳其称在土叙边境拦截了一伙越境者，并在他们行李中发现爆炸物和自杀攻击腰带。 (10.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+"医生无疆界"组织组织称，袭击中至少有7人死亡。而叙利亚人权观察站则报道，至少9人被炸死。后者认为，轰炸由俄罗斯空军的战斗机执行。死者人数还会增加，因为还有多人被埋在废墟之下。该医院共有54名医生及护理人员，30个床位。</p>
+<p>
+"医生无疆界"组织法国籍主席特尔让（ Mego Terzian）说，"俄罗斯空军或者叙利亚军队应为这场轰炸负责"。该组织的叙利亚分部主任雷鲍登格（Massimiliano Rebaudengo）谴责空袭是"有的放矢的对医疗机构的袭击"。他对法新社表示，这座医院被炸后，当地大约4万人将陷入缺医少药的境地。该组织在叙利亚总共为150座医院提供支持，自今年年初来，已有5座因空袭被毁。</p>
+<p>
+叙利亚驻莫斯科大使则表示，美国战机击毁了一座“医生无国界”援助的医院。他对俄罗斯媒体称，袭击与俄罗斯空袭无关。</p>
+<p>
+据救护人员以及当地民众提供的消息，周一北部城市阿萨斯（Asas）遭到多枚火箭弹袭击，17名平民死亡，另有一座儿童医院也被击中。土耳其政府圈传出消息称，轰炸是俄军所为。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19049902/19049283" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19049283_404,00.jpg" alt="Syrien Luftangriff auf MSF Krankenhaus in der Provinz Idlib"></a>
+
+</div> <p>
+一名当地居民说，阿萨斯南部一个难民营也被炮火击中。</p>
+<p>
+阿萨斯市位于被叙利亚反叛组织控制的一条狭长通道，连接阿勒颇同土耳其边境地区，"基地"在叙利亚的分支"人民阵线"（Nusra-Front）也属于这一通道的控制方。该通道在北部毗邻库尔德人地区。</p>
+<p>
+<b>土耳其威胁库尔德民兵</b></p>
+<p>
+土耳其已向正在叙利亚北部继续挺进的库尔德民兵发出警告，该国总理达武特奥卢（Ahmet Davutoglu）称安卡拉不会允许阿萨斯市落入库尔德人之手。他说，假如库尔德武装继续攻克阿萨斯市的话，将会受到"最严厉的回应"；如果库尔德武装不撤出该地，土耳其将把叙利亚军用机场美纳格（Menagh）夷为平地。在刚刚过去的周末，土耳其军队用炮火攻击了库尔德人在叙利亚的阵地。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19049902/19049287" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19049287_404,00.png" alt="Karte Syrien Maarat al-Numan Deutsch"></a>
+
+</div> <p>
+即便如此，据叙利亚人权观察站的消息，库尔德人仍在向激战中的阿勒颇继续挺进。在该市附近的泰勒里法特（Tall Rifaat）地区，库尔德人同受到土耳其空中支持的伊斯兰极端分子仍在交火。周日，至少有26名伊斯兰极端分子被打死。Tall Rifaat是伊斯兰极端分子在阿勒颇附近占领的3个要塞之一，2011年从叙利亚政府军手中夺下。</p>
+<p>
+人权观察站还报道，土耳其战斗机继续在泰勒里法特以西地区轰炸一条街道，旨在阻止库尔德人武装的前进。此外，还有350名伊斯兰极端武装分子越过土叙边界支援叙利亚一侧的伊斯兰兄弟。</p>
+<p>
+俄罗斯谴责土耳其对叙利亚政府军以及库尔德人的袭击是"挑衅"行为。俄罗斯外交部称，"莫斯科对土耳其政府的侵略行径表达深切的忧虑"，安卡拉在叙利亚奉行了一条"挑衅"路线，对中东和世界的和平与安全构成威胁。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HvtY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民危机——争吵不休，依旧无解</a>
 </h2>
 <p>
@@ -186,7 +273,7 @@ rechts
 <i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i><i>]</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HvkU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚医院、学校遭炸弹袭击 近50人丧生　</a>
 </h2>
@@ -599,7 +686,7 @@ Schöneberger）一样在舞台小品节目中以此揶揄搞笑。她的老公�
 <em>使用我们的</em><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HvXI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国是不是市场经济？欧盟面临难题</a>
 </h2>
@@ -688,7 +775,7 @@ Schöneberger）一样在舞台小品节目中以此揶揄搞笑。她的老公�
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HvUi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“四面佛”爆炸案：维吾尔族嫌疑人翻供</a>
 </h2>
@@ -1111,56 +1198,6 @@ rechts
 <i>采访专家：柏林自由大学韩朝问题研究所</i><i>Dr. Eric J. Ballbach</i><i>博士，目前正在首尔做调研。</i></p>
 <p>
 <i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HsU4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国电动单车欲登陆古巴</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）不久前马丁·施陶卜（Martin Staub）在哈瓦那被两个警察拦下，他骑车在单行道上逆行，被抓个正着。警察在写罚单的时候发现他骑的是辆电动车，于是兴趣大发，提出拿自己执勤骑的自行车和施陶卜骑的电动车比赛，如果施陶卜输了，就不用交罚款。结果警察的21档"警车"险胜。</p>
-<p>
-过去两年，施陶卜在德国的萨尔布吕肯（Saarbücken）专卖大斜把、低座、拉长钢架、外形像哈雷摩托车的自行车（chopper bike）。现在他要把电动车打入古巴市场。</p>
-<p>
-<b>新游戏规则</b></p>
-<p>
-古巴近年来正在发生显著的变化。一部份经济产业向私人经营者开放。哈瓦那西部的马利耶港（Mariel）成立了经济特区，以优惠条件吸引外国企业落户。一年半前还推出了外国投资法，这里的游戏规则正在发生变化。不久前，德国经济部长加布里尔(Sigmar Gabriel)还访问了古巴。</p>
-<p>
-施陶卜认为他的机会来了："除了税务优惠和进口免关税，新的投资法还有一系列吸引投资者的条件，比如购买房地产的可能性。"似乎这对施陶卜格外有吸引力。但他说，其实不仅于此，"我想成为变革的一部份。"</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19037352/19022239" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19022239_401,00.jpg" alt="Kuba Montage der E-Bikes in Havanna" title="德国制造，古巴组装"></a>
-<p>德国制造，古巴组装</p>
-</div> <p>
-他设想过不同的可能性：太阳能设备、垃圾处理、啤酒酿造，还有跟汽车有关的东西。但这些都需要较大的投资。最后他想到了自行车，"我在萨尔布吕肯认识两个技师，他们在小作坊里制造自己设计的自行车。"</p>
-<p>
-施陶卜曾为一家金融企业工作了30年。他第一次到古巴是90年代中期，经济危机最严重的时候。随着东欧社会主义国家的消亡，古巴的外贸锐减了四分之三。施陶卜则对古巴一见钟情，后来又去过好几次。他说，作自行车生意的想法产生于他对古巴的喜爱和这里经济的开放。</p>
-<p>
-施陶卜本来想在古巴当地生产，比如在马利耶港的经济特区建厂，小批量生产向世界各地出口。但现在他已放弃了这个念头。"特区方面要求由一个大型国际咨询公司给这个项目做一个可行性报告。我了解这种研究报告的要价大概是多少，知道这会花掉我投资的四分之一。"古巴政府主要向吸引大型国际企业来马利耶特区，比如博世、大众、西门子这样的企业，而对中小型企业，则没有相应的准备。</p>
-<p>
-<b>电动车游古巴</b></p>
-<p>
-因此施陶卜还是在德国生产他的电动车。他的公司与萨尔州的发动机生产商Hitec合作，为电动车生产小批量的发动机。</p>
-<p>
-目前销售也还仅限于德国市场。施陶卜计划在古巴先开设一家电动车租赁行。他去年11月开始同古巴旅游部和当地的旅行社接触。"他们希望我们最好立刻在古巴全国提供电动车租赁。"</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19037352/19022237" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19022237_401,00.jpg" alt="Kuba Fahrräder aus dem Saarland in Havanna" title="电动复古风"></a>
-<p>电动复古风</p>
-</div> <p>
-据说在古巴有业务的德国旅行社也有兴趣，他们觉得如果能推出骑哈雷版电动车游古巴的旅游项目，一定是竞争对手想不到的。施陶卜计划先在哈瓦那和周边城市搞试点，因为充电站、修配站和零部件供应都要跟上。</p>
-<p>
-施陶卜说，现在只等同古巴合作单位协商出结果，就可以开始了。不过还是有几个不确定因素和法律上的门槛。"在这儿作生意，要有热情和毅力。"他说："没有现成的模式，我们现在还在试验探索阶段。此外还需要有耐心和对不同文化的理解。"施陶卜说着，已经跨上了电动车，准备在哈瓦那兜上一圈。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
