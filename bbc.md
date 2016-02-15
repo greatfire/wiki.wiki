@@ -111,7 +111,7 @@
 </h2>
 <p>过去城管都是“躺枪”的表率，这次春运难得上了一次头条，居然还给扣上“雷锋侠”的帽子，确实令人摸不着头脑。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160215_fooc_saudi_arabia" target="bbc-mirror">记者来鸿：沙特梦打造出华美“鬼城”？</a>
 </h2>
