@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160215_zika_china" target="bbc-mirror">中国官方证实发现第二个兹卡病毒感染病例</a>
+</h2>
+<p>一名从广州入境的乘客经确认为中国的第二例兹卡病毒感染病例，他曾经在委内瑞拉工作过3年多。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_thailand_blast" target="bbc-mirror">曼谷爆炸案：律师称当事人遭酷刑逼供</a>
 </h2>
 <p>去年泰国首都曼谷爆炸案两名嫌犯之中一名的辩护律师说，他的当事人是在酷刑折磨的情况下承认犯罪的。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160215_video_teenage_depression_explainer" target="bbc-mirror">视频：抑郁症如何影响青少年</a>
 </h2>
@@ -39,13 +45,13 @@
 </h2>
 <p>周日晚一架从伦敦起飞前往美国纽约的维珍航班由于驾驶舱遭到激光的故意照射，决定紧急返航。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_pope_tymieniecka" target="bbc-mirror">教皇约翰保罗二世信件暴露私密情感世界</a>
 </h2>
 <p>BBC获得的资料显示，已故罗马天主教皇约翰保罗二世曾经和一位名叫蒂米尼卡的女性保持了超过30年的亲密关系。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_eu_china_steel_protest" target="bbc-mirror">欧洲工人上街抗议 反对中国钢铁倾销</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>过去城管都是“躺枪”的表率，这次春运难得上了一次头条，居然还给扣上“雷锋侠”的帽子，确实令人摸不着头脑。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160215_fooc_saudi_arabia" target="bbc-mirror">记者来鸿：沙特梦打造出华美“鬼城”？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160215_china_stock_market_0215" target="bbc-mirror">猴年首个交易日 中国股市开盘大跌</a>
 </h2>
 <p>上证综指当天早上开盘大跌2.84%，跌破2700点大关，迅速赶上了上周全球股市的下跌步伐。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_syria_turkey_kurds" target="bbc-mirror">叙利亚指责土耳其轰炸“侵犯主权”</a>
-</h2>
-<p>叙利亚说，土耳其向库尔德武装在叙利亚境内控制的阵地展开轰炸侵犯了叙利亚主权，并呼吁联合国安理会采取行动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
