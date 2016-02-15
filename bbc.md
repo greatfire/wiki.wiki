@@ -69,7 +69,7 @@
 </h2>
 <p>台湾政府机关在新春假期结束后正式恢复办公，并降半旗为台南地震中罹难的114名死者哀悼。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/02/160215_viewpoint_love_story" target="bbc-mirror">读者来稿：我的爱情故事</a>
 </h2>
