@@ -21,7 +21,7 @@
 </h2>
 <p>虽然小布什在美国是一个争议人物，但他与其也曾担任过美国总统的父亲都曾在南卡罗来纳州赢得过初选。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160215_cant_artandculture_audio" target="bbc-mirror">节目重温：环宇风情（粤语）</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>面对父母的“审讯”，她很快就“招供”了。她的父母得知我的家庭和个人情况之后，坚决表示反对，理由是我配不上她......</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160215_uk_press" target="bbc-mirror">英媒：杨继绳被禁领奖·汇丰总部不搬家</a>
 </h2>
