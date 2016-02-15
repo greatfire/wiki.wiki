@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160215_fooc_saudi_arabia" target="bbc-mirror">记者来鸿：沙特梦打造出华美“鬼城”？</a>
+</h2>
+<p>投入巨资打造具有国际意义的经济城。但目前，城内似乎已有烂尾工程、居民寥寥无几。油价暴跌加文化挑战，沙特梦充满不定性。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_japan_economy_shake_abeconomics" target="bbc-mirror">观察：日本经济负增长压坏“安倍经济学”</a>
 </h2>
 <p>今年1月日本央推出负利率政策，东京股市伴随世界经济多种忧虑因素暴跌，令“安倍经济学已结束”的看法扩大到政界。</p>
@@ -39,13 +45,13 @@
 </h2>
 <p>1月中国进出口总值1.88万亿元人民币，同比下降9.8%。其中，出口1.14万亿元，下降6.6%；进口7375.4亿元，下降14.4%。贸易顺差达到创纪录的4062亿元。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160215_japan_economy_contraction" target="bbc-mirror">日本经济去年第四季度萎缩1.4%</a>
 </h2>
 <p>四季度的负增长是时隔2个季度日本经济重新转为负增长，也是三个季度以来的第二次萎缩。美联社报道称，经济萎缩主要源于消费需求走弱和出口减缓。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160215_china_stock_market_0215" target="bbc-mirror">猴年首个交易日 中国股市开盘大跌</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_new_zealand_quake" target="bbc-mirror">新西兰基督城发生地震造成海岸山崖坍塌</a>
 </h2>
 <p>新西兰地震监测部门报告说，星期日（2月14日）地震的震中在基督城以东大约15公里的地方，震源深度15公里。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160214_feature_deaths_in_taiwan_earthquake" target="bbc-mirror">特写：台南地震维冠大厦中的逝者</a>
-</h2>
-<p>灾难之后，一副副悲怆的画面被逐渐还原。年轻人成为死亡人数最多的群体——三分之一的遇难者年龄低于25岁。一对大学学生的遗体被发现时，他们在废墟中紧紧相拥。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
