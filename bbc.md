@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160215_china_trade_january" target="bbc-mirror">中国1月进出口数据大幅下降 贸易顺差创纪录</a>
+</h2>
+<p>1月中国进出口总值1.88万亿元人民币，同比下降9.8%。其中，出口1.14万亿元，下降6.6%；进口7375.4亿元，下降14.4%。贸易顺差达到创纪录的4062亿元。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160215_japan_economy_contraction" target="bbc-mirror">日本经济去年第四季度萎缩1.4%</a>
 </h2>
 <p>四季度的负增长是时隔2个季度日本经济重新转为负增长，也是三个季度以来的第二次萎缩。美联社报道称，经济萎缩主要源于消费需求走弱和出口减缓。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_us_justice_scalia_dies" target="bbc-mirror">美国最高法院大法官斯卡利亚去世</a>
 </h2>
 <p>美国最高法院在职期间最长的大法官斯卡利亚在得克萨斯州西部一处度假牧场逝世，享寿79岁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_mexico_pope_visit" target="bbc-mirror">教皇方济各访问墨西哥呼吁打击毒品</a>
-</h2>
-<p>教皇方济各开始在墨西哥访问，他表示，墨西哥天主教会必须采取实际行动来对付毒品走私。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
