@@ -116,7 +116,7 @@
 </h2>
 <p>职业球员逐财富而居。欧洲曾是他们理想的目的地，也有大牌球星在职业生涯末期转战美国。而如今，中国俱乐部提供的诱人财富，正吸引更年轻、正处于巅峰的球员向中国迁徙。                Miguel Riopa/Agence France-Presse — Getty Images                上周，杰克逊·马丁内斯（左）离开西班牙的马德里竞技队，以4500万美元的价格转会到中超球队广州恒大。                伦敦——随着足球运动员不断从欧洲迁徙到中国，许多夸夸其谈已无法让人理解。在巴西球员阿莱士·特谢拉(Alex Teixeira)转会利物浦告吹，并在几天...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160214/c14chappatte/" target="nyt-mirror">两个政治黑洞的碰撞（漫画）</a>
 </h2>
