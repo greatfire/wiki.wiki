@@ -75,7 +75,7 @@
 </h2>
 <p>面对父母的“审讯”，她很快就“招供”了。她的父母得知我的家庭和个人情况之后，坚决表示反对，理由是我配不上她......</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160215_uk_press" target="bbc-mirror">英媒：杨继绳被禁领奖·汇丰总部不搬家</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>今年1月日本央推出负利率政策，东京股市伴随世界经济多种忧虑因素暴跌，令“安倍经济学已结束”的看法扩大到政界。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160215_stiglitz_china_stock_market" target="bbc-mirror">斯蒂格利茨：中国应重新设计熔断机制</a>
 </h2>
