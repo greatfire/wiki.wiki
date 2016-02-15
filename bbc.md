@@ -21,7 +21,7 @@
 </h2>
 <p>四季度的负增长是时隔2个季度日本经济重新转为负增长，也是三个季度以来的第二次萎缩。美联社报道称，经济萎缩主要源于消费需求走弱和出口减缓。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160215_china_stock_market_0215" target="bbc-mirror">猴年首个交易日 中国股市开盘大跌</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>韩国政府14日指出，朝鲜将开城工业园区内收入当中的70%用于发展核武器、购买奢侈品等。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_korea_kaesong_nuclear" target="bbc-mirror">韩国：朝鲜将开城收入七成用于发展核武</a>
 </h2>
 <p>韩国政府14日指出，朝鲜将开城工业园区内收入当中的70%用于发展核武器、购买奢侈品等。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160214_zhouxiaochuan_rmb" target="bbc-mirror">中国中央银行行长谴责投机力量瞄准中国</a>
 </h2>
