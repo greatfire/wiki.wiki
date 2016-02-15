@@ -17,6 +17,51 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HvUi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“四面佛”爆炸案：维吾尔族嫌疑人翻供</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）按照原定计划，嫌疑人阿德姆·卡拉达格（Adem Karadag，又名比拉尔·默罕默德Bilal Mohammed）将在周二与另一名被告米尔艾力·玉苏甫（Mieraili Yusufu）一起在军事法庭出庭受审。泰国警方此前宣称，两人均已承认参与了去年8月17日发生的"四面佛"爆炸案。当天发生在曼谷著名景点的该起事件造成20人死亡，其中大部分为外国游客，包括7名中国公民。人们担心这将给利润丰厚的泰国旅游业造成负面影响。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19048924/18656973" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18656973_404,00.jpg" alt="Thailand Erawan-Schrein nach Bombenanschlag in Bangkok wieder geöffnet" title="“四面佛”爆炸案是否冲击泰国旅游业？"></a>
+<p>“四面佛”爆炸案是否冲击泰国旅游业？</p>
+</div>
+<p>卡拉达格的律师周一（2月15日）表示，其代理人被迫认罪。"当时他受到刑讯逼供。这正是他承认指控的原因"，律师楚查特·坎派（Schoochart Kanpai）的在探视卡拉达格后对路透社表示。"他依然坚称没有参与（袭击事件）。他唯一承认的罪名是非法入境。"</p>
+<p>
+楚查特还对德新社称，没有任何法庭文件记载相关记录，所谓"认罪报告"是警方一手炮制出来的。</p>
+<p>
+泰国军政府发言人文泰曀胀呃?Winthai Suvaree)则对两名嫌疑人被关押在军事监狱期间受到刑讯的说法表示质疑。</p>
+<p>
+迄今为止依然没有任何团体出面承认策划实施"四面佛"爆炸案。曼谷政府表示，这一袭击事件旨在对泰国打击人口走私集团的行动进行报复，
+<a href="http://dw.com/zh/%E6%B3%B0%E8%AD%A6%E7%A7%B0%E6%9B%BC%E8%B0%B7%E7%88%86%E7%82%B8%E6%A1%88%E5%8F%AF%E8%83%BD%E9%9D%9E%E6%81%90%E8%A2%AD/a-18680924">而非恐怖主义袭击</a>。</p>
+<p>
+但一些安全事务专家则认为，爆炸行动策划者是为了报复泰国政府去年7月将100多名维吾尔人强行遣返中国。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19048924/18711095" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18711095_404,00.jpg" alt="Thailand Bangkok Bombenanschlag Einkaufszentrum öffentliche Tatortbegehung" title="“四面佛”袭击案另一名嫌疑人玉素甫"></a>
+<p>“四面佛”袭击案另一名嫌疑人玉素甫</p>
+</div>
+<p>中国在新疆地区的少数民族政策极具争议。批评者认为，北京政府通过强力手段限制维吾尔人的宗教和文化活动。</p>
+<p>
+楚查特律师表示，去年11月，卡拉达格和玉苏甫曾被军事法庭起诉，但因为审讯期间出现翻译问题，两人既未承认也未否认指控。
+<a href="http://dw.com/zh/%E6%9B%BC%E8%B0%B7%E7%88%86%E7%82%B8%E6%A1%88%E5%AB%8C%E7%8A%AF%E8%A2%AB%E8%B5%B7%E8%AF%89-%E7%BD%AA%E5%90%8D%E4%B8%8D%E5%90%AB%E6%81%90%E6%80%96%E4%B8%BB%E4%B9%89/a-18870379">两人当时被控十项罪名</a>，其中包括谋杀和非法持有爆炸物，但并没有被控实施恐怖活动。</p>
+<p>
+律师并没有透露第二名嫌疑人玉苏甫是否也否认指控。</p>
+<p>
+按照律师的说法，爆炸事件发生后，泰国警方共对17人发出逮捕令，其中15人依然在逃。</p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HvRF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国1月进出口跌幅远超预期</a>
 </h2>
 <p>
@@ -969,71 +1014,6 @@ rechts
 中国上个月在一份政策文件中宣布，北京希望与阿拉伯国家在国防和反恐领域加深合作，包括进行联合军事演习、情报共享、以及提供安全力量培训等。王毅说："中国外交政策有一个传统，那就是不参与军事性质的联盟，在国际反恐合作中也是如此。……但这并不意味着中国不愿意在反恐斗争中发挥自己的作用。中国已经在行动，只不过是用自己的方式。"</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hucw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国经济危机还有多远？</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)<b>瑞士《新苏黎世报》</b>以"
-<a href="http://www.nzz.ch/wirtschaft/ist-china-noch-zu-retten-1.18694346" rel="nofollow" target="external" class="icon external">中国的末日场景</a>"为题刊发客席评论，注意到了近年来中国企业的债务正在增长。文章指出，考虑到中国经济当前增长乏力，企业债务上升可能会给中国的银行业带来大麻烦。</p>
-<p>
-"曾经成功预言美国次贷危机的著名对冲基金经理巴斯(Kyle Bass)日前警告投资者说，我们正在中国见证全球迄今最大规模的经济失衡。巴斯指出，中国的商业银行正面临巨额坏账，可能会导致3.5万亿美元自持资金的损失；届时，对这些银行进行重组将对国家造成巨大负担，而中国经济想要重振国际竞争力，就需要让人民币急剧贬值。"</p>
-<p>
-文章接着指出，中国的企业债务除了规模庞大，其增长速度也十分惊人。"尽管在2009年经济危机之后，企业负债的增速已经有所放缓，但其增幅依然显著大于经济增长的速度。在其他处于上升阶段的经济体中，没有任何一个国家的企业负债规模或增速到达中国这样的水平。……而且，由于经济增长疲软，许多企业越发无力去偿还债务。"</p>
-<p>
-作者认为，造成这一问题的关键原因，就在于不少中国国企的投资都是依靠贷款来实现的，而这些投资项目原本并不具备良好的经济性。"通过发放贷款，国有企业得以维持生计，确保就业岗位，稳定住社会上的收入差距。而事实上，许多这样的企业本应该破产重组的。凯投宏观经济学家普里查德(Julian Evans-Pritchard)也认为，应该让一些企业破产，让另一些私有化。"</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%81%92%E6%8C%87%E8%B7%8C%E8%87%B33%E5%B9%B4%E5%8D%8A%E6%9C%80%E4%BD%8E%E7%82%B9-%E7%84%A6%E6%80%A5%E7%9C%8B%E8%8A%82%E5%90%8E%E4%B8%AD%E5%9B%BD%E8%A1%A8%E7%8E%B0/a-19044867" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">恒指跌至3年半最低点 焦急看节后中国表现</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在恒生中国企业指数本周下挫近7%、全球金融市场陷入熊市的大背景下，投资者目前异常紧张地等待看节后开盘的中国股市，以及中国政府在汇率方面的动作。 (12.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E4%B8%93%E5%AE%B6%E9%A2%84%E6%B5%8B%E7%8C%B4%E5%B9%B4%E8%82%A1%E5%B8%82%E8%B5%B0%E5%90%91/a-19036401" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德专家预测猴年股市走向</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国的生肖似乎已预言了2016年国际股市的起伏不定：普遍认为，“猴”的特点是不可预料和变化无常的。德国经济专家们对猴年的财经前景自有一番预测。 (09.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-"在今年3月初召开的全国人大上，将会广泛讨论国企改革的问题。但是，北京的掌权者恐怕不会愿意在经济问题上交出控制权。他们宁愿保持现状。中国将错失一次良机，它本可以将资金发放给那些能够认真对待资金的(国有)企业。中国现在不这么做，将会导致其经济增长的潜力无法发挥。"</p>
-<p>
-不过，作者在文章末尾也指出，与美国不同的是，中国政府几乎完全掌控着银行系统，"所以像雷曼兄弟倒闭这样的事件在中国不会发生。相比之下，到了最后关头，更有可能像90年代末那样，由财政部以及央行介入进行银行系统的重组。届时，中国的纳税人将会承受这一负担。普里查德也认为，中国不会发生金融危机，高负债率的后果只是生产力以及经济增速放缓。"</p>
-<p>
-<b>瑞士《经济金融报》</b>也刊发评论，关注了同样的话题。文章以"
-<a href="http://www.fuw.ch/article/china-in-den-strudeln-des-ubergangs/" rel="nofollow" target="external" class="icon external">身处过渡期旋涡中的中国</a>"为题，认为只要北京在资本领域不犯错误，中国就不会陷入危机。</p>
-<p>
-这篇评论首先指出，2009年全球经济危机之后，中国依靠强心针之类的刺激手段才得以维持经济高速增长，"现在到了清算的时刻"。然后，文章盘点了中国经济的广泛的产能过剩现象，并指出了随之而来的全面高负债率问题。此时，作者笔锋一转，写道："但是，经济大崩盘并非不可避免。中国并不是完全的市场经济体制。主要的债务方，其实都是'国家队'：比如地方政府、国有企业、或者国家庇护下的民营企业。而发放贷款的银行，也都掌握在国家手中。不需要天才般的灵光乍现，普通人就能明白，让银行的债权与贷款人的债务重组一下并非什么难事，毕竟一切重要的决定权都在同一个人手中。就算需要钱来堵漏，也毫无问题：中国人民银行不是独立央行，需要多少钱就能让它发行多少，甚至更多。这是一个政治问题。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19045590/16268477" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16268477_404,00.jpg" alt="Elektroofen im Edelstahlwerk Shanghai im Baosteel" title="中国的钢铁产能目前超过了全球市场的总需求"></a>
-<p>中国的钢铁产能目前超过了全球市场的总需求</p>
-</div> <p>
-作者接着指出，魔鬼藏身于细节之中，"中国政府是否会愿意实行这种'大重组'？这只有北京的领导层自己知道，我们只好猜测。北京现在的关键词是'供给侧改革'。在西方，'供给侧改革'指的是打破既有结构、既得利益，从而促进增长。恰恰是中国在过去30年间以史无前例的规模推行了这样的政策，取得了巨大的成功，数亿人民摆脱了贫困。"</p>
-<p>
-文章随后又分析了过去几十年需求侧为主的经济政策是造成如今经济关系扭曲的罪魁祸首，而如今不论是让经营不善的企业破产，还是掐断对需求侧的输血，都会激化产能过剩、加剧债务问题、增加银行面临的压力。但是，尽管短期内这些措施会造成增速放缓，但是长期来看却有利于增长。</p>
-<p>
-评论末尾指出："经济和金融的自由化，总是先会引起混乱。淌水过河到一半被困住的人，总是不禁会问：到底是继续前进呢还是掉头返回。混乱局面还会持续一些时间，但有一点可以确定：中国政府有意掌控局面，而中国政府也有能力掌控局面。如果不犯资本领域的错误--当然犯错的可能性永远不能排除--中国不会陷入经济危机。即便只有5%、甚至3%的增长率，它依然高于西方国家。"</p>
-<p>
-<i>[摘编自其他媒体的内容，不代表德国之声的立场或观点]</i></p>
 </p>
 <p>
 	<small> ============== 3天前</small>
