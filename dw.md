@@ -66,7 +66,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HvXI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲工人“急了”！ 不满中国钢铁倾销</a>
 </h2>
@@ -186,7 +186,7 @@ rechts
 <i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i><i>]</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HvkU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚西北部医院被炸　</a>
 </h2>
@@ -432,7 +432,7 @@ Schöneberger）一样在舞台小品节目中以此揶揄搞笑。她的老公�
 <em>使用我们的</em><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HvXI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国是不是市场经济？欧盟面临难题</a>
 </h2>
@@ -521,7 +521,7 @@ Schöneberger）一样在舞台小品节目中以此揶揄搞笑。她的老公�
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HvUi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“四面佛”爆炸案：维吾尔族嫌疑人翻供</a>
 </h2>
