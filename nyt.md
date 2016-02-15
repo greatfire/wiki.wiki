@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160215/c15einstein/" target="nyt-mirror">爱因斯坦也会犯错：险些撤回引力波理论</a>
+</h2>
+<p>引力波理论获证实再一次印证了爱因斯坦的伟大。但天才如他也不能避免犯错，有趣的是，他的一些最重大的失误恰恰源于否定自己：他险些发表了一篇撤回引力波理论的论文。                Ferdinand Schmutzer/Ã–NB-Bildarchiv via, Picturedesk                1921年，在维也纳演讲的爱因斯坦。                                    Popperfoto/Getty Images                    1944年，新泽西州，爱因斯坦在位于普林斯顿的家中。               ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160215/t15speech/" target="nyt-mirror">让计算机语音亲切自然，这是科学，更是艺术</a>
 </h2>
 <p>如何让计算机开口说话，而且富有感情和个性，这是一个无数工程师和语言学家共同面对的挑战。当前的合成语音还不足以模仿人类语言丰富的韵律与特色。                Cole Wilson for The New York Times                IBM研发中心沃森多模式实验室高级经理迈克尔·皮彻尼。                                    Cole Wilson for The New York Times                    IBM研发中心认知环境实验室研究员安迪·埃伦说，单词发音方面的出错率，是他们研发人工智能程序“沃...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160213/t13mag-ethicist/" target="nyt-mirror">伦理讨论：同性恋夫夫选择收养还是代孕？</a>
 </h2>
 <p>时报杂志“伦理专家”专栏就同性恋夫妇代孕生子、校方人员是否应投入时间为涉入官司的学生做担保，以及导师如何拒绝为不合格的学生写推荐信等问题，做出分析和解答。                Illustration by Tomi Um                                我和丈夫是同性恋，我们正在考虑通过捐赠的卵子和代孕拥有自己的孩子。有时我们在谈话中提起这件事时，别人总是以责备的语气问我们为什么不收养孩子。他们给出的理由往往是有那么多孩子需要良好的家庭，从道德上讲，收养孩子比花钱生育跟自己有基因联系的孩子更高尚。另外，购买卵子和花钱请人代孕也涉及伦理问题。我们想要亲生...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160213/t13mag-ethicist/" target="nyt-mirror">伦理讨论：同性恋夫妇选择收养还是代孕？</a>
-</h2>
-<p>时报杂志“伦理学家”专栏就同性恋夫妇代孕生子、校方人员是否应投入时间为涉入官司的学生做担保，以及导师如何拒绝为不合格的学生写推荐信等问题，一一做出解答。                Illustration by Tomi Um                                我和丈夫是同性恋，我们正在考虑通过捐赠的卵子和代孕拥有自己的孩子。有时我们在谈话中提起这件事时，别人总是以责备的语气问我们为什么不收养孩子。他们给出的理由往往是有那么多孩子需要良好的家庭，从道德上讲，收养孩子比花钱生育跟自己有基因联系的孩子更高尚。另外，购买卵子和花钱请人代孕也涉及伦理问题。我们想要亲生孩...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
