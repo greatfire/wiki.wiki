@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_australia_hk_drug_arrest" target="bbc-mirror">澳洲查获大量冰毒价值10亿拘捕4中国人</a>
+</h2>
+<p>澳大利亚警方破获一起重大毒品走私案，截获价值10亿澳元的冰毒，逮捕一名中国男子和3名香港居民。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160215_coc_chunyun_chengguan" target="bbc-mirror">大家谈中国：城管变身“雷锋侠”折射出什么？</a>
 </h2>
 <p>过去城管都是“躺枪”的表率，这次春运难得上了一次头条，居然还给扣上“雷锋侠”的帽子，确实令人摸不着头脑。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_us_supreme_court" target="bbc-mirror">美最高法院大法官去世 谁继任引发争议</a>
 </h2>
 <p>现任美国总统奥巴马是否应该任命继任者？民主党人士表达了望能及早任命继任者的意愿。然而共和党的总统候选人呼吁大选后再提名继任者。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_pakistan_valentinesday" target="bbc-mirror">巴基斯坦总统称情人节与传统文化不符</a>
-</h2>
-<p>近年来，情人节在巴基斯坦的很多城市都很盛行，如今巴基斯坦总统侯赛因提出了劝诫，表示情人节与该国的文化没有关联，不应庆祝。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
