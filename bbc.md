@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160215_china_stock_market_0215" target="bbc-mirror">猴年首个交易日 中国股市开盘大跌</a>
+</h2>
+<p>上证综指当天早上开盘大跌2.84%，跌破2700点大关，迅速赶上了上周全球股市的下跌步伐。</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_syria_turkey_kurds" target="bbc-mirror">叙利亚指责土耳其轰炸“侵犯主权”</a>
 </h2>
 <p>叙利亚说，土耳其向库尔德武装在叙利亚境内控制的阵地展开轰炸侵犯了叙利亚主权，并呼吁联合国安理会采取行动。</p>
@@ -51,13 +57,13 @@
 </h2>
 <p>韩国政府14日指出，朝鲜将开城工业园区内收入当中的70%用于发展核武器、购买奢侈品等。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_korea_kaesong_nuclear" target="bbc-mirror">韩国：朝鲜将开城收入七成用于发展核武</a>
 </h2>
 <p>韩国政府14日指出，朝鲜将开城工业园区内收入当中的70%用于发展核武器、购买奢侈品等。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160214_zhouxiaochuan_rmb" target="bbc-mirror">中国中央银行行长谴责投机力量瞄准中国</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160213_taiwan_earthquake_rescue_over" target="bbc-mirror">台湾地震：罹难者遗体全数找到搜救完毕</a>
 </h2>
 <p>台湾台南市长赖清德周六（2月13日）表示，倒塌的维冠金龙大楼找到了最后一名罹难者的遗体，搜救任务告一段落。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_brazil_zika_virus" target="bbc-mirror">兹卡病毒：巴西出动军队投入防疫</a>
-</h2>
-<p>巴西派遣20多万军人到全国各地宣导民众兹卡病毒防疫工作，总统罗塞夫表示兹卡疫情不会危害到今年8月的里约奥运。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
