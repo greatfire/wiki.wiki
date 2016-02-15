@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160215_vid_laser_beam" target="bbc-mirror">视频：英客机遭激光照射机师受伤急返航</a>
+</h2>
+<p>周日晚一架从伦敦起飞前往美国纽约的维珍航班由于驾驶舱遭到激光的故意照射，决定紧急返航。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_pope_tymieniecka" target="bbc-mirror">教皇约翰保罗二世信件暴露私密情感世界</a>
 </h2>
 <p>BBC获得的资料显示，已故罗马天主教皇约翰保罗二世曾经和一位名叫蒂米尼卡的女性保持了超过30年的亲密关系。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_eu_china_steel_protest" target="bbc-mirror">欧洲工人上街抗议 反对中国钢铁倾销</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>过去城管都是“躺枪”的表率，这次春运难得上了一次头条，居然还给扣上“雷锋侠”的帽子，确实令人摸不着头脑。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160215_fooc_saudi_arabia" target="bbc-mirror">记者来鸿：沙特梦打造出华美“鬼城”？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_syria_us_russia" target="bbc-mirror">奥巴马与普京电话商讨叙利亚危机</a>
 </h2>
 <p>奥巴马敦促普京停止空袭叙利亚反对力量，普京强调建立打击恐怖主义共同阵线、俄美国防部建立工作关系的重要性。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_world_afghan_civilian_casualties" target="bbc-mirror">阿富汗平民死伤数量去年“创史上最高”</a>
-</h2>
-<p>联合国派驻阿富汗的小组称，2015年在阿富汗冲突中死伤的平民数量激增，并创下历史最高纪录。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

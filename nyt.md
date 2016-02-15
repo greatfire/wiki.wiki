@@ -28,6 +28,24 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160215/t15well-exercise/" target="nyt-mirror">运动过度真的会损害心脏健康？</a>
+</h2>
+<p>锻炼对健康有益，但剧烈或长时间运动是否会造成心脏损伤？一项最新的研究综述让人们放下心来：锻炼更可能强健心脏，而非伤害它们。但注意了解家族心脏病史非常必要。                iStock                                有很多人都考虑在2016年参加马拉松比赛或其他长时间的耐力活动，然而，这样的雄心会不会造成运动过度？如此艰苦的锻炼会不会损伤我们的心脏？我们的配偶、其他家庭成员、当然还有我们自己不由产生了担忧。最新发表的一项科学综述让我们大为安心，但它同时也提出了一些警告。该研究发现，尽管大多数运动员的心脏都能承受大部分的运动，但也有例外。运动的沉重负...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160215/t15cover-vangogh/" target="nyt-mirror">踏着梵高的足迹游欧洲</a>
+</h2>
+<p>本文作者踏上一段梵高之旅，足迹遍布位于比利时、荷兰和法国，探访这位著名画家故居。这些地方见证他艺术生涯和人生起落，也使人们得以一窥梵高画作在现实中的踪迹。                Alex Cretey-Systermans for The New York Times                法国普罗旺斯的圣雷米附近，梵高画作《红色葡萄园》中描绘的葡萄园，以及高耸而优雅的丝柏树。                                    Van Gogh Museum, Amsterdam                    文森特·梵高，《戴灰色毡帽的自画像》，1...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160215/t15wisconsin/" target="nyt-mirror">《制造谋杀犯》：电影人视角下的一起美国冤案</a>
+</h2>
+<p>纪录片《制造谋杀犯》的主人公艾佛里曾因为性侵蹲了18年监狱，但新的DNA证据表明作案者另有其人；无罪释放之后，他又因涉嫌谋杀被捕。观众相信，他再次遭受了不公。                Lauren Justice for The New York Times                Netflix的系列纪录片《制造谋杀犯》说的是威斯康星州马尼托瓦克县的艾佛里家的事。                                    Netflix                    《制造谋杀犯》导演莫伊拉·德莫和劳拉·里恰尔迪在拍片时与史蒂芬·艾佛里的母亲多洛雷斯·艾佛里交...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160215/c15munich/" target="nyt-mirror">叙利亚问题难解，慕尼黑安全会议暗战不休</a>
 </h2>
 <p>叙利亚内战、俄罗斯军事干预及欧洲难民问题引发各国争论。虽然美俄达成旨在促使叙利亚停火的协议，但俄方诚意备受质疑。俄总理警告存在走向新冷战的危险。                Bassam Khabieh/Reuters                周日，叙利亚亲政府武装对由反对派控制的大马士革杜马区域进行空袭之后，民防组织成员在努力灭火。                慕尼黑——各个大国未能平息长达五年的叙利亚冲突，再加上俄罗斯的军事干预，以及伊斯兰恐怖主义的传播，给在这里举行的一年一度的安全会议蒙上了阴影。这次会议的举行，还恰逢欧洲在应对难民危机的一些新举措方面犹豫不决的时候。这次会议的...</p>
@@ -127,24 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/books/20160214/t14bkr-krugman/" target="nyt-mirror">保罗·克鲁格曼评《美国增长之起落》</a>
 </h2>
 <p>长期以来，人们一直认为我们身处一个革命性的变革时代。任教于西北大学的罗伯特·戈登却始终对这种科技乐观主义持反对态度，断言信息科技革命的主要影响已经过去。                Shout                                                                        2015年的罗伯特·戈登                    早在20世纪60年代，“未来主义”思潮曾经有过一个短暂的兴盛，许多书籍文章都试图预测未来的社会变化。其中最著名，也绝对是最详尽的一本书，是1967年出版的赫尔曼·卡恩(Herman Kahn)和安东...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160214/c14china/" target="nyt-mirror">美国反导防御系统令中韩关系生变</a>
-</h2>
-<p>中韩两国关系近年来随着领导人互访升温，但在朝鲜核试验和发射火箭后，韩国接受了美国提出的在半岛部署反导弹防御系统的计划，此举将在东亚对中国形成进一步威胁。                Jon Chol Jin/Associated Press                周一，朝鲜人聚集在首都平壤，庆祝火箭发射成功。                                    Pool photo by Ahn Young-Joon                    2014年，中国国家主席习近平和韩国总统朴槿惠在韩国总统府。                    北京——中国...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/food-wine/20160214/t14chinese/" target="nyt-mirror">告别油腻，华裔大厨探索创意美式中餐</a>
-</h2>
-<p>以往的美式中餐大多经过改良，以适应美国口味，给人油腻、黏糊糊的印象。现在，一群华裔大厨正在改变这种局面。他们开始转向传统，创造一种现代、有创意美式中餐。                Francesco Sapienza for The New York Times                                一位是获得资格认证的注册会计师。另一位刚完成芝加哥大学(University of Chicago)医学预科学位的要求。还有一位是摩根·斯坦利(Morgan Stanley)的初级职员——2001年9月11日那天，他在世贸中心(World Trade Center)南楼...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160214/c14chinazha/" target="nyt-mirror">《牛棚杂忆》英文版出版：文革幸存者的证词</a>
-</h2>
-<p>时隔近20年，季羡林以第一人称讲述文革遭遇的《牛棚杂忆》推出英文版。为其作序的作家查建英指出，这些文字弥足珍贵，为被掩盖、扭曲和遗忘的历史留下了真实的证言。                Associated Press                1967年1月8日，文化大革命早期，两名被打为反革命分子的男性脖子上挂着牌子游街。                                    Associated Press                    1967年11月1日，北京的路人阅读墙上的大字报。                                    ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
