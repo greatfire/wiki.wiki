@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160215_taiwan_earthquake" target="bbc-mirror">台湾政府机关降半旗哀悼地震罹难者</a>
+</h2>
+<p>台湾政府机关在新春假期结束后正式恢复办公，并降半旗为台南地震中罹难的114名死者哀悼。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/02/160215_viewpoint_love_story" target="bbc-mirror">读者来稿：我的爱情故事</a>
 </h2>
 <p>面对父母的“审讯”，她很快就“招供”了。她的父母得知我的家庭和个人情况之后，坚决表示反对，理由是我配不上她......</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>今年1月日本央推出负利率政策，东京股市伴随世界经济多种忧虑因素暴跌，令“安倍经济学已结束”的看法扩大到政界。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160215_stiglitz_china_stock_market" target="bbc-mirror">斯蒂格利茨：中国应重新设计熔断机制</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_korea_kaesong_nuclear" target="bbc-mirror">韩国：停工开城工业区以减轻安全担忧</a>
 </h2>
 <p>韩国统一部部长洪容杓表示，“朝鲜只会持续加强武器研发，而我们要采取果断行动来减轻人民对于国家安全的担忧。”韩国政府14日指出，朝鲜将开城工业园区内收入当中的70%用于发展核武器、购买奢侈品等。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_korea_kaesong_nuclear" target="bbc-mirror">韩国：暂停开城工业区运作以减轻安全担忧</a>
-</h2>
-<p>韩国统一部部长洪容杓表示，“朝鲜只会持续加强武器研发，而我们要采取果断行动来减轻人民对于国家安全的担忧。”</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
