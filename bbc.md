@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160215_cant_artandculture_audio" target="bbc-mirror">节目重温：环宇风情（粤语）</a>
+</h2>
+<p>节目重温：环宇风情（粤语）</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160215_china_economy_likeqiang_challenge" target="bbc-mirror">李克强：中国经济面临挑战和新不确定因素</a>
 </h2>
 <p>李克强在周一的谈话中表示，中国经济今年面临十分复杂的局面，但政府的“工具箱里还有很多工具”。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>一名从广州入境的乘客经确认为中国的第二例兹卡病毒感染病例，他曾经在委内瑞拉工作过3年多。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_thailand_blast" target="bbc-mirror">曼谷爆炸案：律师称当事人遭酷刑逼供</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_hsbc_headquaters" target="bbc-mirror">汇丰宣布总部续留伦敦 亚洲仍是策略核心</a>
 </h2>
 <p>汇丰控股宣布总部续留伦敦，而非迁往香港。汇丰在声明中强调，亚洲“仍然是汇丰集团的策略核心”，而且“特别重视在珠江三角洲地区及东盟的进一步投资”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160215_china_trade_january" target="bbc-mirror">中国1月进出口数据大幅下降 贸易顺差创纪录</a>
-</h2>
-<p>1月中国进出口总值1.88万亿元人民币，同比下降9.8%。其中，出口1.14万亿元，下降6.6%；进口7375.4亿元，下降14.4%。贸易顺差达到创纪录的4062亿元。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
