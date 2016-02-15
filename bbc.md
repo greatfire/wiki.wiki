@@ -39,7 +39,7 @@
 </h2>
 <p>以色列官员说，以色列军警在西岸开枪打死试图袭击以方安全部队的三名巴勒斯坦青少年。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160214_uk_britons_held" target="bbc-mirror">希腊警方逮捕藏匿大量枪支的英国人</a>
 </h2>
