@@ -17,6 +17,120 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HvWs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">澳大利亚警方查获12.6亿澳元冰毒</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）澳大利亚司法部长米歇尔·基南（Michael Keenan)表示，澳大利亚警方与中方的这次联合行动是澳大利亚迄今查获液体冰毒数量最大的一次，相当于360万个人剂量，在澳大利亚的街头售价高达12.6亿澳元。</p>
+<p>
+澳大利亚联邦警察指挥官希恩（Christ Sheehan）说，该行动始于2015年12月，澳大利亚边防在悉尼检查一个来自香港的集装箱时发现里面装满了凝胶内衣垫，内含190升液体
+<a href="http://dw.com/zh/%E7%BB%9D%E5%91%BD%E5%86%B0%E6%AF%92/a-17581249">冰毒</a>。澳大利亚联邦警署之后展开调查并顺藤摸瓜，在悉尼5个仓库的美术用品中发现530升液体冰毒。</p>
+<p>
+今年1月，一名33岁的香港男子被逮捕。他被指控与内衣垫冰毒案有关。此外，警方还逮捕了一名37岁的香港男子和一名52岁的香港女子以及一名59岁的中国内地男子。三人被指参与制造仓库中发现的商业化批量生产的冰毒。</p>
+<p>
+澳大利亚联邦警察指挥官希恩说："我们相信，被捕的这些人不只是小角色，而是这个犯罪团伙的重要人物。"他表示，一旦指控成立，这些人将面临终身监禁。</p>
+<p>
+去年11月，澳大利亚警方和中国国家禁毒委员会首次展开火焰特别行动，旨在打击活跃的冰毒市场。双方就犯罪团伙的藏匿手段、运输路线、从中国东南部向澳大利亚进口的途径等搜集情报。澳大利亚司法部长米歇尔·基南表示，国际合作已经获得令人瞩目的成果。</p>
+<p>
+两个月前，澳大利亚总理特恩布尔推出了一项资金投入高达3亿澳元的战略，旨在应对该国日益严重的冰毒问题。一项政府报告显示，从2007年到2013年，澳大利亚冰毒上瘾者增加了一倍，2013年达到20多万人，比例超过大多数国家。</p>
+<p>
+一个澳大利亚犯罪委员会去年发表的一份报告称，一克冰毒在中国的售价为80美元，在澳大利亚售价则高达500美元。</p>
+
+<p>
+<em>使用我们的</em><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HvXI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国是不是市场经济？欧盟面临难题</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在中国的许多经济领域，毫无节制的原始资本主义都大行其道。而中国的富裕及经济增长目前则主要依靠大量的中小型企业，尤其是服务行业的私营企业。中国要在今后几十年内完成向消费型社会的转型，这些私营企业正是关键所在。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%89%BF%E8%AE%A4%E4%B8%AD%E5%9B%BD%E5%AE%8C%E5%85%A8%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E%E5%9C%B0%E4%BD%8D%E4%B8%8D%E4%BC%9A%E9%80%A0%E6%88%90%E5%A4%A7%E9%87%8F%E5%A4%B1%E4%B8%9A/a-19013093" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">承认中国完全市场经济地位不会造成大量失业</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E4%B8%AD%E4%B8%96%E8%B4%B8%E4%BA%89%E7%AB%AF-%E4%B8%AD%E5%9B%BD%E9%A6%96%E6%88%98%E9%A6%96%E8%83%9C/a-18988809" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧中世贸争端 中国首战首胜</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧盟对中国产钢铁紧固件实施反倾销制裁的做法被世界贸易组织否定。这不仅可以让中国反守为攻，要求欧盟赔偿，而且还能加速世贸组织承认中国市场经济地位的进程。 (19.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E4%B8%8B%E5%8D%8A%E5%B9%B4%E5%86%B3%E5%AE%9A%E6%98%AF%E5%90%A6%E7%BB%99%E4%BA%88%E4%B8%AD%E5%9B%BD%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E%E5%9C%B0%E4%BD%8D/a-18976069" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟下半年决定是否给予中国市场经济地位</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧盟首次就是否给予中国市场经济地位举行磋商。不过，决定预计将在下半年作出。欧盟制造业要求维持现状。 (13.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BB%99%E4%BA%88%E4%B8%AD%E5%9B%BD%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E%E5%9C%B0%E4%BD%8D%E6%AC%A7%E7%9B%9F%E5%B1%95%E5%BC%80%E8%BE%A9%E8%AE%BA/a-18970885" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">给予中国市场经济地位？欧盟展开辩论</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧盟将就今年12月是否给予中国市场经济地位开启辩论。欧盟的难题是：一方面要防止中国采取贸易报复行动，另一方面还要保护重要工业不受倾销产品的损害。 (11.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%A1%91%E5%BE%B7%E6%96%BD%E8%80%90%E5%BE%B7%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%88%90%E7%BB%A9%E4%B8%8E%E9%97%AE%E9%A2%98%E5%90%8C%E6%A0%B7%E4%BB%A4%E4%BA%BA%E6%83%8A%E5%8F%B9/a-17726310" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0"> 桑德施耐德：“中国的成绩与问题同样令人惊叹”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周三，首届德中经济论坛在科隆工商会举行。知名中国问题专家、德国外交政策研究所所长桑德施耐德就中国政府改革政策的目标和风险发表演讲。本台记者在会议期间对他进行专访。 (21.06.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E5%9C%A8%E5%8D%8E%E4%BC%81%E4%B8%9A%E9%9D%A2%E4%B8%B4%E6%9C%BA%E4%BC%9A%E4%B8%8D%E5%B9%B3%E7%AD%89/a-17322936" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“欧洲在华企业面临机会不平等”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧洲企业进入中国已有十个年头，建立了巨大产能。这些企业对今年11月中共三中全会的改革主张非常关注。德国之声就改革主张和经济壁垒问题，采访了欧盟商会中国地区的副主席萨克（Stefan Sack）。 (24.12.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>而大型企业集团的情况则大不相同：比如重工业、银行业和基础设施行业中，重要企业都是国有企业，或者受到国家控制。</p>
+<p>
+<b>欧洲院外游说集团担心工作岗位流失</b></p>
+<p>
+欧盟内部重要的经济界游说团体警告称：如果欧盟正式认可中国的市场经济地位，中国企业-其中恰恰包括得到国家补助的国有企业-就可以更为容易地进入欧洲市场。游说者们担心，得到补贴的中国产廉价商品将打击欧洲本地产品，并导致工作岗位流失。</p>
+<p>
+北京政府并不同意这样的说法。中国经济部发言人沈丹阳今年1月20日在谈到相关问题时表示，中国政府已经注意到，近期一些欧盟行业组织宣称如果承认中国的市场经济地位，会给当地的就业和经济发展带来"所谓的巨大负面影响"。中方认为，"这些观点仅代表部分行业利益，欧方全面客观的政策决定不能以此为依据。"</p>
+<p>
+<b>补贴"重灾区"：钢铁、太阳能电池和服装</b></p>
+<p>
+钢铁、太阳能电池和服装：这三大行业一向在欧洲被视为中国通过国家补贴的方式进行不公平廉价竞争的样板。中国的铁路工业在欧洲市场上也日益咄咄逼人，而这正是目前受到中国政府补贴最高的行业。</p>
+<p>
+中国究竟是不是市场经济？对欧盟来说，这无疑是一个难题，其政治含义要远远超过经济内涵。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19049084/18894926" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18894926_404,00.jpg" alt="China Stahlwerk in Beijing" title="欧盟钢铁业认为，中国竞争者得到大量国家补助"></a>
+<p>欧盟钢铁业认为，中国竞争者得到大量国家补助</p>
+</div>
+<p>而工业界已经通过实际行动要求欧盟对这一问题作出否定的回答。周一（2月15日），欧洲钢铁业界代表在布鲁塞尔举行抗议活动。组织者表示，将有来自15个国家的约4500人参与示威，其中包括约1500名德国代表。他们指责中国厂商以低于生产成本的价格在欧洲市场倾销产品。欧盟委员会此前已经多次因"倾销"而对中国的钢铁产品征收惩罚性关税。最近一次是今年1月底，欧盟宣布向中国产高强度HFP钢筋产品征收9.2%至13%关税，为期半年。此外相关欧盟机构还在针对中国产品展开多项反倾销调查。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HvUi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“四面佛”爆炸案：维吾尔族嫌疑人翻供</a>
 </h2>
 <p>
@@ -904,119 +1018,6 @@ rechts
 </p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HuiX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚停火？反对派满腹狐疑</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）曾经在阿萨德麾下担任叙利亚副总理的希贾卜(Riad Hidschab)，2012年倒戈后，如今是叙反对派各派别的首席协调员，他对阿萨德的决策以及行为方式了如指掌。针对最新提出的停火建议，希贾卜以及其他反对派成员都认为，只有在阿萨德下台的情况下才能接受停火。</p>
-<p>
-希贾卜对媒体表示："停止对平民以及居民区的轰炸是'暂时放下武器'。真正实现'停火'，必须要切实推动政治进程，必须要让阿萨德交出大权，必须要让外国武装力量撤出叙利亚。"</p>
-<p>
-希贾卜对是否能够实现真正停火表示怀疑。目前，叙利亚政府军依然在强硬地对反对派各武装发动攻势，尤其是在北部的阿勒颇地区。阿勒颇市的东城目前为反对派所占领，但是最重要的补给线路已经被政府军切断；反对派事实上已经在阿勒颇市被政府军包围。</p>
-<p>
-政府军的盟友包括什叶派武装以及俄罗斯空军。不过，俄军一直坚称在叙利亚的空袭行动只针对恐怖组织"伊斯兰国"。日内瓦海湾研究中心的防务问题专家阿勒阿尼(Mustafa Alani)则指出，俄罗斯不仅仅是在打击"伊斯兰国"，"在叙利亚南部并没有'伊斯兰国'等极端组织，但是俄军依然对那里发动了大约800次空袭，帮助叙利亚政府军控制那里的边境；
-<a href="http://dw.com/zh/%E5%8F%99%E5%88%A9%E4%BA%9A%E9%98%BF%E5%8B%92%E9%A2%87%E6%88%98%E4%BA%8B%E5%B7%B2%E8%87%B4%E6%95%B0%E7%99%BE%E4%BA%BA%E4%B8%A7%E7%94%9F/a-19038396">在北部的阿勒颇地区也是同样的情况</a>。" </p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19045937/19044779" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19044779_404,00.jpg" alt="Deutschland Münchener Sicherheitskonferenz 2016 Staffan de Mistura" title="联合国叙利亚问题特使德米斯图拉"></a>
-<p>联合国叙利亚问题特使德米斯图拉</p>
-</div> <p>
-这也是上周有关叙利亚内战的谈判无法取得进展的一大原因。谈判代表在日内瓦谈着和平，与此同时政府军则在俄军战机的协同下向前推进，占领了此前由反对派控制的地区。也正因此，叙利亚反对派谈判委员会的穆斯拉特(Salim al-Muslat)对
-<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E7%A4%BE%E4%BC%9A%E5%AF%BB%E6%B1%82%E4%B8%80%E5%91%A8%E5%86%85%E5%9C%A8%E5%8F%99%E5%88%A9%E4%BA%9A%E5%AE%9E%E7%8E%B0%E5%81%9C%E7%81%AB/a-19044125">美俄的叙利亚停火共识</a>表示怀疑；他说："我们赞赏我们的朋友们为帮助叙利亚人民而作出的努力。而现在，我们需要看到切实的行动。一旦停火共识能够转化成现实，我们就准备好开启政治进程。"</p>
-<p>
-<b>阿萨德：决心收复全部国土</b></p>
-<p>
-联合国叙利亚问题特使德米斯图拉(Staffan de Mistura)则乐观地认为，叙利亚问题和平谈判能够重新开启。他在接受德国之声采访时表示，除了停火谈判，别无他选。德米斯图拉还特别强调了俄罗斯对叙利亚政府的影响力。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19045937/19045412" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19045412_404,00.jpg" alt="Damaskus Baschar al-Assad AFP Interview" title="阿萨德周四接受了法新社专访"></a>
-<p>阿萨德周四接受了法新社专访</p>
-</div> <p>
-就在周四，叙利亚总统阿萨德在接受法新社采访时强调，他决心收复整个叙利亚。"如果我们说，我们放弃国家的某一部分，这是不符合逻辑的。"阿萨德表示，打击反对派武装的战斗可能会是长期的。他还指出，收复全部国土是一个"我们毫不犹豫去争取实现的目标"。与此同时，阿萨德也表示愿意就结束内战问题参加谈判。他说，叙利亚政府从危机一开始就做好了"谈判以及政治行动的准备"，但是"谈判不意味着停止反恐战争"。阿萨德说，两方面都是必须的，而且并不相互关联。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hui8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">王毅：要让朝鲜“付出必要代价”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据路透社报道，中国外长王毅周五在慕尼黑表示，中国将会支持联合国通过有关朝鲜问题的新决议，让平壤为最近的卫星发射行为"付出必要的代价"，最终的目标是将该国拉回到谈判桌上来。</p>
-<p>
-朝鲜从2006年进行第一次核试验之后，一直受到联合国的制裁。从那时至今，该国又进行了三次核试验，包括上个月的一次，此外还有多次利用弹道导弹技术进行的卫星发射。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E6%98%AF%E5%90%A6%E4%BC%9A%E5%BC%95%E5%8F%91%E4%B8%9C%E5%8C%97%E4%BA%9A%E5%86%9B%E5%A4%87%E7%AB%9E%E8%B5%9B/a-19037630" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜是否会引发东北亚军备竞赛？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>平壤试射远程火箭后，其邻国更加担忧朝鲜会进行新的核武器试验。东北亚地区是否会进入一场军备竞赛？ (10.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E8%A2%AB%E9%87%91%E6%AD%A3%E6%81%A9%E6%8C%9F%E6%8C%81%E7%9A%84%E4%B8%AD%E5%9B%BD/a-19036316" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：被金正恩挟持的中国</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>《南德意志报》指出，金正恩的所作所为都经过冷静计算，而担忧朝鲜政权垮台的中国在某种程度上可说是受到金正恩的挟持。另外，中国企业在西方大肆采购也是本期德语媒体关注的话题。 (09.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%9F%A9%E5%9B%BD%E6%88%96%E5%85%81%E8%AE%B8%E7%BE%8E%E5%9B%BD%E9%83%A8%E7%BD%B2%E8%90%A8%E5%BE%B7%E5%AF%BC%E5%BC%B9%E9%98%B2%E5%BE%A1%E7%B3%BB%E7%BB%9F/a-19034873" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">韩国或允许美国部署"萨德"导弹防御系统</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>朝鲜发射卫星后，美韩均对这一行径作出快速反应。五角大楼表示将尽快落实在韩国部署导弹防御系统事宜。 (09.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E5%A5%A5%E9%80%9A%E7%94%B5%E8%AF%9D-%E5%AF%BB%E6%B1%82%E5%85%B1%E8%AF%86%E5%88%B6%E8%A3%81%E6%9C%9D%E9%B2%9C/a-19030458" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习奥通电话 寻求共识制裁朝鲜</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国总统奥巴马与中国国家主席习近平在周五晚间就朝鲜问题通了电话，双方一致认为应当推动一份“有效的”安理会决议来应对平壤方面的挑衅。 (06.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>华盛顿和北京此前在如何应对朝鲜的问题上出现分歧，美国敦促采取更强硬的制裁措施，而中国则强调对话的重要性。</p>
-<p>
-尽管如此，王毅周五在接受路透社采访时指出，现在是时候推行"强硬的"决议了："我们支持联合国安理会采取进一步行动，通过一份新的决议来让朝鲜对自己的行为付出必要代价。"</p>
-<p>
-联合国安理会正在就制定一份新的有关朝鲜问题的决议进行商议。外交人士透露，美国已经在敦促将制裁措施的涉及范围扩大到超出朝鲜核武器和导弹计划之外的领域，而中国则坚持任何进一步的措施都必须聚焦在无核化这个问题上。</p>
-<p>
-在被问到北京是否会支持更严厉的经济制裁时，王毅表示，新决议的涉及面将十分广泛，但是其目标应该是制止平壤发展核武器和导弹技术的努力。</p>
-<p>
-"制裁不是最终目的，我们的目标应该是让朝鲜半岛核问题重新回到谈判解决的渠道上来"，他说。</p>
-<p>
-美国国务院发言人柯比（John Kirby）表示，美国国务卿克里在慕尼黑与王毅会面之后，敦促中国利用其对平壤的影响力，来协助国际社会加大对朝鲜的施压力度。</p>
-<p>
-王毅则对路透社表示，中国对于美国在韩国部署"萨德"导弹防御系统（THAAD）的计划存在担忧，因为"不需要专家，普通人也能看出来"，该反导系统并非仅仅用来保护韩国，而是有更广泛的目的，"甚至可能针对中国"。他呼吁美方重新考虑这一战略部署计划。</p>
-<p>
-除了朝鲜问题之外，王毅在接受路透社采访时还谈到了叙利亚和反恐问题。他表示，中国不会参加任何中东地区的反恐联盟，但是会通过自己的方式贡献力量，并强调中国已经在为伊拉克提供帮助。</p>
-<p>
-中国上个月在一份政策文件中宣布，北京希望与阿拉伯国家在国防和反恐领域加深合作，包括进行联合军事演习、情报共享、以及提供安全力量培训等。王毅说："中国外交政策有一个传统，那就是不参与军事性质的联盟，在国际反恐合作中也是如此。……但这并不意味着中国不愿意在反恐斗争中发挥自己的作用。中国已经在行动，只不过是用自己的方式。"</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
