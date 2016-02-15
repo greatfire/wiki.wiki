@@ -32,7 +32,7 @@
 </h2>
 <p>大法官斯卡利亚的去世将美国两党拖入新的政治斗争，控制参众两院的共和党将力阻总统奥巴马在最后任期内提名自由派继任者，以免打破最高法院现有的平衡。                Charles Rex Arbogast/Associated Press                                                    Paul Hosefros/The New York Times                                        加利福尼亚州兰乔米拉奇——美国最高法院大法官安东宁·斯卡利亚(Justice Antonin Scali...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160215/c15einstein/" target="nyt-mirror">爱因斯坦也会犯错：险些撤回引力波理论</a>
 </h2>
