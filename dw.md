@@ -17,6 +17,91 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HvXI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲工人“急了”！ 不满中国钢铁倾销</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）布鲁塞尔警方估计，约有来自欧洲17个国家的5200名钢铁工人代表聚集在欧盟总部大楼前。他们要向欧盟委员会主席容克（Jean-Claude Juncker）表达欧洲钢铁工人的不满和愤怒。<br><br>
+组织者表示，数以千计的抗议者中还包括约1500名德国代表。他们指责中国厂商以低于生产成本的价格在欧洲市场倾销产品。要求欧盟不要承认中国市场经济地位，否则欧洲将丢失数以万计的岗位。<br><br>
+警方称，示威者沿途吹哨子和燃放爆竹，并在部分欧盟机构办事处按门铃。</p>
+<p>
+上周，欧盟委员会刚刚宣布对中国进口的三种钢材展开新的反倾销调查，以确保欧盟贸易公平交易，包括法、德、英、意大利、波兰、比利时和卢森堡——七国部长联合呼吁欧盟保障公平竞争条件，敦促欧盟注意钢铁业因倾销带来的经营困境。</p>
+<p>
+<b>欧洲院外游说集团担心工作岗位流失</b></p>
+<p>
+在中国的许多经济领域，毫无节制的原始资本主义都大行其道。而中国的富裕及经济增长目前则主要依靠大量的中小型企业，尤其是服务行业的私营企业。中国要在今后几十年内完成向消费型社会的转型，这些私营企业正是关键所在。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%89%BF%E8%AE%A4%E4%B8%AD%E5%9B%BD%E5%AE%8C%E5%85%A8%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E%E5%9C%B0%E4%BD%8D%E4%B8%8D%E4%BC%9A%E9%80%A0%E6%88%90%E5%A4%A7%E9%87%8F%E5%A4%B1%E4%B8%9A/a-19013093" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">承认中国完全市场经济地位不会造成大量失业</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E4%B8%AD%E4%B8%96%E8%B4%B8%E4%BA%89%E7%AB%AF-%E4%B8%AD%E5%9B%BD%E9%A6%96%E6%88%98%E9%A6%96%E8%83%9C/a-18988809" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧中世贸争端 中国首战首胜</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧盟对中国产钢铁紧固件实施反倾销制裁的做法被世界贸易组织否定。这不仅可以让中国反守为攻，要求欧盟赔偿，而且还能加速世贸组织承认中国市场经济地位的进程。 (19.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E4%B8%8B%E5%8D%8A%E5%B9%B4%E5%86%B3%E5%AE%9A%E6%98%AF%E5%90%A6%E7%BB%99%E4%BA%88%E4%B8%AD%E5%9B%BD%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E%E5%9C%B0%E4%BD%8D/a-18976069" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟下半年决定是否给予中国市场经济地位</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧盟首次就是否给予中国市场经济地位举行磋商。不过，决定预计将在下半年作出。欧盟制造业要求维持现状。 (13.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BB%99%E4%BA%88%E4%B8%AD%E5%9B%BD%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E%E5%9C%B0%E4%BD%8D%E6%AC%A7%E7%9B%9F%E5%B1%95%E5%BC%80%E8%BE%A9%E8%AE%BA/a-18970885" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">给予中国市场经济地位？欧盟展开辩论</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧盟将就今年12月是否给予中国市场经济地位开启辩论。欧盟的难题是：一方面要防止中国采取贸易报复行动，另一方面还要保护重要工业不受倾销产品的损害。 (11.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%A1%91%E5%BE%B7%E6%96%BD%E8%80%90%E5%BE%B7%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%88%90%E7%BB%A9%E4%B8%8E%E9%97%AE%E9%A2%98%E5%90%8C%E6%A0%B7%E4%BB%A4%E4%BA%BA%E6%83%8A%E5%8F%B9/a-17726310" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0"> 桑德施耐德：“中国的成绩与问题同样令人惊叹”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周三，首届德中经济论坛在科隆工商会举行。知名中国问题专家、德国外交政策研究所所长桑德施耐德就中国政府改革政策的目标和风险发表演讲。本台记者在会议期间对他进行专访。 (21.06.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E5%9C%A8%E5%8D%8E%E4%BC%81%E4%B8%9A%E9%9D%A2%E4%B8%B4%E6%9C%BA%E4%BC%9A%E4%B8%8D%E5%B9%B3%E7%AD%89/a-17322936" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“欧洲在华企业面临机会不平等”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧洲企业进入中国已有十个年头，建立了巨大产能。这些企业对今年11月中共三中全会的改革主张非常关注。德国之声就改革主张和经济壁垒问题，采访了欧盟商会中国地区的副主席萨克（Stefan Sack）。 (24.12.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>而大型企业集团的情况则大不相同：比如重工业、银行业和基础设施行业中，重要企业都是国有企业，或者受到国家控制。</p>
+<p>
+欧盟内部重要的经济界游说团体警告称：如果欧盟正式认可中国的市场经济地位，中国企业-其中恰恰包括得到国家补助的国有企业-就可以更为容易地进入欧洲市场。游说者们担心，得到补贴的中国产廉价商品将打击欧洲本地产品，并导致工作岗位流失。</p>
+<p>
+北京政府并不同意这样的说法。中国经济部发言人沈丹阳今年1月20日在谈到相关问题时表示，中国政府已经注意到，近期一些欧盟行业组织宣称如果承认中国的市场经济地位，会给当地的就业和经济发展带来"所谓的巨大负面影响"。中方认为，"这些观点仅代表部分行业利益，欧方全面客观的政策决定不能以此为依据。"</p>
+<p>
+<b>补贴"重灾区"：钢铁、太阳能电池和服装</b></p>
+<p>
+钢铁、太阳能电池和服装：这三大行业一向在欧洲被视为中国通过国家补贴的方式进行不公平廉价竞争的样板。中国的铁路工业在欧洲市场上也日益咄咄逼人，而这正是目前受到中国政府补贴最高的行业。</p>
+<p>
+欧盟委员会此前已经多次因"倾销"而对中国的钢铁产品征收惩罚性关税。最近一次是今年1月底，欧盟宣布向中国产高强度HFP钢筋产品征收9.2%至13%关税，为期半年。此外相关欧盟机构还在针对中国产品展开多项反倾销调查。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HvlU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：疲软的出口与兴旺的海外投资</a>
 </h2>
 <p>
@@ -50,7 +135,7 @@
 <i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i><i>]</i></p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HvkU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚西北部医院被炸　</a>
 </h2>
@@ -473,7 +558,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HvKl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜挪用开城外汇搞核试验</a>
 </h2>
@@ -949,51 +1034,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HuyE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">当东方遇到西方：香港设计师亮相纽约</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在全球四大最知名时装周当中，纽约总是"打头阵"的一个。而在今年的纽约时装周上，来自香港的三名设计师举行了一场名为"时尚香港"（Fashion Hong Kong）的时装汇演，以其饱满的色彩和精妙的剪裁赢得了关注。这也是香港时装业扩大在美国的顾客基础，稳固其在全球时尚版图中地位的又一行动。</p>
-<p>
-这场时装汇演于周五在与麦迪逊广场花园一街之隔的莫尼汉车站（Moynihan Station）举行，随后相关品牌还在纽约市时装重镇苏豪区(SoHo)设置陈列室，供时尚业买手参观订购。这也是12年来，香港贸易发展局第一次派出其本土设计师去参加纽约时装周，三名设计师分别是黄梓维（Harrison Wong）、伍均琪（Hidy Ng）和何善恒（Polly Ho）。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19046910/18857848" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18857848_404,00.jpg" alt="Amerika - New York" title="12年来，香港设计师首次重登纽约时尚殿堂"></a>
-<p>12年来，香港设计师首次重登纽约时尚殿堂</p>
-</div>
-<p>"我的心情十分激动"，何善恒说。这位在英国接受过专业培训的女设计师两年前创立了个人品牌Loom Loop。"这是我第一次来到纽约，我觉得这座城市非常可爱，人也很亲切。"</p>
-<p>
-她所推出的2016秋冬季胶囊系列女装成衣灵感来源于中国经典爱情故事"梁祝"，但同时又糅合进伦敦式的冷漠酷感，中性运动风格的剪裁与蝴蝶图案、夸张的蝴蝶配饰等，混合出别具一格的味道。富有代表性的单品包括印有蝴蝶花纹的彩色真丝紧身裤和连衣裙，以及带有多层次折边设计的夹克衫，还有巨大的蝴蝶帽饰、项链和耳环等，打造充满个性又不失诙谐的独特风格。</p>
-<p>
-"我们的品牌可以说是东方遇到西方，或者是西方遇到东方"，何善恒在自己的纽约时装周处女秀开始前对法新社记者表示。她将品牌客户群的风格总结为：知书达理、开明聪慧。"她们是独立的女性，希望能够表现出自己的个性，不愿意泯然于众"，她解释道，"这样的女性就是我的灵感缪斯！"</p>
-<p>
-目前，该品牌的服装还只在香港和新加坡发售，何善恒希望能够通过这次的时装秀以及showroom的展示来赢得更多时尚买手的青睐。</p>
-<p>
-上一次香港贸发局派出本土设计师参加纽约时装周还是在2003年，而这一次的重新出发也选择了合适的时机，因为当下美国时尚界正在兴起一股"中国热"，凡是与中国文化有关的设计都倍受追捧。</p>
-<p>
-"这次，我们将试图更多地聚焦于一些商务洽谈"，香港贸发局北美地区主管周瑞（Ralph Chow）对法新社记者表示，"我们现在致力于推广香港的独有形象，那就是东西方分化的结合。"他还介绍道，这次时装陈列室的展示将持续至13日，除了上述三位参加时装秀的设计师作品之外，还有一系列其他香港品牌的成衣和配饰设计作品参展，以吸引更多的买手和经纪人。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19046910/19046954" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19046954_401,00.jpg" alt="Fashion Hong Kong New York Fashion Week " title="男装设计师黄梓维的作品"></a>
-<p>男装设计师黄梓维的作品</p>
-</div> <p>
-黄梓维是参加时装秀的三位设计师中唯一一位男装成衣设计师。"我的设计风格是非常国际化的"，他对法新社表示，"这些衣服基本上都是大都市风格，因为香港是个非常现代的世界性大都市，纽约也是。"</p>
-<p>
-不过他也幽默地说，两座城市唯一的区别就是气候。"这里（纽约）太冷了，我们（在香港）不会穿那么厚的衣服。"</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>

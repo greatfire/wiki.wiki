@@ -99,7 +99,7 @@
 </h2>
 <p>今年1月日本央推出负利率政策，东京股市伴随世界经济多种忧虑因素暴跌，令“安倍经济学已结束”的看法扩大到政界。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160215_stiglitz_china_stock_market" target="bbc-mirror">斯蒂格利茨：中国应重新设计熔断机制</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>1月中国进出口总值1.88万亿元人民币，同比下降9.8%。其中，出口1.14万亿元，下降6.6%；进口7375.4亿元，下降14.4%。贸易顺差达到创纪录的4062亿元。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160215_japan_economy_contraction" target="bbc-mirror">日本经济去年第四季度萎缩1.4%</a>
 </h2>
