@@ -21,19 +21,19 @@
 </h2>
 <p>虽然小布什在美国是一个争议人物，但他与其也曾担任过美国总统的父亲都曾在南卡罗来纳州赢得过初选。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160215_cant_artandculture_audio" target="bbc-mirror">节目重温：环宇风情（粤语）</a>
 </h2>
 <p>节目重温：环宇风情（粤语）</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_us_asean_summit" target="bbc-mirror">美国东盟峰会加州开幕 中国为关键议题</a>
 </h2>
 <p>奥巴马总统将与东盟领导人举行峰会，从经济到合作，从反恐到南海。虽然美国官方强调峰会不是针对中国，但是中国将不可避免地在讨论议题之列。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160215_china_economy_likeqiang_challenge" target="bbc-mirror">李克强：中国经济面临挑战和新不确定因素</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>英国主流媒体关注中国作家杨继绳无法赴美领奖；汇丰控股集团决定不把总部搬到香港。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_australia_hk_drug_arrest" target="bbc-mirror">澳洲查获大量冰毒价值10亿拘捕4中国人</a>
 </h2>
