@@ -21,7 +21,7 @@
 </h2>
 <p>BBC获得的资料显示，已故罗马天主教皇约翰保罗二世曾经和一位名叫蒂米尼卡的女性保持了超过30年的亲密关系。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_eu_china_steel_protest" target="bbc-mirror">欧洲工人上街抗议 反对中国钢铁倾销</a>
 </h2>
