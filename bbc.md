@@ -93,7 +93,7 @@
 </h2>
 <p>面对父母的“审讯”，她很快就“招供”了。她的父母得知我的家庭和个人情况之后，坚决表示反对，理由是我配不上她......</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160215_uk_press" target="bbc-mirror">英媒：杨继绳被禁领奖·汇丰总部不搬家</a>
 </h2>
