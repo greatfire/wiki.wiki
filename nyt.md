@@ -134,13 +134,13 @@
 </h2>
 <p>中韩两国关系近年来随着领导人互访升温，但在朝鲜核试验和发射火箭后，韩国接受了美国提出的在半岛部署反导弹防御系统的计划，此举将在东亚对中国形成进一步威胁。                Jon Chol Jin/Associated Press                周一，朝鲜人聚集在首都平壤，庆祝火箭发射成功。                                    Pool photo by Ahn Young-Joon                    2014年，中国国家主席习近平和韩国总统朴槿惠在韩国总统府。                    北京——中国...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/food-wine/20160214/t14chinese/" target="nyt-mirror">告别油腻，华裔大厨探索创意美式中餐</a>
 </h2>
 <p>以往的美式中餐大多经过改良，以适应美国口味，给人油腻、黏糊糊的印象。现在，一群华裔大厨正在改变这种局面。他们开始转向传统，创造一种现代、有创意美式中餐。                Francesco Sapienza for The New York Times                                一位是获得资格认证的注册会计师。另一位刚完成芝加哥大学(University of Chicago)医学预科学位的要求。还有一位是摩根·斯坦利(Morgan Stanley)的初级职员——2001年9月11日那天，他在世贸中心(World Trade Center)南楼...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160214/c14chinazha/" target="nyt-mirror">《牛棚杂忆》英文版出版：文革幸存者的证词</a>
 </h2>
