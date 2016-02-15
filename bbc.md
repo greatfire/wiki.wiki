@@ -21,7 +21,7 @@
 </h2>
 <p>上证综指当天早上开盘大跌2.84%，跌破2700点大关，迅速赶上了上周全球股市的下跌步伐。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_syria_turkey_kurds" target="bbc-mirror">叙利亚指责土耳其轰炸“侵犯主权”</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>奥巴马敦促普京停止空袭叙利亚反对力量，普京强调建立打击恐怖主义共同阵线、俄美国防部建立工作关系的重要性。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_world_afghan_civilian_casualties" target="bbc-mirror">阿富汗平民死伤数量去年“创史上最高”</a>
 </h2>
