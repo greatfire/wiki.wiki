@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_syria_msf" target="bbc-mirror">无国界医生在叙利亚医院受袭为“蓄意攻击”</a>
+</h2>
+<p>无国界医生组织声称，该组织在叙利亚西北部的一所医院在空袭中被炸毁，造成七人死亡，并把此称为是“蓄意攻击”。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160215_zika_china" target="bbc-mirror">中国官方证实发现第二个兹卡病毒感染病例</a>
 </h2>
 <p>一名从广州入境的乘客经确认为中国的第二例兹卡病毒感染病例，他曾经在委内瑞拉工作过3年多。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>台湾政府机关在新春假期结束后正式恢复办公，并降半旗为台南地震中罹难的114名死者哀悼。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/02/160215_viewpoint_love_story" target="bbc-mirror">读者来稿：我的爱情故事</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160215_japan_economy_contraction" target="bbc-mirror">日本经济去年第四季度萎缩1.4%</a>
 </h2>
 <p>四季度的负增长是时隔2个季度日本经济重新转为负增长，也是三个季度以来的第二次萎缩。美联社报道称，经济萎缩主要源于消费需求走弱和出口减缓。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160215_china_stock_market_0215" target="bbc-mirror">猴年首个交易日 中国股市开盘大跌</a>
-</h2>
-<p>上证综指当天早上开盘大跌2.84%，跌破2700点大关，迅速赶上了上周全球股市的下跌步伐。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
