@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160215_uk_press" target="bbc-mirror">英媒：杨继绳被禁领奖·汇丰总部不搬家</a>
+</h2>
+<p>英国主流媒体关注中国作家杨继绳无法赴美领奖；汇丰控股集团决定不把总部搬到香港。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_australia_hk_drug_arrest" target="bbc-mirror">澳洲查获大量冰毒价值10亿拘捕4中国人</a>
 </h2>
 <p>澳大利亚警方破获一起重大毒品走私案，截获价值10亿澳元的冰毒，逮捕一名中国男子和3名香港居民。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>艾未未如此不加思索地作秀抗议，导致一个已因难民问题焦头烂额的北欧小国，受到世界不公正的误解、遭受不合理的谴责。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160215_coc_chunyun_chengguan" target="bbc-mirror">大家谈中国：城管变身“雷锋侠”折射出什么？</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>“（中国的）熔断机制的问题是，两个熔断阀值太过靠近彼此了，你一旦触发了其中一个，每个人都认为另一个也将被触发。”</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_hsbc_headquaters" target="bbc-mirror">汇丰宣布总部续留伦敦 亚洲仍是策略核心</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160214_zhouxiaochuan_rmb" target="bbc-mirror">中国中央银行行长谴责投机力量瞄准中国</a>
 </h2>
 <p>中国中央银行行长周小川表示，从基本面看人民币不具备持续贬值的基础，并不会让国际投机力量主导市场情绪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160214_uk_viola_beach_crash" target="bbc-mirror">英国Viola Beach乐队全体成员在瑞典车祸身亡</a>
-</h2>
-<p>事故发生在瑞典首都斯德哥尔摩附近一条公路的一座桥梁上，当时桥面张开，以便让桥下运河中的船只通过，遇难者乘坐的汽车坠入了这个张开的缝隙。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
