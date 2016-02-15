@@ -21,7 +21,7 @@
 </h2>
 <p>无国界医生组织声称，该组织在叙利亚西北部的一所医院在空袭中被炸毁，造成七人死亡，并把此称为是“蓄意攻击”。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160215_zika_china" target="bbc-mirror">中国官方证实发现第二个兹卡病毒感染病例</a>
 </h2>
