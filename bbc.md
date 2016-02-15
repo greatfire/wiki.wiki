@@ -21,7 +21,7 @@
 </h2>
 <p>节目重温：环宇风情（粤语）</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160215_china_economy_likeqiang_challenge" target="bbc-mirror">李克强：中国经济面临挑战和新不确定因素</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>艾未未如此不加思索地作秀抗议，导致一个已因难民问题焦头烂额的北欧小国，受到世界不公正的误解、遭受不合理的谴责。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160215_coc_chunyun_chengguan" target="bbc-mirror">大家谈中国：城管变身“雷锋侠”折射出什么？</a>
 </h2>
