@@ -57,7 +57,7 @@
 </h2>
 <p>上证综指当天早上开盘大跌2.84%，跌破2700点大关，迅速赶上了上周全球股市的下跌步伐。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_syria_turkey_kurds" target="bbc-mirror">叙利亚指责土耳其轰炸“侵犯主权”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>以色列官员说，以色列军警在西岸开枪打死试图袭击以方安全部队的三名巴勒斯坦青少年。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160214_uk_britons_held" target="bbc-mirror">希腊警方逮捕藏匿大量枪支的英国人</a>
 </h2>
