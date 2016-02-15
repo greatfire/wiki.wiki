@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_us_aucoin_southsea" target="bbc-mirror">美舰队司令：军舰和飞机继续在南海巡航</a>
+</h2>
+<p>美国第七舰队司令奥肯在新加坡向记者们表示，美国会继续在南海海域的行动，其中包括在水域上空飞航。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160215_vid_laser_beam" target="bbc-mirror">视频：英客机遭激光照射机师受伤急返航</a>
 </h2>
 <p>周日晚一架从伦敦起飞前往美国纽约的维珍航班由于驾驶舱遭到激光的故意照射，决定紧急返航。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160214_uk_britons_held" target="bbc-mirror">希腊警方逮捕藏匿大量枪支的英国人</a>
 </h2>
 <p>希腊警方称，他们在希腊东北部逮捕了三名涉嫌向土耳其走私枪支和军火的嫌疑人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_syria_us_russia" target="bbc-mirror">奥巴马与普京电话商讨叙利亚危机</a>
-</h2>
-<p>奥巴马敦促普京停止空袭叙利亚反对力量，普京强调建立打击恐怖主义共同阵线、俄美国防部建立工作关系的重要性。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
