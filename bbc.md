@@ -51,7 +51,7 @@
 </h2>
 <p>以色列官员说，以色列军警在西岸开枪打死试图袭击以方安全部队的三名巴勒斯坦青少年。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160214_uk_britons_held" target="bbc-mirror">希腊警方逮捕藏匿大量枪支的英国人</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>奥巴马敦促普京停止空袭叙利亚反对力量，普京强调建立打击恐怖主义共同阵线、俄美国防部建立工作关系的重要性。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_world_afghan_civilian_casualties" target="bbc-mirror">阿富汗平民死伤数量去年“创史上最高”</a>
 </h2>
