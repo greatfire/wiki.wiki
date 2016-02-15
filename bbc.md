@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160215_stiglitz_china_stock_market" target="bbc-mirror">斯蒂格利茨：中国应重新设计熔断机制</a>
+</h2>
+<p>“（中国的）熔断机制的问题是，两个熔断阀值太过靠近彼此了，你一旦触发了其中一个，每个人都认为另一个也将被触发。”</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_hsbc_headquaters" target="bbc-mirror">汇丰宣布总部续留伦敦 亚洲仍是策略核心</a>
 </h2>
 <p>汇丰控股宣布总部续留伦敦，而非迁往香港。汇丰在声明中强调，亚洲“仍然是汇丰集团的策略核心”，而且“特别重视在珠江三角洲地区及东盟的进一步投资”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_syria_conflict_turkey_shell" target="bbc-mirror">叙利亚冲突：土耳其沙特可能派出地面部队</a>
 </h2>
 <p>土耳其总理警告称，如果YPG不从位于土耳其边境附近的空军基地撤出，土耳其将会实施报复。土耳其外长表示，正在研究和沙特一道派出地面部队的事宜。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_cuba_return_us_missile" target="bbc-mirror">古巴归还美国地狱火导弹 曾被法航运至哈瓦那</a>
-</h2>
-<p>古巴向美国归还了一枚训练用的惰性地狱火导弹。这枚导弹在2014年6月被误运至哈瓦那。两国有望于周二宣布重启哈瓦那和美国之间的商业航线。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
