@@ -39,7 +39,7 @@
 </h2>
 <p>汇丰控股宣布总部续留伦敦，而非迁往香港。汇丰在声明中强调，亚洲“仍然是汇丰集团的策略核心”，而且“特别重视在珠江三角洲地区及东盟的进一步投资”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160215_china_trade_january" target="bbc-mirror">中国1月进出口数据大幅下降 贸易顺差创纪录</a>
 </h2>
