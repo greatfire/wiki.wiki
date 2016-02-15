@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160215_japan_economy_contraction" target="bbc-mirror">日本经济去年第四季度萎缩1.4%</a>
+</h2>
+<p>四季度的负增长是时隔2个季度日本经济重新转为负增长，也是三个季度以来的第二次萎缩。美联社报道称，经济萎缩主要源于消费需求走弱和出口减缓。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160215_china_stock_market_0215" target="bbc-mirror">猴年首个交易日 中国股市开盘大跌</a>
 </h2>
 <p>上证综指当天早上开盘大跌2.84%，跌破2700点大关，迅速赶上了上周全球股市的下跌步伐。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>希腊警方称，他们在希腊东北部逮捕了三名涉嫌向土耳其走私枪支和军火的嫌疑人。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160214_syria_us_russia" target="bbc-mirror">奥巴马与普京电话商讨叙利亚危机</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160213_mexico_pope_visit" target="bbc-mirror">教皇方济各访问墨西哥呼吁打击毒品</a>
 </h2>
 <p>教皇方济各开始在墨西哥访问，他表示，墨西哥天主教会必须采取实际行动来对付毒品走私。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160213_taiwan_earthquake_rescue_over" target="bbc-mirror">台湾地震：罹难者遗体全数找到搜救完毕</a>
-</h2>
-<p>台湾台南市长赖清德周六（2月13日）表示，倒塌的维冠金龙大楼找到了最后一名罹难者的遗体，搜救任务告一段落。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
