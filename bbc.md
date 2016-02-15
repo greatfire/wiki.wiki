@@ -27,7 +27,7 @@
 </h2>
 <p>抑郁症影响着全世界约3.5亿人。青少年抑郁症患者增长最快，这给他们、家长和社会提出挑战。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_us_aucoin_southsea" target="bbc-mirror">美舰队司令：军舰和飞机继续在南海巡航</a>
 </h2>
