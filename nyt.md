@@ -32,7 +32,7 @@
 </h2>
 <p>大法官斯卡利亚的去世将美国两党拖入新的政治斗争，控制参众两院的共和党将力阻总统奥巴马在最后任期内提名自由派继任者，以免打破最高法院现有的平衡。                Charles Rex Arbogast/Associated Press                                                    Paul Hosefros/The New York Times                                        加利福尼亚州兰乔米拉奇——美国最高法院大法官安东宁·斯卡利亚(Justice Antonin Scali...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160215/c15ranch/" target="nyt-mirror">大法官斯卡利亚的最后一日</a>
 </h2>
@@ -140,7 +140,7 @@
 </h2>
 <p>随着中国经济走势低迷，许多富裕家庭通过“蚂蚁搬家”等手段将资产转移出境。资本外流给人民币带来显著压力，政府已开始加强管控，如限制购买海外保险等。                Kim Kyung-Hoon/Reuters                工人们在清洁北京一家国有银行的窗子。                香港——随着中国经济走势低迷，富裕家庭担心人民币贬值，自己的存款价值缩水，正越来越多地试图将巨款转移出境。为了不违反中国的现金管制规定，一些人让朋友或家庭成员携带或汇款5万美元出境，这是中国规定的年度上限。100人一年可以转移500万美元到海外。这种做法被称为“smurfing”...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160214/c14dotearth-new-study/" target="nyt-mirror">空气污染造成中国印度数百万人死亡</a>
 </h2>
