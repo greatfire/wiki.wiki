@@ -17,6 +17,49 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HvRF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国1月进出口跌幅远超预期</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）今年1月中国对外贸易的表现差于预期，国内外市场的需求均呈现疲软的态势，引起市场对中国政府采取更多措施遏制经济增速下滑和刺激市场需求的期待。</p>
+<p>
+根据中国海关总署周一公布的数据，按照美元计价，2016年1月出口总额为1775亿美元，同比下降11.2%，进口总额为1142亿美元，同比下降18.8%--这已经是连续第15个月下滑，而且幅度远远大于事先预测。</p>
+<p>
+尽管从去年8月至今，中国政府已经允许人民币兑美元贬值将近6%，但是出口的跌势仍然没有遏止的迹象，显现出全球市场需求仍在持续疲软。</p>
+<p>
+与此同时，今年1月，中国贸易顺差额达到创历史最高纪录的633亿美元，部分也是由于需求的疲软和大宗商品价格的下跌。2015年12月的贸易顺差总额约为601亿美元。</p>
+<p>
+法新社报道指出，包括石油在内的大宗商品价格维持谷底水平，加上基础设施建设的放缓，都导致中国的进口额暴跌。而出口则是受到海外需求疲软的影响，加上日益增长的劳动力成本以及来自邻国的竞争压力。</p>
+<p>
+"总体上看，我们认为1月份的贸易数据骤降是外部需求疲软的反映，尤其是对地区经济体的出口走弱，比如韩国和台湾"，澳新银行（ANZ）大中华区首席经济学家刘利刚和林慕尔（Louis Lam）在一份研究报告中指出。</p>
+<p>
+他们还强调，贸易顺差创历史新高则显示，中国继续选择维持较高的贸易出超，以帮助其一定程度上抵御资本外流，减轻人民币所承受的压力。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19048709/18348068" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18348068_404,00.jpg" alt="China Zentralbankchef Zhou Xiaochuan" title="央行行长周小川强调人民币不会暴跌（资料照片）"></a>
+<p>央行行长周小川强调人民币不会暴跌（资料照片）</p>
+</div>
+<p>中国人民银行行长周小川上周六表示，人民币对"一篮子货币"的汇率将会维持基本稳定，中国不会允许"投机力量来主导市场"。而就在周一，央行将人民币兑美元的汇率调整到6.5118，比春节前最后一个交易日2月5日时的汇率上升了0.3%。这是从去年11月初以来最高幅度的上浮。</p>
+<p>
+中国总理李克强曾经许诺，北京不会通过人民币贬值来促进出口，但是有些政策顾问已经在呼吁让人民币继续贬值。</p>
+<p>
+"今天公布的数据显示，中国的货币仍然面临贬值压力。也就是说，人民币的在岸和离岸交易近来的强势多半是来自于中国央行抵御金融投机行为的努力"，德国商业银行（Commerzbank ）驻新加坡的高级经济师周浩表示。</p>
+<p>
+此外，中国海关的统计数据还显示，以美元计价，对美国的出口1月份同比下跌了9.9%；对欧盟市场的出口也暴跌12%。</p>
+<p>
+路透社的报道也指出，由于中国春节假期的影响，今年1月和2月贸易数额可能都受到非正常因素的干扰。</p>
+<p>
+中国商务部此前就曾警告，2016年对外贸易面临相对严峻的压力。据外界猜测，中国政府可能会把今年的经济增长目标定在6.5%到7%之间，这也是第一次设定如此宽泛的浮动空间，因为北京的政策制定者也无法准确判断经济发展的前景。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HvKl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜挪用开城外汇搞核试验</a>
 </h2>
 <p>
@@ -456,7 +499,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hv2S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾未未用救生衣为溺亡难民“立碑”</a>
 </h2>
@@ -991,110 +1034,6 @@ rechts
 评论末尾指出："经济和金融的自由化，总是先会引起混乱。淌水过河到一半被困住的人，总是不禁会问：到底是继续前进呢还是掉头返回。混乱局面还会持续一些时间，但有一点可以确定：中国政府有意掌控局面，而中国政府也有能力掌控局面。如果不犯资本领域的错误--当然犯错的可能性永远不能排除--中国不会陷入经济危机。即便只有5%、甚至3%的增长率，它依然高于西方国家。"</p>
 <p>
 <i>[摘编自其他媒体的内容，不代表德国之声的立场或观点]</i></p>
-</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HuU2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德银：下一个“雷曼兄弟”？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）自从今年1月中下旬德意志银行亏损67亿欧元的消息传出后，有关欧洲经济火车头德国的第一大银行深陷危机的担忧情绪不断加剧。从2016年伊始，德意志银行股价已经下跌超过40%，而该银行次级债券的"信贷违约掉期"(CDS)近期却跳涨。在此背景下，金融市场，尤其是中国金融市场开始大幅度关注"德意志银行是否会成为下一个雷曼兄弟"的话题。</p>
-<p>
-<b>金融衍生品面值总额不说明问题</b></p>
-<p>
-包括《华尔街见闻》、"中金网"和"新浪财经"等中国媒体报道中所提及"德意志银行恐成雷曼兄弟"的说法源自美国金融话题博客Zerohedge。该博客举例称，截止至2014年年底，德意志银行在金融衍生品方面的"赌注"约为64万亿美元。这笔金额是整个欧元区当年GDP（13.2万亿美金）的近5倍，是德国GDP（3.9万亿美金）的16倍。</p>
-
-<div class="picBox	
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19045038/18817291" rel="nofollow" style="cursor: pointer;">
-<img width="220" height="293" border="0" src="http://dw.com/image/0,,18817291_404,00.jpg" alt="Frankfurt Zentrale der Deutschen Bank" title="德意志银行设于法兰克福的总部"></a>
-<p>德意志银行设于法兰克福的总部</p>
-</div>
-<p>但有专家认为，光看一个银行在金融衍生品方面的"赌注"总额意义有限。因为一般来说，银行只是金融衍生品买卖双方的中介。比如跟汇率挂钩金融衍生品存在的意义就是，买卖双方通过从银行购买衍生品避免汇率浮动给生意带来汇率上的风险。这种交易的本质是：如果一方受益，另外一方肯定需要蒙受损失。对于银行来说，它虽然在面值上有两宗汇率衍生品交易入账，但银行需要为此承担的风险和支出在正常情况下为零。</p>
-<p>
-<b>"信贷违约掉期"引发的恐慌</b></p>
-<p>
-当然，市场对德意志银行的信心缺失也体现在该行"信贷违约掉期"近期高速攀升的现状中。简单来说，"信贷违约掉期"是一种投资者为银行可能出现信贷违约的情况而购买的一种保险。这个保险的价格越高，说明市场中对这种保险的需求越大，同时也说明投资者认为该银行出现信贷违约的可能性也越高。2016年年初以来，德意志银行5年信贷违约掉期暴涨超过130点，从1月4日的98.3飙升至2月10日的231.6点。</p>
-<p>
-德国经济研究所（Institut der deutschen Wirtschaft）的金融问题专家德玛里（Markus Demary）指出，导致德意志银行"信贷违约掉期"价额高速攀升确实意味着市场认为德意志银行违约的风险变大。但更重要的原因是市场对银行监管机构新推出的有关"应急可转债（CoCos）"的政策规定了解不够。有关政策规定当银行的某种债券无法被支付时，这种债券就会强制性的被转化为银行的自有资本。以前这种债券对于银行来说是借贷，如今必须被视为银行的亏损。推出这种政策的初衷是在上一次金融危机的背景下，政府不愿意让纳税人为拯救银行买单，而是让银行自己为此承担代价。德玛里指出，由于这是一个新的调控工具，市场对其缺乏了解，所以在大环境令人不安的背景下，许多投资者认为德意志银行的许多债券很有可能会直接变成债务。但投资者们的这种担心不免有些过激。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19045038/19003591" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19003591_401,00.png" alt="Infografik Deutsche Bank Gewinne 2006-2015 Englisch" title="从2006年开始，德意志银行的盈利大幅高于亏损"></a>
-<p>从2006年开始，德意志银行的盈利大幅高于亏损</p>
-</div> 
-<p>
-<b>德意志银行亏损的"特殊情况"</b></p>
-<p>
-对于德玛里来说，现在人们看到的银行股价下滑是一个"全球性"的现象。并非只是德意志银行自己一方的问题。根据德意志银行提供的信息，该行2015年虽然亏损，但大部分业务的盈利能力强劲。造成67亿欧元亏损的主要原因是许多"特殊情况"。比如说与"法律纠纷、资产贬值、公司内部改革所带来的人员安置费用有关。"这些"特殊情况"不会长期存在。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E4%B8%93%E5%AE%B6%E9%A2%84%E6%B5%8B%E7%8C%B4%E5%B9%B4%E8%82%A1%E5%B8%82%E8%B5%B0%E5%90%91/a-19036401" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德专家预测猴年股市走向</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国的生肖似乎已预言了2016年国际股市的起伏不定：普遍认为，“猴”的特点是不可预料和变化无常的。德国经济专家们对猴年的财经前景自有一番预测。 (09.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BA%8F%E6%8D%9F%E6%83%A8%E9%87%8D-%E5%BE%B7%E6%84%8F%E5%BF%97%E9%93%B6%E8%A1%8C%E8%A2%AB%E8%BF%AB%E5%A4%A7%E9%87%8F%E8%A3%81%E5%91%98/a-18814336" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">亏损惨重 德意志银行被迫大量裁员</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>向以国际银行业翘楚自傲的德意志银行今年第三季度写下本行史上最高亏损记录，被迫采取收缩战略，其中包括裁减多达15000名员工、撤出10个国家。
-(29.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E6%84%8F%E5%BF%97%E9%93%B6%E8%A1%8C%E8%91%A3%E4%BA%8B%E4%BC%9A%E4%B8%A4%E4%B8%BB%E5%B8%AD%E5%8F%8C%E5%8F%8C%E8%BE%9E%E8%81%8C/a-18501296" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德意志银行董事会两主席双双辞职</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p> 一段时间以来，德意志银行常常登上媒体的头版头条，但却都是以负面新闻的形式出现。本周日，该银行董事会两名主席宣布辞职。 (07.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E6%84%8F%E5%BF%97%E9%93%B6%E8%A1%8C%E8%BF%8E%E6%9D%A5%E7%98%A6%E8%BA%AB%E6%9C%9F/a-18411385" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德意志银行迎来"瘦身"期</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>暖暖春日虽已来临，许多德意志银行的员工却感到阵阵寒风："节缩"是德意志银行的新战略。舍弃低收入业务、精简分行规模的计划也意味着，众多员工都要面对"下岗"的命运。 (27.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9B%A0%E6%93%8D%E7%BA%B5%E5%88%A9%E7%8E%87-%E5%BE%B7%E6%84%8F%E5%BF%97%E9%93%B6%E8%A1%8C%E5%86%8D%E8%A2%AB%E7%BD%9A25%E4%BA%BF%E7%BE%8E%E5%85%83/a-18403210" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">因操纵利率 德意志银行再被罚25亿美元</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德意志银行同英美金融监管机构就操纵利率一案达成一项25亿美元的高额赔偿。 (23.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>德玛里另外分析称，当前国际原油价格不断下跌，已经早就预示了世界经济放缓的趋势。虽然对于企业和个人来说，原油价格下跌意味着成本降低，是件好事。但对于那些曾大举向利用水力压裂法（Fracking）技术开采石油企业放贷的美国银行来说，油价大幅下跌意味着相关企业的利润大幅下跌，可能无法偿还贷款。但德玛里强调，与2008年金融危机爆发时的房地产次级抵押贷款规模相比，这些与Fracking技术有关的信贷所占比重远远更低。</p>
-<p>
-另外一个导致包括德意志银行在内的银行股票下跌的原因是许多国家央行开始奉行负利率政策。这意味着商业银行必须为存放在央行的资金支付负利息。德玛里指出，这部分利息方面的支出规模庞大，所以也会减少银行的盈利。投资者原本以为各大央行会慢慢告别低息政策，但事实是许多央行反而推出了更低的利息。这让市场感到十分不安。</p>
-<p>
-<b>另一轮全球银行危机？</b></p>
-<p>
-但在德玛里看来，市场目前的反应其实有些过激，因为全球金融市场中笼罩着强烈的不安情绪。石油价格下跌，各大央行推出负利率等因素加上中国经济可能面临"硬着陆"对世界经济发展产生影响的担忧让金融市场反应紧张。然而这位德国金融专家认为，这并不意味着世界已经迎来了另一轮银行危机。他指出，与2008年相比，银行的自有资本水平更高，抗风险能力更强。而且政府对金融市场的监管力度也与当年大有不同。德玛里说："2008年金融市场调控的漏洞已经不再。所以现在我看不到发生银行危机的实质风险。"</p>
-<p>
-对于欧洲的普通储户来说，就算像德意志银行这样的大型银行深陷危机，他们帐户上的"血汗钱"还是有所保障的。欧盟现行政策规定，在银行面临破产时，对每个银行每个储户帐上资金的保值上限为10万欧元。</p>
-
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 3天前</small>
