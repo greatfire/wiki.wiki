@@ -99,7 +99,7 @@
 </h2>
 <p>澳大利亚警方破获一起重大毒品走私案，截获价值10亿澳元的冰毒，逮捕一名中国男子和3名香港居民。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160215_cr_ai_weiwei_arts" target="bbc-mirror">点评中国：艾未未蹩脚的行为艺术</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>投入巨资打造具有国际意义的经济城。但目前，城内似乎已有烂尾工程、居民寥寥无几。油价暴跌加文化挑战，沙特梦充满不定性。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_japan_economy_shake_abeconomics" target="bbc-mirror">观察：日本经济负增长压坏“安倍经济学”</a>
 </h2>
