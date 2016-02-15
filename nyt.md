@@ -32,7 +32,7 @@
 </h2>
 <p>大法官斯卡利亚的去世将美国两党拖入新的政治斗争，控制参众两院的共和党将力阻总统奥巴马在最后任期内提名自由派继任者，以免打破最高法院现有的平衡。                Charles Rex Arbogast/Associated Press                                                    Paul Hosefros/The New York Times                                        加利福尼亚州兰乔米拉奇——美国最高法院大法官安东宁·斯卡利亚(Justice Antonin Scali...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160215/c15ranch/" target="nyt-mirror">大法官斯卡利亚的最后一日</a>
 </h2>
@@ -134,7 +134,7 @@
 </h2>
 <p>奥巴马下周将在加州与东盟领导人举行峰会，讨论南海问题、TPP等议题。分析认为，美国欲通过强化投资贸易，扩大其在东南亚地区的领导力，与中国抗衡。                Pablo Martinez Monsivais/Associated Press                周五，美国总统奥巴马在洛杉矶。他将于下周在举办东盟领导人峰会。                印度尼西亚雅加达——美国总统奥巴马周一将在加利福尼亚举行美国与东南亚国家领导人的首次峰会，会议的一个隐含目标牵涉到一个并不出席会议的国家：中国。自从奥巴马政府于2011年开始将关注重点“转向亚洲”以来，美国一直在东南亚...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160214/c14db-chinaexodus/" target="nyt-mirror">中国资本外流愈演愈烈，人民币再遇考验</a>
 </h2>
