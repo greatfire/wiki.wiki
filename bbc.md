@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_australia_japan_submarine_defence" target="bbc-mirror">澳大利亚外长访日两国潜艇交易受瞩</a>
+</h2>
+<p>正在日本访问的澳大利亚外长毕晓普周二（2月16日）下午和傍晚分别与日本首相安倍晋三、防卫大臣中谷元会谈的日程，令日本内外关注澳大利亚是否与日本合作开发潜水艇的焦点显得更为瞩目。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_hongkong_bookstore_criminal_charge" target="bbc-mirror">梁振英称不了解李波案是否涉及刑事“敲诈”</a>
 </h2>
 <p>香港行政长官梁振英周二上午回应有媒体报道李波可能涉及刑事“敲诈”一事，表示他没有这方面的资料，他也是看了报道才知道李波可能涉及刑事案件。</p>
@@ -24,6 +30,12 @@
 	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_us_asean_summit_china" target="bbc-mirror">美国东盟峰会：奥巴马促制定地区秩序共享愿景</a>
+</h2>
+<p>美国总统奥巴马星期一（2月15日）在加州与东盟国家领导人举行峰会。奥巴马称美国与东盟将“推进地区秩序的共享愿景”，并敦促“所有国家应遵循同样的规则”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_us_asean_summit_china" target="bbc-mirror">美国东盟峰会：奥巴马促推进地区秩序共享愿景</a>
 </h2>
 <p>美国总统奥巴马星期一（2月15日）在加州与东盟国家领导人举行峰会。奥巴马称美国与东盟将“推进地区秩序的共享愿景”，并敦促“所有国家应遵循同样的规则”。</p>
 <p>
@@ -57,13 +69,13 @@
 </h2>
 <p>节目重温：环宇风情（粤语）</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_us_asean_summit" target="bbc-mirror">美国东盟峰会加州开幕 中国为关键议题</a>
 </h2>
 <p>奥巴马总统将与东盟领导人举行峰会，从经济到合作，从反恐到南海。虽然美国官方强调峰会不是针对中国，但是中国将不可避免地在讨论议题之列。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160215_china_economy_likeqiang_challenge" target="bbc-mirror">李克强：中国经济面临挑战和新不确定因素</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160215_taiwan_earthquake" target="bbc-mirror">台湾政府机关降半旗哀悼地震罹难者</a>
 </h2>
 <p>台湾政府机关在新春假期结束后正式恢复办公，并降半旗为台南地震中罹难的114名死者哀悼。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/02/160215_viewpoint_love_story" target="bbc-mirror">读者来稿：我的爱情故事</a>
-</h2>
-<p>面对父母的“审讯”，她很快就“招供”了。她的父母得知我的家庭和个人情况之后，坚决表示反对，理由是我配不上她......</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160215_uk_press" target="bbc-mirror">英媒：杨继绳被禁领奖·汇丰总部不搬家</a>
-</h2>
-<p>英国主流媒体关注中国作家杨继绳无法赴美领奖；汇丰控股集团决定不把总部搬到香港。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
