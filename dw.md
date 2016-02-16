@@ -17,6 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HwDE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国2016年将迎接50万难民？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）杜塞尔多夫的地方媒体《莱茵邮报》（Rheinische Post）周二援引联邦移民与难民管理局（BAMF）局长维泽（Frank-Jürgen Weise）称，德国政府预计，2016年将有50万难民来到德国。维泽透露，德国内政部长德迈齐埃(Thomas de Maiziere)此前曾告知难民管理局，今年应为迎接50万难民做好准备。</p>
+<p>
+该报报道指出，维泽过去几周曾经公开作出预测，联邦移民与难民管理局今年将处理超过100万份避难申请。目前还有约37万份申请等待当局审批，此外，去年刚抵达德国的难民中，可能还有30万至40万人尚未提出避难申请。</p>
+<p>
+联邦移民与难民管理局周二则在一份公告中强调，目前尚未有关于难民人数的严肃预测，BAMF也尚未从联邦内政部获得任何基于实际预测的指示。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19051684/19029204" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19029204_404,00.jpg" alt="Deutschland Wiese PK zur Flüchtlingskrise" title="联邦移民与难民管理局（BAMF）局长维泽"></a>
+<p>联邦移民与难民管理局（BAMF）局长维泽</p>
+</div> <p>
+联邦移民与难民管理局承认，过去几日内确实曾多次在讨论中提及50万难民这一数字。但BAMF强调，这并非预测值，也不是2016年预计收到的避难申请数，而是在评估难民管理局的行政人力时提出的一个参考值。BAMF在公告中指出："BAMF预计，目前的可用资源可在今年处理约50万新避难申请者的申请文件，还有目前尚待审批或尚未提出的60万到70万份申请。"</p>
+<p>
+社民党议会党团主席奥珀曼（Thomas Oppermann）此前在德国电视一台和二台的节目"晨间杂志"（Morgenmagazin）中也对50万难民的预测数据提出质疑。他表示，德国正致力促使欧洲改善难民分配方式。"如果确实只有50万难民抵达德国，情况将能有所缓解。"根据统计，去年共有110万难民到达德国。</p>
+<p>
+<i><span lang="ZH"><em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></span></i></p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HwCa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016格莱美奖 Taylor Swift风头最劲</a>
 </h2>
 <p>
@@ -75,7 +102,7 @@
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hw63?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国国防预算增长估计仍将达两位数</a>
 </h2>
@@ -1136,51 +1163,6 @@ Schöneberger）一样在舞台小品节目中以此揶揄搞笑。她的老公�
 <p>而工业界已经通过实际行动要求欧盟对这一问题作出否定的回答。周一（2月15日），欧洲钢铁业界代表在布鲁塞尔举行抗议活动。组织者表示，将有来自15个国家的约4500人参与示威，其中包括约1500名德国代表。他们指责中国厂商以低于生产成本的价格在欧洲市场倾销产品。欧盟委员会此前已经多次因"倾销"而对中国的钢铁产品征收惩罚性关税。最近一次是今年1月底，欧盟宣布向中国产高强度HFP钢筋产品征收9.2%至13%关税，为期半年。此外相关欧盟机构还在针对中国产品展开多项反倾销调查。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HvUi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“四面佛”爆炸案：维吾尔族嫌疑人翻供</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）按照原定计划，嫌疑人阿德姆·卡拉达格（Adem Karadag，又名比拉尔·默罕默德Bilal Mohammed）将在周二与另一名被告米尔艾力·玉苏甫（Mieraili Yusufu）一起在军事法庭出庭受审。泰国警方此前宣称，两人均已承认参与了去年8月17日发生的"四面佛"爆炸案。当天发生在曼谷著名景点的该起事件造成20人死亡，其中大部分为外国游客，包括7名中国公民。人们担心这将给利润丰厚的泰国旅游业造成负面影响。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19048924/18656973" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18656973_404,00.jpg" alt="Thailand Erawan-Schrein nach Bombenanschlag in Bangkok wieder geöffnet" title="“四面佛”爆炸案是否冲击泰国旅游业？"></a>
-<p>“四面佛”爆炸案是否冲击泰国旅游业？</p>
-</div>
-<p>卡拉达格的律师周一（2月15日）表示，其代理人被迫认罪。"当时他受到刑讯逼供。这正是他承认指控的原因"，律师楚查特·坎派（Schoochart Kanpai）的在探视卡拉达格后对路透社表示。"他依然坚称没有参与（袭击事件）。他唯一承认的罪名是非法入境。"</p>
-<p>
-楚查特还对德新社称，没有任何法庭文件记载相关记录，所谓"认罪报告"是警方一手炮制出来的。</p>
-<p>
-泰国军政府发言人文泰曀胀呃?Winthai Suvaree)则对两名嫌疑人被关押在军事监狱期间受到刑讯的说法表示质疑。</p>
-<p>
-迄今为止依然没有任何团体出面承认策划实施"四面佛"爆炸案。曼谷政府表示，这一袭击事件旨在对泰国打击人口走私集团的行动进行报复，
-<a href="http://dw.com/zh/%E6%B3%B0%E8%AD%A6%E7%A7%B0%E6%9B%BC%E8%B0%B7%E7%88%86%E7%82%B8%E6%A1%88%E5%8F%AF%E8%83%BD%E9%9D%9E%E6%81%90%E8%A2%AD/a-18680924">而非恐怖主义袭击</a>。</p>
-<p>
-但一些安全事务专家则认为，爆炸行动策划者是为了报复泰国政府去年7月将100多名维吾尔人强行遣返中国。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19048924/18711095" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18711095_404,00.jpg" alt="Thailand Bangkok Bombenanschlag Einkaufszentrum öffentliche Tatortbegehung" title="“四面佛”袭击案另一名嫌疑人玉素甫"></a>
-<p>“四面佛”袭击案另一名嫌疑人玉素甫</p>
-</div>
-<p>中国在新疆地区的少数民族政策极具争议。批评者认为，北京政府通过强力手段限制维吾尔人的宗教和文化活动。</p>
-<p>
-楚查特律师表示，去年11月，卡拉达格和玉苏甫曾被军事法庭起诉，但因为审讯期间出现翻译问题，两人既未承认也未否认指控。
-<a href="http://dw.com/zh/%E6%9B%BC%E8%B0%B7%E7%88%86%E7%82%B8%E6%A1%88%E5%AB%8C%E7%8A%AF%E8%A2%AB%E8%B5%B7%E8%AF%89-%E7%BD%AA%E5%90%8D%E4%B8%8D%E5%90%AB%E6%81%90%E6%80%96%E4%B8%BB%E4%B9%89/a-18870379">两人当时被控十项罪名</a>，其中包括谋杀和非法持有爆炸物，但并没有被控实施恐怖活动。</p>
-<p>
-律师并没有透露第二名嫌疑人玉苏甫是否也否认指控。</p>
-<p>
-按照律师的说法，爆炸事件发生后，泰国警方共对17人发出逮捕令，其中15人依然在逃。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
