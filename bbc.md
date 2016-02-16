@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/02/160216_hkreview_new-year_hk-riot" target="bbc-mirror">香港观察：法治不彰  暴乱不止</a>
+</h2>
+<p>大年初一深夜在香港旺角街头发生的暴乱，显示了以政治诉求为目的的有组织犯罪已经形成。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_china_migrant_workers_children" target="bbc-mirror">中国政府新政策保障“留守儿童”福利</a>
+</h2>
+<p>中国政府出台新政策以保护父母在城市打工的农村“留守儿童”。据统计，中国各地大约有6100万名儿童被农民工父母“遗留”在家乡。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_skorea_park_nkorea_diplomacy" target="bbc-mirror">朴槿惠施政演说：将积极展开对朝反制</a>
 </h2>
 <p>在朝鲜试射飞弹后，韩国政府宣布关闭开城工业区以作为报复，韩朝对峙持续升温。朴槿惠总统16日发表施政演说，以激烈措辞批判朝鲜，并强调若未能有效促使朝鲜发生变化，情势将更为险峻。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160215_vid_laser_beam" target="bbc-mirror">视频：英客机遭激光照射机师受伤急返航</a>
 </h2>
 <p>周日晚一架从伦敦起飞前往美国纽约的维珍航班由于驾驶舱遭到激光的故意照射，决定紧急返航。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_pope_tymieniecka" target="bbc-mirror">教皇约翰保罗二世信件暴露私密情感世界</a>
-</h2>
-<p>BBC获得的资料显示，已故罗马天主教皇约翰保罗二世曾经和一位名叫蒂米尼卡的女性保持了超过30年的亲密关系。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_eu_china_steel_protest" target="bbc-mirror">欧洲工人上街抗议 反对中国钢铁倾销</a>
-</h2>
-<p>来自欧洲钢铁行业数以千计的工人在布鲁塞尔举行集会游行，抗议中国的低价钢铁产品倾销到欧洲市场。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
