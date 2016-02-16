@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_gal_light_rose_garden" target="bbc-mirror">图辑：韩国LED灯玫瑰花海世界巡回首站点亮香港海滨</a>
+</h2>
+<p>在韩国造成话题的灯光装置艺术Light Rose Garden世界巡回首站来到香港，2万5千朵LED灯组成玫瑰花海，从西洋情人节起在中环海滨展出。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_syria_cirsis_strikes_hospital_war-crimes" target="bbc-mirror">叙利亚危机：空袭医院是“战争罪行”</a>
 </h2>
 <p>法国和土耳其表示，叙利亚西北部一所医院在空袭中被炸毁构成了战争罪行。联合国表示，叙利亚西北部的学校和医院遭导弹空袭后已造成近50人死亡。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>一名从广州入境的乘客经确认为中国的第二例兹卡病毒感染病例，他曾经在委内瑞拉工作过3年多。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_thailand_blast" target="bbc-mirror">曼谷爆炸案：律师称当事人遭酷刑逼供</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160215_cr_ai_weiwei_arts" target="bbc-mirror">点评中国：艾未未蹩脚的行为艺术</a>
 </h2>
 <p>艾未未如此不加思索地作秀抗议，导致一个已因难民问题焦头烂额的北欧小国，受到世界不公正的误解、遭受不合理的谴责。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160215_coc_chunyun_chengguan" target="bbc-mirror">大家谈中国：城管变身“雷锋侠”折射出什么？</a>
-</h2>
-<p>过去城管都是“躺枪”的表率，这次春运难得上了一次头条，居然还给扣上“雷锋侠”的帽子，确实令人摸不着头脑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
