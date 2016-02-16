@@ -117,7 +117,7 @@
 </h2>
 <p>在韩国造成话题的灯光装置艺术Light Rose Garden世界巡回首站来到香港，2万5千朵LED灯组成玫瑰花海，从西洋情人节起在中环海滨展出。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_syria_cirsis_strikes_hospital_war-crimes" target="bbc-mirror">叙利亚危机：空袭医院是“战争罪行”</a>
 </h2>
