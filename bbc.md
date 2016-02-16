@@ -21,7 +21,7 @@
 </h2>
 <p>台湾前总统李登辉在最新出版的新书中重申，“钓鱼台列屿不归属台湾，这是毋庸置疑的事实。”</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160216_video_india_leopard" target="bbc-mirror">视频：印度豹子咬伤6人被捕再次出逃</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>BBC记者戴蒙德为您介绍欧盟的架构。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_us_vietnam_obama" target="bbc-mirror">白宫：奥巴马将于5月访问越南</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>在朝鲜试射飞弹后，韩国政府宣布关闭开城工业区以作为报复，韩朝对峙持续升温。朴槿惠总统16日发表施政演说，以激烈措辞批判朝鲜，并强调若未能有效促使朝鲜发生变化，情势将更为险峻。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_australia_japan_submarine_defence" target="bbc-mirror">澳大利亚外长访日两国潜艇交易受瞩</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>香港行政长官梁振英周二上午回应有媒体报道李波可能涉及刑事“敲诈”一事，表示他没有这方面的资料，他也是看了报道才知道李波可能涉及刑事案件。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_us_asean_summit_china" target="bbc-mirror">美国东盟峰会：奥巴马促制定地区秩序共享愿景</a>
 </h2>
