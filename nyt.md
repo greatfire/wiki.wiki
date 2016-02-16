@@ -122,7 +122,7 @@
 </h2>
 <p>如何让计算机开口说话，而且富有感情和个性，这是一个无数工程师和语言学家共同面对的挑战。当前的合成语音还不足以模仿人类语言丰富的韵律与特色。                Cole Wilson for The New York Times                IBM研发中心沃森多模式实验室高级经理迈克尔·皮彻尼。                                    Cole Wilson for The New York Times                    IBM研发中心认知环境实验室研究员安迪·埃伦说，单词发音方面的出错率，是他们研发人工智能程序“沃...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160215/tc15valentine-voices/" target="nyt-mirror">时报读者心中的“恋爱必答题”</a>
 </h2>
