@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_china_un_rights" target="bbc-mirror">联合国人权专员呼吁中国当局释放律师</a>
+</h2>
+<p>联合国人权事务高级专员胡赛因呼吁中国当局释放逮捕的所有律师。他说，当局的镇压行动对中国公民社会将产生“重大影响”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_china_un_rights" target="bbc-mirror">联合国人权专员呼吁中国释放律师</a>
 </h2>
 <p>联合国人权事务高级专员胡赛因呼吁中国当局释放去年7月以来逮捕的所有律师。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>乍看还不错。首都熠熠生辉，大教堂座无虚席，歌剧院富豪云集，邻里关系也算融洽。不过白俄罗斯并非浪漫王国，挑战官方思维？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_tailand_plead" target="bbc-mirror">曼谷爆炸案审判：两名维吾尔被告称无辜</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_us_asean_summit" target="bbc-mirror">美国东盟峰会加州开幕 中国为关键议题</a>
 </h2>
 <p>奥巴马总统将与东盟领导人举行峰会，从经济到合作，从反恐到南海。虽然美国官方强调峰会不是针对中国，但是中国将不可避免地在讨论议题之列。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160215_china_economy_likeqiang_challenge" target="bbc-mirror">李克强：中国经济面临挑战和新不确定因素</a>
-</h2>
-<p>李克强在周一的谈话中表示，中国经济今年面临十分复杂的局面，但政府的“工具箱里还有很多工具”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

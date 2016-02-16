@@ -32,7 +32,7 @@
 </h2>
 <p>第58届格莱美音乐奖颁奖仪式今日在美国洛杉矶举行。Lady Gaga、泰勒·斯威夫特、阿黛尔、贾斯汀·比伯等歌坛明星均盛装出席。2016年的第58届格莱美颁奖礼上那些令人印象深刻的华衣美服，或许又将成为下一个时尚风向标。相关文章:格莱美既歌颂巨星，也赞美新贵2016年金球奖红毯秀：星光闪耀前红毯时代的名媛们是怎么穿衣的越穿越少的红毯明星纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160216/c16nkorea/" target="nyt-mirror">联合国调查员建议起诉金正恩反人类罪</a>
 </h2>
@@ -45,6 +45,12 @@
 <p>社交媒体在过去几年推动了世界各地的民主革命，却也暴露出巨大缺陷：传播谣言和仇恨，扩大观念差距和政治分化，无法帮助建立政治新秩序。                Dylan Martinez/Reuters                2011年，瓦埃勒·古尼姆（中）在开罗的解放广场。他匿名创建的Facebook页面帮助发动了一场革命。                过去几年里，我们目睹了大量的“Facebook革命”，从“阿拉伯之春”到“占领华尔街”，再到伊斯坦布尔、基辅和香港的广场上发生的运动。对于这些运动，社交媒体都起到了推动作用。然而，一旦硝烟散尽，这些革命大多未能建立起任何可持续的政...</p>
 <p>
 	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/real-estate/20151022/t16gh-ihh/" target="nyt-mirror">在巴黎置业的一些建议</a>
+</h2>
+<p>巴黎的房价只有纽约或伦敦的三分之一。最高的房地产价格出现在右岸的第八区，那里是汇聚了许多奢侈品商店与酒店的“金三角”地带。而且，巴黎对来自外国的买家没有限制。                Dmitry Kostyukov for The New York Times                                巴黎右岸的一套四居室公寓大约340万美元（约300万欧元，约合人民币1912万元）这套公寓在一栋1912年由建筑师Albert Sélonier设计的过渡时期新艺术风格的大厦二楼，该公寓将奥斯曼时期的拼花木地板、超高天花板和传统装饰板条与当时很前卫的几何设计元素混搭在...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160208/t16tagore/" target="nyt-mirror">泰戈尔作品翻译在中国掀起风波</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160215/c15einstein/" target="nyt-mirror">爱因斯坦也会犯错：险些撤回引力波理论</a>
 </h2>
 <p>引力波理论获证实再一次印证了爱因斯坦的伟大。但天才如他也不能避免犯错，有趣的是，他的一些最重大的失误恰恰源于否定自己：他险些发表了一篇撤回引力波理论的论文。                Ferdinand Schmutzer/Ã–NB-Bildarchiv via, Picturedesk                1921年，在维也纳演讲的爱因斯坦。                                    Popperfoto/Getty Images                    1944年，新泽西州，爱因斯坦在位于普林斯顿的家中。               ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160215/t15speech/" target="nyt-mirror">让计算机语音亲切自然，这是科学，更是艺术</a>
-</h2>
-<p>如何让计算机开口说话，而且富有感情和个性，这是一个无数工程师和语言学家共同面对的挑战。当前的合成语音还不足以模仿人类语言丰富的韵律与特色。                Cole Wilson for The New York Times                IBM研发中心沃森多模式实验室高级经理迈克尔·皮彻尼。                                    Cole Wilson for The New York Times                    IBM研发中心认知环境实验室研究员安迪·埃伦说，单词发音方面的出错率，是他们研发人工智能程序“沃...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
