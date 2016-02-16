@@ -21,7 +21,7 @@
 </h2>
 <p>负责调查慕尼黑列车对撞事故的德国检察官称，调度员操作错误是造成惨案的主因。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_china_australia_south_sea" target="bbc-mirror">澳外长访华前双方已开始就南海争端争吵</a>
 </h2>
