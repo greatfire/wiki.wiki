@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_us_asean_summit_china" target="bbc-mirror">美国东盟峰会：奥巴马促制定地区秩序共享愿景</a>
+</h2>
+<p>美国总统奥巴马星期一（2月15日）在加州与东盟国家领导人举行峰会。奥巴马称美国与东盟将“推进地区秩序的共享愿景”，并敦促“所有国家应遵循同样的规则”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_gal_light_rose_garden" target="bbc-mirror">图辑：韩国LED灯玫瑰花海世界巡回首站点亮香港海滨</a>
 </h2>
 <p>在韩国造成话题的灯光装置艺术Light Rose Garden世界巡回首站来到香港，2万5千朵LED灯组成玫瑰花海，从西洋情人节起在中环海滨展出。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_australia_hk_drug_arrest" target="bbc-mirror">澳洲查获大量冰毒价值10亿拘捕4中国人</a>
 </h2>
 <p>澳大利亚警方破获一起重大毒品走私案，截获价值10亿澳元的冰毒，逮捕一名中国男子和3名香港居民。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160215_cr_ai_weiwei_arts" target="bbc-mirror">点评中国：艾未未蹩脚的行为艺术</a>
-</h2>
-<p>艾未未如此不加思索地作秀抗议，导致一个已因难民问题焦头烂额的北欧小国，受到世界不公正的误解、遭受不合理的谴责。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
