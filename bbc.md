@@ -27,7 +27,7 @@
 </h2>
 <p>去年泰国首都曼谷爆炸案两名嫌疑人在法庭声称无辜。其中一名的辩护律师说，他的当事人遭受酷刑折磨屈打成招。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/02/160216_hkreview_new-year_hk-riot" target="bbc-mirror">香港观察：法治不彰  暴乱不止</a>
 </h2>
