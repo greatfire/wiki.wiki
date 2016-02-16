@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160216_fooc_belarus_capital_minsk" target="bbc-mirror">记者来鸿：欧洲最后那个独裁国家</a>
+</h2>
+<p>乍看还不错。首都熠熠生辉，大教堂座无虚席，歌剧院富豪云集，邻里关系也算融洽。不过白俄罗斯并非浪漫王国，挑战官方思维？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_tailand_plead" target="bbc-mirror">曼谷爆炸案审判：两名维吾尔被告称无辜</a>
+</h2>
+<p>去年泰国首都曼谷爆炸案两名嫌疑人在法庭声称无辜。其中一名的辩护律师说，他的当事人遭受酷刑折磨屈打成招。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/02/160216_hkreview_new-year_hk-riot" target="bbc-mirror">香港观察：法治不彰  暴乱不止</a>
 </h2>
 <p>大年初一深夜在香港旺角街头发生的暴乱，显示了以政治诉求为目的的有组织犯罪已经形成。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160215_video_teenage_depression_explainer" target="bbc-mirror">视频：抑郁症如何影响青少年</a>
 </h2>
 <p>抑郁症影响着全世界约3.5亿人。青少年抑郁症患者增长最快，这给他们、家长和社会提出挑战。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_us_aucoin_southsea" target="bbc-mirror">美舰队司令：军舰和飞机继续在南海巡航</a>
-</h2>
-<p>美国第七舰队司令奥肯在新加坡向记者们表示，美国会继续在南海海域的行动，其中包括在水域上空飞航。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160215_vid_laser_beam" target="bbc-mirror">视频：英客机遭激光照射机师受伤急返航</a>
-</h2>
-<p>周日晚一架从伦敦起飞前往美国纽约的维珍航班由于驾驶舱遭到激光的故意照射，决定紧急返航。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

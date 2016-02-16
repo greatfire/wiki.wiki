@@ -104,13 +104,13 @@
 </h2>
 <p>大法官斯卡利亚的去世将美国两党拖入新的政治斗争，控制参众两院的共和党将力阻总统奥巴马在最后任期内提名自由派继任者，以免打破最高法院现有的平衡。                Charles Rex Arbogast/Associated Press                                                    Paul Hosefros/The New York Times                                        加利福尼亚州兰乔米拉奇——美国最高法院大法官安东宁·斯卡利亚(Justice Antonin Scali...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160215/t15cubafilm/" target="nyt-mirror">好莱坞递出橄榄枝，古巴本土电影人喜忧参半</a>
 </h2>
 <p>美国颁布新规，允许美国人在古巴拍摄电影，这为面临困境的古巴电影业带来了机遇。不过，一些本土独立电影人担忧好莱坞专注于商业大制作，缺乏对国内现实题材的关注。                Desmond Boylan/Associated Press                演员唐·钱德尔，右，在哈瓦那一家咖啡馆外拍摄《谎言屋》。                                    Desmond Boylan/Associated Press                    左起，演员本·施瓦茨、克里斯汀·贝尔和唐·钱德尔在街头和孩子们踢足球。他们正在哈瓦那拍摄S...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160215/c15ranch/" target="nyt-mirror">大法官斯卡利亚的最后一日</a>
 </h2>
