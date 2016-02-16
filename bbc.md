@@ -33,7 +33,7 @@
 </h2>
 <p>欧洲理事会主席图斯克表示，就英国对欧盟改革的要求而进行的谈判已经到了“关键时刻”，而谈判破裂的风险是切实存在的。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_us_elections_bush_brothers" target="bbc-mirror">美国前总统小布什亲自出马力挺弟弟杰布</a>
 </h2>
