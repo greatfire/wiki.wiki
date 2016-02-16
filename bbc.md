@@ -33,7 +33,7 @@
 </h2>
 <p>请不要让亲情在这场与物质获取的赛跑当中输掉，少一点类似的人间闹剧，让我们的社会多一点亲情的温暖！</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_china_un_rights" target="bbc-mirror">联合国对中国镇压维权人士“深表担忧”</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>法国和土耳其表示，叙利亚西北部一所医院在空袭中被炸毁构成了战争罪行。联合国表示，叙利亚西北部的学校和医院遭导弹空袭后已造成近50人死亡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_eu_uk" target="bbc-mirror">欧洲理事会主席：峰会前的谈判到了关键时刻</a>
 </h2>
