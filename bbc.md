@@ -27,7 +27,13 @@
 </h2>
 <p>联合国人权事务高级专员胡赛因说，他对中国当局近来对律师和人权活动人士的镇压“深感担忧”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_china_un_rights" target="bbc-mirror">联合国人权专员呼吁中国释放律师</a>
+</h2>
+<p>联合国人权事务高级专员胡赛因呼吁中国当局释放去年7月以来逮捕的所有律师。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160216_uk_press" target="bbc-mirror">英媒：汇丰决定总部留在伦敦或触怒中国</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>中国政府出台新政策以保护父母在城市打工的农村“留守儿童”。据统计，中国各地大约有6100万名儿童被农民工父母“遗留”在家乡。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_skorea_park_nkorea_diplomacy" target="bbc-mirror">朴槿惠施政演说：将积极展开对朝反制</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160215_china_economy_likeqiang_challenge" target="bbc-mirror">李克强：中国经济面临挑战和新不确定因素</a>
 </h2>
 <p>李克强在周一的谈话中表示，中国经济今年面临十分复杂的局面，但政府的“工具箱里还有很多工具”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_syria_msf" target="bbc-mirror">无国界医生在叙利亚医院受袭为“蓄意攻击”</a>
-</h2>
-<p>无国界医生组织声称，该组织在叙利亚西北部的一所医院在空袭中被炸毁，造成七人死亡，并把此称为是“蓄意攻击”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
