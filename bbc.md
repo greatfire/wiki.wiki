@@ -69,7 +69,7 @@
 </h2>
 <p>虽然小布什在美国是一个争议人物，但他与其也曾担任过美国总统的父亲都曾在南卡罗来纳州赢得过初选。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160215_cant_artandculture_audio" target="bbc-mirror">节目重温：环宇风情（粤语）</a>
 </h2>
