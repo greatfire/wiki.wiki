@@ -21,13 +21,13 @@
 </h2>
 <p>加利在1992年1月至1996年12月曾就任联合国秘书长一职，并在任内力主扩大联合国在国际维和行动中的作用。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_german_train_controller" target="bbc-mirror">调查定性慕尼黑列车对撞为“人祸”</a>
 </h2>
 <p>负责调查慕尼黑列车对撞事故的德国检察官称，调度员操作错误是造成惨案的主因。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_china_australia_south_sea" target="bbc-mirror">澳外长访华前双方已开始就南海争端争吵</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>乍看还不错。首都熠熠生辉，大教堂座无虚席，歌剧院富豪云集，邻里关系也算融洽。不过白俄罗斯并非浪漫王国，挑战官方思维？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_tailand_plead" target="bbc-mirror">曼谷爆炸案审判：两名维吾尔被告称无辜</a>
 </h2>
