@@ -17,6 +17,66 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HwCa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016格莱美奖 Taylor Swift风头最劲</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）格莱美音乐大奖评选一开始，拉玛（Kendrick Lamar）感觉就很好，他获得了11项提名，最终拿到了5个奖项。"这是Hip Hop的胜利"，拉玛这样评述。</p>
+<p>
+拉玛与伙伴们囊括了所有说唱类奖项：最佳说唱歌手、最佳说唱合作、最佳说唱单曲"Alright"、最佳说唱专辑"To Pimp A Butterfly"。这名28岁饶舌歌手的作品中表现出强烈的政治诉求，专辑"To Pimp A Butterfly"中针对美国的警察暴力与歧视黑人的现象发出强有力的抨击。正是这一点受到本届评委的特别青睐。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19051644/19050661" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19050661_401,00.jpg" alt="Kendrick Lamar steuert auf großen Erfolg bei Grammy-Gala zu" title="Kendrick Lamar"></a>
+<p>Kendrick Lamar</p>
+</div> <p>
+第58届格莱美音乐奖的最佳单曲由Ed Sheeran 演唱的"Thinking Out Loud"获得。这名英国歌手同同胞、民歌手及歌词作者Amy Wadge分享这个奖项。此外，Ed Sheeran还荣获了最佳流行歌手奖。</p>
+<p>
+同样来自英国的Mark Ronson同美国歌唱家Bruno Mars合作的"Uptown Funk"在最佳流行组合类胜出。</p>
+<p>
+格莱美本年度的最佳新人奖授予美国流行歌手、现年22岁的Meghan Trainor。她的一曲"All About That Bass"直指许多妇女追逐瘦身的狂热，从而也引起评委的共鸣。发奖时，Meghan Trainor激动得热泪盈眶。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19051644/19050715" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19050715_401,00.jpg" alt="Grammy Award Sänger Ed Sheeran" title="Ed Sheeran"></a>
+<p>Ed Sheeran</p>
+</div> <p>
+相逢不在颁奖时！Lady Gaga登台时，场内爆发出欢呼声。不过，本次她出场是为向不久前离世的前辈大卫·鲍伊（David Bowie）致敬，为怀念这位流行乐坛的大师，Lady Gaga连上场的服饰全都换成了鲍伊格调的，并连唱数首鲍伊的单曲。</p>
+<p>
+本届格莱美音乐大奖赛的最大赢家非Taylor Swift莫属。她之前得到7项提名。颁奖仪式一开始，Taylor Swift一曲"Out of the Woods"迎来人们暴风雨般的掌声，连续5年主持格莱美大奖的说唱歌手 LL Cool J情绪激动地对观众说，"让我们今晚在音乐的魔力中狂欢吧！"</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19051644/19050705" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19050705_401,00.jpg" alt="Grammy Award Sängerin Lady Gaga" title="Lady Gaga"></a>
+<p>Lady Gaga</p>
+</div> <p>
+格莱美大奖的许多奖项是在发奖前就通知获奖本人的，Taylor Swift事先已知道她以"1989"荣获了最佳流行演唱专辑。 但格莱美大奖中含金量最高的要算年度专辑奖，该奖被Taylor Swift摘下，也是因为"1989"的功劳。这个专辑发行于2014年10月，它奠定了Taylor Swift从乡村音乐转向流行音乐的基础。从那时至今，这个专辑已售出570万张。此外，Taylor Swift与拉玛一同录制的"Bad Blood"荣获本年度音乐录像带奖。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19051644/19050666" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19050666_401,00.jpg" alt="The Weeknd singt beim Grammy-Gala" title="The Weeknd"></a>
+<p>The Weeknd</p>
+</div> <p>
+来自加拿大的节奏布鲁斯新秀"The Weeknd"获得最佳R&B歌手奖以及最佳当代城市音乐专辑奖。</p>
+<p>
+最佳舞曲奖由Justin Bieber & Skrillex拿下。这也是拥有许多少年粉丝的Justin Bieber的首个格莱美大奖。他们的获奖曲目是"Where Are U Now"。</p>
+<p>
+最佳摇滚专辑的获奖者是Muse乐队，参赛作品为"Drones"。该乐队已在2011年就赢得了格莱美摇滚类的大奖。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hw63?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国国防预算增长估计仍将达两位数</a>
 </h2>
 <p>
@@ -1121,49 +1181,6 @@ rechts
 律师并没有透露第二名嫌疑人玉苏甫是否也否认指控。</p>
 <p>
 按照律师的说法，爆炸事件发生后，泰国警方共对17人发出逮捕令，其中15人依然在逃。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HvRF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国1月进出口跌幅远超预期</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）今年1月中国对外贸易的表现差于预期，国内外市场的需求均呈现疲软的态势，引起市场对中国政府采取更多措施遏制经济增速下滑和刺激市场需求的期待。</p>
-<p>
-根据中国海关总署周一公布的数据，按照美元计价，2016年1月出口总额为1775亿美元，同比下降11.2%，进口总额为1142亿美元，同比下降18.8%--这已经是连续第15个月下滑，而且幅度远远大于事先预测。</p>
-<p>
-尽管从去年8月至今，中国政府已经允许人民币兑美元贬值将近6%，但是出口的跌势仍然没有遏止的迹象，显现出全球市场需求仍在持续疲软。</p>
-<p>
-与此同时，今年1月，中国贸易顺差额达到创历史最高纪录的633亿美元，部分也是由于需求的疲软和大宗商品价格的下跌。2015年12月的贸易顺差总额约为601亿美元。</p>
-<p>
-法新社报道指出，包括石油在内的大宗商品价格维持谷底水平，加上基础设施建设的放缓，都导致中国的进口额暴跌。而出口则是受到海外需求疲软的影响，加上日益增长的劳动力成本以及来自邻国的竞争压力。</p>
-<p>
-"总体上看，我们认为1月份的贸易数据骤降是外部需求疲软的反映，尤其是对地区经济体的出口走弱，比如韩国和台湾"，澳新银行（ANZ）大中华区首席经济学家刘利刚和林慕尔（Louis Lam）在一份研究报告中指出。</p>
-<p>
-他们还强调，贸易顺差创历史新高则显示，中国继续选择维持较高的贸易出超，以帮助其一定程度上抵御资本外流，减轻人民币所承受的压力。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19048709/18348068" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18348068_404,00.jpg" alt="China Zentralbankchef Zhou Xiaochuan" title="央行行长周小川强调人民币不会暴跌（资料照片）"></a>
-<p>央行行长周小川强调人民币不会暴跌（资料照片）</p>
-</div>
-<p>中国人民银行行长周小川上周六表示，人民币对"一篮子货币"的汇率将会维持基本稳定，中国不会允许"投机力量来主导市场"。而就在周一，央行将人民币兑美元的汇率调整到6.5118，比春节前最后一个交易日2月5日时的汇率上升了0.3%。这是从去年11月初以来最高幅度的上浮。</p>
-<p>
-中国总理李克强曾经许诺，北京不会通过人民币贬值来促进出口，但是有些政策顾问已经在呼吁让人民币继续贬值。</p>
-<p>
-"今天公布的数据显示，中国的货币仍然面临贬值压力。也就是说，人民币的在岸和离岸交易近来的强势多半是来自于中国央行抵御金融投机行为的努力"，德国商业银行（Commerzbank ）驻新加坡的高级经济师周浩表示。</p>
-<p>
-此外，中国海关的统计数据还显示，以美元计价，对美国的出口1月份同比下跌了9.9%；对欧盟市场的出口也暴跌12%。</p>
-<p>
-路透社的报道也指出，由于中国春节假期的影响，今年1月和2月贸易数额可能都受到非正常因素的干扰。</p>
-<p>
-中国商务部此前就曾警告，2016年对外贸易面临相对严峻的压力。据外界猜测，中国政府可能会把今年的经济增长目标定在6.5%到7%之间，这也是第一次设定如此宽泛的浮动空间，因为北京的政策制定者也无法准确判断经济发展的前景。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
