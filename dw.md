@@ -17,6 +17,32 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HwSA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯与沙特欲控制原油产量</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)沙特阿拉伯石油大臣纳伊米(Ali al-Naimi)在四国部长会晤后表示，未来与会四国的原油产量将不超过今年1月的水平。不过，俄罗斯能源部长诺瓦克(Alexander Nowak)透露，只有在其他产油国也跟进控制产量的情况下，四国才会真正落实这一限产决定。</p>
+<p>
+不过，要让其他产油国也限制产量，绝非易事。伊朗就在最近宣布将其原油产能在今后几个月内大幅提高。而伊拉克政府则表示，支持一切有助于抬高油价的建议。业内人士透露，主要产油国本周也将和伊朗以及伊拉克展开有关石油产量的磋商。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19052610/18989566" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18989566_404,00.jpg" alt="Ölraffinerie in Venezuela" title="油价下跌几乎要了委内瑞拉的命"></a>
+<p>油价下跌几乎要了委内瑞拉的命</p>
+</div> <p>
+<b>限产而不减产</b></p>
+<p>
+目前，全球油价已经比18个月前降低了3/4。尽管如此，此次达成限产协议的四国并不支持减产。近年来，美国石油企业凭借页岩油气，正在快速抢占市场；沙特这一全球最大的产油国希望能够通过价格战来捍卫其市场份额。</p>
+<p>
+对于委内瑞拉等国而言，油价下跌正对其经济造成越发严重的影响。因此，这些国家近来迫切地希望产油国能够协调一致，限产提价。此外，国际社会近期还
+<a href="http://dw.com/zh/%E6%AC%A7%E7%BE%8E%E8%A7%A3%E9%99%A4%E5%AF%B9%E4%BC%8A%E6%9C%97%E7%9A%84%E7%BB%8F%E6%B5%8E%E5%88%B6%E8%A3%81/a-18985097">解除了对伊朗的制裁</a>；这一产油量巨大的海湾国家今后也将在原油市场上扮演重要角色。产油国之间的竞争由此也会进一步白热化。</p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HwRY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国驻美使馆或将位于“刘晓波广场” 北京盛怒</a>
 </h2>
 <p>
@@ -41,7 +67,7 @@
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HwIH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国去年购买全球一半的奢侈品</a>
 </h2>
@@ -1047,91 +1073,6 @@ rechts
 俄罗斯谴责土耳其对叙利亚政府军以及库尔德人的袭击是"挑衅"行为。俄罗斯外交部称，"莫斯科对土耳其政府的侵略行径表达深切的忧虑"，安卡拉在叙利亚奉行了一条"挑衅"路线，对中东和世界的和平与安全构成威胁。</p>
 <p>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hviw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国在柏林的“逐熊”力作</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在电影落幕后雷鸣般的掌声中，备受感动的导演桃丽丝·多利带领着她的主创人员登上了柏林动物园电影宫（Zoopalast）历史悠久的舞台。观众的喝彩声依旧持续不断。不是每一部在此次第66届柏林电影节上映的参赛影片都能够如此受到观众的热忱欢迎。多利的影片被安排在柏林电影节的全景单元（Panorama）展映，这也是许多艺术电影公映前小试牛刀的地方。现在，观众的初步反应让人们有理由期待影片3月份上映后的表现。</p>
-<p>
-《来自福岛的问候》（Grüße aus Fukushima）是继多利2008年推出获奖影片《樱花盛开》（Hanami - Kirschblüten）之后，重返日本的又一力作。但是，她如今这部新作品的格调已经发生改变，变得更为粗旷。由托马斯（Rosalie Thomass）扮演的德国年轻人马莉于2011年海啸核难后前往福岛，目的是通过"小丑来帮忙"（Clowns4Help）这一项目给那里流离失所的人们带来一丝快乐。她的同事穆什（由Moshe Cohen出演）能笑得起来，但福岛的幸存者们却无法被她逗笑。《来自福岛的问候》所关注的也是本届柏林电影节上的一个核心话题：逃难。那里的居民住在辐射尚存的集装箱和紧急收容所里，不准回家。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19049806/19047811" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19047811_401,00.jpg" alt="Berlinale 2016 Filmszene Grüße aus Fukushima" title="《来自福岛的问候》用幽默诙谐的手段讲述了两个都有所失去的女人相互接近的故事"></a>
-<p>《来自福岛的问候》用幽默诙谐的手段讲述了两个都有所失去的女人相互接近的故事</p>
-</div> 
-<p>
-多利用幽默诙谐的手段讲述了两个都有所失去的女人相互接近的故事。故事的舞台是被福岛海啸席卷后的一片狼藉。导演多利在柏林表示："这个灾难不是日本的灾难，是我们的灾难。我就是想讲述这种同甘苦共命运的感觉。"</p>
-<p>
-<b>大师级的毕业作品</b></p>
-<p>
-与多利带有优雅浅色基调的黑白影片相对应，《24周》(24 WOCHEN)则是一部重量级影片。贝拉希德的这部毕业作品是此次参加柏林电影节竞赛单元的唯一一部德国影片。这之前也引起了一些争议。在柏林电影节竞赛影片都质量很高，而且并不缺乏新生代电影节的情况下，这样的决定确实让人难以理解。但不管怎么说，必须认可柏林电影节主席考斯雷克（Dieter Kosslick）和他的团队所做出的选择：他们还是找到了一部好电影。一部到目前为止超越了电影节上的其它影片，让观众为之撼动的作品。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19049806/19043184" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19043184_401,00.jpg" alt="Berlinale 2016 Filmszene 24 Wochen" title="《24周》讲述了母亲和孩子的生死分离"></a>
-<p>《24周》讲述了母亲和孩子的生死分离</p>
-</div> 
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%89%8D%E4%B8%9C%E5%BE%B7%E7%A6%81%E7%89%87%E5%B0%86%E5%9C%A8%E6%9F%8F%E6%9E%97%E7%94%B5%E5%BD%B1%E8%8A%82%E4%B8%8A%E6%94%BE%E6%98%A0/a-19041991" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">前东德禁片将在柏林电影节上放映</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>50年前，前东德国有电影公司德国电影股份公司出品的一部分影片在经过审查后遭禁。这些电影当中的一部分影片在经过数码修复后，今年将在柏林电影节上获得展映。 (12.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%85%E6%BB%A1%E6%94%BF%E6%B2%BB%E5%91%B3%E9%81%93%E7%9A%84%E6%9F%8F%E6%9E%97%E7%94%B5%E5%BD%B1%E8%8A%82/a-19038424" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">充满政治味道的柏林电影节</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>柏林电影节不仅是一场全球性的文化盛会，同时也是一场最具政治意味的国际性电影节。今年的柏林电影节自然也离不开当前被广泛讨论的难民话题。 (11.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E6%9F%8F%E6%9E%97%E7%94%B5%E5%BD%B1%E8%8A%82%E5%BD%93%E7%84%B6%E4%B9%9F%E6%9C%89%E4%B9%90%E8%B6%A3/a-19028713" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：柏林电影节当然也有乐趣！</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>迪特·考斯雷克（Dieter Kosslick）自2001年5月1日担任柏林电影节主席。第66届电影节即将开幕。考斯雷克感觉如何呢？ (05.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A5%BD%E8%8E%B1%E5%9D%9E%E9%9A%BE%E6%B0%91%E5%8D%B1%E6%9C%BA%E6%9F%8F%E6%9E%97%E7%94%B5%E5%BD%B1%E8%8A%82%E5%BC%80%E5%B9%95%E5%9C%A8%E5%8D%B3/a-19020511" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">好莱坞+难民危机：柏林电影节开幕在即</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>第66届柏林电影节即将开幕，不少电影以当前的难民危机为主题。主竞赛单元18部影片将角逐金银熊，其中也包括一部华语电影《长江图》。 (02.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>今年34岁的女导演在影片中平静叙事，但仍能登峰造极的本事已经可以被称作大师级水平。因为，所有的一切其实开始很平常：由耶恩奇（Julia Jentsch 曾出演过苏菲·绍尔 Sophie Scholl）扮演的喜剧演员罗伦斯（Astrid Lorenz）怀上了第二个孩子。也像曾经的德国娱乐女星舍内贝格尔（Barbara</p>
-<p>
-Schöneberger）一样在舞台小品节目中以此揶揄搞笑。她的老公是她的经纪人，全家住在郊外的一栋现代别墅中。一切都相当完美。但在怀孕中期一次检查中，才发现她肚子里的孩子有唐氏综合症。这两人想要这个孩子，不管朋友们听说后的目光有多么的尴尬，保姆是否要辞职走人。</p>
-
-<p>
-贝拉希德在影片中不放过任何细节。讲述了孩子的父母与命运作斗争的过程。最后的决定对于他们来说一点也不轻松。不管人们从伦理道德的角度上怎样看待，电影从人性深处的角度站在了母亲的这一边。没有人有资格替她做出决定。在今年的"逐熊之战"中，这部影片已经加入了实力猎手的行列。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
