@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_syria_cirsis_strikes_hospital_war-crimes" target="bbc-mirror">叙利亚危机：空袭医院是“战争罪行”</a>
+</h2>
+<p>法国和土耳其表示，叙利亚西北部一所医院在空袭中被炸毁构成了战争罪行。联合国表示，叙利亚西北部的学校和医院遭导弹空袭后已造成近50人死亡。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_eu_uk" target="bbc-mirror">欧洲理事会主席：峰会前的谈判到了关键时刻</a>
+</h2>
+<p>欧洲理事会主席图斯克表示，就英国对欧盟改革的要求而进行的谈判已经到了“关键时刻”，而谈判破裂的风险是切实存在的。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_us_elections_bush_brothers" target="bbc-mirror">美国前总统小布什亲自出马力挺弟弟杰布</a>
 </h2>
 <p>虽然小布什在美国是一个争议人物，但他与其也曾担任过美国总统的父亲都曾在南卡罗来纳州赢得过初选。</p>
@@ -27,13 +39,13 @@
 </h2>
 <p>节目重温：环宇风情（粤语）</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_us_asean_summit" target="bbc-mirror">美国东盟峰会加州开幕 中国为关键议题</a>
 </h2>
 <p>奥巴马总统将与东盟领导人举行峰会，从经济到合作，从反恐到南海。虽然美国官方强调峰会不是针对中国，但是中国将不可避免地在讨论议题之列。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160215_china_economy_likeqiang_challenge" target="bbc-mirror">李克强：中国经济面临挑战和新不确定因素</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160215_coc_chunyun_chengguan" target="bbc-mirror">大家谈中国：城管变身“雷锋侠”折射出什么？</a>
 </h2>
 <p>过去城管都是“躺枪”的表率，这次春运难得上了一次头条，居然还给扣上“雷锋侠”的帽子，确实令人摸不着头脑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160215_fooc_saudi_arabia" target="bbc-mirror">记者来鸿：沙特梦打造出华美“鬼城”？</a>
-</h2>
-<p>投入巨资打造具有国际意义的经济城。但目前，城内似乎已有烂尾工程、居民寥寥无几。油价暴跌加文化挑战，沙特梦充满不定性。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_japan_economy_shake_abeconomics" target="bbc-mirror">观察：日本经济负增长压坏“安倍经济学”</a>
-</h2>
-<p>今年1月日本央推出负利率政策，东京股市伴随世界经济多种忧虑因素暴跌，令“安倍经济学已结束”的看法扩大到政界。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
