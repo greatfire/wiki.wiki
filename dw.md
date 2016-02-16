@@ -273,7 +273,7 @@ rechts
 <i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i><i>]</i></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HvkU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚医院、学校遭炸弹袭击 近50人丧生　</a>
 </h2>
@@ -1035,7 +1035,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HvFM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">去年阿富汗伤亡平民人数达到历史最高</a>
 </h2>

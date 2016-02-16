@@ -69,7 +69,7 @@
 </h2>
 <p>美国第七舰队司令奥肯在新加坡向记者们表示，美国会继续在南海海域的行动，其中包括在水域上空飞航。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160215_vid_laser_beam" target="bbc-mirror">视频：英客机遭激光照射机师受伤急返航</a>
 </h2>
