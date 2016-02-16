@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160216/c16prexy/" target="nyt-mirror">奥巴马亚洲峰会主谈中国威胁</a>
+</h2>
+<p>东盟各国在加州阳光之乡开启美国主持的亚洲峰会。南海问题是会谈主线。大法官斯卡利亚逝世的消息分散了公众注意力，但白宫仍不放过这个转向亚洲的机会。                Kevin Lamarque/Reuters                周一，加利福尼亚州，总统奥巴马称，他希望同东盟十国的领导人促进安全和经济合作。                加利福尼亚州兰乔米拉奇——奥巴马总统在这座沙漠绿洲迎接东南亚十国的领导人前来出席周一开幕的峰会。这让他又有了一次机会，来把聚光灯打到自己最具雄心的一项地缘政治计划上：“转向”亚洲。不过，尽管进行过无数次有关亚洲的会议和出访，奥巴马在这方面的...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160216/c16colombia/" target="nyt-mirror">孕期感染兹卡是否应该堕胎？</a>
 </h2>
 <p>在哥伦比亚，近3000名孕妇感染了兹卡病毒。由于病毒可能会导致婴儿出现小头畸形症，哥伦比亚允许感染的孕妇合法堕胎。但病毒与畸形间的联系目前尚未得到证实。                Juan Arredondo for The New York Times                马琳娜·奥提兹（中间金色）在哥伦比亚库库塔市一个无家可归者聚集的营地。她说自己的五个孩子里已经有一个染上了兹卡病毒，她担心一家人都会被感染。                                    Juan Arredondo for The New York Times            ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160215/c15assess/" target="nyt-mirror">大法官斯卡利亚继任者提名引发美国两党斗争</a>
 </h2>
 <p>大法官斯卡利亚的去世将美国两党拖入新的政治斗争，控制参众两院的共和党将力阻总统奥巴马在最后任期内提名自由派继任者，以免打破最高法院现有的平衡。                Charles Rex Arbogast/Associated Press                                                    Paul Hosefros/The New York Times                                        加利福尼亚州兰乔米拉奇——美国最高法院大法官安东宁·斯卡利亚(Justice Antonin Scali...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160215/t15cubafilm/" target="nyt-mirror">好莱坞递出橄榄枝，古巴本土电影人喜忧参半</a>
-</h2>
-<p>美国颁布新规，允许美国人在古巴拍摄电影，这为面临困境的古巴电影业带来了机遇。不过，一些本土独立电影人担忧好莱坞专注于商业大制作，缺乏对国内现实题材的关注。                Desmond Boylan/Associated Press                演员唐·钱德尔，右，在哈瓦那一家咖啡馆外拍摄《谎言屋》。                                    Desmond Boylan/Associated Press                    左起，演员本·施瓦茨、克里斯汀·贝尔和唐·钱德尔在街头和孩子们踢足球。他们正在哈瓦那拍摄S...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
