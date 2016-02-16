@@ -44,7 +44,13 @@
 </h2>
 <p>社交媒体在过去几年推动了世界各地的民主革命，却也暴露出巨大缺陷：传播谣言和仇恨，扩大观念差距和政治分化，无法帮助建立政治新秩序。                Dylan Martinez/Reuters                2011年，瓦埃勒·古尼姆（中）在开罗的解放广场。他匿名创建的Facebook页面帮助发动了一场革命。                过去几年里，我们目睹了大量的“Facebook革命”，从“阿拉伯之春”到“占领华尔街”，再到伊斯坦布尔、基辅和香港的广场上发生的运动。对于这些运动，社交媒体都起到了推动作用。然而，一旦硝烟散尽，这些革命大多未能建立起任何可持续的政...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160216/c16japangdp/" target="nyt-mirror">日本经济再度负增长，安倍经济学受打击</a>
+</h2>
+<p>日本政府周一称，该国经济去年最后季度呈现1.4%的负增长，这是近三个季度中的第二次，下滑主要在消费、房地产投资等领域。安倍晋三主张货币贬值的振兴计划经受打击。                Kazuhiro Nogi/Agence France-Presse — Getty Images                东京的一家服装店。2015年的最后三个月，日本经济呈现负增长。包括个人消费、房地产投资和出口在内的多个产业萎缩。                日本政府在周一宣布，该国经济在2015年最后三个月呈现负增长，其萎缩幅度较专家此前依据全球经济增长迟滞的征兆所做的预期要更为严重。日本内...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160216/c16prexy/" target="nyt-mirror">奥巴马亚洲峰会主谈中国威胁</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160215/t15cubafilm/" target="nyt-mirror">古巴向好莱坞敞开大门，本土电影人喜忧参半</a>
 </h2>
 <p>美国颁布新规，允许美国人在古巴拍摄电影，这为面临困境的古巴电影业带来了机遇。不过，一些本土独立电影人担忧好莱坞专注于商业大制作，缺乏对国内现实题材的关注。                Desmond Boylan/Associated Press                演员唐·钱德尔，右，在哈瓦那一家咖啡馆外拍摄《谎言屋》。                                    Desmond Boylan/Associated Press                    左起，演员本·施瓦茨、克里斯汀·贝尔和唐·钱德尔在街头和孩子们踢足球。他们正在哈瓦那拍摄S...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160215/c15assess/" target="nyt-mirror">大法官斯卡利亚继任者提名引发美国两党斗争</a>
-</h2>
-<p>大法官斯卡利亚的去世将美国两党拖入新的政治斗争，控制参众两院的共和党将力阻总统奥巴马在最后任期内提名自由派继任者，以免打破最高法院现有的平衡。                Charles Rex Arbogast/Associated Press                                                    Paul Hosefros/The New York Times                                        加利福尼亚州兰乔米拉奇——美国最高法院大法官安东宁·斯卡利亚(Justice Antonin Scali...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
