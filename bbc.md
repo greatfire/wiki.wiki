@@ -69,7 +69,7 @@
 </h2>
 <p>去年泰国首都曼谷爆炸案两名嫌犯之中一名的辩护律师说，他的当事人是在酷刑折磨的情况下承认犯罪的。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160215_video_teenage_depression_explainer" target="bbc-mirror">视频：抑郁症如何影响青少年</a>
 </h2>
