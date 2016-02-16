@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_us_vietnam_obama" target="bbc-mirror">白宫：奥巴马将于5月访问越南</a>
+</h2>
+<p>美国总统奥巴马在白宫接见了前来访问的越南共产党总书记阮富仲，这是两国外交关系正常化二十年以来首次进行这样的会面；人权活动人士则聚集到白宫门外抗议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160216_coc_china_wuhan_huangshi" target="bbc-mirror">大家谈中国：“以死相逼”拷问亲情人伦</a>
 </h2>
 <p>请不要让亲情在这场与物质获取的赛跑当中输掉，少一点类似的人间闹剧，让我们的社会多一点亲情的温暖！</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>大年初一深夜在香港旺角街头发生的暴乱，显示了以政治诉求为目的的有组织犯罪已经形成。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_china_migrant_workers_children" target="bbc-mirror">中国政府新政策保障“留守儿童”福利</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160215_cant_artandculture_audio" target="bbc-mirror">节目重温：环宇风情（粤语）</a>
 </h2>
 <p>节目重温：环宇风情（粤语）</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_us_asean_summit" target="bbc-mirror">美国东盟峰会加州开幕 中国为关键议题</a>
-</h2>
-<p>奥巴马总统将与东盟领导人举行峰会，从经济到合作，从反恐到南海。虽然美国官方强调峰会不是针对中国，但是中国将不可避免地在讨论议题之列。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
