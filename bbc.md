@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_skorea_park_nkorea_diplomacy" target="bbc-mirror">朴槿惠施政演说：将积极展开对朝反制</a>
+</h2>
+<p>在朝鲜试射飞弹后，韩国政府宣布关闭开城工业区以作为报复，韩朝对峙持续升温。朴槿惠总统16日发表施政演说，以激烈措辞批判朝鲜，并强调若未能有效促使朝鲜发生变化，情势将更为险峻。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_australia_japan_submarine_defence" target="bbc-mirror">澳大利亚外长访日两国潜艇交易受瞩</a>
 </h2>
 <p>正在日本访问的澳大利亚外长毕晓普周二（2月16日）下午和傍晚分别与日本首相安倍晋三、防卫大臣中谷元会谈的日程，令日本内外关注澳大利亚是否与日本合作开发潜水艇的焦点显得更为瞩目。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_eu_china_steel_protest" target="bbc-mirror">欧洲工人上街抗议 反对中国钢铁倾销</a>
 </h2>
 <p>来自欧洲钢铁行业数以千计的工人在布鲁塞尔举行集会游行，抗议中国的低价钢铁产品倾销到欧洲市场。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160215_taiwan_earthquake" target="bbc-mirror">台湾政府机关降半旗哀悼地震罹难者</a>
-</h2>
-<p>台湾政府机关在新春假期结束后正式恢复办公，并降半旗为台南地震中罹难的114名死者哀悼。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
