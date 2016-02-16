@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160216/c16india/" target="nyt-mirror">印度大学生以煽动暴乱罪名被捕</a>
+</h2>
+<p>印度警方以在抗议活动上煽动暴乱为由，逮捕了新德里尼赫鲁大学的学生会主席库马尔。支持者称言论自由应受到保护，库马尔称被捕是因为他击败了右翼学生组织的候选人。                Altaf Qadri/Associated Press                周五，右翼政党人民党的学生成员对尼赫鲁大学的学生表示抗议，后者在本周早些时候公开表达了对死刑的反对。                新德里——一家新闻机构报道称，警方以煽动暴乱为由逮捕了一名学生会主席，这是印度一家高度政治化的大学近来一系列争议事件的最新一起。周二，也就是穆罕默德·阿夫扎尔(Mohammad Afzal)——...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/real-estate/20151022/t16gh-ihh/" target="nyt-mirror">在巴黎置业的一些建议</a>
 </h2>
 <p>巴黎的房价只有纽约或伦敦的三分之一。最高的房地产价格出现在右岸的第八区，那里是汇聚了许多奢侈品商店与酒店的“金三角”地带。而且，巴黎对来自外国的买家没有限制。                Dmitry Kostyukov for The New York Times                                巴黎右岸的一套四居室公寓大约340万美元（约300万欧元，约合人民币1912万元）这套公寓在一栋1912年由建筑师Albert Sélonier设计的过渡时期新艺术风格的大厦二楼，该公寓将奥斯曼时期的拼花木地板、超高天花板和传统装饰板条与当时很前卫的几何设计元素混搭在...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160215/c15ranch/" target="nyt-mirror">大法官斯卡利亚的最后一日</a>
 </h2>
 <p>去世前一天，斯卡利亚应邀参加了在德州西部牧场举行的周末聚会，他旁观了打猎，出席了酒会和晚宴，“十分愉快，十分热情友善”。第二天上午，牧场主人发现了他的遗体。                Charles Rex Arbogast/Associated Press                                休斯顿——周六早上8点半，约翰·B·波因德克斯特(John B. Poindexter)敲响最高法院大法官安东宁·斯卡利亚(Justice Antonin)在席博罗溪牧场(Cibolo Creek Ranch)的房门，但里面无人回应。那时牧场的主人波因德克斯特并没有在意。或...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160215/c15einstein/" target="nyt-mirror">爱因斯坦也会犯错：险些撤回引力波理论</a>
-</h2>
-<p>引力波理论获证实再一次印证了爱因斯坦的伟大。但天才如他也不能避免犯错，有趣的是，他的一些最重大的失误恰恰源于否定自己：他险些发表了一篇撤回引力波理论的论文。                Ferdinand Schmutzer/Ã–NB-Bildarchiv via, Picturedesk                1921年，在维也纳演讲的爱因斯坦。                                    Popperfoto/Getty Images                    1944年，新泽西州，爱因斯坦在位于普林斯顿的家中。               ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
