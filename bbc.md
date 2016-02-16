@@ -27,7 +27,7 @@
 </h2>
 <p>目前，没有人知道它的具体藏身地，但印度官员安抚人们说，不用害怕，称它可能逃到了国家公园。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_china_us_liuxiaobo" target="bbc-mirror">中国：以刘晓波命名广场将有“严重后果”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>《每日电讯报》发表署名文章认为，汇丰这一决定可能会使各方都不高兴，其中包括中国政府，因此会削弱汇丰的政治资本。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160216_fooc_belarus_capital_minsk" target="bbc-mirror">记者来鸿：欧洲最后那个独裁国家</a>
 </h2>
