@@ -39,7 +39,7 @@
 </h2>
 <p>中国政府出台新政策以保护父母在城市打工的农村“留守儿童”。据统计，中国各地大约有6100万名儿童被农民工父母“遗留”在家乡。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_skorea_park_nkorea_diplomacy" target="bbc-mirror">朴槿惠施政演说：将积极展开对朝反制</a>
 </h2>
