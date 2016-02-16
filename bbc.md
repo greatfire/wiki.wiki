@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_china_us_liuxiaobo" target="bbc-mirror">中国：以刘晓波命名广场将有“严重后果”</a>
+</h2>
+<p>中国外交部警告说，如果美国将中国驻华盛顿大使馆前的广场改名为“刘晓波广场”，将造成“严重后果”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160216_video_eu_structure" target="bbc-mirror">视频：你知道欧盟是如何运作的吗？</a>
 </h2>
 <p>BBC记者戴蒙德为您介绍欧盟的架构。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_eu_uk" target="bbc-mirror">欧洲理事会主席：峰会前的谈判到了关键时刻</a>
 </h2>
 <p>欧洲理事会主席图斯克表示，就英国对欧盟改革的要求而进行的谈判已经到了“关键时刻”，而谈判破裂的风险是切实存在的。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_us_elections_bush_brothers" target="bbc-mirror">美国前总统小布什亲自出马力挺弟弟杰布</a>
-</h2>
-<p>虽然小布什在美国是一个争议人物，但他与其也曾担任过美国总统的父亲都曾在南卡罗来纳州赢得过初选。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
