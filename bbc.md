@@ -33,7 +33,7 @@
 </h2>
 <p>中国外交部发言人洪磊在澳大利亚外交部长毕晓普抵达中国访问前夕发表谈话，批评了澳大利亚支持菲律宾把南海争端提交国际仲裁的立场。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_syria_russian_rejection" target="bbc-mirror">俄国断然否认轰炸医院“战争犯罪”指称</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>台湾前总统李登辉在最新出版的新书中重申，“钓鱼台列屿不归属台湾，这是毋庸置疑的事实。”</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160216_video_india_leopard" target="bbc-mirror">视频：印度豹子咬伤6人被捕再次出逃</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>BBC记者戴蒙德为您介绍欧盟的架构。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_us_vietnam_obama" target="bbc-mirror">白宫：奥巴马将于5月访问越南</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>去年泰国首都曼谷爆炸案两名嫌疑人在法庭声称无辜。其中一名的辩护律师说，他的当事人遭受酷刑折磨屈打成招。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/02/160216_hkreview_new-year_hk-riot" target="bbc-mirror">香港观察：法治不彰  暴乱不止</a>
 </h2>
