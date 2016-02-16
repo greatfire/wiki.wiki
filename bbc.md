@@ -93,7 +93,7 @@
 </h2>
 <p>大年初一深夜在香港旺角街头发生的暴乱，显示了以政治诉求为目的的有组织犯罪已经形成。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_china_migrant_workers_children" target="bbc-mirror">中国政府新政策保障“留守儿童”福利</a>
 </h2>
@@ -123,13 +123,13 @@
 </h2>
 <p>美国总统奥巴马星期一（2月15日）在加州与东盟国家领导人举行峰会。奥巴马称美国与东盟将“推进地区秩序的共享愿景”，并敦促“所有国家应遵循同样的规则”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_us_asean_summit_china" target="bbc-mirror">美国东盟峰会：奥巴马促推进地区秩序共享愿景</a>
 </h2>
 <p>美国总统奥巴马星期一（2月15日）在加州与东盟国家领导人举行峰会。奥巴马称美国与东盟将“推进地区秩序的共享愿景”，并敦促“所有国家应遵循同样的规则”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_gal_light_rose_garden" target="bbc-mirror">图辑：韩国LED灯玫瑰花海世界巡回首站点亮香港海滨</a>
 </h2>
