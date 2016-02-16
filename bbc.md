@@ -57,7 +57,7 @@
 </h2>
 <p>中国外交部警告说，如果美国将中国驻华盛顿大使馆前的广场改名为“刘晓波广场”，将造成“严重后果”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160216_video_eu_structure" target="bbc-mirror">视频：你知道欧盟是如何运作的吗？</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>大年初一深夜在香港旺角街头发生的暴乱，显示了以政治诉求为目的的有组织犯罪已经形成。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_china_migrant_workers_children" target="bbc-mirror">中国政府新政策保障“留守儿童”福利</a>
 </h2>
