@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_hongkong_bookstore_criminal_charge" target="bbc-mirror">梁振英称不了解李波案是否涉及刑事“敲诈”</a>
+</h2>
+<p>香港行政长官梁振英周二上午回应有媒体报道李波可能涉及刑事“敲诈”一事，表示他没有这方面的资料，他也是看了报道才知道李波可能涉及刑事案件。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_us_asean_summit_china" target="bbc-mirror">美国东盟峰会：奥巴马促制定地区秩序共享愿景</a>
 </h2>
 <p>美国总统奥巴马星期一（2月15日）在加州与东盟国家领导人举行峰会。奥巴马称美国与东盟将“推进地区秩序的共享愿景”，并敦促“所有国家应遵循同样的规则”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160215_uk_press" target="bbc-mirror">英媒：杨继绳被禁领奖·汇丰总部不搬家</a>
 </h2>
 <p>英国主流媒体关注中国作家杨继绳无法赴美领奖；汇丰控股集团决定不把总部搬到香港。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_australia_hk_drug_arrest" target="bbc-mirror">澳洲查获大量冰毒价值10亿拘捕4中国人</a>
-</h2>
-<p>澳大利亚警方破获一起重大毒品走私案，截获价值10亿澳元的冰毒，逮捕一名中国男子和3名香港居民。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
