@@ -27,7 +27,7 @@
 </h2>
 <p>俄国断然否认有关俄军轰炸医院“战争犯罪”指称，坚持要求“拿出证据”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_taiwan_lee_teng-hui_book" target="bbc-mirror">李登辉钓鱼台言论被批“丧权辱国”</a>
 </h2>
@@ -69,19 +69,19 @@
 </h2>
 <p>联合国人权事务高级专员胡赛因说，他对中国当局近来对律师和人权活动人士的镇压“深感担忧”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_china_un_rights" target="bbc-mirror">联合国人权专员呼吁中国当局释放律师</a>
 </h2>
 <p>联合国人权事务高级专员胡赛因呼吁中国当局释放逮捕的所有律师。他说，当局的镇压行动对中国公民社会将产生“重大影响”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_china_un_rights" target="bbc-mirror">联合国人权专员呼吁中国释放律师</a>
 </h2>
 <p>联合国人权事务高级专员胡赛因呼吁中国当局释放去年7月以来逮捕的所有律师。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160216_uk_press" target="bbc-mirror">英媒：汇丰决定总部留在伦敦或触怒中国</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中国政府出台新政策以保护父母在城市打工的农村“留守儿童”。据统计，中国各地大约有6100万名儿童被农民工父母“遗留”在家乡。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_skorea_park_nkorea_diplomacy" target="bbc-mirror">朴槿惠施政演说：将积极展开对朝反制</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>正在日本访问的澳大利亚外长毕晓普周二（2月16日）下午和傍晚分别与日本首相安倍晋三、防卫大臣中谷元会谈的日程，令日本内外关注澳大利亚是否与日本合作开发潜水艇的焦点显得更为瞩目。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_hongkong_bookstore_criminal_charge" target="bbc-mirror">梁振英称不了解李波案是否涉及刑事“敲诈”</a>
 </h2>
