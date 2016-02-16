@@ -116,7 +116,7 @@
 </h2>
 <p>去世前一天，斯卡利亚应邀参加了在德州西部牧场举行的周末聚会，他旁观了打猎，出席了酒会和晚宴，“十分愉快，十分热情友善”。第二天上午，牧场主人发现了他的遗体。                Charles Rex Arbogast/Associated Press                                休斯顿——周六早上8点半，约翰·B·波因德克斯特(John B. Poindexter)敲响最高法院大法官安东宁·斯卡利亚(Justice Antonin)在席博罗溪牧场(Cibolo Creek Ranch)的房门，但里面无人回应。那时牧场的主人波因德克斯特并没有在意。或...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160215/c15einstein/" target="nyt-mirror">爱因斯坦也会犯错：险些撤回引力波理论</a>
 </h2>
