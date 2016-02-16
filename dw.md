@@ -17,6 +17,35 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HwDU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京出台文件保护留守儿童权益</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国政府出台新政策以保障数千万“留守儿童”的权益。据“人民网”报道，国务院日前公布《关于加强农村留守儿童关爱保护工作的意见》，明确了农村留守儿童保护方面家庭的主体责任和政府的主导责任，并对解决留守儿童相关问题的各方责任进行了划分和规范。<br><br>
+中国有6千多万名“留守儿童”，他们大多生活在偏僻贫瘠的农村地区，由于父母到城市务工而被留在农村家乡缺乏看管和关注。<br><br>
+去年夏天，在贵州毕节农村，有一家四名儿童死亡，他们是一兄三妹，年龄最大的哥哥13岁，最小的妹妹才不过5岁。警方调查认为不排除他们是服农药自杀。<br><br>
+2012年，也是在毕节，曾发生过五名流浪儿童死亡事件，他们年龄在9岁到13岁之间，应该是为了避寒而在垃圾箱内生火取暖导致一氧化碳中毒而死亡。<br><br>
+很多农民工家长无法把孩子带到城里一同生活。由于严格的户口制度限制，这些务工人员的孩子在离开出生地之后，无法在城市享受平等的教育和医疗。<br><br>
+上述国务院新文件是首次专门为留守儿童问题出台政策文件。文件要求家长、学校、慈善机构和政府发挥更大作用，为留守儿童提供帮助。<br><br>
+其中包括，各乡镇政府必须对每个留守儿童进行登记存档，定期家访，帮助外出务工家长通过语音和视频聊天加强与孩子之间的联系沟通。对于父母不履行监护责任情节严重的，司法机关要依法追究其责任。<br><br>
+此外，文件还规定，在城市务工的农民工家庭应该得到在住房和教育方面的帮助，解决农民工的住房和子女上学问题。<br><br></p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19051700/17254230" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17254230_404,00.jpg" alt="China Reform Ein-Kind-Politik " title="农民工子女如今要想在城市入学还是困难重重"></a>
+<p>农民工子女如今要想在城市入学还是困难重重</p>
+</div>
+<p>但是目前并没有具备法律约束力的规定来强制地方政府为农民工提供住房补贴和保证其子女在入学问题上不受歧视。<br><br>
+中国作家、非政府组织“小希望之家”创始人陈岚周二接受法新社记者表示：“你真的会逮捕那些（不负责任的）家长吗？就算真的逮捕了，你要怎么审判他们？而谁又来负责这些审判的监管、执行和判决？”她对于政府“第一次把这种儿童与父母骨肉分离的残忍现实作为一个全国性、系统性的重要问题”表示欢迎，但是问题的根源还没有解决。<br><br>
+陈岚指出：“如果农村的资源已经被耗尽，农村的就业机会和劳动收入越来越低，那么父母离开孩子去城里寻找更好的工作就是无法避免的。”<br><br>
+根据中华全国妇女联合会公布的2010年统计数字，中国有6100万留守儿童，其中57%是被托付给祖父母看管，余下的是由父母中留守的一方养育，或者寄养在其他监护人家里，还有3%完全无人照管。<br><br>
+尽管存在户口的限制，还是有数以百万计的儿童跟随父母进城务工，但是陈岚强调，这些孩子在城市里面临着巨大的劣势：“他们生活在城市的边缘地带，没有接受教育的机会，也没有医疗保障。”<br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HwDE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国2016年将迎接50万难民？</a>
 </h2>
 <p>
@@ -42,7 +71,7 @@
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HwCa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016格莱美奖 Taylor Swift风头最劲</a>
 </h2>
@@ -102,7 +131,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hw63?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国国防预算增长估计仍将达两位数</a>
 </h2>
@@ -202,7 +231,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hw3o?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：对待东盟的双重标准？</a>
 </h2>
@@ -1074,95 +1103,6 @@ Schöneberger）一样在舞台小品节目中以此揶揄搞笑。她的老公�
 
 <p>
 <em>使用我们的</em><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HvXI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国是不是市场经济？欧盟面临难题</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在中国的许多经济领域，毫无节制的原始资本主义都大行其道。而中国的富裕及经济增长目前则主要依靠大量的中小型企业，尤其是服务行业的私营企业。中国要在今后几十年内完成向消费型社会的转型，这些私营企业正是关键所在。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%89%BF%E8%AE%A4%E4%B8%AD%E5%9B%BD%E5%AE%8C%E5%85%A8%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E%E5%9C%B0%E4%BD%8D%E4%B8%8D%E4%BC%9A%E9%80%A0%E6%88%90%E5%A4%A7%E9%87%8F%E5%A4%B1%E4%B8%9A/a-19013093" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">承认中国完全市场经济地位不会造成大量失业</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E4%B8%AD%E4%B8%96%E8%B4%B8%E4%BA%89%E7%AB%AF-%E4%B8%AD%E5%9B%BD%E9%A6%96%E6%88%98%E9%A6%96%E8%83%9C/a-18988809" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧中世贸争端 中国首战首胜</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧盟对中国产钢铁紧固件实施反倾销制裁的做法被世界贸易组织否定。这不仅可以让中国反守为攻，要求欧盟赔偿，而且还能加速世贸组织承认中国市场经济地位的进程。 (19.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E4%B8%8B%E5%8D%8A%E5%B9%B4%E5%86%B3%E5%AE%9A%E6%98%AF%E5%90%A6%E7%BB%99%E4%BA%88%E4%B8%AD%E5%9B%BD%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E%E5%9C%B0%E4%BD%8D/a-18976069" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟下半年决定是否给予中国市场经济地位</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧盟首次就是否给予中国市场经济地位举行磋商。不过，决定预计将在下半年作出。欧盟制造业要求维持现状。 (13.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BB%99%E4%BA%88%E4%B8%AD%E5%9B%BD%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E%E5%9C%B0%E4%BD%8D%E6%AC%A7%E7%9B%9F%E5%B1%95%E5%BC%80%E8%BE%A9%E8%AE%BA/a-18970885" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">给予中国市场经济地位？欧盟展开辩论</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧盟将就今年12月是否给予中国市场经济地位开启辩论。欧盟的难题是：一方面要防止中国采取贸易报复行动，另一方面还要保护重要工业不受倾销产品的损害。 (11.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%A1%91%E5%BE%B7%E6%96%BD%E8%80%90%E5%BE%B7%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%88%90%E7%BB%A9%E4%B8%8E%E9%97%AE%E9%A2%98%E5%90%8C%E6%A0%B7%E4%BB%A4%E4%BA%BA%E6%83%8A%E5%8F%B9/a-17726310" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0"> 桑德施耐德：“中国的成绩与问题同样令人惊叹”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周三，首届德中经济论坛在科隆工商会举行。知名中国问题专家、德国外交政策研究所所长桑德施耐德就中国政府改革政策的目标和风险发表演讲。本台记者在会议期间对他进行专访。 (21.06.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E5%9C%A8%E5%8D%8E%E4%BC%81%E4%B8%9A%E9%9D%A2%E4%B8%B4%E6%9C%BA%E4%BC%9A%E4%B8%8D%E5%B9%B3%E7%AD%89/a-17322936" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“欧洲在华企业面临机会不平等”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧洲企业进入中国已有十个年头，建立了巨大产能。这些企业对今年11月中共三中全会的改革主张非常关注。德国之声就改革主张和经济壁垒问题，采访了欧盟商会中国地区的副主席萨克（Stefan Sack）。 (24.12.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>而大型企业集团的情况则大不相同：比如重工业、银行业和基础设施行业中，重要企业都是国有企业，或者受到国家控制。</p>
-<p>
-<b>欧洲院外游说集团担心工作岗位流失</b></p>
-<p>
-欧盟内部重要的经济界游说团体警告称：如果欧盟正式认可中国的市场经济地位，中国企业-其中恰恰包括得到国家补助的国有企业-就可以更为容易地进入欧洲市场。游说者们担心，得到补贴的中国产廉价商品将打击欧洲本地产品，并导致工作岗位流失。</p>
-<p>
-北京政府并不同意这样的说法。中国经济部发言人沈丹阳今年1月20日在谈到相关问题时表示，中国政府已经注意到，近期一些欧盟行业组织宣称如果承认中国的市场经济地位，会给当地的就业和经济发展带来"所谓的巨大负面影响"。中方认为，"这些观点仅代表部分行业利益，欧方全面客观的政策决定不能以此为依据。"</p>
-<p>
-<b>补贴"重灾区"：钢铁、太阳能电池和服装</b></p>
-<p>
-钢铁、太阳能电池和服装：这三大行业一向在欧洲被视为中国通过国家补贴的方式进行不公平廉价竞争的样板。中国的铁路工业在欧洲市场上也日益咄咄逼人，而这正是目前受到中国政府补贴最高的行业。</p>
-<p>
-中国究竟是不是市场经济？对欧盟来说，这无疑是一个难题，其政治含义要远远超过经济内涵。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19049084/18894926" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18894926_404,00.jpg" alt="China Stahlwerk in Beijing" title="欧盟钢铁业认为，中国竞争者得到大量国家补助"></a>
-<p>欧盟钢铁业认为，中国竞争者得到大量国家补助</p>
-</div>
-<p>而工业界已经通过实际行动要求欧盟对这一问题作出否定的回答。周一（2月15日），欧洲钢铁业界代表在布鲁塞尔举行抗议活动。组织者表示，将有来自15个国家的约4500人参与示威，其中包括约1500名德国代表。他们指责中国厂商以低于生产成本的价格在欧洲市场倾销产品。欧盟委员会此前已经多次因"倾销"而对中国的钢铁产品征收惩罚性关税。最近一次是今年1月底，欧盟宣布向中国产高强度HFP钢筋产品征收9.2%至13%关税，为期半年。此外相关欧盟机构还在针对中国产品展开多项反倾销调查。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
