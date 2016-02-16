@@ -17,6 +17,90 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hvyk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">曼谷爆炸案两名被告出庭受审</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据美联社报道，去年曼谷四面佛爆炸案的两名主要嫌疑人周二在一家军事法庭出庭受审。这一案件备受关注，尤其是在开庭前一天，一名嫌疑人突然翻供，称自己是被刑讯逼供之后才认罪的。</p>
+<p>
+比拉尔·穆罕默德（Bilal Mohammad）和米尔艾力·玉苏甫（Mieraili Yusufu）面临十项指控，包括密谋策划炸弹袭击和故意杀人罪等。媒体记者被允许进入法庭旁听，但是不能携带手机和纸笔入内记录，官方也没有对外宣称庭审是否已经正式开始。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9B%9B%E9%9D%A2%E4%BD%9B%E7%88%86%E7%82%B8%E6%A1%88%E7%BB%B4%E5%90%BE%E5%B0%94%E6%97%8F%E5%AB%8C%E7%96%91%E4%BA%BA%E7%BF%BB%E4%BE%9B/a-19048924" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“四面佛”爆炸案：维吾尔族嫌疑人翻供</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>造成20人死亡的曼谷“四面佛”爆炸案发生7个月后，案情调查出现新的转折。一名涉嫌实施袭击的维吾尔人周一否认相关指控，并通过律师表示，此前认罪是警方逼供的结果。 (15.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9B%BC%E8%B0%B7%E7%88%86%E7%82%B8%E6%A1%88%E5%AB%8C%E7%8A%AF%E8%A2%AB%E8%B5%B7%E8%AF%89-%E7%BD%AA%E5%90%8D%E4%B8%8D%E5%90%AB%E6%81%90%E6%80%96%E4%B8%BB%E4%B9%89/a-18870379" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">曼谷爆炸案嫌犯被起诉 罪名不含恐怖主义</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>曼谷军事法庭周二对“四面佛堂”爆炸案的两名嫌犯进行起诉，十项罪名中包括谋杀，但并不包括从事恐怖主义活动。 (24.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%B0%E8%AD%A6%E6%96%B9%E7%A7%B0%E8%A2%AB%E6%8D%95%E8%80%85%E6%89%BF%E8%AE%A4%E6%98%AF%E7%88%86%E7%82%B8%E4%B8%BB%E7%8A%AF-%E5%BE%8B%E5%B8%88%E8%A1%A8%E7%A4%BA%E4%B8%8D%E7%9B%B8%E4%BF%A1/a-18743134" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泰警方称被捕者承认是爆炸主犯 律师表示不相信</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>一直否认抓到泰国爆炸案主犯的泰国警方周六忽然宣布，第一名被捕嫌疑人就是监控录像中被认为是主犯的黄衣男子，理由之一是嫌犯招供。这名嫌疑人的律师却不相信其客户已认罪。 (26.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%B0%E5%9B%BD%E8%AD%A6%E6%96%B9%E7%A7%B0%E7%88%86%E7%82%B8%E6%A1%88%E4%B8%8E%E9%81%A3%E8%BF%94%E7%BB%B4%E5%90%BE%E5%B0%94%E4%BA%BA%E6%9C%89%E5%85%B3/a-18715848" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泰国警方称爆炸案与遣返维吾尔人有关</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>泰国警方本周二（9月15日）表示，上月发生的曼谷爆炸案的主犯是一个从事偷渡维吾尔人的人贩子网络。 (15.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>据猜测，被告方应该是在周二陈述辩护词，接下来就是法庭讯问和最后的宣判。</p>
+<p>
+曼谷当局称这两名嫌疑人是来自中国新疆地区的维吾尔人，发生在去年8月17日的这起爆炸袭击是对泰国警方此前打击人口贩卖组织的报复行动。然而，一些分析人士怀疑，这也许是维吾尔分裂势力所为，因为他们对泰国7月份将100多名维吾尔人遣返回中国受审心怀愤懑。</p>
+<p>
+曼谷四面佛是颇受中国游客欢迎的一个景点，而在这次爆炸袭击中，大多数受害者都是中国公民。这起造成20人死亡120多人受伤的袭击，是曼谷数十年来伤亡最为惨重的事件之一。</p>
+<p>
+警方仍然在对案件的其他15名嫌疑人进行追捕，但目前尚未报告任何进展。</p>
+<p>
+据美联社报道，在媒体记者被带领进入周二的庭审现场之前，一名官员表示，法院将会尽可能安排翻译，其中一名将会把庭审过程从泰语翻译成英语，而另一名则负责将英语翻译成维吾尔语--这也是被告方提出的要求。在去年11月第一次出庭的时候，被告拒绝陈词，因为当时没有维吾尔语的翻译。</p>
+<p>
+周一，比拉尔的辩护律师楚查特·坎派（Schoochart Kanpai）告诉美联社，他的当事人是在安全人员刑讯逼供的情况下才被迫承认自己策划袭击的。他还表示，除了非法入境泰国之外，他的当事人会在庭前否认其它一切指控。</p>
+<p>
+"他受到了当局的虐待。他不知道那些人是士兵还是警察，因为他们没穿制服"，楚查特说，"为了不受到更多的酷刑，他只好认罪。但是那不是事实。"</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19050786/18711095" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18711095_404,00.jpg" alt="Thailand Bangkok Bombenanschlag Einkaufszentrum öffentliche Tatortbegehung" title="另一名嫌疑人玉苏甫"></a>
+<p>另一名嫌疑人玉苏甫</p>
+</div>
+<p>目前尚不清楚另一名嫌疑人玉苏甫将在出庭时作出怎样的表态，他是于去年9月1日在泰国柬埔寨边境被捕的。当时他持有中国护照，上面写的出生地为新疆。</p>
+<p>
+比拉尔此前被认定的身份是阿德姆·卡拉达格（Adem Karadag），这也是他当时持有的一本伪造土耳其护照上的姓名。他是在8月29日被捕。</p>
+<p>
+警方称，针对两名嫌疑人的指控有现场监控录像、目击证人、DNA对比结果和物证作为依据，还有他们的口供。警方相信，是玉苏甫引爆了炸弹。因为在一个身穿黄色T恤衫的男子将一个背包留在四面佛并离去之后几分钟，爆炸就发生了。警方怀疑比拉尔就是那名黄衫男子。</p>
+<p>
+自从泰国2014年4月发生军事政变之后，泰国军事法庭一直负责处理与国家安全相关的刑事案件审理。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HvkU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚医院、学校遭炸弹袭击 近50人丧生</a>
 </h2>
 <p>
@@ -1107,97 +1191,6 @@ rechts
 "当然，（北京的）主要目的还是在于谴责抗议者，并且在公众舆论战争中将其与民主运动联系起来"，这位退休政治学教授对法新社记者表示。郑宇硕预测，尽管北京方面已经对该事件进行了明确的表态，但香港政府仍将会对该事件进行所谓"中立的调查"。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HsoM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访："朝鲜的挑衅并非对准中国"</a>
-</h2>
-<p>
-<p>
-<b>德国之声：进入</b><b>2016</b><b>年后，朝鲜的军备活动异常频繁起来。先是自称成功爆破了"氢弹"，后来春节前夕又发射在外界被看作是试验远程导弹的卫星。这可解读成朝鲜的挑衅活动吗？如果是，针对谁？是否针对中国？</b></p>
-<p>
-巴尔巴赫：当然朝鲜的这些活动对国外都是挑衅行为。过去，挑衅事实上是朝鲜外交政策的一个组成部分。但在目前我们应当知道的是，朝鲜核计划以及导弹计划不仅具有外交上的意义，同时在内政上也意义重大，我甚至认为这里内政因素至少同外交因素同等重要。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E6%9C%9D%E9%B2%9C%E5%B0%86%E8%BF%9B%E8%A1%8C%E6%9B%B4%E5%A4%9A%E6%A0%B8%E8%AF%95%E9%AA%8C/a-19038362" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：“朝鲜将进行更多核试验”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>核试验、远程导弹试验、重启钚反应堆。朝鲜现在几乎每周都会上头版。维也纳大学东亚学教授、朝鲜专家Rüdiger Frank接受德国之声采访并对这一发展趋势作了评估。 (10.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E7%9A%84%E5%8F%8D%E5%88%B6%E8%A3%81%E6%89%8B%E8%85%95/a-19037497" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜的"反制裁手腕"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>一个监督对朝鲜制裁的专家小组推出报告指出，虽然历时10年、共有4个安理会制裁朝鲜的决议，但平壤仍能在很多情况下避开制裁，出口军事技术。而在周三，日本以及韩国分别宣布将加大对朝鲜的制裁力度。 (10.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E6%98%AF%E5%90%A6%E4%BC%9A%E5%BC%95%E5%8F%91%E4%B8%9C%E5%8C%97%E4%BA%9A%E5%86%9B%E5%A4%87%E7%AB%9E%E8%B5%9B/a-19037630" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜是否会引发东北亚军备竞赛？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>平壤试射远程火箭后，其邻国更加担忧朝鲜会进行新的核武器试验。东北亚地区是否会进入一场军备竞赛？ (10.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E8%A2%AB%E9%87%91%E6%AD%A3%E6%81%A9%E6%8C%9F%E6%8C%81%E7%9A%84%E4%B8%AD%E5%9B%BD/a-19036316" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：被金正恩挟持的中国</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>《南德意志报》指出，金正恩的所作所为都经过冷静计算，而担忧朝鲜政权垮台的中国在某种程度上可说是受到金正恩的挟持。另外，中国企业在西方大肆采购也是本期德语媒体关注的话题。 (09.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-金正恩希望同步发展经济和军事，在现实中这便意味着，透过军队放开资源，让这些资源汇入正常的经济渠道。不断地核试验也是为向其他国家出口武器进行的促销宣传。</p>
-<p>
-金正恩同金正日一样，将外来威胁看作是国家团结的前提，这样政府就成了人民的保护神。这一背景下，核计划耗资再多也是合理。外交上，先进的核威慑也会终究一日迫使美国坐到谈判桌前。</p>
-<p>
-<b>德国之声：</b><b>我们看到朝鲜本轮核试验、导弹试验后，各方的反应都很迅速。导弹试验的同一日，安理会为此召集紧急会议。韩国同美国这几天就将启动部署"萨特"导弹防御系统的谈判。显然，这些发展对中国不利。为什么中国未能阻止朝鲜的这类活动呢？</b></p>
-<p>
-巴尔巴赫：朝鲜的一系列活动对中国而言是一种挑战，但我认为，从朝鲜角度而言，并非对准中国。当然新形势使中国在地区扮演的角色有所减弱，对朝鲜挑衅行为的约束力在降低，与此同时，韩国同美国的安全合作重新加强。这同中国的地区战略利益形成对立。</p>
-<p>
-的确，这回国际社会反应迅速，但问题是，继续制裁朝鲜是否具有持续性、有效性。到目前为止没有任何一项制裁达到预期目标，即让朝鲜离开发展核武的轨道。其中的原因是，不是所有国家都长期性支持并执行对朝鲜的制裁。中国当然对朝鲜的行为非常恼怒，中国不想看到一个拥有核武器的朝鲜，但一个崩溃的朝鲜将是一场更为严峻的地缘战略噩梦。</p>
-<p>
-<b>德国之声：那么照理中国会竭尽全力阻止这一噩梦成真。不过，中国究竟对朝鲜还有多大影响力？</b></p>
-<p>
-巴尔巴赫：事实依旧是，中国是朝鲜最重要的贸易伙伴，尽管朝鲜正在尝试实现其外贸的多样性。朝鲜仍然在经济上完全依赖中国。但是直到目前，中国鉴于以上原因不愿意加足马力，最大限度地动用其经济影响力达到政治目的，而这一现象在朝鲜核试验之后也不会改变。</p>
-<p>
-中国发出"保持克制"的呼吁。即便中国必须执行某些制裁，北京也不会支持严重伤害朝鲜统治能力的制裁。而朝鲜对中国的窘境看得很清楚。这一背景下可以说，在平壤问题上，中国可以施加的政治影响是有限的，远低于经济影响。 </p>
-<p>
-<b>德国之声：</b><b>为什么一个崩溃的朝鲜对中国的威胁更大？会出现难民潮，大量难民将涌进中国？</b></p>
-<p>
-巴尔巴赫：同一个拥有核武器的朝鲜相比，一个崩溃的朝鲜以及由此产生的后果对中国而言更难以控制。前者还可以寄希望于国际社会的参与，比如通过国际原子能机构对朝鲜的核计划进行限制。但朝鲜崩溃后的时局后果对中国要严重得多。媒体上经常看到有关两大最主要后果的描述--"难民潮"或者韩国边界将一直延伸到中国边界。</p>
-<p>
-由此可见，中国希望得出的谈判结果一定是，允许朝鲜掌握有限的核武器，并将其置于国际机构的监督之下，同时给予朝鲜和平的保证。但问题是，国际社会在此必须承认，迄今的朝鲜战略失败了，并意识到，同朝鲜对话的基础全盘改变了。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19038610/16426726" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16426726_404,00.jpg" alt="Eric J. Ballbach Koreastudien Uni Berlin" title="巴尔巴赫( Eric J. Ballbach)"></a>
-<p>巴尔巴赫( Eric J. Ballbach)</p>
-</div> <p>
-<b>德国之声：在什么样的条件下朝鲜会崩溃？战争是崩溃的前提吗？那么战争的前提又是什么？</b></p>
-<p>
-巴尔巴赫：朝鲜国内的局势很难把握。又有一名军界将领被处决的消息告诉我们，金正恩巩固其政权的过程还未结束。不同的帮派受到不同利益的驱使，这在朝鲜也一样。朝鲜的政局并不像对外表现出的团结一致，发生骚乱的危险一直存在。避免政权四分五裂是金正恩面对的最大挑战，而在我看来，它要远高于外交挑战。</p>
-<p>
-去年在朝鲜会谈时，我们很快就发觉，朝鲜的政策高层清楚，一旦发生战争，便意味平壤政府的完结，因为朝鲜在军事上完全不是韩国和美国的对手。虽然朝鲜在外交上十分嚣张，但却在尽全力避免战争。只有在朝鲜感到走投无路的情况下，战争才会是可能的选项。国际社会应尽量避免将朝鲜推入这一境况。</p>
-<p>
-<i>采访专家：柏林自由大学韩朝问题研究所</i><i>Dr. Eric J. Ballbach</i><i>博士，目前正在首尔做调研。</i></p>
-<p>
-<i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
