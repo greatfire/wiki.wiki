@@ -69,7 +69,7 @@
 </h2>
 <p>美国第七舰队司令奥肯在新加坡向记者们表示，美国会继续在南海海域的行动，其中包括在水域上空飞航。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160215_vid_laser_beam" target="bbc-mirror">视频：英客机遭激光照射机师受伤急返航</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>来自欧洲钢铁行业数以千计的工人在布鲁塞尔举行集会游行，抗议中国的低价钢铁产品倾销到欧洲市场。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160215_taiwan_earthquake" target="bbc-mirror">台湾政府机关降半旗哀悼地震罹难者</a>
 </h2>
