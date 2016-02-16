@@ -17,6 +17,62 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HwIH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国去年购买全球一半的奢侈品</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国的经济增长在放缓。本周一（2月15日）中国刚刚公布了糟糕的外贸数据。不过与此同时，中国消费者购买豪华商品的热情却从未像现在这样高昂。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B4%A8%E9%87%8F%E5%A5%BD%E4%BB%B7%E4%B8%8D%E8%B4%B5-%E5%BE%B7%E5%9B%BD%E6%9C%8D%E9%A5%B0%E6%88%90%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%96%B0%E5%AE%A0/a-19004590" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">质量好、价不贵 德国服饰成中国人新宠</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>不仅德国的奶粉、刀具、汽车受到中国消费者的青睐，德国服饰在中国也越来越受欢迎。德国联邦外贸与投资署指出，尤其是注重质量上乘的中产阶级愿意购买中档价位的德国服装。 (26.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%B6%88%E8%B4%B9%E8%80%85%E7%A7%BB%E6%83%85%E5%9B%BD%E8%B4%A7/a-18951670" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国消费者移情国货 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国消费者正在发现国产货的好处，无论是服装、汽车还是电脑，中国制造的商品在赢得越来越多中国人的青睐。西方厂商如何才能应对这一情况？ (03.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%BB%A3%E8%B4%AD%E5%9C%A8%E7%81%B0%E8%89%B2%E5%9C%B0%E5%B8%A6%E7%9A%84%E6%81%90%E6%83%A7/a-18813611" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国代购：在“灰色地带”的恐惧</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国驻德国大使史明德有关“一些在德留学生不好好学习，天天买奶粉做代购。”的表态引起了公众的广泛注意。“留学生代购”，这个一直处于“灰色地带”的群体，成为了关注的焦点。 (28.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+位于上海的市场研究公司"财富品质"对此的调研统计显示，去年中国人为购买奢侈品花费资金约合1000亿欧元，购买的商品包括名贵汽车、手表、手袋、厨具以及音响设备。</p>
+<p>
+中国消费者已经离开只看名牌、疯狂购物的时代。财富品质发布的统计报告认为，今天的消费者有着与过去不同的消费观念。该报告的作者之一周婷女士说，"中国的消费者不再只关注名牌商标，对他们更重要的是商标所代表的品质以及它们的个性，即通过产品表现出自己的与众不同。"</p>
+<p>
+有钱就爱显摆，爱谈钱，这在中国依然如此，再平常不过。但如今中国的有钱人不愿只被看作富贵，他们也想表现出自己的格调。</p>
+<p>
+这一变化对名牌商品是个坏消息，但对一些产量较小的品牌却是好消息，后者也是德国的强项。周婷说，"我们清楚地看到，德国产的豪华手表和首饰十分抢手。它们的销售量都很小，所谓的小众产品，但却是尖端产品。"</p>
+<p>
+根据市场分析家的报道，全球奢侈品销售量的46%源于中国，需求不曾间断。周婷表示，虽然中国的经济形势并不乐观，但消费情绪却没有滑坡。"如果不是这样，就不会出现购买全球46%的豪华商品的现象。"她补充说，其中五分之四的豪华商品是在国外购买。</p>
+<p>
+中国游客在德国大量购买珠宝、厨具以及服装的趋势，今后只会有增无减，因为另一份调查结果显示，虽然中国的网店也已越来越多地销售进口产品，但问题是，中国消费者对他们仍然不够信任。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HwFn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴伐利亚火车相撞事故属“人为失误”</a>
 </h2>
 <p>
@@ -218,7 +274,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hw59?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">放弃善意 朴槿惠呼吁对朝强硬</a>
 </h2>
@@ -1076,42 +1132,6 @@ Schöneberger）一样在舞台小品节目中以此揶揄搞笑。她的老公�
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HvX9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国“僵尸企业”之死</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国的炼钢厂里热火朝天。这些工厂继续生产，好像什么事情都没发生，好像它们还不知道中国经济增长开始放缓。虽然市场对钢材的需求下降，可工厂仍然大量生产。中国能源网的钢铁问题专家韩晓平分析称："中国钢铁需求量的下降和中国经济转型有关系。因为现在中国越来越转向服务业，更加关注消费。以前我们的重点主要都是建设房子，而今天我们的房子盖得已经太多了。同时我们还要修很多路，但今天实际上该修的路，很多都已经修了。"</p>
-<p>
-于是，中国的钢铁集团企业在过去的几年中积累了巨大的过剩产能。生产的钢材以极低的价格进入国际市场。这让日本、韩国以及由其是欧洲企业都无法招架。韩晓平解释说："企业的背后是地方政府。地方政府为什么会支持企业夸张产能呢？主要的原因是税收。就是说你（企业）如果在我这里能够生存下去，那你就能保障我的就业，能够增加我的税收。"</p>
-<p>
-<b>北京要降低产能</b></p>
-
-<p>
-但是，北京的中央政府现在也意识到，必须减少这些过剩产能。计划是，在接下来3至5年的时间里减少1亿至1亿5千万吨产量。也就是说：许多无法盈利的钢厂将被关闭。中国早就知道必须走这一步。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19049075/17036482" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17036482_401,00.jpg" alt="Stahl in China - Rohre Stahlröhre" title="中国钢铁产业内存在大量过剩产能"></a>
-<p>中国钢铁产业内存在大量过剩产能</p>
-</div> 
-<p>
-中国经济类媒体也总是提出所谓的"僵尸企业"这个概念，也就是那些其实已经死亡，但又被人为支撑着的重工业企业。瑞士银行首席经济学家王涛指出："如果能够让僵尸企业破产。有一些过剩产能离开、关掉、出局、出清的话。剩下来这些企业的生存状况就会好转，那么它也更会愿意去投资。"</p>
-<p>
-<b>数亿中国人将从中受益</b></p>
-
-<p>
-向现代化设备加大投资力度：这也能够提高中国产钢材的质量。到目前为止，中国钢材的质量远不及日本或欧洲。当许多钢厂面临关门时，也就意味着有数十万名工人在接下来的几年内会失业。能源分析人士韩晓平表示，这可能会导致民众的反对，但是："我们现在总体的市场，不是说劳动力过剩，而是缺乏劳动力。而且几乎是在各行各业都存在类似的问题。即便是在钢铁和煤炭这样一个下岗的情况下，实际上他们在找工人的时候也会出现一些难题。所以我们要更多的去解决好这些人的再就业问题。"</p>
-<p>
-同时，数亿不在钢铁行业工作的中国人也能从关闭低效钢厂中获益：因为空气会变得更干净。到目前为止，重工业是中国大面积高度雾霾的罪魁祸首。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
