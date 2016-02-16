@@ -21,7 +21,7 @@
 </h2>
 <p>法国和土耳其表示，叙利亚西北部一所医院在空袭中被炸毁构成了战争罪行。联合国表示，叙利亚西北部的学校和医院遭导弹空袭后已造成近50人死亡。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_eu_uk" target="bbc-mirror">欧洲理事会主席：峰会前的谈判到了关键时刻</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>抑郁症影响着全世界约3.5亿人。青少年抑郁症患者增长最快，这给他们、家长和社会提出挑战。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_us_aucoin_southsea" target="bbc-mirror">美舰队司令：军舰和飞机继续在南海巡航</a>
 </h2>
