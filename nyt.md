@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160216/c16syria/" target="nyt-mirror">叙利亚战局恶化，连累医院学校遭受空袭</a>
+</h2>
+<p>俄罗斯和土耳其在叙利亚战场上的冲突持续升级。库尔德人和阿拉伯叙利亚叛军的关系空前紧张。周一，空袭导致四所平民医院被毁，50人丧命，其中包括一些儿童。                Mujahed Abul Joud/Agence France-Presse — Getty Images                周一，叙利亚土耳其边境附近的阿扎兹市遭到空袭后，临时医院外的尸体。                黎巴嫩贝鲁特——周一，在叙利亚北部一片日趋混乱的战场上，战火眼看就要蔓延开来，瞬息万变的冲突局势令美国的盟友们彼此对抗，俄罗斯和土耳其这两个大国之间的对峙气氛也持续加剧。库尔德人领导的...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160216/c16pigeon/" target="nyt-mirror">酷爱鸽子的中国维吾尔族人</a>
 </h2>
 <p>在喀什，养鸽对维吾尔男性而言，是投资，也是一种极度的爱好。政治压力与安全形势都无法动摇这种爱好。对他们来说，“一只鸽子抵得上10个女人的爱”。                Adam Dean for The New York Times                中国喀什的鸽子市场，摄于去年12月。鸽迷声称维吾尔人有一千多年的养鸽历史。                中国喀什——在世界上很多地方，鸽子都是城市一害，最好的情况下也不过是美味食材。但在中国与吉尔吉斯斯坦接壤的这个古老边城，鸽子的地位要高很多，它是一种爱好、一种投资，有些人甚至爱之成癖。周日，市中心的一个露天市场里挤满了维吾尔...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160215/cc15modern/" target="nyt-mirror">被海关盘查之后，我向她求婚了（英文）</a>
 </h2>
 <p>我和女友在机场被海关搜查。她担心私藏的香烟，我却担心那没有钻石的戒指。我曾准备用钻戒求婚，可当时候到了，爱情会告诉你该怎么做。（中文网欢迎读者试译本文。）                Brian Rea                                摘要：我和女友在机场被海关搜查。她担心私藏的香烟，我却担心那没有钻石的戒指。我曾准备镶上钻石，浪漫地向她求婚，可当时候到了，爱情会告诉你该怎么做。The customs officer at Changi Airport in Singapore gestured at my girlfriend’s suitcase as it...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160214/cc14foreign/" target="nyt-mirror">2016年投资哪里更安全？（英文）</a>
-</h2>
-<p>一些金融专家预言，美国的投资环境将退化，更多机会将在海外出现。有人建议关注欧洲和日本，避开依赖资源产出的经济体。（中文网欢迎读者试译本文。）                DeAgostini/Getty Images                位于巴西的一座铁矿。一些人认为应避免在巴西的投资，另一些人则认为巴西尚有机会。                摘要：一些金融专家预言，美国的投资环境将退化，更多机会将在海外出现。有人建议关注欧洲和日本，避开依赖资源产出的经济体。但不同观点认为，在全球金融的不确定性中，美国股市仍然是个安全的地方。Your portfolio of American ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
