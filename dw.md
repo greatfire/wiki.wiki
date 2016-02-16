@@ -625,7 +625,7 @@ Schöneberger）一样在舞台小品节目中以此揶揄搞笑。她的老公�
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HvX9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国“僵尸企业”之死</a>
 </h2>
