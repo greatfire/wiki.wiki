@@ -134,7 +134,7 @@
 尽管存在户口的限制，还是有数以百万计的儿童跟随父母进城务工，但是陈岚强调，这些孩子在城市里面临着巨大的劣势：“他们生活在城市的边缘地带，没有接受教育的机会，也没有医疗保障。”<br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HwDE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国2016年将迎接50万难民？</a>
 </h2>
