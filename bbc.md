@@ -63,7 +63,7 @@
 </h2>
 <p>《每日电讯报》发表署名文章认为，汇丰这一决定可能会使各方都不高兴，其中包括中国政府，因此会削弱汇丰的政治资本。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160216_fooc_belarus_capital_minsk" target="bbc-mirror">记者来鸿：欧洲最后那个独裁国家</a>
 </h2>

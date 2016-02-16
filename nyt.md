@@ -116,7 +116,7 @@
 </h2>
 <p>纪录片《制造谋杀犯》的主人公艾佛里曾因为性侵蹲了18年监狱，但新的DNA证据表明作案者另有其人；无罪释放之后，他又因涉嫌谋杀被捕。观众相信，他再次遭受了不公。                Lauren Justice for The New York Times                Netflix的系列纪录片《制造谋杀犯》说的是威斯康星州马尼托瓦克县的艾佛里家的事。                                    Netflix                    《制造谋杀犯》导演莫伊拉·德莫和劳拉·里恰尔迪在拍片时与史蒂芬·艾佛里的母亲多洛雷斯·艾佛里交...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160215/t15well-exercise/" target="nyt-mirror">运动过度真的会损害心脏健康？</a>
 </h2>
