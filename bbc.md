@@ -45,7 +45,7 @@
 </h2>
 <p>中国外交部警告说，如果美国将中国驻华盛顿大使馆前的广场改名为“刘晓波广场”，将造成“严重后果”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160216_video_eu_structure" target="bbc-mirror">视频：你知道欧盟是如何运作的吗？</a>
 </h2>
