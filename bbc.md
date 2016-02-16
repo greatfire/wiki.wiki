@@ -99,7 +99,7 @@
 </h2>
 <p>去年泰国首都曼谷爆炸案两名嫌疑人在法庭声称无辜。其中一名的辩护律师说，他的当事人遭受酷刑折磨屈打成招。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/02/160216_hkreview_new-year_hk-riot" target="bbc-mirror">香港观察：法治不彰  暴乱不止</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>在朝鲜试射飞弹后，韩国政府宣布关闭开城工业区以作为报复，韩朝对峙持续升温。朴槿惠总统16日发表施政演说，以激烈措辞批判朝鲜，并强调若未能有效促使朝鲜发生变化，情势将更为险峻。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_australia_japan_submarine_defence" target="bbc-mirror">澳大利亚外长访日两国潜艇交易受瞩</a>
 </h2>
