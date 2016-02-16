@@ -50,7 +50,7 @@
 </h2>
 <p>一位中国法官悼念斯卡利亚的万字长文在微信热传，法律界人士和普通民众对这位美国法官的评价反映了中国的现实：法官渴望更高的职业和社会地位，民众盼望司法公正。                Charles Rex Arbogast/Associated Press                                                    Didi Kirsten Tatlow                    位于北京的美国驻华大使馆降半旗，悼念周末去世的联邦最高法院大法官安东宁·斯卡利亚。                                       ...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160216/c16syria/" target="nyt-mirror">叙利亚战局恶化，连累医院学校遭受空袭</a>
 </h2>
