@@ -128,7 +128,7 @@
 </h2>
 <p>我和女友在机场被海关搜查。她担心私藏的香烟，我却担心那没有钻石的戒指。我曾准备用钻戒求婚，可当时候到了，爱情会告诉你该怎么做。（中文网欢迎读者试译本文。）                Brian Rea                                摘要：我和女友在机场被海关搜查。她担心私藏的香烟，我却担心那没有钻石的戒指。我曾准备镶上钻石，浪漫地向她求婚，可当时候到了，爱情会告诉你该怎么做。The customs officer at Changi Airport in Singapore gestured at my girlfriend’s suitcase as it...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160214/cc14foreign/" target="nyt-mirror">2016年投资哪里更安全？（英文）</a>
 </h2>
