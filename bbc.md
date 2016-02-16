@@ -87,7 +87,7 @@
 </h2>
 <p>去年泰国首都曼谷爆炸案两名嫌疑人在法庭声称无辜。其中一名的辩护律师说，他的当事人遭受酷刑折磨屈打成招。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/02/160216_hkreview_new-year_hk-riot" target="bbc-mirror">香港观察：法治不彰  暴乱不止</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>香港行政长官梁振英周二上午回应有媒体报道李波可能涉及刑事“敲诈”一事，表示他没有这方面的资料，他也是看了报道才知道李波可能涉及刑事案件。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_us_asean_summit_china" target="bbc-mirror">美国东盟峰会：奥巴马促制定地区秩序共享愿景</a>
 </h2>
