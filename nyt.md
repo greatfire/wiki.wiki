@@ -32,7 +32,7 @@
 </h2>
 <p>第58届格莱美音乐奖颁奖仪式今日在美国洛杉矶举行。Lady Gaga、泰勒·斯威夫特、阿黛尔、贾斯汀·比伯等歌坛明星均盛装出席。2016年的第58届格莱美颁奖礼上那些令人印象深刻的华衣美服，或许又将成为下一个时尚风向标。相关文章:格莱美既歌颂巨星，也赞美新贵2016年金球奖红毯秀：星光闪耀前红毯时代的名媛们是怎么穿衣的越穿越少的红毯明星纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160216/c16nkorea/" target="nyt-mirror">联合国调查员建议起诉金正恩反人类罪</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>一位中国法官悼念斯卡利亚的万字长文在微信热传，法律界人士和普通民众对这位美国法官的评价反映了中国的现实：法官渴望更高的职业和社会地位，民众盼望司法公正。                Charles Rex Arbogast/Associated Press                                                    Didi Kirsten Tatlow                    位于北京的美国驻华大使馆降半旗，悼念周末去世的联邦最高法院大法官安东宁·斯卡利亚。                                       ...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160215/t15wisconsin/" target="nyt-mirror">电影人视角下的一起美国冤案</a>
 </h2>
