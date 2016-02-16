@@ -17,6 +17,66 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HwSw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“这是最好的年代，要做最强的事”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）时隔4年再见到范俭，他脸上已经少了4年前的迟疑与谨慎，现在更多展现在他脸上的是自信与自豪。他指导拍摄的纪录片《吾土》闯入了本届柏林电影节全景单元。这部电影讲述的故事是老陈（陈军）一家15年前从河北农村老家来到北京，通过承包一片菜地，卖菜谋生。但是，2010 年，随着北京的城市扩张，老陈承包的菜地被村委会卖掉，一家人苦心经营的家园也要面临限期拆除。老陈认为补偿条件太低，再加上家乡的土地已被卖掉，因此他拒绝在拆迁协议上签字。此后，老陈和妻子李小凤开始用拍摄DV、发微博等各种方式开始同村委会进行艰苦的抗争……</p>
+<p>
+<b>德国之声：</b><b>4</b><b>年前你参加"新生代青年训练营"（</b><b>Berlinale Talent Campus</b><b>）的时候曾表示过，希望在参加训练营培训期间找到合适的制片人。当时还将制片人与导演之间的关系比喻成"夫妻"。当时你找到合适的制片人了吗？</b></p>
+<p>
+范俭：其实导演和制片人就是搭档，和夫妻差不多一样的感觉。（笑）后来我太太做了我的制片人。4年前她也来了，当时她还只是我的女朋友。后来她专门做了纪录片《吾土》的制片人。她为这部片子申请到不少基金的支持，例如圣丹斯电影节和釜山电影节的基金扶持。所以说，4年前不但成功地找到了制片人，还找到了真爱。（笑）。</p>
+<p>
+<b>德国之声：</b><b>4</b><b>年前你给这部片子取的名字是《在城市里奔跑》，为什么这部片子最终改名为《吾土》呢？</b></p>
+<p>
+范俭：我还是想让标题更直接和简洁一些。我最近的几个片子片名都很短，从《活着》到《吾土》，再到《寻爱》。我觉得电影就是应该用最简洁的语言表达最丰富的内容。而且我不喜欢电影里有大量文字性的内容，越简化越好。让影像更多一些。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19052658/19052640" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19052640_401,00.jpg" alt="Berlinale 2016 Filmszene - Wu Tu - My Land" title="电影《吾土》中的画面"></a>
+<p>电影《吾土》中的画面</p>
+</div> <p>
+<b>德国之声：《吾土》这部片子完成之后，你给老陈一家看过吗？</b></p>
+<p>
+范俭：有。这个片子剪完之后第一个观众是我太太，然后就是老陈一家。</p>
+<p>
+<b>德国之声：老陈一家看后有什么样的反应和反馈吗？</b></p>
+<p>
+范俭：可能是因为他们看的时候我不在现场。他们看了这部片子几天后我去拜访他们一家人，他们没有表现出特别强烈的情感反应。他们特别惊讶的地方是，为什么我在片子里用了那么多他们自己拍的素材。他们觉得自己拍的就是一些家庭录像，也没想到怎么家庭录像成为一部电影里的重要组成部分。另外他们看到自己两年前、三年前的样子就惊讶地说："唉，那时候我是那样的。"总而言之，我觉得他们是喜欢我这部片子的。</p>
+<p>
+<b>德国之声：老陈知道这部片子在柏林电影节上展映吗？</b></p>
+<p>
+范俭：知道，我带着这部片子去海外参加电影节之前都会告诉他们一家。我觉得，老陈一家对于这部片子能在海外电影节放映这件事，内心中有一种骄傲。但是他们也会有一些担心。在中国有时候你必须非常小心，不管是他们（老陈一家），还是我们拍片的人。因为他们毕竟（因为拆迁的问题）遇到过很多冲突，而且为了孩子他们不希望跟政府之间存在直接的矛盾。所以他们既希望自己的故事被很多人看到，但同时又担心被政府知道，实际上是两种混杂在一起的心情。</p>
+<p>
+<b>德国之声：如果你自己给《吾土》这部片子打分，从</b><b>1</b><b>到</b><b>10</b><b>，你会打几分？</b></p>
+<p>
+范俭：我会打在6到7之间吧。我觉得这部片子在讲故事的方式还不够好，另外电影的手段还没有很高。很多时候靠对白，我希望未来我的电影更多地能依靠影像本身让观众能有所感受，而不是依靠大量的对白来推动。我觉得这是电影该做的事。再者在制作层面，例如声音的质量等等都还有改进的空间。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19052658/19052636" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19052636_401,00.jpg" alt="Berlinale 2016 - Fan Jian " title="参加2016年柏林电影节的范俭（右二）"></a>
+<p>参加2016年柏林电影节的范俭（右二）</p>
+</div> <p>
+<b>德国之声：你拍摄的不少纪录片选择的题材内容都和民工、农民等社会群体有关。这其中有什么原因吗？</b></p>
+<p>
+范俭：我的父母曾经也是农民，也做过农活，这可能是一种关系，（让我更加关注农民群体的生活）。另外一个原因我觉得是内心的层面。我也是一种类型的移民。我父亲是重庆人，参军之后到了宁夏留在那里，所以我的家庭是个移民家庭。我在宁夏长大，后来去武汉上学，在山东找到第一份工作，之后又去了北京，一直都是移民的状态。如何找到自己的根，也是我的一个困扰。北京这样一个城市，对于我来说也没有归属感。即便我现在有北京户口，在北京生活得也不错，但是我觉得自己对这个城市没有归属感。所以可能正是这种归属感的缺失，正是建立我和他们（被拍摄者）之间一个关系的桥梁。再有一个原因可能和我以前曾经从事新闻记者工作有关。作为记者对于社会话题会有一种职业上的热情。</p>
+<p>
+<b>德国之声：你对未来</b><b>5</b><b>年有什么计划和打算吗？</b></p>
+<p>
+范俭：未来5年我想我还是会专注于纪录片的拍摄与制作。而且要出一到两部更高水准的作品，争取达到至少在中国是一流的水平，如果还有可能，争取能做出世界级一流的纪录片电影作品。这是一个挑战，但我觉得值得一做。因为这是最好的年代，要做最强的事情。或者说是，属于我们70后电影人的时代到来了。如今登上柏林电影节的不再是张艺谋，甚至不再是贾樟柯，而是杨超（电影长江图的导演）或者我这样的70后。我觉得属于我们的时代其实已经来临了。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br></p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HwSA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯与沙特欲控制原油产量</a>
 </h2>
 <p>
@@ -123,7 +183,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HwFn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴伐利亚火车相撞事故属“人为失误”</a>
 </h2>
@@ -991,86 +1051,6 @@ rechts
 <p>
 俄罗斯谴责土耳其对叙利亚政府军以及库尔德人的袭击是"挑衅"行为。俄罗斯外交部称，"莫斯科对土耳其政府的侵略行径表达深切的忧虑"，安卡拉在叙利亚奉行了一条"挑衅"路线，对中东和世界的和平与安全构成威胁。</p>
 
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HvkU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚医院被炸 近50人丧生　</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周一叙利亚西北部伊德利卜省（Idlib）一座受到"医生无疆界"组织援助的医院被空袭炸毁。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A5%A5%E5%B7%B4%E9%A9%AC%E6%99%AE%E4%BA%AC%E9%80%9A%E7%94%B5%E8%AF%9D-%E8%AE%A8%E8%AE%BA%E5%8F%99%E5%88%A9%E4%BA%9A%E5%81%9C%E7%81%AB/a-19048290" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥巴马普京通电话 讨论叙利亚停火</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据克里姆林宫公布的消息，俄美两国总统就叙利亚问题通了电话，并就两国国防部加强联系合作达成了共识。 (14.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%99%E5%88%A9%E4%BA%9A%E5%81%9C%E7%81%AB%E5%8F%8D%E5%AF%B9%E6%B4%BE%E6%BB%A1%E8%85%B9%E7%8B%90%E7%96%91/a-19045937" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙利亚停火？反对派满腹狐疑</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国与俄罗斯就叙利亚一周内促成停火达成共识后，叙利亚反对派对此表示了怀疑的态度。与此同时，阿萨德则对媒体强调，他决心要收复整个叙利亚。 (12.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%99%E5%88%A9%E4%BA%9A%E9%98%BF%E5%8B%92%E9%A2%87%E6%88%98%E4%BA%8B%E5%B7%B2%E8%87%B4%E6%95%B0%E7%99%BE%E4%BA%BA%E4%B8%A7%E7%94%9F/a-19038396" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙利亚阿勒颇战事已致数百人丧生</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据人权组织称，叙利亚政府军在阿勒颇省发动的攻势已造成500多人死亡。与此同时，土耳其称在土叙边境拦截了一伙越境者，并在他们行李中发现爆炸物和自杀攻击腰带。 (10.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-该组织称，袭击中至少有7人死亡。而叙利亚人权观察站则报道，至少9人被炸死。后者认为，轰炸由俄罗斯空军的战斗机执行。死者人数还会增加，因为至少还有8人还被埋在废墟之下。该医院共有54名医生及护理人员，30个床位。"医生无疆界"组织法国籍主席特尔让（ Mego Terzian）说，"俄罗斯空军或者叙利亚军队应为这场轰炸负责"。但俄罗斯方面还未对此事表态。</p>
-<p>
-医生无疆界叙利亚分部主任雷鲍登格（Massimiliano Rebaudengo）谴责空袭是"有的放矢的对医疗机构的袭击"。他对法新社表示，这座医院被炸后，当地大约4万人将陷入缺医少药的境地。该组织在叙利亚总共为150座医院提供支持，自今年年初来，已有5座因空袭被毁。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19049902/19049287" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19049287_404,00.png" alt="Karte Syrien Maarat al-Numan Deutsch"></a>
-
-</div> <p>
-据救护人员以及当地民众提供的消息，周一北部城市阿萨斯（Asas）遭到多枚火箭弹袭击，17名平民死亡，另有一座儿童医院也被击中。土耳其政府圈传出消息称，轰炸是俄军所为。</p>
-<p>
-一名当地居民说，阿萨斯南部一个难民营也被炮火击中。</p>
-<p>
-阿萨斯市位于被叙利亚反叛组织控制的一条狭长通道，连接阿勒颇同土耳其边境地区，"基地"在叙利亚的分支"人民阵线"（Nusra-Front）也属于这一通道的控制方。该通道在北部毗邻库尔德人地区。</p>
-<p>
-<b>土耳其威胁库尔德民兵</b></p>
-<p>
-土耳其已向正在叙利亚北部继续挺进的库尔德民兵发出警告，该国总理达武特奥卢（Ahmet Davutoglu）称安卡拉不会允许阿萨斯市落入库尔德人之手。他说，假如库尔德武装继续攻克阿萨斯市的话，将会受到"最严厉的回应"；如果库尔德武装不撤出该地，土耳其将把叙利亚军用机场美纳格（Menagh）夷为平地。在刚刚过去的周末，土耳其军队用炮火攻击了库尔德人在叙利亚的阵地。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19049902/19049283" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19049283_404,00.jpg" alt="Syrien Luftangriff auf MSF Krankenhaus in der Provinz Idlib"></a>
-
-</div> <p>
-即便如此，据叙利亚人权观察站的消息，库尔德人仍在向激战中的阿勒颇继续挺进。在该市附近的泰勒里法特（Tall Rifaat）地区，库尔德人同受到土耳其空中支持的伊斯兰极端分子仍在交火。周日，至少有26名伊斯兰极端分子被打死。Tall Rifaat是伊斯兰极端分子在阿勒颇附近占领的3个要塞之一，2011年从叙利亚政府军手中夺下。</p>
-<p>
-人权观察站还报道，土耳其战斗机继续在泰勒里法特以西地区轰炸一条街道，旨在阻止库尔德人武装的前进。此外，还有350名伊斯兰极端武装分子越过土叙边界支援叙利亚一侧的伊斯兰兄弟。</p>
-<p>
-俄罗斯谴责土耳其对叙利亚政府军以及库尔德人的袭击是"挑衅"行为。俄罗斯外交部称，"莫斯科对土耳其政府的侵略行径表达深切的忧虑"，安卡拉在叙利亚奉行了一条"挑衅"路线，对中东和世界的和平与安全构成威胁。</p>
 <p>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
