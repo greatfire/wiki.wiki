@@ -27,7 +27,7 @@
 </h2>
 <p>正在日本访问的澳大利亚外长毕晓普周二（2月16日）下午和傍晚分别与日本首相安倍晋三、防卫大臣中谷元会谈的日程，令日本内外关注澳大利亚是否与日本合作开发潜水艇的焦点显得更为瞩目。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_hongkong_bookstore_criminal_charge" target="bbc-mirror">梁振英称不了解李波案是否涉及刑事“敲诈”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>节目重温：环宇风情（粤语）</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_us_asean_summit" target="bbc-mirror">美国东盟峰会加州开幕 中国为关键议题</a>
 </h2>
