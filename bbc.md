@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_china_australia_south_sea" target="bbc-mirror">澳外长访华前双方已开始就南海争端争吵</a>
+</h2>
+<p>中国外交部发言人洪磊在澳大利亚外交部长毕晓普抵达中国访问前夕发表谈话，批评了澳大利亚支持菲律宾把南海争端提交国际仲裁的立场。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_syria_russian_rejection" target="bbc-mirror">俄国断然否认轰炸医院“战争犯罪”指称</a>
+</h2>
+<p>俄国断然否认有关俄军轰炸医院“战争犯罪”指称，坚持要求“拿出证据”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_taiwan_lee_teng-hui_book" target="bbc-mirror">李登辉钓鱼台言论被批“丧权辱国”</a>
 </h2>
 <p>台湾前总统李登辉在最新出版的新书中重申，“钓鱼台列屿不归属台湾，这是毋庸置疑的事实。”</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>中国外交部警告说，如果美国将中国驻华盛顿大使馆前的广场改名为“刘晓波广场”，将造成“严重后果”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160216_video_eu_structure" target="bbc-mirror">视频：你知道欧盟是如何运作的吗？</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_us_asean_summit_china" target="bbc-mirror">美国东盟峰会：奥巴马促制定地区秩序共享愿景</a>
 </h2>
 <p>美国总统奥巴马星期一（2月15日）在加州与东盟国家领导人举行峰会。奥巴马称美国与东盟将“推进地区秩序的共享愿景”，并敦促“所有国家应遵循同样的规则”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_us_asean_summit_china" target="bbc-mirror">美国东盟峰会：奥巴马促推进地区秩序共享愿景</a>
-</h2>
-<p>美国总统奥巴马星期一（2月15日）在加州与东盟国家领导人举行峰会。奥巴马称美国与东盟将“推进地区秩序的共享愿景”，并敦促“所有国家应遵循同样的规则”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_gal_light_rose_garden" target="bbc-mirror">图辑：韩国LED灯玫瑰花海世界巡回首站点亮香港海滨</a>
-</h2>
-<p>在韩国造成话题的灯光装置艺术Light Rose Garden世界巡回首站来到香港，2万5千朵LED灯组成玫瑰花海，从西洋情人节起在中环海滨展出。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
