@@ -17,6 +17,59 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hw63?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国国防预算增长估计仍将达两位数</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）路透社报道称，中国可能在三月人大会议上宣布再次大幅增加军费。中共一方面希望以此安抚军中对
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E7%9A%84%E5%86%9B%E6%94%B9%E6%88%98%E7%95%A5%E6%84%8F%E5%9C%A8%E4%BD%95%E4%B8%BA/a-18880613">改革狂澜</a>的不满，另一方面也是出于对南中国海和台湾问题的担心。</p>
+<p>
+去年，中国的军费开支增加10.1%，超过6.9%的GDP增幅。今年的军费增幅估计也将为两位数。</p>
+<p>
+一位与中国军队高官有间接接触的人士向路透社透露，军队圈里曾讨论今年军费开支增加30%的问题，但实际增长应该不会有这么大的幅度。</p>
+<p>
+这位不愿透露姓名的消息人士说，"党必须表明裁军并不意味着忽视军队或者让军队靠边站。"</p>
+<p>
+<strong>安抚军方</strong></p>
+<p>
+在东中国海和南中国海主权纷争中，党和国家主席习近平对外态度咄咄逼人，引起地区紧张。对内，习近平正在试图推进军队现代化、裁军30万人，并且改革仍带有冷战时期色彩的指挥结构。</p>
+<p>
+但是，改革也招致一些官兵的反对，他们担心自己会丢掉工作岗位。</p>
+<p>
+该消息人士称，军中的不满和担心很严重，习近平不得不进行安抚。</p>
+<p>
+在被问及中国今年国防预算如何增长的问题时，中国国防部拒绝置评。</p>
+<p>
+《解放军报》上月的一篇评论透露，一些士兵对改革前景感到迷茫，对改革的益处感到不确定。该报本月的另一篇评论呼吁官兵不要太多考虑自己能否保住工作，而是要多考虑对党的忠诚。</p>
+<p>
+一位驻北京的西方高级外交官说："这30万人以后干嘛呢？没有消息。难道国营企业会雇他们吗？"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19051239/18953155" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18953155_404,00.jpg" alt="China Flughafen auf Yongshu Jiao Insel der umstrittennen Spratly-Insel Gruppe" title="中国在南沙群岛人工岛永暑礁上修建了机场"></a>
+<p>中国在南沙群岛人工岛永暑礁上修建了机场</p>
+</div> <p>
+<b>南中国海局势紧张</b></p>
+<p>
+中国去年的国防预算支出为8869亿元（折合1364亿美元），是
+<a href="http://dw.com/zh/sipri%E5%86%9B%E8%B4%B9%E6%8A%A5%E5%91%8A%E7%BE%8E%E5%9B%BD%E9%98%B2%E5%BC%80%E6%94%AF%E6%9C%80%E9%AB%98%E6%B2%99%E7%89%B9%E5%A2%9E%E9%95%BF%E6%9C%80%E5%BF%AB/a-18377744">美国军费开支</a>的四分之一。不过，中国的国防预算在近20年里连续保持两位数增长，军队的现代化程度已经迅速提高。</p>
+<p>
+除了提高军费的政策惯性之外，北京也面对公众要求其维护南中国海主权要求的压力。中国在有争议岛礁填海造岛后，美国已开始在这些岛礁附近展开"自由航行"行动。</p>
+<p>
+政府外交事务智囊、北大国际关系学教授贾庆国说，进行军演、推动改革、加强军事准备都需要经费。"尤其是海军被认为比过去更重要。南中国海的活动肯定也会对军事开支产生影响。"</p>
+<p>
+美国海军一艘驱逐舰上个月驶入南中国海有争议岛屿12海里内海域后，颇具影响力的中国民族主义报刊《环球时报》发表社评写道："它再次提醒我们，一定要保持较高的军费增长率，不能因为经济下行压力就放松国防建设，以调低国防预算增长率来缓解财政紧张。"该报还称，"中国尤其需要加快战略打击能力建设，包括第二次核打击力量建设。"</p>
+<p>
+民进党候选人蔡英文上月赢得台湾总统大选也给中国的鹰派送上了更多弹药。退休少将罗援在《环球时报》上发表文章写道："我们曾经承诺'中国人不打中国人'，但如果"台独"分子把我们逼入墙角，我们别无选择，只有'武统'。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hw59?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">放弃善意 朴槿惠呼吁对朝强硬</a>
 </h2>
 <p>
@@ -1114,63 +1167,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HvKl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜挪用开城外汇搞核试验</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）开城工业园区在韩朝分界线朝鲜一侧，离韩国首都首尔只有50公里。这个合营园区里54000名朝鲜员工分别受雇于120家韩国中小型企业。上周，首尔宣布作为对朝鲜发射远程导弹的报复而关闭开城工业园。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%9C%A8%E9%9F%A9%E5%9B%BD%E5%A2%9E%E5%8A%A0%E9%83%A8%E7%BD%B2%E7%88%B1%E5%9B%BD%E8%80%85%E5%AF%BC%E5%BC%B9/a-19046658" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国在韩国增加部署爱国者导弹</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在朝鲜进行核试验并发射远程火箭后，美国众议会通过新制裁朝鲜法案，五角大楼则决定增加在韩国的“爱国者”导弹部署。美韩还计划就部署“萨德”反导系统事宜展开讨论。中国外长王毅批评美国此举是“司马昭之心，路人皆知”。 (13.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%9F%A9%E6%9C%9D%E5%85%B3%E7%B3%BB%E7%B4%A7%E5%BC%A0-%E5%BC%80%E5%9F%8E%E5%B7%A5%E4%B8%9A%E5%9B%AD%E5%86%8D%E5%8F%97%E4%BC%A4/a-19044161" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">韩朝关系紧张 开城工业园再"受伤"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>朝鲜半岛紧张局势加剧。韩国称朝鲜应承担关闭开城工业园后果，并向对方发出不要损坏工业园区机械设备的警告。此前，平壤驱逐了园区内所有韩方人员并冻结了韩国公司的资产。 (12.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BC%80%E5%9F%8E%E5%B7%A5%E4%B8%9A%E5%9B%AD%E5%8F%98%E5%86%9B%E7%AE%A1%E5%8C%BA-%E9%9F%A9%E6%96%B9%E4%BA%BA%E5%91%98%E9%81%AD%E9%A9%B1%E9%80%90/a-19042376" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">开城工业园变“军管区” 韩方人员遭驱逐</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在韩国周三决定中止开城工业园区的运行后，朝鲜于周四宣布，驱逐工业园区内的所有韩方人员，同时称韩方叫停开城工业园的行为相当于“宣战”。 (11.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-周日韩国统一部发布一份声明说，自2004年开城工业园区成立以来，韩国向朝鲜雇员共支付了5.6亿美元的工资，但其中大约70%的资金被北方用来研发核弹、火箭，或者将之用于购买奢侈品。但这份声明没有详细说明"70%"这一数据是怎么得出来的。</p>
-<p>
-声明说，开城工业园里的朝鲜工人不是直接得到工资，因此这笔钱可以被扣押或挪用。开城园区的工资是以美元支付给朝鲜政府，他们可以轻易挪动，而发给工人的不过是朝鲜国内货币以及购物券。</p>
-<p>
-韩国宣布关闭开城工业区后，平壤宣布将"军管"该区并没收韩国公司的所有财务，同时勒令韩国公司的经理立刻离开朝鲜。</p>
-<p>
-当年启动开城工业园区时，韩朝两国的关系还处在相对平稳的年月，园区的思路是利用北方廉价的劳动力以及南方的资金和技术，而它是两国迄今以来很少的几个合作项目之一。</p>
-<p>
-朝鲜在年初进行了核试验以及后来发射了被广泛认为以卫星为幌子的远程火箭之后，韩国对两国关系的改善感到绝望并希望能以实际行动对北方施压。当然，关闭开城园区能够对朝鲜构成打击，但它不会对平壤的经济命脉形成致命打击，该国的主要外汇收入从同中国的贸易中得到。</p>
-<p>
-这不是开城工业园区的第一次关闭，上次是在2013年，即朝鲜进行了第3次核试验后两国关系恶化，北方主动撤出了开城区的工人而导致关闭。5个月后，园区又重新开放。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
