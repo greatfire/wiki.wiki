@@ -51,7 +51,7 @@
 </h2>
 <p>奥巴马总统将与东盟领导人举行峰会，从经济到合作，从反恐到南海。虽然美国官方强调峰会不是针对中国，但是中国将不可避免地在讨论议题之列。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160215_china_economy_likeqiang_challenge" target="bbc-mirror">李克强：中国经济面临挑战和新不确定因素</a>
 </h2>
