@@ -32,13 +32,13 @@
 </h2>
 <p>社交媒体在过去几年推动了世界各地的民主革命，却也暴露出巨大缺陷：传播谣言和仇恨，扩大观念差距和政治分化，无法帮助建立政治新秩序。                Dylan Martinez/Reuters                2011年，瓦埃勒·古尼姆（中）在开罗的解放广场。他匿名创建的Facebook页面帮助发动了一场革命。                过去几年里，我们目睹了大量的“Facebook革命”，从“阿拉伯之春”到“占领华尔街”，再到伊斯坦布尔、基辅和香港的广场上发生的运动。对于这些运动，社交媒体都起到了推动作用。然而，一旦硝烟散尽，这些革命大多未能建立起任何可持续的政...</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160216/c16chinascalia/" target="nyt-mirror">在中国，斯卡利亚之死是一面镜子</a>
 </h2>
 <p>一位中国法官悼念斯卡利亚的万字长文在微信热传，法律界人士和普通民众对这位美国法官的评价反映了中国的现实：法官渴望更高的职业和社会地位，民众盼望司法公正。                Charles Rex Arbogast/Associated Press                                                    Didi Kirsten Tatlow                    位于北京的美国驻华大使馆降半旗，悼念周末去世的联邦最高法院大法官安东宁·斯卡利亚。                                       ...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160215/t15wisconsin/" target="nyt-mirror">电影人视角下的一起美国冤案</a>
 </h2>
