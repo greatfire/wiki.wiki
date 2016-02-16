@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160216/t16grammy-winners/" target="nyt-mirror">2016格莱美最完整获奖名单</a>
+</h2>
+<p>第58届格莱美获奖名单揭晓，泰勒·斯威夫特斩获年度专辑、最佳流行声乐专辑大奖，最佳年度歌曲则花落Ed Sheeran的《Thinking Out Loud》。                    Robyn Beck/Agence France-Presse — Getty Images                    泰勒·斯威夫特在颁奖礼上表演。                                        Jason Merritt/Getty Images                    贾斯汀·比伯和他同父异母的弟弟在一起。               ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160215/t15wisconsin/" target="nyt-mirror">电影人视角下的一起美国冤案</a>
 </h2>
 <p>纪录片《制造谋杀犯》的主人公艾佛里曾因为性侵蹲了18年监狱，但新的DNA证据表明作案者另有其人；无罪释放之后，他又因涉嫌谋杀被捕。观众相信，他再次遭受了不公。                Lauren Justice for The New York Times                Netflix的系列纪录片《制造谋杀犯》说的是威斯康星州马尼托瓦克县的艾佛里家的事。                                    Netflix                    《制造谋杀犯》导演莫伊拉·德莫和劳拉·里恰尔迪在拍片时与史蒂芬·艾佛里的母亲多洛雷斯·艾佛里交...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160214/c14db-baidu/" target="nyt-mirror">百度爱奇艺视频网站向IPO迈出一步</a>
 </h2>
 <p>百度的李彦宏和爱奇艺的龚宇提出收购百度公司持有的爱奇艺股份。这笔交易使爱奇艺估值达到28亿美元。爱奇艺高层已多次透露有意在美国上市。百度在周五表示收到一份收购其流媒体视频网站爱奇艺(Qiyi.com)多数股份的非约束性提议，对公司估值约为28亿美元。百度在中国的地位相当于谷歌(Google)。百度董事长兼首席执行官李彦宏和爱奇艺首席执行官龚宇提议，收购百度所持有的80.5%的爱奇艺股份。李彦宏和龚宇此次获取所有权的举措可能是推动爱奇艺首次公开募股的第一步。近些年来，爱奇艺高管曾多次表示，他们计划未来几年在美国上市。百度于2012年收购该视频网站，网站上市后可以提供新的股票激励，给予公司领导层更...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160214/c14chinapatriotism/" target="nyt-mirror">中国爱国主义教育瞄准海外留学生</a>
-</h2>
-<p>中国爱国主义教育正在走出国界。教育部上周发文件，要求教育部门面向身在海外的中国留学生开展爱国主义教育，使他们“感受祖国关爱、主动宣传祖国发展”。                Gilles Sabrie for The New York Times                在中国中央民族大学内的共青团标志。                北京——在中国学生的课程和教材中，对共产党的民族主义式忠诚已经被作为一种基本价值来宣扬，而现在，从教育官员接到的一项新指示来看，中国学生必须被培养得更加忠党爱国，哪怕他们是在国外大学就读。这项指示是由教育部党组发出的，它敦促教育者在教育的每个阶段和方面进...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
