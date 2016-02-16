@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_china_un_rights" target="bbc-mirror">联合国对中国镇压维权人士“深表担忧”</a>
+</h2>
+<p>联合国人权事务高级专员胡赛因说，他对中国当局近来对律师和人权活动人士的镇压“深感担忧”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160216_uk_press" target="bbc-mirror">英媒：汇丰决定总部留在伦敦或触怒中国</a>
+</h2>
+<p>《每日电讯报》发表署名文章认为，汇丰这一决定可能会使各方都不高兴，其中包括中国政府，因此会削弱汇丰的政治资本。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160216_fooc_belarus_capital_minsk" target="bbc-mirror">记者来鸿：欧洲最后那个独裁国家</a>
 </h2>
 <p>乍看还不错。首都熠熠生辉，大教堂座无虚席，歌剧院富豪云集，邻里关系也算融洽。不过白俄罗斯并非浪漫王国，挑战官方思维？</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160215_zika_china" target="bbc-mirror">中国官方证实发现第二个兹卡病毒感染病例</a>
 </h2>
 <p>一名从广州入境的乘客经确认为中国的第二例兹卡病毒感染病例，他曾经在委内瑞拉工作过3年多。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_thailand_blast" target="bbc-mirror">曼谷爆炸案：律师称当事人遭酷刑逼供</a>
-</h2>
-<p>去年泰国首都曼谷爆炸案两名嫌犯之中一名的辩护律师说，他的当事人是在酷刑折磨的情况下承认犯罪的。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160215_video_teenage_depression_explainer" target="bbc-mirror">视频：抑郁症如何影响青少年</a>
-</h2>
-<p>抑郁症影响着全世界约3.5亿人。青少年抑郁症患者增长最快，这给他们、家长和社会提出挑战。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
