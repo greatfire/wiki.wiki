@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160216_coc_china_wuhan_huangshi" target="bbc-mirror">大家谈中国：“以死相逼”拷问亲情人伦</a>
+</h2>
+<p>请不要让亲情在这场与物质获取的赛跑当中输掉，少一点类似的人间闹剧，让我们的社会多一点亲情的温暖！</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_china_un_rights" target="bbc-mirror">联合国对中国镇压维权人士“深表担忧”</a>
 </h2>
 <p>联合国人权事务高级专员胡赛因说，他对中国当局近来对律师和人权活动人士的镇压“深感担忧”。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>法国和土耳其表示，叙利亚西北部一所医院在空袭中被炸毁构成了战争罪行。联合国表示，叙利亚西北部的学校和医院遭导弹空袭后已造成近50人死亡。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_eu_uk" target="bbc-mirror">欧洲理事会主席：峰会前的谈判到了关键时刻</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_syria_msf" target="bbc-mirror">无国界医生在叙利亚医院受袭为“蓄意攻击”</a>
 </h2>
 <p>无国界医生组织声称，该组织在叙利亚西北部的一所医院在空袭中被炸毁，造成七人死亡，并把此称为是“蓄意攻击”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160215_zika_china" target="bbc-mirror">中国官方证实发现第二个兹卡病毒感染病例</a>
-</h2>
-<p>一名从广州入境的乘客经确认为中国的第二例兹卡病毒感染病例，他曾经在委内瑞拉工作过3年多。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
