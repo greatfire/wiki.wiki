@@ -27,7 +27,7 @@
 </h2>
 <p>美国总统奥巴马在白宫接见了前来访问的越南共产党总书记阮富仲，这是两国外交关系正常化二十年以来首次进行这样的会面；人权活动人士则聚集到白宫门外抗议。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160216_coc_china_wuhan_huangshi" target="bbc-mirror">大家谈中国：“以死相逼”拷问亲情人伦</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>乍看还不错。首都熠熠生辉，大教堂座无虚席，歌剧院富豪云集，邻里关系也算融洽。不过白俄罗斯并非浪漫王国，挑战官方思维？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_tailand_plead" target="bbc-mirror">曼谷爆炸案审判：两名维吾尔被告称无辜</a>
 </h2>
