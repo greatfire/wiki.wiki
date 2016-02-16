@@ -21,7 +21,7 @@
 </h2>
 <p>在韩国造成话题的灯光装置艺术Light Rose Garden世界巡回首站来到香港，2万5千朵LED灯组成玫瑰花海，从西洋情人节起在中环海滨展出。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_syria_cirsis_strikes_hospital_war-crimes" target="bbc-mirror">叙利亚危机：空袭医院是“战争罪行”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>一名从广州入境的乘客经确认为中国的第二例兹卡病毒感染病例，他曾经在委内瑞拉工作过3年多。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160215_thailand_blast" target="bbc-mirror">曼谷爆炸案：律师称当事人遭酷刑逼供</a>
 </h2>
