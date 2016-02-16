@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160216/c16colombia/" target="nyt-mirror">孕期感染兹卡是否应该堕胎？</a>
+</h2>
+<p>在哥伦比亚，近3000名孕妇感染了兹卡病毒。由于病毒可能会导致婴儿出现小头畸形症，哥伦比亚允许感染的孕妇合法堕胎。但病毒与畸形间的联系目前尚未得到证实。                Juan Arredondo for The New York Times                马琳娜·奥提兹（中间金色）在哥伦比亚库库塔市一个无家可归者聚集的营地。她说自己的五个孩子里已经有一个染上了兹卡病毒，她担心一家人都会被感染。                                    Juan Arredondo for The New York Times            ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160216/c16india/" target="nyt-mirror">印度大学生以煽动暴乱罪名被捕</a>
 </h2>
 <p>印度警方以在抗议活动上煽动暴乱为由，逮捕了新德里尼赫鲁大学的学生会主席库马尔。支持者称言论自由应受到保护，库马尔称被捕是因为他击败了右翼学生组织的候选人。                Altaf Qadri/Associated Press                周五，右翼政党人民党的学生成员对尼赫鲁大学的学生表示抗议，后者在本周早些时候公开表达了对死刑的反对。                新德里——一家新闻机构报道称，警方以煽动暴乱为由逮捕了一名学生会主席，这是印度一家高度政治化的大学近来一系列争议事件的最新一起。周二，也就是穆罕默德·阿夫扎尔(Mohammad Afzal)——...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160215/t15cubafilm/" target="nyt-mirror">好莱坞递出橄榄枝，古巴本土电影人喜忧参半</a>
 </h2>
 <p>美国颁布新规，允许美国人在古巴拍摄电影，这为面临困境的古巴电影业带来了机遇。不过，一些本土独立电影人担忧好莱坞专注于商业大制作，缺乏对国内现实题材的关注。                Desmond Boylan/Associated Press                演员唐·钱德尔，右，在哈瓦那一家咖啡馆外拍摄《谎言屋》。                                    Desmond Boylan/Associated Press                    左起，演员本·施瓦茨、克里斯汀·贝尔和唐·钱德尔在街头和孩子们踢足球。他们正在哈瓦那拍摄S...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160215/c15ranch/" target="nyt-mirror">大法官斯卡利亚的最后一日</a>
-</h2>
-<p>去世前一天，斯卡利亚应邀参加了在德州西部牧场举行的周末聚会，他旁观了打猎，出席了酒会和晚宴，“十分愉快，十分热情友善”。第二天上午，牧场主人发现了他的遗体。                Charles Rex Arbogast/Associated Press                                休斯顿——周六早上8点半，约翰·B·波因德克斯特(John B. Poindexter)敲响最高法院大法官安东宁·斯卡利亚(Justice Antonin)在席博罗溪牧场(Cibolo Creek Ranch)的房门，但里面无人回应。那时牧场的主人波因德克斯特并没有在意。或...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
