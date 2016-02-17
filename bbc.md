@@ -69,7 +69,7 @@
 </h2>
 <p>BBC记者戴蒙德为您介绍欧盟的架构。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_us_vietnam_obama" target="bbc-mirror">白宫：奥巴马将于5月访问越南</a>
 </h2>
