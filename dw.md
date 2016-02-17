@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HwxY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：给外星人让路</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"蝙蝠侠出手的时候，也就意味着局势已经演变的十分严峻了。"《南德意志报》周三(2月17日)发表的一篇文章开篇这样写道："不久前，美国太平洋司令部司令海军上将哈里•哈里斯(Admiral Harry Harris)向亚洲专家们展示了让美国海军引以为豪的新战舰'朱姆沃尔特号'，这艘战舰具有强大的隐性功能，很难被雷达发现。这名美军上将打趣道，如果蝙蝠侠有船的话，那么'朱姆沃尔特号'就应该是他的'海上坐骑'。他还作出保证，美国会将最新、最棒的新技术都派向亚太地区。这话可是认真的。"</p>
+<p>
+作者Arne Perras接着提到了蝙蝠侠，指出这是一个颇有深意的玩笑，可以清晰地看出美国决不愿意在太平洋失去主导地位。为此美国秀出肌肉，尽管奥巴马知道，这种做法不足以让美国保留影响力。这名美国总统致力于紧密经济关系，推动TPP，并且利用自身的外交影响力：本周一，他在加利福尼亚招待了东盟各国领导人。这是东盟首次在美国召开峰会。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19054556/19050643" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19050643_401,00.jpg" alt="Präsident Barack Obama spricht im Plenum Treffen der ASEAN" title="本周一，为期两天的东盟峰会在加州召开"></a>
+<p>本周一，为期两天的东盟峰会在加州召开</p>
+</div>
+<p>文章写道："华盛顿希望能够与东南亚国家建立更紧密地关系，与中国抗衡。美国占主导地位的时代走向终点。新的秩序会是怎样，目前还上不清楚。不过人们可以感到在变革中日益紧张的气氛。"</p>
+<p>
+北京政府在南中国海填海造地，现今中国又被指在争议岛屿部署地对空导弹。标题为"在东南亚秀肌肉意味着什么"（ Was die Muskelspiele in Südostasien bedeuten ）的文章写道，这些都发生在奥巴马向东盟国家示好之际，显然这并不是时间上的巧合。文章写道："与中国这个东南亚最大的贸易伙伴国断绝经济往来，没有一个中国的邻国能够承担起这样做的后果。这一点也适用于十分依靠美国军事力量的马尼拉。这个地区的大部分国家不想得罪北京，也不想得罪华盛顿。他们不得不周旋在两大巨人之间。不过，如果争议更为尖锐化，可能局势将会失控。只有避免升级，中国和美国在太平洋地区才有和平共存的机会。"</p>
+<p>
+寻找外星人</p>
+<p>
+《世界报》一篇文章则注意到中国将打造全球最大天文望远镜的消息。文章写到："这个选址在贵州的射电天文望远镜2016年9月即将投入运行。500米宽的直径口径要远远大于波多黎各阿雷西沃天文台304,8米的直径，阿雷西沃天文台是目前世界最大的天文望远镜。"</p>
+<p>
+题目为"中国为外星人下搬迁令"（China ordnet Zwangsumsiedlung wegen Aliens an）的文章指出，这个名叫"FAST"项目的任务是寻找外星生命，为了让地面无线电信号不干扰望远镜寻找外星人，5公里之内不能使用智能手机等电子设备："现今，只有这个区域没有人烟才能保证这一点。目前居住在望远镜周围地区的还有逾9000居民。"</p>
+<p>
+作者Norbert Lossau写道："根据中国媒体的报道，这些居民必须要搬迁，他们会得到1.2万元人民币的补助费，仅合1600欧左右。"</p>
+<p>
+[摘编自其他媒体的内容，不代表德国之声的立场或观点]</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hwm7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中越战争37年：河内罕见高调悼念死难者</a>
 </h2>
 <p>
@@ -51,7 +84,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hwjy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《长江图》江涌柏林</a>
 </h2>
@@ -157,7 +190,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HwcN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民儿童将改变德国教育体制</a>
 </h2>
@@ -837,90 +870,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hvyk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">曼谷爆炸案两名被告出庭受审</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据美联社报道，去年曼谷四面佛爆炸案的两名主要嫌疑人周二在一家军事法庭出庭受审。这一案件备受关注，尤其是在开庭前一天，一名嫌疑人突然翻供，称自己是被刑讯逼供之后才认罪的。</p>
-<p>
-比拉尔·穆罕默德（Bilal Mohammad）和米尔艾力·玉苏甫（Mieraili Yusufu）面临十项指控，包括密谋策划炸弹袭击和故意杀人罪等。媒体记者被允许进入法庭旁听，但是不能携带手机和纸笔入内记录，官方也没有对外宣称庭审是否已经正式开始。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9B%9B%E9%9D%A2%E4%BD%9B%E7%88%86%E7%82%B8%E6%A1%88%E7%BB%B4%E5%90%BE%E5%B0%94%E6%97%8F%E5%AB%8C%E7%96%91%E4%BA%BA%E7%BF%BB%E4%BE%9B/a-19048924" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“四面佛”爆炸案：维吾尔族嫌疑人翻供</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>造成20人死亡的曼谷“四面佛”爆炸案发生7个月后，案情调查出现新的转折。一名涉嫌实施袭击的维吾尔人周一否认相关指控，并通过律师表示，此前认罪是警方逼供的结果。 (15.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9B%BC%E8%B0%B7%E7%88%86%E7%82%B8%E6%A1%88%E5%AB%8C%E7%8A%AF%E8%A2%AB%E8%B5%B7%E8%AF%89-%E7%BD%AA%E5%90%8D%E4%B8%8D%E5%90%AB%E6%81%90%E6%80%96%E4%B8%BB%E4%B9%89/a-18870379" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">曼谷爆炸案嫌犯被起诉 罪名不含恐怖主义</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>曼谷军事法庭周二对“四面佛堂”爆炸案的两名嫌犯进行起诉，十项罪名中包括谋杀，但并不包括从事恐怖主义活动。 (24.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%B0%E8%AD%A6%E6%96%B9%E7%A7%B0%E8%A2%AB%E6%8D%95%E8%80%85%E6%89%BF%E8%AE%A4%E6%98%AF%E7%88%86%E7%82%B8%E4%B8%BB%E7%8A%AF-%E5%BE%8B%E5%B8%88%E8%A1%A8%E7%A4%BA%E4%B8%8D%E7%9B%B8%E4%BF%A1/a-18743134" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泰警方称被捕者承认是爆炸主犯 律师表示不相信</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>一直否认抓到泰国爆炸案主犯的泰国警方周六忽然宣布，第一名被捕嫌疑人就是监控录像中被认为是主犯的黄衣男子，理由之一是嫌犯招供。这名嫌疑人的律师却不相信其客户已认罪。 (26.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%B0%E5%9B%BD%E8%AD%A6%E6%96%B9%E7%A7%B0%E7%88%86%E7%82%B8%E6%A1%88%E4%B8%8E%E9%81%A3%E8%BF%94%E7%BB%B4%E5%90%BE%E5%B0%94%E4%BA%BA%E6%9C%89%E5%85%B3/a-18715848" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泰国警方称爆炸案与遣返维吾尔人有关</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>泰国警方本周二（9月15日）表示，上月发生的曼谷爆炸案的主犯是一个从事偷渡维吾尔人的人贩子网络。 (15.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>据猜测，被告方应该是在周二陈述辩护词，接下来就是法庭讯问和最后的宣判。</p>
-<p>
-曼谷当局称这两名嫌疑人是来自中国新疆地区的维吾尔人，发生在去年8月17日的这起爆炸袭击是对泰国警方此前打击人口贩卖组织的报复行动。然而，一些分析人士怀疑，这也许是维吾尔分裂势力所为，因为他们对泰国7月份将100多名维吾尔人遣返回中国受审心怀愤懑。</p>
-<p>
-曼谷四面佛是颇受中国游客欢迎的一个景点，而在这次爆炸袭击中，大多数受害者都是中国公民。这起造成20人死亡120多人受伤的袭击，是曼谷数十年来伤亡最为惨重的事件之一。</p>
-<p>
-警方仍然在对案件的其他15名嫌疑人进行追捕，但目前尚未报告任何进展。</p>
-<p>
-据美联社报道，在媒体记者被带领进入周二的庭审现场之前，一名官员表示，法院将会尽可能安排翻译，其中一名将会把庭审过程从泰语翻译成英语，而另一名则负责将英语翻译成维吾尔语--这也是被告方提出的要求。在去年11月第一次出庭的时候，被告拒绝陈词，因为当时没有维吾尔语的翻译。</p>
-<p>
-周一，比拉尔的辩护律师楚查特·坎派（Schoochart Kanpai）告诉美联社，他的当事人是在安全人员刑讯逼供的情况下才被迫承认自己策划袭击的。他还表示，除了非法入境泰国之外，他的当事人会在庭前否认其它一切指控。</p>
-<p>
-"他受到了当局的虐待。他不知道那些人是士兵还是警察，因为他们没穿制服"，楚查特说，"为了不受到更多的酷刑，他只好认罪。但是那不是事实。"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19050786/18711095" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18711095_404,00.jpg" alt="Thailand Bangkok Bombenanschlag Einkaufszentrum öffentliche Tatortbegehung" title="另一名嫌疑人玉苏甫"></a>
-<p>另一名嫌疑人玉苏甫</p>
-</div>
-<p>目前尚不清楚另一名嫌疑人玉苏甫将在出庭时作出怎样的表态，他是于去年9月1日在泰国柬埔寨边境被捕的。当时他持有中国护照，上面写的出生地为新疆。</p>
-<p>
-比拉尔此前被认定的身份是阿德姆·卡拉达格（Adem Karadag），这也是他当时持有的一本伪造土耳其护照上的姓名。他是在8月29日被捕。</p>
-<p>
-警方称，针对两名嫌疑人的指控有现场监控录像、目击证人、DNA对比结果和物证作为依据，还有他们的口供。警方相信，是玉苏甫引爆了炸弹。因为在一个身穿黄色T恤衫的男子将一个背包留在四面佛并离去之后几分钟，爆炸就发生了。警方怀疑比拉尔就是那名黄衫男子。</p>
-<p>
-自从泰国2014年4月发生军事政变之后，泰国军事法庭一直负责处理与国家安全相关的刑事案件审理。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
