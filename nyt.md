@@ -134,7 +134,7 @@
 </h2>
 <p>在哥伦比亚，近3000名孕妇感染了兹卡病毒。由于病毒可能会导致婴儿出现小头畸形症，哥伦比亚允许感染的孕妇合法堕胎。但病毒与畸形间的联系目前尚未得到证实。                Juan Arredondo for The New York Times                马琳娜·奥提兹（中间金色）在哥伦比亚库库塔市一个无家可归者聚集的营地。她说自己的五个孩子里已经有一个染上了兹卡病毒，她担心一家人都会被感染。                                    Juan Arredondo for The New York Times            ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160216/c16india/" target="nyt-mirror">印度大学生以煽动暴乱罪名被捕</a>
 </h2>
