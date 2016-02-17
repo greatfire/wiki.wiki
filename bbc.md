@@ -123,7 +123,7 @@
 </h2>
 <p>文革轰轰烈烈的当口，中国挂起一股奇特风潮。金芒果怎样走上神坛？如何为对毛泽东的个人崇拜助势？今天回想起来什么感觉？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_canada_indigenous_women" target="bbc-mirror">加拿大失踪与被杀原住民女性“远高于先前数据”</a>
 </h2>
