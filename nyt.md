@@ -40,6 +40,18 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/books/20160217/t17bythebook-steel/" target="nyt-mirror">美国“琼瑶”丹尼尔・斯蒂尔的枕边书</a>
+</h2>
+<p>丹尼尔·斯蒂尔是当今美国文坛最为畅销的言情作家之一，已有多部作品译介到中国。她说自己是个非常自律的人，再不喜欢的书，也会把它读完。她不希望有人来写她的人生。                Illustration by Jillian Tamaki                丹妮尔·斯蒂尔。                最新作品为《蓝》(Blue)的作者说，亚历克斯·哈利(Alex Haley)是她的导师。“我们都在深夜写作，我的电话凌晨3点响起时，我知道一定是他打来的，以确定我在工作。” 问：现在你的床头柜上放着什么书？答：葆拉·霍金斯(Paula Hawkins)的《火车上的女孩》(...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/people/20160217/t17stallone/" target="nyt-mirror">史泰龙：演动作片就像肾上腺素上瘾</a>
+</h2>
+<p>史泰龙曾一度从动作巨星沦为过气明星，甚至在2000年成为金酸梅奖最差男演员。但如今，凭借和40年前的相同角色“洛奇”，他不仅斩获金球奖，也收获了奥斯卡提名。                Elizabeth Weinberg for The New York Times                西尔维斯特·史泰龙。                                    Barry Wetcher/Warner Bros. Pictures                    迈克尔·B·乔丹（左）和西尔维斯特·史泰龙在《奎迪》中。                    ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160217/c17women/" target="nyt-mirror">希拉里女性角色不太吸引千禧世代美国人</a>
 </h2>
 <p>女权主义本是希拉里的竞选优势，但在30岁以下的选民面前，这种优势消失了。年轻一代享受着女权进步的成果，认为在一个后性别的时代，总统是不是女性已没那么重要。                Richard Perry/The New York Times                本月，希拉里·克林顿的支持者在新罕布什尔州曼彻斯特社区大学的一场集会上。                                    Mark Makela for The New York Times                    肯尼迪和宾夕法尼亚州立大学研究女性总统候选人所用言辞的传播学教授尼...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160216/c16prexy/" target="nyt-mirror">奥巴马亚洲峰会主谈中国威胁</a>
 </h2>
 <p>东盟各国在加州阳光之乡开启美国主持的亚洲峰会。南海问题是会谈主线。大法官斯卡利亚逝世的消息分散了公众注意力，但白宫仍不放过这个转向亚洲的机会。                Kevin Lamarque/Reuters                周一，加利福尼亚州，总统奥巴马称，他希望同东盟十国的领导人促进安全和经济合作。                加利福尼亚州兰乔米拉奇——奥巴马总统在这座沙漠绿洲迎接东南亚十国的领导人前来出席周一开幕的峰会。这让他又有了一次机会，来把聚光灯打到自己最具雄心的一项地缘政治计划上：“转向”亚洲。不过，尽管进行过无数次有关亚洲的会议和出访，奥巴马在这方面的...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160216/c16colombia/" target="nyt-mirror">孕期感染兹卡是否应该堕胎？</a>
-</h2>
-<p>在哥伦比亚，近3000名孕妇感染了兹卡病毒。由于病毒可能会导致婴儿出现小头畸形症，哥伦比亚允许感染的孕妇合法堕胎。但病毒与畸形间的联系目前尚未得到证实。                Juan Arredondo for The New York Times                马琳娜·奥提兹（中间金色）在哥伦比亚库库塔市一个无家可归者聚集的营地。她说自己的五个孩子里已经有一个染上了兹卡病毒，她担心一家人都会被感染。                                    Juan Arredondo for The New York Times            ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160216/c16india/" target="nyt-mirror">印度大学生以煽动暴乱罪名被捕</a>
-</h2>
-<p>印度警方以在抗议活动上煽动暴乱为由，逮捕了新德里尼赫鲁大学的学生会主席库马尔。支持者称言论自由应受到保护，库马尔称被捕是因为他击败了右翼学生组织的候选人。                Altaf Qadri/Associated Press                周五，右翼政党人民党的学生成员对尼赫鲁大学的学生表示抗议，后者在本周早些时候公开表达了对死刑的反对。                新德里——一家新闻机构报道称，警方以煽动暴乱为由逮捕了一名学生会主席，这是印度一家高度政治化的大学近来一系列争议事件的最新一起。周二，也就是穆罕默德·阿夫扎尔(Mohammad Afzal)——...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
