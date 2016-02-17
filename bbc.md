@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_spain_china_bank" target="bbc-mirror">西班牙警方调查洗钱案 中国工商银行被查</a>
+</h2>
+<p>周三（2月17日），西班牙警方在进行反洗钱调查时搜查了中国最大银行工商银行的马德里分行。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_us_fbi_apple" target="bbc-mirror">苹果拒从美国法庭命令解开枪击案嫌犯手机</a>
 </h2>
 <p>苹果公司说，将对法院下令该公司协助联邦调查局解开圣伯纳迪诺枪击案嫌犯手机提出抗辩。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_oil_price" target="bbc-mirror">沙特俄国达成冻结原油产量稳定油价协议</a>
 </h2>
 <p>尽管沙特阿拉伯和俄罗斯达成协议，在其他产油国也同意的情况下把原油产量冻结在1月份的水平，国际原油价格在星期二（2月16日）仍然出现较大幅下跌。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_world_boutros_dead" target="bbc-mirror">前任联合国秘书长布托斯·加利去世</a>
-</h2>
-<p>加利在1992年1月至1996年12月曾就任联合国秘书长一职，并在任内力主扩大联合国在国际维和行动中的作用。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
