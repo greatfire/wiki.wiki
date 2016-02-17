@@ -27,7 +27,7 @@
 </h2>
 <p>针对中国在西沙群岛部署导弹的报道，日本官员表示对中国动向严重关切，敦促中国切勿单方面改变南海现状。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_eu_uk_summit" target="bbc-mirror">欧盟峰会在即 图斯克称必须改革别无选择</a>
 </h2>
