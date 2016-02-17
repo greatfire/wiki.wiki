@@ -17,6 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HwYu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港府吁学生认简体字 惹政治阴谋论</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）香港近年在教育议题上争议不休，个中原因离不开中港矛盾。2012年，香港特区政府计划在中、小学推行国民教育，要求学生培养对国家的归属感，惹来"洗脑教育"之嫌，触发12万人集会抗议，最终课程被逼搁置。在以粤语为主的香港，政府提倡以普通话教中文作为长远教学目标，又惹来一番激辩。<br>
+最近，香港教育局就更新《中国语文教育学习领域课程指引》进行公众咨询，内文提及"学生在掌握繁体字後，亦应具备认读简化字（即简体字）的能力，以扩大学生的阅读面，及加强与内地丶海外各地的沟通。"<br><b>反对团体质疑有政治目的</b><br>
+咨询期本周一（15日）经已完结，但在此前，网民发现有关内容后反对声音不断，群情汹涌。曾带领反对国民教育的学生团体"学民思潮"质疑，当局是为了配合普通话教中文政策，有政治意图。香港教育人员专业协会亦指，繁体中文是香港社会的主流，蕴含丰富文化内涵，不容动摇，认为无需刻意纳入正规课程，更不宜列入考核范围。<br>
+香港教育局随即多番澄清，指出自2002年起，相关指引已提出"学生认读简化字的能力"，又强调现时香港教育课程以繁体为主，学生要先掌握繁体字应用，再学习认读简体字，认为"强推简体字"的指控并无根据。<br>
+不过，国民教育家长关注组召集人陈惜姿接受德国之声访问时表示，香港政府应删除有关内容，并批评相关咨询活动低调进行。"既然写了14年也没有推行，又称不是咨询，为何要在文件中提及呢？这让人觉得整个咨询并不慎重。"她重申，香港文化以繁体字为荣，无需把学习简体字纳入正规课程。<br></p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19053028/17966888" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17966888_404,00.jpg" alt="Hongkong-Proteste" title="“学民思潮”质疑政府强推简体字"></a>
+<p>“学民思潮”质疑政府强推简体字</p>
+</div>
+<p><b>建制泛民均有保留</b><br>
+香港立法会教育界立法会议员叶建源亦对德国之声指出，不应把简体字纳入正规课程。"简体字是在上世纪50年代扫盲而设，方便更多人，但繁体字在香港有主导性，没有需要改变。况且学生重视公开试（香港中学文凭考试），考试时也会用简体字作答，写得更快有利自己，自然就会学懂一点（简体字）。"<br>
+叶建源对德国之声表示，虽然指引内容没有改变，但这次引来反向，源於时势不同，人民对政府缺乏信任，难免令人联想当局要求学生认读简体字，隐含政治原因。<br>
+建制派对简体字教学也有保留。香港立法会主席曾钰成在报章撰文，指出中国语文科一旦引进简体字，教学上还会产生很多不易解决的问题，认为若当局认为学生必须学会认读简体字，应先对怎样有效进行教学问题做好研究，再提出教学目的；如未经深思熟虑轻率提出，只会引起思想混乱。<br><b>专家：先繁后简</b> <b>自然理解</b><br>
+现时香港社会的书写中文，包括官方刊物，均以繁体字为主，与澳门和台湾情况相似，有别于中国内地普遍使用简体字。到底学习简体字，对香港学生有何影响？<br>
+香港大学教育学院中文教育研究中心总监谢锡金教授接受德国之声访问时指出，简体字如罗马化，以同音字作简化，表音为主，容易书写，但对阅读没有帮助。相反繁体字表意为主，加上香港生活环境以繁体字主导，因此有利学生。"先繁后简，香港学生普遍到小五阅读简体字的话，就自然理解没有问题。"他又指，日文与古韩文分别有1000多个汉字均为繁体字，在国际间也有好处，认为暂时没有逼切需要，把学习简体字列入校本课程。</p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HwY7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国疑似在永兴岛部署地对空导弹</a>
 </h2>
 <p>
@@ -934,93 +961,6 @@ rechts
 "目前看来，中国投资者遵守德国当地习俗和法律法规。未来长期是否也将如此，目前还不好说。然而，（中方）确实有一种根本上的思想转变，这一点得到了各方的证实。这些生产中心将会继续留在德国……获得的专业技能会留下来，研发也将在这里继续。"</p>
 <p>
 <i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i><i>]</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HvkU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚医院、学校遭炸弹袭击 近50人丧生　</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据德新社援引联合国消息，叙利亚5座医院和2座学校周一（2月15日）遭到炸弹袭击，已经造成近50人丧生，其中包括多名儿童。另外还有多人受伤。<br><br>
-联合国秘书长潘基文谴责袭击是“对国际法的公然触犯”，美国也对袭击医院的行为进行了严厉抨击。</p>
-<p>
-<strong>“医生无疆界”医院被炸毁</strong></p>
-<p>
-周一，叙利亚西北部伊德利卜省（Idlib）一座受到"医生无疆界"组织援助的医院被空袭炸毁。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A5%A5%E5%B7%B4%E9%A9%AC%E6%99%AE%E4%BA%AC%E9%80%9A%E7%94%B5%E8%AF%9D-%E8%AE%A8%E8%AE%BA%E5%8F%99%E5%88%A9%E4%BA%9A%E5%81%9C%E7%81%AB/a-19048290" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥巴马普京通电话 讨论叙利亚停火</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据克里姆林宫公布的消息，俄美两国总统就叙利亚问题通了电话，并就两国国防部加强联系合作达成了共识。 (14.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%99%E5%88%A9%E4%BA%9A%E5%81%9C%E7%81%AB%E5%8F%8D%E5%AF%B9%E6%B4%BE%E6%BB%A1%E8%85%B9%E7%8B%90%E7%96%91/a-19045937" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙利亚停火？反对派满腹狐疑</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国与俄罗斯就叙利亚一周内促成停火达成共识后，叙利亚反对派对此表示了怀疑的态度。与此同时，阿萨德则对媒体强调，他决心要收复整个叙利亚。 (12.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%99%E5%88%A9%E4%BA%9A%E9%98%BF%E5%8B%92%E9%A2%87%E6%88%98%E4%BA%8B%E5%B7%B2%E8%87%B4%E6%95%B0%E7%99%BE%E4%BA%BA%E4%B8%A7%E7%94%9F/a-19038396" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙利亚阿勒颇战事已致数百人丧生</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据人权组织称，叙利亚政府军在阿勒颇省发动的攻势已造成500多人死亡。与此同时，土耳其称在土叙边境拦截了一伙越境者，并在他们行李中发现爆炸物和自杀攻击腰带。 (10.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-"医生无疆界"组织组织称，袭击中至少有7人死亡。而叙利亚人权观察站则报道，至少9人被炸死。后者认为，轰炸由俄罗斯空军的战斗机执行。死者人数还会增加，因为还有多人被埋在废墟之下。该医院共有54名医生及护理人员，30个床位。</p>
-<p>
-"医生无疆界"组织法国籍主席特尔让（ Mego Terzian）说，"俄罗斯空军或者叙利亚军队应为这场轰炸负责"。该组织的叙利亚分部主任雷鲍登格（Massimiliano Rebaudengo）谴责空袭是"有的放矢的对医疗机构的袭击"。他对法新社表示，这座医院被炸后，当地大约4万人将陷入缺医少药的境地。该组织在叙利亚总共为150座医院提供支持，自今年年初来，已有5座因空袭被毁。</p>
-<p>
-叙利亚驻莫斯科大使则表示，美国战机击毁了一座“医生无国界”援助的医院。他对俄罗斯媒体称，袭击与俄罗斯空袭无关。</p>
-<p>
-据救护人员以及当地民众提供的消息，周一北部城市阿萨斯（Asas）遭到多枚火箭弹袭击，17名平民死亡，另有一座儿童医院也被击中。土耳其政府圈传出消息称，轰炸是俄军所为。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19049902/19049283" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19049283_404,00.jpg" alt="Syrien Luftangriff auf MSF Krankenhaus in der Provinz Idlib"></a>
-
-</div> <p>
-一名当地居民说，阿萨斯南部一个难民营也被炮火击中。</p>
-<p>
-阿萨斯市位于被叙利亚反叛组织控制的一条狭长通道，连接阿勒颇同土耳其边境地区，"基地"在叙利亚的分支"人民阵线"（Nusra-Front）也属于这一通道的控制方。该通道在北部毗邻库尔德人地区。</p>
-<p>
-<b>土耳其威胁库尔德民兵</b></p>
-<p>
-土耳其已向正在叙利亚北部继续挺进的库尔德民兵发出警告，该国总理达武特奥卢（Ahmet Davutoglu）称安卡拉不会允许阿萨斯市落入库尔德人之手。他说，假如库尔德武装继续攻克阿萨斯市的话，将会受到"最严厉的回应"；如果库尔德武装不撤出该地，土耳其将把叙利亚军用机场美纳格（Menagh）夷为平地。在刚刚过去的周末，土耳其军队用炮火攻击了库尔德人在叙利亚的阵地。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19049902/19049287" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19049287_404,00.png" alt="Karte Syrien Maarat al-Numan Deutsch"></a>
-
-</div> <p>
-即便如此，据叙利亚人权观察站的消息，库尔德人仍在向激战中的阿勒颇继续挺进。在该市附近的泰勒里法特（Tall Rifaat）地区，库尔德人同受到土耳其空中支持的伊斯兰极端分子仍在交火。周日，至少有26名伊斯兰极端分子被打死。Tall Rifaat是伊斯兰极端分子在阿勒颇附近占领的3个要塞之一，2011年从叙利亚政府军手中夺下。</p>
-<p>
-人权观察站还报道，土耳其战斗机继续在泰勒里法特以西地区轰炸一条街道，旨在阻止库尔德人武装的前进。此外，还有350名伊斯兰极端武装分子越过土叙边界支援叙利亚一侧的伊斯兰兄弟。</p>
-<p>
-俄罗斯谴责土耳其对叙利亚政府军以及库尔德人的袭击是"挑衅"行为。俄罗斯外交部称，"莫斯科对土耳其政府的侵略行径表达深切的忧虑"，安卡拉在叙利亚奉行了一条"挑衅"路线，对中东和世界的和平与安全构成威胁。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
