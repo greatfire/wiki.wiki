@@ -21,7 +21,7 @@
 </h2>
 <p>针对中国在永兴岛部署地对空导弹的媒体报道，美国国务卿克里表示，美方对中国日益将南海军事化深表忧虑。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160217_hotdrinks_sugar" target="bbc-mirror">英国健康团体：市场上热饮的含糖量“惊人”</a>
 </h2>
