@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_canada_indigenous_women" target="bbc-mirror">加拿大失踪与被杀原住民女性“远高于先前数据”</a>
+</h2>
+<p>加拿大政府表示，在1980年至2012年间失踪或被谋杀的加拿大原住民女性数量，远比先前引述的1200人来得多。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_japan_elderly_ex-nursing_home_worker" target="bbc-mirror">日本养老院员工承认抛老人下楼致死</a>
 </h2>
 <p>东京郊外的神奈川县川崎市幸区一个私营养老院的23岁员工今井隼人涉嫌把3名老人从养老院高层抛下致死，周二（2月16日）被神奈川县警逮捕的新闻连日震撼着日本社会，人们议论纷纷。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>台湾总统当选人蔡英文回应李登辉“钓鱼台列屿不归属台湾”说法，表示“钓鱼台是属于台湾的”，并称这是民进党一向清楚的立场。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_china_un_right_reax" target="bbc-mirror">中国回应联合国批评：称李波不希望受到高度关注</a>
 </h2>
@@ -51,13 +57,13 @@
 </h2>
 <p>尽管沙特阿拉伯和俄罗斯达成协议，在其他产油国也同意的情况下把原油产量冻结在1月份的水平，国际原油价格在星期二（2月16日）仍然出现较大幅下跌。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_world_boutros_dead" target="bbc-mirror">前任联合国秘书长布托斯·加利去世</a>
 </h2>
 <p>加利在1992年1月至1996年12月曾就任联合国秘书长一职，并在任内力主扩大联合国在国际维和行动中的作用。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_german_train_controller" target="bbc-mirror">调查定性慕尼黑列车对撞为“人祸”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_china_un_rights" target="bbc-mirror">联合国人权专员呼吁中国释放律师</a>
 </h2>
 <p>联合国人权事务高级专员胡赛因呼吁中国当局释放去年7月以来逮捕的所有律师。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160216_uk_press" target="bbc-mirror">英媒：汇丰决定总部留在伦敦或触怒中国</a>
-</h2>
-<p>《每日电讯报》发表署名文章认为，汇丰这一决定可能会使各方都不高兴，其中包括中国政府，因此会削弱汇丰的政治资本。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
