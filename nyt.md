@@ -146,7 +146,7 @@
 </h2>
 <p>第58届格莱美获奖名单揭晓，泰勒·斯威夫特斩获年度专辑、最佳流行声乐专辑大奖，最佳年度歌曲则花落Ed Sheeran的《Thinking Out Loud》。                    Robyn Beck/Agence France-Presse — Getty Images                    泰勒·斯威夫特在颁奖礼上表演。                                        Jason Merritt/Getty Images                    贾斯汀·比伯和他同父异母的弟弟在一起。               ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
