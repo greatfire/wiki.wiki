@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_uk_china_electric_car" target="bbc-mirror">阿斯顿马丁和乐视宣布结盟生产电动汽车</a>
+</h2>
+<p>国阿斯顿马丁汽车公司宣布将和中国乐视生态公司结盟，联合研发阿斯顿马丁RapidE概念车的一个实用版本。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160217_us_china_missiles" target="bbc-mirror">导弹风波：克里指中国日益将南海军事化</a>
 </h2>
 <p>针对中国在永兴岛部署地对空导弹的媒体报道，美国国务卿克里表示，美方对中国日益将南海军事化深表忧虑。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_china_un_right_reax" target="bbc-mirror">中国回应联合国批评：称李波不希望受到高度关注</a>
 </h2>
 <p>中国周三回应联合国周二对其侵害人权纪录的批评，称部分被拘捕的维权律师已承认犯下重大经济犯罪，亦称李波本人表示不希望受高度关注。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160217_south_china_sea_chinese_missiles_paracels" target="bbc-mirror">中国：“有权在本国领土上部署必要防御设施”</a>
-</h2>
-<p>中国称有权在本国领土上部署必要的防御设施。台湾国防部说，中国军方已在南海西沙群岛的永兴岛部署了地对空导弹。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
