@@ -39,13 +39,13 @@
 </h2>
 <p>周三（2月17日），西班牙警方在进行反洗钱调查时搜查了中国最大银行工商银行的马德里分行。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_spain_china_bank" target="bbc-mirror">西班牙警方调查洗钱案 中国工商银行被查</a>
 </h2>
 <p>周三（2月17日），西班牙警方在进行反洗钱调查时搜查了中国最大银行工商银行的马德里分行。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_us_fbi_apple" target="bbc-mirror">苹果拒从美国法庭命令解开枪击案嫌犯手机</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>文革轰轰烈烈的当口，中国挂起一股奇特风潮。金芒果怎样走上神坛？如何为对毛泽东的个人崇拜助势？今天回想起来什么感觉？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_canada_indigenous_women" target="bbc-mirror">加拿大失踪与被杀原住民女性“远高于先前数据”</a>
 </h2>
