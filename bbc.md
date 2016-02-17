@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160217_taiwan_hongciyong" target="bbc-mirror">专访洪慈庸：从新闻人物变成政治人物</a>
+</h2>
+<p>洪慈庸是三年前在台湾轰动一时的洪仲丘事件中的受害者家属，这次代表新兴正当“时代力量”在台中市竞选立委并成功当选。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_vietnam_china_war_memorial" target="bbc-mirror">越南“民间”纪念中越战争37周年</a>
+</h2>
+<p>百余名越南民众在河内参加了一场事先计划好的活动，纪念1979年越南与中国之间短暂但是血腥的战争。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160217_fooc_mango" target="bbc-mirror">记者来鸿：文革中那阵奇怪的芒果疯</a>
 </h2>
 <p>文革轰轰烈烈的当口，中国挂起一股奇特风潮。金芒果怎样走上神坛？如何为对毛泽东的个人崇拜助势？今天回想起来什么感觉？</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>2007年的八月，一位名为梁巧的人瑞在家中自缢。老人清末出生，已107岁，曾经历风云变色的日子。她身体硬朗，四代同堂，平常生活快乐无忧。她自寻短见，令儿孙惊讶不已。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160217_taiwan_tsai_speech" target="bbc-mirror">蔡英文：“钓鱼台属于台湾”　促和平解决南海争议</a>
 </h2>
@@ -57,7 +69,7 @@
 </h2>
 <p>台湾国防部发言人罗绍和少将周三对路透社证实，中国军方已在南海西沙群岛的永兴岛部署了地对空导弹。罗绍和表示，台湾国防部将“密切关注后续发展”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_oil_price" target="bbc-mirror">沙特俄国达成冻结原油产量稳定油价协议</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160216_coc_china_wuhan_huangshi" target="bbc-mirror">大家谈中国：“以死相逼”拷问亲情人伦</a>
 </h2>
 <p>请不要让亲情在这场与物质获取的赛跑当中输掉，少一点类似的人间闹剧，让我们的社会多一点亲情的温暖！</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_china_un_rights" target="bbc-mirror">联合国对中国镇压维权人士“深表担忧”</a>
-</h2>
-<p>联合国人权事务高级专员胡赛因说，他对中国当局近来对律师和人权活动人士的镇压“深感担忧”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_china_un_rights" target="bbc-mirror">联合国人权专员呼吁中国当局释放律师</a>
-</h2>
-<p>联合国人权事务高级专员胡赛因呼吁中国当局释放逮捕的所有律师。他说，当局的镇压行动对中国公民社会将产生“重大影响”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
