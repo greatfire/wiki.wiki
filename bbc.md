@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_turkey_blast" target="bbc-mirror">土耳其首都遭炸弹袭击28死逾60伤</a>
+</h2>
+<p>土耳其首都安卡拉市中心发生爆炸，军方指袭击是针对军方车辆，爆炸使多辆汽车起火。暂时未有组织宣布对事件负责。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_uk_china_electric_car" target="bbc-mirror">阿斯顿马丁和乐视宣布结盟生产电动汽车</a>
 </h2>
 <p>国阿斯顿马丁汽车公司宣布将和中国乐视生态公司结盟，联合研发阿斯顿马丁RapidE概念车的一个实用版本。</p>
@@ -27,7 +33,13 @@
 </h2>
 <p>针对中国在永兴岛部署地对空导弹的媒体报道，美国国务卿克里表示，美方对中国日益将南海军事化深表忧虑。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_spain_china_bank_arrest" target="bbc-mirror">中国工行马德里分行遭搜查涉洗钱5人被拘</a>
+</h2>
+<p>西班牙警方突击搜查马德里市中国工商银行分行，拘捕5名银行董事，怀疑涉及洗黑钱及税务欺诈。</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160217_hotdrinks_sugar" target="bbc-mirror">英国健康团体：市场上热饮的含糖量“惊人”</a>
 </h2>
@@ -64,6 +76,12 @@
 <p>官员表示，韩国泳联因为涉嫌腐败贪污，而被司法部门指派的检察官突击调查，据称包括一名高层在内的泳联人员已经被收押。</p>
 <p>
 	<small> ============== 9小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/interactive/2016/02/160217_googlehangout_chinaeconomy" target="bbc-mirror">视频讨论预告：中国经济新一年与G20峰会</a>
+</h2>
+<p>BBC中文网2月19日（周五）将举行谷歌环聊Google Hangout直播视频讨论会，就中国经济在新一年的机遇和挑战，以及就即将召开的杭州G20峰会前瞻进行探讨。</p>
+<p>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/interactive/2016/02/160217_googlehangout_chinaeconomy" target="bbc-mirror">视频节目预告：中国经济新一年与G20峰会</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_japan_elderly_ex-nursing_home_worker" target="bbc-mirror">日本养老院员工承认抛老人下楼致死</a>
 </h2>
 <p>东京郊外的神奈川县川崎市幸区一个私营养老院的23岁员工今井隼人涉嫌把3名老人从养老院高层抛下致死，周二（2月16日）被神奈川县警逮捕的新闻连日震撼着日本社会，人们议论纷纷。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160217_mental_health_season_hongkong_elderly_depression" target="bbc-mirror">特写：香港老人自杀率高 逾半数自杀者患上抑郁</a>
-</h2>
-<p>2007年的八月，一位名为梁巧的人瑞在家中自缢。老人清末出生，已107岁，曾经历风云变色的日子。她身体硬朗，四代同堂，平常生活快乐无忧。她自寻短见，令儿孙惊讶不已。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160217_taiwan_tsai_speech" target="bbc-mirror">蔡英文：“钓鱼台属于台湾”　促和平解决南海争议</a>
-</h2>
-<p>台湾总统当选人蔡英文回应李登辉“钓鱼台列屿不归属台湾”说法，表示“钓鱼台是属于台湾的”，并称这是民进党一向清楚的立场。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_china_un_right_reax" target="bbc-mirror">中国回应联合国批评：称李波不希望受到高度关注</a>
-</h2>
-<p>中国周三回应联合国周二对其侵害人权纪录的批评，称部分被拘捕的维权律师已承认犯下重大经济犯罪，亦称李波本人表示不希望受高度关注。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
