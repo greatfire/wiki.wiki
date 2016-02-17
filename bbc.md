@@ -39,7 +39,7 @@
 </h2>
 <p>洪慈庸是三年前在台湾轰动一时的洪仲丘事件中的受害者家属，这次代表新兴正当“时代力量”在台中市竞选立委并成功当选。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_vietnam_china_war_memorial" target="bbc-mirror">越南“民间”纪念中越战争37周年</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>中国周三回应联合国周二对其侵害人权纪录的批评，称部分被拘捕的维权律师已承认犯下重大经济犯罪，亦称李波本人表示不希望受高度关注。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160217_south_china_sea_chinese_missiles_paracels" target="bbc-mirror">中国：“有权在本国领土上部署必要防御设施”</a>
 </h2>
