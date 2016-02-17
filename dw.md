@@ -95,7 +95,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HwxY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：给外星人让路</a>
 </h2>
@@ -346,7 +346,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HwYu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港府吁学生认简体字 惹政治阴谋论</a>
 </h2>
