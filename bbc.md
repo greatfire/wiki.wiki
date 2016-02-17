@@ -51,7 +51,7 @@
 </h2>
 <p>官员表示，韩国泳联因为涉嫌腐败贪污，而被司法部门指派的检察官突击调查，据称包括一名高层在内的泳联人员已经被收押。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/interactive/2016/02/160217_googlehangout_chinaeconomy" target="bbc-mirror">视频节目预告：中国经济新一年与G20峰会</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>地球上最大的射电望远镜9月将在中国贵州竣工。近万名当地居民需要搬迁为寻找外星人的努力让路。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160217_fooc_mango" target="bbc-mirror">记者来鸿：文革中那阵奇怪的芒果疯</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>2007年的八月，一位名为梁巧的人瑞在家中自缢。老人清末出生，已107岁，曾经历风云变色的日子。她身体硬朗，四代同堂，平常生活快乐无忧。她自寻短见，令儿孙惊讶不已。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160217_taiwan_tsai_speech" target="bbc-mirror">蔡英文：“钓鱼台属于台湾”　促和平解决南海争议</a>
 </h2>
