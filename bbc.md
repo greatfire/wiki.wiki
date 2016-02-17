@@ -27,13 +27,13 @@
 </h2>
 <p>加利在1992年1月至1996年12月曾就任联合国秘书长一职，并在任内力主扩大联合国在国际维和行动中的作用。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_german_train_controller" target="bbc-mirror">调查定性慕尼黑列车对撞为“人祸”</a>
 </h2>
 <p>负责调查慕尼黑列车对撞事故的德国检察官称，调度员操作错误是造成惨案的主因。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_china_australia_south_sea" target="bbc-mirror">澳外长访华前双方已开始就南海争端争吵</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>美国总统奥巴马在白宫接见了前来访问的越南共产党总书记阮富仲，这是两国外交关系正常化二十年以来首次进行这样的会面；人权活动人士则聚集到白宫门外抗议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160216_coc_china_wuhan_huangshi" target="bbc-mirror">大家谈中国：“以死相逼”拷问亲情人伦</a>
 </h2>
