@@ -57,7 +57,7 @@
 </h2>
 <p>目前，没有人知道它的具体藏身地，但印度官员安抚人们说，不用害怕，称它可能逃到了国家公园。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_china_us_liuxiaobo" target="bbc-mirror">中国：以刘晓波命名广场将有“严重后果”</a>
 </h2>
