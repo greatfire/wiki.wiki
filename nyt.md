@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160217/c17boutros-ghali/" target="nyt-mirror">前联合国秘书长加利逝世，享年93岁</a>
+</h2>
+<p>联合国史上第六任秘书长布特罗斯·布特罗斯-加利周二逝世。他于90年代领导联合国度过动荡，是首位担任这一职务的非洲人和阿拉伯人。加利还担任过埃及外长。                Don Hogan Charles/The New York Times                1996年，布特罗斯-加利与下一任联合国秘书长科菲·安南。                                    Bill Foley/Associated Press                    布特罗斯-加利（右）在1977年被安瓦尔·萨达特（中）任命为外交部长。图为1980年，他们与...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160217/c17asianreact/" target="nyt-mirror">华裔警察过失杀人被定罪，美国亚裔鸣不平</a>
 </h2>
 <p>纽约华裔警官彼得·梁误杀一名黑人被判过失杀人罪名成立，引发了亚裔群体的普遍不满。他们认为，在美国警察暴力问题上，亚裔警官成了替罪羊，白人警察却不被追责。                Dave Sanders for The New York Times                43岁的曼迪·卢是曼哈顿华埠的一名发型师，她觉得梁警员的族裔身份影响了陪审团对他的裁决。                                    Dave Sanders for The New York Times                    布鲁克林日落公园内的小贩。布鲁克林亚裔人口众...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/real-estate/20151022/t16gh-ihh/" target="nyt-mirror">在巴黎置业的一些建议</a>
 </h2>
 <p>巴黎的房价只有纽约或伦敦的三分之一。最高的房地产价格出现在右岸的第八区，那里是汇聚了许多奢侈品商店与酒店的“金三角”地带。而且，巴黎对来自外国的买家没有限制。                Dmitry Kostyukov for The New York Times                                巴黎右岸的一套四居室公寓大约340万美元（约300万欧元，约合人民币1912万元）这套公寓在一栋1912年由建筑师Albert Sélonier设计的过渡时期新艺术风格的大厦二楼，该公寓将奥斯曼时期的拼花木地板、超高天花板和传统装饰板条与当时很前卫的几何设计元素混搭在...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160208/t16tagore/" target="nyt-mirror">泰戈尔作品翻译在中国掀起风波</a>
-</h2>
-<p>在泰戈尔诞辰155周年之际，中国首次出版由孟加拉语直接译为中文的《泰戈尔全集》。此前作家冯唐翻译的《飞鸟集》因其风格大胆，引发批评风暴，出版社只好将该书下架。                The New York Times                拉宾德拉纳特·泰戈尔与一尊厄恩斯特·杜里格制作的胸像（右）,1930年。                孟加拉语诗人、诺贝尔文学奖获得者拉宾德拉纳特·泰戈尔(Rabindranath Tagore)去世80多年后，在亚洲仍然拥有众多拥趸。在印度与孟加拉国以外，他的文学遗产或许在中国是被继承发扬得最好的，几十年来，他的作品一直在中学课本之中。...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
