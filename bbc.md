@@ -45,7 +45,7 @@
 </h2>
 <p>俄国断然否认有关俄军轰炸医院“战争犯罪”指称，坚持要求“拿出证据”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_taiwan_lee_teng-hui_book" target="bbc-mirror">李登辉钓鱼台言论被批“丧权辱国”</a>
 </h2>
