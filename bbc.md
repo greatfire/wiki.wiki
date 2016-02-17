@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/02/160217_focusonchina_china_economy" target="bbc-mirror">透视中国：经济“供给侧改革”会成功吗？</a>
+</h2>
+<p>中共中央经济工作会议提出“在适度扩大总需求的同时，着力加强供给侧结构性改革，实施相互配合的五大政策支柱”。“供给侧改革”随后成为中国各大媒体热议的关键次。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_korea_ksf_ms" target="bbc-mirror">体育反腐：韩国司法检察部门突击调查该国泳联</a>
 </h2>
 <p>官员表示，韩国泳联因为涉嫌腐败贪污，而被司法部门指派的检察官突击调查，据称包括一名高层在内的泳联人员已经被收押。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>BBC中文网2月19日（周五）将举行谷歌环聊Google Hangout直播视频讨论会，就中国经济在新一年的机遇和挑战，以及就即将召开的杭州G20峰会前瞻进行探讨。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160217_taiwan_hongciyong" target="bbc-mirror">专访洪慈庸：从新闻人物变成政治人物</a>
 </h2>
@@ -47,6 +53,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160217_press" target="bbc-mirror">中国寻找外星人的努力让地球村居民搬家</a>
+</h2>
+<p>地球上最大的射电望远镜9月将在中国贵州竣工。近万名当地居民需要搬迁为寻找外星人的努力让路。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160217_fooc_mango" target="bbc-mirror">记者来鸿：文革中那阵奇怪的芒果疯</a>
 </h2>
 <p>文革轰轰烈烈的当口，中国挂起一股奇特风潮。金芒果怎样走上神坛？如何为对毛泽东的个人崇拜助势？今天回想起来什么感觉？</p>
@@ -57,7 +69,7 @@
 </h2>
 <p>加拿大政府表示，在1980年至2012年间失踪或被谋杀的加拿大原住民女性数量，远比先前引述的1200人来得多。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_japan_elderly_ex-nursing_home_worker" target="bbc-mirror">日本养老院员工承认抛老人下楼致死</a>
 </h2>
@@ -82,6 +94,12 @@
 <p>中国周三回应联合国周二对其侵害人权纪录的批评，称部分被拘捕的维权律师已承认犯下重大经济犯罪，亦称李波本人表示不希望受高度关注。</p>
 <p>
 	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160217_south_china_sea_chinese_missiles_paracels" target="bbc-mirror">中国：“有权在本国领土上部署必要防御设施”</a>
+</h2>
+<p>中国称有权在本国领土上部署必要的防御设施。台湾国防部说，中国军方已在南海西沙群岛的永兴岛部署了地对空导弹。</p>
+<p>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160217_south_china_sea_chinese_missiles_paracels" target="bbc-mirror">台湾国防部：中国在永兴岛部署地对空导弹</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_china_australia_south_sea" target="bbc-mirror">澳外长访华前双方已开始就南海争端争吵</a>
 </h2>
 <p>中国外交部发言人洪磊在澳大利亚外交部长毕晓普抵达中国访问前夕发表谈话，批评了澳大利亚支持菲律宾把南海争端提交国际仲裁的立场。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_syria_russian_rejection" target="bbc-mirror">俄国断然否认轰炸医院“战争犯罪”指称</a>
-</h2>
-<p>俄国断然否认有关俄军轰炸医院“战争犯罪”指称，坚持要求“拿出证据”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_taiwan_lee_teng-hui_book" target="bbc-mirror">李登辉钓鱼台言论被批“丧权辱国”</a>
-</h2>
-<p>台湾前总统李登辉在最新出版的新书中重申，“钓鱼台列屿不归属台湾，这是毋庸置疑的事实。”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160216_video_india_leopard" target="bbc-mirror">视频：印度豹子咬伤6人被捕再次出逃</a>
-</h2>
-<p>目前，没有人知道它的具体藏身地，但印度官员安抚人们说，不用害怕，称它可能逃到了国家公园。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
