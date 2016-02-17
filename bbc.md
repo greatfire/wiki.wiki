@@ -33,7 +33,7 @@
 </h2>
 <p>尽管沙特阿拉伯和俄罗斯达成协议，在其他产油国也同意的情况下把原油产量冻结在1月份的水平，国际原油价格在星期二（2月16日）仍然出现较大幅下跌。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_world_boutros_dead" target="bbc-mirror">前任联合国秘书长布托斯·加利去世</a>
 </h2>
