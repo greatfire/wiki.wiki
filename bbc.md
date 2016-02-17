@@ -51,7 +51,7 @@
 </h2>
 <p>针对中国在永兴岛部署地对空导弹的媒体报道，美国国务卿克里表示，美方对中国日益将南海军事化深表忧虑。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_spain_china_bank_arrest" target="bbc-mirror">中国工行马德里分行遭搜查涉洗钱5人被拘</a>
 </h2>
