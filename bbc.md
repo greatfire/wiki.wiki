@@ -39,7 +39,7 @@
 </h2>
 <p>针对中国在永兴岛部署地对空导弹的媒体报道，美国国务卿克里表示，美方对中国日益将南海军事化深表忧虑。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_spain_china_bank_arrest" target="bbc-mirror">中国工行马德里分行遭搜查涉洗钱5人被拘</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>地球上最大的射电望远镜9月将在中国贵州竣工。近万名当地居民需要搬迁为寻找外星人的努力让路。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160217_press" target="bbc-mirror">英媒：中国寻找外星人让地球村居民搬家</a>
 </h2>
 <p>地球上最大的射电望远镜9月将在中国贵州竣工。近万名当地居民需要搬迁为寻找外星人的努力让路。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160217_fooc_mango" target="bbc-mirror">记者来鸿：文革中那阵奇怪的芒果疯</a>
 </h2>
