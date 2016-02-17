@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160217_hotdrinks_sugar" target="bbc-mirror">英国健康团体：市场上热饮的含糖量“惊人”</a>
+</h2>
+<p>英国团体“对糖采取行动”（Action on sugar）说，部分市面上出售的热饮，含糖量令人乍舌。一超大杯星巴克热研磨水果热饮的含糖量可达25茶匙。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_spain_china_bank" target="bbc-mirror">西班牙警方调查洗钱 中国工商银行被查</a>
 </h2>
 <p>周三（2月17日），西班牙警方在进行反洗钱调查时搜查了中国最大银行工商银行的马德里分行。</p>
@@ -33,13 +39,13 @@
 </h2>
 <p>苹果公司说，将对法院下令该公司协助联邦调查局解开圣伯纳迪诺枪击案嫌犯手机提出抗辩。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/02/160217_focusonchina_china_economy" target="bbc-mirror">透视中国：经济“供给侧改革”会成功吗？</a>
 </h2>
 <p>中共中央经济工作会议提出“在适度扩大总需求的同时，着力加强供给侧结构性改革，实施相互配合的五大政策支柱”。“供给侧改革”随后成为中国各大媒体热议的关键次。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_korea_ksf_ms" target="bbc-mirror">体育反腐：韩国司法检察部门突击调查该国泳联</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160217_south_china_sea_chinese_missiles_paracels" target="bbc-mirror">中国：“有权在本国领土上部署必要的防御设施”</a>
 </h2>
 <p>中国称有权在本国领土上部署必要的防御设施。台湾国防部说，中国军方已在南海西沙群岛的永兴岛部署了地对空导弹。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_oil_price" target="bbc-mirror">沙特俄国达成冻结原油产量稳定油价协议</a>
-</h2>
-<p>尽管沙特阿拉伯和俄罗斯达成协议，在其他产油国也同意的情况下把原油产量冻结在1月份的水平，国际原油价格在星期二（2月16日）仍然出现较大幅下跌。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
