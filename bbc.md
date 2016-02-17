@@ -51,7 +51,7 @@
 </h2>
 <p>中国外交部发言人洪磊在澳大利亚外交部长毕晓普抵达中国访问前夕发表谈话，批评了澳大利亚支持菲律宾把南海争端提交国际仲裁的立场。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_syria_russian_rejection" target="bbc-mirror">俄国断然否认轰炸医院“战争犯罪”指称</a>
 </h2>
