@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160217/cc17well-fatcats/" target="nyt-mirror">别担心，给猫节食不会让你“失宠”（英文）</a>
+</h2>
+<p>给自己发胖的猫节食是让许多猫主人烦恼不已的难题：它会因此而不再爱我了吗？但新的研究结果表明，猫并不会因为减肥这件事而心生不满。（中文网欢迎读者试译本文。）                                        超重的猫美雅。她的主人担心她不会喜欢节食的生活。                    摘要：为自己发胖的猫节食是让许多猫主人烦恼不已的难题：它会因此而不再爱我了吗？但新的研究结果表明，猫并不会因为减肥这件事而心生不满。相反，节食期间，很多猫会在被投喂后对主人表示出更多爱意。Maya has had a tough time slimming down. Afte...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160217/c17scotus/" target="nyt-mirror">斯卡利亚的反对意见：美国最高法院太精英化</a>
 </h2>
 <p>在去年关于同性婚姻的裁决中，大法官斯卡利亚撰写不同意见书。他认为，九位大法官在教育背景、职业经历和宗教信仰等方面长期趋同，最高法院缺乏多样性。                Larry Downing/Reuters                2010年，最高法院的诸位大法官。前排左起：克莱伦斯·托马斯、安东宁·斯卡利亚、首席大法官小约翰·G·罗伯茨、安东尼·M·肯尼迪、鲁思·拜德·金斯伯格。第二排：索尼娅·玛丽亚·索托马约尔、史蒂芬·G·布雷耶、小塞缪尔·A·阿利托、艾蕾娜·卡根。                华盛顿——安东宁·斯卡利亚(Antonin Scalia)大法官会希望奥巴马...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160215/t15cover-vangogh/" target="nyt-mirror">踏着梵高的足迹游欧洲</a>
 </h2>
 <p>本文作者踏上一段梵高之旅，足迹遍布位于比利时、荷兰和法国，探访这位著名画家故居。这些地方见证他艺术生涯和人生起落，也使人们得以一窥梵高画作在现实中的踪迹。                Alex Cretey-Systermans for The New York Times                法国普罗旺斯的圣雷米附近，梵高画作《红色葡萄园》中描绘的葡萄园，以及高耸而优雅的丝柏树。                                    Van Gogh Museum, Amsterdam                    文森特·梵高，《戴灰色毡帽的自画像》，1...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160215/t15wisconsin/" target="nyt-mirror">《制造谋杀犯》：电影人视角下的一起美国冤案</a>
-</h2>
-<p>纪录片《制造谋杀犯》的主人公艾佛里曾因为性侵蹲了18年监狱，但新的DNA证据表明作案者另有其人；无罪释放之后，他又因涉嫌谋杀被捕。观众相信，他再次遭受了不公。                Lauren Justice for The New York Times                Netflix的系列纪录片《制造谋杀犯》说的是威斯康星州马尼托瓦克县的艾佛里家的事。                                    Netflix                    《制造谋杀犯》导演莫伊拉·德莫和劳拉·里恰尔迪在拍片时与史蒂芬·艾佛里的母亲多洛雷斯·艾佛里交...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
