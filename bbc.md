@@ -21,7 +21,7 @@
 </h2>
 <p>国阿斯顿马丁汽车公司宣布将和中国乐视生态公司结盟，联合研发阿斯顿马丁RapidE概念车的一个实用版本。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160217_us_china_missiles" target="bbc-mirror">导弹风波：克里指中国日益将南海军事化</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>官员表示，韩国泳联因为涉嫌腐败贪污，而被司法部门指派的检察官突击调查，据称包括一名高层在内的泳联人员已经被收押。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/interactive/2016/02/160217_googlehangout_chinaeconomy" target="bbc-mirror">视频节目预告：中国经济新一年与G20峰会</a>
 </h2>
@@ -93,13 +93,13 @@
 </h2>
 <p>地球上最大的射电望远镜9月将在中国贵州竣工。近万名当地居民需要搬迁为寻找外星人的努力让路。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160217_press" target="bbc-mirror">英媒：中国寻找外星人让地球村居民搬家</a>
 </h2>
 <p>地球上最大的射电望远镜9月将在中国贵州竣工。近万名当地居民需要搬迁为寻找外星人的努力让路。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160217_fooc_mango" target="bbc-mirror">记者来鸿：文革中那阵奇怪的芒果疯</a>
 </h2>
