@@ -21,7 +21,7 @@
 </h2>
 <p>加拿大政府表示，在1980年至2012年间失踪或被谋杀的加拿大原住民女性数量，远比先前引述的1200人来得多。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_japan_elderly_ex-nursing_home_worker" target="bbc-mirror">日本养老院员工承认抛老人下楼致死</a>
 </h2>
