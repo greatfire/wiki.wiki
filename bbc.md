@@ -21,7 +21,7 @@
 </h2>
 <p>台湾总统当选人蔡英文回应李登辉“钓鱼台列屿不归属台湾”说法，表示“钓鱼台是属于台湾的”，并称这是民进党一向清楚的立场。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_china_un_right_reax" target="bbc-mirror">中国回应联合国批评：称李波不希望受到高度关注</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>尽管沙特阿拉伯和俄罗斯达成协议，在其他产油国也同意的情况下把原油产量冻结在1月份的水平，国际原油价格在星期二（2月16日）仍然出现较大幅下跌。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_world_boutros_dead" target="bbc-mirror">前任联合国秘书长布托斯·加利去世</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>负责调查慕尼黑列车对撞事故的德国检察官称，调度员操作错误是造成惨案的主因。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_china_australia_south_sea" target="bbc-mirror">澳外长访华前双方已开始就南海争端争吵</a>
 </h2>
