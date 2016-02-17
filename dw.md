@@ -17,6 +17,55 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hwdr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美F22隐形战机飞越韩国“示威”朝鲜</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据报道，4架美国隐形战机在8架美韩战机的护航下抵达平泽市（Pyeongtaek）附近的乌山（Osan）空军基地。该基地距朝韩边界仅70公里。</p>
+<p>
+这是朝鲜上月进行第四次核试验以来，华盛顿增强韩国军事防卫的最新举措。这四架隐形战机原本部署在日本冲绳。</p>
+<p>
+美国第7航空队指挥官欧肖内西中将（Terrence J. O'Shaughnessy）向记者表示，"此次使命展示了美韩联盟的力量以及两国维护朝鲜半岛稳定的决心。"</p>
+<p>
+他说，F22隐形战机是"全世界最强大的战机"，美国有着"不可动摇的保卫韩国的义务"。</p>
+<p>
+上个月，一架美国
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%9B%9E%E5%BA%94%E6%9C%9D%E9%B2%9C%E6%A0%B8%E8%AF%95%E9%AA%8C-%E6%B4%BE%E6%88%98%E6%9C%BA%E9%A3%9E%E8%B6%8A%E9%9F%A9%E5%9B%BD/a-18969770">B52轰炸机飞越韩国领空</a>，首次对朝鲜数天前的第四次核试验做出回应。</p>
+<p>
+本周一，美国"北卡罗莱号"潜艇抵达韩国釜山，与韩国海军一起展开联合军演。据韩联社报道，美国"斯坦尼斯号"核动力航母三月也将参加韩美年度军演。</p>
+<p>
+继核试验后，朝鲜2月7日发射一枚远程火箭。此举被认为违反了禁止朝鲜进行弹道导弹试验的联合国决议。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19053335/16718880" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16718880_404,00.jpg" alt="USS John C. Stennis" title="美国斯坦尼斯号核动力航母"></a>
+<p>美国"斯坦尼斯号"核动力航母</p>
+</div> <p>
+<b>韩美将磋商部署萨德系统</b></p>
+<p>
+韩国计划本周和美国就在韩国部署先进的美国导弹防御系统开始磋商。中国和俄罗斯警告说，这将影响东亚地区稳定。</p>
+<p>
+韩国和华盛顿国防部官员表示，鉴于朝鲜发展弹道导弹计划，显然有必要在韩国部署
+<a href="http://dw.com/zh/%E9%9F%A9%E5%9B%BD%E6%88%96%E5%85%81%E8%AE%B8%E7%BE%8E%E5%9B%BD%E9%83%A8%E7%BD%B2%E8%90%A8%E5%BE%B7%E5%AF%BC%E5%BC%B9%E9%98%B2%E5%BE%A1%E7%B3%BB%E7%BB%9F/a-19034873">战区高空区域防御系统THAAD</a>（也称萨德系统) 。</p>
+<p>
+美国国防部发言人库克（Peter Cook)本周二表示，"部署防御系统的这一举措可以加强地区安全。"</p>
+<p>
+中国亲官方的《环球时报》周三在社评中写道，如果韩国坚持部署萨德系统，中国将在东北亚方向部署更多突防能力更强的导弹，并对萨德系统进行能最高级别战略盯防。</p>
+<p>
+文章说，"对于美国，我们需捅破窗户纸说亮话，我们就认为萨德系统主要是冲中国来的，也认为它围绕半岛的其他军事部署很大一部分指向中国。中国的反应应当是全方位的，包括继续较大比例增加军费，加快战略导弹的研制和部署，增加先进导弹的数量，以维护中国可信的威慑力。 "</p>
+<p>
+韩国总统朴槿惠周二暗示将采取新的强硬措施打乱朝鲜的核武器计划，因为推进与朝鲜合作的努力不会带来任何结果。</p>
+<p>
+她同时呼吁通过一个"有力的决议，促使朝鲜发生切实转变"，暗示韩国可能会努力促使朝鲜出现政权更迭。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HwcN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民儿童将改变德国教育体制</a>
 </h2>
 <p>
@@ -915,91 +964,6 @@ rechts
 目前，欧盟内部的气氛非常敏感、紧张。据参与了内部磋商的布鲁塞尔外交官称，很多国家认为，德国现在必须做出让步，和欧盟中的多数国家表现出"团结一致"，并表示是德国总理默克尔敞开边境才导致问题加剧。</p>
 <p>
 在外长们争吵不休的同时，每天仍有约2000名新难民、移民进入欧盟。基社盟提出的德国每年20万难民的接收上限，在新年伊始的6周后就已经用掉了一半。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HvXI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲工人“急了”！ 不满中国钢铁倾销</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）布鲁塞尔警方估计，约有来自欧洲17个国家的5200名钢铁工人代表聚集在欧盟总部大楼前。他们要向欧盟委员会主席容克（Jean-Claude Juncker）表达欧洲钢铁工人的不满和愤怒。<br><br>
-组织者表示，数以千计的抗议者中还包括约1500名德国代表。他们指责中国厂商以低于生产成本的价格在欧洲市场倾销产品。要求欧盟不要承认中国市场经济地位，否则欧洲将丢失数以万计的岗位。<br><br>
-警方称，示威者沿途吹哨子和燃放爆竹，并在部分欧盟机构办事处按门铃。</p>
-<p>
-上周，欧盟委员会刚刚宣布对中国进口的三种钢材展开新的反倾销调查，以确保欧盟贸易公平交易，包括法、德、英、意大利、波兰、比利时和卢森堡——七国部长联合呼吁欧盟保障公平竞争条件，敦促欧盟注意钢铁业因倾销带来的经营困境。</p>
-<p>
-<b>欧洲院外游说集团担心工作岗位流失</b></p>
-<p>
-在中国的许多经济领域，毫无节制的原始资本主义都大行其道。而中国的富裕及经济增长目前则主要依靠大量的中小型企业，尤其是服务行业的私营企业。中国要在今后几十年内完成向消费型社会的转型，这些私营企业正是关键所在。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%89%BF%E8%AE%A4%E4%B8%AD%E5%9B%BD%E5%AE%8C%E5%85%A8%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E%E5%9C%B0%E4%BD%8D%E4%B8%8D%E4%BC%9A%E9%80%A0%E6%88%90%E5%A4%A7%E9%87%8F%E5%A4%B1%E4%B8%9A/a-19013093" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">承认中国完全市场经济地位不会造成大量失业</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E4%B8%AD%E4%B8%96%E8%B4%B8%E4%BA%89%E7%AB%AF-%E4%B8%AD%E5%9B%BD%E9%A6%96%E6%88%98%E9%A6%96%E8%83%9C/a-18988809" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧中世贸争端 中国首战首胜</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧盟对中国产钢铁紧固件实施反倾销制裁的做法被世界贸易组织否定。这不仅可以让中国反守为攻，要求欧盟赔偿，而且还能加速世贸组织承认中国市场经济地位的进程。 (19.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E4%B8%8B%E5%8D%8A%E5%B9%B4%E5%86%B3%E5%AE%9A%E6%98%AF%E5%90%A6%E7%BB%99%E4%BA%88%E4%B8%AD%E5%9B%BD%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E%E5%9C%B0%E4%BD%8D/a-18976069" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟下半年决定是否给予中国市场经济地位</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧盟首次就是否给予中国市场经济地位举行磋商。不过，决定预计将在下半年作出。欧盟制造业要求维持现状。 (13.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BB%99%E4%BA%88%E4%B8%AD%E5%9B%BD%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E%E5%9C%B0%E4%BD%8D%E6%AC%A7%E7%9B%9F%E5%B1%95%E5%BC%80%E8%BE%A9%E8%AE%BA/a-18970885" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">给予中国市场经济地位？欧盟展开辩论</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧盟将就今年12月是否给予中国市场经济地位开启辩论。欧盟的难题是：一方面要防止中国采取贸易报复行动，另一方面还要保护重要工业不受倾销产品的损害。 (11.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%A1%91%E5%BE%B7%E6%96%BD%E8%80%90%E5%BE%B7%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%88%90%E7%BB%A9%E4%B8%8E%E9%97%AE%E9%A2%98%E5%90%8C%E6%A0%B7%E4%BB%A4%E4%BA%BA%E6%83%8A%E5%8F%B9/a-17726310" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0"> 桑德施耐德：“中国的成绩与问题同样令人惊叹”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周三，首届德中经济论坛在科隆工商会举行。知名中国问题专家、德国外交政策研究所所长桑德施耐德就中国政府改革政策的目标和风险发表演讲。本台记者在会议期间对他进行专访。 (21.06.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E5%9C%A8%E5%8D%8E%E4%BC%81%E4%B8%9A%E9%9D%A2%E4%B8%B4%E6%9C%BA%E4%BC%9A%E4%B8%8D%E5%B9%B3%E7%AD%89/a-17322936" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“欧洲在华企业面临机会不平等”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧洲企业进入中国已有十个年头，建立了巨大产能。这些企业对今年11月中共三中全会的改革主张非常关注。德国之声就改革主张和经济壁垒问题，采访了欧盟商会中国地区的副主席萨克（Stefan Sack）。 (24.12.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>而大型企业集团的情况则大不相同：比如重工业、银行业和基础设施行业中，重要企业都是国有企业，或者受到国家控制。</p>
-<p>
-欧盟内部重要的经济界游说团体警告称：如果欧盟正式认可中国的市场经济地位，中国企业-其中恰恰包括得到国家补助的国有企业-就可以更为容易地进入欧洲市场。游说者们担心，得到补贴的中国产廉价商品将打击欧洲本地产品，并导致工作岗位流失。</p>
-<p>
-北京政府并不同意这样的说法。中国经济部发言人沈丹阳今年1月20日在谈到相关问题时表示，中国政府已经注意到，近期一些欧盟行业组织宣称如果承认中国的市场经济地位，会给当地的就业和经济发展带来"所谓的巨大负面影响"。中方认为，"这些观点仅代表部分行业利益，欧方全面客观的政策决定不能以此为依据。"</p>
-<p>
-<b>补贴"重灾区"：钢铁、太阳能电池和服装</b></p>
-<p>
-钢铁、太阳能电池和服装：这三大行业一向在欧洲被视为中国通过国家补贴的方式进行不公平廉价竞争的样板。中国的铁路工业在欧洲市场上也日益咄咄逼人，而这正是目前受到中国政府补贴最高的行业。</p>
-<p>
-欧盟委员会此前已经多次因"倾销"而对中国的钢铁产品征收惩罚性关税。最近一次是今年1月底，欧盟宣布向中国产高强度HFP钢筋产品征收9.2%至13%关税，为期半年。此外相关欧盟机构还在针对中国产品展开多项反倾销调查。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>

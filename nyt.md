@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160217/c17court/" target="nyt-mirror">奥巴马公开表态：将提名大法官继任者</a>
+</h2>
+<p>奥巴马第一次就大法官斯卡利亚逝世引发的政治斗争作出明确回应，称将根据宪法规则提名新的大法官。共和党反对，希望把提名工作留给下一任总统。                Eric Thayer for The New York Times                参议院司法委员会主席、艾奥瓦州的共和党人查尔斯·E·格拉斯利上月在艾奥瓦威尔顿。                加利福尼亚州兰乔米拉奇——奥巴马总统在周二表示，共和党人拿不出任何像样的理由来拒绝考虑最高法院候选人选，以填补上周末去世的大法官安东宁·斯卡利亚(Justice Antonin Scalia)留下的空缺。奥巴马还承诺将提名...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160217/c17chinaglacier/" target="nyt-mirror">新疆取缔冰川旅游，游客只能远观</a>
 </h2>
 <p>新疆自治区政府本月宣布，为遏制冰川加速消融的趋势，将禁止游客登上冰川。冰川旅游在新疆、甘肃、四川等地非常热门，目前尚未有其他地区宣布取缔。                Kevin Frayer/Getty Images                在西南省份四川的一座冰川口，游客摆出姿势拍照。四川尚未追随新疆的脚步去取缔冰川旅游。                                    Kevin Frayer/Getty Images                    四川省，游客在巨大的冰瀑底部。中国有4万6377条冰川，但冰川学家称，其中的许多条正在快速地消融。  ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160216/c16chinascalia/" target="nyt-mirror">在中国，斯卡利亚之死是一面镜子</a>
 </h2>
 <p>一位中国法官悼念斯卡利亚的万字长文在微信热传，法律界人士和普通民众对这位美国法官的评价反映了中国的现实：法官渴望更高的职业和社会地位，民众盼望司法公正。                Charles Rex Arbogast/Associated Press                                                    Didi Kirsten Tatlow                    位于北京的美国驻华大使馆降半旗，悼念周末去世的联邦最高法院大法官安东宁·斯卡利亚。                                       ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160216/c16syria/" target="nyt-mirror">叙利亚战局恶化，连累医院学校遭受空袭</a>
-</h2>
-<p>俄罗斯和土耳其在叙利亚战场上的冲突持续升级。库尔德人和阿拉伯叙利亚叛军的关系空前紧张。周一，空袭导致四所平民医院被毁，50人丧命，其中包括一些儿童。                Mujahed Abul Joud/Agence France-Presse — Getty Images                周一，叙利亚土耳其边境附近的阿扎兹市遭到空袭后，临时医院外的尸体。                黎巴嫩贝鲁特——周一，在叙利亚北部一片日趋混乱的战场上，战火眼看就要蔓延开来，瞬息万变的冲突局势令美国的盟友们彼此对抗，俄罗斯和土耳其这两个大国之间的对峙气氛也持续加剧。库尔德人领导的...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
