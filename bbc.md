@@ -21,7 +21,7 @@
 </h2>
 <p>中国周三回应联合国周二对其侵害人权纪录的批评，称部分被拘捕的维权律师已承认犯下重大经济犯罪，亦称李波本人表示不希望受高度关注。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160217_south_china_sea_chinese_missiles_paracels" target="bbc-mirror">台湾国防部：中国在永兴岛部署地对空导弹</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>俄国断然否认有关俄军轰炸医院“战争犯罪”指称，坚持要求“拿出证据”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_taiwan_lee_teng-hui_book" target="bbc-mirror">李登辉钓鱼台言论被批“丧权辱国”</a>
 </h2>
