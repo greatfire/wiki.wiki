@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160217/c17women/" target="nyt-mirror">希拉里女性角色不太吸引千禧世代美国人</a>
+</h2>
+<p>女权主义本是希拉里的竞选优势，但在30岁以下的选民面前，这种优势消失了。年轻一代享受着女权进步的成果，认为在一个后性别的时代，总统是不是女性已没那么重要。                Richard Perry/The New York Times                本月，希拉里·克林顿的支持者在新罕布什尔州曼彻斯特社区大学的一场集会上。                                    Mark Makela for The New York Times                    肯尼迪和宾夕法尼亚州立大学研究女性总统候选人所用言辞的传播学教授尼...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160217/c17boutros-ghali/" target="nyt-mirror">前联合国秘书长加利逝世，享年93岁</a>
 </h2>
 <p>联合国史上第六任秘书长布特罗斯·布特罗斯-加利周二逝世。他于90年代领导联合国度过动荡，是首位担任这一职务的非洲人和阿拉伯人。加利还担任过埃及外长。                Don Hogan Charles/The New York Times                1996年，布特罗斯-加利与下一任联合国秘书长科菲·安南。                                    Bill Foley/Associated Press                    布特罗斯-加利（右）在1977年被安瓦尔·萨达特（中）任命为外交部长。图为1980年，他们与...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160216/c16india/" target="nyt-mirror">印度大学生以煽动暴乱罪名被捕</a>
 </h2>
 <p>印度警方以在抗议活动上煽动暴乱为由，逮捕了新德里尼赫鲁大学的学生会主席库马尔。支持者称言论自由应受到保护，库马尔称被捕是因为他击败了右翼学生组织的候选人。                Altaf Qadri/Associated Press                周五，右翼政党人民党的学生成员对尼赫鲁大学的学生表示抗议，后者在本周早些时候公开表达了对死刑的反对。                新德里——一家新闻机构报道称，警方以煽动暴乱为由逮捕了一名学生会主席，这是印度一家高度政治化的大学近来一系列争议事件的最新一起。周二，也就是穆罕默德·阿夫扎尔(Mohammad Afzal)——...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/real-estate/20151022/t16gh-ihh/" target="nyt-mirror">在巴黎置业的一些建议</a>
-</h2>
-<p>巴黎的房价只有纽约或伦敦的三分之一。最高的房地产价格出现在右岸的第八区，那里是汇聚了许多奢侈品商店与酒店的“金三角”地带。而且，巴黎对来自外国的买家没有限制。                Dmitry Kostyukov for The New York Times                                巴黎右岸的一套四居室公寓大约340万美元（约300万欧元，约合人民币1912万元）这套公寓在一栋1912年由建筑师Albert Sélonier设计的过渡时期新艺术风格的大厦二楼，该公寓将奥斯曼时期的拼花木地板、超高天花板和传统装饰板条与当时很前卫的几何设计元素混搭在...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
