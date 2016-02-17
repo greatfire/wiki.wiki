@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_japan_elderly_ex-nursing_home_worker" target="bbc-mirror">日本养老院员工承认抛老人下楼致死</a>
+</h2>
+<p>东京郊外的神奈川县川崎市幸区一个私营养老院的23岁员工今井隼人涉嫌把3名老人从养老院高层抛下致死，周二（2月16日）被神奈川县警逮捕的新闻连日震撼着日本社会，人们议论纷纷。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160217_mental_health_season_hongkong_elderly_depression" target="bbc-mirror">特写：香港老人自杀率高 逾半数自杀者患上抑郁</a>
+</h2>
+<p>2007年的八月，一位名为梁巧的人瑞在家中自缢。老人清末出生，已107岁，曾经历风云变色的日子。她身体硬朗，四代同堂，平常生活快乐无忧。她自寻短见，令儿孙惊讶不已。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160217_taiwan_tsai_speech" target="bbc-mirror">蔡英文：“钓鱼台属于台湾”　促和平解决南海争议</a>
 </h2>
 <p>台湾总统当选人蔡英文回应李登辉“钓鱼台列屿不归属台湾”说法，表示“钓鱼台是属于台湾的”，并称这是民进党一向清楚的立场。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>加利在1992年1月至1996年12月曾就任联合国秘书长一职，并在任内力主扩大联合国在国际维和行动中的作用。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_german_train_controller" target="bbc-mirror">调查定性慕尼黑列车对撞为“人祸”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160216_uk_press" target="bbc-mirror">英媒：汇丰决定总部留在伦敦或触怒中国</a>
 </h2>
 <p>《每日电讯报》发表署名文章认为，汇丰这一决定可能会使各方都不高兴，其中包括中国政府，因此会削弱汇丰的政治资本。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160216_fooc_belarus_capital_minsk" target="bbc-mirror">记者来鸿：欧洲最后那个独裁国家</a>
-</h2>
-<p>乍看还不错。首都熠熠生辉，大教堂座无虚席，歌剧院富豪云集，邻里关系也算融洽。不过白俄罗斯并非浪漫王国，挑战官方思维？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_tailand_plead" target="bbc-mirror">曼谷爆炸案审判：两名维吾尔被告称无辜</a>
-</h2>
-<p>去年泰国首都曼谷爆炸案两名嫌疑人在法庭声称无辜。其中一名的辩护律师说，他的当事人遭受酷刑折磨屈打成招。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
