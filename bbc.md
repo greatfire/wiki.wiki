@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_china_un_right_reax" target="bbc-mirror">中国回应联合国批评：称李波不希望受到高度关注</a>
+</h2>
+<p>中国周三回应联合国周二对其侵害人权纪录的批评，称部分被拘捕的维权律师已承认犯下重大经济犯罪，亦称李波本人表示不希望受高度关注。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160217_south_china_sea_chinese_missiles_paracels" target="bbc-mirror">台湾国防部：中国在永兴岛部署地对空导弹</a>
+</h2>
+<p>台湾国防部发言人罗绍和少将周三对路透社证实，中国军方已在南海西沙群岛的永兴岛部署了地对空导弹。罗绍和表示，台湾国防部将“密切关注后续发展”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_oil_price" target="bbc-mirror">沙特俄国达成冻结原油产量稳定油价协议</a>
 </h2>
 <p>尽管沙特阿拉伯和俄罗斯达成协议，在其他产油国也同意的情况下把原油产量冻结在1月份的水平，国际原油价格在星期二（2月16日）仍然出现较大幅下跌。</p>
@@ -51,7 +63,7 @@
 </h2>
 <p>台湾前总统李登辉在最新出版的新书中重申，“钓鱼台列屿不归属台湾，这是毋庸置疑的事实。”</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160216_video_india_leopard" target="bbc-mirror">视频：印度豹子咬伤6人被捕再次出逃</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/02/160216_hkreview_new-year_hk-riot" target="bbc-mirror">香港观察：法治不彰  暴乱不止</a>
 </h2>
 <p>大年初一深夜在香港旺角街头发生的暴乱，显示了以政治诉求为目的的有组织犯罪已经形成。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_china_migrant_workers_children" target="bbc-mirror">中国政府新政策保障“留守儿童”福利</a>
-</h2>
-<p>中国政府出台新政策以保护父母在城市打工的农村“留守儿童”。据统计，中国各地大约有6100万名儿童被农民工父母“遗留”在家乡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_skorea_park_nkorea_diplomacy" target="bbc-mirror">朴槿惠施政演说：将积极展开对朝反制</a>
-</h2>
-<p>在朝鲜试射飞弹后，韩国政府宣布关闭开城工业区以作为报复，韩朝对峙持续升温。朴槿惠总统16日发表施政演说，以激烈措辞批判朝鲜，并强调若未能有效促使朝鲜发生变化，情势将更为险峻。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
