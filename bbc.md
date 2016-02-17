@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160217_falklands_fallon" target="bbc-mirror">英国防部长访福克兰称不会同阿根廷谈判</a>
+</h2>
+<p>法伦对福克兰群岛的访问是过去十多年英国国防大臣对英国靠近阿根廷的这片领土的首次访问。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160217_japan_china_missiles" target="bbc-mirror">导弹风波：日本称“严重关切”中国动向</a>
+</h2>
+<p>针对中国在西沙群岛部署导弹的报道，日本官员表示对中国动向严重关切，敦促中国切勿单方面改变南海现状。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_eu_uk_summit" target="bbc-mirror">欧盟峰会在即 图斯克称必须改革别无选择</a>
 </h2>
 <p>欧洲理事会主席图斯克说，欧盟改革谈判如果破裂“对于英国和欧盟都是一个失败，但对那些想分裂欧盟的人来说，这是胜利。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_turkey_blast" target="bbc-mirror">土耳其首都遭炸弹袭击28死逾60伤</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160217_press" target="bbc-mirror">英媒：中国寻找外星人让地球村居民搬家</a>
 </h2>
 <p>地球上最大的射电望远镜9月将在中国贵州竣工。近万名当地居民需要搬迁为寻找外星人的努力让路。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160217_fooc_mango" target="bbc-mirror">记者来鸿：文革中那阵奇怪的芒果疯</a>
-</h2>
-<p>文革轰轰烈烈的当口，中国挂起一股奇特风潮。金芒果怎样走上神坛？如何为对毛泽东的个人崇拜助势？今天回想起来什么感觉？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_canada_indigenous_women" target="bbc-mirror">加拿大失踪与被杀原住民女性“远高于先前数据”</a>
-</h2>
-<p>加拿大政府表示，在1980年至2012年间失踪或被谋杀的加拿大原住民女性数量，远比先前引述的1200人来得多。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
