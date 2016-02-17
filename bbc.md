@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/interactive/2016/02/160217_googlehangout_chinaeconomy" target="bbc-mirror">视频节目预告：中国经济新一年与G20峰会</a>
+</h2>
+<p>BBC中文网2月19日（周五）将举行谷歌环聊Google Hangout直播视频讨论会，就中国经济在新一年的机遇和挑战，以及就即将召开的杭州G20峰会前瞻进行探讨。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160217_taiwan_hongciyong" target="bbc-mirror">专访洪慈庸：从新闻人物变成政治人物</a>
 </h2>
 <p>洪慈庸是三年前在台湾轰动一时的洪仲丘事件中的受害者家属，这次代表新兴正当“时代力量”在台中市竞选立委并成功当选。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_us_vietnam_obama" target="bbc-mirror">白宫：奥巴马将于5月访问越南</a>
 </h2>
 <p>美国总统奥巴马在白宫接见了前来访问的越南共产党总书记阮富仲，这是两国外交关系正常化二十年以来首次进行这样的会面；人权活动人士则聚集到白宫门外抗议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160216_coc_china_wuhan_huangshi" target="bbc-mirror">大家谈中国：“以死相逼”拷问亲情人伦</a>
-</h2>
-<p>请不要让亲情在这场与物质获取的赛跑当中输掉，少一点类似的人间闹剧，让我们的社会多一点亲情的温暖！</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
