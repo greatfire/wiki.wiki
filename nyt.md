@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160218/cc18zhang/" target="nyt-mirror">在纽约画毛，克服文革障碍</a>
+</h2>
+<p>作为八十年代最早抵达纽约的艺术家之一，张宏图因“毛系列”引发广泛关注。采访中他谈到自己对毛泽东看法的转变，“六四”对他作品的影响，以及习时代与毛时代的共同点。                Queens Museum                《瓦片毛》(Tile Mao)来自他的“材料毛”(Material Mao)系列作品。                                                                                                Zhang Hongtu, via Queens Museum      ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160217/t17scifi/" target="nyt-mirror">虚拟现实技术向科幻小说借些灵感</a>
 </h2>
 <p>Oculus、索尼、HTC等一些最大的科技公司即将推介新一代虚拟现实产品。总的来说，人们将如何与虚拟世界互动仍是一个未知领域。这可能正是科幻小说的用武之地。                Ben Sklar for The New York Times                克莱因有关80年代纪念品的收藏。他说，80年代的文化影响了他的写作。                                    Ben Sklar for The New York Times                    《一级玩家》作者欧内斯特·克莱因。该书中大部分的行动都发生在名为“绿洲”...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160216/c16friedman/" target="nyt-mirror">社交媒体是破坏者还是创造者？</a>
 </h2>
 <p>社交媒体在过去几年推动了世界各地的民主革命，却也暴露出巨大缺陷：传播谣言和仇恨，扩大观念差距和政治分化，无法帮助建立政治新秩序。                Dylan Martinez/Reuters                2011年，瓦埃勒·古尼姆（中）在开罗的解放广场。他匿名创建的Facebook页面帮助发动了一场革命。                过去几年里，我们目睹了大量的“Facebook革命”，从“阿拉伯之春”到“占领华尔街”，再到伊斯坦布尔、基辅和香港的广场上发生的运动。对于这些运动，社交媒体都起到了推动作用。然而，一旦硝烟散尽，这些革命大多未能建立起任何可持续的政...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160216/c16japangdp/" target="nyt-mirror">日本经济再度负增长，安倍经济学受打击</a>
-</h2>
-<p>日本政府周一称，该国经济去年最后季度呈现1.4%的负增长，这是近三个季度中的第二次，下滑主要在消费、房地产投资等领域。安倍晋三主张货币贬值的振兴计划经受打击。                Kazuhiro Nogi/Agence France-Presse — Getty Images                东京的一家服装店。2015年的最后三个月，日本经济呈现负增长。包括个人消费、房地产投资和出口在内的多个产业萎缩。                日本政府在周一宣布，该国经济在2015年最后三个月呈现负增长，其萎缩幅度较专家此前依据全球经济增长迟滞的征兆所做的预期要更为严重。日本内...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
