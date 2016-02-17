@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160217_fooc_mango" target="bbc-mirror">记者来鸿：文革中那阵奇怪的芒果疯</a>
+</h2>
+<p>文革轰轰烈烈的当口，中国挂起一股奇特风潮。金芒果怎样走上神坛？如何为对毛泽东的个人崇拜助势？今天回想起来什么感觉？</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_canada_indigenous_women" target="bbc-mirror">加拿大失踪与被杀原住民女性“远高于先前数据”</a>
 </h2>
 <p>加拿大政府表示，在1980年至2012年间失踪或被谋杀的加拿大原住民女性数量，远比先前引述的1200人来得多。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>台湾总统当选人蔡英文回应李登辉“钓鱼台列屿不归属台湾”说法，表示“钓鱼台是属于台湾的”，并称这是民进党一向清楚的立场。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_china_un_right_reax" target="bbc-mirror">中国回应联合国批评：称李波不希望受到高度关注</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_china_un_rights" target="bbc-mirror">联合国人权专员呼吁中国当局释放律师</a>
 </h2>
 <p>联合国人权事务高级专员胡赛因呼吁中国当局释放逮捕的所有律师。他说，当局的镇压行动对中国公民社会将产生“重大影响”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160216_china_un_rights" target="bbc-mirror">联合国人权专员呼吁中国释放律师</a>
-</h2>
-<p>联合国人权事务高级专员胡赛因呼吁中国当局释放去年7月以来逮捕的所有律师。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
