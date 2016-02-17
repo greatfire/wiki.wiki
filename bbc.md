@@ -99,7 +99,7 @@
 </h2>
 <p>东京郊外的神奈川县川崎市幸区一个私营养老院的23岁员工今井隼人涉嫌把3名老人从养老院高层抛下致死，周二（2月16日）被神奈川县警逮捕的新闻连日震撼着日本社会，人们议论纷纷。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160217_mental_health_season_hongkong_elderly_depression" target="bbc-mirror">特写：香港老人自杀率高 逾半数自杀者患上抑郁</a>
 </h2>
