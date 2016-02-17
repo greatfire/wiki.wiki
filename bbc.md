@@ -27,7 +27,7 @@
 </h2>
 <p>英国团体“对糖采取行动”（Action on sugar）说，部分市面上出售的热饮，含糖量令人乍舌。一超大杯星巴克热研磨水果热饮的含糖量可达25茶匙。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_spain_china_bank" target="bbc-mirror">西班牙警方调查洗钱 中国工商银行被查</a>
 </h2>
@@ -75,15 +75,21 @@
 </h2>
 <p>百余名越南民众在河内参加了一场事先计划好的活动，纪念1979年越南与中国之间短暂但是血腥的战争。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_vietnam_china_war_memorial" target="bbc-mirror">越南“民间”纪念中越战争37周年 中国沉默</a>
 </h2>
 <p>百余名越南民众在河内参加了一场事先计划好的活动，纪念1979年越南与中国之间短暂但是血腥的战争。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160217_press" target="bbc-mirror">中国寻找外星人的努力让地球村居民搬家</a>
+</h2>
+<p>地球上最大的射电望远镜9月将在中国贵州竣工。近万名当地居民需要搬迁为寻找外星人的努力让路。</p>
+<p>
+	<small> ============== 9小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160217_press" target="bbc-mirror">英媒：中国寻找外星人让地球村居民搬家</a>
 </h2>
 <p>地球上最大的射电望远镜9月将在中国贵州竣工。近万名当地居民需要搬迁为寻找外星人的努力让路。</p>
 <p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160217_south_china_sea_chinese_missiles_paracels" target="bbc-mirror">中国：“有权在本国领土上部署必要防御设施”</a>
 </h2>
 <p>中国称有权在本国领土上部署必要的防御设施。台湾国防部说，中国军方已在南海西沙群岛的永兴岛部署了地对空导弹。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160217_south_china_sea_chinese_missiles_paracels" target="bbc-mirror">台湾国防部：中国在永兴岛部署地对空导弹</a>
-</h2>
-<p>台湾国防部发言人罗绍和少将周三对路透社证实，中国军方已在南海西沙群岛的永兴岛部署了地对空导弹。罗绍和表示，台湾国防部将“密切关注后续发展”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
