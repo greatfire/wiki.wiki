@@ -27,7 +27,7 @@
 </h2>
 <p>官员表示，韩国泳联因为涉嫌腐败贪污，而被司法部门指派的检察官突击调查，据称包括一名高层在内的泳联人员已经被收押。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/interactive/2016/02/160217_googlehangout_chinaeconomy" target="bbc-mirror">视频节目预告：中国经济新一年与G20峰会</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>地球上最大的射电望远镜9月将在中国贵州竣工。近万名当地居民需要搬迁为寻找外星人的努力让路。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160217_fooc_mango" target="bbc-mirror">记者来鸿：文革中那阵奇怪的芒果疯</a>
 </h2>
@@ -99,19 +99,19 @@
 </h2>
 <p>中国称有权在本国领土上部署必要的防御设施。台湾国防部说，中国军方已在南海西沙群岛的永兴岛部署了地对空导弹。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160217_south_china_sea_chinese_missiles_paracels" target="bbc-mirror">台湾国防部：中国在永兴岛部署地对空导弹</a>
 </h2>
 <p>台湾国防部发言人罗绍和少将周三对路透社证实，中国军方已在南海西沙群岛的永兴岛部署了地对空导弹。罗绍和表示，台湾国防部将“密切关注后续发展”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160217_south_china_sea_chinese_missiles_paracels" target="bbc-mirror">中国：“有权在本国领土上部署必要的防御设施”</a>
 </h2>
 <p>中国称有权在本国领土上部署必要的防御设施。台湾国防部说，中国军方已在南海西沙群岛的永兴岛部署了地对空导弹。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_oil_price" target="bbc-mirror">沙特俄国达成冻结原油产量稳定油价协议</a>
 </h2>
