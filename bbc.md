@@ -57,7 +57,7 @@
 </h2>
 <p>加利在1992年1月至1996年12月曾就任联合国秘书长一职，并在任内力主扩大联合国在国际维和行动中的作用。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160216_german_train_controller" target="bbc-mirror">调查定性慕尼黑列车对撞为“人祸”</a>
 </h2>
