@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_us_nkorea_obama" target="bbc-mirror">白宫：奥巴马总统签署法案加强制裁朝鲜</a>
+</h2>
+<p>美国总统奥巴马签署获国会参众两院通过的法案，加强制裁朝鲜，以回应朝鲜拒绝停止核武计划。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_pope_trump_mexico" target="bbc-mirror">特朗普促边界修墙 教皇批其反移民立场</a>
 </h2>
 <p>罗马天主教皇方济各对美国共和党总统候选人特朗普提出批评说，一个只考虑建墙而不是建桥的人，不是基督徒。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>中国万宝公司计划在今年5月份重启在缅甸一度有争议的莱比塘铜矿合资项目。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160218_apple_pay_in_china" target="bbc-mirror">Apple Pay登录中国 绑卡火爆致延迟</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>2014年11月底以无党籍身份当选为台北市长的柯文哲，自上任以来一直以特异独行的风格成为媒体关注的焦点，也为台湾政坛掀起了波澜。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_us_cuba_visit" target="bbc-mirror">美国总统奥巴马3月21日22日到古巴访问</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_ankara_blast_turkey_vows_retaliation" target="bbc-mirror">安卡拉爆炸案至少28人丧生：土耳其发誓报复</a>
 </h2>
 <p>土耳其总统埃尔多安誓言将对安卡拉市中心周三发生的汽车炸弹爆炸事件进行报复。这次爆炸造成至少28人丧生、61人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_us_china_parachute_kids" target="bbc-mirror">中国留美学生涉欺凌同学遭判6至13年监禁</a>
-</h2>
-<p>三名赴美国加州留学的中国学生涉嫌欺凌同学，遭美国法院判处6年至13年的有期徒刑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
