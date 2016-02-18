@@ -17,6 +17,44 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HxGj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国留美学生虐待同胞案宣判</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）去年3月，在美国就读高中的十几名中国学生因琐事先后绑架两名中国女同学到当地一个公园，并对她们进行了数小时凌虐，包括殴打、恐吓、扒光受害者衣服、用烟头烫伤乳头，强迫受害人吃沙子、剃掉受害者头发逼她吃掉等等。</p>
+<p>
+2月17日，美国一家法院对涉嫌凌虐绑架同学的其中3名中国留学生-翟云瑶、杨雨涵和章鑫磊分别判处13年、10年和6年徒刑。</p>
+<p>
+据美联社报道，三人在法庭上均对其行为道歉。翟云瑶在律师宣读的道歉书中写道："我希望我的所做所为不会给她们今后的人生带来伤害。"</p>
+<p>
+现年19岁的翟云瑶被控绑架、欺凌一名16岁的受害者。法院判其因绑架罪获刑八年、严重人身伤害罪获刑三年、攻击罪获刑一年，攻击导致的严重人身伤害获刑一年，共计13年。杨雨涵被判犯有绑架罪、攻击罪、使用暴力工具攻击罪，获刑十年。章鑫磊被判犯有绑架罪，获刑五年，攻击罪获刑一年，共计六年。</p>
+<p>
+此前，三名被告表示放弃上诉权利，检方也撤销起诉中的折磨罪。该罪最高可判终身监禁。</p>
+<p>
+<b>"小留学生"现象</b></p>
+<div class="picBox	
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,3037418_4,00.jpg" alt="USA Kriminalität Gewalt Erziehungslager für Jugendliche" title="美国少管所"><p>美国少管所</p>
+</div> 
+<p>
+近年来，中国家长送孩子独自去美国读高中，甚至初中的现象越来越普遍。许多孩子生活在寄宿家庭里。洛杉矶附近的圣盖博谷就生活着很多中国小留学生。翟云瑶在声明中说，远离父母对她的行为也产生了影响。"他们把我送到美国，为了让我有更好的生活，接受更好的教育。同时，我也拥有很多自由，太多自由。"她还写道，"在这里，我感到孤独和失落。我没有告诉我的父母，因为不想让他们担心。"</p>
+<p>
+杨雨涵表示，这起案子给"小留学生现象"敲响了警钟。她在一封由律师宣读的信中写道，中国家长是出于好意，但孩子在万里之遥缺乏管束，有太多自由，以致酿成悲剧。</p>
+<p>
+受害者周三没有出现在法庭上。检察官亚韦斯（Casey Jarvis）表示，受害人已经原谅了被告。"她是一个快乐的人，尽管她多次受伤。但她最终宽恕了他们。"</p>
+<p>
+据报道，除翟、张、杨三人外，警方在接到受害者报案后还将另外3人抓捕归案。其中一名16岁的少女和一名17岁的少年已被判进少管所接受改造。另一名20岁的男子受到绑架、折磨以及人身伤害指控并将受到法庭审判。</p>
+<p>
+调查人员表示，两起案件中其他涉案留学生据信已经离开美国。在法庭审理过程中，6名被告留学生中的一名学生家长还因涉嫌贿赂证人被抓。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HxG5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国工行马德里分行涉嫌洗钱 五人被捕</a>
 </h2>
 <p>
@@ -484,7 +522,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HwRY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“刘晓波广场”？ 北京盛怒 白宫否决</a>
 </h2>
@@ -1024,62 +1062,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HwIH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国去年购买全球一半的奢侈品</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国的经济增长在放缓。本周一（2月15日）中国刚刚公布了糟糕的外贸数据。不过与此同时，中国消费者购买豪华商品的热情却从未像现在这样高昂。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B4%A8%E9%87%8F%E5%A5%BD%E4%BB%B7%E4%B8%8D%E8%B4%B5-%E5%BE%B7%E5%9B%BD%E6%9C%8D%E9%A5%B0%E6%88%90%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%96%B0%E5%AE%A0/a-19004590" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">质量好、价不贵 德国服饰成中国人新宠</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>不仅德国的奶粉、刀具、汽车受到中国消费者的青睐，德国服饰在中国也越来越受欢迎。德国联邦外贸与投资署指出，尤其是注重质量上乘的中产阶级愿意购买中档价位的德国服装。 (26.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%B6%88%E8%B4%B9%E8%80%85%E7%A7%BB%E6%83%85%E5%9B%BD%E8%B4%A7/a-18951670" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国消费者移情国货 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国消费者正在发现国产货的好处，无论是服装、汽车还是电脑，中国制造的商品在赢得越来越多中国人的青睐。西方厂商如何才能应对这一情况？ (03.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%BB%A3%E8%B4%AD%E5%9C%A8%E7%81%B0%E8%89%B2%E5%9C%B0%E5%B8%A6%E7%9A%84%E6%81%90%E6%83%A7/a-18813611" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国代购：在“灰色地带”的恐惧</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国驻德国大使史明德有关“一些在德留学生不好好学习，天天买奶粉做代购。”的表态引起了公众的广泛注意。“留学生代购”，这个一直处于“灰色地带”的群体，成为了关注的焦点。 (28.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-位于上海的市场研究公司"财富品质"对此的调研统计显示，去年中国人为购买奢侈品花费资金约合1000亿欧元，购买的商品包括名贵汽车、手表、手袋、厨具以及音响设备。</p>
-<p>
-中国消费者已经离开只看名牌、疯狂购物的时代。财富品质发布的统计报告认为，今天的消费者有着与过去不同的消费观念。该报告的作者之一周婷女士说，"中国的消费者不再只关注名牌商标，对他们更重要的是商标所代表的品质以及它们的个性，即通过产品表现出自己的与众不同。"</p>
-<p>
-有钱就爱显摆，爱谈钱，这在中国依然如此，再平常不过。但如今中国的有钱人不愿只被看作富贵，他们也想表现出自己的格调。</p>
-<p>
-这一变化对名牌商品是个坏消息，但对一些产量较小的品牌却是好消息，后者也是德国的强项。周婷说，"我们清楚地看到，德国产的豪华手表和首饰十分抢手。它们的销售量都很小，所谓的小众产品，但却是尖端产品。"</p>
-<p>
-根据市场分析家的报道，全球奢侈品销售量的46%源于中国，需求不曾间断。周婷表示，虽然中国的经济形势并不乐观，但消费情绪却没有滑坡。"如果不是这样，就不会出现购买全球46%的豪华商品的现象。"她补充说，其中五分之四的豪华商品是在国外购买。</p>
-<p>
-中国游客在德国大量购买珠宝、厨具以及服装的趋势，今后只会有增无减，因为另一份调查结果显示，虽然中国的网店也已越来越多地销售进口产品，但问题是，中国消费者对他们仍然不够信任。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
