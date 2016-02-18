@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_eu_uk_summit_no_progress" target="bbc-mirror">欧盟峰会：改革方案谈判“未取得进展”</a>
+</h2>
+<p>英国首相卡梅伦试图说服欧盟国家领导人，希望他们在英国举行是否留在欧盟的全民公决之前同意他提出的改革建议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_us_nkorea_obama" target="bbc-mirror">白宫：奥巴马总统签署法案加强制裁朝鲜</a>
 </h2>
 <p>美国总统奥巴马签署获国会参众两院通过的法案，加强制裁朝鲜，以回应朝鲜拒绝停止核武计划。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160218_taiwan_comfort_women_museum" target="bbc-mirror">台湾将成立首座慰安妇纪念馆　</a>
 </h2>
 <p>关心慰安妇议题的人权团体台湾妇女救援基金会周三宣布，台湾首座慰安妇纪念馆将于3月8日妇女节挂牌，9月正式开幕。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_ankara_blast_turkey_vows_retaliation" target="bbc-mirror">安卡拉爆炸案至少28人丧生：土耳其发誓报复</a>
-</h2>
-<p>土耳其总统埃尔多安誓言将对安卡拉市中心周三发生的汽车炸弹爆炸事件进行报复。这次爆炸造成至少28人丧生、61人受伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
