@@ -99,7 +99,7 @@
 </h2>
 <p>三名赴美国加州留学的中国学生涉嫌欺凌同学，遭美国法院判处6年至13年的有期徒刑。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160218_south_china_sea_ruling_us_china" target="bbc-mirror">美国官员警告中国遵从南海问题国际仲裁</a>
 </h2>
