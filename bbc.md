@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160218_taiwan_comfort_women_museum" target="bbc-mirror">台湾将成立首座慰安妇纪念馆　</a>
+</h2>
+<p>关心慰安妇议题的人权团体台湾妇女救援基金会周三宣布，台湾首座慰安妇纪念馆将于3月8日妇女节挂牌，9月正式开幕。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_ankara_blast_turkey_vows_retaliation" target="bbc-mirror">安卡拉爆炸案至少28人丧生：土耳其发誓报复</a>
 </h2>
 <p>土耳其总统埃尔多安誓言将对安卡拉市中心周三发生的汽车炸弹爆炸事件进行报复。这次爆炸造成至少28人丧生、61人受伤。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_us_china_parachute_kids" target="bbc-mirror">中国留美学生涉欺凌同学遭判6至13年监禁</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160217_taiwan_hongciyong" target="bbc-mirror">专访洪慈庸：从新闻人物变成政治人物</a>
 </h2>
 <p>洪慈庸是三年前在台湾轰动一时的洪仲丘事件中的受害者家属，这次代表新兴正当“时代力量”在台中市竞选立委并成功当选。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_vietnam_china_war_memorial" target="bbc-mirror">越南“民间”纪念中越战争37周年</a>
-</h2>
-<p>百余名越南民众在河内参加了一场事先计划好的活动，纪念1979年越南与中国之间短暂但是血腥的战争。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
