@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160218/c18hongkong/" target="nyt-mirror">香港学生筹建政党，推动2047年分离公投</a>
+</h2>
+<p>学民思潮组织的领导黄之锋表示，将组建政党，用大约10年的时间推动公投，让选民决定是否在2047年从中国分裂。该组织的几名成员今年秋天将参加当地立法会选举。                Philippe Lopez/Agence France-Presse — Getty Images                黄之锋（左）和罗冠聪（中）去年8月在香港湾仔警署外。                香港——一群希望香港拥有更大自主权的年轻学生正在组建一个政党，希望参加今年的地方选举。对正在境内和多个分离主义运动作斗争的中国领导人来说，此事可能会令他们感到不安。“我们想要夺回我们的未来，”学民思...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160218/c18zimmer/" target="nyt-mirror">科学家发现尼安德特人携带人类DNA</a>
 </h2>
 <p>很多现代人类携带有尼安德特人的DNA，最新研究又发现，古代智人与尼安德特人的基因交流是双向的。10万年前，尼人的一支通过混种繁殖，获得了智人的DNA。                Bence Viola                距今至少5万年的一枚男性尼安德特人的趾骨。                1997年，科学家在化石中第一次发现了尼安德特人DNA的碎片。此后，他们从陆续出土的多块尼安德特人的骨头中提取了基因物质，乃至完整的基因组。他们的研究收获了一个惊人的发现：今天，在除了非洲人之外的人类身上，有1%到2%的DNA来自尼安德特人。这份基因遗产，是大约5万年前尼安德特人和欧亚人的...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160217/c17asianreact/" target="nyt-mirror">华裔警察过失杀人被定罪，美国亚裔鸣不平</a>
 </h2>
 <p>纽约华裔警官彼得·梁误杀一名黑人被判过失杀人罪名成立，引发了亚裔群体的普遍不满。他们认为，在美国警察暴力问题上，亚裔警官成了替罪羊，白人警察却不被追责。                Dave Sanders for The New York Times                43岁的曼迪·卢是曼哈顿华埠的一名发型师，她觉得梁警员的族裔身份影响了陪审团对他的裁决。                                    Dave Sanders for The New York Times                    布鲁克林日落公园内的小贩。布鲁克林亚裔人口众...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160217/c17zikaconspiracy/" target="nyt-mirror">兹卡病毒肆虐之地，阴谋论谣言满天飞</a>
-</h2>
-<p>随着兹卡疫情的扩散，南美主要疫区各种谣言也到处传播。在巴西，人们听说兹卡病毒是一家英国生物技术公司无意中制造的，一些阿根廷医生说，小头症源于一种杀虫剂。                Christophe Simon/Agence France-Presse — Getty Images                巴西萨尔瓦多的市政工人在上月进行烟熏消毒工作。                                    Victor Moriyama/Getty Images                    为抗击登革热而释放的转基因蚊子，被错误地认为是传播兹卡病毒的罪魁祸...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
