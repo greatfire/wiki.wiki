@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_us_china_parachute_kids" target="bbc-mirror">中国留美学生涉欺凌同学遭判6至13年监禁</a>
+</h2>
+<p>三名赴美国加州留学的中国学生涉嫌欺凌同学，遭美国法院判处6年至13年的有期徒刑。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160218_south_china_sea_ruling_us_china" target="bbc-mirror">美国官员警告中国遵从南海问题国际仲裁</a>
 </h2>
 <p>美国和欧盟星期三警告说，中国应当遵从国际仲裁法庭就菲律宾提出的与中国在南海主权争议问题上的裁决。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>欧洲理事会主席图斯克说，欧盟改革谈判如果破裂“对于英国和欧盟都是一个失败，但对那些想分裂欧盟的人来说，这是胜利。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_turkey_blast" target="bbc-mirror">土耳其首都遭炸弹袭击28死逾60伤</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_vietnam_china_war_memorial" target="bbc-mirror">越南“民间”纪念中越战争37周年 中国沉默</a>
 </h2>
 <p>百余名越南民众在河内参加了一场事先计划好的活动，纪念1979年越南与中国之间短暂但是血腥的战争。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160217_press" target="bbc-mirror">中国寻找外星人的努力让地球村居民搬家</a>
-</h2>
-<p>地球上最大的射电望远镜9月将在中国贵州竣工。近万名当地居民需要搬迁为寻找外星人的努力让路。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
