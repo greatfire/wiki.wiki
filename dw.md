@@ -110,7 +110,7 @@
 这些文件是在本周二，基什恰克的遗孀提出向国家纪念研究所出售有关情报人员“Bolek”秘密文件之后被曝光的。这位遗孀为此提出的要价是约2万欧元。<br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HxPj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其称已确认安卡拉爆炸案嫌疑人身份</a>
 </h2>
