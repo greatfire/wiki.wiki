@@ -81,13 +81,13 @@
 </h2>
 <p>美国总统奥巴马将在周四宣布他即将在3月21日与22日访问古巴。这次访问将在他几周内访问拉美期间展开。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_us_cuba_visit" target="bbc-mirror">美国总统奥巴马即将宣布访问古巴日期</a>
 </h2>
 <p>美国总统奥巴马将在周四宣布他不久即将访问古巴。这次访问将在他几周内访问拉美期间展开。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160218_fooc_italian_island_migrants" target="bbc-mirror">记者来鸿：被冷落的地中海度假天堂</a>
 </h2>
