@@ -64,7 +64,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HxFP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">周小川：央行不会把策略告诉投机商</a>
 </h2>
@@ -327,7 +327,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hx9P?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">情报机构称平壤正在准备针对韩国的袭击</a>
 </h2>
