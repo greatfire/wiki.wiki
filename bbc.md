@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_us_cuba_visit" target="bbc-mirror">美国总统奥巴马即将宣布访问古巴日期</a>
+</h2>
+<p>美国总统奥巴马将在周四宣布他不久即将访问古巴。这次访问将在他几周内访问拉美期间展开。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160218_taiwan_comfort_women_museum" target="bbc-mirror">台湾将成立首座慰安妇纪念馆　</a>
 </h2>
 <p>关心慰安妇议题的人权团体台湾妇女救援基金会周三宣布，台湾首座慰安妇纪念馆将于3月8日妇女节挂牌，9月正式开幕。</p>
@@ -33,13 +39,13 @@
 </h2>
 <p>三名赴美国加州留学的中国学生涉嫌欺凌同学，遭美国法院判处6年至13年的有期徒刑。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160218_south_china_sea_ruling_us_china" target="bbc-mirror">美国官员警告中国遵从南海问题国际仲裁</a>
 </h2>
 <p>美国和欧盟星期三警告说，中国应当遵从国际仲裁法庭就菲律宾提出的与中国在南海主权争议问题上的裁决。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160217_falklands_fallon" target="bbc-mirror">英国防部长访福克兰称不会同阿根廷谈判</a>
 </h2>
@@ -119,21 +125,15 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/02/160218_tw_letter_taipei_gate" target="bbc-mirror">台湾来鸿：历尽沧桑台北北门城楼见天光</a>
+</h2>
+<p>在农历新年也就是春节期间，台北市政府拆除了横跨忠孝西路至中华路北侧的北门高架桥，民众有的叫好，有的则是看衰。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/interactive/2016/02/160217_googlehangout_chinaeconomy" target="bbc-mirror">视频讨论预告：中国经济新一年与G20峰会</a>
 </h2>
 <p>BBC中文网2月19日（周五）将举行谷歌环聊Google Hangout直播视频讨论会，就中国经济在新一年的机遇和挑战，以及就即将召开的杭州G20峰会前瞻进行探讨。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/interactive/2016/02/160217_googlehangout_chinaeconomy" target="bbc-mirror">视频节目预告：中国经济新一年与G20峰会</a>
-</h2>
-<p>BBC中文网2月19日（周五）将举行谷歌环聊Google Hangout直播视频讨论会，就中国经济在新一年的机遇和挑战，以及就即将召开的杭州G20峰会前瞻进行探讨。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160217_taiwan_hongciyong" target="bbc-mirror">专访洪慈庸：从新闻人物变成政治人物</a>
-</h2>
-<p>洪慈庸是三年前在台湾轰动一时的洪仲丘事件中的受害者家属，这次代表新兴正当“时代力量”在台中市竞选立委并成功当选。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

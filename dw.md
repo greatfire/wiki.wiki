@@ -160,7 +160,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hx9P?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">情报机构称平壤正在准备针对韩国的袭击</a>
 </h2>
