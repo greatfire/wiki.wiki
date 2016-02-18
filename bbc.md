@@ -21,7 +21,7 @@
 </h2>
 <p>美国和欧盟星期三警告说，中国应当遵从国际仲裁法庭就菲律宾提出的与中国在南海主权争议问题上的裁决。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160217_falklands_fallon" target="bbc-mirror">英国防部长访福克兰称不会同阿根廷谈判</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>国阿斯顿马丁汽车公司宣布将和中国乐视生态公司结盟，联合研发阿斯顿马丁RapidE概念车的一个实用版本。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160217_us_china_missiles" target="bbc-mirror">导弹风波：克里指中国日益将南海军事化</a>
 </h2>
