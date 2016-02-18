@@ -21,13 +21,13 @@
 </h2>
 <p>三名赴美国加州留学的中国学生涉嫌欺凌同学，遭美国法院判处6年至13年的有期徒刑。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160218_south_china_sea_ruling_us_china" target="bbc-mirror">美国官员警告中国遵从南海问题国际仲裁</a>
 </h2>
 <p>美国和欧盟星期三警告说，中国应当遵从国际仲裁法庭就菲律宾提出的与中国在南海主权争议问题上的裁决。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160217_falklands_fallon" target="bbc-mirror">英国防部长访福克兰称不会同阿根廷谈判</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>国阿斯顿马丁汽车公司宣布将和中国乐视生态公司结盟，联合研发阿斯顿马丁RapidE概念车的一个实用版本。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160217_us_china_missiles" target="bbc-mirror">导弹风波：克里指中国日益将南海军事化</a>
 </h2>
 <p>针对中国在永兴岛部署地对空导弹的媒体报道，美国国务卿克里表示，美方对中国日益将南海军事化深表忧虑。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_spain_china_bank_arrest" target="bbc-mirror">中国工行马德里分行遭搜查涉洗钱5人被拘</a>
 </h2>
