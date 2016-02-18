@@ -140,7 +140,7 @@
 </h2>
 <p>纽约华裔警官彼得·梁误杀一名黑人被判过失杀人罪名成立，引发了亚裔群体的普遍不满。他们认为，在美国警察暴力问题上，亚裔警官成了替罪羊，白人警察却不被追责。                Dave Sanders for The New York Times                43岁的曼迪·卢是曼哈顿华埠的一名发型师，她觉得梁警员的族裔身份影响了陪审团对他的裁决。                                    Dave Sanders for The New York Times                    布鲁克林日落公园内的小贩。布鲁克林亚裔人口众...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160217/c17zikaconspiracy/" target="nyt-mirror">兹卡病毒肆虐之地，阴谋论谣言满天飞</a>
 </h2>
