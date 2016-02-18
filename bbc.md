@@ -75,7 +75,7 @@
 </h2>
 <p>中国万宝公司计划在今年5月份重启在缅甸一度有争议的莱比塘铜矿合资项目。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160218_apple_pay_in_china" target="bbc-mirror">Apple Pay登录中国 绑卡火爆致延迟</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>韩国最高情治单位国家情报院(国情院)18日上午在国会中称，掌握到朝鲜领袖金正恩指示准备对韩发动恐怖行动的情资，总统府青瓦台则要求尽速制订《恐怖行为防止法》，却引发正反攻防。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160218_coc_china_zhang_jinbiao" target="bbc-mirror">大家谈中国：“我们为何支持好人“求表扬”</a>
 </h2>
