@@ -21,7 +21,13 @@
 </h2>
 <p>美国总统奥巴马将在周四宣布他不久即将访问古巴。这次访问将在他几周内访问拉美期间展开。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160218_fooc_italian_island_migrants" target="bbc-mirror">记者来鸿：被冷落的地中海度假天堂</a>
+</h2>
+<p>兰佩杜萨。大批衣衫破烂的难民，无数全副武装的警察。一些当地人慨叹，此情此景俨如“法西斯死灰复燃”。谁想来这儿放松？</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160218_taiwan_comfort_women_museum" target="bbc-mirror">台湾将成立首座慰安妇纪念馆　</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/02/160218_tw_letter_taipei_gate" target="bbc-mirror">台湾来鸿：历尽沧桑台北北门城楼见天光</a>
 </h2>
 <p>在农历新年也就是春节期间，台北市政府拆除了横跨忠孝西路至中华路北侧的北门高架桥，民众有的叫好，有的则是看衰。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/interactive/2016/02/160217_googlehangout_chinaeconomy" target="bbc-mirror">视频讨论预告：中国经济新一年与G20峰会</a>
-</h2>
-<p>BBC中文网2月19日（周五）将举行谷歌环聊Google Hangout直播视频讨论会，就中国经济在新一年的机遇和挑战，以及就即将召开的杭州G20峰会前瞻进行探讨。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
