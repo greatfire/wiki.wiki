@@ -27,7 +27,7 @@
 </h2>
 <p>美国总统奥巴马签署获国会参众两院通过的法案，加强制裁朝鲜，以回应朝鲜拒绝停止核武计划。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_pope_trump_mexico" target="bbc-mirror">特朗普促边界修墙 教皇批其反移民立场</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>周四英国主流媒体继续关注中国在南海部署防空导弹，此外也报道了中国国企神华集团投资澳大利亚煤矿可能出问题。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160218_japan_g20" target="bbc-mirror">日本央行行长呼吁G20协调行动应对动荡</a>
 </h2>
