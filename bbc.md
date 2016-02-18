@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_iraq_speicher_sentences" target="bbc-mirror">伊拉克大屠杀事件 涉案40人被判死刑</a>
+</h2>
+<p>伊拉克法院判处涉嫌杀害1700名政府军新兵的40名罪犯死刑。“伊斯兰国”武装在2014年在一个占领的军营里实施了大屠杀。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_japan_vietnam_defence" target="bbc-mirror">南海局势紧张 日本P-3C在越南演练</a>
+</h2>
+<p>日本海上自卫队在截至18日的3天内向越南中部岘港派遣了2架P-3C巡逻机，与越南海军联合实施了海上搜索桌面演练。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_philippines_china_military" target="bbc-mirror">菲律宾总统阿基诺：没有计划武装对抗中国</a>
 </h2>
 <p>菲律宾总统阿基诺三世表示，虽然在有争议的南海地区局势紧张升级，但没有扩充军备的计划。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160217_falklands_fallon" target="bbc-mirror">英国防部长访福克兰称不会同阿根廷谈判</a>
 </h2>
 <p>法伦对福克兰群岛的访问是过去十多年英国国防大臣对英国靠近阿根廷的这片领土的首次访问。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160217_japan_china_missiles" target="bbc-mirror">导弹风波：日本称“严重关切”中国动向</a>
-</h2>
-<p>针对中国在西沙群岛部署导弹的报道，日本官员表示对中国动向严重关切，敦促中国切勿单方面改变南海现状。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_eu_uk_summit" target="bbc-mirror">欧盟峰会在即 图斯克称必须改革别无选择</a>
-</h2>
-<p>欧洲理事会主席图斯克说，欧盟改革谈判如果破裂“对于英国和欧盟都是一个失败，但对那些想分裂欧盟的人来说，这是胜利。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
