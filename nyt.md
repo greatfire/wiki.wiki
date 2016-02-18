@@ -134,7 +134,7 @@
 </h2>
 <p>联合国史上第六任秘书长布特罗斯·布特罗斯-加利周二逝世。他于90年代领导联合国度过动荡，是首位担任这一职务的非洲人和阿拉伯人。加利还担任过埃及外长。                Don Hogan Charles/The New York Times                1996年，布特罗斯-加利与下一任联合国秘书长科菲·安南。                                    Bill Foley/Associated Press                    布特罗斯-加利（右）在1977年被安瓦尔·萨达特（中）任命为外交部长。图为1980年，他们与...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160217/c17asianreact/" target="nyt-mirror">华裔警察过失杀人被定罪，美国亚裔鸣不平</a>
 </h2>
