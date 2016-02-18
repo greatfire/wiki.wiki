@@ -21,7 +21,7 @@
 </h2>
 <p>罗马天主教皇方济各对美国共和党总统候选人特朗普提出批评说，一个只考虑建墙而不是建桥的人，不是基督徒。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_poland_politics_walesa" target="bbc-mirror">瓦文萨再次否认曾与波共秘密警察合作</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>英国首相卡梅伦到布鲁塞尔参加决定欧盟是否接受英国改革提案的峰会，这也将对英国是否留在欧盟造成影响。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_myanmar_china" target="bbc-mirror">中国公司计划重启缅甸莱比塘铜矿项目</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>兰佩杜萨。大批衣衫破烂的难民，无数全副武装的警察。一些当地人慨叹，此情此景俨如“法西斯死灰复燃”。谁想来这儿放松？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160218_taiwan_comfort_women_museum" target="bbc-mirror">台湾将成立首座慰安妇纪念馆　</a>
 </h2>
