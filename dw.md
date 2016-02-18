@@ -135,7 +135,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HxFP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">周小川：央行不会把策略告诉投机商</a>
 </h2>
