@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_ankara_blast_turkey_vows_retaliation" target="bbc-mirror">安卡拉爆炸案至少28人丧生：土耳其发誓报复</a>
+</h2>
+<p>土耳其总统埃尔多安誓言将对安卡拉市中心周三发生的汽车炸弹爆炸事件进行报复。这次爆炸造成至少28人丧生、61人受伤。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_us_china_parachute_kids" target="bbc-mirror">中国留美学生涉欺凌同学遭判6至13年监禁</a>
 </h2>
 <p>三名赴美国加州留学的中国学生涉嫌欺凌同学，遭美国法院判处6年至13年的有期徒刑。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>土耳其首都安卡拉市中心发生爆炸，军方指袭击是针对军方车辆，爆炸使多辆汽车起火。暂时未有组织宣布对事件负责。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_uk_china_electric_car" target="bbc-mirror">阿斯顿马丁和乐视宣布结盟生产电动汽车</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_vietnam_china_war_memorial" target="bbc-mirror">越南“民间”纪念中越战争37周年</a>
-</h2>
-<p>百余名越南民众在河内参加了一场事先计划好的活动，纪念1979年越南与中国之间短暂但是血腥的战争。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_vietnam_china_war_memorial" target="bbc-mirror">越南“民间”纪念中越战争37周年 中国沉默</a>
 </h2>
 <p>百余名越南民众在河内参加了一场事先计划好的活动，纪念1979年越南与中国之间短暂但是血腥的战争。</p>
 <p>
