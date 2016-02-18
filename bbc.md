@@ -27,7 +27,7 @@
 </h2>
 <p>针对中国在西沙群岛部署导弹的报道，日本官员表示对中国动向严重关切，敦促中国切勿单方面改变南海现状。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_eu_uk_summit" target="bbc-mirror">欧盟峰会在即 图斯克称必须改革别无选择</a>
 </h2>
@@ -69,13 +69,13 @@
 </h2>
 <p>周三（2月17日），西班牙警方在进行反洗钱调查时搜查了中国最大银行工商银行的马德里分行。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_spain_china_bank" target="bbc-mirror">西班牙警方调查洗钱案 中国工商银行被查</a>
 </h2>
 <p>周三（2月17日），西班牙警方在进行反洗钱调查时搜查了中国最大银行工商银行的马德里分行。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_us_fbi_apple" target="bbc-mirror">苹果拒从美国法庭命令解开枪击案嫌犯手机</a>
 </h2>
