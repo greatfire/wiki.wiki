@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160218_japan_g20" target="bbc-mirror">日本央行行长呼吁G20协调行动应对动荡</a>
+</h2>
+<p>日本央行行长黑田东彦周四说，20国集团（G20）必须根据需要采取协同政策行动，以减轻金融市场动荡对全球经济造成的负面影响。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160218_tw_kewenze_taibei_ngate" target="bbc-mirror">观察：“柯文哲现象”与台湾政坛新貌</a>
+</h2>
+<p>2014年11月底以无党籍身份当选为台北市长的柯文哲，自上任以来一直以特异独行的风格成为媒体关注的焦点，也为台湾政坛掀起了波澜。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_us_cuba_visit" target="bbc-mirror">美国总统奥巴马即将宣布访问古巴日期</a>
 </h2>
 <p>美国总统奥巴马将在周四宣布他不久即将访问古巴。这次访问将在他几周内访问拉美期间展开。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/02/160217_focusonchina_china_economy" target="bbc-mirror">透视中国：经济“供给侧改革”会成功吗？</a>
 </h2>
 <p>中共中央经济工作会议提出“在适度扩大总需求的同时，着力加强供给侧结构性改革，实施相互配合的五大政策支柱”。“供给侧改革”随后成为中国各大媒体热议的关键次。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_korea_ksf_ms" target="bbc-mirror">体育反腐：韩国司法检察部门突击调查该国泳联</a>
-</h2>
-<p>官员表示，韩国泳联因为涉嫌腐败贪污，而被司法部门指派的检察官突击调查，据称包括一名高层在内的泳联人员已经被收押。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/02/160218_tw_letter_taipei_gate" target="bbc-mirror">台湾来鸿：历尽沧桑台北北门城楼见天光</a>
-</h2>
-<p>在农历新年也就是春节期间，台北市政府拆除了横跨忠孝西路至中华路北侧的北门高架桥，民众有的叫好，有的则是看衰。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

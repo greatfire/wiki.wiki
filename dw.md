@@ -17,6 +17,77 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HxG5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国工行马德里分行涉嫌洗钱 五人被捕</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%8A%95%E8%B5%84%E6%AC%A7%E6%B4%B2%E5%8F%B2%E4%B8%8A%E6%9C%80%E9%AB%98%E4%B8%83%E6%88%90%E6%98%AF%E5%9B%BD%E4%BC%81/a-19050501" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国投资欧洲史上最高！七成是国企</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>一份有关中国对欧投资的的最新调查报告显示，中国将越来越多的资金投向欧洲市场，并将此作为一个"政治杠杆"。去年中国向欧洲投资的200亿欧元中，70%的投资来自国企。 (15.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E8%AD%A6%E6%96%B9%E9%87%8D%E6%8B%B3%E6%89%93%E5%87%BB%E5%8D%8E%E4%BA%BA%E7%8A%AF%E7%BD%AA%E5%9B%A2%E4%BC%99/a-18448380" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧洲警方重拳打击华人犯罪团伙</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧洲刑警组织和西班牙警方联手，向西班牙当地的一个华人犯罪团伙发起突然袭击，逮捕了数十名华人，并收缴查没了大量赃款赃物。这已经不是西班牙警方第一次拿华人犯罪团伙“开刀”。
+(13.05.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%A5%BF%E7%8F%AD%E7%89%99%E8%AD%A6%E6%96%B9%E9%80%AE%E6%8D%9580%E5%90%8D%E4%B8%AD%E5%9B%BD%E4%BA%BA%E8%B4%A9%E5%AD%90/a-18427810" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">西班牙警方逮捕80名中国人贩子</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>西班牙警方周一通报称逮捕了80名人口贩卖嫌疑人。他们被指控将中国难民偷渡至欧洲以及北美。通报中还称，每名中国偷渡者都必须向人贩子交纳2万欧元。 (04.05.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+(德国之声中文网)根据欧洲刑警组织的通报，搜查发生在周三(2月17日)中午时分。100多名西班牙警察在反腐特别检察院的支持下，持法庭搜查令对工行马德里分行进行了搜查。随后将总经理、副总经理、部门经理等5名高层负责人逮捕。西班牙税务部门、警方以及欧洲刑警组织的调查显示，工行马德里分行涉嫌卷入了一个犯罪团伙的资金往来。西班牙内政部称，该团伙通过马德里分行进行资金操作，并将钱转往中国；涉嫌汇款的总额高达4000万欧元，但工行并没有对资金的来源进行仔细审查。</p>
+<p>
+欧洲刑警组织还表示，此次搜查行动是去年5月打击西班牙华商涉嫌洗钱、走私、偷漏税、有组织犯罪行为的后续。在去年5月的针对西班牙华商的行动中，有30多人被捕。</p>
+<p>
+<b>工行：坚持依法合规经营</b></p>
+<p>
+中国工商银行一名位于北京的发言人对外表示，马德里分行正在积极配合调查。"严格执行反洗钱规定，严格坚持依法合规经营，是我们一直坚持的基本经营管理原则。"工行还透露，目前马德里分行已经恢复正常营业。</p>
+<p>
+中国驻马德里大使馆也发表声明称，中国政府一贯要求驻外中资企业严格遵守中国和驻在国法律法规，进行合法经营；"据我们掌握的情况，驻西班牙的中资机构都做到了这一点。"大使馆还表示，使馆暂未收到西班牙官方主管部门有关此事的任何情况通报。</p>
+<p>
+中国外交部发言人洪磊周四(2月18日)则表示，中西关系发展势头良好。同时他还希望西班牙方面能"切实依法、公正处理有关问题，切实保障在西中国企业和人员的合法权利，切实维护中西关系良好发展局面"。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19055705/19055758" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19055758_401,00.jpg" alt="Spanien Madrid Logo Chinesische Bank Straße im Hintergrund"></a>
+
+</div> <p>
+<b>中资银行"还不算最坏"</b></p>
+<p>
+近年来，中资银行已经数次卷入洗钱指控。就在去年6月，意大利佛罗伦萨检察院指控一华人犯罪团伙通过中国银行米兰分行走私资金。去年7月，美联储指出中国建设银行在反洗钱工作方面存在缺陷。</p>
+<p>
+一名供职于中国四大银行之一伦敦分支机构的经理人表示，由于中资银行迈入海外市场的时间并不长，因此这些反洗钱指控可能会对银行的声誉造成不良影响。</p>
+<p>
+但是，业内分析人士则认为，和国外同行相比，中资银行并不算是最为恶劣的规则破坏者。安永咨询的合伙人怀特曼(Mark Wightman)说："和其他因涉嫌洗钱而被处罚的金融机构相比，中国的银行在榜单上根本排不上号，尽管它们被要求采取措施加强监管。"怀特曼还指出，随着旨在促成全球税务信息自动交换的《共同申报准则》(CRS)于今年生效，全球各银行在反洗钱领域将会面临更为严格的监管。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HxFx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">说走就走 奥巴马将于3月访问古巴</a>
 </h2>
 <p>
@@ -1009,40 +1080,6 @@ rechts
 中国游客在德国大量购买珠宝、厨具以及服装的趋势，今后只会有增无减，因为另一份调查结果显示，虽然中国的网店也已越来越多地销售进口产品，但问题是，中国消费者对他们仍然不够信任。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HwFn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴伐利亚火车相撞事故属“人为失误”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）针对一周前造成11人丧生、80余人受伤的巴伐利亚埃贝林（Bad Aibling）火车相撞事故，巴伐利亚检方和警方在周二（2月16日）下午举行新闻发布会，表示事故并非技术问题，而是"人为失误"造成的。</p>
-<p>
-上周二（2月9日）清晨，巴伐利亚南部靠近奥地利的边境地区埃贝林（Bad Aibling）发生严重的火车相撞事故。死者中包括两列火车的司机，其中一名司机还带了一名正在培训的学徒。</p>
-<p>
-根据调查，两列火车在单轨铁路上以高速迎面对撞，其中的一列被撞出轨道，多个车厢翻覆。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19051843/19051798" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19051798_404,00.jpg" alt="Deutschland PK zur Unfallursache Bad Aibling Wolfgang Giese Oberstaatsanwalt " title="巴伐利亚州最高检察院检察官基泽"></a>
-<p>巴伐利亚州最高检察院检察官基泽</p>
-</div> <p>
-巴伐利亚州最高检察院检察官基泽（Wolfgang Giese）在新闻发布会上表示，目前对值班的铁路调度员是否过失杀人展开相关调查。调查中，71名乘客作为目击证人接受了问询，其中包括19名重伤者。</p>
-<p>
-基泽称，当天值班的铁路调度员起初保持沉默，但现在已经做出详尽表态。"如果他当时按照规定尽职尽责地工作，就不会发生火车相撞事故。"</p>
-<p>
-这位调度员现年39岁，有多年工作经验。在事故当天，值班的铁路调度员在早上五点上岗。</p>
-<p>
-基泽同时表示，这位铁路调度员现在没有被拘留，"因为目前没有逮捕的必要"。此事件涉及过失行为，而非蓄意犯罪，最高刑期5年。另外警方知道这位铁路调度员目前身处何地，他状况不太好。</p>
-<p>
-巴伐利亚州最高检察院的检察官布兰茨（Jürgen Branz）表示，"我们现在所面对的是一起严重的个人失误"。警方表示，这位铁路调度员在事故当天没有饮酒的迹象，在酒精测试中结果为零。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
