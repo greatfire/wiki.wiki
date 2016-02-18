@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160218_uk_eu_summit" target="bbc-mirror">英国首相最后时刻继续争取支持欧盟改革</a>
+</h2>
+<p>英国首相卡梅伦到布鲁塞尔参加决定欧盟是否接受英国改革提案的峰会，这也将对英国是否留在欧盟造成影响。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_myanmar_china" target="bbc-mirror">中国公司计划重启缅甸莱比塘铜矿项目</a>
 </h2>
 <p>中国万宝公司计划在今年5月份重启在缅甸一度有争议的莱比塘铜矿合资项目。</p>
@@ -58,6 +64,12 @@
 <p>2014年11月底以无党籍身份当选为台北市长的柯文哲，自上任以来一直以特异独行的风格成为媒体关注的焦点，也为台湾政坛掀起了波澜。</p>
 <p>
 	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_us_cuba_visit" target="bbc-mirror">美国总统奥巴马3月21日22日到古巴访问</a>
+</h2>
+<p>美国总统奥巴马将在周四宣布他即将在3月21日与22日访问古巴。这次访问将在他几周内访问拉美期间展开。</p>
+<p>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_us_cuba_visit" target="bbc-mirror">美国总统奥巴马即将宣布访问古巴日期</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_uk_china_electric_car" target="bbc-mirror">阿斯顿马丁和乐视宣布结盟生产电动汽车</a>
 </h2>
 <p>国阿斯顿马丁汽车公司宣布将和中国乐视生态公司结盟，联合研发阿斯顿马丁RapidE概念车的一个实用版本。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160217_us_china_missiles" target="bbc-mirror">导弹风波：克里指中国日益将南海军事化</a>
-</h2>
-<p>针对中国在永兴岛部署地对空导弹的媒体报道，美国国务卿克里表示，美方对中国日益将南海军事化深表忧虑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_spain_china_bank_arrest" target="bbc-mirror">中国工行马德里分行遭搜查涉洗钱5人被拘</a>
-</h2>
-<p>西班牙警方突击搜查马德里市中国工商银行分行，拘捕5名银行董事，怀疑涉及洗黑钱及税务欺诈。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
