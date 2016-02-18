@@ -101,7 +101,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HwRY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“刘晓波广场”？ 北京盛怒 白宫否决</a>
 </h2>
@@ -617,7 +617,7 @@
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HwRY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国驻美使馆或将位于“刘晓波广场” 北京盛怒</a>
 </h2>
