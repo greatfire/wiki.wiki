@@ -17,6 +17,32 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HyF0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">设定难民上限 奥地利欧盟峰会上“挨批”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在本周四（2月18日）开幕的欧盟峰会上，奥地利为接收难民设定上限的做法引起欧盟各国领导人抗议。欧盟委员会表态称，奥地利的做法违反了国际法，必须重新考量相关政策。奥地利总理法伊曼（Werner Faymann）反驳称："法律上的事情应该由法律学者来作答。我从政治的角度来说：不会改变之前的决定。"</p>
+<p>
+1月20日，奥地利制定了接收难民的上限，决定2016年只接收37500名申请庇护者。维也纳之前表示，将每天前往德国的难民数量上限定为3200人。此外，奥地利每天计划最多受理80个来自南部边境的难民避难申请。这样才能保证不超过37500名难民的年度上限。</p>
+<p>
+同时，与会的欧盟各国政府领导人希望在难民危机的问题上结束"橡皮图章式的政策"。另外，伦敦政府提出了为避免英国"退盟"而要求欧盟改革的建议。据估计，与会各方有可能就相关建议达成一致。</p>
+
+<div class="picBox	full
+
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,5172896_4,00.jpg" alt="Europa-Brücke Innsbruck" title="布伦内罗地区(Brenner)的公路是连接意大利和奥地利的交通要道之一"><p>布伦内罗地区(Brenner)的公路是连接意大利和奥地利的交通要道之一</p>
+</div> <p>
+欧盟的难民事务委员阿夫拉莫普洛斯（Dimitris Avramopoulos）在一封书面表态中写道：奥地利限制难民申请的做法违反了欧盟人权公约、日内瓦公约和欧盟基本权利宪章的第18条。意大利总理伦齐（Matteo Renzi）表示："我们无法想象关闭布伦内罗地区(Brenner)的边境"。该地区的公路是连接意大利和奥地利的交通要道之一。</p>
+<p>
+此次欧盟峰会将持续召开至本周五。由于土耳其发生系列爆炸袭击事件，该国领导人无法按原计划出席峰会。德国总理默克尔因此指出，此次峰会在难民问题上不会达成重大成果。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HxWV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆一难民营保安受到性侵指控</a>
 </h2>
 <p>
@@ -213,7 +239,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HxGj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国留美学生虐待同胞案宣判</a>
 </h2>
@@ -1000,82 +1026,6 @@ rechts
 韩国总统朴槿惠周二暗示将采取新的强硬措施打乱朝鲜的核武器计划，因为推进与朝鲜合作的努力不会带来任何结果。</p>
 <p>
 她同时呼吁通过一个"有力的决议，促使朝鲜发生切实转变"，暗示韩国可能会努力促使朝鲜出现政权更迭。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HwcN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民儿童将改变德国教育体制</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在科隆举办的教育博览会期间，德语作为第二语言教材的摊点前总是挤满了人。来到这里的教师们急需为难民儿童找到合适的德语课本。登波夫斯基（Gwendolyn Dembowsky）便是其中的一位，她在一所实验中学当教师，目前她的大部分授课时间用在所谓的"欢迎课堂"上- 也就是专门为难民儿童开设的课堂。她对德国之声表示，"共有21个学生，年龄从10岁到16岁不等。"教授这些孩子的难点在于，他们的水平参差不齐，差别很大，有的已有很多上学的经验，而另一些则需要从零开始。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E5%84%BF%E7%AB%A5%E9%83%BD%E5%88%B0%E5%93%AA%E9%87%8C%E5%8E%BB%E4%BA%86/a-19026526" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">难民儿童都到哪里去了？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>没有人知道，有多少未成年的难民踏上了欧洲的土地，也没有人知道他们具体的下落。难民登记工作中显然出现了重大失误。 (04.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E5%88%91%E8%AD%A6%E7%BB%84%E7%BB%87%E4%B8%80%E4%B8%87%E5%90%8D%E9%80%83%E9%9A%BE%E5%84%BF%E7%AB%A5%E5%A4%B1%E8%B8%AA/a-19014730" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧洲刑警组织：一万名逃难儿童失踪</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>上万名儿童在欧洲销声匿迹。他们都是独自来到欧洲的难民。欧洲刑警组织担心，这些孩子有可能被犯罪分子无情剥削，甚至还有可能沦为性奴。 (31.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E5%84%BF%E7%AB%A5%E8%B7%9F%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E5%BE%B7%E8%AF%AD/a-18936579" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">难民儿童跟机器人学德语？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>兼人工智能与语言技能为一体的机器人不久后会有新的用途：帮助难民儿童学习德语。科学家现在正在完善技术。 (24.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD2016%E5%B9%B4%E5%B0%86%E8%BF%8E%E6%8E%A550%E4%B8%87%E9%9A%BE%E6%B0%91/a-19051684" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国2016年将迎接50万难民？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国《莱茵邮报》报道称，德国内政部预计，2016年将有约50万的难民抵达德国。但联邦移民与难民管理局澄清，目前尚未作出有关2016年难民人数的有效预测。 (16.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-许多德国中小学教师都有着同登波夫斯基的类似经历。人们估计，今年会有30万难民儿童来到德国，他们会在德国入托入学。在登波夫斯基工作的学校共有270名学生，其中40名来自国外。这当然影响到正常的授课：一些难民少年在德语掌握得差不多之后，进入普通班，但他们的英语却又跟不上。</p>
-<p>
-高级文理中学教师诺伊豪斯（Daniela Neuhaus）的经历也很相似。她表示，每个孩子都不一样，有的会英语，有的会德语，有的都不会。数学教师黑宁（Michael Henning）目前教的班里差不多都是难民儿童，原本的教学计划是，每周15小时德语课，5小时数学课。"但这一方案根本就没法落实"。首先要了解孩子们的水平。黑宁已有43年的教学经验，而这种情形他还从未遇见过。</p>
-<p>
-<b>面对难民儿童，学校广有教师还不够</b></p>
-<p>
-大量难民儿童进入德国学校让那里的教师经受巨大考验。因此这一话题也是教育博览会讨论的主题之一。这一持续到本周六（2月20日）的活动将会吸引10万访客。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19053243/19051917" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19051917_401,00.jpg" alt="Didacta 2016 in Köln - Bücher zu Deutsch als Zweitsprache"></a>
-
-</div> <p>
-教育与科学工会的霍克（Norbert Hocke）认为难民将会持久性改变德国的教育体制。面对难民儿童，不可能让他们直接翻开书本准备下一场考试。他说，必须告别迄今僵硬的学习方式；学习计划也要重新评估。他所在的工会还要求学校除教学人员外，还需聘用其他人员进行协助，仅仅添加新的老师是非常不够的。</p>
-<p>
-中学教材出版社已为难民儿童的到来做了很大调整，也整理出版了一系列专门教材。可奈森出版社（Cornelsen）的霍洛（Klaus Holloch）说，他们希望教师做好迎接难民儿童的准备，"有关的大部分教材都是从游戏入手。"但不是每个人都青睐游戏，尤其是年长些的男孩子，如果教材编写得太孩子气，他们会立刻产生厌倦心理。</p>
-<p>
-毫无疑问，将难民年儿童融入德国的教育体制并非易事。讨论中有人提出将难民青少年的义务教育年限提高到25岁，但数学教师黑宁则认为，对年长些的难民青少年进行职业培训更有意义。工会方的态度则是，应该让难民青少年上完中学，但无需对他们规定义务教育年限。</p>
-<p>
-在教育领域身体力行的教师都表示，给人的印象是，难民孩子都很高兴到学校来上学。老师呢？至少诺伊豪斯和黑宁都说，"给难民孩子上课很有意思。"</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
