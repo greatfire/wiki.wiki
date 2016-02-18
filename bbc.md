@@ -27,7 +27,7 @@
 </h2>
 <p>美国苹果公司的支付系统Apple Pay周四（2月18日）正式登陆中国大陆。但由于申请信用卡绑定客户的数量激增，使得不少用户抱怨申请遭到延迟。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_nkorea_skorea_conflict" target="bbc-mirror">半岛局势：韩国国情院揭朝鲜恐攻可能性</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>美国和欧盟星期三警告说，中国应当遵从国际仲裁法庭就菲律宾提出的与中国在南海主权争议问题上的裁决。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160217_falklands_fallon" target="bbc-mirror">英国防部长访福克兰称不会同阿根廷谈判</a>
 </h2>
