@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160218_uk_press_scs" target="bbc-mirror">英媒：中国南海的导弹和投资煤矿搁浅</a>
+</h2>
+<p>周四英国主流媒体继续关注中国在南海部署防空导弹，此外也报道了中国国企神华集团投资澳大利亚煤矿可能出问题。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160218_japan_g20" target="bbc-mirror">日本央行行长呼吁G20协调行动应对动荡</a>
 </h2>
 <p>日本央行行长黑田东彦周四说，20国集团（G20）必须根据需要采取协同政策行动，以减轻金融市场动荡对全球经济造成的负面影响。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_us_fbi_apple" target="bbc-mirror">苹果拒从美国法庭命令解开枪击案嫌犯手机</a>
 </h2>
 <p>苹果公司说，将对法院下令该公司协助联邦调查局解开圣伯纳迪诺枪击案嫌犯手机提出抗辩。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/02/160217_focusonchina_china_economy" target="bbc-mirror">透视中国：经济“供给侧改革”会成功吗？</a>
-</h2>
-<p>中共中央经济工作会议提出“在适度扩大总需求的同时，着力加强供给侧结构性改革，实施相互配合的五大政策支柱”。“供给侧改革”随后成为中国各大媒体热议的关键次。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
