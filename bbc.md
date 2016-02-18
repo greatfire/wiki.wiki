@@ -45,7 +45,7 @@
 </h2>
 <p>美国苹果公司的支付系统Apple Pay周四（2月18日）正式登陆中国大陆。但由于申请信用卡绑定客户的数量激增，使得不少用户抱怨申请遭到延迟。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_nkorea_skorea_conflict" target="bbc-mirror">半岛局势：韩国国情院揭朝鲜恐攻可能性</a>
 </h2>
