@@ -75,7 +75,7 @@
 </h2>
 <p>中国万宝公司计划在今年5月份重启在缅甸一度有争议的莱比塘铜矿合资项目。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160218_apple_pay_in_china" target="bbc-mirror">Apple Pay登录中国 绑卡火爆致延迟</a>
 </h2>
