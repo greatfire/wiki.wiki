@@ -45,7 +45,7 @@
 </h2>
 <p>欧洲理事会主席图斯克说，欧盟改革谈判如果破裂“对于英国和欧盟都是一个失败，但对那些想分裂欧盟的人来说，这是胜利。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_turkey_blast" target="bbc-mirror">土耳其首都遭炸弹袭击28死逾60伤</a>
 </h2>
