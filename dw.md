@@ -17,6 +17,59 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HxPj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其称已确认安卡拉爆炸案嫌疑人身份</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）土耳其总理达武特奥卢（Ahmet Davutoglu）在一次电视讲话中宣布，已经确认安卡拉爆炸案的制造者、23岁的叙利亚人是叙利亚库尔德民主联盟党（ YPG）成员。周三（2月17日），该组织成员同被禁止的库尔德工人党武装分子一起在安卡拉对一军方车队进行了自杀式爆炸袭击，
+<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E9%A6%96%E9%83%BD%E7%82%B8%E5%BC%B9%E8%A2%AD%E5%87%BB%E6%A1%88%E4%BC%A4%E4%BA%A1%E6%83%A8%E9%87%8D/a-18774284">造成28人丧生，60多人受伤</a>。现在，9名爆炸案嫌疑人在安卡拉被逮捕。</p>
+<p>
+<b>严厉打击库尔德民兵</b></p>
+<p>
+土耳其总理达武特奥卢说库尔德民主联盟党武装（YPG-Miliz）是恐怖组织。他期待土耳其盟国对该组织采取联合打击行动。达武特奥卢说，迄今该组织受到美国的支持。在美国看来，该组织是叙利亚最强大的反叛武装，不属于伊斯兰极端分子团伙，也不属于"伊斯兰国"恐怖组织。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19056303/19055451" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19055451_404,00.jpg" alt="Türkei Premier Ahmet Davutoglu" title="土耳其总理达武特奥卢（Ahmet Davutoglu）期待盟国联合打击恐怖组织"></a>
+<p>土耳其总理达武特奥卢（Ahmet Davutoglu）期待盟国联合打击恐怖组织</p>
+</div> <p>
+此前，亲政府的土耳其报纸《Yeni Safak》和《Sabah》就曾报道，已经通过指纹确认了案件嫌疑人的身份。据估计，被媒体公布姓名的犯罪嫌疑人可能是和其他难民一起从土耳其周边国家来到土耳其，在入境登记时留下指纹。</p>
+<p>
+联邦总理默克尔表示支持土耳其的反恐斗争。默克尔总理的发言人说，联邦总理已向土耳其总理和总统承诺，在反恐斗争中德国将对土耳其给予支持。</p>
+<p>
+<b>库尔德民兵否认卷入爆炸案</b></p>
+<p>
+"民主联盟党"（PYD）主席穆斯里姆（Saleh Muslim）严厉驳斥了土耳其政府对其组织的指责。他强调，该党绝对没有卷入
+<a href="http://dw.com/zh/%E5%AE%89%E5%8D%A1%E6%8B%89%E5%8F%91%E7%94%9F%E4%B8%A5%E9%87%8D%E7%88%86%E7%82%B8%E8%A2%AD%E5%87%BB/a-19054964">安卡拉爆炸案</a>。他称有关叙利亚库尔德民兵开枪射击土耳其目标的报道是错误的。他表示："我们没有将土耳其视为敌人。"</p>
+<p>
+库尔德工人党指挥官巴伊克（Cemil Bayik）也宣称与爆炸案无关。他说："我们不知道这是谁干的。"</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19056303/19055676" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19055676_404,00.jpg" alt="Türkei Ankara Untersuchung nach Anschlag" title="安卡拉爆炸案发生后警方封锁事发地点。"></a>
+<p>安卡拉爆炸案发生后警方封锁事发地点。</p>
+</div>
+<p>在爆炸袭击案中使用的汽车是2周前就已经在土耳其的伊兹米尔市租好的。当军队的车队在路口等红灯时，案犯引爆了炸弹。目前仍有30名伤者在医院接受治疗。</p>
+<p>
+<b>攻击伊拉克北部库尔德民兵阵地</b></p>
+<p>
+周三晚发生安卡拉爆炸案之后，土耳其战斗机轰炸了伊拉克北部疑似库尔德工人党的阵地。据土耳其军方公布的消息，埃尔多安总统强调，将更加坚决的继续打击恐怖主义。土耳其将行使其"自卫的权利。"</p>
+<p>
+<b>军方再次受到袭击</b></p>
+<p>
+土耳其东南部是库尔德人聚居区，军方对该地区的库尔德工人党一直加以严厉打击。安卡拉爆炸案发生后，军方的一个车队在该地区再次成为袭击的目标。袭击至少导致6人死亡，多人受伤。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HxOJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔成为联合国秘书长有戏吗？</a>
 </h2>
 <p>
@@ -65,7 +118,7 @@
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HxGj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国留美学生虐待同胞案宣判</a>
 </h2>
@@ -572,7 +625,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HwRY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“刘晓波广场”？ 北京盛怒 白宫否决</a>
 </h2>
@@ -1059,32 +1112,6 @@ rechts
 范俭：未来5年我想我还是会专注于纪录片的拍摄与制作。而且要出一到两部更高水准的作品，争取达到至少在中国是一流的水平，如果还有可能，争取能做出世界级一流的纪录片电影作品。这是一个挑战，但我觉得值得一做。因为这是最好的年代，要做最强的事情。或者说是，属于我们70后电影人的时代到来了。如今登上柏林电影节的不再是张艺谋，甚至不再是贾樟柯，而是杨超（电影长江图的导演）或者我这样的70后。我觉得属于我们的时代其实已经来临了。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HwSA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯与沙特欲控制原油产量</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)沙特阿拉伯石油大臣纳伊米(Ali al-Naimi)在四国部长会晤后表示，未来与会四国的原油产量将不超过今年1月的水平。不过，俄罗斯能源部长诺瓦克(Alexander Nowak)透露，只有在其他产油国也跟进控制产量的情况下，四国才会真正落实这一限产决定。</p>
-<p>
-不过，要让其他产油国也限制产量，绝非易事。伊朗就在最近宣布将其原油产能在今后几个月内大幅提高。而伊拉克政府则表示，支持一切有助于抬高油价的建议。业内人士透露，主要产油国本周也将和伊朗以及伊拉克展开有关石油产量的磋商。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19052610/18989566" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18989566_404,00.jpg" alt="Ölraffinerie in Venezuela" title="油价下跌几乎要了委内瑞拉的命"></a>
-<p>油价下跌几乎要了委内瑞拉的命</p>
-</div> <p>
-<b>限产而不减产</b></p>
-<p>
-目前，全球油价已经比18个月前降低了3/4。尽管如此，此次达成限产协议的四国并不支持减产。近年来，美国石油企业凭借页岩油气，正在快速抢占市场；沙特这一全球最大的产油国希望能够通过价格战来捍卫其市场份额。</p>
-<p>
-对于委内瑞拉等国而言，油价下跌正对其经济造成越发严重的影响。因此，这些国家近来迫切地希望产油国能够协调一致，限产提价。此外，国际社会近期还
-<a href="http://dw.com/zh/%E6%AC%A7%E7%BE%8E%E8%A7%A3%E9%99%A4%E5%AF%B9%E4%BC%8A%E6%9C%97%E7%9A%84%E7%BB%8F%E6%B5%8E%E5%88%B6%E8%A3%81/a-18985097">解除了对伊朗的制裁</a>；这一产油量巨大的海湾国家今后也将在原油市场上扮演重要角色。产油国之间的竞争由此也会进一步白热化。</p>
 
 </p>
 <p>
