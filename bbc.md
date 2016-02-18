@@ -45,13 +45,13 @@
 </h2>
 <p>日本海上自卫队在截至18日的3天内向越南中部岘港派遣了2架P-3C巡逻机，与越南海军联合实施了海上搜索桌面演练。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_philippines_china_military" target="bbc-mirror">菲律宾总统阿基诺：没有计划武装对抗中国</a>
 </h2>
 <p>菲律宾总统阿基诺三世表示，虽然在有争议的南海地区局势紧张升级，但没有扩充军备的计划。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_spain_icbc_mof" target="bbc-mirror">中国政府：盼西班牙公正处理工商银行洗钱案</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>韩国最高情治单位国家情报院(国情院)18日上午在国会中称，掌握到朝鲜领袖金正恩指示准备对韩发动恐怖行动的情资，总统府青瓦台则要求尽速制订《恐怖行为防止法》，却引发正反攻防。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160218_coc_china_zhang_jinbiao" target="bbc-mirror">大家谈中国：“我们为何支持好人“求表扬”</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>2014年11月底以无党籍身份当选为台北市长的柯文哲，自上任以来一直以特异独行的风格成为媒体关注的焦点，也为台湾政坛掀起了波澜。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_us_cuba_visit" target="bbc-mirror">美国总统奥巴马3月21日22日到古巴访问</a>
 </h2>
