@@ -45,7 +45,7 @@
 </h2>
 <p>美国苹果公司的支付系统Apple Pay周四（2月18日）正式登陆中国大陆。但由于申请信用卡绑定客户的数量激增，使得不少用户抱怨申请遭到延迟。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_nkorea_skorea_conflict" target="bbc-mirror">半岛局势：韩国国情院揭朝鲜恐攻可能性</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>三名赴美国加州留学的中国学生涉嫌欺凌同学，遭美国法院判处6年至13年的有期徒刑。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160218_south_china_sea_ruling_us_china" target="bbc-mirror">美国官员警告中国遵从南海问题国际仲裁</a>
 </h2>
