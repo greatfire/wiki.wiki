@@ -81,7 +81,7 @@
 </h2>
 <p>日本央行行长黑田东彦周四说，20国集团（G20）必须根据需要采取协同政策行动，以减轻金融市场动荡对全球经济造成的负面影响。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160218_tw_kewenze_taibei_ngate" target="bbc-mirror">观察：“柯文哲现象”与台湾政坛新貌</a>
 </h2>
