@@ -33,7 +33,7 @@
 </h2>
 <p>罗马天主教皇方济各对美国共和党总统候选人特朗普提出批评说，一个只考虑建墙而不是建桥的人，不是基督徒。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_poland_politics_walesa" target="bbc-mirror">瓦文萨再次否认曾与波共秘密警察合作</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>英国首相卡梅伦到布鲁塞尔参加决定欧盟是否接受英国改革提案的峰会，这也将对英国是否留在欧盟造成影响。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_myanmar_china" target="bbc-mirror">中国公司计划重启缅甸莱比塘铜矿项目</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>周四英国主流媒体继续关注中国在南海部署防空导弹，此外也报道了中国国企神华集团投资澳大利亚煤矿可能出问题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160218_japan_g20" target="bbc-mirror">日本央行行长呼吁G20协调行动应对动荡</a>
 </h2>
