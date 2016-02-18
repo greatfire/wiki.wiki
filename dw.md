@@ -158,7 +158,7 @@
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hwm7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中越战争37年：河内罕见高调悼念死难者</a>
 </h2>
@@ -251,7 +251,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hwdr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美F22隐形战机飞越韩国“示威”朝鲜</a>
 </h2>
