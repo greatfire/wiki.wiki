@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_myanmar_china" target="bbc-mirror">中国公司计划重启缅甸莱比塘铜矿项目</a>
+</h2>
+<p>中国万宝公司计划在今年5月份重启在缅甸一度有争议的莱比塘铜矿合资项目。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160218_apple_pay_in_china" target="bbc-mirror">Apple Pay登录中国 绑卡火爆致延迟</a>
+</h2>
+<p>美国苹果公司的支付系统Apple Pay周四（2月18日）正式登陆中国大陆。但由于申请信用卡绑定客户的数量激增，使得不少用户抱怨申请遭到延迟。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_nkorea_skorea_conflict" target="bbc-mirror">半岛局势：韩国国情院揭朝鲜恐攻可能性</a>
 </h2>
 <p>韩国最高情治单位国家情报院(国情院)18日上午在国会中称，掌握到朝鲜领袖金正恩指示准备对韩发动恐怖行动的情资，总统府青瓦台则要求尽速制订《恐怖行为防止法》，却引发正反攻防。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_spain_china_bank_arrest" target="bbc-mirror">中国工行马德里分行遭搜查涉洗钱5人被拘</a>
 </h2>
 <p>西班牙警方突击搜查马德里市中国工商银行分行，拘捕5名银行董事，怀疑涉及洗黑钱及税务欺诈。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160217_hotdrinks_sugar" target="bbc-mirror">英国健康团体：市场上热饮的含糖量“惊人”</a>
-</h2>
-<p>英国团体“对糖采取行动”（Action on sugar）说，部分市面上出售的热饮，含糖量令人乍舌。一超大杯星巴克热研磨水果热饮的含糖量可达25茶匙。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_spain_china_bank" target="bbc-mirror">西班牙警方调查洗钱 中国工商银行被查</a>
-</h2>
-<p>周三（2月17日），西班牙警方在进行反洗钱调查时搜查了中国最大银行工商银行的马德里分行。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
