@@ -17,6 +17,48 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HxDy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：红旗-9防空系统能做什么？</a>
+</h2>
+<p>
+<p>
+<b>德国之声：中国表示，任何在其领土上的导弹部署都是合法行为。为何中国会在此时机部署地对空导弹系统呢？</b></p>
+<p>
+尼尔·艾斯顿（Neil Ashdown）：在美国海军军舰去年10月和今年1月实施航行自由行动后，这样的部署可能是想向美国及其他南海主权申索国传达信息。含义是，中国有能力捍卫对这些岛屿和岛礁的领土主张，也暗示中国将在南海更广泛、认真地申索其目前较不明确的海权。这同时也是在海牙的常设仲裁法院（PCA）作出判决前，抢先制造出进一步的事实。常设仲裁法院预计将在2016年6月针对中国对南海的主权主张作出仲裁。</p>
+<p>
+<b>德国之声：假设中国确实部署了如此先进的地对空导弹系统，为何要选在帕拉塞尔群岛</b><b>(</b><b>中国称西沙群岛</b><b>)</b><b>的永兴岛，而非斯普拉特利群岛（中称南沙群岛</b><b>)</b><b>呢？</b></p>
+<p>
+尼尔·艾斯顿：帕拉塞尔群岛比斯普拉特利群岛更靠近中国大陆，北京可能认为这样的部署较不具挑衅意味。中国在永兴岛上大规模填海造地，而该岛毫无疑问是为满足法律目的，比起中国在斯普拉特利群岛如渚碧礁（Subi Reef）的一些扩张行动，永兴岛的争议性较小。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19055574/19055289" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19055289_401,00.jpg" alt="Paracel-Inseln Woody Island Satellitenbilder Chinesische Boden-Luft-Raketen" title="美国私营卫星机构所拍摄到的图像显示，中国疑似在永兴岛上部署地对空导弹"></a>
+<p>美国私营卫星机构所拍摄到的图像显示，中国疑似在永兴岛上部署地对空导弹</p>
+</div> <p>
+<b>德国之声：美国福斯新闻报道称，永兴岛上部署的导弹显然是红旗</b><b>-9</b><b>防空系统。这是个怎么样的系统？</b></p>
+<p>
+尼尔·艾斯顿：红旗-9是第四代的地对空导弹系统。虽然不是全球最先进的地对空导弹系统，但若该系统确实被部署在永兴岛上，这将是目前部署在南海岛屿上最先进远程防空导弹。</p>
+<p>
+红旗-9可同时防御包括战斗机在内的多架飞机，类似俄罗斯的S300系统，但据信中国为该系统开发了多个型号，射程最高可达230公里。</p>
+<p>
+<b>德国之声中文网：中国目前采取的是什么样的战略？</b></p>
+<p>
+尼尔·艾斯顿：此次的部署符合中国在南海悄悄军事化的战略。在此战略下，中国利用敌对申索国以及美国的外交和军事活动作为借口，合理化中方在各岛屿上增加军事系统并提升其效能的行为。例如在2015年，中国已经筹备在斯普拉特利群岛上部署短程防空系统。</p>
+<p>
+简氏防务（IHS Jane's)对2016年1月拍摄的斯普拉特利群岛的华阳礁（Cuarteron Reef）卫星图像进行分析后发现，中国在华阳礁建设了可以放置短程防御武器系统的平台。</p>
+<p>
+如果中国确实在南海部署第四代的地对空导弹系统，这将是单方面的重大军事升级，部署短程系统以及增加出动军机前往各岛的频率等行动也在交错进行。然而，对于美国和其他国家而言，目前的导弹部署并没有（如果）配置鹰击型反舰导弹等系统来的严重。</p>
+<p>
+<em>尼尔·艾斯顿（Neil Ashdown）是《简氏情报评论》（Jane's Intelligence Review）的副编辑。</em></p>
+<p>
+<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HxCY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“中国独立电影的二舅”如是说</a>
 </h2>
 <p>
@@ -931,66 +973,6 @@
 社民党议会党团主席奥珀曼（Thomas Oppermann）此前在德国电视一台和二台的节目"晨间杂志"（Morgenmagazin）中也对50万难民的预测数据提出质疑。他表示，德国正致力促使欧洲改善难民分配方式。"如果确实只有50万难民抵达德国，情况将能有所缓解。"根据统计，去年共有110万难民到达德国。</p>
 <p>
 <i><span lang="ZH"><em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></span></i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HwCa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016格莱美奖 Taylor Swift风头最劲</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）格莱美音乐大奖评选一开始，拉玛（Kendrick Lamar）感觉就很好，他获得了11项提名，最终拿到了5个奖项。"这是Hip Hop的胜利"，拉玛这样评述。</p>
-<p>
-拉玛与伙伴们囊括了所有说唱类奖项：最佳说唱歌手、最佳说唱合作、最佳说唱单曲"Alright"、最佳说唱专辑"To Pimp A Butterfly"。这名28岁饶舌歌手的作品中表现出强烈的政治诉求，专辑"To Pimp A Butterfly"中针对美国的警察暴力与歧视黑人的现象发出强有力的抨击。正是这一点受到本届评委的特别青睐。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19051644/19050661" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19050661_401,00.jpg" alt="Kendrick Lamar steuert auf großen Erfolg bei Grammy-Gala zu" title="Kendrick Lamar"></a>
-<p>Kendrick Lamar</p>
-</div> <p>
-第58届格莱美音乐奖的最佳单曲由Ed Sheeran 演唱的"Thinking Out Loud"获得。这名英国歌手同同胞、民歌手及歌词作者Amy Wadge分享这个奖项。此外，Ed Sheeran还荣获了最佳流行歌手奖。</p>
-<p>
-同样来自英国的Mark Ronson同美国歌唱家Bruno Mars合作的"Uptown Funk"在最佳流行组合类胜出。</p>
-<p>
-格莱美本年度的最佳新人奖授予美国流行歌手、现年22岁的Meghan Trainor。她的一曲"All About That Bass"直指许多妇女追逐瘦身的狂热，从而也引起评委的共鸣。发奖时，Meghan Trainor激动得热泪盈眶。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19051644/19050715" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19050715_401,00.jpg" alt="Grammy Award Sänger Ed Sheeran" title="Ed Sheeran"></a>
-<p>Ed Sheeran</p>
-</div> <p>
-相逢不在颁奖时！Lady Gaga登台时，场内爆发出欢呼声。不过，本次她出场是为向不久前离世的前辈大卫·鲍伊（David Bowie）致敬，为怀念这位流行乐坛的大师，Lady Gaga连上场的服饰全都换成了鲍伊格调的，并连唱数首鲍伊的单曲。</p>
-<p>
-本届格莱美音乐大奖赛的最大赢家非Taylor Swift莫属。她之前得到7项提名。颁奖仪式一开始，Taylor Swift一曲"Out of the Woods"迎来人们暴风雨般的掌声，连续5年主持格莱美大奖的说唱歌手 LL Cool J情绪激动地对观众说，"让我们今晚在音乐的魔力中狂欢吧！"</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19051644/19050705" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19050705_401,00.jpg" alt="Grammy Award Sängerin Lady Gaga" title="Lady Gaga"></a>
-<p>Lady Gaga</p>
-</div> <p>
-格莱美大奖的许多奖项是在发奖前就通知获奖本人的，Taylor Swift事先已知道她以"1989"荣获了最佳流行演唱专辑。 但格莱美大奖中含金量最高的要算年度专辑奖，该奖被Taylor Swift摘下，也是因为"1989"的功劳。这个专辑发行于2014年10月，它奠定了Taylor Swift从乡村音乐转向流行音乐的基础。从那时至今，这个专辑已售出570万张。此外，Taylor Swift与拉玛一同录制的"Bad Blood"荣获本年度音乐录像带奖。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19051644/19050666" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19050666_401,00.jpg" alt="The Weeknd singt beim Grammy-Gala" title="The Weeknd"></a>
-<p>The Weeknd</p>
-</div> <p>
-来自加拿大的节奏布鲁斯新秀"The Weeknd"获得最佳R&B歌手奖以及最佳当代城市音乐专辑奖。</p>
-<p>
-最佳舞曲奖由Justin Bieber & Skrillex拿下。这也是拥有许多少年粉丝的Justin Bieber的首个格莱美大奖。他们的获奖曲目是"Where Are U Now"。</p>
-<p>
-最佳摇滚专辑的获奖者是Muse乐队，参赛作品为"Drones"。该乐队已在2011年就赢得了格莱美摇滚类的大奖。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
