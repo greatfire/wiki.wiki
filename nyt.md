@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160218/c18hongkong/" target="nyt-mirror">香港学生筹建政党，推动2047年自決公投</a>
+</h2>
+<p>学民思潮组织的领导黄之锋表示，将组建政党，用大约10年的时间推动公投，让选民决定是否在2047年从中国分裂。该组织的几名成员今年秋天将参加当地立法会选举。                Philippe Lopez/Agence France-Presse — Getty Images                黄之锋（左）和罗冠聪（中）去年8月在香港湾仔警署外。                香港——一群希望香港拥有更大自主权的年轻学生正在组建一个政党，希望参加今年的地方选举。对正在境内和多个分离主义运动作斗争的中国领导人来说，此事可能会令他们感到不安。“我们要重夺我们的未来，”学民思潮...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20160218/t18gainsbourg/" target="nyt-mirror">柏金和甘斯布，缪斯母女档</a>
 </h2>
 <p>简·柏金和夏洛特·甘斯布这对母女的演技、歌喉和天生的风格都曾备受赞誉，她们是非常大胆的演员，非常懂得怎样使用挑衅的方式，而且她们都知道该怎样成为人们的缪斯。                Gabriel Bouys/Agence France-Presse — Getty Images                简·柏金和她女儿夏洛特·甘斯布的照片，拍摄者是夏洛特同父异母的妹妹凯特·巴里。凯特的摄影作品将在林肯中心电影协推出的“永远的简与夏洛特”中展映。                                    La Cecilia/The Kobal Collection  ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160218/cc18zhang/" target="nyt-mirror">在纽约画毛，克服文革障碍</a>
 </h2>
 <p>作为八十年代最早抵达纽约的艺术家之一，张宏图因“毛系列”引发广泛关注。采访中他谈到自己对毛泽东看法的转变，“六四”对他作品的影响，以及习时代与毛时代的共同点。                Queens Museum                《瓦片毛》(Tile Mao)来自他的“材料毛”(Material Mao)系列作品。                                                                                                Zhang Hongtu, via Queens Museum      ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160217/t17scifi/" target="nyt-mirror">虚拟现实技术向科幻小说借些灵感</a>
-</h2>
-<p>Oculus、索尼、HTC等一些最大的科技公司即将推介新一代虚拟现实产品。总的来说，人们将如何与虚拟世界互动仍是一个未知领域。这可能正是科幻小说的用武之地。                Ben Sklar for The New York Times                克莱因有关80年代纪念品的收藏。他说，80年代的文化影响了他的写作。                                    Ben Sklar for The New York Times                    《一级玩家》作者欧内斯特·克莱因。该书中大部分的行动都发生在名为“绿洲”...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
