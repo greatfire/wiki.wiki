@@ -45,7 +45,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HxRB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一张网上坐标图 戳穿针对难民的谣言</a>
 </h2>
@@ -371,7 +371,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HxFP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">周小川：央行不会把策略告诉投机商</a>
 </h2>
