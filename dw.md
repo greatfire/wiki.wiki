@@ -68,7 +68,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HxOJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔成为联合国秘书长有戏吗？</a>
 </h2>
@@ -118,7 +118,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HxGj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国留美学生虐待同胞案宣判</a>
 </h2>
@@ -539,7 +539,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hx9P?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">情报机构称平壤正在准备针对韩国的袭击</a>
 </h2>
