@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_philippines_china_military" target="bbc-mirror">菲律宾总统阿基诺：没有计划武装对抗中国</a>
+</h2>
+<p>菲律宾总统阿基诺三世表示，虽然在有争议的南海地区局势紧张升级，但没有扩充军备的计划。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_spain_icbc_mof" target="bbc-mirror">中国政府：盼西班牙公正处理工商银行洗钱案</a>
+</h2>
+<p>分析人士认为，对于像工商银行这样的中资银行而言，由于其规模已经达到一定程度，再加上其法律意识薄弱，且不重视合规，已经成为各国监管部门的关注对象。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160218_uk_eu_summit" target="bbc-mirror">英国首相最后时刻继续争取支持欧盟改革</a>
 </h2>
 <p>英国首相卡梅伦到布鲁塞尔参加决定欧盟是否接受英国改革提案的峰会，这也将对英国是否留在欧盟造成影响。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_eu_uk_summit" target="bbc-mirror">欧盟峰会在即 图斯克称必须改革别无选择</a>
 </h2>
 <p>欧洲理事会主席图斯克说，欧盟改革谈判如果破裂“对于英国和欧盟都是一个失败，但对那些想分裂欧盟的人来说，这是胜利。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_turkey_blast" target="bbc-mirror">土耳其首都遭炸弹袭击28死逾60伤</a>
-</h2>
-<p>土耳其首都安卡拉市中心发生爆炸，军方指袭击是针对军方车辆，爆炸使多辆汽车起火。暂时未有组织宣布对事件负责。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160217_uk_china_electric_car" target="bbc-mirror">阿斯顿马丁和乐视宣布结盟生产电动汽车</a>
-</h2>
-<p>国阿斯顿马丁汽车公司宣布将和中国乐视生态公司结盟，联合研发阿斯顿马丁RapidE概念车的一个实用版本。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
