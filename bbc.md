@@ -51,7 +51,7 @@
 </h2>
 <p>中国万宝公司计划在今年5月份重启在缅甸一度有争议的莱比塘铜矿合资项目。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160218_apple_pay_in_china" target="bbc-mirror">Apple Pay登录中国 绑卡火爆致延迟</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>2014年11月底以无党籍身份当选为台北市长的柯文哲，自上任以来一直以特异独行的风格成为媒体关注的焦点，也为台湾政坛掀起了波澜。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_us_cuba_visit" target="bbc-mirror">美国总统奥巴马3月21日22日到古巴访问</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>关心慰安妇议题的人权团体台湾妇女救援基金会周三宣布，台湾首座慰安妇纪念馆将于3月8日妇女节挂牌，9月正式开幕。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_ankara_blast_turkey_vows_retaliation" target="bbc-mirror">安卡拉爆炸案至少28人丧生：土耳其发誓报复</a>
 </h2>
