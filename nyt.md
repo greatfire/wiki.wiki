@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160218/c18turkey/" target="nyt-mirror">土耳其首都发生爆炸，至少28人死亡</a>
+</h2>
+<p>爆炸地点接近国会总部和多个政府大楼，造成至少28人死亡，61人受伤。总统埃尔多安称将予以报复。最近数月来，土耳其局势因打击ISIS及库尔德武装冲突持续动荡。                Ihlas News Agency, via Reuters                土耳其安卡拉，爆炸后，消防员试图扑灭大火。                伊斯坦布尔——土耳其政府官员表示，周三该国首都安卡拉发生了一起汽车炸弹爆炸事件，炸弹击中一个载有土耳其军人的车队，导致至少28人死亡。官方表示，爆炸是在车队停下来等红灯时发生的。土耳其副总理努曼·库尔图尔穆什(Numan Kurtulmus)称，...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160218/c18appleletter/" target="nyt-mirror">苹果拒绝破解加州枪案袭击者手机</a>
 </h2>
 <p>法院要求苹果解锁加州枪案凶犯的iPhone手机，苹果CEO库克发表声明拒绝执行，称侵犯隐私并有安全隐患。分析称中国可能参考美国做法干涉外国企业。                Jeff Chiu/Associated Press                加州法官下令要求苹果公司解锁加州枪案袭击者使用过的iPhone ，数小时后，苹果首席执行官库克发布了一封致消费者的信。发生在圣贝纳迪诺的枪击案共造成14人遇难。                                    Andrew Burton/Getty Images                    苹果等科技公司表...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160217/c17chinaglacier/" target="nyt-mirror">新疆取缔冰川旅游，游客只能远观</a>
 </h2>
 <p>新疆自治区政府本月宣布，为遏制冰川加速消融的趋势，将禁止游客登上冰川。冰川旅游在新疆、甘肃、四川等地非常热门，目前尚未有其他地区宣布取缔。                Kevin Frayer/Getty Images                在西南省份四川的一座冰川口，游客摆出姿势拍照。四川尚未追随新疆的脚步去取缔冰川旅游。                                    Kevin Frayer/Getty Images                    四川省，游客在巨大的冰瀑底部。中国有4万6377条冰川，但冰川学家称，其中的许多条正在快速地消融。  ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160217/c17india/" target="nyt-mirror">学生抗议不休，印度再捕一名前教师</a>
-</h2>
-<p>与此前被捕的学生领袖库马尔一样，这名前大学讲师也因涉嫌煽动罪被捕。库马尔的被捕引发了印度大学师生的抗议。批评者称滥用煽动罪名将使人们不敢对敏感话题表达观点。                Sajjad Hussain/Agence France-Presse — Getty Images                周二，印度新德里的警察在处置完尼赫鲁大学师生召集的一次抗议活动之后。                新德里——随着师生对政府的抗议活动的延续，新德里警方于周二早上以涉嫌煽动罪为由逮捕了一名曾经的大学讲师。这是一周来警方第二次动用这条殖民时期的罪名来施行拘捕。这位讲师名为S·A·R...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
