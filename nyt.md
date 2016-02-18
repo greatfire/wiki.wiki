@@ -34,6 +34,24 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20160218/t18gainsbourg/" target="nyt-mirror">柏金和甘斯布，缪斯母女档</a>
+</h2>
+<p>简·柏金和夏洛特·甘斯布这对母女的演技、歌喉和天生的风格都曾备受赞誉，她们是非常大胆的演员，非常懂得怎样使用挑衅的方式，而且她们都知道该怎样成为人们的缪斯。                Gabriel Bouys/Agence France-Presse — Getty Images                简·柏金和她女儿夏洛特·甘斯布的照片，拍摄者是夏洛特同父异母的妹妹凯特·巴里。凯特的摄影作品将在林肯中心电影协推出的“永远的简与夏洛特”中展映。                                    La Cecilia/The Kobal Collection  ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160218/t18kafka-prague/" target="nyt-mirror">在布拉格追寻卡夫卡的足迹</a>
+</h2>
+<p>与卡夫卡有关的景点是这座城市文化历史的核心。但直到天鹅绒革命之后，捷克人才意识到他的重要性。在共产主义时期，因为预言了专制统治，共产主义政权不喜欢他的作品。                Ilvy Njiokiktjien for The New York Times                卡夫卡正是出生在这栋楼里。                                    Sovfoto/UIG, via Getty Images                    青年时期的弗朗茨·卡夫卡。                                       ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160218/t18jock/" target="nyt-mirror">铁人三项，富人的运动？</a>
+</h2>
+<p>跑马拉松只需要跑鞋、短裤和水，铁人三项却需要更多装备。在美国，有调查显示，铁人三项参赛选手的年均家庭收入为24.7万美元，个人平均收入为12.6万美元。                 Yana Paskova for The New York Times                保险经纪人马克·布鲁曼克伦兹（中）2013年曾参加夏威夷凯卢阿-科纳的铁人三项世界锦标赛。图为上月他在纽约州布鲁克维尔训练。                                    Yana Paskova for The New York Times                    马克·...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160218/c18db-chips/" target="nyt-mirror">中国收购美芯片企业遭华盛顿抵制</a>
 </h2>
 <p>中国把半导体芯片产业定位为战略核心，加快了海外收购的步伐。此举引起了美国政府的警觉，担心在军事航天领域用途广泛的敏感技术被泄露给中国。                Olivier Douliery/Getty Images                纽约州参议员查克·舒默是对中国买家收购美国一家芯片生产商持警惕态度的民主党人之一。                香港——随着中国公司试图抢购美国科技企业，它们在奥巴马政府和国会内部引发了不安，并遭到强烈反对，导致最新的一次收购尝试以失败告终。最早将硅引入硅谷的公司之一仙童半导体国际公司(Fairchild Semiconductor Int...</p>
@@ -127,24 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160217/t17scifi/" target="nyt-mirror">虚拟现实技术向科幻小说借些灵感</a>
 </h2>
 <p>Oculus、索尼、HTC等一些最大的科技公司即将推介新一代虚拟现实产品。总的来说，人们将如何与虚拟世界互动仍是一个未知领域。这可能正是科幻小说的用武之地。                Ben Sklar for The New York Times                克莱因有关80年代纪念品的收藏。他说，80年代的文化影响了他的写作。                                    Ben Sklar for The New York Times                    《一级玩家》作者欧内斯特·克莱因。该书中大部分的行动都发生在名为“绿洲”...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/books/20160217/t17bythebook-steel/" target="nyt-mirror">美国“琼瑶”丹尼尔・斯蒂尔的枕边书</a>
-</h2>
-<p>丹尼尔·斯蒂尔是当今美国文坛最为畅销的言情作家之一，已有多部作品译介到中国。她说自己是个非常自律的人，再不喜欢的书，也会把它读完。她不希望有人来写她的人生。                Illustration by Jillian Tamaki                丹妮尔·斯蒂尔。                最新作品为《蓝》(Blue)的作者说，亚历克斯·哈利(Alex Haley)是她的导师。“我们都在深夜写作，我的电话凌晨3点响起时，我知道一定是他打来的，以确定我在工作。” 问：现在你的床头柜上放着什么书？答：葆拉·霍金斯(Paula Hawkins)的《火车上的女孩》(...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/people/20160217/t17stallone/" target="nyt-mirror">史泰龙：演动作片就像肾上腺素上瘾</a>
-</h2>
-<p>史泰龙曾一度从动作巨星沦为过气明星，甚至在2000年成为金酸梅奖最差男演员。但如今，凭借和40年前的相同角色“洛奇”，他不仅斩获金球奖，也收获了奥斯卡提名。                Elizabeth Weinberg for The New York Times                西尔维斯特·史泰龙。                                    Barry Wetcher/Warner Bros. Pictures                    迈克尔·B·乔丹（左）和西尔维斯特·史泰龙在《奎迪》中。                    ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160217/c17women/" target="nyt-mirror">希拉里女性角色不太吸引千禧世代美国人</a>
-</h2>
-<p>女权主义本是希拉里的竞选优势，但在30岁以下的选民面前，这种优势消失了。年轻一代享受着女权进步的成果，认为在一个后性别的时代，总统是不是女性已没那么重要。                Richard Perry/The New York Times                本月，希拉里·克林顿的支持者在新罕布什尔州曼彻斯特社区大学的一场集会上。                                    Mark Makela for The New York Times                    肯尼迪和宾夕法尼亚州立大学研究女性总统候选人所用言辞的传播学教授尼...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
