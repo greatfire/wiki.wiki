@@ -140,7 +140,7 @@
 </h2>
 <p>随着兹卡疫情的扩散，南美主要疫区各种谣言也到处传播。在巴西，人们听说兹卡病毒是一家英国生物技术公司无意中制造的，一些阿根廷医生说，小头症源于一种杀虫剂。                Christophe Simon/Agence France-Presse — Getty Images                巴西萨尔瓦多的市政工人在上月进行烟熏消毒工作。                                    Victor Moriyama/Getty Images                    为抗击登革热而释放的转基因蚊子，被错误地认为是传播兹卡病毒的罪魁祸...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160217/c17scotus/" target="nyt-mirror">斯卡利亚的反对意见：美国最高法院太精英化</a>
 </h2>
