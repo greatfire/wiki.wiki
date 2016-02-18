@@ -93,7 +93,7 @@
 </h2>
 <p>张金彪希望能多在媒体上“露脸”，或许有些小小的虚荣心，但这丝毫不影响其善举的价值，反而能够激励更多的人去做好事。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160218_uk_press_scs" target="bbc-mirror">英媒：中国南海的导弹和投资煤矿搁浅</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>日本央行行长黑田东彦周四说，20国集团（G20）必须根据需要采取协同政策行动，以减轻金融市场动荡对全球经济造成的负面影响。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160218_tw_kewenze_taibei_ngate" target="bbc-mirror">观察：“柯文哲现象”与台湾政坛新貌</a>
 </h2>
