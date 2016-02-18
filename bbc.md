@@ -69,7 +69,7 @@
 </h2>
 <p>张金彪希望能多在媒体上“露脸”，或许有些小小的虚荣心，但这丝毫不影响其善举的价值，反而能够激励更多的人去做好事。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160218_uk_press_scs" target="bbc-mirror">英媒：中国南海的导弹和投资煤矿搁浅</a>
 </h2>
