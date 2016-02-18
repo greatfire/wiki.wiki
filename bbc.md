@@ -45,7 +45,7 @@
 </h2>
 <p>英国首相卡梅伦到布鲁塞尔参加决定欧盟是否接受英国改革提案的峰会，这也将对英国是否留在欧盟造成影响。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_myanmar_china" target="bbc-mirror">中国公司计划重启缅甸莱比塘铜矿项目</a>
 </h2>
