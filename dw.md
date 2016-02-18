@@ -17,6 +17,82 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HxFP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">周小川：央行不会把策略告诉投机商</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）同美联储或者欧洲央行不同，中国人民银行的独立性受到限制，行长周小川只能执行中央政府作出的政策，他没有引导金融政策辩论的权威，不能同政府唱反调，也不允许深入解释决策过程。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B8%AD%E5%9B%BD%E6%94%BF%E5%BA%9C%E6%8A%8A%E7%B4%A2%E7%BD%97%E6%96%AF%E7%9A%84%E8%AF%9D%E5%A4%AA%E5%BD%93%E7%9C%9F%E4%BA%86/a-19023187" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：“中国政府把索罗斯的话太当真了”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>股票下跌、增长乏力，投机“大鳄”索罗斯甚至断言中国经济将在2016年“硬着陆”。作为重要的出口市场，中国的好坏也直接关系到欧洲特别是德国经济的走向。近日，欧洲商会主席乌特克（Jörg Wuttke）接受了德国之声的采访。 (03.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AF%B9%E5%86%B2%E5%9F%BA%E9%87%91%E7%A9%BA%E8%A2%AD-%E4%BA%BA%E6%B0%91%E5%B8%81%E4%BD%95%E5%8E%BB%E4%BD%95%E4%BB%8E/a-19021368" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">对冲基金“空袭” 人民币何去何从？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国经济放缓的信号越来越多，外界不禁猜测这是否会使中国政府让人民币进一步贬值。大型对冲基金已大举押注人民币下跌。 (02.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8E%BB%E5%B9%B412%E6%9C%88%E4%B8%AD%E5%9B%BD%E5%A4%96%E6%B1%87%E5%82%A8%E5%A4%87%E9%99%8D%E5%B9%85%E5%88%9B%E5%8E%86%E5%8F%B2%E7%BA%AA%E5%BD%95/a-18966059" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">去年12月中国外汇储备降幅创历史纪录</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周四，中国央行公布的数据显示，2015年12月末中国外汇储备为3.33万亿美元，降幅达到1079亿美元，创史上最大降幅。 (07.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+在这一环境下，保持沉默是最安全的手法，虽然周小川上周末在接受《财新》采访时多少打破了这一沉默。该采访中，周小川说希望进一步改善沟通。他的有关货币投机的言论引发热议，尤其是在目前中国经济疲软、增长率滑到25年来最低、外汇储备以前所未有的速度锐减的背景下。</p>
+<p>
+谈到资本投机与政策透明的关系时，周小川表示， "对于投机者，则是博弈对手的关系，央行怎么可能把操作性策略都告诉他们？这就像是下棋，你不可能把准备的招数向对手和盘托出。"</p>
+<p>
+去年８月，中国央行出人意外地将人民币贬值近２％后不断表示，人民币继续贬值的基础不存在，中国会设法保持元的稳定，并同时允许人民币对美元的汇率有更大浮动的空间。</p>
+<p>
+不过，中国今年１月允许人民币再次贬值，虽然幅度不很大，但６个月以来，该货币的贬值累计已达到５％。１月时，投机商纷纷对人民币的走向表示悲观，这一背景下，人民币离岸汇率下跌了２％。</p>
+<p>
+去年１２月，中国人民银行推出人民币对多种货币组成的货币篮汇率指数即CFETS RMB Index，而市场则迫切希望知道这一机制是怎样操控的。但中国央行却没有对该机制作进一步解释，这一现象被国际货币基金总裁拉加德形容为"市场不喜欢的沟通失误。"</p>
+<p>
+周小川接受采访打破沉默时，当然清楚地知道其中的难点，他说，"央行肯定有明确和强烈的愿望去不断改进与公众及市场的沟通……同时，做好沟通也非易事。"</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19055663/17927252" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17927252_401,00.jpg" alt="Chinesische Zentralbank Hauptsitz Peking 2014"></a>
+
+</div> <p>
+<b>央行不可能绝对透明</b></p>
+<p>
+有关核心政策的决策，中国人民银行向来不发表会议全程记录，而为主导市场的期待走向，美联储和日本央行却发表这样的文件。中国央行也尚未制定出基于市场数据的指标性利率，后者也可以给出某些指导性。</p>
+<p>
+一名政府智库的高级经济专家说，"透明度问题涉及两个方面，一个是透明操作和透明的规定，另一方面则是预测性指导。把它们作为要求的话，人民银行是无法达到的。"但这名政府高参补充说，世界上没有一家央行绝对透明，也完全没有必要这样做。</p>
+<p>
+<b>不受投机商影响，很难做到</b></p>
+<p>
+上周全球市场笼罩在抛售的气氛下，中国则因为春节的因素股市关闭。本周一（2月15日）股市开市，周小川有关保持外汇与稳定货币的谈话还是起到"定心丸"的效果。中国国务院发展研究中心副主任隆国强表示，货币政策机构与市场的沟通非常重要。"周小川行长接受的长篇采访是迈出的很好的一步。"</p>
+<p>
+市场分析家不会期待中国央行全盘接受西方式的透明度，中国人民银行也肯定不会前瞻性公布他们允许人民币浮动的幅度，以及什么才是外汇储备的"安全区"。 分析家认为，而恰恰这一点让中国人民银行成为投机商手中的人质。隆国强说，央行希望普通投资者不受投机商的影响，但这很难达到。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HxDy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：红旗-9防空系统能做什么？</a>
 </h2>
 <p>
@@ -57,7 +133,7 @@
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HxCY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“中国独立电影的二舅”如是说</a>
 </h2>
@@ -947,33 +1023,6 @@
 陈岚指出：“如果农村的资源已经被耗尽，农村的就业机会和劳动收入越来越低，那么父母离开孩子去城里寻找更好的工作就是无法避免的。”<br><br>
 根据中华全国妇女联合会公布的2010年统计数字，中国有6100万留守儿童，其中57%是被托付给祖父母看管，余下的是由父母中留守的一方养育，或者寄养在其他监护人家里，还有3%完全无人照管。<br><br>
 尽管存在户口的限制，还是有数以百万计的儿童跟随父母进城务工，但是陈岚强调，这些孩子在城市里面临着巨大的劣势：“他们生活在城市的边缘地带，没有接受教育的机会，也没有医疗保障。”<br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HwDE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国2016年将迎接50万难民？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）杜塞尔多夫的地方媒体《莱茵邮报》（Rheinische Post）周二援引联邦移民与难民管理局（BAMF）局长维泽（Frank-Jürgen Weise）称，德国政府预计，2016年将有50万难民来到德国。维泽透露，德国内政部长德迈齐埃(Thomas de Maiziere)此前曾告知难民管理局，今年应为迎接50万难民做好准备。</p>
-<p>
-该报报道指出，维泽过去几周曾经公开作出预测，联邦移民与难民管理局今年将处理超过100万份避难申请。目前还有约37万份申请等待当局审批，此外，去年刚抵达德国的难民中，可能还有30万至40万人尚未提出避难申请。</p>
-<p>
-联邦移民与难民管理局周二则在一份公告中强调，目前尚未有关于难民人数的严肃预测，BAMF也尚未从联邦内政部获得任何基于实际预测的指示。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19051684/19029204" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19029204_404,00.jpg" alt="Deutschland Wiese PK zur Flüchtlingskrise" title="联邦移民与难民管理局（BAMF）局长维泽"></a>
-<p>联邦移民与难民管理局（BAMF）局长维泽</p>
-</div> <p>
-联邦移民与难民管理局承认，过去几日内确实曾多次在讨论中提及50万难民这一数字。但BAMF强调，这并非预测值，也不是2016年预计收到的避难申请数，而是在评估难民管理局的行政人力时提出的一个参考值。BAMF在公告中指出："BAMF预计，目前的可用资源可在今年处理约50万新避难申请者的申请文件，还有目前尚待审批或尚未提出的60万到70万份申请。"</p>
-<p>
-社民党议会党团主席奥珀曼（Thomas Oppermann）此前在德国电视一台和二台的节目"晨间杂志"（Morgenmagazin）中也对50万难民的预测数据提出质疑。他表示，德国正致力促使欧洲改善难民分配方式。"如果确实只有50万难民抵达德国，情况将能有所缓解。"根据统计，去年共有110万难民到达德国。</p>
-<p>
-<i><span lang="ZH"><em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></span></i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
