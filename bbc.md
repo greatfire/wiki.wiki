@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_poland_politics_walesa" target="bbc-mirror">瓦文萨再次否认曾与波共秘密警察合作</a>
+</h2>
+<p>波兰前总统瓦文萨表示，针对他又被指控与共产党时期秘密警察合作一事，他将在法庭上为自己进行辩护。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_iraq_speicher_sentences" target="bbc-mirror">伊拉克大屠杀事件 涉案40人被判死刑</a>
 </h2>
 <p>伊拉克法院判处涉嫌杀害1700名政府军新兵的40名罪犯死刑。“伊斯兰国”武装在2014年在一个占领的军营里实施了大屠杀。</p>
@@ -27,13 +33,13 @@
 </h2>
 <p>日本海上自卫队在截至18日的3天内向越南中部岘港派遣了2架P-3C巡逻机，与越南海军联合实施了海上搜索桌面演练。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_philippines_china_military" target="bbc-mirror">菲律宾总统阿基诺：没有计划武装对抗中国</a>
 </h2>
 <p>菲律宾总统阿基诺三世表示，虽然在有争议的南海地区局势紧张升级，但没有扩充军备的计划。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_spain_icbc_mof" target="bbc-mirror">中国政府：盼西班牙公正处理工商银行洗钱案</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>韩国最高情治单位国家情报院(国情院)18日上午在国会中称，掌握到朝鲜领袖金正恩指示准备对韩发动恐怖行动的情资，总统府青瓦台则要求尽速制订《恐怖行为防止法》，却引发正反攻防。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160218_coc_china_zhang_jinbiao" target="bbc-mirror">大家谈中国：“我们为何支持好人“求表扬”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160218_south_china_sea_ruling_us_china" target="bbc-mirror">美国官员警告中国遵从南海问题国际仲裁</a>
 </h2>
 <p>美国和欧盟星期三警告说，中国应当遵从国际仲裁法庭就菲律宾提出的与中国在南海主权争议问题上的裁决。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160217_falklands_fallon" target="bbc-mirror">英国防部长访福克兰称不会同阿根廷谈判</a>
-</h2>
-<p>法伦对福克兰群岛的访问是过去十多年英国国防大臣对英国靠近阿根廷的这片领土的首次访问。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
