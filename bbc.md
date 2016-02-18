@@ -21,13 +21,13 @@
 </h2>
 <p>关心慰安妇议题的人权团体台湾妇女救援基金会周三宣布，台湾首座慰安妇纪念馆将于3月8日妇女节挂牌，9月正式开幕。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_ankara_blast_turkey_vows_retaliation" target="bbc-mirror">安卡拉爆炸案至少28人丧生：土耳其发誓报复</a>
 </h2>
 <p>土耳其总统埃尔多安誓言将对安卡拉市中心周三发生的汽车炸弹爆炸事件进行报复。这次爆炸造成至少28人丧生、61人受伤。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_us_china_parachute_kids" target="bbc-mirror">中国留美学生涉欺凌同学遭判6至13年监禁</a>
 </h2>
