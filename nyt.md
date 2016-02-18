@@ -140,7 +140,7 @@
 </h2>
 <p>联合国高级人权官员对“非常令人担忧”的逮捕和失踪方式表示关切，称律师不应因为履行职业责任面临危险。同时该官员还对失踪的香港书商及中国的“电视认罪”感到担忧。                    Philippe Lopez/Agence France-Presse — Getty Images                    王宇                    日内瓦——周二，联合国高级人权官员要求中国立即无条件释放去年夏季开始遭到羁押的律师，并对这种“非常令人担忧”的逮捕和失踪方式表示关切。中国当局在从去年7月开始的打压行动中逮捕了逾250名律师、律师助理和活动人士。联合国人...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20160216/tc16grammys-redcarpet/" target="nyt-mirror">歌坛大咖盛装亮相格莱美红毯</a>
 </h2>
