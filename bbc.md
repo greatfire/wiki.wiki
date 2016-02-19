@@ -51,13 +51,13 @@
 </h2>
 <p>日本海上自卫队在截至18日的3天内向越南中部岘港派遣了2架P-3C巡逻机，与越南海军联合实施了海上搜索桌面演练。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_philippines_china_military" target="bbc-mirror">菲律宾总统阿基诺：没有计划武装对抗中国</a>
 </h2>
 <p>菲律宾总统阿基诺三世表示，虽然在有争议的南海地区局势紧张升级，但没有扩充军备的计划。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_spain_icbc_mof" target="bbc-mirror">中国政府：盼西班牙公正处理工商银行洗钱案</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>中国万宝公司计划在今年5月份重启在缅甸一度有争议的莱比塘铜矿合资项目。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160218_apple_pay_in_china" target="bbc-mirror">Apple Pay登录中国 绑卡火爆致延迟</a>
 </h2>
