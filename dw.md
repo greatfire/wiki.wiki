@@ -17,6 +17,97 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hyt2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平“检阅”官媒     央视“姓党”示忠</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）2月19日，中国国家主席习近平在北京主持召开了"党的新闻舆论工作座谈会"。之前，他分别依次到人民日报、新华社、中央电视台"参观调研"，与中国官媒的工作人员进行互动。</p>
+<p>
+中央电视台为此播出了长达近17分钟的新闻报道。画面中，习近平所到之处掌声雷鸣。各大媒体工作人员起立齐声高喊"总书记好"、"给总书记拜年"。画面上新华社的媒体工作者打出了"我们听党指挥"的大幅字号。在参观中央电视台时，有许多工作人员拥挤在一个工作间的门口，不敢向习近平迈得太近，却争先恐后的高喊着"总书记好"，奋力争取和习近平握手的机会。</p>
+<p>
+习近平向中央电视台北美分部的工作人员提出要求称，要他们客观、真实、全面的"讲好中国故事"。他随后在召开的工作座谈会上表示，"必须把政治方向摆在第一位，牢牢坚持党性原则，牢牢坚持马克思主义新闻观，牢牢坚持正确舆论导向，牢牢坚持正面宣传为主。"</p>
+<p>
+<b>"必须姓党"</b></p>
+<p>
+习近平强调，"党的新闻舆论工作坚持党性原则，最根本的是坚持党对新闻舆论工作的领导。"党和政府主办的媒体是党和政府的宣传阵地，"必须姓党"。</p>
+<p>
+由此，中国媒体必须"姓党"的问题再次被最高领导人习近平作为重点提出。而从网络社交媒体上广为流传的一张照片来看，中央电视台也完全领会了习近平的意思。在一幅巨幕显示屏的红色背景上，打出了"央视姓党、绝对忠诚、请您检阅"的字样。截至发稿，该照片的真实性并未得到证实。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19061964/19061970" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19061970_401,00.jpg" alt="Screenshot Twitter Account @iruitui" title="网络社交媒体Twitter上流传着有关央视打出“央视姓党、绝对忠诚、请您检阅”字样的照片"></a>
+<p>网络社交媒体Twitter上流传着有关央视打出“央视姓党、绝对忠诚、请您检阅”字样的照片</p>
+</div> <p>
+纵览同样受到中国宣传机关审查的网络百科，能够发现与习近平所说媒体必须"姓党"的不同说法。"互动百科"在"新闻媒体"的定义中明确指出："媒体，鉴于其职责, 应该是客观、 真实、中立的，不带有任何政权倾向性的。否则，带有任何政治偏倾的电视、报纸、电台都是不公正的、带有欺骗性的。""百度百科"对"新闻媒体"的定义缺少信息。但其中也没有提出媒体"必须姓党"的概念。</p>
+<p>
+<b>马克思主义新闻观</b></p>
+<p>
+习近平对党政媒体应该"姓党"的要求还体现在"党的新闻舆论媒体的所有工作，都要体现党的意志、反映党的主张，维护党中央权威、维护党的团结，做到爱党、护党、为党"都要增强"看齐意识，在思想上政治上行动上同党中央保持高度一致"。</p>
+<p>
+同时，习近平在此次调研和召开座谈会的过程中还指出新闻观是"新闻舆论工作的灵魂"。要"深入开展马克思主义新闻观教育"。而根据"百度百科"对"马克思主义新闻观"性质和基础的基本定义，这套理论要求记者"根据事实来描写事实，不能根据希望来描写事实"，并定义报纸是对当权者"孜孜不倦的揭露者"，指出"出版自由是一种基本的自由，是实现其他自由的保证。"</p>
+<p>
+<b>网络舆论的反映</b></p>
+<p>
+在受中国宣传机构屏蔽的推特（Twitter）社交媒体平台上，习近平有关媒体"必须姓党"的表态也引起了一定的反响。署名"波放春风"的推特用户指出："习近平调研，CCTV打出奴性实足的'央视姓党，绝对忠诚，请您检阅'标语，一句大实话道出了央视是党的私器实质，比'党的喉舌'来得更干脆。其实'性党'的原创是习，习在视察解放军报时就强调'军报姓党'"。"用户"波放春风"表示："在中国党领导一切，还有什么不姓党的？独裁者总是如此愚蠢可笑，习就是个逗逼、开心果。"</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%BC%9A%E5%B0%86%E4%B8%AD%E5%9B%BD%E5%B8%A6%E5%90%91%E4%BD%95%E6%96%B9/a-18951749" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：习近平会将中国带向何方？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>香港学者林和立写了一本关于习近平的新书，《新苏黎世报》周三关注了此事，探讨这位中国一把手以及他所领导下的中国。《世界报》则继续关注中国上周日新通过的反恐法。 (30.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AA%92%E4%BD%93%E4%BA%BA%E7%9A%84%E6%8C%91%E6%88%98/a-17749864" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">媒体人的挑战</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>6月30日至7月2日，德国之声全球媒体论坛（Global Media Forum）在波恩举行，来自100多个国家的2000多名专家与会。凤凰卫视咨询台执行总编、副台长吕宁思是受邀嘉宾之一。德国之声借此机会就香港媒体的发展状况等对他进行了采访。 (06.07.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%A8%81%E8%83%81%E4%B8%96%E7%95%8C%E5%AA%92%E4%BD%93%E7%9A%84%E7%8B%AC%E7%AB%8B%E6%80%A7/a-17429235" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国威胁世界媒体的独立性</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>来自记者无疆界、保护记者委员会及国际记者联会等记者权利组织的报告显示，中共正将媒体审查与自我审查扩大到港澳台及其它外国媒体。
+(13.02.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%82%AC%E5%B4%96%E4%B8%8A%E7%9A%84%E4%B8%AD%E5%9B%BD%E6%96%B0%E9%97%BB%E8%87%AA%E7%94%B1/a-17392471" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">悬崖上的中国新闻自由</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>国际记者联会亚太区发布的2013年中国自由年度报告，称中国新闻自由状况更加恶化，呼吁国际社会尤其是联合国人权理事会履行自己的职责，敦促中国政府开放更多言论空间。 (28.01.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>署名为"小悲"的推特用户写道："央视从来就姓党，这点不用过度解读。真正值得解读的是：央视领导，包括习近平本人都把这次视察看做'检阅'！这才是重点！这帮人从来就没把自己当什么'媒体人'，也从来不把报道的东西看作'新闻'！他们实际上是作为一支专业造假的'军队'而存在的。"</p>
+<p>
+在受中国宣传机构严格审查的社交网络新浪微博上，大部分用户的可见表态都是支持习近平的声音。但同时也有包括"艾露恩之光"在内的用户指出："党和政府主办的媒体必须姓党，那么，中国可以有不是党和政府主办的媒体吗。"新浪微博用户"猎头LeoYang"指出："拿着纳税人的钱兴办的媒体，不为纳税人服务却只为党服务"。用户"靠倒"则对习近平此次媒体放话评论称："恐惧，溢于言表。"</p>
+<p>
+<b>拍马诗？反诗？</b></p>
+<p>
+也就是在习近平到各大官媒"调研"的同时，一篇据称是出自新华通讯社高层领导的"赞美诗"，在中国社交网络广泛流传。未经证实的消息指出，该诗出自新华社参考新闻编辑部副主任蒲立业之手，其中包含"总书记，您的背影我的目光 ……我的手指正让手机滚烫……今天有大片向您问好声，今天有诗撕开我的胸腔。"等让众多网友认为是"阿谀奉承，拍领导马屁"的词句。但也有网友分析称，诗中有关"宣武门如潮的车辆"暗指北京顽疾之交通拥堵，"手指正让手机滚烫"讽刺中国制造业水平。这首诗的"反诗"气质比较严重，其实是一种高级黑。</p>
+<p>
+<i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HytL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚停火日不停火</a>
 </h2>
 <p>
@@ -523,7 +614,7 @@ rechts
 <em>政治学家、汉学家克罗伊策尔（Peter Kreuzer）是德国黑森州和平与冲突基金会莱布尼茨研究所（Leibniz-Institut Hessische Stiftung Friedens- und Konfliktforschung）的董事会成员。</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HyKb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国宣布加大制裁朝鲜力度</a>
 </h2>
@@ -955,55 +1046,6 @@ rechts
 但是，业内分析人士则认为，和国外同行相比，中资银行并不算是最为恶劣的规则破坏者。安永咨询的合伙人怀特曼(Mark Wightman)说："和其他因涉嫌洗钱而被处罚的金融机构相比，中国的银行在榜单上根本排不上号，尽管它们被要求采取措施加强监管。"怀特曼还指出，随着旨在促成全球税务信息自动交换的《共同申报准则》(CRS)于今年生效，全球各银行在反洗钱领域将会面临更为严格的监管。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HxFx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">说走就走 奥巴马将于3月访问古巴</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）这将是一次历史性的访问。就在不久前，人们还曾认为这是不可能实现的事情。美国政府工作人员向德新社记者表示，白宫将于今日（2月18日）正式公布奥巴马总统访问古巴的日程。访问古巴是奥巴马南美之行的一个组成部分。</p>
-<p>
-1928年1月-也就是还在古巴革命领袖菲德尔.卡斯特罗（ Fidel Castro ）1959年掌管政权之前很久-当时的美国总统卡尔文·柯立芝（Calvin Coolidge ）访问了古巴首都哈瓦那，成为迄今唯一一位访问过古巴的在任美国总统。1948年，当时的美国总统杜鲁门（Harry Truman）曾经拜访位于古巴关塔那摩的美军基地，卸任总统吉米.卡特（ Jimmy Carter ）也曾在2011年到访古巴。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19055697/18721631" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18721631_404,00.jpg" alt="USA Kuba Jose Cabanas erster Botschafter" title="美国驻古巴新任大使卡巴纳斯（Jose Cabanas）"></a>
-<p>美国驻古巴新任大使卡巴纳斯（Jose Cabanas）</p>
-</div> <p>
-<b>结束政治冰冻期</b></p>
-<p>
-自菲德尔·卡斯特罗60年代初开展社会主义革命之后，美国便中断了同这个加勒比国家的经贸往来。一年多前，在梵蒂冈的调停下，奥巴马总统与古巴总统、菲德尔·卡斯特罗的弟弟劳尔·卡斯特罗（Raúl Castro）不再
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%AF%BC%E5%BC%B9%E8%A2%AB%E8%AF%AF%E8%BF%90%E5%88%B0%E5%8F%A4%E5%B7%B4/a-18967030">相互为敌</a>，从而结束了双方之间的政治冰冻期。</p>
-<p>
-2015年，双方继续相互靠拢，开始就恢复双边关系正常化正式举行谈判。去年5月，白宫将古巴从美国的恐怖主义名单中删除。7月份，两国互设大使馆，重新
-<a href="http://dw.com/zh/%E5%8F%A4%E5%B7%B4%E5%9B%BD%E6%97%97%E9%A3%98%E6%89%AC%E5%9C%A8%E5%8D%8E%E7%9B%9B%E9%A1%BF/a-18594973">恢复了外交关系。</a></p>
-<p>
-<b>美国公民游古巴仍受限</b></p>
-<p>
-奥巴马不顾共和党人的强烈反对，取消了对这个社会主义国家的一系列制裁措施。但是美国公民前往古巴照例需要特别许可证。只有在美国国会彻底取消对该国的贸易封锁之后，美国公民才有可能完全享有前往古巴的旅行自由。但是，由于在野党共和党控制着国会，因此，2016年冬季无望彻底取消贸易封锁。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19055697/19049975" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19049975_404,00.jpg" alt="Kuba Tourismus Havanna" title="古巴首都哈瓦那街头的游客"></a>
-<p>古巴首都哈瓦那街头的游客</p>
-</div>
-<p>为贸易往来和直接通邮所提供的便利是两国在恢复关系正常化的道路上迈出的最新一步。上周二（2月9日），美国和古巴代表签署了一项长期航空协定，就允许每天多达110个航班相互往来于两国之间达成共识。从今年秋季开始，两国将重新开通中断了50多年的商业航班。</p>
-<p>
-<b>来自共和党人的批评</b></p>
-<p>
-自奥巴马访问古巴的消息传出后，这一旅行计划便受到共和党人的尖锐批评。总统竞选人、出身古巴流亡者家庭的佛罗里达州参议员鲁比奥（Marco Rubio）批评奥巴马的访问计划是一个巨大的错误。</p>
-<p>
-鲁比奥向美国有线电视新闻网CNN表示，在古巴执政的是一个禁止举行选举的"专制政权"。自从
-<a href="http://dw.com/zh/%E7%BE%8E%E5%8F%A4%E5%90%8C%E6%84%8F%E6%AD%A3%E5%BC%8F%E4%BA%92%E8%AE%BE%E5%A4%A7%E4%BD%BF%E9%A6%86/a-18554934">美国在哈瓦那开设大使馆</a>以来，该国并没有出现较好的变化。菲德尔·
-<a href="http://dw.com/zh/%E8%80%81%E5%8D%A1%E6%96%AF%E7%89%B9%E7%BD%97%E6%88%91%E4%B8%8D%E4%BF%A1%E4%BB%BB%E7%BE%8E%E5%9B%BD/a-18216554">卡斯特罗执政</a>后，成千上万的古巴人流亡美国，他们中有很多人反对两国间的相互靠拢。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
