@@ -87,7 +87,7 @@
 </h2>
 <p>越南说，他们对北京在南中国海的永兴岛上部署地对空导弹表示“深切关注”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_us_trump_china_ceaseanddesist" target="bbc-mirror">特朗普谈中国：若当选将向中国发“禁令”</a>
 </h2>
