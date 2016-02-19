@@ -45,7 +45,7 @@
 </h2>
 <p>英媒19日有关中国报道包括山东老汉活出殡，美国吁盟友共同对付中国等等。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_japan_senkaku_diaoyu_island_china" target="bbc-mirror">东京都建议日本政府建设钓鱼岛</a>
 </h2>
