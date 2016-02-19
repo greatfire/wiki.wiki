@@ -33,7 +33,7 @@
 </h2>
 <p>美国总统奥巴马签署获国会参众两院通过的法案，加强制裁朝鲜，以回应朝鲜拒绝停止核武计划。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_pope_trump_mexico" target="bbc-mirror">特朗普促边界修墙 教皇批其反移民立场</a>
 </h2>
