@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160219_taiwan_quake_question" target="bbc-mirror">台湾立法院举行地震灾后首次总质询</a>
+</h2>
+<p>台湾立法院于2月19日举行了新立院开议以来的第一次质询。会中聚焦台南地震的灾后重建，以及新科立委“处女秀”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_madrid_icbc_money_laundering" target="bbc-mirror">工行马德里“洗钱”案：第6名工作人员被捕</a>
+</h2>
+<p>西班牙警方说，他们已经逮捕了中国工商银行马德里分行的第6名高管。这是其对该行洗钱和税务诈骗调查的一部分。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_madrid_icbc_money_laundering" target="bbc-mirror">工行马德里“洗钱”案：第6名高管被逮捕</a>
 </h2>
 <p>西班牙警方说，他们已经逮捕了中国工商银行马德里分行的第6名高管。这是其对该行洗钱和税务诈骗调查的一部分。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>泡菜有名，法式面包也比法国人做得好？韩国人口味不停地变。人从吃米改吃面，狗从盘中餐改座上客。烹调从为加油改成为休闲。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160219_coc_traditions_women" target="bbc-mirror">大家谈中国：城里媳妇掀掉的是陈规陋习</a>
 </h2>
@@ -81,7 +93,7 @@
 </h2>
 <p>欧盟官员表示，欧盟将在三月初就移民危机举行一次特别峰会。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_us_russian_fighter_jet_sale_iran" target="bbc-mirror">美国：俄对伊朗出售战机将违反武器禁令</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_japan_vietnam_defence" target="bbc-mirror">南海局势紧张 日本P-3C在越南演练</a>
 </h2>
 <p>日本海上自卫队在截至18日的3天内向越南中部岘港派遣了2架P-3C巡逻机，与越南海军联合实施了海上搜索桌面演练。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_philippines_china_military" target="bbc-mirror">菲律宾总统阿基诺：没有计划武装对抗中国</a>
-</h2>
-<p>菲律宾总统阿基诺三世表示，虽然在有争议的南海地区局势紧张升级，但没有扩充军备的计划。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_spain_icbc_mof" target="bbc-mirror">中国政府：盼西班牙公正处理工商银行洗钱案</a>
-</h2>
-<p>分析人士认为，对于像工商银行这样的中资银行而言，由于其规模已经达到一定程度，再加上其法律意识薄弱，且不重视合规，已经成为各国监管部门的关注对象。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
