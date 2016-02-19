@@ -57,7 +57,7 @@
 </h2>
 <p>菲律宾总统阿基诺三世表示，虽然在有争议的南海地区局势紧张升级，但没有扩充军备的计划。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_spain_icbc_mof" target="bbc-mirror">中国政府：盼西班牙公正处理工商银行洗钱案</a>
 </h2>
