@@ -21,7 +21,7 @@
 </h2>
 <p>美国著名女作家作者哈波李在家乡阿拉巴马州门罗维尔逝世，享寿89岁。她的经典小说《梅冈城故事》1961年获得普立兹奖。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_us_libya_is_raid" target="bbc-mirror">美军空袭利比亚“伊斯兰国”营地38死</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>在日本一名议员表示美国总统奥巴马身上流着“奴隶的血液”引发争议后，日本首相安倍晋三对此发出严厉的谴责。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160219_china_xi_media" target="bbc-mirror">习近平访问官媒 呼吁增强国际话语权</a>
 </h2>
 <p>中国国家主席习近平周五（2月19日）到访三家官媒，并在中共新闻舆论工作座谈会上呼吁媒体更好地向世界报道中国，加强国际影响力。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160219_taiwan_quake_question" target="bbc-mirror">台湾立法院举行地震灾后首次总质询</a>
 </h2>
