@@ -45,7 +45,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HyF0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">设定难民上限 奥地利欧盟峰会上“挨批”</a>
 </h2>
@@ -71,7 +71,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HxWV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆一难民营保安受到性侵指控</a>
 </h2>
@@ -101,7 +101,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HxRB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一张网上坐标图 戳穿针对难民的谣言</a>
 </h2>
