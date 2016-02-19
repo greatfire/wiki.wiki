@@ -27,7 +27,7 @@
 </h2>
 <p>英国首相卡梅伦试图说服欧盟国家领导人，希望他们在英国举行是否留在欧盟的全民公决之前同意他提出的改革建议。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_us_nkorea_obama" target="bbc-mirror">白宫：奥巴马总统签署法案加强制裁朝鲜</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>罗马天主教皇方济各对美国共和党总统候选人特朗普提出批评说，一个只考虑建墙而不是建桥的人，不是基督徒。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_poland_politics_walesa" target="bbc-mirror">瓦文萨再次否认曾与波共秘密警察合作</a>
 </h2>
