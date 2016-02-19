@@ -106,7 +106,7 @@
 <i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HytL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚停火日不停火</a>
 </h2>
@@ -486,7 +486,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HyRj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国官媒：美若侵犯领海应采取警告射击</a>
 </h2>
