@@ -72,7 +72,7 @@
 <em>政治学家、汉学家克罗伊策尔（Peter Kreuzer）是德国黑森州和平与冲突基金会莱布尼茨研究所（Leibniz-Institut Hessische Stiftung Friedens- und Konfliktforschung）的董事会成员。</em></p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HyKb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国宣布加大制裁朝鲜力度</a>
 </h2>
@@ -143,7 +143,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HyF0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">设定难民上限 欧盟峰会上奥地利“挨批”</a>
 </h2>
