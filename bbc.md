@@ -21,7 +21,7 @@
 </h2>
 <p>美军在利比亚空袭极端组织“伊斯兰国”武装营地，打死至少38名武装分子，相信击毙该组织负责指挥的一名高级成员。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_uk_eu_summit" target="bbc-mirror">避免英国脱欧 欧盟峰会谈判再“开夜车”</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>泡菜有名，法式面包也比法国人做得好？韩国人口味不停地变。人从吃米改吃面，狗从盘中餐改座上客。烹调从为加油改成为休闲。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160219_coc_traditions_women" target="bbc-mirror">大家谈中国：城里媳妇掀掉的是陈规陋习</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>英媒19日有关中国报道包括山东老汉活出殡，美国吁盟友共同对付中国等等。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_japan_senkaku_diaoyu_island_china" target="bbc-mirror">东京都建议日本政府建设钓鱼岛</a>
 </h2>
