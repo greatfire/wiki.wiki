@@ -81,7 +81,7 @@
 </h2>
 <p>美国共和党参选人特朗普在南卡竞选时说，一旦当选将向中国等政府签发“法院禁令”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/02/160219_sport_rooney_china" target="bbc-mirror">足球：中超俱乐部欲“天价”收购曼联前锋鲁尼</a>
 </h2>
