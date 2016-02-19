@@ -39,7 +39,7 @@
 </h2>
 <p>欧盟官员表示，欧盟将在三月初就移民危机举行一次特别峰会。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_us_russian_fighter_jet_sale_iran" target="bbc-mirror">美国：俄对伊朗出售战机将违反武器禁令</a>
 </h2>
