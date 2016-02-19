@@ -27,13 +27,13 @@
 </h2>
 <p>东京都知事舛添要一接受《产经新闻》专访，声称他已向日本政府提交了在尖阁诸岛（中国称钓鱼岛）建设渔业和环保设施的提案，“希望政府对这一战略性活用方案尽快做出决定”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160219_uber_china_lose" target="bbc-mirror">优步总裁：去年在中国亏损逾10亿美元</a>
 </h2>
 <p>以手机app为主要平台的打车服务公司优步（Uber）进军中国遭遇“凶猛对手”，去年在中国亏损超过10亿美元。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160219_taiwan_evergreen_group_president" target="bbc-mirror">台湾航运巨头长荣：创办人四子接班集团总裁</a>
 </h2>
