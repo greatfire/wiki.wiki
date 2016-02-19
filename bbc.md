@@ -45,7 +45,7 @@
 </h2>
 <p>精神病在很多地方仍是个禁忌话题。但在台湾，最近几年采取了不少改善精神病患者的措施。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_abe_rebukes_slave_remark" target="bbc-mirror">日首相安倍批发表奥巴马“奴隶”言论议员</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>中国计划出台政策，旨在简化外国人在华申请永久居留的程序,并允许持中国绿卡的外国人参加中国社保。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160219_fooc_bakers" target="bbc-mirror">记者来鸿：世界最棒面包师在……韩国！</a>
 </h2>
