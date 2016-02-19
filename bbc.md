@@ -39,7 +39,7 @@
 </h2>
 <p>波兰前总统瓦文萨表示，针对他又被指控与共产党时期秘密警察合作一事，他将在法庭上为自己进行辩护。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_iraq_speicher_sentences" target="bbc-mirror">伊拉克大屠杀事件 涉案40人被判死刑</a>
 </h2>
