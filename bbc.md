@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_uk_eu_summit" target="bbc-mirror">避免英国脱欧 欧盟峰会谈判再“开夜车”</a>
+</h2>
+<p>重点讨论英国是否继续留在欧盟以及欧盟接待难民政策的欧盟峰会仍然在继续，各国领导人可能会在周五夜间继续谈判。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160219_apple_error53" target="bbc-mirror">苹司为Error 53道歉 推出更新版</a>
 </h2>
 <p>在iPhone手机经过非授权厂商维修出现死机现象发生之后，苹果公司向iPhone用户表示道歉，并提供了一个解决方案。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>台湾立法院于2月19日举行了新立院开议以来的第一次质询。会中聚焦台南地震的灾后重建，以及新科立委“处女秀”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_madrid_icbc_money_laundering" target="bbc-mirror">工行马德里“洗钱”案：第6名工作人员被捕</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>BBC证实，中超某俱乐部正式开出“不可置信价钱”，希望收购曼联前锋鲁尼。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160219_foreigners_china_residency" target="bbc-mirror">中国简化绿卡程序并允许持绿卡者参加社保</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_us_russian_fighter_jet_sale_iran" target="bbc-mirror">美国：俄对伊朗出售战机将违反武器禁令</a>
 </h2>
 <p>美国政府官员表示，俄罗斯打算向伊朗出售战机的计划将违反联合国针对德黑兰的武器禁令。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_eu_uk_summit_no_progress" target="bbc-mirror">欧盟峰会：改革方案谈判“未取得进展”</a>
-</h2>
-<p>英国首相卡梅伦试图说服欧盟国家领导人，希望他们在英国举行是否留在欧盟的全民公决之前同意他提出的改革建议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
