@@ -57,7 +57,7 @@
 </h2>
 <p>日本海上自卫队在截至18日的3天内向越南中部岘港派遣了2架P-3C巡逻机，与越南海军联合实施了海上搜索桌面演练。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_philippines_china_military" target="bbc-mirror">菲律宾总统阿基诺：没有计划武装对抗中国</a>
 </h2>
