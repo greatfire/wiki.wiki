@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_migrant_crisis_eu_turkey_summit" target="bbc-mirror">移民危机：欧盟与土耳其三月将举行特别峰会</a>
+</h2>
+<p>欧盟官员表示，欧盟将在三月初就移民危机举行一次特别峰会。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_us_russian_fighter_jet_sale_iran" target="bbc-mirror">美国：俄对伊朗出售战机将违反武器禁令</a>
 </h2>
 <p>美国政府官员表示，俄罗斯打算向伊朗出售战机的计划将违反联合国针对德黑兰的武器禁令。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_us_cuba_visit" target="bbc-mirror">美国总统奥巴马即将宣布访问古巴日期</a>
 </h2>
 <p>美国总统奥巴马将在周四宣布他不久即将访问古巴。这次访问将在他几周内访问拉美期间展开。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160218_fooc_italian_island_migrants" target="bbc-mirror">记者来鸿：被冷落的地中海度假天堂</a>
-</h2>
-<p>兰佩杜萨。大批衣衫破烂的难民，无数全副武装的警察。一些当地人慨叹，此情此景俨如“法西斯死灰复燃”。谁想来这儿放松？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
