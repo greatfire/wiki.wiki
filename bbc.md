@@ -21,7 +21,7 @@
 </h2>
 <p>欧洲理事会主席图斯克表示，有关英国与欧盟的改革方案获得了一致支持。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_harper_lee_death" target="bbc-mirror">美国经典小说《梅冈城故事》作者逝世</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>美国共和党参选人特朗普在南卡竞选时说，一旦当选将向中国等政府签发“法院禁令”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/02/160219_sport_rooney_china" target="bbc-mirror">足球：中超俱乐部欲“天价”收购曼联前锋鲁尼</a>
 </h2>
