@@ -45,13 +45,13 @@
 </h2>
 <p>西班牙警方说，他们已经逮捕了中国工商银行马德里分行的第6名高管。这是其对该行洗钱和税务诈骗调查的一部分。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_madrid_icbc_money_laundering" target="bbc-mirror">工行马德里“洗钱”案：第6名高管被逮捕</a>
 </h2>
 <p>西班牙警方说，他们已经逮捕了中国工商银行马德里分行的第6名高管。这是其对该行洗钱和税务诈骗调查的一部分。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_vietnam_protest_china" target="bbc-mirror">越南就永兴岛导弹向北京和联合国抗议</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>英媒19日有关中国报道包括山东老汉活出殡，美国吁盟友共同对付中国等等。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_japan_senkaku_diaoyu_island_china" target="bbc-mirror">东京都建议日本政府建设钓鱼岛</a>
 </h2>
