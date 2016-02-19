@@ -105,7 +105,7 @@
 </h2>
 <p>中国计划出台政策，旨在简化外国人在华申请永久居留的程序,并允许持中国绿卡的外国人参加中国社保。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160219_fooc_bakers" target="bbc-mirror">记者来鸿：世界最棒面包师在……韩国！</a>
 </h2>
