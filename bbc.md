@@ -105,7 +105,7 @@
 </h2>
 <p>长久生活在农村地区的人而言，女性不被允许上桌的习惯成为自然；但沉闷的屋子总需要打破，要有阳光照射进来，要有文明的播撒。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160219_press_china_funeral_sce" target="bbc-mirror">英媒：中国老人活出殡 美拉盟友联合制华</a>
 </h2>
