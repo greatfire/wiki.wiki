@@ -57,7 +57,7 @@
 </h2>
 <p>泡菜有名，法式面包也比法国人做得好？韩国人口味不停地变。人从吃米改吃面，狗从盘中餐改座上客。烹调从为加油改成为休闲。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160219_coc_traditions_women" target="bbc-mirror">大家谈中国：城里媳妇掀掉的是陈规陋习</a>
 </h2>
