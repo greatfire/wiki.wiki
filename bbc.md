@@ -21,7 +21,7 @@
 </h2>
 <p>欧洲理事会主席图斯克表示，有关英国与欧盟的改革方案获得了一致支持。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_harper_lee_death" target="bbc-mirror">美国经典小说《梅冈城故事》作者逝世</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>重点讨论英国是否继续留在欧盟以及欧盟接待难民政策的欧盟峰会仍然在继续，各国领导人可能会在周五夜间继续谈判。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160219_apple_error53" target="bbc-mirror">苹司为Error 53道歉 推出更新版</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>台湾立法院于2月19日举行了新立院开议以来的第一次质询。会中聚焦台南地震的灾后重建，以及新科立委“处女秀”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_madrid_icbc_money_laundering" target="bbc-mirror">工行马德里“洗钱”案：第6名工作人员被捕</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>BBC证实，中超某俱乐部正式开出“不可置信价钱”，希望收购曼联前锋鲁尼。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160219_foreigners_china_residency" target="bbc-mirror">中国简化绿卡程序并允许持绿卡者参加社保</a>
 </h2>
