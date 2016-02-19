@@ -21,7 +21,7 @@
 </h2>
 <p>BBC证实，中超某俱乐部正式开出“不可置信价钱”，希望收购曼联前锋鲁尼。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160219_foreigners_china_residency" target="bbc-mirror">中国简化绿卡程序并允许持绿卡者参加社保</a>
 </h2>
