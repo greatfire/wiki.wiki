@@ -38,7 +38,7 @@
 </h2>
 <p>苹果和其他科技巨头的成功，是建立在隐私安全之上的，这些公司有动机也有能力抵制政府获取用户数据的要求。长远来看，它们是这场对抗的赢家。                Chip Somodevilla/Getty Images                苹果公司首席执行官蒂莫西·D·库克。                                    Lam Yik Fei/Getty Images                    2013年，消费者在香港排队购买iPhone。                                        Andrew Sonde...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160219/c19db-ingram/" target="nyt-mirror">海航集团子公司60亿美元收购美国科技企业</a>
 </h2>
