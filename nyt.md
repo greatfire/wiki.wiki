@@ -134,7 +134,7 @@
 </h2>
 <p>法院要求苹果解锁加州枪案凶犯的iPhone手机，苹果CEO库克发表声明拒绝执行，称侵犯隐私并有安全隐患。分析称中国可能参考美国做法干涉外国企业。                Jeff Chiu/Associated Press                加州法官下令要求苹果公司解锁加州枪案袭击者使用过的iPhone ，数小时后，苹果首席执行官库克发布了一封致消费者的信。发生在圣贝纳迪诺的枪击案共造成14人遇难。                                    Andrew Burton/Getty Images                    苹果等科技公司表...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160218/c18chinatelescope/" target="nyt-mirror">中国建大型望远镜寻找外星人，重置近万居民</a>
 </h2>
