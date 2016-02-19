@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160219_video_taiwan_mental_health" target="bbc-mirror">视频：台湾精神病患者重拾信心</a>
+</h2>
+<p>精神病在很多地方仍是个禁忌话题。但在台湾，最近几年采取了不少改善精神病患者的措施。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_abe_rebukes_slave_remark" target="bbc-mirror">日首相安倍批发表奥巴马“奴隶”言论议员</a>
+</h2>
+<p>在日本一名议员表示美国总统奥巴马身上流着“奴隶的血液”引发争议后，日本首相安倍晋三对此发出严厉的谴责。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160219_china_xi_media" target="bbc-mirror">习近平访问官媒 呼吁增强国际话语权</a>
+</h2>
+<p>中国国家主席习近平周五（2月19日）到访三家官媒，并在中共新闻舆论工作座谈会上呼吁媒体更好地向世界报道中国，加强国际影响力。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160219_taiwan_quake_question" target="bbc-mirror">台湾立法院举行地震灾后首次总质询</a>
 </h2>
 <p>台湾立法院于2月19日举行了新立院开议以来的第一次质询。会中聚焦台南地震的灾后重建，以及新科立委“处女秀”。</p>
@@ -38,6 +56,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_vietnam_protest_china" target="bbc-mirror">越南就永兴岛导弹向北京和联合国抗议</a>
 </h2>
 <p>越南说，他们对北京在南中国海的永兴岛上部署地对空导弹表示“深切关注”。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_us_trump_china_ceaseanddesist" target="bbc-mirror">特朗普谈中国：若当选将向中国发“禁令”</a>
+</h2>
+<p>美国共和党参选人特朗普在南卡竞选时说，一旦当选将向中国等政府签发“法院禁令”。</p>
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
@@ -110,30 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_us_nkorea_obama" target="bbc-mirror">白宫：奥巴马总统签署法案加强制裁朝鲜</a>
 </h2>
 <p>美国总统奥巴马签署获国会参众两院通过的法案，加强制裁朝鲜，以回应朝鲜拒绝停止核武计划。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_pope_trump_mexico" target="bbc-mirror">特朗普促边界修墙 教皇批其反移民立场</a>
-</h2>
-<p>罗马天主教皇方济各对美国共和党总统候选人特朗普提出批评说，一个只考虑建墙而不是建桥的人，不是基督徒。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_poland_politics_walesa" target="bbc-mirror">瓦文萨再次否认曾与波共秘密警察合作</a>
-</h2>
-<p>波兰前总统瓦文萨表示，针对他又被指控与共产党时期秘密警察合作一事，他将在法庭上为自己进行辩护。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_iraq_speicher_sentences" target="bbc-mirror">伊拉克大屠杀事件 涉案40人被判死刑</a>
-</h2>
-<p>伊拉克法院判处涉嫌杀害1700名政府军新兵的40名罪犯死刑。“伊斯兰国”武装在2014年在一个占领的军营里实施了大屠杀。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_japan_vietnam_defence" target="bbc-mirror">南海局势紧张 日本P-3C在越南演练</a>
-</h2>
-<p>日本海上自卫队在截至18日的3天内向越南中部岘港派遣了2架P-3C巡逻机，与越南海军联合实施了海上搜索桌面演练。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
