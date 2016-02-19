@@ -78,7 +78,7 @@
 </h2>
 <p>SPAM 给央视设计了个新logo<br><img src="http://ww2.sinaimg.cn/large/a90c3530gw1f14yw4a1u5j20zk0qo406.jpg"></p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3944333667789235" target="freeweibo-mirror">→_→[哈哈] //@清华孙立平:第一句有问题。这么重要的活…</a>
 </h2>
@@ -120,7 +120,7 @@
 </h2>
 <p>看看效果赶个时髦～<br><img src="http://ww2.sinaimg.cn/large/d60724d4jw1f14tnvhw82g205s03dqng.gif"></p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3944297864422192" target="freeweibo-mirror">//@___crystal_:倒退程度令人匪夷所思、瞠目结舌…</a>
 </h2>
