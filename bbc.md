@@ -63,13 +63,13 @@
 </h2>
 <p>在日本一名议员表示美国总统奥巴马身上流着“奴隶的血液”引发争议后，日本首相安倍晋三对此发出严厉的谴责。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160219_china_xi_media" target="bbc-mirror">习近平访问官媒 呼吁增强国际话语权</a>
 </h2>
 <p>中国国家主席习近平周五（2月19日）到访三家官媒，并在中共新闻舆论工作座谈会上呼吁媒体更好地向世界报道中国，加强国际影响力。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160219_taiwan_quake_question" target="bbc-mirror">台湾立法院举行地震灾后首次总质询</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>美国共和党参选人特朗普在南卡竞选时说，一旦当选将向中国等政府签发“法院禁令”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/02/160219_sport_rooney_china" target="bbc-mirror">足球：中超俱乐部欲“天价”收购曼联前锋鲁尼</a>
 </h2>
