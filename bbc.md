@@ -63,7 +63,7 @@
 </h2>
 <p>台湾航运海运巨头长荣集团周四宣布，由创办人张荣发与二房所生的第四子张国炜接任集团总裁，大房三子透过集团声明表示对张国炜公开遗嘱之举感到“遗憾”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_migrant_crisis_eu_turkey_summit" target="bbc-mirror">移民危机：欧盟与土耳其三月将举行特别峰会</a>
 </h2>
