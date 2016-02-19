@@ -38,7 +38,7 @@
 </h2>
 <p>苹果和其他科技巨头的成功，是建立在隐私安全之上的，这些公司有动机也有能力抵制政府获取用户数据的要求。长远来看，它们是这场对抗的赢家。                Chip Somodevilla/Getty Images                苹果公司首席执行官蒂莫西·D·库克。                                    Lam Yik Fei/Getty Images                    2013年，消费者在香港排队购买iPhone。                                        Andrew Sonde...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160219/c19zika-mental/" target="nyt-mirror">兹卡病毒或可增加精神疾病风险</a>
 </h2>
