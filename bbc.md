@@ -21,7 +21,7 @@
 </h2>
 <p>英国首相卡梅伦试图说服欧盟国家领导人，希望他们在英国举行是否留在欧盟的全民公决之前同意他提出的改革建议。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_us_nkorea_obama" target="bbc-mirror">白宫：奥巴马总统签署法案加强制裁朝鲜</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>伊拉克法院判处涉嫌杀害1700名政府军新兵的40名罪犯死刑。“伊斯兰国”武装在2014年在一个占领的军营里实施了大屠杀。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_japan_vietnam_defence" target="bbc-mirror">南海局势紧张 日本P-3C在越南演练</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>分析人士认为，对于像工商银行这样的中资银行而言，由于其规模已经达到一定程度，再加上其法律意识薄弱，且不重视合规，已经成为各国监管部门的关注对象。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160218_uk_eu_summit" target="bbc-mirror">英国首相最后时刻继续争取支持欧盟改革</a>
 </h2>
