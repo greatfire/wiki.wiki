@@ -21,7 +21,7 @@
 </h2>
 <p>美国著名女作家作者哈波李在家乡阿拉巴马州门罗维尔逝世，享寿89岁。她的经典小说《梅冈城故事》1961年获得普立兹奖。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_us_libya_is_raid" target="bbc-mirror">美军空袭利比亚“伊斯兰国”营地38死</a>
 </h2>
