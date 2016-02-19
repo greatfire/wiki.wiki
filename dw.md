@@ -17,6 +17,43 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hya7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《美人鱼》票房大卖 反衬香港电影困境</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周初《美人鱼》电影官方微博宣布，这部由香港导演、喜剧演员周星驰执导的奇幻浪漫喜剧在中国大陆影院上映9天，票房已突破20亿元。</p>
+<p>
+该片上映一周多的时间内获得如此成绩，已打破去年中国电影票房史上的前两名《捉妖记》和《速度与激情7》所创下的纪录。</p>
+<p>
+去年中国电影市场的票房冠军《捉妖记》破20亿用了25天，紧随其后的《速度与激情7》用了15天，《美人鱼》仅用了9天。</p>
+<p>
+电影网站"时光网"分析称，不管是从吸金速度还是票房来看，《美人鱼》目前是无敌的。</p>
+<p>
+中国电影市场对国产电影的放映周期没有限制，如果《美人鱼》和《捉妖记》一样，能在院线上映2个月的话，那么最终的票房还会更为可观。</p>
+<p>
+<b>票房"水分"？</b></p>
+<p>
+不过，已不是第一次炮轰周星驰的香港中国星集团副主席陈岚发微博称，"明知咸鱼票房假到离谱，好吧，祝冲出亚洲冲出宇宙至尽头！50亿破阿凡达纪录吧！不过我大牙会全部掉光了。"</p>
+<p>
+先不说《美人鱼》票房的真假。实际上，回顾去年就传出所谓的票房"掺假"风波。上月，英国《卫报》文章透露，美国著名电影票房网站"Box Office Mojo"将不再提供中国电影市场的票房数据，原因是"没有准确的数据来源"。</p>
+<p>
+中国多家媒体引述业内人士表示，目前在国内查询票房数据确实是一大难题，大量数据分析仅靠部分商业网站的不完全统计，票房水分大也是不争事实，呼吁国内也能有提供"靠谱数据且态度客观"的平台或者机构。</p>
+<p>
+<b>香港电影的下一代</b></p>
+<p>
+《美人鱼》在香港首映日的票房是490万港币，打破香港史上电影首映440万港币的票房纪录。但影评人在"票房惊人"这几个字外还意识到香港电影业浮现的一个问题。</p>
+<p>
+香港《南华早报》引述影评人的话称，这部围绕填海赚钱和环境问题的影片在内地和香港均获得票房成功是罕见特例。在大多数情况下，这类在大陆获得成功的电影并不一定能在香港获得票房成功，即使是香港电影人操刀。</p>
+<p>
+文章举例说，去年同样一部带有强烈责任感的电影《失孤》在大陆获得2.18亿的票房，在香港仅获得220万票房。尽管主演都是在香港颇受欢迎的大腕儿演员。</p>
+<p>
+批评人士认为，造成这一现象的深层原因是香港新一代电影人才的匮乏。另外，香港和大陆的紧张关系也进使两地观众进一步分化。</p>
+<p>
+<i>使用我们的App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HyYQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国穆斯林 怎样看难民？</a>
 </h2>
 <p>
@@ -130,7 +167,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HyW0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科技巨头支持苹果拒绝“解锁”iPhone</a>
 </h2>
@@ -314,7 +351,7 @@ rechts
 <em>政治学家、汉学家克罗伊策尔（Peter Kreuzer）是德国黑森州和平与冲突基金会莱布尼茨研究所（Leibniz-Institut Hessische Stiftung Friedens- und Konfliktforschung）的董事会成员。</em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HyKb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国宣布加大制裁朝鲜力度</a>
 </h2>
@@ -1058,92 +1095,6 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hx9P?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">情报机构称平壤正在准备针对韩国的袭击</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据美联社报道，韩国情报机构周四披露，朝鲜最高领导人金正恩最近下令军队作好对韩国发动袭击的准备。在不久前朝鲜再次进行核试验之后，外界对朝鲜半岛局势恶化的担忧日益增加。</p>
-<p>
-在对韩国执政党新国家党（Saenuri）的一次闭门报告会议上，国家情报院指出，金正恩的间谍机构已经开始实施其向韩国准备发动数字和其它形式袭击的指令。以上是一位参加了这次会议的新国家党官员透露的信息。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8Ef22%E9%9A%90%E5%BD%A2%E6%88%98%E6%9C%BA%E9%A3%9E%E8%B6%8A%E9%9F%A9%E5%9B%BD%E7%A4%BA%E5%A8%81%E6%9C%9D%E9%B2%9C/a-19053335" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美F22隐形战机飞越韩国“示威”朝鲜</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在朝鲜最近进行核试验和导弹试验的背景下，4架美国隐形战机周三（2月17日）飞越韩国领空，抵达首尔附近一个空军基地并在那里部署，以展示实力。 (17.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%94%BE%E5%BC%83%E5%96%84%E6%84%8F-%E6%9C%B4%E6%A7%BF%E6%83%A0%E5%91%BC%E5%90%81%E5%AF%B9%E6%9C%9D%E5%BC%BA%E7%A1%AC/a-19051183" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">放弃善意 朴槿惠呼吁对朝强硬</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在下令关闭开城工业园之后，韩国总统朴槿惠在国会演讲中呼吁对平壤采取强硬立场，让金氏政权感受到彻骨之痛。 (16.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%9C%A8%E9%9F%A9%E5%9B%BD%E5%A2%9E%E5%8A%A0%E9%83%A8%E7%BD%B2%E7%88%B1%E5%9B%BD%E8%80%85%E5%AF%BC%E5%BC%B9/a-19046658" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国在韩国增加部署爱国者导弹</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在朝鲜进行核试验并发射远程火箭后，美国众议会通过新制裁朝鲜法案，五角大楼则决定增加在韩国的“爱国者”导弹部署。美韩还计划就部署“萨德”反导系统事宜展开讨论。中国外长王毅批评美国此举是“司马昭之心，路人皆知”。 (13.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E6%98%AF%E5%90%A6%E4%BC%9A%E5%BC%95%E5%8F%91%E4%B8%9C%E5%8C%97%E4%BA%9A%E5%86%9B%E5%A4%87%E7%AB%9E%E8%B5%9B/a-19037630" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜是否会引发东北亚军备竞赛？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>平壤试射远程火箭后，其邻国更加担忧朝鲜会进行新的核武器试验。东北亚地区是否会进入一场军备竞赛？ (10.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>朝鲜过去曾经有过这类袭击的"前科"，比如2010年的延坪岛炮击事件，1987年的大韩航空858号班机空难（当时机上115人全部遇难）等等。但是对于上述有关朝鲜在做袭击准备工作的消息，亦无法得到独立消息来源的证实。</p>
-<p>
-新国家党的官员拒绝透露在该会议上是否提到了上述情报的获得渠道。国家情报院称无法对这一情报予以证实，该机构过去对朝鲜局势发展的预测准确性也是时好时坏。</p>
-<p>
-新国家党的这位要求保持匿名的官员还对美联社透露，在这次报告会上，国家情报院援引了对过去朝鲜挑衅行为的研究，以及其它的一些情况，认为北方的袭击目标可能是反对平壤的活动人士、脱北者以及韩国政府官员等。此外，针对地铁、购物中心及其他公共场所的袭击也有可能发生。</p>
-<p>
-这位官员还表示，国家情报院指出，朝鲜可能会向活动人士和脱北者实施毒药攻击，或者是将他们诱骗到中国然后将其绑架。</p>
-<p>
-从目前局势来看，朝鲜半岛的对峙紧张局面短时间内恐难以得到缓解。首尔和华盛顿正就在韩国部署"萨德"反导防御系统进行讨论，朝鲜警告这将造成地区紧张的加剧。</p>
-<p>
-<b>美韩联合军演大秀肌肉</b></p>
-<p>
-据法新社报道，在下个月的美韩联合军事演习中，将有原计划人数四倍的美军士兵参演。据首尔方面周四表示，美国将会派遣1万5千人的部队参加代号"关键决断"（Key Resolve）的军事演习，这一人数远远高于去年的3700人。韩国国防部长韩民求表示，韩国也会相应增加派遣士兵参与军演。</p>
-<p>
-过去每逢美韩举行联合军事演习，朝鲜方面通常都会增加其言辞立场的敌对性，导致朝鲜半岛局势的继续紧张化。在去年的演习期间，金正恩下令军队进入备战状态，随时准备与美韩开战。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19055291/19052897" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19052897_404,00.jpg" alt="Luftfahrt Rüstung F 22 Raptor" title="四架F22将参加美韩联合军演"></a>
-<p>四架F22将参加美韩联合军演</p>
-</div>
-<p>上个月朝鲜不顾国际社会的反对，进行了第四次核试验，并且在2月7日又发射了远程火箭。国际社会谴责平壤违反了联合国决议，因为决议禁止朝鲜进行弹道导弹试验。美国和韩国对此采取了一系列回应措施，包括军事威慑行动。</p>
-<p>
-周一，美军北卡罗来那号核潜艇已经抵达韩国釜山港，准备参加联合军演。周三，四架美军F22"猛禽"隐形战斗机也被部署到首尔附近的空军基地等候调遣。</p>
-<p>
-此外，韩国和美国还计划在本周内就部署萨德导弹防御系统（THAAD）的事宜进行讨论。韩国国防部发言人文尚均周四强调，首尔会在决定是否允许美国部署该系统的时候充分行使国家独立主权。</p>
-<p>
-此前，中国外交部发言人洪磊呼吁美韩放弃部署"萨德"系统的计划。上周外交部长王毅也曾指美国这一部署计划是"项庄舞剑，意在沛公"。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>

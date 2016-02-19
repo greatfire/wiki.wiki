@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_madrid_icbc_money_laundering" target="bbc-mirror">工行马德里“洗钱”案：第6名高管被逮捕</a>
+</h2>
+<p>西班牙警方说，他们已经逮捕了中国工商银行马德里分行的第6名高管。这是其对该行洗钱和税务诈骗调查的一部分。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_vietnam_protest_china" target="bbc-mirror">越南就永兴岛导弹向北京和联合国抗议</a>
+</h2>
+<p>越南说，他们对北京在南中国海的永兴岛上部署地对空导弹表示“深切关注”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/02/160219_sport_rooney_china" target="bbc-mirror">足球：中超俱乐部欲“天价”收购曼联前锋鲁尼</a>
 </h2>
 <p>BBC证实，中超某俱乐部正式开出“不可置信价钱”，希望收购曼联前锋鲁尼。</p>
@@ -63,7 +75,7 @@
 </h2>
 <p>台湾航运海运巨头长荣集团周四宣布，由创办人张荣发与二房所生的第四子张国炜接任集团总裁，大房三子透过集团声明表示对张国炜公开遗嘱之举感到“遗憾”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_migrant_crisis_eu_turkey_summit" target="bbc-mirror">移民危机：欧盟与土耳其三月将举行特别峰会</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_spain_icbc_mof" target="bbc-mirror">中国政府：盼西班牙公正处理工商银行洗钱案</a>
 </h2>
 <p>分析人士认为，对于像工商银行这样的中资银行而言，由于其规模已经达到一定程度，再加上其法律意识薄弱，且不重视合规，已经成为各国监管部门的关注对象。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160218_uk_eu_summit" target="bbc-mirror">英国首相最后时刻继续争取支持欧盟改革</a>
-</h2>
-<p>英国首相卡梅伦到布鲁塞尔参加决定欧盟是否接受英国改革提案的峰会，这也将对英国是否留在欧盟造成影响。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_myanmar_china" target="bbc-mirror">中国公司计划重启缅甸莱比塘铜矿项目</a>
-</h2>
-<p>中国万宝公司计划在今年5月份重启在缅甸一度有争议的莱比塘铜矿合资项目。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
