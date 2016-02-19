@@ -21,7 +21,7 @@
 </h2>
 <p>美国政府官员表示，俄罗斯打算向伊朗出售战机的计划将违反联合国针对德黑兰的武器禁令。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_eu_uk_summit_no_progress" target="bbc-mirror">欧盟峰会：改革方案谈判“未取得进展”</a>
 </h2>
