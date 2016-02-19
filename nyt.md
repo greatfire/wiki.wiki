@@ -38,7 +38,7 @@
 </h2>
 <p>苹果和其他科技巨头的成功，是建立在隐私安全之上的，这些公司有动机也有能力抵制政府获取用户数据的要求。长远来看，它们是这场对抗的赢家。                Chip Somodevilla/Getty Images                苹果公司首席执行官蒂莫西·D·库克。                                    Lam Yik Fei/Getty Images                    2013年，消费者在香港排队购买iPhone。                                        Andrew Sonde...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160218/c18chinaembassy/" target="nyt-mirror">奥巴马拟否决“刘晓波广场”提案</a>
 </h2>
@@ -134,7 +134,7 @@
 </h2>
 <p>很多成年人在面对少女的白眼时会感到被冒犯，但大部分情况下她们并无恶意。了解白眼背后的含义，会帮助成年人更好地理解青春期的孩子们。（中文网欢迎读者试译本文。）                Getty Images                                摘要：翻白眼是个再普遍不过的动作，但青春期的少女似乎特别热衷于将它作为一种交流方式。很多成年人在面对少女的白眼时会感到被冒犯，有些时候白眼的确传达了恶意，但大部分情况下并非如此。了解白眼背后的含义，会帮助成年人更好地理解青春期的孩子们。Many people can roll their eyes, but adolesc...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160218/c18chinatelescope/" target="nyt-mirror">中国建造最大射电望远镜，重置近万居民</a>
 </h2>
