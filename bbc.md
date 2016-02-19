@@ -17,9 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160219_foreigners_china_residency" target="bbc-mirror">中国简化绿卡程序并允许持绿卡者参加社保</a>
+</h2>
+<p>中国计划出台政策，旨在简化外国人在华申请永久居留的程序,并允许持中国绿卡的外国人参加中国社保。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160219_fooc_bakers" target="bbc-mirror">记者来鸿：世界最棒面包师在……韩国！</a>
 </h2>
 <p>泡菜有名，法式面包也比法国人做得好？韩国人口味不停地变。人从吃米改吃面，狗从盘中餐改座上客。烹调从为加油改成为休闲。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160219_coc_traditions_women" target="bbc-mirror">大家谈中国：城里媳妇掀掉的是陈规陋习</a>
+</h2>
+<p>长久生活在农村地区的人而言，女性不被允许上桌的习惯成为自然；但沉闷的屋子总需要打破，要有阳光照射进来，要有文明的播撒。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160219_press_china_funeral_sce" target="bbc-mirror">英媒：中国老人活出殡 美拉盟友联合制华</a>
+</h2>
+<p>英媒19日有关中国报道包括山东老汉活出殡，美国吁盟友共同对付中国等等。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -51,7 +69,7 @@
 </h2>
 <p>美国政府官员表示，俄罗斯打算向伊朗出售战机的计划将违反联合国针对德黑兰的武器禁令。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_eu_uk_summit_no_progress" target="bbc-mirror">欧盟峰会：改革方案谈判“未取得进展”</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160218_apple_pay_in_china" target="bbc-mirror">Apple Pay登录中国 绑卡火爆致延迟</a>
 </h2>
 <p>美国苹果公司的支付系统Apple Pay周四（2月18日）正式登陆中国大陆。但由于申请信用卡绑定客户的数量激增，使得不少用户抱怨申请遭到延迟。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_nkorea_skorea_conflict" target="bbc-mirror">半岛局势：韩国国情院揭朝鲜恐攻可能性</a>
-</h2>
-<p>韩国最高情治单位国家情报院(国情院)18日上午在国会中称，掌握到朝鲜领袖金正恩指示准备对韩发动恐怖行动的情资，总统府青瓦台则要求尽速制订《恐怖行为防止法》，却引发正反攻防。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160218_coc_china_zhang_jinbiao" target="bbc-mirror">大家谈中国：“我们为何支持好人“求表扬”</a>
-</h2>
-<p>张金彪希望能多在媒体上“露脸”，或许有些小小的虚荣心，但这丝毫不影响其善举的价值，反而能够激励更多的人去做好事。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160218_uk_press_scs" target="bbc-mirror">英媒：中国南海的导弹和投资煤矿搁浅</a>
-</h2>
-<p>周四英国主流媒体继续关注中国在南海部署防空导弹，此外也报道了中国国企神华集团投资澳大利亚煤矿可能出问题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
