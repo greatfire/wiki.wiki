@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160219/c19db-chinareserves/" target="nyt-mirror">中国外汇储备急剧缩水，人民币面临下行压力</a>
+</h2>
+<p>随着经济增长放缓，大量资金外流，中国政府动用外汇储备以支撑人民币汇率。外储急剧缩水可能对中国的金融体系形成冲击，从而削弱全球投资者的信心。                Wang Zhao/Agence France-Presse — Getty Images                北京的一名工人。中国外汇储备下降削弱了该国对人民币价值的控制力。                                    Dinuka Liyanawatte/Reuters                    斯里兰卡科伦坡海滩的游客，附近是由中国投资建设的主要港口项目。中国外汇储备的流失...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160219/c19zika-mental/" target="nyt-mirror">兹卡病毒或可增加精神疾病风险</a>
 </h2>
 <p>兹卡病毒对新生儿的潜在危害可能不只是小头症。专家担心这种病毒与自闭症、精神分裂症、双相情感障碍等症也有密切关系。孕期感染可能严重影响下一代。                Jorge Cabrera/Reuters                在洪都拉斯的一所妇产科病房里，一名孕妇正等待检查兹卡等通过蚊子传播的病毒。专家称，一些与自闭症、双相情感障碍、精神分裂症相关的致病因子，与兹卡病毒十分相似。                                    Joshua Bright for The New York Times                    哥伦比亚大学感...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160218/c18turkey/" target="nyt-mirror">土耳其首都发生爆炸，至少28人死亡</a>
 </h2>
 <p>爆炸地点接近国会总部和多个政府大楼，造成至少28人死亡，61人受伤。总统埃尔多安称将予以报复。最近数月来，土耳其局势因打击ISIS及库尔德武装冲突持续动荡。                Ihlas News Agency, via Reuters                土耳其安卡拉，爆炸后，消防员试图扑灭大火。                伊斯坦布尔——土耳其政府官员表示，周三该国首都安卡拉发生了一起汽车炸弹爆炸事件，炸弹击中一个载有土耳其军人的车队，导致至少28人死亡。官方表示，爆炸是在车队停下来等红灯时发生的。土耳其副总理努曼·库尔图尔穆什(Numan Kurtulmus)称，...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160218/c18appleletter/" target="nyt-mirror">苹果拒绝破解加州枪案袭击者手机</a>
-</h2>
-<p>法院要求苹果解锁加州枪案凶犯的iPhone手机，苹果CEO库克发表声明拒绝执行，称侵犯隐私并有安全隐患。分析称中国可能参考美国做法干涉外国企业。                Jeff Chiu/Associated Press                加州法官下令要求苹果公司解锁加州枪案袭击者使用过的iPhone ，数小时后，苹果首席执行官库克发布了一封致消费者的信。发生在圣贝纳迪诺的枪击案共造成14人遇难。                                    Andrew Burton/Getty Images                    苹果等科技公司表...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
