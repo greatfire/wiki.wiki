@@ -33,7 +33,7 @@
 </h2>
 <p>英国《镜报》称，北京国安队在任命意大利名帅扎切罗尼担任主教练之前曾经为罗杰斯开出丰厚的合同邀请，不过罗杰斯希望暂时告别足坛。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_us_libya_is_raid" target="bbc-mirror">美军空袭利比亚“伊斯兰国”营地38死</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>越南说，他们对北京在南中国海的永兴岛上部署地对空导弹表示“深切关注”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_us_trump_china_ceaseanddesist" target="bbc-mirror">特朗普谈中国：若当选将向中国发“禁令”</a>
 </h2>
