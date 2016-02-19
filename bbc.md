@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_harper_lee_death" target="bbc-mirror">美国经典小说《梅冈城故事》作者逝世</a>
+</h2>
+<p>美国著名女作家作者哈波李在家乡阿拉巴马州门罗维尔逝世，享寿89岁。她的经典小说《梅冈城故事》1961年获得普立兹奖。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_us_libya_is_raid" target="bbc-mirror">美军空袭利比亚“伊斯兰国”营地38死</a>
 </h2>
 <p>美军在利比亚空袭极端组织“伊斯兰国”武装营地，打死至少38名武装分子，相信击毙该组织负责指挥的一名高级成员。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>越南说，他们对北京在南中国海的永兴岛上部署地对空导弹表示“深切关注”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_us_trump_china_ceaseanddesist" target="bbc-mirror">特朗普谈中国：若当选将向中国发“禁令”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160219_taiwan_evergreen_group_president" target="bbc-mirror">台湾航运巨头长荣：创办人四子接班集团总裁</a>
 </h2>
 <p>台湾航运海运巨头长荣集团周四宣布，由创办人张荣发与二房所生的第四子张国炜接任集团总裁，大房三子透过集团声明表示对张国炜公开遗嘱之举感到“遗憾”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_migrant_crisis_eu_turkey_summit" target="bbc-mirror">移民危机：欧盟与土耳其三月将举行特别峰会</a>
-</h2>
-<p>欧盟官员表示，欧盟将在三月初就移民危机举行一次特别峰会。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
