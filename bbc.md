@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160219_fooc_bakers" target="bbc-mirror">记者来鸿：世界最棒面包师在……韩国！</a>
+</h2>
+<p>泡菜有名，法式面包也比法国人做得好？韩国人口味不停地变。人从吃米改吃面，狗从盘中餐改座上客。烹调从为加油改成为休闲。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_japan_senkaku_diaoyu_island_china" target="bbc-mirror">东京都建议日本政府建设钓鱼岛</a>
 </h2>
 <p>东京都知事舛添要一接受《产经新闻》专访，声称他已向日本政府提交了在尖阁诸岛（中国称钓鱼岛）建设渔业和环保设施的提案，“希望政府对这一战略性活用方案尽快做出决定”。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>欧盟官员表示，欧盟将在三月初就移民危机举行一次特别峰会。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_us_russian_fighter_jet_sale_iran" target="bbc-mirror">美国：俄对伊朗出售战机将违反武器禁令</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160218_uk_press_scs" target="bbc-mirror">英媒：中国南海的导弹和投资煤矿搁浅</a>
 </h2>
 <p>周四英国主流媒体继续关注中国在南海部署防空导弹，此外也报道了中国国企神华集团投资澳大利亚煤矿可能出问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160218_japan_g20" target="bbc-mirror">日本央行行长呼吁G20协调行动应对动荡</a>
-</h2>
-<p>日本央行行长黑田东彦周四说，20国集团（G20）必须根据需要采取协同政策行动，以减轻金融市场动荡对全球经济造成的负面影响。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
