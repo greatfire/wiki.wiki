@@ -87,7 +87,7 @@
 </h2>
 <p>台湾航运海运巨头长荣集团周四宣布，由创办人张荣发与二房所生的第四子张国炜接任集团总裁，大房三子透过集团声明表示对张国炜公开遗嘱之举感到“遗憾”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_migrant_crisis_eu_turkey_summit" target="bbc-mirror">移民危机：欧盟与土耳其三月将举行特别峰会</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>美国政府官员表示，俄罗斯打算向伊朗出售战机的计划将违反联合国针对德黑兰的武器禁令。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_eu_uk_summit_no_progress" target="bbc-mirror">欧盟峰会：改革方案谈判“未取得进展”</a>
 </h2>
