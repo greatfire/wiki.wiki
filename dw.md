@@ -17,6 +17,26 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HytL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚停火日不停火</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）本周五（2月19日）开始生效的停火协议并没有产生应有的效果，暴力依旧在叙利亚上演。土耳其军队在叙利亚北部，与控制那里的库尔德民主联盟党武装（YPG-Miliz）交火。过去几天内，库尔德民兵和其阿拉伯盟友在该地区的势力范围逐渐扩大。安卡拉想要制止这种局势，从数天前开始攻击库尔德武装。</p>
+<p>
+有人权观察员表示，叙利亚其他地区的冲突和空袭也没有停止。疑为俄罗斯战机的军机在叙利亚南部叙利亚反对派控制的地区继续进行空袭。</p>
+<p>
+来自美国和俄罗斯的军队代表在日内瓦举行了会晤，为将要进行的叙利亚工作小组下次会议做前期准备。该工作小组的目标是让参与冲突的各方达成停火协议。上个星期五，美国、俄罗斯等国家在慕尼黑提出了一周内在叙利亚实现停火的目标。</p>
+<p>
+当时"国际叙利亚支持小组"还达成共识，给冲突地区的居民提供物资援助，该项目已经开始运作。</p>
+<p>
+德国外长施泰因迈尔（Frank-Walter Steinmeier）向各方发出早日实现计划中停火的呼吁。他向德新社表示，现在必须"在停止冲突方面取得具体进展。……我希望，至少第一步在出台保护平民方面的措施上取得共识，也就是说，保证医院、学校和难民营不再受到空袭。"</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hyt2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平“检阅”官媒 央视“姓党”示忠</a>
 </h2>
 <p>
@@ -106,7 +126,7 @@
 <i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HyqQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">库尔德武装称对安卡拉袭击负责</a>
 </h2>
@@ -983,82 +1003,6 @@ rechts
 鲁比奥向美国有线电视新闻网CNN表示，在古巴执政的是一个禁止举行选举的"专制政权"。自从
 <a href="http://dw.com/zh/%E7%BE%8E%E5%8F%A4%E5%90%8C%E6%84%8F%E6%AD%A3%E5%BC%8F%E4%BA%92%E8%AE%BE%E5%A4%A7%E4%BD%BF%E9%A6%86/a-18554934">美国在哈瓦那开设大使馆</a>以来，该国并没有出现较好的变化。菲德尔·
 <a href="http://dw.com/zh/%E8%80%81%E5%8D%A1%E6%96%AF%E7%89%B9%E7%BD%97%E6%88%91%E4%B8%8D%E4%BF%A1%E4%BB%BB%E7%BE%8E%E5%9B%BD/a-18216554">卡斯特罗执政</a>后，成千上万的古巴人流亡美国，他们中有很多人反对两国间的相互靠拢。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HxFP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">周小川：央行不会把策略告诉投机商</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）同美联储或者欧洲央行不同，中国人民银行的独立性受到限制，行长周小川只能执行中央政府作出的政策，他没有引导金融政策辩论的权威，不能同政府唱反调，也不允许深入解释决策过程。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B8%AD%E5%9B%BD%E6%94%BF%E5%BA%9C%E6%8A%8A%E7%B4%A2%E7%BD%97%E6%96%AF%E7%9A%84%E8%AF%9D%E5%A4%AA%E5%BD%93%E7%9C%9F%E4%BA%86/a-19023187" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：“中国政府把索罗斯的话太当真了”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>股票下跌、增长乏力，投机“大鳄”索罗斯甚至断言中国经济将在2016年“硬着陆”。作为重要的出口市场，中国的好坏也直接关系到欧洲特别是德国经济的走向。近日，欧洲商会主席乌特克（Jörg Wuttke）接受了德国之声的采访。 (03.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AF%B9%E5%86%B2%E5%9F%BA%E9%87%91%E7%A9%BA%E8%A2%AD-%E4%BA%BA%E6%B0%91%E5%B8%81%E4%BD%95%E5%8E%BB%E4%BD%95%E4%BB%8E/a-19021368" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">对冲基金“空袭” 人民币何去何从？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国经济放缓的信号越来越多，外界不禁猜测这是否会使中国政府让人民币进一步贬值。大型对冲基金已大举押注人民币下跌。 (02.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8E%BB%E5%B9%B412%E6%9C%88%E4%B8%AD%E5%9B%BD%E5%A4%96%E6%B1%87%E5%82%A8%E5%A4%87%E9%99%8D%E5%B9%85%E5%88%9B%E5%8E%86%E5%8F%B2%E7%BA%AA%E5%BD%95/a-18966059" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">去年12月中国外汇储备降幅创历史纪录</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周四，中国央行公布的数据显示，2015年12月末中国外汇储备为3.33万亿美元，降幅达到1079亿美元，创史上最大降幅。 (07.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-在这一环境下，保持沉默是最安全的手法，虽然周小川上周末在接受《财新》采访时多少打破了这一沉默。该采访中，周小川说希望进一步改善沟通。他的有关货币投机的言论引发热议，尤其是在目前中国经济疲软、增长率滑到25年来最低、外汇储备以前所未有的速度锐减的背景下。</p>
-<p>
-谈到资本投机与政策透明的关系时，周小川表示， "对于投机者，则是博弈对手的关系，央行怎么可能把操作性策略都告诉他们？这就像是下棋，你不可能把准备的招数向对手和盘托出。"</p>
-<p>
-去年８月，中国央行出人意外地将人民币贬值近２％后不断表示，人民币继续贬值的基础不存在，中国会设法保持元的稳定，并同时允许人民币对美元的汇率有更大浮动的空间。</p>
-<p>
-不过，中国今年１月允许人民币再次贬值，虽然幅度不很大，但６个月以来，该货币的贬值累计已达到５％。１月时，投机商纷纷对人民币的走向表示悲观，这一背景下，人民币离岸汇率下跌了２％。</p>
-<p>
-去年１２月，中国人民银行推出人民币对多种货币组成的货币篮汇率指数即CFETS RMB Index，而市场则迫切希望知道这一机制是怎样操控的。但中国央行却没有对该机制作进一步解释，这一现象被国际货币基金总裁拉加德形容为"市场不喜欢的沟通失误。"</p>
-<p>
-周小川接受采访打破沉默时，当然清楚地知道其中的难点，他说，"央行肯定有明确和强烈的愿望去不断改进与公众及市场的沟通……同时，做好沟通也非易事。"</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19055663/17927252" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17927252_401,00.jpg" alt="Chinesische Zentralbank Hauptsitz Peking 2014"></a>
-
-</div> <p>
-<b>央行不可能绝对透明</b></p>
-<p>
-有关核心政策的决策，中国人民银行向来不发表会议全程记录，而为主导市场的期待走向，美联储和日本央行却发表这样的文件。中国央行也尚未制定出基于市场数据的指标性利率，后者也可以给出某些指导性。</p>
-<p>
-一名政府智库的高级经济专家说，"透明度问题涉及两个方面，一个是透明操作和透明的规定，另一方面则是预测性指导。把它们作为要求的话，人民银行是无法达到的。"但这名政府高参补充说，世界上没有一家央行绝对透明，也完全没有必要这样做。</p>
-<p>
-<b>不受投机商影响，很难做到</b></p>
-<p>
-上周全球市场笼罩在抛售的气氛下，中国则因为春节的因素股市关闭。本周一（2月15日）股市开市，周小川有关保持外汇与稳定货币的谈话还是起到"定心丸"的效果。中国国务院发展研究中心副主任隆国强表示，货币政策机构与市场的沟通非常重要。"周小川行长接受的长篇采访是迈出的很好的一步。"</p>
-<p>
-市场分析家不会期待中国央行全盘接受西方式的透明度，中国人民银行也肯定不会前瞻性公布他们允许人民币浮动的幅度，以及什么才是外汇储备的"安全区"。 分析家认为，而恰恰这一点让中国人民银行成为投机商手中的人质。隆国强说，央行希望普通投资者不受投机商的影响，但这很难达到。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
