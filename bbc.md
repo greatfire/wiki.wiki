@@ -21,7 +21,7 @@
 </h2>
 <p>泡菜有名，法式面包也比法国人做得好？韩国人口味不停地变。人从吃米改吃面，狗从盘中餐改座上客。烹调从为加油改成为休闲。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_japan_senkaku_diaoyu_island_china" target="bbc-mirror">东京都建议日本政府建设钓鱼岛</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>欧盟官员表示，欧盟将在三月初就移民危机举行一次特别峰会。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_us_russian_fighter_jet_sale_iran" target="bbc-mirror">美国：俄对伊朗出售战机将违反武器禁令</a>
 </h2>
